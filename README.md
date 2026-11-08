@@ -2,7 +2,7 @@
 
 **No readable Eye text appeared.**
 
-CRIBTREE passes12complete small-puzzle prefix/key-set checks and2reversed-order checks. No-hint pilot TREE_UNPOWERED; fresh gate NOT_RUN_UNPOWERED. Eye prefix census INDETERMINATE; literal menu NO_MENU_EXCESS, counts {'decoy': {'UNSAT': 946}, 'real': {'UNSAT': 946}}. Caps remain unresolved.
+CRIBTREE passes 12 complete small-puzzle prefix/key-set checks and 2 reversed-order checks. No-hint pilot TREE_UNPOWERED; fresh gate NOT_RUN_UNPOWERED. Eye prefix census INDETERMINATE; literal menu NO_MENU_EXCESS, counts {'decoy': {'UNSAT': 946}, 'real': {'UNSAT': 946}}. Caps remain unresolved.
 
 [Report](notes/CRIBTREE_20261108.md) · [Prior NAMEFIRST](notes/NAMEFIRST_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 

@@ -4,6 +4,8 @@ from ct1195_common import *
 def load_if(name,default=None):
  p=R/(name+'.json');return read(p) if p.exists() else (default or {})
 
+def display_seconds(value):return 'N/A' if value is None else f'{value:.3f}'
+
 def main():
  clock('closeout_start');op=G/'outputs/read_prepare_final.json'
  if not (G/'books/TRAIN11.txt').exists():assert child('scripts/ct1195_readability.py',['prepare',op],90,'prepare_final')['reason']=='EXIT'
@@ -22,7 +24,7 @@ def main():
  write(R/'SUPERVISOR1195.json',stats)
  readable=bool(menu.get('readable') or census.get('readable'));frontiers=[]
  for q in pilot.get('rows',[]):
-  frontiers.append(f"{q['kind']}{q['case']}: "+', '.join(f"d{l['depth']}={l['nonrefuted_evaluated']} ({l['UNSAT']} UNSAT/{l['SAT']} SAT/{l['CAPPED']} caps; retained {l['retained_frontier']}; unrun {l['unrun']}; median/max {l['median_seconds']}/{l['max_seconds']}s; true unrefuted/retained {l['true_not_proved_dead']}/{l['true_retained']})" for l in q['state']['levels']))
+  frontiers.append(f"{q['kind']}{q['case']}: "+', '.join(f"d{l['depth']}={l['nonrefuted_evaluated']} ({l['UNSAT']} UNSAT/{l['SAT']} SAT/{l['CAPPED']} caps; retained {l['retained_frontier']}; unrun {l['unrun']}; median/max {display_seconds(l['median_seconds'])}/{display_seconds(l['max_seconds'])} s; true unrefuted/retained {l['true_not_proved_dead']}/{l['true_retained']})" for l in q['state']['levels']))
  ctables=[]
  for c in census.get('cases',[]):
   for l in c['levels']:ctables.append(f"|{c['tag']}|{l['depth']}|{l['evaluated']}/{l['expanded_prefixes']}|{l['UNSAT']}|{l['SAT']}|{l['CAPPED']}|{l['unrun']}|{l['legal_prefix_bounds']}|{l['RESOLVED']}|")
@@ -37,21 +39,21 @@ Start **{start}**, hard deadline **{DEADLINE.isoformat()}**; closeout **{now.iso
 
 PINS1195 verifies DECODER_FREEZE1192/GATE_FREEZE1192, A and N engines, naming rule, 1180 chart/encryption definitions, A27 alphabet and framing. Packet SHA {SHA} remained metadata until pushed FREEZE1195. The tree and menu use the unchanged G12-gated engine A; N remains the pinned no-crib tail rule. No M1 or deck engine runs. All new writes are repository-local ct1195 paths; nf1192/pp1191/mf1188 inputs and BANK1193 remain read-only.
 
-The source reservation check found all3,695 Finnish Gutenberg catalogue IDs already present in accessible administrative reservations. Five unsuccessful administrative source-discovery children are preserved; no planted case existed then. A subsequent supervisor double-wait race is recorded in SUPERVISOR_REPAIR1195:19mechanical resource checks passed, the interrupted call remains unresolved, sealed calls are reused byte-exact with their original monitored time charged plus0.1seconds per call, and no decoder setting changed. Before generation, FINNISH_SOURCE_CHANGE1195 reserves separate Finnish Runeberg Tietosanakirja volumes1/2/3, pages11–22, with no matching source URLs in inspected metadata. These are reference-book OCR, a declared change from the prior English fiction/nonfiction source mix, not a universal unseen-content claim. Four English books are independently reserved; one is training only. All normalized/raw hashes and public URLs are in SOURCES1195. The inherited finite4–7-character window grammar and shared-opening/copy/fork geometry remain unchanged, with seed replay and no decoder-conditioned source selection. Training unigram then conditional bigram add-one probabilities order prefixes only.
+The source reservation check found all 3,695 Finnish Gutenberg catalogue IDs already present in accessible administrative reservations. Five unsuccessful administrative source-discovery children are preserved; no planted case existed then. A subsequent supervisor double-wait race is recorded in SUPERVISOR_REPAIR1195: 19 mechanical resource checks passed, the interrupted call remains unresolved, sealed calls are reused byte-exact with their original monitored time charged plus 0.1 seconds per call, and no decoder setting changed. Before generation, FINNISH_SOURCE_CHANGE1195 reserves separate Finnish Runeberg Tietosanakirja volumes 1/2/3, pages 11–22, with no matching source URLs in inspected metadata. These are reference-book OCR, a declared change from the prior English fiction/nonfiction source mix, not a universal unseen-content claim. Four English books are independently reserved; one is training only. All normalized/raw hashes and public URLs are in SOURCES1195. The inherited finite 4–7-character window grammar and shared-opening/copy/fork geometry remain unchanged, with seed replay and no decoder-conditioned source selection. Training unigram then conditional bigram add-one probabilities order prefixes only.
 
 ## Complete controls and exposed pilot
 
 Twelve reduced reset-spanning puzzles compare the entire tree's surviving full prefixes and full legal key sets with independent brute force. Two reversed-order trees preserve the exact same sets. The independently impossible illegal-prefix fault is pruned. Supplied true G12 returns **{control.get('true_G12',{}).get('grade',{}).get('correct')}/1027** with independent literal physical replay. All controls must pass before the tree proceeds.
 
-Pilot caps:5seconds at depths1–6,30seconds at depths7–24; one letter per edge. Exposed1188plants0/1, two matched nulls and two iid packets receive600seconds/plant and180seconds/control. F_MAX is selected from the first-depth measured profile, with a600second whole-case bound so an8-case fresh gate is at most80minutes. Any width truncation is explicitly a language-ordered beam; discarded prefixes are not proved impossible. Native caps and supervisor caps are UNKNOWN. Detailed per-depth timings, retained true-prefix status and every node seal are in PILOT1195 and the generated manifest.
+Pilot caps: 5 seconds at depths 1–6, 30 seconds at depths 7–24; one letter per edge. Exposed 1188 plants 0/1, two matched nulls and two iid packets receive 600 seconds/plant and 180 seconds/control. F_MAX is selected from the first-depth measured profile, with a 600-second whole-case bound so an 8-case fresh gate is at most 80 minutes. Any width truncation is explicitly a language-ordered beam; discarded prefixes are not proved impossible. Native caps and supervisor caps are UNKNOWN. Detailed per-depth timings, retained true-prefix status and every node seal are in PILOT1195 and the generated manifest.
 
 '''+ '\n\n'.join(frontiers)+f'''
 
-The pilot power condition requires depth12, retained true prefix and a complete SAT in at least1/2plants. Fresh gate counts are plants **{gate.get('plants',0)}**, nulls **{gate.get('nulls',0)}**; status **{gate.get('status')}**. No G12 supplied-crib success transfers to no-hint recovery. All subsequent Eye work is the expressly authorized legality census or a separately powered literal menu. No new recovery-gate credit or broad host exclusion is inferred.
+The pilot power condition requires depth 12, retained true prefix and a complete SAT in at least 1/2 plants. Fresh gate counts are plants **{gate.get('plants',0)}**, nulls **{gate.get('nulls',0)}**; status **{gate.get('status')}**. No G12 supplied-crib success transfers to no-hint recovery. All subsequent Eye work is the expressly authorized legality census or a separately powered literal menu. No new recovery-gate credit or broad host exclusion is inferred.
 
 ## Eye prefix census
 
-FREEZE1195 was committed and pushed before one import of the pinned packet. Four seeded, replayed body-wise parent shuffles preserve shared24-cell opening isomorphs, body histograms, detected copy windows and borders. The census has no beam and uses5seconds/call, all27children, round-robin packets with equal measured solver-time budgets. Initial allowance45minutes total; absorbing tail continues the next depth under the same settings. Only exact UNSAT rejects a branch. Caps and unrun nodes prevent RESOLVED and produce bounds, not claimed exact survivor counts.
+FREEZE1195 was committed and pushed before one import of the pinned packet. Four seeded, replayed body-wise parent shuffles preserve shared 24-cell opening isomorphs, body histograms, detected copy windows and borders. The census has no beam and uses 5 seconds/call, all 27 children, round-robin packets with equal measured solver-time budgets. Initial allowance45minutes total; absorbing tail continues the next depth under the same settings. Only exact UNSAT rejects a branch. Caps and unrun nodes prevent RESOLVED and produce bounds, not claimed exact survivor counts.
 
 |packet|depth|evaluated/expanded|UNSAT|SAT|CAPPED|unrun|legal-prefix bounds|RESOLVED|
 |---|---|---|---|---|---|---|---|---|
@@ -61,13 +63,13 @@ Label **{census.get('label')}**. LP_OPENING_EXCLUDED1195 requires every Eye pref
 
 ## Literal fallback and replay
 
-Remaining1192 projections **{md.get('remaining1192')}**, added deduplicated BANK1193 projections **{md.get('bank1193_added')}**; **{md.get('entries_each')}** real and equally many unigram-decoy entries. Frozen declaration order interleaves real i with decoy i. The two fresh English/Finnish64-entry hidden menus seal all128outputs before reading labels, requiring both true entries to recover at least1007/1027 and all126decoys UNSAT. Menu power **{power.get('status')}**. Measured true/decoy timing sizes the budget; no worst-cap multiplication truncates an otherwise cheap menu.
+Remaining 1192 projections **{md.get('remaining1192')}**, added deduplicated BANK1193 projections **{md.get('bank1193_added')}**; **{md.get('entries_each')}** real and equally many unigram-decoy entries. Frozen declaration order interleaves real i with decoy i. The two fresh English/Finnish 64-entry hidden menus seal all 128 outputs before reading labels, requiring both true entries to recover at least 1007/1027 and all 126 decoys UNSAT. Menu power **{power.get('status')}**. Measured true/decoy timing sizes the budget; no worst-cap multiplication truncates an otherwise cheap menu.
 
-Eye menu evaluated **{menu.get('evaluated_each',0)}/{menu.get('entries_each',md.get('entries_each',0))}** each; unrun **{menu.get('unrun_each',0)}** each. Counts **{menu.get('counts',{})}**; **{menu.get('status')}**. MENU_EXCESS requires real SAT at least2 above decoy SAT. No readable output: **{not readable}**. A finite menu only excludes its tested literal openings under this host; untried prose remains open. Frozen A27v3 is report-only for every complete key, with independent physical replay before any readable alert.
+Eye menu evaluated **{menu.get('evaluated_each',0)}/{menu.get('entries_each',md.get('entries_each',0))}** each; unrun **{menu.get('unrun_each',0)}** each. Counts **{menu.get('counts',{})}**; **{menu.get('status')}**. MENU_EXCESS requires real SAT at least 2 above decoy SAT. No readable output: **{not readable}**. A finite menu only excludes its tested literal openings under this host; untried prose remains open. Frozen A27v3 is report-only for every complete key, with independent physical replay before any readable alert.
 
 Independent final audit: **{replay.get('full_keys')} full keys**, **{replay.get('enumerated_keys')} enumerated keys**, **{replay.get('emitted_cells')} emitted cells**; historical/frozen pins and all input/output seals match. Paired synthetic planted/recovered keys certify any residual by exact full-packet physical re-encryption. Supervisor: **{stats['calls']} children**, all reaped **{stats['all_reaped']}**, peak **{stats['peak_rss_MiB']:.2f}MiB**, reasons **{stats['reasons']}**. Administrative source errors remain recorded, with no scientific regrade.
 
-All available origin pending IDEA handoffs are folded byte-exact into IDEAS and deleted; final fold receipts identify their source hashes. README and the existing research-map node are updated; map tests and staged artifact budget run before push. AGENTS.md is unchanged. No private fixture/scratch search, historical Eye answer, game/Steam/login/saves, contacts/external research posting, global install, other-clone write, settings/power/event-log change, or other-process intervention. The owner98% plus proven-equivalence gate is unchanged; no independent cipher SIGNAL or Tier2 promotion.
+All available origin pending IDEA handoffs are folded byte-exact into IDEAS and deleted; final fold receipts identify their source hashes. README and the existing research-map node are updated; map tests and staged artifact budget run before push. AGENTS.md is unchanged. No private fixture/scratch search, historical Eye answer, game/Steam/login/saves, contacts/external research posting, global install, other-clone write, settings/power/event-log change, or other-process intervention. The owner 98% plus proven-equivalence gate is unchanged; no independent cipher SIGNAL or Tier2 promotion.
 
 NEXT: {nexttask}
 '''
@@ -90,7 +92,7 @@ The real-message prefix comparison remained unresolved, and the written opening 
 |---|---|---|---|---|---|
 |1195 tree|Cheap supplied openings can be enumerated as a no-hint decoder.|True prefix survives to12 and full packet decodes.|Complete reduced trees, two exposed plants and four controls.|UNCLEAR: {pilot.get('status')}; caps and beam drops do not exclude the host.|12 complete key-set controls;2 reverse;{pilot.get('plant_full_SATs')}/2 powered plants;gate {gate.get('status')}.|
 |1195 census|Whole-packet consistency refutes opening prefixes cheaply.|Resolved Eye prefix death differs from parent nulls.|Frozen exhaustive legality census against4body-wise shuffles.|UNCLEAR: {census.get('label')}; no readable text.|{json.dumps([dict(tag=c['tag'],levels=[{k:l[k] for k in ('depth','evaluated','UNSAT','SAT','CAPPED','unrun')} for l in c['levels']]) for c in census.get('cases',[])],separators=(',',':'))}|
-|1195 menu|Remaining authored G12 projections give legal Eye keys above unigram decoys.|Real SAT at least2 above decoy SAT.|Two fresh64-entry power checks;equal interleaved literal menu.|{'SIGNAL' if readable else 'NOTHING'}: {menu.get('status')};readable {readable}.|{menu.get('counts',{})};evaluated {menu.get('evaluated_each',0)} each;power {power.get('status')}.|
+|1195 menu|Remaining authored G12 projections give legal Eye keys above unigram decoys.|Real SAT at least 2 above decoy SAT.|Two fresh64-entry power checks;equal interleaved literal menu.|{'SIGNAL' if readable else 'NOTHING'}: {menu.get('status')};readable {readable}.|{menu.get('counts',{})};evaluated {menu.get('evaluated_each',0)} each;power {power.get('status')}.|
 Detailed evidence: [CRIBTREE](CRIBTREE_20261108.md).\n'''
  if '<!-- CRIBTREE1195_ROWS -->' not in body:body+=table
  ledger.write_bytes((daily+body).encode('utf8'))
@@ -103,7 +105,7 @@ Detailed evidence: [CRIBTREE](CRIBTREE_20261108.md).\n'''
 
 **{'Readable Eye text appeared.' if readable else 'No readable Eye text appeared.'}**
 
-CRIBTREE passes12complete small-puzzle prefix/key-set checks and2reversed-order checks. No-hint pilot {pilot.get('status')}; fresh gate {gate.get('status')}. Eye prefix census {census.get('label')}; literal menu {menu.get('status')}, counts {menu.get('counts',{})}. Caps remain unresolved.
+CRIBTREE passes 12 complete small-puzzle prefix/key-set checks and 2 reversed-order checks. No-hint pilot {pilot.get('status')}; fresh gate {gate.get('status')}. Eye prefix census {census.get('label')}; literal menu {menu.get('status')}, counts {menu.get('counts',{})}. Caps remain unresolved.
 
 [Report](notes/CRIBTREE_20261108.md) · [Prior NAMEFIRST](notes/NAMEFIRST_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
