@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-08T11:43:59.182590+00:00",
+  "utc": "2026-11-08T11:55:50.804606+00:00",
   "rows": [
     {
       "tag": "FI1189_R3_1800",
@@ -271,11 +271,67 @@
       "monitor_seconds": 597.4673342080205,
       "peak_rss_bytes": 12599296,
       "no_gate_credit": true
+    },
+    {
+      "tag": "fresh_03_FI_R3_1800",
+      "language": "FI",
+      "cap": 1800,
+      "r": 3,
+      "input": "generated/cr1197/inputs/packet_fresh_03_FI_R3_1800.json",
+      "answer": "generated/cr1197/answers/fresh_03_FI_R3_1800.json",
+      "fresh": {
+        "answer": {
+          "path": "generated/cr1197/answers/fresh_03_FI_R3_1800.json",
+          "bytes": 28444,
+          "sha256": "18756deb08a8014d9676929d271303876751b87293e6addbad70e6ee5f60f349"
+        },
+        "packet": {
+          "path": "generated/cr1197/inputs/packet_fresh_03_FI_R3_1800.json",
+          "bytes": 10285,
+          "sha256": "9822c9c1911ea96b5fa48c7abc495ccddadda70027e928b1944132af0da33c40"
+        },
+        "seed": 1197600003,
+        "language": "FI",
+        "r": 3
+      },
+      "result": {
+        "status": "SAT",
+        "seconds": 694.295490459,
+        "nodes": 7528566,
+        "branches": 1105,
+        "memo_hits": 0,
+        "global_settings": 6531664,
+        "relaxation_survivors": 1453174,
+        "solved_horizon": 1027,
+        "complete": true
+      },
+      "grade": {
+        "status": "SAT",
+        "correct": 1027,
+        "total": 1027,
+        "accuracy": 1.0,
+        "residuals": 0,
+        "reencryption": true,
+        "planted_reencryption": true,
+        "residual_equivalence": true,
+        "gate_success": true,
+        "unique_plaintext_claim": false,
+        "gate_credit": false
+      },
+      "resource": {
+        "path": "results/colred_1197_20261108/RESOURCE_fresh_03_FI_R3_1800.json",
+        "bytes": 695,
+        "sha256": "d98afb56a63098bcaa707e1a5d9d14ee552e465d6d85ad227db67ac76f3f9118"
+      },
+      "monitor_seconds": 694.3718045830028,
+      "peak_rss_bytes": 12599296,
+      "no_gate_credit": true
     }
   ],
   "Finnish_qualifying": [
     "FI1189_R3_3600",
-    "fresh_01_FI_R3_1800"
+    "fresh_01_FI_R3_1800",
+    "fresh_03_FI_R3_1800"
   ],
   "complete": false,
   "readable_Eye_text": false,
