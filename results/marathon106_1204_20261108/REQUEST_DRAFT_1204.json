@@ -3290,6 +3290,32 @@
       "C12": "Only after both fresh R plants cap, one fresh EN/FI C12 pair at equal1800-second caps.",
       "Eye": "Only after a fresh owner Rgate PASS and a new explicit task; pushed actual-input freeze first. No additional Eye call from the completed1204tail.",
       "cap_each": 1800,
+      "conditional_C12_seeds": [
+        1204360000,
+        1204360001
+      ],
+      "conditional_Eye_parent_seeds": [
+        1204505000,
+        1204505001,
+        1204505002,
+        1204505003
+      ],
+      "conditional_gate_null_seeds": [
+        1204450000,
+        1204450001,
+        1204450002,
+        1204450003
+      ],
+      "conditional_gate_plant_seeds": [
+        1204400000,
+        1204400001,
+        1204400002,
+        1204400003
+      ],
+      "fresh_R_seeds": [
+        1204350000,
+        1204350001
+      ],
       "fresh_languages": [
         "EN",
         "FI"
@@ -4489,6 +4515,32 @@
       "C12": "Only after both fresh R plants cap, one fresh EN/FI C12 pair at equal1800-second caps.",
       "Eye": "Only after a fresh owner Rgate PASS and a new explicit task; pushed actual-input freeze first. No additional Eye call from the completed1204tail.",
       "cap_each": 1800,
+      "conditional_C12_seeds": [
+        1204361000,
+        1204361001
+      ],
+      "conditional_Eye_parent_seeds": [
+        1204505100,
+        1204505101,
+        1204505102,
+        1204505103
+      ],
+      "conditional_gate_null_seeds": [
+        1204451000,
+        1204451001,
+        1204451002,
+        1204451003
+      ],
+      "conditional_gate_plant_seeds": [
+        1204401000,
+        1204401001,
+        1204401002,
+        1204401003
+      ],
+      "fresh_R_seeds": [
+        1204351000,
+        1204351001
+      ],
       "fresh_languages": [
         "EN",
         "FI"
@@ -5325,7 +5377,7 @@
   ],
   "primary_design_reason": "Highest replacement-source minimum bilingual joint rate among control-passing designs.",
   "queue_owner": "lane3post-jobqueue",
-  "reason": "Final unsubmitted4plant+4nullhandoff. Rpower and allcompletedcalls are attached; noownercreditfromtailandnojobsubmitted.",
+  "reason": "Final unsubmitted handoff: replacement PFXWORD7 then PFXCOUNT7, both control-passing. Fresh R pilots require a new task budget; no gate or additional Eye permission from this draft.",
   "replacement_admission": {
     "bytes": 64175,
     "path": "results/marathon106_1204_20261108/REPLACEMENT_ADMISSION1204.json",
@@ -5520,6 +5572,6 @@
     "stop_before": "2026-11-08T21:52:46+00:00",
     "utc": "2026-11-08T21:36:53.273168+00:00"
   },
-  "utc": "2026-11-08T21:44:49.488096+00:00",
+  "utc": "2026-11-08T21:46:56.996686+00:00",
   "worker_policy": "One worker while any inherited long job is running, otherwise<=2; recheck longjob_runner.shstatus before eachwave, one librarythread."
 }

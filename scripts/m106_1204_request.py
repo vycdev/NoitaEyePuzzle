@@ -23,6 +23,8 @@ def draft(reason):
     cv=read(R/'CONTROLS1204_V2.json');ready=[n for n in replacement['carried']if n in cv['passing']]
     if ready:out['design']=cfgs[ready[0]];out['controls']=pin(R/'CONTROLS1204_V2.json');out['admission']=pin(R/'REPLACEMENT_ADMISSION1204.json');out['selector']=pin(R/'SELECTOR1204_V2.json');out['primary_design_reason']='Highest replacement-source minimum bilingual joint rate among control-passing designs.'
     out['selector_execution_note']='Authenticate replacement selector/table pins; copy them into a NEW task-owned context under the expected selector filenames, as demonstrated in m106_1204_fresh_controls.py. The original frozen1204source/selector paths must never be overwritten or silently reused.'
+   for i,entry in enumerate(out['per_design_requests']):
+    entry['fresh_R_seeds']=[1204350000+1000*i,1204350001+1000*i];entry['conditional_C12_seeds']=[1204360000+1000*i,1204360001+1000*i];entry['conditional_gate_plant_seeds']=list(range(1204400000+1000*i,1204400004+1000*i));entry['conditional_gate_null_seeds']=list(range(1204450000+1000*i,1204450004+1000*i));entry['conditional_Eye_parent_seeds']=list(range(1204505000+100*i,1204505004+100*i))
  if(R/'PILOT1204.json').exists():out['pilot']=read(R/'PILOT1204.json')
  if(R/'ABSORBING_TAIL1204.json').exists():out['tail']=read(R/'ABSORBING_TAIL1204.json')
  dump('REQUEST_DRAFT_1204',out)
