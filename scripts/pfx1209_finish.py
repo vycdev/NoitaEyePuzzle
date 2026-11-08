@@ -3,7 +3,7 @@ from pfx1209_common import *
 NAMES=['PFXWORD7','PFXCOUNT7']
 def table(headers,rows):return '\n'.join(['|'+'|'.join(headers)+'|','|'+'|'.join(['---']*len(headers))+'|']+['|'+'|'.join(map(str,r))+'|'for r in rows])
 def main():
- clock('stage6_leftover_audit');clock('closeout_start');eyes=[];gates={};pilots=read(R/'PILOT1209.json');profile=read(R/'PROFILE1209.json');matched=read(R/'MATCHED1209.json');controls=read(R/'CONTROLS1209.json')
+ clock('stage6_leftover_audit');clock('closeout_start');assert read(R/'INDEPENDENT_REPLAY1209.json')['status']=='PASS';eyes=[];gates={};pilots=read(R/'PILOT1209.json');profile=read(R/'PROFILE1209.json');matched=read(R/'MATCHED1209.json');controls=read(R/'CONTROLS1209.json')
  for name in NAMES:
   p=R/f'EYE1209_{name}.json'
   if p.exists():eyes+=read(p)['rows']
@@ -80,7 +80,7 @@ Closeout checkpoint: {elapsed:.3f}awake seconds used; {unused:.3f}seconds unused
 
 Both models with completed gated Eye calls need no additional legality fit. If both full-packet searches are UNSAT, this exactly excludes those designs on this host/framing; changing a source book cannot rescue full-A27 UNSAT under those exact mechanics. Other clocks, host/framing choices and cipher families remain open. Gate success establishes conditional puzzle-decoder power, not a cipher SIGNAL. No private fixture, historical Eye answer, game/save/login/contact, external research post, installation, other-process intervention or system/power change occurred. Network writes are the authorized Git delivery only.
 
-GENERATED_MANIFEST1209 hashes retained owned bulk and records compiler/Python, dependencies, source pins and exact build/regeneration commands. REGENERATION1209 independently replays source/key seeds and structural parents without importing Eye data or launching search. REQUEST_DRAFT_1209 is unsubmitted; completed exact verdicts require no long-cap request. Artifact-budget and whitespace checks apply to every checkpoint. Lane1 receives the Tier1 rows and two-sentence summary in notes/pending/step1209_IDEAS_ROWS.md.
+GENERATED_MANIFEST1209 hashes retained owned bulk and records compiler/Python, dependencies, source pins and exact build/regeneration commands. REGENERATION1209 independently replays source/key seeds and structural parents without importing Eye data or launching search. INDEPENDENT_REPLAY1209 verifies every returned full key and diagnostic prefix with scalar literal ranks plus analytic vowel-count and word-start sums; no DFA, model transition, rank table or encoder helper is imported. It also replays all ten one-cell BOS witnesses. REQUEST_DRAFT_1209 is unsubmitted; completed exact verdicts require no long-cap request. Artifact-budget and whitespace checks apply to every checkpoint. Lane1 receives the Tier1 rows and two-sentence summary in notes/pending/step1209_IDEAS_ROWS.md.
 '''
  report += '\nNEXT: Prove a shared suffix-only exclusion for deterministic prefix-frozen seven-detent clocks on this host, using the sealed sweeps and fresh finite controls.\n'
  report += '\nOwner gate results: '+', '.join(n+' '+gates.get(n,{}).get('status','NOT_RUN')+' '+str(gates.get(n,{}).get('passed','?'))+'/4'for n in NAMES)+'.\n'
