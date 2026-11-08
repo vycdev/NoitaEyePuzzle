@@ -54,10 +54,11 @@ def finish():
  for i,x in enumerate(gate['plant_grades']):lines.append(f'|{i}|{["EN/1661","EN/120","FI/10863","FI/13662"][i]}|{x["status"]}|{x["before"]}|{x["after"]}|{x["seconds"]:.6f}|{x["selection"]["selected"]}|')
  lines+=['','|Matched null|Status|Seconds|A27v3 readable|','|---|---|---:|---|']
  for i,x in enumerate(gate['null_grades']):lines.append(f'|{i}|{x["status"]}|{x["seconds"]:.6f}|{x["readable"]}|')
- lines+=['',f'Null totals: **{gate["null_UNSAT_count"]}/4 UNSAT**, **{gate["null_readable_count"]} readable**. Frozen A27v3 rule SHA is `{RULE}`; its historical fixed training/table is unchanged and separate from S1199 calibration.','',f'Eye admission: {"one frozen R call authorized by PASS"if passed else"not authorized; Eye bytes not read"}.','', '|Input|Status|Seconds/cap|Certified full cells|Counting crossover|A27v3 readable|','|---|---|---|---:|---:|---|']
+ lines+=['',f'Null totals: **{gate["null_UNSAT_count"]}/4 UNSAT**, **{gate["null_readable_count"]} readable**. Frozen A27v3 rule SHA is `{RULE}`; its historical fixed training/table is unchanged and separate from S1199 calibration.','',f'Eye admission: {"one frozen R call authorized by PASS"if passed else"not authorized; Eye bytes not read"}.','', '|Input|Status|Seconds/cap|New full witness cells|Counting crossover|A27v3 readable|','|---|---|---|---:|---:|---|']
  for x in eye['rows']:
   certified=1027 if x['status']=='SAT'else 0
   lines.append(f'|{x["label"]}|{x["status"]}|{x["seconds"]:.6f}/{x["cap_seconds"]}|{certified}|302.028940254|{x["readable"]}|')
+ if eyeUNSAT:lines+=['','The completed Eye UNSAT result excludes this frozen M1-3 menu and framing only; M1-6 and other puzzle encoders remain open. No exact first-death cell was measured. Combining the inherited 270-cell AF witness (embedded by tau=0) with full-packet UNSAT gives the conservative first-death bracket 271–1027; the 302-cell counting crossover is separate. No Eye key or decoded text was returned.']
  if eye['rows']:lines+=['','SAT carries an independently replayed 1,027-cell full legal witness. UNSAT is a completed full-packet search; a CAPPED full search supplies no new certified prefix and remains UNKNOWN. The inherited AF 270-cell Eye witness embeds by tau=0 and remains a lower bound; no bounded search revises it. Eye-parent nulls use the exact 1196 four-cell block builder, preserving openings, E1/W1 first 49 cells, detected isomorph spans/borders, exact body histograms, strict no adjacent doubles and noncommon renaming, withat least 30 changed cells and 10,000 fixed attempts. Each built parent is seed-replayed and fully certified. All receive the same frozen Eye cap, at most 4 nulls; no additional Eye call occurs.']
  for x in eye['rows']:
   if x.get('class_texts'):
@@ -69,6 +70,12 @@ def finish():
  for x in tailrec['rows']:
   q=x['grade'];lines.append(f'|{x["wave"]}|M1-{x["r"]}|{x["language"]}|{q["status"]}|{q["before"]}→{q["after"]}|{q["seconds"]:.6f}/{x["cap_each"]}|')
  times=[x['grade']['seconds']for x in tailrec['rows']if x['grade']['status']=='SAT'];capped=sum(x['grade']['status']=='CAPPED'for x in tailrec['rows'])
+ profiles=[]
+ for x in tailrec['rows']:
+  z=read(ROOT/x['output']['path'])if x.get('output')else {}
+  profiles.append(dict(wave=x['wave'],language=x['language'],status=x['grade']['status'],**{k:z.get(k)for k in ('global_settings','branches','nodes','relaxation_survivors','memo_hits','solved_horizon')}))
+ write(R/'TAIL_PROFILE1199.json',dict(rows=profiles,posthoc_counters_only=True,no_new_fit=True))
+ if profiles:lines+=['','Tail engine counters (posthoc diagnostics): '+str(profiles)+'. These count search work, not certified prefix length.']
  if times:lines+=['',f'Observed tail SAT times: min{min(times):.6f}s, median{statistics.median(times):.6f}s, max{max(times):.6f}s; capped{capped}/{len(tailrec["rows"])}. Finite censored sample only; no population solve-time bound.']
  else:lines+=['',f'Tail has 0 SAT and {capped}capped calls; no solve-time quantile can be estimated.']
  if not passed:lines+=['','Failing plants are diagnosed in FAILURE_DIAGNOSIS1199; legal low-accuracy returns are naming ambiguities, capped plants UNKNOWN. Recommended long-job cap:7200s per call for further synthetic characterization if3600s remains censored, otherwise max(3600,2×observedmaximum) rounded upward to a full minute. This is a recommendation only; no long job was submitted.']
