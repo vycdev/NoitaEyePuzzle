@@ -1,0 +1,263 @@
+{
+  "no_gate_credit": true,
+  "no_new_Eye_call": true,
+  "no_new_R_pilot": true,
+  "passing": [
+    "PFXWORD7",
+    "PFXCOUNT7"
+  ],
+  "rows": [
+    {
+      "answer_pin": {
+        "bytes": 21232,
+        "path": "generated/m106_1204/answers/v2_control_PFXWORD7.json",
+        "sha256": "ceb807dd558c059e4bf4057b2f8ea047ae980e7af614fb3c3ae51e79a866463a"
+      },
+      "faults": [
+        {
+          "independent_proof": "Identical BOS plaintext/key maps to one site, which cannot have two glyph names.",
+          "status": "UNSAT"
+        },
+        {
+          "independent_proof": "Distinct BOS letters map to distinct sites, which cannot share a glyph under a permutation.",
+          "status": "UNSAT"
+        }
+      ],
+      "finite": {
+        "all_finite_keys_classified": true,
+        "cases": [
+          {
+            "case": 0,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 6
+          },
+          {
+            "case": 1,
+            "cells": 4,
+            "complete_keys": 36,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 34
+          },
+          {
+            "case": 2,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 6
+          },
+          {
+            "case": 3,
+            "cells": 4,
+            "complete_keys": 108,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 106
+          },
+          {
+            "case": 4,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 6
+          },
+          {
+            "case": 5,
+            "cells": 4,
+            "complete_keys": 108,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 106
+          },
+          {
+            "case": 6,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 7,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 8,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 9,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 10,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 11,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          }
+        ],
+        "injectivity_mutant_caught": true,
+        "oracle_literal_rank": true,
+        "status": "PASS",
+        "unused_naming_completions_quotiented": true
+      },
+      "fullkey": {
+        "accuracy": 1.0,
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "seconds": 0.396275292,
+        "status": "SAT",
+        "total": 1027,
+        "within_cap": true
+      },
+      "fullkey_selection": {
+        "members": [
+          {
+            "member": "identity",
+            "physical_reencryption": true,
+            "score": -13.463719068974907,
+            "scores": {
+              "EN": -14.473716083864645,
+              "FI": -13.463719068974907
+            }
+          }
+        ],
+        "selected": "identity"
+      },
+      "mutants": [
+        {
+          "body": 0,
+          "cell": 0,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 0,
+          "cell": 23,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 1,
+          "cell": 28,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 2,
+          "cell": 36,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 3,
+          "cell": 49,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 8,
+          "cell": 60,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "kind": "remove_state",
+          "status": "UNSAT"
+        },
+        {
+          "kind": "continue_after23",
+          "status": "UNSAT"
+        }
+      ],
+      "name": "PFXWORD7",
+      "reflection_audit": {
+        "body": 0,
+        "first_cell": 1,
+        "legal": false,
+        "reachable_pairs_checked": 1,
+        "reason": "Fixed numeric clock detents disagree under alphabet reflection"
+      },
+      "selector_members": [
+        "identity"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "PFXCOUNT7",
+      "original": {
+        "bytes": 6923,
+        "path": "results/marathon106_1204_20261108/CONTROLS1204.json",
+        "sha256": "5f6d84a804fbe4c2464b9cb06b206e2f76a237797333f24d432d799730c82f74"
+      },
+      "reason": "Full-A27 reflection remains invalid. Changing calibration cannot change selection from the singleton identity orbit.",
+      "reflection_audit": {
+        "body": 0,
+        "first_cell": 1,
+        "legal": false,
+        "reachable_pairs_checked": 1,
+        "reason": "Fixed numeric clock detents disagree under alphabet reflection"
+      },
+      "selector_members": [
+        "identity"
+      ],
+      "status": "PASS_REUSED_UNCHANGED_MODEL"
+    }
+  ],
+  "status": "PASS",
+  "utc": "2026-11-08T21:39:45.381982+00:00"
+}
