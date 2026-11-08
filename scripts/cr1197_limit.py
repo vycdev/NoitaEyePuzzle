@@ -28,7 +28,7 @@ def main():
     command=(cmd if a.native else [sys.executable,*cmd]) if a.mode=='libproc' else [sys.executable,__file__,'--self-child',str(a.cap),str(a.memory),selfreport,*cmd]
     lib=ctypes.CDLL('/usr/lib/libproc.dylib',use_errno=True) if a.mode=='libproc' else None
     if lib:lib.proc_pidinfo.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_uint64,ctypes.c_void_p,ctypes.c_int];lib.proc_pidinfo.restype=ctypes.c_int
-    buf=ctypes.create_string_buffer(96);tick=time.monotonic();child=subprocess.Popen(command);peak=0;faults=0;reason=None;status=None;usage=None;max_faults=0;last_errno=0;samples=0
+    buf=ctypes.create_string_buffer(96);tick=time.monotonic();child=subprocess.Popen(command);peak=0;faults=0;reason=None;status=None;usage=None;max_faults=0;last_errno=0;samples=0;peak_threads=0
     try:
         while True:
             pid,status0,ru=os.wait4(child.pid,os.WNOHANG)
@@ -37,6 +37,7 @@ def main():
                 got=lib.proc_pidinfo(child.pid,4,0,buf,96)
                 if got==96:
                     faults=0;samples+=1;rss=(ctypes.c_uint64*2).from_buffer(buf)[1];peak=max(peak,rss)
+                    peak_threads=max(peak_threads,ctypes.c_int.from_buffer(buf,84).value)
                     if rss>a.memory:reason='MEMORY'
                 else:
                     faults+=1;max_faults=max(max_faults,faults);last_errno=ctypes.get_errno()
@@ -53,7 +54,7 @@ def main():
     if selfdata:peak=max(peak,selfdata['peak_rss_bytes']);reason=reason or selfdata['reason']
     waitrss=int(usage.ru_maxrss)*(1 if sys.platform=='darwin' else 1024);peak=max(peak,waitrss)
     if peak>a.memory and reason!='MONITOR_FAULT':reason='MEMORY'
-    receipt=dict(queue_wait_seconds=queue_wait,reason=reason or ('EXIT' if child.returncode==0 else 'CHILD_ERROR'),returncode=child.returncode,seconds=time.monotonic()-tick,cap_seconds=a.cap,memory_cap_bytes=a.memory,peak_rss_bytes=peak,wait4_ru_maxrss=usage.ru_maxrss,wait4_rss_bytes=waitrss,reaped=True,successful_libproc_samples=samples,max_consecutive_faults=max_faults,last_errno=last_errno,self_report=selfdata,command=command)
+    receipt=dict(queue_wait_seconds=queue_wait,reason=reason or ('EXIT' if child.returncode==0 else 'CHILD_ERROR'),returncode=child.returncode,seconds=time.monotonic()-tick,cap_seconds=a.cap,memory_cap_bytes=a.memory,peak_rss_bytes=peak,peak_thread_count=peak_threads,wait4_ru_maxrss=usage.ru_maxrss,wait4_rss_bytes=waitrss,reaped=True,successful_libproc_samples=samples,max_consecutive_faults=max_faults,last_errno=last_errno,self_report=selfdata,command=command)
     Path(a.receipt).write_text(json.dumps(receipt,indent=2)+'\n');print('OWN_CHILD_LIMIT',json.dumps(receipt),flush=True)
     sys.exit(0 if receipt['reason']=='EXIT' else 124)
 if __name__=='__main__':main()

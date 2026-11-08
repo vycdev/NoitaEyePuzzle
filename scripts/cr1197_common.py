@@ -35,3 +35,18 @@ def clock(stage):
     print(json.dumps(row), flush=True)
     if elapsed >= 12600: raise SystemExit('3.5-hour hard limit')
     return elapsed
+
+def checkpoint(message):
+    import subprocess
+    paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('cr1197_*')]
+    paths += ['results/colred_1197_20261108']
+    paths += [p for p in ['notes/COLRED_20261108.md','notes/pending/step1197_IDEAS_ROWS.md'] if (ROOT/p).exists()]
+    subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True)
+    subprocess.run([PYTHON,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
+    subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True)
+    if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode==0:return
+    subprocess.run(['git','-c','pack.threads=1','commit','-m','COLRED1197 '+message],cwd=ROOT,check=True)
+    for _ in range(8):
+        if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT).returncode==0:return
+        subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],cwd=ROOT,check=True)
+    raise RuntimeError('Push remains rejected after 8 rebases')

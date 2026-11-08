@@ -93,6 +93,7 @@ def main_panel():
     freeze=json.loads((OUT/'PANEL_FREEZE1197.json').read_text())
     e=json.loads((OUT/'EYE_COLUMN1197.json').read_text());eye=[e['K'],*e['Kd'],e['side']['same'][0],e['side']['cross'][0],*[e['subtree'][s][0] for s in ['A_A','A_B','B_B']]]
     bank=[json.loads(x) for x in (ROOT/'results/marathon104_1193_20261108/BANK1193.jsonl').read_text().splitlines()]
+    bank=[x for x in bank if x['alphabet']=='A27']
     rows=[];cached=None;src0=src1=None;text=None
     for cell in freeze['cells']:
         cache=(cell['book'],cell['alphabet'],cell['role']=='word_list')
