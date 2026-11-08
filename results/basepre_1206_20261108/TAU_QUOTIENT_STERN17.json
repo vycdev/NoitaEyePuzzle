@@ -1,0 +1,34 @@
+{
+  "all_graphs_connected": true,
+  "all_zero_census": {
+    "bytes": 1292,
+    "path": "results/basepre_1206_20261108/QUOTIENT_STERN17.json",
+    "sha256": "7866eda72512ca0a921c8794e3c59d4b3db0d9bfd6269e41e7a147f3fbde7743"
+  },
+  "base_id": 2,
+  "failures": 0,
+  "graph_positions": 48,
+  "minimum_differing_sites_of83": 79,
+  "no_Eye_inputs": true,
+  "ordered_phase_pair_checks": 52270080,
+  "period_pair_graphs": 6,
+  "proof": "For source tau identically0, output depends on current letter and clock, never predecessor. Any alias target must have constant tau: two target tau values v,w would differ at some current site at t=Ptarget, as exhaustively checked. The48 post-BOS pre-chart ordered-row sequence then has periods Psource and Ptarget. For distinct legal periods, the finite graph with edges at those two distances is connected, forcing the row sequence constant; ordered phase0/1 differ, contradiction. Hence periods equal. At t=0 and t=P, source rows agree; a nonzero target constant tau would require its phase0 and phase1/2 ordered rows equal, also contradicted. Thus target tau is0, and the full all-zero support fingerprint census separates every remaining outer representative. This permits arbitrary common glyph and source bijections and even an assignment-dependent tau reparameterization; no period, phase-shift or mixed-tau alias is silently assumed.",
+  "raw_outer_tuples": 17423360,
+  "resource": {
+    "cap_seconds": 60,
+    "command": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bp1206/taustruct",
+      "2",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bp1206/outputs/taustruct_STERN17.json"
+    ],
+    "confirmed_ESRCH_exits": 0,
+    "monitor_faults": 0,
+    "peak_rss_bytes": 14761984,
+    "peak_threads": 1,
+    "reaped": true,
+    "reason": "EXIT",
+    "returncode": 0,
+    "seconds": 0.7938752089976333
+  },
+  "status": "PASS"
+}
