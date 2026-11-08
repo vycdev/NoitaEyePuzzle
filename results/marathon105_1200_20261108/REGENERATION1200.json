@@ -1,0 +1,33 @@
+{
+  "asset_copy_command": "mkdir -p generated/m105_1200/assets && cp generated/cr1197/assets/{null_938_943.dylib,lm27.npy,TRAIN11.txt,TRAIN84.txt} generated/m105_1200/assets/",
+  "commands": [
+    "python -B scripts/m105_1200_stage0.py # explicitly named Kalevala job copy must exist; metadata collection only",
+    "python -B scripts/m105_1200_supervisor.py # 200 production-loop exit races",
+    "python -B scripts/m105_1200_stage1.py freeze # public-book retrieval; verify source hashes",
+    "python -B scripts/m105_1200_stage1.py panel",
+    "python -B scripts/m105_1200_nonrenaming.py",
+    "python -B scripts/m105_1200_engine.py",
+    "python -B scripts/m105_1200_controls.py # current version hides plaintext in key-only positives",
+    "python -B scripts/m105_1200_pilot.py freeze",
+    "python -B scripts/m105_1200_pilot.py LETTER049",
+    "python -B scripts/m105_1200_pilot.py EDGE49_10",
+    "python -B scripts/m105_1200_pilot.py MIRROR9",
+    "python -B scripts/m105_1200_pilot.py KEYROW12",
+    "python -B scripts/m105_1200_extraaudit.py",
+    "python -B scripts/m105_1200_nonalias_proof.py",
+    "python -B scripts/m105_1200_parent.py # invented parent only",
+    "python -B scripts/m105_1200_freeze.py # creates frozen protocol; do not run over the historical freeze",
+    "M105_JOB_TEST_SUFFIX=_fresh python -B scripts/m105_1200_jobtest.py"
+  ],
+  "fresh_gate_authority": "Only the submitted job may perform fresh owner gates and conditional Eye calls; never invoke production in-step.",
+  "job_command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/m105_1200_job.py"
+  ],
+  "null_library_rebuild_command": "clang++ -O3 -std=c++17 -dynamiclib scripts/m62_null_kernel.cpp scripts/m62_null_detect.cpp -o generated/m105_1200/assets/null_938_943.dylib",
+  "platform": "macOS Apple Silicon, Python3.12, NumPy, clang++ C++17; runtime versions in ENVIRONMENT1200.",
+  "prerequisites": "Committed task scripts/receipts, plus four frozen public readability/null assets from generated/cr1197/assets. Their copied hashes are in FREEZE1200. No private fixtures or historical Eye answers.",
+  "preservation": "Fresh output namespace required: call seals intentionally refuse a different input under an existing tag. Source/asset bytes must match pins; future production job uses copied cached bytes with no network.",
+  "seeds": "Exact streams in RESERVATIONS1200, SEED_SCOPE1200, DESIGNS1200, source code and PILOT_FREEZE1200. Native reduced oracle seed1200007777. No new owner-gate inputs are generated in-step."
+}
