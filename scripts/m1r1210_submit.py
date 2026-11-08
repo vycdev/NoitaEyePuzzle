@@ -7,6 +7,7 @@ def status():
  if c and c['name']=='basepre_job_1210':x.update(status='ACCEPTED',accepted_utc=dt.datetime.fromtimestamp(c['accepted'],dt.timezone.utc).isoformat(),deadline_utc=dt.datetime.fromtimestamp(c['deadline'],dt.timezone.utc).isoformat(),name=c['name'])
  elif p.with_suffix('.json.rejected').exists()and read(p.with_suffix('.json.rejected')).get('name')=='basepre_job_1210':x.update(status='REJECTED',reason='Runner moved this request to REQUEST.json.rejected')
  else:x.update(status='PENDING',reason='Runner has not yet accepted this request; external current state retained read-only')
+ x.setdefault('checks',[]).append(dict(utc=utc(),status=x['status'],state=s,current_name=c.get('name')if c else None))
  dump('REQUEST1210',x);print(x['status'],x.get('deadline_utc',x.get('reason')),flush=True);return x
 def main():
  clock('stage1_submission');assert disk('stage1_submission');test=read(R/'basepre/JOB_TEST1210.json');assert test['status']=='PASS'and test['Eye_imports']==0
