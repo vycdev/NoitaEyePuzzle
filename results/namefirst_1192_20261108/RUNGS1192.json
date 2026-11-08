@@ -1,0 +1,101 @@
+{
+  "before_any_solver_call": true,
+  "cost_definition": "Number of distinct supplied character positions after the committed shared-opening equality geometry, not alphabet size. H supplies all27 step bits and is diagnostic only.",
+  "rows": [
+    {
+      "bodies": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "letters": 8,
+      "menu_cost": 20,
+      "rung": "C8",
+      "supplied_cells": 72,
+      "usable": true
+    },
+    {
+      "bodies": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "letters": 4,
+      "menu_cost": 6,
+      "rung": "C4",
+      "supplied_cells": 36,
+      "usable": true
+    },
+    {
+      "bodies": [
+        0,
+        1,
+        2
+      ],
+      "letters": 12,
+      "menu_cost": 12,
+      "rung": "G12",
+      "supplied_cells": 36,
+      "usable": true
+    },
+    {
+      "bodies": [
+        0,
+        1,
+        2
+      ],
+      "letters": 24,
+      "menu_cost": 24,
+      "rung": "G24",
+      "supplied_cells": 72,
+      "usable": true
+    },
+    {
+      "bodies": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "letters": 12,
+      "menu_cost": 39,
+      "rung": "C12",
+      "supplied_cells": 108,
+      "usable": true
+    },
+    {
+      "bodies": [],
+      "letters": 0,
+      "menu_cost": 0,
+      "rung": "H",
+      "supplied_cells": 0,
+      "usable": false
+    },
+    {
+      "bodies": [],
+      "letters": 0,
+      "menu_cost": 0,
+      "rung": "R",
+      "supplied_cells": 0,
+      "usable": true
+    }
+  ],
+  "selection": "Cheapest powered usable rung; R first, then cost, ties shorter per-body crib, then rung name. If none cheaper than C12, reuse unchanged1191C12gate. Same-kind cap skip: if G24 caps both skip G12; C8 caps both skip C4."
+}
