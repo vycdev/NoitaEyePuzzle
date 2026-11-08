@@ -1,0 +1,58 @@
+{
+  "additional_per_case_seconds": 240,
+  "boundary": "2026-11-08T01:28:46+00:00",
+  "controller": {
+    "bytes": 5286,
+    "path": "scripts/m103_1187_refine.py",
+    "sha256": "fca65fafdf742abc2d97ca97aa1307fb38aef6e71bde0b0ce6441a85fc74bf32"
+  },
+  "model": {
+    "bytes": 4944,
+    "path": "scripts/m103_1187_models.py",
+    "sha256": "63303d1ef069e191e3813364cd3b1f3c7e21d478bcc251a8be1d151c95247a09"
+  },
+  "name": "FERMENT25",
+  "order": "Eightiidfirst,then8openingconditioned,twoallowedslots. Probe254forstrictnegative255bar,thenfullandbisection skippingknowncaps. Originals preserved; originalcase0canbetightenedbynewexactproofs,nofreshreplicationclaim.",
+  "per_point_seconds": 60,
+  "rule": "Medianboundscomputedfromall8iideach;RIGIDiffcertifiedmedianupper<255,FLEXIBLEiffcertifiedmedianlower>=255,elseUNRESOLVED. Exactpointmedianreportedonlyifall8deathsresolved. MorethanhalfcappedpointcallsflagUNMEASURABLEseparately.",
+  "seeds": {
+    "iid": [
+      1187653000,
+      1187653001,
+      1187653002,
+      1187653003,
+      1187653004,
+      1187653005,
+      1187653006,
+      1187653007
+    ],
+    "opening": [
+      1187653100,
+      1187653101,
+      1187653102,
+      1187653103,
+      1187653104,
+      1187653105,
+      1187653106,
+      1187653107
+    ]
+  },
+  "selection": "Tightestcompleted iidbracket160..255 vs next129..513; earlierSOWfocuscompleted16casecensusbutunmeasurable. RemainingStage2A3timegoestothisoneclosestengine.",
+  "solver": [
+    {
+      "bytes": 861,
+      "path": "scripts/m103_1187_engine.py",
+      "sha256": "b106bd37ed6262d81c4201272d85f5138ee5d2195147b90d3504982bea037860"
+    },
+    {
+      "bytes": 3642,
+      "path": "scripts/m103_1187_cp.py",
+      "sha256": "ad4353836cb7bae01d40a66b7ab7df81be9d9de6c3d277cc48feded0ba10dca0"
+    },
+    {
+      "bytes": 4943,
+      "path": "scripts/m103_1187_native.cpp",
+      "sha256": "d448854dcb8f522a3c423a3018fd6037effc6edc14ae75d58b504a86e868d1c1"
+    }
+  ]
+}
