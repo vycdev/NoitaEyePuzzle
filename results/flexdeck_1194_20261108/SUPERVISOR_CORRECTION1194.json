@@ -1,0 +1,168 @@
+{
+  "cause": "Popen.kill invokes _internal_poll, which may reap an already-exited child; the subsequent explicit wait4 then raisesECHILD. Both native solvers wrote CAPPED at1800s. One supervisor exited without its resource receipt.",
+  "fix": "Signal only the owned PID with os.kill(SIGKILL), then use wait4 as sole reaper. A failed libproc sample immediately checks wait4 before counting a live-child monitor failure. Same numerical solver, inputs,1800s cap,6GiB limit and one library thread.",
+  "new_code": {
+    "bytes": 4678,
+    "path": "scripts/fd1194_limit_v2.py",
+    "sha256": "f83c551168a6b9114748980d08b3ded0e831ebc7e09143e5c12489ba91de0974"
+  },
+  "old_code": {
+    "bytes": 4302,
+    "path": "scripts/fd1194_limit.py",
+    "sha256": "f4b17b19b4073300cb75d21a66a63d565e5f30b88a7c093a6b8e9a13d16f7d12"
+  },
+  "preservation": "All original code, input/output bytes, logs, freezes and owner-gate grades remain unchanged; no first-host solve is rerun.",
+  "resource_limit": "Original first-host case0 peakRSS/wait4 usage is UNKNOWN; no reconstruction is presented as a measured resource receipt. Missing-child evidence is the original ECHILD traceback after Popen.kill.",
+  "status": "PASS",
+  "stdlib_evidence": {
+    "bytes": 1616,
+    "path": "generated/fd1194/outputs/Popen_send_signal_evidence.txt",
+    "sha256": "4d9a77155fddf56437eaf76ba686ff074d32045519ee3f36b1629d36ea765212"
+  },
+  "tests": [
+    {
+      "monitor": {
+        "bytes": 540,
+        "path": "generated/fd1194/logs/supervisor_v2_test0.monitor.json",
+        "sha256": "44ca15f444c67c49b27e46d484d9fd742a762716b3af0f6b1bb6e71d61d95c34"
+      },
+      "reason": "EXIT"
+    },
+    {
+      "monitor": {
+        "bytes": 545,
+        "path": "generated/fd1194/logs/supervisor_v2_test1.monitor.json",
+        "sha256": "51dae78936e6d0f02f097ddcdc075bdf8d0c1a47f548e0a5c4fbe357e6468051"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 541,
+        "path": "generated/fd1194/logs/supervisor_v2_test2.monitor.json",
+        "sha256": "537e611eac00d8d33bfa250daee8d2adfc870e3c14c443483d5a177578663954"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 540,
+        "path": "generated/fd1194/logs/supervisor_v2_test3.monitor.json",
+        "sha256": "849903361edb42f0f4d25082221908ed81a8344adb5f70b85a82fc30eda0c330"
+      },
+      "reason": "EXIT"
+    },
+    {
+      "monitor": {
+        "bytes": 544,
+        "path": "generated/fd1194/logs/supervisor_v2_test4.monitor.json",
+        "sha256": "dd2f94c905540386359f863f284d9f458b06e79819b1506a45d029dd3d882f14"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 542,
+        "path": "generated/fd1194/logs/supervisor_v2_test5.monitor.json",
+        "sha256": "555cb83e4b5ad49d80302a06b3947b458c4cebdccc0c92719b4d4d0436147be1"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 539,
+        "path": "generated/fd1194/logs/supervisor_v2_test6.monitor.json",
+        "sha256": "8267a37cc8313e89cb4bd95293ae8b0604fdae836d926c02274d88caac41667b"
+      },
+      "reason": "EXIT"
+    },
+    {
+      "monitor": {
+        "bytes": 545,
+        "path": "generated/fd1194/logs/supervisor_v2_test7.monitor.json",
+        "sha256": "22c494163e4fb4278c729b7e709575a848931c4c502cf42b36518f60c08e42ee"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 543,
+        "path": "generated/fd1194/logs/supervisor_v2_test8.monitor.json",
+        "sha256": "9277664ca2572b81f4186f741cb66bf0f6df1b26cb232292329fe1ff377af131"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 539,
+        "path": "generated/fd1194/logs/supervisor_v2_test9.monitor.json",
+        "sha256": "a1aae21ce68e6245d614a1703d9774fd2bcd1043e45b3444669d097a44686c94"
+      },
+      "reason": "EXIT"
+    },
+    {
+      "monitor": {
+        "bytes": 544,
+        "path": "generated/fd1194/logs/supervisor_v2_test10.monitor.json",
+        "sha256": "61be62cd121b6ef590b0d96806883624f959e5443c44f35dcd14a7cea924a32b"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 543,
+        "path": "generated/fd1194/logs/supervisor_v2_test11.monitor.json",
+        "sha256": "779ee4064ee84e45a83430fcb2a72b70598f09db9258a7fb35d77d3f43cfed73"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 539,
+        "path": "generated/fd1194/logs/supervisor_v2_test12.monitor.json",
+        "sha256": "497d3330591dbdc10d76367021aa526a64282554597a0f82a4b47ef671d8024f"
+      },
+      "reason": "EXIT"
+    },
+    {
+      "monitor": {
+        "bytes": 545,
+        "path": "generated/fd1194/logs/supervisor_v2_test13.monitor.json",
+        "sha256": "29da81725cd517da29dd419f98c3794b9910dfccb158f34c210615aa421ae3b8"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 542,
+        "path": "generated/fd1194/logs/supervisor_v2_test14.monitor.json",
+        "sha256": "1c399e52cb84241b5d1c16cb97d2a08711e05d2ad649ab8c3e92a83a9b31de9e"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 540,
+        "path": "generated/fd1194/logs/supervisor_v2_test15.monitor.json",
+        "sha256": "a5ae790f2c411f1443df8cb7486927b8d791f2d6a75675daf38d8337ff8d7d63"
+      },
+      "reason": "EXIT"
+    },
+    {
+      "monitor": {
+        "bytes": 545,
+        "path": "generated/fd1194/logs/supervisor_v2_test16.monitor.json",
+        "sha256": "223ed0b8dcf94f167c59ccc2320098fb0d440d21d2108e9831f2fade2017d583"
+      },
+      "reason": "TIME"
+    },
+    {
+      "monitor": {
+        "bytes": 542,
+        "path": "generated/fd1194/logs/supervisor_v2_test17.monitor.json",
+        "sha256": "f30b2f082923159c419cd9b56fb27d4250c9290c102f092c6c85ec4f1d8302ab"
+      },
+      "reason": "TIME"
+    }
+  ]
+}
