@@ -52,7 +52,7 @@ The dominant measured cost is DFA propagation while the chronological frontier i
 
 '''+table(['Rung','Language','Status','Seconds','AF tuples','Certified depth','Propagation share'],prows)+'''
 
-Engine P forms necessary inverse-naming domains for every frozen suffix context and legal body offset, unions alternatives, propagates shared domains and identical reset24-cell prefixes, and rejects impossible alternatives before the original exact DFA DFS. Seven-bit permutation-image lookup tables avoid repeated letter-table construction. Exact AF site-set equality caches rejections only: accepted sets retain every named AF tuple, because vowel/word-initial classes are not invariant under arbitrary letter transport. The DFA still enforces the exact first24-cell counting law, all body resets/charts/offsets, reusable names and complete physical replay. Unsupported state tables fall back to the original engine. The proof and cache scope are in SOUNDNESS1209.md.
+Engine P forms necessary inverse-naming domains for every frozen suffix context and legal body offset, unions alternatives, propagates shared domains and identical reset24-cell prefixes, and rejects impossible alternatives before the original exact DFA DFS. Seven-bit permutation-image lookup tables, adapted from the read-only pushed BASEPRE1206 fast3 implementation, avoid repeated letter-table construction; DEPENDENCIES1209 pins that reference. Exact AF site-set equality caches rejections only: accepted sets retain every named AF tuple, because vowel/word-initial classes are not invariant under arbitrary letter transport. The DFA still enforces the exact first24-cell counting law, all body resets/charts/offsets, reusable names and complete physical replay. Unsupported state tables fall back to the original engine. The proof and cache scope are in SOUNDNESS1209.md.
 
 '''+table(['Design','Complete reduced sets','Cross49 sets','Normalized keys','Supplied-key correct','Seconds'],crows)+'''
 
@@ -82,6 +82,7 @@ Both models with completed gated Eye calls need no additional legality fit. If b
 
 GENERATED_MANIFEST1209 hashes retained owned bulk and records compiler/Python, dependencies, source pins and exact build/regeneration commands. REGENERATION1209 independently replays source/key seeds and structural parents without importing Eye data or launching search. REQUEST_DRAFT_1209 is unsubmitted; completed exact verdicts require no long-cap request. Artifact-budget and whitespace checks apply to every checkpoint. Lane1 receives the Tier1 rows and two-sentence summary in notes/pending/step1209_IDEAS_ROWS.md.
 '''
+ report += '\nNEXT: Prove a shared suffix-only exclusion for deterministic prefix-frozen seven-detent clocks on this host, using the sealed sweeps and fresh finite controls.\n'
  report += '\nOwner gate results: '+', '.join(n+' '+gates.get(n,{}).get('status','NOT_RUN')+' '+str(gates.get(n,{}).get('passed','?'))+'/4'for n in NAMES)+'.\n'
  (ROOT/'notes/PFXSPLIT_20261108.md').write_text(report)
  summaries=[]
