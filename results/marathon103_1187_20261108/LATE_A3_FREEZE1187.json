@@ -1,0 +1,21 @@
+{
+  "before_calls": true,
+  "calls_per_case": 2,
+  "cap_rule": "Largest of180/120/60that fits before the four-minute reserve,16-second start margin and15-second freeze/push allowance;chosen once before calls,shared by every case.",
+  "closing_reserve_seconds": 240,
+  "code": {
+    "bytes": 4560,
+    "path": "scripts/m103_1187_late_refine.py",
+    "sha256": "1daa6aeb17f9bd0252240243142384553e61e514f9511f81e259e5cd9fedb786"
+  },
+  "end": "2026-11-08T03:21:46+00:00",
+  "name": "SOW15",
+  "point_seconds": 120,
+  "prior": {
+    "bytes": 50956,
+    "path": "results/marathon103_1187_20261108/NEXT_DESIGN1187.json",
+    "sha256": "c47d774feaa280db250ef66734d37c7c2f8a9e20cecdc93e6ae2841bde0a485c"
+  },
+  "selection": "First establish98-cell positive power if still unresolved; then try254 or the interval midpoint. At most two equal-cap offers per unresolved case in original cohort order; stop a case on CAP. Unstarted cases retain old bounds. No Eye reads.",
+  "source": "Same previously frozen synthetic cohort; exposed proof continuation, not fresh plants or a recovery gate."
+}
