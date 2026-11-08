@@ -1,0 +1,113 @@
+{
+  "all_worst_case_seconds": 2520,
+  "before_exposure": true,
+  "binary": {
+    "bytes": 100160,
+    "path": "generated/pp1191/pp1191_solver",
+    "sha256": "be46c6d9ae32051835e710b943aa6a7460d0b2ef2c4b4e4c7d646bffc284e74f"
+  },
+  "cap": 60,
+  "code": [
+    {
+      "bytes": 2094,
+      "path": "scripts/pp1191_anchors.py",
+      "sha256": "c2beb1f87ca487a09b0b22b4845cdebb9f65c669dd5304b1946eee2542caf680"
+    },
+    {
+      "bytes": 5912,
+      "path": "scripts/pp1191_build.py",
+      "sha256": "412802f1bebec979d6dfe94c547e295b35ac044cfa42bd72516b5faeb83961d9"
+    },
+    {
+      "bytes": 9637,
+      "path": "scripts/pp1191_common.py",
+      "sha256": "ece6033424d05dcc411a1eafa84ebcf85e811efbd276d12cd2ef81e7aaacf154"
+    },
+    {
+      "bytes": 3582,
+      "path": "scripts/pp1191_control_finish.py",
+      "sha256": "42fd3c8d99065d533cc57085c4ddc766ec7512e2c526f0770790401531a7016e"
+    },
+    {
+      "bytes": 4185,
+      "path": "scripts/pp1191_controls.py",
+      "sha256": "8da41c1353b08c2663c438179645f5a93c2252c3df9322077cfaabddf90eb93e"
+    },
+    {
+      "bytes": 5237,
+      "path": "scripts/pp1191_cpsat.py",
+      "sha256": "91953674bf7cd85d31046f3c045ae13596defc61568649a53a48e44658e9021b"
+    },
+    {
+      "bytes": 1415,
+      "path": "scripts/pp1191_driver.py",
+      "sha256": "7a83ff5b7cbe9220c6d109d5a8eabefe10aed39823bf6b6ae4bb328203fb19f6"
+    },
+    {
+      "bytes": 1138,
+      "path": "scripts/pp1191_gatebuild.py",
+      "sha256": "6bbc10f0b342cf0932bd9148cbf594a9aea11e697b6c8a4718e66065d981ede5"
+    },
+    {
+      "bytes": 3097,
+      "path": "scripts/pp1191_null.py",
+      "sha256": "0d2d48fd56d5d1306e7fc6e0610eae805e187729faabd14b00a641a77c5d8299"
+    },
+    {
+      "bytes": 2256,
+      "path": "scripts/pp1191_prefilter.py",
+      "sha256": "d566639b165d2d884d9f8fe7c31e1da21b25dd29b1a1a5610e3c5d6c7b893e58"
+    },
+    {
+      "bytes": 1099,
+      "path": "scripts/pp1191_readability.py",
+      "sha256": "e987f0ea5584e75cfe2d32da1cbd0ee2185d61f217983d9c6b95e0cae4e46bb4"
+    },
+    {
+      "bytes": 18272,
+      "path": "scripts/pp1191_solver.cpp",
+      "sha256": "3166010baf40b216ad97cb95c07765a53ce2b69c2a336100d126616500a74073"
+    },
+    {
+      "bytes": 1906,
+      "path": "scripts/pp1191_source.py",
+      "sha256": "24fc70735040b0b422cc9140444ae26e972fd622d89ef4a51ad814ad40408c9c"
+    },
+    {
+      "bytes": 5125,
+      "path": "scripts/pp1191_stage0.py",
+      "sha256": "a3c9078125aa134e02a566e0771f37a34921e961088bb33e1804826699b0c15c"
+    },
+    {
+      "bytes": 4534,
+      "path": "scripts/pp1191_stage2.py",
+      "sha256": "d879733a047d41bfff48f6e0e069a5cb4984b3cf9484f8ba8e1fdde8c1673260"
+    },
+    {
+      "bytes": 4362,
+      "path": "scripts/pp1191_stage3.py",
+      "sha256": "d271216c8abaa4dd9afaae663206a9f2b71c5415c7c9623f8b93a6e80b027517"
+    }
+  ],
+  "dropped_engines": {
+    "B": "DROPPED_FAILED_CONTROL"
+  },
+  "engines": [
+    "A"
+  ],
+  "ladder_cap": 600,
+  "ladder_worst_case_seconds": 2400,
+  "no_language_score": true,
+  "other_R_if_wall_cap": 600,
+  "other_R_rows": 0,
+  "plant": 0,
+  "rows": 2,
+  "rule": "An encoding with a SAT solve is selected first. Otherwise select the maximum singleton_cells across its two capped pilot outputs; ties A. If both solve, use singleton count then A.",
+  "rungs": [
+    "C12",
+    "R"
+  ],
+  "selected_ladder_rows": 4,
+  "singletons": "A: last completed consistent all-cell scan on a visited branch. B: returned tightened pair domains (presolve/root at cap). These are solver-state diagnostics, not recovered characters or a comparable completeness measure; the specified choice uses each exposed value without answer tuning.",
+  "worst_case_seconds": 120
+}

@@ -1,0 +1,194 @@
+{
+  "rows": [
+    {
+      "case": 0,
+      "engine": "A",
+      "result": {
+        "deepest_body_positions": [
+          49,
+          49,
+          49,
+          49,
+          49,
+          49,
+          49,
+          49,
+          49,
+          49,
+          53,
+          68,
+          52,
+          87,
+          74,
+          69,
+          70,
+          64
+        ],
+        "exact_reencryption": true,
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "grade": {
+          "correct": 1027,
+          "exact": true,
+          "exact_reencryption": true,
+          "residual_equivalence_certified": true,
+          "success": true
+        },
+        "hall_calls": 4079,
+        "hybrid_buckets": 0,
+        "hybrid_capped_buckets": 0,
+        "independent_reencryption": true,
+        "invalid_leaf_namings": 0,
+        "join_checks": 18,
+        "join_rejections": 0,
+        "lookahead_nodes": 1009,
+        "max_depth": 1027,
+        "max_h_fixed": 25,
+        "max_singleton_cells": 1027,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 60.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/pp1191_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/inputs/pilot_A_C12.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/outputs/pilot_A_C12.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 636,
+            "path": "generated/pp1191/logs/pilot_A_C12_0.log",
+            "sha256": "28e8fd1f73d285588ad6dda052af9493d897a13006190afd6c7e01b825e0d23c"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 32817152,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 6.414766875037458,
+          "self_report": null,
+          "successful_libproc_samples": 17,
+          "supervisor_returncode": 0,
+          "tag": "pilot_A_C12",
+          "wait4_rss_bytes": 3112960,
+          "wait4_ru_maxrss": 3112960
+        },
+        "nodes": 1029,
+        "output": {
+          "bytes": 3670,
+          "path": "generated/pp1191/outputs/pilot_A_C12.json",
+          "sha256": "3cf221065db6b9009c1d478fbf6b48bc259bfc09bc4ca69dcaf6d50aa62d150b"
+        },
+        "phase_calls": 2042,
+        "phase_cells": 2097134,
+        "phase_rounds": 2042,
+        "phase_seconds": 5.71565013299999,
+        "root_singleton_cells": 9,
+        "seconds": 5.756519709,
+        "singleton_cells": 1027,
+        "solved_horizon": 1027,
+        "status": "SAT",
+        "trace": []
+      },
+      "rung": "C12"
+    },
+    {
+      "case": 0,
+      "engine": "A",
+      "result": {
+        "deepest_body_positions": [
+          13,
+          13,
+          13,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          8,
+          2,
+          12,
+          5,
+          0,
+          25,
+          10
+        ],
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "grade": {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false
+        },
+        "hall_calls": 8033,
+        "hybrid_buckets": 0,
+        "hybrid_capped_buckets": 0,
+        "invalid_leaf_namings": 0,
+        "join_checks": 0,
+        "join_rejections": 0,
+        "lookahead_nodes": 887,
+        "max_depth": 119,
+        "max_h_fixed": 6,
+        "max_singleton_cells": 32,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 60.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/pp1191_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/inputs/pilot_A_R.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/outputs/pilot_A_R.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 632,
+            "path": "generated/pp1191/logs/pilot_A_R_0.log",
+            "sha256": "79f63c57583e2b06df1b8eb9d08d57f53d40975a6704b3daa41cf5d5514e78c2"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 3997696,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 58.78227120800875,
+          "self_report": null,
+          "successful_libproc_samples": 151,
+          "supervisor_returncode": 0,
+          "tag": "pilot_A_R",
+          "wait4_rss_bytes": 3997696,
+          "wait4_ru_maxrss": 3997696
+        },
+        "nodes": 689,
+        "output": {
+          "bytes": 560,
+          "path": "generated/pp1191/outputs/pilot_A_R.json",
+          "sha256": "eb7377ff5ba24cfbf1a15bb51dd1e6572a18c6014c6263841645bf336664829c"
+        },
+        "phase_calls": 6457,
+        "phase_cells": 6285816,
+        "phase_rounds": 6513,
+        "phase_seconds": 51.50304156,
+        "root_singleton_cells": 0,
+        "seconds": 58.004657625,
+        "singleton_cells": 4,
+        "solved_horizon": 0,
+        "status": "CAPPED",
+        "trace": []
+      },
+      "rung": "R"
+    }
+  ]
+}
