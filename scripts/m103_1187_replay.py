@@ -24,7 +24,7 @@ def main():
    for w in x['result'].get('witnesses',[]):check(x['name'],w['key'],w['plaintext'],x['ciphertext'],p.relative_to(ROOT))
   elif p.name.endswith('_witness.json') and all(k in x for k in ('key','plaintext','ciphertext')):
    # Exact descriptor comes from its pinned input counterpart.
-   stem=p.name[:-len('_witness.json')];spec=read(G/f'inputs/{stem}.json');name=next(n for n in read(R/'PROPOSALS_FINAL1187.json') if stem.startswith('a3_'+n['name']+'_'))['name'];check(name,x['key'],x['plaintext'],x['ciphertext'],p.relative_to(ROOT))
+   stem=p.name[:-len('_witness.json')];spec=read(G/f'inputs/{stem}.json');name=x.get('name') or next(n for n in read(R/'PROPOSALS_FINAL1187.json') if stem.startswith('a3_'+n['name']+'_'))['name'];check(name,x['key'],x['plaintext'],x['ciphertext'],p.relative_to(ROOT))
   elif 'witnesses' in x and x['witnesses']:
    candidates=[G/f'inputs/{p.stem}.json',G/f'inputs/{p.stem}_solve.json']
    ip=next((q for q in candidates if q.exists()),None)
