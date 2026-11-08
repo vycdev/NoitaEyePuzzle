@@ -50,4 +50,28 @@ def keys():
   if z.get('null_detector'):assert pin(z['null_detector']['path'])==z['null_detector']
  write(R/'REPLAY1192.json',dict(status='PASS',full_keys=full,prefix_keys=partial,enumerated_keys=enum,emitted_cells=cells,rows=rows,historical_and_frozen_pins_match=True,physical_rule='Direct digit-sum rank, literal exponent/body chart, public overwrite and letter-step arithmetic; no production solver/helper used.'))
 
-if __name__=='__main__':keys()
+def certificates():
+ old=read(ROOT/'results/phaseprop_1191_20261108/DECODER_FREEZE1191.json')
+ assert pin(old['binary']['path'])==old['binary']
+ for ent in old['code']:
+  if Path(ent['path']).name in ('pp1191_solver.cpp','pp1191_driver.py','pp1191_common.py','lp1180_model.py','m101_1175_models.py','m97_1149_models.py'):assert pin(ent['path'])==ent
+ assert old['model']==host('LP')
+ for b in read(R/'SOURCES1192.json')['books']:
+  for k in ('raw','normalized'):assert pin(b[k]['path'])==b[k]
+ pairs=[]
+ gate=read(R/'OWNER_GATE1192.json')
+ if gate['status']=='PASS':
+  pp=read(R/'GATE_INPUT_SEAL1192.json')['rows']
+  for v in gate['rows']:
+   if v['kind']=='plant' and v['result']['status']=='SAT':pairs.append(dict(kind='gate',case=v['case'],planted=pp[v['case']]['packet']['answer'],recovered=v['result']['output']))
+ if (R/'MENU_POWER1192.json').exists():
+  inp=read(R/'MENU_POWER_INPUT_SEAL1192.json');labels=read(ROOT/inp['labels']['path'])['labels']
+  for v in read(R/'MENU_POWER1192.json')['rows']:
+   if v['true_status']=='SAT':pairs.append(dict(kind='menu_power',case=v['case'],planted=labels[v['case']]['answer'],recovered=v['true_output']))
+ for v in pairs:
+  assert pin(v['planted']['path'])==v['planted'];assert pin(v['recovered']['path'])==v['recovered'];a=read(ROOT/v['planted']['path']);o=read(ROOT/v['recovered']['path']);ct=a['ciphertext']
+  physical(a['model'],ct,a['sigma'],a['h'],a['plaintext']);physical(a['model'],ct,o['sigma'],o['h'],o['plaintext'])
+  correct=sum(x==y for x,y in zip(sum(a['plaintext'],[]),sum(o['plaintext'],[])));v.update(correct=correct,residuals=1027-correct,both_legal_keys=True,independent_full_ciphertext_equivalence=True,ciphertext_sha256=hashlib.sha256(json.dumps(ct,separators=(',',':')).encode()).hexdigest())
+ write(R/'PAIRED_EQUIVALENCE1192.json',dict(status='PASS',pairs=pairs,method='Both legal keys independently decode the identical full ciphertext through literal physical charts, certifying exact re-encryption and every residual. This is an explicit same-ciphertext equivalence certificate, not an exhaustive class count.',original1191_engine_and_model_match=True,fresh_source_pins_match=True))
+if __name__=='__main__':
+ keys();certificates()
