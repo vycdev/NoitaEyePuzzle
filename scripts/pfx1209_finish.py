@@ -11,6 +11,10 @@ def main():
   if p.exists():gates[name]=read(p)
  lp=R/'EYE_LEGALITY1209.json'
  if lp.exists()and read(lp).get('rows'):eyes+=read(lp)['rows']
+ derived=[]
+ for x in eyes:
+  raw=read(G/f'outputs/{x["tag"]}.json');derived.append(dict(tag=x['tag'],status=raw['status'],global_settings=raw['global_settings'],branches=raw['branches'],frozen=raw.get('frozen'),every_AF_rejected_by_necessary_filter=raw.get('frozen',{}).get('reject',0)+raw.get('frozen',{}).get('cached_reject',0)==raw['global_settings'],raw=pin(G/f'outputs/{x["tag"]}.json')))
+ dump('DERIVED_SWEEPS1209',dict(utc=utc(),rows=derived,no_additional_solver_calls=True,scope='Both admitted clocks share this necessary frozen-suffix relaxation. No broader family exclusion is asserted without an independently specified superfamily control.'))
  dump('EYE1209',dict(utc=utc(),rows=eyes,readable_Eye=any(x.get('readable')and'_parent'not in x['tag']for x in eyes),one_frozen_R_call_per_PASS=True))
  missing=[n for n in NAMES if not any(x['tag']=='Eye_'+n for x in eyes)]
  if not missing:dump('EYE_LEGALITY1209',dict(utc=utc(),status='NOT_NEEDED',reason='Both designs already received their single gated frozen full-packet R call; no extra Eye fit is authorized or needed.',additional_Eye_calls=0))
@@ -43,7 +47,7 @@ Start:2026-11-08T21:53:32Z. Hard measured-awake budget:14,400seconds. UTC elapse
 
 PINS1209 authenticates the1204 engine/model, exposed sealed R and C12 inputs/outputs, controls and replacement reservations. The full origin reservation audit includes1206 and1208. It found PG78342 and PG78000 in older1021 candidate reservations. The exposed PG78342 panel is excluded from1209 roles; gate PG78000 is replaced by the reserved spare PG3207. Pilot books are PG2641/RB:tiibetissa; gate books PG25344/PG3207 and RB:gronlannin/RB:pimejapakk; calibration PG3268/RB:pohamerika; the remaining spare is RB:djviipurin. Historical1204 reservations and results remain unchanged. An origin refresh before pilot plants found no unresolved collisions. This is work-level, role-disjoint source validation, conditional on the inherited segmented word-boundary/tree/mask/copy source law, including Finnish OCR spelling.
 
-The dominant measured cost is DFA propagation while the chronological frontier is before cell24:299.7–299.9seconds out of300seconds. Both old R calls reach depth1; neither has a Hall rejection. The engine repeatedly performs full future DFA propagation inside offset choices before ruling out very few outer AF tuples. A one-cell BOS witness independently certifies the depth1 lower bound; it is not a maximum legal horizon. C12 is a separate exposed supplied-prefix rung and earns no R gate credit.
+The dominant measured cost is DFA propagation while the chronological frontier is before cell24:299.7–299.9seconds out of300seconds. Both old R calls reach depth1; neither has a Hall rejection. The engine repeatedly performs full future DFA propagation inside offset choices before ruling out very few outer AF tuples. The models have32.639482 mechanical and413.899301 naming bits:6,533,760 outer AF tuples times1,024 body-offset tuples, plus83! shared names. Weak unions over possible prefix states admit almost every glyph site, so this small paid key count did not translate into useful pruning. C12 instead makes those unary domains strong enough to reject millions of tuples cheaply. A one-cell BOS witness independently certifies the depth1 lower bound; it is not a maximum legal horizon. C12 is a separate exposed supplied-prefix rung and earns no R gate credit.
 
 '''+table(['Rung','Language','Status','Seconds','AF tuples','Certified depth','Propagation share'],prows)+'''
 
@@ -67,7 +71,7 @@ Each design has its own pushed gate/decoder freeze, four fresh plants(2EN+2FI), 
 
 FREEZE1209 and each per-design Eye freeze are pushed before actual input access; the exact packet hash, order E1/W1/E2/W2/E3/W3/E4/W4/E5, nine independent resets, A27, free shared83-glyph naming, period/rank/AF menus, public frozen detents and post49charts/alignments are pinned. All previously published all-nine openings/mask/copied spans/profile summaries and the old1204 capped legality exposure are acknowledged; nothing is held-out Eye evidence. Each PASS authorizes exactly one frozen full-packet R call at3600seconds and four fresh structural parents at equal caps. All first49 blocks, opening forks, detected isomorphs/borders and per-body histograms are locked; at least30cells change, and the no-double rule is retained. Returned keys and diagnostic prefixes are physically replayed. A27v3 is report-only.
 
-The whole-packet R call uses the same search as the fresh gates. No extra prefix-fitting pass is run. First-death brackets use an exported physical prefix, or an independently replayed one-cell BOS witness, as their lower bound. A complete full-packet UNSAT gives an upper bound of1027;1028 is the no-demonstrated-death sentinel for a cap or full SAT. Broad brackets are not claimed as exact first-death cells.
+The whole-packet R call uses the same search as the fresh gates. No extra prefix-fitting pass is run. First-death brackets use an exported physical prefix, or an independently replayed one-cell BOS witness, as their lower bound. A complete full-packet UNSAT gives an upper bound of1027;1028 is the no-demonstrated-death sentinel for a cap or full SAT. Broad brackets are not claimed as exact first-death cells. DERIVED_SWEEPS1209 records whether every outer AF tuple was rejected by the necessary frozen-suffix filter before any DFA branch. The designs share that relaxation, so matching rejection verdicts are linked evidence rather than independent structural findings; no broader superfamily exclusion is asserted here.
 
 '''+table(['Design','Packet','Status','Seconds','AF tuples','First-death bracket','Readable'],er)+f'''
 
@@ -82,7 +86,7 @@ GENERATED_MANIFEST1209 hashes retained owned bulk and records compiler/Python, d
  summaries=[]
  for n in NAMES:
   gate=gates.get(n,{});eye=next((x for x in eyes if x['tag']=='Eye_'+n),{});summaries.append(f"|1209 {n}|Tier1|Sound frozen-suffix exact puzzle decoder; fresh pilot2/2exact, gate{gate.get('passed','?')}/4; Eye{eye.get('status','NOT_RUN')}|No readable text; scoped to AF/Prouhet host/A27/reset framing|[report](../PFXSPLIT_20261108.md)|")
- pending='''The frozen-prefix decoder recovered all four fresh pilot texts exactly and passed both fresh recovery gates; the Eye results are recorded in the linked report. No readable Eye text appeared, and the conclusions apply only to these two clocks on their frozen host and framing.
+ pending='''The faster decoder recovered every fresh pilot message exactly and passed both fresh validation rounds; the Eye results are recorded in the linked report. No readable Eye text appeared, and the exclusions apply only to these two clock rules with their fixed alphabet and message format.
 
 |Task|Tier|Result|Scope|Evidence|
 |---|---|---|---|---|
