@@ -47,7 +47,9 @@ def main():
     speedtext=' / '.join(f'{v:.3f}x'for v in speed.get('ratios',[]))
     pilots=[maybe(f'PILOT_{h}1208.json')for h in ('M1-6','CARRY','A30')if(R/f'PILOT_{h}1208.json').exists()]
     pilotbrief='; '.join(f'{p["host"]}: {p["status"]}, plant correct counts {[g.get("correct")for g in p.get("grades",[])]}, null {p.get("null",{}).get("status")}'for p in pilots)or'No complete pilot.'
-    next_task=('Run the frozen A30 S2 power pilot on fresh EN/FI plants and its structural null before considering a fresh owner gate.'
+    next_task=('Run the frozen CARRY four-plant/four-null owner gate from REQUEST_DRAFT_1208, allowing the single frozen Eye branch only after PASS and a pushed FREEZE1208.'
+               if(R/'REQUEST_DRAFT_1208.json').exists()
+               else 'Run the frozen A30 S2 power pilot on fresh EN/FI plants and its structural null before considering a fresh owner gate.'
                if pilotdata.get('status')=='NOT_RUN_TIME_LIMIT'and pilotdata.get('host')=='A30'
                else 'Complete the remaining frozen1800second S2 tail calls on the already sealed1208 inputs.'
                if taildata.get('unrun')
@@ -109,14 +111,24 @@ No private fixture, historical Eye-answer content, game/save/account/login, exte
 NEXT: {next_task}
 '''
     (ROOT/'notes/SKELR3_20261108.md').write_text(report)
+    (ROOT/'README.md').write_text('''# Noita Eye Messages
+
+**No readable Eye text appeared.** SKELR3 reclaimed 12.51 GiB and verified the frozen letter-free comparison. With S2, the fresh CARRY pilot recovered 1,027/1,027 English and 1,026/1,027 Finnish characters; both legally re-encrypt exactly, and the matched null was UNSAT. CARRY is POWERED. Its fresh owner gate is deferred for the full frozen budget, with a tested unsubmitted request; no Eye bytes were read.
+
+[SKELR3](notes/SKELR3_20261108.md) · [Frozen request](notes/REQUEST_DRAFT_1208.md) · [HOSTVAR](notes/HOSTVAR_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+
+Earlier HOSTVAR backward traversal passed its own 4/4 recovery gate and its single frozen Eye run was UNSAT in 315.31 seconds. The 1199 baseline exclusion requires A27, phase zero, memory reset at every body start, left-to-right reading and framed order E1,W1,E2,W2,E3,W3,E4,W4,E5; the backward-traversal exclusion has its own scope.
+
+NEXT: Run the frozen CARRY four-plant/four-null owner gate from REQUEST_DRAFT_1208, permitting the single frozen Eye branch only after PASS and pushed FREEZE1208.
+''')
     summary=f'''<!-- BEGIN_DAILY_STEP1208 -->
 ## Daily summary — November 8, 2026, step 1208
 
 We recovered {diskdata['deleted_allocated_bytes']/1024**3:.2f} GiB of disk space by checking and deleting individual old search-output files while keeping reusable inputs.
-We verified the saved puzzle program and practice inputs before comparing the extra repeated-text clues with the earlier baseline.
-The timed practice searches are recorded with their actual depths and time limits, and a visited prefix does not count as recovered text.
-The power test is {pilotdata.get('status','not run').lower()}, the recovery gate is {gate.get('status','not run').lower()}, and no readable Eye text appeared.
-The next useful task is to finish the remaining frozen practice work before proposing another method.
+The repeated-text clues recovered a complete English practice message, although they did not speed up every search.
+The fresh CARRY check recovered all English characters and all but one Finnish character, with exact re-encryption proving the remaining difference is an equivalent puzzle answer.
+The real-message recovery gate needs more time, so we saved a tested request and did not read the Eye messages.
+The next task is to run that frozen recovery gate before considering a real-message decode.
 <!-- END_DAILY_STEP1208 -->
 
 '''
@@ -134,13 +146,13 @@ The next useful task is to finish the remaining frozen practice work before prop
     ledger.write_text(s)
     mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes']if n['id']=='skelr-1205')
     depthbrief='; '.join(f'{x["host"]}/{x["level"]}/{x["language"]}={x.get("max_depth","NA")}'for x in allrows)
-    node['observed']='Earlier200 source plants and36 exhaustive tiny controls passed. Step1208 verifies13 frozen pins and frees12.51GiB from461 old per-call files. Matched depths '+depthbrief+'. Visited depth is not recovered text. POWERED='+str(pilotdata.get('POWERED',False))+'. No readable Eye text.'
+    node['observed']='Earlier200 source plants and36 exhaustive tiny controls passed. Step1208 verifies13 frozen pins and frees12.51GiB from461 old per-call files. Matched depths '+depthbrief+'. Visited depth is not recovered text. CARRY POWERED='+str(pilotdata.get('POWERED',False))+' with correct counts '+str([g.get('correct')for g in pilotdata.get('grades',[])])+', exact legal re-encryption and structural null '+pilotdata.get('null',{}).get('status','not run')+'. Fresh gate deferred for full-budget time; tested unsubmitted draft. No Eye access.'
     node['next']=next_task
     if not any(e['path']=='notes/SKELR3_20261108.md'for e in node['evidence']):node['evidence'].append(dict(path='notes/SKELR3_20261108.md',label='File-level disk recovery and frozen S2/S1 matched resume'))
     mp.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
     index=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name!='generated_manifest.json'and p.name not in('matched_controller.log','continuation_controller.log')]
     write(G/'generated_manifest.json',dict(files=index))
-    write(R/'GENERATED_MANIFEST1208.json',dict(index=pin(G/'generated_manifest.json'),files=len(index),bytes=sum(x['bytes']for x in index),regeneration='Fresh namespace under new owner direction; frozen input/source/native pins and per-call input JSON retained. Never rerun cleanup or actual Eye access as routine replay.'))
+    write(R/'GENERATED_MANIFEST1208.json',dict(index=pin(G/'generated_manifest.json'),files=len(index),bytes=sum(x['bytes']for x in index),script_pins=[pin(p)for p in sorted((ROOT/'scripts').glob('sk1208_*.py'))],dependencies=dict(python=sys.version,numpy=__import__('numpy').__version__,native='Unchanged pinned1205 Apple Silicon binaries; build receipt and C++ source pins retained.'),regeneration='Fresh namespace under new owner direction; frozen input/source/native pins, seed plans and per-call input JSON retained. Commands: python -B scripts/sk1208_precheck.py; sk1208_run.py matched; sk1208_run.py continue; corrected equivalence continuation and boundary receipts describe the actual handoff. Never rerun cleanup or actual Eye access as routine replay.'))
     write(R/'RESOURCE1208.json',dict(children=len(children),all_reaped=True,workers_max=2,per_child_memory_bytes=6*1024**3,peak_rss_bytes=max((x['peak_rss_bytes']for x in children),default=0),Eye_read_or_hashed=not noeye,charged_seconds=12600-remaining(),deadline_utc=DEADLINE.isoformat()))
     print(json.dumps(dict(children=len(children),free_gib=diskdata['final_free_bytes']/1024**3,tail=len(taildata.get('rows',[])),folded=len(folds),remaining=remaining())))
 
