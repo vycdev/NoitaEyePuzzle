@@ -59,4 +59,4 @@ def eye(variant):
   rows.append(r)
  write(R/f'EYE_{variant}1201.json',dict(rows=rows,one_Eye_call=True));checkpoint(f'stage4 {variant} frozen Eye and equal-cap null outcome')
 if __name__=='__main__':
- action,variant=sys.argv[1:3];{'controls':controls,'pilot':pilot,'gate':gate,'eye':eye}[action](variant)
+ action,variant=sys.argv[1:3];{'controls':controls,'pilot':pilot,'tailpilot':lambda v:pilot(v,True),'gate':gate,'eye':eye}[action](variant)

@@ -34,6 +34,7 @@ def controls(variant='BASE',native=True):
  # Same phase and letter cannot have two different fixed glyphs.
  fg=encode(cc,k,s,[[0]])[0][0]
  fault=dict(config=cc,ct=[[fg^1]],supplied=k,tau=k['tau'],sigma=s,crib=[[0]])
+ if variant=='BASE':fault=dict(config=cc,ct=[[ct[0][0]],[ct[0][0]^1]],supplied=k,tau=k['tau'],sigma=s,crib=[[pt[0][0]],[pt[0][0]]])
  o=call(fault,30,f'fault_{variant}');assert o['status']=='UNSAT',o
  write(R/f'CONTROLS_{variant}1201.json',dict(status='PASS',rows=summ,proved_UNSAT_fault=True,reduced_scope='Fixed naming and AF mechanics; all9 tau pairs on two active letters, other tau fixed. Complete finite key sets, not full-family uniqueness.'))
  return summ
