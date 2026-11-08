@@ -118,7 +118,9 @@ def eye(f):
     if o['status']=='SAT':
         # Independent scalar physical encoder checks all1027 glyphs immediately.
         load_selector();q,sel=select(o,c,ct,sk);ft=readability(q['plaintext'],c['alphabet']);write(G/'outputs/ALERT_Eye1208.json',q)
-        write(R/'ALERT1208.json',dict(status='LEGAL_EYE_KEY',Tier=2,all1027_reencrypted=True,readable=bool(ft['accepted_v3']),selector=sel,features=ft,output=pin(G/'outputs/ALERT_Eye1208.json')));checkpoint('ALERT legal Eye key independently replayed immediately');return
+        write(R/'ALERT1208.json',dict(status='LEGAL_EYE_KEY',Tier=2,all1027_reencrypted=True,readable=bool(ft['accepted_v3']),selector=sel,features=ft,output=pin(G/'outputs/ALERT_Eye1208.json')))
+        (ROOT/'notes/SKELR3_20261108.md').write_text('# SKELR3 — immediate ALERT checkpoint\n\nA legal Eye key was returned and independently re-encrypted all1,027 cells. Readable='+str(bool(ft['accepted_v3']))+'. The complete receipt is [ALERT1208](../results/skelr3_1208_20261108/ALERT1208.json). Search stops here for Tier2 handling.\n')
+        checkpoint('ALERT legal Eye key independently replayed immediately');return
     jobs=[];cts=[]
     for i,seed in enumerate(f['Eye']['null_seeds']):
         nu,cert=structural_null(ct,seed);cts.append(nu);write(G/f'inputs/Eye_parent_packet_{i}.json',dict(ct=nu,certificate=cert));jobs.append((dict(config=c,ct=nu,ties=sk),3600,f'Eye_null_{i}'))

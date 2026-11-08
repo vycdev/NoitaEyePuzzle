@@ -39,9 +39,20 @@ def main():
         assert raw in ledger.read_bytes();folds.append(dict(source=source,already_present=present,byte_exact=True));p.unlink()
     write(R/'LEDGER_FOLD1208.json',dict(rows=folds,origin_revision=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip(),byte_exact=True))
     noeye=not(R/'EYE_ACCESS1208.json').exists()
+    alert=maybe('ALERT1208.json')
+    readable_eye=bool(eye.get('readable_Eye')or alert.get('readable'))
+    speed=d.get('speed_interpretation',{})
+    speedtext=' / '.join(f'{v:.3f}x'for v in speed.get('ratios',[]))
+    pilots=[maybe(f'PILOT_{h}1208.json')for h in ('M1-6','CARRY','A30')if(R/f'PILOT_{h}1208.json').exists()]
+    pilotbrief='; '.join(f'{p["host"]}: {p["status"]}, plant correct counts {[g.get("correct")for g in p.get("grades",[])]}, null {p.get("null",{}).get("status")}'for p in pilots)or'No complete pilot.'
+    next_task=('Run the frozen A30 S2 power pilot on fresh EN/FI plants and its structural null before considering a fresh owner gate.'
+               if pilotdata.get('status')=='NOT_RUN_TIME_LIMIT'and pilotdata.get('host')=='A30'
+               else 'Complete the remaining frozen1800second S2 tail calls on the already sealed1208 inputs.'
+               if taildata.get('unrun')
+               else 'Derive a sound copied-core filter that rejects whole outer-parameter blocks, with exhaustive tiny puzzle controls before full-size timing.')
     report=f'''# SKELR3 — step 1208, lane 1
 
-No readable Eye text appeared. {'No Eye packet was read, hashed, fitted or decoded.'if noeye else'Actual input access is recorded in EYE_ACCESS1208.'}
+{'Readable Eye text appeared; see ALERT1208 for its gate and physical replay receipts.'if readable_eye else'No readable Eye text appeared.'} {'No Eye packet was read, hashed, fitted or decoded.'if noeye else'Actual input access is recorded in EYE_ACCESS1208.'}
 
 Start **2026-11-08T20:16:48Z**; hard deadline **2026-11-08T23:46:48Z**. All elapsed time on the nonsleeping Mac is charged against the 3.5-hour cap. Closeout checkpoint **{utc()}**, charged **{12600-remaining():.3f} seconds**. The runner checks the clock before each stage and call, and reserves 1,200 seconds for closeout. There are no subagents. Native children use one thread each, at most two concurrent children, and a 6 GiB memory cap per child; only owned PIDs are monitored or stopped.
 
@@ -65,9 +76,13 @@ All timed calls use the inherited five-second flush reserve: 595seconds native i
 
 Stage1 success: **{d.get('stage1_success')}**; specified failure condition: **{d.get('stage1_failure')}**; S1 tracks R within3depth: **{d.get('S1_noop_pass')}**. Depth is the deepest chronological prefix visited, **not recovered plaintext**. Capped searches are unsuccessful recovery attempts and UNKNOWN for excluding the puzzle rule. No capped run supplies cipher SIGNAL or Tier2 credit.
 
+The depth-only success test was **{d.get('depth_only_stage1_success',d.get('stage1_success'))}**. The task's “faster” did not specify a work unit. Before generating fresh pilot plants, we explicitly interpreted it using the inherited1205 ranking's entered-outer-settings measure: **{speedtext}** EN/FI settings per second relative to R. This interpretation was made after seeing S2 counters and is recorded as such in MATCHED1208; it is not represented as a prospectively fixed metric or a full-key recovery-speed measurement. It triggers only a fresh synthetic power pilot. S2's shallower depth and increased setting count are both preserved; no counter is called readable recovery or owner-gate success.
+
 ## Power, gate and actual input
 
 Pilot status **{pilotdata.get('status','NOT_RUN')}**; **POWERED={pilotdata.get('POWERED',False)}**. Gate status **{gate.get('status','NOT_RUN')}**; Eye status **{eye.get('status','NOT_RUN')}**. No gate is admitted by a matched-depth result alone: both fresh pilot plants must recover at least1,007/1,027 cells with legal exact re-encryption, and the structural null must not be readable. The owner gate remains at least3of4fresh plants at98% plus proven ciphertext equivalence, four matched nulls, frozen budgets and all outputs sealed before answer reveal. Actual input requires a pushed PASS freeze. Any conditional request is retained as a tested draft and is never submitted by this run.
+
+Completed host pilots: **{pilotbrief}**. Every host-specific receipt remains available even if a later pilot cannot fit within the time limit. No absence of a timed-out output is described as a complete UNSAT proof.
 
 ## Absorbing tail and resources
 
@@ -85,7 +100,7 @@ Reproduction commands are `{PY} -B scripts/sk1208_precheck.py`, `scripts/sk1208_
 
 No private fixture, historical Eye-answer content, game/save/account/login, external post/contact, installation, other-process intervention, system/power setting or power/event log was accessed. All task writes, temporary files and caches stayed in this clone.
 
-NEXT: Test backward propagation from the copied-core equality constraints on fresh synthetic plants, with complete tiny puzzle controls before another full-size comparison.
+NEXT: {next_task}
 '''
     (ROOT/'notes/SKELR3_20261108.md').write_text(report)
     summary=f'''<!-- BEGIN_DAILY_STEP1208 -->
@@ -95,7 +110,7 @@ We recovered {diskdata['deleted_allocated_bytes']/1024**3:.2f} GiB of disk space
 We verified the saved puzzle program and practice inputs before comparing the extra repeated-text clues with the earlier baseline.
 The timed practice searches are recorded with their actual depths and time limits, and a visited prefix does not count as recovered text.
 The power test is {pilotdata.get('status','not run').lower()}, the recovery gate is {gate.get('status','not run').lower()}, and no readable Eye text appeared.
-The next useful task is to make the later copied-text clues constrain the earlier search choices on new practice puzzles.
+The next useful task is to finish the remaining frozen practice work before proposing another method.
 <!-- END_DAILY_STEP1208 -->
 
 '''
@@ -113,8 +128,8 @@ The next useful task is to make the later copied-text clues constrain the earlie
     ledger.write_text(s)
     mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes']if n['id']=='skelr-1205')
     depthbrief='; '.join(f'{x["host"]}/{x["level"]}/{x["language"]}={x.get("max_depth","NA")}'for x in allrows)
-    node['observed']='Step1208 verifies13 frozen pins and frees12.51GiB from461 old per-call files. Matched depths '+depthbrief+'. Visited depth is not recovered text. POWERED='+str(pilotdata.get('POWERED',False))+'. No readable Eye text.'
-    node['next']='Test backward propagation of copied-core equalities on fresh synthetic controls before another full-size matched comparison.'
+    node['observed']='Earlier200 source plants and36 exhaustive tiny controls passed. Step1208 verifies13 frozen pins and frees12.51GiB from461 old per-call files. Matched depths '+depthbrief+'. Visited depth is not recovered text. POWERED='+str(pilotdata.get('POWERED',False))+'. No readable Eye text.'
+    node['next']=next_task
     if not any(e['path']=='notes/SKELR3_20261108.md'for e in node['evidence']):node['evidence'].append(dict(path='notes/SKELR3_20261108.md',label='File-level disk recovery and frozen S2/S1 matched resume'))
     mp.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
     index=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name!='generated_manifest.json'and p.name not in('matched_controller.log','continuation_controller.log')]

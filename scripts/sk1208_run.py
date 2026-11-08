@@ -55,6 +55,7 @@ TREE=[(i,j,fork(i,j))for i,j in itertools.combinations(range(9),2)]
 def checkpoint(message):
     paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('sk1208_*.py')]+[str(R.relative_to(ROOT))]
     if (ROOT/'notes/REQUEST_DRAFT_1208.md').exists():paths.append('notes/REQUEST_DRAFT_1208.md')
+    if (ROOT/'notes/SKELR3_20261108.md').exists():paths.append('notes/SKELR3_20261108.md')
     subprocess.run(['git','add','--',*paths],check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
     subprocess.run(['git','diff','--cached','--check'],check=True)
@@ -229,7 +230,8 @@ def plant(host,seed,lang,tag):
 def fallback(host):
     clock('stage4_before',host=host)
     if not controls(host):return False
-    assert remaining()>2400+1200,'Insufficient time for four full matched calls'
+    allowance=read(R/'MATCHED1208.json').get('next_workers',2)
+    assert remaining()>math.ceil(4/allowance)*600+1200,'Insufficient time for four full matched calls and closeout'
     sk=read(OLD/'SKELETON1205.json')['levels']
     idx=('CARRY','A30').index(host)
     plan=dict(host=host,seeds=[1208100000+100*idx+i for i in range(2)],languages=['EN','FI'],key_seed_xor=0x12080000,cap_seconds=600,arms=['R','S2'],source='1201 bank and unchanged1205 source law',success='S2 legalSAT with planted key or >=3x depth/speed on at least one input',sealing='Both arms sealed before answers; R not rerun after baseline',skeleton=pin(OLD/'SKELETON1205.json'))
@@ -324,7 +326,12 @@ def tail():
             ip=p['owned']if host=='M1-6'else p['packet']
             jobs.append((dict(config=config(host),ct=read(ROOT/ip['path'])['ct'],ties=sk),1800,f'tail_{host}_{i}'))
             meta.append(dict(host=host,language=p['language'],packet=ip))
-    workers=read(R/'MATCHED1208.json').get('next_workers',2);rows=[]
+    workers=read(R/'MATCHED1208.json').get('next_workers',2)
+    prior=read(R/'TAIL1208.json')if(R/'TAIL1208.json').exists()else{}
+    rows=list(prior.get('rows',[]));done={x['tag']for x in rows}
+    totaljobs=len(jobs);totalmeta=list(meta)
+    pairs=[(j,m)for j,m in zip(jobs,meta)if j[2]not in done]
+    jobs=[j for j,m in pairs];meta=[m for j,m in pairs]
     for pos in range(0,len(jobs),workers):
         if remaining()<1800+1200 or disk('tail_wave')<5*1024**3:break
         oo=wave(jobs[pos:pos+workers],workers=workers)
@@ -334,10 +341,14 @@ def tail():
             rows.append(m|compact(o))
             if o['status']=='UNSAT':
                 write(R/f'CONTROLS_{m["host"]}1208.json',dict(status='FAILED_CONTROL',reason='Known legal tail plant returnedUNSAT'))
-        write(R/'TAIL1208.json',dict(status='COMPLETE'if len(rows)==len(jobs)else'IN_PROGRESS',rows=rows,planned=len(jobs),unrun=meta[len(rows):]))
-        clock('stage5_wave_complete',completed=len(rows),planned=len(jobs));checkpoint('absorbing tail outputs sealed '+str(len(rows))+'/'+str(len(jobs)))
-    write(R/'TAIL1208.json',dict(status='COMPLETE'if len(rows)==len(jobs)else'TIME_LIMIT_PARTIAL',rows=rows,planned=len(jobs),unrun=meta[len(rows):],reason='Full1800second calls only;1200second closeout reserve.'))
-    clock('stage5_complete',completed=len(rows),planned=len(jobs));checkpoint('stage5 tail complete or explicit time limit')
+        completed={(r['host'],r['language'])for r in rows}
+        unrun=[m for m in totalmeta if(m['host'],m['language'])not in completed]
+        write(R/'TAIL1208.json',dict(status='COMPLETE'if len(rows)==totaljobs else'IN_PROGRESS',rows=rows,planned=totaljobs,unrun=unrun))
+        clock('stage5_wave_complete',completed=len(rows),planned=totaljobs);checkpoint('absorbing tail outputs sealed '+str(len(rows))+'/'+str(totaljobs))
+    completed={(r['host'],r['language'])for r in rows}
+    unrun=[m for m in totalmeta if(m['host'],m['language'])not in completed]
+    write(R/'TAIL1208.json',dict(status='COMPLETE'if len(rows)==totaljobs else'TIME_LIMIT_PARTIAL',rows=rows,planned=totaljobs,unrun=unrun,reason='Full1800second calls only;1200second closeout reserve.'))
+    clock('stage5_complete',completed=len(rows),planned=totaljobs);checkpoint('stage5 tail complete or explicit time limit')
 
 def continuation():
     d=read(R/'MATCHED1208.json');powered=False;host=None
@@ -357,7 +368,8 @@ def continuation():
         powered=pilot('M1-6');host='M1-6'if powered else None
     if not powered and (d['stage1_failure']or d['stage1_success']):
         for h in ('CARRY','A30'):
-            if remaining()<2400+1200:break
+            allowance=read(R/'MATCHED1208.json').get('next_workers',2)
+            if remaining()<math.ceil(4/allowance)*600+1200:break
             if fallback(h)and pilot(h):powered=True;host=h;break
     if not (R/'PILOT1208.json').exists():write(R/'PILOT1208.json',dict(status='NOT_RUN_NO_MATCHED_GAIN',POWERED=False,gate='NOT_RUN',Eye='NOT_RUN'))
     if powered:
@@ -367,5 +379,23 @@ def continuation():
     clock('branch_complete',powered=powered,host=host);checkpoint('matched host branches complete; no unsupported gate admission')
     tail()
 
+def resume_remaining():
+    """Finish missed host work after a previous owned controller has exited.
+
+    Retain the original task deadline and full caps. This entry point never
+    repeats a completed comparison, plant pilot, or sealed tail output.
+    """
+    clock('resume_remaining_before')
+    for host in ('CARRY','A30'):
+        p=R/f'MATCHED_{host}1208.json'
+        if p.exists()and read(p).get('complete'):continue
+        w=read(R/'MATCHED1208.json').get('next_workers',2)
+        if remaining()<math.ceil(4/w)*600+1200:break
+        if fallback(host):
+            if pilot(host):
+                from sk1208_gate import admit
+                admit(host);break
+    tail()
+
 if __name__=='__main__':
-    {'matched':matched,'verify':verify,'continue':continuation,'tail':tail}[sys.argv[1]]()
+    {'matched':matched,'verify':verify,'continue':continuation,'tail':tail,'resume':resume_remaining}[sys.argv[1]]()
