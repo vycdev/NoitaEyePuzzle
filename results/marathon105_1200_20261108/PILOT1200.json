@@ -3,7 +3,8 @@
   "cap_each": 1800,
   "powered": [
     "LETTER049",
-    "EDGE49_10"
+    "EDGE49_10",
+    "MIRROR9"
   ],
   "rows": [
     {
@@ -144,10 +145,74 @@
       "name": "EDGE49_10",
       "status": "POWERED",
       "total_native_seconds": 865.437768791
+    },
+    {
+      "complete": true,
+      "gate_credit": false,
+      "grades": [
+        {
+          "accuracy": 1.0,
+          "book": 521,
+          "correct": 1027,
+          "equivalence_certified": true,
+          "exact_reencryption": true,
+          "gate_success": true,
+          "language": "EN",
+          "residuals": 0,
+          "seconds": 331.63606,
+          "seed": 1200300200,
+          "selection": {
+            "members": [
+              {
+                "exact_reencryption": true,
+                "member": "identity",
+                "score": -9.692709360849962,
+                "scores": {
+                  "EN": -9.692709360849962,
+                  "FI": -12.835551490610689
+                }
+              }
+            ],
+            "selected": "identity"
+          },
+          "status": "SAT",
+          "total": 1027
+        },
+        {
+          "accuracy": 1.0,
+          "book": 13919,
+          "correct": 1027,
+          "equivalence_certified": true,
+          "exact_reencryption": true,
+          "gate_success": true,
+          "language": "FI",
+          "residuals": 0,
+          "seconds": 671.801375917,
+          "seed": 1200300201,
+          "selection": {
+            "members": [
+              {
+                "exact_reencryption": true,
+                "member": "identity",
+                "score": -10.20873295767687,
+                "scores": {
+                  "EN": -12.657850111165795,
+                  "FI": -10.20873295767687
+                }
+              }
+            ],
+            "selected": "identity"
+          },
+          "status": "SAT",
+          "total": 1027
+        }
+      ],
+      "name": "MIRROR9",
+      "status": "POWERED",
+      "total_native_seconds": 1003.4374359169999
     }
   ],
   "unpiloted": [
-    "MIRROR9",
     "KEYROW12"
   ]
 }
