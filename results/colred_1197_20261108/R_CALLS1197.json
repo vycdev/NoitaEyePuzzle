@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-08T12:17:00.405728+00:00",
+  "utc": "2026-11-08T12:32:20.305128+00:00",
   "rows": [
     {
       "tag": "FI1189_R3_1800",
@@ -490,6 +490,54 @@
       },
       "monitor_seconds": 850.2910699580098,
       "peak_rss_bytes": 12009472,
+      "no_gate_credit": true
+    },
+    {
+      "tag": "fresh_07_FI_R3_898",
+      "language": "FI",
+      "cap": 898,
+      "r": 3,
+      "input": "generated/cr1197/inputs/packet_fresh_07_FI_R3_898.json",
+      "answer": "generated/cr1197/answers/fresh_07_FI_R3_898.json",
+      "fresh": {
+        "answer": {
+          "path": "generated/cr1197/answers/fresh_07_FI_R3_898.json",
+          "bytes": 28426,
+          "sha256": "098e5c1940da4c7521733191fe42bb485aae0f9e10e4286ae96c7774977ae0c3"
+        },
+        "packet": {
+          "path": "generated/cr1197/inputs/packet_fresh_07_FI_R3_898.json",
+          "bytes": 10288,
+          "sha256": "d020af63209eacda12a7a163e3889db39eb3174e45837836d017be16949cc22b"
+        },
+        "seed": 1197600007,
+        "language": "FI",
+        "r": 3
+      },
+      "result": {
+        "status": "CAPPED",
+        "seconds": 898.544583292,
+        "nodes": 14114816,
+        "branches": 292348,
+        "memo_hits": 0,
+        "global_settings": 504233,
+        "relaxation_survivors": 410148,
+        "solved_horizon": 0,
+        "complete": false
+      },
+      "grade": {
+        "status": "CAPPED",
+        "correct": null,
+        "gate_success": false,
+        "reencryption": false
+      },
+      "resource": {
+        "path": "results/colred_1197_20261108/RESOURCE_fresh_07_FI_R3_898.json",
+        "bytes": 689,
+        "sha256": "a87d0f8ed291b8a56972cd1a9e164d4cb76eda9318a4e300bc8543b3195a2e82"
+      },
+      "monitor_seconds": 898.7643788330024,
+      "peak_rss_bytes": 2392064,
       "no_gate_credit": true
     }
   ],

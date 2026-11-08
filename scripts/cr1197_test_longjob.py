@@ -38,11 +38,28 @@ def main():
         stopped=json.loads((g/'state.json').read_text());assert stopped['active'] is None and len(stopped['completed'])>=1
         before={tag:v['seal'] for tag,v in stopped['completed'].items()}
         child=subprocess.Popen(cmd,stdout=f,stderr=subprocess.STDOUT,cwd=ROOT);owners.append(child);resume=time.monotonic()
+        # Also exercise an abrupt controller death after a durable active-case
+        # checkpoint. Its independent watchdog retains ownership of the child.
+        while True:
+            sample(child)
+            assert child.poll() is None,log.read_text()
+            assert time.monotonic()-resume<150
+            current=json.loads((g/'state.json').read_text())
+            if current.get('active',{} ) and current['active']['tag']=='eye_real':break
+            time.sleep(.25)
+        time.sleep(1)
+        before_hard={tag:v['seal'] for tag,v in current['completed'].items()}
+        receipt_before_kill=(g/'receipts/eye_real.resource.json').exists()
+        child.kill();child.wait(timeout=10)
+        assert child.returncode==-signal.SIGKILL
+        child=subprocess.Popen(cmd,stdout=f,stderr=subprocess.STDOUT,cwd=ROOT);owners.append(child);resume=time.monotonic()
         while child.poll() is None:
             sample(child);assert time.monotonic()-resume<450;time.sleep(.25)
         assert child.returncode==0,log.read_text()
     final=json.loads((g/'state.json').read_text());assert final['phase']=='complete' and final['eye_imports']==0
     assert all(final['completed'][tag]['seal']==seal for tag,seal in before.items())
+    assert all(final['completed'][tag]['seal']==seal for tag,seal in before_hard.items())
+    assert sum(e['event']=='launch_eye_real' for e in final['events'])==1
     gate=json.loads((g/'OWNER_GATE_RESULT.json').read_text());assert gate['smoke'] and gate['no_gate_credit']
     assert gate['status']=='PASS','Smoke must exercise the conditional stand-in branch as well'
     assert (g/'EYE_RESULT.json').exists() and json.loads((g/'EYE_RESULT.json').read_text())['smoke']
@@ -51,6 +68,9 @@ def main():
     production=OUT/'REQUEST_DRAFT_1197.json'
     dump('LONGJOB_TEST1197',dict(utc=utc(),status='PASS',start_checkpoint_kill_resume=True,
         kill='SIGTERM to the exact owned job PID; bounded native call completed before graceful checkpoint exit',
+        abrupt_kill='SIGKILL to the exact owned controller PID during eye_real stand-in; resume consumes its original watchdog receipt without another launch',
+        abrupt_kill_resume=True,receipt_already_present_at_abrupt_kill=receipt_before_kill,
+        completed_before_abrupt_kill=len(before_hard),standin_case_launches=1,
         completed_before_stop=len(before),completed_after_resume=len(final['completed']),
         completed_seals_unchanged=True,all_native_children_reaped=True,Eye_imports=final['eye_imports'],
         smoke_gate_result=gate['status'],not_actual_owner_gate=True,

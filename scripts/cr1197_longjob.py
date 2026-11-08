@@ -142,7 +142,10 @@ class Job:
             runner=subprocess.Popen([c.PYTHON,str(c.ROOT/'scripts/cr1197_limit.py'),'--mode','libproc',
                  '--cap',str(self.cap+5),'--memory',str(6*1024**3),'--native','--receipt',str(rp),'--',
                  str(c.ROOT/self.protocol['engine']['path']),str(txt),str(op)],stdout=f,stderr=subprocess.STDOUT,cwd=c.ROOT)
-            if self.smoke and number==0 and job['kind']=='plant':time.sleep(5)
+            if self.smoke and ((number==0 and job['kind']=='plant') or tag=='eye_real'):
+                # Give the lifecycle test a deterministic controller-stop window.
+                # The independently timed native child keeps its original cap.
+                time.sleep(5)
             while True:
                 try:runner.wait(timeout=5);break
                 except subprocess.TimeoutExpired:
