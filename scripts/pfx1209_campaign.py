@@ -15,6 +15,7 @@ def verify(name):
  for p in f['pins']:assert pin(ROOT/p['path'])==p,('FREEZE_DRIFT',p['path'])
  return f
 def specplant(cfg,lang,book,seed,tag):
+ source=next(x for x in read(R/'SOURCES1209.json')['books']if x['book']==book and x['language']==lang);assert pin(ROOT/source['body']['path'])==source['body']
  pt,provenance=source_packet(lang,seed,book=book);key,sigma=draw(seed+9000000,cfg);ct=encode(cfg,key,sigma,pt);assert replay(cfg,key,sigma,pt)==ct
  ap=G/f'answers/{tag}.json';write(ap,dict(plaintext=pt,key=key,sigma=sigma,ciphertext=ct,language=lang,book=book,source_seed=seed,key_seed=seed+9000000,provenance=provenance));spec=dict(config=cfg,ct=ct);write(G/f'inputs/{tag}_export.json',spec);return spec,ap
 def replay_prefix(o,cfg,ct):
@@ -25,7 +26,7 @@ def replay_prefix(o,cfg,ct):
 def pilot():
  clock('stage4_start');assert read(R/'MATCHED1209.json')['success'];assert read(R/'CONTROLS1209.json')['status']=='PASS'
  src=read(R/'SOURCES1209.json')['books'];books={l:next(x['book']for x in src if x['language']==l and x['role']=='pilot')for l in ('EN','FI')}
- freeze('PILOT_FREEZE1209',dict(models=[CFGS[n]for n in NAMES],cap=1800,selector='identity only; full-A27 reflection fails at cell1 in pinned1204 controls; no language ranking/search',books=books,seeds={n:[1209400000+100*i,1209400001+100*i]for i,n in enumerate(NAMES)},success='Both EN/FI >=1007/1027; all residuals certified by legal full physical re-encryption; unique classes require exact.',separation='Procedural one-executor separation, separate inputs/answers; no independent evaluator or OS blindness claim.',nulls='Pilots establish power only, not owner gate.',Eye_bytes_read=False))
+ freeze('PILOT_FREEZE1209',dict(models=[CFGS[n]for n in NAMES],sources=pin(R/'SOURCES1209.json'),reservations=pin(R/'RESERVATIONS1209.json'),freshness=pin(R/'FRESHNESS_REFRESH1209.json'),framing=dict(alphabet=ABC,lengths=L,alignments=ALIGN,body_resets=True,public_context_detents=True),cap=1800,selector='identity only; full-A27 reflection fails at cell1 in pinned1204 controls; no language ranking/search',books=books,seeds={n:[1209400000+100*i,1209400001+100*i]for i,n in enumerate(NAMES)},success='Both EN/FI >=1007/1027; all residuals certified by legal full physical re-encryption; unique classes require exact.',separation='Procedural one-executor separation, separate inputs/answers; no independent evaluator or OS blindness claim.',nulls='Pilots establish power only, not owner gate.',Eye_bytes_read=False))
  f=verify('PILOT_FREEZE1209');rows=[];entries=[];answers={}
  for name in NAMES:
   for l,seed in zip(('EN','FI'),f['seeds'][name]):
