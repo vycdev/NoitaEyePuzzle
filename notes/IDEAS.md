@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1195 -->
+## Daily summary — November 8, 2026, step 1195
+
+We checked a search that tries the common opening one letter at a time and confirmed its answers on twelve small puzzles.
+The practice search lost both planted openings when its time allowance forced it to keep only one choice.
+That failure meant we did not attempt the fresh test needed to decode the real messages without an opening clue.
+The real-message prefix comparison remained unresolved, and the written opening menu returned 0 complete answers against 0 from random guesses.
+No readable Eye text appeared, and the next task is to save and reuse work between similar opening guesses on practice puzzles.
+<!-- END_DAILY_STEP1195 -->
+
 <!-- BEGIN_DAILY_STEP1192 -->
 ## Daily summary — November 8, 2026, step1192
 
@@ -26808,3 +26818,55 @@ Step1190tested eight text-dependent clocks against the public mask and column pr
 |1190 RESET2 scaling|Third-ranked clock supports naming-hidden recovery|Supplied-key/memory controls, exposed NH24/R and8iid60s|UNCLEAR; synthetic diagnostics|NH24:1009,1014; R:capped,capped; flex[87.5, 1028.0]; [receipt](../../results/jointfit_1190_20261108/THIRD1190.json)|
 
 <!-- END_FOLDED1192 -->
+
+
+<!-- FOLDED1195 step1193_IDEAS_ROWS.md f528e6836529e0b46733984097db3945130219dc438f7af6f407d16a676120d6 -->
+# Step1193 Tier1 handoff
+
+Six new hidden-text perspectives produced a structure-checked bank of 1,080 entries and 1,080 matched letter-shuffle decoys. The consumer power check and the 131 inherited LEGACY pairs are reported separately; no capped run is treated as an exclusion.
+
+|ID|Hypothesis / test|Result|Numbers|
+|---|---|---|---|
+|1193-GLOSS|monastery marginal-gloss editor: A tutorial explains how to read its own signs.|BANK_READY|180C12entries; A27; paired segment-shuffle decoys|
+|1193-FERRY|underworld ferry guide: A dead traveller receives a warning at a threshold.|BANK_READY|180C12entries; A27; paired segment-shuffle decoys|
+|1193-ASSAY|crucible assay apprentice: A recipe names a substance and an ordered operation.|BANK_READY|180C12entries; A27; paired segment-shuffle decoys|
+|1193-TABLE|tide-table compositor: Rows and numbered marks describe a repeated schedule.|BANK_READY|180C12entries; A27; paired segment-shuffle decoys|
+|1193-LETTER|Finnish parish message carrier: A short Finnish question and reply name what is known.|BANK_READY|180C12entries; A27; paired segment-shuffle decoys|
+|1193-EPITAPH|elegiac epitaph mason: A short memorial repeats a name and a place of rest.|BANK_READY|180C12entries; A27; paired segment-shuffle decoys|
+|1193-POWER|Fresh M1-6C12menu consumer|MENU_UNPOWERED|[["CAPPED", null], ["CAPPED", null], ["CAPPED", null], ["CAPPED", null]]|
+|1193-NEW|Frozen new bank versus equal decoys|NOT_RUN|{"decoy": {"CAPPED": 0, "SAT": 0, "UNRUN": 1080, "UNSAT": 0}, "real": {"CAPPED": 0, "SAT": 0, "UNRUN": 1080, "UNSAT": 0}}|
+|1193-LEGACY|Finish131surviving1189cribs and next survivingdecoys|UNRESOLVED|{"decoy": {"CAPPED": 131, "SAT": 0, "UNRUN": 0, "UNSAT": 0}, "real": {"CAPPED": 131, "SAT": 0, "UNRUN": 0, "UNSAT": 0}}|
+
+<!-- END_FOLDED1195 -->
+
+
+<!-- FOLDED1195 step1194_IDEAS_ROWS.md f2f2aa605109c08a12ddf0cac7735b68a22aa81f969c2be7b01d5665610e64ff -->
+# Step1194 lane2 pending Tier1 rows
+
+Tested sixteen widened deck designs on 6,400 synthetic message sets; none matched both languages under the frozen mask-and-profile rule. Both selected hosts failed the 49-cell random pilot, and the owner recovery gate failed, so the Eye input remained unread.
+
+|ID|Tier|Status|Test and finding|Receipt|
+|---|---|---|---|---|
+|1194a|1|NOTHING finite census|16 frozen hidden-reader/class-action designs;6400 primary packets;0/16 bilingual joint fits. Original1190 builder and3200 joint decisions reproduced exactly. V1 seed-prefix correction preserved; V2 identical models/scoring.|notes/FLEXDECK_20261108.md; results/flexdeck_1194_20261108/JOINTFIT1194_V2.json|
+|1194b|1|UNRESOLVED population flexibility|Both selected iid49 pilots provedUNSAT, independent first-death upper certificates; new2034 skips both8-string censuses. No FLEXIBLE label or measured median.|results/flexdeck_1194_20261108/FLEXIBILITY1194.json; PUBLIC_ACTION_CERTIFICATES1194.json|
+|1194c|1|UNKNOWN bounded recovery|12 exhaustive key-set controls,2 faults,mutant,2 supplied-key1027/1027 pass. No exposed L*; owner0/4 atR; Eye input unread after failed gate. Ordered1800 sRtail gives no retrospective gate credit.|results/flexdeck_1194_20261108/OWNER_GATE1194.json; ABSORBING_TAIL1194.json; REPLAY1194.json|
+|1194d|1|METHOD REPAIR|Original watchdog kill/poll race lost one resource receipt; native outputs both CAPPED at1800 s. Originals preserved,18 boundary tests pass, second host completed without first-host reruns. One peak/wait4 usage remains UNKNOWN.|results/flexdeck_1194_20261108/SUPERVISOR_CORRECTION1194.json; VERIFICATION_ADAPTER1194.json|
+
+NEXT: Screen a slow keyed deck state that updates during cells0–23 and freezes afterward, paired with a fast text-dependent state, under the unchanged bilingual joint rule.
+
+<!-- END_FOLDED1195 -->
+
+
+<!-- FOLDED1195 step1196_IDEAS_ROWS.md c7b0022c544f6de3e58bb44c1e949a4bfc9af577b5a8815f379a1318fd382bf8 -->
+PHASEM1 1196 is in progress. The new M1 all-cell/naming-first decoder is being controlled on synthetic puzzles before any Eye access.
+
+<!-- END_FOLDED1195 -->
+
+
+<!-- CRIBTREE1195_ROWS -->
+|Step|Hypothesis|Expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|---|
+|1195 tree|Cheap supplied openings can be enumerated as a no-hint decoder.|True prefix survives to12 and full packet decodes.|Complete reduced trees, two exposed plants and four controls.|UNCLEAR: TREE_UNPOWERED; caps and beam drops do not exclude the host.|12 complete key-set controls;2 reverse;0/2 powered plants;gate NOT_RUN_UNPOWERED.|
+|1195 census|Whole-packet consistency refutes opening prefixes cheaply.|Resolved Eye prefix death differs from parent nulls.|Frozen exhaustive legality census against4body-wise shuffles.|UNCLEAR: INDETERMINATE; no readable text.|[{"tag":"Eye","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":212,"UNSAT":13,"SAT":0,"CAPPED":199,"unrun":436}]},{"tag":"null0","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":212,"UNSAT":13,"SAT":0,"CAPPED":199,"unrun":436}]},{"tag":"null1","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":211,"UNSAT":12,"SAT":0,"CAPPED":199,"unrun":437}]},{"tag":"null2","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":211,"UNSAT":12,"SAT":0,"CAPPED":199,"unrun":437}]},{"tag":"null3","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":211,"UNSAT":13,"SAT":0,"CAPPED":198,"unrun":437}]}]|
+|1195 menu|Remaining authored G12 projections give legal Eye keys above unigram decoys.|Real SAT at least2 above decoy SAT.|Two fresh64-entry power checks;equal interleaved literal menu.|NOTHING: NO_MENU_EXCESS;readable False.|{'decoy': {'UNSAT': 946}, 'real': {'UNSAT': 946}};evaluated 946 each;power POWERED.|
+Detailed evidence: [CRIBTREE](CRIBTREE_20261108.md).

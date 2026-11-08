@@ -2,8 +2,8 @@
 
 **No readable Eye text appeared.**
 
-NAMEFIRST names glyphs before action-cell branching and passes exhaustive small-puzzle controls. Both H practice packets recover1027/1027 with letter steps supplied. Cheapest usable rung G12; gate PASS [1027, 1027, 1027, 1027]. Menu power POWERED; Eye real {'UNSAT': 34}, decoy {'UNSAT': 34}. Ciphertext-only caps remain unresolved.
+CRIBTREE passes12complete small-puzzle prefix/key-set checks and2reversed-order checks. No-hint pilot TREE_UNPOWERED; fresh gate NOT_RUN_UNPOWERED. Eye prefix census INDETERMINATE; literal menu NO_MENU_EXCESS, counts {'decoy': {'UNSAT': 946}, 'real': {'UNSAT': 946}}. Caps remain unresolved.
 
-[Report](notes/NAMEFIRST_20261108.md) · [Prior PHASEPROP](notes/PHASEPROP_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/CRIBTREE_20261108.md) · [Prior NAMEFIRST](notes/NAMEFIRST_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Test interleaved naming-domain and letter-step branching on fresh synthetic ciphertext-only LP packets, with complete small-puzzle key-set controls before any further Eye run.
+NEXT: Develop reusable propagation across sibling opening prefixes on fresh synthetic LP puzzles, with complete reduced key-set checks before another no-hint gate.
