@@ -1,0 +1,15 @@
+"""Report-only unique-prefix accounting over sealed pilot node events."""
+from sp1198_common import *
+def main():
+ p=read(R/'PILOT1198.json');out=[]
+ for row in p['rows']:
+  seal=read(ROOT/row['profile']['seal']['path']);events=read(seal['output']['path']);ep=ROOT/seal['events']['path'];assert pin(ep)==seal['events'];rr=[json.loads(l) for l in ep.read_text().splitlines()];levels=[]
+  for d in sorted({r['depth'] for r in rr}):
+   xs=[r for r in rr if r['depth']==d];last={tuple(r['prefix']):r for r in xs};cc=collections.Counter(r['reason'] for r in last.values());times=sorted(r['seconds'] for r in xs)
+   levels.append(dict(depth=d,visits=len(xs),distinct_prefixes=len(last),distinct_last_open=cc['open'],distinct_last_pruned=len(last)-cc['open'],last_prune_reasons={k:v for k,v in cc.items() if k!='open'},visit_prune_reasons=dict(collections.Counter(r['reason'] for r in xs)),ng_store_min=min(r['nogoods'] for r in xs),ng_store_max=max(r['nogoods'] for r in xs),median_extension_seconds=statistics.median(times),p95_extension_seconds=times[min(len(times)-1,int(.95*len(times)))]))
+  # Chunk scheduling can finish its complete fallback tree at depth1 while its
+  # breadth-layer completed_depth stays0. The pilot has0plantwins regardless.
+  iid_dead=row['kind']=='iid' and (events.get('root_conflict',False) or (events['status']=='COMPLETE' and levels and levels[0]['depth']==1 and levels[0]['distinct_prefixes']==27 and levels[0]['distinct_last_open']==0))
+  out.append(dict(mode=row['mode'],tag=row['tag'],kind=row['kind'],levels=levels,iid_proved_dead=iid_dead,full_key_win=row['win'],nogoods=row['profile']['nogoods'],ng_hits=row['profile']['ng_hits'],ng_reuse_rate=row['profile']['ng_reuse_rate'],tree_seal=row['profile']['seal']))
+ write(R/'PILOT_PROFILE1198.json',dict(report_only=True,rows=out,original_pilot=pin(R/'PILOT1198.json'),decision_unchanged=True,rule='Counts are visits and distinct evaluated unit prefixes, not exact legal-prefix counts or a complete unexamined frontier. Last-open entries are conservative until revisited against newer nogoods. Word scheduling may revisit an intermediate prefix across many chunks. Both iid fallback trees die; zero plant wins makes all modes unpowered independently of scheduler-specific completed_depth.'))
+if __name__=='__main__':main()

@@ -2,7 +2,7 @@
 from sp1198_common import *
 def load(n,default=None):return read(R/(n+'.json')) if (R/(n+'.json')).exists() else (default or {})
 def main():
- clock('closeout_start');assert child('scripts/sp1198_audit.py',[],300,'final_independent_audit')['reason']=='EXIT';fold()
+ clock('closeout_start');assert child('scripts/sp1198_profile.py',[],120,'final_pilot_profile')['reason']=='EXIT';assert child('scripts/sp1198_audit.py',[],300,'final_independent_audit')['reason']=='EXIT';fold()
  control=load('CONTROLS1198');pilot=load('PILOT1198');gate=load('OWNER_GATE1198');e1=load('CENSUS_E1_1198');e4=load('CENSUS_E4_1198');replay0=load('REPLAY1198');research=load('RESEARCH_COMPLETE1198');tail=[json.loads(l) for l in (R/'TAIL_R1198.jsonl').read_text().splitlines()] if (R/'TAIL_R1198.jsonl').exists() else []
  pp=[]
  for row in pilot.get('rows',[]):
@@ -43,7 +43,7 @@ Breadth-first committed unit-node timing (same fixed-point core, before the insu
 
 ## Equal-time synthetic pilot and gate
 
-Each mode/case receives180seconds including depth1cost calibration, tree work and unchanged G12certification. B=8. F_MAX=floor180/measured worst plant mean node cost, required to cover the measured depth1open count. Width cuts, if any, are explicit beams and supply no UNSAT evidence. Word chunks use depth-first scheduling with all single-letter fallbacks. The full profiles, per-depth timings/rates, checks/hits and true-prefix statuses are in PILOT1198.
+Each mode/case receives180seconds including depth1cost calibration, tree work and unchanged G12certification. B=8. F_MAX=floor180/measured worst plant mean node cost, required to cover the measured depth1open count. Width cuts, if any, are explicit beams and supply no UNSAT evidence. Word chunks use depth-first scheduling with all single-letter fallbacks. The full profiles, per-depth timings/rates, checks/hits and true-prefix statuses are in PILOT1198. Its word-mode counts are node visits, which can revisit the same intermediate prefix. Report-only PILOT_PROFILE1198 supplies distinct prefix counts and last observed status by depth, and confirms both iid fallback trees die; the0/2plant-win decision is unchanged.
 
 |mode|case|per-depth profile|nogoods|reuse hits|reuse/node|true prefix full SAT|
 |---|---|---|---|---|---|---|
@@ -53,7 +53,7 @@ Gate **{gate.get('status')}**, plants **{gate.get('plants',len(gate.get('per_pla
 
 ## Frozen Eye legality census and absorbing tail
 
-FREEZE1198 was committed and pushed before one import of the pinned public packet. Four seeded body-wise parent controls retain the24-cell E1/W1/E2 opening structure, histograms, copy windows and borders, with seed replay. Census B=0, all27children, no beam, shared minimised nogoods. Later calls resume the exact committed cursor/frontiers/store; completed work is retained. Only proved conflicts reject a prefix. A depth is RESOLVED only with no open and no unrun nodes. Work-complete propagation layers with open nodes do not establish exact legal-prefix counts.
+FREEZE1198 was committed and pushed before one import of the pinned public packet. Four seeded body-wise parent controls retain the24-cell E1/W1/E2 opening structure, histograms, copy windows and borders, with seed replay. Census B=0, all27children, no beam, shared minimised nogoods. Later calls resume the exact committed cursor/frontiers/store; completed work is retained. Only proved conflicts reject a prefix. Open counts are conservative at-visit upper bounds; a newly learned nogood is applied to an older frontier entry when it is revisited. A depth is RESOLVED only with no open and no unrun nodes. Work-complete propagation layers with open nodes do not establish exact legal-prefix counts.
 
 |group|packet|depth|nodes/expanded|fixed point|nogood|bounded|open|unrun|RESOLVED|
 |---|---|---|---|---|---|---|---|---|---|
@@ -71,7 +71,7 @@ NEXT: {nexttask}
 '''
  (ROOT/'notes/SIBPROP_20261108.md').write_text(text)
  summary=f'''<!-- BEGIN_DAILY_STEP1198 -->
-## Daily summary — November8,2026, step1198
+## Daily summary — November 8, 2026, step 1198
 
 We made the puzzle search reuse its work when it tries neighbouring opening guesses.
 Complete small-puzzle checks and two full practice-message checks passed, including deliberately broken versions that the checks caught.
@@ -81,7 +81,17 @@ No readable Eye text appeared, and the next useful task is to update only the ce
 <!-- END_DAILY_STEP1198 -->
 
 '''
- ledger=ROOT/'notes/IDEAS.md';body=ledger.read_bytes();body=re.sub(rb'<!-- BEGIN_DAILY_STEP1198 -->.*?<!-- END_DAILY_STEP1198 -->\n\n',b'',body,flags=re.S);rows=f"\n\n|1198|SIBPROP persistent opening tree|Tier1|Reuse propagation and learned conflicts should make no-hint opening trees affordable|Exact12puzzles; three-mode36sharingpairs;200AUNSATnogoods;2truepaths/G12exact; pilot={pilot.get('status')}; gate={gate.get('status')}; E1={e1.get('label')}; E4={e4.get('label')}; R={len(tail)}calls/{sum(t['grade'].get('success',False) for t in tail)}successes; readable0|UNCLEAR|[Report](SIBPROP_20261108.md)|\n";ledger.write_bytes(summary.encode()+body+rows.encode())
+ ledger=ROOT/'notes/IDEAS.md';body=ledger.read_bytes();body=re.sub(rb'<!-- BEGIN_DAILY_STEP1198 -->.*?<!-- END_DAILY_STEP1198 -->\n\n',b'',body,flags=re.S);rows=f'''
+
+<!-- SIBPROP1198_ROWS -->
+|Step|Hypothesis|Expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|---|
+|1198 S|Propagation and proved conflicts can be reused between sibling opening guesses.|Exact small-puzzle keysets remain unchanged while node work becomes cheaper.|Independent brute force; sharing off; undo mutant; reversed order; split runs;200A re-proofs.|UNCLEAR for cipher recovery; implementation controls PASS.|12fresh reduced puzzles;36three-mode sharing pairs;4split runs;200/200UNSAT;2true paths/G12exact;median{med:.6f}s,p95{p95:.6f}s.|
+|1198 pilot|Three no-hint branching orders can reach the planted opening cheaply.|At least1/2full planted keys with true opening retained, and both iid packets dead.|Letters/classes/words,180seconds per case; frozenB8 and cost-basedF_MAX.|UNCLEAR: {pilot.get('status')}; no fitted-recovery gate credit.|0/2full keys in every mode;F_MAX={[d['F_MAX'] for d in pilot.get('decisions',[])]};gate{gate.get('status')};fresh cases0.|
+|1198 census|Shared proof propagation can refute a complete Eye opening layer beyond depth2.|Every Eye prefix dead at a resolved layer while all4parent controls keep open prefixes.|No-beam E1/W1/E2 then E4/W4/E5 census with equal per-case caps and serialized continuation.|UNCLEAR: E1{e1.get('label')};E4{e4.get('label')};no readable text.|{[(c['tag'],[(l['depth'],l['nodes'],l['open'],l['unrun']) for l in c['levels']]) for c in e1.get('cases',[])]}.|
+|1198 tail|The same no-crib whole-packet tree can solve fresh bilingual plants under a longer cap.|At least1007/1027correct with legal full re-encryption and certified residual equivalence.|Fresh alternating English/Finnish1800secondR calls; outputs sealed before answers.|UNCLEAR: capped search does not exclude the host.|{len(tail)}calls;{sum(t['grade'].get('success',False) for t in tail)}threshold successes;no readable Eye text.|
+Detailed evidence: [SIBPROP](SIBPROP_20261108.md).
+''';ledger.write_bytes(summary.encode()+body+rows.encode())
  (ROOT/'README.md').write_text(f"# Noita Eye Messages\n\n**No readable Eye text appeared.** SIBPROP reuses propagation and proved conflicts across opening prefixes. Exact controls passed; no-hint pilot {pilot.get('status')}, fresh gate {gate.get('status')}. Deeper Eye and matched-null prefix censuses remain {e1.get('label')}; open nodes are unresolved.\n\n[Report](notes/SIBPROP_20261108.md) · [Prior CRIBTREE](notes/CRIBTREE_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)\n\nNEXT: {nexttask}\n")
  mp=ROOT/'data/research-map.json';d=read(mp);node=next(v for v in d['nodes'] if v['id']=='copy-structure-admission-1163');node['observed']+=f" Step1198SIBPROP: controls{control.get('status')};200independentnogoodproofs;2truepaths/G12exact; pilot{pilot.get('status')}; gate{gate.get('status')}; E1{e1.get('label')}; E4{e4.get('label')}; no readable Eye text.";node['limits']+=' Shared-prefix proof propagation does not establish legality for open nodes; deeper finite opening censuses only concern the frozen binary LP host.';node['next']=nexttask
  if 'evidence' in node:node['evidence'].append(dict(label='SIBPROP persistent sibling tree and deeper opening census',path='notes/SIBPROP_20261108.md'))
