@@ -1,0 +1,57 @@
+{
+  "additional_per_case_seconds": 239,
+  "all_population_caps_equal": true,
+  "allocation": "Sameintegercapforallpopulations,computedfromremainingclockbeforethisfreeze;mustexceedold120s. Atmost239extraand600totalsolverseconds.",
+  "before_additional_calls": true,
+  "controller": {
+    "bytes": 5883,
+    "path": "scripts/m103_1187_leftover_a.py",
+    "sha256": "5af00a8e0256e179b9cba49a6d3dfcc647f86a3a406be068e15c87a92300c53f"
+  },
+  "designs": [
+    "FERMENT25"
+  ],
+  "eligibility": "Resolved255-cellthresholdenginewithA1structuralwitness,A2andA2cPASS;FERMENT25hascertifiedrigidmedian145..222. Exactdeathpointsremainunknown.",
+  "end": "2026-11-08T03:00:46+00:00",
+  "first_point_cap": 180,
+  "further_point_cap": 60,
+  "initial": {
+    "bytes": 5367,
+    "path": "results/marathon103_1187_20261108/FREEZE1187.json",
+    "sha256": "a3ad4e090913e18a396a8241274f094bfad17d9357d4f810ca8d81564512a010"
+  },
+  "model": {
+    "bytes": 4944,
+    "path": "scripts/m103_1187_models.py",
+    "sha256": "63303d1ef069e191e3813364cd3b1f3c7e21d478bcc251a8be1d151c95247a09"
+  },
+  "original_case_outputs_immutable": true,
+  "purpose": "Ownernew1972leftover(a),samecachedactual/controlpacketsandfrozenexactsolver;exposedproofcontinuation,nofreshgateorindependentpredictionclaim.",
+  "raw_imports_added": 0,
+  "selection": "Firstlowestunresolvedcappedpoint,thenbinary/quarterbracketrefinement;noLMobjective.",
+  "solver": [
+    {
+      "bytes": 861,
+      "path": "scripts/m103_1187_engine.py",
+      "sha256": "b106bd37ed6262d81c4201272d85f5138ee5d2195147b90d3504982bea037860"
+    },
+    {
+      "bytes": 3685,
+      "path": "scripts/m103_1187_solver.py",
+      "sha256": "7ead7c9d84d3d7ade3b4c18c1c087b42c743020a28a7e9db175304bc884852a0"
+    },
+    {
+      "bytes": 3642,
+      "path": "scripts/m103_1187_cp.py",
+      "sha256": "ad4353836cb7bae01d40a66b7ab7df81be9d9de6c3d277cc48feded0ba10dca0"
+    },
+    {
+      "bytes": 4943,
+      "path": "scripts/m103_1187_native.cpp",
+      "sha256": "d448854dcb8f522a3c423a3018fd6037effc6edc14ae75d58b504a86e868d1c1"
+    }
+  ],
+  "threads": 1,
+  "total_case_seconds": 600,
+  "workers": 2
+}
