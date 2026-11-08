@@ -2,6 +2,11 @@
 from m6e1202_harness import *
 def main():
  clock('stage0_start');worker_allowance('stage0')
+ # These final book IDs were verified against catalogue and raw headers.
+ # RESERVATIONS1202 commits their1180-1201 disjointness before any plants.
+ reservation=read(R/'RESERVATIONS1202.json')
+ assert not {x['book']for x in reservation['books']}&set(reservation['excluded_books'])
+ assert [x['book']for x in reservation['books']]==[16,45,514,52021,53272,58087]
  inherited=ROOT/'results/rgate_1199_20261108';pm=ROOT/'results/phasem1_1196_20261108'
  f=read(inherited/'FREEZE1199.json')
  sources=['scripts/pm1196_baseline.cpp','scripts/pm1196_solver.cpp','scripts/pm1196_afhost.cpp','scripts/rg1199_selector.py','scripts/rg1199_null.py','scripts/pm1196_null.py','scripts/rg1199_nullnative.cpp','scripts/rg1199_limit.py']

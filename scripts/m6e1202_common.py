@@ -42,7 +42,7 @@ def clock(stage,**kw):
  print(json.dumps(x),flush=True);assert now<DEADLINE;return x
 def remaining():return (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
 def checkpoint(label):
- paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('m6e1202_*')]+[str(R.relative_to(ROOT)),'notes/M16EYE_20261108.md','notes/pending/step1202_IDEAS_ROWS.md'];paths=[p for p in paths if(ROOT/p).exists()]
+ paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('m6e1202_*')]+[str(R.relative_to(ROOT)),'notes/M16EYE_20261108.md','notes/pending/step1202_IDEAS_ROWS.md','notes/REQUEST_DRAFT_1202.md'];paths=[p for p in paths if(ROOT/p).exists()]
  subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
  subprocess.run(['git','-c','pack.threads=1','commit','-m','M16EYE1202: '+label],check=True)
