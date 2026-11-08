@@ -3,9 +3,13 @@
     1,
     5
   ],
-  "cap_each": 600,
-  "reason": "Tail stopped at final20minute admission reserve or complete exact bounds.",
-  "remaining_seconds": 1648.574819,
+  "cap_each": 300,
+  "final_wave_completed": [
+    "Eye",
+    "null0"
+  ],
+  "reason": "Final equal300second smaller-prefix wave; earlier capped bounds preserved.",
+  "remaining_seconds": 1259.380246,
   "rows": [
     {
       "hi": 1028,
@@ -32,6 +36,18 @@
             "sha256": "1fb21fb7f661c74488958f0c96553556ae32f2ceac47592cddd25986bca27f36"
           },
           "seconds": 595.219600792,
+          "status": "CAPPED"
+        },
+        {
+          "cap_each": 300,
+          "final_wave": true,
+          "h": 293,
+          "output": {
+            "bytes": 167,
+            "path": "generated/hv1201/outputs/death_extra_0.json",
+            "sha256": "cecadc92945902fab27253f37e9014d8f7d0a1dd676c6b90f46c38f8d21cd329"
+          },
+          "seconds": 295.593228875,
           "status": "CAPPED"
         }
       ]
@@ -61,6 +77,18 @@
             "sha256": "9c69a32e8080809c0f175bf1981903152bfda084780a780def213dffe3ca874e"
           },
           "seconds": 595.255318917,
+          "status": "CAPPED"
+        },
+        {
+          "cap_each": 300,
+          "final_wave": true,
+          "h": 257,
+          "output": {
+            "bytes": 167,
+            "path": "generated/hv1201/outputs/death_extra_1.json",
+            "sha256": "c52f99bc249dc33191877e1cc0940413bda30b87c2ec3cc0517694f4bcf39666"
+          },
+          "seconds": 295.488256375,
           "status": "CAPPED"
         }
       ]
@@ -120,6 +148,5 @@
       ]
     }
   ],
-  "scope": "Ascending body-major first-death rank. Death=max feasible prefix+1;1028 denotes full survival. Caps leave intervals unchanged; partial waves do not produce an exact rank.",
   "status": "INCOMPLETE_TIME_LIMIT"
 }
