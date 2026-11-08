@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "Eye_death_interval": [
+        200,
+        200
+      ],
+      "ascending_rank_interval": [
+        13,
+        13
+      ],
+      "denominator": 13,
+      "exact": true,
+      "full_SAT": 0,
+      "label": "SURVIVAL_EXCESS",
+      "name": "TEST",
+      "readable_Eye": false,
+      "readable_controls": 0,
+      "scope": "Cappedintervalsrankasunknown,notanexactempiricalrankorpvalue;25cellsrequiredforseparation."
+    },
+    {
+      "Eye_death_interval": [
+        100,
+        100
+      ],
+      "ascending_rank_interval": [
+        1,
+        1
+      ],
+      "denominator": 13,
+      "exact": true,
+      "full_SAT": 0,
+      "label": "EARLY_DEATH_EXCESS",
+      "name": "TEST",
+      "readable_Eye": false,
+      "readable_controls": 0,
+      "scope": "Cappedintervalsrankasunknown,notanexactempiricalrankorpvalue;25cellsrequiredforseparation."
+    },
+    {
+      "Eye_death_interval": [
+        100,
+        100
+      ],
+      "ascending_rank_interval": [
+        1,
+        13
+      ],
+      "denominator": 13,
+      "exact": true,
+      "full_SAT": 0,
+      "label": "NO_EXCESS",
+      "name": "TEST",
+      "readable_Eye": false,
+      "readable_controls": 0,
+      "scope": "Cappedintervalsrankasunknown,notanexactempiricalrankorpvalue;25cellsrequiredforseparation."
+    },
+    {
+      "Eye_death_interval": [
+        1028,
+        null
+      ],
+      "ascending_rank_interval": [
+        1,
+        13
+      ],
+      "denominator": 13,
+      "exact": false,
+      "full_SAT": 13,
+      "label": "UNKNOWN_CAPPED",
+      "name": "TEST",
+      "readable_Eye": false,
+      "readable_controls": 0,
+      "scope": "Cappedintervalsrankasunknown,notanexactempiricalrankorpvalue;25cellsrequiredforseparation."
+    },
+    {
+      "Eye_death_interval": [
+        1,
+        null
+      ],
+      "ascending_rank_interval": [
+        1,
+        13
+      ],
+      "denominator": 13,
+      "exact": false,
+      "full_SAT": 0,
+      "label": "UNKNOWN_CAPPED",
+      "name": "TEST",
+      "readable_Eye": false,
+      "readable_controls": 0,
+      "scope": "Cappedintervalsrankasunknown,notanexactempiricalrankorpvalue;25cellsrequiredforseparation."
+    }
+  ],
+  "controller": {
+    "bytes": 9482,
+    "path": "scripts/m103_1187_stage4.py",
+    "sha256": "ac1b0e958b39733c6e81cdb19e6cac8c0e6f7607be80a2583604dfb26adc2bf6"
+  },
+  "scope": "Syntheticintervals,survivalandearly25cellrules,tiesandrightcensoredunknown;noEyeinputread",
+  "status": "PASS"
+}

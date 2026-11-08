@@ -52,4 +52,11 @@ def one(name,seed,conditioned,out,querycap=60):
      elif us=='UNSAT':hi=upper
     break
  save()
-if __name__=='__main__':one(sys.argv[1],int(sys.argv[2]),bool(int(sys.argv[3])),Path(sys.argv[4]),int(sys.argv[5]) if len(sys.argv)>5 else 60)
+if __name__=='__main__':
+ out=Path(sys.argv[4]);claim=G/'claims'/out.name;claim.parent.mkdir(exist_ok=True)
+ if out.exists():sys.exit(0)
+ try:
+  with claim.open('x') as f:f.write(str(os.getpid()))
+ except FileExistsError:
+  print('OWN_A3_CASE_ALREADY_CLAIMED',out,flush=True);sys.exit(0)
+ one(sys.argv[1],int(sys.argv[2]),bool(int(sys.argv[3])),out,int(sys.argv[5]) if len(sys.argv)>5 else 60)

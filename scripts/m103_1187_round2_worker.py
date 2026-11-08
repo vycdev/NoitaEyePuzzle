@@ -4,6 +4,7 @@ import m103_1187_admission as adm
 from m103_1187_measure import measures,contract
 from m103_1187_column import statistic,band
 from m103_1187_source import source_packet
+from m103_1187_independent import encrypt as independent_encrypt
 
 def setup(name):
  # Reuse only the generic positive builder's root-coloring and repair logic.
@@ -47,21 +48,23 @@ def admission(name,out):
    vals.append(statistic(rows))
   arms[lang]=band(vals)
  col=arms['EN']['q025']<=50<=arms['EN']['q975'];np=sum(x.get('passing',False) for x in pairs)
- write(out,dict(name=name,A1=a1,A2=dict(pairs=pairs,passing=np,verdict='PASS' if np>=6 else 'CAP' if any(x['status']=='CAP' for x in pairs) else 'FAIL'),A2c=dict(bands=arms,verdict='PASS' if col else 'FAIL'),fitted_class='6856affinenamings',scope='Secondroundnarrowmechanicalrule,notS83modelregrade'))
+ write(out,dict(name=name,A1=a1,A2=dict(pairs=pairs,passing=np,verdict='PASS' if np>=6 else 'CAP' if any(x['status']=='CAP' for x in pairs) else 'FAIL'),A2c=dict(bands=arms,verdict='PASS' if col else 'FAIL'),fitted_class='6806affinenamings',scope='Secondroundnarrowmechanicalrule,notS83modelregrade'))
 
 def flexibility(name,seed,conditioned,out):
  ct=random_packet(seed,conditioned);r=decode(name,ct);r.update(name=name,seed=seed,conditioned=conditioned)
- # Every complete inverse path uses the same 6856 naming inventory. The
+ for w in r.get('witnesses',[]):assert independent_encrypt(name,w['key'],w['plaintext'])==ct
+ r['all_returned_keys_independent_replay']=True
+ # Every complete inverse path uses the same 6806 naming inventory. The
  # maximum first failure over it equals the first global UNSAT prefix.
  if r['status']=='UNSAT':
-  h=r['first_death_cell'];prev=prefix(ct,h-1);yes=decode(name,prev);no=decode(name,prefix(ct,h));assert yes['status']=='SAT' and no['status']=='UNSAT';r['boundary_witness']=yes['witnesses'][-1];r['bisection_boundary_checked']=True
+  h=r['first_death_cell'];prev=prefix(ct,h-1);yes=decode(name,prev);no=decode(name,prefix(ct,h));assert yes['status']=='SAT' and no['status']=='UNSAT';r['boundary_witness']=yes['witnesses'][-1];assert independent_encrypt(name,r['boundary_witness']['key'],r['boundary_witness']['plaintext'])==prev;r['bisection_boundary_checked']=True
  write(out,r)
 
 def controls(out):
  rng=random.Random(1187698000);full=[]
  for name in ROUND:
   pt=[[rng.randrange(27) for _ in range(n)] for n in L];key=[rng.randrange(1,83),rng.randrange(83)];ct=emit(name,key,pt);r=decode(name,ct,supplied=key);assert r['status']=='SAT' and r['witnesses'][-1]['plaintext']==pt;full.append(dict(name=name,correct=1027))
- write(out,dict(status='PASS',full=full,legality='Full6856tupleenumerationwithdeterministicinverseandliteralemitreplay. Thresholdfirstdeathreplayedexactlyatd-1SATanddUNSAT.',faults='Generic48miniatureexactlegality,twoindependentcontradictionsandnoinjectivitymutantalreadyinCONTROLS1187; affineadapterfullkeycontrolabove.'))
+ write(out,dict(status='PASS',full=full,legality='Full6806tupleenumerationwithdeterministicinverseandliteralemitreplay. Thresholdfirstdeathreplayedexactlyatd-1SATanddUNSAT.',faults='Generic48miniatureexactlegality,twoindependentcontradictionsandnoinjectivitymutantalreadyinCONTROLS1187; affineadapterfullkeycontrolabove.'))
 if __name__=='__main__':
  if sys.argv[1]=='admission':admission(sys.argv[2],Path(sys.argv[3]))
  elif sys.argv[1]=='controls':controls(Path(sys.argv[2]))

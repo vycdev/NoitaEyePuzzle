@@ -5,7 +5,7 @@ restricted affine naming makes exact complete legality measurable; its much
 smaller paid count predicts rigidity, which is tested rather than hidden.
 """
 from m103_1187_models import *
-ROUND={'SOW_RETURN':('mancala player','Collect the chosen pit, then sow counterclockwise, skipping the store pit on the return lap.'),'ROUTE_RELEASE':('railway signalman','Release both neighbouring route locks, then set the requested track switch.'),'CABLE_TUCK':('cable knitter','A letter picks a strand and tucks it to the far side of the four-strand cable.'),'GRAIN_RETURN':('sandpile modeller','Add at a selected site; threshold-two topplings send one grain left with an open left sink.'),'SPELL_SUSTAIN':('Noita wand builder','Letter class rearms one recharge timer while the other two decay by two ticks.'),'DUPLEX_ECHO':('telegraph engineer','Remember two emitted residues modulo7; shift their order on even source ranks.')}
+ROUND={'SOW_RETURN':('mancala player','Collect the chosen pit, then sow counterclockwise, skipping the store pit on the return lap.'),'ROUTE_RELEASE':('railway signalman','Release both neighbouring route locks, then set the requested track switch.'),'CABLE_TUCK':('cable knitter','A letter picks a strand and tucks it to the far side of the four-strand cable.'),'GRAIN_RETURN':('sandpile modeller','Add at a selected site; threshold-two topplings send one grain left with an open left sink.'),'SPELL_SUSTAIN':('Noita wand builder','Letter class rearms one recharge timer while only its left neighbour decays; the third timer holds.'),'DUPLEX_ECHO':('telegraph engineer','Remember two emitted residues modulo7; shift their order on even source ranks.')}
 BASE={'SOW_RETURN':'SOW15','ROUTE_RELEASE':'INTERLOCK16','CABLE_TUCK':'CABLE24','GRAIN_RETURN':'AVALANCHE16','SPELL_SUSTAIN':'RECHARGE27','DUPLEX_ECHO':'ECHO49'}
 
 def step(name,s,a):
@@ -25,7 +25,7 @@ def step(name,s,a):
     if j:p[j-1]+=1
   return sum(v<<j for j,v in enumerate(p))
  if name=='SPELL_SUSTAIN':
-  p=[max(0,s//3**j%3-2) for j in range(3)];p[a%3]=2;return sum(v*3**j for j,v in enumerate(p))
+  p=[s//3**j%3 for j in range(3)];j=a%3;p[(j-1)%3]=max(0,p[(j-1)%3]-1);p[j]=2;return sum(v*3**j for j,v in enumerate(p))
  if name=='DUPLEX_ECHO':
   u,v=divmod(s,7);z=emission('ECHO49',s,a)%7;return 7*z+v if a%2==0 else 7*v+z
  raise KeyError(name)
@@ -66,7 +66,7 @@ def decode(name,ct,crib=None,supplied=None):
 
 def freeze():
  bits=math.log2(82*83);rows=[]
- for name,(persona,mechanism) in ROUND.items():rows.append(dict(name=name,persona=persona,mechanism=mechanism,mechanical_bits=0,naming_bits=bits,key_count='82*83',text_dependency='Persistentletter-updatedmechanics,orciphertexttworesiduehistory,before49',expected_random_survivor_log2_upper={str(n):bits+n*math.log2(27/83) for n in (49,1027)},legality='Enumerateall6856affinenamings;deterministicinversepath;maximum firstinvalidcellovereverykeyisexactfirstdeath. No greedyUNSAT.',decode_test='FullsuppliedkeyandNH24ifA3median>=255; otherwiseRIGID',novelty='Freshmechanicalrule,creditedextensionofinitialpersona;no broadnovelaxisclaim',model_class='RestrictedaffineS83subclass,newproposalnotwideninganyforbiddenmodel'))
- write(R/'ROUND2_FREEZE1187.json',dict(rows=rows,models=pin('scripts/m103_1187_round2.py'),A1='Literalpublicfactcontractwitness,12spositivebuilder',A2='sameCOPYCORE1169eightpairedplantsnulls',A2c='same100ENA27and100FIA30columnbands',A3='8iid8openingconditioned,all6856keys exactfirstdeath;60sreachablecap/call, fullkeycontrols;RIGIDifmedian<255',seeds='1187670000+1000design+sample andopening+100',scope='Leftover(c)prospective secondround;affinenamingrestrictioncharged,notpresentedasrepairtoS83models'))
+ for name,(persona,mechanism) in ROUND.items():rows.append(dict(name=name,persona=persona,mechanism=mechanism,mechanical_bits=0,naming_bits=bits,key_count='82*83',text_dependency='Persistentletter-updatedmechanics,orciphertexttworesiduehistory,before49',expected_random_survivor_log2_upper={str(n):bits+n*math.log2(27/83) for n in (49,1027)},legality='Enumerateall6806affinenamings;deterministicinversepath;maximum firstinvalidcellovereverykeyisexactfirstdeath. No greedyUNSAT.',decode_test='FullsuppliedkeyandNH24ifA3median>=255; otherwiseRIGID',novelty='Freshmechanicalrule,creditedextensionofinitialpersona;no broadnovelaxisclaim',model_class='RestrictedaffineS83subclass,newproposalnotwideninganyforbiddenmodel'))
+ write(R/'ROUND2_FREEZE1187.json',dict(rows=rows,models=pin('scripts/m103_1187_round2.py'),A1='Literalpublicfactcontractwitness,12spositivebuilder',A2='sameCOPYCORE1169eightpairedplantsnulls',A2c='same100ENA27and100FIA30columnbands',A3='8iid8openingconditioned,all6806keys exactfirstdeath;60sreachablecap/call, fullkeycontrols;RIGIDifmedian<255',seeds='1187670000+1000design+sample andopening+100',scope='Leftover(c)prospective secondround;affinenamingrestrictioncharged,notpresentedasrepairtoS83models'))
  checkpoint('leftover second round six mechanical proposals and complete affine legality freeze')
 if __name__=='__main__':freeze()
