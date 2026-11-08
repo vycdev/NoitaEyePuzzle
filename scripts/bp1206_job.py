@@ -23,6 +23,7 @@ class Job:
   if self.smoke:
    # All filesystem opens of real Eye routes fail, including accidental imports.
    forbidden={(ROOT/p).resolve()for p in [self.f['Eye']['cache'],'data/derived/messages.json']}
+   for root in [Path('/Users/vycdev/code/NoitaEyePuzzle-lane3'),Path('/Users/vycdev/code/NoitaEyePuzzle-longjob-m1family_1200')]:forbidden.add((root/self.f['Eye']['cache']).resolve())
    def audit(event,args):
     if event=='open'and isinstance(args[0],(str,bytes,os.PathLike)):assert Path(os.fsdecode(args[0])).resolve()not in forbidden,'STANDIN_EYE_ACCESS_FORBIDDEN'
    sys.addaudithook(audit)
@@ -174,7 +175,8 @@ class Job:
   else:
    assert not marker.exists(),'Interrupted import without durable cache: no second Eye import'
    write(marker,dict(utc=utc(),gate='PASS',one_Eye_decode_reserved=True))
-   raw=(ROOT/self.f['Eye']['cache']).read_bytes();assert hashlib.sha256(raw).hexdigest()==self.f['Eye']['sha256'];ct=json.loads(raw)['ciphertext'];assert list(map(len,ct))==L
+   from bp1206_gated_packet import load_after_pass
+   ct,access=load_after_pass(self.p/f'gate_{name}_RESULT.json',frozen,self.f['Eye']['cache'],self.f['Eye']['sha256']);write(self.p/f'inputs/eye_{name}.access.json',access)
    write(cache,dict(ct=ct))
   imported=self.s.setdefault('Eye_imported_designs',[])
   if name not in imported:imported.append(name);self.s['Eye_imports']=len(imported);self.save('Eye_import_'+name)
