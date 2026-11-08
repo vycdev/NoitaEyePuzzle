@@ -21,6 +21,7 @@ def resources():
 
 def manifest():
  p=G/'generated_manifest.json';rows=[];sealed={x['path']:x for x in read(R/'EYE_PAYLOAD_PINS1187.json')['files']} if (R/'EYE_PAYLOAD_PINS1187.json').exists() else {}
+ if (R/'EYE_ROUND2_PAYLOAD_PINS1187.json').exists():sealed.update({x['path']:x for x in read(R/'EYE_ROUND2_PAYLOAD_PINS1187.json')['files']})
  for f in sorted(G.rglob('*')):
   if f.is_file() and f!=p:
    if f.name.startswith('eye'):
