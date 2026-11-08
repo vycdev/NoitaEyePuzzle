@@ -1,7 +1,0 @@
-BASEMEM admitted all three alternative-base M1-3 puzzle clocks, and all three passed exact controls; 0 were POWERED in the frozen English/Finnish R pilots. No fresh owner gate or Eye call ran, no readable Eye text appeared, and the tested post-m1family1200 draft remains unsubmitted.
-
-|Date / Tier / ID|Question and method|Result and limits|
-|---|---|---|
-|2026-11-08 / Tier1 /1203-BASEMEM|Unchanged per-letter M1-3 memory on COSTAS19/STERN17/BEATTY17; paid counts, 200 paired draws per panel cell, independent encoders, unary/noncommuting-copy and reduced separation screens.|3/3 admitted; B=490.747808, counting horizon 302.930746 cells;5/5 K=50 cells each; T0 fails 5/5. Source-prior descriptive admission only. [Report](../BASEMEM_20261108.md).|
-|2026-11-08 / Tier1 /1203-R|Port base-table parameter into frozen 1186 R engine, exact controls, S1199-style selector and 1,800 s EN/FI pilots.|3/3 controls PASS: 36 keysets, 18 mutants, 3 UNSAT faults, 3 key-only 1027/1027; POWERED 0/3. CAPPED remains UNKNOWN, no family exclusion. [Pilots](../../results/basemem_1203_20261108/PILOT1203.json).|
-|2026-11-08 / Tier1 /1203-DRAFT|Fresh owner gate then one Eye R call per PASS, all frozen/sealed; tested start/checkpoint/TERM/KILL/resume.|No gate/Eye calls; 4 h budget or power prerequisite prevents gate. 15 stand-in calls, 0 Eye imports; draft unsubmitted and not launch-ready; no SIGNAL/Tier 2/gate credit. [Draft](../../results/basemem_1203_20261108/REQUEST_DRAFT_1203.json).|

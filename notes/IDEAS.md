@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1207 -->
+## Daily summary — November 8, 2026, step 1207
+
+We safely removed twenty-seven old folders of generated research data after checking their age, ignore rules and recent references.
+The cleanup recovered about three billion bytes, but the volume still had less than the required free space to start the puzzle searches.
+We verified that the earlier program, clue pattern, practice inputs and saved baseline results still match their recorded fingerprints.
+No new search, recovery test or real-message decode ran, and no readable Eye text appeared.
+The next task is to resolve the protected disk usage before resuming the same frozen practice comparison.
+<!-- END_DAILY_STEP1207 -->
+
 <!-- BEGIN_DAILY_STEP1205 -->
 ## Daily summary — November 8, 2026, step 1205
 
@@ -27028,3 +27038,27 @@ The M1-6 R result was NO_EYE; no readable Eye text appeared. The new chain engin
 |1205 SKELR structure|1|Letter-free equal-plaintext form ties add a useful middle crib rung|Public-fact implication proof; 200 fresh segmented-source plants; 200 structural nulls|CONTROLS PASS; form hypothesis only|S1/S2 200/200; wrong shifts 0/200; S2 nominal non-implied bits M1-6 1141.173001, CARRY 1179.212101, A30 1177.653743; not conditional entropy|notes/SKELR_20261108.md; results/skelr_1205_20261108/SKELETON1205.json|
 |1205 SKELR engine|1|Pinned OLD and HOSTVAR exact search can enforce form ties|Complete R/brute versus SK/filtered keysets, supplied keys, shifted faults, symmetry|CONTROLS PASS|36 reduced puzzles,18 cross49;3x1027 exact;6 wrong-skeleton faults UNSAT; reflection preserves all ties|notes/SKELR_20261108.md; results/skelr_1205_20261108/CONTROLS1205.json|
 <!-- END_ROWS_STEP1205 -->
+
+
+BASEMEM admitted all three alternative-base M1-3 puzzle clocks, and all three passed exact controls; 0 were POWERED in the frozen English/Finnish R pilots. No fresh owner gate or Eye call ran, no readable Eye text appeared, and the tested post-m1family1200 draft remains unsubmitted.
+
+|Date / Tier / ID|Question and method|Result and limits|
+|---|---|---|
+|2026-11-08 / Tier1 /1203-BASEMEM|Unchanged per-letter M1-3 memory on COSTAS19/STERN17/BEATTY17; paid counts, 200 paired draws per panel cell, independent encoders, unary/noncommuting-copy and reduced separation screens.|3/3 admitted; B=490.747808, counting horizon 302.930746 cells;5/5 K=50 cells each; T0 fails 5/5. Source-prior descriptive admission only. [Report](../BASEMEM_20261108.md).|
+|2026-11-08 / Tier1 /1203-R|Port base-table parameter into frozen 1186 R engine, exact controls, S1199-style selector and 1,800 s EN/FI pilots.|3/3 controls PASS: 36 keysets, 18 mutants, 3 UNSAT faults, 3 key-only 1027/1027; POWERED 0/3. CAPPED remains UNKNOWN, no family exclusion. [Pilots](../../results/basemem_1203_20261108/PILOT1203.json).|
+|2026-11-08 / Tier1 /1203-DRAFT|Fresh owner gate then one Eye R call per PASS, all frozen/sealed; tested start/checkpoint/TERM/KILL/resume.|No gate/Eye calls; 4 h budget or power prerequisite prevents gate. 15 stand-in calls, 0 Eye imports; draft unsubmitted and not launch-ready; no SIGNAL/Tier 2/gate credit. [Draft](../../results/basemem_1203_20261108/REQUEST_DRAFT_1203.json).|
+
+
+BASEPRE1206 is measuring an exact outer-tuple quotient and a necessary feasibility prefilter for the unchanged M1-3 STERN17, BEATTY17 and COSTAS19 puzzle models. No fresh gate or Eye decode has run at this checkpoint; all numerical work so far is synthetic.
+
+|Tier|Hypothesis|Expected observation|Test|Result|Numbers / receipt|
+|---|---|---|---|---|---|
+|1|Exact site-set alias removal plus a sound naming/offset prefilter can make BASEMEM1203 outer sweeps practical.|Identical complete reduced key sets and faster full synthetic sweeps.|Full outer census, independent complete reduced enumeration, fresh planted filter controls, timed synthetic sweeps.|UNCLEAR — in progress|Each base:17,205,568 representatives of17,423,360 raw tuples; singleton/two-member classes16,987,776/217,792. [BASEPRE](../BASEPRE_20261108.md).|
+
+
+<!-- BEGIN_ROWS_STEP1207 -->
+|Step|Tier|Hypothesis|Expected observation|Test|Result|Numbers / receipt|
+|---|---|---|---|---|---|---|
+|1207 SKELR2 disk|1|Unreferenced ignored pre-1181 bulk can safely release enough space to resume the frozen skeleton comparison.|At least 15 GiB free; solver launch requires at least 8 GiB.|59 old directory candidates; exact recent tracked metadata and prompt directory-name scans; ignore and tracked-file checks; whole eligible directories only.|UNCLEAR — external disk blocker; all solver stages skipped by owner rule.|27 directories removed; 2,845,364,224 allocated bytes; cleanup leaves 6,676,480,000 bytes (6.22 GiB). [Report](SKELR2_20261108.md), [disk audit](../results/skelr2_1207_20261108/DISK1207.json).|
+|1207 SKELR2 resume|1|S2 form ties improve the unchanged M1-6 search, with redundant S1 as a no-op control.|SAT with planted key or at least threefold depth/speed gain; then powered pilot and fresh gate.|Read-only checkpoint verification; no solver launch while below disk minimum.|UNCLEAR — NOT_RUN_DISK; no new gate credit, family exclusion, readable output or Eye access.|13 pinned files verified; inherited R EN/FI depths 12/13 in 595.002/595.002 s; S2/S1 and CARRY/A30 not run. [Matched receipt](../results/skelr2_1207_20261108/MATCHED1207.json).|
+<!-- END_ROWS_STEP1207 -->
