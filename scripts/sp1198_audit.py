@@ -19,7 +19,7 @@ def main():
  tail=R/'TAIL_R1198.jsonl'
  if tail.exists():
   for line in tail.read_text().splitlines():
-   row=read_row=json.loads(line);a=read(ROOT/row['plant']['answer']['path']);assert pin(row['plant']['answer']['path'])==row['plant']['answer'];pp=physical(a['model'],a['ciphertext'],a['sigma'],a['h'],a['plaintext']);counts['fresh_tail_planted_keys']+=1;cells+=sum(map(len,pp))
+   row=json.loads(line);a=read(ROOT/row['plant']['answer']['path']);assert pin(row['plant']['answer']['path'])==row['plant']['answer'];pp=physical(a['model'],a['ciphertext'],a['sigma'],a['h'],a['plaintext']);counts['fresh_tail_planted_keys']+=1;cells+=sum(map(len,pp))
  for p in read(R/'PINS1198.json')['files']:assert pin(p['path'])==p,p['path']
  for b in read(R/'SOURCES1198.json')['books']:
   for k in ('raw','normalized'):assert pin(b[k]['path'])==b[k]
