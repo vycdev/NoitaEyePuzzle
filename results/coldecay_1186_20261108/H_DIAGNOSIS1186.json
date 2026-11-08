@@ -1,0 +1,119 @@
+{
+  "AF_and_naming_supplied_tau_hidden": [
+    {
+      "correct": 1027,
+      "equivalent": true,
+      "exact": true,
+      "gate_success": true,
+      "output": {
+        "bytes": 3257,
+        "path": "generated/cd1186/outputs/G_N_r6_0.json",
+        "sha256": "8508467499b1ffb38cfaa4dce9798c2650a277f1702f64efa6caf6e6fd6394f1"
+      },
+      "plant": 0,
+      "status": "SAT"
+    },
+    {
+      "correct": 1027,
+      "equivalent": true,
+      "exact": true,
+      "gate_success": true,
+      "output": {
+        "bytes": 3317,
+        "path": "generated/cd1186/outputs/G_N_r6_1.json",
+        "sha256": "9698342d8991c1a4b9ee719094dadcdf4aca84522d1f879738e43b2735b980de"
+      },
+      "plant": 1,
+      "status": "SAT"
+    }
+  ],
+  "AF_and_tau_supplied_naming_hidden": [
+    {
+      "correct": 1027,
+      "equivalent": true,
+      "exact": true,
+      "gate_success": true,
+      "output": {
+        "bytes": 3254,
+        "path": "generated/cd1186/outputs/G_H_r6_0.json",
+        "sha256": "c3876bfde39177267d6be500e3d917484ddc776a91b53f2e166fa8f9152441bc"
+      },
+      "plant": 0,
+      "status": "SAT"
+    },
+    {
+      "correct": 1027,
+      "equivalent": true,
+      "exact": true,
+      "gate_success": true,
+      "output": {
+        "bytes": 3317,
+        "path": "generated/cd1186/outputs/G_H_r6_1.json",
+        "sha256": "a2495b030bbed54e96597a4cc673a42515f3a5e9e311bf0de50bfca9ee26fd53"
+      },
+      "plant": 1,
+      "status": "SAT"
+    }
+  ],
+  "H_tau_supplied_naming_hidden": [
+    {
+      "correct": null,
+      "equivalent": false,
+      "exact": false,
+      "gate_success": false,
+      "status": "CAPPED"
+    },
+    {
+      "correct": null,
+      "equivalent": false,
+      "exact": false,
+      "gate_success": false,
+      "status": "CAPPED"
+    }
+  ],
+  "interpretation": "H success with R failure isolates added reusable-tau search cost within this exposure. H capped remains UNKNOWN; exact G_H shows naming can be solved with AF coordinates andtau supplied, so joint mechanical enumeration/search is the remaining practical bottleneck, not a proof of complexity. G_N supplies AF plus naming and hides tau, with the same120s component cap as G_H; paired outcomes separate naming-only from tau-only difficulty conditional on true AF coordinates.",
+  "outputs": [
+    {
+      "branches": 119715,
+      "complete": false,
+      "global_settings": 73,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 642,
+        "path": "generated/cd1186/logs/H_r6_0.monitor.json",
+        "sha256": "f1452edb8ec475ef15f3afebbfd2fa15f1f59cf98074b4773bbdb483fc5e0eb1"
+      },
+      "nodes": 392576,
+      "output": {
+        "bytes": 174,
+        "path": "generated/cd1186/outputs/H_r6_0.json",
+        "sha256": "85f6e16eb01fdfeaedae3a0ac756e7606c82c6f2f1cd0d3dc51fac58073c810a"
+      },
+      "relaxation_survivors": 73,
+      "seconds": 600.057826083,
+      "solved_horizon": 0,
+      "status": "CAPPED"
+    },
+    {
+      "branches": 120112,
+      "complete": false,
+      "global_settings": 13,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 642,
+        "path": "generated/cd1186/logs/H_r6_1.monitor.json",
+        "sha256": "2c211b85a11fcd0b68f85fcad22c647108987065c4449b9c5e513ff3734a3ce1"
+      },
+      "nodes": 61952,
+      "output": {
+        "bytes": 173,
+        "path": "generated/cd1186/outputs/H_r6_1.json",
+        "sha256": "d7ae92e064ac43d23eabe183cdbffde92991e3a6e9dc9ffa9d56ff29be3230ac"
+      },
+      "relaxation_survivors": 13,
+      "seconds": 600.011175542,
+      "solved_horizon": 0,
+      "status": "CAPPED"
+    }
+  ]
+}
