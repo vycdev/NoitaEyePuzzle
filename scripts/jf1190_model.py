@@ -11,9 +11,10 @@ def contexts(name,A=27):
  raise ValueError(name)
 
 def config(name):
- cfg=read(ROOT/'results/letterphase_1180_20261107/DECODER_FREEZE1180.json')['model'].copy();r=int(name[-1]);n=len(contexts(name));tb=n*math.log2(r)
- cfg.update(family=name,r=r,table_entries=n,context_pairs=contexts(name),AF_total_paid_bits=cfg['total_paid_bits'],table_paid_bits=tb,nominal_counting_only=True,alias_scope='AF canonical rank/shared-shift quotient inherited. Context values numeric, no r! quotient. Unreachable contexts omitted. Unused-on-a-packet entries are observational aliases; further clock/naming aliases not assumed absent. Counting horizon is an upper-bound first-moment diagnostic, not a recovery or identifiability proof.')
+ cfg=read(ROOT/'results/letterphase_1180_20261107/DECODER_FREEZE1180.json')['model'].copy();r=int(name[-1]);n=len(contexts(name));reachable=n-30 if name.startswith('VOWEL')else n;tb=reachable*math.log2(r)
+ cfg.update(family=name,r=r,table_entries=n,reachable_table_entries=reachable,context_pairs=contexts(name),AF_total_paid_bits=cfg['total_paid_bits'],table_paid_bits=tb,nominal_counting_only=True,alias_scope='AF canonical rank/shared-shift quotient inherited. Context values numeric, no r! quotient. Unreachable vowel contexts are observational aliases, canonicalized0 in fresh draws/completions and not paid; raw legal keys may carry ignored values. Unused-on-a-packet entries are observational aliases; further clock/naming aliases not assumed absent. Counting horizon is an upper-bound first-moment diagnostic, not a recovery or identifiability proof.')
  cfg['mechanical_paid_bits']+=tb;cfg['total_paid_bits']+=tb;cfg['counting_horizon']=cfg['total_paid_bits']/math.log2(83/27)
+ cfg['AF_mechanical_schedules']=cfg['mechanical_schedules'];cfg['table_choices']=r**reachable;cfg['mechanical_schedules']*=cfg['table_choices'];cfg['first_moment_crossover']=cfg['counting_horizon'];cfg['counting_first_death_estimate']=cfg['counting_horizon']
  return cfg
 
 def state0(name):return (-1,0 if name.startswith(('SPACE','COUNT'))else -1)
@@ -31,7 +32,11 @@ def advance(name,state,a,A=27):
  if name.startswith('WORD'):return a,-1 if a==A-1 else a if b<0 else b
  raise ValueError(name)
 def draw(seed,cfg):
- rng=random.Random(seed);key={k:rng.choice(cfg[v])for k,v in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]};key['offsets']=[rng.choice(v)for v in cfg['body_offsets']];key['tau']=[rng.randrange(cfg['r'])for _ in range(cfg['table_entries'])];sig=list(range(83));rng.shuffle(sig);return key,sig
+ rng=random.Random(seed);key={k:rng.choice(cfg[v])for k,v in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]};key['offsets']=[rng.choice(v)for v in cfg['body_offsets']];key['tau']=[rng.randrange(cfg['r'])for _ in range(cfg['table_entries'])];sig=list(range(83));rng.shuffle(sig)
+ if cfg['family'].startswith('VOWEL'):
+  for i,(a,b)in enumerate(contexts(cfg['family'])):
+   if a in VOWELS and b!=VOWELS.index(a):key['tau'][i]=0
+ return key,sig
 @lru_cache(None)
 def ranks(h):
  order=sorted(range(83),key=lambda x:(((x+7*h+5)%83).bit_count()%(1+h%6),(x+7*h+5)%83));out=[0]*83

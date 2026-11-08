@@ -14,4 +14,5 @@ if __name__=='__main__':
  if k:s+=' '.join(map(str,[k['period'],k['rank'],k['multiplier'],k['power'],k['shift'],*k['offsets']]))+'\n'
  s+=str(int(tau is not None))+'\n'
  if tau is not None:s+=' '.join(map(str,tau))+'\n'
- p=G/f'tmp/{Path(sys.argv[1]).stem}.txt';p.write_text(s);os.execv(str(G/'jf1190_solver'),[str(G/'jf1190_solver'),str(p),sys.argv[2]])
+ s+='1\n'+rows(x['reference'])+str(x['min_differences'])+'\n'if x.get('reference')else'0\n'
+ p=G/f'tmp/{Path(sys.argv[1]).stem}.txt';p.write_text(s);binary=G/('jf1190_solver_alt'if x.get('reference')else'jf1190_solver');os.execv(str(binary),[str(binary),str(p),sys.argv[2]])

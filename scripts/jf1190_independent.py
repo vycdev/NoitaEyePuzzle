@@ -27,6 +27,7 @@ def replay(cfg,key,sigma,pt):
 
 def check(o,cfg,ct):
  from jf1190_model import legal
+ if o.get('status')=='SAT':assert list(map(len,o['plaintext']))==list(map(len,ct)),'Full SAT must cover every ciphertext cell'
  for w in ([o]if o.get('status')=='SAT'else[])+([o['prefix_witness']]if o.get('prefix_witness')else[]):
   key=w['key']|dict(tau=w['tau']);assert legal(cfg,key,w['sigma']);got=replay(cfg,key,w['sigma'],w['plaintext']);assert got==[r[:len(p)]for r,p in zip(ct,w['plaintext'])];assert all(len(p)<=len(c)for p,c in zip(w['plaintext'],ct))
 

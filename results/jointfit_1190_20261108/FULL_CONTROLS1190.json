@@ -1,0 +1,28 @@
+{
+  "memory_mutant": "Removed memory accepts supplied fixed-component packet production rejects for both designs. The fixed-key premise is essential; hidden all-zero tables remain legal production keys.",
+  "rows": [
+    {
+      "cells": 1027,
+      "correct": 1027,
+      "name": "VOWEL3",
+      "status": "PASS"
+    },
+    {
+      "cells": 1027,
+      "correct": 1027,
+      "name": "PAIR2",
+      "status": "PASS"
+    },
+    {
+      "fault": 0,
+      "independent_premise": "Same plaintext letter at same reset clock must emit equal glyphs under common injective naming.",
+      "status": "UNSAT"
+    },
+    {
+      "fault": 1,
+      "independent_premise": "Different plaintext letters at same reset clock must emit different glyphs under injective AF source and naming.",
+      "status": "UNSAT"
+    }
+  ],
+  "status": "PASS"
+}
