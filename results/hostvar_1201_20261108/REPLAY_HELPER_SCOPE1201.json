@@ -1,0 +1,15 @@
+{
+  "checked_helper": {
+    "bytes": 1173,
+    "path": "scripts/hv1201_replay_checked.py",
+    "sha256": "8964613133951e710e02a753c980d300daa1f67aa93bf494cc3cd1ded63a5b42"
+  },
+  "correction": "The frozen replay helper validates key domains, then attempts a universal power1reflection even for fixed-u/c reduced controls. Those reflections lie outside that reduced menu. The checked helper guards only these derived candidates; raw returned-key and scalar physical checks are unchanged. It will run after solver children finish.",
+  "decoder_solver_inputs_budgets_gates_unchanged": true,
+  "frozen_files_not_modified": true,
+  "preserved_helper": {
+    "bytes": 2791,
+    "path": "scripts/hv1201_replay.py",
+    "sha256": "2b7e749b99f52c1f2c29ad39b7201e15612e57405d23bc071419eb81cca347d7"
+  }
+}
