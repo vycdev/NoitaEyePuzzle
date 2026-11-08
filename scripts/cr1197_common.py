@@ -47,6 +47,12 @@ def checkpoint(message):
     if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode==0:return
     subprocess.run(['git','-c','pack.threads=1','commit','-m','COLRED1197 '+message],cwd=ROOT,check=True)
     for _ in range(8):
-        if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT).returncode==0:return
-        subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],cwd=ROOT,check=True)
+        remaining=12600-(datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(START)).total_seconds()-10
+        if remaining<1:raise RuntimeError('Hard task limit: commit saved locally; push not admitted')
+        try:
+            if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT,timeout=min(60,remaining)).returncode==0:return
+        except subprocess.TimeoutExpired:pass
+        remaining=12600-(datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(START)).total_seconds()-10
+        if remaining<1:raise RuntimeError('Hard task limit while retrying push')
+        subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],cwd=ROOT,check=True,timeout=min(60,remaining))
     raise RuntimeError('Push remains rejected after 8 rebases')

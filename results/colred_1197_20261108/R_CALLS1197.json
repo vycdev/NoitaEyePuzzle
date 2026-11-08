@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-08T10:45:34.055755+00:00",
+  "utc": "2026-11-08T11:15:53.866133+00:00",
   "rows": [
     {
       "tag": "FI1189_R3_1800",
@@ -72,6 +72,39 @@
       },
       "monitor_seconds": 2275.5948037910275,
       "peak_rss_bytes": 12042240,
+      "no_gate_credit": true
+    },
+    {
+      "tag": "EN1189_R6_1800",
+      "language": "EN",
+      "cap": 1800,
+      "r": 6,
+      "input": "generated/mg1189/inputs/packet_ladder_0.json",
+      "answer": "generated/mg1189/answers/ladder_0.json",
+      "result": {
+        "status": "CAPPED",
+        "seconds": 1801.747078167,
+        "nodes": 10,
+        "branches": 265472,
+        "memo_hits": 0,
+        "global_settings": 1,
+        "relaxation_survivors": 1,
+        "solved_horizon": 0,
+        "complete": false
+      },
+      "grade": {
+        "status": "CAPPED",
+        "correct": null,
+        "gate_success": false,
+        "reencryption": false
+      },
+      "resource": {
+        "path": "results/colred_1197_20261108/RESOURCE_EN1189_R6_1800.json",
+        "bytes": 685,
+        "sha256": "3f99dc5058d24a9cab5e3855060c2d7ba10368c59d2f6c5694f3a475873cfa01"
+      },
+      "monitor_seconds": 1802.061117208039,
+      "peak_rss_bytes": 38535168,
       "no_gate_credit": true
     }
   ],

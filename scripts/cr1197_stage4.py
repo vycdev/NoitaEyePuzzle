@@ -1,11 +1,13 @@
 """Serial closeout controls, independent replay, pins and owned bulk manifest."""
-import json,random,subprocess
+import json,random,signal,subprocess,time
 from cr1197_common import *
 from cr1197_solver import call,configs
 from cr1197_cipher import encode,grade
 
 def pychild(script,cap,tag):
-    clock('stage4_before_'+tag)
+    elapsed=clock('stage4_before_'+tag)
+    cap=min(cap,int(12600-elapsed-40))
+    if cap<1:raise RuntimeError('Hard awake limit prevents helper admission: '+tag)
     receipt=OUT/(tag+'_RESOURCE1197.json')
     subprocess.run([PYTHON,str(ROOT/'scripts/cr1197_limit.py'),'--mode','libproc','--cap',str(cap),
                     '--memory',str(6*1024**3),'--receipt',str(receipt),'--',script],check=True,cwd=ROOT)
@@ -21,6 +23,15 @@ def r6_control():
     g=grade(o,answer,cfg);assert g['correct']==1027 and g['reencryption'],g
     dump('R6_PHYSICAL_CONTROL1197',dict(utc=utc(),status='PASS',grade=g,tau_values=list(range(6)),
                                      all27letters_in_every_body=True,answer=pin(ap),not_gate_credit=True))
+
+def supervisor_abort_control():
+    clock('stage4_supervisor_interrupt_control')
+    rp=OUT/'SUPERVISOR_interrupt1197.json';lp=BULK/'logs/supervisor_interrupt.log'
+    with lp.open('w') as f:
+        child=subprocess.Popen([PYTHON,str(ROOT/'scripts/cr1197_limit.py'),'--mode','libproc','--cap','60',
+             '--memory',str(6*1024**3),'--receipt',str(rp),'--',str(BULK/'tmp/dummy.py'),'exit','10'],stdout=f,stderr=subprocess.STDOUT,cwd=ROOT)
+        time.sleep(1);child.send_signal(signal.SIGTERM);child.wait(timeout=10)
+    receipt=json.loads(rp.read_text());assert receipt['reason']=='INTERRUPTED' and receipt['reaped']
 
 def preservation_and_manifest():
     clock('stage4_preservation_and_manifest')
@@ -44,7 +55,14 @@ def preservation_and_manifest():
           excluded='Only task-local ignored cache entries and .gitignore; no other clone or scratch traversal.'))
 
 def main():
-    clock('stage4_start');r6_control()
+    clock('stage4_start');r6_control();supervisor_abort_control()
+    calls=json.loads((OUT/'R_CALLS1197.json').read_text())
+    qualifying=any(x.get('language')=='FI' and x.get('grade',{}).get('gate_success') for x in calls['rows'])
+    if qualifying:
+        pychild('scripts/cr1197_assets.py',60,'ASSET_PREP')
+        pychild('scripts/cr1197_parent.py',120,'PARENT_PREFLIGHT')
+        pychild('scripts/cr1197_prepare_draft.py',60,'DRAFT_PREPARE')
+        pychild('scripts/cr1197_test_longjob.py',600,'LONGJOB_TEST')
     pychild('scripts/cr1197_support_audit.py',180,'SUPPORT_AUDIT')
     pychild('scripts/cr1197_replay.py',60,'REPLAY')
     preservation_and_manifest();clock('stage4_controls_complete')

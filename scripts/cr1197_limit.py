@@ -29,7 +29,9 @@ def main():
     lib=ctypes.CDLL('/usr/lib/libproc.dylib',use_errno=True) if a.mode=='libproc' else None
     if lib:lib.proc_pidinfo.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_uint64,ctypes.c_void_p,ctypes.c_int];lib.proc_pidinfo.restype=ctypes.c_int
     buf=ctypes.create_string_buffer(96);tick=time.monotonic();child=subprocess.Popen(command);peak=0;faults=0;reason=None;status=None;usage=None;max_faults=0;last_errno=0;samples=0;peak_threads=0
+    def interrupted(*_):raise KeyboardInterrupt
     try:
+        signal.signal(signal.SIGTERM,interrupted)
         while True:
             pid,status0,ru=os.wait4(child.pid,os.WNOHANG)
             if pid:status=status0;usage=ru;break
@@ -46,6 +48,8 @@ def main():
             if reason:
                 child.kill();_,status,usage=os.wait4(child.pid,0);break
             time.sleep(.25)
+    except KeyboardInterrupt:
+        reason='INTERRUPTED'
     finally:
         if status is None:
             child.kill();_,status,usage=os.wait4(child.pid,0)
