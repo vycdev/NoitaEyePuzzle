@@ -75,11 +75,11 @@ NEXT: {nexttask}
  daily=f'''<!-- BEGIN_DAILY_STEP1195 -->
 ## Daily summary — November 8, 2026, step 1195
 
-We checked a search that tries the common opening one letter at a time against complete small puzzle answers.
-The no-hint practice search was {pilot.get('status','unresolved').lower().replace('_',' ')} within its fixed time allowance.
-The fresh whole-search recovery check was {gate.get('status','unresolved').lower().replace('_',' ')}, so it supplied no new decoding permission.
-The real-message prefix comparison was {census.get('label','unresolved').lower()}, and the separate literal-opening menu gave {menu.get('status','unresolved').lower().replace('_',' ')}.
-No readable Eye text appeared, and the next task is to share proved constraints between sibling opening guesses on practice puzzles.
+We checked a search that tries the common opening one letter at a time and confirmed its answers on twelve small puzzles.
+The practice search lost both planted openings when its time allowance forced it to keep only one choice.
+That failure meant we did not attempt the fresh test needed to decode the real messages without an opening clue.
+The real-message prefix comparison remained unresolved, and the written opening menu returned {menu.get('counts',{}).get('real',{}).get('SAT',0)} complete answers against {menu.get('counts',{}).get('decoy',{}).get('SAT',0)} from random guesses.
+{'Readable Eye text appeared' if readable else 'No readable Eye text appeared'}, and the next task is to save and reuse work between similar opening guesses on practice puzzles.
 <!-- END_DAILY_STEP1195 -->
 
 '''
