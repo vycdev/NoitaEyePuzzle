@@ -11,7 +11,8 @@ def main():
    q=subprocess.run(['git','cat-file','-e','origin/main:results/hostvar_1201_20261108/INDEPENDENT_PLANTS1201.json'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
    if q.returncode==0:break
   time.sleep(20)
- run('hv1201_stage1.py','freeze');run('hv1201_stage1.py','eye')
+ if not(R/'FREEZE1201A.json').exists():run('hv1201_stage1.py','freeze')
+ if not(R/'INDEPENDENT_EYE1201.json').exists():run('hv1201_stage1.py','eye')
  for v in('RTL','CARRY','A30'):
   if remaining()<3000:break
   run('hv1201_variants.py','controls',v)
@@ -34,6 +35,6 @@ def main():
  if remaining()>1600:run('hv1201_tail.py')
  write(R/'STAGES1201.json',dict(powered=powered,remaining_seconds=remaining(),stop_utc=dt.datetime.now(dt.timezone.utc).isoformat(),unpiloted=[v for v in('RTL','CARRY','A30')if not(R/f'PILOT_{v}1201.json').exists()],no_long_job_submitted=True))
  from hv1201_harness import child
- m=child(['scripts/hv1201_replay.py'],300,'final_physical_replay');assert m['reason']=='EXIT'
+ m=child(['scripts/hv1201_replay.py','--worker'],300,'final_physical_replay');assert m['reason']=='EXIT'
  checkpoint('stage5 bounded pilots gates and first-death tail complete')
 if __name__=='__main__':main()

@@ -7,11 +7,16 @@ def plant(variant,seed,tag,lang,book):
  write(p,dict(config=c,key=k,sigma=s,plaintext=pt,ct=ct,provenance=prov,seed=seed,language=lang,book=book));write(ip,dict(ct=ct));return dict(answer=pin(p),packet=pin(ip),seed=seed,language=lang,book=book)
 def controls(variant):
  from hv1201_controls import controls as reduced
- clock('stage2_controls',variant=variant);reduced(variant)
+ clock('stage2_controls',variant=variant)
+ if not(R/'SUPERVISOR_SELFTEST1201.json').exists():
+  from hv1201_supervisor_checks import main as supervisor_checks
+  supervisor_checks()
+ reduced(variant)
  p=plant(variant,1201107000+['RTL','CARRY','A30'].index(variant),f'fullcontrol_{variant}','EN',768);a=read(ROOT/p['answer']['path']);o=call(dict(config=a['config'],ct=a['ct'],supplied=a['key'],sigma=a['sigma'],tau=a['key']['tau']),60,f'fullcontrol_{variant}','driver');check(o,a['config'],a['ct']);assert o['status']=='SAT'and o['plaintext']==a['plaintext'],o
  write(R/f'ADMIT_{variant}1201.json',dict(status='ADMITTED',reduced=pin(R/f'CONTROLS_{variant}1201.json'),full_supplied_key=dict(status='PASS',correct=1027,seconds=o['seconds']),counting=next(x for x in read(R/'VARIANTS1201.json')['rows']if x['variant']==variant)))
  checkpoint(f'stage2 {variant} twelve complete-keyset and full physical controls')
 def pilot(variant,tail=False):
+ tail=tail or (dt.datetime.now(dt.timezone.utc)-START).total_seconds()+1800>8400
  clock('stage3_pilot'if not tail else'stage5_pilot',variant=variant);assert remaining()>1900+1200;assert read(R/f'ADMIT_{variant}1201.json')['status']=='ADMITTED'
  i=['RTL','CARRY','A30'].index(variant);base=1201600000 if tail else 1201100000;pp=[plant(variant,base+10000*i+100+j,f'pilot_{variant}_{j}',lang,book)for j,(lang,book)in enumerate([('EN',768),('FI',13164)])];c=config(variant);jobs=[(dict(config=c,ct=read(ROOT/p['packet']['path'])['ct']),1800,f'pilot_{variant}_{j}','driver')for j,p in enumerate(pp)]
  write(R/f'PILOT_INPUT_{variant}1201.json',dict(packets=pp,cap_each=1800,order=['EN','FI'],supplied='None',all_before_decode=True,gate_credit=False));oo=batch(jobs);write(R/f'PILOT_SEAL_{variant}1201.json',dict(outputs=[o['output']for o in oo],both_sealed_before_answers=True))

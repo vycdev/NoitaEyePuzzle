@@ -1,7 +1,10 @@
 """Independent scalar physical replay of owned step1201 returned keys."""
 from hv1201_common import *
 def physical(c,k,sigma,pt):
- A=c['alphabet'];assert sorted(sigma)==list(range(83));assert len(k['tau'])==A and all(v in range(3)for v in k['tau']);rows=[];prev=None
+ A=c['alphabet']
+ for f,d in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]:assert k[f]in c[d]
+ assert len(k['offsets'])==9 and all(v in c['body_offsets'][b]for b,v in enumerate(k['offsets']))
+ assert sorted(sigma)==list(range(83));assert len(k['tau'])==A and all(v in range(3)for v in k['tau']);rows=[];prev=None
  for b,plain in enumerate(pt):
   if not c['carry']:prev=None
   row=[]
