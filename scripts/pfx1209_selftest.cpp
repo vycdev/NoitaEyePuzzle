@@ -9,7 +9,7 @@ int literalRank(int a,int c,int t,int b,int v,const Clock&en){
  if(t>=49&&b){int e=2*b+1;while(gcd(e,82)!=1)e++;z=(power((z+3*b)%83,e,83)+b*b)%83;}return z;
 }
 int main(int argc,char**argv){
- ifstream in(argv[1]);Clock proto;if(!readclock(in,proto))return 2;int fixed;in>>fixed;vector<int>given=readvec(in);if(!in)return 3;ofstream receipt(argv[2]);receipt<<"{\"status\":\"PASS\",\"cases\":[";mt19937 rng(1204007777);
+ ifstream in(argv[1]);Clock proto;if(!readclock(in,proto))return 2;int fixed;in>>fixed;vector<int>given=readvec(in);if(!in)return 3;ofstream receipt(argv[2]);receipt<<"{\"status\":\"PASS\",\"cases\":[";mt19937 rng(1209000077);
  for(int z=0;z<12;z++){
   Clock en;en.S=proto.S;en.C=proto.C;en.r=fixed?proto.r:2;en.steps=proto.steps;en.reset=proto.reset;en.context=proto.context;en.early=proto.early;en.late=proto.late;en.resets=proto.resets;en.copyReset=proto.copyReset;en.initial=proto.initial;en.A=2+(z%2);en.init();en.periods={13};en.ks={0};en.us={1};en.es={1};en.cs={0,1};for(auto&o:en.offsets)o={0};en.enumerate=true;en.tauGiven=fixed;en.heldtau=given;en.deadline=chrono::steady_clock::now()+chrono::seconds(60);
   int n=z<6?2:61;vector<vector<int>>pt(2,vector<int>(n)),data=pt,crib=pt;vector<int>tau(en.C);for(int&v:tau)v=rng()%en.r;if(fixed)tau=given;int pc=rng()%2;array<int,83>sig;iota(sig.begin(),sig.end(),0);shuffle(sig.begin(),sig.end(),rng);if(n>2)en.sigma=vector<int>(sig.begin(),sig.end());

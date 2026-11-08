@@ -6,7 +6,7 @@ _TABLES=None
 def prepare():
  global _TABLES
  tabs={};sources=[]
- for x in read(R/'SOURCES1204.json')['books']:
+ for x in read(R/'SOURCES1209.json')['books']:
   if x['role']!='calibration':continue
   txt=re.sub('[^a-z]+',' ',unicodedata.normalize('NFKD',(ROOT/x['body']['path']).read_text().lower()).encode('ascii','ignore').decode()).strip();seq=np.fromiter((ABC.index(c)for c in txt),np.int64);ix=((seq[:-3]*27+seq[1:-2])*27+seq[2:-1])*27+seq[3:];counts=np.bincount(ix,minlength=27**4).astype(np.float64);tab=np.log((counts+1)/(counts.sum()+27**4));p=G/f'selector_{x["language"]}.npy';np.save(p,tab);tabs[x['language']]=tab;sources.append(dict(book=x['book'],language=x['language'],body=x['body'],table=pin(p)))
  _TABLES=tabs;return sources
@@ -31,7 +31,7 @@ def reflection_audit(cfg):
  return dict(legal=True,context_map=[mapping[c]for c in range(cfg['contexts'])],reachable_pairs_checked=pairs_count)
 
 def freeze(ds):
- sources=prepare();audits={d['name']:reflection_audit(d)for d in ds};dump('SELECTOR1204',dict(utc=utc(),name='S1199 adapted only by exact clock automorphism filter',sources=sources,score='maxEN/FIadd-onecharacter4gramloglikelihoodmean; body boundaries never crossed; identity on ties',members='Identity; alphabetreflection only when full DFA numeric-context conjugacy proof passes. Every candidate also independently physically reencrypts.',language_enters_search=False,reflection_audits=audits))
+ sources=prepare();audits={d['name']:reflection_audit(d)for d in ds};dump('SELECTOR1209',dict(utc=utc(),name='S1199 adapted only by exact clock automorphism filter',sources=sources,score='maxEN/FIadd-onecharacter4gramloglikelihoodmean; body boundaries never crossed; identity on ties',members='Identity; alphabetreflection only when full DFA numeric-context conjugacy proof passes. Every candidate also independently physically reencrypts.',language_enters_search=False,reflection_audits=audits))
  return audits
 
 def scores(pt):
@@ -45,7 +45,7 @@ def scores(pt):
 
 def select(o,cfg,ct):
  if o['status']!='SAT':return o,dict(selected='none',members=[])
- valid(o,cfg,ct);members=[('identity',o)];audit=read(R/'SELECTOR1204.json')['reflection_audits'][cfg['name']]
+ valid(o,cfg,ct);members=[('identity',o)];audit=read(R/'SELECTOR1209.json')['reflection_audits'][cfg['name']]
  if o['key']['power']==1 and audit['legal']:
   k=resultkey(o);tau=[0]*cfg['contexts']
   for c,d in enumerate(audit['context_map']):tau[d]=k['tau'][c]

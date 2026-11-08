@@ -12,7 +12,7 @@ class Corpus:
     def __init__(self, lang, mode='A27', book=None):
         self.rows = []
         self.abc = 'abcdefghijklmnopqrstuvwxyzåäö ' if mode == 'A30' else ABC if mode != 'A26' else ABC[:26]
-        for x in read(R / 'SOURCES1204.json')['books']:
+        for x in read(R / 'SOURCES1209.json')['books']:
             if x['language'] != lang or x['book'] != book:
                 continue
             body = (ROOT / x['body']['path']).read_text().lower()

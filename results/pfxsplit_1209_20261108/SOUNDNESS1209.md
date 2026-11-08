@@ -1,0 +1,13 @@
+# Engine P necessary-condition proof
+
+For the two frozen models, every late transition and reset preserves the numeric clock context. The engine verifies this property from the serialized tables and uses the acceleration only with a supplied public context-to-detent table. Otherwise it uses the original DFA search.
+
+For a legal AF tuple and a body context v, each suffix cell t >= 24 must assign its glyph an inverse name in the image of the A-letter AF site set under that cell's rank permutation, followed after49 by the body chart. The intersection for all occurrences of a glyph in that body is therefore a necessary domain. Every legal body offset and every context is retained as an alternative. Empty intersections reject alternatives. Taking the union over alternatives and intersecting common inverse-naming domains across bodies only removes impossible inverse names. Repeating these operations, removing alternatives with an empty common domain, and requiring Hall matching preserve every complete legal puzzle key. Stopping propagation early loses pruning only.
+
+Identical first24 ciphertext cells imply identical first24 plaintext cells: at BOS the states and phases agree; inductively, the shared key and equal prior states give the same injective letter-to-glyph map, so equal glyphs force equal letters and equal successor states. Their frozen contexts must agree. This implication is applied only to actual identical24-cell reset prefixes, never to guessed semantic or copied spans.
+
+Rank-image masks depend on the exact AF site SET, period and rank, rather than the letter names in that set. A rejected relaxed set can therefore reject another tuple with that exact same set, provided the packet, supplied naming and public tables are fixed. Only rejections are cached. Accepted sets retain every AF tuple and pass to the original exact DFA, which enforces all early transitions, frozen counts, plaintext cells, offsets and one shared naming permutation. Set equality is not claimed to preserve vowel or word-initial classes.
+
+Cache contents are cleared on a new search and whenever period, rank or prefix length changes. Requirement lists are rebuilt when the packet prefix length changes. Full controls enumerate complete reduced legal key sets against an independently computed literal-rank oracle, including traces across49 and all unused naming completions quotiented.
+
+The diagnostic prefix witness consists of already assigned chronological letters and a complete Hall matching of their surviving naming domains. It is independently physically replayed before it contributes a certified prefix lower bound. A cap never establishes an exclusion or an exact first-death cell.
