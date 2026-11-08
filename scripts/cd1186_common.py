@@ -17,8 +17,16 @@ TREE=[(i,j,fork(i,j)) for i,j in itertools.combinations(range(9),2)]
 COPIES=[(i,54+3*i,j,54+3*j,34) for i,j in itertools.combinations(range(3),2)]+[(i,50+2*(i-3),j,50+2*(j-3),34) for i,j in itertools.combinations(range(3,9),2)]
 SHA='92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f';RULE='cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69'
 def read(p):return json.loads(Path(p).read_text())
+def compact(x):
+ if isinstance(x,list):return [compact(v)for v in x]
+ if isinstance(x,dict):
+  drop={'plaintext','sigma','key','tau','prefix_witness'}if x.get('status')in('SAT','UNSAT','CAPPED')and isinstance(x.get('output'),dict)else set()
+  return {k:compact(v)for k,v in x.items()if k not in drop}
+ return x
 def write(p,x):
- p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,indent=2,sort_keys=True,allow_nan=False)+'\n')
+ p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
+ if p.is_relative_to(R):x=compact(x)
+ p.write_text(json.dumps(x,indent=2,sort_keys=True,allow_nan=False)+'\n')
 def pin(p):
  p=Path(p);p=p if p.is_absolute() else ROOT/p
  return dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())

@@ -36,6 +36,9 @@ def evaluate_profile(ct):
 
 def main():
  clock('stage3_before');f=read(R/'FREEZE1186.json');freeze_head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();assert subprocess.check_output(['git','status','--porcelain','--',str(R/'FREEZE1186.json')],text=True).strip()==''
+ for p in f['code']:assert pin(ROOT/p['path'])==p,('FREEZE_DRIFT',p['path'])
+ subprocess.run(['git','fetch','origin','main'],check=True)
+ assert subprocess.run(['git','merge-base','--is-ancestor',freeze_head,'origin/main']).returncode==0
  # Only authorized cached1179packet, same as1183. Resolve exact path from
  # committed1183freeze metadata; never search raw or other output folders.
  cache=ROOT/f['packet_path'];raw=cache.read_bytes();assert hashlib.sha256(raw).hexdigest()==SHA
@@ -45,12 +48,16 @@ def main():
  write(R/'SELECTION1186.json',dict(rstar=r,paid_bits=read(R/'MODEL1186.json')['bits'][str(r)],selected_by_frozen_profile_rule=True,pilot_powered=powered))
  # A selected powered family requires its fresh ladder/gate before full Eye
  # recovery. Ungated calls below ask legality/first-death only.
- from cd1186_validation import selected_validation
- validation=selected_validation(r,powered)
+ from cd1186_validation import selected_validation,diagnose_H
+ H=diagnose_H(r)
+ validation=selected_validation(r,powered);validation['H']=H
  write(R/'VALIDATION1186.json',validation)
  cap=f['first_death_cap'];rows=[];packets=[('iid'+str(i),random_packet(1186990000+i))for i in range(6)]+[('opening'+str(i),random_packet(1186991000+i,True))for i in range(6)]
  # Controls first, Eye last; all same frozen solver, cap and finite key family.
- write(R/'FIRST_DEATH_INPUT_SEAL1186.json',dict(controls=[dict(label=k,seed=1186990000+i if i<6 else 1186991000+i-6,input=None)for i,(k,_)in enumerate(packets)],equal_caps=cap,order=[k for k,_ in packets]+['Eye'],no_language_search=True))
+ descriptors=[]
+ for i,(label,data)in enumerate(packets):
+  path=G/f'inputs/comparison_packet_{label}.json';write(path,dict(ct=data));descriptors.append(dict(label=label,seed=1186990000+i if i<6 else 1186991000+i-6,input=pin(path)))
+ write(R/'FIRST_DEATH_INPUT_SEAL1186.json',dict(controls=descriptors,Eye=pin(local),equal_caps=cap,order=[k for k,_ in packets]+['Eye'],no_language_search=True))
  for tag,data in packets+[('Eye',ct)]:
   if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+cap+30>11400:
    rows.append(dict(label=tag,status='UNRUN_TIME_LIMIT'));continue
