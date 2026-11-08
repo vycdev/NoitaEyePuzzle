@@ -6,7 +6,7 @@ from bp1206_pilot import plant
 from bp1206_selector import select
 ORDER=['M1_STERN17','M1_BEATTY17','M1_COSTAS19']
 def main(name):
- clock('absorbing_tail_'+name);cap=int(os.environ.get('BP1206_TAIL_CAP','600'));assert 300<=cap<=1800;cfg=next(c for c in designs()if c['name']==name);di=ORDER.index(name);pp=[plant(cfg,1206158000+100*di+i,lang,book,f'tail_{name}_{i}')for i,(lang,book)in enumerate([('EN',83),('FI',34722)])]
+ clock('absorbing_tail_'+name);cap=int(os.environ.get('BP1206_TAIL_CAP','600'));assert 300<=cap<=1800;assert remaining()>2*cap+650,'TIME_LIMIT: entire sealed timing pair plus closeout cannot fit';cfg=next(c for c in designs()if c['name']==name);di=ORDER.index(name);pp=[plant(cfg,1206158000+100*di+i,lang,book,f'tail_{name}_{i}')for i,(lang,book)in enumerate([('EN',83),('FI',34722)])]
  dump('TAIL_INPUT_SEAL_'+name,dict(packets=pp,cap=cap,Eye_imports=0,owner_gate_credit=False));oo=[]
  for i,p in enumerate(pp):
   assert remaining()>cap+625,'TIME_LIMIT: full frozen tail cap plus closeout cannot fit';tag=f'tail_{name}_{i}';o=call(dict(config=cfg,ct=read(ROOT/p['packet']['path'])['ct']),cap,tag,heartbeat=lambda:print(tag,utc(),flush=True));oo.append(o)
