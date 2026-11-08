@@ -1,7 +1,7 @@
 """Literal M1 AF rules and independent physical replay."""
 from cd1186_common import *
 def config(r=3):
- cfg=read(ROOT/'results/letterphase_1180_20261107/DECODER_FREEZE1180.json')['model'].copy();cfg.update(family='M1',r=r,tau_values=list(range(r)),clock='phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49');return cfg
+ cfg=read(ROOT/'results/letterphase_1180_20261107/DECODER_FREEZE1180.json')['model'].copy();cfg.update(family='M1',r=r,tau_values=list(range(r)),clock='phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49');cfg['AF_total_paid_bits']=cfg['total_paid_bits'];cfg['mechanical_schedules']*=r**27;cfg['mechanical_paid_bits']+=27*math.log2(r);cfg['total_paid_bits']+=27*math.log2(r);cfg['first_moment_crossover']=cfg['total_paid_bits']/math.log2(83/27);cfg['counting_first_death_estimate']=cfg['first_moment_crossover'];return cfg
 
 def draw(seed,cfg):
  rng=random.Random(seed);key={k:rng.choice(cfg[v])for k,v in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]};key['offsets']=[rng.choice(v)for v in cfg['body_offsets']];key['tau']=[rng.randrange(cfg['r'])for _ in range(27)];sig=list(range(83));rng.shuffle(sig);return key,sig
@@ -37,4 +37,4 @@ def result_key(o):return o['key']|dict(tau=o['tau'])
 def check(o,cfg,ct):
  if o['status']=='SAT':assert replay(cfg,result_key(o),o['sigma'],o['plaintext'])==ct
  if o.get('prefix_witness'):
-  p=o['prefix_witness'];assert replay(cfg,result_key(p),p['sigma'],p['plaintext'])==[row[:len(pr)]for row,pr in zip(ct,p['plaintext'])]
+  p=o['prefix_witness'];assert not(o['status']=='UNSAT'and list(map(len,p['plaintext']))==list(map(len,ct))),'Full prefix witness contradicts UNSAT';assert replay(cfg,result_key(p),p['sigma'],p['plaintext'])==[row[:len(pr)]for row,pr in zip(ct,p['plaintext'])]

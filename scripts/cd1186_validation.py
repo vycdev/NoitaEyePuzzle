@@ -39,7 +39,7 @@ def selected_validation(r,powered):
     a=read(ROOT/p['answer']['path']);ct=null(a['ciphertext'],1186150002+i)if isnull else a['ciphertext'];s=dict(config=config(r),ct=ct,first_death=(rung=='R'))
     if rung!='R':s['crib']=[[v if t<int(rung[1:])else -1 for t,v in enumerate(row)]for row in a['plaintext']]
     inputs.append((a,ct,isnull))
-    if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+130>7500:outs.append(dict(status='UNRUN_TIME_LIMIT'))
+    if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+130>9600:outs.append(dict(status='UNRUN_TIME_LIMIT'))
     else:outs.append(call(s,120,f'ladder_{rung}_r{r}_{i}'+('_null'if isnull else'')))
   write(R/f'LADDER_SEAL_{rung}1186.json',dict(outputs=outs,all4sealed_before_grading=True))
   gs=[null_grade(o,config(r),ct)if isnull else grade(o,a)for o,(a,ct,isnull)in zip(outs,inputs)];passed=all(g.get('success',g.get('gate_success',False))for g in gs);rows.append(dict(rung=rung,outputs=outs,grades=gs,passed=passed));write(R/'LADDER1186.json',dict(rows=rows))
@@ -53,6 +53,6 @@ def selected_validation(r,powered):
    a=read(ROOT/p['answer']['path']);ct=null(a['ciphertext'],1186450000+i)if isnull else a['ciphertext'];s=dict(config=config(r),ct=ct,first_death=(Lstar=='R'))
    if Lstar!='R':s['crib']=[[v if t<int(Lstar[1:])else -1 for t,v in enumerate(row)]for row in a['plaintext']]
    inputs.append((a,ct,isnull))
-   outs.append(dict(status='UNRUN_TIME_LIMIT')if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+130>7500 else call(s,120,f'gate_r{r}_{i}'+('_null'if isnull else'')))
+   outs.append(dict(status='UNRUN_TIME_LIMIT')if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+130>9600 else call(s,120,f'gate_r{r}_{i}'+('_null'if isnull else'')))
  write(R/'GATE_OUTPUT_SEAL1186.json',dict(outputs=outs,all8sealed_before_grading=True));gs=[null_grade(o,config(r),ct)if isnull else grade(o,a)for o,(a,ct,isnull)in zip(outs,inputs)];passed=sum(g.get('gate_success',False)for g in gs[:4])>=3 and all(g.get('success',False)for g in gs[4:]);write(R/'OWNER_GATE1186.json',dict(status='PASS'if passed else'FAIL',grades=gs,outputs=outs,Lstar=Lstar))
  return dict(pilot_powered=True,ladder=rows,gate='PASS'if passed else'FAIL',Lstar=Lstar)

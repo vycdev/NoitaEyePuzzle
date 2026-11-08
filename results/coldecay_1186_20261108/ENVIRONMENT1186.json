@@ -1,0 +1,27 @@
+{
+  "clang": [
+    "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "Target: arm64-apple-darwin27.0.0",
+    "Thread model: posix",
+    "InstalledDir: /Library/Developer/CommandLineTools/usr/bin"
+  ],
+  "machine": "arm64",
+  "network": "Two public Gutenberg books plus authorized Git delivery; no package installs.",
+  "numpy": "2.5.4",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "rebuild_commands": [
+    "clang++ -std=c++17 -O3 scripts/cd1186_solver_v1.cpp -o generated/cd1186/cd1186_solver_v1_rebuilt",
+    "clang++ -std=c++17 -O3 scripts/cd1186_solver.cpp -o generated/cd1186/cd1186_solver_v2_rebuilt",
+    "clang++ -std=c++17 -O3 scripts/cd1186_selftest.cpp -o generated/cd1186/cd1186_selftest_rebuilt"
+  ],
+  "source_urls": [
+    "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+    "https://www.gutenberg.org/cache/epub/11940/pg11940.txt"
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  }
+}

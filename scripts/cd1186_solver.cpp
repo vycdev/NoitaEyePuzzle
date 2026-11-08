@@ -9,20 +9,26 @@ struct Memory:Engine {
  int A=27;bool enumerate=false;vector<string> solutionSet;int r=3;array<int,27> tau{},heldtau{},outtau{};bool tauGiven=false;
  long branches=0,relaxed=0,memoHits=0;vector<pair<int,int>> cells;vector<int> letters;
  unordered_set<string> dead;static constexpr size_t MEMOMAX=30000;
- array<array<int,27>,24> preT{};array<bool,24> preOK{};
+ array<int,27> sites{};array<Bits,24> preM{};array<array<Bits,24>,9> postM{};array<array<int,27>,24> preT{};array<bool,24> preOK{};
  array<array<array<int,27>,24>,9> postT{};array<array<bool,24>,9> postOK{};
- void resetmaps(){preOK.fill(false);for(auto& a:postOK)a.fill(false);}
- const array<int,27>& at(int b,int t,int v){
-  int j=mod((t<49?t:t-align[b]+key.o[b])+v,key.P);
-  if(!preOK[j]){for(int a=0;a<27;a++)preT[j][a]=ranks[j+key.P*key.k][(key.u*powers[key.e][a]+key.c)%83];preOK[j]=true;}
-  if(t<49)return preT[j];
-  if(!postOK[b][j]){for(int a=0;a<27;a++)postT[b][j][a]=charts[b][preT[j][a]];postOK[b][j]=true;}
+ array<Bits,24> unionPre{};array<bool,24> unionPreSeen{};array<array<Bits,24>,9> unionPost{};array<array<bool,24>,9> unionPostSeen{};
+ void resetmaps(){for(int a=0;a<27;a++)sites[a]=(key.u*powers[key.e][a]+key.c)%83;preOK.fill(false);unionPreSeen.fill(false);for(auto& a:postOK)a.fill(false);for(auto& a:unionPostSeen)a.fill(false);}
+ const array<int,27>& phaseTable(int b,bool post,int j){
+  if(!preOK[j]){for(int a=0;a<27;a++)preT[j][a]=ranks[j+key.P*key.k][sites[a]];preM[j]=0;for(int a=0;a<A;a++)preM[j]|=Bits(1)<<preT[j][a];preOK[j]=true;}
+  if(!post)return preT[j];
+  if(!postOK[b][j]){for(int a=0;a<27;a++)postT[b][j][a]=charts[b][preT[j][a]];postM[b][j]=0;for(int a=0;a<A;a++)postM[b][j]|=Bits(1)<<postT[b][j][a];postOK[b][j]=true;}
   return postT[b][j];
  }
+ const array<int,27>& at(int b,int t,int v){return phaseTable(b,t>=49,mod((t<49?t:t-align[b]+key.o[b])+v,key.P));}
  int known(int b,int t){return b<(int)crib.size()&&t<(int)crib[b].size()?crib[b][t]:-1;}
+ Bits allstates(int b,int t){
+  bool post=t>=49;int j=mod(post?t-align[b]+key.o[b]:t,key.P);bool& seen=post?unionPostSeen[b][j]:unionPreSeen[j];Bits& cache=post?unionPost[b][j]:unionPre[j];
+  if(!seen){cache=0;for(int v=0;v<r;v++){int q=(j+v)%key.P;phaseTable(b,post,q);cache|=post?postM[b][q]:preM[q];}seen=true;}return cache;
+ }
  Bits unary(int b,int t){
   int cr=known(b,t),pv=t?known(b,t-1):-1;Bits m=0;int vs=!t?1:(tauGiven&&pv>=0?1<<heldtau[pv]:(1<<r)-1);
-  for(int v=0;v<r;v++)if(vs>>v&1){const auto& T=at(b,t,v);if(cr>=0)m|=Bits(1)<<T[cr];else for(int a=0;a<A;a++)m|=Bits(1)<<T[a];}
+  if(cr<0&&vs==(1<<r)-1)return allstates(b,t);
+  for(int v=0;v<r;v++)if(vs>>v&1){int j=mod((t<49?t:t-align[b]+key.o[b])+v,key.P);const auto& T=phaseTable(b,t>=49,j);if(cr>=0)m|=Bits(1)<<T[cr];else m|=t<49?preM[j]:postM[b][j];}
   return m;
  }
  bool relax(Dom& d,int b,int lo,int hi){
@@ -124,10 +130,12 @@ void mw(ostream& out,const Answer& a,const array<int,27>& tau){witnessjson(out,a
 #ifndef CD1186_LIBRARY
 int main(int argc,char** argv){
  if(argc!=3)return 2;ifstream in(argv[1]);Memory en;double seconds;int fd;in>>seconds>>fd>>en.r;en.periods=readvec(in);en.ks=readvec(in);en.us=readvec(in);en.es=readvec(in);en.cs=readvec(in);for(auto& o:en.offsets)o=readvec(in);auto data=readrows(in),crib=readrows(in);en.sigma=readvec(in);in>>en.supplied;if(en.supplied){in>>en.held.P>>en.held.k>>en.held.u>>en.held.e>>en.held.c;for(int& o:en.held.o)in>>o;}in>>en.tauGiven;if(en.tauGiven)for(int& a:en.heldtau)in>>a;if(!in)return 3;
- auto start=chrono::steady_clock::now();en.deadline=start+chrono::milliseconds((long)(seconds*1000));en.init();int best=0,n=0;for(auto& r:data)n+=r.size();Answer last;array<int,27> wt{};auto a=en.run(data,crib,fd,best,last,wt);
- ofstream out(argv[2]);out.precision(15);out<<"{\"status\":\""<<(a.status==1?"SAT":a.status==0?"UNSAT":"CAPPED")<<"\",\"complete\":"<<(a.status==2?"false":"true")<<",\"seconds\":"<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<",\"nodes\":"<<en.nodes<<",\"branches\":"<<en.branches<<",\"global_settings\":"<<en.globals<<",\"relaxation_survivors\":"<<en.relaxed<<",\"memo_hits\":"<<en.memoHits<<",\"solved_horizon\":"<<(a.status==1?n:best);
+ auto start=chrono::steady_clock::now();en.deadline=start+chrono::milliseconds((long)(seconds*1000));en.init();int best=0,n=0;for(auto& r:data)n+=r.size();Answer last;array<int,27> wt{};auto a=en.run(data,crib,false,best,last,wt);long fullGlobals=en.globals,fullBranches=en.branches,fullNodes=en.nodes;bool boundaryExact=false;
+ if(fd&&a.status==0){auto boundary=en.run(data,crib,true,best,last,wt);if(boundary.status==1){cerr<<"Full UNSAT conflicts with full frontier witness"<<endl;return 4;}boundaryExact=boundary.status==0;}
+
+ ofstream out(argv[2]);out.precision(15);out<<"{\"status\":\""<<(a.status==1?"SAT":a.status==0?"UNSAT":"CAPPED")<<"\",\"complete\":"<<(a.status==2?"false":"true")<<",\"seconds\":"<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<",\"nodes\":"<<(en.nodes+(fd&&a.status==0?fullNodes:0))<<",\"branches\":"<<(en.branches+(fd&&a.status==0?fullBranches:0))<<",\"global_settings\":"<<(en.globals+(fd&&a.status==0?fullGlobals:0))<<",\"relaxation_survivors\":"<<en.relaxed<<",\"memo_hits\":"<<en.memoHits<<",\"solved_horizon\":"<<(a.status==1?n:best);
  if(a.status==1){out<<',';mw(out,a,en.outtau);}
- if(fd&&a.status==0){out<<",\"first_death_cell\":"<<best+1;}
+ if(fd&&a.status==0){out<<",\"first_death_cell\":";if(boundaryExact)out<<best+1;else out<<"null";out<<",\"first_death_status\":\""<<(boundaryExact?"EXACT":"CAPPED")<<"\"";}
  if(fd&&last.status==1){out<<",\"prefix_witness\":{";mw(out,last,wt);out<<'}';}
  out<<"}\n";return 0;
 }

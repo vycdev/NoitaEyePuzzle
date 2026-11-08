@@ -3,7 +3,7 @@
 #include "cd1186_solver.cpp"
 #include <set>
 int main(int argc,char** argv){
- ofstream receipt(argv[1]);receipt<<"{\"status\":\"PASS\",\"cases\":[";mt19937 rng(1186609999);
+ ofstream receipt(argv[1]);receipt<<"{\"status\":\"PASS\",\"normalization\":\"Complete active-letter/tau/observed-naming solutions; unused naming completions quotiented\",\"cases\":[";mt19937 rng(1186609999);
  for(int z=0;z<12;z++){
   Memory en;en.A=2+z%2;en.r=2;en.init();en.periods={13};en.ks={0};en.us={1};en.es={1};en.cs={0,1};for(auto& o:en.offsets)o={0};en.enumerate=true;en.deadline=chrono::steady_clock::now()+chrono::seconds(60);
   vector<vector<int>> data(2,vector<int>(2)),crib(2,vector<int>(2,-1));vector<vector<int>> planted=data;array<int,27> tau;for(int& a:tau)a=rng()%2;Key held;held.e=1;held.c=rng()%2;en.key=held;en.resetmaps();array<int,83> sig;iota(sig.begin(),sig.end(),0);shuffle(sig.begin(),sig.end(),rng);
@@ -22,7 +22,7 @@ int main(int argc,char** argv){
  // Two faults: same reset observation with different known source letters;
  // and different reset glyphs with the same source letter and common naming.
  Memory en;en.init();en.periods={13};en.ks={0};en.us={1};en.es={1};en.cs={0};for(auto& o:en.offsets)o={0};en.deadline=chrono::steady_clock::now()+chrono::seconds(30);int best=0;Answer w;array<int,27> wt;
- for(int z=0;z<2;z++){auto a=en.run(z?vector<vector<int>>{{0},{1}}:vector<vector<int>>{{0},{0}},z?vector<vector<int>>{{0},{0}}:vector<vector<int>>{{0},{1}},false,best,w,wt);if(a.status!=0)return 12;}
+ for(int z=0;z<2;z++){auto a=en.run(z?vector<vector<int>>{{0},{1}}:vector<vector<int>>{{0},{0}},z?vector<vector<int>>{{0},{0}}:vector<vector<int>>{{0},{1}},false,best,w,wt);if(a.status!=0)return 12;best=0;auto boundary=en.run(z?vector<vector<int>>{{0},{1}}:vector<vector<int>>{{0},{0}},z?vector<vector<int>>{{0},{0}}:vector<vector<int>>{{0},{1}},true,best,w,wt);if(boundary.status!=0||best!=1)return 14;}
  Dom bad;for(int g=0;g<83;g++)bad[g]=Bits(1)<<g;bad[1]=1;array<int,83> q;if(en.match(bad,q))return 13;
- receipt<<"],\"proved_reset_faults\":2,\"injectivity_mutant_caught\":true}\n";
+ receipt<<"],\"proved_reset_faults\":2,\"exact_first_death_faults\":2,\"injectivity_mutant_caught\":true}\n";
 }

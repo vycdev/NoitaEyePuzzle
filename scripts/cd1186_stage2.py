@@ -13,6 +13,7 @@ def null(ct,seed):
  assert out!=ct;return out
 
 def grade(o,a):
+ assert o['status']!='UNSAT','Known planted puzzle witness rejected: exact-solver fault'
  check(o,a['config'],a['ciphertext']);correct=sum(x==y for row,rr in zip(o.get('plaintext',[]),a['plaintext'])for x,y in zip(row,rr))if o['status']=='SAT'else None
  return dict(status=o['status'],correct=correct,exact=correct==1027,equivalent=o['status']=='SAT',gate_success=correct is not None and correct>=1007)
 def main():

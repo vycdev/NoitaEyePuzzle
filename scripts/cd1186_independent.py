@@ -22,12 +22,16 @@ def count(rows):
  return dict(K=sum(ks),n=sum(ns),bins_K=ks,bins_n=ns,side=side,subtree=sub,body_pair=pairs,per_cell_K=per,per_cell_n=den),sorted(eligible)
 
 def main():
- from cd1186_model import check,config,replay,result_key
+ from cd1186_model import check,config,replay,result_key,draw
  from cd1186_profile import statistic,encode_profile
  from cd1186_sources import source_packet
  clock('independent_replay_before');tests=[]
  for k in range(24):
   lang='EN'if k%2==0 else'FI';pt,_=source_packet(lang,1186900000+k);ct=encode_profile(pt,['T0','M1-2','M1-3','M1-6','DK-1','DK-3','DK-10','RK'][k%8],1186910000+k);a,ep=count(ct);assert a==statistic(ct);tests.append(a['K'])
+  family=['T0','M1-2','M1-3','M1-6','DK-1','DK-3','DK-10','RK'][k%8]
+  if family.startswith('M1'):
+   cfg=config(int(family.split('-')[1]));key,_=draw(1186910000+k,cfg);physical=replay(cfg,key,list(range(83)),pt);assert [row[:49]for row in ct]==[row[:49]for row in physical]
+
  digest=hashlib.sha256(json.dumps(ep,separators=(',',':')).encode()).hexdigest();assert digest=='a9d91bd835e8454d6d817c985e617eda78bb5f7ebdb55df13f7dd3b4812f7ab2'
  returned=[];cells=0
  for ip in sorted((G/'inputs').glob('*.json')):

@@ -24,7 +24,7 @@ def evaluate_profile(ct):
    comparison[f][lang]=dict(K_band=[bs[0]['q005'],bs[0]['q995']],bins_bands=[[b['q005'],b['q995']]for b in bs[1:7]],side_bands=[[b['q005'],b['q995']]for b in bs[7:9]],subtree_bands=[[b['q005'],b['q995']]for b in bs[9:12]],features_outside=[card['feature_order'][j]for j,(z,b)in enumerate(zip(v,bs))if not b['q005']<=z<=b['q995']],K_contains=bs[0]['q005']<=x['K']<=bs[0]['q995'])
  robust={}
  for arm,langs in card['robustness'].items():
-  robust[arm]={lang:dict(K_band=[bs[0]['q005'],bs[0]['q995']],COLUMN_LOW=x['K']<bs[0]['q005'])for lang,bs in langs.items()}
+  robust[arm]={lang:dict(K_band=[bs[0]['q005'],bs[0]['q995']],COLUMN_LOW=x['K']<bs[0]['q005'],features_outside=[card['feature_order'][j]for j,(z,b)in enumerate(zip(v,bs))if not b['q005']<=z<=b['q995']],bins_bands=[[b['q005'],b['q995']]for b in bs[1:7]],side_bands=[[b['q005'],b['q995']]for b in bs[7:9]])for lang,bs in langs.items()}
  candidates=[]
  for r in(2,3,6):
   f='M1-'+str(r);bs=list(card['bands'][f].values());lo=min(b[0]['q005']for b in bs);hi=max(b[0]['q995']for b in bs)
@@ -56,16 +56,20 @@ def main():
  # Controls first, Eye last; all same frozen solver, cap and finite key family.
  descriptors=[]
  for i,(label,data)in enumerate(packets):
-  path=G/f'inputs/comparison_packet_{label}.json';write(path,dict(ct=data));descriptors.append(dict(label=label,seed=1186990000+i if i<6 else 1186991000+i-6,input=pin(path)))
+  path=G/f'inputs/comparison_packet_{label}.json';assert read(path)['ct']==data;assert pin(path)==next(z['input']for z in f['comparison_inputs']if z['label']==label);descriptors.append(dict(label=label,seed=1186990000+i if i<6 else 1186991000+i-6,input=pin(path)))
  write(R/'FIRST_DEATH_INPUT_SEAL1186.json',dict(controls=descriptors,Eye=pin(local),equal_caps=cap,order=[k for k,_ in packets]+['Eye'],no_language_search=True))
  for tag,data in packets+[('Eye',ct)]:
   if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+cap+30>11400:
    rows.append(dict(label=tag,status='UNRUN_TIME_LIMIT'));continue
   o=call(dict(config=config(r),ct=data,first_death=True),cap,'death_'+tag);check(o,config(r),data);rows.append(dict(label=tag,**{k:o.get(k)for k in('status','first_death_cell','solved_horizon','seconds','global_settings','branches','output')}));write(R/'FIRST_DEATH1186.json',dict(rows=rows))
-  if tag=='Eye'and o['status']=='SAT':
+  if o['status']=='SAT':
    from cd1186_readability import score
-   s=score(o['plaintext']);write(R/'EYE_SAT_READABILITY1186.json',s)
-   if s['accepted_v3']:
+   s=score(o['plaintext']);seed=1186992000+len(rows)-1;rg=random.Random(seed);decoy=[row.copy()for row in o['plaintext']]
+   for row in decoy:rg.shuffle(row)
+   ds=score(decoy);write(R/f'READABILITY_{tag}1186.json',dict(actual=s,equal_count_unigram_decoy=ds,decoy_seed=seed,one_decoy_per_returned_SAT=True,report_only=True))
+   if tag=='Eye':write(R/'EYE_SAT_READABILITY1186.json',s)
+   if tag=='Eye'and s['accepted_v3']:
+
     write(R/'ALERT1186.json',dict(status='READABLE_EYE_SAT_STOP_FOR_VERIFICATION',output=o['output'],score=s));break
  eye=next((x for x in rows if x['label']=='Eye'),{});ds=[x.get('first_death_cell')for x in rows if x['label']!='Eye'];d=eye.get('first_death_cell');rank=None if d is None or any(x is None for x in ds)or len(ds)!=12 else dict(less=sum(x<d for x in ds),equal=sum(x==d for x in ds),greater=sum(x>d for x in ds),total=12)
  write(R/'FIRST_DEATH1186.json',dict(rows=rows,rank=rank,rank_status='EXACT'if rank else'UNKNOWN_TIME_LIMIT',body_major=True,one_based=True,route='ONE_GATED_R_DECODE'if validation.get('gate')=='PASS'and validation.get('Lstar')=='R'else'UNGATED_LEGALITY_ONLY',unknown_is_not_exclusion=True))
