@@ -11,12 +11,12 @@ def committed_freeze(title,obj):
 
 def codepins():
  names=['clock.py','models.py','solver.cpp','engine.py','serialize.py','sources.py','campaign.py','null.py','readability.py']
- return[pin(ROOT/'scripts'/('m107_1211_'+n))for n in names]+[pin(ROOT/'scripts/pfx1209_afhost.cpp')]
+ return[pin(ROOT/'scripts'/('m107_1211_'+n))for n in names]+[pin(ROOT/'scripts'/n)for n in ['pfx1209_afhost.cpp','rt1065_controls.py','rt1065_screen.py','cm1164_inputs.py','rg1199_null.py','fs1076_readability.py','m74g_1014_v3.py']]+[pin(G/'solver'),pin(G/'independent.dylib'),pin(R/'SOURCES1211.json')]
 def check_code(f):assert all(pin(ROOT/x['path'])==x for x in f['code'])
 def books(l,role):return[x['book']for x in read(R/'SOURCES1211.json')['books']if x['language']==l and x['role']==role]
 
 def makeplant(name,lang,book,seed,tag):
- c=cfgs()[name];pt,prov=source_packet(lang,seed,book=book);k,sig=draw(seed+9000000,c);ct=encode(c,k,sig,pt);write(G/f'answers/{tag}.json',dict(config=c,key=k,sigma=sig,plaintext=pt,ciphertext=ct,language=lang,book=book,source_seed=seed,key_seed=seed+9000000,provenance=prov));return dict(config=c,ct=ct,frontier=0)
+ c=cfgs()[name];assert all(pin(ROOT/x['body']['path'])==x['body']for x in read(R/'SOURCES1211.json')['books']);pt,prov=source_packet(lang,seed,book=book);k,sig=draw(seed+9000000,c);ct=encode(c,k,sig,pt);write(G/f'answers/{tag}.json',dict(config=c,key=k,sigma=sig,plaintext=pt,ciphertext=ct,language=lang,book=book,source_seed=seed,key_seed=seed+9000000,provenance=prov));return dict(config=c,ct=ct,frontier=0)
 
 def sealall(title,tags):
  dump(title,dict(utc=utc(),outputs=[pin(G/f'outputs/{t}.json')for t in tags],sealed_before_any_answer_grading=True,procedural_separation='One executor; solver receives only config+ciphertext, no naming/plaintext/corpus. Not OS-enforced or independent evaluator blinding.'))
@@ -52,8 +52,8 @@ def gate(name):
 def freeze_eye(name,mode='GATED_R'):
  clock('freeze_eye_'+name)
  if mode=='GATED_R':assert read(R/('GATE1211_'+name+'.json'))['status']=='PASS'
- cap=3600 if mode=='GATED_R'else1800;n=4 if mode=='GATED_R'else2
- f=dict(name=name,model=cfgs()[name],code=codepins(),mode=mode,rung='R'if mode=='GATED_R'else'EXACT_LEGALITY_ONLY',cap=cap,Eye_calls=1,eye_input='generated/pfx1209/inputs/Eye_PFXWORD7.json',parents=[f'generated/pfx1209/inputs/Eye_PFXWORD7_parent{i}.json'for i in range(n)],contrasts=[f'generated/m107_1211/answers/contrast{i}.json'for i in range(4)]if mode=='GATED_R'else[],comparison='4sealed1209structural parents+4Stage1legal-host contrast nulls at equal3600caps'if mode=='GATED_R'else'2sealed1209structuralparents at equal1800caps',prior_exposure='All9Eye bytes, published openings/mask/profile/copiedspans, prior1209UNSAT and this step Stage1filter ablations exposed. No held-out Eye claim. Designs depend on the diagnosed component, not any fitted new Eye key.',actual_scope='One full1027cell call per design. Exact completed UNSAT excludes only this frozen clock/host/framing. Cap is UNKNOWN. Physically replay every returned full key. A27v3 report-only and literal output inspection.',plaintext_convention='A27abcdefghijklmnopqrstuvwxyzSPACE;9independentreset bodies in E1/W1/E2/W2/E3/W3/E4/W4/E5order, emit before prefixcount update; countfirst24vowelsaeiouy mod7 thenfreeze; post49publicwarp(t-ALIGN)+offset+2count, publicbodychart, one sharedS83naming',stage1_contrast_limitation=read(R/'CONTRAST1211.json')['limitation'])
+ cap=3600 if mode=='GATED_R'else 1800;n=4 if mode=='GATED_R'else 2
+ f=dict(utc=utc(),name=name,model=cfgs()[name],code=codepins(),mode=mode,rung='R'if mode=='GATED_R'else'EXACT_LEGALITY_ONLY',cap=cap,Eye_calls=1,eye_input='generated/pfx1209/inputs/Eye_PFXWORD7.json',parents=[f'generated/pfx1209/inputs/Eye_PFXWORD7_parent{i}.json'for i in range(n)],contrasts=[f'generated/m107_1211/answers/contrast{i}.json'for i in range(4)]if mode=='GATED_R'else[],comparison='4sealed1209structural parents+4Stage1legal-host contrast nulls at equal3600caps'if mode=='GATED_R'else'2sealed1209structuralparents at equal1800caps',prior_exposure='All9Eye bytes, published openings/mask/profile/copiedspans, prior1209UNSAT and this step Stage1filter ablations exposed. No held-out Eye claim. Designs depend on the diagnosed component, not any fitted new Eye key.',actual_scope='One full1027cell call per design. Exact completed UNSAT excludes only this frozen clock/host/framing. Cap is UNKNOWN. Physically replay every returned full key. A27v3 report-only and literal output inspection.',plaintext_convention='A27abcdefghijklmnopqrstuvwxyzSPACE;9independentreset bodies in E1/W1/E2/W2/E3/W3/E4/W4/E5order, emit before prefixcount update; countfirst24vowelsaeiouy mod7 thenfreeze; post49publicwarp(t-ALIGN)+offset+2count, publicbodychart, one sharedS83naming',stage1_contrast_limitation=read(R/'CONTRAST1211.json')['limitation'])
  dump('FREEZE1211_'+name,f);index=read(R/'FREEZE1211.json')if(R/'FREEZE1211.json').exists()else dict(utc=utc(),per_design={});index['per_design'][name]=pin(R/('FREEZE1211_'+name+'.json'));committed_freeze('FREEZE1211',index)
 
 def eye(name,continue_after_inspection=False):

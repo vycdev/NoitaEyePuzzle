@@ -2,7 +2,7 @@
 from m107_1211_models import *
 from m107_1211_models import designs as inherited_designs
 PERSONAS1211=['sediment varve chronologist','stellar occultation timekeeper','ceramic kiln thermocouple analyst','quasicrystal tiling surveyor','radar pulse stagger designer','hydrological rating curve calibrator','mechanical escapement metrologist']
-ROWS1211=[('PRIME_BEAT',True,'Prime-threshold counting clock'),('SQUARE_BEAT',True,'Square-threshold counting clock'),('FIBONACCI_BEAT',True,'Fibonacci-threshold counting clock'),('TERNARY_FOLD',True,'Ternary digit-sum clock fold'),('GRAY_FOLD',True,'Gray-code residue clock fold'),('BINARY_RUN',True,'Binary run-boundary clock fold'),('ZECKENDORF_BEAT',True,'Greedy Fibonacci digit-weight clock fold'),('STAIR7',False,'Every seventh post-alignment cell adds a phase'),('STAIR11',False,'Every eleventh post-alignment cell adds a phase'),('TWO_RATE',False,'Sum of fifth- and seventeenth-cell staircases'),('QUADRATIC_PHASE',False,'Squared post-alignment coordinate'),('CUBIC_PHASE',False,'Cubed post-alignment coordinate'),('TRIANGULAR_STAIR',False,'Triangular number of seven-cell blocks')]
+ROWS1211=[('PRIME_BEAT',True,'Prime-threshold counting clock'),('SQUARE_BEAT',True,'Square-threshold counting clock'),('FIBONACCI_BEAT',True,'Fibonacci-threshold counting clock'),('TERNARY_FOLD',True,'Ternary digit-sum clock fold'),('GRAY_FOLD',False,'Gray-code residue clock fold'),('BINARY_RUN',True,'Binary run-boundary clock fold'),('ZECKENDORF_BEAT',True,'Greedy Fibonacci digit-weight clock fold'),('LATTICE_DISK',True,'Quarter-disk integer-lattice counting clock'),('STAIR7',False,'Every seventh post-alignment cell adds a phase'),('STAIR11',False,'Every eleventh post-alignment cell adds a phase'),('TWO_RATE',False,'Sum of fifth- and seventeenth-cell staircases'),('QUADRATIC_PHASE',False,'Squared post-alignment coordinate'),('CUBIC_PHASE',False,'Cubed post-alignment coordinate'),('TRIANGULAR_STAIR',False,'Triangular number of seven-cell blocks')]
 
 def primecount(z):return sum(n>=2 and all(n%d for d in range(2,math.isqrt(n)+1))for n in range(z+1))
 def fibs(z):
@@ -28,6 +28,9 @@ def warp(name,n):
  # Shift makes the entire declared coordinate range nonnegative; subtraction
  # fixes warp(0)=0. The formula covers every integer n>=-32, not just a packet.
  assert n>=-32;z=n+32
+ if name=='LATTICE_DISK':
+  def count(q):return sum(math.isqrt(q-i*i)+1 for i in range(math.isqrt(q)+1))
+  return n+count(z)-count(32)
  if name=='PRIME_BEAT':return n+primecount(z)-primecount(32)
  if name=='SQUARE_BEAT':return n+math.isqrt(z)-math.isqrt(32)
  if name=='FIBONACCI_BEAT':return n+len(fibs(z))-len(fibs(32))
