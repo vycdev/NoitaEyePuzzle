@@ -10,7 +10,7 @@ def serialize(spec,seconds):
  cfg=spec['config'];key=spec.get('supplied');tau=spec.get('tau')
  def vec(v):return str(len(v))+' '+' '.join(map(str,v))+'\n'
  def rows(v):return str(len(v))+'\n'+''.join(vec(r)for r in v)
- s=f'{cfg["base_id"]} {seconds} 0 3\n'
+ s=f'{cfg["base_id"]} {seconds} {spec.get("mode",0)} 3\n'
  s+=''.join(vec(cfg[n])for n in ['periods','ranks','multipliers','powers','shifts'])+''.join(vec(r)for r in cfg['body_offsets'])+rows(spec['ct'])+rows(spec.get('crib',[]))+vec(spec.get('sigma',[]))+str(int(key is not None))+'\n'
  if key:s+=' '.join(map(str,[key['period'],key['rank'],key['multiplier'],key['power'],key['shift'],*key['offsets']]))+'\n'
  s+=str(int(tau is not None))+'\n'
