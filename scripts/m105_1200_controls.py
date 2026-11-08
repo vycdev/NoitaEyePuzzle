@@ -48,12 +48,12 @@ def main():
    rows.append(dict(name=name,status='DROPPED',reason='Complete-keyset oracle failure',resource=m));dump('CONTROLS1200',dict(rows=rows));continue
   finite=read(op);assert finite['status']=='PASS'
   rng=random.Random(1200006000+admitted.index(name));pt=[[rng.randrange(27)for _ in range(n)]for n in L];key,sig=draw(1200007000+admitted.index(name),cfg);ct=encode(cfg,key,sig,pt)
-  spec=dict(config=cfg,ct=ct,supplied=key,tau=key['tau'],sigma=sig,crib=pt)
+  spec=dict(config=cfg,ct=ct,supplied=key,tau=key['tau'],sigma=sig)
   o=call(spec,30,f'fullkey_{name}');g=grade(o,cfg,dict(key=key,sigma=sig,plaintext=pt,ciphertext=ct));assert g['correct']==1027
   mutations=[]
   for i,(b,t)in enumerate([(0,0),(0,1),(1,0),(2,7),(3,49),(8,112)]):
    broken=[r.copy()for r in ct];broken[b][t]=(broken[b][t]+1)%83
-   q=call(spec|dict(ct=broken),10,f'mutant_{name}_{i}');assert q['status']=='UNSAT',(name,i,q)
+   q=call(spec|dict(ct=broken,crib=pt),10,f'mutant_{name}_{i}');assert q['status']=='UNSAT',(name,i,q)
    mutations.append(dict(body=b,cell=t,status=q['status'],caught=True,scope='Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.'))
   symmetry=audit(cfg)
   rows.append(dict(name=name,status='PASS',finite_keysets=finite,fullkey=g,mutants=mutations,symmetry=symmetry,seconds=time.monotonic()-began,selector=pin(R/'SELECTOR1200.json')))

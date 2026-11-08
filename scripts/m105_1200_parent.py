@@ -80,4 +80,4 @@ if __name__=='__main__':
     if len(sys.argv)==1:selftest()
     else:
         inp=json.loads(Path(sys.argv[1]).read_text());out=parents(inp['ct'],inp['seeds'])
-        Path(sys.argv[2]).write_text(json.dumps(out,indent=2)+'\n')
+        write(sys.argv[2],dict(status='PASS',parents=out))

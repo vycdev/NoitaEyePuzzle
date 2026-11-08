@@ -17,6 +17,7 @@ def serialize(spec,seconds):
  if tau is not None:s+=' '.join(map(str,tau))+'\n'
  return s
 def call(spec,cap,tag,heartbeat=None):
+ assert (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()>cap+25,'Task time limit: a full frozen call cannot fit'
  op=G/f'outputs/{tag}.json';ip=G/f'inputs/{tag}.json';np=G/f'tmp/{tag}.txt';rp=G/f'logs/{tag}.resource.json';seal=G/f'outputs/{tag}.seal.json'
  if seal.exists():
   s=read(seal);assert s['input_digest']==hashlib.sha256(json.dumps(spec,sort_keys=True).encode()).hexdigest()

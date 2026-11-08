@@ -26,7 +26,7 @@ def pilot_one(name):
  grades=[]
  for i,(o,p)in enumerate(zip(outputs,pp)):
   a=read(ROOT/p['answer']['path']);assert o['status']!='UNSAT','FAILED_CONTROL: legal planted ciphertext rejected'
-  q,s=select(o,cfg,a['ciphertext']);g=grade(q,cfg,a);g.update(language=p['language'],seconds=o.get('seconds'),selection=s,seed=p['seed'],book=p['book']);grades.append(g)
+  q,s=select(o,cfg,a['ciphertext']);g=grade(q,cfg,a);g['gate_success']=g['gate_success']and o.get('seconds',1801)<=1800;g.update(language=p['language'],seconds=o.get('seconds'),selection=s,seed=p['seed'],book=p['book']);grades.append(g)
   if q['status']=='SAT':write(G/f'outputs/selected_pilot_{name}_{i}.json',q)
  row=dict(name=name,complete=True,status='POWERED'if all(g['gate_success']for g in grades)else'UNPOWERED',grades=grades,total_native_seconds=sum(o.get('seconds',1800)for o in outputs),gate_credit=False)
  rows=[r for r in rows if r['name']!=name]+[row];dump('PILOT1200',dict(rows=rows,powered=[r['name']for r in rows if r['status']=='POWERED'],unpiloted=[n for n in f['order']if not any(r['name']==n and r['complete']for r in rows)],cap_each=1800,Eye_bytes_opened=False))

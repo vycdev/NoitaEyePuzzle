@@ -84,6 +84,7 @@ def resultkey(o):return o['key']|dict(tau=o['tau'])
 def valid(o,cfg,ct):
  assert list(map(len,o['plaintext']))==list(map(len,ct))
  assert encode(cfg,resultkey(o),o['sigma'],o['plaintext'])==ct
+ assert replay(cfg,resultkey(o),o['sigma'],o['plaintext'])==ct
 def grade(o,cfg,answer):
  if o['status']!='SAT':return dict(status=o['status'],correct=None,gate_success=False)
  valid(o,cfg,answer['ciphertext']);assert replay(cfg,answer['key'],answer['sigma'],answer['plaintext'])==answer['ciphertext']

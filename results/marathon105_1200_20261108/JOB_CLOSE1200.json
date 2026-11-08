@@ -11,6 +11,13 @@
   },
   "expected_calls_per_phase": 919800,
   "expected_total_calls": 4599000,
+  "failed_shard_attempts": {
+    "adoptable_call": "null1_s0462_00000_real",
+    "adoptable_not_in_durable_counts": true,
+    "adoptable_seconds": 0.00218846,
+    "one_complete_EMPTY_output_adoptable": true,
+    "one_interrupted_without_summary": true
+  },
   "failure": "Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_retry1/scripts/tf1172_tail_future.py\", line 113, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_retry1/scripts/tf1172_tail_future.py\", line 112, in main\n    run(request)\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_retry1/scripts/tf1172_tail_future.py\", line 65, in run\n    try:z=runner.run()\n          ^^^^^^^^^^^^\n  File \"tf1172_owned_tail_runner\", line 158, in run\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_retry1/scripts/tf1172_tail_future.py\", line 86, in owned_rss\n    if faults[pid]>=3:raise RuntimeError('OWN_CHILD_MONITOR_FAULT errno='+str(ctypes.get_errno()))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: OWN_CHILD_MONITOR_FAULT errno=3\n--- end 2026-11-08T11:15:21Z rc=1 state=failed\n",
   "job": "/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_retry1",
   "phases": {

@@ -1,0 +1,22 @@
+"""Build the explicit44-hour puzzle protocol; never reads or hashes Eye bytes."""
+from m105_1200_common import *
+from m105_1200_engine import ENGINE
+def freeze():
+ clock('stage4_freeze_prepare')
+ controls=read(R/'CONTROLS1200.json');order=controls['passing'];ds=read(R/'PILOT_FREEZE1200.json')['designs'];assert [d['name']for d in ds]==order
+ sources=read(R/'SOURCES1200.json')['books'];assets=[pin(G/'assets'/n)for n in ['null_938_943.dylib','lm27.npy','TRAIN11.txt','TRAIN84.txt']]
+ pins=[pin(p)for p in sorted((ROOT/'scripts').glob('m105_1200_*'))if p.suffix in('.py','.cpp')]
+ pins.extend([pin(ENGINE),pin(R/'CONTROLS1200.json'),pin(R/'SELECTOR1200.json'),pin(R/'PILOT_FREEZE1200.json'),pin(R/'SOURCES1200.json')])
+ pins.extend([pin(G/f'selector_{lang}.npy')for lang in ['EN','FI']]);pins.extend(assets)
+ pins.extend(x[which]for x in sources for which in ['raw','body'])
+ pins.extend(pin(ROOT/'scripts'/n)for n in ['efrt959_nulls.py','m74g_1014_v3.py'])
+ pins.append(pin(ROOT/'results/famdiv2_1148_20261106/OPENINGTREE1148.json'))
+ f=dict(name='m1family_1200',version=1,max_hours=44,workers='min(2,max(1,LONGJOB_WORKERS)); production request2;1 library thread per numerical child',memory_cap_bytes=6*1024**3,order=order,designs=ds,engine=pin(ENGINE),pins=pins,
+        pilot=dict(cap_seconds=1800,books=[521,13919],languages=['EN','FI'],seed_start=1200300000,design_stride=100,rule='2/2 selected >=1007/1027 and both legal witnesses exactly reencrypt; residual equivalence certified. Consume all sealed in-step results, including a partial pair, rather than repeating them. No language in R.'),
+        gate=dict(cap_each_seconds=1800,books=[1184,2600,11295,13976],languages=['EN','EN','FI','FI'],seed_start=1200400000,null_seed_start=1200500000,design_stride=100,rule='>=3/4 selected plants>=1007/1027 with both legal full reencrypting witnesses; all4matchednulls produce no readable selected text under frozenA27v3. Capped plant unsuccessful/UNKNOWN. Capped null without plaintext passes the observed-no-readable-output condition and is separately reported, never called UNSAT. A known legal plant reported UNSAT is a failed control, no Eye access.',null_law='Fix every body first49; independently shuffle each49+tail, preserving exact per-body histograms. All8 raw output seals durable before any gate answer is graded.',separation='Single-executor procedural source/input/answer/output separation; not independently or OS-enforced blind.'),
+        Eye=dict(cache='generated/cd1186/inputs/eye_cached.json',sha256='92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f',lengths=L,cap_each_seconds=3600,calls_per_pass=1,nulls_per_pass=4,parent_seed_start=1200600000,design_stride=100,parent_law='Stricter959 law: all9 first49 fixed, exact per-body histograms, opening forks and full detected isomorph blocks/borders; no doubles; >=30changes; noncommon-renaming. Frozen seed replay, no decode-outcome conditioning.',gate_required='Fresh gate for THIS design must PASS before reading Eye bytes or building Eye parents.',readability='A27v3 report-only for actual outputs, SHA cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69; no post-hoc selector or threshold tuning.',readability_rule_sha256='cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69'),
+        selector=read(R/'SELECTOR1200.json'),checkpoints='Atomic PROGRESS.json at start, each call transition and at most30seconds during active calls, each full phase raw seal before grading; RESULT.json at completion. Native DFS is not serialized. Interrupted completed output is consumed via original independent watchdog receipt; lost attempt charged CAPPED without retry.',call_order='Designs in frozen order; pilot if needed; if POWERED all4plants+4nulls; if PASS one Eye+4parents. Consecutive calls batched up toLONGJOB_WORKERS.',bound='With4designs and2workers, worst-case numerical caps <=22h plus four<=300s parent builders;44h wall ceiling admits only complete capped calls with60s reserve.',Eye_bytes_opened_or_hashed=False)
+ dump('FREEZE1200',f)
+ dump('REQUEST1200',dict(name='m1family_1200',step=1200,command=[PY,'-B','scripts/m105_1200_job.py'],max_hours=44,workers=2,purpose='Frozen ordered text-dependent puzzle clocks: absorb exposed R pilots, fresh sealed98%+equivalence gates, then one Eye R call and four structural parents only for each PASS.',submission='Held until absorbing-tail pilot receipts are committed, so the job copy consumes them rather than repeats them.'))
+ print('FREEZE prepared',order,flush=True)
+if __name__=='__main__':freeze()
