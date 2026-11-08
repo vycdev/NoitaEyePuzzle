@@ -114,7 +114,8 @@ def main():
     path=ROOT/'generated/cd1186/inputs/eye_cached.json'
     raw=path.read_bytes();d=json.loads(raw);packet=d['ciphertext']
     assert [len(x) for x in packet]==[98,102,117,101,136,123,118,119,113]
-    # Framed commitment used throughout the repository is the compact array JSON.
+    # Keep diagnostic alternate serializations; the public959 specification pins
+    # the original indent=2, sorted-object JSON bytes including its final newline.
     candidates={}
     for label,obj in [('arrays',packet),('object',dict(ciphertext=packet))]:
         for compact in [False,True]:

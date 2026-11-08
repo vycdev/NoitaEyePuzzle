@@ -1,5 +1,5 @@
 """COLRED puzzle research: task-local receipts and awake clock."""
-import datetime, hashlib, json, os, time
+import datetime, hashlib, json, os, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -9,6 +9,11 @@ PYTHON = '/Users/vycdev/eyeloop/venv/bin/python'
 START = '2026-11-08T09:18:05+00:00'
 THREAD_ENV = {k: '1' for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS']}
 os.environ.update(THREAD_ENV)
+sys.dont_write_bytecode=True
+os.environ.update({k:'1' for k in ['BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE']})
+os.environ.update(TMPDIR=str(BULK/'tmp'),TMP=str(BULK/'tmp'),TEMP=str(BULK/'tmp'),
+                  XDG_CACHE_HOME=str(BULK/'cache'),PIP_CACHE_DIR=str(BULK/'cache/pip'),
+                  CLANG_MODULE_CACHE_PATH=str(BULK/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
 
 def utc(): return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def dump(name, value):
