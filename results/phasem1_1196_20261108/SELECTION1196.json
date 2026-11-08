@@ -10,11 +10,17 @@
   "hosts": [
     {
       "Lstar": "G12",
-      "counts": {
+      "accuracy_counts": {
         "C12": 4,
         "G12": 4,
         "H": 1,
         "R": 1
+      },
+      "counts": {
+        "C12": 4,
+        "G12": 4,
+        "H": 1,
+        "R": 2
       },
       "gate_rung": "G12",
       "marginal_exposed": false,
@@ -22,6 +28,12 @@
     },
     {
       "Lstar": "C12",
+      "accuracy_counts": {
+        "C12": 4,
+        "G12": 0,
+        "H": 0,
+        "R": 0
+      },
       "counts": {
         "C12": 4,
         "G12": 0,
@@ -34,13 +46,24 @@
     }
   ],
   "probe_certified49": true,
+  "rule": {
+    "bytes": 926,
+    "path": "results/phasem1_1196_20261108/CHEAPEST_RULE1196.json",
+    "sha256": "17e590f0fa2393ece5fb8cb8e337e13e9570e93ab916401b5f4d5e150b8da56d"
+  },
   "selected": {
     "Lstar": "G12",
-    "counts": {
+    "accuracy_counts": {
       "C12": 4,
       "G12": 4,
       "H": 1,
       "R": 1
+    },
+    "counts": {
+      "C12": 4,
+      "G12": 4,
+      "H": 1,
+      "R": 2
     },
     "gate_rung": "G12",
     "marginal_exposed": false,
