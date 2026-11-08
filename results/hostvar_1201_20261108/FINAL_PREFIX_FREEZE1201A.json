@@ -1,0 +1,52 @@
+{
+  "binary": {
+    "bytes": 137648,
+    "path": "generated/hv1201/old",
+    "sha256": "5c91148c4b866d351cff976283b1cc0877061d60543dd7f057c5ef56decf68b2"
+  },
+  "cap_each": 300,
+  "code": {
+    "bytes": 2593,
+    "path": "scripts/hv1201_tail_extra.py",
+    "sha256": "779e7e55c76e1a8f118693c3025f78493efe4b77427cabe6097955ff5e3c7aef"
+  },
+  "parent": {
+    "bytes": 1427,
+    "path": "results/hostvar_1201_20261108/TAIL_FREEZE1201A.json",
+    "sha256": "f0aca01c2c042b75325b6a015483dc2990f1e418a1cd29ba78d50aada49f32c7"
+  },
+  "plan": [
+    {
+      "h": 293,
+      "index": 0,
+      "label": "Eye"
+    },
+    {
+      "h": 257,
+      "index": 1,
+      "label": "null0"
+    },
+    {
+      "h": 513,
+      "index": 2,
+      "label": "null1"
+    },
+    {
+      "h": 513,
+      "index": 3,
+      "label": "null2"
+    },
+    {
+      "h": 513,
+      "index": 4,
+      "label": "null3"
+    }
+  ],
+  "previous_bounds": {
+    "bytes": 3320,
+    "path": "results/hostvar_1201_20261108/FIRST_DEATH_BEFORE_EXTRA1201.json",
+    "sha256": "da66c72638e4eb37def4cb4e28feb4a894f4b28732e114d459ba92a4b2d128ed"
+  },
+  "remaining_seconds": 1570.758521,
+  "rule": "Return to the certified300second probe budget for new smaller-prefix predicates after capped midpoints; every completed comparison has equalcap, no repeated predicate at a lowercap. Frozen Eye,null0,null1,null2,null3 order. Admit only before final20minutes."
+}
