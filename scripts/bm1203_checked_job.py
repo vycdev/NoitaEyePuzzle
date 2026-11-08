@@ -5,6 +5,7 @@ only git publication and resume checks before its already-gated Eye method.
 """
 from bm1203_job import *
 _original_eye=Job.eye
+_original_synthetic=Job.synthetic
 
 def published(path):
  relative=str(path.relative_to(ROOT));r=subprocess.run(['git','show','origin/main:'+relative],capture_output=True)
@@ -37,6 +38,22 @@ def checked_eye(self,cfg):
    note.write_text(text)
   checkpoint('BASEMEM1203 gated followup '+name+' Eye '+selected['status'])
  return result
+
+def checked_synthetic(self,cfg,phase):
+ result=_original_synthetic(self,cfg,phase)
+ if phase=='gate'and result is not None:
+  name=cfg['name'];faults=[]
+  for i in range(4):
+   tag=f'gate_{name}_{i}_null';row=self.s['completed'][tag];reason=row['seal'].get('resource_reason','LOST_WATCHDOG')
+   if reason not in ('EXIT','TIME','MEMORY'):
+    faults.append(dict(tag=tag,reason=reason));result['null_grades'][i].update(success=False,uncertified_resource_failure=reason)
+  if faults:result.update(status='FAIL',owner_gate_credit=False,resource_failures=faults)
+  result['marginal']=result['status']=='PASS'and result['plant_successes']==3
+  write(self.p/f'gate_{name}_RESULT.json',result)
+  dump('OWNER_GATE_FOLLOWUP1203_'+name,result|dict(design=name,readability_report_only=True))
+ return result
+
+Job.synthetic=checked_synthetic
 
 Job.eye=checked_eye
 if __name__=='__main__':
