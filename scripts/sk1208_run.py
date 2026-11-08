@@ -401,6 +401,7 @@ def resume_remaining():
 def carry_equivalence_continuation():
     """Use exact planted-text equivalence, preserving completed comparisons."""
     clock('carry_equivalence_continuation_before')
+    assert not(R/'PILOT_INPUT_CARRY1208.json').exists(),'Fresh CARRY pilot may be generated only once'
     d=read(R/'MATCHED_CARRY1208.json');assert d['complete']
     assert any(x.get('exact_plaintext')for x in d['SAT_certificates'])
     d['original_key_only_decision']=d['success']

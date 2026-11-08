@@ -43,6 +43,8 @@ def verify_freeze():
 def request(f,reason):
     req=dict(name='REQUEST_DRAFT_1208',status='DRAFT_NOT_SUBMITTED',host=f['host'],reason=reason,decoder=pin(R/'DECODER_FREEZE1208.json'),gate=pin(R/'GATE_FREEZE1208.json'),gate_calls=8,gate_cap_seconds=1800,Eye_calls=1,Eye_parent_nulls=4,Eye_cap_seconds=3600,serial_search_seconds=32400,two_worker_search_seconds=18000,closeout_reserve_seconds=1200,requested_budget_seconds=36000,command=f'{PY} scripts/sk1208_gate.py execute --owner-direction SKELR1208_CONTINUE',no_job_submitted=True,gate_plants_generated=(R/'GATE_INPUT1208.json').exists(),Eye_bytes_read=(R/'EYE_ACCESS1208.json').exists())
     write(R/'REQUEST_DRAFT_1208.json',req)
+    if not(R/'GATE1208.json').exists()or read(R/'GATE1208.json').get('status')!='PASS':
+        write(R/'GATE1208.json',dict(status='NOT_RUN_TIME_LIMIT',POWERED=True,reason=reason,Eye='NOT_RUN',Eye_bytes_read_or_hashed=False,owner_gate_credit=False))
     tests=request_test()
     write(R/'REQUEST_TEST1208.json',tests)
     (ROOT/'notes/REQUEST_DRAFT_1208.md').write_text('# REQUEST_DRAFT_1208 — not submitted\n\n'+reason+'\n\nThe powered host '+f['host']+' and frozen S2 decoder need eight1800second gate calls, followed only on PASS and a pushed freeze by one3600second Eye call and four parent nulls. Worst search time is32400seconds serial or18000seconds with two workers, plus1200seconds closeout. A later explicit owner/orchestrator task is required; no queue submission was made.\n\nTest: `'+PY+' scripts/sk1208_gate.py test`\n\nFuture command: `'+req['command']+'`\n')
