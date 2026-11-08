@@ -5,11 +5,13 @@ sys.dont_write_bytecode=True
 ROOT=Path(__file__).resolve().parents[1]
 G=ROOT/'generated/m105_1200'; R=ROOT/'results/marathon105_1200_20261108'
 for p in (G,R,*[G/n for n in ('tmp','cache','books','inputs','answers','outputs','logs')]):p.mkdir(parents=True,exist_ok=True)
+(G/'.gitignore').write_text('*\n')
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE'):os.environ[k]='1'
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),PYTHONDONTWRITEBYTECODE='1',CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PIP_CACHE_DIR=str(G/'cache/pip'))
 import ast,collections,datetime as dt,functools,hashlib,itertools,json,math,random,re,subprocess,time,shutil
 START=dt.datetime.fromisoformat('2026-11-08T12:45:32+00:00'); DEADLINE=START+dt.timedelta(hours=4)
 PY='/Users/vycdev/eyeloop/venv/bin/python'
+BULK=G;OUT=R;PYTHON=PY
 ABC='abcdefghijklmnopqrstuvwxyz '; L=[98,102,117,101,136,123,118,119,113]; ALIGN=[54,57,60,50,52,54,56,58,60]
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def read(p):return json.loads(Path(p).read_text())
