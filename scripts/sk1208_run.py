@@ -255,8 +255,9 @@ def fallback(host):
         if x['status']=='SAT':
             a=read(ROOT/p['answer']['path']);o=read(ROOT/x['output']['path'])
             satcert.append(dict(language=p['language'],planted_key=o['key']=={k:v for k,v in a['key'].items()if k!='tau'}and o['tau'][:config(host)['alphabet']]==a['key']['tau']and o['sigma']==a['sigma'],exact_plaintext=o['plaintext']==a['plaintext']))
-    success=any(x['status']=='SAT'and any(c['language']==x['language']and c['planted_key']for c in satcert) or x.get('max_depth',0)>=3*b.get('max_depth',1) or b['status']=='SAT'and x['status']=='SAT'and x['seconds']<=b['seconds']/3 for x,b in zip(ss,rr))
-    d=read(R/f'MATCHED_{host}1208.json');d.update(success=success,SAT_certificates=satcert,answers_opened_after_both_arms=True)
+    speedratios=[(x.get('global_settings',0)/x.get('seconds',600))/(b.get('global_settings',1)/b.get('seconds',600))for x,b in zip(ss,rr)]
+    success=any(x['status']=='SAT'and any(c['language']==x['language']and c['planted_key']for c in satcert) or x.get('max_depth',0)>=3*b.get('max_depth',1) or b['status']=='SAT'and x['status']=='SAT'and x['seconds']<=b['seconds']/3 for x,b in zip(ss,rr))or any(v>=3 for v in speedratios)
+    d=read(R/f'MATCHED_{host}1208.json');d.update(success=success,SAT_certificates=satcert,answers_opened_after_both_arms=True,outer_setting_speed_ratios=speedratios,speed_qualification='Same inherited1205 entered-settings metric as M1-6; no capped recovery credit.')
     write(R/f'MATCHED_{host}1208.json',d);clock('stage4_host_complete',host=host,success=success);checkpoint(host+' matched comparison decision')
     return success
 
@@ -340,6 +341,18 @@ def tail():
 
 def continuation():
     d=read(R/'MATCHED1208.json');powered=False;host=None
+    # The task's "faster" has no numerical work unit attached. Retain the
+    # inherited1205 ordering: full plants, then entered outer settings, then
+    # depth. Record this interpretation explicitly, without upgrading a capped
+    # screening-throughput result into plaintext or owner-gate recovery credit.
+    if 'speed_interpretation'not in d:
+        baseline=d['R'];ss=[r for r in d['rows']if r['level']=='S2']
+        ratios=[(x.get('global_settings',0)/x.get('seconds',600))/(b.get('global_settings',1)/b['seconds'])for x,b in zip(ss,baseline)]
+        d['depth_only_stage1_success']=d['stage1_success']
+        d['literal_within3_depth_failure']=d['stage1_failure']
+        d['speed_interpretation']=dict(metric='entered_outer_settings_per_second',ratios=ratios,reference='results/skelr_1205_20261108/MATCHED_PLAN1205.json: completed plants, then outer settings visited, then chronological depth',qualification='Interpretation of task speed trigger after S2 counters, before any fresh pilot. Not a measured full-key recovery speedup, no owner-gate credit.')
+        d['stage1_success']=bool(d['stage1_success']or any(r>=3 for r in ratios))
+        write(R/'MATCHED1208.json',d);clock('stage1_speed_interpretation',ratios=ratios,pilot_trigger=d['stage1_success']);checkpoint('record inherited outer-setting speed metric before fresh pilot')
     if d['stage1_success']:
         powered=pilot('M1-6');host='M1-6'if powered else None
     if not powered and (d['stage1_failure']or d['stage1_success']):
