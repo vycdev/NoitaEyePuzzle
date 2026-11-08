@@ -115,7 +115,7 @@ class Job:
   if o['status']!='SAT':return dict(status=o['status'],readable=False,success=True,no_plaintext_output=True,cap_is_not_UNSAT=o['status']=='CAPPED')
   q,s=select(o,cfg,ct)
   from m105_1200_readability import score
-  sc=score(q['plaintext']);return dict(status='SAT',readable=sc['accepted_v3'],success=not sc['accepted_v3'],score=sc,selection=s,exact_reencryption=True)
+  sc=score(q['plaintext']);return dict(status='SAT',readable_A27v3_report_only=sc['accepted_v3'],success=False,score=sc,selection=s,exact_reencryption=True,rule='Conservative null bar: ANY full legal plaintext fails; no readability classifier can qualify a null.')
  def synthetic(self,cfg,phase):
   name=cfg['name'];di=self.f['order'].index(name);pilot=phase=='pilot';count=2 if pilot else 4
   books=self.f['pilot']['books']if pilot else self.f['gate']['books'];langs=['EN','FI']if pilot else['EN','EN','FI','FI'];base=1200300000 if pilot else 1200400000;pp=[];jobs=[]
