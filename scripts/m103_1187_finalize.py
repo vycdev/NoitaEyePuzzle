@@ -62,7 +62,7 @@ def pending():
  (ROOT/'notes/pending/step1187_IDEAS_ROWS.md').write_text(''.join(('\n' if i and line.startswith('|') and lines[i-1].startswith('|') else '\n\n' if i else '')+line.rstrip() for i,line in enumerate(lines))+'\n')
 
 def main():
- if dt.datetime.now(dt.timezone.utc)<DEADLINE-dt.timedelta(seconds=480) and (R/'NEXT_DESIGN1187.json').exists() and not (R/'LATE_A3_1187.json').exists():
+ if dt.datetime.now(dt.timezone.utc)<DEADLINE-dt.timedelta(seconds=330) and (R/'NEXT_DESIGN1187.json').exists() and not (R/'LATE_A3_1187.json').exists():
   subprocess.run([PY,'scripts/m103_1187_late_refine.py'],check=True)
  clock('stage5_before');cr=child('scripts/m103_1187_replay.py',[],120,'final_synthetic_replay');assert cr['reason']=='EXIT'
  from m103_1187_report import main as report
