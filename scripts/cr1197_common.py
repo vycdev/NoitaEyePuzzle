@@ -1,0 +1,32 @@
+"""COLRED puzzle research: task-local receipts and awake clock."""
+import datetime, hashlib, json, os, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'results/colred_1197_20261108'
+BULK = ROOT / 'generated/cr1197'
+PYTHON = '/Users/vycdev/eyeloop/venv/bin/python'
+START = '2026-11-08T09:18:05+00:00'
+THREAD_ENV = {k: '1' for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS']}
+os.environ.update(THREAD_ENV)
+
+def utc(): return datetime.datetime.now(datetime.timezone.utc).isoformat()
+def dump(name, value):
+    OUT.mkdir(parents=True, exist_ok=True)
+    p = OUT / (name + '.json')
+    p.write_text(json.dumps(value, indent=2, ensure_ascii=False) + '\n')
+    return p
+def pin(path):
+    p = Path(path)
+    b = p.read_bytes()
+    return dict(path=str(p.relative_to(ROOT)) if p.is_absolute() else str(p), bytes=len(b), sha256=hashlib.sha256(b).hexdigest())
+def clock(stage):
+    now = datetime.datetime.now(datetime.timezone.utc)
+    elapsed = (now - datetime.datetime.fromisoformat(START)).total_seconds()
+    row = dict(stage=stage, utc=now.isoformat(), elapsed_awake_upper_seconds=elapsed,
+               clock='UTC elapsed, conservative awake bound under owner never-sleeps condition')
+    OUT.mkdir(parents=True, exist_ok=True)
+    with (OUT / 'CLOCK1197.jsonl').open('a') as f: f.write(json.dumps(row)+'\n')
+    print(json.dumps(row), flush=True)
+    if elapsed >= 12600: raise SystemExit('3.5-hour hard limit')
+    return elapsed
