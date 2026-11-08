@@ -4,7 +4,7 @@ from m6e1202_research import *
 def verify_freeze():
  f=read(R/'FREEZE1202.json');fp=read(G/'pinned/FREEZE_COMMIT1202.json');assert fp['freeze']==pin(R/'FREEZE1202.json')
  subprocess.run(['git','fetch','origin','main'],check=True);assert subprocess.run(['git','merge-base','--is-ancestor',fp['commit'],'origin/main']).returncode==0
- for p in[f['binary'],*f['engine_sources'],*f['decoder_code'],*f['selector_tables'],f['Eye_route']['parent_native']]:assert pin(ROOT/p['path'])==p,('FREEZE_DRIFT',p['path'])
+ for p in[f['binary'],*f['engine_sources'],*f['decoder_code'],*f.get('protocol_code',[]),*f['selector_tables'],f['Eye_route']['parent_native']]:assert pin(ROOT/p['path'])==p,('FREEZE_DRIFT',p['path'])
  return f,fp
 
 def gate(f):
@@ -45,14 +45,14 @@ def eye(f,fp,legality):
    check(o,cfg,data);q,s=selected_output(o,cfg,data,'eye_'+label);row=dict(label=label,**summary(o),cap_seconds=cap,selection=s,readable=False)
    if q['status']=='SAT':
     from m6e1202_readability import score
-    row['A27v3']=score(q['plaintext']);row['readable']=row['A27v3']['accepted_v3'];row['legal_key_reencrypts_all1027']=True;row['selected_text']={n:''.join(ABC[a]for a in rr)for n,rr in zip(NAMES,q['plaintext'])};row['returned_key']=result_key(q);row['returned_sigma']=q['sigma']
+    row['A27v3']=score(q['plaintext']);row['readable']=row['A27v3']['accepted_v3'];row['legal_key_reencrypts_all1027']=True;row['selected_text']={n:''.join(ABC[a]for a in rr)for n,rr in zip(NAMES,q['plaintext'])};row['returned_key']=result_key(q)|dict(reusable_tau=q['tau']);row['returned_sigma']=q['sigma']
    rows.append(row)
   write(R/'EYE_LEGALITY1202.json',dict(kind='LEGALITY'if legality else'GATED_R_DECODE',rows=rows,one_Eye_call=True,readable_Eye=any(x['label']=='Eye'and x['readable']for x in rows)));checkpoint('stage3 one frozen Eye call and equal-cap structural null outcomes')
  e=rows[0]['status'];ns=[x['status']for x in rows[1:]];verdict='EXCLUDED_ON_FROZEN_HOST'if e=='UNSAT'and all(x=='UNSAT'for x in ns)else'UNKNOWN'if e=='CAPPED'else'LEGAL_KEY_RETURNED'if e=='SAT'else'UNSAT_NULL_COMPARISON_INCOMPLETE'
  write(R/'EYE_LEGALITY1202.json',dict(kind='LEGALITY'if legality else'GATED_R_DECODE',rows=rows,one_Eye_call=True,verdict=verdict,readable_Eye=any(x['label']=='Eye'and x['readable']for x in rows),scope='Only this framed M1-6 host and frozen exact solver/model; capped calls UNKNOWN.'))
 
 def main():
- clock('stage3_start');workers=worker_allowance('stage3');p=read(R/'PILOT1202.json');f=read(R/'DECODER_FREEZE1202.json');cap=f['cap_seconds'];stage3_left=(START+dt.timedelta(hours=3.5)-dt.datetime.now(dt.timezone.utc)).total_seconds()
+ clock('stage3_start');workers=worker_allowance('stage3');p=read(R/'PILOT1202.json');f=read(R/'DECODER_FREEZE1202.json');f['protocol_code']=[pin(ROOT/p)for p in('scripts/m6e1202_research.py','scripts/m6e1202_stage3.py','scripts/rg1199_run.py','scripts/fs1076_readability.py','scripts/m74g_1014_v3.py','scripts/m101_1175_models.py','scripts/m97_1149_models.py','scripts/sd1151_common.py')];write(R/'DECODER_FREEZE1202.json',f);write(R/'GATE_FREEZE1202.json',f);cap=f['cap_seconds'];stage3_left=(START+dt.timedelta(hours=3.5)-dt.datetime.now(dt.timezone.utc)).total_seconds()
  gate_need=math.ceil(8/workers)*cap;eye_need=math.ceil(3/workers)*cap;gate_fits=gate_need+eye_need+180<min(stage3_left,remaining()-1200)
  branch='GATE'if p['POWERED1202']and gate_fits else'DRAFT_THEN_LEGALITY'if p['POWERED1202']and p['NULL_RESOLVES1202']else'DRAFT_ONLY'if p['POWERED1202']else'LEGALITY'if p['NULL_RESOLVES1202']else'NO_EYE'
  if branch in('LEGALITY','DRAFT_THEN_LEGALITY')and eye_need+180>min(stage3_left,remaining()-1200):branch='TIME_LIMIT_NO_EYE'
