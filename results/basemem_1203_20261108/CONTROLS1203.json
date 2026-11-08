@@ -1,0 +1,945 @@
+{
+  "Eye_bytes_opened": false,
+  "independent_enumerator": "bm1203_selftest.cpp literal rank counter, all plaintexts, group tau tuples, shift0/1 and observed naming maps; exact native key-set equality, unused naming completions quotiented. No language in search.",
+  "passing": [
+    "M1_STERN17",
+    "M1_BEATTY17",
+    "M1_COSTAS19"
+  ],
+  "rows": [
+    {
+      "finite_keysets": {
+        "cases": [
+          {
+            "case": 0,
+            "complete_solutions": 36,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 1,
+            "complete_solutions": 2592,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 2,
+            "complete_solutions": 120,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 3,
+            "complete_solutions": 432,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 4,
+            "complete_solutions": 120,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 5,
+            "complete_solutions": 972,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 6,
+            "complete_solutions": 36,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 7,
+            "complete_solutions": 972,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 8,
+            "complete_solutions": 120,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 9,
+            "complete_solutions": 432,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 10,
+            "complete_solutions": 24,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 11,
+            "complete_solutions": 972,
+            "enumerated_tuples": 4374,
+            "equal": true
+          }
+        ],
+        "proved_UNSAT_fault": {
+          "arbitrary_common_bijection": true,
+          "distinct_rank_sites": [
+            14,
+            6
+          ],
+          "same_BOS_glyph_different_letters": true,
+          "status": "UNSAT"
+        },
+        "status": "PASS"
+      },
+      "fullkey": {
+        "accuracy": 1.0,
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "status": "SAT",
+        "total": 1027
+      },
+      "mutants": [
+        {
+          "body": 0,
+          "caught": true,
+          "cell": 0,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 0,
+          "caught": true,
+          "cell": 1,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 1,
+          "caught": true,
+          "cell": 0,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 2,
+          "caught": true,
+          "cell": 7,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 3,
+          "caught": true,
+          "cell": 49,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 8,
+          "caught": true,
+          "cell": 112,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        }
+      ],
+      "name": "M1_STERN17",
+      "seconds": 6.264400708023459,
+      "selector": {
+        "bytes": 1497,
+        "path": "results/basemem_1203_20261108/SELECTOR1203.json",
+        "sha256": "22e90bab37232cbf5d8f570d820228d9ac951ccb1f0c52a86599be49d2bfc9a1"
+      },
+      "status": "PASS",
+      "symmetry": {
+        "classes": {
+          "identity": 12,
+          "reflection": 12
+        },
+        "complete_keys": 24,
+        "global_completeness_claim": false,
+        "keysets": {
+          "bytes": 27017,
+          "path": "generated/bm1203/outputs/symmetry_M1_STERN17.json",
+          "sha256": "52da22025c13a042a80021ad38966e0ad53bec537944de19b8203d612503d64c"
+        },
+        "puzzles": 12,
+        "reflection_proof": "At power1, (-u)*(27-a)+(c+28u)=u*(a+1)+c mod83; reversed tau preserves clocks. A transform is admitted only if the fixed class equality constraints also hold. Other reduced collisions are recorded, not promoted to a global symmetry.",
+        "rows": [
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 0,
+            "cells": 6,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 1,
+            "cells": 8,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 2,
+            "cells": 10,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 3,
+            "cells": 6,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 4,
+            "cells": 8,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 5,
+            "cells": 10,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 6,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 7,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 8,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 9,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 10,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 11,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          }
+        ]
+      }
+    },
+    {
+      "finite_keysets": {
+        "cases": [
+          {
+            "case": 0,
+            "complete_solutions": 3,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 1,
+            "complete_solutions": 2208,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 2,
+            "complete_solutions": 100,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 3,
+            "complete_solutions": 336,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 4,
+            "complete_solutions": 100,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 5,
+            "complete_solutions": 900,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 6,
+            "complete_solutions": 33,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 7,
+            "complete_solutions": 900,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 8,
+            "complete_solutions": 100,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 9,
+            "complete_solutions": 384,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 10,
+            "complete_solutions": 22,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 11,
+            "complete_solutions": 900,
+            "enumerated_tuples": 4374,
+            "equal": true
+          }
+        ],
+        "proved_UNSAT_fault": {
+          "arbitrary_common_bijection": true,
+          "distinct_rank_sites": [
+            44,
+            74
+          ],
+          "same_BOS_glyph_different_letters": true,
+          "status": "UNSAT"
+        },
+        "status": "PASS"
+      },
+      "fullkey": {
+        "accuracy": 1.0,
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "status": "SAT",
+        "total": 1027
+      },
+      "mutants": [
+        {
+          "body": 0,
+          "caught": true,
+          "cell": 0,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 0,
+          "caught": true,
+          "cell": 1,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 1,
+          "caught": true,
+          "cell": 0,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 2,
+          "caught": true,
+          "cell": 7,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 3,
+          "caught": true,
+          "cell": 49,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 8,
+          "caught": true,
+          "cell": 112,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        }
+      ],
+      "name": "M1_BEATTY17",
+      "seconds": 3.6100894170231186,
+      "selector": {
+        "bytes": 1497,
+        "path": "results/basemem_1203_20261108/SELECTOR1203.json",
+        "sha256": "22e90bab37232cbf5d8f570d820228d9ac951ccb1f0c52a86599be49d2bfc9a1"
+      },
+      "status": "PASS",
+      "symmetry": {
+        "classes": {
+          "identity": 12,
+          "reflection": 12
+        },
+        "complete_keys": 24,
+        "global_completeness_claim": false,
+        "keysets": {
+          "bytes": 27017,
+          "path": "generated/bm1203/outputs/symmetry_M1_BEATTY17.json",
+          "sha256": "52da22025c13a042a80021ad38966e0ad53bec537944de19b8203d612503d64c"
+        },
+        "puzzles": 12,
+        "reflection_proof": "At power1, (-u)*(27-a)+(c+28u)=u*(a+1)+c mod83; reversed tau preserves clocks. A transform is admitted only if the fixed class equality constraints also hold. Other reduced collisions are recorded, not promoted to a global symmetry.",
+        "rows": [
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 0,
+            "cells": 6,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 1,
+            "cells": 8,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 2,
+            "cells": 10,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 3,
+            "cells": 6,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 4,
+            "cells": 8,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 5,
+            "cells": 10,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 6,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 7,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 8,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 9,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 10,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 11,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          }
+        ]
+      }
+    },
+    {
+      "finite_keysets": {
+        "cases": [
+          {
+            "case": 0,
+            "complete_solutions": 36,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 1,
+            "complete_solutions": 2592,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 2,
+            "complete_solutions": 120,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 3,
+            "complete_solutions": 432,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 4,
+            "complete_solutions": 120,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 5,
+            "complete_solutions": 972,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 6,
+            "complete_solutions": 36,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 7,
+            "complete_solutions": 972,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 8,
+            "complete_solutions": 120,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 9,
+            "complete_solutions": 432,
+            "enumerated_tuples": 4374,
+            "equal": true
+          },
+          {
+            "case": 10,
+            "complete_solutions": 24,
+            "enumerated_tuples": 288,
+            "equal": true
+          },
+          {
+            "case": 11,
+            "complete_solutions": 972,
+            "enumerated_tuples": 4374,
+            "equal": true
+          }
+        ],
+        "proved_UNSAT_fault": {
+          "arbitrary_common_bijection": true,
+          "distinct_rank_sites": [
+            75,
+            59
+          ],
+          "same_BOS_glyph_different_letters": true,
+          "status": "UNSAT"
+        },
+        "status": "PASS"
+      },
+      "fullkey": {
+        "accuracy": 1.0,
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "status": "SAT",
+        "total": 1027
+      },
+      "mutants": [
+        {
+          "body": 0,
+          "caught": true,
+          "cell": 0,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 0,
+          "caught": true,
+          "cell": 1,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 1,
+          "caught": true,
+          "cell": 0,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 2,
+          "caught": true,
+          "cell": 7,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 3,
+          "caught": true,
+          "cell": 49,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        },
+        {
+          "body": 8,
+          "caught": true,
+          "cell": 112,
+          "scope": "Full key, plaintext and naming supplied: exact ciphertext corruption must be rejected at this clock/BOS/chart/reset position.",
+          "status": "UNSAT"
+        }
+      ],
+      "name": "M1_COSTAS19",
+      "seconds": 10.632351041946094,
+      "selector": {
+        "bytes": 1497,
+        "path": "results/basemem_1203_20261108/SELECTOR1203.json",
+        "sha256": "22e90bab37232cbf5d8f570d820228d9ac951ccb1f0c52a86599be49d2bfc9a1"
+      },
+      "status": "PASS",
+      "symmetry": {
+        "classes": {
+          "identity": 12,
+          "reflection": 12
+        },
+        "complete_keys": 24,
+        "global_completeness_claim": false,
+        "keysets": {
+          "bytes": 27017,
+          "path": "generated/bm1203/outputs/symmetry_M1_COSTAS19.json",
+          "sha256": "52da22025c13a042a80021ad38966e0ad53bec537944de19b8203d612503d64c"
+        },
+        "puzzles": 12,
+        "reflection_proof": "At power1, (-u)*(27-a)+(c+28u)=u*(a+1)+c mod83; reversed tau preserves clocks. A transform is admitted only if the fixed class equality constraints also hold. Other reduced collisions are recorded, not promoted to a global symmetry.",
+        "rows": [
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 0,
+            "cells": 6,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 1,
+            "cells": 8,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 2,
+            "cells": 10,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 3,
+            "cells": 6,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 4,
+            "cells": 8,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 5,
+            "cells": 10,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": false
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 6,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 7,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 8,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 9,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 10,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          },
+          {
+            "all_classified_and_reencrypted": true,
+            "candidate_keys": 18,
+            "case": 11,
+            "cells": 102,
+            "classes": {
+              "identity": 1,
+              "reflection": 1
+            },
+            "complete_key_count": 2,
+            "cross49": true
+          }
+        ]
+      }
+    }
+  ],
+  "utc": "2026-11-08T15:42:08.249744+00:00"
+}
