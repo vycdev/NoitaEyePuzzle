@@ -11,7 +11,7 @@ def instrument(s):
  return s
 
 def build():
- s=(ROOT/'scripts/m6e1202_pm.cpp').read_text()
+ s=(ROOT/'scripts/pm1196_solver.cpp').read_text().replace('pm1196_afhost.cpp','m6e1202_afhost.cpp')
  lo=s.index(' // M1\'s clock');hi=s.index(' string signature',lo)
  chain=r'''
  // Exact forward/backward support on a relaxed body chain. A state retains
@@ -84,7 +84,8 @@ def build():
  # Retain OLD chronological branching: PM's name-first experiment is kept
  # as a separate matched engine, so C adds chain support to the OLD order.
  lo=s.index('  // NAMEFIRST:');hi=s.index('  auto [b,t]=cells[idx];',lo);s=s[:lo]+s[hi:]
+ s=s.replace('bool overprune=false;','int overprune=0;').replace('if(overprune&&n)ad[0]&=~1u;','if(overprune==1&&n)ad[0]&=~1u;\n  if(overprune==2)td[0]=0;')
  (ROOT/'scripts/m6e1202_c.cpp').write_text(instrument(s))
  for engine in('old','pm'):
-  p=ROOT/f'scripts/m6e1202_{engine}.cpp';p.write_text(instrument(p.read_text()))
+  p=ROOT/f'scripts/m6e1202_{engine}.cpp';source=ROOT/('scripts/pm1196_baseline.cpp'if engine=='old'else'scripts/pm1196_solver.cpp');p.write_text(instrument(source.read_text().replace('pm1196_afhost.cpp','m6e1202_afhost.cpp')))
 if __name__=='__main__':build()
