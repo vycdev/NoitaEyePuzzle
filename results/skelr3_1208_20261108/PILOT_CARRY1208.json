@@ -1,0 +1,147 @@
+{
+  "POWERED": true,
+  "grades": [
+    {
+      "all_residuals_same_ciphertext": true,
+      "before": 1027,
+      "correct": 1027,
+      "equivalence_certified": true,
+      "seconds": 70.208271083,
+      "selected": {
+        "bytes": 11757,
+        "path": "generated/sk1208/outputs/selected_pilot_CARRY_0.json",
+        "sha256": "110c489f8324f134dfccf10423e723fa2be4247c027b818a8f91fb6ac18713c9"
+      },
+      "selector": {
+        "certified_class_size": 1,
+        "language_enters_search": false,
+        "members": [
+          {
+            "exact_physical_reencryption": true,
+            "member": "identity",
+            "score": -9.757055415407043,
+            "scores": {
+              "EN": -9.757055415407043,
+              "FI": -13.161990747969156
+            },
+            "ties_preserved": true
+          }
+        ],
+        "selected": "identity"
+      },
+      "status": "SAT",
+      "success": true,
+      "total": 1027
+    },
+    {
+      "all_residuals_same_ciphertext": true,
+      "before": 1026,
+      "correct": 1026,
+      "equivalence_certified": true,
+      "seconds": 94.9515205,
+      "selected": {
+        "bytes": 11771,
+        "path": "generated/sk1208/outputs/selected_pilot_CARRY_1.json",
+        "sha256": "061f4a7f780b56073beef0f2c6ac0a5af3a1647e0f6c29756bc63191099f4e35"
+      },
+      "selector": {
+        "certified_class_size": 1,
+        "language_enters_search": false,
+        "members": [
+          {
+            "exact_physical_reencryption": true,
+            "member": "identity",
+            "score": -9.479630305061299,
+            "scores": {
+              "EN": -12.813406143877415,
+              "FI": -9.479630305061299
+            },
+            "ties_preserved": true
+          }
+        ],
+        "selected": "identity"
+      },
+      "status": "SAT",
+      "success": true,
+      "total": 1027
+    }
+  ],
+  "host": "CARRY",
+  "null": {
+    "readable": false,
+    "status": "UNSAT"
+  },
+  "outputs": [
+    {
+      "branches": 13788,
+      "complete": true,
+      "global_settings": 401148,
+      "max_depth": 1027,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 395,
+        "path": "generated/sk1208/logs/pilot_CARRY_0.monitor.json",
+        "sha256": "ff3dcd54a274a714504f03579d84e419aa178ec016981f4bace0baccf37f2b6b"
+      },
+      "nodes": 3795913,
+      "output": {
+        "bytes": 3353,
+        "path": "generated/sk1208/outputs/pilot_CARRY_0.json",
+        "sha256": "0f0410d052c9dd028e2f22c2b508b9289e5185c6859ca9d06658afcb0c4c536a"
+      },
+      "relaxation_survivors": 305331,
+      "seconds": 70.208271083,
+      "solved_horizon": 1027,
+      "status": "SAT",
+      "tag": "pilot_CARRY_0"
+    },
+    {
+      "branches": 2080,
+      "complete": true,
+      "global_settings": 3064102,
+      "max_depth": 1027,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 394,
+        "path": "generated/sk1208/logs/pilot_CARRY_1.monitor.json",
+        "sha256": "614d00c9ef5dbd754d904455ae0fed35dd6642d9bc713886c5ba23d7b7d63a84"
+      },
+      "nodes": 1325376,
+      "output": {
+        "bytes": 3367,
+        "path": "generated/sk1208/outputs/pilot_CARRY_1.json",
+        "sha256": "32540a6d71df7625fd1f2f9eb6db3e5d1be66a8c107671dc741357ae63f737f6"
+      },
+      "relaxation_survivors": 285580,
+      "seconds": 94.9515205,
+      "solved_horizon": 1027,
+      "status": "SAT",
+      "tag": "pilot_CARRY_1"
+    },
+    {
+      "branches": 0,
+      "complete": true,
+      "global_settings": 6533760,
+      "max_depth": 0,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 400,
+        "path": "generated/sk1208/logs/pilot_CARRY_null.monitor.json",
+        "sha256": "a6672b7fa2ca9ee7a7685d7e1466daeca22f9af566c75a6239e9a585c3714d52"
+      },
+      "nodes": 1029631,
+      "output": {
+        "bytes": 188,
+        "path": "generated/sk1208/outputs/pilot_CARRY_null.json",
+        "sha256": "323a5890021fd704b98e04c5ea80162bbf4bbbb7033dd20c7b7eb96d7172439e"
+      },
+      "relaxation_survivors": 400420,
+      "seconds": 185.537991,
+      "solved_horizon": 0,
+      "status": "UNSAT",
+      "tag": "pilot_CARRY_null"
+    }
+  ],
+  "owner_gate_credit": false,
+  "status": "POWERED"
+}
