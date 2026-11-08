@@ -11,4 +11,9 @@ def child(command,cap,tag,native=False):
  with (R/'CHILDREN1190.jsonl').open('a')as f:f.write(json.dumps(m)+'\n')
  return m
 if __name__=='__main__':
- m=child(sys.argv[3:],float(sys.argv[1]),sys.argv[2]);print(m['reason']);sys.exit(m['reason']!='EXIT')
+ native=sys.argv[3]=='--native';m=child(sys.argv[4:]if native else sys.argv[3:],float(sys.argv[1]),sys.argv[2],native);print(m['reason']);sys.exit(m['reason']!='EXIT')
+
+def call(spec,cap,tag):
+ ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists();write(ip,spec|dict(seconds=cap));m=child(['scripts/jf1190_driver.py',ip,op],cap+5,tag)
+ write(R/f'SEAL_{tag}.json',dict(input=pin(ip),output=pin(op)if op.exists()else None,monitor=m,outputs_sealed_before_grading=True))
+ return (read(op)if op.exists()and m['reason']=='EXIT'else dict(status='CAPPED',external_reason=m['reason']))|dict(output=pin(op)if op.exists()else None,monitor=pin(G/f'logs/{tag}.monitor.json'))
