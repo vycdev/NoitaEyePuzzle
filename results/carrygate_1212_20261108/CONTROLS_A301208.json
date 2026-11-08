@@ -1,0 +1,50 @@
+{
+  "physical_reencryption": true,
+  "status": "PASS",
+  "supplied_key": {
+    "branches": 1028,
+    "complete": true,
+    "global_settings": 1,
+    "max_depth": 1027,
+    "memo_hits": 0,
+    "monitor": {
+      "bytes": 390,
+      "path": "generated/cg1212/logs/control_A30.monitor.json",
+      "sha256": "91dbe0dae7c299928dd781e09c5576ec1bca0f28328f93100e5621a1899e643d"
+    },
+    "nodes": 10,
+    "output": {
+      "bytes": 3392,
+      "path": "generated/cg1212/outputs/control_A30.json",
+      "sha256": "594cf123755f64f7f67ab430f100d673500928c4955ee2c7b549edcad978fce2"
+    },
+    "relaxation_survivors": 1,
+    "seconds": 0.151035708,
+    "solved_horizon": 1027,
+    "status": "SAT",
+    "tag": "control_A30"
+  },
+  "wrong_skeleton": {
+    "branches": 1,
+    "complete": true,
+    "global_settings": 1,
+    "max_depth": 0,
+    "memo_hits": 0,
+    "monitor": {
+      "bytes": 387,
+      "path": "generated/cg1212/logs/fault_A30.monitor.json",
+      "sha256": "7dc29188f44469e5c6a11597381049456ab879a58e761d8fa7f67132c3b964e5"
+    },
+    "nodes": 10,
+    "output": {
+      "bytes": 173,
+      "path": "generated/cg1212/outputs/fault_A30.json",
+      "sha256": "eb25cda468b21a1366a0d1091df6f25ea43d002e16ccd94ebbfeec80d4b88742"
+    },
+    "relaxation_survivors": 1,
+    "seconds": 0.005162625,
+    "solved_horizon": 0,
+    "status": "UNSAT",
+    "tag": "fault_A30"
+  }
+}
