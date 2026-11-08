@@ -1,0 +1,50 @@
+{
+  "physical_reencryption": true,
+  "status": "PASS",
+  "supplied_key": {
+    "branches": 1028,
+    "complete": true,
+    "global_settings": 1,
+    "max_depth": 1027,
+    "memo_hits": 0,
+    "monitor": {
+      "bytes": 403,
+      "path": "generated/sk1208/logs/control_CARRY.monitor.json",
+      "sha256": "a32df313e1763cee801155b46340a6455a79c616a6cf722c2847cbe46bbadfa0"
+    },
+    "nodes": 10,
+    "output": {
+      "bytes": 3340,
+      "path": "generated/sk1208/outputs/control_CARRY.json",
+      "sha256": "ac624f4439e4a247d8aafcfa79a9019527b736078f3eca696625422bf7ee619b"
+    },
+    "relaxation_survivors": 1,
+    "seconds": 0.149492,
+    "solved_horizon": 1027,
+    "status": "SAT",
+    "tag": "control_CARRY"
+  },
+  "wrong_skeleton": {
+    "branches": 1,
+    "complete": true,
+    "global_settings": 1,
+    "max_depth": 0,
+    "memo_hits": 0,
+    "monitor": {
+      "bytes": 389,
+      "path": "generated/sk1208/logs/fault_CARRY.monitor.json",
+      "sha256": "df8f4678d97172e4b4b11a4bfa5825de9ce2e30bb7064813c05174ef3772cfac"
+    },
+    "nodes": 10,
+    "output": {
+      "bytes": 173,
+      "path": "generated/sk1208/outputs/fault_CARRY.json",
+      "sha256": "528cd362f518c70d12331b07b5d1358c410808f6e5dba3456857f93a5d85e441"
+    },
+    "relaxation_survivors": 1,
+    "seconds": 0.005271708,
+    "solved_horizon": 0,
+    "status": "UNSAT",
+    "tag": "fault_CARRY"
+  }
+}
