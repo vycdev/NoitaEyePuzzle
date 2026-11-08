@@ -4,7 +4,8 @@
   "powered": [
     "LETTER049",
     "EDGE49_10",
-    "MIRROR9"
+    "MIRROR9",
+    "KEYROW12"
   ],
   "rows": [
     {
@@ -210,9 +211,72 @@
       "name": "MIRROR9",
       "status": "POWERED",
       "total_native_seconds": 1003.4374359169999
+    },
+    {
+      "complete": true,
+      "gate_credit": false,
+      "grades": [
+        {
+          "accuracy": 1.0,
+          "book": 521,
+          "correct": 1027,
+          "equivalence_certified": true,
+          "exact_reencryption": true,
+          "gate_success": true,
+          "language": "EN",
+          "residuals": 0,
+          "seconds": 641.091183458,
+          "seed": 1200300300,
+          "selection": {
+            "members": [
+              {
+                "exact_reencryption": true,
+                "member": "identity",
+                "score": -9.75697395742702,
+                "scores": {
+                  "EN": -9.75697395742702,
+                  "FI": -12.964464349809488
+                }
+              }
+            ],
+            "selected": "identity"
+          },
+          "status": "SAT",
+          "total": 1027
+        },
+        {
+          "accuracy": 1.0,
+          "book": 13919,
+          "correct": 1027,
+          "equivalence_certified": true,
+          "exact_reencryption": true,
+          "gate_success": true,
+          "language": "FI",
+          "residuals": 0,
+          "seconds": 576.289588916,
+          "seed": 1200300301,
+          "selection": {
+            "members": [
+              {
+                "exact_reencryption": true,
+                "member": "identity",
+                "score": -10.173466465454474,
+                "scores": {
+                  "EN": -12.59184109737871,
+                  "FI": -10.173466465454474
+                }
+              }
+            ],
+            "selected": "identity"
+          },
+          "status": "SAT",
+          "total": 1027
+        }
+      ],
+      "name": "KEYROW12",
+      "status": "POWERED",
+      "total_native_seconds": 1217.3807723740001
     }
   ],
-  "unpiloted": [
-    "KEYROW12"
-  ]
+  "unpiloted": []
 }
