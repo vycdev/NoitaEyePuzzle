@@ -3,7 +3,7 @@ from m1r1210_xrun import *
 DONOR=Path('/Users/vycdev/code/NoitaEyePuzzle-lane2')
 def sealed(row):
  p=DONOR/row['path'];q=pin(p);assert(q['sha256'],q['bytes'])==(row['sha256'],row['bytes']);return read(p)
-def select(o,cfg,ct):
+def select(o,cfg,ct,rtl=False):
  if o['status']!='SAT':return None,dict(selected='none')
  import numpy as np
  tables={}
@@ -11,7 +11,7 @@ def select(o,cfg,ct):
   p=DONOR/row['table']['path'];assert pin(p)['sha256']==row['table']['sha256'];tables[row['language']]=np.load(p)
  q=o['solutions'][0];choices=[q];labels=['identity']
  if q['key']['power']==1:
-  k=key(q);kk=k|dict(multiplier=(-k['multiplier'])%83,shift=(k['shift']+28*k['multiplier'])%83,tau=k['tau'][::-1]);rr=q|dict(key=kk,tau=kk['tau'],plaintext=[[26-a for a in r]for r in q['plaintext']]);verify(rr,cfg,ct);choices.append(rr);labels.append('reflection')
+  k=key(q);kk=k|dict(multiplier=(-k['multiplier'])%83,shift=(k['shift']+28*k['multiplier'])%83,tau=k['tau'][::-1]);rr=q|dict(key=kk,tau=kk['tau'],plaintext=[[26-a for a in r]for r in q['plaintext']]);verify(rr,cfg,ct,rtl);choices.append(rr);labels.append('reflection')
  scores=[]
  for q in choices:
   ix=[]

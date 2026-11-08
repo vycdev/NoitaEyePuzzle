@@ -1,5 +1,6 @@
 {
-  "checked_utc": "2026-11-08T22:44:18.734678+00:00",
+  "accepted_utc": "2026-11-08T22:45:04+00:00",
+  "checked_utc": "2026-11-08T22:49:18.367794+00:00",
   "checks": [
     {
       "current_name": "m1family_1200",
@@ -18,29 +19,49 @@
       "state": "finished",
       "status": "PENDING",
       "utc": "2026-11-08T22:44:18.735223+00:00"
+    },
+    {
+      "current_name": "basepre_job_1210",
+      "state": null,
+      "status": "ACCEPTED",
+      "utc": "2026-11-08T22:45:33.868081+00:00"
+    },
+    {
+      "current_name": "basepre_job_1210",
+      "state": null,
+      "status": "ACCEPTED",
+      "utc": "2026-11-08T22:46:57.936272+00:00"
+    },
+    {
+      "current_name": "basepre_job_1210",
+      "state": "running",
+      "status": "ACCEPTED",
+      "utc": "2026-11-08T22:49:18.368092+00:00"
     }
   ],
   "current_read_only": {
-    "accepted": 1794151311,
-    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-m1family_1200",
+    "accepted": 1794177904,
+    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-basepre_job_1210",
     "command": [
       "/Users/vycdev/eyeloop/venv/bin/python",
       "-B",
-      "scripts/m105_1200_job.py"
+      "scripts/m1r1210_launch.py"
     ],
-    "deadline": 1794309711,
-    "max_hours": 44.0,
-    "name": "m1family_1200",
-    "purpose": "Frozen ordered text-dependent puzzle clocks: absorb exposed R pilots, fresh sealed98%+equivalence gates, then one Eye R call and four structural parents only for each PASS.",
+    "deadline": 1794343504,
+    "max_hours": 46.0,
+    "name": "basepre_job_1210",
+    "purpose": "Unchanged LONG_DECODER_FREEZE1206 BASEPRE designs: BEATTY17 then STERN17 then conditional COSTAS19, full sweep qualification, fresh R pilots and sealed98%+equivalence gates, one Eye R+4parents only after each PASS. One worker,6GiB children, one-hour deadline reserve and NOT_RUN_TIME.",
     "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
-    "step": 1200,
-    "workers": 2
+    "step": 1210,
+    "workers": 1
   },
+  "deadline_utc": "2026-11-10T20:45:04+00:00",
   "freeze": {
     "bytes": 37277,
     "path": "results/m1red_1210_20261108/FREEZE_JOB1210.json",
     "sha256": "3f02b89abb9134ab8bc9c32003c00c8f97b9d153e8ef6c11ea85186c39610431"
   },
+  "name": "basepre_job_1210",
   "reason": "Runner has not yet accepted this request; external current state retained read-only",
   "request": {
     "command": [
@@ -64,8 +85,8 @@
     "path": "results/m1red_1210_20261108/basepre/JOB_TEST1210.json",
     "sha256": "828f6c06d84b48d958470985a324bbb620afb89ea728d8534c5e6aff9b7728e9"
   },
-  "state_read_only": "finished",
-  "status": "PENDING",
+  "state_read_only": "running",
+  "status": "ACCEPTED",
   "submitted": true,
   "utc": "2026-11-08T22:40:21.626164+00:00"
 }
