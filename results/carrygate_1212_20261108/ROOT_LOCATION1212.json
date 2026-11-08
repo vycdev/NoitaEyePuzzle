@@ -1,0 +1,69 @@
+{
+  "argument": "trial() applies per-cell union-state naming domains and Hall matching, then offsetsDFS(). exact() and S2 prepareTies() are reached only at an offset leaf; dfs() increments branches on entry. branches=0 proves none was reached. All full menus completed UNSAT. No extra fit or prefix search was run.",
+  "calls": [
+    {
+      "branches": 0,
+      "deepest_prefix": 0,
+      "first_dead_cell": null,
+      "global_settings": 6533760,
+      "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH",
+      "relaxation_survivors": 383219,
+      "seconds": 237.808645375,
+      "status": "UNSAT",
+      "tag": "Eye"
+    },
+    {
+      "branches": 0,
+      "deepest_prefix": 0,
+      "first_dead_cell": null,
+      "global_settings": 6533760,
+      "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH",
+      "relaxation_survivors": 141737,
+      "seconds": 208.23824125,
+      "status": "UNSAT",
+      "tag": "parent0"
+    },
+    {
+      "branches": 0,
+      "deepest_prefix": 0,
+      "first_dead_cell": null,
+      "global_settings": 6533760,
+      "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH",
+      "relaxation_survivors": 193239,
+      "seconds": 218.438879458,
+      "status": "UNSAT",
+      "tag": "parent1"
+    },
+    {
+      "branches": 0,
+      "deepest_prefix": 0,
+      "first_dead_cell": null,
+      "global_settings": 6533760,
+      "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH",
+      "relaxation_survivors": 78800,
+      "seconds": 195.620628833,
+      "status": "UNSAT",
+      "tag": "parent2"
+    },
+    {
+      "branches": 0,
+      "deepest_prefix": 0,
+      "first_dead_cell": null,
+      "global_settings": 6533760,
+      "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH",
+      "relaxation_survivors": 156487,
+      "seconds": 198.686656458,
+      "status": "UNSAT",
+      "tag": "parent3"
+    }
+  ],
+  "comparison": "Eye and all4 parents are complete UNSAT after6,533,760 outer tuples each, deepest visited prefix0 and zero chronological branches. Rejection occurs in the root unary/Hall/body-offset stage before reusable-letter-memory DFS or S2 ties. This resembles the earlier AF/PROUHET13 host/parent rejection pattern and supplies little Eye-specific contrast. Relaxation-survivor counts differ, so identical verdict/location does not mean identical work.",
+  "first_dead_cell": "Not exported by frozenfd0; do not infer it from max_depth0.",
+  "native_source": {
+    "bytes": 12835,
+    "path": "scripts/sk1205_host.cpp",
+    "sha256": "4e57a8730b9488efa58798862acde0096a4d032a30d0ebeed432e49f5c6fa70d"
+  },
+  "scope": "Published verdict remains exact CARRY+S2/menu/framing; broader host-core claims require independent audit.",
+  "status": "PASS_DERIVED_TELEMETRY"
+}

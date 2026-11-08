@@ -21,7 +21,7 @@ def plant(host,seed,lang,tag,source):
 
 def main():
     clock('stage3_before');assert (R/'GATE1212.json').exists()
-    result=dict(status='IN_PROGRESS',owner_gate_credit=False,gate_verdict_unchanged=True,Eye_verdict_unchanged=True,diagnostics=[],A30=[],M16=[],not_run=[])
+    result=dict(status='IN_PROGRESS',owner_gate_credit=False,gate_verdict_unchanged=True,Eye_verdict_unchanged=True,stage_a='Capped-plant diagnostics only if gate FAIL; otherwise not applicable.',diagnostics=[],A30=[],M16=[],not_run=[])
     gr=read(R/'GATE1212.json');sk=read(OLD/'SKELETON1205.json')['levels']['S2'];c=config('CARRY')
     if gr['status']=='FAIL':
         failed=[i for i,g in enumerate(gr['grades'])if g['status']=='CAPPED']
@@ -47,6 +47,14 @@ def main():
     for b in read(R/'TAIL_SOURCES1212.json')['books']:
         for k in ('raw','body'): assert pin(ROOT/b[k]['path'])==b[k]
     source=source_function()
+    import cg1212_sources
+    reserved=read(R/'TAIL_PLAN1212.json');used=set();audit=[]
+    subprocess.run(['git','fetch','origin'],check=True)
+    for prior in reserved['reservations']:
+        raw=subprocess.check_output(['git','show','origin/main:'+prior['path']]);x=json.loads(raw);bb=set(cg1212_sources.books(x));used.update(bb)
+        audit.append(dict(path=prior['path'],active_books=sorted(bb,key=str)))
+    assert not {p['book']for p in reserved['books']}&used,'TAIL_BOOK_RESERVATION_COLLISION'
+    write(R/'TAIL_RESERVATION_REFRESH1212.json',dict(status='PASS',utc=cg.utc(),metadata=audit,before_plants=True,books=[p['book']for p in reserved['books']]))
     for host,section,seeds in [('A30','A30',[1212100000,1212100001]),('M1-6','M16',[1212100100,1212100101])]:
         clock('tail_host_before',host=host)
         if remaining()<1800+1200 or disk('tail_'+host)<5*1024**3:
@@ -69,7 +77,9 @@ def main():
         for pos in range(0,len(jobs),2):
             if remaining()<1800+1200 or disk('tail_wave_'+host)<5*1024**3:
                 result['not_run'] += [dict(stage=host,tag=j[2],status='NOT_RUN_TIME_OR_DISK',cap=1800)for j in jobs[pos:]];break
-            oo.extend(run.wave(jobs[pos:pos+2],workers=2))
+            new=run.wave(jobs[pos:pos+2],workers=2)
+            for o,m in zip(new,meta[pos:pos+2]):assert m.get('null')or o['status']!='UNSAT','FAILED_CONTROL known legal plant UNSAT'
+            oo.extend(new)
             write(R/f'TAIL_PARTIAL_SEAL_{section}_{pos}1212.json',dict(outputs=[compact(o)for o in oo],before_answers=True));checkpoint('tail '+host+' wave sealed before answers')
         write(R/f'TAIL_OUTPUT_SEAL_{section}1212.json',dict(outputs=[compact(o)for o in oo],all_completed_outputs_sealed_before_answers=True))
         gate.load_selector()
