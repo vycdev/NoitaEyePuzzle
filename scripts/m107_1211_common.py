@@ -54,6 +54,6 @@ def checkpoint(label):
  subprocess.run(['git','-c','pack.threads=1','commit','-m','MARATHON107 step1211: '+label],check=True)
  for _ in range(12):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
-  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)
+  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','--autostash','origin','main'],check=True,timeout=60)
  raise RuntimeError('push retries exhausted')
 if __name__=='__main__':checkpoint(sys.argv[1])
