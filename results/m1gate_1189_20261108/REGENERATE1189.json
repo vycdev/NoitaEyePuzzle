@@ -1,0 +1,21 @@
+{
+  "commands": [
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/mg1189_run.py stage0",
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/mg1189_run.py ladder",
+    "Conditional PASS: mg1189_run.py gate; conditional WALL: mg1189_menu.py prepare",
+    "mg1189_post.py freeze; mg1189_post.py run; conditional WALL: mg1189_menu.py run",
+    "mg1189_scale.py; mg1189_close.py"
+  ],
+  "dependencies": {
+    "compiler": "Apple clang C++17",
+    "numpy": "in supplied venv",
+    "packages_installed": false,
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "note": "Use a fresh owned output root/start window for a full historical rerun. Existing scientific receipts and outputs are intentionally not overwritten. Source packet and key seed regeneration is verified by REPLAY1189; timing/log bytes are historical.",
+  "seeds": {
+    "bytes": 951,
+    "path": "results/m1gate_1189_20261108/RESERVATIONS1189.json",
+    "sha256": "cdfe35f89bc5c817d8b6449a3059c1842de8e129eafa065c474b9a3f302735a9"
+  }
+}
