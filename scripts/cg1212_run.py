@@ -161,6 +161,21 @@ def replay_gate():
         rows.append(row)
     write(R/'INDEPENDENT_GATE_REPLAY1212.json',dict(status='PASS',rows=rows,encoder_helpers_imported=False))
 
+def immediate_eye_alert():
+    """Can run as soon as the owned Eye seal appears, while its parent runs."""
+    assert (R/'FREEZE1212.json').exists() and (R/'SEAL_Eye.json').exists()
+    assert read(R/'GATE1212.json')['status']=='PASS'
+    o=read(G/'outputs/Eye.json')
+    if o['status']!='SAT':return
+    c=frozen()['model'];ct=read(G/'inputs/Eye_packet.json')['ct']
+    sk=read(OLD/'SKELETON1205.json')['levels']['S2']
+    gate.load_selector();q,sel=gate.select(o,c,ct,sk)
+    independent_replay(c,q['key']|dict(tau=q['tau'][:c['alphabet']]),q['sigma'],q['plaintext'],ct)
+    ft=run.readability(q['plaintext'],c['alphabet']);text='\n'.join(''.join(run.ABC[a]for a in row)for row in q['plaintext'])
+    write(R/'EYE_LEGAL1212.json',dict(status='LEGAL_EYE_KEY',Tier2_candidate=True,solution_claim=False,selected=q,exact_text=text,features=ft,selector=sel,all1027_reencrypted=True))
+    write(R/'EYE1212.json',location(o)|dict(parents=[],readable=bool(ft['accepted_v3']),exact_text=text,summary='Immediate complete legal-key alert; paired parent may still run.'))
+    checkpoint('ALERT immediate legal Eye key physically reencrypted')
+
 
 def stage2():
     clock('stage2_before');f=frozen();assert read(R/'GATE1212.json')['status']=='PASS'
@@ -216,4 +231,4 @@ def draft(calls):
     assert req['test']['all_caps_positive'];write(R/'REQUEST_DRAFT_1212.json',req)
 
 if __name__=='__main__':
-    {'stage0':stage0,'gate':stage1,'eye':stage2,'replay':replay_gate}[sys.argv[1]]()
+    {'stage0':stage0,'gate':stage1,'eye':stage2,'replay':replay_gate,'alert':immediate_eye_alert}[sys.argv[1]]()
