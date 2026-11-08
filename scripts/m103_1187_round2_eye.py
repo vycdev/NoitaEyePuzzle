@@ -27,12 +27,16 @@ def main():
   assert pin(pinrow['path'])['sha256']==pinrow['sha256'],pinrow['path']
  names=[r['name'] for r in read(R/'ROUND2_1187.json')['rows'] if r['A1']['verdict']=='WITNESS' and r['A2']['verdict']=='PASS' and r['A2c']['verdict']=='PASS' and r['A3']['verdict'] in ('RIGID','FLEXIBLE')]
  if not names:write(R/'EYE_ROUND2_1187.json',dict(names=[],comparisons=[],Eye_imports_added=0,reason='Noqualifyingresolvedsecond-rounddesign'));return
+ added_import=0
+ if not (R/'EYE_IMPORT1187.json').exists():
+  from m103_1187_stage4 import prepare
+  prepare();added_import=1
  inputs=read(R/'EYE_CONTROL_SEAL1187.json')['rows'];jobs=[(n,row) for n in names for row in inputs]
  def work(job):
   name,row=job;tag=f"eye_round2_{name}_{row['kind']}{row['case']}";ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';write(ip,dict(name=name,row=row));cr=child('scripts/m103_1187_round2_eye.py',['one',ip,op],60,tag);assert op.exists() and cr['reason']=='EXIT',cr;return read(op)
  with ThreadPoolExecutor(max_workers=2) as pool:cases=list(pool.map(work,jobs))
- summary=[compare(cases,n) for n in names];write(R/'EYE_ROUND2_1187.json',dict(names=names,comparisons=summary,Eye_imports_added=0,original_cache_reused=True,keys_independently_reencrypted=True,scope='Frozenconditionalleftover(a),exact6806affinenamingsonly;rigidmatchingnulldeathsareuninformative.'))
- write(R/'EYE_ROUND2_PAYLOAD_PINS1187.json',dict(files=[pin(p) for folder in ('inputs','outputs','logs') for p in sorted((G/folder).glob('eye_round2*')) if p.is_file()],hashed_inside_Stage4_return=True,imports_added=0))
+ summary=[compare(cases,n) for n in names];write(R/'EYE_ROUND2_1187.json',dict(names=names,comparisons=summary,Eye_imports_added=added_import,original_cache_reused=not bool(added_import),keys_independently_reencrypted=True,scope='Frozenconditionalleftover(a),exact6806affinenamingsonly;rigidmatchingnulldeathsareuninformative.'))
+ write(R/'EYE_ROUND2_PAYLOAD_PINS1187.json',dict(files=[pin(p) for folder in ('inputs','outputs','logs') for p in sorted((G/folder).glob('eye*')) if p.is_file()],hashed_inside_Stage4_return=True,imports_added=0))
  clock('stage4_conditional_leftover_complete');checkpoint('leftover exact Eye first-death ranks for every qualifying second-round resolved engine')
 if __name__=='__main__':
  if len(sys.argv)>1:

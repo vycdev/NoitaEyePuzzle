@@ -37,6 +37,7 @@ def query(case,h,cap):
 
 def savecase(case):
  case['bracket']=[case['lo']+1,case['hi']];case['first_death']=case['hi'] if case['hi'] is not None and case['hi']==case['lo']+1 else None;case['exact']=case['first_death'] is not None or case['lo']==1027
+ case['required_horizons']=[dict(horizon=h,status='SAT_IMPLIED' if case['lo']>=h else 'UNSAT_IMPLIED' if case['hi'] is not None and case['hi']<=h else 'CAPPED' if any(q['horizon']==h for q in case['trace']) else 'UNRUN_TIME_LIMIT') for h in (98,255,512,1027)]
  write(G/f"outputs/eye_case_{case['name']}_{case['kind']}{case['case']}.json",case)
 
 def compare(cases,name):
@@ -78,7 +79,7 @@ def main():
    if not jobs:break
    runjobs(jobs)
  for c in cases:savecase(c)
- write(R/'EYE1187.json',dict(Eye_imports=1,comparisons=[compare(cases,n) for n in names],case_files=[pin(G/f"outputs/eye_case_{c['name']}_{c['kind']}{c['case']}.json") for c in cases],readable_Eye=any(compare(cases,n)['readable_Eye'] for n in names),case_budget=360,all_returned_keys_scalar_replayed=True))
+ write(R/'EYE1187.json',dict(Eye_imports=1,comparisons=[compare(cases,n) for n in names],case_files=[pin(G/f"outputs/eye_case_{c['name']}_{c['kind']}{c['case']}.json") for c in cases],readable_Eye=any(compare(cases,n)['readable_Eye'] for n in names),case_budget=360,actual_solver_calls=sum(len(c['trace']) for c in cases),unrun_horizon_slots=sum(r['status']=='UNRUN_TIME_LIMIT' for c in cases for r in c['required_horizons']),all_returned_keys_scalar_replayed=True))
  write(R/'EYE_PAYLOAD_PINS1187.json',dict(files=[pin(p) for folder in ('inputs','outputs','logs') for p in sorted((G/folder).glob('eye*')) if p.is_file()],hashed_inside_Stage4=True,all_returned_keys_independently_replayed=True,original_imports=1))
  clock('stage4_complete');checkpoint('stage4 frozen Eye legality and twelve matched-control rank intervals')
 if __name__=='__main__':main()

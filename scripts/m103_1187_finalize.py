@@ -30,7 +30,7 @@ def manifest():
  write(p,dict(files=rows));write(R/'GENERATED_MANIFEST1187.json',dict(files=len(rows),bytes=sum(x['bytes'] for x in rows),full_manifest=pin(p),regenerate='SeeREGENERATE1187.md; publicsourcesandseedsarefrozen,scientifictimecapsmaycausebackendvariationsonreplay.',bulk_ignored=True))
 
 def pending():
- props=read(R/'PROPOSALS_FINAL1187.json');a1={r['name']:r for r in read(R/'A1_1187.json')};a2={r['name']:r for r in read(R/'A2_1187.json')};col={r['name']:r for r in read(R/'A2C1187.json')};a3={r['name']:r for r in read(R/'A3_1187.json')};eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else {};gates=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else dict(summary=[]);lines=['# Step1187 Tier1 rows for lane1','All eleven machines that matched the early symbol-count screen recovered their practice messages exactly when given a short opening. No readable Eye message appeared; random-message tests still could not decide whether these machines were flexible enough, and the report records every fresh gate and comparison.','|Date / tier / identifier|Mechanism and test|Result|Verdict / scope|\n|---|---|---|---|']
+ props=read(R/'PROPOSALS_FINAL1187.json');a1={r['name']:r for r in read(R/'A1_1187.json')};a2={r['name']:r for r in read(R/'A2_1187.json')};col={r['name']:r for r in read(R/'A2C1187.json')};a3={r['name']:r for r in read(R/'A3_1187.json')};eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else {};gates=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else dict(summary=[]);extra_eye=read(R/'EYE_ROUND2_1187.json') if (R/'EYE_ROUND2_1187.json').exists() else {};eye['comparisons']=eye.get('comparisons',[])+extra_eye.get('comparisons',[]);lines=['# Step1187 Tier1 rows for lane1','All eleven machines that matched the early symbol-count screen recovered their practice messages exactly when given a short opening. No readable Eye message appeared; random-message tests still could not decide whether these machines were flexible enough, and the report records every fresh gate and comparison.','|Date / tier / identifier|Mechanism and test|Result|Verdict / scope|\n|---|---|---|---|']
  if (R/'A3_FINAL1187.json').exists():
   for r in read(R/'A3_FINAL1187.json')['rows']:a3[r['name']]=a3.get(r['name'],{})|r
  for p in props:
@@ -54,6 +54,8 @@ def main():
  if summary['round2']:summary['round2']=[dict(name=r['name'],A3=r['A3']['verdict'],iid_median=r['A3']['iid_median']) for r in summary['round2']['rows']]
  if summary['gate']:summary['gate']=summary['gate']['summary']
  if summary['Eye']:summary['Eye']=summary['Eye'].get('comparisons',[])
+ if (R/'EYE_ROUND2_1187.json').exists():summary['Eye_round2']=read(R/'EYE_ROUND2_1187.json')
+ summary['Eye_raw_imports']=int((R/'EYE_IMPORT1187.json').exists())
  write(R/'SUMMARY1187.json',summary)
  with (ROOT/'notes/MARATHON103_20261108.md').open('a') as f:
   f.write('\n\nIndependent synthetic replay: '+json.dumps(read(R/'REPLAY1187.json'),sort_keys=True)+'\n\nResources: '+json.dumps(res,sort_keys=True)+'\n\nCharged awake research/replay time: '+str(round(now['awake_seconds'],3))+'seconds; allownednumericalchildrenreaped. [Compactsummary](../results/marathon103_1187_20261108/SUMMARY1187.json).\n\nNEXT: Implement a learned-clause naming-hidden solver for SOW15 and certify its255-cell random-string boundary on fresh controls.\n')
