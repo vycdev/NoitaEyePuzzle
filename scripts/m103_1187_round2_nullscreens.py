@@ -27,12 +27,14 @@ def one(name,out):
  for i in range(4):
   seed=1187690000+100*j+i;x=parent_null(parent,seed);assert x==parent_null(parent,seed)
   if x['status']!='PASS':nulls.append(dict(seed=seed,status='CAP',reason=x.get('reason')));continue
-  metrics,_=measures(x['ciphertext']);predicates=contract(metrics);r=decode(name,x['ciphertext']);replay=True
+  metrics,_=measures(x['ciphertext']);predicates=contract(metrics);r=decode(name,x['ciphertext']);replay=True;readable=False
   if r['status']=='UNSAT':
-   h=r['first_death_cell'];yes=decode(name,prefix(x['ciphertext'],h-1));assert yes['status']=='SAT' and decode(name,prefix(x['ciphertext'],h))['status']=='UNSAT';w=yes['witnesses'][-1];assert independent_encrypt(name,w['key'],w['plaintext'])==prefix(x['ciphertext'],h-1)
+   h=r['first_death_cell'];yes=decode(name,prefix(x['ciphertext'],h-1));assert yes['status']=='SAT' and decode(name,prefix(x['ciphertext'],h))['status']=='UNSAT';w=yes['witnesses'][-1];assert independent_encrypt(name,w['key'],w['plaintext'])==prefix(x['ciphertext'],h-1);r['boundary_witness']=w
   else:
    for w in r['witnesses']:assert independent_encrypt(name,w['key'],w['plaintext'])==x['ciphertext']
-  np=G/f'outputs/round2parentnull_{name}_{i}.json';write(np,x|dict(legality=r));nulls.append(dict(seed=seed,status='PASS',checks=x['checks'],changes=x['changes'],A1_projected_structural={k:v for k,v in predicates.items() if k not in ('core_copy','copies')},A2_core_copy=predicates['core_copy'],S_core=metrics['S_core'],A3_status=r['status'],first_death=r['first_death_cell'],independent_boundary_replay=replay,payload=pin(np)))
+   from m103_1187_readability import score
+   readable=any(score(w['plaintext'])['accepted_v3'] for w in r['witnesses'])
+  np=G/f'outputs/round2parentnull_{name}_{i}.json';write(np,x|dict(legality=r));nulls.append(dict(seed=seed,status='PASS',checks=x['checks'],changes=x['changes'],A1_projected_structural={k:v for k,v in predicates.items() if k not in ('core_copy','copies')},A2_core_copy=predicates['core_copy'],S_core=metrics['S_core'],A3_status=r['status'],first_death=r['first_death_cell'],readable=readable,independent_boundary_replay=replay,payload=pin(np)))
  write(out,dict(name=name,column_matched_null_bands=bands,column_interpretation='UNINFORMATIVE: identical K for every one of the 100 paired samples in each language',isomorph_block_checks=blocks,parent_nulls=nulls,scope='Strict synthetic parent nulls preserve public forks,mask,histograms,detected isomorph spans and adjacent-double count. A structural or copy screen these nulls pass is UNINFORMATIVE; exact affine legality remains separately measured.'))
 
 def main():

@@ -1,0 +1,1496 @@
+{
+  "A4": {
+    "correct": 1027,
+    "receipt": {
+      "bytes": 1001,
+      "path": "results/marathon103_1187_20261108/A4_SOW151187.json",
+      "sha256": "22a73142ef281773a2e3bce1f0335ff8c0f5c92412f6c1e775f09cf73fdc9eec"
+    },
+    "status": "PASS"
+  },
+  "additional_points": 23,
+  "exact_first_deaths": 0,
+  "iid_median_bound": [
+    1.0,
+    null
+  ],
+  "joint_pass": false,
+  "ladder": "NO_LSTAR_A3_PREREQUISITE_UNMET",
+  "name": "SOW15",
+  "rows": [
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        null
+      ],
+      "case": 0,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 839,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_0_0.json",
+        "sha256": "c03bcdd58f437f40812d9aa6318e1d67dc986d258e0de0457ec4b1921b6b5b18"
+      },
+      "querycap": 120,
+      "seconds": 247.4804815420066,
+      "seed": 1187640000,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50700,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640000_255.json",
+            "sha256": "559bd17a93701a54bb294d10375f8b4d810444020146235a21cd00ec89849db4"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 649,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640000_255.json",
+            "sha256": "54dd9b9c4e9cb15f735bfc9188d368e283064b414c3db22a008ccf6c0112d221"
+          },
+          "seconds": 60.029974000004586,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50590,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_0_254.json",
+            "sha256": "c60bb3a28a6c3b1a1566ef5fa3f9bfc973513461937219f00b24df5ac4debc48"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_0_254.json",
+            "sha256": "c519182bd9de1fe1db585b90ac19bd339a76845b179179ff383e3d0d6261a72a"
+          },
+          "seconds": 120.02926508296514,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 1027,
+          "input": {
+            "bytes": 134830,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_0_1027.json",
+            "sha256": "16aeb1820cff696c9b4423ef316885ac1b519458b53bcc0164b43afc9f862e5c"
+          },
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_0_1027.json",
+            "sha256": "f797f917afaab9e8b7a91edfe019a517bdf7695490e9190641caf05ac1ec3d6d"
+          },
+          "seconds": 123.01073095801985,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        null
+      ],
+      "case": 1,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1383,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_0_1.json",
+        "sha256": "169ad9055171b8f01196410b74e9bfa3fdc6ec036f0a7005229788ebf05d1bd9"
+      },
+      "querycap": 120,
+      "seconds": 246.4255672500003,
+      "seed": 1187640001,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50710,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640001_255.json",
+            "sha256": "7eeb832eb2dcee571ccadaa2b6d5fe413f0ed736973f678b07b49d336ee69902"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 649,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640001_255.json",
+            "sha256": "cc91847c5a092e8e40adcd2a1cf750bb6aaeab5f95f336d9e37b91184a420efc"
+          },
+          "seconds": 60.82105795905227,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134870,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640001_1027.json",
+            "sha256": "ff17b61f826c0cd43418939277a2fe44141064ad0dfd3aea054e143c6af449de"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 644,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640001_1027.json",
+            "sha256": "bae1b48068972c593c8703299a6cbc865d247d2e0b1dc8d2b7a2d5617af0e50c"
+          },
+          "seconds": 60.02922666602535,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50600,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_1_254.json",
+            "sha256": "70073cf184c729384f2da44c71d93c53bc916ef6f5d844883a05cdbbcca6dc1e"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_1_254.json",
+            "sha256": "b9821f12d805f800892704e90c3af44d2b8697c815c06e7357e1cef84687b882"
+          },
+          "seconds": 120.03287974995328,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 1027,
+          "input": {
+            "bytes": 134868,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_1_1027.json",
+            "sha256": "d9f48410584250494f94680dd855247f6673da09c633a0173c8c6b1c02e70121"
+          },
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_1_1027.json",
+            "sha256": "a5d5837a2801be2e2eeffd30aaa62beb7cd60b2c6c3d5b76c9e97b07a11da32a"
+          },
+          "seconds": 121.71271716704359,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        null
+      ],
+      "case": 2,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1383,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_0_2.json",
+        "sha256": "3e5f5df877b7ad62d3198a42ca3ae4e8e03d18e1866fe5e07c190ed520f0e335"
+      },
+      "querycap": 120,
+      "seconds": 245.12175925000338,
+      "seed": 1187640002,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50701,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640002_255.json",
+            "sha256": "0021d134d540ec8d3dded1b99d6a2531a74eff18d5f0062b4b2befd585969145"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 646,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640002_255.json",
+            "sha256": "10c9d2dc7fa9c2d1696d63aa2576bbd33fad161c2db892364624c9dfa4d922d9"
+          },
+          "seconds": 60.02802987501491,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134853,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640002_1027.json",
+            "sha256": "363cd84f8dddb3beafa2efbd530136afb9abe309faee6c0959ecbf75b59afdd5"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640002_1027.json",
+            "sha256": "4f2ec79f39fe02538c8fae4f130850c3716f77928ab8b9b7fbf75b794e985a84"
+          },
+          "seconds": 60.02735533303348,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50591,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_2_254.json",
+            "sha256": "0780098c35ee4146167b6e4732638026198adf89fef1df1c04178e0c480b3b02"
+          },
+          "output": {
+            "bytes": 648,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_2_254.json",
+            "sha256": "b100b895baa48cf46349f485804dc9690051af269d68f148fc5956c10315a30d"
+          },
+          "seconds": 120.03134704200784,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 1027,
+          "input": {
+            "bytes": 134851,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_2_1027.json",
+            "sha256": "ebec55ce86b17571996460f78c6fb9272452307ca688714a51f0bee1d3e7e95d"
+          },
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_2_1027.json",
+            "sha256": "1d97a1976fc7e89b895513ca0014b00f44ff4b19b392bb85d819837d03e34a91"
+          },
+          "seconds": 120.03710224997485,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        770
+      ],
+      "case": 3,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 770,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 3001,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_0_3.json",
+        "sha256": "18b321c68aee7c25ebe51552f66d14fb594e9255fbb9686a46d1ab11416ed54d"
+      },
+      "querycap": 120,
+      "seconds": 245.39881341700675,
+      "seed": 1187640003,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50703,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640003_255.json",
+            "sha256": "510023bced4be422a069e658470e73347542af1f242c409a3c1a6e07a7cf6601"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640003_255.json",
+            "sha256": "29aa8dcf2996676100994cccefd183525145d95913509b7c9277406cd8f403e7"
+          },
+          "seconds": 60.02988049999112,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134858,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640003_1027.json",
+            "sha256": "cc2c921343efb701ae31ac337afb1df47ae28277e26efb6484ae2e384c55d979"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 646,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640003_1027.json",
+            "sha256": "a7a2d7bf0cc00565a76957f4ea67c065a9de3f998fdb802966ecfc07ca853066"
+          },
+          "seconds": 29.211900416994467,
+          "status": "UNSAT"
+        },
+        {
+          "horizon": 513,
+          "input": {
+            "bytes": 78826,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640003_513.json",
+            "sha256": "d4d35b131b8b17344f590f2bc67d2c8d1f94760f393291390a5ceff6b83b1398"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640003_513.json",
+            "sha256": "c77a6ba886bf28f65cdfcc99afd766ad738f6961ef3b7bd6e86a937687ea4539"
+          },
+          "seconds": 60.4153669999796,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 256,
+          "input": {
+            "bytes": 50811,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640003_256.json",
+            "sha256": "bc8af9c1958e9b5c9858102c46d606b3d2afac85fdaab2d98fafc0d85c516ba2"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 649,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640003_256.json",
+            "sha256": "58e3691e8db4c0c729d52b5c53e4818958094b56f9751674bbb669204c101b99"
+          },
+          "seconds": 61.6119102499797,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 770,
+          "input": {
+            "bytes": 106843,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640003_770.json",
+            "sha256": "a73cb162200415700f59d7b90b2cdd4dc6f508df70015d3ccd574ccfcc8cb0ef"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 648,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640003_770.json",
+            "sha256": "047ec3dad5b023b3cd47787333cbf6936acad44f4893bfe183ebeae65cf8ca40"
+          },
+          "seconds": 35.19435725000221,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50593,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_3_254.json",
+            "sha256": "6007e56d2e5861d5924a081fdd18d1412c9b8fe1a01a4edced6f6acb4252ae5d"
+          },
+          "output": {
+            "bytes": 654,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_3_254.json",
+            "sha256": "4d540cb19c286085778472d3bb4fa121482b96ff1ffa587eabdabd32d18ddddf"
+          },
+          "seconds": 120.03132733295206,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 385,
+          "input": {
+            "bytes": 64892,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_3_385.json",
+            "sha256": "69a572c5e6b3c3e8b7a5d2dccf63f43c6be057e6fd84142d37bcaec1e6bcd7d7"
+          },
+          "output": {
+            "bytes": 649,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_3_385.json",
+            "sha256": "b3e79305bad7cc25393c6ee6d73be56b69468b1127f959e1439c835e13b472f7"
+          },
+          "seconds": 120.03421558300033,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        null
+      ],
+      "case": 4,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1384,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_0_4.json",
+        "sha256": "271e2aa9f914dbff60b2128593cca35a0f29f2dd3705b74d40a69d1788b46f03"
+      },
+      "querycap": 120,
+      "seconds": 244.82815750001464,
+      "seed": 1187640004,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50714,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640004_255.json",
+            "sha256": "daed4b12538de9dd39eb69caf3ba77ff058e241da9e811309e645e3a76764872"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 647,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640004_255.json",
+            "sha256": "9fb9f85e561c165878991668ed4795942f777083d69fddf477189f1e4698b489"
+          },
+          "seconds": 60.029442749975715,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134855,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640004_1027.json",
+            "sha256": "596ef28b7019d71b2aa7d0e4a3a351079c5b49b31c4e849fe099ed7dd1e07825"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640004_1027.json",
+            "sha256": "cfd27403af6204f3b949f40327c13cac3aa19dae26077e6f43d38dbaeb763d4e"
+          },
+          "seconds": 60.79401441599475,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50604,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_4_254.json",
+            "sha256": "1d231287da1334c1331883b8c482bf1880cfcb3bccab377876c59f81b3524312"
+          },
+          "output": {
+            "bytes": 651,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_4_254.json",
+            "sha256": "b1b261d2b4f225956f8af2eb2b5c6f88dc4fd3055f98e1f57fe7be846336964e"
+          },
+          "seconds": 120.02854170795763,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 1027,
+          "input": {
+            "bytes": 134853,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_4_1027.json",
+            "sha256": "1b02058e2c90764ebfe11187134d6a1f76809de0f84156fd32cf425a64b656f4"
+          },
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_4_1027.json",
+            "sha256": "04d11d0ff7e5864db7ef5dc293a17e956010b065797111f6001b79a589f72376"
+          },
+          "seconds": 120.03510733298026,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        1027
+      ],
+      "case": 5,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 1027,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 3006,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_0_5.json",
+        "sha256": "7b8b7ac066350f9ed2557b02450cde87b15f5f631bbe5f88fc772bbec7e8bb4f"
+      },
+      "querycap": 120,
+      "seconds": 247.1194399999804,
+      "seed": 1187640005,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50703,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640005_255.json",
+            "sha256": "726676b5c895b7933cd7bac0104a2edbd5bc4f5bb72dc6f3f2a320deca9790d1"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640005_255.json",
+            "sha256": "53bbff5e41ee60713b13a26c1cbf4f8a0bcdd9e7963daba2b482b23aa9c6387a"
+          },
+          "seconds": 60.03507899999386,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134851,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640005_1027.json",
+            "sha256": "57e55d164694805d0d7e6386dd334a538a9757a82e79b1217d16bbea2102ca35"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 647,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640005_1027.json",
+            "sha256": "dbb5f337a0c62d029a9fb84318e27499473d56f41c18d17cbd1a6d0a2f526704"
+          },
+          "seconds": 47.94969241600484,
+          "status": "UNSAT"
+        },
+        {
+          "horizon": 513,
+          "input": {
+            "bytes": 78816,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640005_513.json",
+            "sha256": "e60ee50c46b32bf728c71b6e123903cfcdb9f6f1be12d61f03977e31ea3d5a49"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640005_513.json",
+            "sha256": "7b6ef93eea4f8f1aa1f1c91bdd364ea9f43852c756cbab8d75174bf6ef56a49c"
+          },
+          "seconds": 60.03557608299889,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 256,
+          "input": {
+            "bytes": 50811,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640005_256.json",
+            "sha256": "578212e5b1808b2768ab38a880f1b59680db319dc9a087f29b48be633acc0f07"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640005_256.json",
+            "sha256": "640e61e13f53b0eef4c520c0fa86d39a81f2b4326598966599efc3d52ebf175e"
+          },
+          "seconds": 60.034920332953334,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 770,
+          "input": {
+            "bytes": 106837,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640005_770.json",
+            "sha256": "733e8675219cbfc61af1406c30f1673b4a39cadaab98638f0a003a272cfe13de"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 642,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640005_770.json",
+            "sha256": "40542ee64d8f6c4348710b0112d8d558867402f6cf47f1c160ade7432e9f2f30"
+          },
+          "seconds": 60.02675454196287,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50593,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_5_254.json",
+            "sha256": "d4af5ee1aaee344ce9c50e29d0a570439d80bb38ab411e14ca4ae67be9cfa214"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_5_254.json",
+            "sha256": "9beb1802ebb4cccf76e0647e9438bbb796a84ebb8d3f52678940a46845d702ca"
+          },
+          "seconds": 120.03574604197638,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 384,
+          "input": {
+            "bytes": 64781,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_5_384.json",
+            "sha256": "32f44fbd45ba024a5d57af858e6cdfb057e7bff94570c87024fa938fa1bc13be"
+          },
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_5_384.json",
+            "sha256": "e149572c3c36c2c8966803b7130161ee5f05c324faf2e96c99b75bbc37147f48"
+          },
+          "seconds": 122.30299233400729,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        770
+      ],
+      "case": 6,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 770,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 2996,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_0_6.json",
+        "sha256": "76303e55023f765e77c4056faa32915a9308b0c62c5eb15ed099449403808fe7"
+      },
+      "querycap": 120,
+      "seconds": 247.16009862499777,
+      "seed": 1187640006,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50703,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640006_255.json",
+            "sha256": "89653f902fe875c0095f77b024bb8d673d3bae74a482ed94033d8feb933b4c21"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640006_255.json",
+            "sha256": "4bc8a853124d5de4689d21ef6fbf3da6733aec425f069e86d057fa75c758c4e2"
+          },
+          "seconds": 60.03393949999008,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134846,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640006_1027.json",
+            "sha256": "19a371f862f380cfadca896128ab1139ba0e6da46563fc182d78143a49f7d48c"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 180,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640006_1027.json",
+            "sha256": "52950565a9a3a973a39c745b315783f492c1729b0fd0c815acbb04fe7778c641"
+          },
+          "seconds": 0.00913337,
+          "status": "UNSAT"
+        },
+        {
+          "horizon": 513,
+          "input": {
+            "bytes": 78823,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640006_513.json",
+            "sha256": "6da0711e2ac5c0677b57cd464e2b218c96189b3d14c0b49f5774fde6205b06ee"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 644,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640006_513.json",
+            "sha256": "0a354ab53481e97d6b6cc057fe89cfbf0b148eca9da96098afaf84607f6bf1e4"
+          },
+          "seconds": 60.04805783298798,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 256,
+          "input": {
+            "bytes": 50811,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640006_256.json",
+            "sha256": "afb611623c13cdb2f3478e396a8103a154e62714aee8167ea5efba0b991d12c2"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 648,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640006_256.json",
+            "sha256": "f8bc0d2be1f7de61a4f377e9aa3d11c6014e16b9b71e025f4989ac06db6ed068"
+          },
+          "seconds": 60.03174283297267,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 770,
+          "input": {
+            "bytes": 106836,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640006_770.json",
+            "sha256": "1602ecab967b1c25e2c678c772ec4412e1956c077bcd553e8c940fea2ecc0b98"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640006_770.json",
+            "sha256": "179a0b73d1ea89d3b7e81b81efeb09760984eac940af10c743d44841608b4fdc"
+          },
+          "seconds": 35.98882829200011,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50593,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_6_254.json",
+            "sha256": "38c5d209c2be088a06796dc65ec98b60e745fadddbc8cd0b135a3504a803535a"
+          },
+          "output": {
+            "bytes": 651,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_6_254.json",
+            "sha256": "3fee1c05e67ee0178bbb2d68a2ae8bf24925d83826f23b6eec81cde081f1517e"
+          },
+          "seconds": 122.34659283299698,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 385,
+          "input": {
+            "bytes": 64893,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_6_385.json",
+            "sha256": "3aeae782cbf827ab53a24f0a316c9d2db57decbbc3df56b1521d309a8b91e307"
+          },
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_6_385.json",
+            "sha256": "157c1a415c5cec43883326a71207a61fed1ddcf5f14adaba574a014761340c54"
+          },
+          "seconds": 120.03176920802798,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        1027
+      ],
+      "case": 7,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 1027,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1383,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_0_7.json",
+        "sha256": "2f44a6edd109abd71307487185466434662ced2cdeb68249c9a832cf6be64e2b"
+      },
+      "querycap": 120,
+      "seconds": 242.16980658401735,
+      "seed": 1187640007,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50697,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640007_255.json",
+            "sha256": "7448a74b52a4b38fb67e3ef4b1a2bfaf4443c71f035b80fa65e369b584611c4b"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640007_255.json",
+            "sha256": "2b899b96b2103eab0fe89b52e7054fcab6f5e9bd020977b16e1d7e152d3a9ad6"
+          },
+          "seconds": 60.02699299994856,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134855,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640007_1027.json",
+            "sha256": "f169e1adc93e5677b14d7c0f4b899a1644d22dbc6d370e320fc42c264eaceeea"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640007_1027.json",
+            "sha256": "a2ae9b0edc0d1a3c894ad198fe98cc5708126b39062610c22c1f38362fa58d3e"
+          },
+          "seconds": 61.57415100000799,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50588,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_7_254.json",
+            "sha256": "fe69173840082f2834e3e52afb4731495102ef75e0791797fa591f36424b86a0"
+          },
+          "output": {
+            "bytes": 653,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_7_254.json",
+            "sha256": "9a827a3cbf07b33054ff09cedfef79b4eeea7d987648d3a99b8400035553a3f8"
+          },
+          "seconds": 121.26838212501025,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 1027,
+          "input": {
+            "bytes": 134853,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_0_7_1027.json",
+            "sha256": "f2f19628fc8a1f17a48944f12ea310984d3869f7d3ad3f15ea3f015b5870b393"
+          },
+          "output": {
+            "bytes": 652,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_0_7_1027.json",
+            "sha256": "77ee263e95d530f06393547f368acb4bc64ff8dacfc59083b188e62cd5daeacd"
+          },
+          "seconds": 116.14402070798678,
+          "status": "UNSAT"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        1,
+        null
+      ],
+      "case": 0,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1416,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_1_0.json",
+        "sha256": "e2f06e4bcd0d2afe4bb6f12d25f864df9a78c1ea1af8791ca192972eb6be738c"
+      },
+      "querycap": 120,
+      "seconds": 244.8952474159887,
+      "seed": 1187640100,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50700,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640100_255.json",
+            "sha256": "bf25eafb85435213789a07d58d68569b59008661042991093446e717e501554a"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640100_255.json",
+            "sha256": "9485b154659de0c7fb7b60ce3aa5df5b0519877cb6183a3f70def6a9f0d07ffb"
+          },
+          "seconds": 60.35428954102099,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134853,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640100_1027.json",
+            "sha256": "95d33202f26aed942c1929ef8e47e75458e60852d7f29eb6a4bc7670447d2b17"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640100_1027.json",
+            "sha256": "dbabb32cc97a2042377a56aea1da480dcf50f1693b4fab5ff4ced921fe37bf9b"
+          },
+          "seconds": 60.03518654202344,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50590,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_1_0_254.json",
+            "sha256": "fb651ffba1b585169b5fde1a47c5a98aba54cdce1213e2112a205150796f1ae8"
+          },
+          "output": {
+            "bytes": 657,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_0_254.json",
+            "sha256": "c07553fb5aa3a37f8129cc78669597acbe1b518800f736b337dc993efa155385"
+          },
+          "seconds": 120.05032816698076,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 1027,
+          "input": {
+            "bytes": 134851,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_1_0_1027.json",
+            "sha256": "619228f805fec7d41391e304dd51e56829e59cdc9ed048ba9ed1f668adcf33e8"
+          },
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_0_1027.json",
+            "sha256": "0f157180f9eb884d491f29b80f59633029bddf3eb5b6003d5d3d5777a69a9ada"
+          },
+          "seconds": 120.02705074998084,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        255,
+        null
+      ],
+      "case": 1,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 254,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1418,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_1_1.json",
+        "sha256": "c5b89905563a55bc894fd98fba470b6cd0a0b1540888feea3ff333652c48ee6a"
+      },
+      "querycap": 120,
+      "seconds": 184.9483800830203,
+      "seed": 1187640101,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50694,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640101_255.json",
+            "sha256": "f9bdbf9b65791e3efc01c06893197ab23863a04524e6c17a78d301e3e09a5cbe"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 651,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640101_255.json",
+            "sha256": "37415e9f3c201e3eb6ad932387623ecee3537f971ace95dc738fc98c67e582cd"
+          },
+          "seconds": 60.031390624993946,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134842,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640101_1027.json",
+            "sha256": "7d966e3136207eecff58bdbdb2ed8cb975dd0fb3bea91f12b67724ba5b37194c"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640101_1027.json",
+            "sha256": "35f1a920ac3225fb9748603feddc8c9ba1d0b40210aac9c75fd8cb16cff51769"
+          },
+          "seconds": 60.034766375028994,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50584,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_1_1_254.json",
+            "sha256": "644839ed91c4f4a7906e7bb6f0b6e9abca0fbdac9ea3ac687adcf2af866655f0"
+          },
+          "output": {
+            "bytes": 3953,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_1_254.json",
+            "sha256": "f51d104c6104f5561dff2c4b9ee82dd5c5dc10eff76002d439de13f42d8fad26"
+          },
+          "seconds": 59.90436983300606,
+          "status": "SAT",
+          "witness": {
+            "bytes": 5933,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_1_254_witness.json",
+            "sha256": "b110a35550129d4f37b4102903e03e7de5dc115e337edaa2d41789157c628278"
+          }
+        },
+        {
+          "cap": 120,
+          "horizon": 1027,
+          "input": {
+            "bytes": 134840,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_1_1_1027.json",
+            "sha256": "dc8ae878e37412cdac003104279d004c30cf83a496ba1a8962d3986ba7d97456"
+          },
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_1_1027.json",
+            "sha256": "ac69ae2bc170d947fd96cc0743ca7507ee49675c0cdbb4e5e8e61ad3b2911360"
+          },
+          "seconds": 120.04314750002231,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 2,
+      "bracket": [
+        255,
+        null
+      ],
+      "case": 2,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 254,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1418,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_1_2.json",
+        "sha256": "cde80d9ed88527cb6c73b842c6f18d92570ddc710fe09b4a7ae47aaafdd34840"
+      },
+      "querycap": 120,
+      "seconds": 221.27843945799395,
+      "seed": 1187640102,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50698,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640102_255.json",
+            "sha256": "7a7ad676484d488adfc15db14fa9032a69460037f8ae2732f73791362787bae6"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 652,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640102_255.json",
+            "sha256": "8f9e0435ff33c77c227dae315158b437bd89c6fae415b9ec552a91937c80ec92"
+          },
+          "seconds": 60.027138000004925,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134834,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640102_1027.json",
+            "sha256": "e990367f373ed257c9181bd0019c04fab22fcb94dea5acaa1b299505da7012c1"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 640,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640102_1027.json",
+            "sha256": "5edaa39c923dd6bb876b3f501b78efced90fa75b80dd659ba7f84f719ca77439"
+          },
+          "seconds": 60.023305999988224,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 254,
+          "input": {
+            "bytes": 50588,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_1_2_254.json",
+            "sha256": "39dfa3fad80a30503e5758e1eea8889055f7851b64a5a231860e1550a84d80e1"
+          },
+          "output": {
+            "bytes": 3975,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_2_254.json",
+            "sha256": "ceb7d55351b58b8e505ff07ba3cc3ba0eb191d76417e1532b93ccdaf7143c646"
+          },
+          "seconds": 96.17240416700952,
+          "status": "SAT",
+          "witness": {
+            "bytes": 5954,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_2_254_witness.json",
+            "sha256": "d9e797b62f198fc88a5a00b0566105b4dabcad01208121905177b6d0f9d618b4"
+          }
+        },
+        {
+          "cap": 120,
+          "horizon": 1027,
+          "input": {
+            "bytes": 134832,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_1_2_1027.json",
+            "sha256": "d84806119ff70ff3f3b9f0ff07eded19add82998c50b177b5201599f677e3408"
+          },
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_2_1027.json",
+            "sha256": "158d07e7adb4ce1f941942dabdc0ad41565d243808f7f682889333704f8ba645"
+          },
+          "seconds": 120.02225004200591,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 1,
+      "bracket": [
+        256,
+        1027
+      ],
+      "case": 3,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 1027,
+      "last_sat": 255,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 3378,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_1_3.json",
+        "sha256": "bcdabea32ac61dd64c7d5aaea998738fac41ef1bfe6c96914ae67e04a7e1a789"
+      },
+      "querycap": 120,
+      "seconds": 125.36517370899674,
+      "seed": 1187640103,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50707,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640103_255.json",
+            "sha256": "8204b67f6ce0cd4ae28d33b90dc3c57d027ecaa1142045ff3f2dae94698cf12b"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 3986,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640103_255.json",
+            "sha256": "194e51825398f504f74599c9e3a5b227eb20c8418c868d13568eee8f669792da"
+          },
+          "seconds": 27.561989000008907,
+          "status": "SAT",
+          "witness": {
+            "bytes": 5967,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640103_255_witness.json",
+            "sha256": "dceee7585200f3a5143f7d3f359a6cb3435f11198ef872e473c6df64a01d1382"
+          }
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134860,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640103_1027.json",
+            "sha256": "0a6a0a3de09667ef70e9a51f1762cc884f6d8ee1fed8f1798939f421fccfa216"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 646,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640103_1027.json",
+            "sha256": "25118ccc6d258f9d312972d582248bcc0245600e7c04818c6d6db55a26e64d81"
+          },
+          "seconds": 29.592358833993785,
+          "status": "UNSAT"
+        },
+        {
+          "horizon": 641,
+          "input": {
+            "bytes": 92789,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640103_641.json",
+            "sha256": "86d5ee6865eb7ce7f2fb139eb798a593135940ca83441ce4251dce10d9d5435f"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 644,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640103_641.json",
+            "sha256": "236d6adf98d67100158e482466ae6edfdfabecdcf971d3466d12e5132debeb81"
+          },
+          "seconds": 60.02229495899519,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 448,
+          "input": {
+            "bytes": 71749,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640103_448.json",
+            "sha256": "ae04f543ac53cc80960dac5dc13f33e25a2c5cb457e38bd4cc69af3134b4b104"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640103_448.json",
+            "sha256": "26c6af3ffdcef9913243d0a0155f379718c4dd0737484a88c77f127cce8c9c57"
+          },
+          "seconds": 60.03357324999524,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 834,
+          "input": {
+            "bytes": 113860,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640103_834.json",
+            "sha256": "58224957bff41e7cf9b2990b92560b86fd6435cb55f1706734712e31cac27b22"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640103_834.json",
+            "sha256": "bcaf3221992e0ecdc062651f36acf0773f63c3e16eeada1a42e36a0239f66b4a"
+          },
+          "seconds": 60.029081999964546,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 120,
+          "horizon": 351,
+          "input": {
+            "bytes": 61162,
+            "path": "generated/m103_1187/inputs/nextA3_SOW15_1_3_351.json",
+            "sha256": "12536f419dcc41af4742c42f9e34f14b1860b12734aeaa30cd5c55eca8afa5f0"
+          },
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/nextA3_SOW15_1_3_351.json",
+            "sha256": "915550284a160a82b51e3298c0ff1ac1f41221e3bb214b288ca9a8fb3a0dc4c4"
+          },
+          "seconds": 122.60764591599582,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 0,
+      "bracket": [
+        1,
+        null
+      ],
+      "case": 4,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1416,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_1_4.json",
+        "sha256": "a044a581a27996ba055a346fc9f88b95ea25037250eeb8829c34da1b31a87a43"
+      },
+      "querycap": 120,
+      "seconds": 0.0003671669983305037,
+      "seed": 1187640104,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50701,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640104_255.json",
+            "sha256": "6f8a581ab038c4445511490b52a298a3eed18742239a232b1b67f77d64f24522"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 651,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640104_255.json",
+            "sha256": "d52affdabb56c601de40caf8ffa58cc8a2aeb4a282df63cdbaf9f8a020ad5c1d"
+          },
+          "seconds": 60.034806167008355,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134856,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640104_1027.json",
+            "sha256": "a40040e6d220f6cf4d0b156c3a89fb0ed7229df720ddaebf63e1d3a553911a5d"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640104_1027.json",
+            "sha256": "4c0cb57f74d997331d3d939624071a4543a916d53d644868f79b146a3d4542fa"
+          },
+          "seconds": 63.02136191696627,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 0,
+      "bracket": [
+        1,
+        null
+      ],
+      "case": 5,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1215,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_1_5.json",
+        "sha256": "7c6c65a8732ee398e660bed542f7f2685e22ee8b19525cfb3a989f008de5ac10"
+      },
+      "querycap": 120,
+      "seconds": 0.0007406249642372131,
+      "seed": 1187640105,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50707,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640105_255.json",
+            "sha256": "6c1013c2be366ece1e73c819eeaf5bd74949fba5c6f26db787fe59c457c5e645"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 652,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640105_255.json",
+            "sha256": "cb26310fea4422f305eda94cf6f312f2a655118124c9e9c7c512d569205a4320"
+          },
+          "seconds": 60.027429459034465,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134860,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640105_1027.json",
+            "sha256": "24f9e4744a0876a10e95e6b4bbf5648e18ebcbf707c411e5294efc40963962f7"
+          },
+          "monitor": "TIME",
+          "output": null,
+          "seconds": null,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 0,
+      "bracket": [
+        256,
+        null
+      ],
+      "case": 6,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 255,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1750,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_1_6.json",
+        "sha256": "b766c9aa8926040351db7c064f26dd3917997c5e5b3aab8507f8c49c3f7d2201"
+      },
+      "querycap": 120,
+      "seconds": 0.0003845409955829382,
+      "seed": 1187640106,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50701,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640106_255.json",
+            "sha256": "f03763ceb75558fd980970246009ead4182d1bd367ade77558838c360c82f15b"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 3994,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640106_255.json",
+            "sha256": "76d50d9a793749cc241b74d0d297b2fa7702b535836072cc358e36b9c66f255b"
+          },
+          "seconds": 38.475178416993,
+          "status": "SAT",
+          "witness": {
+            "bytes": 5971,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640106_255_witness.json",
+            "sha256": "bde6850fc472a24fd7aecde2a6d8a46c80eb3493ba9490fb635f4fb914c5b8a4"
+          }
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134861,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640106_1027.json",
+            "sha256": "10dc8b87ad011766f54b5b4fb0abefe3f9c1371d39e89fff08c7c842bcb65d56"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 641,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640106_1027.json",
+            "sha256": "18f595cec158d421e11a26bc49ce79686d0353f49e3c0e7ae2cb28d1f2dda7a0"
+          },
+          "seconds": 61.44645816698903,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 300,
+      "additional_points": 0,
+      "bracket": [
+        1,
+        null
+      ],
+      "case": 7,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": null,
+      "last_sat": 0,
+      "name": "SOW15",
+      "prior_census": {
+        "bytes": 1415,
+        "path": "generated/m103_1187/outputs/a3case_SOW15_1_7.json",
+        "sha256": "943a6bbfe9085249124eac6af9e677759b4ceb441e9dfc1057be2e2512954737"
+      },
+      "querycap": 120,
+      "seconds": 0.00042983301682397723,
+      "seed": 1187640107,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 50707,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640107_255.json",
+            "sha256": "249b9e9b5133dd643700e15866b33caee79e574581ae31aa86218a6022fc597f"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640107_255.json",
+            "sha256": "82d6a80f7bc559d1a75f3183e37d7174bf4763cf22e888905df1ef02826a5fb1"
+          },
+          "seconds": 60.03228054201463,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 1027,
+          "input": {
+            "bytes": 134838,
+            "path": "generated/m103_1187/inputs/a3_SOW15_1187640107_1027.json",
+            "sha256": "76c4418023f18b3890fa2674ffd67e572e0c364dab16415d6d4a3d9f252ea811"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 643,
+            "path": "generated/m103_1187/outputs/a3_SOW15_1187640107_1027.json",
+            "sha256": "bdccd29f3f8ecc335f721e6ba3678b192aedd250556dc46895edf080e6b4f8a2"
+          },
+          "seconds": 60.03155170800164,
+          "status": "CAPPED"
+        }
+      ]
+    }
+  ],
+  "scope": "Every120squerykeepsfullcap. Anyunstartedpointsarestoppedbytheglobal195minuteboundary,reservingrequiredsecondroundandfinalreplay. NoEyeinputread.",
+  "threshold": "UNRESOLVED"
+}

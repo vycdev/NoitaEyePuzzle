@@ -82,7 +82,7 @@ def main():
  summary['Eye_raw_imports']=int((R/'EYE_IMPORT1187.json').exists())
  write(R/'SUMMARY1187.json',summary)
  with (ROOT/'notes/MARATHON103_20261108.md').open('a') as f:
-  f.write('\n\nIndependent synthetic replay: '+json.dumps(read(R/'REPLAY1187.json'),sort_keys=True)+'\n\nResources: '+json.dumps(res,sort_keys=True)+'\n\nCharged awake research/replay time: '+str(round(now['awake_seconds'],3))+'seconds; allownednumericalchildrenreaped. [Compactsummary](../results/marathon103_1187_20261108/SUMMARY1187.json).\n\nNEXT: Build an incremental SAT legality engine for SOW15 that retains learned clauses across prefix bisection, then test its 255-cell boundary on fresh synthetic strings.\n')
+  f.write('\n\nIndependent synthetic replay: '+json.dumps(read(R/'REPLAY1187.json'),sort_keys=True)+'\n\nResources: '+json.dumps(res,sort_keys=True)+'\n\nCharged awake research/replay time: '+str(round(now['awake_seconds'],3))+' seconds; all owned numerical children reaped. [Compact summary](../results/marathon103_1187_20261108/SUMMARY1187.json).\n\nNEXT: Build an incremental SAT legality engine for SOW15 that retains learned clauses across prefix bisection, then test its 255-cell boundary on fresh synthetic strings.\n')
  checkpoint('stage5 independent replay resources proposal handoff and final artifact checks')
  write(R/'FINISH1187.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),awake_seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds(),commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),pushed=True,all_task_workers_finished=True))
  checkpoint('stage5 final delivery receipt')
