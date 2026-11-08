@@ -1,0 +1,133 @@
+{
+  "control": {
+    "case": 0,
+    "kind": "iid",
+    "seed": 1184600400
+  },
+  "result": {
+    "deepest_body_positions": [
+      49,
+      49,
+      49,
+      29
+    ],
+    "first_death_bracket": [
+      166,
+      null
+    ],
+    "first_death_cell": null,
+    "hall_calls": 422569,
+    "hybrid_buckets": 0,
+    "hybrid_capped_buckets": 0,
+    "invalid_leaf_namings": 0,
+    "join_checks": 76,
+    "join_rejections": 0,
+    "lookahead_nodes": 65895,
+    "max_depth": 176,
+    "max_h_fixed": 27,
+    "max_singleton_cells": 165,
+    "memo_hits": 0,
+    "monitor": {
+      "cap_seconds": 300.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/pp1191_driver.py",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/inputs/first_control300.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/outputs/first_control300.json"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 654,
+        "path": "generated/pp1191/logs/first_control300_0.log",
+        "sha256": "996fa5e19f2fa78a0760e889709d1ff6268b0d224ab60c5c2afe94e3d727854a"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 102744064,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 298.75990699999966,
+      "self_report": null,
+      "successful_libproc_samples": 782,
+      "supervisor_returncode": 0,
+      "tag": "first_control300",
+      "wait4_rss_bytes": 102744064,
+      "wait4_ru_maxrss": 102744064
+    },
+    "nodes": 52393,
+    "output": {
+      "bytes": 1763,
+      "path": "generated/pp1191/outputs/first_control300.json",
+      "sha256": "d2de994acadefc7bcac78799ed95ae28b4e7fdd8f6e8a054d871554482c67c23"
+    },
+    "phase_calls": 293468,
+    "phase_cells": 49310202,
+    "phase_rounds": 355246,
+    "phase_seconds": 233.912666178001,
+    "prefix_independent_reencryption": true,
+    "root_singleton_cells": 0,
+    "seconds": 298.00230675,
+    "singleton_cells": 18,
+    "solved_horizon": 165,
+    "status": "CAPPED",
+    "trace": [
+      {
+        "horizon": 64,
+        "nodes": 147,
+        "status": 1
+      },
+      {
+        "horizon": 128,
+        "nodes": 204,
+        "status": 1
+      },
+      {
+        "horizon": 256,
+        "nodes": 1514,
+        "status": 2
+      },
+      {
+        "horizon": 192,
+        "nodes": 2173,
+        "status": 2
+      },
+      {
+        "horizon": 160,
+        "nodes": 257,
+        "status": 1
+      },
+      {
+        "horizon": 176,
+        "nodes": 2454,
+        "status": 2
+      },
+      {
+        "horizon": 168,
+        "nodes": 2784,
+        "status": 2
+      },
+      {
+        "horizon": 164,
+        "nodes": 259,
+        "status": 1
+      },
+      {
+        "horizon": 166,
+        "nodes": 2895,
+        "status": 2
+      },
+      {
+        "horizon": 165,
+        "nodes": 260,
+        "status": 1
+      },
+      {
+        "horizon": 166,
+        "nodes": 39446,
+        "status": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,881 @@
+{
+  "control_intervals": [
+    [
+      166,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      200,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      243,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      1,
+      null
+    ]
+  ],
+  "controls": [
+    {
+      "case": 0,
+      "kind": "iid",
+      "packet": {
+        "bytes": 10274,
+        "path": "generated/pp1191/inputs/eye_control_iid_0.json",
+        "sha256": "464eeb1de8fa39bba080339bea78a4883c30eaf6e575fa2502d305034b30cb87"
+      },
+      "result": {
+        "certified_boundary_sources": [
+          {
+            "bytes": 1767,
+            "path": "generated/pp1191/outputs/control_0_first_death.json",
+            "sha256": "a488ae7db1261ac1fd00c0631ff8f39351b44e443b40ed92a90b3a5aa28a9ef2"
+          },
+          {
+            "bytes": 1763,
+            "path": "generated/pp1191/outputs/first_control300.json",
+            "sha256": "d2de994acadefc7bcac78799ed95ae28b4e7fdd8f6e8a054d871554482c67c23"
+          }
+        ],
+        "deepest_body_positions": [
+          49,
+          49,
+          49,
+          29
+        ],
+        "first_death_bracket": [
+          166,
+          null
+        ],
+        "first_death_cell": null,
+        "hall_calls": 887049,
+        "hybrid_buckets": 0,
+        "hybrid_capped_buckets": 0,
+        "initial_attempt": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            29
+          ],
+          "first_death_bracket": [
+            166,
+            null
+          ],
+          "first_death_cell": null,
+          "hall_calls": 422569,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "invalid_leaf_namings": 0,
+          "join_checks": 76,
+          "join_rejections": 0,
+          "lookahead_nodes": 65895,
+          "max_depth": 176,
+          "max_h_fixed": 27,
+          "max_singleton_cells": 165,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 300.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/pp1191_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/inputs/first_control300.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/outputs/first_control300.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 654,
+              "path": "generated/pp1191/logs/first_control300_0.log",
+              "sha256": "996fa5e19f2fa78a0760e889709d1ff6268b0d224ab60c5c2afe94e3d727854a"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 102744064,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 298.75990699999966,
+            "self_report": null,
+            "successful_libproc_samples": 782,
+            "supervisor_returncode": 0,
+            "tag": "first_control300",
+            "wait4_rss_bytes": 102744064,
+            "wait4_ru_maxrss": 102744064
+          },
+          "nodes": 52393,
+          "output": {
+            "bytes": 1763,
+            "path": "generated/pp1191/outputs/first_control300.json",
+            "sha256": "d2de994acadefc7bcac78799ed95ae28b4e7fdd8f6e8a054d871554482c67c23"
+          },
+          "phase_calls": 293468,
+          "phase_cells": 49310202,
+          "phase_rounds": 355246,
+          "phase_seconds": 233.912666178001,
+          "prefix_independent_reencryption": true,
+          "root_singleton_cells": 0,
+          "seconds": 298.00230675,
+          "singleton_cells": 18,
+          "solved_horizon": 165,
+          "status": "CAPPED",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 147,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 204,
+              "status": 1
+            },
+            {
+              "horizon": 256,
+              "nodes": 1514,
+              "status": 2
+            },
+            {
+              "horizon": 192,
+              "nodes": 2173,
+              "status": 2
+            },
+            {
+              "horizon": 160,
+              "nodes": 257,
+              "status": 1
+            },
+            {
+              "horizon": 176,
+              "nodes": 2454,
+              "status": 2
+            },
+            {
+              "horizon": 168,
+              "nodes": 2784,
+              "status": 2
+            },
+            {
+              "horizon": 164,
+              "nodes": 259,
+              "status": 1
+            },
+            {
+              "horizon": 166,
+              "nodes": 2895,
+              "status": 2
+            },
+            {
+              "horizon": 165,
+              "nodes": 260,
+              "status": 1
+            },
+            {
+              "horizon": 166,
+              "nodes": 39446,
+              "status": 2
+            }
+          ]
+        },
+        "invalid_leaf_namings": 0,
+        "join_checks": 80,
+        "join_rejections": 0,
+        "lookahead_nodes": 139884,
+        "max_depth": 176,
+        "max_h_fixed": 27,
+        "max_singleton_cells": 165,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 600.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/pp1191_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/inputs/control_0_first_death.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/outputs/control_0_first_death.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 662,
+            "path": "generated/pp1191/logs/control_0_first_death_0.log",
+            "sha256": "3d5508c57b78dbe6f6c0f01549dc4899942f32f8960bade9f382cc5fcc4597d7"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 104169472,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 598.78215145797,
+          "self_report": null,
+          "successful_libproc_samples": 1572,
+          "supervisor_returncode": 0,
+          "tag": "control_0_first_death",
+          "wait4_rss_bytes": 104169472,
+          "wait4_ru_maxrss": 104169472
+        },
+        "nodes": 111423,
+        "output": {
+          "bytes": 1767,
+          "path": "generated/pp1191/outputs/control_0_first_death.json",
+          "sha256": "a488ae7db1261ac1fd00c0631ff8f39351b44e443b40ed92a90b3a5aa28a9ef2"
+        },
+        "phase_calls": 618617,
+        "phase_cells": 102984504,
+        "phase_rounds": 756790,
+        "phase_seconds": 469.614145097011,
+        "prefix_independent_reencryption": true,
+        "raw_attempt_status": "CAPPED",
+        "root_singleton_cells": 0,
+        "seconds": 598.001667875,
+        "singleton_cells": 14,
+        "solved_horizon": 165,
+        "status": "CAPPED",
+        "trace": [
+          {
+            "horizon": 64,
+            "nodes": 147,
+            "status": 1
+          },
+          {
+            "horizon": 128,
+            "nodes": 204,
+            "status": 1
+          },
+          {
+            "horizon": 256,
+            "nodes": 1627,
+            "status": 2
+          },
+          {
+            "horizon": 192,
+            "nodes": 2364,
+            "status": 2
+          },
+          {
+            "horizon": 160,
+            "nodes": 257,
+            "status": 1
+          },
+          {
+            "horizon": 176,
+            "nodes": 2475,
+            "status": 2
+          },
+          {
+            "horizon": 168,
+            "nodes": 2956,
+            "status": 2
+          },
+          {
+            "horizon": 164,
+            "nodes": 259,
+            "status": 1
+          },
+          {
+            "horizon": 166,
+            "nodes": 2884,
+            "status": 2
+          },
+          {
+            "horizon": 165,
+            "nodes": 260,
+            "status": 1
+          },
+          {
+            "horizon": 166,
+            "nodes": 97990,
+            "status": 2
+          }
+        ]
+      },
+      "seed": 1184600400
+    },
+    {
+      "case": 1,
+      "kind": "iid",
+      "packet": {
+        "bytes": 10260,
+        "path": "generated/pp1191/inputs/eye_control_iid_1.json",
+        "sha256": "055d020bbe43b39b6f2a6ab7ce24d2bc7595d4a231ca7b822d1735e40f7c1bfd"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184600401
+    },
+    {
+      "case": 2,
+      "kind": "iid",
+      "packet": {
+        "bytes": 10274,
+        "path": "generated/pp1191/inputs/eye_control_iid_2.json",
+        "sha256": "c2cc8fd8a5cca5fd333cebc927189d2fd2daae12dafc82e150da93865111e2e7"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184600402
+    },
+    {
+      "case": 3,
+      "kind": "iid",
+      "packet": {
+        "bytes": 10265,
+        "path": "generated/pp1191/inputs/eye_control_iid_3.json",
+        "sha256": "dc14538a144aa07c657bdc1f6960b9f0103f0d2881df8f996a2ecd5c37762c4e"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184600403
+    },
+    {
+      "case": 0,
+      "kind": "opening_conditioned",
+      "packet": {
+        "bytes": 10269,
+        "path": "generated/pp1191/inputs/eye_control_opening_conditioned_0.json",
+        "sha256": "1cd494b5b3803550276f5a7008b5305bfa0bef0b3392d6c5ac5c634094642a02"
+      },
+      "result": {
+        "deepest_body_positions": [
+          49,
+          49,
+          24,
+          49,
+          53,
+          -25
+        ],
+        "first_death_bracket": [
+          200,
+          null
+        ],
+        "first_death_cell": null,
+        "hall_calls": 462141,
+        "hybrid_buckets": 0,
+        "hybrid_capped_buckets": 0,
+        "invalid_leaf_namings": 0,
+        "join_checks": 2257,
+        "join_rejections": 0,
+        "lookahead_nodes": 78430,
+        "max_depth": 224,
+        "max_h_fixed": 27,
+        "max_singleton_cells": 199,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 600.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/pp1191_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/inputs/control_4_first_death.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/outputs/control_4_first_death.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 661,
+            "path": "generated/pp1191/logs/control_4_first_death_0.log",
+            "sha256": "189410b0e32328013daca23999f0837f7e6c003aaebbbed8bf2209b5b9c3916a"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 60014592,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 598.8347419580095,
+          "self_report": null,
+          "successful_libproc_samples": 1570,
+          "supervisor_returncode": 0,
+          "tag": "control_4_first_death",
+          "wait4_rss_bytes": 60014592,
+          "wait4_ru_maxrss": 60014592
+        },
+        "nodes": 72938,
+        "output": {
+          "bytes": 1922,
+          "path": "generated/pp1191/outputs/control_4_first_death.json",
+          "sha256": "0ceb39b91f00ffa397ac8dcfd05a19a25b0e908b4c9706c8e918931163c4026a"
+        },
+        "phase_calls": 311243,
+        "phase_cells": 97030734,
+        "phase_rounds": 349662,
+        "phase_seconds": 512.923643814,
+        "prefix_independent_reencryption": true,
+        "root_singleton_cells": 0,
+        "seconds": 598.004267791,
+        "singleton_cells": 9,
+        "solved_horizon": 199,
+        "status": "CAPPED",
+        "trace": [
+          {
+            "horizon": 64,
+            "nodes": 148,
+            "status": 1
+          },
+          {
+            "horizon": 128,
+            "nodes": 209,
+            "status": 1
+          },
+          {
+            "horizon": 256,
+            "nodes": 1725,
+            "status": 2
+          },
+          {
+            "horizon": 192,
+            "nodes": 440,
+            "status": 1
+          },
+          {
+            "horizon": 224,
+            "nodes": 4252,
+            "status": 2
+          },
+          {
+            "horizon": 208,
+            "nodes": 4709,
+            "status": 2
+          },
+          {
+            "horizon": 200,
+            "nodes": 4639,
+            "status": 2
+          },
+          {
+            "horizon": 196,
+            "nodes": 487,
+            "status": 1
+          },
+          {
+            "horizon": 198,
+            "nodes": 978,
+            "status": 1
+          },
+          {
+            "horizon": 199,
+            "nodes": 4827,
+            "status": 2
+          },
+          {
+            "horizon": 199,
+            "nodes": 9274,
+            "status": 1
+          },
+          {
+            "horizon": 398,
+            "nodes": 41250,
+            "status": 2
+          }
+        ]
+      },
+      "seed": 1184600500
+    },
+    {
+      "case": 1,
+      "kind": "opening_conditioned",
+      "packet": {
+        "bytes": 10296,
+        "path": "generated/pp1191/inputs/eye_control_opening_conditioned_1.json",
+        "sha256": "2b1351dd7e0c88a07ce808b1a084d7afb5a3666f113ebe8b608dbc01c8b4f7a1"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184600501
+    },
+    {
+      "case": 2,
+      "kind": "opening_conditioned",
+      "packet": {
+        "bytes": 10280,
+        "path": "generated/pp1191/inputs/eye_control_opening_conditioned_2.json",
+        "sha256": "4eb21fbc2d06432b9e0933ef0d4346e3a3c73621a5ba07090f6fce33f401b65e"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184600502
+    },
+    {
+      "case": 3,
+      "kind": "opening_conditioned",
+      "packet": {
+        "bytes": 10264,
+        "path": "generated/pp1191/inputs/eye_control_opening_conditioned_3.json",
+        "sha256": "178dd8c3d484a7eed16e2f27f95ccdb4fbbab2b61a25faed45e0234228d169de"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184600503
+    },
+    {
+      "case": 0,
+      "kind": "parent",
+      "packet": {
+        "bytes": 11748,
+        "path": "generated/pp1191/inputs/eye_control_parent_0.json",
+        "sha256": "ede8f1151c809cb48cdf2460021cefd7da841d71dd6cef0a891e82bfe4532d3e"
+      },
+      "result": {
+        "deepest_body_positions": [
+          49,
+          49,
+          42,
+          49,
+          53,
+          -7
+        ],
+        "first_death_bracket": [
+          243,
+          null
+        ],
+        "first_death_cell": null,
+        "hall_calls": 588707,
+        "hybrid_buckets": 0,
+        "hybrid_capped_buckets": 0,
+        "invalid_leaf_namings": 0,
+        "join_checks": 45,
+        "join_rejections": 0,
+        "lookahead_nodes": 96670,
+        "max_depth": 242,
+        "max_h_fixed": 27,
+        "max_singleton_cells": 242,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 600.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/pp1191_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/inputs/control_8_first_death.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/outputs/control_8_first_death.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 661,
+            "path": "generated/pp1191/logs/control_8_first_death_0.log",
+            "sha256": "c464564e34ac0041bd6abec309ec4e7baf78f1b7da315bf6be4adfb730c20f9e"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 67338240,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 598.6507970829844,
+          "self_report": null,
+          "successful_libproc_samples": 1570,
+          "supervisor_returncode": 0,
+          "tag": "control_8_first_death",
+          "wait4_rss_bytes": 67338240,
+          "wait4_ru_maxrss": 67338240
+        },
+        "nodes": 90565,
+        "output": {
+          "bytes": 1971,
+          "path": "generated/pp1191/outputs/control_8_first_death.json",
+          "sha256": "315a7106c65c58d78b115534921e334c964dc480faddd59210c7e74918b6bbbd"
+        },
+        "phase_calls": 401211,
+        "phase_cells": 94743214,
+        "phase_rounds": 442762,
+        "phase_seconds": 473.720507373,
+        "prefix_independent_reencryption": true,
+        "root_singleton_cells": 0,
+        "seconds": 598.003318334,
+        "singleton_cells": 54,
+        "solved_horizon": 242,
+        "status": "CAPPED",
+        "trace": [
+          {
+            "horizon": 64,
+            "nodes": 148,
+            "status": 1
+          },
+          {
+            "horizon": 128,
+            "nodes": 211,
+            "status": 1
+          },
+          {
+            "horizon": 256,
+            "nodes": 3099,
+            "status": 2
+          },
+          {
+            "horizon": 192,
+            "nodes": 561,
+            "status": 1
+          },
+          {
+            "horizon": 224,
+            "nodes": 799,
+            "status": 1
+          },
+          {
+            "horizon": 240,
+            "nodes": 441,
+            "status": 1
+          },
+          {
+            "horizon": 248,
+            "nodes": 2417,
+            "status": 2
+          },
+          {
+            "horizon": 244,
+            "nodes": 1337,
+            "status": 2
+          },
+          {
+            "horizon": 242,
+            "nodes": 298,
+            "status": 1
+          },
+          {
+            "horizon": 243,
+            "nodes": 1546,
+            "status": 2
+          },
+          {
+            "horizon": 243,
+            "nodes": 79708,
+            "status": 2
+          }
+        ]
+      },
+      "seed": 1184300000
+    },
+    {
+      "case": 1,
+      "kind": "parent",
+      "packet": {
+        "bytes": 11748,
+        "path": "generated/pp1191/inputs/eye_control_parent_1.json",
+        "sha256": "3e19572ff04148f7a10d9b36c96ee0c1b837931bc27fe839f47e79e6ea448f77"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184300001
+    },
+    {
+      "case": 2,
+      "kind": "parent",
+      "packet": {
+        "bytes": 11748,
+        "path": "generated/pp1191/inputs/eye_control_parent_2.json",
+        "sha256": "b568e94f3f903fccdc7fc5ada63c7c4dac88846f212de276b731f4ec4de09a91"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184300002
+    },
+    {
+      "case": 3,
+      "kind": "parent",
+      "packet": {
+        "bytes": 11748,
+        "path": "generated/pp1191/inputs/eye_control_parent_3.json",
+        "sha256": "7f57c9d1f8e568d13804a0e68f5f1878ae701647ca3b503994f5b7d93a5750d9"
+      },
+      "result": {
+        "reason": "Initial control unresolved: prescribed branch runs only one control per frozen kind at600s.",
+        "status": "NOT_RUN_FROZEN_BRANCH"
+      },
+      "seed": 1184300003
+    }
+  ],
+  "eye": {
+    "deepest_body_positions": [
+      49,
+      49,
+      49,
+      49,
+      53,
+      5
+    ],
+    "first_death_bracket": [
+      255,
+      null
+    ],
+    "first_death_cell": null,
+    "hall_calls": 567473,
+    "hybrid_buckets": 0,
+    "hybrid_capped_buckets": 0,
+    "invalid_leaf_namings": 0,
+    "join_checks": 4324,
+    "join_rejections": 0,
+    "lookahead_nodes": 93379,
+    "max_depth": 254,
+    "max_h_fixed": 27,
+    "max_singleton_cells": 254,
+    "memo_hits": 0,
+    "monitor": {
+      "cap_seconds": 600.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/pp1191_driver.py",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/inputs/Eye_first_death.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/pp1191/outputs/Eye_first_death.json"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 649,
+        "path": "generated/pp1191/logs/Eye_first_death_0.log",
+        "sha256": "72cc847a8a47aa735e0dc2573724562fb14c9bdb73a78cdc151501e4b53e351c"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 87441408,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 598.4475446669967,
+      "self_report": null,
+      "successful_libproc_samples": 1579,
+      "supervisor_returncode": 0,
+      "tag": "Eye_first_death",
+      "wait4_rss_bytes": 87441408,
+      "wait4_ru_maxrss": 87441408
+    },
+    "nodes": 80810,
+    "output": {
+      "bytes": 1994,
+      "path": "generated/pp1191/outputs/Eye_first_death.json",
+      "sha256": "7ab4c68e63c5d3b0f73392adf24aeebf84518ba7712cd7298a2ff8435806bcda"
+    },
+    "phase_calls": 393051,
+    "phase_cells": 97466104,
+    "phase_rounds": 450132,
+    "phase_seconds": 488.600961205996,
+    "prefix_independent_reencryption": true,
+    "root_singleton_cells": 0,
+    "seconds": 598.00251775,
+    "singleton_cells": 52,
+    "solved_horizon": 254,
+    "status": "CAPPED",
+    "trace": [
+      {
+        "horizon": 64,
+        "nodes": 148,
+        "status": 1
+      },
+      {
+        "horizon": 128,
+        "nodes": 212,
+        "status": 1
+      },
+      {
+        "horizon": 256,
+        "nodes": 2253,
+        "status": 2
+      },
+      {
+        "horizon": 192,
+        "nodes": 262,
+        "status": 1
+      },
+      {
+        "horizon": 224,
+        "nodes": 279,
+        "status": 1
+      },
+      {
+        "horizon": 240,
+        "nodes": 286,
+        "status": 1
+      },
+      {
+        "horizon": 248,
+        "nodes": 1710,
+        "status": 1
+      },
+      {
+        "horizon": 252,
+        "nodes": 468,
+        "status": 1
+      },
+      {
+        "horizon": 254,
+        "nodes": 1693,
+        "status": 1
+      },
+      {
+        "horizon": 255,
+        "nodes": 2136,
+        "status": 2
+      },
+      {
+        "horizon": 255,
+        "nodes": 71363,
+        "status": 2
+      }
+    ]
+  },
+  "eye_first_death_interval": [
+    255,
+    null
+  ],
+  "eye_readability": null,
+  "first_control_resolved": false,
+  "gated_decode": null,
+  "label": "INDETERMINATE",
+  "point_rank": false,
+  "rank": {
+    "equal": 0,
+    "greater": 0,
+    "less": 0,
+    "total": 12,
+    "unresolved": 12
+  },
+  "route": "CRIB_MENU_DRAFT_PLUS_LEGALITY"
+}
