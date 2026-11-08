@@ -1,0 +1,127 @@
+{
+  "all_outputs_sealed_before_answer_reveal": true,
+  "cap_each": 600,
+  "grades": [
+    {
+      "correct": 1021,
+      "equivalent": true,
+      "exact": false,
+      "exact_reencryption": true,
+      "gate_success": true,
+      "seconds": 185.078852375,
+      "status": "SAT"
+    },
+    {
+      "correct": null,
+      "equivalent": false,
+      "exact": false,
+      "exact_reencryption": false,
+      "gate_success": false,
+      "seconds": 600.042972208,
+      "status": "CAPPED"
+    },
+    {
+      "readable": false,
+      "seconds": 600.015736458,
+      "status": "UNSAT",
+      "success": true
+    },
+    {
+      "readable": false,
+      "seconds": 600.005189792,
+      "status": "UNSAT",
+      "success": true
+    }
+  ],
+  "outputs": [
+    {
+      "branches": 1309,
+      "complete": true,
+      "global_settings": 2451290,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 649,
+        "path": "generated/mg1189/logs/ladder_0.monitor.json",
+        "sha256": "14e0b349ad97cd992609dc0455a75ca2bb572e0fb1fe1f4593e88e14ac08e58c"
+      },
+      "nodes": 3063287,
+      "output": {
+        "bytes": 3281,
+        "path": "generated/mg1189/outputs/ladder_0.json",
+        "sha256": "bb707f0b7ea3e1ec7e8232519502bc6dc01bad2483fafabd928f827fd0fc5499"
+      },
+      "relaxation_survivors": 484947,
+      "seconds": 185.078852375,
+      "solved_horizon": 1027,
+      "status": "SAT"
+    },
+    {
+      "branches": 467456,
+      "complete": false,
+      "global_settings": 118327,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 646,
+        "path": "generated/mg1189/logs/ladder_1.monitor.json",
+        "sha256": "f86018b72435235894c9d65ee2ec5df1a436a356d0a5695be47521e6c9ee393a"
+      },
+      "nodes": 4232948,
+      "output": {
+        "bytes": 182,
+        "path": "generated/mg1189/outputs/ladder_1.json",
+        "sha256": "5af028b9a0a983ffe0407291f7327ba6749e7c8e3fa5c9ed137899e27501134d"
+      },
+      "relaxation_survivors": 98774,
+      "seconds": 600.042972208,
+      "solved_horizon": 0,
+      "status": "CAPPED"
+    },
+    {
+      "branches": 1250048,
+      "complete": true,
+      "first_death_cell": null,
+      "first_death_status": "CAPPED",
+      "global_settings": 6533761,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 659,
+        "path": "generated/mg1189/logs/ladder_0_null.monitor.json",
+        "sha256": "5f18ffdaef621b90fbe2e3ab16cc97ecf571ec090c008c33be2222460edaa608"
+      },
+      "nodes": 1514980,
+      "output": {
+        "bytes": 1333,
+        "path": "generated/mg1189/outputs/ladder_0_null.json",
+        "sha256": "170f82a553917c76d926b7574bd54b726f4f1ce8d74d302ab392b6f0e39b62e7"
+      },
+      "relaxation_survivors": 5,
+      "seconds": 600.015736458,
+      "solved_horizon": 257,
+      "status": "UNSAT"
+    },
+    {
+      "branches": 982635,
+      "complete": true,
+      "first_death_cell": null,
+      "first_death_status": "CAPPED",
+      "global_settings": 6533761,
+      "memo_hits": 0,
+      "monitor": {
+        "bytes": 659,
+        "path": "generated/mg1189/logs/ladder_1_null.monitor.json",
+        "sha256": "725a8e435044ee2efedb2fcf9da1da4350dbea7d906a7caecee04834b9c51859"
+      },
+      "nodes": 11951607,
+      "output": {
+        "bytes": 674,
+        "path": "generated/mg1189/outputs/ladder_1_null.json",
+        "sha256": "f2c707e492d42a01c74cea80d03b54427400708c076232755e1f70ff06a3f351"
+      },
+      "relaxation_survivors": 3,
+      "seconds": 600.005189792,
+      "solved_horizon": 1,
+      "status": "UNSAT"
+    }
+  ],
+  "status": "FAIL"
+}
