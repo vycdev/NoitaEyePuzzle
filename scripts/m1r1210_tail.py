@@ -3,10 +3,23 @@ from m1r1210_pilot import *
 from m1r1210_controls import decode_literal,signature
 def room(cap):return (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()>cap+1500+10
 def satcall(spec,cap,tag):
- ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';rp=G/f'logs/{tag}.resource.json';write(ip,spec);assert not op.exists()
+ ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';rp=G/f'logs/{tag}.resource.json'
+ if (R/f'SEAL_{tag}.json').exists():
+  assert read(ip)==spec;seal=read(R/f'SEAL_{tag}.json');assert pin(rp)==seal['resource'];m=read(rp)
+  if seal['output']:assert pin(op)==seal['output']
+  return read(op)if m['reason']=='EXIT'and op.exists()else dict(status='CAPPED'if m['reason']in('TIME','MEMORY')else'ERROR',seconds=m['seconds'],resource=m)
+ write(ip,spec);assert not op.exists()
  with(G/f'logs/{tag}.log').open('w')as f:m=run([PY,'-B','scripts/m1r1210_sat.py',str(ip),str(op)],cap,rp,stdout=f)
  dump('SEAL_'+tag,dict(utc=utc(),input=pin(ip),output=pin(op)if op.exists()else None,resource=pin(rp),Eye_bytes_opened=0))
- return read(op)if m['reason']=='EXIT'and op.exists()else dict(status='CAPPED',seconds=m['seconds'],resource=m)
+ return read(op)if m['reason']=='EXIT'and op.exists()else dict(status='CAPPED'if m['reason']in('TIME','MEMORY')else'ERROR',seconds=m['seconds'],resource=m)
+def xcall(cfg,ct,cap,tag,**kw):
+ sp=R/f'SEAL_{tag}.json';op=G/f'outputs/{tag}.json';ip=G/f'inputs/{tag}.txt';rp=G/f'logs/{tag}.resource.json'
+ if sp.exists():
+  s=read(sp);assert ip.read_text()==serialize(cfg,ct,cap,**kw);assert pin(ip)==s['input']and pin(rp)==s['resource']
+  if s['output']:assert pin(op)==s['output']
+  m=read(rp);o=read(op)if op.exists()and m['reason']=='EXIT'else dict(status='CAPPED',seconds=m['seconds'],external_reason=m['reason'])
+  return o|dict(resource=m,output_pin=pin(op)if op.exists()else None)
+ return call(cfg,ct,cap,tag,**kw)
 def parse(path):
  data=iter(Path(path).read_text().split());cap=float(next(data));base=int(next(data));rtl=int(next(data));en=int(next(data));limit=int(next(data))
  def v():return [int(next(data))for _ in range(int(next(data)))]
@@ -23,13 +36,13 @@ def fallback():
    for a,b in itertools.product(range(3),repeat=2):
     tt=tf.copy();tt[0]=a;tt[26]=b;dec=decode_literal(cfg,k|dict(tau=tt),sig,ct,alpha)
     if dec is not None:expected.add((k['multiplier'],k['shift'],a,b,tuple(map(tuple,dec))))
-   o=satcall(dict(config=cfg,key=k,ct=ct,alphabet=alpha,sigma=sig,tau=tf,enumerate=True),15,f'tail_cnf_reduced_{i}_{refl}');assert o['status']in('SAT','UNSAT'),('CNF_REDUCED_CAPPED',i)
+   o=satcall(dict(config=cfg,key=k,ct=ct,alphabet=alpha,sigma=sig,tau=tf,enumerate=True),15,f'tail_cnf_reduced_r2_{i}_{refl}');assert o['status']in('SAT','UNSAT'),('CNF_REDUCED_INCOMPLETE',i,o['status'])
    actual.update(signature(q)for q in o.get('solutions',[]))
   assert actual==expected,('FAILED_CONTROL_CNF',i);reduced.append(dict(case=i,cross49=i>=6,keys=len(actual),equal=True));dump('TAIL1210',dict(status='RUNNING',branch='FALLBACK',reduced=reduced,rows=rows,Eye_bytes_opened=0))
  bases=[('M1_BEATTY17',1),('M1_STERN17',2)];packets=[]
  for name,base in bases:
   for i,lang in enumerate(['EN','FI']):
-   path=ROOT/f'generated/bp1206/answers/dev3_{name}_{i}.json';a=read(path);cfg=a['config'];verify(a,cfg,a['ciphertext']);small=fixed(cfg,a['key']);o=call(small,a['ciphertext'],30,f'tail_parameter_{name}_{i}',base=base,sigma=a['sigma'],tau=a['key']['tau']);assert o['status']=='SAT'and o['solutions'][0]['plaintext']==a['plaintext'],('FAILED_PARAMETER_CONTROL',name,i)
+   path=ROOT/f'generated/bp1206/answers/dev3_{name}_{i}.json';a=read(path);cfg=next(c for c in read(ROOT/'results/basepre_1206_20261108/LONG_DECODER_FREEZE1206.json')['designs']if c['name']==name);a['config']=cfg;verify(a,cfg,a['ciphertext']);small=fixed(cfg,a['key']);o=xcall(small,a['ciphertext'],30,f'tail_parameter_{name}_{i}',base=base,sigma=a['sigma'],tau=a['key']['tau']);assert o['status']=='SAT'and o['solutions'][0]['plaintext']==a['plaintext'],('FAILED_PARAMETER_CONTROL',name,i)
    row=dict(kind='parameter_supplied_key',base=name,language=lang,status='SAT',seconds=o['seconds'],correct=1027,total=1027,answer=pin(path),engine=pin(ENGINE));rows.append(row);packets.append((name,base,i,a));dump('TAIL1210',dict(status='RUNNING',branch='FALLBACK',reduced=reduced,rows=rows,Eye_bytes_opened=0))
  checkpoint('stage5 CNF reduced equivalence and base parameter supplied-key controls')
  # Fixed-component development diagnostics locate which global variables and
@@ -40,7 +53,7 @@ def fallback():
    cfg=a['config'];small=cfg if rung=='R_full_outer'else fixed(cfg,a['key']);kw=dict(base=base)
    if rung=='unknown_tau':kw['sigma']=a['sigma']
    if rung=='unknown_sigma':kw['tau']=a['key']['tau']
-   o=call(small,a['ciphertext'],1800,f'tail_{rung}_{name}_{i}',**kw);row=dict(kind=rung,base=name,language=['EN','FI'][i],status=o['status'],seconds=o['seconds'],outer_entered=o.get('outer_entered'),nodes=o.get('nodes'),propagations=o.get('propagations'),output=o['output_pin'],correct=None,owner_gate_credit=False)
+   o=xcall(small,a['ciphertext'],1800,f'tail_{rung}_{name}_{i}',**kw);row=dict(kind=rung,base=name,language=['EN','FI'][i],status=o['status'],seconds=o['seconds'],outer_entered=o.get('outer_entered'),nodes=o.get('nodes'),propagations=o.get('propagations'),output=o['output_pin'],correct=None,owner_gate_credit=False)
    assert o['status']!='UNSAT','FAILED_CONTROL: supplied legal development plant rejected'
    if o['status']=='SAT':
     q=o['solutions'][0];verify(q,cfg,a['ciphertext']);n=sum(x==y for rr,ss in zip(q['plaintext'],a['plaintext'])for x,y in zip(rr,ss));row.update(correct=n,total=1027,all_nine_reencrypted=True,equivalence_certified=True)

@@ -46,7 +46,7 @@ def solve(x):
       if ov:clause.append(-ov)
       if q in R[g]:clause.append(R[g][q])
       clauses.append(clause)
- solutions=[];enumerate=x.get('enumerate',False)
+ solutions=[];enumerate_keys=x.get('enumerate',False)
  with Solver(name='glucose4',bootstrap_with=clauses)as solver:
   while solver.solve():
    model=set(v for v in solver.get_model()if v>0)
@@ -58,7 +58,7 @@ def solve(x):
     for g in glyphs:ss[value(R[g])]=g
     unused=iter(g for g in range(83)if g not in glyphs);ss=[next(unused)if g is None else g for g in ss]
    q=dict(key=kk,tau=tt,sigma=ss,plaintext=pt);verify(q,cfg,ct);solutions.append(q)
-   if not enumerate:break
+   if not enumerate_keys:break
    solver.add_clause([-T[a][tt[a]]for a in range(27)])
   stats=solver.accum_stats()
  return dict(status='SAT'if solutions else'UNSAT',solutions=solutions,clauses=len(clauses),variables=pool.top,solver_stats=stats)
