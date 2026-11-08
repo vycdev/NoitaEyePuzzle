@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1205 -->
+## Daily summary — November 8, 2026, step 1205
+
+We built a puzzle clue that links repeated text positions without naming any letters.
+The clue held in all two hundred practice packets, and the searches passed complete checks on small puzzles for all three rules.
+The common opening already follows from two of those rules, so only the extra copied text and rejoin assumptions add a new clue there.
+The full practice searches are measuring whether that extra structure helps recover hidden text within the fixed time allowance.
+No readable Eye text has appeared, and a fresh recovery test must pass before this method can be used on the real messages.
+<!-- END_DAILY_STEP1205 -->
+
 <!-- BEGIN_DAILY_STEP1201 -->
 ## Daily summary — November 8, 2026, step1201
 
@@ -27010,3 +27020,11 @@ The M1-6 R result was NO_EYE; no readable Eye text appeared. The new chain engin
 |---|---|---|---|---|---|---|
 |1202 M16EYE controls|1|Retaining letter/tau chain state improves exact M1-6 propagation|Complete reduced keysets, boundary cases, mutants, supplied-key replay|NOTHING for plaintext; control PASS|12puzzles,6cross49,24mutants,3x1027 supplied-key cells|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/CONTROLS1202.json|
 |1202 M16EYE R power|1|OLD/PM/C can power M1-6 R or complete structural-null legality|600s matched engine pairs; fresh1800s EN/FI/null; conditional frozen Eye branch|UNCLEAR|POWERED=False;NULL_RESOLVES=False;gate=NOT_RUN;Eye=NO_EYE;tail=2|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/PILOT1202.json|
+
+
+<!-- BEGIN_ROWS_STEP1205 -->
+|Step|Tier|Hypothesis|Test|Result|Numbers|Receipt|
+|---|---|---|---|---|---|---|
+|1205 SKELR structure|1|Letter-free equal-plaintext form ties add a useful middle crib rung|Public-fact implication proof; 200 fresh segmented-source plants; 200 structural nulls|CONTROLS PASS; form hypothesis only|S1/S2 200/200; wrong shifts 0/200; S2 nominal non-implied bits M1-6 1141.173001, CARRY 1179.212101, A30 1177.653743; not conditional entropy|notes/SKELR_20261108.md; results/skelr_1205_20261108/SKELETON1205.json|
+|1205 SKELR engine|1|Pinned OLD and HOSTVAR exact search can enforce form ties|Complete R/brute versus SK/filtered keysets, supplied keys, shifted faults, symmetry|CONTROLS PASS|36 reduced puzzles,18 cross49;3x1027 exact;6 wrong-skeleton faults UNSAT; reflection preserves all ties|notes/SKELR_20261108.md; results/skelr_1205_20261108/CONTROLS1205.json|
+<!-- END_ROWS_STEP1205 -->
