@@ -7,7 +7,7 @@ from m107_1211_null import parent_null
 def remaining():return(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
 def cfgs():return{d['name']:d for d in read(R/'DESIGNS1211.json')['designs']}
 def committed_freeze(title,obj):
- dump(title,dict(utc=utc(),**obj));checkpoint(title+' before fresh inputs');c=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();subprocess.run(['git','merge-base','--is-ancestor',c,'origin/main'],check=True);return c
+ dump(title,dict(obj,utc=utc()));checkpoint(title+' before fresh inputs');c=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();subprocess.run(['git','merge-base','--is-ancestor',c,'origin/main'],check=True);return c
 
 def codepins():
  names=['clock.py','models.py','solver.cpp','engine.py','serialize.py','sources.py','campaign.py','null.py','readability.py']

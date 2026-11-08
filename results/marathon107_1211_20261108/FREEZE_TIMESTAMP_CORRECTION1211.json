@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-08T23:57:31.248846+00:00",
+  "status": "METADATA_ONLY_BEFORE_FIRST_NEW_MODEL_EYE_CALL",
+  "error": "TypeError: dict() got multiple values for keyword argument utc",
+  "old_sha256": "268059cf28d0ff3d1d55f87a4ba7be97e33160ce1a1863f0f2d71aaf18fd1656",
+  "new_sha256": "f09f9f3a1f44008323ce63d673475059d5b3571c6c0161c302363f5bdf79e9e1",
+  "exact_replacement": {
+    "from": "dict(utc=utc(),**obj)",
+    "to": "dict(obj,utc=utc())"
+  },
+  "proof": "The only changed expression merges a metadata timestamp when writing/pushing a freeze. No solver, model, seed, cap, selector, grading, re-encryption or actual-call function changes. Both original pilot/gate freezes and all sealed outputs remain preserved; no rerun or regrading.",
+  "actual_Eye_calls_before_fix": 0
+}
