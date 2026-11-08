@@ -9,6 +9,7 @@ from pathlib import Path
 import m104_1193_common as c
 request=c.read(c.R/'REQUEST_DRAFT_1193_READY.json')
 assert request['eligible']and c.read(c.R/'MENU_POWER1193.json')['status']=='PASS','MENU_UNPOWERED: new-bank Eye continuation prohibited'
+assert c.pin(Path(__file__))==request['runner']
 assert request['max_hours']<=48 and request['workers']==1
 freeze=c.read(c.R/'FREEZE1193.json')
 for x in freeze['code']+freeze['null_sources']+[freeze['engine'],freeze['bank'],freeze['decoys']]:assert c.pin(c.ROOT/x['path'])==x

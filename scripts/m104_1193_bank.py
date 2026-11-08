@@ -63,7 +63,7 @@ def inventory():
  # explicitly forbidden1190/1192output directories. No reference traversal.
  paths=subprocess.check_output(['git','ls-files','results/*/*'],text=True).splitlines()
  paths=[p for p in paths if re.search(r'(?:bank|menu)',Path(p).name,re.I)and Path(p).suffix in('.json','.jsonl')and not re.search(r'(?:1190|1192|jointfit|namefirst|marathon104_1193)',p,re.I)]
- seen=set();pins=[];parse_faults=[]
+ seen=set();pins=[];parse_faults=[];format_normalizations=[]
  def visit(x):
   if isinstance(x,dict):
    for k,v in x.items():
@@ -75,7 +75,12 @@ def inventory():
  for rel in paths:
   p=ROOT/rel
   try:
-   text=p.read_text(encoding='utf-8-sig');decoder=json.JSONDecoder();pos=0
+   text=p.read_text(encoding='utf-8-sig')
+   if rel in ('results/hidden_wheel_graph_design_v1/menu.json','results/hidden_wheel_graph_design_v1/attempt_02/menu.json','results/hidden_wheel_graph_design_v1/attempt_03/menu.json'):
+    text=text.rstrip()+'}';format_normalizations.append(dict(path=rel,normalization='Supply the missing outer object terminator in parser memory only; synthetic rule menu, no opening text.'))
+   if rel=='results/prefix_common_key_design_v1/menu.json':
+    text=text.rstrip().removesuffix(chr(92)+'n');format_normalizations.append(dict(path=rel,normalization='Remove literal trailing backslash-n in parser memory only; synthetic rule menu, no opening text.'))
+   decoder=json.JSONDecoder();pos=0
    while pos<len(text):
     while pos<len(text)and text[pos].isspace():pos+=1
     if pos==len(text):break
@@ -87,7 +92,7 @@ def inventory():
  for rel in cache:
   p=ROOT/rel
   if p.exists():visit(read(p));pins.append(pin(p))
- return seen,dict(files=pins,distinct_C12=len(seen),parse_faults=parse_faults,scope='Every accessible committed bank/menu JSON or JSONL plus explicit1172/1179/1189cachedbanks; forbidden1190/1192outputs excluded. Exact-new is scoped to this inventory, not an unverifiable global claim.')
+ return seen,dict(files=pins,distinct_C12=len(seen),parse_faults=parse_faults,format_normalizations=format_normalizations,scope='Every accessible committed bank/menu JSON or JSONL plus explicit1172/1179/1189cachedbanks; forbidden1190/1192outputs excluded. Exact-new is scoped to this inventory, not an unverifiable global claim.')
 
 def main():
  clock('stage1_before');seen_old,inv=inventory();out=[];seen=set();rejected=collections.Counter();builder_errors=[dict(error='Pre-freeze form audit: shared y field forced same-cell space-letter histories across unrelated branches; door/book also forced oo at cell7.',fix='Give branch D an independent w field; change book to path, vial to cup, and page to row (the audit also caught l-space and e-space at cell9); reject unforced same-cell bigram collisions before emitting any bank entry.',scope='Conservative source-form restriction: accidental numeric glyph equalities are unknown before Eye access; no numeric match is assumed.')]

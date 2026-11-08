@@ -6,7 +6,7 @@ from m104_1193_power import fullcrib
 def loadbank(p):return [json.loads(s)for s in Path(p).read_text().splitlines()]
 def elapsed():return(dt.datetime.now(dt.timezone.utc)-START).total_seconds()
 def freeze():
- clock('FREEZE1193_before');power=read(R/'MENU_POWER1193.json');cap=power['cap'];entries=loadbank(R/'BANK1193.jsonl');dec=loadbank(R/'DECOYS1193.jsonl');assert len(entries)==len(dec)
+ clock('FREEZE1193_before');assert pin(ROOT/'generated/cd1186/cd1186_solver')==read(ROOT/'results/m1gate_1189_20261108/PINS1189.json')['cached_binary'];assert config(6)==read(ROOT/'results/coldecay_1186_20261108/DECODER_FREEZE1186.json')['config'];assert read(ROOT/'results/coldecay_1186_20261108/OWNER_GATE1186.json')['status']=='PASS';power=read(R/'MENU_POWER1193.json');cap=power['cap'];entries=loadbank(R/'BANK1193.jsonl');dec=loadbank(R/'DECOYS1193.jsonl');assert len(entries)==len(dec)
  src=next(x for x in read(R/'SOURCES1193.json')['books']if x.get('role')=='ranking_training');txt=(ROOT/src['body']['path']).read_text().lower();txt=' '.join(re.sub('[^a-z]+',' ',txt).split())
  tri=collections.Counter(txt[i:i+3]for i in range(len(txt)-2));bi=collections.Counter(txt[i:i+2]for i in range(len(txt)-1))
  def score(e):return sum(math.log((tri[s[t:t+3]]+.5)/(bi[s[t:t+2]]+13.5))for s in e['letters']for t in range(10))/90
