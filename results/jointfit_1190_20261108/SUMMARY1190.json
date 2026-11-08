@@ -1,0 +1,144 @@
+{
+  "Eye": [
+    {
+      "Eye_interval": [
+        2,
+        1028
+      ],
+      "cap_each": 600,
+      "denominator": 5,
+      "exact": false,
+      "label": "UNKNOWN_CAPPED",
+      "name": "VOWEL3",
+      "rank_interval": [
+        1,
+        5
+      ],
+      "readable_Eye": false,
+      "readable_controls": 0
+    },
+    {
+      "Eye_interval": [
+        2,
+        1028
+      ],
+      "cap_each": 600,
+      "denominator": 5,
+      "exact": false,
+      "label": "UNKNOWN_CAPPED",
+      "name": "PAIR2",
+      "rank_interval": [
+        1,
+        5
+      ],
+      "readable_Eye": false,
+      "readable_controls": 0
+    }
+  ],
+  "alert": false,
+  "charged_seconds": 10587.748509,
+  "gate": {
+    "Lstar": "NH24",
+    "grades": [
+      {
+        "correct": 1021,
+        "equivalent": true,
+        "exact": false,
+        "gate_success": true,
+        "seconds": 21.620785,
+        "status": "SAT"
+      },
+      {
+        "correct": null,
+        "equivalent": false,
+        "exact": false,
+        "gate_success": false,
+        "seconds": 300.0206775,
+        "status": "CAPPED"
+      },
+      {
+        "correct": 1027,
+        "equivalent": true,
+        "exact": true,
+        "gate_success": true,
+        "seconds": 181.664392625,
+        "status": "SAT"
+      },
+      {
+        "correct": 1014,
+        "equivalent": true,
+        "exact": false,
+        "gate_success": true,
+        "seconds": 50.1365595,
+        "status": "SAT"
+      },
+      {
+        "complete": true,
+        "readable": false,
+        "status": "UNSAT",
+        "success": true
+      },
+      {
+        "complete": true,
+        "readable": false,
+        "status": "UNSAT",
+        "success": true
+      },
+      {
+        "complete": true,
+        "readable": false,
+        "status": "UNSAT",
+        "success": true
+      },
+      {
+        "complete": true,
+        "readable": false,
+        "status": "UNSAT",
+        "success": true
+      }
+    ],
+    "name": "VOWEL3",
+    "plant_counts": [
+      1021,
+      null,
+      1027,
+      1014
+    ],
+    "status": "PASS"
+  },
+  "joint_status": "JOINT_MISS1190",
+  "pending": {
+    "bytes": 3543,
+    "path": "notes/pending/step1190_IDEAS_ROWS.md",
+    "sha256": "a0c9b834c872342d5b177829b403439cb0ffeccb58c3034635702b2feddd21da"
+  },
+  "replay": {
+    "bytes": 5582,
+    "path": "results/jointfit_1190_20261108/REPLAY1190.json",
+    "sha256": "b0eeed0df804a23dc5213b00881f7ae09762219f735c08a3e241d41047135f0d"
+  },
+  "report": {
+    "bytes": 15145,
+    "path": "notes/JOINTFIT_20261108.md",
+    "sha256": "2590ebdb937ea0dafc0eb21ef0bdf06d5e9804b02134ff0b35ce641a8eaa39c7"
+  },
+  "resources": {
+    "all_reaped": true,
+    "children": 153,
+    "library_threads": 1,
+    "max_peak_rss_bytes": 163528704,
+    "memory_cap_bytes": 6442450944,
+    "monitor_faults": 0,
+    "reasons": {
+      "CHILD_ERROR": 1,
+      "EXIT": 152
+    },
+    "scope": "Only owned direct PIDs sampled by libproc and wait4; no ps/top or unrelated process inspection. Initial native-flag administrative invocation failed and was corrected before scientific builds.",
+    "workers_limit": 2
+  },
+  "selected": [
+    "VOWEL3",
+    "PAIR2"
+  ],
+  "start": "2026-11-08T03:27:10+00:00"
+}
