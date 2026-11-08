@@ -1,0 +1,153 @@
+{
+  "before_Eye_input": true,
+  "certifier": [
+    {
+      "bytes": 606,
+      "path": "scripts/m103_1187_certifier.py",
+      "sha256": "7b20fcee8b378c42383f03b5aff4f50a44bdda2cb25f3a126369939749b1a42f"
+    },
+    {
+      "bytes": 4013,
+      "path": "scripts/m103_1187_independent.py",
+      "sha256": "614887f069e602f8e9471fd350a1519f082a324bdc15defeb75be0532ac5f245"
+    },
+    {
+      "bytes": 2602,
+      "path": "scripts/m103_1187_readability.py",
+      "sha256": "bc1fc5abc04c4582ca772dbf1360b9ccf9a3eedb3473aa082a810c30dfe42318"
+    }
+  ],
+  "common": {
+    "bytes": 4788,
+    "path": "scripts/m103_1187_common.py",
+    "sha256": "dc2c218cff4eaadc50911efbf95ac3a5f22b283312bf9b93ad37e8c2b6865574"
+  },
+  "conditional_second_round": {
+    "authorized": true,
+    "cap": 60,
+    "code": [
+      {
+        "bytes": 5158,
+        "path": "scripts/m103_1187_round2.py",
+        "sha256": "4f39f48c11179b6c43c395360d8e875ee8b61cbee9f27ed5a2a5872b319a83a5"
+      },
+      {
+        "bytes": 4439,
+        "path": "scripts/m103_1187_round2_worker.py",
+        "sha256": "6230ba33a5a4bdb92a6cdca4df07d3494e32b3d1384b21512947662acf76d045"
+      },
+      {
+        "bytes": 3583,
+        "path": "scripts/m103_1187_round2_eye.py",
+        "sha256": "d45d7bbc94907eb56a917137d0608c96699e07805ddc06820231db1fe0865ed4"
+      }
+    ],
+    "eligibility": "Afterfrozenleftover(c),A1WITNESS/A2PASS/A2cPASSandA3resolved;allqualifyingleftover(a)exactlanguage-freelegality,notrecovery. Sameoneimportcacheand12sealedcontrols. Nooriginalsourceimportagain.",
+    "key_count": "82*83=6806",
+    "names": [
+      "SOW_RETURN",
+      "ROUTE_RELEASE",
+      "CABLE_TUCK",
+      "GRAIN_RETURN",
+      "SPELL_SUSTAIN",
+      "DUPLEX_ECHO"
+    ],
+    "raised_cap": 120
+  },
+  "controller": {
+    "bytes": 11105,
+    "path": "scripts/m103_1187_stage4.py",
+    "sha256": "44f2fec612270a62ff46f430362bb6adeeca18f3bc49036931d6bf5ad0f56d70"
+  },
+  "designs": [
+    "FERMENT25",
+    "RECHARGE27"
+  ],
+  "framing": "933/959,c0dropped,ninebodiesreset,lengths98/102/117/101/136/123/118/119/113",
+  "gates": {
+    "bytes": 15883,
+    "path": "results/marathon103_1187_20261108/GATE1187.json",
+    "sha256": "cd9dec4c62a56ea51bb4b70f2bc335dfd8bbc9e1c965b89a90c99d7bb4c5775a"
+  },
+  "horizons": [
+    98,
+    255,
+    512,
+    1027
+  ],
+  "iid_seeds": [
+    1187600000,
+    1187600001,
+    1187600002,
+    1187600003
+  ],
+  "imports": 1,
+  "input_allowlist": [
+    "data/derived/messages.json"
+  ],
+  "known_information": "Allninepublicforks,49mask,noadjacentdoubles,83labels,copiedisomorphblocks,K50areexposed;nofreshmessageprediction.",
+  "leftover": "Raisedcapfirstdeathrefinementforeachqualifiedresolvedengine;unresolvedenginecapsdonotqualifyadditionalEyeinference.",
+  "library_threads": 1,
+  "memory_cap": 6442450944,
+  "models": {
+    "bytes": 4944,
+    "path": "scripts/m103_1187_models.py",
+    "sha256": "63303d1ef069e191e3813364cd3b1f3c7e21d478bcc251a8be1d151c95247a09"
+  },
+  "null": {
+    "bytes": 2653,
+    "path": "scripts/m103_1187_null.py",
+    "sha256": "cdd25e23dd2feca0f62585700a8a1b6a20d429963773b0be5b298a82dd9659a3"
+  },
+  "opening_seeds": [
+    1187600100,
+    1187600101,
+    1187600102,
+    1187600103
+  ],
+  "packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "parent_seeds": [
+    1187300000,
+    1187300001,
+    1187300002,
+    1187300003
+  ],
+  "per_packet_seconds": 360,
+  "prefix": "Rowmajorconcatenatedcells,truncateatH",
+  "query_seconds": 60,
+  "raised_query_seconds": 120,
+  "ranking": "Firstdeathinterval[dlo,dhi],rightcensoredthrough1027ifSATfull;ascendingrankboundsretainingties. SURVIVAL_EXCESS iff Eye lower>=everycontrolupper+25;EARLY_DEATH_EXCESS iffEyeupper<=everycontrollower-25;NO_EXCESSifboundsprovebothseparationsfalse;elseUNKNOWN_CAPPED.",
+  "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "readability": "EveryfullSATindependentlyre-encryptedandA27v3reportedwithcontrolrate;prefixSATisalegalwitnessnotrecoveredEyeplaintext",
+  "readability_rule": {
+    "bytes": 1896,
+    "path": "results/marathon103_1187_20261108/READABILITY1187.json",
+    "sha256": "f87f709a5aec9c12bdcfba112c3df1ee011a94eb83687516b7c9c4f7e4dc007c"
+  },
+  "route": "Exactnaminghiddenlegalityonly:allselectedgatesarecribrungs;noactualEyecribisinvented,nolanguageprojectionorreadableclaimfromprefixSAT.",
+  "schedule": "Fairhorizonroundsat98,255,512,1027 forEyeandall12controls;UNSATimplieshigherUNSATandSATimplieslowerSAT;retainwitness. Afterprimaryrounds,raised120sforCAPifroom,thenexactbisectiononallpacketswithbounds. Nodeadline-truncatedcaps. EveryresultremainsUNKNOWNunlessproved.",
+  "solver": [
+    {
+      "bytes": 861,
+      "path": "scripts/m103_1187_engine.py",
+      "sha256": "b106bd37ed6262d81c4201272d85f5138ee5d2195147b90d3504982bea037860"
+    },
+    {
+      "bytes": 3685,
+      "path": "scripts/m103_1187_solver.py",
+      "sha256": "7ead7c9d84d3d7ade3b4c18c1c087b42c743020a28a7e9db175304bc884852a0"
+    },
+    {
+      "bytes": 3642,
+      "path": "scripts/m103_1187_cp.py",
+      "sha256": "ad4353836cb7bae01d40a66b7ab7df81be9d9de6c3d277cc48feded0ba10dca0"
+    },
+    {
+      "bytes": 4943,
+      "path": "scripts/m103_1187_native.cpp",
+      "sha256": "d448854dcb8f522a3c423a3018fd6037effc6edc14ae75d58b504a86e868d1c1"
+    }
+  ],
+  "stage_end": "2026-11-08T03:00:46+00:00",
+  "workers": 2
+}
