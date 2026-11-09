@@ -27,7 +27,7 @@ def ledger():
  +f"Removing a chart or phase restriction lets the real messages pass the early filter, while the narrower unresolved searches keep their time-limit labels.\n"
  +f"We tested six replacement chart rules on new practice books and retained {len(ad.get('retained',[]))} for recovery checks.\n"
  +('A legal real-message text was returned and is recorded for further review.\n'if readable else'No readable Eye text appeared.\n')
- +'The next task is to resolve the remaining early-filter checks before choosing another independently tested puzzle rule.\n')
+ +'The next task is to test whether a new source and key prior can reproduce the opening pattern before changing more suffix charts.\n')
  text=p.read_text();begin='<!-- BEGIN_DAILY_STEP1214 -->';end='<!-- END_DAILY_STEP1214 -->'
  if begin in text:text=text[:text.index(begin)]+text[text.index(end)+len(end):].lstrip('\n')
  text=begin+'\n## Daily summary — November9,2026, step1214\n\n'+summary+end+'\n\n'+text

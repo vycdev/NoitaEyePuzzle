@@ -29,12 +29,16 @@ def report():
   pp=R/f'PILOT1214_{name}.json';gp=R/f'GATE1214_{name}.json';ep=R/f'EYE1214_{name}.json'
   if pp.exists():
    p=read(pp);lines += [f"Pilot {name}: **{p['status']}**; "+json.dumps(p.get('grades',[]),sort_keys=True)+'. Null: '+json.dumps(p.get('null',{}),sort_keys=True)+'.','']
-  if gp.exists():
+  if gp.exists() and not read(gp).get('grades'):
+   lines += [f"Gate {name}: **{read(gp)['status']}**; zero gate calls and no owner-gate credit.",'']
+  if gp.exists() and read(gp).get('grades'):
    g=read(gp);lines += [f"Gate {name}: **{g['status']}**, {g.get('successes',0)}/4 successes; full1,800s caps. All8 outputs seal before answer evaluation. Input/answer separation is procedural under one executor, not independent or operating-system blinding.",'','|Plant|Status|Correct /1027|Native seconds|','|---|---|---:|---:|']
    for i,x in enumerate(g.get('grades',[])):lines.append(f"|{i}|{x['status']}|{x.get('correct')}|{x.get('seconds',0):.3f}|")
    lines+=['','Null grades: '+json.dumps(g.get('nulls',[]),sort_keys=True)+'.','']
   if ep.exists():
    e=read(ep);lines += [f"Eye {name}: **{e['status']}** in {e['seconds']:.3f}s; verdict valid={e['verdict_valid']}; {e['scope']}",'','Design-legal contrasts: '+json.dumps(e['contrasts'],sort_keys=True)+'.','', 'Structural parents: '+json.dumps(e['parents'],sort_keys=True)+'.','']
+ if(R/'ADMISSION_OBSTRUCTION1214.json').exists():
+  lines += ['Admission obstruction: the target late-distance agreement count is2, outside the English[4,21] and Finnish[3,18] empirical2.5–97.5% bands; exactmask hits are6/200 and5/200. Every suffix-only chart replacement has pointwise-identical first49 outputs for paired key/text draws, including later bodies because CARRY stores the previous plaintext letter. Thus changing suffix charts cannot repair this fixed admission panel. This is a finite prior/panel failure, not an exclusion of all possible CARRY plaintexts. The prospective rule blocks every pilot, gate and new Eye recovery call; supplied-key QA is not recovery power.','']
  if(R/'TAIL_LEGALITY1214.json').exists():
   tail=read(R/'TAIL_LEGALITY1214.json');cnt=collections.Counter((x['variant'],x['status'])for x in tail['rows']);lines+=['Stage5 descriptive root-only legality: '+json.dumps({str(k):v for k,v in cnt.items()},sort_keys=True)+'. No ungated variant receives chronological plaintext search or recovery credit.','']
  lines+=['The owner gate remains98% plus proven ciphertext equivalence: at least3/4 fresh plants at least1,007/1,027, with both planted and selected legal keys physically re-encrypting every body and thereby certifying every residual. A trivial plaintext-equivalence class requires exact recovery. Four matched nulls must produce no readable text under frozenA27v3. Caps fail plant recovery and remain UNKNOWN for exclusion. Complete UNSAT applies only to the exact frozen host and equalities. Any UNSAT on a known legal contrast is a failed scientific control and invalidates the corresponding verdict.','',
