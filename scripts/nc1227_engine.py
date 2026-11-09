@@ -90,8 +90,8 @@ def hitting(cs,pool):
   if m is None:return None,None
   return r.cost,[c for c,v in ids.items()if v in m]
 def cpmodel(obs,kind,pool,cs=(),capcost=None,fixedV=None,alphabet=83,lens_override=None):
- n=alphabet;m=cp_model.CpModel();x=[m.new_int_var(0,n-1,f'x{g}')for g in range(n)];m.add_all_different(x)
- if kind in ('C83','D83'):m.add(x[0]==0)
+ n=alphabet;m=cp_model.CpModel();active={g for row in obs for g,h,c in row}|{h for row in obs for g,h,c in row};x=[m.new_int_var(0,n-1,f'x{g}')if g in active else None for g in range(n)];m.add_all_different([z for z in x if z is not None])
+ if kind in ('C83','D83')and active:m.add(x[min(active)]==0)
  cells=sorted({c for row in obs for g,h,c in row});allowed=set(pool);v={c:m.new_bool_var('v_%d_%d'%c)for c in cells}
  for c in cells:
   if c not in allowed:m.add(v[c]==0)
@@ -132,7 +132,7 @@ def cpmodel(obs,kind,pool,cs=(),capcost=None,fixedV=None,alphabet=83,lens_overri
     m.add_exactly_one(flag)
  return m,x,params,v,split
 def extract(s,x,params,split,kind,alphabet=83,lens_override=None):
- inv=[s.value(z)for z in x];names=[inv.index(i)for i in range(alphabet)];lens=lens_override or GROUPS[kind]
+ inv=[s.value(z)if z is not None else None for z in x];free=iter(sorted(set(range(alphabet))-set(inv)));inv=[next(free)if z is None else z for z in inv];names=[inv.index(i)for i in range(alphabet)];lens=lens_override or GROUPS[kind]
  if split is not None:lens=[s.value(split),alphabet-s.value(split)]
  q=[];sign=[]
  for row in params:
@@ -153,10 +153,28 @@ def solve(obs,kind,pool,cap=2,known=None,tag=None):
  elif V0 is not None:rec['key']=known['key']
  if rec['upper']==lb:
   return rec|dict(status='OPTIMAL',k_min=lb,V=[list(c)for c in V0],optimal_V_count_capped=1,proof='Sound conflict-core MaxSAT lower bound equals independently verified complete legal transport witness upper bound.',cores=[[list(c)for c in a]for a in sorted(cs)],seconds=time.monotonic()-tick)
+ # Refine the hitting-set optimum with the pinned complete finite oracle.
+ from nc1227_finite import decide
+ refinements=0
+ while time.monotonic()-tick<cap*.7 and refinements<1000:
+  legal,key,method=decide(obs,kind,hv,cap=min(.15,max(.01,cap*.7-(time.monotonic()-tick))))
+  if legal:
+   assert witness(obs,key,hv)
+   return rec|dict(status='OPTIMAL',k_min=lb,upper=lb,V=[list(c)for c in hv],key=key,optimal_V_count_capped=1,proof='Exact conflict MaxSAT lower bound and finite forest/CRT/orbit-packing legal witness.',finite_refinements=refinements,cores=[[list(c)for c in a]for a in sorted(cs)],seconds=time.monotonic()-tick)
+  if legal is None:break
+  # If all these retained target equations are contradictory, any legal
+  # deletion must remove at least one of their actual target cells.
+  core=tuple(sorted({c for row in obs for g,h,c in row if c not in set(hv)}));cs.add(core);refinements+=1
+  lb,hv=hitting(cs,pool)
+  if lb is None:return rec|dict(status='INFEASIBLE_POOL',lower=None,seconds=time.monotonic()-tick)
+  rec['lower']=lb
+  if V0 is not None and lb==len(V0):
+   return rec|dict(status='OPTIMAL',k_min=lb,upper=lb,V=[list(c)for c in V0],optimal_V_count_capped=1,proof='Exact refined MaxSAT lower bound equals known legal witness.',finite_refinements=refinements,cores=[[list(c)for c in a]for a in sorted(cs)],seconds=time.monotonic()-tick)
  m,x,params,v,split=cpmodel(obs,kind,pool,cs,rec['upper']);m.minimize(sum(v.values()))
  if known:
   inv={g:i for i,g in enumerate(known['key']['names'])}
-  for g,z in enumerate(x):m.add_hint(z,inv[g])
+  for g,z in enumerate(x):
+   if z is not None:m.add_hint(z,inv[g])
   for c,z in v.items():m.add_hint(z,int(c in set(map(tuple,known['V']))))
  error=m.validate();assert not error,error
  s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=max(.01,cap-(time.monotonic()-tick));s.parameters.random_seed=1227;s.parameters.cp_model_presolve=True

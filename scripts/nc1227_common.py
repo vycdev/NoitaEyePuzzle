@@ -28,7 +28,7 @@ VARIANTS={tuple(c)for v in SK['variants'].values()for c in v};POOLS={'P_ALL':TAR
 def pushed(n):assert subprocess.check_output(['git','show','origin/main:'+str((R/(n+'.json')).relative_to(ROOT))])==(R/(n+'.json')).read_bytes()
 def checkpoint(label,ledger=False):
  clock('checkpoint:'+label,True)
- paths=['results/nearcopy_1227_20261109','notes/NEARCOPY_20261109.md']+[str(p.relative_to(ROOT))for p in (ROOT/'scripts').glob('nc1227_*')]
+ paths=['.gitignore','results/nearcopy_1227_20261109','notes/NEARCOPY_20261109.md']+[str(p.relative_to(ROOT))for p in (ROOT/'scripts').glob('nc1227_*')]
  if ledger:paths+=['notes/IDEAS.md','README.md','data/research-map.json','research-map.html','notes/pending']
  paths=[p for p in paths if (ROOT/p).exists()or subprocess.run(['git','ls-files','--error-unmatch',p],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0]
  subprocess.run(['git','add','-A','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
