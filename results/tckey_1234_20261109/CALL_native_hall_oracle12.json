@@ -1,0 +1,55 @@
+{
+  "binary_at_launch": {
+    "bytes": 302360,
+    "path": "generated/tk1234/nativehall",
+    "sha256": "62783179d37d84254c295de843512342a62f4a78b4d92f121e263344406233e8"
+  },
+  "cap_seconds": 30,
+  "code": 0,
+  "input": {
+    "bytes": 504,
+    "path": "generated/tk1234/inputs/native_hall_oracle12.json",
+    "sha256": "90c9d15b02037121bfe50af1b7b4ae5c64ef28518c3e84bf932c51498a515cf4"
+  },
+  "keys": 1,
+  "output": {
+    "bytes": 1372,
+    "path": "generated/tk1234/outputs/native_hall_oracle12.json",
+    "sha256": "3fe90241f299a0cfd1d372a6c0dd63784dc14c5d1d143e32080c9b417b32842d"
+  },
+  "progress": {
+    "Knuth_samples": [],
+    "action_domain_size_scope": "Number of non-singleton action rows; no complete-action enumeration.",
+    "action_domain_sizes": [
+      0,
+      5
+    ],
+    "candidate_filters": 0,
+    "elapsed_seconds": 0.001175083,
+    "failures": 2,
+    "full_action_domains_enumerated": 0,
+    "horizon_scope": "Maximum physically replayed prefix under a search branch; not a certified full-packet solution or entailed root prefix.",
+    "instantiated_prefix_horizon_per_body": [
+      0,
+      0
+    ],
+    "maximum_search_depth": 2,
+    "nodes": 5,
+    "nodes_per_second": 4262.727224674712,
+    "nogoods": 3,
+    "peak_rss_bytes": 1998848,
+    "phase": "finished",
+    "propagation_checks": 17,
+    "support_projection_calls": 10
+  },
+  "public_source_recipe": null,
+  "seconds": 0.001453417,
+  "solver_code_at_launch": {
+    "bytes": 17137,
+    "path": "scripts/tk1234_nativehall.cpp",
+    "sha256": "20052166fdef1a726045543c159656fc925b02b8ef24df330a42ba79f14ec904"
+  },
+  "status": "SAT",
+  "tag": "native_hall_oracle12",
+  "wall_seconds": 0.27806908392813057
+}

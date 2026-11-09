@@ -10,7 +10,23 @@ def resource():
         if e['action']=='launch':assert key not in active;active[key]=e
         else:assert key in active;del active[key]
         peak=max(peak,len(active));last=now
-    dump('RESOURCE_AUDIT1234',dict(utc=utc(),tracked_solver_launches=sum(e['action']=='launch' for e in events),tracked_solver_reaps=sum(e['action']=='reaped' for e in events),unreaped=[dict(tag=t,pid=p) for t,p in active],peak_registered_solver_children=peak,registered_over_two_seconds=seconds,intervals=intervals,scope='Launch-to-reap intervals conservatively include already-exited children awaiting the controller poll. No unrelated process or operating-system power/event log is read.',qualification='A local naming-oracle helper crossed the automaticStage2pilot-to-two-case transition. This violated the two-worker target briefly; the exact intervals are retained. No further numerical helpers run alongsideStage2. A prior metadata map/test helper also overlapped two children; its duration was not instrumented. No gate or Eye result receives credit.'))
+    replay_overlaps=[];replay_seconds=0
+    if (R/'INPUT_REPRODUCTION1234.json').exists():
+        replay=read(R/'INPUT_REPRODUCTION1234.json');clocks=[json.loads(s) for s in (R/'CLOCK1234.jsonl').read_text().splitlines()];begin=dt.datetime.fromisoformat(replay.get('started') or next(e['utc'] for e in clocks if e['stage']=='public_input_reproduction'));end=dt.datetime.fromisoformat(replay['utc'])
+        # Replay was an in-process numerical helper, not a registered solver
+        # child; intersect its recorded lifetime with two-child intervals.
+        live={};prior=None
+        for e in events:
+            now=dt.datetime.fromisoformat(e['utc'])
+            if prior is not None and len(live)>=2:
+                lo=max(begin,prior);hi=min(end,now)
+                if hi>lo:
+                    span=(hi-lo).total_seconds();replay_seconds+=span;replay_overlaps.append(dict(start=lo.isoformat(),end=hi.isoformat(),seconds=span,solver_tags=[t for t,p in live]))
+            key=(e['tag'],e['pid'])
+            if e['action']=='launch':live[key]=e
+            else:live.pop(key,None)
+            prior=now
+    dump('RESOURCE_AUDIT1234',dict(utc=utc(),tracked_solver_launches=sum(e['action']=='launch' for e in events),tracked_solver_reaps=sum(e['action']=='reaped' for e in events),unreaped=[dict(tag=t,pid=p) for t,p in active],peak_registered_solver_children=peak,registered_over_two_seconds=seconds,intervals=intervals,input_replay_overlap_seconds=replay_seconds,input_replay_overlap_intervals=replay_overlaps,scope='Launch-to-reap intervals conservatively include already-exited children awaiting the controller poll. Replay lifetime uses only this task’s clock and replay receipt. No unrelated process or operating-system power/event log is read.',qualification='A local naming-oracle helper crossed the automaticStage2pilot-to-two-case transition. Later the input-replay helper overlapped two fresh pilots. These violate the two-worker target; exact conservative intervals are retained. The sandbox denied an attempted stop of the own Hall pilot; it completed at its original cap with no key. A prior metadata map/test helper also overlapped two children; its duration was not instrumented. After those controllers finished, all numerical phases use one exclusive repository-local dispatch lock and at most two workers within each phase. No gate or Eye result receives credit.'))
     assert not active,'TASK_OWNED_SOLVER_CHILDREN_STILL_ACTIVE'
 def pins():
     f=read(R/'PINS1234.json');rows=[]

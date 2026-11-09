@@ -22,7 +22,7 @@ def infer(tag,row):
         shift=10000 if m[1]=='stage2' else 0;i=('EN','FI').index(m[3]);return m[3],1234004000000+shift+(200 if m[2]=='realizable_unrelated' else 0)+i,'panel',m[2]=='realizable_unrelated'
     return None
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--destination',required=True);args=parser.parse_args();dest=(ROOT/args.destination).resolve();assert dest.is_relative_to(G.resolve()) and not dest.exists();dest.mkdir(parents=True);os.environ['TK1234_REPRODUCING']='1';clock('public_input_reproduction',True);rows=[];skipped=[]
+    parser=argparse.ArgumentParser();parser.add_argument('--destination',required=True);parser.add_argument('--receipt',default='INPUT_REPRODUCTION1234');args=parser.parse_args();dest=(ROOT/args.destination).resolve();assert dest.is_relative_to(G.resolve()) and not dest.exists();dest.mkdir(parents=True);os.environ['TK1234_REPRODUCING']='1';started=utc();clock('public_input_reproduction',True);rows=[];skipped=[]
     for rp in sorted(R.glob('CALL_*.json')):
         row=read(rp);tag=row['tag'];recipe=infer(tag,row)
         if recipe is None:skipped.append(tag);continue
@@ -54,6 +54,6 @@ def main():
                     if x is not None:counts[y][(3*x+t)%83]+=1
             p['q_order']=[sorted(range(83),key=lambda s:(-count[s],s)) for count in counts]
         out=dest/(tag+'.json');write(out,p);actual=pin(out);assert actual['sha256']==row['input']['sha256'] and actual['bytes']==row['input']['bytes'],(tag,actual,row['input']);rows.append(dict(tag=tag,seed=seed,language=lang,input_sha256=actual['sha256']))
-    dump('INPUT_REPRODUCTION1234',dict(utc=utc(),status='PASS',full_size_inputs=len(rows),rows=rows,skipped_small_model_or_unmapped=skipped,no_solver_calls=True,no_original_answer_files_read=True,Eye_reads=0,destination=str(dest.relative_to(ROOT))))
+    dump(args.receipt,dict(utc=utc(),started=started,status='PASS',full_size_inputs=len(rows),rows=rows,skipped_small_model_or_unmapped=skipped,no_solver_calls=True,no_original_answer_files_read=True,Eye_reads=0,destination=str(dest.relative_to(ROOT))))
     print('PASS',len(rows),'full-size regenerated inputs; no original answers or Eye reads; no solver calls.',flush=True)
 if __name__=='__main__':main()
