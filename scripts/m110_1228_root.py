@@ -58,7 +58,7 @@ def root(d,ct,source_ties=True,all_keys=False):
 def load_packets():
     out=[];meta=read(R/'PINS1228.json')
     for name,p in [('Eye',meta['Eye_metadata_only'])]+[(f'parent{i}',p) for i,p in enumerate(meta['parents_metadata_only'])]:
-        pp=Path(p['path']);assert pin(pp)==p
+        pp=Path(p['path']);actual=pin(pp);assert all(actual[k]==p[k] for k in ('bytes','sha256'))
         x=read(pp);ct=x.get('ct',x.get('ciphertext'));assert list(map(len,ct))==L
         out.append((name,ct))
     return out
