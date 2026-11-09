@@ -1,0 +1,32 @@
+{
+  "accepted": false,
+  "expected_finish_if_accepted_now": "2026-11-10T22:03:21.126481+00:00",
+  "free_bytes_at_request": 17489920000,
+  "freeze": {
+    "bytes": 8838,
+    "path": "results/cribjob2_1220_20261109/FREEZE_JOB1220.json",
+    "sha256": "b01fa259deb402cb7dc1714b0e0a1dff5587df7c12b20e09983e199ce5332edb"
+  },
+  "maximum_hours": 44,
+  "request": {
+    "bytes": 423,
+    "path": "results/longjob/generated/REQUEST.json",
+    "sha256": "eca2b09253933b38b74295fcc35870ea3bbb1d842e530c6b309f407b268f5889"
+  },
+  "request_body": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cj1220_job.py",
+      "--resume"
+    ],
+    "max_hours": 44,
+    "name": "cribmenu_job_1220",
+    "purpose": "Frozen powered M1-6C12 BANK1193 prefix with equal paired decoys and8structuralparents on first64entries; exact physical reencryption+A27v3 for candidates, complete-prefix MENU_EXCESS only, caps UNKNOWN.",
+    "step": 1220,
+    "workers": 1
+  },
+  "request_utc": "2026-11-09T06:05:51.126481+00:00",
+  "status": "REQUESTED_AWAITING_ACCEPTANCE",
+  "submitted": true
+}
