@@ -27178,3 +27178,12 @@ Report: [MARATHON107](../MARATHON107_20261108.md). Compact receipts: results/mar
 |1212 synthetic tail|1|Fresh expanded-alphabet and six-state practice packets test search power separately from the frozen Eye verdict.|A30 S2/R on EN, FI and a structural null, then two M1-6 S2 plants; 1800s caps, fresh reserved books/seeds.|COMPLETE; call statuses ['CAPPED', 'CAPPED', 'CAPPED', 'CAPPED', 'CAPPED', 'CAPPED', 'CAPPED', 'CAPPED']; no gate credit or Eye regrading.|[Tail](../results/carrygate_1212_20261108/TAIL1212.json).|
 |1212 prior-result map|1|Accurately scoped prior AF/PROUHET13 verdicts aid host comparison.|Read-only m1family1200 RESULT plus PFXSPLIT1209 note; no Eye bytes.|Four m1family and two prefix-clock Eye UNSAT entries; parents UNSAT too, little Eye-specific contrast.|[Receipt](../results/carrygate_1212_20261108/LEDGER_PRIOR1212.json).|
 <!-- END_ROWS_STEP1212 -->
+
+
+| Tier | Step | Direction | Result | Evidence |
+|---|---|---|---|---|
+| 1 | 1210 | Collect m1family1200 |15 SAT gate returns/15405 raw cells re-encrypt;3 gates4/4, KEYROW12 marginal3/4;16 nulls,4 Eye,16 parents UNSAT; no readable Eye text|notes/M1RED_20261108.md; results/m1red_1210_20261108/JOBCOLLECT1210.json|
+| 1 | 1210 | Scheduling-only BASEPRE submission |basepre_job_1210 resumed,1worker,44h, deadline2026-11-10T20:18:07+00:00;12callsadopted,noRrepeats;2x17-call kill/resume testsPASS; sandboxGitblock repaired by source-clone publication and worker read-only checks; BEATTY17gate4/4, EyeUNSAT270.165s and4parentsUNSAT; STERN17gate running|results/m1red_1210_20261108/FREEZE_JOB1210.json; REQUEST1210.json; JOBWATCH1210.json|
+| 1 | 1210 | Clean-room M1-3 re-proof |X controls12 reduced/6cross49,3full/3081cells,3UNSATfaults,12mutants,reflectionPASS; EN R CAPPED1800.06s; FI+4parentsNOT_RUN_TIME; EyeNOT_ADMITTED0s, no actual bytes; CNF12reducedPASS; base parameterization4full/4108cells; X supplied-affine unknown offsets/names/tau4/4exact; no new exclusion|results/m1red_1210_20261108/CONTROLS1210.json; PILOT1210.json; EYE1210.json; TAIL1210.json; PROJECTION1210.json; OFFSET_PROBE1210.json; FINISH1210.json|
+
+The finished job independently regrades as three4/4gates and marginal KEYROW12 at3/4, and the one-worker BASEPRE follow-up is accepted with BEATTY17 Eye and four parents UNSAT. The new inverse-glyph engine passes its finite and full-key controls but lacks frozen R power, so Eye re-proof stays unadmitted while synthetic fixed-component recovery exposes the full-menu search bottleneck.
