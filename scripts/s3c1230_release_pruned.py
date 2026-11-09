@@ -27,22 +27,22 @@ def solve_pruned(spec,cap):
   if time.monotonic()-tick>=cap:return done('UNKNOWN',0)
   rr,dd=key_s3(d,k,spec['ct'],ES,True);zeros.append(dict(key=k,**rr));base.append((k,rr,dd))
  zero_rejected=all(r['status']=='REJECTS'for k,r,dd in base)
- global_lb=1 if zero_rejected else 0;complete=True
+ global_lb=1 if zero_rejected else 0;complete=True;key_lb={k:(1 if rr['status']=='REJECTS'else 0)for k,rr,dd in base}
  for k,rr,dd in base:
   if time.monotonic()-tick>=cap:complete=False;break
   candidates=None;domains={}
   if rr['status']=='REJECTS':
    cc=support(rr,spec['ct'],pool)
-   if not cc:attempts.append(dict(key=k,status='ROOT_IMPOSSIBLE_EVEN_ONE_RELEASE',support=[]));continue
+   if not cc:key_lb[k]=2;attempts.append(dict(key=k,status='ROOT_IMPOSSIBLE_EVEN_ONE_RELEASE',support=[]));continue
    candidates=[];local_complete=True
    for c in sorted(cc):
     if time.monotonic()-tick>=cap:complete=False;local_complete=False;break
     r,dom=key_s3(d,k,spec['ct'],retained(c),False)
     if r['status']=='SURVIVES':candidates.append(c);domains[c]=dom
    if not local_complete:break
-   if not candidates:attempts.append(dict(key=k,status='ALL_ONE_CELL_ROOTS_REJECT',support=sorted(cc)));continue
+   if not candidates:key_lb[k]=2;attempts.append(dict(key=k,status='ALL_ONE_CELL_ROOTS_REJECT',support=sorted(cc)));continue
   built,br=construct_release(spec,k)
-  if built is None:attempts.append(dict(key=k,status='BASE_ROOT_UNSAT'));continue
+  if built is None:key_lb[k]=2;attempts.append(dict(key=k,status='BASE_ROOT_UNSAT'));continue
   m,xs,aa,v=built
   if candidates is not None:
    m.add(sum(v[c]for c in candidates)==1)
@@ -56,13 +56,17 @@ def solve_pruned(spec,cap):
   remaining=cap-(time.monotonic()-tick)
   if remaining<=.02:complete=False;break
   s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.random_seed=1230;s.parameters.max_time_in_seconds=remaining/max(1,len(base)-len(attempts));st=s.solve(m);attempts.append(dict(key=k,status=s.status_name(st),candidate_cells=candidates,seconds=s.wall_time,lower=math.ceil(s.best_objective_bound-1e-6),branches=s.num_branches,conflicts=s.num_conflicts))
+  key_lb[k]=2 if st==cp_model.INFEASIBLE else max(key_lb[k],math.ceil(s.best_objective_bound-1e-6))
   if st in (cp_model.FEASIBLE,cp_model.OPTIMAL):
    inv=[s.value(x)for x in xs];sigma=[inv.index(x)for x in range(83)];pt=[[s.value(a)for a in row]for row in aa];V=sorted(c for c,z in v.items()if s.value(z));assert valid_ties(pt,V)and encode(d,k,sigma,pt)==spec['ct'];w=dict(key=k,sigma=sigma,plaintext=pt,V=V,cost=len(V),exact_reencryption=True)
    if best is None or w['cost']<best['cost']:best=w
    if not V:return done('OPTIMAL',0,0,0)
    if zero_rejected:return done('OPTIMAL',1,1,1)
   if st not in (cp_model.OPTIMAL,cp_model.INFEASIBLE):complete=False
- if best:return done('UNKNOWN',global_lb,best['cost'])
+ if best:
+  lb=min(key_lb.values())
+  if lb==best['cost']:return done('OPTIMAL',lb,best['cost'],best['cost'])
+  return done('UNKNOWN',lb,best['cost'])
  if complete:return done('NO_SOLUTION_AT_COST_CAP',2)
  return done('UNKNOWN',global_lb)
 if __name__=='__main__':write(sys.argv[2],solve_pruned(read(sys.argv[1]),float(sys.argv[3])))

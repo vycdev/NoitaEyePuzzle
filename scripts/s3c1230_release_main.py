@@ -11,7 +11,7 @@ def run_main():
    for j in range(100):
     lang=('EN','FI')[j%2]
     for count in [0,1,2,4]:
-     seed=1230009000000+d['index']*10000+(1000 if pool=='P_ALL'else0)+j*4+[0,1,2,4].index(count);spec,a=release_plant(d,lang,seed,count,pool);tag='release_main_'+d['name']+'_'+pool+'_'+str(j)+'_'+str(count);write(G/'answers'/(tag+'.json'),a)
+     seed=1230009000000+d['index']*10000+(1000 if pool=='P_ALL'else 0)+j*4+[0,1,2,4].index(count);spec,a=release_plant(d,lang,seed,count,pool);tag='release_main_'+d['name']+'_'+pool+'_'+str(j)+'_'+str(count);write(G/'answers'/(tag+'.json'),a)
      if count==0:assert valid_ties(a['plaintext'],[])and physical(d,a['key'],a['sigma'],a['plaintext'])==spec['ct'];zero.append(dict(tag=tag,language=lang,k_min=0));continue
      spec['max_cost']=count;spec['oracle_one']=count==1;entries.append((tag,spec,60));answers[tag]=pin(G/'answers'/(tag+'.json'))
  dump('RELEASE_MAIN_INPUT_SEAL1230',dict(utc=utc(),zeros=zero,answers=answers));outs=wave(entries,'release_main_validation','s3c1230_release_dispatch.py',cutoff=end);dump('RELEASE_MAIN_OUTPUT_SEAL1230',dict(utc=utc(),outputs={t:pin(G/'outputs'/(t+'.json'))for t in outs},sealed_before_answers=True));cases=[]

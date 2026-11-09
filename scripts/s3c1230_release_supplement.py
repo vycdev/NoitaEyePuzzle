@@ -8,11 +8,18 @@ def freeze():
  checkpoint('RELEASE_ROOT_FREEZE1230 fresh exact-core pilot and tiny enumeration')
 
 def supplement():
- f=read(R/'RELEASE_ROOT_FREEZE1230.json');pushed('RELEASE_ROOT_FREEZE1230');end=min(CUTOFF,dt.datetime.fromisoformat(f['stage_end']));clock('release_root_supplement',True)
+ name='RELEASE_ROOT_FREEZE_V2_1230'if(R/'RELEASE_ROOT_FREEZE_V2_1230.json').exists()else'RELEASE_ROOT_FREEZE1230'
+ f=read(R/(name+'.json'));pushed(name);end=min(CUTOFF,dt.datetime.fromisoformat(f['stage_end']));clock('release_root_supplement',True)
  if (end-dt.datetime.now(dt.timezone.utc)).total_seconds()<75:
   dump('RELEASE_ROOT_PILOT1230',dict(utc=utc(),status='UNRUN_STAGE_TIME_LIMIT',rows=[],main_panel_authorized=[]));return
  from s3c1230_tiny import run_tiny
  run_tiny()
+ from s3c1230_release_pruned import solve_pruned
+ units=[]
+ for d in f['laws']:
+  for n in [0,1]:
+   spec,a=release_plant(d,'EN',1230000980000+d['index']*10+n,n,'P_ALL');spec.update(keys=[a['key']],sigma=a['sigma'],max_cost=1);o=solve_pruned(spec,60);assert o.get('k_min')==n,(d['name'],n,o);assert set(map(tuple,o['witness']['V']))==set(map(tuple,a['V']));assert physical(d,o['witness']['key'],o['witness']['sigma'],o['witness']['plaintext'])==spec['ct'];units.append(dict(name=d['name'],count=n,k_min=o['k_min'],seconds=o['seconds']))
+ dump('RELEASE_ROOT_SUPPLIEDKEY_CHECK1230',dict(utc=utc(),status='PASS',rows=units,owner_gate_credit=False))
  entries=[];zero=[]
  for d in f['laws']:
   for j in range(20):
