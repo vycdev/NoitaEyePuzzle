@@ -7,6 +7,21 @@ def stopping(signum,frame):
     global STOP
     STOP=True
 
+def verify_frozen_input_hashes():
+    """Hash-only preflight of this pushed job; no packet parse or puzzle fit."""
+    setup();clock('stage4_frozen_transport_input_hash_preflight')
+    f=read(R/'FREEZE_TRANSPORT1235.json');proof=read(R/'TRANSPORT_PUSH1235.json')
+    assert proof['freeze']==pin(R/'FREEZE_TRANSPORT1235.json')and proof['pushed_before_request']
+    for e in f['pins']:assert pin(ROOT/e['path'])==e,('FROZEN_DRIFT',e['path'])
+    assert pin(ROOT/f['gate']['path'])==f['gate']and read(ROOT/f['gate']['path'])['status']=='PASS'
+    col=read(R/'JOBCOLLECT1235.json');assert col['status']=='COLLECTED'and not col['verified_real_SAT']
+    rows=[]
+    for j in f['calls']:
+        expected=j['source'];actual=pin(Path(expected['path']));assert actual==expected,('FROZEN_INPUT_HASH_MISMATCH',j['id'])
+        rows.append(dict(id=j['id'],source=actual,matched_frozen_SHA256_and_bytes=True))
+    dump('TRANSPORT_INPUT_HASHES1235',dict(utc=utc(),status='PASS',freeze=pin(R/'FREEZE_TRANSPORT1235.json'),frozen_job_program=pin(Path(__file__)),rows=rows,payload_parses=0,puzzle_fits=0,scope='Hash-only mode of the pushed frozen program selected for submission; exact allowlisted lane2 files read-only. No packet parsing, plaintext inspection, score or decoder run. Actual parsing/fitting remains restricted to the accepted jobcopy.'))
+    checkpoint('stage4 frozenjob hashonly preflight all7exact input commitments')
+
 def independent(spec,o,base):
     from cr1235_transport import atlas_for,replay
     d=spec['host'];assert o['key']in d['orientation_keys']and sorted(o['sigma'])==list(range(83))
@@ -97,4 +112,6 @@ def main():
         if child is not None and child.poll()is None:child.kill();child.wait()
         if STOP:save('STOPPED')
 
-if __name__=='__main__':sys.exit(main())
+if __name__=='__main__':
+    if '--verify-frozen-inputs'in sys.argv:verify_frozen_input_hashes()
+    else:sys.exit(main())
