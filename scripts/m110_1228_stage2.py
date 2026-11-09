@@ -73,8 +73,11 @@ def physical_witness(d,cap=60):
         badmask=sum((a==b)!=want for a,b,want in zip(ct[0][:49],ct[1][:49],MASK))
         score=bad+4*(83-m['labels'])+10*badfork+5*badmask+8*(18-m['isomorphs'])+8*(18-actual)+sum(max(0,x-35) for x in collections.Counter(sum(ct,[])).values())
         return score,pt,ct,m|dict(actual_S3_isomorphs=actual)
-    cur=evaluate();best=cur[0];steps=0
+    cur=evaluate();best=cur[0];steps=0;last_disk=tick
     while time.monotonic()-tick<cap:
+        if time.monotonic()-last_disk>=30:
+            assert disk('physical_running:'+d['name'],False)>=3*1024**3,'BELOW_3_GiB'
+            last_disk=time.monotonic()
         if cur[0]==0:
             assert replay(d,k,sig,cur[1])==cur[2]
             p=G/f'answers/physical_{d["name"]}.json';write(p,dict(plaintext=cur[1],ciphertext=cur[2],key=k,sigma=sig))
@@ -85,7 +88,7 @@ def physical_witness(d,cap=60):
         best=min(best,cur[0]);steps+=1
     return dict(status='UNKNOWN_CONSTRUCTION_CAP',seconds=time.monotonic()-tick,steps=steps,best_score=best,current_metrics=cur[3],family_exclusion=False)
 def main():
-    setup();start=clock('stage2_start');pushed('MARATHON1228');pushed('ROOT_FREEZE1228');disk('stage2_start')
+    setup();clock('stage2_start');start=min(x['charged_awake_seconds'] for x in (json.loads(s) for s in (R/'CLOCK1228.jsonl').read_text().splitlines()) if x['stage']=='stage2_start');pushed('MARATHON1228');pushed('ROOT_FREEZE1228');disk('stage2_start')
     packets=load_packets();physical_layout(packets[0][1]);verify_parents(packets);ds=designs();ads=[];roots=[]
     for i,d in enumerate(ds):
         clock('admission:'+d['name']);disk('admission:'+d['name']);rec=dict(name=d['name'],languages={})
