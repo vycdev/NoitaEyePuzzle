@@ -1,0 +1,227 @@
+{
+  "caps": {
+    "actions_supplied": 60,
+    "naming_supplied": 960,
+    "plaintext_supplied": 960
+  },
+  "code": [
+    {
+      "bytes": 2823,
+      "path": "scripts/tk1231_components.py",
+      "sha256": "8d9d2ba43fa3604763e867ab7d69e69feb732f2ee4b264b78cfe4b4e4561eb78"
+    },
+    {
+      "bytes": 18306,
+      "path": "scripts/tk1231_decoder.py",
+      "sha256": "83037837677478d7632f97d075bb7064a1bab9ca310fe651fdadb6240e0a6aa6"
+    }
+  ],
+  "languages": [
+    "EN",
+    "FI"
+  ],
+  "panels": [
+    "actions_supplied",
+    "naming_supplied",
+    "plaintext_supplied"
+  ],
+  "purpose": "Use the main decoder stage to distinguish action search, naming search and full known-plaintext feasibility after the ciphertext-only pilot wall. No Eye or parent byte.",
+  "releases": [
+    [
+      7,
+      97
+    ],
+    [
+      8,
+      95
+    ]
+  ],
+  "seed_base": 4231304000,
+  "selection": "First complete legal key; all outputs sealed before answers read; exact physical/pull replay. Synthetic diagnostic only, no gate credit, no original pilot regrading.",
+  "skeleton": "skel16_two_releases",
+  "source": {
+    "bytes": 3059,
+    "path": "results/tknear2_1231_20261109/SOURCES1231.json",
+    "sha256": "0edef6289c4b9da2c247fe80ca951882d1ed97c391c211df71a3cc134815b0f2"
+  },
+  "utc": "2026-11-09T17:09:32.535354+00:00",
+  "windows": [
+    {
+      "clause": 0,
+      "end": 77,
+      "i": 0,
+      "j": 2,
+      "length": 25,
+      "offset": 12,
+      "other_end": 89,
+      "other_start": 64,
+      "start": 52
+    },
+    {
+      "clause": 1,
+      "end": 86,
+      "i": 1,
+      "j": 2,
+      "length": 25,
+      "offset": -25,
+      "other_end": 61,
+      "other_start": 36,
+      "start": 61
+    },
+    {
+      "clause": 2,
+      "end": 56,
+      "i": 1,
+      "j": 2,
+      "length": 28,
+      "offset": 5,
+      "other_end": 61,
+      "other_start": 33,
+      "start": 28
+    },
+    {
+      "clause": 3,
+      "end": 86,
+      "i": 1,
+      "j": 2,
+      "length": 27,
+      "offset": 10,
+      "other_end": 96,
+      "other_start": 69,
+      "start": 59
+    },
+    {
+      "clause": 4,
+      "end": 56,
+      "i": 1,
+      "j": 2,
+      "length": 25,
+      "offset": 40,
+      "other_end": 96,
+      "other_start": 71,
+      "start": 31
+    },
+    {
+      "clause": 5,
+      "end": 90,
+      "i": 4,
+      "j": 6,
+      "length": 28,
+      "offset": 9,
+      "other_end": 99,
+      "other_start": 71,
+      "start": 62
+    },
+    {
+      "clause": 6,
+      "end": 90,
+      "i": 4,
+      "j": 7,
+      "length": 28,
+      "offset": 12,
+      "other_end": 102,
+      "other_start": 74,
+      "start": 62
+    },
+    {
+      "clause": 7,
+      "end": 90,
+      "i": 4,
+      "j": 8,
+      "length": 28,
+      "offset": 10,
+      "other_end": 100,
+      "other_start": 72,
+      "start": 62
+    },
+    {
+      "clause": 8,
+      "end": 101,
+      "i": 6,
+      "j": 7,
+      "length": 34,
+      "offset": 3,
+      "other_end": 104,
+      "other_start": 70,
+      "start": 67
+    },
+    {
+      "clause": 9,
+      "end": 107,
+      "i": 6,
+      "j": 7,
+      "length": 26,
+      "offset": 3,
+      "other_end": 110,
+      "other_start": 84,
+      "start": 81
+    },
+    {
+      "clause": 12,
+      "end": 98,
+      "i": 6,
+      "j": 8,
+      "length": 28,
+      "offset": 1,
+      "other_end": 99,
+      "other_start": 71,
+      "start": 70
+    },
+    {
+      "clause": 13,
+      "end": 99,
+      "i": 6,
+      "j": 8,
+      "length": 28,
+      "offset": 1,
+      "other_end": 100,
+      "other_start": 72,
+      "start": 71
+    },
+    {
+      "clause": 14,
+      "end": 100,
+      "i": 7,
+      "j": 8,
+      "length": 33,
+      "offset": -2,
+      "other_end": 98,
+      "other_start": 65,
+      "start": 67
+    },
+    {
+      "clause": 15,
+      "end": 101,
+      "i": 7,
+      "j": 8,
+      "length": 28,
+      "offset": -2,
+      "other_end": 99,
+      "other_start": 71,
+      "start": 73
+    },
+    {
+      "clause": 16,
+      "end": 102,
+      "i": 7,
+      "j": 8,
+      "length": 28,
+      "offset": -2,
+      "other_end": 100,
+      "other_start": 72,
+      "start": 74
+    },
+    {
+      "clause": 17,
+      "end": 66,
+      "i": 7,
+      "j": 8,
+      "length": 33,
+      "offset": -1,
+      "other_end": 65,
+      "other_start": 32,
+      "start": 33
+    }
+  ],
+  "workers": 2
+}
