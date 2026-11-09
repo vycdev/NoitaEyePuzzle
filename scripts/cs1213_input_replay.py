@@ -30,6 +30,6 @@ def main():
    ip=G/f'inputs/{tag}.json'
    if not ip.exists():continue
    spec=read(ip);assert spec['ct']==ct and spec['config']==f['model'];actual_sources.append(dict(tag=tag,all1027cells_match_frozen_source=True))
-  assert all(pin(ROOT[x['path']])==x for x in f['code'])
+  assert all(pin(ROOT/x['path'])==x for x in f['code'])
  dump('INPUT_REPLAY1213',dict(actual_packet_source_checks=actual_sources,utc=utc(),status='PASS',rows=out,method='Independent token parser, not serialize/modeltext. Compares cap, framing, state tables, allAF/offsetmenus, completeciphertext andcrib, naming/key/tau flags andvalues, andthepublicdetentlawID; rejects trailingtokens. No search, fitting, projection or new actual-input call.'))
 if __name__=='__main__':main()
