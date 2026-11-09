@@ -122,17 +122,19 @@ def run():
     dump('D83_NULLS1231',dict(rows=nn,quantiles=qs));checkpoint('stage4c dihedral null distributions')
 def freeze_actual():
     clock('stage4c_actual_freeze',True)
-    dump('D83_ACTUAL_FREEZE1231',dict(utc=utc(),model=pin(R/'D83_FREEZE1231.json'),pilot=pin(R/'D83_PILOT1231.json'),power=read(R/'D83_PILOT1231.json')['powers'],nulls=pin(R/'D83_NULLS1231.json'),Eye=read(R/'PINS1231.json')['Eye_metadata_only'],cap=300,call='One exact<=6structural decision perpool; bounds and scalar legal witness replay; label onlyifpowered. No plaintext or decode.'))
+    dump('D83_ACTUAL_FREEZE1231',dict(utc=utc(),model=pin(R/'D83_FREEZE1231.json'),pilot=pin(R/'D83_PILOT1231.json'),power=read(R/'D83_PILOT1231.json')['powers'],nulls=pin(R/'D83_NULLS1231.json'),Eye=read(R/'PINS1231.json')['Eye_metadata_only'],cap=300,workers=2,call='One exact<=6structural decision perpool; bounds and scalar legal witness replay; label onlyifpowered. No plaintext or decode.'))
     checkpoint('stage4c dihedral six-cell Eye freeze')
+def actual_job(job):
+    pool,obs,power=job;clock('D83Eye:'+pool,True)
+    if (DEADLINE-dt.timedelta(minutes=20)-dt.datetime.now(dt.timezone.utc)).total_seconds()<320:return dict(pool=pool,status='NOT_RUN_TIME_LIMIT',powered=False)
+    r=solve_d(obs,pool,300,decision6=True);write(G/f'outputs/d83_Eye_{pool}.json',r)
+    if r['status']=='INFEASIBLE_POOL':r['at_most6_refuted']=True
+    if r.get('key'):assert witness(obs,r['key'],r['V'])
+    row={k:r.get(k) for k in ['status','lower','upper','k_min','V','seconds','at_most6_refuted','at_most6_feasible']};row.update(pool=pool,powered=power,label='AT_MOST6_REFUTED' if power and r.get('at_most6_refuted') else None);return row
 def actual():
+    from concurrent.futures import ThreadPoolExecutor
     pushed('D83_ACTUAL_FREEZE1231');clock('stage4c_actual',True);f=read(R/'D83_ACTUAL_FREEZE1231.json');meta=f['Eye'];p=Path(meta['path']);p=p if p.is_absolute() else ROOT/p;assert pin(p)==meta;packet=read(p);ct=packet.get('ciphertext',packet.get('ct'));obs=obs_ct(ct);rows=[]
-    for pool in POOLS:
-        clock('D83Eye:'+pool,True)
-        if (DEADLINE-dt.timedelta(minutes=20)-dt.datetime.now(dt.timezone.utc)).total_seconds()<320:
-            rows.append(dict(pool=pool,status='NOT_RUN_TIME_LIMIT',powered=False));continue
-        r=solve_d(obs,pool,300,decision6=True);write(G/f'outputs/d83_Eye_{pool}.json',r)
-        if r['status']=='INFEASIBLE_POOL':r['at_most6_refuted']=True
-        if r.get('key'):assert witness(obs,r['key'],r['V'])
-        power=next(p for p in f['power'] if p['pool']==pool)['POWERED'];row={k:r.get(k) for k in ['status','lower','upper','k_min','V','seconds','at_most6_refuted']};row.update(pool=pool,powered=power,label='AT_MOST6_REFUTED' if power and r.get('at_most6_refuted') else None);rows.append(row);print(row,flush=True)
+    with ThreadPoolExecutor(max_workers=2) as ex:
+      for row in ex.map(actual_job,[(pool,obs,next(p for p in f['power'] if p['pool']==pool)['POWERED']) for pool in POOLS]):rows.append(row);print(row,flush=True)
     dump('D83_ACTUAL1231',dict(rows=rows));checkpoint('stage4c static dihedral six-cell bounds')
 if __name__=='__main__':globals()[sys.argv[1]]()
