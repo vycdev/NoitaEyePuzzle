@@ -1,0 +1,8 @@
+|Date / Tier / Step|Puzzle question|Result|Evidence|
+|---|---|---|---|
+|2026-11-09 / Tier 1 /1232 INVENTORY|Which old gated Eye exclusions actually impose copy equalities?|NOTHING for reopening: 14 eligible protocols, 0 copy-implicated: all already allow arbitrary repeated-passage plaintext; scoped UNSATs stand.0 new pilots/gates/Eye R.|notes/COPYFREE_20261109.md; INVENTORY1232|
+|2026-11-09 / Tier 1 /1232 ROOT|Do seven admission-failed MARATHON110 roots survive without S3 copies?|UNCLEAR for cipher: 7/7 Eye+ 56/56 parent roots survive; 350/350 fresh true-key controls and 42 exact native/Python comparisons pass. Necessary relaxation only; prior copy-statistic admission failures retained.|ROOTFREEZE1232; COPYFREE_ROOTS1232; ROOT_CONTROLS1232|
+|2026-11-09 / Tier 1 /1232 ADDBACK|Which copy windows restore those necessary contradictions?|NOTHING for Eye specificity: 1251 addback predicates; 0+ 1 rejects all 7 Eye designs; window 1 alone rejects 3, remaining 4 need 2 windows. All 56 parents have a single-window rejection.0 readable Eye texts.|ADDBACK1232; ADDBACK_SUMMARY1232|
+|2026-11-09 / Tier 1 /1232 JOB|Collect the crib-menu job and rank pending work without submission.|UNCLEAR: NOT_COLLECTED_RUNNING_JOB; queue preserves 6 PASS-gated 1226 comparison calls and 7 incomplete gate protocols; 1231 protected andnew 2179 unidentified; no job submitted.|JOBCOLLECT1232; JOBCOLLECT_FREEZE1232; JOBQUEUE1232|
+
+The older decoders had already been tested without requiring repeated passages to match, while seven additional early checks stopped failing once that requirement was removed. No readable Eye text appeared, and the separate crib-menu job was still running at the collection cutoff.

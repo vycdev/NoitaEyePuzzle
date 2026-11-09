@@ -73,7 +73,9 @@ def report(final=False):
         for i in range(2, 6):
             pending[i]=re.sub(r'(\d)(?=[A-Za-z])', r'\1 ', pending[i])
             pending[i]=re.sub(r'(?<=[a-z:,;+])(\d)', r' \1', pending[i])
-        (ROOT/'notes/pending/step1232_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+        pending_path=ROOT/'notes/pending/step1232_IDEAS_ROWS.md'
+        pending_path.parent.mkdir(parents=True,exist_ok=True)
+        pending_path.write_text('\n'.join(pending)+'\n')
     return elapsed
 if __name__=='__main__':
     setup();report('--final'in sys.argv);checkpoint('final report pending rows and compact receipts'if '--final'in sys.argv else'checkpoint report queue and owned artifact manifest')
