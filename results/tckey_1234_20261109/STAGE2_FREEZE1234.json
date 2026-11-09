@@ -1,0 +1,65 @@
+{
+  "Eye_payload_reads": 0,
+  "cap": 90,
+  "engine": "native",
+  "engine_binary": {
+    "bytes": 282360,
+    "path": "generated/tk1234/frozen_stage2/native",
+    "sha256": "287bae57c97c18b311272ad40d94d3d3fd45bc500ef0abc3c7cd04e0076372c6"
+  },
+  "gate": "Nothing>=3/4 requires a new pushed3600-second same-settings4+4owner gate before any Eye byte. Opening12/24>=3/4 requires new pushed true-in-menu gate. Otherwise write unsubmittedREQUEST_DRAFT_1234; lane3alone owns job submission.",
+  "languages": [
+    "EN",
+    "EN",
+    "FI",
+    "FI"
+  ],
+  "model": {
+    "bytes": 5077,
+    "path": "scripts/tk1234_model.py",
+    "sha256": "e1dd1db4552ddca48cf61c85e24dc72cd1ded71d907a2c51e8a90dc655d713cf"
+  },
+  "panel_per_rung": 4,
+  "panel_seed_base": 1234003000000,
+  "pilot_per_rung": 1,
+  "pilot_seed_base": 1234003009000,
+  "release_cells": [
+    [
+      7,
+      97
+    ],
+    [
+      8,
+      95
+    ]
+  ],
+  "release_rule": "Never directly supply these cells; remove all incoming copy ties, retain outgoing ties and openings/masks. No enumeration of hand-chosen variant letters.",
+  "rungs": [
+    "100",
+    "50",
+    "25",
+    "opening24",
+    "opening12",
+    "nothing"
+  ],
+  "script": {
+    "bytes": 6721,
+    "path": "scripts/tk1234_stage2.py",
+    "sha256": "0b7bcb1796e1c51b6722ee593696a252237fc35cd4421da661504127a3595829"
+  },
+  "selection": "No engine recovered a full-size unknown-action key. Choose the low-memory exact row-support engine with full physical controls and all chart transports; no comparative recovery advantage is claimed.",
+  "source": {
+    "bytes": 16131,
+    "path": "generated/tk1234/frozen_stage2/tk1234_native.cpp",
+    "sha256": "7c14f87d6ccd42fead40941caf705aead2fecd41588e1eda5fd5901764c7ff3c"
+  },
+  "success": "At least3of4>=1007of1027correct with exact legal all-body re-encryption; every difference certified by a legal complete key that gives the same entire ciphertext. Outputs sealed before answer evaluation. No plaintext-unique model exception is bypassed: a valid different text itself demonstrates nonuniqueness.",
+  "support": {
+    "bytes": 2168,
+    "path": "generated/tk1234/frozen_stage2/tk1234_support.inc",
+    "sha256": "fda63377b8f2d8ac21a2dfacbd2a3fd44a57c1da940817a8195620f7ab1a1f8b"
+  },
+  "utc": "2026-11-09T21:12:21.041398+00:00",
+  "workers": 2,
+  "worst_case_call_budget": "6*(1pilot+4plants)*90+4nulls*90=3060seconds, below3600even before two-worker savings;540seconds reserved for construction/bookkeeping."
+}
