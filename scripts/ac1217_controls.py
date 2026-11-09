@@ -32,7 +32,7 @@ def controls(d):
  base=dict(host=d,ct=ct,keys=[key],sigma=sigma,ties=SK);pref='ctrl_'+d['name'];entries=[(pref+'_supplied',base,30),(pref+'_wrongcopy',base|dict(ties=SKELETON['WRONG_SHIFT_COPY']),30)]
  assert not ties_hold(pt,SKELETON['WRONG_SHIFT_COPY']),'FAULT_NOT_PROVED'
  crib=[[-1]*n for n in L];crib[0][0]=(pt[0][0]+1)%27;entries.append((pref+'_wrongletter',base|dict(crib=crib),30))
- mutant=[list(r)for r in ct];mutant[0][0]=sigma[atlas(d['index'],key,0)[82]];entries.append((pref+'_ciphermutant',base|dict(ct=mutant),30));entries.append((pref+'_statemutant',base|dict(root_state=1),30))
+ mutant=[list(r)for r in ct];mutant[0][0]=sigma[atlas(d['index'],key,0)[82]];entries.append((pref+'_ciphermutant',base|dict(ct=mutant),30));mutant_state=1 if d['law']=='CARRY'else next(s for s in range(d['states'])if context(d,s)!=context(d,0));entries.append((pref+'_statemutant',base|dict(root_state=mutant_state),30))
  contrasts=[]
  for j in range(4):
   lang='EN'if j<2 else'FI';bb=[x['book']for x in read(R/'SOURCES1217.json')['books']if x['language']==lang and x['role']=='contrast'][j%2];pp,prov=source_packet(lang,1217350000+d['index']*100+j,book=bb);kk,ss=draw(1217355000+d['index']*100+j,d);cc=encode(d,kk,ss,pp);assert ties_hold(pp,SK)and replay(d,kk,ss,pp)==cc
@@ -45,7 +45,7 @@ def controls(d):
    expectedpt=pt if tag.endswith('_supplied')else read(ROOT/contrasts[int(tag[-1])]['answer']['path'])['plaintext'];passed&=o['status']=='SAT'and o['plaintext']==expectedpt
   else:passed&=o['status']=='UNSAT'
   full.append(dict(tag=tag,status=o['status'],required=required,seconds=o['seconds'],correct=1027 if ispos and o['status']=='SAT'and o['plaintext']==expectedpt else None))
- result=dict(name=d['name'],status='PASS'if passed else'FAILED_CONTROL',reduced=receipts,full=full,contrasts=contrasts,supplied_cells=1027,wrongcopy_proved=True,wrongletter_proved=True,ciphertext_mutant='At BOS atlas slot82 lies outside all81 stencil slots; impossible even with any memory context under supplied naming/key.',state_mutant='Reset memory is changed from0 to1, with full key fixed. BOS source inverse has a different stencil context, so no legal letter can emit the same glyph.',engine=pin(ROOT/'scripts/ac1217_solver.cpp'),binary=pin(G/'solver'))
+ result=dict(name=d['name'],status='PASS'if passed else'FAILED_CONTROL',reduced=receipts,full=full,contrasts=contrasts,supplied_cells=1027,wrongcopy_proved=True,wrongletter_proved=True,ciphertext_mutant='At BOS atlas slot82 lies outside all81 stencil slots; impossible even with any memory context under supplied naming/key.',state_mutant='Reset memory is changed from0 to the first state with a different emitted context, with full key fixed. BOS source inverse has a different stencil context, so no legal letter can emit the same glyph.',engine=pin(ROOT/'scripts/ac1217_solver.cpp'),binary=pin(G/'solver'))
  dump('CONTROLS1217_'+d['name'],result);return result
 if __name__=='__main__':
  ds=read(R/'HYBRIDS1217.json')['hosts'];wanted=read(R/'ROOT1217.json')['retained']
