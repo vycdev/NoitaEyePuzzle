@@ -1,6 +1,12 @@
 """Compact puzzle report, owned manifest, lane-one ledger and final checks."""
 from ck1225_common import *
 NEXT='Derive an exact overlap invariant for the mixed-window public transport union, starting with the nearly identical maps of windows10–13.'
+def polish_report(text):
+    text=re.sub(r'(?<=[a-z])(?=\d)',' ',text)
+    text=re.sub(r'(?<=\d)(?=[a-z])',' ',text)
+    text=re.sub(r'(\d)(EN|FI)\b',r'\1 \2',text)
+    for a,b in [('generated/ck 1225','generated/ck1225'),('S2 c','S2c'),('A27 v 3','A27 v3'),('0A/B','0 A/B'),('1223Git','1223 Git')]:text=text.replace(a,b)
+    return text
 def ledger(report,transport,tail,readable=False):
     p=ROOT/'notes/IDEAS.md';text=p.read_text();fold=[]
     for q in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
@@ -92,6 +98,7 @@ def main():
     report+='Six fresh English works and two Finnish works (an illustrated translated collection and a separately published annual) pass source-content checks against the inherited1204–1224reservation union. Finnish roles share that two-work pool; no across-book replication claim is made. An exploratory seed block spills into another reserved role without any duplicate packet. Explicit tuple expansion was interrupted in an owned tool session and reaped; the same sealed inputs were resumed with factored counting. A narrowly scoped own-command pgrep request failed without returning a process list. Prepublication factor-resume metadata was refreshed; original committed receipts, frozen sources and sealed scientific inputs/outputs are preserved.\n\n'
     report+='An initial Git filename-only inventory used a broader results path than the exact-path rule before filtering for1223/1224metadata names. This access-scope deviation returned filenames, not unrelated file contents; no private fixture or historical-answer content was opened or hashed. Subsequent result reads use the named task inputs and reservations.\n\n'
     report+='All-nine geometry and published copy maps are calibration information. Raw Eye/parent membership checks are structural; no held-out prediction or new cipher SIGNAL is claimed. No private fixture, scratch search, historical Eye answer, game/save/Steam/login/contact/external research post, long-job path, TC/K0decoder, global installation, system/power setting or power/event log was accessed. Only this repository is written; the venv required no installation. AGENTS.md is unchanged. Generated hashes, dependency pins, seeds and reproduction order are in GENERATED_MANIFEST1225.\n\nNEXT: '+NEXT+'\n'
+    report=polish_report(report)
     (ROOT/'notes/CORESKEL3_20261109.md').write_text(report)
     ledger(report,transport,tail,readable)
     for cmd in ([PY,'scripts/build_research_map.py'],['node','tests/test_research_map.cjs']):subprocess.run(cmd,check=True)
