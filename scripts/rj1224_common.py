@@ -64,7 +64,7 @@ def checkpoint(label):
     if not staged:return
     subprocess.run(['git','-c','pack.threads=1','commit','-m','RELABELJOIN step1224: '+label],check=True)
     for _ in range(12):
-        disk('push')
+        assert shutil.disk_usage(ROOT).free>=6*1024**3,'BELOW_6_GiB_NO_CHILD'
         if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
         subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)
     raise RuntimeError('PUSH_RETRIES_EXHAUSTED')
