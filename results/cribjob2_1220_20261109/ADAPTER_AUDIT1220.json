@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "module": "model",
+      "functions": [
+        "config",
+        "draw",
+        "legal",
+        "T",
+        "encode",
+        "replay",
+        "result_key",
+        "check"
+      ],
+      "changed_functions": [],
+      "expected_change": "none after import/storage name normalization"
+    },
+    {
+      "module": "prefilter",
+      "functions": [
+        "prefilter",
+        "validate"
+      ],
+      "changed_functions": [],
+      "expected_change": "none after import/storage name normalization"
+    },
+    {
+      "module": "sources",
+      "functions": [
+        "inherited_unused_fetch",
+        "Corpus",
+        "source_packet"
+      ],
+      "changed_functions": [
+        "Corpus"
+      ],
+      "expected_change": "Corpus reads preserved SOURCES1218 rather than writing old output scope; other differences are import/storage names"
+    },
+    {
+      "module": "readability",
+      "functions": [
+        "prepare",
+        "score"
+      ],
+      "changed_functions": [],
+      "expected_change": "none after import/storage name normalization"
+    },
+    {
+      "module": "runtime",
+      "functions": [
+        "vec",
+        "rows",
+        "serialize",
+        "Native",
+        "fullcrib"
+      ],
+      "changed_functions": [],
+      "expected_change": "none after import/storage name normalization"
+    }
+  ],
+  "solver_changed": false
+}
