@@ -47,6 +47,6 @@ def report():
  'Compact receipts: results/rootcore_1214_20261109. Owned bulk, public sources, exact answers, native logs and caches: generated/rc1214. Regeneration scripts are rc1214_stage0.py through rc1214_stage5.py; build the root and validation executables with clang++ -std=c++17 -O3 first. Existing-output guards preserve seals. Any new Eye recovery call needs new owner direction and its own admission/gate; reproduction is not authorization. Historical pins/receipts and AGENTS.md are preserved. No private fixture, historical Eye answer, game/save/login/contact, external research post, global install, system/power settings or power/event logs are accessed. Git delivery is the only network write.','']
  if(R/'QA1214.json').exists():
   q=read(R/'QA1214.json');lines += [f"Closeout QA: {q['status']}; {q['charged_seconds']:.3f}s charged; {q['free_bytes']/1024**3:.2f}GiB free; {q['children']} native children reaped; peak RSS {q['peak_rss_bytes']} bytes. Map tests, staged artifact checks and pin/seal replay are recorded in QA1214. GENERATED_MANIFEST1214 records hashes, sizes, seeds and regeneration inputs.",'']
- lines += ['NEXT: Audit the CARRY first49 source/key prior on fresh English and Finnish books before further chart-only gates.','']
+ lines += ['NEXT: Bound the minimum opening agreements possible under CARRY on fresh English/Finnish texts before changing more charts.','']
  (ROOT/'notes/ROOTCORE_20261109.md').write_text('\n'.join(lines))
 if __name__=='__main__':report()
