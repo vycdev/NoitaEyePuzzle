@@ -42,88 +42,11 @@ def manifest():
  dump('GENERATED_MANIFEST1227',dict(utc=utc(),root=str(G.relative_to(ROOT)),files=len(files),total_bytes=sum(x['bytes']for x in files),chunks=chunks,regeneration='Restore the public corpus bodies from SOURCES1227 and the pinned read-only S3 provenance. In a separate clean checkout run python scripts/nc1227_replay_inputs.py --write to reproduce and verify6968input/answer hashes. Archived source capture is at555a18888, with the D83 correction atbf97abc71; the current source planner deliberately rejects its invalid reserved Finnish choice. Frozen model/source/settings/seeds and exported finite models reproduce the scientific calls; their original dates are safety cutoffs, not a request to rerun capped Eye fits. Preserve sealed originals. Wall times and capped solver outcomes depend on available compute.',dependencies=dict(Python=sys.version,platform=sys.platform,packages=versions),no_binaries_or_plaintext_bulk_committed=True))
 
 def report():
- text='''# NEARCOPY — step 1227, lane 1
-
-**No readable Eye text appeared. The requested fresh-source experiment is incomplete.** The Finnish source audit failed; fit labels and decoder gates are withheld. Exact structural lower bounds remain valid, while most minima remain unresolved.
-
-Start 2026-11-09T12:47:32Z; hard deadline16:47:32Z. Conservative UTC elapsed is charged as awake time on the owner-declared nonsleeping Mac. At most two single-thread numerical workers, with owned children reaped. Disk launch floor6GiB, stop floor3GiB; initial free26,520,000KiB. All new bulk/temp/cache is ignored under generated/nc1227. Prior generated/ck1225 was read-only. No long-job path, submission, other process, system setting, private fixture, scratch search, game/save/Steam/login/contact or external research post was used. Step1224/1226 access was limited to committed reservation metadata and permitted pending ledger rows.
-
-## Definition and calibration
-
-S3's eighteen windows contribute515 copy equations at196 distinct actual target cells. P_S3 contains161 of those cells, intersecting the published variant classes; P_ALL contains all196. One release removes every incoming copy equation with that actual target, costs one once across overlaps, and removes no opening/mask tie. A released cell may still participate as a source. Retained equalities are closed again from edges, rather than editing already closed classes.
-
-All eleven homogeneous chart families and the literal-copy identity law are quantified over one common arbitrary glyph naming and independent window transports. SHIFT/SQUARE/TRIANGLE/COPYSPAN2SHIFT share C83; CARRY BUTTERFLY/SWAP and literal copy share identity. The other groups are D83,41/42,27/28/28,1/82multiplication, and one globally shared two-cycle split1..41 with arbitrary powers. No source-position transport is assumed.
-
-The English books73744/73745 are disjoint from inherited reservations, but the final ID audit found both Finnish Radio1927/1928 volumes already reserved through1226. The manual replacement candidate list had bypassed the reserved-ID filter; checking normalized titles alone was insufficient. This violates the fresh-source requirement. All numerical power results are diagnostics, every fresh-source power credit and Eye fit label is withheld, and no decoder gate follows. A Gutenberg Finnish catalogue replacement check found no unreserved listed ID within the remaining Stage1 budget. The two Finnish volumes share a publication series; no independent-author replication is claimed. The first Finnish selection admitted dictionaries; they were replaced before any Finnish plant, and all provisional reservations/downloads remain recorded. Legal changed target cells are drawn by rejection from the chosen pool: every released incoming tie really changes a plaintext letter, while all retained ties hold. This accounts for the60 target cells that are also sources. Plants have body entrance potentials and random source-class sites; this is a structural subcohort, not independent-window keys or a complete natural-language encoder.
-
-The planned panel for each group and pool is100EN+100FI plants,25 per language at each of0/1/2/4variants. Completed counts and any Stage1 time-limit partial panel are shown below. A known key supplies only a replayed upper witness; conflict MaxSAT or exact finite/CP decisions supply lower bounds. Localization requires the entire planted set to be some optimal set in at least18/20cases per language at both1and2variants. A capped optimum is retained as bounds, not a failure to re-encrypt. Thirty independent exhaustive small puzzles and twelve more with shared target costs agree with the integer model. Disjoint supports extracted from the sealed conflict clauses independently force at least19released cells for every cyclic group; this is a source-independent proof under the declared law, not a fitted label or power credit. Input replay independently reproduces6968file hashes across2800plants and1368generated null inputs without reading the Eye or parents. A further thirty small fixtures independently exhaust57individual conflict cores, and a full83symbol reflection passes. The initial dihedral zero-variant control caught an incorrect rotation-only cycle filter; the corrected filter allows cycles of lengths1,2,83. A pushed amendment precedes a disjoint fresh dihedral seed block, with the original failed control preserved and uncredited. No Eye input was used in the correction.
-
-The200 nulls per group independently relabel each window's target glyphs, preserving its within-window isomorph pattern and its coordinates. These requested clause-pattern nulls generally are not realizable as one full packet because overlapping windows give incompatible glyphs to the same actual cell. They are a contrast for this declared clause law, not physical-message or language nulls. Empirical1%/5% cutoffs use sorted indices1/9. Bound cutoffs are distinguished from exact minima. Pilot optimal-set counts are capped at1. The actual-input freeze raises the cap to32, with a separate five-second count attempt after a certified minimum; incomplete counts remain explicit. Identity has a unique forced set, and a zero minimum has only the empty set.
-
-Novelty: this minimizes deletions from actual copy equations. The1166/1179 forms choose proposed plaintext templates and opening masks; CLOSURE_QA1222 uses a source-position replay law; V_FREE1223 frees a copied-core entrance reset, not plaintext variant cells. The published1223 Saddle gatePASS4/4 and EyeUNSAT83.447s retain their packet-level copy caveat. The1225 zero-release homogeneous tail is retired, while its mixed union remains open.
-
-## Pilot and Eye minimum results
-
-'''
- text+='|Group (aliases above)|Pool|Diagnostic threshold; localization EN(1,2)/FI(1,2); fresh-source credit NONE|Exact plant minima / completed (200 planned)|Null exact / completed; infeasible|Null finite lower range; upper range|Eye minimum / label|\n|---|---|---|---|---|---|---|\n'
- allEye={}
- for k in GROUPS:
-  ep=R/f'EYE_{k}_1227.json';er=read(ep)['rows']if ep.exists()else[];allEye[k]=er
-  pp=R/f'PILOT_{k}_1227.json';panels=read(pp)['panels']if pp.exists()else[]
-  sp=R/'NULL_UPPER_WITNESSES1227.json'
-  if sp.exists():
-   supplement=next((z for z in read(sp)['rows']if z['group']==k),None)
-   if supplement:
-    for z in panels:
-     if supplement[z['pool']]['verified']==200:z['null_upper_range']=supplement[z['pool']]['range']
-  for pool in ['P_S3','P_ALL']:
-   p=next((a for a in panels if a['pool']==pool),None);e=next((a for a in er if a['pool']==pool),None)
-   if p:
-    z=p['localization'];power=str(p['powered'])+'; '+str([z['EN']['1'],z['EN']['2']])+'/'+str([z['FI']['1'],z['FI']['2']]);n=str(p['null_exact'])+'/'+str(p['nulls'])+'; '+str(p['null_pool_infeasible']);nr=str(p['null_lower_range'])+'; '+str(p['null_upper_range']);exact=str(p['exact_minima'])+'/'+str(p['plants'])
-   else:power='INCOMPLETE';n=nr='not completed';exact='?'
-   text+=f"|{k}|{pool}|{power}|{exact}|{n}|{nr}|{bounds(e) if e else 'not run'} / {e['label'] or 'NO LABEL (source/power qualification)' if e else 'not run'}|\n"
- text+='\nEvery completed plant has a full legal upper witness at or below its planted count; every completed zero-variant minimum is exactly0. Plant ranges are0..4. Non-exact plant and null minima remain an incomplete part of the requested exact distribution at the Stage1 time limit; they are not silently promoted to exact counts. The null lower quantiles and all individual bounds are retained in the compact group panels and ignored bulk.\n\n'
- text+='For every completed structural call, all eight parents are checked on every copy-window equation as common bijective relabellings of the Eye, and each returned legal witness is replayed on them. The equivalence concerns the515copy equations, not arbitrary non-copy cells. This establishes identical optimum costs in both directions, including infeasible pools; they do not supply independent contrasts. The parent checks recompute local conflict bounds and use this exact equivalence instead of repeating the same optimization eight times.\n\n'
- text+='|Group / pool|Certified optimum representative locations (body, inclusive cell intervals)|\n|---|---|\n'
- for k,er in allEye.items():
-  for e in er:
-   if e.get('k_min')is None or e.get('V')is None:continue
-   bb=collections.defaultdict(list)
-   for b,t in e['V']:bb[b].append(t)
-   locations=[]
-   for b,ts in sorted(bb.items()):
-    runs=[]
-    for a,tgroup in itertools.groupby(enumerate(sorted(ts)),lambda x:x[1]-x[0]):
-     rr=[t for i,t in tgroup];runs.append(str(rr[0])if len(rr)==1 else str(rr[0])+'–'+str(rr[-1]))
-    locations.append(str(b)+':'+','.join(runs))
-   text+=f"|{k} / {e['pool']}|{'; '.join(locations)}|\n"
- text+='\nIdentity/P_ALL is the only certified finite optimum:196releases and exactly one optimal set. Identity/P_S3 has no admissible set. Every other minimum and optimal-set count is still uncertified; saved feasible masks are upper-bound witnesses only.\n\nLocations use framed body0..8 and cell0=originalc1. An incumbent for an unresolved minimum is not called an optimal set. No letter at a released cell has been decoded by the structural test.\n\n## Conditional decoder and tail\n\n'
- if (R/'STAGE2_1227.json').exists():text+='Stage2: `'+json.dumps(read(R/'STAGE2_1227.json'),sort_keys=True)+'`.\n\n'
- for name in ['MIXED_K0_1227','MIXED_AT_HOMOGENEOUS_MIN1227','CARRY_TAIL1227','CARRY_NO_COPY_RESCUE1227','REQUEST_DRAFT1227']:
-  if (R/(name+'.json')).exists():
-   o=read(R/(name+'.json'));text+='- '+name+': `'+json.dumps({k:v for k,v in o.items()if k not in ('overlap_cuts','parameters','names','V')},sort_keys=True)+'`.\n'
- text+='''
-The requested mixed decision at the smallest homogeneous minimum is SAT by model containment: whichever homogeneous assignment achieves that minimum also belongs to the mixed union. The numerical minimum remains unknown within1..186; no additional search or optimal mask is claimed. A transformed saved TWO_CYCLE witness gives a concrete mixed assignment at186.
-
-The overlap invariant is exact: two affine maps over the83-element field that agree at two distinct coordinates are identical. Therefore two agreements plus one disagreement forbid an affine/affine window pair under every common naming. Each cut records the actual supporting cells and is guarded by their release flags. The mixed decision retains all18windows and permits a different public group/split per window. A cap remains UNKNOWN. This invariant does not exclude the full mixed union by itself.
-
-The CARRY tail uses the unchanged pinned CARRY1212 host, not either named identity chart family as a whole-host identification. It releases the frozen P_ALL identity-optimal incoming ties and recomputes their closure. Two full-size EN/FI supplied-key controls, two fixed-key symbol faults and two incorrectly restored-tie faults are checked first, using the actual released-cell mask. Any SAT must independently re-encrypt all1027cells and receive the unchanged A27v3 report. The all-target mask removes every one of the515copy equations. Eye and both parents remainUNSAT; adding copy ties back cannot restore feasibility. This is conditional on the unchanged host and126opening/mask ties. No actual-input SAT exists, so there is no candidate to re-encrypt or score with A27v3; the two supplied control plaintexts each re-encrypt all1027cells. Legality is not a passed owner recovery gate.
-
-## Access, preservation and reproducibility
-
-Before NEARCOPY1227 was pushed, an unapproved command opened generated/ck1225/inputs/Eye_mixed_actual_union.pbtxt and piped its output to head. It returned only eight variable declarations/domains x_0..x_7; no ciphertext relation, assignment or verdict was returned or used. Opening that Eye-derived model breached the stage input-access rule, and this run makes no blind or held-out claim. No raw Eye/parent packet was opened before the pushed NEARCOPY freeze, and no blind or held-out claim is made.
-
-PINS1227 inherits the framed Eye/eight parent seals at02816852c and pins S3, checker and fault freeze. RESERVATIONS1227 and SOURCES1227 retain public source and seed receipts. PILOT_FREEZE1227 precedes fresh panels; NEARCOPY1227 precedes raw packet access; conditional tail freezes precede their calls. Exact certificates, incomplete bounds and source limits remain distinct. Historical source/receipt files and AGENTS.md are unchanged. Owner98%plus proven equivalence gate is unchanged. No cipher SIGNAL or Tier2 promotion follows from structural admission alone.
-
-A Git-tree filename inventory over results was filtered to the exact1224/1226reservation metadata names before reads; it was broader than the exact-path discovery rule. No other result payload or private fixture was opened by that inventory.
-
-Bulk has a size/SHA256manifest in GENERATED_MANIFEST1227 and chunk files. Reproduce in a separate clean checkout, preserving existing seals. Stage commands and exact seeds are in the frozen scripts/receipts. The source planner now rejects every previously reserved ID, including manually listed candidates. That corrective guard will reject the historical invalid Finnish selection; reproduce those diagnostic inputs from the archived source version at555a18888 and the D83 amendment, rather than bypassing the current guard or calling the old books fresh. All publication checks and final timing are recorded in FINAL1227.
-'''
- text+='\nNEXT: '+(read(R/'FINAL1227.json').get('next','Complete exact near-copy optimum certificates for the unresolved homogeneous groups on the sealed packets.')if(R/'FINAL1227.json').exists()else'Complete exact near-copy optimum certificates for the unresolved homogeneous groups on the sealed packets.')+'\n'
- (ROOT/'notes/NEARCOPY_20261109.md').write_text(text)
+ from nc1227_publish_report import render
+ render()
 
 def finish():
- clock('closeout',True);assert not(R/'ALERT1227.json').exists(),'READABLE_CANDIDATE_REQUIRES_REVIEW';manifest();nexttask='Develop dihedral-specific conflict certificates for the remaining six-cell near-copy question, using a genuinely unreserved Finnish public source.'
+ clock('closeout',True);assert not(R/'ALERT1227.json').exists(),'READABLE_CANDIDATE_REQUIRES_REVIEW';manifest();nexttask='Develop dihedral-specific conflict certificates for the remaining six-cell near-copy question, using a unreserved Finnish public source.'
  dump('FINAL1227',dict(utc=utc(),awake_seconds=clock('research_done'),readable=False,Eye_R_calls=0,owner_gates=0,fresh_source_qualified=False,qualified_power_groups=0,all_fit_labels_withheld=True,diagnostic_groups_passing=5,independent_small_optima=42,independently_exhausted_cores=57,input_replay_hashes=6968,main_stage_status='PARTIAL: fresh Finnish sources failed qualification; most exact minima and null optima remain unresolved at the70minute cap.',next=nexttask,no_job_submitted=True,AGENTS_unchanged=pin(ROOT/'AGENTS.md')['sha256']==read(ROOT/'results/coreskel3_1225_20261109/PINS1225.json')['AGENTS']['sha256']))
  report();ledger=ROOT/'notes/IDEAS.md';s=ledger.read_text();folded=[]
  # Lane1 also folds pending rows that arrived while these owned workers ran.
@@ -146,7 +69,7 @@ The next step is to find an unused Finnish public source and repeat the affected
  rows='\n\n<!-- BEGIN_NEARCOPY1227_ROWS -->\n### NEARCOPY — November9,2026, step1227\n\n|Tier1|Hypothesis / expected observation|Test and result|\n|---|---|---|\n'
  for family,k in FAMILIES:
   p=R/f'EYE_{k}_1227.json';er=read(p)['rows']if p.exists()else[];vals='; '.join(x['pool']+': '+bounds(x)+' / '+str(x['label']or'NO LABEL')for x in er);rows+=f'|NC1227-{family}|A few changed target letters rescue its homogeneous public window transport law.|{vals}; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|\n'
- rows+='|NC1227-POWER|Fresh localizable near-copies separate small faults from nulls.|42/42 independent small-puzzle optima agree;57individual conflict cores and a full reflection pass;200plants per group/pool and200clause-pattern nulls per group. Bounds and physical-null limitation retained in report.|\n|NC1227-TAIL|Mixed overlap invariant and CARRY released-tie legality decide the remaining scopes.|See frozen caps, exact results and explicit deferrals in report; caps UNKNOWN, no whole-family extension.|\n'
+ rows+='|NC1227-POWER|Fresh localizable near-copies separate small faults from nulls.|42/42 independent small-puzzle optima agree;57individual conflict cores and a full reflection pass;200plants per group/pool and200clause-pattern nulls per group. Bounds and physical-null limitation retained in report.|\n|NC1227-TAIL|Mixed-window overlap and released-copy CARRY legality.|Mixed zero-release INFEASIBLE 767.393s. CARRY with all196targets/515copyclauses released: EyeUNSAT924.583s, parentsUNSAT883.813/380.943s;126opening/maskties remain. Mixed at unknown best homogeneous cost1..186 is SAT by containment;0extra search calls.|\n'
  rows+='<!-- END_NEARCOPY1227_ROWS -->\n'
  s=re.sub(r'<!-- BEGIN_DAILY_STEP1227 -->.*?<!-- END_DAILY_STEP1227 -->\s*','',s,flags=re.S);s=re.sub(r'<!-- BEGIN_NEARCOPY1227_ROWS -->.*?<!-- END_NEARCOPY1227_ROWS -->\s*','',s,flags=re.S)
  ledger.write_text(daily+s+rows);dump('LEDGER_FINAL_FOLD1227',dict(paths=folded))
