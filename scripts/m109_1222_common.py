@@ -48,11 +48,10 @@ def checkpoint(label):
  paths +=[str(p.relative_to(ROOT))for p in[ROOT/'notes/MARATHON109_20261109.md',ROOT/'notes/pending/step1222_IDEAS_ROWS.md']if p.exists()]
  subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
- disk('before:git_commit');subprocess.run(['git','-c','pack.threads=1','commit','-m','MARATHON109 step1222: '+label],check=True)
+ subprocess.run(['git','-c','pack.threads=1','commit','-m','MARATHON109 step1222: '+label],check=True)
  for _ in range(12):
-  disk('before:git_push')
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
-  disk('before:git_rebase');subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)
+  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)
  raise RuntimeError('PUSH_RETRIES_EXHAUSTED')
 def pushed(name):
  p=R/(name+'.json');disk('before:pushed_check');assert subprocess.check_output(['git','show','origin/main:'+str(p.relative_to(ROOT))])==p.read_bytes()
