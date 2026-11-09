@@ -10,15 +10,20 @@ from m1r1210_bp_common import G as BG,R as BR
 from m1r1210_bp_selector import select
 from m1r1210_bp_models import valid
 import argparse,signal
-def published(relative,source):
+def published(relative,sources):
  env=os.environ|dict(GIT_OPTIONAL_LOCKS='0')
- p=subprocess.run(['git','--no-optional-locks','-C',str(source),'show','origin/main:'+relative],capture_output=True,env=env,timeout=30)
- return p.stdout if p.returncode==0 else None
+ if isinstance(sources,(str,Path)):sources=[Path(sources)]
+ for source in dict.fromkeys(sources):
+  if not(source/'.git').exists():continue
+  p=subprocess.run(['git','--no-optional-locks','-C',str(source),'show','origin/main:'+relative],capture_output=True,env=env,timeout=5)
+  if p.returncode==0:
+   commit=subprocess.check_output(['git','--no-optional-locks','-C',str(source),'rev-parse','origin/main'],env=env,text=True,timeout=5).strip();return p.stdout,str(source),commit
+ return None
 class ReadOnlyJob(original.Job):
  def __init__(self,a):
-  super().__init__(a);self.source=ROOT
+  super().__init__(a);self.source=ROOT;self.publication_roots=[ROOT]
   if not self.smoke:
-   r=read(R/'RESUME_FREEZE_JOB1210.json');self.source=Path(r['publication_source']);assert r['decoder_freeze']==pin(a.freeze)
+   r=read(R/'RESUME_FREEZE_JOB1210.json');self.source=Path(r['publication_source']);self.publication_roots=[self.source]+[Path(p)for p in r.get('publication_fallback_roots',[])];assert r['decoder_freeze']==pin(a.freeze)
    limits=[self.deadline,dt.datetime.fromisoformat(r['original_runner_deadline_utc'])]
    p=Path('/Users/vycdev/eyeloop/longjob/current.json')
    if p.exists():
@@ -27,11 +32,12 @@ class ReadOnlyJob(original.Job):
    self.deadline=min(limits);self.s['effective_deadline_utc']=self.deadline.isoformat();self.save('external_deadline_bound')
  def freeze_for(self,cfg):
   name=cfg['name'];gate=self.p/f'gate_{name}_RESULT.json';g=read(gate);assert g['status']=='PASS'and g['owner_gate_credit']and g['plant_successes']>=3
-  relative=str((BR/f'FREEZE_JOB_EYE1210_{name}.json').relative_to(ROOT));raw=published(relative,self.source)
-  if raw is not None:
+  relative=str((BR/f'FREEZE_JOB_EYE1210_{name}.json').relative_to(ROOT));found=published(relative,self.publication_roots)
+  if found is not None:
+   raw,source,published_commit=found
    f=json.loads(raw);assert f['design']==name and f['gate']==pin(gate)and f['decoder']==pin(self.a.freeze)
    path=ROOT/relative;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(raw)
-   self.s.setdefault('published_freezes',{})[name]=dict(source=str(self.source),path=relative,sha256=hashlib.sha256(raw).hexdigest());self.save('published_freeze_verified_'+name);return path
+   self.s.setdefault('published_freezes',{})[name]=dict(source=source,commit=published_commit,path=relative,sha256=hashlib.sha256(raw).hexdigest());self.save('published_freeze_verified_'+name);return path
   proposal=dict(design=name,gate=pin(gate),decoder=pin(self.a.freeze),one_Eye_R_call=True,Eye_cap=3600,parent_cap=3600,parents=4,Eye_bytes_not_yet_opened=True,utc=utc())
   write(self.p/f'PUBLICATION_REQUEST_{name}.json',dict(utc=utc(),proposed_freeze=proposal,relative_path=relative,gate_result=pin(gate),gate_summary=g,reason='Read-only solver sandbox cannot publish Git objects; source-clone publisher required',Eye_imports=self.s['Eye_imports']))
   self.s.setdefault('publication_required',{})[name]=dict(path=relative,gate=pin(gate));self.save('publication_required_'+name);return None
@@ -73,9 +79,15 @@ class ReadOnlyJob(original.Job):
   assert parents['status']=='PASS'and len(parents['parents'])==4
   jobs=[(dict(config=cfg,ct=ct),3600,'eye_'+name)]+[(dict(config=cfg,ct=p['ct']),3600,f'eye_{name}_null{i}')for i,p in enumerate(parents['parents'])]
   write(self.p/f'eye_{name}_INPUT_SEAL.json',dict(parent=pin(cache),parents=pin(self.p/f'calls/parent_{name}.json'),one_Eye_call=True,all_inputs_before_decode=True,cap_each=3600,published_freeze=pin(frozen)))
-  if not self.batch(jobs,'eye_'+name):return dict(status='INTERRUPTED')
   from m1r1210_bp_readability import score
   rows=[]
+  if not self.batch(jobs[:1],'eye_main_'+name):return dict(status='INTERRUPTED')
+  main=self.result('eye_'+name);chosen,selection=select(main,cfg,ct)
+  if chosen['status']=='SAT':
+   valid(chosen,cfg,ct);sc=score(chosen['plaintext'])
+   if sc['accepted_v3']:
+    row=dict(tag='eye_'+name,status='SAT',seconds=main.get('seconds'),selection=selection,score=sc,readable=True,exact_reencryption=True,plaintext=[''.join(ABC[a]for a in rr)for rr in chosen['plaintext']]);result=dict(rows=[row],one_Eye_R_call=True,readable_Eye=True,parents='NOT_RUN_READABLE_STOP',publication=pin(frozen));write(self.p/f'eye_{name}_RESULT.json',result);write(BR/f'EYE_FOLLOWUP1210_{name}.json',result);return result
+  if not self.batch(jobs[1:],'eye_parents_'+name):return dict(status='INTERRUPTED')
   for spec,cap,tag in jobs:
    o=self.result(tag);q,selection=select(o,cfg,spec['ct']);row=dict(tag=tag,status=o['status'],seconds=o.get('seconds'),selection=selection,readable=False)
    if q['status']=='SAT':
@@ -98,7 +110,9 @@ class ReadOnlyJob(original.Job):
   if self.smoke:return self.smoke_run()
   for cfg in self.f['designs']:
    if original.STOP or self.s.get('readable_stop'):break
-   self.serve_ready();name=cfg['name'];state=self.s['designs'].setdefault(name,{})
+   self.serve_ready()
+   if self.s.get('readable_stop'):break
+   name=cfg['name'];state=self.s['designs'].setdefault(name,{})
    for phase,method,required in [('qualification',self.qualify,'QUALIFIED'),('pilot',lambda c:self.synthetic(c,'pilot'),'POWERED'),('gate',lambda c:self.synthetic(c,'gate'),'PASS')]:
     if phase not in state:
      result=method(cfg)
