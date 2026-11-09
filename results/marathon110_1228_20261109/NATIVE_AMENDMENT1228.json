@@ -1,0 +1,24 @@
+{
+  "adapter": {
+    "bytes": 3340,
+    "path": "scripts/m110_1228_fast.py",
+    "sha256": "abaa2c5ead645d3e1b57c7e7f17f8098ab3b8d1544953a7a9ec8a4add68fe003"
+  },
+  "deadline": "2026-11-09T14:04:34.268469+00:00",
+  "first_stage2_start": "2026-11-09T13:29:34.268469+00:00",
+  "header_correction": "HEADER_SYNDROME h resets at36; all later field weights9=0mod3, so its latch is identically0. No nontrivial header-checksum coverage claimed.",
+  "native": {
+    "bytes": 2075,
+    "path": "scripts/m110_1228_root_native.cpp",
+    "sha256": "14efe3ce489e9ee80ac169bd2b1f46fba47dcbfc2f5a8083ee62acd2994da5df"
+  },
+  "physical_order": "For remaining not-yet-generated designs, failed percentile gate short-circuits physical witness construction. This preserves the same admission conjunction; it is not physical refutation or an incomplete required recovery stage.",
+  "reason": "Python positive-root propagation was too slow for the35minute cap. The owned tool session was interrupted and reaped at13:58:26Z; six complete root rows and seven admission rows preserved. Resume skips completed roots; the unfinished seventh positive panel is replayed deterministically, not counted twice. All remaining400draw panels run before Eye roots.",
+  "resume": {
+    "bytes": 4627,
+    "path": "scripts/m110_1228_stage2_resume.py",
+    "sha256": "fad56af6fed76231e4873e3437f5b9980744a3a1c1f8c73e00cd540a83b73712"
+  },
+  "semantics": "Native unary/S3rank/Hall is compared with original Python propagation on20legal/wrongkey cases, including exact domain equality. Closed-form q sets are exact. No model, threshold, source, key budget or success rule changes.",
+  "utc": "2026-11-09T14:01:01.270858+00:00"
+}
