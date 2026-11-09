@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1239 -->
+## Daily summary — November 10, 2026, step 1239
+
+We checked disk use and collected the corrected copied-passage findings from the previous runs.
+The earlier large-key decoder still needs more supplied information than an unknown-message search can use.
+This run tests short, fully listed puzzle keys on a rule that can produce the copied patterns.
+Fresh practice books and recovery checks come before any search of the real messages.
+No readable Eye text has appeared so far.
+<!-- END_DAILY_STEP1239 -->
+
 <!-- BEGIN_DAILY_STEP1234 -->
 ## Daily summary — November 9, 2026, step 1234
 
@@ -27713,3 +27723,14 @@ Exact excluded BANK1193 ranks and entry IDs: [EXCLUSIONS1235](../../results/crib
 BANK1193’s final frozen menu has real, decoy and parent SAT/UNSAT/CAPPED counts of 0/317/0, 0/317/0 and 0/512/0, with 317 scoped opening exclusions and no readable Eye text. The unchanged transport draft is accepted; the new 280-entry bank scored 2/8 exact pilot recoveries and its Eye menu is NOT_RUN_BANK_UNPOWERED.
 
 NEXT: Run a fresh frozen C12 cap ladder on natural openings, reporting exact and certified-equivalent recovery separately.
+
+
+<!-- BEGIN_SMALLKEY1239 -->
+### MARATHON112 / SMALLKEY — step 1239
+
+|Tier 1 hypothesis|Expected observation and test|Result and scope|
+|---|---|---|
+|Correct copied-window geometry, mapped from 1233|Compare actual S3 windows and entry comparisons, rather than old aligned spans.|NOTHING readable: all 18 windows are isomorphs and nonliteral; 17/18 entry comparisons differ, with literal (5,54)/(7,58). Three broad late Klein readings survive both roots on Eye and all eight parents; two neutral-template subfamilies die with parents. [1233 report](MARATHON111_20261109.md).|
+|TC/K0 recovery power, mapped from 1234|A full-text key solver should recover fresh synthetic keys before another decoder campaign.|UNCLEAR for the broad puzzle rule: unknown actions recover 0/4 even with text supplied; supplying text and actions gives 4/4 naming solutions. Both decoder arms rest; no new TC/K0 run here. [1234 report](TCKEY_20261109.md).|
+|Short paid namings on a corrected copy-making action host|Enumerate every key after synthetic admission and a fresh held-back recovery gate.|RUNNING: exact recipes, costs, controls and results in [MARATHON112](MARATHON112_20261110.md). No broad mechanism exclusion follows from an empty restricted key set.|
+<!-- END_SMALLKEY1239 -->
