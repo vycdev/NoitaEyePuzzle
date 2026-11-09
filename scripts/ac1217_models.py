@@ -7,7 +7,7 @@ rather than importing the old42.79-bit fitted table, which exceeds this task's
 """
 from ac1217_common import *
 # Exact read-only interfaces, without the old module's I/O initializers.
-defs(ROOT/'scripts/m108_1216_models.py',{'boundaries','local','rotate7','atlas','pattern'})
+defs(ROOT/'scripts/m108_1216_models.py',{'boundaries','local','rotate7','atlas','pattern'},globals())
 BASES=[('TROPICAL',2),('BUTTERFLY',10),('CUBIC',12),('SWAP',13),('SPIRAL',15)]
 def designs():
  hosts=read(ROOT/'results/marathon108_1216_20261109/HOSTS1216.json')['hosts'];out=[]
