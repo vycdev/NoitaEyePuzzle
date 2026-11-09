@@ -143,13 +143,13 @@ def actual():
             first=dict(r)
             if other['status']=='INFEASIBLE_POOL':r=other|dict(at_most6_refuted=True)
             else:
-                if other.get('upper') is not None and (r.get('upper') is None or other['upper']<r['upper']):r=other
+                if other.get('upper') is not None and (r.get('upper') is None or other['upper']<r['upper']):r=dict(other)
                 r['lower']=max(first['lower'],other['lower']);r['at_most6_refuted']=r['lower']>6
                 r['status']='OPTIMAL' if r.get('upper') is not None and r['lower']==r['upper'] else 'UNKNOWN';r['k_min']=r['upper'] if r['status']=='OPTIMAL' else None
             r['six_decision']=first;r['minimum_optimization']=other
         r['seconds']=time.monotonic()-tick
         full=G/f'outputs/D83Eye_{pool}.json';write(full,r)
-        pr=next(p for p in f['power'] if p['pool']==pool);rows.append({k:v for k,v in r.items() if k not in ('cores',)}|dict(pool=pool,powered=pr['POWERED'],label='UNRESOLVED' if pr['POWERED'] and r['k_min'] is None else None,full=pin(full)))
+        pr=next(p for p in f['power'] if p['pool']==pool);rows.append({k:v for k,v in r.items() if k not in ('cores','six_decision','minimum_optimization')}|dict(pool=pool,powered=pr['POWERED'],label='UNRESOLVED' if pr['POWERED'] and r['k_min'] is None else None,full=pin(full)))
         dump('D83_ACTUAL1229',dict(utc=utc(),rows=rows));print('D83 Eye',pool,r['lower'],r['upper'],r['at_most6_refuted'],r['seconds'],flush=True)
     checkpoint('stage3b dihedral Eye bounds and six-cell decision')
 def amend():
