@@ -95,8 +95,11 @@ def run(cost=0):
   o.update(names=[s.value(z)for z in x],parameters=[[s.value(z)for z in row]for row in p],V=[list(c)for c,z in v.items()if s.value(z)])
  if st in(cp_model.OPTIMAL,cp_model.FEASIBLE):
   V=set(map(tuple,o['V']));names=o['names'];parameters=o['parameters'];checked=0
+  assert sorted(names)==list(range(83))and len(V)<=cost
   for w,row in enumerate(obs):
    mode,a,b,split,r,t,u,z=parameters[w]
+   assert mode in [0,1,2]and 1<=a<=82 and 0<=b<83 and 1<=split<=41 and 0<=r<split and 0<=t<83-split and 0<=u<27 and 0<=z<28
+   if mode==0:assert a==1 or b==0 or a==82
    for g,h,c in row:
     if c in V:continue
     xx=names[g]

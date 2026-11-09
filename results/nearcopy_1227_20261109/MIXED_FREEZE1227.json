@@ -1,0 +1,47 @@
+{
+  "calls": [
+    {
+      "input": "sealed Eye",
+      "released_cells": 0
+    }
+  ],
+  "cap_seconds": 1800,
+  "code": {
+    "bytes": 9566,
+    "path": "scripts/nc1227_mixed.py",
+    "sha256": "920ee8ca739a2549355c750aa07a2fdd7664e8fb140188936cac171113bf02f0"
+  },
+  "controls": {
+    "bytes": 3897,
+    "path": "results/nearcopy_1227_20261109/MIXED_CONTROLS1227.json",
+    "sha256": "3da4b7f14376bea0cca10a1978f8d855d2764d3d9d95c32d81c6342c5e726ce0"
+  },
+  "extra_call": "At the smallest exact homogeneous k_min only if every potentially smaller family is certified, and if1800s fits. Otherwise explicitly deferred, never substitute a guessed minimum.",
+  "input_seal": {
+    "bytes": 118912,
+    "path": "generated/nc1227/inputs/frozen_actual.json",
+    "sha256": "b6ded13129a4078d17644b7c34e11981300138448cffbd0354868bd6a650d1cf"
+  },
+  "law": "Common free S83 naming; each window independently selects translation, reflection, scalar multiplication, any two-cycle split1..41 and power, or shared27/28/28 power. Same actual target costs once. Full18windows retained.",
+  "overlap_invariant": "Two distinct agreements and one disagreement forbid both window maps being affine over F83, under any shared naming. Starting subgraph windows10..13; released-cell clauses guard every supporting actual target equation.",
+  "prior_all_nine": "Existing certified windows and maps are known calibration; no fresh prediction or language recovery claim.",
+  "qa": {
+    "proof": "If az+b=cz+d at two distinct field elements x,y, then (a-c)(x-y)=0, so a=c and b=d. Common bijective naming preserves equality and distinctness.",
+    "rows": [
+      {
+        "affine_pairs": 400,
+        "prime": 5
+      },
+      {
+        "affine_pairs": 1764,
+        "prime": 7
+      },
+      {
+        "affine_pairs": 12100,
+        "prime": 11
+      }
+    ],
+    "status": "PASS"
+  },
+  "utc": "2026-11-09T14:15:43.158168+00:00"
+}
