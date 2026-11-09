@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** ISOCOPY1219 first frees audited old disk bulk, then tests fixed public body transformations on the 1217 atlas hybrids. Copied plaintext stays identical while its glyph blocks may use different names. Synthetic controls and recovery gates precede any new Eye decode.
+**No readable Eye text appeared.** ISOCOPY1219 freed6.4GiB of audited old bulk, froze six public copied-passage transformations and admitted all six. The clean-room early checker agreed18/18with prior verdicts. Three decoders passed exact4/4gates, but all six authorized Eye checks and18parents wereUNSAT; all12legal comparison decodes wereSAT.
 
-The completed 1215/1218 records are folded: STERN17 passed its gate, both BASEPRE Eye calls and all eight parents were UNSAT, COSTAS19 qualification capped, and the later crib pilot launched no calls below its disk floor.
+The certificate identifies the remaining mismatch: the frozen34-cell copied windows do not share one fixed glyph correspondence. At copied offsets1and10, two different glyphs in one body correspond to the same glyph in the other. This rejects that exact copy assumption, not the broader atlas or letter-memory idea. Completed1215and1218ledger rows are folded; running1216work is preserved.
 
 [ISOCOPY report](notes/ISOCOPY_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Complete the frozen isomorphic-copy checks.
+NEXT: Audit the public copied-core alignments and maximal exact isomorphic spans, then freeze a corrected S2 skeleton on synthetic plants before another decoder gate.

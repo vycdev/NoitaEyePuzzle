@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1219 -->
-## Daily summary — November 9, 2026, step 1219
+## Daily summary — November9,2026, step1219
 
-We first audited old research files and removed only the bulk data listed in a published deletion plan.
-The protected inputs and the recent experiment files were kept.
-We checked that the new Finnish practice books contain Finnish text.
-The new puzzle rules will let copied words use different symbol names while keeping their repeated pattern.
-No new real-message decode has run yet, and no readable Eye text has appeared.
+We freed about6.4GiB of old research data after publishing the exact deletion plans.
+Six new rules passed the English and Finnish practice checks, and the independent early checker agreed with all18old comparison verdicts.
+Three decoders passed every final practice case with all1,027characters correct.
+All six real-message checks rejected these rules because the assumed full copied passages do not have one fixed symbol correspondence, and no readable Eye text appeared.
+The next useful task is to check the copied passage boundaries before testing another decoder.
 <!-- END_DAILY_STEP1219 -->
 
 <!-- BEGIN_DAILY_STEP1217 -->
@@ -27289,3 +27289,17 @@ BASEPRE finished with38verifiedcalls: both gated Eye calls and all8parents were 
 |1|Stage4fallback1211/1213/1204|No eligible pending gateddecoder;1211/1213recoverycallscomplete,1204unpowered/ungated;slotidle|results/cribjob_1218_20261109/FALLBACK_REVIEW1218.json|
 
 NEXT: Recheck the5GiBdiskguard and run the frozen synthetic M1-6C12capladder in a new authorized task window once it passes.
+
+
+<!-- BEGIN_ROWS_STEP1219 -->
+|Step / Tier1|Hypothesis and test|Result|Evidence|
+|---|---|---|---|
+|1219 / ISO_SHIFT_BUTTERFLY|Fixed public entrance chart preservesS2literal copies as isomorphic glyph blocks;200EN+200FIadmission,200rootcontrols, exact port, pilot/gate if retained, one frozen Eye call.|Admitted; rootEye+8parentsREJECT; gatePASS; EyeUNSAT0.004447s; zero readable Eye text. Scope: frozen34-cell copy/entrance assumptions.|[Report](ISOCOPY_20261109.md), [certificates](../results/isocopy_1219_20261109/COPY_CERTIFICATES1219.json).|
+|1219 / ISO_SQUARE_SWAP|Fixed public entrance chart preservesS2literal copies as isomorphic glyph blocks;200EN+200FIadmission,200rootcontrols, exact port, pilot/gate if retained, one frozen Eye call.|Admitted; rootEye+8parentsREJECT; gatePASS; EyeUNSAT0.002070s; zero readable Eye text. Scope: frozen34-cell copy/entrance assumptions.|[Report](ISOCOPY_20261109.md), [certificates](../results/isocopy_1219_20261109/COPY_CERTIFICATES1219.json).|
+|1219 / ISO_REFLECT_BUTTERFLY|Fixed public entrance chart preservesS2literal copies as isomorphic glyph blocks;200EN+200FIadmission,200rootcontrols, exact port, pilot/gate if retained, one frozen Eye call.|Admitted; rootEye+8parentsREJECT; gatePASS; EyeUNSAT0.002107s; zero readable Eye text. Scope: frozen34-cell copy/entrance assumptions.|[Report](ISOCOPY_20261109.md), [certificates](../results/isocopy_1219_20261109/COPY_CERTIFICATES1219.json).|
+|1219 / ISO_CYCLE41_42_SWAP|Fixed public entrance chart preservesS2literal copies as isomorphic glyph blocks;200EN+200FIadmission,200rootcontrols, exact port, pilot/gate if retained, one frozen Eye call.|Admitted; rootEye+8parentsREJECT; gateNOT_RETAINED; EyeUNSAT0.002699s; zero readable Eye text. Scope: frozen34-cell copy/entrance assumptions.|[Report](ISOCOPY_20261109.md), [certificates](../results/isocopy_1219_20261109/COPY_CERTIFICATES1219.json).|
+|1219 / ISO_CYCLE27_28_28_BUTTERFLY|Fixed public entrance chart preservesS2literal copies as isomorphic glyph blocks;200EN+200FIadmission,200rootcontrols, exact port, pilot/gate if retained, one frozen Eye call.|Admitted; rootEye+8parentsREJECT; gateNOT_RETAINED; EyeUNSAT0.002422s; zero readable Eye text. Scope: frozen34-cell copy/entrance assumptions.|[Report](ISOCOPY_20261109.md), [certificates](../results/isocopy_1219_20261109/COPY_CERTIFICATES1219.json).|
+|1219 / ISO_TRIANGLE_SWAP|Fixed public entrance chart preservesS2literal copies as isomorphic glyph blocks;200EN+200FIadmission,200rootcontrols, exact port, pilot/gate if retained, one frozen Eye call.|Admitted; rootEye+8parentsREJECT; gateNOT_RETAINED; EyeUNSAT0.002575s; zero readable Eye text. Scope: frozen34-cell copy/entrance assumptions.|[Report](ISOCOPY_20261109.md), [certificates](../results/isocopy_1219_20261109/COPY_CERTIFICATES1219.json).|
+|1219 / independent root|Clean-room unary/Hall/copy-map filter; oldBUTTERFLY/SADDLEEye+8parents, then1,200fresh legal plants.|18/18AGREE; every plant survives with true inverse names; EYE_CONTRAST=False. Necessary survival gives no plaintext credit.|[Redteam](../results/isocopy_1219_20261109/REDTEAM1219.json).|
+|1219 / disk and ledger|Pushed manifests before removing old unreferenced synthetic bulk; fold completed1215/1218rows and preserve running1216.|6.395GiB allocated freed; final free16.5GiB; no outside deletion;18oldsource reservations audited; guarded native children all reaped; controller disk-cadence deviation disclosed.|[Disk](../results/isocopy_1219_20261109/DISK1219.json), [guard audit](../results/isocopy_1219_20261109/GUARD_AUDIT1219.json).|
+<!-- END_ROWS_STEP1219 -->
