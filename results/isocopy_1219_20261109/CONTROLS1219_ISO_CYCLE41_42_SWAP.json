@@ -1,0 +1,222 @@
+{
+  "binary": {
+    "bytes": 120968,
+    "path": "generated/ic1219/solver",
+    "sha256": "0329919c0f0b50ab12992247b43345159c8f784e967d5138599c01289c95eab8"
+  },
+  "contrasts": [
+    {
+      "answer": {
+        "bytes": 24893,
+        "path": "generated/ic1219/answers/contrast_ISO_CYCLE41_42_SWAP_0.json",
+        "sha256": "c97a44429981d6cc5ce99324df09c8bfab5fd5d509070b78b26daf4e088b2a63"
+      },
+      "packet": {
+        "bytes": 32412,
+        "path": "generated/ic1219/inputs/contrast_ISO_CYCLE41_42_SWAP_0.json",
+        "sha256": "1e43763ce77c451e73fea52848dcb255174d0d2a90b3c096417314d4a8e4f180"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24867,
+        "path": "generated/ic1219/answers/contrast_ISO_CYCLE41_42_SWAP_1.json",
+        "sha256": "932bed50a995fec5986e3aaf78ae1b9a24f2f4cafa04e77721069cb1d691e0b3"
+      },
+      "packet": {
+        "bytes": 32401,
+        "path": "generated/ic1219/inputs/contrast_ISO_CYCLE41_42_SWAP_1.json",
+        "sha256": "97b43f5490ca28cb667b8cfeafbd0d6ebb408f0536db37b436805d775c77fce1"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24906,
+        "path": "generated/ic1219/answers/contrast_ISO_CYCLE41_42_SWAP_2.json",
+        "sha256": "4469a99d812a22a295897ec03059d215e4ab59caef722039862a496737cc91fb"
+      },
+      "packet": {
+        "bytes": 32396,
+        "path": "generated/ic1219/inputs/contrast_ISO_CYCLE41_42_SWAP_2.json",
+        "sha256": "bb850763b3b15b3bdfc45673dc86ff4b8bc901b05e4ea8b1b556ef5f1d2be2b2"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24862,
+        "path": "generated/ic1219/answers/contrast_ISO_CYCLE41_42_SWAP_3.json",
+        "sha256": "099dca85d0b11d096b80bf0b38aa5cb3f0c2862cb6fbf8f41976eee87d67540e"
+      },
+      "packet": {
+        "bytes": 32357,
+        "path": "generated/ic1219/inputs/contrast_ISO_CYCLE41_42_SWAP_3.json",
+        "sha256": "2ce12117dc7e81c8e4d094d5695d33788466bc96073616045f76b35d7773c325"
+      }
+    }
+  ],
+  "full": [
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.128134375,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_supplied"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000915208,
+      "status": "UNSAT",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_statemutant"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000978583,
+      "status": "UNSAT",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_wrongtransform"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.131869791,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_contrast0"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.127313708,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_contrast1"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.12952925,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_contrast2"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.129055209,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_contrast3"
+    }
+  ],
+  "name": "ISO_CYCLE41_42_SWAP",
+  "native": {
+    "bytes": 7099,
+    "path": "scripts/ic1219_solver.cpp",
+    "sha256": "e281d3f4e2264efe8f6255bcd7ade49a26430ee1a77e12f721a50f474fae9567"
+  },
+  "reduced": [
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.003397917,
+      "solutions": 2,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny0"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001714834,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny1"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000515792,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny2"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001895875,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny3"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.002191,
+      "solutions": 2,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny4"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000429542,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny5"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001897291,
+      "solutions": 2,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny6"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001833083,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny7"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000423833,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny8"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001759958,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny9"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001842917,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny10"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000407375,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE41_42_SWAP_tiny11"
+    }
+  ],
+  "serializer": {
+    "bytes": 7346,
+    "path": "scripts/ic1219_engine.py",
+    "sha256": "ccdaf97290e4cc2f30f241c39af56cfc51aaf06bcd7f8b51be54d5c6766e8c90"
+  },
+  "state_fault": "Changing initial/reset context0 to1 moves every BOS source stencil to a disjoint slot under supplied key/naming; no plaintext letter can emit the original BOS glyph.",
+  "status": "PASS",
+  "wrong_transform_certificate": {
+    "body": 1,
+    "cell": 57,
+    "expected": 0,
+    "full_plaintext_and_key_fixed": true,
+    "wrong": 63,
+    "wrong_chart": "SQUARE"
+  }
+}

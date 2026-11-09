@@ -1,0 +1,222 @@
+{
+  "binary": {
+    "bytes": 120968,
+    "path": "generated/ic1219/solver",
+    "sha256": "0329919c0f0b50ab12992247b43345159c8f784e967d5138599c01289c95eab8"
+  },
+  "contrasts": [
+    {
+      "answer": {
+        "bytes": 24856,
+        "path": "generated/ic1219/answers/contrast_ISO_CYCLE27_28_28_BUTTERFLY_0.json",
+        "sha256": "5fcb488b9740e9cfd869467c5cdbb7cffdbea7a5b2249adb58de22180d5678da"
+      },
+      "packet": {
+        "bytes": 32391,
+        "path": "generated/ic1219/inputs/contrast_ISO_CYCLE27_28_28_BUTTERFLY_0.json",
+        "sha256": "51365e1c8bcb755f52d965daaa79a026b548069b14c23e14fd4ce5499340419c"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24917,
+        "path": "generated/ic1219/answers/contrast_ISO_CYCLE27_28_28_BUTTERFLY_1.json",
+        "sha256": "c1348e978d3c9f679225e2e3b1608f7e426eb6815ec6d3a1d0d30e08013d7adc"
+      },
+      "packet": {
+        "bytes": 32410,
+        "path": "generated/ic1219/inputs/contrast_ISO_CYCLE27_28_28_BUTTERFLY_1.json",
+        "sha256": "891919f754ffba1a5607ea6ef3945a5554c85ec7cb6d72ed826ce36355d1380c"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24958,
+        "path": "generated/ic1219/answers/contrast_ISO_CYCLE27_28_28_BUTTERFLY_2.json",
+        "sha256": "37c983bca90e782cfab69e82f760dd4744833f8564a918695f7fa70b0d7ac461"
+      },
+      "packet": {
+        "bytes": 32425,
+        "path": "generated/ic1219/inputs/contrast_ISO_CYCLE27_28_28_BUTTERFLY_2.json",
+        "sha256": "68c4d4b995e6940a1fe21bd10fa7e8e5ce89eded4f892907eacad8de5849e9f8"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24995,
+        "path": "generated/ic1219/answers/contrast_ISO_CYCLE27_28_28_BUTTERFLY_3.json",
+        "sha256": "ca625d827dc2f14942e78f28ee2b24e1b10d234e40ecd236b2b258be1d7a952e"
+      },
+      "packet": {
+        "bytes": 32410,
+        "path": "generated/ic1219/inputs/contrast_ISO_CYCLE27_28_28_BUTTERFLY_3.json",
+        "sha256": "514e9fa909dccce493dec4b276ec6382c93f3e886a81e53e2d482a5b0bf2e035"
+      }
+    }
+  ],
+  "full": [
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.133427208,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_supplied"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.001047917,
+      "status": "UNSAT",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_statemutant"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000974958,
+      "status": "UNSAT",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_wrongtransform"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.128149083,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_contrast0"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.13290675,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_contrast1"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.132610541,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_contrast2"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.128111667,
+      "status": "SAT",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_contrast3"
+    }
+  ],
+  "name": "ISO_CYCLE27_28_28_BUTTERFLY",
+  "native": {
+    "bytes": 7099,
+    "path": "scripts/ic1219_solver.cpp",
+    "sha256": "e281d3f4e2264efe8f6255bcd7ade49a26430ee1a77e12f721a50f474fae9567"
+  },
+  "reduced": [
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001902042,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny0"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001693292,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny1"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001681292,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny2"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001723708,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny3"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001836958,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny4"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000464125,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny5"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001729417,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny6"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001816,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny7"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000499541,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny8"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001662458,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny9"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.002065709,
+      "solutions": 2,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny10"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000515542,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_ISO_CYCLE27_28_28_BUTTERFLY_tiny11"
+    }
+  ],
+  "serializer": {
+    "bytes": 7346,
+    "path": "scripts/ic1219_engine.py",
+    "sha256": "ccdaf97290e4cc2f30f241c39af56cfc51aaf06bcd7f8b51be54d5c6766e8c90"
+  },
+  "state_fault": "Changing initial/reset context0 to1 moves every BOS source stencil to a disjoint slot under supplied key/naming; no plaintext letter can emit the original BOS glyph.",
+  "status": "PASS",
+  "wrong_transform_certificate": {
+    "body": 0,
+    "cell": 73,
+    "expected": 61,
+    "full_plaintext_and_key_fixed": true,
+    "wrong": 41,
+    "wrong_chart": "SQUARE"
+  }
+}

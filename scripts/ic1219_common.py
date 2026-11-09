@@ -52,7 +52,18 @@ def checkpoint(label,ledger=False):
  if ledger:paths+=['notes/IDEAS.md','README.md','data/research-map.json','research-map.html','notes/pending']
  subprocess.run(['git','add','-A','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
- subprocess.run(['git','-c','pack.threads=1','commit','-m','ISOCOPY step1219: '+label],check=True)
+ # A read-only status refresh may briefly hold the same clone's index lock.
+ # Wait for normal release; never unlink a lock or intervene in another process.
+ for attempt in range(60):
+  while (ROOT/'.git/index.lock').exists():
+   if attempt>=59:raise RuntimeError('INDEX_LOCK_NOT_RELEASED')
+   time.sleep(1);attempt+=1
+  rr=subprocess.run(['git','-c','pack.threads=1','commit','-m','ISOCOPY step1219: '+label],capture_output=True,text=True)
+  print(rr.stdout,flush=True)
+  if rr.returncode==0:break
+  if 'index.lock' not in rr.stderr:raise RuntimeError(rr.stderr)
+  time.sleep(1)
+ else:raise RuntimeError('INDEX_LOCK_NOT_RELEASED')
  for _ in range(12):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)

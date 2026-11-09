@@ -1,0 +1,66 @@
+{
+  "actual_runner": {
+    "bytes": 8385,
+    "path": "scripts/ic1219_actual.py",
+    "sha256": "f47c67bbdf28b9b8c537c598b96689e6e701e8e741627a669999f922adf04e7f"
+  },
+  "binary": {
+    "bytes": 120968,
+    "path": "generated/ic1219/solver",
+    "sha256": "0329919c0f0b50ab12992247b43345159c8f784e967d5138599c01289c95eab8"
+  },
+  "cap_seconds": 1800,
+  "controls": [
+    {
+      "bytes": 6162,
+      "path": "results/isocopy_1219_20261109/CONTROLS1219_ISO_CYCLE41_42_SWAP.json",
+      "sha256": "2f6219ae98a9f008cc119bbf5ed5da1f63939fadc23653578f28f7bd6779483c"
+    },
+    {
+      "bytes": 6387,
+      "path": "results/isocopy_1219_20261109/CONTROLS1219_ISO_CYCLE27_28_28_BUTTERFLY.json",
+      "sha256": "8df4473e987bf950aaf8785754cde44699789f49a07e7dfab9d2699c4c65c5e4"
+    },
+    {
+      "bytes": 6109,
+      "path": "results/isocopy_1219_20261109/CONTROLS1219_ISO_TRIANGLE_SWAP.json",
+      "sha256": "bc963b2039fedf57868f5dfd7d4d3d31ba848b1881bb0496f031b1e57d0992a7"
+    }
+  ],
+  "cutoff": "2026-11-09T09:14:05+00:00",
+  "decoder": {
+    "bytes": 7346,
+    "path": "scripts/ic1219_engine.py",
+    "sha256": "ccdaf97290e4cc2f30f241c39af56cfc51aaf06bcd7f8b51be54d5c6766e8c90"
+  },
+  "hosts": [
+    "ISO_CYCLE41_42_SWAP",
+    "ISO_CYCLE27_28_28_BUTTERFLY",
+    "ISO_TRIANGLE_SWAP"
+  ],
+  "hybrids": {
+    "bytes": 12143,
+    "path": "results/isocopy_1219_20261109/ISOCOPY1219.json",
+    "sha256": "b8c026810ef685ef1a8efc0f66d8d32630f643c484571a0bcf3d008155660ea6"
+  },
+  "independent": {
+    "bytes": 72728,
+    "path": "generated/ic1219/replay",
+    "sha256": "c4279a07234006ac84fbf0e0a0fe35ca16865f95e0f84d97eebe586948af9a44"
+  },
+  "independent_cpp": {
+    "bytes": 4309,
+    "path": "scripts/ic1219_replay.cpp",
+    "sha256": "4f9408cc9f4b44cbfb67fcf5a5cfccb00b9a95353f39ffc55e175bf6fd0fed3a"
+  },
+  "name": "TAIL_FREEZE1219",
+  "no_long_job": true,
+  "parents": "First two sealed1209PFXWORD7parents",
+  "purpose": "Owner explicitly authorized exact legality tail on admitted hybrids lacking any Eye call; no owner recovery gate or readable-fit credit from these ungated calls.",
+  "skeleton": {
+    "bytes": 94811,
+    "path": "results/skelr_1205_20261108/SKELETON1205.json",
+    "sha256": "b4fc5817cb7f035905065b195883bc1b118e44492de4fd705b3ecbc9b5beafc4"
+  },
+  "utc": "2026-11-09T05:59:01.410941+00:00"
+}
