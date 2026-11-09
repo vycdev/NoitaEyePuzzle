@@ -1,6 +1,6 @@
 {
-  "accepted_utc": "2026-11-08T22:45:04+00:00",
-  "checked_utc": "2026-11-08T22:49:18.367794+00:00",
+  "accepted_utc": "2026-11-09T00:18:07+00:00",
+  "checked_utc": "2026-11-09T00:21:04.025567+00:00",
   "checks": [
     {
       "current_name": "m1family_1200",
@@ -37,25 +37,48 @@
       "state": "running",
       "status": "ACCEPTED",
       "utc": "2026-11-08T22:49:18.368092+00:00"
+    },
+    {
+      "current_name": "basepre_job_1210",
+      "state": "failed",
+      "status": "PENDING_RESUME",
+      "utc": "2026-11-09T00:15:01.174931+00:00"
+    },
+    {
+      "current_name": "basepre_job_1210",
+      "state": "failed",
+      "status": "PENDING_RESUME",
+      "utc": "2026-11-09T00:16:49.949590+00:00"
+    },
+    {
+      "current_name": "basepre_job_1210",
+      "state": null,
+      "status": "ACCEPTED",
+      "utc": "2026-11-09T00:19:26.477884+00:00"
+    },
+    {
+      "current_name": "basepre_job_1210",
+      "state": null,
+      "status": "ACCEPTED",
+      "utc": "2026-11-09T00:21:04.026031+00:00"
     }
   ],
   "current_read_only": {
-    "accepted": 1794177904,
-    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-basepre_job_1210",
+    "accepted": 1794183487,
     "command": [
       "/Users/vycdev/eyeloop/venv/bin/python",
       "-B",
-      "scripts/m1r1210_launch.py"
+      "scripts/m1r1210_resume_launch.py"
     ],
-    "deadline": 1794343504,
-    "max_hours": 46.0,
+    "deadline": 1794341887,
+    "max_hours": 44.0,
     "name": "basepre_job_1210",
-    "purpose": "Unchanged LONG_DECODER_FREEZE1206 BASEPRE designs: BEATTY17 then STERN17 then conditional COSTAS19, full sweep qualification, fresh R pilots and sealed98%+equivalence gates, one Eye R+4parents only after each PASS. One worker,6GiB children, one-hour deadline reserve and NOT_RUN_TIME.",
+    "purpose": "Resume unchanged BASEPRE decoder and12sealedcalls after Git metadata sandbox denial. Authorized source clone publishes GatePASS freezes; worker reads them only. Same seeds,inputs,nulls,caps,owner rule; absolute original/new deadline minus1h; no completed R repeats.",
     "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
     "step": 1210,
     "workers": 1
   },
-  "deadline_utc": "2026-11-10T20:45:04+00:00",
+  "deadline_utc": "2026-11-10T20:18:07+00:00",
   "freeze": {
     "bytes": 37277,
     "path": "results/m1red_1210_20261108/FREEZE_JOB1210.json",
@@ -88,7 +111,7 @@
     }
   ],
   "name": "basepre_job_1210",
-  "reason": "Runner has not yet accepted this request; external current state retained read-only",
+  "reason": "Runner has not yet accepted this exact command; external current state retained read-only",
   "request": {
     "command": [
       "/Users/vycdev/eyeloop/venv/bin/python",
@@ -116,8 +139,8 @@
     "path": "results/m1red_1210_20261108/basepre/JOB_TEST1210.json",
     "sha256": "828f6c06d84b48d958470985a324bbb620afb89ea728d8534c5e6aff9b7728e9"
   },
-  "state_read_only": "running",
-  "status": "PENDING_RESUME",
+  "state_read_only": null,
+  "status": "ACCEPTED",
   "submitted": true,
   "utc": "2026-11-09T00:13:02.370350+00:00"
 }

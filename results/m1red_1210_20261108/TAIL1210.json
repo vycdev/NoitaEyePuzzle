@@ -1,6 +1,7 @@
 {
   "Eye_bytes_opened": 0,
   "branch": "FALLBACK",
+  "no_owner_gate_credit": true,
   "reduced": [
     {
       "case": 0,
@@ -408,7 +409,86 @@
       "propagations": 2739200,
       "seconds": 1800.12,
       "status": "CAPPED"
+    },
+    {
+      "base": "M1_BEATTY17",
+      "correct": null,
+      "kind": "R_full_outer",
+      "language": "FI",
+      "nodes": 696753,
+      "outer_entered": 12948,
+      "output": {
+        "bytes": 131,
+        "path": "generated/m1r1210/outputs/tail_R_full_outer_M1_BEATTY17_1.json",
+        "sha256": "ad967953668c511c405c1754a567ec7efeb5e2d8a416ee929b53f636ce3508f9"
+      },
+      "owner_gate_credit": false,
+      "propagations": 2478848,
+      "seconds": 1800.03,
+      "status": "CAPPED"
+    },
+    {
+      "base": "M1_STERN17",
+      "correct": null,
+      "kind": "R_full_outer",
+      "language": "EN",
+      "nodes": 1008320,
+      "outer_entered": 346143,
+      "output": {
+        "bytes": 134,
+        "path": "generated/m1r1210/outputs/tail_R_full_outer_M1_STERN17_0.json",
+        "sha256": "bb8d12bf0760fb97bde654483d25bd697182230fd694e75463c66a65d5182fb9"
+      },
+      "owner_gate_credit": false,
+      "propagations": 3221740,
+      "seconds": 1800.1,
+      "status": "CAPPED"
+    },
+    {
+      "base": "M1_STERN17",
+      "correct": null,
+      "kind": "R_full_outer",
+      "language": "FI",
+      "nodes": 772864,
+      "outer_entered": 461642,
+      "output": {
+        "bytes": 134,
+        "path": "generated/m1r1210/outputs/tail_R_full_outer_M1_STERN17_1.json",
+        "sha256": "bbd8192c43ebe3721bfc2351067b5bcedfbb3e17e8964ff80f3ff930059fe869"
+      },
+      "owner_gate_credit": false,
+      "propagations": 2581090,
+      "seconds": 1800.05,
+      "status": "CAPPED"
+    },
+    {
+      "base": "M1_BEATTY17",
+      "correct": null,
+      "kind": "CNF_fixed_outer",
+      "language": "EN",
+      "owner_gate_credit": false,
+      "seconds": 1800.2765107500018,
+      "status": "CAPPED"
+    },
+    {
+      "base": "M1_BEATTY17",
+      "kind": "CNF_fixed_outer",
+      "language": "FI",
+      "status": "NOT_RUN_TIME"
+    },
+    {
+      "base": "M1_STERN17",
+      "kind": "CNF_fixed_outer",
+      "language": "EN",
+      "status": "NOT_RUN_TIME"
+    },
+    {
+      "base": "M1_STERN17",
+      "kind": "CNF_fixed_outer",
+      "language": "FI",
+      "status": "NOT_RUN_TIME"
     }
   ],
-  "status": "RUNNING"
+  "status": "COMPLETE",
+  "utc": "2026-11-09T01:45:38.243050+00:00"
 }

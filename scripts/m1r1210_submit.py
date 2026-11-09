@@ -4,9 +4,10 @@ def status():
  p=ROOT/'results/longjob/generated/REQUEST.json';current=Path('/Users/vycdev/eyeloop/longjob/current.json');state=Path('/Users/vycdev/eyeloop/longjob/state')
  c=read(current)if current.exists()else None;s=state.read_text().strip()if state.exists()else None
  x=read(R/'REQUEST1210.json');x['checked_utc']=utc();x['current_read_only']=c;x['state_read_only']=s
- if c and c['name']=='basepre_job_1210':x.update(status='ACCEPTED',accepted_utc=dt.datetime.fromtimestamp(c['accepted'],dt.timezone.utc).isoformat(),deadline_utc=dt.datetime.fromtimestamp(c['deadline'],dt.timezone.utc).isoformat(),name=c['name'])
+ expected=x.get('request',{}).get('command')
+ if c and c['name']=='basepre_job_1210'and(not expected or c['command']==expected):x.update(status='ACCEPTED',accepted_utc=dt.datetime.fromtimestamp(c['accepted'],dt.timezone.utc).isoformat(),deadline_utc=dt.datetime.fromtimestamp(c['deadline'],dt.timezone.utc).isoformat(),name=c['name'])
  elif p.with_suffix('.json.rejected').exists()and read(p.with_suffix('.json.rejected')).get('name')=='basepre_job_1210':x.update(status='REJECTED',reason='Runner moved this request to REQUEST.json.rejected')
- else:x.update(status='PENDING',reason='Runner has not yet accepted this request; external current state retained read-only')
+ else:x.update(status='PENDING_RESUME'if expected and 'resume_launch'in ' '.join(expected)else'PENDING',reason='Runner has not yet accepted this exact command; external current state retained read-only')
  x.setdefault('checks',[]).append(dict(utc=utc(),status=x['status'],state=s,current_name=c.get('name')if c else None))
  dump('REQUEST1210',x);print(x['status'],x.get('deadline_utc',x.get('reason')),flush=True);return x
 def main():
