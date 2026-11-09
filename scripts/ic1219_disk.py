@@ -36,3 +36,37 @@ def delete():
  dump('DISK1219',dict(utc=utc(),deleted=rows,free_before_bytes=m['free_before_bytes'],free_after_bytes=free,net_freed_bytes=free-m['free_before_bytes'],target_15GiB=free>=15*1024**3,other_clone_sizes_read_only=external))
  print('DISK',free/1024**3,'GiB',len(rows),'folders deleted',flush=True)
 if __name__=='__main__':globals()[sys.argv[1]]()
+
+def reclaim_manifest():
+ clock('stage0_individual_reclaim');m=read(R/'DISK1219_MANIFEST.json');audit=m['audit_files'];consumers=[];hard=[]
+ for x in audit:
+  p=Path(x['path']);p=p if p.is_absolute() else ROOT/p
+  if not p.exists():continue
+  txt=p.read_text(errors='replace')
+  # Historical disk listings document existence, not an input dependency.
+  if 'DISK' in p.name.upper() or p.name in ('SKELR2_20261108.md',):continue
+  consumers.append((str(p),txt))
+  if 'PINS' in p.name or p.parent==Path('/Users/vycdev/eyeloop/prompts'):hard.append((str(p),txt))
+ selected=[];kept=[]
+ for folder in ['bf1080/outputs','cb1129/runs','cn1139/runs','ph1102/outputs','m87_1091/outputs','cf1132/runs','ct1195/outputs']:
+  p=ROOT/'generated'/folder
+  if not p.exists():continue
+  producer=int(re.search(r'(\d{4})/',folder)[1]);assert producer<=1207
+  for q in p.rglob('*'):
+   if not q.is_file() or q.is_symlink() or q.stat().st_size<8*1024**2:continue
+   rel=str(q.relative_to(ROOT))
+   # Preserve every exact filename and any directory explicitly consumed by a
+   # recent pin/task. Also preserve historical actual-puzzle outputs by name.
+   refs=[name for name,t in consumers if rel in t or q.name in t]
+   ancestors=[str(z.relative_to(ROOT)) for z in q.parents if z.is_relative_to(ROOT/'generated') and z!=ROOT/'generated']
+   refs += [name for name,t in hard if any(a in t for a in ancestors)]
+   if refs or any(w in rel.lower() for w in ('eye','actual','parent','truth','answer')):kept.append(dict(path=rel,references=sorted(set(refs)),historical_actual_name=any(w in rel.lower() for w in ('eye','actual','parent','truth','answer'))));continue
+   if subprocess.check_output(['git','ls-files','--',rel],text=True).strip():continue
+   assert subprocess.run(['git','check-ignore','-q',rel]).returncode==0
+   st=q.stat();selected.append(dict(path=rel,bytes=st.st_size,allocated_bytes=st.st_blocks*512,mtime_ns=st.st_mtime_ns,producer_step=producer,why_safe='Ignored synthetic per-call output, old producer<=1207; no exact path/name consumer in1208-1218 receipts/scripts/notes; no ancestor referenced by pins1212-1217 or task1216/1218; old disk inventories are existence listings only. Contents neither read nor hashed.'))
+ m.update(individual_reclaim=selected,individual_kept=kept,reclaim_allocated_bytes=sum(x['allocated_bytes'] for x in selected),reclaim_utc=utc(),reclaim_status='FROZEN_BEFORE_DELETE');dump('DISK1219_MANIFEST',m);print('RECLAIM_MANIFEST',len(selected),m['reclaim_allocated_bytes']/1024**3,flush=True);checkpoint('stage0 individual synthetic bulk deletion manifest')
+def reclaim_delete():
+ m=read(R/'DISK1219_MANIFEST.json');assert subprocess.check_output(['git','show','origin/main:results/isocopy_1219_20261109/DISK1219_MANIFEST.json'])==(R/'DISK1219_MANIFEST.json').read_bytes();before=shutil.disk_usage(ROOT).free
+ for x in m['individual_reclaim']:
+  p=ROOT/x['path'];assert p.is_relative_to(ROOT/'generated');st=p.stat();assert(st.st_size,st.st_mtime_ns)==(x['bytes'],x['mtime_ns']);p.unlink()
+ old=read(R/'DISK1219.json') if (R/'DISK1219.json').exists() else {};old.update(reclaim_before_bytes=before,individual_deleted=len(m['individual_reclaim']),reclaim_free_after_bytes=shutil.disk_usage(ROOT).free,reclaim_deleted_allocated_bytes=m['reclaim_allocated_bytes'],utc=utc());old['target_15GiB']=old['reclaim_free_after_bytes']>=15*1024**3;dump('DISK1219',old);print('RECLAIM_FREE',old['reclaim_free_after_bytes']/1024**3,flush=True)
