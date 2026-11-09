@@ -52,33 +52,53 @@ def greedy_tables(key):
    for a in range(27):assert set(entrance_images[b][a+27*q]for q in range(3)).isdisjoint(entrance_images[c][a+27*q]for q in range(3))
  return tuple(tables)
 def joint_tables(key):
- # A deterministic public-table constructor, never a fit to puzzle text.
- # Joint matching prevents a greedy early body from blocking a later body.
- from ortools.sat.python import cp_model
- m=cp_model.CpModel();d=designs()[13];images=[];second={}
- for b in range(9):
-  previous=atlas(13,key,ENTRANCES[b]-1-36);forbidden=[set()for _ in range(83)]
-  for state in range(8):
-   for a in range(27):
-    physical=previous[source_slot(13,state,a)];nxt=advance(13,state,a)
-    for letter in range(27):forbidden[physical].add(source_slot(13,nxt,letter))
-  vv=[m.new_int_var_from_domain(cp_model.Domain.from_values([p for p in range(83)if slot not in forbidden[p]]),f'i{b}_{slot}')for slot in range(83)];m.add_all_different(vv);images.append(vv)
- for group in [range(3),range(3,9)]:
-  for a in range(27):m.add_all_different([images[b][a+27*q]for b in group for q in range(3)])
- pairs=sorted({(source_slot(13,state,a),source_slot(13,advance(13,state,a),letter))for state in range(8)for a in range(27)for letter in range(27)})
- for b in range(3):
-  vv=[m.new_int_var(0,82,f'second{b}_{slot}')for slot in range(83)];m.add_all_different(vv);second[b]=vv
-  for u,v in pairs:m.add(images[b][u]!=vv[v])
- solver=cp_model.CpSolver();solver.parameters.num_search_workers=1;solver.parameters.random_seed=1226;solver.parameters.max_time_in_seconds=20;status=solver.solve(m)
- if status not in (cp_model.OPTIMAL,cp_model.FEASIBLE):raise ValueError(('STRICT_PUBLIC_CONSTRUCTION_'+('UNSAT'if status==cp_model.INFEASIBLE else'UNKNOWN'),key,solver.status_name(status)))
- entry=[[solver.value(v)for v in row]for row in images];later={b:[solver.value(v)for v in row]for b,row in second.items()};tables=[]
+ # Exact public construction by factoring a regular bipartite multigraph.
+ # Source parity gives each previous card exactly one allowed next context.
+ # Its three context banks each contain27cards. Edge colors are letters;
+ # all27colors occur once per bank and at most once per physical card.
+ d=designs()[13];entry={}
+ for group in [list(range(3)),list(range(3,9))]:
+  n=83;adj=[collections.Counter()for _ in range(n)];unused={}
+  for j,b in enumerate(group):
+   previous=atlas(13,key,ENTRANCES[b]-1-36);unused[b]=previous[81:]
+   for q in range(3):
+    for a in range(27):
+     forbidden={context(13,advance(13,state,a))for state in range(8)if context(13,state)==q};allowed=set(range(3))-forbidden;assert len(allowed)==1
+     bank=next(iter(allowed));adj[previous[a+27*q]][3*j+bank]+=1
+  real=3*len(group)
+  assert all(sum(row.get(bank,0)for row in adj)==27 for bank in range(real))
+  # Dummy right vertices complete an83x83 27-regular multigraph. Parallel
+  # dummy edges are harmless. A regular bipartite graph has a perfect
+  # matching by edge counting/Hall; removing it preserves regularity.
+  dummy=real;capacity=27
+  for physical in range(83):
+   deficit=27-sum(adj[physical].values())
+   while deficit:
+    count=min(deficit,capacity);adj[physical][dummy]+=count;deficit-=count;capacity-=count
+    if capacity==0:dummy+=1;capacity=27
+  assert dummy==83
+  for b in group:entry[b]=[None]*83;entry[b][81:]=unused[b]
+  for letter in range(27):
+   owner=[-1]*83;order=list(range(83));shift=(key+letter)%83;order=order[shift:]+order[:shift]
+   def augment(physical,seen):
+    for bank in sorted(adj[physical]):
+     if not adj[physical][bank]or bank in seen:continue
+     seen.add(bank)
+     if owner[bank]<0 or augment(owner[bank],seen):owner[bank]=physical;return True
+    return False
+   for physical in order:assert augment(physical,set()),('REGULAR_MATCHING_BUG',key,letter)
+   for bank,physical in enumerate(owner):
+    adj[physical][bank]-=1
+    if bank<real:entry[group[bank//3]][letter+27*(bank%3)]=physical
+  assert all(not sum(row.values())for row in adj)
+ tables=[]
  for b in range(9):
   transport=list(range(83));origin=0;body=[]
   for t in range(L[b]):
    if t in [0,28,36]:transport=list(range(83));origin=t
    base=atlas(13,key,t-origin)
    if t==ENTRANCES[b]or(b<3 and t==ENTRANCES[b]+1):
-    target=entry[b]if t==ENTRANCES[b]else later[b]
+    target=entry[b]if t==ENTRANCES[b]else match(d,body[-1],tuple(transport[x]for x in base),[],b+9)
     for rank,physical in enumerate(base):transport[physical]=target[rank]
    body.append(tuple(transport[x]for x in base))
   tables.append(tuple(body))
@@ -116,3 +136,10 @@ def strict_spans(ct):
    for i,j in itertools.combinations(range(len(bodies)),2):
     if ct[bodies[i]][starts[i]+lo:starts[i]+hi]==ct[bodies[j]][starts[j]+lo:starts[j]+hi]:return False
  return True
+
+def build_public():
+ public=[]
+ for key in range(16):
+  clock('strict_public:'+str(key));disk('strict_public');tables=all_tables(key);path=G/'pins'/f'strict_public_key{key:02d}.json';write(path,dict(key=key,tables=tables));public.append(dict(key=key,artifact=pin(path)))
+ dump('STRICT_PUBLIC_TABLES1226',dict(utc=utc(),tables=public,public_only=True,no_plants_or_Eye_used=True))
+if __name__=='__main__':build_public()

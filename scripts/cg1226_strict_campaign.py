@@ -13,15 +13,15 @@ def continue_strict(d,witness):
  dump('STRICT_ROOT1226',dict(utc=utc(),rows=rr,Eye_contrast=rr[0]['status']=='SURVIVES'and sum(x['status']=='REJECTS'for x in rr[1:])>=6));checkpoint('stage3 strict transport Eye and eight parent roots')
  if rr[0]['status']=='REJECTS':return
  # The public root filter is necessary only. Its survival is not an R decode.
+ remaining=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
+ if remaining<3368:
+  dump('STRICT_PILOT_DEFERRED1226',dict(utc=utc(),remaining=remaining,required=3368,reason='Full1800spilotcall+25mincloseoutcannotfit.'));checkpoint('strict powered pilot full-cap deferral');return
  for j in range(2):
   if j==0:pt=witness['plaintext'];key=witness['key'];sigma=witness['sigma'];ct=witness['ciphertext']
   else:
    from cg1226_geometry import iid_packet
    pt=iid_packet(1226003390000);key,sigma=draw(1226003391000,d);ct=encode(d,key,sigma,pt);assert independent(d,key,sigma,pt)==ct
   spec=dict(host=d,ct=ct,keys=[key],sigma=sigma);out=solve(spec,60);assert out['status']=='SAT'and out['plaintext']==pt
- remaining=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
- if remaining<3368:
-  dump('STRICT_PILOT_DEFERRED1226',dict(utc=utc(),remaining=remaining,required=3368,reason='Full1800spilotcall+25mincloseoutcannotfit.'));checkpoint('strict powered pilot full-cap deferral');return
  dump('STRICT_PILOT_FREEZE1226',dict(utc=utc(),host=d,cap=1800,seeds=dict(EN=1226003400000,FI=1226003400001,null=1226003401000),POWERED='Bothplants>=98%withcertifiedresidualequivalenceandexactindependentreencryption,nullUNSAT.',solver=pin(ROOT/'scripts/cg1226_strict_solver.py'),answers_sealed=True));checkpoint('strict bilingual pilot freeze')
  entries=[];answers={}
  for j,lang in enumerate(['EN','FI']):

@@ -19,6 +19,9 @@ def replay():
 def verify():
  clock('final_audit');p=read(R/'PINS1226.json')
  for x in p['pins']:assert pin(ROOT/x['path'])==x
+ old_copy=read(ROOT/'results/s2chost_1223_20261109/PINS1223.json')['copyspan']
+ for row in old_copy:
+  actual=pin(G/'pins'/Path(row['path']).name);assert actual['sha256']==row['sha256']and actual['bytes']==row['bytes']
  for f in R.glob('*FREEZE*.json'):
   x=read(f)
   for key in ['solver','model','root','full_solver','independent','null','readability']:

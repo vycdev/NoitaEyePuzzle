@@ -11,11 +11,27 @@ def close():
  p=R/'REQUEST_DRAFT_1226.json'
  if p.exists():
   req=read(p);from cg1226_gate import QUEUE,candidate
-  req['protocols']=[]
+  req['protocols']=[];req['comparison_requests']=[]
+  for ep in R.glob('EYE1226_*.json'):
+   eye_result=read(ep);variant=ep.stem.removeprefix('EYE1226_');freeze_path=R/('FREEZE1226_'+variant+'.json');freeze=read(freeze_path)
+   for row in eye_result['rows']:
+    if row['status']!='UNRUN_TIME_LIMIT':continue
+    tag=row['tag'];old=ROOT/'results/s2chost_1223_20261109'
+    if '_parent'in tag:
+     j=int(tag.rsplit('_parent',1)[1]);source=read(old/'PARENTS1223.json')['rows'][j]['input'];field='ct'
+    else:
+     j=int(tag.rsplit('_contrast',1)[1]);source=next(x['artifact']for x in read(old/('CONTROLS1223_'+variant+'.json'))['contrasts']if x['case']==j);field='ciphertext'
+    req['comparison_requests'].append(dict(tag=tag,cap_seconds=3600,status='UNSUBMITTED',freeze=pin(freeze_path),host=freeze['host'],source=source,ciphertext_field=field,solver=freeze['solver'],independent=freeze['independent'],rule='Exportonlyhost+cttoinput-onlysolver. Onlythisunstartedfrozenparent/contrast;neverretryEye. IndependentreencryptionofeverySAT.Nogatecredit.'))
+  for gp in R.glob('GATE1226_*.json'):
+   result=read(gp)
+   if result['status']=='FAIL'and any(x['status']=='UNRUN_TIME_LIMIT'for x in result['plants']+result['nulls']):
+    req['requests'].append(dict(name=result['name'],status='PARTIAL_GATE_TIME_LIMIT_NO_PASS',gate_cap=result['cap_seconds'],fresh_replacement_cases_required=True,reason='Some fullcallsdidnotfit. Preservefailedgate; do notextend orregradeit. Anewattemptrequiresfourfreshplantsandfourfreshnulls.'))
   for i,r in QUEUE:
    name,d,cap=candidate(i,r)
-   if not(R/('GATE_BUDGET1226_'+name+'.json')).exists():continue
-   req['protocols'].append(dict(name=name,host=d,cap_seconds=cap,unused_seed_base=1226001000000+r*10000+i*100,plant_languages=['EN','FI','EN','FI'],source_pin=pin(R/'SOURCES1226.json'),solver=pin(ROOT/'scripts/cg1226_transport_solver.py'),null=pin(ROOT/'scripts/cg1226_matched.py'),success='Atleast3/4>=1007/1027withcertifiedciphertextequivalenceandindependentexactallbodyreencryption; all4nullsUNSAT. Threeplantpassismarginal.',sealing='Pushnewjobfreeze beforeplantgeneration; input-onlysolver; all8outputssealedbeforeanswers.',Eye='OnPASS,separatepushedfreeze;oneEyeRplus4parents4contrastsat3600each;allSATindependentlyreencrypt;A27v3+textreview;readablestopforTier2.'))
+   rows=[x for x in req['requests']if x.get('name')==name]
+   if not rows:continue
+   renewal=any(x.get('fresh_replacement_cases_required')for x in rows)
+   req['protocols'].append(dict(name=name,host=d,cap_seconds=cap,unused_seed_base=1226001000000+r*10000+i*100+(500000 if renewal else 0),plant_languages=['EN','FI','EN','FI'],source_pin=pin(R/'SOURCES1226.json'),solver=pin(ROOT/'scripts/cg1226_transport_solver.py'),null=pin(ROOT/'scripts/cg1226_matched.py'),success='Atleast3/4>=1007/1027withcertifiedciphertextequivalenceandindependentexactallbodyreencryption; all4nullsUNSAT. Threeplantpassismarginal.',sealing='Pushnewjobfreeze beforeplantgeneration; input-onlysolver; all8outputssealedbeforeanswers.',Eye='OnPASS,separatepushedfreeze;oneEyeRplus4parents4contrastsat3600each;allSATindependentlyreencrypt;A27v3+textreview;readablestopforTier2.'))
   req.update(closeout_utc=utc(),no_job_submission=True);write(p,req)
  import importlib.metadata as md,platform
  packages={}
