@@ -29,7 +29,7 @@ def wave(entries,label,not_after=None):
      else:o=dict(status='CAPPED' if reason!='EXIT' else 'CHILD_ERROR',seconds=elapsed,code=code,reason=reason);write(op,o)
      outs[tag]=o;dump('SEAL_'+tag,dict(utc=utc(),input=pin(ip),output=pin(op),cap=cap,elapsed=elapsed,sealed_before_grading=True));del active[pid]
    if time.monotonic()-last>=30:
-    free=disk('heartbeat:'+label,False);last=time.monotonic();dump('PROGRESS1216',dict(utc=utc(),wave=label,active=[dict(tag=x[0],seconds=time.monotonic()-x[3]) for x in active.values()],pending=len(pending)));print(label,[(x[0],round(time.monotonic()-x[3])) for x in active.values()],flush=True)
+    free=disk('heartbeat:'+label,False);last=time.monotonic();write(G/'progress1216.json',dict(utc=utc(),wave=label,active=[dict(tag=x[0],seconds=time.monotonic()-x[3]) for x in active.values()],pending=len(pending)));print(label,[(x[0],round(time.monotonic()-x[3])) for x in active.values()],flush=True)
     if free<3*1024**3:
      for _,p,_,_,_,_,_,_ in active.values():p.terminate()
    if active or pending:time.sleep(1)

@@ -85,12 +85,12 @@ def main():
  clock('stage4_start');source_refresh();ds=read(R/'HOSTS1216.json')['hosts'];pil=read(R/'PILOT1216.json');gates=[];actuals=[]
  strict=read(R/'STRICT_LABELLING1216.json');passed={r['name'] for r in strict['rows'] if r['status']=='PASS'};provisional=read(R/'ADMISSION1216.json')['admitted'];admitted=[n for n in provisional if n in passed]
  dump('ADMISSION_COMPLETION1216',dict(utc=utc(),provisional=provisional,admitted=admitted,withdrawn_pending_strict_witness=[n for n in provisional if n not in passed],retained=[n for n in read(R/'ROOT1216.json')['retained'] if n in admitted],strict_labelling=pin(R/'STRICT_LABELLING1216.json'),qualification='Initialrootselectionprecededcompletionofinheritedchi-squarethreshold;originalreceiptsretained.No newly promoted host or regraded language panel/pilot. Only fully qualified hosts proceed.'))
- # Six admitted hosts can require three30minute Eye waves. Reserve those90
- # minutes,25minutecloseout and5minutecontrol/I/Omargin inside the same4hours.
+ # Reserve one full60minute qualified Eye opportunity plus25minutecloseout
+ # inside the same4hours. GatePASS has priority over ungated legality slots.
  # This allocation is frozen before any new gate plant is generated; it never
  # changes a case cap or converts an unrun control into a gate failure/success.
- stage4_deadline=DEADLINE-dt.timedelta(minutes=120)
- dump('STAGE4_BUDGET1216',dict(utc=utc(),stage4_deadline=stage4_deadline.isoformat(),reserved_seconds=7200,reason='Within4hourcap, reserve90minutes for one1800sEyelegalityslot per6admittedhosts at2workers,25minutecloseout and5minutequalification/I/Omargin; parents use remaining tail slots. Fullcall caps are never shortened.',PASS_priority='A completed fresh gatePASS releases the tail reservation for its authorized3600sEyeR/comparisons; a qualified recovery attempt has priority over ungated legality calls.',no_gate_inputs_yet=True))
+ stage4_deadline=DEADLINE-dt.timedelta(minutes=85)
+ dump('STAGE4_BUDGET1216',dict(utc=utc(),stage4_deadline=stage4_deadline.isoformat(),reserved_seconds=5100,reason='Within4hourcap, reserveone3600squalifiedEyeopportunityand25minutecloseout; unpoweredhostlegalityandcomparisonsuseavailabletailtime. Fullcall caps are never shortened.',PASS_priority='A completed fresh gatePASS releases the reservation for its authorized3600sEyeR/comparisons; a qualified recovery attempt has priority over ungated legality calls.',no_gate_inputs_yet=True))
  checkpoint('stage4 budget freeze reserves mandatory actual Eye tail slots')
  ordered=sorted(pil['rows'],key=lambda p:(max((x['seconds'] for x in p['plants']),default=float('inf')) if p['POWERED'] else float('inf'),NAMES.index(p['name'])))
  dump('GATE_QUEUE1216',dict(utc=utc(),order=[p['name'] for p in ordered if p['POWERED']],rule='Ascend the predeclared8xslowerpilot gatecap, then frozen proposalorder; prioritize completing a whole gate and Eye call within the remaining budget. No model/scorer/source change.'))
