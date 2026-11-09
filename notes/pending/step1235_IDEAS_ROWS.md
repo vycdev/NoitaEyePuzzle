@@ -1,4 +1,4 @@
-The completed opening-menu job was collected and every candidate was checked under the frozen physical replay and readability rules. Its timed-out calls remain unknown unless the fresh longer-cap calibration resolves them, and the selected long job follows the pushed freeze.
+The completed opening-menu job produced no readable text, and its full results and scoped exclusions were checked. Three fresh capped examples recovered exactly at the longer limit, so a frozen follow-up job is now rerunning the 39 undecided Eye-menu calls.
 
 |Task|Hypothesis and test|Result|Numerical scope|
 |---|---|---|---|
