@@ -83,6 +83,8 @@ host runs; all comparisons retain the same1800s cap as their Eye packet.
  checkpoint('stage5 batched exact Eye and parent legality receipts');return rows
 def main():
  clock('stage4_start');source_refresh();ds=read(R/'HOSTS1216.json')['hosts'];pil=read(R/'PILOT1216.json');gates=[];actuals=[]
+ strict=read(R/'STRICT_LABELLING1216.json');passed={r['name'] for r in strict['rows'] if r['status']=='PASS'};provisional=read(R/'ADMISSION1216.json')['admitted'];admitted=[n for n in provisional if n in passed]
+ dump('ADMISSION_COMPLETION1216',dict(utc=utc(),provisional=provisional,admitted=admitted,withdrawn_pending_strict_witness=[n for n in provisional if n not in passed],retained=[n for n in read(R/'ROOT1216.json')['retained'] if n in admitted],strict_labelling=pin(R/'STRICT_LABELLING1216.json'),qualification='Initialrootselectionprecededcompletionofinheritedchi-squarethreshold;originalreceiptsretained.No newly promoted host or regraded language panel/pilot. Only fully qualified hosts proceed.'))
  # Six admitted hosts can require three30minute Eye waves. Reserve those90
  # minutes,25minutecloseout and5minutecontrol/I/Omargin inside the same4hours.
  # This allocation is frozen before any new gate plant is generated; it never
@@ -93,11 +95,11 @@ def main():
  ordered=sorted(pil['rows'],key=lambda p:(max((x['seconds'] for x in p['plants']),default=float('inf')) if p['POWERED'] else float('inf'),NAMES.index(p['name'])))
  dump('GATE_QUEUE1216',dict(utc=utc(),order=[p['name'] for p in ordered if p['POWERED']],rule='Ascend the predeclared8xslowerpilot gatecap, then frozen proposalorder; prioritize completing a whole gate and Eye call within the remaining budget. No model/scorer/source change.'))
  for p in ordered:
-  if not p['POWERED']:continue
+  if not p['POWERED'] or p['name'] not in admitted:continue
   d=next(d for d in ds if d['name']==p['name']);g=gate(d,p,stage4_deadline);gates.append(g)
   if g['status']=='PASS':actuals.extend(actual(d,4))
  dump('STAGE4_1216',dict(utc=utc(),gates=gates,actual_calls=actuals,POWERED=pil['POWERED']));checkpoint('stage4 gate and authorized recovery stage complete')
- clock('stage5_start');root=read(R/'ROOT1216.json');admitted=read(R/'ADMISSION1216.json')['admitted'];tail=[]
+ clock('stage5_start');root=read(R/'ROOT1216.json');tail=[]
  eligible=[d for d in ds if d['name'] in admitted and not (R/f'SEAL_Eye_{d["name"]}.json').exists()]
  from m108_1216_stage3 import controls
  supplemental=[]
