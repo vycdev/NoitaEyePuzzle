@@ -7,6 +7,7 @@ G = ROOT/'generated/jc1215'
 R = ROOT/'results/jobcontrast_1215_20261109'
 for p in [G,R,*[G/x for x in ['tmp','cache','books','inputs','outputs','answers','logs']]]:
     p.mkdir(parents=True,exist_ok=True)
+(G/'.gitignore').write_text('*\n')
 for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS']:
     os.environ[k]='1'
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
@@ -47,7 +48,26 @@ def watch(force=False):
     for name,v in s['designs'].items():
         if 'rows' in v.get('Eye',{}):
             dump('JOB_EYE1215_'+name,dict(utc=utc(),result=v['Eye'],gate=v['gate'],calls={k:z for k,z in s['completed'].items() if k.startswith('eye_'+name)},foreground_Eye_bytes_opened=0))
+    pub=R/'PUBLICATION1215.json'
+    pp=read(pub) if pub.exists() else dict(rows=[])
+    published={n for r in pp['rows'] for n in r.get('designs',[]) if r.get('returncode')==0}
+    confirmed={r.get('design') for r in pp['rows'] if r.get('event')=='WORKER_PICKUP_CONFIRMED'}
+    for name in published-confirmed:
+        tag='eye_'+name
+        if name in s.get('published_freezes',{}) and (tag in s['active'] or tag in s['completed']):
+            append('PUBLICATION1215',dict(utc=utc(),event='WORKER_PICKUP_CONFIRMED',design=name,publication=s['published_freezes'][name],Eye_imports=s['Eye_imports'],Eye_call=s['completed'].get(tag,s['active'].get(tag))))
     return x
+def publication():
+    s=read(JOB/'PROGRESS.json')
+    ready=[n for n,v in s['designs'].items() if v.get('gate',{}).get('status')=='PASS' and not (ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json').exists() and (JOB/f'PUBLICATION_REQUEST_{n}.json').exists()]
+    if ready:
+        clock('publication');assert disk('publication')
+        checkpoint('publication preflight with current contrast receipts')
+        log=G/('logs/publication_'+utc().replace(':','')+'.log')
+        with log.open('w') as f: p=subprocess.run([PY,'-B','scripts/m1r1210_publish.py'],stdout=f,stderr=subprocess.STDOUT,timeout=300)
+        append('PUBLICATION1215',dict(utc=utc(),designs=ready,returncode=p.returncode,log=pin(log),published=[pin(ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json') for n in ready if (ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json').exists()]))
+        assert p.returncode==0,log.read_text();watch(True)
+    return ready
 def checkpoint(label):
     paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('jc1215_*')]+[str(R.relative_to(ROOT)),'notes/JOBCONTRAST_20261109.md','notes/pending/step1215_IDEAS_ROWS.md']
     paths=[p for p in paths if (ROOT/p).exists()]
