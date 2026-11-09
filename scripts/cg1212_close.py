@@ -39,6 +39,7 @@ def main():
     cg.report()
     with (ROOT/'notes/CARRYGATE_20261108.md').open('a')as f:
         f.write('\nA concurrent Git push caused one checkpoint-only interruption after the second gate wave. CHECKPOINT_RESUME1212 records the cause and hash-checked replay of the four immutable seals; no native call was repeated, shortened or interrupted, no answer was opened, and the original deadline was retained.\n')
+        f.write('\nTiming retains the frozen five-second native flush reserve: 1,795 native seconds inside each 1,800-second outer tail/gate cap, and 3,595 inside the 3,600-second Eye/parent caps. No call was shortened from those frozen settings.\n')
         if (R/'GATE_CALLS1212.json').exists():f.write('\nGate per-call statuses, native seconds and visited depths: '+json.dumps([cg.location(o)|dict(tag=o['tag'])for o in oo],sort_keys=True)+'.\n')
         f.write(f"\nCloseout: {qa['charged_seconds']:.3f} awake seconds charged; {free/1024**3:.2f} GiB free. {len(rows)} native children reaped, maximum RSS {qa['peak_rss_bytes']} bytes. Independent gate replay, frozen-pin verification, all eleven map tests and staged artifact checks pass. GENERATED_MANIFEST1212 lists owned bulk, seeds, dependencies and regeneration instructions. RECEIPT_INDEX1212 indexes the new compact receipts.\n")
     write(R/'RECEIPT_INDEX1212.json',dict(files=[pin(p)for p in sorted(R.iterdir())if p.is_file()and p.name!='RECEIPT_INDEX1212.json'],index_excludes_itself=True))

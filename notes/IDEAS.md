@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1212 -->
+## Daily summary — November 9, 2026, step 1212
+
+We ran the frozen recovery check on four new practice message sets and four comparison samples.
+The practice check passed, with correct-character counts of 1027, 1027, 1027, 1027 out of 1,027.
+The real messages were rejected by this exact carry-between-messages rule, as were all completed comparison samples.
+No readable Eye text appeared.
+The next task is to compare the independent host audit before changing the puzzle rule.
+<!-- END_DAILY_STEP1212 -->
+
 <!-- BEGIN_DAILY_STEP1208 -->
 ## Daily summary — November 8, 2026, step 1208
 
@@ -27132,3 +27142,39 @@ The finished job's gates independently regrade as reported, with KEYROW12 margin
 |1208 SKELR3 disk|1|File-level dependency checks permit deleting obsolete per-call bulk while preserving reusable inputs.|At least8GiB free for the full frozen comparison.|Committed manifest before deletion, exact recent path references and used-script readers/globs, ignored pre1181 folders with no tracked files.|NOTHING — maintenance completed, no cipher claim.|461files;12.51GiB reclaimed;17.93GiB final free. [Report](SKELR3_20261108.md), [manifest](../results/skelr3_1208_20261108/DISK1208_MANIFEST.json).|
 |1208 SKELR3 matched|1|The frozen S2 letter-free equalities accelerate unknown-key practice recovery, with S1 a no-op on reset M1-6.|Legal planted-key SAT or at least3x depth/speed, then a powered fresh pilot before any owner gate.|Pinned600s S2/S1 vs sealed R on M1-6; fresh600s R/S2 CARRY and A30, plus1800s tail; supplied-key and wrong-skeleton controls.|UNCLEAR — capped recovery is UNKNOWN for model exclusion; no readable Eye output.|Stage1success=True;S1within3=True;POWERED=True;tail2/6. [Matched](../results/skelr3_1208_20261108/MATCHED1208.json), [tail](../results/skelr3_1208_20261108/TAIL1208.json).|
 <!-- END_ROWS_STEP1208 -->
+
+
+The fixed rules for the later characters reject the Eye messages and all eight comparison packets, while eight valid synthetic packets survive. We tested fourteen clock designs and carried 2 through decoding tests, with no readable Eye text.
+
+|Tier 1 row|Hypothesis / test|Verdict and exact scope|
+|---|---|---|
+|1211 HOST CORE|Seven one-component necessary-filter relaxations, 200 host plants each, Eye+8 sealed parents|HOST_CORE_FOUND: post-49 chart/phase and fixed suffix detent are alternative single-component removals that pass; first 49 removal still rejects all 6,533,760 AF tuples in 9/9 packets.|
+|1211 SUFFIX EXCLUSION|Prefix-law-independent post-49 necessary domains; 3 random laws×200+40 shared-prefix controls|PROVED only for pinned A27/AF/rank/chart/linear-phase/offset/shared-naming host with one seven-value suffix detent per body. 2,520 positive checks; no wider cipher exclusion.|
+|1211 CONTRAST|Eight new host-legal tail swaps with synthetic locks and exact key witnesses|8/8 full-filter SAT; one legal-base/key conditional family, not literal Eye lock values or an unconditional population estimate.|
+|1211 PRIME_BEAT|Scoped new public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 157/151 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 SQUARE_BEAT|Scoped new public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 150/155 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 FIBONACCI_BEAT|Scoped new public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 144/148 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 TERNARY_FOLD|Scoped new public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 151/155 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 GRAY_FOLD|Extension public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 155/158 of 200; K50 6/6; UNSAT. No readable Eye text or independent SIGNAL.|
+|1211 BINARY_RUN|Scoped new public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 148/149 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 ZECKENDORF_BEAT|Scoped new public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 153/151 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 LATTICE_DISK|Scoped new public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 152/149 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 STAIR7|Extension public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 154/155 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 STAIR11|Extension public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 145/148 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 TWO_RATE|Extension public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 155/157 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 QUADRATIC_STAIR|Extension public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 161/157 of 200; K50 6/6; UNSAT. No readable Eye text or independent SIGNAL.|
+|1211 CUBIC_STAIR|Extension public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 156/153 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 TRIANGULAR_STAIR|Extension public post-49 clock; 32.639482+413.899301 bits; 224 total separation witnesses across 14 designs|EN/FI joint 156/155 of 200; K50 6/6; Eligible, not retained. No readable Eye text or independent SIGNAL.|
+|1211 GRAY_FOLD recovery gate|Fresh R pilots, 12 complete finite sets/6 cross 49, 4 plants+4 matched nulls at 600 s|PASS; 4/4 plants pass owner 98%+equivalence rule; nulls complete UNSAT=True. Exact full/prefix physical replay passes.|
+|1211 QUADRATIC_STAIR recovery gate|Fresh R pilots, 12 complete finite sets/6 cross 49, 4 plants+4 matched nulls at 420 s|PASS; 4/4 plants pass owner 98%+equivalence rule; nulls complete UNSAT=True. Exact full/prefix physical replay passes.|
+
+Report: [MARATHON107](../MARATHON107_20261108.md). Compact receipts: results/marathon107_1211_20261108/. No shared ledger/map/README/AGENTS edits.
+
+
+<!-- BEGIN_ROWS_STEP1212 -->
+|Step|Tier|Hypothesis|Test|Result|Evidence|
+|---|---|---|---|---|---|
+|1212 CARRYGATE|1|Frozen CARRY plus S2 can recover fresh puzzle text before one actual-input decode.|Four 1800s plants and four nulls; all8 sealed before grading; owner98% plus legal equivalence.|Gate PASS; correct [1027, 1027, 1027, 1027]; Eye UNSAT; caps remain UNKNOWN.|[Report](CARRYGATE_20261108.md), [gate](../results/carrygate_1212_20261108/GATE1212.json).|
+|1212 synthetic tail|1|Fresh expanded-alphabet and six-state practice packets test search power separately from the frozen Eye verdict.|A30 S2/R on EN, FI and a structural null, then two M1-6 S2 plants; 1800s caps, fresh reserved books/seeds.|COMPLETE; call statuses ['CAPPED', 'CAPPED', 'CAPPED', 'CAPPED', 'CAPPED', 'CAPPED', 'CAPPED', 'CAPPED']; no gate credit or Eye regrading.|[Tail](../results/carrygate_1212_20261108/TAIL1212.json).|
+|1212 prior-result map|1|Accurately scoped prior AF/PROUHET13 verdicts aid host comparison.|Read-only m1family1200 RESULT plus PFXSPLIT1209 note; no Eye bytes.|Four m1family and two prefix-clock Eye UNSAT entries; parents UNSAT too, little Eye-specific contrast.|[Receipt](../results/carrygate_1212_20261108/LEDGER_PRIOR1212.json).|
+<!-- END_ROWS_STEP1212 -->

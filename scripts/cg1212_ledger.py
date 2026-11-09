@@ -45,7 +45,7 @@ def main():
             +'No readable Eye text appeared.\n'
             +'The next task is to compare the independent host audit before changing the puzzle rule.\n')
         marker='<!-- BEGIN_DAILY_STEP1212 -->';end='<!-- END_DAILY_STEP1212 -->'
-        text=p.read_text()
+        text=p.read_bytes().decode('utf-8')
         if marker in text:text=text[:text.index(marker)]+text[text.index(end)+len(end):].lstrip('\n')
         text=marker+'\n## Daily summary — November 9, 2026, step 1212\n\n'+daily+end+'\n\n'+text
         marker='<!-- BEGIN_ROWS_STEP1212 -->';end='<!-- END_ROWS_STEP1212 -->'
@@ -57,7 +57,7 @@ def main():
             status=[v['output']['status']for v in calls]
             text+=f"|1212 synthetic tail|1|Fresh expanded-alphabet and six-state practice packets test search power separately from the frozen Eye verdict.|A30 S2/R on EN, FI and a structural null, then two M1-6 S2 plants; 1800s caps, fresh reserved books/seeds.|{t['status']}; call statuses {status}; no gate credit or Eye regrading.|[Tail](../results/carrygate_1212_20261108/TAIL1212.json).|\n"
         text+='|1212 prior-result map|1|Accurately scoped prior AF/PROUHET13 verdicts aid host comparison.|Read-only m1family1200 RESULT plus PFXSPLIT1209 note; no Eye bytes.|Four m1family and two prefix-clock Eye UNSAT entries; parents UNSAT too, little Eye-specific contrast.|[Receipt](../results/carrygate_1212_20261108/LEDGER_PRIOR1212.json).|\n'+end+'\n'
-        p.write_text(text)
+        p.write_bytes(text.encode('utf-8'))
         node=next(n for n in data['nodes']if n['id']=='skelr-1205')
         add=f" Step1212 frozen owner gate {g['status']}, correct {correct}; CARRY+S2 Eye {eye['status']}. Parent and ordered tail details in CARRYGATE. Complete UNSAT is scoped to CARRY+S2, not other hosts; capped searches remain UNKNOWN."
         if ' Step1212 'in node['observed']:node['observed']=node['observed'].split(' Step1212 ')[0]
