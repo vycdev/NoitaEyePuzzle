@@ -1,9 +1,29 @@
 {
-  "Eye_imports": 0,
+  "Eye_imports": 1,
   "active": [
-    "gate_M1_BEATTY17_3_null"
+    "gate_M1_STERN17_2"
   ],
   "completed": {
+    "eye_M1_BEATTY17": {
+      "seconds": 270.164869458,
+      "status": "UNSAT"
+    },
+    "eye_M1_BEATTY17_null0": {
+      "seconds": 283.002617791,
+      "status": "UNSAT"
+    },
+    "eye_M1_BEATTY17_null1": {
+      "seconds": 268.996087583,
+      "status": "UNSAT"
+    },
+    "eye_M1_BEATTY17_null2": {
+      "seconds": 274.750512583,
+      "status": "UNSAT"
+    },
+    "eye_M1_BEATTY17_null3": {
+      "seconds": 271.18858475,
+      "status": "UNSAT"
+    },
     "gate_M1_BEATTY17_0": {
       "seconds": 290.349497084,
       "status": "SAT"
@@ -32,12 +52,44 @@
       "seconds": 415.528767459,
       "status": "SAT"
     },
+    "gate_M1_BEATTY17_3_null": {
+      "seconds": 462.327946792,
+      "status": "UNSAT"
+    },
+    "gate_M1_STERN17_0": {
+      "seconds": 123.314549083,
+      "status": "SAT"
+    },
+    "gate_M1_STERN17_0_null": {
+      "seconds": 183.66564125,
+      "status": "UNSAT"
+    },
+    "gate_M1_STERN17_1": {
+      "seconds": 286.49383175,
+      "status": "SAT"
+    },
+    "gate_M1_STERN17_1_null": {
+      "seconds": 462.774298083,
+      "status": "UNSAT"
+    },
+    "parent_M1_BEATTY17": {
+      "seconds": 0.9053908750065602,
+      "status": "PASS"
+    },
     "pilot_M1_BEATTY17_0": {
       "seconds": 182.294868792,
       "status": "SAT"
     },
     "pilot_M1_BEATTY17_1": {
       "seconds": 245.103625583,
+      "status": "SAT"
+    },
+    "pilot_M1_STERN17_0": {
+      "seconds": 115.381572584,
+      "status": "SAT"
+    },
+    "pilot_M1_STERN17_1": {
+      "seconds": 227.692651791,
       "status": "SAT"
     },
     "qualification_M1_BEATTY17_0": {
@@ -47,11 +99,396 @@
     "qualification_M1_BEATTY17_1": {
       "seconds": 299.790869875,
       "status": "SAT"
+    },
+    "qualification_M1_STERN17_0": {
+      "seconds": 634.657678334,
+      "status": "SAT"
+    },
+    "qualification_M1_STERN17_1": {
+      "seconds": 253.773575208,
+      "status": "SAT"
+    }
+  },
+  "designs": {
+    "M1_BEATTY17": {
+      "Eye": {
+        "one_Eye_R_call": true,
+        "publication": {
+          "bytes": 580,
+          "path": "results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_M1_BEATTY17.json",
+          "sha256": "b17a840d9b0a16ca15ddc4ba716bad7431a6183fb13ecc8fa395e23212e47b8e"
+        },
+        "readability_report_only": true,
+        "readable_Eye": false,
+        "rows": [
+          {
+            "readable": false,
+            "seconds": 270.164869458,
+            "selection": {
+              "members": [],
+              "selected": "none"
+            },
+            "status": "UNSAT",
+            "tag": "eye_M1_BEATTY17"
+          },
+          {
+            "readable": false,
+            "seconds": 283.002617791,
+            "selection": {
+              "members": [],
+              "selected": "none"
+            },
+            "status": "UNSAT",
+            "tag": "eye_M1_BEATTY17_null0"
+          },
+          {
+            "readable": false,
+            "seconds": 268.996087583,
+            "selection": {
+              "members": [],
+              "selected": "none"
+            },
+            "status": "UNSAT",
+            "tag": "eye_M1_BEATTY17_null1"
+          },
+          {
+            "readable": false,
+            "seconds": 274.750512583,
+            "selection": {
+              "members": [],
+              "selected": "none"
+            },
+            "status": "UNSAT",
+            "tag": "eye_M1_BEATTY17_null2"
+          },
+          {
+            "readable": false,
+            "seconds": 271.18858475,
+            "selection": {
+              "members": [],
+              "selected": "none"
+            },
+            "status": "UNSAT",
+            "tag": "eye_M1_BEATTY17_null3"
+          }
+        ]
+      },
+      "gate": {
+        "all_outputs_sealed_before_answers": true,
+        "null_grades": [
+          {
+            "cap_is_not_UNSAT": false,
+            "no_plaintext_output": true,
+            "readable": false,
+            "status": "UNSAT",
+            "success": true
+          },
+          {
+            "cap_is_not_UNSAT": false,
+            "no_plaintext_output": true,
+            "readable": false,
+            "status": "UNSAT",
+            "success": true
+          },
+          {
+            "cap_is_not_UNSAT": false,
+            "no_plaintext_output": true,
+            "readable": false,
+            "status": "UNSAT",
+            "success": true
+          },
+          {
+            "cap_is_not_UNSAT": false,
+            "no_plaintext_output": true,
+            "readable": false,
+            "status": "UNSAT",
+            "success": true
+          }
+        ],
+        "owner_gate_credit": true,
+        "plant_grades": [
+          {
+            "accuracy": 1.0,
+            "book": 160,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "EN",
+            "residuals": 0,
+            "seconds": 290.349497084,
+            "selection": {
+              "members": [
+                {
+                  "exact_reencryption": true,
+                  "member": "identity",
+                  "score": -9.862155428972045,
+                  "scores": {
+                    "EN": -9.862155428972045,
+                    "FI": -12.925968735646089
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027
+          },
+          {
+            "accuracy": 0.9990262901655307,
+            "book": 205,
+            "correct": 1026,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "EN",
+            "residuals": 1,
+            "seconds": 143.517411333,
+            "selection": {
+              "members": [
+                {
+                  "exact_reencryption": true,
+                  "member": "identity",
+                  "score": -9.805204406040552,
+                  "scores": {
+                    "EN": -9.805204406040552,
+                    "FI": -13.074070794939889
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027
+          },
+          {
+            "accuracy": 1.0,
+            "book": 41120,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "FI",
+            "residuals": 0,
+            "seconds": 162.861249083,
+            "selection": {
+              "members": [
+                {
+                  "exact_reencryption": true,
+                  "member": "identity",
+                  "score": -9.054110531962866,
+                  "scores": {
+                    "EN": -12.716252325584431,
+                    "FI": -9.054110531962866
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027
+          },
+          {
+            "accuracy": 1.0,
+            "book": 51375,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "FI",
+            "residuals": 0,
+            "seconds": 415.528767459,
+            "selection": {
+              "members": [
+                {
+                  "exact_reencryption": true,
+                  "member": "identity",
+                  "score": -9.499773232172775,
+                  "scores": {
+                    "EN": -12.828285538125417,
+                    "FI": -9.499773232172775
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027
+          }
+        ],
+        "plant_successes": 4,
+        "status": "PASS"
+      },
+      "pilot": {
+        "all_outputs_sealed_before_answers": true,
+        "null_grades": [],
+        "owner_gate_credit": false,
+        "plant_grades": [
+          {
+            "accuracy": 1.0,
+            "book": 86,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "EN",
+            "residuals": 0,
+            "seconds": 182.294868792,
+            "selection": {
+              "members": [
+                {
+                  "exact_reencryption": true,
+                  "member": "identity",
+                  "score": -9.728650719342175,
+                  "scores": {
+                    "EN": -9.728650719342175,
+                    "FI": -13.100888750669665
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027
+          },
+          {
+            "accuracy": 1.0,
+            "book": 41053,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "FI",
+            "residuals": 0,
+            "seconds": 245.103625583,
+            "selection": {
+              "members": [
+                {
+                  "exact_reencryption": true,
+                  "member": "identity",
+                  "score": -10.336418420187062,
+                  "scores": {
+                    "EN": -12.911838375889625,
+                    "FI": -10.336418420187062
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027
+          }
+        ],
+        "plant_successes": 2,
+        "status": "POWERED"
+      },
+      "qualification": {
+        "owner_gate_credit": false,
+        "rows": [
+          {
+            "full_sweep": true,
+            "outer_entered": 17423360,
+            "seconds": 603.236847083,
+            "status": "SAT"
+          },
+          {
+            "full_sweep": true,
+            "outer_entered": 17423360,
+            "seconds": 299.790869875,
+            "status": "SAT"
+          }
+        ],
+        "status": "QUALIFIED"
+      },
+      "status": "DONE"
+    },
+    "M1_STERN17": {
+      "pilot": {
+        "all_outputs_sealed_before_answers": true,
+        "null_grades": [],
+        "owner_gate_credit": false,
+        "plant_grades": [
+          {
+            "accuracy": 1.0,
+            "book": 86,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "EN",
+            "residuals": 0,
+            "seconds": 115.381572584,
+            "selection": {
+              "members": [
+                {
+                  "exact_reencryption": true,
+                  "member": "identity",
+                  "score": -9.59410276982588,
+                  "scores": {
+                    "EN": -9.59410276982588,
+                    "FI": -12.945526254819283
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027
+          },
+          {
+            "accuracy": 1.0,
+            "book": 41053,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "FI",
+            "residuals": 0,
+            "seconds": 227.692651791,
+            "selection": {
+              "members": [
+                {
+                  "exact_reencryption": true,
+                  "member": "identity",
+                  "score": -10.11570879138117,
+                  "scores": {
+                    "EN": -12.898307741148185,
+                    "FI": -10.11570879138117
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027
+          }
+        ],
+        "plant_successes": 2,
+        "status": "POWERED"
+      },
+      "qualification": {
+        "owner_gate_credit": false,
+        "rows": [
+          {
+            "full_sweep": true,
+            "outer_entered": 17423360,
+            "seconds": 634.657678334,
+            "status": "SAT"
+          },
+          {
+            "full_sweep": true,
+            "outer_entered": 17423360,
+            "seconds": 253.773575208,
+            "status": "SAT"
+          }
+        ],
+        "status": "QUALIFIED"
+      }
     }
   },
   "name": "basepre_job_1210",
-  "phase": "gate_M1_BEATTY17",
+  "phase": "gate_M1_STERN17",
   "read_only": true,
   "state": "running",
-  "utc": "2026-11-08T23:48:09.974658+00:00"
+  "utc": "2026-11-09T01:55:36.652968+00:00"
 }
