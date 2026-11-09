@@ -11,7 +11,11 @@ def plant(lang,seed):
 
 def grade_literal(o,a,cap):
  if o['status']!='SAT':return dict(status=o['status'],success=False,seconds=o['seconds'])
- d=a['host'];assert physical(d,o['key'],o['sigma'],o['plaintext'])==a['ciphertext'];assert physical(d,a['key'],a['sigma'],a['plaintext'])==a['ciphertext'];correct=sum(x==y for x,y in zip(sum(o['plaintext'],[]),sum(a['plaintext'],[])));return dict(status='SAT',seconds=o['seconds'],correct=correct,success=correct>=1007 and o['seconds']<=cap,exact_independent_reencryption=True,residual_equivalence_certified=True)
+ d=a['host']
+ for cl in read(G/'pins/SKELETON1221.json')['levels']['S2c']:
+  kept=[c for c in cl if c!=[7,58]]
+  assert len({o['plaintext'][b][t]for b,t in kept})<=1
+ assert physical(d,o['key'],o['sigma'],o['plaintext'])==a['ciphertext'];assert physical(d,a['key'],a['sigma'],a['plaintext'])==a['ciphertext'];correct=sum(x==y for x,y in zip(sum(o['plaintext'],[]),sum(a['plaintext'],[])));return dict(status='SAT',seconds=o['seconds'],correct=correct,success=correct>=1007 and o['seconds']<=cap,exact_independent_reencryption=True,residual_equivalence_certified=True)
 
 def run():
  clock('literal_tail',True);d=next(x for x in hosts()if x['index']==13 and x['transport_round']==1)
