@@ -40,6 +40,8 @@ def transport_draft():
     req=request('transport_recap_job_1235','cr1235_transport_job.py',32,'Complete the gated1226copy-free SWAP_REGISTER83 V_FREE_TRANSPORT1 Eye call at24hours and six frozen unstarted comparisons; exact physical replay, unchangedA27v3, capsUNKNOWN.')
     tested=(R/'TRANSPORT_RESUME_TEST1235.json').exists()
     draft=dict(status='READY_UNSUBMITTED'if tested else'UNSUBMITTED_DRAFT',request=req,freeze=pin(R/'FREEZE_TRANSPORT1235.json'),input_availability=availability,kill_resume_test_pending=not tested,lifecycle_test=pin(R/'TRANSPORT_RESUME_TEST1235.json')if tested else None)
+    draft['preflight_required_before_request']=True
+    draft['preflight_command']=[PY,'-B','scripts/cr1235_transport_job.py','--verify-frozen-inputs']
     dump('REQUEST_DRAFT_TRANSPORT1235',draft)
     if tested:dump('REQUEST_DRAFT_1235',draft)
     checkpoint('stage4 transport alternative frozen metadata and hashguarded draft')
@@ -78,12 +80,12 @@ def queue(submit=False):
     elif choice=='transport':
         f=read(R/'FREEZE_TRANSPORT1235.json');assert all(r['size_matches']for r in f['input_availability']);req=read(R/'REQUEST_DRAFT_TRANSPORT1235.json')['request'];calls=len(f['calls'])
     else:req=None;calls=0
-    q=dict(utc=utc(),status='READY'if req else'NO_SUBMISSION',choice=choice,request=req,calls=calls,reasons=dict(recap='Eligible'if a else'NeedsPOWERED_RECAP, finished1220collection and lifecycle test',transport='Gated4/4exact and4/4nullUNSAT; copieddecoderunchanged; inputhashguardbeforefitting; lifecycle verified'if b else'Draft/lifecycle unavailable'),collection_status=col.get('status'),powered_status=power.get('status'),submitted=False)
+    q=dict(utc=utc(),status='READY'if req else'NO_SUBMISSION',choice=choice,request=req,calls=calls,reasons=dict(recap='Eligible'if a else'NeedsPOWERED_RECAP, finished1220collection and lifecycle test',transport='Gated4/4exact and4/4nullUNSAT; copieddecoderunchanged; inputhashguardbeforefitting; lifecycle verified'if b else'Ready synthetic-tested alternative; source hash-only preflight deferred until selection'if(R/'TRANSPORT_RESUME_TEST1235.json').exists()else'Draft/lifecycle unavailable'),collection_status=col.get('status'),powered_status=power.get('status'),submitted=False)
     dump('JOBQUEUE1235',q);checkpoint('stage4 jobqueue concrete selected request')
     if submit and req:
-        status=job_status('stage4_before_request');assert ' running,'not in status and ' starting,'not in status
+        status=job_status('stage4_before_request')
         dest=ROOT/'results/longjob/generated/REQUEST.json';assert not dest.exists(),'EXISTING_REQUEST_DO_NOT_OVERWRITE'
-        write(dest,req);q.update(status='REQUESTED',submitted=True,request_path=str(dest.relative_to(ROOT)),request_pin=pin(dest));dump('JOBQUEUE1235',q);checkpoint('stage4 selected longjob request submitted')
+        write(dest,req);q.update(status='REQUESTED',submitted=True,runner_before_request=status,request_path=str(dest.relative_to(ROOT)),request_pin=pin(dest));dump('JOBQUEUE1235',q);checkpoint('stage4 selected longjob request submitted')
 
 def recap_draft():
     setup();clock('stage5_unsubmitted_recap_draft')

@@ -196,13 +196,13 @@
       "size_matches": true
     }
   ],
-  "input_guard": "Only accepted frozen job opens source packets read-only from lane2. Verify exactSHA256 and byte length against original frozen seals before exporting host+ct. Any mismatch aborts before fitting. No executor input payload read/hash.",
+  "input_guard": "Hash-only preflight of the pushed frozen program verifies exactSHA256/bytes before a selected transport request. It does not parse a packet or fit a puzzle key. Only accepted jobcopy parses source packets read-only from lane2 and exports host+ct, after repeating every hash check. Any mismatch aborts before fitting.",
   "max_hours": 32,
   "pins": [
     {
-      "bytes": 7353,
+      "bytes": 9133,
       "path": "scripts/cr1235_collect.py",
-      "sha256": "eb60250c949000356aae1bc8be82c257f1887ee413e122f4d6b7eb5763b701c7"
+      "sha256": "4c0890c32602b3e2a4b20ffcedd3b3872dd809eb5501fbe5ca2f31a11e3bfe34"
     },
     {
       "bytes": 5772,
@@ -210,9 +210,9 @@
       "sha256": "3b04b8e2e04b0bc9628ca30789d82e0afc0340f6199c7a7a0fff1e3555e39bcc"
     },
     {
-      "bytes": 6614,
+      "bytes": 6845,
       "path": "scripts/cr1235_job.py",
-      "sha256": "8758dc0cb61789738b95ee33837b80e1fdc524232db74aa991639d1a1fb31921"
+      "sha256": "875a3ec27cc1d78f2277cd18734178b9abecc192d677a17b323afb1133b147fe"
     },
     {
       "bytes": 3068,
@@ -233,6 +233,11 @@
       "bytes": 3155,
       "path": "scripts/cr1235_rehearsal.py",
       "sha256": "d61a3f5b495bff00222356e7acdf475199133b26ba8ca5f0f7d8c91cee2bd4e6"
+    },
+    {
+      "bytes": 2247,
+      "path": "scripts/cr1235_reservation_check.py",
+      "sha256": "adc332963a9a10fe1a4a4a21cb2c4d93612fdee9d3c0b43812e2950683198f40"
     },
     {
       "bytes": 3616,
@@ -260,14 +265,19 @@
       "sha256": "1389fb647ea84f6460bca46520552bfae90f5632279cf96fc752a3a1c4254685"
     },
     {
-      "bytes": 6823,
+      "bytes": 8378,
       "path": "scripts/cr1235_transport_job.py",
-      "sha256": "5fb8160649d1c4c999fb0efba5199783cef192766bfaf8f37203abde0d091952"
+      "sha256": "ed557d3cfc8d3a2c83a904723ff41fbf06452f06e059f81741d6e8d2011daeb3"
     },
     {
       "bytes": 7051,
       "path": "scripts/cr1235_transport_models.py",
       "sha256": "25e983bde4498bfb8acdf1256bf87739f0cdfbdfa18636d430bf406e8676e39e"
+    },
+    {
+      "bytes": 3154,
+      "path": "scripts/cr1235_transport_rehearsal.py",
+      "sha256": "39fef63e5865ed2bc675a088dc1aeee847ee75e18b1e19610eab661470d3b5b1"
     },
     {
       "bytes": 2349,
@@ -358,6 +368,6 @@
   "rules": "Authorized24hcompletion of copy-freeEyecall plus only6unstarted comparisons at their frozen3600s caps; no retry ofparent0/1; same literal decoder/fair16orientation schedule. AnySAT legal physical1027cellreencryption and unchangedA27v3. CapsUNKNOWN. This call is not settled by the copy-dependentS3literal-copy root.",
   "status": "DRAFT_READY_FOR_SYNTHETIC_LIFECYCLE_TEST",
   "total_solver_hours": 30.0,
-  "utc": "2026-11-09T20:19:48.330847+00:00",
+  "utc": "2026-11-09T21:32:37.482961+00:00",
   "workers": 1
 }
