@@ -1,0 +1,810 @@
+{
+  "Eye_parent_bytes_read": 0,
+  "caveat": "This does not remove public host charts, ALIGN constants or encoder reset actions. Those are fixed mechanics, not source equality clauses. Synthetic source copies may affect recovery power but cannot cause these exact unconstrained UNSATs.",
+  "collapsing": "No eligible decoder has a source-copy equality parameter to remove. Shared suffix-filter relaxations are not claimed to make distinct prefix encoders identical.",
+  "copy_implicated_cores": [],
+  "copy_implicated_count": 0,
+  "eligible_decoders": 14,
+  "excluded": [
+    {
+      "reason": "Owner excludes all six 1216 atlas hosts and descendants; no new model test or decoder run",
+      "steps": [
+        1216,
+        1217,
+        1219,
+        1221
+      ]
+    },
+    {
+      "reason": "CARRY1212 explicitly skipped; 1227 already certifies copy-free Eye and two parents UNSAT",
+      "steps": [
+        1212
+      ]
+    },
+    {
+      "reason": "Saddle explicitly skipped; death already in prefix",
+      "steps": [
+        1226
+      ]
+    },
+    {
+      "reason": "No completed fresh PASS plus Eye R UNSAT for an additional eligible decoder; legality-only calls, unpowered gates and pending job results do not qualify",
+      "steps": [
+        1202,
+        1203,
+        1204,
+        1205,
+        1207,
+        1208,
+        1214,
+        1218,
+        1220,
+        1222
+      ]
+    }
+  ],
+  "fail_criterion_triggered": true,
+  "logical_reason": "For all14, the frozen search already allowed arbitrary plaintext at repeated passages. Adding the126 retained opening/mask ties only restricts that set. Existing UNSAT therefore implies UNSAT with those ties and no copies, without a repeated Eye call.",
+  "rows": [
+    {
+      "Eye_receipt": {
+        "bytes": 3581,
+        "path": "results/marathon107_1211_20261108/EYE1211_GRAY_FOLD.json",
+        "sha256": "254712117855618403d20802da2f9b7d3c4569eedb199a4de80fb861fb19732e"
+      },
+      "Eye_seconds": 90.612862958,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Frozen suffix occupied-site/shared-name filter, with public warped phases; no copied-source equations",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 18224,
+        "path": "results/marathon107_1211_20261108/FREEZE1211_GRAY_FOLD.json",
+        "sha256": "8b68f646fe7e0ba367813caa54e14ae4a38f085743ff7f8a614188864f9301aa"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 98.748900875,
+      "gate_protocol_commit": "afb187dbc157d363758683d3e9c777b98a4d93d4",
+      "gate_receipt": {
+        "bytes": 2327,
+        "path": "results/marathon107_1211_20261108/GATE1211_GRAY_FOLD.json",
+        "sha256": "b786abc13813a0f2289bbe308a63eb5bc49d1092ce7d94f92cce0e6c8ad4f655"
+      },
+      "gate_successes": 4,
+      "name": "GRAY_FOLD",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 18699,
+          "commit": "afb187dbc157d363758683d3e9c777b98a4d93d4",
+          "current_equal": true,
+          "path": "scripts/m107_1211_corelib.h",
+          "sha256": "c07ddb428f7cfe5385bd39f9731532afe205ea7e6050a3abde283ba53426c76d"
+        },
+        {
+          "bytes": 18586,
+          "commit": "afb187dbc157d363758683d3e9c777b98a4d93d4",
+          "current_equal": true,
+          "path": "scripts/m107_1211_solver.cpp",
+          "sha256": "f8ac87c913061ec99d5359cb609f6d71c30f4e617404858a5d62dec311a69a25"
+        },
+        {
+          "bytes": 1137,
+          "commit": "afb187dbc157d363758683d3e9c777b98a4d93d4",
+          "current_equal": true,
+          "path": "scripts/m107_1211_serialize.py",
+          "sha256": "1f9ed3a852544889a6a64179c37e2add46dc0a01397c30e458482c3beb5c8fc7"
+        }
+      ],
+      "step": 1211,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 1851,
+        "path": "results/pfxsplit_1209_20261108/EYE1209_PFXCOUNT7.json",
+        "sha256": "3b24795210b7b53e754dedfb8b56bd7be8e9c49f16acbbc76d7872340b76fa16"
+      },
+      "Eye_seconds": 81.74789225,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Frozen suffix occupied-site/shared-name filter; 6,533,760 AF tuples exhausted; no copied-source equations",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 14161,
+        "path": "results/pfxsplit_1209_20261108/DECODER_FREEZE1209_PFXCOUNT7.json",
+        "sha256": "be71d74bde09f8b4485231747d650ec0c36073f19a6f3d06ce5d1673f53ca7ea"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 98.793005916,
+      "gate_protocol_commit": "d671e0fc4dc005100e79307dee7537054c2a9b4b",
+      "gate_receipt": {
+        "bytes": 2072,
+        "path": "results/pfxsplit_1209_20261108/GATE1209_PFXCOUNT7.json",
+        "sha256": "b8abb0d05fbb7333b62bf09ca013edaf47d67715a2c1edd1c0a6dc83d1c52b2c"
+      },
+      "gate_successes": null,
+      "name": "PFXCOUNT7",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 18251,
+          "commit": "d671e0fc4dc005100e79307dee7537054c2a9b4b",
+          "current_equal": true,
+          "path": "scripts/pfx1209_solver.cpp",
+          "sha256": "fc36355debcd8a7bb2f0e77ca54458324e576db5c2721cfd059320dbe756ad9c"
+        },
+        {
+          "bytes": 12623,
+          "commit": "d671e0fc4dc005100e79307dee7537054c2a9b4b",
+          "current_equal": true,
+          "path": "scripts/pfx1209_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        },
+        {
+          "bytes": 3948,
+          "commit": "d671e0fc4dc005100e79307dee7537054c2a9b4b",
+          "current_equal": true,
+          "path": "scripts/pfx1209_engine.py",
+          "sha256": "ef6a67121c22d7257f576b51a97dc43e1506d57fba0c40f9ea2e080d546b86f0"
+        }
+      ],
+      "step": 1209,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 1840,
+        "path": "results/pfxsplit_1209_20261108/EYE1209_PFXWORD7.json",
+        "sha256": "1cc857ea683623beb13caddfe0d7f2b112418eecf4737aa3ef70b770f4b7c106"
+      },
+      "Eye_seconds": 81.93609725,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Frozen suffix occupied-site/shared-name filter; 6,533,760 AF tuples exhausted; no copied-source equations",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 18540,
+        "path": "results/pfxsplit_1209_20261108/DECODER_FREEZE1209_PFXWORD7.json",
+        "sha256": "2d681be96add93fa7dd7825f0b1c2eb39c0f1b221296793e7becb0a10daad93d"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 123.042631207,
+      "gate_protocol_commit": "e36967cff03aa4893d5b343a33c098dbf7925905",
+      "gate_receipt": {
+        "bytes": 2072,
+        "path": "results/pfxsplit_1209_20261108/GATE1209_PFXWORD7.json",
+        "sha256": "53a360dee29b44fdc635487ce454306149c9478a908b6f58d853e6db06917b3a"
+      },
+      "gate_successes": null,
+      "name": "PFXWORD7",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 18251,
+          "commit": "e36967cff03aa4893d5b343a33c098dbf7925905",
+          "current_equal": true,
+          "path": "scripts/pfx1209_solver.cpp",
+          "sha256": "fc36355debcd8a7bb2f0e77ca54458324e576db5c2721cfd059320dbe756ad9c"
+        },
+        {
+          "bytes": 12623,
+          "commit": "e36967cff03aa4893d5b343a33c098dbf7925905",
+          "current_equal": true,
+          "path": "scripts/pfx1209_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        },
+        {
+          "bytes": 3948,
+          "commit": "e36967cff03aa4893d5b343a33c098dbf7925905",
+          "current_equal": true,
+          "path": "scripts/pfx1209_engine.py",
+          "sha256": "ef6a67121c22d7257f576b51a97dc43e1506d57fba0c40f9ea2e080d546b86f0"
+        }
+      ],
+      "step": 1209,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 3636,
+        "path": "results/marathon107_1211_20261108/EYE1211_QUADRATIC_STAIR.json",
+        "sha256": "a8a5bf3abe1f41de2096f9d4a951ce6a5334927507cda70814a25dce8bbce113"
+      },
+      "Eye_seconds": 84.877499416,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Frozen suffix occupied-site/shared-name filter, with public warped phases; no copied-source equations",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 18733,
+        "path": "results/marathon107_1211_20261108/FREEZE1211_QUADRATIC_STAIR.json",
+        "sha256": "4d1d36d4f2b6d3d8316e3f71ef1479562beb7975ac1dbf479036722a11e18d6a"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 153.682517375,
+      "gate_protocol_commit": "dd87cb218df7a7922e2e6693bc22bd2c10f9ae77",
+      "gate_receipt": {
+        "bytes": 2375,
+        "path": "results/marathon107_1211_20261108/GATE1211_QUADRATIC_STAIR.json",
+        "sha256": "640732ea7c14592787aaa12532f177af89a8a4b613f22420defc86607f0372c7"
+      },
+      "gate_successes": 4,
+      "name": "QUADRATIC_STAIR",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 18699,
+          "commit": "dd87cb218df7a7922e2e6693bc22bd2c10f9ae77",
+          "current_equal": true,
+          "path": "scripts/m107_1211_corelib.h",
+          "sha256": "c07ddb428f7cfe5385bd39f9731532afe205ea7e6050a3abde283ba53426c76d"
+        },
+        {
+          "bytes": 18586,
+          "commit": "dd87cb218df7a7922e2e6693bc22bd2c10f9ae77",
+          "current_equal": true,
+          "path": "scripts/m107_1211_solver.cpp",
+          "sha256": "f8ac87c913061ec99d5359cb609f6d71c30f4e617404858a5d62dec311a69a25"
+        },
+        {
+          "bytes": 1137,
+          "commit": "dd87cb218df7a7922e2e6693bc22bd2c10f9ae77",
+          "current_equal": true,
+          "path": "scripts/m107_1211_serialize.py",
+          "sha256": "1f9ed3a852544889a6a64179c37e2add46dc0a01397c30e458482c3beb5c8fc7"
+        }
+      ],
+      "step": 1211,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 9889,
+        "path": "results/chartsplit_1213_20261109/EYE1213_OPEN_PARITY_ENTRY.json",
+        "sha256": "389337b176df8957865a1bc3154df5136f2dcc20bf1c85e40bf1eaf4d6bc4f55"
+      },
+      "Eye_seconds": 280.085252666,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Frozen per-body context/offset naming filter, 6,533,760 AF tuples; absolute phase requirements, no copied-source equations",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 16237,
+        "path": "results/chartsplit_1213_20261109/FREEZE1213_OPEN_PARITY_ENTRY.json",
+        "sha256": "71c2440248518f13988448ef157c26d016f71f3a025b9d9b8b2ce93a297a4466"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 260.578372416,
+      "gate_protocol_commit": "84fbb26f8ce179ff0652044026b3740ff6c3f302",
+      "gate_receipt": {
+        "bytes": 2416,
+        "path": "results/chartsplit_1213_20261109/GATE1213_OPEN_PARITY_ENTRY.json",
+        "sha256": "d5457feffdbfd406a59b5a87c727b480116e402af5cff2a8d61b0a4bfb38aabb"
+      },
+      "gate_successes": 4,
+      "name": "OPEN_PARITY_ENTRY",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 18898,
+          "commit": "84fbb26f8ce179ff0652044026b3740ff6c3f302",
+          "current_equal": true,
+          "path": "scripts/cs1213_corelib.h",
+          "sha256": "e16d0c876e2a7bb677a2cd1244314426caf6b2bc447e97ab553d0b8bfee43c75"
+        },
+        {
+          "bytes": 8766,
+          "commit": "84fbb26f8ce179ff0652044026b3740ff6c3f302",
+          "current_equal": true,
+          "path": "scripts/cs1213_core_fast.cpp",
+          "sha256": "cfb9b0509bb9faa4593320e383e972bcb5382faebe354dd111bd867fcc127a20"
+        },
+        {
+          "bytes": 18577,
+          "commit": "84fbb26f8ce179ff0652044026b3740ff6c3f302",
+          "current_equal": true,
+          "path": "scripts/cs1213_solver.cpp",
+          "sha256": "0ed63f94f862496193b78b43b0c51dc97efd987e392b0879538d979c5c2f3c64"
+        },
+        {
+          "bytes": 1134,
+          "commit": "84fbb26f8ce179ff0652044026b3740ff6c3f302",
+          "current_equal": true,
+          "path": "scripts/cs1213_serialize.py",
+          "sha256": "e8e91c9175e1da3f0918c2948f6c1c87d04496b4922920b9a0828e8ea86a5f85"
+        }
+      ],
+      "step": 1213,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 9907,
+        "path": "results/chartsplit_1213_20261109/EYE1213_PERIOD_RESIDUE_ENTRY.json",
+        "sha256": "dcfdb10c150a8e079b54ebd5ff52e1c3f71d89ae78d567245bc6f9bf4ba4a13f"
+      },
+      "Eye_seconds": 149.368729292,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Frozen per-body context/offset naming filter, 6,533,760 AF tuples; absolute phase requirements, no copied-source equations",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 16229,
+        "path": "results/chartsplit_1213_20261109/FREEZE1213_PERIOD_RESIDUE_ENTRY.json",
+        "sha256": "f5211a50dd0dcddd06be21b110868ed94dd8ed1290e0c76bf0087184c7a0e57e"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 269.252139626,
+      "gate_protocol_commit": "aeb35ebacd9a9cfcdb2b98387622b5efed975e53",
+      "gate_receipt": {
+        "bytes": 2441,
+        "path": "results/chartsplit_1213_20261109/GATE1213_PERIOD_RESIDUE_ENTRY.json",
+        "sha256": "c29d994a37cd2e02133222ef9f23c4e59d4fdda33aff334b83180d45f02d386a"
+      },
+      "gate_successes": 4,
+      "name": "PERIOD_RESIDUE_ENTRY",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 18898,
+          "commit": "aeb35ebacd9a9cfcdb2b98387622b5efed975e53",
+          "current_equal": true,
+          "path": "scripts/cs1213_corelib.h",
+          "sha256": "e16d0c876e2a7bb677a2cd1244314426caf6b2bc447e97ab553d0b8bfee43c75"
+        },
+        {
+          "bytes": 8766,
+          "commit": "aeb35ebacd9a9cfcdb2b98387622b5efed975e53",
+          "current_equal": true,
+          "path": "scripts/cs1213_core_fast.cpp",
+          "sha256": "cfb9b0509bb9faa4593320e383e972bcb5382faebe354dd111bd867fcc127a20"
+        },
+        {
+          "bytes": 18577,
+          "commit": "aeb35ebacd9a9cfcdb2b98387622b5efed975e53",
+          "current_equal": true,
+          "path": "scripts/cs1213_solver.cpp",
+          "sha256": "0ed63f94f862496193b78b43b0c51dc97efd987e392b0879538d979c5c2f3c64"
+        },
+        {
+          "bytes": 1134,
+          "commit": "aeb35ebacd9a9cfcdb2b98387622b5efed975e53",
+          "current_equal": true,
+          "path": "scripts/cs1213_serialize.py",
+          "sha256": "e8e91c9175e1da3f0918c2948f6c1c87d04496b4922920b9a0828e8ea86a5f85"
+        }
+      ],
+      "step": 1213,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 10172,
+        "path": "results/jobcontrast_1215_20261109/JOB_EYE1215_M1_STERN17.json",
+        "sha256": "083713ee8f8185b22bc0aa943d982ce0fc9fbd9081f996ea4bc88ad0052c7c31"
+      },
+      "Eye_seconds": 279.933722125,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Group unary / per-body offset / Hall pruning, zero plaintext branches; exact Eye first-empty cell unobserved",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 24106,
+        "path": "results/basepre_1206_20261108/LONG_DECODER_FREEZE1206.json",
+        "sha256": "e3bd2bff7cda8ab70b40f5b42ec3bd606ddc762b7ae31caaa4c85698ea589d7b"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 578.831978166,
+      "gate_protocol_commit": "a8430c3b283496b9a43d97d3faacbcd36093c520",
+      "gate_receipt": {
+        "bytes": 2975,
+        "path": "results/m1red_1210_20261108/basepre/PUBLISHED_GATE_M1_STERN17.json",
+        "sha256": "8f076ba479eb735d33542833ed9a2055587caa1411c78e703547cd02973864cb"
+      },
+      "gate_successes": 3,
+      "name": "M1_STERN17",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 10867,
+          "commit": "a8430c3b283496b9a43d97d3faacbcd36093c520",
+          "current_equal": true,
+          "path": "scripts/bp1206_solver3.cpp",
+          "sha256": "616fd9f298f894c89aee6f7186033a56c59fb22e184a377cc1b6f93decdf31b3"
+        },
+        {
+          "bytes": 12623,
+          "commit": "a8430c3b283496b9a43d97d3faacbcd36093c520",
+          "current_equal": true,
+          "path": "scripts/bp1206_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        },
+        {
+          "bytes": 1757,
+          "commit": "a8430c3b283496b9a43d97d3faacbcd36093c520",
+          "current_equal": true,
+          "path": "scripts/bp1206_prefilter3.cpp",
+          "sha256": "9b6d3b0f4fb1b4655957af56fd95539f2592ca0720923b32cd7f382e46981aa1"
+        }
+      ],
+      "step": 1206,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 74139,
+        "path": "results/m1red_1210_20261108/JOBCOLLECT1210.json",
+        "sha256": "2cf29840e6f720a2639987a5044b5e52216fe44beca97bfb0ecca4c36b8ece50"
+      },
+      "Eye_seconds": 237.454337792,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Complete host/domain search, no source equality input; exact first cell absent",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 32350,
+        "path": "results/marathon105_1200_20261108/FREEZE1200.json",
+        "sha256": "2e5e905db3c3f26c66af4ae860b0313fe8803d1327d74926dab7f19bb66a3f0a"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 998.31685125,
+      "gate_protocol_commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+      "gate_receipt": {
+        "bytes": 74139,
+        "path": "results/m1red_1210_20261108/JOBCOLLECT1210.json",
+        "sha256": "2cf29840e6f720a2639987a5044b5e52216fe44beca97bfb0ecca4c36b8ece50"
+      },
+      "gate_successes": 4,
+      "name": "MIRROR9",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 11295,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_solver.cpp",
+          "sha256": "2f88d2067b140e4107f37db60a17c570501fb14a97a3f39c952049fbd55fa550"
+        },
+        {
+          "bytes": 12623,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        },
+        {
+          "bytes": 3013,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_engine.py",
+          "sha256": "1978a80ce105c4b8ae2e08b425e2b88380a623a53747448cb208912753c71d06"
+        }
+      ],
+      "step": 1200,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 10646,
+        "path": "results/jobcontrast_1215_20261109/JOB_EYE1215_M1_BEATTY17.json",
+        "sha256": "87fc7e61d10ca40498c4202c5d0cd7933950767bbfa7d4f5e6a01f7d37d63fa9"
+      },
+      "Eye_seconds": 270.164869458,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Group unary / per-body offset / Hall pruning, zero plaintext branches; exact Eye first-empty cell unobserved",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 24106,
+        "path": "results/basepre_1206_20261108/LONG_DECODER_FREEZE1206.json",
+        "sha256": "e3bd2bff7cda8ab70b40f5b42ec3bd606ddc762b7ae31caaa4c85698ea589d7b"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 1012.256924959,
+      "gate_protocol_commit": "a8430c3b283496b9a43d97d3faacbcd36093c520",
+      "gate_receipt": {
+        "bytes": 3391,
+        "path": "results/m1red_1210_20261108/basepre/PUBLISHED_GATE_M1_BEATTY17.json",
+        "sha256": "4205865364f9d1df89252a61e2f81ec3d910e076ac2d56b01d1b7b56c1962361"
+      },
+      "gate_successes": 4,
+      "name": "M1_BEATTY17",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 10867,
+          "commit": "a8430c3b283496b9a43d97d3faacbcd36093c520",
+          "current_equal": true,
+          "path": "scripts/bp1206_solver3.cpp",
+          "sha256": "616fd9f298f894c89aee6f7186033a56c59fb22e184a377cc1b6f93decdf31b3"
+        },
+        {
+          "bytes": 12623,
+          "commit": "a8430c3b283496b9a43d97d3faacbcd36093c520",
+          "current_equal": true,
+          "path": "scripts/bp1206_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        },
+        {
+          "bytes": 1757,
+          "commit": "a8430c3b283496b9a43d97d3faacbcd36093c520",
+          "current_equal": true,
+          "path": "scripts/bp1206_prefilter3.cpp",
+          "sha256": "9b6d3b0f4fb1b4655957af56fd95539f2592ca0720923b32cd7f382e46981aa1"
+        }
+      ],
+      "step": 1206,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 74139,
+        "path": "results/m1red_1210_20261108/JOBCOLLECT1210.json",
+        "sha256": "2cf29840e6f720a2639987a5044b5e52216fe44beca97bfb0ecca4c36b8ece50"
+      },
+      "Eye_seconds": 247.809862625,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Complete host/domain search, no source equality input; exact first cell absent",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 32350,
+        "path": "results/marathon105_1200_20261108/FREEZE1200.json",
+        "sha256": "2e5e905db3c3f26c66af4ae860b0313fe8803d1327d74926dab7f19bb66a3f0a"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 1140.333361624,
+      "gate_protocol_commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+      "gate_receipt": {
+        "bytes": 74139,
+        "path": "results/m1red_1210_20261108/JOBCOLLECT1210.json",
+        "sha256": "2cf29840e6f720a2639987a5044b5e52216fe44beca97bfb0ecca4c36b8ece50"
+      },
+      "gate_successes": 3,
+      "name": "KEYROW12",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 11295,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_solver.cpp",
+          "sha256": "2f88d2067b140e4107f37db60a17c570501fb14a97a3f39c952049fbd55fa550"
+        },
+        {
+          "bytes": 12623,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        },
+        {
+          "bytes": 3013,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_engine.py",
+          "sha256": "1978a80ce105c4b8ae2e08b425e2b88380a623a53747448cb208912753c71d06"
+        }
+      ],
+      "step": 1200,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 966,
+        "path": "results/hostvar_1201_20261108/EYE_RTL1201.json",
+        "sha256": "5d9a28438235d0452f61e752e5bc454ca4ffaf34b7745afea631f6ba2293eb3b"
+      },
+      "Eye_seconds": 315.312637666,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Complete RTL host search; clock, occupied-site domains and naming only",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 15786,
+        "path": "results/hostvar_1201_20261108/FREEZE1201B_RTL.json",
+        "sha256": "3223074e3a58d024ad35db99542a1f798818684c8c4320fec62a0e9475d00f81"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 1143.884397959,
+      "gate_protocol_commit": "5978e8cd21db0d90bace0d87b16d44bede1068a9",
+      "gate_receipt": {
+        "bytes": 3177,
+        "path": "results/hostvar_1201_20261108/OWNER_GATE_RTL1201.json",
+        "sha256": "9a285581068a9f06d577c5deee43df0b1d41049735c18f721cbf4188ecb027dc"
+      },
+      "gate_successes": 4,
+      "name": "RTL",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 10940,
+          "commit": "5978e8cd21db0d90bace0d87b16d44bede1068a9",
+          "current_equal": true,
+          "path": "scripts/hv1201_solver.cpp",
+          "sha256": "c9c37b820a924afd3e2c8cf20d1df27e30aa63021a9bd11e6764a4ecb05dab2c"
+        },
+        {
+          "bytes": 12694,
+          "commit": "5978e8cd21db0d90bace0d87b16d44bede1068a9",
+          "current_equal": true,
+          "path": "scripts/hv1201_afhost.cpp",
+          "sha256": "7efde1b7c1f1cc2fe89e6954700b8e1df2cb9822c1e054ecffcd297bf56cc990"
+        }
+      ],
+      "step": 1201,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 74139,
+        "path": "results/m1red_1210_20261108/JOBCOLLECT1210.json",
+        "sha256": "2cf29840e6f720a2639987a5044b5e52216fe44beca97bfb0ecca4c36b8ece50"
+      },
+      "Eye_seconds": 628.866671083,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Complete host/domain search, no source equality input; exact first cell absent",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 32350,
+        "path": "results/marathon105_1200_20261108/FREEZE1200.json",
+        "sha256": "2e5e905db3c3f26c66af4ae860b0313fe8803d1327d74926dab7f19bb66a3f0a"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 2165.04976554,
+      "gate_protocol_commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+      "gate_receipt": {
+        "bytes": 74139,
+        "path": "results/m1red_1210_20261108/JOBCOLLECT1210.json",
+        "sha256": "2cf29840e6f720a2639987a5044b5e52216fe44beca97bfb0ecca4c36b8ece50"
+      },
+      "gate_successes": 4,
+      "name": "LETTER049",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 11295,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_solver.cpp",
+          "sha256": "2f88d2067b140e4107f37db60a17c570501fb14a97a3f39c952049fbd55fa550"
+        },
+        {
+          "bytes": 12623,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        },
+        {
+          "bytes": 3013,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_engine.py",
+          "sha256": "1978a80ce105c4b8ae2e08b425e2b88380a623a53747448cb208912753c71d06"
+        }
+      ],
+      "step": 1200,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 2853,
+        "path": "results/rgate_1199_20261108/EYE1199.json",
+        "sha256": "a9343c94f3e6fef6e22a997ac69e3b96456c11a0beb97329b5f0839e7de16383"
+      },
+      "Eye_seconds": 505.301739083,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Full parameter sweep; first-death bracket 271..1027, exact cell unmeasured; no plaintext tie input",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 13044,
+        "path": "results/rgate_1199_20261108/DECODER_FREEZE1199.json",
+        "sha256": "e4a5caaaab11a8e526d49f7aded5800e2a938463f3694b623ba9a9821bf6bc29"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 2471.586990459,
+      "gate_protocol_commit": "6eea9e85690cc1ac907235ab1fadee8f63e39945",
+      "gate_receipt": {
+        "bytes": 10563,
+        "path": "results/rgate_1199_20261108/OWNER_GATE1199.json",
+        "sha256": "76f9767e1092f600f12c14d38b3ba84538a5c7678339966d91fd2146d58f2bfe"
+      },
+      "gate_successes": 4,
+      "name": "M1-3",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 10647,
+          "commit": "6eea9e85690cc1ac907235ab1fadee8f63e39945",
+          "current_equal": true,
+          "path": "scripts/pm1196_baseline.cpp",
+          "sha256": "702fcb3a158dd70a555bda7a724411f36949739f5cad36bb873d62f7286bf2c1"
+        },
+        {
+          "bytes": 12623,
+          "commit": "6eea9e85690cc1ac907235ab1fadee8f63e39945",
+          "current_equal": true,
+          "path": "scripts/pm1196_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        }
+      ],
+      "step": 1199,
+      "tie_input_abi": false
+    },
+    {
+      "Eye_receipt": {
+        "bytes": 74139,
+        "path": "results/m1red_1210_20261108/JOBCOLLECT1210.json",
+        "sha256": "2cf29840e6f720a2639987a5044b5e52216fe44beca97bfb0ecca4c36b8ece50"
+      },
+      "Eye_seconds": 251.005152417,
+      "classification": "COPY_INDEPENDENT_DEATH_BY_EXISTING_UNCONSTRAINED_DECODER",
+      "copy_tie_used": false,
+      "first_contradiction": "Complete host/domain search, no source equality input; exact first cell absent",
+      "first_exact_cell": "NOT_MEASURED_IN_FROZEN_RECEIPT",
+      "freeze": {
+        "bytes": 32350,
+        "path": "results/marathon105_1200_20261108/FREEZE1200.json",
+        "sha256": "2e5e905db3c3f26c66af4ae860b0313fe8803d1327d74926dab7f19bb66a3f0a"
+      },
+      "gate": "PASS",
+      "gate_SAT_seconds": 4847.814000417,
+      "gate_protocol_commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+      "gate_receipt": {
+        "bytes": 74139,
+        "path": "results/m1red_1210_20261108/JOBCOLLECT1210.json",
+        "sha256": "2cf29840e6f720a2639987a5044b5e52216fe44beca97bfb0ecca4c36b8ece50"
+      },
+      "gate_successes": 4,
+      "name": "EDGE49_10",
+      "new_Eye_call": false,
+      "source_prior_contains_copies": true,
+      "sources_at_gate_commit": [
+        {
+          "bytes": 11295,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_solver.cpp",
+          "sha256": "2f88d2067b140e4107f37db60a17c570501fb14a97a3f39c952049fbd55fa550"
+        },
+        {
+          "bytes": 12623,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_afhost.cpp",
+          "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+        },
+        {
+          "bytes": 3013,
+          "commit": "3d578b47846f66b5de9db4c3c9e151e8ce05a2a9",
+          "current_equal": true,
+          "path": "scripts/m105_1200_engine.py",
+          "sha256": "1978a80ce105c4b8ae2e08b425e2b88380a623a53747448cb208912753c71d06"
+        }
+      ],
+      "step": 1200,
+      "tie_input_abi": false
+    }
+  ],
+  "scope": "Committed ledger/map/notes and exact receipts for1199..1222; excludes owner-protected hosts and all1230/1231 payloads",
+  "stage2": "NOT_APPLICABLE_EMPTY_COPY_IMPLICATED_SET",
+  "stage3": "NOT_APPLICABLE_EMPTY_COPY_DEPENDENT_SET",
+  "utc": "2026-11-09T16:51:12.380795+00:00"
+}
