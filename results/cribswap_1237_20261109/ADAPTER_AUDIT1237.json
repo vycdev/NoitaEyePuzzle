@@ -1,0 +1,104 @@
+{
+  "C12_semantics": "Set only existing crib values at bodycells0..11. All83names,16orientations, full1027cells, V_FREE resets/transports, root filter, cap slicing and search seed remain unchanged. No literal-copy or source constraints added.",
+  "adapter": {
+    "bytes": 1333,
+    "path": "scripts/cw1237_adapter.py",
+    "sha256": "bd45ee773f1505a1df90fdec86015948791bd81fb6fa3c16c5fc17ac87a660a2"
+  },
+  "rows": [
+    {
+      "all_scientific_ASTs_identical": true,
+      "copy": {
+        "bytes": 3936,
+        "path": "scripts/cw1237_transport.py",
+        "sha256": "877fa395d2fa1b6b7132cd06cf6852452804f30c2474f59ae5abafc4598b4ab8"
+      },
+      "functions": [
+        "atlas_for",
+        "body_atlases",
+        "emit",
+        "encode",
+        "no_double_transport",
+        "replay",
+        "source_slot"
+      ],
+      "original": {
+        "bytes": 3936,
+        "path": "scripts/cr1235_transport.py",
+        "sha256": "1389fb647ea84f6460bca46520552bfae90f5632279cf96fc752a3a1c4254685"
+      }
+    },
+    {
+      "all_scientific_ASTs_identical": true,
+      "copy": {
+        "bytes": 7051,
+        "path": "scripts/cw1237_transport_models.py",
+        "sha256": "82f7f281b3e3b46ea10e5cf2798224c2b0a3b0c45ac43409d14d5a309d554483"
+      },
+      "functions": [
+        "advance",
+        "atlas",
+        "before",
+        "before_for",
+        "boundaries",
+        "cls",
+        "context",
+        "designs",
+        "draw",
+        "emit",
+        "encode",
+        "local",
+        "local_for",
+        "pattern",
+        "replay",
+        "reset_points",
+        "rotate7"
+      ],
+      "original": {
+        "bytes": 7051,
+        "path": "scripts/cr1235_transport_models.py",
+        "sha256": "25e983bde4498bfb8acdf1256bf87739f0cdfbdfa18636d430bf406e8676e39e"
+      }
+    },
+    {
+      "all_scientific_ASTs_identical": true,
+      "copy": {
+        "bytes": 2349,
+        "path": "scripts/cw1237_transport_root.py",
+        "sha256": "4275fa6bac3534742a91fe68d1e80b350b210d3196851738589605014108b3c3"
+      },
+      "functions": [
+        "keyroot",
+        "matching",
+        "reachable",
+        "root",
+        "transport_image"
+      ],
+      "original": {
+        "bytes": 2349,
+        "path": "scripts/cr1235_transport_root.py",
+        "sha256": "9bed63f3e822d83d84bea4d880b563c765208064d484801a3a6393c52355f0ce"
+      }
+    },
+    {
+      "all_scientific_ASTs_identical": true,
+      "copy": {
+        "bytes": 3870,
+        "path": "scripts/cw1237_transport_solver.py",
+        "sha256": "7c6247bd8bc4fdcc820e88329ace839b0478fe58b0062971281f5f5916bf243b"
+      },
+      "functions": [
+        "construct",
+        "solve"
+      ],
+      "original": {
+        "bytes": 3870,
+        "path": "scripts/cr1235_transport_solver.py",
+        "sha256": "c655aa9535cbad305e1fd52b1c6670d736625eab4007bfdfbce5999f585a5006"
+      }
+    }
+  ],
+  "scientific_changes": 0,
+  "status": "PASS",
+  "utc": "2026-11-09T23:10:37.971803+00:00"
+}
