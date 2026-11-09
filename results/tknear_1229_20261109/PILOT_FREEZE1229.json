@@ -1,0 +1,104 @@
+{
+  "code": [
+    {
+      "bytes": 3717,
+      "path": "scripts/tk1229_common.py",
+      "sha256": "dbb070920310206fa545ad6a7c8bd9a38aa4548a8d458a9cfc0f5b79f5e29377"
+    },
+    {
+      "bytes": 3428,
+      "path": "scripts/tk1229_model.py",
+      "sha256": "9bd0cdc3829952472d5f6432ccfaa1ef60283b19e695368ad8424ebb9fd459ab"
+    },
+    {
+      "bytes": 7428,
+      "path": "scripts/tk1229_closure.py",
+      "sha256": "b137b6dd4dcfe111716c64b3b83821dca3528df29a9fb3bd7b867e7cf3a8cc13"
+    },
+    {
+      "bytes": 5036,
+      "path": "scripts/tk1229_pilot.py",
+      "sha256": "f72269a1ecbe2b93e5da1cbbfa9a573422d9eec9f1c23a19a3b63be7f9958728"
+    }
+  ],
+  "continuation_rule": "All zero-variant minima exactly zero and at least8/10 per language AND pool have their one planted cell in an optimal release set. If not, stop Stage1 as UNPOWERED and proceed to Stage3. No Eye/parent byte before pushed actual freeze.",
+  "count_cap": 1,
+  "count_scope": "One representative only; zero optimum has exactly one set. No uniqueness from a cap of1.",
+  "definition": "Release an actual target cell once across all overlaps. Drop its incoming plaintext equalities, retain all outgoing equalities. Rebuild maximal retained equal-word runs, extract a fresh partial glyph map for each, and lift it to all before/after state charts in that run. Full bijective chart assignments certify closure upper bounds. Exact interval-supported contradiction cuts give lower bounds. This tests the TC/K0 right-action equality law, not complete legal-action feasibility.",
+  "full_if_pilot_passes": {
+    "clause_nulls": 200,
+    "counts": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "each_count": 25,
+    "localization_rule": "at least18 of first20 at counts1,2; allzero k=0, upper<=count everywhere",
+    "per_language": 100,
+    "realizable_nulls": 100,
+    "small_bruteforce_cases": 30
+  },
+  "labels": {
+    "FIT_FEW": "POWERED and Eye k<=6 strictly below empirical1% of both null types",
+    "FIT_MANY": "POWERED and Eye k>6 below both5%",
+    "NULLLIKE": "POWERED and otherwise",
+    "UNRESOLVED": "certified bounds straddle threshold at cap"
+  },
+  "m": "Right-action law is independent of finite deck size m. The observed83 glyphs require at least83 chart labels; the closure computation uses83. Historical finite-action parameter m does not enter these necessary equations.",
+  "owner_gate": "No decoder gate or Eye R call from a structural pilot alone.",
+  "pilot": {
+    "case_cap_seconds": 8,
+    "counts": [
+      0,
+      1
+    ],
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "per_language_per_count": 10,
+    "pools": [
+      "P_S3",
+      "P_ALL"
+    ]
+  },
+  "seeds": {
+    "AB": [
+      4123300000,
+      4123399999
+    ],
+    "full": [
+      4123000000,
+      4123099999
+    ],
+    "gate": [
+      4123400000,
+      4123499999
+    ],
+    "null": [
+      4123100000,
+      4123199999
+    ],
+    "oracle": [
+      4123200000,
+      4123299999
+    ],
+    "pilot": [
+      4122900000,
+      4122999999
+    ],
+    "tail": [
+      4123500000,
+      4123599999
+    ]
+  },
+  "source": {
+    "bytes": 7249,
+    "path": "results/tknear_1229_20261109/SOURCES1229.json",
+    "sha256": "a2699dd879c6436e7cfada5116b291edaa7e8d0bbbf07aae5d89e8aaff19bcba"
+  },
+  "source_qualification": true,
+  "utc": "2026-11-09T15:32:12.558872+00:00",
+  "warning": "Keeping a whole-window map after a plaintext release is unsound for general TC: a changed letter can alter the suffix transport. Run splitting is required. Static common public-chart families in1227 are a different hypothesis."
+}

@@ -100,10 +100,10 @@ def hitting(cores,pool,cap):
     if st==cp_model.INFEASIBLE:return dict(status='INFEASIBLE',lower=None)
     if st not in (cp_model.OPTIMAL,cp_model.FEASIBLE):return dict(status='UNKNOWN',lower=math.ceil(s.best_objective_bound-1e-7))
     return dict(status=s.status_name(st),lower=math.ceil(s.best_objective_bound-1e-7),V=sorted(c for c,x in v.items() if s.value(x)))
-def solve(obs,pool,cap=3,known=None,windows=W,count_cap=1):
+def solve(obs,pool,cap=3,known=None,windows=W,count_cap=1,n=83):
     tick=time.monotonic();cores=[];certs=[];upper=None;best=None;lower=0;iterations=0
     if known is not None:
-        vv=sorted(map(tuple,known));r=audit(obs,vv,windows)
+        vv=sorted(map(tuple,known));r=audit(obs,vv,windows,n)
         assert r['status']=='SAT_CLOSURE','PLANTED_WITNESS_FAIL'
         if set(vv)<=set(pool):upper=len(vv);best=vv
     while time.monotonic()-tick<cap:
@@ -112,12 +112,12 @@ def solve(obs,pool,cap=3,known=None,windows=W,count_cap=1):
         lower=max(lower,h['lower'])
         if upper is not None and lower==upper:break
         if 'V' not in h:break
-        vv=h['V'];r=audit(obs,vv,windows);iterations+=1
+        vv=h['V'];r=audit(obs,vv,windows,n);iterations+=1
         if r['status']=='UNSAT':
             core=r['core'];assert not set(core)&set(vv);cores.append(core);certs.append(r['certificate'])
         else:
             # A replayed full bijective chart assignment is required as upper witness.
-            r=audit(obs,vv,windows,need_witness=True,color_cap=min(2,max(.05,cap-(time.monotonic()-tick))))
+            r=audit(obs,vv,windows,n,need_witness=True,color_cap=min(2,max(.05,cap-(time.monotonic()-tick))))
             if 'assignment' in r:
                 upper=len(vv);best=vv;break
             break
