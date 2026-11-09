@@ -1,0 +1,756 @@
+{
+  "A27_table_unchanged": true,
+  "charged_awake_seconds": 13705.834208,
+  "historical_code_versions": [
+    [
+      "A27V3_1233.json",
+      "scripts/m111_1233_readability.py",
+      "5c93225c8a0af2641cc70df97530ed1f916ec7a00fbf0728d75769b754fdb260",
+      "0c4c5977c313e3475b24978e5a29339dd6670d9d"
+    ],
+    [
+      "ANCHOR_CENSUS_FREEZE1233.json",
+      "scripts/m111_1233_anchor_census.py",
+      "1b34a691afc742320e8c5fa60d6094bb848b9e0c12d17b8e85f8cdc7a702c5bb",
+      "1d35c707d283a6852e066f08d0224644b8d4fbf9"
+    ],
+    [
+      "BRIDGE_AMENDMENT_FREEZE1233.json",
+      "scripts/m111_1233_bridge_admission.py",
+      "8c0cf3ee8a02ed793b30b08df040b25d59f3e070410463515f53d04bc2378ae9",
+      "55553f93cd98fc824a4387b3f878bb327bcb47da"
+    ],
+    [
+      "BRIDGE_FREEZE1233.json",
+      "scripts/m111_1233_bridge_models.py",
+      "4624d3fd8ebef7ca905e3875c2d0c80aee4ee5326607ba12fb8b90334810dca4",
+      "1bddbe8ba48b07003e0ac79cd3dda9d28235e133"
+    ],
+    [
+      "BRIDGE_FREEZE1233.json",
+      "scripts/m111_1233_bridge_admission.py",
+      "edbed7dba1710e0556bc91887fe95df227d5d8b71d896b81d58ed490c92728d3",
+      "1bddbe8ba48b07003e0ac79cd3dda9d28235e133"
+    ],
+    [
+      "CANONICAL_FREEZE1233.json",
+      "scripts/m111_1233_canonical.py",
+      "4de94698a7d15bb566f98500e4f3b037cef14f092007ac33df031c26965f18c7",
+      "cd52f548fdecbedf3e9e7823eb3eb78e463e3146"
+    ],
+    [
+      "CANONICAL_FREEZE1233.json",
+      "scripts/m111_1233_canonical_native.py",
+      "3776bd42d878036457a1ca9948af4485518ea51dc6a23c46c5dea7748c0e419a",
+      "cd52f548fdecbedf3e9e7823eb3eb78e463e3146"
+    ],
+    [
+      "CANONICAL_REPLAY_FREEZE1233.json",
+      "scripts/m111_1233_canonical_replay.py",
+      "81f58b7e312eab8cb3e0532486c40b8052027701a84adc92e75f2eb600ee2c2b",
+      "7e7dcadd434fe88f52bad4eb59d3b48acf4dcf1e"
+    ],
+    [
+      "CANONICAL_ROOT_FREEZE1233.json",
+      "scripts/m111_1233_canonical.py",
+      "4de94698a7d15bb566f98500e4f3b037cef14f092007ac33df031c26965f18c7",
+      "cd52f548fdecbedf3e9e7823eb3eb78e463e3146"
+    ],
+    [
+      "CHECKPOINT_CORRECTION1233.json",
+      "scripts/m111_1233_common.py",
+      "b57ee17247e281a07e40af77c7bbd26419c178ec9ee69dc9c17daf291faa910d",
+      "551368d3ad114f16b241db316b279f02e7e10b32"
+    ],
+    [
+      "CLOSEOUT_FREEZE1233.json",
+      "scripts/m111_1233_closeout.py",
+      "8dca711623fac0f1dddb754d354997268be2bf8387a35dde7185d04991600b89",
+      "800913318ef10644f756d431c60e9b0203b8c8a8"
+    ],
+    [
+      "COPYORIGIN_FREEZE1233.json",
+      "scripts/m111_1233_calibration.py",
+      "bf8e9a25387cf804a413d86999a8ef41d2251d631934d1dc8547641a6d810886",
+      "eb94eacd21cb2a8e00a88bb08cba2ede7f9a20df"
+    ],
+    [
+      "CRIB_MENU_FREEZE1233.json",
+      "scripts/m111_1233_menus.py",
+      "aaddc48fff8dc3b0a21978a46c859eb52501617fa52b9db8b8af8971f88a00ca",
+      "023e4d7bfe2ed43a39107b43d1fdc0afec668440"
+    ],
+    [
+      "ENGINEERING_AMENDMENT1233.json",
+      "scripts/m111_1233_admission.py",
+      "674a61861aab7186278a1cc8bc3bba73bbf303819be9e80f91ec214f028053eb",
+      "80fec4ed4f239ed70e8c0cd520ef1224ce1197ae"
+    ],
+    [
+      "GAUGE_FREEZE1233.json",
+      "scripts/m111_1233_gauge.py",
+      "b217a39e7643631df8b2760786e19346c40e0e59cd471cc5ff022f9f32e056fb",
+      "483588c76f75ac5db0728e9c9d577ab877ba0225"
+    ],
+    [
+      "GEOMETRY_AUDIT_FREEZE1233.json",
+      "scripts/m111_1233_geometry_audit.py",
+      "04e0cb0861854ff4ce4e1551b6dbbb683e758920ba751261ae8d2721f7b77c65",
+      "b44828f1f8f6c98b9fc7dd4f7cbfc581e3ba0721"
+    ],
+    [
+      "LANGUAGE_MAIN_FREEZE1233.json",
+      "scripts/m111_1233_language.py",
+      "4b5574ef2a5f0e92bda4c41af7dafd11dd187ee027dbf4991f032da84b7ddcea",
+      "7906659a47806256ad32e9f6610847beff6acb4f"
+    ],
+    [
+      "LANGUAGE_MAIN_FREEZE1233.json",
+      "scripts/m111_1233_language_native.py",
+      "7bd842a871c6177d0052858b7087738cdae923fd679ffdb7512ab8d976532a3e",
+      "f12491f52cbc117bd5c059f25a4b94595d7bed72"
+    ],
+    [
+      "LANGUAGE_MAIN_FREEZE1233.json",
+      "scripts/m111_1233_language_solver.cpp",
+      "baff1297647de79b587ebd07f9ec9fc29881ae8fef3dc305c85acae8145b67fc",
+      "f12491f52cbc117bd5c059f25a4b94595d7bed72"
+    ],
+    [
+      "LANGUAGE_PREFIX_ORACLE_FREEZE1233.json",
+      "scripts/m111_1233_language_oracle.py",
+      "1bc28ee851e5046ac755ad8a54ed3e84f83769e3e212dbcc33fdc19607f929ca",
+      "7906659a47806256ad32e9f6610847beff6acb4f"
+    ],
+    [
+      "LATE_FREEZE1233.json",
+      "scripts/m111_1233_late_models.py",
+      "f0ba5b4b5bbafad5614c00dd6279f71ba2c30e2539d30183f681776139372eb4",
+      "42cc7a6ef41c35221a8e29e532f9eee72bcbdbed"
+    ],
+    [
+      "LATE_FREEZE1233.json",
+      "scripts/m111_1233_late_admission.py",
+      "00d1d5c782f712498ecef5edc345145490cfc102785a252f72a7572244d36319",
+      "42cc7a6ef41c35221a8e29e532f9eee72bcbdbed"
+    ],
+    [
+      "LATE_MAIN_FREEZE1233.json",
+      "scripts/m111_1233_late_native.py",
+      "69292e0d2dc46f7ba7443d31d14e939b95fbc8e4ce32915ce0c78ba9b1418e5e",
+      "5fb6ae1d73a18a4f20d20e5c3f26406635de63ad"
+    ],
+    [
+      "LATE_MAIN_FREEZE1233.json",
+      "scripts/m111_1233_late_run.py",
+      "7d9c9499f7c673308b30694c13892bebd6519bbe180ff5e7e9e9787fb56045d4",
+      "8f0549f6802a9bc64f23d4b59bc9562be56d40d1"
+    ],
+    [
+      "LATE_MAIN_FREEZE1233.json",
+      "scripts/m111_1233_bridge_solver.cpp",
+      "2c59aa53fb4f82bc8abf8e39e6ed7a2baed816e187ac3da1d743f3ce8e217937",
+      "5fb6ae1d73a18a4f20d20e5c3f26406635de63ad"
+    ],
+    [
+      "LATE_NATIVE_CONTROLS1233.json",
+      "scripts/m111_1233_bridge_solver.cpp",
+      "2c59aa53fb4f82bc8abf8e39e6ed7a2baed816e187ac3da1d743f3ce8e217937",
+      "5fb6ae1d73a18a4f20d20e5c3f26406635de63ad"
+    ],
+    [
+      "LATE_ROOT_FREEZE1233.json",
+      "scripts/m111_1233_late_roots.py",
+      "5114a70db93844527f85fe3adc7e2aab4e6f0ef58db6606b1a4a0d7ecdb6ed0f",
+      "8b2b83ca249a92b4835d6fec09d5da65f0d01bf2"
+    ],
+    [
+      "MAIN_FREEZE1233.json",
+      "scripts/m111_1233_main.py",
+      "591e05262771e2e0d0ac360f9ef46bc6ec19ca88b2127b679af9c35262331268",
+      "cfca8e8c80ee676d6d0269d44b41e84f2410c75e"
+    ],
+    [
+      "MAIN_FREEZE1233.json",
+      "scripts/m111_1233_native.py",
+      "30b05b74a6b992f12b2f534a59ebfd8cb5570056da4bfefb274047e0985bed53",
+      "cfca8e8c80ee676d6d0269d44b41e84f2410c75e"
+    ],
+    [
+      "MAIN_FREEZE1233.json",
+      "scripts/m111_1233_solver.cpp",
+      "0e12ffbdc2385366031dcdad30af36b0600daf120e5957f60cb7a40aea072d0f",
+      "102952abca097dad4da89a9bcc722e7b618ce729"
+    ],
+    [
+      "MAIN_FREEZE1233.json",
+      "scripts/m111_1233_common.py",
+      "db7efec07bceba40a1d7f48986678733362985e14586cc4e2f53084671f3a2c9",
+      "cfca8e8c80ee676d6d0269d44b41e84f2410c75e"
+    ],
+    [
+      "MARATHON1233.json",
+      "scripts/m111_1233_common.py",
+      "3b6cf132b44be04b4d1fc74c0573d3e7bd9fa7208e6e4f122efbf1a973970a93",
+      "4dbb27acf041d0424e513cbb45893cd62d06aeeb"
+    ],
+    [
+      "MARATHON1233.json",
+      "scripts/m111_1233_calibration.py",
+      "bf8e9a25387cf804a413d86999a8ef41d2251d631934d1dc8547641a6d810886",
+      "eb94eacd21cb2a8e00a88bb08cba2ede7f9a20df"
+    ],
+    [
+      "MARATHON1233.json",
+      "scripts/m111_1233_models.py",
+      "c966124161d9f8af89623c574d30ad507fb8b65c29ca9c0e2b3d5fb31c7a6155",
+      "77a0c06672d793fac99ed85d9fe1cd68a052fc48"
+    ],
+    [
+      "MARATHON1233.json",
+      "scripts/m111_1233_admission.py",
+      "71e0c1112eada3cc7542da4bfac5e12f34ef59939c67f565c2338630e4eaf2e8",
+      "77a0c06672d793fac99ed85d9fe1cd68a052fc48"
+    ],
+    [
+      "NATIVE_CONTROLS1233.json",
+      "scripts/m111_1233_solver.cpp",
+      "0e12ffbdc2385366031dcdad30af36b0600daf120e5957f60cb7a40aea072d0f",
+      "102952abca097dad4da89a9bcc722e7b618ce729"
+    ],
+    [
+      "NATIVE_CONTROLS1233.json",
+      "scripts/m111_1233_native.py",
+      "5e0f1a0025fa7f546de58613480628d777bd61f9c80adee5c52e6fb452cf73b5",
+      "102952abca097dad4da89a9bcc722e7b618ce729"
+    ],
+    [
+      "NEXT_DECISION1233.json",
+      "scripts/m111_1233_finalize.py",
+      "e458277c651725cbecdffc8bfa5b74cbaab2717aa36ac099445ce1d280ff6121",
+      "fdd90d9918923a9a2023c437a53c9bf4e263490f"
+    ],
+    [
+      "PREFIX_ORACLE_FREEZE1233.json",
+      "scripts/m111_1233_oracle.py",
+      "27bb94022ffce2377d74981bdc8057a2bf3c2cbc20b3fe836dd88967b253e532",
+      "1de3d86dbb34ceeba3f93e0a15158c7b24ba2200"
+    ],
+    [
+      "RARE_FIBER_FREEZE1233.json",
+      "scripts/m111_1233_fiber.py",
+      "16332e4f392b6b74bd62b82dc4ea45a8613c1800f56dc49ae8004de7596223db",
+      "da4ceb689cc97524666e0f47389c72ed292263e7"
+    ],
+    [
+      "ROOT_FREEZE1233.json",
+      "scripts/m111_1233_root.py",
+      "f37eb87d1dfba0915987fc52f7e9eb63339635e427f39997701db5a505307b85",
+      "4c4a1186e62e7149295ae2b5d24a8a59416339a5"
+    ],
+    [
+      "ROOT_FREEZE1233_R3.json",
+      "scripts/m111_1233_roots3.py",
+      "50ecf5fa7132bc7b4e4d5ed1c3e54578d19e283ca1e62958bdac558b0d0b7232",
+      "c3440e476d3c2e9a3933e08330b6c1539d4b4779"
+    ],
+    [
+      "ROOT_FREEZE1233_R3.json",
+      "scripts/m111_1233_root.py",
+      "8e90d11d07c6a92098682b229eb5b2ce60d0eaa2aaaf20445842445519d5f498",
+      "c3440e476d3c2e9a3933e08330b6c1539d4b4779"
+    ],
+    [
+      "ROUND2_FREEZE1233.json",
+      "scripts/m111_1233_round2_models.py",
+      "d18fb0bdf6a48150115996bd4cfe486052d5fa3dce77b7fd45ea21c72e1e2788",
+      "4c4a1186e62e7149295ae2b5d24a8a59416339a5"
+    ],
+    [
+      "ROUND2_FREEZE1233.json",
+      "scripts/m111_1233_round2.py",
+      "0c86b534ec077ced1f130bd5a22c7c14b23b296d34dd0e1a6f0c2a8431db0eb9",
+      "4c4a1186e62e7149295ae2b5d24a8a59416339a5"
+    ],
+    [
+      "ROUND3_FREEZE1233.json",
+      "scripts/m111_1233_round3_models.py",
+      "e4108eb9dfc75b49aa3d11fcef508e272687c58aca55bd1f38a66513fe4cd8ec",
+      "cb927fb5fe1c119737099d97c5860750649f9cca"
+    ],
+    [
+      "ROUND3_FREEZE1233.json",
+      "scripts/m111_1233_round3.py",
+      "a1b6e25b7d6fbfd05c3854ce2f054637d39c7092093e1a7191e890d90b47d29a",
+      "cb927fb5fe1c119737099d97c5860750649f9cca"
+    ],
+    [
+      "SEED_REPLAY_FREEZE1233.json",
+      "scripts/m111_1233_replay.py",
+      "75d52640e8d59e7afd512d4b5e6d29ae134bffdfaae10ae11477a34bcc47e248",
+      "f12491f52cbc117bd5c059f25a4b94595d7bed72"
+    ],
+    [
+      "SUMMARY_FORMATTER_AMENDMENT1233.json",
+      "scripts/m111_1233_finalize.py",
+      "8f5f7f64b19b96cb06d292090aee47363384cdca4e290402a038bf5422755e2e",
+      "f367fd7215e93b3a609e985502ae60f57095d0b1"
+    ],
+    [
+      "SUMMARY_FREEZE1233.json",
+      "scripts/m111_1233_finalize.py",
+      "2408821cb18e92bb48d18e717eb747fbf42a574a011b2eb82d921ff3b1c8c11f",
+      "e2b1082adb26a1f80ad2fa0cc82f9f7dfd7666e9"
+    ],
+    [
+      "TAIL_QUEUE_FREEZE1233.json",
+      "scripts/m111_1233_tail.py",
+      "b4b73610eee7910b0fac37ef896b44873f8f793a23bf8d6d455a5b2b01b43dfd",
+      "35778a7b9724ae372a00259df84f88ac625d8bc8"
+    ],
+    [
+      "WORDORDER_ENGINEERING_FREEZE1233.json",
+      "scripts/m111_1233_wordorder_controls.py",
+      "301129b689edf2867050a7b4f249340902bdfb623aaa4cf6b8d07bff2a10293a",
+      "b4c0ae8c5e5557df010d70c7a904d12fe5a1239e"
+    ],
+    [
+      "WORDORDER_ENGINEERING_FREEZE1233.json",
+      "scripts/m111_1233_wordorder_native.py",
+      "98cfb8ee756f0a1628f7a0f27a3636ca1125cc117c9771d825ac5dedc242cd57",
+      "844052ab9f0ebd0808ce8b0f1326ea7ef95cf394"
+    ],
+    [
+      "WORDORDER_ENGINEERING_FREEZE1233.json",
+      "scripts/m111_1233_wordorder_solver.cpp",
+      "d5cb435123145abb8d0128aba084da0e07d4f4472058f256ae17473a328d37c8",
+      "844052ab9f0ebd0808ce8b0f1326ea7ef95cf394"
+    ],
+    [
+      "WORDORDER_FREEZE1233.json",
+      "scripts/m111_1233_wordorder.py",
+      "94d6cbd6818e6a07c76c0582b9054a4acf7b29f6281b8d271ef36e84a5d97dba",
+      "ed3e5db59e9a878d0851227afc8cbf1380373723"
+    ],
+    [
+      "WORDORDER_FREEZE1233.json",
+      "scripts/m111_1233_wordorder_native.py",
+      "98cfb8ee756f0a1628f7a0f27a3636ca1125cc117c9771d825ac5dedc242cd57",
+      "844052ab9f0ebd0808ce8b0f1326ea7ef95cf394"
+    ],
+    [
+      "WORDORDER_FREEZE1233.json",
+      "scripts/m111_1233_wordorder_models.py",
+      "793ae06430548b0305c37335078d97a3967b08524b2913bca286b16408559ce0",
+      "844052ab9f0ebd0808ce8b0f1326ea7ef95cf394"
+    ],
+    [
+      "WORDORDER_FREEZE1233.json",
+      "scripts/m111_1233_wordorder_solver.cpp",
+      "d5cb435123145abb8d0128aba084da0e07d4f4472058f256ae17473a328d37c8",
+      "844052ab9f0ebd0808ce8b0f1326ea7ef95cf394"
+    ],
+    [
+      "WORDORDER_REPLAY_FREEZE1233.json",
+      "scripts/m111_1233_wordorder_replay.py",
+      "bd4e6404efafc3b820cc3fd3efd92ae72e44b391055578de120592275df59a35",
+      "ed3e5db59e9a878d0851227afc8cbf1380373723"
+    ],
+    [
+      "WORDORDER_ROOT_FREEZE1233.json",
+      "scripts/m111_1233_wordorder.py",
+      "94d6cbd6818e6a07c76c0582b9054a4acf7b29f6281b8d271ef36e84a5d97dba",
+      "ed3e5db59e9a878d0851227afc8cbf1380373723"
+    ]
+  ],
+  "historical_own_code_pins": 60,
+  "manifest": {
+    "actual_cache_bytes_read": 0,
+    "bytes": 612006946,
+    "chunks": [
+      {
+        "bytes": 120012,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_000.json",
+        "sha256": "671eb9147691a75179a1a79ae365fa2bf3b3b22bc83c1d4e24ba0e44ce12e14c"
+      },
+      {
+        "bytes": 125654,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_001.json",
+        "sha256": "fb74f3b37eaa9f04a2372f18e30b2f4793537e6e055754448b6a39df7ad2d726"
+      },
+      {
+        "bytes": 128047,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_002.json",
+        "sha256": "b5c80f69d6bea8503bdb6c5dee1815848533135964c0a17892bb0a181cf631d3"
+      },
+      {
+        "bytes": 112264,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_003.json",
+        "sha256": "025dfe8db096ece4d54d5be54bc131d6f2835f9823ca57165478bc6fdab9247b"
+      },
+      {
+        "bytes": 116452,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_004.json",
+        "sha256": "c6df5bf7bbee60d02ee64f952b1a6291c4d928b934719121de41bb97543f79f0"
+      },
+      {
+        "bytes": 116452,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_005.json",
+        "sha256": "39b319df03482288ec63400613c1b018c514c06355ceeb204fa5bfdcd3701915"
+      },
+      {
+        "bytes": 114850,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_006.json",
+        "sha256": "fae2e397bd4e402ede8cf481ffabd97d034778bbdca02922a35cd756bdaf5cde"
+      },
+      {
+        "bytes": 117060,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_007.json",
+        "sha256": "16b9222aa94b4c68680ee52d32e0ec571e044859834fdfffc19430165934f6ba"
+      },
+      {
+        "bytes": 111451,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_008.json",
+        "sha256": "e6ffc86d666288fd32fd4d3da0453b059d36c9698539720da0c610a3df27d088"
+      },
+      {
+        "bytes": 111452,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_009.json",
+        "sha256": "2372f8ae9f2eedf5d4a3655ffb6c2543436f26552bbad103457147d16ff57897"
+      },
+      {
+        "bytes": 110847,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_010.json",
+        "sha256": "ad46e8185f87f9e329589a031ef17c8df8a27bcc24d062e13363b6c405eb4236"
+      },
+      {
+        "bytes": 121043,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_011.json",
+        "sha256": "c948eb91f39d53f14402d953cc3b1164c03abff01695933c1b83827276f2ed79"
+      },
+      {
+        "bytes": 112384,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_012.json",
+        "sha256": "5595bf0d952788586dd7898e180e3ca003dd20cd3542d4331012710b5354d176"
+      },
+      {
+        "bytes": 119871,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_013.json",
+        "sha256": "af1ea9d591b47cc07ca024e58618489b34c899cbf4dc73450d9da1179f0356da"
+      },
+      {
+        "bytes": 125144,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_014.json",
+        "sha256": "6388624c5119fad9d10dd936fca2acf8b500ba1b4269896535d88df01cad7b5b"
+      },
+      {
+        "bytes": 125494,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_015.json",
+        "sha256": "55f6eacb9d8297f9494da467c444f55fda7a4d413f775df56c723bc186267640"
+      },
+      {
+        "bytes": 111908,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_016.json",
+        "sha256": "a142574a23c9581be69102491307b32d9daa85bdd533051783a29aa94907f681"
+      },
+      {
+        "bytes": 115452,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_017.json",
+        "sha256": "ea78b07b61bc5f1fad2f01dbfe486e5c640de584f2a57bb08660d7e9f4848359"
+      },
+      {
+        "bytes": 115452,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_018.json",
+        "sha256": "3774ff8522d0dfce6ec2aae9a6fdc9807b5368e869e79396dfac45a1e0286c79"
+      },
+      {
+        "bytes": 114098,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_019.json",
+        "sha256": "ceea15d76ec7c1b0c70b2e4621a3e1ba2e182b8489560124272794eb4c172c81"
+      },
+      {
+        "bytes": 115396,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_020.json",
+        "sha256": "a3d4536945caa6213a5c609e6f0b1200d22f66c19fcc068e59ad7e5eb0512dbf"
+      },
+      {
+        "bytes": 110452,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_021.json",
+        "sha256": "586400f40bbd0468367537b60ae9a68abe433e18151cf6e3876c3b1f16a0940f"
+      },
+      {
+        "bytes": 110452,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_022.json",
+        "sha256": "8f5b9af07cf47e577b714b022713a30ee9cec08b471d95a24209ff4e44b81fe1"
+      },
+      {
+        "bytes": 110262,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_023.json",
+        "sha256": "24f7a41dde734b22b4667d581f4881e4ce23329c35143bb8ce69da568255d0c9"
+      },
+      {
+        "bytes": 119396,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_024.json",
+        "sha256": "8c9426e244fdc7809cc522fea7558cd5d0f8344995d837f70c7dd36cc0acbcdf"
+      },
+      {
+        "bytes": 112737,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_025.json",
+        "sha256": "9f2ba3331f31920721e952ae379508ef493479902e8d7df2f59e1af40c00421e"
+      },
+      {
+        "bytes": 122955,
+        "path": "results/marathon111_1233_20261109/BULK_MANIFEST1233_026.json",
+        "sha256": "7c896fc1ca0b00c42349f73e595047a17176cae00387258afc81772ce9e77ad7"
+      }
+    ],
+    "excluded_without_read": [],
+    "files": 26987,
+    "format": "Compact JSON array [relative_path,bytes,sha256,optional provenance]; concatenate chunk arrays in numbered order.",
+    "reused_actual_pins": 18,
+    "sha256": "0be487918057aefda97193c4cfcf0696e2385039671c8b8bda2c2fb302926391"
+  },
+  "minimum_free_bytes": 30515200000,
+  "no_shared_ledger_edits": true,
+  "owner_gate_unchanged": true,
+  "python_sources": 46,
+  "source_pins": [
+    {
+      "bytes": 10988,
+      "path": "scripts/m111_1233_admission.py",
+      "sha256": "674a61861aab7186278a1cc8bc3bba73bbf303819be9e80f91ec214f028053eb"
+    },
+    {
+      "bytes": 2293,
+      "path": "scripts/m111_1233_anchor_census.py",
+      "sha256": "1b34a691afc742320e8c5fa60d6094bb848b9e0c12d17b8e85f8cdc7a702c5bb"
+    },
+    {
+      "bytes": 10034,
+      "path": "scripts/m111_1233_bridge_admission.py",
+      "sha256": "8c0cf3ee8a02ed793b30b08df040b25d59f3e070410463515f53d04bc2378ae9"
+    },
+    {
+      "bytes": 7203,
+      "path": "scripts/m111_1233_bridge_models.py",
+      "sha256": "4624d3fd8ebef7ca905e3875c2d0c80aee4ee5326607ba12fb8b90334810dca4"
+    },
+    {
+      "bytes": 4061,
+      "path": "scripts/m111_1233_bridge_native.py",
+      "sha256": "092d2174a679ca4248488b9ec191c77aa325cae75db9f0aa4d8dc4f2e7123cbb"
+    },
+    {
+      "bytes": 4991,
+      "path": "scripts/m111_1233_calibration.py",
+      "sha256": "bf8e9a25387cf804a413d86999a8ef41d2251d631934d1dc8547641a6d810886"
+    },
+    {
+      "bytes": 9978,
+      "path": "scripts/m111_1233_canonical.py",
+      "sha256": "4de94698a7d15bb566f98500e4f3b037cef14f092007ac33df031c26965f18c7"
+    },
+    {
+      "bytes": 4561,
+      "path": "scripts/m111_1233_canonical_native.py",
+      "sha256": "3776bd42d878036457a1ca9948af4485518ea51dc6a23c46c5dea7748c0e419a"
+    },
+    {
+      "bytes": 1352,
+      "path": "scripts/m111_1233_canonical_replay.py",
+      "sha256": "81f58b7e312eab8cb3e0532486c40b8052027701a84adc92e75f2eb600ee2c2b"
+    },
+    {
+      "bytes": 8506,
+      "path": "scripts/m111_1233_canonical_run.py",
+      "sha256": "094146565e93e865f9efabaae445a33f43551a560c04b90f31e8d205eb0716b2"
+    },
+    {
+      "bytes": 5097,
+      "path": "scripts/m111_1233_closeout.py",
+      "sha256": "8dca711623fac0f1dddb754d354997268be2bf8387a35dde7185d04991600b89"
+    },
+    {
+      "bytes": 4721,
+      "path": "scripts/m111_1233_common.py",
+      "sha256": "b57ee17247e281a07e40af77c7bbd26419c178ec9ee69dc9c17daf291faa910d"
+    },
+    {
+      "bytes": 3547,
+      "path": "scripts/m111_1233_fiber.py",
+      "sha256": "16332e4f392b6b74bd62b82dc4ea45a8613c1800f56dc49ae8004de7596223db"
+    },
+    {
+      "bytes": 12373,
+      "path": "scripts/m111_1233_finalize.py",
+      "sha256": "e458277c651725cbecdffc8bfa5b74cbaab2717aa36ac099445ce1d280ff6121"
+    },
+    {
+      "bytes": 6156,
+      "path": "scripts/m111_1233_gauge.py",
+      "sha256": "36d6c0045fa88c8f961da872ae35d6438a1a3ebaca7706f0ed1bfb600e35f48a"
+    },
+    {
+      "bytes": 3816,
+      "path": "scripts/m111_1233_geometry_audit.py",
+      "sha256": "04e0cb0861854ff4ce4e1551b6dbbb683e758920ba751261ae8d2721f7b77c65"
+    },
+    {
+      "bytes": 10921,
+      "path": "scripts/m111_1233_language.py",
+      "sha256": "4b5574ef2a5f0e92bda4c41af7dafd11dd187ee027dbf4991f032da84b7ddcea"
+    },
+    {
+      "bytes": 4135,
+      "path": "scripts/m111_1233_language_native.py",
+      "sha256": "7bd842a871c6177d0052858b7087738cdae923fd679ffdb7512ab8d976532a3e"
+    },
+    {
+      "bytes": 5197,
+      "path": "scripts/m111_1233_language_oracle.py",
+      "sha256": "1bc28ee851e5046ac755ad8a54ed3e84f83769e3e212dbcc33fdc19607f929ca"
+    },
+    {
+      "bytes": 6141,
+      "path": "scripts/m111_1233_late_admission.py",
+      "sha256": "00d1d5c782f712498ecef5edc345145490cfc102785a252f72a7572244d36319"
+    },
+    {
+      "bytes": 3442,
+      "path": "scripts/m111_1233_late_models.py",
+      "sha256": "f0ba5b4b5bbafad5614c00dd6279f71ba2c30e2539d30183f681776139372eb4"
+    },
+    {
+      "bytes": 4109,
+      "path": "scripts/m111_1233_late_native.py",
+      "sha256": "69292e0d2dc46f7ba7443d31d14e939b95fbc8e4ce32915ce0c78ba9b1418e5e"
+    },
+    {
+      "bytes": 7784,
+      "path": "scripts/m111_1233_late_roots.py",
+      "sha256": "5114a70db93844527f85fe3adc7e2aab4e6f0ef58db6606b1a4a0d7ecdb6ed0f"
+    },
+    {
+      "bytes": 10602,
+      "path": "scripts/m111_1233_late_run.py",
+      "sha256": "7d9c9499f7c673308b30694c13892bebd6519bbe180ff5e7e9e9787fb56045d4"
+    },
+    {
+      "bytes": 10062,
+      "path": "scripts/m111_1233_main.py",
+      "sha256": "591e05262771e2e0d0ac360f9ef46bc6ec19ca88b2127b679af9c35262331268"
+    },
+    {
+      "bytes": 6662,
+      "path": "scripts/m111_1233_menus.py",
+      "sha256": "aaddc48fff8dc3b0a21978a46c859eb52501617fa52b9db8b8af8971f88a00ca"
+    },
+    {
+      "bytes": 13613,
+      "path": "scripts/m111_1233_models.py",
+      "sha256": "c966124161d9f8af89623c574d30ad507fb8b65c29ca9c0e2b3d5fb31c7a6155"
+    },
+    {
+      "bytes": 4658,
+      "path": "scripts/m111_1233_native.py",
+      "sha256": "30b05b74a6b992f12b2f534a59ebfd8cb5570056da4bfefb274047e0985bed53"
+    },
+    {
+      "bytes": 4885,
+      "path": "scripts/m111_1233_oracle.py",
+      "sha256": "27bb94022ffce2377d74981bdc8057a2bf3c2cbc20b3fe836dd88967b253e532"
+    },
+    {
+      "bytes": 1528,
+      "path": "scripts/m111_1233_queue.py",
+      "sha256": "21bf8bafb4aabdddf4f945701da1942255cda281c2a1a1ee91b081b5c5404ea4"
+    },
+    {
+      "bytes": 1743,
+      "path": "scripts/m111_1233_readability.py",
+      "sha256": "5c93225c8a0af2641cc70df97530ed1f916ec7a00fbf0728d75769b754fdb260"
+    },
+    {
+      "bytes": 3079,
+      "path": "scripts/m111_1233_replay.py",
+      "sha256": "75d52640e8d59e7afd512d4b5e6d29ae134bffdfaae10ae11477a34bcc47e248"
+    },
+    {
+      "bytes": 3372,
+      "path": "scripts/m111_1233_root.py",
+      "sha256": "8e90d11d07c6a92098682b229eb5b2ce60d0eaa2aaaf20445842445519d5f498"
+    },
+    {
+      "bytes": 8394,
+      "path": "scripts/m111_1233_roots3.py",
+      "sha256": "50ecf5fa7132bc7b4e4d5ed1c3e54578d19e283ca1e62958bdac558b0d0b7232"
+    },
+    {
+      "bytes": 6004,
+      "path": "scripts/m111_1233_round2.py",
+      "sha256": "0c86b534ec077ced1f130bd5a22c7c14b23b296d34dd0e1a6f0c2a8431db0eb9"
+    },
+    {
+      "bytes": 6515,
+      "path": "scripts/m111_1233_round2_models.py",
+      "sha256": "d18fb0bdf6a48150115996bd4cfe486052d5fa3dce77b7fd45ea21c72e1e2788"
+    },
+    {
+      "bytes": 7406,
+      "path": "scripts/m111_1233_round3.py",
+      "sha256": "a1b6e25b7d6fbfd05c3854ce2f054637d39c7092093e1a7191e890d90b47d29a"
+    },
+    {
+      "bytes": 5105,
+      "path": "scripts/m111_1233_round3_models.py",
+      "sha256": "e4108eb9dfc75b49aa3d11fcef508e272687c58aca55bd1f38a66513fe4cd8ec"
+    },
+    {
+      "bytes": 7203,
+      "path": "scripts/m111_1233_stage0.py",
+      "sha256": "6022a9c0cf8f5115a0ce3fd28a816b02567f1ceacccdef92f919721a4a6c150f"
+    },
+    {
+      "bytes": 2572,
+      "path": "scripts/m111_1233_tail.py",
+      "sha256": "b4b73610eee7910b0fac37ef896b44873f8f793a23bf8d6d455a5b2b01b43dfd"
+    },
+    {
+      "bytes": 10362,
+      "path": "scripts/m111_1233_wordorder.py",
+      "sha256": "94d6cbd6818e6a07c76c0582b9054a4acf7b29f6281b8d271ef36e84a5d97dba"
+    },
+    {
+      "bytes": 1500,
+      "path": "scripts/m111_1233_wordorder_controls.py",
+      "sha256": "301129b689edf2867050a7b4f249340902bdfb623aaa4cf6b8d07bff2a10293a"
+    },
+    {
+      "bytes": 2189,
+      "path": "scripts/m111_1233_wordorder_models.py",
+      "sha256": "793ae06430548b0305c37335078d97a3967b08524b2913bca286b16408559ce0"
+    },
+    {
+      "bytes": 4742,
+      "path": "scripts/m111_1233_wordorder_native.py",
+      "sha256": "98cfb8ee756f0a1628f7a0f27a3636ca1125cc117c9771d825ac5dedc242cd57"
+    },
+    {
+      "bytes": 1352,
+      "path": "scripts/m111_1233_wordorder_replay.py",
+      "sha256": "bd4e6404efafc3b820cc3fd3efd92ae72e44b391055578de120592275df59a35"
+    },
+    {
+      "bytes": 8524,
+      "path": "scripts/m111_1233_wordorder_run.py",
+      "sha256": "b5da0db698b7dbbcbf653e4c1304975bd353dee87cd87a485eec515840d25d6d"
+    }
+  ],
+  "utc": "2026-11-09T22:53:35.834123+00:00",
+  "workers": {
+    "active": 0,
+    "launches": 199,
+    "peak_numerical_workers": 2,
+    "reaped": 199
+  }
+}
