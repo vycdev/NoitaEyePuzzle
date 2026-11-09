@@ -1,0 +1,222 @@
+{
+  "binary": {
+    "bytes": 120968,
+    "path": "generated/ic1219/solver",
+    "sha256": "0329919c0f0b50ab12992247b43345159c8f784e967d5138599c01289c95eab8"
+  },
+  "contrasts": [
+    {
+      "answer": {
+        "bytes": 24837,
+        "path": "generated/ic1219/answers/contrast_ISO_SQUARE_SWAP_0.json",
+        "sha256": "362fcc0b2426b0f061dc16a84c10aca9d707d907586e3f2e6c5c3c2603ce42c0"
+      },
+      "packet": {
+        "bytes": 32387,
+        "path": "generated/ic1219/inputs/contrast_ISO_SQUARE_SWAP_0.json",
+        "sha256": "758a7547950ebfdf491a646f6ab673fea4fbeba27e597c0a2120a5b570732724"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24863,
+        "path": "generated/ic1219/answers/contrast_ISO_SQUARE_SWAP_1.json",
+        "sha256": "b03ed523214a43d734ed1fd55e4123fe97e01cc5b387ddfa4445c65f300dc6b2"
+      },
+      "packet": {
+        "bytes": 32372,
+        "path": "generated/ic1219/inputs/contrast_ISO_SQUARE_SWAP_1.json",
+        "sha256": "2185e053d0835a60889fde6733ad005af98abc040cd894bc8899231f249bbe26"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24867,
+        "path": "generated/ic1219/answers/contrast_ISO_SQUARE_SWAP_2.json",
+        "sha256": "f4048459f38f39d933f61049106f81523d21c677288a93d8447f7a5549129e2d"
+      },
+      "packet": {
+        "bytes": 32351,
+        "path": "generated/ic1219/inputs/contrast_ISO_SQUARE_SWAP_2.json",
+        "sha256": "efad4050233124b0bf5e486e87c1810c693f380b9579306506c5bc48d1b2265f"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24911,
+        "path": "generated/ic1219/answers/contrast_ISO_SQUARE_SWAP_3.json",
+        "sha256": "f2eede3fcd686a03434cb123612195b151c3f585a8650a4c4d257e4b44663102"
+      },
+      "packet": {
+        "bytes": 32352,
+        "path": "generated/ic1219/inputs/contrast_ISO_SQUARE_SWAP_3.json",
+        "sha256": "c028caba8f78036657d5f4804d92da01bfa5da8f20bd0824a46a9207e5183e71"
+      }
+    }
+  ],
+  "full": [
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.128405583,
+      "status": "SAT",
+      "tag": "ctrl_ISO_SQUARE_SWAP_supplied"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000953541,
+      "status": "UNSAT",
+      "tag": "ctrl_ISO_SQUARE_SWAP_statemutant"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000892417,
+      "status": "UNSAT",
+      "tag": "ctrl_ISO_SQUARE_SWAP_wrongtransform"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.130027375,
+      "status": "SAT",
+      "tag": "ctrl_ISO_SQUARE_SWAP_contrast0"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.131544208,
+      "status": "SAT",
+      "tag": "ctrl_ISO_SQUARE_SWAP_contrast1"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.12819375,
+      "status": "SAT",
+      "tag": "ctrl_ISO_SQUARE_SWAP_contrast2"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.125752875,
+      "status": "SAT",
+      "tag": "ctrl_ISO_SQUARE_SWAP_contrast3"
+    }
+  ],
+  "name": "ISO_SQUARE_SWAP",
+  "native": {
+    "bytes": 7099,
+    "path": "scripts/ic1219_solver.cpp",
+    "sha256": "e281d3f4e2264efe8f6255bcd7ade49a26430ee1a77e12f721a50f474fae9567"
+  },
+  "reduced": [
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001788375,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny0"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001694917,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny1"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001687125,
+      "solutions": 2,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny2"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001756167,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny3"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001692791,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny4"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001822958,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny5"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001662459,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny6"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001653375,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny7"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000405125,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny8"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001739042,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny9"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001943375,
+      "solutions": 2,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny10"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.002186083,
+      "solutions": 2,
+      "status": "PASS",
+      "tag": "ctrl_ISO_SQUARE_SWAP_tiny11"
+    }
+  ],
+  "serializer": {
+    "bytes": 5567,
+    "path": "scripts/ic1219_engine.py",
+    "sha256": "45971289f60748d26283ca28c1644955657604e179ff90ff080be3702cf8451a"
+  },
+  "state_fault": "Changing initial/reset context0 to1 moves every BOS source stencil to a disjoint slot under supplied key/naming; no plaintext letter can emit the original BOS glyph.",
+  "status": "PASS",
+  "wrong_transform_certificate": {
+    "body": 1,
+    "cell": 57,
+    "expected": 72,
+    "full_plaintext_and_key_fixed": true,
+    "wrong": 81,
+    "wrong_chart": "SHIFT"
+  }
+}

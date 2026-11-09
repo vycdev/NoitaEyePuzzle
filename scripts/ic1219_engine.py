@@ -45,13 +45,17 @@ def wave(entries,label,not_after=None):
    except subprocess.TimeoutExpired:x['p'].kill();x['p'].wait()
    x['f'].close();event('CHILDREN1219',dict(action='reaped_finally',label=x['tag'],pid=x['p'].pid));x['np'].unlink(missing_ok=True)
  return outs
+def independent(d,k,sigma,pt):
+ disk('independent_replay:'+d['name']);law={'CARRY':0,'BILINEAR9':1,'SKEW9':2}[d['law']];kind=['SHIFT','SQUARE','REFLECT','CYCLE41_42','CYCLE27_28_28','TRIANGLE'].index(d['chart']);data=f"{d['index']} {k} {len(pt)} {law} {kind}\n"+' '.join(map(str,sigma))+'\n'+''.join(str(len(r))+' '+' '.join(map(str,r))+'\n' for r in pt)
+ tick=time.monotonic();o=subprocess.run([str(G/'replay')],input=data,capture_output=True,text=True,check=True,timeout=30);event('INDEPENDENT1219',dict(host=d['name'],seconds=time.monotonic()-tick,cells=sum(map(len,pt)),binary=pin(G/'replay'),reaped=True));return [list(map(int,r.split())) for r in o.stdout.splitlines()]
 def verify(o,d,ct,ties):
  if o['status']!='SAT':return
- pt=o['plaintext'];assert encode(d,o['key'],o['sigma'],pt)==ct;assert replay(d,o['key'],o['sigma'],pt)==ct
+ pt=o['plaintext'];assert encode(d,o['key'],o['sigma'],pt)==ct;assert replay(d,o['key'],o['sigma'],pt)==ct;assert independent(d,o['key'],o['sigma'],pt)==ct
  for cl in ties:assert len({pt[b][t]for b,t in cl})==1
  assert sorted(o['sigma'])==list(range(83))
 def grade(o,d,a,cap):
  if o['status']!='SAT':return dict(status=o['status'],seconds=o['seconds'],correct=None,success=False)
  verify(o,d,a['ciphertext'],read(ROOT/'results/skelr_1205_20261108/SKELETON1205.json')['levels']['S2']);assert replay(d,a['key'],a['sigma'],a['plaintext'])==a['ciphertext']
+ assert independent(d,a['key'],a['sigma'],a['plaintext'])==a['ciphertext']
  correct=sum(x==y for p,q in zip(o['plaintext'],a['plaintext'])for x,y in zip(p,q))
  return dict(status='SAT',seconds=o['seconds'],correct=correct,total=1027,success=correct>=1007 and o['seconds']<=cap,residual_equivalence_certified=True,two_complete_legal_reencryptions=True)
