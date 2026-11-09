@@ -2,6 +2,7 @@
 from m110_1228_tail_models import *
 import numpy as np
 from m110_1228_readability import features
+from m110_1228_repair_sources import source_packet,book
 import ctypes as C
 import m110_1228_tail_models as TM
 import m110_1228_fast as NF
@@ -55,7 +56,7 @@ def freeze_all():
     checkpoint('stage5 freeze global field length row and ending repairs')
 def round_one(i,packets,signatures):
     d=proposal(i);base=1228500000+1000*i;sig=signature(d);name=f'TAIL_PROPOSAL1228_{i:03d}'
-    dump(name,dict(utc=utc(),design=d,signature=sig,source_base=base,models=pin(ROOT/'scripts/m110_1228_tail_models.py'),runner=pin(Path(__file__)),
+    dump(name,dict(utc=utc(),design=d,signature=sig,source_base=base,sources=pin(R/'SOURCES_REPAIR1228.json'),models=pin(ROOT/'scripts/m110_1228_tail_models.py'),runner=pin(Path(__file__)),
                    prior_death_basis=pin(R/'DEATH_CERTIFICATES1228.json'),Eye_bytes_this_design=0,plants_this_design=0))
     checkpoint('tail freeze '+d['name']);pushed(name)
     if sig in signatures:
@@ -108,9 +109,14 @@ def final_oracles(until):
         if j%20==0:clock('tail_final_oracles');disk('tail_final_oracles');write(G/'outputs/tail_final_oracles.json',rows)
     p=G/'outputs/tail_final_oracles.json';write(p,rows);dump('TAIL_FINAL_ORACLES1228',dict(n=j,characters=1027*j,artifact=pin(p),Eye_calls=0,source='Fresh iidS3legal synthetic puzzles; engineering controls, no admission/novelty/recovery credit.'))
 def main():
-    setup();clock('stage5_start');pushed('TAIL_FREEZE1228');packets=None;rows=[];signatures={}
+    setup();clock('stage5_start');pushed('TAIL_FREEZE1228');pushed('TAIL_SOURCE_AMENDMENT1228');packets=None;rows=[];signatures={}
     assert not read(R/'TAIL_FREEZE1228.json')['unretained'],'RUN_REQUIRED_UNRETAINED_EXACT_LEGALITY_FIRST'
     for i in range(100):
+        existing=R/f'TAIL_RESULT1228_{i:03d}.json'
+        if existing.exists():
+            rec=read(existing);rows.append(rec);d=proposal(i)
+            if rec.get('Eye') in ('SURVIVES','REJECTS'):signatures[signature(d)]=d['name']
+            continue
         left=(TAIL_END-dt.datetime.now(dt.timezone.utc)).total_seconds()
         if left<220:break
         tail_cellmap.cache_clear();native_maps.cache_clear();rec=round_one(i,packets,signatures);rows.append(rec)
@@ -122,7 +128,7 @@ def main():
             checkpoint('tail qualifier needs prospective exact controls and pilot')
             return
     final_oracles(TAIL_END)
-    dump('TAIL1228',dict(utc=utc(),rounds=len(rows),distinct=sum('duplicate_of' not in x for x in rows),admitted=sum(x.get('admitted',False) for x in rows),Eye_survivors=sum(x.get('Eye')=='SURVIVES' for x in rows),EYE_CONTRAST1228=any(x.get('EYE_CONTRAST1228',False) for x in rows),
+    dump('TAIL1228',dict(utc=utc(),rounds=len(rows),distinct=sum('duplicate_of' not in x and x.get('Eye') in ('SURVIVES','REJECTS') for x in rows),admitted=sum(x.get('admitted',False) for x in rows),Eye_survivors=sum(x.get('Eye')=='SURVIVES' for x in rows),EYE_CONTRAST1228=any(x.get('EYE_CONTRAST1228',False) for x in rows),
         results=[pin(R/f'TAIL_RESULT1228_{i:03d}.json') for i in range(len(rows))],unretained_legality_calls=0,reason='Original admitted-unretained list empty.',tail_end=TAIL_END.isoformat()))
     checkpoint('stage5 complete second-round framing repairs through closeout boundary')
 if __name__=='__main__':globals()[sys.argv[1]]()
