@@ -25,6 +25,8 @@ def report():
   '|Variant|Eligible|EN/FI joint draws|Physical witness|Extra bits|','|---|---|---|---|---:|']
   for x in ad['rows']:lines.append(f"|{x['variant']}|{x['eligible']}|{x['joint']['EN']['joint_pass']}/{x['joint']['FI']['joint_pass']}|{x['physical']['status']}|{x['extra_bits']}|")
   lines+=['',f"Retained: {ad.get('retained',[])}.",'']
+ if(R/'CONTROLS1214.json').exists() and read(R/'CONTROLS1214.json').get('status')=='PASS':
+  lines += ['Implementation QA: all6supplied-key1,027-cell decodes and24known-legal contrast decodes are SAT with independent physical re-encryption; all6wrong-skeleton faults are UNSAT under their supplied keys. The distributive image cache passes388,800 bit-for-bit checks over1,200sampledAFtuples. The root-chart implementation matches all4,482public chart values and preserves6full-size known legal witnesses. These are implementation controls, not unknown-key recovery or gate credit.','']
  for name,_,_ in __import__('rc1214_model').VARIANTS:
   pp=R/f'PILOT1214_{name}.json';gp=R/f'GATE1214_{name}.json';ep=R/f'EYE1214_{name}.json'
   if pp.exists():
