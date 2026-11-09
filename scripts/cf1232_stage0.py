@@ -11,7 +11,7 @@ def git_blobs(rev,paths):
         yield p,raw[pos:pos+n];pos+=n+1
 def audit():
     rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-    paths=[p for p in subprocess.check_output(['git','ls-tree','-r','--name-only',rev],text=True).splitlines() if re.match(r'RESERVATIONS?',Path(p).name) and Path(p).suffix=='.json']
+    paths=[p for p in subprocess.check_output(['git','ls-tree','-r','--name-only',rev],text=True).splitlines() if re.search(r'(?:^|_)RESERVATIONS?(?:[_0-9.]|$)',Path(p).name) and Path(p).suffix=='.json']
     nums=set();strings=set();titles=set();intervals=[];metadata=[]
     def walk(x,k=''):
         if isinstance(x,dict):
