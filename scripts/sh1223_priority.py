@@ -1,0 +1,15 @@
+"""Prioritize already-powered variants after the pilot-boundary scheduler fix."""
+from sh1223_gate import *
+def main():
+ clock('priority_gate_start');assert read(R/'CONTROLLER_BOUNDARY1223.json')['all_numerical_children_reaped']
+ cases=[]
+ for path in R.glob('PILOT1223_*.json'):
+  number=int(path.stem.rsplit('_',1)[1])
+  for row in read(path)['rows']:
+   if row['POWERED']and not(R/('GATE1223_'+row['name']+'.json')).exists():cases.append((min(3600,8*max(x['seconds']for x in row['plants'])),number,row['name']))
+ for cap,number,name in sorted(cases):
+  if freeze_gate(number,name):
+   result=gate(name)
+   if result['status']=='PASS':freeze_eye(name);eye(name)
+ clock('priority_gate_complete');checkpoint('priority fresh owner gate and qualified Eye opportunities complete')
+if __name__=='__main__':main()

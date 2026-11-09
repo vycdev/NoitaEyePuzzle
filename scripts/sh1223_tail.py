@@ -7,7 +7,8 @@ def main():
  from sh1223_gate import freeze_gate,gate,freeze_eye,eye
  dump('TAIL_QUEUE1223',dict(utc=utc(),initial_exact_legality_queue=[],reason='All12prescribedvariantsdroppedbeforeadmission; no admittedinitialvariantwithoutanEyecall.',new_rounds='Public body rotations and deterministic83-slot continuing-image matching; rounds1..82, zero added unknown bits per variant, each separately frozen. New rounds use the full controls/pilot/gate/Eye chain; no ungatedRcall bypass.',stop='Deadline minus25min; full frozen caps never shortened.'))
  rounds=[]
- for number in range(1,83):
+ previous=[int(p.stem.rsplit('_',1)[1])for p in R.glob('ROUND_FREEZE1223_*.json')]
+ for number in range(max(previous,default=0)+1,83):
   remaining=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
   if remaining<1590:break
   freeze(number);result=run_round(number);rounds.append(dict(round=number,admitted=result['admitted'],retained=result['retained']));dump('TAIL_PROGRESS1223',dict(utc=utc(),rounds=rounds))

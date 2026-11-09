@@ -12,9 +12,12 @@ def main():
  audit=[p for p in names if later(p) and (p.startswith('scripts/') or p.startswith('results/')) and '/generated/' not in p and p.endswith(('.py','.cpp','.h','.json','.jsonl','.md'))]
  cached=read(R/'DISK1223_MANIFEST.json') if (R/'DISK1223_MANIFEST.json').exists() else None
  if cached:assert cached['origin']==commit and cached['audited_paths']==audit
+ allowed1221=set(subprocess.check_output(['git','ls-tree','-r','--name-only','d5a68d1cc'],text=True).splitlines())
+ forbidden1221=[p for p in audit if '1221' in p and p not in allowed1221]
  refs=cached['path_references'] if cached else [];imports=cached['import_dependencies'] if cached else []
  for p in ([] if cached else audit):
-  raw=object_bytes(commit,p).decode('utf-8',errors='replace')
+  if p in forbidden1221:continue
+  raw=object_bytes('d5a68d1cc' if '1221' in p else commit,p).decode('utf-8',errors='replace')
   for line,txt in enumerate(raw.splitlines(),1):
    if re.search(r'(?:generated/)?(?:np1174|pg1178)/',txt):refs.append(dict(path=p,line=line,text=txt))
    if p.startswith('scripts/') and re.search(r'(?:from|import)\s+(?:np1174|pg1178)_',txt):imports.append(dict(path=p,line=line,text=txt))
@@ -25,7 +28,7 @@ def main():
  # A path mention is not automatically a read. Preserve exact referenced
  # files and imported dependency roots conservatively; delete whole only if
  # no possible consumer remains. Candidate files themselves are never opened.
- blockers=[]
+ blockers=[dict(path=p,reason='Later1221file forbidden; dependency unknown, so future whole-subtree deletion is not authorized.')for p in forbidden1221]
  for x in refs:
   if not any(w in x['text'] for w in ['No pg1178','No np1174','protected=','No observed12GiB','oldnp1174/pg1178','No private fixture']):blockers.append(x)
  manifest=dict(utc=utc(),initial_free_bytes=initial,origin=commit,audited_paths=audit,path_references=refs,import_dependencies=imports,targets=targets,decision='KEEP_WHOLE_SUBTREES' if blockers or imports else 'DELETE_WHOLE_SUBTREES',blockers=blockers,deleted_bytes=0,rule='Only whole ignored subtrees, no later exact-path read/glob dependency. Folder-name mentions alone do not protect.',manifest_written_before_delete=True)
@@ -61,7 +64,7 @@ def main():
    if 'title' in field.lower():titles.add(norm(x))
    for m in re.finditer(r'(?:PG|gutenberg[^\s]*/(?:epub/|ebooks/)?)(\d{1,5})',x,re.I):nums.add(int(m[1]))
  for p in paths:
-  raw=object_bytes(commit,p);visit(json.loads(raw));metadata.append(dict(path=p,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()))
+  raw=object_bytes('d5a68d1cc' if '1221' in p else commit,p);visit(json.loads(raw));metadata.append(dict(path=p,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()))
  write(G/'reservation_audit.json',dict(nums=sorted(nums),strings=sorted(strings),titles=sorted(titles)))
  selected=[];books=[];attempts=[];res=dict(utc=utc(),origin_commit=commit,metadata=metadata,selected=selected,provisional=True,no_plants=True,required_1222=[p for p in paths if '1222' in p],seeds=dict(variant=1223100000,admission=1223200000,root=1223300000,pilot=1223400000,gate=1223500000))
  dump('RESERVATIONS1223',res)
