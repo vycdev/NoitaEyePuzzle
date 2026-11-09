@@ -1,0 +1,15 @@
+{
+  "active_runtime": "Keeps original conservative scheduler; correctedsource is future-only until that controller exits.",
+  "corrected_rule": "Every full gate call must fit before DEADLINE-5100; equal frozen casecaps and success rule unchanged. Unlaunched gate cases fail the gate.",
+  "corrected_source": {
+    "bytes": 8238,
+    "path": "scripts/sh1223_gate.py",
+    "sha256": "2a2b6cd9f6b49980813f54dc83792e6112da6eed49d7e10c5b2faa55c1617ae1"
+  },
+  "cutoff": "2026-11-09T10:35:07+00:00",
+  "external_block": "Sandbox returned PermissionErrorEPERM for SIGSTOP of the logged owned controller from the separate helper exec session. No signal was delivered; no frozen numerical call shortened. No retry/escalation or unrelated-process action.",
+  "issue": "Original loaded controller requires allfourtwo-worker gate waves at worstcasecaps plus5100sEye/closeout; unnecessarily conservative for4h.",
+  "priority_helper": "sh1223_priority.py not launched concurrently: doing so would exceed the2numericalworker limit.",
+  "runtime_applied": false,
+  "utc": "2026-11-09T09:24:31.329999+00:00"
+}
