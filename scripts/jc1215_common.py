@@ -62,12 +62,13 @@ def watch(force=False):
     return x
 def publication():
     j=job_path();s=read(j/'PROGRESS.json')
-    ready=[n for n,v in s['designs'].items() if v.get('gate',{}).get('status')=='PASS' and not (ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json').exists() and (j/f'PUBLICATION_REQUEST_{n}.json').exists()]
+    ready=[n for n,v in s['designs'].items() if v.get('gate',{}).get('status')=='PASS' and not (ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json').exists()]
     if ready:
         clock('publication');assert disk('publication')
         checkpoint('publication preflight with current contrast receipts')
         log=G/('logs/publication_'+utc().replace(':','')+'.log')
-        with log.open('w') as f: p=subprocess.run([PY,'-B','scripts/m1r1210_publish.py'],stdout=f,stderr=subprocess.STDOUT,timeout=300)
+        command=[PY,'-B','scripts/m1r1210_publish.py'] if all((j/f'PUBLICATION_REQUEST_{n}.json').exists() for n in ready) else [PY,'-B','scripts/jc1215_publish_ready.py']
+        with log.open('w') as f: p=subprocess.run(command,stdout=f,stderr=subprocess.STDOUT,timeout=300)
         append('PUBLICATION1215',dict(utc=utc(),designs=ready,returncode=p.returncode,log=pin(log),published=[pin(ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json') for n in ready if (ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json').exists()]))
         assert p.returncode==0,log.read_text();watch(True)
     return ready
