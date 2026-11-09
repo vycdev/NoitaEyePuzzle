@@ -1,14 +1,15 @@
 """Naming-invariant necessary root, with literal finite death certificates."""
 from m111_1233_admission import *
-def root0(ct):
+def root0(ct,no_reset=False):
     _,forks=geometry();checks=[]
     for (a,b),f in sorted(forks.items()):
         for t in range(f):
             if ct[a][t]!=ct[b][t]:return dict(status='REJECTS',certificate=dict(reason='IDENTICAL_INITIAL_PLAINTEXT_PREFIX',cells=[[a,t],[b,t]],values=[ct[a][t],ct[b][t]],model_fact='Common reset, same source prefix, deterministic encoder.'))
         if ct[a][f]==ct[b][f]:return dict(status='REJECTS',certificate=dict(reason='FIRST_SOURCE_FORK_INJECTIVITY',cells=[[a,f],[b,f]],glyph=ct[a][f]))
-    for a,z in ((28,32),(36,49)):
-        for t in range(a,z):
-            if ct[0][t]!=ct[1][t]:return dict(status='REJECTS',certificate=dict(reason='REJOINED_MASK_SEGMENT',cells=[[0,t],[1,t]],values=[ct[0][t],ct[1][t]]))
+    if not no_reset:
+        for a,z in ((28,32),(36,49)):
+            for t in range(a,z):
+                if ct[0][t]!=ct[1][t]:return dict(status='REJECTS',certificate=dict(reason='REJOINED_MASK_SEGMENT',cells=[[0,t],[1,t]],values=[ct[0][t],ct[1][t]]))
     return dict(status='SURVIVES',necessary_only=True,full_model_SAT=False)
 def pattern_certificate(a,b,coords):
     f={};g={}
@@ -18,7 +19,7 @@ def pattern_certificate(a,b,coords):
         f[x]=(y,t);g[y]=(x,t)
     return None
 def root1(ct,round2=False):
-    base=root0(ct)
+    base=root0(ct,no_reset=round2)
     if base['status']=='REJECTS':return base
     for j,(a,s,b,t,n)in enumerate(OLD_COPIES):
         cert=pattern_certificate(ct[a][s:s+n],ct[b][t:t+n],[[a,s],[b,t],n])
