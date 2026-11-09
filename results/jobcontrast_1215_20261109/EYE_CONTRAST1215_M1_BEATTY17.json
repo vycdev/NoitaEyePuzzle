@@ -1,8 +1,8 @@
 {
-  "EYE_CONTRAST1215": "UNRESOLVED",
+  "EYE_CONTRAST1215": "YES",
   "Eye_bytes_opened": 0,
   "claim": "Design-legal opening/length controls contrast the existing Eye/parent root verdicts; no wider cipher-family exclusion.",
-  "diagnostic_success": false,
+  "diagnostic_success": true,
   "expected": 4,
   "owner_gate_credit": false,
   "rows": [
@@ -155,7 +155,57 @@
       "status": "SAT",
       "tag": "CONTRAST_M1_BEATTY17_2",
       "total_characters": 1027
+    },
+    {
+      "all_nine_reencrypted": true,
+      "counters": {
+        "branches": 65488,
+        "global_settings": 2813287,
+        "nodes": 3053581,
+        "prefilter_rejected": 2613087,
+        "prefilter_tested": 2779257,
+        "relaxation_survivors": 166170,
+        "solved_horizon": 1027
+      },
+      "depth": 1027,
+      "features": {
+        "E1_W1_mask_matches": 34,
+        "ciphertext_adjacent_doubles": 17,
+        "map_checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "map_passages": 0,
+        "map_total": 18,
+        "mask_total": 49,
+        "opening_equality_cells": 240,
+        "opening_pairs": 36,
+        "opening_pairs_exact": 36,
+        "opening_required_cells": 240
+      },
+      "raw_correct_characters": 1027,
+      "root_passed": true,
+      "seconds": 180.92876375,
+      "status": "SAT",
+      "tag": "CONTRAST_M1_BEATTY17_3",
+      "total_characters": 1027
     }
   ],
-  "utc": "2026-11-09T02:38:26.807141+00:00"
+  "utc": "2026-11-09T02:41:28.379402+00:00"
 }
