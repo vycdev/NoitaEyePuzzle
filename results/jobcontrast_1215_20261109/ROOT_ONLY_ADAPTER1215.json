@@ -1,0 +1,30 @@
+{
+  "binary": {
+    "bytes": 174008,
+    "path": "generated/jc1215/root_only",
+    "sha256": "af432e58c94903c614ec452dda54968b867bbbdc92175e2c642b4d0067656f09"
+  },
+  "independent_BOS_image_fault_rejected": true,
+  "legal_supplied_key_root_survives": true,
+  "plaintext_branches": 0,
+  "scope": "Same frozen necessary prefilter, Hall checks and body-offset search. Stop at first feasible offset leaf; exact plaintext DFS is replaced by a counter only. ROOT_SURVIVES is not full-model SAT.",
+  "sources": [
+    {
+      "bytes": 11223,
+      "path": "scripts/jc1215_root_only.cpp",
+      "sha256": "05740efae72d95c07e770008b72a6ce989e56fbebaf332af0e573a253b7ff859"
+    },
+    {
+      "bytes": 6027,
+      "path": "scripts/jc1215_fast_root_only.h",
+      "sha256": "93f1d17f0b9b692db3503366ac6879cf053914f57d97b76dbac69aa5968280d2"
+    },
+    {
+      "bytes": 1890,
+      "path": "scripts/jc1215_root_only_engine.py",
+      "sha256": "0fe0ea91a0c053e2da65c4dff294a8982b6665802dddd24df70162af69ac57e6"
+    }
+  ],
+  "status": "PASS",
+  "utc": "2026-11-09T03:45:09.201340+00:00"
+}
