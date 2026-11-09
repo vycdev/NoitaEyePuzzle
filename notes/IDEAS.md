@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1225 -->
 ## Daily summary — November 9, 2026, step 1225
 
-We are rebuilding the repeated-text clues at the eighteen certified passage locations.
-The new rule will mark uncertain borders and keep a record of how copied passages overlap.
-We will check whether a separate hidden symbol change for each passage repairs the earlier models.
-Fresh English and Finnish practice texts will test every checker before any decoding decision.
-No readable Eye text has appeared.
+We rebuilt the copied-text clues at the eighteen certified passage locations.
+The new rule has 378 required character matches, and all 200 practice packets obeyed it.
+Eleven specified single-family symbol-change rules contradict the real messages, while mixtures remain unresolved.
+Three older rules were checked with half-hour limits, and unfinished searches remain open.
+No readable Eye text appeared, and the next task is to find a decisive test for mixed symbol-change rules.
 <!-- END_DAILY_STEP1225 -->
 
 <!-- BEGIN_DAILY_STEP1221 -->
@@ -27417,3 +27417,52 @@ No readable Eye text appeared; six personas proposed 12 designs, including eight
 | ID | Hypothesis and expected observation | Test and result | Evidence |
 |---|---|---|---|
 | new2165 / CLOSURE_QA1222 | One autonomous replay transport per source position makes complete supported copy maps consistent. | NOTHING: exact lifted row-bijection collision at body6 cell67, glyphs38/62, using windows10/11; Eye and8/8parents reject;200/200 legal replays survive. Only the autonomous right-action replay-cache law is excluded. | [Report](MARATHON109_20261109.md); [receipt](../results/marathon109_1222_20261109/CLOSURE_QA1222.json). |
+
+
+# Step 1223 Tier 1 handoff
+
+The twelve prescribed variants failed the copy prerequisite, while 34 continuing-image variants were admitted under a packet-level nonidentity rule and none separated the Eye from its parents at root. The clean-room replay agreed, all 18 pilot plants recovered exactly, and one fresh 4/4 Saddle gate led to an Eye UNSAT in 83.447 seconds, with the version-scope breach and weaker copy rule explicitly qualified.
+
+|ID|Hypothesis and expected observation|Test and numerical result|Verdict|Receipt|
+|---|---|---|---|---|
+|S2CHOST1223-COPYUSE|Corrected copies may change old whole-host legality|Old admission uses 18 whole windows; R/root use entrance state/clock resets but no explicit whole-window equalities. All 12 prescribed variants fail copy prerequisite.|NOTHING for prescribed admission; no family exclusion|notes/S2CHOST_20261109.md|
+|S2CHOST1223-CLEANROOM|Independent Tropical encoding/channel should agree|32 packets / 32,864 cells match; four historical plants exact; legacy Eye UNSAT 488.776 s.|NOTHING: agreement, zero fresh gate credit|results/s2chost_1223_20261109/CROSSCHECK1223.json|
+|S2CHOST1223-TRANSPORT1|Continuing image transports may admit an Eye key under S2c|4/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_1.json|
+|S2CHOST1223-TRANSPORT2|Continuing image transports may admit an Eye key under S2c|4/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_2.json|
+|S2CHOST1223-TRANSPORT3|Continuing image transports may admit an Eye key under S2c|4/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_3.json|
+|S2CHOST1223-TRANSPORT4|Continuing image transports may admit an Eye key under S2c|4/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_4.json|
+|S2CHOST1223-TRANSPORT5|Continuing image transports may admit an Eye key under S2c|3/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_5.json|
+|S2CHOST1223-TRANSPORT6|Continuing image transports may admit an Eye key under S2c|3/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_6.json|
+|S2CHOST1223-TRANSPORT7|Continuing image transports may admit an Eye key under S2c|4/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_7.json|
+|S2CHOST1223-TRANSPORT8|Continuing image transports may admit an Eye key under S2c|4/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_8.json|
+|S2CHOST1223-TRANSPORT9|Continuing image transports may admit an Eye key under S2c|4/6 admitted; every tested Eye and parent root survives; contrast false. Packet-level nonidentity only.|UNCLEAR: roots are relaxations; unrun stages are time-limited|results/s2chost_1223_20261109/ROUND1223_9.json|
+|S2CHOST1223-GATED-SADDLE_REFRACTION83__V_FREE_TRANSPORT1|The exact continuous Saddle model should admit a legal Eye key|Gate 4/4 exact; four nulls UNSAT; Eye UNSAT 83.447 s; four parents UNSAT; four legal contrasts SAT.|NOTHING: this finite model UNSAT; weaker copy admission qualified|results/s2chost_1223_20261109/EYE1223_SADDLE_REFRACTION83__V_FREE_TRANSPORT1.json|
+
+The later-1221 dependency-path scan breached the input version allowlist; no later numerical result was used. No strict per-span nonidentity claim is made.
+
+NEXT: Audit and enforce per-span S2c nonidentity for a zero-bit SWAP_REGISTER83 continuing transport on fresh synthetic plants before repeating its admission, pilot and owner gate.
+
+
+# Step 1226 pending Tier 1 rows
+
+CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powered transport decoders with fresh plants and matched nulls. No readable Eye text appeared; exact finite UNSATs and full-cap deferrals are preserved without a family exclusion.
+
+|ID|Hypothesis|Expected observation|Test|Verdict and numbers|
+|---|---|---|---|---|
+|CONTGATE1226-DEATH|A single frozen Saddle clause group causes Eye death|Relaxation separates Eye from parents|50 positive plants, historical replay, six 600s diagnostic rungs|NOTHING / HOST_CORE; 300/300 positive witnesses; see CONTGATE report|
+
+
+<!-- BEGIN_CORESKEL3_1225_ROWS -->
+### CORESKEL3, November 9, 2026 — step1225, lane1
+
+| Tier1 row | Hypothesis / expected observation | Test and numerical outcome | Verdict / evidence |
+|---|---|---|---|
+| CK1225-S3 | Actual certified passages can support a joint literal-copy source skeleton with explicit window variants. | 18windows; opening109 + mask17 + copy252 =378ties, versus364S2/135S2c;200/200EN/FIplants have0violations; shiftedrule fails200/200. | NOTHING for new cipher signal; source assumption calibrated. [Report](CORESKEL3_20261109.md); [S3](../results/coreskel3_1225_20261109/SKELETON1225.json). |
+| CK1225-PUBLIC | Independent window transports from one public cyclic/dihedral/identity family can match the Eye under free common naming. | All11enlarged homogeneous families and8parents each have0assignments; 1400/1400fresh legal membership witnesses,1398exact counts; fresh40-fault panels detect20/20perlanguage except two-cycle19/20. | NOTHING: exact scoped map-equation exclusions. [Transport](../results/coreskel3_1225_20261109/TRANSPORT1225.json). |
+| CK1225-MIXED | Different windows may choose different public transport groups. | Broaderaffine600.239s and actualmixedunion1500.246s are UNKNOWN; same assignment sets on8parents by common conjugacy. Two positive cardinalities also remain UNKNOWN at Stage2limit. | UNCLEAR; no whole mixed-line exclusion, recovery pilot, owner gate or fittedEyeRcall. [Report](CORESKEL3_20261109.md). |
+| CK1225-CARRY1212 | The unchanged older puzzle host admits S3 under its unknown legal key. | Eye UNSAT at293.850s; parents[UNSAT, UNSAT]; supplied EN/FI controls1027/1027each; fixed-key faults UNSAT. | NOTHING; caps UNKNOWN for exclusion; no owner gate credit. [Tail](../results/coreskel3_1225_20261109/TAIL1225.json). |
+| CK1225-M1-6_1208 | The unchanged older puzzle host admits S3 under its unknown legal key. | Eye CAPPED at1800.002s; parents[CAPPED, CAPPED]; supplied EN/FI controls1027/1027each; fixed-key faults UNSAT. | UNCLEAR; caps UNKNOWN for exclusion; no owner gate credit. [Tail](../results/coreskel3_1225_20261109/TAIL1225.json). |
+| CK1225-A30_1208 | The unchanged older puzzle host admits S3 under its unknown legal key. | Eye CAPPED at1800.002s; parents[UNSAT, UNSAT]; supplied EN/FI controls1027/1027each; fixed-key faults UNSAT. | UNCLEAR; caps UNKNOWN for exclusion; no owner gate credit. [Tail](../results/coreskel3_1225_20261109/TAIL1225.json). |
+
+NEXT: Derive an exact overlap invariant for the mixed-window public transport union, starting with the nearly identical maps of windows10–13.
+<!-- END_CORESKEL3_1225_ROWS -->

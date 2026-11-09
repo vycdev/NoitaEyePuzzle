@@ -38,6 +38,13 @@ def ledger(report,transport,tail,readable=False):
     for r in tail['rows']:
         status='excluded'if r['Eye']['status']=='UNSAT'else'inconclusive'
         node('coreskel3-1225-'+{'CARRY1212':'carry','M1-6_1208':'m16','A30_1208':'a30'}[r['host']],r['host']+' exact S3 legality1225',status,'Unchanged Git-pinned older host, full unknown legal key and S3;1800s maximum per Eye/parent call.',r['Eye']['status']+f' in{r["Eye"].get("seconds",0):.3f}s; parents'+str([x['status']for x in r['parents']]),'Caps are UNKNOWN. This is an owner-authorized legality screen, not a passed recovery gate or a broad cipher-family exclusion.',evidence)
+    for prior in d['nodes']:
+        if prior['id']=='copyspan-1221':target='coreskel3-1225-s3'
+        elif prior['id']=='closure-qa-1222' or prior['id'].startswith('isocopy-1219-'):target='coreskel3-1225-public'
+        else:continue
+        prior['next']=NEXT
+        related=prior.setdefault('related',[])
+        if not any(x['id']==target for x in related):related.append(dict(id=target,label='Actual-coordinate hidden-window transport follow-up'))
     d['updated']='2026-11-09';write(mp,d)
 def manifest():
     rows=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()];chunks=[]
