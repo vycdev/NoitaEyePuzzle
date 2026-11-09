@@ -30,6 +30,7 @@ def snapshot():
 def checkpoint(label):
  clock('checkpoint:'+label);snapshot();paths=[str(x.relative_to(ROOT)) for x in (ROOT/'scripts').glob('sh1223_*')]+[str(R.relative_to(ROOT))]
  paths += [p for p in ['notes/S2CHOST_20261109.md','notes/pending/step1223_IDEAS_ROWS.md'] if (ROOT/p).exists()]
+ if (G/'.gitignore').exists():paths.append(str((G/'.gitignore').relative_to(ROOT)))
  subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','S2CHOST step1223: '+label],check=True)
  for _ in range(12):
