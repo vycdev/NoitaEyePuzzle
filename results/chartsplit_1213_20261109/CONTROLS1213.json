@@ -1,0 +1,490 @@
+{
+  "no_Eye_access": true,
+  "retained": [
+    "PERIOD_RESIDUE_ENTRY",
+    "OPEN_PARITY_ENTRY"
+  ],
+  "rows": [
+    {
+      "checks": [
+        {
+          "kind": "fullkey",
+          "seconds": 0.487933125,
+          "status": "SAT",
+          "tag": "control_PERIOD_RESIDUE_ENTRY"
+        },
+        {
+          "kind": "proved_fault",
+          "seconds": 0.011090708,
+          "status": "UNSAT",
+          "tag": "fault_PERIOD_RESIDUE_ENTRY_0"
+        },
+        {
+          "kind": "proved_fault",
+          "seconds": 0.010894042,
+          "status": "UNSAT",
+          "tag": "fault_PERIOD_RESIDUE_ENTRY_1"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.011305542,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_PERIOD_RESIDUE_ENTRY_0"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010925083,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_PERIOD_RESIDUE_ENTRY_1"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.012430042,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_PERIOD_RESIDUE_ENTRY_2"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.011081125,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_PERIOD_RESIDUE_ENTRY_3"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010964,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_PERIOD_RESIDUE_ENTRY_4"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010774208,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_PERIOD_RESIDUE_ENTRY_5"
+        },
+        {
+          "kind": "state_mutant",
+          "seconds": 0.004720041,
+          "status": "UNSAT",
+          "tag": "state_mutant_PERIOD_RESIDUE_ENTRY_remove_state"
+        },
+        {
+          "kind": "state_mutant",
+          "seconds": 0.004707167,
+          "status": "UNSAT",
+          "tag": "state_mutant_PERIOD_RESIDUE_ENTRY_continue_after23"
+        },
+        {
+          "kind": "legal_contrast",
+          "seconds": 0.462391959,
+          "status": "SAT",
+          "tag": "control_contrast_PERIOD_RESIDUE_ENTRY_0"
+        },
+        {
+          "kind": "legal_contrast",
+          "seconds": 0.467946875,
+          "status": "SAT",
+          "tag": "control_contrast_PERIOD_RESIDUE_ENTRY_1"
+        },
+        {
+          "kind": "legal_contrast",
+          "seconds": 0.464365334,
+          "status": "SAT",
+          "tag": "control_contrast_PERIOD_RESIDUE_ENTRY_2"
+        },
+        {
+          "kind": "legal_contrast",
+          "seconds": 0.469901958,
+          "status": "SAT",
+          "tag": "control_contrast_PERIOD_RESIDUE_ENTRY_3"
+        }
+      ],
+      "finite": {
+        "all_finite_keys_classified": true,
+        "cases": [
+          {
+            "case": 0,
+            "cells": 4,
+            "complete_keys": 12,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 10
+          },
+          {
+            "case": 1,
+            "cells": 4,
+            "complete_keys": 70,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 68
+          },
+          {
+            "case": 2,
+            "cells": 4,
+            "complete_keys": 2,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 1
+          },
+          {
+            "case": 3,
+            "cells": 4,
+            "complete_keys": 10,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 8
+          },
+          {
+            "case": 4,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 6
+          },
+          {
+            "case": 5,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 7
+          },
+          {
+            "case": 6,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 7,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 8,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 9,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 10,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 11,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          }
+        ],
+        "injectivity_mutant_caught": true,
+        "oracle_literal_rank": true,
+        "status": "PASS",
+        "unused_naming_completions_quotiented": true
+      },
+      "fullkey": {
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "seconds": 0.487933125,
+        "status": "SAT",
+        "total": 1027,
+        "within_cap": true
+      },
+      "name": "PERIOD_RESIDUE_ENTRY",
+      "proofs": [
+        "Equal reset letter must emit equal glyph under the same key.",
+        "Distinct reset letters have distinct AF sites and injective glyph names."
+      ],
+      "status": "PASS"
+    },
+    {
+      "checks": [
+        {
+          "kind": "fullkey",
+          "seconds": 0.550446125,
+          "status": "SAT",
+          "tag": "control_OPEN_PARITY_ENTRY"
+        },
+        {
+          "kind": "proved_fault",
+          "seconds": 0.01104175,
+          "status": "UNSAT",
+          "tag": "fault_OPEN_PARITY_ENTRY_0"
+        },
+        {
+          "kind": "proved_fault",
+          "seconds": 0.011781625,
+          "status": "UNSAT",
+          "tag": "fault_OPEN_PARITY_ENTRY_1"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.011086625,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_OPEN_PARITY_ENTRY_0"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.011462875,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_OPEN_PARITY_ENTRY_1"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.011474208,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_OPEN_PARITY_ENTRY_2"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010808542,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_OPEN_PARITY_ENTRY_3"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010937583,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_OPEN_PARITY_ENTRY_4"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.011271833,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_OPEN_PARITY_ENTRY_5"
+        },
+        {
+          "kind": "state_mutant",
+          "seconds": 0.0049725,
+          "status": "UNSAT",
+          "tag": "state_mutant_OPEN_PARITY_ENTRY_remove_state"
+        },
+        {
+          "kind": "state_mutant",
+          "seconds": 0.004636,
+          "status": "UNSAT",
+          "tag": "state_mutant_OPEN_PARITY_ENTRY_continue_after23"
+        },
+        {
+          "kind": "legal_contrast",
+          "seconds": 0.472445125,
+          "status": "SAT",
+          "tag": "control_contrast_OPEN_PARITY_ENTRY_0"
+        },
+        {
+          "kind": "legal_contrast",
+          "seconds": 0.464003042,
+          "status": "SAT",
+          "tag": "control_contrast_OPEN_PARITY_ENTRY_1"
+        },
+        {
+          "kind": "legal_contrast",
+          "seconds": 0.462629875,
+          "status": "SAT",
+          "tag": "control_contrast_OPEN_PARITY_ENTRY_2"
+        },
+        {
+          "kind": "legal_contrast",
+          "seconds": 0.465121417,
+          "status": "SAT",
+          "tag": "control_contrast_OPEN_PARITY_ENTRY_3"
+        }
+      ],
+      "finite": {
+        "all_finite_keys_classified": true,
+        "cases": [
+          {
+            "case": 0,
+            "cells": 4,
+            "complete_keys": 12,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 10
+          },
+          {
+            "case": 1,
+            "cells": 4,
+            "complete_keys": 70,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 68
+          },
+          {
+            "case": 2,
+            "cells": 4,
+            "complete_keys": 2,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 1
+          },
+          {
+            "case": 3,
+            "cells": 4,
+            "complete_keys": 10,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 8
+          },
+          {
+            "case": 4,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 6
+          },
+          {
+            "case": 5,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 7
+          },
+          {
+            "case": 6,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 7,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 8,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 9,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 10,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 11,
+            "cells": 260,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          }
+        ],
+        "injectivity_mutant_caught": true,
+        "oracle_literal_rank": true,
+        "status": "PASS",
+        "unused_naming_completions_quotiented": true
+      },
+      "fullkey": {
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "seconds": 0.550446125,
+        "status": "SAT",
+        "total": 1027,
+        "within_cap": true
+      },
+      "name": "OPEN_PARITY_ENTRY",
+      "proofs": [
+        "Equal reset letter must emit equal glyph under the same key.",
+        "Distinct reset letters have distinct AF sites and injective glyph names."
+      ],
+      "status": "PASS"
+    }
+  ],
+  "utc": "2026-11-09T02:22:31.534478+00:00"
+}

@@ -42,7 +42,7 @@ def wave(jobs,label):
     rc=p.poll();elapsed=time.monotonic()-start;reason='EXIT'
     if rc is None and elapsed>stopAt[pid]:p.kill();rc=p.wait();reason='TASK_TIME_LIMIT'if stopAt[pid]<cap else'TIME'
     if rc is not None:
-     p.wait();log.close();m=dict(tag=tag,pid=p.pid,launched=True,seconds=elapsed,cap=cap,effective_global_cap=stopAt[pid],returncode=rc,reason=reason if rc==0 or reason=='TIME'else'CHILD_ERROR',reaped=True,command=cmd);event('CHILDREN1213',m);done[tag]=m;del active[pid];del stopAt[pid]
+     p.wait();log.close();m=dict(tag=tag,pid=p.pid,launched=True,seconds=elapsed,cap=cap,effective_global_cap=stopAt[pid],returncode=rc,reason=reason if rc==0 or reason in('TIME','TASK_TIME_LIMIT')else'CHILD_ERROR',reaped=True,command=cmd);event('CHILDREN1213',m);done[tag]=m;del active[pid];del stopAt[pid]
    if time.monotonic()-beat>=30:
     disk('heartbeat_'+label,False);write(R/'PROGRESS1213.json',dict(utc=utc(),wave=label,active=[dict(tag=x[0],seconds=time.monotonic()-x[3])for x in active.values()],pending=len(pending)));print(label,[(x[0],round(time.monotonic()-x[3]))for x in active.values()],flush=True);beat=time.monotonic()
    if pending or active:time.sleep(1)
