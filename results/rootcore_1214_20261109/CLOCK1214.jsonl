@@ -557,3 +557,32 @@
 {"stage": "stage2_contract", "utc": "2026-11-09T03:03:59.157429+00:00", "charged_seconds": 4009.1574650000002, "remaining_seconds": 10390.842524, "variant": "BODY_CENTERED_INVERSE"}
 {"stage": "stage2_contract", "utc": "2026-11-09T03:04:03.016411+00:00", "charged_seconds": 4013.0164459999996, "remaining_seconds": 10386.983543, "variant": "COMMON_ID"}
 {"stage": "stage2_complete", "utc": "2026-11-09T03:04:09.944818+00:00", "charged_seconds": 4019.944853000001, "remaining_seconds": 10380.055137, "retained": []}
+{"stage": "stage3_synthetic_QA_after_no_admission", "utc": "2026-11-09T03:08:47.392900+00:00", "charged_seconds": 4297.393470000001, "remaining_seconds": 10102.606509}
+{"stage": "stage3_build_before", "utc": "2026-11-09T03:08:47.395978+00:00", "charged_seconds": 4297.396000999999, "remaining_seconds": 10102.603992}
+{"stage": "disk", "utc": "2026-11-09T03:08:47.398872+00:00", "charged_seconds": 4297.398880999999, "remaining_seconds": 10102.601117, "where": "compiler", "free_bytes": 33914880000}
+{"stage": "stage3_cache_test_build", "utc": "2026-11-09T03:09:04.886352+00:00", "charged_seconds": 4314.886487, "remaining_seconds": 10085.113495}
+{"stage": "disk", "utc": "2026-11-09T03:09:04.887852+00:00", "charged_seconds": 4314.887865000001, "remaining_seconds": 10085.112132, "where": "cache_test_compiler", "free_bytes": 33873920000}
+{"stage": "wave_before", "utc": "2026-11-09T03:09:10.875001+00:00", "charged_seconds": 4320.875042, "remaining_seconds": 10079.124946, "tags": ["cache_equivalence"]}
+{"stage": "before_child", "utc": "2026-11-09T03:09:10.876518+00:00", "charged_seconds": 4320.87653, "remaining_seconds": 10079.123466, "tag": "cache_equivalence", "cap": 60}
+{"stage": "disk", "utc": "2026-11-09T03:09:10.877020+00:00", "charged_seconds": 4320.87703, "remaining_seconds": 10079.122967, "where": "before_cache_equivalence", "free_bytes": 33873920000}
+{"stage": "child_sealed", "utc": "2026-11-09T03:09:13.928425+00:00", "charged_seconds": 4323.928459999999, "remaining_seconds": 10076.07153, "tag": "cache_equivalence", "status": "PASS", "seconds": 3.038481249997858}
+{"stage": "stage3_controls_before", "utc": "2026-11-09T03:09:13.932258+00:00", "charged_seconds": 4323.932273, "remaining_seconds": 10076.067722, "variant": "BODY_SCALE"}
+{"stage": "wave_before", "utc": "2026-11-09T03:09:14.184594+00:00", "charged_seconds": 4324.184638999999, "remaining_seconds": 10075.81535, "tags": ["control_BODY_SCALE", "fault_BODY_SCALE", "control_contrast_BODY_SCALE_0", "control_contrast_BODY_SCALE_1", "control_contrast_BODY_SCALE_2", "control_contrast_BODY_SCALE_3"]}
+{"stage": "before_child", "utc": "2026-11-09T03:09:14.185463+00:00", "charged_seconds": 4324.185475, "remaining_seconds": 10075.814522, "tag": "control_BODY_SCALE", "cap": 30}
+{"stage": "disk", "utc": "2026-11-09T03:09:14.186087+00:00", "charged_seconds": 4324.186100000001, "remaining_seconds": 10075.813897, "where": "before_control_BODY_SCALE", "free_bytes": 33341440000}
+{"stage": "before_child", "utc": "2026-11-09T03:09:14.204137+00:00", "charged_seconds": 4324.204309999999, "remaining_seconds": 10075.795681, "tag": "fault_BODY_SCALE", "cap": 30}
+{"stage": "disk", "utc": "2026-11-09T03:09:14.205213+00:00", "charged_seconds": 4324.205221, "remaining_seconds": 10075.794777, "where": "before_fault_BODY_SCALE", "free_bytes": 33341440000}
+{"stage": "child_sealed", "utc": "2026-11-09T03:09:14.877228+00:00", "charged_seconds": 4324.877268, "remaining_seconds": 10075.122722, "tag": "control_BODY_SCALE", "status": "SAT", "seconds": 0.6693129580235109}
+{"stage": "child_sealed", "utc": "2026-11-09T03:09:14.879892+00:00", "charged_seconds": 4324.879905, "remaining_seconds": 10075.120091, "tag": "fault_BODY_SCALE", "status": "UNSAT", "seconds": 0.6589129170170054}
+{"stage": "before_child", "utc": "2026-11-09T03:09:14.880739+00:00", "charged_seconds": 4324.880755, "remaining_seconds": 10075.119242, "tag": "control_contrast_BODY_SCALE_0", "cap": 30}
+{"stage": "disk", "utc": "2026-11-09T03:09:14.881266+00:00", "charged_seconds": 4324.881277, "remaining_seconds": 10075.11872, "where": "before_control_contrast_BODY_SCALE_0", "free_bytes": 33341440000}
+{"stage": "before_child", "utc": "2026-11-09T03:09:14.897202+00:00", "charged_seconds": 4324.897328999999, "remaining_seconds": 10075.102661, "tag": "control_contrast_BODY_SCALE_1", "cap": 30}
+{"stage": "disk", "utc": "2026-11-09T03:09:14.898165+00:00", "charged_seconds": 4324.898175, "remaining_seconds": 10075.101823, "where": "before_control_contrast_BODY_SCALE_1", "free_bytes": 33341440000}
+{"stage": "child_sealed", "utc": "2026-11-09T03:09:15.554193+00:00", "charged_seconds": 4325.554236, "remaining_seconds": 10074.445754, "tag": "control_contrast_BODY_SCALE_0", "status": "SAT", "seconds": 0.6530744580086321}
+{"stage": "child_sealed", "utc": "2026-11-09T03:09:15.557182+00:00", "charged_seconds": 4325.557197, "remaining_seconds": 10074.442773, "tag": "control_contrast_BODY_SCALE_1", "status": "SAT", "seconds": 0.6407260420382954}
+{"stage": "before_child", "utc": "2026-11-09T03:09:15.558131+00:00", "charged_seconds": 4325.558145999999, "remaining_seconds": 10074.441851, "tag": "control_contrast_BODY_SCALE_2", "cap": 30}
+{"stage": "disk", "utc": "2026-11-09T03:09:15.559566+00:00", "charged_seconds": 4325.559576, "remaining_seconds": 10074.440422, "where": "before_control_contrast_BODY_SCALE_2", "free_bytes": 33341440000}
+{"stage": "before_child", "utc": "2026-11-09T03:09:15.574853+00:00", "charged_seconds": 4325.574982, "remaining_seconds": 10074.425008, "tag": "control_contrast_BODY_SCALE_3", "cap": 30}
+{"stage": "disk", "utc": "2026-11-09T03:09:15.575738+00:00", "charged_seconds": 4325.575747000001, "remaining_seconds": 10074.424251, "where": "before_control_contrast_BODY_SCALE_3", "free_bytes": 33341440000}
+{"stage": "child_sealed", "utc": "2026-11-09T03:09:16.234770+00:00", "charged_seconds": 4326.234811, "remaining_seconds": 10073.76518, "tag": "control_contrast_BODY_SCALE_2", "status": "SAT", "seconds": 0.6560805829940364}
+{"stage": "child_sealed", "utc": "2026-11-09T03:09:16.237759+00:00", "charged_seconds": 4326.237772, "remaining_seconds": 10073.762224, "tag": "control_contrast_BODY_SCALE_3", "status": "SAT", "seconds": 0.6453253750223666}
