@@ -20,7 +20,8 @@ def gate(name):
  entries.sort(key=lambda e:('_null'in e[0],e[0]));dump('GATE_INPUT_SEAL1226_'+name,dict(utc=utc(),answers=answers,inputs=[dict(tag=t,sha256=hashlib.sha256(json.dumps(s,sort_keys=True).encode()).hexdigest())for t,s,c in entries]));outs=wave(entries,'gate1226_'+name,'cg1226_transport_solver.py',dt.datetime.fromisoformat(f['launch_cutoff']));dump('GATE_OUTPUT_SEAL1226_'+name,dict(utc=utc(),outputs={t:pin(G/'outputs'/(t+'.json'))for t in outs},sealed_before_answers=True));plants=[];nulls=[]
  for j in range(4):
   tag='gate_'+name+'_'+str(j);plants.append(dict(case=j,language=f['plant_languages'][j],**grade(outs[tag],d,read(ROOT/answers[tag]['path']),cap)));nulls.append(dict(case=j,status=outs[tag+'_null']['status'],seconds=outs[tag+'_null']['seconds']))
- successes=sum(x['success']for x in plants);passed=successes>=3 and all(x['status']=='UNSAT'for x in nulls);result=dict(utc=utc(),name=name,status='PASS'if passed else'FAIL',successes=successes,marginal=successes==3 and passed,plants=plants,nulls=nulls,strict_nonidentity=stricts,cap_seconds=cap);dump('GATE1226_'+name,result);checkpoint('sealed gate '+result['status']+' '+name);return result
+ successes=sum(x['success']for x in plants);passed=successes>=3 and all(x['status']=='UNSAT'for x in nulls);result=dict(utc=utc(),name=name,status='PASS'if passed else'FAIL',successes=successes,marginal=successes==3 and passed,plants=plants,nulls=nulls,strict_nonidentity=stricts,cap_seconds=cap);dump('GATE1226_'+name,result);from cg1226_report import report
+ report();checkpoint('sealed gate '+result['status']+' '+name);return result
 
 def freeze_eye(name):
  clock('Eye_freeze:'+name);g=read(R/('GATE1226_'+name+'.json'));assert g['status']=='PASS';d=read(R/('GATE_FREEZE1226_'+name+'.json'))['host'];remaining=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
@@ -41,15 +42,21 @@ def eye(name):
   result=score(first['plaintext']);readable=bool(result['accepted_v3']);dump('EYE_SAT1226_'+name,dict(utc=utc(),A27v3=result,independent_reencryption=True,plaintext=pin(G/'outputs'/(entries[0][0]+'.json')),Tier2_required=readable));checkpoint('Eye SAT independently replayed A27v3 '+name)
   if readable:
    dump('STOP_READABLE1226',dict(utc=utc(),name=name,status='READABLE_EYE_SAT_REQUIRES_TIER2'));return True
+  dump('PENDING_TEXT_REVIEW1226',dict(utc=utc(),name=name,status='STOPPED_FOR_INTERNAL_TEXT_REVIEW',A27v3=result,reason='A27rejectionalonecannotruleoutreadableFinnish; executorinspectstextbeforeanyfurtherresearch.'));return True
  outs.update(wave(entries[1:],'Eye_comparisons1226_'+name,'cg1226_transport_solver.py'));rows=[]
  for tag,spec,cap in entries:
   o=outs[tag];row=dict(tag=tag,status=o['status'],seconds=o['seconds'],cap=cap)
   if o['status']=='SAT':assert independent(d,o['key'],o['sigma'],o['plaintext'])==spec['ct'];row['independent_full_reencryption']=True
   rows.append(row)
- dump('EYE1226_'+name,dict(utc=utc(),rows=rows,readable=readable));checkpoint('Eye R and parents contrasts '+name);return False
+ dump('EYE1226_'+name,dict(utc=utc(),rows=rows,readable=readable));from cg1226_report import report
+ report();checkpoint('Eye R and parents contrasts '+name);return False
 
 def queue():
- clock('stage2_start');from cg1226_readability import prepare
+ clock('stage2_start');from cg1226_prefixproof import derive
+ derive()
+ from cg1226_report import report
+ report()
+ from cg1226_readability import prepare
  prepare();label=read(R/'DEATH1226.json')['label'];order=list(QUEUE)
  if label=='HOST_CORE':order=[x for x in order if x[0]!=6]+[x for x in order if x[0]==6]
  dump('QUEUE1226',dict(utc=utc(),DEATH=label,order=[candidate(i,r)[0]for i,r in order],Saddle_order_deferred=label=='HOST_CORE',reason='HOST_COREpredictssamehost-clausedeath; Saddledeferredtoend,notexcluded.'if label=='HOST_CORE'else'Originalownerorder.'));checkpoint('stage2 powered queue and A27v3 pins')
