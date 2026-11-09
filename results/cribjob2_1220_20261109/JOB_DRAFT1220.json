@@ -1,0 +1,63 @@
+{
+  "Eye_executor_access": false,
+  "call_charge_seconds": 125,
+  "cap_seconds": 120,
+  "charged_seconds": 143850,
+  "checkpoint": "Atomic per-call CHECKPOINT; PROGRESS every60seconds and every completion; RESULT at finish; pause below5GiB; no network or Git in worker.",
+  "max_hours": 44,
+  "measured_decoy_seconds": [
+    38.194362583,
+    38.540145917,
+    37.174584291,
+    120.002434042,
+    48.511158667,
+    0.005036458023823798,
+    82.80031575,
+    83.319717333,
+    77.276884125,
+    49.444859625,
+    49.653445125,
+    49.2354005
+  ],
+  "measured_max_native_overhead": 0.5625185410417757,
+  "measured_true_seconds": [
+    2.531151791,
+    120.004186625,
+    32.951091875,
+    44.126963875
+  ],
+  "menu_size": 317,
+  "packet_path": "generated/fg1179/inputs/eye_once.json",
+  "packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "parent_law": "Exact FREEZE1193/efrt959 generate, same kernel/detector/certificate, fresh seeds; masks derived from the actual parent only in the frozen job.",
+  "parent_seeds": [
+    1220300000,
+    1220300001,
+    1220300002,
+    1220300003,
+    1220300004,
+    1220300005,
+    1220300006,
+    1220300007
+  ],
+  "prefilter_total_seconds": 0.05232932895887643,
+  "ranked_decoy": {
+    "bytes": 736605,
+    "path": "generated/m104_1193/ranked_decoy.json",
+    "sha256": "674097089e12f89667a25b7ef9071bae60897cec93029456c115a3907a4aa286"
+  },
+  "ranked_real": {
+    "bytes": 1027207,
+    "path": "generated/m104_1193/ranked_real.json",
+    "sha256": "b54bb8575a3a0d0317e74e725813ad3500cb7f5e067e5d16b9d2ef984eb3367e"
+  },
+  "readability_rule_sha256": "cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69",
+  "setup_reserve_seconds": 600,
+  "sizing": "Longest entire ranked BANK1193 prefix whose real+paireddecoy and8parents on firstmin(64,N) entries fit40hours at POWERED cap plus observed overhead (at least5s guard), plus600s setup. No unverified Eye/null prefilter speedup is assumed.",
+  "status": "DRAFT_TEST_FIRST",
+  "success_rule": "A real SAT is a candidate only after independent physical exact9body reencryption, legal key and unchangedA27v3 acceptance. MENU_EXCESS=realSAT>=decoySAT+4 on complete equal-count prefixes, no CAPPED/UNRUN in that prefix. Null/decoy SAT also reencrypt and get sameA27v3. Caps UNKNOWN, never rejection. Finite menu excess is not a cipher-family exclusion.",
+  "target_hours": 40,
+  "total_calls": 1146,
+  "work_order": "Ranked1193 i=0..N-1: real_i immediately followed by paireddecoy_i, then8parent_i calls for i<64; one native worker. Durable completed calls, including CAPPED, are never repeated on restart.",
+  "workers": 1
+}
