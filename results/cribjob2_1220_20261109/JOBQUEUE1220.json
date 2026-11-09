@@ -1,0 +1,67 @@
+{
+  "Eye_ciphertext_bytes_read": false,
+  "candidate_next_job": null,
+  "evidence": [
+    {
+      "bytes": 17888,
+      "origin_main": "af83797c75cac5225e2f67ee4b66530fc10c55aa",
+      "path": "results/isocopy_1219_20261109/EYE1219.json",
+      "sha256": "6d233723e7e34b6b53ade6e04590a8bd49e2fa351aa2ed508ffc77d389b3a9fb"
+    },
+    {
+      "bytes": 5117,
+      "origin_main": "af83797c75cac5225e2f67ee4b66530fc10c55aa",
+      "path": "results/isocopy_1219_20261109/GATES1219.json",
+      "sha256": "397188ade7a151c723dba996ee41a9a6fab849e170fa63beac8293bd8555112d"
+    },
+    {
+      "bytes": 282,
+      "origin_main": "af83797c75cac5225e2f67ee4b66530fc10c55aa",
+      "path": "results/marathon108_1216_20261109/GATE_QUEUE1216.json",
+      "sha256": "1b45cef69ceabc04393af977587973e9cf1c7474046d656de27a1a141420b9c2"
+    }
+  ],
+  "job_copy_access": false,
+  "metadata_only": true,
+  "new2142": "No gated capped Eye call is yet available from these pushed receipts. Three1219gatedEye calls are UNSAT;1216has no pushedEyeverdict, so remains unassessed.",
+  "origin_main": "af83797c75cac5225e2f67ee4b66530fc10c55aa",
+  "request_not_changed": true,
+  "rows": [
+    {
+      "Eye_seconds": 0.004446999984793365,
+      "Eye_status": "UNSAT",
+      "capped_gated_Eye_candidate": false,
+      "gate": "PASS",
+      "name": "ISO_SHIFT_BUTTERFLY",
+      "step": 1219
+    },
+    {
+      "Eye_seconds": 0.002069624955765903,
+      "Eye_status": "UNSAT",
+      "capped_gated_Eye_candidate": false,
+      "gate": "PASS",
+      "name": "ISO_SQUARE_SWAP",
+      "step": 1219
+    },
+    {
+      "Eye_seconds": 0.0021070409566164017,
+      "Eye_status": "UNSAT",
+      "capped_gated_Eye_candidate": false,
+      "gate": "PASS",
+      "name": "ISO_REFLECT_BUTTERFLY",
+      "step": 1219
+    },
+    {
+      "Eye_status": "UNKNOWN_NOT_PUBLISHED",
+      "capped_gated_Eye_candidate": false,
+      "gate": "NO_PUSHED_FINAL_GATE_OR_EYE_VERDICT",
+      "name": [
+        "TROPICAL_GUARD83"
+      ],
+      "scope": "No pushed EYE-named JSON receipt in the exact1216results directory at this snapshot; absence is not a no-cap scientific result.",
+      "step": 1216
+    }
+  ],
+  "status": "NO_PUSHED_CAPPED_GATED_EYE_CANDIDATE",
+  "utc": "2026-11-09T06:13:16.708312+00:00"
+}
