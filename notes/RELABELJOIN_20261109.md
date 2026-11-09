@@ -1,5 +1,8 @@
 # RELABELJOIN — step 1224, lane 3
 
+The all-18 literal-copy interpretation contradicts the letter-only right-action
+TC/K0 model. No readable Eye text has appeared.
+
 Started 2026-11-09T09:46:21Z. The 12,600-second awake deadline is
 2026-11-09T13:16:21Z; every UTC second is charged. One numerical worker,
 serial owned children, no job submission. Launches require 6 GiB free;
