@@ -67,6 +67,13 @@ def close():
   for j,x in enumerate(g['nulls']):
    if x=='UNRUN_TIME_LIMIT':missing.append('literalgate_'+str(j)+'_null')
   if missing:req['requests'].append(dict(stage='LITERAL_GATE_REMAINDER',calls=missing,cap_seconds=g['cap'],status='UNSUBMITTED',qualification='OriginalpartialgateFAILpreserved; answersexposedafterplaceholderseals. A futureownergatemustusefreshplants/nulls and anewfreeze; theseunfinishedcalls arediagnostic only. EyeRremainsineligibleuntila newgatepasses.'))
+ if (R/'LITERAL_FULLGATE1230.json').exists():
+  g=read(R/'LITERAL_FULLGATE1230.json');missing=[]
+  for j,x in enumerate(g['plants']):
+   if x['status']=='UNRUN_TIME_LIMIT':missing.append('literal_fullgate_'+str(j))
+  for j,x in enumerate(g['nulls']):
+   if x['status']=='UNRUN_TIME_LIMIT':missing.append('literal_fullgate_'+str(j)+'_null')
+  if missing:req['requests'].append(dict(stage='LITERAL_FULL1800_GATE_REMAINDER',calls=missing,cap_seconds=1800,status='UNSUBMITTED',qualification='PartialgateFAILunchanged. Futuregatecredit requiresfreshcases underanewfreeze; theseanswer-exposedunfinishedcalls canonlybe diagnostic. NoEyeauthorizationfroma partialgate.'))
  dump('REQUEST_DRAFT_1230',req)
  (ROOT/'notes/REQUEST_DRAFT_1230.md').write_text('# REQUEST_DRAFT_1230 — unsubmitted\n\nLane 3 owns job submission. No job was submitted.\n\n```json\n'+json.dumps(req,indent=2,sort_keys=True)+'\n```\n')
  from s3c1230_report import report
