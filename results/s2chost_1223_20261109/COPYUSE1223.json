@@ -1,0 +1,282 @@
+{
+  "SAME_AS_1216": [],
+  "code": [
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 18,
+          "text": "ALIGN=[54,57,60,50,52,54,56,58,60]"
+        },
+        {
+          "line": 33,
+          "text": "   reset='At BOS and cells28,36 and the body-specific copied-core entrance '+str(ALIGN)+', reset state and local atlas clock to zero; no reset at49.',"
+        },
+        {
+          "line": 39,
+          "text": "def boundaries(b):return [0,28,36,ALIGN[b]]"
+        },
+        {
+          "line": 40,
+          "text": "def local(b,t):return t-max(x for x in boundaries(b) if x<=t)"
+        },
+        {
+          "line": 41,
+          "text": "def before(b,t,s):return 0 if t in boundaries(b) else s"
+        },
+        {
+          "line": 73,
+          "text": " def score(z):"
+        },
+        {
+          "line": 103,
+          "text": " return tuple(sorted(range(83),key=score))"
+        },
+        {
+          "line": 106,
+          "text": " return atlas(i,k,local(b,t))[slot]"
+        },
+        {
+          "line": 112,
+          "text": "   assert 0<=a<27;s=before(b,t,s);rr.append(sigma[emit(i,key,b,t,s,a)]);s=advance(i,s,a)"
+        },
+        {
+          "line": 121,
+          "text": " # bypassing the encoder's emit(), local(), before() and transition tables."
+        },
+        {
+          "line": 126,
+          "text": "   if t in (0,28,36,ALIGN[b]):s=0;origin=t"
+        }
+      ],
+      "path": "scripts/m108_1216_models.py",
+      "sha256": "8d97e8c7f20724128599666bede082d43323dce19f362e30e331470aa09b22c5"
+    },
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 22,
+          "text": "  framing='Use existing sealed marker-omitted packet boundaries verbatim. No scanning or alternative segmentation.',"
+        },
+        {
+          "line": 29,
+          "text": "  n_each_language=200,source='Two fresh panel books per language, alternating; same segmented word-boundary/tree/mask/copied-core law. No optimization against profile targets.',"
+        },
+        {
+          "line": 30,
+          "text": "  features=['K','d1-4','d5-8','d9-16','d17-24','d25-36','d37-48','same_side','cross_side','A_A','B_B','A_B','post49_copied_isomorphs'],"
+        },
+        {
+          "line": 33,
+          "text": "  labelling_invariant='One complete joint physical witness: all83 glyphs, no adjacent doubles, all36 exact opening forks, exact49mask and all18 copied-core isomorphs. At most60s construction per host; caps UNKNOWN, not rejected cipher.',"
+        },
+        {
+          "line": 39,
+          "text": " proof='''# ROOT_SOUNDNESS1216\\n\\nFor a fixed host and orientation, let R(b,t) be every state reachable at the cell before reading its source symbol, with the declared resets. Compute R by exact finite-state forward reachability over all27 letters; the union can be computed without any ciphertext. Let I(b,t) be the union of the83-card sites emitted by all states in R(b,t) and all27 letters. A legal key must assign each observed glyph g a single inverse name x_g in I(b,t) at every occurrence of g. Consequently the intersection D_g over its occurrences contains x_g. Inverse names are distinct because sigma is a bijection. Empty D_g or absence of a full injective matching is necessary UNSAT. Every orientation is exhausted; no permutation cache or AF identification is imported. Successful matching is only a relaxation, since it forgets a common source/state path. The first failing intersection is a replayable rejecting constraint for that orientation, not necessarily a globally minimal core.\\n'''"
+        },
+        {
+          "line": 41,
+          "text": " with (ROOT/'notes/MARATHON108_20261109.md').open('a') as f:f.write('\\nStage1 freezes16 complete hosts:8 scoped new geometric image-atlas/state compositions and8 explicitly credited extensions, from8 unused persona domains. Each pays exactly4 mechanical bits plus83! naming. All remove the AF/rank/body-chart/frozen-detent suffix interface. Root proofs and the thirteen-feature bilingual admission rule (including post49 copied-isomorphs) are fixed before any plant or Eye parse.\\n')"
+        }
+      ],
+      "path": "scripts/m108_1216_stage1.py",
+      "sha256": "9df45027bfa6c2b45986897f3be09c2e35498f2fb3b1cbd5df4fcbbca858e7d1"
+    },
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 10,
+          "text": "COPIES=[(i,54+3*i,j,54+3*j,34) for i,j in itertools.combinations(range(3),2)]+[(i,50+2*(i-3),j,50+2*(j-3),34) for i,j in itertools.combinations(range(3,9),2)]"
+        },
+        {
+          "line": 15,
+          "text": " return [int(hit.sum()),*[int(hit[bins==j].sum()) for j in range(6)],int(hit[side].sum()),int(hit[~side].sum()),*[int(hit[sub==j].sum()) for j in range(3)],sum(pattern(ct[a][s:s+n])==pattern(ct[b][t:t+n]) for a,s,b,t,n in COPIES)]"
+        },
+        {
+          "line": 19,
+          "text": " return dict(labels=len(c),no_doubles=all(all(a!=b for a,b in zip(r,r[1:])) for r in ct),forks=forks,mask=mask(ct),isomorphs=feats(ct)[-1],max_count=max(c.values()),chi83=83/1027*sum(v*v for v in c.values())-1027)"
+        },
+        {
+          "line": 33,
+          "text": "def source_geometry():"
+        },
+        {
+          "line": 34,
+          "text": " ns=dict(L=L,TREE=[(a,b,f) for (a,b),f in F.items()],COPIES=COPIES,MASK=MASK,itertools=itertools)"
+        },
+        {
+          "line": 38,
+          "text": " tick=time.monotonic();cc,neq=source_geometry();roots=sorted(set(sum(cc,[])));adj={x:set() for x in roots}"
+        },
+        {
+          "line": 47,
+          "text": "  c=collections.Counter(sum(ct,[]));score=len(bad)+4*(83-len(c))+sum(max(0,x-35) for x in c.values())"
+        },
+        {
+          "line": 48,
+          "text": "  return score,bad,pt,ct"
+        },
+        {
+          "line": 52,
+          "text": "   m=physical_metrics(cur[3]);assert m['labels']==83 and m['forks'] and m['mask'] and m['isomorphs']==18 and m['no_doubles'];assert replay(d,key,sigma,cur[2])==cur[3]"
+        },
+        {
+          "line": 74,
+          "text": " packets=load_packets();screen=[]"
+        },
+        {
+          "line": 79,
+          "text": "   rng=random.Random(1216300000+d['index']*1000+j);pt=[[rng.randrange(27) for _ in range(n)] for n in L];k,s=draw(1216310000+d['index']*1000+j,d);ct=encode(d,k,s,pt);r,_=keyroot(d,k,ct);assert r['status']=='SURVIVES',(d['name'],j,r)"
+        }
+      ],
+      "path": "scripts/m108_1216_stage2.py",
+      "sha256": "cc801f69c741f83f810423d5b15030a4a5541eedc67bba6bc1334db6182e4ada"
+    },
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 79,
+          "text": "        core = rows[group[0]][starts[0]:starts[0] + 34]"
+        },
+        {
+          "line": 81,
+          "text": "            rows[b] = rows[b][:st] + core + rows[b][st + 34:]"
+        }
+      ],
+      "path": "scripts/m108_1216_sources.py",
+      "sha256": "f943720e628efc75b3ca88710f86619be7b56fbe8dc66df2ad4723c2a8832fce"
+    },
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 28,
+          "text": "def keyroot(d,key,ct):"
+        },
+        {
+          "line": 32,
+          "text": "   prev=dom[g];im=image(i,key,local(b,t));dom[g]&=im;intersections+=1"
+        },
+        {
+          "line": 40,
+          "text": "  r,_=keyroot(d,key,ct);rows.append(r)"
+        },
+        {
+          "line": 44,
+          "text": "def load_packets(names=None):"
+        }
+      ],
+      "path": "scripts/m108_1216_root.py",
+      "sha256": "28bcc8eeb32fc163a81f036e9e9ac77a0fcb2ca0732c00c4470912ddc20293f3"
+    },
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 4,
+          "text": "channels that inverse name through the public inverse atlas into a letter and"
+        },
+        {
+          "line": 10,
+          "text": " d=spec['host'];i=d['index'];ct=spec['ct'];m=cp_model.CpModel();rr,dom=keyroot(d,key,ct)"
+        },
+        {
+          "line": 19,
+          "text": " letters=[];channels={};tr=[advance(i,s,a) for s in range(d['states']) for a in range(27)];contexts=[context(i,s) for s in range(d['states'])]"
+        },
+        {
+          "line": 24,
+          "text": "   if t in (28,36,ALIGN[b]):ss=m.new_int_var(0,d['states']-1,f'sreset{b}_{t}');m.add(ss==0)"
+        },
+        {
+          "line": 25,
+          "text": "   ck=(g,local(b,t));pair=channels.get(ck)"
+        },
+        {
+          "line": 28,
+          "text": "    for z,x in enumerate(atlas(i,key,local(b,t))):inv[x]=z"
+        },
+        {
+          "line": 31,
+          "text": "    m.add_element(xs[g],al,a);m.add_element(xs[g],ql,q);channels[ck]=(a,q)"
+        }
+      ],
+      "path": "scripts/m108_1216_solver.py",
+      "sha256": "9d594ce4f9bb4755576d2f7682bacd0c923bc66dad5428dfec4e9970044e2080"
+    },
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 66,
+          "text": " int starts[9]={54,57,60,50,52,54,56,58,60};"
+        }
+      ],
+      "path": "scripts/m108_1216_replay.cpp",
+      "sha256": "c5688e47ba5c54261bbb88261f6c1b7dd6e5944a91e3aa8be8ccb7ca3732124e"
+    },
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 44,
+          "text": "    s=before(b,t,s)"
+        },
+        {
+          "line": 50,
+          "text": " # copied cores/borders of a physical witness, modifying only later source."
+        },
+        {
+          "line": 55,
+          "text": "   p=copy.deepcopy(base['plaintext']);b=rng.randrange(9);lo=ALIGN[b]+35;t=rng.randrange(lo,L[b]);p[b][t]=(p[b][t]+1+rng.randrange(26))%27"
+        },
+        {
+          "line": 57,
+          "text": "   if met['labels']==83 and met['no_doubles'] and met['forks'] and met['mask'] and met['isomorphs']==18 and c!=base['ciphertext']:break"
+        },
+        {
+          "line": 66,
+          "text": " # Build only new owned sources/binaries. This copied detector additionally"
+        },
+        {
+          "line": 67,
+          "text": " # retains literal copied spans, a disclosed strengthening of the null lock."
+        },
+        {
+          "line": 87,
+          "text": " dump('PILOT_FREEZE1216',dict(utc=utc(),hosts=[d['name'] for d in ds],rung='R: ciphertext-only, no crib, naming, source book or language score supplied',cap_seconds=1800,stage3_deadline=(dt.datetime.fromisoformat(stage3_start)+dt.timedelta(minutes=50)).isoformat(),launch_order='EN then FI then matched null per host; no partial cap launches',orientation_scheduling='16 equal per-orientation caps, cap/16 each; completeUNSAT requires all16 complete; one CP-SAT thread per child, at most2 children',"
+        },
+        {
+          "line": 90,
+          "text": "  null_rule='Matched four-cell block shuffles, allfirst49 plus maximal rich isomorph spans/borders (including literal copies) locked; per-body histogram, lengths and openings preserved, >=30changes, no common renaming; no recovery-conditioned selection.',"
+        }
+      ],
+      "path": "scripts/m108_1216_stage3.py",
+      "sha256": "a4696d2c814c4e743a04f43d43c78aedd1a5088d822f373763ff0d004e309c95"
+    },
+    {
+      "commit": "cddc76945",
+      "locations": [
+        {
+          "line": 30,
+          "text": "  checks=dict(lengths=list(map(len,ct))==list(map(len,parent)),histograms=all(collections.Counter(a)==collections.Counter(b) for a,b in zip(ct,parent)),first49=all(a[:49]==b[:49] for a,b in zip(ct,parent)),fixed=all(ct[b][t]==parent[b][t] for b in range(9) for t in fixed[b]),isomorphs=all(pattern(ct[h['i']][h['s']:h['t']])==pattern(ct[h['j']][h['u']:h['v']]) for h in hits),changed=changes>=30)"
+        }
+      ],
+      "path": "scripts/m108_1216_null.py",
+      "sha256": "9e871799c8409b2f931377e872ea0f68e5c3a1d027f25b9a9637a058a40d7014"
+    }
+  ],
+  "qualification": "Every admitted host R consumes old entrance resets; none qualifies SAME_AS_1216. UNSAT is scoped to those reset laws, not to continuous-state variants.",
+  "summary": {
+    "R": "No explicit source-copy equality constraints or18-window tests. R still resets state and atlas at ALIGN; repeated(glyph,local-clock) channels share letter/context and force copied alignments when local clocks agree.",
+    "admission": "Source imposes34-character copies; thirteenth feature counts18 old isomorph windows; physical witness also requires all18.",
+    "cpp": "Same old ALIGN resets independently implemented.",
+    "encoder": "Resets finite source state and local atlas clock at old ALIGN per body.",
+    "null": "Locks all detected rich isomorph spans and borders; does not use old18window table directly.",
+    "root": "No copy equality constraints, but occupied images/reachable states depend on local clock reset at ALIGN."
+  },
+  "utc": "2026-11-09T08:11:22.862384+00:00"
+}
