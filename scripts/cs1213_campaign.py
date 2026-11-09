@@ -10,7 +10,7 @@ def committed_freeze(title,obj):
  dump(title,dict(obj,utc=utc()));checkpoint(title+' before fresh inputs');c=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();subprocess.run(['git','merge-base','--is-ancestor',c,'origin/main'],check=True);return c
 
 def codepins():
- names=['clock.py','models.py','solver.cpp','engine.py','serialize.py','sources.py','campaign.py','null.py','readability.py']
+ names=['common.py','clock.py','models.py','solver.cpp','engine.py','serialize.py','sources.py','campaign.py','null.py','readability.py','contrast.py','separation.py']
  return[pin(ROOT/'scripts'/('cs1213_'+n))for n in names]+[pin(ROOT/'scripts'/n)for n in ['pfx1209_afhost.cpp','rt1065_controls.py','rt1065_screen.py','cm1164_inputs.py','rg1199_null.py','fs1076_readability.py','m74g_1014_v3.py']]+[pin(G/'solver'),pin(G/'independent.dylib'),pin(R/'SOURCES1213.json'),pin(G/'lm27.npy'),pin(R/'READABILITY1213.json')]
 def check_code(f):assert all(pin(ROOT/x['path'])==x for x in f['code'])
 def books(l,role):return[x['book']for x in read(R/'SOURCES1213.json')['books']if x['language']==l and x['role']==role]
@@ -22,7 +22,7 @@ def sealall(title,tags):
  dump(title,dict(utc=utc(),outputs=[pin(G/f'outputs/{t}.json')for t in tags],sealed_before_any_answer_grading=True,procedural_separation='One executor; solver receives only config+ciphertext, no naming/plaintext/corpus. Not OS-enforced or independent evaluator blinding.'))
 def pilot():
  clock('stage4_pilot_start');names=read(R/'CONTROLS1213.json')['retained'];assert names
- committed_freeze('PILOT_FREEZE1213',dict(names=names,models={n:cfgs()[n]for n in names},code=codepins(),sources=pin(R/'SOURCES1213.json'),reservations=pin(R/'RESERVATIONS1213.json'),rung='R:no plaintext/no prefix/no naming/no key',cap=1800,seeds={n:{l:1213400000+100*list(cfgs()).index(n)+i for i,l in enumerate(('EN','FI'))}for n in names},selector='identity only; inherited alphabet reflection fails numeric detent conjugacy atcell1; no unsupported automorphism or language optimization',power='Both pilots >=1007/1027, every residual certified by two full legal exact-reencryption witnesses within cap.'))
+ committed_freeze('PILOT_FREEZE1213',dict(names=names,models={n:cfgs()[n]for n in names},code=codepins(),sources=pin(R/'SOURCES1213.json'),reservations=pin(R/'RESERVATIONS1213.json'),rung='R:no plaintext/no prefix/no naming/no key',cap=1800,aggregate_task_deadline=DEADLINE.isoformat(),global_stop='Owned numerical children stop300seconds beforefourhourtaskdeadline; incompletecallsCAPPED, unlaunchedNOT_RUN_TIME_LIMIT. Per-casecapsremain1800/gateformula/3600asfrozen.',seeds={n:{l:1213400000+100*list(cfgs()).index(n)+i for i,l in enumerate(('EN','FI'))}for n in names},selector='identity only; inherited alphabet reflection fails numeric detent conjugacy atcell1; no unsupported automorphism or language optimization',power='Both pilots >=1007/1027, every residual certified by two full legal exact-reencryption witnesses within cap.'))
  f=read(R/'PILOT_FREEZE1213.json');check_code(f);entries=[]
  for n in names:
   for l in('EN','FI'):
@@ -33,7 +33,7 @@ def pilot():
  powered=[n for n in names if all(r['gate_success']for r in rows if r['name']==n)];dump('PILOT1213',dict(utc=utc(),rows=rows,powered=powered));clock('stage4_pilot_complete');checkpoint('stage4 sealed fresh bilingual R pilots')
 
 def gate(name):
- clock('gate_'+name);p=read(R/'PILOT1213.json');assert name in p['powered'];slow=max(r['seconds']for r in p['rows']if r['name']==name);cap=60*math.ceil(8*slow/60);assert remaining()>8*cap/worker_policy('gate_budget_'+name)+300,'TIME_LIMIT_FOR_FROZEN_GATE';c=cfgs()[name];idx=list(cfgs()).index(name)
+ clock('gate_'+name);p=read(R/'PILOT1213.json');assert name in p['powered'];slow=max(r['seconds']for r in p['rows']if r['name']==name);cap=60*math.ceil(8*slow/60);worker_policy('gate_budget_'+name);assert remaining()>360,'TIME_LIMIT_FOR_FROZEN_GATE';c=cfgs()[name];idx=list(cfgs()).index(name)
  committed_freeze('GATE_FREEZE1213_'+name,dict(name=name,model=c,code=codepins(),rung='R',cap=cap,slower_pilot=slow,cap_rule='8times slower pilot, rounded up to60seconds',plant_seeds=[1213500000+100*idx+i for i in range(4)],null_seeds=[1213510000+100*idx+i for i in range(4)],books=books('EN','gate')+books('FI','gate'),rule='At least3/4freshplants2EN2FI >=1007/1027 with every residual certified by two legal complete key reencryptions; exact for a trivial class. All4matchednulls complete UNSAT; any legalSATnull fails stricter1209rule. No tuning/reselection after answers.'))
  f=read(R/('GATE_FREEZE1213_'+name+'.json'));check_code(f);entries=[]
  for i,(l,b)in enumerate([('EN',x)for x in books('EN','gate')]+[('FI',x)for x in books('FI','gate')]):
@@ -53,7 +53,7 @@ def freeze_eye(name,mode='GATED_R'):
  clock('freeze_eye_'+name)
  if mode=='GATED_R':assert read(R/('GATE1213_'+name+'.json'))['status']=='PASS'
  cap=3600 if mode=='GATED_R'else 1800;n=4 if mode=='GATED_R'else 2
- f=dict(utc=utc(),name=name,model=cfgs()[name],code=codepins(),mode=mode,rung='R'if mode=='GATED_R'else'EXACT_LEGALITY_ONLY',cap=cap,Eye_calls=1,eye_input='generated/pfx1209/inputs/Eye_PFXWORD7.json',parents=[f'generated/pfx1209/inputs/Eye_PFXWORD7_parent{i}.json'for i in range(n)],contrasts=[f'generated/cs1213/answers/contrast{i}.json'for i in range(4)]if mode=='GATED_R'else[],comparison='4sealed1209structural parents+4Stage1legal-host contrast nulls at equal3600caps'if mode=='GATED_R'else'2sealed1209structuralparents at equal1800caps',prior_exposure='All9Eye bytes, published openings/mask/profile/copiedspans, prior1209UNSAT and this step Stage1filter ablations exposed. No held-out Eye claim. Designs depend on the diagnosed component, not any fitted new Eye key.',actual_scope='One full1027cell call per design. Exact completed UNSAT excludes only this frozen clock/host/framing. Cap is UNKNOWN. Physically replay every returned full key. A27v3 report-only and literal output inspection.',plaintext_convention='A27abcdefghijklmnopqrstuvwxyzSPACE;9independentreset bodies in E1/W1/E2/W2/E3/W3/E4/W4/E5order, emit before prefixcount update; countfirst24vowelsaeiouy mod7 thenfreeze; post49publicwarp(t-ALIGN)+offset+2count, publicbodychart, one sharedS83naming',stage1_contrast_limitation=read(R/'CONTRAST1213.json')['limitation'])
+ f=dict(utc=utc(),name=name,model=cfgs()[name],code=codepins(),mode=mode,rung='R'if mode=='GATED_R'else'EXACT_LEGALITY_ONLY',cap=cap,Eye_calls=1,eye_input='generated/pfx1209/inputs/Eye_PFXWORD7.json',parents=[f'generated/pfx1209/inputs/Eye_PFXWORD7_parent{i}.json'for i in range(n)],contrasts=[f'generated/cs1213/answers/contrast_{name}_{i}.json'for i in range(4)]if mode=='GATED_R'else[],comparison='4sealed1209structural parents+4Stage2design-legal contrast nulls at equal3600caps'if mode=='GATED_R'else'2sealed1209structuralparents at equal1800caps',prior_exposure='All9Eye bytes, published openings/mask/profile/copiedspans, prior1209UNSAT and this step Stage1filter sub-lock relaxations exposed. No EYE_CONTRAST established; calls are scoped family exclusions only. No held-out Eye claim. Designs depend on the diagnosed component, not any fitted new Eye key.',actual_scope='One full1027cell call per design. Exact completed UNSAT excludes only this frozen clock/host/framing. Cap is UNKNOWN. Physically replay every returned full key. A27v3 report-only and literal output inspection.',plaintext_convention='A27abcdefghijklmnopqrstuvwxyzSPACE;9independentreset bodies in E1/W1/E2/W2/E3/W3/E4/W4/E5order, emit before prefixcount update; countfirst24vowelsaeiouy mod7 thenfreeze; post49(t-ALIGN)+offset+2*((count+onepublicswitch)mod7), publicbodychart, one sharedS83naming',stage1_contrast_limitation=read(R/'CONTRAST1213.json')['limitation'])
  dump('FREEZE1213_'+name,f);index=read(R/'FREEZE1213.json')if(R/'FREEZE1213.json').exists()else dict(utc=utc(),per_design={});index['per_design'][name]=pin(R/('FREEZE1213_'+name+'.json'));committed_freeze('FREEZE1213',index)
 
 def eye(name,continue_after_inspection=False):
@@ -64,11 +64,13 @@ def eye(name,continue_after_inspection=False):
  for group in [entries[:1]]+[entries[j:j+2]for j in range(1,len(entries),2)]:
   todo=[e for e in group if not any(r['tag']==e[0]for r in rows)]
   if not todo:continue
-  if remaining()<max(e[2]for e in todo)+180:
+  if remaining()<=360:
    rows.extend(dict(tag=e[0],status='NOT_RUN_TIME_LIMIT',cap=e[2])for e in todo);continue
   outs=calls(todo,'frozen_Eye_comparison_'+name)
   for e,o in zip(todo,outs):
-   tag,spec,cap=e;row=dict(tag=tag,status=o['status'],seconds=o.get('seconds'),global_settings=o.get('global_settings'),frozen=o.get('frozen'),cap=cap,readable=False)
+   tag,spec,cap=e;row=dict(tag=tag,status=o['status'],seconds=o.get('seconds'),global_settings=o.get('global_settings'),frozen=o.get('frozen'),cap=cap,readable=False,kind='contrast'if'_contrast'in tag else'parent'if'_parent'in tag else'Eye')
+   if tag=='Eye_'+name and o.get('certified_prefix'):
+    w=o['certified_prefix'];row['literal_diagnostic_prefix']=[''.join(ABC[a]for a in r)for r in w['plaintext']];row['prefix_scope']='Partial legal prefix only; not a complete plaintext.'
    if o['status']=='SAT':
     valid(o,c,spec['ct']);row['physical_reencryption']=True;row['plaintext']=[''.join(ABC[a]for a in r)for r in o['plaintext']]
     from cs1213_readability import score

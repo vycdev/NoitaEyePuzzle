@@ -4,15 +4,15 @@
 #include <set>
 #include <map>
 int literalRank(int a,int c,int t,int b,int v,const Clock&en){
- int n=t-en.align[b];int coord=t<49?t:en.warpValues[n-en.warpMin];int j=mod(coord+en.steps[v],13);int x=(a+1+c+7*j+5)%83;pair<int,int> target{__builtin_popcount((unsigned)x)%(1+j%6),x};int z=0;
+ int coord=t<49?t:t-en.align[b];int delta=en.law==1?0:en.law==2?7:en.law==3?v:en.law==4?6-v:en.law==5?13%7:en.law==6?7*(v%2):en.law==7?v*(v+1)/2:v*v%17;int w=(v+(t>=49&&t>=en.align[b]+delta))%7;int j=mod(coord+en.steps[w],13);int x=(a+1+c+7*j+5)%83;pair<int,int> target{__builtin_popcount((unsigned)x)%(1+j%6),x};int z=0;
  for(int y=0;y<83;y++)if(pair<int,int>{__builtin_popcount((unsigned)y)%(1+j%6),y}<target)z++;
  if(t>=49&&b){int e=2*b+1;while(gcd(e,82)!=1)e++;z=(power((z+3*b)%83,e,83)+b*b)%83;}return z;
 }
 int main(int argc,char**argv){
- ifstream in(argv[1]);Clock proto;if(!readclock(in,proto))return 2;int fixed;in>>fixed;vector<int>given=readvec(in);in>>proto.warpMin;proto.warpValues=readvec(in);if(!in)return 3;ofstream receipt(argv[2]);receipt<<"{\"status\":\"PASS\",\"cases\":[";mt19937 rng(1213300077);
+ ifstream in(argv[1]);Clock proto;if(!readclock(in,proto))return 2;int fixed;in>>fixed;vector<int>given=readvec(in);in>>proto.law;if(!in)return 3;ofstream receipt(argv[2]);receipt<<"{\"status\":\"PASS\",\"cases\":[";mt19937 rng(1213300077);
  for(int z=0;z<12;z++){
-  Clock en;en.warpMin=proto.warpMin;en.warpValues=proto.warpValues;en.S=proto.S;en.C=proto.C;en.r=fixed?proto.r:2;en.steps=proto.steps;en.reset=proto.reset;en.context=proto.context;en.early=proto.early;en.late=proto.late;en.resets=proto.resets;en.copyReset=proto.copyReset;en.initial=proto.initial;en.A=2+(z%2);en.init();en.periods={13};en.ks={0};en.us={1};en.es={1};en.cs={0,1};for(auto&o:en.offsets)o={0};en.enumerate=true;en.tauGiven=fixed;en.heldtau=given;en.deadline=chrono::steady_clock::now()+chrono::seconds(60);
-  int n=z<6?2:61;vector<vector<int>>pt(2,vector<int>(n)),data=pt,crib=pt;vector<int>tau(en.C);for(int&v:tau)v=rng()%en.r;if(fixed)tau=given;int pc=rng()%2;array<int,83>sig;iota(sig.begin(),sig.end(),0);shuffle(sig.begin(),sig.end(),rng);if(n>2)en.sigma=vector<int>(sig.begin(),sig.end());
+  Clock en;en.law=proto.law;en.S=proto.S;en.C=proto.C;en.r=fixed?proto.r:2;en.steps=proto.steps;en.reset=proto.reset;en.context=proto.context;en.early=proto.early;en.late=proto.late;en.resets=proto.resets;en.copyReset=proto.copyReset;en.initial=proto.initial;en.A=2+(z%2);en.init();en.periods={13};en.ks={0};en.us={1};en.es={1};en.cs={0,1};for(auto&o:en.offsets)o={0};en.enumerate=true;en.tauGiven=fixed;en.heldtau=given;en.deadline=chrono::steady_clock::now()+chrono::seconds(60);
+  int n=z<6?2:130;vector<vector<int>>pt(2,vector<int>(n)),data=pt,crib=pt;vector<int>tau(en.C);for(int&v:tau)v=rng()%en.r;if(fixed)tau=given;int pc=rng()%2;array<int,83>sig;iota(sig.begin(),sig.end(),0);shuffle(sig.begin(),sig.end(),rng);if(n>2)en.sigma=vector<int>(sig.begin(),sig.end());
   for(int b=0;b<2;b++){int s=en.initial;for(int t=0;t<n;t++){if(find(en.resets.begin(),en.resets.end(),t)!=en.resets.end()||(en.copyReset&&t==en.align[b]))s=en.reset[s];int a=rng()%en.A;pt[b][t]=a;crib[b][t]=(n>2&&t<n-2)?a:-1;data[b][t]=sig[literalRank(a,pc,t,b,t?tau[en.context[s]]:0,en)];s=(t<24?en.early:en.late)[s][a];}}
   int best=0;Answer witness;vector<int>wt;auto a=en.run(data,crib,false,best,witness,wt);if(a.status==2)return 10;set<string>got(en.solutionSet.begin(),en.solutionSet.end()),want;map<string,int>classes;
   int tsmax=1;if(!fixed)for(int c=0;c<en.C;c++)tsmax*=en.r;int texts=1;for(int i=0;i<4;i++)texts*=en.A;

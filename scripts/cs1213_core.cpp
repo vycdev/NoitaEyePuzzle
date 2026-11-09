@@ -5,6 +5,8 @@
 struct Split:Clock{
  array<array<int,83>,400> invrank{};array<array<int,83>,9> invchart{};
  void inverses(){for(int h=0;h<400;h++)for(int x=0;x<83;x++)invrank[h][ranks[h][x]]=x;for(int b=0;b<9;b++)for(int x=0;x<83;x++)invchart[b][charts[b][x]]=x;}
+ array<array<array<Bits,24>,24>,9> eq{};array<array<array<bool,24>,24>,9> eqseen{};int eqp=-1,eqk=-1;
+ Bits sameSite(int b,int j,int k){if(!eqseen[b][j][k]){Bits m=0;for(int x=0;x<83;x++)if(invrank[j+key.P*key.k][invchart[b][x]]==invrank[k+key.P*key.k][invchart[b][x]])m|=Bits(1)<<x;eq[b][j][k]=m;eqseen[b][j][k]=true;}return eq[b][j][k];}
  int mode=0,changes=-1,stop=1027;long count=0;int deadAt=0;
  array<array<vector<int>,83>,9> preq,postq;
  void prepare(){
@@ -28,11 +30,12 @@ struct Split:Clock{
   if(mode==32768||mode==65536){
    // Existential one-extra-site projection for each glyph. Every true body
    // witness has the same extra site for all glyphs, hence is retained.
-   Bits any=0;for(int x=0;x<83;x++)if(m>>x&1){int extra=-1;bool ok=true;for(int j:ps){int jj=mod(j+o+steps[v],key.P),y=x;int zz=invrank[jj+key.P*key.k][invchart[b][y]];bool in=false;for(int a=0;a<27;a++)if(sites[a]==zz){in=true;break;}if(!in){if(extra>=0&&extra!=zz){ok=false;break;}extra=zz;}}if(ok)any|=Bits(1)<<x;}return any;
+   for(int jj=0;jj<(int)ps.size();jj++)for(int kk=jj+1;kk<(int)ps.size();kk++){int j=mod(ps[jj]+o+steps[v],key.P),k=mod(ps[kk]+o+steps[v],key.P);m&=qpost(b,j)|qpost(b,k)|sameSite(b,j,k);if(!m)return 0;}return m;
   }
   for(int j:ps){int sh=(mode==1024?0:steps[v]);m&=qpost(b,mod(j+o+sh,key.P));if(!m)return 0;}return m;
  }
  bool filter(){
+  if(eqp!=key.P||eqk!=key.k){for(auto&a:eqseen)for(auto&b:a)b.fill(false);eqp=key.P;eqk=key.k;}
   Bits site=0;for(int a=0;a<27;a++)site|=Bits(1)<<sites[a];for(int ch=0;ch<12;ch++)chunks[ch]=(unsigned)(site>>(7*ch))&127;
   quickSeen.fill(false);for(auto&v:quickPostSeen)v.fill(false);
   Dom d;d.fill(ALL83);if(!sigma.empty())for(int x=0;x<83;x++)d[sigma[x]]=Bits(1)<<x;
@@ -43,6 +46,7 @@ struct Split:Clock{
    vector<int>gs;for(int g=0;g<83;g++)if(!preq[b][g].empty()||!postq[b][g].empty())gs.push_back(g);
    stable_sort(gs.begin(),gs.end(),[&](int a,int c){return preq[b][a].size()+postq[b][a].size()>preq[b][c].size()+postq[b][c].size();});
    for(int v=0;v<C;v++)for(int o:oo){
+    if(mode==1024&&v==0&&find(offsets[b].begin(),offsets[b].end(),o)==offsets[b].end())continue;
     Option op{v,o,d};bool ok=true;Dom pd;pd.fill(ALL83);
     for(int g:gs){Bits m;
      if(mode==2048){m=op.d[g];for(int j:preq[b][g])m&=qmask(mod(j+steps[v],key.P));Bits pm=ALL83;for(int j:postq[b][g])pm&=qmask(mod(j+o+steps[v],key.P));pd[g]=pm;if(!pm){ok=false;break;}}

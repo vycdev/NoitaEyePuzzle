@@ -7,8 +7,12 @@
 #include <cstring>
 #include "pfx1209_frozen.h"
 struct Clock:Engine {
- int warpMin=-32;vector<int> warpValues;
- int coordinate(int b,int t)const {if(t<49)return t;int n=t-align[b];if(warpValues.empty())return n;if(n<warpMin||n-warpMin>=(int)warpValues.size())throw logic_error("clock coordinate outside declared table");return warpValues[n-warpMin];}
+ int law=1;
+ int effective(int b,int t,int v)const {
+  if(t<49)return v;int q=law==1?0:law==2?7:law==3?v:law==4?6-v:law==5?key.P%7:law==6?7*(v%2):law==7?v*(v+1)/2:v*v%17;
+  return (v+(t>=align[b]+q))%7;
+ }
+ int coordinate(int b,int t)const {return t<49?t:t-align[b];}
 
  using T=chrono::steady_clock;
  struct Timer{double& x;T::time_point a;Timer(double&v):x(v),a(T::now()){}~Timer(){x+=chrono::duration<double>(T::now()-a).count();}};
@@ -55,7 +59,7 @@ struct Clock:Engine {
   for(int b=0;b<(int)ct.size();b++){
    array<vector<pair<bool,int>>,83> groups;
    for(int t=24;t<(int)ct[b].size();t++){
-    pair<bool,int> q{t>=49,mod(coordinate(b,t),key.P)};auto&v=groups[ct[b][t]];
+    pair<bool,int> q{t>=49,t};auto&v=groups[ct[b][t]];
     if(find(v.begin(),v.end(),q)==v.end())v.push_back(q);
    }
    for(int g=0;g<83;g++)if(!groups[g].empty())frozenReq[b].push_back({g,groups[g]});
@@ -82,7 +86,7 @@ struct Clock:Engine {
    for(int v=0;v<C;v++)for(int o:(supplied?vector<int>{held.o[b]}:offsets[b])){
     Option opt{v,o,d};bool ok=true;
     for(const auto&q:frozenReq[b]){
-     Bits m=opt.d[q.g];for(auto[post,j]:q.phases){int jj=mod(j+(post?o:0)+steps[heldtau[v]],key.P);m&=post?qpost(b,jj):qmask(jj);if(!m)break;}
+     Bits m=opt.d[q.g];for(auto[post,j]:q.phases){int jj=mod(coordinate(b,j)+(post?o:0)+steps[effective(b,j,heldtau[v])],key.P);m&=post?qpost(b,jj):qmask(jj);if(!m)break;}
      if(!m){ok=false;break;}opt.d[q.g]=m;
     }
     if(ok){options[b].push_back(std::move(opt));frozenCandidates++;}
@@ -130,7 +134,7 @@ struct Clock:Engine {
   if(!postOK[b][j]){for(int a=0;a<27;a++)postT[b][j][a]=charts[b][preT[j][a]];postM[b][j]=0;for(int a=0;a<A;a++)postM[b][j]|=Bits(1)<<postT[b][j][a];postOK[b][j]=true;}
   return postT[b][j];
  }
- const array<int,27>& at(int b,int t,int v){return phaseTable(b,t>=49,mod((coordinate(b,t)+(t<49?0:key.o[b]))+steps[v],key.P));}
+ const array<int,27>& at(int b,int t,int v){return phaseTable(b,t>=49,mod((coordinate(b,t)+(t<49?0:key.o[b]))+steps[effective(b,t,v)],key.P));}
  bool resetting(int b,int t){return !ignoreReset&&(find(resets.begin(),resets.end(),t)!=resets.end()||(copyReset&&t==align[b]));}
  int before(int b,int t,int s){return ignoreState?initial:resetting(b,t)?reset[s]:s;}
  int next(int z,int s,int a){if(z+1==(int)cells.size()||cells[z+1].second==0)return initial;auto [b,t]=cells[z];int n=ignoreState?initial:(t<24?early:late)[s][a];return before(b,t+1,n);}
@@ -138,7 +142,7 @@ struct Clock:Engine {
  Bits unary(int b,int t){
   int cr=known(b,t);Bits m=0;int vs=t==0?1:(1<<r)-1;
   if(tauGiven&&t){vs=0;for(int c=0;c<C;c++)vs|=1<<heldtau[c];}
-  for(int v=0;v<r;v++)if(vs>>v&1){int j=mod((coordinate(b,t)+(t<49?0:key.o[b]))+steps[v],key.P);const auto& T=phaseTable(b,t>=49,j);if(cr>=0)m|=Bits(1)<<T[cr];else m|=t<49?preM[j]:postM[b][j];}
+  for(int v=0;v<r;v++)if(vs>>v&1){int j=mod((coordinate(b,t)+(t<49?0:key.o[b]))+steps[effective(b,t,v)],key.P);const auto& T=phaseTable(b,t>=49,j);if(cr>=0)m|=Bits(1)<<T[cr];else m|=t<49?preM[j]:postM[b][j];}
   return m;
  }
  bool relax(Dom& d,int b,int lo,int hi){Timer tm(relaxSeconds);for(int t=lo;t<hi;t++){d[ct[b][t]]&=unary(b,t);if(!d[ct[b][t]])return false;}return true;}
@@ -196,7 +200,7 @@ struct Clock:Engine {
 bool readclock(istream&in,Clock&en){in>>en.S>>en.C>>en.r>>en.initial>>en.copyReset;en.steps=readvec(in);en.reset=readvec(in);en.context=readvec(in);en.resets=readvec(in);en.early=readrows(in);en.late=readrows(in);return(bool)in;}
 void cw(ostream&out,const Answer&a,const vector<int>&tau){witnessjson(out,a);out<<",\"tau\":";arrayjson(out,tau);}
 #ifndef M106_LIBRARY
-int main(int argc,char**argv){if(argc!=3)return 2;ifstream in(argv[1]);Clock en;double seconds;int fd;in>>seconds>>fd;readclock(in,en);en.periods=readvec(in);en.ks=readvec(in);en.us=readvec(in);en.es=readvec(in);en.cs=readvec(in);for(auto&o:en.offsets)o=readvec(in);auto data=readrows(in),crib=readrows(in);en.sigma=readvec(in);in>>en.supplied;if(en.supplied){in>>en.held.P>>en.held.k>>en.held.u>>en.held.e>>en.held.c;for(int&o:en.held.o)in>>o;}in>>en.tauGiven;if(en.tauGiven)en.heldtau=readvec(in);in>>en.warpMin;en.warpValues=readvec(in);if(!in||en.S>63||en.C>63)return 3;
+int main(int argc,char**argv){if(argc!=3)return 2;ifstream in(argv[1]);Clock en;double seconds;int fd;in>>seconds>>fd;readclock(in,en);en.periods=readvec(in);en.ks=readvec(in);en.us=readvec(in);en.es=readvec(in);en.cs=readvec(in);for(auto&o:en.offsets)o=readvec(in);auto data=readrows(in),crib=readrows(in);en.sigma=readvec(in);in>>en.supplied;if(en.supplied){in>>en.held.P>>en.held.k>>en.held.u>>en.held.e>>en.held.c;for(int&o:en.held.o)in>>o;}in>>en.tauGiven;if(en.tauGiven)en.heldtau=readvec(in);in>>en.law;if(!in||en.S>63||en.C>63)return 3;
  auto start=chrono::steady_clock::now();en.deadline=start+chrono::milliseconds((long)(seconds*1000));en.init();en.initFrozen();int best=0,n=0;for(auto&r:data)n+=r.size();Answer last;vector<int>wt;auto a=en.run(data,crib,fd==2,best,last,wt);long gl=en.globals,br=en.branches,no=en.nodes;bool exact=fd==2&&a.status==0;
  if(fd==1&&a.status==0){auto boundary=en.run(data,crib,true,best,last,wt);if(boundary.status==1)return 4;exact=boundary.status==0;}
  ofstream out(argv[2]);out.precision(15);out<<"{\"status\":\""<<(a.status==1?"SAT":a.status==0?"UNSAT":"CAPPED")<<"\",\"complete\":"<<(a.status==2?"false":"true")<<",\"seconds\":"<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<",\"nodes\":"<<(en.nodes+(fd==1&&a.status==0?no:0))<<",\"branches\":"<<(en.branches+(fd==1&&a.status==0?br:0))<<",\"global_settings\":"<<(en.globals+(fd==1&&a.status==0?gl:0))<<",\"memo_hits\":"<<en.memoHits<<",\"solved_horizon\":"<<(a.status==1?n:best);

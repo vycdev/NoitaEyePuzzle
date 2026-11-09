@@ -29,17 +29,20 @@ def disk(stage,launch=True):
 def worker_policy(stage):
  p=subprocess.run(['/Users/vycdev/eyeloop/longjob_runner.sh','status'],capture_output=True,text=True,check=True);s=p.stdout.strip();n=1 if ' running' in s else 2;event('WORKERS1213',dict(stage=stage,status=s,worker_limit=n,threads=1));return n
 def wave(jobs,label):
- clock(label);limit=worker_policy(label);pending=list(jobs);active={};done={};beat=time.monotonic()
+ clock(label);limit=worker_policy(label);pending=list(jobs);active={};done={};stopAt={};beat=time.monotonic()
  try:
   while pending or active:
    while pending and len(active)<limit:
-    tag,command,cap=pending.pop(0);disk('before_'+tag);assert (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()>cap+60,'TASK_TIME_LIMIT'
-    log=(G/f'logs/{tag}.log').open('w');p=subprocess.Popen(command,stdout=log,stderr=subprocess.STDOUT,cwd=ROOT,env=os.environ.copy());active[p.pid]=(tag,p,cap,time.monotonic(),log,command)
+    tag,command,cap=pending.pop(0)
+    if (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()<=300:
+     m=dict(tag=tag,seconds=0,cap=cap,returncode=None,reason='TASK_TIME_LIMIT',launched=False,reaped=None,command=command);event('CHILDREN1213',m);done[tag]=m;continue
+    disk('before_'+tag)
+    log=(G/f'logs/{tag}.log').open('w');p=subprocess.Popen(command,stdout=log,stderr=subprocess.STDOUT,cwd=ROOT,env=os.environ.copy());active[p.pid]=(tag,p,cap,time.monotonic(),log,command);stopAt[p.pid]=min(cap,max(0,(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()-300))
    for pid,(tag,p,cap,start,log,cmd)in list(active.items()):
     rc=p.poll();elapsed=time.monotonic()-start;reason='EXIT'
-    if rc is None and elapsed>cap:p.kill();rc=p.wait();reason='TIME'
+    if rc is None and elapsed>stopAt[pid]:p.kill();rc=p.wait();reason='TASK_TIME_LIMIT'if stopAt[pid]<cap else'TIME'
     if rc is not None:
-     p.wait();log.close();m=dict(tag=tag,seconds=elapsed,cap=cap,returncode=rc,reason=reason if rc==0 or reason=='TIME'else'CHILD_ERROR',reaped=True,command=cmd);event('CHILDREN1213',m);done[tag]=m;del active[pid]
+     p.wait();log.close();m=dict(tag=tag,pid=p.pid,launched=True,seconds=elapsed,cap=cap,effective_global_cap=stopAt[pid],returncode=rc,reason=reason if rc==0 or reason=='TIME'else'CHILD_ERROR',reaped=True,command=cmd);event('CHILDREN1213',m);done[tag]=m;del active[pid];del stopAt[pid]
    if time.monotonic()-beat>=30:
     disk('heartbeat_'+label,False);write(R/'PROGRESS1213.json',dict(utc=utc(),wave=label,active=[dict(tag=x[0],seconds=time.monotonic()-x[3])for x in active.values()],pending=len(pending)));print(label,[(x[0],round(time.monotonic()-x[3]))for x in active.values()],flush=True);beat=time.monotonic()
    if pending or active:time.sleep(1)

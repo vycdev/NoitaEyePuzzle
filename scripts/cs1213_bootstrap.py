@@ -1,4 +1,6 @@
 """Copy pinned puzzle helpers into the owned CHARTSPLIT namespace."""
+import sys
+if "--recreate-development-scaffold"not in sys.argv:raise SystemExit("Historical development scaffold; use the committed sources for regeneration.")
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 for suffix in ['models.py','serialize.py','stat.py','panel_source.py','sources.py','admission_lib.py','null.py','nullnative.cpp','engine.py','solver.cpp','selftest.cpp','stage3.py','readability.py','campaign.py']:
