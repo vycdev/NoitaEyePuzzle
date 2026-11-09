@@ -33,12 +33,17 @@ def pins():
     for p in f['pins']:
         raw=subprocess.check_output(['git','show',p['commit']+':'+p['path']]);current=(ROOT/p['path']).read_bytes();assert sha(raw)==p['sha256'] and raw==current;rows.append(p)
     for p in f['A27_v3']:assert pin(ROOT/p['path'])==p
-    dump('PRESERVATION1234',dict(utc=utc(),status='PASS',pins=rows,A27_v3=f['A27_v3'],AGENTS_changed=False,Eye_payload_reads=0,Eye_fits=0,gates=0))
+    frozen=read(R/'STAGE2_FREEZE1234.json');assert pin(ROOT/frozen['engine_binary']['path'])==frozen['engine_binary'];assert pin(ROOT/'scripts/tk1234_stage2.py')==frozen['script'];assert pin(ROOT/'scripts/tk1234_model.py')==frozen['model']
+    dump('PRESERVATION1234',dict(utc=utc(),status='PASS',pins=rows,A27_v3=f['A27_v3'],frozen_stage2_binary=frozen['engine_binary'],frozen_stage2_script=frozen['script'],frozen_stage2_model=frozen['model'],AGENTS_changed=False,Eye_payload_reads=0,Eye_fits=0,gates=0))
 def manifest():
-    clock('generated_manifest',True);rows=[]
+    import importlib.metadata
+    clock('generated_manifest',True);rows=[];versions={}
+    for name in ('numpy','scipy','python-sat','ortools','z3-solver'):
+        try:versions[name]=importlib.metadata.version(name)
+        except importlib.metadata.PackageNotFoundError:versions[name]='not installed'
     for p in sorted(G.rglob('*')):
         if p.is_file():rows.append(pin(p))
-    dump('GENERATED_MANIFEST1234',dict(utc=utc(),files=rows,total_bytes=sum(p['bytes'] for p in rows),regeneration='Public source qualification/reservation: scripts/tk1234_stage0.py; exact native build: scripts/tk1234_build.py; comparisons: scripts/tk1234_build_anneal.py and tk1234_build_local.py. Inputs only: python -B scripts/tk1234_reproduce.py --destination generated/tk1234/reproduction_NEW. This replays full-size source packets without original answer reads or a solver call. Small finite fixtures and fault/null mutations are specified in tk1234_oracle.py and tk1234_controls.py; historical outputs are not silently rerun.',seeds=read(R/'RESERVATIONS1234.json')['seeds']))
+    dump('GENERATED_MANIFEST1234',dict(utc=utc(),files=rows,total_bytes=sum(p['bytes'] for p in rows),observed_closeout_dependencies=dict(python=sys.version,platform=sys.platform,packages=versions,clang=subprocess.check_output(['clang++','--version'],text=True),json_header=pin(G/'include/json.hpp')),regeneration='Public source qualification/reservation: scripts/tk1234_stage0.py; exact native build: scripts/tk1234_build.py; comparisons: scripts/tk1234_build_anneal.py,tk1234_build_local.py,tk1234_build_hall.py,tk1234_build_param.py. Inputs only: python -B scripts/tk1234_reproduce.py --destination generated/tk1234/reproduction_NEW. This replays full-size source packets without original answer reads or a solver call. Small finite fixtures and fault/null mutations are specified in tk1234_oracle.py and tk1234_controls.py; historical outputs are not silently rerun.',seeds=read(R/'RESERVATIONS1234.json')['seeds']))
 def keys():
     from tk1234_model import verify
     clock('independent_returned_key_audit',True);rows=[];characters=0

@@ -6,7 +6,9 @@ def update(phase='progress'):
         if p.endswith('_IDEAS_ROWS.md') and (ROOT/p).exists():
             raw=subprocess.check_output(['git','show',rev+':'+p]);s+='\n\n<!-- FOLDED1234 '+p+' '+sha(raw)+' -->\n'+raw.decode();(ROOT/p).unlink();fold.append(p)
     dump('LEDGER_FOLD_'+phase+'_1234',dict(utc=utc(),revision=rev,paths=fold))
-    summary='We built a faster card-action check and matched all one thousand small exhaustive examples.\nWith every practice letter and action supplied, all four full-size naming tests recovered every character.\nThe harder searches still need a full-size key before any real-message decoding can begin.\nSeparate English and Finnish practice books and recovery books were reserved in advance.\nNo readable Eye text has appeared, and unfinished searches remain open questions.'
+    completed=[read(p) for p in R.glob('OPEN_PANEL_*_1234.json')];selected=sum(d['solved'] for d in completed)
+    third='The harder key searches and every partial-text level still produced no complete key.' if not selected else f'Later practice searches produced {selected} complete key solutions across the recorded comparisons.'
+    summary='We built a faster card-action check and verified it on one thousand small examples.\nWith the practice text and letter actions supplied, all four full-size naming tests were solved.\n'+third+'\nWe kept the fresh recovery books unused and did not decode the real messages.\nNo readable Eye text appeared, and unfinished searches remain open questions.'
     s=re.sub(r'<!-- BEGIN_DAILY_STEP1234 -->.*?<!-- END_DAILY_STEP1234 -->','<!-- BEGIN_DAILY_STEP1234 -->\n## Daily summary — November 9, 2026, step 1234\n\n'+summary+'\n<!-- END_DAILY_STEP1234 -->',s,flags=re.S)
     block='''<!-- BEGIN_TCKEY_ROWS1234 -->
 ### TCKEY — step1234
