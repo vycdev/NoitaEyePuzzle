@@ -29,14 +29,14 @@ def main():
  seeds={k:[3122700000+i*100000,3122700000+(i+1)*100000-1]for i,k in enumerate(['pilot','null','oracle','AB','gate','contrasts','tail'])}
  assert all(b<x or y<a for a,b in seeds.values()for x,y in seed_intervals)
  write(G/'reservation_audit.json',dict(numeric_union=sorted(nums),strings=sorted(strings),titles=sorted(titles),metadata=metadata,seed_intervals=seed_intervals))
- res=dict(utc=utc(),seeds=seeds,metadata=metadata,inherited_audit=pin(ROOT/'generated/ck1225/reservation_audit.json'),audit=pin(G/'reservation_audit.json'),selected=[],no_plants=True)
+ res=dict(utc=utc(),seeds=seeds,metadata=metadata,inherited_audit=pin(ROOT/'generated/ck1225/reservation_audit.json'),audit=pin(G/'reservation_audit.json'),selected=read(R/'RESERVATIONS1227.json').get('selected',[]) if (R/'RESERVATIONS1227.json').exists() else [],no_plants=True)
  dump('RESERVATIONS1227',res)
  catalog=(ROOT/'generated/ac1217/books/all_catalog.html').read_text();fi=[]
  for row in re.findall(r'<tr\b.*?</tr>',catalog,re.S):
   if 'alt="fi"'not in row or 'alt="Book"'not in row:continue
   a=re.search(r'<a href="/([^"./]+)/">([^<]+)</a>',row)
   if a and 'RB:'+a[1]not in strings and norm(a[2])not in titles:fi.append('RB:'+a[1])
- fi+=['RB:kansankal/'+str(y)for y in range(1891,1910)if 'RB:kansankal/'+str(y)not in strings]
+ fi=['RB:typografi','RB:radio/1924','RB:radio/1925','RB:radio/1926','RB:radio/1927','RB:radio/1928']
  books=[];attempts=[]
  for lang,candidates in [('EN',[n for n in range(73500,74500)if n not in nums]),('FI',fi)]:
   count=0
@@ -49,7 +49,7 @@ def main():
     if lang=='EN':
      s=fetch(url,raw);a=re.search(r'\*\*\* START OF .*?\*\*\*',s);z=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert a and z;h=s[:a.start()];assert re.search(r'^Language:\s*(.+)',h,re.M)[1].strip()=='English';title=re.search(r'^Title:\s*(.+)',h,re.M)[1].strip();text=s[a.end():z.start()]
     else:
-     idx=fetch(url,G/f'books/{stem}.index.html');assert 'lang="fi"'in idx;title=html.unescape(re.search('<title>(.*?)</title>',idx,re.S)[1]);s=fetch('https://runeberg.org/download.pl?mode=ocrtext&work='+b[3:],raw);assert '<html'not in s[:500].lower();text=html.unescape(re.sub('<[^>]+>',' ',s))
+     idx=fetch(url,G/f'books/{stem}.index.html');parent=fetch('https://runeberg.org/'+b[3:].split('/')[0]+'/',G/f'books/{b[3:].split("/")[0]}.index.html');assert 'lang="fi"'in parent;title=html.unescape(re.search('<title>(.*?)</title>',parent,re.S)[1])+' '+b.split('/')[-1];s=fetch('https://runeberg.org/download.pl?mode=ocrtext&work='+b[3:],raw);assert '<html'not in s[:500].lower();text=html.unescape(re.sub('<[^>]+>',' ',s))
     assert len(text)>20000 and norm(title)not in titles
     tok=collections.Counter(re.findall('[a-zåäö]+',text.lower()));cc={k:tok[k]for k in ('ja','että','och','the','and')};assert (cc['ja']>=20 and cc['että']>=2 and cc['ja']>4*(cc['och']+1))if lang=='FI'else cc['the']>30 and cc['and']>30
     body.write_text(text);books.append(e|dict(title=title,raw=pin(raw),body=pin(body),language_counts=cc));print(lang,b,title,flush=True);count+=1
