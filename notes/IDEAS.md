@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1227 -->
+## Daily summary — November 9, 2026, step 1227
+
+We tested whether repeated passages could contain a few changed letters.
+Exact constraints ruled out some small-change rules, while unfinished searches remain open.
+The Finnish practice books were already reserved, so the run failed its fresh-source check.
+No readable Eye text appeared, and we did not attempt a new decoding gate or recovery run.
+The next step is to find an unused Finnish public source and repeat the affected practice tests.
+<!-- END_DAILY_STEP1227 -->
+
 <!-- BEGIN_DAILY_STEP1225 -->
 ## Daily summary — November 9, 2026, step 1225
 
@@ -27482,3 +27492,46 @@ NEXT: Derive an exact overlap invariant for the mixed-window public transport un
 |---|---|---|
 |new2171|SADDLE_REFRACTION83 V_FREE_TRANSPORT1 recovery|Published 1223 gate PASS 4/4; Eye UNSAT 83.447s, four parents UNSAT, four contrasts SAT; packet-level copy caveat retained. V_FREE releases entrance reset, not near-copy cells.|
 |new2168|Zero-bit homogeneous public-chart entrance tail|Retired by 1225 exact cyclic/dihedral/identity certificates; mixed-window union stays UNKNOWN. Near-copy relaxation is a new scope.|
+
+
+<!-- FOLDED1227_FINAL notes/pending/step1224_IDEAS_ROWS.md af2ceb1dd67d41e1f7a74d967a3150aba42fd8eb5a7f8077087c964bc8651ae5 -->
+| ID | Tier | Idea and constraint | Result and scope |
+|---|---|---|---|
+| 1224-RELABEL-LAW / new2158 | 1 | Apply segment-word conjugacy and complete copy-state closure to the pinned TC/K0 family. | 200 fresh plants (100 EN, 100 FI), zero violations; 106,600 copy-state and 10,000 segment checks. The Eye, each of eight parents, and every plant supply 50 informative segments and 263 closure cycles. Eye and parent packets each have 133 violating cycles. The independent clause 10/11 certificate rejects TC/K0 with all 18 literal-copy assertions. It does not exclude TC/K0 generally. [Report](../RELABELJOIN_20261109.md) |
+| 1224-JOINT-DECODER | 1 | Extend the 1168 decoder with hidden-naming glyph states and exact segment transports. | Both arms pass 24 reduced fixtures and full EN/FI supplied-key controls at 1,027/1,027 characters; fault and reset-deck checks pass. Pilot A: no recovery in 1 attempted case, 3 unrun. B: no recovery in 4 attempted cases, including one cutoff at 1,120.8 seconds. Null capped; gate unrun; zero Eye R calls. Caps remain UNKNOWN. |
+| 1224-TAIL | 1 | Test m=8/12/16/20/24, S2c addition, closure-only and one-letter gap laws. | 200 finite-m plants and 200 one-letter plants have zero law violations; 40 plants include S2c ties. The same source obstruction remains. No new Eye fit, gate, request or job submission. |
+
+No readable Eye text appeared; the deck laws expose a contradiction when all 18 ciphertext isomorphs are treated as literal copied plaintext under TC/K0. Both decoders passed correctness controls, but the pilot remained unpowered and no Eye recovery call was made.
+
+
+<!-- FOLDED1227_FINAL notes/pending/step1226_IDEAS_ROWS.md 15cbf55d17bbe80650d8b300416b1fca60e4d729c80710b93fc0952fd728a01c -->
+# Step 1226 pending Tier 1 rows
+
+CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powered transport decoders with fresh plants and matched nulls. No readable Eye text appeared; exact finite UNSATs and full-cap deferrals are preserved without a family exclusion.
+
+|ID|Hypothesis|Expected observation|Test|Verdict and numbers|
+|---|---|---|---|---|
+|CONTGATE1226-DEATH|A single frozen Saddle clause group causes Eye death|Relaxation separates Eye from parents|50 positive plants, historical replay, six 600s diagnostic rungs|NOTHING / HOST_CORE; 300/300 positive witnesses; see CONTGATE report|
+|CONTGATE1226-SWAP_REGISTER83__V_FREE_TRANSPORT1|Powered continuing-transport R recovers puzzle plants and might decode Eye|Owner gate PASS then one frozen Eye call|4 fresh plants + 4 matched nulls, cap 2066.098s|PASS, 4/4 plants; see exact Eye/comparison receipt|
+
+
+<!-- BEGIN_NEARCOPY1227_ROWS -->
+### NEARCOPY — November9,2026, step1227
+
+|Tier1|Hypothesis / expected observation|Test and result|
+|---|---|---|
+|NC1227-ISO_SHIFT|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [24, ?] UNKNOWN / NO LABEL; P_ALL: [22, 196] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-ISO_SQUARE|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [24, ?] UNKNOWN / NO LABEL; P_ALL: [22, 196] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-ISO_TRIANGLE|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [24, ?] UNKNOWN / NO LABEL; P_ALL: [22, 196] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-ISO_REFLECT|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [1, ?] UNKNOWN / NO LABEL; P_ALL: [1, 196] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-ISO_CYCLE41_42|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [23, ?] UNKNOWN / NO LABEL; P_ALL: [21, 196] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-ISO_CYCLE27_28_28|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [23, ?] UNKNOWN / NO LABEL; P_ALL: [21, 196] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-CARRY_BUTTERFLY|A few changed target letters rescue its homogeneous public window transport law.|P_S3: infeasible (∞) / NO LABEL; P_ALL: 196 / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-CARRY_SWAP|A few changed target letters rescue its homogeneous public window transport law.|P_S3: infeasible (∞) / NO LABEL; P_ALL: 196 / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-COPYSPAN2_SHIFT|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [24, ?] UNKNOWN / NO LABEL; P_ALL: [22, 196] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-COPYSPAN2_MULTIPLY|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [23, ?] UNKNOWN / NO LABEL; P_ALL: [21, 196] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-COPYSPAN2_CYCLE|A few changed target letters rescue its homogeneous public window transport law.|P_S3: [23, ?] UNKNOWN / NO LABEL; P_ALL: [21, 186] UNKNOWN / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-LITERAL_COPY|A few changed target letters rescue its homogeneous public window transport law.|P_S3: infeasible (∞) / NO LABEL; P_ALL: 196 / NO LABEL; [report](NEARCOPY_20261109.md). Structural only; no readable text or recovery-gate credit.|
+|NC1227-POWER|Fresh localizable near-copies separate small faults from nulls.|42/42 independent small-puzzle optima agree;57individual conflict cores and a full reflection pass;200plants per group/pool and200clause-pattern nulls per group. Bounds and physical-null limitation retained in report.|
+|NC1227-TAIL|Mixed overlap invariant and CARRY released-tie legality decide the remaining scopes.|See frozen caps, exact results and explicit deferrals in report; caps UNKNOWN, no whole-family extension.|
+<!-- END_NEARCOPY1227_ROWS -->

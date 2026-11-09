@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** CORESKEL3 freezes 378 equality ties at the eighteen certified passage locations: 109 opening, 17 mask and 252 copy ties. All 200 practice packets satisfy it.
+**No readable Eye text appeared. The run is partial:** both Finnish practice books were already reserved, so fresh-source power credit, fit labels and decoder gates are withheld. NEARCOPY tests changed letters within the eighteen certified repeated passages. Exact minimum-release results and unresolved lower/upper bounds are reported separately; randomized window-pattern controls are not claimed to be realizable full messages.
 
-The eleven specified homogeneous public transport families have exact contradictions under S3 and free naming. The mixed-window union remains UNKNOWN after 600/1,500-second structural calls; two large practice assignment counts also remain unresolved. Older-host S3 legality: CARRY1212 UNSAT, M1-6_1208 CAPPED, A30_1208 CAPPED. Capped searches do not exclude a model.
+The owner recovery gate remains unchanged. The mixed zero-release union is UNSAT in767.39seconds. Most nonzero minima remain bounds, and structural membership alone does not authorize a plaintext recovery attempt.
 
-[Report](notes/CORESKEL3_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/NEARCOPY_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Derive an exact overlap invariant for the mixed-window public transport union, starting with the nearly identical maps of windows10–13.
+NEXT: Develop dihedral-specific conflict certificates for the remaining six-cell near-copy question, using a genuinely unreserved Finnish public source.

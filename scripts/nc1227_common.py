@@ -12,7 +12,7 @@ PY='/Users/vycdev/eyeloop/venv/bin/python';L=[98,102,117,101,136,123,118,119,113
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def read(p):return json.loads(Path(p).read_text())
 def write(p,x):
- p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);q=p.with_suffix(p.suffix+'.tmp');q.write_text(json.dumps(x,indent=2,sort_keys=True,allow_nan=False)+'\n');os.replace(q,p)
+ p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);q=G/'tmp'/('atomic_'+hashlib.sha256(str(p).encode()).hexdigest()+'.json.tmp');q.parent.mkdir(parents=True,exist_ok=True);q.write_text(json.dumps(x,indent=2,sort_keys=True,allow_nan=False)+'\n');os.replace(q,p)
 def dump(n,x):write(R/(n+'.json'),x)
 def pin(p):
  p=Path(p);return dict(path=str(p.relative_to(ROOT))if p.is_relative_to(ROOT)else str(p),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
@@ -29,6 +29,7 @@ def pushed(n):assert subprocess.check_output(['git','show','origin/main:'+str((R
 def checkpoint(label,ledger=False):
  clock('checkpoint:'+label,True)
  paths=['.gitignore','results/nearcopy_1227_20261109','notes/NEARCOPY_20261109.md']+[str(p.relative_to(ROOT))for p in (ROOT/'scripts').glob('nc1227_*')]
+ if (ROOT/'notes/REQUEST_DRAFT_1227.md').exists():paths+=['notes/REQUEST_DRAFT_1227.md']
  if ledger:paths+=['notes/IDEAS.md','README.md','data/research-map.json','research-map.html','notes/pending']
  paths=[p for p in paths if (ROOT/p).exists()or subprocess.run(['git','ls-files','--error-unmatch',p],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0]
  subprocess.run(['git','add','-A','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)

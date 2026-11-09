@@ -1,0 +1,46 @@
+{
+  "controls": {
+    "bytes": 6064,
+    "path": "results/nearcopy_1227_20261109/CARRY_CONTROLS1227.json",
+    "sha256": "cf5027b061475db113f4fb5e20b5d82838188e9114e4bb9d11391cd00b24f356"
+  },
+  "new_solver_call": false,
+  "proof": "The frozen mask is every copy target, so every incoming copy equation is absent. Adding back any subset only restricts the unchanged CARRY1212 model. Its UNSAT result with the opening/mask assumptions therefore implies UNSAT for every smaller copy release set.",
+  "released_targets": 196,
+  "remaining_equality_rank": 126,
+  "removed_copy_equations": 515,
+  "rows": [
+    {
+      "branches": 0,
+      "max_depth": 0,
+      "nodes": 737998,
+      "seconds": 924.582530584,
+      "status": "UNSAT",
+      "tag": "carry_Eye"
+    },
+    {
+      "branches": 0,
+      "max_depth": 0,
+      "nodes": 330230,
+      "seconds": 883.812937958,
+      "status": "UNSAT",
+      "tag": "carry_parent0"
+    },
+    {
+      "branches": 0,
+      "max_depth": 0,
+      "nodes": 200691,
+      "seconds": 380.943245792,
+      "status": "UNSAT",
+      "tag": "carry_parent1"
+    }
+  ],
+  "scope": "Only this pinned complete host under retained opening/mask plaintext equalities; not arbitrary Noita ciphers or different clocks/framing.",
+  "source": {
+    "bytes": 613,
+    "path": "results/nearcopy_1227_20261109/CARRY_TAIL1227.json",
+    "sha256": "26e481badfd76769e1bcdf53e9c6945cea1e0c012e89025e5dbead4a6141fb6c"
+  },
+  "status": "UNSAT_WITH_EVERY_COPY_CLAUSE_RELEASED",
+  "utc": "2026-11-09T15:04:54.654604+00:00"
+}
