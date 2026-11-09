@@ -7,6 +7,7 @@ def main():
  assert p['freeze']==pin(R/'FREEZE_JOB1220.json')
  assert read(R/'RESUME_TEST1220.json')['status']=='PASS'
  assert read(R/'JOB_CHECKS1220.json')['status']=='PASS'
+ checkpoint('stage2 request preflight and tested program ready')
  subprocess.run(['git','diff','--quiet'],check=True)
  free=shutil.disk_usage(ROOT).free
  request=dict(name='cribmenu_job_1220',step=1220,command=[PY,'-B','scripts/cj1220_job.py','--resume'],max_hours=44,workers=1,purpose='Frozen powered M1-6C12 BANK1193 prefix with equal paired decoys and8structuralparents on first64entries; exact physical reencryption+A27v3 for candidates, complete-prefix MENU_EXCESS only, caps UNKNOWN.')
