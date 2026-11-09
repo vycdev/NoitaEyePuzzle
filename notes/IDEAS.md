@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1221 -->
+## Daily summary — November 9, 2026, step 1221
+
+We are checking which supposed copied passages actually share the same repeated-symbol pattern.
+The old full-passage assumption rejected all of the latest real-message attempts.
+A rule written before reading the messages will decide which copied cells to keep.
+Fresh English and verified Finnish practice books will test the corrected rules.
+No readable Eye text has appeared, and no new real-message decode has run yet.
+<!-- END_DAILY_STEP1221 -->
+
 <!-- BEGIN_DAILY_STEP1219 -->
 ## Daily summary — November9,2026, step1219
 
@@ -27303,3 +27313,21 @@ NEXT: Recheck the5GiBdiskguard and run the frozen synthetic M1-6C12capladder in 
 |1219 / independent root|Clean-room unary/Hall/copy-map filter; oldBUTTERFLY/SADDLEEye+8parents, then1,200fresh legal plants.|18/18AGREE; every plant survives with true inverse names; EYE_CONTRAST=False. Necessary survival gives no plaintext credit.|[Redteam](../results/isocopy_1219_20261109/REDTEAM1219.json).|
 |1219 / disk and ledger|Pushed manifests before removing old unreferenced synthetic bulk; fold completed1215/1218rows and preserve running1216.|6.395GiB allocated freed; final free16.33GiB; no outside deletion;1204–1218source reservations audited; guarded native children all reaped; controller disk-cadence deviation disclosed.|[Disk](../results/isocopy_1219_20261109/DISK1219.json), [guard audit](../results/isocopy_1219_20261109/GUARD_AUDIT1219.json).|
 <!-- END_ROWS_STEP1219 -->
+
+
+|Date / Tier / Step|Puzzle decode served|Result|Evidence|
+|---|---|---|---|
+|2026-11-09 / Tier1 /1220DISK|Restore room for the frozen M1-6C12cribmenu pilot.|Deleted whole unpinned fg1179outputs after pushed manifest; 14.027GiB allocated removed, 16.518GiB free after refresh; inputs/menus/answers preserved.|notes/CRIBJOB2_20261109.md; DISK1220_MANIFEST; DISK1220; PINS1220|
+|2026-11-09 / Tier1 /1220POWER|Run unchanged1218fourplant bilingual literal BANK1193 pilot, adding1200s rung.|POWERED; cap=120; sealed per-rung calls and exact legal-equivalence checks; caps UNKNOWN.|PILOT_FREEZE1220; PILOT1220; PILOT_RUNG1220_*|
+|2026-11-09 / Tier1 /1220JOB|Submit a powered frozen prefix with equal paired decoys and8structural parents.|REQUESTED_AWAITING_ACCEPTANCE; menu=317, cap=120; no executor Eye bytes.|FREEZE_JOB1220 / JOB_STATUS1220 if eligible; GENERATED_MANIFEST1220|
+
+The clone reclaimed old unpinned output storage and ran the frozen synthetic crib-menu power ladder, with status POWERED. A frozen one-worker Eye job was submitted; this executor did not read Eye ciphertext.
+
+
+|Date / Tier / Step|Puzzle decode served|Result|Evidence|
+|---|---|---|---|
+|2026-11-09 / Tier1 /1220DISK|Restore room for the frozen M1-6C12cribmenu pilot.|Deleted whole unpinned fg1179outputs after pushed manifest; 14.027 GiB allocated removed, 16.518GiB free after refresh; inputs/menus/answers preserved.|notes/CRIBJOB2_20261109.md; DISK1220_MANIFEST; DISK1220; PINS1220|
+|2026-11-09 / Tier1 /1220POWER|Run unchanged1218fourplant bilingual literal BANK1193 pilot, adding1200s rung.|POWERED; cap=120; sealed per-rung calls and exact legal-equivalence checks; caps UNKNOWN.|PILOT_FREEZE1220; PILOT1220; PILOT_RUNG1220_*|
+|2026-11-09 / Tier1 /1220JOB|Submit a powered frozen prefix with equal paired decoys and8structural parents.|ACCEPTED_RUNNING; menu=317, cap=120; no executor Eye bytes.|FREEZE_JOB1220 / JOB_STATUS1220 if eligible; GENERATED_MANIFEST1220|
+
+The clone reclaimed old unpinned output storage and ran the frozen synthetic crib-menu power ladder, with status POWERED. A frozen one-worker Eye job was submitted; this executor did not read Eye ciphertext.
