@@ -24,7 +24,7 @@ def eye():
    lang=('EN','FI')[j%2];s,ap=plant(d,lang,1222350000+d['order']*100+j,'contrast',j,f'EyeRcontrast_{d["name"]}_{j}');q=call(f'EyeRcontrast_{d["name"]}_{j}',s,3600);assert q['status']!='UNSAT','KNOWN_LEGAL_UNSAT_STOP';cc.append(grade(q,s,ap,3600))
   rows.append(dict(name=d['name'],Eye=dict(status=o['status'],seconds=o['seconds']),parents=pp,contrasts=cc,readable=bool(a and a['readable'])));dump('EYE1222',dict(rows=rows));checkpoint('stage4 Eye R '+d['name'])
 def legality():
- clock('stage5_start');admitted=read(R/'ADMISSION1222.json')['admitted'];retained=set(read(R/'ROOT1222.json')['retained']);ds=[d for d in designs()if d['name']in admitted and d['name']not in retained]
+ clock('stage5_start');admitted=read(R/'ADMISSION1222.json')['admitted'];retained=set(read(R/'RETENTION_FINAL1222.json')['retained']);ds=[d for d in designs()if d['name']in admitted and d['name']not in retained]
  dump('TAIL_LEGALITY_FREEZE1222',dict(utc=utc(),designs=ds,cap_seconds=1800,parents=2,Eye=read(R/'PINS1222.json')['Eye_inherited_pin'],target=pin(R/'ISOTARGET_RESULT1222.json'),decoder=pin(ROOT/'scripts/m109_1222_decode.py'),purpose='Explicitlyauthorizedlegalityonly;noownerrecoverygatecredit.',cutoff=(DEADLINE-dt.timedelta(minutes=20)).isoformat()));checkpoint('stage5 unretained legality freeze');pushed('TAIL_LEGALITY_FREEZE1222');ct,parents0=packets();rows=[]
  for d in ds:
   if dt.datetime.now(dt.timezone.utc)>=DEADLINE-dt.timedelta(minutes=20):break

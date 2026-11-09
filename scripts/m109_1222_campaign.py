@@ -3,7 +3,7 @@ from m109_1222_decode import *
 from m109_1222_readability import score,prepare
 defs(ROOT/'scripts/sk1205_stage1.py',{'structural_null'},globals())
 def selected():
- names=read(R/'ROOT1222.json')['retained'];return[d for d in designs()if d['name']in names]
+ names=read(R/'RETENTION_FINAL1222.json')['retained']if(R/'RETENTION_FINAL1222.json').exists()else read(R/'ROOT1222.json')['retained'];return[d for d in designs()if d['name']in names]
 def plant(d,lang,seed,role,j,tag):
  pt,prov=source_packet(lang,seed,book=book(lang,role,j));k,sig=draw(seed+123456,d);ct=encode(d,k,sig,pt);assert replay(d,k,sig,pt)==ct
  p=G/f'answers/{tag}.json';write(p,dict(plaintext=pt,key=k,sigma=sig,ciphertext=ct,provenance=prov));return dict(host=d,ct=ct,copies=COPIES),pin(p)
