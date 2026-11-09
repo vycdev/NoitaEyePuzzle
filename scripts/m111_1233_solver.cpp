@@ -15,7 +15,7 @@ struct Engine {
  int lens[9], cid[9][140], ct[9][140], pos[9], sig[83], invsig[83], h[9][83];
  int nvar,nkey,mode,supplied_key,total=0; double cap; bool stopped=false,solved=false;
  uint64_t nodes=0,leaves=0; vector<int> val,initial; vector<array<Move,27>> actions;
- int supplied[83],solution_key=-1; vector<int> solution_val; array<int,83> solution_sig;
+ int supplied[83],solution_key=-1; vector<int> solution_val; array<int,83> solution_sig;vector<vector<int>> neighbors;
  Clock::time_point start;
  vector<int> resets;
  bool timed(){ if((nodes&1023)!=0)return false; if(chrono::duration<double>(Clock::now()-start).count()>=cap){stopped=true;return true;}return false; }
@@ -34,11 +34,12 @@ struct Engine {
   for(int b=0;b<9;++b){
    if(pos[b]>=lens[b])continue;
    int cl=cid[b][pos[b]];vector<int> cand;
-   if(val[cl]>=0){if(compatible(b,val[cl],act))cand.push_back(val[cl]);}
+   auto legal=[&](int z){for(int other:neighbors[cl])if(val[other]==z)return false;return compatible(b,z,act);};
+   if(val[cl]>=0){if(legal(val[cl]))cand.push_back(val[cl]);}
    else{
     // Public natural-rank frequency order is a heuristic, not a source oracle.
     static const int order[27]={26,4,19,0,14,8,13,18,7,17,3,11,2,20,12,22,5,6,24,15,1,21,10,9,23,16,25};
-    for(int z:order)if(compatible(b,z,act))cand.push_back(z);
+    for(int z:order)if(legal(z))cand.push_back(z);
    }
    if(cand.empty())return false;
    if((int)cand.size()<best||((int)cand.size()==best&&(chosen<0||pos[b]<pos[chosen]))){chosen=b;best=cand.size();candidates=move(cand);}
@@ -75,6 +76,7 @@ int main(int argc,char**argv){
  for(int& n:e.lens){in>>n;e.total+=n;}in>>e.nvar>>e.nkey>>e.cap>>e.mode>>e.supplied_key;
  in>>nreset;for(int j=0;j<nreset;++j){int t;in>>t;e.resets.push_back(t);}
  for(int& x:e.supplied)in>>x;e.initial.resize(e.nvar);for(int&x:e.initial)in>>x;
+ int nneq;in>>nneq;e.neighbors.resize(e.nvar);for(int j=0;j<nneq;++j){int a,b;in>>a>>b;e.neighbors[a].push_back(b);e.neighbors[b].push_back(a);}
  for(int b=0;b<9;++b)for(int t=0;t<e.lens[b];++t)in>>e.cid[b][t];
  for(int b=0;b<9;++b)for(int t=0;t<e.lens[b];++t)in>>e.ct[b][t];
  e.actions.resize(e.nkey);
