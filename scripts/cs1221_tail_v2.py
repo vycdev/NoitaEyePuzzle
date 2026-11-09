@@ -16,7 +16,7 @@ def interleaved():
  for q in range(2,83):
   yield 'CSHIFT_'+str(q)
   if q<=75:yield 'CMULT_'+str(q-1)
-  yield f'CCYCLE_{1+(17+7*(q-2))%41}_{1+(q-2)//41}'
+  yield f'CCYCLE_{1+(q-2)%41}_{1+(q-2)//41}'
  for power in range(2,83):
   for split in range(1,42):yield f'CCYCLE_{split}_{power}'
 
