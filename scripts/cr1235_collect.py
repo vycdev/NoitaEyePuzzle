@@ -25,6 +25,9 @@ def collect():
     for k in('completed','complete_equal_prefix','MENU_EXCESS','prefix_real_SAT','prefix_decoy_SAT'):assert result[k]==ss[k],k
     expected={f'{kind}_{i}'for i in range(317)for kind in('real','decoy')}|{f'parent_{p}_{i}'for i in range(64)for p in range(8)}
     assert set(rows)==expected
+    oldfreeze=read(ROOT/'results/cribjob2_1220_20261109/FREEZE_JOB1220.json')
+    for label in('ranked_real','ranked_decoy'):assert pin(ROOT/oldfreeze[label]['path'])==oldfreeze[label]
+    bank=read(ROOT/oldfreeze['ranked_real']['path']);decoy=read(ROOT/oldfreeze['ranked_decoy']['path'])
     sat=[];eye=None;parents=None
     for id,r in rows.items():
         assert r['status']in('SAT','UNSAT','CAPPED')
@@ -39,6 +42,8 @@ def collect():
             if parents is None:parents=read(JOB/'generated/cj1220/jobrun/parents.json')
             ct=parents[r['parent']]['ct']
         assert replay(o)==ct,(id,'PHYSICAL_REENCRYPTION')
+        opening=(decoy if r['kind']=='decoy'else bank)[r['index']]['letters']
+        assert all(row[:12]==[ABC.index(c)for c in text]for row,text in zip(o['plaintext'],opening)),(id,'C12_OPENING')
         from cr1235_readability import score
         sf=score(o['plaintext']);s=dict(id=id,kind=r['kind'],index=r['index'],output=r['output'],independent_reencryption=True,characters=1027,A27_v3=sf,readable=bool(sf['accepted_v3']));sat.append(s)
         if r['kind']=='real' or sf['accepted_v3']:

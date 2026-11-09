@@ -34,6 +34,7 @@ def main():
         f=read(R/'FREEZE_TRANSPORT1235.json');proof=read(R/'TRANSPORT_PUSH1235.json')
         assert proof['freeze']==pin(R/'FREEZE_TRANSPORT1235.json')and proof['pushed_before_request']
         for e in f['pins']:assert pin(ROOT/e['path'])==e,('FROZEN_DRIFT',e['path'])
+        assert pin(ROOT/f['gate']['path'])==f['gate']
         assert read(ROOT/f['gate']['path'])['status']=='PASS'
         base=G/'transport_jobrun';out=ROOT/'results/transport_recap_job_1235/generated';jobs=[]
         for j in f['calls']:

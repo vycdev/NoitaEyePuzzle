@@ -26,8 +26,10 @@ def main():
         f=read(R/'FREEZE_JOB1235.json');proof=read(R/'FREEZE_PUSH1235.json')
         assert proof['freeze']==pin(R/'FREEZE_JOB1235.json')and proof['pushed_before_request']
         for p in f['pins']:assert pin(ROOT/p['path'])==p,('FROZEN_DRIFT',p['path'])
+        assert pin(R/'CAPLADDER1235.json')==f['power']
         assert read(R/'CAPLADDER1235.json')['status']=='POWERED_RECAP'
         jobs=read(ROOT/f['calls']['path']);assert pin(ROOT/f['calls']['path'])==f['calls']
+        assert pin(ROOT/f['baseline']['path'])==f['baseline']
         baseline=read(ROOT/f['baseline']['path'])['rows'];base=G/'jobrun';out=ROOT/'results/cribrecap_job_1235/generated'
         while shutil.disk_usage(ROOT).free<5*1024**3 and not STOP:
             write(out/'PROGRESS.json',dict(phase='PAUSED_DISK_BEFORE_IMPORT',utc=utc(),free_bytes=shutil.disk_usage(ROOT).free));time.sleep(30)
@@ -84,6 +86,7 @@ def main():
             row={k:v for k,v in j.items()if k not in('ct','letters','supplied','tau','sigma')};row.update(status=o['status'],solver_seconds=o.get('seconds'),wall_seconds=o['wall_seconds'],output=o.get('output'),resource=o.get('resource'))
             if o['status']=='SAT':
                 assert replay(o)==j['ct']
+                assert all(row[:12]==[ABC.index(c)for c in text]for row,text in zip(o['plaintext'],j['letters']))
                 from cr1235_readability import score
                 row.update(exact_reencryption=True,A27_v3=score(o['plaintext']))
                 row['candidate']=j['kind']=='real'and bool(row['A27_v3']['accepted_v3'])
