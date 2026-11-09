@@ -1,0 +1,31 @@
+{
+  "argument": "Every homogeneous feasible assignment is a mixed assignment after the stated coordinate change. Identity provides a finite assignment, so the least homogeneous cost is attained. Its winning assignment, whichever it is, proves mixed feasibility at that same least cost. The numerical cost remains unknown; this logical SAT statement is not an extra solver result, optimal mask or recovery authorization.",
+  "code": {
+    "bytes": 4054,
+    "path": "scripts/nc1227_inclusion.py",
+    "sha256": "68dfcd4918ba8e90c8e7630f92a2ab9cd2580e91bf6462b115b55547fe8f499a"
+  },
+  "concrete_witness_at_upper": {
+    "bytes": 8383,
+    "path": "generated/nc1227/outputs/mixed_upper_inclusion_witness.json",
+    "sha256": "511eb970a56f0c5518c42196ff6a1c3fa15a58be16ad4062d45746db4623879d"
+  },
+  "inclusions": [
+    "Identity and C83 translations are mixed affine mode with a=1.",
+    "D83 translations/reflections are mixed affine mode with a=1 or82.",
+    "C41_42 and every TWO_CYCLE split are mixed two-block mode; the homogeneous split is simply chosen in every window.",
+    "C27_28_28 is exactly mixed three-block mode.",
+    "MULTIPLY rotation on[1,82] is conjugate to scalar multiplication: coordinate0 maps to0, coordinate1+z maps to2^z mod83. The82powers of2are distinct."
+  ],
+  "k_star_interval": [
+    1,
+    186
+  ],
+  "numerical_k_star": "UNKNOWN_STAGE1_TIME_LIMIT",
+  "parents": "The same existence implication holds for all eight copy-conjugate parents.",
+  "pool": "P_ALL (it contains P_S3, so the minimum over both pools is attained here)",
+  "search_call": "NOT_RUN: numerical k_star and its optimal witness were not certified; no guessed budget substituted.",
+  "seconds": 0,
+  "status": "SAT_BY_MODEL_CONTAINMENT",
+  "utc": "2026-11-09T14:50:04.535279+00:00"
+}
