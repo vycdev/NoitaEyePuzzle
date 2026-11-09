@@ -1,8 +1,11 @@
 """Ordered absorbing tail, with no duplicate call after an exact root exclusion."""
 from s3c1230_decode import *
 def tail():
+ if (R/'RELEASE_ROOT_FREEZE1230.json').exists()and not(R/'RELEASE_ROOT_PILOT1230.json').exists():
+  from s3c1230_release_supplement import supplement
+  supplement()
  clock('stage4_start',True);stage=read(R/'STAGE1_1230.json');byname={x['name']:x for x in stage['rows']};order=[(6,3),(6,2),(13,2),(13,3),(2,1),(2,2),(2,3)];deferred=[];rows=[]
- dump('TAIL_FREEZE1230',dict(utc=utc(),order=order,priority='Seven1226deferred variants before literalpair-release tail, ordered by prior powered-pilot time within families. Every new R_S3pilot andgate has its own pushedfreeze.',root_rule='An all16orientation necessary-root rejection logically proves R_S3UNSAT. Synthetic pilots/gates can measure solverpower but no redundant actualEyeRcall is launched for that excluded model. Historical capped R results remainUNKNOWN.',deadline=CUTOFF.isoformat(),model=pin(ROOT/'scripts/s3c1230_solver.py'),code=pin(ROOT/'scripts/s3c1230_tail.py')));checkpoint('absorbing tail ordered S3 pilots and gates freeze')
+ dump('TAIL_FREEZE1230',dict(utc=utc(),order=order,priority='Seven1226deferred variants before literalpair-release tail, ordered by prior powered-pilot time within families. Every new R_S3pilot andgate has its own pushedfreeze.',root_rule='An all16orientation necessary-root rejection logically proves R_S3UNSAT. Synthetic pilots/gates can measure solverpower but no redundant actualEyeRcall is launched for that excluded model. Historical capped R results remainUNKNOWN.',deadline=CUTOFF.isoformat(),model=pin(ROOT/'scripts/s3c1230_prefilter_solver.py'),code=pin(ROOT/'scripts/s3c1230_tail.py')));checkpoint('absorbing tail ordered S3 pilots and gates freeze')
  for i,r in order:
   d=next(d for d in hosts()if d['index']==i and d['transport_round']==r);tag='tail_'+d['name'];clock('next_tail:'+tag)
   if (CUTOFF-dt.datetime.now(dt.timezone.utc)).total_seconds()<615:
