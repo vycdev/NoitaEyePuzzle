@@ -70,13 +70,29 @@ def inactive():
 
 def prepare():
     setup();inactive();clock('language_prepare');compile_engine();d=next(d for d in late_designs()if d['name']=='LATE_S3_KLEIN0_ENDING1')
-    dump('LANGUAGE_MAIN_FREEZE1233',dict(utc=utc(),model=d,code=[pin(ROOT/'scripts'/p)for p in ('m111_1233_language.py','m111_1233_language_native.py','m111_1233_language_solver.cpp')],binary=pin(G/'language_solver'),table=pin(G/'lm27.npy'),change='Only candidate order changes: sum public A27 log probabilities of newly completed distinct inner tetragram class contexts. No score threshold prunes a legal candidate. All legality, source constraints and independent replay remain identical.',training='Pinned public PG11/84 table, not planting books or hidden answers. NPY little-endian float64 payload at verified128byteoffset,531441entries.',controls='Replay3existing frozen plants and3one-glyph faults under supplied keys before fresh pilot. Controls earn no gate credit.',pilot_seeds=[1233005650000+j for j in range(2)],pilot='2freshplants,900seconds each,2singlethreadworkers; outputs sealed before answers. Both>=1007/1027, exact reencryption and certified equivalent differences required forPOWERED.',gate='OnlyPOWERED:separate freeze4freshplants4matchednulls,1800seconds percase,owner3of4at98pluscertifiedequivalenceandexactreencryption,noreadablenulls; unrun time-limited cases denyPASS.',Eye='OnlyPASS:separate frozen1800second Eye R+4exactparents+4legalcontrasts; no repeat cap; no actual bytes read before thatfreeze.',deadline='No case unless full cap plus300seconds closeout fits23:05:10Z.'))
+    dump('LANGUAGE_MAIN_FREEZE1233',dict(utc=utc(),model=d,code=[pin(ROOT/'scripts'/p)for p in ('m111_1233_language.py','m111_1233_language_native.py','m111_1233_language_solver.cpp')],binary=pin(G/'language_solver'),table=pin(G/'lm27.npy'),change='Only candidate order changes: sum public A27 log probabilities of newly completed distinct inner tetragram class contexts. No score threshold prunes a legal candidate. All legality, source constraints and independent replay remain identical.',training='Pinned public PG11/84 table, not planting books or hidden answers. NPY little-endian float64 payload at verified128byteoffset,531441entries.',controls='Replay3existing frozen plants and3one-glyph faults under supplied keys, then one revealed admission case with unknown naming and all inner classes except the first supplied, to exercise language branching. Controls earn no gate credit.',pilot_seeds=[1233005650000+j for j in range(2)],pilot='2freshplants,900seconds each,2singlethreadworkers; outputs sealed before answers. Both>=1007/1027, exact reencryption and certified equivalent differences required forPOWERED.',gate='OnlyPOWERED:separate freeze4freshplants4matchednulls,1800seconds percase,owner3of4at98pluscertifiedequivalenceandexactreencryption,noreadablenulls; unrun time-limited cases denyPASS.',Eye='OnlyPASS:separate frozen1800second Eye R+4exactparents+4legalcontrasts; no repeat cap; no actual bytes read before thatfreeze.',deadline='No case unless full cap plus300seconds closeout fits23:05:10Z.'))
     checkpoint('stage5 freeze public language-ordered puzzle power pilot');pushed('LANGUAGE_MAIN_FREEZE1233');rows=[]
     for name in read(R/'LATE_ROOTS1233.json')['retained']:
         m=next(x for x in late_designs()if x['name']==name);tag=name+'_0';a=read(G/'answers'/(tag+'.json'));ct=read(G/'inputs'/(tag+'.json'))['ct'];bad=[r.copy()for r in ct];bad[0][0]=(bad[0][0]+1)%83
         good,fault=batch([dict(model=m,ct=ct,label='language_known_'+tag,sigma=a['sigma']),dict(model=m,ct=bad,label='language_fault_'+tag,sigma=a['sigma'])],30)
         assert good['status']=='SAT'and good['plaintext']==a['plaintext']and fault['status']=='UNSAT';rows.append(dict(name=name,correct=1027,fault='UNSAT'))
-    dump('LANGUAGE_CONTROLS1233',dict(utc=utc(),status='PASS',rows=rows,characters=3081));checkpoint('stage5 language-ordered full-key controls pass')
+    # Exercise branching with an unknown naming and just one unknown inner class.
+    # This is an engineering replay of a revealed admission case, never a gate.
+    import m111_1233_language_native as eng
+    original=eng.export;partial_trace=a['latent']
+    def partial_export(model,cipher,path,cap,supplied=None):
+        assert supplied is None
+        schema=original(model,cipher,path,cap);owner,ids=schema;tokens=path.read_text().split();free=ids[owner[0,0]]
+        for b,row in enumerate(partial_trace):
+            for t,v in enumerate(row):
+                j=ids[owner[b,t]]
+                if j!=free:tokens[99+j]=str(v)
+        path.write_text(' '.join(tokens)+'\n');return schema
+    eng.export=partial_export
+    try:partial=batch([dict(model=m,ct=ct,label='language_one_unknown_class')],10)[0]
+    finally:eng.export=original
+    assert partial['status']=='SAT'and partial['exact_reencryption']
+    dump('LANGUAGE_CONTROLS1233',dict(utc=utc(),status='PASS',rows=rows,characters=3081,branch_control=dict(status=partial['status'],nodes=partial['nodes'],free_inner_classes=1,naming_supplied=False,exact_reencryption=True,owner_gate_credit=0)));checkpoint('stage5 language-ordered full-key and branch controls pass')
 
 def main():
     setup();inactive();pushed('LANGUAGE_MAIN_FREEZE1233');pushed('LANGUAGE_CONTROLS1233');clock('language_power_start');spec=read(R/'LANGUAGE_MAIN_FREEZE1233.json');d=spec['model'];cases=[make_case(d,'language_pilot_'+str(j),seed)for j,seed in enumerate(spec['pilot_seeds'])];fit_cases(d,cases,900)
