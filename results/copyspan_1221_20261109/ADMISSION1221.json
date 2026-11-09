@@ -1,0 +1,1334 @@
+{
+  "admitted": [
+    "ISO_SHIFT_BUTTERFLY",
+    "ISO_SQUARE_SWAP",
+    "ISO_REFLECT_BUTTERFLY",
+    "ISO_CYCLE41_42_SWAP",
+    "ISO_CYCLE27_28_28_BUTTERFLY",
+    "ISO_TRIANGLE_SWAP",
+    "CARRY_BUTTERFLY",
+    "CARRY_SWAP"
+  ],
+  "rows": [
+    {
+      "admitted": true,
+      "counting": true,
+      "languages": {
+        "EN": {
+          "bands": [
+            [
+              27,
+              77
+            ],
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              18
+            ],
+            [
+              0,
+              25
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              6,
+              27
+            ],
+            [
+              1,
+              17
+            ],
+            [
+              11,
+              38
+            ],
+            [
+              14,
+              42
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              9,
+              34
+            ],
+            [
+              9,
+              52
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29440,
+            "path": "generated/cs1221/outputs/admission_ISO_SHIFT_BUTTERFLY_EN.json",
+            "sha256": "956ef05b33b74f5224caf76954cf63eab59676f7ef91604ef7512b3f39fd1971"
+          },
+          "joint_pass": 162,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        },
+        "FI": {
+          "bands": [
+            [
+              22,
+              76
+            ],
+            [
+              0,
+              16
+            ],
+            [
+              0,
+              18
+            ],
+            [
+              0,
+              24
+            ],
+            [
+              2,
+              18
+            ],
+            [
+              6,
+              25
+            ],
+            [
+              2,
+              17
+            ],
+            [
+              11,
+              38
+            ],
+            [
+              11,
+              40
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              8,
+              32
+            ],
+            [
+              8,
+              49
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29423,
+            "path": "generated/cs1221/outputs/admission_ISO_SHIFT_BUTTERFLY_FI.json",
+            "sha256": "cfe52328e84d9195b9dcb85b32984c4d172745142a13978e5feb15350b08672e"
+          },
+          "joint_pass": 153,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        }
+      },
+      "name": "ISO_SHIFT_BUTTERFLY",
+      "physical": {
+        "artifact": {
+          "bytes": 22465,
+          "path": "generated/cs1221/answers/witness_ISO_SHIFT_BUTTERFLY.json",
+          "sha256": "ecf0e8a80fd440e1cc61b5f3b954ffb58cc2c0624b18c4c8eadaded94cd28819"
+        },
+        "metrics": {
+          "forks": true,
+          "isomorphs": 18,
+          "labels": 83,
+          "mask": true,
+          "max_count": 22,
+          "no_doubles": true
+        },
+        "seconds": 0.07642725005280226,
+        "status": "WITNESS",
+        "steps": 9
+      },
+      "unary": {
+        "artifact": {
+          "bytes": 174,
+          "path": "generated/cs1221/outputs/unary_ISO_SHIFT_BUTTERFLY.json",
+          "sha256": "1ae0378bf4e8763d22ce81faece2dd96065f7d1a8bc3688733f4e3110a0fc3e4"
+        },
+        "clock": 0,
+        "other_clock": 1,
+        "status": "WITNESS"
+      }
+    },
+    {
+      "admitted": true,
+      "counting": true,
+      "languages": {
+        "EN": {
+          "bands": [
+            [
+              25,
+              76
+            ],
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              19
+            ],
+            [
+              0,
+              24
+            ],
+            [
+              2,
+              18
+            ],
+            [
+              5,
+              29
+            ],
+            [
+              1,
+              17
+            ],
+            [
+              11,
+              41
+            ],
+            [
+              11,
+              38
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              9,
+              32
+            ],
+            [
+              8,
+              51
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29444,
+            "path": "generated/cs1221/outputs/admission_ISO_SQUARE_SWAP_EN.json",
+            "sha256": "5dbe6ccf0d4144001cdb817f04d8bc744d80550531c4da7b2a9543ad6937c2d0"
+          },
+          "joint_pass": 143,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        },
+        "FI": {
+          "bands": [
+            [
+              27,
+              75
+            ],
+            [
+              0,
+              19
+            ],
+            [
+              0,
+              16
+            ],
+            [
+              1,
+              22
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              7,
+              25
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              10,
+              35
+            ],
+            [
+              12,
+              41
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              8,
+              32
+            ],
+            [
+              10,
+              49
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29445,
+            "path": "generated/cs1221/outputs/admission_ISO_SQUARE_SWAP_FI.json",
+            "sha256": "7c38ac4721c6f36881170e1a2d5fbab66f2638bf3cec8962c24c968ba68b2492"
+          },
+          "joint_pass": 153,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        }
+      },
+      "name": "ISO_SQUARE_SWAP",
+      "physical": {
+        "artifact": {
+          "bytes": 22475,
+          "path": "generated/cs1221/answers/witness_ISO_SQUARE_SWAP.json",
+          "sha256": "081333cf0ecb12301f306d29a4a289191914f877b361252df8c5440e7fca1aa8"
+        },
+        "metrics": {
+          "forks": true,
+          "isomorphs": 18,
+          "labels": 83,
+          "mask": true,
+          "max_count": 22,
+          "no_doubles": true
+        },
+        "seconds": 0.06133312499150634,
+        "status": "WITNESS",
+        "steps": 5
+      },
+      "unary": {
+        "artifact": {
+          "bytes": 175,
+          "path": "generated/cs1221/outputs/unary_ISO_SQUARE_SWAP.json",
+          "sha256": "9f0977d70638ec9d70c06351c1e7be200921647ac32afb167f674474aa20e7d5"
+        },
+        "clock": 0,
+        "other_clock": 1,
+        "status": "WITNESS"
+      }
+    },
+    {
+      "admitted": true,
+      "counting": true,
+      "languages": {
+        "EN": {
+          "bands": [
+            [
+              26,
+              70
+            ],
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              23
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              5,
+              22
+            ],
+            [
+              2,
+              16
+            ],
+            [
+              10,
+              36
+            ],
+            [
+              13,
+              40
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              8,
+              30
+            ],
+            [
+              9,
+              46
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29436,
+            "path": "generated/cs1221/outputs/admission_ISO_REFLECT_BUTTERFLY_EN.json",
+            "sha256": "d1ae0e8577e19996b8fc625dd34cef7564a25cc7dc9ed284357adf977a2f2506"
+          },
+          "joint_pass": 146,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        },
+        "FI": {
+          "bands": [
+            [
+              27,
+              76
+            ],
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              27
+            ],
+            [
+              2,
+              19
+            ],
+            [
+              6,
+              25
+            ],
+            [
+              2,
+              16
+            ],
+            [
+              11,
+              36
+            ],
+            [
+              14,
+              40
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              10,
+              35
+            ],
+            [
+              9,
+              48
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29456,
+            "path": "generated/cs1221/outputs/admission_ISO_REFLECT_BUTTERFLY_FI.json",
+            "sha256": "f90b345155231685bf34fc9d31044840ff212b3924442420991bd094a33c79d3"
+          },
+          "joint_pass": 145,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        }
+      },
+      "name": "ISO_REFLECT_BUTTERFLY",
+      "physical": {
+        "artifact": {
+          "bytes": 22525,
+          "path": "generated/cs1221/answers/witness_ISO_REFLECT_BUTTERFLY.json",
+          "sha256": "2d88484c8d7e18e2670a7a945ed09dc23316674d69cb14df4d34e1c0dad00a03"
+        },
+        "metrics": {
+          "forks": true,
+          "isomorphs": 18,
+          "labels": 83,
+          "mask": true,
+          "max_count": 26,
+          "no_doubles": true
+        },
+        "seconds": 0.10102445899974555,
+        "status": "WITNESS",
+        "steps": 15
+      },
+      "unary": {
+        "artifact": {
+          "bytes": 174,
+          "path": "generated/cs1221/outputs/unary_ISO_REFLECT_BUTTERFLY.json",
+          "sha256": "1ae0378bf4e8763d22ce81faece2dd96065f7d1a8bc3688733f4e3110a0fc3e4"
+        },
+        "clock": 0,
+        "other_clock": 1,
+        "status": "WITNESS"
+      }
+    },
+    {
+      "admitted": true,
+      "counting": true,
+      "languages": {
+        "EN": {
+          "bands": [
+            [
+              24,
+              77
+            ],
+            [
+              0,
+              18
+            ],
+            [
+              0,
+              15
+            ],
+            [
+              0,
+              26
+            ],
+            [
+              1,
+              17
+            ],
+            [
+              6,
+              24
+            ],
+            [
+              2,
+              17
+            ],
+            [
+              10,
+              36
+            ],
+            [
+              12,
+              42
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              7,
+              32
+            ],
+            [
+              9,
+              53
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29438,
+            "path": "generated/cs1221/outputs/admission_ISO_CYCLE41_42_SWAP_EN.json",
+            "sha256": "3cdc2e5c55f9b05dba2ed3fa4b02579b26b08bb7bfff16d6148c23b3194501a8"
+          },
+          "joint_pass": 149,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        },
+        "FI": {
+          "bands": [
+            [
+              27,
+              78
+            ],
+            [
+              0,
+              23
+            ],
+            [
+              0,
+              16
+            ],
+            [
+              1,
+              23
+            ],
+            [
+              2,
+              22
+            ],
+            [
+              6,
+              25
+            ],
+            [
+              2,
+              16
+            ],
+            [
+              9,
+              39
+            ],
+            [
+              13,
+              42
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              9,
+              33
+            ],
+            [
+              10,
+              53
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29455,
+            "path": "generated/cs1221/outputs/admission_ISO_CYCLE41_42_SWAP_FI.json",
+            "sha256": "a270c9ff8d002e917505d4e85d09e8b0e3a909494e69724450ef109a9935739c"
+          },
+          "joint_pass": 153,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        }
+      },
+      "name": "ISO_CYCLE41_42_SWAP",
+      "physical": {
+        "artifact": {
+          "bytes": 22458,
+          "path": "generated/cs1221/answers/witness_ISO_CYCLE41_42_SWAP.json",
+          "sha256": "031f1c4bd1bd39e9b89a64545888dfe5ae39d5225f6b84ed958a449b0c87830f"
+        },
+        "metrics": {
+          "forks": true,
+          "isomorphs": 18,
+          "labels": 83,
+          "mask": true,
+          "max_count": 26,
+          "no_doubles": true
+        },
+        "seconds": 0.08338591700885445,
+        "status": "WITNESS",
+        "steps": 11
+      },
+      "unary": {
+        "artifact": {
+          "bytes": 175,
+          "path": "generated/cs1221/outputs/unary_ISO_CYCLE41_42_SWAP.json",
+          "sha256": "9f0977d70638ec9d70c06351c1e7be200921647ac32afb167f674474aa20e7d5"
+        },
+        "clock": 0,
+        "other_clock": 1,
+        "status": "WITNESS"
+      }
+    },
+    {
+      "admitted": true,
+      "counting": true,
+      "languages": {
+        "EN": {
+          "bands": [
+            [
+              26,
+              73
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              24
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              5,
+              24
+            ],
+            [
+              1,
+              16
+            ],
+            [
+              11,
+              35
+            ],
+            [
+              12,
+              39
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              9,
+              35
+            ],
+            [
+              10,
+              48
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29450,
+            "path": "generated/cs1221/outputs/admission_ISO_CYCLE27_28_28_BUTTERFLY_EN.json",
+            "sha256": "f26aba38b03a5816f99c65178850d22dcb9ab904c799fb978951ddd7565305fa"
+          },
+          "joint_pass": 146,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        },
+        "FI": {
+          "bands": [
+            [
+              25,
+              77
+            ],
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              18
+            ],
+            [
+              1,
+              23
+            ],
+            [
+              2,
+              19
+            ],
+            [
+              6,
+              21
+            ],
+            [
+              2,
+              17
+            ],
+            [
+              10,
+              37
+            ],
+            [
+              12,
+              44
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              9,
+              31
+            ],
+            [
+              9,
+              51
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29424,
+            "path": "generated/cs1221/outputs/admission_ISO_CYCLE27_28_28_BUTTERFLY_FI.json",
+            "sha256": "3566aa053d2e0bd6c71fa3520beb22d2a39b258f9cb4c7dfe25d5e9f4ecdacad"
+          },
+          "joint_pass": 148,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        }
+      },
+      "name": "ISO_CYCLE27_28_28_BUTTERFLY",
+      "physical": {
+        "artifact": {
+          "bytes": 22516,
+          "path": "generated/cs1221/answers/witness_ISO_CYCLE27_28_28_BUTTERFLY.json",
+          "sha256": "f5768dbfba7438a882857118d3a3c71b2bd2548837b0a06a04b5cc707ddce814"
+        },
+        "metrics": {
+          "forks": true,
+          "isomorphs": 18,
+          "labels": 83,
+          "mask": true,
+          "max_count": 25,
+          "no_doubles": true
+        },
+        "seconds": 0.07184004201553762,
+        "status": "WITNESS",
+        "steps": 8
+      },
+      "unary": {
+        "artifact": {
+          "bytes": 174,
+          "path": "generated/cs1221/outputs/unary_ISO_CYCLE27_28_28_BUTTERFLY.json",
+          "sha256": "1ae0378bf4e8763d22ce81faece2dd96065f7d1a8bc3688733f4e3110a0fc3e4"
+        },
+        "clock": 0,
+        "other_clock": 1,
+        "status": "WITNESS"
+      }
+    },
+    {
+      "admitted": true,
+      "counting": true,
+      "languages": {
+        "EN": {
+          "bands": [
+            [
+              25,
+              83
+            ],
+            [
+              0,
+              18
+            ],
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              24
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              5,
+              25
+            ],
+            [
+              2,
+              16
+            ],
+            [
+              9,
+              39
+            ],
+            [
+              12,
+              41
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              8,
+              31
+            ],
+            [
+              7,
+              55
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29404,
+            "path": "generated/cs1221/outputs/admission_ISO_TRIANGLE_SWAP_EN.json",
+            "sha256": "0266422ea8f832645792a1b23b2da081e34c370db2a5b4d73c56bccfcec85d57"
+          },
+          "joint_pass": 157,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        },
+        "FI": {
+          "bands": [
+            [
+              27,
+              76
+            ],
+            [
+              0,
+              19
+            ],
+            [
+              0,
+              16
+            ],
+            [
+              0,
+              25
+            ],
+            [
+              2,
+              19
+            ],
+            [
+              5,
+              23
+            ],
+            [
+              1,
+              16
+            ],
+            [
+              10,
+              36
+            ],
+            [
+              13,
+              39
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              9,
+              31
+            ],
+            [
+              9,
+              46
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29427,
+            "path": "generated/cs1221/outputs/admission_ISO_TRIANGLE_SWAP_FI.json",
+            "sha256": "91072a9aaf03fc69ad04b2d2f9961e5f6876ee4b056ccb041c9a8489fc01472f"
+          },
+          "joint_pass": 150,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        }
+      },
+      "name": "ISO_TRIANGLE_SWAP",
+      "physical": {
+        "artifact": {
+          "bytes": 22483,
+          "path": "generated/cs1221/answers/witness_ISO_TRIANGLE_SWAP.json",
+          "sha256": "8fe50a96ea63d47adfd7ccebdf337d5ca1e77eb36fed26d7ba18625900099597"
+        },
+        "metrics": {
+          "forks": true,
+          "isomorphs": 18,
+          "labels": 83,
+          "mask": true,
+          "max_count": 23,
+          "no_doubles": true
+        },
+        "seconds": 0.0720930410316214,
+        "status": "WITNESS",
+        "steps": 8
+      },
+      "unary": {
+        "artifact": {
+          "bytes": 175,
+          "path": "generated/cs1221/outputs/unary_ISO_TRIANGLE_SWAP.json",
+          "sha256": "9f0977d70638ec9d70c06351c1e7be200921647ac32afb167f674474aa20e7d5"
+        },
+        "clock": 0,
+        "other_clock": 1,
+        "status": "WITNESS"
+      }
+    },
+    {
+      "admitted": true,
+      "counting": true,
+      "languages": {
+        "EN": {
+          "bands": [
+            [
+              26,
+              73
+            ],
+            [
+              0,
+              19
+            ],
+            [
+              0,
+              15
+            ],
+            [
+              0,
+              22
+            ],
+            [
+              2,
+              19
+            ],
+            [
+              5,
+              25
+            ],
+            [
+              1,
+              17
+            ],
+            [
+              9,
+              35
+            ],
+            [
+              12,
+              41
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              11,
+              32
+            ],
+            [
+              9,
+              53
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29438,
+            "path": "generated/cs1221/outputs/admission_CARRY_BUTTERFLY_EN.json",
+            "sha256": "1ade7a1d2e5cadca67c3b2e1f28226270543fd48796fc92d2ecf64ec015100db"
+          },
+          "joint_pass": 147,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        },
+        "FI": {
+          "bands": [
+            [
+              26,
+              77
+            ],
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              16
+            ],
+            [
+              0,
+              24
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              6,
+              23
+            ],
+            [
+              1,
+              18
+            ],
+            [
+              10,
+              36
+            ],
+            [
+              14,
+              45
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              10,
+              33
+            ],
+            [
+              10,
+              51
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29445,
+            "path": "generated/cs1221/outputs/admission_CARRY_BUTTERFLY_FI.json",
+            "sha256": "cfaeda4f37dc523357a43aa661f8022558ed654d2e4a098b16eb5ee65874aed9"
+          },
+          "joint_pass": 153,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        }
+      },
+      "name": "CARRY_BUTTERFLY",
+      "physical": {
+        "artifact": {
+          "bytes": 22351,
+          "path": "generated/cs1221/answers/witness_CARRY_BUTTERFLY.json",
+          "sha256": "cbf096739b461c6bc8e9fec2753fa82bb26c95fdfcc42c73a8f68b7c50097063"
+        },
+        "metrics": {
+          "forks": true,
+          "isomorphs": 18,
+          "labels": 83,
+          "mask": true,
+          "max_count": 29,
+          "no_doubles": true
+        },
+        "seconds": 0.07042891706805676,
+        "status": "WITNESS",
+        "steps": 8
+      },
+      "unary": {
+        "artifact": {
+          "bytes": 174,
+          "path": "generated/cs1221/outputs/unary_CARRY_BUTTERFLY.json",
+          "sha256": "1ae0378bf4e8763d22ce81faece2dd96065f7d1a8bc3688733f4e3110a0fc3e4"
+        },
+        "clock": 0,
+        "other_clock": 1,
+        "status": "WITNESS"
+      }
+    },
+    {
+      "admitted": true,
+      "counting": true,
+      "languages": {
+        "EN": {
+          "bands": [
+            [
+              25,
+              83
+            ],
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              18
+            ],
+            [
+              1,
+              27
+            ],
+            [
+              2,
+              19
+            ],
+            [
+              5,
+              24
+            ],
+            [
+              2,
+              18
+            ],
+            [
+              9,
+              40
+            ],
+            [
+              13,
+              43
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              10,
+              33
+            ],
+            [
+              8,
+              55
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29433,
+            "path": "generated/cs1221/outputs/admission_CARRY_SWAP_EN.json",
+            "sha256": "f0815c282cc03705fd5c1f4f5afa63865d7f1b5fb1375da83ccbace711ff6aeb"
+          },
+          "joint_pass": 149,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        },
+        "FI": {
+          "bands": [
+            [
+              27,
+              67
+            ],
+            [
+              0,
+              19
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              0,
+              22
+            ],
+            [
+              2,
+              18
+            ],
+            [
+              6,
+              24
+            ],
+            [
+              2,
+              16
+            ],
+            [
+              11,
+              34
+            ],
+            [
+              14,
+              38
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              10,
+              31
+            ],
+            [
+              9,
+              45
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "bulk": {
+            "bytes": 29425,
+            "path": "generated/cs1221/outputs/admission_CARRY_SWAP_FI.json",
+            "sha256": "8b8a1511a62d3873abb307cb7e392346137ef62500d4664c283f695a6c04b427"
+          },
+          "joint_pass": 149,
+          "mask_pass": 200,
+          "n": 200,
+          "target_misses": []
+        }
+      },
+      "name": "CARRY_SWAP",
+      "physical": {
+        "artifact": {
+          "bytes": 22323,
+          "path": "generated/cs1221/answers/witness_CARRY_SWAP.json",
+          "sha256": "0e27ea70f05c77e7cc4524c597fa4e91902b634a6916694d11f873e13d527626"
+        },
+        "metrics": {
+          "forks": true,
+          "isomorphs": 18,
+          "labels": 83,
+          "mask": true,
+          "max_count": 29,
+          "no_doubles": true
+        },
+        "seconds": 0.08937020797748119,
+        "status": "WITNESS",
+        "steps": 12
+      },
+      "unary": {
+        "artifact": {
+          "bytes": 175,
+          "path": "generated/cs1221/outputs/unary_CARRY_SWAP.json",
+          "sha256": "9f0977d70638ec9d70c06351c1e7be200921647ac32afb167f674474aa20e7d5"
+        },
+        "clock": 0,
+        "other_clock": 1,
+        "status": "WITNESS"
+      }
+    }
+  ]
+}
