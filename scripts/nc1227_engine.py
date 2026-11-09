@@ -23,7 +23,7 @@ def witness(obs,key,V):
   for g,h,c in row:
    if c not in V and pp[inv[g]]!=inv[h]:return False
  return True
-def cores(obs,kind):
+def cores(obs,kind,alphabet=83,lens_override=None):
  out=set();reason=collections.Counter()
  def add(cs,why):
   c=tuple(sorted(set(cs)))
@@ -53,7 +53,9 @@ def cores(obs,kind):
       if z!=g:
        for f in fixed:add([c,d,f],'D83_FIXED_NONINVOLUTION')
   # A supported closed cycle must divide one of the public orbit lengths.
-  lens=GROUPS[kind]
+  # Odd-prime dihedral members include reflections, whose supported cycles
+  # have length2. They must not inherit the rotation-only cycle restriction.
+  lens=([alphabet,2]if kind=='D83'else lens_override or GROUPS[kind])
   if lens:
    simple={g:v[0]for g,v in m.items()if len({h for h,c in v})==1}
    for start in simple:

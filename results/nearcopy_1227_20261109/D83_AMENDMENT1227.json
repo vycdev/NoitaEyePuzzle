@@ -1,0 +1,54 @@
+{
+  "before_fresh_D83_cases": true,
+  "correction": "Dihedral83 allows supported cycle lengths1,2,83; only the D83 necessary cycle filter changes. All prior non-D83 controls/outputs are unchanged and preserved.",
+  "failed_files": [
+    {
+      "bytes": 22394,
+      "path": "generated/nc1227/development_failed/answer_D83_P_S3_0.json",
+      "sha256": "67c3105f0b57169381bdd6d8afa57aee54b64c5efc03a07905afb68f0c53efc9"
+    },
+    {
+      "bytes": 44968,
+      "path": "generated/nc1227/development_failed/pilot_D83_P_S3_0.json",
+      "sha256": "06b20eef6d5ad75a4a7fdc0653846074388bf3b7c4e9017ff0766bf910627d31"
+    },
+    {
+      "bytes": 610,
+      "path": "generated/nc1227/development_failed/pilot_D83_initial.log",
+      "sha256": "1331d9e517aecf1d8207f232bb774aeb5550e7d15cba6e7d1dea934839b70f23"
+    }
+  ],
+  "fresh_D83_seed_range": [
+    3122718000,
+    3122718399
+  ],
+  "new_code": [
+    {
+      "bytes": 10801,
+      "path": "scripts/nc1227_engine.py",
+      "sha256": "5e879603ee87cf3ebba18b6bd5edb5f5284259f1caf6e3a7ef1575dd77f39238"
+    },
+    {
+      "bytes": 6081,
+      "path": "scripts/nc1227_pilot.py",
+      "sha256": "9b1201709376b466b8a23d6c528a04f5e7908c4b74703f5181958b94228cf0e5"
+    }
+  ],
+  "null_relabel_range": [
+    3122811000,
+    3122811199
+  ],
+  "null_seed_range": [
+    3122801000,
+    3122801199
+  ],
+  "old_code_revision": "555a18888",
+  "old_failure": "First zero-variant dihedral plant was rejected by a rotation-only supported-cycle bound. The supplied complete key replay was legal; no Eye access or D83 panel verdict had occurred.",
+  "oracle": {
+    "bytes": 3718,
+    "path": "results/nearcopy_1227_20261109/CORE_ORACLE1227.json",
+    "sha256": "4d3e3eb1bd85ac8af9f1683f026113e92a5c401332af53d3b9e64f7965148893"
+  },
+  "same_stage1_deadline": "2026-11-09T14:08:41.320909+00:00",
+  "utc": "2026-11-09T13:37:27.293321+00:00"
+}

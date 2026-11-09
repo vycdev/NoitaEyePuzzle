@@ -9,7 +9,8 @@ def run(kind):
  for pi,pool in enumerate(['P_S3','P_ALL']):
   for i in range(200):
    if i%10==0:clock('pilot:'+kind+':'+pool)
-   lang=('EN','FI')[i%2];count=[0,1,2,4][(i//2)%4];ordinal=i//8;seed=3122710000+j*1000+pi*200+i
+   lang=('EN','FI')[i%2];count=[0,1,2,4][(i//2)%4];ordinal=i//8;seed=3122710000+j*1000+pi*200+i+(7000 if kind=='D83'else 0)
+   if kind=='D83':pushed('D83_AMENDMENT1227')
    obs,a=plant(lang,seed,kind,count,pool);ip=G/f'inputs/pilot_{kind}_{pool}_{i}.json';ap=G/f'answers/pilot_{kind}_{pool}_{i}.json';write(ip,dict(obs=obs,language=lang,seed=seed));write(ap,a)
    r=solve(obs,kind,POOLS[pool],2,known=a);assert r['upper']is not None and r['upper']<=count;assert count!=0 or r['k_min']==0
    r.update(i=i,language=lang,count=count,ordinal=ordinal,seed=seed,pool=pool,planted_V=a['V'],localized_in_an_optimal_V=r['status']=='OPTIMAL'and r['k_min']==count,input=pin(ip),answer=pin(ap));write(G/f'outputs/pilot_{kind}_{pool}_{i}.json',r);rows.append(r)
