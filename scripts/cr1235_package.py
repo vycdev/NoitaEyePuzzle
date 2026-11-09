@@ -80,7 +80,18 @@ def queue(submit=False):
         dest=ROOT/'results/longjob/generated/REQUEST.json';assert not dest.exists(),'EXISTING_REQUEST_DO_NOT_OVERWRITE'
         write(dest,req);q.update(status='REQUESTED',submitted=True,request_path=str(dest.relative_to(ROOT)),request_pin=pin(dest));dump('JOBQUEUE1235',q);checkpoint('stage4 selected longjob request submitted')
 
+def recap_draft():
+    setup();clock('stage5_unsubmitted_recap_draft')
+    col=read(R/'JOBCOLLECT1235.json');power=read(R/'CAPLADDER1235.json')
+    assert col['status']=='COLLECTED'and read(R/'RESUME_TEST1235.json')['status']=='PASS'
+    calls=read(G/'inputs/recap_calls.json');cap=power.get('job_cap_seconds') or 1800
+    n=min(len(calls),int((43.5*3600-1800)//(cap+6)))
+    req=request('cribrecap_job_1235','cr1235_job.py',44,'Longer-cap completion of frozen1220capped opening puzzle calls ONLY after a separately eligible POWERED_RECAP freeze; complete paired prefix comparison, exact physical replay, capsUNKNOWN.')
+    draft=dict(utc=utc(),status='BLOCKED_BY_FROZEN_POWER_RULE'if power['status']!='POWERED_RECAP'else'UNSUBMITTED_DRAFT',request=req,calls=pin(G/'inputs/recap_calls.json'),call_list=[dict(id=j['id'],kind=j['kind'],index=j['index'],SHA256=sha(json.dumps(j,sort_keys=True,separators=(',',':')).encode()))for j in calls[:n]],cut=[j['id']for j in calls[n:]],provisional_cap_seconds=cap,total_charged_hours=(n*(cap+6)+1800)/3600,lifecycle_test=pin(R/'RESUME_TEST1235.json'),power_receipt=pin(R/'CAPLADDER1235.json'),reason='Stage4(a)requiresPOWERED_RECAP. Frozen empirical rule was not met; a tested program cannot substitute for that rule. New direction and fresh pre-frozen adequate calibration required before any actual recap request. No extra Eye call authorized by this draft.',ready_code_and_lifecycle=True,scientifically_eligible=power['status']=='POWERED_RECAP')
+    dump('REQUEST_DRAFT_RECAP1235',draft);dump('REQUEST_DRAFT_1235',draft);checkpoint('stage5 killresume tested unsubmittedrecap draft with explicit power blocker')
+
 if __name__=='__main__':
     if sys.argv[1]=='transport':transport_draft()
     elif sys.argv[1]=='recap':recap_freeze()
     elif sys.argv[1]=='queue':queue('--submit'in sys.argv)
+    elif sys.argv[1]=='recap-draft':recap_draft()
