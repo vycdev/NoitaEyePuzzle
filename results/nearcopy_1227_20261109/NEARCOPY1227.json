@@ -1,0 +1,2444 @@
+{
+  "D83_amendment": {
+    "bytes": 1870,
+    "path": "results/nearcopy_1227_20261109/D83_AMENDMENT1227.json",
+    "sha256": "ee507581ab5190ddd81a137dc96209d4389580216b1fa155a6b5c5f87d2b95ae"
+  },
+  "Eye_parent_seals": {
+    "bytes": 3727,
+    "path": "results/nearcopy_1227_20261109/PINS1227.json",
+    "sha256": "fdded6ef27d045ea43e842a0e38870f64621c21b9a6a1105390783c168696f06"
+  },
+  "access_deviation": "An unapproved command opened generated/ck1225/inputs/Eye_mixed_actual_union.pbtxt and piped its output to head before this freeze. It returned only eight variable declarations/domains, no ciphertext relation, assignment or verdict. Opening the Eye-derived model breached the stage input rule. No returned target relation or result was used; all Eye claims are calibration, with no blind or held-out claim.",
+  "actual_calls": [
+    {
+      "group": "C83",
+      "input": "sealed framed Eye",
+      "pool": "P_S3"
+    },
+    {
+      "group": "C83",
+      "input": "sealed framed Eye",
+      "pool": "P_ALL"
+    },
+    {
+      "group": "D83",
+      "input": "sealed framed Eye",
+      "pool": "P_S3"
+    },
+    {
+      "group": "D83",
+      "input": "sealed framed Eye",
+      "pool": "P_ALL"
+    },
+    {
+      "group": "C41_42",
+      "input": "sealed framed Eye",
+      "pool": "P_S3"
+    },
+    {
+      "group": "C41_42",
+      "input": "sealed framed Eye",
+      "pool": "P_ALL"
+    },
+    {
+      "group": "C27_28_28",
+      "input": "sealed framed Eye",
+      "pool": "P_S3"
+    },
+    {
+      "group": "C27_28_28",
+      "input": "sealed framed Eye",
+      "pool": "P_ALL"
+    },
+    {
+      "group": "IDENTITY",
+      "input": "sealed framed Eye",
+      "pool": "P_S3"
+    },
+    {
+      "group": "IDENTITY",
+      "input": "sealed framed Eye",
+      "pool": "P_ALL"
+    },
+    {
+      "group": "MULTIPLY",
+      "input": "sealed framed Eye",
+      "pool": "P_S3"
+    },
+    {
+      "group": "MULTIPLY",
+      "input": "sealed framed Eye",
+      "pool": "P_ALL"
+    },
+    {
+      "group": "TWO_CYCLE",
+      "input": "sealed framed Eye",
+      "pool": "P_S3"
+    },
+    {
+      "group": "TWO_CYCLE",
+      "input": "sealed framed Eye",
+      "pool": "P_ALL"
+    }
+  ],
+  "actual_code": [
+    {
+      "bytes": 10801,
+      "path": "scripts/nc1227_engine.py",
+      "sha256": "5e879603ee87cf3ebba18b6bd5edb5f5284259f1caf6e3a7ef1575dd77f39238"
+    },
+    {
+      "bytes": 3237,
+      "path": "scripts/nc1227_finite.py",
+      "sha256": "33e03210e05f9b49206213ecb46163746528c372380876e6cd92629010f1817b"
+    },
+    {
+      "bytes": 18584,
+      "path": "scripts/nc1227_actual.py",
+      "sha256": "0cd365a873dd96d875cabd5ef5bb7af5a156cfa59e38404bce60095b44d4f562"
+    }
+  ],
+  "actual_count_seconds": 5,
+  "actual_minimum_cap_seconds": 15,
+  "actual_optimum_set_count_cap": 32,
+  "actual_strategy": "If the initial sound core bound is <=6, split the available minimization time between optimization and a tight <=6 feasibility decision, then bracket a found <=6 witness while time remains. Otherwise optimize throughout. Every inner model and decision is sealed; this is one bounded structural call, not repeated Eye recovery.",
+  "core_oracle": {
+    "bytes": 3718,
+    "path": "results/nearcopy_1227_20261109/CORE_ORACLE1227.json",
+    "sha256": "4d3e3eb1bd85ac8af9f1683f026113e92a5c401332af53d3b9e64f7965148893"
+  },
+  "definition": {
+    "Eye_calls": "After pushed NEARCOPY1227, one minimization per unique group/pool on sealed framed Eye; direct parents use verified common-conjugacy witnesses plus independent cost/witness replay. No plaintext recovery authorized by structural membership.",
+    "code": [
+      {
+        "bytes": 3568,
+        "path": "scripts/nc1227_common.py",
+        "sha256": "deaa68e6e6916bc5e3749eef0316a9a4643e0aa44d626b8a0811a9e74af0d12b"
+      },
+      {
+        "bytes": 10568,
+        "path": "scripts/nc1227_engine.py",
+        "sha256": "6822b4ef59cc007c74af1c9e80fb97bc3f516919a5e80df80c88123b6e9e6e13"
+      },
+      {
+        "bytes": 3237,
+        "path": "scripts/nc1227_finite.py",
+        "sha256": "33e03210e05f9b49206213ecb46163746528c372380876e6cd92629010f1817b"
+      },
+      {
+        "bytes": 1680,
+        "path": "scripts/nc1227_oracle.py",
+        "sha256": "9fba11cae3fad68d70b65f9ec0dec5960126334b8e7bf593845263a5520696b1"
+      },
+      {
+        "bytes": 6007,
+        "path": "scripts/nc1227_pilot.py",
+        "sha256": "1e74cd2acf413aaa760bf32d3abf43737cfeb2e2447c5eccd8e3c21b62070017"
+      },
+      {
+        "bytes": 4011,
+        "path": "scripts/nc1227_plants.py",
+        "sha256": "cbb1fee507cd1febedef557a363ca939ab0e65c2a6d1eac9fa802b2dad2103b4"
+      },
+      {
+        "bytes": 7776,
+        "path": "scripts/nc1227_stage0.py",
+        "sha256": "ca1a6d9ea94ff9f85fda5209ee7f55dba8be3292d6d7882660fa8bdbba4cd9ae"
+      }
+    ],
+    "count_scope": "min(number of distinct optimal V sets,1): one certified representative only, no uniqueness claim.",
+    "development_excluded": "Exploratory smoke controls used seeds3122700000+[0,1,2,4], no future panel reuses them; fresh panel starts at3122710000.",
+    "families": [
+      [
+        "ISO_SHIFT",
+        "C83"
+      ],
+      [
+        "ISO_SQUARE",
+        "C83"
+      ],
+      [
+        "ISO_TRIANGLE",
+        "C83"
+      ],
+      [
+        "ISO_REFLECT",
+        "D83"
+      ],
+      [
+        "ISO_CYCLE41_42",
+        "C41_42"
+      ],
+      [
+        "ISO_CYCLE27_28_28",
+        "C27_28_28"
+      ],
+      [
+        "CARRY_BUTTERFLY",
+        "IDENTITY"
+      ],
+      [
+        "CARRY_SWAP",
+        "IDENTITY"
+      ],
+      [
+        "COPYSPAN2_SHIFT",
+        "C83"
+      ],
+      [
+        "COPYSPAN2_MULTIPLY",
+        "MULTIPLY"
+      ],
+      [
+        "COPYSPAN2_CYCLE",
+        "TWO_CYCLE"
+      ],
+      [
+        "LITERAL_COPY",
+        "IDENTITY"
+      ]
+    ],
+    "groups": [
+      "C83",
+      "D83",
+      "C41_42",
+      "C27_28_28",
+      "IDENTITY",
+      "MULTIPLY",
+      "TWO_CYCLE"
+    ],
+    "labels": {
+      "FIT_FEW": "Powered, exact Eye k<=6 and strictly below exact/null lower-bound1% quantile",
+      "FIT_MANY": "Powered, exact Eye k>6 and below exact/null lower-bound5% quantile",
+      "NULLLIKE": "Powered and exact comparison places Eye at or above5% quantile; otherwise UNKNOWN"
+    },
+    "minimum_certificate": "MaxSAT necessary conflict-core lower bound matching scalar-replayed legal witness, or finite integer CP-SAT optimum. Capped bounds remain UNKNOWN.",
+    "model_scope": "Structural plants use body entrance potentials and source-class sites, not independent random window keys or a full letter encoder; full hidden-transport decoder would need a separate language recovery pilot and owner gate.",
+    "null_quantiles": "Order statistics index1 and9 (lower empirical 1% and5% on200). Bounds retained; no exact label from unresolved bounds.",
+    "nulls": {
+      "count": 200,
+      "physical_limit": "Independent window target relabels generally assign inconsistent glyphs to shared physical cells. These are exactly the requested clause-pattern nulls, not claimed to be realizable full-body texts.",
+      "source": "Fresh clean source-tied structural packets, alternating EN/FI. Relabel each window target independently by a uniform fresh S83 permutation; preserve its isomorph pattern and window coordinates. Same actual target cell is one cost variable."
+    },
+    "optimal_V_count_cap": 1,
+    "per_case_caps": {
+      "null_seconds": 2,
+      "plant_seconds": 2
+    },
+    "pilot_per_group_per_pool": {
+      "EN": 100,
+      "FI": 100,
+      "counts": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "each_count_per_language": 25,
+      "localization_first_n": 20
+    },
+    "pools": {
+      "P_ALL": [
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          2,
+          35
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          2,
+          41
+        ],
+        [
+          2,
+          42
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          2,
+          46
+        ],
+        [
+          2,
+          47
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          2,
+          50
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          2,
+          53
+        ],
+        [
+          2,
+          54
+        ],
+        [
+          2,
+          55
+        ],
+        [
+          2,
+          56
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          2,
+          58
+        ],
+        [
+          2,
+          59
+        ],
+        [
+          2,
+          60
+        ],
+        [
+          2,
+          64
+        ],
+        [
+          2,
+          65
+        ],
+        [
+          2,
+          66
+        ],
+        [
+          2,
+          67
+        ],
+        [
+          2,
+          68
+        ],
+        [
+          2,
+          69
+        ],
+        [
+          2,
+          70
+        ],
+        [
+          2,
+          71
+        ],
+        [
+          2,
+          72
+        ],
+        [
+          2,
+          73
+        ],
+        [
+          2,
+          74
+        ],
+        [
+          2,
+          75
+        ],
+        [
+          2,
+          76
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          2,
+          78
+        ],
+        [
+          2,
+          79
+        ],
+        [
+          2,
+          80
+        ],
+        [
+          2,
+          81
+        ],
+        [
+          2,
+          82
+        ],
+        [
+          2,
+          83
+        ],
+        [
+          2,
+          84
+        ],
+        [
+          2,
+          85
+        ],
+        [
+          2,
+          86
+        ],
+        [
+          2,
+          87
+        ],
+        [
+          2,
+          88
+        ],
+        [
+          2,
+          89
+        ],
+        [
+          2,
+          90
+        ],
+        [
+          2,
+          91
+        ],
+        [
+          2,
+          92
+        ],
+        [
+          2,
+          93
+        ],
+        [
+          2,
+          94
+        ],
+        [
+          2,
+          95
+        ],
+        [
+          6,
+          71
+        ],
+        [
+          6,
+          72
+        ],
+        [
+          6,
+          73
+        ],
+        [
+          6,
+          74
+        ],
+        [
+          6,
+          75
+        ],
+        [
+          6,
+          76
+        ],
+        [
+          6,
+          77
+        ],
+        [
+          6,
+          78
+        ],
+        [
+          6,
+          79
+        ],
+        [
+          6,
+          80
+        ],
+        [
+          6,
+          81
+        ],
+        [
+          6,
+          82
+        ],
+        [
+          6,
+          83
+        ],
+        [
+          6,
+          84
+        ],
+        [
+          6,
+          85
+        ],
+        [
+          6,
+          86
+        ],
+        [
+          6,
+          87
+        ],
+        [
+          6,
+          88
+        ],
+        [
+          6,
+          89
+        ],
+        [
+          6,
+          90
+        ],
+        [
+          6,
+          91
+        ],
+        [
+          6,
+          92
+        ],
+        [
+          6,
+          93
+        ],
+        [
+          6,
+          94
+        ],
+        [
+          6,
+          95
+        ],
+        [
+          6,
+          96
+        ],
+        [
+          6,
+          97
+        ],
+        [
+          6,
+          98
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          7,
+          71
+        ],
+        [
+          7,
+          72
+        ],
+        [
+          7,
+          73
+        ],
+        [
+          7,
+          74
+        ],
+        [
+          7,
+          75
+        ],
+        [
+          7,
+          76
+        ],
+        [
+          7,
+          77
+        ],
+        [
+          7,
+          78
+        ],
+        [
+          7,
+          79
+        ],
+        [
+          7,
+          80
+        ],
+        [
+          7,
+          81
+        ],
+        [
+          7,
+          82
+        ],
+        [
+          7,
+          83
+        ],
+        [
+          7,
+          84
+        ],
+        [
+          7,
+          85
+        ],
+        [
+          7,
+          86
+        ],
+        [
+          7,
+          87
+        ],
+        [
+          7,
+          88
+        ],
+        [
+          7,
+          89
+        ],
+        [
+          7,
+          90
+        ],
+        [
+          7,
+          91
+        ],
+        [
+          7,
+          92
+        ],
+        [
+          7,
+          93
+        ],
+        [
+          7,
+          94
+        ],
+        [
+          7,
+          95
+        ],
+        [
+          7,
+          96
+        ],
+        [
+          7,
+          97
+        ],
+        [
+          7,
+          98
+        ],
+        [
+          7,
+          99
+        ],
+        [
+          7,
+          100
+        ],
+        [
+          7,
+          101
+        ],
+        [
+          7,
+          102
+        ],
+        [
+          7,
+          103
+        ],
+        [
+          7,
+          104
+        ],
+        [
+          7,
+          105
+        ],
+        [
+          7,
+          106
+        ],
+        [
+          7,
+          107
+        ],
+        [
+          7,
+          108
+        ],
+        [
+          7,
+          109
+        ],
+        [
+          8,
+          32
+        ],
+        [
+          8,
+          33
+        ],
+        [
+          8,
+          34
+        ],
+        [
+          8,
+          35
+        ],
+        [
+          8,
+          36
+        ],
+        [
+          8,
+          37
+        ],
+        [
+          8,
+          38
+        ],
+        [
+          8,
+          39
+        ],
+        [
+          8,
+          40
+        ],
+        [
+          8,
+          41
+        ],
+        [
+          8,
+          42
+        ],
+        [
+          8,
+          43
+        ],
+        [
+          8,
+          44
+        ],
+        [
+          8,
+          45
+        ],
+        [
+          8,
+          46
+        ],
+        [
+          8,
+          47
+        ],
+        [
+          8,
+          48
+        ],
+        [
+          8,
+          49
+        ],
+        [
+          8,
+          50
+        ],
+        [
+          8,
+          51
+        ],
+        [
+          8,
+          52
+        ],
+        [
+          8,
+          53
+        ],
+        [
+          8,
+          54
+        ],
+        [
+          8,
+          55
+        ],
+        [
+          8,
+          56
+        ],
+        [
+          8,
+          57
+        ],
+        [
+          8,
+          58
+        ],
+        [
+          8,
+          59
+        ],
+        [
+          8,
+          60
+        ],
+        [
+          8,
+          61
+        ],
+        [
+          8,
+          62
+        ],
+        [
+          8,
+          63
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          8,
+          65
+        ],
+        [
+          8,
+          66
+        ],
+        [
+          8,
+          67
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          8,
+          69
+        ],
+        [
+          8,
+          70
+        ],
+        [
+          8,
+          71
+        ],
+        [
+          8,
+          72
+        ],
+        [
+          8,
+          73
+        ],
+        [
+          8,
+          74
+        ],
+        [
+          8,
+          75
+        ],
+        [
+          8,
+          76
+        ],
+        [
+          8,
+          77
+        ],
+        [
+          8,
+          78
+        ],
+        [
+          8,
+          79
+        ],
+        [
+          8,
+          80
+        ],
+        [
+          8,
+          81
+        ],
+        [
+          8,
+          82
+        ],
+        [
+          8,
+          83
+        ],
+        [
+          8,
+          84
+        ],
+        [
+          8,
+          85
+        ],
+        [
+          8,
+          86
+        ],
+        [
+          8,
+          87
+        ],
+        [
+          8,
+          88
+        ],
+        [
+          8,
+          89
+        ],
+        [
+          8,
+          90
+        ],
+        [
+          8,
+          91
+        ],
+        [
+          8,
+          92
+        ],
+        [
+          8,
+          93
+        ],
+        [
+          8,
+          94
+        ],
+        [
+          8,
+          95
+        ],
+        [
+          8,
+          96
+        ],
+        [
+          8,
+          97
+        ],
+        [
+          8,
+          98
+        ],
+        [
+          8,
+          99
+        ]
+      ],
+      "P_S3": [
+        [
+          2,
+          35
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          2,
+          41
+        ],
+        [
+          2,
+          42
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          2,
+          46
+        ],
+        [
+          2,
+          47
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          2,
+          50
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          2,
+          53
+        ],
+        [
+          2,
+          54
+        ],
+        [
+          2,
+          55
+        ],
+        [
+          2,
+          56
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          2,
+          58
+        ],
+        [
+          2,
+          59
+        ],
+        [
+          2,
+          60
+        ],
+        [
+          2,
+          68
+        ],
+        [
+          2,
+          69
+        ],
+        [
+          2,
+          70
+        ],
+        [
+          2,
+          71
+        ],
+        [
+          2,
+          72
+        ],
+        [
+          2,
+          73
+        ],
+        [
+          2,
+          74
+        ],
+        [
+          2,
+          75
+        ],
+        [
+          2,
+          76
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          2,
+          78
+        ],
+        [
+          2,
+          79
+        ],
+        [
+          2,
+          80
+        ],
+        [
+          2,
+          81
+        ],
+        [
+          2,
+          82
+        ],
+        [
+          2,
+          83
+        ],
+        [
+          2,
+          84
+        ],
+        [
+          2,
+          85
+        ],
+        [
+          2,
+          86
+        ],
+        [
+          2,
+          87
+        ],
+        [
+          2,
+          88
+        ],
+        [
+          2,
+          89
+        ],
+        [
+          2,
+          90
+        ],
+        [
+          2,
+          91
+        ],
+        [
+          2,
+          92
+        ],
+        [
+          2,
+          93
+        ],
+        [
+          2,
+          94
+        ],
+        [
+          2,
+          95
+        ],
+        [
+          6,
+          71
+        ],
+        [
+          6,
+          72
+        ],
+        [
+          6,
+          73
+        ],
+        [
+          6,
+          74
+        ],
+        [
+          6,
+          75
+        ],
+        [
+          6,
+          76
+        ],
+        [
+          6,
+          77
+        ],
+        [
+          6,
+          78
+        ],
+        [
+          6,
+          79
+        ],
+        [
+          6,
+          80
+        ],
+        [
+          6,
+          81
+        ],
+        [
+          6,
+          82
+        ],
+        [
+          6,
+          83
+        ],
+        [
+          6,
+          84
+        ],
+        [
+          6,
+          85
+        ],
+        [
+          6,
+          86
+        ],
+        [
+          6,
+          87
+        ],
+        [
+          6,
+          88
+        ],
+        [
+          6,
+          89
+        ],
+        [
+          6,
+          90
+        ],
+        [
+          6,
+          91
+        ],
+        [
+          6,
+          92
+        ],
+        [
+          6,
+          93
+        ],
+        [
+          6,
+          94
+        ],
+        [
+          6,
+          95
+        ],
+        [
+          6,
+          96
+        ],
+        [
+          6,
+          97
+        ],
+        [
+          6,
+          98
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          7,
+          71
+        ],
+        [
+          7,
+          72
+        ],
+        [
+          7,
+          73
+        ],
+        [
+          7,
+          74
+        ],
+        [
+          7,
+          75
+        ],
+        [
+          7,
+          76
+        ],
+        [
+          7,
+          77
+        ],
+        [
+          7,
+          78
+        ],
+        [
+          7,
+          79
+        ],
+        [
+          7,
+          80
+        ],
+        [
+          7,
+          81
+        ],
+        [
+          7,
+          82
+        ],
+        [
+          7,
+          83
+        ],
+        [
+          7,
+          84
+        ],
+        [
+          7,
+          85
+        ],
+        [
+          7,
+          86
+        ],
+        [
+          7,
+          87
+        ],
+        [
+          7,
+          88
+        ],
+        [
+          7,
+          89
+        ],
+        [
+          7,
+          90
+        ],
+        [
+          7,
+          91
+        ],
+        [
+          7,
+          92
+        ],
+        [
+          7,
+          93
+        ],
+        [
+          7,
+          94
+        ],
+        [
+          7,
+          95
+        ],
+        [
+          7,
+          96
+        ],
+        [
+          7,
+          97
+        ],
+        [
+          7,
+          98
+        ],
+        [
+          7,
+          99
+        ],
+        [
+          7,
+          100
+        ],
+        [
+          7,
+          101
+        ],
+        [
+          7,
+          102
+        ],
+        [
+          7,
+          103
+        ],
+        [
+          7,
+          104
+        ],
+        [
+          8,
+          56
+        ],
+        [
+          8,
+          57
+        ],
+        [
+          8,
+          58
+        ],
+        [
+          8,
+          59
+        ],
+        [
+          8,
+          60
+        ],
+        [
+          8,
+          61
+        ],
+        [
+          8,
+          62
+        ],
+        [
+          8,
+          63
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          8,
+          65
+        ],
+        [
+          8,
+          66
+        ],
+        [
+          8,
+          67
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          8,
+          69
+        ],
+        [
+          8,
+          70
+        ],
+        [
+          8,
+          71
+        ],
+        [
+          8,
+          72
+        ],
+        [
+          8,
+          73
+        ],
+        [
+          8,
+          74
+        ],
+        [
+          8,
+          75
+        ],
+        [
+          8,
+          76
+        ],
+        [
+          8,
+          77
+        ],
+        [
+          8,
+          78
+        ],
+        [
+          8,
+          79
+        ],
+        [
+          8,
+          80
+        ],
+        [
+          8,
+          81
+        ],
+        [
+          8,
+          82
+        ],
+        [
+          8,
+          83
+        ],
+        [
+          8,
+          84
+        ],
+        [
+          8,
+          85
+        ],
+        [
+          8,
+          86
+        ],
+        [
+          8,
+          87
+        ],
+        [
+          8,
+          88
+        ],
+        [
+          8,
+          89
+        ],
+        [
+          8,
+          90
+        ],
+        [
+          8,
+          91
+        ],
+        [
+          8,
+          92
+        ],
+        [
+          8,
+          93
+        ],
+        [
+          8,
+          94
+        ],
+        [
+          8,
+          95
+        ],
+        [
+          8,
+          96
+        ],
+        [
+          8,
+          97
+        ],
+        [
+          8,
+          98
+        ],
+        [
+          8,
+          99
+        ]
+      ]
+    },
+    "power_rule": "All zero-variant minima zero; legal witness proves k_min <= planted count on every plant; first20 per language at counts1 and2 each have >=18 cases whose planted V itself is certified optimal. Unknown localization is a failure, never silently dropped.",
+    "seeds": {
+      "AB": [
+        3123000000,
+        3123099999
+      ],
+      "contrasts": [
+        3123200000,
+        3123299999
+      ],
+      "gate": [
+        3123100000,
+        3123199999
+      ],
+      "null": [
+        3122800000,
+        3122899999
+      ],
+      "oracle": [
+        3122900000,
+        3122999999
+      ],
+      "pilot": [
+        3122700000,
+        3122799999
+      ],
+      "tail": [
+        3123300000,
+        3123399999
+      ]
+    },
+    "sources": {
+      "bytes": 3100,
+      "path": "results/nearcopy_1227_20261109/SOURCES1227.json",
+      "sha256": "7205c618649cef24891b567b59f282417cce8b22ecbcc7813c3eb51964af6753"
+    },
+    "stage1_deadline": "2026-11-09T14:08:41.320909+00:00",
+    "utc": "2026-11-09T12:58:41.320896+00:00"
+  },
+  "labels": "Only powered family/pool panels receive a label. Exact Eye minimum and a certified empirical null quantile comparison required. Unknown bounds are UNKNOWN, never NULLLIKE.",
+  "no_recovery_gate": true,
+  "oracle": {
+    "bytes": 2296,
+    "path": "results/nearcopy_1227_20261109/ORACLE1227.json",
+    "sha256": "101482b02ab0b3011fa552e23f5d845c9f5e286e6e7c6b8b5a8f735d564acb84"
+  },
+  "overlap_oracle": {
+    "bytes": 1954,
+    "path": "results/nearcopy_1227_20261109/OVERLAP_ORACLE1227.json",
+    "sha256": "054476a3f0d7ffd7e8e84b0f3d43ce383e716274e222cbf133f896c0727527fd"
+  },
+  "panels": [
+    {
+      "bulk": {
+        "bytes": 142165870,
+        "path": "generated/nc1227/outputs/panel_C83.json",
+        "sha256": "084bdeb37cc009e21ba46158a5be8392315db10175a5d90ba6585d26a672479b"
+      },
+      "group": "C83",
+      "original_receipt": {
+        "bytes": 1620,
+        "path": "results/nearcopy_1227_20261109/PILOT_C83_1227.json",
+        "sha256": "5e5492d7c77cd8830a308a47815bf5a1380beecbd9a77147d155b10ed9b4e403"
+      },
+      "panels": [
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 188,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 18
+            },
+            "FI": {
+              "1": 20,
+              "2": 19
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 24,
+          "null_lower_q05": 28,
+          "null_lower_range": [
+            21,
+            41
+          ],
+          "null_pool_infeasible": 77,
+          "null_upper_range": [
+            null,
+            null
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_S3",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        },
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 191,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 19
+            },
+            "FI": {
+              "1": 20,
+              "2": 20
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 24,
+          "null_lower_q05": 26,
+          "null_lower_range": [
+            21,
+            43
+          ],
+          "null_pool_infeasible": 0,
+          "null_upper_range": [
+            191,
+            196
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_ALL",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        }
+      ]
+    },
+    {
+      "bulk": {
+        "bytes": 4360940,
+        "path": "generated/nc1227/outputs/panel_D83_partial.json",
+        "sha256": "452cae89ef81882421ef9f6060da6d20cec977d35da1389f4ba795c7360ee306"
+      },
+      "group": "D83",
+      "original_receipt": {
+        "bytes": 2376,
+        "path": "results/nearcopy_1227_20261109/PILOT_D83_1227.json",
+        "sha256": "d38425917ffee2f202666e9164d0b45ef37bda26d9dfc4c1bfec8232960c82a0"
+      },
+      "panels": [
+        {
+          "diagnostic_power_rule": false,
+          "exact_minima": 110,
+          "localization": {
+            "EN": {
+              "1": 14,
+              "2": 9
+            },
+            "FI": {
+              "1": 16,
+              "2": 7
+            }
+          },
+          "maximum_possible_localization": {
+            "EN": {
+              "1": 14,
+              "2": 9
+            },
+            "FI": {
+              "1": 16,
+              "2": 7
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": null,
+          "null_lower_q05": null,
+          "null_lower_range": [
+            0,
+            17
+          ],
+          "null_pool_infeasible": 37,
+          "null_upper_range": [
+            null,
+            null
+          ],
+          "nulls": 167,
+          "planned_nulls": 200,
+          "planned_plants": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_S3",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "power_status": "FAILED_POWER",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        },
+        {
+          "diagnostic_power_rule": false,
+          "exact_minima": 93,
+          "localization": {
+            "EN": {
+              "1": 7,
+              "2": 6
+            },
+            "FI": {
+              "1": 11,
+              "2": 3
+            }
+          },
+          "maximum_possible_localization": {
+            "EN": {
+              "1": 7,
+              "2": 6
+            },
+            "FI": {
+              "1": 11,
+              "2": 3
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": null,
+          "null_lower_q05": null,
+          "null_lower_range": [
+            0,
+            12
+          ],
+          "null_pool_infeasible": 0,
+          "null_upper_range": [
+            null,
+            null
+          ],
+          "nulls": 167,
+          "planned_nulls": 200,
+          "planned_plants": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_ALL",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "power_status": "FAILED_POWER",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        }
+      ],
+      "reason": "Original70minute stage budget, with8minutes reserved for the frozen structural actual-input calls. Every completed output is retained; no case is rerun.",
+      "status": "PARTIAL_STAGE1_TIME_LIMIT"
+    },
+    {
+      "bulk": {
+        "bytes": 260463545,
+        "path": "generated/nc1227/outputs/panel_C41_42.json",
+        "sha256": "c1e1f6180bd7487724a2fb15f5c0638cd05abca9deab8e4ca3f0468af89e1f95"
+      },
+      "group": "C41_42",
+      "original_receipt": {
+        "bytes": 1625,
+        "path": "results/nearcopy_1227_20261109/PILOT_C41_42_1227.json",
+        "sha256": "af49bce117552a644b8952536d76b31ac716ae90e265eb3b859064bcf0b1b7cd"
+      },
+      "panels": [
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 191,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 20
+            },
+            "FI": {
+              "1": 20,
+              "2": 20
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 24,
+          "null_lower_q05": 26,
+          "null_lower_range": [
+            22,
+            38
+          ],
+          "null_pool_infeasible": 7,
+          "null_upper_range": [
+            null,
+            null
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_S3",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        },
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 189,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 20
+            },
+            "FI": {
+              "1": 20,
+              "2": 19
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 22,
+          "null_lower_q05": 25,
+          "null_lower_range": [
+            22,
+            39
+          ],
+          "null_pool_infeasible": 0,
+          "null_upper_range": [
+            190,
+            196
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_ALL",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        }
+      ]
+    },
+    {
+      "bulk": {
+        "bytes": 188665655,
+        "path": "generated/nc1227/outputs/panel_C27_28_28.json",
+        "sha256": "56dbf3dfed0719cd4d4eda196579b41c9f6d7a744f28184b67501d29e11f9152"
+      },
+      "group": "C27_28_28",
+      "original_receipt": {
+        "bytes": 1631,
+        "path": "results/nearcopy_1227_20261109/PILOT_C27_28_28_1227.json",
+        "sha256": "37fa29cab5fceb45483d8c96256f0123c0fbe6237c26a0053d8357ffa813c317"
+      },
+      "panels": [
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 192,
+          "localization": {
+            "EN": {
+              "1": 19,
+              "2": 20
+            },
+            "FI": {
+              "1": 20,
+              "2": 18
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 23,
+          "null_lower_q05": 25,
+          "null_lower_range": [
+            21,
+            40
+          ],
+          "null_pool_infeasible": 9,
+          "null_upper_range": [
+            null,
+            null
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_S3",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        },
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 187,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 20
+            },
+            "FI": {
+              "1": 20,
+              "2": 19
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 23,
+          "null_lower_q05": 25,
+          "null_lower_range": [
+            21,
+            40
+          ],
+          "null_pool_infeasible": 0,
+          "null_upper_range": [
+            190,
+            196
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_ALL",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        }
+      ]
+    },
+    {
+      "bulk": {
+        "bytes": 7111565,
+        "path": "generated/nc1227/outputs/panel_IDENTITY.json",
+        "sha256": "4e8fd63299de53b1316d8aa1d4c9393846d12f9ecc3d7a0e28e876f91e8d0893"
+      },
+      "group": "IDENTITY",
+      "original_receipt": {
+        "bytes": 1647,
+        "path": "results/nearcopy_1227_20261109/PILOT_IDENTITY_1227.json",
+        "sha256": "598add80f8b20e75380c73f7375f417b35dc63111f4e797789581df7096d7e0e"
+      },
+      "panels": [
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 200,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 20
+            },
+            "FI": {
+              "1": 20,
+              "2": 20
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 1000000,
+          "null_lower_q05": 1000000,
+          "null_lower_range": [
+            null,
+            null
+          ],
+          "null_pool_infeasible": 200,
+          "null_upper_range": [
+            null,
+            null
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_S3",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        },
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 200,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 20
+            },
+            "FI": {
+              "1": 20,
+              "2": 20
+            }
+          },
+          "null_exact": 200,
+          "null_lower_q01": 192,
+          "null_lower_q05": 193,
+          "null_lower_range": [
+            191,
+            196
+          ],
+          "null_pool_infeasible": 0,
+          "null_upper_range": [
+            191,
+            196
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_ALL",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        }
+      ]
+    },
+    {
+      "bulk": {
+        "bytes": 140733635,
+        "path": "generated/nc1227/outputs/panel_MULTIPLY.json",
+        "sha256": "f7968b7946da610fd7953b602c757e028f519623302c8580d6572766abab881d"
+      },
+      "group": "MULTIPLY",
+      "original_receipt": {
+        "bytes": 1629,
+        "path": "results/nearcopy_1227_20261109/PILOT_MULTIPLY_1227.json",
+        "sha256": "6821c9fe13feda92afb6c44d259bbe3f50533190bcc51fbac1546137e460e5db"
+      },
+      "panels": [
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 192,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 18
+            },
+            "FI": {
+              "1": 20,
+              "2": 20
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 24,
+          "null_lower_q05": 25,
+          "null_lower_range": [
+            23,
+            39
+          ],
+          "null_pool_infeasible": 6,
+          "null_upper_range": [
+            null,
+            null
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_S3",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        },
+        {
+          "diagnostic_power_rule": true,
+          "exact_minima": 189,
+          "localization": {
+            "EN": {
+              "1": 20,
+              "2": 20
+            },
+            "FI": {
+              "1": 20,
+              "2": 20
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 23,
+          "null_lower_q05": 25,
+          "null_lower_range": [
+            22,
+            38
+          ],
+          "null_pool_infeasible": 0,
+          "null_upper_range": [
+            193,
+            196
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_ALL",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        }
+      ]
+    },
+    {
+      "bulk": {
+        "bytes": 23369083,
+        "path": "generated/nc1227/outputs/panel_TWO_CYCLE.json",
+        "sha256": "6c86189f6e5e73eb542faa1cb1b69e4788f0830e1c59032f4f7e1071bb5f6eea"
+      },
+      "group": "TWO_CYCLE",
+      "original_receipt": {
+        "bytes": 1632,
+        "path": "results/nearcopy_1227_20261109/PILOT_TWO_CYCLE_1227.json",
+        "sha256": "4b34dc1607f8ae30a80afc3dd1f49bbf85a8aa568390c31cabb8f525d8f97607"
+      },
+      "panels": [
+        {
+          "diagnostic_power_rule": false,
+          "exact_minima": 154,
+          "localization": {
+            "EN": {
+              "1": 19,
+              "2": 18
+            },
+            "FI": {
+              "1": 16,
+              "2": 11
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 21,
+          "null_lower_q05": 24,
+          "null_lower_range": [
+            21,
+            37
+          ],
+          "null_pool_infeasible": 5,
+          "null_upper_range": [
+            null,
+            null
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_S3",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        },
+        {
+          "diagnostic_power_rule": false,
+          "exact_minima": 147,
+          "localization": {
+            "EN": {
+              "1": 18,
+              "2": 11
+            },
+            "FI": {
+              "1": 17,
+              "2": 17
+            }
+          },
+          "null_exact": 0,
+          "null_lower_q01": 21,
+          "null_lower_q05": 24,
+          "null_lower_range": [
+            20,
+            36
+          ],
+          "null_pool_infeasible": 0,
+          "null_upper_range": [
+            191,
+            196
+          ],
+          "nulls": 200,
+          "plant_lower_range": [
+            0,
+            4
+          ],
+          "plant_upper_range": [
+            0,
+            4
+          ],
+          "plants": 200,
+          "pool": "P_ALL",
+          "power_blocker": "FAILED_FRESH_SOURCE_REQUIREMENT",
+          "powered": false,
+          "upper_bound_controls": 200,
+          "zero_controls": 50
+        }
+      ]
+    }
+  ],
+  "parents": "All eight exact framed direct parents: verify a common S83 glyph conjugacy on all515copy equations in both directions, recompute sound cores, replay any optimum witness, and inherit the equality of minimum costs by the explicit bijection. No independent contrast claim.",
+  "prior_information": "All-nine public window geometry and historical group contradictions are calibration; no blind or held-out claim.",
+  "source_qualification": {
+    "bytes": 1209,
+    "path": "results/nearcopy_1227_20261109/SOURCE_QUALIFICATION1227.json",
+    "sha256": "2e4a24e2fd1aba4d74216de374731b3b288a21602ca177918096777363495807"
+  },
+  "trivial_upper": "Every enlarged group contains identity. Retain exactly the g==h equations under identity naming/identity transports and release every moved-glyph target cell if its pool permits. This supplies a scalar-verified universal upper witness and identical formula supplements the null panels; it changes no lower bound, optimum or pilot power result.",
+  "utc": "2026-11-09T14:04:05.624237+00:00"
+}

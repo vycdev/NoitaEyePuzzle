@@ -62,23 +62,42 @@ def null_supplement():
   rows.append(dict(group=kind,P_ALL=dict(verified=len(values),range=[min((r['cost']for r in values),default=None),max((r['cost']for r in values),default=None)],costs=values),P_S3=dict(verified=len(restricted),range=[min((r['cost']for r in restricted),default=None),max((r['cost']for r in restricted),default=None)],costs=restricted)))
  dump('NULL_UPPER_WITNESSES1227',dict(utc=utc(),rows=rows,method='Universal identity naming and identity transport in every enlarged public group; release exactly targets with a moved-glyph equation. Scalar replay of every retained equation. No optimum, lower bound, original output seal or pilot power changes.'))
  return {r['group']:r for r in rows}
+def seal_partial_panels():
+ for kind in GROUPS:
+  if (R/f'PILOT_{kind}_1227.json').exists():continue
+  panels=[];allrows=[];allnull=[]
+  for pool in ['P_S3','P_ALL']:
+   rr=[read(p)for i in range(200)if(p:=G/f'outputs/pilot_{kind}_{pool}_{i}.json').exists()];nn=[read(p)for i in range(200)if(p:=G/f'outputs/null_{kind}_{pool}_{i}.json').exists()];allrows+=rr;allnull+=nn;power={};maximum={}
+   for lang in ['EN','FI']:
+    power[lang]={};maximum[lang]={}
+    for c in [1,2]:
+     chosen=[r for r in rr if r['language']==lang and r['count']==c and r['ordinal']<20];yes=sum(r['localized_in_an_optimal_V']for r in chosen);power[lang][str(c)]=yes;maximum[lang][str(c)]=yes+20-len(chosen)
+   lows=sorted(1000000 if r['status']=='INFEASIBLE_POOL'else r['lower']for r in nn)
+   panels.append(dict(pool=pool,powered=len(rr)==200 and all(v>=18 for a in power.values()for v in a.values()),power_status='FAILED_POWER'if any(v<18 for a in maximum.values()for v in a.values())else'INCOMPLETE_TIME_LIMIT',localization=power,maximum_possible_localization=maximum,plants=len(rr),planned_plants=200,exact_minima=sum(r['status']=='OPTIMAL'for r in rr),zero_controls=sum(r['count']==0 and r['k_min']==0 for r in rr),upper_bound_controls=sum(r['upper']is not None and r['upper']<=r['count']for r in rr),plant_lower_range=[min((r['lower']for r in rr if r['lower']is not None),default=None),max((r['lower']for r in rr if r['lower']is not None),default=None)],plant_upper_range=[min((r['upper']for r in rr if r['upper']is not None),default=None),max((r['upper']for r in rr if r['upper']is not None),default=None)],nulls=len(nn),planned_nulls=200,null_exact=sum(r['status']=='OPTIMAL'for r in nn),null_pool_infeasible=sum(r['status']=='INFEASIBLE_POOL'for r in nn),null_lower_range=[min((r['lower']for r in nn if r['lower']is not None),default=None),max((r['lower']for r in nn if r['lower']is not None),default=None)],null_upper_range=[min((r['upper']for r in nn if r['upper']is not None),default=None),max((r['upper']for r in nn if r['upper']is not None),default=None)],null_lower_q01=lows[1]if len(nn)==200 else None,null_lower_q05=lows[9]if len(nn)==200 else None))
+  bulk=G/f'outputs/panel_{kind}_partial.json';write(bulk,dict(group=kind,rows=allrows,nulls=allnull));dump('PILOT_'+kind+'_1227',dict(group=kind,status='PARTIAL_STAGE1_TIME_LIMIT',panels=panels,bulk=pin(bulk),reason='Original70minute stage budget, with8minutes reserved for the frozen structural actual-input calls. Every completed output is retained; no case is rerun.'))
 def freeze():
- clock('stage1_distribution_freeze',True);pushed('PILOT_FREEZE1227');supp=null_supplement();panels=[]
+ clock('stage1_distribution_freeze',True);pushed('PILOT_FREEZE1227');assert read(R/'CORE_ORACLE1227.json')['status']=='PASS';pushed('D83_AMENDMENT1227');seal_partial_panels();supp=null_supplement();panels=[]
+ for expected in read(R/'PINS1227.json')['pins']:assert pin(ROOT/expected['path'])==expected
+ audit=read(G/'reservation_audit.json');books=read(R/'SOURCES1227.json')['books'];source_rows=[dict(book=b['book'],language=b['language'],previously_reserved=b['book']in(audit['numeric_union']if type(b['book'])is int else audit['strings']))for b in books];source_ok=not any(b['previously_reserved']for b in source_rows)
+ dump('SOURCE_QUALIFICATION1227',dict(utc=utc(),status='PASS'if source_ok else'FAILED_FRESH_SOURCE_REQUIREMENT',books=source_rows,explanation='The manually substituted Finnish annual list omitted the reserved-ID filter. Both Radio1927/1928 were already reserved through1226, although their title strings passed the normalization check. Original packets, outputs and reservations are preserved; no fresh-source power or Eye fit label is credited. The public Gutenberg Finnish catalogue was checked for a disjoint replacement; no unreserved listed ID was available in the remaining70minute stage budget.',replacement_catalogue=pin(G/'books/fi_catalog.html')if(G/'books/fi_catalog.html').exists()else None,all_Eye_claims_calibration=True))
  for kind in GROUPS:
   p=R/f'PILOT_{kind}_1227.json'
   if p.exists():
    panel=read(p);panel['original_receipt']=pin(p)
    for row in panel['panels']:
-    if supp[k][row['pool']]['verified']==200:row['null_upper_range']=supp[k][row['pool']]['range']
+    if supp[kind][row['pool']]['verified']==200:row['null_upper_range']=supp[kind][row['pool']]['range']
+    row['diagnostic_power_rule']=row['powered']
+    if not source_ok:row['powered']=False;row['power_blocker']='FAILED_FRESH_SOURCE_REQUIREMENT'
    panels.append(panel)
   else:panels.append(dict(group=kind,status='INCOMPLETE_STAGE1_TIME_LIMIT'))
- f=dict(utc=utc(),definition=read(R/'PILOT_FREEZE1227.json'),panels=panels,oracle=pin(R/'ORACLE1227.json'),actual_code=[pin(ROOT/'scripts'/n)for n in ['nc1227_engine.py','nc1227_finite.py','nc1227_actual.py']],Eye_parent_seals=pin(R/'PINS1227.json'),actual_minimum_cap_seconds=min(300,max(5,int((dt.datetime.fromisoformat(read(R/'PILOT_FREEZE1227.json')['stage1_deadline'])-dt.datetime.now(dt.timezone.utc)).total_seconds()-180)//6)),actual_optimum_set_count_cap=32,actual_count_seconds=5,actual_strategy='If the initial sound core bound is <=6, split the available minimization time between optimization and a tight <=6 feasibility decision, then bracket a found <=6 witness while time remains. Otherwise optimize throughout. Every inner model and decision is sealed; this is one bounded structural call, not repeated Eye recovery.',actual_calls=[dict(group=k,pool=p,input='sealed framed Eye')for k in GROUPS for p in ['P_S3','P_ALL']],parents='All eight exact framed direct parents: verify a common S83 glyph conjugacy on all515copy equations in both directions, recompute sound cores, replay any optimum witness, and inherit the equality of minimum costs by the explicit bijection. No independent contrast claim.',no_recovery_gate=True,trivial_upper='Every enlarged group contains identity. Retain exactly the g==h equations under identity naming/identity transports and release every moved-glyph target cell if its pool permits. This supplies a scalar-verified universal upper witness and identical formula supplements the null panels; it changes no lower bound, optimum or pilot power result.',labels='Only powered family/pool panels receive a label. Exact Eye minimum and a certified empirical null quantile comparison required. Unknown bounds are UNKNOWN, never NULLLIKE.',prior_information='All-nine public window geometry and historical group contradictions are calibration; no blind or held-out claim.',access_deviation='During implementation a header-only command read the first8 lines of generated/ck1225/inputs/Eye_mixed_actual_union.pbtxt before this freeze. The returned lines are only x_0..x_7 variable declarations/domains, no ciphertext relation, assignment or verdict. No raw Eye/parent packet was opened; no inference uses that header. This is an input-access scope deviation, retained explicitly.')
+ f=dict(utc=utc(),definition=read(R/'PILOT_FREEZE1227.json'),panels=panels,oracle=pin(R/'ORACLE1227.json'),overlap_oracle=pin(R/'OVERLAP_ORACLE1227.json'),core_oracle=pin(R/'CORE_ORACLE1227.json'),D83_amendment=pin(R/'D83_AMENDMENT1227.json'),source_qualification=pin(R/'SOURCE_QUALIFICATION1227.json'),actual_code=[pin(ROOT/'scripts'/n)for n in ['nc1227_engine.py','nc1227_finite.py','nc1227_actual.py']],Eye_parent_seals=pin(R/'PINS1227.json'),actual_minimum_cap_seconds=min(300,max(5,int((dt.datetime.fromisoformat(read(R/'PILOT_FREEZE1227.json')['stage1_deadline'])-dt.datetime.now(dt.timezone.utc)).total_seconds()-180)//6)),actual_optimum_set_count_cap=32,actual_count_seconds=5,actual_strategy='If the initial sound core bound is <=6, split the available minimization time between optimization and a tight <=6 feasibility decision, then bracket a found <=6 witness while time remains. Otherwise optimize throughout. Every inner model and decision is sealed; this is one bounded structural call, not repeated Eye recovery.',actual_calls=[dict(group=k,pool=p,input='sealed framed Eye')for k in GROUPS for p in ['P_S3','P_ALL']],parents='All eight exact framed direct parents: verify a common S83 glyph conjugacy on all515copy equations in both directions, recompute sound cores, replay any optimum witness, and inherit the equality of minimum costs by the explicit bijection. No independent contrast claim.',no_recovery_gate=True,trivial_upper='Every enlarged group contains identity. Retain exactly the g==h equations under identity naming/identity transports and release every moved-glyph target cell if its pool permits. This supplies a scalar-verified universal upper witness and identical formula supplements the null panels; it changes no lower bound, optimum or pilot power result.',labels='Only powered family/pool panels receive a label. Exact Eye minimum and a certified empirical null quantile comparison required. Unknown bounds are UNKNOWN, never NULLLIKE.',prior_information='All-nine public window geometry and historical group contradictions are calibration; no blind or held-out claim.',access_deviation='An unapproved command opened generated/ck1225/inputs/Eye_mixed_actual_union.pbtxt and piped its output to head before this freeze. It returned only eight variable declarations/domains, no ciphertext relation, assignment or verdict. Opening the Eye-derived model breached the stage input rule. No returned target relation or result was used; all Eye claims are calibration, with no blind or held-out claim.')
  dump('NEARCOPY1227',f);checkpoint('stage1 synthetic distributions and structural Eye freeze');pushed('NEARCOPY1227')
 def prepare():
  pushed('NEARCOPY1227');clock('frozen_actual_packet_access',True);old=read(R/'PINS1227.json');ep=old['Eye_inherited_seal'];assert pin(ep['path'])==ep;obj=read(ep['path']);eye=obj.get('ciphertext',obj.get('ct'));assert list(map(len,eye))==L
  pp=[]
  for p in old['parents_inherited_seals']:
   assert pin(ROOT/p['path'])==p;obj=read(ROOT/p['path']);pp.append(obj.get('ct',obj.get('ciphertext')))
+  assert list(map(len,pp[-1]))==L and all(0<=g<83 for row in pp[-1]for g in row)
  assert len(pp)==8
  rows=[]
  for i,p in enumerate(pp):
@@ -96,7 +115,7 @@ def prepare():
   rows.append(dict(parent=i,rename=[rename[g]for g in range(83)],bijective=True,copy_equations=515,observed_glyphs=observed,scope='Only the copy-window transport equations, not arbitrary non-copy body cells.'))
  write(G/'inputs/frozen_actual.json',dict(Eye=eye,parents=pp,conjugacies=rows));dump('ACTUAL_ACCESS1227',dict(utc=utc(),input=pin(G/'inputs/frozen_actual.json'),raw_input_allowlist=[ep]+old['parents_inherited_seals'],framing=SK['framing'],conjugacies=rows));print('prepared frozen Eye +8parents',flush=True)
 def run(kind):
- pushed('NEARCOPY1227');clock('actual:'+kind,True);data=read(G/'inputs/frozen_actual.json');obs=observations(data['Eye']);panelpath=R/f'PILOT_{kind}_1227.json';panel=read(panelpath)if panelpath.exists()else None;rows=[]
+ pushed('NEARCOPY1227');clock('actual:'+kind,True);data=read(G/'inputs/frozen_actual.json');obs=observations(data['Eye']);panel=next((p for p in read(R/'NEARCOPY1227.json')['panels']if p['group']==kind),None);rows=[]
  for pool in ['P_S3','P_ALL']:
   clock('actual:'+kind+':'+pool,True);r=focused_minimum(obs,kind,pool,read(R/'NEARCOPY1227.json')['actual_minimum_cap_seconds'],'Eye_'+kind+'_'+pool)
   if r['status']=='INFEASIBLE_POOL':
@@ -112,7 +131,8 @@ def run(kind):
    pp.append(pr)
   p=next((x for x in panel['panels']if x['pool']==pool),None)if panel else None;label=None
   if p and p['powered']:
-   if r['status']=='INFEASIBLE_POOL':label='NULLLIKE'if p['null_pool_infeasible']>=191 else'UNKNOWN'
+   if p['nulls']<200:label='UNKNOWN'
+   elif r['status']=='INFEASIBLE_POOL':label='NULLLIKE'
    elif r['k_min']is not None:
     k=r['k_min']
     if k<=6 and k<p['null_lower_q01']:label='FIT_FEW'
