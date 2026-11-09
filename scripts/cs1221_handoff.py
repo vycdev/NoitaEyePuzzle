@@ -1,20 +1,15 @@
-"""Stop only this task's controller at a completed-design boundary."""
+"""Explicit no-result reservation pauses only the owned batch driver."""
 from cs1221_common import *
-import signal
-
-def capture():
- launches=[json.loads(s)for s in(R/'CHILDREN1221.jsonl').read_text().splitlines()if s.strip()]
- own=next(x for x in reversed(launches)if x.get('action')=='launch'and x.get('label')=='legacyEye_A30_1208');child=own['pid'];pp=int(subprocess.check_output(['ps','-o','ppid=','-p',str(child)],text=True).strip());cmd=subprocess.check_output(['ps','-o','command=','-p',str(pp)],text=True).strip();assert 'scripts/cs1221_tail.py'in cmd
- write(G/'controller_identity.json',dict(controller_pid=pp,owned_child_launch=own,command=cmd,utc=utc()));print('OWN_CONTROLLER_IDENTIFIED',pp,flush=True)
-
-def watch():
- clock('owned_handoff_watch');disk('before_owned_handoff_watch',True);ident=read(G/'controller_identity.json');pid=ident['controller_pid'];p=R/'TAIL_DESIGN1221_COPYSPAN_CSHIFT_2_BUTTERFLY.json'
- while dt.datetime.now(dt.timezone.utc)<CUTOFF:
-  heartbeat('owned_handoff_watch')
-  if p.exists():
-   row=read(p);cmd=subprocess.check_output(['ps','-o','command=','-p',str(pid)],text=True).strip();assert cmd==ident['command'],'CONTROLLER_ID_CHANGED'
-   dump('TAIL_HANDOFF1221',dict(utc=utc(),completed_design=pin(p),name=row['name'],controller_identity=pin(G/'controller_identity.json'),action='SIGINT only the owned Python controller after a complete design; no numeric child call remains active at this boundary. Any in-flight owned Git subprocess is allowed to finish before new Git work.',reason='Interleave requested chart types and correct the tail-only conservative launch reservation; retain original native caps and hard global cutoff.',scientific_outputs_repeated=False))
-   os.kill(pid,signal.SIGINT);time.sleep(10);print('OWNED_COMPLETED_DESIGN_HANDOFF',row['name'],flush=True);return
-  time.sleep(.5)
- dump('TAIL_HANDOFF1221',dict(utc=utc(),action='NO_HANDOFF_BEFORE_CUTOFF',controller_identity=pin(G/'controller_identity.json')))
-if __name__=='__main__':{'capture':capture,'watch':watch}[sys.argv[1]]()
+TAG='pilot_COPYSPAN_CSHIFT_2_SWAP_EN'
+def prepare():
+ p=G/'outputs'/(TAG+'.json');assert not p.exists()and not(R/('SEAL_'+TAG+'.json')).exists()
+ write(p,dict(status='ENGINEERING_RESERVATION_NO_SOLVER_RESULT',purpose='The existing-output guard stops the owned driver before launching this pilot. This file is not a scientific result and must never be graded.',utc=utc()))
+ dump('TAIL_HANDOFF_PLAN1221',dict(utc=utc(),reservation=pin(p),tag=TAG,reason='Interleave the requested chart types and apply the owner hard deadline during late calls while keeping native maximum caps.',method='Use only the owned driver existing-output guard. No process metadata, signal, other process or setting access. Archive the marker after the guard stops the driver; resume the frozen unstarted pilot without repeating any completed call.',scientific_result=False))
+ print('ENGINEERING_RESERVATION_READY',TAG,flush=True)
+def consume():
+ p=G/'outputs'/(TAG+'.json');assert read(p)['status']=='ENGINEERING_RESERVATION_NO_SOLVER_RESULT';assert not(R/('SEAL_'+TAG+'.json')).exists();assert(R/'PILOT_INPUT1221_COPYSPAN_CSHIFT_2_SWAP.json').exists()
+ for s in('FI','null'):assert not(G/'outputs'/('pilot_COPYSPAN_CSHIFT_2_SWAP_'+s+'.json')).exists()
+ q=G/'engineering'/(TAG+'_reservation.json');p.rename(q)
+ dump('TAIL_HANDOFF1221',dict(utc=utc(),archived_marker=pin(q),no_native_pilot_calls_launched=True,completed_first_design=pin(R/'TAIL_DESIGN1221_COPYSPAN_CSHIFT_2_BUTTERFLY.json'),unstarted_pilot=pin(R/'PILOT_INPUT1221_COPYSPAN_CSHIFT_2_SWAP.json'),reason='Planned existing-output guard handoff; all scientific calls and files preserved. No process-inspection workaround or signal was used.'))
+ print('ENGINEERING_HANDOFF_CONSUMED',flush=True)
+if __name__=='__main__':{'prepare':prepare,'consume':consume}[sys.argv[1]]()
