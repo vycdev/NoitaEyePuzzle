@@ -1,10 +1,53 @@
 {
-  "EYE_CONTRAST1215": "PENDING_EYE_VERDICT",
+  "EYE_CONTRAST1215": "YES",
   "Eye_bytes_opened": 0,
+  "Eye_completed_seal": {
+    "input": {
+      "bytes": 13957,
+      "path": "generated/m1r1210/basepre/job_production/inputs/eye_M1_STERN17.json",
+      "sha256": "9dbb6a91e840315f8696a71c4d9ce81343d41c76ce93e0c2c4f2962b982fb909"
+    },
+    "output": {
+      "bytes": 273,
+      "path": "generated/m1r1210/basepre/job_production/calls/eye_M1_STERN17.json",
+      "sha256": "4e2c90ab334dc324536ea06ef0f9e1d0a1be1bdf682934d6ae5066c37af04802"
+    },
+    "resource": {
+      "bytes": 664,
+      "path": "generated/m1r1210/basepre/job_production/calls/eye_M1_STERN17.resource.json",
+      "sha256": "b78fcc16d022e6786e823f21d69ae1eaf521fe4bd8d72886e49d786f79f2b229"
+    },
+    "resource_reason": "EXIT",
+    "sealed_before_answers": true,
+    "utc": "2026-11-09T04:45:37.219379+00:00"
+  },
+  "Eye_output": {
+    "bytes": 273,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-longjob-basepre_job_1210-20261109T001807/generated/m1r1210/basepre/job_production/calls/eye_M1_STERN17.json",
+    "sha256": "4e2c90ab334dc324536ea06ef0f9e1d0a1be1bdf682934d6ae5066c37af04802"
+  },
+  "Eye_receipt": {
+    "alias_skips": 217792,
+    "branches": 0,
+    "complete": true,
+    "global_settings": 17423360,
+    "memo_hits": 0,
+    "nodes": 28736,
+    "prefilter_rejected": 17192421,
+    "prefilter_tested": 17205568,
+    "relaxation_survivors": 13147,
+    "seconds": 279.933722125,
+    "solved_horizon": 0,
+    "status": "UNSAT",
+    "sweep_only": false
+  },
   "claim": "Design-legal opening/length controls contrast the existing Eye/parent root verdicts; no wider cipher-family exclusion.",
+  "comparison_rule": "YES iff all four legal positives pass root and sealed Eye is UNSAT before plaintext branching. Parent root comparison is separately recorded; caps are UNKNOWN.",
+  "comparison_utc": "2026-11-09T04:45:50.450045+00:00",
   "diagnostic_success": true,
   "expected": 4,
   "owner_gate_credit": false,
+  "pre_Eye_synthetic_precheck": true,
   "rows": [
     {
       "all_nine_reencrypted": true,
