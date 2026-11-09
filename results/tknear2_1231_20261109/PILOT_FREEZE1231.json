@@ -1,0 +1,122 @@
+{
+  "Eye_parent_bytes_read": 0,
+  "code": [
+    {
+      "bytes": 3721,
+      "path": "scripts/tk1231_common.py",
+      "sha256": "00d69005e08ac6f0c9d165b6a0801c9ea52a540fa26cc080c03f6cc29b6f4631"
+    },
+    {
+      "bytes": 3428,
+      "path": "scripts/tk1231_model.py",
+      "sha256": "637be5e011f6330c68144a8c234957430c82ecfa0525c84166a7f89046f21f82"
+    },
+    {
+      "bytes": 2946,
+      "path": "scripts/tk1231_completion.py",
+      "sha256": "0e0e4988b15d2262dd5e02d0cff8fd5a4f8addfdfad205c85354d8fb90f97dd8"
+    },
+    {
+      "bytes": 6683,
+      "path": "scripts/tk1231_closure.py",
+      "sha256": "2d4a2c7656ee981dd0f317d76e2007d16793c02b6e4f76cd6c1affc5396ab9af"
+    },
+    {
+      "bytes": 10072,
+      "path": "scripts/tk1231_stage2.py",
+      "sha256": "023ce42208f0b4234684bb92c727ba41f098bfc0ea5dfa2acb1da1bb9d9eb3f3"
+    }
+  ],
+  "continuation_rule": "All zero-variant minima exactly zero and at least8/10 per language AND pool have their one planted cell in an optimal release set. If not, stop Stage1 as UNPOWERED and proceed to Stage3. No Eye/parent byte before pushed actual freeze.",
+  "full": {
+    "clause_nulls": 200,
+    "counts": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "each_count": 25,
+    "localization_rule": "at least18 of first20 at counts1,2; allzero k=0, upper<=count everywhere",
+    "per_language": 100,
+    "realizable_nulls": 100,
+    "small_bruteforce_cases": 30
+  },
+  "full_POWERED": "For each skeleton and pool: allzero minima0; every physical upper<=count; at least18/20 per language at1and2 certified planted mask optimal. Unknown counts as failure.",
+  "full_cap_seconds": 4,
+  "labels": {
+    "FIT_FEW": "POWERED and Eye k<=6 strictly below empirical1% of both null types",
+    "FIT_MANY": "POWERED and Eye k>6 below both5%",
+    "NULLLIKE": "POWERED and otherwise",
+    "UNRESOLVED": "certified bounds straddle threshold at cap"
+  },
+  "null_cap_seconds": 4,
+  "pilot": {
+    "case_cap_seconds": 8,
+    "counts": [
+      0,
+      1
+    ],
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "per_language_per_count": 10,
+    "pools": [
+      "P_S3",
+      "P_ALL"
+    ]
+  },
+  "quantiles": "Empirical nearest-rank1%/5%, interval bounds from exact lower and replayed upper; fit only if all bounds certify it. Clause-pattern null generator unchanged1229, restricted to selected windows. Realizable null=unchanged1229 unrelated TC natural texts.",
+  "seed_ranges": {
+    "AB": [
+      4231300000,
+      4231399999
+    ],
+    "copyfree": [
+      4231500000,
+      4231599999
+    ],
+    "dihedral": [
+      4231700000,
+      4231799999
+    ],
+    "drop": [
+      4231600000,
+      4231699999
+    ],
+    "full": [
+      4231100000,
+      4231199999
+    ],
+    "gate": [
+      4231400000,
+      4231499999
+    ],
+    "null": [
+      4231200000,
+      4231299999
+    ],
+    "pilot": [
+      4231000000,
+      4231099999
+    ],
+    "proposal": [
+      4231800000,
+      4231899999
+    ]
+  },
+  "semantics": "Release an actual target cell once across all overlaps. Drop its incoming plaintext equalities, retain all outgoing equalities. Rebuild maximal retained equal-word runs, extract a fresh partial glyph map for each, and lift it to all before/after state charts in that run. Full bijective chart assignments certify closure upper bounds. Exact interval-supported contradiction cuts give lower bounds. This tests the TC/K0 right-action equality law, not complete legal-action feasibility.",
+  "skeletons": [
+    "all18",
+    "skel16"
+  ],
+  "source": {
+    "bytes": 3059,
+    "path": "results/tknear2_1231_20261109/SOURCES1231.json",
+    "sha256": "0edef6289c4b9da2c247fe80ca951882d1ed97c391c211df71a3cc134815b0f2"
+  },
+  "stop_rule": "Pilot failure withholds structural fit labels; proceed to decoder.",
+  "utc": "2026-11-09T16:19:51.940329+00:00",
+  "workers": 2
+}

@@ -139,3 +139,49 @@ def gate():
             a=read(G/f'answers/gate{i}.json');correct=sum(x==y for rr,ss in zip(o['keys'][0]['plaintext'],a['plaintext']) for x,y in zip(rr,ss)) if o['keys'] else None;rows.append(r|dict(correct=correct,total=1027,success=correct is not None and correct>=1007,residual_equivalence_certified=bool(o['keys'])))
         else:rows.append(r|dict(null=True,success=not o['keys'] and o['status'] in ['UNSAT','CAPPED']))
     passed=sum(r['success'] for r in rows[:4])>=3 and all(r['success'] for r in rows[4:]);dump('GATE1231',dict(utc=utc(),rows=rows,PASS=passed));checkpoint('stage3 owner recovery gate graded');return passed
+
+def a27(pt):
+    # Copy only pure scoring definitions into the owned namespace. No old runtime.
+    import numpy as np
+    ns=dict(globals(),np=np,_MODEL=None)
+    defs('scripts/m74g_1014_v3.py',{'model','features','independent_features'},ns)
+    books=G/'books';books.mkdir(exist_ok=True)
+    for bid in [11,84]:
+        dest=books/f'text{bid}.txt'
+        if not dest.exists():
+            src=ROOT/f'generated/m74g_1014/books/text{bid}.txt'
+            if src.exists():shutil.copyfile(src,dest)
+            else:
+                import urllib.request
+                raw=urllib.request.urlopen(f'https://www.gutenberg.org/cache/epub/{bid}/pg{bid}.txt',timeout=25).read().decode('utf-8-sig')
+                st=re.search(r'\*\*\* START OF .*?\*\*\*',raw);en=re.search(r'\*\*\* END OF .*?\*\*\*',raw);assert st and en
+                import unicodedata
+                text=unicodedata.normalize('NFKD',raw[st.end():en.start()].lower()).encode('ascii','ignore').decode();dest.write_text(re.sub('[^a-z]+',' ',text).strip())
+    f=ns['features'](pt);ind=ns['independent_features'](pt)
+    assert f['accepted_v3']==ind['accepted_v3']
+    return dict(primary=f,independent=ind)
+def freeze_eye():
+    pushed('GATE_FREEZE1231');assert read(R/'GATE1231.json')['PASS'];clock('stage3_Eye_freeze',True)
+    dump('FREEZE1231',dict(utc=utc(),gate=pin(R/'GATE1231.json'),gate_freeze=pin(R/'GATE_FREEZE1231.json'),decode_freeze=pin(R/'DECODE_PILOT_FREEZE1231.json'),pins=read(R/'PINS1231.json'),cap_seconds=3600,calls='Exactly one EyeR, then4direct parents, then4new legal TC contrasts under same source law; each call gets full3600s if remaining time permits with20min reserve. No repeat. Every SAT independently physically re-encrypted; all plaintext including released cells emitted and A27v3scored. Readable Eye stops other work.',prior_allnine_facts='S3 coordinates, known two-release skeleton, whole18contradiction and historical family weight all calibrated on full Eye; no heldout-message claim.'))
+    checkpoint('stage3 one Eye recovery call freeze')
+def eye():
+    pushed('FREEZE1231');clock('stage3_Eye_actual',True);f=read(R/'FREEZE1231.json');d=read(R/'DECODE_PILOT_FREEZE1231.json');g=read(R/'GATE_FREEZE1231.json');ws=d['windows'];V=list(map(tuple,d['releases']));cs=source_windows(ws,V)+extra_windows();rows=[]
+    metas=[('Eye',f['pins']['Eye_metadata_only'])]+[(f'parent{i}',m) for i,m in enumerate(f['pins']['parents_metadata_only'][:4])]
+    for tag,meta in metas+[(f'contrast{i}',None) for i in range(4)]:
+        if (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()<3600+1200+90:
+            rows.append(dict(tag=tag,status='NOT_RUN_TIME_LIMIT'));continue
+        if meta:
+            p=Path(meta['path']);p=p if p.is_absolute() else ROOT/p;assert pin(p)==meta;packet=read(p);ct=packet.get('ciphertext',packet.get('ct'))
+        else:ct,a,_=decoder_plant(['EN','FI'][int(tag[-1])%2],4231401000+int(tag[-1]),ws,V)
+        o,r=call('recovery_'+tag,dict(ciphertext=ct),cs,g['engine'],3600)
+        if o['keys']:
+            pt=o['keys'][0]['plaintext'];r['A27_v3']=a27(pt);r['plaintext']=[''.join(ABC[x] for x in rr) for rr in pt];r['released_plaintext']=[dict(body=b,cell=t,character=ABC[pt[b][t]]) for b,t in V]
+        rows.append(r);dump('RECOVERY1231',dict(rows=rows,readable=any(x.get('A27_v3',{}).get('primary',{}).get('accepted_v3') for x in rows)))
+        checkpoint('stage3 recovery call '+tag)
+        if tag=='Eye' and r.get('A27_v3',{}).get('primary',{}).get('accepted_v3'):return True
+    dump('RECOVERY1231',dict(rows=rows,readable=False));return False
+
+if __name__=='__main__':
+    if sys.argv[1]=='controls':controls(*choose()[:2])
+    elif sys.argv[1]=='freeze_gate':freeze_gate(sys.argv[2])
+    else:globals()[sys.argv[1]]()

@@ -28,7 +28,7 @@ def pilot():
     dump('PILOT1231',dict(rows=rows,powers=powers,POWERED=all(r['POWERED'] for r in powers)));print('POWERED',all(r['POWERED'] for r in powers),powers,flush=True)
     checkpoint('stage2 sensitivity pilot complete')
 def full_job(job):
-    name,pool,lang,count,i=job;ws=skel(name);seed=4231100000+(['all18','skel16'].index(name)*10000)+list(POOLS).index(pool)*1000+['EN','FI'].index(lang)*100+count*20+i
+    name,pool,lang,count,i=job;ws=skel(name);seed=4231100000+(['all18','skel16'].index(name)*10000)+list(POOLS).index(pool)*1000+['EN','FI'].index(lang)*300+[0,1,2,4].index(count)*30+i
     clock('full:'+str(seed),True);ct,a,states=plant(lang,seed,count,pool,windows=ws);obs=observations(ct,ws);assert replay_physical(obs,a['V'],states,ws)
     tag=f'full_{name}_{pool}_{lang}_{count}_{i}';write(G/f'inputs/{tag}.json',dict(ciphertext=ct,obs=obs));write(G/f'answers/{tag}.json',a)
     rr=solve(obs,POOLS[pool],4,known=a['V'],windows=ws);write(G/f'outputs/{tag}.json',rr)
