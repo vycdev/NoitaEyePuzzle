@@ -17,9 +17,9 @@ def main():
     for name in ['M1_BEATTY17','M1_STERN17']:
         p=R/f'ROOT_LOCATION1215_{name}.json'
         if not p.exists():continue
-        f=read(p);packets=[('Eye '+name,f['Eye_existing_receipt'])]+[(f'parent{i} '+name,x['frozen']) for i,x in enumerate(f['parents'])]
+        f=read(p);packets=[('Eye '+name,f['Eye_existing_receipt'])]+[(f'parent{i} '+name,x['frozen']) for i,x in enumerate(f['parents']) if x.get('frozen')]
         for label,x in packets:lines.append('|'+label+'|'+ '|'.join(str(x.get(k)) for k in ['global_settings','prefilter_rejected','relaxation_survivors','nodes','branches'])+'|')
-        lines+=['',f'{name}: same broad root/offset-pruning stage as parents = **{f["same_stage_as_parents"]}**; identical counts = **{f["same_counts_as_parents"]}**. Instrumented parent counters match frozen receipts in {sum(x["exact_counter_agreement"] for x in f["parents"])}/{len(f["parents"])} replays. Full first-empty-domain histograms and offset-domain/Hall rejection counts are in ROOT_LOCATION1215_{name}; scalar first-outer traces, if completed, are in FIRST_CONSTRAINT1215_{name}. Offset nodes are not plaintext branches or certified first-death cells. The exact Eye first-empty cell is unobserved: its frozen output omits that trace, and the task forbids replay on Eye bytes.','']
+        lines+=['',f'{name}: same broad root/offset-pruning stage as parents = **{f["same_stage_as_parents"]}**; identical counts = **{f["same_counts_as_parents"]}**. Instrumented parent counters match frozen receipts in {sum(bool(x["exact_counter_agreement"]) for x in f["parents"])}/{len(f["parents"])} replays. Full first-empty-domain histograms and offset-domain/Hall rejection counts are in ROOT_LOCATION1215_{name}; scalar first-outer traces, if completed, are in FIRST_CONSTRAINT1215_{name}. Offset nodes are not plaintext branches or certified first-death cells. The exact Eye first-empty cell is unobserved: its frozen output omits that trace, and the task forbids replay on Eye bytes.','']
     lines+=['|Legal panel|Result|Physical re-encryption|','|---|---|---|']
     contrasts=[]
     for name in ['M1_BEATTY17','M1_STERN17']:
@@ -32,7 +32,7 @@ def main():
             feat=r.get('features',{});lines.append(f'- {r["tag"]}: {r["status"]}, {r.get("seconds")}s, depth {r.get("depth")}; {feat.get("map_passages")}/18 Eye map passages, {feat.get("opening_equality_cells")}/{feat.get("opening_required_cells")} opening equality cells, {feat.get("opening_pairs_exact")}/36 exact opening forks, {feat.get("E1_W1_mask_matches")}/49 mask positions.')
     roots={}
     for p in sorted(R.glob('ROOT_LOCATION1215_M1_*.json')):
-        a=read(p);roots[p.stem]=dict(receipt=pin(p),same_stage=a['same_stage_as_parents'],same_counts=a['same_counts_as_parents'],parent_replays=len(a['parents']),exact_counter_agreement=sum(r['exact_counter_agreement'] for r in a['parents']))
+        a=read(p);roots[p.stem]=dict(receipt=pin(p),same_stage=a['same_stage_as_parents'],same_counts=a['same_counts_as_parents'],parent_replays=len(a['parents']),exact_counter_agreement=sum(bool(r['exact_counter_agreement']) for r in a['parents']))
     dump('ROOT_LOCATION1215',dict(utc=utc(),designs=roots,Eye_bytes_opened=0))
     feature_files=sorted(R.glob('FEATURE1215_*.json'))
     if feature_files:
@@ -42,7 +42,8 @@ def main():
         lines+=['','Feature construction uses fresh fixed legal naming/affine keys, constant tau1, retained fresh prose outside the public passage/mask cells and opening-equivalent cells. CP-SAT constructs only synthetic glyphs, with exact bijective equality patterns, at least3repeated glyph positions and at most25% literal agreement per passage. Any construction INFEASIBLE result is conditional on that key and retained prose, not proof of full-design illegality; construction UNKNOWN/CAPPED is not rejection. Every constructed packet is independently physically verified, sealed, and decoded with the unchanged1800s R binary.']
     if (R/'TAIL1215.json').exists():
         t=read(R/'TAIL1215.json');lines+=['','Feature additions: '+json.dumps(t,separators=(',',':'))+'. Clock alignment and literal-copy failure concern the specified sufficient construction, not all legal BEATTY17 ciphertext-isomorphism explanations.']
-    else:lines+=['','Feature-addition tail: not yet reached or not admitted before closeout; see clock and per-call admission receipts.']
+    elif not feature_files:lines+=['','Feature-addition tail: not yet reached or not admitted before closeout; see clock and per-call admission receipts.']
+    else:lines+=['','The feature construction/decoder receipts above record each reached feature. No full-design illegality follows from a fixed-key construction failure or a capped search.']
     failed=(R/'FAILED_CONTROL1215.json').exists()
     lines+=['',f'FAILED_CONTROL = {failed}. A completed UNSAT on a certified legal positive stops Eye-meaning claims; no capped call is called rejection. Design-legal controls passing the root distinguish the exposed host behavior from an automatic ban on the Eye framing. They do not recover Eye plaintext, independently re-prove the original solver, or exclude a wider cipher family.','', 'No edits to shared ledger, README, AGENTS, research-map, other pending files or shared solver sources. No private fixture/scratch search, historical answer, game/Steam/account/login, external research post/contact, other-process intervention, system/power settings or event logs. Source publication Git housekeeping is the explicitly authorized exception to task-local output paths.','', 'Compact receipts: results/jobcontrast_1215_20261109/. Bulk hashes and exact regeneration commands: GENERATED_MANIFEST1215. Every stage was checkpointed and pushed; the artifact-budget checker runs on staged own changes.']
     readable=[(n,r) for n,d in s['designs'].items() for r in d.get('Eye',{}).get('rows',[]) if r.get('readable') and not '_null' in r.get('tag','')]
