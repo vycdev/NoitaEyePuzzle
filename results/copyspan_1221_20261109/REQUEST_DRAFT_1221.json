@@ -3,7 +3,7 @@
   "model": {
     "AF_total_paid_bits": 446.5387827019824,
     "alias_semantics": "Identical named-plaintext encoders modulo one arbitrary commonS83 naming, over every legal9-body source text and all legal body offsets. Plaintext-renaming aliases in ciphertext-only observations are equivalence ambiguities, not identical named encoders.",
-    "alphabet": 27,
+    "alphabet": 30,
     "base": "PROUHET13",
     "body_offsets": [
       [
@@ -52,14 +52,14 @@
     "carry": false,
     "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
     "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
-    "counting_first_death_estimate": 318.6940440096142,
+    "counting_first_death_estimate": 302.0289402538153,
     "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
     "engine": "CPP",
     "family": "M1",
-    "first_moment_crossover": 318.6940440096142,
-    "host": "M1-6",
-    "mechanical_paid_bits": 102.43346955104474,
-    "mechanical_schedules": 6847734204276332015460695408640,
+    "first_moment_crossover": 302.0289402538153,
+    "host": "A30",
+    "mechanical_paid_bits": 75.43346955104474,
+    "mechanical_schedules": 51019595595272868986880,
     "multipliers": [
       1,
       2,
@@ -202,7 +202,7 @@
       81
     ],
     "pre49": "phase=t modP, identical for all bodies",
-    "r": 6,
+    "r": 3,
     "rank": "Raw k0..15; exact canonical rank/shift quotient k0..5",
     "ranks": [
       0,
@@ -301,7 +301,7 @@
       82
     ],
     "shrink": 0,
-    "source_order": "abcdefghijklmnopqrstuvwxyz ",
+    "source_order": "abcdefghijklmnopqrstuvwxyz\u00e5\u00e4\u00f6 ",
     "source_sites": "u*(a+1)^e+c mod83; one sharedc",
     "steps": [
       1
@@ -310,58 +310,55 @@
     "tau_values": [
       0,
       1,
-      2,
-      3,
-      4,
-      5
+      2
     ],
-    "total_paid_bits": 516.3327702214536
+    "total_paid_bits": 489.33277022145364
   },
-  "name": "M1-6_1208",
+  "name": "A30_1208",
   "result": {
     "Eye": {
-      "branches": 518519,
+      "branches": 476815,
       "certificate": null,
-      "max_depth": 12,
+      "max_depth": 0,
       "orientations_tested": null,
-      "seconds": 1800.002797375,
+      "seconds": 1800.005454875,
       "status": "CAPPED",
       "where": null
     },
-    "name": "M1-6_1208",
+    "name": "A30_1208",
     "parent_roots": [
       {
         "complete_legal_witness": false,
         "copy_map_precheck": "No fixed offset-independent chart relation is inferred for this phase/rank host; CARRY previous state also crosses bodies. S2c ties are enforced by exact native solver.",
         "relaxation": "Per-cellmechanicalunions=all83; identity83nameHallwitness",
-        "seconds": 1.1791009455919266e-05,
+        "seconds": 4.790956154465675e-06,
         "status": "SURVIVES"
       },
       {
         "complete_legal_witness": false,
         "copy_map_precheck": "No fixed offset-independent chart relation is inferred for this phase/rank host; CARRY previous state also crosses bodies. S2c ties are enforced by exact native solver.",
         "relaxation": "Per-cellmechanicalunions=all83; identity83nameHallwitness",
-        "seconds": 4.915986210107803e-06,
+        "seconds": 3.832974471151829e-06,
         "status": "SURVIVES"
       }
     ],
     "parents": [
       {
-        "branches": 578178,
+        "branches": 86737,
         "certificate": null,
-        "max_depth": 13,
+        "max_depth": 0,
         "orientations_tested": null,
-        "seconds": 1800.000919916,
-        "status": "CAPPED",
+        "seconds": 1020.202957208,
+        "status": "UNSAT",
         "where": null
       },
       {
-        "branches": 586672,
+        "branches": 82403,
         "certificate": null,
-        "max_depth": 10,
+        "max_depth": 0,
         "orientations_tested": null,
-        "seconds": 1800.006880042,
-        "status": "CAPPED",
+        "seconds": 1339.496798625,
+        "status": "UNSAT",
         "where": null
       }
     ],
@@ -370,7 +367,7 @@
       "complete_legal_witness": false,
       "copy_map_precheck": "No fixed offset-independent chart relation is inferred for this phase/rank host; CARRY previous state also crosses bodies. S2c ties are enforced by exact native solver.",
       "relaxation": "Per-cellmechanicalunions=all83; identity83nameHallwitness",
-      "seconds": 3.404205199331045e-05,
+      "seconds": 7.220800034701824e-05,
       "status": "SURVIVES"
     }
   },

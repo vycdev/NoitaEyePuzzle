@@ -63,8 +63,20 @@ def ledger(s):
  data=read(ROOT/'data/research-map.json');id='copyspan-1221';node=dict(id=id,parent='stateful',kind='test',status='inconclusive',title='Corrected copy-span skeleton1221',rule='Exactly the frozenS2calignedcopyties and finite public entrance-chart puzzle models.',observed='18/18oldwindowsfail;135/364tieskept;13pastEyeUNSATsexplained;3exactgatesPASS;no readableEyeplaintext.',limits='Shortremainingpatternsarenot18richpassages;disclosedEye-informedselection;capsUNKNOWN;no broadcipherexclusion.',next='Use jointly consistent actualcore751passages with explicitplaintextvariants/history.',description='Auditandrepairunsupportedwhole-copygeometrybeforepuzzledecoding.',entryCondition='Pushedspanfreeze;legalcontrols;freshownerrecoverygatebeforeR.',revisitWhen='A jointly consistent real-passage skeleton and successful fresh controls.',evidence=[dict(path='notes/COPYSPAN_20261109.md',label='COPYSPANreport')]);data['nodes']=[x for x in data['nodes']if x['id']!=id]+[node];write(ROOT/'data/research-map.json',data)
  for cmd in([PY,'scripts/build_research_map.py'],['node','tests/test_research_map.cjs']):disk('before_map_child',True);subprocess.run(cmd,check=True)
 
+def preservation():
+ checked=[];input_pins=[]
+ for p in read(R/'PINS1221.json')['pins']:
+  if '/inputs/' in p['path']:
+   input_pins.append(p);continue
+  q=Path(p['path']);q=q if q.is_absolute() else ROOT/q;now=pin(q)
+  assert (now['sha256'],now['bytes'])==(p['sha256'],p['bytes']),('PRESERVATION_DRIFT',p['path']);checked.append(now)
+ for b in read(R/'SOURCES1221.json')['books']:
+  for field in ('raw','body'):
+   p=b[field];now=pin(ROOT/p['path']);assert now==p;checked.append(now)
+ dump('PRESERVATION1221',dict(status='PASS',utc=utc(),checked=checked,input_pins=input_pins,inputs='Original Eye/parent pins were checked by authorized stage loaders; no extra Eye input read for closeout.',private_or_historical_answers_read=False))
+
 def main():
- s,new=summarize();report(s,new);ledger(s)
+ preservation();s,new=summarize();report(s,new);ledger(s)
  capped=[dict(name=r['name'],result=r['Eye'],family='legacy'if 'root'in r else'original')for r in s['Eye']+s['unretained']+s['legacy']if r['Eye']['status']=='CAPPED']
  capped += [dict(name=r['name'],result=r['Eye']['Eye'],family='new public chart')for r in new if r.get('Eye',{}).get('Eye',{}).get('status')=='CAPPED']
  if capped:
