@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1229 -->
+## Daily summary — November 9, 2026, step 1229
+
+We checked how many assumed copied letters could change while keeping a card-deck rule consistent.
+The main practice test missed its frozen sensitivity requirement, so the main real-message comparison and decoding gate stayed closed.
+Removing the two overlapping passage clauses still required two further released letters in a weaker consistency test.
+Fresh Finnish public sources passed their checks, and a separate rule allowing rotations and reflections received its own controlled test.
+No readable Eye text appeared, and the next task is to improve exact completion and repeat the sensitivity test on fresh practice messages.
+<!-- END_DAILY_STEP1229 -->
+
 <!-- BEGIN_DAILY_STEP1227 -->
 ## Daily summary — November 9, 2026, step 1227
 
@@ -27539,3 +27549,33 @@ CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powere
 
 
 | new2180 / 1229 scope | 1 | TC/K0 literal S3 copy closure. | The 1224 clause 10/11 contradiction applies to all 18 literal-copy assertions, at every finite deck size covered by the right-action law; changed-letter models require a new test. [Report](TKNEAR_20261109.md) |
+
+
+<!-- FOLDED1229_FINAL notes/pending/step1226_IDEAS_ROWS.md 8617eb7fb5efdcb1641ada9568356d395313473ca9b51178c628d745f720f211 -->
+# Step 1226 pending Tier 1 rows
+
+CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powered transport decoders with fresh plants and matched nulls. No readable Eye text appeared; exact finite UNSATs and full-cap deferrals are preserved without a family exclusion.
+
+|ID|Hypothesis|Expected observation|Test|Verdict and numbers|
+|---|---|---|---|---|
+|CONTGATE1226-DEATH|A single frozen Saddle clause group causes Eye death|Relaxation separates Eye from parents|50 positive plants, historical replay, six 600s diagnostic rungs|NOTHING / HOST_CORE; 300/300 positive witnesses; see CONTGATE report|
+|CONTGATE1226-SWAP_REGISTER83__V_FREE_TRANSPORT1|Powered continuing-transport R recovers puzzle plants and might decode Eye|Owner gate PASS then one frozen Eye call|4 fresh plants + 4 matched nulls, cap 2066.098s|UNCLEAR / gate PASS, 4/4 plants; Eye R UNKNOWN; see exact comparison receipt|
+|CONTGATE1226-STRICT_ADMISSION1226|A public SWAP transport makes every reduced span nonliteral|200/200 strict copy controls then admission/pilot/gate|Frozen public construction and fresh reserved sources|UNCLEAR / True; exact numbers in CONTGATE report|
+|CONTGATE1226-STRICT_ROOT|All18 reduced spans are nonliteral|Eye passes the strict input rule|Frozen root after200positive controls and400admission plants|NOTHING: Eye+8parents each17/18, allreject; no pilot/gate/R for this stronger source assumption|
+|CONTGATE1226-DEFER-SADDLE_REFRACTION83__V_FREE_TRANSPORT2|Same frozen powered decoder|Full equal-cap gate and Eye slot fit|Corrected call-by-call scheduler|UNCLEAR: deferred cap 2832.243s, needs 8000.243s; not excluded|
+|CONTGATE1226-DEFER-SADDLE_REFRACTION83__V_FREE_TRANSPORT3|Same frozen powered decoder|Full equal-cap gate and Eye slot fit|Corrected call-by-call scheduler|UNCLEAR: deferred cap 1506.326s, needs 6674.326s; not excluded|
+|CONTGATE1226-DEFER-SWAP_REGISTER83__V_FREE_TRANSPORT2|Same frozen powered decoder|Full equal-cap gate and Eye slot fit|Corrected call-by-call scheduler|UNCLEAR: deferred cap 3600.000s, needs 8768.000s; not excluded|
+|CONTGATE1226-DEFER-SWAP_REGISTER83__V_FREE_TRANSPORT3|Same frozen powered decoder|Full equal-cap gate and Eye slot fit|Corrected call-by-call scheduler|UNCLEAR: deferred cap 3600.000s, needs 8768.000s; not excluded|
+|CONTGATE1226-DEFER-TROPICAL_GUARD83__V_FREE_TRANSPORT1|Same frozen powered decoder|Full equal-cap gate and Eye slot fit|Corrected call-by-call scheduler|UNCLEAR: deferred cap 3600.000s, needs 8768.000s; not excluded|
+|CONTGATE1226-DEFER-TROPICAL_GUARD83__V_FREE_TRANSPORT2|Same frozen powered decoder|Full equal-cap gate and Eye slot fit|Corrected call-by-call scheduler|UNCLEAR: deferred cap 3600.000s, needs 8768.000s; not excluded|
+|CONTGATE1226-DEFER-TROPICAL_GUARD83__V_FREE_TRANSPORT3|Same frozen powered decoder|Full equal-cap gate and Eye slot fit|Corrected call-by-call scheduler|UNCLEAR: deferred cap 2808.932s, needs 7976.932s; not excluded|
+
+
+### TKNEAR — step 1229
+
+|Tier 1|Hypothesis and expected observation|Test and result|
+|---|---|---|
+|new2175-TC / TK1229|A few released copied letters rescue TC/K0 after rebuilding the constant-map runs.|UNPOWERED: zero controls40/40; one-cell localization restricted EN8/10 FI7/10, full EN8/10 FI8/10;30independent exhaustive oracle agreements. Mandatory stop before main Eye/nulls/gates. [Report](TKNEAR_20261109.md).|
+|new2181 / TK1229|Removing whole clauses10/11 permits the remaining sixteen literal-copy windows.|Exact Eye equality-closure minimum2 in both pools; one representative {(7,97),(8,95)};26contradiction walks and replayed bijective charts. Not a full cipher key, no plaintext. Conditional zero-minimum decoder pilot does not apply.|
+|new2182 / TK1229|Joint-versus1168 comparison reaches a powered near-copy recovery gate.|NOT ENTERED under the failed main pilot;0A/B calls,0owner gates,0EyeR calls,0readable Eye texts. No job or request submitted.|
+|TK1229-D83 / new2175-reflect|Dihedral rotation-subgroup identities resolve the six-cell static-window question.|P_S3 [2, 126], powered=False, six-refuted=False; P_ALL [2, 126], powered=False, six-refuted=False. Fresh sources,400plants,200clause-pattern nulls; exact bounds separated from fit labels. [Report](TKNEAR_20261109.md).|

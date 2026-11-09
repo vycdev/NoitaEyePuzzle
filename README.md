@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared. The run is partial:** the Finnish practice books were already reserved, so all fresh-source power credit, fit labels and decoder gates are withheld.
+**No readable Eye text appeared.** TKNEAR missed its frozen sensitivity requirement: one-cell localization was8/10 English and7/10 Finnish in the restricted pool, so the main Eye comparison and recovery gate stayed closed.
 
-NEARCOPY gives cyclic lower bounds of 21–24 released cells; the dihedral minimum remains unresolved. Identity needs all 196 targets. The zero-release mixed union is UNSAT in 767.39 seconds. CARRY is UNSAT even with every copy tie removed, retaining the opening/mask assumptions.
+Removing complete clauses10/11 still leaves an exact minimum of **two released cells** in the sixteen-window equality closure, in both pools. This is a consistency witness, not a complete cipher key. The separately controlled dihedral results and their unresolved bounds are recorded in the report.
 
-[Report](notes/NEARCOPY_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/TKNEAR_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Develop dihedral-specific conflict certificates for the remaining six-cell near-copy question, using a unreserved Finnish public source.
+NEXT: Build faster exact bijective-chart completion and repeat the frozen TC near-copy sensitivity test on fresh English and Finnish plants.
