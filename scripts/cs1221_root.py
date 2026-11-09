@@ -17,7 +17,9 @@ def copy_arcs(d,ct):
  return arcs,None
 
 def root(d,ct,all_keys=False):
- tick=time.monotonic();arcs,error=copy_arcs(d,ct)
+ tick=time.monotonic();cert=copy_certificate(dict(host=d,ct=ct,ties=ties()))
+ if cert:return dict(status='REJECTS',seconds=time.monotonic()-tick,keys_tested=0,rows=[cert|dict(status='REJECTS')],complete_exclusion=True)
+ arcs,error=copy_arcs(d,ct)
  if error:return dict(status='REJECTS',seconds=time.monotonic()-tick,keys_tested=0,rows=[error|dict(status='REJECTS')],complete_exclusion=True)
  rows=[]
  for k in d['orientation_keys']:
