@@ -16,6 +16,7 @@
     "path": "scripts/m108_1216_replay.cpp",
     "sha256": "c5688e47ba5c54261bbb88261f6c1b7dd6e5944a91e3aa8be8ccb7ca3732124e"
   },
+  "launch_order": "EN then FI then matched null per host; no partial cap launches",
   "model": {
     "bytes": 6863,
     "path": "scripts/m108_1216_models.py",
@@ -29,9 +30,9 @@
   "null_rule": "Matched four-cell block shuffles, allfirst49 plus maximal rich isomorph spans/borders (including literal copies) locked; per-body histogram, lengths and openings preserved, >=30changes, no common renaming; no recovery-conditioned selection.",
   "orientation_scheduling": "16 equal per-orientation caps, cap/16 each; completeUNSAT requires all16 complete; one CP-SAT thread per child, at most2 children",
   "root": {
-    "bytes": 2517,
+    "bytes": 2536,
     "path": "scripts/m108_1216_root.py",
-    "sha256": "5264189d111bc72040b8f6b6f87c287e3e7e2d09993f463f8c53b3bea9fd665e"
+    "sha256": "28bcc8eeb32fc163a81f036e9e9ac77a0fcb2ca0732c00c4470912ddc20293f3"
   },
   "rung": "R: ciphertext-only, no crib, naming, source book or language score supplied",
   "seeds": {
@@ -57,5 +58,6 @@
     "sha256": "9d594ce4f9bb4755576d2f7682bacd0c923bc66dad5428dfec4e9970044e2080"
   },
   "source_roles": "Fresh pilot book per language, never panel or calibration. Same frozen segmented source.",
-  "utc": "2026-11-09T04:52:09.564978+00:00"
+  "stage3_deadline": "2026-11-09T05:39:03.354602+00:00",
+  "utc": "2026-11-09T04:53:26.524307+00:00"
 }

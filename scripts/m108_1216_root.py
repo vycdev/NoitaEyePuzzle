@@ -41,8 +41,8 @@ def root(d,ct,all_keys=False):
   if r['status']=='SURVIVES' and not all_keys:break
  ok=any(r['status']=='SURVIVES' for r in rows)
  return dict(status='SURVIVES' if ok else 'REJECTS',seconds=time.monotonic()-tick,keys_tested=len(rows),rows=rows,complete_exclusion=not ok)
-def load_packets():
- old=ROOT/'results/pfxsplit_1209_20261108';names=['Eye_PFXWORD7']+[f'Eye_{d}_parent{i}' for d in ('PFXWORD7','PFXCOUNT7') for i in range(4)];out=[]
+def load_packets(names=None):
+ old=ROOT/'results/pfxsplit_1209_20261108';names=names or ['Eye_PFXWORD7']+[f'Eye_{d}_parent{i}' for d in ('PFXWORD7','PFXCOUNT7') for i in range(4)];out=[]
  for n in names:
   p=read(old/f'SEAL_{n}.json')['input'];assert pin(ROOT/p['path'])==p
   spec=read(ROOT/p['path']);out.append((n,spec['ct']))

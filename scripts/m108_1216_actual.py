@@ -27,7 +27,7 @@ def actual(d,stage):
  old=ROOT/'results/pfxsplit_1209_20261108';sealnames=['Eye_PFXWORD7']+[f'Eye_PFXWORD7_parent{j}' for j in range(4 if stage==4 else 2)]
  dump(('FREEZE1216_' if stage==4 else 'TAIL_FREEZE1216_')+d['name'],dict(utc=utc(),host=d['name'],stage=stage,rung='R' if stage==4 else 'exact legality, no plaintext/language objective',cap_seconds=cap,equal_caps=True,one_Eye_call=True,seals=[pin(old/f'SEAL_{n}.json') for n in sealnames],contrasts=contrast_pins,solver=pin(ROOT/'scripts/m108_1216_solver.py'),root=pin(ROOT/'scripts/m108_1216_root.py'),model=pin(ROOT/'scripts/m108_1216_models.py'),authorization='Owner taskStage5 exact legality' if stage==5 else 'Fresh owner gatePASS',prior_exposure='All9root screened as disclosed design selection; not held-out Eye evidence'))
  checkpoint('stage'+str(stage)+' frozen exact Eye and comparison calls '+d['name'])
- packets=load_packets();entries=[('Eye_'+d['name'],dict(host=d,ct=packets[0][1]),cap)]
+ packets=load_packets(sealnames);entries=[('Eye_'+d['name'],dict(host=d,ct=packets[0][1]),cap)]
  for j in range(4 if stage==4 else 2):entries.append((f'Eye_{d["name"]}_parent{j}',dict(host=d,ct=packets[j+1][1]),cap))
  for j,c in enumerate(contrast_pins):
   a=read(ROOT/c['artifact']['path']);entries.append((f'Eye_{d["name"]}_contrast{j}',dict(host=d,ct=a['ciphertext']),cap))

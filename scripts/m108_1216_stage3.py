@@ -83,7 +83,8 @@ def prepare():
  for d in ds:
   a=read(ROOT/recs[[r['name'] for r in recs].index(d['name'])]['contrasts'][0]['artifact']['path']);x=matched(a['ciphertext'],1216390000+d['index']);y=matched(a['ciphertext'],1216390000+d['index']);assert x==y and x['status']=='PASS';nulltests.append(dict(name=d['name'],certificate=x['certificate'],seed_replayed=True))
  dump('CONTROLS1216',dict(status='PASS',hosts=[x['name'] for x in recs],independent_cases=32,reduced_sets=12*len(ds),nulls=nulltests))
- dump('PILOT_FREEZE1216',dict(utc=utc(),hosts=[d['name'] for d in ds],rung='R: ciphertext-only, no crib, naming, source book or language score supplied',cap_seconds=1800,orientation_scheduling='16 equal per-orientation caps, cap/16 each; completeUNSAT requires all16 complete; one CP-SAT thread per child, at most2 children',
+ stage3_start=next(json.loads(x)['utc'] for x in (R/'CLOCK1216.jsonl').read_text().splitlines() if json.loads(x)['stage']=='stage3_start')
+ dump('PILOT_FREEZE1216',dict(utc=utc(),hosts=[d['name'] for d in ds],rung='R: ciphertext-only, no crib, naming, source book or language score supplied',cap_seconds=1800,stage3_deadline=(dt.datetime.fromisoformat(stage3_start)+dt.timedelta(minutes=50)).isoformat(),launch_order='EN then FI then matched null per host; no partial cap launches',orientation_scheduling='16 equal per-orientation caps, cap/16 each; completeUNSAT requires all16 complete; one CP-SAT thread per child, at most2 children',
   seeds={d['name']:dict(EN=1216400000+d['index']*100,FI=1216400001+d['index']*100,null=1216410000+d['index']) for d in ds},
   source_roles='Fresh pilot book per language, never panel or calibration. Same frozen segmented source.',
   null_rule='Matched four-cell block shuffles, allfirst49 plus maximal rich isomorph spans/borders (including literal copies) locked; per-body histogram, lengths and openings preserved, >=30changes, no common renaming; no recovery-conditioned selection.',
@@ -99,7 +100,8 @@ def pilots():
    if lang=='EN':
     z=matched(ct,freeze['seeds'][d['name']]['null']);assert z['status']=='PASS';np=G/f'answers/{tag}_null_certificate.json';write(np,z['certificate']);entries.append(('pilot_'+d['name']+'_null',dict(host=d,ct=z['ciphertext']),1800))
  dump('PILOT_INPUT_SEAL1216',dict(utc=utc(),answers=answers,inputs=[dict(tag=t,spec_hash=hashlib.sha256(json.dumps(s,sort_keys=True).encode()).hexdigest()) for t,s,c in entries],no_answers_to_solver=True))
- outs=wave(entries,'pilot1216');dump('PILOT_OUTPUT_SEAL1216',dict(utc=utc(),outputs={tag:pin(G/f'outputs/{tag}.json') for tag in outs},all_outputs_sealed_before_answers=True))
+ entries.sort(key=lambda e:(freeze['hosts'].index(e[0][6:].rsplit('_',1)[0]),{'EN':0,'FI':1,'null':2}[e[0].rsplit('_',1)[1]]))
+ outs=wave(entries,'pilot1216',dt.datetime.fromisoformat(freeze['stage3_deadline']));dump('PILOT_OUTPUT_SEAL1216',dict(utc=utc(),outputs={tag:pin(G/f'outputs/{tag}.json') for tag in outs},all_outputs_sealed_before_answers=True))
  rows=[]
  for d in ds:
   grades=[]

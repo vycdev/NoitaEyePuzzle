@@ -5,13 +5,15 @@ def independent(d,key,sigma,pt):
  disk('independent_replay:'+d['name'])
  r=subprocess.run([str(G/'replay')],input=data,capture_output=True,text=True,check=True,timeout=30)
  return [list(map(int,r.split())) for r in r.stdout.splitlines()]
-def wave(entries,label):
+def wave(entries,label,not_after=None):
  """At most two numerical children, each CP-SAT with one thread."""
  clock(label);pending=list(entries);active={};outs={};last=time.monotonic()
  try:
   while pending or active:
    while pending and len(active)<2:
     tag,spec,cap=pending.pop(0)
+    if not_after is not None and (not_after-dt.datetime.now(dt.timezone.utc)).total_seconds()<cap+8:
+     outs[tag]=dict(status='UNRUN_STAGE_TIME_LIMIT',seconds=0);write(G/f'outputs/{tag}.json',outs[tag]);continue
     if (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()<cap+1500:
      outs[tag]=dict(status='UNRUN_TIME_LIMIT',seconds=0);write(G/f'outputs/{tag}.json',outs[tag]);continue
     disk('before:'+tag);ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists(),tag;write(ip,spec)
