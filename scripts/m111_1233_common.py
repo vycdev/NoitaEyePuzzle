@@ -19,13 +19,23 @@ def setup():
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def read(p):return json.loads(Path(p).read_text())
 def write(p,x):
+    import fcntl
     p=Path(p);data=json.dumps(x,ensure_ascii=False,indent=2,sort_keys=True)+'\n';p.parent.mkdir(parents=True,exist_ok=True)
-    tmp=G/'tmp'/('atomic_'+hashlib.sha256(str(p).encode()).hexdigest()+'_'+str(os.getpid()));tmp.write_text(data);os.replace(tmp,p)
+    with (G/'tmp/checkpoint.lock').open('a')as lock:
+        fcntl.flock(lock.fileno(),fcntl.LOCK_EX)
+        try:
+            tmp=G/'tmp'/('atomic_'+hashlib.sha256(str(p).encode()).hexdigest()+'_'+str(os.getpid()));tmp.write_text(data);os.replace(tmp,p)
+        finally:fcntl.flock(lock.fileno(),fcntl.LOCK_UN)
 def dump(n,x):write(R/(n+'.json'),x)
 def pin(p):
     p=Path(p);s=p.read_bytes();return dict(path=str(p.relative_to(ROOT)),bytes=len(s),sha256=hashlib.sha256(s).hexdigest())
 def event(n,x):
-    with (R/(n+'.jsonl')).open('a') as f:f.write(json.dumps(x,sort_keys=True)+'\n')
+    import fcntl
+    with (G/'tmp/checkpoint.lock').open('a')as lock:
+        fcntl.flock(lock.fileno(),fcntl.LOCK_EX)
+        try:
+            with (R/(n+'.jsonl')).open('a') as f:f.write(json.dumps(x,sort_keys=True)+'\n')
+        finally:fcntl.flock(lock.fileno(),fcntl.LOCK_UN)
 def clock(stage):
     t=dt.datetime.now(dt.timezone.utc);elapsed=(t-START).total_seconds();event('CLOCK1233',dict(utc=t.isoformat(),stage=stage,charged_awake_seconds=elapsed));assert t<END,'FOUR_HOUR_LIMIT';return elapsed
 def disk(stage,launch=True):
@@ -33,14 +43,23 @@ def disk(stage,launch=True):
 def _checkpoint_unlocked(message):
     paths=['scripts/m111_1233*','results/marathon111_1233_20261109','generated/m111_1233/.gitignore']
     paths += [str(p.relative_to(ROOT)) for p in (ROOT/'notes/MARATHON111_20261109.md',ROOT/'notes/pending/step1233_IDEAS_ROWS.md',ROOT/'notes/REQUEST_DRAFT_1233.md') if p.exists()]
-    subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True)
-    subprocess.run([PY,'-B','scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
-    if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode==0:return
-    subprocess.run(['git','commit','-m','MARATHON111 step1233: '+message],cwd=ROOT,check=True)
+    def save(label):
+        subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True)
+        subprocess.run([PY,'-B','scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
+        if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode:
+            subprocess.run(['git','commit','-m','MARATHON111 step1233: '+label],cwd=ROOT,check=True)
+    save(message)
     for attempt in range(12):
         p=subprocess.run(['git','push','origin','HEAD:main'],cwd=ROOT)
         if p.returncode==0:return
-        subprocess.run(['git','pull','--rebase','origin','main'],cwd=ROOT,check=True)
+        for retry in range(12):
+            save('preserve owned monitor streams before rebase')
+            pull=subprocess.run(['git','pull','--rebase','origin','main'],cwd=ROOT,capture_output=True,text=True)
+            if pull.returncode==0:
+                print(pull.stdout,pull.stderr,end='',flush=True);break
+            if 'unstaged changes'in pull.stderr or 'uncommitted changes'in pull.stderr:continue
+            print(pull.stdout,pull.stderr,end='',flush=True);pull.check_returncode()
+        else:raise RuntimeError('MONITOR_STREAM_REBASE_RETRIES')
     raise RuntimeError('PUSH_RETRY_LIMIT')
 def checkpoint(message):
     import fcntl

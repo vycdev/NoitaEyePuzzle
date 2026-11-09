@@ -43,7 +43,9 @@ def main():
             inp=G/'inputs'/(tag+'.json');write(inp,dict(model=d,latent=packet['latent'],canonical_sigma=sig0,ciphertext=ct));ap=G/'evaluator'/(tag+'.json');write(ap,packet)
             # Fixed oracle estimator uses this explicit input object only.
             data=read(inp);p0=transform3(d,0,data['latent']);assert replay3(d,0,data['canonical_sigma'],p0)==data['ciphertext'];op=G/'outputs'/(tag+'.json');write(op,dict(key=0,sigma=data['canonical_sigma'],plaintext=p0));cases.append(dict(name=d['name'],index=d['index'],case=j,kind='plant'if j<4 else'null',input=pin(inp),answer=pin(ap),output=pin(op)))
-    dump('GAUGE_OUTPUT_SEAL1233',dict(utc=utc(),cases=cases));checkpoint('main stronger-oracle outputs sealed before reveal');rows=[]
+    dump('GAUGE_OUTPUT_SEAL1233',dict(utc=utc(),cases=cases));checkpoint('main stronger-oracle outputs sealed before reveal');evaluate()
+def evaluate():
+    setup();pushed('GAUGE_OUTPUT_SEAL1233');spec=read(R/'GAUGE_FREEZE1233.json');cases=read(R/'GAUGE_OUTPUT_SEAL1233.json')['cases'];rows=[];tick=clock('gauge_evaluate_resume')
     for case in cases:
         d=next(d for d in spec['models']if d['name']==case['name']);data=read(ROOT/case['input']['path']);ans=read(ROOT/case['answer']['path']);out=read(ROOT/case['output']['path']);texts=[];sig0=data['canonical_sigma']
         for k in range(16):
