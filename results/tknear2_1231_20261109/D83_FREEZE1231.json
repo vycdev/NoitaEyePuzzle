@@ -1,0 +1,76 @@
+{
+  "Eye": "Only after a separate pushed D83_ACTUAL_FREEZE1231; one<=6decision perpool, no decode.",
+  "actual_cap": 300,
+  "actual_reserve_seconds": 390,
+  "backend": "Z3 5.3.2",
+  "case_cap": 3,
+  "code": [
+    {
+      "bytes": 10845,
+      "path": "scripts/tk1231_dihedral.py",
+      "sha256": "f8ead66e22f93cf3b79d9dd9ab4a34ae4f9701e268801eb5ff6e8a7dab2d85ce"
+    },
+    {
+      "bytes": 6241,
+      "path": "scripts/tk1231_dsat.py",
+      "sha256": "6d7a089a947ecd3f259472016a3d608058f241c50908638dcadb18f932907e2a"
+    },
+    {
+      "bytes": 6683,
+      "path": "scripts/tk1231_closure.py",
+      "sha256": "2d4a2c7656ee981dd0f317d76e2007d16793c02b6e4f76cd6c1affc5396ab9af"
+    },
+    {
+      "bytes": 2946,
+      "path": "scripts/tk1231_completion.py",
+      "sha256": "0e0e4988b15d2262dd5e02d0cff8fd5a4f8addfdfad205c85354d8fb90f97dd8"
+    },
+    {
+      "bytes": 10801,
+      "path": "scripts/nc1227_engine.py",
+      "sha256": "5e879603ee87cf3ebba18b6bd5edb5f5284259f1caf6e3a7ef1575dd77f39238"
+    },
+    {
+      "bytes": 4011,
+      "path": "scripts/nc1227_plants.py",
+      "sha256": "cbb1fee507cd1febedef557a363ca939ab0e65c2a6d1eac9fa802b2dad2103b4"
+    }
+  ],
+  "counts": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "languages": [
+    "EN",
+    "FI"
+  ],
+  "model": "Unchanged1227static common-naming dihedral window law; separate from dynamicTC run-splitting. Stage1case-wide exact hitting is reused; chart coloring alone cannot enforce dihedral group membership. Incremental binary-coordinate SAT enforces exact dihedral modular additions and all-different naming; no unsound transfer of dynamicTC cuts. Twelve independent exhaustive small static group cases must pass before fresh plants.",
+  "null_cap": 2,
+  "nulls": 200,
+  "plants_per_pool": 200,
+  "pools": [
+    "P_S3",
+    "P_ALL"
+  ],
+  "power": "Allzero minima0; allphysical upper<=count;>=18/20 at1and2 per language/pool. Unknown is failure. Labels only if powered.",
+  "provenance": {
+    "bytes": 91561,
+    "path": "generated/ck1225/outputs/tie_provenance.json",
+    "sha256": "12ae2f875ccb20830172adfb56e79c9c2572539b3357b4a42c25f3081c9ddf47"
+  },
+  "seed_base": 4231700000,
+  "small_oracle": {
+    "bytes": 1834,
+    "path": "results/tknear2_1231_20261109/D83_GAUGE_ORACLE1231.json",
+    "sha256": "8ce233b3fe3af859f8da60a742d906d10e7fabe1e7fe74189d9f1b8833f23429"
+  },
+  "source": {
+    "bytes": 3059,
+    "path": "results/tknear2_1231_20261109/SOURCES1231.json",
+    "sha256": "0edef6289c4b9da2c247fe80ca951882d1ed97c391c211df71a3cc134815b0f2"
+  },
+  "synthetic_stop": "Stop new plant/null cases390seconds before the20minutecloseout cutoff; unrun controls count as failures for POWERED. Preserve a full300second two-pool structural decision wave plus freeze/checkpoint overhead.",
+  "utc": "2026-11-09T19:21:20.354540+00:00"
+}
