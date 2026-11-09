@@ -3,6 +3,8 @@ from s3c1230_common import *
 import ast
 import numpy as np
 _MODEL=None
+for _row in read(ROOT/'results/contgate_1226_20261109/READABILITY1226.json')['code']:
+ assert pin(ROOT/_row['path'])==_row
 
 def defs(path,names,ns):
  nodes=[n for n in ast.parse(Path(path).read_text()).body if isinstance(n,(ast.FunctionDef,ast.ClassDef))and n.name in names];assert{n.name for n in nodes}==set(names);exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),ns)
