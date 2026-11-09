@@ -9,7 +9,7 @@ def main():
    o=read(ROOT/s['output']['path'])
    if o['status']=='CAPPED':caps.append(dict(tag=p.stem[5:],cap=s['cap'],seconds=o['seconds'],input=s['input'],output=s['output']))
  unread=[r for e in eyes for r in e.get('rows',[])if r['status'].startswith('NOT_RUN')];actual=[r for e in eyes for r in e.get('rows',[])if r['tag']=='Eye_'+e.get('name','')];readable=any(r.get('readable')for r in actual)
- next_task='Test a public alternating post49 chart with fresh no-hint R recovery controls, changing the chart component rather than another clock warp.'
+ next_task='Separate the post49 chart and clock-alignment constraints with sound ablations and fresh legal synthetic controls.'
  if caps or unread:next_task='Profile the capped frozen solver on fresh synthetic clock-warp packets and build a certified continuation before requesting any new Eye call.'
  if readable:next_task='Independently replay the returned Eye rule and plaintext, preserving the frozen input, key and source commit.'
  dump('REQUEST_DRAFT_1211',dict(utc=utc(),status='UNSUBMITTED',submitted=False,resolved_filter_caps=read(R/'ABLATION_COMPLETION1211.json')['rows'],capped_calls=caps,unrun_calls=unread,request='No longer run is needed for completed exact verdicts.'if not caps and not unread else'Future owner/orchestrator direction is required for a concrete solver continuation or a changed cap. Do not submit a job or repeat a consumed one-time Eye call under this task.',long_job_slot_used=False,next_agent_only_task=next_task))
