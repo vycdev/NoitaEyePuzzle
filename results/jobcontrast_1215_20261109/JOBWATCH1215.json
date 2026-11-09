@@ -564,6 +564,119 @@
       "read_only": true,
       "state": "running",
       "utc": "2026-11-09T02:30:14.172069+00:00"
+    },
+    {
+      "Eye_imports": 1,
+      "active": {
+        "gate_M1_STERN17_2_null": {
+          "cap": 3600,
+          "deadline": "2026-11-09T03:22:24.527104+00:00",
+          "spec_sha256": "af21fae07dc1a1096ab0f9ccd44df26007879a201eb46cd29ae6edc405fb922a"
+        }
+      },
+      "completed_calls": 27,
+      "current": {
+        "accepted": 1794183487,
+        "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-basepre_job_1210-20261109T001807",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/m1r1210_resume_launch.py"
+        ],
+        "deadline": 1794341887,
+        "max_hours": 44.0,
+        "name": "basepre_job_1210",
+        "purpose": "Resume unchanged BASEPRE decoder and12sealedcalls after Git metadata sandbox denial. Authorized source clone publishes GatePASS freezes; worker reads them only. Same seeds,inputs,nulls,caps,owner rule; absolute original/new deadline minus1h; no completed R repeats.",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+        "step": 1210,
+        "workers": 1
+      },
+      "designs": {
+        "M1_BEATTY17": {
+          "Eye": {
+            "one_Eye_R_call": true,
+            "publication": {
+              "bytes": 580,
+              "path": "results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_M1_BEATTY17.json",
+              "sha256": "b17a840d9b0a16ca15ddc4ba716bad7431a6183fb13ecc8fa395e23212e47b8e"
+            },
+            "readability_report_only": true,
+            "readable_Eye": false,
+            "rows": [
+              {
+                "readable": false,
+                "seconds": 270.164869458,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17"
+              },
+              {
+                "readable": false,
+                "seconds": 283.002617791,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17_null0"
+              },
+              {
+                "readable": false,
+                "seconds": 268.996087583,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17_null1"
+              },
+              {
+                "readable": false,
+                "seconds": 274.750512583,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17_null2"
+              },
+              {
+                "readable": false,
+                "seconds": 271.18858475,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17_null3"
+              }
+            ]
+          },
+          "gate": "PASS",
+          "status": "DONE"
+        },
+        "M1_STERN17": {
+          "Eye": {},
+          "gate": null,
+          "status": null
+        }
+      },
+      "effective_deadline": "2026-11-10T20:18:07+00:00",
+      "phase": "gate_M1_STERN17",
+      "published_freezes": {
+        "M1_BEATTY17": {
+          "commit": "269f075fb0abff09c60a74b93f413f17c397be52",
+          "path": "results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_M1_BEATTY17.json",
+          "sha256": "b17a840d9b0a16ca15ddc4ba716bad7431a6183fb13ecc8fa395e23212e47b8e",
+          "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3"
+        }
+      },
+      "read_only": true,
+      "state": "running",
+      "utc": "2026-11-09T02:32:06.185673+00:00"
     }
   ]
 }
