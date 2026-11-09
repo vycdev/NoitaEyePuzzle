@@ -14,7 +14,8 @@ def manifest():
   m=re.search(r'(\d{4})$',p.name);step=int(m[1]) if m else None
   refs=[n for n,t in texts if p.name in t]
   if p.name in protected or step is None or step>1207 or refs:keep.append(dict(path=str(p.relative_to(ROOT)),references=refs,protected=p.name in protected));continue
-  tracked_here=subprocess.check_output(['git','ls-files','--',str(p.relative_to(ROOT))],text=True).strip();assert not tracked_here
+  tracked_here=subprocess.check_output(['git','ls-files','--',str(p.relative_to(ROOT))],text=True).strip()
+  if tracked_here:keep.append(dict(path=str(p.relative_to(ROOT)),references=[],reason='Contains tracked preservation file'));continue
   ignored=subprocess.run(['git','check-ignore','-q',str(p.relative_to(ROOT))]).returncode==0
   if not ignored:
    children=list(p.iterdir());ignored=all(subprocess.run(['git','check-ignore','-q',str(q.relative_to(ROOT))]).returncode==0 for q in children)
