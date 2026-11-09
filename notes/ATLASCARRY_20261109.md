@@ -7,3 +7,5 @@ Stage0: old engine/freeze, sealed Eye and eight1209parents, and1216 atlas/encode
 Initial filename-only inventory was broader than the exact-path input rule; no private fixture or historical answer content was opened or hashed. Subsequent content access uses named code, reports, reservation metadata and explicitly authorized sealed packets only.
 
 Stage1 freezes seven hybrids: plain fixed-table CARRY on five different admitted Eye-surviving1216atlases, plus two scoped new two-letter residue laws. Every hybrid pays4orientation bits, zero extra bits, and83! naming. Exact equality-pattern separators cover every other orientation against each other and its unmodified parent. A universal chart inequality separates old-host CARRY. Full fitted27-entry tau is explicitly excluded by the20bit ceiling.
+
+Stage2: 6 hosts pass prospective EN/FI admission; retained ['CARRY_TROPICAL', 'CARRY_BUTTERFLY', 'CARRY_SWAP']. All root controls pass. Full dispositions are in ADMISSION1216 and ROOT1217. Root survival is a necessary relaxation, not a legal plaintext.
