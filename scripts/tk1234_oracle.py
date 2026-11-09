@@ -64,4 +64,23 @@ def action_only(engine='cpchart',version='v1'):
         assert out['complete'] and actual==expected,(i,out['status'],len(actual),len(expected))
         rows.append(row|dict(literal_keys=len(expected),agreement=True))
     dump(engine.upper()+'_ACTION_ORACLE_'+version+'_1234',dict(utc=utc(),status='PASS',cases=30,rows=rows))
+def anneal():
+    clock('anneal_exact_naming_oracle',True);rows=[]
+    for i in range(30):
+        rng=random.Random(1234000008000+i);n=5;a=2;k=uniform_key(1234000008000+10000+i,n,a);pt=[[rng.randrange(a) for _ in range(5+i%3)] for _ in range(2)];ct=physical(pt,k['T'],k['q'],n,a);p=dict(n=n,a=a,ciphertext=ct,crib=pt,fixed_T=k['T'],engine='anneal')
+        if i%5==1:p['fixed_q']=k['q']
+        elif i%5==2:p['ciphertext']=[r[:] for r in ct];p['ciphertext'][0][-1]=(p['ciphertext'][0][-1]+1)%n
+        elif i%5==3:p['copies']=[[0,0,1,0,1]]
+        elif i%5==4:p['fixed_T']=[list(range(n)),[1,0,2,3,4]]
+        valid=[]
+        if legal(p['fixed_T'],n,a,2) and all(pt[b][t:t+l]==pt[c][u:u+l] for b,t,c,u,l in p.get('copies',[])):
+            for q in itertools.permutations(range(n)):
+                if 'fixed_q' in p and list(q)!=p['fixed_q']:continue
+                if physical(pt,p['fixed_T'],q,n,a)==p['ciphertext']:valid.append(tuple(q))
+        out,row=call('anneal_naming_oracle'+str(i),p,30)
+        assert (out['status']=='SAT')==bool(valid),(i,out['status'],len(valid))
+        if valid:assert all(tuple(key['q']) in valid for key in out['keys'])
+        else:assert out['status']=='UNSAT'
+        rows.append(row|dict(exact_bijections=len(valid),agreement=True))
+    dump('ANNEAL_NAMING_ORACLE1234',dict(utc=utc(),status='PASS',cases=30,rows=rows,scope='Exact supplied-action naming/profile-matching classification and returned witness validity; this is not completeness of the unknown-action heuristic.'))
 if __name__=='__main__':globals()[sys.argv[1]]()

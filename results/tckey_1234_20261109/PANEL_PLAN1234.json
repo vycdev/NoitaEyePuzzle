@@ -1,0 +1,28 @@
+{
+  "cap": 120,
+  "engine": {
+    "bytes": 16131,
+    "path": "scripts/tk1234_native.cpp",
+    "sha256": "7c14f87d6ccd42fead40941caf705aead2fecd41588e1eda5fd5901764c7ff3c"
+  },
+  "phases": [
+    "actions_only_hidden_text",
+    "naming_only_hidden_text",
+    "full_text_naming_supplied",
+    "full_text_only"
+  ],
+  "projection": {
+    "bytes": 2168,
+    "path": "scripts/tk1234_support.inc",
+    "sha256": "fda63377b8f2d8ac21a2dfacbd2a3fd44a57c1da940817a8195620f7ab1a1f8b"
+  },
+  "scope": "The main known-plaintext ladder supplies text in1a/1b. Separate actions-only/naming-only cohorts retain the less-informed1231component semantics, so the stronger text+actions control cannot regrade those historical failures.",
+  "source": {
+    "bytes": 6154,
+    "path": "results/tckey_1234_20261109/SOURCES1234.json",
+    "sha256": "f0e85e911276fbe386964fcd5358899ad51fe2470e0ec890ff168b725e663318"
+  },
+  "status_rule": "At least3of4independently re-encrypted complete keys and exact named plaintext. Known-text/action control already4/4. Later rungs after a failed earlier rung are diagnostic, never promoted as passed ladder rungs.",
+  "utc": "2026-11-09T20:45:28.768029+00:00",
+  "workers": 2
+}

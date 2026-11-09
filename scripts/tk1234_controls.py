@@ -33,15 +33,20 @@ def matched_null(ct,seed):
     assert extract(bad,cs)==extract(ct,cs)
     return bad,dict(seed=seed,method='Exactly1231within-body24-swap rule outside protected copy/opening cells; body histograms and no doubles preserved.',swaps=swaps,changed_cells=sum(x!=y for row,other in zip(ct,bad) for x,y in zip(row,other)),mathematical_TC_impossibility_not_assumed=True)
 def nulls(version='s1',cap=120):
-    clock('matched_nulls_'+version,True);tasks=[]
+    clock('matched_nulls_'+version,True);tasks=[];shift=10000 if version=='stage2' else 0
     for i,lang in enumerate(('EN','FI')):
-        p,a=plant(lang,1234004000000+i);bad,cert=matched_null(p['ciphertext'],1234004000100+i);tag=f'{version}_swapnull_{lang}';dump('NULL_CERT_'+tag,cert);tasks.append((tag,transport(p|dict(ciphertext=bad,engine='native')),cap))
+        p,a=plant(lang,1234004000000+shift+i);bad,cert=matched_null(p['ciphertext'],1234004000100+shift+i);tag=f'{version}_swapnull_{lang}';cert['source_seed']=1234004000000+shift+i;cert['language']=lang;dump('NULL_CERT_'+tag,cert);tasks.append((tag,transport(p|dict(ciphertext=bad,engine='native')),cap))
     rows=[r for o,r in wave(tasks)]
     tasks=[]
     for i,lang in enumerate(('EN','FI')):
-        p,a=plant(lang,1234004000200+i,unrelated=True);tag=f'{version}_realizable_unrelated_{lang}';write(G/f'answers/{tag}.json',a)
+        p,a=plant(lang,1234004000200+shift+i,unrelated=True);tag=f'{version}_realizable_unrelated_{lang}';write(G/f'answers/{tag}.json',a)
         # The source equalities are tested, while legal TC encryption of the
         # untied source is independently witnessed, not assumed impossible.
         tasks.append((tag,p|dict(engine='native'),cap))
     rows.extend(r for o,r in wave(tasks));dump('NULLS_'+version+'_1234',dict(utc=utc(),rows=rows,scope='Finite source-model controls; no owner-gate or population false-positive credit. Unrelated texts are genuine legal TC encodings; copied-text source law remains the tested restriction.'))
+def transport_controls():
+    clock('full_key_transport_controls',True);rows=[]
+    for i,lang in enumerate(('EN','EN','FI','FI')):
+        p,a=plant(lang,1234002009900+i);p=transport(p);p.update(crib=a['plaintext'],fixed_T=a['T'],engine='native');out,row=call('transport_known_actions_'+str(i),p,30);assert out['status']=='SAT' and out['keys'][0]['plaintext']==a['plaintext'];rows.append(row)
+    dump('TRANSPORT_CONTROLS1234',dict(utc=utc(),status='PASS',rows=rows,characters=4108))
 if __name__=='__main__':globals()[sys.argv[1]]()

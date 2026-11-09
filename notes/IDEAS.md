@@ -27660,5 +27660,16 @@ The S3 root rejected all 34 continuing-transport hosts on the Eye and all eight 
 |TC2 lazy row supports|Exact bitset triangle/disjoint-edge projection,1000/1000independent finite support oracles;30/30native complete-key-set controls.|No5.6million-action domain lists. Legal even radius2,83cards,A27,reset/emission/no-double unchanged.|
 |Known-plaintext key solver|Text+actions supplied4/4full-size exact naming/re-encryption in.234–.310seconds. Hidden-action and hidden-text development pilots cap.|The text+action control is stronger information than the1231actions-only component; it does not regrade that result or pass an owner gate.|
 |Integer route and glyph-chart comparison|30/30complete reduced key sets per CP-SAT route and supplied-action chart encoding.|One numerical worker per call; no Eye input, no recovery credit from correctness controls.|
-|TC/K0 partial-text and decoding gate|stage1_build checkpoint; see [report](TCKEY_20261109.md) and compact receipts.|CAPPED is UNKNOWN. No Eye fit unless fresh owner gate passes.|
+|TC/K0 partial-text and decoding gate|stage1_complete checkpoint; see [report](TCKEY_20261109.md) and compact receipts.|CAPPED is UNKNOWN. No Eye fit unless fresh owner gate passes.|
 <!-- END_TCKEY_ROWS1234 -->
+
+
+<!-- FOLDED1234 notes/pending/step1232_IDEAS_ROWS.md 180eaf3d0e77633cd93f5700d92aee39b205c719683c5d1bc1b59543d75dc01e -->
+|Date / Tier / Step|Puzzle question|Result|Evidence|
+|---|---|---|---|
+|2026-11-09 / Tier 1 /1232 INVENTORY|Which old gated Eye exclusions actually impose copy equalities?|NOTHING for reopening: 14 eligible protocols, 0 copy-implicated: all already allow arbitrary repeated-passage plaintext; scoped UNSATs stand. 0 new pilots/gates/Eye R.|notes/COPYFREE_20261109.md; INVENTORY1232|
+|2026-11-09 / Tier 1 /1232 ROOT|Do seven admission-failed MARATHON110 roots survive without S3 copies?|UNCLEAR for cipher: 7/7 Eye + 56/56 parent roots survive; 350/350 fresh true-key controls and 42 exact native/Python comparisons pass. Necessary relaxation only; prior copy-statistic admission failures retained.|ROOTFREEZE1232; COPYFREE_ROOTS1232; ROOT_CONTROLS1232|
+|2026-11-09 / Tier 1 /1232 ADDBACK|Which copy windows restore those necessary contradictions?|NOTHING for Eye specificity: 1251 addback predicates; 0+1 rejects all 7 Eye designs; window 1 alone rejects 3, remaining 4 need 2 windows. All 56 parent/design cases have a single-window rejection. 0 readable Eye texts.|ADDBACK1232; ADDBACK_SUMMARY1232|
+|2026-11-09 / Tier 1 /1232 JOB|Collect the crib-menu job and rank pending work without submission.|UNCLEAR: NOT_COLLECTED_RUNNING_JOB; queue preserves 6 PASS-gated 1226 comparison calls and 7 incomplete gate protocols; 1231 protected and new2179 unidentified; no job submitted.|JOBCOLLECT1232; JOBCOLLECT_FREEZE1232; JOBQUEUE1232|
+
+The older decoders had already been tested without requiring repeated passages to match, while seven additional early checks stopped failing once that requirement was removed. No readable Eye text appeared, and the separate crib-menu job was still running at the collection cutoff.

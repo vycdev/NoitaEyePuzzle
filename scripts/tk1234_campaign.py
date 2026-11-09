@@ -2,10 +2,11 @@
 from tk1234_model import *
 from concurrent.futures import ThreadPoolExecutor
 def call(tag,p,cap):
-    clock('launch:'+tag,True);p=dict(p,cap=max(.05,cap-.25));ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists();write(ip,p);tick=time.monotonic();native=p.get('engine')=='native';source={'cpsat':'scripts/tk1234_cpsat.py','cpchart':'scripts/tk1234_cpchart.py'}.get(p.get('engine'),'scripts/tk1234_solver.py');solver_pin=pin(ROOT/('scripts/tk1234_native.cpp' if native else source))
+    clock('launch:'+tag,True);p=dict(p,cap=max(.05,cap-.25));ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists();write(ip,p);tick=time.monotonic();native=p.get('engine') in ('native','anneal');source={'cpsat':'scripts/tk1234_cpsat.py','cpchart':'scripts/tk1234_cpchart.py'}.get(p.get('engine'),'scripts/tk1234_solver.py');solver_pin=pin(ROOT/(('scripts/tk1234_anneal.cpp' if p.get('engine')=='anneal' else 'scripts/tk1234_native.cpp') if native else source))
     watchdog=False
     with (G/f'outputs/{tag}.log').open('w') as log:
-        command=[str(G/'native'),str(ip),str(op)] if native else [PY,'-B',str(ROOT/source),str(ip),str(op)]
+        binary=ROOT/p['engine_binary'] if p.get('engine_binary') else G/('anneal' if p.get('engine')=='anneal' else 'native')
+        command=[str(binary),str(ip),str(op)] if native else [PY,'-B',str(ROOT/source),str(ip),str(op)]
         proc=subprocess.Popen(command,stdout=log,stderr=subprocess.STDOUT,env=os.environ.copy())
         event('CHILDREN1234',dict(action='launch',tag=tag,pid=proc.pid));last=tick
         try:
@@ -24,6 +25,11 @@ def call(tag,p,cap):
     out=read(op);write(G/f'outputs/{tag}.seal.json',dict(utc=utc(),input=pin(ip),output=pin(op),before_answer_reveal=True))
     for k in out['keys']:verify(p,k)
     row=dict(tag=tag,status=out['status'],seconds=out['seconds'],wall_seconds=time.monotonic()-tick,cap_seconds=cap,keys=len(out['keys']),input=pin(ip),output=pin(op),progress=out.get('progress'),code=code,solver_code_at_launch=solver_pin)
+    if native:row['binary_at_launch']=pin(binary)
+    log=R/'PLANTS1234.jsonl'
+    if log.exists():
+        digest=sha(json.dumps(p['ciphertext'],separators=(',',':')).encode())
+        row['public_source_recipe']=next((x for x in (json.loads(s) for s in reversed(log.read_text().splitlines())) if x['ciphertext_sha256']==digest),None)
     dump('CALL_'+tag,row);print(tag,out['status'],round(row['seconds'],3),'keys',len(out['keys']),flush=True);return out,row
 def wave(tasks):
     with ThreadPoolExecutor(max_workers=2) as ex:return list(ex.map(lambda x:call(*x),tasks))
