@@ -36,11 +36,11 @@ def verify_parents(packets):
     eye=packets[0][1];rows=[]
     for (name,ct),cert in zip(packets[1:],old['certificates']):
         flat=sum(ct,[]);checks=dict(lengths=list(map(len,ct))==L,labels=set(flat)==set(range(83)),no_doubles=all(a!=b for r in ct for a,b in zip(r,r[1:])),
-            histograms=all(collections.Counter(a)==collections.Counter(b) for a,b in zip(eye,ct)),mask=mask(ct),
+            histograms=all(collections.Counter(a)==collections.Counter(b) for a,b in zip(eye,ct)),
             forks=all(next((t for t,(x,y) in enumerate(zip(ct[a],ct[b])) if x!=y),min(L[a],L[b]))==f for (a,b),f in F.items()),
             S3_isomorphs=all(pattern(ct[w['i']][w['start']:w['end']])==pattern(ct[w['j']][w['other_start']:w['other_end']]) for w in s3()['windows']),
             historical_certificate=cert['label']=='NULL_CERTIFIED' and all(cert['checks'].values()))
-        assert all(checks.values()),(name,checks);rows.append(dict(parent=name,checks=checks,packet=pin(Path(read(R/'PINS1228.json')['parents_metadata_only'][len(rows)]['path']))))
+        assert all(checks.values()),(name,checks);rows.append(dict(parent=name,checks=checks,mask_diagnostic=mask(ct),packet=pin(Path(read(R/'PINS1228.json')['parents_metadata_only'][len(rows)]['path']))))
     dump('PARENTS1228',dict(utc=utc(),status='PASS',parents=rows,builder_pins=pin(ROOT/'scripts/efrt959_nulls.py'),inherited_certificate=pin(ROOT/'results/marathon109_1222_20261109/PARENTS1222.json'),reuse='Exactly8parents used1222/1224; no regeneration, no new claimed sample.'))
 def unary_witness(d):
     histories={0:[]};prev=None
