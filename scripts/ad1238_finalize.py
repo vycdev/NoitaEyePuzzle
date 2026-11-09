@@ -2,10 +2,13 @@
 from ad1238_run import *
 
 def prose_spacing(s):
+ fixes={'toA27':'to A27','allplants':'all plants','PublicPG':'Public PG','actualS3':'actual S3','XYZplant':'XYZ plant','globalx/y/zpermutation':'global x/y/z permutation','latentwto q':'latent w to q','ordinaryj/eletters':'ordinary j/e letters','globalx/y/zconstruction':'global x/y/z construction','pilottrigger':'pilot trigger','300 snominal':'300 s nominal','EyeRcalls':'Eye R calls','cribmenus':'crib menus','readableEyeoutputs':'readable Eye outputs','positivecontrols':'positive controls','fullSAT':'full SAT','baselineclang++calls':'baseline clang++ calls','withclang++-O3-std=c++17':'with `clang++ -O3 -std=c++17`','andC12':'and C12','admissionPASS':'admission PASS','admissionFAIL':'admission FAIL','freshplants':'fresh plants','protectedshuffles':'protected shuffles','nativecontrols':'native controls','globalKlein':'global Klein','readablenulls':'readable nulls','exhaustiveHallchecks':'exhaustive Hall checks','legalplants':'legal plants','FIconditionalplants':'FI conditional plants','parentsroots':'parent roots','unequalproducts':'unequal products','keyfits':'key fits','Allboundedsearch':'All bounded search','R9/9':'R 9/9'}
  parts=re.split(r'(`[^`]*`|\[[^\]]*\]\([^)]*\))',s)
  for i in range(0,len(parts),2):
   parts[i]=re.sub(r'(?<=[a-z])(?=[0-9])|(?<=[0-9])(?=[A-Za-z])',' ',parts[i])
- return ''.join(parts).replace('std::movewarnings','`std::move` warnings')
+  for old,new in fixes.items():parts[i]=parts[i].replace(old,new)
+ out=''.join(parts).replace('std::movewarnings','`std::move` warnings').replace('unqualified`std::move`','unqualified `std::move`')
+ return out.replace('02816852 c','`02816852c`').replace('55 d 68 d 544','`55d68d544`').replace('2026-11-09 T','2026-11-09T').replace('2026-11-10 T','2026-11-10T')
 
 def main():
  clock('closeout_start');disk('closeout_start');base=read(R/'LADDER1238.json');imp=read(R/'IMPROVEMENT1238.json');ad=read(R/'TAIL_ADMISSION1238.json');tr=read(R/'TAIL_ROOTS1238.json');sources=read(R/'SOURCES1238.json');controls=read(R/'ENGINE_CONTROLS1238.json');rows=[]
@@ -51,7 +54,7 @@ Start **{START.isoformat()}**, UTC start date2026-11-09; four-hour charged-awake
 
 Initial disk free:26,640,000KiB; launch floor6GiB, own ignored bulk cap3GiB. At most two single-thread numerical children run concurrently; the controller waits/serializes inputs. All {launched} numerical children are reaped, peak{peak}. All explicit persistent outputs are task-local; the initial compiler temporary-directory deviation is disclosed below. No private fixture, scratch search, forbidden host/inventory, long-job clone, game, login, account, job submission, contact, external research post, settings change or other-process intervention. Git pushes are the expressly requested repository checkpoints. Shared ledgers/maps/AGENTS/README were not edited, and no map build was run.
 
-PINS1238 records S3 at02816852c, root/parent metadata at55d68d544, LATE_FREEZE1233 and the unchanged A27v3 rule `cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69`. The exact1230cohort is read only for necessary tail roots, through the1233corrected ciphertext-only caches and their committed hashes. No actual-input key fitting occurred.
+PINS1238 records S3 at `02816852c`, root/parent metadata at `55d68d544`, LATE_FREEZE1233 and the unchanged A27v3 rule `cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69`. The exact1230cohort is read only for necessary tail roots, through the1233corrected ciphertext-only caches and their committed hashes. No actual-input key fitting occurred.
 
 ## Sources and reservations
 
@@ -101,7 +104,7 @@ On the frozen Eye and eight exact1230parents, R survives **{tr['R_survive']}/9**
 
 Compact receipts are under `results/actdec_1238_20261109/`; ignored inputs, evaluator answers, native outputs, sources, tables and binaries are under `generated/ad1238/`. BULK_MANIFEST1238 records SHA256/size entries. The final checks parse every task Python source, verify all children are reaped and check the staged artifact budget/whitespace. Historical pins and receipt bytes are preserved. Initial reservation parsing and Python syntax mistakes were corrected before any affected fresh experiment; their task logs remain in the manifest. Compilation has only nonfatal unqualifiedstd::movewarnings. The two initial direct baselineclang++calls inherited macOS TMPDIR (`/var/folders/hm/mnf_m3g51_d_r70bwck_8pl40000gn/T/`) instead of explicitly setting the repository temp directory. Thus task-local temporary-file confinement was not enforced for those two calls; no system-temp scan or cleanup was performed. All Python-driven compiles and numerical helpers explicitly set TMPDIR/TEMP/TMP to `generated/ad1238/tmp`. This procedural deviation does not change the frozen synthetic inputs or results.
 
-Reproduction from the pushed source pins: run `ad1238_stage0.py` in a clean task directory only to reconstruct its exact reservation snapshot/source inputs; compile `ad1238_solver.cpp` withclang++-O3-std=c++17; run `ad1238_run.py controls`, `freeze`, `ladder`; run `ad1238_make_r1.py`, then `ad1238_r1.py controls_r1`, `freeze_r1`, `improve`; run `ad1238_tail.py freeze_tail`, `main`; finish with `ad1238_finalize.py`. The published freezes identify the actual pre-plant commits; replay must not overwrite the preserved receipts. All seeds, source byte hashes and table hashes are pinned. Native cap timing and beam totals are machine dependent.
+Reproduction from the pushed source pins: run `ad1238_stage0.py` in a clean task directory only to reconstruct its exact reservation snapshot/source inputs; compile `ad1238_solver.cpp` withclang++-O3-std=c++17; run `ad1238_run.py controls`, `freeze`, `ladder`; run `ad1238_make_r1.py`, then `ad1238_r1.py controls_r1`, `freeze_r1`, `improve`; run `ad1238_tail.py freeze_tail`, `main`; finish with `ad1238_finalize.py`, then `ad1238_verify.py` after the closeout output log has closed. The published freezes identify the actual pre-plant commits; replay must not overwrite the preserved receipts. All seeds, source byte hashes and table hashes are pinned. Native cap timing and beam totals are machine dependent.
 '''
  (ROOT/'notes/ACTDEC_20261109.md').write_text(prose_spacing(text))
  nexttask='Benchmark an unknown-key single-card-bridge decoder on fresh EN/FI plants with the same paired known-prefix ladder.'if admitted(ad)else'Test a source prior that preserves one-card entry meetings while repairing the tail admission target misses, on fresh synthetic plants.'
