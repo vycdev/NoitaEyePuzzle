@@ -2,7 +2,7 @@
 
 No readable Eye text appeared. This executor opened no Eye ciphertext packet and performed no Eye fit; it read the named frozen verdicts and permitted structural parents. Synthetic SAT returns are physical puzzle solutions, not new gate credit.
 
-Start **2026-11-09T02:03:24+00:00**; hard deadline **2026-11-09T05:33:24+00:00**. UTC elapsed is charged as awake time on the owner-declared nonsleeping Mac. A 1200s closeout reserve is enforced before every numerical child. Final evidence checkpoint: 11180.606s charged; 1419.394s unused before closeout Git operations.
+Start **2026-11-09T02:03:24+00:00**; hard deadline **2026-11-09T05:33:24+00:00**. UTC elapsed is charged as awake time on the owner-declared nonsleeping Mac. A 1200s closeout reserve is enforced before every numerical child. Final evidence checkpoint: 11312.916s charged; 1287.084s unused before closeout Git operations.
 
 One numerical worker and one native thread, 6GiB child memory cap; 44 owned children, all reaped. Peak monitored RSS 199.14MiB; peak threads 1. Free disk is checked before each child and with ten-minute job watches; nothing launches below5GiB. All task bulk, temp and caches are under ignored generated/jc1215/.
 
@@ -16,7 +16,9 @@ Latest job state: **finished**, phase **complete**, **38 completed calls**, **2 
 |M1_STERN17|PASS [1027, 1027, None, 1027]|eye_M1_STERN17:UNSAT (279.934s); eye_M1_STERN17_null0:UNSAT (301.629s); eye_M1_STERN17_null1:UNSAT (326.444s); eye_M1_STERN17_null2:UNSAT (305.172s); eye_M1_STERN17_null3:UNSAT (354.741s)|
 |M1_COSTAS19|NOT_RUN: qualification failed []|NOT_RUN: no qualified gate|
 
-Publication duty: [{"designs":["M1_STERN17"],"log":{"bytes":930,"path":"generated/jc1215/logs/publication_2026-11-09T024106.290584+0000.log","sha256":"cd264c45d87d1e861c1af7e8ed9891622e913727b1e4ac61ae63591bc8d1ec56"},"published":[{"bytes":578,"path":"results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_M1_STERN17.json","sha256":"7a61d4137379c24fec0cf92cde7147a235f8324ef4d896b8c2a06cae81fbd4de"}],"returncode":0,"utc":"2026-11-09T02:41:11.145922+00:00"},{"Eye_call":{"cap":3600,"seal":{"input":{"bytes":13957,"path":"generated/m1r1210/basepre/job_production/inputs/eye_M1_STERN17.json","sha256":"9dbb6a91e840315f8696a71c4d9ce81343d41c76ce93e0c2c4f2962b982fb909"},"output":{"bytes":273,"path":"generated/m1r1210/basepre/job_production/calls/eye_M1_STERN17.json","sha256":"4e2c90ab334dc324536ea06ef0f9e1d0a1be1bdf682934d6ae5066c37af04802"},"resource":{"bytes":664,"path":"generated/m1r1210/basepre/job_production/calls/eye_M1_STERN17.resource.json","sha256":"b78fcc16d022e6786e823f21d69ae1eaf521fe4bd8d72886e49d786f79f2b229"},"resource_reason":"EXIT","sealed_before_answers":true,"utc":"2026-11-09T04:45:37.219379+00:00"},"seconds":279.933722125,"spec_sha256":"bc9847ecc5b617665694b7e9981872151b862c70d374419519cc9f2cb01e9ab7","status":"UNSAT"},"Eye_imports":2,"design":"M1_STERN17","event":"WORKER_PICKUP_CONFIRMED","publication":{"commit":"ce939570c7cdd2511fa8a87ce3c4b456cbb7e3e9","path":"results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_M1_STERN17.json","sha256":"7a61d4137379c24fec0cf92cde7147a235f8324ef4d896b8c2a06cae81fbd4de","source":"/Users/vycdev/code/NoitaEyePuzzle-lane3"},"utc":"2026-11-09T04:45:50.393040+00:00"}]. Every actual publication uses the unchanged m1r1210_publish.py sealed-output/resource verifier. Gate failure publishes nothing. Worker pickup requires a source Git object and a recorded Eye launch. No adopted request was needed unless an ADOPTION1215 receipt is present.
+This step published **M1_STERN17**; worker pickup and Eye launch were confirmed for **M1_STERN17**. BEATTY17 was already published and was pinned here. The unchanged m1r1210_publish.py verifier checked the sealed synthetic outputs and resource receipts before source publication; exact freezes, commits and timestamps are in PUBLICATION1215. No adopting request was needed. The source-only mirror adapter passed its verification test without publishing anything or opening an Eye input.
+
+COSTAS19 qualification: EN CAPPED at3600.691s, 278,896/17,423,360 outer tuples; FI CAPPED at3600.425s, 883,203/17,423,360 outer tuples. Both full sweeps are required; no COSTAS19 gate, freeze or Eye call was admitted. These caps are power limits, not family exclusions.
 
 |Packet|Outer tuples|Prefilter rejected|Prefilter survivors|Offset nodes|Plaintext branches|
 |---|---:|---:|---:|---:|---:|
@@ -28,6 +30,9 @@ Publication duty: [{"designs":["M1_STERN17"],"log":{"bytes":930,"path":"generate
 
 M1_BEATTY17: same broad root/offset-pruning stage as parents = **True**; identical counts = **False**. Instrumented parent counters match frozen receipts in 4/4 replays. Full first-empty-domain histograms and offset-domain/Hall rejection counts are in ROOT_LOCATION1215_M1_BEATTY17; scalar first-outer traces, if completed, are in FIRST_CONSTRAINT1215_M1_BEATTY17. Offset nodes are not plaintext branches or certified first-death cells. The exact Eye first-empty cell is unobserved: its frozen output omits that trace, and the task forbids replay on Eye bytes.
 
+
+|Packet|Outer tuples|Prefilter rejected|Prefilter survivors|Offset nodes|Plaintext branches|
+|---|---:|---:|---:|---:|---:|
 |Eye M1_STERN17|17423360|17192421|13147|28736|0|
 |parent0 M1_STERN17|17423360|17193178|12390|27772|0|
 |parent1 M1_STERN17|17423360|17194773|10795|22786|0|
@@ -59,11 +64,11 @@ The four STERN17 synthetic controls were prepared and sealed while its gated Eye
 
 FIRST_CONSTRAINT_COMPLETE1215 locates the first failed scalar constraint for all four BEATTY17 parents at the first unaliased outer tuple: parents0/2 have empty group-unary domains at body8 cells112/104; parents1/3 have empty per-body offset domains at body2 cells114/78 (offset0). These are tuple/branch traces, not a universal model first-death cell.
 
-|Feature construction|Constructed|Decoder verdicts|
-|---|---|---|
-|FEATURE1215_MAP18|4/4; ['OPTIMAL', 'OPTIMAL', 'OPTIMAL', 'OPTIMAL']|['SAT', 'SAT', 'SAT', 'SAT']|
-|FEATURE1215_MAP18_MASK|4/4; ['OPTIMAL', 'OPTIMAL', 'OPTIMAL', 'OPTIMAL']|['SAT', 'SAT', 'SAT', 'SAT']|
-|FEATURE1215_MAP18_MASK_NODOUBLE|4/4; ['OPTIMAL', 'OPTIMAL', 'OPTIMAL', 'OPTIMAL']|['SAT', 'SAT', 'SAT', 'SAT']|
+|Feature construction|Constructed / decoded SAT|Maps /18|Opening equalities /240|Mask positions /49|Adjacent equalities|
+|---|---|---|---|---|---|
+|FEATURE1215_MAP18|4/4 constructed; 4/4 SAT|18 each|240 each|31, 30, 32, 31|35, 48, 58, 52|
+|FEATURE1215_MAP18_MASK|4/4 constructed; 4/4 SAT|18 each|240 each|49 each|24, 49, 43, 27|
+|FEATURE1215_MAP18_MASK_NODOUBLE|4/4 constructed; 4/4 SAT|18 each|240 each|49 each|0 each|
 
 The three BEATTY17 feature levels are coupled across the same four fresh keys/source draws, with tau fixed to constant1. They are legal members of the design, not an unconditional sample from its uniform memory-key prior. CP-SAT frees the requested passage/mask cells (plus initial double-adjacent and opening-equivalent cells for the last level) and retains fresh prose elsewhere. It uses synthetic glyphs only, exact bijective equality patterns, at least3repeated positions and at most25% literal agreement per passage. The declared18windows are required; exact Eye within-window patterns, maximal borders and histograms are not fitted. Construction INFEASIBLE would be conditional on a fixed key/retained prose, not full-design illegality; UNKNOWN/CAPPED is not rejection. Every constructed packet was independently physically verified, sealed, and decoded with the unchanged1800s R binary.
 
