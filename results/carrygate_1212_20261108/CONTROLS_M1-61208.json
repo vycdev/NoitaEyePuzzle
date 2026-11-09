@@ -1,0 +1,50 @@
+{
+  "physical_reencryption": true,
+  "status": "PASS",
+  "supplied_key": {
+    "branches": 1028,
+    "complete": true,
+    "global_settings": 1,
+    "max_depth": 1027,
+    "memo_hits": 0,
+    "monitor": {
+      "bytes": 390,
+      "path": "generated/cg1212/logs/control_M1-6.monitor.json",
+      "sha256": "df154fb13ddd8cb133b78367f03103a2bc6c86642b845ad9c2e74b3b0746158b"
+    },
+    "nodes": 10,
+    "output": {
+      "bytes": 3350,
+      "path": "generated/cg1212/outputs/control_M1-6.json",
+      "sha256": "0a8dc90751993d7f5c9c807abd57a0f16a9ff374aae81bfcef9287d96381ca7c"
+    },
+    "relaxation_survivors": 1,
+    "seconds": 0.160940708,
+    "solved_horizon": 1027,
+    "status": "SAT",
+    "tag": "control_M1-6"
+  },
+  "wrong_skeleton": {
+    "branches": 1,
+    "complete": true,
+    "global_settings": 1,
+    "max_depth": 0,
+    "memo_hits": 0,
+    "monitor": {
+      "bytes": 387,
+      "path": "generated/cg1212/logs/fault_M1-6.monitor.json",
+      "sha256": "88ad753377ba791153858206932ebc53abead979ad9fa049dc5ba902ab2f85bc"
+    },
+    "nodes": 10,
+    "output": {
+      "bytes": 173,
+      "path": "generated/cg1212/outputs/fault_M1-6.json",
+      "sha256": "5a879e83912199c6e55d54ea1d2127bf88ae3424f5446e270a6afd28ec63a703"
+    },
+    "relaxation_survivors": 1,
+    "seconds": 0.005482083,
+    "solved_horizon": 0,
+    "status": "UNSAT",
+    "tag": "fault_M1-6"
+  }
+}
