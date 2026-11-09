@@ -6,9 +6,10 @@ def main():
     cfg=next(x for x in read(ROOT/'results/m1red_1210_20261108/FREEZE_JOB1210.json')['runtime']['designs'] if x['name']==name);eye=read(j/f'calls/eye_{name}.json');parents=read(j/f'calls/parent_{name}.json')['parents'];rows=[]
     for i,p in enumerate(parents):
         tag=f'ROOT_ONLY_{name}_PARENT{i}'
-        if (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()<425+RESERVE:
+        available=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()-RESERVE-25
+        if available<30 and not (R/f'SEAL_{tag}.json').exists():
             rows.append(dict(parent=i,tag=tag,instrumented=dict(status='NOT_RUN_TIME'),frozen=None,exact_counter_agreement=None));continue
-        o=call(dict(config=cfg,ct=p['ct']),420,tag,True);rows.append(dict(parent=i,tag=tag,instrumented=o,frozen=None,exact_counter_agreement=None))
+        cap=max(1,min(420,int(available)));o=call(dict(config=cfg,ct=p['ct']),cap,tag,True);actual_cap=read(R/f'CALL_{tag}.json')['cap'];rows.append(dict(parent=i,tag=tag,replay_cap=actual_cap,instrumented=o,frozen=None,exact_counter_agreement=None))
         save(eye,rows,j)
     save(eye,rows,j);clock('STERN_root_location_complete');checkpoint('STERN17 root-only parent traces and frozen verdict comparison')
 def save(eye,rows,j):
