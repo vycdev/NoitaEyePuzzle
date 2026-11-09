@@ -1,0 +1,1 @@
+Unsubmitted ACTDEC request draft. No job was submitted. Ciphertext-only power and C12 power both failed; no Eye R or BANK1236_SP menu is authorized. No bank entries were opened or called. A future direction needs its own frozen synthetic power demonstration.
