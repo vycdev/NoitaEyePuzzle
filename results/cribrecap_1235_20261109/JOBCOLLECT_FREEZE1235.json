@@ -1,0 +1,81 @@
+{
+  "Eye_parent_payloads_read": 0,
+  "collector": {
+    "bytes": 7288,
+    "path": "scripts/cr1235_collect.py",
+    "sha256": "08fdf300b7fc599ebb219c83c7419492baaf38fa310efda1286fd22965ec1915"
+  },
+  "inherited_freeze": {
+    "bytes": 1514,
+    "path": "results/copyfree_1232_20261109/JOBCOLLECT_FREEZE1232.json",
+    "sha256": "edc2a9fdf0603423e97f837e3b7422c28ca7ec0fed5fe4ced7ab20b7e047f8c1"
+  },
+  "inherited_replay_controls": {
+    "bytes": 2330,
+    "path": "results/copyfree_1232_20261109/JOBCOLLECT_REPLAY_CONTROLS1232.json",
+    "sha256": "455c49556f5846340d8a86cc28cd22c454ec3a9d6cb9eec716df7dbf10391bab"
+  },
+  "only_adaptation": "Storage/receipt names; any ciphertext needed for SAT replay is taken only from the finished job emitted cache/parent artifacts, never the executor original Eye packet. Stop on any exactly re-encrypting realSAT as task directs, regardless of A27.",
+  "prefix_checks": [
+    {
+      "MENU_EXCESS": "MENU_EXCESS",
+      "by_kind": {
+        "decoy": {
+          "UNSAT": 4
+        },
+        "parent": {},
+        "real": {
+          "SAT": 4
+        }
+      },
+      "caps_are_UNKNOWN": true,
+      "complete_equal_prefix": 4,
+      "completed": 8,
+      "prefix_decoy_SAT": 0,
+      "prefix_real_SAT": 4
+    },
+    {
+      "MENU_EXCESS": "NO_MENU_EXCESS",
+      "by_kind": {
+        "decoy": {
+          "UNSAT": 3
+        },
+        "parent": {},
+        "real": {
+          "SAT": 3
+        }
+      },
+      "caps_are_UNKNOWN": true,
+      "complete_equal_prefix": 3,
+      "completed": 6,
+      "prefix_decoy_SAT": 0,
+      "prefix_real_SAT": 3
+    },
+    {
+      "MENU_EXCESS": "NO_MENU_EXCESS",
+      "by_kind": {
+        "decoy": {
+          "CAPPED": 1,
+          "UNSAT": 3
+        },
+        "parent": {},
+        "real": {
+          "SAT": 4
+        }
+      },
+      "caps_are_UNKNOWN": true,
+      "complete_equal_prefix": 2,
+      "completed": 8,
+      "prefix_decoy_SAT": 0,
+      "prefix_real_SAT": 2
+    }
+  ],
+  "required_job_calls": 1146,
+  "rules": "Only after runner reports ended. Verify every SAT output hash, legal key, full independent ciphertext re-encryption and unchanged A27v3; compare complete equal real/decoy prefixes only, any cap/unrun blocks prefix; count parent controls separately. No solver rerun, job intervention or submission.",
+  "unchanged_summary_and_physical_replay_source": {
+    "bytes": 6827,
+    "path": "scripts/cf1232_job.py",
+    "sha256": "fd3581b550520213fcf3b45ee959af7345cd790abdf1ad2b29d5c6c3f258b26e"
+  },
+  "utc": "2026-11-09T20:13:06.864661+00:00"
+}
