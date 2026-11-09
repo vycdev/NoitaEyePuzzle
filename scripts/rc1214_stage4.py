@@ -1,5 +1,8 @@
 """One frozen Eye puzzle call per fresh owner-gate PASS, then legal contrasts."""
 from rc1214_stage3 import *
+import rc1214_stage3 as s3
+def load_selector():
+ s3.load_selector();globals().update({n:getattr(s3,n)for n in ("select","readability")})
 def physical_eye(o,c,ct):
  load_selector();sk=read(ROOT/'results/skelr_1205_20261108/SKELETON1205.json')['levels']['S2'];q,sel=select(o,c,ct,sk);check(q,c,ct,sk);ft=readability(q['plaintext'],27);text='\n'.join(''.join(ABC[a]for a in row)for row in q['plaintext']);return dict(selected=q,selector=sel,features=ft,readable=bool(ft['accepted_v3']),exact_text=text,all1027physically_reencrypted=True,Tier2_candidate=True,solution_claim=False)
 

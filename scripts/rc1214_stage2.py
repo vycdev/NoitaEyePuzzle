@@ -1,6 +1,9 @@
 """Fresh synthetic joint admission and design-legal contrast construction."""
 from rc1214_model import *
 import numpy as np
+import rc1214_model as model
+def source_setup():
+ model.source_setup();globals()["source_packet"]=model.source_packet
 # Extract only independent public feature geometry, avoiding historical imports/writes.
 PUBLIC_PATH=ROOT/'results/famdiv2_1148_20261106/OPENINGTREE1148.json';BIN_ENDS=[4,8,16,24,36,48]
 defs(ROOT/'scripts/m106_1204_stat.py',{'geometry','components','eligible','statistic'},globals())
