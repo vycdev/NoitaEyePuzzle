@@ -10,7 +10,7 @@ def fetch(url,p):
 def main():
  clock('stage0');ps=[]
  old=ROOT/'results/isocopy_1219_20261109';at=ROOT/'results/atlascarry_1217_20261109'
- paths=[ROOT/'results/skelr_1205_20261108/SKELETON1205.json',*[old/(s+'.json') for s in ('ISOCOPY1219','PROOFS1219','FREEZE1219','COPY_CERTIFICATES1219')],*[at/(s+'.json') for s in ('HYBRIDS1217','DEATH_CERTIFICATES1217')],*[ROOT/('scripts/'+s) for s in ('ic1219_models.py','ic1219_engine.py','ic1219_solver.cpp','ic1219_replay.cpp','ic1219_sources.py','ac1217_models.py','ac1217_engine.py','ac1217_solver.cpp','ac1217_sources.py','m61_core751.cpp','efrt959_nulls.py','m62_null_kernel.cpp','m62_null_detect.cpp')],ROOT/'results/map_transport_20261102/MAPW_SIDES.json',ROOT/'results/efrt959_20261103/NULLS_SOUND.json']
+ paths=[ROOT/'results/skelr_1205_20261108/SKELETON1205.json',*[old/(s+'.json') for s in ('ISOCOPY1219','PROOFS1219','FREEZE1219','COPY_CERTIFICATES1219')],*[at/(s+'.json') for s in ('HYBRIDS1217','DEATH_CERTIFICATES1217')],*[ROOT/('scripts/'+s) for s in ('ic1219_models.py','ic1219_engine.py','ic1219_solver.cpp','ic1219_replay.cpp','ic1219_sources.py','ac1217_models.py','ac1217_engine.py','ac1217_solver.cpp','ac1217_sources.py','m61_core751.cpp','efrt959_nulls.py','m62_null_kernel.cpp','m62_null_detect.cpp')],ROOT/'results/map_transport_20261102/MAPW_SIDES.json',ROOT/'results/eye_framing_redteam_959_20261103/NULL_FRESH.json']
  # Resolve the exact validation receipt from the already pinned null source's ledger if renamed.
  for p in paths:
   if p.exists():ps.append(pin(p))

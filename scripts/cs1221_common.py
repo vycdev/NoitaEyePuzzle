@@ -60,7 +60,7 @@ def checkpoint(label,ledger=False):
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
  subprocess.run(['git','-c','pack.threads=1','commit','-m','COPYSPAN step1221: '+label],check=True)
  for _ in range(12):
-  disk('before_push',True)
+  assert shutil.disk_usage(ROOT).free>=6*1024**3
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)
  raise RuntimeError('PUSH_RETRIES_EXHAUSTED')
