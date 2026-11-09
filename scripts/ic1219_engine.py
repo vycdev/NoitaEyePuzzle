@@ -16,6 +16,27 @@ def native_text(spec,cap):
   for b,t in cells:
    aa=atlas(d['index'],k,local(b,t));pp=chart(spec.get('chart_override',d['chart']),b) if t>=ALIGN[b] else tuple(range(83));txt+=' '.join(str(pp[aa[3*a+ctx(s)if d['index']%2==0 else a+27*ctx(s)]])for s in range(states)for a in range(27))+'\n'
  return txt
+def copy_certificate(spec):
+ """Universal necessary certificate for this fixed-chart S2 model only.
+
+ Same source/history/clock gives the same underlying parent site. Each body's
+ entrance chart and naming are bijections, so every full copied block must
+ induce a one-to-one glyph map. This is independent of all fitted key values.
+ """
+ if list(map(len,spec['ct']))!=L or spec.get('root_state',0)!=0 or 'chart_override' in spec:return None
+ if spec.get('ties')!=read(ROOT/'results/skelr_1205_20261108/SKELETON1205.json')['levels']['S2']:return None
+ ct=spec['ct']
+ for group in (range(3),range(3,9)):
+  for b,c in itertools.combinations(group,2):
+   forward={};backward={}
+   for off in range(34):
+    g,h=ct[b][ALIGN[b]+off],ct[c][ALIGN[c]+off]
+    if g in forward and forward[g][0]!=h:
+     old,at=forward[g];return dict(constraint='COPY_ISOMORPHISM',bodies=[b,c],offsets=[at,off],left_glyphs=[g,g],right_glyphs=[old,h],violation='One left glyph would need two distinct right glyphs under a fixed bijection.')
+    if h in backward and backward[h][0]!=g:
+     old,at=backward[h];return dict(constraint='COPY_ISOMORPHISM',bodies=[b,c],offsets=[at,off],left_glyphs=[old,g],right_glyphs=[h,h],violation='Two distinct left glyphs would need the same right glyph under a fixed bijection.')
+    forward[g]=(h,off);backward[h]=(g,off)
+ return None
 def wave(entries,label,not_after=None):
  clock(label);pending=list(entries);active={};outs={};last=time.monotonic()
  try:
@@ -24,7 +45,11 @@ def wave(entries,label,not_after=None):
     tag,spec,cap=pending.pop(0)
     if(not_after is not None and(not_after-dt.datetime.now(dt.timezone.utc)).total_seconds()<cap+8)or(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()<cap+1500:
      outs[tag]=dict(status='NOT_RUN_TIME_LIMIT',seconds=0);continue
-    disk('before:'+tag);ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';np=G/f'tmp/{tag}.native.txt';assert not op.exists()and not(R/f'SEAL_{tag}.json').exists(),tag;write(ip,spec);np.write_text(native_text(spec,cap));f=(G/f'logs/{tag}.log').open('w');cmd=[str(G/'solver'),str(np),str(op)];p=subprocess.Popen(cmd,cwd=ROOT,env=os.environ.copy(),stdout=f,stderr=subprocess.STDOUT);active[p.pid]=dict(tag=tag,p=p,f=f,tick=time.monotonic(),cap=cap,ip=ip,op=op,np=np,reason='EXIT');event('CHILDREN1219',dict(action='launch',label=tag,pid=p.pid,cmd=cmd))
+    disk('before:'+tag);ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';np=G/f'tmp/{tag}.native.txt';assert not op.exists()and not(R/f'SEAL_{tag}.json').exists(),tag;write(ip,spec)
+    tick=time.monotonic();cert=copy_certificate(spec)
+    if cert is not None:
+     o=dict(status='UNSAT',complete=True,seconds=time.monotonic()-tick,branches=0,max_depth=0,orientations_tested=0,where='COPY_ISOMORPHISM_PRECHECK',certificate=cert);write(op,o);outs[tag]=o;dump('SEAL_'+tag,dict(utc=utc(),input=pin(ip),output=pin(op),cap=cap,elapsed=o['seconds'],sealed_before_grading=True,exact_necessary_certificate=True));continue
+    np.write_text(native_text(spec,cap));f=(G/f'logs/{tag}.log').open('w');cmd=[str(G/'solver'),str(np),str(op)];p=subprocess.Popen(cmd,cwd=ROOT,env=os.environ.copy(),stdout=f,stderr=subprocess.STDOUT);active[p.pid]=dict(tag=tag,p=p,f=f,tick=time.monotonic(),cap=cap,ip=ip,op=op,np=np,reason='EXIT');event('CHILDREN1219',dict(action='launch',label=tag,pid=p.pid,cmd=cmd))
    for pid,x in list(active.items()):
     p=x['p'];elapsed=time.monotonic()-x['tick']
     if p.poll()is None and elapsed>x['cap']+8:x['reason']='TIME';p.terminate()
