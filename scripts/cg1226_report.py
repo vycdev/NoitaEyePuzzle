@@ -23,7 +23,7 @@ def report(final=False):
   for x in deferred:lines.append(f"- {x['name']}: cap {x['cap']:.3f}s, needed {x['required']:.3f}s, remaining {x['remaining']:.3f}s. Deferred, not excluded.")
  for name in ['H_TRANSPORT1226_DEFERRED','STRICT1226_DEFERRED','STRICT1226','STRICT_CONTROLS1226','STRICT_ADMISSION1226','STRICT_ROOT1226','STRICT_PILOT1226','STRICT_PILOT_DEFERRED1226','STRICT_GATE_DEFERRED1226']:
   if(R/(name+'.json')).exists():
-   x=read(R/(name+'.json'));summary={k:x[k]for k in ['status','reason','plants','strict_spans','admitted','POWERED','null_status','gate_cap','remaining','required']if k in x and not isinstance(x[k],(dict,list))};lines += ['',name+': '+json.dumps(summary,sort_keys=True)+'. Exact receipt: results/contgate_1226_20261109/'+name+'.json.']
+   x=read(R/(name+'.json'));summary={k:x[k]for k in ['status','reason','plants','strict_spans','admitted','POWERED','null_status','gate_cap','remaining','required']if k in x and not isinstance(x[k],(dict,list))};lines += ['',name+(': '+json.dumps(summary,sort_keys=True)if summary else '')+'. Exact receipt: results/contgate_1226_20261109/'+name+'.json.']
  if(R/'STRICT_ADMISSION1226.json').exists():
   a=read(R/'STRICT_ADMISSION1226.json');lines += ['',f"Strict admission used 200 fresh packets per language: EN joint {a['languages']['EN']['joint']}/200 and FI joint {a['languages']['FI']['joint']}/200, with no target marginal misses and a complete physical witness."]
  if(R/'STRICT_NONIDENTITY_AUDIT1226.json').exists():
@@ -35,10 +35,11 @@ def report(final=False):
  summary=f"CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powered transport decoders with fresh plants and matched nulls. No readable Eye text appeared; exact finite UNSATs and full-cap deferrals are preserved without a family exclusion."if not readable else'CONTGATE produced a readable independently re-encrypted Eye candidate. Stop for independent Tier 2 verification.'
  pending=['# Step 1226 pending Tier 1 rows','',summary,'','|ID|Hypothesis|Expected observation|Test|Verdict and numbers|','|---|---|---|---|---|']
  if death:pending.append(f"|CONTGATE1226-DEATH|A single frozen Saddle clause group causes Eye death|Relaxation separates Eye from parents|50 positive plants, historical replay, six 600s diagnostic rungs|NOTHING / {death['label']}; 300/300 positive witnesses; see CONTGATE report|")
- for g in gates:pending.append(f"|CONTGATE1226-{g['name']}|Powered continuing-transport R recovers puzzle plants and might decode Eye|Owner gate PASS then one frozen Eye call|4 fresh plants + 4 matched nulls, cap {g['cap_seconds']:.3f}s|{g['status']}, {g['successes']}/4 plants; see exact Eye/comparison receipt|")
+ for g in gates:pending.append(f"|CONTGATE1226-{g['name']}|Powered continuing-transport R recovers puzzle plants and might decode Eye|Owner gate PASS then one frozen Eye call|4 fresh plants + 4 matched nulls, cap {g['cap_seconds']:.3f}s|UNCLEAR / gate {g['status']}, {g['successes']}/4 plants; Eye R UNKNOWN; see exact comparison receipt|")
  for name in ['STRICT1226','STRICT_ADMISSION1226','STRICT_PILOT1226']:
   if(R/(name+'.json')).exists():
    x=read(R/(name+'.json'));pending.append('|CONTGATE1226-'+name+'|A public SWAP transport makes every reduced span nonliteral|200/200 strict copy controls then admission/pilot/gate|Frozen public construction and fresh reserved sources|UNCLEAR / '+str(x.get('status',x.get('admitted',x.get('POWERED'))))+'; exact numbers in CONTGATE report|')
+ if(R/'STRICT_ROOT1226.json').exists():pending.append('|CONTGATE1226-STRICT_ROOT|All18 reduced spans are nonliteral|Eye passes the strict input rule|Frozen root after200positive controls and400admission plants|NOTHING: Eye+8parents each17/18, allreject; no pilot/gate/R for this stronger source assumption|')
  for x in deferred:pending.append(f"|CONTGATE1226-DEFER-{x['name']}|Same frozen powered decoder|Full equal-cap gate and Eye slot fit|Corrected call-by-call scheduler|UNCLEAR: deferred cap {x['cap']:.3f}s, needs {x['required']:.3f}s; not excluded|")
  (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
  (ROOT/'notes/pending/step1226_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
