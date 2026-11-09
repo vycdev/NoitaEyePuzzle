@@ -2,20 +2,25 @@
 import tk1231_tail as t
 from tk1231_common import *
 
-def run():
-    clock('stage4_start',True);dump('STAGE4_START1231',dict(utc=utc(),seconds=clock('stage4'),stop=(DEADLINE-dt.timedelta(minutes=20)).isoformat()))
-    if not t.available(1800):
-        dump('STAGE4_LIMIT1231',dict(stage='copyfree',blocker='Hard time limit: full two-wave900s pilot plus preparation does not fit before20minutecloseout.'));checkpoint('stage4 time limit');return
-    t.copyfree_freeze();powered=t.copyfree()
-    if powered:
-        import tk1231_rungs as r
-        if r.gate('copyfree',[],[],4231504000,'joint',pin(R/'COPYFREE1231.json')) and r.eye('copyfree'):return
+def run(start='copyfree'):
+    if start=='copyfree':
+        clock('stage4_start',True);dump('STAGE4_START1231',dict(utc=utc(),seconds=clock('stage4'),stop=(DEADLINE-dt.timedelta(minutes=20)).isoformat()))
+        if not t.available(1800):
+            dump('STAGE4_LIMIT1231',dict(stage='copyfree',blocker='Hard time limit: full two-wave900s pilot plus preparation does not fit before20minutecloseout.'));checkpoint('stage4 time limit');return
+        t.copyfree_freeze();powered=t.copyfree()
+        if powered:
+            import tk1231_rungs as r
+            if r.gate('copyfree',[],[],4231504000,'joint',pin(R/'COPYFREE1231.json')) and r.eye('copyfree'):return
+    else:
+        assert start=='drop' and (R/'COPYFREE1231.json').exists();clock('stage4_resume',True);dump('STAGE4_RESUME1231',dict(utc=utc(),start=start,scientific_calls_repeated=0))
     if not t.available(120):return
     t.drop_freeze();t.drop_nulls();t.drop_actual_freeze();t.drop_actual()
-    if t.available(1500):
+    import tk1231_containment as containment
+    containment.main();checkpoint('stage4b full18 bounds deduced from subset witnesses')
+    if t.available(420):
         import tk1231_dihedral as d
         d.freeze();d.run();d.freeze_actual();d.actual()
-    else:dump('D83_LIMIT1231',dict(status='NOT_RUN_TIME_LIMIT',remaining_seconds=(t.TAIL_STOP-dt.datetime.now(dt.timezone.utc)).total_seconds(),needed_seconds=1500,blocker='Hard time limit after ordered window-drop stage.'))
+    else:dump('D83_LIMIT1231',dict(status='NOT_RUN_TIME_LIMIT',remaining_seconds=(t.TAIL_STOP-dt.datetime.now(dt.timezone.utc)).total_seconds(),needed_seconds=420,blocker='Hard time limit: no room for a full300second two-pool decision and its fresh freeze/control bookkeeping.'))
     import tk1231_rungs as r
     data=read(R/'DROP_ACTUAL1231.json');candidates=[]
     for row in data['rows']:

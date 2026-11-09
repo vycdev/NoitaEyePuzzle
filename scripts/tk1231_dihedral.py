@@ -83,17 +83,17 @@ def solve_d(obs,pool,cap=2,known=None,decision6=False):
 
 def freeze():
     clock('stage4c_freeze',True);assert read(R/'D83_SAT_ORACLE1231.json')['status']=='PASS'
-    dump('D83_FREEZE1231',dict(utc=utc(),code=[pin(ROOT/p) for p in ['scripts/tk1231_dihedral.py','scripts/tk1231_dsat.py','scripts/tk1231_closure.py','scripts/tk1231_completion.py','scripts/nc1227_engine.py','scripts/nc1227_plants.py']],source=pin(R/'SOURCES1231.json'),backend='Z3 '+__import__('z3').get_version_string(),small_oracle=pin(R/'D83_SAT_ORACLE1231.json'),provenance=pin(PROVENANCE),seed_base=4231700000,pools=list(POOLS),plants_per_pool=200,counts=[0,1,2,4],languages=['EN','FI'],case_cap=3,nulls=200,null_cap=2,power='Allzero minima0; allphysical upper<=count;>=18/20 at1and2 per language/pool. Unknown is failure. Labels only if powered.',actual_cap=300,model='Unchanged1227static common-naming dihedral window law; separate from dynamicTC run-splitting. Stage1case-wide exact hitting is reused; chart coloring alone cannot enforce dihedral group membership. Incremental binary-coordinate SAT enforces exact dihedral modular additions and all-different naming; no unsound transfer of dynamicTC cuts. Twelve independent exhaustive small static group cases must pass before fresh plants.',Eye='Only after a separate pushed D83_ACTUAL_FREEZE1231; one<=6decision perpool, no decode.'))
+    dump('D83_FREEZE1231',dict(utc=utc(),code=[pin(ROOT/p) for p in ['scripts/tk1231_dihedral.py','scripts/tk1231_dsat.py','scripts/tk1231_closure.py','scripts/tk1231_completion.py','scripts/nc1227_engine.py','scripts/nc1227_plants.py']],source=pin(R/'SOURCES1231.json'),backend='Z3 '+__import__('z3').get_version_string(),small_oracle=pin(R/'D83_SAT_ORACLE1231.json'),provenance=pin(PROVENANCE),seed_base=4231700000,pools=list(POOLS),plants_per_pool=200,counts=[0,1,2,4],languages=['EN','FI'],case_cap=3,nulls=200,null_cap=2,power='Allzero minima0; allphysical upper<=count;>=18/20 at1and2 per language/pool. Unknown is failure. Labels only if powered.',actual_cap=300,actual_reserve_seconds=390,synthetic_stop='Stop new plant/null cases390seconds before the20minutecloseout cutoff; unrun controls count as failures for POWERED. Preserve a full300second two-pool structural decision wave plus freeze/checkpoint overhead.',model='Unchanged1227static common-naming dihedral window law; separate from dynamicTC run-splitting. Stage1case-wide exact hitting is reused; chart coloring alone cannot enforce dihedral group membership. Incremental binary-coordinate SAT enforces exact dihedral modular additions and all-different naming; no unsound transfer of dynamicTC cuts. Twelve independent exhaustive small static group cases must pass before fresh plants.',Eye='Only after a separate pushed D83_ACTUAL_FREEZE1231; one<=6decision perpool, no decode.'))
     checkpoint('stage4c static dihedral sensitivity freeze')
 def plant_job(job):
     pool,i=job;pi=list(POOLS).index(pool);lang=['EN','FI'][i%2];count=[0,1,2,4][(i//2)%4];seed=4231700000+pi*1000+i
-    if (DEADLINE-dt.timedelta(minutes=20)-dt.datetime.now(dt.timezone.utc)).total_seconds()<10:return dict(pool=pool,language=lang,count=count,ordinal=i//8,seed=seed,k_min=None,lower=0,upper=None,localized=False,seconds=0,status='NOT_RUN_TIME_LIMIT')
+    if (DEADLINE-dt.timedelta(minutes=20)-dt.datetime.now(dt.timezone.utc)).total_seconds()<390:return dict(pool=pool,language=lang,count=count,ordinal=i//8,seed=seed,k_min=None,lower=0,upper=None,localized=False,seconds=0,status='NOT_RUN_TIME_LIMIT')
     clock('D83plant:'+str(seed),True)
     obs,a=plant(lang,seed,'D83',count,pool);assert witness(obs,a['key'],a['V']);r=solve_d(obs,pool,3,a);assert r['upper'] is not None and r['upper']<=count and (count!=0 or r['k_min']==0);tag=f'd83_{pool}_{i}';write(G/f'inputs/{tag}.json',dict(obs=obs));write(G/f'answers/{tag}.json',a);write(G/f'outputs/{tag}.json',r)
     return dict(pool=pool,language=lang,count=count,ordinal=i//8,seed=seed,k_min=r['k_min'],lower=r['lower'],upper=r['upper'],localized=r['k_min']==count,seconds=r['seconds'],status=r['status'])
 def null_job(job):
     pool,i=job
-    if (DEADLINE-dt.timedelta(minutes=20)-dt.datetime.now(dt.timezone.utc)).total_seconds()<20:return dict(pool=pool,i=i,minimum=None,lower=0,upper=None,status='NOT_RUN_TIME_LIMIT')
+    if (DEADLINE-dt.timedelta(minutes=20)-dt.datetime.now(dt.timezone.utc)).total_seconds()<390:return dict(pool=pool,i=i,minimum=None,lower=0,upper=None,status='NOT_RUN_TIME_LIMIT')
     seed=4231750000+i;obs,a=plant(['EN','FI'][i%2],seed,'D83',0);no=null(obs,seed+1000);r=solve_d(no,pool,2);tag=f'd83_null_{pool}_{i}';write(G/f'inputs/{tag}.json',dict(obs=no));write(G/f'outputs/{tag}.json',r)
     return dict(pool=pool,i=i,seed=seed,minimum=r['k_min'],lower=r['lower'],upper=r['upper'],status=r['status'],seconds=r['seconds'])
 
@@ -101,7 +101,7 @@ def run():
     from concurrent.futures import ThreadPoolExecutor
     pushed('D83_FREEZE1231');clock('stage4c_synthetics',True);rows=[]
     with ThreadPoolExecutor(max_workers=2) as ex:
-      for r in ex.map(plant_job,itertools.product(POOLS,range(200))):
+      for r in ex.map(plant_job,[(pool,i) for i in range(200) for pool in POOLS]):
         rows.append(r)
         if len(rows)%20==0:dump('D83_PROGRESS1231',dict(rows=rows));print('D83plants',len(rows),flush=True)
     powers=[]
@@ -109,7 +109,7 @@ def run():
         rr=[r for r in rows if r['pool']==pool];loc={lang:{str(c):sum(r['localized'] for r in rr if r['language']==lang and r['count']==c and r['ordinal']<20) for c in [1,2]} for lang in ['EN','FI']}
         powers.append(dict(pool=pool,localization=loc,POWERED=len(rr)==200 and all(r['k_min']==0 for r in rr if r['count']==0) and all(v>=18 for z in loc.values() for v in z.values())))
     dump('D83_PILOT1231',dict(rows=rows,powers=powers));checkpoint('stage4c dihedral synthetic power')
-    jobs=list(itertools.product(POOLS,range(200)));nn=[]
+    jobs=[(pool,i) for i in range(200) for pool in POOLS];nn=[]
     with ThreadPoolExecutor(max_workers=2) as ex:
       for rr in ex.map(null_job,jobs):
         nn.append(rr)
