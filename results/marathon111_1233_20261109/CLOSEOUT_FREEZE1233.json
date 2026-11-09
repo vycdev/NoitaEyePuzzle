@@ -1,0 +1,11 @@
+{
+  "checks": "All own Python sources parse, owned worker peak<=2 and every child reaped, disk floors, A27 table hash, historical frozen own-code hashes still recoverable from Git. Split inventory chunks below1MiB and two checkpoint batches below5MiB.",
+  "code": {
+    "bytes": 5097,
+    "path": "scripts/m111_1233_closeout.py",
+    "sha256": "8dca711623fac0f1dddb754d354997268be2bf8387a35dde7185d04991600b89"
+  },
+  "exclude": "Mutable tmp directory and inventory self-reference. Symlinks rejected. Final workers must all be reaped before inventory.",
+  "scope": "Integrity inventory only of task-local ignored generated artifacts; no new fitting, scoring or actual-input read. Original Eye/parent cache files are not opened: their existing frozen access-log pins are copied as metadata. No source clone is revisited.",
+  "utc": "2026-11-09T21:42:06.413034+00:00"
+}
