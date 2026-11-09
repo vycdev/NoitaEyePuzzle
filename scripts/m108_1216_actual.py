@@ -7,7 +7,7 @@ def source_refresh():
  paths=[p for p in names if p.startswith('results/') and re.search(r'(?<!\d)12(?:0[4-9]|1[0-5])(?!\d)',p) and p.endswith('.json') and re.search(r'(?:^|_)RESERVATIONS?(?:\d|_|\.)',Path(p).name,re.I)]
  def visit(x,path):
   if isinstance(x,dict):
-   if x.get('book') in ids:hits.append(dict(path=path,book=x['book'],role=x.get('role')))
+   if type(x.get('book')) in (int,str) and x['book'] in ids:hits.append(dict(path=path,book=x['book'],role=x.get('role')))
    for k,v in x.items():
     if not any(w in k.lower() for w in ('metadata','prior','excluded','inherited','conflict','hits','audit')):visit(v,path+'/'+k)
   elif isinstance(x,list):

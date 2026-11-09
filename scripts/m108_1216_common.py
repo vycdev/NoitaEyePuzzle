@@ -63,13 +63,22 @@ def checkpoint(label):
     paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('m108_1216_*')]
     paths += [str(R.relative_to(ROOT)), 'notes/MARATHON108_20261109.md','notes/pending/step1216_IDEAS_ROWS.md']
     paths=[p for p in paths if (ROOT/p).exists()]
-    subprocess.run(['git','add','--',*paths],check=True)
-    subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
-    subprocess.run(['git','diff','--cached','--check'],check=True)
-    if subprocess.run(['git','diff','--cached','--quiet']).returncode==0: return
-    subprocess.run(['git','-c','pack.threads=1','commit','-m','MARATHON108 step1216: '+label],check=True)
+    def save_owned(suffix):
+        subprocess.run(['git','add','--',*paths],check=True)
+        subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
+        subprocess.run(['git','diff','--cached','--check'],check=True)
+        if subprocess.run(['git','diff','--cached','--quiet']).returncode:
+            subprocess.run(['git','-c','pack.threads=1','commit','-m','MARATHON108 step1216: '+suffix],check=True)
+    save_owned(label)
     for _ in range(12):
         if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
-        subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)
+        # Our independent monitor can append a resource receipt during push.
+        # Preserve those owned writes in another ordinary commit, never stash,
+        # reset, amend a pushed freeze or drop the live receipt.
+        save_owned('preserve live resource receipts before rebase')
+        pull=subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],timeout=60)
+        if pull.returncode:
+            dirty=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+            assert dirty and all(p.startswith(str(R.relative_to(ROOT))+'/') or p.startswith('scripts/m108_1216_') or p in ('notes/MARATHON108_20261109.md','notes/pending/step1216_IDEAS_ROWS.md') for p in dirty),('REBASE_EXTERNAL_FAILURE',dirty)
     raise RuntimeError('PUSH_RETRIES_EXHAUSTED')
 if __name__=='__main__': checkpoint(sys.argv[1])
