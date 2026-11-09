@@ -17,7 +17,7 @@ def build(which):
  setup();pushed('PILOT_FREEZE1237');f=read(R/'PILOT_FREEZE1237.json');cfg=f['host'];entries=[]
  seeds=[f['sanity']['seed']]if which=='sanity'else f['stage2']['seeds'];langs=['EN']if which=='sanity'else f['stage2']['languages']
  for i,(seed,lang)in enumerate(zip(seeds,langs)):
-  pt,prov=natural_packet(lang,612371000000+(0 if which=='sanity'else1000)+i);opening=[''.join(ABC[a]for a in row[:12])for row in pt];key,sig=draw(seed,cfg);ct=encode(cfg,key,sig,pt);answer=dict(plaintext=pt,key=key,sigma=sig,provenance=prov,language=lang,seed=seed);verify(dict(status='SAT',**answer),ct)
+  pt,prov=natural_packet(lang,612371000000+(0 if which=='sanity'else 1000)+i);opening=[''.join(ABC[a]for a in row[:12])for row in pt];key,sig=draw(seed,cfg);ct=encode(cfg,key,sig,pt);answer=dict(plaintext=pt,key=key,sigma=sig,provenance=prov,language=lang,seed=seed);verify(dict(status='SAT',**answer),ct)
   write(G/f'answers/{which}_{i}.json',answer)
   if which=='sanity':
    false=opening.copy();s=list(false[3]);s[11]=ABC[(ABC.index(s[11])+1)%27];false[3]=''.join(s);decoy=false
