@@ -2093,6 +2093,124 @@
       "read_only": true,
       "state": "running",
       "utc": "2026-11-09T04:06:09.962178+00:00"
+    },
+    {
+      "Eye_imports": 1,
+      "active": {
+        "qualification_M1_COSTAS19_1": {
+          "cap": 3600,
+          "deadline": "2026-11-09T04:40:57.863272+00:00",
+          "spec_sha256": "94224b72522ce4c3ff015acd12927ad5b3a2f4242a3af7a4adf69a461c0ad7f7"
+        }
+      },
+      "completed_calls": 31,
+      "current": {
+        "accepted": 1794183487,
+        "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-basepre_job_1210-20261109T001807",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/m1r1210_resume_launch.py"
+        ],
+        "deadline": 1794341887,
+        "max_hours": 44.0,
+        "name": "basepre_job_1210",
+        "purpose": "Resume unchanged BASEPRE decoder and12sealedcalls after Git metadata sandbox denial. Authorized source clone publishes GatePASS freezes; worker reads them only. Same seeds,inputs,nulls,caps,owner rule; absolute original/new deadline minus1h; no completed R repeats.",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+        "step": 1210,
+        "workers": 1
+      },
+      "designs": {
+        "M1_BEATTY17": {
+          "Eye": {
+            "one_Eye_R_call": true,
+            "publication": {
+              "bytes": 580,
+              "path": "results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_M1_BEATTY17.json",
+              "sha256": "b17a840d9b0a16ca15ddc4ba716bad7431a6183fb13ecc8fa395e23212e47b8e"
+            },
+            "readability_report_only": true,
+            "readable_Eye": false,
+            "rows": [
+              {
+                "readable": false,
+                "seconds": 270.164869458,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17"
+              },
+              {
+                "readable": false,
+                "seconds": 283.002617791,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17_null0"
+              },
+              {
+                "readable": false,
+                "seconds": 268.996087583,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17_null1"
+              },
+              {
+                "readable": false,
+                "seconds": 274.750512583,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17_null2"
+              },
+              {
+                "readable": false,
+                "seconds": 271.18858475,
+                "selection": {
+                  "members": [],
+                  "selected": "none"
+                },
+                "status": "UNSAT",
+                "tag": "eye_M1_BEATTY17_null3"
+              }
+            ]
+          },
+          "gate": "PASS",
+          "status": "DONE"
+        },
+        "M1_COSTAS19": {
+          "Eye": {},
+          "gate": null,
+          "status": null
+        },
+        "M1_STERN17": {
+          "Eye": {},
+          "gate": "PASS",
+          "status": null
+        }
+      },
+      "effective_deadline": "2026-11-10T20:18:07+00:00",
+      "phase": "qualification_M1_COSTAS19",
+      "published_freezes": {
+        "M1_BEATTY17": {
+          "commit": "269f075fb0abff09c60a74b93f413f17c397be52",
+          "path": "results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_M1_BEATTY17.json",
+          "sha256": "b17a840d9b0a16ca15ddc4ba716bad7431a6183fb13ecc8fa395e23212e47b8e",
+          "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3"
+        }
+      },
+      "read_only": true,
+      "state": "running",
+      "utc": "2026-11-09T04:11:33.788897+00:00"
     }
   ]
 }
