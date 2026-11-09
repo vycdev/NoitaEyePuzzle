@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1217 -->
+## Daily summary — November9,2026, step1217
+
+We tested seven ways to use letter memory with the new picture-based puzzle layouts.
+Six passed the English and Finnish practice checks, and all six let both the real messages and eight comparison samples pass the early screen.
+The three selected decoders passed their controls and recovered every character in both practice messages.
+Two final practice checks passed, but every completed real-message check rejected the model before searching for text and no readable Eye text appeared.
+The next task is to test fixed later-message coordinate changes that let copied words produce matching patterns with different symbol names.
+<!-- END_DAILY_STEP1217 -->
+
 <!-- BEGIN_DAILY_STEP1214 -->
 ## Daily summary — November 9, 2026, step 1214
 
@@ -27230,3 +27240,18 @@ JOBCONTRAST1215 is in progress: frozen BEATTY17 root localization and design-leg
 |1214 chart replacements|1|Replacing only the fixed suffix chart can yield a powered puzzle decoder and useful legal contrasts.|Six zero-extra-bit body charts, universal separation witnesses, fresh joint admission, supplied-key and wrong-skeleton controls,1800s pilot/gates.|NOTHING — eligible []; retained []; gates [{'name': 'GATE1214_BODY_ODD_POWER', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_BODY_SCALE', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_BODY_SCALE_POWER', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_BODY_SQUARE_SCALE', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_BODY_CENTERED_INVERSE', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_COMMON_ID', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}]; Eye []; no broad exclusion.|[Admission](../results/rootcore_1214_20261109/ADMISSION1214.json), [report](ROOTCORE_20261109.md).|
 |1214 historical map upkeep|1|Exact host scopes prevent overreading prior puzzle rejections.|Fold pending rows byte for byte and add CORE1211, suffix exclusion1211, two warp Eye verdicts and CARRY1212.|Parents UNSAT too, little Eye-specific contrast; no new experiment or SIGNAL from map entries.|[Fold receipt](../results/rootcore_1214_20261109/LEDGER_FOLD1214.json).|
 <!-- END_ROWS_STEP1214 -->
+
+
+<!-- BEGIN_ROWS_STEP1217 -->
+|Step / Tier1|Hypothesis and expected observation|Test|Result|Evidence|
+|---|---|---|---|---|
+|1217 / CARRY_TROPICAL|The frozen atlas with CARRY letter memory admits structure and can decode the puzzle.|200EN+200FIadmission,200rootcontrols, S2 exact port, frozen pilots/gates where retained and one authorized Eye call.|UNCLEAR for puzzle solution; admitted=True; root=SURVIVES; gate=FAIL; Eye=UNSAT; EYE_CONTRAST=False. CompleteUNSAT scoped to exact model+S2; capsUNKNOWN.|[Report](ATLASCARRY_20261109.md).|
+|1217 / CARRY_BUTTERFLY|The frozen atlas with CARRY letter memory admits structure and can decode the puzzle.|200EN+200FIadmission,200rootcontrols, S2 exact port, frozen pilots/gates where retained and one authorized Eye call.|UNCLEAR for puzzle solution; admitted=True; root=SURVIVES; gate=PASS; Eye=UNSAT; EYE_CONTRAST=False. CompleteUNSAT scoped to exact model+S2; capsUNKNOWN.|[Report](ATLASCARRY_20261109.md).|
+|1217 / CARRY_CUBIC|The frozen atlas with CARRY letter memory admits structure and can decode the puzzle.|200EN+200FIadmission,200rootcontrols, S2 exact port, frozen pilots/gates where retained and one authorized Eye call.|UNCLEAR for puzzle solution; admitted=False; root=NOT_RUN; gate=NOT_RETAINED; Eye=NOT_RUN; EYE_CONTRAST=False. CompleteUNSAT scoped to exact model+S2; capsUNKNOWN.|[Report](ATLASCARRY_20261109.md).|
+|1217 / CARRY_SWAP|The frozen atlas with CARRY letter memory admits structure and can decode the puzzle.|200EN+200FIadmission,200rootcontrols, S2 exact port, frozen pilots/gates where retained and one authorized Eye call.|UNCLEAR for puzzle solution; admitted=True; root=SURVIVES; gate=PASS; Eye=UNSAT; EYE_CONTRAST=False. CompleteUNSAT scoped to exact model+S2; capsUNKNOWN.|[Report](ATLASCARRY_20261109.md).|
+|1217 / CARRY_SPIRAL|The frozen atlas with CARRY letter memory admits structure and can decode the puzzle.|200EN+200FIadmission,200rootcontrols, S2 exact port, frozen pilots/gates where retained and one authorized Eye call.|UNCLEAR for puzzle solution; admitted=True; root=SURVIVES; gate=NOT_RETAINED; Eye=UNSAT; EYE_CONTRAST=False. CompleteUNSAT scoped to exact model+S2; capsUNKNOWN.|[Report](ATLASCARRY_20261109.md).|
+|1217 / BILINEAR9_TROPICAL|The frozen atlas with BILINEAR9 letter memory admits structure and can decode the puzzle.|200EN+200FIadmission,200rootcontrols, S2 exact port, frozen pilots/gates where retained and one authorized Eye call.|UNCLEAR for puzzle solution; admitted=True; root=SURVIVES; gate=NOT_RETAINED; Eye=UNSAT; EYE_CONTRAST=False. CompleteUNSAT scoped to exact model+S2; capsUNKNOWN.|[Report](ATLASCARRY_20261109.md).|
+|1217 / SKEW9_BUTTERFLY|The frozen atlas with SKEW9 letter memory admits structure and can decode the puzzle.|200EN+200FIadmission,200rootcontrols, S2 exact port, frozen pilots/gates where retained and one authorized Eye call.|UNCLEAR for puzzle solution; admitted=True; root=SURVIVES; gate=NOT_RETAINED; Eye=UNSAT; EYE_CONTRAST=False. CompleteUNSAT scoped to exact model+S2; capsUNKNOWN.|[Report](ATLASCARRY_20261109.md).|
+|1217 / S2 atlas port|A complete finite-state port preserves every legal witness and supports puzzle decoding.|Reduced literal oracles, supplied-key recoveries, faults, ciphertext/state mutants and known-legal contrasts; independent C++ geometry replay.|PASS on retained hosts; every pilot recovers1027/1027; independent112cases/115024cells.|[Controls and report](ATLASCARRY_20261109.md).|
+|1217 / shared ledger|Completed1210/new2131 and1213/new2136 evidence stays discoverable without duplicate experiments.|Verify already-folded bytes and repair missing README/map coverage; preserve six1214maprows and fourm1family1200EyeUNSATs.|PASS; no1215/1216pending fold.|[Fold receipt](../results/atlascarry_1217_20261109/LEDGER_FOLD1217.json).|
+<!-- END_ROWS_STEP1217 -->

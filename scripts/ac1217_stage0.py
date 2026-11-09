@@ -12,10 +12,11 @@ def main():
     clock('stage0'); initial=disk('start')
     subprocess.run(['git','fetch','origin','main'],check=True)
     commit=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip()
-    names=subprocess.check_output(['git','ls-tree','-r','--name-only',commit],text=True).splitlines()
+    namespaces=['marathon106_1204_20261108','skelr_1205_20261108','basepre_1206_20261108','skelr2_1207_20261108','skelr3_1208_20261108','pfxsplit_1209_20261108','m1red_1210_20261108','marathon107_1211_20261108','carrygate_1212_20261108','chartsplit_1213_20261109','rootcore_1214_20261109','jobcontrast_1215_20261109','marathon108_1216_20261109']
+    names=subprocess.check_output(['git','ls-tree','-r','--name-only',commit,*['results/'+n+'/'for n in namespaces]],text=True).splitlines()
     # Only reservation metadata is inspected, including the explicitly requested
     # 1204..1215 reservation audit. No prohibited lane implementation/input is read.
-    paths=[p for p in names if p.startswith('results/') and p.endswith('.json') and (re.search(r'(?:^|_)RESERVATIONS?(?:\d|_|\.)',Path(p).name,re.I) or p in ('results/skelr3_1208_20261108/SOURCES1208.json','results/m1red_1210_20261108/basepre/SOURCES1206.json'))]
+    paths=[p for p in names if p.startswith('results/') and p.endswith('.json') and (re.search(r'(?:^|_)RESERVATIONS?(?:\d|_|\.)',Path(p).name,re.I) or p in ('results/skelr3_1208_20261108/SOURCES1208.json'))]
     nums=set(); strings=set(); titles=set(); meta=[]
     def visit(x,field=''):
         if isinstance(x,dict):
@@ -87,6 +88,7 @@ def main():
                     raw=G/f'books/{stem}.raw.txt';txt=fetch('https://runeberg.org/download.pl?mode=ocrtext&work='+work,raw)
                     assert len(txt)>20000 and '<html' not in txt[:500].lower(),'NO_OCR'
                     body=G/f'books/{stem}.body.txt';body.write_text(html.unescape(re.sub('<[^>]+>',' ',txt)))
+                    tokens=collections.Counter(re.findall('[a-zåäö]+',body.read_text().lower()));assert tokens['ja']>tokens['och']and tokens['että']>0,'FINNISH_METADATA_CONTENT_MISMATCH'
                     books.append(e|dict(title=title,index=pin(ip),raw=pin(raw),body=pin(body)));n+=1
                     dump('SOURCES1217',dict(utc=utc(),books=books,attempts=attempts,no_plants=True));print(lang,b,title,flush=True)
                     if n==10:break
