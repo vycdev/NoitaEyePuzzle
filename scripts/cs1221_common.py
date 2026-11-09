@@ -20,7 +20,12 @@ def dump(n,x):write(R/(n+'.json'),x)
 def pin(p):
  p=Path(p);return dict(path=str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
 def event(n,x):
- with (R/(n+'.jsonl')).open('a') as f:f.write(json.dumps(dict(utc=utc(),**x))+'\n')
+ # Bound each compact receipt; additional chunks preserve every event.
+ p=R/(n+'.jsonl');i=0
+ while p.exists() and p.stat().st_size>=512*1024:
+  i+=1;p=R/(n+f'_{i:03}'+'.jsonl')
+ with p.open('a') as f:f.write(json.dumps(dict(utc=utc(),**x))+'\n')
+
 def disk(stage,launch=False):
  global LAST_DISK
  free=shutil.disk_usage(ROOT).free;LAST_DISK=time.monotonic();event('DISK1221',dict(stage=stage,free_bytes=free))
