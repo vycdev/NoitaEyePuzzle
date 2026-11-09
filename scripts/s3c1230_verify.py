@@ -4,24 +4,38 @@ def physical(d,k,sigma,pt):
  data=f'{d["index"]} {len(pt)}\n'+' '.join(map(str,sigma))+'\n'
  for b,row in enumerate(pt):data+=str(len(row))+' '+' '.join(map(str,row))+'\n'+''.join(' '.join(map(str,atlas_for(d,k,b,t)))+'\n'for t in range(len(row)))
  p=subprocess.run([str(G/'replay')],input=data,text=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=30);assert p.returncode==0,p.stderr;return[list(map(int,row.split()))for row in p.stdout.splitlines()]
+@lru_cache(None)
+def scalar_contexts(i):
+ states={0};out=[]
+ for n in range(max(L)+1):
+  out.append(frozenset(context(i,s)for s in states));states={advance(i,s,a)for s in states for a in range(27)}
+ return tuple(out)
+@lru_cache(maxsize=20000)
+def scalar_image(i,r,k,b,t):
+ d=designs()[i];d['transport_round']=r;table=atlas_for(d,k,b,t);n=t-max(x for x in (0,28,36)if x<=t)
+ return frozenset(table[3*a+q if i%2==0 else a+27*q]for q in scalar_contexts(i)[n]for a in range(27))
 def initial(d,k,ct):
- domains={g:set(range(83))for row in ct for g in row};i=d['index']
+ domains={g:set(range(83))for row in ct for g in row}
  for b,row in enumerate(ct):
-  states={0}
-  for t,g in enumerate(row):
-   if t in (0,28,36):states={0}
-   table=atlas_for(d,k,b,t);image={table[3*a+context(i,s)if i%2==0 else a+27*context(i,s)]for s in states for a in range(27)};domains[g]&=image
-   states={advance(i,s,a)for s in states for a in range(27)}
+  for t,g in enumerate(row):domains[g]&=scalar_image(d['index'],d['transport_round'],k,b,t)
  return domains
-
-def letters(d,k,c):
- b,t=c;table=atlas_for(d,k,b,t);out={}
+@lru_cache(maxsize=20000)
+def scalar_letters(i,r,k,b,t):
+ d=designs()[i];d['transport_round']=r;table=atlas_for(d,k,b,t);out={}
  for j,x in enumerate(table):
-  a=j//3 if d['index']%2==0 else j%27;q=j%3 if d['index']%2==0 else j//27
+  a=j//3 if i%2==0 else j%27;q=j%3 if i%2==0 else j//27
   if a<27 and q<3:out[x]=a
  return out
+def letters(d,k,c):return scalar_letters(d['index'],d['transport_round'],k,c[0],c[1])
 
 def verify_key(d,k,ct,rec):
+ if rec.get('reason')=='CLAUSE_PAIR_GLYPH_CONFLICT':
+  constraints=[];g,h=rec['glyphs']
+  for eid in rec['edges']:
+   c,v=edges()[eid];aa,zz=letters(d,k,c),letters(d,k,v)
+   if ct[c[0]][c[1]]!=g:aa,zz=zz,aa
+   constraints.append((aa,zz))
+  return not any(x!=y and all(a.get(x,-1)==z.get(y,-2)for a,z in constraints)for x in range(83)for y in range(83))
  dom=initial(d,k,ct)
  if 'base'in rec:
   if any(not v for v in dom.values()):return True
@@ -41,6 +55,15 @@ def verify_key(d,k,ct,rec):
   if not any(x!=y and all(a.get(x,-1)==z.get(y,-2)for a,z in cs)for x in dom[p[0]]for y in dom[p[1]]):
    # This includes input-domain restrictions and all clauses of the named pair.
    return True
+ if not rec.get('trace'):
+  changed=True
+  while changed:
+   changed=False
+   for (g,h),cs in pairs.items():
+    legal={(x,y)for x in dom[g]for y in dom[h]if x!=y and all(a.get(x,-1)==z.get(y,-2)for a,z in cs)};ng={x for x,y in legal};nh={y for x,y in legal}
+    if not ng or not nh:return True
+    if ng!=dom[g]or nh!=dom[h]:dom[g]=ng;dom[h]=nh;changed=True
+  return not hall(dom)
  for step in rec.get('trace',[])or[]:
   p=tuple(step['glyphs']);g,h=p;assert [hex(sum(1<<x for x in dom[g])),hex(sum(1<<x for x in dom[h]))]==step['old']
   legal={(x,y)for x in dom[g]for y in dom[h]if x!=y and all(a.get(x,-1)==z.get(y,-2)for a,z in pairs[p])};ng={x for x,y in legal};nh={y for x,y in legal};assert [hex(sum(1<<x for x in ng)),hex(sum(1<<x for x in nh))]==step['new'];dom[g]=ng;dom[h]=nh
