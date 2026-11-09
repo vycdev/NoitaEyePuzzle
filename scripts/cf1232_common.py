@@ -48,6 +48,7 @@ def checkpoint(label):
     clock('checkpoint:'+label);disk('checkpoint')
     paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('cf1232_*')]
     paths += [str(R.relative_to(ROOT))]
+    if (G/'.gitignore').exists():paths.append(str((G/'.gitignore').relative_to(ROOT)))
     paths += [str(p.relative_to(ROOT)) for p in (ROOT/'notes/COPYFREE_20261109.md',ROOT/'notes/pending/step1232_IDEAS_ROWS.md') if p.exists()]
     subprocess.run(['git','add','--',*paths],check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
