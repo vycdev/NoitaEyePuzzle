@@ -1,0 +1,208 @@
+{
+  "binary": {
+    "bytes": 120968,
+    "path": "generated/ac1217/solver",
+    "sha256": "0329919c0f0b50ab12992247b43345159c8f784e967d5138599c01289c95eab8"
+  },
+  "ciphertext_mutant": "At BOS atlas slot82 lies outside all81 stencil slots; impossible even with any memory context under supplied naming/key.",
+  "contrasts": [
+    {
+      "answer": {
+        "bytes": 24695,
+        "path": "generated/ac1217/answers/contrast_SKEW9_BUTTERFLY_0.json",
+        "sha256": "a704db6800a4838b8d7184f02617cf809ef81ef632be492e570c7902dfcb21c8"
+      },
+      "packet": {
+        "bytes": 32238,
+        "path": "generated/ac1217/inputs/contrast_SKEW9_BUTTERFLY_0.json",
+        "sha256": "b605332a60dc49fbe6a2d88d0ea6717a486886a48239f0bfa8a9977047f053b0"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24744,
+        "path": "generated/ac1217/answers/contrast_SKEW9_BUTTERFLY_1.json",
+        "sha256": "5ce1cdea8037a191059019e9bd54d82d28bc7dabb688c6ff28794225f280d245"
+      },
+      "packet": {
+        "bytes": 32263,
+        "path": "generated/ac1217/inputs/contrast_SKEW9_BUTTERFLY_1.json",
+        "sha256": "bb2785ad1b5800aa52b3f56ae9e52abcbbfbefd12642ecef1e55a1ff4908a952"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24899,
+        "path": "generated/ac1217/answers/contrast_SKEW9_BUTTERFLY_2.json",
+        "sha256": "9186fccab1dde0cf97d32f5225433d67e6d9b94bf9d01bcbdd09792b0f46b1b0"
+      },
+      "packet": {
+        "bytes": 32269,
+        "path": "generated/ac1217/inputs/contrast_SKEW9_BUTTERFLY_2.json",
+        "sha256": "9adfcebd863627d38752029609343e19e958576facc2d6c9ed2b928a4e47f371"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24866,
+        "path": "generated/ac1217/answers/contrast_SKEW9_BUTTERFLY_3.json",
+        "sha256": "c4d4600a5826e4171b15c9b5b67db3858eda60cd8b27e1c6a330aadc2bf3c036"
+      },
+      "packet": {
+        "bytes": 32269,
+        "path": "generated/ac1217/inputs/contrast_SKEW9_BUTTERFLY_3.json",
+        "sha256": "f0e221a206c0e2abab3ea40e20ec885aa5990947796e37017a3b804ab7fd96f2"
+      }
+    }
+  ],
+  "engine": {
+    "bytes": 7102,
+    "path": "scripts/ac1217_solver.cpp",
+    "sha256": "cc6c04609788d8bc5212edfb51ecf4f847394adce50d2db2317db70bcff0f576"
+  },
+  "full": [
+    {
+      "correct": 1027,
+      "required": "SAT",
+      "seconds": 1.852875792,
+      "status": "SAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_supplied"
+    },
+    {
+      "correct": null,
+      "required": "UNSAT",
+      "seconds": 0.001727708,
+      "status": "UNSAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_wrongcopy"
+    },
+    {
+      "correct": null,
+      "required": "UNSAT",
+      "seconds": 0.001183375,
+      "status": "UNSAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_wrongletter"
+    },
+    {
+      "correct": null,
+      "required": "UNSAT",
+      "seconds": 0.001053833,
+      "status": "UNSAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_ciphermutant"
+    },
+    {
+      "correct": null,
+      "required": "UNSAT",
+      "seconds": 0.000944958,
+      "status": "UNSAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_statemutant"
+    },
+    {
+      "correct": 1027,
+      "required": "SAT",
+      "seconds": 0.196483,
+      "status": "SAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_contrast0"
+    },
+    {
+      "correct": 1027,
+      "required": "SAT",
+      "seconds": 0.135910125,
+      "status": "SAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_contrast1"
+    },
+    {
+      "correct": 1027,
+      "required": "SAT",
+      "seconds": 0.280714791,
+      "status": "SAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_contrast2"
+    },
+    {
+      "correct": 1027,
+      "required": "SAT",
+      "seconds": 0.2581055,
+      "status": "SAT",
+      "tag": "ctrl_SKEW9_BUTTERFLY_contrast3"
+    }
+  ],
+  "name": "SKEW9_BUTTERFLY",
+  "reduced": [
+    {
+      "projected_solutions": 72,
+      "seconds": 0.001132709,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny0"
+    },
+    {
+      "projected_solutions": 24,
+      "seconds": 0.000905958,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny1"
+    },
+    {
+      "projected_solutions": 72,
+      "seconds": 0.001155041,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny2"
+    },
+    {
+      "projected_solutions": 24,
+      "seconds": 0.001013083,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny3"
+    },
+    {
+      "projected_solutions": 72,
+      "seconds": 0.001361125,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny4"
+    },
+    {
+      "projected_solutions": 48,
+      "seconds": 0.001003375,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny5"
+    },
+    {
+      "projected_solutions": 24,
+      "seconds": 0.000726958,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny6"
+    },
+    {
+      "projected_solutions": 0,
+      "seconds": 0.000400125,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny7"
+    },
+    {
+      "projected_solutions": 72,
+      "seconds": 0.001305125,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny8"
+    },
+    {
+      "projected_solutions": 0,
+      "seconds": 0.00033075,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny9"
+    },
+    {
+      "projected_solutions": 72,
+      "seconds": 0.00192075,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny10"
+    },
+    {
+      "projected_solutions": 0,
+      "seconds": 0.0002115,
+      "status": "PASS",
+      "tag": "ctrl_SKEW9_BUTTERFLY_tiny11"
+    }
+  ],
+  "state_mutant": "Reset memory is changed from0 to the first state with a different emitted context, with full key fixed. BOS source inverse has a different stencil context, so no legal letter can emit the same glyph.",
+  "status": "PASS",
+  "supplied_cells": 1027,
+  "wrongcopy_proved": true,
+  "wrongletter_proved": true
+}

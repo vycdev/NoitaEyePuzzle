@@ -35,7 +35,7 @@ def controls(d):
  mutant=[list(r)for r in ct];mutant[0][0]=sigma[atlas(d['index'],key,0)[82]];entries.append((pref+'_ciphermutant',base|dict(ct=mutant),30));mutant_state=1 if d['law']=='CARRY'else next(s for s in range(d['states'])if context(d,s)!=context(d,0));entries.append((pref+'_statemutant',base|dict(root_state=mutant_state),30))
  contrasts=[]
  for j in range(4):
-  lang='EN'if j<2 else'FI';bb=[x['book']for x in read(R/'SOURCES1217.json')['books']if x['language']==lang and x['role']=='contrast'][j%2];pp,prov=source_packet(lang,1217350000+d['index']*100+j,book=bb);kk,ss=draw(1217355000+d['index']*100+j,d);cc=encode(d,kk,ss,pp);assert ties_hold(pp,SK)and replay(d,kk,ss,pp)==cc
+  lang='EN'if j<2 else'FI';bbanks=[x['book']for x in read(R/'SOURCES1217.json')['books']if x['language']==lang and x['role']=='contrast'];audit=read(R/'SOURCE_LANGUAGE_AUDIT1217.json')if(R/'SOURCE_LANGUAGE_AUDIT1217.json').exists()else{};bbanks=[b for b in bbanks if b not in audit.get('invalid_for_future_FI',[])];bb=bbanks[j%len(bbanks)];pp,prov=source_packet(lang,1217350000+d['index']*100+j,book=bb);kk,ss=draw(1217355000+d['index']*100+j,d);cc=encode(d,kk,ss,pp);assert ties_hold(pp,SK)and replay(d,kk,ss,pp)==cc
   ap=G/f'answers/contrast_{d["name"]}_{j}.json';ip=G/f'inputs/contrast_{d["name"]}_{j}.json';write(ap,dict(host=d,key=kk,sigma=ss,plaintext=pp,ciphertext=cc,provenance=prov,language=lang));write(ip,dict(host=d,ct=cc,ties=SK));contrasts.append(dict(answer=pin(ap),packet=pin(ip)));entries.append((pref+f'_contrast{j}',dict(host=d,ct=cc,keys=[kk],sigma=ss,ties=SK),30))
  out=wave(entries,'full_controls_'+d['name']);passed=True;full=[]
  for tag,o in out.items():
