@@ -1,0 +1,48 @@
+"""MARATHON111 task-local puzzle research utilities; imports open no inputs."""
+import os, sys
+sys.dont_write_bytecode=True
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+G=ROOT/'generated/m111_1233'; R=ROOT/'results/marathon111_1233_20261109'
+for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS'):
+    os.environ[k]='1'
+for k in ('TMPDIR','TEMP','TMP'):os.environ[k]=str(G/'tmp')
+os.environ['XDG_CACHE_HOME']=str(G/'cache');os.environ['PYTHONDONTWRITEBYTECODE']='1'
+import collections, datetime as dt, hashlib, html, itertools, json, math, random, re, shutil, subprocess, time, unicodedata
+START=dt.datetime.fromisoformat('2026-11-09T19:05:10+00:00')
+END=START+dt.timedelta(hours=4)
+PY='/Users/vycdev/eyeloop/venv/bin/python'
+ABC='abcdefghijklmnopqrstuvwxyz '; L=[98,102,117,101,136,123,118,119,113]
+def setup():
+    for d in (R,G,G/'tmp',G/'cache',G/'books',G/'inputs',G/'answers',G/'outputs',G/'pins'):d.mkdir(parents=True,exist_ok=True)
+    (G/'.gitignore').write_text('*\n!.gitignore\n')
+def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
+def read(p):return json.loads(Path(p).read_text())
+def write(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2,sort_keys=True)+'\n')
+def dump(n,x):write(R/(n+'.json'),x)
+def pin(p):
+    p=Path(p);s=p.read_bytes();return dict(path=str(p.relative_to(ROOT)),bytes=len(s),sha256=hashlib.sha256(s).hexdigest())
+def event(n,x):
+    with (R/(n+'.jsonl')).open('a') as f:f.write(json.dumps(x,sort_keys=True)+'\n')
+def clock(stage):
+    t=dt.datetime.now(dt.timezone.utc);elapsed=(t-START).total_seconds();event('CLOCK1233',dict(utc=t.isoformat(),stage=stage,charged_awake_seconds=elapsed));assert t<END,'FOUR_HOUR_LIMIT';return elapsed
+def disk(stage,launch=True):
+    n=shutil.disk_usage(ROOT).free;event('DISK1233',dict(utc=utc(),stage=stage,free_bytes=n));assert n>=(6 if launch else 3)*1024**3,'DISK_FLOOR';return n
+def checkpoint(message):
+    paths=['scripts/m111_1233*','results/marathon111_1233_20261109','generated/m111_1233/.gitignore']
+    paths += [str(p.relative_to(ROOT)) for p in (ROOT/'notes/MARATHON111_20261109.md',ROOT/'notes/pending/step1233_IDEAS_ROWS.md',ROOT/'notes/REQUEST_DRAFT_1233.md') if p.exists()]
+    subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True)
+    subprocess.run([PY,'-B','scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
+    if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode==0:return
+    subprocess.run(['git','commit','-m','MARATHON111 step1233: '+message],cwd=ROOT,check=True)
+    for attempt in range(12):
+        p=subprocess.run(['git','push','origin','HEAD:main'],cwd=ROOT)
+        if p.returncode==0:return
+        subprocess.run(['git','pull','--rebase','origin','main'],cwd=ROOT,check=True)
+    raise RuntimeError('PUSH_RETRY_LIMIT')
+def pushed(name):
+    p=R/(name+'.json');assert subprocess.check_output(['git','show','origin/main:'+str(p.relative_to(ROOT))])==p.read_bytes(),'FREEZE_NOT_PUSHED'
+def norm(s):return re.sub('[^a-z0-9]+',' ',unicodedata.normalize('NFKD',html.unescape(s).lower().replace('w','v')).encode('ascii','ignore').decode()).strip()
+def pattern(s):
+    d={};return tuple(d.setdefault(x,len(d)) for x in s)
+def gitbytes(commit,path):return subprocess.check_output(['git','show',commit+':'+path])
