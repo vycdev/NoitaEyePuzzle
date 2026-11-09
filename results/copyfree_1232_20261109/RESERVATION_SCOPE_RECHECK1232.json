@@ -1,0 +1,70 @@
+{
+  "additional_files": 5,
+  "additional_metadata": [
+    {
+      "bytes": 3314,
+      "path": "results/carrygate_1212_20261108/TAIL_RESERVATION_REFRESH1212.json",
+      "sha256": "224d983105eea47a865a7f7449b65f2d04649d09f8812988048b949ec72d619d"
+    },
+    {
+      "bytes": 15373,
+      "path": "results/free_naming_1074_20261105/DEFERRED_RESERVATIONS1074.json",
+      "sha256": "502da4c0f424f30d3cd43cf112ab767289f5e305c724c8a095ac9645e6becbd1"
+    },
+    {
+      "bytes": 2788,
+      "path": "results/pbank_1147_20261106/ACTIVE_RESERVATION_RECHECK1147.json",
+      "sha256": "ec2e87a7c4f8a58d559f8f16f478a6d3e23d220627a40f9917a27e2a9f8940ca"
+    },
+    {
+      "bytes": 25491,
+      "path": "results/whole_message_1021_20261104/GATE_RESERVATIONS1021.json",
+      "sha256": "8f5cbdf44fb8be9822481c1cd06384011275faecc0eb16b18a7051fa8b3120c6"
+    },
+    {
+      "bytes": 887,
+      "path": "results/wiresel_1093_20261106/DIRECT_RESERVATION1092_1093.json",
+      "sha256": "18af6e8c34d9100464206bc747572693a336503af22d3073b7c4f972de0ec0e3"
+    }
+  ],
+  "checks": [
+    {
+      "ID_disjoint": true,
+      "book": "WS:fi:Juhani_Aho_ja_h\u00e4nen_uusin_teoksensa",
+      "title": "Juhani Aho ja h\u00e4nen uusin teoksensa",
+      "title_disjoint": true
+    },
+    {
+      "ID_disjoint": true,
+      "book": "WS:fi:Kommunistisen_puolueen_manifesti_suomeksi",
+      "title": "Kommunistisen puolueen manifesti suomeksi",
+      "title_disjoint": true
+    },
+    {
+      "ID_disjoint": true,
+      "book": 75451,
+      "title": "The play's the thing",
+      "title_disjoint": true
+    },
+    {
+      "ID_disjoint": true,
+      "book": 75452,
+      "title": "Archimedes; or, the future of physics",
+      "title_disjoint": true
+    }
+  ],
+  "complete_files": 265,
+  "completed_audit": {
+    "bytes": 930426,
+    "path": "generated/cf1232/reservation_audit_complete.json",
+    "sha256": "cb4df448550797a74187869e9050efa6f512a4746811aa4e53b41283b7012c4c"
+  },
+  "freshness_result_applies_to_existing_controls": true,
+  "original_files": 260,
+  "original_revision": "813ec23611cfa3f578c35b3bc0c0c3069f93335e",
+  "scope_correction": "Original prefix regex omitted5embedded-name reservation supplements. This post-plant audit checks every such committed metadata file at the ORIGINAL pre-plant revision, including1230/1231reservations already present then. All original seeds,sources,plants and outputs remain unchanged. No recovery gate ran or receives retrospective credit.",
+  "seeds_disjoint": true,
+  "source_collision_invalidates_freshness_if_present": false,
+  "status": "DISJOINT",
+  "utc": "2026-11-09T17:34:36.166606+00:00"
+}
