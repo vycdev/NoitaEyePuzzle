@@ -5,7 +5,7 @@ that pass the frozen exact-bijection assertion. No S2 Eye window is inspected.
 Arc/Hall survival is a relaxation, not a legal decoding or a map witness.
 """
 from m109_1222_tail_models import *
-from m109_1222_sources import source_packet,book,COPIES,geometry,eligible
+from m109_1222_tail_sources import source_packet,book,COPIES,geometry,eligible
 defs(ROOT/'scripts/ic1219_root.py',{'hall'},globals())
 @lru_cache(None)
 def qs(n):
