@@ -81,6 +81,8 @@ def main():
   hand.append(f"|1211 {r['name']}|{'Scoped new'if ds[r['name']]['exact_new']else'Extension'} publicpost49clock;32.639482+413.899301bits;224total separation witnesses across14designs|EN/FIjoint{r['languages']['EN']['joint_pass']}/{r['languages']['FI']['joint_pass']}of200;K50{r['column_cells']}/6;{outcome}. No readable Eye text or independent SIGNAL.|")
  for g in gates:hand.append(f"|1211 {g['name']} recovery gate|FreshRpilots,12complete finite sets/6cross49,4plants+4matchednulls at{g['cap']}s|{g['status']};{g['plant_successes']}/4plants pass owner98%+equivalence rule; nulls completeUNSAT={g['nulls_complete_UNSAT']}. Exact full/prefix physical replay passes.|")
  hand.append('\nReport: [MARATHON107](../MARATHON107_20261108.md). Compact receipts: results/marathon107_1211_20261108/. No shared ledger/map/README/AGENTS edits.\n');(ROOT/'notes/pending').mkdir(parents=True,exist_ok=True);(ROOT/'notes/pending/step1211_IDEAS_ROWS.md').write_text('\n'.join(hand))
+ from m107_1211_editorial import main as editorial
+ editorial()
  from m107_1211_manifest import main as manifest
  manifest();write(R/'PROGRESS1211.json',dict(utc=utc(),wave='complete',active=[],pending=0));checkpoint('stage5 final report pending ledger manifest replay and unsubmitted request')
 if __name__=='__main__':main()
