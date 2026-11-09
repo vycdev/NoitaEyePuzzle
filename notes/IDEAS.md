@@ -27536,3 +27536,6 @@ CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powere
 |NC1227-TAIL|Mixed-window overlap and released-copy CARRY legality.|Mixed zero-release INFEASIBLE 767.393s. CARRY with all196targets/515copyclauses released: EyeUNSAT924.583s, parentsUNSAT883.813/380.943s;126opening/maskties remain. Mixed at unknown best homogeneous cost1..186 is SAT by containment;0extra search calls.|
 |NC1227-SOURCE|Fresh public sources must be disjoint from prior reservations.|FAILED: Finnish Radio1927/1928 already reserved;0qualified power groups,0fit labels,0gates/0EyeR. Candidate-ID guard corrected; all3701listed Gutenberg Finnish IDs reserved. Original diagnostic receipts retained.|
 <!-- END_NEARCOPY1227_ROWS -->
+
+
+| new2180 / 1229 scope | 1 | TC/K0 literal S3 copy closure. | The 1224 clause 10/11 contradiction applies to all 18 literal-copy assertions, at every finite deck size covered by the right-action law; changed-letter models require a new test. [Report](TKNEAR_20261109.md) |
