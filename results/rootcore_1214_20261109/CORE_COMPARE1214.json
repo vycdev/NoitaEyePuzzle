@@ -1,0 +1,169 @@
+{
+  "EYE_CONTRAST": false,
+  "current_table": [
+    {
+      "Eye": "CAPPED",
+      "mode": 0,
+      "name": "FULL",
+      "parents_capped": 8,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 0,
+      "seconds": 1620.135069416
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 1,
+      "name": "DROP_FIRST49",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.055590751
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 2,
+      "name": "DROP_POST49",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.0071398749999999995
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 3,
+      "name": "FREE_POST49_CHART",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.009065543
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 4,
+      "name": "FREE_PRE49_PHASE",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.0851445
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 5,
+      "name": "FREE_POST49_PHASE",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.011182499
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 6,
+      "name": "DROP_HALL",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.035035124
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 7,
+      "name": "INDEPENDENT_BODY_NAMES",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.001213748
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 8,
+      "name": "FREE_A27_IMAGE",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.001211292
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 9,
+      "name": "FREE_AF_IMAGE",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.001335291
+    },
+    {
+      "Eye": "CAPPED",
+      "mode": 10,
+      "name": "WIDEN_BODY_OFFSETS",
+      "parents_capped": 8,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 0,
+      "seconds": 1620.070797708
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 11,
+      "name": "WIDEN_DETENT_MENU",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.00167579
+    },
+    {
+      "Eye": "SURVIVES",
+      "mode": 12,
+      "name": "INDEPENDENT_OCCURRENCE_NAMES",
+      "parents_capped": 0,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 8,
+      "seconds": 0.000730374
+    },
+    {
+      "Eye": "CAPPED",
+      "mode": 13,
+      "name": "FREE_INITIAL_BOS",
+      "parents_capped": 8,
+      "parents_completed": 8,
+      "parents_reject": 0,
+      "parents_survive": 0,
+      "seconds": 1620.025413207
+    }
+  ],
+  "differences": [
+    "1211 engineP has one fixed seven-detent suffix context per body (step2*v);1214CARRY root already unions0..2 independently at every cell and suffix memory stays active.",
+    "1211 equal24prefix implies equal reset context;CARRY has no such root implication.",
+    "CARRY trial applies first49 plus fixed-offset suffix bodies then Hall and exact offset DFS;1211 applies stronger invariant suffix-domain options before chronological search.",
+    "Same A27 AF source image, rank permutations, public charts, alignment and body-offset menus.",
+    "S2 ties are absent from both necessary root filters;CARRY ties begin only after root survives."
+  ],
+  "no_engineP_calls": true,
+  "prior": {
+    "bytes": 21762,
+    "path": "results/marathon107_1211_20261108/CORE1211.json",
+    "sha256": "059771630e57ec6c596e688e835f234255e966009b7b6bc23aee86c43c73ad46"
+  },
+  "prior_single_removals": [
+    "DROP_A27",
+    "DROP_POST49_CHART_PHASE",
+    "DROP_SEVEN_DETENT_CONSTANCY",
+    "DROP_AF_SITE_MENU"
+  ],
+  "suffix": {
+    "bytes": 1142,
+    "path": "results/marathon107_1211_20261108/SUFFIX_EXCLUSION1211.json",
+    "sha256": "883eea65f2bc034e9bfd920d1439f1ae2646c3d00eae3e1dbad13816e20202ca"
+  }
+}

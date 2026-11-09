@@ -23,7 +23,12 @@ def stage0():
   pins.append(pin(ROOT/p))
  ep=pathlib.Path(f['Eye']['packet_source']);eye=pin(ep);assert eye['sha256']==f['Eye']['expected_sha256']
  write(R/'PINS1214.json',dict(status='PASS',pins=pins,Eye_packet=eye,Eye_hash_only=True,Eye_hash_authorization='Explicit Stage0 PINS1214 request; no parse or fit',start=START.isoformat(),deadline=DEADLINE.isoformat(),workers=2))
- paths=subprocess.check_output(['git','ls-tree','-r','--name-only','origin/main','results/']).decode().splitlines()
+ paths=subprocess.check_output(['git','ls-tree','-r','--name-only','origin/main',
+  'results/marathon106_1204_20261108/','results/skelr_1205_20261108/',
+  'results/basepre_1206_20261108/','results/skelr2_1207_20261108/',
+  'results/skelr3_1208_20261108/','results/pfxsplit_1209_20261108/',
+  'results/m1red_1210_20261108/','results/marathon107_1211_20261108/',
+  'results/carrygate_1212_20261108/','results/chartsplit_1213_20261109/']).decode().splitlines()
  paths=[p for p in paths if re.search(r'/(?:RESERVATIONS|SOURCES|GATE_SOURCES|PILOT_FREEZE|FREEZE_JOB|TAIL_PLAN|DECODER_FREEZE).*12(?:04|05|06|07|08|09|10|11|12|13).*json$',p)]
  used=set();audit=[]
  for p in paths:

@@ -30,6 +30,8 @@ def disk(stage):
  free=shutil.disk_usage(ROOT).free;clock('disk',where=stage,free_bytes=free);assert free>=5*1024**3,'DISK_FLOOR';return free
 
 def checkpoint(message):
+ from rc1214_report import report
+ report()
  paths=[str(p.relative_to(ROOT))for p in (ROOT/'scripts').glob('rc1214_*')]+[str(R.relative_to(ROOT)),'notes/ROOTCORE_20261109.md','.gitignore']
  subprocess.run(['git','add','--',*[p for p in paths if (ROOT/p).exists()]],check=True)
  subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)

@@ -1,0 +1,22 @@
+{
+  "Eye_access": false,
+  "before_admission_plants": true,
+  "before_pilots": true,
+  "final_rules": "BODY_SCALE, BODY_SQUARE_SCALE, BODY_ODD_POWER, BODY_SCALE_POWER, BODY_CENTERED_INVERSE, COMMON_ID",
+  "intermediate_development_check": {
+    "bytes": 1085,
+    "path": "results/rootcore_1214_20261109/INTERMEDIATE_CHART_REPLAY1214.json",
+    "sha256": "5b6b68788c05e128993996c68882271a269e68503cd2a9b9c8e97ca61618896f"
+  },
+  "new_rules": "BODY_SCALE, BODY_SQUARE_SCALE, BODY_INVERSE_SCALE, BODY_CUBE_SCALE, BODY_FIFTH_SCALE, COMMON_ID; each fixes zero and is independently checked before admission.",
+  "old_rules": "For every b>0: identity; x+7; -x; x^81; x^3; x^5. Body0 identity.",
+  "owner_gate_credit": false,
+  "reason": "A fully shared chart would force equal raw glyphs throughout aligned literal S2 copies in fixed-offset late bodies. Retain identity as a baseline and use five simple body-indexed bijections to avoid that unnecessarily restrictive premise.",
+  "refinement": "Use genuinely different relative body maps, not only one shared nonlinear transform followed by the same scaling. Three mechanism classes: affine scaling, body-dependent power, and centered inversion. All fix zero and retain the same universal separating witness.",
+  "superseded_development_check": {
+    "bytes": 1021,
+    "path": "results/rootcore_1214_20261109/PYTHON_CHART_REPLAY1214.json",
+    "sha256": "727c89f3bec62df7d74ee0f5af7521a18ca14b24f70f0d43fd6668880216e485"
+  },
+  "utc": "2026-11-09T02:48:34.652713+00:00"
+}

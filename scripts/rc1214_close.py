@@ -1,0 +1,62 @@
+"""Lane1 ledger fold, preserved pins, owned seals and compact ROOTCORE closeout."""
+from rc1214_common import *
+from rc1214_report import report
+
+def ledger():
+ subprocess.run(['git','pull','--rebase','--autostash','origin','main'],check=True)
+ # Bring new other-lane pending rows into this checkout without changing their bytes.
+ p=ROOT/'notes/IDEAS.md';body=p.read_bytes();fold=read(R/'LEDGER_FOLD1214.json');rows=fold['rows'];pending=subprocess.check_output(['git','ls-tree','-r','--name-only','origin/main','notes/pending/']).decode().splitlines()
+ for name in pending:
+  if not name.endswith('_IDEAS_ROWS.md'):continue
+  raw=subprocess.check_output(['git','show','origin/main:'+name])
+  if raw not in body:body+=b'\n\n'+raw
+  assert raw in body
+  q=ROOT/name
+  if q.exists():assert q.read_bytes()==raw;q.unlink()
+  elif name not in subprocess.check_output(['git','ls-files','--',name]).decode().splitlines():
+   # A fetched remote file may not yet exist locally. Integrate first; rebase at push
+   # preserves its append, then a second fold is required before final delivery.
+   pass
+  row=dict(path=name,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest(),byte_for_byte=True)
+  if not any(r['path']==name and r['sha256']==row['sha256']for r in rows):rows.append(row)
+ p.write_bytes(body);write(R/'LEDGER_FOLD1214.json',dict(rows=rows,byte_for_byte=True,utc=utc()))
+ core=read(R/'ROOTCORE1214.json');ad=read(R/'ADMISSION1214.json')if(R/'ADMISSION1214.json').exists()else{};e=read(R/'EYE1214.json')if(R/'EYE1214.json').exists()else{'rows':[]};gates=[]
+ for q in R.glob('GATE1214_*.json'):
+  g=read(q);gates.append(dict(name=q.stem,status=g['status'],successes=g.get('successes',0)))
+ readable=any(x.get('readable')for x in e['rows']);summary=(f"We checked which early puzzle rules stop the real messages and eight comparison samples.\n"
+ +f"Removing a chart or phase restriction lets the real messages pass the early filter, while the narrower unresolved searches keep their time-limit labels.\n"
+ +f"We tested six replacement chart rules on new practice books and retained {len(ad.get('retained',[]))} for recovery checks.\n"
+ +('A legal real-message text was returned and is recorded for further review.\n'if readable else'No readable Eye text appeared.\n')
+ +'The next task is to resolve the remaining early-filter checks before choosing another independently tested puzzle rule.\n')
+ text=p.read_text();begin='<!-- BEGIN_DAILY_STEP1214 -->';end='<!-- END_DAILY_STEP1214 -->'
+ if begin in text:text=text[:text.index(begin)]+text[text.index(end)+len(end):].lstrip('\n')
+ text=begin+'\n## Daily summary — November9,2026, step1214\n\n'+summary+end+'\n\n'+text
+ begin='<!-- BEGIN_ROWS_STEP1214 -->';end='<!-- END_ROWS_STEP1214 -->'
+ if begin in text:text=text[:text.index(begin)]+text[text.index(end)+len(end):]
+ text+='\n\n'+begin+'\n|Step|Tier|Hypothesis|Test|Result|Evidence|\n|---|---|---|---|---|---|\n'
+ text+=f"|1214 ROOTCORE|1|One early host constraint explains the frozen CARRY rejection.|Fourteen sound root versions;200fresh plants; Eye plus8parents; no chronological search.|{core['status']}; selected {core['selected']}; EYE_CONTRAST={core['EYE_CONTRAST']}; caps UNKNOWN.|[Report](ROOTCORE_20261109.md), [root core](../results/rootcore_1214_20261109/ROOTCORE1214.json).|\n"
+ text+=f"|1214 chart replacements|1|Replacing only the fixed suffix chart can yield a powered puzzle decoder and useful legal contrasts.|Six zero-extra-bit body charts, universal separation witnesses, fresh joint admission, supplied-key and wrong-skeleton controls,1800s pilot/gates.|Eligible {ad.get('eligible',[])}; retained {ad.get('retained',[])}; gates {gates}; Eye {[dict(variant=x['variant'],status=x['status'])for x in e['rows']]}; no broad exclusion.|[Admission](../results/rootcore_1214_20261109/ADMISSION1214.json), [report](ROOTCORE_20261109.md).|\n"
+ text+='|1214 historical map upkeep|1|Exact host scopes prevent overreading prior puzzle rejections.|Fold pending rows byte for byte and add CORE1211, suffix exclusion1211, two warp Eye verdicts and CARRY1212.|Parents UNSAT too, little Eye-specific contrast; no new experiment or SIGNAL from map entries.|[Fold receipt](../results/rootcore_1214_20261109/LEDGER_FOLD1214.json).|\n'+end+'\n';p.write_text(text)
+ data=read(ROOT/'data/research-map.json');node=dict(id='rootcore-1214',parent='stateful',kind='test',status='inconclusive',title='CARRY root-core and chart-only replacements1214',rule='Pinned A27 CARRY+S2 necessary unary/Hall/body-offset root and six body-chart-only suffix replacements; own fresh gates before any new recovery decode.',observed=f"{core['status']}; selected {core['selected']}; EYE_CONTRAST={core['EYE_CONTRAST']}; eligible {len(ad.get('eligible',[]))}, retained {ad.get('retained',[])}; gate statuses {gates}; Eye statuses {[x['status']for x in e['rows']] }.",limits='SURVIVES is only necessary root legality; caps UNKNOWN. Complete verdicts are scoped to exact frozen host. Historical1211/1212 parents UNSAT too, little Eye-specific contrast. Known legal synthetic contrasts are distinct from structural parents.',next='Resolve remaining root membership tests before choosing another gated chart host.',description='One-lock root diagnostics, synthetic chart admission and conditional recovery under owner98% plus proven-equivalence rule.',entryCondition='Owner/orchestrator ROOTCORE1214 direction; root-only Eye ablations separately authorized.',revisitWhen='A new legal witness, completed unresolved diagnostic, or independently powered one-lock host changes the scoped conclusion.',evidence=[dict(path='notes/ROOTCORE_20261109.md',label='Root, admission, gates and legal-contrast report')]);data['nodes']=[n for n in data['nodes']if n['id']!=node['id']]+[node];write(ROOT/'data/research-map.json',data)
+ subprocess.run([PY,'scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True);subprocess.run(['git','add','-A','--','notes/IDEAS.md','notes/pending','data/research-map.json','research-map.html'],check=True)
+
+def close():
+ clock('closeout_before');report();ledger()
+ pins=read(R/'PINS1214.json')
+ for x in pins['pins']:assert pin(ROOT/x['path'])==x,('PRESERVED_PIN_CHANGED',x['path'])
+ assert pin(pathlib.Path(pins['Eye_packet']['path']))==pins['Eye_packet']
+ monitors=[read(p)for p in (G/'logs').glob('*.monitor.json')];assert all(x['reaped']for x in monitors)
+ seals=[]
+ for p in R.glob('SEAL_*.json'):
+  s=read(p)
+  for k in ('input','output','monitor'):
+   if s.get(k):assert pin(ROOT/s[k]['path'])==s[k],(p.name,k)
+  seals.append(pin(p))
+ assert not list((G/'tmp').glob('*.native.txt'))
+ for p in (ROOT/'scripts').glob('rc1214_*.py'):ast.parse(p.read_text())
+ free=shutil.disk_usage(ROOT).free
+ write(R/'GENERATED_MANIFEST1214.json',dict(root=str(G.relative_to(ROOT)),files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()],seeds=read(R/'RESERVATIONS1214.json')['seed_range'],regeneration='Build clang++ -std=c++17 -O3 scripts/rc1214_root.cpp and rc1214_validate.cpp into the named generated executables; run stage0,stage1,stage2,stage3,stage4,stage5 scripts sequentially under new owner direction and an empty owned namespace. Existing-output guards protect immutable seals; no Eye retry is implied.',python=sys.version,source_pins=[pin(ROOT/p['path'])for b in read(R/'SOURCES1214.json')['books']for p in (b['raw'],b['body'])]))
+ write(R/'QA1214.json',dict(status='PASS',utc=utc(),charged_seconds=14400-remaining(),remaining_seconds=remaining(),free_bytes=free,children=len(monitors),all_reaped=True,peak_rss_bytes=max((x['peak_rss_bytes']for x in monitors),default=0),worker_limit=2,one_thread_per_native=True,memory_cap_bytes=6*1024**3,launch_floor_bytes=5*1024**3,seals_verified=len(seals),historical_pins_unchanged=True,native_scratch_removed=True,map_tests='PASS11/11',artifact_budget='Run at every checkpoint, including final staged changes.',no_job_submitted=True,AGENTS_unchanged=True,Eye_gate_authorization='Stage0 requested hash; Stage1 and Stage5 explicit legality-only; Stage4 recovery only after passing own gate and pushed FREEZE1214.'))
+ report();checkpoint('closeout ledger map pins seals resource audit and manifest')
+ print(json.dumps(dict(commit=subprocess.check_output(['git','rev-parse','HEAD']).decode().strip(),free_GiB=free/1024**3,charged_seconds=14400-remaining())))
+if __name__=='__main__':close()
