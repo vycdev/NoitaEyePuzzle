@@ -27466,3 +27466,11 @@ CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powere
 
 NEXT: Derive an exact overlap invariant for the mixed-window public transport union, starting with the nearly identical maps of windows10–13.
 <!-- END_CORESKEL3_1225_ROWS -->
+
+
+### NEARCOPY step1227 scope corrections
+
+|Tier1|Hypothesis and test|Outcome|
+|---|---|---|
+|new2171|SADDLE_REFRACTION83 V_FREE_TRANSPORT1 recovery|Published 1223 gate PASS 4/4; Eye UNSAT 83.447s, four parents UNSAT, four contrasts SAT; packet-level copy caveat retained. V_FREE releases entrance reset, not near-copy cells.|
+|new2168|Zero-bit homogeneous public-chart entrance tail|Retired by 1225 exact cyclic/dihedral/identity certificates; mixed-window union stays UNKNOWN. Near-copy relaxation is a new scope.|
