@@ -4,7 +4,14 @@ def partial_probe(rung,version,cap=120,**options):
     assert (R/'STAGE2_1234.json').exists(),'Wait until the automatic frozen ladder has ended; do not cross its worker waves.'
     clock('open_partial_'+rung,True);p,a=plant(('EN','FI')[version%2],1234006000000+100*version);p.update(options)
     if p.pop('transport',False):p=transport(p)
-    p.update(engine=p.get('engine','localanneal'),crib=crib(a['plaintext'],rung));tag=f'open_v{version}_{rung}';write(G/f'answers/{tag}.json',a)
+    p.update(engine=p.get('engine','localanneal'),crib=crib(a['plaintext'],rung))
+    if p.get('q_prior',False):
+        counts=[[0]*83 for _ in range(83)]
+        for cr,pr in zip(p['ciphertext'],p['crib']):
+            for t,(y,x) in enumerate(zip(cr,pr)):
+                if x is not None:counts[y][(3*x+t)%83]+=1
+        p['q_order']=[sorted(range(83),key=lambda v:(-count[v],v)) for count in counts]
+    tag=f'open_v{version}_{rung}';write(G/f'answers/{tag}.json',a)
     out,row=call(tag,p,cap);return out,row
 def prefix_controls():
     assert (R/'STAGE2_1234.json').exists(),'No extra numerical helper alongside the frozen ladder.'
