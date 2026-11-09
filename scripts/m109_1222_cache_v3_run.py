@@ -63,7 +63,7 @@ def admission(d,j):
  for i in range(200):
   if i%20==0:disk('cache_proof');clock('cache_proof')
   if left()<=0:return None
-  lang=('EN','FI')[i%2];pt,_=core_source(lang,1254100000+j*10000+i,'panel',i//2);k,sig=draw(1254110000+j*10000+i,d);ct=encode(d,k,sig,pt)
+  lang=('EN','FI')[i%2];pt,_=core_source(lang,1254100000+j*10000000+i,'panel',i//2);k,sig=draw(1254110000+j*10000000+i,d);ct=encode(d,k,sig,pt)
   for a,t,b,u,n in COPIES:proof_iso+=pattern(ct[a][t:t+n])==pattern(ct[b][u:u+n]);proof_diff+=ct[a][t:t+n]!=ct[b][u:u+n]
  assert proof_iso==3600
  rec['proof']=dict(plants=200,core_isomorphic_pairs=proof_iso,core_nonidentical_pairs=proof_diff,all_core_clauses=True)
@@ -71,20 +71,20 @@ def admission(d,j):
  # replays have one, with no paid cache entries. First49 are independent.
  flat=sum(frame()[0],[]);U=len(set(flat));assert len(set(flat[:49]))==49;N=16*math.factorial(83)
  for i in range(64):
-  rng=random.Random(1254120000+j*10000+i);k,sig=draw(1254120000+j*10000+i,d);pt=[];s=0;D=list(range(83));death=None
+  rng=random.Random(1254120000+j*10000000+i);k,sig=draw(1254120000+j*10000000+i,d);pt=[];s=0;D=list(range(83));death=None
   for t in range(49):
    if t in boundaries(0):s=0
    choices={sig[D[atlas(d['index'],k,local(0,t))[3*a+cache_context(d,s)]]]:a for a in range(27)};g=rng.randrange(83)
    if g not in choices:death=t+1;break
    a=choices[g];pt.append(a);D=[D[p]for p in action(d['activity'],k,a,d['step'])];s=advance(d,s,a)
-  horiz.append(dict(seed=1254120000+j*10000+i,unconditioned=death,conditioned=death))
+  horiz.append(dict(seed=1254120000+j*10000000+i,unconditioned=death,conditioned=death))
  rec['counting']=dict(mechanical=16,naming=math.factorial(83),bits=math.log2(N),source_classes=U,first49_reach=27,replay_reach=1,log10_E49=math.log10(N)+49*math.log10(27/83),log10_Efull_upper=math.log10(N)+U*math.log10(27/83)+(1027-U)*math.log10(1/83),horizons=horiz,no_paid_cache_entries=True)
  for li,lang in enumerate(('EN','FI')):
   vv=[];mm=[]
   for i in range(200):
    if i%20==0:disk('cache_admission');clock('cache_admission')
    if left()<=0:return None
-   pt,_=core_source(lang,1254200000+j*10000+li*1000+i,'panel',i);k,sig=draw(1254210000+j*10000+li*1000+i,d);ct=encode(d,k,sig,pt);vv.append(feats(ct));mm.append(mask(ct))
+   pt,_=core_source(lang,1254200000+j*10000000+li*1000+i,'panel',i);k,sig=draw(1254210000+j*10000000+li*1000+i,d);ct=encode(d,k,sig,pt);vv.append(feats(ct));mm.append(mask(ct))
   a=np.asarray(vv);lo,hi=np.quantile(a,[.025,.975],axis=0,method='inverted_cdf');ok=bool(np.all((lo<=TARGET)&(TARGET<=hi)));inside=np.all((lo<=a)&(a<=hi),axis=1);rec['languages'][lang]=dict(n=200,joint_pass=int(np.sum(inside&mm))if ok else 0,mask_pass=sum(mm),target_misses=[z for z in range(13)if not lo[z]<=TARGET[z]<=hi[z]],bands=list(map(list,zip(lo.tolist(),hi.tolist()))))
  rec['physical']=witness(d,min(40,max(.001,left())));rec['unary']=dict(status='WITNESS'if rec['physical']['status']=='WITNESS'else'UNKNOWN',scope='Acompletelegalphysicalwitnessischeckedforcross-bodyneighbour-clockFequalitybelow49.')
  if rec['physical']['status']=='WITNESS':
@@ -93,15 +93,15 @@ def admission(d,j):
 def controls(d,j):
  rows=[]
  for i,lang in enumerate(('EN','FI','EN','FI')):
-  tag=f'cachev2_{j}_control{i}';s,a=fullplant(d,lang,1254300000+j*10000+i,'contrast',i,tag);truth=read(ROOT/a['path']);s.update(keys=[truth['key']],sigma=truth['sigma']);o=call(tag,s,30);assert o['status']=='SAT'and o['plaintext']==truth['plaintext'];rows.append(dict(language=lang,status='SAT',correct=1027,seconds=o['seconds']))
+  tag=f'cachev2_{j}_control{i}';s,a=fullplant(d,lang,1254300000+j*10000000+i,'contrast',i,tag);truth=read(ROOT/a['path']);s.update(keys=[truth['key']],sigma=truth['sigma']);o=call(tag,s,30);assert o['status']=='SAT'and o['plaintext']==truth['plaintext'];rows.append(dict(language=lang,status='SAT',correct=1027,seconds=o['seconds']))
   if i==0:
    bad=copy.deepcopy(s);bad['crib']=truth['plaintext'];bad['ct'][0][0]=(bad['ct'][0][0]+1)%83;q=call(f'cachev2_{j}_fault',bad,30);assert q['status']=='UNSAT';bad=copy.deepcopy(s);bad.update(crib=truth['plaintext'],root_shift=1);q=call(f'cachev2_{j}_state_mutant',bad,30);assert q['status']=='UNSAT'
  dump('TAIL_CONTROLS1222_'+str(300+j),dict(rows=rows,known_legal_UNSAT=0));checkpoint('stage5 cache native full-key and fault controls '+d['name'])
 def pilot(d,j):
- ix=300+j;dump('TAIL_PILOT_FREEZE1222_'+str(ix),dict(utc=utc(),host=d,cap=1800,source=pin(R/'SOURCES_REFRESH1222.json'),decoder=pin(ROOT/'scripts/m109_1222_cache_v3.cpp'),binary=pin(G/'cache_v3_solver'),serializer=pin(Path(__file__)),plant_seeds=[1254400000+j*10000+i for i in range(2)],null_seed=1254490000+j*10000,framing='FullISOTARGETsourceclasscache;sameframingasprospectiveEyeR.',rule='Bothplants>=1007withlegalequivalentreencryption;nullcompleteUNSATandnoreadabletext;all3outputssealedbeforeanswers.',plants_generated=0));checkpoint('stage5 cache pilot freeze '+d['name']);pushed('TAIL_PILOT_FREEZE1222_'+str(ix));entries=[]
+ ix=300+j;dump('TAIL_PILOT_FREEZE1222_'+str(ix),dict(utc=utc(),host=d,cap=1800,source=pin(R/'SOURCES_REFRESH1222.json'),decoder=pin(ROOT/'scripts/m109_1222_cache_v3.cpp'),binary=pin(G/'cache_v3_solver'),serializer=pin(Path(__file__)),plant_seeds=[1254400000+j*10000000+i for i in range(2)],null_seed=1254490000+j*10000000,framing='FullISOTARGETsourceclasscache;sameframingasprospectiveEyeR.',rule='Bothplants>=1007withlegalequivalentreencryption;nullcompleteUNSATandnoreadabletext;all3outputssealedbeforeanswers.',plants_generated=0));checkpoint('stage5 cache pilot freeze '+d['name']);pushed('TAIL_PILOT_FREEZE1222_'+str(ix));entries=[]
  for i,lang in enumerate(('EN','FI')):
-  tag=f'cachev2_{j}_pilot_{lang}';s,a=fullplant(d,lang,1254400000+j*10000+i,'pilot',0,tag);entries.append((tag,s,a))
- ct,cert=null(entries[0][1]['ct'],1254490000+j*10000,COPIES);entries.append((f'cachev2_{j}_pilot_null',dict(host=d,ct=ct),None));dump('CACHE_PILOT_INPUT1222_'+str(j),dict(answers=[a for _,_,a in entries if a],null=cert));outs=[]
+  tag=f'cachev2_{j}_pilot_{lang}';s,a=fullplant(d,lang,1254400000+j*10000000+i,'pilot',0,tag);entries.append((tag,s,a))
+ ct,cert=null(entries[0][1]['ct'],1254490000+j*10000000,COPIES);entries.append((f'cachev2_{j}_pilot_null',dict(host=d,ct=ct),None));dump('CACHE_PILOT_INPUT1222_'+str(j),dict(answers=[a for _,_,a in entries if a],null=cert));outs=[]
  for tag,s,a in entries:outs.append(call(tag,s,1800)if left()>0 else dict(status='NOT_RUN_TIME_LIMIT',seconds=0))
  dump('TAIL_PILOT_SEAL1222_'+str(ix),dict(utc=utc(),all3outputs_before_answers=True,outputs=[pin(G/f'outputs/{tag}.json')for(tag,_,_),o in zip(entries,outs)if o['status']!='NOT_RUN_TIME_LIMIT']));plants=[]
  for(tag,s,a),o in zip(entries[:2],outs[:2]):
@@ -121,7 +121,7 @@ def main():
    for i in range(200):
     if left()<=0:break
     if i%20==0:disk('cache_positive_root');clock('cache_positive_root')
-    pt,_=core_source(('EN','FI')[i%2],1254500000+j*10000+i,'panel',i//2);k,sig=draw(1254510000+j*10000+i,d);ct=encode(d,k,sig,pt);r=root(d,ct);assert r['status']=='SURVIVES';positive.append(r['status'])
+    pt,_=core_source(('EN','FI')[i%2],1254500000+j*10000000+i,'panel',i//2);k,sig=draw(1254510000+j*10000000+i,d);ct=encode(d,k,sig,pt);r=root(d,ct);assert r['status']=='SURVIVES';positive.append(r['status'])
    if len(positive)<200:row['status']='TIME_LIMIT_ROOT';rows.append(row);break
    p=read(R/'PINS1222.json')['Eye_inherited_pin'];x=read(Path(p['path']));eye=x.get('ct',x.get('ciphertext'));packets=[eye]+[read(G/f'inputs/parent{i}.json')['ct']for i in range(8)];rr=[root(d,ct)for ct in packets];pc=dict(collections.Counter(r['status']for r in rr[1:]));row.update(Eye=rr[0]['status'],parents=pc,EYE_CONTRAST1222=(rr[0]['status']=='SURVIVES'and pc.get('REJECTS',0)>=6));dump('TAIL_ROOT1222_'+str(ix),dict(name=d['name'],Eye=row['Eye'],parents=pc,positive_controls=200,rows=rr,EYE_CONTRAST1222=row['EYE_CONTRAST1222']));checkpoint('stage5 replay-cache disclosed root '+d['name'])
    if row['Eye']=='SURVIVES'and left()>0:
