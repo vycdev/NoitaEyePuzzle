@@ -36,7 +36,7 @@ def main():
     if fiber:
         ds=[d for q in fiber['rows']for d in q['differences']if d];at=sum(0<d<=20 for d in ds);text+=f"Rare-letter audit: **{fiber['conjugacy_cells']:,} exact conjugacy cells**, **{fiber['cases']} planted cases**, **{fiber['full_reencryptions']} full independent re-encryptions**. The five nonidentity alternatives change {min(ds)}–{max(ds)} characters; {at}/{len(ds)} are within the 20-character allowance. These are constructive ciphertext-equivalence certificates with a known key, not a recovery method or a posterior-probability bound.\n\n"
     if replay:
-        n=replay['cases']+(extra_replay['cases']if extra_replay else0);text+=f"Seed replay: **{n:,} full answer packets and ciphertexts** regenerate exactly; the original bank includes {replay['independent_scalar_cases']} additional scalar replays. No actual input is reopened for replay.\n"
+        n=replay['cases']+(extra_replay['cases']if extra_replay else 0);text+=f"Seed replay: **{n:,} full answer packets and ciphertexts** regenerate exactly; the original bank includes {replay['independent_scalar_cases']} additional scalar replays. No actual input is reopened for replay.\n"
     report=ROOT/'notes/MARATHON111_20261109.md';s=report.read_text();a=s.index('<!-- FINAL_RESULTS_START -->');b=s.index('<!-- FINAL_RESULTS_END -->')+len('<!-- FINAL_RESULTS_END -->');s=s[:a]+'<!-- FINAL_RESULTS_START -->\n'+text+'<!-- FINAL_RESULTS_END -->'+s[b:]
     s=s.replace('Unknown-key pilots and the final synthetic component diagnostics are recorded below as they finish','Unknown-key pilots and the synthetic component diagnostics are recorded below')
     if ca:
