@@ -1,0 +1,130 @@
+{
+  "job_submission": false,
+  "other_lane_design_execution": false,
+  "rank_rule": "Passing gate and already-frozen unstarted comparisons first; gate-completion requests second; unverified/protected drafts unranked below them; no1232Eye recovery request",
+  "rows": [
+    {
+      "calls": 6,
+      "execution_out_of_scope": true,
+      "gate": "PASS4/4",
+      "gate_receipt": {
+        "bytes": 3435,
+        "path": "results/contgate_1226_20261109/GATE1226_SWAP_REGISTER83__V_FREE_TRANSPORT1.json",
+        "sha256": "e2a1d45d4954f56b85a55d6c83e3f874583370f39d88efd4c944ede919ad1350"
+      },
+      "name": "SWAP_REGISTER83__V_FREE_TRANSPORT1 remaining comparisons",
+      "origin": "REQUEST_DRAFT_1226",
+      "priority": 1,
+      "request": {
+        "bytes": 46021,
+        "path": "results/contgate_1226_20261109/REQUEST_DRAFT_1226.json",
+        "sha256": "2c712f9f3e2daec6a1423940f1f4527936db66197eefce24b21ea72832098286"
+      },
+      "scope": "Exactly6unstarted parent/known-legal comparison calls. No new Eye call is requested by these entries.",
+      "submitted": false
+    },
+    {
+      "action": "Finish original frozen gate calls; preserve completed outputs; Eye conditional on fresh PASS and published freeze",
+      "cap": 2808.9320806721225,
+      "execution_out_of_scope": true,
+      "gate": "NOT_COMPLETED",
+      "name": "TROPICAL_GUARD83__V_FREE_TRANSPORT3",
+      "origin": "REQUEST_DRAFT_1226",
+      "priority": 2,
+      "status": "DEFERRED_TIME_LIMIT",
+      "submitted": false
+    },
+    {
+      "action": "Finish original frozen gate calls; preserve completed outputs; Eye conditional on fresh PASS and published freeze",
+      "cap": 3600,
+      "execution_out_of_scope": true,
+      "gate": "NOT_COMPLETED",
+      "name": "TROPICAL_GUARD83__V_FREE_TRANSPORT2",
+      "origin": "REQUEST_DRAFT_1226",
+      "priority": 2,
+      "status": "DEFERRED_TIME_LIMIT",
+      "submitted": false
+    },
+    {
+      "action": "Finish original frozen gate calls; preserve completed outputs; Eye conditional on fresh PASS and published freeze",
+      "cap": 2832.2431169999763,
+      "execution_out_of_scope": true,
+      "gate": "NOT_COMPLETED",
+      "name": "SADDLE_REFRACTION83__V_FREE_TRANSPORT2",
+      "origin": "REQUEST_DRAFT_1226",
+      "priority": 2,
+      "status": "DEFERRED_TIME_LIMIT",
+      "submitted": false
+    },
+    {
+      "action": "Finish original frozen gate calls; preserve completed outputs; Eye conditional on fresh PASS and published freeze",
+      "cap": 3600,
+      "execution_out_of_scope": true,
+      "gate": "NOT_COMPLETED",
+      "name": "SWAP_REGISTER83__V_FREE_TRANSPORT2",
+      "origin": "REQUEST_DRAFT_1226",
+      "priority": 2,
+      "status": "DEFERRED_TIME_LIMIT",
+      "submitted": false
+    },
+    {
+      "action": "Finish original frozen gate calls; preserve completed outputs; Eye conditional on fresh PASS and published freeze",
+      "cap": 3600,
+      "execution_out_of_scope": true,
+      "gate": "NOT_COMPLETED",
+      "name": "TROPICAL_GUARD83__V_FREE_TRANSPORT1",
+      "origin": "REQUEST_DRAFT_1226",
+      "priority": 2,
+      "status": "DEFERRED_TIME_LIMIT",
+      "submitted": false
+    },
+    {
+      "action": "Finish original frozen gate calls; preserve completed outputs; Eye conditional on fresh PASS and published freeze",
+      "cap": 3600,
+      "execution_out_of_scope": true,
+      "gate": "NOT_COMPLETED",
+      "name": "SWAP_REGISTER83__V_FREE_TRANSPORT3",
+      "origin": "REQUEST_DRAFT_1226",
+      "priority": 2,
+      "status": "DEFERRED_TIME_LIMIT",
+      "submitted": false
+    },
+    {
+      "action": "Finish original frozen gate calls; preserve completed outputs; Eye conditional on fresh PASS and published freeze",
+      "cap": 1506.3256230000407,
+      "execution_out_of_scope": true,
+      "gate": "NOT_COMPLETED",
+      "name": "SADDLE_REFRACTION83__V_FREE_TRANSPORT3",
+      "origin": "REQUEST_DRAFT_1226",
+      "priority": 2,
+      "status": "DEFERRED_TIME_LIMIT",
+      "submitted": false
+    },
+    {
+      "gate": "UNVERIFIED",
+      "notes_drafts": [],
+      "origin": "REQUEST_DRAFT_1231",
+      "priority": 3,
+      "reason": "1231result paths protected by owner; only committed reservation metadata was read",
+      "status": "NO_ALLOWED_COMMITTED_NOTE_DRAFT_IDENTIFIED",
+      "submitted": false
+    },
+    {
+      "gate": "UNVERIFIED",
+      "origin": "new2179",
+      "priority": 3,
+      "reason": "No explicit new2179 proposal or draft occurs in the allowed current ledger, task notes or request metadata. No model or gate status is invented.",
+      "status": "UNIDENTIFIED_IN_ALLOWED_COMMITTED_METADATA",
+      "submitted": false
+    },
+    {
+      "gate": "NONE",
+      "origin": "REQUEST_DRAFT_1232",
+      "priority": 4,
+      "reason": "14historical gated exclusions already copy-free; seven requested root-only survivors retain failed admission; no new recovery gate or EyeR call",
+      "status": "NO_ELIGIBLE_CAPPED_EYE_R_CALL",
+      "submitted": false
+    }
+  ],
+  "utc": "2026-11-09T17:09:40.548220+00:00"
+}

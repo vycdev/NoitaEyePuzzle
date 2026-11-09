@@ -1,0 +1,42 @@
+{
+  "bytes": 22689171,
+  "ceiling_bytes": 2147483648,
+  "dependencies": [
+    "Python3.12,numpy,clang++",
+    "No installed package changes"
+  ],
+  "files": 365,
+  "manifest": {
+    "bytes": 65133,
+    "path": "generated/cf1232/GENERATED_FILES1232.json",
+    "sha256": "d5fc2120e608e6255fe203ea235169ce6d933b7b5e4923795b20817b75c0c766"
+  },
+  "regeneration": "Use absolute ~/eyeloop/venv/bin/python -B; cf1232_stage0.py validates/pins sources and reservations; cf1232_inventory.py reads committed protocol receipts. cf1232_tail.py runs350synthetic controls then freezes and performs the explicitly authorized necessary-root/addback cohort; cf1232_compact.py publishes compact addbacks. Existing-output protection/freezes and task deadline must be honored: historical Eye calls are NOT automatically authorized for replay. Synthetic-only replay is cf1232_replay.py. Job collection precheck/replay controls are cf1232_job.py precheck and cf1232_jobcheck.py; collect only once runner reports ended and after pushed JOBCOLLECT_FREEZE1232. No job submission.",
+  "seeds": {
+    "controls": [
+      6123300000,
+      6123399999
+    ],
+    "gate": [
+      6123500000,
+      6123599999
+    ],
+    "null": [
+      6123600000,
+      6123699999
+    ],
+    "pilot": [
+      6123400000,
+      6123499999
+    ],
+    "root": [
+      6123200000,
+      6123299999
+    ],
+    "tail": [
+      6123700000,
+      6123799999
+    ]
+  },
+  "utc": "2026-11-09T17:09:40.782355+00:00"
+}
