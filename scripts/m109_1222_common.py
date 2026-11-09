@@ -26,7 +26,7 @@ def disk(stage,launch=True):
  f=shutil.disk_usage(ROOT).free;event('DISK1222',dict(stage=stage,free_bytes=f));assert not launch or f>=6*1024**3,'BELOW_6_GiB';return f
 def defs(p,names,ns):
  nodes=[x for x in ast.parse(Path(p).read_text()).body if isinstance(x,(ast.FunctionDef,ast.ClassDef))and x.name in names];assert{x.name for x in nodes}==set(names);exec(compile(ast.Module(body=nodes,type_ignores=[]),str(p),'exec'),ns)
-def run(cmd,label,cap=None):
+def run(cmd,label,cap=None,not_after=None):
  clock(label);disk('before:'+label);log=G/'logs'/f'{label}.log';tick=time.monotonic();last=tick;why='EXIT'
  with log.open('w')as f:
   p=subprocess.Popen(cmd,cwd=ROOT,stdout=f,stderr=subprocess.STDOUT,env=os.environ.copy());event('CHILDREN1222',dict(action='launch',pid=p.pid,label=label))
@@ -36,7 +36,7 @@ def run(cmd,label,cap=None):
     if now-last>=45:
      free=disk('running:'+label,False);last=now
      if free<3*1024**3:why='BELOW_3_GiB';p.terminate();break
-    if(cap is not None and now-tick>cap)or dt.datetime.now(dt.timezone.utc)>=DEADLINE-dt.timedelta(minutes=20):why='TIME_LIMIT';p.terminate();break
+    if(cap is not None and now-tick>cap)or dt.datetime.now(dt.timezone.utc)>=DEADLINE-dt.timedelta(minutes=20)or(not_after is not None and dt.datetime.now(dt.timezone.utc)>=not_after):why='TIME_LIMIT';p.terminate();break
    try:code=p.wait(timeout=5)
    except subprocess.TimeoutExpired:p.kill();code=p.wait();why+=':OWN_KILL'
   finally:
