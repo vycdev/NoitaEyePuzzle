@@ -32,13 +32,12 @@ def restore_public_corpora():
             assert hashlib.sha256(data).hexdigest()==b['raw']['sha256'],'UPSTREAM_SNAPSHOT_CHANGED'
             raw.parent.mkdir(parents=True,exist_ok=True);raw.write_bytes(data)
         assert all(pin(raw)[k]==b['raw'][k] for k in ('bytes','sha256'))
-        if not body.exists():
-            s=raw.read_bytes().decode('utf-8-sig')
-            if isinstance(b['book'],int):
-                a=re.search(r'\*\*\* START OF .*?\*\*\*',s);z=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert a and z;text=s[a.end():z.start()]
-            else:text=html.unescape(re.sub('<[^>]+>',' ',s))
-            assert hashlib.sha256(text.encode()).hexdigest()==b['body']['sha256'],'BODY_SNAPSHOT_MISMATCH'
-            body.write_text(text)
+        s=raw.read_bytes().decode('utf-8-sig')
+        if isinstance(b['book'],int):
+            a=re.search(r'\*\*\* START OF .*?\*\*\*',s);z=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert a and z;text=s[a.end():z.start()]
+        else:text=html.unescape(re.sub('<[^>]+>',' ',s))
+        assert hashlib.sha256(text.encode()).hexdigest()==b['body']['sha256'],'BODY_SNAPSHOT_MISMATCH'
+        if not body.exists():body.write_text(text)
         assert all(pin(body)[k]==b['body'][k] for k in ('bytes','sha256'))
         out.append(dict(book=b['book'],raw=pin(raw),body=pin(body)))
     return dict(public_corpus_snapshots=len(out),records=out,Eye_reads=0)
