@@ -67,7 +67,7 @@ def publication():
         clock('publication');assert disk('publication')
         checkpoint('publication preflight with current contrast receipts')
         log=G/('logs/publication_'+utc().replace(':','')+'.log')
-        command=[PY,'-B','scripts/m1r1210_publish.py'] if all((j/f'PUBLICATION_REQUEST_{n}.json').exists() for n in ready) else [PY,'-B','scripts/jc1215_publish_ready.py']
+        command=[PY,'-B','scripts/jc1215_publish_ready.py']
         with log.open('w') as f: p=subprocess.run(command,stdout=f,stderr=subprocess.STDOUT,timeout=300)
         append('PUBLICATION1215',dict(utc=utc(),designs=ready,returncode=p.returncode,log=pin(log),published=[pin(ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json') for n in ready if (ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json').exists()]))
         assert p.returncode==0,log.read_text();watch(True)
@@ -84,3 +84,30 @@ def checkpoint(label):
         if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
         subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=90)
     raise RuntimeError('push retries exhausted')
+
+# Serialize tracked receipt writes with Git. A watcher must not replace these
+# files while another owned controller is checking out a rebase intermediate.
+import contextlib,fcntl,functools
+_receipt_fd=(G/'tmp/receipt_git.lock').open('a')
+_receipt_depth=0
+@contextlib.contextmanager
+def receipt_lock():
+    global _receipt_depth
+    if _receipt_depth==0:fcntl.flock(_receipt_fd,fcntl.LOCK_EX)
+    _receipt_depth+=1
+    try:yield
+    finally:
+        _receipt_depth-=1
+        if _receipt_depth==0:fcntl.flock(_receipt_fd,fcntl.LOCK_UN)
+def _serialized(fn):
+    @functools.wraps(fn)
+    def wrapped(*a,**kw):
+        with receipt_lock():return fn(*a,**kw)
+    return wrapped
+_write_unlocked=write
+def write(p,x):
+    if Path(p).is_relative_to(R):
+        with receipt_lock():return _write_unlocked(p,x)
+    return _write_unlocked(p,x)
+for _name in ['append','clock','disk','watch','checkpoint']:
+    globals()[_name]=_serialized(globals()[_name])

@@ -1,0 +1,27 @@
+{
+  "cause": "Owned live watcher wrote tracked receipts while Git was replaying an unpublished commit",
+  "job_processes_or_clone_touched": false,
+  "merge": "Exact-row deduplication and UTC order; scalar receipt uses latest UTC",
+  "prevention": "Cross-process reentrant file lock serializes tracked receipt writes with Git operations; ignored solver output writes remain independent",
+  "receipts_preserved": [
+    {
+      "bytes": 11784,
+      "path": "generated/jc1215/tmp/rebase_repair1215/results/jobcontrast_1215_20261109/DISK1215.json",
+      "sha256": "7d0f4e8ca778889ffb7e86f032bfc734fbe2866754e12b26da7edd17bfb5e9e4"
+    },
+    {
+      "bytes": 83434,
+      "path": "generated/jc1215/tmp/rebase_repair1215/results/jobcontrast_1215_20261109/JOBWATCH1215.json",
+      "sha256": "0ad2a41a84a0604b86f95fac5162dad5d54c9d9672bfc78ccff1afde9826e898"
+    },
+    {
+      "bytes": 10646,
+      "path": "generated/jc1215/tmp/rebase_repair1215/results/jobcontrast_1215_20261109/JOB_EYE1215_M1_BEATTY17.json",
+      "sha256": "e785c314df9929f3557d980a8403dade7fb5814b7e0834d2224da64bba704876"
+    }
+  ],
+  "setup_correction": "Missing functools import corrected before any solver launch",
+  "status": "REPAIRED",
+  "utc": "2026-11-09T04:42:57.620326+00:00",
+  "watcher_stopped_only_via_its_owned_exec_session": true
+}

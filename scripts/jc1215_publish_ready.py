@@ -43,7 +43,9 @@ def main():
     # It rechecks every synthetic gate input/output/resource seal, owner rule,
     # decoder commitment, resource reaping, then performs source Git publish.
     from m1r1210_publish import publish
-    published=publish(mirror)
+    with receipt_lock():
+        if not verify_only:checkpoint('publication adapter serialized preflight')
+        published=publish(mirror)
     if verify_only:assert published==[]
     dump('PUBLICATION_MIRROR_TEST1215' if verify_only else 'PUBLICATION_MIRROR1215',dict(utc=utc(),status='PASS',verification_only=verify_only,ready=ready,published=published,original_donor=str(donor),mirror=str(mirror),proposals=proposals,copied=copied,Eye_bytes_opened_or_copied=0,worker_clone_writes=0,scientific_change=False,verifier=pin(ROOT/'scripts/m1r1210_publish.py')))
     print(json.dumps(published),flush=True)
