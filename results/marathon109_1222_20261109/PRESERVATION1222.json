@@ -90,7 +90,7 @@
   ],
   "job_slot_or_other_clone_writes": false,
   "private_fixture_or_historical_answer_access": false,
-  "qualification": "One owned Git checkpoint overlapped the prior owned checkpoint and encountered a normal index lock; both helpers exited, the successful rebase/push was preserved and no lock was removed or other process touched.",
+  "qualification": "Owned Git checkpoint/review operations overlapped and encountered normal index locking. Those helpers exited; sequential pull/rebase recovered without removing a lock or touching another process.",
   "shared_ledger_files_edited": false,
   "utc": "2026-11-09T09:36:45.295221+00:00"
 }

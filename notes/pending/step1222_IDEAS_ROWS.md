@@ -1,4 +1,4 @@
-No readable Eye text appeared; six personas proposed 12 designs, including eight scoped new combinations; ten passed admission, but every admitted Eye root and all eight matched parents rejected. The legality tail and 19 second-round proposals are documented in [MARATHON109](../MARATHON109_20261109.md), with source-reuse corrections and every cap preserved.
+No readable Eye text appeared; six personas proposed 12 designs, including eight scoped new combinations; ten passed admission, but every admitted Eye root and all eight matched parents rejected. The 19 tail allocations contain 17 distinct variants; final supported closure rejects the autonomous cache family on the Eye and all eight parents, with 200 legal replays passing, as documented with source corrections and caps in [MARATHON109](../MARATHON109_20261109.md).
 
 | Tier | ID | Hypothesis and nearest existing row | Verdict |
 |---|---|---|---|
