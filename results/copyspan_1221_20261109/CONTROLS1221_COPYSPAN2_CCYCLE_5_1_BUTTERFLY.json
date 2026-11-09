@@ -1,0 +1,211 @@
+{
+  "contrasts": [
+    {
+      "answer": {
+        "bytes": 24902,
+        "path": "generated/cs1221/answers/contrast_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_0.json",
+        "sha256": "23fdf9c47e272070f4f39595eea1eda32bd225c563c8b4add615d814220786e2"
+      },
+      "packet": {
+        "bytes": 20166,
+        "path": "generated/cs1221/inputs/contrast_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_0.json",
+        "sha256": "9df3f551a0bb77814842262bec932c8485832ac93dc600119502e984610f6379"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24912,
+        "path": "generated/cs1221/answers/contrast_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_1.json",
+        "sha256": "569c42e237c9b79b994db190d05fdce5dfaf9e4b33115dc713614cebabcd2690"
+      },
+      "packet": {
+        "bytes": 20157,
+        "path": "generated/cs1221/inputs/contrast_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_1.json",
+        "sha256": "db43850cd6ad97f7bb07387f63a8d86f9cc05a0d0d676b2e8c1d0b7068cf3782"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 25008,
+        "path": "generated/cs1221/answers/contrast_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_2.json",
+        "sha256": "b386d7dd95a3e06a4688550b813d36b8a1d25629e5445bc01cd9abd56df7b7b6"
+      },
+      "packet": {
+        "bytes": 20154,
+        "path": "generated/cs1221/inputs/contrast_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_2.json",
+        "sha256": "8f01bf520868b5425d504090e39b99f2db4ef1efbfd08aa469549b1cbbe9ae23"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 25031,
+        "path": "generated/cs1221/answers/contrast_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_3.json",
+        "sha256": "51eef26917f628ffd2d1321d38b93f1cea62e855f3afd6b67fe1583572cd6348"
+      },
+      "packet": {
+        "bytes": 20172,
+        "path": "generated/cs1221/inputs/contrast_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_3.json",
+        "sha256": "2c817ddb634c02778e4d74d9f9bb1d67e34b5252fd7531dfd938adc1b256ee65"
+      }
+    }
+  ],
+  "full": [
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.136346042,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_supplied"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000813542,
+      "status": "UNSAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_statemutant"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000837292,
+      "status": "UNSAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_wrongtransform"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.133000167,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_contrast0"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.133144708,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_contrast1"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.132665125,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_contrast2"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.133767625,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_contrast3"
+    }
+  ],
+  "name": "COPYSPAN2_CCYCLE_5_1_BUTTERFLY",
+  "reduced": [
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.00165675,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny0"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001724709,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny1"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.00049025,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny2"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001846833,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny3"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.00186975,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny4"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000445,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny5"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.00166625,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny6"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001752708,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny7"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000439709,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny8"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001682541,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny9"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001634541,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny10"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001620792,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_5_1_BUTTERFLY_tiny11"
+    }
+  ],
+  "skeleton": {
+    "bytes": 20454,
+    "path": "results/copyspan_1221_20261109/SKELETON1221.json",
+    "sha256": "866ea72088f938083812178e879952fd5f7fcc7eb5f5f2cc4ac4fdb01f9ef826"
+  },
+  "status": "PASS",
+  "wrong_transform_certificate": {
+    "body": 0,
+    "cell": 83,
+    "expected": 71,
+    "full_plaintext_and_key_fixed": true,
+    "wrong": 78,
+    "wrong_chart": "SQUARE"
+  }
+}
