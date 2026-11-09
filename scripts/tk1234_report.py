@@ -33,10 +33,13 @@ def report(phase='progress'):
             lines.append(f'| `{name}` | 30/30 supplied-action naming feasibility/witness comparisons; no unknown-action completeness claim |')
     if (R/'LOCAL_PREFIX_CONTROLS1234.json').exists():
         lines.append('| Partial-prefix full-key controls | 12/12; 12,324 characters; no released letter directly supplied |')
+    if (R/'UNUSED_ACTION_ORACLE1234.json').exists():
+        d=read(R/'UNUSED_ACTION_ORACLE1234.json')
+        lines.append(f'| Unused-action completion | {d["status"]}; {d["cases"]} independent small-model feasibility censuses, including faults and literal supplied actions |')
     lines += ['', '## Full-size ladder', '',
         'The text-plus-actions naming control solves 4/4 fresh balanced plants in 0.234–0.310 seconds. It supplies more information than the 1231 actions-only test, which received no plaintext. It does not regrade that historical 166-failure cap. Hidden-text supplied-action and supplied-naming panels retain that weaker interpretation. Panels after a failed prerequisite are diagnostic comparisons, not promoted ladder rungs.', '',
         '| Panel | Exact plants / 4 | Solver seconds | Cap per call |', '|---|---:|---|---:|']
-    for name in ('native2_1a','native_action_only_1a','native_name_only_1b','native_known_name_1b','native_known_only_1c'):
+    for name in ('native2_1a','native_action_only_1a','native_name_only_1b','native_known_name_1b','native_known_only_1c','native_param_known_1b','native_param_joint_1c'):
         p=R/('PANEL_'+name+'.json')
         if p.exists():
             d=read(p);ss=[r['seconds'] for r in d['rows']];lines.append(f'| `{name}` | {d["solved"]}/4 | {min(ss):.3f}–{max(ss):.3f} | {d["cap"]} s |')
@@ -54,13 +57,17 @@ def report(phase='progress'):
         lines += ['', 'The frozen Stage 2 snapshot initially lacked executable mode because `copyfile` preserves bytes but not permissions. Its mode was restored before the first numerical call, with unchanged SHA-256. The first pilot packet was deterministically reused after no search had run. No scientific case was repeated or regraded.']
     opened=sorted(R.glob('OPEN_PANEL_*_1234.json'))
     if opened:
-        lines += ['', '## Fresh comparisons after the frozen ladder', '', '| Version / engine | Rung | Certified plants / 4 | Cap per call |', '|---|---|---:|---:|']
+        lines += ['', '## Fresh comparisons after the frozen ladder', '', '| Version / engine | Rung | Certified plants / 4 | Cap per call | Nodes | Failures | Maximum depth |', '|---|---|---:|---:|---|---|---|']
         for p in opened:
             d=read(p);plan=R/f'OPEN_PLAN_{d["version"]}_1234.json';options=read(plan).get('options',{}) if plan.exists() else {};engine=Path(options.get('engine_source',d['engine'])).stem
-            lines.append(f'| {d["version"]} / {engine} | {d["rung"]} | {d["solved"]}/4 | {d["cap"]} s |')
+            def spread(key):
+                values=[(r.get('progress') or {}).get(key) for r in d['rows']]
+                values=[v for v in values if isinstance(v,(int,float))]
+                return f'{min(values)}–{max(values)}' if values else 'not returned'
+            lines.append(f'| {d["version"]} / {engine} | {d["rung"]} | {d["solved"]}/4 | {d["cap"]} s | {spread("nodes")} | {spread("failures")} | {spread("maximum_search_depth")} |')
         lines += ['', 'The local-route objective stops at the first missing crib cell. Only a complete-key decoder may infer released or other missing letters; a candidate must obey every later supplied character and copy tie and re-encrypt exactly. Approximate route/emission scores are not plaintext recovery. Later panels do not regrade the frozen ladder.']
     lines += ['',
-        'Matched nulls use the 1231 within-body 24-swap rule, preserving protected opening/copy cells, body histograms, label support, lengths, and no doubles. Realizable controls are legal TC encodings of unrelated untied public text. They test the finite source hypothesis; no population false-positive rate or TC impossibility is inferred.', '',
+        'Matched nulls use the 1231 within-body 24-swap rule, preserving protected opening/copy cells, body histograms, label support, lengths, and no doubles. In each of Stages 1 and 2, both swap controls cap without a key; both realizable unrelated-text controls are UNSAT under the imposed copy-source hypothesis. These are legal TC encodings of unrelated untied public text. They test the finite source hypothesis; no population false-positive rate or TC impossibility is inferred.', '',
         '## Qualifications and closeout', '',
         'An early native fault-control attempt crashed while its progress reporter accessed action rows before setup. The absent-output label was corrected from CAPPED to ERROR. The guard was fixed; 30 freshly tagged native oracle cases and the full-size faults then passed. An early CP-SAT precheck omitted its complete flag. Its receipt is retained, and the corrected 30-case comparison passes. No main search result was regraded.', '',
         'Five owned `py_compile` cache files initially landed under `scripts/__pycache__` despite `-B`; they were moved to ignored generated storage. No pre-existing cache was removed.', '',
@@ -71,7 +78,8 @@ def report(phase='progress'):
         p=R/(name+'.json')
         if p.exists():
             d=read(p);lines += [f'`{name}`: PASS for {d["full_size_inputs"]} full-size public-source inputs, without original-answer reads, Eye reads, or solver calls. Small-model/unmapped rows are explicitly skipped; their fixtures remain in the control scripts.', '']
-    lines += ['Compact receipts are in `results/tckey_1234_20261109`; bulk inputs, answers, outputs, sources, binaries, and snapshots stay ignored under `generated/tk1234`.', '', f'Checkpoint: {phase}.', '',
+    lines += ['The practical full-size key-recovery objective remains unmet within the four-hour limit. The solver implementations and synthetic stages ran; their caps establish insufficient measured recovery power. The owner gate forbids the conditional Eye and crib-menu stages without that power and a fresh successful gate. No missing implementation or absent private data is offered as a blocker.', '',
+        'Compact receipts are in `results/tckey_1234_20261109`; bulk inputs, answers, outputs, sources, binaries, and snapshots stay ignored under `generated/tk1234`.', '', f'Checkpoint: {phase}.', '',
         'NEXT: Add short chart/action conflict explanations and backjumping to the parameter-based native TC2 solver, then test fresh full-size known-plaintext puzzles.']
     (ROOT/'notes/TCKEY_20261109.md').write_text('\n'.join(lines).rstrip()+'\n')
     dump('REPORT_'+phase+'_1234',dict(utc=utc(),elapsed=clock('report_done_'+phase),report=pin(ROOT/'notes/TCKEY_20261109.md'),Eye_payload_reads=0,Eye_fits=0,owner_gates=0))

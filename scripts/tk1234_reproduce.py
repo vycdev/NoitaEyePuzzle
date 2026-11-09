@@ -9,6 +9,9 @@ import argparse
 def infer(tag,row):
     r=row.get('public_source_recipe')
     if r:return r['language'],r['seed'],r['role'],r['unrelated']
+    cert=R/('NULL_CERT_'+tag+'.json')
+    if cert.exists():
+        d=read(cert);return d['language'],d['source_seed'],'panel',False
     m=re.fullmatch(r'probe_v(\d+)_(1[abc])(_hidden)?',tag)
     if m:return 'EN',1234001000000+100*int(m[1])+'abc'.index(m[2][-1]),'panel',False
     m=re.fullmatch(r'pilot_1([abc])',tag)
@@ -29,7 +32,10 @@ def main():
         old=read(ROOT/row['input']['path'])
         if old.get('n',83)!=83:skipped.append(tag);continue
         lang,seed,role,unrelated=recipe;p,a=plant(lang,seed,role,unrelated);ct=p['ciphertext']
-        if '_swapnull_' in tag:ct,cert=matched_null(ct,1234004000100+(10000 if tag.startswith('stage2') else 0)+('EN','FI').index(lang))
+        if '_swapnull_' in tag:
+            cert_path=R/('NULL_CERT_'+tag+'.json')
+            null_seed=read(cert_path)['seed'] if cert_path.exists() else 1234004000100+(10000 if tag.startswith('stage2') else 0)+('EN','FI').index(lang)
+            ct,cert=matched_null(ct,null_seed)
         elif tag.startswith('native_double_fault_'):ct=[r[:] for r in ct];ct[0][1]=ct[0][0]
         elif tag.startswith('native_reset_fault_'):
             b,c=next((b,c) for b in range(9) for c in range(b+1,9) if a['plaintext'][b][0]==a['plaintext'][c][0]);ct=[r[:] for r in ct];ct[c][0]=next(y for y in range(83) if y!=ct[b][0] and y!=ct[c][1])
