@@ -3,6 +3,8 @@
 #include "cs1213_corelib.h"
 #include <map>
 struct Split:Clock{
+ array<array<int,83>,400> invrank{};array<array<int,83>,9> invchart{};
+ void inverses(){for(int h=0;h<400;h++)for(int x=0;x<83;x++)invrank[h][ranks[h][x]]=x;for(int b=0;b<9;b++)for(int x=0;x<83;x++)invchart[b][charts[b][x]]=x;}
  int mode=0,changes=-1,stop=1027;long count=0;int deadAt=0;
  array<array<vector<int>,83>,9> preq,postq;
  void prepare(){
@@ -26,7 +28,7 @@ struct Split:Clock{
   if(mode==32768||mode==65536){
    // Existential one-extra-site projection for each glyph. Every true body
    // witness has the same extra site for all glyphs, hence is retained.
-   Bits any=0;for(int x=0;x<83;x++)if(m>>x&1){int extra=-1;bool ok=true;for(int j:ps){int jj=mod(j+o+steps[v],key.P),y=x;int zz=-1;for(int a=0;a<83;a++)if(charts[b][ranks[jj+key.P*key.k][a]]==y){zz=a;break;}bool in=false;for(int a=0;a<27;a++)if(sites[a]==zz){in=true;break;}if(!in){if(extra>=0&&extra!=zz){ok=false;break;}extra=zz;}}if(ok)any|=Bits(1)<<x;}return any;
+   Bits any=0;for(int x=0;x<83;x++)if(m>>x&1){int extra=-1;bool ok=true;for(int j:ps){int jj=mod(j+o+steps[v],key.P),y=x;int zz=invrank[jj+key.P*key.k][invchart[b][y]];bool in=false;for(int a=0;a<27;a++)if(sites[a]==zz){in=true;break;}if(!in){if(extra>=0&&extra!=zz){ok=false;break;}extra=zz;}}if(ok)any|=Bits(1)<<x;}return any;
   }
   for(int j:ps){int sh=(mode==1024?0:steps[v]);m&=qpost(b,mod(j+o+sh,key.P));if(!m)return 0;}return m;
  }
@@ -63,7 +65,7 @@ struct Split:Clock{
  }
 };
 void load(istream&in,Split&en){double sec;int fd;in>>sec>>fd;readclock(in,en);en.periods=readvec(in);en.ks=readvec(in);en.us=readvec(in);en.es=readvec(in);en.cs=readvec(in);for(auto&o:en.offsets)o=readvec(in);en.ct=readrows(in);en.crib=readrows(in);en.sigma=readvec(in);in>>en.supplied;if(en.supplied){in>>en.held.P>>en.held.k>>en.held.u>>en.held.e>>en.held.c;for(int&o:en.held.o)in>>o;}in>>en.tauGiven;if(en.tauGiven)en.heldtau=readvec(in);en.deadline=chrono::steady_clock::now()+chrono::milliseconds((long)(sec*1000));}
-void solve(istream&in,ostream&out,int mode,int maxTuple,int horizon){Split en;en.mode=mode;en.changes=mode==4096?1:mode==8192?2:mode==16384?4:mode==32?99:-1;en.stop=horizon;load(in,en);en.init();en.initFrozen();auto start=chrono::steady_clock::now();long n=0,surv=0;bool cap=false;int pp=-1;vector<int>first;
+void solve(istream&in,ostream&out,int mode,int maxTuple,int horizon){Split en;en.mode=mode;en.changes=mode==4096?1:mode==8192?2:mode==16384?4:mode==32?99:-1;en.stop=horizon;load(in,en);en.init();en.inverses();en.initFrozen();auto start=chrono::steady_clock::now();long n=0,surv=0;bool cap=false;int pp=-1;vector<int>first;
  try{for(int P:(en.supplied?vector<int>{en.held.P}:en.periods))for(int k:(en.supplied?vector<int>{en.held.k}:en.ks))for(int u:(en.supplied?vector<int>{en.held.u}:en.us))for(int e:(en.supplied?vector<int>{en.held.e}:en.es))for(int c:(en.supplied?vector<int>{en.held.c}:en.cs)){
   if(maxTuple&&n>=maxTuple)throw runtime_error("LIMIT");if((n&63)==0)en.check();n++;en.key.P=P;en.key.k=k;en.key.u=u;en.key.e=e;en.key.c=c;en.resetmaps();if(P!=pp){for(auto&a:en.preq)for(auto&v:a)v.clear();for(auto&a:en.postq)for(auto&v:a)v.clear();en.prepare();pp=P;}
   if(en.filter()){surv++;if(first.empty())first={P,k,u,e,c};}
