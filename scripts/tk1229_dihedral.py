@@ -11,6 +11,7 @@ PROVENANCE=ROOT/'generated/ck1225/outputs/tie_provenance.json'
 EDGES=[(tuple(e['source']),tuple(e['target']),False) for e in read(PROVENANCE) if e['kind']!='copy']+[(a,b,True) for a,b in edges()]
 def obs_ct(ct):
     return [[(ct[w['i']][w['start']+t],ct[w['j']][w['other_start']+t],(w['j'],w['other_start']+t)) for t in range(w['length'])] for w in W]
+observations=obs_ct
 def word_map(word,maps):
     out={}
     for g in range(83):
@@ -104,11 +105,11 @@ def freeze():
     dump('D83_PILOT_FREEZE1229',dict(utc=utc(),code=[pin(ROOT/p) for p in ['scripts/tk1229_common.py','scripts/tk1229_model.py','scripts/tk1229_closure.py','scripts/tk1229_dihedral.py','scripts/nc1227_engine.py','scripts/nc1227_plants.py']],source=pin(R/'SOURCES1229.json'),provenance=pin(PROVENANCE),deadline=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(minutes=40)).isoformat(),plant_seeds=[4123510000,4123519999],null_seeds=[4123520000,4123529999],per_pool=dict(EN=100,FI=100,counts=[0,1,2,4],each_count=25,cap_seconds=2),rule='Allzero k=0, all replayed legal upper<=count, at least18/20 per language at1,2 whose planted mask is certified optimal. Unknown counts as failure.',nulls=dict(count=200,generator='Unchanged1227 independent target relabel per window; same patterns/coordinates, not necessarily realizable full bodies',cap_seconds=1),new_certificates='Every squared map and commutator lies in the common prime83 rotation subgroup; all derived rotations commute, have no fixed/moved mix, and only1or83cycles. Two distinct reflection fixed glyphs plus a moved glyph are impossible.',Eye='Only after a separate pushed D83_ACTUAL_FREEZE1229 with plant/null distributions. One bounded k<=6/minimum call in eachP_S3/P_ALL, even if unpowered, but no fit label unless powered. No decoder or job submission.',actual_cap_seconds=420))
     checkpoint('stage3b fresh dihedral power and algebraic certificate freeze')
 def run():
-    pushed('D83_PILOT_FREEZE1229');f=read(R/'D83_PILOT_FREEZE1229.json');deadline=dt.datetime.fromisoformat(f['deadline'])-dt.timedelta(minutes=16);rows=[];nn=[]
+    pushed('D83_PILOT_FREEZE1229');pushed('D83_ADAPTER1229');f=read(R/'D83_PILOT_FREEZE1229.json');deadline=dt.datetime.fromisoformat(f['deadline'])-dt.timedelta(minutes=16);rows=[];nn=[]
     for pi,pool in enumerate(['P_S3','P_ALL']):
         for i in range(200):
             if dt.datetime.now(dt.timezone.utc)>=deadline:break
-            clock('D83plant:'+str(i));lang=['EN','FI'][i%2];count=[0,1,2,4][(i//2)%4];seed=4123510000+pi*1000+i
+            clock('D83plant:'+str(i));lang=['EN','FI'][i%2];count=[0,1,2,4][(i//2)%4];seed=4123514000+pi*1000+i
             obs,a=plant(lang,seed,'D83',count,pool);assert witness(obs,a['key'],a['V']);r=solve_d(obs,pool,2,a)
             assert r['upper'] is not None and r['upper']<=count and (count!=0 or r['k_min']==0)
             tag=f'd83_{pool}_{i}';write(G/f'inputs/{tag}.json',dict(obs=obs));write(G/f'answers/{tag}.json',a);write(G/f'outputs/{tag}.json',r)
@@ -117,7 +118,7 @@ def run():
     # The same nulls are used for both release pools.
     for i in range(200):
         if dt.datetime.now(dt.timezone.utc)>=dt.datetime.fromisoformat(f['deadline'])-dt.timedelta(minutes=15):break
-        obs,a=plant(['EN','FI'][i%2],4123520000+i,'D83',0);no=null(obs,4123521000+i);write(G/f'inputs/d83_null{i}.json',dict(obs=no))
+        obs,a=plant(['EN','FI'][i%2],4123524000+i,'D83',0);no=null(obs,4123525000+i);write(G/f'inputs/d83_null{i}.json',dict(obs=no))
         for pool in ['P_S3','P_ALL']:
             r=solve_d(no,pool,1);write(G/f'outputs/d83_null_{pool}_{i}.json',r);nn.append(dict(pool=pool,i=i,k_min=r['k_min'],lower=r['lower'],upper=r['upper'],status=r['status']))
         if i%20==19:print('D83 nulls',i+1,flush=True)
@@ -139,4 +140,7 @@ def actual():
         pr=next(p for p in f['power'] if p['pool']==pool);rows.append({k:v for k,v in r.items() if k not in ('cores',)}|dict(pool=pool,powered=pr['POWERED'],label='UNRESOLVED' if pr['POWERED'] and r['k_min'] is None else None,full=pin(full)))
         dump('D83_ACTUAL1229',dict(utc=utc(),rows=rows));print('D83 Eye',pool,r['lower'],r['upper'],r['at_most6_refuted'],r['seconds'],flush=True)
     checkpoint('stage3b dihedral Eye bounds and six-cell decision')
+def amend():
+    dump('D83_ADAPTER1229',dict(utc=utc(),code=pin(Path(__file__)),error='First zero-change synthetic packet stopped in the copied generator: observations returned pairs instead of target-tagged triples. No completed plant or minimum result; error preserved.',error_log=pin(G/'dihedral.log'),fix='Bind the copied generator observations to the target-tagged dihedral adapter.',fresh_plant_bases=[4123514000,4123515000],fresh_null_bases=[4123524000,4123525000],deadline_unchanged=read(R/'D83_PILOT_FREEZE1229.json')['deadline']))
+    checkpoint('stage3b target-tag adapter correction and fresh seed blocks')
 if __name__=='__main__':globals()[sys.argv[1]]()
