@@ -82,6 +82,9 @@ def round_one(i,packets,signatures):
         assert rr['status']=='SURVIVES' and all((dom[g]>>inverse[g])&1 for g in dom)
         unknown=root(d,ct);assert unknown['status']=='SURVIVES';ctr.append(dict(case=j,unknown=unknown['status'],true_inverse_preserved=True))
     p=G/f'outputs/tail_{i:03d}_root_controls.json';write(p,ctr);rs=[]
+    # Actual packet bytes are opened only in this design's disclosed Stage2,
+    # after its proposal freeze and synthetic panels have completed.
+    packets=__import__('m110_1228_root').load_packets()
     for packet,ct in packets:
         clock('tail_root:'+d['name']+':'+packet);disk('tail_root');rr=root(d,ct,all_keys=True);p1=G/f'outputs/tail_{i:03d}_root_{packet}.json';write(p1,rr)
         rs.append(dict(packet=packet,status=rr['status'],seconds=rr['seconds'],first_death=next((x for x in rr['rows'] if x.get('constraint')),None),artifact=pin(p1)))
@@ -105,7 +108,7 @@ def final_oracles(until):
         if j%20==0:clock('tail_final_oracles');disk('tail_final_oracles');write(G/'outputs/tail_final_oracles.json',rows)
     p=G/'outputs/tail_final_oracles.json';write(p,rows);dump('TAIL_FINAL_ORACLES1228',dict(n=j,characters=1027*j,artifact=pin(p),Eye_calls=0,source='Fresh iidS3legal synthetic puzzles; engineering controls, no admission/novelty/recovery credit.'))
 def main():
-    setup();clock('stage5_start');pushed('TAIL_FREEZE1228');packets=__import__('m110_1228_root').load_packets();rows=[];signatures={}
+    setup();clock('stage5_start');pushed('TAIL_FREEZE1228');packets=None;rows=[];signatures={}
     assert not read(R/'TAIL_FREEZE1228.json')['unretained'],'RUN_REQUIRED_UNRETAINED_EXACT_LEGALITY_FIRST'
     for i in range(100):
         left=(TAIL_END-dt.datetime.now(dt.timezone.utc)).total_seconds()
