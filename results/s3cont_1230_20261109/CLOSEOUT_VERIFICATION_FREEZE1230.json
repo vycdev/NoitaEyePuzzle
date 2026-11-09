@@ -1,0 +1,50 @@
+{
+  "bound_call": {
+    "bytes": 144163,
+    "path": "results/s3cont_1230_20261109/BOUND_FREEZE1230.json",
+    "sha256": "6344eda7802e561e6d6b36139bfe65ed1cca6ae6e9430acd73186994f362fe4e"
+  },
+  "bound_proofs": {
+    "bytes": 295618,
+    "path": "results/s3cont_1230_20261109/RELEASE_BOUNDS1230.json",
+    "sha256": "f4bf0dec5b891990df35083bb7a001d8595fadbc6c53ced7ab0df2f01e47e53c"
+  },
+  "bounds_code": {
+    "bytes": 3124,
+    "path": "scripts/s3c1230_verify_bounds.py",
+    "sha256": "c40161592b1975b4e37664eb5894d016cd4caa6875bc7517d4fe13f94b04e518"
+  },
+  "budgets_seconds": {
+    "bounds": 1200,
+    "seeds": 900
+  },
+  "frozen_bound_inputs": [
+    {
+      "bytes": 164804,
+      "path": "generated/s3c1230/inputs/bound_batch_0.json",
+      "sha256": "6f56cd0846c6f80e0586ffbcc1984cd89983faf2e70444221f2c9e273f0321f2"
+    },
+    {
+      "bytes": 164860,
+      "path": "generated/s3c1230/inputs/bound_batch_1.json",
+      "sha256": "cdce0c6640982adfc10a2b57b8fa1065ab4c0e768139d21b808fd0fc5c5d8e44"
+    }
+  ],
+  "scalar_code": {
+    "bytes": 5305,
+    "path": "scripts/s3c1230_verify.py",
+    "sha256": "0e5575cdbb6c7e9958ea5c59b5dc71be4de9d099688abd07039849bb842ca020"
+  },
+  "scope": "Independent literal proof/witness replay of completed frozenboundcalls, and synthetic-only deterministic seed/hash replay. No newactualmodel query, optimization,plaintextscore ordecoder. Atmost2verification/numericalworkers combined; taskglobal4hcapunchanged.",
+  "synthetic_code": {
+    "bytes": 1877,
+    "path": "scripts/s3c1230_replay_inputs.py",
+    "sha256": "99fc101004804a76deb7c491ff0311f0d32d41e4cdbcdd462e0b52d5fa82c4cf"
+  },
+  "utc": "2026-11-09T18:38:00.099863+00:00",
+  "worker": {
+    "bytes": 931,
+    "path": "scripts/s3c1230_verification_worker.py",
+    "sha256": "fb2d68f7c23ab314156b034c1292e63880439114e25aa9a35fe27eb8ff32260b"
+  }
+}
