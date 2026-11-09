@@ -1,0 +1,211 @@
+{
+  "contrasts": [
+    {
+      "answer": {
+        "bytes": 24912,
+        "path": "generated/cs1221/answers/contrast_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_0.json",
+        "sha256": "c352f8342e167965fb77d7bcdd56450f0c8e49b896e9e2843c4325fb61bf3974"
+      },
+      "packet": {
+        "bytes": 20165,
+        "path": "generated/cs1221/inputs/contrast_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_0.json",
+        "sha256": "cc609839dbc2745f1b019367a2003ba0a56abab18d0a275f2b3351807a358829"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 24889,
+        "path": "generated/cs1221/answers/contrast_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_1.json",
+        "sha256": "869ee198b1b6c6695bcc4dc04763f26cc9d70bfe6876528d2424cafe431605d5"
+      },
+      "packet": {
+        "bytes": 20164,
+        "path": "generated/cs1221/inputs/contrast_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_1.json",
+        "sha256": "4fa94aad4b4887fd520a68590756f3814d7a6b2eac0b2650ad2accdd3b39623c"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 25007,
+        "path": "generated/cs1221/answers/contrast_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_2.json",
+        "sha256": "ce264d8d3b4b1431a073ff85d917cb49fb6c85e204a9aff93987df0dcd469dfc"
+      },
+      "packet": {
+        "bytes": 20164,
+        "path": "generated/cs1221/inputs/contrast_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_2.json",
+        "sha256": "a3d2c5d6c6d89506e1fed2f6a826c9423cd374728088fd0c20cb32cad8171ff4"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 25016,
+        "path": "generated/cs1221/answers/contrast_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_3.json",
+        "sha256": "2976a043d6820b25fed941f99a11c46a299424d4ab0c1836a576f54f3e7df746"
+      },
+      "packet": {
+        "bytes": 20178,
+        "path": "generated/cs1221/inputs/contrast_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_3.json",
+        "sha256": "f1775185d400dab7b97dbac1a6ab673019cd4cf63ad5c538b6509c57fcef2b16"
+      }
+    }
+  ],
+  "full": [
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.130138334,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_supplied"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000704917,
+      "status": "UNSAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_statemutant"
+    },
+    {
+      "correct": null,
+      "pass_control": true,
+      "required": "UNSAT",
+      "seconds": 0.000645583,
+      "status": "UNSAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_wrongtransform"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.128016458,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_contrast0"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.12822575,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_contrast1"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.100446125,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_contrast2"
+    },
+    {
+      "correct": 1027,
+      "pass_control": true,
+      "required": "SAT",
+      "seconds": 0.128515333,
+      "status": "SAT",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_contrast3"
+    }
+  ],
+  "name": "COPYSPAN2_CCYCLE_2_1_BUTTERFLY",
+  "reduced": [
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.00170325,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny0"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.00177,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny1"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000430708,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny2"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.00071,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny3"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001595666,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny4"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000382417,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny5"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001671416,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny6"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.002081125,
+      "solutions": 2,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny7"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001601708,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny8"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001620167,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny9"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.001678917,
+      "solutions": 1,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny10"
+    },
+    {
+      "crosses_copy_entrances": true,
+      "seconds": 0.000402625,
+      "solutions": 0,
+      "status": "PASS",
+      "tag": "ctrl_COPYSPAN2_CCYCLE_2_1_BUTTERFLY_tiny11"
+    }
+  ],
+  "skeleton": {
+    "bytes": 20454,
+    "path": "results/copyspan_1221_20261109/SKELETON1221.json",
+    "sha256": "866ea72088f938083812178e879952fd5f7fcc7eb5f5f2cc4ac4fdb01f9ef826"
+  },
+  "status": "PASS",
+  "wrong_transform_certificate": {
+    "body": 0,
+    "cell": 59,
+    "expected": 78,
+    "full_plaintext_and_key_fixed": true,
+    "wrong": 76,
+    "wrong_chart": "SQUARE"
+  }
+}
