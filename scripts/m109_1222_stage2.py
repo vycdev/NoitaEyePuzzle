@@ -21,7 +21,7 @@ def parents(eye,copies):
  dump('PARENTS1222',dict(utc=utc(),certificates=certs,sealed=[pin(G/f'inputs/parent{j}.json')for j in range(8)],builder=pin(G/'null_938_943.dylib'),all_invariants_verified=True,kept_copy_clauses=len(copies),matched_not_iid=True))
  return packets
 def target():
- inherited=read(R/'PINS1222.json')['Eye_inherited_pin'];p=Path(inherited['path']);assert pin(p)==inherited;x=read(p);eye=x.get('ct',x.get('ciphertext'));assert list(map(len,eye))==L
+ inherited=read(R/'PINS1222.json')['Eye_inherited_pin'];p=Path(inherited['path']);actual=pin(p);assert all(actual[k]==inherited[k]for k in('bytes','sha256'));x=read(p);eye=x.get('ct',x.get('ciphertext'));assert list(map(len,eye))==L
  old=read(R/'ISOTARGET1222.json');kept=[];dropped=[];maps=[]
  for idx,c in enumerate(old['candidates']):
   a,t,b,u,n=c['i'],c['start'],c['j'],c['other_start'],c['length'];ok=pattern(eye[a][t:t+n])==pattern(eye[b][u:u+n])
@@ -50,7 +50,7 @@ def target():
  return eye,copies
 def main():
  start=clock('stage2_start');pushed('MARATHON1222');pushed('ROOT_FREEZE1222');ds=designs();rows=[]
- for di,d in enumerate(ds):
+ for di,d in enumerate(ds if not(R/'ADMISSION1222.json').exists()else[]):
   clock('admission:'+d['name']);disk('admission:'+d['name']);rec=dict(name=d['name'],languages={})
   for li,lang in enumerate(('EN','FI')):
    vals=[];masks=[]
@@ -60,7 +60,8 @@ def main():
    a=np.asarray(vals);lo,hi=np.quantile(a,[.025,.975],axis=0,method='inverted_cdf');ok=bool(np.all((lo<=TARGET)&(TARGET<=hi)));inside=np.all((lo<=a)&(a<=hi),axis=1);count=int(np.sum(inside&masks))if ok else 0
    p=G/f'outputs/admission_{d["name"]}_{lang}.json';write(p,dict(features=vals,masks=masks));rec['languages'][lang]=dict(n=200,joint_pass=count,mask_pass=sum(masks),target_misses=[ORDER[z]for z in range(13)if not lo[z]<=TARGET[z]<=hi[z]],bands=list(map(list,zip(lo.tolist(),hi.tolist()))),bulk=pin(p))
   rec['unary']=unary(d);rec['physical']=witness(d,cap=45);rec['counting']=True;rec['admitted']=rec['unary']['status']=='WITNESS'and rec['physical']['status']=='WITNESS'and all(z['joint_pass']>=10 for z in rec['languages'].values());rows.append(rec);dump('ADMISSION_PROGRESS1222',dict(rows=rows));print('ADMISSION',d['name'],rec['admitted'],[(l,z['joint_pass'],z['target_misses'])for l,z in rec['languages'].items()],rec['physical']['status'],flush=True)
- dump('ADMISSION1222',dict(utc=utc(),rows=rows,admitted=[x['name']for x in rows if x['admitted']]))
+ if not rows:rows=read(R/'ADMISSION1222.json')['rows']
+ else:dump('ADMISSION1222',dict(utc=utc(),rows=rows,admitted=[x['name']for x in rows if x['admitted']]))
  eye,copies=target();pp=parents(eye,copies);screen=[]
  for di,(d,ad)in enumerate(zip(ds,rows)):
   if not ad['admitted']:continue
