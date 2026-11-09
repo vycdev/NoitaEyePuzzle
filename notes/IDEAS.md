@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1225 -->
+## Daily summary — November 9, 2026, step 1225
+
+We are rebuilding the repeated-text clues at the eighteen certified passage locations.
+The new rule will mark uncertain borders and keep a record of how copied passages overlap.
+We will check whether a separate hidden symbol change for each passage repairs the earlier models.
+Fresh English and Finnish practice texts will test every checker before any decoding decision.
+No readable Eye text has appeared.
+<!-- END_DAILY_STEP1225 -->
+
 <!-- BEGIN_DAILY_STEP1221 -->
 ## Daily summary — November 9, 2026, step 1221
 
@@ -27400,3 +27410,10 @@ No readable Eye text appeared; six personas proposed 12 designs, including eight
 |1|1222-CACHEV2_011_SPACE_S3|REPAIR_MECHANISM_OR_PARAMETER_EXTENSION; Native-atlas replay cache with continuously carried right-action entrance state; exact full-core copy law. Nearest 1222prefix-chart / 1219 ISO / 1217 two-letter atlas.|Admission False; core proof 3600; earlier Eye root None; POWERED None; gate None. Final autonomous-law closure verdict: REJECTS, Eye and8/8parents ; 200 legal replays pass. Fresh corrected reservations.|
 |1|1222-CACHEV2_012_RARE_S5|REPAIR_MECHANISM_OR_PARAMETER_EXTENSION; Native-atlas replay cache with continuously carried right-action entrance state; exact full-core copy law. Nearest 1222prefix-chart / 1219 ISO / 1217 two-letter atlas.|Admission None; core proof None; earlier Eye root None; POWERED None; gate None. Final autonomous-law closure verdict: REJECTS, Eye and8/8parents ; 200 legal replays pass. Fresh corrected reservations.|
 |1|1222-CACHEV3_000_TROPICAL_BILINEAR_RARE_S1|REPAIR_MECHANISM_OR_PARAMETER_EXTENSION; Native-atlas replay cache with continuously carried right-action entrance state; exact full-core copy law. Nearest 1222prefix-chart / 1219 ISO / 1217 two-letter atlas.|Admission True; core proof 3600; earlier Eye root SURVIVES; POWERED False; gate None. Final autonomous-law closure verdict: REJECTS, Eye and8/8parents ; 200 legal replays pass. Fresh corrected reservations.|
+
+
+### Mapped closure correction, November 9, 2026
+
+| ID | Hypothesis and expected observation | Test and result | Evidence |
+|---|---|---|---|
+| new2165 / CLOSURE_QA1222 | One autonomous replay transport per source position makes complete supported copy maps consistent. | NOTHING: exact lifted row-bijection collision at body6 cell67, glyphs38/62, using windows10/11; Eye and8/8parents reject;200/200 legal replays survive. Only the autonomous right-action replay-cache law is excluded. | [Report](MARATHON109_20261109.md); [receipt](../results/marathon109_1222_20261109/CLOSURE_QA1222.json). |
