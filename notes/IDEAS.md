@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1219 -->
+## Daily summary — November 9, 2026, step 1219
+
+We first audited old research files and removed only the bulk data listed in a published deletion plan.
+The protected inputs and the recent experiment files were kept.
+We checked that the new Finnish practice books contain Finnish text.
+The new puzzle rules will let copied words use different symbol names while keeping their repeated pattern.
+No new real-message decode has run yet, and no readable Eye text has appeared.
+<!-- END_DAILY_STEP1219 -->
+
 <!-- BEGIN_DAILY_STEP1217 -->
 ## Daily summary — November9,2026, step1217
 
@@ -27230,7 +27240,7 @@ Necessary-filter survival is not legal recovery. Complete UNSAT is a family-only
 NEXT: Build a globally coupled one-change detent-path filter with batched AF evaluation across the sealed Eye-parent cohort.
 
 
-JOBCONTRAST1215 is in progress: frozen BEATTY17 root localization and design-legal synthetic contrasts; read-only BASEPRE publication watch. No Eye ciphertext bytes opened or new Eye fits performed.
+JOBCONTRAST1215 is complete: BEATTY17 and STERN17 legal controls pass, both gated Eye calls and parents are UNSAT, and COSTAS19 qualification capped. The collected BASEPRE run completed38calls; no readable Eye text appeared.
 
 
 <!-- BEGIN_ROWS_STEP1214 -->
@@ -27255,3 +27265,27 @@ JOBCONTRAST1215 is in progress: frozen BEATTY17 root localization and design-leg
 |1217 / S2 atlas port|A complete finite-state port preserves every legal witness and supports puzzle decoding.|Reduced literal oracles, supplied-key recoveries, faults, ciphertext/state mutants and known-legal contrasts; independent C++ geometry replay.|PASS on retained hosts; every pilot recovers1027/1027; independent112cases/115024cells.|[Controls and report](ATLASCARRY_20261109.md).|
 |1217 / shared ledger|Completed1210/new2131 and1213/new2136 evidence stays discoverable without duplicate experiments.|Verify already-folded bytes and repair missing README/map coverage; preserve six1214maprows and fourm1family1200EyeUNSATs.|PASS; no1215/1216pending fold.|[Fold receipt](../results/atlascarry_1217_20261109/LEDGER_FOLD1217.json).|
 <!-- END_ROWS_STEP1217 -->
+
+
+| Tier | Step | Direction | Result | Evidence |
+|---|---|---|---|---|
+|1|1215|BEATTY17/STERN17 legal frame controls|M1_BEATTY17:YES ['SAT', 'SAT', 'SAT', 'SAT']; M1_STERN17:YES ['SAT', 'SAT', 'SAT', 'SAT']; 8/8 parent root replays match frozen counters, same stage but different counts; no Eye packet read or fit|notes/JOBCONTRAST_20261109.md; results/jobcontrast_1215_20261109/|
+|1|1215|BEATTY17 coupled structural feature controls|12/12 SAT through all18 rich passage relations, full mask and no adjacent equalities; same4 legal constant-tau1 keys across3 levels; no new gate credit|results/jobcontrast_1215_20261109/FEATURE1215_MAP18_MASK_NODOUBLE.json|
+|1|1215|BASEPRE publication duty|complete, 38 completed calls, 2 Eye imports; STERN17 gate3/4 source-published and picked up; COSTAS19 unqualified after2caps, no gate/Eye|results/jobcontrast_1215_20261109/PUBLICATION1215.json; JOB_COLLECT1215.json|
+
+Both designs rejected the Eye and its parents before plaintext search, while all20 legal synthetic controls decoded and re-encrypted exactly. The job finished38calls after source publication of the passing STERN17 freeze; COSTAS19 failed qualification, and no readable Eye text appeared.
+
+
+# Step1218 pending Tier1 rows
+
+BASEPRE finished with38verifiedcalls: both gated Eye calls and all8parents were UNSAT, while COSTAS19 never qualified. The frozen120/300/600secondM1-6C12pilot launched zero calls because free disk fell below5GiB; nothing readable appeared, no eligible fallback remained, and the long-job slot stayed idle.
+
+|Tier|Item|Verdict|Evidence|
+|---|---|---|---|
+|1|JOBCOLLECT1218: finishedBASEPRE|38calls;2Eye+8parentsUNSAT;COSTAS19NOT_RUN;JOBCONTRAST1215agrees;allreaped|results/cribjob_1218_20261109/JOBCOLLECT1218.json|
+|1|PINS1218 / RESERVATIONS1218|Pinned1186decoder/gate,1193bank/decoys/freeze,A27v3;EyeSHAonly;freshEN407/FI66896andunused1218seeds|results/cribjob_1218_20261109/PINS1218.json|
+|1|PILOT1218:120/300/600capladder|PILOT_INCOMPLETE1218:EXTERNAL_DISK_FLOOR;0calls/0solver-seconds;no power estimate, gate credit, model exclusion or SIGNAL|results/cribjob_1218_20261109/PILOT_INCOMPLETE1218.json|
+|1|FREEZE_JOB1218 / jobsubmission|NOT_ADMITTED: pilotnotPOWERED;menu0/capnone;noEyejob/request/acceptance|results/cribjob_1218_20261109/JOBQUEUE1218.json|
+|1|Stage4fallback1211/1213/1204|No eligible pending gateddecoder;1211/1213recoverycallscomplete,1204unpowered/ungated;slotidle|results/cribjob_1218_20261109/FALLBACK_REVIEW1218.json|
+
+NEXT: Recheck the5GiBdiskguard and run the frozen synthetic M1-6C12capladder in a new authorized task window once it passes.

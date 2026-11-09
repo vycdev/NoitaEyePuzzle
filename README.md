@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** ATLASCARRY1217 tested seven letter-memory hybrids on the new image atlases. Six passed bilingual admission and let the Eye and all eight comparison packets survive the necessary root screen. Three selected S2 decoders passed controls and recovered1027/1027characters in both pilots. Two fresh gates passed4/4exact; both gated Eye calls and the other four authorized Eye legality calls were complete UNSAT before search, as were all16paired parents. A direct certificate explains why: the common atlas/reset plus identical-letter S2copies force identical glyphs, contradicted by the sealed packets. This excludes only that exact combination.
+**No readable Eye text appeared.** ISOCOPY1219 first frees audited old disk bulk, then tests fixed public body transformations on the 1217 atlas hybrids. Copied plaintext stays identical while its glyph blocks may use different names. Synthetic controls and recovery gates precede any new Eye decode.
 
-Completed prior evidence is folded: CARRY1212 gate4/4exact then Eye and four parentsUNSAT; BEATTY17 gatePASS then EyeUNSAT270.165s and four parentsUNSAT; four m1family1200and two1213one-switch EyeUNSATs. ROOTCORE1214found necessary root relaxations but all six chart-only proposals failed admission.
+The completed 1215/1218 records are folded: STERN17 passed its gate, both BASEPRE Eye calls and all eight parents were UNSAT, COSTAS19 qualification capped, and the later crib pilot launched no calls below its disk floor.
 
-[ATLASCARRY report](notes/ATLASCARRY_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[ISOCOPY report](notes/ISOCOPY_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Test fixed public body-specific suffix atlas permutations on fresh synthetic plants before a new gate.
+NEXT: Complete the frozen isomorphic-copy checks.
