@@ -42,7 +42,7 @@ def pushed(n):
     p=R/(n+'.json'); assert subprocess.check_output(['git','show','origin/main:'+str(p.relative_to(ROOT))])==p.read_bytes()
 def checkpoint(label,ledger=False):
     clock('checkpoint:'+label,True)
-    paths=['results/tknear_1229_20261109','notes/TKNEAR_20261109.md']+[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('tk1229_*')]
+    paths=['.gitignore','results/tknear_1229_20261109','notes/TKNEAR_20261109.md']+[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('tk1229_*')]
     if ledger: paths += ['notes/IDEAS.md','README.md','data/research-map.json','research-map.html','notes/pending']
     paths=[p for p in paths if (ROOT/p).exists() or subprocess.run(['git','ls-files','--error-unmatch',p],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0]
     subprocess.run(['git','add','-A','--',*paths],check=True)
