@@ -25,10 +25,10 @@ def gate(d,pilot,seed,not_after=None):
  name=d['name'];cap=max(60,8*max(g['seconds']for g in pilot['plants']));end=min(CUTOFF,not_after or CUTOFF)
  if (end-dt.datetime.now(dt.timezone.utc)).total_seconds()<4*(cap+3)+20:return dict(name=name,status='NOT_RUN_TIME_LIMIT',cap_seconds=cap)
  gf=dict(utc=utc(),design=d,cap_seconds=cap,source=pin(R/'SOURCES1221.json'),pilot=pin(R/('PILOT1221_'+name+'.json')),decoder=pin(R/('PILOT_FREEZE1221_'+name+'.json')),skeleton=pin(R/'SKELETON1221.json'),plant_seeds=[seed+i for i in range(4)],null_seeds=[seed+500+i for i in range(4)],languages=['EN','EN','FI','FI'],rule='Owner98%+provablyequivalent: >=3/4freshplants >=1007/1027; every residual is certified by two complete legal keys reencrypting exactly the same ciphertext. Unique plaintext needs exact. All4matched nulls must produce no readable text; requirecompleteUNSATas stronger frozen rule. CapsfailrecoveryandremainUNKNOWNforexclusion. All8outputs sealed beforeanswers.',no_gate_plants=True)
- fn='GATE_FREEZE1221_'+name;dump(fn,gf);checkpoint('stage4 push4plus4 gate freeze '+name);pushed(fn);entries=[];pp=[];nulls=[]
+ fn='GATE_FREEZE1221_'+name;dump(fn,gf);checkpoint('stage4 push4plus4 gate freeze '+name);pushed(fn);entries=[];pp=[];nulls=[];certs=[]
  for i,lang in enumerate(gf['languages']):
-  tag=f'gate_{name}_{i}';p,ct=plant(d,lang,seed+i,'gate',i,tag);pp.append(p);nu,cert=structural_null(ct,seed+500+i);nulls.append(nu);entries.extend([(tag,dict(host=d,ct=ct,ties=SK),cap),(tag+'_null',dict(host=d,ct=nu,ties=SK),cap)])
- dump('GATE_INPUT1221_'+name,dict(cases=pp,nulls=[pin(G/f'inputs/{t}.json')for t,_,_ in []]));oo=wave(entries,'gate_'+name,end);dump('GATE_OUTPUT_SEAL1221_'+name,dict(utc=utc(),all8outputs_before_answers=True,outputs=[pin(G/f'outputs/{tag}.json')for tag in oo if(G/f'outputs/{tag}.json').exists()]));gg=[];nn=[]
+  tag=f'gate_{name}_{i}';p,ct=plant(d,lang,seed+i,'gate',i,tag);pp.append(p);nu,cert=structural_null(ct,seed+500+i);nulls.append(nu);certs.append(cert);entries.extend([(tag,dict(host=d,ct=ct,ties=SK),cap),(tag+'_null',dict(host=d,ct=nu,ties=SK),cap)])
+ dump('GATE_INPUT1221_'+name,dict(cases=pp,null_certificates=certs));oo=wave(entries,'gate_'+name,end);dump('GATE_OUTPUT_SEAL1221_'+name,dict(utc=utc(),all8outputs_before_answers=True,outputs=[pin(G/f'outputs/{tag}.json')for tag in oo if(G/f'outputs/{tag}.json').exists()]));gg=[];nn=[]
  for i,p in enumerate(pp):
   gg.append(grade(oo[f'gate_{name}_{i}'],d,read(ROOT/p['answer']['path']),cap));no=oo[f'gate_{name}_{i}_null'];nr=dict(status=no['status'],seconds=no['seconds'],readable=False)
   if no['status']=='SAT':verify(no,d,nulls[i]);nr['features']=score(no['plaintext']);nr['readable']=bool(nr['features']['accepted_v3'])
