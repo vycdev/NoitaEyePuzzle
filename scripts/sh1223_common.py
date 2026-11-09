@@ -25,8 +25,20 @@ def disk(stage,launch=True):
  f=shutil.disk_usage(ROOT).free;event('DISK1223',dict(stage=stage,free_bytes=f));assert not launch or f>=5*1024**3,'DISK_BELOW_5_GiB';return f
 def object_bytes(commit,path):return subprocess.check_output(['git','show',commit+':'+path])
 def snapshot():
+ streams=[]
  for p in (G/'logs').glob('runtime_*.jsonl'):
-  q=R/p.name.removeprefix('runtime_');q.write_bytes(p.read_bytes())
+  q=R/p.name.removeprefix('runtime_');data=p.read_bytes();chunks=[];part=bytearray()
+  for line in data.splitlines(keepends=True):
+   if part and len(part)+len(line)>480000:chunks.append(bytes(part));part=bytearray()
+   part.extend(line)
+  if part or not chunks:chunks.append(bytes(part))
+  destinations=[]
+  for j,chunk in enumerate(chunks):
+   target=q if j==0 else q.with_name(q.stem+'_PART'+str(j).zfill(3)+q.suffix);target.write_bytes(chunk);destinations.append(target)
+  for old in R.glob(q.stem+'_PART*.jsonl'):
+   if old not in destinations:old.unlink()
+  streams.append(dict(source=pin(p),records=len(data.splitlines()),parts=[pin(x)for x in destinations],lossless=True))
+ dump('EVENT_INDEX1223',dict(utc=utc(),streams=streams,rule='Lossless complete-line chunks<=480000bytes; full historical stream retained in ignoredstorage and pinned. No event dropped.'))
 def checkpoint(label):
  clock('checkpoint:'+label);snapshot();paths=[str(x.relative_to(ROOT)) for x in (ROOT/'scripts').glob('sh1223_*')]+[str(R.relative_to(ROOT))]
  paths += [p for p in ['notes/S2CHOST_20261109.md','notes/pending/step1223_IDEAS_ROWS.md'] if (ROOT/p).exists()]
