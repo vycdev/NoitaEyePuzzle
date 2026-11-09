@@ -39,7 +39,7 @@ def manifest():
 def report():
  text='''# NEARCOPY — step 1227, lane 1
 
-**No readable Eye text appeared.**
+**No readable Eye text appeared. The requested fresh-source experiment is incomplete.** The Finnish source audit failed; fit labels and decoder gates are withheld. Exact structural lower bounds remain valid, while most minima remain unresolved.
 
 Start 2026-11-09T12:47:32Z; hard deadline16:47:32Z. Conservative UTC elapsed is charged as awake time on the owner-declared nonsleeping Mac. At most two single-thread numerical workers, with owned children reaped. Disk launch floor6GiB, stop floor3GiB; initial free26,520,000KiB. All new bulk/temp/cache is ignored under generated/nc1227. Prior generated/ck1225 was read-only. No long-job path, submission, other process, system setting, private fixture, scratch search, game/save/Steam/login/contact or external research post was used. Step1224/1226 access was limited to committed reservation metadata and permitted pending ledger rows.
 
@@ -108,13 +108,15 @@ Before NEARCOPY1227 was pushed, an unapproved command opened generated/ck1225/in
 
 PINS1227 inherits the framed Eye/eight parent seals at02816852c and pins S3, checker and fault freeze. RESERVATIONS1227 and SOURCES1227 retain public source and seed receipts. PILOT_FREEZE1227 precedes fresh panels; NEARCOPY1227 precedes raw packet access; conditional tail freezes precede their calls. Exact certificates, incomplete bounds and source limits remain distinct. Historical source/receipt files and AGENTS.md are unchanged. Owner98%plus proven equivalence gate is unchanged. No cipher SIGNAL or Tier2 promotion follows from structural admission alone.
 
-Bulk has a size/SHA256manifest in GENERATED_MANIFEST1227 and chunk files. Reproduce in a separate clean checkout, preserving existing seals. Stage commands and exact seeds are in the frozen scripts/receipts. All publication checks and final timing are recorded in FINAL1227.
+A Git-tree filename inventory over results was filtered to the exact1224/1226reservation metadata names before reads; it was broader than the exact-path discovery rule. No other result payload or private fixture was opened by that inventory.
+
+Bulk has a size/SHA256manifest in GENERATED_MANIFEST1227 and chunk files. Reproduce in a separate clean checkout, preserving existing seals. Stage commands and exact seeds are in the frozen scripts/receipts. The source planner now rejects every previously reserved ID, including manually listed candidates. That corrective guard will reject the historical invalid Finnish selection; reproduce those diagnostic inputs from the archived source version at555a18888 and the D83 amendment, rather than bypassing the current guard or calling the old books fresh. All publication checks and final timing are recorded in FINAL1227.
 '''
  text+='\nNEXT: '+(read(R/'FINAL1227.json').get('next','Complete exact near-copy optimum certificates for the unresolved homogeneous groups on the sealed packets.')if(R/'FINAL1227.json').exists()else'Complete exact near-copy optimum certificates for the unresolved homogeneous groups on the sealed packets.')+'\n'
  (ROOT/'notes/NEARCOPY_20261109.md').write_text(text)
 
 def finish():
- clock('closeout',True);manifest();nexttask='Complete exact near-copy optimum certificates for the unresolved homogeneous groups using the sealed packets and saved conflict bounds.'
+ clock('closeout',True);manifest();nexttask='Find an unreserved Finnish public source outside the exhausted Gutenberg catalogue, then rerun the affected frozen near-copy pilot before any decoding gate.'
  dump('FINAL1227',dict(utc=utc(),awake_seconds=clock('research_done'),readable=False,Eye_R_calls=0,owner_gates=0,next=nexttask,no_job_submitted=True,AGENTS_unchanged=pin(ROOT/'AGENTS.md')['sha256']==read(ROOT/'results/coreskel3_1225_20261109/PINS1225.json')['AGENTS']['sha256']))
  report();ledger=ROOT/'notes/IDEAS.md';s=ledger.read_text();folded=[]
  # Lane1 also folds pending rows that arrived while these owned workers ran.
@@ -127,10 +129,10 @@ def finish():
 ## Daily summary — November 9, 2026, step 1227
 
 We tested whether repeated passages could contain a few changed letters.
-Fresh practice messages showed how well each rule can locate those changes.
-The real messages were compared with randomized passage patterns under the same declared rules.
-Exact answers and searches stopped by the time limit are recorded separately.
-No readable Eye text appeared, and the next task is to finish the unresolved minimum-change proofs.
+Exact constraints ruled out some small-change rules, while unfinished searches remain open.
+The Finnish practice books were already reserved, so the run failed its fresh-source check.
+No readable Eye text appeared, and we did not attempt a new decoding gate or recovery run.
+The next step is to find an unused Finnish public source and repeat the affected practice tests.
 <!-- END_DAILY_STEP1227 -->
 
 '''
@@ -141,7 +143,7 @@ No readable Eye text appeared, and the next task is to finish the unresolved min
  rows+='<!-- END_NEARCOPY1227_ROWS -->\n'
  s=re.sub(r'<!-- BEGIN_DAILY_STEP1227 -->.*?<!-- END_DAILY_STEP1227 -->\s*','',s,flags=re.S);s=re.sub(r'<!-- BEGIN_NEARCOPY1227_ROWS -->.*?<!-- END_NEARCOPY1227_ROWS -->\s*','',s,flags=re.S)
  ledger.write_text(daily+s+rows);dump('LEDGER_FINAL_FOLD1227',dict(paths=folded))
- (ROOT/'README.md').write_text('# Noita Eye Messages\n\n**No readable Eye text appeared.** NEARCOPY tests changed letters within the eighteen certified repeated passages. Exact minimum-release results and unresolved lower/upper bounds are reported separately; randomized window-pattern controls are not claimed to be realizable full messages.\n\nThe owner recovery gate remains unchanged. Structural membership alone does not authorize a plaintext recovery attempt.\n\n[Report](notes/NEARCOPY_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)\n\nNEXT: '+nexttask+'\n')
+ (ROOT/'README.md').write_text('# Noita Eye Messages\n\n**No readable Eye text appeared. The run is partial:** both Finnish practice books were already reserved, so fresh-source power credit, fit labels and decoder gates are withheld. NEARCOPY tests changed letters within the eighteen certified repeated passages. Exact minimum-release results and unresolved lower/upper bounds are reported separately; randomized window-pattern controls are not claimed to be realizable full messages.\n\nThe owner recovery gate remains unchanged. Structural membership alone does not authorize a plaintext recovery attempt.\n\n[Report](notes/NEARCOPY_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)\n\nNEXT: '+nexttask+'\n')
  data=read(ROOT/'data/research-map.json');nodes={n['id']:n for n in data['nodes']};brief=[]
  for kind in GROUPS:
   p=R/f'EYE_{kind}_1227.json'

@@ -41,6 +41,7 @@ def main():
  for lang,candidates in [('EN',[n for n in range(73500,74500)if n not in nums]),('FI',fi)]:
   count=0
   for b in candidates:
+   if b in (nums if type(b)is int else strings):continue
    assert clock('sources')<1400,'STAGE0_25MIN'
    url=f'https://www.gutenberg.org/cache/epub/{b}/pg{b}.txt'if lang=='EN'else'https://runeberg.org/'+b[3:]+'/'
    e=dict(book=b,language=lang,url=url);res['selected'].append(e);dump('RESERVATIONS1227',res)
@@ -56,6 +57,7 @@ def main():
     if count==2:break
    except Exception as ex:attempts.append(dict(book=b,error=repr(ex)));print('source reject',b,repr(ex),flush=True)
   assert count==2,(lang,count)
+ assert all(b['book']not in (nums if type(b['book'])is int else strings)for b in books),'SOURCE_ID_ALREADY_RESERVED'
  dump('SOURCES1227',dict(books=books,attempts=attempts,no_plants=True));res.update(validated_books=[x['book']for x in books],no_plants=True);dump('RESERVATIONS1227',res)
  dump('NOVELTY1227',dict(nearest=['new2161/new2169','1166 forms','1179 forms','CLOSURE_QA1222','TRANSPORT1225','new2171'],difference='Minimum target-cell deletion from actual S3 copy transport equations under common arbitrary naming. Earlier form banks choose text templates; autonomous replay closure uses source-position transport; V_FREE1223 removes an entrance reset rather than releasing plaintext variant cells.',pool_sizes={k:len(v)for k,v in POOLS.items()},target_source_overlap=60,warning='A changed source-target cell can affect outgoing copy ties as well; pilot must measure, not assume, count and localization power.'))
  # Fold only committed pending rows present at task start.
