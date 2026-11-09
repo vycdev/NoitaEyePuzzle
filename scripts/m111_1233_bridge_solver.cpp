@@ -4,6 +4,7 @@
 #include <array>
 #include <chrono>
 #include <cstdint>
+#include <cstdio>
 #include <fstream>
 #include <iostream>
 #include <numeric>
@@ -16,13 +17,17 @@ struct Engine {
  int nvar,nkey,mode,supplied_key,total=0; double cap; bool stopped=false,solved=false;
  uint64_t nodes=0,leaves=0; vector<int> val,initial; vector<array<Move,27>> actions;
  int supplied[83],solution_key=-1; vector<int> solution_val; array<int,83> solution_sig;vector<vector<int>> neighbors;
- Clock::time_point start;
+ Clock::time_point start,last_report;string progress_path;int max_depth=0;
  vector<int> resets;
  bool bridge_seen[2]={false,false};int bridge_h[2][83];
- bool timed(){ if((nodes&1023)!=0)return false; if(chrono::duration<double>(Clock::now()-start).count()>=cap){stopped=true;return true;}return false; }
+ bool timed(){
+  if((nodes&1023)!=0)return false;auto now=Clock::now();
+  if(chrono::duration<double>(now-last_report).count()>=30){ofstream p(progress_path+".tmp");p<<nodes<<' '<<max_depth<<' '<<chrono::duration<double>(now-start).count()<<'\n';p.close();rename((progress_path+".tmp").c_str(),progress_path.c_str());last_report=now;}
+  if(chrono::duration<double>(now-start).count()>=cap){stopped=true;return true;}return false;
+ }
  bool compatible(int b,int z,const array<Move,27>& a){int ix=h[b][a[z].site],g=ct[b][pos[b]];return (sig[ix]<0&&invsig[g]<0)||sig[ix]==g;}
  bool dfs(int done,int key){
-  ++nodes;if(stopped||timed())return false;
+  ++nodes;max_depth=max(max_depth,done);if(stopped||timed())return false;
   if(done==total){
    ++leaves; solved=true;solution_key=key;solution_val=val;
    copy(sig,sig+83,solution_sig.begin());vector<int> missing;
@@ -67,7 +72,7 @@ struct Engine {
   return false;
  }
  void run(){
-  start=Clock::now();
+  start=Clock::now();last_report=start;
   for(int k=0;k<nkey&&!stopped;++k){
    if(mode==1&&k!=supplied_key)continue;
    val=initial;fill(sig,sig+83,-1);fill(invsig,invsig+83,-1);
@@ -90,8 +95,8 @@ int main(int argc,char**argv){
   in>>a.site;array<int,83>p;array<bool,83>used{};for(int& x:p)in>>x;
   for(int x=0;x<83;++x)if(!used[x]){vector<int>cy;int y=x;do{used[y]=true;cy.push_back(y);y=p[y];}while(y!=x);if(cy.size()>1)a.cycles.push_back(move(cy));}
  }
- if(!in)return 4;e.run();ofstream out(argv[2]);
- out<<(e.solved?"SAT":e.stopped?"CAPPED":"UNSAT")<<' '<<e.nodes<<' '<<e.leaves<<' '<<chrono::duration<double>(Clock::now()-e.start).count()<<'\n';
+ if(!in)return 4;e.progress_path=string(argv[2])+".progress";e.run();ofstream out(argv[2]);
+ out<<(e.solved?"SAT":e.stopped?"CAPPED":"UNSAT")<<' '<<e.nodes<<' '<<e.leaves<<' '<<chrono::duration<double>(Clock::now()-e.start).count()<<' '<<e.max_depth<<'\n';
  if(e.solved){out<<e.solution_key<<'\n';for(int x:e.solution_sig)out<<x<<' ';out<<'\n';for(int x:e.solution_val)out<<x<<' ';out<<'\n';}
  return 0;
 }

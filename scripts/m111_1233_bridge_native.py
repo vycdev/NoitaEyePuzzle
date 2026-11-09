@@ -22,9 +22,9 @@ def source_legal(d,z):
         products.append(h)
     return products[0]==products[1]
 def parse(d,ct,inp,out,schema):
-    ss=out.read_text().split();r=dict(status=ss[0],nodes=int(ss[1]),leaves=int(ss[2]),native_seconds=float(ss[3]),input=pin(inp),output=pin(out))
+    ss=out.read_text().split();r=dict(status=ss[0],nodes=int(ss[1]),leaves=int(ss[2]),native_seconds=float(ss[3]),max_depth=int(ss[4]),input=pin(inp),output=pin(out))
     if r['status']=='SAT':
-        key=int(ss[4]);assert key==0;sig=list(map(int,ss[5:88]));vs=list(map(int,ss[88:]));owner,ids=schema;assert len(vs)==len(ids);z=[[vs[ids[owner[b,t]]]for t in range(n)]for b,n in enumerate(L)];p=bridge_transform(d,z);assert source_legal(d,z)and bridge_replay(d,0,sig,p)==ct
+        key=int(ss[5]);assert key==0;sig=list(map(int,ss[6:89]));vs=list(map(int,ss[89:]));owner,ids=schema;assert len(vs)==len(ids);z=[[vs[ids[owner[b,t]]]for t in range(n)]for b,n in enumerate(L)];p=bridge_transform(d,z);assert source_legal(d,z)and bridge_replay(d,0,sig,p)==ct
         r.update(key=0,sigma=sig,latent=z,plaintext=p,source_legal=True,exact_reencryption=True)
     return r
 def batch(entries,cap):
