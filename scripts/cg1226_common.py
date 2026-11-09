@@ -50,7 +50,16 @@ def checkpoint(label):
  for _ in range(12):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
   save_owned('preserve owned checkpoint edits before rebase')
-  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=90)
+  pulled=subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],timeout=90)
+  if pulled.returncode:
+   conflicts=subprocess.check_output(['git','diff','--name-only','--diff-filter=U'],text=True).splitlines()
+   owned_pending='notes/pending/step1226_IDEAS_ROWS.md'
+   if conflicts==[owned_pending]:
+    # Lane1 may consume/delete an earlier handoff during this run. Keep this
+    # task's updated handoff; shared ledger edits remain lane1-owned.
+    subprocess.run(['git','add','--',owned_pending],check=True)
+    subprocess.run(['git','-c','pack.threads=1','rebase','--continue'],check=True,timeout=90,env=os.environ|{'GIT_EDITOR':'true'})
+   else:pulled.check_returncode()
  raise RuntimeError('PUSH_RETRIES_EXHAUSTED')
 def run(cmd,label,cap,closeout=1500):
  clock(label);disk('before:'+label);assert (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()>cap+closeout,'FULL_CAP_CANNOT_FIT'
