@@ -39,10 +39,13 @@ def clock(stage):
     append('CLOCK1215',x);assert x['remaining_seconds']>0;return x
 def disk(stage):
     x=dict(utc=utc(),stage=stage,free_bytes=shutil.disk_usage(ROOT).free,minimum_bytes=5*1024**3);append('DISK1215',x);return x['free_bytes']>=x['minimum_bytes']
+def job_path():
+    c=read('/Users/vycdev/eyeloop/longjob/current.json')
+    return Path(c['clone'])/'generated/m1r1210/basepre/job_production' if c.get('name')=='basepre_job_1210' else JOB
 def watch(force=False):
     p=R/'JOBWATCH1215.json';a=read(p) if p.exists() else dict(rows=[])
     if not force and a['rows'] and time.time()-dt.datetime.fromisoformat(a['rows'][-1]['utc']).timestamp()<590:return
-    c=read('/Users/vycdev/eyeloop/longjob/current.json');s=read(JOB/'PROGRESS.json');state=Path('/Users/vycdev/eyeloop/longjob/state').read_text().strip()
+    c=read('/Users/vycdev/eyeloop/longjob/current.json');s=read(job_path()/'PROGRESS.json');state=Path('/Users/vycdev/eyeloop/longjob/state').read_text().strip()
     x=dict(utc=utc(),read_only=True,current=c,state=state,phase=s['phase'],active=s['active'],completed_calls=len(s['completed']),Eye_imports=s['Eye_imports'],designs={k:dict(status=v.get('status'),gate=v.get('gate',{}).get('status'),Eye=v.get('Eye',{})) for k,v in s['designs'].items()},published_freezes=s.get('published_freezes',{}),effective_deadline=s.get('effective_deadline_utc'))
     a['rows'].append(x);write(p,a);assert disk('jobwatch');print(json.dumps({k:x[k] for k in ['utc','phase','completed_calls','Eye_imports','state']}),flush=True)
     for name,v in s['designs'].items():
@@ -58,8 +61,8 @@ def watch(force=False):
             append('PUBLICATION1215',dict(utc=utc(),event='WORKER_PICKUP_CONFIRMED',design=name,publication=s['published_freezes'][name],Eye_imports=s['Eye_imports'],Eye_call=s['completed'].get(tag,s['active'].get(tag))))
     return x
 def publication():
-    s=read(JOB/'PROGRESS.json')
-    ready=[n for n,v in s['designs'].items() if v.get('gate',{}).get('status')=='PASS' and not (ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json').exists() and (JOB/f'PUBLICATION_REQUEST_{n}.json').exists()]
+    j=job_path();s=read(j/'PROGRESS.json')
+    ready=[n for n,v in s['designs'].items() if v.get('gate',{}).get('status')=='PASS' and not (ROOT/f'results/m1red_1210_20261108/basepre/FREEZE_JOB_EYE1210_{n}.json').exists() and (j/f'PUBLICATION_REQUEST_{n}.json').exists()]
     if ready:
         clock('publication');assert disk('publication')
         checkpoint('publication preflight with current contrast receipts')

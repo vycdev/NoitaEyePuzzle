@@ -2,7 +2,7 @@
 from jc1215_common import *
 def main():
     c=clock('closeout');watch(True);publication()
-    s=read(JOB/'PROGRESS.json');resources=[read(p) for p in R.glob('RESOURCE_*.json')]
+    s=read(job_path()/'PROGRESS.json');resources=[read(p) for p in R.glob('RESOURCE_*.json')]
     assert all(x['reaped'] for x in resources)
     generated=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and p.name!='.gitignore' and '/cache/' not in str(p)]
     dump('GENERATED_MANIFEST1215',dict(utc=utc(),files=generated,regenerate=['python -B scripts/jc1215_stage0.py','python -B scripts/jc1215_root_build.py','python -B scripts/jc1215_roots.py','python -B scripts/jc1215_prepare.py','python -B scripts/jc1215_first_trace.py','python -B scripts/jc1215_campaign.py','python -B scripts/jc1215_tail.py'],python=PY,dependencies='Python3.12 standard library and clang++; frozen1206 decoder and independent detector; public Gutenberg text pins in RESERVATIONS1215',bulk_ignored=True))
@@ -30,6 +30,16 @@ def main():
         lines+=['',f'{name} frozen1800s panel:']
         for r in f['rows']:
             feat=r.get('features',{});lines.append(f'- {r["tag"]}: {r["status"]}, {r.get("seconds")}s, depth {r.get("depth")}; {feat.get("map_passages")}/18 Eye map passages, {feat.get("opening_equality_cells")}/{feat.get("opening_required_cells")} opening equality cells, {feat.get("opening_pairs_exact")}/36 exact opening forks, {feat.get("E1_W1_mask_matches")}/49 mask positions.')
+    roots={}
+    for p in sorted(R.glob('ROOT_LOCATION1215_M1_*.json')):
+        a=read(p);roots[p.stem]=dict(receipt=pin(p),same_stage=a['same_stage_as_parents'],same_counts=a['same_counts_as_parents'],parent_replays=len(a['parents']),exact_counter_agreement=sum(r['exact_counter_agreement'] for r in a['parents']))
+    dump('ROOT_LOCATION1215',dict(utc=utc(),designs=roots,Eye_bytes_opened=0))
+    feature_files=sorted(R.glob('FEATURE1215_*.json'))
+    if feature_files:
+        lines+=['','|Feature construction|Constructed|Decoder verdicts|','|---|---|---|']
+        for p in feature_files:
+            ff=read(p);rr=ff['rows'];built=[r for r in rr if r.get('physical_reencryption_cells')==1027];lines.append(f'|{p.stem}|{len(built)}/{len(rr)}; '+str([r.get('construction') for r in rr])+'|'+str([r.get('status','NOT_CONSTRUCTED') for r in rr])+'|')
+        lines+=['','Feature construction uses fresh fixed legal naming/affine keys, constant tau1, retained fresh prose outside the public passage/mask cells and opening-equivalent cells. CP-SAT constructs only synthetic glyphs, with exact bijective equality patterns, at least3repeated glyph positions and at most25% literal agreement per passage. Any construction INFEASIBLE result is conditional on that key and retained prose, not proof of full-design illegality; construction UNKNOWN/CAPPED is not rejection. Every constructed packet is independently physically verified, sealed, and decoded with the unchanged1800s R binary.']
     if (R/'TAIL1215.json').exists():
         t=read(R/'TAIL1215.json');lines+=['','Feature additions: '+json.dumps(t,separators=(',',':'))+'. Clock alignment and literal-copy failure concern the specified sufficient construction, not all legal BEATTY17 ciphertext-isomorphism explanations.']
     else:lines+=['','Feature-addition tail: not yet reached or not admitted before closeout; see clock and per-call admission receipts.']
