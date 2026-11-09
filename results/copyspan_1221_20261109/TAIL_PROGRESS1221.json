@@ -1,24 +1,7 @@
 {
   "cutoff": "2026-11-09T09:51:38+00:00",
-  "designs": 53,
+  "designs": 54,
   "rows": [
-    {
-      "admission": true,
-      "chart": "CMULT_8",
-      "extra_bits": 0,
-      "name": "COPYSPAN2_CMULT_8_SWAP",
-      "pilot": {
-        "reason": "Less than five minutes before the hard closeout reserve for a complete pilot/gate/comparison sequence.",
-        "status": "NOT_RUN_TIME_LIMIT"
-      },
-      "root": {
-        "EYE_CONTRAST1221": false,
-        "Eye": "REJECTS",
-        "parents": {
-          "REJECTS": 8
-        }
-      }
-    },
     {
       "admission": true,
       "chart": "CCYCLE_8_1",
@@ -137,7 +120,24 @@
           "REJECTS": 8
         }
       }
+    },
+    {
+      "admission": true,
+      "chart": "CCYCLE_9_1",
+      "extra_bits": 0,
+      "name": "COPYSPAN2_CCYCLE_9_1_SWAP",
+      "pilot": {
+        "reason": "Less than five minutes before the hard closeout reserve for a complete pilot/gate/comparison sequence.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "root": {
+        "EYE_CONTRAST1221": false,
+        "Eye": "REJECTS",
+        "parents": {
+          "REJECTS": 8
+        }
+      }
     }
   ],
-  "utc": "2026-11-09T09:49:38.200870+00:00"
+  "utc": "2026-11-09T09:49:58.336629+00:00"
 }
