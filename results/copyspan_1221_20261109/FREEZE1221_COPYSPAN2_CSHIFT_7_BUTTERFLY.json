@@ -1,0 +1,104 @@
+{
+  "binary": {
+    "bytes": 120968,
+    "path": "generated/cs1221/solver",
+    "sha256": "0329919c0f0b50ab12992247b43345159c8f784e967d5138599c01289c95eab8"
+  },
+  "cap_seconds": 3600,
+  "contrasts": 4,
+  "design": {
+    "atlas": {
+      "bytes": 6863,
+      "path": "scripts/m108_1216_models.py",
+      "sha256": "8d97e8c7f20724128599666bede082d43323dce19f362e30e331470aa09b22c5"
+    },
+    "base": "BUTTERFLY_EDGE83",
+    "chart": "CSHIFT_7",
+    "credit": "EXTENSION",
+    "extra_bits": 0,
+    "extra_keys": 1,
+    "formula": "output=sigma(T_b(atlas(index,k,local)[slot])) after copied-core entrance; otherwise unchanged1217. T_b is fixed, not keyed; S2 plaintext ties retained.",
+    "framing": "Pinned marker-omitted nine bodies, one source character per cell, lengths [98, 102, 117, 101, 136, 123, 118, 119, 113]",
+    "index": 10,
+    "initial": 0,
+    "law": "CARRY",
+    "law_exact": "state=previous A27 letter a, BOS/reset state0; context=state mod3; after output state=current letter. Public tau[a]=a mod3, no fitted table.",
+    "mechanical_bits": 4,
+    "mechanical_keys": 16,
+    "name": "COPYSPAN2_CSHIFT_7_BUTTERFLY",
+    "order": 529,
+    "orientation_keys": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "parent": "CARRY_BUTTERFLY",
+    "reset": "At BOS,28,36 reset state/clock0 and common chartId; at ALIGN[b] reset state/clock0 and select fixed public chart T_b for the remainder of that body.",
+    "skeleton": "S2c",
+    "states": 27,
+    "stencil": "For even host index slot=(3*a+context)%83; for odd slot=(a+27*context)%83. Atlas maps all83slots bijectively; these are not AF source sites."
+  },
+  "executor": {
+    "bytes": 9269,
+    "path": "scripts/cs1221_tail_v2.py",
+    "sha256": "5e8291e2b86188d71b4d3d51f5239232116fdb69dd71f66b4991b5fba69a3eaa"
+  },
+  "gate": {
+    "bytes": 1419,
+    "path": "results/copyspan_1221_20261109/GATE1221_COPYSPAN2_CSHIFT_7_BUTTERFLY.json",
+    "sha256": "3ccb52992d7e66a7b288d7a5fb3c1c5898998635cf68691a64ea5af040d0022e"
+  },
+  "launch_policy": {
+    "bytes": 1063,
+    "path": "scripts/cs1221_engine_tail_v2.py",
+    "sha256": "050d7cd7bf915d5cb5fdf203080db481ea269695f02fc0dbbbbfb12600783f86"
+  },
+  "model": {
+    "bytes": 1378,
+    "path": "scripts/cs1221_models.py",
+    "sha256": "a05e7f1006d7d9b7e0a95a334e09731ddf12f05f5be4be9260379efe50272e37"
+  },
+  "not_after": "2026-11-09T09:51:38+00:00",
+  "one_Eye_call": true,
+  "parent_pins": {
+    "bytes": 57695,
+    "path": "results/copyspan_1221_20261109/DIRECT_PARENTS1221.json",
+    "sha256": "aa35781f628c51f77a932a60fc47891cdf07f5392df957a635550a376749e73b"
+  },
+  "parents": 4,
+  "runner": {
+    "bytes": 9269,
+    "path": "scripts/cs1221_tail_v2.py",
+    "sha256": "5e8291e2b86188d71b4d3d51f5239232116fdb69dd71f66b4991b5fba69a3eaa"
+  },
+  "scope": "GatedRrecovery, no literalcrib",
+  "serializer": {
+    "bytes": 7118,
+    "path": "scripts/cs1221_engine.py",
+    "sha256": "2bab10f893f69958ea868221ae727431f6d99e36c4b48bedeac4e7e0aa9b254c"
+  },
+  "skeleton": {
+    "bytes": 20454,
+    "path": "results/copyspan_1221_20261109/SKELETON1221.json",
+    "sha256": "866ea72088f938083812178e879952fd5f7fcc7eb5f5f2cc4ac4fdb01f9ef826"
+  },
+  "source_pins": {
+    "bytes": 6700,
+    "path": "results/copyspan_1221_20261109/PINS1221.json",
+    "sha256": "3875d6ba80c06059a72df2cffce10c6884e67866039b788dd06cb64abb554630"
+  },
+  "utc": "2026-11-09T09:23:31.219653+00:00"
+}
