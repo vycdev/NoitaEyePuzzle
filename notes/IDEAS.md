@@ -27579,3 +27579,6 @@ CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powere
 |new2181 / TK1229|Removing whole clauses10/11 permits the remaining sixteen literal-copy windows.|Exact Eye equality-closure minimum2 in both pools; one representative {(7,97),(8,95)};26contradiction walks and replayed bijective charts. Not a full cipher key, no plaintext. Conditional zero-minimum decoder pilot does not apply.|
 |new2182 / TK1229|Joint-versus1168 comparison reaches a powered near-copy recovery gate.|NOT ENTERED under the failed main pilot;0A/B calls,0owner gates,0EyeR calls,0readable Eye texts. No job or request submitted.|
 |TK1229-D83 / new2175-reflect|Dihedral rotation-subgroup identities resolve the six-cell static-window question.|P_S3 [2, 126], powered=False, six-refuted=False; P_ALL [2, 126], powered=False, six-refuted=False. Fresh sources,400plants,200clause-pattern nulls; exact bounds separated from fit labels. [Report](TKNEAR_20261109.md).|
+
+
+| new2193 / 1231 map | 1 | Prior 1226 scope. | SWAP T1 gate PASS with capped Eye call; Saddle host-prefix proof and strict17/18 fact retain their stated scopes. No new transport-host run. |
