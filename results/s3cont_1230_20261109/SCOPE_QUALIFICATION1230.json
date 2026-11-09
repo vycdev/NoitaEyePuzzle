@@ -1,9 +1,9 @@
 {
   "cause": "SubstringRESERVATION also matchesPRESERVATION. Initialmetadataaudit admitted olderpreservationreceipts; no1228/1229preservationpath was in its recorded initialsnapshot. The lateraudit didreadPRESERVATION1228.json, outside the allowedmetadata exception.",
   "correction": {
-    "bytes": 136312,
+    "bytes": 130031,
     "path": "results/s3cont_1230_20261109/RESERVATION_SCOPE_AUDIT1230.json",
-    "sha256": "b0efe561aa7d166f3c5139cde7385be35488d0e44186e9b74e8f26f10ed57614"
+    "sha256": "4e762f43fb31a2ab593f584d363a8952f20c5697ea9d94641ddc608f7937750f"
   },
   "effect": "Lateaudit scannedonly for fouralready-selected sourceIDs and foundnohit; it changedno model,seed,solver,budget,order orgrade. Correctexact-name replay proves thesameENselection atinitialsnapshot and allfourbooks ID/title-unreserved atinitialandlater snapshots. No fullycleanaccesshistory isclaimed.",
   "initial_misclassified_metadata": [
@@ -88,6 +88,10 @@
       "sha256": "da1595b9b2b07d5fdfd8a2722f80fa49b5867786b9c817072261f3578f482df4"
     },
     {
+      "path": "results/carrygate_1212_20261108/TAIL_RESERVATION_REFRESH1212.json",
+      "sha256": "224d983105eea47a865a7f7449b65f2d04649d09f8812988048b949ec72d619d"
+    },
+    {
       "path": "results/chainkey_1144_20261106/PRESERVATION1144.json",
       "sha256": "fc14e96f390720e23b1429accc5627593802a9f55443778fe9c0f67fbf666ee5"
     },
@@ -112,12 +116,24 @@
       "sha256": "16af20af494d1591b3cd23384989a8851649b63d11ebd0f7746b41283b42cb86"
     },
     {
+      "path": "results/cl_census_anneal_1030_20261104/RESERVATION_SUPPLEMENT1030.json",
+      "sha256": "27cff2b876024f864f5df169c87a3f773bceba8c9e3db1bb18b77f06b0d79bfd"
+    },
+    {
       "path": "results/coded_reader_cover_v2_20261030/PARTIAL_MAIN_PRESERVATION.json",
       "sha256": "a29b41ef0f12a341a98fe46179d3837aef4a051bc5ed9b6e3d5321fe651d9194"
     },
     {
+      "path": "results/colbeam_1183_20261107/RESERVATION_INVENTORY1183.json",
+      "sha256": "baa4bde48d97a988b1045af6b3ed54285cc9ad42ed2685b07470adb524e9dc57"
+    },
+    {
       "path": "results/colred_1197_20261108/PRESERVATION1197.json",
       "sha256": "aac299c8ded0652ac217b95bc33885ef39b6b4c46396938f6b9798394d2c32cb"
+    },
+    {
+      "path": "results/commute_1164_20261107/RESERVATION_SUPPLEMENT1164.json",
+      "sha256": "94a43cc55f9e20dfccf23c374c5ecf5f041cdf00418f50a2d64c180df74a8917"
     },
     {
       "path": "results/commute_1164_20261107/SCORER_PRESERVATION1164.json",
@@ -142,6 +158,10 @@
     {
       "path": "results/coresynth_1135_20261106/PRESERVATION1135.json",
       "sha256": "3d5c5f6f8afcd16570984c1ea87a35bdbc9173bd38ba2e4f3786023508326121"
+    },
+    {
+      "path": "results/cribdeck_1089_20261106/RESERVATION_LAYOUT_CORRECTION1089.json",
+      "sha256": "2079709c720006dd06bb6e8b770bff7272462b9fbdc431ae8cc76d57324cb649"
     },
     {
       "path": "results/cribfree_1142_20261106/PRESERVATION1142.json",
@@ -196,8 +216,20 @@
       "sha256": "293de39fb4aef39c8aaeabc482b35c8ee6bb8636826c062595b37a57962f4758"
     },
     {
+      "path": "results/edgemask_1133_20261106/RESERVATION_EXACT_PATH_REAUDIT1133.json",
+      "sha256": "34914f63eabcb1756560468478ed93271612a04cf3f59226da9a29cc5475beee"
+    },
+    {
       "path": "results/embed_rebuild_1087_20261105/PRESERVATION1087.json",
       "sha256": "90f839ec502a242261f556079cc17e03f472f1c5528a29f4d4fb5ce154637b2c"
+    },
+    {
+      "path": "results/emdec_1170_20261107/RESERVATION_AUDIT1170.json",
+      "sha256": "8f7e6300da233a1bd625dc50a7d4fdd17bc5f044beb08514dc1e0a493f1cf3ef"
+    },
+    {
+      "path": "results/emsa_1173_20261107/RESERVATION_AUDIT1173.json",
+      "sha256": "1092bc7706036d2b7cfb8c81d657295d2ba3857582f667b80a9749b524464520"
     },
     {
       "path": "results/eye_map_source_20261030/PRESERVATION.json",
@@ -248,12 +280,32 @@
       "sha256": "3163e6c2f1a54aeb2e0a1944050961719ccb323544325b220dd787ee2947e45e"
     },
     {
+      "path": "results/finnish_language_relation_1024_20261104/RESERVATION_AUDIT1024.json",
+      "sha256": "bfa772b40ed885e88987aecad58922452caf44166f52d2d0e02d274619f3487f"
+    },
+    {
+      "path": "results/finnish_language_relation_1024_20261104/RESERVATION_AUDIT_INITIAL1024.json",
+      "sha256": "e1e8f34351a127beb586257bf5c86d7c3ae8f58bb329cafc2810bdd69eb6346c"
+    },
+    {
+      "path": "results/finnish_language_relation_1024_20261104/RESERVATION_COVERAGE1024.json",
+      "sha256": "9060fed39c01b035c76d2d5ba6ed7272eaf9fcfa40dead33662cc2144cdce028"
+    },
+    {
       "path": "results/finnish_readability_v4_20261102/PRESERVATION.json",
       "sha256": "68393790550484c38fde023d375e2f0a9e79414aa2fb8dbc828996c2ff39417a"
     },
     {
       "path": "results/finnish_relation_1022_20261104/PRESERVATION1022.json",
       "sha256": "fb60d849a1e7c39cf8780d33c7240baf26968d1fdd134fc7dfd6df1500be3696"
+    },
+    {
+      "path": "results/finnish_relation_1022_20261104/RESERVATION_AUDIT1022.json",
+      "sha256": "c40661d3b63a04ed1bb01f1ffc4b7900f019d2bac3c3c60298e5183856d56cbe"
+    },
+    {
+      "path": "results/finnish_relation_1022_20261104/RESERVATION_COVERAGE1022.json",
+      "sha256": "28efcca8c19587b6cd7bc2f8e3ce8a057b114b8cfd159675ce9fca1ff4565fad"
     },
     {
       "path": "results/first_return_copy_transport_20261101/MENU_PRESERVATION.json",
@@ -324,8 +376,16 @@
       "sha256": "fd1904bf0293d9d8420df43a804f6c7c42e57ee49e6248682407bf91d120ce08"
     },
     {
+      "path": "results/jobcontrast_1215_20261109/RESERVATION_RECHECK1215.json",
+      "sha256": "062ef176a69275d2f55bd1ff0a40043f6fc114a7b5571fb17030965ef8eebf13"
+    },
+    {
       "path": "results/joint_passage_1088_20261106/PRESERVATION1088.json",
       "sha256": "4500c42d3685b855bd9b9c0a0ba24b5dd8c090faf2099698e6c9503d20b9e414"
+    },
+    {
+      "path": "results/joint_passage_1088_20261106/RESERVATION_AMENDMENT1088.json",
+      "sha256": "d367597b49f12c19d2d4449012c7f177565ca027b12c0ff10b8dde564f857a98"
     },
     {
       "path": "results/joint_source_census_20261101/PRESERVATION.json",
@@ -354,6 +414,14 @@
     {
       "path": "results/lag83_and_progressive_form_20261027/PRESERVATION.json",
       "sha256": "3a1dc58800dd6cf71a0dc91273bc0de741219a7de3109b1ef37cc2f1c09ad433"
+    },
+    {
+      "path": "results/language_naming_1013_20261104/RESERVATION_RELEASE1013.json",
+      "sha256": "0da3084b75447633332881c82aa4980e3c8d1a1e46961d5f21ada9fc30c664af"
+    },
+    {
+      "path": "results/language_naming_1013_20261104/RESERVATION_RESOLUTION1013.json",
+      "sha256": "c2409eb484602fd9e35e54524c1087fc1b78d1b6c7724d93b80fa3eafd176847"
     },
     {
       "path": "results/latentbank_1095_20261106/PRESERVATION1095.json",
@@ -398,6 +466,14 @@
     {
       "path": "results/map_free_source_audit_20261101/PRESERVATION.json",
       "sha256": "11760a264bf6b6fd04f046a1d67f1995b4643bdd36d97816657980b547ae0398"
+    },
+    {
+      "path": "results/marathon101_1175_20261107/RESERVATION_REFRESH1175.json",
+      "sha256": "7f3fdfaf9883e13a07f3eec722eb526635f7be3cbdfcbd2a222385b81a122dd6"
+    },
+    {
+      "path": "results/marathon106_1204_20261108/RESERVATION_SUPPLEMENT1204.json",
+      "sha256": "c990d63ffe37d49e043fe91860e8778cf01ebe649ec265ca8fe7df435ded0557"
     },
     {
       "path": "results/marathon107_1211_20261108/PRESERVATION_AND_SCHEMA1211.json",
@@ -532,6 +608,10 @@
       "sha256": "3efc8565ff6ccf5221fd79437ccad2bf892fad74b20f14380ffc678858a2db52"
     },
     {
+      "path": "results/nameprop_1174_20261107/RESERVATION_HISTORY1174.json",
+      "sha256": "92ede0978f2d3f13566d0fb40bbcbd5db7f5daa8c29f66f36f838bdf1e3378e9"
+    },
+    {
       "path": "results/nametree_1113_20261106/PRESERVATION1113.json",
       "sha256": "a62f4be8ae0201c15823f7797a59466f946265c1d8f5ed252bf0f9571c609dc3"
     },
@@ -612,8 +692,16 @@
       "sha256": "11f523a98cb5b5a7077bb79d35817366c0f25293af7f7ac15c1b8303a95105f3"
     },
     {
+      "path": "results/pbank_1147_20261106/ACTIVE_RESERVATION_RECHECK1147.json",
+      "sha256": "ec2e87a7c4f8a58d559f8f16f478a6d3e23d220627a40f9917a27e2a9f8940ca"
+    },
+    {
       "path": "results/pbank_1147_20261106/PRESERVATION1147.json",
       "sha256": "74bee90c1c908fd4bab28aff88406e5d21026ff1df4b4c241f34634771650616"
+    },
+    {
+      "path": "results/pbank_1147_20261106/RESERVATION_AMENDMENT1147.json",
+      "sha256": "33186323cc985b90d764b8a71b3f1db003d965eb9a550175151a1416214c896b"
     },
     {
       "path": "results/pchron_1166_20261107/PRESERVATION1166.json",
@@ -652,8 +740,8 @@
       "sha256": "0bf4e4c24fdfeb3d9e1a60c189a428faaa37f46fd0c1892a4ef0a070309b4bda"
     },
     {
-      "path": "results/redteam_p1_anneal_1052_20261105/RESERVATIONSV1_1052.json",
-      "sha256": "fcc9f338c504297a5a3555485c6385044115fe0734d164520495c648450d4681"
+      "path": "results/redteam_invariant_1065_20261105/RESERVATION_REPLAY_METADATA1065.json",
+      "sha256": "c6b287cb913cb7214ff7fe50b77692f1700dc9b6873494842e65867f96e837e9"
     },
     {
       "path": "results/rejoin93_1130_20261106/PRESERVATION1130.json",
@@ -724,6 +812,10 @@
       "sha256": "7960a07c65c18bf28192e4c89bb7224fbe10e64293311dd19ecc59d62d26b042"
     },
     {
+      "path": "results/salad_judge_1042_20261105/RESERVATION_DELTA1042.json",
+      "sha256": "6706975edc632b888fdac9a05a2a6cec2513485bf4383f404431c27a18f05182"
+    },
+    {
       "path": "results/selection_matched_families_20261028/PRESERVATION.json",
       "sha256": "ace08010b1825d3c92bbd94774fe8a612aaf943f2f4dbf83590d41ae4ffe607d"
     },
@@ -736,12 +828,32 @@
       "sha256": "059410a8ea4cb07aaa4603dbbe3b5e44b50868176171d581ce96838c40a47c93"
     },
     {
+      "path": "results/skeleton_census_1034_20261105/RESERVATION_AUDIT1034.json",
+      "sha256": "4b3b3dedb40d6436769788dca29477b6258cbe7feb6b45eebf6d28fca20ced6a"
+    },
+    {
+      "path": "results/skeleton_census_1034_20261105/RESERVATION_AUDIT_FINAL1034.json",
+      "sha256": "495af9f8b08e9f91af826bb8bb138dacb7c25b589213615c3c164fb1dd9f33a1"
+    },
+    {
       "path": "results/skeleton_fields_1026_20261104/PRESERVATION1026.json",
       "sha256": "e2b7c332193bdcabe924f27143b6bd993d3e48ff40ce37868438286a21a41001"
     },
     {
+      "path": "results/skeleton_fields_1026_20261104/RESERVATION_AUDIT1026.json",
+      "sha256": "f39fc83eb36210b83432e89d1198c1d5b795f25b7d3412f66e224265b9484ef7"
+    },
+    {
       "path": "results/skeleton_fields_1028_20261104/PRESERVATION1028.json",
       "sha256": "c94c49437b7ca432bb2a17d0e73bbcb85c13c4c3fcf8aac0a4b718db6e4fa70a"
+    },
+    {
+      "path": "results/skeleton_fields_1028_20261104/RESERVATION_AUDIT1028.json",
+      "sha256": "ed14533d5aea5e6831732838581ee76d99bdbb878356fcb3cab5ea588f4cbf12"
+    },
+    {
+      "path": "results/skelr_1205_20261108/RESERVATION_AUDIT1205.json",
+      "sha256": "11f0fa551167c51b58e412e989657247cb463ea0e804b148f294cd69bbf315aa"
     },
     {
       "path": "results/slip_dose_redteam_20261031/PRESERVATION_AUDIT.json",
@@ -778,6 +890,10 @@
     {
       "path": "results/tcred_1171_20261107/FROZEN_PRESERVATION1171.json",
       "sha256": "0955838a92655dbe67b8b6aa99c3be8cdafba66959f7bafbb55d4db4fff4766e"
+    },
+    {
+      "path": "results/tcred_1171_20261107/RESERVATION_RECHECK1171.json",
+      "sha256": "23fd2c64a16330d84470372bda8dbf37600ce8e33995afb6630903914193b27a"
     },
     {
       "path": "results/ticktier_1111_20261106/PRESERVATION1111.json",
@@ -862,6 +978,10 @@
     {
       "path": "results/word_alphabet_20261031/DEPENDENCY_PRESERVATION.json",
       "sha256": "0bccef22595608964ef65466f744dcbb99338b3b9932099e149ebdf7406e628f"
+    },
+    {
+      "path": "results/zsucc_1167_20261107/RESERVATION_AUDIT1167.json",
+      "sha256": "c43908585b8fdcb33c4fb9d874c537ff964864194f324883b2b2dc0c0321b200"
     }
   ],
   "late_forbidden_paths": [
@@ -872,7 +992,7 @@
     }
   ],
   "old_audits_and_freezes_preserved": true,
-  "raw_Eye_or_private_fixture_or_historical_answer_read_by_bad_filter": false,
+  "raw_Eye_or_private_fixture_or_historical_answer_paths_opened_by_bad_filter": false,
   "status": "ACCESS_SCOPE_BREACH_DOCUMENTED",
-  "utc": "2026-11-09T17:43:27.389783+00:00"
+  "utc": "2026-11-09T17:47:28.901103+00:00"
 }

@@ -1,7 +1,7 @@
 """Exact-name reservation replay; never opens PRESERVATION result payloads."""
 from s3c1230_common import *
 import unicodedata,html
-PAT=re.compile(r'(?:^|_)RESERVATIONS?(?=\d|_|\.)',re.I)
+PAT=re.compile(r'(?:^|_)RESERVATIONS(?:V\d+)?(?=\d|_|\.)|(?:^|_)RESERVATION(?=\d)',re.I)
 def norm(s):return re.sub('[^a-z0-9]+',' ',unicodedata.normalize('NFKD',html.unescape(s).lower().replace('w','v')).encode('ascii','ignore').decode()).strip()
 def audit(commit):
  paths=subprocess.check_output(['git','ls-tree','-r','--name-only',commit],text=True).splitlines();nums=set();strings=set();titles=set();meta=[]
@@ -32,6 +32,6 @@ def main():
  wrong=[x for x in old['metadata']if not PAT.search(Path(x['path']).name)]
  dump('RESERVATION_SCOPE_AUDIT1230',dict(utc=utc(),status='PASS_SOURCE_FRESHNESS',correct_filter=PAT.pattern,rows=rows,initial_misclassified_metadata=wrong,scope='Only exact-tokenRESERVATIONS filenames are read by this corrective code; no scientificpayloadorPRESERVATIONfile is opened.'))
  late=read(G/'source_late_audit.json');forbidden=[x for x in late['source_hits']if not PAT.search(Path(x['path']).name)]
- dump('SCOPE_QUALIFICATION1230',dict(utc=utc(),status='ACCESS_SCOPE_BREACH_DOCUMENTED',late_forbidden_paths=forbidden,initial_misclassified_metadata=wrong,cause='SubstringRESERVATION also matchesPRESERVATION. Initialmetadataaudit admitted olderpreservationreceipts; no1228/1229preservationpath was in its recorded initialsnapshot. The lateraudit didreadPRESERVATION1228.json, outside the allowedmetadata exception.',effect='Lateaudit scannedonly for fouralready-selected sourceIDs and foundnohit; it changedno model,seed,solver,budget,order orgrade. Correctexact-name replay proves thesameENselection atinitialsnapshot and allfourbooks ID/title-unreserved atinitialandlater snapshots. No fullycleanaccesshistory isclaimed.',raw_Eye_or_private_fixture_or_historical_answer_read_by_bad_filter=False,old_audits_and_freezes_preserved=True,correction=pin(R/'RESERVATION_SCOPE_AUDIT1230.json')))
+ dump('SCOPE_QUALIFICATION1230',dict(utc=utc(),status='ACCESS_SCOPE_BREACH_DOCUMENTED',late_forbidden_paths=forbidden,initial_misclassified_metadata=wrong,cause='SubstringRESERVATION also matchesPRESERVATION. Initialmetadataaudit admitted olderpreservationreceipts; no1228/1229preservationpath was in its recorded initialsnapshot. The lateraudit didreadPRESERVATION1228.json, outside the allowedmetadata exception.',effect='Lateaudit scannedonly for fouralready-selected sourceIDs and foundnohit; it changedno model,seed,solver,budget,order orgrade. Correctexact-name replay proves thesameENselection atinitialsnapshot and allfourbooks ID/title-unreserved atinitialandlater snapshots. No fullycleanaccesshistory isclaimed.',raw_Eye_or_private_fixture_or_historical_answer_paths_opened_by_bad_filter=False,old_audits_and_freezes_preserved=True,correction=pin(R/'RESERVATION_SCOPE_AUDIT1230.json')))
  print('Exact reservation replay: all four sources qualify; initial EN choices unchanged; access-scope breach preserved.')
 if __name__=='__main__':main()
