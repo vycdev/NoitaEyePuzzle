@@ -10,7 +10,7 @@ def committed_freeze(title,obj):
  dump(title,dict(obj,utc=utc()));checkpoint(title+' before fresh inputs');c=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();subprocess.run(['git','merge-base','--is-ancestor',c,'origin/main'],check=True);return c
 
 def codepins():
- names=['common.py','clock.py','models.py','solver.cpp','engine.py','serialize.py','sources.py','campaign.py','null.py','readability.py','contrast.py','separation.py']
+ names=['common.py','supervise.py','clock.py','models.py','solver.cpp','engine.py','serialize.py','sources.py','campaign.py','null.py','readability.py','contrast.py','separation.py']
  return[pin(ROOT/'scripts'/('cs1213_'+n))for n in names]+[pin(ROOT/'scripts'/n)for n in ['pfx1209_afhost.cpp','rt1065_controls.py','rt1065_screen.py','cm1164_inputs.py','rg1199_null.py','fs1076_readability.py','m74g_1014_v3.py']]+[pin(G/'solver'),pin(G/'independent.dylib'),pin(R/'SOURCES1213.json'),pin(G/'lm27.npy'),pin(R/'READABILITY1213.json')]
 def check_code(f):assert all(pin(ROOT/x['path'])==x for x in f['code'])
 def books(l,role):return[x['book']for x in read(R/'SOURCES1213.json')['books']if x['language']==l and x['role']==role]
