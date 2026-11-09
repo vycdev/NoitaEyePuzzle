@@ -18,8 +18,18 @@ def verify(spec,path,cap):
  return True
 
 def main():
- clock('native_input_replay');out=[]
+ clock('native_input_replay');out=[];actual_sources=[]
  for p in sorted(R.glob('SEAL_*.json')):
-  s=read(p);spec=read(ROOT/s['input']['path']);tag=p.stem[5:];native=G/f'tmp/{tag}.txt';assert native.exists();verify(spec,native,s['cap']);out.append(dict(tag=tag,native_input=pin(native),cells=sum(map(len,spec['ct'])),all_fields_equal=True))
- dump('INPUT_REPLAY1213',dict(utc=utc(),status='PASS',rows=out,method='Independent token parser, not serialize/modeltext. Compares cap, framing, state tables, allAF/offsetmenus, completeciphertext andcrib, naming/key/tau flags andvalues, andthepublicdetentlawID; rejects trailingtokens. No search, fitting, projection or new actual-input call.'))
+  s=read(p);spec=read(ROOT/s['input']['path']);tag=p.stem[5:];native=G/f'tmp/{tag}.txt';assert native.exists();verify(spec,native,s['cap'])
+  if tag.startswith(('pilot_','gate_','Eye_')):
+   assert not any(spec.get(k)for k in('supplied','sigma','crib'));assert spec.get('frontier',0)==0
+  out.append(dict(tag=tag,native_input=pin(native),cells=sum(map(len,spec['ct'])),all_fields_equal=True))
+ for fp in sorted(R.glob('FREEZE1213_*.json')):
+  f=read(fp);name=f['name'];entries=[('Eye_'+name,read(ROOT/f['eye_input'])['ct'])]+[(f'Eye_{name}_parent{i}',read(ROOT/p)['ct'])for i,p in enumerate(f['parents'])]+[(f'Eye_{name}_contrast{i}',read(ROOT/p)['ciphertext'])for i,p in enumerate(f['contrasts'])]
+  for tag,ct in entries:
+   ip=G/f'inputs/{tag}.json'
+   if not ip.exists():continue
+   spec=read(ip);assert spec['ct']==ct and spec['config']==f['model'];actual_sources.append(dict(tag=tag,all1027cells_match_frozen_source=True))
+  assert all(pin(ROOT[x['path']])==x for x in f['code'])
+ dump('INPUT_REPLAY1213',dict(actual_packet_source_checks=actual_sources,utc=utc(),status='PASS',rows=out,method='Independent token parser, not serialize/modeltext. Compares cap, framing, state tables, allAF/offsetmenus, completeciphertext andcrib, naming/key/tau flags andvalues, andthepublicdetentlawID; rejects trailingtokens. No search, fitting, projection or new actual-input call.'))
 if __name__=='__main__':main()
