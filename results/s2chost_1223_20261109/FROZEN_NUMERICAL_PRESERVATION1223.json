@@ -1,5 +1,5 @@
 {
-  "qualification": "Checks explicit numerical-code pins in all freezes; resource/scheduling-only changes and the externally blocked handoff are separately disclosed.",
+  "qualification": "Explicit numerical-code pins across all freezes; resource, scheduling and final reporting changes are separate. No Eye bytes opened.",
   "rows": [
     {
       "freeze": "CROSSCHECK_FREEZE1223.json",
@@ -116,6 +116,78 @@
       "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
     },
     {
+      "freeze": "PILOT_FREEZE1223_3.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_replay.cpp",
+      "sha256": "45cf39619eac8d74502a9b6d52fd2df3f59338008d842b0966d36a6a743dc32f"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_3.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_3.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_matched.py",
+      "sha256": "e98856b866350915c487bf6c3b12c6869affa9edcfef1d8f114df7e281d9f304"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_3.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_4.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_replay.cpp",
+      "sha256": "45cf39619eac8d74502a9b6d52fd2df3f59338008d842b0966d36a6a743dc32f"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_4.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_4.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_matched.py",
+      "sha256": "e98856b866350915c487bf6c3b12c6869affa9edcfef1d8f114df7e281d9f304"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_4.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_5.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_replay.cpp",
+      "sha256": "45cf39619eac8d74502a9b6d52fd2df3f59338008d842b0966d36a6a743dc32f"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_5.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_5.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_matched.py",
+      "sha256": "e98856b866350915c487bf6c3b12c6869affa9edcfef1d8f114df7e281d9f304"
+    },
+    {
+      "freeze": "PILOT_FREEZE1223_5.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
       "freeze": "ROUND_FREEZE1223_1.json",
       "pass_pin": true,
       "path": "scripts/sh1223_transport_campaign.py",
@@ -159,11 +231,179 @@
     },
     {
       "freeze": "ROUND_FREEZE1223_2.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_3.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_campaign.py",
+      "sha256": "b0a29cd92ffd4deea493797b184eaf471f4483dd369d3df7690440316c1fdc6a"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_3.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_3.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_root.py",
+      "sha256": "4d8e749205cdeb199408fdeff53260ff391d1a5afeba08597127d4d05ce5d3f8"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_3.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_4.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_campaign.py",
+      "sha256": "b0a29cd92ffd4deea493797b184eaf471f4483dd369d3df7690440316c1fdc6a"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_4.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_4.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_root.py",
+      "sha256": "4d8e749205cdeb199408fdeff53260ff391d1a5afeba08597127d4d05ce5d3f8"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_4.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_5.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_campaign.py",
+      "sha256": "b0a29cd92ffd4deea493797b184eaf471f4483dd369d3df7690440316c1fdc6a"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_5.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_5.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_root.py",
+      "sha256": "4d8e749205cdeb199408fdeff53260ff391d1a5afeba08597127d4d05ce5d3f8"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_5.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_6.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_campaign.py",
+      "sha256": "b0a29cd92ffd4deea493797b184eaf471f4483dd369d3df7690440316c1fdc6a"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_6.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_6.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_root.py",
+      "sha256": "4d8e749205cdeb199408fdeff53260ff391d1a5afeba08597127d4d05ce5d3f8"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_6.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_7.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_campaign.py",
+      "sha256": "b0a29cd92ffd4deea493797b184eaf471f4483dd369d3df7690440316c1fdc6a"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_7.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_7.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_root.py",
+      "sha256": "4d8e749205cdeb199408fdeff53260ff391d1a5afeba08597127d4d05ce5d3f8"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_7.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_8.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_campaign.py",
+      "sha256": "b0a29cd92ffd4deea493797b184eaf471f4483dd369d3df7690440316c1fdc6a"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_8.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_8.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_root.py",
+      "sha256": "4d8e749205cdeb199408fdeff53260ff391d1a5afeba08597127d4d05ce5d3f8"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_8.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_solver.py",
+      "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_9.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_campaign.py",
+      "sha256": "b0a29cd92ffd4deea493797b184eaf471f4483dd369d3df7690440316c1fdc6a"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_9.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport.py",
+      "sha256": "e665ed8902581eb1c17b63c2155a357c24a491fcaf79e00568422405cedb10aa"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_9.json",
+      "pass_pin": true,
+      "path": "scripts/sh1223_transport_root.py",
+      "sha256": "4d8e749205cdeb199408fdeff53260ff391d1a5afeba08597127d4d05ce5d3f8"
+    },
+    {
+      "freeze": "ROUND_FREEZE1223_9.json",
       "pass_pin": true,
       "path": "scripts/sh1223_transport_solver.py",
       "sha256": "d26a442e3f9ed54ad7132760981378ef1e241974fc0863fcdacd5f78032ef736"
     }
   ],
   "status": "PASS",
-  "utc": "2026-11-09T10:17:05.149807+00:00"
+  "utc": "2026-11-09T11:36:33.635503+00:00"
 }

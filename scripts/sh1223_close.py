@@ -1,6 +1,7 @@
 """Compact task-only closeout, preservation, child audit and lane1 handoff."""
 from sh1223_common import *
 def main():
+ (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
  end=clock('closeout_start');snapshot();events=[json.loads(x)for p in sorted(R.glob('CHILDREN1223*.jsonl'))for x in p.read_text().splitlines()];live=collections.Counter();launches=0;reaps=0
  for e in events:
   key=(e['pid'],e['label'])
@@ -60,6 +61,8 @@ def main():
   main=packet['rows'][0];name=main['tag'][4:];gg=next(g for g in gates if g['name']==name);parents=sum(x['status']=='UNSAT'for x in packet['rows']if '_parent'in x['tag']);contrasts=sum(x['status']=='SAT'for x in packet['rows']if '_contrast'in x['tag']);verdict='NOTHING: exact finite model excluded'if main['status']=='UNSAT'else'UNCLEAR: capped/unrun or legal witness needs review'
   pending.append(f'|S2CHOST1223-GATED-{name}|A correct continuous host should admit a complete legal Eye key|Gate {gg["successes"]}/4; all four nulls UNSAT; Eye {main["status"]} in {main["seconds"]:.3f}s; parents UNSAT {parents}/4; contrasts SAT {contrasts}/4|{verdict}|results/s2chost_1223_20261109/EYE1223_{name}.json|')
  pending+=['','NEXT: '+next_task];(ROOT/'notes/pending/step1223_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+ from sh1223_report import render
+ next_task=render(next_task)
  files=[]
  for p in sorted(G.rglob('*')):
   if p.is_file()and p.name!='.gitignore':files.append(pin(p))
