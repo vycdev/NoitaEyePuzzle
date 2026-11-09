@@ -61,17 +61,43 @@
     "path": "results/m1red_1210_20261108/FREEZE_JOB1210.json",
     "sha256": "3f02b89abb9134ab8bc9c32003c00c8f97b9d153e8ef6c11ea85186c39610431"
   },
+  "history": [
+    {
+      "current": {
+        "accepted": 1794177904,
+        "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-basepre_job_1210",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/m1r1210_launch.py"
+        ],
+        "deadline": 1794343504,
+        "max_hours": 46.0,
+        "name": "basepre_job_1210",
+        "purpose": "Unchanged LONG_DECODER_FREEZE1206 BASEPRE designs: BEATTY17 then STERN17 then conditional COSTAS19, full sweep qualification, fresh R pilots and sealed98%+equivalence gates, one Eye R+4parents only after each PASS. One worker,6GiB children, one-hour deadline reserve and NOT_RUN_TIME.",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+        "step": 1210,
+        "workers": 1
+      },
+      "failure": {
+        "bytes": 9242,
+        "path": "results/m1red_1210_20261108/FAILED_JOB1210.json",
+        "sha256": "326b9c73f55198f9daa90561673a96f2e64d377e45187ebfa47602741c9c768b"
+      },
+      "status": "ACCEPTED_THEN_PUBLICATION_BLOCKED"
+    }
+  ],
   "name": "basepre_job_1210",
   "reason": "Runner has not yet accepted this request; external current state retained read-only",
   "request": {
     "command": [
       "/Users/vycdev/eyeloop/venv/bin/python",
       "-B",
-      "scripts/m1r1210_launch.py"
+      "scripts/m1r1210_resume_launch.py"
     ],
-    "max_hours": 46,
+    "max_hours": 44,
     "name": "basepre_job_1210",
-    "purpose": "Unchanged LONG_DECODER_FREEZE1206 BASEPRE designs: BEATTY17 then STERN17 then conditional COSTAS19, full sweep qualification, fresh R pilots and sealed98%+equivalence gates, one Eye R+4parents only after each PASS. One worker,6GiB children, one-hour deadline reserve and NOT_RUN_TIME.",
+    "purpose": "Resume unchanged BASEPRE decoder and12sealedcalls after Git metadata sandbox denial. Authorized source clone publishes GatePASS freezes; worker reads them only. Same seeds,inputs,nulls,caps,owner rule; absolute original/new deadline minus1h; no completed R repeats.",
     "step": 1210,
     "workers": 1
   },
@@ -80,13 +106,18 @@
     "path": "results/longjob/generated/REQUEST.json",
     "sha256": "bc6c00d435c77fbe7cb4eb001e041f9c6e0e26444120a76c8d66586ca02827f9"
   },
+  "resume_freeze": {
+    "bytes": 2820,
+    "path": "results/m1red_1210_20261108/RESUME_FREEZE_JOB1210.json",
+    "sha256": "f5bd55a1677cedd25c9810d82f227c713f689e08bae8b795c97c4394344f3245"
+  },
   "standin": {
     "bytes": 1133,
     "path": "results/m1red_1210_20261108/basepre/JOB_TEST1210.json",
     "sha256": "828f6c06d84b48d958470985a324bbb620afb89ea728d8534c5e6aff9b7728e9"
   },
   "state_read_only": "running",
-  "status": "ACCEPTED",
+  "status": "PENDING_RESUME",
   "submitted": true,
-  "utc": "2026-11-08T22:40:21.626164+00:00"
+  "utc": "2026-11-09T00:13:02.370350+00:00"
 }
