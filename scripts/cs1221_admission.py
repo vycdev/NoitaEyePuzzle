@@ -1,5 +1,6 @@
 """Pinned1216 admission; corrected copy cell sets replace unsupported34spans."""
 from cs1221_root import *
+emit=physical
 from cs1221_sources import source_packet
 from cs1221_stat import geometry,eligible
 import numpy as np
