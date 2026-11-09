@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** SKELR3 reclaimed 12.51 GiB and verified the frozen letter-free comparison. With S2, the fresh CARRY pilot recovered 1,027/1,027 English and 1,026/1,027 Finnish characters; both legally re-encrypt exactly, and the matched null was UNSAT. CARRY is POWERED. Its fresh owner gate is deferred for the full frozen budget, with a tested unsubmitted request; no Eye bytes were read.
+**No readable Eye text appeared.** CARRY+S2 passed its fresh four-plant gate with all 1,027 characters correct, then rejected the Eye and four parents at the root. The BEATTY17 follow-up also passed its gate and rejected the Eye in 270.165 seconds and all four parents. The four m1family1200 variants and the two gated one-switch1213 variants rejected their frozen Eye packets. ROOTCORE1214 found sound root relaxations but all six suffix-chart proposals failed fresh admission.
 
-[SKELR3](notes/SKELR3_20261108.md) · [Frozen request](notes/REQUEST_DRAFT_1208.md) · [HOSTVAR](notes/HOSTVAR_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+ATLASCARRY1217 is now testing letter memory on independently frozen image atlases. Admission and recovery gates precede any new plaintext search.
 
-Earlier HOSTVAR backward traversal passed its own 4/4 recovery gate and its single frozen Eye run was UNSAT in 315.31 seconds. The 1199 baseline exclusion requires A27, phase zero, memory reset at every body start, left-to-right reading and framed order E1,W1,E2,W2,E3,W3,E4,W4,E5; the backward-traversal exclusion has its own scope.
+[Current report](notes/ATLASCARRY_20261109.md) · [CARRY gate](notes/CARRYGATE_20261108.md) · [1210](notes/M1RED_20261108.md) · [1213](notes/CHARTSPLIT_20261109.md) · [1214](notes/ROOTCORE_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Run the frozen CARRY four-plant/four-null owner gate from REQUEST_DRAFT_1208, permitting the single frozen Eye branch only after PASS and pushed FREEZE1208.
+NEXT: Complete the frozen atlas letter-memory admission and root comparison.
