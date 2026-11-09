@@ -1,7 +1,7 @@
 """Owned native serializer, two-worker monitor and independent puzzle replay."""
 from ac1217_models import *
 def native_text(spec,cap):
- d=spec['host'];states=3 if d['law']=='CARRY'else9
+ d=spec['host'];states=3 if d['law']=='CARRY'else 9
  def ctx(s):return s if d['law']=='CARRY'else context(d,s)
  def nxt(s,a):return a%3 if d['law']=='CARRY'else advance(d,s,a)
  def vec(v):return str(len(v))+' '+' '.join(map(str,v))+'\n'
