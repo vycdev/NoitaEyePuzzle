@@ -1,0 +1,806 @@
+{
+  "contrasts": [
+    {
+      "artifact": {
+        "bytes": 22968,
+        "path": "generated/sh1223/answers/contrast_TROPICAL_GUARD83__V_FREE_TRANSPORT4_0.json",
+        "sha256": "232b391c3aeb8dc651262486218ae46dc90093f01996d6b819dc098a3a2a7b3d"
+      },
+      "case": 0,
+      "correct": 1027,
+      "metrics": {
+        "chi83": 124.89776046738075,
+        "forks": true,
+        "isomorphs": 18,
+        "labels": 83,
+        "mask": true,
+        "max_count": 31,
+        "no_doubles": true,
+        "nonliteral": true
+      },
+      "seconds": 0.5459401248954237,
+      "status": "SAT"
+    },
+    {
+      "artifact": {
+        "bytes": 22967,
+        "path": "generated/sh1223/answers/contrast_TROPICAL_GUARD83__V_FREE_TRANSPORT4_1.json",
+        "sha256": "55c2329156f322250d283c60f14904414bfd20cd62c066ca532e77ce1338ee9e"
+      },
+      "case": 1,
+      "correct": 1027,
+      "metrics": {
+        "chi83": 122.95813047711772,
+        "forks": true,
+        "isomorphs": 18,
+        "labels": 83,
+        "mask": true,
+        "max_count": 31,
+        "no_doubles": true,
+        "nonliteral": true
+      },
+      "seconds": 0.5671067499788478,
+      "status": "SAT"
+    },
+    {
+      "artifact": {
+        "bytes": 22969,
+        "path": "generated/sh1223/answers/contrast_TROPICAL_GUARD83__V_FREE_TRANSPORT4_2.json",
+        "sha256": "5c621ad5c1b759d472b5134048a6749def7befc6c2d44df288ba0143576e2358"
+      },
+      "case": 2,
+      "correct": 1027,
+      "metrics": {
+        "chi83": 122.95813047711772,
+        "forks": true,
+        "isomorphs": 18,
+        "labels": 83,
+        "mask": true,
+        "max_count": 31,
+        "no_doubles": true,
+        "nonliteral": true
+      },
+      "seconds": 0.5523411670001224,
+      "status": "SAT"
+    },
+    {
+      "artifact": {
+        "bytes": 22967,
+        "path": "generated/sh1223/answers/contrast_TROPICAL_GUARD83__V_FREE_TRANSPORT4_3.json",
+        "sha256": "5e04603797a861515facea8e87f704578cb0be6bd4a67e2c1e09af5b87673f1d"
+      },
+      "case": 3,
+      "correct": 1027,
+      "metrics": {
+        "chi83": 121.98831548198632,
+        "forks": true,
+        "isomorphs": 18,
+        "labels": 83,
+        "mask": true,
+        "max_count": 31,
+        "no_doubles": true,
+        "nonliteral": true
+      },
+      "seconds": 0.5542113339761272,
+      "status": "SAT"
+    }
+  ],
+  "mutants": [
+    {
+      "kind": "extra_copy_reset",
+      "seconds": 0.4257000000216067,
+      "status": "UNSAT"
+    },
+    {
+      "kind": "state_frozen",
+      "seconds": 0.4948012500535697,
+      "status": "UNSAT"
+    }
+  ],
+  "name": "TROPICAL_GUARD83__V_FREE_TRANSPORT4",
+  "proved_faults": [
+    {
+      "seconds": 0.0880067499820143,
+      "status": "UNSAT"
+    },
+    {
+      "seconds": 0.1860312499338761,
+      "status": "UNSAT"
+    }
+  ],
+  "reduced": [
+    {
+      "attempts": [
+        {
+          "key": 0,
+          "seconds": 1.5325334999943152,
+          "status": "SAT"
+        },
+        {
+          "key": 0,
+          "seconds": 1.5292569999583066,
+          "status": "SAT"
+        },
+        {
+          "key": 0,
+          "seconds": 0.5690122499363497,
+          "status": "SAT"
+        },
+        {
+          "key": 0,
+          "seconds": 0.1246393749024719,
+          "status": "UNSAT"
+        },
+        {
+          "key": 1,
+          "seconds": 0.6874905829317868,
+          "status": "SAT"
+        },
+        {
+          "key": 1,
+          "seconds": 0.7081287499750033,
+          "status": "SAT"
+        },
+        {
+          "key": 1,
+          "seconds": 0.16363308404106647,
+          "status": "SAT"
+        },
+        {
+          "key": 1,
+          "seconds": 0.1636623329250142,
+          "status": "SAT"
+        },
+        {
+          "key": 1,
+          "seconds": 0.08930416696239263,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 0,
+      "cells": 6,
+      "literal": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 1,
+          "seconds": 0.15392120904289186,
+          "status": "SAT"
+        },
+        {
+          "key": 1,
+          "seconds": 0.00988304102793336,
+          "status": "UNSAT"
+        },
+        {
+          "key": 2,
+          "seconds": 0.007923124940134585,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 1,
+      "cells": 8,
+      "literal": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 2,
+          "seconds": 1.2823187080211937,
+          "status": "SAT"
+        },
+        {
+          "key": 2,
+          "seconds": 0.18894266709685326,
+          "status": "SAT"
+        },
+        {
+          "key": 2,
+          "seconds": 0.08209491602610797,
+          "status": "UNSAT"
+        },
+        {
+          "key": 3,
+          "seconds": 0.010908166994340718,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 2,
+      "cells": 12,
+      "literal": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 3,
+          "seconds": 0.08200562500860542,
+          "status": "SAT"
+        },
+        {
+          "key": 3,
+          "seconds": 0.06553558399900794,
+          "status": "UNSAT"
+        },
+        {
+          "key": 4,
+          "seconds": 0.05627016595099121,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 3,
+      "cells": 100,
+      "literal": [
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "solver": [
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 4,
+          "seconds": 0.08123858296312392,
+          "status": "SAT"
+        },
+        {
+          "key": 4,
+          "seconds": 0.06805833405815065,
+          "status": "UNSAT"
+        },
+        {
+          "key": 5,
+          "seconds": 0.05703379097394645,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 4,
+      "cells": 102,
+      "literal": [
+        [
+          4,
+          0,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          4,
+          0,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 5,
+          "seconds": 0.08403491601347923,
+          "status": "SAT"
+        },
+        {
+          "key": 5,
+          "seconds": 0.06727616605348885,
+          "status": "UNSAT"
+        },
+        {
+          "key": 6,
+          "seconds": 0.05663795804139227,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 5,
+      "cells": 104,
+      "literal": [
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 6,
+          "seconds": 1.7437832090072334,
+          "status": "SAT"
+        },
+        {
+          "key": 6,
+          "seconds": 1.7518240000354126,
+          "status": "SAT"
+        },
+        {
+          "key": 6,
+          "seconds": 1.3058602079981938,
+          "status": "SAT"
+        },
+        {
+          "key": 6,
+          "seconds": 1.4814377919537947,
+          "status": "SAT"
+        },
+        {
+          "key": 6,
+          "seconds": 0.08920745807699859,
+          "status": "UNSAT"
+        },
+        {
+          "key": 7,
+          "seconds": 1.988921291893348,
+          "status": "SAT"
+        },
+        {
+          "key": 7,
+          "seconds": 1.8085636660689488,
+          "status": "SAT"
+        },
+        {
+          "key": 7,
+          "seconds": 1.3760331249795854,
+          "status": "SAT"
+        },
+        {
+          "key": 7,
+          "seconds": 1.3913697079988196,
+          "status": "SAT"
+        },
+        {
+          "key": 7,
+          "seconds": 0.08959145902190357,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 6,
+      "cells": 6,
+      "literal": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          1
+        ],
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          1
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          1
+        ],
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          1
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 7,
+          "seconds": 0.1564427090343088,
+          "status": "SAT"
+        },
+        {
+          "key": 7,
+          "seconds": 0.008832958061248064,
+          "status": "UNSAT"
+        },
+        {
+          "key": 8,
+          "seconds": 0.008464750018902123,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 7,
+      "cells": 8,
+      "literal": [
+        [
+          7,
+          1,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          7,
+          1,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 8,
+          "seconds": 0.9474023750517517,
+          "status": "SAT"
+        },
+        {
+          "key": 8,
+          "seconds": 0.5811110830400139,
+          "status": "SAT"
+        },
+        {
+          "key": 8,
+          "seconds": 0.7326139580691233,
+          "status": "SAT"
+        },
+        {
+          "key": 8,
+          "seconds": 0.1148267089156434,
+          "status": "UNSAT"
+        },
+        {
+          "key": 9,
+          "seconds": 0.010721459053456783,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 8,
+      "cells": 12,
+      "literal": [
+        [
+          8,
+          0,
+          1
+        ],
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          8,
+          1,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          8,
+          0,
+          1
+        ],
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          8,
+          1,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 9,
+          "seconds": 0.12464529101271182,
+          "status": "SAT"
+        },
+        {
+          "key": 9,
+          "seconds": 0.11733270797412843,
+          "status": "SAT"
+        },
+        {
+          "key": 9,
+          "seconds": 0.07075783400796354,
+          "status": "UNSAT"
+        },
+        {
+          "key": 10,
+          "seconds": 0.05523933295626193,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 9,
+      "cells": 100,
+      "literal": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          1
+        ]
+      ],
+      "solver": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          1
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 10,
+          "seconds": 0.0994483329122886,
+          "status": "SAT"
+        },
+        {
+          "key": 10,
+          "seconds": 0.061740499921143055,
+          "status": "UNSAT"
+        },
+        {
+          "key": 11,
+          "seconds": 0.054136541089974344,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 10,
+      "cells": 102,
+      "literal": [
+        [
+          10,
+          1,
+          0
+        ]
+      ],
+      "solver": [
+        [
+          10,
+          1,
+          0
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    },
+    {
+      "attempts": [
+        {
+          "key": 11,
+          "seconds": 0.08708458300679922,
+          "status": "SAT"
+        },
+        {
+          "key": 11,
+          "seconds": 0.059485375066287816,
+          "status": "UNSAT"
+        },
+        {
+          "key": 12,
+          "seconds": 0.057222125004045665,
+          "status": "UNSAT"
+        }
+      ],
+      "case": 11,
+      "cells": 104,
+      "literal": [
+        [
+          11,
+          1,
+          0
+        ]
+      ],
+      "solver": [
+        [
+          11,
+          1,
+          0
+        ]
+      ],
+      "unused_naming_completions_quotiented": true
+    }
+  ],
+  "status": "PASS",
+  "supplied_key": {
+    "correct": 1027,
+    "seconds": 0.5633465419523418,
+    "status": "SAT"
+  }
+}
