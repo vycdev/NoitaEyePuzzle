@@ -43,7 +43,8 @@ def main():
                     bad,cert=matched_null(p['ciphertext'],1234004034100+i)
                     cert.update(source_seed=seed,language=lang)
                     dump('NULL_CERT_'+tag,cert);p['ciphertext']=bad
-                p.update(null_options);p=transport(p)
+                p.update(null_options)
+                if not unrelated:p=transport(p)
                 tasks.append((tag,p,60))
             rows.extend(r for o,r in wave(tasks))
         dump('NULLS_tail_1234',dict(utc=utc(),rows=rows,

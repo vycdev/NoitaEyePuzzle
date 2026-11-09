@@ -1,12 +1,41 @@
 """Independent feasibility census for the new unused-action completion rule."""
 from tk1234_campaign import *
 
+def final_source_controls():
+    # The preceding phase has a conservative admission margin. Recheck the
+    # actual remaining budget once it has released the exclusive lock.
+    if (R/'NULLS_tail_1234.json').exists():return
+    left=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
+    if left<1320:return
+    from tk1234_controls import matched_null
+    rows=[]
+    for unrelated in (False,True):
+        tasks=[]
+        for i,lang in enumerate(('EN','FI')):
+            kind='realizable_unrelated' if unrelated else 'swapnull';tag=f'tail_{kind}_{lang}'
+            saved=R/('CALL_'+tag+'.json')
+            if saved.exists():
+                rows.append(read(saved));continue
+            seed=1234004034000+200*unrelated+i;p,a=plant(lang,seed,unrelated=unrelated)
+            if not unrelated:
+                p['ciphertext'],cert=matched_null(p['ciphertext'],1234004034100+i)
+                cert.update(source_seed=seed,language=lang);dump('NULL_CERT_'+tag,cert)
+            p.update(engine='native',engine_binary='generated/tk1234/nativeparam',
+                engine_source='scripts/tk1234_nativeparam.cpp')
+            tasks.append((tag,p if unrelated else transport(p),60))
+        rows.extend(r for o,r in wave(tasks))
+    dump('NULLS_tail_1234',dict(utc=utc(),rows=rows,
+        scope='Fresh two-language parameter-engine source-model probes at60seconds; not matched-budget recovery-gate evidence. Predeclared tail seeds; no repeated solver call.'))
+
 def main():
     clock('unused_action_completion_oracle',True)
+    final_source_controls()
     left=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
-    if left<1320:
+    if left<1260:
         dump('UNUSED_ORACLE_TIME_LIMIT1234',dict(utc=utc(),remaining=left,
-            required='At least 1320 seconds, including 20-minute closeout reserve'))
+            required='At least 1260 seconds, including 20-minute closeout reserve'))
+        from tk1234_report import report
+        report('final_source_controls');checkpoint('final parameter-engine source controls')
         return
     assert read(R/'NATIVE_ORACLE_parameters_1234.json')['status']=='PASS'
     n=5;a=3;identity=list(range(n));rows=[]
@@ -37,7 +66,7 @@ def main():
                 if physical(text,actions,naming,n,a)==packet['ciphertext']:
                     expected=True;break
             if expected:break
-        out,row=call('unused_completion_oracle'+str(i),packet,2)
+        out,row=call('unused_completion_oracle'+str(i),packet,1)
         assert out['status']==('SAT' if expected else 'UNSAT'),(i,expected,out['status'])
         if not expected:assert out['complete']
         elif 'fixed_T' not in packet:assert out['keys'][0]['T'][2]==identity

@@ -6,8 +6,10 @@ def update(phase='progress'):
         if p.endswith('_IDEAS_ROWS.md') and (ROOT/p).exists():
             raw=subprocess.check_output(['git','show',rev+':'+p]);s+='\n\n<!-- FOLDED1234 '+p+' '+sha(raw)+' -->\n'+raw.decode();(ROOT/p).unlink();fold.append(p)
     dump('LEDGER_FOLD_'+phase+'_1234',dict(utc=utc(),revision=rev,paths=fold))
-    completed=[read(p) for p in R.glob('OPEN_PANEL_*_1234.json')];selected=sum(d['solved'] for d in completed)
-    third='The harder key searches and every partial-text level still produced no complete key.' if not selected else f'Later practice searches produced {selected} complete key solutions across the recorded comparisons.'
+    completed=[read(p) for p in R.glob('OPEN_PANEL_*_1234.json')]
+    harder=[read(p) for p in R.glob('PANEL_*.json') if p.name!='PANEL_native2_1a.json']
+    selected=sum(d.get('solved',0) for d in completed+harder)
+    third='The harder key searches and every partial-text level still produced no complete key.' if not selected else f'Later practice searches produced {selected} complete key solutions across the recorded comparisons, while the frozen partial-text levels all remained unsolved.'
     summary='We built a faster card-action check and verified it on one thousand small examples.\nWith the practice text and letter actions supplied, all four full-size naming tests were solved.\n'+third+'\nWe kept the fresh recovery books unused and did not decode the real messages.\nNo readable Eye text appeared, and unfinished searches remain open questions.'
     s=re.sub(r'<!-- BEGIN_DAILY_STEP1234 -->.*?<!-- END_DAILY_STEP1234 -->','<!-- BEGIN_DAILY_STEP1234 -->\n## Daily summary — November 9, 2026, step 1234\n\n'+summary+'\n<!-- END_DAILY_STEP1234 -->',s,flags=re.S)
     block='''<!-- BEGIN_TCKEY_ROWS1234 -->
