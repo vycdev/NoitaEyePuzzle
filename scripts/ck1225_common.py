@@ -57,7 +57,7 @@ def pushed(n):
     assert subprocess.check_output(['git','show','origin/main:'+str((R/(n+'.json')).relative_to(ROOT))])==(R/(n+'.json')).read_bytes()
 def checkpoint(label,ledger=False):
     clock('checkpoint:'+label); disk('git',True)
-    paths=['results/coreskel3_1225_20261109','notes/CORESKEL3_20261109.md']+[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('ck1225_*')]
+    paths=['results/coreskel3_1225_20261109','notes/CORESKEL3_20261109.md','.gitignore']+[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('ck1225_*')]
     if ledger: paths+=['notes/IDEAS.md','README.md','data/research-map.json','research-map.html','notes/pending']
     subprocess.run(['git','add','-A','--',*paths],check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
