@@ -1,0 +1,54 @@
+{
+  "Eye_ciphertext_contents_read": false,
+  "blocker": {
+    "no_cleanup_authorized_outside_owned_paths": true,
+    "observed_GiB": 4.76837158203125,
+    "observed_free_bytes": 5120000000,
+    "required_free_bytes": 5368709120,
+    "shortfall_bytes": 248709120,
+    "task_bulk_bytes": 1184889,
+    "type": "EXTERNAL_DISK_FLOOR"
+  },
+  "interpretation": "No power estimate or solver/model failure. No rung launched; no decoding or exclusion credit. Unknown readiness remains UNKNOWN.",
+  "menu_status": "MENU_UNPOWERED1218",
+  "pilot_freeze": {
+    "bytes": 10090,
+    "path": "results/cribjob_1218_20261109/PILOT_FREEZE1218.json",
+    "sha256": "ed87ebcf4c7e1b8570cd9d9a3e462ef158773a7e8ebf65841113d4a610a94309"
+  },
+  "plants_generated": 0,
+  "powered": false,
+  "powered_cap": null,
+  "rungs": [
+    {
+      "calls": 0,
+      "cap_seconds": 120,
+      "qualifying_decoy": null,
+      "qualifying_true": null,
+      "reason": "DISK_BELOW_5_GIB before first numerical child; no planted inputs generated",
+      "solver_seconds": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "calls": 0,
+      "cap_seconds": 300,
+      "qualifying_decoy": null,
+      "qualifying_true": null,
+      "reason": "DISK_BELOW_5_GIB before first numerical child; no planted inputs generated",
+      "solver_seconds": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "calls": 0,
+      "cap_seconds": 600,
+      "qualifying_decoy": null,
+      "qualifying_true": null,
+      "reason": "DISK_BELOW_5_GIB before first numerical child; no planted inputs generated",
+      "solver_seconds": 0,
+      "status": "NOT_RUN"
+    }
+  ],
+  "solver_children": 0,
+  "stage3": "NOT_ADMITTED: requires POWERED pilot; no FREEZE_JOB1218, cj1218_job.py, resume test or request permitted",
+  "status": "PILOT_INCOMPLETE1218"
+}

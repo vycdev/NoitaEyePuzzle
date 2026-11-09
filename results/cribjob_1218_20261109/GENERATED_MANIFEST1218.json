@@ -1,0 +1,55 @@
+{
+  "Eye_content_parsed": false,
+  "dependencies": [
+    "Python3.12stdlib",
+    "numpy only when the pilot is allowed to launch",
+    "pinned1186AppleSiliconnativebinary"
+  ],
+  "files": [
+    {
+      "bytes": 2,
+      "path": "generated/cj1218/.gitignore",
+      "sha256": "cdbcae15105d6b781e620813c79c7e868740d4e9cc53ce6f5fcbbc12387adf4b"
+    },
+    {
+      "bytes": 94623,
+      "path": "generated/cj1218/books/PG407.body.txt",
+      "sha256": "6362fd8c5de17a5047e6d6a9c6e011c1c7a8c31c80270f35798419f9a1159945"
+    },
+    {
+      "bytes": 116257,
+      "path": "generated/cj1218/books/PG407.raw.txt",
+      "sha256": "5a6e57c2ad3d45b36114d1db7fc90f90b07286bc711697cfc9a172bc6bb76546"
+    },
+    {
+      "bytes": 40790,
+      "path": "generated/cj1218/books/PG66896.body.txt",
+      "sha256": "d0665f0ee33f897ce0b0dbaab7b90573aa92b5725d3e41f66e8392ee926ffca5"
+    },
+    {
+      "bytes": 62141,
+      "path": "generated/cj1218/books/PG66896.raw.txt",
+      "sha256": "0912043f9a5539277bccb464025f4f168a66e6a1858f240330b4861c2b4e73a4"
+    },
+    {
+      "bytes": 871076,
+      "path": "generated/cj1218/books/finnish_catalogue.html",
+      "sha256": "b823c177751da87331a6f5f3feddd4414dc61c747055a2db0cfd6424a3d2e92a"
+    }
+  ],
+  "future_pilot_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cj1218_pilot.py (requires >=5GiB free and a newly authorized stage budget; never reset this closed task clock)",
+  "planted_cases_generated": 0,
+  "regeneration_commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cj1218_stage0.py (public-source fetch and pins; use a new authorized stage clock, preserve the committed receipts)",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cj1218_pilot.py --freeze-only (no plant or numerical launch)",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cj1218_guard_checks.py"
+  ],
+  "root": "generated/cj1218",
+  "seeds_reserved_but_unused": [
+    1218500000,
+    1218500001,
+    1218500002,
+    1218500003
+  ],
+  "total_bytes": 1184889
+}
