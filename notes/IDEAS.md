@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1234 -->
+## Daily summary — November 9, 2026, step 1234
+
+We are building a faster way to solve the card puzzle when some practice text is supplied.
+We reserved separate new English and Finnish books before making practice messages.
+The solver will first have to pass small exhaustive checks and full practice puzzles.
+Real-message decoding remains behind the required fresh recovery test.
+No readable Eye text has appeared in this step.
+<!-- END_DAILY_STEP1234 -->
+
 <!-- BEGIN_DAILY_STEP1231 -->
 ## Daily summary — November9,2026, step1231
 
@@ -27637,3 +27647,6 @@ The S3 root rejected all 34 continuing-transport hosts on the Eye and all eight 
 |TK1231-D83|Incremental binary-coordinate SAT completes common dihedral naming at<=6releases.|12exhaustive D3/D5oracle agreements; fresh power and two-pool six-cell bounds: [{'pool': 'P_S3', 'status': 'UNKNOWN', 'lower': 2, 'upper': None, 'at_most6_refuted': False, 'powered': False}, {'pool': 'P_ALL', 'status': 'UNKNOWN', 'lower': 2, 'upper': 196, 'at_most6_refuted': False, 'powered': False}]. Static group law only, no plaintext. [Report](TKNEAR2_20261109.md).|
 |TK1231-RUNG_proposal00|Most Eye-specific previously untried window-drop release pattern, selected prospectively before fresh decoder plants.|[{'POWERED': False, 'engine': 'joint', 'solved': 0}, {'POWERED': False, 'engine': 'baseline', 'solved': 0}]; selection is exploratory and gates remain separately frozen. [Report](TKNEAR2_20261109.md).|
 |new2193 / TK1231 scope map|Preserve prior1226 distinctions.|SWAP T1gatePASSwith cappedEye; Saddle host-prefix contradiction; strict17/18fact excludes all-spans-nonliteral admission only. [Prior report](CONTGATE_20261109.md).|
+
+
+| step1230 map / TCKEY1234 | 1 | Continuing transport under S3; closed atlas-host line. | 34 hosts excluded under S3 with4896orientation certificates; SWAP T1 R_S3 UNSAT; seven gated variants closed. Spiral release>=5; Saddle full-host release infinite. Rest the1216atlas-host line; no reopened host fit. [Report](S3CONT_20261109.md). |
