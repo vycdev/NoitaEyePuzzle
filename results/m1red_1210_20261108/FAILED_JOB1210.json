@@ -1,0 +1,265 @@
+{
+  "Eye_imports": 0,
+  "completed_calls": 12,
+  "current": {
+    "accepted": 1794177904,
+    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-basepre_job_1210",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/m1r1210_launch.py"
+    ],
+    "deadline": 1794343504,
+    "max_hours": 46.0,
+    "name": "basepre_job_1210",
+    "purpose": "Unchanged LONG_DECODER_FREEZE1206 BASEPRE designs: BEATTY17 then STERN17 then conditional COSTAS19, full sweep qualification, fresh R pilots and sealed98%+equivalence gates, one Eye R+4parents only after each PASS. One worker,6GiB children, one-hour deadline reserve and NOT_RUN_TIME.",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "step": 1210,
+    "workers": 1
+  },
+  "log": {
+    "bytes": 2602,
+    "path": "/Users/vycdev/eyeloop/longjob/job.log",
+    "sha256": "7d9474eaa56e42a1f91307ead37107152a677a09e8c63eb557c3676c08f1163d"
+  },
+  "reason": "Solver sandbox denies .git/index.lock; no protected-path workaround attempted",
+  "result": {
+    "Eye_imports": 0,
+    "completed_calls": 12,
+    "designs": {
+      "M1_BEATTY17": {
+        "gate": {
+          "all_outputs_sealed_before_answers": true,
+          "null_grades": [
+            {
+              "cap_is_not_UNSAT": false,
+              "no_plaintext_output": true,
+              "readable": false,
+              "status": "UNSAT",
+              "success": true
+            },
+            {
+              "cap_is_not_UNSAT": false,
+              "no_plaintext_output": true,
+              "readable": false,
+              "status": "UNSAT",
+              "success": true
+            },
+            {
+              "cap_is_not_UNSAT": false,
+              "no_plaintext_output": true,
+              "readable": false,
+              "status": "UNSAT",
+              "success": true
+            },
+            {
+              "cap_is_not_UNSAT": false,
+              "no_plaintext_output": true,
+              "readable": false,
+              "status": "UNSAT",
+              "success": true
+            }
+          ],
+          "owner_gate_credit": true,
+          "plant_grades": [
+            {
+              "accuracy": 1.0,
+              "book": 160,
+              "correct": 1027,
+              "equivalence_certified": true,
+              "exact_reencryption": true,
+              "gate_success": true,
+              "language": "EN",
+              "residuals": 0,
+              "seconds": 290.349497084,
+              "selection": {
+                "members": [
+                  {
+                    "exact_reencryption": true,
+                    "member": "identity",
+                    "score": -9.862155428972045,
+                    "scores": {
+                      "EN": -9.862155428972045,
+                      "FI": -12.925968735646089
+                    }
+                  }
+                ],
+                "selected": "identity"
+              },
+              "status": "SAT",
+              "total": 1027
+            },
+            {
+              "accuracy": 0.9990262901655307,
+              "book": 205,
+              "correct": 1026,
+              "equivalence_certified": true,
+              "exact_reencryption": true,
+              "gate_success": true,
+              "language": "EN",
+              "residuals": 1,
+              "seconds": 143.517411333,
+              "selection": {
+                "members": [
+                  {
+                    "exact_reencryption": true,
+                    "member": "identity",
+                    "score": -9.805204406040552,
+                    "scores": {
+                      "EN": -9.805204406040552,
+                      "FI": -13.074070794939889
+                    }
+                  }
+                ],
+                "selected": "identity"
+              },
+              "status": "SAT",
+              "total": 1027
+            },
+            {
+              "accuracy": 1.0,
+              "book": 41120,
+              "correct": 1027,
+              "equivalence_certified": true,
+              "exact_reencryption": true,
+              "gate_success": true,
+              "language": "FI",
+              "residuals": 0,
+              "seconds": 162.861249083,
+              "selection": {
+                "members": [
+                  {
+                    "exact_reencryption": true,
+                    "member": "identity",
+                    "score": -9.054110531962866,
+                    "scores": {
+                      "EN": -12.716252325584431,
+                      "FI": -9.054110531962866
+                    }
+                  }
+                ],
+                "selected": "identity"
+              },
+              "status": "SAT",
+              "total": 1027
+            },
+            {
+              "accuracy": 1.0,
+              "book": 51375,
+              "correct": 1027,
+              "equivalence_certified": true,
+              "exact_reencryption": true,
+              "gate_success": true,
+              "language": "FI",
+              "residuals": 0,
+              "seconds": 415.528767459,
+              "selection": {
+                "members": [
+                  {
+                    "exact_reencryption": true,
+                    "member": "identity",
+                    "score": -9.499773232172775,
+                    "scores": {
+                      "EN": -12.828285538125417,
+                      "FI": -9.499773232172775
+                    }
+                  }
+                ],
+                "selected": "identity"
+              },
+              "status": "SAT",
+              "total": 1027
+            }
+          ],
+          "plant_successes": 4,
+          "status": "PASS"
+        },
+        "pilot": {
+          "all_outputs_sealed_before_answers": true,
+          "null_grades": [],
+          "owner_gate_credit": false,
+          "plant_grades": [
+            {
+              "accuracy": 1.0,
+              "book": 86,
+              "correct": 1027,
+              "equivalence_certified": true,
+              "exact_reencryption": true,
+              "gate_success": true,
+              "language": "EN",
+              "residuals": 0,
+              "seconds": 182.294868792,
+              "selection": {
+                "members": [
+                  {
+                    "exact_reencryption": true,
+                    "member": "identity",
+                    "score": -9.728650719342175,
+                    "scores": {
+                      "EN": -9.728650719342175,
+                      "FI": -13.100888750669665
+                    }
+                  }
+                ],
+                "selected": "identity"
+              },
+              "status": "SAT",
+              "total": 1027
+            },
+            {
+              "accuracy": 1.0,
+              "book": 41053,
+              "correct": 1027,
+              "equivalence_certified": true,
+              "exact_reencryption": true,
+              "gate_success": true,
+              "language": "FI",
+              "residuals": 0,
+              "seconds": 245.103625583,
+              "selection": {
+                "members": [
+                  {
+                    "exact_reencryption": true,
+                    "member": "identity",
+                    "score": -10.336418420187062,
+                    "scores": {
+                      "EN": -12.911838375889625,
+                      "FI": -10.336418420187062
+                    }
+                  }
+                ],
+                "selected": "identity"
+              },
+              "status": "SAT",
+              "total": 1027
+            }
+          ],
+          "plant_successes": 2,
+          "status": "POWERED"
+        },
+        "qualification": {
+          "owner_gate_credit": false,
+          "rows": [
+            {
+              "full_sweep": true,
+              "outer_entered": 17423360,
+              "seconds": 603.236847083,
+              "status": "SAT"
+            },
+            {
+              "full_sweep": true,
+              "outer_entered": 17423360,
+              "seconds": 299.790869875,
+              "status": "SAT"
+            }
+          ],
+          "status": "QUALIFIED"
+        }
+      }
+    },
+    "exception": "CalledProcessError(128, ['git', 'add', '--', 'scripts/m1r1210_xrun.py', 'scripts/m1r1210_bp_selector.py', 'scripts/m1r1210_bp_stat.py', 'scripts/m1r1210_bp_common.py', 'scripts/m1r1210_bp_supervisor.py', 'scripts/m1r1210_bp_sources.py', 'scripts/m1r1210_bp_engine.py', 'scripts/m1r1210_collect.py', 'scripts/m1r1210_pilot.py', 'scripts/m1r1210_submit.py', 'scripts/m1r1210_job.py', 'scripts/m1r1210_bp_standin.py', 'scripts/m1r1210_eye.py', 'scripts/m1r1210_verify.py', 'scripts/m1r1210_controls.py', 'scripts/m1r1210_bp_models.py', 'scripts/m1r1210_bp_gated_packet.py', 'scripts/m1r1210_jobfreeze.py', 'scripts/m1r1210_bp_engine3.py', 'scripts/m1r1210_jobtest.py', 'scripts/m1r1210_bp_pilot.py', 'scripts/m1r1210_common.py', 'scripts/m1r1210_launch.py', 'scripts/m1r1210_bp_parent.py', 'scripts/m1r1210_supervisor.py', 'scripts/m1r1210_bp_readability.py', 'scripts/m1r1210_x.cpp', 'scripts/m1r1210_bp_null.py', 'results/m1red_1210_20261108'])",
+    "status": "FAILED"
+  },
+  "state": "failed",
+  "utc": "2026-11-09T00:08:29.776777+00:00"
+}

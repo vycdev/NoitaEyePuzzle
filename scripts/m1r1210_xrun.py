@@ -4,6 +4,8 @@ from m1r1210_supervisor import run
 ENGINE=G/'m1r1210_x'
 def config():return read(ROOT/'results/rgate_1199_20261108/DECODER_FREEZE1199.json')['model']
 def serialize(cfg,ct,cap,base=0,rtl=False,enumerate=False,alphabet=None,sigma=None,tau=None):
+ assert base in (0,1,2),'X supports PROUHET13,BEATTY17,STERN17 only'
+ assert cfg.get('base_name','PROUHET13')==('PROUHET13','BEATTY17','STERN17')[base],'Base adapter mismatch'
  def v(a):return str(len(a))+' '+' '.join(map(str,a))+'\n'
  return f'{cap} {base} {int(rtl)} {int(enumerate)} 1000\n'+''.join(v(cfg[k])for k in ['periods','ranks','multipliers','powers','shifts'])+''.join(v(o)for o in cfg['body_offsets'])+''.join(v(rr)for rr in ct)+v(list(range(27))if alphabet is None else alphabet)+v(sigma or [])+v(tau or [])+v([])
 def call(cfg,ct,cap,tag,**kw):

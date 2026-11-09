@@ -8,6 +8,7 @@ def legal(cfg,k,s):
  if 'groups'in cfg:
   assert all(k['tau'][a]==k['tau'][b]for a in range(27)for b in range(a)if cfg['groups'][a]==cfg['groups'][b])
 def score(base,h,x):
+ if base=='COSTAS19':return (pow(3,(x+(7*h+3)%88)%88,89),x)
  if base=='BEATTY17':return (((2*x+1)*(1+(13*h+29)%166))%167,x)
  if base=='STERN17':
   a=b=1
