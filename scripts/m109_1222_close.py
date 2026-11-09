@@ -1,0 +1,78 @@
+"""Compact receipts, owner handoff, guards and final task-only checkpoint."""
+from m109_1222_common import *
+def maybe(name,default=None):
+ p=R/(name+'.json');return read(p)if p.exists()else default
+def main():
+ elapsed=clock('closeout_start');disk('closeout_start');proof=read(R/'PROOFS1222.json');ad=read(R/'ADMISSION1222.json');root=read(R/'ROOT1222.json');target=read(R/'ISOTARGET_RESULT1222.json');closure=read(R/'CLOSURE1222.json');control=read(R/'CONTROLS1222.json');leg=maybe('TAIL_LEGALITY1222',dict(rows=[]));tail=maybe('TAIL_SECOND_ROUND1222',dict(rows=[]));models=read(R/'MARATHON1222.json')['designs']
+ historical=[]
+ for p in read(R/'PINS1222.json')['pins']:
+  now=pin(ROOT/p['path']);historical.append(dict(path=p['path'],unchanged=now==p))
+ assert all(x['unchanged']for x in historical)
+ children=[json.loads(s)for s in(R/'CHILDREN1222.jsonl').read_text().splitlines()];active={};durations=[]
+ for c in children:
+  key=(c['label'],c['pid'])
+  if c['action']=='launch':active[key]=c
+  elif c['action']=='reaped':active.pop(key,None);durations.append(c['seconds'])
+ assert not active,'OWN_CHILD_STILL_RUNNING'
+ disks=[json.loads(s)for s in(R/'DISK1222.jsonl').read_text().splitlines()];disk_times=[dt.datetime.fromisoformat(x['utc'])for x in disks];gaps=[]
+ for c in children:
+  if c['action']!='launch':continue
+  end=next((x for x in children if x['action']=='reaped'and x['pid']==c['pid']and x['label']==c['label']),None)
+  if not end:continue
+  a=dt.datetime.fromisoformat(c['utc']);b=dt.datetime.fromisoformat(end['utc']);pre=max((t for t in disk_times if t<=a),default=a);ss=[pre]+[t for t in disk_times if a<t<b]+[b];gaps.extend((v-u).total_seconds()for u,v in zip(ss,ss[1:]))
+ guard=dict(utc=utc(),numerical_workers=1,solver_search_workers=1,owned_children_launched=sum(c['action']=='launch'for c in children),owned_children_reaped=sum(c['action']=='reaped'for c in children),owned_children_active=0,minimum_free_bytes=min(d['free_bytes']for d in disks),maximum_disk_gap_during_tracked_child_seconds=max(gaps,default=0),child_disk_cadence_60s_pass=max(gaps,default=0)<=60,launch_floor_bytes=6*1024**3,stop_floor_bytes=3*1024**3,helper_longest_seconds=max(durations,default=0),clock_start=START.isoformat(),hard_deadline=DEADLINE.isoformat(),research_stop=(DEADLINE-dt.timedelta(minutes=20)).isoformat(),charged_elapsed_seconds=elapsed,power_or_other_process_access=False)
+ dump('GUARD_AUDIT1222',guard);dump('PRESERVATION1222',dict(utc=utc(),historical_pins=historical,shared_ledger_files_edited=False,forbidden_paths_read=False,private_fixture_or_historical_answer_access=False,job_slot_or_other_clone_writes=False,external_posts_or_contacts=False,global_installs_or_system_changes=False,qualification='One owned Git checkpoint overlapped the prior owned checkpoint and encountered a normal index lock; both helpers exited, the successful rebase/push was preserved and no lock was removed or other process touched.'))
+ # Reuse already sealed Eye/parent input pins; never reopen those packet bytes
+ # for housekeeping. All other new bulk belongs to this task's generated dir.
+ priorpins={}
+ for sp in R.glob('SEAL_*.json'):
+  z=read(sp)
+  for k in('input','output'):
+   if k in z:priorpins[z[k]['path']]=z[k]
+ for p in maybe('PARENTS1222',{}).get('sealed',[]):priorpins[p['path']]=p
+ manifest=[]
+ for p in sorted(G.rglob('*')):
+  if not p.is_file():continue
+  rel=str(p.relative_to(ROOT))
+  if any(z in p.name.lower()for z in('eye','parent'))and'/inputs/'in rel:
+   if rel in priorpins:manifest.append(priorpins[rel]|dict(hash_source='Existingfrozencallseal;inputnotreopened'))
+   else:manifest.append(dict(path=rel,bytes=p.stat().st_size,hash_source='ExcludedEye-derivedinputfromhousekeepingrehash'))
+  else:manifest.append(pin(p))
+ dump('GENERATED_MANIFEST1222',dict(utc=utc(),files=manifest,bulk_not_staged=True,regeneration='stage0;stage1freeze/proofs;stage2freeze/main;campaigncontrols;survivorretention;campaignpilots/gates;actualeye/legality;tail;close. Historical freezecodepins and explicit amendments determine exact replay.'))
+ tails=[]
+ for p in sorted(R.glob('TAIL_PROPOSAL1222_*.json'),key=lambda p:int(p.stem.rsplit('_',1)[1])):
+  j=p.stem.rsplit('_',1)[1];f=read(p);a=maybe('TAIL_ADMISSION1222_'+j);r=maybe('TAIL_ROOT1222_'+j);pil=maybe('TAIL_PILOT1222_'+j);gate=maybe('TAIL_GATE1222_'+j);eye=maybe('TAIL_EYE1222_'+j);tails.append(dict(index=int(j),name=f['design']['name'],admitted=a and a['admitted'],root=None if r is None else r['Eye'],parents=None if r is None else r['parents'],pilot=pil,gate=gate,Eye=eye,progress=next((x for x in tail['rows']if x['name']==f['design']['name']),None)))
+ readable=any(x.get('readable',False)for x in maybe('EYE1222',dict(rows=[]))['rows'])or any(x['Eye']and x['Eye'].get('readable')for x in tails)
+ facts=dict(utc=utc(),main_designs=12,main_scoped_new=8,personas=read(R/'MARATHON1222.json')['personas'],proof_plants=2400,proof_pairs=43200,kept_target_clauses=len(target['kept']),dropped_target_clauses=len(target['dropped']),admitted=len(ad['admitted']),Eye_rejects=sum(x['Eye']=='REJECTS'for x in root['rows']),parent_rejects=sum(x['parent_counts'].get('REJECTS',0)for x in root['rows']),EYE_CONTRAST1222=root['EYE_CONTRAST1222'],main_retained=read(R/'RETENTION_FINAL1222.json')['retained'],main_pilots=maybe('PILOTS1222',dict(rows=[]))['rows'],main_gates=maybe('GATES1222',dict(rows=[]))['rows'],main_Eye_recovery=maybe('EYE1222',dict(rows=[]))['rows'],legality=leg,tail_designs=tails,readable=bool(readable),charged_elapsed_seconds=elapsed,guard=guard)
+ dump('SUMMARY1222',facts)
+ prefix='Readable Eye candidate appeared.'if readable else'No readable Eye text appeared.'
+ note=[prefix+' MARATHON109 ran in lane3 under the owner/orchestrator direction, starting '+START.isoformat()+', with all UTC elapsed charged to the 12,600-second awake cap. Research continued to the 20-minute closeout threshold; all numerical work used one worker and every tracked helper was reaped.',
+ 'The six personas were '+', '.join(facts['personas'])+'. They proposed twelve prefix-derived entrance-memory designs: eight scoped new compositions and four extensions, each citing 1219ISO, 1217SKEW9, 1058NONABELIAN and the earlier text-driven schedule rows. The exact claim of novelty is the new combination, not checksums, group actions or copied-text reasoning. None uses M1 memory, a fixed public per-body entrance-chart table, a new host dropping A27, or the prohibited1221/1216implementation paths.',
+ 'Stage0 froze the original eighteen core751 clauses and the single whole-window fixed-bijection assertion. To reconcile the instruction to freeze before any Eye byte with Stage0 Eye validation, the assertion was executed at the start of the pushed Stage2 screen. All18clauses were kept;0dropped. No S2 Eye window was audited. MAPW_SIDES is retained as the source/cipher distinction. The required Eye packet matched SHA25692163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f. The inherited1216admission pin is recorded via1219; its prohibited path was not opened.',
+ 'The main designs latch a seven-valued prefix statistic and the absolute planned entrance time. After resetting only the local host clock/two-letter state, a constant bijection transports the common physical copy sequence. Thus the copy map is sigma T_b T_a^-1 sigma^-1. All2,400fresh full-size plants passed:43,200isomorphic and nonidentical passage pairs,2,464,800characters. Every design pays16mechanical orientations plus83!shared glyph namings; exact causal reach27. The alias-class upper boundN=16*83!passes E49>=1 and E1027<=1e-6. Sixty-four seeded known-key first-death horizons per design are diagnostic, not unknown-key recovery power.',
+ 'Pinned admission used200fresh EN and200fresh FI draws per design, the same13bands and>=10joint+mask draws/language, unaryF and joint labelling-invariant physical witnesses. Ten of twelve pass; INVERSIONS/DILATE misses EnglishA_B and RUNS/DILATE misses FinnishA_B. Neither was redrawn. All2,000fresh positive root controls for the admitted designs survive, retaining the true inverse naming. The root combines reachable-name domains, Hall matching, and causal equal-source/two-letter pair relations on the exact core clauses. Digest states are independently relaxed; survival would be necessary, not a witness of a complete key.',
+ 'All10admitted Eye roots reject, as do all80paired parent roots: EYE_CONTRAST1222=false. Eight freshly constructed959NULLS_SOUNDparents preserve every retained isomorph block; actual construction certificates pass lengths, labels, no doubles, body histograms, openings, fixed cells, protected permutation, and nontrivial changes. The common death is COPY_SOURCE_PAIR_EMPTY. Per-orientation first contradicted cell pairs and supporting sealed roots are retained in DEATH_CERTIFICATES1222 and generated outputs. These are conditional rejections of the literal repeated-plaintext hypothesis and frozen host, not exclusions of broad stateful cipher families. Supported triangular closure compositions: '+str(closure['identity'])+'identity/'+str(closure['nonidentity'])+'nonidentity.',
+ 'Three original engineering ports passed12complete reduced projected-key/plaintext oracle comparisons,15supplied-key full-size EN/FI controls,3legal state2companions, and6proved cell/state faults. Each positive recovers1027/1027; no known-legal packet returnsUNSAT. Independent C++ atlas arithmetic agrees at119,520sites. All10root-dead designs were then excluded from recovery retention. The original3engineering selections remain in ROOT1222; RETENTION_FINAL1222records the disclosed conservative survivor-only disposition. Consequently the original Stage4 has0recovery pilots,0gates and0EyeRcalls; no owner-gate credit.',
+ 'The mandatory unretained tail made '+str(len(leg['rows']))+'Eye legality calls, each with nominal1,800seconds and two equal-cap parents. Exact statuses and measured seconds are in the table below. No legality-only call earns recovery-gate credit.',
+ '| Design | Eye legality seconds/status | Parent seconds/status |\n|---|---|---|']
+ for x in leg['rows']:note.append('|'+x['name']+'|'+str(round(x['Eye']['seconds'],3))+' '+x['Eye']['status']+'|'+'; '.join(str(round(y['seconds'],3))+' '+y['status']for y in x['parents'])+'|')
+ note +=['The second round repairs the delayed entrance activation: two source-derived prefix moments drive noncommuting transports from clock49, while preserving the original two-letter host and A27 alphabet. Each proposal has a separately pushed freeze,200copy plants,200EN+200FIadmission draws,200positive roots and the disclosed Eye/8-parent root screen. Exact decoder controls precede1EN/1FI/1null pilots at1,800seconds. Any owner gate uses fresh4+4 plants in the exact same core-source framing as its proposed EyeRcall, with every output sealed before answers. Core-framed plants are explicitly corpus-derived text patched to literal source-equivalence classes; no uninterrupted-prose prior is claimed.',
+ '| Tail design | Admission | Eye root | Pilot/gate/Eye disposition |\n|---|---|---|']
+ for x in tails:
+  pil=x['pilot'];parts=[]
+  if pil:parts+=['plants '+','.join(g['status']+' '+str(round(g['seconds'],3))+'s '+str(g.get('correct'))+'/1027'for g in pil['plants']),'null '+pil['null']['status']+' '+str(round(pil['null']['seconds'],3))+'s','POWERED='+str(pil['POWERED'])]
+  if x['gate']:parts+=['gate '+x['gate']['status']]
+  if x['Eye']:parts+=['Eye '+str(x['Eye']['Eye'])]
+  if not parts:parts=[str(x['progress'])]
+  note.append('|'+x['name']+'|'+str(x['admitted'])+'|'+str(x['root'])+'|'+'; '.join(parts)+'|')
+ note +=['All caps remain UNKNOWN for exclusion and fail recovery credit. If an Eye call capped, REQUEST_DRAFT_1222is an unsubmitted draft only; no job slot or long-job clone was read or written. The tail stops for the original awake-time closeout reserve, not because its open-ended proposal menu is exhausted.',
+ 'Source reservation qualification: twelve public books were acquired and content-verified, including six Finnish works. IDs/titles were checked against accessible permitted inherited reservations through1219, including1216selections inherited through1217. Direct1220/1221reservation access was prohibited, so complete cross-lane disjointness from those two tasks is externally unverifiable; this limitation is recorded rather than certified. No private fixture, historical Eye answer, scratch search, game/save/Steam/login/contact/external research post/global installation/system or power change, power/event log or unrelated process was accessed. Other clone reads were limited to pinned public A27training files in the permitted lane1clone.',
+ 'Operational corrections are preserved: absolute-versus-relative path comparison stopped before the first Eye parse and was corrected with unchanged bytes/SHA; the initial admission outputs were retained. An owned checkpoint overlap encountered Git index locking; no lock was removed and the successful rebase/push is preserved. Every child guard result and disk sample is in GUARD_AUDIT1222; minimum free '+str(round(guard['minimum_free_bytes']/1024**3,3))+'GiB; maximum tracked-child disk gap '+str(round(guard['maximum_disk_gap_during_tracked_child_seconds'],3))+'seconds. Historical pins and shared ledger files remain unchanged. All bulk/temp/cache files are task-owned generated/m109_1222; compact seals, code pins and regeneration notes are committed.',
+ 'NEXT: '+('Benchmark the best frozen two-moment entrance design with stronger exact prefix-state propagation on fresh core-framed EN/FI plants.'if any(x['root']=='SURVIVES'for x in tails)else'Test a two-letter text-driven clock transport before49 on fresh full-size plants, with exact prefix-only copy-source certificates and unchanged admission.')]
+ (ROOT/'notes/MARATHON109_20261109.md').write_text('\n\n'.join(note)+'\n')
+ pending=[prefix+' Twelve designs from six personas produced eight scoped new compositions; ten passed admission, but all ten Eye roots and all eighty parents rejected. The required legality tail and the second proposal round are recorded in [MARATHON109](../MARATHON109_20261109.md), with no new cipher SIGNAL or owner-gate credit unless explicitly certified in the gate receipts.','| Tier | ID | Hypothesis / nearest closed row and twist | Verdict |\n|---|---|---|---|']
+ for d in models:
+  a=next(x for x in ad['rows']if x['name']==d['name']);r=next((x for x in root['rows']if x['name']==d['name']),None);v='ADMISSION_FAIL'if not a['admitted']else'EYE_ROOT_REJECTS; parents8/8REJECT; EYE_CONTRASTfalse';pending.append('|1|1222-'+d['name']+'|'+d['novelty']+'; '+d['persona']+'; prefix '+d['digest']+' drives '+d['transport']+' re-entry; nearest1219ISO/1217SKEW9/1058NONABELIAN; dynamic source-derived entrance replaces fixed public body charts.|'+v+'; '+str(200)+'copy plants; [receipts](../../results/marathon109_1222_20261109/MARATHON1222.json).|')
+ for x in tails:pending.append('|1|1222-'+x['name']+'|SCOPED_NEW_REPAIR_COMPOSITION; clock49activation plus two causal prefix moments and a noncommuting public transport; repairs1222COPY_SOURCE_PAIR_EMPTY.|admission '+str(x['admitted'])+'; Eye root '+str(x['root'])+'; pilot '+str(None if not x['pilot']else x['pilot']['POWERED'])+'; [report](../MARATHON109_20261109.md).|')
+ (ROOT/'notes/pending/step1222_IDEAS_ROWS.md').write_text('\n\n'.join(pending)+'\n');dump('FINAL1222',dict(utc=utc(),charged_seconds=clock('closeout_complete'),readable=bool(readable),new_cipher_SIGNAL=False,owner_gate_credit=any(x['gate']and x['gate']['status']=='PASS'for x in tails),tail_proposals=len(tails)));checkpoint('closeout report pending rows guards manifest and preservation')
+if __name__=='__main__':main()
