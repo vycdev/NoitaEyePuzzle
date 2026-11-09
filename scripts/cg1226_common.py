@@ -45,7 +45,7 @@ def checkpoint(label):
  if (G/'.gitignore').exists():paths.append(str((G/'.gitignore').relative_to(ROOT)))
  def save_owned(message):
   subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
-  if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','S2CHOST step1226: '+message],check=True)
+  if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','CONTGATE step1226: '+message],check=True)
  save_owned(label)
  for _ in range(12):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return

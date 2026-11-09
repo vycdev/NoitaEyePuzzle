@@ -10,7 +10,7 @@ defs(ROOT/'scripts/fs1076_readability.py',{'model'},globals())
 defs(ROOT/'scripts/m74g_1014_v3.py',{'features','independent_features'},globals())
 
 def prepare():
- old=read(ROOT/'results/rgate_1199_20261108/READABILITY1199.json');sources=[]
+ old=read(ROOT/'results/s2chost_1223_20261109/READABILITY1223.json');sources=[]
  for row in old['training']:
   p=ROOT/row['path'];assert p.exists(),('Frozen public training asset missing',str(p));assert pin(p)==row
   dest=G/'books'/p.name;dest.write_bytes(p.read_bytes());sources.append(pin(dest))
