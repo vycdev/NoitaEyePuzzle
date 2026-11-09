@@ -6,6 +6,7 @@ import cs1221_controls as controlled
 # Reuse the exact scientific functions with only owned launch-policy metadata.
 for fn in ('pilot','gate','eye'):
  ss=(ROOT/'scripts/cs1221_campaign.py').read_text();nd=next(n for n in ast.parse(ss).body if isinstance(n,ast.FunctionDef)and n.name==fn);ss=ast.unparse(nd)
+ if fn=='eye':ss=ss.replace("R / 'PARENTS1221.json'","R / 'DIRECT_PARENTS1221.json'")
  ss=ss.replace('freeze = dict(',"freeze = dict(executor=pin(Path(__file__)), launch_policy=pin(ROOT/'scripts/cs1221_engine_tail_v2.py'), ")
  ss=ss.replace('gf = dict(',"gf = dict(executor=pin(Path(__file__)), launch_policy=pin(ROOT/'scripts/cs1221_engine_tail_v2.py'), global_not_after=end.isoformat(), ")
  exec(compile(ss,'owned_frozen_tail_campaign_v2','exec'),globals())
@@ -32,10 +33,10 @@ def main():
  assert len(read(R/'LEGACY1221.json')['rows'])==3
  previous=[read(p)for p in sorted(R.glob('TAIL_DESIGN1221_*.json'))];assert previous,'Require one completed original design before handoff'
  tested={(read(p)['design']['index'],read(p)['chart_table_sha256'])for p in R.glob('DESIGN_FREEZE1221_*.json')};seen={chart_digest(d['chart'])for d in designs()}
- dump('TAIL_AMEND_FREEZE1221',dict(utc=utc(),code=pin(Path(__file__)),launch_policy=pin(ROOT/'scripts/cs1221_engine_tail_v2.py'),engineering_control=pin(R/'TAIL_V2_TEST1221.json'),prior_complete=[r['name']for r in previous],native=pin(G/'solver'),serializer=pin(ROOT/'scripts/cs1221_engine.py'),skeleton=pin(R/'SKELETON1221.json'),cutoff=CUTOFF.isoformat(),catalog='Interleave newSHIFTq,MULTq-1,two-cyclecharts,eachonBUTTERFLYandSWAP;thenremainingtwo-cyclepowers. Skip every previously frozen chart+atlas tuple.',budget='Unchanged native maximum caps1800pilot,>=60gate,3600Eye/parents/contrasts. The common hard cutoff is also enforced during children. A deadline-truncated call is CAPPED/UNKNOWN and fails plant/null credit. No worst-case full-cap reservation blocks a fast exact call.',no_source_or_solver_change=True,no_completed_call_repeated=True,scope='Owner-authorized open-endedtailonly;freshfreezesbeforeeachnewdesignandgate. No new held-out evidence.'))
+ dump('TAIL_AMEND_FREEZE1221',dict(utc=utc(),code=pin(Path(__file__)),launch_policy=pin(ROOT/'scripts/cs1221_engine_tail_v2.py'),engineering_control=pin(R/'TAIL_V2_TEST1221.json'),prior_complete=[r['name']for r in previous],native=pin(G/'solver'),chart_source=pin(ROOT/'scripts/cs1221_tail.py'),replay=pin(G/'tail_replay'),parent_cohort=pin(R/'DIRECT_PARENTS1221.json'),serializer=pin(ROOT/'scripts/cs1221_engine.py'),skeleton=pin(R/'SKELETON1221.json'),cutoff=CUTOFF.isoformat(),catalog='Interleave newSHIFTq,MULTq-1,two-cyclecharts,eachonBUTTERFLYandSWAP;thenremainingtwo-cyclepowers. Skip every previously frozen chart+atlas tuple.',budget='Unchanged native maximum caps1800pilot,>=60gate,3600Eye/parents/contrasts. The common hard cutoff is also enforced during children. A deadline-truncated call is CAPPED/UNKNOWN and fails plant/null credit. No worst-case full-cap reservation blocks a fast exact call.',no_source_or_solver_change=True,no_completed_call_repeated=True,scope='Owner-authorized open-endedtailonly;freshfreezesbeforeeachnewdesignandgate. No new held-out evidence.'))
  checkpoint('stage5 push interleaved tail and hard-deadline launch amendment');pushed('TAIL_AMEND_FREEZE1221')
  from cs1221_audit import load_packets
- ct=load_packets()[0][1];prs=[read(ROOT/x['packet']['path'])['ct']for x in read(R/'PARENTS1221.json')['rows']];old=designs();rows=list(previous);j=0
+ ct=load_packets()[0][1];prs=[read(ROOT/x['packet']['path'])['ct']for x in read(R/'DIRECT_PARENTS1221.json')['rows']];old=designs();rows=list(previous);j=0
  for kind in interleaved():
   if dt.datetime.now(dt.timezone.utc)>=CUTOFF:break
   dg=chart_digest(kind)
@@ -63,4 +64,21 @@ def main():
    dump('TAIL_DESIGN1221_'+d['name'],rec);rows.append(rec);write(G/'outputs/new_tail_rows.json',rows);dump('TAIL_PROGRESS1221',dict(utc=utc(),designs=len(rows),rows=rows[-8:],cutoff=CUTOFF.isoformat()));print('TAIL_V2_DONE',d['name'],flush=True);checkpoint('stage5 disposition '+d['name'])
  else:raise RuntimeError('CATALOG_EXHAUSTED_BEFORE_CUTOFF')
  write(G/'outputs/new_tail_rows.json',rows);dump('TAIL1221',dict(utc=utc(),rows=pin(G/'outputs/new_tail_rows.json'),new_designs=len(rows),unretained=5,cutoff_reached=dt.datetime.now(dt.timezone.utc)>=CUTOFF,amended=True));checkpoint('stage5 closeout cutoff reached with interleaved tail')
-if __name__=='__main__':{'selftest':selftest,'run':main}[sys.argv[1]]()
+def resume_unstarted():
+ clock('resume_frozen_unstarted_pilot');activate();controlled.wave=wave_v2;name='COPYSPAN_CSHIFT_2_SWAP';fr=read(R/('PILOT_FREEZE1221_'+name+'.json'));d=fr['design'];inp=read(R/('PILOT_INPUT1221_'+name+'.json'));cases=inp['cases']
+ assert not(R/('SEAL_pilot_'+name+'_EN.json')).exists()
+ dump('UNSTARTED_PILOT_RESUME1221',dict(utc=utc(),original_freeze=pin(R/('PILOT_FREEZE1221_'+name+'.json')),original_inputs=pin(R/('PILOT_INPUT1221_'+name+'.json')),executor=pin(Path(__file__)),launch_policy=pin(ROOT/'scripts/cs1221_engine_tail_v2.py'),model_source_selection_inputs_native_caps_unchanged=True,prior_solver_calls=0,answers_unopened=True));checkpoint('resume frozen unstarted pilot under identical native settings')
+ entries=[]
+ for lang,c in zip(('EN','FI'),cases):entries.append((f'pilot_{name}_{lang}',read(ROOT/c['packet']['path']),1800))
+ en=read(ROOT/cases[0]['packet']['path'])['ct'];nu,cert=structural_null(en,fr['null_seed']);assert cert==inp['null'];entries.append((f'pilot_{name}_null',dict(host=d,ct=nu,ties=SK),1800));oo=wave_v2(entries,'resume_pilot_'+name,CUTOFF)
+ dump('PILOT_OUTPUT_SEAL1221_'+name,dict(utc=utc(),all_outputs_before_answers=True,outputs=[pin(G/f'outputs/{t}.json')for t in oo]));gg=[grade(oo[f'pilot_{name}_{lang}'],d,read(ROOT/c['answer']['path']),1800)for lang,c in zip(('EN','FI'),cases)];n=oo[f'pilot_{name}_null'];nr=dict(status=n['status'],seconds=n['seconds'],readable=False)
+ if n['status']=='SAT':verify(n,d,nu);nr['features']=score(n['plaintext']);nr['readable']=bool(nr['features']['accepted_v3'])
+ p=dict(name=name,status='POWERED'if all(g['status']=='SAT'and g['correct']==1027 for g in gg)and n['status']=='UNSAT'else'UNPOWERED',plants=gg,null=nr);dump('PILOT1221_'+name,p);checkpoint('complete the frozen unstarted pilot '+name)
+ ad=read(R/('ADMISSION1221_'+name+'.json'));rr=read(R/('TAIL_ROOT1221_'+name+'.json'));rec=dict(name=name,chart=d['chart'],extra_bits=0,admission=ad['admitted'],root=dict(Eye=rr['Eye']['status'],parents=dict(collections.Counter(x['status']for x in rr['parents'])),cohort='original descendant parents'),controls='PASS',pilot=p)
+ if p['status']=='POWERED':
+  sd=read(R/('DESIGN_FREEZE1221_'+name+'.json'))['seeds']['gate'];g=gate(d,p,sd,CUTOFF);rec['gate']=g
+  if g['status']=='PASS':rec['Eye']=eye(d,True,CUTOFF)
+ dump('TAIL_DESIGN1221_'+name,rec);checkpoint('complete reserved original tail design '+name)
+ main()
+
+if __name__=='__main__':{'selftest':selftest,'run':main,'resume':resume_unstarted}[sys.argv[1]]()
