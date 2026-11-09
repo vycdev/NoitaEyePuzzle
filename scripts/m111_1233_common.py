@@ -18,7 +18,9 @@ def setup():
     (G/'.gitignore').write_text('*\n!.gitignore\n')
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def read(p):return json.loads(Path(p).read_text())
-def write(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2,sort_keys=True)+'\n')
+def write(p,x):
+    p=Path(p);data=json.dumps(x,ensure_ascii=False,indent=2,sort_keys=True)+'\n';p.parent.mkdir(parents=True,exist_ok=True)
+    tmp=G/'tmp'/('atomic_'+hashlib.sha256(str(p).encode()).hexdigest()+'_'+str(os.getpid()));tmp.write_text(data);os.replace(tmp,p)
 def dump(n,x):write(R/(n+'.json'),x)
 def pin(p):
     p=Path(p);s=p.read_bytes();return dict(path=str(p.relative_to(ROOT)),bytes=len(s),sha256=hashlib.sha256(s).hexdigest())
@@ -28,7 +30,7 @@ def clock(stage):
     t=dt.datetime.now(dt.timezone.utc);elapsed=(t-START).total_seconds();event('CLOCK1233',dict(utc=t.isoformat(),stage=stage,charged_awake_seconds=elapsed));assert t<END,'FOUR_HOUR_LIMIT';return elapsed
 def disk(stage,launch=True):
     n=shutil.disk_usage(ROOT).free;event('DISK1233',dict(utc=utc(),stage=stage,free_bytes=n));assert n>=(6 if launch else 3)*1024**3,'DISK_FLOOR';return n
-def checkpoint(message):
+def _checkpoint_unlocked(message):
     paths=['scripts/m111_1233*','results/marathon111_1233_20261109','generated/m111_1233/.gitignore']
     paths += [str(p.relative_to(ROOT)) for p in (ROOT/'notes/MARATHON111_20261109.md',ROOT/'notes/pending/step1233_IDEAS_ROWS.md',ROOT/'notes/REQUEST_DRAFT_1233.md') if p.exists()]
     subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True)
@@ -40,6 +42,12 @@ def checkpoint(message):
         if p.returncode==0:return
         subprocess.run(['git','pull','--rebase','origin','main'],cwd=ROOT,check=True)
     raise RuntimeError('PUSH_RETRY_LIMIT')
+def checkpoint(message):
+    import fcntl
+    with (G/'tmp/checkpoint.lock').open('a')as lock:
+        fcntl.flock(lock.fileno(),fcntl.LOCK_EX)
+        try:_checkpoint_unlocked(message)
+        finally:fcntl.flock(lock.fileno(),fcntl.LOCK_UN)
 def pushed(name):
     p=R/(name+'.json');assert subprocess.check_output(['git','show','origin/main:'+str(p.relative_to(ROOT))])==p.read_bytes(),'FREEZE_NOT_PUSHED'
 def norm(s):return re.sub('[^a-z0-9]+',' ',unicodedata.normalize('NFKD',html.unescape(s).lower().replace('w','v')).encode('ascii','ignore').decode()).strip()

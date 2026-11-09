@@ -27,9 +27,9 @@ def export(d,ct,path,cap=900,supplied=None,latent=None,level='R'):
         for site,perm,_ in action3(d['extra'],key,d['bridge'].startswith('TRIPLE')):nums.extend([site,*perm])
     path.write_text(' '.join(map(str,nums))+'\n');return dict(owner=owner,roots=roots,ids=ids)
 def solve(d,ct,label,cap=900,supplied=None,latent=None,level='R'):
-    disk('native_launch:'+label);clock('native_launch:'+label);inp=G/'inputs'/(label+'.solver.txt');out=G/'outputs'/(label+'.solver.txt');schema=export(d,ct,inp,cap,supplied,latent,level);tick=time.monotonic()
+    disk('native_launch:'+label);clock('native_launch:'+label);work=G/'solver_runs'/label;work.mkdir(parents=True,exist_ok=True);inp=work/'input.txt';out=work/'output.txt';schema=export(d,ct,inp,cap,supplied,latent,level);tick=time.monotonic()
     with (G/'outputs'/(label+'.stderr')).open('w')as err:
-        child=subprocess.Popen([str(G/'solver'),str(inp),str(out)],stderr=err,stdout=subprocess.DEVNULL,env=os.environ.copy());event('CHILDREN1233',dict(utc=utc(),action='launch',pid=child.pid,label=label))
+        child=subprocess.Popen([str(G/'solver'),str(inp),str(out)],cwd=work,stderr=err,stdout=subprocess.DEVNULL,env=os.environ.copy());event('CHILDREN1233',dict(utc=utc(),action='launch',pid=child.pid,label=label,solver_cwd=str(work.relative_to(ROOT)),answer_files_exported=0))
         try:
             while True:
                 try:code=child.wait(timeout=30);break
