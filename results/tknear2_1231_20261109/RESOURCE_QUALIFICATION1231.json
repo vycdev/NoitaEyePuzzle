@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-09T16:22:50.338737+00:00",
+  "issue": "An auxiliary scalar/greedy chart-witness replay overlapped the launch of the first two numerical decoder children for about11seconds. This briefly exceeded the requested two numerical workers. No other process was touched; the replay finished and no further auxiliary numerical call will run while two decoder workers are active.",
+  "evidence": [
+    "CHILDREN1231.jsonl firstdecode launches16:22:14UTC",
+    "CHART_REPLAY1231.json own completion mtime16:22:25UTC"
+  ],
+  "correction": "All later numerical work is sequential by stage or in bounded two-worker waves. Controller/file-writing/Git work only during paired solver calls."
+}
