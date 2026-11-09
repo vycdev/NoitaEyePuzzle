@@ -5,7 +5,7 @@ from m107_1211_stage1 import data_text
 from m107_1211_models import designs,draw,encode
 
 def main():
- clock('iso_precision_start');pack=read(G/'inputs/core_packets.json');ct=pack['packets']['Eye_PFXWORD7']['ct'];hits=detect(ct);assert len(hits)==18;exact=[set()for _ in L]
+ began=time.monotonic();clock('iso_precision_start');pack=read(G/'inputs/core_packets.json');ct=pack['packets']['Eye_PFXWORD7']['ct'];hits=detect(ct);assert len(hits)==18;exact=[set()for _ in L]
  for h in hits:
   for b,s in[(h['i'],h['s']),(h['j'],h['u'])]:exact[b].update(t for t in range(max(49,s-1),min(L[b],s+h['n']+1)))
  coarse=[set(v)for v in pack['skip_isomorph_border']];assert all(a<=b for a,b in zip(exact,coarse));extras=[sorted(b-a)for a,b in zip(exact,coarse)];skip=[sorted(v)for v in exact];write(G/'inputs/exact_iso_mask.json',dict(hits=hits,exact=skip,coarse_extra_short_fragments=extras))
@@ -20,7 +20,7 @@ def main():
  ip=G/'inputs/exact_iso_positive.txt';ip.write_text('200\n'+''.join(batch));jobs=[('exact_iso_positive',[str(G/'core'),str(ip),str(G/'outputs/exact_iso_positive.jsonl'),'-1'],90)]
  for n,spec in pack['packets'].items():
   tag='exact_iso_'+n;p=G/f'inputs/{tag}.txt';p.write_text(data_text(spec,165,skip));jobs.append((tag,[str(G/'core'),str(p),str(G/f'outputs/{tag}.json'),'8'],170))
- began=time.monotonic();resources=wave(jobs,'exact_isomorph_only_ablation');positive=[json.loads(v)for v in(G/'outputs/exact_iso_positive.jsonl').read_text().splitlines()];assert len(positive)==200 and all(x['status']=='SURVIVES'for x in positive);rows=[];retry=[]
+ resources=wave(jobs,'exact_isomorph_only_ablation');positive=[json.loads(v)for v in(G/'outputs/exact_iso_positive.jsonl').read_text().splitlines()];assert len(positive)==200 and all(x['status']=='SURVIVES'for x in positive);rows=[];retry=[]
  for tag,cmd,cap in jobs[1:]:
   o=read(Path(cmd[2]));rows.append(dict(tag=tag,**o))
   if o['status']=='CAPPED':
