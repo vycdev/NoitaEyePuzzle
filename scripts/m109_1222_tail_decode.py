@@ -7,7 +7,7 @@ def encode_mutant(d,k,sigma,pt,root_state=0):
   s=root_state;h=0;rr=[]
   for t,a in enumerate(row):
    if t in boundaries(b):s=root_state
-   if t==ALIGN[b]:h=digest(d['digest'],row[:t])
+   if t==49:h=digest(d['digest'],row[:49])
    rr.append(sigma[emit(d,k,b,t,s,a,h)]);s=advance(d,s,a)
   out.append(rr)
  return out
@@ -33,8 +33,8 @@ def model(d,k,ct,spec,domains=None):
   residues=[]
   for a in row:
    r=iv(0,2,'a_mod3');m.add_modulo_equality(r,a,3);residues.append(r)
-  h=iv(0,48,'h');pre=row[:ALIGN[b]];kind=d['digest']
-  if len(row)<=ALIGN[b]:m.add(h==0)
+  h=iv(0,48,'h');pre=row[:49];kind=d['digest']
+  if len(row)<=49:m.add(h==0)
   elif kind=='DOUBLE_SUM_SQUARE':
    h1=iv(0,6,'sum7');h2=iv(0,6,'square7');m.add_modulo_equality(h1,sum(a+1 for a in pre),7);vv=[]
    for a in pre:
@@ -76,7 +76,7 @@ def model(d,k,ct,spec,domains=None):
    n=local(b,t);p=residues[t-1]if n>=1 else rootstate//3;r=residues[t-2]if n>=2 else rootstate//3 if n==1 else rootstate%3
    rr=iv(0,4,'r_square');m.add_element(r,[0,1,4],rr);q=iv(0,2,'q');m.add_modulo_equality(q,p+2*r+rr,3)
    slot=iv(0,80,'slot');m.add(slot==3*a+q);z=iv(0,82,'base');m.add_element(slot,list(atlas(d['index'],k,n)),z)
-   if t>=ALIGN[b]:
+   if t>=49:
     ix=iv(0,4066,'entry_index');m.add(ix==83*h+z);out=iv(0,82,'out');m.add_element(ix,[x for hh in range(49)for x in transport(d['transport'],ALIGN[b],hh)],out)
    else:out=z
    m.add(xs[ct[b][t]]==out)

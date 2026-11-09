@@ -62,7 +62,7 @@ def proof_admission(d,j):
    for t in range(n):
     off+=1
     if t in boundaries(b):s=0
-    if t==ALIGN[b]:h=digest(d['digest'],pp)
+    if t==49:h=digest(d['digest'],pp)
     choices={sigma[emit(d,k,b,t,s,a,h)]:a for a in range(27)};assert len(choices)==27;g=rng.randrange(83)
     if g not in choices:death=off;break
     a=choices[g];pp.append(a);s=advance(d,s,a)

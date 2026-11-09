@@ -32,5 +32,28 @@ def transport(kind,entry,h):
  recipe,outer=kind.split(':');a,b=h%7,h//7;p=public_permutation(recipe,b);q=one_transport(outer,entry,a);return tuple(q[p[z]]for z in range(83))
 def design(j):
  recipes=['QUADRATIC_SWAPS','CUBIC_SWAPS','ODD_EVEN_WEAVE','TRIANGULAR_SWAPS'];outer=['AFFINE','DILATE','POWER','REFLECT'][j%4];recipe=recipes[(j//4)%4]+'@'+str(1+j//16)
- return dict(name=f'TAIL{j:03d}_MOMENTS_{recipe}_{outer}',digest='DOUBLE_SUM_SQUARE',transport=recipe+':'+outer,index=10,law='SKEW9',states=9,orientation_keys=list(range(16)),order=j,mechanical_count=16,mechanical_bits=4,naming_count=math.factorial(83),naming_bits=math.log2(math.factorial(83)),extra_bits=0,repair='Stage2COPY_SOURCE_PAIR_EMPTY: add a second causal prefix moment and a noncommuting public swap component, so entry states sharing one digest need not share a transport. No numeric Eye cell or map is used to choose coefficients.',nearest='ENTRY_SQUARE_AFFINE /1219ISO /1058NONABELIAN',novelty='SCOPED_NEW_REPAIR_COMPOSITION',persona='chromatography instrument builder tracking two prefix moments',state_count=49,copy_proof='Common reset-source parent sequence z is sent through the constant bijections T_body; relative glyph map sigma T_b T_a^-1 sigma^-1; nonidentitycheckedon200freshfull-sizeplants.',counting='16*83!paidkeys; extra49statesderivedfromsourcehistoryandcost0keybits; exactconditionalreach27. Nupperboundsaliasclasses.')
-defs(ROOT/'scripts/m109_1222_models.py',{'emit','encode','replay'},globals())
+ return dict(name=f'TAIL{j:03d}_MOMENTS_{recipe}_{outer}',digest='DOUBLE_SUM_SQUARE',transport=recipe+':'+outer,index=10,law='SKEW9',states=9,orientation_keys=list(range(16)),order=j,mechanical_count=16,mechanical_bits=4,naming_count=math.factorial(83),naming_bits=math.log2(math.factorial(83)),extra_bits=0,repair='Stage2COPY_SOURCE_PAIR_EMPTY: activate a dynamic chart at49 before the laterALIGNentrances, repairing mixed pre49/post49 pairs such as body1cell47/body2cell52. Add a second causal prefix moment and a noncommuting public swap component. No numeric Eye glyph or map chooses coefficients.',nearest='ENTRY_SQUARE_AFFINE /1219ISO /1058NONABELIAN',novelty='SCOPED_NEW_REPAIR_COMPOSITION',persona='chromatography instrument builder compensating entrance latency with two prefix moments',state_count=49,activation=49,copy_proof='Common reset-source parent sequence z is sent through the constant bijections T_body; relative glyph map sigma T_b T_a^-1 sigma^-1; nonidentitycheckedon200freshfull-sizeplants.',counting='16*83!paidkeys; extra49statesderivedfromsourcehistoryandcost0keybits; exactconditionalreach27. Nupperboundsaliasclasses.')
+def emit(d,k,b,t,s,a,h=0):
+ z=atlas(d['index'],k,local(b,t))[3*a+context(d,s)];return transport(d['transport'],ALIGN[b],h)[z]if t>=49 else z
+def encode(d,k,sigma,pt):
+ out=[]
+ for b,row in enumerate(pt):
+  s=0;h=0;rr=[]
+  for t,a in enumerate(row):
+   if t in boundaries(b):s=0
+   if t==49:h=digest(d['digest'],row[:49])
+   rr.append(sigma[emit(d,k,b,t,s,a,h)]);s=advance(d,s,a)
+  out.append(rr)
+ return out
+def replay(d,k,sigma,pt):
+ out=[]
+ for b,row in enumerate(pt):
+  p=r=0;origin=0;hh=0;rr=[]
+  for t,a in enumerate(row):
+   if t in(0,28,36,ALIGN[b]):p=r=0;origin=t
+   if t==49:hh=digest(d['digest'],row[:49])
+   q=(p+2*r+r*r)%3;z=atlas(d['index'],k,t-origin)[3*a+q]
+   if t>=49:z=transport(d['transport'],ALIGN[b],hh)[z]
+   rr.append(sigma[z]);p,r=a%3,p
+  out.append(rr)
+ return out

@@ -15,7 +15,7 @@ def qs(n):
 @lru_cache(None)
 def sites(kind,key,b,t,a,q):
  z=atlas(10,key,local(b,t))[3*a+q]
- return frozenset(transport(kind,ALIGN[b],h)[z]for h in range(49))if t>=ALIGN[b]else frozenset([z])
+ return frozenset(transport(kind,ALIGN[b],h)[z]for h in range(49))if t>=49else frozenset([z])
 @lru_cache(None)
 def occupied(kind,key,b,t):return frozenset().union(*(sites(kind,key,b,t,a,q)for a in range(27)for q in qs(local(b,t))))
 @lru_cache(None)
