@@ -27,6 +27,7 @@ def checkpoint(label):
  for p in (G/'logs').glob('*.jsonl'):
   if p.stat().st_size<450000:(R/p.name).write_bytes(p.read_bytes())
  paths=[str(p.relative_to(ROOT))for p in (ROOT/'scripts').glob('s3c1230_*')]+[str(R.relative_to(ROOT))]
+ paths += ['generated/s3c1230/.gitignore']
  paths += [p for p in ['notes/S3CONT_20261109.md','notes/pending/step1230_IDEAS_ROWS.md','notes/REQUEST_DRAFT_1230.md']if (ROOT/p).exists()]
  subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','S3CONT step1230: '+label],check=True)
