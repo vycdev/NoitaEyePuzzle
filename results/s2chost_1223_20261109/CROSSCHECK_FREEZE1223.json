@@ -1,0 +1,73 @@
+{
+  "Eye_access": "Exactly one legacy frozen Eye input replay, cap3600, after pushed freeze. No model changes after Eye.",
+  "answers": "Read1216gate answer files only after all four new gate replay outputs are sealed; no new owner-gate credit.",
+  "cases": [
+    {
+      "cap": 3600,
+      "expected": "SAT_SAME_TEXT",
+      "input": {
+        "bytes": 11999,
+        "path": "results/marathon108_1216_20261109/generated/inputs/gate_TROPICAL_GUARD83_0.json",
+        "sha256": "5d0f264cb6bc36d05790d536aa8c3d12ca2938a0127626423524d19f0c553380"
+      },
+      "tag": "gate_TROPICAL_GUARD83_0"
+    },
+    {
+      "cap": 3600,
+      "expected": "SAT_SAME_TEXT",
+      "input": {
+        "bytes": 11996,
+        "path": "results/marathon108_1216_20261109/generated/inputs/gate_TROPICAL_GUARD83_1.json",
+        "sha256": "5a860facb67009b277e61d2fbb3ec4b03e49b267a53ffc130b179ec32d14e0e7"
+      },
+      "tag": "gate_TROPICAL_GUARD83_1"
+    },
+    {
+      "cap": 3600,
+      "expected": "SAT_SAME_TEXT",
+      "input": {
+        "bytes": 12052,
+        "path": "results/marathon108_1216_20261109/generated/inputs/gate_TROPICAL_GUARD83_2.json",
+        "sha256": "5bb624705ce05deb984f4a84112b996c12d491eff5bf11d6cbf16742b5b0d5f0"
+      },
+      "tag": "gate_TROPICAL_GUARD83_2"
+    },
+    {
+      "cap": 3600,
+      "expected": "SAT_SAME_TEXT",
+      "input": {
+        "bytes": 12011,
+        "path": "results/marathon108_1216_20261109/generated/inputs/gate_TROPICAL_GUARD83_3.json",
+        "sha256": "0f4423aafebc12245a068e1af2c70a1927bc053d176d1a53985acc42b39a2556"
+      },
+      "tag": "gate_TROPICAL_GUARD83_3"
+    },
+    {
+      "cap": 3600,
+      "expected": "UNSAT",
+      "input": {
+        "bytes": 11995,
+        "path": "results/marathon108_1216_20261109/generated/inputs/Eye_TROPICAL_GUARD83.json",
+        "sha256": "ec4f289190957ae8eb147aaf14f5021f47a3a296d1ca34cac2626e2fbb02225a"
+      },
+      "tag": "Eye_TROPICAL_GUARD83"
+    }
+  ],
+  "cleanroom": {
+    "bytes": 4732,
+    "path": "scripts/sh1223_cleanroom.py",
+    "sha256": "f9818140c72f53a40fcd5268a3ee2d9ca8191f36867a7739e1857153e5f000cd"
+  },
+  "disagreement": "A different ciphertext, nonSAT gate, wrong gate text, or EyeSAT stops solver stages; caps are incomplete/UNKNOWN, not semantic disagreement.",
+  "encoding": "No copy equality constraints; legacy entrances exactly as1216; channel all83inverse names, slot=3letter+(charge mod3), transition table; one solver thread.",
+  "fresh_cases": 32,
+  "fresh_rule": "32full1027-cell iid A27 packets, all16orientations twice; compare literal ciphertext and a supplied-key cleanroomR decode, plus unconstrained prior gate replay.",
+  "fresh_seed": 1223210000,
+  "reference": "TROPICAL_GUARD83 pinned at cddc76945; own legacy copy changes only import to task-local resource paths.",
+  "reference_copy": {
+    "bytes": 6860,
+    "path": "scripts/sh1223_legacy.py",
+    "sha256": "30d32d127dc496ff6ae9a433f1fb34db3bb568c03844fffc1c8efc88f2750d2a"
+  },
+  "utc": "2026-11-09T08:13:58.694016+00:00"
+}
