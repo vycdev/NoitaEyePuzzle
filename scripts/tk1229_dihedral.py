@@ -130,12 +130,24 @@ def run():
     checkpoint('stage3b dihedral synthetic power and null distributions')
 def freeze_actual():
     clock('stage3b_actual_freeze',True);p=read(R/'D83_PILOT1229.json');f=read(R/'D83_PILOT_FREEZE1229.json')
-    dump('D83_ACTUAL_FREEZE1229',dict(utc=utc(),pilot=pin(R/'D83_PILOT1229.json'),power=p['power'],Eye=read(R/'SKEL_FREEZE1229.json')['Eye'],code=[pin(ROOT/'scripts/tk1229_dihedral.py'),pin(ROOT/'scripts/nc1227_engine.py')],pools=['P_S3','P_ALL'],cap_seconds=420,method='Dihedral-specific sound cuts plus exact finite CP-SAT<=6 decision. Identity full-pool transport supplies a replayed legal upper witness. Unknown remains UNKNOWN.',labels='Only if source-qualified and powered; unresolved threshold is UNRESOLVED. No recovery call.',deadline=f['deadline']))
+    dump('D83_ACTUAL_FREEZE1229',dict(utc=utc(),pilot=pin(R/'D83_PILOT1229.json'),power=p['power'],Eye=read(R/'SKEL_FREEZE1229.json')['Eye'],code=[pin(ROOT/'scripts/tk1229_dihedral.py'),pin(ROOT/'scripts/nc1227_engine.py')],pools=['P_S3','P_ALL'],cap_seconds=420,method='Dihedral-specific sound cuts plus exact finite CP-SAT<=6 decision at half budget, then minimum optimization in the remaining budget if unresolved. Combine only proved lower bounds and scalar-replayed legal upper witnesses. Identity full-pool transport supplies a universal upper. Unknown remains UNKNOWN.',labels='Only if source-qualified and powered; unresolved threshold is UNRESOLVED. No recovery call.',deadline=f['deadline']))
     checkpoint('stage3b dihedral Eye structural freeze')
 def actual():
     pushed('D83_ACTUAL_FREEZE1229');clock('stage3b_actual',True);f=read(R/'D83_ACTUAL_FREEZE1229.json');ep=f['Eye'];assert pin(Path(ep['path']))==ep;obj=read(ep['path']);ct=obj.get('ciphertext',obj.get('ct'));obs=obs_ct(ct);rows=[]
     for pool in ['P_S3','P_ALL']:
-        clock('D83Eye:'+pool,True);remaining=(dt.datetime.fromisoformat(f['deadline'])-dt.datetime.now(dt.timezone.utc)).total_seconds();cap=min(420,max(.1,remaining-20));r=solve_d(obs,pool,cap,decision6=True)
+        clock('D83Eye:'+pool,True);remaining=(dt.datetime.fromisoformat(f['deadline'])-dt.datetime.now(dt.timezone.utc)).total_seconds();cap=min(420,max(.1,remaining-20));tick=time.monotonic();r=solve_d(obs,pool,cap/2,decision6=True)
+        if r['status']=='INFEASIBLE_POOL':r['at_most6_refuted']=True
+        if r['status']=='UNKNOWN' and cap-(time.monotonic()-tick)>.1:
+            known=dict(key=r['key'],V=r['V']) if r.get('key') is not None else None
+            other=solve_d(obs,pool,cap-(time.monotonic()-tick),known=known)
+            first=dict(r)
+            if other['status']=='INFEASIBLE_POOL':r=other|dict(at_most6_refuted=True)
+            else:
+                if other.get('upper') is not None and (r.get('upper') is None or other['upper']<r['upper']):r=other
+                r['lower']=max(first['lower'],other['lower']);r['at_most6_refuted']=r['lower']>6
+                r['status']='OPTIMAL' if r.get('upper') is not None and r['lower']==r['upper'] else 'UNKNOWN';r['k_min']=r['upper'] if r['status']=='OPTIMAL' else None
+            r['six_decision']=first;r['minimum_optimization']=other
+        r['seconds']=time.monotonic()-tick
         full=G/f'outputs/D83Eye_{pool}.json';write(full,r)
         pr=next(p for p in f['power'] if p['pool']==pool);rows.append({k:v for k,v in r.items() if k not in ('cores',)}|dict(pool=pool,powered=pr['POWERED'],label='UNRESOLVED' if pr['POWERED'] and r['k_min'] is None else None,full=pin(full)))
         dump('D83_ACTUAL1229',dict(utc=utc(),rows=rows));print('D83 Eye',pool,r['lower'],r['upper'],r['at_most6_refuted'],r['seconds'],flush=True)
