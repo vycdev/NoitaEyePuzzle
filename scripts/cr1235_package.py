@@ -63,7 +63,11 @@ def recap_freeze():
     checkpoint('stage4 offline pushedrecapfreeze proof')
 
 def queue(submit=False):
-    setup();clock('stage4_jobqueue');col=read(R/'JOBCOLLECT1235.json')if(R/'JOBCOLLECT1235.json').exists()else{}
+    setup();clock('stage4_jobqueue')
+    previous=read(R/'JOBQUEUE1235.json')if(R/'JOBQUEUE1235.json').exists()else{}
+    if submit and previous.get('submitted'):
+        print('Already submitted this step; preserved existing request receipt.',flush=True);return
+    col=read(R/'JOBCOLLECT1235.json')if(R/'JOBCOLLECT1235.json').exists()else{}
     power=read(R/'CAPLADDER1235.json')if(R/'CAPLADDER1235.json').exists()else{}
     a=col.get('status')=='COLLECTED'and power.get('status')=='POWERED_RECAP'and(R/'FREEZE_JOB1235.json').exists()
     hashes=read(R/'TRANSPORT_INPUT_HASHES1235.json')if(R/'TRANSPORT_INPUT_HASHES1235.json').exists()else{}
