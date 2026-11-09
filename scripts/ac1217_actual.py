@@ -3,7 +3,7 @@ from ac1217_campaign import *
 from ac1217_root import load_packets
 
 def location(o):
- return dict(status=o['status'],seconds=o['seconds'],deepest_visited_prefix=o.get('max_depth'),branches=o.get('branches'),orientations_tested=o.get('orientations_tested'),key_depths=o.get('key_depths'),where='ROOT_PROPAGATION'if o['status']=='UNSAT'and o.get('max_depth',0)==0 else'EXACT_CHRONOLOGICAL_DFS'if o['status']=='UNSAT'else'NONE'if o['status']=='SAT'else'UNKNOWN_CAPPED',first_rejecting_cell=None,telemetry_limit='Visited depth is not a certified longest legal prefix. This native port does not compute exact first-death cells; root is identified only with zero chronological depth.')
+ return dict(status=o['status'],seconds=o['seconds'],deepest_visited_prefix=o.get('max_depth'),branches=o.get('branches'),orientations_tested=o.get('orientations_tested'),key_depths=o.get('key_depths'),where='ROOT_PROPAGATION'if o['status']=='UNSAT'and o.get('max_depth',0)==0 else'EXACT_CHRONOLOGICAL_DFS'if o['status']=='UNSAT'else'NONE'if o['status']=='SAT'else'UNKNOWN_CAPPED',first_rejecting_cell=None,telemetry_limit='Visited depth is not a certified longest legal prefix; key_depths are cumulative maxima through each visited orientation. This native port does not compute exact first-death cells; root is identified only with zero chronological depth.')
 def sat_alert(d,o,ct,tag,gate):
  if o['status']!='SAT':return None
  verify(o,d,ct,SK);features=score(o['plaintext']);text='\n'.join(''.join(ABC[a]for a in row)for row in o['plaintext']);record=dict(name=d['name'],status='LEGAL_EYE_KEY',gated=gate,tag=tag,all1027_independently_reencrypted=True,exact_text=text,features=features,readable=bool(features['accepted_v3']),output=pin(G/f'outputs/{tag}.json'),solution_claim=False)
@@ -52,6 +52,7 @@ def tail():
  dump('TAIL_EXHAUSTION1217',dict(utc=utc(),admitted=admitted,already_called=sorted(called),tail_called=[r['name']for r in rows],eligible_roots_all_done=True,descriptive_done=True,remaining_stage5_actions=0,reason='Every admitted hybrid now has its one authorized Eye legality/recovery call and every eligible root was already screened. Further identical calls or repeating the same descriptive panel would add no new coverage. Finite tail is exhausted; no busy waiting or duplicate tests.',owner_gate_credit=False));checkpoint('stage5 finite absorbing tail exhausted and descriptive comparison')
 
 def descriptive():
+ import numpy as np
  clock('stage5_descriptive');ns=globals().copy();defs(ROOT/'scripts/sk1205_model.py',{'rankmap','site','legal','encode','draw'},ns);oldc=read(ROOT/'results/skelr3_1208_20261108/DECODER_FREEZE1208.json')['model'];ds=read(R/'HYBRIDS1217.json')['hosts'];rows=[]
  from ac1217_stage2 import feats
  for li,lang in enumerate(('EN','FI')):
