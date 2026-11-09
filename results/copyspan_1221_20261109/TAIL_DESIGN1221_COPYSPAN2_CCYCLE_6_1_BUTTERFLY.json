@@ -1,0 +1,199 @@
+{
+  "Eye": {
+    "Eye": {
+      "branches": 0,
+      "certificate": null,
+      "max_depth": 0,
+      "orientations_tested": 16,
+      "seconds": 0.0371,
+      "status": "UNSAT",
+      "where": null
+    },
+    "contrasts": [
+      {
+        "branches": 1028,
+        "certificate": null,
+        "max_depth": 1027,
+        "orientations_tested": 5,
+        "seconds": 0.155013125,
+        "status": "SAT",
+        "where": null
+      },
+      {
+        "branches": 1028,
+        "certificate": null,
+        "max_depth": 1027,
+        "orientations_tested": 11,
+        "seconds": 0.172694167,
+        "status": "SAT",
+        "where": null
+      },
+      {
+        "branches": 1246,
+        "certificate": null,
+        "max_depth": 1027,
+        "orientations_tested": 16,
+        "seconds": 0.952336,
+        "status": "SAT",
+        "where": null
+      },
+      {
+        "branches": 1095,
+        "certificate": null,
+        "max_depth": 1027,
+        "orientations_tested": 6,
+        "seconds": 0.356417666,
+        "status": "SAT",
+        "where": null
+      }
+    ],
+    "gated": true,
+    "name": "COPYSPAN2_CCYCLE_6_1_BUTTERFLY",
+    "parents": [
+      {
+        "branches": 0,
+        "certificate": null,
+        "max_depth": 0,
+        "orientations_tested": 16,
+        "seconds": 0.048976375,
+        "status": "UNSAT",
+        "where": null
+      },
+      {
+        "branches": 0,
+        "certificate": null,
+        "max_depth": 0,
+        "orientations_tested": 16,
+        "seconds": 0.045203833,
+        "status": "UNSAT",
+        "where": null
+      },
+      {
+        "branches": 0,
+        "certificate": null,
+        "max_depth": 0,
+        "orientations_tested": 16,
+        "seconds": 0.040509167,
+        "status": "UNSAT",
+        "where": null
+      },
+      {
+        "branches": 0,
+        "certificate": null,
+        "max_depth": 0,
+        "orientations_tested": 16,
+        "seconds": 0.038411084,
+        "status": "UNSAT",
+        "where": null
+      }
+    ],
+    "readable": false
+  },
+  "admission": true,
+  "chart": "CCYCLE_6_1",
+  "controls": "PASS",
+  "extra_bits": 0,
+  "gate": {
+    "cap_seconds": 60,
+    "name": "COPYSPAN2_CCYCLE_6_1_BUTTERFLY",
+    "nulls": [
+      {
+        "readable": false,
+        "seconds": 0.097074125,
+        "status": "UNSAT"
+      },
+      {
+        "readable": false,
+        "seconds": 0.055821041,
+        "status": "UNSAT"
+      },
+      {
+        "readable": false,
+        "seconds": 0.046946917,
+        "status": "UNSAT"
+      },
+      {
+        "readable": false,
+        "seconds": 0.074461833,
+        "status": "UNSAT"
+      }
+    ],
+    "owner_gate_credit": true,
+    "plants": [
+      {
+        "correct": 1027,
+        "residual_equivalence_certified": true,
+        "seconds": 0.203728334,
+        "status": "SAT",
+        "success": true,
+        "total": 1027,
+        "two_complete_legal_reencryptions": true
+      },
+      {
+        "correct": 1027,
+        "residual_equivalence_certified": true,
+        "seconds": 0.353970375,
+        "status": "SAT",
+        "success": true,
+        "total": 1027,
+        "two_complete_legal_reencryptions": true
+      },
+      {
+        "correct": 1027,
+        "residual_equivalence_certified": true,
+        "seconds": 0.685461,
+        "status": "SAT",
+        "success": true,
+        "total": 1027,
+        "two_complete_legal_reencryptions": true
+      },
+      {
+        "correct": 1027,
+        "residual_equivalence_certified": true,
+        "seconds": 0.331008666,
+        "status": "SAT",
+        "success": true,
+        "total": 1027,
+        "two_complete_legal_reencryptions": true
+      }
+    ],
+    "status": "PASS"
+  },
+  "name": "COPYSPAN2_CCYCLE_6_1_BUTTERFLY",
+  "pilot": {
+    "name": "COPYSPAN2_CCYCLE_6_1_BUTTERFLY",
+    "null": {
+      "readable": false,
+      "seconds": 0.054361542,
+      "status": "UNSAT"
+    },
+    "plants": [
+      {
+        "correct": 1027,
+        "residual_equivalence_certified": true,
+        "seconds": 0.760698541,
+        "status": "SAT",
+        "success": true,
+        "total": 1027,
+        "two_complete_legal_reencryptions": true
+      },
+      {
+        "correct": 1027,
+        "residual_equivalence_certified": true,
+        "seconds": 0.180519334,
+        "status": "SAT",
+        "success": true,
+        "total": 1027,
+        "two_complete_legal_reencryptions": true
+      }
+    ],
+    "status": "POWERED"
+  },
+  "root": {
+    "EYE_CONTRAST1221": false,
+    "Eye": "REJECTS",
+    "parents": {
+      "REJECTS": 8
+    }
+  }
+}
