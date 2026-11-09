@@ -1,4 +1,16 @@
 {
+  "input_replay_overlap_intervals": [
+    {
+      "end": "2026-11-09T21:54:44.580758+00:00",
+      "seconds": 37.661646,
+      "solver_tags": [
+        "open_v21_100",
+        "open_v22_100"
+      ],
+      "start": "2026-11-09T21:54:06.919112+00:00"
+    }
+  ],
+  "input_replay_overlap_seconds": 37.661646,
   "intervals": [
     {
       "end": "2026-11-09T21:20:28.473269+00:00",
@@ -439,11 +451,11 @@
     }
   ],
   "peak_registered_solver_children": 3,
-  "qualification": "A local naming-oracle helper crossed the automaticStage2pilot-to-two-case transition. This violated the two-worker target briefly; the exact intervals are retained. No further numerical helpers run alongsideStage2. A prior metadata map/test helper also overlapped two children; its duration was not instrumented. No gate or Eye result receives credit.",
+  "qualification": "A local naming-oracle helper crossed the automaticStage2pilot-to-two-case transition. Later the input-replay helper overlapped two fresh pilots. These violate the two-worker target; exact conservative intervals are retained. The sandbox denied an attempted stop of the own Hall pilot; it completed at its original cap with no key. A prior metadata map/test helper also overlapped two children; its duration was not instrumented. After those controllers finished, all numerical phases use one exclusive repository-local dispatch lock and at most two workers within each phase. No gate or Eye result receives credit.",
   "registered_over_two_seconds": 8.59556,
-  "scope": "Launch-to-reap intervals conservatively include already-exited children awaiting the controller poll. No unrelated process or operating-system power/event log is read.",
-  "tracked_solver_launches": 334,
-  "tracked_solver_reaps": 334,
+  "scope": "Launch-to-reap intervals conservatively include already-exited children awaiting the controller poll. Replay lifetime uses only this task\u2019s clock and replay receipt. No unrelated process or operating-system power/event log is read.",
+  "tracked_solver_launches": 464,
+  "tracked_solver_reaps": 464,
   "unreaped": [],
-  "utc": "2026-11-09T21:48:34.737090+00:00"
+  "utc": "2026-11-09T23:38:49.826621+00:00"
 }

@@ -11,7 +11,9 @@ def infer(tag,row):
     if r:return r['language'],r['seed'],r['role'],r['unrelated']
     cert=R/('NULL_CERT_'+tag+'.json')
     if cert.exists():
-        d=read(cert);return d['language'],d['source_seed'],'panel',False
+        d=read(cert)
+        if 'language' in d and 'source_seed' in d:
+            return d['language'],d['source_seed'],'panel',False
     m=re.fullmatch(r'probe_v(\d+)_(1[abc])(_hidden)?',tag)
     if m:return 'EN',1234001000000+100*int(m[1])+'abc'.index(m[2][-1]),'panel',False
     m=re.fullmatch(r'pilot_1([abc])',tag)

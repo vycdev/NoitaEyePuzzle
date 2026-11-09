@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1234 -->
 ## Daily summary — November 9, 2026, step 1234
 
-We built a faster card-action check and matched all one thousand small exhaustive examples.
-With every practice letter and action supplied, all four full-size naming tests recovered every character.
-The harder searches still need a full-size key before any real-message decoding can begin.
-Separate English and Finnish practice books and recovery books were reserved in advance.
-No readable Eye text has appeared, and unfinished searches remain open questions.
+We built a faster card-action check and verified it on one thousand small examples.
+With the practice text and letter actions supplied, all four full-size naming tests were solved.
+The harder key searches and every partial-text level still produced no complete key.
+We kept the fresh recovery books unused and did not decode the real messages.
+No readable Eye text appeared, and unfinished searches remain open questions.
 <!-- END_DAILY_STEP1234 -->
 
 <!-- BEGIN_DAILY_STEP1231 -->
@@ -27653,14 +27653,14 @@ The S3 root rejected all 34 continuing-transport hosts on the Eye and all eight 
 
 
 <!-- BEGIN_TCKEY_ROWS1234 -->
-### TCKEY — step1234
+### TCKEY — step 1234
 
-|Tier1 idea|Test and result|Scope|
+|Tier 1 idea|Test and result|Scope|
 |---|---|---|
-|TC2 lazy row supports|Exact bitset triangle/disjoint-edge projection,1000/1000independent finite support oracles;30/30native complete-key-set controls.|No5.6million-action domain lists. Legal even radius2,83cards,A27,reset/emission/no-double unchanged.|
-|Known-plaintext key solver|Text+actions supplied4/4full-size exact naming/re-encryption in.234–.310seconds. Hidden-action and hidden-text development pilots cap.|The text+action control is stronger information than the1231actions-only component; it does not regrade that result or pass an owner gate.|
-|Integer route and glyph-chart comparison|30/30complete reduced key sets per CP-SAT route and supplied-action chart encoding.|One numerical worker per call; no Eye input, no recovery credit from correctness controls.|
-|TC/K0 partial-text and decoding gate|stage2_complete checkpoint; see [report](TCKEY_20261109.md) and compact receipts.|CAPPED is UNKNOWN. No Eye fit unless fresh owner gate passes.|
+|TC2 lazy row supports|Exact bitset triangle/disjoint-edge projection; 1,000/1,000 independent finite support comparisons and 30/30 native complete small-model key sets.|No 5.6-million-action list. Legal even radius two, all 83 cards, A27, reset/emission order, and no doubles remain exact.|
+|Known-plaintext key solver|Text and actions supplied: 4/4 exact full-size naming/re-encryption in 0.234–0.310 seconds. Unknown-action and hidden-text panels cap.|This control supplies more information than the 1231 actions-only component. It neither regrades that result nor passes an owner gate.|
+|Route, chart, and action-parameter comparisons|30/30 complete small-model key sets per recorded exact encoding; fresh 600-second full-size comparison panels are in the report.|Correctness controls receive no recovery credit. Brief worker-limit exceptions and the later exclusive dispatcher are documented.|
+|TC/K0 partial-text and decoding gate|All six frozen rungs recover 0/4 at 90 seconds per call; L* is not established. final checkpoint: see [report](TCKEY_20261109.md).|CAPPED is UNKNOWN. No owner gate, Eye fit, or menu call. The longer-job draft remains unsubmitted.|
 <!-- END_TCKEY_ROWS1234 -->
 
 
@@ -27673,3 +27673,43 @@ The S3 root rejected all 34 continuing-transport hosts on the Eye and all eight 
 |2026-11-09 / Tier 1 /1232 JOB|Collect the crib-menu job and rank pending work without submission.|UNCLEAR: NOT_COLLECTED_RUNNING_JOB; queue preserves 6 PASS-gated 1226 comparison calls and 7 incomplete gate protocols; 1231 protected and new2179 unidentified; no job submitted.|JOBCOLLECT1232; JOBCOLLECT_FREEZE1232; JOBQUEUE1232|
 
 The older decoders had already been tested without requiring repeated passages to match, while seven additional early checks stopped failing once that requirement was removed. No readable Eye text appeared, and the separate crib-menu job was still running at the collection cutoff.
+
+
+<!-- FOLDED1234 notes/pending/step1233_IDEAS_ROWS.md 8e7c193ae7eea322d51b552b2318c4b9e4b3d045ca4083ddf0bb64bc196be04c -->
+MARATHON111 screened 52 specified recipes (26 scoped new), with 5 corrected admissions, and found no readable Eye text. Three broad models survive both roots on Eye and all eight parents; the hard canonical source is DIES_WITH_PARENTS; the order-flexible neutral source is DIES_WITH_PARENTS; 4 completed two-case power pilots, 0 owner gates, 0 fitted Eye R sets, and 24 literal Eye crib trials produced no authorized readable decode.
+
+| Task row | Tier | Result | Limits |
+|---|---|---|---|
+| 1233/COPYORIGIN | Tier1 | 2,000 untied English packets; 36,000 coordinate comparisons; no exact/near/pattern copies | Source relationship must be explicit; not an Eye signal. |
+| 1233/MECHANISMS | Tier1 | 52 recipes / 26 scoped new; 5 corrected admissions | Inner action copies with nonliteral ending/order readouts; one independent outer law among three survivors. |
+| 1233/ROOTS | Tier1 | Three broad models survive both roots on Eye and all eight parents; the hard canonical source is DIES_WITH_PARENTS; the order-flexible neutral source is DIES_WITH_PARENTS | Necessary roots only; exact certificates and correct1230cohort. |
+| 1233/POWER | Tier1 | 4 completed pilots; 0 gates; 0 fitted Eye R sets | Caps UNKNOWN, no gate credit or family exclusion. |
+| 1233/CRIBS | Tier1 | 216 literal outputs,24Eye;0physical/0readable/0A27accepted | Six endings plus six matched decoys per ending form; no key fitting. |
+| 1233/CONTROLS | Tier1 | 300positive/600fault corrected broad-root controls;28known-key full-size packets | No owner-gate credit. Additional template controls in own receipts. |
+| 1233/SOURCES | Tier1 | PG74770/74771; English only,0Finnish | Two volumes of one work; no author-independent/bilingual claim. |
+| 1233/CORRECTIONS | Tier1 | Legacy34cellproxy and1222parents replaced under fresh freezes | All old failures/receipts preserved; no retrospective regrading. |
+
+NEXT: Test a source prior that creates the lone literal entry through one card meeting rather than equality of full states, using fresh admission and root controls.
+
+
+<!-- FOLDED1234 notes/pending/step1235_IDEAS_ROWS.md 0b022d40cbd6a5c5bb55f198b36ff41820252626fb571c7c5f4dab9d9d17b9c9 -->
+The completed opening-menu job produced no readable text, and its full results and scoped exclusions were checked. Three fresh capped examples recovered exactly at the longer limit, so a frozen follow-up job is now rerunning the 39 undecided Eye-menu calls.
+
+|Task|Hypothesis and test|Result|Numerical scope|
+|---|---|---|---|
+|1235 CRIBRECAP collection|Collect frozen1220menu, replay everySAT, compare only complete equal prefixes plus parents|UNCLEAR|real 0/297/20; decoy 0/298/19; parent 0/512/0 SAT/UNSAT/CAPPED; prefix 71 NO_MENU_EXCESS; exact scoped exclusions 292|
+|1235 CAPSCREEN/CAPLADDER|Fresh identical1220plants and paireddecoys,120s then1800s only on caps|POWERED_RECAP|screen truecaps 3, decoycaps 0; ladder trueexact 3/3; decoyqualifiers 0; queue recap|
+
+Exact excluded BANK1193 ranks and entry IDs: [EXCLUSIONS1235](../../results/cribrecap_1235_20261109/EXCLUSIONS1235.json). Eye-versus-parent result: Matched first64openings: Eye real {"UNSAT": 64}; Eye decoy {"UNSAT": 64}; 8parents x64 {"UNSAT": 512}. No positive SAT contrast.. Caps are UNKNOWN, and no full-family exclusion or new gate credit is claimed. Full note: notes/CRIBRECAP_20261109.md.
+
+
+<!-- FOLDED1234 notes/pending/step1236_IDEAS_ROWS.md a52d59caa68719a42145677765ccebb3a984245099d80809d2d68c9cfcd64aca -->
+|ID|Tier|Hypothesis / test|Result|
+|---|---|---|---|
+|step1236 BANK1193 final|1|Collect the 39 powered 1,800-second recap calls with unchanged physical replay and complete-prefix rules.|COLLECTED. Real/decoy/parent SAT/UNSAT/CAPPED: 0/317/0, 0/317/0, 0/512/0. Prefix 317; NO_MENU_EXCESS; 317 scoped opening exclusions. [Report](../CRIBBANK2_20261109.md)|
+|step1236 job handoff|1|Reverify seven frozen copy-free T1 file hashes and the lifecycle receipt; submit the unchanged transport draft.|ACCEPTED_RUNNING with one worker: 24-hour Eye call plus six one-hour comparisons. No TC/K0 work. [Report](../CRIBBANK2_20261109.md)|
+|step1236 BANK1236|1|Build an S3-consistent corpus/formulaic C12 bank and run eight fresh 120-second planted controls before Eye calls.|280 entries; true prefilter 8/8; exact recovery 2/8; decoy qualifiers 0. BANK_UNPOWERED. Eye real/decoy/parent calls: 0/0/0; prefix 0. [Report](../CRIBBANK2_20261109.md)|
+
+BANK1193’s final frozen menu has real, decoy and parent SAT/UNSAT/CAPPED counts of 0/317/0, 0/317/0 and 0/512/0, with 317 scoped opening exclusions and no readable Eye text. The unchanged transport draft is accepted; the new 280-entry bank scored 2/8 exact pilot recoveries and its Eye menu is NOT_RUN_BANK_UNPOWERED.
+
+NEXT: Run a fresh frozen C12 cap ladder on natural openings, reporting exact and certified-equivalent recovery separately.
