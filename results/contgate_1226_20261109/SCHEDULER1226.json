@@ -1,0 +1,26 @@
+{
+  "all_pass": true,
+  "fault_tests": [
+    {
+      "cap": 800,
+      "expected": true,
+      "remaining": 6000
+    },
+    {
+      "cap": 800,
+      "expected": true,
+      "remaining": 5968
+    },
+    {
+      "cap": 800,
+      "expected": false,
+      "remaining": 5967
+    },
+    {
+      "cap": 3600,
+      "expected": true,
+      "remaining": 9000
+    }
+  ],
+  "policy": "Schedule next fullgatecall iff itsfrozencap+8slaunch+3600sEye+1500scloseout+60scheckpoint fits; recheck each call; no four-wave multiplier."
+}
