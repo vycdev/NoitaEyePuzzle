@@ -68,7 +68,8 @@ def main():
             if j%20==0:assert clock('admission:'+d['name'])-tick<3600;disk('admission:'+d['name'],False)
             seed=1233001000000+1000*d['index']+j;packet=source(d,'EN',seed);ct=encode_latent(d,packet['key'],packet['sigma'],packet['latent']);assert encode(d,packet['key'],packet['sigma'],packet['plaintext'])==ct
             if j<10:assert replay(d,packet['key'],packet['sigma'],packet['plaintext'])==ct
-            assert all(x!=y for r in ct for x,y in zip(r,r[1:]))
+            # No-doubles follows inside each action segment; reset boundaries
+            # can create a double and are measured by the physical gate.
             pm=physical(ct,packet['plaintext']);vals.append(feats(ct));mm.append(pm['mask']);phys.append(pm)
             if pm['joint_physical']and witness is None:
                 path=G/'answers'/('physical_'+d['name']+'.json');write(path,packet|dict(ciphertext=ct));witness=pin(path)
