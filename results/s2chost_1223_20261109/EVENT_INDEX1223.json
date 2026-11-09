@@ -1,0 +1,54 @@
+{
+  "rule": "Lossless complete-line chunks<=480000bytes; full historical stream retained in ignoredstorage and pinned. No event dropped.",
+  "streams": [
+    {
+      "lossless": true,
+      "parts": [
+        {
+          "bytes": 251140,
+          "path": "results/s2chost_1223_20261109/CHILDREN1223.jsonl",
+          "sha256": "c48abaf57a5a84fef2dc2f217aa2f68624d85ea977464ebe739b26d7a09912c7"
+        }
+      ],
+      "records": 1384,
+      "source": {
+        "bytes": 251140,
+        "path": "generated/sh1223/logs/runtime_CHILDREN1223.jsonl",
+        "sha256": "c48abaf57a5a84fef2dc2f217aa2f68624d85ea977464ebe739b26d7a09912c7"
+      }
+    },
+    {
+      "lossless": true,
+      "parts": [
+        {
+          "bytes": 319434,
+          "path": "results/s2chost_1223_20261109/DISK1223.jsonl",
+          "sha256": "a11f6e7bf22760260b630dba144792708c2e268aa824daf94313a65d7af87cdf"
+        }
+      ],
+      "records": 2536,
+      "source": {
+        "bytes": 319434,
+        "path": "generated/sh1223/logs/runtime_DISK1223.jsonl",
+        "sha256": "a11f6e7bf22760260b630dba144792708c2e268aa824daf94313a65d7af87cdf"
+      }
+    },
+    {
+      "lossless": true,
+      "parts": [
+        {
+          "bytes": 80120,
+          "path": "results/s2chost_1223_20261109/CLOCK1223.jsonl",
+          "sha256": "0f01ff4ff3d183e74add0cc5d75fb318a43d886428cccacb9ea8a87adbebbcec"
+        }
+      ],
+      "records": 533,
+      "source": {
+        "bytes": 80120,
+        "path": "generated/sh1223/logs/runtime_CLOCK1223.jsonl",
+        "sha256": "0f01ff4ff3d183e74add0cc5d75fb318a43d886428cccacb9ea8a87adbebbcec"
+      }
+    }
+  ],
+  "utc": "2026-11-09T10:30:19.187125+00:00"
+}

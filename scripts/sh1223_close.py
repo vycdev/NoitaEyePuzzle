@@ -7,7 +7,7 @@ def main():
   if e['action']=='launch':live[key]+=1;launches+=1
   elif e['action']=='reaped':live[key]-=1;reaps+=1
  assert all(v==0 for v in live.values()),('OWN_CHILD_NOT_REAPED',dict(live))
- diskrows=[json.loads(x)for p in sorted(R.glob('DISK1223*.jsonl'))for x in p.read_text().splitlines()];minimum=min(x['free_bytes']for x in diskrows);deletion=read(R/'DISK1223_DELETION.json');preservation=[]
+ diskrows=[json.loads(x)for p in sorted(R.glob('DISK1223*.jsonl'))for x in p.read_text().splitlines()];minimum=min([x['free_bytes']for x in diskrows]+[read(R/'START1223.json')['free_bytes']]);deletion=read(R/'DISK1223_DELETION.json');preservation=[]
  for p in read(R/'PINS1223.json')['pins']:
   actual=pin(ROOT/p['path']);preservation.append(dict(path=p['path'],pass_pin=actual==p,sha256=actual['sha256']))
  assert all(x['pass_pin']for x in preservation);dump('PRESERVATION1223',dict(utc=utc(),rows=preservation,status='PASS',scientific_copyspan_only_commit='d5a68d1cc',later1221_path_only_audit_breach=pin(R/'SCOPE_QUALIFICATION1223.json')))
@@ -16,7 +16,7 @@ def main():
  rounds=[read(p)for p in sorted(R.glob('ROUND1223_*.json'),key=lambda p:int(p.stem.rsplit('_',1)[1]))];pilots=[read(p)for p in sorted(R.glob('PILOT1223_*.json'))];gates=[read(p)for p in sorted(R.glob('GATE1223_*.json'))];eyes=[read(p)for p in sorted(R.glob('EYE1223_*.json'))];cross=read(R/'CROSSCHECK1223.json');variants=read(R/'VARIANTS1223.json');requests=[]
  for p in sorted((G/'outputs').glob('*.json')):
   o=read(p)
-  if o.get('status')=='CAPPED':
+  if isinstance(o,dict)and o.get('status')=='CAPPED':
    seal=R/('SEAL_'+p.stem+'.json');requests.append(dict(call=p.stem,status='CAPPED',seconds=o.get('seconds'),cap=read(seal)['cap']if seal.exists()else None,output=pin(p),input=read(seal)['input']if seal.exists()else None))
  dump('REQUEST_DRAFT_1223',dict(utc=utc(),submitted=False,calls=requests,rule='Every cap is UNKNOWN, never a rejection; pilots count as unsuccessful for power. No frozen cap changed or shortened.',draft='For capped continuous-transport puzzle models, improve the exact R channel on fresh synthetic controls before requesting another separately frozen recovery gate and Eye opportunity. Existing capped outputs and pins remain preserved.'))
  root_rows=[dict(round=r['round'],**x)for r in rounds for x in r['roots']];dump('EYE_CONTRAST_FINAL1223',dict(utc=utc(),prescribed='NOT_EVALUABLE_NO_ADMITTED_VARIANTS',tail_rows=root_rows,EYE_CONTRAST1223=any(x['EYE_CONTRAST1223']for x in root_rows)if root_rows else None,qualification='Disclosed design-selection screens, not held-out evidence. Parents fix the completefirst49 as well as requiredS2cvalues/borders. Root survival is not a legal key.'))

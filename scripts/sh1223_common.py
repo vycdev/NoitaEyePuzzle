@@ -43,10 +43,13 @@ def checkpoint(label):
  clock('checkpoint:'+label);snapshot();paths=[str(x.relative_to(ROOT)) for x in (ROOT/'scripts').glob('sh1223_*')]+[str(R.relative_to(ROOT))]
  paths += [p for p in ['notes/S2CHOST_20261109.md','notes/pending/step1223_IDEAS_ROWS.md'] if (ROOT/p).exists()]
  if (G/'.gitignore').exists():paths.append(str((G/'.gitignore').relative_to(ROOT)))
- subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
- if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','S2CHOST step1223: '+label],check=True)
+ def save_owned(message):
+  subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
+  if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','S2CHOST step1223: '+message],check=True)
+ save_owned(label)
  for _ in range(12):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
+  save_owned('preserve owned checkpoint edits before rebase')
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=90)
  raise RuntimeError('PUSH_RETRIES_EXHAUSTED')
 def run(cmd,label,cap,closeout=1500):
