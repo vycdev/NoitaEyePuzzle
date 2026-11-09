@@ -1,3 +1,17 @@
 {"stage": "stage0_before", "utc": "2026-11-09T02:00:03.215065+00:00", "charged_seconds": 173.21523200000047, "remaining_seconds": 14226.784756}
 {"stage": "disk", "utc": "2026-11-09T02:00:03.215770+00:00", "charged_seconds": 173.21577500000058, "remaining_seconds": 14226.784224, "where": "stage0", "free_bytes": 26869760000}
 {"stage": "stage0_complete", "utc": "2026-11-09T02:00:11.557151+00:00", "charged_seconds": 181.55722099999912, "remaining_seconds": 14218.442768}
+{"stage": "stage1_build", "utc": "2026-11-09T02:01:49.745759+00:00", "charged_seconds": 279.74615599999925, "remaining_seconds": 14120.253831}
+{"stage": "disk", "utc": "2026-11-09T02:01:49.746745+00:00", "charged_seconds": 279.74676, "remaining_seconds": 14120.253235, "where": "compiler", "free_bytes": 30105600000}
+{"stage": "before_validation_build", "utc": "2026-11-09T02:03:48.370315+00:00", "charged_seconds": 398.37066400000003, "remaining_seconds": 14001.629324}
+{"stage": "disk", "utc": "2026-11-09T02:03:48.371334+00:00", "charged_seconds": 398.37139000000025, "remaining_seconds": 14001.628602, "where": "compiler", "free_bytes": 40878080000}
+{"stage": "stage1_before", "utc": "2026-11-09T02:04:17.910752+00:00", "charged_seconds": 427.91117699999995, "remaining_seconds": 13972.088807}
+{"stage": "stage1_validation_before", "utc": "2026-11-09T02:04:17.914215+00:00", "charged_seconds": 427.9142329999995, "remaining_seconds": 13972.085761}
+{"stage": "wave_before", "utc": "2026-11-09T02:04:20.872776+00:00", "charged_seconds": 430.8728030000002, "remaining_seconds": 13969.127186, "tags": ["validation_batch0", "validation_batch1"]}
+{"stage": "before_child", "utc": "2026-11-09T02:04:20.873471+00:00", "charged_seconds": 430.8734800000002, "remaining_seconds": 13969.126518, "tag": "validation_batch0", "cap": 120}
+{"stage": "disk", "utc": "2026-11-09T02:04:20.873899+00:00", "charged_seconds": 430.8739089999999, "remaining_seconds": 13969.126089, "where": "before_validation_batch0", "free_bytes": 40837120000}
+{"stage": "before_child", "utc": "2026-11-09T02:04:20.888216+00:00", "charged_seconds": 430.8883100000003, "remaining_seconds": 13969.11168, "tag": "validation_batch1", "cap": 120}
+{"stage": "disk", "utc": "2026-11-09T02:04:20.889160+00:00", "charged_seconds": 430.8891710000007, "remaining_seconds": 13969.110827, "where": "before_validation_batch1", "free_bytes": 40837120000}
+{"stage": "child_sealed", "utc": "2026-11-09T02:04:35.756446+00:00", "charged_seconds": 445.7564880000009, "remaining_seconds": 13954.243502, "tag": "validation_batch0", "status": "PASS", "seconds": 14.838995292026084}
+{"stage": "child_sealed", "utc": "2026-11-09T02:04:35.778391+00:00", "charged_seconds": 445.7784279999996, "remaining_seconds": 13954.221561, "tag": "validation_batch1", "status": "PASS", "seconds": 14.85570870898664}
+{"stage": "stage1_validation_complete", "utc": "2026-11-09T02:04:35.945161+00:00", "charged_seconds": 445.9452020000008, "remaining_seconds": 13954.054782, "checks": 2800}

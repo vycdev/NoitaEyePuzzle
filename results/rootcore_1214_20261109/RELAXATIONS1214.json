@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 0,
+      "name": "FULL",
+      "rule": "Exact frozen unary/Hall/body-offset root; stop immediately before exact() and chronological dfs."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 1,
+      "name": "DROP_FIRST49",
+      "rule": "Omit all t<49 unary intersections."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 2,
+      "name": "DROP_POST49",
+      "rule": "Omit all t>=49 unary intersections."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 3,
+      "name": "FREE_POST49_CHART",
+      "rule": "Replace the fixed post49 body-chart permutation by union over every possible permutation at each cell; image ALL83. This is a sound overrelaxation of only the fixed-chart lock; shared unknown-chart coupling is forgotten."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 4,
+      "name": "FREE_PRE49_PHASE",
+      "rule": "Union every phase j in0..P-1 at pre49 cells; keep source image and chart."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 5,
+      "name": "FREE_POST49_PHASE",
+      "rule": "Union every phase j in0..P-1 at post49 cells; keep source image and chart."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 6,
+      "name": "DROP_HALL",
+      "rule": "Retain shared glyph domains but omit all injective naming Hall checks."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 7,
+      "name": "INDEPENDENT_BODY_NAMES",
+      "rule": "Separate the nine bijective body naming variables; retain every cell/offset constraint."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 8,
+      "name": "FREE_A27_IMAGE",
+      "rule": "Replace the restricted27-site image by ALL83 before rank/chart maps; no A30 model or decode."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 9,
+      "name": "FREE_AF_IMAGE",
+      "rule": "Forget AF source-image membership and cardinality coupling using ALL83; same relaxed root as mode8, a different semantic lock."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 10,
+      "name": "WIDEN_BODY_OFFSETS",
+      "rule": "Union every body offset0..P-1, retaining common offsets per body."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 11,
+      "name": "WIDEN_DETENT_MENU",
+      "rule": "Widen root detent0..2 to every residue0..P-1; retain chart/source."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 12,
+      "name": "INDEPENDENT_OCCURRENCE_NAMES",
+      "rule": "Separate each occurrence naming variable; every nonempty cell image survives."
+    },
+    {
+      "chronological_search": false,
+      "legal_set": "superset",
+      "mode": 13,
+      "name": "FREE_INITIAL_BOS",
+      "rule": "At the very first cell widen fixed BOS phase0 to0..2; later carry-root domains already include all incoming detents."
+    }
+  ],
+  "inactive_or_input": [
+    {
+      "name": "S2_TIES",
+      "reason": "Only prepareTies/exact/propagate/dfs; no root evaluation."
+    },
+    {
+      "name": "REUSABLE_TAU_IDENTITY",
+      "reason": "Root already unions every detent independently; reusability begins in propagate/dfs."
+    },
+    {
+      "name": "CARRY_BODY_BOUNDARIES",
+      "reason": "Carry already gives all0..2 incoming detents after body0; widening predecessor framing has no further root effect. Dropping carry by replacing with reset would shrink these masks and is not a relaxation."
+    },
+    {
+      "name": "SOURCE_AND_FIELD_MENUS",
+      "reason": "u=all82nonzero field multipliers, e=all40units modulo82, c=all83residues are already complete legal AF menus. Widening to arbitrary images is mode9; individual menu removals would shrink, not relax."
+    },
+    {
+      "name": "PERIOD_RANK_MENUS",
+      "reason": "Explicit finite model membership; widened diagnostic menus are separate calls: periods1..24 and ranks0..15, while all original tuples remain."
+    },
+    {
+      "name": "FRAMING_SPLIT49_ALIGN_LENGTHS",
+      "reason": "Cell coordinates and nine public body lengths are inputs. Dropping first49/post49 groups or widening post phases audits their root contributions; arbitrary reframing is not one-lock removal and is not claimed."
+    }
+  ],
+  "root_source": {
+    "bytes": 12835,
+    "path": "scripts/sk1205_host.cpp",
+    "sha256": "4e57a8730b9488efa58798862acde0096a4d032a30d0ebeed432e49f5c6fa70d"
+  },
+  "scalar_model": {
+    "bytes": 2247,
+    "path": "scripts/sk1205_model.py",
+    "sha256": "715bca561591b62704ac5e28cc4f58efd8b4d143d6b2286a5c9a62dc1b7c4340"
+  },
+  "selection_rule": "Minimum declared component count, prefer specific fixed post49 chart over dropping all post49 constraints or forgetting alphabet/names; root survival used only as disclosed design selection, never evidence of a complete cipher."
+}
