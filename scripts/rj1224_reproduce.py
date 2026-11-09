@@ -7,6 +7,8 @@ Public cached book bytes are optional; missing caches are fetched and must
 match their frozen hashes. This does not rerun a solver or regrade a case.
 """
 from rj1224_common import *
+from rj1224_writes import install
+install(globals())
 import argparse
 import html
 import urllib.request

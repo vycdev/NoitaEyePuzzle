@@ -1,0 +1,7 @@
+|ID|Tier|Idea and new constraint|Result and scope|
+|---|---|---|---|
+|1224-RELABEL-LAW / new2158|1|Exact TC/K0 segment-word conjugacy and full copied-state closure, using all 18whole-window clauses.|200fresh100 EN / 100 FIplants,0violations;106600copy-state/10000segment checks. Eye/8parents/plants each50informative segments and263cycles. Eye andall 8 parents have133violating cycles; direct10/11bijection contradiction rejects all 18literal-source framing for any letter-only right action, notTC/K0in general. [Report](../RELABELJOIN_20261109.md)|
+|1224-JOINT-DECODER|1|1168 exact baseline plus hidden-naming glyph-state/segment transport fork.|12 literal sets ×2 arms, full EN/FI1027/1027, faults/initial contrasts PASS; additional interacting-window replay in report. A: 1 attempted, 1 capped, 3 unrun; B: 4 attempted, 4 capped, 0 unrun; recoveries A/B=0/0. POWERED=False; gate unrun,0 Eye R calls, no readable Eye text. Caps UNKNOWN; exact per-call times in report.|
+|1224-TAIL|1|m=8/12/16/20/24, S2c monotonicity, closure-only, one-letter-gap identity.|200finite-mplants/106600checks and200one-letterplants,0law violations;40S2cpositive plants. Same universal source obstruction; no new Eye fit, gate, request or submission.|
+
+No readable Eye text appeared; the new joint constraints expose an exact contradiction when all 18ciphertext isomorphs are interpreted as literal copied plaintext under TC/K0. Synthetic decoder controls pass, but the frozen unknown-key pilot does not establish a recovery gate; the report distinguishes caps and deadline-unrun calls.

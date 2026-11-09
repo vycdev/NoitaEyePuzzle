@@ -6,6 +6,8 @@ No frozen solver, cohort, budget, selection or pilot grade is changed.
 """
 from rj1224_controls import literal,signature,cspec
 from rj1224_solver import *
+from rj1224_writes import install
+install(globals())
 import rj1224_solver as adapter
 def verification_run(cmd,label,cap):
     # Closeout verification uses the hard deadline, rather than the numerical

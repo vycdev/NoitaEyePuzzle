@@ -1,0 +1,49 @@
+{
+  "engine": "joint",
+  "input": {
+    "bytes": 3061,
+    "path": "generated/rj1224/inputs/cycle_replay0_joint.json",
+    "sha256": "8a34d1c574655b6b025122e64787b643f1f1f5dfc831528cbd781248e2a69ef6"
+  },
+  "keys": 8,
+  "output": {
+    "bytes": 4752,
+    "path": "generated/rj1224/outputs/cycle_replay0_joint.json",
+    "sha256": "b9dce9f8c2ad750aca0cc7b3c00533e1745af8c6064926ca5f7ef35ba4a227db"
+  },
+  "progress": {
+    "Knuth_samples": [],
+    "action_domain_sizes": [
+      1,
+      24
+    ],
+    "candidate_filters": 206,
+    "elapsed_seconds": 0.001809708,
+    "failures": 15,
+    "horizon_scope": "Maximum physically replayed prefix under a search branch; not a certified full-packet solution or entailed root prefix.",
+    "instantiated_prefix_horizon_per_body": [
+      0,
+      0
+    ],
+    "maximum_search_depth": 6,
+    "nodes": 40,
+    "nodes_per_second": 22124.407757259847,
+    "nogoods": 32,
+    "peak_rss_bytes": 2129920,
+    "phase": "finished",
+    "propagation_checks": 88
+  },
+  "resource": {
+    "code": 0,
+    "log": {
+      "bytes": 31,
+      "path": "generated/rj1224/outputs/cycle_replay0_joint.log",
+      "sha256": "6757aa38801e1316c65b44deee47a28c5aec621fa9a54ee848d0da01496029ad"
+    },
+    "reason": "EXIT",
+    "seconds": 0.2666864580241963
+  },
+  "seconds": 0.002105625,
+  "status": "SAT",
+  "tag": "cycle_replay0_joint"
+}
