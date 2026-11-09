@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1214 -->
+## Daily summary — November 9, 2026, step 1214
+
+We found several early rules whose removal lets the real messages and all eight comparison samples pass.
+All six changes to the later chart failed a fresh opening-pattern check, because they leave the first part of each message unchanged.
+All six implementations correctly decoded practice messages when given their keys and accepted their legal comparison packets.
+No new recovery gate or real-message decode ran, and no readable Eye text appeared.
+The next task is to bound how few opening matches this rule can produce on new practice texts before changing later charts again.
+<!-- END_DAILY_STEP1214 -->
+
 <!-- BEGIN_DAILY_STEP1212 -->
 ## Daily summary — November 9, 2026, step 1212
 
@@ -27187,3 +27197,36 @@ Report: [MARATHON107](../MARATHON107_20261108.md). Compact receipts: results/mar
 | 1 | 1210 | Clean-room M1-3 re-proof |X controls12 reduced/6cross49,3full/3081cells,3UNSATfaults,12mutants,reflectionPASS; EN R CAPPED1800.06s; FI+4parentsNOT_RUN_TIME; EyeNOT_ADMITTED0s, no actual bytes; CNF12reducedPASS; base parameterization4full/4108cells; X supplied-affine unknown offsets/names/tau4/4exact; no new exclusion|results/m1red_1210_20261108/CONTROLS1210.json; PILOT1210.json; EYE1210.json; TAIL1210.json; PROJECTION1210.json; OFFSET_PROBE1210.json; FINISH1210.json|
 
 The finished job independently regrades as three4/4gates and marginal KEYROW12 at3/4, and the one-worker BASEPRE follow-up is accepted with BEATTY17 Eye and four parents UNSAT. The new inverse-glyph engine passes its finite and full-key controls but lacks frozen R power, so Eye re-proof stays unadmitted while synthetic fixed-component recovery exposes the full-menu search bottleneck.
+
+
+# Step 1213 pending Tier 1 rows
+
+We split the suffix host into eleven necessary-filter relaxations and selected a one-change necessary projection after all 200 fresh host plants survived every variant; no Eye-specific contrast was established. Eight public one-switch laws went through fresh synthetic admission and the completed pilots, gates and frozen comparisons below; no readable Eye text appeared.
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1213-SUBLOCK|Split chart/alignment/detent/image locks; 200 host plants and exposed sealed Eye + 8 parents.|UNCLEAR / NECESSARY_SURVIVAL; DETENT_CHANGES_1; EYE_CONTRAST=False; [report](../CHARTSPLIT_20261109.md) records counts and censoring.|
+|1213-COPY_ENTRY_STEP|Public one-switch suffix detent, unchanged A27/AF host; joint 152/151 of 200.|Eligible; budget not retained; UNCLEAR / NOT_RUN; gate=NOT_RUN; Eye=NOT_RUN; no readable Eye text.|
+|1213-SEVEN_AFTER_ENTRY|Public one-switch suffix detent, unchanged A27/AF host; joint 151/150 of 200.|Eligible; budget not retained; UNCLEAR / NOT_RUN; gate=NOT_RUN; Eye=NOT_RUN; no readable Eye text.|
+|1213-OPEN_COUNT_ENTRY|Public one-switch suffix detent, unchanged A27/AF host; joint 152/154 of 200.|Eligible; budget not retained; UNCLEAR / NOT_RUN; gate=NOT_RUN; Eye=NOT_RUN; no readable Eye text.|
+|1213-OPEN_COMPLEMENT_ENTRY|Public one-switch suffix detent, unchanged A27/AF host; joint 154/147 of 200.|Eligible; budget not retained; UNCLEAR / NOT_RUN; gate=NOT_RUN; Eye=NOT_RUN; no readable Eye text.|
+|1213-PERIOD_RESIDUE_ENTRY|Public one-switch suffix detent, unchanged A27/AF host; joint 155/156 of 200.|Admitted; NOTHING / EXACT_FROZEN_FAMILY_UNSAT; gate=PASS; Eye=UNSAT; no readable Eye text.|
+|1213-OPEN_PARITY_ENTRY|Public one-switch suffix detent, unchanged A27/AF host; joint 153/155 of 200.|Admitted; NOTHING / EXACT_FROZEN_FAMILY_UNSAT; gate=PASS; Eye=UNSAT; no readable Eye text.|
+|1213-OPEN_TRIANGULAR_ENTRY|Public one-switch suffix detent, unchanged A27/AF host; joint 149/150 of 200.|Eligible; budget not retained; UNCLEAR / NOT_RUN; gate=NOT_RUN; Eye=NOT_RUN; no readable Eye text.|
+|1213-OPEN_SQUARE_ENTRY|Public one-switch suffix detent, unchanged A27/AF host; joint 153/148 of 200.|Eligible; budget not retained; UNCLEAR / NOT_RUN; gate=NOT_RUN; Eye=NOT_RUN; no readable Eye text.|
+
+Necessary-filter survival is not legal recovery. Complete UNSAT is a family-only exclusion; partial counts and caps remain UNKNOWN.
+
+NEXT: Build a globally coupled one-change detent-path filter with batched AF evaluation across the sealed Eye-parent cohort.
+
+
+JOBCONTRAST1215 is in progress: frozen BEATTY17 root localization and design-legal synthetic contrasts; read-only BASEPRE publication watch. No Eye ciphertext bytes opened or new Eye fits performed.
+
+
+<!-- BEGIN_ROWS_STEP1214 -->
+|Step|Tier|Hypothesis|Test|Result|Evidence|
+|---|---|---|---|---|---|
+|1214 ROOTCORE|1|One early host constraint explains the frozen CARRY rejection.|Fourteen sound root versions;200fresh plants; Eye plus8parents; no chronological search.|UNCLEAR — HOST_CORE_FOUND; selected FREE_POST49_CHART; EYE_CONTRAST=False; caps UNKNOWN.|[Report](ROOTCORE_20261109.md), [root core](../results/rootcore_1214_20261109/ROOTCORE1214.json).|
+|1214 chart replacements|1|Replacing only the fixed suffix chart can yield a powered puzzle decoder and useful legal contrasts.|Six zero-extra-bit body charts, universal separation witnesses, fresh joint admission, supplied-key and wrong-skeleton controls,1800s pilot/gates.|NOTHING — eligible []; retained []; gates [{'name': 'GATE1214_BODY_ODD_POWER', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_BODY_SCALE', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_BODY_SCALE_POWER', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_BODY_SQUARE_SCALE', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_BODY_CENTERED_INVERSE', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}, {'name': 'GATE1214_COMMON_ID', 'status': 'NOT_RUN_ADMISSION_FAILED', 'successes': 0}]; Eye []; no broad exclusion.|[Admission](../results/rootcore_1214_20261109/ADMISSION1214.json), [report](ROOTCORE_20261109.md).|
+|1214 historical map upkeep|1|Exact host scopes prevent overreading prior puzzle rejections.|Fold pending rows byte for byte and add CORE1211, suffix exclusion1211, two warp Eye verdicts and CARRY1212.|Parents UNSAT too, little Eye-specific contrast; no new experiment or SIGNAL from map entries.|[Fold receipt](../results/rootcore_1214_20261109/LEDGER_FOLD1214.json).|
+<!-- END_ROWS_STEP1214 -->
