@@ -2,6 +2,18 @@
 from m110_1228_tail_models import *
 import numpy as np
 from m110_1228_readability import features
+import ctypes as C
+import m110_1228_tail_models as TM
+import m110_1228_fast as NF
+REFERENCE_KEYROOT=keyroot
+@lru_cache(maxsize=1600)
+def native_maps(index,name,k):
+    return (C.c_int*(1027*83))(*(a for b,n in enumerate(L) for t in range(n) for a in tail_cellmap(name,k,b,t)[0]))
+NF.allmaps=native_maps
+def keyroot(d,key,ct,source_ties=True):
+    assert source_ties;return NF.native_keyroot(d,key,ct)
+TM.keyroot=keyroot
+defs(ROOT/'scripts/m110_1228_root.py',{'root'},globals())
 NAMS=NAMES;F=FORKS;E=EDGES
 CELLS=np.asarray(eligible(9,F,E));AA,BB,TT,DD=CELLS.T
 AD=read(ROOT/'results/marathon108_1216_20261109/ADMISSION_FREEZE1216.json');TARGET=np.asarray(AD['targets']);ORDER=AD['features']
@@ -32,7 +44,7 @@ def freeze_all():
     setup();clock('stage5_freeze');pushed('EYE_CONTRAST1228')
     roots=read(R/'EYE_CONTRAST1228.json');unretained=[x['name'] for x in roots['rows'] if x['admitted'] and x['route']!='c' and x['name'] not in roots['retained']]
     dump('TAIL_FREEZE1228',dict(utc=utc(),unretained=unretained,legality_cap=1800,legality_parents=2,
-        model=pin(ROOT/'scripts/m110_1228_tail_models.py'),runner=pin(Path(__file__)),solver=pin(ROOT/'scripts/m110_1228_solver.py'),
+        model=pin(ROOT/'scripts/m110_1228_tail_models.py'),runner=pin(Path(__file__)),solver=pin(ROOT/'scripts/m110_1228_solver.py'),native=pin(ROOT/'scripts/m110_1228_root_native.cpp'),native_adapter=pin(ROOT/'scripts/m110_1228_fast.py'),
         proposal_order='Cycle FIELD,BEATTY,ROW_STITCH,END_DISTANCE,LENGTH_REMAINDER,ROW_TURN;parameter=1+floor(index/6). No tuning from Eye scores.',
         source_seeds='1228500000+1000*index+[0..199EN,200..399FI,400..599root,600..602pilot,700..707gate,800..863count]. Keys have disjoint string-seed namespaces.',
         each_round='Push proposal before plants/Eye. Count64,admit200EN+200FI,unaryF,60s joint physical witness,200positive roots,then disclosed Eye+8parent roots. Failed admission cannot reach recovery. At most3retained overall per new cohort; one design per mini-round.',
@@ -65,6 +77,8 @@ def round_one(i,packets,signatures):
         if j%20==0:clock('tail_root_positive:'+d['name']);disk('tail_root_positive')
         lang=('EN','FI')[j%2];pt,_=legal_source(d,lang,base+400+j,iid=True);k,ss=draw(f'1228tailkey:{i}:root:{j}',d);ct=encode(d,k,ss,pt)
         rr,dom=keyroot(d,k,ct);inverse={g:z for z,g in enumerate(ss)}
+        if j<2:
+            ref,rd=REFERENCE_KEYROOT(d,k,ct);assert ref['status']==rr['status'] and rd==dom
         assert rr['status']=='SURVIVES' and all((dom[g]>>inverse[g])&1 for g in dom)
         unknown=root(d,ct);assert unknown['status']=='SURVIVES';ctr.append(dict(case=j,unknown=unknown['status'],true_inverse_preserved=True))
     p=G/f'outputs/tail_{i:03d}_root_controls.json';write(p,ctr);rs=[]
@@ -96,7 +110,7 @@ def main():
     for i in range(100):
         left=(TAIL_END-dt.datetime.now(dt.timezone.utc)).total_seconds()
         if left<220:break
-        tail_cellmap.cache_clear();rec=round_one(i,packets,signatures);rows.append(rec)
+        tail_cellmap.cache_clear();native_maps.cache_clear();rec=round_one(i,packets,signatures);rows.append(rec)
         dump('TAIL_PROGRESS1228',dict(utc=utc(),rows=[dict(name=x['name'],admitted=x.get('admitted'),Eye=x.get('Eye'),duplicate_of=x.get('duplicate_of'),stage4=x.get('stage4')) for x in rows]))
         if rec.get('admitted') and rec.get('Eye')!='REJECTS':
             # Recovery is a separate prospective stage; never silently start it

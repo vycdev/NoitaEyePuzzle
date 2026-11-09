@@ -16,6 +16,7 @@ def proposal(i):
            repair='Relaxes the over-specific field/clock premise behind EMPTY_INVERSE_NAME, while retaining fullS3source equalities and every physical admission check. No source cell or isomorph window is released.',
            nearest='1228 '+('FIELD_LATCH' if family=='FIELD' else 'LENGTH_EUCLID' if family in ('BEATTY','LENGTH_REMAINDER') else 'TAIL_PALINDROME' if family=='END_DISTANCE' else 'ROW_SEAM'),
            parameter_scope='Deterministic ordered public recipe extension, not a fitted key. Each variant has its own prospective freeze, fresh plants and root cohort.')
+    d['kind']=d['name'] # unique cache namespace, not a new state/key parameter
     MODELS[d['name']]=d
     return d
 def boundaries(d,b):
