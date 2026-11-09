@@ -1,0 +1,18 @@
+{
+  "deletions": [],
+  "final_free_bytes": 11714560000,
+  "initial_df_units": "1024-byte blocks",
+  "initial_free_bytes": 61849600000,
+  "large_file_audit_completed": false,
+  "protected_exceptions": "File walk pruned scratch and1230/1231 result directories; du examined aggregate allocation metadata only under the requested size audit.",
+  "reason": "Two read-only traversals did not finish within the10minute audit ceiling; both own tool sessions interrupted and reaped. No completed size rows or final file list were emitted. No cause is inferred.",
+  "scope": [
+    "~/code/* clone allocated sizes",
+    "~/eyeloop allocated size",
+    "files >200MiB modified in preceding3h under ~/code,~/eyeloop,$TMPDIR; no content reads"
+  ],
+  "size_audit_completed_rows": 0,
+  "start_utc": "2026-11-09T16:40:10Z",
+  "status": "AUDIT_TIME_CAP",
+  "stop_utc": "2026-11-09T16:50:12Z"
+}
