@@ -78,14 +78,14 @@ def main():
  if any(x['status']=='SAT' for x in eye_sat):next_task='Independently audit the returned legal Eye text and its complete re-encryption witness without a new Eye fit.'
  lines += ['NEXT: '+next_task]
  (ROOT/'notes/MARATHON108_20261109.md').write_text('\n'.join(lines)+'\n')
- pending=[f'Marathon108 froze 16 complete encoders from eight unused perspectives, including eight new designs and eight extensions, qualified {len(ads["admitted"])} hosts, and retained {len(rr["retained"])} for recovery pilots. '+('Every returned legal Eye text is printed verbatim in the report.' if eye_sat else 'All six models failed their exact Eye legality checks, and no readable Eye text appeared.'),'', '|Tier|Idea / hypothesis|Test and key numbers|Disposition|','|---|---|---|---|']
+ pending=[f'Marathon108 froze 16 complete encoders from eight unused perspectives, including eight new designs and eight extensions, qualified {len(ads["admitted"])} hosts, and retained {len(rr["retained"])} for recovery pilots. '+('Every returned legal Eye text is printed verbatim in the report.' if eye_sat else 'None of the six admitted encoders could reproduce the Eye packet under its frozen rules, and no readable Eye text appeared.'),'', '|Tier|Idea / hypothesis|Test and key numbers|Disposition|','|---|---|---|---|']
  for d in hosts:
   a=ad[d['name']];r=roots.get(d['name']);p=next((p for p in pil['rows'] if p['name']==d['name']),None);actual_rows=[c for c in calls if c['tag']=='Eye_'+d['name']]
   verdict='PROFILE_FAIL' if not a['admitted'] else 'ROOT_'+r['Eye'];verdict+=';POWERED='+str(p['POWERED']) if p else '';verdict+=';Eye='+actual_rows[0]['status'] if actual_rows else ''
   category='NOTHING' if not a['admitted'] or (r and r['Eye']=='REJECTS') or (actual_rows and actual_rows[0]['status']=='UNSAT') else 'UNCLEAR'
   pending.append(f'|1|1216/{d["name"]}/{d["credit"]}: this complete image/state host admits a legal full Eye text|4nominal mechanical bits+83!names;200EN+200FI; joint{a["languages"]["EN"]["joint_pass"]}/{a["languages"]["FI"]["joint_pass"]}; '+('200/200root controls;parents'+str(r['parent_counts']) if r else 'no Eye import after failed admission')+f'|{category}: {verdict}. [Report](../MARATHON108_20261109.md)|')
  pending += ['', 'NEXT: '+next_task]
- (ROOT/'notes/pending/step1216_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+ pending_path=ROOT/'notes/pending/step1216_IDEAS_ROWS.md';pending_path.parent.mkdir(parents=True,exist_ok=True);pending_path.write_text('\n'.join(pending)+'\n')
  # Task-only staged checks; no research-map builder or shared-ledger writes.
  checkpoint('closeout complete report pending Tier1 rows preservation and artifact manifest',record=False)
  print('FINAL_COMMIT',subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),flush=True)
