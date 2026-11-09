@@ -1,0 +1,76 @@
+{
+  "baseline": "1168 exact native with literal source equality propagation added; old origin representation",
+  "fairness": "Representation and propagation both change; pilot speed differences cannot be attributed to one cut in isolation.",
+  "joint": "Same TC2 legal keys/source prior, glyph-valued states plus copied-word and same-body segment transports; no naming/crib supplies",
+  "rows": [
+    {
+      "binary": {
+        "bytes": 298040,
+        "path": "generated/rj1224/baseline",
+        "sha256": "441fdc6b39011f6a290ef68452900bcff97d840c30a2fbdc60532f6590c2616f"
+      },
+      "command": [
+        "clang++",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rj1224/include",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/rj1224_baseline.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rj1224/baseline"
+      ],
+      "name": "baseline",
+      "result": {
+        "code": 0,
+        "log": {
+          "bytes": 0,
+          "path": "generated/rj1224/outputs/build_baseline.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "reason": "EXIT",
+        "seconds": 10.971989208017476
+      },
+      "source": {
+        "bytes": 18387,
+        "path": "scripts/rj1224_baseline.cpp",
+        "sha256": "5030f02c2d39364a8f843ca279cf0b24490a34fc2f2a8a4f838246ff94964352"
+      }
+    },
+    {
+      "binary": {
+        "bytes": 297000,
+        "path": "generated/rj1224/joint",
+        "sha256": "29f2ddac06285d389982d8a5dea7bea07ebdc50e37af29cd6d6e4ab28e3b70f5"
+      },
+      "command": [
+        "clang++",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rj1224/include",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/rj1224_joint.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rj1224/joint"
+      ],
+      "name": "joint",
+      "result": {
+        "code": 0,
+        "log": {
+          "bytes": 0,
+          "path": "generated/rj1224/outputs/build_joint.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "reason": "EXIT",
+        "seconds": 10.677638459019363
+      },
+      "source": {
+        "bytes": 18259,
+        "path": "scripts/rj1224_joint.cpp",
+        "sha256": "92265ddd18700f1182b99c3c89456512d9eab8e7a94f1386d7a56d203deb1aca"
+      }
+    }
+  ],
+  "utc": "2026-11-09T09:59:27.496326+00:00"
+}

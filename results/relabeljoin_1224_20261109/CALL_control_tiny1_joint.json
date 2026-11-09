@@ -1,0 +1,49 @@
+{
+  "engine": "joint",
+  "input": {
+    "bytes": 838,
+    "path": "generated/rj1224/inputs/control_tiny1_joint.json",
+    "sha256": "8f8926e6c5fea4e8190d8d9c6dbc107fb0a02eca3f9fc893634c3ba7785bcc66"
+  },
+  "keys": 5,
+  "output": {
+    "bytes": 3108,
+    "path": "generated/rj1224/outputs/control_tiny1_joint.json",
+    "sha256": "98478b7d37483cfcf4f3162d6cd55e1bedf9c299b912e9ece4d2d7c2c81880a6"
+  },
+  "progress": {
+    "Knuth_samples": [],
+    "action_domain_sizes": [
+      1,
+      24
+    ],
+    "candidate_filters": 83,
+    "elapsed_seconds": 0.001214209,
+    "failures": 3,
+    "horizon_scope": "Maximum physically replayed prefix under a search branch; not a certified full-packet solution or entailed root prefix.",
+    "instantiated_prefix_horizon_per_body": [
+      0,
+      0
+    ],
+    "maximum_search_depth": 4,
+    "nodes": 15,
+    "nodes_per_second": 12374.961328245849,
+    "nogoods": 10,
+    "peak_rss_bytes": 2048000,
+    "phase": "finished",
+    "propagation_checks": 48
+  },
+  "resource": {
+    "code": 0,
+    "log": {
+      "bytes": 31,
+      "path": "generated/rj1224/outputs/control_tiny1_joint.log",
+      "sha256": "77a1ce5b54049ab1bf05b86fdf1b4ac4d440339a17623efd4b5eab05191e97df"
+    },
+    "reason": "EXIT",
+    "seconds": 0.693208875018172
+  },
+  "seconds": 0.001491292,
+  "status": "SAT",
+  "tag": "control_tiny1_joint"
+}
