@@ -1,0 +1,566 @@
+{
+  "code": {
+    "bytes": 6915,
+    "path": "scripts/tk1231_fastclosure.py",
+    "sha256": "6a5c0658bc14229fa1347aac4be7c88b2da4dcf0d8682d092581029559749efc"
+  },
+  "oracle": [
+    {
+      "case": 0,
+      "minimum": 3,
+      "seconds": 0.017694958951324224
+    },
+    {
+      "case": 1,
+      "minimum": 1,
+      "seconds": 0.0028659580275416374
+    },
+    {
+      "case": 2,
+      "minimum": 2,
+      "seconds": 0.008445959072560072
+    },
+    {
+      "case": 3,
+      "minimum": 2,
+      "seconds": 0.011332790949381888
+    },
+    {
+      "case": 4,
+      "minimum": 2,
+      "seconds": 0.005165666923858225
+    },
+    {
+      "case": 5,
+      "minimum": 1,
+      "seconds": 0.003303874982520938
+    },
+    {
+      "case": 6,
+      "minimum": 2,
+      "seconds": 0.006121583050116897
+    },
+    {
+      "case": 7,
+      "minimum": 1,
+      "seconds": 0.003004999947734177
+    },
+    {
+      "case": 8,
+      "minimum": 0,
+      "seconds": 0.0016963330563157797
+    },
+    {
+      "case": 9,
+      "minimum": 1,
+      "seconds": 0.0029313749400898814
+    },
+    {
+      "case": 10,
+      "minimum": 2,
+      "seconds": 0.00657862494699657
+    },
+    {
+      "case": 11,
+      "minimum": 1,
+      "seconds": 0.0028990829596295953
+    },
+    {
+      "case": 12,
+      "minimum": 2,
+      "seconds": 0.006491875043138862
+    },
+    {
+      "case": 13,
+      "minimum": 2,
+      "seconds": 0.004976041964255273
+    },
+    {
+      "case": 14,
+      "minimum": 1,
+      "seconds": 0.002731582964770496
+    },
+    {
+      "case": 15,
+      "minimum": 2,
+      "seconds": 0.004423958016559482
+    },
+    {
+      "case": 16,
+      "minimum": 1,
+      "seconds": 0.003039791015908122
+    },
+    {
+      "case": 17,
+      "minimum": 1,
+      "seconds": 0.004200082970783114
+    },
+    {
+      "case": 18,
+      "minimum": 2,
+      "seconds": 0.0047028749249875546
+    },
+    {
+      "case": 19,
+      "minimum": 2,
+      "seconds": 0.00543058302719146
+    },
+    {
+      "case": 20,
+      "minimum": 2,
+      "seconds": 0.004909917013719678
+    },
+    {
+      "case": 21,
+      "minimum": 1,
+      "seconds": 0.0036990420194342732
+    },
+    {
+      "case": 22,
+      "minimum": 1,
+      "seconds": 0.002747250022366643
+    },
+    {
+      "case": 23,
+      "minimum": 1,
+      "seconds": 0.0026719170855358243
+    },
+    {
+      "case": 24,
+      "minimum": 1,
+      "seconds": 0.0031081249471753836
+    },
+    {
+      "case": 25,
+      "minimum": 1,
+      "seconds": 0.002639041980728507
+    },
+    {
+      "case": 26,
+      "minimum": 2,
+      "seconds": 0.0037767919711768627
+    },
+    {
+      "case": 27,
+      "minimum": 2,
+      "seconds": 0.006554999970830977
+    },
+    {
+      "case": 28,
+      "minimum": 1,
+      "seconds": 0.0027840420370921493
+    },
+    {
+      "case": 29,
+      "minimum": 2,
+      "seconds": 0.003437999985180795
+    }
+  ],
+  "oracle_cases": 30,
+  "proof": "Equal letter u gives the observed partial map at chartu. Forward lifting to chartt requires exactly actionsu..t-1; backward lifting uses actionst..u-1 plus the equal observed letteru. Support is therefore[min(t,u),max(t,u+1)). Same equations and release semantics as the frozen solver; only necessary cut supports shrink. No original pilot regrading, no Eye or parent.",
+  "replay": [
+    {
+      "minimum": 0,
+      "seconds": 0.24504162499215454,
+      "tag": "prior_P_S3_EN_0_0"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.30019833298865706,
+      "tag": "prior_P_S3_EN_0_1"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2624444169923663,
+      "tag": "prior_P_S3_EN_0_2"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2606625420739874,
+      "tag": "prior_P_S3_EN_0_3"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2632953330175951,
+      "tag": "prior_P_S3_EN_0_4"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.32723637495655566,
+      "tag": "prior_P_S3_EN_0_5"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.29863637511152774,
+      "tag": "prior_P_S3_EN_0_6"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2953287080163136,
+      "tag": "prior_P_S3_EN_0_7"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.366284666932188,
+      "tag": "prior_P_S3_EN_0_8"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.27038854197598994,
+      "tag": "prior_P_S3_EN_0_9"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5652490829816088,
+      "tag": "prior_P_S3_EN_1_0"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5137876250082627,
+      "tag": "prior_P_S3_EN_1_1"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5506599579239264,
+      "tag": "prior_P_S3_EN_1_2"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.2650366669986397,
+      "tag": "prior_P_S3_EN_1_3"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5817650830140337,
+      "tag": "prior_P_S3_EN_1_4"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5026983340503648,
+      "tag": "prior_P_S3_EN_1_5"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5489299999317154,
+      "tag": "prior_P_S3_EN_1_6"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.3144780829316005,
+      "tag": "prior_P_S3_EN_1_7"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5036362500395626,
+      "tag": "prior_P_S3_EN_1_8"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5510435840114951,
+      "tag": "prior_P_S3_EN_1_9"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2617988749407232,
+      "tag": "prior_P_S3_FI_0_0"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.30869120801799,
+      "tag": "prior_P_S3_FI_0_1"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2788233340252191,
+      "tag": "prior_P_S3_FI_0_2"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.25939808296971023,
+      "tag": "prior_P_S3_FI_0_3"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.26033179101068527,
+      "tag": "prior_P_S3_FI_0_4"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.3000447500962764,
+      "tag": "prior_P_S3_FI_0_5"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.25656216708011925,
+      "tag": "prior_P_S3_FI_0_6"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.30648224998731166,
+      "tag": "prior_P_S3_FI_0_7"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.25919249991420656,
+      "tag": "prior_P_S3_FI_0_8"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2508764999220148,
+      "tag": "prior_P_S3_FI_0_9"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.562845875043422,
+      "tag": "prior_P_S3_FI_1_0"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.4824110410409048,
+      "tag": "prior_P_S3_FI_1_1"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.275781667092815,
+      "tag": "prior_P_S3_FI_1_2"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.47607283294200897,
+      "tag": "prior_P_S3_FI_1_3"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.48244616598822176,
+      "tag": "prior_P_S3_FI_1_4"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.4687257499899715,
+      "tag": "prior_P_S3_FI_1_5"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.2215399589622393,
+      "tag": "prior_P_S3_FI_1_6"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.2434757500886917,
+      "tag": "prior_P_S3_FI_1_7"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.48739583301357925,
+      "tag": "prior_P_S3_FI_1_8"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5269267910625786,
+      "tag": "prior_P_S3_FI_1_9"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.256348832976073,
+      "tag": "prior_P_ALL_EN_0_0"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2567787079606205,
+      "tag": "prior_P_ALL_EN_0_1"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.3022082500392571,
+      "tag": "prior_P_ALL_EN_0_2"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.25628712493926287,
+      "tag": "prior_P_ALL_EN_0_3"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.24467712501063943,
+      "tag": "prior_P_ALL_EN_0_4"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.28249187499750406,
+      "tag": "prior_P_ALL_EN_0_5"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.24029387498740107,
+      "tag": "prior_P_ALL_EN_0_6"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.23496787494514138,
+      "tag": "prior_P_ALL_EN_0_7"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.27684945799410343,
+      "tag": "prior_P_ALL_EN_0_8"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2726569171063602,
+      "tag": "prior_P_ALL_EN_0_9"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.43730624997988343,
+      "tag": "prior_P_ALL_EN_1_0"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.3373583749635145,
+      "tag": "prior_P_ALL_EN_1_1"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5164026250131428,
+      "tag": "prior_P_ALL_EN_1_2"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5472392500378191,
+      "tag": "prior_P_ALL_EN_1_3"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.48933241597842425,
+      "tag": "prior_P_ALL_EN_1_4"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.517113541951403,
+      "tag": "prior_P_ALL_EN_1_5"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.46710500004701316,
+      "tag": "prior_P_ALL_EN_1_6"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.49805075000040233,
+      "tag": "prior_P_ALL_EN_1_7"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.1685455000260845,
+      "tag": "prior_P_ALL_EN_1_8"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5780054170172662,
+      "tag": "prior_P_ALL_EN_1_9"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.22833312500733882,
+      "tag": "prior_P_ALL_FI_0_0"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2812233750009909,
+      "tag": "prior_P_ALL_FI_0_1"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.24758666602429003,
+      "tag": "prior_P_ALL_FI_0_2"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.25051516701932997,
+      "tag": "prior_P_ALL_FI_0_3"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.24089366698171943,
+      "tag": "prior_P_ALL_FI_0_4"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.2989773330045864,
+      "tag": "prior_P_ALL_FI_0_5"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.23574104194995016,
+      "tag": "prior_P_ALL_FI_0_6"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.24274150002747774,
+      "tag": "prior_P_ALL_FI_0_7"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.27534799999557436,
+      "tag": "prior_P_ALL_FI_0_8"
+    },
+    {
+      "minimum": 0,
+      "seconds": 0.24267633305862546,
+      "tag": "prior_P_ALL_FI_0_9"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.3336533339461312,
+      "tag": "prior_P_ALL_FI_1_0"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5425679999170825,
+      "tag": "prior_P_ALL_FI_1_1"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.4645137080224231,
+      "tag": "prior_P_ALL_FI_1_2"
+    },
+    {
+      "minimum": 0,
+      "seconds": 1.229437500005588,
+      "tag": "prior_P_ALL_FI_1_3"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.49184925004374236,
+      "tag": "prior_P_ALL_FI_1_4"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.47454512503463775,
+      "tag": "prior_P_ALL_FI_1_5"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.49990741699002683,
+      "tag": "prior_P_ALL_FI_1_6"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.4570519160479307,
+      "tag": "prior_P_ALL_FI_1_7"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.45455012505408376,
+      "tag": "prior_P_ALL_FI_1_8"
+    },
+    {
+      "minimum": 1,
+      "seconds": 0.5180225420044735,
+      "tag": "prior_P_ALL_FI_1_9"
+    }
+  ],
+  "replayed_cases": 80,
+  "status": "PASS",
+  "utc": "2026-11-09T17:43:44.603291+00:00"
+}
