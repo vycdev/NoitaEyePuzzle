@@ -11,11 +11,13 @@ def continue_strict(d,witness):
  for tag,ct in packets:
   z=root(d,ct,True);z['strict_all_spans']=strict(ct)['strict_all'];write(G/'outputs'/('strict_root_'+tag+'.json'),z);rr.append(dict(packet=tag,status=z['status'],seconds=z['seconds'],strict=z['strict_all_spans']))
  dump('STRICT_ROOT1226',dict(utc=utc(),rows=rr,Eye_contrast=rr[0]['status']=='SURVIVES'and sum(x['status']=='REJECTS'for x in rr[1:])>=6));checkpoint('stage3 strict transport Eye and eight parent roots')
+ if rr[0]['status']=='REJECTS':return
  # The public root filter is necessary only. Its survival is not an R decode.
  for j in range(2):
   if j==0:pt=witness['plaintext'];key=witness['key'];sigma=witness['sigma'];ct=witness['ciphertext']
   else:
-   rng=random.Random(1226003390000);pt=[[rng.randrange(27)for _ in range(n)]for n in L];key,sigma=draw(1226003391000,d);ct=encode(d,key,sigma,pt);assert independent(d,key,sigma,pt)==ct
+   from cg1226_geometry import iid_packet
+   pt=iid_packet(1226003390000);key,sigma=draw(1226003391000,d);ct=encode(d,key,sigma,pt);assert independent(d,key,sigma,pt)==ct
   spec=dict(host=d,ct=ct,keys=[key],sigma=sigma);out=solve(spec,60);assert out['status']=='SAT'and out['plaintext']==pt
  remaining=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
  if remaining<3368:

@@ -10,7 +10,11 @@ def replay():
    from cg1226_strict_transport import encode as enc
   else:enc=encode
   for j,lang in enumerate(freeze['plant_languages']):
-   seed=seed_base+j;book=[x['book']for x in read(R/'SOURCES1226.json')['books']if x['language']==lang][j//2];pt,prov=source_packet(lang,seed,book=book);key,sigma=draw(seed+900000,d);ct=enc(d,key,sigma,pt);tag='gate_'+d['name']+'_'+str(j);answer=read(G/'answers'/(tag+'.json'));assert pt==answer['plaintext']and prov==answer['provenance']and key==answer['key']and sigma==answer['sigma']and ct==answer['ciphertext'];assert matched(ct,seed+50000)['ciphertext']==read(G/'inputs'/(tag+'_null.json'))['ct'];rows.append(dict(tag=tag,plant_replayed=True,null_replayed=True))
+   seed=seed_base+j;book=[x['book']for x in read(R/'SOURCES1226.json')['books']if x['language']==lang][j//2];pt,prov=source_packet(lang,seed,book=book);key,sigma=draw(seed+900000,d);ct=enc(d,key,sigma,pt);tag='gate_'+d['name']+'_'+str(j);answer=read(G/'answers'/(tag+'.json'));assert pt==answer['plaintext']and prov==answer['provenance']and key==answer['key']and sigma==answer['sigma']and ct==answer['ciphertext'];null=matched(ct,seed+50000)['ciphertext'];ip=G/'inputs'/(tag+'_null.json')
+   if ip.exists():assert null==read(ip)['ct']
+   else:
+    seal=read(R/('GATE_INPUT_SEAL1226_'+d['name']+'.json'));expected=next(x['sha256']for x in seal['inputs']if x['tag']==tag+'_null');assert hashlib.sha256(json.dumps(dict(host=d,ct=null),sort_keys=True).encode()).hexdigest()==expected
+   rows.append(dict(tag=tag,plant_replayed=True,null_replayed=True))
  dump('REGENERATION1226',dict(utc=utc(),status='PASS',plant_count=len(rows),rows=rows,Eye_read=False))
 def verify():
  clock('final_audit');p=read(R/'PINS1226.json')

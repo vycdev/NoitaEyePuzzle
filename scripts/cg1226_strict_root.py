@@ -27,6 +27,7 @@ def matching(dom):
   if not aug(g,[False]*83):return None,g
  return {g:x for x,g in enumerate(owner) if g>=0},None
 def keyroot(d,key,ct):
+ if not strict_spans(ct):return dict(status='REJECTS',key=key,constraint='STRICT_PER_SPAN_NONIDENTITY_INPUT_RULE'),{g:FULL for row in ct for g in row}
  dom={g:FULL for row in ct for g in row};i=d['index'];intersections=0
  for b,row in enumerate(ct):
   for t,g in enumerate(row):

@@ -11,16 +11,19 @@ def tail():
  from cg1226_stat import geometry,eligible
  import numpy as np
  remaining=(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()
- if remaining<1680:dump('STRICT1226_DEFERRED',dict(utc=utc(),remaining=remaining,status='DEFERRED_TIME_LIMIT',reason='Full180sstrictprecheck+25mincloseoutcannotfit.'));checkpoint('stage3 strict transport time deferral');return
+ if remaining<2100:dump('STRICT1226_DEFERRED',dict(utc=utc(),remaining=remaining,status='DEFERRED_TIME_LIMIT',reason='Full600sstrictprecheck+25mincloseoutcannotfit.'));checkpoint('stage3 strict transport time deferral');return
  d=designs()[13];d.update(name='SWAP_REGISTER83__V_FREE_STRICT1226',variant='V_FREE',transport_round=1226,added_bits=0,strict_nonidentity=True)
- dump('STRICT_FREEZE1226',dict(utc=utc(),host=d,model=pin(ROOT/'scripts/cg1226_strict_transport.py'),root=pin(ROOT/'scripts/cg1226_strict_root.py'),solver=pin(ROOT/'scripts/cg1226_strict_solver.py'),seed_base=1226003000000,copy_controls=200,physical_witness_cap=60,admission='200EN+200FI same13featuresandmask1223; target in2.5..97.5marginalsand>=10joint+mask/language, literalphysicalwitness chi83<=180,maxcount<=35,83labels,nodoubles. All18spansmustnonliteral inall200controls.',root='Onlyafteradmission: Eye+8pinnedparents at all16orientations, 200supplied/unknownrootcontrols.',pilot='Onlyafteradmission/root: twofreshEN/FIplants+matchednull,1800sequalcap,POWEREDboth>=98%+equivalencewith exactreencryption andnullUNSAT.',gate='OnlyifPOWERED: fourfresh2EN2FIplants+fourmatchednulls; min3600,8*slowerpilot; ownergateunchanged; onefrozenEyeRifPASSandfullcapsfit.',source_law='OriginalS2csegmentedsource, no source rejectionconditioning. Strictnonidentity enforcedbypublicencoderforanyletterandstate.'))
+ dump('STRICT_FREEZE1226',dict(utc=utc(),host=d,model=pin(ROOT/'scripts/cg1226_strict_transport.py'),root=pin(ROOT/'scripts/cg1226_strict_root.py'),solver=pin(ROOT/'scripts/cg1226_strict_solver.py'),seed_base=1226003000000,copy_controls=200,physical_witness_cap=60,public_construction='Greedybipartitematching; ifitblocksafuturebody, deterministicjointCP-SATpublictableconstruction at20s/key,num_workers1,seed1226; no puzzletext. All16tablesdefinedandpinnedbeforedependentinputcalls.',admission='200EN+200FI same13featuresandmask1223; target in2.5..97.5marginalsand>=10joint+mask/language, literalphysicalwitness chi83<=180,maxcount<=35,83labels,nodoubles. All18spansmustnonliteral inall200controls.',root='Onlyafteradmission: Eye+8pinnedparents at all16orientations, 200supplied/unknownrootcontrols. Strictper-spannonidentity is afullpacketinputrule; matchednulls preserveit. Dropcandidatebeforepilot/gate ifEye rootrejects.',pilot='Onlyafteradmission/root: twofreshEN/FIplants+matchednull,1800sequalcap,POWEREDboth>=98%+equivalencewith exactreencryption andnullUNSAT.',gate='OnlyifPOWERED: fourfresh2EN2FIplants+fourmatchednulls; min3600,8*slowerpilot; ownergateunchanged; onefrozenEyeRifPASSandfullcapsfit.',source_law='OriginalS2csegmentedsource, no source rejectionconditioning. Strictnonidentity enforcedbypublicencoderforanyletterandstate.'))
  checkpoint('STRICT_FREEZE1226 zero-bit per-span SWAP transport')
  # Whole finite public key menu must be defined. Undefined key drops encoder,
  # not a puzzle-family exclusion; there is no key-by-key cherry-picking.
  try:
-  for key in range(16):clock('strict_construction:'+str(key));disk('strict_construction');all_tables(key)
+  public=[]
+  for key in range(16):
+   clock('strict_construction:'+str(key));disk('strict_construction');tables=all_tables(key);path=G/'pins'/f'strict_public_key{key:02d}.json';write(path,dict(key=key,tables=tables));public.append(dict(key=key,artifact=pin(path)))
+  dump('STRICT_PUBLIC_TABLES1226',dict(utc=utc(),tables=public,public_only=True,no_plants_or_Eye_used=True))
  except ValueError as e:
-  dump('STRICT1226',dict(utc=utc(),status='UNDEFINED_ENCODER',reason=str(e),family_excluded=False));checkpoint('stage3 strict matching prerequisite failed');return
+  dump('STRICT1226',dict(utc=utc(),status='UNKNOWN_PUBLIC_CONSTRUCTION_LIMIT'if'UNKNOWN'in str(e)else'UNDEFINED_ENCODER',reason=str(e),family_excluded=False));checkpoint('stage3 strict matching prerequisite failed');return
  controls=[]
  for j in range(200):
   pt=iid_packet(1226003000000+j);key,sigma=draw(1226003100000+j,d);ct=encode(d,key,sigma,pt);z=strict(ct);assert z['strict_all']and z['isomorphic']==18;assert independent(d,key,sigma,pt)==ct;assert root(d,ct)['status']=='SURVIVES'and keyroot(d,key,ct)[0]['status']=='SURVIVES';controls.append(z)
