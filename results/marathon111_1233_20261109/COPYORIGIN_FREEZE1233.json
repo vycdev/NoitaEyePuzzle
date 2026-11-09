@@ -1,0 +1,24 @@
+{
+  "Eye_parent_reads": 0,
+  "additional": "For each source, index all length25,28,30,33,34 natural substrings at word starts; count duplicate strings/patterns and near-word pairs with a common stem of at least4 letters and 1..3 changed suffix characters. These are corpus-relative diagnostics, not Eye evidence.",
+  "books": {
+    "bytes": 1863,
+    "path": "results/marathon111_1233_20261109/SOURCES1233.json",
+    "sha256": "fdb5009e6d24f4110721297b27ec203a01d0058846469d0a9981201b37b1e1ac"
+  },
+  "categories": {
+    "exact": "identical complete strings",
+    "near": "same length, 1..3 mismatched characters or same word count and exactly one different word",
+    "pattern_only": "identical complete equality pattern but nonidentical strings"
+  },
+  "code": {
+    "bytes": 4991,
+    "path": "scripts/m111_1233_calibration.py",
+    "sha256": "bf8e9a25387cf804a413d86999a8ef41d2251d631934d1dc8547641a6d810886"
+  },
+  "input": "Fresh independent normalized A27 natural body windows at the published S3 lengths and positions; no forced ties.",
+  "n": 2000,
+  "seed_start": 1233000000000,
+  "utc": "2026-11-09T19:10:28.393416+00:00",
+  "windows": 18
+}
