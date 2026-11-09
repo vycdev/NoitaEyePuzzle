@@ -1,0 +1,109 @@
+{
+  "allowlist": {
+    "bytes": 328256,
+    "path": "generated/cj1220/disk_dependency_allowlist.json",
+    "sha256": "f01aa29e4f81383466f7408b2229abf90fb66d3d75f42175bb49f285b9b27481"
+  },
+  "audit_files": 5602,
+  "audit_utc": "2026-11-09T05:45:49.151851+00:00",
+  "candidates": [
+    {
+      "allocated_bytes": 15060922368,
+      "files": 1952,
+      "logical_bytes": 15054124938,
+      "path": "generated/fg1179/outputs",
+      "reason": "Whole ignored outputs subtree from step1179. No exact reader, receipt, freeze, task reference or glob inside it in the post1186 allowlist; no imported recent helper reads it. Older output archives are dispensable under this directed cleanup. No candidate file contents were read or hashed.",
+      "step": 1179
+    }
+  ],
+  "free_before_bytes": 11100160000,
+  "preserved_whole": [
+    "generated/fg1179/inputs",
+    "generated/fg1179/menu",
+    "generated/fg1179/answers",
+    "generated/cd1186",
+    "generated/m104_1193",
+    "generated/cr1197",
+    "generated/bm1203",
+    "generated/bp1206",
+    "generated/m1r1210",
+    "generated/jc1215",
+    "generated/cj1218"
+  ],
+  "protected_exact_refs": [
+    {
+      "line": 568,
+      "path": "results/coldecay_1186_20261108/FREEZE1186.json",
+      "text": "  \"packet_path\": \"generated/fg1179/inputs/eye_once.json\","
+    },
+    {
+      "line": 6,
+      "path": "results/cribjob_1218_20261109/PINS1218.json",
+      "text": "    \"path\": \"generated/fg1179/inputs/eye_once.json\","
+    },
+    {
+      "line": 585,
+      "path": "results/m1gate_1189_20261108/FREEZE1189.json",
+      "text": "  \"packet_path\": \"generated/fg1179/inputs/eye_once.json\","
+    },
+    {
+      "line": 6,
+      "path": "results/m1gate_1189_20261108/FREEZE1189M.json",
+      "text": "      \"path\": \"generated/fg1179/menu/real.json\","
+    },
+    {
+      "line": 11,
+      "path": "results/m1gate_1189_20261108/FREEZE1189M.json",
+      "text": "      \"path\": \"generated/fg1179/menu/decoy.json\","
+    },
+    {
+      "line": 16,
+      "path": "results/m1gate_1189_20261108/FREEZE1189M.json",
+      "text": "      \"path\": \"generated/fg1179/menu/legacy.json\","
+    },
+    {
+      "line": 119,
+      "path": "results/marathon104_1193_20261108/FREEZE1193.json",
+      "text": "  \"packet_path\": \"generated/fg1179/inputs/eye_once.json\","
+    },
+    {
+      "line": 354,
+      "path": "results/skelr2_1207_20261108/DISK1207.json",
+      "text": "        \"generated/fg1179/.gitignore\""
+    },
+    {
+      "line": 4444,
+      "path": "results/skelr3_1208_20261108/DISK1208_MANIFEST.json",
+      "text": "        \"generated/fg1179/.gitignore\""
+    },
+    {
+      "line": 59,
+      "path": "scripts/cd1186_finish_stage2.py",
+      "text": " f=dict(stage='FREEZE1186',before_Eye_bytes=True,packet_path='generated/fg1179/inputs/eye_once.json',packet_sha=SHA,readability_rule=RULE,first_death_cap=120,comparison_inputs=controls,readability_decoys='Every returned fullSAT gets one independently per-body shuffled equal-unigram decoy, seed1186992000+callindex. FrozenA27v3scores both; fullEyeSATaccepted stopsforverification.',first_death_controls=dict(iid=list(range(1186990000,1186990006)),opening=list(range(1186991000,1186991006))),unknown='Capped exact searches remain UNKNOWN; no gate/family exclusion/first-death rank credit.',selection='Among containing-K language-envelope M1 bands, minimize pooled standardized squared distance on six bins, ties smaller r; else r3. POWER_FAIL forces r3. No search result enters selection.',all_candidate_r=[2,3,6],profile=pin(R/'PROFILE_BANDS1186.json'),power=pin(R/'POWER1186.json'),model=pin(R/'MODEL1186.json'),aliases=pin(R/'ALIAS_REAL1186.json'),pilots=pin(R/'PILOT1186.json'),code=[pin(p)for p in sorted((ROOT/'scripts').glob('cd1186_*'))],binary=pin(G/'cd1186_solver'),H='If any selected R pilot lacks an exact output, supplied tau/naming hidden on both pilot plants, equal600s. Optional full-AF-global supplied diagnostic at120s distinguishes schedule enumeration from naming. No recovery credit.',Eye_route='Only if selected fresh R owner gate passes: exactlyone frozen M1 full Eye call with first-death and12matchedcomparisons; otherwise same one first-death legality call without recovery claim. SAT independently reencrypts, frozen readability+equal decoys; readableEyeSATstopsverification.',caps='All exposed pilots600s; selected ladder/gate120s unchanged if fullcallfits; firstdeath120s all13; hard3:10scientific cut thencloseout.',first_death_wrapper='Full legality first; if UNSAT, remaining same120s cap localizes exact boundary. A capped boundary is UNKNOWN independently of a completed full UNSAT proof. Same wrapper in freshRladder/gate, Eye andall12controls.',proof='M1tau aliases proved with realizable previous-letter exposures and inherited AF chart/offset support proof.',separation='Procedural separate answer/input/output files, one executor, not independent or OS enforced.')"
+    },
+    {
+      "line": 91,
+      "path": "scripts/m104_1193_bank.py",
+      "text": " cache=['generated/tf1172/menu/FULL_MENU4096.json','generated/fg1179/menu/real.json','generated/fg1179/menu/legacy.json','generated/mg1189/menu/real.json','generated/mg1189/menu/decoy.json']"
+    }
+  ],
+  "reference_hits": {
+    "bytes": 4989,
+    "path": "generated/cj1220/disk_fg1179_reference_hits.json",
+    "sha256": "dbb120c1deb8fa5178a98740823faa2ee5bc67e246af199d2cb9159d286ec90a"
+  },
+  "required_dependency_families": [
+    "cd1186",
+    "m104_1193",
+    "cr1197",
+    "bm1203",
+    "bp1206",
+    "m1r1210",
+    "jc1215",
+    "cj1218",
+    "PINS1218"
+  ],
+  "rule": "A reference must read/glob an exact path inside the candidate; bare names and prompts are not references. Input/answer subtrees remain whole. Nothing outside this clone is mutated.",
+  "start_utc": "2026-11-09T05:43:19+00:00",
+  "status": "PROPOSED_BEFORE_DELETION"
+}
