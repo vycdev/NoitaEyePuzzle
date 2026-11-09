@@ -11,6 +11,7 @@ from pysat.solvers import Solver
 from pysat.card import CardEnc,EncType
 from pysat.formula import IDPool
 from threading import Timer
+import heapq
 class CaseCap(Exception):pass
 def remaining(deadline):
     if time.monotonic()>=deadline:raise CaseCap()
@@ -22,13 +23,18 @@ def completion(roots,cc,n,deadline):
     anchor=max((rs for c,ns,rs in cc),key=len,default=[])
     colors={r:i for i,r in enumerate(anchor)}
     # DSATUR gives a full legal witness, never a false infeasibility verdict.
-    todo=set(roots)-set(colors)
+    todo=set(roots)-set(colors);satmask={r:sum(1<<k for k in {colors[y] for y in adj[r] if y in colors}) for r in todo}
+    heap=[(-satmask[r].bit_count(),-len(adj[r]),r) for r in todo];heapq.heapify(heap)
     while todo:
         remaining(deadline)
-        r=max(todo,key=lambda x:(len({colors[y] for y in adj[x] if y in colors}),len(adj[x]),x))
-        avail=set(range(n))-{colors[y] for y in adj[r] if y in colors}
-        if not avail:break
-        colors[r]=min(avail);todo.remove(r)
+        neg,deg,r=heapq.heappop(heap)
+        if r not in todo or -neg!=satmask[r].bit_count():continue
+        free=((1<<n)-1)^satmask[r]
+        if not free:break
+        k=(free&-free).bit_length()-1;colors[r]=k;todo.remove(r)
+        for y in adj[r]&todo:
+            new=satmask[y]|(1<<k)
+            if new!=satmask[y]:satmask[y]=new;heapq.heappush(heap,(-new.bit_count(),-len(adj[y]),y))
     if not todo:return colors,dict(method='DSATUR_REPLAYED',vertices=len(roots),edges=sum(map(len,adj.values()))//2)
     ids=IDPool();lit={(r,k):ids.id((r,k)) for r in sorted(roots) for k in range(n)}
     with Solver(name='g4') as sat:
@@ -45,7 +51,7 @@ def completion(roots,cc,n,deadline):
         try:ok=sat.solve_limited(expect_interrupt=True)
         finally:timer.cancel()
         if ok is None:raise CaseCap()
-        stats=dict(method='INCREMENTAL_GLUCose42',vertices=len(roots),edges=sum(map(len,adj.values()))//2,stats=sat.accum_stats())
+        stats=dict(method='INCREMENTAL_GLUCOSE42',vertices=len(roots),edges=sum(map(len,adj.values()))//2,stats=sat.accum_stats())
         if not ok:return None,stats
         model=set(x for x in sat.get_model() if x>0)
         return {r:next(k for k in range(n) if lit[r,k] in model) for r in roots},stats
