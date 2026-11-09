@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1234 -->
 ## Daily summary — November 9, 2026, step 1234
 
-We are building a faster way to solve the card puzzle when some practice text is supplied.
-We reserved separate new English and Finnish books before making practice messages.
-The solver will first have to pass small exhaustive checks and full practice puzzles.
-Real-message decoding remains behind the required fresh recovery test.
-No readable Eye text has appeared in this step.
+We built a faster card-action check and matched all one thousand small exhaustive examples.
+With every practice letter and action supplied, all four full-size naming tests recovered every character.
+The harder searches still need a full-size key before any real-message decoding can begin.
+Separate English and Finnish practice books and recovery books were reserved in advance.
+No readable Eye text has appeared, and unfinished searches remain open questions.
 <!-- END_DAILY_STEP1234 -->
 
 <!-- BEGIN_DAILY_STEP1231 -->
@@ -27650,3 +27650,15 @@ The S3 root rejected all 34 continuing-transport hosts on the Eye and all eight 
 
 
 | step1230 map / TCKEY1234 | 1 | Continuing transport under S3; closed atlas-host line. | 34 hosts excluded under S3 with4896orientation certificates; SWAP T1 R_S3 UNSAT; seven gated variants closed. Spiral release>=5; Saddle full-host release infinite. Rest the1216atlas-host line; no reopened host fit. [Report](S3CONT_20261109.md). |
+
+
+<!-- BEGIN_TCKEY_ROWS1234 -->
+### TCKEY — step1234
+
+|Tier1 idea|Test and result|Scope|
+|---|---|---|
+|TC2 lazy row supports|Exact bitset triangle/disjoint-edge projection,1000/1000independent finite support oracles;30/30native complete-key-set controls.|No5.6million-action domain lists. Legal even radius2,83cards,A27,reset/emission/no-double unchanged.|
+|Known-plaintext key solver|Text+actions supplied4/4full-size exact naming/re-encryption in.234–.310seconds. Hidden-action and hidden-text development pilots cap.|The text+action control is stronger information than the1231actions-only component; it does not regrade that result or pass an owner gate.|
+|Integer route and glyph-chart comparison|30/30complete reduced key sets per CP-SAT route and supplied-action chart encoding.|One numerical worker per call; no Eye input, no recovery credit from correctness controls.|
+|TC/K0 partial-text and decoding gate|stage1_build checkpoint; see [report](TCKEY_20261109.md) and compact receipts.|CAPPED is UNKNOWN. No Eye fit unless fresh owner gate passes.|
+<!-- END_TCKEY_ROWS1234 -->

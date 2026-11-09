@@ -9,7 +9,7 @@ for p in (G,R,G/'tmp',G/'cache',G/'books',G/'inputs',G/'answers',G/'outputs'):
     p.mkdir(parents=True,exist_ok=True)
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE'):
     os.environ[k]='1'
-os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
+os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONPYCACHEPREFIX=str(G/'cache/pyc'),PYTHONDONTWRITEBYTECODE='1')
 import ast, collections, datetime as dt, hashlib, itertools, json, math, random, re, shutil, subprocess, time
 START=dt.datetime.fromisoformat('2026-11-09T19:56:02+00:00')
 DEADLINE=START+dt.timedelta(hours=4)
@@ -32,7 +32,7 @@ def clock(stage,launch=False):
     seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();free=shutil.disk_usage(ROOT).free
     event('CLOCK1234',dict(stage=stage,charged_awake_seconds=seconds,free_bytes=free))
     assert seconds<14400,'FOUR_HOUR_CAP'
-    assert free>=(6 if launch else 3)*1024**3,'DISK_FLOOR'
+    assert free>=6*1024**3,'DISK_FLOOR_STOP_NEW_BULK_BELOW_6_GIB'
     return seconds
 def defs(path,names,ns):
     nodes=[x for x in ast.parse((ROOT/path).read_text()).body if isinstance(x,(ast.FunctionDef,ast.ClassDef)) and x.name in names]
@@ -40,7 +40,7 @@ def defs(path,names,ns):
     exec(compile(ast.Module(body=nodes,type_ignores=[]),path,'exec'),ns)
 def checkpoint(label,ledger=False):
     clock('checkpoint:'+label,True)
-    paths=['results/tckey_1234_20261109','notes/TCKEY_20261109.md']+[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('tk1234_*')]
+    paths=['.gitignore','results/tckey_1234_20261109','notes/TCKEY_20261109.md']+[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('tk1234_*')]
     if ledger:paths+=['notes/IDEAS.md','data/research-map.json','research-map.html','notes/pending']
     paths=[p for p in paths if (ROOT/p).exists() or subprocess.run(['git','ls-files','--error-unmatch',p],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0]
     subprocess.run(['git','add','-A','--',*paths],check=True)
