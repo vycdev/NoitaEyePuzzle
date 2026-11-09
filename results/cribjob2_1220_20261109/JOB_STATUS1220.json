@@ -1,12 +1,16 @@
 {
-  "accepted": false,
+  "accepted": true,
+  "accepted_utc": "2026-11-09T06:11:12+00:00",
+  "confirmed_readonly_utc": "2026-11-09T06:12:16.940094+00:00",
   "expected_finish_if_accepted_now": "2026-11-10T22:03:21.126481+00:00",
+  "expected_finish_utc": "2026-11-10T22:08:42+00:00",
   "free_bytes_at_request": 17489920000,
   "freeze": {
     "bytes": 8838,
     "path": "results/cribjob2_1220_20261109/FREEZE_JOB1220.json",
     "sha256": "b01fa259deb402cb7dc1714b0e0a1dff5587df7c12b20e09983e199ce5332edb"
   },
+  "job_copy_opened": false,
   "maximum_hours": 44,
   "request": {
     "bytes": 423,
@@ -27,6 +31,25 @@
     "workers": 1
   },
   "request_utc": "2026-11-09T06:05:51.126481+00:00",
-  "status": "REQUESTED_AWAITING_ACCEPTANCE",
+  "runner_current": {
+    "accepted": 1794204672,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cj1220_job.py",
+      "--resume"
+    ],
+    "deadline": 1794363072,
+    "max_hours": 44.0,
+    "name": "cribmenu_job_1220",
+    "purpose": "Frozen powered M1-6C12 BANK1193 prefix with equal paired decoys and8structuralparents on first64entries; exact physical reencryption+A27v3 for candidates, complete-prefix MENU_EXCESS only, caps UNKNOWN.",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "step": 1220,
+    "workers": 1
+  },
+  "runner_deadline_utc": "2026-11-11T02:11:12+00:00",
+  "runner_files_read_only": true,
+  "runner_state": "RUNNER_TRANSITION",
+  "status": "ACCEPTED_RUNNER_TRANSITION",
   "submitted": true
 }
