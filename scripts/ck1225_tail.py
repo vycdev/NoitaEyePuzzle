@@ -65,6 +65,10 @@ def wave(entries,label,workers=2):
                     else:o=dict(status='CAPPED'if a['reason']!='EXIT'else'CHILD_ERROR',seconds=elapsed,reason=a['reason'],code=code);write(a['op'],o)
                     outs[a['tag']]=o;event('CHILDREN1225',dict(action='reaped',pid=pid,tag=a['tag'],code=code,seconds=elapsed,reason=a['reason']))
                     dump('SEAL_'+a['tag'],dict(utc=utc(),input=pin(a['ip']),output=pin(a['op']),native_input=pin(a['np']),cap_seconds=a['cap'],sealed_before_answer_or_grade=True));a['np'].unlink();del active[pid]
+                    if a['tag'].startswith('tail_Eye_') and o['status']=='SAT':
+                        spec=read(a['ip']);c=spec['config'];check(o,c,spec['ct'],spec['ties']);key=o['key']|dict(tau=o['tau'][:c['alphabet']]);assert independent(c,key,o['sigma'],o['plaintext'])==spec['ct']
+                        dump('ALERT_EYE1225',dict(utc=utc(),host=c['host'],output=pin(a['op']),plaintext=o['plaintext'],independent_reencryption=True,A27_v3=score(o['plaintext'],c)))
+                        return outs
             if time.monotonic()-last>=30:
                 clock(label);disk(label);dump('TAIL_PROGRESS1225',dict(utc=utc(),wave=label,active=[dict(tag=a['tag'],seconds=time.monotonic()-a['start'])for a in active.values()],pending=len(pending)));last=time.monotonic();print('PROGRESS',label,[(a['tag'],round(time.monotonic()-a['start']))for a in active.values()],flush=True)
             if active:time.sleep(.5)
@@ -100,15 +104,19 @@ def prepare():
 def actual():
     clock('stage4_start');pushed('TRANSPORT1225');pushed('SKELETON1225');assert read(R/'TAIL_CONTROLS1225.json')['status']=='PASS';sk=read(R/'SKELETON1225.json')['classes']
     freeze=dict(utc=utc(),skeleton=pin(R/'SKELETON1225.json'),transport=pin(R/'TRANSPORT1225.json'),hosts=[dict(name=n,config=c)for n,c in configs()],pins=pin(R/'TAIL_PINS1225.json'),controls=pin(R/'TAIL_CONTROLS1225.json'),engine=pin(Path(__file__)),cap_seconds=1800,parents=2,mode='Exact ciphertext-only legality, no literal crib or language objective. Owner-authorized Stage4; no recovery-gate credit.',A27_v3=read(R/'PINS1225.json')['A27_v3'],hard_cutoff=CUTOFF.isoformat(),prior_all_nine_exposure='Core751, S1/mask and all published copy maps are calibration, not held-out predictions.')
-    dump('TAIL_FREEZE1225',freeze);checkpoint('stage4 push S3 legality freeze before Eye calls');pushed('TAIL_FREEZE1225')
-    ep=read(R/'PINS1225.json')['Eye'];assert pin(ep['path'])==ep;eye=read(ep['path'])['ct']
+    freeze['engineering_amendment']='The canonical packet field is ciphertext, not ct. The first adapter failed before any native Eye call. All nine pending legality jobs now share one bounded two-worker queue, preserving their order, models, inputs and1800s caps. Stop immediately for a checked EyeSAT.'
+    dump('TAIL_FREEZE_AMENDMENT1225',freeze);checkpoint('stage4 freeze packet adapter and global two-worker legality queue');pushed('TAIL_FREEZE_AMENDMENT1225')
+    ep=read(R/'PINS1225.json')['Eye'];assert pin(ep['path'])==ep;eye=read(ep['path'])['ciphertext'];assert list(map(len,eye))==L and all(0<=g<83 for r in eye for g in r)
     pp=read(ROOT/'results/copyspan_1221_20261109/DIRECT_PARENTS1221.json')['rows'][:2];parents=[read(ROOT/p['packet']['path'])['ct']for p in pp]
-    rows=[]
+    rows=[];all_entries=[]
+    for name,c in configs():all_entries.extend([(f'tail_Eye_{name}',dict(config=c,ct=eye,ties=sk),1800)]+[(f'tail_parent_{name}_{j}',dict(config=c,ct=p,ties=sk),1800)for j,p in enumerate(parents)])
+    assert all(not (G/f'outputs/{tag}.json').exists() for tag,spec,cap in all_entries)
+    oo=wave(all_entries,'S3_legacy_global_queue')
     for name,c in configs():
         entries=[(f'tail_Eye_{name}',dict(config=c,ct=eye,ties=sk),1800)]+[(f'tail_parent_{name}_{j}',dict(config=c,ct=p,ties=sk),1800)for j,p in enumerate(parents)]
-        oo=wave(entries,'tail_'+name);rec=dict(host=name,Eye=None,parents=[],readable=False)
+        rec=dict(host=name,Eye=None,parents=[],readable=False)
         for tag,ct in [(entries[0][0],eye)]+[(entries[j+1][0],p)for j,p in enumerate(parents)]:
-            o=oo[tag];rr={k:o[k]for k in ('status','seconds','branches','nodes','max_depth','global_settings','solved_horizon')if k in o};rr['output']=pin(G/f'outputs/{tag}.json')if (G/f'outputs/{tag}.json').exists()else None
+            o=oo.get(tag,dict(status='NOT_RUN_TIER2_STOP',seconds=0));rr={k:o[k]for k in ('status','seconds','branches','nodes','max_depth','global_settings','solved_horizon')if k in o};rr['output']=pin(G/f'outputs/{tag}.json')if (G/f'outputs/{tag}.json').exists()else None
             check(o,c,ct,sk)
             if o['status']=='SAT':
                 key=o['key']|dict(tau=o['tau'][:c['alphabet']]);assert independent(c,key,o['sigma'],o['plaintext'])==ct
