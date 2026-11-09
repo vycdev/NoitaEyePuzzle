@@ -91,22 +91,30 @@ def main():
    row={k:v for k,v in j.items()if k not in('ct','letters')};row.update(prefilter=pf,prefilter_seconds=pftime)
    if pf['status']=='UNSAT':row.update(status='UNSAT',source='sound_prefilter',wall_seconds=pftime)
    else:
-    n=state['attempts'].get(j['id'],0);state['attempts'][j['id']]=n+1;save('RUNNING',j['id'])
-    active=Native(dict(config=cfg,ct=j['ct'],crib=fullcrib(j['letters'])),f['cap_seconds'],f'{j["id"]}_a{n}',folder=base,preflight=preflight)
-    lastdisk=time.monotonic();lastsave=time.monotonic()
-    while not active.poll():
-     if STOP:break
-     now=time.monotonic()
-     if now-lastsave>=60:save('RUNNING',j['id']);lastsave=now
-     if now-lastdisk>=600:
-      if shutil.disk_usage(ROOT).free<5*1024**3:active.stop();active=None;break
-      lastdisk=now
-     time.sleep(.5)
-    if STOP:
-     active.stop();active=None;break
-    if active is None:
-     save('PAUSED_DISK',j['id']);continue
-    o=active.output;active=None
+    n=state['attempts'].get(j['id'],0)
+    previous=base/f'outputs/{j["id"]}_a{n-1}.json';receipt=base/f'logs/{j["id"]}_a{n-1}.resource.json'
+    o=None
+    if n and previous.exists()and receipt.exists():
+     rr=read(receipt)
+     if rr['reason']=='EXIT'and rr['returncode']==0:
+      o=read(previous)|dict(output=pin(previous),resource=pin(receipt),wall_seconds=rr['seconds'])
+    if o is None:
+     state['attempts'][j['id']]=n+1;save('RUNNING',j['id'])
+     active=Native(dict(config=cfg,ct=j['ct'],crib=fullcrib(j['letters'])),f['cap_seconds'],f'{j["id"]}_a{n}',folder=base,preflight=preflight)
+     lastdisk=time.monotonic();lastsave=time.monotonic()
+     while not active.poll():
+      if STOP:break
+      now=time.monotonic()
+      if now-lastsave>=60:save('RUNNING',j['id']);lastsave=now
+      if now-lastdisk>=600:
+       if shutil.disk_usage(ROOT).free<5*1024**3:active.stop();active=None;break
+       lastdisk=now
+      time.sleep(.5)
+     if STOP:
+      active.stop();active=None;break
+     if active is None:
+      save('PAUSED_DISK',j['id']);continue
+     o=active.output;active=None
     if o.get('external_reason')in('MEMORY','THREAD_LIMIT','MONITOR_FAULT','CHILD_ERROR'):raise RuntimeError(o)
     check(o,cfg,j['ct']);row.update(status=o['status'],source='frozen_native',wall_seconds=o['wall_seconds'],solver_seconds=o.get('seconds'),output=o.get('output'),resource=o.get('resource'))
     if o['status']=='SAT':
