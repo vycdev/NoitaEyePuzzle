@@ -6,6 +6,14 @@ from cg1212_run import ROOT,R,G,read,write,pin,clock,remaining,checkpoint
 def main():
     clock('closeout_before');assert remaining()>0
     cg.frozen()
+    if (R/'TAIL1212.json').exists():
+        t=read(R/'TAIL1212.json');power={}
+        for level in ('S2','R'):
+            rows=[v for v in t['A30']if v['level']==level];pp=[v for v in rows if not v.get('null')];nn=[v for v in rows if v.get('null')]
+            ok=len(pp)==2 and len(nn)==1 and all(v['grade'].get('success')for v in pp)and not nn[0]['grade']['readable']
+            power[level]=dict(status='POWERED'if ok else'UNPOWERED'if len(rows)==3 else'INCOMPLETE_TIME_LIMIT',correct=[v['grade'].get('correct')for v in pp],null_status=nn[0]['grade']['status']if nn else'NOT_RUN',owner_gate_credit=False)
+        t['A30_power']=power;t['stage_a']='NOT_APPLICABLE_GATE_PASS'if read(R/'GATE1212.json')['status']=='PASS'else t['stage_a']
+        write(R/'TAIL1212.json',t)
     if (R/'GATE1212.json').exists():
         cg.replay_gate()
         oo=read(R/'GATE_OUTPUT_SEAL1208.json')['outputs']
@@ -30,6 +38,7 @@ def main():
     write(R/'QA1212.json',qa)
     cg.report()
     with (ROOT/'notes/CARRYGATE_20261108.md').open('a')as f:
+        f.write('\nA concurrent Git push caused one checkpoint-only interruption after the second gate wave. CHECKPOINT_RESUME1212 records the cause and hash-checked replay of the four immutable seals; no native call was repeated, shortened or interrupted, no answer was opened, and the original deadline was retained.\n')
         if (R/'GATE_CALLS1212.json').exists():f.write('\nGate per-call statuses, native seconds and visited depths: '+json.dumps([cg.location(o)|dict(tag=o['tag'])for o in oo],sort_keys=True)+'.\n')
         f.write(f"\nCloseout: {qa['charged_seconds']:.3f} awake seconds charged; {free/1024**3:.2f} GiB free. {len(rows)} native children reaped, maximum RSS {qa['peak_rss_bytes']} bytes. Independent gate replay, frozen-pin verification, all eleven map tests and staged artifact checks pass. GENERATED_MANIFEST1212 lists owned bulk, seeds, dependencies and regeneration instructions. RECEIPT_INDEX1212 indexes the new compact receipts.\n")
     write(R/'RECEIPT_INDEX1212.json',dict(files=[pin(p)for p in sorted(R.iterdir())if p.is_file()and p.name!='RECEIPT_INDEX1212.json'],index_excludes_itself=True))

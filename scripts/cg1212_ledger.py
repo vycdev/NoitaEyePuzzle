@@ -52,6 +52,10 @@ def main():
         if marker in text:text=text[:text.index(marker)]+text[text.index(end)+len(end):]
         text+='\n\n'+marker+'\n|Step|Tier|Hypothesis|Test|Result|Evidence|\n|---|---|---|---|---|---|\n'
         text+=f"|1212 CARRYGATE|1|Frozen CARRY plus S2 can recover fresh puzzle text before one actual-input decode.|Four 1800s plants and four nulls; all8 sealed before grading; owner98% plus legal equivalence.|Gate {g['status']}; correct {correct}; Eye {eye['status']}; caps remain UNKNOWN.|[Report](CARRYGATE_20261108.md), [gate](../results/carrygate_1212_20261108/GATE1212.json).|\n"
+        if (R/'TAIL1212.json').exists():
+            t=json.loads((R/'TAIL1212.json').read_text());calls=t.get('A30',[])+t.get('M16',[])
+            status=[v['output']['status']for v in calls]
+            text+=f"|1212 synthetic tail|1|Fresh expanded-alphabet and six-state practice packets test search power separately from the frozen Eye verdict.|A30 S2/R on EN, FI and a structural null, then two M1-6 S2 plants; 1800s caps, fresh reserved books/seeds.|{t['status']}; call statuses {status}; no gate credit or Eye regrading.|[Tail](../results/carrygate_1212_20261108/TAIL1212.json).|\n"
         text+='|1212 prior-result map|1|Accurately scoped prior AF/PROUHET13 verdicts aid host comparison.|Read-only m1family1200 RESULT plus PFXSPLIT1209 note; no Eye bytes.|Four m1family and two prefix-clock Eye UNSAT entries; parents UNSAT too, little Eye-specific contrast.|[Receipt](../results/carrygate_1212_20261108/LEDGER_PRIOR1212.json).|\n'+end+'\n'
         p.write_text(text)
         node=next(n for n in data['nodes']if n['id']=='skelr-1205')
