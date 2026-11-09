@@ -1,0 +1,87 @@
+{
+  "freeze": {
+    "bytes": 13644,
+    "path": "results/cribrecap_1235_20261109/FREEZE_TRANSPORT1235.json",
+    "sha256": "c86753ccc9113f8d1d82fc6ace490f43125c74b2661954ca5a4433ee65278463"
+  },
+  "input_availability": [
+    {
+      "actual_bytes": 12206,
+      "executor_payload_read": false,
+      "exists": true,
+      "expected_bytes": 12206,
+      "id": "Eye_SWAP_REGISTER83__V_FREE_TRANSPORT1",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cg1226/inputs/Eye_SWAP_REGISTER83__V_FREE_TRANSPORT1.json",
+      "size_matches": true
+    },
+    {
+      "actual_bytes": 10269,
+      "executor_payload_read": false,
+      "exists": true,
+      "expected_bytes": 10269,
+      "id": "Eye_SWAP_REGISTER83__V_FREE_TRANSPORT1_parent2",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sh1223/inputs/parent2.json",
+      "size_matches": true
+    },
+    {
+      "actual_bytes": 10269,
+      "executor_payload_read": false,
+      "exists": true,
+      "expected_bytes": 10269,
+      "id": "Eye_SWAP_REGISTER83__V_FREE_TRANSPORT1_parent3",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sh1223/inputs/parent3.json",
+      "size_matches": true
+    },
+    {
+      "actual_bytes": 22872,
+      "executor_payload_read": false,
+      "exists": true,
+      "expected_bytes": 22872,
+      "id": "Eye_SWAP_REGISTER83__V_FREE_TRANSPORT1_contrast0",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sh1223/answers/contrast_SWAP_REGISTER83__V_FREE_TRANSPORT1_0.json",
+      "size_matches": true
+    },
+    {
+      "actual_bytes": 22874,
+      "executor_payload_read": false,
+      "exists": true,
+      "expected_bytes": 22874,
+      "id": "Eye_SWAP_REGISTER83__V_FREE_TRANSPORT1_contrast1",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sh1223/answers/contrast_SWAP_REGISTER83__V_FREE_TRANSPORT1_1.json",
+      "size_matches": true
+    },
+    {
+      "actual_bytes": 22871,
+      "executor_payload_read": false,
+      "exists": true,
+      "expected_bytes": 22871,
+      "id": "Eye_SWAP_REGISTER83__V_FREE_TRANSPORT1_contrast2",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sh1223/answers/contrast_SWAP_REGISTER83__V_FREE_TRANSPORT1_2.json",
+      "size_matches": true
+    },
+    {
+      "actual_bytes": 22874,
+      "executor_payload_read": false,
+      "exists": true,
+      "expected_bytes": 22874,
+      "id": "Eye_SWAP_REGISTER83__V_FREE_TRANSPORT1_contrast3",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sh1223/answers/contrast_SWAP_REGISTER83__V_FREE_TRANSPORT1_3.json",
+      "size_matches": true
+    }
+  ],
+  "kill_resume_test_pending": true,
+  "request": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cr1235_transport_job.py",
+      "--resume"
+    ],
+    "max_hours": 32,
+    "name": "transport_recap_job_1235",
+    "purpose": "Complete the gated1226copy-free SWAP_REGISTER83 V_FREE_TRANSPORT1 Eye call at24hours and six frozen unstarted comparisons; exact physical replay, unchangedA27v3, capsUNKNOWN.",
+    "step": 1235,
+    "workers": 1
+  },
+  "status": "UNSUBMITTED_DRAFT"
+}
