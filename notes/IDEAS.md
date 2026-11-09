@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1231 -->
+## Daily summary — November9,2026, step1231
+
+We built a faster exact way to complete the card charts and checked it against small exhaustive puzzles.
+All six old unfinished examples now have valid alternatives with no changed copied letters, which explains why speed alone did not improve sensitivity.
+The new English and Finnish practice test still missed its required sensitivity, so its fit labels stayed withheld.
+We continued with controlled decoding and comparisons of the copied-passage windows while keeping unfinished searches separate from exclusions.
+No readable Eye text appeared, and the remaining evidence is recorded with its limits in the report.
+<!-- END_DAILY_STEP1231 -->
+
 <!-- BEGIN_DAILY_STEP1229 -->
 ## Daily summary — November 9, 2026, step 1229
 
@@ -27582,3 +27592,48 @@ CONTGATE diagnoses the frozen Saddle continuation and tests the remaining powere
 
 
 | new2193 / 1231 map | 1 | Prior 1226 scope. | SWAP T1 gate PASS with capped Eye call; Saddle host-prefix proof and strict17/18 fact retain their stated scopes. No new transport-host run. |
+
+
+<!-- FOLDED1231_FINAL notes/pending/step1228_IDEAS_ROWS.md 469791f69edaebc3d49e440529cb38470fc0fec80cfa28b091816a0b22ada7b0 -->
+No readable Eye text appeared.
+Eight personas proposed 12 non-copy designs, including seven new recipes, and the tail completed 72 further framing trials; 0 passed admission, all original Eye and parent roots rejected, 0 of 36 literal outputs passed A27, no fitted Eye run occurred, a separate 2,400-plant cohort corrected initial Finnish book reuse, and the step 1226 book audit remains blocked by the access boundary.
+
+|Tier|Step / design|Hypothesis / nearest scope|Result|Receipt|
+|---|---|---|---|---|
+|1|1228-FIELD_LATCH|NEW; diplomatic records paleographer; Field boundaries 2,5,9,20,24,28,32,36,49 reset a two-letter register and atlas clock. Unlike lexical form guesses, no named header is assumed. Nearest: 1132-EYE-FORM / 1179 fixed padding.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-HEADER_SYNDROME|EXTENSION; teleprinter framing archivist; Header field ordinal weights a running mod 3 source sum; at 49 it latches and offsets the two-letter context. Extension of prefix-derived schedules, with explicit public header fields. Nearest: 1204-PFXSUM / 1209 PFXCOUNT7.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit. Implemented header latch is identically zero after reset 36; no nontrivial checksum coverage.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-LENGTH_MIRROR|NEW; textile selvedge conservator; After 49, time is (t-49)*(L-1-t) mod 137. Length changes every emission stencil; it does not select a whole naming or a passage chart. Nearest: 1044-PRUEFER / 1044-ENDWEAVE.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-LENGTH_EUCLID|NEW; teleprinter framing archivist; After 49, the public length sets a mechanical beat via floor(83*(t-49)/L)+(L mod 27)*(t-49), mod 137. No copied-window reset. Nearest: 1044-CHANGE83 / 1044-ENDWEAVE.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-ROW_SEAM|NEW; ragged-page compositor; Canonical trigram physical row and digit columns drive the post 49 atlas clock; no base 5 packing or row reversal is fitted. Nearest:A70 alternating physical rows / 998 GEO.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-ROW_BRAID|NEW; ragged-page compositor; Post 49 row-crossing parity changes the two-letter context, while actual row/cell coordinates set the clock. It is a homophonic source encoder, not a digit path trial. Nearest:A70 alternating rows / A71 cellular rows.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-TAIL_FLETCHER|EXTENSION; double-entry checksum bookkeeper; Final two source ranks are mod 27 unweighted and index-weighted checksums of the payload. This explicitly instantiates the deferred terminal-source checksum under the present two-letter host. Nearest: 1049-CHECKPAIR.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-TAIL_PALINDROME|NEW; chronometer gear cutter; After 49 the stencil clock is distance to the nearer end of the suffix and the memory orientation reverses in the second half; no final-deck reset or common terminator is assumed. Nearest: 1044-ROWREVERSE / 1049-ENDWORD.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-LITERAL_HEADER_GRAY|EXTENSION; diplomatic records paleographer; A fixed Gray-sort glyph naming from public header lengths 2,5,9,20,24; field-reset host. No text, seed, orientation or alphabet is fitted. Nearest: 1044 key naming menus / 1132 forms.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit. Literal once-only cohort: 0/9 A27 accepted; Eye illegal sites 679; no readable decode.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-LITERAL_MASK_FOLD|EXTENSION; diplomatic records paleographer; The public E1/W1 49 mask supplies fixed cyclic weights for a stable-sort naming, under the header-syndrome host. Explicit fixed-key extension. Nearest:A70 fixed readings / 1204 prefix schedules.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit. Literal once-only cohort: 0/9 A27 accepted; Eye illegal sites 693; no readable decode.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-LITERAL_LENGTH_NEWTON|NEW; numerical interpolation historian; A finite-difference polynomial of the nine lengths orders all 83 sites. A fixed literal key, rather than fitting any polynomial coefficient or naming. Nearest: 1044-PRUEFER / 1044-CHANGE83.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit. Literal once-only cohort: 0/9 A27 accepted; Eye illegal sites 701; no readable decode.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-LITERAL_END_CRT|EXTENSION; ephemeris table clerk; The nine public lengths give fixed residues at moduli 2,3,5,7 for a lexicographic naming; the end-distance host reads every cell. Fixed recipe extension. Nearest: 1044-ENDWEAVE / 1049-ENDRESET.|ADMISSION_FAIL; Eye REJECTS, parents{'REJECTS': 8}; EYE_CONTRAST=False; no recovery credit. Literal once-only cohort: 0/9 A27 accepted; Eye illegal sites 680; no readable decode.|[MARATHON110](../MARATHON110_20261109.md)|
+|1|1228-tail framing repairs|Prospective global-field, length-clock, physical-row and ending variants; extensions, no copied-cell release.|73 proposals/72 distinct;0 admitted; Eye survivors 0; no fitted Eye R or readable result.|[Tail receipts](../../results/marathon110_1228_20261109/TAIL1228.json)|
+
+
+<!-- FOLDED1231_FINAL notes/pending/step1230_IDEAS_ROWS.md 701e17a88dde12de288cb0fddb3eac1319250388cbbda139130f03c7970cb6b3 -->
+The S3 root rejected all 34 continuing-transport hosts on the Eye and all eight parents, with 6,800 positive plants, 68 fault controls and 4,896 independently replayed orientation certificates. No readable Eye text or Eye-only contrast appeared; the exact exclusion is conditional on S3 literal plaintext ties, and the historical R-only caps remain UNKNOWN.
+
+|Step|Tier|Idea / exact scope|Result|Evidence|
+|---|---|---|---|---|
+|1230 / new2167|1|S3 plaintext-equality root of all34 1223 continuing transports, all16 orientations, Eye+8parents|NOTHING:34 DIES_WITH_PARENTS;0SURVIVES;0EYE_ONLY_DEATH;0UNKNOWN; exact certificates|[report](../S3CONT_20261109.md), [roots](../../results/s3cont_1230_20261109/STAGE1_1230.json), [certificates](../../results/s3cont_1230_20261109/CERTIFICATES1230.json)|
+|1230|1|SWAP T1 R_S3; finite host and literal S3 premise|NOTHING:exact necessary-root UNSAT in9.307426s; no new fitted EyeR call; old R cap unchanged|[stage2](../../results/s3cont_1230_20261109/STAGE2_1230.json)|
+|1230 / new2185|1|Target-cell release cost for full continuing hosts; fresh T1 prerequisite|UNCLEAR:POWERED supplementary power, 80/80 one-cell localizations; full Saddle minimum infinity, Spiral lower bound5; other exact minima/null contrast incomplete at90min|[power](../../results/s3cont_1230_20261109/RELEASE_ROOT_PILOT1230.json), [bounds](../../results/s3cont_1230_20261109/RELEASE_BOUNDS1230.json)|
+|1230|1|Seven deferred R_S3 pilots/gates and conditional literal-pair S2c release|Scoped synthetic/actual tail results in report; caps UNKNOWN, no root-death rerun|[tail](../../results/s3cont_1230_20261109/TAIL1230.json)|
+
+
+### TKNEAR2 — step1231
+
+|Tier1|Hypothesis|Result|
+|---|---|---|
+|new2194 / TK1231|Faster exact chart completion restores TC/K0 near-copy sensitivity.|30/30independent small oracle agreements;74/74prior resolved minima replay;6/6unknowns resolve exact0with92,340scalar chart checks. Fresh one-change localization6/6/7/6of10, zero40/40; all80minima exact. UNPOWERED, fit labels withheld. [Report](TKNEAR2_20261109.md).|
+|new2182 / TK1231|Joint TC/K0 versus1168baseline decodes the16-window skeleton with two free cells.|[{'POWERED': False, 'engine': 'joint', 'solved': 0}, {'POWERED': False, 'engine': 'baseline', 'solved': 0}]; supplied-key4,108/4,108characters and4faultUNSATs. No gate credit from supplied components. [Report](TKNEAR2_20261109.md).|
+|new2192-TC / TK1231|Copy-free TC/K0 needs only109opening/17mask ties.|False powered; exact/capped statuses and ordered window-drop/dihedral/proposal tail stay separately scoped. [Report](TKNEAR2_20261109.md).|
+|TK1231-window-drop|Single-window removal distinguishes the Eye from matched copy-pattern nulls.|38structural calls; no zero-release admission is possible by the known16window/10-11contradictions. Exact positive minima, finite bounds and own16window null percentiles are separated; no fit label after failed sensitivity. [Report](TKNEAR2_20261109.md).|
+|TK1231-D83|Incremental binary-coordinate SAT completes common dihedral naming at<=6releases.|12exhaustive D3/D5oracle agreements; fresh power and two-pool six-cell bounds: [{'pool': 'P_S3', 'status': 'UNKNOWN', 'lower': 2, 'upper': None, 'at_most6_refuted': False, 'powered': False}, {'pool': 'P_ALL', 'status': 'UNKNOWN', 'lower': 2, 'upper': 196, 'at_most6_refuted': False, 'powered': False}]. Static group law only, no plaintext. [Report](TKNEAR2_20261109.md).|
+|TK1231-RUNG_proposal00|Most Eye-specific previously untried window-drop release pattern, selected prospectively before fresh decoder plants.|[{'POWERED': False, 'engine': 'joint', 'solved': 0}, {'POWERED': False, 'engine': 'baseline', 'solved': 0}]; selection is exploratory and gates remain separately frozen. [Report](TKNEAR2_20261109.md).|
+|new2193 / TK1231 scope map|Preserve prior1226 distinctions.|SWAP T1gatePASSwith cappedEye; Saddle host-prefix contradiction; strict17/18fact excludes all-spans-nonliteral admission only. [Prior report](CONTGATE_20261109.md).|

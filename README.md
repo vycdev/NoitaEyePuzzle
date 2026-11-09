@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** TKNEAR missed its frozen sensitivity requirement: one-cell localization was8/10 English and7/10 Finnish in the restricted pool, so the main Eye comparison and recovery gate stayed closed.
+**No readable Eye text appeared.** The faster chart solver matches 30 exhaustive cases, but the fresh sensitivity pilot remains unpowered. Both TC/K0 decoder arms recovered 0/4 plants.
 
-Removing complete clauses10/11 still leaves an exact minimum of **two released cells** in the sixteen-window equality closure, in both pools. This is a consistency witness, not a complete cipher key. The separately controlled dihedral results and their unresolved bounds are recorded in the report.
+The sixteen-window minimum is 2, and containment gives full-closure bounds of [2,27] in both pools. These are chart results; no complete Eye key was recovered. The report separates exact bounds, capped searches and withheld labels.
 
-[Report](notes/TKNEAR_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/TKNEAR2_20261109.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Build faster exact bijective-chart completion and repeat the frozen TC near-copy sensitivity test on fresh English and Finnish plants.
+NEXT: Build a full-size known-plaintext TC2 key solver using lazy action supports and fresh synthetic controls.
