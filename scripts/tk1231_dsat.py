@@ -22,6 +22,10 @@ def static_sat(obs,pool,cap=3,known=None,n=83,lower0=0,cores=(),decision6=False)
     active=sorted({g for row in obs for g,h,c in row}|{h for row in obs for g,h,c in row});x={g:z3.BitVec('x'+str(g),width,ctx) for g in active}
     for v in x.values():s.add(z3.ULT(v,const(n)))
     if x:s.add(z3.Distinct(list(x.values())));s.add(x[active[0]]==const(0))
+    # For the prime n=3,5,83 used here, x'=a*x+b normalizes D_n.
+    # Distinct first/second coordinates have invertible difference, so both
+    # can be fixed to 0,1 without discarding any release-mask solution.
+    if len(active)>1 and n in (3,5,83):s.add(x[active[1]]==const(1))
     cells=sorted({c for row in obs for g,h,c in row});v={c:z3.Bool('v_%d_%d'%c,ctx) for c in cells};qs=[];flips=[]
     for c in cells:
         if c not in pool:s.add(z3.Not(v[c]))
@@ -51,7 +55,7 @@ def static_sat(obs,pool,cap=3,known=None,n=83,lower0=0,cores=(),decision6=False)
         break
     return dict(status='OPTIMAL' if upper is not None and lower==upper else 'UNKNOWN',lower=lower,upper=upper,k_min=upper if upper is not None and lower==upper else None,V=best,key=key,seconds=time.monotonic()-tick,decisions=decisions,at_most6_refuted=lower>6,at_most6_feasible=upper is not None and upper<=6,backend='Z3_QF_BV_incremental_SAT')
 
-def oracle():
+def oracle(receipt='D83_SAT_ORACLE1231'):
     clock('D83_SAT_oracle',True);rows=[]
     for i in range(12):
         rng=random.Random(4231709000+i);n=3 if i<6 else 5;obs=[[(rng.randrange(n),rng.randrange(n),(1,t)) for t in range(3)],[(rng.randrange(n),rng.randrange(n),(1,t+1)) for t in range(2)]]
@@ -64,5 +68,5 @@ def oracle():
                 if all(any(all(c in V or inv[h]==(sign*inv[g]+q)%n for g,h,c in row) for sign in [-1,1] for q in range(n)) for row in obs):return True
             return False
         expected=next(k for k in range(len(pool)+1) if any(legal(set(V)) for V in itertools.combinations(pool,k)));rr=static_sat(obs,pool,10,n=n);assert rr['k_min']==expected,(i,expected,rr);rows.append(dict(case=i,n=n,minimum=expected,seconds=rr['seconds']))
-    dump('D83_SAT_ORACLE1231',dict(status='PASS',cases=len(rows),rows=rows,method='Independent literal enumeration of all3!or5!common namings, all6or10dihedral actions perwindow, and every actual release mask; includes forbidden3cycle and two-fixed-plus-moved D5cases.'))
+    dump(receipt,dict(status='PASS',code=pin(ROOT/'scripts/tk1231_dsat.py'),gauge='For primen, affine renaming x->a*x+b preserves the common D_ngroup. Choose b and nonzeroa to send two distinct active coordinates to0and1. Release feasibility and cost stay unchanged.',cases=len(rows),rows=rows,method='Independent literal enumeration of all3!or5!common namings, all6or10dihedral actions perwindow, and every actual release mask; includes forbidden3cycle and two-fixed-plus-moved D5cases.'))
 if __name__=='__main__':oracle()
