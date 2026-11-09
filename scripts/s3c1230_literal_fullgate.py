@@ -8,7 +8,7 @@ def run_full():
  if (R/'LITERAL_GATE1230.json').exists()and read(R/'LITERAL_GATE1230.json')['cap']>=1800:return
  assert (R/'LITERAL_PILOT1230.json').exists(),'TWOPLANT_PILOT_REQUIRED'
  d=f['host'];cap=1800
- dump('LITERAL_FULLGATE_FREEZE1230',f|dict(utc=utc(),plan=pin(R/'LITERAL_FULLGATE_PLAN1230.json'),pilot=pin(R/'LITERAL_PILOT1230.json'),rule='Original600spilotgradeunchanged. Newfresh1800sgatebudgetandinputs, notaretryofany1800sgate.'))
+ dump('LITERAL_FULLGATE_FREEZE1230',f|dict(utc=utc(),plan=pin(R/'LITERAL_FULLGATE_PLAN1230.json'),pilot=pin(R/'LITERAL_PILOT1230.json'),timing_qualification=pin(R/'LITERAL_FULLGATE_PLAN_AMENDMENT1230.json'),rationale='Planpublicationfollowedthe600spilotseals,butallfresh1800sgateinputsremainungenerated. Fixed1800scapcomesfromownertask; no source/model/solver/seed/successrule is selectedusingpilotanswers.',rule='Original600spilotgradeunchanged. Newfresh1800sgatebudgetandinputs, notaretryofany1800sgate.'))
  checkpoint('literal fresh full1800s gate freeze');entries=[]
  for j,lang in enumerate(['EN','FI','EN','FI']):
   spec,a=plant(lang,f['seed_base']+j);tag='literal_fullgate_'+str(j);write(G/'answers'/(tag+'.json'),a);entries.append((tag,spec,cap));null,cert=s959(spec['ct'],f['null_seed_base']+j);entries.append((tag+'_null',dict(host=d,ct=null),cap));write(G/'answers'/(tag+'_nullcert.json'),cert)
