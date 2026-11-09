@@ -1,4 +1,4 @@
-// Puzzle decoder: partial common naming and exact chronological action words.
+// Puzzle decoder with intrinsic inner-copy ties and prefix-product equality.
 // The input has ciphertext and public source ties only, never planted answers.
 #include <algorithm>
 #include <array>
@@ -18,6 +18,7 @@ struct Engine {
  int supplied[83],solution_key=-1; vector<int> solution_val; array<int,83> solution_sig;vector<vector<int>> neighbors;
  Clock::time_point start;
  vector<int> resets;
+ bool bridge_seen[2]={false,false};int bridge_h[2][83];
  bool timed(){ if((nodes&1023)!=0)return false; if(chrono::duration<double>(Clock::now()-start).count()>=cap){stopped=true;return true;}return false; }
  bool compatible(int b,int z,const array<Move,27>& a){int ix=h[b][a[z].site],g=ct[b][pos[b]];return (sig[ix]<0&&invsig[g]<0)||sig[ix]==g;}
  bool dfs(int done,int key){
@@ -52,7 +53,12 @@ struct Engine {
    for(const auto& cy:mv.cycles){int v=h[b][cy[0]];for(size_t j=0;j+1<cy.size();++j)h[b][cy[j]]=h[b][cy[j+1]];h[b][cy.back()]=v;}
    ++pos[b]; bool reset=find(resets.begin(),resets.end(),pos[b])!=resets.end();array<int,83> saved;
    if(reset){copy(h[b],h[b]+83,saved.begin());iota(h[b],h[b]+83,0);}
-   if(dfs(done+1,key))return true;
+   // Compare the two prefix products. Do not reset or overwrite either deck.
+   int capture=(b==5&&pos[b]==54)?0:(b==7&&pos[b]==58)?1:-1;
+   if(capture>=0){copy(h[b],h[b]+83,bridge_h[capture]);bridge_seen[capture]=true;}
+   bool bridge_ok=!(bridge_seen[0]&&bridge_seen[1])||equal(bridge_h[0],bridge_h[0]+83,bridge_h[1]);
+   if(bridge_ok&&dfs(done+1,key))return true;
+   if(capture>=0)bridge_seen[capture]=false;
    if(reset)copy(saved.begin(),saved.end(),h[b]);--pos[b];
    for(const auto& cy:mv.cycles){int v=h[b][cy.back()];for(size_t j=cy.size()-1;j>0;--j)h[b][cy[j]]=h[b][cy[j-1]];h[b][cy[0]]=v;}
    if(bind){sig[ix]=-1;invsig[g]=-1;}if(newval)val[cl]=-1;
@@ -66,7 +72,7 @@ struct Engine {
    if(mode==1&&k!=supplied_key)continue;
    val=initial;fill(sig,sig+83,-1);fill(invsig,invsig+83,-1);
    if(mode==1)for(int x=0;x<83;++x){sig[x]=supplied[x];invsig[sig[x]]=x;}
-   fill(pos,pos+9,0);for(auto& row:h)iota(row,row+83,0);
+   fill(pos,pos+9,0);bridge_seen[0]=bridge_seen[1]=false;for(auto& row:h)iota(row,row+83,0);
    if(dfs(0,k))break;
   }
  }
