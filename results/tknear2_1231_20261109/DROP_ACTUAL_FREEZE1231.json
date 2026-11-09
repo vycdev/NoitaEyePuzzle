@@ -1,0 +1,176 @@
+{
+  "Eye": {
+    "bytes": 10277,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/cd1186/inputs/eye_cached.json",
+    "sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f"
+  },
+  "cap": 120,
+  "code": [
+    {
+      "bytes": 9490,
+      "path": "scripts/tk1231_tail.py",
+      "sha256": "004bdc67184f6d72b438894b5ee82b5b433f1388508e089ea6996123b73b6cb9"
+    },
+    {
+      "bytes": 4510,
+      "path": "scripts/tk1231_containment.py",
+      "sha256": "ff12fc283adb96c6227507609f1c5ac7c62c47b8c6f886fe167031db1cf1e985"
+    },
+    {
+      "bytes": 2436,
+      "path": "scripts/tk1231_audit.py",
+      "sha256": "a807d873df2855c0e5ebb3373c765b5edcb3f2e20e548640f5669e68e4ba6fa4"
+    },
+    {
+      "bytes": 6915,
+      "path": "scripts/tk1231_fastclosure.py",
+      "sha256": "6a5c0658bc14229fa1347aac4be7c88b2da4dcf0d8682d092581029559749efc"
+    },
+    {
+      "bytes": 6683,
+      "path": "scripts/tk1231_closure.py",
+      "sha256": "2d4a2c7656ee981dd0f317d76e2007d16793c02b6e4f76cd6c1affc5396ab9af"
+    },
+    {
+      "bytes": 2946,
+      "path": "scripts/tk1231_completion.py",
+      "sha256": "0e0e4988b15d2262dd5e02d0cff8fd5a4f8addfdfad205c85354d8fb90f97dd8"
+    }
+  ],
+  "model_freeze": {
+    "bytes": 3932,
+    "path": "results/tknear2_1231_20261109/DROP_NULL_FREEZE1231.json",
+    "sha256": "e32f402efd24612470ab594e602fcb268e00d8ccced9a8986406b1e8f1b46634"
+  },
+  "models": [
+    {
+      "name": "drop0",
+      "removed": [
+        0
+      ]
+    },
+    {
+      "name": "drop1",
+      "removed": [
+        1
+      ]
+    },
+    {
+      "name": "drop2",
+      "removed": [
+        2
+      ]
+    },
+    {
+      "name": "drop3",
+      "removed": [
+        3
+      ]
+    },
+    {
+      "name": "drop4",
+      "removed": [
+        4
+      ]
+    },
+    {
+      "name": "drop5",
+      "removed": [
+        5
+      ]
+    },
+    {
+      "name": "drop6",
+      "removed": [
+        6
+      ]
+    },
+    {
+      "name": "drop7",
+      "removed": [
+        7
+      ]
+    },
+    {
+      "name": "drop8",
+      "removed": [
+        8
+      ]
+    },
+    {
+      "name": "drop9",
+      "removed": [
+        9
+      ]
+    },
+    {
+      "name": "drop10",
+      "removed": [
+        10
+      ]
+    },
+    {
+      "name": "drop11",
+      "removed": [
+        11
+      ]
+    },
+    {
+      "name": "drop12",
+      "removed": [
+        12
+      ]
+    },
+    {
+      "name": "drop13",
+      "removed": [
+        13
+      ]
+    },
+    {
+      "name": "drop14",
+      "removed": [
+        14
+      ]
+    },
+    {
+      "name": "drop15",
+      "removed": [
+        15
+      ]
+    },
+    {
+      "name": "drop16",
+      "removed": [
+        16
+      ]
+    },
+    {
+      "name": "drop17",
+      "removed": [
+        17
+      ]
+    },
+    {
+      "name": "skel16_reference",
+      "removed": [
+        10,
+        11
+      ]
+    }
+  ],
+  "nulls": {
+    "bytes": 344675,
+    "path": "results/tknear2_1231_20261109/DROP_NULLS1231.json",
+    "sha256": "ada64532b76d75386f2a631d4ba6ab1f490ed3aac9bb3dde09096e83177ea10b"
+  },
+  "pools": [
+    "P_S3",
+    "P_ALL"
+  ],
+  "postprocessing": "Pure containment: full18lower=max subset lower; each subset witness plus all omitted-window target releases gives a full18upper; infeasible subset implies full18infeasible in the same pool. No new Eye fit or input read.",
+  "schedule": "Sixteen-window reference first, then every single-window drop, two workers.",
+  "scope": "One structural equality-law minimum for each single-window drop and pool plus sixteen-window reference. No decode or parents. Exploratory scan; all18coordinates and known16minimum calibrated. Withhold fit labels if pilot failed.",
+  "utc": "2026-11-09T19:15:36.296593+00:00",
+  "workers": 2
+}
