@@ -1,0 +1,122 @@
+{
+  "request_draft_1218_written": false,
+  "reruns": 0,
+  "reviews": [
+    {
+      "draft": {
+        "bytes": 6239,
+        "path": "results/marathon107_1211_20261108/REQUEST_DRAFT_1211.json",
+        "sha256": "42ebc95b7693e0c21eea89aab0af0da65d96690a4428a3780ba6d95a01be28ed"
+      },
+      "draft_status": "UNSUBMITTED",
+      "eligible": false,
+      "filter_diagnostics": 0,
+      "gates": [
+        {
+          "name": "QUADRATIC_STAIR",
+          "nulls_complete_UNSAT": true,
+          "pin": {
+            "bytes": 2375,
+            "path": "results/marathon107_1211_20261108/GATE1211_QUADRATIC_STAIR.json",
+            "sha256": "640732ea7c14592787aaa12532f177af89a8a4b613f22420defc86607f0372c7"
+          },
+          "plant_successes": 4,
+          "status": "PASS"
+        },
+        {
+          "name": "GRAY_FOLD",
+          "nulls_complete_UNSAT": true,
+          "pin": {
+            "bytes": 2327,
+            "path": "results/marathon107_1211_20261108/GATE1211_GRAY_FOLD.json",
+            "sha256": "b786abc13813a0f2289bbe308a63eb5bc49d1092ce7d94f92cce0e6c8ad4f655"
+          },
+          "plant_successes": 4,
+          "status": "PASS"
+        }
+      ],
+      "pilot": {
+        "bytes": 1619,
+        "path": "results/marathon107_1211_20261108/PILOT1211.json",
+        "sha256": "4bc577d7515317496a089fe75978e90f21209389d0a22b56fa41b37b9c13e508"
+      },
+      "powered": [
+        "QUADRATIC_STAIR",
+        "GRAY_FOLD"
+      ],
+      "reason": "Powered and gated decoders have no pending/capped recovery calls. Two optional exact-mask filter confirmations already have complete independent rejection proofs; they are not pending gated decoder runs.",
+      "remaining_gated_decoder_calls": 0,
+      "step": 1211
+    },
+    {
+      "draft": {
+        "bytes": 47642,
+        "path": "results/chartsplit_1213_20261109/REQUEST_DRAFT_1213.json",
+        "sha256": "3fa20be2e52fd1602a82cd4e95fa6232de4057dcbd19cb50d13b33a00b4d853b"
+      },
+      "draft_status": "DRAFT_UNSUBMITTED",
+      "eligible": false,
+      "filter_diagnostics": 99,
+      "gates": [
+        {
+          "name": "PERIOD_RESIDUE_ENTRY",
+          "nulls_complete_UNSAT": true,
+          "pin": {
+            "bytes": 2441,
+            "path": "results/chartsplit_1213_20261109/GATE1213_PERIOD_RESIDUE_ENTRY.json",
+            "sha256": "c29d994a37cd2e02133222ef9f23c4e59d4fdda33aff334b83180d45f02d386a"
+          },
+          "plant_successes": 4,
+          "status": "PASS"
+        },
+        {
+          "name": "OPEN_PARITY_ENTRY",
+          "nulls_complete_UNSAT": true,
+          "pin": {
+            "bytes": 2416,
+            "path": "results/chartsplit_1213_20261109/GATE1213_OPEN_PARITY_ENTRY.json",
+            "sha256": "d5457feffdbfd406a59b5a87c727b480116e402af5cff2a8d61b0a4bfb38aabb"
+          },
+          "plant_successes": 4,
+          "status": "PASS"
+        }
+      ],
+      "pilot": {
+        "bytes": 1691,
+        "path": "results/chartsplit_1213_20261109/PILOT1213.json",
+        "sha256": "40f7e8203a973026ba2cc0f7357e24f18c3f1a450f562544c8d1c6be7867bfda"
+      },
+      "powered": [
+        "PERIOD_RESIDUE_ENTRY",
+        "OPEN_PARITY_ENTRY"
+      ],
+      "reason": "Powered and gated decoders have no pending/capped recovery calls. The99filter-count/death diagnostics concern separate ablation relaxations, not an uncompleted gated Eye decoder call.",
+      "remaining_gated_decoder_calls": 0,
+      "step": 1213
+    },
+    {
+      "draft": {
+        "bytes": 91081,
+        "path": "results/marathon106_1204_20261108/REQUEST_DRAFT_1204.json",
+        "sha256": "e8fe3211b056b241e19114b678636ed16ba58ba1d74507c4843592fa89a83aef"
+      },
+      "draft_status": "DRAFT_UNSUBMITTED",
+      "eligible": false,
+      "filter_diagnostics": 0,
+      "gates": [],
+      "pilot": {
+        "bytes": 1175,
+        "path": "results/marathon106_1204_20261108/PILOT1204.json",
+        "sha256": "c1952e2066db80cb1ad9b997e16cee6138528d11827639988a78fc081df840c3"
+      },
+      "powered": [],
+      "reason": "Original R pilot unpowered; replacement designs have no powered fresh R pilot or owner gate. Draft expressly requires both before an Eye job.",
+      "remaining_gated_decoder_calls": 0,
+      "step": 1204
+    }
+  ],
+  "rule": "Only a still-needed gated decoder with a powered pilot may be drafted. Do not rerun completed actual-input calls or promote legality/filter diagnostics to a decoder job.",
+  "slot": "LEFT_IDLE",
+  "status": "NO_ELIGIBLE_UNSUBMITTED_GATED_DECODER",
+  "submitted": false
+}
