@@ -46,7 +46,7 @@ def solve(spec,cap):
   if remaining<=.05:unknown=True;break
   disk('solver_key:'+d['name']+':'+str(key));built,root_receipt=construct(spec,key)
   if built is None:attempts.append(dict(key=key,status='ROOT_UNSAT',root=root_receipt));continue
-  m,xs,aa=built;s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.random_seed=1226
+  m,xs,aa=built;s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.random_seed=1223
   # Fair orientation scheduling is frozen. A capped orientation is retained
   # UNKNOWN; exhausting later orientations cannot turn it into UNSAT.
   slice_=min(remaining,max(.1,cap/len(keys)));s.parameters.max_time_in_seconds=slice_
