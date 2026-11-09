@@ -1,0 +1,27 @@
+{
+  "change": "Replace whole-free-cell rejection shuffling by32accepted within-free-run reversals, each preserving no-doubles locally; require>=30changedcells. This changes only the null construction, not the cipher, source or admission thresholds. Preserve the failed initial draw; use wholly new seeds for the complete calibration bank.",
+  "code": {
+    "bytes": 10034,
+    "path": "scripts/m111_1233_bridge_admission.py",
+    "sha256": "8c0cf3ee8a02ed793b30b08df040b25d59f3e070410463515f53d04bc2378ae9"
+  },
+  "completed_initial_cases": 0,
+  "failure": {
+    "bytes": 36115,
+    "path": "generated/m111_1233/outputs/initial_bridge_shuffle_failure.json",
+    "sha256": "a4054a96c621ae8a4bebde12357cf129ee87d80c369073b98c17b547ba584903"
+  },
+  "fresh_cohort": true,
+  "original": {
+    "bytes": 22988,
+    "path": "results/marathon111_1233_20261109/BRIDGE_FREEZE1233.json",
+    "sha256": "8c891c8718b2cb65f43e867b7f32f5878c7b8b8496a3bffb5397c0a500ab5c44"
+  },
+  "seeds": {
+    "nulls": 1233009830000,
+    "plants": 1233009800000,
+    "shuffles": 1233009860000,
+    "witness": 1233009890000
+  },
+  "utc": "2026-11-09T20:37:31.897782+00:00"
+}
