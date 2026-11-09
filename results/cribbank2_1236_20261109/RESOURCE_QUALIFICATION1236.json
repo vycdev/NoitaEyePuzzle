@@ -1,0 +1,15 @@
+{
+  "bank_join_caps": {
+    "A": 3,
+    "B": 4,
+    "CE_per_role": 4,
+    "D": 3
+  },
+  "cause": "The attempted exact-own-command interrupt via pkill was unavailable; a replacement was started before confirming the first had ended.",
+  "correction": "Both tool sessions interrupted with Ctrl-C and reaped at22:01:18UTC. Restart one bounded builder only. No plant, decoder or Eye call had run, and neither builder reached a bank freeze.",
+  "issue": "Two owned bank-build controllers briefly overlapped while recapjob ran; this exceeded the requested one numerical worker during that short pre-plant interval.",
+  "no_gate_credit": true,
+  "other_process_intervention": false,
+  "pkill_result": "sysmon unavailable, no process list or signal returned",
+  "utc": "2026-11-09T22:01:35.194761+00:00"
+}

@@ -1,0 +1,449 @@
+{
+  "A27_v3_SHA": "cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69",
+  "C12_framing": true,
+  "Eye_menu": {
+    "cap": 120,
+    "cutoff": "2026-11-10T01:19:21+00:00",
+    "menu_rule": "Unchanged1235completeequalprefix;realSAT>=decoySAT+4;capsUNKNOWN",
+    "order": "real thenpaireddecoy frozenrankorder;8parents onfirst8entries andanySATentry"
+  },
+  "audit": {
+    "bytes": 1284,
+    "path": "results/cribbank2_1236_20261109/BANK_AUDIT1236.json",
+    "sha256": "e0884f10b965d02ef8da886d3c64c95815e7bccd2866ff2da874e32ed37af7b0"
+  },
+  "bank": {
+    "bytes": 139053,
+    "path": "results/cribbank2_1236_20261109/BANK1236.json",
+    "sha256": "ef1ac08d983babd2cd519e2eebe5e501fa47ad95f7ec85824fd363fa5c2509fe"
+  },
+  "cap_seconds": 120,
+  "code": [
+    {
+      "bytes": 2317,
+      "path": "scripts/cb1236_audit.py",
+      "sha256": "8177d15b01abfe74741c7f732dd3d15ee10fd1334a99ae2aff594b0a5ce0ca71"
+    },
+    {
+      "bytes": 12545,
+      "path": "scripts/cb1236_bank.py",
+      "sha256": "d6c3e922b1a7e156e941c253f83d6e0bc613c195765e67ea06e9ff64ac5e6efc"
+    },
+    {
+      "bytes": 7196,
+      "path": "scripts/cb1236_collect.py",
+      "sha256": "7fd9a11dff7ed180261dea1af74a79c9a2ce1d4c58846ae4acfffe268a0509de"
+    },
+    {
+      "bytes": 5772,
+      "path": "scripts/cb1236_common.py",
+      "sha256": "a07a817603bceeacdf62adeb7c5e8b451c45bb8930de26d08a84011e893b3973"
+    },
+    {
+      "bytes": 5732,
+      "path": "scripts/cb1236_menu.py",
+      "sha256": "bd112bbd8242adffb0dc46fb5e66a99bb75e2c20f0ac0bd9f04d63d0f8aa34ca"
+    },
+    {
+      "bytes": 3068,
+      "path": "scripts/cb1236_model.py",
+      "sha256": "fcfed9ad2ff5e6132303830b9c4963999e69829bbdf07297edc4771613f49bfd"
+    },
+    {
+      "bytes": 5580,
+      "path": "scripts/cb1236_pilot.py",
+      "sha256": "997fb8845c8dccef6f03741d11602ca7005a8eb109d5f6dad8aed9447bbc8f79"
+    },
+    {
+      "bytes": 3127,
+      "path": "scripts/cb1236_prefilter.py",
+      "sha256": "3461d15fef3063b63bdc749af4806522f329134c856ba6f3d1f128da1fb11ad5"
+    },
+    {
+      "bytes": 2404,
+      "path": "scripts/cb1236_public.py",
+      "sha256": "fee9a1fb4c67bc8bb32e5fac8af165ad23253b8f51a90795023a63483e0a7b78"
+    },
+    {
+      "bytes": 1556,
+      "path": "scripts/cb1236_readability.py",
+      "sha256": "661049e7c0720cab0156156d79d5238187bed31c0e4c9771d7077351e86e8594"
+    },
+    {
+      "bytes": 3616,
+      "path": "scripts/cb1236_runtime.py",
+      "sha256": "5aba4397e0c5c974eef5a2b6dbc16030b485918f2489cd362efa64e1f52242fb"
+    },
+    {
+      "bytes": 3996,
+      "path": "scripts/cb1236_sources.py",
+      "sha256": "349eb8d973292f637cab04820ede23ac7e11a8f4eddbeb4faa8951b0768c3d18"
+    },
+    {
+      "bytes": 7898,
+      "path": "scripts/cb1236_stage0.py",
+      "sha256": "06aa3368dc3c5c0d1a0685f7a8e0370a702e4f931bd9799192c4f30cd928c380"
+    }
+  ],
+  "decoder": {
+    "bytes": 137656,
+    "path": "generated/cd1186/cd1186_solver",
+    "sha256": "e5a5e77fa018ecd3b59c9a99f62d7a978439fe0bef1e1d105743b329a4551364"
+  },
+  "decoys": {
+    "bytes": 68685,
+    "path": "results/cribbank2_1236_20261109/DECOYS1236.json",
+    "sha256": "481fd4c15ad4744b7de01d040cbfee5b192d7025e50ec3784f678a447a9fae66"
+  },
+  "model": {
+    "AF_total_paid_bits": 446.5387827019824,
+    "alias_semantics": "Identical named-plaintext encoders modulo one arbitrary commonS83 naming, over every legal9-body source text and all legal body offsets. Plaintext-renaming aliases in ciphertext-only observations are equivalence ambiguities, not identical named encoders.",
+    "base": "PROUHET13",
+    "body_offsets": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
+    "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
+    "counting_first_death_estimate": 318.6940440096142,
+    "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
+    "engine": "CPP",
+    "family": "M1",
+    "first_moment_crossover": 318.6940440096142,
+    "mechanical_paid_bits": 102.43346955104474,
+    "mechanical_schedules": 6847734204276332015460695408640,
+    "multipliers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "naming": "One arbitrary common S83 glyph permutation",
+    "naming_paid_bits": 413.8993006704089,
+    "offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "periods": [
+      13,
+      17,
+      19,
+      23
+    ],
+    "post49": "phase=(t-ALIGN[b]+offset[b])modP; inherited public body chart",
+    "powers": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      37,
+      39,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      69,
+      71,
+      73,
+      75,
+      77,
+      79,
+      81
+    ],
+    "pre49": "phase=t modP, identical for all bodies",
+    "r": 6,
+    "rank": "Raw k0..15; exact canonical rank/shift quotient k0..5",
+    "ranks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "revision": 2,
+    "shift_mode": "shared",
+    "shifts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "shrink": 0,
+    "source_order": "abcdefghijklmnopqrstuvwxyz ",
+    "source_sites": "u*(a+1)^e+c mod83; one sharedc",
+    "steps": [
+      1
+    ],
+    "target": 250,
+    "tau_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "total_paid_bits": 516.3327702214536
+  },
+  "pilot": {
+    "decoy_seeds": [
+      612360100000,
+      612360100001,
+      612360100002,
+      612360100003,
+      612360100004,
+      612360100005,
+      612360100006,
+      612360100007
+    ],
+    "max_seconds": 1500,
+    "plants": 8,
+    "seeds": [
+      612360000000,
+      612360000001,
+      612360000002,
+      612360000003,
+      612360000004,
+      612360000005,
+      612360000006,
+      612360000007
+    ],
+    "source": "Unchanged1220segmentedpublicsourcepacket from4reservedbooks; noBANK1193literaloverwrites. Deterministic rejection of openingerrors/historycollisions before any encoding, never solver-conditioned.",
+    "source_draw_block": [
+      612360300000,
+      612360399999
+    ],
+    "success": "8/8trueopenings passsameopening/maskprefilter and >=6/8exact1027/1027 independentlyreencryptingdecoderrecoveries;0decoyqualifiers. All16outputs sealedbeforeanswers.",
+    "workers": 1
+  },
+  "sources": {
+    "bytes": 30381,
+    "path": "results/cribbank2_1236_20261109/BANK_SOURCES1236.json",
+    "sha256": "e8e1bdf8c9ea11f12945ab2dce0839c08cf987e24c822c147a45f9a9dd8403b5"
+  },
+  "status": "FROZEN_BEFORE_EYE_AND_PLANTS",
+  "utc": "2026-11-09T22:05:19.294991+00:00"
+}

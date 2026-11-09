@@ -59,7 +59,7 @@ def checkpoint(label):
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
     subprocess.run(['git','diff','--cached','--check'],check=True)
     if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
-    subprocess.run(['git','-c','pack.threads=1','commit','-m','CRIBRECAP step1236: '+label],check=True)
+    subprocess.run(['git','-c','pack.threads=1','commit','-m','CRIBBANK2 step1236: '+label],check=True)
     for _ in range(15):
         if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
         subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)

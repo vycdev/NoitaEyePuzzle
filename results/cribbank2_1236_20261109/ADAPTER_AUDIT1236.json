@@ -1,0 +1,167 @@
+{
+  "C12_S3_symbolic_support": true,
+  "no_Eye_input": true,
+  "no_fresh_recovery_plants": true,
+  "prefix_checks": [
+    {
+      "MENU_EXCESS": "MENU_EXCESS",
+      "by_kind": {
+        "decoy": {
+          "UNSAT": 4
+        },
+        "parent": {},
+        "real": {
+          "SAT": 4
+        }
+      },
+      "caps_are_UNKNOWN": true,
+      "complete_equal_prefix": 4,
+      "completed": 8,
+      "prefix_decoy_SAT": 0,
+      "prefix_real_SAT": 4
+    },
+    {
+      "MENU_EXCESS": "NO_MENU_EXCESS",
+      "by_kind": {
+        "decoy": {
+          "UNSAT": 3
+        },
+        "parent": {},
+        "real": {
+          "SAT": 3
+        }
+      },
+      "caps_are_UNKNOWN": true,
+      "complete_equal_prefix": 3,
+      "completed": 6,
+      "prefix_decoy_SAT": 0,
+      "prefix_real_SAT": 3
+    },
+    {
+      "MENU_EXCESS": "NO_MENU_EXCESS",
+      "by_kind": {
+        "decoy": {
+          "CAPPED": 1,
+          "UNSAT": 3
+        },
+        "parent": {},
+        "real": {
+          "SAT": 4
+        }
+      },
+      "caps_are_UNKNOWN": true,
+      "complete_equal_prefix": 2,
+      "completed": 8,
+      "prefix_decoy_SAT": 0,
+      "prefix_real_SAT": 2
+    }
+  ],
+  "projected_rank": 69,
+  "scientific_ASTs": [
+    {
+      "functions": [
+        "T",
+        "check",
+        "config",
+        "draw",
+        "encode",
+        "legal",
+        "replay",
+        "result_key"
+      ],
+      "module": "model",
+      "unchanged_scientific_AST": true
+    },
+    {
+      "functions": [
+        "Native",
+        "fullcrib",
+        "rows",
+        "serialize",
+        "vec"
+      ],
+      "module": "runtime",
+      "unchanged_scientific_AST": true
+    },
+    {
+      "functions": [
+        "prefilter"
+      ],
+      "module": "prefilter",
+      "unchanged_scientific_AST": true
+    },
+    {
+      "functions": [
+        "Corpus",
+        "source_packet"
+      ],
+      "module": "sources",
+      "unchanged_scientific_AST": true
+    }
+  ],
+  "status": "PASS",
+  "summary_source": {
+    "bytes": 6827,
+    "path": "scripts/cf1232_job.py",
+    "sha256": "fd3581b550520213fcf3b45ee959af7345cd790abdf1ad2b29d5c6c3f258b26e"
+  },
+  "symbolic_tie_faults": [
+    {
+      "caught": true,
+      "cell": [
+        0,
+        0
+      ]
+    },
+    {
+      "caught": true,
+      "cell": [
+        0,
+        1
+      ]
+    },
+    {
+      "caught": true,
+      "cell": [
+        0,
+        2
+      ]
+    },
+    {
+      "caught": true,
+      "cell": [
+        0,
+        3
+      ]
+    },
+    {
+      "caught": true,
+      "cell": [
+        0,
+        4
+      ]
+    },
+    {
+      "caught": true,
+      "cell": [
+        0,
+        5
+      ]
+    },
+    {
+      "caught": true,
+      "cell": [
+        0,
+        6
+      ]
+    },
+    {
+      "caught": true,
+      "cell": [
+        0,
+        7
+      ]
+    }
+  ],
+  "utc": "2026-11-09T22:03:19.968982+00:00"
+}
