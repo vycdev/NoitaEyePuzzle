@@ -1,0 +1,31 @@
+{
+  "base": {
+    "bytes": 8546,
+    "path": "scripts/tk1234_anneal.cpp",
+    "sha256": "dec75b9ccc04dcd93ab880cf7228a8402f719dcba81eac4a34cca9f1fba4dc73"
+  },
+  "binary": {
+    "bytes": 259688,
+    "path": "generated/tk1234/localanneal",
+    "sha256": "14631712f734260eaa2ffac8ba8ed13a4c9fe41421a1e6a2e70659b30e9ecc4f"
+  },
+  "command": [
+    "clang++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I",
+    "/Users/vycdev/code/NoitaEyePuzzle/generated/tk1234/include",
+    "/Users/vycdev/code/NoitaEyePuzzle/scripts/tk1234_localanneal.cpp",
+    "-o",
+    "/Users/vycdev/code/NoitaEyePuzzle/generated/tk1234/localanneal"
+  ],
+  "model": "Same legal TC2; local same-glyph routes are objective guidance only. Source after first missing character is inferred by a complete-key decode, with no guessed release letters.",
+  "seconds": 9.769715916947462,
+  "source": {
+    "bytes": 12147,
+    "path": "scripts/tk1234_localanneal.cpp",
+    "sha256": "d3561d5694b272ac2247f947d4357a6779a70cf086db458564ec490adf3d45ab"
+  },
+  "utc": "2026-11-09T21:19:07.501913+00:00"
+}

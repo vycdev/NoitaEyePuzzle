@@ -2,10 +2,10 @@
 from tk1234_model import *
 from concurrent.futures import ThreadPoolExecutor
 def call(tag,p,cap):
-    clock('launch:'+tag,True);p=dict(p,cap=max(.05,cap-.25));ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists();write(ip,p);tick=time.monotonic();native=p.get('engine') in ('native','anneal');source={'cpsat':'scripts/tk1234_cpsat.py','cpchart':'scripts/tk1234_cpchart.py'}.get(p.get('engine'),'scripts/tk1234_solver.py');solver_pin=pin(ROOT/(('scripts/tk1234_anneal.cpp' if p.get('engine')=='anneal' else 'scripts/tk1234_native.cpp') if native else source))
+    clock('launch:'+tag,True);p=dict(p,cap=max(.05,cap-.25));ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists();write(ip,p);tick=time.monotonic();native=p.get('engine') in ('native','anneal','localanneal');source={'cpsat':'scripts/tk1234_cpsat.py','cpchart':'scripts/tk1234_cpchart.py'}.get(p.get('engine'),'scripts/tk1234_solver.py');native_source={'anneal':'scripts/tk1234_anneal.cpp','localanneal':'scripts/tk1234_localanneal.cpp'}.get(p.get('engine'),'scripts/tk1234_native.cpp');solver_pin=pin(ROOT/(p.get('engine_source',native_source) if native else source))
     watchdog=False
     with (G/f'outputs/{tag}.log').open('w') as log:
-        binary=ROOT/p['engine_binary'] if p.get('engine_binary') else G/('anneal' if p.get('engine')=='anneal' else 'native')
+        binary=ROOT/p['engine_binary'] if p.get('engine_binary') else G/({'anneal':'anneal','localanneal':'localanneal'}.get(p.get('engine'),'native'))
         command=[str(binary),str(ip),str(op)] if native else [PY,'-B',str(ROOT/source),str(ip),str(op)]
         proc=subprocess.Popen(command,stdout=log,stderr=subprocess.STDOUT,env=os.environ.copy())
         event('CHILDREN1234',dict(action='launch',tag=tag,pid=proc.pid));last=tick
@@ -23,7 +23,11 @@ def call(tag,p,cap):
         prog=read(str(op)+'.progress.json') if Path(str(op)+'.progress.json').exists() else {}
         write(op,dict(status='CAPPED' if watchdog else 'ERROR',reason='OWN_CHILD_TIME_LIMIT' if watchdog else 'MISSING_OUTPUT_EXIT_'+str(code),keys=[],seconds=time.monotonic()-tick,progress=prog))
     out=read(op);write(G/f'outputs/{tag}.seal.json',dict(utc=utc(),input=pin(ip),output=pin(op),before_answer_reveal=True))
-    for k in out['keys']:verify(p,k)
+    for k in out['keys']:
+        verify(p,k)
+        for name,value in p.get('fixed_key',{}).items():assert k[name]==value
+        if 'fixed_T' in p:assert k['T']==p['fixed_T']
+        if 'fixed_q' in p:assert k['q']==p['fixed_q']
     row=dict(tag=tag,status=out['status'],seconds=out['seconds'],wall_seconds=time.monotonic()-tick,cap_seconds=cap,keys=len(out['keys']),input=pin(ip),output=pin(op),progress=out.get('progress'),code=code,solver_code_at_launch=solver_pin)
     if native:row['binary_at_launch']=pin(binary)
     log=R/'PLANTS1234.jsonl'

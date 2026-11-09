@@ -27660,7 +27660,7 @@ The S3 root rejected all 34 continuing-transport hosts on the Eye and all eight 
 |TC2 lazy row supports|Exact bitset triangle/disjoint-edge projection,1000/1000independent finite support oracles;30/30native complete-key-set controls.|No5.6million-action domain lists. Legal even radius2,83cards,A27,reset/emission/no-double unchanged.|
 |Known-plaintext key solver|Text+actions supplied4/4full-size exact naming/re-encryption in.234–.310seconds. Hidden-action and hidden-text development pilots cap.|The text+action control is stronger information than the1231actions-only component; it does not regrade that result or pass an owner gate.|
 |Integer route and glyph-chart comparison|30/30complete reduced key sets per CP-SAT route and supplied-action chart encoding.|One numerical worker per call; no Eye input, no recovery credit from correctness controls.|
-|TC/K0 partial-text and decoding gate|stage1_complete checkpoint; see [report](TCKEY_20261109.md) and compact receipts.|CAPPED is UNKNOWN. No Eye fit unless fresh owner gate passes.|
+|TC/K0 partial-text and decoding gate|stage2_complete checkpoint; see [report](TCKEY_20261109.md) and compact receipts.|CAPPED is UNKNOWN. No Eye fit unless fresh owner gate passes.|
 <!-- END_TCKEY_ROWS1234 -->
 
 

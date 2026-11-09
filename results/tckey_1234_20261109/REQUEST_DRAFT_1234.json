@@ -1,0 +1,48 @@
+{
+  "caps": {
+    "known_naming": 3600,
+    "known_text_only": 7200,
+    "partial": 1800
+  },
+  "engine": "Exact row-support native search plus bidirectional canonical-endpoint CP-SAT/CDCL comparisons.",
+  "engine_pins": [
+    {
+      "bytes": 16131,
+      "path": "generated/tk1234/frozen_stage2/tk1234_native.cpp",
+      "sha256": "7c14f87d6ccd42fead40941caf705aead2fecd41588e1eda5fd5901764c7ff3c"
+    },
+    {
+      "bytes": 2168,
+      "path": "generated/tk1234/frozen_stage2/tk1234_support.inc",
+      "sha256": "fda63377b8f2d8ac21a2dfacbd2a3fd44a57c1da940817a8195620f7ab1a1f8b"
+    },
+    {
+      "bytes": 9209,
+      "path": "scripts/tk1234_cpsat.py",
+      "sha256": "f7c45a24d18348fe24f2d18054de7f6685588f0423b79e9316eeff1adae5fa38"
+    },
+    {
+      "bytes": 17659,
+      "path": "scripts/tk1234_solver.py",
+      "sha256": "f11ef50d5812ae45378cad89e783adc184e59fb00390ce4421125758aadd3707"
+    }
+  ],
+  "evidence": {
+    "bytes": 133402,
+    "path": "results/tckey_1234_20261109/STAGE2_1234.json",
+    "sha256": "68559dc510ebe23c0a1f2ce1a94dbec23d4120f8c50e194374d2b3da3b5b4152"
+  },
+  "expected_hours": "Known-naming plus known-text cohorts alone:12CPUhours /2workers=6awakehours worst case; full six-rung partial ladder adds12CPUhours/6awakehours, plus controls/overhead. Expected requested worst-case12\u201314awakehours. Stopping after a failed rung is allowed only in that future frozen plan.",
+  "ladder": [
+    "4fresh2EN2FI fulltext+naming with3600s/call",
+    "Only after3/4pass:4freshfulltextunknownnaming/actions with7200s/call",
+    "Only after3/4pass:partial100/50/25/opening24/opening12/nothing with1800s/call",
+    "Fresh independent owner98%+equivalence4+4gate required before any Eye fit"
+  ],
+  "prerequisites": "No recovery claim from a cap. Preserve all inputs, held-back gate books, standing owner gate and frozen settings. At most2numericalworkers. This executor submits no job.",
+  "purpose": "Synthetic TC/K0 known/partial-plaintext puzzle key recovery, not an Eye call.",
+  "status": "DRAFT_ONLY_UNSUBMITTED",
+  "submission_owner": "lane3",
+  "submitted": false,
+  "utc": "2026-11-09T21:47:41.819760+00:00"
+}
