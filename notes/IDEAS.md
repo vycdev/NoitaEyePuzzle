@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1260 -->
+## Daily summary — November 10, 2026, step 1260
+
+We are testing whether card names can be learned jointly with legal moves for practice puzzles.
+The new converter will use moved cards before asking the exact solver to finish the key.
+Two English and two Finnish works were reserved before any new practice puzzle was made.
+Larger tests will proceed only when the required smaller tests pass.
+No readable Eye text has appeared, and this run uses synthetic messages only.
+<!-- END_DAILY_STEP1260 -->
+
 <!-- BEGIN_DAILY_STEP1256 -->
 ## Daily summary — November 10, 2026, step 1256
 
