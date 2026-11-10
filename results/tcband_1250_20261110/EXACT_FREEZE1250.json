@@ -1,0 +1,127 @@
+{
+  "encoder": {
+    "bytes": 4387,
+    "path": "results/tcband_1250_20261110/ENCODER1250.json",
+    "sha256": "1ff170ab2122c75687fde71577c896680c8751617c5defa605ba6a73faae416d"
+  },
+  "generator_amendment": {
+    "bytes": 912,
+    "path": "results/tcband_1250_20261110/GENERATOR_AMENDMENT1250.json",
+    "sha256": "177389136abb09599a9a36311d8b382d31a240f8bb40a824100dbb12414fc8d0"
+  },
+  "implementation": [
+    {
+      "bytes": 1974,
+      "path": "scripts/sb1250_budget.py",
+      "sha256": "7cf8d92a1734703a652914a61bfbd4f3329672be4f62c156ec755f25e5439616"
+    },
+    {
+      "bytes": 5325,
+      "path": "scripts/sb1250_campaign.py",
+      "sha256": "04fde29485b20b0a26663cb0ee561bcfbc94d45e94261d57cc897bfe0dc68e08"
+    },
+    {
+      "bytes": 3119,
+      "path": "scripts/sb1250_common.py",
+      "sha256": "4db5246c30a8e256e811407ac872947cac6c05d6148c50e3ac48b7825ae7f332"
+    },
+    {
+      "bytes": 3952,
+      "path": "scripts/sb1250_controls.py",
+      "sha256": "d5b790c8aef8a148519ac834545997c3a99b17e6cbd5c013105155969af7462c"
+    },
+    {
+      "bytes": 3931,
+      "path": "scripts/sb1250_exactcampaign.py",
+      "sha256": "503eec253d7a9adf4796338d46e92b7ff5a4c2d614bf33e1393e39a44cc821ba"
+    },
+    {
+      "bytes": 3952,
+      "path": "scripts/sb1250_exactgen.py",
+      "sha256": "02e74bce1037a8f7ad1c3fc1fc9520794b634c99cbc9b0994da03e72a04fa224"
+    },
+    {
+      "bytes": 6170,
+      "path": "scripts/sb1250_model.py",
+      "sha256": "ab2fde459e416f3b63abce7e12f5d014704635a8aa544684af46d1550bcb5290"
+    },
+    {
+      "bytes": 2085,
+      "path": "scripts/sb1250_probes.py",
+      "sha256": "ed007f76dbde36b3c07166c53b0688b989e7c8d2f8fde52cb890c221dac128fe"
+    },
+    {
+      "bytes": 5189,
+      "path": "scripts/sb1250_solver.py",
+      "sha256": "97f962e2fc693aa9198fbcac6fd7128eab49f89d5c7fd1c44f1ece5432846a9c"
+    },
+    {
+      "bytes": 1770,
+      "path": "scripts/sb1250_sourcefix.py",
+      "sha256": "bd579412c7f164a540990858991fc3511238faa64c18c0866a80c4e1d56fa75c"
+    },
+    {
+      "bytes": 6596,
+      "path": "scripts/sb1250_stage0.py",
+      "sha256": "452ca776e457b22576fd33785edccf588184db5342e6bbbcc5598eb495f40536"
+    },
+    {
+      "bytes": 2171,
+      "path": "scripts/sb1250_consensus.cpp",
+      "sha256": "279fea980fc8b57b677291dbb7e9cc34f636e35d2830baeb354a875475b3ef7d"
+    },
+    {
+      "bytes": 39160,
+      "path": "generated/sb1250/consensus",
+      "sha256": "646a7e458e626f62845b7f7f15d34748d17d5eebf8f46c3bcef0bdf5b85d3847"
+    }
+  ],
+  "no_gate_or_Eye_call": true,
+  "no_initial_variant_credit": true,
+  "pilot_tree": {
+    "16": {
+      "fail": 8,
+      "pass": 32
+    },
+    "2": "terminal",
+    "24": "terminal",
+    "32": {
+      "fail": 24,
+      "pass": 48
+    },
+    "4": {
+      "fail": 2,
+      "pass": 16
+    },
+    "48": "terminal",
+    "8": "terminal"
+  },
+  "probes": {
+    "bytes": 73082,
+    "path": "results/tcband_1250_20261110/PROBES1250.json",
+    "sha256": "771e7a197cfd0b6da6a66a1b983cdf3b745f59a415d0a8cad7945b75362e9cef"
+  },
+  "seeds": [
+    1250001300000,
+    1250001999999
+  ],
+  "settings": {
+    "fixed_base_fraction": 0.3,
+    "full_seconds": 600,
+    "initial_constraints": "shortest max16orN unique word equations",
+    "max_power": 48,
+    "pilot_seconds": 300,
+    "refinement_batch": 32,
+    "robust_fraction": 0.2,
+    "unfixed_base_fraction": 0.5,
+    "workers": 1
+  },
+  "source": {
+    "bytes": 3699,
+    "path": "results/tcband_1250_20261110/SOURCES1250.json",
+    "sha256": "b0aee1d63df4e4212ef775ba3b298cabb2591e77fca8530d127c96f11ef09fb6"
+  },
+  "source_book_selection": "Each four-plant cohort alternates the two reserved books within each language by seed parity.",
+  "success_rule": "Pilot2/2 legal keys and full replay; highest pilot pass and one levelup full4plants+2nulls,3/4 and no certified readable null. K text/q supplied: no text-discovery claim.",
+  "utc": "2026-11-10T11:33:15.050118+00:00"
+}

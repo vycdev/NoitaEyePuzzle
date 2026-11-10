@@ -10,7 +10,13 @@ def moves(B,T):return [[B[x]for x in p]for p in T]
 def keygen(seed,s,n=83,a=27):
  rng=random.Random(seed);B=list(range(n));rng.shuffle(B);T=[]
  for _ in range(a):
-  p=list(range(n));sites=rng.sample(range(n),s);ys=sites[:];rng.shuffle(ys)
+  p=list(range(n));sites=rng.sample(range(n),s);ys=sites[:]
+  # Rejection from uniform S_s gives a uniform derangement of the selected set.
+  # The support is exactly s (the solver's legal domain remains support<=s).
+  assert s!=1
+  while s:
+   rng.shuffle(ys)
+   if all(x!=y for x,y in zip(sites,ys)):break
   for x,y in zip(sites,ys):p[x]=y
   T.append(p)
  q=list(range(n));rng.shuffle(q);return dict(B=B,T=T,q=q)
@@ -63,6 +69,7 @@ def plant(lang,seed,s):
  pt,recipe=source(lang,seed);k=keygen(seed+10000,s);ct=encode(pt,k);assert physical(pt,k)==ct
  p=dict(n=83,a=27,s=s,ciphertext=ct,crib=pt,q=k['q'],copies=[[x[0],x[1],y[0],y[1],1]for x,y in schema()[0]])
  answer=dict(seed=seed,language=lang,plaintext=pt,key=k,source=recipe,source_law='Fresh reserved prose paragraphs, A27 accent fold, projected onto the pinned S3 text equalities; patched prose.',no_double_condition=False)
+ answer['generator']='uniform random B; independent uniform s-subset plus uniform derangement on it, exact support s'
  return p,answer
 def verify(p,k):
  n=p['n'];a=p['a'];assert sorted(k['B'])==list(range(n));assert len(k['T'])==a;assert sorted(k['q'])==list(range(n))
