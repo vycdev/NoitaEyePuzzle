@@ -3,6 +3,8 @@ from tw1249_campaign import *
 def freeze():
  clock('stage3_new_freeze');assert read(R/'CONTROLS1249.json')['status']=='PASS';folder=G/'frozen/new';folder.mkdir(parents=True,exist_ok=True);target=folder/'tw1249_solver.py';assert not target.exists();shutil.copyfile(ROOT/'scripts/tw1249_solver.py',target)
  dump('FREEZE_new1249',dict(utc=utc(),novelty=pin(R/'NOVELTY1249.json'),controls=pin(R/'CONTROLS1249.json'),solver=[pin(target)],worker=pin(ROOT/'scripts/tw1249_worker.py'),campaign=pin(ROOT/'scripts/tw1249_campaign.py'),orchestration=pin(Path(__file__)),sources=pin(R/'SOURCES1249.json'),protocol=pin(R/'PROTOCOL1249.json'),per_case_pilot=300,per_case_full=600,selection='First complete independently verified legal key; no language scoring. All outputs sealed before grading.',nulls='Same conservative2paired isomorph-preserving shuffles; any legal null key fails.',unknown_order=read(R/'PROTOCOL1249.json')['unknown_order'],levels=[1,2,4,8,16],extension='Only if a full16cohort powers: pilot26thenfull4+2at26. Only if26powers: two freshTplants at600s, qunknown, whole text known, all26nonzero moves unknown. No gate or Eye call.',seed_rule='1249001000000+1000000+1000*k+(0pilot/100full)+i. ConditionalT1249003000000+i.',solver_parameters=dict(random_seed=1249,threads=1,max_memory_MiB=2048)))
+ import z3,platform
+ dump('RUNTIME1249',dict(utc=utc(),python=sys.version,z3=z3.get_version_string(),platform=platform.platform(),max_native_threads_per_worker=1,common=pin(ROOT/'scripts/tw1249_common.py')))
  checkpoint('Freeze new solver and ladder before fresh plants')
 def t_pilot():
  clock('stage4_T_pilot');name='new_T_pilot';cases=[]

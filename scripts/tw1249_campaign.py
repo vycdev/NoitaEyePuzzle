@@ -5,7 +5,7 @@ import tc1245_common as oldc
 import tc1245_model as model
 # Only new bookkeeping locations change. The historical puzzle law is unchanged.
 oldc.G=G
-os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),PYTHONPYCACHEPREFIX=str(G/'cache'))
+os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),PYTHONPYCACHEPREFIX=str(G/'cache'),XDG_CACHE_HOME=str(G/'cache'))
 @functools.lru_cache(None)
 def corpus(lang,role):
  out=[]
