@@ -71,6 +71,12 @@ def build(round_number=0,change='single_card'):
  elif change.startswith('jitter:'):
   value=change.split(':')[1];old=re.search(r'return [0-9.]+\*\(-log',s)[0];s=s.replace(old,'return '+value+'*(-log')
  elif change=='source_parity':pass
+ elif change=='cut_prefix_boundary':
+  old='Factor f;f.n=n;';assert s.count(old)==1;s=s.replace(old,old+'if(t-n+1<12&&t>=12)continue;',1)
+ elif change=='bridge_priority':
+  old='s.pos[b]<s.pos[chosen]';assert s.count(old)==1;s=s.replace(old,'body_priority[b]<body_priority[chosen]');s=s.replace(' int lens[9],',' int body_priority[9]={6,7,8,5,2,0,3,1,4};\n int lens[9],',1)
+ elif change=='strong_every_fresh':
+  old='int t=s.pos[b],cl=cid[b][t];bool change=false;';assert old in s;s=s.replace(old,'int t=s.pos[b],cl=cid[b][t];bool fresh=s.val[cl]==255;bool change=false;');s=s.replace('return propagate(s,at[b][s.pos[b]]>=0||(nodes%64==0));','return propagate(s,fresh||at[b][s.pos[b]]>=0||(nodes%64==0));')
  elif change!='single_card':raise ValueError(change)
  source=ROOT/'scripts'/f'ot1240_solver_single{round_number}.cpp';source.write_text(s);binary=G/f'solver_single{round_number}';subprocess.run(['clang++','-O3','-std=c++17',str(source),'-o',str(binary)],check=True,env=os.environ.copy());dump(f'TAIL_CHANGE{round_number}_1240',dict(utc=utc(),round=round_number,change=change,source=pin(source),binary=pin(binary),base=pin(ROOT/'scripts'/('ot1240_solver.cpp'if round_number==0 else f'ot1240_solver_single{round_number-1}.cpp')),note='Each later round freezes exactly one search change and uses new plants; no graded packet rerun or source-prior retuning.'))
  if change=='regin':
