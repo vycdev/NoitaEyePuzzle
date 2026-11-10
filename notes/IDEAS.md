@@ -4,7 +4,7 @@
 We built a different solver that treats every card action as a complete rearrangement.
 The new solver passed all sixty small puzzle checks and thirty full practice round trips.
 The broader repeated-passage assumption needs at least four changed copied cells in a weaker consistency model.
-The completed fresh recovery cohorts solved 0 of 4 practice messages under the required accuracy rule.
+The completed fresh recovery cohorts solved 0 of 8 practice messages under the required accuracy rule.
 No readable Eye text has appeared, and real-message fitting remains behind the recovery gate.
 <!-- END_DAILY_STEP1245 -->
 
@@ -27935,6 +27935,7 @@ Twelve corrected copied-pattern designs and 9 further variants were tested under
 |Action-matrix SAT for TC/K0|A different complete action representation may solve known-text keys before opening-only recovery; exact reduced/full-key/fault controls first.|UNCLEAR for recovery/exclusion. Both arms match30/30prior complete finite key sets; five complete action domains agree;30/30fresh full-size keys replay30,810characters and6/6faults reject. [Report](TCACT_20261110.md).|
 |Independent404-tie discovery source root|Literal copied passages must admit bijective transported charts.|NOTHING for the literal expanded source premise:9/9Eye/parent roots contradict. Exact Eye relaxation repair minimum4; parent0minimum11; seven other repair searches cap with lower bounds8–15. No full-key or actual-plaintext minimum claim.|
 |explain_S3|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|fold_S3|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |pilot_DISCOVERY|Fresh sealed 2plants/0paired nulls,600seconds/case.|UNCLEAR: owner0/2, strict0/2; null legal outputs0/0; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |pilot_S3|Fresh sealed 2plants/0paired nulls,600seconds/case.|UNCLEAR: owner0/2, strict0/2; null legal outputs0/0; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |Gate and actual-input route|A powered L49,OT12orRrung, then a separately frozen fresh4+4gate, is required.|NOT_RUN unless separately recorded; no fitted Eye call or readable Eye text at this checkpoint.|

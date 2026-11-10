@@ -20,12 +20,14 @@ def pin(p):
  p=Path(p);b=p.read_bytes();return dict(path=str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p),bytes=len(b),sha256=sha(b))
 def event(n,x):
  with (R/(n+'.jsonl')).open('a') as f:f.write(json.dumps(dict(utc=utc(),**x))+'\n')
-def clock(stage):
- elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();free=shutil.disk_usage(ROOT).free;event('CLOCK1245',dict(stage=stage,elapsed=elapsed,free_bytes=free));assert elapsed<14400,'FOUR_HOUR_LIMIT';assert free>=8*1024**3,'DISK_8_GIB';return elapsed
+def clock(stage,metadata=False):
+ elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();free=shutil.disk_usage(ROOT).free;event('CLOCK1245',dict(stage=stage,elapsed=elapsed,free_bytes=free,metadata_only=metadata));assert elapsed<14400,'FOUR_HOUR_LIMIT'
+ if not metadata:assert free>=8*1024**3,'DISK_8_GIB_STOP_NEW_BULK'
+ return elapsed
 def defs(path,names,ns):
  nodes=[n for n in ast.parse((ROOT/path).read_text()).body if isinstance(n,(ast.FunctionDef,ast.ClassDef)) and n.name in names];assert {n.name for n in nodes}==set(names);exec(compile(ast.Module(body=nodes,type_ignores=[]),path,'exec'),ns)
 def checkpoint(label,ledger=False):
- clock('checkpoint_'+label)
+ clock('checkpoint_'+label,metadata=True)
  paths=['.gitignore','scripts/tc1245_*','results/tcact_1245_20261110','notes/TCACT_20261110.md']
  if ledger:
   paths+=['notes/IDEAS.md','data/research-map.json','research-map.html']

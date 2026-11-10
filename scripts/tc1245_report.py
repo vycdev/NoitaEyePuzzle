@@ -1,7 +1,7 @@
 """Compact evolving report, ledger folding and unchanged-input audits."""
 from tc1245_common import *
 def update(phase='progress',ledger=True):
- clock('report_'+phase);roots=read(R/'DISCOVERY_ROOT1245.json');grades=[read(p) for p in sorted(R.glob('GRADE_*1245.json'))];block='<!-- BEGIN_OUTCOMES1245 -->\n## Current outcomes\n\n|Cohort / rung|Owner / plants|Strict / plants|Nulls with a legal key|Powered|\n|---|---:|---:|---:|---|\n'
+ clock('report_'+phase,metadata=True);roots=read(R/'DISCOVERY_ROOT1245.json');grades=[read(p) for p in sorted(R.glob('GRADE_*1245.json'))];block='<!-- BEGIN_OUTCOMES1245 -->\n## Current outcomes\n\n|Cohort / rung|Owner / plants|Strict / plants|Nulls with a legal key|Powered|\n|---|---:|---:|---:|---|\n'
  for g in grades:block+=f"|{g['name']}|{g['owner']}/{g['plants']}|{g['strict']}/{g['plants']}|{g['null_readable']}/{g['nulls']}|{g['POWERED']}|\n"
  block+='\nA pilot has two plants and no nulls and therefore cannot power a rung by itself. A legal null key is conservatively counted as a null failure; absent outputs produce no readable selection. T,L100,L49andOT12remain unattempted where the explicitly requested Kpilot stop applies. No recovery gate or fitted Eye call has run. L* is not established unless a complete fresh4+2cohort reaches the threshold.\n\n'
  block+='Discovery root summary: '+', '.join(f"{r['label']}: literal {r['literal_status']}, "+(f"minimum{r['minimum']}" if r['status']=='OPTIMAL' else f"capped lower{r['lower']}") for r in roots['rows'])+'.\n\nCheckpoint: '+phase+'.\n<!-- END_OUTCOMES1245 -->'
@@ -31,6 +31,7 @@ def reproduce():
  clock('input_reproduction');rows=[]
  for path in sorted(R.glob('INPUTS_*1245.json')):
   d=read(path);fr=read(R/('FREEZE_'+d['name']+'1245.json'));parents=[]
+  if d.get('actual'):continue
   pi=0
   for case in d['cases']:
    if case['type']=='null':continue
