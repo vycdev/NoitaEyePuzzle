@@ -1,4 +1,4 @@
-Twelve corrected copied-pattern designs and 2 further variants were tested under the original skeleton, while all twelve also received a separate expanded-skeleton admission panel. No readable Eye text appeared; 1 canonical designs showed the required Eye-survives contrast, 0 its inverse, and 2 complete gated Eye searches found zero legal keys.
+Twelve corrected copied-pattern designs and 4 further variants were tested under the original skeleton, while all twelve also received a separate expanded-skeleton admission panel. No readable Eye text appeared; 1 canonical designs showed the required Eye-survives contrast, 0 its inverse, and 4 complete gated Eye searches found zero legal keys.
 
 |Tier|ID|Hypothesis and overlap|Result|
 |---|---|---|---|
@@ -15,5 +15,7 @@ Twelve corrected copied-pattern designs and 2 further variants were tested under
 |1|1243-C_LENGTH_WEAVE|Graph-reference redundancy and a finite causal27-of83reader; explicit extension; no1233actionhost.|EYE_CONTRAST;EyeSURVIVES,parents7/8dead,newshuffles7/8dead.ExpandedactualS3pass0/200; no broader family exclusion. [Report](../MARATHON113_20261110.md).|
 |1|1243-C_REVERSE_END_CHECK|Graph-reference redundancy and a finite causal27-of83reader; new specified composition; no1233actionhost.|NO_CONTRAST;EyeREJECTS,parents5/8dead,newshuffles8/8dead.ExpandedactualS3pass0/200; no broader family exclusion. [Report](../MARATHON113_20261110.md).|
 |1|1243-TAIL0|Frozen causal-reader variant of closest corrected design;23jointbits.|NO_CONTRAST;gatePASS;Eyelegalkeys0. [Report](../MARATHON113_20261110.md).|
-|1|1243-TAIL1|Frozen causal-reader variant of closest corrected design;22jointbits.|INCOMPLETE;gatepending;Eyelegalkeysnot run. [Report](../MARATHON113_20261110.md).|
+|1|1243-TAIL1|Frozen causal-reader variant of closest corrected design;22jointbits.|NO_CONTRAST;gatePASS;Eyelegalkeys0. [Report](../MARATHON113_20261110.md).|
+|1|1243-TAIL2|Frozen causal-reader variant of closest corrected design;22jointbits.|NO_CONTRAST;gatePASS;Eyelegalkeys0. [Report](../MARATHON113_20261110.md).|
+|1|1243-TAIL3|Frozen causal-reader variant of closest corrected design;22jointbits.|INCOMPLETE;gatepending;Eyelegalkeysnot run. [Report](../MARATHON113_20261110.md).|
 |1|1243-LEGACY-GEOMETRY|Obsolete54/57/60entryadapter; alloriginalreceiptsretained.|Uncredited for canonical task fulfillment;2legacyEye0keycalls not included above. [Correction](../MARATHON113_20261110.md).|
