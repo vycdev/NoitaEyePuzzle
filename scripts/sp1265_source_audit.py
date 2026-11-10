@@ -2,7 +2,7 @@
 from sp1265_setup import *
 
 def main():
- clock('stage0_linked_alias_completion',True);index=read(G/'audit.json');nums=set(index['numeric']);titles=set(index['titles']);strings=set(index['strings']);rows=[]
+ clock('stage0_linked_alias_completion',True);subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True);index=audit();write(G/'audit_final.json',index);nums=set(index['numeric']);titles=set(index['titles']);strings=set(index['strings']);rows=[]
  for book in read(R/'SOURCES1265.json')['books']:
   conflicts=[]
   if norm(book['title'])in titles or norm(book['title'])in strings:conflicts.append('WHOLE_TITLE')
@@ -14,6 +14,6 @@ def main():
   for link in links:
    if norm(link)in strings:conflicts.append('LINKED_PROVIDER_ALIAS')
   assert pin(ROOT/book['body']['path'])==book['body'];rows.append(dict(id=book['id'],role=book['role'],provider_links=links,conflicts=conflicts))
- out=dict(utc=utc(),status='PASS'if all(not r['conflicts']for r in rows)else'CONFLICT',audit_revision=index['revision'],metadata_files=len(index['files']),through_step1260=True,before_any_fresh_plant=True,rows=rows,scope='Exact IDs, whole normalized titles and every retained linked PG/Runeberg/Wikisource alias; no author, anthology or unlinked translated-work independence claim.')
+ out=dict(utc=utc(),status='PASS'if all(not r['conflicts']for r in rows)else'CONFLICT',audit_revision=index['revision'],metadata_files=len(index['files']),through_requested_step=1264,before_any_fresh_plant=True,rows=rows,scope='Exact IDs, whole normalized titles and every retained linked PG/Runeberg/Wikisource alias; no author, anthology or unlinked translated-work independence claim.')
  dump('SOURCE_ALIAS_AUDIT1265',out);assert out['status']=='PASS',out;print('SOURCE_ALIAS_PASS',len(rows),len(index['files']),flush=True)
 if __name__=='__main__':main()

@@ -4,11 +4,11 @@ from sp1265_solver import *
 _tree=ast.parse(subprocess.check_output(['git','show','ccc8810b5:scripts/rx1254_pilot.py'],text=True));exec(compile(ast.Module(body=[x for x in _tree.body if isinstance(x,ast.FunctionDef) and x.name in ('queried','accuracy')],type_ignores=[]),'pinned1254diagnostics','exec'),globals())
 
 def freeze():
- clock('stage2_freeze_before_any_new_plant');assert (R/'DIAGNOSIS1265.json').exists()
- code=[pin(ROOT/f'scripts/sp1265_{v}.py') for v in ('common','baseline','soft','solver','model','fold','sat','puzzle','campaign','controls','diagnose')]
+ clock('stage2_freeze_before_any_new_plant');assert read(R/'PRECHECK1265.json')['status']=='PASS';assert read(R/'DIAGNOSIS1265.json')['decision']=='exact_s_support_EM'
+ code=[pin(ROOT/f'scripts/sp1265_{v}.py')for v in ('common','baseline','soft','support','fit','jobs','solver','model','fold','sat','puzzle','campaign','controls','precheck')]
  input_pins=[pin(ROOT/p)for p in ('results/cleanroom_1242_20261110/S3_CONTRACT_REPLAY1242.json','results/coreskel3_1225_20261109/SKELETON1225.json','results/tcsupport_1265_20261110/SOURCES1265.json','results/tcsupport_1265_20261110/SOURCE_ALIAS_AUDIT1265.json')]
- dump('FREEZE1265',dict(utc=utc(),before_any_fresh_plant=True,code=code,input_pins=input_pins,law='W(s), k26; independent uniform exact-s derangements; identity T0; inherited reader exclusions. Whole text and names supplied.',one_change='KL project each letter table to expected moved mass s throughout fitting; no unknown support supplied or permanently masked.',unchanged=dict(converter='1259 exact-s chosen-support Murty top8,beam64,128 retractable moved rows',soft='Same counts,prior,damping,temperature,three deterministic restarts,max240iterations,120s',exact='Pinned1259 support-s SAT and physical/pull/decoder replay'),soft=dict(seconds=120,iterations=240,seed=1254,projection_iterations=512,projection_tolerance=1e-7),budget=dict(inclusive_seconds=600,workers=2,threads_per_worker=1),success='At each width, both plants certified by exact replay of every message, aggregate queried moved-row top1>=.90 plants and<=.10 shuffles. No cohort unless some s>=6passes2/2.',ladder='5,6,8; if8passes12then16; stop firstfailure with support/value/conversion anatomy.',cohort='Largestpassing>=6:4freshplants2EN2FI from reserved cohort works+2matchednulls,600s each;seal all outputs before grading;report x/4.',checks='10knownkey1027charactercontrols;3fittedtiny exactsets;s6/s8 fitted small;one old1259s4 supplied-text recovery;2injectedfaults. Stop immediately on failed check; no tuning.',seeds='1265000001000+i known;1265000002000+i tiny;1265000003000+s small;1265000100000+s*100+i pilots;1265000200000+s*100+i cohort;1265000300000+s*100+i shuffle',synthetic_only=True,no_eye=True,no_gate_credit=True,procedural_not_OS_blinding=True))
- checkpoint('Freeze single width-aware fix and checks before fresh plants')
+ dump('FREEZE1265',dict(utc=utc(),before_any_fresh_plant=True,code=code,input_pins=input_pins,law='W(s), k26; exact-s random subset derangement; emit then cyclic advance then move. Whole text and card names supplied.',fix='120s width-projected warm fit; hard exact-s support per letter; masked value EM; one-row exchanges ranked by backward derivative and warm mass, accepted only by improved all-message projected forward emission loss; three deterministic restarts. Early stop only exact all-message replay.',unchanged='Original1261 converter top8 beam64; moved-row-guided pinned support-s exact certifier and independent physical/pull/decoder replay.',budget=dict(inclusive_seconds=600,soft_total_seconds=400,warm_seconds=120,exact_search_stops_at=585,workers=2,threads_per_worker=1),success='Both plants certified by exact legal replay of every message; aggregate queried moved-row top1>=.90 plants and<=.10 whole-text-shuffle controls. At600s incomplete is failure for recovery and UNKNOWN for exclusion.',ladder=[6,8,12,16],stop='First width failing complete rule, or any failed qualification check. No retuning or substitution of a second fix.',cohort='Largestpassing>=6,4freshplants2EN2FI plus2matchednulls,600s;all outputs sealed before grading.',checks='10knownkeyfullsize;3fittedfinite exactsets;fitted14card2letter s6,8,12;old1261s5;2injectedfaults.',seeds='1265000001000+i known;1265000002000+i finite;1265000003000+s small;1265000100000+s*100+i ladder;1265000200000+s*100+i cohort;1265000300000+s*100+i shuffles',synthetic_only=True,no_eye=True,no_gate_credit=True,procedural_not_OS_blinding=True))
+ checkpoint('Freeze exact-s support EM and qualification before fresh plants')
 
 def ensure_freeze():
  frozen=read(R/'FREEZE1265.json')
@@ -28,7 +28,7 @@ def make_cases(name,s,seed,count=2,controls=False,nulls=False):
  dump('INPUTS_'+name,dict(utc=utc(),support=s,cases=cases,before_solver_calls=True));return cases
 
 def run_cases(name,cases):
- from sp1265_diagnose import batch
+ from sp1265_jobs import batch
  for c in cases:assert pin(ROOT/c['input']['path'])==c['input']
  done=batch([(c['tag'],read(ROOT/c['input']['path']))for c in cases]);rows=[dict(done[c['tag']],type=c['type'],k=c['k'])for c in cases];dump('CALLS_'+name,dict(utc=utc(),rows=rows))
  seal=[]
@@ -45,7 +45,7 @@ def grade(name,cases,rows):
  for c,r in zip(cases,rows):
   assert pin(ROOT/r['output']['path'])==r['output'];p=read(ROOT/r['input']['path']);out=read(ROOT/r['output']['path']);keys=out['keys']
   for key in keys:model.verify(p,key)
-  d=dict(tag=c['tag'],type=c['type'],k=c['k'],status=out['status'],certified=bool(keys),seconds=r['seconds'],soft_seconds=(out.get('soft') or {}).get('seconds'),conversion_stage=out.get('rounding',{}).get('stage'),correct=None)
+  d=dict(tag=c['tag'],type=c['type'],k=c['k'],status=out['status'],certified=bool(keys) and r['seconds']<=p['cap'] and out['seconds']<=p['cap'],seconds=r['seconds'],soft_seconds=(out.get('soft') or {}).get('seconds'),conversion_stage=out.get('rounding',{}).get('stage'),correct=None)
   if c['type'] in ('plant','shuffle'):
    a=read(ROOT/c['answer']['path']);assert pin(ROOT/c['answer']['path'])==c['answer']
    if c['type']=='plant' and keys:
@@ -79,7 +79,7 @@ def bits(s,n=83):
  return dict(support=s,bits_per_move=one,unknown_moves=26,key_bits=26*one,text_bits=6550,ratio=26*one/6550,scope='Unconditioned support-s counting estimate C(83,s)*!s perletter; inherited reader exclusions reduce it. Names and whole text supplied, q not counted.')
 def main():
  clock('stage3_begin');ensure_freeze();assert read(R/'CONTROLS1265.json')['status']=='PASS';done=[];highest=None
- for width in (5,6,8,12,16):
+ for width in (6,8,12,16):
   clock('stage3_width_'+str(width));name='width'+str(width);cases=make_cases(name,width,1265000100000+width*100,controls=True);rows=run_cases(name,cases);g=grade(name,cases,rows);passed=g['certified']==2 and g['aggregate']['plant']['moved_top1_accuracy']>=.90 and g['aggregate']['shuffle']['moved_top1_accuracy']<=.10
   row=dict(support=width,passed=passed,certified=g['certified'],plants=2,plant_moved_top1=g['aggregate']['plant']['moved_top1_accuracy'],shuffle_moved_top1=g['aggregate']['shuffle']['moved_top1_accuracy'],counting=bits(width));done.append(row)
   if passed:highest=width

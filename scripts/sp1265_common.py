@@ -9,6 +9,7 @@ for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAX
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),PYTHONPYCACHEPREFIX=str(G/'cache'),PYTHONDONTWRITEBYTECODE='1',CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'))
 import ast,collections,datetime as dt,hashlib,itertools,json,math,random,re,shutil,subprocess,time
 START=dt.datetime.fromisoformat('2026-11-10T17:03:02+00:00');DEADLINE=START+dt.timedelta(hours=3.5)
+AWAKE_START_MONO=time.monotonic()-(dt.datetime.now(dt.timezone.utc)-START).total_seconds()
 PY='/Users/vycdev/eyeloop/venv/bin/python';ABC='abcdefghijklmnopqrstuvwxyz ';L=[98,102,117,101,136,123,118,119,113]
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -21,7 +22,7 @@ def pin(p):
 def event(n,x):
  with (R/(n+'.jsonl')).open('a') as f:f.write(json.dumps(dict(utc=utc(),**x))+'\n')
 def clock(stage,metadata=False):
- elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();free=shutil.disk_usage(ROOT).free;event('CLOCK1265',dict(stage=stage,elapsed=elapsed,free_bytes=free));assert elapsed<12600,'3.5_HOUR_LIMIT'
+ elapsed=time.monotonic()-AWAKE_START_MONO;free=shutil.disk_usage(ROOT).free;event('CLOCK1265',dict(stage=stage,elapsed=elapsed,free_bytes=free));assert elapsed<12600,'3.5_HOUR_LIMIT'
  if not metadata:assert free>=6*1024**3,'DISK_BELOW_6_GIB'
  return elapsed
 def defs(path,names,ns):
