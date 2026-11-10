@@ -7,7 +7,7 @@ def freeze():
 def noise(d,seed):
     key=random.Random(str(seed)+':wrongkey').randrange(d['count']);sig=sigma(d,key)
     for attempt in range(500):
-        p=source(d,seed+attempt,iid=True);ct=encode(d,sig,p['plaintext'])
+        p=source(d,seed+attempt if isinstance(seed,int) else str(seed)+':attempt:'+str(attempt),iid=True);ct=encode(d,sig,p['plaintext'])
         if bridge_metrics(ct,p['plaintext'])['physical']:return p|dict(key=key,sigma=sig,ct=ct)
     raise RuntimeError('NOISE_SOURCE_CAP')
 def gates():
@@ -87,5 +87,11 @@ def literals():
             if not text.isdigit():
                 for v in text.encode():k=(257*k+v)%d['count']
             sig=sigma(d,k);p=independent_decode(d,sig,ct);rows.append(dict(name=d['name'],literal=text,key=k,valid=p is not None,text=[''.join(ABC[v] for v in r) for r in p] if p is not None else None,A27v3=C.features(p) if p is not None else None,reencrypt=encode(d,sig,p)==ct if p is not None else False))
+    # Direct glyph-number reading orders are pooled once for the shared host.
+    # They are fixed literal-host trials, not additional fitted naming entries.
+    if spec['designs']:
+        d=spec['designs'][0]
+        for label,sig in [('GLYPH_ORDER_ASCENDING',list(range(83))),('GLYPH_ORDER_DESCENDING',list(range(82,-1,-1)))]:
+            p=independent_decode(d,sig,ct);rows.append(dict(name='SHARED_HOST_LITERAL',applies_to=[d['name'] for d in spec['designs']],literal=label,key=None,valid=p is not None,text=[''.join(ABC[v] for v in r) for r in p] if p is not None else None,A27v3=C.features(p) if p is not None else None,reencrypt=encode(d,sig,p)==ct if p is not None else False,scope='Direct fixed glyph-number order; may lie outside an individual restricted naming set.'))
     dump('LITERAL1239',dict(utc=utc(),rows=rows,scope='Deterministic fixed-natural-key exemption,zero fitted parameters; invalid positions never projected.'));checkpoint('complete deterministic natural-key literal trials')
 if __name__=='__main__':globals()[sys.argv[1]]()
