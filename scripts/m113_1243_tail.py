@@ -66,11 +66,17 @@ def death_certificate(d,ct,r):
     last=max((i for i,n in enumerate(r['death_histogram'])if n),default=None)
     return dict(status='EXACT_EXHAUSTIVE_DEATH_STREAM_VERIFIED',keys=d['count'],last_key_death_ordinal=last,first_death_cell=list(data_cells(d['recipe'])[last])if last is not None else None,independent_scalar_samples=len(keys),all_survivors_independently_replayed=True,stream=r['deaths'])
 def contrast(j):
-    pushed(tag(j)+'_ADMISSION1243');d=readspec(j)['design'];assert read(R/(tag(j)+'_ADMISSION1243.json'))['admitted'];clock(tag(j)+'_contrast_start');disk(tag(j)+'_contrast');cases=read(G/'actual_cases.json');rs=run_cases(d,tag(j)+'_ROOT',cases,limit=d['root_cells'],keep=True);out=[]
+    pushed(tag(j)+'_ADMISSION1243');d=readspec(j)['design'];assert read(R/(tag(j)+'_ADMISSION1243.json'))['admitted'];clock(tag(j)+'_contrast_start');disk(tag(j)+'_contrast');cases=read(G/'actual_cases.json');sealed=maybe_root_seal(j)
+    if sealed is None:
+        rs=run_cases(d,tag(j)+'_ROOT',cases,limit=d['root_cells'],keep=True);dump(tag(j)+'_ROOT_SEAL1243',dict(utc=utc(),design=d,rows=rs));checkpoint(tag(j)+' seal complete root outputs before certificate audit')
+    else:rs=sealed['rows']
+    out=[]
     for x in rs:
-        c=x['case'];r=x['receipt'];ct=getct(c);assert rootR(ct)['status']==rootS3(ct)['status']=='SURVIVES';status='SURVIVES'if r.get('legal_count',0)else'REJECTS'if r['status']=='COMPLETE'else'UNKNOWN';out.append(dict(packet=c['label'],status=status,root=r,certificate=death_certificate(d,ct,r)))
+        c=x['case'];r=x['receipt'];ct=getct(c);a=rootR(ct);b=rootS3(ct);status='REJECTS'if a['status']=='REJECTS'or b['status']=='REJECTS'else'SURVIVES'if r.get('legal_count',0)else'REJECTS'if r['status']=='COMPLETE'else'UNKNOWN';out.append(dict(packet=c['label'],status=status,R=a,S3=b,root=r,certificate=death_certificate(d,ct,r)))
     e=out[0]['status'];pd=sum(x['status']=='REJECTS'for x in out[1:9]);sd=sum(x['status']=='REJECTS'for x in out[9:]);ps=sum(x['status']=='SURVIVES'for x in out[1:9]);ss=sum(x['status']=='SURVIVES'for x in out[9:]);positive=e=='SURVIVES'and pd>=6 and sd>=6;inverse=e=='REJECTS'and ps>=6 and ss>=6
     dump(tag(j)+'_CONTRAST1243',dict(utc=utc(),design=d,rows=out,Eye=e,parents_die=pd,shuffles_die=sd,parents_survive=ps,shuffles_survive=ss,EYE_CONTRAST=positive,INVERSE_CONTRAST=inverse,classification='EYE_CONTRAST'if positive else'INVERSE_CONTRAST'if inverse else'NO_CONTRAST'));checkpoint(tag(j)+' contrast and exact first-death certificates');print('TAIL_CONTRAST',j,e,pd,sd,positive,inverse,flush=True)
+def maybe_root_seal(j):
+    p=R/(tag(j)+'_ROOT_SEAL1243.json');return read(p)if p.exists()else None
 def gates(j):
     pushed(tag(j)+'_CONTRAST1243');f=readspec(j);d=f['design'];rb.prepare();clock(tag(j)+'_gates_start');disk(tag(j)+'_gates');prefix=tag(j);pilots=[fresh_case(d,prefix+'_pilot'+str(i),f['pilot_seed']+i,('EN','FI')[i],i,'development')for i in range(2)];ps=grade_cases(d,seal(d,prefix+'_PILOT',pilots));powered=all(r['owner_success']for r in ps);summary=dict(design=d,powered=powered,pilots=ps,gate='NOT_RUN',Eye='NOT_AUTHORIZED')
     if powered:
@@ -97,7 +103,8 @@ def actual(j):
         q=decode(d['recipe'],key,eye);r=dict(word=word,key=key,status=q['status'],cell=q.get('cell'),law=q.get('law'))
         if q['status']=='LEGAL':r.update(grade_one(d,eye,q),A27=rb.score(q['plaintext']),lexical=rb.lexical(q['plaintext']))
         lit.append(r)
-    s['literals']=lit;dump(tag(j)+'_FINAL1243',dict(utc=utc(),**s));checkpoint(tag(j)+' complete conditional actual census and deterministic literals');print('TAIL_FINAL',j,s['gate'],s.get('Eye_legal_keys'),flush=True)
+    from m113_1243_literals import trials as glyph_trials
+    s['literals']=lit;s['glyph_order_literals']=glyph_trials(d,eye,decode,encode,data_cells,base_order);dump(tag(j)+'_FINAL1243',dict(utc=utc(),**s));checkpoint(tag(j)+' complete conditional actual census and deterministic literals');print('TAIL_FINAL',j,s['gate'],s.get('Eye_legal_keys'),flush=True)
 def review(j):
     s=read(R/(tag(j)+'_GATE_REVIEW1243.json'));print('DESIGN',s['design']['name'],'GATE',s['gate'])
     for r in s.get('gate_rows',[]):

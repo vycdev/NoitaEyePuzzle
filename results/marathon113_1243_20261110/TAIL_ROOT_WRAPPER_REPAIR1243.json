@@ -1,0 +1,35 @@
+{
+  "native": {
+    "bytes": 41584,
+    "path": "generated/m113_1243/tail_decoder_core",
+    "sha256": "911540243843340714d5475dfc5a287a8e73f386276f2c079bb54663721cec1c"
+  },
+  "old_engine": {
+    "bytes": 1312,
+    "path": "results/marathon113_1243_20261110/TAIL_ENGINE1243_CORE.json",
+    "sha256": "2750d1a409beb7232d14ce68cca3d77bf3b4299177510b63eb63fa3239332a32"
+  },
+  "parent0": {
+    "certificate": {
+      "cell": [
+        1,
+        57
+      ],
+      "cells": [
+        [
+          0,
+          54
+        ],
+        [
+          1,
+          57
+        ]
+      ],
+      "expected_equal": false,
+      "law": "ENTRY_COMPARISON"
+    },
+    "status": "REJECTS"
+  },
+  "reason": "A wrapper asserted every original parent passed the extra entry-comparison root. Parent0 instead has an additional literal comparison(0,54)/(1,57); this is already an exact initial ownS3death. All17nativecausalrootcensuses had completed with matching per-key gzip streams before the assertion. Preserve those inputs/outputs, rebuild only metadata wrappers, and handle structural deaths explicitly. No model, key range, prediction, native code or numerical output changes; no root repeated.",
+  "utc": "2026-11-10T04:43:01.276772+00:00"
+}
