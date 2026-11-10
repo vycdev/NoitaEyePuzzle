@@ -1,0 +1,25 @@
+{
+  "exceptions": [
+    {
+      "event": {
+        "event": "reap",
+        "peak_rss_bytes": 235126784,
+        "pid": 50443,
+        "reason": "OWN_MEMORY_MONITOR_UNAVAILABLE",
+        "returncode": 0,
+        "seconds": 124.53803333302494,
+        "tag": "pilot16_plant0_EN_shuffle",
+        "utc": "2026-11-10T13:41:36.469096+00:00"
+      },
+      "late": {
+        "bytes": 234913,
+        "path": "generated/rd1256/outputs/pilot16_plant0_EN_shuffle.late_uncredited.json",
+        "sha256": "6c5b9e4319dec4201acecd47ecd7ebf10e9d333ca56826ed285a2de7aa74a8d2"
+      },
+      "terminal_keys": 0,
+      "terminal_status": "UNSAT"
+    }
+  ],
+  "policy": "Terminal outputs discarded under the frozen supervisor remain uncredited; CAPPED isUNKNOWN. A failed memory read at terminal exit on one shuffled control retained complete soft tables and an uncreditedUNSAT terminal file; the cause is not established. No solver setting changed.",
+  "utc": "2026-11-10T15:12:10.324114+00:00"
+}

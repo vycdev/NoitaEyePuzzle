@@ -36,8 +36,18 @@ def main():
    ip=G/'replay'/(c['tag']+'.json');write(ip,p);assert pin(ip)['sha256']==c['input']['sha256'];rows.append(dict(tag=c['tag'],input_matches=True))
  for i in range(10):
   p,a=plant('EN' if i<5 else 'FI',1256000001000+i,0,30);ip=G/'replay'/f'roundtrip{i}.json';write(ip,p);assert pin(ip)['sha256']==pin(G/'inputs'/f'roundtrip{i}.json')['sha256']
+ p,a=plant('EN',1256000001000,0,30);bad=[z[:] for z in p['ciphertext']];bad[0][0]=next(x for x in range(83) if x not in (bad[0][0],bad[0][1]));post=[];rs=model.banks(83,27)
+ for text in a['plaintext']:
+  deck=[a['q'].index(v) for v in range(83)];rr=[]
+  for x in text:
+   deck=deck[1:]+deck[:1]
+   for u,v in model.canonical_tape(a['T'][x]):deck[u],deck[v]=deck[v],deck[u]
+   rr.append(deck[rs[x]])
+  post.append(rr)
+ for tag,ct in [('reset_fault',bad),('timing_fault',post)]:
+  ip=G/'replay'/(tag+'.json');write(ip,dict(p,ciphertext=ct));assert pin(ip)['sha256']==pin(G/'inputs'/(tag+'.json'))['sha256']
  for k in (1,2,4,8):
   for i,lang in enumerate(('EN','FI')):
    p,a=plant(lang,1256000003000+k*10+i,k,600);ip=G/'replay'/f'control_k{k}_{lang}.json';write(ip,p);assert pin(ip)['sha256']==pin(G/'inputs'/f'control_k{k}_{lang}.json')['sha256']
- dump('REPLAY1256',dict(utc=utc(),status='PASS',rows=rows,known_roundtrip_inputs=10,ladder_control_inputs=8,no_retained_answer_files_read=True,fetched=fetched));print('REPLAY PASS',len(rows),'campaign inputs',flush=True)
+ dump('REPLAY1256',dict(utc=utc(),status='PASS',rows=rows,known_roundtrip_inputs=10,ladder_control_inputs=8,fault_inputs=2,no_retained_answer_files_read=True,fetched=fetched));print('REPLAY PASS',len(rows),'campaign inputs',flush=True)
 if __name__=='__main__':main()

@@ -80,7 +80,7 @@ NEXT: {nexttask}
  ledger=(ROOT/'notes/IDEAS.md').read_text();summary=f'''We tested whether approximate card tables can be rounded into exact legal moves for practice puzzles.
 The converter passed every required small correctness check and the tests with one, two, four and eight missing moves.
 With every variable move hidden and the full practice text and card names given, it solved {cohort['certified'] if cohort else 0} of four fresh puzzles and returned no key for either comparison message.
-Hiding the card names made the later searches harder, with their bounded results recorded separately.
+Searches with the card names hidden returned no complete moves within the fixed time limits.
 No readable Eye text appeared, and the next task is to teach the approximate method to learn the hidden card names.'''
  ledger=re.sub(r'<!-- BEGIN_DAILY_STEP1256 -->.*?<!-- END_DAILY_STEP1256 -->','<!-- BEGIN_DAILY_STEP1256 -->\n## Daily summary — November 10, 2026, step 1256\n\n'+summary+'\n<!-- END_DAILY_STEP1256 -->',ledger,flags=re.S)
  assert '<!-- BEGIN_TCROUND1256 -->' not in ledger

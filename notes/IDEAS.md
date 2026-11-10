@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1256 -->
 ## Daily summary — November 10, 2026, step 1256
 
-We are testing whether approximate card tables can be converted into exact legal moves for practice puzzles.
-The new converter will use moved cards before asking the exact solver to finish the key.
-Two English and two Finnish works were reserved before any new practice puzzle was made.
-Larger tests will proceed only when the required smaller tests pass.
-No readable Eye text has appeared, and this run uses synthetic messages only.
+We tested whether approximate card tables can be rounded into exact legal moves for practice puzzles.
+The converter passed every required small correctness check and the tests with one, two, four and eight missing moves.
+With every variable move hidden and the full practice text and card names given, it solved 3 of four fresh puzzles and returned no key for either comparison message.
+Searches with the card names hidden returned no complete moves within the fixed time limits.
+No readable Eye text appeared, and the next task is to teach the approximate method to learn the hidden card names.
 <!-- END_DAILY_STEP1256 -->
 
 <!-- BEGIN_DAILY_STEP1254 -->
@@ -28112,3 +28112,70 @@ Both searches capped, so the ladder stops; no new readable text appeared and the
 Report: [SWAPFIND](SWAPFIND_20261110.md). Receipts: `results/swapfind_1253_20261110/`. No shared ledger/map changes, Eye input, new SIGNAL or gate credit.
 
 NEXT: Add sound multi-endpoint support propagation to first-hit discovery with B supplied at s=2, proving it against reduced exhaustive sets before fresh pilots.
+
+
+<!-- BEGIN_TCROUND1256 -->
+### TCROUND — step1256
+
+|Tier|Hypothesis and expected observation|Test|Result and numerical scope|
+|---|---|---|---|
+|1|Whole legal moves convert useful soft moved rows into exact practice keys; expect2/2 at k16.|Pinned1254soft tables, legal log-score rounding,r8/beam64,moved-row-first retractable1245SAT;600s inclusive; fresh EN/FI and shuffled text.|UNCLEAR for model exclusion; k16 2/2 certified; moved top1 102/102 plant versus 1/102 control; cohort k*=26. [Report](TCROUND_20261110.md).|
+
+Tracked row: 2026-11-10 | 1256 | soft tables → legal rounding/beam → moved-row folded1245 | 1249 TC/K0, k=16,20,26; cohort k*=26 | 1,027 letters and names at K | 600s inclusive, ≤120s soft.
+<!-- END_TCROUND1256 -->
+
+
+<!-- FOLDED1256_FINAL notes/pending/step1252_IDEAS_ROWS.md 636c8d783e8f41077094fbb592edb5cddea0763ecd1eca4918a453606dddd4be -->
+The copy maps cannot commute on either largest backbone or on any of the48 S3 and736 union maximal survivors, and the same four observations from copies0 and1 rule out powers of a common permutation too. This depends on those copies being exact: hidden one-letter edits can fool the test, so solver lanes get conditional copy constraints; no readable Eye text appeared.
+
+| Tier | Step / idea | Status | Result and scope | Evidence / hand-off |
+|---|---|---|---|---|
+|1|1252 COMMUTEBB — commuting/cyclic maps on closure-compatible repeats|UNCLEAR for actual family; exact conditional obstruction|49/49 primary sets INFEASIBLE for both extension questions; all48 S3 and736 U maximal sets fail direct squares. Common flags0/1 give F(G(33))=65 !=77=G(F(33));9/13 minimum common-flag pair obstructions, guarded by the abelian/cyclic selector. Smaller true-copy subsets remain possible.|[Report](COMMUTEBB_20261110.md), [HANDOFF](../results/commute_backbone_1252_20261110/HANDOFF.json)|
+|1|1252 COMMUTEBB — matched prose/edit power and exact-model validation|UNCLEAR / no unconditional exclusion|240 final EN/FI free/abelian/cyclic literal/edit packets; free rejected10/10 in every arm. Nominal rate-matched(a) cyclic acceptance10/9/9/9 meets8/10; all-undetected(a)2/0/2/1 and(b)/(c)0/0/0/0 fail. Noiseless unresolved extensions remain CAPPED.12 exhaustive7/8-card cases plus4 distinguishing cases,12 supplied full-size witnesses and246,480-character known-key replay pass.|[POWER](../results/commute_backbone_1252_20261110/POWER.json), [RATE_MATCHED](../results/commute_backbone_1252_20261110/RATE_MATCHED.json), [REPLAY](../results/commute_backbone_1252_20261110/REPLAY.json)|
+
+NEXT: Enumerate maximal commuting-compatible copy subsets and validate joint edit explanations on fresh prose.
+
+
+<!-- FOLDED1256_FINAL notes/pending/step1255_IDEAS_ROWS.md 74c811cdaa9fcc7fedd66e66f57e3d816a372fdc4b1ea8c6b833864701539b5d -->
+# Step 1255 — lane 2 pending rows
+
+The lazy-nogood solver passed exact correctness checks but did not improve the largest two-plant rung over frozen 1253: both reach k=4.
+No new readable text appeared, the conditional cohort was ineligible, and the full-family known-letter minimum remains unestablished.
+
+|Tier 1 hypothesis|Test and expected observation|Result|Numerical evidence|
+|---|---|---|---|
+|SWAPCEGAR1255: incremental support-cell CDCL with exact simulation nogoods improves the B-supplied one-swap scale boundary.|Pushed solver freeze, same two fresh EN/FI plants for new/frozen1253 at k=4/8/16/26; require complete legal nine-body replay in300s.|UNCLEAR for family; no scale improvement in this pilot; no exclusion, SIGNAL or gate credit.|New: 2/2 at k=4, 1/2 at k=8, 0/2 at k=16, 0/2 at k=26. Baseline: 2/2 at k=4, 1/2 at k=8, 0/2 at k=16, 0/2 at k=26. Both k*=4. English new solver stalls after its first proposal at k8/16/26. Lost terminal counters are reported separately from initial-proposal replay.|
+|SWAPCEGAR1255 semantic qualification.|Known-key simulator replay, exhaustive reduced solution sets and direct clause checks, two faults.|PASS; semantics only.|10,270 characters;18 sets/22,152 complete keys;1,817,655 antecedent checks;8,424 solution/clause checks;2/2 faults rejected.|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-10|1255|SWAPCEGAR v1|B supplied, s=2, k=4/8/16/26; 83 cards/A27; space swap supplied|Not established; all 98–136 letters/body (1,027 total) supplied; no qualifying four-plant cohort|300s/call; conditional 600s cohort ineligible|
+
+B supplied gives more than the family allows; q, all plaintext and all other swaps are also supplied. Nominal k counts absent letters; FI k8 uses only four unknown letters. No shared ledger/map edit.
+
+Report: [SWAPCEGAR](SWAPCEGAR_20261110.md). Receipts: `results/swapcegar_1255_20261110/`.
+
+NEXT: Prove and add conditional forced-partner clauses to SWAPCEGAR on reduced exhaustive decks, then test fresh k=8 plants with B supplied.
+
+
+<!-- FOLDED1256_FINAL notes/pending/step1258_IDEAS_ROWS.md bdf529a1ce9e430e0146baf0399724c066f501137e87631744440726174219eb -->
+The unknown shared shuffle failed a tiny practice check, so the full-size unknown-shuffle test was stopped. No new readable text appeared; completed supplied-shuffle runs are engineering evidence only, and the tracked minimum remains unestablished.
+
+|Date|Step/test|Hypothesis and method|Supplied information|Numerical result|Tier 1 result|
+|---|---|---|---|---|---|
+|2026-11-10|1258 k8|Joint soft tables; Hungarian/top-3 beam/CDCL|All 1,027 text characters, card names/readers and B supplied; s=2, 8 swaps unknown, 19 others supplied|Exact plant replay 2/2, controls 0/2; moved rows: plants 22/22, controls 0/22|UNCLEAR: engineering only after failed integration check; no ladder or owner-gate credit|
+|2026-11-10|1258 tiny integration|Feed fitted tables to frozen converter and compare with exact legal-key enumeration|8 cards, 2 letters, all 75 text characters, names and swaps supplied; B unknown|Unique legal solution; B top-1 5/8, top two assignments 5/8 and 6/8 correct, 0 exact certificates; mean-row TV .369574|NOTHING: qualification fails; stop before any later rung|
+
+Tracked-number row: 2026-11-10 | 1258 | factorized global soft + Hungarian/beam/CDCL | B supplied, s=2, k=8, engineering only | minimum unestablished; all 1,027 characters (98–136/body) and card names supplied | 300s inclusive; 600s full-size unknown-B rung not run.
+
+Report: notes/BASESOFT_20261110.md. Receipts: results/basesoft_1258_20261110/.
+
+NEXT: Integrate fitted-table end-to-end checks into the shared preflight harness, with the failed 8-card case as a mandatory regression.
+
+
+<!-- FOLDED1256_FINAL notes/pending/step1259_IDEAS_ROWS.md 795048eddafaefd9cb1c4460f90f9460e9de970fb6bbec0b04ac0166ceedb216 -->
+TCWIDE1259 is testing how many cards each independent letter move can change while the supplied-text puzzle solver still recovers legal moves. Fresh sources and the generalized converter are being checked before the width ladder; no Eye input is used.
+
+| Step | Hypothesis | Test | Result |
+|---|---|---|---|
+|1259|Whole-text soft-table rounding may recover independent W(s) moves beyond support four.|Correctness controls, then k26 width ladder with 600 s inclusive calls and matched whole-text shuffles.|PENDING: sources and pins reserved before plants.|
