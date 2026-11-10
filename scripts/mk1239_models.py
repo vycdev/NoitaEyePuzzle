@@ -33,7 +33,10 @@ def independent_decode(d,sigma,ct):
             z=hits[0];zz.append(z);h=[h[aa[z][1][x]] for x in range(83)]
         out.append(zz)
     return render(d,out)
+@lru_cache(None)
+def tablebytes(name):return (G/'outputs'/(name+'.namings.bin')).read_bytes()
 def sigma(d,k):
+    if (G/'outputs'/(d['name']+'.namings.bin')).exists():return list(tablebytes(d['name'])[83*k:83*(k+1)])
     path=G/'tmp'/('sigma_'+str(d['recipe'])+'_'+str(k)+'.bin');subprocess.run([str(G/'decoder'),'table',str(d['recipe']),str(k),'1',str(path)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);s=list(path.read_bytes());path.unlink();return s
 def ctfile(path,ct):path.write_text('9\n'+'\n'.join(str(len(row))+' '+' '.join(map(str,row)) for row in ct)+'\n')
 def scan(d,ct,label,count=None,first=None):
@@ -48,9 +51,11 @@ def scan(d,ct,label,count=None,first=None):
                 if int((time.monotonic()-t)//30)%20==0:disk('running:'+label,False)
     assert p.returncode==0;seconds=time.monotonic()-t;meta=dict(label=label,first=a,count=n,seconds=seconds,output=pin(out),stderr=out.with_suffix('.stderr').read_text(),input=pin(inp));event('SCANS1239',meta);return meta
 def candidates(d,meta):
-    out=[]
+    out=[];seen={}
     for line in (ROOT/meta['output']['path']).read_text().splitlines():
         a=list(map(int,line.split()));off=1;z=[]
         for n in L:z.append(a[off:off+n]);off+=n
-        assert off==len(a);out.append(dict(key=a[0],plaintext=render(d,z)))
+        assert off==len(a);token=bytes(sum(z,[]))
+        if token in seen:out[seen[token]]['keys'].append(a[0])
+        else:seen[token]=len(out);out.append(dict(key=a[0],keys=[a[0]],plaintext=render(d,z)))
     return out

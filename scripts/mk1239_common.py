@@ -13,6 +13,7 @@ START=dt.datetime.fromisoformat('2026-11-09T23:46:50+00:00'); END=START+dt.timed
 PY='/Users/vycdev/eyeloop/venv/bin/python'; ABC='abcdefghijklmnopqrstuvwxyz '; L=[98,102,117,101,136,123,118,119,113]
 def setup():
     for p in (G,R,*[G/x for x in ('tmp','cache','books','inputs','answers','outputs','pins')]): p.mkdir(parents=True,exist_ok=True)
+    (G/'.gitignore').write_text('*\n!.gitignore\n')
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def read(p):return json.loads(Path(p).read_text())
 def write(p,x):
@@ -28,7 +29,7 @@ def disk(stage,launch=True):
     n=shutil.disk_usage(ROOT).free;event('DISK_MONITOR1239',dict(utc=utc(),stage=stage,free_bytes=n));assert n>=5*1024**3 if launch else n>=3*1024**3;return n
 def checkpoint(stage):
     clock(stage);disk(stage,False)
-    paths=['scripts/mk1239*','results/marathon112_1239_20261110','notes/MARATHON112_20261110.md','notes/IDEAS.md','notes/pending','README.md','data/research-map.json','research-map.html']
+    paths=['scripts/mk1239*','results/marathon112_1239_20261110','generated/mk1239/.gitignore','notes/MARATHON112_20261110.md','notes/IDEAS.md','notes/pending','README.md','data/research-map.json','research-map.html']
     paths=[p for p in paths if '*' in p or (ROOT/p).exists()]
     subprocess.run(['git','add','-A','--',*paths],check=True)
     subprocess.run([PY,'-B','scripts/check_artifact_budget.py'],check=True)

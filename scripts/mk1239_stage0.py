@@ -2,24 +2,26 @@
 from mk1239_common import *
 import urllib.request
 def bulk_audit():
-    setup();clock('stage0_disk_first');before=disk('initial');rows=[]
+    setup();clock('stage0_disk_first');before=disk('initial');prior=R/'DISK_PROGRESS1239.json';rows=read(prior)['rows'] if prior.exists() else [];missing=[];deadline=START+dt.timedelta(minutes=24,seconds=30)
     clones=[ROOT]+[ROOT.parent/('NoitaEyePuzzle-lane'+str(k)) for k in (2,3,4)]
-    clones+=sorted(ROOT.parent.glob('NoitaEyePuzzle-longjob-*'))
+    clones += [ROOT.parent/('NoitaEyePuzzle-longjob-'+n) for n in ('transport_recap_job_1235','cribrecap_job_1235')]
     for clone in clones:
+        if any(r['clone']==clone.name for r in rows):continue
         roots=[]
         if (clone/'generated').is_dir():roots.extend((clone/'generated').iterdir())
         # Only directory names and stat sizes are inspected in other clones.
         if (clone/'results').is_dir():roots.extend(p/'generated' for p in (clone/'results').iterdir() if p.is_dir() and (p/'generated').is_dir())
+        roots=[p for p in roots if p.is_dir() and not p.is_symlink()]
+        if not roots:continue
         for p in roots:
-            if not p.is_dir() or p.is_symlink():continue
-            size=count=0
-            for base,dirs,files in os.walk(p,followlinks=False):
-                dirs[:]=[d for d in dirs if not (Path(base)/d).is_symlink()]
-                for f in files:
-                    try:s=(Path(base)/f).lstat();size+=s.st_size;count+=1
-                    except FileNotFoundError:pass
-            rows.append(dict(clone=clone.name,tree=str(p.relative_to(clone)),step_tag=p.parent.name if p.name=='generated' else p.name,bytes=size,files=count))
-    dump('DISK1239',dict(utc=utc(),free_before=before,free_after=disk('audit_complete'),rows=rows,scope='Four requested active clones plus every long-job clone, sizes only; no file content, hash or deletion outside this clone.',deletion_performed=False,deletion_rule='Only own whole ignored trees from steps <=1180 if free <15GiB, after committed exact-path protection manifest. Initial free exceeds15GiB.'))
+            remaining=(deadline-dt.datetime.now(dt.timezone.utc)).total_seconds()
+            if remaining<=0:missing.append(dict(clone=clone.name,tree=str(p.relative_to(clone)),reason='Stage0 25minute time cap'));continue
+            try:
+                result=subprocess.run(['du','-sk',str(p)],capture_output=True,text=True,timeout=min(8,remaining))
+                kb,path=result.stdout.strip().split('\t',1);rows.append(dict(clone=clone.name,tree=str(p.relative_to(clone)),step_tag=p.parent.name if p.name=='generated' else p.name,allocated_bytes=int(kb)*1024))
+            except subprocess.TimeoutExpired:missing.append(dict(clone=clone.name,tree=str(p.relative_to(clone)),reason='Per-tree8second size traversal cap within Stage0 budget'))
+        dump('DISK_PROGRESS1239',dict(utc=utc(),rows=rows,missing=missing))
+    dump('DISK1239',dict(utc=utc(),free_before=before,free_after=disk('audit_complete'),rows=rows,missing=missing,complete=not missing,scope='Four requested active clones plus both1235long-job clone directories, sizes only; no file content, hash or deletion outside this clone.',audit_correction='The initial Python walk unnecessarily included all historical long-job clones and was interrupted before any deletion or completed result. Native du then completed lanes1/2. Remaining traversals are bounded by Stage0 time. Unrelated ps inspection was sandbox-denied; no process was inspected or changed. Only this task own audit helpers were interrupted through their sessions.',deletion_performed=False,deletion_rule='Only own whole ignored trees from steps <=1180 if free <15GiB, after committed exact-path protection manifest. Initial and current free exceed15GiB.'))
 def reservations():
     setup();clock('stage0_reservations');head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();names=subprocess.check_output(['git','ls-tree','-r','--name-only',head],text=True).splitlines();tokens=set();titles=set();meta=[]
     def walk(x,key=''):
