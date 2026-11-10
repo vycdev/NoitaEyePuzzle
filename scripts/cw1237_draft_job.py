@@ -5,7 +5,7 @@ must fit before launch; at44hours the entire remaining backlog stays pending.
 No network, publication, global settings, or unrelated-process operations.
 """
 from cw1237_common import *
-import signal
+import signal,importlib.metadata,platform
 STOP=False
 def stopping(signum,frame):
  global STOP
@@ -22,7 +22,7 @@ def main():
  if synthetic:
   f=read(G/'inputs/draft_rehearsal_plan.json');base=G/'draft_rehearsal';out=base/'state';jobs=f['calls'];synthetic_worker=True
  else:
-  f=read(R/'REQUEST_DRAFT_1237.json');assert f['status']=='UNSUBMITTED_READY_HASH_GUARDED','NOT_AN_ELIGIBLE_FROZEN_DRAFT'
+  f=read(R/'REQUEST_DRAFT_1237.json');assert platform.python_version()==f['dependencies']['python'];assert all(importlib.metadata.version(k)==f['dependencies'][k]for k in('ortools','numpy'));assert f['status']=='UNSUBMITTED_READY_HASH_GUARDED','NOT_AN_ELIGIBLE_FROZEN_DRAFT'
   for e in f['pins']:guard_pin(e)
   for e in f['assets']:
    src=Path(e['source']);assert sha(src.read_bytes())==e['sha256']and src.stat().st_size==e['bytes'];dst=G/e['destination'];dst.parent.mkdir(parents=True,exist_ok=True)
