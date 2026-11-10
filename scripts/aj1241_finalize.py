@@ -8,6 +8,7 @@ def main():
   if c['action']=='launch':active[c['pid']]=c;peak=max(peak,len(active));count+=1
   else:assert c['pid']in active;active.pop(c['pid'])
  assert not active and peak<=2
+ variant_rows=[r for t in tails for r in t['rows']if r.get('engine')=='amortized_matching'];variant_success=sum(r['owner_success']for r in variant_rows);variant_strict=sum(r['strict_Klein']for r in variant_rows)
  checked=[]
  for f in (ROOT/'scripts').glob('aj1241*.py'):ast.parse(f.read_text());checked.append(str(f.relative_to(ROOT)))
  frozen=read(R/'PILOT_FREEZE1241.json');guards=[]
@@ -22,22 +23,22 @@ def main():
  for rung in ('R','OT12'):
   for b in (300,1200,3600):
    ss=[r for r in rows if r['rung']==rung and r['budget']==b];pp=[r for r in ss if r['kind']=='plant'];nn=[r for r in ss if r['kind']=='null'];summary.append(dict(rung=rung,budget=b,plant_correct=[r['correct']for r in pp],plant_depth=[r['max_depth']for r in pp],plant_status=[r['status']for r in pp],plant_peak_MiB=[round(r['peak_RSS_bytes']/2**20,2)for r in pp],owner=sum(r['owner_success']for r in pp),strict=sum(r['strict_Klein']for r in pp),nulls=len(nn),readable_nulls=sum(r['readable']for r in nn)))
- dump('SUMMARY1241',dict(utc=utc(),pilot=summary,chosen=p['chosen'],tail=[t['rows']for t in tails],Eye_calls=0,owner_gate_calls=0,readable_Eye=False,elapsed_seconds=elapsed,children=count,reaped=count,peak_workers=peak,active_children=0))
+ dump('SUMMARY1241',dict(utc=utc(),pilot=summary,chosen=p['chosen'],tail=[t['rows']for t in tails],tail_variant_cases=len(variant_rows),tail_variant_owner_success=variant_success,tail_variant_strict_Klein=variant_strict,tail_variant_readability=[r['readable']for r in variant_rows],Eye_calls=0,owner_gate_calls=0,readable_Eye=False,elapsed_seconds=elapsed,children=count,reaped=count,peak_workers=peak,active_children=0))
  source=read(R/'SOURCES1241.json');sl='\n'.join(f"- {b['role']} / {b['language']}: [{b['title']}]({b['url']}) (`{b['book']}`)."for b in source['books']);table=[]
  for r in rows:
   first=r['first_wrong']if r['status']=='SAT'else r.get('partial_first_wrong');partial=f"{r.get('partial_latent_correct',0)}/{r.get('partial_assigned',0)}"
   table.append(f"|{r['rung']}|{r['budget']}|{r['case']}|{r['correct']}|{partial}|{first}|{r['max_depth']}|{r['status']}|{r['peak_RSS_bytes']/2**20:.2f}|{int(r['owner_success'])}/{int(r['strict_Klein'])}|")
  tt=[]
  for i,t in enumerate(tails,1):
-  for r in t['rows']:tt.append(f"|{i}|{r.get('engine')}|{r['rung']}|{r['budget']}|{r['case']}|{r['correct']}|{r['max_depth']}|{r['status']}|{r['peak_RSS_bytes']/2**20:.2f}|")
+  for r in t['rows']:tt.append(f"|{i}|{r.get('engine')}|{r['rung']}|{r['budget']}|{r['case']}|{r['correct']}|{r.get('partial_latent_correct',0)}/{r.get('partial_assigned',0)}|{r.get('partial_first_wrong')}|{r['max_depth']}|{r['status']}|{r['peak_RSS_bytes']/2**20:.2f}|{int(r['owner_success'])}/{int(r['strict_Klein'])}|")
  unrun='\n'.join(f"- {r['case']} {r['rung']} {r['budget']} s: {r['status']}"for r in p['unrun'])or'None.'
  text=f'''# ACTJOB — step 1241, lane 3
 
-No readable Eye text appeared. No actual Eye ciphertext packet was opened, hashed or fitted by this executor; published S3 and opening-geometry metadata are fixed model priors. The frozen scaling pilot chose `{p['chosen']['route']}`; failed or capped searches remain UNKNOWN for model exclusion.
+The tail variant recovers **{variant_success}/{len(variant_rows)} fresh synthetic texts under the owner's rule**, with **{variant_strict}/{len(variant_rows)} strict global-Klein successes**. No readable Eye text appeared. No actual Eye ciphertext packet was opened, hashed or fitted by this executor; published S3 and opening-geometry metadata are fixed model priors. The original frozen scaling pilot chose `{p['chosen']['route']}` and its job remains unsubmitted. The later variant is a new candidate, not a retroactive change to that pilot or a completed owner gate. Failed or capped searches remain UNKNOWN for model exclusion.
 
 ## Timing and scope
 
-Conservative UTC start **{START.isoformat()}**; hard four-hour measured-awake deadline **{END.isoformat()}**. The owner declares this Mac never sleeps, so all elapsed UTC is charged. Closeout snapshot: {elapsed/60:.2f} minutes. CLOCK1241 records stage and running-child checks; DISK1241 records launch and <=10-minute running-child disk checks. The launch floor is 6 GiB free and own ignored bulk cap is 2 GiB. All explicit task, compiler temporary, cache and bulk writes use owned repository paths. Maximum numerical workers: {peak}; all {count} children reaped. No helper remains.
+Conservative UTC start **{START.isoformat()}**; hard four-hour measured-awake deadline **{END.isoformat()}**. The owner declares this Mac never sleeps, so all elapsed UTC is charged. Closeout snapshot: {elapsed/60:.2f} minutes. CLOCK1241 records stage and running-child checks; DISK1241 records launch and <=10-minute running-child disk checks. The launch floor is 6 GiB free and own ignored bulk cap is 2 GiB. All explicit task, compiler temporary, cache and bulk writes use owned repository paths. Maximum logged numerical workers: {peak}; all {count} logged solver children reaped. Compilation/self-test helpers also completed. No helper remains.
 
 The initial `python` command was absent from the shell PATH, so all Python calls use `/Users/vycdev/eyeloop/venv/bin/python`. This required no installation. A first source fetch reused a failed candidate cache stem; it was fixed before any plant. Source-only qualification removed books with no natural paragraph opening-tree join, then removed sibling volumes crossing pilot/gate halves. Every earlier published source reservation remains consumed in INITIAL_RESERVATIONS1241 and SUPERSEDED_RESERVATIONS1241. Source freezes were replaced before any plant and the final PILOT_FREEZE1241 was pushed first. Initial filename-only `ls` of the explicitly named 1233 inputs/answers directories returned many filenames; no historical Eye or unrelated answer contents were opened. Subsequent known-packet reads were exact allowlisted paths.
 
@@ -77,8 +78,8 @@ REQUEST_DRAFT_1241 is unsubmitted if no pilot route qualifies. That conditional 
 
 Tail rounds use fresh seeds and the second development book per language, under their own pushed freezes, at the largest budget fitting the tail cutoff. The first pair uses the unchanged pilot engine to measure its largest affordable budget. Any later round uses one tail-only search change: full Regin filtering every 64 expanded states; singleton/Hall, frontier, copied-word and bridge propagation remain active, and complete leaves still require exact matching plus independent physical replay. The separate variant again passes 28 packets and four faults before its first fresh plant. These are fresh-source diagnostics, not a paired continuation of the original pilot. They never change a frozen job or provide owner-gate credit.
 
-|Round|Engine|Rung|Cap s|Case|Correct /1027|Depth|Status|Peak MiB|
-|---:|---|---|---:|---|---:|---:|---|---:|
+|Round|Engine|Rung|Cap s|Case|Correct /1027|Partial correct/assigned|First partial wrong|Depth|Status|Peak MiB|Owner/strict|
+|---:|---|---|---:|---|---:|---|---|---:|---|---:|---:|
 {chr(10).join(tt)}
 
 The optional transport audit records four SAT claims and their declared output hashes/A27 rejection flags from the allowed finished-job CHECKPOINT/RESULT metadata. Those hashes were not independently recomputed from the raw packets. Independent raw returned-packet replay is blocked: all four raw paths are outside the expressly allowed long-job `results/` tree, under `generated/cr1235/transport_jobrun/outputs`. No outside-allowlist packet was read or hashed; worker replay claims remain claims, not new independent checks.
@@ -94,7 +95,7 @@ Reproduction in a clean task directory: `aj1241_setup.py`, `aj1241_build.py`, `a
  if tails and sum(r['owner_success']for t in tails for r in t['rows'])>=2:nxt='Freeze and gate the amortized-matching OT12 decoder on four fresh held-back plants and matched nulls at its successful budget.'
  pending=f'''# Step 1241 pending Tier 1 rows
 
-The decoder passed its checks with known keys, but searches lasting up to twenty minutes recovered no complete pilot text. The longer fresh tests recovered {sum(r['owner_success']for t in tails for r in t['rows'])} of {sum(len(t['rows'])for t in tails)} planted texts under the owner's rule; no Eye input was decoded and the long job remained unsubmitted.
+The decoder passed its checks with known keys, but searches lasting up to twenty minutes recovered no complete pilot text. An adjusted search recovered {variant_success} of {len(variant_rows)} fresh planted texts under the owner's rule; no Eye input was decoded and the long job remained unsubmitted.
 
 | ID | Hypothesis | Expected observation | Test | Result | Numerical line |
 |---|---|---|---|---|---|
