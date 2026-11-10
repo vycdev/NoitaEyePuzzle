@@ -54,13 +54,13 @@ def parse_single(out,ct):
   r.update(sigma=sig,latent=z,plaintext=p,exact_reencryption=True,source_legal=True)
  return r
 
-def single_batch(entries,cap):
+def single_batch(entries,cap,binary="single_solver"):
  # Keep the frozen worker watchdog, disk checks, budget and export format.
  # Only switch this module's worker binary and legality parser.
  import ag1244_runtime as rt
  oldparse=rt.parse;oldpopen=rt.subprocess.Popen
  def launch(cmd,*args,**kwargs):
-  if cmd[0]==str(G/'fast_solver'):cmd=[str(G/'single_solver'),*cmd[1:]]
+  if cmd[0]==str(G/'fast_solver'):cmd=[str(G/binary),*cmd[1:]]
   return oldpopen(cmd,*args,**kwargs)
  try:
   rt.parse=lambda out,ct,*a:parse_single(out,ct);rt.subprocess.Popen=launch
@@ -72,6 +72,15 @@ def build_single():
  block="   if(s.captured>>bi[0]&1){if(!capture(s,bi[1],s.snap[bi[0]]))return false;}\n   if(s.captured>>bi[1]&1){if(!capture(s,bi[0],s.snap[bi[1]]))return false;}"
  assert s.count(block)==1;s=s.replace(block,'   // Single-card source prior: no equality of full prefix decks is imposed.')
  dst=ROOT/'scripts/ag1244_single_solver.cpp';dst.write_text(s);subprocess.run(['clang++','-O3','-std=c++17',str(dst),'-o',str(G/'single_solver')],check=True,env=os.environ.copy(),stderr=(G/'tmp/single_compile.log').open('w'));subprocess.run([str(G/'single_solver'),'selftest'],check=True)
+
+def build_boundary():
+ clock('tail_boundary_build');disk('tail_boundary_build');s=(ROOT/'scripts/ag1244_single_solver.cpp').read_text();old='Factor f;f.n=n;';assert s.count(old)==1
+ s=s.replace(old,old+'if(t-n+1<12&&t>=12)continue;',1);dst=ROOT/'scripts/ag1244_boundary_solver.cpp';dst.write_text(s)
+ subprocess.run(['clang++','-O3','-std=c++17',str(dst),'-o',str(G/'boundary_solver')],check=True,env=os.environ.copy(),stderr=(G/'tmp/boundary_compile.log').open('w'));subprocess.run([str(G/'boundary_solver'),'selftest'],check=True)
+ checks=[]
+ for c in read(G/'tail2_cases.json'):
+  a=read(ROOT/c['answer']['path']);ct=read(ROOT/c['input']['path'])['ct'];e=dict(label=c['label']+'_boundary_known',ct=ct,sigma=a['sigma'],prefix=a['latent'],language=c['language']);r=single_batch([e],30,'boundary_solver')[0];assert r['status']=='SAT'and r['latent']==a['latent'];bad=[row.copy()for row in ct];bad[7][58]=(bad[5][54]+1)%83;q=single_batch([dict(e,label=c['label']+'_boundary_fault',ct=bad)],30,'boundary_solver')[0];assert q['status']=='UNSAT';checks.append(dict(case=c['label'],positive=r['output'],negative=q['output'],status='PASS'))
+ dump('BOUNDARY_CONTROLS1244',dict(utc=utc(),rows=checks,scope='Already sealed and graded round2packets; supplied full key/plaintext engineering replay only, no unknown-search rerun or recovery credit.'))
 
 def tail_grade(c,single):
  if not single:return grade(c)
@@ -88,7 +97,7 @@ def tail_grade(c,single):
  return g
 
 def main():
- clock('stage4_tail_start');assert(R/'GATE1244.json').exists();readability_prepare();cutoff=END-dt.timedelta(minutes=25)
+ clock('stage4_tail_start');assert(R/'GATE1244.json').exists();metadata=(R/'A27V3_1244.json').read_bytes();readability_prepare();(R/'A27V3_1244.json').write_bytes(metadata);cutoff=END-dt.timedelta(minutes=25)
  # R alone first, then one source-prior change to the1240single-card bridge.
  # Fresh rounds retain the variant; no gate packet or submitted job is changed.
  roundno=0;summary=[]
@@ -97,11 +106,15 @@ def main():
   remaining=(cutoff-dt.datetime.now(dt.timezone.utc)).total_seconds();cap=min(2460,int((remaining-120)//60)*60)
   if cap<120:break
   if single and not(G/'single_solver').exists():build_single()
+  boundary=roundno>=3
+  if boundary and not(G/'boundary_solver').exists():build_boundary()
+  binary='boundary_solver'if boundary else'single_solver'if single else'fast_solver'
+  source='ag1244_boundary_solver.cpp'if boundary else'ag1244_single_solver.cpp'if single else'ag1244_solver.cpp'
   specs=[]
   for j,lang in enumerate(('FI','EN')):
    bi=(roundno-1)%2;b=[b for b in read(R/'SOURCES1244.json')['books']if b['role']=='development'and b['language']==lang][bi]
    specs.append(dict(label=f'tail{roundno}{lang}',language=lang,book=b['book'],book_index=bi,seed=1244002000000+roundno*10+j))
-  f=dict(utc=utc(),round=roundno,single_card=single,change='R alone: exact frozen gate variant and full source prior; no crib.'if roundno==1 else('One change: replace full prefix-product equality with1240singlematchingcard source prior, both generator and decoder; retain fixed actions, S3ties, language tables, beam and amortizedmatching.'if roundno==2 else'No additional change; fresh development book/key/source seeds at same single-card prior.'),rung='R',budget=cap,workers=2,specs=specs,engineering_control_seeds='Single-card round2 uses separate seeds search_seed+100000 for supplied-key witnesses and anchor faults; no retry. Unknown search answers are not opened for controls.',one_draw_rule='One deterministic paragraph-tree choice per book; no retry. A source draw with no legal singlecard anchor is explicitly UNPLANTABLE and is never replaced.',solver=pin(G/('single_solver'if single else'fast_solver')),source=pin(ROOT/'scripts'/('ag1244_single_solver.cpp'if single else'ag1244_solver.cpp')),code=pin(ROOT/'scripts/ag1244_tail.py'),reference=[pin(G/'pins'/p)for p in('ot1240_model_13d2f33ef.py','ot1240_tail_13d2f33ef.py','ot1240_solver_single0_13d2f33ef.cpp')],gate_credit=0)
+  f=dict(utc=utc(),round=roundno,single_card=single,change='R alone: exact frozen gate variant and full source prior; no crib.'if roundno==1 else('One change: replace full prefix-product equality with1240singlematchingcard source prior, both generator and decoder; retain fixed actions, S3ties, language tables, beam and amortizedmatching.'if roundno==2 else('One change: exclude language factors crossing the spliced12character opening boundary; source law, matching and budget-to-width rule unchanged; this round cap is frozen below.'if roundno==3 else'No additional change; fresh draws replicate the same boundary-factor variant.')),rung='R',budget=cap,workers=2,specs=specs,engineering_control_seeds='Single-card round2 uses separate seeds search_seed+100000 for supplied-key witnesses and anchor faults; no retry. Unknown search answers are not opened for controls.',one_draw_rule='One deterministic paragraph-tree choice per book; no retry. A source draw with no legal singlecard anchor is explicitly UNPLANTABLE and is never replaced.',solver=pin(G/binary),source=pin(ROOT/'scripts'/source),code=pin(ROOT/'scripts/ag1244_tail.py'),reference=[pin(G/'pins'/p)for p in('ot1240_model_13d2f33ef.py','ot1240_tail_13d2f33ef.py','ot1240_solver_single0_13d2f33ef.cpp')],gate_credit=0)
   dump(f'TAIL_FREEZE_{roundno}_1244',f);checkpoint(f'stage4 freeze fresh R round{roundno} before plants')
   cases=[];unplantable=[]
   for spec in specs:
@@ -122,7 +135,7 @@ def main():
     ct=encode(a['sigma'],a['latent']);e=dict(label=c['label']+'_known',ct=ct,sigma=a['sigma'],prefix=a['latent'],language=c['language']);r=single_batch([e],30)[0];assert r['status']=='SAT'and r['latent']==a['latent'];bad=[row.copy()for row in ct];bad[7][58]=(bad[5][54]+1)%83;q=single_batch([dict(e,label=c['label']+'_fault',ct=bad)],30)[0];assert q['status']=='UNSAT';checks.append(dict(case=c['label'],known_key='SAT_EXACT',anchor_fault='UNSAT',positive=r['output'],negative=q['output']))
    dump('SINGLE_CONTROLS1244',dict(utc=utc(),rows=checks,gate_credit=0));checkpoint('stage4 single-card full witness and anchor fault controls')
   entries=[dict(ct=read(ROOT/c['input']['path'])['ct'],language=c['language'],label=c['label']+'_R')for c in cases]
-  rr=(single_batch if single else batch)(entries,cap)if entries else[];outputs=[]
+  rr=(single_batch(entries,cap,binary)if single else batch(entries,cap))if entries else[];outputs=[]
   for c,r in zip(cases,rr):
    p=G/'outputs'/(c['label']+'.json');write(p,r);outputs.append(dict(c,rung='R',budget=cap,output=pin(p)))
   dump(f'TAIL_SEAL_{roundno}_1244',dict(utc=utc(),outputs=outputs,unplantable=unplantable,answer_reveal_after_push=True));checkpoint(f'stage4 seal fresh R round{roundno} before grade');rows=[tail_grade(c,single)for c in outputs]
