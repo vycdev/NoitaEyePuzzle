@@ -1,0 +1,178 @@
+{
+  "diagnosis": "Support finding is binding on both graded s6 inputs: values learned with support supplied and onehot-table conversion both certify. Seed variation is a finite-budget sensitivity diagnostic, not a stationary-optimum proof.",
+  "old1259_expected_widths": [
+    {
+      "language": "EN",
+      "maximum": 30.74091071047844,
+      "mean": 3.7410804423491126,
+      "minimum": 0.009218943940098256,
+      "reference": {
+        "bytes": 1488152,
+        "path": "generated/wd1259/outputs/width6_plant0_EN.json.marginals.npy",
+        "sha256": "e6f78b19bfc5c9e090050df16584c4ccd8796392928a3cc7862520935346af1d"
+      }
+    },
+    {
+      "language": "FI",
+      "maximum": 26.064935472783674,
+      "mean": 2.5613153873955414,
+      "minimum": 0.007206415540977673,
+      "reference": {
+        "bytes": 1488152,
+        "path": "generated/wd1259/outputs/width6_plant1_FI.json.marginals.npy",
+        "sha256": "b9bc81844c3392fbd822d595e4886a186dadc0dace0bef13faf44f1e6908e31b"
+      }
+    }
+  ],
+  "restarts_certified": 0,
+  "rows": [
+    {
+      "best_loss": 3.248820858262227e-07,
+      "certified": true,
+      "moved_correct": 132,
+      "moved_rows": 132,
+      "moved_top1": 1.0,
+      "seconds": 124.97388533304911,
+      "soft_iterations": 107,
+      "support_selected": 156,
+      "support_total": 156,
+      "tag": "diag_supports_0"
+    },
+    {
+      "best_loss": 2.3525726129564072e-07,
+      "certified": true,
+      "moved_correct": 108,
+      "moved_rows": 108,
+      "moved_top1": 1.0,
+      "seconds": 124.9690617499873,
+      "soft_iterations": 111,
+      "support_selected": 156,
+      "support_total": 156,
+      "tag": "diag_supports_1"
+    },
+    {
+      "best_loss": null,
+      "certified": true,
+      "moved_correct": 132,
+      "moved_rows": 132,
+      "moved_top1": 1.0,
+      "seconds": 4.967637707944959,
+      "soft_iterations": 0,
+      "support_selected": 156,
+      "support_total": 156,
+      "tag": "diag_tables_0"
+    },
+    {
+      "best_loss": null,
+      "certified": true,
+      "moved_correct": 108,
+      "moved_rows": 108,
+      "moved_top1": 1.0,
+      "seconds": 4.964778915978968,
+      "soft_iterations": 0,
+      "support_selected": 156,
+      "support_total": 156,
+      "tag": "diag_tables_1"
+    },
+    {
+      "best_loss": 1.9803073877574406,
+      "certified": false,
+      "moved_correct": 1,
+      "moved_rows": 132,
+      "moved_top1": 0.007575757575757576,
+      "seconds": 586.5131882079877,
+      "soft_iterations": 108,
+      "support_selected": 42,
+      "support_total": 156,
+      "tag": "diag_restart0_0"
+    },
+    {
+      "best_loss": 2.1167269184393707,
+      "certified": false,
+      "moved_correct": 10,
+      "moved_rows": 108,
+      "moved_top1": 0.09259259259259259,
+      "seconds": 586.0448337499984,
+      "soft_iterations": 112,
+      "support_selected": 64,
+      "support_total": 156,
+      "tag": "diag_restart0_1"
+    },
+    {
+      "best_loss": 1.9805446391439292,
+      "certified": false,
+      "moved_correct": 1,
+      "moved_rows": 132,
+      "moved_top1": 0.007575757575757576,
+      "seconds": 599.5515998339979,
+      "soft_iterations": 104,
+      "support_selected": 42,
+      "support_total": 156,
+      "tag": "diag_restart1_0"
+    },
+    {
+      "best_loss": 2.1149466580427023,
+      "certified": false,
+      "moved_correct": 10,
+      "moved_rows": 108,
+      "moved_top1": 0.09259259259259259,
+      "seconds": 590.4792000000598,
+      "soft_iterations": 109,
+      "support_selected": 64,
+      "support_total": 156,
+      "tag": "diag_restart1_1"
+    },
+    {
+      "best_loss": 1.9952864051379324,
+      "certified": false,
+      "moved_correct": 1,
+      "moved_rows": 132,
+      "moved_top1": 0.007575757575757576,
+      "seconds": 600.3822790830163,
+      "soft_iterations": 105,
+      "support_selected": 42,
+      "support_total": 156,
+      "tag": "diag_restart2_0"
+    },
+    {
+      "best_loss": 2.114086700556445,
+      "certified": false,
+      "moved_correct": 10,
+      "moved_rows": 108,
+      "moved_top1": 0.09259259259259259,
+      "seconds": 586.6928057090845,
+      "soft_iterations": 109,
+      "support_selected": 61,
+      "support_total": 156,
+      "tag": "diag_restart2_1"
+    },
+    {
+      "best_loss": 1.9911405430781655,
+      "certified": false,
+      "moved_correct": 1,
+      "moved_rows": 132,
+      "moved_top1": 0.007575757575757576,
+      "seconds": 597.958293417003,
+      "soft_iterations": 154,
+      "support_selected": 40,
+      "support_total": 156,
+      "tag": "diag_restart3_0"
+    },
+    {
+      "best_loss": 2.1075711763967933,
+      "certified": false,
+      "moved_correct": 10,
+      "moved_rows": 108,
+      "moved_top1": 0.09259259259259259,
+      "seconds": 587.3281203750521,
+      "soft_iterations": 158,
+      "support_selected": 64,
+      "support_total": 156,
+      "tag": "diag_restart3_1"
+    }
+  ],
+  "supplied_support_certified": 2,
+  "supplied_tables_certified": 2,
+  "utc": "2026-11-10T16:30:28.276337+00:00",
+  "written_before_fix": "notes/TCWIDEFIX_20261110.md recorded component diagnosis before FIX_DESIGN1261; implementation overlapped remaining unassisted runs without altering their baseline solver."
+}

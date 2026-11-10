@@ -1,0 +1,111 @@
+{
+  "before_any_fresh_plant": true,
+  "budget": {
+    "inclusive_seconds": 600,
+    "threads_per_worker": 1,
+    "workers": 2
+  },
+  "checks": "10knownkey1027charactercontrols;3fittedtiny exactsets;s6/s8 fitted small;one old1259s4 supplied-text recovery;2injectedfaults. Stop immediately on failed check; no tuning.",
+  "code": [
+    {
+      "bytes": 5486,
+      "path": "scripts/wf1261_common.py",
+      "sha256": "c60ef579eb1ff2593a7a3d979c541d768094804cd7412e0c86635a583f31c210"
+    },
+    {
+      "bytes": 5427,
+      "path": "scripts/wf1261_baseline.py",
+      "sha256": "db38fc399048d59881532daa7aef9785c3df770d890a68b7350779b853674c8f"
+    },
+    {
+      "bytes": 3203,
+      "path": "scripts/wf1261_soft.py",
+      "sha256": "d42a9cb4d6fd5c293fdb21a8479e8984d74c0b0cfd6d03bcce1876cd829fd3e7"
+    },
+    {
+      "bytes": 11396,
+      "path": "scripts/wf1261_solver.py",
+      "sha256": "7634fd4251d35de02f02cada6127b1b7a79968497371da0358e76c78e8c8978a"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wf1261_model.py",
+      "sha256": "1a9839270fe95166afa5ba25211ddfa56f0f8de5c996e7f662633ddf2d78356b"
+    },
+    {
+      "bytes": 6644,
+      "path": "scripts/wf1261_fold.py",
+      "sha256": "4d53d67cb5ebf4b241326654e06d096f78ef1addd48409dcac0dfc892531d82d"
+    },
+    {
+      "bytes": 17906,
+      "path": "scripts/wf1261_sat.py",
+      "sha256": "54014a2e1dd6354c77bea7e553450c89bef7a6c0d0a54b673d1443dca1158bec"
+    },
+    {
+      "bytes": 1256,
+      "path": "scripts/wf1261_puzzle.py",
+      "sha256": "502dc1c278774e2869f012a40169726da46782d3c154d70f12462a82391887fb"
+    },
+    {
+      "bytes": 10478,
+      "path": "scripts/wf1261_campaign.py",
+      "sha256": "100058f6fb8e87070a73cd8afad2f59f03f191c17c89fcb6ef511f6e110ff7b6"
+    },
+    {
+      "bytes": 6319,
+      "path": "scripts/wf1261_controls.py",
+      "sha256": "baedf2bcd8bb5d17d2bb3d8560b3fc14573b2921655a7eb504a3e853956137c4"
+    },
+    {
+      "bytes": 5095,
+      "path": "scripts/wf1261_diagnose.py",
+      "sha256": "75643402bee42aa85141f8d032baab5f3019a4f27946bb302404a1a34cef30b0"
+    }
+  ],
+  "cohort": "Largestpassing>=6:4freshplants2EN2FI from reserved cohort works+2matchednulls,600s each;seal all outputs before grading;report x/4.",
+  "input_pins": [
+    {
+      "bytes": 98400,
+      "path": "results/cleanroom_1242_20261110/S3_CONTRACT_REPLAY1242.json",
+      "sha256": "058c61424b87ce6abc5540f0552260ba52afe864d13a924dab709dc367ac2f8c"
+    },
+    {
+      "bytes": 68788,
+      "path": "results/coreskel3_1225_20261109/SKELETON1225.json",
+      "sha256": "e288a8249e747d79cc1ca291663be4c965117d5ea693654309ba3ea750cc870b"
+    },
+    {
+      "bytes": 9381,
+      "path": "results/tcwidefix_1261_20261110/SOURCES1261.json",
+      "sha256": "a236c91422b02dc4728aa598aea2f8065613d4e1900f0c99b9b13f5a60e86f48"
+    },
+    {
+      "bytes": 1323,
+      "path": "results/tcwidefix_1261_20261110/SOURCE_ALIAS_AUDIT1261.json",
+      "sha256": "e6bc81ddd28cc16e1eac81a0d44db4d826b3bc4d5cc78926511e7d7546e6bc1c"
+    }
+  ],
+  "ladder": "5,6,8; if8passes12then16; stop firstfailure with support/value/conversion anatomy.",
+  "law": "W(s), k26; independent uniform exact-s derangements; identity T0; inherited reader exclusions. Whole text and names supplied.",
+  "no_eye": true,
+  "no_gate_credit": true,
+  "one_change": "KL project each letter table to expected moved mass s throughout fitting; no unknown support supplied or permanently masked.",
+  "procedural_not_OS_blinding": true,
+  "seeds": "1261000001000+i known;1261000002000+i tiny;1261000003000+s small;1261000100000+s*100+i pilots;1261000200000+s*100+i cohort;1261000300000+s*100+i shuffle",
+  "soft": {
+    "iterations": 240,
+    "projection_iterations": 80,
+    "projection_tolerance": 1e-07,
+    "seconds": 120,
+    "seed": 1254
+  },
+  "success": "At each width, both plants certified by exact replay of every message, aggregate queried moved-row top1>=.90 plants and<=.10 shuffles. No cohort unless some s>=6passes2/2.",
+  "synthetic_only": true,
+  "unchanged": {
+    "converter": "1259 exact-s chosen-support Murty top8,beam64,128 retractable moved rows",
+    "exact": "Pinned1259 support-s SAT and physical/pull/decoder replay",
+    "soft": "Same counts,prior,damping,temperature,three deterministic restarts,max240iterations,120s"
+  },
+  "utc": "2026-11-10T16:30:29.835431+00:00"
+}
