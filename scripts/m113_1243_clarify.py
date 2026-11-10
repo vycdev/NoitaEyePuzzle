@@ -1,0 +1,8 @@
+"""Chronology and prose corrections; no numerical rerun or model amendment."""
+from m113_1243_ccommon import *
+def main():
+    setup();rows=[];top=R.parent
+    for name in('PINS1243','PINS1243_LATEST'):
+        x=read(top/(name+'.json'));rev=x['origin'];p='results/cleanroom_1242_20261110/SKELETON_DIFF1242.json';exists=subprocess.run(['git','cat-file','-e',rev+':'+p],capture_output=True).returncode==0;rows.append(dict(snapshot=name,commit=rev,DIFFERENT_receipt_committed=exists))
+    dump('CHRONOLOGY_CAPACITY_CLARIFICATION1243',dict(utc=utc(),origin_checks=rows,timing_correction='The DIFFERENT receipt was absent at both originalorigin snapshots. OriginalS3-onlyselection therefore matched its Stage0condition. The receipt was present at the correctedfreeze, and separateS3/E25panels were frozen before correctedplants. Earlier wording implying an already-committed originalStage0verdict was inaccurate; retain history with this clarification.',capacity_correction='Inherited prose in IMPLEMENTATION_FREEZE described legacy759publiccells/264..268sourcecharacters. Numeric model dimensions, pushed MARATHON fields, serialization and actual packets are authoritative and were already corrected: S3has764publiccells/259..263prosecharacters, E25has830publiccells/193..197prosecharacters. This is a documentation clarification; no keyspace, model, framing, input, output or grade changes.',uncredited_engineering='3initialsmokeprobes+6legacytailengine+6legacycoretailenginechecks are engineering only, not admission/power/gate credit. All corrected counted cohorts were generated after pushed freezes with fresh seed blocks.',no_actual_access=True));checkpoint('clarify original-origin timing and authoritative corrected capacities')
+if __name__=='__main__':main()
