@@ -1,0 +1,37 @@
+{
+  "all_pass": false,
+  "clarification": "Supplement to Stage1: unlike census-marginal converter checks, converter now receives the fitted soft tables themselves. Same tiny development seeds and frozen converter, exact brute-force solution-set comparison.",
+  "rows": [
+    {
+      "a": 2,
+      "mode": "B",
+      "n": 6,
+      "pass_integration": true,
+      "seconds": 0.0015237500192597508,
+      "status": "SAT",
+      "trials": 6,
+      "via": "beam"
+    },
+    {
+      "a": 2,
+      "mode": "B",
+      "n": 7,
+      "pass_integration": true,
+      "seconds": 0.0009813749929890037,
+      "status": "SAT",
+      "trials": 1,
+      "via": "beam"
+    },
+    {
+      "a": 2,
+      "mode": "T",
+      "n": 8,
+      "pass_integration": false,
+      "seconds": 0.0013144999975338578,
+      "status": "UNSAT",
+      "trials": 2,
+      "via": "CDCL_with_retractable_swaps"
+    }
+  ],
+  "utc": "2026-11-10T14:09:58.702310+00:00"
+}
