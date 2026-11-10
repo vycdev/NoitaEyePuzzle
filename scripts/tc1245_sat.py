@@ -15,10 +15,11 @@ class Cap(Exception):pass
 class MatrixWords:
  def __init__(self,p,output):
   self.p=p;self.output=Path(output);self.start=float(os.environ.get('TC1245_CASE_STARTED_MONO',time.monotonic()));self.cap=p['cap'];self.n=p.get('n',83);self.a=p.get('a',27);self.rs=banks(self.n,self.a);self.ids=IDPool();self.s=Solver(name=p.get('sat_solver','cadical195'));self.true=self.ids.id();self.s.add_clause([self.true]);self.nc=1;self.last=0;self.rounds=0;self.cuts=0;self.expansions=0;self.products=0;self.keys=[];self.complete=False;self.gates=[];self.terms=[];self.term_keys={};self.consts={};self.active_obs=set();self.nodes={};self.action=[];self.q=[];self.x=[];self.cells=[];self.progress_data={};self.timer=None
+  self.search_cap=self.cap-min(15,self.cap*.025);self.search_stopped=None
  def elapsed(self):return time.monotonic()-self.start
  def checktime(self):
   if self.elapsed()-self.last>3:self.progress('working')
-  if self.elapsed()>=self.cap:raise Cap('TIME_LIMIT')
+  if self.elapsed()>=self.search_cap:raise Cap('TIME_LIMIT_WITH_OUTPUT_RESERVE')
   if resource.getrusage(resource.RUSAGE_SELF).ru_maxrss>4*1024**3:raise Cap('OWN_RSS_4_GIB')
  def progress(self,phase):
   self.progress_data=dict(phase=phase,seconds=self.elapsed(),rounds=self.rounds,clauses=self.nc,variables=self.ids.top,word_equations=self.products,function_gates=len(self.gates),function_rows=self.expansions,path_conflict_clauses=self.cuts,solver=self.s.accum_stats(),peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,workers=1)
@@ -55,9 +56,15 @@ class MatrixWords:
   if any(x==y for row in ct for x,y in zip(row,row[1:])):return False
   if ft is not None and not legal(ft,n,a,2):return False
   if fq is not None and sorted(fq)!=list(range(n)):return False
+  partial={int(k):v for k,v in p.get('fixed_actions',{}).items()};self.literal_T={}
+  if any(j<0 or j>=a or (ft is not None and row!=ft[j]) for j,row in partial.items()):return False
   for letter in range(a):
-   self.checktime();M=self.bijection(ft[letter] if ft is not None else list(range(n)) if letter==0 else None);self.action.append(M)
-   if ft is None and letter:self.count_support(M)
+   self.checktime();fixed=ft[letter] if ft is not None else partial.get(letter,list(range(n)) if letter==0 else None)
+   if fixed is not None:
+    if sorted(fixed)!=list(range(n)) or defect(fixed)>2 or defect(fixed)%2 or (letter==0 and fixed!=list(range(n))):return False
+    self.literal_T[letter]=fixed
+   M=self.bijection(fixed);self.action.append(M)
+   if fixed is None:self.count_support(M)
    for r in self.rs:self.clause(-M[r][(self.rs[letter]-1)%n])
   self.q=self.bijection(fq)
   extra=[((b,t+i),(c,u+i)) for b,t,c,u,l in p.get('copies',[]) for i in range(l)];histories={}
@@ -76,6 +83,19 @@ class MatrixWords:
   self.known=known
   for i in range(len(groups)):self.x.append(self.constant(known[i],a) if i in known else self.onehot(a))
   self.cells=[[roots[b,t] for t in range(len(row))] for b,row in enumerate(ct)]
+  self.group_words={};self.group_values=[]
+  if p.get('group_words',0):
+   freq=collections.Counter()
+   for row in self.cells:
+    for u,v in zip(row,row[1:]):
+     if u in known and v in known:freq[(known[v],known[u])]+=1
+   for word,count in sorted(freq.items(),key=lambda z:(-z[1],z[0]))[:p['group_words']]:
+    self.checktime();idx=len(self.action);self.group_words[word]=idx;self.action.append(self.bijection())
+    # A word is itself a full permutation. Couple all of its83rows and
+    # columns to the shared letter actions, rather than just queried sites.
+    first,second=word
+    for site in range(n):
+     mid=self.function(('c',first),self.constterm(site));end=self.function(('c',second),mid);self.equal(self.terms[end],self.shift(self.action[idx][site]))
   # Low-work deterministic phase choice; no source-language routing or answers.
   phases=[M[i][i] for M in self.action for i in range(n) if M[i][i]!=self.true];self.s.set_phases(phases)
   return True
@@ -84,7 +104,7 @@ class MatrixWords:
    if (l>0 and l in model) or (l<0 and -l not in model):return i
   raise AssertionError('ONEHOT_VALUE_MISSING')
  def candidate(self,model):
-  T=[[self.val(row,model) for row in M] for M in self.action];q=[self.val(row,model) for row in self.q];xs=[self.val(row,model) for row in self.x];pt=[[xs[k] for k in row] for row in self.cells];return T,q,pt
+  vals=[[self.val(row,model) for row in M] for M in self.action];self.group_values=vals[self.a:];T=vals[:self.a];q=[self.val(row,model) for row in self.q];xs=[self.val(row,model) for row in self.x];pt=[[xs[k] for k in row] for row in self.cells];return T,q,pt
  def term(self,key,vec):
   if key in self.term_keys:return self.term_keys[key]
   i=len(self.terms);self.terms.append(vec);self.term_keys[key]=i;return i
@@ -103,31 +123,62 @@ class MatrixWords:
   if key in self.term_keys:return self.term_keys[key]
   xv=self.terms[x]
   if l==('c',0):return self.term(key,self.shift(xv))
-  if l[0]=='c' and self.fixed_T is not None:
+  if l[0]=='c' and l[1] in self.literal_T:
    out=[None]*self.n
-   for p,v in enumerate(self.fixed_T[l[1]]):out[(v+1)%self.n]=xv[p]
+   for p,v in enumerate(self.literal_T[l[1]]):out[(v+1)%self.n]=xv[p]
    return self.term(key,out)
   if l[0]=='c' and self.true in xv:return self.term(key,self.shift(self.action[l[1]][xv.index(self.true)]))
   y=self.term(key,self.onehot(self.n));self.gates.append(dict(letter=l,x=x,y=y,rows=set()));return y
+ def inversefunction(self,l,x):
+  key=('invf',l,x)
+  if key in self.term_keys:return self.term_keys[key]
+  xv=self.terms[x]
+  if l==('c',0):return self.term(key,[xv[(i+1)%self.n] for i in range(self.n)])
+  if l[0]=='c' and l[1] in self.literal_T:
+   return self.term(key,[xv[(v+1)%self.n] for v in self.literal_T[l[1]]])
+  if l[0]=='c' and self.true in xv:
+   col=(xv.index(self.true)-1)%self.n;return self.term(key,[self.action[l[1]][i][col] for i in range(self.n)])
+  y=self.term(key,self.onehot(self.n));self.gates.append(dict(letter=l,x=x,y=y,rows=set(),inverse=True));return y
  def equal(self,x,y):
   for u,v in zip(x,y):self.clause(-u,v);self.clause(-v,u)
  def product(self,b,t):
   if (b,t) in self.active_obs:return
-  self.active_obs.add((b,t));self.products+=1;x=self.readerterm(self.letter(b,t))
-  for u in range(t-1,-1,-1):self.checktime();x=self.function(self.letter(b,u),x)
-  self.equal(self.terms[x],self.q[self.ct[b][t]])
+  self.active_obs.add((b,t));self.products+=1;x=self.readerterm(self.letter(b,t));lo=0;target=self.q[self.ct[b][t]]
+  if self.p.get('interval_words'):
+   earlier=[u for u in range(t) if self.ct[b][u]==self.ct[b][t]]
+   if earlier:lo=earlier[-1];target=self.terms[self.readerterm(self.letter(b,lo))]
+  split=(t+lo)//2 if self.p.get('bidirectional_words') else lo
+  u=t-1
+  while u>=split:
+   self.checktime();l=self.letter(b,u)
+   if self.group_words and u-1>=split:
+    l2=self.letter(b,u-1);pair=(l[1],l2[1])
+    if l[0]==l2[0]=='c' and pair in self.group_words:x=self.function(('c',self.group_words[pair]),x);u-=2;continue
+   x=self.function(l,x);u-=1
+  if self.p.get('bidirectional_words'):
+   right=self.term(('target',b,t,lo),target)
+   for u in range(lo,split):self.checktime();right=self.inversefunction(self.letter(b,u),right)
+   target=self.terms[right]
+  self.equal(self.terms[x],target)
  def expand(self,g,letter,site):
   if (letter,site) in g['rows']:return False
-  g['rows'].add((letter,site));self.expansions+=1;guards=[-self.terms[g['x']][site],-self.lettervec(g['letter'])[letter]];yv=self.terms[g['y']]
-  for v,edge in enumerate(self.action[letter][site]):
-   self.clause(*guards,-edge,yv[(v+1)%self.n]);self.clause(*guards,-yv[(v+1)%self.n],edge)
+  g['rows'].add((letter,site));self.expansions+=1;guards=[-self.terms[g['x']][site]]
+  if g['letter'][0]!='c':guards.append(-self.lettervec(g['letter'])[letter])
+  yv=self.terms[g['y']]
+  if g.get('inverse'):
+   for v in range(self.n):
+    edge=self.action[letter][v][(site-1)%self.n];self.clause(*guards,-edge,yv[v]);self.clause(*guards,-yv[v],edge)
+  else:
+   for v,edge in enumerate(self.action[letter][site]):
+    self.clause(*guards,-edge,yv[(v+1)%self.n]);self.clause(*guards,-yv[(v+1)%self.n],edge)
   return True
  def gate_refine(self,model,T):
   added=0;limit=self.p.get('rows_per_round',512)
   for gi,g in enumerate(self.gates):
    if gi%64==0:self.checktime()
-   l=self.val(self.lettervec(g['letter']),model);site=self.val(self.terms[g['x']],model);out=self.val(self.terms[g['y']],model)
-   if (T[l][site]+1)%self.n!=out:
+   l=g['letter'][1] if g['letter'][0]=='c' else self.val(self.lettervec(g['letter']),model);site=self.val(self.terms[g['x']],model);out=self.val(self.terms[g['y']],model);table=T[l] if l<self.a else self.group_values[l-self.a]
+   want=table.index((site-1)%self.n) if g.get('inverse') else (table[site]+1)%self.n
+   if want!=out:
     assert self.expand(g,l,site),'REPEATED_INCONSISTENT_ROW';added+=1
     if added>=limit:break
   return added
@@ -144,7 +195,7 @@ class MatrixWords:
  def explain(self,c,q):
   t,b,y,edges,guards=c;ls=set(-v for v in edges+guards+[self.q[y][q[y]]]);self.clause(*ls);self.cuts+=1
  def run(self):
-  status='CAPPED';reason='TIME_LIMIT';timer=Timer(max(.01,self.cap-self.elapsed()),self.s.interrupt);timer.daemon=True;timer.start();self.timer=timer
+  status='CAPPED';reason='TIME_LIMIT';timer=Timer(max(.01,self.search_cap-self.elapsed()),self.s.interrupt);timer.daemon=True;timer.start();self.timer=timer
   try:
    if not self.setup():status='UNSAT';reason='EXACT_INITIAL_CONTRADICTION';self.complete=True
    else:
@@ -171,6 +222,6 @@ class MatrixWords:
      lits=[-self.action[a][i][v] for a,row in enumerate(T) for i,v in enumerate(row)];lits += [-self.q[i][v] for i,v in enumerate(q)];lits += [-self.x[i][self.val(row,model)] for i,row in enumerate(self.x)];self.clause(*set(lits))
   except Cap as e:reason=str(e)
   finally:
-   timer.cancel();self.progress('finished');self.s.delete()
-  out=dict(utc=utc(),status=status,reason=reason,complete=self.complete,keys=self.keys,seconds=self.elapsed(),progress=self.progress_data);write(self.output,out);print(status,round(self.elapsed(),3),'rounds',self.rounds,'products',self.products,'rows',self.expansions,flush=True);return out
+   self.search_stopped=self.elapsed();timer.cancel();self.progress('finished');self.s.delete()
+  out=dict(utc=utc(),status=status,reason=reason,complete=self.complete,keys=self.keys,seconds=self.elapsed(),search_stopped_seconds=self.search_stopped,search_budget_seconds=self.search_cap,cleanup_seconds=self.elapsed()-self.search_stopped,progress=self.progress_data);write(self.output,out);print(status,round(self.elapsed(),3),'rounds',self.rounds,'products',self.products,'rows',self.expansions,flush=True);return out
 if __name__=='__main__':MatrixWords(read(sys.argv[1]),sys.argv[2]).run()

@@ -15,7 +15,7 @@ def expected(p):
  n=p['n'];a=p['a'];assert a==2;ans=set()
  for per in itertools.permutations(range(n)):
   T=[list(range(n)),list(per)]
-  if not legal(T,n,a,2) or ('fixed_T' in p and T!=p['fixed_T']):continue
+  if not legal(T,n,a,2) or ('fixed_T' in p and T!=p['fixed_T']) or any(T[int(j)]!=row for j,row in p.get('fixed_actions',{}).items()):continue
   for q in itertools.permutations(range(n)):
    if 'fixed_q' in p and list(q)!=p['fixed_q']:continue
    text=decode(p['ciphertext'],pulls(T,n),q,n,a)
@@ -24,7 +24,7 @@ def expected(p):
    if any(text[b][t:t+l]!=text[c][u:u+l] for b,t,c,u,l in p.get('copies',[])):continue
    ans.add((tuple(map(tuple,T)),tuple(q),tuple(map(tuple,text))))
  return ans
-def oracle(engine='matrix',version='base'):
+def oracle(engine='matrix',version='base',**options):
  clock('oracle_'+engine);rows=[]
  for i in range(30):
   rng=random.Random(1234000000000+i);n=5;a=2;k=uniform_key(1234000010000+i,n,a);pt=[[rng.randrange(a) for _ in range(5+i%3)] for _ in range(2)];ct=physical(pt,k['T'],k['q'],n,a);p=dict(n=n,a=a,ciphertext=ct,crib=[r[:] for r in pt],enumerate_all=True,engine=engine)
@@ -33,8 +33,8 @@ def oracle(engine='matrix',version='base'):
   elif i%5==2:p['crib'][1][-1]=None
   elif i%5==3:p['ciphertext']=[r[:] for r in ct];p['ciphertext'][0][1]=p['ciphertext'][0][0]
   else:p['copies']=[[0,0,1,0,1]]
-  want=expected(p);out,r=call(engine+'_'+version+'_oracle'+str(i),p,30);got={(tuple(map(tuple,x['T'])),tuple(x['q']),tuple(map(tuple,x['plaintext']))) for x in out['keys']};assert out['complete'] and got==want,(i,len(got),len(want),out['status']);rows.append(r|dict(exact_keys=len(want),agreement=True));print(engine,'oracle',i,len(want),flush=True)
- dump('ORACLE_'+engine+'_'+version+'1245',dict(utc=utc(),status='PASS',cases=30,rows=rows,scope='Exactly regenerated1234native30-case input protocol, independent exhaustive legal action/naming/plaintext census.'))
+  p.update(options);want=expected(p);out,r=call(engine+'_'+version+'_oracle'+str(i),p,30);got={(tuple(map(tuple,x['T'])),tuple(x['q']),tuple(map(tuple,x['plaintext']))) for x in out['keys']};assert out['complete'] and got==want,(i,len(got),len(want),out['status']);rows.append(r|dict(exact_keys=len(want),agreement=True));print(engine,version,'oracle',i,len(want),flush=True)
+ dump('ORACLE_'+engine+'_'+version+'1245',dict(utc=utc(),status='PASS',cases=30,rows=rows,options=options,scope='Exactly regenerated1234native30-case input protocol, independent exhaustive legal action/naming/plaintext census.'))
 def roundtrips():
  clock('roundtrip30');rows=[]
  for i in range(30):
@@ -53,6 +53,13 @@ def domain():
  for n in (3,4,5,6,7):
   p=dict(n=n,a=2,cap=30,ciphertext=[[]],crib=[[]],fixed_q=list(range(n)),enumerate_all=True);out,r=call('domain_n'+str(n),p,30);want=expected(p);got={(tuple(map(tuple,x['T'])),tuple(x['q']),tuple(map(tuple,x['plaintext']))) for x in out['keys']};assert out['complete'] and got==want,(n,len(got),len(want));rows.append(r|dict(exact_keys=len(want)))
  dump('REDUCED_DOMAIN1245',dict(status='PASS',rows=rows))
+def partial():
+ rows=[]
+ for i in range(12):
+  n=4+i%2;rng=random.Random(1245000005000+i);k=uniform_key(1245000015000+i,n,2);pt=[[rng.randrange(2) for _ in range(6)] for b in range(2)];p=dict(n=n,a=2,ciphertext=physical(pt,k['T'],k['q'],n,2),crib=pt,fixed_actions={str(1 if i%2 else 0):k['T'][1 if i%2 else 0]},enumerate_all=True,group_words=2,bidirectional_words=bool(i%3))
+  if i%4==3:p['fixed_actions']['1']=[1,0]+list(range(2,n))
+  want=expected(p);out,r=call('partial_oracle'+str(i),p,30);got={(tuple(map(tuple,x['T'])),tuple(x['q']),tuple(map(tuple,x['plaintext']))) for x in out['keys']};assert out['complete'] and got==want;rows.append(r|dict(exact_keys=len(want),agreement=True))
+ dump('PARTIAL_ACTION_ORACLE1245',dict(status='PASS',cases=12,rows=rows))
 def main():
  clock('stage2_controls_begin');oracle('matrix');oracle('explain');domain();roundtrips();faults();dump('CONTROLS1245',dict(utc=utc(),status='PASS',oracle_cases=60,action_domain_censuses=5,fullsize_roundtrips=30,faults=6,characters=30810));checkpoint('Stage2 exact controls')
 if __name__=='__main__':globals()[sys.argv[1] if len(sys.argv)>1 else 'main']()

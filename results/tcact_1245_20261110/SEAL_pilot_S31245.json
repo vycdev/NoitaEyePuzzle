@@ -1,0 +1,83 @@
+{
+  "all_outputs_sealed_before_answer_reveal": true,
+  "name": "pilot_S3",
+  "outputs": [
+    {
+      "bytes": 610,
+      "path": "generated/tc1245/outputs/pilot_S3_plant0.json",
+      "sha256": "fe99dd6053a2378067aff9e2ec8066ce7b99e69601ddcdff349a9dad4cd75326"
+    },
+    {
+      "bytes": 610,
+      "path": "generated/tc1245/outputs/pilot_S3_plant1.json",
+      "sha256": "7ca5a40722c72f505c746a76384705ab42ca55fc10fdd53af2235fe319e362c1"
+    }
+  ],
+  "rows": [
+    {
+      "keys": 0,
+      "output": {
+        "bytes": 610,
+        "path": "generated/tc1245/outputs/pilot_S3_plant0.json",
+        "sha256": "fe99dd6053a2378067aff9e2ec8066ce7b99e69601ddcdff349a9dad4cd75326"
+      },
+      "progress": {
+        "clauses": 3157185,
+        "function_gates": 172,
+        "function_rows": 10996,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 909000704,
+        "phase": "finished",
+        "rounds": 1306,
+        "seconds": 605.6475844159722,
+        "solver": {
+          "conflicts": 78667,
+          "decisions": 13664183,
+          "propagations": 1215645466,
+          "restarts": 4895
+        },
+        "variables": 580829,
+        "word_equations": 60,
+        "workers": 1
+      },
+      "reason": "TIME_LIMIT",
+      "seconds": 605.7340246660169,
+      "status": "CAPPED",
+      "tag": "pilot_S3_plant0",
+      "type": "plant"
+    },
+    {
+      "keys": 0,
+      "output": {
+        "bytes": 610,
+        "path": "generated/tc1245/outputs/pilot_S3_plant1.json",
+        "sha256": "7ca5a40722c72f505c746a76384705ab42ca55fc10fdd53af2235fe319e362c1"
+      },
+      "progress": {
+        "clauses": 3062491,
+        "function_gates": 169,
+        "function_rows": 10432,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 920436736,
+        "phase": "finished",
+        "rounds": 1501,
+        "seconds": 600.4806740409695,
+        "solver": {
+          "conflicts": 71105,
+          "decisions": 16551778,
+          "propagations": 1191928511,
+          "restarts": 4998
+        },
+        "variables": 580334,
+        "word_equations": 56,
+        "workers": 1
+      },
+      "reason": "TIME_LIMIT",
+      "seconds": 600.7197516659508,
+      "status": "CAPPED",
+      "tag": "pilot_S3_plant1",
+      "type": "plant"
+    }
+  ],
+  "utc": "2026-11-10T08:15:25.194848+00:00"
+}

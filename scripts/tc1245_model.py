@@ -50,6 +50,7 @@ def verify(p,k):
  for b,t,c,u,l in p.get('copies',[]):assert pt[b][t:t+l]==pt[c][u:u+l]
  for name,actual in [('T',T),('q',q)]:
   fixed=p.get('fixed_key',{}).get(name,p.get('fixed_'+name));assert fixed is None or actual==fixed
+ for j,row in p.get('fixed_actions',{}).items():assert T[int(j)]==row
  return True
 def matched_null(p,seed,kind='S3'):
  rng=random.Random(seed);ct=p['ciphertext'];bad=[r[:] for r in ct];es,ws,release=skeleton(kind);protected={c for e in es for c in e}|{(b,t) for b,row in enumerate(ct) for t in range(min(49,len(row)))}
