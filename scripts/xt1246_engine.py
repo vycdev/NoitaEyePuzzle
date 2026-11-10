@@ -69,7 +69,7 @@ def parse(path,engine,law):
  return o
 def runone(e):
  clock('solver_launch',label=e['label'],engine=e['engine'],cap=e['cap']);op=G/'outputs'/(e['label']+'.json'if e['engine']=='chrono'else e['label']+'.txt');assert not op.exists()
- cmd=[str(G/e['engine']),str(ROOT/e['input']),str(op)]
+ cmd=[str(G/e.get('binary',e['engine'])),str(ROOT/e['input']),str(op)]
  if e['engine']=='amortized':cmd.append(str(G/'amortized_lm.bin'))
  st=time.monotonic();start=utc();p=None
  try:
