@@ -588,6 +588,11 @@
       "sha256": "bbb551954d82fb4764c7ed9c9f41545111f1531c66e638e0ef658de909329de1"
     }
   ],
-  "regenerate": "Use a clean owned generated/tl1276 directory; run the absolute venv Python with -B scripts/tl1276_run.py prepare, batch qualification, grade qualification, batch pilot, grade pilot; then -B scripts/tl1276_audit.py. Original source catalogues and public body pins are in the1266 receipts. Timed fits may vary; original seals stay immutable.",
+  "refit_helper": {
+    "bytes": 2602,
+    "path": "scripts/tl1276_refit.py",
+    "sha256": "7684fc383f08dcd56b0feee3d474dab519d2c832bc5f68b620fcb960e4b1bc36"
+  },
+  "regenerate": "Rebuild one original synthetic input and run an unscored pinned refit without altering original seals: /Users/vycdev/eyeloop/venv/bin/python -B scripts/tl1276_refit.py TAG; TAG is qual1_EN, pilot26_plant0_EN, or pilot26_plant1_FI. Missing ignored source snapshots are rebuilt from their pinned Git objects. Public1266 corpus bodies must be available at the exact catalogued paths/pins. The helper regenerates the packet from its original public source/seed, applies only the frozen budget scale, and times/reaps one child into new owned replay storage. Existing outputs can be checked with -B scripts/tl1276_audit.py. Timed fits may vary; original seals remain immutable.",
   "utc": "2026-11-10T21:32:13.922714+00:00"
 }

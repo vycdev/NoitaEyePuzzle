@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1276 -->
+## Daily summary — November 10, 2026, step 1276
+
+We gave the same practice-puzzle solver an hour per example to test whether its earlier failures only needed more time.
+An easier example still passed every check, but neither harder example produced a complete legal key.
+The longer runs ended with twenty-five and twenty-one correct card names out of eighty-three, below the required improvement.
+No new readable text appeared in this run, and every practice letter was supplied.
+We are pausing work on unknown card names and will next test missing-text completion while preserving the card-move rows witnessed by known prefixes.
+<!-- END_DAILY_STEP1276 -->
+
 <!-- BEGIN_DAILY_STEP1273 -->
 ## Daily summary — November 10, 2026, step1273
 
@@ -28420,3 +28430,106 @@ The Eyes agree at matching positions more often than the simple uniform baseline
 |1272 POSTDIV|1|UNCLEAR — excess post-divergence agreement; no verdict for solver lanes1–2|H16 raw29/576, five-node dedup12/80; requested1/82 expects7.024/0.976, exact unequal-start independent no-double expects6.506/0.904. All36 old masks replay.8272-packet frozen1262-law pilot: independent-prose P L1249 successes EN/FI3/10,3/10; C0nd0/10,0/10; template T10/10 both directions/languages. Mandatory pilot stop: main0, no law rejected under both models, corrected Eye p N/A, no hard width cut. Eight primary agreements already fixed-background masks. One historical plant, ten new known-key plants and16 physical seed replays pass. No Eye decoder/key fit/readable text/gate credit. [Report](POSTDIV_20261110.md); fact43; compact receipts results/postdiv_1272_20261110/.|
 
 NEXT: Develop a conditional post-divergence statistic that separates move width from hidden-text agreement, and power-test it on fresh synthetic prose before Eye use.
+
+
+<!-- FOLDED1276 notes/pending/step1274_IDEAS_ROWS.md 031cd345b5d231ddae0adb452bef8eb0bc7ab7e15f8247284dc4a4da4198f265 -->
+| Step / tier | Idea and control | Result | Status / solver consequence |
+|---|---|---|---|
+|1274 / Tier1|POSTDIVTEXT: frozen one-sided C0nd post-opening test, three Bonferroni-counted statistics, four text models × EN/FI, fresh works through 1273|Both pilots10/10 throughout; primary12/80 exceeds all 4,096 references per cell, corrected p=.005858 in all 8 cells. Raw29/576 p=.1289–.1875; leave-E1/W1-out4/64 p=.1113–.2226.|Conditional free-move rejection only; E1/W1 supplies8/12. No hard width ceiling or decoder permission. [Report](POSTDIVTEXT_20261110.md)|
+|1274 / Tier1|Conditional text bracket, exact 1262 L1249/W4/W8 priors;16384 references per cell; factor 84 per law including both tails|Primary retained q: L1249{1/2,5/8,3/4}; W4{3/8,1/2,5/8,3/4}; W8{1/4,3/8,1/2,5/8,3/4}, EN/FI union. Independent prose survives every law/statistic.|Discrete source-model sets, not a cipher key fit or universal hidden-text bracket. No joint 99% claim across laws. Stateless injective position-keyed templates need q≈.84.|
+|1274 / Tier1|Physical controls and soft letter ties|819260 reference/stand-in records;206 exact source/key/physical samples,150 main p-value replays,98 tie cells. Template median shared-letter probability.833 (H16 .986), compatible independent-prose sensitivity.625.|[TIES](../results/postdivtext_1274_20261110/TIES.json): soft preferences only, retain source/key sensitivity and dependence. No readable Eye text, decoder or Eye key fit.|
+
+Free deck moves fail the five-pair primary under every tested text source and language, but the evidence loses significance when E1/W1 is removed. The text-template grid rules out the closest copies under the narrow laws while independent prose remains compatible;98 probabilistic letter ties are available for synthetic solver validation.
+
+
+<!-- FOLDED1276 notes/pending/step1275_IDEAS_ROWS.md 4bfb47dae16d233ce475c2b6e2920dc39bf4f29f5a900cd688cccb96ee19c4c1 -->
+# Step1275 — TCPREFIX, lane2
+
+Short Finnish practice-text fragments were recovered after certifying a key from known prefixes, but neither development plant reached complete legal recovery. The next task is to complete only the unqueried action rows while preserving what the prefix already forces.
+
+|Tier|Hypothesis and expected observation|Test|Result|
+|---|---|---|---|
+|1|Known prefixes alone determine enough legal TC/K0 moves for exact forward continuation.|Pinned1256 whole-prefix fit then literal decoder and retractable1245 extension; supplied names; selected repaired S3 branch only.|UNCLEAR: EN prefix0/1 at829.84s; FI prefix1/1 at231.71s,61/61 attempted suffix letters correct before(3,90),0/2 full recoveries; calls830.07/875.87s under900s; fresh ladder/cohort gated off.|
+
+Numerical line: known/message[73,76,87,75,102,92,88,89,84]=766;261 missing; prefix360 ties/full486 relations;9 FI move ambiguities certified post-seal,17 unresolved; supplied-key checks10/10 and2,610/2,610 suffix characters;two faults rejected;no Eye fit or owner-gate credit.
+
+Report: [TCPREFIX_20261110.md](TCPREFIX_20261110.md). Receipts: `results/tcprefix_1275_20261110/`. CAPPED is UNKNOWN for family exclusion. No shared ledger/map files edited.
+
+NEXT: Build exact completion of unqueried action rows for certified prefix keys, starting with the Finnish d move, while preserving prefix-implied rows.
+
+
+<!-- FOLDED1276 notes/pending/step1277_IDEAS_ROWS.md 32651aead5cfca2334517a0683468e67ce6a381267b497e69de19a6790e8f943 -->
+# Step1277 — Tier1 rows for lane1
+
+The specified stateless arm fails exactly because its inherited universal no-double rule requires disjoint adjacent position images:59 cross-clock glyph collisions remain,47 even after removing E1/W1 entirely. This supports persistent decks only against that comparator; occurrence-conditioned stateless maps remain open, and no shape pilot or Eye decoder ran.
+
+| Idea | Expected observation | Test/control | Result and numerical scope |
+|---|---|---|---|
+| RESYNC1277: shared stateless absolute-position maps with1274 all729 no-double | Adjacent clock columns have disjoint glyph images | Exact image theorem;400 finite map pairs/8,000 schedules;15 known-key arm round trips;independent Eye pair enumeration | NOTHING for this specified stateless prior:59 collisions/46 clocks;47/38 without E1/W1 entirely; no copy assumption. Persistent family survives, not authenticated. |
+| RESYNC1277: globally homogeneous clock transports explain copies | Constant transports commute on every defined global square | Replayed0/1 arrows; known-key powers example and local forest counterexample | NOTHING conditional on literal0/1:65≠77. Local-only schedules escape;53 vertices/50 edges/3 components admit noncommuting maps. |
+| RESYNC1277: independent maps explain selected S3 isomorphs | Selected pattern probabilities are distinguished from any-isomorph chance |18 exact conditional rook counts;360,000 importance/180,000 direct samples;500,000 disjoint-window direct samples | UNCLEAR outside all729:conditional3.13e−16–8.19e−8 is not an Eye p-value; exact any-isomorph probability for disjoint25-cell copies0.000341330. No shape power claim. |
+
+Source: [RESYNC](RESYNC_20261110.md), [compact receipts](../results/resync_1277_20261110/STAGE1.json). Fact45 and the RESYNC solver constraint were added; shared IDEAS/README/AGENTS/research-map files were not edited.
+
+NEXT: Freeze an occurrence-conditioned stateless prior and power-test full-tail shapes against L1249/W8.
+
+
+<!-- FOLDED1276 notes/pending/step1278_IDEAS_ROWS.md ab15e0575339e8747eba8b2bec030723d7b1de0c5bd28ff83db86a1948fa06a5 -->
+# Step 1278 — TCROWS, lane 2
+
+The row-only solver recovers all ten synthetic three-free-row controls and agrees with exhaustive six-card checks, but full-size completion remains untested. Exact global prefix-row certification caps on b(3) after 1186.27s, so FI completion, EN prefix, fresh rungs and the shuffled null are not run; no readable Eye text or recovery-gate credit appears.
+
+|Tier|Hypothesis / expected observation|Test|Result / numerical scope|Evidence|
+|---|---|---|---|---|
+|1|Hard-fixed prefix-implied rows leave a small exact suffix-completion puzzle.|Pinned1245 free-row encoding and literal card-provenance decoder; exact single-row alternatives against the prefix.|UNCLEAR: Stage0 row partition incomplete, 83/1522 queried rows classified (identity only); 2158/2,241 total UNKNOWN; first b(3) query capped after 2,008 rounds / 26,563,936 decisions. FI completion NOT_RUN; no family exclusion.|[Report](TCROWS_20261110.md); results/tcrows_1278_20261110/ROW_PROOFS.json|
+|1|A row-only decoder preserves hard facts and agrees with finite exhaustive puzzles.|10 roundtrips,10 three-row completions,two wrong-fixed faults,66 legal six-card keys and12 prefix row classes.|PASS:10/10 roundtrips /10,270 chars;10/10 exact completions;both faults UNSAT;finite text/row sets agree. Initial180s helper cap9/10 preserved; final full suite6.65s. Supplied near-complete-key controls only.|results/tcrows_1278_20261110/STAGE0_CONTROLS.json; HELPER_HISTORY.json|
+
+Tracked-number row: TCROWS1278 | 1249 narrow identity/3-cycle/two swaps; names supplied; k=26 | lowest passing known-letter rung UNESTABLISHED; fresh0 tested | development766/1027 known; counts[73,76,87,75,102,92,88,89,84] | classification1200s; gated prefix840s+completion900s unrun.
+
+NEXT: Test conditional trace-preserving FI completion with witnessed prefix rows hard-fixed, explicitly making no global entailment claim.
+
+
+<!-- FOLDED1276 notes/pending/step1279_IDEAS_ROWS.md 7b522fef38d7d7ea002de0f48e05426bc91e776c622c08c212a8a29361bd4ad9 -->
+# Step1279 — Tier1 rows for lane1
+
+The frozen Eye-geometry practice generator leaves651 hidden-letter classes under the selected S3 branch (540 for the separate U branch), and supplies four sealed copies-only dev packets. Across320 plants no measured statistic meets the frozen mismatch rule, but only20/240 narrow plants detect all18 planted parents, so solver tests must retain missing and spurious detections.
+
+| Idea | Expected observation | Test/control | Result and numerical scope |
+|---|---|---|---|
+| EYEGEOM1279: copy geometry alone determines hidden letters | Count opening/background/copy equality rank before language or key fitting | Exact selected S3/U partitions;3 tiny reachability controls;18-window/min2/12-of80/59 prerequisite replay | UNCLEAR for text recovery: S3 free651=1027−109−17−250; U separately540=1027−141−346; zero named letters. |
+| EYEGEOM1279: eye-shaped sources reproduce measured facts under narrow laws | Eye falls in the measured reference spreads | Frozen20/law/language/model;L1249/W4/W8 and C0nd;P/T(q3/4);all320 independent physical/known-key round trips | No new mismatch: min2 in12/12, primary12 in8/12, adjacent59 in10/12 narrow spreads. Only primary responds to law by disjoint spreads (8 matched arms); no family verdict. |
+| EYEGEOM1279: nominal copies yield complete solver-detected geometry | Recover18 planted parent windows without hidden truth | Same frozen core751 detector on Eyes/plants;4 independent signature scans;no detection resampling | UNCLEAR:20/240 narrow plants find all18;0/80 C0nd;median found10.5–13.5,extra1–2. Four L1249/T dev packets contain ciphertext/computable openings/windows only;answers ignored,hashes committed. |
+
+Sources: [EYEGEOM](EYEGEOM_20261110.md), [geometry](../results/eyegeom_1279_20261110/EYE_GEOMETRY.json), [comparison](../results/eyegeom_1279_20261110/COMPARISON.json), [recipe/dev manifest](../results/eyegeom_1279_20261110/RECIPE.md). Fact46 and its solver constraint were added. No readable Eye text, key fit, decoder, gate credit, new SIGNAL or long job.
+
+NEXT: Run the copies-only L1249 solver rung on fresh EYEGEOM plants using detected windows and openings alone, with P/T controls.
+
+
+<!-- FOLDED1276 notes/pending/step1280_IDEAS_ROWS.md 52462728557a39f175cc0613a7b0d17d2e388bcf6584d9afe7fc23bdbe022972 -->
+The copy-cycle oracle gate failed: L1249 exceeds199 random cycles'95th-percentile score in6/10 English and8/10 Finnish plants, short of8/10 in each; matched C0nd wins0/10 and1/10. Recovery and the Eye statistic were therefore not run, and no readable Eye text or card names appeared.
+
+|Date / Tier / ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-11-10 / Tier1 / CYCLEFIT1280-theory|Common cyclic advance leaves partial offset-indexed cycle powers on cards untouched by prefix perturbations.|Derive right-action/pre-emission discrepancy and compare facts13/34/41/42 and1273 coverage.|UNCLEAR: exact H fixed-set condition; clean support union bound zero at all18 nominal entrances. Earlier complete-power exclusions do not settle partial support. [Report](CYCLEFIT_20261110.md).|
+|2026-11-10 / Tier1 / CYCLEFIT1280-oracle|The true83-cycle should beat random cycles in>=8/10 plants per language, while C0nd does not.|Frozen EYEGEOM T(q3/4),10EN+10FI per L1249/W4/C0nd;199 uniform-cycle nulls each; strict per-packet95th-percentile comparison.|NOTHING / GATE FAILED: L1249 EN6/10 FI8/10; W4 5/10,5/10; C0nd0/10,1/10. L1249 median oracle F9.5/9.5 vs null medians4/4 and95ths8.05/8.5; true fractions2.95%/3.62%. Weak residual signature, no family exclusion. Stage2/3 not eligible; no recovery, Eye F, proposal or plaintext.|
+|2026-11-10 / Tier1 / CYCLEFIT1280-controls|Untouched-support equations and cycle scoring must replay independently.|Three hand scores; independent physical locations, explicit cycle-power scoring, all random-cycle regenerations, fixed nominal entrances.|PASS:61620 emitted characters,19136 arrows,60 oracle/11940 null scores and89640 nominal card equations. No new Eye access or owner-gate credit.|
+
+Constraints for the solver lanes: do not infer an Eye naming cycle, hard power arrows or a width exclusion from this stopped experiment. Any future cycle is a soft proposal only; copies remain source-conditional and all83 fixed-bank alignments require consideration.
+
+NEXT: Validate reset-weighted naming with fixed reader-bank offsets on fresh EYEGEOM plants with hidden text supplied and matched C0nd controls.
+
+
+<!-- BEGIN_TCLONG1276 -->
+### TCLONG — step 1276
+
+|Tier|Hypothesis and expected observation|Frozen test|Result and scope|
+|---|---|---|---|
+|1|The names-unknown wall is only a 600s time limit; sixfold timing should certify at least one plant or gain at least 15/83 names in both.|1266 at7d913182f; all active clock targets ×6, all method settings pinned; same two graded EN/FI k26 practice plants, whole text supplied.|NOTHING for the continuation gate: 0/2 certificates; old600s names15/55, end25/21; gains+10/−34. New600/1200/1800/end names EN15/25/25/25, FI2/21/21/21. Primary moved rows0/91 and0/77 throughout. Calls3516.576/3600.111s. Stages2/3 not eligible; names-unknown line paused. [Report](TCLONG_20261110.md).|
+|1|The budget adapter preserves exact puzzle certificates and saved partial models.|One original600s k1 qualification; input-only seed regeneration; independent physical prefix/full-key replay; sealed outputs.|PASS: qualification1/1,1027/1027 chars,83/83 names,4/4 moved rows in248.107s;36 prefix-checkpoint replays/1620 character checks;3/3 own children reaped. Rawsoft names41/58 versus old41/55; no full key. No readable text in this run, Eye access, owner-gate credit or family exclusion.|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-10|1276|Pinned1266 depth-layered exact names/moves and exact name completion|1249 TC/K0 narrow; names unknown; k26|1027 supplied; lower rung untested|3600s inclusive/case;2 workers;0/2 dev certificates|
+
+NEXT: Test conditional FI suffix completion with witnessed prefix rows hard-fixed, without a global-entailment claim; keep names-unknown work paused.
+<!-- END_TCLONG1276 -->
