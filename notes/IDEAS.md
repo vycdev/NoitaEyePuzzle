@@ -28393,7 +28393,30 @@ NEXT: Build and validate a fixed-point test conditioned on background ciphertext
 
 |Date|Step|Solver|Family version|Known letters needed|Budget|
 |---|---|---|---|---|---|
-|2026-11-10|1273|Exact modular consensus → gated names hand-off|1249 TC/K0, names unknown, k26 diagnostic|1,027 supplied; no lower rung established|120s inclusive/consensus case; one worker; later 600s paths not eligible|
+|2026-11-10|1273|Exact modular consensus; hand-off not reached|1249 TC/K0, names unknown, k26 diagnostic|1,027 supplied; no lower rung established|120s inclusive/consensus case; one worker; later 600s paths not eligible|
 
 NEXT: Test reset-weighted consensus with the fixed reader-bank offsets enforced, against copied-prefix free-move controls, before another names-unknown hand-off.
 <!-- END_TCSYNC1273 -->
+
+
+<!-- FOLDED1273_REBASE notes/pending/step1270_IDEAS_ROWS.md 6de726483e40b734047196522f0e0bc41347d8bf10fd93cb9b5909e6c6c65db6 -->
+# Step 1270 — TCPARTIAL, lane 2
+
+The new solver can represent unknown letters and share them across the selected repaired repeats, and its fully known limit reproduces the prior soft tables exactly. The pilot lifts are EN +21.84 points; FI +19.16 points; no lowest passing known-letter rung is established, with 0 qualified unknown-key practice outputs and no Eye fitting.
+
+|Tier|Idea / scope|Result|Evidence|
+|---|---|---|---|
+|1|TCPARTIAL: narrow TC/K0, 26 unknown moves, supplied names, 75% known prefixes; selected S3 branch only|UNCLEAR / pilot power PASS; EN +21.84 points; FI +19.16 points; true ties 0/2, no ties 0/2; 0 legal null keys|notes/TCPARTIAL_20261110.md; results/tcpartial_1270_20261110/PILOT.json|
+|1|TCPARTIAL known-letter ladder and fresh cohort|UNCLEAR / Ladder: 75%: tied 0/2, untied 0/2, shuffle legal 0/1. Cohort: Not run: no passing ladder rung. FI untied baseline split after owned-child shutdown failure; no success credit. Capped search is UNKNOWN, no recovery-gate credit|results/tcpartial_1270_20261110/; 600s inclusive/call, at most120s soft; CONTROLLER_FAULT and CONTROLLER_REPAIR|
+
+NEXT: Fit legal moves from known prefixes, then test missing-letter recovery on fresh EN/FI plants with 75% supplied text and the selected S3 ties.
+
+
+<!-- FOLDED1273_REBASE notes/pending/step1272_IDEAS_ROWS.md 9d02703a7dc2828a52e8ba94e9ed8e75153c1331f3fe14d764ceab84706970ad -->
+The Eyes agree at matching positions more often than the simple uniform baseline after their shared openings end. The required power check fails on independent prose, so this run gives the solver lanes no move-width verdict and produces no readable Eye text.
+
+| Step | Tier | Idea / result | Evidence and limits |
+|---|---|---|---|
+|1272 POSTDIV|1|UNCLEAR — excess post-divergence agreement; no verdict for solver lanes1–2|H16 raw29/576, five-node dedup12/80; requested1/82 expects7.024/0.976, exact unequal-start independent no-double expects6.506/0.904. All36 old masks replay.8272-packet frozen1262-law pilot: independent-prose P L1249 successes EN/FI3/10,3/10; C0nd0/10,0/10; template T10/10 both directions/languages. Mandatory pilot stop: main0, no law rejected under both models, corrected Eye p N/A, no hard width cut. Eight primary agreements already fixed-background masks. One historical plant, ten new known-key plants and16 physical seed replays pass. No Eye decoder/key fit/readable text/gate credit. [Report](POSTDIV_20261110.md); fact43; compact receipts results/postdiv_1272_20261110/.|
+
+NEXT: Develop a conditional post-divergence statistic that separates move width from hidden-text agreement, and power-test it on fresh synthetic prose before Eye use.

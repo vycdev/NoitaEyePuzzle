@@ -16,7 +16,7 @@ def main():
         en,fi=[r['bands'][k] for r in plants]
         ak=k.replace('999','135');ae,af=[r['bands'][ak] for r in anatomy]
         bands+=f"|{ak}|{en['untouched']}/{en['observations']}|{fi['untouched']}/{fi['observations']}|{en['fitted_agrees']}; {ae['selected_equation_purity']:.1%}|{fi['fitted_agrees']}; {af['selected_equation_purity']:.1%}|\n"
-    tracked='|2026-11-10|1273|Exact modular consensus → gated names hand-off|1249 TC/K0, names unknown, k26 diagnostic|1,027 supplied; no lower rung established|120s inclusive/consensus case; one worker; later600s paths not eligible|'
+    tracked='|2026-11-10|1273|Exact modular consensus; hand-off not reached|1249 TC/K0, names unknown, k26 diagnostic|1,027 supplied; no lower rung established|120s inclusive/consensus case; one worker; later600s paths not eligible|'
     next_task='Test reset-weighted consensus with the fixed reader-bank offsets enforced, against copied-prefix free-move controls, before another names-unknown hand-off.'
     text=f'''# TCSYNC — step1273, lane1
 
