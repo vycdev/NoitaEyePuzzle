@@ -1,0 +1,124 @@
+{
+  "clarification": "This explicit tree resolves the ordinary-binary-search wording in the novelty note; fixed before any pilot. Passing pilots require2/2; full cohort3/4plus2clear nulls. Highest pilot passing s and one level above receive full cohorts. No extrapolated monotonicity claim.",
+  "controls": [
+    {
+      "bytes": 5818,
+      "path": "results/tcband_1250_20261110/ENCODER1250.json",
+      "sha256": "24dc8d285e237219d80491cc1cafd95c4a47c8636e2896e90da87550dc8a3dc2"
+    },
+    {
+      "bytes": 16951,
+      "path": "results/tcband_1250_20261110/EXHAUSTIVE1250.json",
+      "sha256": "207c515fcc104002257702e54a7c9a48c1cb9f822f374c733fcdecb745391319"
+    },
+    {
+      "bytes": 326,
+      "path": "results/tcband_1250_20261110/SUPPLIED_COMPLETION1250.json",
+      "sha256": "618636af57b4ab2da5d6ffe474886fec83941ac95485425f86d6a6b1b0f4bb2c"
+    }
+  ],
+  "implementation": [
+    {
+      "bytes": 1974,
+      "path": "scripts/sb1250_budget.py",
+      "sha256": "7cf8d92a1734703a652914a61bfbd4f3329672be4f62c156ec755f25e5439616"
+    },
+    {
+      "bytes": 5325,
+      "path": "scripts/sb1250_campaign.py",
+      "sha256": "04fde29485b20b0a26663cb0ee561bcfbc94d45e94261d57cc897bfe0dc68e08"
+    },
+    {
+      "bytes": 3119,
+      "path": "scripts/sb1250_common.py",
+      "sha256": "4db5246c30a8e256e811407ac872947cac6c05d6148c50e3ac48b7825ae7f332"
+    },
+    {
+      "bytes": 3952,
+      "path": "scripts/sb1250_controls.py",
+      "sha256": "d5b790c8aef8a148519ac834545997c3a99b17e6cbd5c013105155969af7462c"
+    },
+    {
+      "bytes": 5820,
+      "path": "scripts/sb1250_model.py",
+      "sha256": "61ad322731d7d014eea3e0720bf88447faae0245d8e525e6c55ce5091548e5d7"
+    },
+    {
+      "bytes": 2085,
+      "path": "scripts/sb1250_probes.py",
+      "sha256": "ed007f76dbde36b3c07166c53b0688b989e7c8d2f8fde52cb890c221dac128fe"
+    },
+    {
+      "bytes": 5189,
+      "path": "scripts/sb1250_solver.py",
+      "sha256": "97f962e2fc693aa9198fbcac6fd7128eab49f89d5c7fd1c44f1ece5432846a9c"
+    },
+    {
+      "bytes": 1770,
+      "path": "scripts/sb1250_sourcefix.py",
+      "sha256": "bd579412c7f164a540990858991fc3511238faa64c18c0866a80c4e1d56fa75c"
+    },
+    {
+      "bytes": 6596,
+      "path": "scripts/sb1250_stage0.py",
+      "sha256": "452ca776e457b22576fd33785edccf588184db5342e6bbbcc5598eb495f40536"
+    },
+    {
+      "bytes": 2171,
+      "path": "scripts/sb1250_consensus.cpp",
+      "sha256": "279fea980fc8b57b677291dbb7e9cc34f636e35d2830baeb354a875475b3ef7d"
+    },
+    {
+      "bytes": 39160,
+      "path": "generated/sb1250/consensus",
+      "sha256": "646a7e458e626f62845b7f7f15d34748d17d5eebf8f46c3bcef0bdf5b85d3847"
+    }
+  ],
+  "information": {
+    "bytes": 5122,
+    "path": "results/tcband_1250_20261110/INFORMATION1250.json",
+    "sha256": "17050d3d51a180e179b3e30445b239ee04f4c52cbf5378fae8cdf3985be05997"
+  },
+  "novelty": {
+    "bytes": 3596,
+    "path": "notes/TCBAND_NOVELTY1250_20261110.md",
+    "sha256": "da3e6093825b335aa354b18581540fc6f21347db38d38ae08297f7f0bd83fc34"
+  },
+  "owner_rule": "All text supplied atK, so certification measures legal key completion and exact replay, not blind text recovery. Supplied text is never reported as newly readable. No gate or Eye call.",
+  "pilot_tree": {
+    "16": {
+      "fail": 8,
+      "pass": 32
+    },
+    "2": "terminal",
+    "24": "terminal",
+    "32": {
+      "fail": 24,
+      "pass": 48
+    },
+    "4": {
+      "fail": 2,
+      "pass": 16
+    },
+    "48": "terminal",
+    "8": "terminal"
+  },
+  "settings": {
+    "fixed_base_fraction": 0.3,
+    "full_seconds": 600,
+    "initial_constraints": "shortest max16orN unique word equations",
+    "max_power": 48,
+    "pilot_seconds": 300,
+    "refinement_batch": 32,
+    "robust_fraction": 0.2,
+    "unfixed_base_fraction": 0.5,
+    "workers": 1
+  },
+  "source": {
+    "bytes": 3699,
+    "path": "results/tcband_1250_20261110/SOURCES1250.json",
+    "sha256": "b0aee1d63df4e4212ef775ba3b298cabb2591e77fca8530d127c96f11ef09fb6"
+  },
+  "time_limit": "2026-11-10T15:17:42+00:00",
+  "utc": "2026-11-10T11:28:35.798577+00:00"
+}
