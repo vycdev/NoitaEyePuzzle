@@ -52,9 +52,13 @@ def report():
    rr=[next(r for r in rows if r['tag']==f'superset_diag_{origin}_s{s}_{lang}_m{m}')for m in (2,4,8)]
    table.append('|'+origin[2:]+f' W({s}) {lang}|'+ '|'.join(('SAT 'if r['certified']else r['status']+' ')+f"{r['seconds']:.1f}"for r in rr)+'|')
  pooltext='; '.join(f"{r['origin'][2:]} W({r['support']}) {r['language']}: {r['min_pool_size']} cards (r={r['min_extra']})"for r in coverage)
- widths=[]
+ widths=[];fresh_coverage=[];fresh_seconds=[]
  for row in ladder['rows']:
   name='width'+str(row['support']);g=read(R/('GRADE_'+name+'.json'));ex=[]
+  fresh_seconds.append('W('+str(row['support'])+'): '+', '.join(r['tag'].replace('width'+str(row['support'])+'_','')+' '+f"{r['seconds']:.1f}s"for r in g['rows']))
+  for result in g['rows']:
+   if result.get('warm_pool_coverage'):
+    cv=result['warm_pool_coverage'];fresh_coverage.append(f"W({row['support']}) {result['tag'].split('_')[-1]}: {cv['min_every_letter_pool']} cards for all moved rows, {cv['min_queried_moved_pool']} for queried moved rows")
   for plant in (v for v in g['rows']if v['type']=='plant'):
    ev=plant.get('support_exchanges')or{};ex.append(f"{plant['tag'].split('_')[-1]} EM{ev.get('EM_accepted',0)}/SAT{ev.get('backend_membership_exchanges',0)}")
   widths.append(f"|{row['support']}|{row['certified']}/2|{100*row['plant_accuracy']['accuracy']:.2f}%|{100*row['shuffle_accuracy']['accuracy']:.2f}%|{'PASS'if row['passed']else'FAIL'}|")
@@ -92,12 +96,12 @@ Ranked-pool completeness on the old warm tables: {pooltext}. None of r2/4/8/16 c
 
 Fresh600s pipeline was committed before plants: unchanged120s warm/400s support fitter and top8/beam64 converter, plus repaired selector and this exact backend. Candidate pools use the original warm ranking, r2/4/8/16; remaining exact time shares .125/.20/.275/.40, with all unused time available at r16. Complete width rule: both EN/FI plant certificates, ≥90% queried moved-row top1 plants, ≤10% shuffles, both shuffles UNSAT/capped with no legal key. All outputs sealed before grading. Eight exact-ID public works and linked aliases were checked; source law is A27-folded, copy-projected prose, not an assertion of untouched natural passages.
 {widthtext}
-Support exchange counts: {'; '.join(exchanges)or'fresh ladder not authorized'}.{stress} {cohort_text}
+Fresh call seconds: {'; '.join(fresh_seconds)or'not run'}. Fresh warm coverage: {'; '.join(fresh_coverage)or'not run'}. Support exchange counts: {'; '.join(exchanges)or'fresh ladder not authorized'}.{stress} {cohort_text}
 
 Start2026-11-10T18:20:10Z;3.5h measured-awake cap; report checkpoint{elapsed:.1f}s. Two single-thread workers at most; all task/temp/cache/bulk writes local under generated/cg1268. Shared ledgers and historical scientific files preserved. Capped/restricted-pool failure remains UNKNOWN for family exclusion. Compact receipts: results/tccore_1268_20261110/; code: scripts/cg1268_*.py.
 '''
  (ROOT/'notes/TCCORE_20261110.md').write_text(note)
- if highest is None:next_task='Improve ranked moved-row pools on fresh W(6) synthetic plants, keeping this frozen exact support certifier as the evaluator.'
+ if highest is None:next_task='Expand ranked W(6) support pools using exact contradiction explanations on fresh synthetic plants within the same600s budget.'
  elif not cohort or not cohort['passed']:next_task=f'Diagnose support-pool completeness and exact propagation on the fresh W({highest}) cohort failures without Eye fitting.'
  else:next_task=f'Test partial supplied-text recovery at W({highest}) with this frozen support-membership certifier on fresh synthetic plants.'
  summary=f'The sparse support-membership exact backend certified {n}/18 supplied supersets versus 3/18 previously; fresh widest passing width is {widest}. Whole text and card names were supplied, with no new readable text or Eye recovery claim.'
