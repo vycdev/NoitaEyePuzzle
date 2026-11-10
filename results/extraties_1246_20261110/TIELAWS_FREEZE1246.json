@@ -1,0 +1,118 @@
+{
+  "utc": "2026-11-10T07:51:18.644570+00:00",
+  "laws": [
+    {
+      "law": "S3",
+      "rank": 378,
+      "source_classes_without_anchor": 649,
+      "classes_with_anchor": 648,
+      "windows": 18,
+      "source_inequality_conflicts": [],
+      "canonical_prior_conflicts": [],
+      "admissible": true,
+      "extra_independent_equalities_over_S3": 0,
+      "affected_letters_per_body": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adjacent_equal_pairs": [],
+      "release_cost_definition": "Number of distinct S3+anchor source classes additionally merged; per-body counts cells whose S3 class differs from canonical union-class representative. D also releases S3 equalities, so this is added obligations, not net rank."
+    },
+    {
+      "law": "D",
+      "rank": 404,
+      "source_classes_without_anchor": 623,
+      "classes_with_anchor": 622,
+      "windows": 25,
+      "source_inequality_conflicts": [],
+      "canonical_prior_conflicts": [],
+      "admissible": true,
+      "extra_independent_equalities_over_S3": 112,
+      "affected_letters_per_body": [
+        0,
+        0,
+        2,
+        25,
+        0,
+        36,
+        28,
+        25,
+        24
+      ],
+      "adjacent_equal_pairs": [],
+      "release_cost_definition": "Number of distinct S3+anchor source classes additionally merged; per-body counts cells whose S3 class differs from canonical union-class representative. D also releases S3 equalities, so this is added obligations, not net rank."
+    },
+    {
+      "law": "U",
+      "rank": 490,
+      "source_classes_without_anchor": 537,
+      "classes_with_anchor": 536,
+      "windows": 29,
+      "source_inequality_conflicts": [],
+      "canonical_prior_conflicts": [],
+      "admissible": true,
+      "extra_independent_equalities_over_S3": 112,
+      "affected_letters_per_body": [
+        4,
+        4,
+        4,
+        25,
+        1,
+        36,
+        29,
+        34,
+        25
+      ],
+      "adjacent_equal_pairs": [
+        [
+          4,
+          53,
+          54
+        ],
+        [
+          5,
+          54,
+          55
+        ],
+        [
+          6,
+          62,
+          63
+        ],
+        [
+          7,
+          64,
+          65
+        ],
+        [
+          7,
+          65,
+          66
+        ],
+        [
+          8,
+          63,
+          64
+        ]
+      ],
+      "release_cost_definition": "Number of distinct S3+anchor source classes additionally merged; per-body counts cells whose S3 class differs from canonical union-class representative. D also releases S3 equalities, so this is added obligations, not net rank."
+    }
+  ],
+  "source": "S3/D/U literal inner copies; shared anchor and complete83component prefix-product bridge. First-divergence/false-mask inequalities retained. Palindrome/XYZ bridge is a plant prior only. Adjacent equal plaintext is legal because emissions advance by involutions.",
+  "generator": {
+    "path": "scripts/xt1246_laws.py",
+    "bytes": 9449,
+    "sha256": "347f60b10f9b4e4eb427c0c17128a42e5aade57306771c9bd25c443488139f69"
+  },
+  "known_key_cases_per_law": 28,
+  "faults_per_law": 4,
+  "pilot": "If D passes, pilot paired decoder constraints D versus S3 on two plants satisfying U, a declared intersection subset so neither arm has false ties. Any U exclusion blocks that paired pilot; D-only cannot fairly use a false S3 baseline. No silent replacement of D by U.",
+  "source_render": "Pinned1233 ENDING1 roles[0,1,2,3,4,5,6,5,8]; 1242scalar cipher consumes inner letters."
+}

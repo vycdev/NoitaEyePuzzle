@@ -70,7 +70,7 @@ def shuffle(ct,seed,kind):
   out[b][s],out[b][t]=out[b][t],out[b][s]
   if any(out[b][u]==out[b][u+1]for u in {s-1,s,t-1,t}if 0<=u<L[b]-1):out[b][s],out[b][t]=out[b][t],out[b][s];continue
   accepted+=1;changed=sum(x!=y for a,c in zip(ct,out)for x,y in zip(a,c))
-  if accepted>=(200 if kind=='parent'else64)and changed>=30:break
+  if accepted>=(200 if kind=='parent'else 64)and changed>=30:break
  else:raise RuntimeError('finite matched null kernel exhausted')
  assert changed>=30
  for b in range(9):
