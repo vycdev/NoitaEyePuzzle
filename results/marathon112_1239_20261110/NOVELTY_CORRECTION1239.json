@@ -1,11 +1,17 @@
 {
-  "downgraded": [
-    "MORSE_REVERSE",
-    "RATIONAL_GRAINS"
-  ],
-  "explanation": "MORSE expanded-site popcount parity cancels; RATIONAL second sort key is never used because the first is injective. Conservatively treat both as extensions. No model/settings/output is changed, and six of twelve still meets the Stage1half-new rule.",
   "extensions": 6,
-  "final_new": 6,
-  "planned_new": 8,
-  "utc": "2026-11-10T00:38:45.962462+00:00"
+  "final_conservative_new": 6,
+  "frozen_planned_new": 8,
+  "reason": [
+    {
+      "fact": "For0<=i<83, i*257 has two disjoint copies of the bits of i. Its popcount parity is even, so parity((i*257)xor key) is constant across all sites. The first sort coordinate cancels; only seven-bit reversed XOR ordering remains. Exact census128namings. Conservatively downgrade to extension.",
+      "name": "MORSE_REVERSE"
+    },
+    {
+      "fact": "For each nonzero u mod257, i*u mod257 is injective on0..82. Therefore the second mod263sort coordinate is never consulted. The exact census gives250distinct first-coordinate orderings. Conservatively downgrade to extension.",
+      "name": "RATIONAL_GRAINS"
+    }
+  ],
+  "scope": "No key, ciphertext, search, gate, score, output or frozen novelty flag is overwritten or regraded. The final six new compositions still meet the Stage1 at-least-half requirement. Tail fixed-base variants are conservatively counted as naming extensions, not additional mechanisms.",
+  "utc": "2026-11-10T03:24:30.137661+00:00"
 }

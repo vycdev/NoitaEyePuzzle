@@ -51,6 +51,8 @@ def tail_smoke():
 def preservation():
     setup();clock('preservation_audit');spec=read(R/'MARATHON1239.json');checks=[]
     for p in spec['code']+[spec['binary']]:assert pin(ROOT/p['path'])==p;checks.append(p)
+    for fn in ('PROSE_RECOVERY_FREEZE1239','TAIL_PLAN1239','TAIL_PLAN_PROSE1239'):
+        p=read(R/(fn+'.json'))['code'];assert pin(ROOT/p['path'])==p;checks.append(p)
     original=read(R/'RESERVED_SET1239.json')['through_commit'];deps=['scripts/m111_1233_models.py','scripts/m111_1233_round3_models.py','scripts/m111_1233_bridge_models.py','scripts/m111_1233_late_models.py','scripts/m111_1233_root.py','scripts/s3c1230_base_root.py','scripts/m111_1233_late_roots.py','scripts/m111_1233_bridge_admission.py','scripts/fs1076_readability.py','scripts/m74g_1014_v3.py']
     for path in deps:
         raw=subprocess.check_output(['git','show',original+':'+path]);assert (ROOT/path).read_bytes()==raw;checks.append(pin(ROOT/path))

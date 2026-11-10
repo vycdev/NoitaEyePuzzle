@@ -23,7 +23,7 @@ def main():
     primary=len(union);del union;tail=read(R/'TAIL_SUMMARY1239.json')['rows'] if (R/'TAIL_SUMMARY1239.json').exists() else [];kept=[r for r in tail if r['passed'] and r['Eye_legal']==0];bases=[];overlaps=[]
     subprocess.run(['clang++','-O3','-std=c++17','scripts/mk1239_union.cpp','-o',str(G/'union_auditor')],check=True)
     for r in kept:
-        d=r['design'];base=base_python(d['recipe']);assert base==sigma(d,0);bases.append(base);bp=G/'outputs'/('union_base_'+str(r['round'])+'.bin');bp.write_bytes(bytes(base));op=G/'outputs'/('union_overlap_'+str(r['round'])+'.json');subprocess.run([str(G/'union_auditor'),str(path),str(bp),str(d['count']),str(op)],check=True);overlaps.append(dict(round=r['round'],**read(op)))
+        d=r['design'];base=base_python(d['recipe']);assert base==sigma(d,0);bases.append(base);bp=G/'outputs'/('union_base_'+str(r['round'])+'.bin');bp.write_bytes(bytes(base));op=G/'outputs'/('union_overlap_'+str(r['round'])+'.json');subprocess.run([str(G/'union_auditor'),str(path),str(bp),str(d['count']),str(op)],check=True);result=read(op);assert result['primary_distinct']==primary and result['factoradic_count']==d['count'];overlaps.append(dict(round=r['round'],**result))
     pairs=[]
     for a,b in itertools.combinations(range(len(kept)),2):
         def digits(count):

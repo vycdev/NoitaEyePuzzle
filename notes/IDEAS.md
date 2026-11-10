@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1239 -->
 ## Daily summary — November 10, 2026, step 1239
 
-We checked disk use and collected the corrected copied-passage findings from the previous runs.
-The earlier large-key decoder still needs more supplied information than an unknown-message search can use.
-This run tests short, fully listed puzzle keys on a rule that can produce the copied patterns.
-Fresh practice books and recovery checks come before any search of the real messages.
-No readable Eye text has appeared so far.
+We tested twelve short-key puzzle designs from eight new perspectives, followed by 17 further naming variants.
+A mistaken poetry source was replaced, and fresh prose checks recovered all forty-eight initial practice texts exactly.
+Complete searches found no legal key for the real messages in 269,705,620 distinct tested naming choices.
+The fixed-key trials and comparison texts produced no readable Eye message.
+The broader puzzle rule remains open, and the next task is to test a naming built from the eye glyphs.
 <!-- END_DAILY_STEP1239 -->
 
 <!-- BEGIN_DAILY_STEP1234 -->
@@ -27730,7 +27730,77 @@ NEXT: Run a fresh frozen C12 cap ladder on natural openings, reporting exact and
 
 |Tier 1 hypothesis|Expected observation and test|Result and scope|
 |---|---|---|
-|Correct copied-window geometry, mapped from 1233|Compare actual S3 windows and entry comparisons, rather than old aligned spans.|NOTHING readable: all 18 windows are isomorphs and nonliteral; 17/18 entry comparisons differ, with literal (5,54)/(7,58). Three broad late Klein readings survive both roots on Eye and all eight parents; two neutral-template subfamilies die with parents. [1233 report](MARATHON111_20261109.md).|
-|TC/K0 recovery power, mapped from 1234|A full-text key solver should recover fresh synthetic keys before another decoder campaign.|UNCLEAR for the broad puzzle rule: unknown actions recover 0/4 even with text supplied; supplying text and actions gives 4/4 naming solutions. Both decoder arms rest; no new TC/K0 run here. [1234 report](TCKEY_20261109.md).|
-|Short paid namings on a corrected copy-making action host|Enumerate every key after synthetic admission and a fresh held-back recovery gate.|RUNNING: exact recipes, costs, controls and results in [MARATHON112](MARATHON112_20261110.md). No broad mechanism exclusion follows from an empty restricted key set.|
+|Correct copied-window geometry, mapped from 1233|Actual S3 windows and entry comparisons replace old aligned spans.|NOTHING readable: all18actualwindows are isomorphic and nonliteral,17/18entries differ; literal(5,54)/(7,58). Three broad late Klein readings survive both roots on Eye and all8parents; two neutral-template subfamilies die with parents. [1233](MARATHON111_20261109.md).|
+|TC/K0 recovery power, mapped from 1234|A full-text key solver must recover synthetic keys before further unknown-text decoding.|UNCLEAR for the broad rule: unknown actions0/4evenwithtext; supplying both text/actions gives4/4naming solutions. TC/K0 decoder line rests. No TC/K0 work here. [1234](TCKEY_20261109.md).|
+|Twelve short naming priors on corrected Klein actions|Enumerate every paid key after200positive/400fault checks and natural-prose owner gates.|NOTHING:12admitted,12gated;48/48exact1027characterplants;all12Eyeand48parentcensuses empty. Six scoped new compositions,sixextensions after two algebraic degeneracy corrections. No mechanism exclusion.|
+|Injective factoradic naming tail|New fixed base decks with counted finite rank ranges, the same admission/gate/Eye chain and fixed natural-key trials.|NOTHING readable: 17variants, 17gatepasses, 17completed emptyEye sets. Exact deduplicated full-campaign union 269,705,620namings; unpowered ranges receive no exclusion credit. [Report](MARATHON112_20261110.md).|
 <!-- END_SMALLKEY1239 -->
+
+
+<!-- BEGIN_SMALLKEY_INDIVIDUAL1239 -->
+### MARATHON112 individual Tier1trials
+
+The original mixed-source cohorts and corrected prose revalidation are separate in [the report](MARATHON112_20261110.md); completed Eye calls were never repeated. These are finite key-set outcomes, not independent mechanism evidence.
+
+|Tier1idea|Hypothesis, expected observation and test|Outcome and numeric scope|
+|---|---|---|
+|AFFINE83 — extension|Affine mod83 naming; extension on corrected copy-making host. A correct prior should yield a full readable decode.|NOTHING: 6806distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|QUADRATIC_RANK — extension|Stable quadratic-residue ranking with exact site-index tie break; extension. A correct prior should yield a full readable decode.|NOTHING: 3444distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|FOURPILE_RESIDUE — extension|Four-pile residue deal, stable duplicate removal and full leftover fill; extension. A correct prior should yield a full readable decode.|NOTHING: 6806distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|SPLITMIX_FY20 — extension|Seeded SplitMix64 Fisher-Yates naming; extension on corrected S3 host. A correct prior should yield a full readable decode.|NOTHING: 1048576distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|CRT711_SEAM — new composition|Two-residue seam ordering (mod7,mod11), with keyed mod83 tertiary phase. A correct prior should yield a full readable decode.|NOTHING: 924distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|MORSE_REVERSE — extension|Thue-Morse parity of key-xor expanded site, then reversed seven-bit coordinate ordering. A correct prior should yield a full readable decode.|NOTHING: 128distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|CUBIC_CHIRP83 — new composition|Two-parameter cubic-chirp residue ordering, with a site-index tie break. A correct prior should yield a full readable decode.|NOTHING: 6889distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|LFSR23_ORBIT — new composition|Twenty-three-bit feedback-orbit priority ordering initialized by a paid16bit seed. A correct prior should yield a full readable decode.|NOTHING: 65536distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|EUCLID_TWO_RHYTHMS — new composition|Joint two balanced83step rhythm bits and keyed phase determine output order. A correct prior should yield a full readable decode.|NOTHING: 6641distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|FIBONACCI_REFITS — new composition|Fixed83step Fibonacci refit sequence swaps sites selected by the paid16bit offset bits. A correct prior should yield a full readable decode.|NOTHING: 65536distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|RATIONAL_GRAINS — extension|Two rational residue grains mod257 and263 form a lexicographic output order. A correct prior should yield a full readable decode.|NOTHING: 250distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|FOLDING_SELVES — new composition|Seven keyed fold/deal stages with paid cuts and direction bits. A correct prior should yield a full readable decode.|NOTHING: 65536distinct namings; fresh prose 1027,1027,1027,1027/1027; complete Eye0legal, four parents0. Scope: this finite prior.|
+|FACTORADIC_BASE0 — extension|Fixed public base plus 8388608paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 8388608distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE1 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE2 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE3 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE4 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE5 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE6 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1026,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE7 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE8 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE9 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE10 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE11 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE12 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE13 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE14 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE15 — extension|Fixed public base plus 16777216paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1027,1027/1027; Eye 0legal. 16777216distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+|FACTORADIC_BASE16 — extension|Fixed public base plus 8388608paid integer ranks could name the copied-action host;200positive/400fault checks and a four-prose gate precede the cell census.|NOTHING readable: gate 1027,1027,1026,1027/1027; Eye 0legal. 8388608distinct namings before cross-design overlap. Corrected prose source applies; see chronology.|
+<!-- END_SMALLKEY_INDIVIDUAL1239 -->
+
+
+<!-- FOLDED1239 notes/pending/step1237_IDEAS_ROWS.md 9c1e11dd9e62c0ad56db99dfc2a8068fe974d065615e3f96f071e4f4a0d2868d -->
+# Step1237 — side-lane Tier1 rows
+
+Natural opening clues recovered all four planted puzzle texts exactly, and all 197 completed Eye and decoy pairs were rejected. The finished run without opening clues rejected this frozen model outright, which also rules out all 597 menu openings; no readable Eye text appeared.
+
+|Idea|Hypothesis and test|Result|Numbers and scope|Receipt|
+|---|---|---|---|---|
+|CRIBSWAP verifier|Independent physical SWAP T1 encoder agrees with frozen gate outputs and rejects planted faults.|NOTHING: instrument check only|4x1027/1027 cells;2/2 faults caught; scientific ASTs unchanged.|notes/CRIBSWAP_20261109.md; VERIFIER1237|
+|CRIBSWAP power|Natural C12 clues make the frozen copy-free gated decoder useful before an Eye menu.|NOTHING: no new cipher SIGNAL|4/4 exact;0 equivalent-only;0 qualifying decoys; C=300s.|PILOT1237|
+|CRIBSWAP Eye menu|BANK1236_SP then BANK1193 real/paired-decoy opening tests with four structural parents on the first four entries.|NOTHING|{'decoy': {'UNSAT': 197}, 'parent': {'UNSAT': 16}, 'real': {'UNSAT': 197}}; equal prefix197;197 scoped C12 exclusions; MENU_EXCESS=False; all 597 real and 597 decoy entries implied UNSAT by finished Eye R; no readable Eye text.|MENU1237; MENU_IMPLICATION1237|
+|CRIBSWAP continuation|Preserve every pending/capped call in a hash-guarded, restartable one-worker draft.|UNCLEAR: administrative only|800 calls retained; 0 eligible; submitted=False; closed by Eye R UNSAT; kill/resume and hash guard pass.|REQUEST_DRAFT_1237; DRAFT_RESUME_TEST1237|
+|Finished transport collection|Uncribbed Eye R decides every added C12 constraint.|NOTHING: scoped finite model exclusion|EyeR/parent2/parent3 UNSAT; four contrast SAT claims independently supported by legal supplied-key witnesses; returned-output audit blocked by RESULT-only scope.|TRANSPORT_COLLECTION1237; CONTRAST_WITNESSES1237|
+
+
+<!-- FOLDED1239 notes/pending/step1238_IDEAS_ROWS.md d0cc7c9ba930be84748d781df765a10273bb5bb7ed42e8af4555e236009b4347 -->
+# Step 1238 ACTDEC pending Tier 1 rows
+
+The joint action-word decoder agrees with 28 known-key packets and 4 faults, but no rung below 20 powers; ciphertext-only recovery and C12 both fail, so no pilot, gate or fitted Eye/menu is eligible. The single-card bridge tail gives 200 literal entries with unequal full prefix products; admission PASS, and the Eye plus eight parents have 9/9 R and 9/9 own-root survivors.
+
+| ID | Hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|---|
+| ACTDEC1238-ENGINE | Early shared naming/Hall, S3 transports and bridge propagation make the 1233 law decodable with shorter cribs | >=3/4 fresh plants below 20 letters/body, physical replay | Pushed paired 300 s ladder,2 EN+2 FI+2 protected shuffles;28 native controls+4 faults | UNCLEAR | Legal-replay 98%:49=4/4,20=4/4,9=2/4,5/0/C12=0/4; global Klein 2/2/1/0/0/0;0 readable nulls; no actual fit |
+| ACTDEC1238-R1 | Eager forced events and full all-different filtering repair ciphertext-only search | >=3/4 or>=2/4 pilot trigger at 0 | One frozen 300 s paired rerun, widths 512/2048/8192;200 exhaustive Hall checks | UNCLEAR | 0/4 legal 98%,0/4 strict;0/2 readable nulls; no gate |
+| ACTDEC1238-CARD | One matching card can produce the literal 54/58 entry without equal full state products | 200 legal plants, admission and necessary roots | Frozen 100 EN+100 FI conditional plants;400 faults;Eye+8 parent roots only | UNCLEAR | 200/200 entry/replay,200/200 unequal products;37/200 joint,admission PASS;R 9/9,own 9/9;0 key fits |
+
+Report: [ACTDEC_20261109](../ACTDEC_20261109.md). No new cipher SIGNAL, Tier 2 promotion or owner-gate credit. All bounded search failures UNKNOWN for exclusion.
+
+NEXT: Benchmark an unknown-key single-card-bridge decoder on fresh EN/FI plants with the same paired known-prefix ladder.

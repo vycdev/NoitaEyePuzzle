@@ -1,7 +1,7 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** MARATHON112 tests short, fully enumerable keys on a corrected copied-action host. Synthetic admission and fresh recovery gates precede real-message searches.
+**No readable Eye text appeared.** MARATHON112 passed all twelve initial recovery gates with48/48exact practice texts. Complete Eye searches exclude 269,705,620 distinct tested naming choices; the broader copied-action rule remains open.
 
-[Current report](notes/MARATHON112_20261110.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/MARATHON112_20261110.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Complete the short-key admission, gate and exhaustive decoding chain.
+NEXT: Test a glyph-derived naming for the copied-action host, with exact key counting and a fresh recovery gate.
