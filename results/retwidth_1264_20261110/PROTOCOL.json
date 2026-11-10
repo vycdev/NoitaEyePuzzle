@@ -1,0 +1,218 @@
+{
+  "base_git": "7cd270aefd3c6ec0373126610230f0c4070aef0b",
+  "books": [
+    {
+      "PG_aliases": [],
+      "body": {
+        "bytes": 13777,
+        "path": "generated/rw1264/books/fi0.txt",
+        "sha256": "41f88118c0498d4c0c59685671e241b7fdad256748ce47b911ebce58b6636be2"
+      },
+      "book_index": 0,
+      "genre": "natural narrative prose",
+      "id": "WS:fi:Juhana_Flemingin_viimeinen_p\u00e4iv\u00e4",
+      "language": "fi",
+      "paragraphs": 29,
+      "provider_links": [],
+      "raw": {
+        "bytes": 66014,
+        "path": "generated/rw1264/books/WS_cfe70b2c001b.html",
+        "sha256": "351b980e5022a0b74ffa6daa85051d7ffe4a880fd1a0239e6da86ff558df7e75"
+      },
+      "title": "Juhana Flemingin viimeinen p\u00e4iv\u00e4",
+      "url": "https://fi.wikisource.org/wiki/Juhana_Flemingin_viimeinen_p%C3%A4iv%C3%A4"
+    },
+    {
+      "PG_aliases": [],
+      "body": {
+        "bytes": 58017,
+        "path": "generated/rw1264/books/fi1.txt",
+        "sha256": "a99dd102de003a77f828ad40f4c7db6b1a8cd8e67f031a70859a31894a3c1854"
+      },
+      "book_index": 1,
+      "genre": "natural narrative prose",
+      "id": "WS:fi:J\u00e4yk\u00e4t_mielet",
+      "language": "fi",
+      "paragraphs": 110,
+      "provider_links": [],
+      "raw": {
+        "bytes": 121335,
+        "path": "generated/rw1264/books/WS_e803d2004205.html",
+        "sha256": "03b2acb59343453d3f3bb9357d6cb7a4e7b59a4c1bc2957a3717b5faadd2a43e"
+      },
+      "title": "J\u00e4yk\u00e4t mielet",
+      "url": "https://fi.wikisource.org/wiki/J%C3%A4yk%C3%A4t_mielet"
+    },
+    {
+      "body": {
+        "bytes": 576812,
+        "path": "generated/rw1264/books/en0.txt",
+        "sha256": "b459edf82649816aaf75a427000d2310f099e1461974e793606b1776964e2e4b"
+      },
+      "book_index": 0,
+      "genre": "narrative prose",
+      "id": "PG:75943",
+      "language": "en",
+      "metadata": {
+        "bytes": 26846,
+        "path": "generated/rw1264/books/PG75943_metadata.html",
+        "sha256": "14a05b2fcc9ad9fff9d1eb08d264464eb07cbb03822f8ec31e55deae8c302261"
+      },
+      "raw": {
+        "bytes": 607931,
+        "path": "generated/rw1264/books/PG75943.txt",
+        "sha256": "cfb9d7967baece84793cf772c272337f6dff7412902800cf81bd85a3b5723739"
+      },
+      "subjects": [
+        "Satire",
+        "English fiction -- 19th century",
+        "Orangutans -- Fiction"
+      ],
+      "title": "Melincourt",
+      "url": "https://www.gutenberg.org/cache/epub/75943/pg75943.txt"
+    },
+    {
+      "body": {
+        "bytes": 308532,
+        "path": "generated/rw1264/books/en1.txt",
+        "sha256": "99ed963c6520f1a903bc518d6f170cfdc587f0b3d3c17b0d23b563332bd2d345"
+      },
+      "book_index": 1,
+      "genre": "narrative prose",
+      "id": "PG:75949",
+      "language": "en",
+      "metadata": {
+        "bytes": 25574,
+        "path": "generated/rw1264/books/PG75949_metadata.html",
+        "sha256": "263b476726f52bc9102852273a98f6ef5cad627e3d7ed7201c37b0de64ce953f"
+      },
+      "raw": {
+        "bytes": 335502,
+        "path": "generated/rw1264/books/PG75949.txt",
+        "sha256": "e3c2dd34542da190b52c61e546f3c0dbdccf7aae7d20f1581088f6d44f46a1ad"
+      },
+      "subjects": [
+        "Detective and mystery stories",
+        "England -- Fiction",
+        "Love stories",
+        "Castles -- Fiction",
+        "Criminals -- Fiction",
+        "Reeder, J. G. (Fictitious character) -- Fiction"
+      ],
+      "title": "Terror keep",
+      "url": "https://www.gutenberg.org/cache/epub/75949/pg75949.txt"
+    }
+  ],
+  "correctness": "Reproduce Eye S3 G2/G3/G4=5/5/13 and U G4=12. Replay256 main-phase1263 seeds for L1249 and C0nd EN PG1400, compare count-by-count and central95 to1263 retained controls (if unavailable compare exact frozen1263 implementation). Ten known-key packets per law per fresh book: decode, independent card replay, all18 window relabelings, independent occurrence-pair/BFS counter; optimized projection equals1263. Stop on any mismatch.",
+  "deadline_utc": "2026-11-10T19:25:44+00:00",
+  "eye_decoders": 0,
+  "eye_key_fits": 0,
+  "laws": [
+    "L1249",
+    "W4",
+    "W6",
+    "W8",
+    "W12",
+    "W16",
+    "C0nd"
+  ],
+  "laws_description": "Exact1262 key function: L1249 uniform even-defect<=2 endpoints, T0 identity; W(s) exact uniform support-s subset and uniform derangement, T0 identity; C0nd uniform full pulls. All729 reader-pair zero-double conditioning per row; N83/A27/readers3a; pre-move emission, same reset deck for nine bodies.",
+  "limitations": "Candidate S3 windows were selected on eyes and are not proven literal copies;1251 disproves all literal simultaneously. Controls project same coordinates, not full selected Eye equality patterns. Source/key-prior rejection, not hard family exclusion; no inference on untested priors or widths. Fresh books do not make selected copy coordinates fresh.",
+  "main": {
+    "central95": "inverted_cdf order-statistic2.5/97.5 percentiles",
+    "correction": 14,
+    "decision": "Reject law iff Bonferroni14 corrected p<0.01 in BOTH EN and FI; report per-language placement. Smallest tested W(s) not rejected is descriptive, not inferred universal monotonic width boundary. L1249 separately tested. No posthoc extra samples or tests.",
+    "p": "one-sided upper (1+number controls>=13)/(n+1), ties extreme",
+    "packets_per_language_per_law": 8192,
+    "packets_per_law_per_book": 4096,
+    "seed_phase": "main independent of correctness/pilot",
+    "total_packets": 114688
+  },
+  "maximum_threads": 1,
+  "observed_primary": 13,
+  "pilot": {
+    "all_laws": true,
+    "holdout": "Last128 per book; pooled256 untouched values/law/language. Correct>=80% (205/256) for each of W4/C0nd in EACH language, interpreting8/10 as80%. No threshold adjustment after holdout. If fail, stop before main; no Eye-law decision.",
+    "packets_per_law_per_book": 256,
+    "training": "First128 per book; pool two books within language for256 training values/law. W4 lower than C0nd; single integer threshold minimizes balanced training errors; tie smallest threshold."
+  },
+  "pinned_files": [
+    {
+      "bytes": 16483,
+      "path": "generated/rw1264/frozen/PROTOCOL1263.json",
+      "sha256": "607bc6d2ee178b616088a609435591008a61e5a86ceafdcc642f7aa596e7f038"
+    },
+    {
+      "bytes": 222863,
+      "path": "generated/rw1264/frozen/REBUILT_CONTRACT.json",
+      "sha256": "851f208ac4b4173a383a88292aab6d3424f25a6cb8a7e0973c745336e176483d"
+    },
+    {
+      "bytes": 4310,
+      "path": "generated/rw1264/frozen/kc1152_models.py",
+      "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+    },
+    {
+      "bytes": 9182,
+      "path": "generated/rw1264/frozen/rc1263_common.py",
+      "sha256": "157b7a22fbaa793b0432f2827aac7b950383f32c03ab8cfd86a0fb1a88f459bc"
+    },
+    {
+      "bytes": 17471,
+      "path": "generated/rw1264/frozen/rc1263_run.py",
+      "sha256": "8b0f0933c8f896eec4ddedbb25e4df4d11c9ecdf6329f09ced55128ccedf4dfa"
+    },
+    {
+      "bytes": 10089,
+      "path": "generated/rw1264/frozen/rs1248_common.py",
+      "sha256": "ac7e53ed4d9022881a56760b31aa8ef2a76f698c6e3c7ca99ec8840832e0b372"
+    },
+    {
+      "bytes": 3062,
+      "path": "generated/rw1264/frozen/tc2_1165_models.py",
+      "sha256": "fb28f4bf20a3b5346cc59236c07854990e0ad7c9f5dd35641678e2319c1b49ff"
+    },
+    {
+      "bytes": 6522,
+      "path": "generated/rw1264/frozen/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 7422,
+      "path": "generated/rw1264/frozen/ws1262_common.py",
+      "sha256": "9d80959ae8600ffdfc33dd8d58c8c82fc0b8ed5ed606ea72ee5324ec1929a403"
+    }
+  ],
+  "primary": "S3 whole-interval deduplicated G4, Eye value13; exact1263 graph rule including openings. Actual return vertices only; inverse maps and graph transitive closure; no absent vertex bridging, endpoint-only or singleton background-mask ties.",
+  "public_inputs": [
+    {
+      "bytes": 834847,
+      "path": "data/derived/messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "recovery_gate_credit": 0,
+  "script_pins": [
+    {
+      "bytes": 10179,
+      "path": "scripts/rw1264_common.py",
+      "sha256": "b36a894100c7d9511af53578a52f3fdfadd3962e4086c41de4a599a2be7e1505"
+    },
+    {
+      "bytes": 6394,
+      "path": "scripts/rw1264_sources.py",
+      "sha256": "85980b15d2428596829e8a4372c53d0137104ff464dcfc46d7c5bb57d7396591"
+    },
+    {
+      "bytes": 12069,
+      "path": "scripts/rw1264_run.py",
+      "sha256": "d3adde3f7aa44713fe1867e9bfb277862a098eb0f8c6e72aeef7ce54c3b1b19c"
+    }
+  ],
+  "secondary": "Descriptive only: S3-dd G2/G3; G4 with openings and closure-compatible backbone IDs0..8,13,16,17; G4 with openings and U29. All use the same S3-projected controls; change counting maps only, not source projection.",
+  "seed_rule": "1264000000000+phase*10^9+FI*10^8+book_index*10^6+index; check0,pilot1,main2. Key seed adds10^7*(1+index in [L1249,W4,W6,W8,W12,W16,C0nd]). Source draws paired across laws; independent keys.1263 reference uses its original main phase seeds/law index.",
+  "source": "Exact1248 accent-fold A27 contiguous random windows per body, matching1248 opening/fork conditioning; then1263 simultaneous S3+opening equality closure with lexicographically earliest source cell. No selection on ciphertext, readability or return count; no extra nonopening-mask projection. Both books equally weighted per language.",
+  "stage0_free_gib": 16.51763916015625,
+  "start_utc": "2026-11-10T16:55:44+00:00",
+  "workers": 1
+}
