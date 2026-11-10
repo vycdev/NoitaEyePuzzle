@@ -1,0 +1,53 @@
+{
+  "S3": {
+    "copy": 252,
+    "mask": 17,
+    "opening": 109,
+    "windows": 18
+  },
+  "code": [
+    {
+      "bytes": 16493,
+      "path": "scripts/m113_1243_cmodels.py",
+      "sha256": "09001959029be7daf3ef462acf3fe5afb3f2820c3810fffe668e99121c252537"
+    },
+    {
+      "bytes": 17064,
+      "path": "scripts/m113_1243_dmodels.py",
+      "sha256": "ded43b0f22747575f065d00dcc3c6f7cd4e8e2bc43daabf8aa681a3c4808b86c"
+    },
+    {
+      "bytes": 8069,
+      "path": "scripts/m113_1243_cadmission.py",
+      "sha256": "f4ce406e4603f8df81f6e14088e59e20088919942f5fa0e3b404c019d5b68241"
+    },
+    {
+      "bytes": 8195,
+      "path": "scripts/m113_1243_dadmission.py",
+      "sha256": "9f4a17ead59f60abeeeae5b06b610de93d7974065aa5c24d5ca458e3ac98baa3"
+    }
+  ],
+  "decision": "Run all12admissions separately on both explicit hypotheses; expanded source-copy graph is not silently substituted forS3. Expanded positives additionally must reproduce every originalS3pattern/nonliteralspan to receive admission. Failure withholds decoder eligibility, not a general expanded-source exclusion.",
+  "discovery_error": "Initial stage-name filter missed SKELETON_DIFF1242 despite DIFFERENT having been committed. This corrected freeze supplies both panels before any counted corrected plant; all old stage0/legacyclaims are preserved and superseded explicitly.",
+  "expanded": {
+    "copy": 263,
+    "mask": 32,
+    "opening": 109,
+    "windows": 25
+  },
+  "no_new_actual_bytes": true,
+  "source_graph_union": "Not used: its classes identify six adjacent source pairs. Separate hypotheses avoid silently assuming their union.",
+  "sources": [
+    {
+      "bytes": 57875,
+      "path": "results/cleanroom_1242_20261110/SKELETON_DIFF1242.json",
+      "sha256": "847b5af080b7148f207dcc615fc0d7b94ba426df435df3a476fa548516f355d6"
+    },
+    {
+      "bytes": 105318,
+      "path": "results/cleanroom_1242_20261110/SKELETON_FREEZE1242.json",
+      "sha256": "e134d0846b80b3805fb95b1369a73843fa41aae2dc0f547b8eea4f78bb8fb090"
+    }
+  ],
+  "utc": "2026-11-10T04:54:16.934941+00:00"
+}
