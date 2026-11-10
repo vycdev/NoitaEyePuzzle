@@ -1,0 +1,57 @@
+{
+  "ablation": "If stop: fresh two paired EN/FI k16 plants; frozen1245 base, separately supply space(26) versus next frozen order letter(11,l),300s/call. Same plants, no soft guidance; seal all four then grade. Keep exactly16 unknown moves: first17 of frozen order minus space(26) versus minus the17th move(11,l). The latter is the original first16 baseline.",
+  "caps": {
+    "SAT": "remaining inclusive budget,2.5% output reserve",
+    "call": 300,
+    "relaxation": 120
+  },
+  "control": "Seed1254000004000+k*10+i; shuffle full text within each body, keep ciphertext/q/supplied moves, same letter histograms/lengths. Remove copied-text constraints; all observations retained. Score both outputs on identical original planted-path row masks.",
+  "fixtures": [
+    "results/tcwall_1249_20261110/INPUTS_old_k8_pilot.json",
+    "results/tcwall_1249_20261110/INPUTS_old_k16_pilot.json"
+  ],
+  "ladder": "If pilot passes: fresh2plants each k16,20,26 at600s; bisect frontier; fresh4plants+2matched-null sealed cohorts at highest passing k and next level;>=3/4 exact supplied text and no legal null key. T only if full26 passes.",
+  "no_gate": true,
+  "soft": {
+    "confidence_threshold": 0.55,
+    "core_rule": "Release lowest confidence row from UNSAT core; row exclusion only in soft estimator because a core forbids the conjunction, not each row independently.",
+    "damping": 0.55,
+    "evidence_epsilon": 0.0001,
+    "iterations": 240,
+    "max_assumptions": 384,
+    "prior": "four moved rows/83, structural reader exclusions",
+    "restarts": 3,
+    "seed": 1254,
+    "temperature": "1.35 down to.7"
+  },
+  "solver": [
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 4468,
+      "path": "scripts/rx1254_hybrid.py",
+      "sha256": "820fefa41d8920baeb55b25b8d5059f855f4f4b60220d2077aafd5057d9f65c3"
+    },
+    {
+      "bytes": 1266,
+      "path": "scripts/rx1254_puzzle.py",
+      "sha256": "9283d1f769463fafd1bffa0db939b66bdfe6abe6f271cefa2de429afdc9699ad"
+    },
+    {
+      "bytes": 3659,
+      "path": "scripts/rx1254_run.py",
+      "sha256": "61a72a8bcb398a337fb4a0af567d721157d3892216c14bea090065e9f53e4ee2"
+    },
+    {
+      "bytes": 6412,
+      "path": "scripts/rx1254_pilot.py",
+      "sha256": "3fcda3bb9a96054aa5f82c193151bcfb20eb4b2e245e0cb512c796cb65eafc25"
+    }
+  ],
+  "success": "Requested aggregate k16 top1 plant >=3*control; otherwise stop hybrid ladder and run frozen1249NEXT ablation. Also report moved-only accuracy and identity baseline.",
+  "synthetic_only": true,
+  "utc": "2026-11-10T12:34:46.160724+00:00"
+}
