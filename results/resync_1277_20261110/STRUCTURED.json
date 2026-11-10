@@ -1,0 +1,43 @@
+{
+  "conditional_flags": [
+    0,
+    1
+  ],
+  "conditional_windows": [
+    {
+      "i": 0,
+      "id": 0,
+      "j": 2,
+      "n": 25,
+      "s": 52,
+      "t": 64
+    },
+    {
+      "i": 1,
+      "id": 1,
+      "j": 2,
+      "n": 25,
+      "s": 61,
+      "t": 36
+    }
+  ],
+  "generic_1251_clauses": "Do not transfer generic persistent right-action closure cuts to arbitrary time schedules. Only laws with the same proven constant-map/identical-state closure inherit those clauses. Fact34 excludes globally commuting transports, not arbitrary window-local schedules.",
+  "global_shift_theorem": "If S_(t+d) S_t^-1=R_d and S_(t+e) S_t^-1=R_e hold at every state needed for the square, then R_d R_e=R_e R_d. On a two-sided connected integer clock with allowed shifts generating1, the schedule is C^t S0. Thus globally shift-homogeneous schedules cannot realize the0/1 square when both copies are literal.",
+  "local_only_counterexample": {
+    "clock_edges": 50,
+    "clock_vertices": 53,
+    "components": 3,
+    "constant_on_both_windows": true,
+    "cycle_rank": 0,
+    "does_not_fit_eye": true,
+    "no_double_not_asserted": true,
+    "noncommuting": true,
+    "synthetic_copy_roundtrips": 4
+  },
+  "no_authentication_of_copies": true,
+  "noncopy_requirement": "To retain global cyclic/commuting stateless maps, at least one of copy0/copy1 must fail; other1252 guarded cuts may require more releases. Independent maps do not need constant global transports and can make chance isomorphs.",
+  "partial_map_caveat": "An observed copy constrains only the used letter at each clock. Full ratio maps need not be equal; independent maps can make chance isomorphs even for literal source copies.",
+  "required_literal_cells": 50,
+  "square": "F(G(33))=65 !=77=G(F(33))",
+  "total_S3_windows": 18
+}
