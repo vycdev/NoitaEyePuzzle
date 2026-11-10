@@ -1,4 +1,6 @@
 """Robust common permutation estimate, residual hitting sets, exact word completion."""
+import time as _startup_time
+_PROCESS_START=_startup_time.monotonic()
 from sb1250_model import *
 from ortools.sat.python import cp_model
 def robust(p,eqs,seconds,tag):
@@ -77,16 +79,18 @@ def exact(p,base,eqs,seconds,fixed=False,forced=None):
    verify(p,k);return k,dict(steps=steps,seconds=time.monotonic()-start,verified=True)
   for e in bad[:32]:m.add(e)
  return None,dict(steps=steps,seconds=time.monotonic()-start)
-def solve(p,budget,tag):
+def solve(p,budget,tag,progress=None):
  start=time.monotonic();eqs=equations(p);r=robust(p,eqs,max(.01,budget*.20),tag);base=r['B'];out=dict(status='UNKNOWN',robust=r,stages=[],n_equations=len(eqs))
+ if progress:write(progress,out)
  # Fixed consensus can fail without excluding an unknown common base.
  for fixed,allocation in[(True,budget*.30),(False,budget*.50)]:
   left=min(allocation,budget-(time.monotonic()-start)-1)
   if left<=0:break
   k,receipt=exact(p,base,eqs,left,fixed=fixed);out['stages'].append(dict(fixed_B=fixed,**receipt))
+  if progress:write(progress,out)
   if k:
    out.update(status='CERTIFIED',key=k);break
  out['seconds']=time.monotonic()-start;return out
 def main():
- p=read(sys.argv[1]);budget=float(sys.argv[3]);tag=Path(sys.argv[2]).stem;clock('solver_'+tag);write(sys.argv[2],solve(p,budget,tag))
+ p=read(sys.argv[1]);budget=float(sys.argv[3]);tag=Path(sys.argv[2]).stem;clock('solver_'+tag);startup=_startup_time.monotonic()-_PROCESS_START;effective=max(.01,budget-startup-3);r=solve(p,effective,tag,G/'outputs'/(tag+'_progress.json'));r['startup_seconds']=startup;r['inclusive_budget']=budget;write(sys.argv[2],r)
 if __name__=='__main__':main()

@@ -4,8 +4,9 @@ def call(p,tag,budget):
  clock('before_call_'+tag);ip=G/'inputs'/(tag+'.json');op=G/'outputs'/(tag+'.json');assert not op.exists(),'NO_RERUN';write(ip,p);log=G/'outputs'/(tag+'.log');start=time.monotonic()
  with log.open('wb')as f:
   child=subprocess.Popen([PY,'-B',str(ROOT/'scripts/sb1250_solver.py'),str(ip),str(op),str(budget)],stdout=f,stderr=subprocess.STDOUT)
-  try:code=child.wait(timeout=budget+3)
-  except subprocess.TimeoutExpired:child.kill();code=child.wait();write(op,dict(status='CAPPED',cause='inclusive foreground child budget',seconds=time.monotonic()-start))
+  try:code=child.wait(timeout=budget)
+  except subprocess.TimeoutExpired:
+   child.kill();code=child.wait();pp=G/'outputs'/(tag+'_progress.json');partial=read(pp)if pp.exists()else{};write(op,dict(partial,status='CAPPED',cause='inclusive foreground child budget',seconds=time.monotonic()-start))
  elapsed=time.monotonic()-start
  if not op.exists():write(op,dict(status='ERROR',returncode=code,seconds=elapsed))
  receipt=dict(tag=tag,pid=child.pid,returncode=code,seconds=elapsed,budget=budget,input=pin(ip),output=pin(op),log=pin(log),reaped=True);dump('CALL_'+tag,receipt);clock('after_call_'+tag);return receipt
