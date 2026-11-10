@@ -1,0 +1,96 @@
+{
+  "Eye_calls": "Onlyinsidea submittedfrozenjob afteritsown4plant2nullgate>=3/4and0readablenulls. No Eye input openedbythispilot.",
+  "answer_rule": "Seal each budget group before grade; all earlier outputs immutable. Eligibility frozen here before anyplants.",
+  "budgets": [
+    300,
+    1200,
+    3600
+  ],
+  "code": [
+    {
+      "bytes": 7350,
+      "path": "scripts/aj1241_pilot.py",
+      "sha256": "7ae158c0a2bf681c255515d8a66581f79774994b6868feba3a8ea72bf69880a5"
+    },
+    {
+      "bytes": 7933,
+      "path": "scripts/aj1241_runtime.py",
+      "sha256": "f255387fba7b2cc0d7702337a3eaaff1f1021c16782cfb571da25d110ee1622b"
+    },
+    {
+      "bytes": 8614,
+      "path": "scripts/aj1241_model.py",
+      "sha256": "b6ee828087905378812737d92195294afe3ac7d82daf351340bc302242c3945f"
+    },
+    {
+      "bytes": 14054,
+      "path": "scripts/aj1241_solver.cpp",
+      "sha256": "9e3212c52091e59e5a7965093bafa3d39570596b7b344bfae3d68f4883459b69"
+    }
+  ],
+  "controls": {
+    "bytes": 21702,
+    "path": "results/actjob_1241_20261110/CONTROLS1241.json",
+    "sha256": "55637f0770d9b4ca282812ec280f8e14ac3ca72215e1e5365d67535689518e7a"
+  },
+  "eligibility": "R if at least1/2ownerqualified at B<=3600 and the other plant deepestdepth increases strictly over lower budgets (or both solve). Else OT12 only2/2ownerqualified atsameB>300 and fewer than2/2at300. Complete matchednull atselectedB requiredand0readable.",
+  "engine": {
+    "bytes": 1253,
+    "path": "results/actjob_1241_20261110/BUILD1241.json",
+    "sha256": "c66d74ba4dc1d2c871fb5e313d86e09038d198882322f43e140621e5db110fc3"
+  },
+  "language": {
+    "bytes": 788,
+    "path": "results/actjob_1241_20261110/LANGUAGE1241.json",
+    "sha256": "b43b9b8fd5f91b970f6b1189a740dcfef1bbab350b69ce81df44c91745aab320"
+  },
+  "languages": [
+    "EN",
+    "FI",
+    "EN"
+  ],
+  "model": "LATE_S3_KLEIN0_ENDING1",
+  "ordering": "300 OT12 plants then R plants then both nulls;1200 then3600 sameorder, skip only independently solved SAT plants (their grade remains sealed). Start only calls with full cap+20s fittingstage; time-limited calls remain explicitly unrun. Nulls never skipped for a SAT.",
+  "owner_rule": ">=1007/1027 surface characters; legal full model source/naming and exact independent1027cell reencryption certify every remainingdifference. Strict globalxyzKlein count separate. Nulls A27v3 unchanged.",
+  "pilot_book_index": 0,
+  "rungs": [
+    "R",
+    "OT12"
+  ],
+  "seeds": [
+    1241001000000,
+    1241001000001,
+    1241001000100
+  ],
+  "source": {
+    "bytes": 26049,
+    "path": "results/actjob_1241_20261110/SOURCES1241.json",
+    "sha256": "79d1d7a7ba4f9198b624fd92ec76b8f85c415313a8c57af80910c3316a3292cc"
+  },
+  "stage_cap_seconds": 6600,
+  "tail_book_index": 1,
+  "trees": [
+    {
+      "book": "WS:Helsinkiin",
+      "paragraphs": 520,
+      "trees": 256
+    },
+    {
+      "book": "WS:Papin rouva",
+      "paragraphs": 1819,
+      "trees": 256
+    },
+    {
+      "book": "PG:75720",
+      "paragraphs": 781,
+      "trees": 256
+    },
+    {
+      "book": "PG:75726",
+      "paragraphs": 765,
+      "trees": 256
+    }
+  ],
+  "utc": "2026-11-10T02:16:22.777762+00:00",
+  "workers": 2
+}
