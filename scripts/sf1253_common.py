@@ -5,6 +5,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 G=ROOT/'generated/sf1253'; R=ROOT/'results/swapfind_1253_20261110'
 for p in (G,R,*[G/x for x in ('tmp','cache','books','pins','inputs','answers','outputs')]):p.mkdir(parents=True,exist_ok=True)
+(G/'.gitignore').write_text('*\n')
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS'):os.environ[k]='1'
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),PYTHONPYCACHEPREFIX=str(G/'cache/pyc'),PYTHONDONTWRITEBYTECODE='1',CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'))
 import ast, collections, datetime as dt, hashlib, itertools, json, math, random, re, shutil, subprocess, time
