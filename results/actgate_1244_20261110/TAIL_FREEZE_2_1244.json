@@ -1,0 +1,60 @@
+{
+  "budget": 2460,
+  "change": "One change: replace full prefix-product equality with1240singlematchingcard source prior, both generator and decoder; retain fixed actions, S3ties, language tables, beam and amortizedmatching.",
+  "code": {
+    "bytes": 13401,
+    "path": "scripts/ag1244_tail.py",
+    "sha256": "ce2391835f59e2723c826e74a85253074c5008f7dfbd1d8be36816cd98cb5a78"
+  },
+  "engineering_control_seeds": "Single-card round2 uses separate seeds search_seed+100000 for supplied-key witnesses and anchor faults; no retry. Unknown search answers are not opened for controls.",
+  "gate_credit": 0,
+  "one_draw_rule": "One deterministic paragraph-tree choice per book; no retry. A source draw with no legal singlecard anchor is explicitly UNPLANTABLE and is never replaced.",
+  "reference": [
+    {
+      "bytes": 8904,
+      "path": "generated/ag1244/pins/ot1240_model_13d2f33ef.py",
+      "sha256": "ac33413171138e0498a0785f8c32de8ebefb4b4524f67568b7ddf96d805c6216"
+    },
+    {
+      "bytes": 9982,
+      "path": "generated/ag1244/pins/ot1240_tail_13d2f33ef.py",
+      "sha256": "7eafe3e025076677cb59998c593a701ef2907b7d86d38d10cff2a123ac7378df"
+    },
+    {
+      "bytes": 11485,
+      "path": "generated/ag1244/pins/ot1240_solver_single0_13d2f33ef.cpp",
+      "sha256": "ac3098c8460245219ae2a7b0854f3b8ca2370034e6f1e5a1f8dfba90b4a8d36a"
+    }
+  ],
+  "round": 2,
+  "rung": "R",
+  "single_card": true,
+  "solver": {
+    "bytes": 77488,
+    "path": "generated/ag1244/single_solver",
+    "sha256": "90c9f41dc8a2baeb269ed63229450bed8dd78ee64fe9b42e5029ed6382657756"
+  },
+  "source": {
+    "bytes": 13998,
+    "path": "scripts/ag1244_single_solver.cpp",
+    "sha256": "29f84082fb4de893e7533057a232aa063b31db66e774f80225201e912104ec3e"
+  },
+  "specs": [
+    {
+      "book": "WS:Papin rouva",
+      "book_index": 1,
+      "label": "tail2FI",
+      "language": "FI",
+      "seed": 1244002000020
+    },
+    {
+      "book": "PG:75726",
+      "book_index": 1,
+      "label": "tail2EN",
+      "language": "EN",
+      "seed": 1244002000021
+    }
+  ],
+  "utc": "2026-11-10T08:24:06.153683+00:00",
+  "workers": 2
+}
