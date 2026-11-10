@@ -63,7 +63,7 @@ def batch(entries,cap,baseline=False):
    event('CHILDREN1241',dict(action='reaped',pid=a['process'].pid,label=a['entry']['label'],code=a['process'].returncode));a['err'].close()
 
 def controls():
- clock('controls_start');readability_prepare();rows=[];faults=[];prepare_lm();spec=read(ROOT/'results/marathon111_1233_20261109/LATE_NATIVE_CONTROLS1233.json');foreign=Path('/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/m111_1233')
+ clock('controls_start');readability_prepare();rows=[];faults=[];spec=read(ROOT/'results/marathon111_1233_20261109/LATE_NATIVE_CONTROLS1233.json');foreign=Path('/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/m111_1233')
  for j,c in enumerate(spec['rows']):
   name=c['name'];tag=name+'_'+str(c['case']);a=read(foreign/'answers'/(tag+'.json'));ct=read(foreign/'inputs'/(tag+'.json'))['ct'];m=re.search('KLEIN(\d)',name);law=int(m[1])if m else(1 if name.endswith('DIGRAPH')else 0);e=dict(ct=ct,sigma=a['sigma'],law=law,kind=name.split('_')[-1],language='EN')
   rs=[]

@@ -10,7 +10,7 @@ def main():
  subprocess.run([str(G/'fast_solver'),'selftest'],check=True)
  # Separate runtime file; no frozen pilot file or executable is modified.
  s=(ROOT/'scripts/aj1241_runtime.py').read_text().replace("'baseline'if baseline else'solver'","'baseline'if baseline else'fast_solver'").replace("label=f'control_","label=f'fast_control_").replace("label=f'fault_","label=f'fast_fault_").replace("dump('CONTROLS1241'","dump('TAILFAST_CONTROLS1241'").replace("pin(ROOT/'scripts/aj1241_solver.cpp')","pin(ROOT/'scripts/aj1241_tailfast_solver.cpp')")
- s=s.replace("clock('stage0_complete');checkpoint('stage0 rebuilt pinned engine and replayed28 packets4faults')","clock('tail_variant_controls_complete');checkpoint('stage3 separate tail variant28 packets4faults')")
+ s=s.replace("clock('stage0_complete');checkpoint('stage0 rebuilt pinned engine and replayed28 packets4faults')","clock('tail_variant_controls_complete');checkpoint('stage3 separate tail variant28 packets4faults')").replace('faults=[];prepare_lm();spec=','faults=[];spec=')
  (ROOT/'scripts/aj1241_tailfast_runtime.py').write_text(s)
  dump('TAILFAST_BUILD1241',dict(utc=utc(),source=pin(ROOT/'scripts/aj1241_tailfast_solver.cpp'),binary=pin(G/'fast_solver'),change='Full Regin GAC every64expandedstates, and always in supplied-naming controls; singleton/Hall/frontier/copy/bridge propagation unchanged; complete leaves still exact full matching and independent re-encryption. This weakens propagation only, never legal acceptance. Pilot/job engines untouched.',base_source=pin(ROOT/'scripts/aj1241_solver.cpp')))
 if __name__=='__main__':main()
