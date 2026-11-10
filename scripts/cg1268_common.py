@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 G = ROOT/'generated/cg1268'
 R = ROOT/'results/tccore_1268_20261110'
-for directory in (G, R, *(G/v for v in ('tmp','cache','frozen','inputs','answers','outputs','replay'))):
+for directory in (G, R, *(G/v for v in ('tmp','cache','books','frozen','inputs','answers','outputs','replay'))):
  directory.mkdir(parents=True, exist_ok=True)
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE'):
  os.environ[k] = '1'
