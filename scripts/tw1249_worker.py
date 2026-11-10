@@ -10,6 +10,7 @@ if sys.argv[1]=='old':
  from tc1245_sat import MatrixWords
  MatrixWords(c.read(sys.argv[2]),sys.argv[3]).run()
 else:
+ sys.path.insert(0,str(g/'frozen/new'))
  from tw1249_solver import solve
  from tw1249_common import read,write
  write(sys.argv[3],solve(read(sys.argv[2]),sys.argv[3]))
