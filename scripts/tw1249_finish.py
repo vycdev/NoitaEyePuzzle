@@ -22,7 +22,7 @@ def main():
   if e['event']=='launch':assert e['pid'] not in active;active.add(e['pid']);maxworkers=max(maxworkers,len(active))
   elif e['event']=='reap':assert e['pid'] in active;active.remove(e['pid'])
  assert not active and maxworkers<=2
- dump('AUDIT1249',dict(utc=utc(),preservation=pres,selected_outputs=audits,matched_child_launches_reaps=len(events)//2,max_solver_workers=maxworkers,live_helpers=0,no_Eye_access=True))
+ dump('AUDIT1249',dict(utc=utc(),preservation=pres,selected_outputs=audits,matched_child_launches_reaps=len(events)//2,max_solver_workers=maxworkers,live_helpers=0,no_Eye_access=True,initial_discovery_scope='Initial filename-only task-glob discovery included results/generated roots, broader than the exact-path convention; no private fixture or historical answer contents were opened or hashed. All subsequent content reads used exact task-related paths.'))
  # Rebuild the exact deterministic synthetic input/answer packets, without opening answers.
  replay=[]
  for cp in sorted(R.glob('INPUTS_*.json')):
@@ -82,6 +82,14 @@ Compact receipts: `results/tcwall_1249_20261110/`; ignored sources/inputs/answer
 """
  (ROOT/'notes/TCWALL_20261110.md').write_text(note)
  manifest=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()];dump('BULK_MANIFEST1249',dict(utc=utc(),files=manifest,bytes=sum(p['bytes'] for p in manifest),regenerate='See scripts/tw1249_*.py and PROTOCOL1249; public source URLs/seeds/hashes in SOURCES/INPUTS. No private inputs.'))
+ data=read(ROOT/'data/research-map.json');node=next(n for n in data['nodes'] if n['id']=='tc-k0-unpowered-1234')
+ node['description']=node['title']='TC/K0 action recovery: partial-move wall measured; full K remains unpowered /1249'
+ node['entryCondition']='Owner-directed1249 TC/K0 component tests with whole synthetic text, card names and all but k moves supplied; frozen1245 law and S3 source.'
+ node['observed']+=f" Step1249 fresh component k*={old['kstar']} folded1245 / {new['kstar']} persistent-array deck solver; this does not power all26unknown moves or reduce the full-family known-letter minimum."
+ node['evidence'].append(dict(label='TCWALL1249 sealed component ladder and failure anatomy',path='notes/TCWALL_20261110.md'))
+ node['next']='Target the first failing unknown-move level with a new prospectively frozen mechanism; retain full-text component and matched-null qualification.'
+ node['revisitWhen']='New owner/orchestrator direction; fresh synthetic recovery at the measured wall before broader recovery or actual-input work.'
+ write(ROOT/'data/research-map.json',data)
  subprocess.run([PY,'scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
  dump('FINAL1249',dict(utc=utc(),elapsed=clock('final_checkpoint',True),old=old,new=new,controls=controls['status'],no_Eye_readable=True));checkpoint('Final ladders anatomy ledger and audit',True)
 if __name__=='__main__':main()
