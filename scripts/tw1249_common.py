@@ -25,7 +25,7 @@ def clock(stage,metadata=False):
  return elapsed
 def checkpoint(label,ledger=False):
  clock('checkpoint_'+label,True)
- paths=['scripts/tw1249*','results/tcwall_1249_20261110','notes/TCWALL_20261110.md']
+ paths=['.gitignore','scripts/tw1249*','results/tcwall_1249_20261110','notes/TCWALL_20261110.md']
  if ledger:paths+=['notes/IDEAS.md','data/research-map.json','research-map.html']
  if (ROOT/'notes/pending').exists() or subprocess.check_output(['git','ls-files','notes/pending'],text=True).strip():paths+=['notes/pending']
  subprocess.run(['git','add','-A','--',*paths],check=True)
