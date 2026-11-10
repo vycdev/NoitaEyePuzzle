@@ -21,7 +21,7 @@ def pin(p):
 def event(n,x):
  with (R/(n+'.jsonl')).open('a') as f:f.write(json.dumps(dict(utc=utc(),**x))+'\n')
 def clock(stage,metadata=False):
- elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();free=shutil.disk_usage(ROOT).free;event('CLOCK1266',dict(stage=stage,elapsed=elapsed,free_bytes=free));assert elapsed<12660,'3.5_HOUR_LIMIT'
+ elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();free=shutil.disk_usage(ROOT).free;event('CLOCK1266',dict(stage=stage,elapsed=elapsed,free_bytes=free));assert elapsed<12600,'3.5_HOUR_LIMIT'
  if not metadata:assert free>=6*1024**3,'DISK_BELOW_6_GIB'
  return elapsed
 def defs(path,names,ns):
@@ -63,7 +63,25 @@ def launch(tag,p,mode='solve'):
  elapsed=time.monotonic()-tick;event('CHILDREN1266',dict(event='reap',tag=tag,pid=child.pid,returncode=rc,reason=why,seconds=elapsed,peak_rss_bytes=peak))
  if why:
   if op.exists():op.rename(op.with_suffix('.late_uncredited.json'))
-  write(op,dict(status='CAPPED',reason=why,keys=[],seconds=elapsed))
+  capped=dict(status='CAPPED',reason=why,keys=[],seconds=elapsed)
+  # Preserve the latest exact partial model if the own child hits its external
+  # time/memory cap before writing the final primary top-1 arrays.
+  lp=Path(str(op)+'.layers.json')
+  if lp.exists():
+   entries=read(lp).get('layers',[]);finished=[z for z in entries if z.get('complete')]
+   capped['layers']=dict(completed_depth=finished[-1]['depth'] if finished else 0,attempted_depth=entries[-1]['depth'] if entries else 0,retractions=len(read(lp).get('released',[])))
+   if finished:
+    import numpy as np
+    key=finished[-1]['model'];n=len(key['q']);np.save(str(op)+'.names.npy',np.eye(n)[key['q']]);np.save(str(op)+'.marginals.npy',np.eye(n)[np.asarray(key['T'])])
+  if not Path(str(op)+'.names.npy').exists():
+   import numpy as np
+   n=p.get('n',83);a=p.get('a',27)
+   for src,dest in [('.soft_names.npy','.names.npy'),('.soft_marginals.npy','.marginals.npy')]:
+    fp=Path(str(op)+src)
+    if fp.exists():shutil.copyfile(fp,Path(str(op)+dest))
+   if not Path(str(op)+'.names.npy').exists():np.save(str(op)+'.names.npy',np.full((n,n),1/n))
+   if not Path(str(op)+'.marginals.npy').exists():np.save(str(op)+'.marginals.npy',np.eye(n)[np.tile(np.arange(n),(a,1))])
+  write(op,capped)
  assert (rc==0 or why) and op.exists(),(tag,rc,log.read_text()[-4000:])
  out=read(op);row=dict(tag=tag,status=out['status'],keys=len(out['keys']),seconds=elapsed,input=pin(ip),output=pin(op),log=pin(log),peak_rss_bytes=peak)
  print('DONE',tag,out['status'],round(elapsed,3),flush=True);return out,row
