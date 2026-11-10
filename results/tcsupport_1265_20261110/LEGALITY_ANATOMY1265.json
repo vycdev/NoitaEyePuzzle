@@ -1,0 +1,152 @@
+{
+  "exhaustive_support_sets": 1994,
+  "finite_checks": [
+    {
+      "a": 2,
+      "best_score_matches_full_support_enumeration": true,
+      "complete_derangement_feasibility_matches_brute": true,
+      "legal_support_sets": 4,
+      "letter": 1,
+      "n": 4,
+      "seeds": [
+        1265000400000,
+        1265000400001
+      ],
+      "support": 2,
+      "support_sets": 6
+    },
+    {
+      "a": 4,
+      "best_score_matches_full_support_enumeration": true,
+      "complete_derangement_feasibility_matches_brute": true,
+      "legal_support_sets": 66,
+      "letter": 1,
+      "n": 8,
+      "seeds": [
+        1265000400000,
+        1265000400001
+      ],
+      "support": 4,
+      "support_sets": 70
+    },
+    {
+      "a": 4,
+      "best_score_matches_full_support_enumeration": true,
+      "complete_derangement_feasibility_matches_brute": true,
+      "legal_support_sets": 66,
+      "letter": 3,
+      "n": 8,
+      "seeds": [
+        1265000400000,
+        1265000400001
+      ],
+      "support": 4,
+      "support_sets": 70
+    },
+    {
+      "a": 6,
+      "best_score_matches_full_support_enumeration": true,
+      "complete_derangement_feasibility_matches_brute": true,
+      "legal_support_sets": 918,
+      "letter": 1,
+      "n": 12,
+      "seeds": [
+        1265000400000,
+        1265000400001
+      ],
+      "support": 6,
+      "support_sets": 924
+    },
+    {
+      "a": 6,
+      "best_score_matches_full_support_enumeration": true,
+      "complete_derangement_feasibility_matches_brute": true,
+      "legal_support_sets": 918,
+      "letter": 5,
+      "n": 12,
+      "seeds": [
+        1265000400000,
+        1265000400001
+      ],
+      "support": 6,
+      "support_sets": 924
+    }
+  ],
+  "frozen_fitter_failed": true,
+  "not_recovery_validation": true,
+  "prepared_helper": {
+    "connected_to_frozen_fitter": false,
+    "metadata": {
+      "enter": 1,
+      "examined": 462,
+      "initial": [
+        0,
+        2,
+        3,
+        6,
+        9,
+        12
+      ],
+      "leave": 12,
+      "replaced": 1
+    },
+    "path": "scripts/sp1265_legality.py",
+    "witness_repaired_support": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      9
+    ]
+  },
+  "scope": "Legality construction only; no fresh puzzle generated, no fitted recovery rerun, no change to the frozen solver.",
+  "score_cases_per_domain": 3,
+  "score_cases_total": 15,
+  "status": "PASS",
+  "utc": "2026-11-10T18:04:04.789307+00:00",
+  "zero_incoming_column_witness": {
+    "a": 27,
+    "blocked_image": 2,
+    "letter": 1,
+    "n": 83,
+    "reader_sites": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78
+    ],
+    "reason": "All other support rows are readers and cannot map to2; row2 cannot fix itself. Column2 therefore has no legal incoming edge.",
+    "support": [
+      0,
+      2,
+      3,
+      6,
+      9,
+      12
+    ]
+  }
+}

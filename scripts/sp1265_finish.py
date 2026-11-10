@@ -49,6 +49,8 @@ def report(ana):
   sup.append(label+': '+', '.join(vals))
  largest=str(ladder['highest_passing'])if ladder['highest_passing']is not None else'none at s≥6'
  checks=f"Known-key round trips {rt.get('count',0)}/10 (full-size); faults rejected {ff.get('count',0)}/2; fitted finite exact solution sets {len(finite.get('rows',[]))}/3; small fitted W(6/8/12) certificates {len(fit.get('rows',[]))}/3; pushed1261 W(5) certificate {int(bool(legacy))}/1."
+ if fit.get('rows'):checks+=' Small-case seconds: '+', '.join(f"{x['call']['seconds']:.1f}"for x in fit['rows'])+'.'
+ if legacy:checks+=f" W(5) regression: {legacy['call']['seconds']:.1f}s."
  if stop:checks+=' **Stopped at '+stop['error']+'.** The declared failed-check stop rule forbids the width ladder and cohort; no second fix or retuning.'
  if stop:
   extra=[]
@@ -58,14 +60,17 @@ def report(ana):
 
  lines=[];times=[]
  for row in ladder['rows']:
-  s=row['support'];gr=read(R/f'GRADE_width{s}.json');pa=gr['aggregate']['plant'];co=gr['aggregate']['shuffle'];lines.append(f"|{s}|{pa['moved_top1']}/{pa['moved_rows']} ({100*pa['moved_top1_accuracy']:.2f}%)|{co['moved_top1']}/{co['moved_rows']} ({100*co['moved_top1_accuracy']:.2f}%)|{gr['certified']}/2|{row['counting']['key_bits']:.1f}|");times.append(f"W({s}) seconds, plant/control EN then FI: "+', '.join(f"{x['seconds']:.1f}"for x in gr['rows']))
+  s=row['support'];gr=read(R/f'GRADE_width{s}.json');pa=gr['aggregate']['plant'];co=gr['aggregate']['shuffle'];lines.append(f"|{s}|{pa['moved_top1']}/{pa['moved_rows']} ({100*pa['moved_top1_accuracy']:.2f}%)|"+(f"partial {co['moved_top1']}/{co['moved_rows']}; ERROR retained"if row.get('missing_accuracy')else f"{co['moved_top1']}/{co['moved_rows']} ({100*co['moved_top1_accuracy']:.2f}%)")+f"|{gr['certified']}/2|{row['counting']['key_bits']:.1f}|");times.append(f"W({s}) seconds, plant/control EN then FI: "+', '.join(f"{x['seconds']:.1f}"for x in gr['rows']))
  width=('|s|Plant moved-row top1|Shuffle top1|Certified|Key bits vs6,550 text bits|\n|---|---:|---:|---:|---:|\n'+'\n'.join(lines)+'\n\n'+'; '.join(times)+'.')if lines else'Width ladder not run under the qualification stop rule; no width-frontier claim.'
  co=(f"Cohort s={cohort['support']}: {cohort['certified']}/4 plants certified; {cohort['null_legal']}/2 legal null outputs."if cohort else'Cohort not run: no qualifying s≥6 result.')
- anatomy_text=('Failure anatomy: '+'; '.join(f"{x['tag']}: support {x['support_selected']}/{x['support_total']}, true-support-restricted values {x['restricted_value_correct']}/{x['moved_rows']}, compatible converter moves {x['compatible_letters']}/26, exact {x['exact_seconds']:.1f}s"for x in ana)+'.\n\n')if ana else''
- next_task='Test likelihood-accepted multi-row support exchanges on fresh W(6) plants, with whole text and card names supplied.'
+ anatomy_text=('Plant anatomy: '+'; '.join(f"{x['tag']}: support {x['support_selected']}/{x['support_total']}, true-support-restricted values {x['restricted_value_correct']}/{x['moved_rows']}, compatible converter moves {x['compatible_letters']}/26, exact {x['exact_seconds']:.1f}s"for x in ana)+'.\n\n')if ana else''
+ failure_text=''
+ if optional('WIDTH_FAILURE1265'):
+  failure_text='**Reader-feasibility failure.** The English shuffle raises an infeasible-assignment error during hard support initialization; its moved-row accuracy is unavailable and is never imputed as zero. One plant completed before the runner exception; its peer was restarted only within its unused cumulative600s allowance. All four original cases and the error are retained. The scientific fitter/settings remain frozen. A synthetic same-mechanism witness is letter1, support{0,2,3,6,9,12}: every other support row is a reader and cannot map to2, while2 cannot fix itself; column2 has no incoming edge. The actual offending pool was not logged. A separate feasible-support selector and unapplied patch are prepared; five exhaustive small domains (1,994 supports) and15 score/repair cases pass. This is legality-only construction work, with no repaired fitted recovery claim. The first failed width stops s8/12/16 and the cohort.\n\n'
+ next_task='Integrate the tested reader-feasible selector and requalify W(6) support EM on fresh plants and matched controls.'
  body=f'''# TCSUPPORT — step1265
 
-**Rank widening fails its95% recall rule; exact-s support EM was selected. Largest fresh width passing the complete rule: {largest}.** Whole text and card names were supplied; no new readable text appeared.
+**1261 W(6) top-(s+8) support recall is69.87% EN/73.72% FI; supplied supersets certify3/18 calls. Rank widening fails its95% rule, so exact-s support EM was selected. Largest fresh width passing the complete rule: {largest}.** W(6) plants certify2/2, but the complete rule fails on a control error. Whole text and card names were supplied; no new readable text appeared.
 
 |Frozen table/case|top s %|s+2 %|s+4 %|s+8 %|
 |---|---:|---:|---:|---:|
@@ -77,7 +82,7 @@ Supplied true-support supersets, +2/+4/+8 wrong rows: {'; '.join(sup)} (seconds)
 
 {width}
 
-{anatomy_text}{co} A width needs≥90% queried moved-row top1 on plants,≤10% on whole-text shuffles, and both all-message certificates. Key bits are26log₂(C(83,s)!s), before reader exclusions.
+{anatomy_text}{failure_text}{co} A width needs≥90% queried moved-row top1 on plants,≤10% on whole-text shuffles, and both all-message certificates. Key bits are26log₂(C(83,s)!s), before reader exclusions.
 
 Start2026-11-10T17:03:02Z; deadline20:33:02Z; report checkpoint{elapsed:.1f} awake seconds. Eight exact-ID public works were reserved and pushed before fresh plants; normalized titles and linked-provider aliases checked. Sources are A27-folded, copy-projected prose. A possible duplicate-edition reservation was replaced before plants; historical commits remain. Initial free disk15.2GiB; launches require≥6GiB. New bulk/cache/temp writes stay under ignored generated/sp1265. Historical scientific sources and shared ledgers remain intact. Synthetic puzzles only; no Eye read/hash/fit, owner-gate credit or new cipher SIGNAL. Capped search remains UNKNOWN for family exclusion.
 
@@ -88,7 +93,7 @@ NEXT: {next_task}
  (ROOT/'notes/TCSUPPORT_20261110.md').write_text(body)
  p=ROOT/'notes/pending/step1265_IDEAS_ROWS.md';p.parent.mkdir(exist_ok=True);p.write_text(f'''# Step1265 Tier1 rows
 
-Frozen1261 W(6) support recall reaches only69.87% EN and73.72% FI at top s+8, so widening fails the95% rule. Exact-s support EM reaches largest complete fresh passing width {largest}; no new readable text appeared.
+Frozen1261 W(6) support recall reaches only69.87% EN and73.72% FI at top s+8, so widening fails the95% rule. Exact-s support EM certifies2/2 fresh W(6) plants, but a control error prevents any complete width pass; no new readable text appeared.
 
 |Date|Step|Tier|Method|Version|Known letters|Budget|Result|
 |---|---|---|---|---|---|---|---|

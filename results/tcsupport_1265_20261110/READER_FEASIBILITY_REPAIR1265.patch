@@ -1,0 +1,11 @@
+--- a/scripts/sp1265_support.py
++++ b/scripts/sp1265_support.py
+@@ -11,2 +11,3 @@
+ from sp1265_soft import relax as warm_relax
++from sp1265_legality import select_support
+ import numpy as np
+@@ -133,3 +134,3 @@
+    if restart:scores+=rng.gumbel(0,.13*restart,n)
+-   pool=sorted(sorted(range(n),key=lambda r:(-float(scores[r]),r))[:s]);pools[j]=pool
++   pool,_=select_support(scores,allowed[j],s);pools[j]=pool
+    P[j]=project_values(warm[j]+.001,allowed[j],pool)
