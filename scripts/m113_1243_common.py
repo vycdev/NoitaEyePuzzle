@@ -19,6 +19,7 @@ ABC = 'abcdefghijklmnopqrstuvwxyz '
 L = [98,102,117,101,136,123,118,119,113]
 def setup():
     for p in ('tmp','cache','books','pins','inputs','answers','outputs','logs'): (G/p).mkdir(parents=True,exist_ok=True)
+    (G/'.gitignore').write_text('*\n')
     R.mkdir(parents=True,exist_ok=True)
 def utc(): return dt.datetime.now(dt.timezone.utc).isoformat()
 def read(p): return json.loads(Path(p).read_text())

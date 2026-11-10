@@ -20,7 +20,7 @@ def fetch(url,p):
     return p.read_bytes().decode('utf-8-sig')
 def paragraphs(s):
     return [textnorm(x)for x in re.split(r'\n[ \t]*\n',s.replace('\r\n','\n').replace('\r','\n'))if len(textnorm(x))>=200]
-def audit():
+def audit(suffix=''):
     rev=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip()
     names=subprocess.check_output(['git','ls-tree','-r','--name-only',rev],text=True).splitlines()
     ids=set();titles=set();meta=[]
@@ -39,12 +39,13 @@ def audit():
             if x.startswith('WS:'):ids.add('WS:'+urllib.parse.unquote(re.sub(r'^WS:(?:fi:)?','',x)).replace('_',' '))
     for p in names:
         if 'RESERVATIONS'not in Path(p).name.upper():continue
+        if p.startswith('results/marathon113_1243_20261110/'):continue
         raw=gitbytes(rev,p)
         try:walk(json.loads(raw))
         except (json.JSONDecodeError,UnicodeDecodeError):walk(raw.decode('utf-8'))
         meta.append(dict(path=p,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()))
     out=dict(commit=rev,metadata=meta,ids=sorted(ids),titles=sorted(titles),rule='Every committed filename containing RESERVATIONS on newest fetched origin/main; no numeric step cutoff. Exact PG/RB/decoded WS tokens and whole normalized titles. All small positive integers conservatively reserved, never substring membership.')
-    write(G/'reservation_audit.json',out);dump('RESERVATION_AUDIT1243',out)
+    write(G/('reservation_audit'+suffix+'.json'),out);dump('RESERVATION_AUDIT1243'+suffix,out)
     return ids,titles,names,rev
 def main():
     setup();clock('stage0_start');disk('stage0_start');ids,titles,names,rev=audit();books=[];attempts=[]
