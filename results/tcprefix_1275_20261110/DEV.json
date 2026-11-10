@@ -1,0 +1,161 @@
+{
+  "calls": [
+    {
+      "certificates": 0,
+      "input": {
+        "bytes": 51128,
+        "path": "generated/pf1275/inputs/dev_EN.json",
+        "sha256": "dd5a4899dbadb60453437a7424885239d7e0f0559869e97103857d703f950bf6"
+      },
+      "log": {
+        "bytes": 705,
+        "path": "generated/pf1275/outputs/dev_EN.log",
+        "sha256": "26142d7af99c5f0db5f6769b8db4fe0a480d35df1ded6b3d8c3baadbdfd5181b"
+      },
+      "output": {
+        "bytes": 328,
+        "path": "generated/pf1275/outputs/dev_EN.json",
+        "sha256": "3175d707f88de429520279701eb599f71fc300d04d85ceafd8fca784cee3a6d4"
+      },
+      "seconds": 830.0662643329706,
+      "status": "CAPPED",
+      "tag": "dev_EN",
+      "within600": false
+    },
+    {
+      "certificates": 0,
+      "input": {
+        "bytes": 51140,
+        "path": "generated/pf1275/inputs/dev_FI.json",
+        "sha256": "7441ff98f407aec571916d681240cd8600a3bce259acfc7ef326f953c2930300"
+      },
+      "log": {
+        "bytes": 1403,
+        "path": "generated/pf1275/outputs/dev_FI.log",
+        "sha256": "3436bc81bff17a3deafa3e78bf2ee54102c12ccc7d7b0f6977f67ca17411a485"
+      },
+      "output": {
+        "bytes": 13495,
+        "path": "generated/pf1275/outputs/dev_FI.json",
+        "sha256": "035fce9328336e3b454c1983c4fd1b30bb854681bafae416cc240da5a1b0067f"
+      },
+      "seconds": 875.8702798750019,
+      "status": "CAPPED",
+      "tag": "dev_FI",
+      "within600": false
+    }
+  ],
+  "gate_passes": false,
+  "grades": [
+    {
+      "absent_letters": [
+        16
+      ],
+      "anatomy": "Prefix failed; extension gated off; no suffix prediction graded.",
+      "backtracks": null,
+      "contradictions": null,
+      "full_correct": null,
+      "language": "EN",
+      "moved_rows": 102,
+      "moved_top1_correct": 8,
+      "moved_top5_correct": 47,
+      "not_proved_pinned": null,
+      "passes": false,
+      "prefix_certificates": 0,
+      "prefix_seconds": 829.8389583750395,
+      "prefix_status": "CAPPED",
+      "status": "CAPPED",
+      "suffix_correct": null,
+      "suffix_total": 261
+    },
+    {
+      "absent_letters": [
+        2,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "backtracks": 0,
+      "contradictions": [
+        {
+          "body_depth": 90,
+          "cell": [
+            3,
+            90
+          ],
+          "depth": 813,
+          "involved_letters": [
+            0,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            24,
+            26
+          ],
+          "letter": null,
+          "read_site": 50,
+          "reason": "NO_LETTER_CAN_EMIT",
+          "suffix_depth": 15
+        }
+      ],
+      "full_correct": null,
+      "language": "FI",
+      "moved_rows": 102,
+      "moved_top1_correct": 71,
+      "moved_top5_correct": 73,
+      "not_proved_pinned": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "passes": false,
+      "prefix_certificates": 1,
+      "prefix_legal_moved_rows_correct": 71,
+      "prefix_seconds": 231.7098619590979,
+      "prefix_status": "SAT",
+      "status": "CAPPED",
+      "suffix_correct": null,
+      "suffix_total": 261
+    }
+  ],
+  "passes": 0,
+  "plants": 2,
+  "utc": "2026-11-10T20:44:36.643937+00:00"
+}
