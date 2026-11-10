@@ -71,6 +71,13 @@ def run_grade(name,cases):
   if c['type']in ('plant','shuffle'):
    a=read(ROOT/c['answer']['path']);ref=read(ROOT/c.get('reference',c['input'])['path']);qs=queried(ref,a);zp=Path(str(op)+'.marginals.npy')
    if zp.exists():row['accuracy']=accuracy(np.load(zp),a,qs)
+   wp=Path(str(op)+'.warm.npy')
+   if c['type']=='plant'and wp.exists():
+    warm=np.load(wp);details=[]
+    for j in range(1,27):
+     rank=sorted(range(83),key=lambda r:(-float(1-warm[j,r,r]),r));true={r for r,v in enumerate(a['T'][j])if r!=v}
+     details.append(dict(letter=j,last_true_rank=max(rank.index(r)+1 for r in true),queried_moved=len(true&qs[j]),last_queried_true_rank=max([rank.index(r)+1 for r in true&qs[j]]or[0])))
+    row['warm_pool_coverage']=dict(min_every_letter_pool=max(v['last_true_rank']for v in details),min_queried_moved_pool=max(v['last_queried_true_rank']for v in details),per_letter=details)
    if c['type']=='plant'and out['keys']:
     row['correct']=sum(x==y for rr,ss in zip(out['keys'][0]['plaintext'],a['plaintext'])for x,y in zip(rr,ss));assert row['correct']==1027
   rows.append(row)

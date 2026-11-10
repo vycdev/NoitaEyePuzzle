@@ -1,0 +1,159 @@
+{
+  "accepted_EM_exchanges": 72,
+  "input": {
+    "bytes": 55382,
+    "path": "generated/cg1268/inputs/integration_old_W6_EN.json",
+    "sha256": "978a992eb741b412b00e0e0206511748b561e230fed9179496039a0a39b138e1"
+  },
+  "interpretation": "All integration paths ran without error. Previously graded plant now has no solution in any fitted ranked pool. Warm fit completes fewer iterations within same120s; no causal attribution of timing difference and no retuning. Restricted UNSAT is not model exclusion. Extra development check is not a new requested stage gate.",
+  "output": {
+    "bytes": 399576,
+    "path": "generated/cg1268/outputs/integration_old_W6_EN.json",
+    "sha256": "bcdc20eb543cab8e761b3476b0749013ca3abe1f55112f340eed72a049b8b129"
+  },
+  "pool_stages": [
+    {
+      "output": {
+        "bytes": 792,
+        "path": "generated/cg1268/outputs/integration_old_W6_EN.json.r2.json",
+        "sha256": "f1a1167280846b844251f4f3fb6cb4321675f1c087a1ca70475234849522f9c0"
+      },
+      "progress": {
+        "clauses": 1,
+        "constraint_family_clauses": {},
+        "core_sizes": [],
+        "peak_rss_bytes": 167772160,
+        "phase": "exact_domain_propagation",
+        "propagation": {
+          "action_values_removed": 18,
+          "arc_visits": 847,
+          "graph_edges": 29557,
+          "graph_nodes": 28672,
+          "word_values_removed": 55307
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1,
+          "restarts": 0
+        },
+        "seconds": 411.1466710829409,
+        "variables": 1,
+        "workers": 1
+      },
+      "r": 2,
+      "reason": "EMPTY_WORD_DOMAIN",
+      "seconds_at_finish": 411.1516349170124,
+      "status": "UNSAT"
+    },
+    {
+      "output": {
+        "bytes": 795,
+        "path": "generated/cg1268/outputs/integration_old_W6_EN.json.r4.json",
+        "sha256": "f13d576f0b312303d1c6c7ece902b040b16700952c94140c2d893c2b3b1d63a8"
+      },
+      "progress": {
+        "clauses": 1,
+        "constraint_family_clauses": {},
+        "core_sizes": [],
+        "peak_rss_bytes": 168411136,
+        "phase": "exact_domain_propagation",
+        "propagation": {
+          "action_values_removed": 48,
+          "arc_visits": 1810,
+          "graph_edges": 29557,
+          "graph_nodes": 28672,
+          "word_values_removed": 108561
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1,
+          "restarts": 0
+        },
+        "seconds": 413.1574252919527,
+        "variables": 1,
+        "workers": 1
+      },
+      "r": 4,
+      "reason": "EMPTY_WORD_DOMAIN",
+      "seconds_at_finish": 413.1613206670154,
+      "status": "UNSAT"
+    },
+    {
+      "output": {
+        "bytes": 797,
+        "path": "generated/cg1268/outputs/integration_old_W6_EN.json.r8.json",
+        "sha256": "28f79110259ccca5543fba946ebced78d14760c9ae249324516de853331baf63"
+      },
+      "progress": {
+        "clauses": 1,
+        "constraint_family_clauses": {},
+        "core_sizes": [],
+        "peak_rss_bytes": 168755200,
+        "phase": "exact_domain_propagation",
+        "propagation": {
+          "action_values_removed": 195,
+          "arc_visits": 17618,
+          "graph_edges": 29557,
+          "graph_nodes": 28672,
+          "word_values_removed": 443223
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1,
+          "restarts": 0
+        },
+        "seconds": 416.8457844170043,
+        "variables": 1,
+        "workers": 1
+      },
+      "r": 8,
+      "reason": "EMPTY_WORD_DOMAIN",
+      "seconds_at_finish": 416.8504849579185,
+      "status": "UNSAT"
+    },
+    {
+      "output": {
+        "bytes": 798,
+        "path": "generated/cg1268/outputs/integration_old_W6_EN.json.r16.json",
+        "sha256": "bc492e8294f8396cbfec08b7baafc89bdc2776d9ae920a5d10518d76fd9b17a3"
+      },
+      "progress": {
+        "clauses": 1,
+        "constraint_family_clauses": {},
+        "core_sizes": [],
+        "peak_rss_bytes": 169197568,
+        "phase": "exact_domain_propagation",
+        "propagation": {
+          "action_values_removed": 2410,
+          "arc_visits": 128086,
+          "graph_edges": 29557,
+          "graph_nodes": 28672,
+          "word_values_removed": 611297
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1,
+          "restarts": 0
+        },
+        "seconds": 434.1426284170011,
+        "variables": 1,
+        "workers": 1
+      },
+      "r": 16,
+      "reason": "EMPTY_WORD_DOMAIN",
+      "seconds_at_finish": 434.1457351669669,
+      "status": "UNSAT"
+    }
+  ],
+  "prior_warm_iterations": 60,
+  "prior_warm_loss": 0.002058117889717551,
+  "seconds": 434.1779973329976,
+  "status": "VALID_RESTRICTED_VERDICT_RECOVERY_REGRESSION",
+  "utc": "2026-11-10T18:42:51.366127+00:00",
+  "warm_iterations": 34,
+  "warm_loss": 2.0582668759256815
+}

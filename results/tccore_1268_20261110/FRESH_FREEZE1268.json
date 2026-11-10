@@ -1,0 +1,158 @@
+{
+  "backend": "Single sparse SAT with explicit membership, exactly-s, bijection, reader legality. Sound all-word arc consistency and full eager residual word channels. No hard warm-value assumptions.",
+  "before_any_fresh_plant": true,
+  "budgets": {
+    "exact_reserve_max": 8,
+    "fitter": 400,
+    "inclusive": 600,
+    "last_radius_uses_all_unspent_time": true,
+    "remaining_exact_fractions": [
+      0.125,
+      0.2,
+      0.275,
+      0.4
+    ],
+    "threads_per_worker": 1,
+    "warm": 120,
+    "workers": 2
+  },
+  "code": [
+    {
+      "bytes": 5427,
+      "path": "scripts/cg1268_baseline.py",
+      "sha256": "a7ed04c2d0e39ef38fe01ac41a68eb2f7bfbc733c329a2a5da85f28086e47015"
+    },
+    {
+      "bytes": 10858,
+      "path": "scripts/cg1268_campaign.py",
+      "sha256": "c245bc2e8764317f8dc0acd9665aae40e7ab763e9d25c81ba2ade03251fe7aa9"
+    },
+    {
+      "bytes": 3215,
+      "path": "scripts/cg1268_checks.py",
+      "sha256": "8e151cd8e3ff00c7fd1c53cea6ec39d212ad587318af33700ce4780d85b58d57"
+    },
+    {
+      "bytes": 3347,
+      "path": "scripts/cg1268_common.py",
+      "sha256": "b127f8a9580ca11774994bb5c2e9bae5c43895cc4d4775b832d83767fb8d2f3f"
+    },
+    {
+      "bytes": 4230,
+      "path": "scripts/cg1268_diagnose.py",
+      "sha256": "f414c822e890a7b546123b6d41ea0013f7a1269484570c5052a26d09ada944b8"
+    },
+    {
+      "bytes": 12949,
+      "path": "scripts/cg1268_exact.py",
+      "sha256": "6acf50d45c45df7ff1d718e35b3f86443068f3b15faaa3db0d3936e0c93bf39a"
+    },
+    {
+      "bytes": 6644,
+      "path": "scripts/cg1268_fold.py",
+      "sha256": "4d53d67cb5ebf4b241326654e06d096f78ef1addd48409dcac0dfc892531d82d"
+    },
+    {
+      "bytes": 4617,
+      "path": "scripts/cg1268_legality.py",
+      "sha256": "79126898ca229179afa76c45fc3c5ce15494b633e24820bf5bbec77f773bba71"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/cg1268_model.py",
+      "sha256": "75f0e463aab2628a1ab02f4698c0daf496fac3190c1cf6a5571e141b312934ef"
+    },
+    {
+      "bytes": 3895,
+      "path": "scripts/cg1268_pipeline.py",
+      "sha256": "26fdca9cd77642c2317440da51cafbea3e045e64a78133d76fab4af7d544fd11"
+    },
+    {
+      "bytes": 1256,
+      "path": "scripts/cg1268_puzzle.py",
+      "sha256": "cab8a9641a3a3aa85d428cecd9110323eb25d44e42454bbc4b22c22916e31050"
+    },
+    {
+      "bytes": 424,
+      "path": "scripts/cg1268_repaired.py",
+      "sha256": "f1b0d3b1875d4f04e08803784a1694c9bf26f3855a1e24baf9acfc2cca59f7ec"
+    },
+    {
+      "bytes": 17906,
+      "path": "scripts/cg1268_sat.py",
+      "sha256": "9e6ef7435c353ce2d756f020057e47b3e240c2b212aa4842dd0b437e620de8b1"
+    },
+    {
+      "bytes": 3205,
+      "path": "scripts/cg1268_soft.py",
+      "sha256": "44d0aaa8f5f1a23f777de94f19d5856c105a9f2eb7366d9019c8db2d8b9b9d22"
+    },
+    {
+      "bytes": 11931,
+      "path": "scripts/cg1268_solver.py",
+      "sha256": "f8fe8ad4902311fb5bd3ed1a9fcc22b3b04466f9642410df8490e7b608c88450"
+    },
+    {
+      "bytes": 1820,
+      "path": "scripts/cg1268_source_audit.py",
+      "sha256": "99b75f8948bb734be3bf0f0ccdfb64720b80984166b7e8e4caff5360188bbd8d"
+    },
+    {
+      "bytes": 6630,
+      "path": "scripts/cg1268_sources.py",
+      "sha256": "7b4f3b81d315d2a9fa67a2b80f4033df20a8c76a455a578ba64a93c94c05d3e5"
+    },
+    {
+      "bytes": 3647,
+      "path": "scripts/cg1268_stage0.py",
+      "sha256": "d29c6fe1ed0a9cb364c35cd404ffd399566a39970645c81b557f00b0a94daaf6"
+    },
+    {
+      "bytes": 886,
+      "path": "scripts/cg1268_stage1.py",
+      "sha256": "6f584791effb4fd405c59d3da96a76044a4a7c19842974d0b684b440bec8adc2"
+    },
+    {
+      "bytes": 10106,
+      "path": "scripts/cg1268_support.py",
+      "sha256": "88331351bd4c7c4d58a2c6cc0982258b13fcf1c26abb016b161bf684fbd33325"
+    }
+  ],
+  "cohort": "Widest passing>=6,4freshplants2EN2FI and2matched shuffle nulls;>=3/4certified and0/2legal null keys.",
+  "fitter": "1265 frozen120s width warm fit,400s total exact-s support EM; only reader-feasible initializer repaired.",
+  "input_pins": [
+    {
+      "bytes": 98400,
+      "path": "results/cleanroom_1242_20261110/S3_CONTRACT_REPLAY1242.json",
+      "sha256": "058c61424b87ce6abc5540f0552260ba52afe864d13a924dab709dc367ac2f8c"
+    },
+    {
+      "bytes": 68788,
+      "path": "results/coreskel3_1225_20261109/SKELETON1225.json",
+      "sha256": "e288a8249e747d79cc1ca291663be4c965117d5ea693654309ba3ea750cc870b"
+    },
+    {
+      "bytes": 8848,
+      "path": "results/tccore_1268_20261110/SOURCES1268.json",
+      "sha256": "8487299680299fa89e825ae288bb16d5fa50527a91aa4bbc187a7e7508605d23"
+    },
+    {
+      "bytes": 1383,
+      "path": "results/tccore_1268_20261110/SOURCE_ALIAS_AUDIT1268.json",
+      "sha256": "1d27649297f70b1c5e120b0dd1a3d54156b3e4a8901bdd7522ce008029044913"
+    }
+  ],
+  "ladder": [
+    6,
+    8,
+    12
+  ],
+  "law": "W(s), k26: emit, cyclic advance, derangement of exactly s selected cards per nonzero letter; letter0 identity. Whole1027text and card names supplied.",
+  "ranked_pools": "Original120s warm tables, descending1-diagonal with row tie break. r2,4,8,16, strictly ascending. Values from final400s fit guide SAT phases only.",
+  "rounding": "Unchanged1261 top8/beam64. Early finish only exact physical/pull/decoder replay.",
+  "scope": "Synthetic-only supplied-text puzzle solvers; no Eye access, hidden-name work, repeat-contract research, recovery-gate credit or shared-base model. Procedural output sealing, not OS blinding.",
+  "seeds": "1268000100000+s*100+i ladder;1268000150000+i degraded;1268000200000+s*100+i cohort;1268000300000+s*100+i whole-text shuffles",
+  "stress_rule": "If both ordinaryW6 plants have zero EM exchanges and zero backend membership exchanges, add1fresh plant per language. Initialize each support with planted support minus2true rows plus2wrong rows, reader-feasible; queried true rows removed first. Original fitted warm tables still rank pools; no planted support supplied to backend. Require both certificates and positive support exchange evidence. This is a controlled oracle-origin corruption of initialization, reported separately from unassisted plants.",
+  "utc": "2026-11-10T18:42:56.005310+00:00",
+  "width_rule": "2plants EN/FI both certified, aggregate queried moved-row top1>=.90;2whole-text shuffles aggregate<=.10 and UNSAT or capped with no key. Stop first failure."
+}
