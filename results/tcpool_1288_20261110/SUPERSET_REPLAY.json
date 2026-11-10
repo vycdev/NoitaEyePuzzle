@@ -1,0 +1,46 @@
+{
+  "input": {
+    "bytes": 59764,
+    "path": "generated/sp1265/inputs/diag_wf1261_s6_EN_m8.json",
+    "sha256": "b10aa54b5a2c52006e2bcc76bbb89643ed796c3a3e5f58d533ee0fc16000ed13"
+  },
+  "output": {
+    "bytes": 48005,
+    "path": "generated/cp1288/outputs/superset_replay.json",
+    "sha256": "38dc524fa0d34140b18454ce9c2061e15a096bc0e2a4b6d2a5a913ab66006f87"
+  },
+  "progress": {
+    "clauses": 6611,
+    "constraint_family_clauses": {
+      "action_bijection": 618,
+      "action_onehot": 618,
+      "exact_s_members": 4992,
+      "membership_equivalence": 382
+    },
+    "core_sizes": [],
+    "peak_rss_bytes": 107003904,
+    "phase": "solve_single_exact_model",
+    "propagation": {
+      "action_values_removed": 4519,
+      "arc_visits": 397825,
+      "graph_edges": 29060,
+      "graph_nodes": 28194,
+      "remaining_action_values": 2447,
+      "remaining_word_values": 28194,
+      "sat_calls": 1,
+      "singleton_word_nodes": 28194,
+      "word_values_removed": 2305102
+    },
+    "sat": {
+      "conflicts": 0,
+      "decisions": 108,
+      "propagations": 3501,
+      "restarts": 0
+    },
+    "seconds": 33.85059258399997,
+    "variables": 3501,
+    "workers": 1
+  },
+  "seconds": 33.852562459069304,
+  "status": "PASS"
+}
