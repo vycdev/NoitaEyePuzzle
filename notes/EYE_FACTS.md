@@ -267,7 +267,16 @@ for a complete Eye key and does not prove which real passage changed.
 
 Maximality still does not authenticate any copy. The guarded0/1 certificate and other1252 pair cuts remain valid without a nonopening-mask assumption; the stronger price results above explicitly retain1251's background. Smaller true-copy sets may commute, and two such sets now have certified extensions. Guard every source-dependent cut by its premises and the move-family selector. No readable Eye text, full puzzle-key fit, decoder run or recovery-gate credit occurred.
 
+## Width-spectrum power stop — step1262
+
+37. **Controlled measurement, unpowered: no compatible width set is established under the exact lane laws.** L1249 (identity/3-cycle/two-swaps after+1) and W(s), s=3/4/5/6/8/10/12/16/24/32, use their exact generators, fixed readers 3a, and per-letter all-pair no-double rejection. The 240-packet inherited 1248 maxT pilot distinguishes W4 from C0nd in only 3/10 EN and 2/10 FI (required 8/10 each; Bonferroni 30). Main Eye placements and random-step sensitivity therefore do not run. **L1249 compatibility and the minimum compatible s remain UNKNOWN**; this is not an Eye rejection or compatibility claim. No neighbouring pair meets the original 1248 per-metric pilot criterion in both languages. An in-sample ten-packet maxT diagnostic is explicitly uncalibrated and cannot establish resolution.
+
+No-double candidate-row acceptance: L1249 EN 98.11%/FI 96.65%; W(s)85.25–99.24%; free C0nd 63.38%/67.84%. These are not whole-key acceptance rates; free prior survival of all 27 rows is exactly `(56/83)^27`. Forty full-size known-key round trips (41,080 letters), 20 independent plant counters, four small-key return identities (1,104 pairs), 24 pilot seed/physical/counter replays and all p-values pass; the public Eye bands 14/70/119/191, first returns 14/82/182/320 and G2/G3/G4=5/9/24 reproduce exactly. Limits: two public prose books, opening-only projection, uniform subset/derangement or uniform endpoint priors, fixed reader geometry, stronger-than-observed universal no-double condition. Compatibility would not be evidence for a law; prior-conditioned rejection would not be a whole-family impossibility. No decoder, key fit, readable text or recovery-gate credit. [Report](WIDTHSPEC_20261110.md), [protocol](../results/widthspec_1262_20261110/PROTOCOL.json), [pilot](../results/widthspec_1262_20261110/PILOT.json).
+
 ## Constraints for the solver lanes
+
+- **WIDTHSPEC1262:** no smallest compatible s is established; L1249 remains unresolved after the mandatory W4-versus-C0nd pilot failed (EN 3/10, FI 2/10). Add no width-based exclusion or minimum-width constraint from this run.
+
 
 - For A27, impose `sum ind(U_a) >= 56`; forbid all full moves having support<=3. With A30 the corresponding rank bound is53 and this argument excludes only support<=2. If all full moves are even, support<=4 also gives rank<=2, so some full move must touch at least5 cards. This does not constrain small perturbations `T_a` after a common rotation to have the same support as `U_a`.
 - Introduce copy-premise flags and impose `not(copy8 and copy10 and copy14)` for the strict cores. Do not impose all original18 copies. Store S3 and discovery flags separately.

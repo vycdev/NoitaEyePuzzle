@@ -1,0 +1,425 @@
+{
+  "C0nd": "Exact1248 law: independent uniform full pulls, each row rejected unless U_a(r_b)!=r_a for all27 readers.",
+  "L1249": "Exact tc2_1165 uniform_key: T0 identity, other T uniform over even defect<=2 endpoints (identity/3-cycle/two-disjoint-swaps), reject bad reader pairs; U_a(r)=(T_a(r)+1)%83.",
+  "W": "Exact wd1259 wide_key: T0 identity, other T uniform support-s subset and uniform derangement; same per-row reader rejection; U=R o T.",
+  "acceptance": "Accepted candidate rows / attempted candidate rows before all-pair no-double conditioning. Derangement construction is internal to W prior, not a no-double rejection. Forced T0 omitted. Product of per-letter empirical row rates also reported as a descriptive whole-key survival estimate; not packet rejection.",
+  "active_metrics": [
+    "B21_40",
+    "B2_3",
+    "B4_8",
+    "B9_20",
+    "F_le20",
+    "F_le3",
+    "F_le40",
+    "F_le8",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G16",
+    "G17",
+    "G18",
+    "G19",
+    "G2",
+    "G20",
+    "G21",
+    "G22",
+    "G23",
+    "G24",
+    "G25",
+    "G26",
+    "G27",
+    "G28",
+    "G29",
+    "G3",
+    "G30",
+    "G31",
+    "G32",
+    "G33",
+    "G34",
+    "G35",
+    "G36",
+    "G37",
+    "G38",
+    "G39",
+    "G4",
+    "G40",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "G9",
+    "H21_40",
+    "H2_3",
+    "H4_8",
+    "H9_20",
+    "chi2"
+  ],
+  "deadline_utc": "2026-11-10T18:48:55+00:00",
+  "framing": {
+    "emission_rule": "One earliest-body representative per opening trie node (918 emissions). A pair or first-return risk path is included iff its endpoint trie node is represented in that body. Fork-crossing paths count once per distinct branch. Same rule for all controls.",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_tree": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "source": "Separate natural-prose windows at body lengths, rejection-conditioned on distinct outgoing fork letters, projected only onto opening trie; no collapsed repeated source letters, no copy cores, no mask49. Declared opening lengths are exact."
+  },
+  "implementation_pins": [
+    {
+      "bytes": 6591,
+      "path": "generated/ws1262/frozen/PROTOCOL1248.json",
+      "sha256": "497c4466423c3f697c2df836684cbead9ed3c099f8305ff665aee7fe9d024cd2"
+    },
+    {
+      "bytes": 4310,
+      "path": "generated/ws1262/frozen/kc1152_models.py",
+      "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+    },
+    {
+      "bytes": 5146,
+      "path": "generated/ws1262/frozen/rd1256_common.py",
+      "sha256": "0a393acb63133540cda3f35673d3420312c72b9d257fd765b04683f996a55ba9"
+    },
+    {
+      "bytes": 1294,
+      "path": "generated/ws1262/frozen/rd1256_puzzle.py",
+      "sha256": "2033220f1dde89b7ffdddf7b750a81bd473a8ec4326793ad488876d6ab70565c"
+    },
+    {
+      "bytes": 10089,
+      "path": "generated/ws1262/frozen/rs1248_common.py",
+      "sha256": "ac7e53ed4d9022881a56760b31aa8ef2a76f698c6e3c7ca99ec8840832e0b372"
+    },
+    {
+      "bytes": 5920,
+      "path": "generated/ws1262/frozen/rs1248_report.py",
+      "sha256": "bab0b5343726e387432a8c0cc69c495d85ec049567c32aa1d46ca723889930ac"
+    },
+    {
+      "bytes": 3062,
+      "path": "generated/ws1262/frozen/tc2_1165_models.py",
+      "sha256": "fb28f4bf20a3b5346cc59236c07854990e0ad7c9f5dd35641678e2319c1b49ff"
+    },
+    {
+      "bytes": 2904,
+      "path": "generated/ws1262/frozen/tw1249_common.py",
+      "sha256": "90f28a5a2114dc1d49993b278e0d346f4aa9662586441b0b55950d7048c27ad4"
+    },
+    {
+      "bytes": 5330,
+      "path": "generated/ws1262/frozen/wd1259_common.py",
+      "sha256": "bb2821a763fb34d3223cab131552373f6978b22a622f690e147068c48f619341"
+    },
+    {
+      "bytes": 6522,
+      "path": "generated/ws1262/frozen/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    }
+  ],
+  "kinds": [
+    "L1249",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W8",
+    "W10",
+    "W12",
+    "W16",
+    "W24",
+    "W32",
+    "C0nd"
+  ],
+  "limits": "Conditional on these two prose books, opening projection, random-subset key priors, fixed readers, optional universal no-double prior. Compatibility is not evidence for a law; rejection is not a universal cipher-family exclusion. No Eye decoder, key fit, readable-output search, or owner-gate credit.",
+  "main": "If pilot passes, independent512 training+2048 calibration per kind/language. Same frozen maxT over52 nonconstant metrics, Bonferroni30; reject iff adjusted p<=.05. Compatible means neither language rejects. Pilot not pooled.",
+  "metrics": [
+    "B21_40",
+    "B2_3",
+    "B4_8",
+    "B9_20",
+    "F_le20",
+    "F_le3",
+    "F_le40",
+    "F_le8",
+    "G1",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G16",
+    "G17",
+    "G18",
+    "G19",
+    "G2",
+    "G20",
+    "G21",
+    "G22",
+    "G23",
+    "G24",
+    "G25",
+    "G26",
+    "G27",
+    "G28",
+    "G29",
+    "G3",
+    "G30",
+    "G31",
+    "G32",
+    "G33",
+    "G34",
+    "G35",
+    "G36",
+    "G37",
+    "G38",
+    "G39",
+    "G4",
+    "G40",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "G9",
+    "H21_40",
+    "H2_3",
+    "H4_8",
+    "H9_20",
+    "chi2"
+  ],
+  "model": "N83/A27 reset deck; emit at banks()=3a, then pull D<-D o U_a. readers() floor helper is NOT the N83 banks() used by encode/decode.",
+  "owned": [
+    "scripts/ws1262_*",
+    "generated/ws1262/",
+    "results/widthspec_1262_20261110/",
+    "notes/WIDTHSPEC_20261110.md",
+    "notes/pending/step1262_IDEAS_ROWS.md",
+    "notes/EYE_FACTS.md"
+  ],
+  "pilot": "10 fresh packets per kind and language. Frozen1248 split-reference maxT with old independent C0nd512 training/4096 calibration; Bonferroni30 (24 main+6 sensitivity placements), ties extreme. Powered only if W4 rejected in>=8/10 in BOTH languages. No pilot metric selection. On failure STOP before Eye placements/main/sensitivity.",
+  "pilot_reference_pins": [
+    {
+      "bytes": 430663,
+      "path": "generated/rs1248/en_C0nd.npz",
+      "sha256": "86d7f795592f1885bbbdcce5998d6eb97c90d2a50a1cd7a30b77003856f0dc37"
+    },
+    {
+      "bytes": 430840,
+      "path": "generated/rs1248/fi_C0nd.npz",
+      "sha256": "5f1955cf09916336de28e0c5639e773acd92290789dfc4fc39b42405269d1329"
+    }
+  ],
+  "public_input": "data/derived/messages.json; committed public ciphertext only; stage1 recount is already-known information",
+  "resolution": "Descriptive neighbour resolution: put each ten-packet group against other group mean/sd and max observed maxT envelope, in both directions. Report counts beyond envelope, >=8/10 in both languages is the descriptive resolution flag. n10 plug-in, not a calibrated test. Also report original1248 per-metric AUC>=.8, MW p<=.05, >=8/10 outside range instrument flags, descriptive only.",
+  "sensitivity": [
+    "Q4",
+    "Q8",
+    "Q16"
+  ],
+  "sensitivity_rule": "If powered, one arm Q4/Q8/Q16, independent256 training+1024 calibration per language. Per key draw step uniform1..82, condition T0 identity row legal, then reject each variable row by same predicate; same maxT and Bonferroni30. Coarse p floor stated.",
+  "source_pins": [
+    {
+      "bytes": 1058204,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "bytes": 691477,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    }
+  ],
+  "start_utc": "2026-11-10T16:18:55+00:00",
+  "workers": 1
+}

@@ -1,0 +1,125 @@
+{
+  "bulk": [
+    {
+      "bytes": 388237,
+      "path": "generated/ws1262/pilot.json",
+      "sha256": "d4378c54dc19c8706a5cc5981672a4d7db1ed94414f43effe50aa2d9eecdff79"
+    },
+    {
+      "bytes": 430663,
+      "path": "generated/ws1262/reference/en_C0nd.npz",
+      "sha256": "86d7f795592f1885bbbdcce5998d6eb97c90d2a50a1cd7a30b77003856f0dc37"
+    },
+    {
+      "bytes": 430840,
+      "path": "generated/ws1262/reference/fi_C0nd.npz",
+      "sha256": "5f1955cf09916336de28e0c5639e773acd92290789dfc4fc39b42405269d1329"
+    }
+  ],
+  "commands": [
+    "~/eyeloop/venv/bin/python -B scripts/ws1262_replay.py --restore-only",
+    "~/eyeloop/venv/bin/python -B scripts/ws1262_run.py prepare",
+    "~/eyeloop/venv/bin/python -B scripts/ws1262_run.py check",
+    "~/eyeloop/venv/bin/python -B scripts/ws1262_run.py pilot",
+    "~/eyeloop/venv/bin/python -B scripts/ws1262_replay.py"
+  ],
+  "dependencies": "Python3.12,numpy,scipy; one numerical thread. Existing public PG1400/PG11940 bytes pinned. Archived1248 C0nd arrays have exact manifest hashes.",
+  "frozen": [
+    {
+      "bytes": 6591,
+      "path": "generated/ws1262/frozen/PROTOCOL1248.json",
+      "sha256": "497c4466423c3f697c2df836684cbead9ed3c099f8305ff665aee7fe9d024cd2"
+    },
+    {
+      "bytes": 4310,
+      "path": "generated/ws1262/frozen/kc1152_models.py",
+      "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+    },
+    {
+      "bytes": 5146,
+      "path": "generated/ws1262/frozen/rd1256_common.py",
+      "sha256": "0a393acb63133540cda3f35673d3420312c72b9d257fd765b04683f996a55ba9"
+    },
+    {
+      "bytes": 1294,
+      "path": "generated/ws1262/frozen/rd1256_puzzle.py",
+      "sha256": "2033220f1dde89b7ffdddf7b750a81bd473a8ec4326793ad488876d6ab70565c"
+    },
+    {
+      "bytes": 10089,
+      "path": "generated/ws1262/frozen/rs1248_common.py",
+      "sha256": "ac7e53ed4d9022881a56760b31aa8ef2a76f698c6e3c7ca99ec8840832e0b372"
+    },
+    {
+      "bytes": 5920,
+      "path": "generated/ws1262/frozen/rs1248_report.py",
+      "sha256": "bab0b5343726e387432a8c0cc69c495d85ec049567c32aa1d46ca723889930ac"
+    },
+    {
+      "bytes": 3062,
+      "path": "generated/ws1262/frozen/tc2_1165_models.py",
+      "sha256": "fb28f4bf20a3b5346cc59236c07854990e0ad7c9f5dd35641678e2319c1b49ff"
+    },
+    {
+      "bytes": 2904,
+      "path": "generated/ws1262/frozen/tw1249_common.py",
+      "sha256": "90f28a5a2114dc1d49993b278e0d346f4aa9662586441b0b55950d7048c27ad4"
+    },
+    {
+      "bytes": 5330,
+      "path": "generated/ws1262/frozen/wd1259_common.py",
+      "sha256": "bb2821a763fb34d3223cab131552373f6978b22a622f690e147068c48f619341"
+    },
+    {
+      "bytes": 6522,
+      "path": "generated/ws1262/frozen/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    }
+  ],
+  "inputs": [
+    {
+      "bytes": 1058204,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "bytes": 691477,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "bytes": 430663,
+      "path": "generated/rs1248/en_C0nd.npz",
+      "sha256": "86d7f795592f1885bbbdcce5998d6eb97c90d2a50a1cd7a30b77003856f0dc37"
+    },
+    {
+      "bytes": 430840,
+      "path": "generated/rs1248/fi_C0nd.npz",
+      "sha256": "5f1955cf09916336de28e0c5639e773acd92290789dfc4fc39b42405269d1329"
+    }
+  ],
+  "own_code": [
+    {
+      "bytes": 7422,
+      "path": "scripts/ws1262_common.py",
+      "sha256": "9d80959ae8600ffdfc33dd8d58c8c82fc0b8ed5ed606ea72ee5324ec1929a403"
+    },
+    {
+      "bytes": 12724,
+      "path": "scripts/ws1262_run.py",
+      "sha256": "4e549677b3fb9f88f08bfb273b57d6840e8f0b9fdcbfc4111d99748a1ba9b46c"
+    },
+    {
+      "bytes": 4409,
+      "path": "scripts/ws1262_replay.py",
+      "sha256": "b1262517b8f8a2c58a6c79faae7cfa8d908dc388f07b4e5e3dde7bec88fa4659"
+    },
+    {
+      "bytes": 11393,
+      "path": "scripts/ws1262_finish.py",
+      "sha256": "66174224967dc6180a6ea66bac08e75592021413ae4b46c8f75d7d95ab1b20c5"
+    }
+  ],
+  "seeds": "1262000000000 + phase_id*1000000000 +100000000*(language==fi)+index; kind-specific key seed adds10000000*(1+kind index); exact code in ws1262_common.py.",
+  "stop": "Power gate failure; no main or sensitivity arrays generated."
+}
