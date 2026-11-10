@@ -26,7 +26,7 @@
       "top5_accuracy": 0.9559692671394799
     }
   },
-  "certified": 1,
+  "certified": 2,
   "null_legal": 0,
   "nulls": 0,
   "plants": 2,
@@ -1785,13 +1785,14 @@
         "query_correct_letters": 26,
         "unknown_letters": 26
       },
-      "certified": false,
-      "conversion_stage": null,
-      "correct": null,
+      "certified": true,
+      "conversion_stage": "round",
+      "correct": 1027,
+      "equivalence_certified_by_exact_reencryption": true,
       "k": 26,
       "seconds": 124.50146279099863,
-      "soft_seconds": null,
-      "status": "CAPPED",
+      "soft_seconds": 120.08068562496919,
+      "status": "SAT",
       "tag": "width4_plant1_FI",
       "type": "plant"
     },
@@ -2387,5 +2388,5 @@
       "type": "shuffle"
     }
   ],
-  "utc": "2026-11-10T14:45:51.149403+00:00"
+  "utc": "2026-11-10T14:46:59.493615+00:00"
 }

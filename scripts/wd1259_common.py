@@ -49,7 +49,12 @@ def launch(tag,p,mode='solve'):
     if got==96:
      rss=(ctypes.c_uint64*2).from_buffer(buf)[1];peak=max(peak,rss)
      if rss>6*1024**3:why='OWN_RSS_6_GIB';break
-    elif child.poll() is None:why='OWN_MEMORY_MONITOR_UNAVAILABLE';break
+    elif child.poll() is None:
+     try:
+      child.wait(timeout=min(.1,max(.001,cap-(time.monotonic()-tick))))
+      if time.monotonic()-tick>cap:why='STRICT_INCLUSIVE_TIME_CAP'
+      break
+     except subprocess.TimeoutExpired:why='OWN_MEMORY_MONITOR_UNAVAILABLE';break
     if time.monotonic()-tick>=cap:why='STRICT_INCLUSIVE_TIME_CAP';break
     if time.monotonic()-last>=30:print('RUNNING',tag,round(time.monotonic()-tick,1),flush=True);last=time.monotonic()
     time.sleep(.25)

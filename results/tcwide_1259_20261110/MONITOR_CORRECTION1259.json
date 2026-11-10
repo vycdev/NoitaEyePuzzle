@@ -1,0 +1,38 @@
+{
+  "changes": [
+    {
+      "elapsed": 124.50146279099863,
+      "original_retained": {
+        "bytes": 405421,
+        "path": "generated/wd1259/outputs/width4_plant1_FI.late_uncredited.json",
+        "sha256": "54f34b159696946ecea7f2d1b797d24f70f701325c2d6cf385ec220200e2abe3"
+      },
+      "output_seconds": 124.3422566660447,
+      "own_child_returncode": 0,
+      "peak_rss_bytes": 131563520,
+      "placeholder": {
+        "bytes": 118,
+        "path": "generated/wd1259/outputs/width4_plant1_FI.monitor_placeholder.json",
+        "sha256": "3c22afc6a7c0c9be3e6ed88d38518e0a65c2e5ada87b398f4e6e881950a97567"
+      },
+      "restored": {
+        "bytes": 405421,
+        "path": "generated/wd1259/outputs/width4_plant1_FI.json",
+        "sha256": "54f34b159696946ecea7f2d1b797d24f70f701325c2d6cf385ec220200e2abe3"
+      },
+      "tag": "width4_plant1_FI"
+    }
+  ],
+  "disclosure": "Policy JSON was written14.6s after automatic initial grading, before root inspected the grade. The successful retained output predated grading by127s; this is an administrative restoration under the unchanged exact-replay success rule, not a new solver proposal.",
+  "no_new_proposal": true,
+  "no_plants_rerun": true,
+  "policy_declaration": {
+    "before_width4_answer_reveal": false,
+    "policy": "Restore only when reason=OWN_MEMORY_MONITOR_UNAVAILABLE, own child returncode=0, recorded parent elapsed<=600, retained output elapsed<=600, observed peak RSS<6GiB, and original retained output exists and has valid JSON. Credit requires unchanged exact replay. No rerun, new proposal, threshold change or answer-based selection.",
+    "reason": "libproc briefly returned unavailable at terminal exit; own waitpid then returned0. Parent mistakenly replaced a timely completed SAT output. This is an accounting race, not a solver cap.",
+    "scope": "Inclusive600second limit, numerical solver and all scientific success rules unchanged. Preserve initial calls/seal/grade and both output versions.",
+    "terminal_fix": "On unavailable libproc status, wait up to100ms for this own child to exit; if it exits, handle its real returncode/output normally. Otherwise keep original strict unavailability cap.",
+    "utc": "2026-11-10T14:46:05.712017+00:00"
+  },
+  "utc": "2026-11-10T14:46:57.895183+00:00"
+}

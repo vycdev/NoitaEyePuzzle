@@ -1,0 +1,8 @@
+{
+  "before_width4_answer_reveal": false,
+  "policy": "Restore only when reason=OWN_MEMORY_MONITOR_UNAVAILABLE, own child returncode=0, recorded parent elapsed<=600, retained output elapsed<=600, observed peak RSS<6GiB, and original retained output exists and has valid JSON. Credit requires unchanged exact replay. No rerun, new proposal, threshold change or answer-based selection.",
+  "reason": "libproc briefly returned unavailable at terminal exit; own waitpid then returned0. Parent mistakenly replaced a timely completed SAT output. This is an accounting race, not a solver cap.",
+  "scope": "Inclusive600second limit, numerical solver and all scientific success rules unchanged. Preserve initial calls/seal/grade and both output versions.",
+  "terminal_fix": "On unavailable libproc status, wait up to100ms for this own child to exit; if it exits, handle its real returncode/output normally. Otherwise keep original strict unavailability cap.",
+  "utc": "2026-11-10T14:46:05.712017+00:00"
+}

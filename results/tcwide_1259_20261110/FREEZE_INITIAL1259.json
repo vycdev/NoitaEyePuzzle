@@ -1,0 +1,96 @@
+{
+  "before_fresh_plants": true,
+  "budget": {
+    "inclusive_seconds": 600,
+    "threads": 1,
+    "workers": 1
+  },
+  "code": [
+    {
+      "bytes": 9995,
+      "path": "scripts/wd1259_campaign.py",
+      "sha256": "45329688f2689ffeeed94846252f5dac6eff8184818edbeafab0a4a47e2ee2c2"
+    },
+    {
+      "bytes": 5130,
+      "path": "scripts/wd1259_common.py",
+      "sha256": "2b64240eca548bfb990dce7d2a9b4d3256b4d0168529512fb583d050bea9731b"
+    },
+    {
+      "bytes": 1989,
+      "path": "scripts/wd1259_complete_checks.py",
+      "sha256": "fd11af7dc651a3fcedde010d181aef2a9a68685060885ec8ba81e16a5f36a73f"
+    },
+    {
+      "bytes": 4857,
+      "path": "scripts/wd1259_controls.py",
+      "sha256": "d9907ddaaee5cde1c526af60f98785474ddac6009f7a9f6f229a2125f18440b2"
+    },
+    {
+      "bytes": 6644,
+      "path": "scripts/wd1259_fold.py",
+      "sha256": "4d53d67cb5ebf4b241326654e06d096f78ef1addd48409dcac0dfc892531d82d"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 1233,
+      "path": "scripts/wd1259_puzzle.py",
+      "sha256": "acb1776ac565fcaef206680b5472da90bc04ae6155ccae42c88a9af2d5ec46e7"
+    },
+    {
+      "bytes": 2334,
+      "path": "scripts/wd1259_replay.py",
+      "sha256": "c21eee9ea411601ff38803f2c02051d50279f7974dba233d279922a74240d70b"
+    },
+    {
+      "bytes": 17906,
+      "path": "scripts/wd1259_sat.py",
+      "sha256": "741b7bd7d0d7d5ba8d377924dd8374a9f07773db178f35d2fed033f37b6ade8d"
+    },
+    {
+      "bytes": 8917,
+      "path": "scripts/wd1259_setup.py",
+      "sha256": "fb2ab0efe6172c76f6361d5feefb2327067a3f902b85e712f031defefea9ec97"
+    },
+    {
+      "bytes": 5125,
+      "path": "scripts/wd1259_soft.py",
+      "sha256": "65dfde131439cae5621fab2ec9c4a87a907079789d4efb681372aa7d71f14e4b"
+    },
+    {
+      "bytes": 10991,
+      "path": "scripts/wd1259_solver.py",
+      "sha256": "5b118f5e0cf6bd128d8cdcd429dba8e562c452bb3c515f52ef5ea86f106d5be6"
+    }
+  ],
+  "cohort": "Largestpassing s;2EN2FI from reserved cohort works; outputs sealed before grading. Report x/4 and null exact replay counts, no Eye authorization.",
+  "converter": {
+    "Murty": 8,
+    "SAT": "Inherited exact engine, exact-s cardinality instead of radius2, conservative bijection fold without narrow support pruning.",
+    "assumptions": 128,
+    "beam": 64,
+    "identity_assumptions": 0,
+    "restriction": "Heuristic row subset constrains assignment only; SAT retains every legal support-s move.",
+    "support_pool": "Above-threshold rows in descending mass, pad with remaining descending mass, keep exactly s; no true support supplied.",
+    "threshold": 0.01,
+    "threshold_measure": "1-diagonal probability (total offdiagonal row mass)"
+  },
+  "ladder": "4,8,16; if16passes24,32 stoppingfirstfailure; if8passes16fails test12; no below8bisection if8fails. Highestpassing>=8 receives fresh4plant2matchednull cohort.",
+  "law": "W(s): independent uniform derangement of uniform s-card subset, conditioned on reader exclusion; T0=id; all26 other letters support s.",
+  "no_eye": true,
+  "procedural_not_OS_blinding": true,
+  "seed_scheme": "1259000100000+s*100+i pilots;1259000200000+s*100+i cohort;1259000300000+s*100+i shuffles",
+  "soft": {
+    "change": "Expected initial moved rows=s instead of4; other smoother and priors unchanged.",
+    "iterations": 240,
+    "seconds": 120,
+    "seed": 1254
+  },
+  "success": "2/2 exact whole-message replay and aggregate planted-path queried moved-row top1>=.90 plants,<=.10 whole-text shuffles.",
+  "synthetic_only": true,
+  "utc": "2026-11-10T14:36:57.185978+00:00"
+}
