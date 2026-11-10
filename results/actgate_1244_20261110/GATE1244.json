@@ -1,0 +1,499 @@
+{
+  "anatomy": [
+    {
+      "beam_pruned": 60002,
+      "case": "gateFI0",
+      "first_partial_wrong": [
+        0,
+        37
+      ],
+      "max_depth": 1027,
+      "nodes": 63641,
+      "partial_assigned": 1027,
+      "partial_correct": 1005,
+      "partial_positions": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "restarts": 1,
+      "status": "SAT"
+    },
+    {
+      "beam_pruned": 13093238,
+      "case": "gateEN0",
+      "first_partial_wrong": [
+        0,
+        23
+      ],
+      "max_depth": 316,
+      "nodes": 3650585,
+      "partial_assigned": 356,
+      "partial_correct": 338,
+      "partial_positions": [
+        37,
+        26,
+        28,
+        41,
+        35,
+        32,
+        32,
+        57,
+        28
+      ],
+      "restarts": 3,
+      "status": "BEAM_EXHAUSTED"
+    },
+    {
+      "beam_pruned": 5657364,
+      "case": "gateFI1",
+      "first_partial_wrong": [
+        0,
+        16
+      ],
+      "max_depth": 338,
+      "nodes": 1750909,
+      "partial_assigned": 338,
+      "partial_correct": 313,
+      "partial_positions": [
+        22,
+        22,
+        22,
+        64,
+        42,
+        21,
+        32,
+        57,
+        56
+      ],
+      "restarts": 3,
+      "status": "CAPPED"
+    },
+    {
+      "beam_pruned": 9015746,
+      "case": "gateEN1",
+      "first_partial_wrong": [
+        0,
+        12
+      ],
+      "max_depth": 275,
+      "nodes": 3312231,
+      "partial_assigned": 285,
+      "partial_correct": 242,
+      "partial_positions": [
+        14,
+        14,
+        14,
+        37,
+        61,
+        24,
+        39,
+        30,
+        42
+      ],
+      "restarts": 3,
+      "status": "BEAM_EXHAUSTED"
+    }
+  ],
+  "elapsed": 6366.327735,
+  "null_SAT_inspection": [],
+  "nulls": 2,
+  "owner_tally": 0,
+  "plants": 4,
+  "readable_nulls": 0,
+  "rows": [
+    {
+      "beam_pruned": 60002,
+      "book": "WS:Rautatie",
+      "bound_card_names": 21,
+      "budget": 2460,
+      "case": "gateFI0",
+      "certificate": "Returned legal key plus full independent1027cell replay witnesses this exact alternative plaintext for the same ciphertext.",
+      "correct": 1005,
+      "differences": [
+        {
+          "body": 0,
+          "planted": 24,
+          "position": 37,
+          "recovered": 25
+        },
+        {
+          "body": 0,
+          "planted": 24,
+          "position": 65,
+          "recovered": 25
+        },
+        {
+          "body": 1,
+          "planted": 24,
+          "position": 37,
+          "recovered": 25
+        },
+        {
+          "body": 1,
+          "planted": 24,
+          "position": 67,
+          "recovered": 25
+        },
+        {
+          "body": 1,
+          "planted": 25,
+          "position": 101,
+          "recovered": 0
+        },
+        {
+          "body": 2,
+          "planted": 24,
+          "position": 42,
+          "recovered": 25
+        },
+        {
+          "body": 2,
+          "planted": 24,
+          "position": 77,
+          "recovered": 25
+        },
+        {
+          "body": 4,
+          "planted": 20,
+          "position": 133,
+          "recovered": 16
+        },
+        {
+          "body": 5,
+          "planted": 23,
+          "position": 51,
+          "recovered": 24
+        },
+        {
+          "body": 5,
+          "planted": 24,
+          "position": 52,
+          "recovered": 25
+        },
+        {
+          "body": 5,
+          "planted": 25,
+          "position": 53,
+          "recovered": 23
+        },
+        {
+          "body": 6,
+          "planted": 24,
+          "position": 66,
+          "recovered": 25
+        },
+        {
+          "body": 7,
+          "planted": 24,
+          "position": 29,
+          "recovered": 25
+        },
+        {
+          "body": 7,
+          "planted": 24,
+          "position": 30,
+          "recovered": 25
+        },
+        {
+          "body": 7,
+          "planted": 24,
+          "position": 55,
+          "recovered": 25
+        },
+        {
+          "body": 7,
+          "planted": 23,
+          "position": 56,
+          "recovered": 24
+        },
+        {
+          "body": 7,
+          "planted": 25,
+          "position": 57,
+          "recovered": 23
+        },
+        {
+          "body": 7,
+          "planted": 24,
+          "position": 69,
+          "recovered": 25
+        },
+        {
+          "body": 8,
+          "planted": 24,
+          "position": 54,
+          "recovered": 25
+        },
+        {
+          "body": 8,
+          "planted": 23,
+          "position": 55,
+          "recovered": 24
+        },
+        {
+          "body": 8,
+          "planted": 25,
+          "position": 56,
+          "recovered": 23
+        },
+        {
+          "body": 8,
+          "planted": 24,
+          "position": 67,
+          "recovered": 25
+        }
+      ],
+      "differences_certified": true,
+      "exact": false,
+      "features": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.5378787878787878,
+        "llr": -0.15554267106462838,
+        "oov_chars": 812,
+        "pair_count": 132,
+        "repeat_trigram_fraction": 0.008130081300813009,
+        "score": -5282.974790257822,
+        "unigram_cost": 1921.0983454849481
+      },
+      "first_wrong": [
+        0,
+        37
+      ],
+      "kind": "plant",
+      "language": "FI",
+      "leaves": 1,
+      "max_depth": 1027,
+      "native_seconds": 90.9957,
+      "nodes": 63641,
+      "over_budget": false,
+      "owner_success": false,
+      "partial_assigned": 1027,
+      "partial_first_wrong": [
+        0,
+        37
+      ],
+      "partial_latent_correct": 1005,
+      "partial_positions": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "peak_RSS_bytes": 126861312,
+      "readable": false,
+      "restarts": 1,
+      "rung": "OT12",
+      "status": "SAT",
+      "strict_Klein": false,
+      "valid": true
+    },
+    {
+      "beam_pruned": 13093238,
+      "book": "PG:75729",
+      "bound_card_names": 25,
+      "budget": 2460,
+      "case": "gateEN0",
+      "correct": 0,
+      "exact": false,
+      "first_wrong": null,
+      "kind": "plant",
+      "language": "EN",
+      "leaves": 0,
+      "max_depth": 316,
+      "native_seconds": 1802.12,
+      "nodes": 3650585,
+      "over_budget": false,
+      "owner_success": false,
+      "partial_assigned": 356,
+      "partial_first_wrong": [
+        0,
+        23
+      ],
+      "partial_latent_correct": 338,
+      "partial_positions": [
+        37,
+        26,
+        28,
+        41,
+        35,
+        32,
+        32,
+        57,
+        28
+      ],
+      "peak_RSS_bytes": 1925578752,
+      "readable": false,
+      "restarts": 3,
+      "rung": "OT12",
+      "status": "BEAM_EXHAUSTED",
+      "strict_Klein": false
+    },
+    {
+      "beam_pruned": 5657364,
+      "book": "WS:Hanna",
+      "bound_card_names": 18,
+      "budget": 2460,
+      "case": "gateFI1",
+      "correct": 0,
+      "exact": false,
+      "first_wrong": null,
+      "kind": "plant",
+      "language": "FI",
+      "leaves": 0,
+      "max_depth": 338,
+      "native_seconds": 2460.11,
+      "nodes": 1750909,
+      "over_budget": true,
+      "owner_success": false,
+      "partial_assigned": 338,
+      "partial_first_wrong": [
+        0,
+        16
+      ],
+      "partial_latent_correct": 313,
+      "partial_positions": [
+        22,
+        22,
+        22,
+        64,
+        42,
+        21,
+        32,
+        57,
+        56
+      ],
+      "peak_RSS_bytes": 1924579328,
+      "readable": false,
+      "restarts": 3,
+      "rung": "OT12",
+      "status": "CAPPED",
+      "strict_Klein": false
+    },
+    {
+      "beam_pruned": 9015746,
+      "book": "PG:75730",
+      "bound_card_names": 22,
+      "budget": 2460,
+      "case": "gateEN1",
+      "correct": 0,
+      "exact": false,
+      "first_wrong": null,
+      "kind": "plant",
+      "language": "EN",
+      "leaves": 0,
+      "max_depth": 275,
+      "native_seconds": 1766.75,
+      "nodes": 3312231,
+      "over_budget": false,
+      "owner_success": false,
+      "partial_assigned": 285,
+      "partial_first_wrong": [
+        0,
+        12
+      ],
+      "partial_latent_correct": 242,
+      "partial_positions": [
+        14,
+        14,
+        14,
+        37,
+        61,
+        24,
+        39,
+        30,
+        42
+      ],
+      "peak_RSS_bytes": 1925611520,
+      "readable": false,
+      "restarts": 3,
+      "rung": "OT12",
+      "status": "BEAM_EXHAUSTED",
+      "strict_Klein": false
+    },
+    {
+      "beam_pruned": 241774,
+      "book": "WS:Rautatie",
+      "bound_card_names": 21,
+      "budget": 2460,
+      "case": "nullFI",
+      "correct": 0,
+      "exact": false,
+      "first_wrong": null,
+      "kind": "null",
+      "language": "FI",
+      "leaves": 0,
+      "max_depth": 434,
+      "native_seconds": 410.678,
+      "nodes": 523343,
+      "over_budget": false,
+      "owner_success": false,
+      "partial_positions": [
+        38,
+        24,
+        25,
+        68,
+        31,
+        19,
+        45,
+        93,
+        91
+      ],
+      "peak_RSS_bytes": 1447362560,
+      "readable": false,
+      "restarts": 3,
+      "rung": "OT12",
+      "status": "BEAM_EXHAUSTED",
+      "strict_Klein": false
+    },
+    {
+      "beam_pruned": 13090785,
+      "book": "PG:75729",
+      "bound_card_names": 25,
+      "budget": 2460,
+      "case": "nullEN",
+      "correct": 0,
+      "exact": false,
+      "first_wrong": null,
+      "kind": "null",
+      "language": "EN",
+      "leaves": 0,
+      "max_depth": 316,
+      "native_seconds": 1729.11,
+      "nodes": 3650585,
+      "over_budget": false,
+      "owner_success": false,
+      "partial_positions": [
+        37,
+        26,
+        28,
+        41,
+        35,
+        32,
+        32,
+        57,
+        28
+      ],
+      "peak_RSS_bytes": 1925578752,
+      "readable": false,
+      "restarts": 3,
+      "rung": "OT12",
+      "status": "BEAM_EXHAUSTED",
+      "strict_Klein": false
+    }
+  ],
+  "strict_tally": 0,
+  "utc": "2026-11-10T07:41:46.327699+00:00",
+  "verdict": "GATE_FAIL"
+}
