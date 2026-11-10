@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-10T07:56:01.589385+00:00",
+  "source_law": "Uintersection subset of D and S3; both arms true. This is development-only and does not assert U matches Eye. U is separately excluded on Eye by an exact involution certificate.",
+  "plant_law": "D with S3copies additionally retained as conditional paired prior",
+  "seeds": [
+    1246003000000,
+    1246003000001
+  ],
+  "languages": [
+    "EN",
+    "FI"
+  ],
+  "rung": "L20",
+  "cap": 600,
+  "engine": "chrono",
+  "arms": [
+    "D",
+    "S3"
+  ],
+  "pilot_rule": "Continue iff either paired status differs, consistent deepest depth differs by>=1, or firstselectedleaf times differ by>=20%and>=0.1seconds. Use selected-leaf time, not total600s maximization time. Otherwise UNPOWERED_TIES.",
+  "model": {
+    "path": "results/extraties_1246_20261110/TIELAWS1246.json",
+    "bytes": 39005,
+    "sha256": "63681e8a1ba39cd024d1b5d6fb41f7ef52765ee73101fd74f4062771b6319433"
+  },
+  "engine_pin": {
+    "path": "results/extraties_1246_20261110/ENGINES1246.json",
+    "bytes": 1593,
+    "sha256": "c50554da38d5e554d7f07be900fb1ec512cc4468aad4e2d191bba23dbc61cc47"
+  },
+  "controls": {
+    "path": "results/extraties_1246_20261110/NATIVE_CONTROLS1246.json",
+    "bytes": 63019,
+    "sha256": "1b0f7713dbd5a71e8679b993995d4fb7e7bfa2d04c48c74b0e16af0c130e3877"
+  },
+  "code": {
+    "path": "scripts/xt1246_campaign.py",
+    "bytes": 9852,
+    "sha256": "6a2dcbf10a46a7e2d913f7e776ad385cc2e08190613bd1e5393031260ec18965"
+  }
+}
