@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1249 -->
 ## Daily summary — November 10, 2026, step 1249
 
-We are measuring how many missing letter moves the card solver can recover when the full practice text is supplied.
-We reserved two new English stories and two new Finnish stories before making any practice puzzles.
-The comparison will hide the same fixed mix of common and rare letter moves at each level.
-A second solver will be designed only after the first failures show where the search stalls.
-No real Eye message will be fitted or decoded in this experiment.
+With all practice text and card names given, the older program found valid moves with 8 letter moves missing, while the new program did not finish any tested level within its budget.
+These practice results do not reduce the amount of text needed for the full puzzle.
+The diagnosis separates unused letter moves that have many valid choices from interacting moves that make the search expensive.
+Every accepted practice key reproduces all nine messages exactly, and all recovery-cohort outputs were sealed before grading.
+No readable Eye text appeared because no real Eye message was read or fitted.
 <!-- END_DAILY_STEP1249 -->
 
 <!-- BEGIN_DAILY_STEP1245 -->
@@ -27980,3 +27980,64 @@ The 83 glyphs force total generator rank at least56 and a full move touching at 
 |EF1247-C0|1|Exact-coordinate natural-prose controls identify a new rule.|UNCLEAR:360 pilot/800 main packets;5/70 nominal central95 outliers,0 Holm-significant. S3 component69 versus[22,66], p=.01990.|
 |EF1247-POWER|1|Partial cycle shape distinguishes affine/involution moves.|UNPOWERED: zero primary nontrivial cycles; independent-map affine power3.36%/2.59%, needs 176–204 small maps or4 maps of 65 arrows. Involutions unresolved.|
 |EF1247-REPLAY|1|Final adapters preserve exact sources and public invariants.|24 control rows,12 conjugation checks and 128/182 independent raw squares agree; source ranks 378/404. Earlier verse/419-tie controls retained as diagnostics.|
+
+
+<!-- FOLDED1249 notes/pending/step1246_IDEAS_ROWS.md a408ce1855840732381f2214e24ad39dea11e9d9f1a5b6f8aae181e9ea578923 -->
+# Step 1246 — EXTRATIES, lane 2
+
+No readable Eye text appeared, and the exact overlapping-copy check rejects S3, D and U on the Eye under the frozen 1233 mechanism. The source-corrected pilot has a measurable mixed effect, and the fresh synthetic tail gives OT12 baseline owner1/4 strict1/4 nulls0/2, lookahead owner1/4 strict1/4 nulls0/2; R baseline owner0/4 strict0/4 nulls0/2, lookahead owner0/4 strict0/4 nulls0/2, with no held-back gate or fitted Eye run.
+
+| Tier 1 / idea | Prediction and test | Result and scope |
+|---|---|---|
+| 1246 tie laws | Freeze S3 (378), D (404), U (490); literal-copy plants and known keys. | All three generic laws pass 28/28 round trips and four faults; both native engines repeat 28/28 plus four faults per law. D adds 112 and releases 86 S3 obligations. Engineering only. |
+| 1246 contrast | Eight rebuilt parents and eight shuffles preserve every D/U/S3 relation, histograms and no doubles, changing at least 30 cells. | Historical roots accept Eye and all 16 controls under every law: NO_CONTRAST. An exact involution check rejects U on Eye and all controls; their offending cells are inherited, so this is INVERSE, not contrast. |
+| 1246 U proof | S3 (7,33)/(8,32), length 33, plus new D (7,65)/(8,63), length 27, force source cells 7:64–66 equal. | Every action squares to identity, forcing ciphertext 64=66 under any naming; Eye glyphs 73≠21. This excludes that conjunction only, not D or S3 alone or non-involutive families. |
+| 1246 overlap closure | Original S3 (6,67)/(7,70), length 34, and (6,81)/(7,84), length 26, force a 40-letter copied union in all three laws; same-word emissions require one glyph bijection. | Late frozen Stage2 structural replay: 28/28 positive controls and four faults per law pass; Eye plus all 16 matched controls reject for S3/D/U. Cipher glyph 67 at (6,78)/(6,101) would map to 73/14 at (7,81)/(7,104). INVERSE of the joint copy/encoder contracts, not a general cipher exclusion or SIGNAL. No key or language fit. |
+| 1246 source correction | Check provider aliases against exact committed reservations. | Old /etext/ aliases expose four reserved Finnish works. Their fresh-book credit is withdrawn, original bytes preserved, and four unreserved prose works are reserved before new recovery plants. Original interrupted tail has zero gate credit. |
+| 1246 fresh pilot | Two paired intersection plants, D versus S3 ties, L20, 600 seconds, fixed bilingual score; seal then reveal. | POWER_MEASURABLE; exact counts and timing in FRESH_PILOT1246. The original 75-minute clock remains binding; unrun ladder calls are not 0/4 failures or exclusions. |
+| 1246 one-change tail | Exact two-output lookahead versus unchanged chronological decoder, D ties, fresh source books/seeds and matched nulls; seal then reveal. | OT12 baseline owner1/4 strict1/4 nulls0/2, lookahead owner1/4 strict1/4 nulls0/2; R baseline owner0/4 strict0/4 nulls0/2, lookahead owner0/4 strict0/4 nulls0/2. No gate or fitted Eye call; capped searches are UNKNOWN for exclusion. [Report](EXTRATIES_20261110.md). |
+
+NEXT: Rebuild a jointly consistent repeat-copy source contract before another key-recovery campaign on this model.
+
+
+<!-- FOLDED1249 notes/pending/step1248_IDEAS_ROWS.md b64db5b9bd67e1198da2f2c47fc8bb5ae526ed0b9ee6bf29b2655aa1c5e5e89d -->
+The return spectrum adds no hard stay-away rule: matched no-double random moves survive, and even ordinary random letter moves produce zero doubles in235/4096 English and371/4096 Finnish packets. Exact insertion rules and several narrow move priors fail; the copy-triangle controls favor investigating a one/two-letter relaxation of copy10 without fitting an Eye key or running a decoder.
+
+|Step / Tier|Hypothesis and expected observation|Test and controls|Result|Numerical line / evidence|
+|---|---|---|---|---|
+|1248 /1 /return identity|Within-body glyph equality is exactly a move-product reader return, independent of a copy premise.|30 known-key texts, pre/post emission and independent physical replay.|PROVED within fixed-reader convention; no recovery credit.|334800 indicators,0 mismatches; [law](RETSPEC_20261110.md).|
+|1248 /1 /C0 versus no doubles|No adjacent equal glyph need not imply a universally bank-avoiding key when repeated bigrams reuse constraints.|4096 calibration packets per language, natural prose, exact openings; exact finite-key count formula.|NOTHING for rejecting C0; all-pair no-double is an optional stronger prior.|C0 zero235/4096 EN,371/4096 FI; `(56/83)^27=.0000243203`,15.3275 nominal bits.|
+|1248 /1 /return spectrum|Extra gap/frequency/first-return effects survive correction against C0nd if a new move rule is needed.|240 pilot,110592 main packets;53 metrics, split-reference maxT+Bonferroni24.|NOTHING beyond no doubles; no new general move restriction.|C0nd adjusted p1/.790823; G2/3/4=5/9/24; chi2108.5599; bands14/70/119/191.|
+|1248 /1 /insertion rules|Bottom insertion forbids gaps1–4; depth40 insertion cannot expose83 labels with readers3a.|Hard physical-card implications plus8192 calibration packets per kind.|EXCLUDED for those exact N83/A27 insertion rules; no broader fixed-destination exclusion.|G2=5,G3=9,G4=24; depth40 max79 versus83 observed. Fixed-destination0,1,0→0,3,0 counterexamples pass.|
+|1248 /1 /small-move priors|Uniform small moves predict a different return spectrum at Eye length.|12 kinds,512 training+4096 calibration per language; correction paid.|SOURCE/KEY-PRIOR REJECTIONS only; no TC/K0 family UNSAT or cipher SIGNAL.|Support5 F<=40=320 versus516–641/554–692,p=.005858; rotation+2swaps G4=24 versus0–7/0–6,p=.041006/.017574; +1swap FI only.|
+|1248 /1 /power limits|Similar cyclic/fixed-destination laws may lack single-packet separation.|Ten original pilot packets per kind/language placed against independent C0nd envelope.|UNPOWERED for subtle comparisons; survival is not rule identification.|Rotation3–7/10; cyclic/fixed-destination mostly0–1/10. Support10,cyclic,random fixed destinations not rejected.|
+|1248 /1 /triangle one/two-letter changes|A targeted source edit can explain the conflicting8/10/14 chart without dropping all copies.|700 C0nd encodings,100 paired source/key draws, whole-window then focused core edits.|UNCLEAR on Eye plaintext; core10 is the only independent release among these three if other17 remain literal.|Other17 imply cores8/14;10 releases7 core/11 whole ties, minimum1 physical letter. Focused1/2 edits give39/37 of100 colliding charts, Eye-sized30 in6/7.|
+|1248 /1 /validation and preservation|Stored vectors, physical encoder and independent counters agree.|48 full-size seed replays,49296 characters; complete tiny row census.|PASS; no Eye fit/decoder/gate, no private/protected1245/1246 data, shared ledgers/maps untouched.|34404 tiny permutations; integer counters exact; max glyph-renaming float error9.1e-13. Repairs disclosed; [receipts](../results/retspec_1248_20261110/).|
+
+NEXT: Build copy10 one/two-letter transport relaxations on fresh C0nd prose plants while keeping copies8/14 literal.
+
+
+<!-- FOLDED1249 notes/pending/step1251_IDEAS_ROWS.md e2aea816a8e9cd95c47d67b1a9892bd4994098f4e5846a26fad2466af5cbff58 -->
+The full repeat census finds eight new incompatible S3 window pairs beyond the two already known; its unique minimum whole-window release removes six of the18 claims. The expanded29-window union needs13 releases, while individually plausible one-offset near-copy fixes still contradict each other when combined, so the solver hand-off supplies conditional flags rather than a claimed repaired plaintext.
+
+| Tier | Idea | Verdict | Evidence and scope |
+|---|---|---|---|
+|1|OVERLAP1251: full literal-copy consistency census under fixed per-letter permutation updates|HARD CONDITIONAL CONTRADICTION; no new cipher SIGNAL|S3:10 incompatible pairs,58 minimal conflicts, unique minimum release{9,10,11,12,14,15}; expanded D/U:21 pairs,489 minimal conflicts, unique13-window release. Every individual window survives; source openings suffice, nonopening masks add no obstruction. Exact MARCO plus independent single-worker CP-SAT; complete clauses and witnesses in results/overlap_1251_20261110/.|
+|1|OVERLAP1251: edit detection and localisation pilot|CONTROLLED MEASUREMENT; finite synthetic prior|60 literal EN/FI K0 right-action plants,0 false contradictions,61,620 independent physical characters;96 native/Python checks.200 paired pilot packets: S3 singles39/40,doubles40/40; U singles35/40,doubles38/40. U outside-overlap singles fail EN8/10 power rule; descriptive.16 preserved-window parents/shuffles inherit every contradiction and give no Eye contrast.40 additional raw suffix shuffles all reject, but their unselected window patterns make this chance baseline descriptive.|
+|1|OVERLAP1251: rebuilt solver copy flags and punctured-copy options|NECESSARY-ONLY HAND-OFF; joint near-copy repair rejected|Unique maximum literal backbones12 S3/12 D/16 U. Each released flag has one separately feasible source-equality puncture, but their conjunction still gives76/984/976 colliding rows. Keep flag clauses and conditional domains; do not install all point releases as a repaired source. Core10's old local independence is reproduced, not promoted to full-contract sufficiency. See notes/OVERLAP_20261110.md and notes/EYE_FACTS.md.|
+
+NEXT: Build a coherent multi-edit S3 source contract satisfying the new copy clauses, and validate it on fresh TC/K0 prose before solver use.
+
+
+<!-- BEGIN_TCWALL1249 -->
+### TCWALL — step1249
+
+|Tier1 idea|Test|Result and scope|
+|---|---|---|
+|Known-move wall in folded1245|Fresh bilingual nested k=1,2,4,8,16 pilots; full4+2cohorts at frontier and next level.|UNCLEAR for family exclusion; k*=8 among completed full cohorts. [Report](TCWALL_20261110.md).|
+|Persistent-array chronological deck solver|All observations constrain explicit time states; fresh controls then same ladder.|UNCLEAR; k*=not established; controls PASS. No gate or Eye permission.|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---:|---|---|---|---|
+|2026-11-10|1249|folded1245 / array deck|TC/K0 component, k*=8 / none established; names supplied|Whole text supplied (98–136/body; 1,027 total); full-family minimum remains unestablished|300s pilot; 600s full call, 2 workers|
+<!-- END_TCWALL1249 -->

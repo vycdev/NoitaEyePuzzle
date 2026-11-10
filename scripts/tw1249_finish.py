@@ -66,7 +66,7 @@ def main():
  next_task='Test a frozen space-move ablation at k=16 with the 1245 solver on fresh bilingual cohorts.' if new['kstar']<16 else 'Test the next unpowered TC/K0 rung on fresh bilingual plants using the frozen strongest solver.'
  profile=read(R/'TIMING_PROFILE1249.json');totals=collections.Counter()
  for row in profile['rows']:totals.update(row['seconds_by_phase'])
- measured=sum(row['seconds'] for row in profile['rows']);timing_text=', '.join(f'{k}: {100*v/measured:.1f}%' for k,v in totals.items());witness=read(R/'SYMBOLIC_WITNESS1249.json')
+ measured=sum(row['seconds'] for row in profile['rows']);totals['other/model-copy/serialization']=measured-sum(totals.values());timing_text=', '.join(f'{k}: {100*v/measured:.1f}%' for k,v in totals.items());witness=read(R/'SYMBOLIC_WITNESS1249.json')
  new_rows=[]
  for gp in sorted(R.glob('GRADE_new_k*_*.json')):
   gr=read(gp)
