@@ -23,7 +23,11 @@ def run(name):
  clock('run_'+name);cohort=read(R/('INPUTS_'+name+'1245.json'));fr=read(R/('FREEZE_'+name+'1245.json'));solver=G/'frozen'/name/'tc1245_sat.py';rows=[]
  for f in fr['code']:assert pin(ROOT/f['path'])==f
  for start in range(0,len(cohort['cases']),2):
-  clock('wave_'+name+'_'+str(start));assert (dt.datetime.now(dt.timezone.utc)+dt.timedelta(seconds=630))<DEADLINE-dt.timedelta(minutes=25),'FULL_CASE_MUST_FIT_RESEARCH_BUDGET';jobs=[]
+  clock('wave_'+name+'_'+str(start));jobs=[]
+  if (dt.datetime.now(dt.timezone.utc)+dt.timedelta(seconds=630))>=DEADLINE-dt.timedelta(minutes=25):
+   for case in cohort['cases'][start:]:
+    op=G/'outputs'/(case['tag']+'.json');assert not op.exists();out=dict(utc=utc(),status='UNRUN',reason='FULL_600S_CASE_CANNOT_FIT_RESEARCH_RESERVE',complete=False,keys=[],seconds=0,progress=dict(rounds=0,seconds=0));write(op,out);row=dict(tag=case['tag'],type=case['type'],status='UNRUN',reason=out['reason'],keys=0,seconds=0,output=pin(op),progress=out['progress']);rows.append(row);dump('CALL_'+case['tag'],row)
+   break
   for case in cohort['cases'][start:start+2]:
    ip=ROOT/case['input']['path'];assert pin(ip)==case['input'];op=G/'outputs'/(case['tag']+'.json');assert not op.exists();log=G/'outputs'/(case['tag']+'.log');fd=log.open('w');env=os.environ.copy();env['TC1245_ROOT']=str(ROOT);tick=time.monotonic();env['TC1245_CASE_STARTED_MONO']=str(tick);child=subprocess.Popen([PY,'-B',str(solver),str(ip),str(op)],stdout=fd,stderr=subprocess.STDOUT,env=env);event('CHILDREN1245',dict(tag=case['tag'],event='launch',pid=child.pid,cap=600));jobs.append((case,child,tick,fd,op,log))
   write(G/'active_children.json',[dict(tag=c['tag'],pid=p.pid) for c,p,t,fd,op,log in jobs])
@@ -59,13 +63,14 @@ def grade(name):
  for case,row in zip(cohort['cases'],seal['rows']):
   assert pin(ROOT/row['output']['path'])==row['output'];out=read(ROOT/row['output']['path']);p=read(ROOT/case['input']['path']);record=dict(tag=case['tag'],type=case['type'],status=out['status'],keys=len(out['keys']),owner=False,strict=False,exact=False,returned_readable_text=False)
   for k in out['keys']:verify(p,k)
-  if case['type']=='plant':
+  if out['status']=='UNRUN':record['unrun']=True;record['answer_not_opened']=True
+  elif case['type']=='plant':
    assert pin(ROOT/case['answer']['path'])==case['answer'];a=read(ROOT/case['answer']['path'])
    if out['keys']:
     k=out['keys'][0];count=sum(x==y for row,z in zip(k['plaintext'],a['plaintext']) for x,y in zip(row,z));record.update(correct=count,total=1027,accuracy=count/1027,owner=count>=math.ceil(.98*1027),strict=count==1027,exact=count==1027,residual_equivalence_certified=True,certificate='Both legal keys re-encrypt their own plaintext to exactly the same nine-body ciphertext. Every residual is therefore in the stated ciphertext-equivalence class.')
   else:record['returned_readable_text']=bool(out['keys']);record['null_conservative_key_failure']=bool(out['keys'])
   rows.append(record)
- plants=[r for r in rows if r['type']=='plant'];nulls=[r for r in rows if r['type']=='null'];owner=sum(r['owner'] for r in plants);strict=sum(r['strict'] for r in plants);badnull=sum(r['returned_readable_text'] for r in nulls);powered=len(plants)==4 and len(nulls)==(4 if cohort.get('gate') else 2) and owner>=3 and badnull==0;d=dict(utc=utc(),name=name,pilot=cohort['pilot'],rung=cohort['cases'][0]['rung'],skeleton=cohort['cases'][0]['skeleton'],gate=cohort.get('gate',False),plants=len(plants),nulls=len(nulls),owner=owner,strict=strict,null_readable=badnull,POWERED=powered,rows=rows);dump('GRADE_'+name+'1245',d);print(json.dumps({k:v for k,v in d.items() if k!='rows'}),flush=True);return d
+ plants=[r for r in rows if r['type']=='plant'];nulls=[r for r in rows if r['type']=='null'];owner=sum(r['owner'] for r in plants);strict=sum(r['strict'] for r in plants);badnull=sum(r['returned_readable_text'] for r in nulls);unrun=sum(r.get('unrun',False) for r in rows);powered=len(plants)==4 and len(nulls)==(4 if cohort.get('gate') else 2) and owner>=3 and badnull==0 and not any(r.get('unrun') for r in nulls);d=dict(utc=utc(),name=name,pilot=cohort['pilot'],rung=cohort['cases'][0]['rung'],skeleton=cohort['cases'][0]['skeleton'],gate=cohort.get('gate',False),plants=len(plants),nulls=len(nulls),owner=owner,strict=strict,null_readable=badnull,unrun=unrun,POWERED=powered,rows=rows);dump('GRADE_'+name+'1245',d);print(json.dumps({k:v for k,v in d.items() if k!='rows'}),flush=True);return d
 def pilot_freeze():
  clock('stage3_pilot_freeze');assert read(R/'CONTROLS1245.json')['status']=='PASS'
  for kind in ('S3','DISCOVERY'):

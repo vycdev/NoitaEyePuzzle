@@ -2,7 +2,8 @@
 from tc1245_common import *
 def update(phase='progress',ledger=True):
  clock('report_'+phase,metadata=True);roots=read(R/'DISCOVERY_ROOT1245.json');grades=[read(p) for p in sorted(R.glob('GRADE_*1245.json'))];block='<!-- BEGIN_OUTCOMES1245 -->\n## Current outcomes\n\n|Cohort / rung|Owner / plants|Strict / plants|Nulls with a legal key|Powered|\n|---|---:|---:|---:|---|\n'
- for g in grades:block+=f"|{g['name']}|{g['owner']}/{g['plants']}|{g['strict']}/{g['plants']}|{g['null_readable']}/{g['nulls']}|{g['POWERED']}|\n"
+ for g in grades:
+  label=g['name']+(f" ({g['unrun']} unrun)" if g.get('unrun') else '');block+=f"|{label}|{g['owner']}/{g['plants']}|{g['strict']}/{g['plants']}|{g['null_readable']}/{g['nulls']}|{g['POWERED']}|\n"
  block+='\nA pilot has two plants and no nulls and therefore cannot power a rung by itself. A legal null key is conservatively counted as a null failure; absent outputs produce no readable selection. T,L100,L49andOT12remain unattempted where the explicitly requested Kpilot stop applies. No recovery gate or fitted Eye call has run. L* is not established unless a complete fresh4+2cohort reaches the threshold.\n\n'
  block+='Discovery root summary: '+', '.join(f"{r['label']}: literal {r['literal_status']}, "+(f"minimum{r['minimum']}" if r['status']=='OPTIMAL' else f"capped lower{r['lower']}") for r in roots['rows'])+'.\n\nCheckpoint: '+phase+'.\n<!-- END_OUTCOMES1245 -->'
  p=ROOT/'notes/TCACT_20261110.md';s=p.read_text()
@@ -35,13 +36,14 @@ def reproduce():
   pi=0
   for case in d['cases']:
    if case['type']=='null':continue
-   lang=('EN','FI')[pi] if d['pilot'] else ('EN','EN','FI','FI')[pi];pi+=1;a0=case['answer'];p,a=plant(lang,case['seed'],role=d.get('role','development'),kind=case['skeleton'])
+   pi=int(re.search(r'_plant(\d+)$',case['tag'])[1]);lang=('EN','FI')[pi] if d['pilot'] else ('EN','EN','FI','FI')[pi];a0=case['answer'];p,a=plant(lang,case['seed'],role=d.get('role','development'),kind=case['skeleton'])
    # Language is stored in the sealed answer metadata only after grading;
    # regeneration never opens answer files. Infer the balanced frozen schedule.
    p['crib']=crib(a['plaintext'],case['rung'],case['skeleton'])
    if case['rung']=='K':p['fixed_q']=a['q']
    p.update(fr['options']);p['engine']=d.get('engine','matrix');p['cap']=600
-   raw=(json.dumps(a,indent=2,sort_keys=True,ensure_ascii=False)+'\n').encode();assert sha(raw)==a0['sha256'],('ANSWER_REGEN',case['tag']);actual=read(ROOT/case['input']['path']);assert p==actual,('INPUT_REGEN',case['tag']);parents.append((p,a));rows.append(dict(tag=case['tag'],input_equal=True,answer_hash_equal=True))
+   raw=(json.dumps(a,indent=2,sort_keys=True,ensure_ascii=False)+'\n').encode();assert sha(raw)==a0['sha256'],('ANSWER_REGEN',case['tag']);actual=read(ROOT/case['input']['path']);assert p==actual,('INPUT_REGEN',case['tag']);parents.append((pi,p,a));rows.append(dict(tag=case['tag'],input_equal=True,answer_hash_equal=True))
+  parents={i:(p,a) for i,p,a in parents}
   for j,case in enumerate(c for c in d['cases'] if c['type']=='null'):
    idx=(0,1,2,3)[j] if d.get('gate') else (0,2)[j];p,a=parents[idx];p,cert=matched_null(p,parents[0][1]['seed']+500+j,case['skeleton']);assert p==read(ROOT/case['input']['path']);rows.append(dict(tag=case['tag'],input_equal=True))
  dump('INPUT_REPRODUCTION1245',dict(utc=utc(),status='PASS',cases=len(rows),rows=rows,answer_file_reads=0))

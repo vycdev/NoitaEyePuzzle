@@ -1,21 +1,21 @@
 """Complete conditional ladder/R gate/actual route, guarded before raw fitting."""
 from tc1245_campaign import *
 from tc1245_report import update
-def fits(cases):
- clock('conditional_admission');need=math.ceil(cases/2)*600+60;left=(DEADLINE-dt.timedelta(minutes=25)-dt.datetime.now(dt.timezone.utc)).total_seconds();return left>=need,dict(required_seconds=need,remaining_research_seconds=left)
+def fits(cases,partial=False):
+ clock('conditional_admission');need=630 if partial else math.ceil(cases/2)*600+60;left=(DEADLINE-dt.timedelta(minutes=25)-dt.datetime.now(dt.timezone.utc)).total_seconds();return left>=need,dict(required_seconds=need,full_panel_maximum_seconds=math.ceil(cases/2)*600+60,remaining_research_seconds=left)
 def continue_from(parent):
  g=read(R/('GRADE_'+parent+'1245.json'));assert g['POWERED'] and not g['pilot'];inputs=read(R/('INPUTS_'+parent+'1245.json'));kind=inputs['cases'][0]['skeleton'];seed=inputs['cases'][0]['seed'];engine=inputs.get('engine','matrix');opts=read(R/('FREEZE_'+parent+'1245.json'))['options'];previous=parent;eligible=None
  for i,rung in enumerate(('T','L100','L49','OT12')):
-  ok,budget=fits(6)
+  ok,budget=fits(6,partial=True)
   if not ok:dump('CONDITIONAL_TIME_STOP1245',dict(utc=utc(),next_rung=rung,**budget));break
-  name=parent+'_'+rung;snapshot(name,opts,'Unchanged powered solver; next information rung '+rung,base=previous);checkpoint('Stage3 freeze '+name);prepare(name,kind,rung,False,seed+100+10*i,engine);run(name);gg=grade(name);update(name);checkpoint('Stage3 sealed '+name,True)
+  name=parent+'_'+rung;snapshot(name,opts,'Unchanged powered solver; next information rung '+rung+'. Matched nulls first; only full600s cases admitted; remaining cases explicitly UNRUN at the research cutoff.',base=previous);checkpoint('Stage3 freeze '+name);prepare(name,kind,rung,False,seed+100+10*i,engine);ip=R/('INPUTS_'+name+'1245.json');data=read(ip);data['cases']=sorted(data['cases'],key=lambda c:(c['type']!='null',c['tag']));write(ip,data);run(name);gg=grade(name);update(name);checkpoint('Stage3 sealed '+name,True)
   if not gg['POWERED']:break
   previous=name
   if rung in ('L49','OT12'):eligible=name
  if eligible:return gate_R(eligible)
  return None
 def gate_R(parent):
- g=read(R/('GRADE_'+parent+'1245.json'));assert g['POWERED'] and g.get('rung') in ('L49','OT12','R');ok,budget=fits(8)
+ g=read(R/('GRADE_'+parent+'1245.json'));assert g['POWERED'] and g.get('rung') in ('L49','OT12','R');ok,budget=fits(8,partial=True)
  if not ok:dump('GATE_NOT_RUN_TIME1245',dict(utc=utc(),parent=parent,**budget));return None
  source=read(R/('INPUTS_'+parent+'1245.json'));kind=source['cases'][0]['skeleton'];engine=source.get('engine','matrix');opts=read(R/('FREEZE_'+parent+'1245.json'))['options'];slot=len(list(R.glob('GATE_PLAN_*1245.json')));name='gate_R_'+parent;seed=1245004000000+1000*slot
  snapshot(name,opts,'Held-back4+4 gate uses R, the exact information framing of the permitted actual R route.',base=parent);dump('GATE_PLAN_'+name+'1245',dict(utc=utc(),parent=parent,rung='R',seed_base=seed,kind=kind,engine=engine,source_role='gate',plants=4,nulls=4,actual_route='R, no supplied letters or naming; BANK menu not selected.',success='>=3/4 owner, every returned key legal/exact replay, all four matched nulls without a legal readable key; conservatively any null key fails.'));checkpoint('Stage4 freeze '+name);prepare(name,kind,'R',False,seed,engine,role='gate',gate=True);run(name);gg=grade(name);update(name);checkpoint('Stage4 sealed '+name,True)

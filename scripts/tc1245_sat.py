@@ -16,6 +16,7 @@ class MatrixWords:
  def __init__(self,p,output):
   self.p=p;self.output=Path(output);self.start=float(os.environ.get('TC1245_CASE_STARTED_MONO',time.monotonic()));self.cap=p['cap'];self.n=p.get('n',83);self.a=p.get('a',27);self.rs=banks(self.n,self.a);self.ids=IDPool();self.s=Solver(name=p.get('sat_solver','cadical195'));self.true=self.ids.id();self.s.add_clause([self.true]);self.nc=1;self.last=0;self.rounds=0;self.cuts=0;self.expansions=0;self.products=0;self.keys=[];self.complete=False;self.gates=[];self.terms=[];self.term_keys={};self.consts={};self.active_obs=set();self.nodes={};self.action=[];self.q=[];self.x=[];self.cells=[];self.progress_data={};self.timer=None
   self.search_cap=self.cap-min(15,self.cap*.025);self.search_stopped=None
+  self.default_clauses=0
  def elapsed(self):return time.monotonic()-self.start
  def checktime(self):
   if self.elapsed()-self.last>3:self.progress('working')
@@ -23,7 +24,7 @@ class MatrixWords:
   if resource.getrusage(resource.RUSAGE_SELF).ru_maxrss>4*1024**3:raise Cap('OWN_RSS_4_GIB')
  def progress(self,phase):
   self.progress_data=dict(phase=phase,seconds=self.elapsed(),rounds=self.rounds,clauses=self.nc,variables=self.ids.top,word_equations=self.products,function_gates=len(self.gates),function_rows=self.expansions,path_conflict_clauses=self.cuts,solver=self.s.accum_stats(),peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,workers=1)
-  self.progress_data.update(group_permutations=len(getattr(self,'group_words',{})),fold=getattr(self,'fold_stats',None))
+  self.progress_data.update(group_permutations=len(getattr(self,'group_words',{})),fold=getattr(self,'fold_stats',None),default_transition_clauses=self.default_clauses)
   write(str(self.output)+'.progress.json',self.progress_data);self.last=self.elapsed()
  def clause(self,*lits):
   if self.true in lits:return
@@ -153,7 +154,7 @@ class MatrixWords:
      for p,image in enumerate(self.literal_T[label]):out[(image+1)%self.n]=xv[p]
      self.equal(out,yv)
     elif self.true in xv:self.equal(self.shift(self.action[label][xv.index(self.true)]),yv)
-    else:self.gates.append(dict(letter=('c',label),x=x,y=y,rows=set()))
+    else:self.newgate(('c',label),x,y)
    u=v
   self.equal(self.terms[self.fold_term(u)],self.q[self.ct[b][t]])
  def val(self,v,model):
@@ -185,7 +186,7 @@ class MatrixWords:
    for p,v in enumerate(self.literal_T[l[1]]):out[(v+1)%self.n]=xv[p]
    return self.term(key,out)
   if l[0]=='c' and self.true in xv:return self.term(key,self.shift(self.action[l[1]][xv.index(self.true)]))
-  y=self.term(key,self.onehot(self.n));self.gates.append(dict(letter=l,x=x,y=y,rows=set()));return y
+  y=self.term(key,self.onehot(self.n));self.newgate(l,x,y);return y
  def inversefunction(self,l,x):
   key=('invf',l,x)
   if key in self.term_keys:return self.term_keys[key]
@@ -195,7 +196,21 @@ class MatrixWords:
    return self.term(key,[xv[(v+1)%self.n] for v in self.literal_T[l[1]]])
   if l[0]=='c' and self.true in xv:
    col=(xv.index(self.true)-1)%self.n;return self.term(key,[self.action[l[1]][i][col] for i in range(self.n)])
-  y=self.term(key,self.onehot(self.n));self.gates.append(dict(letter=l,x=x,y=y,rows=set(),inverse=True));return y
+  y=self.term(key,self.onehot(self.n));self.newgate(l,x,y,inverse=True);return y
+ def newgate(self,letter,x,y,inverse=False):
+  self.gates.append(dict(letter=letter,x=x,y=y,rows=set(),inverse=inverse))
+  if not self.p.get('default_channels'):return
+  start=self.nc;xv=self.terms[x];yv=self.terms[y]
+  choices=[(letter[1],self.true)] if letter[0]=='c' else list(enumerate(self.lettervec(letter)))
+  # If an action fixes sitep, its rotated transition is exactlyp->p+1.
+  # Channel both directions immediately, leaving only sparse moved sites
+  # for the more expensive full function-row refinements.
+  for a,guard in choices:
+   self.checktime()
+   for site in range(self.n):
+    p=(site-1)%self.n if inverse else site;out=p if inverse else (site+1)%self.n;diagonal=self.action[a][p][p]
+    self.clause(-guard,-diagonal,-xv[site],yv[out]);self.clause(-guard,-diagonal,-yv[out],xv[site])
+  self.default_clauses+=self.nc-start
  def equal(self,x,y):
   for u,v in zip(x,y):self.clause(-u,v);self.clause(-v,u)
  def product(self,b,t):
