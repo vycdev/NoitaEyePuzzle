@@ -37,7 +37,7 @@ def anatomy():
     j=meta['letter'];true={r for r,v in enumerate(a['T'][j])if r!=v};selected+=len(true&set(meta['pool']))
     for r in q[j]&true:values+=max(true-{r},key=lambda v:(float(z[j,r,v]),-v))==a['T'][j][r];moved+=1
     compatible+=any(all(v['row'][r]==a['T'][j][r]for r in q[j])for v in rd['top_choices'][str(j)])
-   rows.append(dict(tag=c['tag'],support_selected=selected,support_total=26*p['support'],restricted_value_correct=values,moved_rows=moved,compatible_letters=compatible,letters=26,soft_moves=out.get('soft',{}).get('accepted_support_moves'),exact_seconds=out.get('progress',{}).get('seconds',out['seconds'])-out.get('soft',{}).get('seconds',0),certified=gr['certified']))
+   rows.append(dict(tag=c['tag'],support_selected=selected,support_total=26*p['support'],restricted_value_correct=values,moved_rows=moved,compatible_letters=compatible,letters=26,soft_moves=out.get('soft',{}).get('accepted_support_moves'),exact_seconds=max(0.,op.stat().st_mtime-Path(str(op)+'.round.json').stat().st_mtime) if out.get('rounding',{}).get('stage')=='SAT_needed' else 0.,exact_timing='Own round-receipt to final-receipt interval, including exact setup/replay/cleanup; zero when rounding already certifies',certified=gr['certified']))
  dump('ANATOMY_FINAL1265',dict(utc=utc(),post_seal_only=True,rows=rows));return rows
 
 def report(ana):
