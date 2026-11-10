@@ -74,8 +74,56 @@ def audit_and_manifest():
  dump('REPLAY1261',dict(utc=utc(),status='PASS',pinned_files=len(pins),frozen_solver_unchanged=frozen,independent_certificates=certificates,characters=characters,unreaped_own_children=0,scope='Exact legal move, physical encoder, pull encoder and decoder; only owned output keys and explicitly allowed graded1259 diagnostic inputs.'))
  files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name!='.gitignore'];dump('BULK_MANIFEST1261',dict(utc=utc(),files=files,bytes=sum(x['bytes']for x in files),dependencies=['Python3.12','numpy','scipy','python-sat','standard macOS libproc'],commands=['python -B scripts/wf1261_setup.py (historical reservation, do not rerun after own reservations)','python -B scripts/wf1261_restore.py','python -B scripts/wf1261_diagnose.py','python -B scripts/wf1261_campaign.py freeze','python -B scripts/wf1261_controls.py','python -B scripts/wf1261_campaign.py','python -B scripts/wf1261_finish.py'],seeds='Explicit in FREEZE1261 and input JSONs;1259 diagnostic inputs retained read-only.',scope='Own generated storage only; no other-lane or private inventories.'))
 
+def write_report(final=True):
+ ladder=read(R/'LADDER1261.json');highest=ladder['highest_passing'];cohort=read(R/'COHORT1261.json')if (R/'COHORT1261.json').exists()else None;diag=read(R/'DIAGNOSIS_SUMMARY1261.json');controls=read(R/'CONTROLS1261.json');assert controls['status']=='PASS'
+ stage='Completed'if final else'In progress';elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();lines=[];times=[]
+ for row in ladder['rows']:
+  width=row['support'];g=read(R/f'GRADE_width{width}.json');pa=g['aggregate']['plant'];co=g['aggregate']['shuffle'];lines.append(f"|{width}|{pa['moved_top1']}/{pa['moved_rows']} ({100*pa['moved_top1_accuracy']:.2f}%)|{co['moved_top1']}/{co['moved_rows']} ({100*co['moved_top1_accuracy']:.2f}%)|{g['certified']}/2|{row['counting']['key_bits']:.1f}|");times.append('s='+str(width)+': '+', '.join(f"{x['seconds']:.1f}" for x in g['rows'])+'s')
+ cohort_text=(f"Largest passing s={cohort['support']} cohort: {cohort['certified']}/4 certified plants; {cohort['null_legal']}/2 nulls admitted legal keys." if cohort else('Cohort ineligible: no s≥6 passed the complete rule.'if highest is None or highest<6 else'Cohort pending.'))
+ if final and highest is not None and highest>=6:assert cohort,'REQUIRED_COHORT_MISSING'
+ largest=str(highest)if highest is not None else'none (previous s4 retained in qualification)';rs=[x for x in diag['rows']if '_restart' in x['tag']];legacy=read(R/'LEGACY1261.json')['call']['seconds']
+ anatomy_text=''
+ if ladder['rows'] and not ladder['rows'][-1]['passed'] and (R/'ANATOMY_FINAL1261.json').exists():
+  width=ladder['rows'][-1]['support'];failed=[x for x in read(R/'ANATOMY_FINAL1261.json')['rows']if x['support']==width]
+  anatomy_text='**Failure anatomy, s='+str(width)+'.** '+'; '.join(f"{x['tag'].split('_')[-1]} selects{x['selected_true_support']}/{x['true_support']} true support rows, true-support-restricted values{x['true_support_value_correct']}/{x['queried_moved_rows']}, query-compatible top8 moves{x['query_compatible_letters']}/{x['letters']}, beam checks{x['beam_checks']}"for x in failed)+'. These post-seal diagnostics distinguish support, value and conversion losses; true-support-restricted ranking does not refit values. Expected-width errors remain'+', '.join(f"{x['width_max_error']:.2g}"for x in failed)+', while finite row/column projection residuals are retained in the receipt.\n\n'
+ body=f'''# TCWIDEFIX — step1261
+
+**Support finding causes the s6 failure; correct supports restore2/2 certificates. The single fix projects every soft update to the declared expected width. Largest passing fresh whole-text width: s={largest}.** {stage}; all26 moves unknown, text and card names supplied. No Eye input was read, hashed or fitted; no newly readable text appeared.
+
+|Stage1 on both graded1259 s6 inputs|EN moved top1|FI moved top1|Certified|
+|---|---:|---:|---:|
+|True supports; values fitted|132/132|108/108|2/2|
+|True one-hot tables to converter|132/132|108/108|2/2|
+|No oracle, each of4 external seeds|1/132|10/108|0/8 calls|
+
+Support/table calls take125.0/125.0s and5.0/5.0s. Unassisted calls take{min(x['seconds']for x in rs):.1f}–{max(x['seconds']for x in rs):.1f}s under600s caps; watchdog overshoot receives no key credit. All four seeds give the same moved score, despite selected true supports varying40–42/156 EN and61–64/156 FI. Old expected widths average3.74/2.56, range0.01–30.74/0.01–26.06 instead of6. Support search is binding on these two cases; extra seeds did not rescue it. The diagnosis was written before the fix; implementation overlapped the remaining baseline calls without changing them.
+
+**One change, then frozen.** Cyclic KL row/column and expected moved-mass projections enforce width throughout initialization and every EM update. Soft matrices remain approximate; a mass constraint does not select an exact support. Counts, prior, temperature, damping,120s soft budget, converter (top8,beam64), and exact support-s certifier are unchanged. A preplant numerical helper repair raised the projection ceiling80→512; the premature freeze and failed numerical precheck are preserved. No fresh plant was generated under that freeze. Corrected freeze b78da70c9 precedes every new plant; no recovery tuning followed.
+
+Qualification passes:10 full-size known-key round trips/10,270 characters;2 injected faults rejected;3 fitted exhaustive solution sets agree with brute force and SAT (domains4/1325/10595, one solution each); fitted12-card s6/s8 recover original moves in47.9/46.8s; pushed1259 83-card s4 certifies in{legacy:.1f}s. Known-key controls are distinct from fitted recovery checks.
+
+|s|Plant moved top1|Whole-text shuffle top1|Certified plants|Key bits /6,550 text bits|
+|---|---:|---:|---:|---:|
+'''+ '\n'.join(lines)+f'''
+
+Call times, plants and controls in sealed order: {'; '.join(times)}. Caps600s inclusive, ≤120s soft. Pass requires2/2 exact all-message legal replays, plant moved-top1≥90% and control≤10%; stop at first failure. Bits estimate26log2(C(83,s)×!s), before reader exclusions. {cohort_text}
+
+{anatomy_text}Start2026-11-10T15:42:31Z; deadline19:12:31Z; checkpoint{elapsed:.1f} awake seconds (nonsleeping-Mac UTC elapsed). Eight exact-ID works,2EN2FI pilot plus2EN2FI cohort, were pushed9535c0cca before plants;1,500 source/reservation metadata records and linked aliases checked through1260. Sources are A27-folded, copy-projected prose; no author/anthology independence claim. Baseline7890246f2,1249 encoder and certifier pins are preserved. Initial disk12.8GiB; no launch below6GiB; at most2 numerical workers, one thread each. Bulk, caches and temporary files stay under ignored generated/wf1261. Shared ledgers, other-lane files and historical receipts are preserved. Finite failures are UNKNOWN for family exclusion; these supplied-text component tests earn no owner recovery-gate credit.
+
+Tracked row: **2026-11-10 |1261|width-projected soft pass→1259 converter/exact replay|version W(s),k26|whole text (1,027 letters) and names|600s**. [Receipts](../results/tcwidefix_1261_20261110/) include per-letter anatomy, seals, exact seed/re-encryption replay and bulk hashes; restore public bodies with scripts/wf1261_restore.py.
+'''
+ (ROOT/'notes/TCWIDEFIX_20261110.md').write_text(body)
+ if final:
+  summary=f"The six-card failure comes from finding the moved supports: supplying them restores both exact puzzle certificates, while four unassisted seeds recover none. The frozen expected-width fix passes through width {largest}; all text and names were supplied and nothing newly readable appeared."
+  pending=summary+'\n\n|Tier|Hypothesis|Expected observation|Test|Result|Numerical line|\n|---|---|---|---|---|---|\n'
+  pending+='|1|Wrong support estimates cause the width6 cliff|True supports restore recovery|Two graded EN/FI inputs, supports/tables/no-oracle4seeds|Support finding identified; no cipher SIGNAL|Support2/2,table2/2,no-oracle0/8; moved100%/100% versus0.76%/9.26%|\n'
+  pending+=f"|1|Expected-width projection can move the whole-text cliff|Fresh width>4 passes90%/10% and exact replay|Frozen ladder5,6,8,12,16 stoppingfirstfailure|Largest passing fresh s={largest}; finite failure UNKNOWN for family exclusion|"+'; '.join(f"s{r['support']}: plant{100*r['plant_moved_top1']:.2f}%,control{100*r['shuffle_moved_top1']:.2f}%,cert{r['certified']}/2"for r in ladder['rows'])+'|\n\n'
+  pending+='Tracked number: 2026-11-10 |1261|width-projected soft pass +1259 converter|version W(s),k26|known letters=whole text and names|budget600s.\n\nReport: notes/TCWIDEFIX_20261110.md; receipts: results/tcwidefix_1261_20261110/.\n'
+  (ROOT/'notes/pending/step1261_IDEAS_ROWS.md').write_text(pending)
+
 if __name__=='__main__':
  summarize_diagnosis()
  failure_anatomy()
  reproduce_inputs()
  audit_and_manifest()
+ write_report()
