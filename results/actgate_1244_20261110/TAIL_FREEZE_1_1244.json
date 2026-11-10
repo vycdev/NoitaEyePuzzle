@@ -1,0 +1,60 @@
+{
+  "budget": 2460,
+  "change": "R alone: exact frozen gate variant and full source prior; no crib.",
+  "code": {
+    "bytes": 13401,
+    "path": "scripts/ag1244_tail.py",
+    "sha256": "ce2391835f59e2723c826e74a85253074c5008f7dfbd1d8be36816cd98cb5a78"
+  },
+  "engineering_control_seeds": "Single-card round2 uses separate seeds search_seed+100000 for supplied-key witnesses and anchor faults; no retry. Unknown search answers are not opened for controls.",
+  "gate_credit": 0,
+  "one_draw_rule": "One deterministic paragraph-tree choice per book; no retry. A source draw with no legal singlecard anchor is explicitly UNPLANTABLE and is never replaced.",
+  "reference": [
+    {
+      "bytes": 8904,
+      "path": "generated/ag1244/pins/ot1240_model_13d2f33ef.py",
+      "sha256": "ac33413171138e0498a0785f8c32de8ebefb4b4524f67568b7ddf96d805c6216"
+    },
+    {
+      "bytes": 9982,
+      "path": "generated/ag1244/pins/ot1240_tail_13d2f33ef.py",
+      "sha256": "7eafe3e025076677cb59998c593a701ef2907b7d86d38d10cff2a123ac7378df"
+    },
+    {
+      "bytes": 11485,
+      "path": "generated/ag1244/pins/ot1240_solver_single0_13d2f33ef.cpp",
+      "sha256": "ac3098c8460245219ae2a7b0854f3b8ca2370034e6f1e5a1f8dfba90b4a8d36a"
+    }
+  ],
+  "round": 1,
+  "rung": "R",
+  "single_card": false,
+  "solver": {
+    "bytes": 77480,
+    "path": "generated/ag1244/fast_solver",
+    "sha256": "7642cedf1bd00c5316202c3627594507b320214381f84573e1d88a014d419903"
+  },
+  "source": {
+    "bytes": 14075,
+    "path": "scripts/ag1244_solver.cpp",
+    "sha256": "4736b995265bf58309ac4d4bee083a08b7627b6ecc47bbd716fc3d33b6b39c1c"
+  },
+  "specs": [
+    {
+      "book": "WS:Helsinkiin",
+      "book_index": 0,
+      "label": "tail1FI",
+      "language": "FI",
+      "seed": 1244002000010
+    },
+    {
+      "book": "PG:75720",
+      "book_index": 0,
+      "label": "tail1EN",
+      "language": "EN",
+      "seed": 1244002000011
+    }
+  ],
+  "utc": "2026-11-10T07:42:37.034447+00:00",
+  "workers": 2
+}
