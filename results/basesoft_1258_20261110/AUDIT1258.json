@@ -1,0 +1,242 @@
+{
+  "all_pass": true,
+  "identical_functions": [
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "inv",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "readers",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "moves",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "keygen",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "encode",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "physical",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "decode",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "schema",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "plant",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "verify",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "equations",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "probes",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_model.py",
+      "function": "matched_null",
+      "identical_AST": true,
+      "source": "scripts/sc1255_model.py"
+    },
+    {
+      "copy": "scripts/bs1258_cdcl.py",
+      "function": "legal_support",
+      "identical_AST": true,
+      "source": "scripts/sc1255_solver.py"
+    },
+    {
+      "copy": "scripts/bs1258_cdcl.py",
+      "function": "support_rows",
+      "identical_AST": true,
+      "source": "scripts/sc1255_solver.py"
+    },
+    {
+      "copy": "scripts/bs1258_cdcl.py",
+      "function": "simulate",
+      "identical_AST": true,
+      "source": "scripts/sc1255_solver.py"
+    },
+    {
+      "copy": "scripts/bs1258_replay.py",
+      "function": "endpoint_equations",
+      "identical_AST": true,
+      "source": "scripts/sc1255_baseline.py"
+    },
+    {
+      "copy": "scripts/bs1258_replay.py",
+      "function": "replay",
+      "identical_AST": true,
+      "source": "scripts/sc1255_baseline.py"
+    },
+    {
+      "copy": "scripts/bs1258_inherited_soft.py",
+      "function": "sinkhorn",
+      "identical_AST": true,
+      "source": "scripts/rx1254_soft.py"
+    },
+    {
+      "copy": "scripts/bs1258_inherited_soft.py",
+      "function": "evidence",
+      "identical_AST": true,
+      "source": "scripts/rx1254_soft.py"
+    },
+    {
+      "copy": "scripts/bs1258_inherited_soft.py",
+      "function": "em_step",
+      "identical_AST": true,
+      "source": "scripts/rx1254_soft.py"
+    },
+    {
+      "copy": "scripts/bs1258_inherited_soft.py",
+      "function": "initialise",
+      "identical_AST": true,
+      "source": "scripts/rx1254_soft.py"
+    },
+    {
+      "copy": "scripts/bs1258_inherited_soft.py",
+      "function": "relax",
+      "identical_AST": true,
+      "source": "scripts/rx1254_soft.py"
+    },
+    {
+      "copy": "scripts/bs1258_inherited_soft.py",
+      "function": "row_choices",
+      "identical_AST": true,
+      "source": "scripts/rx1254_soft.py"
+    }
+  ],
+  "retraction": "Whole support choices are passed as SAT assumptions only; learned exact path clauses stay valid when assumptions are released. Lowest-ranked whole assumption released on UNSAT.",
+  "retraction_trials": [
+    {
+      "exact_set_member": true,
+      "legal_solutions": 1,
+      "released": [
+        1,
+        0
+      ],
+      "seconds": 0.0025449999375268817,
+      "seed": 1258000250000,
+      "tested": 256
+    },
+    {
+      "exact_set_member": true,
+      "legal_solutions": 1,
+      "released": [
+        1,
+        0
+      ],
+      "seconds": 0.0030386250000447035,
+      "seed": 1258000250001,
+      "tested": 256
+    },
+    {
+      "exact_set_member": true,
+      "legal_solutions": 4,
+      "released": [
+        1,
+        0
+      ],
+      "seconds": 0.0028399170842021704,
+      "seed": 1258000250002,
+      "tested": 256
+    },
+    {
+      "exact_set_member": true,
+      "legal_solutions": 1,
+      "released": [
+        1,
+        0
+      ],
+      "seconds": 0.0035921669332310557,
+      "seed": 1258000250003,
+      "tested": 256
+    },
+    {
+      "exact_set_member": true,
+      "legal_solutions": 1,
+      "released": [
+        1,
+        0
+      ],
+      "seconds": 0.0020482499385252595,
+      "seed": 1258000250004,
+      "tested": 256
+    },
+    {
+      "exact_set_member": true,
+      "legal_solutions": 1,
+      "released": [
+        1,
+        0
+      ],
+      "seconds": 0.0036623749183490872,
+      "seed": 1258000250005,
+      "tested": 256
+    },
+    {
+      "exact_set_member": true,
+      "legal_solutions": 1,
+      "released": [
+        1,
+        0
+      ],
+      "seconds": 0.0031211249297484756,
+      "seed": 1258000250006,
+      "tested": 256
+    },
+    {
+      "exact_set_member": true,
+      "legal_solutions": 1,
+      "released": [
+        1,
+        0
+      ],
+      "seconds": 0.002481500036083162,
+      "seed": 1258000250007,
+      "tested": 256
+    }
+  ],
+  "source_function": "Only source manifest name changes. Generator/legality/independent certifier functions are unchanged.",
+  "utc": "2026-11-10T13:53:55.233868+00:00"
+}
