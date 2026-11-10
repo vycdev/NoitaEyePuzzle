@@ -2,6 +2,7 @@
 from m113_1243_common import *
 import numpy as np
 import urllib.request
+from functools import lru_cache
 _MODEL=None
 defs(ROOT/'scripts/fs1076_readability.py',{'model'},globals())
 defs(ROOT/'scripts/m74g_1014_v3.py',{'features','independent_features'},globals())
@@ -23,17 +24,24 @@ def prepare():
     dump('A27_PIN1243',dict(utc=utc(),rule=old['rule_sha256'],table=pin(G/'lm27.npy'),training=[pin(G/'books'/('TRAIN'+str(r['book'])+'.txt'))for r in old['training']],control=a,independent=b,report_only=True))
 def score(p):
     model();return features([p])
-def natural(lang,index,role,n,seed):
+@lru_cache(None)
+def source_pool(lang,index,role):
     from m113_1243_stage0 import paragraphs
     books=[b for b in read(R/'SOURCES1243.json')['books']if b['language']==lang and b['role']==role]
-    b=books[index];p=[s for s in paragraphs((ROOT/b['body']['path']).read_text())if len(s)>=max(n+1,1100)]
+    b=books[index];return b,paragraphs((ROOT/b['body']['path']).read_text())
+def natural(lang,index,role,n,seed):
+    b,p=source_pool(lang,index,role);p=[s for s in p if len(s)>=max(n+1,1100)]
     rng=random.Random(str(seed)+':source');j=rng.randrange(len(p));off=rng.randrange(len(p[j])-n+1);s=p[j][off:off+n]
     return [ABC.index(c)for c in s],dict(book=b['book'],paragraph=j,offset=off,length=n,unchanged_after_normalization=True,paragraph_length=len(p[j]))
-def lexical(p):
-    """Fixed report-only word coverage, useful when full-size A27 misframes."""
+@lru_cache(None)
+def dictionary():
     words=set(model()['counts'])
     for b in read(R/'SOURCES1243.json')['books']:
         if b['role']=='development':words.update(textnorm((ROOT/b['body']['path']).read_text()).split())
+    return words
+def lexical(p):
+    """Fixed report-only word coverage, useful when full-size A27 misframes."""
+    words=dictionary()
     ws=''.join(ABC[v]for v in p).split()[1:-1]
     n=sum(len(w)for w in ws);hit=sum(len(w)for w in ws if len(w)>=2 and w in words)
     return dict(known_character_fraction=hit/max(1,n),known_word_count=sum(len(w)>=2 and w in words for w in ws),word_count=len(ws),screen_readable=hit/max(1,n)>=.60 and sum(len(w)>=2 and w in words for w in ws)>=12,rule='Frozen .60 known-character coverage and at least12 known words, using only A27 public training plus development sources; report-only, manual full-text review remains authoritative. No held-back language table.')
