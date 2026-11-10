@@ -43,14 +43,15 @@ def main():
    print('RESERVE_FI',title,aliases,len(ps),flush=True)
   except Exception as e:attempts.append(dict(title=title,error=str(e)));print('skipFI',title,str(e),flush=True)
  assert len(books)==2,'NEED_TWO_FI'
- for bid in (75562,75563,75564,75565,75566,75567,75568,75569,75570,75571):
+ for bid in (75562,75565,75566,75567,75568,75569,75570,75571):
   if len(books)==4:break
   if bid in a['numeric']:continue
   try:
    u=f'https://www.gutenberg.org/cache/epub/{bid}/pg{bid}.txt';p,s=fetch(u,f'PG{bid}.txt');lo=re.search(r'\*\*\* START OF .*?\*\*\*',s);hi=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert lo and hi
    head=s[:lo.start()];assert re.search(r'^Language:\s*(.+)',head,re.M)[1].strip()=='English';title=re.search(r'^Title:\s*(.+)',head,re.M)[1].strip();assert norm(title)not in a['titles'];assert not re.search('poem|magazine|journal|history|manual|science|guide|dictionary|report|essays|biograph|papers|how to|craft|vol\\.',title,re.I)
+   meta_path,mh=fetch(f'https://www.gutenberg.org/ebooks/{bid}',f'PG{bid}_metadata.html');subjects=[html.unescape(re.sub('<[^>]+>','',v)).strip()for v in re.findall(r'<a[^>]*href="/ebooks/subject/[^>]*>(.*?)</a>',mh,re.S)];assert any(re.search('fiction|stories',v,re.I)for v in subjects),'NOT_NARRATIVE_FICTION'
    ps=[v for v in re.split(r'\n\s*\n',s[lo.end():hi.start()])if len(v)>200 and len(v.split())>35];assert len(ps)>35
-   bp=G/'books'/f'PG{bid}.json';write(bp,ps);books.append(dict(id='PG:'+str(bid),title=title,language='EN',url=u,body=pin(bp),raw=pin(p),paragraphs=len(ps),genre='narrative prose preflight',alias_check='PG ID plus whole normalized title against all provider reservation metadata.'));print('RESERVE_EN',bid,title,flush=True)
+   bp=G/'books'/f'PG{bid}.json';write(bp,ps);books.append(dict(id='PG:'+str(bid),title=title,language='EN',url=u,body=pin(bp),raw=pin(p),paragraphs=len(ps),genre='narrative fiction subject preflight',subjects=subjects,metadata=pin(meta_path),alias_check='PG ID plus whole normalized title against all provider reservation metadata.'));print('RESERVE_EN',bid,title,flush=True)
   except Exception as e:attempts.append(dict(id=bid,error=str(e)))
  assert len(books)==4
  dump('SOURCES1255',dict(utc=utc(),books=books,attempts=attempts));dump('RESERVATIONS1255',dict(utc=utc(),before_any_plant=True,books=books,seeds=[1255000000000,1255009999999],audit_revision=a['revision'],metadata=a['files']))
