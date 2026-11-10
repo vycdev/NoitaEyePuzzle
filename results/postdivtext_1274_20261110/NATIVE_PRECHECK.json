@@ -1,0 +1,32 @@
+{
+  "finite_sampler_checks": [
+    {
+      "all_permutations_checked": 6,
+      "defect2_endpoints": 2,
+      "n": 3
+    },
+    {
+      "all_permutations_checked": 24,
+      "defect2_endpoints": 11,
+      "n": 4
+    },
+    {
+      "all_permutations_checked": 120,
+      "defect2_endpoints": 35,
+      "n": 5
+    },
+    {
+      "all_permutations_checked": 720,
+      "defect2_endpoints": 85,
+      "n": 6
+    }
+  ],
+  "native": {
+    "bytes": 60104,
+    "path": "generated/pq1274/native",
+    "sha256": "147e2ec2be2f4670cb43896126121fd4e0ff2a6080cd9bda8129936ed6fd1749"
+  },
+  "passed": true,
+  "python_supplied_key_encode_plants": 10,
+  "sampler": "Exact1262 endpoint laws ported to C++; unbiased bounded SplitMix64 draws replace Python RNG. Source branching, rejection predicates and endpoint priors preserved; no Eye data passed to native."
+}

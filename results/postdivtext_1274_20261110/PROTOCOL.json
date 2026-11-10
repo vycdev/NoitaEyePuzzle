@@ -1,0 +1,360 @@
+{
+  "A": {
+    "N": 4096,
+    "factor": 24,
+    "family": "All3 statistics x4 source models x2 languages, one free null. Upper inclusive plus-one tail. Rejection requires corrected p<.01 in every source/language cell for the primary.",
+    "languages": [
+      "en",
+      "fi"
+    ],
+    "laws": [
+      "C0nd"
+    ],
+    "models": [
+      "P",
+      "T1",
+      "T2",
+      "T4"
+    ],
+    "pilot": "10 heldout L1249 q=1/2/language: at least8 reject every C0nd source model in each language. Pilot gates only A.",
+    "resolution": 0.005857944837686112,
+    "second_free_null": "Not included:1272 builder supports one shared reset deck. Independent group resets do not preserve the required shared openings without an additional conditioning law.",
+    "tails": 1,
+    "tests": 24
+  },
+  "B": {
+    "N": 16384,
+    "factor_per_law": 84,
+    "family": "For EACH conditional key law:3 statistics x7 source values x2 languages x2 tails. Separate99% confidence sets per law; no simultaneous99% claim across laws. q retained for a statistic when either language is not rejected; this union avoids excluding an unspecified EN-or-FI source unless both reject.",
+    "languages": [
+      "en",
+      "fi"
+    ],
+    "laws": [
+      "L1249",
+      "W4",
+      "W8"
+    ],
+    "models": [
+      "P",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+    ],
+    "pilot": "10 heldout L1249 q=1/4 and10 q=3/4/language:8/10 in EACH arm/language must reject the opposite reference q after the same correction. Pilot gates only B.",
+    "pvalue": "Two-sided raw=min(1,2*min(inclusive plus-one lower,upper)); corrected=min(1,84*min(lower,upper)). Factor84 already includes two tails.",
+    "resolution": 0.005126640219713152,
+    "tails": 2,
+    "tests_per_law": 42
+  },
+  "alias_pin": {
+    "bytes": 967,
+    "path": "results/postdivtext_1274_20261110/ALIAS_CHECK.json",
+    "sha256": "158d71a5f9c5411dfd0f0198d7bd4dcb52bb85f4fdd4d101c407aca90042f337"
+  },
+  "bulk": "Only generated/pq1274. Every native child timed and reaped. Record UTC/time/free disk before every batch; launch nothing below6GiB.",
+  "code_pins": [
+    {
+      "bytes": 4722,
+      "path": "scripts/pq1274_common.py",
+      "sha256": "02efa4c155d778340df51232c6d49fd388582a76f65b8dce6f4315d81ba6f6e5"
+    },
+    {
+      "bytes": 6961,
+      "path": "scripts/pq1274_native.cpp",
+      "sha256": "0e9a62b4bf5ef15c32dc90d5de78a616952fb7bf71c5d63c8bb05bd288a73013"
+    },
+    {
+      "bytes": 6453,
+      "path": "scripts/pq1274_run.py",
+      "sha256": "79c1f347dc8a87d12976749a06b4fc7fe71be8e3465b0da9d0178f031deb1a25"
+    },
+    {
+      "bytes": 5104,
+      "path": "scripts/pq1274_sources.py",
+      "sha256": "19ee04f7e1230b14d49129d8f3c4c53517214accd0f120e9f8f1ecd6773f675a"
+    },
+    {
+      "bytes": 7832,
+      "path": "scripts/pq1274_freeze.py",
+      "sha256": "0c290a9945aa0857e912cf4320bcf27326bec61c9d9238bb4a09d567d07938a6"
+    }
+  ],
+  "control_rule": "Every native batch first plant is independently physically re-encrypted and checked for exact opening tree, key law and all no-double constraints. All scalar count/p-value summaries replayed independently.",
+  "decay": "Descriptive only: per law/language q with smallest abs(reference mean primary\u221212), all-grid then compatible-grid if nonempty. Plot/tabulate main mean counts at every distance; no inferential curve test.",
+  "dedup": [
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      4,
+      6,
+      9
+    ],
+    [
+      6,
+      7,
+      20
+    ],
+    [
+      0,
+      1,
+      24
+    ]
+  ],
+  "eye_values": [
+    12,
+    29,
+    4
+  ],
+  "framing": "Exact1272 nine lengths and opening tree. Position0 original c1 after marker removal, conventional header retained.",
+  "key_prior": "Exact1262 C0nd/L1249/W4/W8, shared random reset deck, readers3a, all729 no-double conditions. Native exact endpoint sampler uses portable unbiased SplitMix64.",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "limit_seconds": 9000,
+  "max_processes_or_threads": 2,
+  "message_order": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4",
+    "E5"
+  ],
+  "no_eye_decoder": true,
+  "no_eye_key_fit": true,
+  "pairs": [
+    [
+      0,
+      1,
+      24
+    ],
+    [
+      0,
+      2,
+      24
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      0,
+      4,
+      2
+    ],
+    [
+      0,
+      5,
+      2
+    ],
+    [
+      0,
+      6,
+      2
+    ],
+    [
+      0,
+      7,
+      2
+    ],
+    [
+      0,
+      8,
+      2
+    ],
+    [
+      1,
+      2,
+      24
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      1,
+      5,
+      2
+    ],
+    [
+      1,
+      6,
+      2
+    ],
+    [
+      1,
+      7,
+      2
+    ],
+    [
+      1,
+      8,
+      2
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      5,
+      2
+    ],
+    [
+      2,
+      6,
+      2
+    ],
+    [
+      2,
+      7,
+      2
+    ],
+    [
+      2,
+      8,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      3,
+      6,
+      5
+    ],
+    [
+      3,
+      7,
+      5
+    ],
+    [
+      3,
+      8,
+      5
+    ],
+    [
+      4,
+      5,
+      5
+    ],
+    [
+      4,
+      6,
+      9
+    ],
+    [
+      4,
+      7,
+      9
+    ],
+    [
+      4,
+      8,
+      9
+    ],
+    [
+      5,
+      6,
+      5
+    ],
+    [
+      5,
+      7,
+      5
+    ],
+    [
+      5,
+      8,
+      5
+    ],
+    [
+      6,
+      7,
+      20
+    ],
+    [
+      6,
+      8,
+      20
+    ],
+    [
+      7,
+      8,
+      20
+    ]
+  ],
+  "pilot_reference": "Independent phase1 references, phase2 heldout standins. Main uses fresh phase3 references; pilot not reused.",
+  "pre_reference_correction": "v1 driver passed False to native stoi rather than0; native aborted during argument parsing before any plant. Corrected boolean serialization; no model/statistic/budget change. Original protocol retained as PROTOCOL_V1.json.",
+  "prior_exposure": "These statistics and all9 messages were already exposed in1272. This is frozen fresh-reference calibration, not a held-out Eye prediction.",
+  "seeds": "source=1274000000000+phase*10^10+I(FI)*10^9+model_index*10^8+index; key=source+(law_index+1)*10^12. phase pilot1/standin2/main3; laws C0nd,L1249,W4,W8; models P,T1..T6. Per-packet book alternates. No native multithreading.",
+  "source_model": {
+    "P": "1272 independent contiguous prose suffix redrawn for EACH child at EVERY split",
+    "T": "1272 first child retains parent; every later child independently replaces each suffix character by uniformly chosen different A27 character with probability q. Distinct fork characters forced. Same exact opening tree; no Eye copy masks.",
+    "books": "Two fresh public works/language, alternate packet index%2. A27 accent fold, SPACE.",
+    "q": "T1..T6 => q=1/8,1/4,3/8,1/2,5/8,3/4. Effective pair mismatch differs from q at nested splits."
+  },
+  "source_pin": {
+    "bytes": 4185,
+    "path": "results/postdivtext_1274_20261110/SOURCES.json",
+    "sha256": "8feae4741fdaebef7dbd57976353107de5a3a45bf7a2b76a4f3686e1c537942b"
+  },
+  "stage0_pin": {
+    "bytes": 1983,
+    "path": "results/postdivtext_1274_20261110/STAGE0.json",
+    "sha256": "d5dc748755d108d6f950e6566ef91436f281960a90780fa64ea5e1a364013455"
+  },
+  "start_utc": "2026-11-10T20:07:58+00:00",
+  "stateless": "Descriptive text-only calibration: same-position injective substitution makes ciphertext equality iff letters match. q=0..1 step.025,4096 source packets/point/language, same projected tree. Interpolate q at mean H16=12; no p-values or key fit.",
+  "statistics": [
+    "dedup H16 (primary),80 cells",
+    "raw all36 H16,576 cells",
+    "dedup H16 without E1/W1,64 cells"
+  ],
+  "tie_rule": "Every aligned shorter-end post-divergence Eye equality, all36 pairs. Estimate P(same hidden letter | equal glyph, pair,position) from main L1249 plants separately at each accepted primary q and language. Give range, pooled numerator/denominator and Monte Carlo interval; pool equally across accepted q x language cells as a labelled descriptive mixture, not a posterior over q. If B unpowered use no bracketed estimates; retain full-grid sensitivity only if generated independently by authorized main. Same glyph itself adds no conditioning because shared random reset labels are symmetric.",
+  "version": "pq1274-v1.1",
+  "workers": 1
+}
