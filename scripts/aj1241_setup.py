@@ -95,6 +95,8 @@ def main():
   try:
    s=fetch(url,p);a=re.search(r'\*\*\* START OF .*?\*\*\*',s);z=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert a and z;h=s[:a.start()];assert re.search(r'^Language:\s*(.+)',h,re.M)[1].strip()=='English';title=re.search(r'^Title:\s*(.+)',h,re.M)[1].strip();assert norm(title)not in titles;body=s[a.end():z.start()];assert len(body)>20000;q=G/'books'/(stem+'.body.txt');q.write_text(body)
    candidate=dict(book='PG:'+str(n),title=title,language='EN',url=url,kind='public prose',raw=pin(p),body=pin(q));trees,natural=paragraph_trees(candidate);assert trees,'NO_NATURAL_PARAGRAPH_TREE';assert not any(w in title.lower()for w in('courtesy','recipes','poems','verse','lyrics')),'NON_NARRATIVE_OR_ESSAY_SOURCE'
+   work=lambda t:re.sub(r',?\s*vol\.?\s*\d+.*','',t,flags=re.I).strip()
+   assert all(work(title)!=work(b['title'])for b in books),'SIBLING_VOLUME_SAME_WORK'
    books.append(candidate);titles.add(norm(title));print('SOURCE',books[-1]['book'],title,flush=True)
   except Exception as e:attempts.append(dict(book=n,error=repr(e)))
   assert len(attempts)<150,'SOURCE_ATTEMPT_CAP'
