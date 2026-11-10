@@ -2,7 +2,7 @@
 ## Daily summary — November 10, 2026, step 1245
 
 We built a different solver that treats every card action as a complete rearrangement.
-The new solver passed the recorded small exhaustive checks and all supplied-key practice round trips.
+The new solver passed the recorded small exhaustive checks and every practice round trip with its key supplied.
 The broader repeated-passage assumption needs at least four changed copied cells in a weaker consistency model.
 The fresh full-text recovery attempts yielded 0 verified practice keys in 22 tries.
 No readable Eye text has appeared, and real-message fitting remains behind the recovery gate.
@@ -27932,7 +27932,7 @@ Twelve corrected copied-pattern designs and 9 further variants were tested under
 
 |Tier1 idea|Expected observation / test|Result and scope|
 |---|---|---|
-|Action-matrix SAT for TC/K0|A different complete action representation may solve known-text keys before opening-only recovery; exact reduced/full-key/fault controls first.|UNCLEAR for recovery/exclusion. Both arms match30/30prior complete finite key sets; five complete action domains agree;30/30fresh full-size keys replay30,810characters and6/6faults reject. [Report](TCACT_20261110.md).|
+|Action-matrix SAT for TC/K0|A different complete action representation may solve known-text keys before opening-only recovery; exact reduced/full-key/fault controls first.|UNCLEAR for recovery/exclusion. Across recorded variants230complete reduced key sets and five complete action domains agree;64fresh full-size known-key packets replay65,728characters and6/6faults reject. [Report](TCACT_20261110.md).|
 |Independent404-tie discovery source root|Literal copied passages must admit bijective transported charts.|NOTHING for the literal expanded source premise:9/9Eye/parent roots contradict. Exact Eye relaxation repair minimum4; parent0minimum11; seven other repair searches cap with lower bounds8–15. No full-key or actual-plaintext minimum claim.|
 |bidi_DISCOVERY|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/4 attempted, strict 0/4; null legal outputs 0/2 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |default_fold_S3|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 4 cases unrun.|UNCLEAR: owner 0/2 attempted, strict 0/2; null legal outputs 0/0 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
@@ -27942,6 +27942,7 @@ Twelve corrected copied-pattern designs and 9 further variants were tested under
 |group_S3|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/4 attempted, strict 0/4; null legal outputs 0/2 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |pilot_DISCOVERY|Fresh sealed scheduled 2 plants/0 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/2 attempted, strict 0/2; null legal outputs 0/0 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |pilot_S3|Fresh sealed scheduled 2 plants/0 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/2 attempted, strict 0/2; null legal outputs 0/0 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|Artificial zero-letter action probe|Nine reset bodies each begin with one nonzero letter and continue with the zero letter; text and naming supplied, all actions unknown.|ENGINEERING PASS: nine used actions/747 observed rows exactly recovered in4.39seconds;17unused nonzero actions remain free. No narrative source or recovery-gate credit. The eager identity channel separately passes38additional exhaustive reduced cases.|
 |Gate and actual-input route|A powered L49,OT12orRrung, then a separately frozen fresh4+4gate, is required.|NOT_RUN unless separately recorded; no fitted Eye call or readable Eye text at this checkpoint.|
 <!-- END_TCACT_ROWS1245 -->
 

@@ -27,7 +27,7 @@ def update(phase='progress',ledger=True):
  else:s+='\n\n'+rows+'\n'
  p.write_text(s);d=read(ROOT/'data/research-map.json');node=next(n for n in d['nodes'] if n['id']=='coreskel3-1225-s3');ev=dict(label='TCACT1245 action-matrix solver and independent-source root',path='notes/TCACT_20261110.md')
  if ev not in node['evidence']:node['evidence'].append(ev)
- node['next']='Develop a full-size TC/K0 action solver on fresh synthetic texts; exact chart-relaxation repairs do not solve the actions or authorize Eye fitting.';write(ROOT/'data/research-map.json',d)
+ node['next']='Measure the TC/K0 matrix/folding solver on fresh bilingual K plants with1,2,4,8and16unknown actions and the rest supplied, under both source contracts; no Eye fitting without the owner recovery gate.';write(ROOT/'data/research-map.json',d)
  subprocess.run([PY,'scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
 def reproduce():
  from tc1245_model import plant,crib,matched_null
