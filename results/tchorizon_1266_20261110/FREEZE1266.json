@@ -1,4 +1,6 @@
 {
+  "backend": "glucose4, interruptible/clearable for retractable depth slices",
+  "before_any_fresh_unknown_name_trial": true,
   "before_fresh_plants": true,
   "blinding": "Procedural only: inputs/answers separate, all batch output/table hashes sealed before grading. No OS isolation claim.",
   "code": [
@@ -33,9 +35,9 @@
       "sha256": "b8b8f101ce72934668bebbc5ca7b7b0391d8dff3f375e131195c2a8b465c3735"
     },
     {
-      "bytes": 9808,
+      "bytes": 9830,
       "path": "scripts/nh1266_layered.py",
-      "sha256": "3ea7ae570b7e280ab5fa42ad88fca7a6df71621375b0753149f4bf01d8175668"
+      "sha256": "3847478ebe40f100c03226ae1eea93ef96647da3b3c1bfd896702e6c5e4fe1d2"
     },
     {
       "bytes": 1723,
@@ -63,6 +65,11 @@
       "sha256": "8a32c3b568138bfb0b6206f9086a0eae139afd50d5dac318d8bec0fbacafb397"
     }
   ],
+  "compatibility_correction": {
+    "bytes": 1260,
+    "path": "results/tchorizon_1266_20261110/BACKEND_CORRECTION1266.json",
+    "sha256": "6a76fc285fe322fe679d1232d0b2a2426114d1a0ace5e683279950317fc9d7d9"
+  },
   "law": "Pinned1249 TC/K0; emit, cyclic advance, identity/3cycle/two swaps; move0identity; original no-double reader exclusion and unknown order",
   "qualification": "EN/FI k1/4/8 development; 10 fullkey roundtrips; n6,7,8 exhaustive name/move sets; supplied-name1256k26;2faults",
   "seeds": {
@@ -79,6 +86,6 @@
   "threads_per_worker": 1,
   "time_seconds": 600,
   "top1": "Returned exact key, else latest exact layer candidate, else soft table; retain raw soft arrays separately. Same true queried moved-row masks for plants and paired shuffles.",
-  "utc": "2026-11-10T17:21:52.774513+00:00",
+  "utc": "2026-11-10T18:14:30.703733+00:00",
   "workers": 2
 }

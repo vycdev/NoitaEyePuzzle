@@ -62,7 +62,7 @@ def exact_round(p,P,Q,output):
 class Horizon:
  def __init__(self,p,output):
   # No full-ciphertext fold is allowed to introduce a future observation.
-  self.p=dict(p,fold_words=False,default_channels=True);self.w=MatrixWords(self.p,output);self.output=Path(output);self.active=[];self.released=[];self.layers=[];self.latest=None;self.completed=0;self.started=False;self.done=False;self.status='CAPPED';self.reason='LAYER_BUDGET';self.total_retractions=0
+  self.p=dict(p,fold_words=False,default_channels=True,sat_solver='glucose4');self.w=MatrixWords(self.p,output);self.output=Path(output);self.active=[];self.released=[];self.layers=[];self.latest=None;self.completed=0;self.started=False;self.done=False;self.status='CAPPED';self.reason='LAYER_BUDGET';self.total_retractions=0
  def setup(self):
   w=self.w;ok=w.setup();self.started=True
   if not ok:self.done=True;self.status='UNSAT';self.reason='EXACT_INITIAL_CONTRADICTION';return False

@@ -1,0 +1,84 @@
+{
+  "before_fresh_plants": true,
+  "blinding": "Procedural only: inputs/answers separate, all batch output/table hashes sealed before grading. No OS isolation claim.",
+  "code": [
+    {
+      "bytes": 8875,
+      "path": "scripts/nh1266_campaign.py",
+      "sha256": "c36a98cb7990721fa4e6df5c74153da1f63c7bc03a9e07eb3af62ace63fa6606"
+    },
+    {
+      "bytes": 5599,
+      "path": "scripts/nh1266_checks.py",
+      "sha256": "2005f7e2c72a3b87312f6fba5837b3d0c0787ac3dfdadda757b13cd2b0150ab8"
+    },
+    {
+      "bytes": 6519,
+      "path": "scripts/nh1266_common.py",
+      "sha256": "fdaa3d97afb548c2e06caa49c9a4b6a41af4ec33b0f19f782c1011015a845b9e"
+    },
+    {
+      "bytes": 7291,
+      "path": "scripts/nh1266_convert.py",
+      "sha256": "b01d4b7c0a6f78bf52c830bcad9ebcc94d787fe4019a57208579d6d9698b2163"
+    },
+    {
+      "bytes": 4057,
+      "path": "scripts/nh1266_diag.py",
+      "sha256": "ba0b07d5469e7c5a147a35961588f32b47ac6b40b31d7667ad33ef3b80678a8b"
+    },
+    {
+      "bytes": 338,
+      "path": "scripts/nh1266_inherited.py",
+      "sha256": "b8b8f101ce72934668bebbc5ca7b7b0391d8dff3f375e131195c2a8b465c3735"
+    },
+    {
+      "bytes": 9808,
+      "path": "scripts/nh1266_layered.py",
+      "sha256": "3ea7ae570b7e280ab5fa42ad88fca7a6df71621375b0753149f4bf01d8175668"
+    },
+    {
+      "bytes": 1723,
+      "path": "scripts/nh1266_puzzle.py",
+      "sha256": "04ac7ee142ccf43c45c6c4ce401f8a307226cfff71c7f1567551fe223e90410f"
+    },
+    {
+      "bytes": 9866,
+      "path": "scripts/nh1266_setup.py",
+      "sha256": "89fe9510d2906d941c719c2df94af254abe5cc2fa16f10dcccd74c39f9f141c7"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 510,
+      "path": "scripts/nh1266_solver.py",
+      "sha256": "afea35ad21e5ff3cae2769a51e641928c09600307bf03dd53c1a49cd5aeb10d8"
+    },
+    {
+      "bytes": 2975,
+      "path": "scripts/nh1266_width.py",
+      "sha256": "8a32c3b568138bfb0b6206f9086a0eae139afd50d5dac318d8bec0fbacafb397"
+    }
+  ],
+  "law": "Pinned1249 TC/K0; emit, cyclic advance, identity/3cycle/two swaps; move0identity; original no-double reader exclusion and unknown order",
+  "qualification": "EN/FI k1/4/8 development; 10 fullkey roundtrips; n6,7,8 exhaustive name/move sets; supplied-name1256k26;2faults",
+  "seeds": {
+    "W5": 1266000060000,
+    "cohort26": 1266000050000,
+    "pilot16": 1266000040000,
+    "pilot26": 1266000030000,
+    "pilot8": 1266000020000,
+    "qualification": 1266000010000
+  },
+  "solver": "Opening exact depth layers for30s; 1260 soft ordering240s (supplied names120s); legal top8-per-letter beam64 with exact physical name completion at EVERY candidate; resume exact layers to585s; depth1,2,4,8,12,20,32,48,72,104,136; no full-text fold; whole move selectors and observed names retract on unsat cores; no heuristic hard domains.",
+  "success": "Exact legal all1027 physical,pull and decoder replay. Stop first0/2 plant pilot; k8=2/2,k26<2/2 permits16. k26=2/2 permits4plants2nulls,>=3/4 and0nullkeys permitsW5 two+two. No owner plaintext-recovery gate credit: all practice letters supplied.",
+  "synthetic_only": true,
+  "threads_per_worker": 1,
+  "time_seconds": 600,
+  "top1": "Returned exact key, else latest exact layer candidate, else soft table; retain raw soft arrays separately. Same true queried moved-row masks for plants and paired shuffles.",
+  "utc": "2026-11-10T17:21:52.774513+00:00",
+  "workers": 2
+}
