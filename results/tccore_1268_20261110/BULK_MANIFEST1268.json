@@ -1,5 +1,5 @@
 {
-  "bytes": 44288684,
+  "bytes": 44292847,
   "commands": [
     "python -B scripts/cg1268_stage0.py",
     "python -B scripts/cg1268_checks.py (after stage0 control)",
@@ -338,9 +338,19 @@
       "sha256": "5381d99d74fe2cc145d1b5317aae2b46f1c3d8ec1f8e7421353c919fd4fdb7c9"
     },
     {
-      "bytes": 0,
+      "bytes": 901,
       "path": "generated/cg1268/finish.log",
+      "sha256": "ffad0a34749c1c2abcaceaa1a74494accc65ce6d33c8a85b861abc214a4457ea"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/cg1268/finish_final.log",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3262,
+      "path": "generated/cg1268/finish_polish.log",
+      "sha256": "e78778634ceb6e53fe26996c829bd4c827227e9ec5aacc4528276ba2e7223e21"
     },
     {
       "bytes": 669,
@@ -1374,5 +1384,5 @@
     }
   ],
   "reproduction": "Run in fresh owned storage after reconstructing anchor.json from the recorded UTC start and a new monotonic anchor; preserve existing outputs. Prior1265/1261/1259 graded synthetic packets are exact pinned dependencies. Public source raw/body hashes and selection metadata retained.",
-  "utc": "2026-11-10T18:59:14.589786+00:00"
+  "utc": "2026-11-10T19:00:24.923467+00:00"
 }

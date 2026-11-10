@@ -65,7 +65,7 @@ def report():
  if cohort:cohort_text=f"At W({cohort['support']}), cohort {cohort['certified']}/4 certified; {cohort['null_legal']}/2 nulls gave a legal key. Result: {'PASS'if cohort['passed']else'FAIL'}."
  else:cohort_text='Cohort not run: no width passed the complete fresh rule.'
  widthtext=''
- if widths:widthtext='\n|s|Plants certified|Plant moved-row top1|Shuffle top1|Complete rule|\n|---|---:|---:|---:|---|\n'+'\n'.join(widths)+'\n'
+ if widths:widthtext='\n|s|Plants certified|Plant moved-row top-1|Shuffle top-1|Complete rule|\n|---|---:|---:|---:|---|\n'+'\n'.join(widths)+'\n'
  exchanges=[]
  for row in ladder['rows']:
   g=read(R/('GRADE_width'+str(row['support'])+'.json'))
@@ -77,14 +77,14 @@ def report():
   stress=' Controlled degraded W(6): '+str(degraded['certified'])+'/2 certificates; '+('passes'if degraded['passed']else'fails')+' positive-exchange requirement.'
  sum_seconds=sum(r['seconds']for r in rows);satconflicts=sum((r.get('progress')or{}).get('sat',{}).get('conflicts',0)for r in rows);arcvisits=sum((r.get('progress')or{}).get('propagation',{}).get('arc_visits',0)for r in rows)
  integration=optional('PIPELINE_INTEGRATION1268');integration_text=''
- if integration:integration_text=f" A pre-freeze oldW(6) integration replay returned restricted UNSAT in{integration['seconds']:.1f}s; its120s warm fit completed{integration['warm_iterations']}iterations versus the prior{integration['prior_warm_iterations']}. No settings were retuned in response."
- note=f'''# TCCORE — step1268
+ if integration:integration_text=f" A pre-freeze old W(6) integration replay returned restricted UNSAT in {integration['seconds']:.1f}s; its 120s warm fit completed {integration['warm_iterations']} iterations versus the prior {integration['prior_warm_iterations']}. No settings were retuned in response."
+ note=f'''# TCCORE — step 1268
 
 **{answer}** Whole text and card names were supplied. No newly recovered readable passage, Eye input/fit, hidden-name result or owner-gate credit.
 
-Design(a) was chosen before testing: one sparse SAT model with explicit exactly-s support membership, action row/column bijections, derangement and reader legality. It considers all supports in the declared pool. Sound all-word arc consistency propagates pool-restricted cyclic transitions and action facts; every remaining word edge is encoded eagerly. Warm values choose phases only, with no value/support assumptions or core swaps. The old1265 superset backend already allowed variable support implicitly via diagonal literals, so this comparison tests the **combined sparse encoding and propagation**, not membership literals alone.
+Design (a) was chosen before testing: one sparse SAT model with explicit exactly-s support membership, action row/column bijections, derangement and reader legality. It considers all supports in the declared pool. Sound all-word arc consistency propagates pool-restricted cyclic transitions and action facts; every remaining word edge is encoded eagerly. Warm values choose phases only, with no value/support assumptions or core swaps. The old 1265 superset backend already allowed variable support implicitly via diagonal literals, so this comparison tests the **combined sparse encoding and propagation**, not membership literals alone.
 
-The 1265 fitter, 1261 converter/certifier and selector patch are hash-pinned. Reader-feasible initialization is applied only in task-owned copies. Checks:10/10 full-size round trips (10,270characters),3/3 prior exhaustive comparisons,2/2 oldW(6) certificates,5/5 new reduced-deck complete solution sets (including multiple-support alternatives),2/2 faults rejected. Repaired English shuffle: {control['status']} in {control['seconds']:.1f}s inclusive (400s fit; inherited exact-stage timing{control['exact_backend_seconds']:.2f}s separately recorded).{integration_text}
+The 1265 fitter, 1261 converter/certifier and selector patch are hash-pinned. Reader-feasible initialization is applied only in task-owned copies. Checks: 10/10 full-size round trips (10,270 characters), 3/3 prior exhaustive comparisons, 2/2 old W(6) certificates, 5/5 new reduced-deck complete solution sets (including multiple-support alternatives), 2/2 faults rejected. Repaired English shuffle: {control['status']} in {control['seconds']:.1f}s inclusive (400s fit; inherited exact-stage timing {control['exact_backend_seconds']:.2f}s separately recorded).{integration_text}
 
 |Previously graded case|+2 wrong rows|+4 wrong rows|+8 wrong rows|
 |---|---:|---:|---:|
@@ -92,16 +92,16 @@ The 1265 fitter, 1261 converter/certifier and selector patch are hash-pinned. Re
 
 All {n} certified keys re-encrypt every message through independent physical/pull encoders and decode to the supplied text. Calls total {sum_seconds:.1f} worker-seconds; range {min(r['seconds']for r in rows):.1f}–{max(r['seconds']for r in rows):.1f}s. Exact propagation made {arcvisits:,} arc visits; SAT conflicts {satconflicts:,}. No assumption cores were used. The 12/18 diagnosis rule {'passes'if d['success']else'fails'}.
 
-Ranked-pool completeness on the old warm tables: {pooltext}. None of r2/4/8/16 contains every letter’s planted support. This is a distinct support-finding wall; a different legal unqueried action can still suffice.
+Ranked-pool completeness on the old warm tables: {pooltext}. None of r=2/4/8/16 contains every letter’s planted support. This is a distinct support-finding wall; a different legal unqueried action can still suffice.
 
-Fresh600s pipeline was committed before plants: unchanged120s warm/400s support fitter and top8/beam64 converter, plus repaired selector and this exact backend. Candidate pools use the original warm ranking, r2/4/8/16; remaining exact time shares .125/.20/.275/.40, with all unused time available at r16. Complete width rule: both EN/FI plant certificates, ≥90% queried moved-row top1 plants, ≤10% shuffles, both shuffles UNSAT/capped with no legal key. All outputs sealed before grading. Eight exact-ID public works and linked aliases were checked; source law is A27-folded, copy-projected prose, not an assertion of untouched natural passages.
+Fresh 600s pipeline was committed before plants: unchanged 120s warm/400s support fitter and top 8/beam 64 converter, plus repaired selector and this exact backend. Candidate pools use the original warm ranking, r=2/4/8/16; remaining exact time shares .125/.20/.275/.40, with all unused time available at r=16. Complete width rule: both EN/FI plant certificates, ≥90% queried moved-row top-1 plants, ≤10% shuffles, both shuffles UNSAT/capped with no legal key. All outputs sealed before grading. Eight exact-ID public works and linked aliases were checked; source law is A27-folded, copy-projected prose, not an assertion of untouched natural passages.
 {widthtext}
 Fresh call seconds: {'; '.join(fresh_seconds)or'not run'}. Fresh warm coverage: {'; '.join(fresh_coverage)or'not run'}. Support exchange counts: {'; '.join(exchanges)or'fresh ladder not authorized'}.{stress} {cohort_text}
 
-Start2026-11-10T18:20:10Z;3.5h measured-awake cap; report checkpoint{elapsed:.1f}s. Two single-thread workers at most; all task/temp/cache/bulk writes local under generated/cg1268. Shared ledgers and historical scientific files preserved. Capped/restricted-pool failure remains UNKNOWN for family exclusion. Compact receipts: results/tccore_1268_20261110/; code: scripts/cg1268_*.py.
+Start 2026-11-10T18:20:10Z; 3.5h measured-awake cap; report checkpoint {elapsed:.1f}s. Two single-thread workers at most; all task/temp/cache/bulk writes local under generated/cg1268. Shared ledgers and historical scientific files preserved. Capped/restricted-pool failure remains UNKNOWN for family exclusion. Compact receipts: results/tccore_1268_20261110/; code: scripts/cg1268_*.py.
 '''
  (ROOT/'notes/TCCORE_20261110.md').write_text(note)
- if highest is None:next_task='Expand ranked W(6) support pools using exact contradiction explanations on fresh synthetic plants within the same600s budget.'
+ if highest is None:next_task='Expand ranked W(6) support pools using exact contradiction explanations on fresh synthetic plants within the same 600s budget.'
  elif not cohort or not cohort['passed']:next_task=f'Diagnose support-pool completeness and exact propagation on the fresh W({highest}) cohort failures without Eye fitting.'
  else:next_task=f'Test partial supplied-text recovery at W({highest}) with this frozen support-membership certifier on fresh synthetic plants.'
  summary=f'The sparse support-membership exact backend certified {n}/18 supplied supersets versus 3/18 previously; fresh widest passing width is {widest}. Whole text and card names were supplied, with no new readable text or Eye recovery claim.'
@@ -112,9 +112,9 @@ Start2026-11-10T18:20:10Z;3.5h measured-awake cap; report checkpoint{elapsed:.1f
 |Date|Step|Tier|Result|Scope/receipt|
 |---|---|---|---|---|
 |2026-11-10|1268|Tier1|Exact supplied-superset diagnosis {n}/18 versus 3/18|W(6/8), true support+2/4/8 wrong rows;300s/call; DIAGNOSIS1268.json|
-|2026-11-10|1268|Tier1|Every-letter true-support coverage needs75–83of83cards|Old1261/1259tables; none complete at r≤16; POOL_COVERAGE1268.json|
+|2026-11-10|1268|Tier1|Every-letter true-support coverage needs 75–83 of 83 cards|Old 1261/1259 tables; none complete at r≤16; POOL_COVERAGE1268.json|
 |2026-11-10|1268|Tier1|Fresh widest complete passing width: {widest}; {cohort_text}|Synthetic supplied whole text and names; seals and exact replay; no owner-gate credit|
-|2026-11-10|1268|Tracked number|solver=sparse membership SAT+exact word AC; family=W(s),k26; known letters=whole text1027plus card names; budget=600s inclusive|version=cg1268_exact.py/FRESH_FREEZE1268; diagnostic budget300s|
+|2026-11-10|1268|Tracked number|solver=sparse membership SAT+exact word AC; family=W(s), k=26; known letters=whole text 1027 plus card names; budget=600s inclusive|version=cg1268_exact.py/FRESH_FREEZE1268; diagnostic budget300s|
 
 NEXT: {next_task}
 '''
