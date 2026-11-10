@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1249 -->
+## Daily summary — November 10, 2026, step 1249
+
+We are measuring how many missing letter moves the card solver can recover when the full practice text is supplied.
+We reserved two new English stories and two new Finnish stories before making any practice puzzles.
+The comparison will hide the same fixed mix of common and rare letter moves at each level.
+A second solver will be designed only after the first failures show where the search stalls.
+No real Eye message will be fitted or decoded in this experiment.
+<!-- END_DAILY_STEP1249 -->
+
 <!-- BEGIN_DAILY_STEP1245 -->
 ## Daily summary — November 10, 2026, step 1245
 
