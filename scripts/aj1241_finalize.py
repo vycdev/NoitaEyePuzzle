@@ -24,7 +24,7 @@ def main():
   for b in (300,1200,3600):
    ss=[r for r in rows if r['rung']==rung and r['budget']==b];pp=[r for r in ss if r['kind']=='plant'];nn=[r for r in ss if r['kind']=='null'];summary.append(dict(rung=rung,budget=b,plant_correct=[r['correct']for r in pp],plant_depth=[r['max_depth']for r in pp],plant_status=[r['status']for r in pp],plant_peak_MiB=[round(r['peak_RSS_bytes']/2**20,2)for r in pp],owner=sum(r['owner_success']for r in pp),strict=sum(r['strict_Klein']for r in pp),nulls=len(nn),readable_nulls=sum(r['readable']for r in nn)))
  dump('SUMMARY1241',dict(utc=utc(),pilot=summary,chosen=p['chosen'],tail=[t['rows']for t in tails],tail_variant_cases=len(variant_rows),tail_variant_owner_success=variant_success,tail_variant_strict_Klein=variant_strict,tail_variant_readability=[r['readable']for r in variant_rows],Eye_calls=0,owner_gate_calls=0,readable_Eye=False,elapsed_seconds=elapsed,children=count,reaped=count,peak_workers=peak,active_children=0))
- source=read(R/'SOURCES1241.json');sl='\n'.join(f"- {b['role']} / {b['language']}: [{b['title']}]({b['url']}) (`{b['book']}`)."for b in source['books']);table=[]
+ source=read(R/'SOURCES1241.json');qa=read(R/'SOURCE_QA1241.json');profile=read(R/'BUDGET_PROFILE1241.json');post=read(R/'SOURCE_POSTCHECK1241.json');sl='\n'.join(f"- {b['role']} / {b['language']}: [{b['title']}]({b['url']}) (`{b['book']}`)."for b in source['books']);table=[]
  for r in rows:
   first=r['first_wrong']if r['status']=='SAT'else r.get('partial_first_wrong');partial=f"{r.get('partial_latent_correct',0)}/{r.get('partial_assigned',0)}"
   table.append(f"|{r['rung']}|{r['budget']}|{r['case']}|{r['correct']}|{partial}|{first}|{r['max_depth']}|{r['status']}|{r['peak_RSS_bytes']/2**20:.2f}|{int(r['owner_success'])}/{int(r['strict_Klein'])}|")
@@ -51,6 +51,8 @@ ACTDEC solver scripts are reconstructed from **b002da3ae**, S3 from **02816852c*
 {sl}
 
 All four Finnish sources are public Wikisource narratives; distinct chapters remain one book. Two English and two Finnish books supply pilot language tables; the separate four gate sources supply no training or pilot plants. Every planted 12-character tree branch comes verbatim from a real paragraph start in its own book, using blank-line/HTML-block boundaries rather than hard-wrapped lines. Each packet uses one book; the initial pilot uses the first development book per language and the tail uses the second. The 12-character strings overwrite independent raw source windows before the remaining 1238 engineered copy, palindrome and neutral-word edits. Their unknown continuations therefore do not necessarily continue the selected paragraph. SOURCE_QA1241 independently verifies the declared paragraph boundaries and crib bytes after all outputs are sealed, and measures following-character agreement without changing any grade. These are conditional source priors, not unedited natural prose or an assertion about the Eye language.
+
+Source audit: **{qa['verified_body_prefixes']}/{qa['verified_body_prefixes']} body prefixes verified**; the following twelve-character spans agree with the same natural paragraph in **{qa['following_equal']}/{qa['following_compared']}** cells. This documents the engineered splice; it does not establish a cause of any recovery failure. Final exact-token reservation audit through 1240: disjoint={post['disjoint']}, collisions={post['collisions']}.
 
 The exact baseline and instrumented engine both pass **28/28 known-key packets (28,756 characters) and 4/4 faults**, across the 14 late designs. The r1 all-different filter also passes 200 six-card exhaustive checks. The frozen search uses pinned r1 propagation, 15/30/55-percent restarts and widths **512/2048/8192 at 300 s**, **2048/8192/32768 at 1200 s**, **8192/32768/131072 at 3600 s**. Clock polling occurs every state. Instrumentation records the deepest consistent partial assignment and macOS `getrusage` peak RSS. No new cipher/source constraint is supplied to the search. All frozen code and metadata guards still match at closeout.
 
@@ -82,6 +84,10 @@ Tail rounds use fresh seeds and the second development book per language, under 
 |---:|---|---|---:|---|---:|---|---|---:|---|---:|---:|
 {chr(10).join(tt)}
 
+The successful variant outputs have {', '.join(str(r['correct'])+'/1027'for r in variant_rows if r['owner_success'])} correct characters. Their remaining differences are certified by returned legal keys and exact independent full re-encryption; strict Klein classification is separate. Successful engineered surfaces rejected by unchanged A27 v3: {sum(r['owner_success']and not r['readable']for r in variant_rows)}. Human-recognizable prose fragments are synthetic, and no Eye text was read. This does not demonstrate a 300-second call: the nominal budget controls starting width/restart settings, and the successful calls used the frozen 2460-second settings even though they ended earlier.
+
+Across completed calls, peak RSS is {profile['max_peak_RSS_bytes']/2**20:.2f} MiB per worker, below 6 GB. Maximum reported cap overrun is {profile['max_reported_overshoot_seconds']:.3f} seconds; all such outputs fail and earn zero recovery/gate credit. Search and return/cleanup time are not separately measured. BUDGET_PROFILE1241 preserves exact elapsed/counter rows.
+
 The optional transport audit records four SAT claims and their declared output hashes/A27 rejection flags from the allowed finished-job CHECKPOINT/RESULT metadata. Those hashes were not independently recomputed from the raw packets. Independent raw returned-packet replay is blocked: all four raw paths are outside the expressly allowed long-job `results/` tree, under `generated/cr1235/transport_jobrun/outputs`. No outside-allowlist packet was read or hashed; worker replay claims remain claims, not new independent checks.
 
 ## Preservation and reproduction
@@ -100,7 +106,7 @@ The decoder passed its checks with known keys, but searches lasting up to twenty
 | ID | Hypothesis | Expected observation | Test | Result | Numerical line |
 |---|---|---|---|---|---|
 | ACTJOB1241-SCALE | A wider beam and longer budget powers ciphertext-only or whole-opening ACTDEC recovery | R >=1/2 with depth growth or OT12 2/2 after300s failure, exact legal replay | Frozen fresh paired pilot and protected shuffle; strict Klein count separate | UNCLEAR | {json.dumps(summary,separators=(',',':'))} |
-| ACTJOB1241-TAIL | More budget transfers to fresh source/key draws | Complete legal plant decodes at largest fitting budget | Pushed fresh-round freezes; no job alteration or gate credit | UNCLEAR | {len(tails)} rounds, {sum(len(t['rows'])for t in tails)} calls |
+| ACTJOB1241-TAIL | More budget and less frequent matching transfer to fresh source/key draws | Complete legal plant decodes at largest fitting budget | Pushed fresh-round freezes; no job alteration or gate credit | UNCLEAR | {len(tails)} rounds, {sum(len(t['rows'])for t in tails)} calls; amortized matching {variant_success}/{len(variant_rows)} owner, {variant_strict}/{len(variant_rows)} strict; successful counts {','.join(str(r['correct'])for r in variant_rows if r['owner_success'])}/1027; no owner gate or Eye run |
 | ACTJOB1241-TRANSPORT | Returned contrast SAT packets independently replay | Four legal full ciphertext replays from returned keys | Allowed finished-job results metadata audit | UNCLEAR | 4 SAT/A27-rejected claims; raw packets outside allowed results tree, so0 independent returned-output replays |
 
 Report: [ACTJOB](../ACTJOB_20261110.md). Capped/pruned searches remain UNKNOWN for model exclusion.

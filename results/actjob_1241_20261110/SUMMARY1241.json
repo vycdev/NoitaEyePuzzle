@@ -1,0 +1,377 @@
+{
+  "Eye_calls": 0,
+  "active_children": 0,
+  "children": 146,
+  "chosen": {
+    "budget": null,
+    "reason": "No rung meets frozen owner-success, budget-growth and matched-null eligibility.",
+    "route": null
+  },
+  "elapsed_seconds": 13163.317416,
+  "owner_gate_calls": 0,
+  "peak_workers": 2,
+  "pilot": [
+    {
+      "budget": 300,
+      "nulls": 1,
+      "owner": 0,
+      "plant_correct": [
+        0,
+        0
+      ],
+      "plant_depth": [
+        39,
+        36
+      ],
+      "plant_peak_MiB": [
+        121.06,
+        121.05
+      ],
+      "plant_status": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "readable_nulls": 0,
+      "rung": "R",
+      "strict": 0
+    },
+    {
+      "budget": 1200,
+      "nulls": 1,
+      "owner": 0,
+      "plant_correct": [
+        0,
+        0
+      ],
+      "plant_depth": [
+        57,
+        48
+      ],
+      "plant_peak_MiB": [
+        462.52,
+        461.8
+      ],
+      "plant_status": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "readable_nulls": 0,
+      "rung": "R",
+      "strict": 0
+    },
+    {
+      "budget": 3600,
+      "nulls": 0,
+      "owner": 0,
+      "plant_correct": [],
+      "plant_depth": [],
+      "plant_peak_MiB": [],
+      "plant_status": [],
+      "readable_nulls": 0,
+      "rung": "R",
+      "strict": 0
+    },
+    {
+      "budget": 300,
+      "nulls": 1,
+      "owner": 0,
+      "plant_correct": [
+        0,
+        0
+      ],
+      "plant_depth": [
+        186,
+        186
+      ],
+      "plant_peak_MiB": [
+        121.08,
+        121.08
+      ],
+      "plant_status": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "readable_nulls": 0,
+      "rung": "OT12",
+      "strict": 0
+    },
+    {
+      "budget": 1200,
+      "nulls": 1,
+      "owner": 0,
+      "plant_correct": [
+        0,
+        0
+      ],
+      "plant_depth": [
+        193,
+        206
+      ],
+      "plant_peak_MiB": [
+        464.03,
+        463.97
+      ],
+      "plant_status": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "readable_nulls": 0,
+      "rung": "OT12",
+      "strict": 0
+    },
+    {
+      "budget": 3600,
+      "nulls": 0,
+      "owner": 0,
+      "plant_correct": [],
+      "plant_depth": [],
+      "plant_peak_MiB": [],
+      "plant_status": [],
+      "readable_nulls": 0,
+      "rung": "OT12",
+      "strict": 0
+    }
+  ],
+  "readable_Eye": false,
+  "reaped": 146,
+  "tail": [
+    [
+      {
+        "budget": 3600,
+        "case": "tail1EN",
+        "correct": 0,
+        "engine": "pilot",
+        "exact": false,
+        "first_wrong": null,
+        "kind": "plant",
+        "language": "EN",
+        "leaves": 0,
+        "max_depth": 232,
+        "native_seconds": 3602.08,
+        "nodes": 434676,
+        "owner_success": false,
+        "partial_assigned": 243,
+        "partial_first_wrong": [
+          6,
+          32
+        ],
+        "partial_latent_correct": 240,
+        "peak_RSS_bytes": 1506492416,
+        "readable": false,
+        "restarts": 3,
+        "rung": "OT12",
+        "status": "CAPPED",
+        "strict_Klein": false
+      },
+      {
+        "budget": 3600,
+        "case": "tail1FI",
+        "correct": 0,
+        "engine": "pilot",
+        "exact": false,
+        "first_wrong": null,
+        "kind": "plant",
+        "language": "FI",
+        "leaves": 0,
+        "max_depth": 215,
+        "native_seconds": 3602.5,
+        "nodes": 318895,
+        "owner_success": false,
+        "partial_assigned": 216,
+        "partial_first_wrong": [
+          4,
+          13
+        ],
+        "partial_latent_correct": 213,
+        "peak_RSS_bytes": 1641480192,
+        "readable": false,
+        "restarts": 3,
+        "rung": "OT12",
+        "status": "CAPPED",
+        "strict_Klein": false
+      }
+    ],
+    [
+      {
+        "budget": 2460,
+        "case": "tail2EN",
+        "certificate": "Returned legal key plus full independent1027cell replay witnesses this exact alternative plaintext for the same ciphertext.",
+        "correct": 1026,
+        "differences": [
+          {
+            "body": 2,
+            "planted": 22,
+            "position": 98,
+            "recovered": 9
+          }
+        ],
+        "differences_certified": true,
+        "engine": "amortized_matching",
+        "exact": false,
+        "features": {
+          "accepted_v3": false,
+          "ascending_pair_fraction": 0.4583333333333333,
+          "llr": -1.0006574818810028,
+          "oov_chars": 635,
+          "pair_count": 168,
+          "repeat_trigram_fraction": 0.0,
+          "score": -4160.071611682713,
+          "unigram_cost": 2101.0035845102193
+        },
+        "first_wrong": [
+          2,
+          98
+        ],
+        "kind": "plant",
+        "language": "EN",
+        "leaves": 1,
+        "max_depth": 1027,
+        "native_seconds": 118.604,
+        "nodes": 184198,
+        "owner_success": true,
+        "partial_assigned": 1027,
+        "partial_first_wrong": [
+          2,
+          98
+        ],
+        "partial_latent_correct": 1026,
+        "peak_RSS_bytes": 126877696,
+        "readable": false,
+        "restarts": 1,
+        "rung": "OT12",
+        "status": "SAT",
+        "strict_Klein": false,
+        "valid": true
+      },
+      {
+        "budget": 2460,
+        "case": "tail2FI",
+        "certificate": "Returned legal key plus full independent1027cell replay witnesses this exact alternative plaintext for the same ciphertext.",
+        "correct": 1024,
+        "differences": [
+          {
+            "body": 1,
+            "planted": 9,
+            "position": 101,
+            "recovered": 23
+          },
+          {
+            "body": 3,
+            "planted": 20,
+            "position": 98,
+            "recovered": 16
+          },
+          {
+            "body": 8,
+            "planted": 17,
+            "position": 102,
+            "recovered": 16
+          }
+        ],
+        "differences_certified": true,
+        "engine": "amortized_matching",
+        "exact": false,
+        "features": {
+          "accepted_v3": false,
+          "ascending_pair_fraction": 0.53125,
+          "llr": -0.0763980016989182,
+          "oov_chars": 813,
+          "pair_count": 128,
+          "repeat_trigram_fraction": 0.0,
+          "score": -5388.516499119205,
+          "unigram_cost": 1883.1563321596075
+        },
+        "first_wrong": [
+          1,
+          101
+        ],
+        "kind": "plant",
+        "language": "FI",
+        "leaves": 1,
+        "max_depth": 1027,
+        "native_seconds": 141.082,
+        "nodes": 94585,
+        "owner_success": true,
+        "partial_assigned": 1027,
+        "partial_first_wrong": [
+          1,
+          101
+        ],
+        "partial_latent_correct": 1024,
+        "peak_RSS_bytes": 126861312,
+        "readable": false,
+        "restarts": 1,
+        "rung": "OT12",
+        "status": "SAT",
+        "strict_Klein": false,
+        "valid": true
+      }
+    ],
+    [
+      {
+        "budget": 2340,
+        "case": "tail3EN",
+        "correct": 0,
+        "engine": "amortized_matching",
+        "exact": false,
+        "first_wrong": null,
+        "kind": "plant",
+        "language": "EN",
+        "leaves": 0,
+        "max_depth": 341,
+        "native_seconds": 2340.13,
+        "nodes": 3198469,
+        "owner_success": false,
+        "partial_assigned": 359,
+        "partial_first_wrong": [
+          0,
+          25
+        ],
+        "partial_latent_correct": 335,
+        "peak_RSS_bytes": 1924710400,
+        "readable": false,
+        "restarts": 3,
+        "rung": "OT12",
+        "status": "CAPPED",
+        "strict_Klein": false
+      },
+      {
+        "budget": 2340,
+        "case": "tail3FI",
+        "correct": 0,
+        "engine": "amortized_matching",
+        "exact": false,
+        "first_wrong": null,
+        "kind": "plant",
+        "language": "FI",
+        "leaves": 0,
+        "max_depth": 530,
+        "native_seconds": 1656.72,
+        "nodes": 2226207,
+        "owner_success": false,
+        "partial_assigned": 671,
+        "partial_first_wrong": [
+          5,
+          51
+        ],
+        "partial_latent_correct": 668,
+        "peak_RSS_bytes": 1924726784,
+        "readable": false,
+        "restarts": 3,
+        "rung": "OT12",
+        "status": "BEAM_EXHAUSTED",
+        "strict_Klein": false
+      }
+    ]
+  ],
+  "tail_variant_cases": 4,
+  "tail_variant_owner_success": 2,
+  "tail_variant_readability": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "tail_variant_strict_Klein": 0,
+  "utc": "2026-11-10T05:46:53.511734+00:00"
+}

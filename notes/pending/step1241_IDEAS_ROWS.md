@@ -1,0 +1,13 @@
+# Step 1241 pending Tier 1 rows
+
+The decoder passed its checks with known keys, but searches lasting up to twenty minutes recovered no complete pilot text. An adjusted search recovered 2 of 4 fresh planted texts under the owner's rule; no Eye input was decoded and the long job remained unsubmitted.
+
+| ID | Hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|---|
+| ACTJOB1241-SCALE | A wider beam and longer budget powers ciphertext-only or whole-opening ACTDEC recovery | R >=1/2 with depth growth or OT12 2/2 after300s failure, exact legal replay | Frozen fresh paired pilot and protected shuffle; strict Klein count separate | UNCLEAR | [{"rung":"R","budget":300,"plant_correct":[0,0],"plant_depth":[39,36],"plant_status":["CAPPED","CAPPED"],"plant_peak_MiB":[121.06,121.05],"owner":0,"strict":0,"nulls":1,"readable_nulls":0},{"rung":"R","budget":1200,"plant_correct":[0,0],"plant_depth":[57,48],"plant_status":["CAPPED","CAPPED"],"plant_peak_MiB":[462.52,461.8],"owner":0,"strict":0,"nulls":1,"readable_nulls":0},{"rung":"R","budget":3600,"plant_correct":[],"plant_depth":[],"plant_status":[],"plant_peak_MiB":[],"owner":0,"strict":0,"nulls":0,"readable_nulls":0},{"rung":"OT12","budget":300,"plant_correct":[0,0],"plant_depth":[186,186],"plant_status":["CAPPED","CAPPED"],"plant_peak_MiB":[121.08,121.08],"owner":0,"strict":0,"nulls":1,"readable_nulls":0},{"rung":"OT12","budget":1200,"plant_correct":[0,0],"plant_depth":[193,206],"plant_status":["CAPPED","CAPPED"],"plant_peak_MiB":[464.03,463.97],"owner":0,"strict":0,"nulls":1,"readable_nulls":0},{"rung":"OT12","budget":3600,"plant_correct":[],"plant_depth":[],"plant_status":[],"plant_peak_MiB":[],"owner":0,"strict":0,"nulls":0,"readable_nulls":0}] |
+| ACTJOB1241-TAIL | More budget and less frequent matching transfer to fresh source/key draws | Complete legal plant decodes at largest fitting budget | Pushed fresh-round freezes; no job alteration or gate credit | UNCLEAR | 3 rounds, 6 calls; amortized matching 2/4 owner, 0/4 strict; successful counts 1026,1024/1027; no owner gate or Eye run |
+| ACTJOB1241-TRANSPORT | Returned contrast SAT packets independently replay | Four legal full ciphertext replays from returned keys | Allowed finished-job results metadata audit | UNCLEAR | 4 SAT/A27-rejected claims; raw packets outside allowed results tree, so0 independent returned-output replays |
+
+Report: [ACTJOB](../ACTJOB_20261110.md). Capped/pruned searches remain UNKNOWN for model exclusion.
+
+NEXT: Freeze and gate the amortized-matching OT12 decoder on four fresh held-back plants and matched nulls at its successful budget.
