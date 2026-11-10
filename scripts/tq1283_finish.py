@@ -68,13 +68,19 @@ NEXT: {nexttask}
         for p in sorted(pending.glob('*_IDEAS_ROWS.md')):
             rec=pin(p);body=p.read_text()
             # A pending file lived one directory deeper than IDEAS.md.
-            body=re.sub(r'\]\(\.\./([^/)]+\.md)([#)][^\n]*)',r'](\1\2',body)
+            def rebase_link(match):
+                target=match[2]
+                if not target.startswith('../'):return match[0]
+                path,sep,anchor=target.partition('#');resolved=(p.parent/path).resolve()
+                if not resolved.is_relative_to(ROOT):return match[0]
+                return match[1]+os.path.relpath(resolved,ROOT/'notes')+(sep+anchor if sep else '')+match[3]
+            body=re.sub(r'(\[[^\]\n]*\]\()([^\s)]+)(\))',rebase_link,body)
             marker=f'<!-- FOLDED1283 {rec["path"]} {rec["sha256"]} -->'
             if marker not in ledger:ledger+='\n\n'+marker+'\n'+body.rstrip()+'\n'
             p.unlink();folds.append(rec)
     priorfold=read(R/'LEDGER_FOLD.json')['rows'] if (R/'LEDGER_FOLD.json').exists() else []
     merged=priorfold+[f for f in folds if f['path'] not in {p['path'] for p in priorfold}]
-    dump('LEDGER_FOLD',dict(rows=merged,only_relative_note_links_adjusted=True))
+    dump('LEDGER_FOLD',dict(rows=merged,relative_markdown_links_rebased=True))
     p29=[r for r in base if r['p']==29]
     desc='; '.join(f'{r["tag"]} {r.get("characters_correct","unavailable")}/1027 chars,{r.get("names_correct","unavailable")}/{r["p"]} names,{r["status"]}' for r in plants)
     daily=f'''<!-- BEGIN_DAILY_STEP1283 -->
@@ -149,6 +155,18 @@ NEXT: Build a constraint-guided hidden-letter prefix beam at29 cards, with exact
             if not any(e['path']=='notes/TCHYBRID_20261110.md' for e in target['evidence']):
                 target['evidence'].append(dict(label='Step1284 true62-name prerequisite1/2; hybrid/development/fresh not run',path='notes/TCHYBRID_20261110.md'))
                 target['observed']+=' Step1284 TCHYBRID full-size p83 whole-text true62-name prerequisite1/2: EN SAT276.581s;FI CAPPED587.441s,depth12/20,15 retractions. Five known-key controls/5135chars pass; hybrid/dev/fresh/null not run, zero recovery-gate credit.'
+    if any('1285' in f['path'] for f in folds):
+        for target in (node,deck):
+            if not any(e['path']=='notes/TCSTALL_20261110.md' for e in target['evidence']):
+                target['evidence'].append(dict(label='Step1285 all83-name FI control also stalls;0/10 depth20 diagnostics',path='notes/TCSTALL_20261110.md'))
+                target['observed']+=' Step1285 TCSTALL: names62 EN1/1,FI0/1; all83 FI0/1. Ten diagnostic variants0/10 depth20 completions/certificates; unused six FI moves prove>=2^120.854 equivalent keys. Partial-key duplication rate unmeasured; names-unknown/dev/fresh/null not run. Replays5 full certificates/74 prefixes/3960chars; all17 children reaped.'
+    if any('1286' in f['path'] for f in folds):
+        detector=next(n for n in data['nodes'] if n['id']=='isomorph-selection-matched')
+        if not any(e['path']=='notes/EDITDRIFT_20261111.md' for e in detector['evidence']):
+            detector['evidence'].append(dict(label='Step1286 short-edit detector loses oracle separation; mandatory power fails',path='notes/EDITDRIFT_20261111.md'))
+            detector['observed']+=' Step1286 EDITDRIFT: algebra200/200;80 bilingual pilot plants and400 C0nd references; strict wins EN0/10 FI0/10, only1/10 and3/10 L1249 packets have12 primary cards. S3 direct agreement7/12,U10/27; all940/all6216 branch endpoints descriptive;480 exact repairs,0 caps.'
+            detector['limits']+=' Step1286 mandatory detector power fails: no width ceiling, free-move rejection, authenticated copies, named letters or Eye recovery permission. Keep fact48 closure-enriched2/3 separate from its zero primary cards; largest tested unrejected W(s) remainsW16.'
+            detector['next']='Build and power-test a repeat detector linking runs across one or two aligned edits on fresh synthetic plants.'
     if any('1282' in f['path'] for f in folds):
         affine=next(n for n in data['nodes'] if n['id']=='idea-marathon-five-passage-groupoid')
         if not any(e['path']=='notes/AFFINEREP_20261110.md' for e in affine['evidence']):
