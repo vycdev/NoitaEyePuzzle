@@ -1,5 +1,5 @@
 {
-  "audit_revision": "83b4976a550d2e1413cba7c3efe120457173f9db",
+  "audit_revision": "5cecba0df657300f1873cdbfcb29c0fc921fb1d4",
   "before_any_plant": true,
   "books": [
     {
@@ -45,44 +45,45 @@
       "url": "https://fi.wikisource.org/wiki/Erinomainen_mies"
     },
     {
-      "alias_check": "PG ID plus whole normalized title against all provider reservation metadata.",
+      "alias_check": "PG ID and whole normalized title compared across every committed provider reservation; no other provider IDs in source header.",
       "body": {
-        "bytes": 52939,
-        "path": "generated/sb1250/books/PG75300.json",
-        "sha256": "088372637d39b6a7350d7d333380487111000df92b718d7dc38724398006791e"
+        "bytes": 179895,
+        "path": "generated/sb1250/books/PG75304.json",
+        "sha256": "a81fb2bed60185a0df6c205a100448e5e337788dccc72a4c2681b33ee409cc98"
       },
-      "genre": "narrative prose preflight",
-      "id": "PG:75300",
+      "genre": "narrative novel; manually selected by title and prose preflight",
+      "id": "PG:75304",
       "language": "EN",
-      "paragraphs": 144,
+      "paragraphs": 292,
       "raw": {
-        "bytes": 94540,
-        "path": "generated/sb1250/books/PG75300.txt",
-        "sha256": "c4a527f96568030028a7f63e2483b51baec4d0b61ac9117f00f9fbe0796807e4"
+        "bytes": 217275,
+        "path": "generated/sb1250/books/PG75304.txt",
+        "sha256": "818439c9c0a9eae44b2757bbec601027c01c0cf3d35ad032fd564711dd2fd727"
       },
-      "title": "Manners for the metropolis",
-      "url": "https://www.gutenberg.org/cache/epub/75300/pg75300.txt"
+      "title": "The house without windows & Eepersip's life there",
+      "url": "https://www.gutenberg.org/cache/epub/75304/pg75304.txt"
     },
     {
-      "alias_check": "PG ID plus whole normalized title against all provider reservation metadata.",
+      "alias_check": "PG ID and whole normalized title compared across every committed provider reservation; no other provider IDs in source header.",
       "body": {
-        "bytes": 385845,
-        "path": "generated/sb1250/books/PG75302.json",
-        "sha256": "5a0961fc8f0a3c90c951dba5841a93aa98ddbacf46f0fd8acddace09070ac3c9"
+        "bytes": 251086,
+        "path": "generated/sb1250/books/PG75307.json",
+        "sha256": "951bebc2ab8209c6630acc4511f78d31fa88ad155e47adfc1fd14fdf1085610e"
       },
-      "genre": "narrative prose preflight",
-      "id": "PG:75302",
+      "genre": "narrative novel; manually selected by title and prose preflight",
+      "id": "PG:75307",
       "language": "EN",
-      "paragraphs": 669,
+      "paragraphs": 571,
       "raw": {
-        "bytes": 446375,
-        "path": "generated/sb1250/books/PG75302.txt",
-        "sha256": "1c097f64d5a71e7b9174608b0c050190d243262822919bce65c71f88f0e6bd81"
+        "bytes": 418629,
+        "path": "generated/sb1250/books/PG75307.txt",
+        "sha256": "4936027644efc5469543ff3fe914a8fd9a9b8044cd143b34b5767f973cc18cb6"
       },
-      "title": "Dyes and dyeing",
-      "url": "https://www.gutenberg.org/cache/epub/75302/pg75302.txt"
+      "title": "The Crow's Inn tragedy",
+      "url": "https://www.gutenberg.org/cache/epub/75307/pg75307.txt"
     }
   ],
+  "initial_reservations_preserved": true,
   "metadata": [
     {
       "path": "results/a4_census48_1066_20261105/RESERVATIONS1066.json",
@@ -1317,5 +1318,5 @@
     1250000000000,
     1250009999999
   ],
-  "utc": "2026-11-10T11:19:57.080438+00:00"
+  "utc": "2026-11-10T11:21:51.165443+00:00"
 }
