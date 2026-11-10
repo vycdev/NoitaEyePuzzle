@@ -34,6 +34,13 @@ def prepare_round(version):
     source=read('scripts/cr1242_search.cpp','own unchanged primary source, prospective derivative').decode()
     assert 'double lm[28*28*27];' in source
     source=source.replace('double lm[28*28*27];','double lm[28*28*28*27];')
+    # Conservative resource correction, prospective only: include input
+    # parsing in the child clock and record the selected leaf's timestamp.
+    source=source.replace('int main(int argc,char**argv){','int main(int argc,char**argv){\n started=chrono::steady_clock::now();')
+    source=source.replace('started=chrono::steady_clock::now();bool exhausted=false;','bool exhausted=false;')
+    source=source.replace('double bestscore=-numeric_limits<double>::infinity();','double bestscore=-numeric_limits<double>::infinity();double best_found_seconds=-1;')
+    source=source.replace('if(score>bestscore){bestscore=score;best=', 'if(score>bestscore){best_found_seconds=chrono::duration<double>(chrono::steady_clock::now()-started).count();if(best_found_seconds>capsec){timedout=true;return false;}bestscore=score;best=')
+    source=source.replace(r'o<<",\"score\":"<<bestscore',r'o<<",\"best_found_seconds\":"<<best_found_seconds<<",\"score\":"<<bestscore')
     start=source.index('double scoreletter(');end=source.index('bool fullverify(',start)
     source=source[:start]+'''double scoreletter(const State&s,int body,int z){
  int pos=s.pos[body],a=27,b=27,c=27;
@@ -64,6 +71,7 @@ double totalscore(const State&s){
     dump(f'ROUND{version}_FREEZE1242.json',dict(utc=utc(),version=version,
          sole_change='Conditional development objective and ordering use three prior characters instead of two' if version==1 else 'Relative to Round1only: among equally small frontier domains, prioritize bodies5/7until their full bridge anchors',
          unchanged='Original law0,378S3ties+anchor, full83componentbridge, source prior, source books, all CSP propagation, lossless branching, owner/strict rules,600s cap and two workers.',
+         resource_only_correction='Start the600s child clock before numeric input parsing; record best_found_seconds and reject a newly selected leaf after600. The primary600native-second results are preserved without regrading; startup/cleanup overhead was recorded separately.',
          context='The primary Eye-eligible R/OT12rungs must be unpowered before this development round; successful L20is calibration only. No primary result is regraded.',
          source_protocol='Same paragraph-interior base/projection protocol, completely new seeded windows and naming keys. Gate books still excluded from objective training.',
          sealing='Fresh4plants+2legal iid matchednulls per selected rung; seal all six before any answer reveal. Each rung is its own prospective experiment.',

@@ -15,7 +15,10 @@ def record(path, purpose, data=None):
     if data is None: data = p.read_bytes()
     row = dict(utc=utc(), path=str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p),
                purpose=purpose, bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
-    with (OUT / 'READS1242.jsonl').open('a') as f: f.write(json.dumps(row, sort_keys=True)+'\n')
+    journal=OUT/'READS1242.jsonl';part=0
+    while journal.exists() and journal.stat().st_size>=600_000:
+        part+=1;journal=OUT/f'READS1242_PART{part:03d}.jsonl'
+    with journal.open('a') as f: f.write(json.dumps(row, sort_keys=True)+'\n')
     return data
 
 def read(path, purpose):
