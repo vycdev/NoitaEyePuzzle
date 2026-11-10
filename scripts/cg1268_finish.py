@@ -29,9 +29,13 @@ def audit():
   else:live.discard(e['pid'])
  assert not live,'UNREAPED_OWN_CHILDREN'
  protected=['notes/IDEAS.md','README.md','AGENTS.md','data/research-map.json','research-map.html']
+ own_commits=subprocess.check_output(['git','log','--format=%H','--grep=^TCCORE1268:'],text=True).splitlines();own_paths=set()
+ for commit in own_commits:
+  own_paths.update(subprocess.check_output(['git','diff-tree','--no-commit-id','--name-only','-r',commit],text=True).splitlines())
+ assert all(path.startswith(('scripts/cg1268_','results/tccore_1268_20261110/','generated/cg1268/'))or path in ('notes/TCCORE_20261110.md','notes/pending/step1268_IDEAS_ROWS.md')for path in own_paths),sorted(own_paths)
  # Commits by other lanes can change these files during rebases. This
  # task's own commits are inspected separately by authoring paths below.
- dump('REPLAY1268',dict(utc=utc(),status='PASS',output_key_receipts=certificates,characters=characters,outputs=outputs,preserved_source_pins=len(pins['pins']),unreaped_tracked_children=0,protected_shared_files=protected,scope='All own returned keys: legal W(s), readers, physical/pull encoding, decoder, crib/copies and candidate domains. No Eye input.'))
+ dump('REPLAY1268',dict(utc=utc(),status='PASS',output_key_receipts=certificates,characters=characters,outputs=outputs,preserved_source_pins=len(pins['pins']),unreaped_tracked_children=0,protected_shared_files=protected,own_commit_count=len(own_commits),own_committed_paths=sorted(own_paths),scope='All own returned keys: legal W(s), readers, physical/pull encoding, decoder, crib/copies and candidate domains. No Eye input.'))
  files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name!='.gitignore']
  dump('BULK_MANIFEST1268',dict(utc=utc(),files=files,bytes=sum(v['bytes']for v in files),dependencies=['Python3.12','numpy','scipy','python-sat/cadical195'],commands=['python -B scripts/cg1268_stage0.py','python -B scripts/cg1268_checks.py (after stage0 control)','python -B scripts/cg1268_diagnose.py','python -B scripts/cg1268_sources.py','python -B scripts/cg1268_source_audit.py','python -B scripts/cg1268_campaign.py freeze','python -B scripts/cg1268_campaign.py','python -B scripts/cg1268_finish.py'],reproduction='Run in fresh owned storage after reconstructing anchor.json from the recorded UTC start and a new monotonic anchor; preserve existing outputs. Prior1265/1261/1259 graded synthetic packets are exact pinned dependencies. Public source raw/body hashes and selection metadata retained.'))
  return certificates,characters
@@ -39,7 +43,8 @@ def audit():
 def report():
  d=read(R/'DIAGNOSIS1268.json');coverage=read(R/'POOL_COVERAGE1268.json')['rows'];ladder=optional('LADDER1268',dict(rows=[],highest_passing=None));cohort=optional('COHORT1268');final=optional('FINAL1268',{});control=read(R/'CONTROL_REPAIR1268.json');degraded=optional('DEGRADED1268');elapsed=clock('report',True)
  rows=d['rows'];n=d['certified'];highest=ladder['highest_passing'];widest='none at s≥6'if highest is None else'W('+str(highest)+')'
- answer=f'The new exact backend certifies {n}/18 supplied-superset cases (1265:3/18). The widest fresh width passing the complete rule is {widest}.'
+ answer=f'The new exact backend certifies {n}/18 supplied-superset cases (1265: 3/18). The widest fresh width passing the complete rule is {widest}.'
+ if highest is None and ladder['rows']:answer+=' Exact support-uncertainty certification improves, while the fitted width frontier does not advance past 5.'
  if not ladder['rows']:answer+=' Fresh width tests are gated off because the18-case continuation rule failed.'
  table=[]
  for origin,s in [('wf1261',6),('wd1259',6),('wd1259',8)]:
@@ -67,19 +72,21 @@ def report():
  if degraded:
   stress=' Controlled degraded W(6): '+str(degraded['certified'])+'/2 certificates; '+('passes'if degraded['passed']else'fails')+' positive-exchange requirement.'
  sum_seconds=sum(r['seconds']for r in rows);satconflicts=sum((r.get('progress')or{}).get('sat',{}).get('conflicts',0)for r in rows);arcvisits=sum((r.get('progress')or{}).get('propagation',{}).get('arc_visits',0)for r in rows)
+ integration=optional('PIPELINE_INTEGRATION1268');integration_text=''
+ if integration:integration_text=f" A pre-freeze oldW(6) integration replay returned restricted UNSAT in{integration['seconds']:.1f}s; its120s warm fit completed{integration['warm_iterations']}iterations versus the prior{integration['prior_warm_iterations']}. No settings were retuned in response."
  note=f'''# TCCORE — step1268
 
 **{answer}** Whole text and card names were supplied. No newly recovered readable passage, Eye input/fit, hidden-name result or owner-gate credit.
 
 Design(a) was chosen before testing: one sparse SAT model with explicit exactly-s support membership, action row/column bijections, derangement and reader legality. It considers all supports in the declared pool. Sound all-word arc consistency propagates pool-restricted cyclic transitions and action facts; every remaining word edge is encoded eagerly. Warm values choose phases only, with no value/support assumptions or core swaps. The old1265 superset backend already allowed variable support implicitly via diagonal literals, so this comparison tests the **combined sparse encoding and propagation**, not membership literals alone.
 
-The1265 fitter,1261 converter/certifier and selector patch are hash-pinned. Reader-feasible initialization is applied only in task-owned copies. Checks:10/10 full-size round trips (10,270characters),3/3 prior exhaustive comparisons,2/2 oldW(6) certificates,5/5 new reduced-deck complete solution sets (including multiple-support alternatives),2/2 faults rejected. Repaired English shuffle: {control['status']} in{control['seconds']:.1f}s inclusive (400s fit; inherited exact-stage timing{control['exact_backend_seconds']:.2f}s separately recorded).
+The 1265 fitter, 1261 converter/certifier and selector patch are hash-pinned. Reader-feasible initialization is applied only in task-owned copies. Checks:10/10 full-size round trips (10,270characters),3/3 prior exhaustive comparisons,2/2 oldW(6) certificates,5/5 new reduced-deck complete solution sets (including multiple-support alternatives),2/2 faults rejected. Repaired English shuffle: {control['status']} in {control['seconds']:.1f}s inclusive (400s fit; inherited exact-stage timing{control['exact_backend_seconds']:.2f}s separately recorded).{integration_text}
 
 |Previously graded case|+2 wrong rows|+4 wrong rows|+8 wrong rows|
 |---|---:|---:|---:|
 {chr(10).join(table)}
 
-All{n} certified keys re-encrypt every message through independent physical/pull encoders and decode to the supplied text. Calls total{sum_seconds:.1f} worker-seconds; range{min(r['seconds']for r in rows):.1f}–{max(r['seconds']for r in rows):.1f}s. Exact propagation made{arcvisits:,} arc visits; SAT conflicts{satconflicts:,}. No assumption cores were used. The12/18 diagnosis rule {'passes'if d['success']else'fails'}.
+All {n} certified keys re-encrypt every message through independent physical/pull encoders and decode to the supplied text. Calls total {sum_seconds:.1f} worker-seconds; range {min(r['seconds']for r in rows):.1f}–{max(r['seconds']for r in rows):.1f}s. Exact propagation made {arcvisits:,} arc visits; SAT conflicts {satconflicts:,}. No assumption cores were used. The 12/18 diagnosis rule {'passes'if d['success']else'fails'}.
 
 Ranked-pool completeness on the old warm tables: {pooltext}. None of r2/4/8/16 contains every letter’s planted support. This is a distinct support-finding wall; a different legal unqueried action can still suffice.
 
@@ -93,16 +100,16 @@ Start2026-11-10T18:20:10Z;3.5h measured-awake cap; report checkpoint{elapsed:.1f
  if highest is None:next_task='Improve ranked moved-row pools on fresh W(6) synthetic plants, keeping this frozen exact support certifier as the evaluator.'
  elif not cohort or not cohort['passed']:next_task=f'Diagnose support-pool completeness and exact propagation on the fresh W({highest}) cohort failures without Eye fitting.'
  else:next_task=f'Test partial supplied-text recovery at W({highest}) with this frozen support-membership certifier on fresh synthetic plants.'
- summary=f'The sparse support-membership exact backend certified{n}/18 supplied supersets versus3/18 previously; fresh widest passing width is{widest}. Whole text and card names were supplied, with no new readable text or Eye recovery claim.'
+ summary=f'The sparse support-membership exact backend certified {n}/18 supplied supersets versus 3/18 previously; fresh widest passing width is {widest}. Whole text and card names were supplied, with no new readable text or Eye recovery claim.'
  pending=f'''# Step1268 lane2 pending Tier1 rows
 
 {summary}
 
 |Date|Step|Tier|Result|Scope/receipt|
 |---|---|---|---|---|
-|2026-11-10|1268|Tier1|Exact supplied-superset diagnosis{n}/18 versus3/18|W(6/8), true support+2/4/8 wrong rows;300s/call; DIAGNOSIS1268.json|
+|2026-11-10|1268|Tier1|Exact supplied-superset diagnosis {n}/18 versus 3/18|W(6/8), true support+2/4/8 wrong rows;300s/call; DIAGNOSIS1268.json|
 |2026-11-10|1268|Tier1|Every-letter true-support coverage needs75–83of83cards|Old1261/1259tables; none complete at r≤16; POOL_COVERAGE1268.json|
-|2026-11-10|1268|Tier1|Fresh widest complete passing width:{widest}; {cohort_text}|Synthetic supplied whole text and names; seals and exact replay; no owner-gate credit|
+|2026-11-10|1268|Tier1|Fresh widest complete passing width: {widest}; {cohort_text}|Synthetic supplied whole text and names; seals and exact replay; no owner-gate credit|
 |2026-11-10|1268|Tracked number|solver=sparse membership SAT+exact word AC; family=W(s),k26; known letters=whole text1027plus card names; budget=600s inclusive|version=cg1268_exact.py/FRESH_FREEZE1268; diagnostic budget300s|
 
 NEXT: {next_task}
