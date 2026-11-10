@@ -23,7 +23,7 @@ def solve(p,B,seconds,tag,fixed=None,enumerate_all=False):
  ip=G/'inputs'/(tag+'.txt');op=G/'outputs'/(tag+'.native.json')
  assert not op.exists(),'Do not overwrite a retained solver output'
  fixed=fixed if fixed is not None else [[-1]*n for _ in range(a)]
- lines=[f'{n} {a} {p["s"]} {max(.01,seconds-2)} {int(enumerate_all)} {len(eq)}',' '.join(map(str,B))]
+ lines=[f'{n} {a} {p["s"]} {max(.01,seconds-2)} {int(enumerate_all)} {len(eq)}',' '.join(map(str,B if B is not None else [-1]*n))]
  lines+=[' '.join(map(str,row))for row in fixed]
  lines += [f'{len(w)} {x} {y} {b} {t}'+(' '+' '.join(map(str,w))if w else '')for w,x,y,b,t in eq]
  ip.write_text('\n'.join(lines)+'\n');log=G/'outputs'/(tag+'.log')
@@ -34,7 +34,7 @@ def solve(p,B,seconds,tag,fixed=None,enumerate_all=False):
    child.kill();code=child.wait()
    return dict(status='FOREGROUND_CAP',seconds=time.monotonic()-start,valid=False,pid=child.pid,reaped=True,returncode=code)
  assert code==0,dict(returncode=code,log=log.read_text())
- r=read(op);keys=[dict(B=B,T=T,q=p['q'])for T in r.pop('solutions')]
+ r=read(op);keys=[dict(B=T[-1],T=T[:-1],q=p['q'])for T in r.pop('solutions')]
  for k in keys:assert replay(p,k)
  r.update(seconds_inclusive=time.monotonic()-start,valid=bool(keys),solution_count=len(keys),pid=child.pid,reaped=True,returncode=code)
  if enumerate_all:r['keys']=keys
