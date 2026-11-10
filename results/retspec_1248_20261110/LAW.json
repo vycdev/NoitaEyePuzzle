@@ -1,0 +1,7 @@
+{
+  "convention": "Function composition FG=F o G. D_t maps sites to glyphs. U are pull permutations.",
+  "fixed_pre": "y_t=y_(t+k) iff (U_a_t ... U_a_(t+k-1))(r_a_(t+k))=r_a_t. D0 cancels by injectivity.",
+  "necessary": "For each ACTUALLY USED hidden adjacent pair a,b, U_a(r_b)!=r_a. Universal all-pair no-double is sufficient but not inferred. A gap-k event similarly fixes one word-product reader equality; nonreturn fixes its inequality.",
+  "post": "If emission follows its own move: y_t=y_(t+k) iff (U_a_(t+1) ... U_a_(t+k))(r_a_(t+k))=r_a_t.",
+  "reader_convention": "For a letter-specific effective reader rho_a, replace r_a by rho_a. TC emit-rotate-swap is pre with r_a=3a and its full U_a; if stored destination moves V_a are push permutations use U_a=V_a^-1, reversing physical card tracing, not chronological product order. History-dependent readers use their actual rho_t/rho_(t+k), so no fixed letter-pair theorem follows."
+}

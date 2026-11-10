@@ -1,0 +1,27 @@
+{
+  "correction": "Increase Bonferroni placements20->24 before Eye placement; same53 pilot-selected metrics; no Eye-driven selection.",
+  "new_kinds": [
+    "fixed_dest40",
+    "fixed_dest82"
+  ],
+  "old_main": "20 existing cells continue unchanged under their frozen seeds; supplement generates only4 new cells. Original200-packet pilot rows retained unchanged;40 new rows appended.",
+  "preserved": [
+    {
+      "bytes": 250101,
+      "path": "generated/rs1248/before_destination_supplement/pilot_rows.json",
+      "sha256": "67ea0ce8605eab7b886f943b0d9c67a100d6f0283caeaf04a62bb5e3806ea2f2"
+    },
+    {
+      "bytes": 4866,
+      "path": "generated/rs1248/before_destination_supplement/PROTOCOL.json",
+      "sha256": "a9e828726cfd5fed54a6483366f3b16deb1e7628f0b56db1a7890e0a7e8b1de5"
+    },
+    {
+      "bytes": 182184,
+      "path": "generated/rs1248/before_destination_supplement/PILOT.json",
+      "sha256": "c483572dcc8bfb9b07a14ca59a0aeaa1b71c1ffaf3138a21bff12092ea2f210c"
+    }
+  ],
+  "reason": "Before any Eye measurement, distinguish fixed read-card destination with otherwise uniform permutation from deterministic insertion. This avoids misdescribing a refutation of insertion as a refutation of every bottom-placement rule.",
+  "utc": "2026-11-10T10:55:37.171407+00:00"
+}

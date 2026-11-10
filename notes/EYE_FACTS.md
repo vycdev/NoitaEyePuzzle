@@ -3,13 +3,17 @@
 Lane 3 cumulative notebook, begun by step 1247 on 2026-11-10. Coordinates are
 zero-based in the 1,027-character, header-removed framing. A “core” certifies
 an observed partial bijection under a stated extraction rule; it does **not**
-certify equal hidden text. Move constraints below are conditional on the
-specified core really being an equal-text passage. No key is fitted here.
+certify equal hidden text. Repeat-derived constraints below are conditional on
+the specified core really being an equal-text passage. Within-body return
+identities need no copy premise. No key is fitted here.
 
 **Current answer:** in the common-reset A27 model, the 83 observed glyphs
 require total generator rank at least 56 and at least one full letter move
 touching four cards. This conclusion does not assume any plaintext copies.
 The repeats presently give conditional constraints, not a recovered simple rule.
+Step1248's return spectrum adds no universal stay-away rule: C0nd survives the
+corrected comparison. Bottom/depth40 insertion rules are impossible; narrow
+uniform small-move priors have separate, source-conditional mismatches.
 
 ## Existing record, collected before the new Eye measurements
 
@@ -127,6 +131,113 @@ established: their products need not be involutions. Fixed points versus a true
 intervening word gap cannot be tested from these cross-body clock offsets;
 that requires genuine same-body repeats or independent relative-prefix evidence.
 
+## Return facts and controlled limits — step1248
+
+25. **Within-body returns are exact reader-return conditions.** With pre-move emission,
+`y_t=y_(t+k) iff (U_a_t ... U_a_(t+k-1))(r_a_(t+k))=r_a_t`.
+This is an injectivity identity, independent of D0, a copied-word premise, or
+glyph naming. Post-move emission instead uses moves t+1..t+k; destination/push
+tables must be inverted. TCKEY1234's reader is3a and its full U includes rotation
+and the letter action. Control:30 known-key texts,167,400 pre/167,400 post
+return/nonreturn indicators, independent physical replay, random alternative
+readers, zero mismatches. [Law](../results/retspec_1248_20261110/LAW.json),
+[checks](../results/retspec_1248_20261110/LAW_CHECK.json).
+
+26. **No doubles constrains the bigrams actually used, not every possible pair.**
+Each occurring hidden pair a,b must obey `U_a(r_b)!=r_a`, irrespective of D0.
+Under independent uniform S83 moves, the sufficient all729-pair rule keeps exactly
+`(56/83)^27=0.0000243202612`, removing99.997567974% (15.32748175 nominal bits).
+For supplied text with d_a distinct successors after a, the exact key fraction
+is `product_a(1-d_a/83)`. Repeated occurrences do not multiply it again. This
+is a hard counting theorem;34,404 complete tiny row permutations verify it.
+The matched C0 packets have zero doubles in235/4096 EN and371/4096 FI,
+central95 counts0–38/0–43 and mean11.202/11.261. Thus even C0 is not rejected
+by zero doubles at this sample size under these sources. The source-averaged
+exact EN zero-double probability is.0573064. These are source-prior quantities,
+not a source-free probability or actual recovered key bits.
+[Cost](../results/retspec_1248_20261110/CONSTRAINT_COST.json),
+[tiny oracle](../results/retspec_1248_20261110/COST_ORACLE.json).
+
+27. **A universal stay-away period of two moves is incompatible with the observed
+positive gap2 returns.** At least one actually occurring hidden triple must have
+`U_a U_b(r_c)=r_a`; five events need not be five distinct triples. Deduplicated
+G2/G3/G4 are5/9/24, versus raw5/9/26. Consequently bottom82 deterministic
+remove-and-insert with readers0,3,...,78 is impossible: it forbids gaps1–4.
+Depth40 deterministic insertion fixes four never-read sites, so at most79 glyphs
+can occur;83 are observed. These are hard logical refutations within the stated
+N83/A27 geometry, not statistical family exclusions. Controls: each insertion
+kind has8192 fresh calibration packets, always obeying its exact implications;
+corrected packet p=.005858 in both languages. Merely fixing the read-card
+destination is different: otherwise-random destination40/82 controls survive,
+and a physical known-key witness0,1,0→0,3,0 allows gap2 under both destinations.
+[Implications](../results/retspec_1248_20261110/LAW_AND_CONSTRAINTS.md),
+[counterexamples](../results/retspec_1248_20261110/FIXED_DESTINATION_COUNTEREXAMPLE.json).
+
+28. **Specific uniform small-move priors miss the Eye spectrum after correction.**
+Support5 first-return count through40 is320 versus EN[516,641]/FI[554,692],
+adjusted p=.005858. Fixed+1 rotation with two uniform disjoint swaps per full
+letter move, rejecting no-double violations, gives G4[0,7]/[0,6] versus24,
+p=.041006/.017574. One swap rejects only under Finnish prose,.035148 versus
+English.128875. These are statistical facts about these declared source/key
+priors, not impossibility of all common-rotation/TC2 keys. Support10, coordinate
+cyclic powers with/without no-double conditioning, and otherwise-random fixed
+destinations40/82 are not rejected. [Every placement](../results/retspec_1248_20261110/EYE_COMPARISON.json).
+
+Controls have exact body lengths and opening trie, natural PG1400/PG11940
+prose mapped to A27 with space (Finnish transliteration), no copy/mask projection.
+The240-packet pilot retains53 metrics because each detects at least one planted
+large effect. The110,592 main packets provide512 training and4096 calibration
+per kind/language. Max absolute standardized deviation simultaneously covers
+the53 metrics, followed by Bonferroni24 placements, with ties included. No
+per-body/per-glyph significance menu is added. The48 seed-vector/physical
+replays and independent return/first-return counters pass; glyph-renaming
+floating error is at most9.1e-13, integer counters exact.
+
+With openings counted once there are918 emission nodes and917 adjacent
+opportunities. The bands2–3/4–8/9–20/21–40 have14/70/119/191 returns and
+1830/4528/10398/15038 exposures. C0nd EN central95 ranges are10–39/41–70/
+104–146/156–207; FI10–37/40–70/104–147/156–206. First returns through
+3/8/20/40 are14/82/182/320. Risk paths sharing an opening endpoint count once;
+paths after a fork count by distinct branch, so these are not independent
+survival subjects. Full per-glyph event/censor lists remain descriptive.
+[All counts](../results/retspec_1248_20261110/EYE_MEASUREMENTS.json),
+[per-body gap table](../results/retspec_1248_20261110/GAPS.csv).
+
+**Nothing beyond no doubles rejects C0nd after correction:** packet p EN1/FI.790823.
+G4=24 nominally exceeds[5,19]/[4,19], and histogram chi-square108.5599 nominally
+exceeds[57.566,107.113]/[57.747,107.294], but neither is an admitted corrected
+outlier. Histogram matching therefore adds no new hard flatness constraint.
+Near-rotation one-packet pilot power is3–7/10; fixed-destination/cyclic contrasts
+mostly0–1/10. Similar-law and83-way glyph-specific effects remain unpowered.
+Step873's failed calibration/.396–.493 power stop remains valid for its own
+tests, not a blanket ban on new controls or hard reader identities.
+[Prior measurements and controls](../results/retspec_1248_20261110/HISTORY.md),
+[power](../results/retspec_1248_20261110/SINGLE_PACKET_POWER.json).
+
+The optional copy-triangle pilot preserves the other17 S3 copies/openings/mask
+and changes exactly1/2 physical source letters in C0nd prose. Copy10 gives
+collisions18/100 and29/100, including30-collision events3/100 and6/100; copy14
+gives0/100 in both cases. Copy14 loses only3 independent source ties versus11
+for10, but copy10 is better supported as an explanation under this edit model.
+Copy8 is implied by the other source ties (rank loss0), so releasing it alone
+does not weaken the full source hypothesis. Zero collisions after deleting one
+map is only a necessary check. These500 encodings give no changed Eye letter,
+complete key, or corrected Eye exclusion of every copy14 edit law.
+[Triangle source-graph costs and controls](../results/retspec_1248_20261110/TRIANGLE.json).
+
+An exact source-graph check explains the zero response: the other17 S3
+copies/openings/mask imply **all trimmed-core equalities for8 and14**. Copy14's
+only independent offsets0/1/2 lie outside margin4. Only core10 can be relaxed
+independently among these three, releasing seven core ties (eleven for its
+whole window), with a one-physical-letter witness. A further200 paired
+encodings target its retained-core offsets4–10: one/two-letter changes give
+39/100 and37/100 colliding charts, including at-least30 collisions6/100 and7/100.
+Thus core10 is the cheapest independent single release **if the other17
+premises remain literal**. This necessary source relaxation is not sufficient
+for a complete Eye key and does not prove which real passage changed.
+[Exact core price](../results/retspec_1248_20261110/TRIANGLE_CORE_PRICE.json),
+[focused controls](../results/retspec_1248_20261110/TRIANGLE_CORE_CONTROLS.json).
+
 ## Constraints for the solver lanes
 
 - For A27, impose `sum ind(U_a) >= 56`; forbid all full moves having support<=3. With A30 the corresponding rank bound is53 and this argument excludes only support<=2. If all full moves are even, support<=4 also gives rank<=2, so some full move must touch at least5 cards. This does not constrain small perturbations `T_a` after a common rotation to have the same support as `U_a`.
@@ -135,3 +246,9 @@ that requires genuine same-body repeats or independent relative-prefix evidence.
 - If choosing the coherent S3 fresh-run hypothesis, require an orbit containing its78 connected glyphs and rank>=77; forbid a 41+42 invariant split and common cyclic-power moves for that hypothesis. Do not apply those exclusions after silently changing the copy premise.
 - Reject the expanded discovery hypothesis even after the old two releases unless additional copy assertions/letters are relaxed; its73 row collisions are an explicit obstruction. Zero closure collisions alone never certify a complete model key.
 - Impose no blanket affine or involution exclusion. Carry the full per-map shapes and the conditional product order>=7; the present closed-cycle information does not identify a simple rule.
+- At each adjacent latent plaintext pair, post `U_a(r_b)!=r_a`. Equivalently forbid each actually used bad bigram. Requiring all729 pairs is a sufficient optional model prior, costing15.3275 nominal bits against general independent S83 rows; it adds no further pruning to a TC/K0 law that already enforces this exact legality. For supplied text use `product_a(1-d_a/83)`, not one factor per occurrence.
+- Optional frequent-bigram menus are listed explicitly in [CONSTRAINT_COST](../results/retspec_1248_20261110/CONSTRAINT_COST.json): top20 public EN pairs retain.781820 of general keys, FI.782468, while covering about36.16%/36.08% of corpus bigram mass. These are priors only; every additional pair actually occurring in a candidate still needs its exact inequality. A forbidden occurring pair necessarily emits a double and invalidates that candidate; it cannot be paid as a language-score penalty.
+- Use the exact gap-k reader equality at an observed return and its inequality at a nonreturn along the candidate's actual move word. Do not impose universal no-return at gap2/3 or a minimum stay-away>=2: G2>0 already contradicts it. Overlapping product restrictions have no independently multiplied key-count cost here.
+- Exclude the two precise deterministic insertion rules above in N83/readers3a. Keep otherwise-random fixed read-card destinations open. Fixing one destination per letter alone retains `83^-27=1.530705e-52` of general keys (172.1261 bits), while fixing whole insertion actions retains `(1/83!)^27`; neither number is an Eye key recovery. Exact bottom-destination witnesses show that a destination alone supplies no later stay-away bound.
+- Treat rotation/small-support p-values as source/key-prior diagnostics, never UNSAT cuts for the whole TC/K0 family. C0nd's retained spectrum supplies no additional hard frequency, gap2, gap3, or refractory-length rule. The prior rank>=56 constraint remains.
+- For the next source relaxation, prioritize explicit one/two-letter copy10 transports while keeping8/14 literal on fresh synthetic plants. If retaining the other17 S3 premises, cores8/14 are already implied; dropping either full assertion alone cannot break its retained core. Core10 permits a one-letter change and releases seven independent core ties. This is a necessary relaxation, not a complete-key certificate or proof that the other17 are true on the eyes.
