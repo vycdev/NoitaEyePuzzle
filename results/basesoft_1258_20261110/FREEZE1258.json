@@ -1,0 +1,127 @@
+{
+  "before_fresh_plants": true,
+  "code": [
+    {
+      "bytes": 2523,
+      "path": "scripts/bs1258_audit.py",
+      "sha256": "8f921a69df7a82dbacc03f45aa37ba76cb9c46e45a51b54304c3dbe613b05d5b"
+    },
+    {
+      "bytes": 8700,
+      "path": "scripts/bs1258_campaign.py",
+      "sha256": "e8f7eb9032f9826b915e462fbe5669fc92a1c5a47655b1b858898ad39f832a0a"
+    },
+    {
+      "bytes": 8789,
+      "path": "scripts/bs1258_cdcl.py",
+      "sha256": "ea73cf43a12a72074302230a53933feb716b14656721712cc832f2ff6c77ddc3"
+    },
+    {
+      "bytes": 3170,
+      "path": "scripts/bs1258_common.py",
+      "sha256": "493092f4d80bb1bda1b93830e457b371db102789c65c0a4ebb7b91f9fee87ce1"
+    },
+    {
+      "bytes": 6273,
+      "path": "scripts/bs1258_controls.py",
+      "sha256": "410e8dd4e0f04e777d88eb8049c0252cedb24803654163bd3080cbee06b3f325"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/bs1258_inherited_soft.py",
+      "sha256": "45973229e98929384c3c9f84f953ff34b89abe4cfa06996676c9243dcd063e70"
+    },
+    {
+      "bytes": 6170,
+      "path": "scripts/bs1258_model.py",
+      "sha256": "37652954fc6aee9fadd16b0194a9ea9ff0180c20ff8d412236240603426c44a9"
+    },
+    {
+      "bytes": 681,
+      "path": "scripts/bs1258_replay.py",
+      "sha256": "ed89b23df152107a500742abf46e622eed6618b44338265a469e4cdb98628cd1"
+    },
+    {
+      "bytes": 2690,
+      "path": "scripts/bs1258_reservations.py",
+      "sha256": "6010a131d31100f49456d127b3c4bb228b7f44e03506adafd0eb8cbcc2e40602"
+    },
+    {
+      "bytes": 8114,
+      "path": "scripts/bs1258_soft.py",
+      "sha256": "d3dbf445b5b5fd6e13a67fec29c4aabd3f5a4dd89d246f7f67b22c92f11be173"
+    },
+    {
+      "bytes": 7248,
+      "path": "scripts/bs1258_stage0.py",
+      "sha256": "ee49dc5fedc31e91265fded026c5bf9c7e6c6e2bb5e98224ace747ecbbde6090"
+    }
+  ],
+  "controls": {
+    "assumption_cases": 8,
+    "characters": 10270,
+    "faults": 2,
+    "old_moved_correct": 22,
+    "old_moved_rows": 22,
+    "posterior_cases": 4,
+    "roundtrips": 10
+  },
+  "converter": {
+    "before_any_plant": true,
+    "budget": "Stage1 old150soft seconds each; Stage2 total300s split150soft+remaining converter; Stage3total600s split300soft+remaining converter. Converter CDCLcap300s. Strict foreground inclusive cap and output reserve.",
+    "checks": "10known-key full-size;2faults;4tiny6/7/8card posterior/assignment/certificate tests;2old1255k8 Bsupplied plants>=90%moved-row top1. Stop on failure.",
+    "code": [
+      {
+        "bytes": 8789,
+        "path": "scripts/bs1258_cdcl.py",
+        "sha256": "ea73cf43a12a72074302230a53933feb716b14656721712cc832f2ff6c77ddc3"
+      },
+      {
+        "bytes": 3170,
+        "path": "scripts/bs1258_common.py",
+        "sha256": "493092f4d80bb1bda1b93830e457b371db102789c65c0a4ebb7b91f9fee87ce1"
+      },
+      {
+        "bytes": 6273,
+        "path": "scripts/bs1258_controls.py",
+        "sha256": "410e8dd4e0f04e777d88eb8049c0252cedb24803654163bd3080cbee06b3f325"
+      },
+      {
+        "bytes": 5091,
+        "path": "scripts/bs1258_inherited_soft.py",
+        "sha256": "45973229e98929384c3c9f84f953ff34b89abe4cfa06996676c9243dcd063e70"
+      },
+      {
+        "bytes": 6170,
+        "path": "scripts/bs1258_model.py",
+        "sha256": "37652954fc6aee9fadd16b0194a9ea9ff0180c20ff8d412236240603426c44a9"
+      },
+      {
+        "bytes": 681,
+        "path": "scripts/bs1258_replay.py",
+        "sha256": "ed89b23df152107a500742abf46e622eed6618b44338265a469e4cdb98628cd1"
+      },
+      {
+        "bytes": 8114,
+        "path": "scripts/bs1258_soft.py",
+        "sha256": "d3dbf445b5b5fd6e13a67fec29c4aabd3f5a4dd89d246f7f67b22c92f11be173"
+      },
+      {
+        "bytes": 7248,
+        "path": "scripts/bs1258_stage0.py",
+        "sha256": "ee49dc5fedc31e91265fded026c5bf9c7e6c6e2bb5e98224ace747ecbbde6090"
+      }
+    ],
+    "converter": "Log-score maximum-weight Hungarian B; exact second-best by forbidding each best edge and taking best alternative. Identity or highest-probability swap per letter; score-ordered512beam of top3/letter crossed with top2B. Then fixed best B, inherited1255CDCL, all best swaps as retractable assumptions; drop lowest confidence whole-swap assumption on UNSAT; retain sound learned clauses.",
+    "soft": "Inherited1254 deck projection and expected-count smoother. Joint factorization P=S_aH; H Sinkhorn; S_a identity/one-swap mixture via tempered legal projection. KnownB uses60dense-row warm passes, then factorized passes; at most180iterations. UnknownB factorized from noisy uniform H.1thread.",
+    "utc": "2026-11-10T13:50:58.018763+00:00"
+  },
+  "reservation_caveat": "1257reservation not yet published at production freeze; committed through1256exclusions pass. Closeout recheck required.",
+  "seals": "Output/tables hash-sealed for every plant and control in each rung before grading. Procedural isolation; noOSblindingclaim.",
+  "stage2": "FreshEN/FIeach at k8and16; 300s/call,150soft+remaining conversion; shuffle full text within each body, keep ciphertext/names/B/fixed moves; score identical original planted-path rows. Stop if both k8plants moved top1<90%.",
+  "stage3": "FreshEN/FIplus shuffled controls:600s/call,300soft+remaining conversion. First all27swaps supplied,Bunknown. Require2/2>=90%Brows+certificates andcontrols<=10%to attemptjoint26unknownswaps,space action supplied. Exact certified legal equivalent keys count regardless plantedB agreement.0/2rungends task;1/2also cannot release conditional next rung.",
+  "stage4": "Only joint2/2:4freshplants+2matchednulls,600s each; alloutputs sealed before grading;>=3/4 legal exactreplays and no legal/readable null. This fulltext task does not earn unknown-text ownergatecredit. If passed and time remains,freeze and build L100partialpilotusing1245definition.",
+  "tracked": "Fewest known letters per message is unestablished unless fresh4plant cohort passes>=3/4. All current trials supply1027characters,83cardnames,readbank; B and residual disclosures stated per rung.",
+  "utc": "2026-11-10T13:57:46.400789+00:00",
+  "workers": 1
+}
