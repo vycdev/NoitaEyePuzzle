@@ -22,6 +22,13 @@ def analyze(engine='old'):
      for u in range(t-1,-1,-1):
       letter=row[u];queries[letter].add(site);site=(T[letter][site]+1)%83
     if run:allruns.append(run)
+   neighbors={x:[] for x in unknown}
+   for rr in pt:
+    for t,x in enumerate(rr):
+     if x in neighbors:neighbors[x].append({rr[u] for u in (t-1,t+1) if 0<=u<len(rr) and rr[u] in unknown})
+   obligate=[]
+   for x,y in itertools.combinations(unknown,2):
+    if neighbors[x] and neighbors[y] and all(y in v for v in neighbors[x]) and all(x in v for v in neighbors[y]):obligate.append([x,y])
    fold=result.get('progress',{}).get('fold',{}) or {};fixed=fold.get('numeric_action_rows',[None]*27);candidate=fold.get('candidate_action_counts',{});out=read(ROOT/result['output']['path'])
    for x in unknown:
     q=queries[x];facts={i:T[x][i] for i in q}
@@ -33,7 +40,7 @@ def analyze(engine='old'):
      # All queried rows are identity; count legal actions on free sites exactly.
      conditional_count=1+2*math.comb(m,3)+3*math.comb(m,4)-bad_readers*((m-2)+math.comb(m-2,2))
     rows.append(dict(case=case['tag'],language=case.get('language'),status=out['status'],letter='abcdefghijklmnopqrstuvwxyz '[x],letter_index=x,occurrences=hits[x],planted_route_queried_rows=len(q),conditionally_equivalent_move_count=conditional_count,entailed_numeric_rows_lower_bound=fixed[x],root_candidate_count=candidate.get(str(x)),repeat_gap_median=sorted(gaps[x])[len(gaps[x])//2] if gaps[x] else None,repeat_gap_max=max(gaps[x],default=None)))
-   pairs.append(dict(case=case['tag'],adjacent_unknown_pairs=[dict(pair=list(k),letters=''.join('abcdefghijklmnopqrstuvwxyz '[x] for x in k),count=v) for k,v in adj.most_common(6)],max_unbroken_unknown_run=max(allruns,default=0),activated_observations=result.get('progress',{}).get('word_equations'),total_observations=1027,search_seconds=out.get('search_stopped_seconds',out['seconds']),rss=result.get('progress',{}).get('peak_rss_bytes')))
+   pairs.append(dict(case=case['tag'],adjacent_unknown_pairs=[dict(pair=list(k),letters=''.join('abcdefghijklmnopqrstuvwxyz '[x] for x in k),count=v) for k,v in adj.most_common(6)],obligate_adjacent_unknown_pairs=obligate,max_unbroken_unknown_run=max(allruns,default=0),activated_observations=result.get('progress',{}).get('word_equations'),total_observations=1027,search_seconds=out.get('search_stopped_seconds',out['seconds']),rss=result.get('progress',{}).get('peak_rss_bytes')))
  # A bounded deterministic setup-only replay splits construction from actual totals.
  from tc1245_sat import MatrixWords
  setup=[]
