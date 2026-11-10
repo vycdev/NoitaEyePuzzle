@@ -1,0 +1,193 @@
+{
+  "alphabet": "A27, NFKD ASCII, a-z plus space",
+  "background_pairs": 126,
+  "before_stage2_plants": true,
+  "branch": [
+    [
+      6,
+      70
+    ],
+    [
+      7,
+      83
+    ]
+  ],
+  "cap_seconds": 600,
+  "certificate": "legal narrow-law key plus complete text, all crib/ties respected and all9 messages re-encrypt exactly under physical and pull encoders and decode; text residuals listed",
+  "code": [
+    {
+      "bytes": 9557,
+      "path": "scripts/pt1270_campaign.py",
+      "sha256": "744b7cd90fd779755fed308d3e76f28096953ee980d85dd1d40d81b98b57613f"
+    },
+    {
+      "bytes": 2731,
+      "path": "scripts/pt1270_checks.py",
+      "sha256": "0ee8558a6c6f9122627f1d2e1e72020e9e5c94c43ac7776f34830d5959e85a50"
+    },
+    {
+      "bytes": 6621,
+      "path": "scripts/pt1270_common.py",
+      "sha256": "5ad70a982a87f44dbb08b06ddb3c8793faad764e9e5b72d7d613b06b9e4eb80f"
+    },
+    {
+      "bytes": 4222,
+      "path": "scripts/pt1270_puzzle.py",
+      "sha256": "49524cdeec634d22e45a75cd45f917cfd02be295189c9f81dc8af9808286daf8"
+    },
+    {
+      "bytes": 6576,
+      "path": "scripts/pt1270_setup.py",
+      "sha256": "01f9334828b12d2c235db7dd8a87ad77c11b4fe7fb2063cb25b8b82e9c54b85d"
+    },
+    {
+      "bytes": 6315,
+      "path": "scripts/pt1270_soft.py",
+      "sha256": "91972e9c6ebbd776eee3b5acf504d352ee7c9cb302098ed2cdc6c0292d4d81c3"
+    },
+    {
+      "bytes": 3323,
+      "path": "scripts/pt1270_solver.py",
+      "sha256": "5bc0dd3aa2548e3fadc98ee194bccdb77fc1345a3311736b8961965d7acea4f0"
+    }
+  ],
+  "cohort": {
+    "languages": [
+      "EN",
+      "EN",
+      "FI",
+      "FI"
+    ],
+    "nulls": [
+      "shuffle",
+      "wrong"
+    ],
+    "pass_rule": "report n/4 with >=98% and proven same-ciphertext equivalence; zero null keys",
+    "plants": 4
+  },
+  "conditions": {
+    "none": "no asserted letter ties",
+    "true": "selected branch background+copy ties",
+    "wrong": "same18 body-pair/window-length relations relocated to random non-copy windows; same fixed background, selected puncture offsets retained and original edit cells excluded; known conflicts reject exactly"
+  },
+  "copy_pairs": 360,
+  "exact": {
+    "core_release": true,
+    "known_prefix_folding": true,
+    "moved_row_assumptions": 128,
+    "source": "pinned1245",
+    "unknown_letters": "free categorical variables, ties hard"
+  },
+  "geometry": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "independent_copy_equalities": 250,
+  "known_counts": {
+    "0.25": [
+      24,
+      25,
+      29,
+      25,
+      34,
+      30,
+      29,
+      29,
+      28
+    ],
+    "0.5": [
+      49,
+      51,
+      58,
+      50,
+      68,
+      61,
+      59,
+      59,
+      56
+    ],
+    "0.75": [
+      73,
+      76,
+      87,
+      75,
+      102,
+      92,
+      88,
+      89,
+      84
+    ]
+  },
+  "ladder": {
+    "each": "fresh EN/FI true+none, one shuffled ciphertext with ties",
+    "fractions": [
+      0.75,
+      0.5,
+      0.25
+    ],
+    "pass_rule": "both tied plants have independently replayed legal key and >=98% plaintext accuracy, and no shuffle certificate",
+    "stop": "first rung with zero tied certificates; a legal shuffle certificate invalidates the ladder"
+  },
+  "law": "1249 TC/K0 emit, cyclic advance, identity/3-cycle/two swaps; T0 identity; reader no-double legality",
+  "max_numeric_workers": 2,
+  "names": "supplied random q",
+  "no_eye_run": true,
+  "pilot": {
+    "conditions": [
+      "true",
+      "none",
+      "wrong"
+    ],
+    "denominator": "all positions whose original supplied crib is unknown, including tie-propagated knowns",
+    "gate": "True ties lift unknown-position top1 by at least5 percentage points in EACH language, OR true certifies where none fails; zero wrong-tie certificates",
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "plants": 2
+  },
+  "pins": {
+    "bytes": 2672,
+    "path": "results/tcpartial_1270_20261110/PINS.json",
+    "sha256": "98111329ea60f2a630c256d61fbcc6c5f82ad18123afbed52273fdb9f225f152"
+  },
+  "rounding": {
+    "beam": 64,
+    "source": "pinned1256",
+    "top_per_letter": 8
+  },
+  "sealing": "All output artifacts in stage hash sealed before loading evaluator answers; procedural separation",
+  "seeds": {
+    "cohort_base": 1270000003000,
+    "ladder_base": 1270000002000,
+    "pilot": [
+      1270000001000,
+      1270000001001
+    ]
+  },
+  "soft": {
+    "letter_damping": 0.5,
+    "letter_evidence": "card emission times backward marginal plus expected transition compatibility; product across tied positions",
+    "letter_prior": "uniform over27 unless clamped, no language model",
+    "max_iterations": 240,
+    "restarts": 3,
+    "seed": 1270,
+    "table_damping": 0.55,
+    "temperature": "max(.7,1.35-.65*iteration/35)"
+  },
+  "soft_seconds": 120,
+  "sources": {
+    "bytes": 7463,
+    "path": "results/tcpartial_1270_20261110/SOURCES.json",
+    "sha256": "df73a37d9be5b5925e2b94928d11c64fd998cb9cb4d80fb13d499cec26697f2c"
+  },
+  "unknown_moves": 26,
+  "utc": "2026-11-10T19:14:53.298379+00:00"
+}
