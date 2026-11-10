@@ -62,6 +62,15 @@ def build(round_number=0,change='single_card'):
   a=old.index('int selftest()');b=old.index('int main(',a);test=old[a:b];s=s.replace('int main(int argc,char**argv){if(argc!=4)return 2;',test+'int main(int argc,char**argv){if(argc==2&&string(argv[1])=="selftest")return selftest();if(argc!=4)return 2;')
  elif change=='unique_factors':
   s=s.replace('#include <string>','#include <string>\n#include <set>');s=s.replace('e.contexts.resize(e.nvar);for(int b=0;','set<vector<int>>seen_factors;e.contexts.resize(e.nvar);for(int b=0;');s=s.replace('int fi=e.factors.size();e.factors.push_back(f);','if(!seen_factors.insert(f.c).second)continue;int fi=e.factors.size();e.factors.push_back(f);')
+ elif change=='perturbed_restarts':
+  assert 'noise=0'not in s
+  s=s.replace('double score=0,rank=0;','double score=0,rank=0,noise=0;').replace('int total=0,maxdepth=0,restarts=0;','int total=0,maxdepth=0,restarts=0,perturb_restart=0;')
+  pos=s.index(' void score_assign(');s=s[:pos]+''' double perturb(int cl,int z){uint64_t v=uint64_t(cl+1)*0x9e3779b97f4a7c15ULL+uint64_t(z+1)*0xbf58476d1ce4e5b9ULL+uint64_t(perturb_restart+1)*0x94d049bb133111ebULL;v=(v^(v>>30))*0xbf58476d1ce4e5b9ULL;v=(v^(v>>27))*0x94d049bb133111ebULL;v^=v>>31;double u=((v>>11)+0.5)/9007199254740992.0;return 0.45*(-log(-log(u))-0.5772156649015329);}
+''' +s[pos:]
+  s=s.replace('s.val[cl]=z;for(int fi:contexts[cl])','s.val[cl]=z;s.noise+=perturb(cl,z);for(int fi:contexts[cl])').replace('s.rank=s.score+(variant==0?','s.rank=s.score+s.noise+(variant==0?').replace('restart<3&&!stopped','restart<100&&!stopped').replace('++restarts;restart_end=','++restarts;perturb_restart=restart;restart_end=').replace('int width=widths[restart];','int width=widths[min(restart,2)];').replace('s.rank>solution.rank','s.score>solution.score')
+ elif change.startswith('jitter:'):
+  value=change.split(':')[1];old=re.search(r'return [0-9.]+\*\(-log\(-log\(u\)\)',s)[0];s=s.replace(old,'return '+value+'*(-log(-log(u))')
+ elif change=='source_parity':pass
  elif change!='single_card':raise ValueError(change)
  source=ROOT/'scripts'/f'ot1240_solver_single{round_number}.cpp';source.write_text(s);binary=G/f'solver_single{round_number}';subprocess.run(['clang++','-O3','-std=c++17',str(source),'-o',str(binary)],check=True,env=os.environ.copy());dump(f'TAIL_CHANGE{round_number}_1240',dict(utc=utc(),round=round_number,change=change,source=pin(source),binary=pin(binary),base=pin(ROOT/'scripts'/('ot1240_solver.cpp'if round_number==0 else f'ot1240_solver_single{round_number-1}.cpp')),note='Each later round freezes exactly one search change and uses new plants; no graded packet rerun or source-prior retuning.'))
  if change=='regin':
