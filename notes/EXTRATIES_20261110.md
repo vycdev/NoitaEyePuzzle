@@ -35,11 +35,15 @@ All laws share the numeric 1233 law-0 actions, one unknown 83-card naming, nine 
 
 D's net rank increase is 26, but it adds 112 obligations and releases 86 S3 obligations. It therefore cannot be priced as only 26 new true constraints. TIELAWS1246 records affected cells per body and the exact cost definition. U forces six adjacent source pairs equal, including a length-three run; adjacent equal plaintext is generically legal here and does not violate the no-double ciphertext law.
 
+With the frozen lexicographic representative convention, extra affected source cells by body0through8are **D: `[0,0,2,25,0,36,28,25,24]`** and **U: `[4,4,4,25,1,36,29,34,25]`**. These140/162cell counts price the explicit placement convention; they are not minimum edit costs or key-information bits. The112additional independent source-class mergers are invariant to that representative choice.
+
 All three are consistent generic source laws: there are no forced opening-divergence, false-mask or canonical-prior conflicts. Each passes **28/28 fresh known-key scalar round trips**, **28/28 agreement with the pinned 1242 scalar implementation**, and **4/4 deliberate illegal-reader faults**. Each native decoder separately passes another **28/28 supplied-key controls and 4/4 faults per law**. The amortized all-different implementation also passes its 200 six-card exhaustive self-tests. These are engineering controls with zero recovery-gate credit.
 
 ## Exact roots and the union contradiction
 
 Eight new parents and eight new shuffles preserve **every U and S3 window**, its one-cell border, first49/mask relations, bridge prefixes, per-body histograms and no adjacent repeats, with at least30changed cells. Protection keeps whole related spans unchanged. Parents use200accepted swaps and shuffles64; these are conservative matched controls, not uniform draws or asserted complete legal model plants. Historical unmatched parents are not reused as contrast evidence.
+
+Recovery nulls likewise retain their paired natural crib and structural references. Those references are not asserted full null plaintexts/keys, and no null accuracy or plaintext-equivalence success is claimed; only a returned candidate's own legal key, exact replay and readability are meaningful.
 
 | Law | Pinned own-root Eye | Parent deaths /8 | Shuffle deaths /8 | Stronger involution root Eye / parent deaths / shuffle deaths |
 |---|---|---:|---:|---|
