@@ -1,6 +1,8 @@
 # EXTRATIES — step 1246, lane 2
 
-No readable Eye text has appeared. The expanded repeats cannot all be literal plaintext ties together with S3 under the fixed 1233 model: one new window plus one original window forces a source triple whose first and third ciphertext glyphs must match, but the Eye glyphs differ. D remains a separate source hypothesis that drops four original S3 windows; it is not an extension of S3.
+No readable Eye text has appeared. **All three literal inner-copy contracts, S3, D and U, are incompatible with the Eye under the frozen 1233 mechanism once overlapping copies are joined.** A late, separately frozen structural replay finds that two original S3 windows force a40character copied union whose ciphertext correspondence maps glyph67to both73and14. No naming key can repair that contradiction. Generic plants remain legal; the source contracts on the Eye fail. The original weaker root results and all timed recovery outputs remain preserved below.
+
+The fresh source-corrected L20 pilot gives D1/2owner/strict/exact versus S30/2. The prescribed two-engine OT12/R ladder is unrun at its original75minute boundary. The separately sealed one-change tail gives **OT12: baseline1/4andlookahead1/4owner/strict/exact; R:0/4in both arms;0/2readable null outputs per arm/rung**. No held-back gate, fitted Eye call or readable Eye text follows.
 
 The conservative start is **2026-11-10 07:38:15 UTC**, with a four-hour charged-awake deadline **11:38:15 UTC**. UTC elapsed is charged because the owner says this Mac never sleeps. The initial free disk is about 15.5 GiB; the 6 GiB launch floor and 3 GiB own-bulk ceiling apply. Native numerical work uses at most two single-thread children, with waiting controllers. CLOCK1246 records stage and launch checks. No long job is submitted or modified.
 
@@ -53,6 +55,24 @@ Recovery nulls likewise retain their paired natural crib and structural referenc
 
 Thus the pinned root gives **NO_CONTRAST** for every law; U has **INVERSE** under an additional exact necessary consequence. Its null deaths inherit the protected offending cells and do not constitute contrast. Root survival is necessary only, never a full-key SAT or cipher signal.
 
+### Decisive overlap-closure replay
+
+During closeout, the original windows exposed an additional necessary consequence that the weak root did not check. The new replay protocol is frozen and pushed before its positive/fault controls and saved-packet verification. It is a **late posthoc Stage2structural replay**, not an independent prediction or a new fitted step; this sequencing qualification is explicit. It charges a conservative60seconds for the original roots plus39minutes for the replay phase, including waiting for the owned synthetic workers, within the40minute root allowance and unchanged four-hour task clock. The replay completes at11:04:04UTC before its11:19:37deadline. It reads only the same authenticated ciphertext-only Stage2packets; no Eye key search, plaintext decode, language score or new framing is used.
+
+The two **original S3** windows are `(6,67)/(7,70), length34` and `(6,81)/(7,84), length26`, using zero-based coordinates. They overlap at the same alignment. Literal copies therefore force the whole union `(6,67)/(7,70), length40`. All three frozen source-class partitions force this union, including D, which retains these two original windows.
+
+For any common fixed per-letter permutation update, emissions of one word have the forms `H_left(f_t(word))` and `H_right(f_t(word))`. The one glyph permutation `H_right ∘ H_left⁻¹` must map the entire copied word. This needs neither involutivity nor known source letters, a common entry state, a naming guess or a language prior.
+
+The direct saved-packet certificate is:
+
+- Eye cells `(6,78)` and `(6,101)` both contain glyph **67**.
+- Their required copied-word partners `(7,81)` and `(7,104)` contain **73** and **14**.
+- A single glyph bijection cannot map67to both73and14. The first conflict occurs at union offsets11and34.
+
+**28/28positive controls and4/4faults per law** pass before the actual saved packets are opened. The Eye and all16matched controls then reject for **S3, D and U**: each has EyeUNSAT,8/8parent deaths and8/8shuffle deaths, hence **INVERSE**. These are additional structural certificates in OVERLAP_REPLAY1246; the earlier SURVIVES entries are not silently regraded. The nulls inherit the protected union cells, so their shared deaths are not contrast or a cipher SIGNAL.
+
+This excludes the joint literal-inner-copy/continuous-common-per-letter-permutation hypotheses under the frozen framing. It does not exclude the mechanical cipher without those copy assumptions, state-dependent updates, passage resets or other cipher families. The two windows may each be ciphertext isomorphs under separate partial maps; that does not make both underlying words literal copies under this encoder. The missing implication was closure across overlapping source copies. A stronger decoder cannot fix this source-contract contradiction.
+
 The U conflict has a four-edge certificate, recorded in U_CONFLICT1246:
 
 1. S3's `(7,33)/(8,32), length33` makes `z[7,64]=z[8,63]` and `z[7,65]=z[8,64]`.
@@ -61,6 +81,8 @@ The U conflict has a four-edge certificate, recorded in U_CONFLICT1246:
 4. The authenticated Eye cells are **73 and21**, contradicting that equality. All28Upositive controls exhibit the required first/third equality.
 
 This excludes the **conjunction** of those two proposed plaintext copies under this involutive model. It does not determine which repeat hypothesis is false, exclude D alone, exclude S3 alone or apply to arbitrary non-involutive ciphers. The bridge, language score, natural-source prior and search budget are irrelevant to this proof. Generic U plants still exist; the conflict is with the Eye.
+
+That paragraph describes the narrower triple witness. The subsequent overlap-closure replay above separately excludes S3 and D's full source contracts. EXTRA_WINDOW_CORES1246 decomposes the triple witness using frozen coordinates only; its undecided entries do not imply compatibility with the Eye or rescue the already refuted full S3 contract.
 
 ## Paired decoder protocol
 
@@ -97,3 +119,30 @@ The sole decoder change existentially checks the next letter/output for each cur
 New code and receipts use only `xt1246_*`, `results/extraties_1246_20261110`, ignored `generated/xt1246`, this report and `notes/pending/step1246_IDEAS_ROWS.md`. Shared ledger, README, AGENTS and research-map files are not edited and no map build runs. Normal rebases integrate other lanes without editing their scientific work. Only expressly required committed reservation metadata is read from1244/1245; no long-job clone or scientific output is touched.
 
 No private fixture, scratch traversal, historical Eye answer, game, saves, Steam/login, account, contact, external research post, global software install, unrelated-process intervention, system/power change or power/event-log access occurs. Public Eye ciphertext enters only the frozen Stage2 necessary roots; no actual-input fitted decoder has run. Historical receipts and the owner's98%plusproven-equivalence gate remain unchanged. BULK_MANIFEST1246 will pin ignored bytes and regeneration steps at closeout.
+
+## Fresh tail failure anatomy
+
+| Rung / arm | Owner / strict / exact | Plant native depths (EN,EN,FI,FI) | First wrong saved latent cell | Readable nulls |
+|---|---|---|---|---|
+| OT12 / baseline | 1/4 / 1/4 / 1/4 | 340, 241, 317, 1027 | [0, 37], [0, 14], [0, 20], None | 0/2 |
+| OT12 / lookahead | 1/4 / 1/4 / 1/4 | 338, 232, 283, 1027 | [0, 30], [0, 14], [0, 20], None | 0/2 |
+| R / baseline | 0/4 / 0/4 / 0/4 | 205, 211, 148, 184 | [0, 0], [0, 0], [0, 0], [0, 0] | 0/2 |
+| R / lookahead | 0/4 / 0/4 / 0/4 | 204, 236, 145, 186 | [0, 0], [0, 0], [0, 0], [0, 1] | 0/2 |
+
+The sole OT12 success is the same FI plant in both arms,1027/1027exact, selected at58.8685/58.8609seconds; both full returned keys/texts replay independently. The other three plants cap in both arms, so lookahead adds no recovery. Their deepest saved partials diverge at source cells14–37, before most copy-window transports can activate. R produces no full leaf in any plant; its saved partials are wrong at the first source cell in seven of eight arm/case pairs and at the second in the remaining pair. A deepest partial is one retained search path, not a complete decoded message or a trace proving that the true path was never visited. All8nullcalls across the two rungs/arms cap without returned plaintext, so no readability score is needed to establish zero returned readable null texts.
+
+The additional triple decomposition identifies `(6,62)/(7,65),27` and `(7,65)/(8,63),27` as each sufficient, with the frozen S3 equalities, to force the already certified triple at7:64–66. This is a coordinate-only decomposition of the retained witness, not another Eye packet read or independent prediction; it does not make the other extra windows compatible, and S3 itself already fails the stronger overlap test.
+
+One early Git filename inventory covered scripts/results to locate the named pins and reservation metadata; later scientific reads use the named allowlists. No unrelated answer content or private fixture was opened. The late structural replay is explicitly posthoc and staggered after the synthetic tail; it adds a necessary-condition certificate under unchanged source/encoder laws rather than a fitted actual-input run.
+
+## Source-corrected results and closeout
+
+The prospective fresh-book pilot verdict is **POWER_MEASURABLE**. Its paired selected-leaf times, accuracy and depth are in FRESH_PILOT1246; the original source-colliding pilot is retained as a separate diagnostic above. The original75minute Stage3boundary remains binding; FRESH_LADDER_DISPOSITION1246 gives the exact continuation/time decision.
+
+The fresh-book one-change tail gives OT12 baseline owner1/4 strict1/4 nulls0/2, lookahead owner1/4 strict1/4 nulls0/2; R baseline owner0/4 strict0/4 nulls0/2, lookahead owner0/4 strict0/4 nulls0/2. All complete returned candidates have exact independent forward/inverse replay; partials never count as plaintext. No rung powers, no held-back plants or fitted Eye calls occur. The new lookahead does not retroactively change the stopped Stage3 result.
+
+The first pilot grading invocation failed because the extracted unchanged A27 function lacked its ABC global; the task-local namespace was repaired and the same sealed outputs were graded without another search. A conservative selected-leaf cap check was made explicit before answer reveal; this implements the already frozen within-budget rule. Later wrapper additions only select the separately frozen lookahead binary; the original binaries, language tables and input files remain unchanged and hash-checked.
+
+Final checks bind 34 sealed selected outputs; 262 native launches complete and two original tail calls are interrupted, with all 264 owned children reaped and peak2numericalworkers. Own ignored bulk is 107.81MiB. See FINAL_CHECKS1246 and BULK_MANIFEST1246 for exact sizes, clock/free-disk values, frozen hash checks, seeds and reproduction. Staged artifact-budget and whitespace checks run before the final checkpoint. No shared-ledger/map edit or build occurs.
+
+NEXT: Rebuild a jointly consistent repeat-copy source contract before another key-recovery campaign on this model.

@@ -1,0 +1,305 @@
+{
+  "utc": "2026-11-10T11:04:08.977375+00:00",
+  "rows": [
+    {
+      "extra_window": [
+        2,
+        61,
+        3,
+        75,
+        25
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        4,
+        49,
+        5,
+        50,
+        25
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        4,
+        50,
+        5,
+        51,
+        26
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        4,
+        50,
+        6,
+        59,
+        26
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        4,
+        50,
+        8,
+        60,
+        26
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        5,
+        51,
+        6,
+        59,
+        26
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        5,
+        51,
+        8,
+        60,
+        26
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        5,
+        96,
+        6,
+        90,
+        25
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        6,
+        62,
+        7,
+        65,
+        27
+      ],
+      "forces_already_certified_triple": true,
+      "paths": [
+        [
+          {
+            "left": [
+              7,
+              64
+            ],
+            "right": [
+              6,
+              62
+            ],
+            "reason": "S3 source class"
+          },
+          {
+            "left": [
+              6,
+              62
+            ],
+            "right": [
+              7,
+              65
+            ],
+            "reason": {
+              "window": [
+                6,
+                62,
+                7,
+                65,
+                27
+              ],
+              "offset": 0
+            }
+          }
+        ],
+        [
+          {
+            "left": [
+              7,
+              65
+            ],
+            "right": [
+              6,
+              63
+            ],
+            "reason": "S3 source class"
+          },
+          {
+            "left": [
+              6,
+              63
+            ],
+            "right": [
+              7,
+              66
+            ],
+            "reason": {
+              "window": [
+                6,
+                62,
+                7,
+                65,
+                27
+              ],
+              "offset": 1
+            }
+          }
+        ]
+      ],
+      "status": "EXACT_CONFLICT_WITH_S3"
+    },
+    {
+      "extra_window": [
+        6,
+        85,
+        7,
+        88,
+        28
+      ],
+      "forces_already_certified_triple": false,
+      "paths": [],
+      "status": "NOT_DECIDED_BY_THIS_WITNESS"
+    },
+    {
+      "extra_window": [
+        7,
+        65,
+        8,
+        63,
+        27
+      ],
+      "forces_already_certified_triple": true,
+      "paths": [
+        [
+          {
+            "left": [
+              7,
+              64
+            ],
+            "right": [
+              6,
+              62
+            ],
+            "reason": "S3 source class"
+          },
+          {
+            "left": [
+              6,
+              62
+            ],
+            "right": [
+              8,
+              63
+            ],
+            "reason": "S3 source class"
+          },
+          {
+            "left": [
+              8,
+              63
+            ],
+            "right": [
+              7,
+              65
+            ],
+            "reason": {
+              "window": [
+                7,
+                65,
+                8,
+                63,
+                27
+              ],
+              "offset": 0
+            }
+          }
+        ],
+        [
+          {
+            "left": [
+              7,
+              65
+            ],
+            "right": [
+              6,
+              63
+            ],
+            "reason": "S3 source class"
+          },
+          {
+            "left": [
+              6,
+              63
+            ],
+            "right": [
+              8,
+              64
+            ],
+            "reason": "S3 source class"
+          },
+          {
+            "left": [
+              8,
+              64
+            ],
+            "right": [
+              7,
+              66
+            ],
+            "reason": {
+              "window": [
+                7,
+                65,
+                8,
+                63,
+                27
+              ],
+              "offset": 1
+            }
+          }
+        ]
+      ],
+      "status": "EXACT_CONFLICT_WITH_S3"
+    }
+  ],
+  "conflicting": 2,
+  "scope": "Posthoc logical decomposition of the already sealed Stage2 U certificate. Uses source-coordinate metadata and retained glyph73!=21 receipt only; no Eye packet read/hash/fit or new target root. All27fixedactions involutive. No negative claim for windows not decided by this particular triple witness; combinations may conflict.",
+  "source": {
+    "path": "scripts/xt1246_cores.py",
+    "bytes": 1716,
+    "sha256": "6f2f0ba3a7b58e593d598f3de58fc7e1e2d4585fc90f2109323f441e879a1139"
+  },
+  "witness": {
+    "path": "results/extraties_1246_20261110/U_CONFLICT1246.json",
+    "bytes": 5819,
+    "sha256": "46cb8ccab8ddfb9a7c34c00d337b58372257615a24fb20414428a2dad53ac8cc"
+  }
+}
