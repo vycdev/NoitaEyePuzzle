@@ -111,10 +111,12 @@ def corpus(lang,role='development'):
    s=(ROOT/b['body']['path']).read_text();s=' '.join(re.sub('[^a-z]+',' ',unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()).split());out.append((b['book'],s))
  return out
 
-def plant(seed,lang,role='development',iid=False,single_card=False):
- rng=random.Random(str(seed)+':source');raw=[];prov=[];books=corpus(lang,role)
+def plant(seed,lang,role='development',iid=False,single_card=False,book_index=0,opening=None):
+ rng=random.Random(str(seed)+':source');raw=[];prov=[];books=corpus(lang,role)[book_index:book_index+1]
  for n in L:
   bid,s=rng.choice(books);off=rng.randrange(len(s)-n);raw.append([ABC.index(c)for c in s[off:off+n]]);prov.append(dict(book=bid,offset=off))
+ if opening is not None:
+  for b in range(9):raw[b][:12]=[ABC.index(c)for c in opening[b]]
  ds=DSU()
  for cl in classes():
   for c in cl[1:]:ds.join(cl[0],c)
@@ -150,6 +152,7 @@ def plant(seed,lang,role='development',iid=False,single_card=False):
    for t in range(n):
     if owner[b,t]==anchor:z[b][t]=v
  p=render(z);assert legal(z,bridge='single'if single_card else'full');assert replay(sig,p)==encode(sig,z)
+ if opening is not None:assert [''.join(ABC[v]for v in row[:12])for row in z]==opening,'OPENING_ALTERED'
  return dict(seed=seed,language=lang,source=prov,latent=z,plaintext=p,sigma=sig,bridge='single_card'if single_card else'full',iid=iid)
 
 def shuffle(ct,seed):
