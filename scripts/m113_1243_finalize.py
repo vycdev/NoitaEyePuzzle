@@ -4,7 +4,8 @@ def readable_markdown(text):
     """Space delivery prose without changing receipt bytes, identifiers or links."""
     protected=[]
     def hold(m):
-        protected.append(m.group());return '\ue000'+chr(0xe100+len(protected)-1)+'\ue001'
+        protected.append(m.group());token='\ue000'+chr(0xe100+len(protected)-1)+'\ue001'
+        return ' '+token+' 'if re.fullmatch(r'(?=[0-9a-f]*[0-9])[0-9a-f]{8,}',m.group())else token
     text=re.sub(r'`[^`]*`|\]\([^\n)]*\)|[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.+\-]+|(?=[0-9a-f]*[0-9])[0-9a-f]{8,}',hold,text)
     for old,new in {
         'eighteenS3':'eighteen S3', 'actualS3':'actual S3',
@@ -17,6 +18,9 @@ def readable_markdown(text):
         'Eyelegalkeys':'Eye legal keys', 'no1233actionhost':'no 1233 action host',
         'alloriginalreceiptsretained':'all original receipts retained',
         'legacyEye':'legacy Eye', 'allresidual':'all residual',
+        'FIdevelopment':'FI development', 'FIheld':'FI held',
+        'EyeREJECTS':'Eye REJECTS', 'EyeSURVIVES':'Eye SURVIVES',
+        'entryadapter':'entry adapter', 'keycalls':'key calls',
     }.items():text=text.replace(old,new)
     text=re.sub(r'(?<=[a-z])(?=[0-9])|(?<=[0-9])(?=[A-Za-z])',' ',text)
     text=re.sub(r'(?<=[0-9])%(?=[a-z])','% ',text)
@@ -25,6 +29,7 @@ def readable_markdown(text):
     text=re.sub(r',(?=[A-Za-z])',', ',text)
     text=re.sub(r';(?=[A-Za-z])','; ',text)
     for i,p in enumerate(protected):text=text.replace('\ue000'+chr(0xe100+i)+'\ue001',p)
+    text=text.replace('A27 v 3','A27 v3').replace('remains(','remains (')
     return text
 def get(n,root=R,default=None):
     p=root/(n+'.json');return read(p)if p.exists()else default
