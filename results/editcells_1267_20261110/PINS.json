@@ -1,0 +1,93 @@
+{
+  "U_geometry": "29 union windows, not the 25-window discovery subset",
+  "background_policy": "Fixed background edges always remain, including at edited coordinates. Any physical endpoint inside a candidate window is eligible. Edits release every incident candidate-window equality; no plaintext inequality or key existence is inferred.",
+  "owned": [
+    "scripts/ec1267_*",
+    "generated/ec1267",
+    "results/editcells_1267_20261110",
+    "notes/EDITCELLS_20261110.md",
+    "notes/pending/step1267_IDEAS_ROWS.md",
+    "notes/EYE_FACTS.md"
+  ],
+  "pins": [
+    {
+      "bytes": 222863,
+      "git_blob": "b360a1d8b772798c7199c612ec8a38fc39ca4913",
+      "path": "results/overlap_1251_20261110/REBUILT_CONTRACT.json",
+      "sha256": "851f208ac4b4173a383a88292aab6d3424f25a6cb8a7e0973c745336e176483d",
+      "source_commit": "e993ae0e58dde5ee4455d73f2d1c514310e9ffa2"
+    },
+    {
+      "bytes": 64062,
+      "git_blob": "e74513a9625836e225d12093bb4a852e4cca9af9",
+      "path": "results/overlap_1251_20261110/WINDOWS.json",
+      "sha256": "dd36ee5796ddbe050ef2a4f312324529823af4287a5be6408052779b15cff77b",
+      "source_commit": "e993ae0e58dde5ee4455d73f2d1c514310e9ffa2"
+    },
+    {
+      "bytes": 4781,
+      "git_blob": "803414db4e9b1532f3ac5954441519a4b22948e5",
+      "path": "scripts/oc1251_common.py",
+      "sha256": "7d93546934124795d8e260e22de0d45282adc62b5eec9036bfef596ba027509a",
+      "source_commit": "e993ae0e58dde5ee4455d73f2d1c514310e9ffa2"
+    },
+    {
+      "bytes": 3102,
+      "git_blob": "71f8dc3a1f921c1473d9941277bb56605dcf42c3",
+      "path": "scripts/oc1251_closure.py",
+      "sha256": "9491f796f5124d168b1d7294ef0c555c4d2fbf2c9588a179c07dc6c9d55b8374",
+      "source_commit": "e993ae0e58dde5ee4455d73f2d1c514310e9ffa2"
+    },
+    {
+      "bytes": 2390,
+      "git_blob": "1719cdf73c3ef2739065cc44c6548bd36c14bb00",
+      "path": "scripts/cr1257_common.py",
+      "sha256": "3899ae9258cf102a7d2f62835a8814825063b99c3bcd9bfe85b20f950bef61c0",
+      "source_commit": "8e6478134a301cd9d298673e667ab01bfcafd8c9"
+    },
+    {
+      "bytes": 5548,
+      "git_blob": "0194cf14cca912b3f38acadd5fd566ac1ff22369",
+      "path": "scripts/cr1257_solver.py",
+      "sha256": "7452926231da3b9bbf8798db50853208ab97d21021877e9e2b02b32b1e4e68c6",
+      "source_commit": "8e6478134a301cd9d298673e667ab01bfcafd8c9"
+    },
+    {
+      "bytes": 6031,
+      "git_blob": "7fbd917e0337291189074fb7abb0f0ead2a220f1",
+      "path": "scripts/cr1257_sat.py",
+      "sha256": "7f6a710017f29194dcf5f9f15199fc968ae3b80b8a26546b60a41a6950869a1c",
+      "source_commit": "8e6478134a301cd9d298673e667ab01bfcafd8c9"
+    },
+    {
+      "bytes": 6707,
+      "git_blob": "59c145b456ecdeeae7e0e196f6743261a7b0b150",
+      "path": "scripts/cr1257_oracle.cpp",
+      "sha256": "c8de459507235f2cd659c9706c9388448992f14080ff4f339f384cdde65e9c80",
+      "source_commit": "8e6478134a301cd9d298673e667ab01bfcafd8c9"
+    },
+    {
+      "bytes": 1880,
+      "git_blob": "641161eb70ccfcb19af1b4ba082155ff5e5366e2",
+      "path": "scripts/cr1257_cells.py",
+      "sha256": "8d0570aa3f3986a5168656a50f2696ca5ece1275ddb4810feca889a994d6d461",
+      "source_commit": "8e6478134a301cd9d298673e667ab01bfcafd8c9"
+    },
+    {
+      "bytes": 1321,
+      "git_blob": "87508841faba9b1e527380ee7981cdae6330b05f",
+      "path": "results/commute_release_1257_20261110/CELL_LIFTS.json",
+      "sha256": "bafa84b274b09fdd56a4554cf43bd7254d6de4cf69f8dd537043cb8c31699d20",
+      "source_commit": "8e6478134a301cd9d298673e667ab01bfcafd8c9"
+    },
+    {
+      "bytes": 834847,
+      "git_blob": "f3f0b29eea5d4b306ac47277de5cbb07b4607813",
+      "path": "data/derived/messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "source_commit": "244d8ce8b2e2e32058c4a1048b3cb71d1b1cb068"
+    }
+  ],
+  "prior_exposure": "All nine public puzzle messages and old copy constraints exposed. Necessary closure only, no decoder or Eye key fit.",
+  "start_utc": "2026-11-10T17:56:52+00:00"
+}

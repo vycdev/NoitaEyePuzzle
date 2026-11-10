@@ -1,0 +1,169 @@
+{
+  "Eye_decoder_run": false,
+  "Eye_key_fit": false,
+  "answer": "Exact minima for the fixed-background 1251 necessary closure model, not recovered text or full-key existence.",
+  "longjob": {
+    "max_hours": 24,
+    "name": "editcells_1267",
+    "requested_after_push": true,
+    "resume_test": {
+      "after_resume_iterations": 6318,
+      "after_resume_sets": 6057,
+      "all_passed": true,
+      "blocked_completed_sets_on_resume": 5755,
+      "duplicates": 0,
+      "first_checkpoint_iterations": 5998,
+      "first_checkpoint_sets": 5755,
+      "initial_completed_sets": 5000,
+      "own_child_interrupted": true,
+      "progress_exists": true,
+      "result_file_written": false,
+      "seconds": 138.2599095000187,
+      "stored_solutions_preserved": true
+    },
+    "workers_limit": 2,
+    "workers_used": 1
+  },
+  "minima": [
+    {
+      "backbone_counts": {
+        "distinct_asserted_pairs": 337,
+        "independent_copy_equalities": 228,
+        "window_cell_equalities": 337
+      },
+      "backbone_windows": 12,
+      "best_edits": [
+        [
+          6,
+          70
+        ],
+        [
+          7,
+          83
+        ]
+      ],
+      "best_rule": "Maximize independent source-equality rank, then distinct asserted pairs, then window-cell equalities, then lexicographically first. Best among enumerated sets if capped.",
+      "colliding_rows": 0,
+      "enumeration": "COMPLETE",
+      "explicit_runs": 26,
+      "full_counts": {
+        "distinct_asserted_pairs": 365,
+        "independent_copy_equalities": 252,
+        "window_cell_equalities": 515
+      },
+      "implied_runs": 69,
+      "lower": 2,
+      "minimum": 2,
+      "optimal_sets": 940,
+      "repaired_counts": {
+        "distinct_asserted_pairs": 360,
+        "independent_copy_equalities": 250,
+        "window_cell_equalities": 506
+      },
+      "status": "EXACT",
+      "tag": "S3"
+    },
+    {
+      "backbone_counts": {
+        "distinct_asserted_pairs": 430,
+        "independent_copy_equalities": 300,
+        "window_cell_equalities": 430
+      },
+      "backbone_windows": 16,
+      "best_edits": [
+        [
+          4,
+          61
+        ],
+        [
+          6,
+          89
+        ],
+        [
+          7,
+          92
+        ]
+      ],
+      "best_rule": "Maximize independent source-equality rank, then distinct asserted pairs, then window-cell equalities, then lexicographically first. Best among enumerated sets if capped.",
+      "colliding_rows": 0,
+      "enumeration": "CAPPED",
+      "explicit_runs": 44,
+      "full_counts": {
+        "distinct_asserted_pairs": 531,
+        "independent_copy_equalities": 349,
+        "window_cell_equalities": 802
+      },
+      "implied_runs": 217,
+      "lower": 3,
+      "minimum": 3,
+      "optimal_sets": 5000,
+      "repaired_counts": {
+        "distinct_asserted_pairs": 523,
+        "independent_copy_equalities": 346,
+        "window_cell_equalities": 787
+      },
+      "status": "EXACT",
+      "tag": "U"
+    }
+  ],
+  "placement": {
+    "end_share_power": [
+      {
+        "languages": [
+          {
+            "heldout_correct": {
+              "boundary": 9,
+              "uniform": 7
+            },
+            "language": "en",
+            "passed": false,
+            "polarity": 1,
+            "threshold": 0.5
+          },
+          {
+            "heldout_correct": {
+              "boundary": 3,
+              "uniform": 9
+            },
+            "language": "fi",
+            "passed": false,
+            "polarity": 1,
+            "threshold": 1.0
+          }
+        ],
+        "tag": "S3"
+      },
+      {
+        "languages": [
+          {
+            "heldout_correct": {
+              "boundary": 6,
+              "uniform": 3
+            },
+            "language": "en",
+            "passed": false,
+            "polarity": 1,
+            "threshold": 0.5
+          },
+          {
+            "heldout_correct": {
+              "boundary": 6,
+              "uniform": 7
+            },
+            "language": "fi",
+            "passed": false,
+            "polarity": 1,
+            "threshold": 0.6666666666666666
+          }
+        ],
+        "tag": "U"
+      }
+    ],
+    "main_packets": 0,
+    "p": null,
+    "pilot_packets": 160,
+    "status": "UNPOWERED_BOTH_LAYOUTS"
+  },
+  "readable_text": false,
+  "recovery_gate_credit": 0
+}

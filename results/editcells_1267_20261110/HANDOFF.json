@@ -1,0 +1,84 @@
+{
+  "rows": [
+    {
+      "backbone_counts": {
+        "distinct_asserted_pairs": 337,
+        "independent_copy_equalities": 228,
+        "window_cell_equalities": 337
+      },
+      "backbone_windows": 12,
+      "best_edits": [
+        [
+          6,
+          70
+        ],
+        [
+          7,
+          83
+        ]
+      ],
+      "best_rule": "Maximize independent source-equality rank, then distinct asserted pairs, then window-cell equalities, then lexicographically first. Best among enumerated sets if capped.",
+      "colliding_rows": 0,
+      "enumeration": "COMPLETE",
+      "explicit_runs": 26,
+      "full_counts": {
+        "distinct_asserted_pairs": 365,
+        "independent_copy_equalities": 252,
+        "window_cell_equalities": 515
+      },
+      "implied_runs": 69,
+      "lower": 2,
+      "minimum": 2,
+      "optimal_sets": 940,
+      "repaired_counts": {
+        "distinct_asserted_pairs": 360,
+        "independent_copy_equalities": 250,
+        "window_cell_equalities": 506
+      },
+      "status": "EXACT",
+      "tag": "S3"
+    },
+    {
+      "backbone_counts": {
+        "distinct_asserted_pairs": 430,
+        "independent_copy_equalities": 300,
+        "window_cell_equalities": 430
+      },
+      "backbone_windows": 16,
+      "best_edits": [
+        [
+          4,
+          61
+        ],
+        [
+          6,
+          89
+        ],
+        [
+          7,
+          92
+        ]
+      ],
+      "best_rule": "Maximize independent source-equality rank, then distinct asserted pairs, then window-cell equalities, then lexicographically first. Best among enumerated sets if capped.",
+      "colliding_rows": 0,
+      "enumeration": "CAPPED",
+      "explicit_runs": 44,
+      "full_counts": {
+        "distinct_asserted_pairs": 531,
+        "independent_copy_equalities": 349,
+        "window_cell_equalities": 802
+      },
+      "implied_runs": 217,
+      "lower": 3,
+      "minimum": 3,
+      "optimal_sets": 5000,
+      "repaired_counts": {
+        "distinct_asserted_pairs": 523,
+        "independent_copy_equalities": 346,
+        "window_cell_equalities": 787
+      },
+      "status": "EXACT",
+      "tag": "U"
+    }
+  ]
+}

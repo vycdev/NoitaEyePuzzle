@@ -1,0 +1,86 @@
+{
+  "control": "Fresh C0nd keys, A27 prose projected onto complete candidate-window and fixed background equalities. Exactly the Eye minimum physical changes, without replacement. Uniform arm samples all candidate-window cells not incident on fixed background. Boundary-trim arm samples cells within2 of any containing window end from the same eligible set. No resampling for detection or localisation.",
+  "definitions": {
+    "all_last_group": "All cells in bodies6,7,8; empty set is false.",
+    "distinct_bodies": "Distinct selected physical bodies; small is concentration.",
+    "end_share": "Fraction of selected optimum cells within 2 inclusive of ANY containing window end, zero based final cell.",
+    "offset_spread": "Maximum minus minimum absolute header-stripped position, not within-window offset.",
+    "opening_distance": "Mean absolute distance from the end-state of the longest shared opening for that body.",
+    "same_offset_share": "Largest multiplicity of an absolute position divided by optimum size; a single edit scores1."
+  },
+  "empty_set_values": {
+    "all_last_group": 0,
+    "distinct_bodies": 0,
+    "end_share": 0,
+    "offset_spread": 0,
+    "opening_distance": 136,
+    "same_offset_share": 0
+  },
+  "frozen_code": [
+    {
+      "bytes": 9556,
+      "git_blob": "8d5ecf1fe91e772332edbfb88fe15ddf8111d294",
+      "path": "scripts/ec1267_placement.py",
+      "sha256": "73c9ad924b0dfd7908210b269d3ab131b607d098d8c2fb45d23b8e800112cd20",
+      "source_commit": ""
+    },
+    {
+      "bytes": 6821,
+      "git_blob": "cad66b5054b6072a09aaa8da8f41a92e163314d8",
+      "path": "scripts/ec1267_model.py",
+      "sha256": "f1b20c7db3f3c626073b2d6042ada5ea236e4c28cff9897a109ff394e14bc399",
+      "source_commit": ""
+    },
+    {
+      "bytes": 7125,
+      "git_blob": "7a5ce656b9f8a68e9ccaa4963901bc2baa0546a6",
+      "path": "scripts/ec1267_plants.py",
+      "sha256": "2361c87930b552bc2e4409861fbd2ee9f6e038a17c0ab85458419fed9dfe3f43",
+      "source_commit": ""
+    },
+    {
+      "bytes": 6707,
+      "git_blob": "4eff9449ffcffe8c37dbe8c55a84dd3b6d992289",
+      "path": "scripts/ec1267_oracle.cpp",
+      "sha256": "d53f05d9bf97c57f68481a81a8df3588b000625d916b216f718948c4dc90e6c8",
+      "source_commit": ""
+    }
+  ],
+  "main": {
+    "bonferroni": 24,
+    "correction": "6 statistics x 2 languages x 2 layouts, primary uniform-arm comparison. Boundary-arm tails are descriptive.",
+    "one_sided_plus_one": true,
+    "per_language_per_arm": 500,
+    "rule": "Only run main for a layout passing pilot. A capped or incomplete Eye enumeration prevents a placement inference for that layout; descriptive ranges only.",
+    "seed": 1267500000,
+    "solver_cap_seconds": 15,
+    "ties_included": true
+  },
+  "one_sided_directions": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "pilot": {
+    "heldout": 10,
+    "pass_rule": "A threshold on at least one declared statistic must classify at least8/10 heldout packets from EACH arm separately in BOTH languages, for the same statistic. Threshold trained by minimum worst-arm accuracy, then total accuracy, then lowest threshold and positive polarity. Both polarities allowed, fixed from training. Caps count incorrect.",
+    "per_language_per_arm": 20,
+    "solver_cap_seconds": 15,
+    "training": 10
+  },
+  "power_scope": "Interior-versus-boundary location resolution, not cipher-family selection or plaintext recovery.",
+  "selection": "First certified exact minimum returned by the frozen deterministic single-thread SAT/core algorithm, enumerate_cap=1, independent replay. This is one optimum, not recovered edit locations. Eye ranges use all enumerated optima; primary p is the largest tail p across those Eye optima (conservative ambiguity handling; complete enumeration required).",
+  "source_scope": "Two fresh-downloaded public plays, not an unused-source or blind-recovery claim.",
+  "statistics": [
+    "end_share",
+    "distinct_bodies",
+    "offset_spread",
+    "all_last_group",
+    "opening_distance",
+    "same_offset_share"
+  ],
+  "version": "ec1267-placement-v1"
+}
