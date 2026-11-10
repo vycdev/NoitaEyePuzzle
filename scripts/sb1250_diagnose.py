@@ -1,4 +1,6 @@
 """One post-answer failure table; no tuning or regrading of sealed pilots."""
+import time as _diagnostic_time
+_ENTRY=_diagnostic_time.monotonic()
 from sb1250_solver import *
 def basescore(B,eqs,s):
  weights={}
@@ -24,12 +26,12 @@ def support_greedy(B,eqs,s,truth):
  actual={(z,i)for z,row in enumerate(truth)for i,v in enumerate(row)if i!=v};correct=len(selected&actual)
  return dict(selected=len(selected),true_active=len(actual),correct=correct,precision=correct/max(1,len(selected)),recall=correct/max(1,len(actual)),failed_base_equations=len(clauses),uncovered_hitting_clauses=len(uncovered),qualification='Greedy necessary first-divergence hitting sets; not certified supports or a new solver.')
 def child(ip,op,seconds):
- d=read(ip);p=d['packet'];start=time.monotonic();eqs=equations(p);m=Completion(p,d['base'],eqs,fixed=True)
+ d=read(ip);p=d['packet'];start=_ENTRY;eqs=equations(p);m=Completion(p,d['base'],eqs,fixed=True)
  if d['mode']=='B_and_support':
   for z,row in enumerate(d['support']):
    for i,moved in enumerate(row):m.m.Add(m.S[z][i]==int(moved))
  for e in eqs:m.add(e)
- setup=time.monotonic()-start;left=seconds-setup
+ setup=time.monotonic()-start;left=seconds-setup-2
  if left<=0:r=dict(status='BUILD_TIME_CAP',seconds=time.monotonic()-start);k=None
  else:k,r=m.solve(left)
  valid=k is not None and verify(p,k);write(op,dict(valid=bool(valid),setup_seconds=setup,seconds=time.monotonic()-start,receipt=r,key=k if valid else None))

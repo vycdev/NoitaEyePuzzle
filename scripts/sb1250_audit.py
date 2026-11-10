@@ -24,7 +24,7 @@ def main():
  for r in read(R/'PINS1250.json')['A27']:assert pin(ROOT/r['path'])==r
  f=read(R/'EXACT_FREEZE1250.json');frozen=[]
  for r in f['implementation']:
-  if Path(r['path']).name in('sb1250_solver.py','sb1250_model.py','sb1250_consensus.cpp','consensus'):
+  if Path(r['path']).name in('sb1250_common.py','sb1250_campaign.py','sb1250_exactcampaign.py','sb1250_solver.py','sb1250_model.py','sb1250_consensus.cpp','consensus'):
    assert pin(ROOT/r['path'])==r;frozen.append(r['path'])
  dump('INPUT_REPRODUCTION1250',dict(utc=utc(),checks=checks,total=len(checks),historical_pins=pins,frozen_numerical_files=frozen,A27_unchanged=True,no_solver_calls=True,scope='Task-owned synthetic input and engineering control hashes only; legacy generator is extracted by AST from its preserved commit. No Eye/private/concurrent scientific input read.'))
  files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and'/cache/'not in str(p)and'/tmp/'not in str(p)]
