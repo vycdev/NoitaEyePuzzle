@@ -1,0 +1,188 @@
+{
+  "rows": [
+    {
+      "base_correct_rows": 5,
+      "estimated_base_support": {
+        "correct": 3,
+        "failed_base_equations": 682,
+        "precision": 0.06382978723404255,
+        "qualification": "Greedy necessary first-divergence hitting sets; not certified supports or a new solver.",
+        "recall": 0.05555555555555555,
+        "selected": 47,
+        "true_active": 54,
+        "uncovered_hitting_clauses": 68
+      },
+      "estimated_consensus": 66.30863650366453,
+      "language": "EN",
+      "n": 83,
+      "oracles": {
+        "B_and_support": {
+          "output": {
+            "bytes": 41145,
+            "path": "generated/sb1250/outputs/diagnostic_exact_pilot_s2_0_B_and_support.json",
+            "sha256": "ded8d3fda8519e491f1abd30b172f67d2ad1e21315e609f8a893fb0f55bac5a5"
+          },
+          "pid": 33337,
+          "reaped": true,
+          "returncode": 0,
+          "seconds": 20.10900095803663,
+          "setup_seconds": 12.306344917044044,
+          "status": "OPTIMAL",
+          "valid": true
+        },
+        "B_only": {
+          "output": {
+            "bytes": 75,
+            "path": "generated/sb1250/outputs/diagnostic_exact_pilot_s2_0_B_only.json",
+            "sha256": "a7943ec22d2898c8d478d7aaf3458317be2d43e94c6bcb164e3bb5c31e65aa62"
+          },
+          "pid": 33255,
+          "reaped": true,
+          "returncode": -9,
+          "seconds": 120.5241695420118,
+          "setup_seconds": null,
+          "status": "CAPPED",
+          "valid": false
+        }
+      },
+      "planted_base_support": {
+        "correct": 14,
+        "failed_base_equations": 498,
+        "precision": 0.32558139534883723,
+        "qualification": "Greedy necessary first-divergence hitting sets; not certified supports or a new solver.",
+        "recall": 0.25925925925925924,
+        "selected": 43,
+        "true_active": 54,
+        "uncovered_hitting_clauses": 2
+      },
+      "planted_consensus": 157.99278979586649,
+      "production_stages": [
+        {
+          "fixed_B": true,
+          "seconds": 0.5052382081048563,
+          "steps": [
+            {
+              "branches": 0,
+              "conflicts": 0,
+              "equations": 83,
+              "seconds": 0.17611787503119558,
+              "status": "INFEASIBLE",
+              "support_hitting_clauses": 682,
+              "word_terms": 416
+            }
+          ]
+        },
+        {
+          "fixed_B": false,
+          "seconds": 146.1124429999618,
+          "steps": [
+            {
+              "branches": 730164,
+              "conflicts": 50383,
+              "equations": 83,
+              "seconds": 145.86798066692427,
+              "status": "UNKNOWN",
+              "support_hitting_clauses": 0,
+              "word_terms": 416
+            }
+          ]
+        }
+      ],
+      "s": 2,
+      "tag": "exact_pilot_s2_0"
+    },
+    {
+      "base_correct_rows": 8,
+      "estimated_base_support": {
+        "correct": 0,
+        "failed_base_equations": 678,
+        "precision": 0.0,
+        "qualification": "Greedy necessary first-divergence hitting sets; not certified supports or a new solver.",
+        "recall": 0.0,
+        "selected": 40,
+        "true_active": 54,
+        "uncovered_hitting_clauses": 51
+      },
+      "estimated_consensus": 56.06878265019199,
+      "language": "FI",
+      "n": 83,
+      "oracles": {
+        "B_and_support": {
+          "output": {
+            "bytes": 41197,
+            "path": "generated/sb1250/outputs/diagnostic_exact_pilot_s2_1_B_and_support.json",
+            "sha256": "41deeeeb06787ae1b78719730ed639ff196d55d8997ec849d8bcb0ff40a42d79"
+          },
+          "pid": 33500,
+          "reaped": true,
+          "returncode": 0,
+          "seconds": 18.844128790893592,
+          "setup_seconds": 11.446460457984358,
+          "status": "OPTIMAL",
+          "valid": true
+        },
+        "B_only": {
+          "output": {
+            "bytes": 76,
+            "path": "generated/sb1250/outputs/diagnostic_exact_pilot_s2_1_B_only.json",
+            "sha256": "e44cba67012d5ea7c75e2dc9560fbfea88884e7d475fb5a8ef274547a9af5831"
+          },
+          "pid": 33349,
+          "reaped": true,
+          "returncode": -9,
+          "seconds": 120.44789395900443,
+          "setup_seconds": null,
+          "status": "CAPPED",
+          "valid": false
+        }
+      },
+      "planted_base_support": {
+        "correct": 8,
+        "failed_base_equations": 447,
+        "precision": 0.2222222222222222,
+        "qualification": "Greedy necessary first-divergence hitting sets; not certified supports or a new solver.",
+        "recall": 0.14814814814814814,
+        "selected": 36,
+        "true_active": 54,
+        "uncovered_hitting_clauses": 5
+      },
+      "planted_consensus": 150.12583740069184,
+      "production_stages": [
+        {
+          "fixed_B": true,
+          "seconds": 28.45384279207792,
+          "steps": [
+            {
+              "branches": 0,
+              "conflicts": 0,
+              "equations": 83,
+              "seconds": 28.121608165907674,
+              "status": "INFEASIBLE",
+              "support_hitting_clauses": 678,
+              "word_terms": 430
+            }
+          ]
+        },
+        {
+          "fixed_B": false,
+          "seconds": 146.14394712494686,
+          "steps": [
+            {
+              "branches": 742613,
+              "conflicts": 36335,
+              "equations": 83,
+              "seconds": 145.89816912508104,
+              "status": "UNKNOWN",
+              "support_hitting_clauses": 0,
+              "word_terms": 430
+            }
+          ]
+        }
+      ],
+      "s": 2,
+      "tag": "exact_pilot_s2_1"
+    }
+  ],
+  "scope": "Post-answer table only, same two failed s2 pilot packets. Supplied-base and supplied-support calls diagnose search bottlenecks; no fresh validation, recovery power or regrading. Matching plantedB is descriptive, not required for an equivalent legal completion.",
+  "utc": "2026-11-10T12:09:07.393351+00:00"
+}
