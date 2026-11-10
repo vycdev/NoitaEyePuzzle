@@ -1,0 +1,1045 @@
+{
+  "SAT_outputs": 83,
+  "children": {
+    "all_reaped": true,
+    "launches": 808,
+    "peak_workers": 2,
+    "watchdogs": 30
+  },
+  "disk": {
+    "initial_free_bytes": 19333120000,
+    "maximum_recorded_bulk_bytes": 285963347,
+    "minimum_free_bytes": 18554880000
+  },
+  "distinct_positive_packets": 68,
+  "elapsed_seconds": 13265.102128,
+  "explicit_equivalence_certificates": 83,
+  "frozen_pins": [
+    {
+      "code_pins": 3,
+      "commit": "055a719abeed250791d28ee4c069e863b022c45b",
+      "freeze": "CANON_IMPROVE_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "fcf337007220b13de1a7a5020c6398183a417f58",
+      "freeze": "CANON_LADDER_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "e84c6707e347f35c735c969b4a9d8659ad01c083",
+      "freeze": "GATE_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "31267863896c720d69be1713fc5673339082c426",
+      "freeze": "LADDER_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "51a6179358a3de50813a451dffc787850a92e0dc",
+      "freeze": "TAIL0_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "8d6ea0ed24386cd89220c639484a571e3ef5f572",
+      "freeze": "TAIL10_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "452a02de99fd1109ba72c6b4041662d0402935db",
+      "freeze": "TAIL11_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "9fb45430ce732ec6ae497111d3318324905dee05",
+      "freeze": "TAIL12_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "8e4ef4edd7424357d809a27de26284baca20bb1c",
+      "freeze": "TAIL1_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "cb039933df614914c8dfa54098497344654e606b",
+      "freeze": "TAIL2_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "f13752e02a4cc6e1f0f98c887c59ee6ce41d2c2b",
+      "freeze": "TAIL3_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "8450fe8a28826c052fe48b2e62e69b803ffa72d2",
+      "freeze": "TAIL4_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "80005bf30c5ac54097871fac419a84f8a94e6dd4",
+      "freeze": "TAIL5_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "d35f4c4200ce7032806c06ccc5fe1495a78be463",
+      "freeze": "TAIL6_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "5fad0e89ded4700f7f62c4ce21534faf999314db",
+      "freeze": "TAIL7_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "632cf3a5818824d579f7e0a48db64fa63aff3095",
+      "freeze": "TAIL8_FREEZE1240.json"
+    },
+    {
+      "code_pins": 3,
+      "commit": "070ad061fafe5823723b36766046b06c1a06442e",
+      "freeze": "TAIL9_FREEZE1240.json"
+    }
+  ],
+  "graded_null_calls": 84,
+  "independent_replayed_cells": 85241,
+  "ownership": {
+    "all_paths_allowed": true,
+    "own_commits": 96,
+    "shared_ledgers_edited_by_this_step": false
+  },
+  "reservation": {
+    "audit": {
+      "bytes": 46745,
+      "path": "results/opentree_1240_20261109/RESERVATION_FINAL_AUDIT1240.json",
+      "sha256": "dbf5607e880b8b6edc6a19576cc66fe7ffb7ab158689b22a0db31927b8e56925"
+    },
+    "books": 8,
+    "selected_disjoint": true
+  },
+  "single_card_alternatives_with_unequal_full_products": 74,
+  "stages": [
+    {
+      "outputs": 6,
+      "stage": "CANON_IMPROVE",
+      "summary": [
+        {
+          "correct": [
+            0,
+            0,
+            1021,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 5,
+            "SAT": 1
+          },
+          "strict": 1
+        }
+      ]
+    },
+    {
+      "outputs": 12,
+      "stage": "CANON_LADDER",
+      "summary": [
+        {
+          "correct": [
+            1023,
+            0,
+            0,
+            1026
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 4,
+            "SAT": 2
+          },
+          "strict": 0
+        },
+        {
+          "correct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 0,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT9",
+          "statuses": {
+            "BEAM_EXHAUSTED": 6
+          },
+          "strict": 0
+        }
+      ]
+    },
+    {
+      "outputs": 8,
+      "stage": "GATE",
+      "summary": [
+        {
+          "correct": [
+            1025,
+            0,
+            0,
+            1005
+          ],
+          "exact": 0,
+          "nulls": 4,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 6,
+            "SAT": 2
+          },
+          "strict": 0
+        }
+      ]
+    },
+    {
+      "outputs": 12,
+      "stage": "LADDER",
+      "summary": [
+        {
+          "correct": [
+            1024,
+            0,
+            1026,
+            1021
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 3,
+            "SAT": 3
+          },
+          "strict": 1
+        },
+        {
+          "correct": [
+            0,
+            0,
+            1026,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT9",
+          "statuses": {
+            "BEAM_EXHAUSTED": 5,
+            "SAT": 1
+          },
+          "strict": 0
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL0",
+      "summary": [
+        {
+          "correct": [
+            0,
+            0,
+            1027,
+            0
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 5,
+            "SAT": 1
+          },
+          "strict": 1
+        },
+        {
+          "correct": [
+            1022,
+            1021,
+            1027,
+            1017
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 4,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 2,
+            "SAT": 4
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 0,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "BEAM_EXHAUSTED": 6
+          },
+          "strict": 0
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL10",
+      "summary": [
+        {
+          "correct": [
+            0,
+            1027,
+            1026,
+            1027
+          ],
+          "exact": 2,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "CAPPED": 3,
+            "SAT": 3
+          },
+          "strict": 2
+        },
+        {
+          "correct": [
+            0,
+            1027,
+            1026,
+            1027
+          ],
+          "exact": 2,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "CAPPED": 2,
+            "SAT": 3,
+            "UNSAT": 1
+          },
+          "strict": 2
+        },
+        {
+          "correct": [
+            0,
+            0,
+            1026,
+            1027
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "CAPPED": 4,
+            "SAT": 2
+          },
+          "strict": 1
+        }
+      ]
+    },
+    {
+      "outputs": 6,
+      "stage": "TAIL11",
+      "summary": [
+        {
+          "correct": [
+            0,
+            0,
+            1027,
+            1023
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "CAPPED": 4,
+            "SAT": 2
+          },
+          "strict": 2
+        }
+      ]
+    },
+    {
+      "outputs": 6,
+      "stage": "TAIL12",
+      "summary": [
+        {
+          "correct": [
+            0,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 2,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "CAPPED": 4,
+            "SAT": 2
+          },
+          "strict": 2
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL1",
+      "summary": [
+        {
+          "correct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 0,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 6
+          },
+          "strict": 0
+        },
+        {
+          "correct": [
+            0,
+            1020,
+            1027,
+            1026
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 3,
+            "SAT": 3
+          },
+          "strict": 1
+        },
+        {
+          "correct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 0,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "BEAM_EXHAUSTED": 6
+          },
+          "strict": 0
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL2",
+      "summary": [
+        {
+          "correct": [
+            1025,
+            0,
+            0,
+            1027
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 4,
+            "SAT": 2
+          },
+          "strict": 1
+        },
+        {
+          "correct": [
+            1025,
+            0,
+            1024,
+            1027
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 3,
+            "SAT": 3
+          },
+          "strict": 1
+        },
+        {
+          "correct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 0,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "BEAM_EXHAUSTED": 6
+          },
+          "strict": 0
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL3",
+      "summary": [
+        {
+          "correct": [
+            1027,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 3,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 3,
+            "SAT": 3
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            1027,
+            1027,
+            1027,
+            1027
+          ],
+          "exact": 4,
+          "nulls": 2,
+          "owner": 4,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 2,
+            "SAT": 4
+          },
+          "strict": 4
+        },
+        {
+          "correct": [
+            0,
+            0,
+            1027,
+            0
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "BEAM_EXHAUSTED": 5,
+            "SAT": 1
+          },
+          "strict": 1
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL4",
+      "summary": [
+        {
+          "correct": [
+            1027,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 3,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 3,
+            "SAT": 3
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            0,
+            1027,
+            1027,
+            1027
+          ],
+          "exact": 3,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 2,
+            "SAT": 3,
+            "UNSAT": 1
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            0,
+            0,
+            1027,
+            0
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "BEAM_EXHAUSTED": 5,
+            "SAT": 1
+          },
+          "strict": 1
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL5",
+      "summary": [
+        {
+          "correct": [
+            0,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 2,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 4,
+            "SAT": 2
+          },
+          "strict": 2
+        },
+        {
+          "correct": [
+            1027,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 3,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 2,
+            "SAT": 3,
+            "UNSAT": 1
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 0,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "BEAM_EXHAUSTED": 6
+          },
+          "strict": 0
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL6",
+      "summary": [
+        {
+          "correct": [
+            0,
+            0,
+            1026,
+            1027
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 4,
+            "SAT": 2
+          },
+          "strict": 2
+        },
+        {
+          "correct": [
+            0,
+            1024,
+            1026,
+            1027
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 3,
+            "SAT": 3
+          },
+          "strict": 2
+        },
+        {
+          "correct": [
+            0,
+            0,
+            0,
+            1027
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "BEAM_EXHAUSTED": 5,
+            "SAT": 1
+          },
+          "strict": 1
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL7",
+      "summary": [
+        {
+          "correct": [
+            1027,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 3,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "BEAM_EXHAUSTED": 3,
+            "SAT": 3
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            1027,
+            1022,
+            1027,
+            1027
+          ],
+          "exact": 3,
+          "nulls": 2,
+          "owner": 4,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 2,
+            "SAT": 4
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            0,
+            0,
+            0,
+            1027
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "BEAM_EXHAUSTED": 5,
+            "SAT": 1
+          },
+          "strict": 1
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL8",
+      "summary": [
+        {
+          "correct": [
+            1027,
+            0,
+            1021,
+            1026
+          ],
+          "exact": 1,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "CAPPED": 3,
+            "SAT": 3
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            1027,
+            1027,
+            1021,
+            1026
+          ],
+          "exact": 2,
+          "nulls": 2,
+          "owner": 4,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 1,
+            "CAPPED": 1,
+            "SAT": 4
+          },
+          "strict": 4
+        },
+        {
+          "correct": [
+            0,
+            0,
+            1021,
+            0
+          ],
+          "exact": 0,
+          "nulls": 2,
+          "owner": 1,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "CAPPED": 5,
+            "SAT": 1
+          },
+          "strict": 1
+        }
+      ]
+    },
+    {
+      "outputs": 18,
+      "stage": "TAIL9",
+      "summary": [
+        {
+          "correct": [
+            0,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 2,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "OT12",
+          "statuses": {
+            "CAPPED": 4,
+            "SAT": 2
+          },
+          "strict": 2
+        },
+        {
+          "correct": [
+            1027,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 3,
+          "nulls": 2,
+          "owner": 3,
+          "plants": 4,
+          "powered": true,
+          "readable_nulls": 0,
+          "rung": "20",
+          "statuses": {
+            "BEAM_EXHAUSTED": 1,
+            "CAPPED": 2,
+            "SAT": 3
+          },
+          "strict": 3
+        },
+        {
+          "correct": [
+            0,
+            0,
+            1027,
+            1027
+          ],
+          "exact": 2,
+          "nulls": 2,
+          "owner": 2,
+          "plants": 4,
+          "powered": false,
+          "readable_nulls": 0,
+          "rung": "0",
+          "statuses": {
+            "CAPPED": 4,
+            "SAT": 2
+          },
+          "strict": 2
+        }
+      ]
+    }
+  ],
+  "utc": "2026-11-10T03:37:52.138513+00:00"
+}
