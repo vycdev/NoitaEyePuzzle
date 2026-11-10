@@ -1,0 +1,6 @@
+{
+  "checkpoint_race": "One tail-code edit raced an actual-result checkpoint and blocked its rebase. A separate owned-files checkpoint committed/pushed the finished results without rerunning any Eye call.",
+  "initial_compiler": "The standalone clang++ invocation did not explicitly set TMPDIR. Later shell inspection shows system /var/folders/.../T. Initial compiler intermediates may have been outside generated; they were not audited or cleaned. All later compiler subprocesses inherit mk1239_common repository-local temp/cache settings.",
+  "setup_helpers": "Early public-source network probes were not fully serialized against the disk helper; a brief3I/Ohelperoverlap was possible. Numerical work is serial in the primary stage and at most2children in the tail. No unrelated process intervention.",
+  "utc": "2026-11-10T01:14:16.149442+00:00"
+}

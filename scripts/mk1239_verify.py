@@ -17,7 +17,7 @@ def manifest():
     setup();clock('artifact_manifest');files=[];total=0
     for p in sorted(G.rglob('*')):
         if p.is_file():q=pin(p);files.append(q);total+=q['bytes']
-    assert total<3*1024**3,'BULK_CAP';dump('GENERATED_MANIFEST1239',dict(utc=utc(),files=files,bytes=total,cap_bytes=3*1024**3,regenerate='python -B scripts/mk1239_stage0.py reservations; python -B scripts/mk1239_stage0.py pins; python -B scripts/mk1239_stage0.py sources; clang++ -std=c++17 -O3 scripts/mk1239_native.cpp -o generated/mk1239/decoder; follow prepare/main, freeze/gates/grade_gates/actual/literals in task scripts, with prospective pushes at every freeze and seal. Do not overwrite historical cohorts.'))
+    assert total<3*1024**3,'BULK_CAP';dump('GENERATED_MANIFEST1239',dict(utc=utc(),files=files,bytes=total,cap_bytes=3*1024**3,regenerate='Use the declared Python interpreter and mk1239_common.setup/task environment before compilation. Run original stage0 reservations/pins/sources and native compilation under TMPDIR=generated/mk1239/tmp. Original mixed-source receipts are historical. Corrected validation: mk1239_prose.py prepare,freeze,gates,grade,finish_round1; then mk1239_tail_prose.py. Prospective pushes are required at every freeze/seal. Never overwrite historical cohorts or rerun completed Eye cells. For a new replay, use new output labels and omit all actual calls.'))
 def controls():
     from mk1239_campaign import noise
     setup();clock('independent_legal_control_replay');rows=[]
@@ -62,5 +62,7 @@ def preservation():
         for meta in read(path)['rows']:assert pin(ROOT/meta['output']['path'])==meta['output'];count+=1
     for path in sorted(R.glob('TAIL_EYE1239_*.json')):
         for r in read(path)['rows']:assert pin(ROOT/r['scan']['output']['path'])==r['scan']['output'];count+=1
+    if (R/'PROSE_SEAL1239.json').exists():
+        for r in read(R/'PROSE_SEAL1239.json')['rows']:assert pin(ROOT/r['scan']['output']['path'])==r['scan']['output'];count+=1
     assert pin(G/'lm27.npy')==read(R/'A27V3_1239.json')['table'];dump('PRESERVATION1239',dict(utc=utc(),status='PASS',main_frozen_code_and_binary_unchanged=True,historical_dependencies_unchanged=checks,sealed_outputs_verified=count,AGENTS_unchanged=True,A27_table_unchanged=True,additional_Eye_reads=0))
 if __name__=='__main__':globals()[sys.argv[1]]()
