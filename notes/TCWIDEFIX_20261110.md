@@ -1,25 +1,32 @@
-# TCWIDEFIX — step1261
+# TCWIDEFIX — step 1261
 
-**Support finding causes the s6 failure; correct supports restore2/2 certificates. The single fix projects every soft update to the declared expected width. Largest passing fresh whole-text width: s=5.** In progress; all26 moves unknown, text and card names supplied. No Eye input was read, hashed or fitted; no newly readable text appeared.
+**Support finding is the binding loss at six cards per letter. Supplying the true supports restores 2/2 certificates. The one width-aware fix passes fresh W(5) cases but fails W(6): the largest passing tested width is now five.** All text and card names are supplied; no new readable text appeared.
 
-|Stage1 on both graded1259 s6 inputs|EN moved top1|FI moved top1|Certified|
+|Stage 1: graded 1259 s=6 inputs|EN moved-row top 1|FI moved-row top 1|Certified|
 |---|---:|---:|---:|
-|True supports; values fitted|132/132|108/108|2/2|
+|True supports; values learned|132/132|108/108|2/2|
 |True one-hot tables to converter|132/132|108/108|2/2|
-|No oracle, each of4 external seeds|1/132|10/108|0/8 calls|
+|Nothing supplied, each of four seeds|1/132|10/108|0/8 calls|
 
-Support/table calls take125.0/125.0s and5.0/5.0s. Unassisted calls take586.0–600.4s under600s caps; watchdog overshoot receives no key credit. All four seeds give the same moved score, despite selected true supports varying40–42/156 EN and61–64/156 FI. Old expected widths average3.74/2.56, range0.01–30.74/0.01–26.06 instead of6. Support search is binding on these two cases; extra seeds did not rescue it. The diagnosis was written before the fix; implementation overlapped the remaining baseline calls without changing them.
+Support calls take 125.0/125.0 s; table calls 5.0/5.0 s. Unassisted calls take 586.0–600.4 s under 600 s caps; watchdog overshoot earns no key credit. All four seeds have identical moved-row accuracy, although selected true supports vary 40–42/156 EN and 61–64/156 FI. Restarts do not rescue these cases. The old soft tables' expected widths average 3.74 EN/2.56 FI, ranging 0.01–30.74/0.01–26.06 despite planted width six. Values learned with correct supports and conversion with correct tables both work.
 
-**One change, then frozen.** Cyclic KL row/column and expected moved-mass projections enforce width throughout initialization and every EM update. Soft matrices remain approximate; a mass constraint does not select an exact support. Counts, prior, temperature, damping,120s soft budget, converter (top8,beam64), and exact support-s certifier are unchanged. A preplant numerical helper repair raised the projection ceiling80→512; the premature freeze and failed numerical precheck are preserved. No fresh plant was generated under that freeze. Corrected freeze b78da70c9 precedes every new plant; no recovery tuning followed.
+**Fix and freeze.** After the written diagnosis, one change adds cyclic KL projections onto row/column sums and expected moved mass s at initialization and every EM update. Expected mass is exact; the fitted tables remain approximate and need not select an exact support. Counts, prior, damping, annealing, 120 s soft budget, converter (top 8, beam 64), and exact support-s certifier stay unchanged. A numerical helper precheck required raising the projection ceiling from 80 to 512 iterations. Its failed precheck and premature freeze are preserved; no fresh plant was generated under that freeze. Corrected freeze b78da70c9 precedes every fresh plant, with no subsequent recovery tuning. Implementation overlapped the last baseline diagnostic calls without changing them.
 
-Qualification passes:10 full-size known-key round trips/10,270 characters;2 injected faults rejected;3 fitted exhaustive solution sets agree with brute force and SAT (domains4/1325/10595, one solution each); fitted12-card s6/s8 recover original moves in47.9/46.8s; pushed1259 83-card s4 certifies in125.4s. Known-key controls are distinct from fitted recovery checks.
+Qualification passes: 10 full-size known-key round trips (10,270 characters); two injected faults rejected; three fitted tiny solution sets equal brute force and SAT (domains 4/1,325/10,595, one solution each); fitted 12-card s=6/8 recover original moves in 47.9/46.8 s; the pushed 83-card s=4 input certifies in 125.4 s. Known-key controls are distinct from fitted recovery checks.
 
-|s|Plant moved top1|Whole-text shuffle top1|Certified plants|Key bits /6,550 text bits|
+|s|Plant moved-row top 1|Shuffle top 1|Certified plants|Key bits vs. 6,550 text bits|
 |---|---:|---:|---:|---:|
-|5|209/209 (100.00%)|0/209 (0.00%)|2/2|786.5|
+|5|209/209 (100%)|0/209 (0%)|2/2|786.5|
+|6|175/251 (69.72%)|0/251 (0%)|1/2|950.1|
 
-Call times, plants and controls in sealed order: s=5: 124.7, 127.3, 126.1, 128.3s. Caps600s inclusive, ≤120s soft. Pass requires2/2 exact all-message legal replays, plant moved-top1≥90% and control≤10%; stop at first failure. Bits estimate26log2(C(83,s)×!s), before reader exclusions. Cohort ineligible: no s≥6 passed the complete rule.
+Call seconds in plant/control, EN/FI order: s=5 **124.7/127.3, 126.1/128.3**; s=6 **586.0/128.9, 125.5/129.5**. Production caps are 600 s inclusive, with at most 120 s soft fitting. Pass requires both exact all-message legal replays, plant moved-row accuracy ≥90%, and shuffle accuracy ≤10%. W(6) fails; s=8/12/16 and the cohort are not run under the frozen stop rule. Bits estimate 26 log₂(C(83,s) × !s), before reader exclusions.
 
-Start2026-11-10T15:42:31Z; deadline19:12:31Z; checkpoint3964.6 awake seconds (nonsleeping-Mac UTC elapsed). Eight exact-ID works,2EN2FI pilot plus2EN2FI cohort, were pushed9535c0cca before plants;1,500 source/reservation metadata records and linked aliases checked through1260. Sources are A27-folded, copy-projected prose; no author/anthology independence claim. Baseline7890246f2,1249 encoder and certifier pins are preserved. Initial disk12.8GiB; no launch below6GiB; at most2 numerical workers, one thread each. Bulk, caches and temporary files stay under ignored generated/wf1261. Shared ledgers, other-lane files and historical receipts are preserved. Finite failures are UNKNOWN for family exclusion; these supplied-text component tests earn no owner recovery-gate credit.
+**W(6) anatomy.** EN selects 85/156 original support rows and gets 67/143 moved rows right; restricting image ranking to the true support gives 112/143 without refitting. Only 7/26 letters have a query-compatible move in the converter's top eight; all 64 beam checks fail. FI gets 108/108 moved rows, has 26/26 compatible moves, and certifies immediately. Its 111/156 original support overlap includes unqueried entries: missing original support is not itself failure when the legal alternative reproduces every message. Width errors are ≤2.9e−14, but fitted row/column residuals reach 0.00112. Expected width alone does not solve discrete support discovery.
 
-Tracked row: **2026-11-10 |1261|width-projected soft pass→1259 converter/exact replay|version W(s),k26|whole text (1,027 letters) and names|600s**. [Receipts](../results/tcwidefix_1261_20261110/) include per-letter anatomy, seals, exact seed/re-encryption replay and bulk hashes; restore public bodies with scripts/wf1261_restore.py.
+Start **2026-11-10 15:42:31 UTC**; deadline 19:12:31 UTC; report checkpoint 4466.9 measured awake seconds on the nonsleeping Mac. Eight exact-ID works (2 EN + 2 FI pilot, plus 2 EN + 2 FI cohort) were reserved and pushed in 9535c0cca before fresh plants; linked aliases were checked against 1,500 committed metadata records through step 1260. Sources are A27-folded, copy-projected prose; no author/anthology independence claim. Baseline 7890246f2 and 25 pinned files remain intact. Independent replay verifies 20 certificates/20,538 characters and 20 input seeds; no owned worker remains. Initial free disk was 12.8 GiB; no launch below 6 GiB. At most two numerical workers, one thread each; all bulk/cache/temp writes stay under ignored generated/wf1261. Shared ledgers, other lanes and historical artifacts are preserved. No Eye input read/hash/fit or owner recovery-gate credit; capped search is UNKNOWN for family exclusion.
+
+Tracked row: **2026-11-10 | 1261 | width-projected soft pass → 1259 converter/exact replay | version W(s), k=26 | known letters: whole text (1,027) and names | budget 600 s**.
+
+[Compact receipts](../results/tcwidefix_1261_20261110/) contain seals, per-letter anatomy, seed/re-encryption replay and bulk hashes. Restore public bodies with scripts/wf1261_restore.py.
+
+NEXT: Test an exact-six-card support latent with support-level EM on fresh W(6) plants, with whole text and card names supplied.
