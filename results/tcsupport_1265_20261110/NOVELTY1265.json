@@ -1,0 +1,19 @@
+{
+  "before_any_fresh_plant": true,
+  "budget_seconds": 600,
+  "checks": "10full knownkey,tiny exact sets,fitted small s6,8,12,old1261s5,2faults;stop any failure.",
+  "cohort": "Only largestpassing>=6:4freshplants2nulls;seal before answers",
+  "decision": "Supersets if exact certifies within300s at some m and recall>=.95 per case; otherwise exact-s discrete-support EM with likelihood-accepted support moves and restarts. If neither viable, explain and stop.",
+  "diagnosis": "Frozen1261 support recalls top s+m, m0,2,4,8; exact candidate-superset ablations m2,4,8 at300s on graded1261s6/1259s6,s8.",
+  "ladder": "s6,8 then12,16 if8passes;2plants2shufflecontrols;600s inclusive;plant movedtop1>=.9,control<=.1,both exact replay. Stop firstfailure.",
+  "model": "W(s), known whole text and card names, k26; no shared-base model",
+  "no_eye": true,
+  "no_gate_credit": true,
+  "seeds": [
+    1265000000000,
+    1265009999999
+  ],
+  "threads_per_worker": 1,
+  "utc": "2026-11-10T17:08:05.330527+00:00",
+  "workers": 2
+}
