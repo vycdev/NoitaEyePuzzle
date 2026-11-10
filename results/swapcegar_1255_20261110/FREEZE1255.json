@@ -1,0 +1,136 @@
+{
+  "baseline": "Byte-identical 1253 engine and function-identical wrapper, with task-local paths; whole supplied rows for letters outside the same unknown set",
+  "binary": {
+    "bytes": 60288,
+    "path": "generated/sc1255/baseline1253",
+    "sha256": "abb8df58238961bb5266e49bdbbf4cdc529acf47e447b0ea40dd3b0cca1323d3"
+  },
+  "budget": 300,
+  "cases": [
+    {
+      "language": "EN",
+      "seed": 1255001000000,
+      "tag": "ladder_EN"
+    },
+    {
+      "language": "FI",
+      "seed": 1255001000001,
+      "tag": "ladder_FI"
+    }
+  ],
+  "code": [
+    {
+      "bytes": 5698,
+      "path": "scripts/sc1255_baseline.cpp",
+      "sha256": "19d125dbb7cbadd9469a1d41e4992f479d8cec24a94433d4cdc952e2cef36d30"
+    },
+    {
+      "bytes": 2328,
+      "path": "scripts/sc1255_baseline.py",
+      "sha256": "7927a827854dcc3dcd1f4bce26e0db519c552835737a19b2e3fdc69e02a5fd82"
+    },
+    {
+      "bytes": 8902,
+      "path": "scripts/sc1255_campaign.py",
+      "sha256": "6b99dcf0a0161a1420686d530354a780dabe36cd600869e8c6c772d1b52d217e"
+    },
+    {
+      "bytes": 3174,
+      "path": "scripts/sc1255_common.py",
+      "sha256": "4515251f55083ee00612c1abde1e8ebdaf8728c70e531bc6b66eab8ef82bca53"
+    },
+    {
+      "bytes": 4040,
+      "path": "scripts/sc1255_controls.py",
+      "sha256": "4be22e7ae59c34dca58f02e4b6fc71f43db3d7d22d7ad73987976c8eb8d648fe"
+    },
+    {
+      "bytes": 6170,
+      "path": "scripts/sc1255_model.py",
+      "sha256": "d8d5829d0e8b648ade1be98c1aec6f51937cab5daf01e13b255bac169faf5a1a"
+    },
+    {
+      "bytes": 1665,
+      "path": "scripts/sc1255_run.py",
+      "sha256": "8c7fb39ec8907de2a09866d5cdba4c5774f59b6a92511cd4ccc5672a42ec89d0"
+    },
+    {
+      "bytes": 8356,
+      "path": "scripts/sc1255_solver.py",
+      "sha256": "ff293e7c0da08700762e482a1a2066f9b3253d3b44d0bcb86369579ade980ad6"
+    },
+    {
+      "bytes": 7238,
+      "path": "scripts/sc1255_stage0.py",
+      "sha256": "afabea68d2960def738eb52dfdc40641f082e97d5148302ca07b11265e555a4c"
+    }
+  ],
+  "cohort": [
+    {
+      "language": "EN",
+      "seed": 1255002000000,
+      "tag": "cohort_0"
+    },
+    {
+      "language": "FI",
+      "seed": 1255002000001,
+      "tag": "cohort_1"
+    },
+    {
+      "language": "EN",
+      "seed": 1255002000003,
+      "tag": "cohort_2"
+    },
+    {
+      "language": "FI",
+      "seed": 1255002000004,
+      "tag": "cohort_3"
+    }
+  ],
+  "cohort_budget": 600,
+  "k_ladder": [
+    4,
+    8,
+    16,
+    26
+  ],
+  "known": "Whole plaintext, names q, B, and all swaps outside the unknown set. B supplied gives more than the family allows.",
+  "letter_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "letter_order_text": "a through z, in numeric order; space residual supplied throughout the ladder",
+  "model": "83 cards/A27; U_a=B[T_a]; residual support<=2; exact2 plants; no-double off; emit before update; nine reset bodies/1027 characters",
+  "novelty": "NOVELTY1255: Instead of 1250 full residual CP-SAT or 1253 explicit first-hit tree branching, CDCL chooses support pairs and keeps an incremental learned clause database. Exact simulation supplies only clauses excluding the path decisions responsible for each mismatched emission. Repeated occurrences are simulated jointly; matching candidates receive the inherited physical certificate. Repository-relative novelty only.",
+  "null": "Inherited matched24 within-body swaps outside protected opening/copy windows; body histograms and masks unchanged.",
+  "rule": "Independent inherited legality/physical/decode/encode replay of all nine bodies; any equivalent legal key accepted. Whole supplied plaintext earns no recovery-gate credit.",
+  "seal": "All outputs in a k rung sealed before answer files opened. No post-answer tuning; procedural separation, no OS blinding claim.",
+  "solver": "python-sat Glucose4, sequential atmost2 plus no-singleton clauses, default negative phases; all mismatches per round; whole-hit support compressed to both true cells by cardinality; no optional strengthening",
+  "stop": "Stop after k4 unless SWAPCEGAR certifies2/2. Otherwise finish k8/16/26 comparisons; cohort only if k26 certifies2/2. s4 then unknownB pilots only if cohort>=3/4 and0/2 legal nulls; require prospective extension freeze and exhaustive checks if reached.",
+  "utc": "2026-11-10T12:47:15.925689+00:00",
+  "workers": 1
+}

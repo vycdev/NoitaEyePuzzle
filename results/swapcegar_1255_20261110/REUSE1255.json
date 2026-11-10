@@ -1,0 +1,41 @@
+{
+  "engine_byte_identical": true,
+  "frozen_baseline": [
+    {
+      "bytes": 5698,
+      "commit": "216b1e024",
+      "path": "scripts/sf1253_engine.cpp",
+      "sha256": "19d125dbb7cbadd9469a1d41e4992f479d8cec24a94433d4cdc952e2cef36d30"
+    },
+    {
+      "bytes": 2318,
+      "commit": "216b1e024",
+      "path": "scripts/sf1253_run.py",
+      "sha256": "7ef6aee3fdfb6048e93b0b36d610c045f71253e44fc88d886f650111e3eef44c"
+    },
+    {
+      "bytes": 6170,
+      "commit": "216b1e024",
+      "path": "scripts/sf1253_model.py",
+      "sha256": "fc596758f9652c58b3e1fc6dae5f676a302498b0d7af288415b625c371b616ec"
+    }
+  ],
+  "function_identical_1250_1253": [
+    "decode",
+    "encode",
+    "equations",
+    "inv",
+    "keygen",
+    "matched_null",
+    "moves",
+    "physical",
+    "plant",
+    "probes",
+    "readers",
+    "schema",
+    "source",
+    "verify"
+  ],
+  "novelty": "NOVELTY1255: An incremental CDCL search over support cells replaces 1250 global residual CP-SAT constraints and 1253 explicit first-hit branching. Each mismatch contributes an exact simulation nogood, retaining all earlier clauses across candidate keys. Repeated occurrences use the same letter support; every accepted key receives the unchanged 1250/1253 physical certificate. Repository-relative novelty only.",
+  "utc": "2026-11-10T12:47:08.934128+00:00"
+}
