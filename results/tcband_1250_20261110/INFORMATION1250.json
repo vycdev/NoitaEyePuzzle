@@ -1,0 +1,120 @@
+{
+  "K_grid_ceiling": 32,
+  "formula": "N_s=sum_{k=0}^s C(83,k)*!k. B=log2(83!). AnchoredT0=I:26 residuals; actual all-moves-unknown family:27 residuals. Raw ciphertext upper bound1027log2(83). Lower rungs also have unknown q costing log2(83!).",
+  "qualifications": [
+    "Raw output alphabet bound is generous: source copying, repeated reset paths, and any no-double rule reduce information.",
+    "Parameterization overcounts common-factor representations; at s83 the B gauge removes83! and leaves27log2(83!) for the actual move tuple.",
+    "The generator samples a uniform permutation of a random s-set, allowing internal fixed points. It is supported on the counted family but is not uniform over all support<=s permutations.",
+    "These are necessary counting ceilings for full parameter labels under stated entropy assumptions, not sufficient identifiability, family exclusion, plaintext ambiguity, or impossibility of recovering a ciphertext-equivalent key.",
+    "Unprobed rows are certified freedom only when a legal alternative completion is explicitly replayed; unseen does not automatically mean freely permutable."
+  ],
+  "rows": [
+    {
+      "B_bits": 413.8993006704089,
+      "K_raw_capacity": 6547.165495993291,
+      "T_bits": 11.733015321685963,
+      "full27_K_count_fits": true,
+      "full27_unknown_count_fits": true,
+      "key26_bits": 718.9576990342439,
+      "key27_bits": 730.6907143559299,
+      "s": 2,
+      "support_at_most_count": "3404",
+      "unknown_q_free_capacity": 4592.766195322883,
+      "unknown_q_known_capacity": 5006.665495993291
+    },
+    {
+      "B_bits": 413.8993006704089,
+      "K_raw_capacity": 6547.165495993291,
+      "T_bits": 23.9955672234489,
+      "full27_K_count_fits": true,
+      "full27_unknown_count_fits": true,
+      "key26_bits": 1037.7840484800804,
+      "key27_bits": 1061.7796157035293,
+      "s": 4,
+      "support_at_most_count": "16725746",
+      "unknown_q_free_capacity": 4592.766195322883,
+      "unknown_q_known_capacity": 5006.665495993291
+    },
+    {
+      "B_bits": 413.8993006704089,
+      "K_raw_capacity": 6547.165495993291,
+      "T_bits": 49.07468566759506,
+      "full27_K_count_fits": true,
+      "full27_unknown_count_fits": true,
+      "key26_bits": 1689.8411280278804,
+      "key27_bits": 1738.9158136954754,
+      "s": 8,
+      "support_at_most_count": "592860360456380",
+      "unknown_q_free_capacity": 4592.766195322883,
+      "unknown_q_known_capacity": 5006.665495993291
+    },
+    {
+      "B_bits": 413.8993006704089,
+      "K_raw_capacity": 6547.165495993291,
+      "T_bits": 98.34997956200102,
+      "full27_K_count_fits": true,
+      "full27_unknown_count_fits": true,
+      "key26_bits": 2970.9987692824357,
+      "key27_bits": 3069.3487488444366,
+      "s": 16,
+      "support_at_most_count": "403918663891140303223077347015",
+      "unknown_q_free_capacity": 4592.766195322883,
+      "unknown_q_known_capacity": 5006.665495993291
+    },
+    {
+      "B_bits": 413.8993006704089,
+      "K_raw_capacity": 6547.165495993291,
+      "T_bits": 146.25480661435805,
+      "full27_K_count_fits": true,
+      "full27_unknown_count_fits": true,
+      "key26_bits": 4216.524272643718,
+      "key27_bits": 4362.779079258076,
+      "s": 24,
+      "support_at_most_count": "106434837383171875002101978388605764405235360",
+      "unknown_q_free_capacity": 4592.766195322883,
+      "unknown_q_known_capacity": 5006.665495993291
+    },
+    {
+      "B_bits": 413.8993006704089,
+      "K_raw_capacity": 6547.165495993291,
+      "T_bits": 192.6040461500165,
+      "full27_K_count_fits": true,
+      "full27_unknown_count_fits": false,
+      "key26_bits": 5421.604500570837,
+      "key27_bits": 5614.208546720854,
+      "s": 32,
+      "support_at_most_count": "9541028154494616976253152502997105910972378506145261067354",
+      "unknown_q_free_capacity": 4592.766195322883,
+      "unknown_q_known_capacity": 5006.665495993291
+    },
+    {
+      "B_bits": 413.8993006704089,
+      "K_raw_capacity": 6547.165495993291,
+      "T_bits": 279.5728122510382,
+      "full27_K_count_fits": false,
+      "full27_unknown_count_fits": false,
+      "key26_bits": 7682.7924191974025,
+      "key27_bits": 7962.365231448441,
+      "s": 48,
+      "support_at_most_count": "1444782457116126809750415077745616106900235580323498566301867321788383327169281916030",
+      "unknown_q_free_capacity": 4592.766195322883,
+      "unknown_q_known_capacity": 5006.665495993291
+    },
+    {
+      "B_bits": 413.8993006704089,
+      "K_raw_capacity": 6547.165495993291,
+      "T_bits": 413.8993006704089,
+      "full27_K_count_fits": false,
+      "full27_unknown_count_fits": false,
+      "key26_bits": 11175.28111810104,
+      "key27_bits": 11589.18041877145,
+      "s": 83,
+      "support_at_most_count": "39455239697206586511897471180120610571436503407643446275224357528369751562996629334879591940103770870906880000000000000000000",
+      "unknown_q_free_capacity": 4592.766195322883,
+      "unknown_q_known_capacity": 5006.665495993291
+    }
+  ],
+  "text_entropy_bits_per_character": 1.5,
+  "unknown_grid_ceiling": 24,
+  "utc": "2026-11-10T11:22:19.468299+00:00"
+}
