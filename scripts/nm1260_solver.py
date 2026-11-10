@@ -36,4 +36,9 @@ def solve(p,output):
  write(output,out);return out
 
 if __name__=='__main__':
- p=read(sys.argv[2]);out=solve(p,sys.argv[3]);print(out['status'],round(out['seconds'],3),flush=True)
+ p=read(sys.argv[2])
+ if sys.argv[1]=='tiny':
+  from nm1260_checks import tiny
+  out=tiny(p,sys.argv[3])
+ else:out=solve(p,sys.argv[3])
+ print(out['status'],round(out['seconds'],3),flush=True)
