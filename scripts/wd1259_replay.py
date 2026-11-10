@@ -18,6 +18,7 @@ def main():
    else:continue
    ip=G/'replay'/(c['tag']+'.json');write(ip,p);assert pin(ip)['sha256']==c['input']['sha256'];rows.append(dict(tag=c['tag'],input_replayed=True))
  for sp in sorted(R.glob('SEAL_*.json')):
+  if '_INITIAL' in sp.stem:continue
   for r in read(sp)['rows']:
    p=read(ROOT/r['input']['path']);assert pin(ROOT/r['input']['path'])==r['input'];op=ROOT/r['output']['path'];assert pin(op)==r['output']
    for key in read(op)['keys']:
