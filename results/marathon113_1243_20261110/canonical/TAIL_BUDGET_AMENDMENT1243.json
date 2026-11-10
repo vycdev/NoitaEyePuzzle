@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-10T05:25:44.593090+00:00",
+  "applies_to": "Prospective tail variants J>=1 only; tail0keeps its original8388608keyrange and all frozen calls.",
+  "reason": "Tail0developmentpilotfullcensuses took70seconds versus its49.9968second resource forecast. Use a40second target for future timing-derived key ranges to allow more distinct reader designs within the same4hourcap.",
+  "old_target_max_seconds": 60,
+  "new_target_max_seconds": 40,
+  "formula": "min(40,max(1,(remaining_before_research_cutoff-180)/22)); then min(27,max(16,floor(log2(target_seconds/maxmeasuredseconds_per_key))))",
+  "unchanged": [
+    "all existing inputs and outputs",
+    "physical encoder/decoder",
+    "180second percallcap",
+    "owner>=3/4recoveryrule",
+    "rootdepthformula",
+    "2workerceiling",
+    "researchcutoff07:22:50UTC",
+    "harddeadline07:47:50UTC"
+  ],
+  "before_new_variant_plants": true
+}

@@ -35,7 +35,7 @@ def freeze(j):
     setup();pushed('TAIL_ENGINE_CONTROLS1243_CORE');clock(tag(j)+'_precheck');disk(tag(j)+'_precheck');remaining=(STOP-dt.datetime.now(dt.timezone.utc)).total_seconds();assert remaining>180,'LESS_THAN_MINIMUM_FRESH_ROUND_BUDGET';parent,closest=parent_design();probe=design(j,parent,18)
     for path in ['notes/MARATHON107_20261108.md']+['notes/MARATHON'+str(i)+'_20261109.md'for i in range(108,112)]+['notes/MARATHON112_20261110.md']:
         assert probe['persona'].lower()not in(ROOT/path).read_text().lower()
-    target=min(60,max(1,(remaining-180)/22))
+    target=min(40,max(1,(remaining-180)/22))
     dump(tag(j)+'_BENCH_FREEZE1243',dict(utc=utc(),design=probe,source='First saved development admission packet for parent; replace only its first payload glyph with three public base-reader positions10,40,75. These are synthetic resource probes, not new plants or recovery credit.',probe_count=1<<18,target_seconds=target,final_bits_rule='min(27,max(16,floor(log2(target_seconds/maxmeasuredseconds_per_key))))',first_reader_alltext_alias_proof='Mixed-radix unranking is injective in the complete ordered27reader; public field and legal source ranks supplied. No alias class is omitted.',source_code=[pin(ROOT/'scripts'/p)for p in('m113_1243_ctail.py','m113_1243_ctail_models.py','m113_1243_ctail_core_native.cpp','m113_1243_cbatch.py')],before_new_plants=True));checkpoint(tag(j)+' resource-probe and adaptive range rule before new plants')
     old=read(G/'answers'/('admission_'+parent['name']+'.json'))[0]['ct'];h,order=base_order(old,probe['recipe']);b,t=data_cells(probe['recipe'])[0];pcs=[]
     for i,n in enumerate((10,40,75)):
@@ -87,9 +87,13 @@ def gates(j):
     dump(prefix+'_GATE_REVIEW1243',dict(utc=utc(),**summary));checkpoint(prefix+' grades and full legal null texts for executor review');print('TAIL_REVIEW_READY',j,summary['gate'],flush=True)
 def actual(j):
     pushed(tag(j)+'_GATE_REVIEW1243');s=read(R/(tag(j)+'_GATE_REVIEW1243.json'));d=s['design'];f=readspec(j);rb.prepare();clock(tag(j)+'_actual_start');disk(tag(j)+'_actual')
+    if dt.datetime.now(dt.timezone.utc)>=STOP:
+        s['Eye']='NOT_RUN_RESEARCH_CUTOFF';s['literals_not_run']='HARD_RESEARCH_CUTOFF';dump(tag(j)+'_FINAL1243',dict(utc=utc(),**s));checkpoint(tag(j)+' record research-cutoff boundary without new calls');return
     if s['gate']=='PASS_PENDING_EXECUTOR_REVIEW':
         s['gate']='PASS';s['manual_null_review']='Executor inspected all full legal null strings after the seal; no coherent English/Finnish passage. A27 decisions reported independently.';dump(tag(j)+'_PASS1243',dict(utc=utc(),review=s));checkpoint(tag(j)+' owner gate PASS after full null review')
-        cases=[dict(c,kind='actual')for c in read(G/'actual_cases.json')[:5]]+[fresh_case(d,tag(j)+'_legalcontrast'+str(i),f['contrast_seed']+i,random_source=True)for i in range(4)];s['actual_rows']=grade_cases(d,seal(d,tag(j)+'_ACTUAL',cases));s['Eye']='COMPLETE';s['Eye_legal_keys']=s['actual_rows'][0]['legal_count']
+        cases=[dict(c,kind='actual')for c in read(G/'actual_cases.json')[:5]]+[fresh_case(d,tag(j)+'_legalcontrast'+str(i),f['contrast_seed']+i,random_source=True)for i in range(4)];s['actual_rows']=grade_cases(d,seal(d,tag(j)+'_ACTUAL',cases));s['Eye']='COMPLETE'if all(r['status']=='COMPLETE'for r in s['actual_rows'])else'PARTIAL_CAP';s['Eye_legal_keys']=s['actual_rows'][0]['legal_count']
+    if dt.datetime.now(dt.timezone.utc)>=STOP:
+        s['literals_not_run']='HARD_RESEARCH_CUTOFF';dump(tag(j)+'_FINAL1243',dict(utc=utc(),**s));checkpoint(tag(j)+' preserve completed/capped calls at research cutoff');return
     # Fixed natural-key trials are authorized independently of fitted-gate status.
     eye=getct(read(G/'actual_cases.json')[0]);lit=[]
     for word in read(R/'MARATHON1243.json')['literal_keys']:
