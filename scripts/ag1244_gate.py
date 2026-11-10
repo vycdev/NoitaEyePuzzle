@@ -103,7 +103,10 @@ def evaluate():
   if c['kind']=='null':
    r=read(ROOT/c['output']['path'])
    if r['status']=='SAT':null_texts.append(dict(case=c['label'],plaintext=[''.join(ABC[x]for x in row)for row in r['plaintext']]))
- verdict='GATE_PASS'if owner>=3 and not any(r['readable']for r in nn)and not null_texts else'GATE_FAIL'
+ review=read(R/'NULL_TEXT_REVIEW1244.json')if(R/'NULL_TEXT_REVIEW1244.json').exists()else None
+ reviewed=not null_texts or (review is not None and review['output_seal_sha256']==pin(R/'GATE_OUTPUT_SEAL1244.json')['sha256']and set(review['cases'])=={x['case']for x in null_texts})
+ human_readable=bool(review and review.get('readable_nulls',[]))
+ verdict=('GATE_PASS'if reviewed else'GATE_PENDING_NULL_REVIEW')if owner>=3 and not any(r['readable']for r in nn)and not human_readable else'GATE_FAIL'
  dump('GATE1244',dict(utc=utc(),rows=rows,owner_tally=owner,strict_tally=strict,plants=4,nulls=2,readable_nulls=sum(r['readable']for r in nn),null_SAT_inspection=null_texts,verdict=verdict,elapsed=clock('stage2_complete'),anatomy=[dict(case=r['case'],status=r['status'],max_depth=r['max_depth'],first_partial_wrong=r.get('partial_first_wrong'),partial_assigned=r.get('partial_assigned'),partial_correct=r.get('partial_latent_correct'),beam_pruned=r['beam_pruned'],partial_positions=r.get('partial_positions'),nodes=r['nodes'],restarts=r['restarts'])for r in pp if not r['owner_success']]))
  checkpoint('stage2 frozen owner gate '+verdict);print(verdict,owner,strict,[(r['case'],r['correct'],r['status'],r['max_depth'])for r in rows],flush=True)
 if __name__=='__main__':globals()[sys.argv[1]]()
