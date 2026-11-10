@@ -1,0 +1,51 @@
+{
+  "budget_rule": "s=B/600; multiply every absolute solver time target by s; retain dimensionless cap fractions, iterations, seeds, model, constraints and search order.",
+  "code": [
+    {
+      "bytes": 4229,
+      "path": "scripts/tl1276_common.py",
+      "sha256": "a16e443b15eab752bb2804e20ff6d4004bbdedc178f6b91daf8a114b906543fb"
+    },
+    {
+      "bytes": 303,
+      "path": "scripts/tl1276_solver.py",
+      "sha256": "cae63f5486c14cb41217c4c08d5a98b1ce808a267bcec4b6552877aadf4fff3d"
+    },
+    {
+      "bytes": 11284,
+      "path": "scripts/tl1276_run.py",
+      "sha256": "5ac4ac2e54428a272d5a66cf83ee83fbbc35546b429813592b1823ee7d727bbc"
+    }
+  ],
+  "commit": "7d913182f",
+  "deadline_utc": "2026-11-11T00:23:10+00:00",
+  "fresh_seeds": [
+    1276000030000,
+    1276000030001,
+    1276000040000,
+    1276000040001
+  ],
+  "no_eye_run": true,
+  "no_longjob_request": true,
+  "qualification_budget": 600,
+  "stage1_gate": "at least 1/2 certificates OR final names top1 improves by >=15/83 against original600s on BOTH plants",
+  "stage2": "Only if Stage1 passes: fresh EN/FI k26 + one matched shuffle + one free-move,3600s each,sealed before grading",
+  "stage3": "Only if Stage2>=1/2 and >=75min remain: two fresh plants; report3/4",
+  "start_utc": "2026-11-10T20:23:10+00:00",
+  "states": "Parent copies existing completed layers and saved soft arrays at 600/1200/1800/final; no new solver instrumentation or hidden in-progress states.",
+  "success": "Legal key, exact physical/pull/decode re-encryption of all nine messages, >=98% characters; whole text supplied so successful fits are exact and earn no owner unknown-text gate credit.",
+  "synthetic_only": true,
+  "targets_at_3600": {
+    "opening": 180,
+    "outer_strict_inclusive_cap": 3600,
+    "output_reserve": 90,
+    "progress_interval": 18,
+    "search_deadline": 3510,
+    "soft_fixed_names": 720,
+    "soft_unknown_names": 1440,
+    "timer_floor": 0.006
+  },
+  "threads_per_numerical_child": 1,
+  "utc": "2026-11-10T20:26:59.441785+00:00",
+  "workers": 2
+}
