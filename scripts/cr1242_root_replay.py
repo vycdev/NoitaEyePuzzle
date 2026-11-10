@@ -20,7 +20,7 @@ def extract(path,functions,constants,namespace):
 def namespaces():
     common=dict(L=spec()['lengths'],ABC='abcdefghijklmnopqrstuvwxyz ',itertools=itertools,hashlib=hashlib,math=math,lru_cache=lru_cache)
     a=dict(common)
-    extract('scripts/s3c1230_models.py',{'cls','designs','context','advance','rotate7','atlas'},{'PERSONAS','NAMES','STATE_RULES'},a)
+    extract('scripts/s3c1230_models.py',{'cls','designs','context','advance','rotate7','atlas'},{'PERSONAS','NAMES','STATE_RULES','ALIGN'},a)
     extract('scripts/s3c1230_transport.py',{'source_slot','no_double_transport','body_atlases','atlas_for'},{'ENTRANCES'},a)
     b=dict(common)
     extract('scripts/m108_1216_models.py',{'rotate7','atlas'},set(),b)
