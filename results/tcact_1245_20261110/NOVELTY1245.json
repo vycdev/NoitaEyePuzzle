@@ -1,0 +1,49 @@
+{
+  "utc": "2026-11-10T07:40:47.253033+00:00",
+  "freeze_before_solver_code": true,
+  "scope": "TC/K0 only, no ACTDEC or late Klein bridge implementation access. A27 v3 does not guide K/T recovery.",
+  "prior_engines": {
+    "1165": "Finite-site bit-vector words, binary mux CNF, conditional links with endpoint-coded actions.",
+    "1168": "Enumerated legal action endpoint domains; marginal card/path domains, Hall/matching on naming, MRV and full-path memoization.",
+    "1171_X": "Explicit complete joint decks; chronological complete-action enumeration.",
+    "1171_Y": "Complete-action annealing; exact Hungarian naming; one error-corrected proposal diagnostic.",
+    "1231_components": "Exact source equality chart completion; action-supplied/full-key and unknown-key component controls. This relaxation does not solve TC actions.",
+    "1234_lazy": "Endpoint-bit circuits and scalar route-conflict clauses, optional exact short-word lifts.",
+    "1234_native": "Lazy row supports for radius-two permutations plus glyph chart/Hall constraints; parameter MRV variant.",
+    "1234_four600": "Local action annealing; chart Hall search; CP-SAT endpoint route search; native endpoint-parameter brancher. Each full-text panel0/4.",
+    "1234_NEXT": "Short explained chart/action conflicts and backjumping in the parameter brancher."
+  },
+  "primary": {
+    "name": "MATRIX_WORD_SAT",
+    "candidate": "c: SAT with channelled AllDifferent action tables; exact word-product function channels; sparse-support cardinality",
+    "difference_in_kind": "No swap endpoint variables, no complete action list, no marginal glyph charts, no chronological action-choice recursion. Every action is a full one-hot permutation matrix with global row/column matching clauses, support-size constraints and even-cycle legality. Exact permutation-word equations are flattened into shared one-hot function gates; only needed input rows of a gate are materialized. SAT learns over all 27 action tables jointly.",
+    "legal_domain": "T0 identity; each other action identity, one3cycle, or two disjoint swaps. Exact no-double over every reader.",
+    "products": "Each known observation is a reversed prefix product ending at q[glyph]; repeated-glyph observations may cancel shared body prefixes. Routes share symbolic prefix terms. Sparse known crib prefixes are unconditional; unknown letters get source-class variables and multiplexed action gates.",
+    "search": "Single-thread CaDiCaL195, deterministic phases, exact first valid complete key only. No plaintext projection. Build and solve time both charged to600s. No per-case language is supplied.",
+    "comparison_arm": "EXPLAINED_PATH_SAT: same exact legal action matrices, but only sound scalar trace dependency nogoods, no word-product gate materialization. This tests 1234_NEXT-style conflict explanations as comparison, not primary.",
+    "later_rungs": "T hides q; L100/L49 supply up to100/49per body with released cells omitted; OT12 supplies12in every body via source classes; R supplies none. Naming/source plaintext classes one-hot and injective naming; full exact scalar replay before acceptance. Language ordering only if an explicitly pushed prospective Stage5 freeze adds it."
+  },
+  "root_protocol": {
+    "cap_seconds": 1200,
+    "scope": "Exact literal-copy chart-transport relaxation on1242discovery25windows plus opening/mask basis, Eye plus eight exact1230parents. Structural access is expressly authorized here, not fitted decoding.",
+    "decision": "If literal root contradicts, find minimum released incoming target cells with exact hitting-set lower bound and complete chart-assignment upper witness. Continue synthetic ladder on the original1231retained16windows and two released cells; expanded selection used only if its root is live or a minimum repair is proved within the cap. If both repaired selections live, pilot both."
+  },
+  "controls": "1234 thirty complete reduced oracle key sets, full-size UNSAT faults,30fresh known-key round trips, extra reduced exhaustive word/action agreement. Any discrepancy halts ladder until repair and a fresh regression.",
+  "ladder": {
+    "pilot": "2freshKplants, oneENandoneFI; stop ladder if neither solves, then Stage5 targetsK.",
+    "rungs": [
+      "K",
+      "T",
+      "L100",
+      "L49",
+      "OT12"
+    ],
+    "case_seconds": 600,
+    "per_rung": "4freshdevelopment plants2EN2FI plus2isomorph-preserving nulls; all outputs sealed before grading. Pilots separate.",
+    "owner": "At least98percent correct with every residual certified ciphertext-equivalent by a full legal key; every body exactly reencrypts.",
+    "strict": "100percent exact named plaintext; alternative equivalent keys count.",
+    "powered": "3/4owner and0/2readable nulls. K/T supplied components receive component credit only; actual eligible gate requiresL49,OT12orR.",
+    "gate": "Only after eligible partial-text power: push separate held-back4plants4null freeze, same settings; pass3/4plus null rule; at most one frozen Eye call with8parents and paired decoys, all legal keys listed regardless of A27."
+  },
+  "stage5": "Fresh cohorts only, one prospective frozen change per round aimed at highest unpowered rung; no reopening older exposed plants as validation. End by11:08:05UTC and closeout by11:33:05UTC."
+}

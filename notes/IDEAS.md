@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1245 -->
+## Daily summary — November 10, 2026, step 1245
+
+We are testing a different way to recover the card puzzle actions from practice text.
+We reserved new English and Finnish stories and separate books for a later recovery check.
+The independent repeated-passage selection is being checked alongside the earlier selection.
+Every proposed key must reproduce all nine practice messages exactly.
+No readable Eye text has appeared, and real-message fitting remains gated.
+<!-- END_DAILY_STEP1245 -->
+
 <!-- BEGIN_DAILY_STEP1242 -->
 ## Daily summary — November 10, 2026, step 1242
 
@@ -27886,3 +27896,32 @@ Twelve corrected copied-pattern designs and 9 further variants were tested under
 | Stronger controls remove crib/language information gaps | Prospective paired protected shuffles and fixed bilingual objective on fresh cases | See completed matched-round table | No true-language label, same natural crib strings, S3/borders/bridge/histograms/no doubles; no Eye fitting without full held-back gate. |
 | Historical root deaths survive alternative link selection | Independent finite inverse-name propagation under both partitions | NOTHING new; all retained deaths replay | 118hosts;32,904actual orientation/contract checks;3,656fresh physical positive controls. Both contracts reject118Eyeand944current-parent host cells. |
 <!-- END_CLEANROOM1242_ROWS -->
+
+
+<!-- FOLDED1245 notes/pending/step1243_IDEAS_ROWS.md 44b8e159de372e3a774dabc466f8d7111793907e4f4622b5398e024145a1da8f -->
+Twelve corrected copied-pattern designs and 9 further variants were tested under the original skeleton, while all twelve also received a separate expanded-skeleton admission panel. No readable Eye text appeared; required Eye-survives contrasts: 1, inverse contrasts: 0, and complete gated Eye searches: 10, all with zero legal keys.
+
+|Tier|ID|Hypothesis and overlap|Result|
+|---|---|---|---|
+|1|1243-C_REF_CHAIN|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; explicit extension; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 8/8 dead, new shuffles 8/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_ROW_COMB|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; new specified composition; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 7/8 dead, new shuffles 6/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_PAIR_FOLD|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; explicit extension; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 8/8 dead, new shuffles 8/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_CHECKER_SYNDROME|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; new specified composition; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 7/8 dead, new shuffles 8/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_FOUR_MOMENTS|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; new specified composition; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 8/8 dead, new shuffles 7/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_LAG_DIFFERENCE|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; explicit extension; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 4/8 dead, new shuffles 6/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_TWO_RAIL_LATCH|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; new specified composition; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 8/8 dead, new shuffles 8/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_TRIANGLE_QUAD|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; explicit extension; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 8/8 dead, new shuffles 8/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_WORD_FENCE|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; explicit extension; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 8/8 dead, new shuffles 8/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_CRC_ROW|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; new specified composition; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 8/8 dead, new shuffles 8/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_LENGTH_WEAVE|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; explicit extension; no 1233 action host.|NOTHING (scoped finite seed set): EYE_CONTRAST; Eye SURVIVES, parents 7/8 dead, new shuffles 7/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-C_REVERSE_END_CHECK|Graph-reference redundancy and a finite causal reader choosing 27 of 83 glyphs; new specified composition; no 1233 action host.|NOTHING (scoped finite seed set): NO_CONTRAST; Eye REJECTS, parents 5/8 dead, new shuffles 8/8 dead. Expanded original S3 pass 0/200; no broader family exclusion. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL0|Frozen causal-reader variant of closest corrected design; 23 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL1|Frozen causal-reader variant of closest corrected design; 22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL2|Frozen causal-reader variant of closest corrected design; 22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL3|Frozen causal-reader variant of closest corrected design; 22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL4|Frozen causal-reader variant of closest corrected design; 22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL5|Frozen causal-reader variant of closest corrected design; 22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL6|Frozen causal-reader variant of closest corrected design; 22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL7|Frozen causal-reader variant of closest corrected design; 22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-TAIL8|Frozen causal-reader variant of closest corrected design; 21 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
+|1|1243-LEGACY-GEOMETRY|Obsolete 54/57/60 entry adapter; all original receipts retained.|UNCLEAR: uncredited for canonical task fulfillment; 2 legacy Eye 0 key calls not included above. [Correction](MARATHON113_20261110.md).|
