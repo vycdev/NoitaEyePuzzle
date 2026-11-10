@@ -1,0 +1,65 @@
+{
+  "utc": "2026-11-10T08:43:02.299802+00:00",
+  "source": {
+    "path": "results/extraties_1246_20261110/RESERVATIONS_REPLACEMENT1246.json",
+    "bytes": 9331,
+    "sha256": "c82426fb3f684388cafd6bb65f241c7e006fdb8ed92041ad3e46bec94aa35130"
+  },
+  "objectives": {
+    "path": "results/extraties_1246_20261110/FRESH_OBJECTIVES1246.json",
+    "bytes": 1984,
+    "sha256": "292ccd94fe00cb65325748128fe960f09678c07ae7225937c36cc0c6f8e9fa53"
+  },
+  "code": {
+    "path": "scripts/xt1246_fresh.py",
+    "bytes": 8932,
+    "sha256": "78f4f4deaf6de0ad62f6a14d0e6937b45a61dbe42223a0f31927920c038caf3d"
+  },
+  "models": {
+    "path": "results/extraties_1246_20261110/TIELAWS1246.json",
+    "bytes": 39005,
+    "sha256": "63681e8a1ba39cd024d1b5d6fb41f7ef52765ee73101fd74f4062771b6319433"
+  },
+  "binaries": [
+    {
+      "path": "generated/xt1246/chrono",
+      "bytes": 93208,
+      "sha256": "fd2860ec5a3f856e4d446e80dd9563f008fef88109cca35c192dae465aa81d53"
+    },
+    {
+      "path": "generated/xt1246/lookahead",
+      "bytes": 93208,
+      "sha256": "8fdc6aa8936865feb128d1622793467d03d4c80ff250620b41f3c7ccce32a3cc"
+    }
+  ],
+  "law": "DversusS3pairedpilot;Uintersectionplantprior;sourceindependentUonEyeconflictpreserved.",
+  "pilot": {
+    "seeds_base": 1246008100000,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "rung": 20,
+    "cap": 600,
+    "criterion": "Samepredeclared20%and0.1sselected-leaftimedifference,orstatus/depthchange. All4outputssealed+pushedbeforeanyanswers."
+  },
+  "tail": {
+    "seeds_base": 1246008200000,
+    "rungs": [
+      12,
+      0
+    ],
+    "plants": 4,
+    "nulls": 2,
+    "arms": [
+      "baseline",
+      "lookahead"
+    ],
+    "cap": 600,
+    "one_change": "Sameexacttwooutputlookahead; unchangedmodel/sourceprior/scorealgorithm/budget/rendering/successrule. Newsourcebooksandnewseedscommonacrossarms."
+  },
+  "stage3_end": "2026-11-10T09:07:47.098311+00:00",
+  "tail_deadline": "2026-11-10T11:16:15+00:00",
+  "success": ">=1007/1027characterspluslegalfullkeyexactreencryptioncertifiesresidual; strictglobalXYZseparate;>=3/4and0readablenullsrequired. Noactualrunfroma2plantpilot.",
+  "source_qualification": "FourreplacementFIproseworks,includingstandalonenarratives; noPGcrossaliasesonparent/usedchapters, none of their exactWS/titleIDs reserved. FouroriginalENworksretained. Originalsourcecollisionswithdrawfreshnessonly,nevereraseoldoutput."
+}
