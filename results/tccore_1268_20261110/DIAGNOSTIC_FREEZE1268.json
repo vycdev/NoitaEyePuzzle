@@ -1,0 +1,140 @@
+{
+  "before_calls": true,
+  "cap_seconds": 300,
+  "code": [
+    {
+      "bytes": 3339,
+      "path": "scripts/cg1268_common.py",
+      "sha256": "9e0f5b1e76c681eac7d827f78f442e553ef71b8281ec5166abf8f5b63928048c"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/cg1268_model.py",
+      "sha256": "75f0e463aab2628a1ab02f4698c0daf496fac3190c1cf6a5571e141b312934ef"
+    },
+    {
+      "bytes": 1256,
+      "path": "scripts/cg1268_puzzle.py",
+      "sha256": "cab8a9641a3a3aa85d428cecd9110323eb25d44e42454bbc4b22c22916e31050"
+    },
+    {
+      "bytes": 6644,
+      "path": "scripts/cg1268_fold.py",
+      "sha256": "4d53d67cb5ebf4b241326654e06d096f78ef1addd48409dcac0dfc892531d82d"
+    },
+    {
+      "bytes": 12949,
+      "path": "scripts/cg1268_exact.py",
+      "sha256": "6acf50d45c45df7ff1d718e35b3f86443068f3b15faaa3db0d3936e0c93bf39a"
+    },
+    {
+      "bytes": 3215,
+      "path": "scripts/cg1268_checks.py",
+      "sha256": "8e151cd8e3ff00c7fd1c53cea6ec39d212ad587318af33700ce4780d85b58d57"
+    },
+    {
+      "bytes": 4230,
+      "path": "scripts/cg1268_diagnose.py",
+      "sha256": "f414c822e890a7b546123b6d41ea0013f7a1269484570c5052a26d09ada944b8"
+    }
+  ],
+  "continue_minimum": 6,
+  "design": "a: sparse exact membership SAT; full eager word constraints after sound domain propagation; no row assumptions, no core swaps.",
+  "inputs": [
+    {
+      "bytes": 58220,
+      "path": "generated/sp1265/inputs/diag_wf1261_s6_EN_m2.json",
+      "sha256": "fa42c31c295ef65d6f3b49f119afb44d447e031bc29ea6cfd0401d6a168d36c1"
+    },
+    {
+      "bytes": 58738,
+      "path": "generated/sp1265/inputs/diag_wf1261_s6_EN_m4.json",
+      "sha256": "b4dbe7037fdd399f19afbe3f5c989f20df35283c409c894dc51f16e3e52e428d"
+    },
+    {
+      "bytes": 59764,
+      "path": "generated/sp1265/inputs/diag_wf1261_s6_EN_m8.json",
+      "sha256": "b10aa54b5a2c52006e2bcc76bbb89643ed796c3a3e5f58d533ee0fc16000ed13"
+    },
+    {
+      "bytes": 58246,
+      "path": "generated/sp1265/inputs/diag_wf1261_s6_FI_m2.json",
+      "sha256": "0b3976b1c17891a687cdcad5b3cf3a0b21951a18c98d43963ac295340f390ca5"
+    },
+    {
+      "bytes": 58759,
+      "path": "generated/sp1265/inputs/diag_wf1261_s6_FI_m4.json",
+      "sha256": "06340e611bb89f1aa50d18a298c006afc9ce8e78cf0268aa9a4a178611a1ef21"
+    },
+    {
+      "bytes": 59785,
+      "path": "generated/sp1265/inputs/diag_wf1261_s6_FI_m8.json",
+      "sha256": "451c57f1e2511e6a7bb27902983abb51f3c688da2ef607267e9e5eb75152ab60"
+    },
+    {
+      "bytes": 58192,
+      "path": "generated/sp1265/inputs/diag_wd1259_s6_EN_m2.json",
+      "sha256": "de9957051e75b66434c75cd1322f261ea915c7aa38d560aa6e4384e110d83122"
+    },
+    {
+      "bytes": 58698,
+      "path": "generated/sp1265/inputs/diag_wd1259_s6_EN_m4.json",
+      "sha256": "a5acffd675d3c5384f5b3eb582e7b6279249e8f4ffb4c39e0e56dfe837338411"
+    },
+    {
+      "bytes": 59718,
+      "path": "generated/sp1265/inputs/diag_wd1259_s6_EN_m8.json",
+      "sha256": "0d77f60212b830fca8b091450b12509b167e5f7bc936fb67ebd0ea66d9e9d683"
+    },
+    {
+      "bytes": 58212,
+      "path": "generated/sp1265/inputs/diag_wd1259_s6_FI_m2.json",
+      "sha256": "94ef8503f98fbdb5d2440c322da1fa717e5b5c795b927dc861fe3f39f23f99d1"
+    },
+    {
+      "bytes": 58715,
+      "path": "generated/sp1265/inputs/diag_wd1259_s6_FI_m4.json",
+      "sha256": "1b2c7be881bce2b17437769586dabbeaefafa53cdbf6e49002cff3af63819058"
+    },
+    {
+      "bytes": 59738,
+      "path": "generated/sp1265/inputs/diag_wd1259_s6_FI_m8.json",
+      "sha256": "56b1fbc6b555f7d3f9a0f94ecbcd4d4d8587baa13d2c2358f4596b57c7211b8e"
+    },
+    {
+      "bytes": 58708,
+      "path": "generated/sp1265/inputs/diag_wd1259_s8_EN_m2.json",
+      "sha256": "03b0a33994f7579d0892b8bf309eb9120d5f4960ed251d61726a65e29cd6bb74"
+    },
+    {
+      "bytes": 59215,
+      "path": "generated/sp1265/inputs/diag_wd1259_s8_EN_m4.json",
+      "sha256": "5cc34201869d37575279f8de190c74f7dc76841375970f3fdd9b9fcef4a7f9af"
+    },
+    {
+      "bytes": 60241,
+      "path": "generated/sp1265/inputs/diag_wd1259_s8_EN_m8.json",
+      "sha256": "5f5af9f6d8775e64162fa928ee8cdd889fd942c0d11ffeb07b10731527e7889c"
+    },
+    {
+      "bytes": 58687,
+      "path": "generated/sp1265/inputs/diag_wd1259_s8_FI_m2.json",
+      "sha256": "4710e2945270054a385ab4a13f0667a9b2e292df117ae888566cddd475124463"
+    },
+    {
+      "bytes": 59193,
+      "path": "generated/sp1265/inputs/diag_wd1259_s8_FI_m4.json",
+      "sha256": "4f8a72aac65ecea4837f5d4e9531d984773e6b63efed6c2f28072487351a8dd1"
+    },
+    {
+      "bytes": 60217,
+      "path": "generated/sp1265/inputs/diag_wd1259_s8_FI_m8.json",
+      "sha256": "162927e4e9b2fe2694e81d5a9f1397d06afbb156b4fa739b5302ba5377b59f5b"
+    }
+  ],
+  "success": 12,
+  "supports": "Same true-support plus2,4,8 wrong rows as1265. Oracle supersets for diagnosis only; warm values only phases.",
+  "synthetic_only": true,
+  "utc": "2026-11-10T18:28:54.889356+00:00",
+  "workers": 2
+}
