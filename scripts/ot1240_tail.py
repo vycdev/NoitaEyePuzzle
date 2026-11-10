@@ -1,6 +1,17 @@
 """Fresh synthetic decoder rounds for the single matching-card bridge prior."""
 from ot1240_run import *
 
+def prepare_lm5():
+ rows=[]
+ for lang in('EN','FI'):
+  old=np.fromfile(G/('lm_'+lang+'.bin'),dtype='<f8');p4=np.exp(old[20439:]).reshape((27,)*4);counts=np.zeros((27,)*5)
+  for _,text in corpus(lang):
+   a=np.fromiter((ABC.index(c)for c in text),dtype=np.int64);np.add.at(counts,tuple(a[j:len(a)-4+j]for j in range(5)),1)
+  denom=counts.sum(axis=-1,keepdims=True)+15;counts+=15*p4;counts/=denom;path=G/('lm_'+lang+'.bin.5')
+  with path.open('wb')as out:old.tofile(out);np.log(counts).astype('<f8').tofile(out)
+  rows.append(dict(language=lang,training=[bid for bid,_ in corpus(lang)],table=pin(path)));del counts
+ dump('LANGUAGE5_1240',dict(utc=utc(),rule='Same development-only interpolated conditional1..4grams extended to5grams with15pseudocount backoff. Existing4gramtablesunchanged; heldback sources excluded.',tables=rows))
+
 def build(round_number=0,change='single_card'):
  clock('tail_build');disk('tail_build');assert not read(R/'GATE1240.json')['summary'][0]['powered']
  if round_number==0:
@@ -26,14 +37,28 @@ def build(round_number=0,change='single_card'):
   # Beam states after eager saturation have unequal completed lengths. Compare
   # mean log likelihood, then prefer longer exact decoded prefixes gently.
   s=s.replace('s.rank=s.score+(variant==0?2.8:variant==1?3.1:2.5)*s.known;','s.rank=s.score/max(1,s.known)+0.002*s.known;')
+ elif change=='ngram5':
+  prepare_lm5();s=s.replace('offsets[4]={0,27,756,20439}','offsets[5]={0,27,756,20439,551880}').replace('n<=4&&n<=t+1','n<=5&&n<=t+1').replace('e.lm.resize(27+729+19683+531441)','e.lm.resize(27+729+19683+531441+14348907)').replace('ifstream lm(argv[3],ios::binary)','ifstream lm(string(argv[3])+".5",ios::binary)')
+ elif change=='best_leaf':
+  old='if(matching(s,&solution_sig)){solution=s;solved=true;return;}'
+  new='array<int,83>sig;if(matching(s,&sig)&&(!solved||s.rank>solution.rank)){solution=s;solution_sig=sig;solved=true;}'
+  assert old in s;s=s.replace(old,new).replace('cur=move(next);if(stopped','if(solved)return;cur=move(next);if(stopped')
+ elif change=='regin':
+  old=(ROOT/'scripts/ad1238_solver_r1.cpp').read_text();a=old.index(' bool regin(');b=old.index(' bool settle(',a);s=s[:s.index(' bool propagate(')]+old[a:b]+s[s.index(' bool propagate('):]
+  s=s.replace('if(strong&&!matching(s))return false;return true;','if(strong){bool gac=false;if(!regin(s,gac))return false;if(gac)return propagate(s,false);}return true;')
+  a=old.index('int selftest()');b=old.index('int main(',a);test=old[a:b];s=s.replace('int main(int argc,char**argv){if(argc!=4)return 2;',test+'int main(int argc,char**argv){if(argc==2&&string(argv[1])=="selftest")return selftest();if(argc!=4)return 2;')
  elif change!='single_card':raise ValueError(change)
  source=ROOT/'scripts'/f'ot1240_solver_single{round_number}.cpp';source.write_text(s);binary=G/f'solver_single{round_number}';subprocess.run(['clang++','-O3','-std=c++17',str(source),'-o',str(binary)],check=True,env=os.environ.copy());dump(f'TAIL_CHANGE{round_number}_1240',dict(utc=utc(),round=round_number,change=change,source=pin(source),binary=pin(binary),base=pin(ROOT/'scripts'/('ot1240_solver.cpp'if round_number==0 else f'ot1240_solver_single{round_number-1}.cpp')),note='Each later round freezes exactly one search change and uses new plants; no graded packet rerun or source-prior retuning.'))
+ if change=='regin':
+  check=subprocess.run([str(binary),'selftest'],capture_output=True,text=True,check=True);dump('REGIN1240',dict(utc=utc(),round=round_number,cases=200,permutations_each=720,status='PASS',stdout=check.stdout,binary=pin(binary)))
  controls(binary.name)
 
 def freeze_tail(round_number=0,rungs=('OT12','20','0'),cap=300):
  clock('tail_freeze');name='TAIL'+str(round_number);solver='solver_single'+str(round_number);seed=1240003000000+round_number*100000
  assert seed+20000<=1240009999999
  freeze_stage(name,seed,solver,rungs,single=True,cap=cap)
+ if 'n<=5&&n<=t+1'in(ROOT/'scripts'/('ot1240_'+solver+'.cpp')).read_text():
+  f=read(R/(name+'_FREEZE1240.json'));f['language5']=pin(R/'LANGUAGE5_1240.json');dump(name+'_FREEZE1240',f);checkpoint(name+' freeze5gram tables before plants')
 
 if __name__=='__main__':
  if sys.argv[1]=='build':build(int(sys.argv[2]),sys.argv[3])
