@@ -131,13 +131,13 @@ def auc(a,b):
     return sum((x>y)+.5*(x==y) for x in a for y in b)/(len(a)*len(b))
 def pilot():
     checkpoint('stage3_before')
-    assert read(str((R/'ALGEBRA_CHECK.json').relative_to(ROOT)))['zero_mismatches']
+    assert read(str((BASE_R/'ALGEBRA_CHECK.json').relative_to(ROOT)))['zero_mismatches']
     rows=[];start=time.monotonic()
     for selection in geometry():
         for noise in (0,2):
             for ki,kind in enumerate(KINDS):
                 for i in range(10):
-                    seed=1247100000+100000*(selection=='D1242')+10000*noise+100*ki+i
+                    seed=SEED_SHIFT+1247100000+100000*(selection=='D1242')+10000*noise+100*ki+i
                     rows.append(controls_one(selection,kind,seed,noise))
                 print('pilot',selection,noise,kind,flush=True)
     write(G/'pilot_rows.json',rows)
@@ -180,19 +180,20 @@ def aggregate_pilot(rows, generation_seconds=None):
        sample_size_rule='Normal two-sample mean planning approximation, equal independent packet counts, alpha=.05 two-sided, 80% power; not an estimate of extra Eye characters. Undefined/zero observed effects have no finite estimate.',powered_metrics=sum(p['powered'] for p in powers)))
     checkpoint('stage3_complete',packets=len(rows),powered=sum(p['powered'] for p in powers))
 
-def eyes(count=200):
+def eyes(count=200,rows=None):
     checkpoint('stage4_before')
     # The historical list must already be committed before this stage.
     import subprocess
     subprocess.run(['git','cat-file','-e','HEAD:notes/EYE_FACTS.md'],cwd=ROOT,check=True)
     index=read(str((R/'POWER_PILOT.json').relative_to(ROOT)))
     powers=[p for file in index['files'] for p in read(str((R/file).relative_to(ROOT)))['powers']]
-    rows=[]
-    for selection in geometry():
-        for noise in (0,2):
-            for i in range(count):
-                rows.append(controls_one(selection,'C0',1247400000+100000*(selection=='D1242')+10000*noise+i,noise))
-            print('main C0',selection,noise,count,flush=True)
+    if rows is None:
+        rows=[]
+        for selection in geometry():
+            for noise in (0,2):
+                for i in range(count):
+                    rows.append(controls_one(selection,'C0',SEED_SHIFT+1247400000+100000*(selection=='D1242')+10000*noise+i,noise))
+                print('main C0',selection,noise,count,flush=True)
     write(G/'C0_rows.json',rows)
     ct=eye();observed={};comparisons=[]
     for sel,windows in geometry().items():
@@ -219,13 +220,18 @@ def eyes(count=200):
         multiple_testing='Central95 outliers are descriptive facts about this matched prior; only Holm<=.05 is family-wise significant in the primary menu. No cipher SIGNAL or recovery credit.'))
     # Compact per-window facts and all witnesses, with bulky composite paths in
     # the ignored full detail file.
-    compact={s:{p:{k:v for k,v in z.items() if k!='composites'} for p,z in a.items()} for s,a in observed.items()}
-    dump('EYE_MAPS',compact)
-    dump('INPUTS',dict(inputs=[pin(p) for p in ['data/derived/messages.json','results/coreskel3_1225_20261109/SKELETON1225.json','results/cleanroom_1242_20261110/SKELETON_DIFF1242.json','results/copy_cores_1071_20261105/CERTRULE1071.json','data/reference_texts/kalevala_english_pg5186.txt']],
+    compact_eyes(observed)
+    source_path='results/near_class_replication_20261025/generated/sources/pg1400.txt' if COHORT=='prose' else 'data/reference_texts/kalevala_english_pg5186.txt'
+    dump('INPUTS',dict(inputs=[pin(p) for p in ['data/derived/messages.json','results/coreskel3_1225_20261109/SKELETON1225.json','results/cleanroom_1242_20261110/SKELETON_DIFF1242.json','results/copy_cores_1071_20261105/CERTRULE1071.json',source_path]],
       s3_pin='02816852c',selection_geometry=geometry(),controls='Common random reset deck; fixed injective readers 3a; unrestricted full U_a permutations. No conditioning on no-doubles, histogram, extracted metric, or target fit. C1 small-support refers to U_a, not a sparse perturbation after a rotation.',
       noise='Exact-copy sensitivity and two independently chosen different-letter target edits per 1027 cells (2/1027), using 1231 as a nominal conflict-rate anchor. Not an inferred Eye edit rate; retained-arrow errors are measured.',
-      source='Openly reused public Kalevala English translation projected to each geometry; not unedited prose, independent-book validation, or a source-free universal test.'))
+      source=('Openly reused Great Expectations PG1400 natural prose' if COHORT=='prose' else 'Kalevala English verse: diagnostic source mismatch, not the required natural prose')+' projected to each geometry; not unedited text, independent-book validation, or a source-free universal test.'))
     checkpoint('stage4_complete',C0_packets=len(rows),primary_outside=sum(c['outside'] for c in primary))
+
+def compact_eyes(observed):
+    compact={s:{p:dict({k:v for k,v in z.items() if k not in ('composites','triangles')},
+                     triangle_witness_sample=z['triangles'][:12]) for p,z in a.items()} for s,a in observed.items()}
+    dump('EYE_MAPS',compact)
 
 def summarize():
     for s,policies in read(str((R/'EYE_MAPS.json').relative_to(ROOT))).items():

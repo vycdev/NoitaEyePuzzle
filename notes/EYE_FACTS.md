@@ -6,6 +6,11 @@ an observed partial bijection under a stated extraction rule; it does **not**
 certify equal hidden text. Move constraints below are conditional on the
 specified core really being an equal-text passage. No key is fitted here.
 
+**Current answer:** in the common-reset A27 model, the 83 observed glyphs
+require total generator rank at least 56 and at least one full letter move
+touching four cards. This conclusion does not assume any plaintext copies.
+The repeats presently give conditional constraints, not a recovered simple rule.
+
 ## Existing record, collected before the new Eye measurements
 
 1. **There are 83 observed glyphs in nine bodies of lengths 98, 102, 117, 101, 136, 123, 118, 119, 113.** Source: step 1071, [COPY_CORES](COPY_CORES_20261105.md); step 1058, [NONABELIAN](NONABELIAN_20261105.md). Control: missing for this inventory claim; 83 is an observed range, not a proof of the hidden deck size.
@@ -60,7 +65,8 @@ margin six, dropping all conflicting overlap representatives, the 1231 releases,
 and raw windows for comparison. Within-window ambiguous arrows are all dropped,
 never overwritten. Algorithmic cores remain conditional source hypotheses.
 
-Each control starts with openly reused public English Kalevala text, projected
+The final prose controls start with openly reused public English *Great
+Expectations* (PG1400), projected
 to its selection's copy/opening/mask equality classes. A paired sensitivity
 adds either zero or two independently located different-letter target edits
 per 1,027 cells. Two is a nominal anchor from 1231, **not an estimated Eye
@@ -78,11 +84,54 @@ not a confirmatory discovery. Main controls use 200 new C0 keys per selection
 and edit rate. Empirical central 95% intervals use inverse-CDF order statistics;
 ties count conservatively in two-sided empirical p values. Holm correction
 covers all powered primary metrics across both selections and both edit rates.
-Secondary and unadjusted outliers are labelled descriptive.
+Secondary and unadjusted outliers are labelled descriptive. The final controls
+are under `results/eyefacts_1247_20261110/prose/`. The earlier root receipts use
+Kalevala verse and are retained only as a source-mismatch diagnostic. An early
+discovery adapter used 419 ties; its receipts/rows are preserved under ignored
+`generated/ef1247/prose/legacy419/`, with hashes in `DISCOVERY_MASK_REPAIR.json`.
+Final regenerated sources assert exactly 378 S3 or 404 discovery equalities.
+The first `release1231` sensitivity removes point observations only;
+`RELEASED_RUNS.json` separately splits maximal runs and gives each a fresh map.
+
+## Fresh admitted facts — step 1247
+
+20. **A27 common-reset right actions need total generator rank at least 56; some full move must touch at least four cards.** Let `ind(U)=83−number_of_cycles(U)`, including fixed points. The generator cycles have a spanning forest with at most `sum ind(U_a)` edges. Every emitted card lies in an orbit meeting one of the 27 fixed readers, so `83 ≤ 27 + sum ind(U_a)`. Support at most three gives rank at most two per move, hence at most 81 reachable cards, a contradiction. This is source-free within the stated family, with no copy premise. Control: 3,678 exhaustive tiny reader/move configurations, 270 native random keys; C0 reaches 83/83 cards in 30/30 keys, support-two keys reach 37–48 and support-three keys 53–68. The matched prose emission ranges are recorded separately. [Rank proof and controls](../results/eyefacts_1247_20261110/prose/REACHABLE_CARD_RANK.json).
+21. **Strict cores 8, 10 and 14 cannot all be literal hidden-text copies.** At the shared aligned states, map10 gives `26→54`, map8 gives `26→21`, and map14 gives `21→73`; therefore two paths force glyphs 54 and 73 to occupy one site in body 8/state72. This three-edge certificate holds under every legal move table and glyph naming. Both selections have 30 lifted row collisions. Control: exact-copy C0 has colliding charts in 0/50 packets per selection; with two random hidden-letter edits, 11/50 per selection collide. This excludes the conjunction of copy assertions, not the cipher family. [Certificate and controls](../results/eyefacts_1247_20261110/prose/COPY_CHART_CLOSURE.json).
+22. **The old two-cell release does not repair the expanded discovery source.** Dropping clauses 10/11, releasing incoming ties at (7,97)/(8,95), splitting into fresh maximal runs, then trimming leaves S3 with 11 maps/184 arrows and zero necessary chart collisions, but discovery with 15 maps/256 arrows and 73 collisions. S3 survival is only a necessary check, not a complete legal key. Control: 50 exact-copy C0 packets per selection all survive; two-edit collision central95 is [0,0] for S3 and [0,42] for discovery. [Fresh-run sensitivity](../results/eyefacts_1247_20261110/prose/RELEASED_RUNS.json).
+23. **If the coherent S3 fresh-run copy hypothesis is true, one invariant card orbit has at least 78 glyphs, total generator rank is at least 77, and its maps cannot all be powers of one permutation.** Its arrow union has a 78-card component and 8/11 failed supported commuting squares. Consequently a fixed 41+42 split and powers of one common 83-cycle are conditionally impossible. Control: matched C0 component central95 is [74,81] without edits and [71,82] with two edits; noiseless cyclic/split pilot maps obey their exact group constraints. The condition remains unproved; the sampled affine/involution families are not excluded. [Run evidence](../results/eyefacts_1247_20261110/prose/RELEASED_RUNS.json), [synthetic map audit](../results/eyefacts_1247_20261110/prose/CORE_VALIDITY_AUDIT.json).
+24. **A genuine primary map must complete its observed open paths, including a six-arrow chain, so that named prefix-difference product has a cycle of length at least seven and order at least seven.** Neither primary selection requires any nontrivial closed cycle; the closed-cycle order divisor is only one. Thus these data provide no affine cycle-type refutation. Control: full per-map C0 chain/cycle ranges are in the main comparison; the exact independent-uniform-map benchmark has only 3.36% S3 / 2.59% discovery power to see an affine-forbidden cycle. About 176–204 independent 23–24-arrow maps, or four 65-arrow maps (81.8% benchmark power), are needed. These are planning domains, not a claim of independent Eye windows. [Shapes](../results/eyefacts_1247_20261110/prose/EYE_MAPS.json), [exact power benchmark](../results/eyefacts_1247_20261110/prose/CYCLE_POWER_PLAN.json).
+
+## Controlled measurements and limits
+
+The final prose pilot has 360 packets (10 per kind/selection/edit-rate), and
+the main comparison has 800 C0 packets (200 per selection/edit-rate).
+There are **5 nominal central95 outliers among 70 powered primary comparisons;
+none survives Holm correction** (smallest adjusted p=1). For example, the S3
+largest component is 69 versus two-edit C0 [22,66] (two-sided empirical p=.01990),
+and triangle support is49 versus exact-copy C0 [36,48] (p=.01990). The histogram
+chi-square is155.4469 versus [85.2970,152.2142] (p=.05970). These are descriptive
+contrasts with one manufactured English source prior, not universal cipher laws
+or new cipher SIGNAL. See [every comparison](../results/eyefacts_1247_20261110/prose/EYE_COMPARISON.json).
+
+Exact deletion of zero/one/two observed repeat-evidence cells can reduce the
+largest strict S3 component 69→63→39, and discovery 35→18→15. The conflict-drop
+shorter-core sensitivity is less fragile: S3 78→76→74, discovery75→74→72.
+These are evidence deletions, not a model of changed hidden letters; hidden
+changes can affect many later arrows. [Exhaustive sensitivity](../results/eyefacts_1247_20261110/CELL_DELETION_SENSITIVITY.json).
+
+Unequal closed-cycle lengths and affine-forbidden cycles are unpowered throughout
+the primary pilot; nontrivial-cycle/order evidence is sparse and edit-sensitive.
+The per-metric planning estimates, undefined denominators and zero-effect cases
+are retained in the power receipts. No robust involution-generator separator is
+established: their products need not be involutions. Fixed points versus a true
+intervening word gap cannot be tested from these cross-body clock offsets;
+that requires genuine same-body repeats or independent relative-prefix evidence.
 
 ## Constraints for the solver lanes
 
-Use the copy hypothesis as an explicit optional premise. Never impose all eighteen
-literal S3 windows together under the letter-only right-action law. Keep S3 and
-the independent 1242 selection separate; neither observed glyph isomorphism nor
-an algorithmically consistent core proves a plaintext equality.
+- For A27, impose `sum ind(U_a) >= 56`; forbid all full moves having support<=3. With A30 the corresponding rank bound is53 and this argument excludes only support<=2. If all full moves are even, support<=4 also gives rank<=2, so some full move must touch at least5 cards. This does not constrain small perturbations `T_a` after a common rotation to have the same support as `U_a`.
+- Introduce copy-premise flags and impose `not(copy8 and copy10 and copy14)` for the strict cores. Do not impose all original18 copies. Store S3 and discovery flags separately.
+- A literal copy's map is a partial permutation extending the exact observed arrows. Its closed cycles must appear in the relevant word product; its open paths must embed in completed cycles. Use `D_p W_pq D_p^-1` only within one body; across bodies use `D0 P_j P_i^-1 D0^-1`.
+- If choosing the coherent S3 fresh-run hypothesis, require an orbit containing its78 connected glyphs and rank>=77; forbid a 41+42 invariant split and common cyclic-power moves for that hypothesis. Do not apply those exclusions after silently changing the copy premise.
+- Reject the expanded discovery hypothesis even after the old two releases unless additional copy assertions/letters are relaxed; its73 row collisions are an explicit obstruction. Zero closure collisions alone never certify a complete model key.
+- Impose no blanket affine or involution exclusion. Carry the full per-map shapes and the conditional product order>=7; the present closed-cycle information does not identify a simple rule.

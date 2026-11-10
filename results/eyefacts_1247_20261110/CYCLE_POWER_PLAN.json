@@ -1,0 +1,644 @@
+{
+  "affine_forbidden_lengths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+  ],
+  "benchmark": "Independent uniform permutations on 83 cards, each restricted to an independent uniformly sampled domain of m glyphs; this is a transparent planning benchmark, not a claim that the correlated Eye windows or the encoded C0 maps are independent uniform partial maps.",
+  "current_primary_geometry_benchmark": {
+    "D1242": {
+      "benchmark_probability_any_affine_forbidden_cycle": 0.025921055476404997,
+      "map_arrow_sizes": [
+        23,
+        24,
+        24
+      ]
+    },
+    "S3": {
+      "benchmark_probability_any_affine_forbidden_cycle": 0.0336114542832866,
+      "map_arrow_sizes": [
+        23,
+        24,
+        24,
+        23
+      ]
+    }
+  },
+  "exact_small_enumeration_checks": 25,
+  "missing_gap_axis": "Every frozen window is cross-body. Absolute clock offset is not the intervening action-word length. A fixed-point-versus-true-gap test needs genuine same-body repeats or independently known relative source prefixes; more controls cannot supply that hidden variable.",
+  "table": [
+    {
+      "distinct_arrows_per_map": 16,
+      "forbidden_cycle_probability": 0.0023118353108003225,
+      "four_map_detection_probability": 0.009215323142789611,
+      "independent_maps_for_80pct_detection": 696
+    },
+    {
+      "distinct_arrows_per_map": 20,
+      "forbidden_cycle_probability": 0.004914336631965829,
+      "four_map_detection_probability": 0.01951291645618103,
+      "independent_maps_for_80pct_detection": 327
+    },
+    {
+      "distinct_arrows_per_map": 23,
+      "forbidden_cycle_probability": 0.007895046751721797,
+      "four_map_detection_probability": 0.031208160991106015,
+      "independent_maps_for_80pct_detection": 204
+    },
+    {
+      "distinct_arrows_per_map": 24,
+      "forbidden_cycle_probability": 0.009126374072167773,
+      "four_map_detection_probability": 0.03600878569757393,
+      "independent_maps_for_80pct_detection": 176
+    },
+    {
+      "distinct_arrows_per_map": 30,
+      "forbidden_cycle_probability": 0.019647731967583598,
+      "four_map_detection_probability": 0.0763049173406033,
+      "independent_maps_for_80pct_detection": 82
+    },
+    {
+      "distinct_arrows_per_map": 40,
+      "forbidden_cycle_probability": 0.054270936402115576,
+      "four_map_detection_probability": 0.2000424476387177,
+      "independent_maps_for_80pct_detection": 29
+    },
+    {
+      "distinct_arrows_per_map": 50,
+      "forbidden_cycle_probability": 0.12362478388421001,
+      "four_map_detection_probability": 0.4101245130442601,
+      "independent_maps_for_80pct_detection": 13
+    },
+    {
+      "distinct_arrows_per_map": 60,
+      "forbidden_cycle_probability": 0.2508568161365313,
+      "four_map_detection_probability": 0.6850371514150261,
+      "independent_maps_for_80pct_detection": 6
+    },
+    {
+      "distinct_arrows_per_map": 65,
+      "forbidden_cycle_probability": 0.3468411766023096,
+      "four_map_detection_probability": 0.8179984057990639,
+      "independent_maps_for_80pct_detection": 4
+    },
+    {
+      "distinct_arrows_per_map": 70,
+      "forbidden_cycle_probability": 0.4723570648361541,
+      "four_map_detection_probability": 0.9224895050286894,
+      "independent_maps_for_80pct_detection": 3
+    },
+    {
+      "distinct_arrows_per_map": 75,
+      "forbidden_cycle_probability": 0.6352908240107057,
+      "four_map_detection_probability": 0.9823075995450835,
+      "independent_maps_for_80pct_detection": 2
+    },
+    {
+      "distinct_arrows_per_map": 80,
+      "forbidden_cycle_probability": 0.8449078450186358,
+      "four_map_detection_probability": 0.99942142545579,
+      "independent_maps_for_80pct_detection": 1
+    },
+    {
+      "distinct_arrows_per_map": 83,
+      "forbidden_cycle_probability": 0.9754592432788859,
+      "four_map_detection_probability": 0.9999996372964546,
+      "independent_maps_for_80pct_detection": 1
+    }
+  ],
+  "unpowered_primary": [
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          1.0
+        ],
+        "C1_range": [
+          0.0,
+          7.0
+        ],
+        "auc": 0.235,
+        "estimated_independent_packets_per_arm_80pct": 18,
+        "kind": "support2",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.020372546011919308,
+        "powered": false
+      },
+      "metric": "nontrivial_cycles",
+      "noise": 0,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          0.0
+        ],
+        "C1_range": [
+          0.0,
+          1.0
+        ],
+        "auc": 0.45,
+        "estimated_independent_packets_per_arm_80pct": 79,
+        "kind": "support5",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.36812025069351895,
+        "powered": false
+      },
+      "metric": "unequal_cycle_maps",
+      "noise": 0,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          1.0,
+          2.0
+        ],
+        "C1_range": [
+          1.0,
+          3.0
+        ],
+        "auc": 0.245,
+        "estimated_independent_packets_per_arm_80pct": 13,
+        "kind": "support2",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.023897710679510104,
+        "powered": false
+      },
+      "metric": "max_order_divisor",
+      "noise": 0,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": null,
+      "metric": "triangle_failed",
+      "noise": 0,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          0.0
+        ],
+        "C1_range": [
+          0.0,
+          1.0
+        ],
+        "auc": 0.4,
+        "estimated_independent_packets_per_arm_80pct": 35,
+        "kind": "support3",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.16748875557485465,
+        "powered": false
+      },
+      "metric": "affine_forbidden_cycles",
+      "noise": 0,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          25.0
+        ],
+        "C1_range": [
+          15.0,
+          35.0
+        ],
+        "auc": 0.23,
+        "estimated_independent_packets_per_arm_80pct": 11,
+        "kind": "support2",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.04450917329665899,
+        "powered": false
+      },
+      "metric": "doubles",
+      "noise": 0,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          2.0
+        ],
+        "C1_range": [
+          0.0,
+          0.0
+        ],
+        "auc": 0.65,
+        "estimated_independent_packets_per_arm_80pct": 24,
+        "kind": "cycle83",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.07758329748513151,
+        "powered": false
+      },
+      "metric": "nontrivial_cycles",
+      "noise": 2,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          0.0
+        ],
+        "C1_range": [
+          0.0,
+          1.0
+        ],
+        "auc": 0.45,
+        "estimated_independent_packets_per_arm_80pct": 79,
+        "kind": "support5",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.36812025069351895,
+        "powered": false
+      },
+      "metric": "unequal_cycle_maps",
+      "noise": 2,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          1.0,
+          2.0
+        ],
+        "C1_range": [
+          1.0,
+          1.0
+        ],
+        "auc": 0.65,
+        "estimated_independent_packets_per_arm_80pct": 21,
+        "kind": "cycle83",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.07671597678760605,
+        "powered": false
+      },
+      "metric": "max_order_divisor",
+      "noise": 2,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          2.0
+        ],
+        "C1_range": [
+          0.0,
+          0.0
+        ],
+        "auc": 0.55,
+        "estimated_independent_packets_per_arm_80pct": 79,
+        "kind": "support2",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.36812025069351895,
+        "powered": false
+      },
+      "metric": "triangle_failed",
+      "noise": 2,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          0.0
+        ],
+        "C1_range": [
+          0.0,
+          1.0
+        ],
+        "auc": 0.4,
+        "estimated_independent_packets_per_arm_80pct": 35,
+        "kind": "support3",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.16748875557485465,
+        "powered": false
+      },
+      "metric": "affine_forbidden_cycles",
+      "noise": 2,
+      "selection": "S3",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": null,
+      "metric": "unequal_cycle_maps",
+      "noise": 0,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": null,
+      "metric": "triangle_failed",
+      "noise": 0,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          0.0
+        ],
+        "C1_range": [
+          0.0,
+          1.0
+        ],
+        "auc": 0.4,
+        "estimated_independent_packets_per_arm_80pct": 35,
+        "kind": "involutions",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.16748875557485465,
+        "powered": false
+      },
+      "metric": "affine_forbidden_cycles",
+      "noise": 0,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          1.0
+        ],
+        "C1_range": [
+          0.0,
+          0.0
+        ],
+        "auc": 0.7,
+        "estimated_independent_packets_per_arm_80pct": 14,
+        "kind": "support10",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.03358968076277689,
+        "powered": false
+      },
+      "metric": "nontrivial_cycles",
+      "noise": 2,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          3.0
+        ],
+        "C1_range": [
+          0.0,
+          2.0
+        ],
+        "auc": 0.79,
+        "estimated_independent_packets_per_arm_80pct": 12,
+        "kind": "cycle83",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.01436030510288577,
+        "powered": false
+      },
+      "metric": "max_closed_cycle",
+      "noise": 2,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          0.0
+        ],
+        "C1_range": [
+          0.0,
+          1.0
+        ],
+        "auc": 0.45,
+        "estimated_independent_packets_per_arm_80pct": 79,
+        "kind": "support2",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.36812025069351895,
+        "powered": false
+      },
+      "metric": "unequal_cycle_maps",
+      "noise": 2,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          1.0,
+          3.0
+        ],
+        "C1_range": [
+          1.0,
+          1.0
+        ],
+        "auc": 0.7,
+        "estimated_independent_packets_per_arm_80pct": 16,
+        "kind": "support10",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.03442381432538878,
+        "powered": false
+      },
+      "metric": "max_order_divisor",
+      "noise": 2,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          1.0,
+          1.0
+        ],
+        "C1_range": [
+          0.0,
+          0.047619047619047616
+        ],
+        "auc": 1.0,
+        "estimated_independent_packets_per_arm_80pct": 2,
+        "kind": "support2",
+        "n_C0": 5,
+        "n_C1": 10,
+        "pilot_p": 0.0008834170135203174,
+        "powered": false
+      },
+      "metric": "comm_rate",
+      "noise": 2,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          15.0,
+          39.0
+        ],
+        "C1_range": [
+          21.0,
+          36.0
+        ],
+        "auc": 0.7,
+        "estimated_independent_packets_per_arm_80pct": 41,
+        "kind": "support3",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.13732186480491396,
+        "powered": false
+      },
+      "metric": "triangle_defined",
+      "noise": 2,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          3.0
+        ],
+        "C1_range": [
+          0.0,
+          0.0
+        ],
+        "auc": 0.6,
+        "estimated_independent_packets_per_arm_80pct": 37,
+        "kind": "support2",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.16807831903497028,
+        "powered": false
+      },
+      "metric": "triangle_failed",
+      "noise": 2,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    },
+    {
+      "best_mean_effect_plan": {
+        "C0_range": [
+          0.0,
+          1.0
+        ],
+        "C1_range": [
+          0.0,
+          2.0
+        ],
+        "auc": 0.39,
+        "estimated_independent_packets_per_arm_80pct": 41,
+        "kind": "support3",
+        "n_C0": 10,
+        "n_C1": 10,
+        "pilot_p": 0.25548561339263753,
+        "powered": false
+      },
+      "metric": "affine_forbidden_cycles",
+      "noise": 2,
+      "selection": "D1242",
+      "warning": "Planning from ten exposed packets; a small mean-based n does not repair a sparse/non-normal or undefined statistic. No finite estimate when the observed effect is zero."
+    }
+  ]
+}

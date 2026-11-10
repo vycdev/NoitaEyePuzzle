@@ -1,0 +1,196 @@
+{
+  "alphabet_sensitivity": "For A30, rank>=53; support<=2 is excluded but support3 is not excluded by this argument. The A27 premise is explicit.",
+  "consequence": "For A27 and 83 observed glyphs, sum ind(U_a)>=56. All full moves of support<=3 give at most81 reachable glyphs and are impossible, regardless of plaintext copies, key prior, glyph naming or text length. At least one full move has support>=4. This does not exclude sparse T_a after a common rotation.",
+  "exhaustive_tiny_checks": 3678,
+  "matched_pilot_label_counts": [
+    {
+      "kind": "C0",
+      "observed_labels_range": [
+        83,
+        83
+      ],
+      "packets": 40
+    },
+    {
+      "kind": "support2",
+      "observed_labels_range": [
+        29,
+        44
+      ],
+      "packets": 40
+    },
+    {
+      "kind": "support3",
+      "observed_labels_range": [
+        45,
+        59
+      ],
+      "packets": 40
+    },
+    {
+      "kind": "support5",
+      "observed_labels_range": [
+        60,
+        72
+      ],
+      "packets": 40
+    },
+    {
+      "kind": "support10",
+      "observed_labels_range": [
+        76,
+        82
+      ],
+      "packets": 40
+    },
+    {
+      "kind": "cycle83",
+      "observed_labels_range": [
+        83,
+        83
+      ],
+      "packets": 40
+    },
+    {
+      "kind": "affine83",
+      "observed_labels_range": [
+        83,
+        83
+      ],
+      "packets": 40
+    },
+    {
+      "kind": "split41_42",
+      "observed_labels_range": [
+        83,
+        83
+      ],
+      "packets": 40
+    },
+    {
+      "kind": "involutions",
+      "observed_labels_range": [
+        83,
+        83
+      ],
+      "packets": 40
+    }
+  ],
+  "minimum_maximum_generator_support": 4,
+  "minimum_total_generator_rank": 56,
+  "native_controls": [
+    {
+      "keys": 30,
+      "kind": "C0",
+      "reachable_range": [
+        83,
+        83
+      ],
+      "total_rank_range": [
+        2089,
+        2124
+      ]
+    },
+    {
+      "keys": 30,
+      "kind": "support2",
+      "reachable_range": [
+        37,
+        48
+      ],
+      "total_rank_range": [
+        27,
+        27
+      ]
+    },
+    {
+      "keys": 30,
+      "kind": "support3",
+      "reachable_range": [
+        53,
+        68
+      ],
+      "total_rank_range": [
+        54,
+        54
+      ]
+    },
+    {
+      "keys": 30,
+      "kind": "support5",
+      "reachable_range": [
+        67,
+        77
+      ],
+      "total_rank_range": [
+        90,
+        101
+      ]
+    },
+    {
+      "keys": 30,
+      "kind": "support10",
+      "reachable_range": [
+        78,
+        83
+      ],
+      "total_rank_range": [
+        209,
+        224
+      ]
+    },
+    {
+      "keys": 30,
+      "kind": "cycle83",
+      "reachable_range": [
+        83,
+        83
+      ],
+      "total_rank_range": [
+        2132,
+        2214
+      ]
+    },
+    {
+      "keys": 30,
+      "kind": "affine83",
+      "reachable_range": [
+        83,
+        83
+      ],
+      "total_rank_range": [
+        2090,
+        2178
+      ]
+    },
+    {
+      "keys": 30,
+      "kind": "split41_42",
+      "reachable_range": [
+        83,
+        83
+      ],
+      "total_rank_range": [
+        1979,
+        2029
+      ]
+    },
+    {
+      "keys": 30,
+      "kind": "involutions",
+      "reachable_range": [
+        83,
+        83
+      ],
+      "total_rank_range": [
+        987,
+        1014
+      ]
+    }
+  ],
+  "native_random_key_checks": 270,
+  "observed_labels": 83,
+  "parity_extension": "If the written model additionally requires every full U_a even, support<=4 permits only rank<=2, so at least one full move needs support>=5. Not assumed for general C0.",
+  "reader_sites": 27,
+  "theorem": "With A fixed readers and a common reset deck, every output lies in a generator orbit meeting the readers. Join each cycle of every U_a by a tree; these forests have total edge count sum ind(U_a), where ind(U)=N-number_of_cycles(U). Thus distinct output labels <= A+sum ind(U_a). If each support<=k, ind(U_a)<=k-1 for nonidentity moves, hence labels<=A*k (identity case separately <=A)."
+}

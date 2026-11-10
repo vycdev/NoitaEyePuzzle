@@ -8,12 +8,25 @@ from pathlib import Path
 import json, hashlib, datetime, time, random, collections, itertools, math
 from functools import lru_cache
 ROOT = Path(__file__).resolve().parents[1]
+BASE_R = ROOT/'results/eyefacts_1247_20261110'
+COHORT = os.environ.get('EF1247_COHORT','poetry_diagnostic')
+assert COHORT in ('poetry_diagnostic','prose')
 G = ROOT/'generated/ef1247'
-R = ROOT/'results/eyefacts_1247_20261110'
+R = BASE_R
+if COHORT=='prose':G=G/'prose';R=R/'prose'
+SEED_SHIFT = 10000000000 if COHORT=='prose' else 0
+REPLAY_TAG=os.environ.get('EF1247_REPLAY_TAG','')
+if REPLAY_TAG:
+    assert len(REPLAY_TAG)<=80 and all(c.isalnum() or c=='_' for c in REPLAY_TAG)
+    G=G/'replays'/REPLAY_TAG;R=G/'receipts'
 for _p in (G, G/'tmp', G/'cache', R):
     _p.mkdir(parents=True, exist_ok=True)
-os.environ.update(TMPDIR=str(G/'tmp'), TMP=str(G/'tmp'), TEMP=str(G/'tmp'), XDG_CACHE_HOME=str(G/'cache'))
 START = datetime.datetime.fromisoformat('2026-11-10T09:36:49+00:00')
+if REPLAY_TAG:
+    START=(datetime.datetime.fromisoformat(json.loads((R/'CLOCK.json').read_text())['start_utc']) if (R/'CLOCK.json').exists() else datetime.datetime.now(datetime.timezone.utc))
+if (COHORT=='prose' or REPLAY_TAG) and not (R/'CLOCK.json').exists():
+    (R/'CLOCK.json').write_text(json.dumps(dict(start_utc=START.isoformat(),deadline_utc=(START+datetime.timedelta(hours=3)).isoformat(),cohort='corrected natural-prose control cohort; historical diagnostics retained',checkpoints=[]),indent=2)+'\n')
+os.environ.update(TMPDIR=str(G/'tmp'), TMP=str(G/'tmp'), TEMP=str(G/'tmp'), XDG_CACHE_HOME=str(G/'cache'))
 LENGTHS = [98,102,117,101,136,123,118,119,113]
 N = 83
 def utc():
@@ -66,7 +79,8 @@ class DSU:
 @lru_cache(maxsize=1)
 def prose():
     # Public reference already present, reused openly; no held-out source claim.
-    p=ROOT/'data/reference_texts/kalevala_english_pg5186.txt'
+    p=ROOT/('results/near_class_replication_20261025/generated/sources/pg1400.txt' if COHORT=='prose' else 'data/reference_texts/kalevala_english_pg5186.txt')
+    if COHORT=='prose':assert hashlib.sha256(p.read_bytes()).hexdigest()=='9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8'
     s=p.read_text(encoding='utf-8-sig')
     import re, unicodedata
     a=s.find('*** START OF');b=s.find('*** END OF')
@@ -90,11 +104,18 @@ def source(windows,rng,noise=2,mask='S3'):
         while k<min(LENGTHS[i],LENGTHS[j]) and ct[i][k]==ct[j][k]:
             d.union(offsets[i]+k,offsets[j]+k);k+=1
     for k in range(49):
-        pairs=itertools.combinations(range(9),2) if mask=='D1242' else [(0,1)]
+        pairs=[(0,1)]
         for i,j in pairs:
             if ct[i][k]==ct[j][k]:d.union(offsets[i]+k,offsets[j]+k)
+    if mask=='D1242':
+        for (i,k),(j,l) in read('results/cleanroom_1242_20261110/SKELETON_DIFF1242.json')['extra_mask_basis']:
+            d.union(offsets[i]+k,offsets[j]+l)
     for w in windows:
         for k in range(w['n']):d.union(offsets[w['i']]+w['s']+k,offsets[w['j']]+w['t']+k)
+    assert off-len({d.find(i) for i in range(off)})==({'S3':378,'D1242':404}[mask])
+    if mask=='S3':
+        for group in read('results/coreskel3_1225_20261109/SKELETON1225.json')['classes']:
+            assert len({d.find(offsets[i]+k) for i,k in group})==1
     patched=[raw[d.find(i)] for i in range(off)]
     out=[patched[s:s+n] for s,n in zip(offsets,LENGTHS)]
     eligible=sorted({(w['j'],w['t']+k) for w in windows for k in range(w['n'])})
