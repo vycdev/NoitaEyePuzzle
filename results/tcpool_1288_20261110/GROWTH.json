@@ -1,0 +1,3375 @@
+{
+  "certified": 1,
+  "elapsed": 2126.013743624906,
+  "passed": false,
+  "rows": [
+    {
+      "certified": true,
+      "final_pool_total": 364,
+      "initial_pool_total": 364,
+      "input": {
+        "bytes": 55575,
+        "path": "generated/cp1288/inputs/growth_wf1261_FI.json",
+        "sha256": "57c5a11f637967dca80a67e7d07d334c422fd7547a081ebb0d1d3bd0b0cb3754"
+      },
+      "output": {
+        "bytes": 56473,
+        "path": "generated/cp1288/outputs/growth_wf1261_FI.json",
+        "sha256": "864fed0c107b562148744f4fa755c22d393030d439eb39cc504e4a1dc0ef65fd"
+      },
+      "peak_rss_bytes": 132022272,
+      "progress": null,
+      "reason": "INDEPENDENT_PHYSICAL_PULL_DECODER_AND_ARRAY_REPLAY",
+      "rounds": [
+        {
+          "arc_visits": 227900,
+          "output": {
+            "bytes": 47992,
+            "path": "generated/cp1288/outputs/growth_wf1261_FI.json.round0.json",
+            "sha256": "119793ac1d7ce7626978f8029c12fcc49db7efa1b47f6ec4cbc3b7b04f1fd682"
+          },
+          "pool_sizes": {
+            "1": 14,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 14,
+            "16": 14,
+            "17": 14,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 14,
+            "23": 14,
+            "24": 14,
+            "25": 14,
+            "26": 14,
+            "3": 14,
+            "4": 14,
+            "5": 14,
+            "6": 14,
+            "7": 14,
+            "8": 14,
+            "9": 14
+          },
+          "pool_total": 364,
+          "reason": "INDEPENDENT_PHYSICAL_PULL_DECODER_REPLAY",
+          "released": [],
+          "released_planted_support": 0,
+          "released_wrong": 0,
+          "round": 0,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 21.051638290984556,
+          "status": "SAT"
+        }
+      ],
+      "seconds": 21.39903629105538,
+      "status": "SAT",
+      "tag": "growth_wf1261_FI",
+      "total_arc_visits": 227900,
+      "total_conflicts": 0
+    },
+    {
+      "certified": false,
+      "final_pool_total": 0,
+      "initial_pool_total": 0,
+      "input": {
+        "bytes": 55526,
+        "path": "generated/cp1288/inputs/growth_wd1259_EN.json",
+        "sha256": "285c90fe1a4aba6189452152916e2bbcab06b6c5ddda9b3ab51c6041a559f844"
+      },
+      "output": {
+        "bytes": 121,
+        "path": "generated/cp1288/outputs/growth_wd1259_EN.json",
+        "sha256": "59f44eb77386eef9f8063af6e2535da6fcafc9c5191c499e5d6e320a8262787c"
+      },
+      "peak_rss_bytes": 4305420288,
+      "progress": null,
+      "reason": "OWN_RSS_4_GIB",
+      "rounds": [],
+      "seconds": 427.71030116593465,
+      "status": "CAPPED",
+      "tag": "growth_wd1259_EN",
+      "total_arc_visits": 0,
+      "total_conflicts": 0
+    },
+    {
+      "certified": false,
+      "final_pool_total": 628,
+      "initial_pool_total": 364,
+      "input": {
+        "bytes": 55551,
+        "path": "generated/cp1288/inputs/growth_wf1261_EN.json",
+        "sha256": "7fc2b1631b5fd50af8ec15c59404d37adfa56c16ecd7c21550d1abdcd3b6a9b9"
+      },
+      "output": {
+        "bytes": 4335563,
+        "path": "generated/cp1288/outputs/growth_wf1261_EN.json",
+        "sha256": "d992d2116611278007545ed115008558f83285a75ad6cbd7520bc8ecf5bfe328"
+      },
+      "peak_rss_bytes": 2767618048,
+      "progress": null,
+      "reason": "INCLUSIVE_TIME_CAP_WITH_OUTPUT_RESERVE",
+      "rounds": [
+        {
+          "arc_visits": 18758,
+          "assumption_core_size": 1398,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round0.json",
+            "sha256": "feece34ce0dbb8a216b6982b4b16887098639ec147c3185f646ae880a51b3126"
+          },
+          "outside_assumptions": 1794,
+          "pool_sizes": {
+            "1": 14,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 14,
+            "16": 14,
+            "17": 14,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 14,
+            "23": 14,
+            "24": 14,
+            "25": 14,
+            "26": 14,
+            "3": 14,
+            "4": 14,
+            "5": 14,
+            "6": 14,
+            "7": 14,
+            "8": 14,
+            "9": 14
+          },
+          "pool_total": 364,
+          "proved_cut_size": 1398,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "edge": [
+              30372,
+              8,
+              8866
+            ],
+            "letter": 8,
+            "mode": "conflicting_word_edge",
+            "possible_missing_pairs": 56,
+            "source_domain": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              8,
+              10,
+              12,
+              13,
+              14,
+              19,
+              20,
+              23,
+              24,
+              25,
+              26,
+              28,
+              29,
+              32,
+              33,
+              34,
+              37,
+              38,
+              39,
+              40,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              49,
+              50,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              60,
+              62,
+              63,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              74,
+              75,
+              76,
+              77,
+              78,
+              81
+            ],
+            "target_domain": [
+              52
+            ]
+          },
+          "released": [
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              38
+            ],
+            [
+              8,
+              47
+            ],
+            [
+              8,
+              51
+            ],
+            [
+              8,
+              62
+            ],
+            [
+              8,
+              76
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 0,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 4.333573124953546,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34249,
+          "assumption_core_size": 1512,
+          "output": {
+            "bytes": 822,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round1.json",
+            "sha256": "45cccd306003a1eb537ccff5963a4216401ea3df36d3f657acd07d837d848666"
+          },
+          "outside_assumptions": 1786,
+          "pool_sizes": {
+            "1": 14,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 14,
+            "16": 14,
+            "17": 14,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 14,
+            "23": 14,
+            "24": 14,
+            "25": 14,
+            "26": 14,
+            "3": 14,
+            "4": 14,
+            "5": 14,
+            "6": 14,
+            "7": 14,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 372,
+          "proved_cut_size": 1512,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              1,
+              50
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              22,
+              51
+            ],
+            [
+              22,
+              58
+            ],
+            [
+              22,
+              77
+            ],
+            [
+              24,
+              3
+            ],
+            [
+              24,
+              43
+            ],
+            [
+              24,
+              59
+            ]
+          ],
+          "released_planted_support": 4,
+          "released_wrong": 4,
+          "round": 1,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 8.7679416249739,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34250,
+          "assumption_core_size": 1504,
+          "output": {
+            "bytes": 825,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round2.json",
+            "sha256": "e3588a8a82382604cd6b5bd971e16f02251907602b7541cc3367f08c18885269"
+          },
+          "outside_assumptions": 1778,
+          "pool_sizes": {
+            "1": 15,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 14,
+            "16": 14,
+            "17": 14,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 18,
+            "23": 14,
+            "24": 17,
+            "25": 14,
+            "26": 14,
+            "3": 14,
+            "4": 14,
+            "5": 14,
+            "6": 14,
+            "7": 14,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 380,
+          "proved_cut_size": 1504,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              5,
+              82
+            ],
+            [
+              17,
+              46
+            ],
+            [
+              17,
+              67
+            ],
+            [
+              22,
+              39
+            ],
+            [
+              22,
+              60
+            ],
+            [
+              22,
+              66
+            ],
+            [
+              22,
+              73
+            ],
+            [
+              22,
+              79
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 2,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 13.277497541974299,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34250,
+          "assumption_core_size": 1496,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round3.json",
+            "sha256": "2632600c8678d751b248d51eb400651945ed070baa0fb7e79bae3aee379322b8"
+          },
+          "outside_assumptions": 1770,
+          "pool_sizes": {
+            "1": 15,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 14,
+            "16": 14,
+            "17": 16,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 23,
+            "23": 14,
+            "24": 17,
+            "25": 14,
+            "26": 14,
+            "3": 14,
+            "4": 14,
+            "5": 15,
+            "6": 14,
+            "7": 14,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 388,
+          "proved_cut_size": 1496,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              1,
+              4
+            ],
+            [
+              22,
+              18
+            ],
+            [
+              22,
+              53
+            ],
+            [
+              24,
+              14
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              25,
+              26
+            ],
+            [
+              25,
+              33
+            ],
+            [
+              25,
+              70
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 3,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 17.871651083929464,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34239,
+          "assumption_core_size": 1488,
+          "output": {
+            "bytes": 825,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round4.json",
+            "sha256": "b73973921b87e1c5cf39c89768bf40314b42bab868e841ecd97658c24a2b0834"
+          },
+          "outside_assumptions": 1762,
+          "pool_sizes": {
+            "1": 16,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 14,
+            "16": 14,
+            "17": 16,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 25,
+            "23": 14,
+            "24": 18,
+            "25": 18,
+            "26": 14,
+            "3": 14,
+            "4": 14,
+            "5": 15,
+            "6": 14,
+            "7": 14,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 396,
+          "proved_cut_size": 1488,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              1,
+              44
+            ],
+            [
+              22,
+              11
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              22,
+              30
+            ],
+            [
+              22,
+              41
+            ],
+            [
+              22,
+              44
+            ],
+            [
+              22,
+              45
+            ],
+            [
+              22,
+              81
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 4,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 22.437200624961406,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34237,
+          "assumption_core_size": 1480,
+          "output": {
+            "bytes": 824,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round5.json",
+            "sha256": "e26dea65de8145a24f9fec6aee4e41d9a4b4f8b16dec121c3a0fd79b7654edd9"
+          },
+          "outside_assumptions": 1754,
+          "pool_sizes": {
+            "1": 17,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 14,
+            "16": 14,
+            "17": 16,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 32,
+            "23": 14,
+            "24": 18,
+            "25": 18,
+            "26": 14,
+            "3": 14,
+            "4": 14,
+            "5": 15,
+            "6": 14,
+            "7": 14,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 404,
+          "proved_cut_size": 1480,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              5,
+              29
+            ],
+            [
+              6,
+              22
+            ],
+            [
+              7,
+              19
+            ],
+            [
+              7,
+              41
+            ],
+            [
+              7,
+              45
+            ],
+            [
+              22,
+              32
+            ],
+            [
+              22,
+              37
+            ],
+            [
+              25,
+              6
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 5,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 27.12841587490402,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34237,
+          "assumption_core_size": 1472,
+          "output": {
+            "bytes": 825,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round6.json",
+            "sha256": "83ba649e64d743a85dc2f83a69e8858a3664d9ed16f45d34b6798ae7ed9909a0"
+          },
+          "outside_assumptions": 1746,
+          "pool_sizes": {
+            "1": 17,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 14,
+            "16": 14,
+            "17": 16,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 34,
+            "23": 14,
+            "24": 18,
+            "25": 19,
+            "26": 14,
+            "3": 14,
+            "4": 14,
+            "5": 16,
+            "6": 15,
+            "7": 17,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 412,
+          "proved_cut_size": 1472,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              3,
+              20
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              56
+            ],
+            [
+              6,
+              68
+            ],
+            [
+              15,
+              52
+            ],
+            [
+              17,
+              37
+            ],
+            [
+              22,
+              35
+            ],
+            [
+              25,
+              52
+            ]
+          ],
+          "released_planted_support": 2,
+          "released_wrong": 6,
+          "round": 6,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 31.793945374898612,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34236,
+          "assumption_core_size": 1464,
+          "output": {
+            "bytes": 824,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round7.json",
+            "sha256": "ffee60fedeb26273f850307419736435f6473b3d571a6babff41c05de3db075c"
+          },
+          "outside_assumptions": 1738,
+          "pool_sizes": {
+            "1": 17,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 15,
+            "16": 14,
+            "17": 17,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 14,
+            "21": 14,
+            "22": 35,
+            "23": 14,
+            "24": 18,
+            "25": 20,
+            "26": 14,
+            "3": 15,
+            "4": 14,
+            "5": 16,
+            "6": 18,
+            "7": 17,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 420,
+          "proved_cut_size": 1464,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              3,
+              15
+            ],
+            [
+              3,
+              41
+            ],
+            [
+              3,
+              56
+            ],
+            [
+              5,
+              41
+            ],
+            [
+              17,
+              26
+            ],
+            [
+              17,
+              39
+            ],
+            [
+              20,
+              58
+            ],
+            [
+              22,
+              69
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 7,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 36.52689520898275,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34236,
+          "assumption_core_size": 1456,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round8.json",
+            "sha256": "acaca2fa037daff9b488a9f27011ca5f1226894809208c179ce4d1dc1abe06b2"
+          },
+          "outside_assumptions": 1730,
+          "pool_sizes": {
+            "1": 17,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 15,
+            "16": 14,
+            "17": 19,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 15,
+            "21": 14,
+            "22": 36,
+            "23": 14,
+            "24": 18,
+            "25": 20,
+            "26": 14,
+            "3": 18,
+            "4": 14,
+            "5": 17,
+            "6": 18,
+            "7": 17,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 428,
+          "proved_cut_size": 1456,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              3,
+              29
+            ],
+            [
+              3,
+              49
+            ],
+            [
+              5,
+              26
+            ],
+            [
+              5,
+              55
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              15,
+              14
+            ],
+            [
+              22,
+              15
+            ],
+            [
+              25,
+              24
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 8,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 41.257115833926946,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34230,
+          "assumption_core_size": 1448,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round9.json",
+            "sha256": "1cf0f69360673a8fa50e5e0376d9f250d2ae1e7e4837eafa192e42886a3c5474"
+          },
+          "outside_assumptions": 1722,
+          "pool_sizes": {
+            "1": 17,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 16,
+            "16": 14,
+            "17": 19,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 15,
+            "21": 14,
+            "22": 37,
+            "23": 14,
+            "24": 18,
+            "25": 21,
+            "26": 14,
+            "3": 20,
+            "4": 14,
+            "5": 19,
+            "6": 19,
+            "7": 17,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 436,
+          "proved_cut_size": 1448,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              1,
+              53
+            ],
+            [
+              3,
+              72
+            ],
+            [
+              15,
+              19
+            ],
+            [
+              15,
+              76
+            ],
+            [
+              17,
+              11
+            ],
+            [
+              17,
+              22
+            ],
+            [
+              25,
+              10
+            ],
+            [
+              25,
+              80
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 9,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 46.025818416965194,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34202,
+          "assumption_core_size": 1440,
+          "output": {
+            "bytes": 822,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round10.json",
+            "sha256": "7b8e3832f58e1c5347beb20e0bb4effc8b10c7d320b9e5bbf22475da8041bae0"
+          },
+          "outside_assumptions": 1714,
+          "pool_sizes": {
+            "1": 18,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 18,
+            "16": 14,
+            "17": 21,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 15,
+            "21": 14,
+            "22": 37,
+            "23": 14,
+            "24": 18,
+            "25": 23,
+            "26": 14,
+            "3": 21,
+            "4": 14,
+            "5": 19,
+            "6": 19,
+            "7": 17,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 444,
+          "proved_cut_size": 1440,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              1,
+              22
+            ],
+            [
+              1,
+              41
+            ],
+            [
+              5,
+              19
+            ],
+            [
+              7,
+              34
+            ],
+            [
+              7,
+              44
+            ],
+            [
+              20,
+              57
+            ],
+            [
+              22,
+              5
+            ],
+            [
+              25,
+              59
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 10,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 50.84008891694248,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34202,
+          "assumption_core_size": 1432,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round11.json",
+            "sha256": "5545555b47fa86ffd6525608f0f5256120326fc4de5fb4b939a60a6003f998af"
+          },
+          "outside_assumptions": 1706,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 18,
+            "16": 14,
+            "17": 21,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 16,
+            "21": 14,
+            "22": 38,
+            "23": 14,
+            "24": 18,
+            "25": 24,
+            "26": 14,
+            "3": 21,
+            "4": 14,
+            "5": 20,
+            "6": 19,
+            "7": 19,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 452,
+          "proved_cut_size": 1432,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              45
+            ],
+            [
+              6,
+              54
+            ],
+            [
+              7,
+              57
+            ],
+            [
+              15,
+              27
+            ],
+            [
+              15,
+              36
+            ],
+            [
+              15,
+              49
+            ],
+            [
+              20,
+              7
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 11,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 55.67460162495263,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34206,
+          "assumption_core_size": 1424,
+          "output": {
+            "bytes": 824,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round12.json",
+            "sha256": "f8d516f46a12fe637f873f66203a4deccad99b332b3cd98b7b8f517e8f05dff0"
+          },
+          "outside_assumptions": 1698,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 21,
+            "16": 14,
+            "17": 21,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 17,
+            "21": 14,
+            "22": 38,
+            "23": 14,
+            "24": 18,
+            "25": 24,
+            "26": 14,
+            "3": 21,
+            "4": 14,
+            "5": 20,
+            "6": 22,
+            "7": 20,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 460,
+          "proved_cut_size": 1424,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              5,
+              42
+            ],
+            [
+              5,
+              69
+            ],
+            [
+              6,
+              37
+            ],
+            [
+              6,
+              60
+            ],
+            [
+              15,
+              34
+            ],
+            [
+              15,
+              47
+            ],
+            [
+              15,
+              78
+            ],
+            [
+              17,
+              52
+            ]
+          ],
+          "released_planted_support": 3,
+          "released_wrong": 5,
+          "round": 12,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 60.54863629199099,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34206,
+          "assumption_core_size": 1416,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round13.json",
+            "sha256": "83c9d3e5f8ea8a8cd25ca44bc4886612c8754f6fe4aad49d6667f2700352e2e7"
+          },
+          "outside_assumptions": 1690,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 24,
+            "16": 14,
+            "17": 22,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 17,
+            "21": 14,
+            "22": 38,
+            "23": 14,
+            "24": 18,
+            "25": 24,
+            "26": 14,
+            "3": 21,
+            "4": 14,
+            "5": 22,
+            "6": 24,
+            "7": 20,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 468,
+          "proved_cut_size": 1416,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              3,
+              50
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              26
+            ],
+            [
+              6,
+              79
+            ],
+            [
+              15,
+              54
+            ],
+            [
+              15,
+              59
+            ],
+            [
+              22,
+              3
+            ],
+            [
+              25,
+              58
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 13,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 65.42228287493344,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34198,
+          "assumption_core_size": 638,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round14.json",
+            "sha256": "a756b3af9cbccae03dd5209c05897136091689c2c4f28b373784e312e4c8c725"
+          },
+          "outside_assumptions": 1682,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 26,
+            "16": 14,
+            "17": 22,
+            "18": 14,
+            "19": 14,
+            "2": 14,
+            "20": 17,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 18,
+            "25": 25,
+            "26": 14,
+            "3": 22,
+            "4": 14,
+            "5": 22,
+            "6": 27,
+            "7": 20,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 476,
+          "proved_cut_size": 638,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              2,
+              21
+            ],
+            [
+              5,
+              22
+            ],
+            [
+              5,
+              25
+            ],
+            [
+              5,
+              43
+            ],
+            [
+              5,
+              46
+            ],
+            [
+              26,
+              50
+            ],
+            [
+              26,
+              58
+            ],
+            [
+              26,
+              68
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 14,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 70.3178103750106,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34187,
+          "assumption_core_size": 630,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round15.json",
+            "sha256": "cd8f693e18ee737ff5fa6b6ea8d3a166f3bb0528aea53ba3df4d039868f53193"
+          },
+          "outside_assumptions": 1674,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 14,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 26,
+            "16": 14,
+            "17": 22,
+            "18": 14,
+            "19": 14,
+            "2": 15,
+            "20": 17,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 18,
+            "25": 25,
+            "26": 17,
+            "3": 22,
+            "4": 14,
+            "5": 26,
+            "6": 27,
+            "7": 20,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 484,
+          "proved_cut_size": 630,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              2,
+              16
+            ],
+            [
+              2,
+              24
+            ],
+            [
+              2,
+              74
+            ],
+            [
+              2,
+              75
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              11,
+              28
+            ],
+            [
+              11,
+              52
+            ],
+            [
+              11,
+              59
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 15,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 75.2909694169648,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34185,
+          "assumption_core_size": 749,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round16.json",
+            "sha256": "6477df95eac247f17df75f78ef5c50e311a42f3338bcc99b793606485903351a"
+          },
+          "outside_assumptions": 1666,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 17,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 26,
+            "16": 14,
+            "17": 22,
+            "18": 14,
+            "19": 14,
+            "2": 19,
+            "20": 17,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 18,
+            "25": 25,
+            "26": 17,
+            "3": 22,
+            "4": 14,
+            "5": 27,
+            "6": 27,
+            "7": 20,
+            "8": 22,
+            "9": 14
+          },
+          "pool_total": 492,
+          "proved_cut_size": 749,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              51
+            ],
+            [
+              5,
+              40
+            ],
+            [
+              7,
+              64
+            ],
+            [
+              8,
+              18
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              20,
+              29
+            ],
+            [
+              20,
+              71
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 16,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 80.30376229190733,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34117,
+          "assumption_core_size": 1167,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round17.json",
+            "sha256": "da4b9decf37f0929b112fbbb20ad1c484177222262734e7acafa6965fc357743"
+          },
+          "outside_assumptions": 1658,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 18,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 26,
+            "16": 14,
+            "17": 22,
+            "18": 14,
+            "19": 14,
+            "2": 21,
+            "20": 19,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 18,
+            "25": 25,
+            "26": 17,
+            "3": 22,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 23,
+            "9": 14
+          },
+          "pool_total": 500,
+          "proved_cut_size": 1167,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              3,
+              7
+            ],
+            [
+              8,
+              82
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              15,
+              35
+            ],
+            [
+              15,
+              66
+            ],
+            [
+              15,
+              72
+            ],
+            [
+              17,
+              38
+            ],
+            [
+              24,
+              4
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 17,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 85.3199831249658,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34109,
+          "assumption_core_size": 1159,
+          "output": {
+            "bytes": 822,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round18.json",
+            "sha256": "a9e9a3c3f60d696553d1b8fedf68b53f0bc517832eac8dac3bd29bd0e4c94cb5"
+          },
+          "outside_assumptions": 1650,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 18,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 30,
+            "16": 14,
+            "17": 23,
+            "18": 14,
+            "19": 14,
+            "2": 21,
+            "20": 19,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 19,
+            "25": 25,
+            "26": 17,
+            "3": 23,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 24,
+            "9": 14
+          },
+          "pool_total": 508,
+          "proved_cut_size": 1159,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              8,
+              52
+            ],
+            [
+              8,
+              66
+            ],
+            [
+              15,
+              30
+            ],
+            [
+              15,
+              81
+            ],
+            [
+              17,
+              35
+            ],
+            [
+              17,
+              47
+            ],
+            [
+              19,
+              7
+            ],
+            [
+              24,
+              9
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 18,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 90.36464099993464,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34096,
+          "assumption_core_size": 1151,
+          "output": {
+            "bytes": 823,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round19.json",
+            "sha256": "b0afba2011a3fdae2fd50a688e30e13eaece41e46dcb863381539cabc60862d5"
+          },
+          "outside_assumptions": 1642,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 18,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 32,
+            "16": 14,
+            "17": 25,
+            "18": 14,
+            "19": 15,
+            "2": 21,
+            "20": 19,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 20,
+            "25": 25,
+            "26": 17,
+            "3": 23,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 26,
+            "9": 14
+          },
+          "pool_total": 516,
+          "proved_cut_size": 1151,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              3,
+              78
+            ],
+            [
+              8,
+              80
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              28
+            ],
+            [
+              15,
+              55
+            ],
+            [
+              15,
+              65
+            ],
+            [
+              24,
+              35
+            ],
+            [
+              24,
+              67
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 19,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 95.42278866691049,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34075,
+          "assumption_core_size": 1142,
+          "output": {
+            "bytes": 824,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round20.json",
+            "sha256": "05324c99a31ba572c6423645370f257fc7d2b7c555fd423c47b5aac4f17e75b2"
+          },
+          "outside_assumptions": 1634,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 18,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 36,
+            "16": 14,
+            "17": 25,
+            "18": 14,
+            "19": 15,
+            "2": 21,
+            "20": 19,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 22,
+            "25": 25,
+            "26": 17,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 27,
+            "9": 14
+          },
+          "pool_total": 524,
+          "proved_cut_size": 1142,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              8,
+              44
+            ],
+            [
+              8,
+              54
+            ],
+            [
+              8,
+              78
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              20
+            ],
+            [
+              17,
+              69
+            ],
+            [
+              19,
+              40
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 20,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 100.50721245899331,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 34052,
+          "assumption_core_size": 1134,
+          "output": {
+            "bytes": 825,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round21.json",
+            "sha256": "db5884348ee0b07a8c69d84214eda4f86aa17d98e174bc9edb87f9fe2035e8c5"
+          },
+          "outside_assumptions": 1626,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 18,
+            "12": 14,
+            "13": 14,
+            "14": 14,
+            "15": 39,
+            "16": 14,
+            "17": 26,
+            "18": 14,
+            "19": 16,
+            "2": 21,
+            "20": 19,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 22,
+            "25": 25,
+            "26": 17,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 30,
+            "9": 14
+          },
+          "pool_total": 532,
+          "proved_cut_size": 1134,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              11,
+              72
+            ],
+            [
+              14,
+              11
+            ],
+            [
+              15,
+              79
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              20,
+              13
+            ],
+            [
+              20,
+              27
+            ],
+            [
+              20,
+              59
+            ],
+            [
+              24,
+              55
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 21,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 105.63436370890122,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 326796,
+          "assumption_core_size": 1549,
+          "output": {
+            "bytes": 827,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round22.json",
+            "sha256": "8bd2e8fff94244a066fade4b58dee89f0e590078710e830bd0483e7aa7c569a1"
+          },
+          "outside_assumptions": 1618,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 14,
+            "19": 17,
+            "2": 21,
+            "20": 22,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 23,
+            "25": 25,
+            "26": 17,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 30,
+            "9": 14
+          },
+          "pool_total": 540,
+          "proved_cut_size": 1549,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "edge": [
+              47724,
+              26,
+              47725
+            ],
+            "letter": 26,
+            "mode": "conflicting_word_edge",
+            "possible_missing_pairs": 51,
+            "source_domain": [
+              6,
+              8,
+              9,
+              10,
+              12,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              26,
+              29,
+              33,
+              34,
+              35,
+              38,
+              42,
+              44,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              60,
+              61,
+              62,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              72,
+              73,
+              76,
+              78,
+              79,
+              80
+            ],
+            "target_domain": [
+              4
+            ]
+          },
+          "released": [
+            [
+              26,
+              3
+            ],
+            [
+              26,
+              12
+            ],
+            [
+              26,
+              23
+            ],
+            [
+              26,
+              33
+            ],
+            [
+              26,
+              46
+            ],
+            [
+              26,
+              56
+            ],
+            [
+              26,
+              67
+            ],
+            [
+              26,
+              79
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 22,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 144.21185824996792,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 351859,
+          "assumption_core_size": 1541,
+          "output": {
+            "bytes": 827,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round23.json",
+            "sha256": "bd3fdbfb8101891247d1787463f967dab2a3adf3de57e01197ad755a64e5877b"
+          },
+          "outside_assumptions": 1610,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 14,
+            "19": 17,
+            "2": 21,
+            "20": 22,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 30,
+            "9": 14
+          },
+          "pool_total": 548,
+          "proved_cut_size": 1541,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "edge": [
+              47720,
+              8,
+              47721
+            ],
+            "letter": 8,
+            "mode": "conflicting_word_edge",
+            "possible_missing_pairs": 17,
+            "source_domain": [
+              6,
+              12,
+              17,
+              22,
+              23,
+              29,
+              31,
+              34,
+              43,
+              44,
+              45,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              57,
+              60,
+              61,
+              63,
+              64,
+              65,
+              68,
+              69,
+              72,
+              74,
+              75
+            ],
+            "target_domain": [
+              0
+            ]
+          },
+          "released": [
+            [
+              8,
+              43
+            ],
+            [
+              8,
+              50
+            ],
+            [
+              8,
+              53
+            ],
+            [
+              8,
+              57
+            ],
+            [
+              8,
+              63
+            ],
+            [
+              8,
+              65
+            ],
+            [
+              8,
+              69
+            ],
+            [
+              8,
+              74
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 23,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 186.4631247499492,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 324064,
+          "assumption_core_size": 1533,
+          "output": {
+            "bytes": 825,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round24.json",
+            "sha256": "8cfd3c1559030a005aa22b250c12c959b701539ca8de896ca85eebb541468023"
+          },
+          "outside_assumptions": 1602,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 14,
+            "19": 17,
+            "2": 21,
+            "20": 22,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 38,
+            "9": 14
+          },
+          "pool_total": 556,
+          "proved_cut_size": 1533,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "edge": [
+              47723,
+              18,
+              47724
+            ],
+            "letter": 18,
+            "mode": "conflicting_word_edge",
+            "possible_missing_pairs": 49,
+            "source_domain": [
+              5,
+              7,
+              8,
+              9,
+              11,
+              15,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              25,
+              32,
+              33,
+              34,
+              37,
+              41,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              59,
+              60,
+              61,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              71,
+              72,
+              75,
+              77,
+              78
+            ],
+            "target_domain": [
+              3
+            ]
+          },
+          "released": [
+            [
+              18,
+              2
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              18,
+              32
+            ],
+            [
+              18,
+              45
+            ],
+            [
+              18,
+              49
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              18,
+              56
+            ],
+            [
+              18,
+              75
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 24,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 226.11537333391607,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 314885,
+          "assumption_core_size": 1525,
+          "output": {
+            "bytes": 824,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round25.json",
+            "sha256": "387907c5f1f30141763647a30b3e053b032459a701fd21cf0bf04c98a963c363"
+          },
+          "outside_assumptions": 1594,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 22,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 38,
+            "9": 14
+          },
+          "pool_total": 564,
+          "proved_cut_size": 1525,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "edge": [
+              47720,
+              8,
+              47721
+            ],
+            "letter": 8,
+            "mode": "conflicting_word_edge",
+            "possible_missing_pairs": 10,
+            "source_domain": [
+              6,
+              10,
+              12,
+              17,
+              22,
+              23,
+              29,
+              31,
+              34,
+              43,
+              44,
+              45,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              57,
+              60,
+              61,
+              63,
+              64,
+              65,
+              68,
+              69,
+              72,
+              74,
+              75
+            ],
+            "target_domain": [
+              0
+            ]
+          },
+          "released": [
+            [
+              8,
+              10
+            ],
+            [
+              8,
+              22
+            ],
+            [
+              8,
+              31
+            ],
+            [
+              8,
+              34
+            ],
+            [
+              8,
+              49
+            ],
+            [
+              8,
+              60
+            ],
+            [
+              8,
+              64
+            ],
+            [
+              8,
+              72
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 25,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 263.86487437493633,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 344026,
+          "assumption_core_size": 1517,
+          "output": {
+            "bytes": 827,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round26.json",
+            "sha256": "740bac3d76950b7006d1bcb5ce6be7c1b316f1e515ee1bf74d2b46b061f5a6d8"
+          },
+          "outside_assumptions": 1586,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 22,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 46,
+            "9": 14
+          },
+          "pool_total": 572,
+          "proved_cut_size": 1517,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 8
+          },
+          "released": [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              13
+            ],
+            [
+              8,
+              19
+            ],
+            [
+              8,
+              27
+            ],
+            [
+              8,
+              32
+            ],
+            [
+              8,
+              33
+            ],
+            [
+              8,
+              81
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 26,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 303.5738305839477,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 315846,
+          "assumption_core_size": 1509,
+          "output": {
+            "bytes": 825,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round27.json",
+            "sha256": "195bad5dffb23df16108de485775e001fa92ecc883283fbcdf7a728fd948503e"
+          },
+          "outside_assumptions": 1578,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 22,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 54,
+            "9": 14
+          },
+          "pool_total": 580,
+          "proved_cut_size": 1509,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "edge": [
+              47725,
+              20,
+              47726
+            ],
+            "letter": 20,
+            "mode": "conflicting_word_edge",
+            "possible_missing_pairs": 58,
+            "source_domain": [
+              0,
+              1,
+              3,
+              7,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              27,
+              30,
+              33,
+              34,
+              35,
+              36,
+              38,
+              39,
+              43,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              61,
+              62,
+              63,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              73,
+              77,
+              79,
+              80,
+              81
+            ],
+            "target_domain": [
+              5
+            ]
+          },
+          "released": [
+            [
+              20,
+              4
+            ],
+            [
+              20,
+              11
+            ],
+            [
+              20,
+              12
+            ],
+            [
+              20,
+              15
+            ],
+            [
+              20,
+              39
+            ],
+            [
+              20,
+              45
+            ],
+            [
+              20,
+              55
+            ],
+            [
+              20,
+              65
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 27,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 345.36516049993224,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 327903,
+          "assumption_core_size": 1501,
+          "output": {
+            "bytes": 826,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round28.json",
+            "sha256": "283c03454784e77bc22dfdd02e0ceda291d39af0fb15bb98bc27c57ed0147555"
+          },
+          "outside_assumptions": 1570,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 30,
+            "21": 14,
+            "22": 39,
+            "23": 14,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 54,
+            "9": 14
+          },
+          "pool_total": 588,
+          "proved_cut_size": 1501,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              23,
+              3
+            ],
+            [
+              23,
+              6
+            ],
+            [
+              23,
+              13
+            ],
+            [
+              23,
+              17
+            ],
+            [
+              23,
+              21
+            ],
+            [
+              23,
+              49
+            ],
+            [
+              23,
+              51
+            ],
+            [
+              23,
+              53
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 28,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 386.6202799589373,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 318809,
+          "assumption_core_size": 1493,
+          "output": {
+            "bytes": 826,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round29.json",
+            "sha256": "b560bee613f397763f5033b9deb79ad83a887bf085193307bdd56c77225fe034"
+          },
+          "outside_assumptions": 1562,
+          "pool_sizes": {
+            "1": 20,
+            "10": 14,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 30,
+            "21": 14,
+            "22": 39,
+            "23": 22,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 54,
+            "9": 14
+          },
+          "pool_total": 596,
+          "proved_cut_size": 1493,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              44
+            ],
+            [
+              10,
+              77
+            ],
+            [
+              23,
+              2
+            ],
+            [
+              23,
+              14
+            ],
+            [
+              23,
+              18
+            ],
+            [
+              23,
+              64
+            ],
+            [
+              23,
+              71
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 29,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 426.8735588339623,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 338198,
+          "assumption_core_size": 1485,
+          "output": {
+            "bytes": 827,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round30.json",
+            "sha256": "7d814480787f384fcce855752d4233088eefadc94b5fe2651d06ab1a0f91d607"
+          },
+          "outside_assumptions": 1554,
+          "pool_sizes": {
+            "1": 20,
+            "10": 17,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 30,
+            "21": 14,
+            "22": 39,
+            "23": 27,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 54,
+            "9": 14
+          },
+          "pool_total": 604,
+          "proved_cut_size": 1485,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              9,
+              39
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              19
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              10,
+              71
+            ],
+            [
+              10,
+              72
+            ],
+            [
+              23,
+              30
+            ],
+            [
+              23,
+              63
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 30,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 450.6365530840121,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 339072,
+          "assumption_core_size": 1477,
+          "output": {
+            "bytes": 826,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round31.json",
+            "sha256": "185f1802722be3e4186d0cabb4acab493a0f7cd0af5774d76dc01729974a53b4"
+          },
+          "outside_assumptions": 1546,
+          "pool_sizes": {
+            "1": 20,
+            "10": 22,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 30,
+            "21": 14,
+            "22": 39,
+            "23": 29,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 54,
+            "9": 15
+          },
+          "pool_total": 612,
+          "proved_cut_size": 1477,
+          "provenance": true,
+          "reason": "EMPTY_WORD_DOMAIN",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": 0
+          },
+          "released": [
+            [
+              9,
+              17
+            ],
+            [
+              9,
+              41
+            ],
+            [
+              9,
+              82
+            ],
+            [
+              10,
+              31
+            ],
+            [
+              10,
+              33
+            ],
+            [
+              10,
+              75
+            ],
+            [
+              23,
+              41
+            ],
+            [
+              23,
+              47
+            ]
+          ],
+          "released_planted_support": 0,
+          "released_wrong": 8,
+          "round": 31,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 466.1413531670114,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 658674,
+          "assumption_core_size": 1538,
+          "output": {
+            "bytes": 1198,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round32.json",
+            "sha256": "b09512a3b09be407d4ce53b61024a1252b394e62623f6d8c73b2374d7e6029d3"
+          },
+          "outside_assumptions": 1538,
+          "pool_sizes": {
+            "1": 20,
+            "10": 25,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 14,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 30,
+            "21": 14,
+            "22": 39,
+            "23": 31,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 54,
+            "9": 18
+          },
+          "pool_total": 620,
+          "proved_cut_size": 1538,
+          "provenance": false,
+          "reason": "EXHAUSTED_EXACT_CNF",
+          "release_context": {
+            "mode": "conflict_action_or_core_fallback",
+            "preferred_letter": null
+          },
+          "released": [
+            [
+              16,
+              19
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              16,
+              68
+            ],
+            [
+              16,
+              70
+            ],
+            [
+              16,
+              71
+            ],
+            [
+              16,
+              73
+            ],
+            [
+              16,
+              74
+            ],
+            [
+              16,
+              81
+            ]
+          ],
+          "released_planted_support": 1,
+          "released_wrong": 7,
+          "round": 32,
+          "sat_conflicts": 3,
+          "seconds_at_finish": 537.3474127500085,
+          "status": "UNSAT"
+        },
+        {
+          "arc_visits": 488596,
+          "output": {
+            "bytes": 849,
+            "path": "generated/cp1288/outputs/growth_wf1261_EN.json.round33.json",
+            "sha256": "d293e43ab1ad43fe2d101233af5d81da66e9ef911eb3b2dfe067a35fd1a316db"
+          },
+          "pool_sizes": {
+            "1": 20,
+            "10": 25,
+            "11": 19,
+            "12": 14,
+            "13": 14,
+            "14": 15,
+            "15": 40,
+            "16": 22,
+            "17": 26,
+            "18": 22,
+            "19": 17,
+            "2": 21,
+            "20": 30,
+            "21": 14,
+            "22": 39,
+            "23": 31,
+            "24": 23,
+            "25": 25,
+            "26": 25,
+            "3": 24,
+            "4": 14,
+            "5": 28,
+            "6": 27,
+            "7": 21,
+            "8": 54,
+            "9": 18
+          },
+          "pool_total": 628,
+          "reason": "INCLUSIVE_TIME_CAP_WITH_OUTPUT_RESERVE",
+          "released": [],
+          "released_planted_support": 0,
+          "released_wrong": 0,
+          "round": 33,
+          "sat_conflicts": 0,
+          "seconds_at_finish": 592.0039405839052,
+          "status": "CAPPED"
+        }
+      ],
+      "seconds": 592.9844122919021,
+      "status": "CAPPED",
+      "tag": "growth_wf1261_EN",
+      "total_arc_visits": 5185485,
+      "total_conflicts": 3
+    },
+    {
+      "certified": false,
+      "final_pool_total": 0,
+      "initial_pool_total": 0,
+      "input": {
+        "bytes": 55548,
+        "path": "generated/cp1288/inputs/growth_wd1259_FI.json",
+        "sha256": "1e75abb6580ad48c5d73eaca3239440d8e672e098300b060644641606035842f"
+      },
+      "output": {
+        "bytes": 120,
+        "path": "generated/cp1288/outputs/growth_wd1259_FI.json",
+        "sha256": "14c93c6e3df5583714542c80bd0839f08f1e107dfd6fb617694284696fa3e90d"
+      },
+      "peak_rss_bytes": 4301537280,
+      "progress": null,
+      "reason": "OWN_RSS_4_GIB",
+      "rounds": [],
+      "seconds": 274.2454023750033,
+      "status": "CAPPED",
+      "tag": "growth_wd1259_FI",
+      "total_arc_visits": 0,
+      "total_conflicts": 0
+    }
+  ],
+  "stage_seconds": 725.1353506670566,
+  "tested": 4,
+  "utc": "2026-11-10T23:59:54.021085+00:00"
+}

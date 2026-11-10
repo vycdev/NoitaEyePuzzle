@@ -5,6 +5,23 @@ def optional(name,default=None):
 def audit():
  clock('closeout_audit');protected=read(R/'PINS.json')['pins']
  for p in protected:assert pin(ROOT/p['path'])['sha256']==p['sha256'],p['path']
+ # Grading-only audit: every support cut must be satisfied by the independently
+ # verified planted key. No answers are passed into the growth process.
+ cut_checks=[]
+ for origin in ('wf1261','wd1259'):
+  for lang,i in (('EN',0),('FI',1)):
+   op=G/'outputs'/f'growth_{origin}_{lang}.json'
+   if not op.exists():continue
+   out=read(op);answer=read(ROOT/f'generated/{origin}/answers/width6_plant{i}_{lang}.json')
+   rounds=out.get('rounds',[])
+   snapshot=Path(str(op)+'.growth.progress.json')
+   if not rounds and snapshot.exists():rounds=read(snapshot)['rounds']
+   for rr in rounds:
+    if rr['status']!='UNSAT':continue
+    cut=rr.get('proved_cut',[])
+    assert any(answer['T'][j][c]!=c for j,c in cut),('CUT_REJECTS_KNOWN_LEGAL_PLANT',origin,lang,rr['round'])
+    cut_checks.append(dict(case=origin+'_'+lang,round=rr['round'],size=len(cut),planted_members=sum(answer['T'][j][c]!=c for j,c in cut)))
+ dump('CUT_AUDIT',dict(status='PASS',cuts=len(cut_checks),rows=cut_checks,scope='Post-run necessary soundness check: every learned support cut admits the verified planted legal key; finite exhaustive checks separately validate small cores.'))
  counts=characters=0;outputs=[]
  for op in sorted((G/'outputs').glob('*.json')):
   out=read(op)
@@ -16,6 +33,8 @@ def audit():
   p=read(ip)
   for key in out['keys']:
    verify(p,key);counts+=1;characters+=sum(map(len,key['plaintext']))
+   for j,pool in p.get('candidate_supports',{}).items():assert all(r==v or r in pool for r,v in enumerate(key['T'][int(j)]))
+   for j,pool in out.get('final_pools',{}).items():assert all(r==v or r in pool for r,v in enumerate(key['T'][int(j)]))
   outputs.append(dict(output=pin(op),certificates=len(out['keys'])))
  live=set();children=R/'CHILDREN.jsonl'
  if children.exists():
@@ -23,12 +42,18 @@ def audit():
    if e['event']=='launch':live.add(e['pid'])
    else:live.discard(e['pid'])
  assert not live,'UNREAPED_OWN_CHILDREN'
- dump('REPLAY',dict(status='PASS',utc=utc(),key_receipts=counts,characters=characters,outputs=outputs,historical_pins_preserved=len(protected),unreaped_tracked_children=0,independent='Literal swaps, pull encoder/decoder, separate direct-array action encoder; legality, reader exclusions and all supplied text checked.'))
+ own_commits=subprocess.check_output(['git','log','--format=%H','--grep=^TCPOOL1288:'],text=True).splitlines();own_paths=set()
+ for commit in own_commits:own_paths.update(subprocess.check_output(['git','diff-tree','--no-commit-id','--name-only','-r',commit],text=True).splitlines())
+ assert all(path.startswith(('scripts/cp1288_','results/tcpool_1288_20261110/','generated/cp1288/'))or path in ('notes/TCPOOL_20261110.md','notes/pending/step1288_IDEAS_ROWS.md')for path in own_paths),sorted(own_paths)
+ dump('REPLAY',dict(status='PASS',utc=utc(),key_receipts=counts,characters=characters,outputs=outputs,historical_pins_preserved=len(protected),unreaped_tracked_children=0,own_commits=len(own_commits),own_committed_paths=sorted(own_paths),independent='Literal swaps, pull encoder/decoder, separate direct-array action encoder; legality, reader exclusions and all supplied text checked.'))
  files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name!='.gitignore']
  dump('BULK_MANIFEST',dict(utc=utc(),files=files,bytes=sum(v['bytes']for v in files),dependencies=['Python3.12','numpy','scipy','python-sat/cadical195'],reproduction=['Use fresh output storage; never reset an active run anchor.','python -B scripts/cp1288_setup.py','python -B scripts/cp1288_stage0.py','python -B scripts/cp1288_curve.py','python -B scripts/cp1288_precheck.py && python -B scripts/cp1288_stage2.py (only when full pools fail3/4)','python -B scripts/cp1288_fresh.py (only when development gate passes)','python -B scripts/cp1288_finish.py'],inputs='Exact graded1259/1261 development packets and pin dependencies; no Eye inputs or private fixture. Historical input and warm-table hashes included. Public recipe regeneration is available, but wall-capped warm fits are not claimed bit-identical after regeneration.'))
  return counts,characters
 def main():
- count,characters=audit();curve=read(R/'CURVE.json');growth=optional('GROWTH');fresh=optional('FRESH',dict(rows=[],highest=None));elapsed=clock('report')
+ if (R/'GROWTH.json').exists():
+  from cp1288_receipts import recover
+  recover()
+ count,characters=audit();curve=read(R/'CURVE.json');growth=optional('GROWTH_AUDITED',optional('GROWTH'));fresh=optional('FRESH',dict(rows=[],highest=None));elapsed=clock('report')
  rows=curve['rows'];table=[]
  for tag in ('wf1261_EN','wf1261_FI','wd1259_EN','wd1259_FI'):
   cells=[]
@@ -76,18 +101,25 @@ Pins: backend679f53478; 1261 converter/certifier and1265 fitter hashes preserved
 Start **2026-11-10T23:24:28Z**, report at{utc()}, {elapsed:.1f} measured awake seconds (UTC conservatively charged on this nonsleeping Mac), within3.5h. Stage clocks/checkpoints are retained. At most two single-thread numerical workers; all writes/temp/cache/bulk in owned repository paths. No private fixture, historical Eye answer, game, login, external post, other-process intervention or settings change. Compact receipts: results/tcpool_1288_20261110/; bulk: generated/cp1288/; entry points: scripts/cp1288_*.py.
 '''
  (ROOT/'notes/TCPOOL_20261110.md').write_text(note)
- if growth and not growth['passed']:next_task='Add assumption-provenance tracking and incremental domain reuse to TCCORE, then retest contradiction-guided W(6) pool growth on the same graded dev cases.'
+ if growth and not growth['passed']:next_task='Track per-image assumption provenance through word-edge ancestors and reuse domains across pool releases, then retest W(6) growth on graded development cases.'
  elif widest is None:next_task='Diagnose frozen fresh W(6) certificate failures with exact support-core provenance before another fresh test.'
  else:next_task=f'Test partial supplied-text recovery at W({widest}) with the frozen pool method on fresh synthetic plants.'
+ summary1=f"With whole practice text and names supplied, TCCORE certifies4/4 development pools at +16 wrong rows,1/4 at +32, and0/4 at +64 or full pools; contradiction growth certifies{growth['certified']if growth else 0}/{growth['tested']if growth else 0}."
+ summary2=f"No new readable text appeared, and the widest passing fresh width is {widest_text}, with no Eye access or owner-gate credit."
+ fresh_rows=[]
+ for s in (6,8):
+  trials=[rr for rr in fresh['rows']if rr['s']==s]
+  fresh_rows.append(f"|2026-11-10|1288|Tier1|Fresh pool method; W({s}), k=26; whole1027 text and83 names|{sum(rr['certified']for rr in trials)}/{sum(rr['plants']for rr in trials)} plants; {sum(rr['null_legal']for rr in trials)}/{sum(rr['nulls']for rr in trials)} legal null keys|600s/case; {'barred by Stage2 failure'if not trials else'sealed before grading'}|")
  pending=f'''# Step1288 pending Tier1 rows
 
-{answer} No new readable text appeared; these are synthetic whole-text-and-names puzzle checks, with no Eye or owner-gate credit.
+{summary1} {summary2}
 
 |Date|Step|Tier|Solver / law / known information|Certified / tested|Budget / receipt|
 |---|---|---|---|---:|---|
+|2026-11-10|1288|Tier1|Pinned TCCORE; W(6), k=26; whole text and names known|3/3 known-key round trips;1/1 supplied-superset replay;1/1 finite solution set;1/1 fault rejected|Stage0≤1500s; STAGE0.json|
 |2026-11-10|1288|Tier1|TCCORE679f53478; W(6), k=26; whole1027 text and83 names; supplied true-support supersets +16/32/64/full|{sum(r['certified']for r in rows)}/{sum(r['status']!='NOT_RUN'for r in rows)}; full{full}/4|600s/case;2700s stage; CURVE.json|
 |2026-11-10|1288|Tier1|TCCORE + exact-s support-cut assumption master; W(6), k=26; whole text and names|{growth['certified']if growth else 0}/{growth['tested']if growth else 0}|600s/case;3000s stage; GROWTH.json|
-|2026-11-10|1288|Tier1|Frozen fresh supplied-text/names width ladder, W(6)/W(8), k=26|{fresh_text}|600s/case; no recovery-gate credit|
+{chr(10).join(fresh_rows)}
 
 NEXT: {next_task}
 '''

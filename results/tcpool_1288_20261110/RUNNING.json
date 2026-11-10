@@ -2,40 +2,81 @@
   "remaining": 0,
   "rows": [
     {
-      "certified": false,
+      "certified": true,
       "input": {
-        "bytes": 32468,
-        "path": "generated/cp1288/inputs/curve_shuffle_32.json",
-        "sha256": "09e6ef45d606a8d2c5c280ad29fe385e6a927457985f4768d03ac20b8670312f"
+        "bytes": 55575,
+        "path": "generated/cp1288/inputs/growth_wf1261_FI.json",
+        "sha256": "57c5a11f637967dca80a67e7d07d334c422fd7547a081ebb0d1d3bd0b0cb3754"
       },
       "output": {
-        "bytes": 641,
-        "path": "generated/cp1288/outputs/curve_shuffle_32.json",
-        "sha256": "93bfbbd6978be5bdd5c8d74befdcc0050d86b54f2cb8178009c092cb935ba1ab"
+        "bytes": 56473,
+        "path": "generated/cp1288/outputs/growth_wf1261_FI.json",
+        "sha256": "864fed0c107b562148744f4fa755c22d393030d439eb39cc504e4a1dc0ef65fd"
       },
-      "peak_rss_bytes": 46448640,
-      "progress": {
-        "clauses": 1,
-        "constraint_family_clauses": {},
-        "core_sizes": [],
-        "peak_rss_bytes": 49217536,
-        "phase": "graph_and_action_domains",
-        "propagation": {},
-        "sat": {
-          "conflicts": 0,
-          "decisions": 0,
-          "propagations": 1,
-          "restarts": 0
-        },
-        "seconds": 0.9047389168990776,
-        "variables": 1,
-        "workers": 1
+      "peak_rss_bytes": 132022272,
+      "progress": null,
+      "reason": "INDEPENDENT_PHYSICAL_PULL_DECODER_AND_ARRAY_REPLAY",
+      "seconds": 21.39903629105538,
+      "status": "SAT",
+      "tag": "growth_wf1261_FI"
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 55526,
+        "path": "generated/cp1288/inputs/growth_wd1259_EN.json",
+        "sha256": "285c90fe1a4aba6189452152916e2bbcab06b6c5ddda9b3ab51c6041a559f844"
       },
-      "reason": "DISTINCT_CARD_ORIGINS",
-      "seconds": 1.3887232498964295,
-      "status": "UNSAT",
-      "tag": "curve_shuffle_32"
+      "output": {
+        "bytes": 121,
+        "path": "generated/cp1288/outputs/growth_wd1259_EN.json",
+        "sha256": "59f44eb77386eef9f8063af6e2535da6fcafc9c5191c499e5d6e320a8262787c"
+      },
+      "peak_rss_bytes": 4305420288,
+      "progress": null,
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 427.71030116593465,
+      "status": "CAPPED",
+      "tag": "growth_wd1259_EN"
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 55551,
+        "path": "generated/cp1288/inputs/growth_wf1261_EN.json",
+        "sha256": "7fc2b1631b5fd50af8ec15c59404d37adfa56c16ecd7c21550d1abdcd3b6a9b9"
+      },
+      "output": {
+        "bytes": 4335563,
+        "path": "generated/cp1288/outputs/growth_wf1261_EN.json",
+        "sha256": "d992d2116611278007545ed115008558f83285a75ad6cbd7520bc8ecf5bfe328"
+      },
+      "peak_rss_bytes": 2767618048,
+      "progress": null,
+      "reason": "INCLUSIVE_TIME_CAP_WITH_OUTPUT_RESERVE",
+      "seconds": 592.9844122919021,
+      "status": "CAPPED",
+      "tag": "growth_wf1261_EN"
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 55548,
+        "path": "generated/cp1288/inputs/growth_wd1259_FI.json",
+        "sha256": "1e75abb6580ad48c5d73eaca3239440d8e672e098300b060644641606035842f"
+      },
+      "output": {
+        "bytes": 120,
+        "path": "generated/cp1288/outputs/growth_wd1259_FI.json",
+        "sha256": "14c93c6e3df5583714542c80bd0839f08f1e107dfd6fb617694284696fa3e90d"
+      },
+      "peak_rss_bytes": 4301537280,
+      "progress": null,
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 274.2454023750033,
+      "status": "CAPPED",
+      "tag": "growth_wd1259_FI"
     }
   ],
-  "utc": "2026-11-10T23:47:20.073007+00:00"
+  "utc": "2026-11-10T23:59:53.784357+00:00"
 }
