@@ -69,7 +69,7 @@ def build(round_number=0,change='single_card'):
 ''' +s[pos:]
   s=s.replace('s.val[cl]=z;for(int fi:contexts[cl])','s.val[cl]=z;s.noise+=perturb(cl,z);for(int fi:contexts[cl])').replace('s.rank=s.score+(variant==0?','s.rank=s.score+s.noise+(variant==0?').replace('restart<3&&!stopped','restart<100&&!stopped').replace('++restarts;restart_end=','++restarts;perturb_restart=restart;restart_end=').replace('int width=widths[restart];','int width=widths[min(restart,2)];').replace('s.rank>solution.rank','s.score>solution.score')
  elif change.startswith('jitter:'):
-  value=change.split(':')[1];old=re.search(r'return [0-9.]+\*\(-log\(-log\(u\)\)',s)[0];s=s.replace(old,'return '+value+'*(-log(-log(u))')
+  value=change.split(':')[1];old=re.search(r'return [0-9.]+\*\(-log',s)[0];s=s.replace(old,'return '+value+'*(-log')
  elif change=='source_parity':pass
  elif change!='single_card':raise ValueError(change)
  source=ROOT/'scripts'/f'ot1240_solver_single{round_number}.cpp';source.write_text(s);binary=G/f'solver_single{round_number}';subprocess.run(['clang++','-O3','-std=c++17',str(source),'-o',str(binary)],check=True,env=os.environ.copy());dump(f'TAIL_CHANGE{round_number}_1240',dict(utc=utc(),round=round_number,change=change,source=pin(source),binary=pin(binary),base=pin(ROOT/'scripts'/('ot1240_solver.cpp'if round_number==0 else f'ot1240_solver_single{round_number-1}.cpp')),note='Each later round freezes exactly one search change and uses new plants; no graded packet rerun or source-prior retuning.'))
