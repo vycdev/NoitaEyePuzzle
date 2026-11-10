@@ -28,6 +28,16 @@ def main():
    tag=f'control_k{k}_{lang}';ip=G/'inputs'/(tag+'.json')
    if not ip.exists():continue
    p,a=plant(lang,1260000003000+k*10+i,k,600);write(G/'replay'/(tag+'.json'),p);assert pin(G/'replay'/(tag+'.json'))['sha256']==pin(ip)['sha256'];rows.append(tag)
+ p0,ans=plant('EN',1260000001000,0,30,'K');bad=[z[:] for z in p0['ciphertext']];bad[0][0]=next(x for x in range(83) if x not in (bad[0][0],bad[0][1]));post=[];rs=model.banks(83,27)
+ for text in ans['plaintext']:
+  deck=[ans['q'].index(v) for v in range(83)];rr=[]
+  for x in text:
+   deck=deck[1:]+deck[:1]
+   for u,v in model.canonical_tape(ans['T'][x]):deck[u],deck[v]=deck[v],deck[u]
+   rr.append(deck[rs[x]])
+  post.append(rr)
+ for tag,ct in [('reset_fault',bad),('timing_fault',post)]:
+  write(G/'replay'/(tag+'.json'),dict(p0,ciphertext=ct));assert pin(G/'replay'/(tag+'.json'))['sha256']==pin(G/'inputs'/(tag+'.json'))['sha256'];rows.append(tag)
  for i,(n,a) in enumerate(((6,2),(7,2),(8,2),(6,3))):
   rng=random.Random(1260000002000+i);key=model.uniform_key(1260000002100+i,n,a);text=[[rng.randrange(a) for _ in range(21+i)],[rng.randrange(a) for _ in range(25+i)]];p=dict(n=n,a=a,crib=text,ciphertext=model.physical(text,key['T'],key['q'],n,a),fixed_actions={'0':key['T'][0]},cap=90,copies=[],soft_seconds=20,soft_iterations=240,fold_words=True);tag='tiny'+str(i);write(G/'replay'/(tag+'.json'),p);assert pin(G/'replay'/(tag+'.json'))['sha256']==pin(G/'inputs'/(tag+'.json'))['sha256'];rows.append(tag)
  ip=G/'inputs'/'supplied_names_k26.json'
