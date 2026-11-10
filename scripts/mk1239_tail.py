@@ -21,8 +21,11 @@ def tail_scan(d,ct,label):
                     if dt.datetime.now(dt.timezone.utc)>=STOP:status='TIME_LIMIT';break
         finally:
             if p.poll() is None:p.terminate();p.wait()
-    if status=='COMPLETE':assert p.returncode==0
-    meta=dict(label=label,first=0,count=d['count'],seconds=time.monotonic()-start,status=status,output=pin(out),input=pin(inp),stderr=out.with_suffix('.stderr').read_text());event('SCANS1239',meta);return meta
+    elapsed=time.monotonic()-start
+    if status=='COMPLETE':
+        assert p.returncode==0
+        if elapsed>d['cap_seconds']:status='UNPOWERED_BY_COST'
+    meta=dict(label=label,first=0,count=d['count'],seconds=elapsed,status=status,output=pin(out),input=pin(inp),stderr=out.with_suffix('.stderr').read_text());event('SCANS1239',meta);return meta
 def batch(d,jobs):
     # Two numerical children total; controller threads only wait and record I/O.
     with ThreadPoolExecutor(max_workers=2) as pool:
