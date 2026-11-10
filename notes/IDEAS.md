@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1254 -->
+## Daily summary — November 10, 2026, step 1254
+
+We are testing whether approximate card positions can guide the exact practice-puzzle solver.
+The method shares information from every observation before making tentative move choices.
+We reserved two English and two Finnish works and preserved the earlier solver and test rules.
+If the approximation does not beat its shuffled-text control, we will test which supplied move helps the older solver most.
+No real Eye text will be read or fitted during this synthetic experiment.
+<!-- END_DAILY_STEP1254 -->
+
 <!-- BEGIN_DAILY_STEP1249 -->
 ## Daily summary — November 10, 2026, step 1249
 

@@ -1,0 +1,31 @@
+{
+  "differences": {
+    "1234": "No partial deck-domain or endpoint branching: dense real-valued soft assignment messages and shared expected counts.",
+    "1245": "Retains exact folded SAT as a backend only; new global relaxation and assumption/core guidance.",
+    "1249": "Uses chronological soft marginals, not exact persistent arrays.",
+    "1250": "No common-base synchronization; each unknown letter has its own soft table.",
+    "1253": "No shared-base hit-discovery solver and no concurrent scientific inputs."
+  },
+  "forbidden_writes": [
+    "generated/sf1253",
+    "results/swapfind_1253*",
+    "generated/cb1252",
+    "results/commute_backbone_1252*"
+  ],
+  "method": "All-observation independent-card forward/backward smoothing with doubly stochastic shared move tables, Sinkhorn evidence projection, expected transition counts, damping and temperature; confidence-row decimation as retractable assumptions in unchanged1245 folded SAT; cores remove low-confidence assumptions and exclude that row choice from subsequent soft updates. Every proposal requires original legal-key independent replay.",
+  "no_plants": true,
+  "owned": [
+    "scripts/rx1254*",
+    "generated/rx1254",
+    "results/tcrelax_1254_20261110",
+    "notes/TCRELAX_20261110.md",
+    "notes/IDEAS.md",
+    "notes/pending",
+    "data/research-map.json",
+    "research-map.html"
+  ],
+  "prior": "Identity-heavy T prior (expected four moved rows/83); this is a surrogate, not an exact posterior or exact Baum-Welch likelihood.",
+  "signal_rule": "Execute requested k16 top1>=3x shuffled-text control; report also moved-only and identity baselines because raw queried-row accuracy is dominated by ~95% identity rows and a control above1/3 makes the3x criterion unattainable.",
+  "stages": "Stage1 exact controls first; Stage2 k8/k16 two bilingual plants and paired shuffled-text controls at300s; if ratio fails, fresh paired k16 space-versus-next-order-move supplied ablation2plants/arm at300s and close. Else ladder16/20/26 at600s then frozen4+2cohorts; T only after powered26.",
+  "utc": "2026-11-10T12:26:45.482959+00:00"
+}
