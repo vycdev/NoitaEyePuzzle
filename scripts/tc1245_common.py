@@ -2,7 +2,7 @@
 import os,sys
 sys.dont_write_bytecode=True
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(os.environ.get('TC1245_ROOT',str(Path(__file__).resolve().parents[1])))
 G=ROOT/'generated/tc1245'; R=ROOT/'results/tcact_1245_20261110'
 for p in (G,R,*[G/x for x in ('tmp','cache','books','inputs','answers','outputs')]):p.mkdir(parents=True,exist_ok=True)
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE'):os.environ[k]='1'
@@ -27,7 +27,9 @@ def defs(path,names,ns):
 def checkpoint(label,ledger=False):
  clock('checkpoint_'+label)
  paths=['.gitignore','scripts/tc1245_*','results/tcact_1245_20261110','notes/TCACT_20261110.md']
- if ledger:paths+=['notes/IDEAS.md','notes/pending','data/research-map.json','research-map.html']
+ if ledger:
+  paths+=['notes/IDEAS.md','data/research-map.json','research-map.html']
+  if (ROOT/'notes/pending').exists() or subprocess.check_output(['git','ls-files','notes/pending'],text=True).strip():paths.append('notes/pending')
  subprocess.run(['git','add','-A','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
  subprocess.run(['git','-c','pack.threads=1','commit','-m','TCACT1245: '+label],check=True)

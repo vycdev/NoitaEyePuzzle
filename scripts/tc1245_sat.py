@@ -1,0 +1,176 @@
+"""Action-matrix SAT and lazily channelled exact permutation-word products.
+
+Every action is a global one-hot bijection. Support0/3/4 plus reciprocity at
+support4 is exactly identity / 3-cycle / two swaps. No swap endpoints appear.
+Word-function rows channel all possible output values at once. The comparison
+arm uses only exact scalar route explanation clauses on the same action domain.
+"""
+from tc1245_model import *
+from pysat.solvers import Solver
+from pysat.formula import IDPool
+from pysat.card import CardEnc,EncType
+from threading import Timer
+import resource
+class Cap(Exception):pass
+class MatrixWords:
+ def __init__(self,p,output):
+  self.p=p;self.output=Path(output);self.start=float(os.environ.get('TC1245_CASE_STARTED_MONO',time.monotonic()));self.cap=p['cap'];self.n=p.get('n',83);self.a=p.get('a',27);self.rs=banks(self.n,self.a);self.ids=IDPool();self.s=Solver(name=p.get('sat_solver','cadical195'));self.true=self.ids.id();self.s.add_clause([self.true]);self.nc=1;self.last=0;self.rounds=0;self.cuts=0;self.expansions=0;self.products=0;self.keys=[];self.complete=False;self.gates=[];self.terms=[];self.term_keys={};self.consts={};self.active_obs=set();self.nodes={};self.action=[];self.q=[];self.x=[];self.cells=[];self.progress_data={};self.timer=None
+ def elapsed(self):return time.monotonic()-self.start
+ def checktime(self):
+  if self.elapsed()-self.last>3:self.progress('working')
+  if self.elapsed()>=self.cap:raise Cap('TIME_LIMIT')
+  if resource.getrusage(resource.RUSAGE_SELF).ru_maxrss>4*1024**3:raise Cap('OWN_RSS_4_GIB')
+ def progress(self,phase):
+  self.progress_data=dict(phase=phase,seconds=self.elapsed(),rounds=self.rounds,clauses=self.nc,variables=self.ids.top,word_equations=self.products,function_gates=len(self.gates),function_rows=self.expansions,path_conflict_clauses=self.cuts,solver=self.s.accum_stats(),peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,workers=1)
+  write(str(self.output)+'.progress.json',self.progress_data);self.last=self.elapsed()
+ def clause(self,*lits):
+  if self.true in lits:return
+  ls=list(dict.fromkeys(l for l in lits if l!=-self.true));self.s.add_clause(ls);self.nc+=1
+ def onehot(self,count):
+  v=[self.ids.id() for _ in range(count)];c=CardEnc.equals(v,bound=1,vpool=self.ids,encoding=EncType.seqcounter);self.s.append_formula(c.clauses);self.nc+=len(c.clauses);return v
+ def constant(self,k,count=None):return [self.true if j==k else -self.true for j in range(count or self.n)]
+ def bijection(self,fixed=None):
+  if fixed is not None:return [self.constant(k) for k in fixed]
+  rows=[self.onehot(self.n) for _ in range(self.n)]
+  for col in zip(*rows):
+   c=CardEnc.atmost(list(col),bound=1,vpool=self.ids,encoding=EncType.seqcounter);self.s.append_formula(c.clauses);self.nc+=len(c.clauses)
+  return rows
+ def count_support(self,M):
+  # Exact finite automaton for moved-card count, including reverse information
+  # through one-hot states; its final state is used in the parity clauses.
+  prev=self.constant(0,5)
+  for i in range(self.n):
+   nex=self.onehot(5);moved=-M[i][i]
+   for k in range(5):
+    self.clause(-prev[k],moved,nex[k])
+    if k<4:self.clause(-prev[k],-moved,nex[k+1])
+    else:self.clause(-prev[k],-moved)
+   prev=nex
+  self.clause(-prev[1]);self.clause(-prev[2]);four=prev[4]
+  for i in range(self.n):
+   for j in range(i):
+    self.clause(-four,-M[i][j],M[j][i]);self.clause(-four,-M[j][i],M[i][j])
+ def setup(self):
+  n=self.n;a=self.a;p=self.p;ct=p['ciphertext'];self.ct=ct;fk=p.get('fixed_key',{});ft=fk.get('T',p.get('fixed_T'));fq=fk.get('q',p.get('fixed_q'));self.fixed_T=ft
+  if any(x==y for row in ct for x,y in zip(row,row[1:])):return False
+  if ft is not None and not legal(ft,n,a,2):return False
+  if fq is not None and sorted(fq)!=list(range(n)):return False
+  for letter in range(a):
+   self.checktime();M=self.bijection(ft[letter] if ft is not None else list(range(n)) if letter==0 else None);self.action.append(M)
+   if ft is None and letter:self.count_support(M)
+   for r in self.rs:self.clause(-M[r][(self.rs[letter]-1)%n])
+  self.q=self.bijection(fq)
+  extra=[((b,t+i),(c,u+i)) for b,t,c,u,l in p.get('copies',[]) for i in range(l)];histories={}
+  for b,row in enumerate(ct):
+   for t in range(len(row)):
+    h=tuple(row[:t+1])
+    if h in histories:extra.append((histories[h],(b,t)))
+    else:histories[h]=(b,t)
+  groups=union_source([],lengths=list(map(len,ct)),extra=extra);roots={c:i for i,g in enumerate(groups) for c in g};known={}
+  for b,row in enumerate(p.get('crib',[])):
+   for t,v in enumerate(row):
+    if v is not None:
+     k=roots[b,t]
+     if k in known and known[k]!=v:return False
+     known[k]=v
+  self.known=known
+  for i in range(len(groups)):self.x.append(self.constant(known[i],a) if i in known else self.onehot(a))
+  self.cells=[[roots[b,t] for t in range(len(row))] for b,row in enumerate(ct)]
+  # Low-work deterministic phase choice; no source-language routing or answers.
+  phases=[M[i][i] for M in self.action for i in range(n) if M[i][i]!=self.true];self.s.set_phases(phases)
+  return True
+ def val(self,v,model):
+  for i,l in enumerate(v):
+   if (l>0 and l in model) or (l<0 and -l not in model):return i
+  raise AssertionError('ONEHOT_VALUE_MISSING')
+ def candidate(self,model):
+  T=[[self.val(row,model) for row in M] for M in self.action];q=[self.val(row,model) for row in self.q];xs=[self.val(row,model) for row in self.x];pt=[[xs[k] for k in row] for row in self.cells];return T,q,pt
+ def term(self,key,vec):
+  if key in self.term_keys:return self.term_keys[key]
+  i=len(self.terms);self.terms.append(vec);self.term_keys[key]=i;return i
+ def constterm(self,k):return self.term(('const',k),self.constant(k))
+ def letter(self,b,t):
+  k=self.cells[b][t];return ('c',self.known[k]) if k in self.known else ('x',k)
+ def lettervec(self,l):return self.constant(l[1],self.a) if l[0]=='c' else self.x[l[1]]
+ def readerterm(self,l):
+  if l[0]=='c':return self.constterm(self.rs[l[1]])
+  vec=[-self.true]*self.n
+  for a,r in enumerate(self.rs):vec[r]=self.x[l[1]][a]
+  return self.term(('reader',l),vec)
+ def shift(self,v):return [v[(i-1)%self.n] for i in range(self.n)]
+ def function(self,l,x):
+  key=('f',l,x)
+  if key in self.term_keys:return self.term_keys[key]
+  xv=self.terms[x]
+  if l==('c',0):return self.term(key,self.shift(xv))
+  if l[0]=='c' and self.fixed_T is not None:
+   out=[None]*self.n
+   for p,v in enumerate(self.fixed_T[l[1]]):out[(v+1)%self.n]=xv[p]
+   return self.term(key,out)
+  if l[0]=='c' and self.true in xv:return self.term(key,self.shift(self.action[l[1]][xv.index(self.true)]))
+  y=self.term(key,self.onehot(self.n));self.gates.append(dict(letter=l,x=x,y=y,rows=set()));return y
+ def equal(self,x,y):
+  for u,v in zip(x,y):self.clause(-u,v);self.clause(-v,u)
+ def product(self,b,t):
+  if (b,t) in self.active_obs:return
+  self.active_obs.add((b,t));self.products+=1;x=self.readerterm(self.letter(b,t))
+  for u in range(t-1,-1,-1):self.checktime();x=self.function(self.letter(b,u),x)
+  self.equal(self.terms[x],self.q[self.ct[b][t]])
+ def expand(self,g,letter,site):
+  if (letter,site) in g['rows']:return False
+  g['rows'].add((letter,site));self.expansions+=1;guards=[-self.terms[g['x']][site],-self.lettervec(g['letter'])[letter]];yv=self.terms[g['y']]
+  for v,edge in enumerate(self.action[letter][site]):
+   self.clause(*guards,-edge,yv[(v+1)%self.n]);self.clause(*guards,-yv[(v+1)%self.n],edge)
+  return True
+ def gate_refine(self,model,T):
+  added=0;limit=self.p.get('rows_per_round',512)
+  for gi,g in enumerate(self.gates):
+   if gi%64==0:self.checktime()
+   l=self.val(self.lettervec(g['letter']),model);site=self.val(self.terms[g['x']],model);out=self.val(self.terms[g['y']],model)
+   if (T[l][site]+1)%self.n!=out:
+    assert self.expand(g,l,site),'REPEATED_INCONSISTENT_ROW';added+=1
+    if added>=limit:break
+  return added
+ def scalar_conflicts(self,T,q,pt):
+  bad=[]
+  for b,row in enumerate(self.ct):
+   for t,y in enumerate(row):
+    site=self.rs[pt[b][t]];edges=[];guards=[self.x[self.cells[b][t]][pt[b][t]]]
+    for u in range(t-1,-1,-1):
+     a=pt[b][u];v=T[a][site];edges.append(self.action[a][site][v]);guards.append(self.x[self.cells[b][u]][a]);site=(v+1)%self.n
+    if site!=q[y]:bad.append((t,b,y,edges,guards))
+   self.checktime()
+  return sorted(bad,key=lambda z:(z[0],z[1]))
+ def explain(self,c,q):
+  t,b,y,edges,guards=c;ls=set(-v for v in edges+guards+[self.q[y][q[y]]]);self.clause(*ls);self.cuts+=1
+ def run(self):
+  status='CAPPED';reason='TIME_LIMIT';timer=Timer(max(.01,self.cap-self.elapsed()),self.s.interrupt);timer.daemon=True;timer.start();self.timer=timer
+  try:
+   if not self.setup():status='UNSAT';reason='EXACT_INITIAL_CONTRADICTION';self.complete=True
+   else:
+    self.progress('setup_done')
+    while True:
+     self.checktime();ok=self.s.solve_limited(expect_interrupt=True);self.rounds+=1
+     if ok is None:raise Cap('SAT_TIME_LIMIT')
+     if not ok:
+      self.complete=True;status='SAT' if self.keys else 'UNSAT';reason='EXHAUSTED_EXACT_CNF';break
+     model={v for v in self.s.get_model() if v>0};T,q,pt=self.candidate(model);refined=0
+     if self.p.get('engine','matrix')!='explain':refined=self.gate_refine(model,T)
+     if refined:continue
+     bad=self.scalar_conflicts(T,q,pt)
+     if bad:
+      if self.p.get('engine','matrix')=='explain':
+       for c in bad[:self.p.get('cuts_per_round',64)]:self.explain(c,q)
+      else:
+       new=[c for c in bad if (c[1],c[0]) not in self.active_obs]
+       assert new,'SEMANTICALLY_EXACT_ACTIVE_PRODUCTS_CONTRADICT';
+       for c in new[:self.p.get('products_per_round',4)]:self.product(c[1],c[0])
+      continue
+     key=dict(T=T,q=q,plaintext=pt);verify(self.p,key);self.checktime();self.keys.append(key);status='SAT';reason='INDEPENDENT_PHYSICAL_AND_PULL_REPLAY'
+     if not self.p.get('enumerate_all'):break
+     lits=[-self.action[a][i][v] for a,row in enumerate(T) for i,v in enumerate(row)];lits += [-self.q[i][v] for i,v in enumerate(q)];lits += [-self.x[i][self.val(row,model)] for i,row in enumerate(self.x)];self.clause(*set(lits))
+  except Cap as e:reason=str(e)
+  finally:
+   timer.cancel();self.progress('finished');self.s.delete()
+  out=dict(utc=utc(),status=status,reason=reason,complete=self.complete,keys=self.keys,seconds=self.elapsed(),progress=self.progress_data);write(self.output,out);print(status,round(self.elapsed(),3),'rounds',self.rounds,'products',self.products,'rows',self.expansions,flush=True);return out
+if __name__=='__main__':MatrixWords(read(sys.argv[1]),sys.argv[2]).run()
