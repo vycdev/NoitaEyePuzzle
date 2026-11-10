@@ -1,0 +1,98 @@
+{
+  "T": "Only ifk26cohort passes: two fulltext/nameunknown exact1245T calls,then twoL100if time; all26movesunknown; no soft pass without names or fulltext.",
+  "before_stage2_plants": true,
+  "budget": {
+    "closeout_reserve": 900,
+    "inclusive_call": 600,
+    "threads": 1,
+    "workers": 1
+  },
+  "code": [
+    {
+      "bytes": 5146,
+      "path": "scripts/rd1256_common.py",
+      "sha256": "0a393acb63133540cda3f35673d3420312c72b9d257fd765b04683f996a55ba9"
+    },
+    {
+      "bytes": 1294,
+      "path": "scripts/rd1256_puzzle.py",
+      "sha256": "2033220f1dde89b7ffdddf7b750a81bd473a8ec4326793ad488876d6ab70565c"
+    },
+    {
+      "bytes": 338,
+      "path": "scripts/rd1256_soft.py",
+      "sha256": "2fb25449fd8a08395400f73313e143dbcdf72cf2246b68b33cef6995b9e54211"
+    },
+    {
+      "bytes": 8241,
+      "path": "scripts/rd1256_solver.py",
+      "sha256": "6eb49f59fb9f43a108521099386927e774dd83056fb60d384f68e5a89b866cc0"
+    },
+    {
+      "bytes": 10577,
+      "path": "scripts/rd1256_campaign.py",
+      "sha256": "3cd6576346aa22323f69ee68a4b5de410d0179f8f5c66ac13b37738bfb4647a7"
+    }
+  ],
+  "converter": {
+    "assumptions": 128,
+    "beam_width": 64,
+    "completion": "Strongest remaining row maxima pad partial evidence to8; include strongest targets; all scores sum logs across every row; restricted support heuristic only.",
+    "identity_assumptions": 0,
+    "max_pool_rows": 16,
+    "minimum_completion_pool": 8,
+    "real_offdiagonal_row_mass": 0.01,
+    "release": "Lowest confidence/margin row in current UNSAT core, no permanent row exclusions",
+    "top_r": 8
+  },
+  "family": "1249TC/K0, emit then cyclic advance then legal identity/3cycle/two swaps, T0=id, original reader exclusions",
+  "ladder": "k20,k26 two plants each,stop first0/2;highest2/2 fresh2EN2FI+2 matched1249nulls.>=3/4exact supplied texts and0legalnulls passes. CAPPED isUNKNOWN; no key found in a null is reported with status, not mathematical rejection.",
+  "no_eye": true,
+  "procedural_not_OS_blinding": true,
+  "seeds": {
+    "L100": 1256000009000,
+    "T": 1256000008000,
+    "cohort": 1256000007000,
+    "pilot16": 1256000004000,
+    "pilot20": 1256000005000,
+    "pilot26": 1256000006000,
+    "shuffle": 1256000004500
+  },
+  "soft": {
+    "identical_function_source": "scripts/rx1254_soft.py",
+    "iterations": 240,
+    "seconds": 120,
+    "seed": 1254
+  },
+  "stage2_success": "Both exact legal plant keys; moved-row top1>=.90 plants and<=.10 shuffled controls, measured on identical planted-path queried moved rows. 0/2 closes;1/2 permits k20only;2/2 with signal failure closes.",
+  "synthetic_only": true,
+  "unknown_order": [
+    4,
+    25,
+    19,
+    16,
+    14,
+    9,
+    13,
+    23,
+    8,
+    21,
+    18,
+    10,
+    26,
+    15,
+    7,
+    1,
+    11,
+    24,
+    3,
+    22,
+    2,
+    20,
+    12,
+    17,
+    5,
+    6
+  ],
+  "utc": "2026-11-10T13:37:23.925230+00:00"
+}
