@@ -1,0 +1,11 @@
+"""Record pilot eligibility before any job construction or submission."""
+from aj1241_common import *
+
+def main():
+ clock('stage2_eligibility');p=read(R/'PILOT1241.json');chosen=p['chosen'];status=subprocess.check_output(['/Users/vycdev/eyeloop/longjob_runner.sh','status'],text=True).strip()
+ if chosen['route']is not None:
+  dump('JOB_BUILD_REQUIRED1241',dict(utc=utc(),chosen=chosen,status=status,required='Build,test,freeze and submit the authorized one-worker gated job. Eligibility is not itself an owner-gate pass.'))
+  print('ELIGIBLE_BUILD_REQUIRED',chosen,flush=True);return
+ draft=dict(utc=utc(),name='actdec_scaling_job_1241',step=1241,submitted=False,acceptance='NOT_SUBMITTED_INELIGIBLE',workers=1,max_hours=44,chosen=chosen,per_call_budget=None,longjob_status=status,reason='The frozen scaling pilot supplies no eligible route. Stage2 submission is explicitly prohibited; this is a conditional skip, not an external implementation blocker.',phase_A='Four reserved held-back-book plants and two matched protected-shuffle nulls. Freeze solver,budget,source,model,seed,inputhashes,grader and success before generating plants. Hash-sealed answer input is read only by the grader. >=3/4 at>=98% plus exact legal alternative replay, full1027cell independent reencryption;0A27v3readable nulls.',phase_B='OnlyafterPhaseApasses. R:oneEyeRplusfourparents atsamesettings. OT12:frozenBANK1236_SP real/paireddecoy order, fourparents onfirstfourentries, complete pairs asremaininghours permit. EverySAT exact1027cellreplayandA27v3.',engineering='If later authorized by new direction: checkpoint<=30min, resume without repeating completedcalls, LONGJOB_WORKERS=1, hashguards, kill/resume and2minute toy run before request. Worstcase call count plus margins must fit<=44h. No job executable or REQUEST.json is claimed from this ineligible run.')
+ dump('REQUEST_DRAFT_1241',draft);dump('JOB_DISPOSITION1241',dict(utc=utc(),submitted=False,acceptance=draft['acceptance'],name=draft['name'],gate_calls=0,Eye_calls=0,heldback_plants_generated=0,elapsed=clock('stage2_complete')));checkpoint('stage2 no eligible route preserve unsubmitted gated-job draft');print('REQUEST_DRAFT_NOT_SUBMITTED',flush=True)
+if __name__=='__main__':main()

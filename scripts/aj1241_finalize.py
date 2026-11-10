@@ -11,7 +11,7 @@ def main():
  checked=[]
  for f in (ROOT/'scripts').glob('aj1241*.py'):ast.parse(f.read_text());checked.append(str(f.relative_to(ROOT)))
  frozen=read(R/'PILOT_FREEZE1241.json');guards=[]
- for x in frozen['code']:
+ for x in frozen['code']+[frozen[k]for k in('engine','controls','language','source')]:
   actual=pin(ROOT/x['path']);assert actual==x,('FROZEN_CODE_CHANGED',x['path']);guards.append(actual)
  rows=p['rows'];summary=[]
  for rung in ('R','OT12'):
@@ -20,21 +20,23 @@ def main():
  dump('SUMMARY1241',dict(utc=utc(),pilot=summary,chosen=p['chosen'],tail=[t['rows']for t in tails],Eye_calls=0,owner_gate_calls=0,readable_Eye=False,elapsed_seconds=elapsed,children=count,reaped=count,peak_workers=peak,active_children=0))
  source=read(R/'SOURCES1241.json');sl='\n'.join(f"- {b['role']} / {b['language']}: [{b['title']}]({b['url']}) (`{b['book']}`)."for b in source['books']);table=[]
  for r in rows:
-  first=r['first_wrong'];partial=f"{r.get('partial_latent_correct',0)}/{r.get('partial_assigned',0)}"
+  first=r['first_wrong']if r['status']=='SAT'else r.get('partial_first_wrong');partial=f"{r.get('partial_latent_correct',0)}/{r.get('partial_assigned',0)}"
   table.append(f"|{r['rung']}|{r['budget']}|{r['case']}|{r['correct']}|{partial}|{first}|{r['max_depth']}|{r['status']}|{r['peak_RSS_bytes']/2**20:.2f}|{int(r['owner_success'])}/{int(r['strict_Klein'])}|")
  tt=[]
  for i,t in enumerate(tails,1):
-  for r in t['rows']:tt.append(f"|{i}|{r['rung']}|{r['budget']}|{r['case']}|{r['correct']}|{r['max_depth']}|{r['status']}|{r['peak_RSS_bytes']/2**20:.2f}|")
+  for r in t['rows']:tt.append(f"|{i}|{r.get('engine')}|{r['rung']}|{r['budget']}|{r['case']}|{r['correct']}|{r['max_depth']}|{r['status']}|{r['peak_RSS_bytes']/2**20:.2f}|")
  unrun='\n'.join(f"- {r['case']} {r['rung']} {r['budget']} s: {r['status']}"for r in p['unrun'])or'None.'
  text=f'''# ACTJOB — step 1241, lane 3
 
-No readable Eye text appeared. No Eye input was read, hashed or fitted by this executor. The frozen scaling pilot chose `{p['chosen']['route']}`; failed or capped searches remain UNKNOWN for model exclusion.
+No readable Eye text appeared. No actual Eye ciphertext packet was opened, hashed or fitted by this executor; published S3 and opening-geometry metadata are fixed model priors. The frozen scaling pilot chose `{p['chosen']['route']}`; failed or capped searches remain UNKNOWN for model exclusion.
 
 ## Timing and scope
 
 Conservative UTC start **{START.isoformat()}**; hard four-hour measured-awake deadline **{END.isoformat()}**. The owner declares this Mac never sleeps, so all elapsed UTC is charged. Closeout snapshot: {elapsed/60:.2f} minutes. CLOCK1241 records stage and running-child checks; DISK1241 records launch and <=10-minute running-child disk checks. The launch floor is 6 GiB free and own ignored bulk cap is 2 GiB. All explicit task, compiler temporary, cache and bulk writes use owned repository paths. Maximum numerical workers: {peak}; all {count} children reaped. No helper remains.
 
 The initial `python` command was absent from the shell PATH, so all Python calls use `/Users/vycdev/eyeloop/venv/bin/python`. This required no installation. A first source fetch reused a failed candidate cache stem; it was fixed before any plant. Source-only qualification removed books with no natural paragraph opening-tree join, then removed sibling volumes crossing pilot/gate halves. Every earlier published source reservation remains consumed in INITIAL_RESERVATIONS1241 and SUPERSEDED_RESERVATIONS1241. Source freezes were replaced before any plant and the final PILOT_FREEZE1241 was pushed first. Initial filename-only `ls` of the explicitly named 1233 inputs/answers directories returned many filenames; no historical Eye or unrelated answer contents were opened. Subsequent known-packet reads were exact allowlisted paths.
+
+A control checkpoint raced with live clock appends and two rebase attempts failed. The next idle budget boundary committed/rebased/pushed the work. JOURNAL_PRESERVATION1241 preserves any exact clock entries retained only in the own failed autostash; the live journal was not rewritten, and the stash was not discarded. A single exact own-controller PID query was unavailable on this host; it returned no PID and no signal/pause was attempted. Tail controls briefly refreshed language-metadata timestamps while recomputing identical table bytes; the exact frozen metadata was restored and all table hashes matched. PROCEDURE1241 and LANGUAGE_METADATA_RESTORE1241 retain these corrections; no scientific input, budget or grade was changed.
 
 ## Pins, sources and engine controls
 
@@ -44,13 +46,15 @@ ACTDEC solver scripts are reconstructed from **b002da3ae**, S3 from **02816852c*
 
 All four Finnish sources are public Wikisource narratives; distinct chapters remain one book. Two English and two Finnish books supply pilot language tables; the separate four gate sources supply no training or pilot plants. Every planted 12-character tree branch comes verbatim from a real paragraph start in its own book, using blank-line/HTML-block boundaries rather than hard-wrapped lines. The remaining packet retains the disclosed 1238 engineered copy, palindrome and neutral-word construction. These are conditional source priors, not unedited natural prose or an assertion about the Eye language.
 
-The exact baseline and instrumented engine both pass **28/28 known-key packets (28,756 characters) and 4/4 faults**, across the 14 late designs. The r1 all-different filter also passes 200 six-card exhaustive checks. The frozen search uses pinned r1 propagation, 15/30/55-percent restarts and widths **512/2048/8192 at 300 s**, **2048/8192/32768 at 1200 s**, **8192/32768/131072 at 3600 s**. Clock polling occurs every state. Instrumentation records the deepest consistent partial assignment and macOS `getrusage` peak RSS. No new cipher/source constraint is supplied to the search. All frozen code guards still match at closeout.
+The exact baseline and instrumented engine both pass **28/28 known-key packets (28,756 characters) and 4/4 faults**, across the 14 late designs. The r1 all-different filter also passes 200 six-card exhaustive checks. The frozen search uses pinned r1 propagation, 15/30/55-percent restarts and widths **512/2048/8192 at 300 s**, **2048/8192/32768 at 1200 s**, **8192/32768/131072 at 3600 s**. Clock polling occurs every state. Instrumentation records the deepest consistent partial assignment and macOS `getrusage` peak RSS. No new cipher/source constraint is supplied to the search. All frozen code and metadata guards still match at closeout.
+
+The synthetic packet has nine reset rows of lengths 98,102,117,101,136,123,118,119,113, totaling 1,027 characters. The plaintext alphabet is `abcdefghijklmnopqrstuvwxyz ` (27 symbols). Every row starts with the same unknown 83-card naming; each latent letter emits the card at its declared site, then applies its fixed involution. The pinned S3 letter classes and full prefix-product bridge at body5/54 and body7/58 are enforced. Surface text uses the pinned ENDING1 map after position49, with no deck reset there; independent replay first inverts that map and then uses full permutation products. This is exactly the synthetic 1238 law, not a new Eye parser or framing choice.
 
 ## Scaling pilot
 
 Outputs are sealed and pushed before the evaluator reads answers for each completed budget group. Solver input contains only ciphertext, model, development language table and the optional 12-letter whole-opening tree; keys/remaining plaintext stay in the evaluator directory. This is audited serialization and procedural sealing, not OS isolation.
 
-`Correct` counts characters in a complete valid returned plaintext; an incomplete search has zero complete recovered characters. `Partial` is a separate latent-assignment diagnostic and never counts as a physical decode. First wrong is a zero-based body/position for a complete candidate; partial first wrong is retained in the JSON. Depth is total chronological frontier advances over 1,027 cells. A legal returned key plus independent full re-encryption certifies any differences for the owner's >=98% rule; the stricter single global x/y/z permutation is counted beside it.
+`Correct` counts characters in a complete valid returned plaintext; an incomplete search has zero complete recovered characters. `Partial` is a separate latent-assignment diagnostic and never counts as a physical decode. First wrong is a zero-based body/position in the complete surface text, or in assigned latent letters for an incomplete run. Both fields are separately retained in JSON. Depth is total chronological frontier advances over 1,027 cells. A legal returned key plus independent full re-encryption certifies any differences for the owner's >=98% rule; the stricter single global x/y/z permutation is counted beside it.
 
 |Rung|Cap s|Case|Correct /1027|Partial correct/assigned|First wrong|Depth|Status|Peak MiB|Owner/strict|
 |---|---:|---|---:|---|---|---:|---|---:|---:|
@@ -66,10 +70,10 @@ Frozen eligibility: R needs at least one of two owner-qualified plants at <=3600
 
 REQUEST_DRAFT_1241 is unsubmitted if no pilot route qualifies. That conditional draft plans a one-worker job capped at 44 hours: Phase A four independent held-back plants plus two matched nulls at the frozen chosen budget (possibly doubled only if the total bound fits); Phase B only after >=3/4 owner successes and no readable null, with one R Eye call plus four parents or the frozen OT12 BANK1236_SP paired menu and first-four-entry parents. Every SAT requires independent 1,027-cell replay and unchanged A27 v3. No request file, job acceptance, gate or Eye call is claimed when pilot eligibility fails. Job construction/dry-run/resume tests are conditional on pilot eligibility; missing eligibility is the task's explicit submission prohibition.
 
-Tail rounds use fresh seeds and the second development book per language, under their own pushed freezes, at the largest budget fitting the tail cutoff. They never change a frozen job or provide owner-gate credit.
+Tail rounds use fresh seeds and the second development book per language, under their own pushed freezes, at the largest budget fitting the tail cutoff. The first pair uses the unchanged pilot engine to measure its largest affordable budget. Any later round uses one tail-only search change: full Regin filtering every 64 expanded states; singleton/Hall, frontier, copied-word and bridge propagation remain active, and complete leaves still require exact matching plus independent physical replay. The separate variant again passes 28 packets and four faults before its first fresh plant. These are fresh-source diagnostics, not a paired continuation of the original pilot. They never change a frozen job or provide owner-gate credit.
 
-|Round|Rung|Cap s|Case|Correct /1027|Depth|Status|Peak MiB|
-|---:|---|---:|---|---:|---:|---|---:|
+|Round|Engine|Rung|Cap s|Case|Correct /1027|Depth|Status|Peak MiB|
+|---:|---|---|---:|---|---:|---:|---|---:|
 {chr(10).join(tt)}
 
 The optional transport audit verifies four SAT claims, output hashes and A27 rejection flags in the allowed finished-job CHECKPOINT/RESULT metadata. Independent raw returned-packet replay is blocked: all four raw paths are outside the expressly allowed long-job `results/` tree, under `generated/cr1235/transport_jobrun/outputs`. No outside-allowlist packet was read or hashed; worker replay claims remain claims, not new independent checks.
@@ -78,10 +82,11 @@ The optional transport audit verifies four SAT claims, output hashes and A27 rej
 
 Owned paths are scripts/aj1241*, results/actjob_1241_20261110, generated/aj1241, this note and notes/pending/step1241_IDEAS_ROWS.md. No shared ledger, AGENTS, README, map, other pending file or shared script was edited, and no map build ran. No private fixture, Eye answer, ot1240 scientific path, mk1239, TC/K0, game, save, login, contact, external research post, global install, settings, power/event logs or unrelated-process intervention occurred. Git checkpoint/push is the requested repository delivery.
 
-Reproduction in a clean task directory: `aj1241_setup.py`, `aj1241_build.py`, `aj1241_runtime.py controls`, `aj1241_pilot.py freeze`, `aj1241_pilot.py main`, conditional job stage, `aj1241_tail.py`, `aj1241_transport_audit.py`, `aj1241_finalize.py`. Public source raw/body SHA256 and sizes, exact seeds, engine/table hashes and solver inputs/outputs are pinned. BULK_MANIFEST1241 names every ignored file with hash and size. Scientific outcomes and timings are machine dependent; frozen historical receipts are preserved. Python parsing, frozen-file guards, child accounting, whitespace and staged artifact budget are checked at closeout.
+Reproduction in a clean task directory: `aj1241_setup.py`, `aj1241_build.py`, `aj1241_runtime.py controls`, `aj1241_pilot.py freeze`, `aj1241_pilot.py main`, `aj1241_disposition.py`, conditional job stage, `aj1241_tailfast_build.py`, `aj1241_tailfast_runtime.py controls`, `aj1241_tail.py`, `aj1241_transport_audit.py`, `aj1241_finalize.py`. Public source raw/body SHA256 and sizes, exact seeds, engine/table hashes and solver inputs/outputs are pinned. BULK_MANIFEST1241 names every ignored file with hash and size. Scientific outcomes and timings are machine dependent; frozen historical receipts are preserved. Python parsing, frozen-file guards, child accounting, whitespace and staged artifact budget are checked at closeout.
 '''
  (ROOT/'notes/ACTJOB_20261110.md').write_text(text)
- nxt='Build a source-aware opening search that separates letter naming from whole-opening continuation, then test fresh plants before another job gate.'
+ nxt='Test naming-class-diverse beams on fresh OT12 plants at 3600 seconds before drafting another gated job.'
+ if tails and sum(r['owner_success']for t in tails for r in t['rows'])>=2:nxt='Freeze and gate the amortized-matching OT12 decoder on four fresh held-back plants and matched nulls at its successful budget.'
  pending=f'''# Step 1241 pending Tier 1 rows
 
 The decoder was rebuilt and checked on 28 known packets and four faults, then tested on fresh English and Finnish puzzle plants with larger beams and budgets. No readable Eye text appeared; the pilot route was {p['chosen']['route']}, and all fitted Eye calls remain gated.
