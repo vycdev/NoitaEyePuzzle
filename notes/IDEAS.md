@@ -28358,3 +28358,14 @@ NEXT: Collect the finished U job and census all certified optimal repairs to rep
 Tracked number: 2026-11-10 |1266| depth-layered exact joint names/moves |1249TC/K0| known letters1,027|600s inclusive,2workers.
 
 NEXT: Defer unobserved names and unused moves through exact completion, then retest fresh k8/k26 practice puzzles.
+
+
+<!-- FOLDED1266_LATE notes/pending/step1271_IDEAS_ROWS.md dfc326fa8ae7f82643012801ab94c5197227e3e8d4ee4bcf184f07bed9d5bd77 -->
+FIXEDPTS1271 finds16 nonzero fixed arrows in every one of940 S3 repairs, with raw fixed-per-run0.470588–0.484848 and all16 retained by trim1/2; all6216 U optima give0.202186–0.220994 with37–40 arrows. The4136-packet fresh-prose pilot fails with W8 EN0/10 and FI0/10 at raw p<.0017, so the main stops, no law is rejected, lanes1–2 receive no ceiling, and no readable Eye text or decoder/key fit appears.
+
+| Tier | Step | Idea / decode attempt served | Result | Control and limit | Evidence |
+|---|---|---|---|---|---|
+|1|1271|Exact branch/boundary robustness of repaired-copy fixed arrows for lanes1–2|All940 S3 and6216 U optima; S3 raw0.470588/0.470588/0.484848, fixed16/16/16; trim1/2 both0.516129–0.571429, all16 arrows retained; selected leave-one-window-out0.454545–0.555556|Pinned1269/1267/1251; historical10plants1430maps exact;180 fast-oracle branch/trim comparisons plus10 synthetic plants;14 S3 arrows are fixed-background mask runs, candidate copies not authenticated|notes/FIXEDPTS_20261110.md; results/fixedpts_1271_20261110/BRANCHES.json; SELECTED.json; CARRIERS.csv|
+|1|1271|One-sided fixed-point test of C0nd/W16/W12, serving the leading-family width ceiling|UNPOWERED: W8 heldout EN0/10,FI0/10, required6/10 each; main0, Eye p/corrected p N/A; no ceiling; fixed-point lean only|2048 C0nd references per language plus10 W8/10 L1249 each:4136 packets, two fresh alias-checked works/language; exact1269 source/edit and1262 key priors; upper plus-one, Bonferroni6, corrected<.01 both languages; L1249 EN0/FI5 descriptive, no rule change|results/fixedpts_1271_20261110/PROTOCOL.json; PILOT.json; MAIN.json; REPLAY.json|
+
+NEXT: Build and validate a fixed-point test conditioned on background ciphertext masks, with runs matched by move product length, on fresh synthetic plants.
