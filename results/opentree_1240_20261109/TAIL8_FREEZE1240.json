@@ -5,6 +5,17 @@
     "sha256": "d7433317dc6b29e8bb96a68626bc73cd08c49080187f74e2deb24102d152375a"
   },
   "Eye": "No Eye fit before GATEPASS; only prospective frozenBANK1236_SPpaireddecoys+4parents menu afterward.",
+  "actual_authorization": false,
+  "bank_precheck": {
+    "bytes": 1669,
+    "path": "results/opentree_1240_20261109/BANK_PARITY_PRECHECK1240.json",
+    "sha256": "b528922767de11eb69f3a13a2c81984a52659a7b4d5aa52e9df71ab342511d00"
+  },
+  "bank_sampler": {
+    "bytes": 5351,
+    "path": "scripts/ot1240_bank_parity.py",
+    "sha256": "9e50addba2874da3b8801b3f0bb02d77fd9408a5f8ba291a4c302251d828e6db"
+  },
   "binary": {
     "bytes": 78192,
     "path": "generated/ot1240/solver_single8",
@@ -34,6 +45,7 @@
       "sha256": "3aad5262daa3cd1b988ff48f41fc358e943761e4e6d60ebcafc68d4894729f35"
     }
   ],
+  "full_BANK_eligibility": true,
   "language": {
     "bytes": 811,
     "path": "results/opentree_1240_20261109/LANGUAGE1240.json",
@@ -52,6 +64,7 @@
   ],
   "model": "LATE_S3_KLEIN0_ENDING1_single_matching_card",
   "name": "TAIL8",
+  "note": "Synthetic tail development only. Complete bank screens first enter round5 as the sole source-framing change. Later rounds keep the same sampler. No fresh actual gate or Eye fit is authorized by a tail development result.",
   "nulls": 2,
   "opening": "12natural paragraph characters perbody joined within each own book by corrected1236five-branch rule, no engineering opening. Unknown suffix follows disclosed1238editedcopy/neutralword prior. OT9 truncates same natural opening.",
   "reference": {
@@ -65,6 +78,11 @@
     "20",
     "0"
   ],
+  "sampler": {
+    "bytes": 1195,
+    "path": "scripts/ot1240_tail_bank.py",
+    "sha256": "cd951b98f6186d733165f5d553a41d02b667d76c4d3fe10368cec8f5a74d05a1"
+  },
   "seed": 1240003800000,
   "single": true,
   "solver_answers": "Only ciphertext/model/knownprefix in solver working directory; full answers evaluator separate. This is serialization audit, not OS isolation. Caps/pruned failures UNKNOWN.",
