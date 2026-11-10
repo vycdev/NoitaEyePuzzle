@@ -1,0 +1,169 @@
+{
+  "elapsed_seconds": 1081.351477,
+  "en": {
+    "reason": "Stage1 FI did not pass within the900-second completion cap; required conditional prerequisite is closed.",
+    "status": "NOT_RUN"
+  },
+  "fi": {
+    "alternative_grades": [],
+    "call": {
+      "input": {
+        "bytes": 112638,
+        "path": "generated/tf1281/inputs/dev_FI_completion.json",
+        "sha256": "b40b1051f23285555070eb407daabe25221de42c90cb5df85b1b8d2531e027fa"
+      },
+      "log": {
+        "bytes": 7,
+        "path": "generated/tf1281/outputs/dev_FI_completion.log",
+        "sha256": "9493eda169fd93141077f06c946c1472ad3e22f5e9c2341743f5b0e9943e3ea7"
+      },
+      "outer_reason": null,
+      "output": {
+        "bytes": 153878,
+        "path": "generated/tf1281/outputs/dev_FI_completion.json",
+        "sha256": "b11230e695d97dfff5ae5095c8fa8b0c3a3462f363091b430fa4d402baece55d"
+      },
+      "returncode": 0,
+      "seconds": 885.2786154159112,
+      "status": "CAPPED",
+      "tag": "dev_FI_completion"
+    },
+    "distinct_suffix_texts": 0,
+    "enumeration_exhausted": false,
+    "kept_rows": 1522,
+    "passes": false,
+    "progress": {
+      "clauses": 1316491,
+      "default_transition_clauses": 0,
+      "fold": null,
+      "function_gates": 0,
+      "function_rows": 0,
+      "group_permutations": 0,
+      "path_conflict_clauses": 0,
+      "peak_rss_bytes": 714964992,
+      "phase": "completion_finished",
+      "rounds": 196,
+      "seconds": 885.0788027909584,
+      "solver": {
+        "conflicts": 1725,
+        "decisions": 1127963,
+        "propagations": 60155632,
+        "restarts": 131
+      },
+      "variables": 564041,
+      "word_equations": 0,
+      "workers": 1
+    },
+    "reason": "TIME_LIMIT_WITH_OUTPUT_RESERVE",
+    "released_rows": 0,
+    "selected": [],
+    "solve_calls": 196,
+    "stats": {
+      "broken_tie": 27,
+      "decoded_cells": 176424,
+      "free_row_visits": 12452905,
+      "no_emission": 168,
+      "suffix_letter_branches": 207
+    },
+    "status": "CAPPED",
+    "utc": "2026-11-10T21:42:09.174730+00:00",
+    "witnessed_rows": 1522
+  },
+  "fresh_rungs": [
+    {
+      "fraction": 0.75,
+      "nulls_tested": 0,
+      "passes": null,
+      "plants_tested": 0,
+      "reason": "Stage1 FI did not pass within the900-second completion cap; required conditional prerequisite is closed.",
+      "status": "NOT_RUN"
+    },
+    {
+      "fraction": 0.5,
+      "nulls_tested": 0,
+      "passes": null,
+      "plants_tested": 0,
+      "reason": "Stage1 FI did not pass within the900-second completion cap; required conditional prerequisite is closed.",
+      "status": "NOT_RUN"
+    },
+    {
+      "fraction": 0.25,
+      "nulls_tested": 0,
+      "passes": null,
+      "plants_tested": 0,
+      "reason": "Stage1 FI did not pass within the900-second completion cap; required conditional prerequisite is closed.",
+      "status": "NOT_RUN"
+    }
+  ],
+  "gate_credit": 0,
+  "input_scope": {
+    "absent_letters": [
+      {
+        "letter": 2,
+        "name": "c"
+      },
+      {
+        "letter": 5,
+        "name": "f"
+      },
+      {
+        "letter": 6,
+        "name": "g"
+      },
+      {
+        "letter": 16,
+        "name": "q"
+      },
+      {
+        "letter": 22,
+        "name": "w"
+      },
+      {
+        "letter": 23,
+        "name": "x"
+      },
+      {
+        "letter": 25,
+        "name": "z"
+      }
+    ],
+    "distinct_known_letters": 20,
+    "free_rows": 719,
+    "free_rows_on_absent_letters": 581,
+    "known_characters": 766,
+    "scope": "Input/certified-prefix-only accounting; no planted answers read.",
+    "utc": "2026-11-10T21:34:51.149861+00:00",
+    "witnessed_rows": 1522
+  },
+  "next": "Test sparse-move inverse-path propagation on fresh 1249 plants with all plaintext supplied.",
+  "no_eye_read_hash_or_fit": true,
+  "partial_text_route_closed": true,
+  "readable": "Synthetic supplied-key/near-complete-key control texts only; no full FI suffix certificate or Eye text.",
+  "stage0_status": "PASS",
+  "start": "2026-11-10T21:24:12+00:00",
+  "status": "STOP_STAGE1_FI_FAILED",
+  "tracked": {
+    "budget": {
+      "completion": 900,
+      "prefix": 840
+    },
+    "characters": 1027,
+    "family": "1249 narrow identity/3-cycle/two swaps; names supplied; k=26",
+    "fresh_tested": 0,
+    "known_counts": [
+      73,
+      76,
+      87,
+      75,
+      102,
+      92,
+      88,
+      89,
+      84
+    ],
+    "known_total": 766,
+    "lowest_passing_known_letter_rung": null,
+    "solver": "TCFIX1281 assumption-row1245 + literal card provenance"
+  },
+  "utc": "2026-11-10T21:42:13.351466+00:00"
+}

@@ -1,0 +1,297 @@
+{
+  "call": {
+    "input": {
+      "bytes": 17,
+      "path": "generated/tf1281/inputs/stage0_controls.json",
+      "sha256": "8e4432386ca5badfb57b152209cd283dcd75db8510ca58bfff0df8c15b4b3057"
+    },
+    "log": {
+      "bytes": 5,
+      "path": "generated/tf1281/outputs/stage0_controls.log",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    "outer_reason": null,
+    "output": {
+      "bytes": 4863,
+      "path": "generated/tf1281/outputs/stage0_controls.json",
+      "sha256": "fd4afa3ef8c0d1ca7f12c67fbe309d12bc028f25b8f4c27160589a12bc284d87"
+    },
+    "returncode": 0,
+    "seconds": 11.12780154205393,
+    "status": "PASS",
+    "tag": "stage0_controls"
+  },
+  "result": {
+    "assumption_tiny_exhaustive_agreement": true,
+    "automatic_release_exact": true,
+    "automatic_released_rows": 2,
+    "baseline": {
+      "keys": [],
+      "roundtrip_characters": 10270,
+      "roundtrips": 10,
+      "status": "PASS",
+      "three_row_controls": [
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              14,
+              1
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              14,
+              4
+            ]
+          ],
+          "language": "EN",
+          "rounds": 3,
+          "seconds": 1.5535588329657912,
+          "seed": 1278000000000,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              19,
+              1
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              19,
+              4
+            ]
+          ],
+          "language": "FI",
+          "rounds": 3,
+          "seconds": 2.104446833021939,
+          "seed": 1278000000001,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "language": "EN",
+          "rounds": 4,
+          "seconds": 2.6648045419715345,
+          "seed": 1278000000002,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              18,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          "language": "FI",
+          "rounds": 3,
+          "seconds": 3.2153428330784664,
+          "seed": 1278000000003,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              26,
+              1
+            ],
+            [
+              26,
+              2
+            ],
+            [
+              26,
+              4
+            ]
+          ],
+          "language": "EN",
+          "rounds": 3,
+          "seconds": 3.898741416982375,
+          "seed": 1278000000004,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              14,
+              1
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              14,
+              4
+            ]
+          ],
+          "language": "FI",
+          "rounds": 3,
+          "seconds": 4.455881249974482,
+          "seed": 1278000000005,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              4
+            ]
+          ],
+          "language": "EN",
+          "rounds": 3,
+          "seconds": 4.999966916977428,
+          "seed": 1278000000006,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "language": "FI",
+          "rounds": 3,
+          "seconds": 5.518060125061311,
+          "seed": 1278000000007,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "language": "EN",
+          "rounds": 3,
+          "seconds": 6.057717708055861,
+          "seed": 1278000000008,
+          "status": "SAT"
+        },
+        {
+          "exact_text": true,
+          "freed": [
+            [
+              18,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          "language": "FI",
+          "rounds": 3,
+          "seconds": 6.580601583002135,
+          "seed": 1278000000009,
+          "status": "SAT"
+        }
+      ],
+      "three_row_exact": 10,
+      "tiny": {
+        "a": 2,
+        "all_row_classes_equal": true,
+        "compatible_keys": 1,
+        "distinct_texts": 1,
+        "enumeration_exhausted": true,
+        "exhaustive_sets_equal": true,
+        "legal_keys": 66,
+        "n": 6,
+        "prefix_compatible_keys": 66,
+        "row_proofs_checked": 12,
+        "solver_texts": 1
+      },
+      "wrong_fixed_row_status": "UNSAT",
+      "wrong_legal_move_status": "UNSAT"
+    },
+    "keys": [],
+    "releasing_only_wrong_row_exact": true,
+    "returned_core": [
+      {
+        "letter": 26,
+        "model_constant": false,
+        "row": 5,
+        "value": 6
+      },
+      {
+        "letter": 26,
+        "model_constant": false,
+        "row": 6,
+        "value": 6
+      }
+    ],
+    "status": "PASS",
+    "wrong_row_in_core": true,
+    "wrong_witness_row": [
+      26,
+      5,
+      6
+    ]
+  },
+  "utc": "2026-11-10T21:27:16.566129+00:00"
+}
