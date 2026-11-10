@@ -1,0 +1,203 @@
+{
+  "LM": {
+    "bytes": 1440,
+    "path": "results/tcladder_1283_20261110/LM.json",
+    "sha256": "605421f5607a735d344bf3e984528f41670a0cbe23f55a11e6dbb8bd5648d2d9"
+  },
+  "binary": {
+    "bytes": 96024,
+    "path": "generated/tq1283/search",
+    "sha256": "0f017fba370674faa5e1f0ef4f714bcb362daae64ad5a3902478cf22de076cd0"
+  },
+  "decoder": "Metropolis search over legal keys with physical glyph-location decoding. Reader misses are projected by the best LM next letter and penalized12 nats; supplied prefix hits gain20 and mismatches cost .3 times circular distance. Score is four-gram log probability plus these terms. Legal endpoint conjugation/resampling and name swaps; Hungarian conditional name proposal every2048. Temperature8 to .2 every100k proposals; 3 best-key restarts then1 fresh. Retain highest-LM complete legal candidate if any, else best penalized projection. No projection is a certificate.",
+  "fallback": "If both p29 ciphertext-only plants fail, same two dev plants with first floor(50%*length), then floor(75%*length) supplied per message; no card names. Stop climbing. Both fractions run, including if50% passes.",
+  "frozen_utc": "2026-11-10T21:54:24.761241+00:00",
+  "inclusive_case_seconds": 1200,
+  "initial_head": "aeb471ade2932f11dfe26310195ba98d62f34aba",
+  "internal_search_reserve_seconds": 3,
+  "known_prefix_proposal": "At 50/75% only: up to120s/480 iterations of pinned1266 soft names/move smoother on supplied prefix observations only, then exhaustive maximum-score legal endpoint rounding. Same physical search for remaining budget.",
+  "law": "L1249 uniform even endpoint defect <=2; identity letter0; +1 pull; all729 no-double; reset shared deck",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "letters": "abcdefghijklmnopqrstuvwxyz ",
+  "max_active_numerical_workers": 2,
+  "null_readability": {
+    "FI_limit": "Requested v4 selected zero usable rules and is ready:false. A27v3 on accent-folded FI is diagnostic only, not a validated FI readable-null criterion.",
+    "requested_v4_note": {
+      "bytes": 9542,
+      "path": "notes/FINNISH_READABILITY_V4_20261102.md",
+      "sha256": "d44151599ccb1a5cb1830548fd4ffdee85dac46cbff2bbdef3ada6ac0771f0c5"
+    },
+    "rule_source": {
+      "bytes": 4550,
+      "path": "scripts/m74g_1014_v3.py",
+      "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+    },
+    "status": "PINNED_EN_A27_V3",
+    "table": {
+      "bytes": 4251656,
+      "path": "generated/tq1283/lm27.npy",
+      "sha256": "80e170ca40f8420c3098cf767158461e2ac0fc6bc856ca96decd92b19a95f1db"
+    },
+    "training": [
+      {
+        "bytes": 135508,
+        "path": "generated/tq1283/books/TRAIN11.txt",
+        "sha256": "c7172a25460df6168670a3ac6c778482feb23546fabf24d05ba9d19dbb9256c8"
+      },
+      {
+        "bytes": 407719,
+        "path": "generated/tq1283/books/TRAIN84.txt",
+        "sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f"
+      }
+    ]
+  },
+  "null_rule": "EN unchanged A27v3, features independently recounted on the selected projected text too; any valid readable null is a failure. FI v4 ready:false means no formal bilingual readable-null/owner-gate pass can be claimed; report EN-rule FI diagnostic and physical validity explicitly.",
+  "p_ladder": [
+    29,
+    37,
+    47,
+    59,
+    71,
+    83
+  ],
+  "pins": [
+    {
+      "bytes": 3543,
+      "path": "scripts/tq1283_checks.py",
+      "sha256": "b73ff9199430b0bddcb2b93f096ca77de00dcb1fe710cda6d7107b66f4141eb9"
+    },
+    {
+      "bytes": 3490,
+      "path": "scripts/tq1283_child.py",
+      "sha256": "0772e5a52620b4b26df69af9e159e39689f35509f0cfe18b28f078b7ed5e2abf"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 1769,
+      "path": "scripts/tq1283_readability.py",
+      "sha256": "5950c05f8d6375bc1b2ef1de7085b1c332064321e5eebded74be11d1aaff8fdc"
+    },
+    {
+      "bytes": 13329,
+      "path": "scripts/tq1283_run.py",
+      "sha256": "c73a17b933804f326045ecdba355ca140680faa4e85614d08bb06ebf1e5e8f43"
+    },
+    {
+      "bytes": 11061,
+      "path": "scripts/tq1283_search.cpp",
+      "sha256": "8fd09d62e49d4934210e5d363d8876055b9b4b498285114e49ee756fe15b7925"
+    },
+    {
+      "bytes": 1261,
+      "path": "scripts/tq1283_soft.py",
+      "sha256": "4991cdde6f0623494633bbd0ac59534b757d8f6ca7eaccfa31124ae9ee2b4d80"
+    },
+    {
+      "bytes": 4952,
+      "path": "scripts/tq1283_sources.py",
+      "sha256": "67e668eb28f2d753f5044be0be58f9cf6daef2057d00af46c39527bd46ab9300"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 4550,
+      "path": "scripts/m74g_1014_v3.py",
+      "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+    },
+    {
+      "bytes": 2150,
+      "path": "scripts/fs1076_readability.py",
+      "sha256": "00d66307eba842b27849dad85e87804375ab30a263c45361f31f7f29c3dabaec"
+    },
+    {
+      "bytes": 6394,
+      "path": "scripts/rw1264_sources.py",
+      "sha256": "85980b15d2428596829e8a4372c53d0137104ff464dcfc46d7c5bb57d7396591"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 6191,
+      "path": "results/eyegeom_1279_20261110/RECIPE.md",
+      "sha256": "4639943da7be3a15c2531f91f667e14986d515fbe3a14d928309f399664f9b30"
+    }
+  ],
+  "prohibited": "No Eye file read/hash/fit, sealed1279 dev answers, private fixture, tf1281/tcfix1281 or af1282/affinerep1282 writes, game/account access, external post/contact, other-process intervention or settings change.",
+  "readers": "floor(p*a/27), except pinned83 uses3a",
+  "sealing": "Generate answers in ignored answers/; solver sees only input packet and public LM, with no answer file or source seed. Seal all batch outputs before opening any answer; procedural separation, not OS blinding.",
+  "source": "P independent narrative suffixes on the public opening tree, full S3-copy component projection, two different-letter edits; exact public1279 geometry",
+  "sources": {
+    "bytes": 14928,
+    "path": "results/tcladder_1283_20261110/SOURCES.json",
+    "sha256": "87212112776e0d049776955d556ba6ee84d5a3cb9fccdbd2908d212e755ccf4a"
+  },
+  "stage1": [
+    {
+      "book_index": 0,
+      "kind": "plant",
+      "language": "en",
+      "p": 29,
+      "seed": 1283000029000,
+      "tag": "p29_en"
+    },
+    {
+      "book_index": 1,
+      "kind": "plant",
+      "language": "fi",
+      "p": 29,
+      "seed": 1283000029001,
+      "tag": "p29_fi"
+    },
+    {
+      "book_index": 0,
+      "kind": "shuffled",
+      "language": "en",
+      "p": 29,
+      "seed": 1283000029010,
+      "tag": "p29_shuffle"
+    },
+    {
+      "book_index": 1,
+      "kind": "free",
+      "language": "fi",
+      "p": 29,
+      "seed": 1283000029011,
+      "tag": "p29_free"
+    }
+  ],
+  "stage2_seed_rule": "1283000000000+1000*p+i; i=0 EN,1 FI,10 shuffled; books0 EN/1 FI; null language alternates by ladder index",
+  "stage3_seed_rule": "1283010000000+100*p+i; i0,1 EN;2,3 FI;10 EN shuffled,11 FI free; plant book_index=i%2",
+  "start_utc": "2026-11-10T21:41:44+00:00",
+  "success": ">=1007/1027 correct; legal key independently re-encrypts all9 ciphertexts exactly; every residual character difference certified ciphertext-equivalent by the returned legal witness. A unique plaintext needs exact recovery. >=1/2 at each dev p to climb; four fresh at largest passing p, k/4; owner gate requires>=3/4 and matched readable-null success.",
+  "timeout": "CAPPED; UNKNOWN for family exclusion. Every launched numerical child has a shared inclusive deadline, is killed if needed, and reaped. Free disk>=6GiB before every solver child."
+}

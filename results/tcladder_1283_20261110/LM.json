@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "heldout": "PG:74896",
+      "heldout_bits_per_letter": 2.4136774432099037,
+      "heldout_letters": 398576,
+      "language": "en",
+      "native_table": {
+        "bytes": 4415040,
+        "path": "generated/tq1283/lm_en.bin",
+        "sha256": "e8e9e1eef435537caee50ce3abcf119b23ad629a98054e1a1a38769701089726"
+      },
+      "tables": {
+        "bytes": 4416014,
+        "path": "generated/tq1283/lm_en.npz",
+        "sha256": "616aadd53d7ce4b4c21701603cdab9f2a9a98e1b82be24ebef941875ab542558"
+      },
+      "training": [
+        "PG:74880",
+        "PG:74888"
+      ],
+      "training_letters": 347411
+    },
+    {
+      "heldout": "WS:fi:Lehmus",
+      "heldout_bits_per_letter": 2.696783536054278,
+      "heldout_letters": 13969,
+      "language": "fi",
+      "native_table": {
+        "bytes": 4415040,
+        "path": "generated/tq1283/lm_fi.bin",
+        "sha256": "be6f5f9a59117789fbe9203b9165a0eb9238db2116967793586e8995e2676547"
+      },
+      "tables": {
+        "bytes": 4416014,
+        "path": "generated/tq1283/lm_fi.npz",
+        "sha256": "5e7044e7f0a5be89907752d768326a59314ddf199da46faae26b4ba10309f48c"
+      },
+      "training": [
+        "WS:fi:Kana,_joka_hautoi_ankanpoikia",
+        "WS:fi:Kymmenniekka"
+      ],
+      "training_letters": 30537
+    }
+  ],
+  "order": 4,
+  "smoothing": "recursive interpolation, concentration 10; unigram alpha .1",
+  "training_plant_disjoint": true
+}
