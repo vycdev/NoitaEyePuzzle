@@ -12,7 +12,7 @@ def main():
   if late.exists():
    terminal=read(late);record.update(late=pin(late),terminal_status=terminal.get('status'),terminal_keys=len(terminal.get('keys',[])))
   monitor.append(record)
- dump('MONITOR1256',dict(utc=utc(),exceptions=monitor,policy='Terminal outputs discarded under the frozen supervisor remain uncredited; CAPPED isUNKNOWN. A memory-monitor exit race on one shuffled control retained complete soft tables and an uncreditedUNSAT terminal file. No solver setting changed.'))
+ dump('MONITOR1256',dict(utc=utc(),exceptions=monitor,policy='Terminal outputs discarded under the frozen supervisor remain uncredited; CAPPED isUNKNOWN. A failed memory read at terminal exit on one shuffled control retained complete soft tables and an uncreditedUNSAT terminal file; the cause is not established. No solver setting changed.'))
  from rd1256_puzzle import model
  for sp in sorted(R.glob('SEAL_*.json')):
   for r in read(sp)['rows']:
@@ -43,8 +43,8 @@ def main():
   answer=f"The frozen converter certifies {p16['certified']}/2 fresh k=16 supplied-text puzzles; the Stage 2 stop closes the ladder. No k20/k26 cohort or T pilot is eligible."
   nexttask='Build an exact completion of partially observed legal moves from all high-confidence moved rows, then retest fresh k=16 supplied-text puzzles.'
  elif kstar==26:
-  answer='The legal-move converter reaches all 26 unknown moves with a passing fresh cohort; the conditional lower-rung results are recorded below.'
-  nexttask='Develop fixed-name/full-text-free card-table messages for the first failing names-unknown or partial-text rung on fresh synthetic puzzles.'
+  answer=f"The legal-move converter passes the all26-unknown K cohort: {cohort['certified']}/4 exact plants and {cohort['null_legal']}/2 legal null keys. The conditional lower-rung results are below."
+  nexttask='Extend the global soft card-table pass to learn unknown card names from supplied text, then test fresh T-rung practice puzzles.'
  else:
   answer=f"The highest 2/2 pilot is k={campaign.get('highest_pilot_2of2')}; powered cohort k* is {kstar if kstar else 'not established'} for this converter."
   nexttask='Diagnose the first failing unknown-move level using moved-row and legal-completion ambiguity on fresh supplied-text puzzles.'
@@ -56,15 +56,17 @@ def main():
 {lead}
 
 {table}
+Cohort call times list four plants followed by two nulls; other rows list plants, except pilot16 which alternates plant/control.
+
 Stage 1 passes: 10/10 fresh known-key round trips (10,270 characters), 2/2 injected reset/timing faults rejected, four complete 6–8-card converter certificate sets and maximum scores equal brute force, and {ct}. Each accepted key independently passes literal physical, pull-encoder, decoder, legal-move and all-nine-body checks. Reduced checks establish correctness, not recovery power.
 
-The new converter scores summed row log probabilities over legal identity, 3-cycle and two-disjoint-swap moves. Rows with off-diagonal maxima ≥.01 and their strongest targets form a support pool capped at16; partial evidence is padded to8 potential completion sites by remaining row mass. This restricted search is heuristic. It retains r=8 moves per letter, tests a 64-key score-ranked beam, then supplies at most128 moved rows and zero identity rows as retractable assumptions to pinned1245. A core releases its least-confident row; no guessed support or released row becomes a permanent domain restriction. Exact legal replay alone certifies.
+The converter uses the pinned1254surrogate tables and scores summed row log probabilities over legal identity, 3-cycle and two-disjoint-swap moves. Rows with off-diagonal maxima ≥.01 and their strongest targets form a support pool capped at16; partial evidence is padded to8 potential completion sites by remaining row mass. This restricted search is heuristic. It retains r=8 moves per letter, tests a 64-key score-ranked beam, then supplies at most128 moved rows and zero identity rows as retractable assumptions to pinned1245. A core releases its least-confident row; no guessed support or released row becomes a permanent domain restriction. Exact legal replay alone certifies.
 
 At k16, plant moved-row top1/top5 is {a['moved_top1']}/{a['moved_rows']} and {a['moved_top5']}/{a['moved_rows']}; shuffled control is {b['moved_top1']}/{b['moved_rows']} and {b['moved_top5']}/{b['moved_rows']}. The frozen90%/10% signal rule {'passes' if s2['signal_pass'] else 'fails'}. {'; '.join(anatomy)}. Full per-letter, retained-choice, beam and core diagnostics are in the grade/anatomy receipts. Unqueried original-key differences can be legal equivalents. Soft passes: {'; '.join(scaling)}; TIMING1256 also records seconds per completed iteration; the120s cap limits any inference about convergence scaling. No higher-level result is inferred from a capped search.
 
 The exact1249 law, fixed26-letter order, copied-prose projection,1245rungs and paired24-swap null construction are preserved. A cohort passes only at≥3/4 exact supplied texts with zero legal null output; null statuses remain explicit. Source works are PG75619, PG75623, WS:fi:Kärsivä_kukka_(1881), WS:fi:Kuoleva_vanki. Exact IDs, normalized whole titles and linked cross-provider aliases were checked against committed reservations through1255 before plants. PG75623 is a magazine containing fiction; no fiction-only, independent-author or anthology-disjointness claim is made.
 
-Start2026-11-10T13:15:57Z; deadline16:45:57Z; report charged elapsed {elapsed:.1f}s. Nonsleeping-Mac UTC elapsed is conservatively charged. Novelty/reservations were pushed before plants; converter freeze was pushed before Stage2 plants. All outputs, marginal arrays and round choices were hash-sealed before answer grading; separation is procedural, not OS blinding. Calls include startup/build/replay, run as foreground children under own-child libproc memory/time limits, and every child is reaped. One shuffled control hit a memory-read exit race and remains CAPPED despite an uncreditedUNSAT terminal file (MONITOR1256). One numerical worker per call; bulk/temp/cache under ignored generated/rd1256. Historical pins, owner98%+proven-equivalence gate and AGENTS remain unchanged. No private fixture, historical answer, game/account access, external post, other-process intervention or settings change.
+Start2026-11-10T13:15:57Z; deadline16:45:57Z; report charged elapsed {elapsed:.1f}s. Nonsleeping-Mac UTC elapsed is conservatively charged. Novelty/reservations were pushed before plants; converter freeze was pushed before Stage2 plants. All outputs, marginal arrays and round choices were hash-sealed before answer grading; separation is procedural, not OS blinding. Calls include startup/build/replay, run as foreground children under own-child libproc memory/time limits, and every child is reaped. One shuffled control had a failed own-child memory read at process exit and remains CAPPED despite an uncreditedUNSAT terminal file (MONITOR1256). One numerical worker per call; bulk/temp/cache under ignored generated/rd1256. Historical pins, owner98%+proven-equivalence gate and AGENTS remain unchanged. No private fixture, historical answer, game/account access, external post, other-process intervention or settings change.
 
 Tracked row: **{tracked}**.
 
