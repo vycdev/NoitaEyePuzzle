@@ -88,12 +88,12 @@ def gates(j):
 def actual(j):
     pushed(tag(j)+'_GATE_REVIEW1243');s=read(R/(tag(j)+'_GATE_REVIEW1243.json'));d=s['design'];f=readspec(j);rb.prepare();clock(tag(j)+'_actual_start');disk(tag(j)+'_actual')
     if dt.datetime.now(dt.timezone.utc)>=STOP:
-        s['Eye']='NOT_RUN_RESEARCH_CUTOFF';s['literals_not_run']='HARD_RESEARCH_CUTOFF';dump(tag(j)+'_FINAL1243',dict(utc=utc(),**s));checkpoint(tag(j)+' record research-cutoff boundary without new calls');return
+        s['Eye']='NOT_RUN_RESEARCH_CUTOFF';s['literals_not_run']='HARD_RESEARCH_CUTOFF';dump(tag(j)+'_FINAL1243',dict(s,utc=utc()));checkpoint(tag(j)+' record research-cutoff boundary without new calls');return
     if s['gate']=='PASS_PENDING_EXECUTOR_REVIEW':
         s['gate']='PASS';s['manual_null_review']='Executor inspected all full legal null strings after the seal; no coherent English/Finnish passage. A27 decisions reported independently.';dump(tag(j)+'_PASS1243',dict(utc=utc(),review=s));checkpoint(tag(j)+' owner gate PASS after full null review')
         cases=[dict(c,kind='actual')for c in read(G/'actual_cases.json')[:5]]+[fresh_case(d,tag(j)+'_legalcontrast'+str(i),f['contrast_seed']+i,random_source=True)for i in range(4)];s['actual_rows']=grade_cases(d,seal(d,tag(j)+'_ACTUAL',cases));s['Eye']='COMPLETE'if all(r['status']=='COMPLETE'for r in s['actual_rows'])else'PARTIAL_CAP';s['Eye_legal_keys']=s['actual_rows'][0]['legal_count']
     if dt.datetime.now(dt.timezone.utc)>=STOP:
-        s['literals_not_run']='HARD_RESEARCH_CUTOFF';dump(tag(j)+'_FINAL1243',dict(utc=utc(),**s));checkpoint(tag(j)+' preserve completed/capped calls at research cutoff');return
+        s['literals_not_run']='HARD_RESEARCH_CUTOFF';dump(tag(j)+'_FINAL1243',dict(s,utc=utc()));checkpoint(tag(j)+' preserve completed/capped calls at research cutoff');return
     # Fixed natural-key trials are authorized independently of fitted-gate status.
     eye=getct(read(G/'actual_cases.json')[0]);lit=[]
     for word in read(R/'MARATHON1243.json')['literal_keys']:
@@ -108,7 +108,7 @@ def actual(j):
         if q['status']=='LEGAL':r.update(grade_one(d,eye,q),A27=rb.score(q['plaintext']),lexical=rb.lexical(q['plaintext']))
         lit.append(r)
     from m113_1243_cliterals import trials as glyph_trials
-    s['literals']=lit;s['glyph_order_literals']=glyph_trials(d,eye,decode,encode,data_cells,base_order);dump(tag(j)+'_FINAL1243',dict(utc=utc(),**s));checkpoint(tag(j)+' complete conditional actual census and deterministic literals');print('TAIL_FINAL',j,s['gate'],s.get('Eye_legal_keys'),flush=True)
+    s['literals']=lit;s['glyph_order_literals']=glyph_trials(d,eye,decode,encode,data_cells,base_order);dump(tag(j)+'_FINAL1243',dict(s,utc=utc()));checkpoint(tag(j)+' complete conditional actual census and deterministic literals');print('TAIL_FINAL',j,s['gate'],s.get('Eye_legal_keys'),flush=True)
 def review(j):
     s=read(R/(tag(j)+'_GATE_REVIEW1243.json'));print('DESIGN',s['design']['name'],'GATE',s['gate'])
     for r in s.get('gate_rows',[]):
