@@ -14,9 +14,14 @@ def main():
    rr=sorted([x for x in diag['rows'] if x['fraction']==f and x['way']==way],key=lambda x:x['language']);ds+=f"|{rr[0]['count']}/83 ({f}%)|{way}|"+'/'.join(str(int(x['certified'])) for x in rr)+'|'+', '.join(f"{x['seconds']:.1f}" for x in rr)+'|'+', '.join(str(x['names_top1'])+'/83' for x in rr)+'|'+', '.join(str(x['moves']['counts']['moved_top1'])+'/'+str(x['moves']['counts']['moved_rows']) for x in rr)+'|\n'
  gs=[]
  for p in sorted(R.glob('GRADE_*.json')):gs.append((p.stem[6:],read(p)))
+ scopes=[];scope_by_tag={}
+ for name,g in gs:
+  for r in g['rows']:
+   op=G/'outputs'/(r['tag']+'.json');o=read(op);lp=Path(str(op)+'.layers.json');completed=[e for e in read(lp).get('layers',[]) if e.get('complete')] if lp.exists() else [];soft=Path(str(op)+'.soft_names.npy').exists();kind='exact_key' if o.get('keys') else ('exact_prefix_model' if completed else ('soft_tables' if soft else ('unfitted_supervisor_placeholder' if o['status']=='CAPPED' else 'bootstrap_and_identity_prior')));z=dict(stage=name,tag=r['tag'],kind=kind,reason=o.get('reason'),seconds=r['seconds'],layers=o.get('layers'),certification_route=o.get('reason') if o.get('keys') else None);scopes.append(z);scope_by_tag[r['tag']]=z
+ dump('FITTED_SCOPE1266',dict(utc=utc(),rows=scopes,raw_grades_preserved=True,placeholder_metrics_are_not_fitted_outputs=True))
  table='|Test|Certified plants; controls|Names top-1 plants; controls|Moved rows plants; controls|Seconds (EN plant/control, FI plant/control)|\n|---|---|---|---|---|\n'
  for name,g in gs:
-  a=g['aggregate']['plant'];b=g['aggregate']['shuffle'];controls=[x for x in g['rows'] if x['type']!='plant'];cn='—' if not b['glyphs'] else frac(b['names_top1'],b['glyphs']);cm='—' if not b['moved_rows'] else frac(b['moved_top1'],b['moved_rows']);table+=f"|{name}|{g['certified']}/{g['plants']}; {sum(x['certified'] for x in controls)}/{len(controls)}|{frac(a['names_top1'],a['glyphs'])}; {cn}|{frac(a['moved_top1'],a['moved_rows'])}; {cm}|"+', '.join(f"{x['seconds']:.1f}" for x in g['rows'])+'|\n'
+  a=g['aggregate']['plant'];b=g['aggregate']['shuffle'];star='†' if any(scope_by_tag[x['tag']]['kind']=='unfitted_supervisor_placeholder' for x in g['rows'] if x['type']=='plant') else '';controls=[x for x in g['rows'] if x['type']!='plant'];cn='—' if not b['glyphs'] else frac(b['names_top1'],b['glyphs']);cm='—' if not b['moved_rows'] else frac(b['moved_top1'],b['moved_rows']);table+=f"|{name}|{g['certified']}/{g['plants']}; {sum(x['certified'] for x in controls)}/{len(controls)}|{frac(a['names_top1'],a['glyphs'])}{star}; {cn}|{frac(a['moved_top1'],a['moved_rows'])}{star}; {cm}|"+', '.join(f"{x['seconds']:.1f}" for x in g['rows'])+'|\n'
  pg=[(n,g)for n,g in gs if n.startswith('pilot')];headline='; '.join(f"{n}: {g['certified']}/{g['plants']}" for n,g in pg) or 'No fresh pilot completed'
  anatomy=[]
  for name,g in pg:
@@ -24,7 +29,7 @@ def main():
    if x['type']!='plant' or x['certified']:continue
    anatomy.append(f"{x['tag']}: completed depth {x['layers'].get('completed_depth',0)}, attempted {x['layers'].get('attempted_depth',0)}, first wrong observed naming at depth {x.get('first_wrong_observed_name_layer')}, {x['layers'].get('retractions',0)} retractions.")
  controls=read(R/'CONTROLS1266.json') if (R/'CONTROLS1266.json').exists() else {};tiny=read(R/'TINY1266.json') if (R/'TINY1266.json').exists() else dict(rows=[]);tuples=sum(x['check']['tuples'] for x in tiny['rows']);sup=read(R/'SUPPLIED_NAMES1266.json') if (R/'SUPPLIED_NAMES1266.json').exists() else {}
- nexttask='Test competing complete naming assignments at the first stalled depth on fresh TC/K0 practice puzzles with all letters supplied.'
+ nexttask='Make names for unobserved glyphs implicit in each exact layer, complete them by matching, and retest fresh k8/k26 practice puzzles.'
  dump('FINAL1266',dict(utc=utc(),headline=headline,diagnosis_cases=len(diag['rows']),checks=controls,campaign=campaign,next=nexttask,elapsed=clock('final_receipt',True)))
  report=f'''# TCHORIZON — step 1266, lane 1
 
@@ -32,7 +37,7 @@ def main():
 
 {table}
 
-Top-1 uses the returned exact key, else the latest completed exact-layer model, else the soft table. It is a selected fitted value, not a calibrated marginal. Controls use the same planted queried-row masks. Raw soft tables and separate soft accuracies remain retained. Qualification rows are development checks; fresh batches are sealed before any grading (procedural blinding only).
+Top-1 uses the returned exact key, else the latest completed exact-layer model, else the soft table. † aggregates contain a supervisor uniform/identity fallback: no fitted output exists for that case. Those fallback scores are bookkeeping, not learned names or moves. UNSAT controls report bootstrap/identity priors. It is a selected fitted value, not a calibrated marginal. Controls use the same planted queried-row masks. Raw soft tables and separate soft accuracies remain retained. Qualification rows are development checks; fresh batches are sealed before any grading (procedural blinding only).
 
 Stage 1 reuses only the two already graded 1260 k26 plants. Its top-1 columns are the frozen1260 soft marginals. The frozen1260 numerical and conversion functions are unchanged; exact partial-name adapters restrict the naming table and add matching SAT clauses. Each call has600s inclusive,240s soft target. Fractions round to21/42/62 names; random sets are seeded and nested, early sets rank each glyph's minimum depth over the nine resets.
 
