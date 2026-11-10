@@ -63,7 +63,11 @@ Pilot, ladder and any gate outputs must be sealed and pushed before evaluator an
 The full requested ladder contains48calls at600seconds. Its all-capped worst case is14,400elapsed seconds with2workers, so it cannot fit a75minute stage. A frozen boundary explicitly records any unlaunched calls as incomplete, never as rejection or recovery failure. A rung can power only with all four plants and both nulls completed.
 
 <!-- OUTCOMES1246 -->
-Pilot and subsequent outcomes are pending while the frozen calls run. No gate or Eye decoder call is authorized by root survival or the known-key controls.
+The sealed L20 pilot recovers **2/2exact/owner/strict in each arm**. D selects the correct leaves at237.621and273.011seconds; S3at229.849and269.738seconds. D is3.38%and1.21%slower, with the same full1027cell depth. Neither pair reaches the predeclared20%plus0.1s timing threshold, changes SAT status or changes consistent deepest depth. Verdict: **UNPOWERED_TIES**. This is a two-pair development timing result under that frozen resolution, not proof of zero performance difference.
+
+The required Stage3 OT12/R ladder is **UNRUN_PILOT_CONDITION**, with0/0completed plants and0/0completed nulls in every engine/arm/rung. No missing run is counted as0/4recovery or as rejection. All48planned calls are explicitly disposed in LADDER_SEAL/GRADES1246. No held-back gate or Eye decoder call is authorized by this pilot.
+
+Stage5 uses fresh development seeds to compare one exact two-output support lookahead against the unchanged chronological decoder with D ties. Its own controls, freeze, seals and grades are separate from the stopped ladder. It supplies no retroactive tie-power or actual-input gate credit.
 
 ## Preservation
 
