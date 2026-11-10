@@ -116,29 +116,46 @@ class MatrixWords:
    g,uf,components,observations,stats=build(self.n,self.a,self.rs,self.ct,self.cells,self.known,self.literal_T,fixed_q,self.checktime)
   except Contradiction as e:
    self.fold_stats=dict(contradiction=str(e));return False
-  self.fold_stats=stats;rootterms={};self.progress('fold_graph_entailed')
+  self.fold_stats=stats;self.fgraph=g;self.fuf=uf;self.fcomponents=components;self.fbases={};self.factivated=set();self.fobservations=set(observations);self.progress('fold_graph_entailed')
+  # Bind all named/known components now. Anonymous colors and transition
+  # rows are only allocated when a violated observation needs that path.
   for component,members in sorted(components.items()):
-   self.checktime();members=sorted(members);numeric=[(r,d) for r,d in members if g.value[r]>=0];names=[(r,d) for r,d in members if g.glyph[r]>=0]
-   if numeric:
-    r,d=numeric[0];base=self.constant((g.value[r]-d)%self.n)
-   elif names:
-    r,d=names[0];base=self.rotatevec(self.q[g.glyph[r]],-d)
-   else:base=self.onehot(self.n)
+   self.checktime()
    for r,d in members:
-    vec=self.rotatevec(base,d);rootterms[r]=self.term(('fold',r),vec)
-    if g.value[r]>=0:self.equal(vec,self.constant(g.value[r]))
-    if g.glyph[r]>=0:self.equal(vec,self.q[g.glyph[r]])
-  for ei,(u,label,v) in enumerate(g.triples()):
-   if ei%256==0:self.checktime()
-   if label==0:continue
-   x,y=rootterms[u],rootterms[v];xv=self.terms[x];yv=self.terms[y]
-   if label in self.literal_T:
-    out=[None]*self.n
-    for p,image in enumerate(self.literal_T[label]):out[(image+1)%self.n]=xv[p]
-    self.equal(out,yv)
-   elif self.true in xv:self.equal(self.shift(self.action[label][xv.index(self.true)]),yv)
-   else:self.gates.append(dict(letter=('c',label),x=x,y=y,rows=set()))
-  self.active_obs.update(observations);self.products+=len(observations);return True
+    if g.value[r]>=0 or g.glyph[r]>=0:
+     vec=self.terms[self.fold_term(r)]
+     if g.value[r]>=0:self.equal(vec,self.constant(g.value[r]))
+     if g.glyph[r]>=0:self.equal(vec,self.q[g.glyph[r]])
+  for u,label,v in g.triples():
+   if g.value[u]>=0 and g.value[v]>=0:self.clause(self.action[label][g.value[u]][(g.value[v]-1)%self.n])
+  return True
+ def fold_term(self,r):
+  r=self.fgraph.find(r);key=('fold',r)
+  if key in self.term_keys:return self.term_keys[key]
+  c,d=self.fuf.find(r)
+  if c not in self.fbases:
+   members=sorted(self.fcomponents[c]);numeric=[(rr,dd) for rr,dd in members if self.fgraph.value[rr]>=0];names=[(rr,dd) for rr,dd in members if self.fgraph.glyph[rr]>=0]
+   if numeric:
+    rr,dd=numeric[0];base=self.constant((self.fgraph.value[rr]-dd)%self.n)
+   elif names:
+    rr,dd=names[0];base=self.rotatevec(self.q[self.fgraph.glyph[rr]],-dd)
+   else:base=self.onehot(self.n)
+   self.fbases[c]=base
+  return self.term(key,self.rotatevec(self.fbases[c],d))
+ def fold_product(self,b,t):
+  self.active_obs.add((b,t));self.products+=1;g=self.fgraph;u=g.find(self.rs[self.known[self.cells[b][t]]])
+  for step in range(t-1,-1,-1):
+   self.checktime();label=self.known[self.cells[b][step]];v=g.find(g.out[u][label]);edge=(u,label,v)
+   if edge not in self.factivated and label!=0:
+    self.factivated.add(edge);x,y=self.fold_term(u),self.fold_term(v);xv=self.terms[x];yv=self.terms[y]
+    if label in self.literal_T:
+     out=[None]*self.n
+     for p,image in enumerate(self.literal_T[label]):out[(image+1)%self.n]=xv[p]
+     self.equal(out,yv)
+    elif self.true in xv:self.equal(self.shift(self.action[label][xv.index(self.true)]),yv)
+    else:self.gates.append(dict(letter=('c',label),x=x,y=y,rows=set()))
+   u=v
+  self.equal(self.terms[self.fold_term(u)],self.q[self.ct[b][t]])
  def val(self,v,model):
   for i,l in enumerate(v):
    if (l>0 and l in model) or (l<0 and -l not in model):return i
@@ -183,6 +200,7 @@ class MatrixWords:
   for u,v in zip(x,y):self.clause(-u,v);self.clause(-v,u)
  def product(self,b,t):
   if (b,t) in self.active_obs:return
+  if self.p.get('fold_words') and (b,t) in self.fobservations:self.fold_product(b,t);return
   self.active_obs.add((b,t));self.products+=1;x=self.readerterm(self.letter(b,t));lo=0;target=self.q[self.ct[b][t]]
   if self.p.get('interval_words'):
    earlier=[u for u in range(t) if self.ct[b][u]==self.ct[b][t]]
