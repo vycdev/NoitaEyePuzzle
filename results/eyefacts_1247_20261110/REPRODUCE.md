@@ -43,7 +43,7 @@ and was a one-time correction. A clean replay directly uses the correct404 ties.
 
 The top-level original numerical receipts used Kalevala verse, which did not
 meet the requested prose source; they are retained as diagnostics. Their original
-algorithm is committed at `06c90992d`. The initial prose discovery adapter also
+algorithm was committed at `06c90992d`, pushed after rebase as `cdc5ea8d7` (see `REBASE_MAPPING.json`). The initial prose discovery adapter also
 imposed419 rather than404 ties. Its original rows/receipts remain in ignored
 `generated/ef1247/prose/legacy419/`, with exact hashes in
 `prose/DISCOVERY_MASK_REPAIR.json`. Neither invalid control cohort is final

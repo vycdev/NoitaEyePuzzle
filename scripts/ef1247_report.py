@@ -141,7 +141,7 @@ the adapter repair regenerated only discovery rows. Constant-score NaN p-values
 were corrected to1 without redrawing that pilot. Fresh-run release results are
 kept separate from the earlier point-deletion sensitivity. No failed result is
 used as a family exclusion or recovery-gate credit; the98%+equivalence rule is
-unchanged. The pre-measurement fact list was committed in01e3a98e0.
+unchanged. The pre-measurement fact list was committed in01e3a98e0 (pushed asaadd73ff4).
 
 [Cumulative facts and concrete solver constraints](EYE_FACTS.md), compact receipts
 under `results/eyefacts_1247_20261110/` (final controls in `prose/`), owned scripts
