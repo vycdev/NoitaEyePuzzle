@@ -31,6 +31,11 @@ def source_pool(lang,index,role):
     b=books[index];return b,paragraphs((ROOT/b['body']['path']).read_text())
 def natural(lang,index,role,n,seed):
     b,p=source_pool(lang,index,role);p=[s for s in p if len(s)>=max(n+1,1100)]
+    if role=='development':
+        common=set('the and of to in that was were with which from had have for on this not by is as'.split())if lang=='EN'else set('ja etta han oli se ei kun mutta on niin oli olla ovat tai sitten kuin hanen'.split())
+        p=[s for s in p if (lambda ws:sum(w in common for w in ws)/len(ws)>=(.10 if lang=='EN'else .05)and len(set(ws)&common)>=6)(s.split())]
+        assert p,'NO_DEVELOPMENT_PROSE_PARAGRAPHS'
+
     rng=random.Random(str(seed)+':source');j=rng.randrange(len(p));off=rng.randrange(len(p[j])-n+1);s=p[j][off:off+n]
     return [ABC.index(c)for c in s],dict(book=b['book'],paragraph=j,offset=off,length=n,unchanged_after_normalization=True,paragraph_length=len(p[j]))
 @lru_cache(None)
