@@ -1,0 +1,54 @@
+{
+  "SATs": 1,
+  "cells": 1027,
+  "gate_credit": "Verification only; no rerun, new selection or changed success rule.",
+  "rows": [
+    {
+      "SAT": true,
+      "cap": 2460.0,
+      "case": "gateFI0",
+      "cells": 1027,
+      "input": {
+        "bytes": 15758,
+        "path": "generated/ag1244/runs/gate_gateFI0/input.txt",
+        "sha256": "43c2e5bb23f1f0d76b76b3cd8e22f684736180b0f658ef6c26f53bdaa0d9a9c9"
+      },
+      "output": {
+        "bytes": 31788,
+        "path": "generated/ag1244/outputs/gateFI0.json",
+        "sha256": "eb5166ae76d8e96e909c53cd9b650a4659979e729f531cbfe7b3e3ab119b4122"
+      },
+      "single_card": false,
+      "source": "Independent parser uses only serialized numeric model, class grid, literal key and returned latent/surface text; no model.py action, encode, render, legal or replay function.",
+      "status": "PASS",
+      "variant": 1
+    },
+    {
+      "SAT": false,
+      "case": "gateEN0",
+      "status": "BEAM_EXHAUSTED"
+    },
+    {
+      "SAT": false,
+      "case": "gateFI1",
+      "status": "CAPPED"
+    },
+    {
+      "SAT": false,
+      "case": "gateEN1",
+      "status": "BEAM_EXHAUSTED"
+    },
+    {
+      "SAT": false,
+      "case": "nullFI",
+      "status": "BEAM_EXHAUSTED"
+    },
+    {
+      "SAT": false,
+      "case": "nullEN",
+      "status": "BEAM_EXHAUSTED"
+    }
+  ],
+  "status": "PASS",
+  "utc": "2026-11-10T07:41:54.212041+00:00"
+}
