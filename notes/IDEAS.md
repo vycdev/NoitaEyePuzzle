@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1266 -->
+## Daily summary — November 10, 2026, step 1266
+
+We are testing whether solving the starts of practice messages can teach an exact solver their hidden card names.
+The earlier solver will first be measured with some names supplied.
+A new solver will then add more of each message while allowing earlier guesses to be withdrawn.
+Four English and four Finnish works were reserved before any new practice puzzle was made.
+This run uses synthetic messages only, and no readable Eye text has appeared.
+<!-- END_DAILY_STEP1266 -->
+
 <!-- BEGIN_DAILY_STEP1260 -->
 ## Daily summary — November 10, 2026, step1260
 
