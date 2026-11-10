@@ -1,0 +1,50 @@
+{
+  "utc": "2026-11-10T04:04:24.304794+00:00",
+  "seed_blocks": {
+    "pilot49": 1242000001000,
+    "L20": 1242000100000,
+    "OT12": 1242000200000,
+    "R": 1242000300000,
+    "gate": 1242000400000
+  },
+  "cap_seconds": 600,
+  "workers": 2,
+  "files": [
+    {
+      "path": "scripts/cr1242_search.cpp",
+      "sha256": "76faf391abf9fe349e73a3e36bc81abac3e2c162fdb4b0f727a048de8d01befc"
+    },
+    {
+      "path": "scripts/cr1242_run.py",
+      "sha256": "f2c6b634b8ce372ce2dfd87bc5bb07c6160ebf01237ca3cad4cc710d4624e97f"
+    },
+    {
+      "path": "scripts/cr1242_model.py",
+      "sha256": "96ebcbaee05dba9cb206b5d20ccc0317b5f2c37336d8156d82e955a64bce5a92"
+    },
+    {
+      "path": "generated/cr1242/spec.json",
+      "sha256": "2cee69e294ed6dc29bef12c222b9bd0eff0f54e080a78ee61873b1bec955c9ab"
+    },
+    {
+      "path": "generated/cr1242/plant_prior.json",
+      "sha256": "e84cf8dfa4329514982e7f7db87490b5a00e7b0a2e5f306cad19c40d57498a1a"
+    },
+    {
+      "path": "generated/cr1242/lm_EN.json",
+      "sha256": "d1290bd8095ecf24a98b5679b24fee2c307abecb22fa10196d50c104c5243fe8"
+    },
+    {
+      "path": "generated/cr1242/lm_FI.json",
+      "sha256": "89f614a3572ba3b3f4c2dd9331c351384a874dd2d4cd1dc69cf342fbc8801927"
+    },
+    {
+      "path": "generated/cr1242/search",
+      "sha256": "9e13de6ff46f62478d517a7ece490f747533bfb58fa1dafd918b59005055d82e"
+    }
+  ],
+  "plants_before_push": 0,
+  "engineering_controls": "28/28known-key,4/4faults",
+  "stage3_cutoff_utc": "2026-11-10T05:11:20+00:00",
+  "if_time_insufficient": "Do not mislabel unrun rungs as failures. Finish frozen calls within stage time; later work needs its own prospective round freeze."
+}
