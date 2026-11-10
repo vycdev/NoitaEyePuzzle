@@ -47,7 +47,7 @@ def main():
  dump('LEDGER_FOLD_FINAL1249',dict(utc=utc(),paths=fold))
  table='|Solver|k* (tested full cohorts)|Pilot successes by k|Full cohort: plants; readable nulls|\n|---|---:|---|---|\n'
  for d in (old,new):
-  pilot=', '.join(f'{k}: {v}/2' for k,v in sorted(d['pilot_grades'].items(),key=lambda z:int(z[0])));full='; '.join(f"k{x['k']}: {x['owner']}/4; {x['null_readable']}/2" for x in d['full']) or 'none: k1 pilot failed';table+=f"|{d['engine']}|{d['kstar'] or 'none established'}|{pilot}|{full}|\n"
+  pilot=', '.join(f'{k}: {v}/2' for k,v in sorted(d['pilot_grades'].items(),key=lambda z:int(z[0])));full='; '.join(f"k{x['k']}: {x['owner']}/4; {x['null_readable']}/2" for x in d['full']) or 'none: k1 pilot capped';label='1245 folded matrix SAT' if d['engine']=='old' else 'chronological array SMT';table+=f"|{label}|{d['kstar'] or 'none established'}|{pilot}|{full}|\n"
  at='|Unknown letter|Uses|Root pinned rows (lower bound)|Rows queried on planted paths|One-move equivalent completions|Longest repeat gap|\n|---|---:|---:|---:|---:|---:|\n'
  for x in read(R/'PROTOCOL1249.json')['unknown_order'][:an['level']]:
   rr=[r for r in an['rows'] if r['letter_index']==x];at+=f"|{'space' if x==26 else chr(97+x)}|{rng([r['occurrences'] for r in rr])}|{rng([r['entailed_numeric_rows_lower_bound'] for r in rr])}|{rng([r['planted_route_queried_rows'] for r in rr])}|{rng([r['conditionally_equivalent_move_count'] for r in rr])}|{rng([r['repeat_gap_max'] for r in rr])}|\n"
@@ -57,9 +57,9 @@ def main():
  ledger=re.sub(r'<!-- BEGIN_DAILY_STEP1249 -->.*?<!-- END_DAILY_STEP1249 -->','<!-- BEGIN_DAILY_STEP1249 -->\n## Daily summary — November 10, 2026, step 1249\n\n'+summary+'\n<!-- END_DAILY_STEP1249 -->',ledger,flags=re.S)
  rows='\n\n<!-- BEGIN_TCWALL1249 -->\n### TCWALL — step1249\n\n|Tier1 idea|Test|Result and scope|\n|---|---|---|\n'
  rows+=f"|Known-move wall in folded1245|Fresh bilingual nested k=1,2,4,8,16 pilots; full4+2cohorts at frontier and next level.|UNCLEAR for family exclusion; k*={old['kstar']} among completed full cohorts. [Report](TCWALL_20261110.md).|\n"
- rows+=f"|Persistent-array chronological deck solver|All observations constrain explicit time states; fresh controls then same ladder.|UNCLEAR; k*={new['kstar']}; controls {controls['status']}. No gate or Eye permission.|\n"
+ rows+=f"|Persistent-array chronological deck solver|All observations constrain explicit time states; fresh controls then same ladder.|UNCLEAR; k*={new['kstar'] or 'not established'}; controls {controls['status']}. No gate or Eye permission.|\n"
  rows+='\n|Date|Step|Solver|Family version|Known letters needed|Budget|\n|---|---:|---|---|---|---|\n'
- rows+=f"|2026-11-10|1249|folded1245 / array deck|TC/K0 component, {old['kstar']} / {new['kstar']} unknown moves; names supplied|Whole text supplied (98–136/body;1,027total); full-family minimum remains unestablished|300s pilot;600s full call,2workers|\n<!-- END_TCWALL1249 -->\n"
+ rows+=f"|2026-11-10|1249|folded1245 / array deck|TC/K0 component, k*={old['kstar']} / {new['kstar'] or 'none established'}; names supplied|Whole text supplied (98–136/body; 1,027 total); full-family minimum remains unestablished|300s pilot; 600s full call, 2 workers|\n<!-- END_TCWALL1249 -->\n"
  if '<!-- BEGIN_TCWALL1249 -->' not in ledger:ledger+=rows
  (ROOT/'notes/IDEAS.md').write_text(ledger)
  timing='–'.join(f'{v:.2f}' for v in [min(r['setup_replay_seconds'] for r in an['setup_replay']),max(r['setup_replay_seconds'] for r in an['setup_replay'])]);activated=rng([r['activated_observations'] for r in an['coupling']]);elapsed=clock('report',True)
@@ -97,7 +97,7 @@ Two post-ladder 30-second instrumented replays split frozen 1245 time as {timing
 
 NOVELTY1249 was pushed before new solver code. The new solver represents chronological decks by persistent SMT arrays in rotating coordinates. Each move is two exact array swaps (or identity), with every emission asserted before search. Array operations follow [Z3's documented Store/Select semantics](https://microsoft.github.io/z3guide/docs/theories/Arrays/). Its array/arithmetic theory learns conflicts and backjumps globally. The legal endpoint factorization is reused; the new representation replaces the prior observed-word circuits, marginal row domains, complete-action recursion and matrix-word SAT. This is repository-relative novelty. Controls: {controls.get('reduced_cases',0)} complete reduced exhaustive sets, five action censuses, {controls.get('roundtrips',0)} fresh known-key round trips and {controls.get('faults',0)} rejected faults; {controls['status']}. They establish semantics, not recovery power.
 
-Tracked row: **2026-11-10 |1249| folded1245 / array-deck |TC/K0, {old['kstar']} / {new['kstar']} unknown moves| whole text supplied|300s pilots,600s full calls**. A powered all26unknown-move K result is required before the conditional T pilot. That prerequisite is not met unless a separate26grade says otherwise; no gate/Eye route exists in this step. Capped search remains UNKNOWN for family exclusion.
+Tracked row: **2026-11-10 |1249| folded1245 / array-deck |TC/K0, k*={old['kstar']} / {new['kstar'] or 'none established'}| whole text supplied|300s pilots,600s full calls**. A powered all 26-unknown-move K result is required before the conditional T pilot; this prerequisite is not reached. No gate or Eye call. Capped search remains UNKNOWN for family exclusion.
 
 Compact receipts: `results/tcwall_1249_20261110/`; ignored sources/inputs/answers/outputs/frozen modules/cache: `generated/tw1249/`. Exact URLs, seeds, commands and SHA-256/size manifests are retained. AGENTS.md and historical solver/fixture/contracts remain unchanged.
 
@@ -108,7 +108,7 @@ NEXT: {next_task}
  data=read(ROOT/'data/research-map.json');node=next(n for n in data['nodes'] if n['id']=='tc-k0-unpowered-1234')
  node['description']=node['title']='TC/K0 action recovery: partial-move wall measured; full K remains unpowered /1249'
  node['entryCondition']='Owner-directed1249 TC/K0 component tests with whole synthetic text, card names and all but k moves supplied; frozen1245 law and S3 source.'
- node['observed']+=f" Step1249 fresh component k*={old['kstar']} folded1245 / {new['kstar']} persistent-array deck solver; this does not power all26unknown moves or reduce the full-family known-letter minimum."
+ node['observed']+=f" Step1249 fresh component k*={old['kstar']} folded1245 / {new['kstar'] or 'not established'} persistent-array deck solver; this does not power all26unknown moves or reduce the full-family known-letter minimum."
  node['evidence'].append(dict(label='TCWALL1249 sealed component ladder and failure anatomy',path='notes/TCWALL_20261110.md'))
  node['next']=next_task
  node['revisitWhen']='New owner/orchestrator direction; fresh synthetic recovery at the measured wall before broader recovery or actual-input work.'

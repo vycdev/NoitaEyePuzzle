@@ -1,0 +1,83 @@
+{
+  "after_new_solver_freeze": true,
+  "no_regrading": true,
+  "rows": [
+    {
+      "calls": {
+        "SAT_solve": 148,
+        "candidate": 148,
+        "gate_refine": 148,
+        "product": 20,
+        "scalar_conflicts": 5,
+        "setup": 1
+      },
+      "original_input": {
+        "bytes": 63777,
+        "path": "generated/tw1249/inputs/old_k16_pilot_plant0.json",
+        "sha256": "333ddd63dde073ddb76ee7478b6ca85fea2a1663ce024c4fb30494e640799fa3"
+      },
+      "probe_input": {
+        "bytes": 63776,
+        "path": "generated/tw1249/inputs/profile16_0.json",
+        "sha256": "8ae6fa28d41cb15bdc9434449af71fa2ce523eb295cd8840a15b470a59c4bc85"
+      },
+      "probe_output": {
+        "bytes": 1998,
+        "path": "generated/tw1249/outputs/profile16_0.json",
+        "sha256": "98a4130b525ae79652b5824e233e78f80686a775b5b6ccb28aec23449a474436"
+      },
+      "scope": "30second post-ladder instrumentation of the unchanged frozen algorithm, with the original failed pilot input; phase timers do not nest. Diagnostic only, no regrade or fresh recovery credit.",
+      "seconds": 28.828291916055605,
+      "seconds_by_phase": {
+        "SAT_solve": 12.080073253600858,
+        "candidate": 2.5874387100338936,
+        "gate_refine": 1.1105661249021068,
+        "product": 0.05481583171058446,
+        "scalar_conflicts": 0.19730053993407637,
+        "setup": 2.985526542062871
+      },
+      "status": "CAPPED",
+      "unattributed_seconds": 9.812570913811214,
+      "utc": "2026-11-10T12:10:19.624722+00:00"
+    },
+    {
+      "calls": {
+        "SAT_solve": 173,
+        "candidate": 173,
+        "gate_refine": 173,
+        "product": 12,
+        "scalar_conflicts": 3,
+        "setup": 1
+      },
+      "original_input": {
+        "bytes": 63745,
+        "path": "generated/tw1249/inputs/old_k16_pilot_plant1.json",
+        "sha256": "7f1ef06822fbb723fea23353ac60d596f32f3e66b6e8fbc8dbb9a3b0be4bc9cc"
+      },
+      "probe_input": {
+        "bytes": 63744,
+        "path": "generated/tw1249/inputs/profile16_1.json",
+        "sha256": "70c6348b1995771ea23c93292b862a6d925efc3f4c3ceded1db4caa7db84a180"
+      },
+      "probe_output": {
+        "bytes": 1998,
+        "path": "generated/tw1249/outputs/profile16_1.json",
+        "sha256": "d6e8f6d1157c2145ba030e835a0676aab5511a6eb65b9ca02df7ed045c0d788c"
+      },
+      "scope": "30second post-ladder instrumentation of the unchanged frozen algorithm, with the original failed pilot input; phase timers do not nest. Diagnostic only, no regrade or fresh recovery credit.",
+      "seconds": 28.830720874946564,
+      "seconds_by_phase": {
+        "SAT_solve": 11.281104873865843,
+        "candidate": 2.9858960083220154,
+        "gate_refine": 1.174855705932714,
+        "product": 0.03577087714802474,
+        "scalar_conflicts": 0.11105058284010738,
+        "setup": 2.6536953339818865
+      },
+      "status": "CAPPED",
+      "unattributed_seconds": 10.588347492855974,
+      "utc": "2026-11-10T12:10:49.163741+00:00"
+    }
+  ],
+  "utc": "2026-11-10T12:10:49.469075+00:00"
+}
