@@ -1,6 +1,22 @@
 """Independent serialized-packet replay, without importing model/encoder helpers."""
 from ag1244_common import *
 
+def audit_packet(c):
+ result=read(ROOT/c['output']['path']);packet=ROOT/result['input']['path'];assert pin(packet)==result['input'];it=iter(packet.read_text().split())
+ def integers(n):return [int(next(it))for _ in range(n)]
+ assert integers(1)==[1238];lens=integers(9);assert lens==[98,102,117,101,136,123,118,119,113]
+ nvar=integers(1)[0];cap=float(next(it));mode,variant=integers(2);names=integers(83);initial=integers(nvar);grid=[integers(n)for n in lens];ct=[integers(n)for n in lens];x=read(ROOT/c['input']['path'])
+ assert cap==c['budget']and mode==0 and variant==1 and names==[-1]*83 and ct==x['ct']
+ expected=[-1]*nvar
+ if c['rung']!='R':
+  for b,row in enumerate(x['OT12']):
+   assert len(row)==12
+   for t,v in enumerate(row):
+    cl=grid[b][t];assert expected[cl]in(-1,v);expected[cl]=v
+ assert initial==expected
+ # The remaining fields are only the numeric actions and copied-word model.
+ model_tail=list(it);return dict(case=c['label'],rung=c['rung'],ciphertext_cells=sum(lens),supplied_card_names=0,supplied_literal_classes=sum(v>=0 for v in initial),expected_literal_rule='NONE'if c['rung']=='R'else'OT12_ONLY',numeric_model_sha256=hashlib.sha256(' '.join(model_tail).encode()).hexdigest(),input=result['input'],status='PASS')
+
 def verify(c,single=False):
  result=read(ROOT/c['output']['path']);assert pin(ROOT/c['output']['path'])==c['output']
  if result['status']!='SAT':return dict(case=c['label'],status=result['status'],SAT=False)
@@ -43,8 +59,10 @@ def main():
  clock('independent_serialized_replay');seals=[(R/'GATE_OUTPUT_SEAL1244.json',False)]
  for path in sorted(R.glob('TAIL_SEAL_*_1244.json')):
   roundno=path.name.split('_')[2];f=read(R/f'TAIL_FREEZE_{roundno}_1244.json');seals.append((path,f['single_card']))
- rows=[]
+ rows=[];inputs=[]
  for path,single in seals:
-  for c in read(path)['outputs']:rows.append(verify(c,single))
+  for c in read(path)['outputs']:inputs.append(audit_packet(c));rows.append(verify(c,single))
+ assert len({x['numeric_model_sha256']for x in inputs})==1
+ dump('INPUT_AUDIT1244',dict(utc=utc(),rows=inputs,status='PASS',scope='Post-output serialization verification only; no solver rerun, new input, changed grade or recovery credit. Every unknown-search packet has zero supplied names; only gate packets have the declared OT12 literal values.'))
  dump('INDEPENDENT_REPLAY1244',dict(utc=utc(),rows=rows,SATs=sum(r['SAT']for r in rows),cells=sum(r.get('cells',0)for r in rows),status='PASS',gate_credit='Verification only; no rerun, new selection or changed success rule.'))
 if __name__=='__main__':main()
