@@ -1,0 +1,40 @@
+{
+  "Finnish_revisions": {
+    "WS:fi:Kotoa_pois": {
+      "pageid": 2872,
+      "revision": 105692,
+      "title": "Kotoa pois"
+    },
+    "WS:fi:Ompelija": {
+      "pageid": 2811,
+      "revision": 105554,
+      "title": "Ompelija"
+    }
+  },
+  "commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tw1249_reproduce.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tw1249_reproduce.py --fetch-sources"
+  ],
+  "dependencies": {
+    "python": "3.12",
+    "python_sat": "Installed python-sat with cadical195 for frozen1245recovery",
+    "z3": "5.3.2 for recovery; packet replay uses standard library only"
+  },
+  "frozen_solver_copies": "generated/tw1249/frozen; exact originals pinned in FREEZE/PINS and Git history",
+  "qualification": "Restore commands are for missing copies only; preserve existing frozen files and verify SHA-256 against FREEZE/PINS.",
+  "restore_solver_commands": [
+    "mkdir -p generated/tw1249/frozen/new",
+    "git show 3eadf6ec0:scripts/tc1245_sat.py > generated/tw1249/frozen/tc1245_sat.py",
+    "git show 3eadf6ec0:scripts/tc1245_fold.py > generated/tw1249/frozen/tc1245_fold.py",
+    "git show 3eadf6ec0:scripts/tc1245_model.py > generated/tw1249/frozen/tc1245_model.py",
+    "git show 3eadf6ec0:scripts/tc1245_common.py > generated/tw1249/frozen/tc1245_common.py",
+    "git show 16fc71b45:scripts/tw1249_solver.py > generated/tw1249/frozen/new/tw1249_solver.py"
+  ],
+  "scope": "Packet replay does not run solvers, edit ledger, grade outputs or push. Missing public source bodies may be restored by frozen Wikisource revisions or Gutenberg URLs, with exact normalized-body SHA-256 checks. It does not promise parser-cache raw-byte identity.",
+  "seed_and_case_metadata": "INPUTS_*.json in this directory",
+  "solver_commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tw1249_worker.py old INPUT.json OUTPUT.json",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tw1249_worker.py new INPUT.json OUTPUT.json"
+  ],
+  "utc": "2026-11-10T12:14:40.875754+00:00"
+}
