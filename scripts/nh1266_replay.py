@@ -2,6 +2,17 @@
 from nh1266_puzzle import *
 def main():
  clock('final_input_only_replay');rows=[];keys=0;characters=0
+ for i in range(10):
+  p,unused=plant('EN' if i<5 else 'FI',1266000001000+i,0,30,'K');ip=G/'inputs'/('roundtrip'+str(i)+'.json');assert sha((json.dumps(p,indent=2,sort_keys=True,ensure_ascii=False)+'\n').encode())==pin(ip)['sha256'];rows.append('roundtrip'+str(i))
+ for i,(n,a) in enumerate(((6,2),(7,2),(8,2))):
+  rng=random.Random(1266000002000+i);key=model.uniform_key(1266000002100+i,n,a);text=[[rng.randrange(a) for _ in range(14+i)],[rng.randrange(a) for _ in range(16+i)]];p=dict(n=n,a=a,crib=text,ciphertext=model.physical(text,key['T'],key['q'],n,a),fixed_actions={'0':key['T'][0]},cap=180,copies=[]);ip=G/'inputs'/('tiny'+str(n)+'.json');assert sha((json.dumps(p,indent=2,sort_keys=True,ensure_ascii=False)+'\n').encode())==pin(ip)['sha256'];rows.append('tiny'+str(n))
+ for path in sorted(R.glob('SEAL_*.json')):
+  for row in read(path)['rows']:
+   for v in row.values():
+    if isinstance(v,dict) and 'sha256' in v and 'path' in v:assert pin(ROOT/v['path'])==v
+    elif isinstance(v,list):
+     for x in v:
+      if isinstance(x,dict) and 'sha256' in x and 'path' in x:assert pin(ROOT/x['path'])==x
  for path in sorted(R.glob('INPUTS_*.json')):
   x=read(path)
   if 'cases' not in x:continue
