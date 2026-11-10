@@ -90,7 +90,18 @@ def positive_control(d,key,ns,groups,seed,family,table):
         z=rng.randrange(27)
         for b,t in row:plain[b][t]=z
     if d.get('kind')=='FLETCHER':
-        for row in plain:row[-2]=sum(row[:-2])%27;row[-1]=sum((t+1)*z for t,z in enumerate(row[:-2]))%27
+        private={tuple(row[0]) for row in groups if len(row)==1}
+        for b,row in enumerate(plain):
+            positions=[t for t in range(len(row)-2) if (b,t) in private]
+            p,q=next((p,q) for p in positions for q in positions if q>p and math.gcd(q-p,27)==1)
+            # Keep tied terminal cells fixed; repair two private payload
+            # letters by the exact invertible2x2checksum equations mod27.
+            residual=(row[-2]-sum(row[:-2]))%27
+            weighted=(row[-1]-sum((t+1)*z for t,z in enumerate(row[:-2])))%27
+            dq=(weighted-(p+1)*residual)*pow(q-p,-1,27)%27
+            dp=(residual-dq)%27
+            row[p]=(row[p]+dp)%27;row[q]=(row[q]+dq)%27
+            assert row[-2]==sum(row[:-2])%27 and row[-1]==sum((t+1)*z for t,z in enumerate(row[:-2]))%27
     assert all(len({plain[b][t] for b,t in row})==1 for row in groups)
     sigma=rng.sample(range(83),83) if d.get('route')!='c' else ns['fixed_sigma'](d)
     ct=[];flatplain=[]
@@ -132,7 +143,9 @@ def prepare_replay():
                     positives.append(ct);witnesses.append(wit)
                 label=f"roots_{family}_{d['name']}_{key}";inp=GEN/'root_inputs'/f'{label}.txt';inp.parent.mkdir(exist_ok=True)
                 vals=[1243,sum(lengths),len(cts)+2,len(classes)]+fixed+[v for row in classes for v in row]+[v for row in table for v in row]+[v for row in cts+positives for v in row]
-                inp.write_text(' '.join(map(str,vals))+'\n')
+                payload=' '.join(map(str,vals))+'\n'
+                if inp.exists():assert inp.read_text()==payload,'precheck cache changed: '+label
+                else:inp.write_text(payload)
                 jobs.append(dict(family=family,host=d['name'],key=key,input=str(inp.relative_to(ROOT)),label=label,sha256=hashlib.sha256(inp.read_bytes()).hexdigest(),positive_witnesses=witnesses))
     (GEN/'root_jobs.json').write_text(json.dumps(jobs))
     # Full per-orientation witness metadata is bulk, not a multi-megabyte receipt.
