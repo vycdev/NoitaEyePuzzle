@@ -23,6 +23,7 @@ class MatrixWords:
   if resource.getrusage(resource.RUSAGE_SELF).ru_maxrss>4*1024**3:raise Cap('OWN_RSS_4_GIB')
  def progress(self,phase):
   self.progress_data=dict(phase=phase,seconds=self.elapsed(),rounds=self.rounds,clauses=self.nc,variables=self.ids.top,word_equations=self.products,function_gates=len(self.gates),function_rows=self.expansions,path_conflict_clauses=self.cuts,solver=self.s.accum_stats(),peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,workers=1)
+  self.progress_data.update(group_permutations=len(getattr(self,'group_words',{})),fold=getattr(self,'fold_stats',None))
   write(str(self.output)+'.progress.json',self.progress_data);self.last=self.elapsed()
  def clause(self,*lits):
   if self.true in lits:return
@@ -91,6 +92,7 @@ class MatrixWords:
   self.known=known
   for i in range(len(groups)):self.x.append(self.constant(known[i],a) if i in known else self.onehot(a))
   self.cells=[[roots[b,t] for t in range(len(row))] for b,row in enumerate(ct)]
+  if p.get('fold_words') and not self.fold_setup(fq):return False
   self.group_words={};self.group_values=[]
   if p.get('group_words',0):
    freq=collections.Counter()
@@ -107,6 +109,36 @@ class MatrixWords:
   # Low-work deterministic phase choice; no source-language routing or answers.
   phases=[M[i][i] for M in self.action for i in range(n) if M[i][i]!=self.true];self.s.set_phases(phases)
   return True
+ def rotatevec(self,vec,d):return [vec[(i-d)%self.n] for i in range(self.n)]
+ def fold_setup(self,fixed_q):
+  from tc1245_fold import build,Contradiction
+  try:
+   g,uf,components,observations,stats=build(self.n,self.a,self.rs,self.ct,self.cells,self.known,self.literal_T,fixed_q,self.checktime)
+  except Contradiction as e:
+   self.fold_stats=dict(contradiction=str(e));return False
+  self.fold_stats=stats;rootterms={};self.progress('fold_graph_entailed')
+  for component,members in sorted(components.items()):
+   self.checktime();members=sorted(members);numeric=[(r,d) for r,d in members if g.value[r]>=0];names=[(r,d) for r,d in members if g.glyph[r]>=0]
+   if numeric:
+    r,d=numeric[0];base=self.constant((g.value[r]-d)%self.n)
+   elif names:
+    r,d=names[0];base=self.rotatevec(self.q[g.glyph[r]],-d)
+   else:base=self.onehot(self.n)
+   for r,d in members:
+    vec=self.rotatevec(base,d);rootterms[r]=self.term(('fold',r),vec)
+    if g.value[r]>=0:self.equal(vec,self.constant(g.value[r]))
+    if g.glyph[r]>=0:self.equal(vec,self.q[g.glyph[r]])
+  for ei,(u,label,v) in enumerate(g.triples()):
+   if ei%256==0:self.checktime()
+   if label==0:continue
+   x,y=rootterms[u],rootterms[v];xv=self.terms[x];yv=self.terms[y]
+   if label in self.literal_T:
+    out=[None]*self.n
+    for p,image in enumerate(self.literal_T[label]):out[(image+1)%self.n]=xv[p]
+    self.equal(out,yv)
+   elif self.true in xv:self.equal(self.shift(self.action[label][xv.index(self.true)]),yv)
+   else:self.gates.append(dict(letter=('c',label),x=x,y=y,rows=set()))
+  self.active_obs.update(observations);self.products+=len(observations);return True
  def val(self,v,model):
   for i,l in enumerate(v):
    if (l>0 and l in model) or (l<0 and -l not in model):return i

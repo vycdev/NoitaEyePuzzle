@@ -65,6 +65,19 @@ def partial():
   if i%4==3:p['fixed_actions']['1']=[1,0]+list(range(2,n))
   want=expected(p);out,r=call('partial_oracle'+str(i),p,30);got={(tuple(map(tuple,x['T'])),tuple(x['q']),tuple(map(tuple,x['plaintext']))) for x in out['keys']};assert out['complete'] and got==want;rows.append(r|dict(exact_keys=len(want),agreement=True))
  dump('PARTIAL_ACTION_ORACLE1245',dict(status='PASS',cases=12,rows=rows))
+def fold_projection():
+ from tc1245_fold import complete_facts,Contradiction,local_legal
+ cases=[]
+ for n in range(3,8):
+  rs=banks(n,2);perms=[list(p) for p in itertools.permutations(range(n)) if local_legal(list(p),1,rs)]
+  for i in range(200):
+   rng=random.Random(1245000007000+n*1000+i);p=rng.choice(perms);facts={j:p[j] for j in range(n) if rng.random()<.6}
+   if i%4==0 and facts:facts[rng.choice(list(facts))]=rng.randrange(n)
+   want=[p for p in perms if all(p[j]==v for j,v in facts.items())]
+   try:r=complete_facts(n,1,rs,facts);assert want;assert all(all(p[j]==v for p in want) for j,v in r['forced'].items());assert not r['enumerated'] or r['candidates']==len(want)
+   except Contradiction:assert not want
+   cases.append(dict(n=n,i=i,complete_keys=len(want)))
+ dump('FOLD_ACTION_PROJECTION1245',dict(status='PASS',cases=len(cases),rows=cases))
 def main():
  clock('stage2_controls_begin');oracle('matrix');oracle('explain');domain();roundtrips();faults();dump('CONTROLS1245',dict(utc=utc(),status='PASS',oracle_cases=60,action_domain_censuses=5,fullsize_roundtrips=30,faults=6,characters=30810));checkpoint('Stage2 exact controls')
 if __name__=='__main__':globals()[sys.argv[1] if len(sys.argv)>1 else 'main']()

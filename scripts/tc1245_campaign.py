@@ -2,21 +2,23 @@
 from tc1245_model import *
 def snapshot(name,options=None,description='',base=None):
  clock('freeze_'+name);folder=G/'frozen'/name;folder.mkdir(parents=True,exist_ok=True);files=[]
- for fn in ('tc1245_common.py','tc1245_model.py','tc1245_sat.py'):
-  target=folder/fn;assert not target.exists();source=G/'frozen'/base/fn if base else ROOT/'scripts'/fn;shutil.copyfile(source,target);files.append(pin(target))
+ for fn in ('tc1245_common.py','tc1245_model.py','tc1245_sat.py','tc1245_fold.py'):
+  target=folder/fn;assert not target.exists();source=G/'frozen'/base/fn if base else ROOT/'scripts'/fn
+  if not source.exists() and base and fn=='tc1245_fold.py':continue
+  shutil.copyfile(source,target);files.append(pin(target))
  d=dict(utc=utc(),name=name,code=files,options=options or {},description=description,cap_seconds=600,budget_includes='Spawn, imports, JSON parse, model construction, solver search, candidate replay. No candidate after600s accepted.',source=pin(R/'SOURCES1245.json'),skeleton=pin(R/'DISCOVERY_ROOT1245.json'),owner='>=98% and all residuals certified by legal key exact re-encryption of identical full ciphertext.',strict='Exact named plaintext; equivalent keys count.',selection='First complete independently verified legal key; no language or answer routing.',null='Two paired24-swap isomorph/first49/histogram/no-double preserving controls. Conservatively, any legal null key fails the null criterion; zero outputs means zero readable outputs. No population false-positive claim.',blinding='Procedural input/answer directories in one executor, not OS-enforced isolation; all outputs sealed before any answer file is opened for grading.',max_workers=2)
  dump('FREEZE_'+name+'1245',d);return d
-def prepare(name,kind='S3',rung='K',pilot=False,seed_base=None,engine='matrix',options=None):
+def prepare(name,kind='S3',rung='K',pilot=False,seed_base=None,engine='matrix',options=None,role='development',gate=False):
  clock('prepare_'+name);freeze=read(R/('FREEZE_'+name+'1245.json'));assert subprocess.check_output(['git','show','HEAD:'+str((R/('FREEZE_'+name+'1245.json')).relative_to(ROOT))])==(R/('FREEZE_'+name+'1245.json')).read_bytes(),'FREEZE_MUST_BE_COMMITTED_AND_PUSHED_BEFORE_PLANT'
  base=seed_base or 1245001000000;langs=('EN','FI') if pilot else ('EN','EN','FI','FI');cases=[];plants=[]
  for i,lang in enumerate(langs):
-  seed=base+i;p,a=plant(lang,seed,kind=kind);p['crib']=crib(a['plaintext'],rung,kind)
+  seed=base+i;p,a=plant(lang,seed,role=role,kind=kind);p['crib']=crib(a['plaintext'],rung,kind)
   if rung=='K':p['fixed_q']=a['q']
   p.update(freeze['options']);p.update(options or {});p['engine']=engine;p['cap']=600;tag=name+'_plant'+str(i);ip=G/'inputs'/(tag+'.json');ap=G/'answers'/(tag+'.json');assert not ip.exists() and not ap.exists();write(ip,p);write(ap,a);cases.append(dict(tag=tag,type='plant',rung=rung,skeleton=kind,seed=seed,input=pin(ip),answer=pin(ap)));plants.append((p,a))
  if not pilot:
-  for j,idx in enumerate((0,2)):
+  for j,idx in enumerate((0,1,2,3) if gate else (0,2)):
    p,a=plants[idx];np,cert=matched_null(p,base+500+j,kind);tag=name+'_null'+str(j);ip=G/'inputs'/(tag+'.json');write(ip,np);dump('NULL_CERT_'+tag+'1245',cert);cases.append(dict(tag=tag,type='null',rung=rung,skeleton=kind,input=pin(ip),null_certificate=pin(R/('NULL_CERT_'+tag+'1245.json'))))
- dump('INPUTS_'+name+'1245',dict(utc=utc(),name=name,pilot=pilot,engine=engine,cases=cases,solver=freeze['code'],options=freeze['options']));return cases
+ dump('INPUTS_'+name+'1245',dict(utc=utc(),name=name,pilot=pilot,engine=engine,role=role,gate=gate,cases=cases,solver=freeze['code'],options=freeze['options']));return cases
 def run(name):
  clock('run_'+name);cohort=read(R/('INPUTS_'+name+'1245.json'));fr=read(R/('FREEZE_'+name+'1245.json'));solver=G/'frozen'/name/'tc1245_sat.py';rows=[]
  for f in fr['code']:assert pin(ROOT/f['path'])==f
@@ -63,7 +65,7 @@ def grade(name):
     k=out['keys'][0];count=sum(x==y for row,z in zip(k['plaintext'],a['plaintext']) for x,y in zip(row,z));record.update(correct=count,total=1027,accuracy=count/1027,owner=count>=math.ceil(.98*1027),strict=count==1027,exact=count==1027,residual_equivalence_certified=True,certificate='Both legal keys re-encrypt their own plaintext to exactly the same nine-body ciphertext. Every residual is therefore in the stated ciphertext-equivalence class.')
   else:record['returned_readable_text']=bool(out['keys']);record['null_conservative_key_failure']=bool(out['keys'])
   rows.append(record)
- plants=[r for r in rows if r['type']=='plant'];nulls=[r for r in rows if r['type']=='null'];owner=sum(r['owner'] for r in plants);strict=sum(r['strict'] for r in plants);badnull=sum(r['returned_readable_text'] for r in nulls);powered=len(plants)==4 and len(nulls)==2 and owner>=3 and badnull==0;d=dict(utc=utc(),name=name,pilot=cohort['pilot'],plants=len(plants),nulls=len(nulls),owner=owner,strict=strict,null_readable=badnull,POWERED=powered,rows=rows);dump('GRADE_'+name+'1245',d);print(json.dumps({k:v for k,v in d.items() if k!='rows'}),flush=True);return d
+ plants=[r for r in rows if r['type']=='plant'];nulls=[r for r in rows if r['type']=='null'];owner=sum(r['owner'] for r in plants);strict=sum(r['strict'] for r in plants);badnull=sum(r['returned_readable_text'] for r in nulls);powered=len(plants)==4 and len(nulls)==(4 if cohort.get('gate') else 2) and owner>=3 and badnull==0;d=dict(utc=utc(),name=name,pilot=cohort['pilot'],rung=cohort['cases'][0]['rung'],skeleton=cohort['cases'][0]['skeleton'],gate=cohort.get('gate',False),plants=len(plants),nulls=len(nulls),owner=owner,strict=strict,null_readable=badnull,POWERED=powered,rows=rows);dump('GRADE_'+name+'1245',d);print(json.dumps({k:v for k,v in d.items() if k!='rows'}),flush=True);return d
 def pilot_freeze():
  clock('stage3_pilot_freeze');assert read(R/'CONTROLS1245.json')['status']=='PASS'
  for kind in ('S3','DISCOVERY'):
