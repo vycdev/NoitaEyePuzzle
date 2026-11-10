@@ -40,6 +40,11 @@ def roundtrips():
  for i in range(30):
   kind='S3' if i<15 else 'DISCOVERY';lang='EN' if i%2==0 else 'FI';p,a=plant(lang,1245000001000+i,kind=kind);p.update(crib=crib(a['plaintext'],'K',kind),fixed_key=dict(T=a['T'],q=a['q']));out,r=call('roundtrip'+str(i),p,15);assert out['status']=='SAT' and out['keys'][0]['plaintext']==a['plaintext'];rows.append(r)
  dump('ROUNDTRIPS1245',dict(utc=utc(),status='PASS',cases=30,characters=30*1027,rows=rows))
+def unhinted():
+ rows=[]
+ for i in range(30):
+  kind='S3' if i<15 else 'DISCOVERY';p,a=plant('EN' if i%2==0 else 'FI',1245000003000+i,kind=kind);p['fixed_key']=dict(T=a['T'],q=a['q']);out,r=call('unhinted_roundtrip'+str(i),p,15);assert out['status']=='SAT' and out['keys'][0]['plaintext']==a['plaintext'];rows.append(r)
+ dump('UNHINTED_ROUNDTRIPS1245',dict(utc=utc(),status='PASS',cases=30,characters=30810,plaintext_cells_supplied=0,rows=rows))
 def faults():
  clock('fullsize_faults');rows=[]
  for i,lang in enumerate(('EN','FI')):

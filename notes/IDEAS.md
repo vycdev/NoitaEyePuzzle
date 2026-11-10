@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1245 -->
 ## Daily summary — November 10, 2026, step 1245
 
-We are testing a different way to recover the card puzzle actions from practice text.
-We reserved new English and Finnish stories and separate books for a later recovery check.
-The independent repeated-passage selection is being checked alongside the earlier selection.
-Every proposed key must reproduce all nine practice messages exactly.
-No readable Eye text has appeared, and real-message fitting remains gated.
+We built a different solver that treats every card action as a complete rearrangement.
+The new solver passed all sixty small puzzle checks and thirty full practice round trips.
+The broader repeated-passage assumption needs at least four changed copied cells in a weaker consistency model.
+The first full-text practice pilots are being measured before any easier information level is removed.
+No readable Eye text has appeared, and real-message fitting remains behind the recovery gate.
 <!-- END_DAILY_STEP1245 -->
 
 <!-- BEGIN_DAILY_STEP1242 -->
@@ -27925,3 +27925,16 @@ Twelve corrected copied-pattern designs and 9 further variants were tested under
 |1|1243-TAIL7|Frozen causal-reader variant of closest corrected design; 22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
 |1|1243-TAIL8|Frozen causal-reader variant of closest corrected design; 21 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](MARATHON113_20261110.md).|
 |1|1243-LEGACY-GEOMETRY|Obsolete 54/57/60 entry adapter; all original receipts retained.|UNCLEAR: uncredited for canonical task fulfillment; 2 legacy Eye 0 key calls not included above. [Correction](MARATHON113_20261110.md).|
+
+
+<!-- BEGIN_TCACT_ROWS1245 -->
+### TCACT — step 1245
+
+|Tier1 idea|Expected observation / test|Result and scope|
+|---|---|---|
+|Action-matrix SAT for TC/K0|A different complete action representation may solve known-text keys before opening-only recovery; exact reduced/full-key/fault controls first.|UNCLEAR for recovery/exclusion. Both arms match30/30prior complete finite key sets; five complete action domains agree;30/30fresh full-size keys replay30,810characters and6/6faults reject. [Report](TCACT_20261110.md).|
+|Independent404-tie discovery source root|Literal copied passages must admit bijective transported charts.|NOTHING for the literal expanded source premise:9/9Eye/parent roots contradict. Exact Eye relaxation repair minimum4; parent0minimum11; seven other repair searches cap with lower bounds8–15. No full-key or actual-plaintext minimum claim.|
+|pilot_DISCOVERY|Fresh sealed 2plants/0paired nulls,600seconds/case.|UNCLEAR: owner0/2, strict0/2; null legal outputs0/0; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|pilot_S3|Fresh sealed 2plants/0paired nulls,600seconds/case.|UNCLEAR: owner0/2, strict0/2; null legal outputs0/0; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|Gate and actual-input route|A powered L49,OT12orRrung, then a separately frozen fresh4+4gate, is required.|NOT_RUN unless separately recorded; no fitted Eye call or readable Eye text at this checkpoint.|
+<!-- END_TCACT_ROWS1245 -->

@@ -80,6 +80,14 @@ class MatrixWords:
      k=roots[b,t]
      if k in known and known[k]!=v:return False
      known[k]=v
+  if ft is not None and fq is not None:
+   text=decode(ct,pulls(ft,n),fq,n,a)
+   if text is None:return False
+   for b,row in enumerate(text):
+    for t,v in enumerate(row):
+     k=roots[b,t]
+     if k in known and known[k]!=v:return False
+     known[k]=v
   self.known=known
   for i in range(len(groups)):self.x.append(self.constant(known[i],a) if i in known else self.onehot(a))
   self.cells=[[roots[b,t] for t in range(len(row))] for b,row in enumerate(ct)]
