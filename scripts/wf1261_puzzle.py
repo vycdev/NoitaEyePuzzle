@@ -20,5 +20,5 @@ def corpus(lang,role):
 model.corpus=corpus
 ORDER=list(range(1,27))
 def plant(lang,seed,s,cap=600,role='pilot',supplied=False):
- p,a=model.plant(lang,seed,role=role,kind='S3',support=s);p.update(crib=a['plaintext'],fixed_actions={str(j):rr for j,rr in enumerate(a['T']) if supplied or j==0},cap=cap,engine='matrix',fold_words=True,fixed_q=a['q'],support=s)
+ p,a=model.plant(lang,seed,role=role,kind='S3',support=s);p.update(crib=a['plaintext'],fixed_actions={str(j):rr for j,rr in enumerate(a['T']) if supplied or j==0},cap=cap,engine='matrix',fold_words=True,fixed_q=a['q'],support=s,method='width_project')
  return p,a

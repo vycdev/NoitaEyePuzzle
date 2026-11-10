@@ -1,0 +1,57 @@
+{
+  "baseline_commit": "7890246f2",
+  "before_calls": true,
+  "code": [
+    {
+      "bytes": 5427,
+      "path": "scripts/wf1261_baseline.py",
+      "sha256": "db38fc399048d59881532daa7aef9785c3df770d890a68b7350779b853674c8f"
+    },
+    {
+      "bytes": 11396,
+      "path": "scripts/wf1261_solver.py",
+      "sha256": "7634fd4251d35de02f02cada6127b1b7a79968497371da0358e76c78e8c8978a"
+    },
+    {
+      "bytes": 5095,
+      "path": "scripts/wf1261_diagnose.py",
+      "sha256": "75643402bee42aa85141f8d032baab5f3019a4f27946bb302404a1a34cef30b0"
+    }
+  ],
+  "inputs": [
+    {
+      "answer": {
+        "bytes": 34428,
+        "path": "generated/wd1259/answers/width6_plant0_EN.json",
+        "sha256": "5a8a99f0eaa458c272956f95da0ce7f81f5f44c1e3eb42440c3c23a7e603803c"
+      },
+      "input": {
+        "bytes": 55396,
+        "path": "generated/wd1259/inputs/width6_plant0_EN.json",
+        "sha256": "5280af40beaa0b8ba29b9bf11a4329fe4709acb40982555fb4b909982adebafd"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 34470,
+        "path": "generated/wd1259/answers/width6_plant1_FI.json",
+        "sha256": "1b5fc12546295eeeea1d950a3fdf6e7192b0c1989ff11b6a3a6336034597ebf0"
+      },
+      "input": {
+        "bytes": 55418,
+        "path": "generated/wd1259/inputs/width6_plant1_FI.json",
+        "sha256": "2b855250cd4b8fe24b3a604fe8224b5d2cc5fb367611686f98bde8c53bd6c79a"
+      }
+    }
+  ],
+  "per_call_cap": 600,
+  "soft_iterations": 240,
+  "soft_seconds": 120,
+  "utc": "2026-11-10T15:48:00.604706+00:00",
+  "variants": [
+    "true support mask only, values fitted",
+    "true onehot tables only to converter",
+    "unassisted seeds1254,2254,3254,4254"
+  ],
+  "workers": 2
+}

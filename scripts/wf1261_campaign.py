@@ -4,13 +4,15 @@ from wf1261_solver import *
 _tree=ast.parse(subprocess.check_output(['git','show','ccc8810b5:scripts/rx1254_pilot.py'],text=True));exec(compile(ast.Module(body=[x for x in _tree.body if isinstance(x,ast.FunctionDef) and x.name in ('queried','accuracy')],type_ignores=[]),'pinned1254diagnostics','exec'),globals())
 
 def freeze():
- clock('stage2_freeze');assert read(R/'CONTROLS1261.json')['status']=='PASS'
- code=[pin(p)for p in sorted((ROOT/'scripts').glob('wf1261_*.py')) if p.name not in ('wf1261_finish.py','wf1261_audit.py')]
- dump('FREEZE1261',dict(utc=utc(),before_fresh_plants=True,code=code,law='W(s): independent uniform derangement of uniform s-card subset, conditioned on reader exclusion; T0=id; all26 other letters support s.',converter=dict(threshold=MASS,threshold_measure='1-diagonal probability (total offdiagonal row mass)',support_pool='Above-threshold rows in descending mass, pad with remaining descending mass, keep exactly s; no true support supplied.',Murty=RANK,beam=BEAM,assumptions=MAX_ASSUMPTIONS,identity_assumptions=0,restriction='Heuristic row subset constrains assignment only; SAT retains every legal support-s move.',SAT='Inherited exact engine, exact-s cardinality instead of radius2, conservative bijection fold without narrow support pruning.'),soft=dict(seconds=120,iterations=240,seed=1254,change='Expected initial moved rows=s instead of4; other smoother and priors unchanged.'),success='2/2 exact whole-message replay and aggregate planted-path queried moved-row top1>=.90 plants,<=.10 whole-text shuffles.',budget=dict(inclusive_seconds=600,workers=1,threads=1),ladder='4,8,16; if16passes24,32 stoppingfirstfailure; if8passes16fails test12; no below8bisection if8fails. Highestpassing>=8 receives fresh4plant2matchednull cohort.',cohort='Largestpassing s;2EN2FI from reserved cohort works; outputs sealed before grading. Report x/4 and null exact replay counts, no Eye authorization.',seed_scheme='1261000100000+s*100+i pilots;1261000200000+s*100+i cohort;1261000300000+s*100+i shuffles',synthetic_only=True,no_eye=True,procedural_not_OS_blinding=True))
- checkpoint('Freeze generalized converter and width-ladder success rule')
+ clock('stage2_freeze_before_any_new_plant');assert (R/'DIAGNOSIS1261.json').exists()
+ code=[pin(ROOT/f'scripts/wf1261_{v}.py') for v in ('common','baseline','soft','solver','model','fold','sat','puzzle','campaign','controls','diagnose')]
+ input_pins=[pin(ROOT/p)for p in ('results/cleanroom_1242_20261110/S3_CONTRACT_REPLAY1242.json','results/coreskel3_1225_20261109/SKELETON1225.json','results/tcwidefix_1261_20261110/SOURCES1261.json','results/tcwidefix_1261_20261110/SOURCE_ALIAS_AUDIT1261.json')]
+ dump('FREEZE1261',dict(utc=utc(),before_any_fresh_plant=True,code=code,input_pins=input_pins,law='W(s), k26; independent uniform exact-s derangements; identity T0; inherited reader exclusions. Whole text and names supplied.',one_change='KL project each letter table to expected moved mass s throughout fitting; no unknown support supplied or permanently masked.',unchanged=dict(converter='1259 exact-s chosen-support Murty top8,beam64,128 retractable moved rows',soft='Same counts,prior,damping,temperature,three deterministic restarts,max240iterations,120s',exact='Pinned1259 support-s SAT and physical/pull/decoder replay'),soft=dict(seconds=120,iterations=240,seed=1254,projection_iterations=80,projection_tolerance=1e-7),budget=dict(inclusive_seconds=600,workers=2,threads_per_worker=1),success='At each width, both plants certified by exact replay of every message, aggregate queried moved-row top1>=.90 plants and<=.10 shuffles. No cohort unless some s>=6passes2/2.',ladder='5,6,8; if8passes12then16; stop firstfailure with support/value/conversion anatomy.',cohort='Largestpassing>=6:4freshplants2EN2FI from reserved cohort works+2matchednulls,600s each;seal all outputs before grading;report x/4.',checks='10knownkey1027charactercontrols;3fittedtiny exactsets;s6/s8 fitted small;one old1259s4 supplied-text recovery;2injectedfaults. Stop immediately on failed check; no tuning.',seeds='1261000001000+i known;1261000002000+i tiny;1261000003000+s small;1261000100000+s*100+i pilots;1261000200000+s*100+i cohort;1261000300000+s*100+i shuffle',synthetic_only=True,no_eye=True,no_gate_credit=True,procedural_not_OS_blinding=True))
+ checkpoint('Freeze single width-aware fix and checks before fresh plants')
 
 def ensure_freeze():
- for x in read(R/'FREEZE1261.json')['code']:assert pin(ROOT/x['path'])==x
+ frozen=read(R/'FREEZE1261.json')
+ for x in frozen['code']+frozen['input_pins']:assert pin(ROOT/x['path'])==x
 
 def make_cases(name,s,seed,count=2,controls=False,nulls=False):
  clock('prepare_'+name);ensure_freeze();cases=[];packets=[];langs=['EN','FI']if count==2 else ['EN','EN','FI','FI']
@@ -26,9 +28,9 @@ def make_cases(name,s,seed,count=2,controls=False,nulls=False):
  dump('INPUTS_'+name,dict(utc=utc(),support=s,cases=cases,before_solver_calls=True));return cases
 
 def run_cases(name,cases):
- rows=[]
- for c in cases:
-  p=read(ROOT/c['input']['path']);assert pin(ROOT/c['input']['path'])==c['input'];out,r=launch(c['tag'],p);rows.append(dict(r,type=c['type'],k=c['k']));dump('CALLS_'+name,dict(utc=utc(),rows=rows))
+ from wf1261_diagnose import batch
+ for c in cases:assert pin(ROOT/c['input']['path'])==c['input']
+ done=batch([(c['tag'],read(ROOT/c['input']['path']))for c in cases]);rows=[dict(done[c['tag']],type=c['type'],k=c['k'])for c in cases];dump('CALLS_'+name,dict(utc=utc(),rows=rows))
  seal=[]
  for r in rows:
   x=dict(r);op=ROOT/r['output']['path']
@@ -76,22 +78,18 @@ def bits(s,n=83):
  one=math.log2(math.comb(n,s)*d1)
  return dict(support=s,bits_per_move=one,unknown_moves=26,key_bits=26*one,text_bits=6550,ratio=26*one/6550,scope='Unconditioned support-s counting estimate C(83,s)*!s perletter; inherited reader exclusions reduce it. Names and whole text supplied, q not counted.')
 def main():
- clock('stage2_begin');ensure_freeze();done=[];highest=None
- def rung(s):
-  nonlocal highest
-  clock('width_'+str(s));name='width'+str(s);cases=make_cases(name,s,1261000100000+s*100,controls=True);rows=run_cases(name,cases);g=grade(name,cases,rows);passed=g['certified']==2 and g['aggregate']['plant']['moved_top1_accuracy']>=.90 and g['aggregate']['shuffle']['moved_top1_accuracy']<=.10
-  d=dict(support=s,passed=passed,certified=g['certified'],plants=2,plant_moved_top1=g['aggregate']['plant']['moved_top1_accuracy'],shuffle_moved_top1=g['aggregate']['shuffle']['moved_top1_accuracy'],counting=bits(s));done.append(d)
-  if passed:highest=s
+ clock('stage3_begin');ensure_freeze();assert read(R/'CONTROLS1261.json')['status']=='PASS';done=[];highest=None
+ for width in (5,6,8,12,16):
+  clock('stage3_width_'+str(width));name='width'+str(width);cases=make_cases(name,width,1261000100000+width*100,controls=True);rows=run_cases(name,cases);g=grade(name,cases,rows);passed=g['certified']==2 and g['aggregate']['plant']['moved_top1_accuracy']>=.90 and g['aggregate']['shuffle']['moved_top1_accuracy']<=.10
+  row=dict(support=width,passed=passed,certified=g['certified'],plants=2,plant_moved_top1=g['aggregate']['plant']['moved_top1_accuracy'],shuffle_moved_top1=g['aggregate']['shuffle']['moved_top1_accuracy'],counting=bits(width));done.append(row)
+  if passed:highest=width
   else:anatomy(name,g)
-  dump('LADDER1261',dict(utc=utc(),rows=done,highest_passing=highest));clock('width_'+str(s)+'_complete');checkpoint('Width '+str(s)+' sealed plants and shuffle controls graded');return passed
- if rung(4) and rung(8):
-  if rung(16):
-   if rung(24):rung(32)
-  else:rung(12)
+  dump('LADDER1261',dict(utc=utc(),rows=done,highest_passing=highest));clock('stage3_width_'+str(width)+'_complete');checkpoint('Width '+str(width)+' sealed plants and shuffle controls graded')
+  if not passed:break
  cohort=None
- if highest and highest>=8:
-  clock('stage3_cohort');name='cohort'+str(highest);cases=make_cases(name,highest,1261000200000+highest*100,count=4,nulls=True);rows=run_cases(name,cases);g=grade(name,cases,rows);cohort=dict(support=highest,certified=g['certified'],plants=4,nulls=2,null_legal=g['null_legal']);dump('COHORT1261',cohort);checkpoint('Largest passing width fresh sealed cohort graded')
- dump('FINAL1261',dict(utc=utc(),done=done,largest_passing=highest,cohort=cohort,stop='FIRST_FAILURE_AFTER_DECLARED_BISECTION_OR_LADDER_END',elapsed=clock('campaign_complete'),readable_eye=False))
+ if highest is not None and highest>=6:
+  clock('stage4_cohort');name='cohort'+str(highest);cases=make_cases(name,highest,1261000200000+highest*100,count=4,nulls=True);rows=run_cases(name,cases);g=grade(name,cases,rows);cohort=dict(support=highest,certified=g['certified'],plants=4,nulls=2,null_legal=g['null_legal']);dump('COHORT1261',cohort);checkpoint('Largest passing width fresh sealed cohort graded')
+ dump('FINAL1261',dict(utc=utc(),done=done,largest_passing=highest,cohort=cohort,stop='FIRST_FAILURE_OR_LADDER_END',elapsed=clock('campaign_complete'),readable_eye=False))
 if __name__=='__main__':
  if len(sys.argv)>1 and sys.argv[1]=='freeze':freeze()
  else:main()

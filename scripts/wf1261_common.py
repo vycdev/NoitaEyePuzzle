@@ -27,7 +27,9 @@ def clock(stage,metadata=False):
 def defs(path,names,ns):
  nodes=[n for n in ast.parse((ROOT/path).read_text()).body if isinstance(n,(ast.FunctionDef,ast.ClassDef)) and n.name in names];assert {n.name for n in nodes}==set(names);exec(compile(ast.Module(body=nodes,type_ignores=[]),path,'exec'),ns)
 def checkpoint(label,ledger=False):
- clock('checkpoint_'+label,True);paths=['scripts/wf1261*','results/tcwidefix_1261_20261110','notes/TCWIDEFIX_20261110.md','notes/pending/step1261_IDEAS_ROWS.md']
+ clock('checkpoint_'+label,True);paths=['scripts/wf1261*','generated/wf1261/.gitignore','results/tcwidefix_1261_20261110','notes/TCWIDEFIX_20261110.md','notes/pending/step1261_IDEAS_ROWS.md']
+ # Lane1 may already have folded and removed this lane's pending file.
+ paths=[p for p in paths if '*' in p or (ROOT/p).exists()]
  assert not ledger,'SIDE_LANE_NO_SHARED_LEDGER'
  subprocess.run(['git','add','-A','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
