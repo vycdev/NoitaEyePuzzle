@@ -1,4 +1,4 @@
-Twelve corrected copied-pattern designs and 6 further variants were tested under the original skeleton, while all twelve also received a separate expanded-skeleton admission panel. No readable Eye text appeared; 1 canonical designs showed the required Eye-survives contrast, 0 its inverse, and 6 complete gated Eye searches found zero legal keys.
+Twelve corrected copied-pattern designs and 7 further variants were tested under the original skeleton, while all twelve also received a separate expanded-skeleton admission panel. No readable Eye text appeared; 1 canonical designs showed the required Eye-survives contrast, 0 its inverse, and 7 complete gated Eye searches found zero legal keys.
 
 |Tier|ID|Hypothesis and overlap|Result|
 |---|---|---|---|
@@ -19,5 +19,6 @@ Twelve corrected copied-pattern designs and 6 further variants were tested under
 |1|1243-TAIL2|Frozen causal-reader variant of closest corrected design;22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](../MARATHON113_20261110.md).|
 |1|1243-TAIL3|Frozen causal-reader variant of closest corrected design;22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](../MARATHON113_20261110.md).|
 |1|1243-TAIL4|Frozen causal-reader variant of closest corrected design;22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](../MARATHON113_20261110.md).|
-|1|1243-TAIL5|Frozen causal-reader variant of closest corrected design;22 joint bits.|UNCLEAR: NO_CONTRAST; gate pending; Eye legal keysnot run. [Report](../MARATHON113_20261110.md).|
+|1|1243-TAIL5|Frozen causal-reader variant of closest corrected design;22 joint bits.|NOTHING (scoped finite seed set): NO_CONTRAST; gate PASS; Eye legal keys 0. [Report](../MARATHON113_20261110.md).|
+|1|1243-TAIL6|Frozen causal-reader variant of closest corrected design;22 joint bits.|UNCLEAR: INCOMPLETE; gate pending; Eye legal keysnot run. [Report](../MARATHON113_20261110.md).|
 |1|1243-LEGACY-GEOMETRY|Obsolete 54/57/60 entryadapter; all original receipts retained.|UNCLEAR: uncredited for canonical task fulfillment;2 legacy Eye 0 keycalls not included above. [Correction](../MARATHON113_20261110.md).|
