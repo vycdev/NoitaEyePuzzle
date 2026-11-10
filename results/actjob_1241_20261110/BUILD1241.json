@@ -1,0 +1,34 @@
+{
+  "base_commit": "b002da3ae",
+  "binaries": [
+    {
+      "bytes": 76328,
+      "path": "generated/aj1241/baseline",
+      "sha256": "76ca1a9ae58967ab3958e9be698b0bba2d683c6c337dc5847de3a6a7047f86ad"
+    },
+    {
+      "bytes": 77480,
+      "path": "generated/aj1241/solver",
+      "sha256": "2f8407d1b11b45a6482c7e9f6bf1224ec1034b5bc7f3f8d946bcf5a5c68f1211"
+    }
+  ],
+  "change": "Pinned r1 engine, variant1. Widths512/2048/8192 at300;2048/8192/32768 at1200;8192/32768/131072 at3600. Same15/30/55percent restarts. Poll clock at every state; save deepest partial; getrusage RSS. No changed model or propagation. Approx2GiB live state upper bound atlargestwidth, under6GB/worker.",
+  "sources": [
+    {
+      "bytes": 11544,
+      "path": "generated/aj1241/pinned_solver.cpp",
+      "sha256": "0c0a7a69a2e3146725b3ae6181284d7d74d39cbf7e2b54d824144d5472ea7606"
+    },
+    {
+      "bytes": 13566,
+      "path": "generated/aj1241/pinned_solver_r1.cpp",
+      "sha256": "7e51b93422b41e4e6248cad2edc815a6bea181449ad83437092fcf4e59b07ea0"
+    },
+    {
+      "bytes": 14054,
+      "path": "scripts/aj1241_solver.cpp",
+      "sha256": "9e3212c52091e59e5a7965093bafa3d39570596b7b344bfae3d68f4883459b69"
+    }
+  ],
+  "utc": "2026-11-10T02:11:43.593563+00:00"
+}
