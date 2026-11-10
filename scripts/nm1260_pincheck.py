@@ -2,7 +2,7 @@
 from nm1260_solver import *
 
 def main():
- clock('stage1_exact1256input');ctrl=read(R/'CONTROLS1260.json');ladder=read(R/'LADDER_CONTROLS1260.json')['rows'];assert len(ladder)==6 and all(read(ROOT[r['output']['path'])['keys'] for r in ladder),'NAMES_UNKNOWN_QUALIFICATION_FAILED'
+ clock('stage1_exact1256input');ctrl=read(R/'CONTROLS1260.json');ladder=read(R/'LADDER_CONTROLS1260.json')['rows'];assert len(ladder)==6 and all(read(ROOT/r['output']['path'])['keys'] for r in ladder),'NAMES_UNKNOWN_QUALIFICATION_FAILED'
  source=ROOT/'generated/rd1256/inputs/pilot26_plant1_FI.json';expected=next(c['input'] for c in read(ROOT/'results/tcround_1256_20261110/INPUTS_pilot26.json')['cases'] if c['tag']=='pilot26_plant1_FI');assert pin(source)==expected
  # The already-started controller had loaded its earlier fresh-development
  # adapter. Preserve that probe, and perform the specifically requested pin.

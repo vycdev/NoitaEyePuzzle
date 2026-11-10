@@ -1,10 +1,5 @@
 {
-  "known_roundtrips": 10,
-  "names_unknown_certified": 6,
-  "rejected_faults": 2,
-  "status": "PASS",
-  "stop": null,
-  "supplied_names_k26": {
+  "extra_fresh_supplied_names_probe": {
     "input": {
       "bytes": 55334,
       "path": "generated/nm1260/inputs/supplied_names_k26.json",
@@ -25,6 +20,38 @@
     "seconds": 494.7281262920005,
     "status": "SAT",
     "tag": "supplied_names_k26"
+  },
+  "known_roundtrips": 10,
+  "names_unknown_certified": 6,
+  "rejected_faults": 2,
+  "status": "PASS",
+  "stop": null,
+  "supplied_names_k26": {
+    "exact1256input": {
+      "bytes": 55419,
+      "path": "generated/rd1256/inputs/pilot26_plant1_FI.json",
+      "sha256": "62a7ef32c9b2ad3da90feef48a75d10f17b2cffc62fa42b724d34e34e02c8dac"
+    },
+    "input": {
+      "bytes": 55419,
+      "path": "generated/nm1260/inputs/pinned1256_names_k26.json",
+      "sha256": "62a7ef32c9b2ad3da90feef48a75d10f17b2cffc62fa42b724d34e34e02c8dac"
+    },
+    "keys": 1,
+    "log": {
+      "bytes": 12,
+      "path": "generated/nm1260/outputs/pinned1256_names_k26.log",
+      "sha256": "84f9ca64bfabb11542420b22c83b5107229983d399d563577c6df9cfd9c00c4b"
+    },
+    "output": {
+      "bytes": 326105,
+      "path": "generated/nm1260/outputs/pinned1256_names_k26.json",
+      "sha256": "263a21bad95018bdbc0fd771a532bef43d64785a6007a2b12bcc310f961d244f"
+    },
+    "peak_rss_bytes": 131022848,
+    "seconds": 125.39047274994664,
+    "status": "SAT",
+    "tag": "pinned1256_names_k26"
   },
   "tiny_sets": 4
 }
