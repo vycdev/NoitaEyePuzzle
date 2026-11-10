@@ -32,13 +32,13 @@ def main():
  base.mkdir(parents=True,exist_ok=True);out.mkdir(parents=True,exist_ok=True);sf=out/'CHECKPOINT.json';state=read(sf)if sf.exists()else dict(started_utc=utc(),rows={},attempts={});end=dt.datetime.fromisoformat(state['started_utc'])+dt.timedelta(hours=min(44,f.get('max_hours',44)));child=None
  def save(phase,current=None):write(sf,state);write(out/'PROGRESS.json',report(state,jobs,phase,current))
  try:
-  save('RUNNING')
+  save('RUNNING');end_phase=None
   for j in jobs:
    tag=j['id'];cap=j['cap_seconds']
    if tag in state['rows']:continue
    if STOP:break
-   if(dt.datetime.now(dt.timezone.utc)+dt.timedelta(seconds=cap+20))>=end:save('TIME_LIMIT',tag);break
-   if not synthetic_worker and shutil.disk_usage(ROOT).free<6*1024**3:save('PAUSED_DISK',tag);break
+   if(dt.datetime.now(dt.timezone.utc)+dt.timedelta(seconds=cap+20))>=end:end_phase='TIME_LIMIT';save(end_phase,tag);break
+   if not synthetic_worker and shutil.disk_usage(ROOT).free<6*1024**3:end_phase='PAUSED_DISK';save(end_phase,tag);break
    n=state['attempts'].get(tag,0);o=None
    if n:
     op=base/f'outputs/{tag}_a{n-1}.json';rp=base/f'logs/{tag}_a{n-1}.resource.json'
@@ -69,12 +69,12 @@ def main():
     row.update(verify(o,read(guard_pin(j['source']))['ct'],j['opening']));from cw1237_readability import score
     row['A27_v3']=score(o['plaintext']);row['readable_candidate']=j['kind']=='real'and bool(row['A27_v3']['accepted_v3'])
    state['rows'][tag]=row;save('RUNNING');print(json.dumps(dict(event='completed',id=tag,status=row['status'])),flush=True)
-   if row.get('readable_candidate'):save('STOP_READABLE_TIER2',tag);break
+   if row.get('readable_candidate'):end_phase='STOP_READABLE_TIER2';save(end_phase,tag);break
    # Real SATs require executor text inspection even if A27 does not accept
    # Finnish. Resume is a separately directed verification step.
-   if not synthetic_worker and j['kind']=='real'and o['status']=='SAT':save('STOP_REAL_SAT_TEXT_REVIEW',tag);break
+   if not synthetic_worker and j['kind']=='real'and o['status']=='SAT':end_phase='STOP_REAL_SAT_TEXT_REVIEW';save(end_phase,tag);break
   if STOP:save('STOPPED');return 143
-  phase='FINISHED'if len(state['rows'])==len(jobs)else'INCOMPLETE_OR_TEXT_REVIEW';save(phase);write(out/'RESULT.json',report(state,jobs,phase));return 0
+  phase='FINISHED'if len(state['rows'])==len(jobs)else(end_phase or'INCOMPLETE');save(phase);write(out/'RESULT.json',report(state,jobs,phase));return 0
  except Exception as e:
   write(out/'RESULT.json',report(state,jobs,'FAILED')|dict(error=repr(e)));raise
  finally:
