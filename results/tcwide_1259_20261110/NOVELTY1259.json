@@ -1,0 +1,17 @@
+{
+  "before_any_plant": true,
+  "cap": 600,
+  "different_from1258": "Independent per-letter moves; no shared base; required fitted-table end-to-end controls at s4 and s8.",
+  "family": "W(s): emit, cyclic advance, then uniform derangement of uniform s-subset; T0=id; inherited no-double reader exclusions condition the sampled moves. Other identity letters explicitly supplied only.",
+  "method": "Pinned1256 soft pass, width prior s; selected offdiagonal-mass row subset, restricted Hungarian plus Murty top8, beam64; inherited exact SAT with generalized exact support s and sound matching fold, moved-row retractable assumptions only.",
+  "no_eye": true,
+  "plan": "s4,8,16; if16passes24,32; if8passes16fails12; highestpassing>=8fresh4+2cohort; stop on correctness failure.",
+  "seeds": [
+    1259000000000,
+    1259009999999
+  ],
+  "success": "Both plants exact full-message legal replay; aggregate planted-path queried moved-row top1>=90% and shuffle<=10%.",
+  "threads": 1,
+  "utc": "2026-11-10T14:26:30.401749+00:00",
+  "workers": 1
+}
