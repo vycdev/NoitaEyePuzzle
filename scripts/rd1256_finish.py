@@ -20,7 +20,7 @@ def main():
     if field in r:assert pin(ROOT/r[field]['path'])==r[field]
    p=read(ROOT/r['input']['path']);out=read(ROOT/r['output']['path'])
    for key in out['keys']:model.verify(p,key)
- subprocess.run([PY,'-B','scripts/rd1256_replay.py'],check=True)
+ helper_start=time.monotonic();cmd=[PY,'-B','scripts/m98_1158_limit.py','120','scripts/rd1256_replay.py'];helper=subprocess.run(cmd,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=125);hp=G/'outputs'/'replay_helper.log';hp.write_text(helper.stdout);dump('HELPER1256',dict(utc=utc(),command=cmd,seconds=time.monotonic()-helper_start,returncode=helper.returncode,log=pin(hp),supervisor=pin(ROOT/'scripts/m98_1158_limit.py'),reaped=True));assert helper.returncode==0,helper.stdout;print(helper.stdout,flush=True)
  grades=[(x,read(R/('GRADE_'+x['stage']+'.json'))) for x in campaign['done']];p16=read(R/'GRADE_pilot16.json');s2=read(R/'STAGE2_1256.json');cohort=campaign.get('cohort');kstar=campaign.get('highest_pilot_2of2') if cohort and cohort['POWERED'] else None
  pct=lambda v:f'{100*v:.2f}%'
  table='|Test|Certified plants|Moved-row top-1 / top-5, plant; shuffled control|Inclusive seconds per call|\n|---|---|---|---|\n'
@@ -43,7 +43,7 @@ def main():
   answer=f"The frozen converter certifies {p16['certified']}/2 fresh k=16 supplied-text puzzles; the Stage 2 stop closes the ladder. No k20/k26 cohort or T pilot is eligible."
   nexttask='Build an exact completion of partially observed legal moves from all high-confidence moved rows, then retest fresh k=16 supplied-text puzzles.'
  elif kstar==26:
-  answer=f"The legal-move converter passes the all26-unknown K cohort: {cohort['certified']}/4 exact plants and {cohort['null_legal']}/2 legal null keys. The conditional lower-rung results are below."
+  answer=f"The legal-move converter passes the K cohort with all 26 variable moves unknown: {cohort['certified']}/4 exact plants and {cohort['null_legal']}/2 legal null keys. The conditional lower-rung results are below."
   nexttask='Extend the global soft card-table pass to learn unknown card names from supplied text, then test fresh T-rung practice puzzles.'
  else:
   answer=f"The highest 2/2 pilot is k={campaign.get('highest_pilot_2of2')}; powered cohort k* is {kstar if kstar else 'not established'} for this converter."
@@ -58,7 +58,7 @@ def main():
 {table}
 Cohort call times list four plants followed by two nulls; other rows list plants, except pilot16 which alternates plant/control.
 
-Stage 1 passes: 10/10 fresh known-key round trips (10,270 characters), 2/2 injected reset/timing faults rejected, four complete 6–8-card converter certificate sets and maximum scores equal brute force, and {ct}. Each accepted key independently passes literal physical, pull-encoder, decoder, legal-move and all-nine-body checks. Reduced checks establish correctness, not recovery power.
+Stage 1 passes: 10/10 fresh known-key round trips (10,270 characters), 2/2 injected reset/timing faults rejected, four exhaustive-mode 6–8-card legal-move/certificate sets and maximum scores equal brute force, and {ct}. Each accepted key independently passes literal physical, pull-encoder, decoder, legal-move and all-nine-body checks. Reduced checks establish correctness, not recovery power.
 
 The converter uses the pinned1254surrogate tables and scores summed row log probabilities over legal identity, 3-cycle and two-disjoint-swap moves. Rows with off-diagonal maxima ≥.01 and their strongest targets form a support pool capped at16; partial evidence is padded to8 potential completion sites by remaining row mass. This restricted search is heuristic. It retains r=8 moves per letter, tests a 64-key score-ranked beam, then supplies at most128 moved rows and zero identity rows as retractable assumptions to pinned1245. A core releases its least-confident row; no guessed support or released row becomes a permanent domain restriction. Exact legal replay alone certifies.
 
