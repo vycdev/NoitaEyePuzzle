@@ -1,0 +1,121 @@
+{
+  "elapsed": 10454.980516,
+  "gate_credit": 0,
+  "rows": [
+    {
+      "budget": 2460,
+      "case": "tail2EN",
+      "certificate": "Returned legal key plus full independent1027cell replay witnesses this exact alternative plaintext for the same ciphertext.",
+      "correct": 1026,
+      "differences": [
+        {
+          "body": 2,
+          "planted": 22,
+          "position": 98,
+          "recovered": 9
+        }
+      ],
+      "differences_certified": true,
+      "engine": "amortized_matching",
+      "exact": false,
+      "features": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.4583333333333333,
+        "llr": -1.0006574818810028,
+        "oov_chars": 635,
+        "pair_count": 168,
+        "repeat_trigram_fraction": 0.0,
+        "score": -4160.071611682713,
+        "unigram_cost": 2101.0035845102193
+      },
+      "first_wrong": [
+        2,
+        98
+      ],
+      "kind": "plant",
+      "language": "EN",
+      "leaves": 1,
+      "max_depth": 1027,
+      "native_seconds": 118.604,
+      "nodes": 184198,
+      "owner_success": true,
+      "partial_assigned": 1027,
+      "partial_first_wrong": [
+        2,
+        98
+      ],
+      "partial_latent_correct": 1026,
+      "peak_RSS_bytes": 126877696,
+      "readable": false,
+      "restarts": 1,
+      "rung": "OT12",
+      "status": "SAT",
+      "strict_Klein": false,
+      "valid": true
+    },
+    {
+      "budget": 2460,
+      "case": "tail2FI",
+      "certificate": "Returned legal key plus full independent1027cell replay witnesses this exact alternative plaintext for the same ciphertext.",
+      "correct": 1024,
+      "differences": [
+        {
+          "body": 1,
+          "planted": 9,
+          "position": 101,
+          "recovered": 23
+        },
+        {
+          "body": 3,
+          "planted": 20,
+          "position": 98,
+          "recovered": 16
+        },
+        {
+          "body": 8,
+          "planted": 17,
+          "position": 102,
+          "recovered": 16
+        }
+      ],
+      "differences_certified": true,
+      "engine": "amortized_matching",
+      "exact": false,
+      "features": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.53125,
+        "llr": -0.0763980016989182,
+        "oov_chars": 813,
+        "pair_count": 128,
+        "repeat_trigram_fraction": 0.0,
+        "score": -5388.516499119205,
+        "unigram_cost": 1883.1563321596075
+      },
+      "first_wrong": [
+        1,
+        101
+      ],
+      "kind": "plant",
+      "language": "FI",
+      "leaves": 1,
+      "max_depth": 1027,
+      "native_seconds": 141.082,
+      "nodes": 94585,
+      "owner_success": true,
+      "partial_assigned": 1027,
+      "partial_first_wrong": [
+        1,
+        101
+      ],
+      "partial_latent_correct": 1024,
+      "peak_RSS_bytes": 126861312,
+      "readable": false,
+      "restarts": 1,
+      "rung": "OT12",
+      "status": "SAT",
+      "strict_Klein": false,
+      "valid": true
+    }
+  ],
+  "utc": "2026-11-10T05:01:44.980470+00:00"
+}
