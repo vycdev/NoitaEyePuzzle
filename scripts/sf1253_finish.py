@@ -109,6 +109,7 @@ Report: [SWAPFIND](../SWAPFIND_20261110.md). Receipts: `results/swapfind_1253_20
 
 NEXT: Add sound multi-endpoint support propagation to first-hit discovery with B supplied at s=2, proving it against reduced exhaustive sets before fresh pilots.
 '''
+ (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
  (ROOT/'notes/pending/step1253_IDEAS_ROWS.md').write_text(pending)
  dump('RUNTIME1253',dict(utc=utc(),start=START.isoformat(),deadline=DEADLINE.isoformat(),charged_awake_seconds=elapsed,production_workers=1,all_children_reaped=all(row['anatomy'].get('reaped')for row in g),stage2='pilot failed; ladder stopped',cohorts_run=0,nulls_run=0,Eye_reads=0,tracked_known_letters=None))
  clock('closeout_complete');checkpoint('final SWAPFIND report receipts pending rows and input audit')
