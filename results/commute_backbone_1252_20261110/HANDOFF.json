@@ -1,0 +1,212 @@
+{
+  "all49_primary_extensions_infeasible": true,
+  "feasible_H_count_per_tested_set": 0,
+  "information_count": "Not applicable to these exact backbones: all full commuting/cyclic extension sets are empty. No decoder run is authorized or proposed under a contradictory source contract.",
+  "next_agent_only": "Enumerate maximal commuting-compatible copy subsets and validate joint edit explanations on fresh prose.",
+  "obstruction": {
+    "F": [
+      [
+        33,
+        15
+      ],
+      [
+        19,
+        65
+      ]
+    ],
+    "G": [
+      [
+        33,
+        19
+      ],
+      [
+        15,
+        77
+      ]
+    ],
+    "coordinates": [
+      {
+        "arrow": [
+          33,
+          15
+        ],
+        "left": [
+          0,
+          57
+        ],
+        "map": "F",
+        "right": [
+          2,
+          69
+        ]
+      },
+      {
+        "arrow": [
+          15,
+          77
+        ],
+        "left": [
+          1,
+          85
+        ],
+        "map": "G",
+        "right": [
+          2,
+          60
+        ]
+      },
+      {
+        "arrow": [
+          33,
+          19
+        ],
+        "left": [
+          1,
+          65
+        ],
+        "map": "G",
+        "right": [
+          2,
+          40
+        ]
+      },
+      {
+        "arrow": [
+          19,
+          65
+        ],
+        "left": [
+          0,
+          73
+        ],
+        "map": "F",
+        "right": [
+          2,
+          85
+        ]
+      }
+    ],
+    "flags": [
+      0,
+      1
+    ],
+    "raw_window_check_without_opening_or_mask_assumptions": true,
+    "scope": "Two literal source copies plus common-reset abelian right actions. No naming/key fit, trimming, nonopening mask or chart composition needed. Copy1 last offset24 supplies one critical arrow.",
+    "square": "F(G(33))=65 !=77=G(F(33))",
+    "windows": [
+      {
+        "i": 0,
+        "id": 0,
+        "j": 2,
+        "n": 25,
+        "s": 52,
+        "t": 64
+      },
+      {
+        "i": 1,
+        "id": 1,
+        "j": 2,
+        "n": 25,
+        "s": 61,
+        "t": 36
+      }
+    ]
+  },
+  "recovery_gate": "Unchanged; no Eye key fit/decoder/readability or gate credit.",
+  "smallest_feasible_H_cycle_type": null,
+  "solver_cuts": [
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        0,
+        1
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        0,
+        2
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        0,
+        3
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        0,
+        4
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        0,
+        17
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        0,
+        18
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        1,
+        2
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        1,
+        3
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        2,
+        17
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        3,
+        4
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        3,
+        18
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        4,
+        18
+      ]
+    },
+    {
+      "if_model_moves_commute": true,
+      "not_all": [
+        17,
+        25
+      ]
+    }
+  ],
+  "solver_instruction": "Lanes1-2: add each pair cut only under an abelian/cyclic move-group selector; keep1251 generic TC/K0 clauses separately. In particular moves_commute => not(copy0 and copy1). Do not impose the pair cut on unrestricted TC/K0. To retain the commuting family, relax literal copies jointly and rebuild every implied run/arrow; no independent arrow deletion.",
+  "universal": "The identical0/1 square holds in every48 S3 and736 U maximal survivor. Maximality does not prove source equality: smaller/empty true-copy subsets remain possible, so there is no unconditional exclusion of abelian/cyclic Eye ciphers."
+}

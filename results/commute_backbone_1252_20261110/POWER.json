@@ -1,0 +1,498 @@
+{
+  "admission": [
+    {
+      "powered_for_Eyes": false,
+      "rule": "All four language/noise rows must pass; no capped result counts as acceptance.",
+      "tag": "S3",
+      "test": "a"
+    },
+    {
+      "powered_for_Eyes": false,
+      "rule": "All four language/noise rows must pass; no capped result counts as acceptance.",
+      "tag": "S3",
+      "test": "b"
+    },
+    {
+      "powered_for_Eyes": false,
+      "rule": "All four language/noise rows must pass; no capped result counts as acceptance.",
+      "tag": "S3",
+      "test": "c"
+    },
+    {
+      "powered_for_Eyes": false,
+      "rule": "All four language/noise rows must pass; no capped result counts as acceptance.",
+      "tag": "U",
+      "test": "a"
+    },
+    {
+      "powered_for_Eyes": false,
+      "rule": "All four language/noise rows must pass; no capped result counts as acceptance.",
+      "tag": "U",
+      "test": "b"
+    },
+    {
+      "powered_for_Eyes": false,
+      "rule": "All four language/noise rows must pass; no capped result counts as acceptance.",
+      "tag": "U",
+      "test": "c"
+    }
+  ],
+  "rows": [
+    {
+      "counts": {
+        "abelian": {
+          "ACCEPTED_NO_FAILED_SQUARE": 10
+        },
+        "cyclic": {
+          "ACCEPTED_NO_FAILED_SQUARE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "literal",
+      "powered": true,
+      "tag": "S3",
+      "test": "a"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 6,
+          "FEASIBLE": 4
+        },
+        "cyclic": {
+          "CAPPED": 9,
+          "FEASIBLE": 1
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "literal",
+      "powered": false,
+      "tag": "S3",
+      "test": "b"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 10
+        },
+        "cyclic": {
+          "CAPPED": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "literal",
+      "powered": false,
+      "tag": "S3",
+      "test": "c"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "INFEASIBLE": 10
+        },
+        "cyclic": {
+          "ACCEPTED_NO_FAILED_SQUARE": 2,
+          "INFEASIBLE": 8
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "S3",
+      "test": "a"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "INFEASIBLE": 10
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "S3",
+      "test": "b"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "INFEASIBLE": 10
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "S3",
+      "test": "c"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "ACCEPTED_NO_FAILED_SQUARE": 10
+        },
+        "cyclic": {
+          "ACCEPTED_NO_FAILED_SQUARE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "literal",
+      "powered": true,
+      "tag": "S3",
+      "test": "a"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 5,
+          "FEASIBLE": 5
+        },
+        "cyclic": {
+          "CAPPED": 7,
+          "FEASIBLE": 3
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "literal",
+      "powered": false,
+      "tag": "S3",
+      "test": "b"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 10
+        },
+        "cyclic": {
+          "CAPPED": 7,
+          "FEASIBLE": 3
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "literal",
+      "powered": false,
+      "tag": "S3",
+      "test": "c"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "ACCEPTED_NO_FAILED_SQUARE": 4,
+          "INFEASIBLE": 6
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "S3",
+      "test": "a"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 1,
+          "FEASIBLE": 1,
+          "INFEASIBLE": 8
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "S3",
+      "test": "b"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 2,
+          "INFEASIBLE": 8
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "S3",
+      "test": "c"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "ACCEPTED_NO_FAILED_SQUARE": 10
+        },
+        "cyclic": {
+          "ACCEPTED_NO_FAILED_SQUARE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "literal",
+      "powered": true,
+      "tag": "U",
+      "test": "a"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 8,
+          "FEASIBLE": 2
+        },
+        "cyclic": {
+          "CAPPED": 5,
+          "FEASIBLE": 5
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "literal",
+      "powered": false,
+      "tag": "U",
+      "test": "b"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 10
+        },
+        "cyclic": {
+          "CAPPED": 6,
+          "FEASIBLE": 4
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "literal",
+      "powered": false,
+      "tag": "U",
+      "test": "c"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "ACCEPTED_NO_FAILED_SQUARE": 3,
+          "INFEASIBLE": 7
+        },
+        "cyclic": {
+          "ACCEPTED_NO_FAILED_SQUARE": 2,
+          "INFEASIBLE": 8
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "U",
+      "test": "a"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "INFEASIBLE": 10
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "U",
+      "test": "b"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "INFEASIBLE": 10
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "en",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "U",
+      "test": "c"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "ACCEPTED_NO_FAILED_SQUARE": 10
+        },
+        "cyclic": {
+          "ACCEPTED_NO_FAILED_SQUARE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "literal",
+      "powered": true,
+      "tag": "U",
+      "test": "a"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 4,
+          "FEASIBLE": 6
+        },
+        "cyclic": {
+          "CAPPED": 5,
+          "FEASIBLE": 5
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "literal",
+      "powered": false,
+      "tag": "U",
+      "test": "b"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 10
+        },
+        "cyclic": {
+          "CAPPED": 6,
+          "FEASIBLE": 4
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "literal",
+      "powered": false,
+      "tag": "U",
+      "test": "c"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "ACCEPTED_NO_FAILED_SQUARE": 3,
+          "INFEASIBLE": 7
+        },
+        "cyclic": {
+          "ACCEPTED_NO_FAILED_SQUARE": 1,
+          "INFEASIBLE": 9
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "U",
+      "test": "a"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 1,
+          "INFEASIBLE": 9
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "U",
+      "test": "b"
+    },
+    {
+      "counts": {
+        "abelian": {
+          "CAPPED": 1,
+          "INFEASIBLE": 9
+        },
+        "cyclic": {
+          "INFEASIBLE": 10
+        },
+        "free": {
+          "INFEASIBLE": 10
+        }
+      },
+      "lang": "fi",
+      "noise": "undetected_edit",
+      "powered": false,
+      "tag": "U",
+      "test": "c"
+    }
+  ],
+  "shape_test": "(d) is descriptive, without a selected classifier or rejection rate.",
+  "weighting": "1251 single-edit miss probabilities: S3 1/40=.025, U5/40=.125 (inside/outside pooled). Rates are inherited measurements under its full-window source/free-key prior, not estimates for each new group. Strict power uses the all-undetected-edit cohort; measured-rate mixture acceptance=(1-q)*literal_acceptance+q*undetected_acceptance is only descriptive."
+}
