@@ -1,8 +1,0 @@
-In the gate, only the synthetic Rautatie case returned complete text, with 1,005 of 1,027 characters correct, and the four-book gate finished with 0 of four cases meeting the owner's 98 percent plus proven equivalence rule. Neither null produced complete readable text, no Eye input was read, and the long job remained unsubmitted while 6 fresh development searches without opening cribs produced 0 complete texts.
-
-|Tier|Hypothesis|Test and expected observation|Result|Numerical scope|Receipt|
-|---|---|---|---|---|---|
-|1|1241 amortized matching variant generalizes with a 12-letter opening tree|Frozen four-plant/two-null gate at 2460 s per call; expect at least three owner successes and no readable null|UNCLEAR; GATE_FAIL|Owner 0/4; strict 0/4; readable nulls 0/2; sole SAT 1005/1027|notes/ACTGATE_20261110.md; results/actgate_1244_20261110/GATE1244.json|
-|1|Same variant without an opening crib|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|2460 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 142, 113; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_1_1244.json|
-|1|Single matching-card bridge prior without an opening crib|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|2460 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 133, 176; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_2_1244.json|
-|1|Exclude language factors crossing the 12-character source splice|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|1380 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 117, 97; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_3_1244.json|

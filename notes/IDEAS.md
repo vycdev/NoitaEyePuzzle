@@ -4,7 +4,7 @@
 We built a different solver that treats every card action as a complete rearrangement.
 The new solver passed all sixty small puzzle checks and thirty full practice round trips.
 The broader repeated-passage assumption needs at least four changed copied cells in a weaker consistency model.
-The completed fresh recovery cohorts solved 0 of 12 practice messages under the required accuracy rule.
+The completed fresh recovery cohorts solved 0 of 16 practice messages under the required accuracy rule.
 No readable Eye text has appeared, and real-message fitting remains behind the recovery gate.
 <!-- END_DAILY_STEP1245 -->
 
@@ -27937,7 +27937,19 @@ Twelve corrected copied-pattern designs and 9 further variants were tested under
 |explain_S3|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |fold_DISCOVERY|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |fold_S3|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|group_S3|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |pilot_DISCOVERY|Fresh sealed 2plants/0paired nulls,600seconds/case.|UNCLEAR: owner0/2, strict0/2; null legal outputs0/0; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |pilot_S3|Fresh sealed 2plants/0paired nulls,600seconds/case.|UNCLEAR: owner0/2, strict0/2; null legal outputs0/0; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |Gate and actual-input route|A powered L49,OT12orRrung, then a separately frozen fresh4+4gate, is required.|NOT_RUN unless separately recorded; no fitted Eye call or readable Eye text at this checkpoint.|
 <!-- END_TCACT_ROWS1245 -->
+
+
+<!-- FOLDED1245 notes/pending/step1244_IDEAS_ROWS.md 21211018db857d473309f408c172f0b7ac3eca9e9f82a2c8c9502616065e1df9 -->
+In the gate, only the synthetic Rautatie case returned complete text, with 1,005 of 1,027 characters correct, and the four-book gate finished with 0 of four cases meeting the owner's 98 percent plus proven equivalence rule. Neither null produced complete readable text, no Eye input was read, and the long job remained unsubmitted while 6 fresh development searches without opening cribs produced 0 complete texts.
+
+|Tier|Hypothesis|Test and expected observation|Result|Numerical scope|Receipt|
+|---|---|---|---|---|---|
+|1|1241 amortized matching variant generalizes with a 12-letter opening tree|Frozen four-plant/two-null gate at 2460 s per call; expect at least three owner successes and no readable null|UNCLEAR; GATE_FAIL|Owner 0/4; strict 0/4; readable nulls 0/2; sole SAT 1005/1027|notes/ACTGATE_20261110.md; results/actgate_1244_20261110/GATE1244.json|
+|1|Same variant without an opening crib|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|2460 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 142, 113; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_1_1244.json|
+|1|Single matching-card bridge prior without an opening crib|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|2460 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 133, 176; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_2_1244.json|
+|1|Exclude language factors crossing the 12-character source splice|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|1380 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 117, 97; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_3_1244.json|
