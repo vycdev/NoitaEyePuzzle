@@ -80,6 +80,9 @@ def make_case(label,seed,lang,index=0,role='development',null=False,single=False
  if null:ct,cert=shuffle(ct,seed)
  ap=G/'evaluator'/(label+'.json');ip=G/'inputs'/(label+'.json');write(ap,a);write(ip,dict(ct=ct,language=lang,opening=a['opening']));return dict(label=label,seed=seed,draw_seed=a['seed'],attempts=attempt+1,language=lang,kind='null'if null else'plant',single=single,answer=pin(ap),input=pin(ip),null_certificate=cert)
 
+def matched_null(c,label,seed):
+ x=read(ROOT/c['input']['path']);ct,cert=shuffle(x['ct'],seed);ip=G/'inputs'/(label+'.json');write(ip,dict(x,ct=ct));return dict(c,label=label,kind='null',input=pin(ip),null_seed=seed,paired_with=c['label'],null_certificate=cert)
+
 def run_cases(cases,cap,rung,solver='solver',variant=0):
  rows=[]
  for start in range(0,len(cases),2):
@@ -122,7 +125,9 @@ def freeze_stage(name,seed,solver='solver',rungs=('OT12','OT9'),role='developmen
 def stage(name,solver='solver'):
  pushed(name+'_FREEZE1240');clock(name+'_start');readability_prepare();sp=read(R/(name+'_FREEZE1240.json'));cases=[]
  for j,(lang,index)in enumerate(zip(sp['languages'],sp['book_indices'])):cases.append(make_case(name.lower()+str(j),sp['seed']+j*100,lang,index,sp['role'],single=sp['single']))
- for j in range(sp['nulls']):cases.append(make_case(name.lower()+'null'+str(j),sp['seed']+10000+j*100,('EN','FI')[j%2],j//2,sp['role'],null=True,single=sp['single']))
+ for j in range(sp['nulls']):
+  if name=='GATE':cases.append(matched_null(cases[j],name.lower()+'null'+str(j),sp['seed']+10000+j*100))
+  else:cases.append(make_case(name.lower()+'null'+str(j),sp['seed']+10000+j*100,('EN','FI')[j%2],j//2,sp['role'],null=True,single=sp['single']))
  write(G/(name+'_cases.json'),cases);outputs=[]
  for rung in sp['rungs']:outputs+=run_cases(cases,sp['cap'],rung,solver)
  dump(name+'_SEAL1240',dict(utc=utc(),outputs=outputs,all_sealed_before_grading=True));checkpoint(name+' seal all outputs before grading');rows=[grade(c)for c in outputs];summary=summarize(rows);dump(name+'1240',dict(utc=utc(),rows=rows,summary=summary,elapsed=clock(name+'_complete')));checkpoint(name+' grades and stage checkpoint');print(name,json.dumps(summary),flush=True)
