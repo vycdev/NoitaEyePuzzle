@@ -26,6 +26,9 @@ def main():
             if observed:
                 assert observed[0]['supports']==[list(supports[a]) for a in engine.unknown]
                 assert observed[0]['misses']==len(clauses)
+            if result.get('rounds')==1:
+                assert result['nogoods']==len(unique)
+                assert abs(result['mean_nogood_length']-sum(map(len,unique))/max(1,len(unique)))<1e-12
             rows.append(dict(tag=tag,k=job['k'],language=job['language'],
                 status=result['status'],terminal_counters_available='rounds' in result,
                 terminal_rounds=result.get('rounds'),terminal_nogoods=result.get('nogoods'),
