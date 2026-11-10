@@ -40,5 +40,8 @@ if __name__=='__main__':
  if sys.argv[1]=='tiny':
   from nm1260_checks import tiny
   out=tiny(p,sys.argv[3])
+ elif sys.argv[1]=='partial':
+  from nm1260_partial import solve_partial
+  out=solve_partial(p,sys.argv[3])
  else:out=solve(p,sys.argv[3])
  print(out['status'],round(out['seconds'],3),flush=True)

@@ -79,7 +79,7 @@ def main():
    p,answer=plant(lang,1260000003000+k*10+i,k,600);write(G/'answers'/f'control_k{k}_{lang}.json',answer);out,r=launch(f'control_k{k}_{lang}',p);dec.append(dict(r,k=k,language=lang));dump('LADDER_CONTROLS1260',dict(status='RUNNING',rows=dec))
    if not out['keys']:
     dump('CONTROLS1260',dict(status='FAIL',stop=f'Names-unknown k{k} {lang} qualification returned no legal key',rows=dec));checkpoint('Stage1 qualification stop recorded');return
- p,answer=plant('EN',1260000003900,26,600,'K');write(G/'answers'/'supplied_names_k26.json',answer);out,r=launch('supplied_names_k26',p)
+ source=ROOT/'generated/rd1256/inputs/pilot26_plant1_FI.json';expected=next(c['input'] for c in read(ROOT/'results/tcround_1256_20261110/INPUTS_pilot26.json')['cases'] if c['tag']=='pilot26_plant1_FI');assert pin(source)==expected;p=read(source);out,r=launch('supplied_names_k26',p);r['exact1256input']=expected
  dump('CONTROLS1260',dict(status='PASS' if out['keys'] else 'FAIL',known_roundtrips=10,rejected_faults=2,tiny_sets=4,names_unknown_certified=len(dec),supplied_names_k26=r,stop=None if out['keys'] else 'Names-supplied k26 qualification failed'));checkpoint('Stage1 names-unknown qualification completed')
 
 if __name__=='__main__':main()

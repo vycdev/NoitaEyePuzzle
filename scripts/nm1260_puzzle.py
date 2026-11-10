@@ -3,6 +3,12 @@ from nm1260_common import *
 import types,importlib.util,functools,unicodedata
 # Only bookkeeping is adapted. Model/SAT/fold files keep their pinned bytes.
 fc=types.ModuleType('tc1245_common');fc.__dict__.update({k:v for k,v in globals().copy().items() if not k.startswith('__')});sys.modules['tc1245_common']=fc
+for row in read(R/'PINS1260.json')['pins']:
+ if Path(row['path']).name in ('tc1245_common.py','tc1245_model.py','tc1245_sat.py','tc1245_fold.py'):
+  dest=G/'frozen'/Path(row['path']).name
+  if not dest.exists():
+   blob=subprocess.check_output(['git','show',row['commit']+':'+row['path']]);assert sha(blob)==row['sha256'];dest.write_bytes(blob)
+  assert sha(dest.read_bytes())==row['sha256']
 sys.path.insert(0,str(G/'frozen'))
 import tc1245_model as model
 @functools.lru_cache(None)
