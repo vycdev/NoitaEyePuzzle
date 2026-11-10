@@ -30,7 +30,55 @@ specified core really being an equal-text passage. No key is fitted here.
 
 ## Exact invariant and fresh measurements
 
-Pending step 1247's verified derivation, matched power pilot and separate S3/1242 measurements. Historical conditional claims above are not promoted by being collected here.
+Write composition as `FG = F o G`. The common reset deck `D0` maps sites to
+glyphs. A letter `a` emits `D(r_a)` and updates `D <- D U_a`. If the source
+prefix at cell `(i,p)` has product `P_i,p`, its entrance deck is
+`D_i,p = D0 P_i,p`. Two equal words beginning at entrances `D,E` emit arrows
+of the same map `M = E D^-1`, because the common right prefix `W` cancels:
+`E W (D W)^-1 = E D^-1`.
+
+For **same-body** entrances `p<q`, `M = D_p W_pq D_p^-1`, with
+`W_pq = U_a[p] ... U_a[q-1]`. For **different bodies** under a common reset,
+`M = D0 P_j,q P_i,p^-1 D0^-1`. Thus its cycle type is that of a prefix
+product times an inverse prefix product, **not** generally the product of
+`abs(q-p)` moves. With independent entrance decks even this cross-body
+product statement is unavailable. For two adjacent unequal letters,
+`Delta=D^-1 E` evolves as `U_a^-1 Delta U_b`. None of these equations asserts
+that an observed isomorphism is a true equal-word occurrence.
+
+Step 1247's fresh [algebra check](../results/eyefacts_1247_20261110/ALGEBRA_CHECK.json)
+passes **30/30 random-key texts, 60 planted repeat windows, 1,930 extracted
+arrows**, and **11,400 independent inverse-location emission checks**, with
+zero arrow, conjugacy-cycle-type or unequal-letter recurrence mismatches.
+The check covers both same-body and cross-body products. Historical conditional
+claims above are not promoted by being collected here.
+
+The prospective experiment uses the fixed 18 S3 and 25 discovery coordinates;
+it does not rerun either finder. Primary cores use the unchanged 1071 margin
+four/minimum 24/longest-overlap rule. Secondary sensitivities use minimum 16,
+margin six, dropping all conflicting overlap representatives, the 1231 releases,
+and raw windows for comparison. Within-window ambiguous arrows are all dropped,
+never overwritten. Algorithmic cores remain conditional source hypotheses.
+
+Each control starts with openly reused public English Kalevala text, projected
+to its selection's copy/opening/mask equality classes. A paired sensitivity
+adds either zero or two independently located different-letter target edits
+per 1,027 cells. Two is a nominal anchor from 1231, **not an estimated Eye
+edit rate**. C0 uses 27 independent uniform permutations of all 83 sites,
+a common random deck, and fixed injective readers `3a`. C1 uses support
+2/3/5/10, powers of an 83-cycle, affine maps, a 41+42 split, or uniform
+involutions. These controls are not conditioned on no doubles or flatness.
+Small support here refers to the **entire** `U_a`; sparse perturbations after
+a global rotation, such as TCKEY's TC2 actions, are a different hypothesis.
+
+The ten-packet-per-kind power pilot retains a measurement with at least eight
+defined values per arm, orientation-free AUC at least .8 and two-sided
+Mann–Whitney p at most .05 against some C1 kind. It is an instrument pilot,
+not a confirmatory discovery. Main controls use 200 new C0 keys per selection
+and edit rate. Empirical central 95% intervals use inverse-CDF order statistics;
+ties count conservatively in two-sided empirical p values. Holm correction
+covers all powered primary metrics across both selections and both edit rates.
+Secondary and unadjusted outliers are labelled descriptive.
 
 ## Constraints for the solver lanes
 
