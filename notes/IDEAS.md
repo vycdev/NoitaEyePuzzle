@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1266 -->
-## Daily summary — November 10, 2026, step 1266
+## Daily summary — November 10, 2026, step1266
 
-We are testing whether solving the starts of practice messages can teach an exact solver their hidden card names.
-The earlier solver will first be measured with some names supplied.
-A new solver will then add more of each message while allowing earlier guesses to be withdrawn.
-Four English and four Finnish works were reserved before any new practice puzzle was made.
-This run uses synthetic messages only, and no readable Eye text has appeared.
+We tested whether solving the beginnings of practice messages can reveal their hidden card names.
+Giving the older program roughly three quarters of the names solved both examples when those names were chosen from the beginnings.
+The new program certified 1 of two eight-move examples and 0 of two examples with all 26 moves hidden.
+No readable Eye text appeared, and every practice letter was supplied.
+Next we will leave unseen card names and unused moves open until the program needs them.
 <!-- END_DAILY_STEP1266 -->
 
 <!-- BEGIN_DAILY_STEP1260 -->
@@ -28286,3 +28286,75 @@ The Eye gap-4 count falls from 26 raw (24 with openings once) to 13 after S3 can
 |1263|1|20 paired copy/no-copy C0nd controls per language; independent 10-train/10-holdout G4-dd threshold pilot|C0nd separates L1249 and W4 at8/10 or better for both heldout laws in each language. Raw copy-effect pilot inconclusive; no claim that nonsignificance proves no artifact. 50 correctness packets/900 windows and every pilot/main independent count pass.|[PILOT](../results/retcopy_1263_20261110/PILOT.json); [REPLAY](../results/retcopy_1263_20261110/REPLAY.json)|
 
 NEXT: Calibrate copied-source returns using only 1251's closure-compatible S3 backbone.
+
+
+<!-- FOLDED1266_FINAL notes/pending/step1264_IDEAS_ROWS.md 6c2f52becc806227a80438b5d4f77fec27951c472c51be5aa7e0f7d4e2b574d2 -->
+# Step1264 Tier1 rows
+
+No law meets the both-language rejection rule, so no width floor is established; W4 is the smallest tested width not rejected. These are source/key-prior placements only; no readable Eye text, fitted key, decoder or recovery-gate credit.
+
+|Step|Tier|Idea/frozen settings|Outcome|Receipts|
+|---|---|---|---|---|
+|1264|1|RETWIDTH: single primary S3 whole-interval deduplicated G4=13;7 exact1262 no-double laws;2fresh books/language;4096packets/law/book;one-sided upper plus-one p;Bonferroni 14;both-language<.01|No width floor is confirmed: none of the seven laws is rejected in both languages under the frozen prose/key priors. W4 is the smallest tested width not rejected.|[Report](RETWIDTH_20261110.md);[main](../results/retwidth_1264_20261110/MAIN.json)|
+|1264|1|Correctness and heldout power gate;256pilot packets/law/book;128train/128holdout|EN threshold 3, W4 245/256, C0nd 243/256; FI threshold 3, W4 239/256, C0nd 242/256.280known-key packets/5040windows,512 historical1263 replay packets, every independent count and84 seed replays pass.|[Correctness](../results/retwidth_1264_20261110/CORRECTNESS.json);[pilot](../results/retwidth_1264_20261110/PILOT.json)|
+
+NEXT: Repeat the width test using the closure-compatible 12-window backbone for both source projection and counting.
+
+
+<!-- FOLDED1266_FINAL notes/pending/step1265_IDEAS_ROWS.md de1a6dd1fa89e009e8f5712a14d5901569d420dc03ab6556f75b003832daefb8 -->
+# Step 1265 Tier 1 rows
+
+Frozen 1261 W(6) support recall reaches only 69.87% EN and 73.72% FI at top s+8, so widening fails the 95% rule. Exact-s support EM certifies 2/2 fresh W(6) plants, but a control error prevents any complete width pass; no new readable text appeared.
+
+|Date|Step|Tier|Method|Version|Known letters|Budget|Result|
+|---|---|---|---|---|---|---|---|
+|2026-11-10|1265|1|Hard supports, masked value EM, likelihood-accepted exchanges; pinned converter/exact replay|W(s),k 26|Whole text 1,027 and card names|600 s/call|Largest passing none at s≥6; Known-key round trips 10/10 (full-size); faults rejected 2/2; fitted finite exact solution sets 3/3; small fitted W(6/8/12) certificates 3/3; pushed 1261 W(5) certificate 1/1. Small-case seconds: 43.6, 42.9, 41.8. W(5) regression: 125.3 s.|
+
+Report: notes/TCSUPPORT_20261110.md; receipts: results/tcsupport_1265_20261110/. Capped search is UNKNOWN for exclusion; no Eye/gate credit.
+
+NEXT: Integrate the tested reader-feasible selector and requalify W(6) support EM on fresh plants and matched controls.
+
+
+<!-- FOLDED1266_FINAL notes/pending/step1267_IDEAS_ROWS.md 3f50c0e9e3c845e7f94c36bcbd18b6e4fd692bacb054bacd159d6f177972027b -->
+The fixed-background copy constraints require exactly two physical edits for S3 and three for U; all 940 S3 optima retain 250/252 independent copy equalities, versus 228 for the 12-window backbone. U enumeration is capped at 5,000, both placement pilots fail power (no p-value), and a tested 24-hour resumable U enumeration is requested after push; no readable text or Eye decoding occurred.
+
+| Step | Tier | Idea / question | Outcome | Evidence |
+|---|---|---|---|---|
+|1267|1|EDITCELLS: minimum shared physical edit cells under full1251 closure|S3 exact2,940 complete optima; U exact3,enumeration CAPPED5,000; repaired rank250/252 and346/349 versus backbones228/300|notes/EDITCELLS_20261110.md; results/editcells_1267_20261110/REPAIRED_CONTRACT.json|
+|1267|1|Uniform-edit versus boundary-trim placement resolution|UNPOWERED:160 exact pilot packets, neither layout passes 8/10 each arm/language; main 0,p N/A; no new cipher SIGNAL or gate credit|results/editcells_1267_20261110/PLACEMENT_PILOT.json|
+|1267|1|Resumable U optimum enumeration|Own-child checkpoint/kill/resume passes5,000→5755→6057,0 duplicates; request editcells_1267,24h,2-worker limit (one used)|results/editcells_1267_20261110/RESUME_TEST.json; scripts/ec1267_longjob.py|
+
+
+<!-- FOLDED1266_FINAL notes/pending/step1268_IDEAS_ROWS.md f6e85797198364f07228cc3ac660da668cbe812ba6ed713229772b6f08f5f7cb -->
+# Step1268 lane2 pending Tier1 rows
+
+The sparse support-membership exact backend certified 18/18 supplied supersets versus 3/18 previously; fresh widest passing width is none at s≥6. Whole text and card names were supplied, with no new readable text or Eye recovery claim.
+
+|Date|Step|Tier|Result|Scope/receipt|
+|---|---|---|---|---|
+|2026-11-10|1268|Tier1|Exact supplied-superset diagnosis 18/18 versus 3/18|W(6/8), true support+2/4/8 wrong rows;300s/call; DIAGNOSIS1268.json|
+|2026-11-10|1268|Tier1|Every-letter true-support coverage needs 75–83 of 83 cards|Old 1261/1259 tables; none complete at r≤16; POOL_COVERAGE1268.json|
+|2026-11-10|1268|Tier1|Fresh widest complete passing width: none at s≥6; Cohort not run: no width passed the complete fresh rule.|Synthetic supplied whole text and names; seals and exact replay; no owner-gate credit|
+|2026-11-10|1268|Tracked number|solver=sparse membership SAT+exact word AC; family=W(s), k=26; known letters=whole text 1027 plus card names; budget=600s inclusive|version=cg1268_exact.py/FRESH_FREEZE1268; diagnostic budget300s|
+
+NEXT: Expand ranked W(6) support pools using exact contradiction explanations on fresh synthetic plants within the same 600s budget.
+
+
+<!-- FOLDED1266_FINAL notes/pending/step1269_IDEAS_ROWS.md 52f9d440125166638bb2c95c2004f2576e4196daf8ad1782510c47199fe3e8fc -->
+MAPSHAPE1269 censused all940 repaired S3 branches and200 seeded optima from the capped U list: largest per-product support floors are48/48/50 for both, while the strongest mean full-move floors are2.692/2.692/2.692 and7/15/16 cards respectively. A240-packet pilot distinguishes L1249 from W8, but the6000-packet main rejects no tested law and its corrected p resolution cannot reach.01; no readable Eye text or Eye decoder/key fit appeared.
+
+| Tier | Step | Idea / decode attempt served | Result | Control and limit | Evidence |
+|---|---|---|---|---|---|
+|1|1269|Repaired-copy partial permutation shapes constrain the full moves for lanes1–2|Hard conditional product floors; selected U forces one full move to touch16 cards; S3 mean35/13, no T-width cut|All940 S3, sampled200/capped5000 U; true-move/physical known-key checks10plants1430maps, exhaustive six-card completion; no source authentication or full-key certificate|notes/MAPSHAPE_20261110.md; results/mapshape_1269_20261110/CENSUS.json; BOUND_WITNESSES.json|
+|1|1269|Fixed/cycle/chain census versus exact no-double L1249/W4/W6/W8/W16/C0nd copied-prose controls|Powered L1249/W8 closed-cycle pilot; main6000, no corrected rejection|Fresh alias-checked four-work EN/FI prior; heldout8/9 EN and8/8 FI of10; five statistics Bonferroni60; minimum attainable corrected p=.2395, no inferred width floor or ceiling|results/mapshape_1269_20261110/PROTOCOL.json; PILOT.json; MAIN.json|
+
+NEXT: Collect the finished U job and census all certified optimal repairs to replace the sampled support ranges.
+
+
+|Step|Tier|Hypothesis and test|Result|
+|---|---|---|---|
+|1266|1|Opening-outward exact names/moves with retractable layers; graded1260 partial-name curve; frozen600s fresh TC/K0 practice puzzles.|UNCLEAR: pilot26: 0/2; pilot8: 1/2; no readable Eye text or recovery-gate credit. [Report](TCHORIZON_20261110.md).|
+
+Tracked number: 2026-11-10 |1266| depth-layered exact joint names/moves |1249TC/K0| known letters1,027|600s inclusive,2workers.
+
+NEXT: Defer unobserved names and unused moves through exact completion, then retest fresh k8/k26 practice puzzles.
