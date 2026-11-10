@@ -73,6 +73,15 @@ The original source-colliding sealed L20 pilot recovers **2/2exact/owner/strict 
 
 The required Stage3 OT12/R ladder is **UNRUN_PILOT_CONDITION**, with0/0completed plants and0/0completed nulls in every engine/arm/rung. No missing run is counted as0/4recovery or as rejection. All48planned calls are explicitly disposed in LADDER_SEAL/GRADES1246. No held-back gate or Eye decoder call is authorized by this pilot.
 
+That is the **original, subsequently source-qualified disposition**. The prospective source-corrected pilot is now sealed and graded:
+
+| Fresh L20 arm | EN | FI | Owner / strict / exact |
+|---|---|---|---|
+| D | capped, max538cells | exact1027/1027, selected290.588s | 1/2 /1/2 /1/2 |
+| S3 | capped, max890cells | capped, max606cells | 0/2 /0/2 /0/2 |
+
+Its predeclared performance-effect criterion is met: D helps the FI case but reaches less depth on EN. The receipt's `POWER_MEASURABLE` label means a pilot effect, **not** a powered recovery rung. Do not pool original and corrected pilot successes: the objectives/source cohorts differ and original fresh-book credit is withdrawn. The fresh pilot ends at09:03:19UTC, leaving267.73seconds before the unchanged09:07:47UTC Stage3limit. A600second call plus20second launch margin cannot fit, so the corrected two-engine OT12/R ladder has **48UNRUN_STAGE_TIME_LIMIT calls**,0/0owner/strict in every arm. FRESH_LADDER_DISPOSITION1246 records this genuine time boundary; no ladder answer is generated/opened and no clock is reset.
+
 Stage5 uses fresh development seeds to compare one exact two-output support lookahead against the unchanged chronological decoder with D ties. Its own controls, freeze, seals and grades are separate from the stopped ladder. It supplies no retroactive tie-power or actual-input gate credit.
 
 ANATOMY1246 places the earliest extra source-class coupling at synchronous clock21: none precedes20, and15can act before49. A copied-word transport still needs both window-entry states, so this source-class lower bound is not a claim that every corresponding transport is active by that clock. In the first completed original EN OT12 diagnostic, baseline reaches317cells with frontiers `[30,30,26,43,22,83,24,29,22]`; lookahead reaches325with `[30,30,26,44,30,36,35,30,54]`. Their deepest saved assignments have376/412and314/319correct latent cells, with first errors at `(0,19)` and `(1,24)`. Most paired entry states have not both been reached. This motivates testing earlier local support; it does not describe every explored branch or prove that the planted path is impossible.
