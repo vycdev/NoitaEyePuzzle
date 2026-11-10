@@ -2,9 +2,9 @@
 ## Daily summary — November 10, 2026, step 1245
 
 We built a different solver that treats every card action as a complete rearrangement.
-The new solver passed all sixty small puzzle checks and thirty full practice round trips.
+The new solver passed the recorded small exhaustive checks and all supplied-key practice round trips.
 The broader repeated-passage assumption needs at least four changed copied cells in a weaker consistency model.
-The completed fresh recovery cohorts solved 0 of 20 practice messages under the required accuracy rule.
+The fresh full-text recovery attempts yielded 0 verified practice keys in 22 tries.
 No readable Eye text has appeared, and real-message fitting remains behind the recovery gate.
 <!-- END_DAILY_STEP1245 -->
 
@@ -27934,13 +27934,14 @@ Twelve corrected copied-pattern designs and 9 further variants were tested under
 |---|---|---|
 |Action-matrix SAT for TC/K0|A different complete action representation may solve known-text keys before opening-only recovery; exact reduced/full-key/fault controls first.|UNCLEAR for recovery/exclusion. Both arms match30/30prior complete finite key sets; five complete action domains agree;30/30fresh full-size keys replay30,810characters and6/6faults reject. [Report](TCACT_20261110.md).|
 |Independent404-tie discovery source root|Literal copied passages must admit bijective transported charts.|NOTHING for the literal expanded source premise:9/9Eye/parent roots contradict. Exact Eye relaxation repair minimum4; parent0minimum11; seven other repair searches cap with lower bounds8–15. No full-key or actual-plaintext minimum claim.|
-|bidi_DISCOVERY|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
-|explain_S3|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
-|fold_DISCOVERY|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
-|fold_S3|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
-|group_S3|Fresh sealed 4plants/2paired nulls,600seconds/case.|UNCLEAR: owner0/4, strict0/4; null legal outputs0/2; powered=False. Capped search is UNKNOWN, no Eye permission.|
-|pilot_DISCOVERY|Fresh sealed 2plants/0paired nulls,600seconds/case.|UNCLEAR: owner0/2, strict0/2; null legal outputs0/0; powered=False. Capped search is UNKNOWN, no Eye permission.|
-|pilot_S3|Fresh sealed 2plants/0paired nulls,600seconds/case.|UNCLEAR: owner0/2, strict0/2; null legal outputs0/0; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|bidi_DISCOVERY|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/4 attempted, strict 0/4; null legal outputs 0/2 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|default_fold_S3|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 4 cases unrun.|UNCLEAR: owner 0/2 attempted, strict 0/2; null legal outputs 0/0 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|explain_S3|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/4 attempted, strict 0/4; null legal outputs 0/2 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|fold_DISCOVERY|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/4 attempted, strict 0/4; null legal outputs 0/2 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|fold_S3|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/4 attempted, strict 0/4; null legal outputs 0/2 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|group_S3|Fresh sealed scheduled 4 plants/2 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/4 attempted, strict 0/4; null legal outputs 0/2 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|pilot_DISCOVERY|Fresh sealed scheduled 2 plants/0 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/2 attempted, strict 0/2; null legal outputs 0/0 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
+|pilot_S3|Fresh sealed scheduled 2 plants/0 paired nulls,600seconds/case; 0 cases unrun.|UNCLEAR: owner 0/2 attempted, strict 0/2; null legal outputs 0/0 attempted; powered=False. Capped search is UNKNOWN, no Eye permission.|
 |Gate and actual-input route|A powered L49,OT12orRrung, then a separately frozen fresh4+4gate, is required.|NOT_RUN unless separately recorded; no fitted Eye call or readable Eye text at this checkpoint.|
 <!-- END_TCACT_ROWS1245 -->
 
@@ -27954,3 +27955,17 @@ In the gate, only the synthetic Rautatie case returned complete text, with 1,005
 |1|Same variant without an opening crib|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|2460 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 142, 113; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_1_1244.json|
 |1|Single matching-card bridge prior without an opening crib|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|2460 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 133, 176; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_2_1244.json|
 |1|Exclude language factors crossing the 12-character source splice|Fresh development draws with a pushed freeze before plants; expect complete legal texts|UNCLEAR|1380 s/call; 0/2 complete; 0 accuracy-qualified diagnostics; depths 117, 97; zero gate credit|results/actgate_1244_20261110/TAIL_ROUND_3_1244.json|
+
+
+<!-- FOLDED1245 notes/pending/step1247_IDEAS_ROWS.md 3b978dba3a2f25068ee01127c3e3d4b6ec20d2a67d4e109e94f6c06e9dfcef7d -->
+The 83 glyphs force total generator rank at least56 and a full move touching at least4 cards in the A27 common-reset family, without assuming any copied plaintext. The separate repeat selections remain source-ambiguous: their strict cores conflict, no primary statistical contrast survives correction, and no readable Eye text appeared.
+
+|ID|Tier|Hypothesis / test|Result and scope|
+|---|---|---|---|
+|EF1247-RANK|1|Reachable cards from 27 fixed readers bound the total move rank.|Hard A27 constraint: rank>=56; all full moves support<=3 impossible. 3,678 tiny exhaustive cases and 270 native key checks pass. [Report](EYEFACTS_20261110.md).|
+|EF1247-INVARIANT|1|Repeat relabellings constrain conjugate word products.|30 texts/60 windows/1,930 arrows and 11,400 independent emissions pass; cross-body clock offset is not the product length.|
+|EF1247-CORE|1|Certified pattern cores can all be literal copies.|NOTHING for the conjunction: cores 8/10/14 force26→54 and 26→21→73;30 row collisions; exact C0 zero/50 per selection, two-edit C0 collisions11/50 each. No family exclusion.|
+|EF1247-RELEASE|1|The old two-cell release transfers to the expanded discovery set.|S3 fresh runs0 collisions; discovery73. Conditional S3 orbit>=78/rank>=77 and 8/11 noncommuting squares; copy premise remains unproved.|
+|EF1247-C0|1|Exact-coordinate natural-prose controls identify a new rule.|UNCLEAR:360 pilot/800 main packets;5/70 nominal central95 outliers,0 Holm-significant. S3 component69 versus[22,66], p=.01990.|
+|EF1247-POWER|1|Partial cycle shape distinguishes affine/involution moves.|UNPOWERED: zero primary nontrivial cycles; independent-map affine power3.36%/2.59%, needs 176–204 small maps or4 maps of 65 arrows. Involutions unresolved.|
+|EF1247-REPLAY|1|Final adapters preserve exact sources and public invariants.|24 control rows,12 conjugation checks and 128/182 independent raw squares agree; source ranks 378/404. Earlier verse/419-tie controls retained as diagnostics.|
