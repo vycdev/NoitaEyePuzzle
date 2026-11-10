@@ -1,0 +1,185 @@
+{
+  "elapsed_seconds": 1731.615237,
+  "en_prefix": {
+    "cap_if_reached": 840,
+    "reason": "Stage1 FI success prerequisite not reached",
+    "status": "NOT_RUN"
+  },
+  "fi_completion": {
+    "certified_keys": 0,
+    "distinct_suffix_texts": null,
+    "reason": "Required exact prefix-row partition did not pass Stage0; stop-on-failure rule. No completion failure or success measured.",
+    "seconds": null,
+    "status": "NOT_RUN"
+  },
+  "fresh_rungs": [
+    {
+      "fraction": 0.75,
+      "null_status": "NOT_RUN",
+      "passes": null,
+      "plants_tested": 0,
+      "reason": "Stage1 FI success prerequisite not reached",
+      "status": "NOT_RUN"
+    },
+    {
+      "fraction": 0.5,
+      "null_status": "NOT_RUN",
+      "passes": null,
+      "plants_tested": 0,
+      "reason": "Stage1 FI success prerequisite not reached",
+      "status": "NOT_RUN"
+    },
+    {
+      "fraction": 0.25,
+      "null_status": "NOT_RUN",
+      "passes": null,
+      "plants_tested": 0,
+      "reason": "Stage1 FI success prerequisite not reached",
+      "status": "NOT_RUN"
+    }
+  ],
+  "gate_credit": 0,
+  "next": "Test conditional trace-preserving FI completion with witnessed prefix rows hard-fixed, explicitly making no global entailment claim.",
+  "no_eye_read_hash_or_fit": true,
+  "readable_scope": "Synthetic near-complete-key control texts only; no new FI development suffix or Eye text.",
+  "stage0": {
+    "all_rows": 2241,
+    "classified_rows": 83,
+    "controls": "PASS",
+    "fixed_rows": 83,
+    "free_witness_rows": 0,
+    "nonliteral_fixed_rows": 0,
+    "pending_row": [
+      1,
+      3
+    ],
+    "pending_row_value": 3,
+    "progress": {
+      "clauses": 3377334,
+      "default_transition_clauses": 0,
+      "fold": {
+        "candidate_action_counts": {
+          "0": 1,
+          "1": null,
+          "10": null,
+          "11": null,
+          "12": null,
+          "13": null,
+          "14": null,
+          "15": null,
+          "16": null,
+          "17": null,
+          "18": null,
+          "19": null,
+          "2": null,
+          "20": null,
+          "21": null,
+          "22": null,
+          "23": null,
+          "24": null,
+          "25": null,
+          "26": null,
+          "3": null,
+          "4": null,
+          "5": null,
+          "6": null,
+          "7": null,
+          "8": null,
+          "9": 3321
+        },
+        "cyclic_color_components": 13982,
+        "entailed_numeric_edges_added": 0,
+        "feedback_rounds": 1,
+        "initial_graph_nodes": 27939,
+        "known_word_observations": 766,
+        "numeric_action_rows": [
+          83,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "residual_edges": 17108,
+        "residual_graph_nodes": 16476,
+        "state_merges": 11463
+      },
+      "function_gates": 227,
+      "function_rows": 13300,
+      "group_permutations": 0,
+      "path_conflict_clauses": 0,
+      "peak_rss_bytes": 1279049728,
+      "phase": "row_proofs_finished",
+      "rounds": 2008,
+      "seconds": 1185.8463268750347,
+      "solver": {
+        "conflicts": 248888,
+        "decisions": 26563936,
+        "propagations": 3149046701,
+        "restarts": 21151
+      },
+      "variables": 588254,
+      "word_equations": 76,
+      "workers": 1
+    },
+    "queried_classified": 83,
+    "queried_rows": 1522,
+    "reason": "TIME_LIMIT_WITH_OUTPUT_RESERVE",
+    "row_call_seconds": 1186.2717273330782,
+    "row_query_cap": 1200,
+    "status": "INCOMPLETE_ROW_CLASSIFICATION_TIME_CAP",
+    "unknown_rows": 2158
+  },
+  "start": "2026-11-10T20:52:03+00:00",
+  "status": "STOP_STAGE0_ROW_PROOF_CAP",
+  "tracked": {
+    "budget": {
+      "en_prefix_if_reached": 840,
+      "fi_completion_if_reached": 900,
+      "fresh_prefix_plus_completion_if_reached": [
+        840,
+        900
+      ],
+      "stage0_classification": 1200
+    },
+    "characters": 1027,
+    "counts_reached": "10/10 near-complete-key controls; no development or fresh full-completion trial",
+    "development_known_counts": [
+      73,
+      76,
+      87,
+      75,
+      102,
+      92,
+      88,
+      89,
+      84
+    ],
+    "known_total": 766,
+    "lowest_passing_known_letter_rung": null,
+    "solver": "TCROWS1278 row-restricted1245 + card-provenance decoder",
+    "version": "1249 narrow identity/3-cycle/two swaps; names supplied; k=26"
+  },
+  "utc": "2026-11-10T21:20:54.632912+00:00"
+}

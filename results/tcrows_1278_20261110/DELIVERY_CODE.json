@@ -1,0 +1,48 @@
+{
+  "files": [
+    {
+      "bytes": 7044,
+      "path": "scripts/tr1278_campaign.py",
+      "sha256": "8b50a851f920a267e8028603ffb6b67c008254a87daa1a403e4f1abf53383d50"
+    },
+    {
+      "bytes": 5153,
+      "path": "scripts/tr1278_checks.py",
+      "sha256": "59b40fb0f134e0fb5c4d2130555a3a99036ff6fc0c2c26824a50e821244b71d8"
+    },
+    {
+      "bytes": 5526,
+      "path": "scripts/tr1278_common.py",
+      "sha256": "4d7846832a11123a603238ae74642119311a2b54da586eea54029c253ba0963e"
+    },
+    {
+      "bytes": 11543,
+      "path": "scripts/tr1278_finish.py",
+      "sha256": "35cb01ddc820118bc1fcefc8f7c4811d65f3d088687dd6a75fbbeaf23b1734a6"
+    },
+    {
+      "bytes": 7968,
+      "path": "scripts/tr1278_replay.py",
+      "sha256": "2001729e0b916e906d128246a1788798879fd1894c45284a7415f73a9112c6e3"
+    },
+    {
+      "bytes": 11543,
+      "path": "scripts/tr1278_solver.py",
+      "sha256": "13cc7e05ad7bd0cd4fac1034b519cea6d4f7e7525ac18cac47cb17e0d9bec6fb"
+    }
+  ],
+  "notes": [
+    {
+      "bytes": 4400,
+      "path": "notes/TCROWS_20261110.md",
+      "sha256": "e781276dd820b0d5862bb583b73030c26841093e8af314914ace13c187f2a57b"
+    },
+    {
+      "bytes": 1897,
+      "path": "notes/pending/step1278_IDEAS_ROWS.md",
+      "sha256": "ab15e0575339e8747eba8b2bec030723d7b1de0c5bd28ff83db86a1948fa06a5"
+    }
+  ],
+  "post_control_change": "Witness filenames now include an output namespace to prevent finite/full-size collisions; SAT and decoder semantics unchanged. Final replay regenerates all ten controls and independently re-enumerates tiny text/row sets, without SAT.",
+  "utc": "2026-11-10T21:20:55.322057+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "before_run": true,
+  "code": [
+    {
+      "bytes": 4022,
+      "path": "scripts/tr1278_campaign.py",
+      "sha256": "c8371fd8d34bb65133da7a61d228398f4e7619217ab36128520ac077a331b0f1"
+    },
+    {
+      "bytes": 4231,
+      "path": "scripts/tr1278_checks.py",
+      "sha256": "3a4c0d3f20031eb6d6b5ae2a49131857ea80c35fcf2147e37be94d1a6590fb99"
+    },
+    {
+      "bytes": 5526,
+      "path": "scripts/tr1278_common.py",
+      "sha256": "4d7846832a11123a603238ae74642119311a2b54da586eea54029c253ba0963e"
+    },
+    {
+      "bytes": 10725,
+      "path": "scripts/tr1278_solver.py",
+      "sha256": "469770c90d19176fe23f886473dd46ca2ae8f6e951c071fdb3de43ae4d067623"
+    }
+  ],
+  "completion": "1245 bijection/support encoding restricted to free rows; prefix rows constants/hard units, never assumptions; forward card-provenance clauses at free-row use; exact suffix bank letters; block whole suffix for distinct-text enumeration",
+  "controls": "10 roundtrips,10 three-row completions,wrong hard row UNSAT,legal wrong action UNSAT,independent six-card enumeration",
+  "no_gate_credit": true,
+  "proof_cap": 1200,
+  "row_definition": "Identical in every legal key satisfying only truncated prefix observations; one negated witness-row query per queried row, then unqueried rows for full classification. No other witness rows fixed in queries. UNKNOWN never fixed.",
+  "stage1_cap": 900,
+  "stage1_success": "Full nine-message legal re-encryption and >=98% characters; up to20 distinct suffixes or cap",
+  "stage2": "If FI passes, one pinned1245 exact EN-prefix attempt, no soft tables,840s",
+  "utc": "2026-11-10T20:56:23.200141+00:00"
+}
