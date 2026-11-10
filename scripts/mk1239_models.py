@@ -43,12 +43,15 @@ def scan(d,ct,label,count=None,first=None):
     clock('scan:'+label);disk('before:'+label);inp=G/'inputs'/(label+'.txt');out=G/'outputs'/(label+'.txt');ctfile(inp,ct);n=d['count'] if count is None else count;a=d['first'] if first is None else first;t=time.monotonic()
     with out.with_suffix('.stderr').open('w') as log:
         p=subprocess.Popen([str(G/'decoder'),'scan',str(d['recipe']),str(a),str(n),str(out),str(d['law']),str(inp)],stderr=log)
-        while True:
-            try:p.wait(timeout=30);break
-            except subprocess.TimeoutExpired:
-                clock('worker:'+label)
-                if time.monotonic()-t>2700 or clock('cap:'+label)>14000:p.terminate();p.wait();raise RuntimeError('UNPOWERED_BY_COST')
-                if int((time.monotonic()-t)//30)%20==0:disk('running:'+label,False)
+        try:
+            while True:
+                try:p.wait(timeout=30);break
+                except subprocess.TimeoutExpired:
+                    clock('worker:'+label)
+                    if time.monotonic()-t>2700 or clock('cap:'+label)>14000:raise RuntimeError('UNPOWERED_BY_COST')
+                    if int((time.monotonic()-t)//30)%20==0:disk('running:'+label,False)
+        finally:
+            if p.poll() is None:p.terminate();p.wait()
     assert p.returncode==0;seconds=time.monotonic()-t;meta=dict(label=label,first=a,count=n,seconds=seconds,output=pin(out),stderr=out.with_suffix('.stderr').read_text(),input=pin(inp));event('SCANS1239',meta);return meta
 def candidates(d,meta):
     out=[];seen={}
