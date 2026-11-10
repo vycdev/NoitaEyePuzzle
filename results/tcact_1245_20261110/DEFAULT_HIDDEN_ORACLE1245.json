@@ -1,0 +1,479 @@
+{
+  "cases": 8,
+  "rows": [
+    {
+      "agreement": true,
+      "exact_keys": 1,
+      "input": {
+        "bytes": 362,
+        "path": "generated/tc1245/inputs/default_hidden_oracle0.json",
+        "sha256": "80496c6e688ae8a64afd51373bf0c18a075fc51dd2c3b3e426447fd7f906081a"
+      },
+      "keys": 1,
+      "output": {
+        "bytes": 1646,
+        "path": "generated/tc1245/outputs/default_hidden_oracle0.json",
+        "sha256": "a830798cb9c4f9d1150880c453fb80b9fe2503e30dfc009441e81cc96b07b501"
+      },
+      "progress": {
+        "clauses": 575,
+        "default_transition_clauses": 144,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": 1
+          },
+          "cyclic_color_components": 6,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 10,
+          "known_word_observations": 0,
+          "numeric_action_rows": [
+            5,
+            5
+          ],
+          "residual_edges": 10,
+          "residual_graph_nodes": 10,
+          "state_merges": 0
+        },
+        "function_gates": 12,
+        "function_rows": 6,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 50741248,
+        "phase": "finished",
+        "rounds": 8,
+        "seconds": 0.8188106670277193,
+        "solver": {
+          "conflicts": 12,
+          "decisions": 61,
+          "propagations": 891,
+          "restarts": 0
+        },
+        "variables": 190,
+        "word_equations": 8,
+        "workers": 1
+      },
+      "reason": "EXHAUSTED_EXACT_CNF",
+      "seconds": 0.8203649170463905,
+      "status": "SAT",
+      "tag": "default_hidden_oracle0",
+      "wall": 0.9802057499764487
+    },
+    {
+      "agreement": true,
+      "exact_keys": 2,
+      "input": {
+        "bytes": 283,
+        "path": "generated/tc1245/inputs/default_hidden_oracle1.json",
+        "sha256": "3eb2ebcd14a866202d33b66ed8c64ddc24537dfb7e0119a8ff80f2590d19be1e"
+      },
+      "keys": 2,
+      "output": {
+        "bytes": 2101,
+        "path": "generated/tc1245/outputs/default_hidden_oracle1.json",
+        "sha256": "f65e0d43b3232c75311ceef83fd1482fd413c667eba307678f1c172d2721762f"
+      },
+      "progress": {
+        "clauses": 946,
+        "default_transition_clauses": 204,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": 24
+          },
+          "cyclic_color_components": 1,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 10,
+          "known_word_observations": 0,
+          "numeric_action_rows": [
+            5,
+            0
+          ],
+          "residual_edges": 5,
+          "residual_graph_nodes": 5,
+          "state_merges": 5
+        },
+        "function_gates": 12,
+        "function_rows": 31,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 50839552,
+        "phase": "finished",
+        "rounds": 19,
+        "seconds": 0.8295298749580979,
+        "solver": {
+          "conflicts": 25,
+          "decisions": 156,
+          "propagations": 3626,
+          "restarts": 0
+        },
+        "variables": 233,
+        "word_equations": 6,
+        "workers": 1
+      },
+      "reason": "EXHAUSTED_EXACT_CNF",
+      "seconds": 0.8310051249573007,
+      "status": "SAT",
+      "tag": "default_hidden_oracle1",
+      "wall": 0.8765507499920204
+    },
+    {
+      "agreement": true,
+      "exact_keys": 25,
+      "input": {
+        "bytes": 359,
+        "path": "generated/tc1245/inputs/default_hidden_oracle2.json",
+        "sha256": "08f8b982b6a0d801e8b8bbda454f95ccfbf384a74720d53d25ad84de76e7df4f"
+      },
+      "keys": 25,
+      "output": {
+        "bytes": 12498,
+        "path": "generated/tc1245/outputs/default_hidden_oracle2.json",
+        "sha256": "ec449ab61def8b1ad14fcba0d36e6b26c57c2a7b5baf8fe894fc27d03109c9ea"
+      },
+      "progress": {
+        "clauses": 1112,
+        "default_transition_clauses": 143,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": 24
+          },
+          "cyclic_color_components": 5,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 10,
+          "known_word_observations": 2,
+          "numeric_action_rows": [
+            5,
+            0
+          ],
+          "residual_edges": 5,
+          "residual_graph_nodes": 9,
+          "state_merges": 1
+        },
+        "function_gates": 11,
+        "function_rows": 34,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 50970624,
+        "phase": "finished",
+        "rounds": 46,
+        "seconds": 0.8867551248986274,
+        "solver": {
+          "conflicts": 138,
+          "decisions": 288,
+          "propagations": 17707,
+          "restarts": 0
+        },
+        "variables": 285,
+        "word_equations": 6,
+        "workers": 1
+      },
+      "reason": "EXHAUSTED_EXACT_CNF",
+      "seconds": 0.8892919999780133,
+      "status": "SAT",
+      "tag": "default_hidden_oracle2",
+      "wall": 1.0732699169311672
+    },
+    {
+      "agreement": true,
+      "exact_keys": 69,
+      "input": {
+        "bytes": 229,
+        "path": "generated/tc1245/inputs/default_hidden_oracle3.json",
+        "sha256": "fa74bbc67bb1e9e5bbda9bd1f432e89fca63b0227ae19e7e04a6dcbedb4dc61b"
+      },
+      "keys": 69,
+      "output": {
+        "bytes": 32387,
+        "path": "generated/tc1245/outputs/default_hidden_oracle3.json",
+        "sha256": "d4f7c851b079bbca3986efad24a3a8644ab87a102416504eb6e37a256db9d200"
+      },
+      "progress": {
+        "clauses": 1124,
+        "default_transition_clauses": 156,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": 24
+          },
+          "cyclic_color_components": 6,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 10,
+          "known_word_observations": 0,
+          "numeric_action_rows": [
+            5,
+            0
+          ],
+          "residual_edges": 5,
+          "residual_graph_nodes": 10,
+          "state_merges": 0
+        },
+        "function_gates": 9,
+        "function_rows": 30,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 50970624,
+        "phase": "finished",
+        "rounds": 96,
+        "seconds": 0.8872471249196678,
+        "solver": {
+          "conflicts": 172,
+          "decisions": 393,
+          "propagations": 24444,
+          "restarts": 0
+        },
+        "variables": 267,
+        "word_equations": 8,
+        "workers": 1
+      },
+      "reason": "EXHAUSTED_EXACT_CNF",
+      "seconds": 0.8892614579526708,
+      "status": "SAT",
+      "tag": "default_hidden_oracle3",
+      "wall": 1.1620294169988483
+    },
+    {
+      "agreement": true,
+      "exact_keys": 1,
+      "input": {
+        "bytes": 362,
+        "path": "generated/tc1245/inputs/default_hidden_oracle4.json",
+        "sha256": "d914e16395c51b7253b4f73e81007b3220bde315ff3e20dfea4606afc2fc974f"
+      },
+      "keys": 1,
+      "output": {
+        "bytes": 1648,
+        "path": "generated/tc1245/outputs/default_hidden_oracle4.json",
+        "sha256": "0d5c2ad7d3c3175bec706457527c2459eef2d59e1e87771814979cbb5b629e56"
+      },
+      "progress": {
+        "clauses": 620,
+        "default_transition_clauses": 126,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": 1
+          },
+          "cyclic_color_components": 6,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 10,
+          "known_word_observations": 0,
+          "numeric_action_rows": [
+            5,
+            5
+          ],
+          "residual_edges": 10,
+          "residual_graph_nodes": 10,
+          "state_merges": 0
+        },
+        "function_gates": 12,
+        "function_rows": 19,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 50741248,
+        "phase": "finished",
+        "rounds": 10,
+        "seconds": 0.8196444580098614,
+        "solver": {
+          "conflicts": 24,
+          "decisions": 100,
+          "propagations": 1892,
+          "restarts": 0
+        },
+        "variables": 188,
+        "word_equations": 8,
+        "workers": 1
+      },
+      "reason": "EXHAUSTED_EXACT_CNF",
+      "seconds": 0.821456165984273,
+      "status": "SAT",
+      "tag": "default_hidden_oracle4",
+      "wall": 0.9237797500099987
+    },
+    {
+      "agreement": true,
+      "exact_keys": 1,
+      "input": {
+        "bytes": 283,
+        "path": "generated/tc1245/inputs/default_hidden_oracle5.json",
+        "sha256": "b43eb1298929b89a2a5d621fc080c9742f61f3e9d23145c6ded51842a7052acd"
+      },
+      "keys": 1,
+      "output": {
+        "bytes": 1648,
+        "path": "generated/tc1245/outputs/default_hidden_oracle5.json",
+        "sha256": "9af6150bb67f8702b1fc8a2820966ec476e9e8bb094cfdc244019f6d07e26ecf"
+      },
+      "progress": {
+        "clauses": 726,
+        "default_transition_clauses": 170,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": 24
+          },
+          "cyclic_color_components": 1,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 10,
+          "known_word_observations": 0,
+          "numeric_action_rows": [
+            5,
+            0
+          ],
+          "residual_edges": 5,
+          "residual_graph_nodes": 5,
+          "state_merges": 5
+        },
+        "function_gates": 10,
+        "function_rows": 15,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 50741248,
+        "phase": "finished",
+        "rounds": 11,
+        "seconds": 0.8278095839777961,
+        "solver": {
+          "conflicts": 17,
+          "decisions": 80,
+          "propagations": 1962,
+          "restarts": 0
+        },
+        "variables": 217,
+        "word_equations": 6,
+        "workers": 1
+      },
+      "reason": "EXHAUSTED_EXACT_CNF",
+      "seconds": 0.8294323750305921,
+      "status": "SAT",
+      "tag": "default_hidden_oracle5",
+      "wall": 1.025224250042811
+    },
+    {
+      "agreement": true,
+      "exact_keys": 8,
+      "input": {
+        "bytes": 359,
+        "path": "generated/tc1245/inputs/default_hidden_oracle6.json",
+        "sha256": "75b61d6be4ed8e914e208f32c5baed3d9a3152c6e6164dae17b69738b3c0f951"
+      },
+      "keys": 8,
+      "output": {
+        "bytes": 4812,
+        "path": "generated/tc1245/outputs/default_hidden_oracle6.json",
+        "sha256": "0b94217403a930d9a62105d4dcd780bb711b920975e8f40e4e4d01264525bdcc"
+      },
+      "progress": {
+        "clauses": 935,
+        "default_transition_clauses": 123,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": 24
+          },
+          "cyclic_color_components": 4,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 10,
+          "known_word_observations": 2,
+          "numeric_action_rows": [
+            5,
+            0
+          ],
+          "residual_edges": 5,
+          "residual_graph_nodes": 8,
+          "state_merges": 2
+        },
+        "function_gates": 9,
+        "function_rows": 23,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 50839552,
+        "phase": "finished",
+        "rounds": 23,
+        "seconds": 0.8937240829691291,
+        "solver": {
+          "conflicts": 41,
+          "decisions": 145,
+          "propagations": 5448,
+          "restarts": 0
+        },
+        "variables": 269,
+        "word_equations": 6,
+        "workers": 1
+      },
+      "reason": "EXHAUSTED_EXACT_CNF",
+      "seconds": 0.8955373750068247,
+      "status": "SAT",
+      "tag": "default_hidden_oracle6",
+      "wall": 0.9889911669306457
+    },
+    {
+      "agreement": true,
+      "exact_keys": 18,
+      "input": {
+        "bytes": 229,
+        "path": "generated/tc1245/inputs/default_hidden_oracle7.json",
+        "sha256": "51f6f7a28a3869bef3e9a53c9c3c849c7e31218f86c9170488948f2c905833bf"
+      },
+      "keys": 18,
+      "output": {
+        "bytes": 9336,
+        "path": "generated/tc1245/outputs/default_hidden_oracle7.json",
+        "sha256": "aba1b40e952dc9f93eb475468d28a63967430c84dcf367990c3b0c374254d1e1"
+      },
+      "progress": {
+        "clauses": 1231,
+        "default_transition_clauses": 204,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": 24
+          },
+          "cyclic_color_components": 6,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 10,
+          "known_word_observations": 0,
+          "numeric_action_rows": [
+            5,
+            0
+          ],
+          "residual_edges": 5,
+          "residual_graph_nodes": 10,
+          "state_merges": 0
+        },
+        "function_gates": 12,
+        "function_rows": 37,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 50888704,
+        "phase": "finished",
+        "rounds": 45,
+        "seconds": 0.8586892919847742,
+        "solver": {
+          "conflicts": 174,
+          "decisions": 343,
+          "propagations": 19500,
+          "restarts": 0
+        },
+        "variables": 298,
+        "word_equations": 8,
+        "workers": 1
+      },
+      "reason": "EXHAUSTED_EXACT_CNF",
+      "seconds": 0.8615987920202315,
+      "status": "SAT",
+      "tag": "default_hidden_oracle7",
+      "wall": 1.0432119590695947
+    }
+  ],
+  "status": "PASS",
+  "utc": "2026-11-10T10:55:07.689024+00:00"
+}

@@ -1,0 +1,57 @@
+{
+  "input": {
+    "bytes": 568,
+    "path": "generated/tc1245/inputs/matrix_default_fold_oracle25.json",
+    "sha256": "fb8713d7b9745258d23afb70c50eef95fb9f68e1ebc92c0c9dce94a90da8efd4"
+  },
+  "keys": 1,
+  "output": {
+    "bytes": 1691,
+    "path": "generated/tc1245/outputs/matrix_default_fold_oracle25.json",
+    "sha256": "0fdd47e64a0d20bb40e088f3914ea08ec43e02602de9174abacea8d5936434d8"
+  },
+  "progress": {
+    "clauses": 142,
+    "default_transition_clauses": 0,
+    "fold": {
+      "candidate_action_counts": {
+        "0": 1,
+        "1": 1
+      },
+      "cyclic_color_components": 1,
+      "entailed_numeric_edges_added": 0,
+      "feedback_rounds": 1,
+      "initial_graph_nodes": 10,
+      "known_word_observations": 12,
+      "numeric_action_rows": [
+        5,
+        5
+      ],
+      "residual_edges": 10,
+      "residual_graph_nodes": 5,
+      "state_merges": 5
+    },
+    "function_gates": 0,
+    "function_rows": 0,
+    "group_permutations": 0,
+    "path_conflict_clauses": 0,
+    "peak_rss_bytes": 50315264,
+    "phase": "finished",
+    "rounds": 2,
+    "seconds": 0.8573740830179304,
+    "solver": {
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 66,
+      "restarts": 0
+    },
+    "variables": 66,
+    "word_equations": 0,
+    "workers": 1
+  },
+  "reason": "EXHAUSTED_EXACT_CNF",
+  "seconds": 0.8586293330881745,
+  "status": "SAT",
+  "tag": "matrix_default_fold_oracle25",
+  "wall": 0.9845751660177484
+}
