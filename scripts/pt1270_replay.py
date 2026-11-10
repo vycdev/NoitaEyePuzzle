@@ -75,7 +75,23 @@ def main():
                 rows.append(dict(tag=tag,identical=True))
     children=[json.loads(v) for v in (R/'CHILDREN.jsonl').read_text().splitlines()]
     launched=[r['pid'] for r in children if r['event']=='launch'];reaped=[r['pid'] for r in children if r['event'] in ('reap','emergency_reap')]
-    assert sorted(launched)==sorted(reaped),'UNREAPED_OWN_CHILD'
-    dump('REPLAY',dict(utc=utc(),status='PASS',input_seed_replays=rows,children_launched=len(launched),children_reaped=len(reaped),frozen_pins_unchanged=True,sealed_file_pins_verified=sealed,posterior_simplex_tie_clamp_checks=posterior_checks,legal_certificates_replayed=certificates,scope='No fitting or new solver call; regenerate input packets from exact public bodies and seeds, verify sealed artifacts and posterior constraints.'))
-    print('REPLAY PASS',len(rows),'inputs;',len(reaped),'children reaped',flush=True)
+    assert set(launched)==set(reaped),'UNREAPED_OWN_CHILD'
+    active=set();maximum=0;duplicate_waits=0
+    for row in children:
+        if row['event']=='launch':active.add(row['pid'])
+        elif row['pid'] in active:active.remove(row['pid'])
+        else:duplicate_waits+=1
+        maximum=max(maximum,len(active));assert len(active)<=2
+    assert not active
+    clocks=[json.loads(v) for v in (R/'CLOCK.jsonl').read_text().splitlines()]
+    minimum_free=min(v['free_bytes'] for v in clocks if v['stage'].startswith('child_'))
+    assert minimum_free>=6*1024**3
+    continued=0
+    if (R/'CONTROLLER_REPAIR.json').exists():
+        continuation=read(R/'CONTROLLER_REPAIR.json')['continuation']
+        assert read(ROOT/continuation['input']['path'])==read(G/'inputs/ladder_75_FI_none.json')
+        for kind in ('input','output','log'):assert pin(ROOT/continuation[kind]['path'])==continuation[kind]
+        continued=1
+    dump('REPLAY',dict(utc=utc(),status='PASS',input_seed_replays=rows,children_launched=len(set(launched)),children_reaped=len(set(reaped)),duplicate_wait_audit_events=duplicate_waits,max_concurrent_solver_workers=maximum,min_free_bytes_before_solver=minimum_free,frozen_pins_unchanged=True,sealed_file_pins_verified=sealed,posterior_simplex_tie_clamp_checks=posterior_checks,legal_certificates_replayed=certificates,bounded_continuation_inputs_verified=continued,scope='No fitting or new solver call; regenerate input packets from exact public bodies and seeds, verify sealed artifacts and posterior constraints.'))
+    print('REPLAY PASS',len(rows),'inputs;',len(set(reaped)),'children reaped',flush=True)
 if __name__=='__main__':main()

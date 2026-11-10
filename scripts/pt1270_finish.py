@@ -28,8 +28,12 @@ def main():
     ltext='Not run: pilot power gate failed.' if ladder is None else '; '.join(f"{int(r['fraction']*100)}%: tied {r['tied']}/2, untied {r['untied']}/2, shuffle legal {r['null_legal']}/1" for r in ladder['rows'])+'.'
     ctext=f"{cohort['certified']}/4 at {int(cohort['fraction']*100)}%; {cohort['null_legal']} legal null keys." if cohort else 'Not run: no passing ladder rung.'
     if pilot['status']!='PASS':ctext='Not run: pilot power gate failed.'
+    fault=''
+    if (R/'CONTROLLER_REPAIR.json').exists():
+        repair=read(R/'CONTROLLER_REPAIR.json')
+        fault=f"The FI tied child wrote CAPPED/no key, then exited −6 during an interrupt-thread/stderr shutdown failure. The controller interrupted its untied sibling at {repair['initial_seconds']:.2f}s. Its identical-input restart received only {repair['remaining_seconds']:.2f}s remaining ({repair['total_seconds']:.2f}s combined including reaping), with no success credit. This baseline is a split-budget attempt, not an uninterrupted comparison; all original logs and attempts are preserved."
     firstclock=json.loads((R/'CLOCK.jsonl').read_text().splitlines()[0]);elapsed=clock('report_checkpoint',True)
-    nexttask=('Develop a prefix-informed legal-move fit that certifies fresh 75%-known practice messages with the selected repaired S3 ties.' if low is None else 'Test the frozen lowest-passing partial-text solver on fresh plants with supplied openings only and the same selected S3 ties.')
+    nexttask=('Fit legal moves from known prefixes, then test missing-letter recovery on fresh EN/FI plants with 75% supplied text and the selected S3 ties.' if low is None else 'Test the frozen lowest-passing partial-text solver on fresh plants with supplied openings only and the same selected S3 ties.')
     text=f'''# TCPARTIAL — step 1270, lane 2
 
 **{answer}** {readable} Synthetic messages only; no Eye ciphertext or hidden-text fit.
@@ -41,6 +45,8 @@ Pilot lift from true ties: **{lifts}**. The frozen pilot gate is **{pilot['statu
 Post-seal descriptive split: on the remaining **198** free hidden positions, both conditions get **18/198 EN** and **33/198 FI** correct. Thus the pilot lift comes entirely from direct tie propagation, with no increase in correct still-free letters. This diagnostic changes no frozen grade.
 
 **Ladder:** {ltext} **Cohort:** {ctext} A rung needs both tied EN/FI texts at ≥98%, legal full-ciphertext re-encryption, and no shuffle key. CAPPED remains UNKNOWN; no model exclusion or owner recovery-gate credit. Supplied card names remain fixed throughout; no unknown-name, shared-base or width-law test ran.
+
+{fault}
 
 Stage 0: **10/10** known-key round trips, **10,270 characters**; every retained tie holds and the two selected edit cells change letter. Only S3 branch **(6,70),(7,83)** is used. Its **126 fixed-background edges + 360 retained copy pairs** supply **250 independent copy constraints over background**. The two edited cells occur in no asserted tie. Plants use fresh public prose with A27 accent folding, shared openings, full S3 copy projection, then the two edits; this is artificial copied prose. Exact IDs, whole titles and linked provider aliases were checked against 1,447 committed metadata files including1254–1268; no unlinked translation/anthology independence claim. Public source IDs: PG75846, PG75896, WS:fi:Aikyn_(Koskela), WS:fi:Ensimmäiset_markkinat_(1878). A preplant adapter assertion showed that fixed background is stored separately; corrected before any completed plant or experiment.
 
@@ -61,16 +67,16 @@ The new solver can represent unknown letters and share them across the selected 
 
 |Tier|Idea / scope|Result|Evidence|
 |---|---|---|---|
-|1|TCPARTIAL: narrow TC/K0, 26 unknown moves, supplied names, 75% known prefixes; selected S3 branch only|{pilot['status']}; {lifts}; true/none certificates EN {pm['pilot_EN_true']['graded_certificates']}/{pm['pilot_EN_none']['graded_certificates']}, FI {pm['pilot_FI_true']['graded_certificates']}/{pm['pilot_FI_none']['graded_certificates']}; {nullkeys} legal null keys|notes/TCPARTIAL_20261110.md; results/tcpartial_1270_20261110/PILOT.json|
-|1|TCPARTIAL known-letter ladder and fresh cohort|Ladder: {ltext} Cohort: {ctext} Capped search is UNKNOWN, no recovery-gate credit|results/tcpartial_1270_20261110/; 600s inclusive/call, at most120s soft|
+|1|TCPARTIAL: narrow TC/K0, 26 unknown moves, supplied names, 75% known prefixes; selected S3 branch only|UNCLEAR / pilot power {pilot['status']}; {lifts}; true ties {sum(pm['pilot_'+lg+'_true']['graded_certificates']>0 for lg in ('EN','FI'))}/2, no ties {sum(pm['pilot_'+lg+'_none']['graded_certificates']>0 for lg in ('EN','FI'))}/2; {nullkeys} legal null keys|notes/TCPARTIAL_20261110.md; results/tcpartial_1270_20261110/PILOT.json|
+|1|TCPARTIAL known-letter ladder and fresh cohort|UNCLEAR / Ladder: {ltext} Cohort: {ctext} FI untied baseline split after owned-child shutdown failure; no success credit. Capped search is UNKNOWN, no recovery-gate credit|results/tcpartial_1270_20261110/; 600s inclusive/call, at most120s soft; CONTROLLER_FAULT and CONTROLLER_REPAIR|
 
 NEXT: {nexttask}
 '''
     (ROOT/'notes/pending').mkdir(exist_ok=True)
     (ROOT/'notes/pending/step1270_IDEAS_ROWS.md').write_text(pending)
     files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and '/tmp/' not in str(p) and '/cache/' not in str(p)]
-    dump('BULK_MANIFEST',dict(utc=utc(),files=files,commands=['pt1270_setup.py','pt1270_checks.py','pt1270_campaign.py freeze','pt1270_campaign.py run','pt1270_replay.py','pt1270_finish.py'],dependencies='Python3.12, numpy, python-sat/cadical195; one numerical thread per worker; no installation',seeds=f['seeds']))
+    dump('BULK_MANIFEST',dict(utc=utc(),files=files,commands=['pt1270_setup.py','pt1270_solver.py regression <pinned1256_input> <output> (timed through common.launch,540s)','pt1270_checks.py','pt1270_campaign.py freeze','pt1270_campaign.py run','pt1270_diagnostics.py','pt1270_recover_controller.py (only documented bounded fault continuation)','pt1270_replay.py','pt1270_finish.py'],dependencies='Python3.12, numpy, python-sat/cadical195; one numerical thread per worker; no installation',seeds=f['seeds']))
     summary=dict(utc=utc(),elapsed=clock('closeout_final_checkpoint',True),pilot_status=pilot['status'],pilot_lifts=comparisons,lowest_passing=low,known_counts=counts,ladder=ltext,cohort=ctext,legal_plant_certificates=certificates,qualified_plant_certificates=qualified,null_legal=nullkeys,call_seconds=[dict(tag=r['tag'],seconds=r['seconds'],status=r['status']) for r in calls],readable=readable,next_task=nexttask)
-    dump('FINAL',summary);checkpoint('FINAL',summary)
+    dump('FINAL',summary);checkpoint('FINAL',{k:v for k,v in summary.items() if k not in ('utc','elapsed')})
     print(json.dumps(summary,indent=2),flush=True)
 if __name__=='__main__':main()
