@@ -37,11 +37,17 @@ def main():
  if not ladder['rows']:lines.append('|not run|—|—|—|see COUNTING1259|')
  if anatomy:
   lines+=['','**Break anatomy (post-seal).**']
-  for a in anatomy:
+  focus=max([x['support']for x in ladder['rows']if not x['passed']],default=highest or 4)
+  for a in [x for x in anatomy if x['support']==focus]:
    lines.append(f'{a["tag"]}: all moved-row top1/top5={100*a["all_moved_top1"]:.2f}/{100*a["all_moved_top5"]:.2f}%; true support selected {a["true_support_rows_selected"]}/{a["true_support_rows"]}, original moves in top8 {a["original_moves_in_top8"]}/26, beam replay checks {a["beam_checks"]}.')
+ if anatomy:
+  failed=[x for x in ladder['rows']if not x['passed']]
+  if failed:
+   f=failed[-1]
+   lines+=['The first binding failure is '+('the soft-table90% criterion; conversion cannot restore missing row rankings.'if f['plant_moved_top1']<.90 else 'legal conversion/completion: soft moved-row accuracy passes but the assignment/beam/SAT pipeline does not certify both plants.')+' This bounds the frozen solver, not the puzzle family or information-theoretic identifiability.']
  if final.get('cohort'):lines+=['',f'Largest-width sealed cohort: {final["cohort"]["certified"]}/4 certified; null legal keys {final["cohort"]["null_legal"]}/2.']
  else:lines+=['','Cohort not eligible because no s≥8 passed. All production calls, if any, have a600s inclusive cap; capped searches remain UNKNOWN for family exclusion.']
- lines+=['','**Sources and receipts.** Eight exact-ID works (2EN+2FI pilot,2EN+2FI cohort) were reserved and pushed before any plant in116b5e53f. The expanded1494-file source/reservation audit passes; three initial flags were rejected fetch/prose attempts, preserved in the initial receipt and corrected explicitly. Outputs are sealed before grading (procedural separation, not OS isolation). Compact checks, freezes, calls, seals, grades, input replay, counting estimates and bulk hashes are in [results](../results/tcwide_1259_20261110/). New writes are task-local; shared ledgers and old source/answer artifacts are preserved. No readable Eye text appeared; plaintext supplied in these tests is synthetic source material.','']
+ lines+=['','**Sources and receipts.** Eight fresh exact-ID works were pushed before any plant (116b5e53f); the1494-file source/reservation audit passes. Three initial flags were only rejected fetch attempts; both receipts are preserved. Outputs are sealed before grading (procedural separation, not OS isolation). [Compact receipts](../results/tcwide_1259_20261110/) include freezes, calls, seals, ranks, exact input replay and bulk hashes. Shared ledgers and historical artifacts are preserved. No readable Eye text appeared; supplied plaintext is synthetic practice material.','']
  report='\n'.join(lines);(ROOT/'notes/TCWIDE_20261110.md').write_text(report)
  next_task='Restore the pinned narrow-law fold for the legacy1256 reproduction, then rerun only the required correctness check before any W(s) ladder.'if stop else ('Separate support-set selection errors from target-assignment errors on fresh W('+str(highest if highest else 4)+') synthetic plants using supplied support as a diagnostic.')
  summary='We tested how widely each independent letter move can rearrange cards when the complete practice text and card names are supplied. '+('The required correctness replay stopped the width ladder before fresh production tests; no readable Eye text appeared.'if stop else f'The largest passing tested width was {highest}; exact re-encryption and matched controls define this result, and no readable Eye text appeared.')
