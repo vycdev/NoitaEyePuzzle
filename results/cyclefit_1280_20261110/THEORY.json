@@ -1,0 +1,137 @@
+{
+  "composition": "Ordinary function composition; D_t=N P_t, P_t=U_0 ... U_(t-1); U_a=C T_a (pull arrays); pre-move emission.",
+  "exact": "R=N E_j C^delta E_i^-1 N^-1. For v=N^-1(x), R(x)=Z^delta(x) iff H(v)=v, H=C^-delta E_j C^delta E_i^-1; Z=N C N^-1.",
+  "factorization": "E_t=P_t C^(-t)=product_(k=0..t-1) C^(k+1) T_a(k) C^(-(k+1)); D_t=N E_t C^t.",
+  "geometry_entrances": [
+    {
+      "id": 0,
+      "independent_support4_heuristic": 0.0032485075021361997,
+      "s": 52,
+      "sum_depth": 116,
+      "t": 64
+    },
+    {
+      "id": 1,
+      "independent_support4_heuristic": 0.008303341399255364,
+      "s": 61,
+      "sum_depth": 97,
+      "t": 36
+    },
+    {
+      "id": 2,
+      "independent_support4_heuristic": 0.0491460857164219,
+      "s": 28,
+      "sum_depth": 61,
+      "t": 33
+    },
+    {
+      "id": 3,
+      "independent_support4_heuristic": 0.001795857451599075,
+      "s": 59,
+      "sum_depth": 128,
+      "t": 69
+    },
+    {
+      "id": 4,
+      "independent_support4_heuristic": 0.0064863128109796265,
+      "s": 31,
+      "sum_depth": 102,
+      "t": 71
+    },
+    {
+      "id": 5,
+      "independent_support4_heuristic": 0.0014028681508922339,
+      "s": 62,
+      "sum_depth": 133,
+      "t": 71
+    },
+    {
+      "id": 6,
+      "independent_support4_heuristic": 0.0012096614827685063,
+      "s": 62,
+      "sum_depth": 136,
+      "t": 74
+    },
+    {
+      "id": 7,
+      "independent_support4_heuristic": 0.0013352600472347766,
+      "s": 62,
+      "sum_depth": 134,
+      "t": 72
+    },
+    {
+      "id": 8,
+      "independent_support4_heuristic": 0.0011513645438399037,
+      "s": 67,
+      "sum_depth": 137,
+      "t": 70
+    },
+    {
+      "id": 9,
+      "independent_support4_heuristic": 0.0002887917755452223,
+      "s": 81,
+      "sum_depth": 165,
+      "t": 84
+    },
+    {
+      "id": 10,
+      "independent_support4_heuristic": 0.0037673578745777746,
+      "s": 56,
+      "sum_depth": 113,
+      "t": 57
+    },
+    {
+      "id": 11,
+      "independent_support4_heuristic": 0.0012709101654403295,
+      "s": 67,
+      "sum_depth": 135,
+      "t": 68
+    },
+    {
+      "id": 12,
+      "independent_support4_heuristic": 0.0009449500382260107,
+      "s": 70,
+      "sum_depth": 141,
+      "t": 71
+    },
+    {
+      "id": 13,
+      "independent_support4_heuristic": 0.0008560652037405331,
+      "s": 71,
+      "sum_depth": 143,
+      "t": 72
+    },
+    {
+      "id": 14,
+      "independent_support4_heuristic": 0.0014738994496715874,
+      "s": 67,
+      "sum_depth": 132,
+      "t": 65
+    },
+    {
+      "id": 15,
+      "independent_support4_heuristic": 0.0008148090493433989,
+      "s": 73,
+      "sum_depth": 144,
+      "t": 71
+    },
+    {
+      "id": 16,
+      "independent_support4_heuristic": 0.0007381656665629485,
+      "s": 74,
+      "sum_depth": 146,
+      "t": 72
+    },
+    {
+      "id": 17,
+      "independent_support4_heuristic": 0.04033526638010594,
+      "s": 33,
+      "sum_depth": 65,
+      "t": 32
+    }
+  ],
+  "heuristic": "Independent uniform support4 gives (79/83)^(s+t), only a heuristic; exact supports/expected sampled fractions will be measured on all fresh plants.",
+  "prior_coverage": "Facts13/34 exclude complete common powers, not partial support. Facts41/42 measure products/fixed arrows, not offset-indexed common-cycle consensus; TCSYNC1273 is supplied-text single-observation naming, not copies-only.",
+  "sufficient": "A_i=union shifted supports C^(k+1)supp(T_a(k)); likewise A_j. Every v outside A_i union C^-delta A_j is guaranteed. Cancellations may enlarge the exact fixed set. An equal-text window has the same R at every cell. No clean-set guarantee on spurious detections.",
+  "universal_bound": "At least max(0,83-4(s+t)) guaranteed coordinates for L1249/W4; at every nominal Eye entrance this bound is0. A repeated T, no-double conditioning and shared text preclude an exact independent-support expectation."
+}
