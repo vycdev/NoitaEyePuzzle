@@ -20,7 +20,7 @@ def main():
    assert time.monotonic()-start<330,'RESOURCE_COMPLETION_TIMEOUT';time.sleep(.5)
   resource=read(G/f'logs/{after}.resource.json');assert resource['reaped']
  else:resource=dict(reaped=True,reason='Controllerreachedidlecheckpointaftertherename;allprecedingcallsarereaped.')
- raw=dest.read_bytes();rec=dict(utc=utc(),archive=pin(dest),source=str(p.relative_to(ROOT)),records=len(raw.splitlines()),boundary_call=after or tag,completion_resource=pin(G/f'logs/{after}.resource.json')if after else None,atomic_rename=True,old_descriptors_closed_before_hash=True,completed_calls_not_repeated=True,reason='Keep verbose per-orientation resource records intact in ignored bulk, with a compact archive receipt before the prospective1MiB artifact limit.')
+ raw=dest.read_bytes();assert raw.endswith(b'\n');assert all(isinstance(json.loads(line),dict)for line in raw.splitlines());rec=dict(utc=utc(),archive=pin(dest),source=str(p.relative_to(ROOT)),records=len(raw.splitlines()),boundary_call=after or tag,completion_resource=pin(G/f'logs/{after}.resource.json')if after else None,atomic_rename=True,old_descriptors_closed_before_hash=True,completed_calls_not_repeated=True,reason='Keep verbose per-orientation resource records intact in ignored bulk, with a compact archive receipt before the prospective1MiB artifact limit.')
  receipt=R/'JOURNAL_ARCHIVES1237.json';hist=read(receipt)if receipt.exists()else dict(archives=[]);hist['archives'].append(rec);hist['all_records_preserved']=True;write(receipt,hist)
  with p.open('a')as fd:fd.write(json.dumps(dict(utc=utc(),event='RESOURCE_JOURNAL_ARCHIVE_SEALED',archive=rec['archive']))+'\n')
  print(json.dumps(rec),flush=True)
