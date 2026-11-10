@@ -1,0 +1,183 @@
+{
+  "S3": {
+    "closed_cycles": {
+      "max": 3004,
+      "median": 3004.0,
+      "min": 3004
+    },
+    "defined_arrows": {
+      "max": 3493,
+      "median": 3479.0,
+      "min": 3469
+    },
+    "fixed_per_nonzero_run": {
+      "max": 0.48484848484848486,
+      "median": 0.47058823529411764,
+      "min": 0.47058823529411764
+    },
+    "fixed_points": {
+      "max": 3004,
+      "median": 3004.0,
+      "min": 3004
+    },
+    "longest_chain": {
+      "max": 6,
+      "median": 4.0,
+      "min": 4
+    },
+    "longest_cycle": {
+      "max": 7,
+      "median": 5.0,
+      "min": 5
+    },
+    "max_average_touch_floor": {
+      "max": 2.6923076923076925,
+      "median": 2.6923076923076925,
+      "min": 2.6923076923076925
+    },
+    "max_move_touch_floor": {
+      "max": 3,
+      "median": 3.0,
+      "min": 3
+    },
+    "max_support_floor": {
+      "max": 50,
+      "median": 48.0,
+      "min": 48
+    },
+    "mean_support_floor": {
+      "max": 26.151515151515152,
+      "median": 25.029411764705884,
+      "min": 24.205882352941178
+    },
+    "nontrivial_closed_cycles": {
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+    },
+    "runs": {
+      "max": 70,
+      "median": 70.0,
+      "min": 69
+    },
+    "total_moved_points": {
+      "max": 878,
+      "median": 847.0,
+      "min": 823
+    }
+  },
+  "U_sample": {
+    "closed_cycles": {
+      "max": 3028,
+      "median": 3027.0,
+      "min": 3025
+    },
+    "defined_arrows": {
+      "max": 4025,
+      "median": 4001.0,
+      "min": 3957
+    },
+    "fixed_per_nonzero_run": {
+      "max": 0.22099447513812154,
+      "median": 0.21311475409836064,
+      "min": 0.2032967032967033
+    },
+    "fixed_points": {
+      "max": 3028,
+      "median": 3027.0,
+      "min": 3025
+    },
+    "longest_chain": {
+      "max": 5,
+      "median": 5.0,
+      "min": 5
+    },
+    "longest_cycle": {
+      "max": 6,
+      "median": 6.0,
+      "min": 6
+    },
+    "max_average_touch_floor": {
+      "max": 16.0,
+      "median": 15.0,
+      "min": 7.0
+    },
+    "max_move_touch_floor": {
+      "max": 16,
+      "median": 15.0,
+      "min": 7
+    },
+    "max_support_floor": {
+      "max": 50,
+      "median": 48.0,
+      "min": 48
+    },
+    "mean_support_floor": {
+      "max": 10.01657458563536,
+      "median": 9.743169398907105,
+      "min": 9.273224043715848
+    },
+    "nontrivial_closed_cycles": {
+      "max": 1,
+      "median": 0.0,
+      "min": 0
+    },
+    "runs": {
+      "max": 219,
+      "median": 219.0,
+      "min": 217
+    },
+    "total_moved_points": {
+      "max": 1821,
+      "median": 1778.5,
+      "min": 1696
+    }
+  },
+  "answer": "Hard full-product/full-move support bounds only; no hard perturbation-width range. Powered L1249/W8 pilot; no corrected main rejection.",
+  "compatible": [
+    "L1249",
+    "W4",
+    "W6",
+    "W8",
+    "W16",
+    "C0nd"
+  ],
+  "eye_decoder_calls": 0,
+  "eye_key_fits": 0,
+  "main_packets": 6000,
+  "pilot_passes": [
+    {
+      "languages": [
+        {
+          "heldout_correct": {
+            "L1249": 8,
+            "W8": 9
+          },
+          "language": "en",
+          "passed": true,
+          "polarity": -1,
+          "threshold": 3001
+        },
+        {
+          "heldout_correct": {
+            "L1249": 8,
+            "W8": 8
+          },
+          "language": "fi",
+          "passed": true,
+          "polarity": -1,
+          "threshold": 3001
+        }
+      ],
+      "metric": "closed_cycles",
+      "pair": [
+        "L1249",
+        "W8"
+      ]
+    }
+  ],
+  "readable_eye_text": false,
+  "recovery_gate_credit": 0,
+  "rejected": [],
+  "workers": 1
+}

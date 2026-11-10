@@ -1,0 +1,97 @@
+{
+  "combination": "No learned multivariate combination. One threshold per frozen scalar, adjacent pair and language; same scalar/pair must pass in both languages.",
+  "eye_decoder_calls": 0,
+  "eye_key_fits": 0,
+  "frozen_code": [
+    {
+      "bytes": 7762,
+      "path": "scripts/ms1269_common.py",
+      "sha256": "7bea2714bf00d69b0de75de73ec9effb80b2a44d94a0cbafab394c78e09f5c00"
+    },
+    {
+      "bytes": 11475,
+      "path": "scripts/ms1269_controls.py",
+      "sha256": "9e5be9204962bdf109d80b33df56b74af09eb15898900ef06117ea48bcffc4ee"
+    },
+    {
+      "bytes": 487,
+      "path": "scripts/ms1269_sources.py",
+      "sha256": "e2bf4cfc252ece5e564874167342bb4b727c69753be77c06bd9124bdd02fc024"
+    }
+  ],
+  "geometry": "selected S3 physical edits(6,70),(7,83), full original source projection plus fixed background followed by two different-letter mutations; 1251 mode0 maps, all implied runs including identity runs",
+  "geometry_cancellation": "same-body abs(q-p); cross-body p+q-2m-2h, m the asserted common prefix up to min(p,q), h the asserted common entrance suffix after m. Edits do not reset.",
+  "laws": [
+    "L1249",
+    "W4",
+    "W6",
+    "W8",
+    "W16",
+    "C0nd"
+  ],
+  "main": {
+    "bonferroni": 60,
+    "conditional_on_pilot": true,
+    "correction": "5 frozen statistics x 6 laws x 2 languages",
+    "p": "two-sided plus-one empirical 2*min((1+#controls<=Eye)/(501),(1+#controls>=Eye)/(501)), capped at1; ties included",
+    "per_law_per_language": 500,
+    "reject": "corrected p<.01 for SAME statistic in BOTH languages; compatibility means not rejected under frozen priors",
+    "resolution": "With500 controls the minimum corrected two-sided p is120/501=.2395, so no rejection can meet .01; report honest attainable resolution without changing sample size."
+  },
+  "pilot": {
+    "heldout": "index10..19",
+    "pairs": [
+      [
+        "L1249",
+        "W4"
+      ],
+      [
+        "W4",
+        "W6"
+      ],
+      [
+        "W6",
+        "W8"
+      ],
+      [
+        "W8",
+        "W16"
+      ],
+      [
+        "W16",
+        "C0nd"
+      ],
+      [
+        "L1249",
+        "W8"
+      ]
+    ],
+    "pass_rule": "at least8/10 heldout in EACH arm and BOTH languages for SAME statistic and pair; no posthoc regrading",
+    "per_law_per_language": 20,
+    "threshold": "maximize minimum training arm accuracy, then total accuracy, then smallest threshold, then positive polarity; predict second law at >=threshold (or <= for negative polarity)",
+    "training": "index0..9"
+  },
+  "source": "two fresh alias-checked public works per language, equally alternated; artificial copy projection, A27 accent fold; no cipher-based selection",
+  "sources_pin": {
+    "bytes": 4385,
+    "path": "results/mapshape_1269_20261110/SOURCES.json",
+    "sha256": "3305c0c0c8658948d953f7e7fa21a0a7b612e6f31f41be262d50d2f9f50ef5cd"
+  },
+  "statistic_definitions": {
+    "closed_cycles": "sum closed cycles including observed fixed points over all implied runs",
+    "fixed_per_nonzero_run": "mean defined fixed arrows over implied runs with nonzero reduced product length",
+    "longest_cycle": "max of observed closed cycle length and open-chain edges+1 (necessary completed-cycle floor)",
+    "mean_support_floor": "mean exact support floor over runs with nonzero product length",
+    "total_moved_points": "sum exact partial-map support floors over ALL dependent runs; not independent cards"
+  },
+  "statistics": [
+    "fixed_per_nonzero_run",
+    "total_moved_points",
+    "longest_cycle",
+    "closed_cycles",
+    "mean_support_floor"
+  ],
+  "version": "ms1269-v1",
+  "width": "W(s) support of perturbation T after common +1, T0 identity; L1249 exact even-defect<=2 endpoint prior; C0nd full uniform pulls. All729 no-double conditions, fixed readers3a, common random reset names.",
+  "worker_limit": 1
+}
