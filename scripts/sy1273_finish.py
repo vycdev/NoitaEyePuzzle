@@ -11,10 +11,11 @@ def main():
     table='|Input|Names /83, best rotation|Consensus /1027|Planted score|CP upper bound|\n|---|---:|---:|---:|---:|\n'
     for r in g['rows']:
         table+=f"|{r['language']} {r['type']}|{r['names_correct_up_to_rotation']}|{r['score']}|{r['planted_score']}|{r['upper_bound']:.0f}|\n"
-    bands='|Depth|EN untouched / observations|FI untouched / observations|EN fit agreements (untouched)|FI fit agreements (untouched)|\n|---|---:|---:|---:|---:|\n'
-    for k in plants[0]['bands']:
+    bands='|Depth|EN untouched / all|FI untouched / all|EN fit count; equation purity|FI fit count; equation purity|\n|---|---:|---:|---:|---:|\n'
+    for k in sorted(plants[0]['bands'],key=lambda z:int(z.split('-')[0])):
         en,fi=[r['bands'][k] for r in plants]
-        bands+=f"|{k.replace('999','135')}|{en['untouched']}/{en['observations']}|{fi['untouched']}/{fi['observations']}|{en['fitted_agrees']} ({en['fitted_untouched']})|{fi['fitted_agrees']} ({fi['fitted_untouched']})|\n"
+        ak=k.replace('999','135');ae,af=[r['bands'][ak] for r in anatomy]
+        bands+=f"|{ak}|{en['untouched']}/{en['observations']}|{fi['untouched']}/{fi['observations']}|{en['fitted_agrees']}; {ae['selected_equation_purity']:.1%}|{fi['fitted_agrees']}; {af['selected_equation_purity']:.1%}|\n"
     tracked='|2026-11-10|1273|Exact modular consensus → gated names hand-off|1249 TC/K0, names unknown, k26 diagnostic|1,027 supplied; no lower rung established|120s inclusive/consensus case; one worker; later600s paths not eligible|'
     next_task='Test reset-weighted consensus with the fixed reader-bank offsets enforced, against copied-prefix free-move controls, before another names-unknown hand-off.'
     text=f'''# TCSYNC — step1273, lane1

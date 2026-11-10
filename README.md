@@ -1,7 +1,11 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** CLEANROOM independently reproduced all 18 S3 windows and the recorded 378-link source hypothesis, with 28/28 known-key model checks. Its broader repeat selection differs; the new decoder and matched controls leave the unknown-key puzzle open.
+**No readable Eye text appeared.** TCSYNC recovered 35/83 English and 40/83 Finnish card names on supplied-text practice puzzles, below the required 62/83 on both. The untouched-card equation holds; rotating names also requires shifting the fixed readers. Fresh recovery pilots were not eligible.
 
-[Report](notes/CLEANROOM_20261110.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/TCSYNC_20261110.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Build an incremental SAT oracle that learns conflicting opening-name guesses across all nine bodies, then test it on fresh synthetic messages.
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-10|1273|Exact modular consensus → gated names hand-off|1249 TC/K0, names unknown, k26 diagnostic|1,027 supplied; no lower rung established|120s inclusive/consensus case; one worker; later 600s paths not eligible|
+
+NEXT: Test reset-weighted consensus with the fixed reader-bank offsets enforced, against copied-prefix free-move controls, before another names-unknown hand-off.

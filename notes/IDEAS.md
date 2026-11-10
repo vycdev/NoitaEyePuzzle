@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1273 -->
+## Daily summary — November 10, 2026, step1273
+
+Today we tested whether the regular advance of a practice deck can reveal its hidden card names.
+The proposed equation held whenever earlier small moves had left the observed card untouched.
+The exact consensus search recovered 35 and 40 of 83 names, below the required 62 in both examples.
+Comparison puzzles also earned many agreements, so raw agreement counts cannot serve as a chance threshold.
+No readable Eye text appeared, and the next proposed test will enforce the fixed read positions and give reset evidence more weight.
+<!-- END_DAILY_STEP1273 -->
+
 <!-- BEGIN_DAILY_STEP1266 -->
 ## Daily summary — November 10, 2026, step1266
 
@@ -28369,3 +28379,21 @@ FIXEDPTS1271 finds16 nonzero fixed arrows in every one of940 S3 repairs, with ra
 |1|1271|One-sided fixed-point test of C0nd/W16/W12, serving the leading-family width ceiling|UNPOWERED: W8 heldout EN0/10,FI0/10, required6/10 each; main0, Eye p/corrected p N/A; no ceiling; fixed-point lean only|2048 C0nd references per language plus10 W8/10 L1249 each:4136 packets, two fresh alias-checked works/language; exact1269 source/edit and1262 key priors; upper plus-one, Bonferroni6, corrected<.01 both languages; L1249 EN0/FI5 descriptive, no rule change|results/fixedpts_1271_20261110/PROTOCOL.json; PILOT.json; MAIN.json; REPLAY.json|
 
 NEXT: Build and validate a fixed-point test conditioned on background ciphertext masks, with runs matched by move product length, on fresh synthetic plants.
+
+
+<!-- BEGIN_TCSYNC1273 -->
+### TCSYNC — step1273
+
+|Tier1 hypothesis and expected observation|Exact test|Result and numerical scope|
+|---|---|---|
+|Untouched reads reveal cyclic coordinates; rotating names might remove a key gauge.|Ten fresh keys, all nine messages and all83 rotations; fixed and shifted readers checked separately.|UNCLEAR for recovery; algebra PASS1944/1944, shifted-reader830/830, fixed-reader10/830. Universal support bound4t. [Report](TCSYNC_20261110.md).|
+|Exact whole-text modular consensus recovers at least62/83 names on both graded k26 plants.|Bijective pi, distinct offsets, one gauge;120s inclusive/case, bank-seeded/random-restart voting starts then exact CP-SAT objective.|NOTHING for the hand-off gate: EN35/83, FI40/83; scores287/303 versus planted203/216. Bounds remain open, no exclusion.|
+|Disturbed reads behave like independent chance equations.|Identical solver on2 paired shuffled-text controls and2 even free-move plants.|NOTHING for the raw-chance premise: optimized controls161–225/1027 versus fixed-assignment12.37; no selected significance threshold or cipher SIGNAL.|
+|The exact model implements the modular objective correctly.|Clean2/2; complete prime11 gauge-fixed brute-force optimum set and six input-only seed replays.|PASS:83/83 clean names,3,628,800 tiny permutations, unique20/22 optimum; all pins/seals/scores verify; zero fresh k8/k26/cohort/W5 attempts and zero owner-gate credit.|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-10|1273|Exact modular consensus → gated names hand-off|1249 TC/K0, names unknown, k26 diagnostic|1,027 supplied; no lower rung established|120s inclusive/consensus case; one worker; later 600s paths not eligible|
+
+NEXT: Test reset-weighted consensus with the fixed reader-bank offsets enforced, against copied-prefix free-move controls, before another names-unknown hand-off.
+<!-- END_TCSYNC1273 -->
