@@ -1,0 +1,47 @@
+{
+  "all_passed": true,
+  "rows": [
+    {
+      "drops_allowed": true,
+      "lower": 16,
+      "lower_seed": 9,
+      "new_independently_replayed_cuts": 15,
+      "positive_witness_checked": true,
+      "status": "EXACT",
+      "tag": "S3",
+      "upper": 16
+    },
+    {
+      "drops_allowed": false,
+      "lower": 18,
+      "lower_seed": 16,
+      "new_independently_replayed_cuts": 6125,
+      "positive_witness_checked": false,
+      "status": "TIME_CAPPED_LOWER_BOUND",
+      "tag": "S3",
+      "upper": null
+    },
+    {
+      "drops_allowed": true,
+      "lower": 27,
+      "lower_seed": 14,
+      "new_independently_replayed_cuts": 53,
+      "positive_witness_checked": true,
+      "status": "EXACT",
+      "tag": "U",
+      "upper": 27
+    },
+    {
+      "drops_allowed": false,
+      "lower": 28,
+      "lower_seed": 27,
+      "new_independently_replayed_cuts": 5317,
+      "positive_witness_checked": false,
+      "status": "TIME_CAPPED_LOWER_BOUND",
+      "tag": "U",
+      "upper": null
+    }
+  ],
+  "scope": "Independent Python replay of the sufficient lower certificates, all whole-window pair cuts and the positive commuting extensions. Full exploratory cuts remain authenticated bulk.",
+  "unique_supported_cuts": 11510
+}

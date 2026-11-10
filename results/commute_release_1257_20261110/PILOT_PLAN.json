@@ -1,0 +1,19 @@
+{
+  "U_pair_lower_rule": "Three-second shuffled whole-window pair scan, plus a certificate from vertex-disjoint negative pairs and individually impossible windows;4s optimisation seeded by this necessary lower bound. S3 pipeline unchanged. U development before this accelerator is excluded and uses new seeds.",
+  "U_pair_prepass_seconds": 3,
+  "U_seed_offset": 500000,
+  "cases_per_language_kind_layout": 10,
+  "edit_law": "Sequentially select closure-undetected substitutions from randomly ordered physical cells touching exactly one candidate window and no fixed background equality. Try all 26 alternate A27 letters in shuffled order, retain first closure-undetected change. No source/key redraw and no selection on squares/commuting price. Exactly k physical edits = k window-cell splits.",
+  "k": {
+    "S3": 6,
+    "U": 13
+  },
+  "optimiser": "Incremental exact SAT cardinality with proof-supported lazy closure/square/extension cuts; 4 seconds per arm and 1 second per b/c call. Caps are lower bounds. Supplied physical commuting witnesses separately certify upper bounds at planted edits, never change fitted output.",
+  "seed": 1257260000,
+  "source": "1252 pinned A27 English/Finnish books; fresh offsets and puzzle keys; full S3/U equality projection and all 36 shared opening forks.",
+  "threshold_rule": "After pilot, choose smallest nonnegative integer T with >=8/10 free delta lower bounds >T and >=8/10 of EACH commuting kind delta upper bounds <=T, separately in BOTH languages, at edited level. One T per layout/variant; freeze before Eye commutation measurements. Missing/capped intervals do not count unless their certified bound suffices. If no T, unpowered.",
+  "variants": [
+    "unit whole drops allowed",
+    "splits only"
+  ]
+}

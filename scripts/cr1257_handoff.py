@@ -1,0 +1,10 @@
+"""Guarded source constraints for solver lanes; no Eye recovery run."""
+from cr1257_common import *
+def run():
+ clock('stage4_handoff_before');rows=read(R/'EYE_FINAL.json')['rows'];out=[]
+ for tag in ('S3','U'):
+  drop=next(r for r in rows if r['tag']==tag and r['drops_allowed']);split=next(r for r in rows if r['tag']==tag and not r['drops_allowed']);n=18 if tag=='S3'else 29
+  out.append(dict(tag=tag,background_contract='1251 REBUILT_CONTRACT fixed background',candidate_windows=n,minimum_nonliteral_windows=drop['c_comm']['lower'],maximum_wholly_literal_windows=n-drop['c_comm']['lower'],optimal_whole_keep=[i for i in range(n)if i not in drop['c_comm']['drops']],minimum_window_splits=split['c_comm']['lower'],common_H='UNKNOWN; capped searches are not rejection',guard='Apply only when the background/source hypotheses and moves_commute are selected. No unknown source copy is authenticated.',full_puzzle_key_certified=False))
+ dump('HANDOFF',dict(rows=out,information_count_solver_spec_required=False,reason='No verified Eye price interval lies inside the tested commuting range. S3 and U whole releases are above the frozen cutoff; U split-only remains unresolved. Supply source-price constraints rather than promote a recovery run.',rule='moves_commute plus this fixed source framing implies at most two whole windows; split budgets below18/28 are infeasible. A true flag posts its full source/map closure; an edited flag posts its remaining runs and rebuilds all closure.',next='Minimise shared physical-cell edits with overlap-matched plants and an explicit frozen policy for background ties.',recovery_gate='A later fitted Eye recovery still requires a frozen model/framing/solver/budget/input/null/success protocol, sealed outputs, and at least3/4 fresh plants with>=98% correct characters, all remaining differences certified ciphertext-equivalent under a legal full key, exact re-encryption of every message, and no readable nulls. Unique-plaintext models need exact recovery. This step earns no gate credit.'))
+ clock('stage4_handoff_complete')
+if __name__=='__main__':run()

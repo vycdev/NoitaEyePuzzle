@@ -1,0 +1,890 @@
+{
+  "charged_awake_seconds": 9765.664876,
+  "correctness": {
+    "closure_supports": 7162,
+    "commutation_supports": 11510,
+    "deadline_controls": 8,
+    "edit_subsets": 1280,
+    "exhaustive_tiny_instances": 20,
+    "fixed_background_controls": 6,
+    "full_size_oracle_comparisons": 60,
+    "native_encoder_characters": 30810,
+    "optimisations": 80,
+    "plant_infinite_background_packets": 4,
+    "plant_pair_certificates": 758,
+    "plant_positive_extensions": 83
+  },
+  "dependencies": {
+    "ortools": "9.15.6755",
+    "python-sat": "1.9.dev17"
+  },
+  "eye_decoder_run": false,
+  "eye_prices": [
+    {
+      "b": "FEASIBLE",
+      "c": "CAPPED",
+      "c_close": 6,
+      "c_comm_lower": 16,
+      "c_comm_upper": 16,
+      "comparison": "FREE_SIDE_OF_FROZEN_THRESHOLD",
+      "delta_lower": 10,
+      "delta_upper": 10,
+      "drops_allowed": true,
+      "free_plant_lower_band": [
+        9,
+        17
+      ],
+      "infinite": false,
+      "status": "EXACT",
+      "tag": "S3",
+      "threshold": 5
+    },
+    {
+      "b": "FEASIBLE",
+      "c": "CAPPED",
+      "c_close": 13,
+      "c_comm_lower": 27,
+      "c_comm_upper": 27,
+      "comparison": "FREE_SIDE_OF_FROZEN_THRESHOLD",
+      "delta_lower": 14,
+      "delta_upper": 14,
+      "drops_allowed": true,
+      "free_plant_lower_band": [
+        19,
+        26
+      ],
+      "infinite": false,
+      "status": "EXACT",
+      "tag": "U",
+      "threshold": 7
+    },
+    {
+      "b": null,
+      "c": null,
+      "c_close": 7,
+      "c_comm_lower": 18,
+      "c_comm_upper": null,
+      "comparison": "FREE_SIDE_OF_FROZEN_THRESHOLD",
+      "delta_lower": 11,
+      "delta_upper": null,
+      "drops_allowed": false,
+      "free_plant_lower_band": [
+        9,
+        17
+      ],
+      "infinite": false,
+      "status": "TIME_CAPPED_LOWER_BOUND",
+      "tag": "S3",
+      "threshold": 6
+    },
+    {
+      "b": null,
+      "c": null,
+      "c_close": 15,
+      "c_comm_lower": 28,
+      "c_comm_upper": null,
+      "comparison": "UNRESOLVED_INTERVAL",
+      "delta_lower": 13,
+      "delta_upper": null,
+      "drops_allowed": false,
+      "free_plant_lower_band": [
+        20,
+        26
+      ],
+      "infinite": false,
+      "status": "TIME_CAPPED_LOWER_BOUND",
+      "tag": "U",
+      "threshold": 13
+    }
+  ],
+  "full_eye_puzzle_key_fit": false,
+  "long_job_requested": false,
+  "physical_characters": 246480,
+  "pilot_packets": 240,
+  "plant_distributions": [
+    {
+      "drops_allowed": true,
+      "finite_uppers": 0,
+      "infinite_count": 0,
+      "kind": "free",
+      "lang": "en",
+      "lower_max": 14,
+      "lower_min": 9,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 0,
+      "infinite_count": 0,
+      "kind": "free",
+      "lang": "en",
+      "lower_max": 17,
+      "lower_min": 9,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "en",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "en",
+      "lower_max": 5,
+      "lower_min": 2,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": 5,
+      "upper_min": 3
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "en",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "en",
+      "lower_max": 4,
+      "lower_min": 2,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": 5,
+      "upper_min": 2
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 0,
+      "infinite_count": 0,
+      "kind": "free",
+      "lang": "fi",
+      "lower_max": 17,
+      "lower_min": 9,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 0,
+      "infinite_count": 0,
+      "kind": "free",
+      "lang": "fi",
+      "lower_max": 14,
+      "lower_min": 9,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "fi",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "fi",
+      "lower_max": 5,
+      "lower_min": 1,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": 5,
+      "upper_min": 2
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "fi",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "fi",
+      "lower_max": 5,
+      "lower_min": 2,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": 5,
+      "upper_min": 2
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 0,
+      "infinite_count": 0,
+      "kind": "free",
+      "lang": "en",
+      "lower_max": 15,
+      "lower_min": 10,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 0,
+      "infinite_count": 0,
+      "kind": "free",
+      "lang": "en",
+      "lower_max": 17,
+      "lower_min": 9,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "en",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "en",
+      "lower_max": 5,
+      "lower_min": 2,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": 6,
+      "upper_min": 6
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "en",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "en",
+      "lower_max": 5,
+      "lower_min": 3,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": 6,
+      "upper_min": 6
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 0,
+      "infinite_count": 0,
+      "kind": "free",
+      "lang": "fi",
+      "lower_max": 18,
+      "lower_min": 9,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 0,
+      "infinite_count": 0,
+      "kind": "free",
+      "lang": "fi",
+      "lower_max": 17,
+      "lower_min": 10,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "fi",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "fi",
+      "lower_max": 6,
+      "lower_min": 3,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": 6,
+      "upper_min": 6
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "fi",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "S3",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "fi",
+      "lower_max": 6,
+      "lower_min": 4,
+      "n": 10,
+      "noise": "edited",
+      "tag": "S3",
+      "upper_max": 6,
+      "upper_min": 6
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 0,
+      "infinite_count": 1,
+      "kind": "free",
+      "lang": "en",
+      "lower_max": 25,
+      "lower_min": 20,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 0,
+      "infinite_count": 1,
+      "kind": "free",
+      "lang": "en",
+      "lower_max": 26,
+      "lower_min": 20,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "en",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "en",
+      "lower_max": 7,
+      "lower_min": 4,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": 7,
+      "upper_min": 4
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "en",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "en",
+      "lower_max": 6,
+      "lower_min": 4,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": 6,
+      "upper_min": 4
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 0,
+      "infinite_count": 1,
+      "kind": "free",
+      "lang": "fi",
+      "lower_max": 25,
+      "lower_min": 20,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 0,
+      "infinite_count": 1,
+      "kind": "free",
+      "lang": "fi",
+      "lower_max": 25,
+      "lower_min": 19,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "fi",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "fi",
+      "lower_max": 7,
+      "lower_min": 3,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": 7,
+      "upper_min": 3
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "fi",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": true,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "fi",
+      "lower_max": 6,
+      "lower_min": 4,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": 7,
+      "upper_min": 4
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 0,
+      "infinite_count": 1,
+      "kind": "free",
+      "lang": "en",
+      "lower_max": 26,
+      "lower_min": 20,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 0,
+      "infinite_count": 1,
+      "kind": "free",
+      "lang": "en",
+      "lower_max": 26,
+      "lower_min": 21,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "en",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "en",
+      "lower_max": 8,
+      "lower_min": 5,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": 13,
+      "upper_min": 13
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "en",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "en",
+      "lower_max": 7,
+      "lower_min": 6,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": 13,
+      "upper_min": 13
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 0,
+      "infinite_count": 1,
+      "kind": "free",
+      "lang": "fi",
+      "lower_max": 25,
+      "lower_min": 21,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 0,
+      "infinite_count": 1,
+      "kind": "free",
+      "lang": "fi",
+      "lower_max": 25,
+      "lower_min": 20,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": null,
+      "upper_min": null
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "fi",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "abelian",
+      "lang": "fi",
+      "lower_max": 8,
+      "lower_min": 5,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": 13,
+      "upper_min": 13
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "fi",
+      "lower_max": 0,
+      "lower_min": 0,
+      "n": 10,
+      "noise": "literal",
+      "tag": "U",
+      "upper_max": 0,
+      "upper_min": 0
+    },
+    {
+      "drops_allowed": false,
+      "finite_uppers": 10,
+      "infinite_count": 0,
+      "kind": "cyclic",
+      "lang": "fi",
+      "lower_max": 8,
+      "lower_min": 5,
+      "n": 10,
+      "noise": "edited",
+      "tag": "U",
+      "upper_max": 13,
+      "upper_min": 13
+    }
+  ],
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "power": [
+    {
+      "drops_allowed": true,
+      "frozen_threshold": {
+        "counts": [
+          {
+            "commuting_accepted": {
+              "abelian": 10,
+              "cyclic": 10
+            },
+            "free_separated": 10,
+            "lang": "en"
+          },
+          {
+            "commuting_accepted": {
+              "abelian": 10,
+              "cyclic": 10
+            },
+            "free_separated": 10,
+            "lang": "fi"
+          }
+        ],
+        "threshold": 5
+      },
+      "powered": true,
+      "tag": "S3"
+    },
+    {
+      "drops_allowed": false,
+      "frozen_threshold": {
+        "counts": [
+          {
+            "commuting_accepted": {
+              "abelian": 10,
+              "cyclic": 10
+            },
+            "free_separated": 10,
+            "lang": "en"
+          },
+          {
+            "commuting_accepted": {
+              "abelian": 10,
+              "cyclic": 10
+            },
+            "free_separated": 10,
+            "lang": "fi"
+          }
+        ],
+        "threshold": 6
+      },
+      "powered": true,
+      "tag": "S3"
+    },
+    {
+      "drops_allowed": true,
+      "frozen_threshold": {
+        "counts": [
+          {
+            "commuting_accepted": {
+              "abelian": 10,
+              "cyclic": 10
+            },
+            "free_separated": 10,
+            "lang": "en"
+          },
+          {
+            "commuting_accepted": {
+              "abelian": 10,
+              "cyclic": 10
+            },
+            "free_separated": 10,
+            "lang": "fi"
+          }
+        ],
+        "threshold": 7
+      },
+      "powered": true,
+      "tag": "U"
+    },
+    {
+      "drops_allowed": false,
+      "frozen_threshold": {
+        "counts": [
+          {
+            "commuting_accepted": {
+              "abelian": 10,
+              "cyclic": 10
+            },
+            "free_separated": 10,
+            "lang": "en"
+          },
+          {
+            "commuting_accepted": {
+              "abelian": 10,
+              "cyclic": 10
+            },
+            "free_separated": 10,
+            "lang": "fi"
+          }
+        ],
+        "threshold": 13
+      },
+      "powered": true,
+      "tag": "U"
+    }
+  ],
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "readable_eye_text": false,
+  "recovery_gate_credit": false,
+  "source": "Pinned1252 projected English/Finnish A27 prose; final S3 seed1257260000, U seed1257760000; target edited window/physical counts6/13 at exclusive cells.",
+  "utc": "2026-11-10T16:04:32.664823+00:00"
+}
