@@ -8,7 +8,7 @@ from wf1261_baseline import sinkhorn,evidence,em_step,initialise
 from wf1261_common import *
 import numpy as np
 
-def width_project(x,mask,s,iterations=80):
+def width_project(x,mask,s,iterations=512):
  """Cyclic KL projections onto row, column and moved-mass constraints.
 
  P[new,old] includes cyclic advance, so fixed T rows are P[r,r+1].
@@ -51,4 +51,4 @@ def relax(p,seconds,seed=1254,max_iterations=240,exclusions=(),progress=None):
   if time.monotonic()-start>=seconds:break
  if best is None:best=(float('inf'),P)
  P=best[1];Tprob=P[:,:,base];widths=[float(n-np.trace(Tprob[j])) for j in sorted(unknown)]
- return Tprob,dict(seconds=time.monotonic()-start,iterations=len(history),best_surrogate_loss=best[0],history=history,unknown=sorted(unknown),all_observations_per_pass=sum(map(len,p['crib'])),checks=checks,row_error=float(np.max(abs(Tprob.sum(axis=2)-1))),column_error=float(np.max(abs(Tprob.sum(axis=1)-1))),expected_widths=widths,width_max_error=max([abs(v-s)for v in widths]+[0.]),change='KL projection to expected support s at initialization and every update; all other1259 settings unchanged',projection_iterations=80,projection_tolerance=1e-7,scope='Expected support constraint only; surrogate tables, never exact posterior or legal permutation until certified.')
+ return Tprob,dict(seconds=time.monotonic()-start,iterations=len(history),best_surrogate_loss=best[0],history=history,unknown=sorted(unknown),all_observations_per_pass=sum(map(len,p['crib'])),checks=checks,row_error=float(np.max(abs(Tprob.sum(axis=2)-1))),column_error=float(np.max(abs(Tprob.sum(axis=1)-1))),expected_widths=widths,width_max_error=max([abs(v-s)for v in widths]+[0.]),change='KL projection to expected support s at initialization and every update; all other1259 settings unchanged',projection_iterations=512,projection_tolerance=1e-7,scope='Expected support constraint only; surrogate tables, never exact posterior or legal permutation until certified.')
