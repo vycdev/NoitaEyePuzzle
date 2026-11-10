@@ -1,0 +1,78 @@
+{
+  "Eye_reads": 0,
+  "equivalent_1026of1027_plants": 2,
+  "exact_plants": 114,
+  "rows": [
+    {
+      "both_full_reencryptions_exact": true,
+      "correct": 1026,
+      "differences": [
+        {
+          "body": 6,
+          "planted": "i",
+          "position": 117,
+          "recovered": "h"
+        }
+      ],
+      "distinct_plaintexts": 2,
+      "equivalence_class_nontrivial": true,
+      "independent_selected_decode_exact": true,
+      "input": {
+        "bytes": 3032,
+        "path": "generated/mk1239/inputs/tail6_gate2.txt",
+        "sha256": "eebc0ff6980d9566aabc4f1f72fadf016adf940c206ec10301fa2c1f3dde4734"
+      },
+      "label": "tail6_gate2",
+      "legal_key_range": [
+        0,
+        16777216
+      ],
+      "planted_key": 7336999,
+      "round": 6,
+      "sealed_detail": {
+        "bytes": 3055,
+        "path": "generated/mk1239/outputs/graded_tail6_gate2.json",
+        "sha256": "71574373cdd752d4c864bbb6dd7b6d113a181c45e0f7b06d3d159fb1c8cc7848"
+      },
+      "selected_key": 7175730,
+      "total": 1027
+    },
+    {
+      "both_full_reencryptions_exact": true,
+      "correct": 1026,
+      "differences": [
+        {
+          "body": 1,
+          "planted": "t",
+          "position": 94,
+          "recovered": "b"
+        }
+      ],
+      "distinct_plaintexts": 3,
+      "equivalence_class_nontrivial": true,
+      "independent_selected_decode_exact": true,
+      "input": {
+        "bytes": 2892,
+        "path": "generated/mk1239/inputs/tail16_gate2.txt",
+        "sha256": "5007cf184518a701f52b97c68228866d6f33abd3bc2038b9810611180941acbb"
+      },
+      "label": "tail16_gate2",
+      "legal_key_range": [
+        0,
+        8388608
+      ],
+      "planted_key": 3865465,
+      "round": 16,
+      "sealed_detail": {
+        "bytes": 4605,
+        "path": "generated/mk1239/outputs/graded_tail16_gate2.json",
+        "sha256": "71e48a26783a475f54a4c0808d9ebfb6049fbb2a7ab4562e2a60b2b5f0c5ba10"
+      },
+      "selected_key": 3865382,
+      "total": 1027
+    }
+  ],
+  "scope": "Synthetic planted cases only. Both legal keys encrypt their respective distinct plaintexts to the exact same nine-message ciphertext. No residual is dismissed as noise.",
+  "status": "PASS",
+  "utc": "2026-11-10T03:29:44.560705+00:00"
+}
