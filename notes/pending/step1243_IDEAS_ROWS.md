@@ -17,5 +17,5 @@ Twelve corrected copied-pattern designs and 4 further variants were tested under
 |1|1243-TAIL0|Frozen causal-reader variant of closest corrected design;23jointbits.|NO_CONTRAST;gatePASS;Eyelegalkeys0. [Report](../MARATHON113_20261110.md).|
 |1|1243-TAIL1|Frozen causal-reader variant of closest corrected design;22jointbits.|NO_CONTRAST;gatePASS;Eyelegalkeys0. [Report](../MARATHON113_20261110.md).|
 |1|1243-TAIL2|Frozen causal-reader variant of closest corrected design;22jointbits.|NO_CONTRAST;gatePASS;Eyelegalkeys0. [Report](../MARATHON113_20261110.md).|
-|1|1243-TAIL3|Frozen causal-reader variant of closest corrected design;22jointbits.|INCOMPLETE;gatepending;Eyelegalkeysnot run. [Report](../MARATHON113_20261110.md).|
+|1|1243-TAIL3|Frozen causal-reader variant of closest corrected design;22jointbits.|NO_CONTRAST;gatepending;Eyelegalkeysnot run. [Report](../MARATHON113_20261110.md).|
 |1|1243-LEGACY-GEOMETRY|Obsolete54/57/60entryadapter; alloriginalreceiptsretained.|Uncredited for canonical task fulfillment;2legacyEye0keycalls not included above. [Correction](../MARATHON113_20261110.md).|
