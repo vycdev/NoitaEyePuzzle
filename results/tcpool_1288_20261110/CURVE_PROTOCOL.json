@@ -1,0 +1,50 @@
+{
+  "before_calls": true,
+  "cap": 600,
+  "cases": [
+    "wf1261_EN",
+    "wf1261_FI",
+    "wd1259_EN",
+    "wd1259_FI"
+  ],
+  "code": [
+    {
+      "bytes": 12949,
+      "path": "scripts/cp1288_exact.py",
+      "sha256": "85ef96a5003b133820581f36b4025c04644c391cd8e23b3f180b08e062aa844e"
+    },
+    {
+      "bytes": 3198,
+      "path": "scripts/cp1288_common.py",
+      "sha256": "c162cae60aee7bec3481605d8eb25e1bc774f487e6bd9aa2795c1bec14005bcd"
+    },
+    {
+      "bytes": 1444,
+      "path": "scripts/cp1288_puzzle.py",
+      "sha256": "e08eb30a852288a269f43c00adeee8797172d84b64309e890aba55c5d2d56b7a"
+    },
+    {
+      "bytes": 3085,
+      "path": "scripts/cp1288_jobs.py",
+      "sha256": "2812fa49eb2b0bcae9a3996948c210b8409c5a1c14a3d9a969fca328a8d898c4"
+    },
+    {
+      "bytes": 2795,
+      "path": "scripts/cp1288_curve.py",
+      "sha256": "bd671f7ca12b6d0f979047848160bbbdd953a0ae292f385c400f5d1dd00194d7"
+    }
+  ],
+  "control": "Whole supplied text shuffled, copies removed, one case at largest width with any certificate",
+  "order": "ascending uncertainty, four cases per wave; stage deadline overrides per-case cap",
+  "skip_growth": "Full pools certify at least3/4",
+  "stage_cap": 2700,
+  "utc": "2026-11-10T23:28:18.961505+00:00",
+  "workers": 2,
+  "wrong_rows": [
+    16,
+    32,
+    64,
+    "full"
+  ],
+  "wrong_selection": "Nested deterministic shuffle of complement, seed1288000010000+case index; no action images supplied"
+}

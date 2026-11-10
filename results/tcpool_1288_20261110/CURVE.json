@@ -1,0 +1,886 @@
+{
+  "control": {
+    "certified": false,
+    "input": {
+      "bytes": 32468,
+      "path": "generated/cp1288/inputs/curve_shuffle_32.json",
+      "sha256": "09e6ef45d606a8d2c5c280ad29fe385e6a927457985f4768d03ac20b8670312f"
+    },
+    "output": {
+      "bytes": 641,
+      "path": "generated/cp1288/outputs/curve_shuffle_32.json",
+      "sha256": "93bfbbd6978be5bdd5c8d74befdcc0050d86b54f2cb8178009c092cb935ba1ab"
+    },
+    "peak_rss_bytes": 46448640,
+    "progress": {
+      "clauses": 1,
+      "constraint_family_clauses": {},
+      "core_sizes": [],
+      "peak_rss_bytes": 49217536,
+      "phase": "graph_and_action_domains",
+      "propagation": {},
+      "sat": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 1,
+        "restarts": 0
+      },
+      "seconds": 0.9047389168990776,
+      "variables": 1,
+      "workers": 1
+    },
+    "reason": "DISTINCT_CARD_ORIGINS",
+    "seconds": 1.3887232498964295,
+    "status": "UNSAT",
+    "tag": "curve_shuffle_32"
+  },
+  "elapsed": 1372.0701292499434,
+  "full_certified": 0,
+  "largest_certifying_wrong_rows": 32,
+  "rows": [
+    {
+      "certified": true,
+      "input": {
+        "bytes": 61837,
+        "path": "generated/cp1288/inputs/curve_wf1261_FI_16.json",
+        "sha256": "ab457abb1fa839d13bd98e0d3ef5e6064823725422a0b15a4ec6647d43fb17bf"
+      },
+      "output": {
+        "bytes": 47996,
+        "path": "generated/cp1288/outputs/curve_wf1261_FI_16.json",
+        "sha256": "f10264d3746f59dd2fdb150350b4a90f2116da953525c775ec66c418c621241c"
+      },
+      "peak_rss_bytes": 125648896,
+      "progress": {
+        "clauses": 32849,
+        "constraint_family_clauses": {
+          "action_bijection": 11058,
+          "action_onehot": 11058,
+          "exact_s_members": 9984,
+          "membership_equivalence": 748
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 125648896,
+        "phase": "solve_single_exact_model",
+        "propagation": {
+          "action_values_removed": 8290,
+          "arc_visits": 363443,
+          "graph_edges": 28901,
+          "graph_nodes": 28041,
+          "remaining_action_values": 5927,
+          "remaining_word_values": 28041,
+          "sat_calls": 1,
+          "singleton_word_nodes": 28041,
+          "word_values_removed": 2292556
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 1418,
+          "propagations": 16799,
+          "restarts": 0
+        },
+        "seconds": 36.80591629201081,
+        "variables": 16799,
+        "workers": 1
+      },
+      "reason": "INDEPENDENT_PHYSICAL_PULL_DECODER_REPLAY",
+      "seconds": 37.48136670794338,
+      "status": "SAT",
+      "tag": "curve_wf1261_FI_16",
+      "wrong_rows": 16
+    },
+    {
+      "certified": true,
+      "input": {
+        "bytes": 61824,
+        "path": "generated/cp1288/inputs/curve_wf1261_EN_16.json",
+        "sha256": "8aaa428c7121230dfebd6eab0613a16e511f59a4b15f2943f59bc804b90188af"
+      },
+      "output": {
+        "bytes": 48008,
+        "path": "generated/cp1288/outputs/curve_wf1261_EN_16.json",
+        "sha256": "1afcf38f74d162d0bfef0e39cf896e4160c238c71e529c7a2d6216964df5d5ff"
+      },
+      "peak_rss_bytes": 118898688,
+      "progress": {
+        "clauses": 14695,
+        "constraint_family_clauses": {
+          "action_bijection": 2049,
+          "action_onehot": 2049,
+          "exact_s_members": 9984,
+          "membership_equivalence": 612
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 119046144,
+        "phase": "solve_single_exact_model",
+        "propagation": {
+          "action_values_removed": 11259,
+          "arc_visits": 618003,
+          "graph_edges": 29060,
+          "graph_nodes": 28194,
+          "remaining_action_values": 2924,
+          "remaining_word_values": 28194,
+          "sat_calls": 1,
+          "singleton_word_nodes": 28194,
+          "word_values_removed": 2305102
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 241,
+          "propagations": 7658,
+          "restarts": 0
+        },
+        "seconds": 64.75378487503622,
+        "variables": 7658,
+        "workers": 1
+      },
+      "reason": "INDEPENDENT_PHYSICAL_PULL_DECODER_REPLAY",
+      "seconds": 65.35774083400611,
+      "status": "SAT",
+      "tag": "curve_wf1261_EN_16",
+      "wrong_rows": 16
+    },
+    {
+      "certified": true,
+      "input": {
+        "bytes": 61798,
+        "path": "generated/cp1288/inputs/curve_wd1259_EN_16.json",
+        "sha256": "667dfa85f34823463f538d4eb0f16e721eea4098ad73fa9bf836184ae658d53a"
+      },
+      "output": {
+        "bytes": 47990,
+        "path": "generated/cp1288/outputs/curve_wd1259_EN_16.json",
+        "sha256": "978545228d6a476139e23d76ad98a4e90a3b386ac186f297a9efdc30d0e47085"
+      },
+      "peak_rss_bytes": 118472704,
+      "progress": {
+        "clauses": 21685,
+        "constraint_family_clauses": {
+          "action_bijection": 5520,
+          "action_onehot": 5520,
+          "exact_s_members": 9984,
+          "membership_equivalence": 660
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 121880576,
+        "phase": "solve_single_exact_model",
+        "propagation": {
+          "action_values_removed": 10159,
+          "arc_visits": 494579,
+          "graph_edges": 29321,
+          "graph_nodes": 28429,
+          "remaining_action_values": 4081,
+          "remaining_word_values": 28429,
+          "sat_calls": 1,
+          "singleton_word_nodes": 28429,
+          "word_values_removed": 2324372
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 720,
+          "propagations": 11173,
+          "restarts": 0
+        },
+        "seconds": 50.66216599999461,
+        "variables": 11173,
+        "workers": 1
+      },
+      "reason": "INDEPENDENT_PHYSICAL_PULL_DECODER_REPLAY",
+      "seconds": 50.970183083903976,
+      "status": "SAT",
+      "tag": "curve_wd1259_EN_16",
+      "wrong_rows": 16
+    },
+    {
+      "certified": true,
+      "input": {
+        "bytes": 61830,
+        "path": "generated/cp1288/inputs/curve_wd1259_FI_16.json",
+        "sha256": "2742516c565427e9f4473424be50a65c8de046b8f4be2c6dbc139086ae16d6e5"
+      },
+      "output": {
+        "bytes": 48012,
+        "path": "generated/cp1288/outputs/curve_wd1259_FI_16.json",
+        "sha256": "8c66df24fd5d4aebef0ced80fd43e63502d6f138ed6632ade9f179bfbdc50a7c"
+      },
+      "peak_rss_bytes": 122241024,
+      "progress": {
+        "clauses": 32807,
+        "constraint_family_clauses": {
+          "action_bijection": 11037,
+          "action_onehot": 11037,
+          "exact_s_members": 9984,
+          "membership_equivalence": 748
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 124731392,
+        "phase": "solve_single_exact_model",
+        "propagation": {
+          "action_values_removed": 8284,
+          "arc_visits": 416350,
+          "graph_edges": 28978,
+          "graph_nodes": 28096,
+          "remaining_action_values": 5920,
+          "remaining_word_values": 28096,
+          "sat_calls": 1,
+          "singleton_word_nodes": 28096,
+          "word_values_removed": 2297066
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 1415,
+          "propagations": 16778,
+          "restarts": 0
+        },
+        "seconds": 42.64898787497077,
+        "variables": 16778,
+        "workers": 1
+      },
+      "reason": "INDEPENDENT_PHYSICAL_PULL_DECODER_REPLAY",
+      "seconds": 43.127358458936214,
+      "status": "SAT",
+      "tag": "curve_wd1259_FI_16",
+      "wrong_rows": 16
+    },
+    {
+      "certified": true,
+      "input": {
+        "bytes": 65946,
+        "path": "generated/cp1288/inputs/curve_wf1261_FI_32.json",
+        "sha256": "89e59c4b3f4fb8c59184c3b70815f59e6c32cb013920d0e09402eba56a82912b"
+      },
+      "output": {
+        "bytes": 48117,
+        "path": "generated/cp1288/outputs/curve_wf1261_FI_32.json",
+        "sha256": "b9299336b9771e6e165654bbeaf2942ed34e35f7732d8c66f5b3939948387651"
+      },
+      "peak_rss_bytes": 3874586624,
+      "progress": {
+        "clauses": 53953019,
+        "constraint_family_clauses": {
+          "action_bijection": 98325,
+          "action_onehot": 98325,
+          "exact_s_members": 19968,
+          "fixed_word_channel": 1987672,
+          "membership_equivalence": 1928,
+          "moved_word_channel": 46620175,
+          "word_onehot": 5126625
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 2794930176,
+        "phase": "solve_single_exact_model",
+        "propagation": {
+          "action_values_removed": 3667,
+          "arc_visits": 228545,
+          "graph_edges": 28901,
+          "graph_nodes": 28041,
+          "remaining_action_values": 35016,
+          "remaining_word_values": 2069463,
+          "sat_calls": 1,
+          "singleton_word_nodes": 1355,
+          "word_values_removed": 251134
+        },
+        "sat": {
+          "conflicts": 198,
+          "decisions": 4143,
+          "propagations": 10711784,
+          "restarts": 16
+        },
+        "seconds": 323.67909141699784,
+        "variables": 3550339,
+        "workers": 1
+      },
+      "reason": "INDEPENDENT_PHYSICAL_PULL_DECODER_REPLAY",
+      "seconds": 331.8636597499717,
+      "status": "SAT",
+      "tag": "curve_wf1261_FI_32",
+      "wrong_rows": 32
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 65932,
+        "path": "generated/cp1288/inputs/curve_wf1261_EN_32.json",
+        "sha256": "ecc51ccc6c33b23291321be5a6db78b5b317c0efe42cd6048f234b6f4aaf36d8"
+      },
+      "output": {
+        "bytes": 1014,
+        "path": "generated/cp1288/outputs/curve_wf1261_EN_32.json",
+        "sha256": "8d2d83834892247a6757abcdd5b695b21648f56de1e15978df84cb6b03c9a1f7"
+      },
+      "peak_rss_bytes": 4412129280,
+      "progress": {
+        "clauses": 68009129,
+        "constraint_family_clauses": {
+          "action_bijection": 100578,
+          "action_onehot": 100578,
+          "exact_s_members": 19968,
+          "fixed_word_channel": 2223834,
+          "membership_equivalence": 1938,
+          "moved_word_channel": 59688931,
+          "word_onehot": 5873301
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 2764898304,
+        "phase": "solve_single_exact_model",
+        "propagation": {
+          "action_values_removed": 2874,
+          "arc_visits": 189967,
+          "graph_edges": 29060,
+          "graph_nodes": 28194,
+          "remaining_action_values": 35767,
+          "remaining_word_values": 2125631,
+          "singleton_word_nodes": 1113,
+          "word_values_removed": 207665
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 523,
+          "restarts": 0
+        },
+        "seconds": 370.59530491707847,
+        "variables": 4053327,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 380.3134366250597,
+      "status": "CAPPED",
+      "tag": "curve_wf1261_EN_32",
+      "wrong_rows": 32
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 65911,
+        "path": "generated/cp1288/inputs/curve_wd1259_EN_32.json",
+        "sha256": "97a59fb584a1b23729bc8a87531cd90f7188d0d72136020a3b73057d5058f50e"
+      },
+      "output": {
+        "bytes": 1023,
+        "path": "generated/cp1288/outputs/curve_wd1259_EN_32.json",
+        "sha256": "bd6283143517c34d3fa1e92c55b1402db4bc7dbf5e770bdb75321e07184c3b9d"
+      },
+      "peak_rss_bytes": 4390682624,
+      "progress": {
+        "clauses": 31223446,
+        "constraint_family_clauses": {
+          "action_bijection": 98925,
+          "action_onehot": 98925,
+          "exact_s_members": 19968,
+          "fixed_word_channel": 925790,
+          "membership_equivalence": 1931,
+          "moved_word_channel": 24235337,
+          "word_onehot": 5842569
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 4036362240,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 3464,
+          "arc_visits": 222336,
+          "graph_edges": 29321,
+          "graph_nodes": 28429,
+          "remaining_action_values": 35216,
+          "remaining_word_values": 2123374,
+          "singleton_word_nodes": 1225,
+          "word_values_removed": 229427
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 699,
+          "restarts": 0
+        },
+        "seconds": 176.41651458397973,
+        "variables": 4031160,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 188.57415058405604,
+      "status": "CAPPED",
+      "tag": "curve_wd1259_EN_32",
+      "wrong_rows": 32
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 65932,
+        "path": "generated/cp1288/inputs/curve_wd1259_FI_32.json",
+        "sha256": "f22110c2290ed0dbbb630ecd797273f86f8d729c87933e845148dc723cee65c2"
+      },
+      "output": {
+        "bytes": 1023,
+        "path": "generated/cp1288/outputs/curve_wd1259_FI_32.json",
+        "sha256": "c3ccbde23c0528275584487634a4311c1f63ea2bc95f98a242b995bc6f2aa384"
+      },
+      "peak_rss_bytes": 4297949184,
+      "progress": {
+        "clauses": 27600690,
+        "constraint_family_clauses": {
+          "action_bijection": 98220,
+          "action_onehot": 98220,
+          "exact_s_members": 19968,
+          "fixed_word_channel": 831326,
+          "membership_equivalence": 1932,
+          "moved_word_channel": 21411405,
+          "word_onehot": 5139618
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 3957129216,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 3683,
+          "arc_visits": 218425,
+          "graph_edges": 28978,
+          "graph_nodes": 28096,
+          "remaining_action_values": 34981,
+          "remaining_word_values": 2063149,
+          "singleton_word_nodes": 1417,
+          "word_values_removed": 262013
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 558,
+          "restarts": 0
+        },
+        "seconds": 161.11015137506183,
+        "variables": 3558975,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 177.10682333400473,
+      "status": "CAPPED",
+      "tag": "curve_wd1259_FI_32",
+      "wrong_rows": 32
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 74150,
+        "path": "generated/cp1288/inputs/curve_wf1261_EN_64.json",
+        "sha256": "4c060eb81a043bdc85d80ace3f6417fed863a7700542d6b5a5e74b47ea190f46"
+      },
+      "output": {
+        "bytes": 1022,
+        "path": "generated/cp1288/outputs/curve_wf1261_EN_64.json",
+        "sha256": "6f888fee9e020f679d25e4261b1b0de1b8225dee0eed22de455a8e406257b3dc"
+      },
+      "peak_rss_bytes": 4300898304,
+      "progress": {
+        "clauses": 23506190,
+        "constraint_family_clauses": {
+          "action_bijection": 371883,
+          "action_onehot": 371883,
+          "exact_s_members": 39936,
+          "fixed_word_channel": 44148,
+          "membership_equivalence": 3633,
+          "moved_word_channel": 16275925,
+          "word_onehot": 6398781
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 4109467648,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 1101,
+          "arc_visits": 65797,
+          "graph_edges": 29060,
+          "graph_nodes": 28194,
+          "remaining_action_values": 126202,
+          "remaining_word_values": 2312862,
+          "singleton_word_nodes": 191,
+          "word_values_removed": 20434
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 128,
+          "restarts": 0
+        },
+        "seconds": 111.10559916694183,
+        "variables": 4687480,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 120.64677979203407,
+      "status": "CAPPED",
+      "tag": "curve_wf1261_EN_64",
+      "wrong_rows": 64
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 74172,
+        "path": "generated/cp1288/inputs/curve_wf1261_FI_64.json",
+        "sha256": "391ee424ec9a69392af0ce9c4088304447c04c87f0d42542cfa614c1b7414a68"
+      },
+      "output": {
+        "bytes": 1020,
+        "path": "generated/cp1288/outputs/curve_wf1261_FI_64.json",
+        "sha256": "a8577ebbd183c9dc4473c36e20090d3f3882a07ce282dfcfd3716e7d91a85407"
+      },
+      "peak_rss_bytes": 4301029376,
+      "progress": {
+        "clauses": 24775365,
+        "constraint_family_clauses": {
+          "action_bijection": 369279,
+          "action_onehot": 369279,
+          "exact_s_members": 39936,
+          "fixed_word_channel": 52016,
+          "membership_equivalence": 3628,
+          "moved_word_channel": 18250862,
+          "word_onehot": 5690364
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 4268752896,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 2009,
+          "arc_visits": 83200,
+          "graph_edges": 28901,
+          "graph_nodes": 28041,
+          "remaining_action_values": 125334,
+          "remaining_word_values": 2296223,
+          "singleton_word_nodes": 200,
+          "word_values_removed": 24374
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 81,
+          "restarts": 0
+        },
+        "seconds": 122.3246722080512,
+        "variables": 4209722,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 124.31422933307476,
+      "status": "CAPPED",
+      "tag": "curve_wf1261_FI_64",
+      "wrong_rows": 64
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 74140,
+        "path": "generated/cp1288/inputs/curve_wd1259_FI_64.json",
+        "sha256": "70501cf206d87224dfcfbc80906513448a0c6420143857b8675c61feb16eea11"
+      },
+      "output": {
+        "bytes": 1020,
+        "path": "generated/cp1288/outputs/curve_wd1259_FI_64.json",
+        "sha256": "b8cb8803a3115674bca41be6f62e19577ff70944efde1b70b6db615aabce7e67"
+      },
+      "peak_rss_bytes": 4310040576,
+      "progress": {
+        "clauses": 21050903,
+        "constraint_family_clauses": {
+          "action_bijection": 369759,
+          "action_onehot": 369759,
+          "exact_s_members": 39936,
+          "fixed_word_channel": 38528,
+          "membership_equivalence": 3630,
+          "moved_word_channel": 14505863,
+          "word_onehot": 5723427
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 3991896064,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 1870,
+          "arc_visits": 87673,
+          "graph_edges": 28978,
+          "graph_nodes": 28096,
+          "remaining_action_values": 125494,
+          "remaining_word_values": 2299716,
+          "singleton_word_nodes": 219,
+          "word_values_removed": 25446
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 74,
+          "restarts": 0
+        },
+        "seconds": 99.88294050004333,
+        "variables": 4232378,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 112.18898837501183,
+      "status": "CAPPED",
+      "tag": "curve_wd1259_FI_64",
+      "wrong_rows": 64
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 74127,
+        "path": "generated/cp1288/inputs/curve_wd1259_EN_64.json",
+        "sha256": "6c16eceae2c8b33760929d8bdadaf0662765038a102bc8c4227a153cd5c22818"
+      },
+      "output": {
+        "bytes": 1022,
+        "path": "generated/cp1288/outputs/curve_wd1259_EN_64.json",
+        "sha256": "44139b6670df20161dbd7e570401a2c3f96e862f5c3f07d8ead9eca658de9c6d"
+      },
+      "peak_rss_bytes": 4302389248,
+      "progress": {
+        "clauses": 22797390,
+        "constraint_family_clauses": {
+          "action_bijection": 371412,
+          "action_onehot": 371412,
+          "exact_s_members": 39936,
+          "fixed_word_channel": 41380,
+          "membership_equivalence": 3632,
+          "moved_word_channel": 15556310,
+          "word_onehot": 6413307
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 4058349568,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 1302,
+          "arc_visits": 78071,
+          "graph_edges": 29321,
+          "graph_nodes": 28429,
+          "remaining_action_values": 126045,
+          "remaining_word_values": 2331725,
+          "singleton_word_nodes": 196,
+          "word_values_removed": 21076
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 143,
+          "restarts": 0
+        },
+        "seconds": 105.52598679205403,
+        "variables": 4696752,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 117.48323920799885,
+      "status": "CAPPED",
+      "tag": "curve_wd1259_EN_64",
+      "wrong_rows": 64
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 77510,
+        "path": "generated/cp1288/inputs/curve_wf1261_FI_full.json",
+        "sha256": "90e1c69b272b932b58ae212584d5a6356ba81c04471563c9fb87cc0aa524716a"
+      },
+      "output": {
+        "bytes": 1013,
+        "path": "generated/cp1288/outputs/curve_wf1261_FI_full.json",
+        "sha256": "9ced13fcee4230f9a16597b2b53ac8943b18c717cf033b122e6563e242bed92d"
+      },
+      "peak_rss_bytes": 4297818112,
+      "progress": {
+        "clauses": 20863408,
+        "constraint_family_clauses": {
+          "action_bijection": 527271,
+          "action_onehot": 527271,
+          "exact_s_members": 48048,
+          "fixed_word_channel": 486,
+          "membership_equivalence": 4314,
+          "moved_word_channel": 14012835,
+          "word_onehot": 5743182
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 3878895616,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 497,
+          "arc_visits": 45740,
+          "graph_edges": 28901,
+          "graph_nodes": 28041,
+          "remaining_action_values": 177998,
+          "remaining_word_values": 2319016,
+          "singleton_word_nodes": 83,
+          "word_values_removed": 1581
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 7,
+          "restarts": 0
+        },
+        "seconds": 91.32451408391353,
+        "variables": 4407754,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 111.2494597499026,
+      "status": "CAPPED",
+      "tag": "curve_wf1261_FI_full",
+      "wrong_rows": "full"
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 77486,
+        "path": "generated/cp1288/inputs/curve_wf1261_EN_full.json",
+        "sha256": "608c7c298cf16cec055d3f56648ea2a4f072b1357136b1ba5aa16973cdec79ce"
+      },
+      "output": {
+        "bytes": 1013,
+        "path": "generated/cp1288/outputs/curve_wf1261_EN_full.json",
+        "sha256": "3261c5722c1836419939ce2a0e60bf3dc9cc298f49da5e274ab9aad00c3d36f4"
+      },
+      "peak_rss_bytes": 4305649664,
+      "progress": {
+        "clauses": 20016661,
+        "constraint_family_clauses": {
+          "action_bijection": 528156,
+          "action_onehot": 528156,
+          "exact_s_members": 48048,
+          "fixed_word_channel": 178,
+          "membership_equivalence": 4315,
+          "moved_word_channel": 12457777,
+          "word_onehot": 6450030
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 3714318336,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 202,
+          "arc_visits": 40492,
+          "graph_edges": 29060,
+          "graph_nodes": 28194,
+          "remaining_action_values": 178293,
+          "remaining_word_values": 2332137,
+          "singleton_word_nodes": 83,
+          "word_values_removed": 1159
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 2,
+          "restarts": 0
+        },
+        "seconds": 83.9464733749628,
+        "variables": 4882747,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 112.75990112498403,
+      "status": "CAPPED",
+      "tag": "curve_wf1261_EN_full",
+      "wrong_rows": "full"
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 77461,
+        "path": "generated/cp1288/inputs/curve_wd1259_EN_full.json",
+        "sha256": "403a68775b7bb8d4c75a31fefb695cfb4fa2f055b76b7119bd86af8a78d83621"
+      },
+      "output": {
+        "bytes": 1016,
+        "path": "generated/cp1288/outputs/curve_wd1259_EN_full.json",
+        "sha256": "79a9fcd74edc3c500860b7317f80408de95e8278a10110454f50a344a998b995"
+      },
+      "peak_rss_bytes": 4303273984,
+      "progress": {
+        "clauses": 22359481,
+        "constraint_family_clauses": {
+          "action_bijection": 527364,
+          "action_onehot": 527364,
+          "exact_s_members": 48048,
+          "fixed_word_channel": 312,
+          "membership_equivalence": 4313,
+          "moved_word_channel": 14786050,
+          "word_onehot": 6466029
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 3946496000,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 466,
+          "arc_visits": 49020,
+          "graph_edges": 29321,
+          "graph_nodes": 28429,
+          "remaining_action_values": 178029,
+          "remaining_word_values": 2351557,
+          "singleton_word_nodes": 83,
+          "word_values_removed": 1244
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 154,
+          "restarts": 0
+        },
+        "seconds": 96.06618429196533,
+        "variables": 4892685,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 117.14488575002179,
+      "status": "CAPPED",
+      "tag": "curve_wd1259_EN_full",
+      "wrong_rows": "full"
+    },
+    {
+      "certified": false,
+      "input": {
+        "bytes": 77483,
+        "path": "generated/cp1288/inputs/curve_wd1259_FI_full.json",
+        "sha256": "876f6a1efc5f042db495fd9c19ffd3434c4a0361f554b64cba6aeab702bc201b"
+      },
+      "output": {
+        "bytes": 1014,
+        "path": "generated/cp1288/outputs/curve_wd1259_FI_full.json",
+        "sha256": "238d06f51ff0f1fe41294947e8c62c7d6ede11c3cc4ba9126b59df36bc8d6aaa"
+      },
+      "peak_rss_bytes": 4302307328,
+      "progress": {
+        "clauses": 26554873,
+        "constraint_family_clauses": {
+          "action_bijection": 527601,
+          "action_onehot": 527601,
+          "exact_s_members": 48048,
+          "fixed_word_channel": 52,
+          "membership_equivalence": 4315,
+          "moved_word_channel": 19667737,
+          "word_onehot": 5779518
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 4260921344,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 387,
+          "arc_visits": 48946,
+          "graph_edges": 28978,
+          "graph_nodes": 28096,
+          "remaining_action_values": 178108,
+          "remaining_word_values": 2323748,
+          "singleton_word_nodes": 83,
+          "word_values_removed": 1414
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 2,
+          "restarts": 0
+        },
+        "seconds": 117.94951091601979,
+        "variables": 4432456,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 120.08649474999402,
+      "status": "CAPPED",
+      "tag": "curve_wd1259_FI_full",
+      "wrong_rows": "full"
+    }
+  ],
+  "skip_growth": false,
+  "stage_seconds": 1141.2416947080055,
+  "utc": "2026-11-10T23:47:20.074463+00:00"
+}
