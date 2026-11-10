@@ -3,7 +3,7 @@ from sp1265_common import *
 import html, urllib.request, urllib.parse, unicodedata
 def norm(s):return re.sub('[^a-z0-9]+',' ',unicodedata.normalize('NFKD',html.unescape(urllib.parse.unquote(str(s)))).lower().encode('ascii','ignore').decode()).strip()
 def audit():
- rev=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip();paths=[p for p in subprocess.check_output(['git','ls-tree','-r','--name-only',rev],text=True).splitlines()if re.search(r'(^|_)(?:RESERVATIONS?|SOURCES?)(?=\d|_|\.|$)',Path(p).name,re.I)and Path(p).suffix in ('.json','.jsonl','.md')];nums=set();titles=set();strings=set();files=[]
+ rev=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip();paths=[p for p in subprocess.check_output(['git','ls-tree','-r','--name-only',rev],text=True).splitlines()if not p.startswith('results/tcsupport_1265_20261110/')and re.search(r'(^|_)(?:RESERVATIONS?|SOURCES?)(?=\d|_|\.|$)',Path(p).name,re.I)and Path(p).suffix in ('.json','.jsonl','.md')];nums=set();titles=set();strings=set();files=[]
  def visit(x,k=''):
   if isinstance(x,dict):
    for kk,v in x.items():
@@ -35,7 +35,7 @@ def main():
  candidates=[v for v in candidates if v not in ('Etusivu',)]
  for title in candidates:
   if len(books)==4:break
-  if norm(title) in a['titles'] or norm(title) in a['strings']:continue
+  if norm(title) in a['titles'] or norm(title) in a['strings'] or norm(title.split(' (')[0])in {norm(t.split(' (')[0])for t in a['titles']} or title=='Aikyn (Koskela)':continue
   try:
    u='https://fi.wikisource.org/wiki/'+urllib.parse.quote(title.replace(' ','_'));p,h=fetch(u,'WS_'+sha(title.encode())[:12]+'.html')
    aliases=sorted(set(map(int,re.findall(r'gutenberg.org/(?:etext/|ebooks/|files/|cache/epub/)(\d+)',h))));assert not set(aliases)&set(a['numeric']),'RESERVED_PG_ALIAS'
