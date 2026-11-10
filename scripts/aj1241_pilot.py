@@ -26,7 +26,7 @@ def paragraph_trees(book):
  return out,len(pool)
 
 def freeze():
- clock('pilot_freeze');pushed('RESERVATIONS1241');pushed('CONTROLS1241');trees=[]
+ clock('pilot_freeze');pushed('RESERVATIONS1241');pushed('CONTROLS1241');prepare_lm();trees=[]
  for b in read(R/'SOURCES1241.json')['books']:
   if b['role']!='development':continue
   pool,n=paragraph_trees(b);assert pool,('NO_NATURAL_TREE',b['book'],n);write(G/'books'/(hashlib.sha256(b['book'].encode()).hexdigest()[:12]+'.trees.json'),pool);trees.append(dict(book=b['book'],trees=len(pool),paragraphs=n))
@@ -56,10 +56,12 @@ def execute(cases,budgets,stage,seconds):
    rr=batch(entries,budget);pack=[]
    for c,r in zip(group,rr):
     op=G/'outputs'/f'{stage}_{c["label"]}_{rung}_{budget}.json';write(op,r);item=dict(c,rung=rung,budget=budget,output=pin(op));allrows.append(item);pack.append(item)
-    if c['kind']=='plant'and r['status']=='SAT':completed[c['label'],rung]=True
    dump(stage+'_PROGRESS1241',dict(utc=utc(),outputs=allrows,unrun=unrun,limit=limit.isoformat()));print('SEALED_GROUP',rung,budget,[r['status']for r in rr],flush=True)
   dump(stage+f'_SEAL_{budget}_1241',dict(utc=utc(),outputs=allrows.copy(),unrun=unrun.copy(),answer_reveal_after_push=True));checkpoint(f'{stage} seal outputs through{budget}s before grading')
-  rows=[grade(c)for c in allrows];dump(stage+'_GRADES1241',dict(utc=utc(),rows=rows,unrun=unrun));checkpoint(f'{stage} grade sealed scaling through{budget}s')
+  rows=[grade(c)for c in allrows]
+  for r in rows:
+   if r['kind']=='plant'and r['owner_success']:completed[r['case'],r['rung']]=True
+  dump(stage+'_GRADES1241',dict(utc=utc(),rows=rows,unrun=unrun));checkpoint(f'{stage} grade sealed scaling through{budget}s')
  return allrows,rows,unrun
 
 def route(rows):

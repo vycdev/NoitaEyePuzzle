@@ -57,6 +57,8 @@ def audit():
 def main():
  for d in ('books','pins','inputs','evaluator','outputs','runs','controls'):(G/d).mkdir(parents=True,exist_ok=True)
  clock('stage0_start');disk('stage0_start');ids,titles=audit();books=[];attempts=[]
+ if (R/'RESERVATIONS1241.json').exists() and not (R/'INITIAL_RESERVATIONS1241.json').exists():
+  shutil.copyfile(R/'RESERVATIONS1241.json',R/'INITIAL_RESERVATIONS1241.json')
  fi=['Maailman murjoma','Helsinkiin','Hellmannin herra','Yksin','Papin rouva','Papin tytär','Rautatie','Juha','Muistatko?','Katajainen kansani','Omatunto','Lastuja I','Lastuja II','Lastuja III','Lastuja IV','Lastuja V','Lastuja VI','Lastuja VII','Kevät ja takatalvi','Minkä mitäkin Tyrolista','Minkä mitäkin Italiasta','Samalla lailla kai kävisi meilläkin','Suurin totuus','Esimerkin vuoksi','Suomen lippu','Kuvia ja kuvaelmia','Kylän lapsia','Suomalaisia','Rikkaita ja köyhiä','Hanna','Salakari','Köyhää kansaa','Lain mukaan','Kauppa-Lopo','Agnes','Ihmeellisten saari']
  for title in fi:
   if sum(b['language']=='FI'for b in books)==4:break
@@ -79,7 +81,10 @@ def main():
    assert len(body)>1800 and ct['ja']>=4 and ct['ja']>3*ct['och']
    pg={'PG:'+str(int(v))for v in re.findall(r'gutenberg\.org/(?:ebooks/|files/|cache/epub/)(\d+)',s)};assert not pg&ids,'RESERVED_CROSS_REFERENCE'
    q=G/'books'/(stem+'.body.txt');q.write_text(body)
-   books.append(dict(book='WS:'+title,title=title,language='FI',url=url,kind='public narrative or essay',body=pin(q),raw=pin(p),chapters=parts,paragraphs=len(re.findall(r'\n\s*\n',body))))
+   candidate=dict(book='WS:'+title,title=title,language='FI',url=url,kind='public narrative or essay',body=pin(q),raw=pin(p),chapters=parts,paragraphs=len(re.findall(r'\n\s*\n',body)))
+   from aj1241_pilot import paragraph_trees
+   trees,n=paragraph_trees(candidate);assert trees,'NO_NATURAL_PARAGRAPH_TREE'
+   books.append(candidate)
    titles.add(norm(title));print('SOURCE',books[-1]['book'],len(body),flush=True)
   except Exception as e:attempts.append(dict(title=title,error=repr(e)))
  assert len(books)==4,attempts
@@ -88,7 +93,9 @@ def main():
   if 'PG:'+str(n)in ids:continue
   stem='PG'+str(n);p=G/'books'/(stem+'.txt');url=f'https://www.gutenberg.org/cache/epub/{n}/pg{n}.txt'
   try:
-   s=fetch(url,p);a=re.search(r'\*\*\* START OF .*?\*\*\*',s);z=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert a and z;h=s[:a.start()];assert re.search(r'^Language:\s*(.+)',h,re.M)[1].strip()=='English';title=re.search(r'^Title:\s*(.+)',h,re.M)[1].strip();assert norm(title)not in titles;body=s[a.end():z.start()];assert len(body)>20000;q=G/'books'/(stem+'.body.txt');q.write_text(body);books.append(dict(book='PG:'+str(n),title=title,language='EN',url=url,kind='public prose',raw=pin(p),body=pin(q)));titles.add(norm(title));print('SOURCE',books[-1]['book'],title,flush=True)
+   s=fetch(url,p);a=re.search(r'\*\*\* START OF .*?\*\*\*',s);z=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert a and z;h=s[:a.start()];assert re.search(r'^Language:\s*(.+)',h,re.M)[1].strip()=='English';title=re.search(r'^Title:\s*(.+)',h,re.M)[1].strip();assert norm(title)not in titles;body=s[a.end():z.start()];assert len(body)>20000;q=G/'books'/(stem+'.body.txt');q.write_text(body)
+   candidate=dict(book='PG:'+str(n),title=title,language='EN',url=url,kind='public prose',raw=pin(p),body=pin(q));trees,natural=paragraph_trees(candidate);assert trees,'NO_NATURAL_PARAGRAPH_TREE';assert not any(w in title.lower()for w in('courtesy','recipes','poems','verse','lyrics')),'NON_NARRATIVE_OR_ESSAY_SOURCE'
+   books.append(candidate);titles.add(norm(title));print('SOURCE',books[-1]['book'],title,flush=True)
   except Exception as e:attempts.append(dict(book=n,error=repr(e)))
   assert len(attempts)<150,'SOURCE_ATTEMPT_CAP'
  for lang in ('EN','FI'):
