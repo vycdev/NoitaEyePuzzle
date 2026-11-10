@@ -1,0 +1,24 @@
+{
+  "before_any_plant": true,
+  "cap": 600,
+  "family": "W(s): emit, cyclic advance, independent uniform support-s derangement; T0=id; inherited reader exclusions.",
+  "method": "Diagnose frozen1259 with true supports, onehot tables to converter and4 seeded restarts on both graded s6 inputs; write diagnosis then select exactly one width-aware soft-pass fix. Keep converter unless diagnosis points there. No shared-base model or hidden-name work.",
+  "no_eye": true,
+  "owned": [
+    "scripts/wf1261_*",
+    "generated/wf1261",
+    "results/tcwidefix_1261_20261110",
+    "notes/TCWIDEFIX_20261110.md",
+    "notes/pending/step1261_IDEAS_ROWS.md"
+  ],
+  "plan": "Checks:10full known-key replays,tiny exact sets,fitted small s6/s8,old s4 recovery,2faults; stop on failed check. Freeze before fresh plants; ladder5,6,8,then12,16if8passes; stop firstfailure. Largestpassing>=6fresh4plant2nullcohort.",
+  "seeds": [
+    1261000000000,
+    1261009999999
+  ],
+  "source_audit_through": 1260,
+  "success": "Both plants exact full-message legal replay; aggregate queried moved-row top1>=90% plants and<=10% shuffles.",
+  "threads_per_worker": 1,
+  "utc": "2026-11-10T15:47:29.130063+00:00",
+  "workers": 2
+}
