@@ -1,0 +1,33 @@
+{
+  "case_budget_seconds": 35,
+  "code": [
+    {
+      "bytes": 5712,
+      "path": "scripts/af1282_refine.py",
+      "sha256": "1f32036d47896ba84b45c5f3b6c8135b000f27712e2a6e270361d40ddb6a3c71"
+    },
+    {
+      "bytes": 4639,
+      "path": "scripts/af1282_equivalent_run.py",
+      "sha256": "1f6531fb934886f6dc49386ccfb8158f1f98ca919b4d00ffb6bd5972c01cad37"
+    }
+  ],
+  "original_protocol": {
+    "bytes": 10887,
+    "path": "results/affinerep_1282_20261110/PROTOCOL.json",
+    "sha256": "7ef892bd8e244cab63014eec869db25027150b1e7871c86eba04516516c8ed9e"
+  },
+  "original_rows_snapshot": {
+    "bytes": 39405,
+    "path": "generated/af1282/pilot_initial_snapshot.json",
+    "sha256": "9fe262e51c1d836ff6508c828e8e244597e42d35204baeb386ba7cfb72f31145"
+  },
+  "rule": "Every original packet gets at most35 minus original solver seconds for equivalent row merging and exact search. No source, plant, detector, statistic, threshold or original output changes. Original primary outputs remain preserved; every predeclared case receives this same equivalence-only pass.",
+  "statistic_unchanged": true,
+  "utc": "2026-11-10T22:00:22.163164+00:00",
+  "verification": {
+    "bytes": 56191,
+    "path": "results/affinerep_1282_20261110/MERGE_CHECKS.json",
+    "sha256": "68ebfa8f0a7bce3d831ff3c64bc5e29ff7941e856f5e6abfb980cd1f8a72f04c"
+  }
+}
