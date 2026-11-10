@@ -1,0 +1,96 @@
+{
+  "campaign": {
+    "L100": "NOT_ELIGIBLE",
+    "cohort": "NOT_ELIGIBLE",
+    "done": [
+      {
+        "certified": 1,
+        "k": 8,
+        "pass_rule": false,
+        "stage": "pilot8"
+      },
+      {
+        "certified": 0,
+        "k": 26,
+        "pass_rule": false,
+        "stage": "pilot26"
+      }
+    ],
+    "highest_passing_k": null,
+    "k16": "NOT_ELIGIBLE: freshk8didnotpass2of2",
+    "stop": "FIRST0OF2",
+    "utc": "2026-11-10T16:55:11.308824+00:00"
+  },
+  "children_launched": 32,
+  "children_reaped": 32,
+  "elapsed_seconds": 6123.128777,
+  "next": "Add exact reset-name completion for every rounded legal move candidate, then retest fresh names-unknown k8 and k26 puzzles.",
+  "no_eye": true,
+  "pins_preserved": true,
+  "qualification": {
+    "extra_fresh_supplied_names_probe": {
+      "input": {
+        "bytes": 55334,
+        "path": "generated/nm1260/inputs/supplied_names_k26.json",
+        "sha256": "38e7c38fbd100f7dce23f85a336b4026ddc26e3b7dd5aa7a6a6e354207256d5b"
+      },
+      "keys": 1,
+      "log": {
+        "bytes": 11,
+        "path": "generated/nm1260/outputs/supplied_names_k26.log",
+        "sha256": "8e81e12374c4d872ded0932a76de3c5987ec13529b8f5851a45eb80a1bdf9189"
+      },
+      "output": {
+        "bytes": 392916,
+        "path": "generated/nm1260/outputs/supplied_names_k26.json",
+        "sha256": "15b7e638d9ded20eb286852ef5584168c7552071e4551e8d8c95d1eb82e01b64"
+      },
+      "peak_rss_bytes": 3035480064,
+      "seconds": 494.7281262920005,
+      "status": "SAT",
+      "tag": "supplied_names_k26"
+    },
+    "known_roundtrips": 10,
+    "names_unknown_certified": 6,
+    "rejected_faults": 2,
+    "status": "PASS",
+    "stop": null,
+    "supplied_names_k26": {
+      "exact1256input": {
+        "bytes": 55419,
+        "path": "generated/rd1256/inputs/pilot26_plant1_FI.json",
+        "sha256": "62a7ef32c9b2ad3da90feef48a75d10f17b2cffc62fa42b724d34e34e02c8dac"
+      },
+      "input": {
+        "bytes": 55419,
+        "path": "generated/nm1260/inputs/pinned1256_names_k26.json",
+        "sha256": "62a7ef32c9b2ad3da90feef48a75d10f17b2cffc62fa42b724d34e34e02c8dac"
+      },
+      "keys": 1,
+      "log": {
+        "bytes": 12,
+        "path": "generated/nm1260/outputs/pinned1256_names_k26.log",
+        "sha256": "84f9ca64bfabb11542420b22c83b5107229983d399d563577c6df9cfd9c00c4b"
+      },
+      "output": {
+        "bytes": 326105,
+        "path": "generated/nm1260/outputs/pinned1256_names_k26.json",
+        "sha256": "263a21bad95018bdbc0fd771a532bef43d64785a6007a2b12bcc310f961d244f"
+      },
+      "peak_rss_bytes": 131022848,
+      "seconds": 125.39047274994664,
+      "status": "SAT",
+      "tag": "pinned1256_names_k26"
+    },
+    "tiny_sets": 4
+  },
+  "readable_new_text": false,
+  "source1257_gap_resolved": true,
+  "source1257_resolution": {
+    "bytes": 1327,
+    "path": "results/tcnames_1260_20261110/RESERVATION1257_RESOLVED1260.json",
+    "sha256": "dbfaabe9ff6c6477604515f4661d86c702dc493eab22c2fe5d63f691f138bfbd"
+  },
+  "tracked_row": "2026-11-10 | 1260 | joint reset-name/move Sinkhorn → Hungarian/1256 round/beam → retractable1245 | 1249 TC/K0, names unknown; k=1,4,8 qualification; pilots 8,26; powered k* unestablished | all 1,027 letters | 600s inclusive, ≤240s joint soft",
+  "utc": "2026-11-10T17:01:33.151149+00:00"
+}

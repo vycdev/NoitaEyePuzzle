@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1260 -->
-## Daily summary — November 10, 2026, step 1260
+## Daily summary — November 10, 2026, step1260
 
-We are testing whether card names can be learned jointly with legal moves for practice puzzles.
-The new converter will use moved cards before asking the exact solver to finish the key.
-Two English and two Finnish works were reserved before any new practice puzzle was made.
-Larger tests will proceed only when the required smaller tests pass.
-No readable Eye text has appeared, and this run uses synthetic messages only.
+We tested whether a program can learn the names on cards as well as how the cards move in practice puzzles.
+It passed ten complete-key checks, rejected both deliberate errors, and matched every possible solution in four small-deck tests.
+The program found valid keys for one of two fresh puzzles with eight hidden moves and none of two with 26 hidden moves.
+The four-puzzle cohort was not eligible, so no lower-text experiment ran.
+No new readable Eye text appeared, and the next step is to deduce card names directly from the moves the program found.
 <!-- END_DAILY_STEP1260 -->
 
 <!-- BEGIN_DAILY_STEP1256 -->
@@ -28189,3 +28189,90 @@ TCWIDE1259 is testing how many cards each independent letter move can change whi
 | Step | Hypothesis | Test | Result |
 |---|---|---|---|
 |1259|Whole-text soft-table rounding may recover independent W(s) moves beyond support four.|Correctness controls, then k26 width ladder with 600 s inclusive calls and matched whole-text shuffles.|PENDING: sources and pins reserved before plants.|
+
+
+<!-- BEGIN_TCNAMES1260 -->
+### TCNAMES — step1260
+
+|Tier|Hypothesis and expected observation|Test|Result and numerical scope|
+|---|---|---|---|
+|1|Learning names at reset/output jointly with sparse moves enables the whole-text rung; expect exact legal keys.|Fitted-table tiny census,10roundtrips,2faults,EN/FI k1/4/8 qualification; conditional sealed k8/k26 plants and shuffles.|UNCLEAR for model exclusion; All 26-move names-unknown recovery is not qualified. Fresh pilot legal-key certificates: k=8: 1/2, k=26: 0/2. No cohort or L100 is eligible; k16 requires a passing fresh k8 pilot. [Report](TCNAMES_20261110.md).|
+
+Tracked row: 2026-11-10 | 1260 | joint reset-name/move Sinkhorn → Hungarian/1256 round/beam → retractable1245 | 1249 TC/K0, names unknown; k=1,4,8 qualification; pilots 8,26; powered k* unestablished | all 1,027 letters | 600s inclusive, ≤240s joint soft.
+<!-- END_TCNAMES1260 -->
+
+
+<!-- FOLDED1260_FINAL notes/pending/step1257_IDEAS_ROWS.md 4ec9bb61a8bfffe8cd244a9836b14659636ee206b89409deef5c0ace05e141d8 -->
+COMMUTEREL priced the edits needed to make the repeated-passage copy maps commute: whole-window releases cost16 in S3 and27 in U, while split-only prices are at least18 and28. The matched plant pilot separated free from commuting moves in both languages, but the Eye result remains conditional on source-copy assumptions and no readable text appeared.
+
+| Tier1 hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|
+| Joint edit optimisation can price copy closure and commuting extensions exactly or by certified bounds. | Commuting plants admit repairs within their planted budget; reduced exhaustive optima agree. | Exact cardinality SAT, rebuilt closure/square cuts,1252(b/c), physical witness replay. | NOTHING — controls pass; no decoder/key-recovery claim. |20 reduced instances/1,280 subsets/80 optima;60 full-size oracle comparisons;240 packets/246,480 physical characters. |
+| Commuting moves need additional releases beyond the Eye closure backbone. | Positive c_comm−c_close under fixed source premises. | All18 S3/all29 U windows; unit drops and window-cell splits. | UNCLEAR for cipher-family interpretation; hard conditional price facts. |Drops: S3 6→16,delta10; U13→27,delta14. Splits: S3 7→≥18,delta≥11; U15→≥28,delta≥13. Exact drop optima retain only{2,11}/{1,25}; common-H UNKNOWN. |
+| Delta separates free and commuting projected-prose plants after undetected edits. | At least8/10 per language against both commuting kinds. | Fresh10 EN/10 FI per kind/layout, paired literal/edited;6/13 exclusive-cell edits; thresholds fixed before Eye prices. | UNCLEAR beyond the tested prior; pilot powered. |All four variants separate10/10 free from10/10 abelian and10/10 cyclic in each language; thresholds S3 drop/split5/6,U7/13. U Eye splits remain unclassified. |
+
+Report: [COMMUTEREL](COMMUTEREL_20261110.md). Receipts: [commute_release_1257_20261110](../results/commute_release_1257_20261110/). No full Eye key fit, decoder run, readable text, recovery-gate credit, map build or long-job request.
+
+
+<!-- FOLDED1260_FINAL notes/pending/step1259_IDEAS_ROWS.md 0631d4c3cd1313c92920c0f94d662ba2222d727ea45cc7bd2a5cfca26dca117c -->
+We tested how widely each independent letter move can rearrange cards when the complete practice text and card names are supplied. The largest passing tested width was 4; exact re-encryption and matched controls define this result, and no readable Eye text appeared.
+
+| Step | Hypothesis | Test | Result |
+|---|---|---|---|
+|1259|Independent W(s) moves remain recoverable as support grows beyond four.|Whole text and names; k26; frozen600s/call;2plants+2whole-text shuffles per width, conditional4+2cohort.|UNCLEAR: largest passing tested s=4; [(4, 2, 100.0, 0.0), (8, 0, 2.11, 0.0), (6, 0, 4.58, 0.0)] [Report](TCWIDE_20261110.md).|
+
+Tracked-number row: family=W(s); known letters=whole text and card names; unknown moves=26; budget=600 s inclusive; trials=12; certified=2; synthetic only; no recovery-gate or Eye credit.
+
+NEXT: Separate support-set selection errors from target-assignment errors on fresh W(6) synthetic plants using supplied support as a diagnostic.
+
+| Family version | Known letters | Unknown moves | Call budget | Certified | Plant moved top1 | Shuffle moved top1 |
+|---|---|---:|---:|---:|---:|---:|
+|W(4)|whole text and names|26|600 s|2/2|164/164|0/164|
+|W(8)|whole text and names|26|600 s|0/2|7/332|0/332|
+|W(6)|whole text and names|26|600 s|0/2|11/240|0/240|
+
+
+<!-- FOLDED1260_FINAL notes/pending/step1261_IDEAS_ROWS.md 9a399c1742a8b806295c58bd1dbb3c8da9ee8ba4f40c53eb31bed07d373d61b2 -->
+The six-card failure comes from finding moved supports: supplying them restores both exact puzzle certificates, while four unassisted seeds recover none. The frozen expected-width fix passes width five but fails width six; all text and names were supplied and nothing newly readable appeared.
+
+|Tier|Hypothesis|Expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|---|
+|1|Wrong support estimates cause the width-six cliff|True supports restore recovery|Two graded EN/FI inputs; supports, tables, four unassisted seeds|Support finding identified; no cipher SIGNAL|Supports 2/2; tables 2/2; unassisted 0/8; moved 100%/100% versus 0.76%/9.26%|
+|1|Expected-width projection moves the whole-text cliff|Fresh width above four passes 90%/10% and exact replay|Frozen W(s) ladder, stopping at first failure|Largest passing fresh s=5; finite failure UNKNOWN for exclusion|s5: plants 100%, controls 0%, certificates 2/2; s6: plants 69.72%, controls 0%, certificates 1/2|
+
+Tracked number: 2026-11-10 | 1261 | width-projected soft pass + 1259 converter | version W(s), k=26 | known letters = whole text and names | budget 600 s.
+
+Checks: 10 full-size known-key round trips, 10,270 characters; 3 fitted exhaustive sets; fitted small s6/s8 both certify; pushed s4 certifies; 2 faults rejected. Independent final replay: 20 certificates, 20,538 characters; 20 input seeds; frozen solver unchanged and no owned worker left.
+
+Report: notes/TCWIDEFIX_20261110.md; receipts: results/tcwidefix_1261_20261110/.
+
+NEXT: Test an exact-six-card support latent with support-level EM on fresh W(6) plants, with whole text and card names supplied.
+
+
+<!-- FOLDED1260_FINAL notes/pending/step1262_IDEAS_ROWS.md 971e299cedd74fdd74532135c09293b55147aa4c0296b8dc52236a167634db6b -->
+# Step1262 — WIDTHSPEC (lane3)
+
+WIDTHSPEC1262 stops at the power gate: W(4) separates from free C0nd in only 3/10 English and 2/10 Finnish packets, below8/10 per language. No compatible width set, minimum required width, or L1249 Eye verdict is established; no readable text appeared and no Eye decoder or key fit ran.
+
+| ID | Hypothesis / expected observation | Test | Tier1 result / numerical line |
+|---|---|---|---|
+|1262a|Exact lane laws may force a wider Eye solver than L1249/W4.|Inherited1248 counters and fixed maxT;10 packets per 12 laws per language.|UNCLEAR: mandatory pilot fails W4 EN 3/10, FI 2/10; main/sensitivity stopped; no compatible set or L1249 verdict.|
+|1262b|The return instrument and exact law implementation agree.|40 supplied-key full-size round trips,20 independent plant counters, four small-key identities,24 seed replays.|NOTHING wrong found:41,080 round-trip letters;1,104 identity pairs; all known Eye counts and pilot p-values exact.|
+|1262c|No-double conditioning may make certain width priors scarce.|Accepted candidate rows/attempts, not packet filtering.|L1249 EN 98.11%/FI 96.65%; W(s)85.25–99.24%; C0nd 63.38%/67.84%; no near-zero row acceptance.|
+
+Report: [WIDTHSPEC](WIDTHSPEC_20261110.md). No readable text, Eye fit, decoder, owner-gate credit or hard family exclusion. Neighbouring widths have no bilingual original 1248 per-metric pilot flag; the uncalibrated ten-sample plug-in envelope is descriptive only.
+
+NEXT: Develop an independently calibrated W4-versus-C0nd return-spectrum instrument before another width comparison.
+
+
+<!-- FOLDED1260_FINAL notes/pending/step1263_IDEAS_ROWS.md a6c2885e4d26eb8815c32cae56f1bc62dce092a78002c585a0d77c3b0f302192 -->
+# Step1263 Tier1 rows
+
+The Eye gap-4 count falls from 26 raw (24 with openings once) to 13 after S3 candidate-window deduplication; copied-source C0nd controls retain it in both languages. This supplies no period-4 move constraint, while the exact per-event equalities remain valid; no readable Eye text, decoder, fitted key or recovery-gate credit.
+
+|Step|Tier|Idea / fixed settings|Outcome|Receipts|
+|---|---|---|---|---|
+|1263|1|RETCOPY: whole-event copy-map connected components; S3 primary, U descriptive; PG1400/11940; exact1262 laws, no-double conditioned; 2,048 copied packets per language/law|No corrected C0nd gap4 excess. Eye raw5/9/26; opening5/9/24; S3-dd5/5/13; U-dd5/4/12. 10 main cells; no hard family exclusion or width verdict.|[Report](RETCOPY_20261110.md); [MAIN](../results/retcopy_1263_20261110/MAIN.json)|
+|1263|1|20 paired copy/no-copy C0nd controls per language; independent 10-train/10-holdout G4-dd threshold pilot|C0nd separates L1249 and W4 at8/10 or better for both heldout laws in each language. Raw copy-effect pilot inconclusive; no claim that nonsignificance proves no artifact. 50 correctness packets/900 windows and every pilot/main independent count pass.|[PILOT](../results/retcopy_1263_20261110/PILOT.json); [REPLAY](../results/retcopy_1263_20261110/REPLAY.json)|
+
+NEXT: Calibrate copied-source returns using only 1251's closure-compatible S3 backbone.

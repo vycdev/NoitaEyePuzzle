@@ -65,6 +65,7 @@ def main():
  k8_detail=''
  if (R/'K8_NAMING_ANATOMY1260.json').exists():k8_detail='At k8, the capped Finnish fit has four overconfident wrong names forming two disjoint swaps; the true naming is absent from16single-edge alternatives. Its selected moves replay all1,027 observations with revealed names. This is a post-seal diagnostic, not recovery credit. Fitted naming is correct at265/270observations before position30 and121/129after100; selected move paths remain correct throughout.'
  schedule='The original driver would stop on1/2; scheduling correction21ba3f7d8 retains the owner’s first0/2 stop and the already frozen k26seeds, solver, budget and success rule.' if (R/'SCHEDULE_CORRECTION1260.json').exists() else ''
+ if (R/'RESERVATION1257_RESOLVED1260.json').exists():gap_text='Closeout confirms1257 reused1252 corpus identities, with no alias collision; the initial publication gap is resolved.'
  note=f'''# TCNAMES — step1260, lane1
 
 **{answer}** No new readable Eye text appeared. Every full-text trial supplies1,027 letters; there is no owner recovery-gate credit or Eye read/hash/fit.
