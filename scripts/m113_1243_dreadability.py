@@ -48,6 +48,6 @@ def lexical(p):
 def baseline():
     setup();clock('stage0b_start');prepare();rows=[]
     for j in range(20):
-        lang=('EN','FI')[j%2];p,prov=natural(lang,(j//2)%2,'development',1027,1243008030000+j);rows.append(dict(case=j,language=lang,source=prov,A27=score(p)))
+        lang=('EN','FI')[j%2];p,prov=natural(lang,(j//2)%2,'development',1027,1243009030000+j);rows.append(dict(case=j,language=lang,source=prov,A27=score(p)))
     dump('A27_FRAMING1243_BASELINE',dict(utc=utc(),natural_1027_n=20,accepted=sum(r['A27']['accepted_v3']for r in rows),rows=rows,generated_panel='Deferred until admission;20 fresh development passages per admitted design, same actual payload length and exact encode/decode; also measure20 legal random payloads per length. A27 is unchanged, no threshold fitting.',stage0b_seconds=clock('stage0b_baseline_complete')))
 if __name__=='__main__':baseline()

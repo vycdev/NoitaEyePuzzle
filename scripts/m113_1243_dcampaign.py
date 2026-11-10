@@ -36,7 +36,7 @@ def verify_deaths(d,ct,rec,samples=24):
 def timing():
     setup();pushed('ADMISSION1243');clock('stage2_timing');disk('stage2_timing');rows=[]
     for d in admitted():
-        case=fresh_case(d,'timing_'+str(d['index']),1243008350000+d['index']);ct=getct(case);r=census(d,ct,'timing_scan_'+str(d['index']));assert r['status']=='COMPLETE';rr=read(ROOT/r['output']['path']);a=read(ROOT/case['answer']['path'])['plaintext'];assert any(x['plaintext']==a for x in rr['legal'])
+        case=fresh_case(d,'timing_'+str(d['index']),1243009350000+d['index']);ct=getct(case);r=census(d,ct,'timing_scan_'+str(d['index']));assert r['status']=='COMPLETE';rr=read(ROOT/r['output']['path']);a=read(ROOT/case['answer']['path'])['plaintext'];assert any(x['plaintext']==a for x in rr['legal'])
         rows.append(dict(name=d['name'],seconds=r['seconds'],seconds_per_key=r['seconds']/d['count'],forecast_seconds=r['seconds'],under_45minutes=r['seconds']<2700,under_44bits=d['bits']<=44,receipt=r))
     dump('COST1243',dict(utc=utc(),rows=rows,measured_on_development_only=True));checkpoint('measured complete search costs before contrast access')
 def actual_inputs():
@@ -93,13 +93,13 @@ def main_gates():
     dump('STAGE3_FREEZE1243',dict(utc=utc(),selected=selected,NO_CONTRAST_fallback=fallback,order='Measured complete development census cost, then design index.',pilot='2fresh development:ENbook0,FIbook1;bothowner successesrequired.',gate='4heldbackEN0,EN1,FI0,FI1;4matchedprotectedshuffles+4legalrandomnulls;lowestlegalkeyselection. Every null text manually reviewed. One frozen Eye+parent0..3+4freshlegalcontrasts only after ownPASS.',Eye_calls='Full whole-packet complete census; cap180seconds, identical to gate. Every legal key and full text retained, zero keys is exclusion only of frozen integer key set.'));checkpoint('freeze main pilot gate and conditional actual order')
     summaries=[]
     for d in selected:
-        assert time.monotonic()-tick<4200,'STAGE3_70_MIN_LIMIT';prefix='main_'+str(d['index']);pilots=[fresh_case(d,prefix+'_pilot'+str(j),1243008500000+d['index']*1000+j,('EN','FI')[j],j,'development')for j in range(2)]
+        assert time.monotonic()-tick<4200,'STAGE3_70_MIN_LIMIT';prefix='main_'+str(d['index']);pilots=[fresh_case(d,prefix+'_pilot'+str(j),1243009500000+d['index']*1000+j,('EN','FI')[j],j,'development')for j in range(2)]
         ps=grade_cases(d,run_sealed(d,prefix+'_PILOT',pilots));powered=all(r['owner_success']for r in ps);summary=dict(name=d['name'],NO_CONTRAST=fallback,pilots=ps,powered=powered,gate='NOT_RUN',Eye='NOT_AUTHORIZED')
         if powered:
-            plants=[fresh_case(d,prefix+'_gate'+str(j),1243008600000+d['index']*10000+j,('EN','EN','FI','FI')[j],j%2,'held_back_gate')for j in range(4)];nulls=[]
+            plants=[fresh_case(d,prefix+'_gate'+str(j),1243009600000+d['index']*10000+j,('EN','EN','FI','FI')[j],j%2,'held_back_gate')for j in range(4)];nulls=[]
             for j,c in enumerate(plants):
-                ct,cert=shuffle(getct(c),1243008605000+d['index']*10000+j);nulls.append(save_case(prefix+'_nullshuffle'+str(j),d,ct,'protected_shuffle'));nulls[-1]['shuffle']=cert
-                nulls.append(fresh_case(d,prefix+'_nullrandom'+str(j),1243008606000+d['index']*10000+j,random_source=True))
+                ct,cert=shuffle(getct(c),1243009605000+d['index']*10000+j);nulls.append(save_case(prefix+'_nullshuffle'+str(j),d,ct,'protected_shuffle'));nulls[-1]['shuffle']=cert
+                nulls.append(fresh_case(d,prefix+'_nullrandom'+str(j),1243009606000+d['index']*10000+j,random_source=True))
             gs=grade_cases(d,run_sealed(d,prefix+'_GATE',plants+nulls));success=sum(r['owner_success']for r in gs if r['kind']=='positive');null_hits=[r['label']for r in gs if r['kind']!='positive'and any(q['lexical']['screen_readable']for q in r['candidates'])]
             passed=success>=3 and not null_hits and all(r['status']=='COMPLETE'for r in gs);summary.update(gate='PASS_PENDING_MANUAL_NULL_REVIEW'if passed else'FAIL',gate_success=success,gate_rows=gs,null_screen_hits=null_hits)
         summaries.append(summary);dump('GATES_REVIEW1243',dict(utc=utc(),rows=summaries,manual_review_required='Review every legal random/null full text before exact gatePASS and actual authorization. This review is executor work, not a user permission request.'))
@@ -111,7 +111,7 @@ def approve_and_actual():
         d=ds[s['name']];s['gate']='PASS';s['manual_null_review']='Executor inspected every legal null full text; random letter strings have no coherent English/Finnish passage, including any A27 accepted strings. Protected shuffles have no candidates.'
         dump('GATE_PASS1243_'+str(d['index']),dict(utc=utc(),design=d,review=s,actual_call='Exactly one frozen complete Eye census plusparent0..3and4freshlegalrandomcontrasts; same range, cap and decoder as gate.'));checkpoint('gate PASS after full null review for '+d['name'])
         ac=[dict(label=c['label'],input=c['input'],kind='actual')for c in actual]
-        ac += [fresh_case(d,'contrast_'+str(d['index'])+'_'+str(j),1243008800000+d['index']*1000+j,random_source=True)for j in range(4)]
+        ac += [fresh_case(d,'contrast_'+str(d['index'])+'_'+str(j),1243009800000+d['index']*1000+j,random_source=True)for j in range(4)]
         out=grade_cases(d,run_sealed(d,'ACTUAL_'+str(d['index']),ac));s.update(Eye='COMPLETE',actual_rows=out)
         for rr in out:
             if rr['label']=='Eye'and rr['candidates']:
