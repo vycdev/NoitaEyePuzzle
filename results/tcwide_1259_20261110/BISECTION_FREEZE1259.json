@@ -1,0 +1,20 @@
+{
+  "before_s6_s7_plants": true,
+  "before_width8_seal": true,
+  "call_seconds": 600,
+  "code": {
+    "bytes": 2521,
+    "path": "scripts/wd1259_bisect.py",
+    "sha256": "20628b0bce80a32d2d340772196819331cab5d7c0d98057f34eb5688fdf8113e"
+  },
+  "no_solver_tuning": true,
+  "plan": "Only if width8 fails after width4 passes: fresh s6 two plants/two shuffles. Stop if6fails. If6passes, fresh s7 two plants/two shuffles, then stop at the known8failure or first new failure. No cohort when largestpassing<8.",
+  "seeds": "Same frozen1259000100000+s*100+i plants,1259000300000+s*100+i whole-text shuffles; no samples generated at declaration.",
+  "solver_freeze": {
+    "bytes": 4101,
+    "path": "results/tcwide_1259_20261110/FREEZE1259.json",
+    "sha256": "7f81b9ff06536d9c1200347f6aa6d470d05ec84faa796455ea2c4c30066ad2f8"
+  },
+  "task_basis": "Task title asks for move-support ladder then bisection. Original explicit ladder froze only the8–16 midpoint12 and omitted the4–8 bracket. This amendment completes that requested axis, without altering any numerical method or pass rule.",
+  "utc": "2026-11-10T15:04:11.108627+00:00"
+}
