@@ -52,8 +52,8 @@ def main():
  for x in read(R/'PROTOCOL1249.json')['unknown_order'][:an['level']]:
   rr=[r for r in an['rows'] if r['letter_index']==x];at+=f"|{'space' if x==26 else chr(97+x)}|{rng([r['occurrences'] for r in rr])}|{rng([r['entailed_numeric_rows_lower_bound'] for r in rr])}|{rng([r['planted_route_queried_rows'] for r in rr])}|{rng([r['conditionally_equivalent_move_count'] for r in rr])}|{rng([r['repeat_gap_max'] for r in rr])}|\n"
  booktext='; '.join(str(b['book'])+' (*'+b['title']+'*)' for b in read(R/'SOURCES1249.json')['books'])
- new_result=f"a {new['kstar']}-unknown-move component result" if new['kstar'] else 'no powered tested level'
- summary=f"The older solver established a {old['kstar']}-unknown-move component result, and the new solver established {new_result}.\nThe tests supplied the entire practice text and the card names, so these results do not reduce the amount of text needed for the full puzzle.\nThe diagnosis distinguishes moves that are ambiguous because they are unused from moves whose interactions make the search expensive.\nEvery accepted practice key reproduces all nine messages exactly, and all comparison outputs were sealed before grading.\nNo readable Eye text appeared because no real Eye message was read or fitted."
+ new_result=f"found valid moves at {new['kstar']} missing moves" if new['kstar'] else 'did not finish any tested level within its budget'
+ summary=f"With all practice text and card names given, the older program found valid moves with {old['kstar']} letter moves missing, while the new program {new_result}.\nThese practice results do not reduce the amount of text needed for the full puzzle.\nThe diagnosis separates unused letter moves that have many valid choices from interacting moves that make the search expensive.\nEvery accepted practice key reproduces all nine messages exactly, and all recovery-cohort outputs were sealed before grading.\nNo readable Eye text appeared because no real Eye message was read or fitted."
  ledger=re.sub(r'<!-- BEGIN_DAILY_STEP1249 -->.*?<!-- END_DAILY_STEP1249 -->','<!-- BEGIN_DAILY_STEP1249 -->\n## Daily summary — November 10, 2026, step 1249\n\n'+summary+'\n<!-- END_DAILY_STEP1249 -->',ledger,flags=re.S)
  rows='\n\n<!-- BEGIN_TCWALL1249 -->\n### TCWALL — step1249\n\n|Tier1 idea|Test|Result and scope|\n|---|---|---|\n'
  rows+=f"|Known-move wall in folded1245|Fresh bilingual nested k=1,2,4,8,16 pilots; full4+2cohorts at frontier and next level.|UNCLEAR for family exclusion; k*={old['kstar']} among completed full cohorts. [Report](TCWALL_20261110.md).|\n"
@@ -63,6 +63,16 @@ def main():
  if '<!-- BEGIN_TCWALL1249 -->' not in ledger:ledger+=rows
  (ROOT/'notes/IDEAS.md').write_text(ledger)
  timing='–'.join(f'{v:.2f}' for v in [min(r['setup_replay_seconds'] for r in an['setup_replay']),max(r['setup_replay_seconds'] for r in an['setup_replay'])]);activated=rng([r['activated_observations'] for r in an['coupling']]);elapsed=clock('report',True)
+ next_task='Test a frozen space-move ablation at k=16 with the 1245 solver on fresh bilingual cohorts.' if new['kstar']<16 else 'Test the next unpowered TC/K0 rung on fresh bilingual plants using the frozen strongest solver.'
+ profile=read(R/'TIMING_PROFILE1249.json');totals=collections.Counter()
+ for row in profile['rows']:totals.update(row['seconds_by_phase'])
+ measured=sum(row['seconds'] for row in profile['rows']);timing_text=', '.join(f'{k}: {100*v/measured:.1f}%' for k,v in totals.items());witness=read(R/'SYMBOLIC_WITNESS1249.json')
+ new_rows=[]
+ for gp in sorted(R.glob('GRADE_new_k*_*.json')):
+  gr=read(gp)
+  for rr in read(R/('SEAL_'+gr['name']+'.json'))['rows']:
+   progress=rr['progress'];ss=progress.get('solver',{});new_rows.append(dict(tag=rr['tag'],observations=progress.get('activated_observations'),array_read_over_write_axioms=ss.get('array ax2'),seconds=rr['seconds']))
+ dump('NEW_DIAGNOSIS1249',dict(utc=utc(),rows=new_rows,full_symbolic_witness=pin(R/'SYMBOLIC_WITNESS1249.json'),no_regrading=True))
  note=f"""# TCWALL — step1249, lane1
 
 **k*={old['kstar']} for folded 1245; k*={new['kstar'] or 'not established'} for the new persistent-array deck solver**, among completed fresh four-plant/two-null cohorts. The receipts use zero as a sentinel for no powered cohort. The full-family known-letter minimum does not move: these tests supply whole text and card names. No Eye input was read, hashed or fitted; no gate or readable Eye text.
@@ -83,11 +93,15 @@ The first failing tested level is **k={an['level']}**. Ranges below span its com
 {at}
 Setup-only replays take {timing} seconds, under 1% of the full search budget; this estimates the original construction/search split. The old search activated {activated} of 1,027 observations. Failures span mixed-unknown runs of 8–15 characters, and no pair is mutually always adjacent. All six cases fail, so this cohort cannot establish a correlation with repeat gaps or isolate a causal pair. The unused z move has 5,606,956 legal equivalent choices; that ambiguity is allowed. The design target is to connect mixed-letter stretches using all observations at once.
 
+Two post-ladder 30-second instrumented replays split frozen 1245 time as {timing_text}. These timings are diagnostics, not a regrade or an exact extrapolation to 600 seconds. The new solver instantiates all 1,027 observations but spends its caps in array read-over-write/arithmetic case splitting. Four additional full-size tests pin all 26 moves through its symbolic parameter branches and pass ({witness['characters']:,} characters), confirming feasible symbolic witnesses. Its one-move CAPPED result is a search-performance wall, not a proved identifiability failure or UNSAT claim.
+
 NOVELTY1249 was pushed before new solver code. The new solver represents chronological decks by persistent SMT arrays in rotating coordinates. Each move is two exact array swaps (or identity), with every emission asserted before search. Array operations follow [Z3's documented Store/Select semantics](https://microsoft.github.io/z3guide/docs/theories/Arrays/). Its array/arithmetic theory learns conflicts and backjumps globally. The legal endpoint factorization is reused; the new representation replaces the prior observed-word circuits, marginal row domains, complete-action recursion and matrix-word SAT. This is repository-relative novelty. Controls: {controls.get('reduced_cases',0)} complete reduced exhaustive sets, five action censuses, {controls.get('roundtrips',0)} fresh known-key round trips and {controls.get('faults',0)} rejected faults; {controls['status']}. They establish semantics, not recovery power.
 
 Tracked row: **2026-11-10 |1249| folded1245 / array-deck |TC/K0, {old['kstar']} / {new['kstar']} unknown moves| whole text supplied|300s pilots,600s full calls**. A powered all26unknown-move K result is required before the conditional T pilot. That prerequisite is not met unless a separate26grade says otherwise; no gate/Eye route exists in this step. Capped search remains UNKNOWN for family exclusion.
 
-Compact receipts: `results/tcwall_1249_20261110/`; ignored sources/inputs/answers/outputs/frozen modules/cache: `generated/tw1249/`. Regenerate with setup, campaign freeze/old, anatomy, novelty freeze, controls, new freeze/ladder and finish scripts; exact invocations and SHA-256/size pins are recorded. AGENTS.md and historical solver/fixture/contracts remain unchanged. NEXT is selected from the measured remaining wall, not from unused original-key ambiguity.
+Compact receipts: `results/tcwall_1249_20261110/`; ignored sources/inputs/answers/outputs/frozen modules/cache: `generated/tw1249/`. Exact URLs, seeds, commands and SHA-256/size manifests are retained. AGENTS.md and historical solver/fixture/contracts remain unchanged.
+
+NEXT: {next_task}
 """
  (ROOT/'notes/TCWALL_20261110.md').write_text(note)
  manifest=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()];dump('BULK_MANIFEST1249',dict(utc=utc(),files=manifest,bytes=sum(p['bytes'] for p in manifest),regenerate='See scripts/tw1249_*.py and PROTOCOL1249; public source URLs/seeds/hashes in SOURCES/INPUTS. No private inputs.'))
@@ -96,7 +110,7 @@ Compact receipts: `results/tcwall_1249_20261110/`; ignored sources/inputs/answer
  node['entryCondition']='Owner-directed1249 TC/K0 component tests with whole synthetic text, card names and all but k moves supplied; frozen1245 law and S3 source.'
  node['observed']+=f" Step1249 fresh component k*={old['kstar']} folded1245 / {new['kstar']} persistent-array deck solver; this does not power all26unknown moves or reduce the full-family known-letter minimum."
  node['evidence'].append(dict(label='TCWALL1249 sealed component ladder and failure anatomy',path='notes/TCWALL_20261110.md'))
- node['next']='Target the first failing unknown-move level with a new prospectively frozen mechanism; retain full-text component and matched-null qualification.'
+ node['next']=next_task
  node['revisitWhen']='New owner/orchestrator direction; fresh synthetic recovery at the measured wall before broader recovery or actual-input work.'
  write(ROOT/'data/research-map.json',data)
  subprocess.run([PY,'scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
