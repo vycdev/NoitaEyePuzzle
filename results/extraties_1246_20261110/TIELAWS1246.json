@@ -1,0 +1,1211 @@
+{
+  "utc": "2026-11-10T07:51:41.644014+00:00",
+  "laws": [
+    {
+      "law": "S3",
+      "rank": 378,
+      "source_classes_without_anchor": 649,
+      "classes_with_anchor": 648,
+      "windows": 18,
+      "source_inequality_conflicts": [],
+      "canonical_prior_conflicts": [],
+      "admissible": true,
+      "extra_independent_equalities_over_S3": 0,
+      "affected_letters_per_body": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adjacent_equal_pairs": [],
+      "release_cost_definition": "Number of distinct S3+anchor source classes additionally merged; per-body counts cells whose S3 class differs from canonical union-class representative. D also releases S3 equalities, so this is added obligations, not net rank."
+    },
+    {
+      "law": "D",
+      "rank": 404,
+      "source_classes_without_anchor": 623,
+      "classes_with_anchor": 622,
+      "windows": 25,
+      "source_inequality_conflicts": [],
+      "canonical_prior_conflicts": [],
+      "admissible": true,
+      "extra_independent_equalities_over_S3": 112,
+      "affected_letters_per_body": [
+        0,
+        0,
+        2,
+        25,
+        0,
+        36,
+        28,
+        25,
+        24
+      ],
+      "adjacent_equal_pairs": [],
+      "release_cost_definition": "Number of distinct S3+anchor source classes additionally merged; per-body counts cells whose S3 class differs from canonical union-class representative. D also releases S3 equalities, so this is added obligations, not net rank."
+    },
+    {
+      "law": "U",
+      "rank": 490,
+      "source_classes_without_anchor": 537,
+      "classes_with_anchor": 536,
+      "windows": 29,
+      "source_inequality_conflicts": [],
+      "canonical_prior_conflicts": [],
+      "admissible": true,
+      "extra_independent_equalities_over_S3": 112,
+      "affected_letters_per_body": [
+        4,
+        4,
+        4,
+        25,
+        1,
+        36,
+        29,
+        34,
+        25
+      ],
+      "adjacent_equal_pairs": [
+        [
+          4,
+          53,
+          54
+        ],
+        [
+          5,
+          54,
+          55
+        ],
+        [
+          6,
+          62,
+          63
+        ],
+        [
+          7,
+          64,
+          65
+        ],
+        [
+          7,
+          65,
+          66
+        ],
+        [
+          8,
+          63,
+          64
+        ]
+      ],
+      "release_cost_definition": "Number of distinct S3+anchor source classes additionally merged; per-body counts cells whose S3 class differs from canonical union-class representative. D also releases S3 equalities, so this is added obligations, not net rank."
+    }
+  ],
+  "controls": [
+    {
+      "law": "S3",
+      "roundtrips": 28,
+      "characters": 28756,
+      "faults": [
+        {
+          "case": 0,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 1,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 2,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 3,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        }
+      ],
+      "checks": [
+        {
+          "case": 0,
+          "seed": 1246000000000,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_0.json",
+            "bytes": 12552,
+            "sha256": "a072199e843b42f115707fb98ec8a0036772be092c61c0fe5b1a5c55fe58dac5"
+          }
+        },
+        {
+          "case": 1,
+          "seed": 1246000000001,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_1.json",
+            "bytes": 12547,
+            "sha256": "62520c1466f1210838d61ec93f2ae01a02d8327e187a45d2d34f31af1e1d3ec5"
+          }
+        },
+        {
+          "case": 2,
+          "seed": 1246000000002,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_2.json",
+            "bytes": 12493,
+            "sha256": "0870d4a1c69481c1e82277f213b244a212000f10e7c4c355904ff4e93e648262"
+          }
+        },
+        {
+          "case": 3,
+          "seed": 1246000000003,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_3.json",
+            "bytes": 12425,
+            "sha256": "95ddb0b76ef70cd4ca6bd93d6c975325eda99308ec82bfa8980a21a039c8924c"
+          }
+        },
+        {
+          "case": 4,
+          "seed": 1246000000004,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_4.json",
+            "bytes": 12439,
+            "sha256": "163b491d04585795b02e474d4610e68169e3006de7c0428595a75a41926e4f46"
+          }
+        },
+        {
+          "case": 5,
+          "seed": 1246000000005,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_5.json",
+            "bytes": 12520,
+            "sha256": "a8d8792bc4256da1315a8613f6fcabbdc9eb05b8720442c228f48cf7f538491e"
+          }
+        },
+        {
+          "case": 6,
+          "seed": 1246000000006,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_6.json",
+            "bytes": 12352,
+            "sha256": "98e1bcf17357943fbf3dd354af761d03c7400c1ec4b7b8ec03582c3e9725438b"
+          }
+        },
+        {
+          "case": 7,
+          "seed": 1246000000007,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_7.json",
+            "bytes": 12399,
+            "sha256": "9710a86a885a0a5d06d6759fedc0983a43d4db29c92b768e30cc343354f668dc"
+          }
+        },
+        {
+          "case": 8,
+          "seed": 1246000000008,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_8.json",
+            "bytes": 12415,
+            "sha256": "cdb5e69561c64147510dc15d6d73e832d0527360de8e0c57c9dc465ff37105fb"
+          }
+        },
+        {
+          "case": 9,
+          "seed": 1246000000009,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_9.json",
+            "bytes": 12421,
+            "sha256": "d6aa543ba307d54c1ab4f2c71aa8f500231c77b04c70582464a697cc2b7d34ff"
+          }
+        },
+        {
+          "case": 10,
+          "seed": 1246000000010,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_10.json",
+            "bytes": 12466,
+            "sha256": "8f71bf91533b1a80f5ca3c2f85373c12f6778a2c6f71420045b73a46240dcbdb"
+          }
+        },
+        {
+          "case": 11,
+          "seed": 1246000000011,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_11.json",
+            "bytes": 12328,
+            "sha256": "2a2758bd87ccb2e9f522569f99e5b1c1c110aea02eb7ee6d36c0bd57da2a7a22"
+          }
+        },
+        {
+          "case": 12,
+          "seed": 1246000000012,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_12.json",
+            "bytes": 12330,
+            "sha256": "641d55234681454094e57c7e838e758eb020d36ccc229d452b08f1435ea2b7ce"
+          }
+        },
+        {
+          "case": 13,
+          "seed": 1246000000013,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_13.json",
+            "bytes": 12455,
+            "sha256": "105cafdd2c18274bc49d60f483df2f344beda34b60de4cd7fb538ae00bfea22a"
+          }
+        },
+        {
+          "case": 14,
+          "seed": 1246000000014,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_14.json",
+            "bytes": 12508,
+            "sha256": "151c7e020a932246049bc4205eb1d78a71be896b72d3001bfad8c3caf4fa6059"
+          }
+        },
+        {
+          "case": 15,
+          "seed": 1246000000015,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_15.json",
+            "bytes": 12372,
+            "sha256": "ae4e56b577116ca58f49c80af73bb2cfe2a7878e83c5a4b11d4a0b4e96cacb18"
+          }
+        },
+        {
+          "case": 16,
+          "seed": 1246000000016,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_16.json",
+            "bytes": 12500,
+            "sha256": "572726826f81e720ca0a0175faad56cb86c9e99d972b90d0f82d7b4a9b049c00"
+          }
+        },
+        {
+          "case": 17,
+          "seed": 1246000000017,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_17.json",
+            "bytes": 12512,
+            "sha256": "6aecb8a47939fa8f5948b3cd1ca1c36e1c8757ef857ccfbb878ce50523396c4f"
+          }
+        },
+        {
+          "case": 18,
+          "seed": 1246000000018,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_18.json",
+            "bytes": 12594,
+            "sha256": "e7540ac327b6f44b366a5623bf7d66ce378286a2ca407105568686e33370360e"
+          }
+        },
+        {
+          "case": 19,
+          "seed": 1246000000019,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_19.json",
+            "bytes": 12519,
+            "sha256": "808f2869126e3a04a6d1967c2b4ab22cc06bca6c76a26b627c544eef2cae21e0"
+          }
+        },
+        {
+          "case": 20,
+          "seed": 1246000000020,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_20.json",
+            "bytes": 12527,
+            "sha256": "fc40916547c7847e01e68d8192e87007c523bc15e82ef9e1a9121a5453e8dd2e"
+          }
+        },
+        {
+          "case": 21,
+          "seed": 1246000000021,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_21.json",
+            "bytes": 12576,
+            "sha256": "c616ac51a75de0fc2b5077062e06051e8db9cf977c7fc28e8c4d36af71a1d802"
+          }
+        },
+        {
+          "case": 22,
+          "seed": 1246000000022,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_22.json",
+            "bytes": 12581,
+            "sha256": "58d7a13e2d53111dda28d71db9891087f392a0a50b27d5d2476d938c80e9c9f8"
+          }
+        },
+        {
+          "case": 23,
+          "seed": 1246000000023,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_23.json",
+            "bytes": 12537,
+            "sha256": "62b3ffcad83eb2d37a91a6fe01db16a1621b7c0e4046711610f561f5b9fb9bff"
+          }
+        },
+        {
+          "case": 24,
+          "seed": 1246000000024,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_24.json",
+            "bytes": 12463,
+            "sha256": "53b56ad6b58508c1f3ed40a7ecfde74364102840ff5ef25f8fce1ade92421a95"
+          }
+        },
+        {
+          "case": 25,
+          "seed": 1246000000025,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_25.json",
+            "bytes": 12529,
+            "sha256": "1f87705892a190010dc9d0bf33766349afff2b6e139a20e209e2db1cdf3f6fcd"
+          }
+        },
+        {
+          "case": 26,
+          "seed": 1246000000026,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_26.json",
+            "bytes": 12593,
+            "sha256": "3f0303dfc800f73def29b307108641aa38148572dc81fcfd06b89f1cf2e5346a"
+          }
+        },
+        {
+          "case": 27,
+          "seed": 1246000000027,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_S3_27.json",
+            "bytes": 12548,
+            "sha256": "1026f24f797f872278359399c78ee66b4e17379b52d04a828219bfa135ca20e8"
+          }
+        }
+      ]
+    },
+    {
+      "law": "D",
+      "roundtrips": 28,
+      "characters": 28756,
+      "faults": [
+        {
+          "case": 0,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 1,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 2,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 3,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        }
+      ],
+      "checks": [
+        {
+          "case": 0,
+          "seed": 1246000010000,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_0.json",
+            "bytes": 12409,
+            "sha256": "baa46fb629c085bf7957e1935b9a5aa5d3ce9c4cb57eaa201f0636f466a4f135"
+          }
+        },
+        {
+          "case": 1,
+          "seed": 1246000010001,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_1.json",
+            "bytes": 12566,
+            "sha256": "e3c08f43e0210bd10abb42e19b1e74e01907d9c93dc523bf08c74339286efb46"
+          }
+        },
+        {
+          "case": 2,
+          "seed": 1246000010002,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_2.json",
+            "bytes": 12428,
+            "sha256": "6f6d2bce600a5cb27704dbc1ff3cbbbe1113bb69f27e8090c1762e6a6295d250"
+          }
+        },
+        {
+          "case": 3,
+          "seed": 1246000010003,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_3.json",
+            "bytes": 12407,
+            "sha256": "fca74839b529cdbdb39ae8a943682e73c020718bf4c56cf567c7511802f3c1a9"
+          }
+        },
+        {
+          "case": 4,
+          "seed": 1246000010004,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_4.json",
+            "bytes": 12468,
+            "sha256": "132d706e058cf3fd5b93a044fbdce029cc5ab0685e8dbb54ad365eb9e0b0a9cd"
+          }
+        },
+        {
+          "case": 5,
+          "seed": 1246000010005,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_5.json",
+            "bytes": 12483,
+            "sha256": "566c5ca289722d51c66b7955385e9afcead22e9f85821d9e018b280eded7e5b1"
+          }
+        },
+        {
+          "case": 6,
+          "seed": 1246000010006,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_6.json",
+            "bytes": 12509,
+            "sha256": "8241db9be8190ebe434dce3960084e9080357bd97edba9e5e461aeca62c53d41"
+          }
+        },
+        {
+          "case": 7,
+          "seed": 1246000010007,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_7.json",
+            "bytes": 12471,
+            "sha256": "78d336ad3766894f1330f6d3cb661498fac7ae0aa1db0e35ede2214fc26bfbe0"
+          }
+        },
+        {
+          "case": 8,
+          "seed": 1246000010008,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_8.json",
+            "bytes": 12391,
+            "sha256": "45745c03bf2d03dddb65eedd1a04e0a935e7a5be563862af0933d11ad38402b7"
+          }
+        },
+        {
+          "case": 9,
+          "seed": 1246000010009,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_9.json",
+            "bytes": 12576,
+            "sha256": "15655a6ed91e0e69dfad581903bed4580d50b1739b6422736bde11386a04cd35"
+          }
+        },
+        {
+          "case": 10,
+          "seed": 1246000010010,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_10.json",
+            "bytes": 12528,
+            "sha256": "7a3c34efb2c18b39605d67b8f33bf3aaed69391612376b4ea310249daa06ccf8"
+          }
+        },
+        {
+          "case": 11,
+          "seed": 1246000010011,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_11.json",
+            "bytes": 12543,
+            "sha256": "ae0ce69e9d022030def30db5cc220ae879487994291ac420b1b83d11045cd3bf"
+          }
+        },
+        {
+          "case": 12,
+          "seed": 1246000010012,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_12.json",
+            "bytes": 12429,
+            "sha256": "7db2447bc4eb38fde9f0b4d8147b23b253c9020c6c98de6a2bcb9cd86a81c6f8"
+          }
+        },
+        {
+          "case": 13,
+          "seed": 1246000010013,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_13.json",
+            "bytes": 12306,
+            "sha256": "df041146a77915a4b85541d12737d816aed286e3cd8bfa1725b5c6e6d1f79c9c"
+          }
+        },
+        {
+          "case": 14,
+          "seed": 1246000010014,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_14.json",
+            "bytes": 12616,
+            "sha256": "8fe1ac16a7049cfdaba80123401ef9aa5c78c1bb7b79af071eeac7ffb8afa773"
+          }
+        },
+        {
+          "case": 15,
+          "seed": 1246000010015,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_15.json",
+            "bytes": 12551,
+            "sha256": "ac2d948e29dde00351ba9b51e5247f0b7298a9cc613d4a1399f64321b1b3fe2d"
+          }
+        },
+        {
+          "case": 16,
+          "seed": 1246000010016,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_16.json",
+            "bytes": 12585,
+            "sha256": "e1d755800c94fe62d48d0e9b788717260c59ec3834926bceafe10e9fe8b03892"
+          }
+        },
+        {
+          "case": 17,
+          "seed": 1246000010017,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_17.json",
+            "bytes": 12605,
+            "sha256": "968a7f2db485d8f8d4c655acea7f33de9eec00c9cb5e6ea3904b08d3cfbb1c4f"
+          }
+        },
+        {
+          "case": 18,
+          "seed": 1246000010018,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_18.json",
+            "bytes": 12548,
+            "sha256": "c3985299e9f4044a27d78b442ea5abea82b6bbdda2f04345fc6619d22132c7ac"
+          }
+        },
+        {
+          "case": 19,
+          "seed": 1246000010019,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_19.json",
+            "bytes": 12500,
+            "sha256": "da9c380cf2aaa0af1e42d3d7223f64ccd12b8990c43016bd41b42e9f88ede111"
+          }
+        },
+        {
+          "case": 20,
+          "seed": 1246000010020,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_20.json",
+            "bytes": 12546,
+            "sha256": "f9f6e778c1be1dfc8e850d06735535f908798ae440869260475f5e3da33cb7cb"
+          }
+        },
+        {
+          "case": 21,
+          "seed": 1246000010021,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_21.json",
+            "bytes": 12544,
+            "sha256": "703a65cb80308a919c8e853c83ba1dcfa1cf3b0bd535fd7fa74d95200c0a5c5b"
+          }
+        },
+        {
+          "case": 22,
+          "seed": 1246000010022,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_22.json",
+            "bytes": 12522,
+            "sha256": "d3ba863f65b3730bdd5ca3c886464e3cded29ccce0e9cf8843c106b2b0b4cbf4"
+          }
+        },
+        {
+          "case": 23,
+          "seed": 1246000010023,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_23.json",
+            "bytes": 12539,
+            "sha256": "7cf3211d99e7b7e4f66bcf21a3ea0fad1300a4d4842b0134647fe28a65268fa9"
+          }
+        },
+        {
+          "case": 24,
+          "seed": 1246000010024,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_24.json",
+            "bytes": 12536,
+            "sha256": "9296a4e2b25f4d3c06e890c94c2970138d177ce124711f33b9209c95f8ec7c1c"
+          }
+        },
+        {
+          "case": 25,
+          "seed": 1246000010025,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_25.json",
+            "bytes": 12563,
+            "sha256": "3631bb32b80571aab088f90d8b7b1721d2e37a8cee67f85e2051f74fc1e7e1c9"
+          }
+        },
+        {
+          "case": 26,
+          "seed": 1246000010026,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_26.json",
+            "bytes": 12584,
+            "sha256": "6bd952c4815a0812c9b138c7fef7d2f6888a5bfc43b14ac42595194e65dce306"
+          }
+        },
+        {
+          "case": 27,
+          "seed": 1246000010027,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_D_27.json",
+            "bytes": 12624,
+            "sha256": "254244c38288090137d851ceb4a49eed4f2342235e7ece5956bad277402a4942"
+          }
+        }
+      ]
+    },
+    {
+      "law": "U",
+      "roundtrips": 28,
+      "characters": 28756,
+      "faults": [
+        {
+          "case": 0,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 1,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 2,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        },
+        {
+          "case": 3,
+          "rejected": true,
+          "fault": "illegal first reader glyph"
+        }
+      ],
+      "checks": [
+        {
+          "case": 0,
+          "seed": 1246000020000,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_0.json",
+            "bytes": 12543,
+            "sha256": "b8d9c92e0b7e8bea8df3d8b10a5993cc01ce4c2f8a611f72f7f9b947c9473397"
+          }
+        },
+        {
+          "case": 1,
+          "seed": 1246000020001,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_1.json",
+            "bytes": 12589,
+            "sha256": "802caf3ead0ac5185347bcb16d264b0d981cf77ff20e5465521a2236a7ae5b46"
+          }
+        },
+        {
+          "case": 2,
+          "seed": 1246000020002,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_2.json",
+            "bytes": 12595,
+            "sha256": "e8c695673a1df1e7c4a28dc2beb3f2af8a8b3879e01b5ae0456f82a67fe1bbc4"
+          }
+        },
+        {
+          "case": 3,
+          "seed": 1246000020003,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_3.json",
+            "bytes": 12528,
+            "sha256": "8e79cebde353996265b932e92c16d295c478387b34469b2f5126efcbdc75ba1e"
+          }
+        },
+        {
+          "case": 4,
+          "seed": 1246000020004,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_4.json",
+            "bytes": 12467,
+            "sha256": "863cf438a228472d96689aa6bca3d6e5ff91dfd68643fa5923703513a59b1462"
+          }
+        },
+        {
+          "case": 5,
+          "seed": 1246000020005,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_5.json",
+            "bytes": 12490,
+            "sha256": "28d28be727ea2d027e88a23964ec1504cd97a4808b49fb3f3ce7d3d1bdb4780e"
+          }
+        },
+        {
+          "case": 6,
+          "seed": 1246000020006,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_6.json",
+            "bytes": 12436,
+            "sha256": "b76a826bb4dab15964273137b4fe9ed4992cca89b8ae4f9e11c54f301c06790c"
+          }
+        },
+        {
+          "case": 7,
+          "seed": 1246000020007,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_7.json",
+            "bytes": 12499,
+            "sha256": "6e48b39920f49f0eb9f7944615a1ce39e046e2d66f208b45036803855ea9b120"
+          }
+        },
+        {
+          "case": 8,
+          "seed": 1246000020008,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_8.json",
+            "bytes": 12445,
+            "sha256": "325e5b7ca6b00ff990dacc1326a8b9966d7d9c364c8cc90ed5348c2f2c8350ff"
+          }
+        },
+        {
+          "case": 9,
+          "seed": 1246000020009,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_9.json",
+            "bytes": 12542,
+            "sha256": "6261c58adf76bc6f56de13da2f2a1dcd977c399fa4b2f1c912aa8a28c635e305"
+          }
+        },
+        {
+          "case": 10,
+          "seed": 1246000020010,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_10.json",
+            "bytes": 12544,
+            "sha256": "88c12e8cdd74d5fcbed2adb530f56900da6af8f799e3c6ce189f83120b4e6133"
+          }
+        },
+        {
+          "case": 11,
+          "seed": 1246000020011,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_11.json",
+            "bytes": 12490,
+            "sha256": "43297d3e6f8d47b6538fb4f1e1ebcd1581be84130be4e8b142d4a326e6d81d6b"
+          }
+        },
+        {
+          "case": 12,
+          "seed": 1246000020012,
+          "source": "PG:75132",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_12.json",
+            "bytes": 12588,
+            "sha256": "5f282d3448140cb8da3846b1bae5ff9e721811c855209b6d188963546708832c"
+          }
+        },
+        {
+          "case": 13,
+          "seed": 1246000020013,
+          "source": "PG:75137",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_13.json",
+            "bytes": 12498,
+            "sha256": "6edc97f9dff1177c9016693dbfe405dbbcfb71d29176ef2a5ed3d929e5263073"
+          }
+        },
+        {
+          "case": 14,
+          "seed": 1246000020014,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_14.json",
+            "bytes": 12484,
+            "sha256": "65217b43dfe07d9b176b3bfcc2975549e46fc617f7cdc642c1a81755641abfa7"
+          }
+        },
+        {
+          "case": 15,
+          "seed": 1246000020015,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_15.json",
+            "bytes": 12517,
+            "sha256": "9a0064c2968a2b65dd21d1e82ab953870881609868cdfcbdc04b1b7bdb610980"
+          }
+        },
+        {
+          "case": 16,
+          "seed": 1246000020016,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_16.json",
+            "bytes": 12504,
+            "sha256": "3449ea9da273a0f225c38f2d680cda1fa199f96fae81a43fe761fb58653b88bb"
+          }
+        },
+        {
+          "case": 17,
+          "seed": 1246000020017,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_17.json",
+            "bytes": 12600,
+            "sha256": "fdb7553d39daa99cf404aa0e13edfe8aa4a4ee41cff5945be062b40f3473a4df"
+          }
+        },
+        {
+          "case": 18,
+          "seed": 1246000020018,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_18.json",
+            "bytes": 12576,
+            "sha256": "04014e17e821d4dc9506996bc97976d1e5b1eba390b82f9721d8e8dc4645a985"
+          }
+        },
+        {
+          "case": 19,
+          "seed": 1246000020019,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_19.json",
+            "bytes": 12664,
+            "sha256": "4aee56dea4df914a1fe12fd2fb02aeb974b0bd5ce88ed88237d140983c7134c1"
+          }
+        },
+        {
+          "case": 20,
+          "seed": 1246000020020,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_20.json",
+            "bytes": 12558,
+            "sha256": "1f5d67e35ba3165f69aea37c21ad856ad243eed7913496100178d7b6014a8e22"
+          }
+        },
+        {
+          "case": 21,
+          "seed": 1246000020021,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_21.json",
+            "bytes": 12450,
+            "sha256": "57b471412f1c9de187e6e99fa69493ed716c750bfa3302955913df647092477e"
+          }
+        },
+        {
+          "case": 22,
+          "seed": 1246000020022,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_22.json",
+            "bytes": 12672,
+            "sha256": "3eb76b7b3ebebba717a100b37823cbed66051c2d98bc8d4a786d5e2f94e30da7"
+          }
+        },
+        {
+          "case": 23,
+          "seed": 1246000020023,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_23.json",
+            "bytes": 12629,
+            "sha256": "2f024695d30bf1609ad53ba5c76fe04545ca8849868e0e1d1b75c6f50077bc5d"
+          }
+        },
+        {
+          "case": 24,
+          "seed": 1246000020024,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_24.json",
+            "bytes": 12525,
+            "sha256": "ceb4b081e7e54beeb5b6cc9f7efcf5f4424d0a7e22fd12388040d8a0cf998ffc"
+          }
+        },
+        {
+          "case": 25,
+          "seed": 1246000020025,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_25.json",
+            "bytes": 12563,
+            "sha256": "0ab69d495e574357aaa4345bd1010d7a3de177ed858a1b570369fea0b8f19540"
+          }
+        },
+        {
+          "case": 26,
+          "seed": 1246000020026,
+          "source": "WS:Puukkojunkkarit",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_26.json",
+            "bytes": 12633,
+            "sha256": "de9f4da1ab9c409fd00940b89de516a36891eb9b2aa872bb24dcbb5399ed92b9"
+          }
+        },
+        {
+          "case": 27,
+          "seed": 1246000020027,
+          "source": "WS:Murtavia voimia",
+          "exact_roundtrip": true,
+          "independent1242_agreement": true,
+          "packet": {
+            "path": "generated/xt1246/evaluator/known_U_27.json",
+            "bytes": 12543,
+            "sha256": "86f1ae659428532f4c46bce9fd5159bb907d84fda78186fb3c32ff6005e5df36"
+          }
+        }
+      ]
+    }
+  ],
+  "admissible": [
+    "S3",
+    "D",
+    "U"
+  ],
+  "known_key_credit": 0
+}
