@@ -1,0 +1,117 @@
+{
+  "all_replay_passed": true,
+  "clock": {
+    "charged_awake_seconds": 876.5841,
+    "free_bytes": 16875520000,
+    "stage": "closeout_checkpoint",
+    "utc": "2026-11-10T21:12:43.584100+00:00"
+  },
+  "eye_decoder": false,
+  "eye_key_fit": false,
+  "long_job": false,
+  "mismatches": [],
+  "readable_eye_text": false,
+  "research_complete": true,
+  "stages_complete": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "statistics_frozen": true,
+  "summary": {
+    "all18_planted_parents_detected": {
+      "control": 0,
+      "narrow": 20
+    },
+    "all_six_scalar_spreads_cover_eye": [
+      {
+        "language": "fi",
+        "law": "L1249",
+        "model": "P"
+      },
+      {
+        "language": "fi",
+        "law": "W4",
+        "model": "P"
+      }
+    ],
+    "capped_optimizations": 0,
+    "checks": 10,
+    "control_plants": 80,
+    "control_response_statistics": [
+      "primary"
+    ],
+    "dev_manifest": {
+      "bytes": 2064,
+      "path": "results/eyegeom_1279_20261110/DEV_MANIFEST.json",
+      "sha256": "19fd06b532038e4033415ea671c0165414f9a46d87daa54c9855ad4cec1877e7"
+    },
+    "dev_plants": 4,
+    "distinct_packets": 332,
+    "edit_minimum_counts": {
+      "C0nd": {
+        "0": 0,
+        "1": 0,
+        "2": 80
+      },
+      "L1249": {
+        "0": 2,
+        "1": 33,
+        "2": 45
+      },
+      "W4": {
+        "0": 3,
+        "1": 24,
+        "2": 53
+      },
+      "W8": {
+        "0": 1,
+        "1": 11,
+        "2": 68
+      }
+    },
+    "eye_inside_narrow_arm_spreads": {
+      "adjacent": 10,
+      "edit_minimum": 12,
+      "planted_found": 5,
+      "primary": 8,
+      "spurious_extra": 12,
+      "windows_total": 10
+    },
+    "free_classes": {
+      "S3": 651,
+      "U_separate": 540
+    },
+    "generator": {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    "independent_physical_characters": 343018,
+    "main_plants": 320,
+    "mismatches": [],
+    "narrow_arms": 12,
+    "narrow_plants": 240,
+    "no_double_roundtrips": 334,
+    "overlap_scope": "Two supplied-key smoke cases recur in main; all320 main packets are distinct, with no held-out smoke-control or recovery-gate claim. Protocol and statistics frozen before both smoke checks and main.",
+    "smoke_main_overlap": [
+      {
+        "check_case": 1,
+        "main_index": 1,
+        "main_language": "fi",
+        "main_law": "W4",
+        "main_model": "P"
+      },
+      {
+        "check_case": 3,
+        "main_index": 3,
+        "main_language": "fi",
+        "main_law": "C0nd",
+        "main_model": "P"
+      }
+    ],
+    "total_known_key_roundtrips": 334
+  }
+}

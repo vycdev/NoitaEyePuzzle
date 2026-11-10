@@ -1,0 +1,145 @@
+{
+  "all_passed": true,
+  "counts": {
+    "S3": {
+      "background_extra_rank": 17,
+      "background_rank": 126,
+      "copy_rank": 250,
+      "free_hidden_letter_classes": 651,
+      "named_letters_known": 0,
+      "nonsingleton_classes": 153,
+      "opening_classes": 918,
+      "opening_rank": 109,
+      "positions_in_nonsingleton_classes": 529,
+      "total_positions": 1027
+    },
+    "U": {
+      "background_extra_rank": 32,
+      "background_rank": 141,
+      "copy_rank": 346,
+      "free_hidden_letter_classes": 540,
+      "named_letters_known": 0,
+      "nonsingleton_classes": 170,
+      "opening_classes": 918,
+      "opening_rank": 109,
+      "positions_in_nonsingleton_classes": 657,
+      "total_positions": 1027
+    }
+  },
+  "tiny_checks": [
+    {
+      "dsu": 4,
+      "edges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "expected": 4,
+      "flood_fill": 4,
+      "lengths": [
+        3,
+        3
+      ]
+    },
+    {
+      "dsu": 4,
+      "edges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "expected": 4,
+      "flood_fill": 4,
+      "lengths": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "dsu": 3,
+      "edges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "expected": 3,
+      "flood_fill": 3,
+      "lengths": [
+        3,
+        3
+      ]
+    }
+  ]
+}

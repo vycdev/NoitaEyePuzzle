@@ -1,0 +1,104 @@
+{
+  "alias_check": {
+    "bytes": 1028,
+    "path": "results/eyegeom_1279_20261110/ALIAS_CHECK.json",
+    "sha256": "ab70b6621d9f2a575b54a047ba44b86b6fb66f638402e9020e3f7c2315b471fd"
+  },
+  "code_pins": [
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/eg1279_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 6821,
+      "path": "scripts/eg1279_model.py",
+      "sha256": "ad2fb760067de52a37de7dbecb920fc6bc02823dbf49d896013629cda9efae92"
+    },
+    {
+      "bytes": 6707,
+      "path": "scripts/eg1279_oracle.cpp",
+      "sha256": "d53f05d9bf97c57f68481a81a8df3588b000625d916b216f718948c4dc90e6c8"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 8579,
+      "path": "scripts/eg1279_run.py",
+      "sha256": "148cba6e616410957d01063292f88ff765e94f3bc6ff0968d5a91fa997d601be"
+    },
+    {
+      "bytes": 4934,
+      "path": "scripts/eg1279_setup.py",
+      "sha256": "0a17a5adabf1220c9eaeacf05eafedf98ee2ab20f65410ee9589fabcf9523326"
+    },
+    {
+      "bytes": 5551,
+      "path": "scripts/eg1279_sources.py",
+      "sha256": "269d1cc793d04c26cadf1fcbe06bd20f134b99dc5c96c6a49d074ffb26b64230"
+    }
+  ],
+  "counts_per_arm": 20,
+  "dev": "4L1249/T:2EN2FI, solver only ciphertext/computable openings/detected windows; no planted branch, seeds, answers or known letters. Answers ignored, hash committed.",
+  "eye_values": {
+    "adjacent": 59,
+    "edit_minimum": 2,
+    "planted_found": 18,
+    "primary": 12,
+    "spurious_extra": 0,
+    "windows_total": 18
+  },
+  "frozen_before_plants": true,
+  "geometry": {
+    "bytes": 252692,
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "laws": [
+    "L1249",
+    "W4",
+    "W8",
+    "C0nd"
+  ],
+  "mismatch_rule": "For a scalar, Eye must lie strictly outside EACH of12 narrow-law arm 90% spreads (3laws x2languages x2models). Additionally at least one narrow arm must have a disjoint90% spread from its matched C0nd language/model arm. This conservative response criterion is frozen. No family rejection; source/key-prior constraint only. Any capped edit arm prevents an edit-minimum mismatch declaration.",
+  "models": [
+    "P",
+    "T"
+  ],
+  "no_selection": "No plant rejection, source resampling, key tuning, detector threshold changes or Eye decoder/key fit. All729 key no-double conditioning inherited from1262.",
+  "recovery_gate": "Not a recovery campaign; no actual-input decoder authorized. Future gate must separately freeze fresh books,seeds,solver,budget,nulls,98%+equivalence rule before plants.",
+  "seeds": "Main source=1279000000000 + I(FI)*100000000 + I(T)*10000000 + index; identical text across laws, key adds (law_index+1)*10^13; book_index=index%2. Check=1279100000000+case; dev=1279200000000+case. Fresh gate seeds must be outside all these ranges.",
+  "source_projection": "1274 P or q3/4 tree then simultaneous full-copy component projection, then two distinct-letter edits. This changes prose within planted structure and the fixed E1/W1 background. Singleton outside cells retain fresh prose.",
+  "sources": {
+    "bytes": 4945,
+    "path": "results/eyegeom_1279_20261110/SOURCES.json",
+    "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+  },
+  "spread": "Linear empirical quantiles (type7), p=.05,.5,.95 on20 plants; endpoints included. Descriptive finite spreads, no calibrated family p-value.",
+  "statistics": {
+    "adjacent": "1277 count distinct(clock,glyph) shared between adjacent cross-body columns; Eye59.",
+    "edit_minimum": "Exact1267 necessary chart closure, on the18 nominal S3 windows and fixed background; minimum physical cells releasing incident window ties. Known planted2-cell upper witness. enumerate_cap1; 20s solve cap, capped bounds retained, no imputation.",
+    "primary": "1274 five opening-node representatives, H16 incl fork; Eye12/80.",
+    "windows": "Exact frozen core751 discover(): maximal bijective windows length>=24, repeat richness>=3, literal fraction<=1/4, observed opening cuts. A planted parent is found if a same-body-pair/same-offset hit overlaps it in>=24 cells. One hit may cover several overlapping parents. Spurious extra = detected hits matching no parent; total also reported."
+  },
+  "template_q": 0.75,
+  "total_main_plants": 320,
+  "version": "eg1279-v1"
+}

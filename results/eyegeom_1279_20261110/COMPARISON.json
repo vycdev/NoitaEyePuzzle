@@ -1,0 +1,172 @@
+{
+  "decisions": {
+    "adjacent": {
+      "all_arms_complete": true,
+      "eye": 59,
+      "law_response_arms": [],
+      "mismatch": false,
+      "outside_every_narrow_spread": false
+    },
+    "edit_minimum": {
+      "all_arms_complete": true,
+      "eye": 2,
+      "law_response_arms": [],
+      "mismatch": false,
+      "outside_every_narrow_spread": false
+    },
+    "planted_found": {
+      "all_arms_complete": true,
+      "eye": 18,
+      "law_response_arms": [],
+      "mismatch": false,
+      "outside_every_narrow_spread": false
+    },
+    "primary": {
+      "all_arms_complete": true,
+      "eye": 12,
+      "law_response_arms": [
+        {
+          "control": [
+            0.0,
+            1.0,
+            3.0
+          ],
+          "language": "en",
+          "law": "L1249",
+          "model": "T",
+          "narrow": [
+            10.9,
+            14.5,
+            18.400000000000006
+          ]
+        },
+        {
+          "control": [
+            0.0,
+            1.0,
+            3.0
+          ],
+          "language": "en",
+          "law": "W4",
+          "model": "T",
+          "narrow": [
+            9.0,
+            16.0,
+            20.0
+          ]
+        },
+        {
+          "control": [
+            0.0,
+            1.0,
+            3.0
+          ],
+          "language": "en",
+          "law": "W8",
+          "model": "T",
+          "narrow": [
+            6.95,
+            11.0,
+            14.150000000000002
+          ]
+        },
+        {
+          "control": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "language": "fi",
+          "law": "L1249",
+          "model": "P",
+          "narrow": [
+            5.800000000000001,
+            8.0,
+            12.0
+          ]
+        },
+        {
+          "control": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "language": "fi",
+          "law": "W4",
+          "model": "P",
+          "narrow": [
+            5.95,
+            8.0,
+            12.0
+          ]
+        },
+        {
+          "control": [
+            0.0,
+            1.0,
+            2.0500000000000007
+          ],
+          "language": "fi",
+          "law": "L1249",
+          "model": "T",
+          "narrow": [
+            8.95,
+            15.5,
+            19.05
+          ]
+        },
+        {
+          "control": [
+            0.0,
+            1.0,
+            2.0500000000000007
+          ],
+          "language": "fi",
+          "law": "W4",
+          "model": "T",
+          "narrow": [
+            10.0,
+            16.5,
+            21.05
+          ]
+        },
+        {
+          "control": [
+            0.0,
+            1.0,
+            2.0500000000000007
+          ],
+          "language": "fi",
+          "law": "W8",
+          "model": "T",
+          "narrow": [
+            5.0,
+            10.0,
+            17.0
+          ]
+        }
+      ],
+      "mismatch": false,
+      "outside_every_narrow_spread": false
+    },
+    "spurious_extra": {
+      "all_arms_complete": true,
+      "eye": 0,
+      "law_response_arms": [],
+      "mismatch": false,
+      "outside_every_narrow_spread": false
+    },
+    "windows_total": {
+      "all_arms_complete": true,
+      "eye": 18,
+      "law_response_arms": [],
+      "mismatch": false,
+      "outside_every_narrow_spread": false
+    }
+  },
+  "known_key_replays": 320,
+  "main_plants": 320,
+  "mismatches": [],
+  "no_doubles": 320,
+  "rule": "For a scalar, Eye must lie strictly outside EACH of12 narrow-law arm 90% spreads (3laws x2languages x2models). Additionally at least one narrow arm must have a disjoint90% spread from its matched C0nd language/model arm. This conservative response criterion is frozen. No family rejection; source/key-prior constraint only. Any capped edit arm prevents an edit-minimum mismatch declaration."
+}
