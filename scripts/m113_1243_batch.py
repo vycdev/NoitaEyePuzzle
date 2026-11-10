@@ -8,7 +8,7 @@ def batch(d,cases,label,serialize,limit=0,cap=None,keep_deaths=False):
     try:
         while ready or active:
             while ready and len(active)<2 and dt.datetime.now(dt.timezone.utc)<STOP:
-                r=ready.pop(0);clock('before:'+r['tag']);disk('before:'+r['tag']);r['out']=r['op'].open('w');r['err']=r['lp'].open('w');cmd=[str(G/'tail_decoder'),str(r['ip'])]+([str(r['dp'])]if keep_deaths else[]);r['child']=subprocess.Popen(cmd,stdout=r['out'],stderr=r['err'],env=os.environ.copy());r['start']=time.monotonic();r['reason']='COMPLETE';active.append(r);event('CHILDREN1243',dict(action='launch',label=r['tag'],pid=r['child'].pid,threads=1))
+                r=ready.pop(0);clock('before:'+r['tag']);disk('before:'+r['tag']);r['out']=r['op'].open('w');r['err']=r['lp'].open('w');cmd=[str(G/d.get('binary','tail_decoder')),str(r['ip'])]+([str(r['dp'])]if keep_deaths else[]);r['child']=subprocess.Popen(cmd,stdout=r['out'],stderr=r['err'],env=os.environ.copy());r['start']=time.monotonic();r['reason']='COMPLETE';active.append(r);event('CHILDREN1243',dict(action='launch',label=r['tag'],pid=r['child'].pid,threads=1))
             for r in active.copy():
                 p=r['child']
                 if p.poll()is None and(time.monotonic()-r['start']>cap or dt.datetime.now(dt.timezone.utc)>=STOP):r['reason']='CAPPED';p.terminate()

@@ -4,7 +4,10 @@ from m113_1243_batch import batch
 import m113_1243_readability as rb
 import gzip, struct
 import numpy as np
-defs(ROOT/'scripts/m113_1243_engine.py',{'serialize','grade_one'},globals())
+defs(ROOT/'scripts/m113_1243_engine.py',{'grade_one'},globals())
+def serialize(path,d,ct,first=None,count=None,limit=0):
+    offsets=list(itertools.accumulate([0]+L));pr=sorted(offsets[b]+t for b,t in protected());hp=sorted(offsets[b]+t for b,t in hash_cells());cells=data_cells(d['recipe'])
+    path.write_text(' '.join(map(str,[d['recipe'],d['first']if first is None else first,d['count']if count is None else count,limit,len(pr),len(cells),len(hp)]))+'\n'+' '.join(map(str,sum(ct,[])))+'\n'+' '.join(map(str,pr))+'\n'+' '.join(map(str,hp))+'\n'+'\n'.join(f'{b} {t}'for b,t in cells)+'\n')
 defs(ROOT/'scripts/m113_1243_campaign.py',{'save_case','fresh_case','getct','grade_cases'},globals())
 from m113_1243_admission import faulty
 def tag(j):return 'TAIL'+str(j)
@@ -18,22 +21,22 @@ def engine_controls():
     setup();clock('tail_engine_controls');disk('tail_engine_controls');rb.prepare();rows=[]
     parent=designs()[0]
     for j in range(6):
-        d=design(j,parent,6);case=fresh_case(d,'tail_engine_control'+str(j),1243100000000+j);ct=getct(case);r=run_cases(d,'TAIL_ENGINE_CONTROL'+str(j),[case])[0]['receipt'];assert r['status']=='COMPLETE';native=read(ROOT/r['output']['path'])['legal'];expected=[]
+        d=design(j,parent,6);case=fresh_case(d,'tail_core_engine_control'+str(j),1243100000100+j);ct=getct(case);r=run_cases(d,'TAIL_CORE_ENGINE_CONTROL'+str(j),[case])[0]['receipt'];assert r['status']=='COMPLETE';native=read(ROOT/r['output']['path'])['legal'];expected=[]
         for key in range(64):
             q=decode(d['recipe'],key,ct)
             if q['status']=='LEGAL':expected.append(dict(key=key,plaintext=q['plaintext']))
         assert native==expected and native
         for q in native:assert encode(d['recipe'],q['key'],q['plaintext'],ct)==ct
         rows.append(dict(variant=j,recipe=d['recipe'],receipt=r,complete_keys=64))
-    dump('TAIL_ENGINE_CONTROLS1243',dict(utc=utc(),rows=rows,complete_key_trials=384,status='PASS',engine=pin(R/'TAIL_ENGINE1243.json')));checkpoint('six tail causal forms pass independent scalar complete censuses')
+    dump('TAIL_ENGINE_CONTROLS1243_CORE',dict(utc=utc(),rows=rows,complete_key_trials=384,status='PASS',engine=pin(R/'TAIL_ENGINE1243_CORE.json')));checkpoint('six canonical-field tail forms pass independent scalar complete censuses')
 def parent_design():
     rows=read(R/'EYE_CONTRAST1243.json')['rows'];cost={r['name']:r['seconds']for r in read(R/'COST1243.json')['rows']};best=min(rows,key=lambda r:(not r['EYE_CONTRAST'],r['Eye']!='SURVIVES',-(r['parents_die']+r['shuffles_die']),cost[r['name']],r['index']));return next(d for d in designs()if d['name']==best['name']),best
 def freeze(j):
-    setup();pushed('TAIL_ENGINE_CONTROLS1243');clock(tag(j)+'_precheck');disk(tag(j)+'_precheck');remaining=(STOP-dt.datetime.now(dt.timezone.utc)).total_seconds();assert remaining>180,'LESS_THAN_MINIMUM_FRESH_ROUND_BUDGET';parent,closest=parent_design();probe=design(j,parent,18)
+    setup();pushed('TAIL_ENGINE_CONTROLS1243_CORE');clock(tag(j)+'_precheck');disk(tag(j)+'_precheck');remaining=(STOP-dt.datetime.now(dt.timezone.utc)).total_seconds();assert remaining>180,'LESS_THAN_MINIMUM_FRESH_ROUND_BUDGET';parent,closest=parent_design();probe=design(j,parent,18)
     for path in ['notes/MARATHON107_20261108.md']+['notes/MARATHON'+str(i)+'_20261109.md'for i in range(108,112)]+['notes/MARATHON112_20261110.md']:
         assert probe['persona'].lower()not in(ROOT/path).read_text().lower()
     target=min(60,max(1,(remaining-180)/22))
-    dump(tag(j)+'_BENCH_FREEZE1243',dict(utc=utc(),design=probe,source='First saved development admission packet for parent; replace only its first payload glyph with three public base-reader positions10,40,75. These are synthetic resource probes, not new plants or recovery credit.',probe_count=1<<18,target_seconds=target,final_bits_rule='min(27,max(16,floor(log2(target_seconds/maxmeasuredseconds_per_key))))',first_reader_alltext_alias_proof='Mixed-radix unranking is injective in the complete ordered27reader; public field and legal source ranks supplied. No alias class is omitted.',source_code=[pin(ROOT/'scripts'/p)for p in('m113_1243_tail.py','m113_1243_tail_models.py','m113_1243_tail_native.cpp','m113_1243_batch.py')],before_new_plants=True));checkpoint(tag(j)+' resource-probe and adaptive range rule before new plants')
+    dump(tag(j)+'_BENCH_FREEZE1243',dict(utc=utc(),design=probe,source='First saved development admission packet for parent; replace only its first payload glyph with three public base-reader positions10,40,75. These are synthetic resource probes, not new plants or recovery credit.',probe_count=1<<18,target_seconds=target,final_bits_rule='min(27,max(16,floor(log2(target_seconds/maxmeasuredseconds_per_key))))',first_reader_alltext_alias_proof='Mixed-radix unranking is injective in the complete ordered27reader; public field and legal source ranks supplied. No alias class is omitted.',source_code=[pin(ROOT/'scripts'/p)for p in('m113_1243_tail.py','m113_1243_tail_models.py','m113_1243_tail_core_native.cpp','m113_1243_batch.py')],before_new_plants=True));checkpoint(tag(j)+' resource-probe and adaptive range rule before new plants')
     old=read(G/'answers'/('admission_'+parent['name']+'.json'))[0]['ct'];h,order=base_order(old,probe['recipe']);b,t=data_cells(probe['recipe'])[0];pcs=[]
     for i,n in enumerate((10,40,75)):
         ct=[r.copy()for r in old];ct[b][t]=order[n];pcs.append(('probe'+str(i),ct))
