@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-10T07:53:00.070232+00:00",
+  "engines": [
+    {
+      "engine": "chrono",
+      "source": {
+        "path": "scripts/xt1246_chrono.cpp",
+        "bytes": 10791,
+        "sha256": "fc13b5ac6cf4b1ca26f6851e8f39e88b313457eaec31e0b493522136d89ee7c8"
+      },
+      "binary": {
+        "path": "generated/xt1246/chrono",
+        "bytes": 93208,
+        "sha256": "fd2860ec5a3f856e4d446e80dd9563f008fef88109cca35c192dae465aa81d53"
+      }
+    },
+    {
+      "engine": "amortized",
+      "source": {
+        "path": "scripts/xt1246_amortized.cpp",
+        "bytes": 14075,
+        "sha256": "4736b995265bf58309ac4d4bee083a08b7627b6ecc47bbd716fc3d33b6b39c1c"
+      },
+      "binary": {
+        "path": "generated/xt1246/amortized",
+        "bytes": 77480,
+        "sha256": "d9bbc58ad425ff006838b38c2fa762f88666089a0e37ce94355cf159ce958f05"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "path": "generated/xt1246/chrono_lm.json",
+      "bytes": 428555,
+      "sha256": "8003e3d82a24d4a926f46d725205ecfcacc28d250f529a002340b83439a238a1"
+    },
+    {
+      "path": "generated/xt1246/amortized_lm.bin",
+      "bytes": 4415040,
+      "sha256": "7c469721a50dd767a6b9b678804460ed2af33e144c3b9b3cb8818627486c1d3b"
+    }
+  ],
+  "language": "Fixed0.5EN/0.5FIconditional mixture. No source language label supplied to either decoder. Only4development books train tables.",
+  "instrumentation": "Chrono records deepest consistent state only; original chronology/branch/constraints and selection unchanged. Amortized is byte-identical aj1241_tailfast_solver.cpp.",
+  "amortized_variant": 1
+}
