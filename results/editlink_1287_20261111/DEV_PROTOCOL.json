@@ -1,0 +1,33 @@
+{
+  "before_dev_plants": true,
+  "d_grid": [
+    4,
+    8,
+    12,
+    16
+  ],
+  "laws": [
+    "L1249",
+    "W8",
+    "C0nd"
+  ],
+  "m_grid": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "minagree": 2,
+  "minside": 6,
+  "null": "One opening-preserving frequency/no-double legal-swap shuffle for every plant; wrong-offset pool is same plant excluding zero and all nominal S3 offsets. At most ONE spurious link in EVERY negative packet, not merely a mean. C0nd true edited-copy links are not labelled spurious.",
+  "recall": "Original1279 single-hit>=24-cell overlap baseline; augmented counts union baseline hits and >=24 distinct nominal cells in linked segments, excluding gaps.",
+  "score": "Composite log LR: each side is uniform permutation-copy pattern vs N-state no-double iid Markov chance; add Bernoulli agreement LR on common domain cards, alternative p=1-d/83 vs chance1/83. It is a model score, never an analytic p-value. Empirical packet nulls calibrate selection.",
+  "source_seeds": "1287100000000 + I(FI)*100000 + index0..9, same text across laws; original1279 law-index key offset retained, W16 appended",
+  "sources": {
+    "bytes": 3463,
+    "path": "results/editlink_1287_20261111/SOURCES_DEV.json",
+    "sha256": "c224fd3cd9d1c8f0c9c6396a4f9cc2378b943c6d8a5a5b383388749672e8b3ea"
+  },
+  "stages_0_2_synthetic_only": true,
+  "threshold_rule": "For each d,m and gap arm choose smallest threshold>=12 strictly greater than the largest SECOND spurious-link score in any dev C0nd/shuffle/wrong-offset packet. Then maximize total L1249 recovered-parent count; tie: fewer negative links, smaller d, larger m, larger threshold."
+}
