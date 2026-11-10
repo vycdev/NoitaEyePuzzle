@@ -24,6 +24,8 @@ def finish():
     validread=sum(r.get('readable_valid_output',False) for r in nulls)
     accepts=sum(r.get('EN_readability_v3',{}).get('accepted_v3',False) for r in nulls)
     lm=read(R/'LM.json')['models'];elapsed=clock('report_clock')
+    primary_path=str(R.relative_to(ROOT));variant='v2_' if R.name=='v2' else ''
+    restart_note='Primary results are the source-disjoint **v2** restart. A late audit found three original training works in concurrent1282 plants; v1 is retained as diagnostic only, its known50% calls interrupted. Replacement training works were reserved and the same decoder/LM mathematics refrozen before fresh seeds. SOURCE_RESTART.json preserves the correction.' if variant else ''
     table='|Case (p=29)|Known letters|Correct /1027|Names /29|Legal /≥98%|Seconds|\n|---|---:|---:|---:|---|---:|\n'
     for r in plants:
         label=r['tag'].replace('p29_','').replace('_known','/').replace('knownfresh29_','fresh ')
@@ -34,6 +36,8 @@ def finish():
     note=f'''# TCLADDER — step1283, lane1
 
 {answer} {fresh_status} {recovery_status} No Eye input was read, hashed or fitted; **zero owner-gate or p83 credit**. Larger decks are untested by the failed ciphertext-only entry rule, not excluded.
+
+{restart_note}
 
 {table}
 Counts include supplied letters. Uncertified rows are **invalid projections**, not recovered text. Success requires≥1007/1027 correct and independent exact all-nine-message re-encryption under a legal key, certifying every residual difference as ciphertext-equivalent. Seconds are inclusive call/certificate-release times; native selection times remain in receipts.
@@ -54,7 +58,7 @@ Start **{START.isoformat()}**, pin `aeb471ade2932f11dfe26310195ba98d62f34aba`; r
 |---|---|---|---|---|---|
 |2026-11-10|1283|Key annealing/LM + prefix smoother|L1249 **p=29**, A27, names unknown|{rung_status}|1200s inclusive;2 workers|
 
-**p83 tracked number unchanged:** p83 untested; no full-size known-letter reduction. Receipts: results/tcladder_1283_20261110/; BULK_MANIFEST.json has regeneration/hashes. Audit: `python -B scripts/tq1283_replay.py` after bulk restoration.
+**p83 tracked number unchanged:** p83 untested; no full-size known-letter reduction. Primary receipts: {primary_path}/; BULK_MANIFEST.json has regeneration/hashes. Audit: `python -B scripts/tq1283_{variant}replay.py` after bulk restoration.
 
 NEXT: {nexttask}
 '''
@@ -68,7 +72,9 @@ NEXT: {nexttask}
             marker=f'<!-- FOLDED1283 {rec["path"]} {rec["sha256"]} -->'
             if marker not in ledger:ledger+='\n\n'+marker+'\n'+body.rstrip()+'\n'
             p.unlink();folds.append(rec)
-    dump('LEDGER_FOLD',dict(rows=folds,only_relative_note_links_adjusted=True))
+    priorfold=read(R/'LEDGER_FOLD.json')['rows'] if (R/'LEDGER_FOLD.json').exists() else []
+    merged=priorfold+[f for f in folds if f['path'] not in {p['path'] for p in priorfold}]
+    dump('LEDGER_FOLD',dict(rows=merged,only_relative_note_links_adjusted=True))
     p29=[r for r in base if r['p']==29]
     desc='; '.join(f'{r["tag"]} {r.get("characters_correct","unavailable")}/1027 chars,{r.get("names_correct","unavailable")}/{r["p"]} names,{r["status"]}' for r in plants)
     daily=f'''<!-- BEGIN_DAILY_STEP1283 -->
@@ -94,7 +100,7 @@ The next task is to build a prefix search that keeps exact card constraints whil
 |---|---|---|---|---|---|
 |2026-11-10|1283|Physical key annealing + four-gram LM; optional prefix soft proposal|L1249 **p=29**, A27, names unknown|{rung_status}|1200s inclusive/case;2 workers; p83 not tested|
 
-The p83 tracked number is unchanged. Bigger decks and fresh four-case ciphertext-only testing fail the entry rule; this is not an exclusion or a readable-null calibration pass.
+The p83 tracked number is unchanged. Bigger decks and fresh four-case ciphertext-only testing fail the entry rule; this is not an exclusion or a readable-null calibration pass. {restart_note} Primary receipts: `{primary_path}/`.
 
 NEXT: {nexttask}
 <!-- END_TCLADDER1283 -->\n'''
@@ -104,6 +110,8 @@ NEXT: {nexttask}
     (ROOT/'README.md').write_text(f'''# Noita Eye Messages
 
 **No readable Eye text appeared.** TCLADDER ciphertext-only p29:0/2;50% supplied prefixes:{k50}/2;75%:{k75}/2. {fresh_status} {recovery_status} Larger decks were not eligible; the83-card tracked number is unchanged.
+
+Primary results use the source-disjoint v2 restart; the initial source-overlap runs remain diagnostic only.
 
 [Report](notes/TCLADDER_20261110.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
@@ -151,10 +159,13 @@ NEXT: Build a constraint-guided hidden-letter prefix beam at29 cards, with exact
             affine['title']='Selected repaired copy branches are non-affine; subset power remains unresolved'
     write(path,data)
     # Inventory only this task-owned ignored tree, after its answer seals.
-    bulk=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
-    dump('BULK_MANIFEST',dict(files=bulk,total_bytes=sum(p['bytes'] for p in bulk),dependencies='Python3.12,numpy,scipy;clang++ C++17; public HTTPS sources; no new install',regenerate=['python -B scripts/tq1283_sources.py # live reservation may choose different books; use SOURCES pinned captures for exact restoration','python -B scripts/tq1283_model.py','TMPDIR="$PWD/generated/tq1283/tmp" CLANG_MODULE_CACHE_PATH="$PWD/generated/tq1283/cache/clang" clang++ -O3 -std=c++17 -fno-fast-math scripts/tq1283_search.cpp -o generated/tq1283/search','python -B scripts/tq1283_readability.py','python -B scripts/tq1283_checks.py','python -B scripts/tq1283_run.py freeze # historical execution uses its recorded start and commits; do not overwrite old receipts','python -B scripts/tq1283_run.py','python -B scripts/tq1283_replay.py'],seeds='PROTOCOL stage1/stage2/stage3 and INPUTS.jsonl; known-letter rungs reuse the same sealed dev ciphertexts',time_limit='Historical start is fixed. Reproduction requires a separate checkout/new owned task start, preserving these receipts. Timed heuristic outputs may vary; original seals remain immutable.'))
+    bulkroot=G.parent if variant else G
+    bulk=[pin(p) for p in sorted(bulkroot.rglob('*')) if p.is_file()]
+    dump('BULK_MANIFEST',dict(files=bulk,total_bytes=sum(p['bytes'] for p in bulk),dependencies='Python3.12,numpy,scipy;clang++ C++17; public HTTPS sources; no new install',restore_primary=['python -B scripts/tq1283_restore.py # public bodies plus exact inputs/answers; verifies captured SHA256s',f'python -B scripts/tq1283_{variant}model.py # deterministic frozen LM tables',f'python -B scripts/tq1283_{variant}replay.py # requires original fitted outputs from the ignored bulk inventory'],regenerate=[f'python -B scripts/tq1283_{variant}sources.py # live reservation may choose different books; exact restoration uses the helper above',f'python -B scripts/tq1283_{variant}model.py',f'TMPDIR="{G}/tmp" CLANG_MODULE_CACHE_PATH="{G}/cache/clang" clang++ -O3 -std=c++17 -fno-fast-math scripts/tq1283_search.cpp -o {G}/search','python -B scripts/tq1283_readability.py',f'python -B scripts/tq1283_{variant}checks.py',f'python -B scripts/tq1283_{variant}run.py freeze # historical start fixed; do not overwrite old receipts',f'python -B scripts/tq1283_{variant}run.py',f'python -B scripts/tq1283_{variant}known_fresh.py',f'python -B scripts/tq1283_{variant}replay.py'],seeds='Primary PROTOCOL stage1/stage2/stage3 and INPUTS.jsonl; known-letter rungs reuse dev ciphertexts; original source-overlap diagnostics retained separately.',time_limit='Historical start is fixed. Fresh-fit reproduction requires a separate checkout/new owned task start, preserving these receipts. Timed heuristic outputs may vary; original seals remain immutable. Public body changes fail the restoration hash check explicitly.'))
     clock('stage4_report_and_ledger_after',pending_folded=len(folds))
     for cmd in ([PY,'scripts/build_research_map.py'],['node','tests/test_research_map.cjs']):subprocess.run(cmd,check=True)
     stages['stage4']='COMPLETE; note/ledger/map checks; artifact budget checked at final staging';dump('STAGES',stages)
     dump('CLOSE',dict(utc=utc(),charged_awake_seconds=clock('close'),children_reaped=True,AGENTS_unchanged=subprocess.check_output(['git','diff','aeb471ade2932f11dfe26310195ba98d62f34aba','--','AGENTS.md'],text=True)=='',practice_recovery_successes=len(knownpassed),largest_p_ciphertext_only=largest,owner_gate_credit=0,next=nexttask))
+    if variant:
+        write(R.parent/'PRIMARY.json',dict(primary=str(R.relative_to(ROOT)),summary=pin(R/'SUMMARY.json'),protocol=pin(R/'PROTOCOL.json'),source_correction=pin(R.parent/'SOURCE_RESTART.json'),legacy='Original root receipts are source-overlap diagnostics only; primary measurements and fresh checks are v2.',owner_gate_credit=0))
 if __name__=='__main__':finish()

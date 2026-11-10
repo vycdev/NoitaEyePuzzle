@@ -34,6 +34,8 @@ def run(live=True):
     protocol=read(R/'PROTOCOL.json')
     for row in protocol['pins']:assert pin(ROOT/row['path'])==row
     assert pin(R/'LM.json')==protocol['LM'];assert pin(R/'SOURCES.json')==protocol['sources']
+    for model in read(R/'LM.json')['models']:
+        for field in ('tables','native_table'):assert pin(ROOT/model[field]['path'])==model[field]
     sourcebooks=read(R/'SOURCES.json')['books']
     for b in sourcebooks:assert pin(ROOT/b['body']['path'])==b['body']
     for line in (R/'INPUTS.jsonl').read_text().splitlines():
