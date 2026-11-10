@@ -6,7 +6,7 @@ def readable_markdown(text):
     def hold(m):
         protected.append(m.group());token='\ue000'+chr(0xe100+len(protected)-1)+'\ue001'
         return ' '+token+' 'if re.fullmatch(r'(?=[0-9a-f]*[0-9])[0-9a-f]{8,}',m.group())else token
-    text=re.sub(r'`[^`]*`|\]\([^\n)]*\)|[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.+\-]+|(?=[0-9a-f]*[0-9])[0-9a-f]{8,}',hold,text)
+    text=re.sub(r'`[^`]*`|\]\([^\n)]*\)|[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.+\-]+|\b[0-9a-f]{32,}\b|[0-9][0-9a-f]{7,}',hold,text)
     for old,new in {
         'eighteenS3':'eighteen S3', 'actualS3':'actual S3',
         'originalS3':'original S3', 'copy-freeR':'copy-free R',
@@ -30,6 +30,9 @@ def readable_markdown(text):
     text=re.sub(r';(?=[A-Za-z])','; ',text)
     for i,p in enumerate(protected):text=text.replace('\ue000'+chr(0xe100+i)+'\ue001',p)
     text=text.replace('A27 v 3','A27 v3').replace('remains(','remains (')
+    text=re.sub(r' {2,}',' ',text)
+    text=re.sub(r' +([.,;:])',r'\1',text)
+    text=re.sub(r':(?=[0-9]+ [A-Za-z])',': ',text)
     return text
 def get(n,root=R,default=None):
     p=root/(n+'.json');return read(p)if p.exists()else default
