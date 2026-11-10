@@ -10,6 +10,9 @@ def main():
   actual=pin(ROOT/p['path']);assert actual['sha256']==p['sha256'] and actual['bytes']==p['bytes'];pres.append(dict(path=p['path'],unchanged=True))
  for p in read(R/'FREEZE_old1249.json')['solver']:assert pin(ROOT/p['path'])==p
  for p in read(R/'FREEZE_new1249.json')['solver']:assert pin(ROOT/p['path'])==p
+ for name in ('worker','campaign','orchestration'):
+  p=read(R/'FREEZE_new1249.json')[name];assert pin(ROOT/p['path'])==p
+ assert pin(ROOT/'scripts/tw1249_common.py')==read(R/'RUNTIME1249.json')['common']
  audits=[]
  for sp in sorted(R.glob('SEAL_*.json')):
   s=read(sp)
@@ -26,10 +29,15 @@ def main():
  # Rebuild the exact deterministic synthetic input/answer packets, without opening answers.
  replay=[]
  for cp in sorted(R.glob('INPUTS_*.json')):
-  c=read(cp);made=[]
+  c=read(cp);made=[];packets=[]
   for case in c['cases']:
    if case['type']!='plant':continue
-   p,a=model.plant(case['language'],case['seed'],kind='S3');hidden=set(read(R/'PROTOCOL1249.json')['unknown_order'][:c['k']]);p.update(crib=a['plaintext'],fixed_q=a['q'],fixed_actions={str(j):row for j,row in enumerate(a['T']) if j not in hidden},cap=c['cap'],fold_words=True,engine='matrix');assert p==read(ROOT/case['input']['path']);assert sha((json.dumps(a,indent=2,sort_keys=True,ensure_ascii=False)+'\n').encode())==case['answer']['sha256'];made.append(case['tag'])
+   p,a=model.plant(case['language'],case['seed'],kind='S3');hidden=set(read(R/'PROTOCOL1249.json')['unknown_order'][:c['k']])
+   if c['phase']=='Tpilot':p.update(crib=a['plaintext'],fixed_actions={'0':a['T'][0]},cap=c['cap'])
+   else:p.update(crib=a['plaintext'],fixed_q=a['q'],fixed_actions={str(j):row for j,row in enumerate(a['T']) if j not in hidden},cap=c['cap'],fold_words=True,engine='matrix')
+   assert p==read(ROOT/case['input']['path']);assert sha((json.dumps(a,indent=2,sort_keys=True,ensure_ascii=False)+'\n').encode())==case['answer']['sha256'];made.append(case['tag']);packets.append(p)
+  for j,case in enumerate(x for x in c['cases'] if x['type']=='null'):
+   cert=read(ROOT/case['certificate']['path']);p,got=model.matched_null(packets[(0,2)[j]],cert['seed']);assert got==cert and p==read(ROOT/case['input']['path']);made.append(case['tag'])
   replay.append(dict(name=c['name'],replayed=made))
  dump('REPRODUCTION1249',dict(utc=utc(),cohorts=replay,command=PY+' -B scripts/tw1249_finish.py',sources=pin(R/'SOURCES1249.json')))
  # Finish all lane-one pending ledger rows, including rows arriving after setup.
@@ -39,12 +47,13 @@ def main():
  dump('LEDGER_FOLD_FINAL1249',dict(utc=utc(),paths=fold))
  table='|Solver|k* (tested full cohorts)|Pilot successes by k|Full cohort: plants; readable nulls|\n|---|---:|---|---|\n'
  for d in (old,new):
-  pilot=', '.join(f'{k}: {v}/2' for k,v in sorted(d['pilot_grades'].items(),key=lambda z:int(z[0])));full='; '.join(f"k{x['k']}: {x['owner']}/4; {x['null_readable']}/2" for x in d['full']) or 'none: k1 pilot failed';table+=f"|{d['engine']}|{d['kstar']}|{pilot}|{full}|\n"
+  pilot=', '.join(f'{k}: {v}/2' for k,v in sorted(d['pilot_grades'].items(),key=lambda z:int(z[0])));full='; '.join(f"k{x['k']}: {x['owner']}/4; {x['null_readable']}/2" for x in d['full']) or 'none: k1 pilot failed';table+=f"|{d['engine']}|{d['kstar'] or 'none established'}|{pilot}|{full}|\n"
  at='|Unknown letter|Uses|Root pinned rows (lower bound)|Rows queried on planted paths|One-move equivalent completions|Longest repeat gap|\n|---|---:|---:|---:|---:|---:|\n'
  for x in read(R/'PROTOCOL1249.json')['unknown_order'][:an['level']]:
   rr=[r for r in an['rows'] if r['letter_index']==x];at+=f"|{'space' if x==26 else chr(97+x)}|{rng([r['occurrences'] for r in rr])}|{rng([r['entailed_numeric_rows_lower_bound'] for r in rr])}|{rng([r['planted_route_queried_rows'] for r in rr])}|{rng([r['conditionally_equivalent_move_count'] for r in rr])}|{rng([r['repeat_gap_max'] for r in rr])}|\n"
  booktext='; '.join(str(b['book'])+' (*'+b['title']+'*)' for b in read(R/'SOURCES1249.json')['books'])
- summary=f"The older solver established a {old['kstar']}-unknown-move component result, and the new solver established a {new['kstar']}-unknown-move component result.\nThe tests supplied the entire practice text and the card names, so these results do not reduce the amount of text needed for the full puzzle.\nThe diagnosis distinguishes moves that are ambiguous because they are unused from moves whose interactions make the search expensive.\nEvery accepted practice key reproduces all nine messages exactly, and all comparison outputs were sealed before grading.\nNo readable Eye text appeared because no real Eye message was read or fitted."
+ new_result=f"a {new['kstar']}-unknown-move component result" if new['kstar'] else 'no powered tested level'
+ summary=f"The older solver established a {old['kstar']}-unknown-move component result, and the new solver established {new_result}.\nThe tests supplied the entire practice text and the card names, so these results do not reduce the amount of text needed for the full puzzle.\nThe diagnosis distinguishes moves that are ambiguous because they are unused from moves whose interactions make the search expensive.\nEvery accepted practice key reproduces all nine messages exactly, and all comparison outputs were sealed before grading.\nNo readable Eye text appeared because no real Eye message was read or fitted."
  ledger=re.sub(r'<!-- BEGIN_DAILY_STEP1249 -->.*?<!-- END_DAILY_STEP1249 -->','<!-- BEGIN_DAILY_STEP1249 -->\n## Daily summary — November 10, 2026, step 1249\n\n'+summary+'\n<!-- END_DAILY_STEP1249 -->',ledger,flags=re.S)
  rows='\n\n<!-- BEGIN_TCWALL1249 -->\n### TCWALL — step1249\n\n|Tier1 idea|Test|Result and scope|\n|---|---|---|\n'
  rows+=f"|Known-move wall in folded1245|Fresh bilingual nested k=1,2,4,8,16 pilots; full4+2cohorts at frontier and next level.|UNCLEAR for family exclusion; k*={old['kstar']} among completed full cohorts. [Report](TCWALL_20261110.md).|\n"
@@ -53,10 +62,10 @@ def main():
  rows+=f"|2026-11-10|1249|folded1245 / array deck|TC/K0 component, {old['kstar']} / {new['kstar']} unknown moves; names supplied|Whole text supplied (98–136/body;1,027total); full-family minimum remains unestablished|300s pilot;600s full call,2workers|\n<!-- END_TCWALL1249 -->\n"
  if '<!-- BEGIN_TCWALL1249 -->' not in ledger:ledger+=rows
  (ROOT/'notes/IDEAS.md').write_text(ledger)
- timing=rng([r['setup_replay_seconds'] for r in an['setup_replay']]);activated=rng([r['activated_observations'] for r in an['coupling']]);elapsed=clock('report',True)
+ timing='–'.join(f'{v:.2f}' for v in [min(r['setup_replay_seconds'] for r in an['setup_replay']),max(r['setup_replay_seconds'] for r in an['setup_replay'])]);activated=rng([r['activated_observations'] for r in an['coupling']]);elapsed=clock('report',True)
  note=f"""# TCWALL — step1249, lane1
 
-**k*={old['kstar']} for folded1245; k*={new['kstar']} for the new persistent-array deck solver**, among completed fresh four-plant/two-null cohorts. A zero means no powered tested cohort, not failure with no missing moves. The full-family known-letter minimum does not move: these are whole-text, card-names-supplied component tests. No Eye input was read, hashed or fitted; no gate or readable Eye text.
+**k*={old['kstar']} for folded 1245; k*={new['kstar'] or 'not established'} for the new persistent-array deck solver**, among completed fresh four-plant/two-null cohorts. The receipts use zero as a sentinel for no powered cohort. The full-family known-letter minimum does not move: these tests supply whole text and card names. No Eye input was read, hashed or fitted; no gate or readable Eye text.
 
 {table}
 Start **2026-11-10T11:11:15Z**; checkpoint {utc()}; charged elapsed {elapsed:.1f}s of14,400. The nonsleeping Mac's UTC elapsed is conservatively charged. Each solver child is timed, foreground-owned and reaped; at most two single-thread solver workers. Call budgets include imports, construction and replay, with15s reserved for output. Research reserves15minutes for closeout. No detached job, external post, other-process intervention, settings change, installation, private fixture or historical answer access.
@@ -72,9 +81,9 @@ Fresh exact-ID development works: {booktext}. Finnish sources pass Finnish-versu
 The first failing tested level is **k={an['level']}**. Ranges below span its completed plants, including pilots. Root pinned rows are sound entailed lower bounds, not a complete joint identifiability proof. Queried rows and equivalent completion counts condition on all other planted moves and their paths; an unused or unqueried move can vary legally without changing ciphertext. Thus missing original moves do not automatically mean recovery failure.
 
 {at}
-Setup-only replays take {timing}s; they estimate, rather than instrument, the original construction/search split. The old search activated {activated} of1,027observations. Per-case mixed-letter runs, repeat gaps and dominant adjacent pairs are in ANATOMY1249; this small selected cohort supplies descriptive anatomy, not a statistical causal relation or universal bound. The design target is to connect mixed-letter stretches using all observations at once.
+Setup-only replays take {timing} seconds, under 1% of the full search budget; this estimates the original construction/search split. The old search activated {activated} of 1,027 observations. Failures span mixed-unknown runs of 8–15 characters, and no pair is mutually always adjacent. All six cases fail, so this cohort cannot establish a correlation with repeat gaps or isolate a causal pair. The unused z move has 5,606,956 legal equivalent choices; that ambiguity is allowed. The design target is to connect mixed-letter stretches using all observations at once.
 
-NOVELTY1249 was committed/pushed before new solver code. The new solver represents each chronological deck by a persistent SMT array in rotating coordinates. Each move is two exact array swaps (or identity), and every observation is a Select constraint from the outset. Z3's array/arithmetic theory learns conflicts and backjumps globally. The legal endpoint factorization is reused; the persistent whole-deck array theory is new relative to the prior observed-word circuits, marginal row-domain propagation, complete-action recursion and matrix-word SAT. The novelty note records these overlaps. It is a different representation, not a new cipher family or language method. Controls: {controls.get('reduced_cases',0)} complete reduced exhaustive sets, {controls.get('roundtrips',0)} fresh known-key round trips and {controls.get('faults',0)} deliberate rejected faults; {controls['status']}. See CONTROLS1249 and selected-output audits.
+NOVELTY1249 was pushed before new solver code. The new solver represents chronological decks by persistent SMT arrays in rotating coordinates. Each move is two exact array swaps (or identity), with every emission asserted before search. Array operations follow [Z3's documented Store/Select semantics](https://microsoft.github.io/z3guide/docs/theories/Arrays/). Its array/arithmetic theory learns conflicts and backjumps globally. The legal endpoint factorization is reused; the new representation replaces the prior observed-word circuits, marginal row domains, complete-action recursion and matrix-word SAT. This is repository-relative novelty. Controls: {controls.get('reduced_cases',0)} complete reduced exhaustive sets, five action censuses, {controls.get('roundtrips',0)} fresh known-key round trips and {controls.get('faults',0)} rejected faults; {controls['status']}. They establish semantics, not recovery power.
 
 Tracked row: **2026-11-10 |1249| folded1245 / array-deck |TC/K0, {old['kstar']} / {new['kstar']} unknown moves| whole text supplied|300s pilots,600s full calls**. A powered all26unknown-move K result is required before the conditional T pilot. That prerequisite is not met unless a separate26grade says otherwise; no gate/Eye route exists in this step. Capped search remains UNKNOWN for family exclusion.
 
