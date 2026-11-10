@@ -23,6 +23,11 @@ def audit():
   elif p.endswith('.jsonl'):
    for line in b.decode().splitlines():visit(json.loads(line))
   else:visit(b.decode())
+ # Step1272 is still unpublished in this clone. Read only its exact metadata
+ # paths in lane3; never import its runtime or write anything in that clone.
+ for name in ('RESERVATIONS.json','SOURCES.json'):
+  p=Path('/Users/vycdev/code/NoitaEyePuzzle-lane3/results/postdiv_1272_20261110')/name
+  b=p.read_bytes();visit(json.loads(b));files.append(dict(path='lane3:results/postdiv_1272_20261110/'+name,sha256=sha(b)))
  return dict(revision=rev,numeric=sorted(nums),titles=sorted(titles),strings=sorted(strings),files=files)
 def fetch(u,name):
  p=G/'books'/name
@@ -62,6 +67,6 @@ def main():
  for lang in ('EN','FI'):
   for i,b in enumerate(v for v in books if v['language']==lang):b['role']='pilot'if i<2 else'cohort'
  dump('SOURCES1273',dict(utc=utc(),books=books,attempts=attempts))
- dump('RESERVATIONS1273',dict(utc=utc(),before_any_plant=True,books=books,audit_revision=a['revision'],metadata=a['files'],through_step=1272,scope='Exact IDs, normalized whole titles, retained provider aliases; no unlinked translation/anthology independence claim.'))
+ dump('RESERVATIONS1273',dict(utc=utc(),before_fresh_recovery_plant=True,stage0_random_algebra_checks_already_run=True,books=books,audit_revision=a['revision'],metadata=a['files'],through_step=1272,scope='Exact IDs, normalized whole titles, retained provider aliases; no unlinked translation/anthology independence claim.'))
  clock('reservations_complete')
 if __name__=='__main__':main()
