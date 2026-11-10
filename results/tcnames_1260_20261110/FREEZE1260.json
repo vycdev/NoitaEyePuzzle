@@ -1,0 +1,66 @@
+{
+  "before_stage2_plants": true,
+  "call_seconds": 600,
+  "code": [
+    {
+      "bytes": 5323,
+      "path": "scripts/nm1260_common.py",
+      "sha256": "f060a6ebf8b84951f06c21e24ae86b8dc17073d327a4c4dafe218f5c4fdaa1a8"
+    },
+    {
+      "bytes": 1723,
+      "path": "scripts/nm1260_puzzle.py",
+      "sha256": "e5146ba188f8ea457cf203868c4f0b6335d64743aa659caa5e7aa92222310a44"
+    },
+    {
+      "bytes": 338,
+      "path": "scripts/nm1260_inherited.py",
+      "sha256": "49966884250b1dfac84fc591c6bcf608e09378a51bbc1808283a587041147862"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nm1260_soft.py",
+      "sha256": "59627e336ef4ac48b8f6fa0e9fa8443902eff214a5f881723efda4be5a5c7893"
+    },
+    {
+      "bytes": 7291,
+      "path": "scripts/nm1260_convert.py",
+      "sha256": "e7aa97fec6bae80aacc340a868dec82c09c85683af4254f54d7cb91de7936ee5"
+    },
+    {
+      "bytes": 2460,
+      "path": "scripts/nm1260_solver.py",
+      "sha256": "46061c3761ce14b537139e3166cb61a87558eb4d84dc5a06e5a283ccf05c0610"
+    },
+    {
+      "bytes": 4752,
+      "path": "scripts/nm1260_partial.py",
+      "sha256": "c8e988d5223434cd7522b7f82b10520f71fba619c94fdc52fcb9dec22088c149"
+    },
+    {
+      "bytes": 10982,
+      "path": "scripts/nm1260_campaign.py",
+      "sha256": "d95d9aa0d00efb9dddb0f6f3d84f0211ae6a6e5245b87e1e73856a38444f33fc"
+    }
+  ],
+  "converter": "Pinned1256 legal round/64move beam;16low-margin edge-exclusion naming alternatives;<=128movedrows+83names retractable1245assumptions, lowest confidence core release; exact legal all-nine-body replay only",
+  "grading": "All83glyphs, marginaltop1 and Hungarian naming; moved rows use identical planted-path masks for plants/shuffles; positionbins0,1:10,10:30,30:60,60:100,100:end",
+  "law": "Pinned1249 TC/K0, emit, cyclic advance, identity/3cycle/two swaps; T0=id; unchanged reader exclusions and unknown order",
+  "names": "83x83 Sinkhorn reset name table; identity-unknown weighted bootstrap exp(-4m/83), exact known-prefix anchors, 3 deterministic restarts, alternating name/move projected updates, Hungarian name conversion",
+  "no_eye": true,
+  "procedural_not_OS_blinding": true,
+  "seeds": {
+    "L100": 1260000008000,
+    "cohort": 1260000007000,
+    "pilot16": 1260000006000,
+    "pilot26": 1260000005001,
+    "pilot8": 1260000004000,
+    "shuffle": 1260000004500
+  },
+  "soft_iterations": 480,
+  "soft_seconds": 240,
+  "success": "Both plants certify, each plant naming marginal top1>=90%, each control naming marginal top1<=its own bootstrap; stop first0/2. k26failure with k8pass allows one k16bisection. k26pass ->4plants2matched1249nulls,>=3/4plants and no legal null keys required. Only then L100 if time.",
+  "synthetic_only": true,
+  "threads": 1,
+  "utc": "2026-11-10T16:03:29.939850+00:00"
+}
