@@ -1,6 +1,9 @@
 """Input-only reproduction, frozen-byte checks and compact ignored-bulk manifest."""
 from sb1250_model import *
 import sb1250_model as model
+def manifest():
+ files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and'/cache/'not in str(p)]
+ dump('BULK_MANIFEST1250',dict(utc=utc(),files=files,total_bytes=sum(x['bytes']for x in files),excluded='Task-local cache contents only; retained native consensus input files in tmp are included.',regeneration='Restore the pinned public source bodies/raw hashes. Named venv Python -B scripts/sb1250_audit.py reproduces all208 synthetic input/control hashes without puzzle solver calls. Current packets use the exact-support generator; legacy packets use the AST keygen atda07c3ae4. Full numerical regeneration additionally uses the frozen consensus.cpp binary and the recorded campaign/child budgets, preserving existing seals and using only fresh authorized seeds for new research.',dependencies='Python3.12,ortools,clang++; no package installed in this task.'))
 def main():
  clock('final_input_audit');assert(R/'EXACT_LADDER1250.json').exists();current=model.keygen
  b=subprocess.check_output(['git','show','da07c3ae4:scripts/sb1250_model.py'],text=True);nodes=[x for x in ast.parse(b).body if isinstance(x,ast.FunctionDef)and x.name=='keygen'];ns=dict(random=random);exec(compile(ast.Module(body=nodes,type_ignores=[]),'preserved_permissive_keygen','exec'),ns);legacy=ns['keygen'];checks=[]
@@ -27,7 +30,8 @@ def main():
   if Path(r['path']).name in('sb1250_common.py','sb1250_campaign.py','sb1250_exactcampaign.py','sb1250_solver.py','sb1250_model.py','sb1250_consensus.cpp','consensus'):
    assert pin(ROOT/r['path'])==r;frozen.append(r['path'])
  dump('INPUT_REPRODUCTION1250',dict(utc=utc(),checks=checks,total=len(checks),historical_pins=pins,frozen_numerical_files=frozen,A27_unchanged=True,no_solver_calls=True,scope='Task-owned synthetic input and engineering control hashes only; legacy generator is extracted by AST from its preserved commit. No Eye/private/concurrent scientific input read.'))
- files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and'/cache/'not in str(p)and'/tmp/'not in str(p)]
- dump('BULK_MANIFEST1250',dict(utc=utc(),files=files,total_bytes=sum(x['bytes']for x in files),excluded='Task-local temporary/cache contents only; no scientific input/output excluded.',regeneration='Named venv Python -B: sb1250_stage0.py -> sourcefix.py -> budget.py -> probes.py -> compile consensus.cpp -> controls.py -> exactgen.py -> exactcampaign.py freeze/run -> diagnose.py -> audit.py. Preserve source bodies and raw SHA256s; use only fresh authorized seeds for new solver calls. Original permissive packets use the AST keygen atda07c3ae4; current packets use uniform exact-support derangements.',dependencies='Python3.12,ortools,clang++; no package installed in this task.'))
+ manifest()
  clock('final_input_audit_complete')
-if __name__=='__main__':main()
+if __name__=='__main__':
+ if len(sys.argv)>1 and sys.argv[1]=='manifest':manifest()
+ else:main()
