@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "ORACLE_EN": {
+      "call": {
+        "input": {
+          "bytes": 55568,
+          "path": "generated/th1284/inputs/oracle_EN.json",
+          "sha256": "09affb6a14d03cafaa95ebbe40b84931458a5e348f06f398d0767db84bd9dc49"
+        },
+        "log": {
+          "bytes": 4,
+          "path": "generated/th1284/outputs/oracle_EN.log",
+          "sha256": "79c249c41246912b018ddd2ca39cff4a39b62545990b2eea828cff67ab5aa043"
+        },
+        "outer_reason": null,
+        "output": {
+          "bytes": 889850,
+          "path": "generated/th1284/outputs/oracle_EN.json",
+          "sha256": "26a6fa925419dfb0c3c33f8005e051814e1bb36fc35eda52fa1b5a4e7c42e699"
+        },
+        "returncode": 0,
+        "seconds": 276.5814002499683,
+        "status": "SAT",
+        "tag": "oracle_EN"
+      },
+      "passed": true,
+      "reason": "EXACT_RESET_NAME_COMPLETION",
+      "status": "SAT"
+    },
+    "ORACLE_FI": {
+      "call": {
+        "input": {
+          "bytes": 55638,
+          "path": "generated/th1284/inputs/oracle_FI.json",
+          "sha256": "17260164187b582cfa596051233d0b12f739b66933db5188739396978f077744"
+        },
+        "log": {
+          "bytes": 7,
+          "path": "generated/th1284/outputs/oracle_FI.log",
+          "sha256": "9493eda169fd93141077f06c946c1472ad3e22f5e9c2341743f5b0e9943e3ea7"
+        },
+        "outer_reason": null,
+        "output": {
+          "bytes": 826097,
+          "path": "generated/th1284/outputs/oracle_FI.json",
+          "sha256": "281d5dbd5931a6e761ebbb9873adaf3a7a28cd07f1e80b634f17b4cbd87e3ea5"
+        },
+        "returncode": 0,
+        "seconds": 587.4409675409552,
+        "status": "CAPPED",
+        "tag": "oracle_FI"
+      },
+      "passed": false,
+      "reason": "LAYER_SLICE_LIMIT",
+      "status": "CAPPED"
+    }
+  },
+  "roundtrips": 5,
+  "status": "FAIL"
+}

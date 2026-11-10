@@ -1,0 +1,55 @@
+{
+  "calibration_measured": false,
+  "dev_certified": 0,
+  "dev_tested": 0,
+  "fresh_certified": 0,
+  "fresh_tested": 0,
+  "mandatory_stop": "Task Stage0: If the oracle or wrong-name control fails, stop and report. FI oracle capped; no later experiment is eligible.",
+  "max_workers": 2,
+  "minimum_child_launch_free_bytes": 16506880000,
+  "no_new_readable_unknown_text": true,
+  "nulls_tested": 0,
+  "oracle_certified": 1,
+  "oracle_rows": [
+    {
+      "certified": true,
+      "exact_characters": 1027,
+      "moved_correct": 91,
+      "moved_rows": 91,
+      "names_correct": 83,
+      "oracle_layers": {
+        "attempted_depth": 1,
+        "completed_depth": 0,
+        "latest_prefix_names_correct": null,
+        "retractions": 0
+      },
+      "rungs": [],
+      "seconds": 276.5814002499683,
+      "status": "SAT",
+      "tag": "oracle_EN"
+    },
+    {
+      "certified": false,
+      "oracle_layers": {
+        "attempted_depth": 20,
+        "completed_depth": 12,
+        "latest_prefix_names_correct": 63,
+        "retractions": 15
+      },
+      "rungs": [],
+      "seconds": 587.4409675409552,
+      "status": "CAPPED",
+      "tag": "oracle_FI"
+    }
+  ],
+  "oracle_tested": 2,
+  "precision_m20_m40_m62_m83": null,
+  "recovery_gate_credit": 0,
+  "roundtrip_characters": 5135,
+  "roundtrips": 5,
+  "soft_names_released": null,
+  "tracked_row": "TCHYBRID1284 / 1249 narrow k26 / names unknown, all1027 practice characters known / dev0/0, fresh0/0 / 1500s hybrid planned, untested",
+  "utc": "2026-11-10T22:05:32.162364+00:00",
+  "verdict": "STAGE0_PREREQUISITE_FAILED_HYBRID_UNTESTED",
+  "wrong_name_controls_tested": 0
+}
