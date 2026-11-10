@@ -3,7 +3,7 @@ from wd1259_puzzle import *
 import numpy as np
 
 def main():
- clock('closeout_begin',True);controls=read(R/'CONTROLS1259.json')if(R/'CONTROLS1259.json').exists()else{};stop=read(R/'STOP1259.json')if(R/'STOP1259.json').exists()else None;final=read(R/'FINAL1259.json')if(R/'FINAL1259.json').exists()else{};ladder=read(R/'LADDER1259.json')if(R/'LADDER1259.json').exists()else{'rows':[]};anatomy=[]
+ clock('closeout_begin',True);controls=read(R/'CONTROLS1259.json')if(R/'CONTROLS1259.json').exists()else{};stop=read(R/'STOP1259.json')if(R/'STOP1259.json').exists()else None;stop=stop if stop and stop['status']=='CORRECTNESS_FAILURE' else None;final=read(R/'FINAL1259.json')if(R/'FINAL1259.json').exists()else{};ladder=read(R/'LADDER1259.json')if(R/'LADDER1259.json').exists()else{'rows':[]};anatomy=[]
  for gp in sorted(R.glob('GRADE_width*.json')):
   grade=read(gp)
   for row in grade['rows']:
