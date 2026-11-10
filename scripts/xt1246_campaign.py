@@ -5,7 +5,7 @@ def a27(z):
  # Reuse precisely the previously authenticated scalar rule as pure code.
  # No old module executes; all caches/training copies belong to this task.
  if not hasattr(a27,'fn'):
-  tree=ast.parse((ROOT/'scripts/cr1242_run.py').read_text());nodes=[n for n in tree.body if isinstance(n,ast.FunctionDef)and n.name=='a27'];ns=dict(_A27=None,GEN=G,ROOT=ROOT,collections=collections,math=math,hashlib=hashlib,Path=Path,read=lambda p,purpose:Path(p).read_bytes());exec(compile(ast.Module(body=nodes,type_ignores=[]),'authenticated_A27_scalar','exec'),ns);a27.fn=ns['a27']
+  tree=ast.parse((ROOT/'scripts/cr1242_run.py').read_text());nodes=[n for n in tree.body if isinstance(n,ast.FunctionDef)and n.name=='a27'];ns=dict(_A27=None,GEN=G,ROOT=ROOT,ABC=ABC,collections=collections,math=math,hashlib=hashlib,Path=Path,read=lambda p,purpose:Path(p).read_bytes());exec(compile(ast.Module(body=nodes,type_ignores=[]),'authenticated_A27_scalar','exec'),ns);a27.fn=ns['a27']
  return a27.fn(z)
 def make(label,seed,lang,law,engine,rung,cap=600,truth=None,null=False):
  if truth is None:truth=plant('U',seed,lang,book_index=0 if lang=='EN'else 1)
