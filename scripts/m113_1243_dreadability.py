@@ -28,7 +28,10 @@ def score(p):
 def source_pool(lang,index,role):
     from m113_1243_stage0 import paragraphs
     books=[b for b in read(R/'SOURCES1243.json')['books']if b['language']==lang and b['role']==role]
-    b=books[index];return b,paragraphs((ROOT/b['body']['path']).read_text())
+    b=books[index];raw=(ROOT/b['body']['path']).read_text()
+    if b['book']=='PG:75732':
+        mark=re.search(r'^[ \t]*LECTURES ON ROMAN HISTORY\.[ \t]*$',raw,re.M);assert mark,'ROMAN_HISTORY_BODY_MARKER';raw=raw[mark.end():]
+    return b,paragraphs(raw)
 def natural(lang,index,role,n,seed):
     b,p=source_pool(lang,index,role);p=[s for s in p if len(s)>=max(n+1,1100)]
     if role=='development':
