@@ -1,6 +1,6 @@
 # Step1265 Tier1 rows
 
-Frozen1261 W(6) support recall reaches only69.87% EN and73.72% FI at top s+8, so widening fails the95% rule. Exact-s support EM certifies2/2 fresh W(6) plants, but a control error prevents any complete width pass; no new readable text appeared.
+Frozen1261 W(6) support recall reaches only 69.87% EN and 73.72% FI at top s+8, so widening fails the 95% rule. Exact-s support EM certifies 2/2 fresh W(6) plants, but a control error prevents any complete width pass; no new readable text appeared.
 
 |Date|Step|Tier|Method|Version|Known letters|Budget|Result|
 |---|---|---|---|---|---|---|---|
