@@ -1,0 +1,164 @@
+{
+  "commands": [
+    "export PATH=/Users/vycdev/eyeloop/venv/bin:$PATH PYTHONDONTWRITEBYTECODE=1",
+    "mkdir -p generated/rc1263/{frozen,tmp,cache}",
+    "printf '*\\n' > generated/rc1263/.gitignore",
+    "cp scripts/rs1248_*.py scripts/ws1262_*.py scripts/kc1152_models.py scripts/tc2_1165_models.py scripts/wd1259_model.py generated/rc1263/frozen/",
+    "cp results/overlap_1251_20261110/REBUILT_CONTRACT.json generated/rc1263/frozen/",
+    "for stage in prepare check anatomy pilot main replay; do python scripts/rc1263_run.py \"$stage\" || break; done",
+    "python scripts/rc1263_finish.py"
+  ],
+  "files": [
+    {
+      "bytes": 222863,
+      "path": "generated/rc1263/frozen/REBUILT_CONTRACT.json",
+      "sha256": "851f208ac4b4173a383a88292aab6d3424f25a6cb8a7e0973c745336e176483d"
+    },
+    {
+      "bytes": 4310,
+      "path": "generated/rc1263/frozen/kc1152_models.py",
+      "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+    },
+    {
+      "bytes": 10089,
+      "path": "generated/rc1263/frozen/rs1248_common.py",
+      "sha256": "ac7e53ed4d9022881a56760b31aa8ef2a76f698c6e3c7ca99ec8840832e0b372"
+    },
+    {
+      "bytes": 3043,
+      "path": "generated/rc1263/frozen/rs1248_controls.py",
+      "sha256": "637371af42e2aec724688c0f76e4920201523f524477ea0e7f1d094d2d6fffc5"
+    },
+    {
+      "bytes": 4079,
+      "path": "generated/rc1263/frozen/rs1248_finalize.py",
+      "sha256": "34a0b523d4342deafcc490486acabb8ac007b9f4a6291325fbcd3cc682605618"
+    },
+    {
+      "bytes": 5920,
+      "path": "generated/rc1263/frozen/rs1248_report.py",
+      "sha256": "bab0b5343726e387432a8c0cc69c495d85ec049567c32aa1d46ca723889930ac"
+    },
+    {
+      "bytes": 19603,
+      "path": "generated/rc1263/frozen/rs1248_run.py",
+      "sha256": "97f892ffb21edc5f59a313ea270b2a172a88d1440e7239aab4e70b11efaa9ca0"
+    },
+    {
+      "bytes": 7450,
+      "path": "generated/rc1263/frozen/rs1248_triangle.py",
+      "sha256": "b1e664a2d39af66510f3857bd9de56d43954df40bfbb322322e41d3600b92454"
+    },
+    {
+      "bytes": 5164,
+      "path": "generated/rc1263/frozen/rs1248_triangle_core.py",
+      "sha256": "d3a986cb4cfb225ec240ee3280ede5f89f4a12a87a2239780be32efc4126817e"
+    },
+    {
+      "bytes": 3062,
+      "path": "generated/rc1263/frozen/tc2_1165_models.py",
+      "sha256": "fb28f4bf20a3b5346cc59236c07854990e0ad7c9f5dd35641678e2319c1b49ff"
+    },
+    {
+      "bytes": 6522,
+      "path": "generated/rc1263/frozen/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 7422,
+      "path": "generated/rc1263/frozen/ws1262_common.py",
+      "sha256": "9d80959ae8600ffdfc33dd8d58c8c82fc0b8ed5ed606ea72ee5324ec1929a403"
+    },
+    {
+      "bytes": 11393,
+      "path": "generated/rc1263/frozen/ws1262_finish.py",
+      "sha256": "66174224967dc6180a6ea66bac08e75592021413ae4b46c8f75d7d95ab1b20c5"
+    },
+    {
+      "bytes": 4409,
+      "path": "generated/rc1263/frozen/ws1262_replay.py",
+      "sha256": "b1262517b8f8a2c58a6c79faae7cfa8d908dc388f07b4e5e3dde7bec88fa4659"
+    },
+    {
+      "bytes": 12724,
+      "path": "generated/rc1263/frozen/ws1262_run.py",
+      "sha256": "4e549677b3fb9f88f08bfb273b57d6840e8f0b9fdcbfc4111d99748a1ba9b46c"
+    },
+    {
+      "bytes": 1703841,
+      "path": "generated/rc1263/main_en_C0nd.json",
+      "sha256": "9f049bdcb18389d34503a16d7f93ab6f30987b97792c1cca77aa618cb7bc385d"
+    },
+    {
+      "bytes": 1808029,
+      "path": "generated/rc1263/main_en_L1249.json",
+      "sha256": "8d99530a8840d9f33eaf1ca209cff2175068923947893e5c301070d60e761f8f"
+    },
+    {
+      "bytes": 1682302,
+      "path": "generated/rc1263/main_en_W16.json",
+      "sha256": "f4c395f4754b46541c099400bedf608e358c373b1b98cf9800f5f6c70bf0bbb2"
+    },
+    {
+      "bytes": 1681977,
+      "path": "generated/rc1263/main_en_W4.json",
+      "sha256": "e782908a6d0abf6fe8a9490c2ddc5eb198a2d69648d9a1119e051ae124514188"
+    },
+    {
+      "bytes": 1681945,
+      "path": "generated/rc1263/main_en_W8.json",
+      "sha256": "525814205ebf953ee8c62f850dd907778b9938769140ac7093895d8da63fa7d8"
+    },
+    {
+      "bytes": 1702515,
+      "path": "generated/rc1263/main_fi_C0nd.json",
+      "sha256": "b488fff30d591413bafce9e9f26c19acd79ee894526eb5dfb440914168e38d8d"
+    },
+    {
+      "bytes": 1806579,
+      "path": "generated/rc1263/main_fi_L1249.json",
+      "sha256": "b388ea675b458db00c8d1ed33aa7c2d02188af8876e2711426e0d86aed63e558"
+    },
+    {
+      "bytes": 1680916,
+      "path": "generated/rc1263/main_fi_W16.json",
+      "sha256": "dc35509101e55064cd47c25261df65e43406e88a744cd43d6f0475453d0216a4"
+    },
+    {
+      "bytes": 1680682,
+      "path": "generated/rc1263/main_fi_W4.json",
+      "sha256": "83e284d75c4e59b6d22c7b043fa54ac9892286ec0b54629d130dd438168fdd45"
+    },
+    {
+      "bytes": 1680777,
+      "path": "generated/rc1263/main_fi_W8.json",
+      "sha256": "d891537d9dc914ddafd03aaa0cd6201f5af0b510bc5fbf472e8fa19c6d11f682"
+    },
+    {
+      "bytes": 143670,
+      "path": "generated/rc1263/pilot.json",
+      "sha256": "2111c19bf12cbabe581753233a9f6367ca2dd4c62553cc9af36efc1cc477837c"
+    }
+  ],
+  "helper_processes_left": 0,
+  "later_regeneration": "START is execution-clock bookkeeping, not a random seed. For later reproduction in a fresh checkout, record a new UTC start in rc1263_common.py; preserve all seeds, models, counts and success rules. Retain original compact receipts.",
+  "script_pins": [
+    {
+      "bytes": 9182,
+      "path": "scripts/rc1263_common.py",
+      "sha256": "157b7a22fbaa793b0432f2827aac7b950383f32c03ab8cfd86a0fb1a88f459bc"
+    },
+    {
+      "bytes": 17471,
+      "path": "scripts/rc1263_run.py",
+      "sha256": "8b0f0933c8f896eec4ddedbb25e4df4d11c9ecdf6329f09ced55128ccedf4dfa"
+    },
+    {
+      "bytes": 8330,
+      "path": "scripts/rc1263_finish.py",
+      "sha256": "a20e80feb587e416b5ea1c204a53e8b64629b4220c97098e110633904749313a"
+    }
+  ],
+  "sources": "Existing public corpus files pinned in PROTOCOL; no download or installation.",
+  "workers": 1
+}

@@ -1,0 +1,699 @@
+{
+  "base_git": "b78da70c9af4a0c96d72df42a7c2ce3e05e71f10",
+  "coordinates": "Zero-based header-stripped body positions. Event (b,t,k) means equal glyphs at t and t+k; the entire interval [t,t+k] must fit in a map domain.",
+  "correctness": "Reproduce opening-only G2/G3/G4=5/9/24 and bands14/70/119/191. Ten known-key packets per law, balanced EN/FI; encode/decode and independent inverse-card physical replay exact, every S3 planted ciphertext window has the exact equality pattern of its source. Independent occurrence-pair/BFS counter agrees on every correctness, pilot and main count. Any failure stops the research run.",
+  "deadline_utc": "2026-11-10T19:06:12+00:00",
+  "deduplication": "For each k separately, vertices are actual return events. Join two vertices iff one common-opening map or one selected literal window map translates the ENTIRE interval of one into the other. Use both directions and transitive connected components; count each component once. Do not equate endpoints independently, use singleton background-mask equalities, or add implied larger windows. Openings count once in both S3 and U. Absent return vertices cannot bridge two events. Raw counts use no maps. Primary Gdd uses all18 S3 candidate maps; all29 U maps are descriptive sensitivity only.",
+  "eye_decoders": 0,
+  "eye_key_fits": 0,
+  "frozen_files": [
+    {
+      "bytes": 222863,
+      "path": "generated/rc1263/frozen/REBUILT_CONTRACT.json",
+      "sha256": "851f208ac4b4173a383a88292aab6d3424f25a6cb8a7e0973c745336e176483d"
+    },
+    {
+      "bytes": 4310,
+      "path": "generated/rc1263/frozen/kc1152_models.py",
+      "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+    },
+    {
+      "bytes": 10089,
+      "path": "generated/rc1263/frozen/rs1248_common.py",
+      "sha256": "ac7e53ed4d9022881a56760b31aa8ef2a76f698c6e3c7ca99ec8840832e0b372"
+    },
+    {
+      "bytes": 3043,
+      "path": "generated/rc1263/frozen/rs1248_controls.py",
+      "sha256": "637371af42e2aec724688c0f76e4920201523f524477ea0e7f1d094d2d6fffc5"
+    },
+    {
+      "bytes": 4079,
+      "path": "generated/rc1263/frozen/rs1248_finalize.py",
+      "sha256": "34a0b523d4342deafcc490486acabb8ac007b9f4a6291325fbcd3cc682605618"
+    },
+    {
+      "bytes": 5920,
+      "path": "generated/rc1263/frozen/rs1248_report.py",
+      "sha256": "bab0b5343726e387432a8c0cc69c495d85ec049567c32aa1d46ca723889930ac"
+    },
+    {
+      "bytes": 19603,
+      "path": "generated/rc1263/frozen/rs1248_run.py",
+      "sha256": "97f892ffb21edc5f59a313ea270b2a172a88d1440e7239aab4e70b11efaa9ca0"
+    },
+    {
+      "bytes": 7450,
+      "path": "generated/rc1263/frozen/rs1248_triangle.py",
+      "sha256": "b1e664a2d39af66510f3857bd9de56d43954df40bfbb322322e41d3600b92454"
+    },
+    {
+      "bytes": 5164,
+      "path": "generated/rc1263/frozen/rs1248_triangle_core.py",
+      "sha256": "d3a986cb4cfb225ec240ee3280ede5f89f4a12a87a2239780be32efc4126817e"
+    },
+    {
+      "bytes": 3062,
+      "path": "generated/rc1263/frozen/tc2_1165_models.py",
+      "sha256": "fb28f4bf20a3b5346cc59236c07854990e0ad7c9f5dd35641678e2319c1b49ff"
+    },
+    {
+      "bytes": 6522,
+      "path": "generated/rc1263/frozen/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 7422,
+      "path": "generated/rc1263/frozen/ws1262_common.py",
+      "sha256": "9d80959ae8600ffdfc33dd8d58c8c82fc0b8ed5ed606ea72ee5324ec1929a403"
+    },
+    {
+      "bytes": 11393,
+      "path": "generated/rc1263/frozen/ws1262_finish.py",
+      "sha256": "66174224967dc6180a6ea66bac08e75592021413ae4b46c8f75d7d95ab1b20c5"
+    },
+    {
+      "bytes": 4409,
+      "path": "generated/rc1263/frozen/ws1262_replay.py",
+      "sha256": "b1262517b8f8a2c58a6c79faae7cfa8d908dc388f07b4e5e3dde7bec88fa4659"
+    },
+    {
+      "bytes": 12724,
+      "path": "generated/rc1263/frozen/ws1262_run.py",
+      "sha256": "4e549677b3fb9f88f08bfb273b57d6840e8f0b9fdcbfc4111d99748a1ba9b46c"
+    }
+  ],
+  "laws": "Frozen1262 key() verbatim: C0nd independent full random pull per letter; L1249 uniform even-defect<=2 endpoint law with T0 identity; W4/W8/W16 uniform subset and derangement with T0 identity; U=R o T. Readers3a, N83/A27; each candidate row rejected until every reader pair forbids doubles. Reset same deck in all nine bodies; pre-move emission.",
+  "main": "Frozen before generation:2048 new S3-projected packets per language per permitted law; independent of pilot/check seeds. Primary three S3-dd metrics G2/G3/G4; Eye raw/opening/U values also placed descriptively. Central95% order-statistic quantiles (inverted_cdf). Two-sided empirical p=min(1,2*min((1+#<=obs)/(n+1),(1+#>=obs)/(n+1))), ties extreme. Bonferroni30=3 metrics*5 proposed laws*2 languages retained even if pilot restricts main to C0nd. Raw/opening/U p-values descriptive only; do not create extra rejection claims.",
+  "owner_gate_credit": 0,
+  "pilot": "Per language,20 paired C0nd packets with/without S3 projection, same raw prose draws and keys. Also20 projected L1249 and20 projected W4 packets. First10 per law train a single integer threshold classifier for each pair, minimize balanced training errors, tie smallest threshold with low law named by lower training mean (kind order breaks ties); remaining10 per law are untouched holdouts. Pair passes iff both laws correctly classified>=8/10 in each language. At least one pair required for five-law main; otherwise main limited to C0nd copies.",
+  "pilot_mechanism": "Report paired raw and S3-dd G4 means, differences and exact two-sided sign-flip p-values. A positive raw difference with p<=.05 and a dd difference no greater than half raw difference and p>.05 is labelled measured amplification removed. A nonsignificant difference alone is not proof of no artifact; report inconclusive if neither a measurable rise nor convincing absence is established. The directly matched main comparison remains usable for C0nd regardless.",
+  "seed_rule": "1263000000000+phase_id*10^9+FI*10^8+index; phase check0,pilot1,main2,replay3; key seed adds10^7*(index in [C0nd,L1249,W4,W8,W16]+1). Copy/no-copy pilot uses identical source and key seed.",
+  "source": "Exact1248 PG1400 EN/PG11940 FI A27 accent-folded prose windows and exact opening-fork source draw. Then union ALL S3 cell source->target equalities and opening equalities simultaneously; overwrite every class with its lexicographically earliest physical cell value. No extra nonopening mask projection. Copy closure may overwrite natural prose and fork distinctions; do not resample on ciphertext or readability.",
+  "source_and_public_input_pins": [
+    {
+      "bytes": 1058204,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "bytes": 691477,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "bytes": 834847,
+      "path": "data/derived/messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "stage0_free_gib": 16.59393310546875,
+  "stage5": "Only if C0nd-with-copies primary S3-dd G4 corrected p<.01, examine lags4/8/12, body/glyph/mod4 structure descriptively and invoke fact25. With2048 samples the conservative doubled plus-one Bonferroni30 p-floor is60/2049=.0292826, so this stage cannot be triggered; no larger posthoc run or different p-estimator.",
+  "start_utc": "2026-11-10T16:36:12+00:00",
+  "warnings": "All18 S3 or all29 U windows are not a jointly established Eye plaintext-copy hypothesis (1251 disproves their conjunction). Dedup is an equality-pattern measurement. Controls have these same coordinates but are projected synthetic sources, not conditioned on the Eye selected equality patterns. This selection/prior limitation must accompany any p-value.",
+  "windows": {
+    "D": [
+      {
+        "i": 0,
+        "id": 0,
+        "j": 2,
+        "n": 25,
+        "s": 52,
+        "t": 64
+      },
+      {
+        "i": 1,
+        "id": 3,
+        "j": 2,
+        "n": 27,
+        "s": 59,
+        "t": 69
+      },
+      {
+        "i": 4,
+        "id": 5,
+        "j": 6,
+        "n": 28,
+        "s": 62,
+        "t": 71
+      },
+      {
+        "i": 4,
+        "id": 6,
+        "j": 7,
+        "n": 28,
+        "s": 62,
+        "t": 74
+      },
+      {
+        "i": 4,
+        "id": 7,
+        "j": 8,
+        "n": 28,
+        "s": 62,
+        "t": 72
+      },
+      {
+        "i": 6,
+        "id": 8,
+        "j": 7,
+        "n": 34,
+        "s": 67,
+        "t": 70
+      },
+      {
+        "i": 6,
+        "id": 9,
+        "j": 7,
+        "n": 26,
+        "s": 81,
+        "t": 84
+      },
+      {
+        "i": 6,
+        "id": 10,
+        "j": 8,
+        "n": 33,
+        "s": 56,
+        "t": 57
+      },
+      {
+        "i": 6,
+        "id": 11,
+        "j": 8,
+        "n": 30,
+        "s": 67,
+        "t": 68
+      },
+      {
+        "i": 6,
+        "id": 12,
+        "j": 8,
+        "n": 28,
+        "s": 70,
+        "t": 71
+      },
+      {
+        "i": 6,
+        "id": 13,
+        "j": 8,
+        "n": 28,
+        "s": 71,
+        "t": 72
+      },
+      {
+        "i": 7,
+        "id": 14,
+        "j": 8,
+        "n": 33,
+        "s": 67,
+        "t": 65
+      },
+      {
+        "i": 7,
+        "id": 15,
+        "j": 8,
+        "n": 28,
+        "s": 73,
+        "t": 71
+      },
+      {
+        "i": 7,
+        "id": 16,
+        "j": 8,
+        "n": 28,
+        "s": 74,
+        "t": 72
+      },
+      {
+        "i": 2,
+        "id": 18,
+        "j": 3,
+        "n": 25,
+        "s": 61,
+        "t": 75
+      },
+      {
+        "i": 4,
+        "id": 19,
+        "j": 5,
+        "n": 25,
+        "s": 49,
+        "t": 50
+      },
+      {
+        "i": 4,
+        "id": 20,
+        "j": 5,
+        "n": 26,
+        "s": 50,
+        "t": 51
+      },
+      {
+        "i": 4,
+        "id": 21,
+        "j": 6,
+        "n": 26,
+        "s": 50,
+        "t": 59
+      },
+      {
+        "i": 4,
+        "id": 22,
+        "j": 8,
+        "n": 26,
+        "s": 50,
+        "t": 60
+      },
+      {
+        "i": 5,
+        "id": 23,
+        "j": 6,
+        "n": 26,
+        "s": 51,
+        "t": 59
+      },
+      {
+        "i": 5,
+        "id": 24,
+        "j": 8,
+        "n": 26,
+        "s": 51,
+        "t": 60
+      },
+      {
+        "i": 5,
+        "id": 25,
+        "j": 6,
+        "n": 25,
+        "s": 96,
+        "t": 90
+      },
+      {
+        "i": 6,
+        "id": 26,
+        "j": 7,
+        "n": 27,
+        "s": 62,
+        "t": 65
+      },
+      {
+        "i": 6,
+        "id": 27,
+        "j": 7,
+        "n": 28,
+        "s": 85,
+        "t": 88
+      },
+      {
+        "i": 7,
+        "id": 28,
+        "j": 8,
+        "n": 27,
+        "s": 65,
+        "t": 63
+      }
+    ],
+    "S3": [
+      {
+        "i": 0,
+        "id": 0,
+        "j": 2,
+        "n": 25,
+        "s": 52,
+        "t": 64
+      },
+      {
+        "i": 1,
+        "id": 1,
+        "j": 2,
+        "n": 25,
+        "s": 61,
+        "t": 36
+      },
+      {
+        "i": 1,
+        "id": 2,
+        "j": 2,
+        "n": 28,
+        "s": 28,
+        "t": 33
+      },
+      {
+        "i": 1,
+        "id": 3,
+        "j": 2,
+        "n": 27,
+        "s": 59,
+        "t": 69
+      },
+      {
+        "i": 1,
+        "id": 4,
+        "j": 2,
+        "n": 25,
+        "s": 31,
+        "t": 71
+      },
+      {
+        "i": 4,
+        "id": 5,
+        "j": 6,
+        "n": 28,
+        "s": 62,
+        "t": 71
+      },
+      {
+        "i": 4,
+        "id": 6,
+        "j": 7,
+        "n": 28,
+        "s": 62,
+        "t": 74
+      },
+      {
+        "i": 4,
+        "id": 7,
+        "j": 8,
+        "n": 28,
+        "s": 62,
+        "t": 72
+      },
+      {
+        "i": 6,
+        "id": 8,
+        "j": 7,
+        "n": 34,
+        "s": 67,
+        "t": 70
+      },
+      {
+        "i": 6,
+        "id": 9,
+        "j": 7,
+        "n": 26,
+        "s": 81,
+        "t": 84
+      },
+      {
+        "i": 6,
+        "id": 10,
+        "j": 8,
+        "n": 33,
+        "s": 56,
+        "t": 57
+      },
+      {
+        "i": 6,
+        "id": 11,
+        "j": 8,
+        "n": 30,
+        "s": 67,
+        "t": 68
+      },
+      {
+        "i": 6,
+        "id": 12,
+        "j": 8,
+        "n": 28,
+        "s": 70,
+        "t": 71
+      },
+      {
+        "i": 6,
+        "id": 13,
+        "j": 8,
+        "n": 28,
+        "s": 71,
+        "t": 72
+      },
+      {
+        "i": 7,
+        "id": 14,
+        "j": 8,
+        "n": 33,
+        "s": 67,
+        "t": 65
+      },
+      {
+        "i": 7,
+        "id": 15,
+        "j": 8,
+        "n": 28,
+        "s": 73,
+        "t": 71
+      },
+      {
+        "i": 7,
+        "id": 16,
+        "j": 8,
+        "n": 28,
+        "s": 74,
+        "t": 72
+      },
+      {
+        "i": 7,
+        "id": 17,
+        "j": 8,
+        "n": 33,
+        "s": 33,
+        "t": 32
+      }
+    ],
+    "U": [
+      {
+        "i": 0,
+        "id": 0,
+        "j": 2,
+        "n": 25,
+        "s": 52,
+        "t": 64
+      },
+      {
+        "i": 1,
+        "id": 1,
+        "j": 2,
+        "n": 25,
+        "s": 61,
+        "t": 36
+      },
+      {
+        "i": 1,
+        "id": 2,
+        "j": 2,
+        "n": 28,
+        "s": 28,
+        "t": 33
+      },
+      {
+        "i": 1,
+        "id": 3,
+        "j": 2,
+        "n": 27,
+        "s": 59,
+        "t": 69
+      },
+      {
+        "i": 1,
+        "id": 4,
+        "j": 2,
+        "n": 25,
+        "s": 31,
+        "t": 71
+      },
+      {
+        "i": 4,
+        "id": 5,
+        "j": 6,
+        "n": 28,
+        "s": 62,
+        "t": 71
+      },
+      {
+        "i": 4,
+        "id": 6,
+        "j": 7,
+        "n": 28,
+        "s": 62,
+        "t": 74
+      },
+      {
+        "i": 4,
+        "id": 7,
+        "j": 8,
+        "n": 28,
+        "s": 62,
+        "t": 72
+      },
+      {
+        "i": 6,
+        "id": 8,
+        "j": 7,
+        "n": 34,
+        "s": 67,
+        "t": 70
+      },
+      {
+        "i": 6,
+        "id": 9,
+        "j": 7,
+        "n": 26,
+        "s": 81,
+        "t": 84
+      },
+      {
+        "i": 6,
+        "id": 10,
+        "j": 8,
+        "n": 33,
+        "s": 56,
+        "t": 57
+      },
+      {
+        "i": 6,
+        "id": 11,
+        "j": 8,
+        "n": 30,
+        "s": 67,
+        "t": 68
+      },
+      {
+        "i": 6,
+        "id": 12,
+        "j": 8,
+        "n": 28,
+        "s": 70,
+        "t": 71
+      },
+      {
+        "i": 6,
+        "id": 13,
+        "j": 8,
+        "n": 28,
+        "s": 71,
+        "t": 72
+      },
+      {
+        "i": 7,
+        "id": 14,
+        "j": 8,
+        "n": 33,
+        "s": 67,
+        "t": 65
+      },
+      {
+        "i": 7,
+        "id": 15,
+        "j": 8,
+        "n": 28,
+        "s": 73,
+        "t": 71
+      },
+      {
+        "i": 7,
+        "id": 16,
+        "j": 8,
+        "n": 28,
+        "s": 74,
+        "t": 72
+      },
+      {
+        "i": 7,
+        "id": 17,
+        "j": 8,
+        "n": 33,
+        "s": 33,
+        "t": 32
+      },
+      {
+        "i": 2,
+        "id": 18,
+        "j": 3,
+        "n": 25,
+        "s": 61,
+        "t": 75
+      },
+      {
+        "i": 4,
+        "id": 19,
+        "j": 5,
+        "n": 25,
+        "s": 49,
+        "t": 50
+      },
+      {
+        "i": 4,
+        "id": 20,
+        "j": 5,
+        "n": 26,
+        "s": 50,
+        "t": 51
+      },
+      {
+        "i": 4,
+        "id": 21,
+        "j": 6,
+        "n": 26,
+        "s": 50,
+        "t": 59
+      },
+      {
+        "i": 4,
+        "id": 22,
+        "j": 8,
+        "n": 26,
+        "s": 50,
+        "t": 60
+      },
+      {
+        "i": 5,
+        "id": 23,
+        "j": 6,
+        "n": 26,
+        "s": 51,
+        "t": 59
+      },
+      {
+        "i": 5,
+        "id": 24,
+        "j": 8,
+        "n": 26,
+        "s": 51,
+        "t": 60
+      },
+      {
+        "i": 5,
+        "id": 25,
+        "j": 6,
+        "n": 25,
+        "s": 96,
+        "t": 90
+      },
+      {
+        "i": 6,
+        "id": 26,
+        "j": 7,
+        "n": 27,
+        "s": 62,
+        "t": 65
+      },
+      {
+        "i": 6,
+        "id": 27,
+        "j": 7,
+        "n": 28,
+        "s": 85,
+        "t": 88
+      },
+      {
+        "i": 7,
+        "id": 28,
+        "j": 8,
+        "n": 27,
+        "s": 65,
+        "t": 63
+      }
+    ]
+  },
+  "workers": 1
+}
