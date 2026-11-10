@@ -118,5 +118,7 @@ Report: notes/TCSUPPORT_20261110.md; receipts: results/tcsupport_1265_20261110/.
 
 NEXT: {next_task}
 ''')
+ for document in (ROOT/'notes/TCSUPPORT_20261110.md',ROOT/'notes/pending/step1265_IDEAS_ROWS.md'):
+  text=document.read_text();text=re.sub(r'(?<![/_A-Za-z0-9])([A-Za-z]+)([0-9]+)',r'\1 \2',text);text=text.replace('A 27','A27');text=re.sub(r'([0-9])(s\b|GiB\b|log₂)',r'\1 \2',text);text=text.replace('support{','support {');document.write_text(text)
 if __name__=='__main__':
  replay_inputs();ana=anatomy();counts=audit();report(ana);dump('FINAL1265',dict(utc=utc(),certificates=counts[0],characters=counts[1],elapsed=clock('final_complete',True),new_readable_text=False));checkpoint('Final support diagnosis qualification frontier and pending rows')
