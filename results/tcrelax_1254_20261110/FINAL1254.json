@@ -1,0 +1,105 @@
+{
+  "ablation": [
+    {
+      "arm": "space",
+      "owner": 0,
+      "plants": 2,
+      "seconds": [
+        292.5473274170654,
+        292.56695533299353
+      ],
+      "strict": 0
+    },
+    {
+      "arm": "next_order_l",
+      "owner": 0,
+      "plants": 2,
+      "seconds": [
+        292.5858426670311,
+        292.5794474160066
+      ],
+      "strict": 0
+    }
+  ],
+  "children_launched": 34,
+  "children_reaped": 34,
+  "elapsed_seconds": 2767.597845,
+  "full_cohorts": "Not run under Stage2 stop rule",
+  "hybrid_kstar": null,
+  "hybrid_pilot_owner": {
+    "8": 2,
+    "16": 0
+  },
+  "next": "Test a frozen full-table rounding and legal-move completion pass on fresh k=16 plants, using a moved-row control criterion.",
+  "no_eye": true,
+  "pins_preserved": true,
+  "readable_new_text": false,
+  "signal_aggregate": [
+    {
+      "control": {
+        "identity_baseline": 0.9538653366583542,
+        "identity_rows": 765,
+        "moved_rows": 37,
+        "moved_top1": 0,
+        "moved_top1_accuracy": 0.0,
+        "moved_top5": 2,
+        "moved_top5_accuracy": 0.05405405405405406,
+        "rows": 802,
+        "top1": 749,
+        "top1_accuracy": 0.9339152119700748,
+        "top5": 767,
+        "top5_accuracy": 0.956359102244389
+      },
+      "k": 8,
+      "plant": {
+        "identity_baseline": 0.9538653366583542,
+        "identity_rows": 765,
+        "moved_rows": 37,
+        "moved_top1": 37,
+        "moved_top1_accuracy": 1.0,
+        "moved_top5": 37,
+        "moved_top5_accuracy": 1.0,
+        "rows": 802,
+        "top1": 802,
+        "top1_accuracy": 1.0,
+        "top5": 802,
+        "top5_accuracy": 1.0
+      },
+      "top1_ratio": 1.0707610146862483
+    },
+    {
+      "control": {
+        "identity_baseline": 0.9527059970745978,
+        "identity_rows": 1954,
+        "moved_rows": 97,
+        "moved_top1": 0,
+        "moved_top1_accuracy": 0.0,
+        "moved_top5": 2,
+        "moved_top5_accuracy": 0.020618556701030927,
+        "rows": 2051,
+        "top1": 1884,
+        "top1_accuracy": 0.9185763042418332,
+        "top5": 1956,
+        "top5_accuracy": 0.9536811311555339
+      },
+      "k": 16,
+      "plant": {
+        "identity_baseline": 0.9527059970745978,
+        "identity_rows": 1954,
+        "moved_rows": 97,
+        "moved_top1": 97,
+        "moved_top1_accuracy": 1.0,
+        "moved_top5": 97,
+        "moved_top5_accuracy": 1.0,
+        "rows": 2051,
+        "top1": 2051,
+        "top1_accuracy": 1.0,
+        "top5": 2051,
+        "top5_accuracy": 1.0
+      },
+      "top1_ratio": 1.0886411889596603
+    }
+  ],
+  "tracked_row": "2026-11-10 | 1254 | Sinkhorn smoother + core-guided folded1245 | 1249 TC/K0 component, k=8/16 unknown free legal TC2 moves; k* unestablished | all1,027 letters (98–136/body) and card names | 300s inclusive, ≤120s initial soft; ablation300s",
+  "utc": "2026-11-10T13:09:31.597830+00:00"
+}

@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1254 -->
-## Daily summary — November 10, 2026, step 1254
+## Daily summary — November 10, 2026, step1254
 
-We are testing whether approximate card positions can guide the exact practice-puzzle solver.
-The method shares information from every observation before making tentative move choices.
-We reserved two English and two Finnish works and preserved the earlier solver and test rules.
-If the approximation does not beat its shuffled-text control, we will test which supplied move helps the older solver most.
-No real Eye text will be read or fitted during this synthetic experiment.
+We tested whether approximate card positions help an exact practice-puzzle solver use every observation.
+The approximation ranked every queried planted row correctly, but its tentative choices included no moved rows at the harder level.
+The hybrid certified 2 of two supplied-text puzzles with eight missing moves and 0 of two with sixteen, while the required comparison stopped the larger test.
+A paired test then supplied the space move or the next scheduled letter move, with results recorded in the research note.
+No new readable Eye text appeared, and no real Eye message was read or fitted.
 <!-- END_DAILY_STEP1254 -->
 
 <!-- BEGIN_DAILY_STEP1249 -->
@@ -28068,3 +28068,37 @@ We tested a common-move solver on fresh synthetic English and Finnish card puzzl
 |2026-11-10|1250|Robust common-B power consensus + residual CP-SAT|83 cards, A27, U_a=B∘T_a, support≤s; exact-s plants; no-double off|Not established: K supplies all 98–136/message plus card names and fails even at s=2.|300s/pilot; 600s/cohort not reached.|
 
 NEXT: Recover per-letter swap supports with B supplied on fresh full-size s=2 known-text plants before another unknown-base ladder.
+
+
+<!-- BEGIN_TCRELAX1254 -->
+### TCRELAX — step1254
+
+|Tier|Hypothesis and expected observation|Test|Result and numerical scope|
+|---|---|---|---|
+|1|Global soft card positions expose mixed-move bridges; expect3×control raw top1 at k16.|All-observation Sinkhorn/expected-count surrogate, retractable-row assumptions in pinned1245; paired1249k8/k16plants and shuffled text,300s.|UNCLEAR for exclusion; requested signal rule fails (1.089×). k82/2,k160/2 certified pilots; no powered full cohort. Queried rows2051/2051 and moved rows97/97rank correctly at k16, but384selected identity rows include0moved rows; raw-score ceiling blocks3×control. [Report](TCRELAX_20261110.md).|
+|1|Supplying space connects more stretches than supplying the next frozen-order move.|Two paired fresh EN/FI plants per arm, exactly16 unknowns, frozen1245,300s.|UNCLEAR; space0/2 versus l0/2; no gate credit.|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-10 | 1254 | Sinkhorn smoother + core-guided folded1245 | 1249 TC/K0 component, k=8/16 unknown free legal TC2 moves; k* unestablished | all1,027 letters (98–136/body) and card names | 300s inclusive, ≤120s initial soft; ablation300s|
+<!-- END_TCRELAX1254 -->
+
+
+<!-- FOLDED1254_FINAL notes/pending/step1253_IDEAS_ROWS.md d7194a86d2f2458717bc323565c95a0b199656989c8f69af649a77cebdf97431 -->
+# Step 1253 — lane 2 pending rows
+
+The exact first-hit solver passed its correctness checks, but certified 0/2 fresh practice cases even with the whole text, card names and shared shuffle supplied.
+Both searches capped, so the ladder stops; no new readable text appeared and the full-family known-letter minimum remains unestablished.
+
+|Tier 1 hypothesis|Test and expected observation|Result|Numerical evidence|
+|---|---|---|---|
+|SWAPFIND1253: failed endpoint paths can discover small per-letter changes with B supplied.|Exact first-divergence branches, frozen before fresh EN/FI s=2 pilots; expect legal full-message replay within 300s.|UNCLEAR; search capped, no family exclusion or recovery-gate credit.|0/2 certified; 298.217s, 298.200s; no cohort/null/wider/unknown-B runs.|
+|SWAPFIND1253 semantic qualification.|Known-key replay, full reduced solution-set equality, injected ciphertext faults.|PASS; semantics only.|10,270 characters; 19 exhaustive sets/11,850 keys; 2/2 faults rejected.|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-10|1253|Exact first-hit discovery v1|83 cards/A27, U_a=B∘T_a, support≤2; B supplied (more given than family allows), whole text and card names supplied.|Not established: all 98–136 letters/body (1,027 total) fail.|300s/pilot; 600s cohort not reached.|
+
+Report: [SWAPFIND](SWAPFIND_20261110.md). Receipts: `results/swapfind_1253_20261110/`. No shared ledger/map changes, Eye input, new SIGNAL or gate credit.
+
+NEXT: Add sound multi-endpoint support propagation to first-hit discovery with B supplied at s=2, proving it against reduced exhaustive sets before fresh pilots.
