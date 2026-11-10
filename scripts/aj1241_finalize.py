@@ -3,7 +3,7 @@ from aj1241_common import *
 import ast
 
 def main():
- elapsed=clock('closeout_start');disk('closeout_start');p=read(R/'PILOT1241.json');tails=[read(f)for f in sorted(R.glob('TAIL_ROUND_*_1241.json'))];children=[json.loads(s)for s in(R/'CHILDREN1241.jsonl').read_text().splitlines()];active={};peak=0;count=0
+ elapsed=clock('closeout_start');disk('closeout_start');p=read(R/'PILOT1241.json');tails=[read(f)for f in sorted(R.glob('TAIL_ROUND_*_1241.json'),key=lambda f:int(f.stem.split('_')[2]))];children=[json.loads(s)for s in(R/'CHILDREN1241.jsonl').read_text().splitlines()];active={};peak=0;count=0
  for c in children:
   if c['action']=='launch':active[c['pid']]=c;peak=max(peak,len(active));count+=1
   else:assert c['pid']in active;active.pop(c['pid'])
@@ -13,6 +13,11 @@ def main():
  frozen=read(R/'PILOT_FREEZE1241.json');guards=[]
  for x in frozen['code']+[frozen[k]for k in('engine','controls','language','source')]:
   actual=pin(ROOT/x['path']);assert actual==x,('FROZEN_CODE_CHANGED',x['path']);guards.append(actual)
+ for f in R.glob('TAIL_FREEZE_*_1241.json'):
+  tf=read(f)
+  for x in tf['code']+[tf['solver'],tf['controls']]:
+   actual=pin(ROOT/x['path']);assert actual==x,('FROZEN_TAIL_COMPONENT_CHANGED',x['path']);guards.append(actual)
+ for t in read(R/'LANGUAGE1241.json')['tables']:assert pin(ROOT/t['table']['path'])==t['table']
  rows=p['rows'];summary=[]
  for rung in ('R','OT12'):
   for b in (300,1200,3600):
@@ -44,7 +49,7 @@ ACTDEC solver scripts are reconstructed from **b002da3ae**, S3 from **02816852c*
 
 {sl}
 
-All four Finnish sources are public Wikisource narratives; distinct chapters remain one book. Two English and two Finnish books supply pilot language tables; the separate four gate sources supply no training or pilot plants. Every planted 12-character tree branch comes verbatim from a real paragraph start in its own book, using blank-line/HTML-block boundaries rather than hard-wrapped lines. The remaining packet retains the disclosed 1238 engineered copy, palindrome and neutral-word construction. These are conditional source priors, not unedited natural prose or an assertion about the Eye language.
+All four Finnish sources are public Wikisource narratives; distinct chapters remain one book. Two English and two Finnish books supply pilot language tables; the separate four gate sources supply no training or pilot plants. Every planted 12-character tree branch comes verbatim from a real paragraph start in its own book, using blank-line/HTML-block boundaries rather than hard-wrapped lines. Each packet uses one book; the initial pilot uses the first development book per language and the tail uses the second. The 12-character strings overwrite independent raw source windows before the remaining 1238 engineered copy, palindrome and neutral-word edits. Their unknown continuations therefore do not necessarily continue the selected paragraph. SOURCE_QA1241 independently verifies the declared paragraph boundaries and crib bytes after all outputs are sealed, and measures following-character agreement without changing any grade. These are conditional source priors, not unedited natural prose or an assertion about the Eye language.
 
 The exact baseline and instrumented engine both pass **28/28 known-key packets (28,756 characters) and 4/4 faults**, across the 14 late designs. The r1 all-different filter also passes 200 six-card exhaustive checks. The frozen search uses pinned r1 propagation, 15/30/55-percent restarts and widths **512/2048/8192 at 300 s**, **2048/8192/32768 at 1200 s**, **8192/32768/131072 at 3600 s**. Clock polling occurs every state. Instrumentation records the deepest consistent partial assignment and macOS `getrusage` peak RSS. No new cipher/source constraint is supplied to the search. All frozen code and metadata guards still match at closeout.
 
@@ -76,20 +81,20 @@ Tail rounds use fresh seeds and the second development book per language, under 
 |---:|---|---|---:|---|---:|---:|---|---:|
 {chr(10).join(tt)}
 
-The optional transport audit verifies four SAT claims, output hashes and A27 rejection flags in the allowed finished-job CHECKPOINT/RESULT metadata. Independent raw returned-packet replay is blocked: all four raw paths are outside the expressly allowed long-job `results/` tree, under `generated/cr1235/transport_jobrun/outputs`. No outside-allowlist packet was read or hashed; worker replay claims remain claims, not new independent checks.
+The optional transport audit records four SAT claims and their declared output hashes/A27 rejection flags from the allowed finished-job CHECKPOINT/RESULT metadata. Those hashes were not independently recomputed from the raw packets. Independent raw returned-packet replay is blocked: all four raw paths are outside the expressly allowed long-job `results/` tree, under `generated/cr1235/transport_jobrun/outputs`. No outside-allowlist packet was read or hashed; worker replay claims remain claims, not new independent checks.
 
 ## Preservation and reproduction
 
 Owned paths are scripts/aj1241*, results/actjob_1241_20261110, generated/aj1241, this note and notes/pending/step1241_IDEAS_ROWS.md. No shared ledger, AGENTS, README, map, other pending file or shared script was edited, and no map build ran. No private fixture, Eye answer, ot1240 scientific path, mk1239, TC/K0, game, save, login, contact, external research post, global install, settings, power/event logs or unrelated-process intervention occurred. Git checkpoint/push is the requested repository delivery.
 
-Reproduction in a clean task directory: `aj1241_setup.py`, `aj1241_build.py`, `aj1241_runtime.py controls`, `aj1241_pilot.py freeze`, `aj1241_pilot.py main`, `aj1241_disposition.py`, conditional job stage, `aj1241_tailfast_build.py`, `aj1241_tailfast_runtime.py controls`, `aj1241_tail.py`, `aj1241_transport_audit.py`, `aj1241_finalize.py`. Public source raw/body SHA256 and sizes, exact seeds, engine/table hashes and solver inputs/outputs are pinned. BULK_MANIFEST1241 names every ignored file with hash and size. Scientific outcomes and timings are machine dependent; frozen historical receipts are preserved. Python parsing, frozen-file guards, child accounting, whitespace and staged artifact budget are checked at closeout.
+Reproduction in a clean task directory: `aj1241_setup.py`, `aj1241_build.py`, `aj1241_runtime.py controls`, `aj1241_pilot.py freeze`, `aj1241_pilot.py main`, `aj1241_disposition.py`, conditional job stage, `aj1241_tailfast_build.py`, `aj1241_tailfast_runtime.py controls`, `aj1241_tail.py`, `aj1241_transport_audit.py`, `aj1241_source_qa.py`, `aj1241_close_checks.py`, `aj1241_finalize.py`. Public source raw/body SHA256 and sizes, exact seeds, engine/table hashes and solver inputs/outputs are pinned. BULK_MANIFEST1241 names every ignored file with hash and size. Scientific outcomes and timings are machine dependent; frozen historical receipts are preserved. Python parsing, frozen-file guards, child accounting, whitespace and staged artifact budget are checked at closeout.
 '''
  (ROOT/'notes/ACTJOB_20261110.md').write_text(text)
- nxt='Test naming-class-diverse beams on fresh OT12 plants at 3600 seconds before drafting another gated job.'
+ nxt='Run a paired fresh-plant comparison of the twelve-character splice and natural paragraph continuations with the frozen ACTDEC decoder.'
  if tails and sum(r['owner_success']for t in tails for r in t['rows'])>=2:nxt='Freeze and gate the amortized-matching OT12 decoder on four fresh held-back plants and matched nulls at its successful budget.'
  pending=f'''# Step 1241 pending Tier 1 rows
 
-The decoder was rebuilt and checked on 28 known packets and four faults, then tested on fresh English and Finnish puzzle plants with larger beams and budgets. No readable Eye text appeared; the pilot route was {p['chosen']['route']}, and all fitted Eye calls remain gated.
+The decoder passed its checks with known keys, but searches lasting up to twenty minutes recovered no complete pilot text. The longer fresh tests recovered {sum(r['owner_success']for t in tails for r in t['rows'])} of {sum(len(t['rows'])for t in tails)} planted texts under the owner's rule; no Eye input was decoded and the long job remained unsubmitted.
 
 | ID | Hypothesis | Expected observation | Test | Result | Numerical line |
 |---|---|---|---|---|---|
