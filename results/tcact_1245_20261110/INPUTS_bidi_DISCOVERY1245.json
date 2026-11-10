@@ -1,0 +1,135 @@
+{
+  "cases": [
+    {
+      "answer": {
+        "bytes": 34434,
+        "path": "generated/tc1245/answers/bidi_DISCOVERY_plant0.json",
+        "sha256": "5bf8ea4b735a7a539ee5698e321eba9f0d056b427dc51d52eb0b860cba8b09a1"
+      },
+      "input": {
+        "bytes": 68952,
+        "path": "generated/tc1245/inputs/bidi_DISCOVERY_plant0.json",
+        "sha256": "c2538322dfed50d28a724674093b086f8b87a8148f4f5fb9699318b48a291358"
+      },
+      "rung": "K",
+      "seed": 1245005010000,
+      "skeleton": "DISCOVERY",
+      "tag": "bidi_DISCOVERY_plant0",
+      "type": "plant"
+    },
+    {
+      "answer": {
+        "bytes": 34441,
+        "path": "generated/tc1245/answers/bidi_DISCOVERY_plant1.json",
+        "sha256": "dde3831298915430d114bd4f53eaa907f526a3605806863e183d5cdbeffca4c5"
+      },
+      "input": {
+        "bytes": 68952,
+        "path": "generated/tc1245/inputs/bidi_DISCOVERY_plant1.json",
+        "sha256": "a22ba23ca5b9ea5c9cba4fba5f6d3ad632c511e790d91ad061c3cf4017f57fd0"
+      },
+      "rung": "K",
+      "seed": 1245005010001,
+      "skeleton": "DISCOVERY",
+      "tag": "bidi_DISCOVERY_plant1",
+      "type": "plant"
+    },
+    {
+      "answer": {
+        "bytes": 34631,
+        "path": "generated/tc1245/answers/bidi_DISCOVERY_plant2.json",
+        "sha256": "f17c8bcf69d7a5767f0bf2b7f0b76487ebe0cc08d67f846f15a73b45a04047fc"
+      },
+      "input": {
+        "bytes": 69015,
+        "path": "generated/tc1245/inputs/bidi_DISCOVERY_plant2.json",
+        "sha256": "87926ddf3d9335a3ba0a887269caaca2747db4b15b062cb2d1b5cff35751e113"
+      },
+      "rung": "K",
+      "seed": 1245005010002,
+      "skeleton": "DISCOVERY",
+      "tag": "bidi_DISCOVERY_plant2",
+      "type": "plant"
+    },
+    {
+      "answer": {
+        "bytes": 34522,
+        "path": "generated/tc1245/answers/bidi_DISCOVERY_plant3.json",
+        "sha256": "16ddf1f4df31d685a8c97c364aac66a270d6e8b2f01e2347e71dda386dd597a4"
+      },
+      "input": {
+        "bytes": 68946,
+        "path": "generated/tc1245/inputs/bidi_DISCOVERY_plant3.json",
+        "sha256": "5745779475fcb8e528159b24c8d9e7112cd99a1a02adf0e868bb901155a4a06b"
+      },
+      "rung": "K",
+      "seed": 1245005010003,
+      "skeleton": "DISCOVERY",
+      "tag": "bidi_DISCOVERY_plant3",
+      "type": "plant"
+    },
+    {
+      "input": {
+        "bytes": 68952,
+        "path": "generated/tc1245/inputs/bidi_DISCOVERY_null0.json",
+        "sha256": "a5a2446a86191618afab2ce02b824c2fdcd46658bc61792a62916ec87ea63a75"
+      },
+      "null_certificate": {
+        "bytes": 1347,
+        "path": "results/tcact_1245_20261110/NULL_CERT_bidi_DISCOVERY_null01245.json",
+        "sha256": "d3744f7dd2dd297256a4aa2c4e204ec5a1663374f319770800ee9e08eafbd6d7"
+      },
+      "rung": "K",
+      "skeleton": "DISCOVERY",
+      "tag": "bidi_DISCOVERY_null0",
+      "type": "null"
+    },
+    {
+      "input": {
+        "bytes": 69015,
+        "path": "generated/tc1245/inputs/bidi_DISCOVERY_null1.json",
+        "sha256": "f11e842d405d49af4ef11e0fbf3039488022e599d78c9598612739a3160a11c4"
+      },
+      "null_certificate": {
+        "bytes": 1344,
+        "path": "results/tcact_1245_20261110/NULL_CERT_bidi_DISCOVERY_null11245.json",
+        "sha256": "d7858974bc6e4f13d6e44b19ef6ae6e2bce5c828b0d701f06478102f488d8323"
+      },
+      "rung": "K",
+      "skeleton": "DISCOVERY",
+      "tag": "bidi_DISCOVERY_null1",
+      "type": "null"
+    }
+  ],
+  "engine": "matrix",
+  "gate": false,
+  "name": "bidi_DISCOVERY",
+  "options": {
+    "bidirectional_words": true
+  },
+  "pilot": false,
+  "role": "development",
+  "solver": [
+    {
+      "bytes": 3444,
+      "path": "generated/tc1245/frozen/bidi_DISCOVERY/tc1245_common.py",
+      "sha256": "cd13c9c4814ed4ecca3e9eb79fd583f8cec9ebdc5f07406245fff57cb1682da0"
+    },
+    {
+      "bytes": 5328,
+      "path": "generated/tc1245/frozen/bidi_DISCOVERY/tc1245_model.py",
+      "sha256": "12647f98c63fe99fda0a2a9ab11efbac1499359a251d3367bc9ccd39444230e0"
+    },
+    {
+      "bytes": 17610,
+      "path": "generated/tc1245/frozen/bidi_DISCOVERY/tc1245_sat.py",
+      "sha256": "6f61d9ef7168cf77d3c9656237ebac3ab42d2d8e5f0e3e79b5d24a7ee337d0c3"
+    },
+    {
+      "bytes": 8059,
+      "path": "generated/tc1245/frozen/bidi_DISCOVERY/tc1245_fold.py",
+      "sha256": "b16e8ec50db5ba85cf616f79c19b9cb3b9c4c74772edcb1238cb9c606b07cf8d"
+    }
+  ],
+  "utc": "2026-11-10T10:24:34.611010+00:00"
+}
