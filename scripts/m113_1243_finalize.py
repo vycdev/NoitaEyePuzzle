@@ -5,7 +5,7 @@ def readable_markdown(text):
     protected=[]
     def hold(m):
         protected.append(m.group());return '\ue000'+chr(0xe100+len(protected)-1)+'\ue001'
-    text=re.sub(r'`[^`]*`|\]\([^\n)]*\)|\b[0-9a-f]{8,}\b',hold,text)
+    text=re.sub(r'`[^`]*`|\]\([^\n)]*\)|[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.+\-]+|(?=[0-9a-f]*[0-9])[0-9a-f]{8,}',hold,text)
     for old,new in {
         'eighteenS3':'eighteen S3', 'actualS3':'actual S3',
         'originalS3':'original S3', 'copy-freeR':'copy-free R',
@@ -24,7 +24,6 @@ def readable_markdown(text):
     text=re.sub(r'(?<=[0-9])!(?=[a-z])','! ',text)
     text=re.sub(r',(?=[A-Za-z])',', ',text)
     text=re.sub(r';(?=[A-Za-z])','; ',text)
-    text=re.sub(r':(?=[A-Za-z0-9])',': ',text)
     for i,p in enumerate(protected):text=text.replace('\ue000'+chr(0xe100+i)+'\ue001',p)
     return text
 def get(n,root=R,default=None):
