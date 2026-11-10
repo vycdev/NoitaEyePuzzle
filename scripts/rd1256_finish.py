@@ -23,7 +23,7 @@ def main():
  helper_start=time.monotonic();cmd=[PY,'-B','scripts/m98_1158_limit.py','120','scripts/rd1256_replay.py'];helper=subprocess.run(cmd,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=125);hp=G/'outputs'/'replay_helper.log';hp.write_text(helper.stdout);dump('HELPER1256',dict(utc=utc(),command=cmd,seconds=time.monotonic()-helper_start,returncode=helper.returncode,log=pin(hp),supervisor=pin(ROOT/'scripts/m98_1158_limit.py'),reaped=True));assert helper.returncode==0,helper.stdout;print(helper.stdout,flush=True)
  grades=[(x,read(R/('GRADE_'+x['stage']+'.json'))) for x in campaign['done']];p16=read(R/'GRADE_pilot16.json');s2=read(R/'STAGE2_1256.json');cohort=campaign.get('cohort');kstar=campaign.get('highest_pilot_2of2') if cohort and cohort['POWERED'] else None
  pct=lambda v:f'{100*v:.2f}%'
- table='|Test|Certified plants|Moved-row top-1 / top-5, plant; shuffled control|Inclusive seconds per call|\n|---|---|---|---|\n'
+ table='|Test|Legal-key certificates, plants|Moved-row top-1 / top-5, plant; shuffled control|Inclusive seconds per call|\n|---|---|---|---|\n'
  timing=[];scaling=[]
  for stage,g in grades:
   a=g['aggregate']['plant'];b=g['aggregate']['shuffle'];plant=(pct(a['moved_top1_accuracy'])+' / '+pct(a['moved_top5_accuracy'])) if a['moved_rows'] else 'not measured';control=(pct(b['moved_top1_accuracy'])+' / '+pct(b['moved_top5_accuracy'])) if b['moved_rows'] else 'not run';ts=', '.join(f"{r['seconds']:.2f}" for r in g['rows']);table+=f"|{stage['stage']}|{g['certified']}/{g['plants']}|{plant}; {control}|{ts}|\n"
@@ -35,7 +35,7 @@ def main():
    if it and sec is not None:passes.append(dict(tag=rr['tag'],iterations=it,seconds=sec,seconds_per_completed_iteration=sec/it))
   timing.append(dict(stage=stage['stage'],soft_seconds=st,passes=passes,inclusive_seconds=[r['seconds'] for r in g['rows']]))
   if stage['stage'].startswith('pilot') and passes:scaling.append('k'+str(stage['k'])+': '+', '.join(str(z['iterations'])+' iterations in '+f"{z['seconds']:.2f}s" for z in passes))
- ctrl=read(R/'LADDER_CONTROLS1256.json')['rows'];ct='; '.join(f'k{k} '+str(sum(r['k']==k and r['certified'] for r in ctrl))+'/2' for k in (1,2,4,8));anatomy=[]
+ lower=[dict(stage=st['stage'],certified=g['certified'],plants=g['plants'],statuses=[rr['status'] for rr in g['rows']],correct_characters=[rr.get('correct') for rr in g['rows']]) for st,g in grades if st['stage'].startswith('rung')];dump('LOWER_RUNGS1256',dict(utc=utc(),rows=lower,soft_scope='1254soft pass needs full text and card names; T/L100 use pinned1245 exact backend only. L100 supplies896of1027characters.'));lowerbrief='; '.join(z['stage']+': '+str(z['certified'])+'/'+str(z['plants'])+' legal keys ('+', '.join(z['statuses'])+')' for z in lower);ctrl=read(R/'LADDER_CONTROLS1256.json')['rows'];ct='; '.join(f'k{k} '+str(sum(r['k']==k and r['certified'] for r in ctrl))+'/2' for k in (1,2,4,8));anatomy=[]
  for r in p16['rows']:
   if r['type']=='plant' and 'anatomy' in r:
    a=r['anatomy'];anatomy.append(f"{r['tag']}: {a['query_correct_letters']}/{a['unknown_letters']} unknown moves agree on all queried rows, {a['original_correct_letters']}/{a['unknown_letters']} match the original whole move, {a['beam_checks']} round/beam replays")
@@ -48,7 +48,7 @@ def main():
  else:
   answer=f"The highest 2/2 pilot is k={campaign.get('highest_pilot_2of2')}; powered cohort k* is {kstar if kstar else 'not established'} for this converter."
   nexttask='Diagnose the first failing unknown-move level using moved-row and legal-completion ambiguity on fresh supplied-text puzzles.'
- a=p16['aggregate']['plant'];b=p16['aggregate']['shuffle'];lead=f"**{answer}** No new readable text appeared: all K tests supply 1,027 plaintext letters and card names; no Eye input was read, hashed or fitted. CAPPED is UNKNOWN, never model rejection; these component tests supply no owner recovery-gate credit."
+ a=p16['aggregate']['plant'];b=p16['aggregate']['shuffle'];lead=f"**{answer}** {lowerbrief}. No new readable text appeared: all K tests supply 1,027 plaintext letters and card names; no Eye input was read, hashed or fitted. CAPPED is UNKNOWN, never model rejection; these component tests supply no owner recovery-gate credit."
  tracked=f"2026-11-10 | 1256 | soft tables → legal rounding/beam → moved-row folded1245 | 1249 TC/K0, k={','.join(str(x['k']) for x in campaign['done'] if x['stage'].startswith('pilot'))}; cohort k*={kstar if kstar else 'unestablished'} | 1,027 letters and names at K | 600s inclusive, ≤120s soft"
  elapsed=clock('report',True)
  txt=f'''# TCROUND — step1256, lane1
@@ -57,6 +57,8 @@ def main():
 
 {table}
 Cohort call times list four plants followed by two nulls; other rows list plants, except pilot16 which alternates plant/control.
+
+The T and L100 calls use the pinned exact backend because the soft pass requires full text and card names. L100 supplies896characters; capped calls give no known-letter reduction.
 
 Stage 1 passes: 10/10 fresh known-key round trips (10,270 characters), 2/2 injected reset/timing faults rejected, four exhaustive-mode 6–8-card legal-move/certificate sets and maximum scores equal brute force, and {ct}. Each accepted key independently passes literal physical, pull-encoder, decoder, legal-move and all-nine-body checks. Reduced checks establish correctness, not recovery power.
 
@@ -77,9 +79,9 @@ NEXT: {nexttask}
  (ROOT/'notes/TCROUND_20261110.md').write_text(txt);dump('TIMING1256',dict(rows=timing,interpretation='Inclusive600s caps; soft120s cap. Timed caps do not measure unconstrained convergence scaling.'))
  ledger=(ROOT/'notes/IDEAS.md').read_text();summary=f'''We tested whether approximate card tables can be rounded into exact legal moves for practice puzzles.
 The converter passed every required small correctness check and the tests with one, two, four and eight missing moves.
-At sixteen missing moves it certified {p16['certified']} of two fresh puzzles, with the larger tests governed by that result.
-All accepted practice keys reproduced every message exactly, and unfinished searches remain unknown results.
-No readable Eye text appeared, and the next task is to improve the first remaining conversion or recovery obstacle.'''
+With every variable move hidden and the full practice text and card names given, it solved {cohort['certified'] if cohort else 0} of four fresh puzzles and returned no key for either comparison message.
+Hiding the card names made the later searches harder, with their bounded results recorded separately.
+No readable Eye text appeared, and the next task is to teach the approximate method to learn the hidden card names.'''
  ledger=re.sub(r'<!-- BEGIN_DAILY_STEP1256 -->.*?<!-- END_DAILY_STEP1256 -->','<!-- BEGIN_DAILY_STEP1256 -->\n## Daily summary — November 10, 2026, step 1256\n\n'+summary+'\n<!-- END_DAILY_STEP1256 -->',ledger,flags=re.S)
  assert '<!-- BEGIN_TCROUND1256 -->' not in ledger
  ledger+='\n\n<!-- BEGIN_TCROUND1256 -->\n### TCROUND — step1256\n\n|Tier|Hypothesis and expected observation|Test|Result and numerical scope|\n|---|---|---|---|\n'+f"|1|Whole legal moves convert useful soft moved rows into exact practice keys; expect2/2 at k16.|Pinned1254soft tables, legal log-score rounding,r8/beam64,moved-row-first retractable1245SAT;600s inclusive; fresh EN/FI and shuffled text.|UNCLEAR for model exclusion; k16 {p16['certified']}/2 certified; moved top1 {a['moved_top1']}/{a['moved_rows']} plant versus {b['moved_top1']}/{b['moved_rows']} control; cohort k*={kstar if kstar else 'unestablished'}. [Report](TCROUND_20261110.md).|\n\nTracked row: "+tracked+'.\n<!-- END_TCROUND1256 -->\n'
