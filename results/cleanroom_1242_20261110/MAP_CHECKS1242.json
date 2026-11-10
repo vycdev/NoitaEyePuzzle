@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-10T07:20:56.908355+00:00",
+  "rows": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 296, \"routes\": 7, \"scoped_exclusions\": 105}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "exit_code": 0,
+      "stdout": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (7.322625ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (16.854625ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (4.560417ms)\n✔ focus and pinned filters select only their own matches while retaining paths (6.952083ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.855ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (685.930834ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (4.804583ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (0.719791ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (5.349125ms)\n✔ page script references only IDs present in the HTML template (0.969458ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (261.147167ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1009.703084\n",
+      "stderr": ""
+    }
+  ]
+}

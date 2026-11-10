@@ -1,7 +1,7 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** MARATHON112 passed all twelve initial recovery gates with48/48exact practice texts. Complete Eye searches exclude 269,705,620 distinct tested naming choices; the broader copied-action rule remains open.
+**No readable Eye text appeared.** CLEANROOM independently reproduced all 18 S3 windows and the recorded 378-link source hypothesis, with 28/28 known-key model checks. Its broader repeat selection differs; the new decoder and matched controls leave the unknown-key puzzle open.
 
-[Report](notes/MARATHON112_20261110.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/CLEANROOM_20261110.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Test a glyph-derived naming for the copied-action host, with exact key counting and a fresh recovery gate.
+NEXT: Build an incremental SAT oracle that learns conflicting opening-name guesses across all nine bodies, then test it on fresh synthetic messages.

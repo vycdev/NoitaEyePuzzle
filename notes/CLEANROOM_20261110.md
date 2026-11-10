@@ -1,6 +1,6 @@
 # CLEANROOM — step 1242, lane 1
 
-No readable Eye text has appeared. This report is a running checkpoint; the final outcome block will be written after the sealed synthetic ladder and the authorized sensitivity tail.
+No readable Eye text has appeared. The frozen source contract and mechanical model replay exactly; the independent discovery selection differs, and no actual-input decoder is released without its own matched recovery gate.
 
 ## Clock, resources and access
 
@@ -54,11 +54,27 @@ L20 supplies 20 true inner letters per body. OT12 supplies 12 in every body, cov
 The published comparison is descriptive, not a paired-source experiment: ACTDEC's 300-second 1238 results are owner/strict **4/4 vs 2/4 at L20**, **0/4 vs 0/4 at R**; the separately reported 1240 full-bank OT12 result is **2/4 vs 0/4**. The supplied-49 result in 1238 is **4/4 vs 2/4**. Source books and newly planted packets differ here.
 
 <!-- FINAL_OUTCOME1242 -->
-Primary ladder, conditional gates, actual access and historical-root sensitivity: pending sealed completion. No fitted Eye decoder call has been made.
+| Decoder / information | Owner accuracy + legal replay | Strict | Exact | Nulls |
+|---|---:|---:|---:|---|
+| Primary, L20 | 3/4 completed | 2/4 | 2/4 | 0/2 readable |
+| Primary, OT12 | 2/4 completed | 2/4 | 2/4 | 0/2 readable |
+| Primary, R | 0/2 completed; 4 cases unrun | 0/2 | 0/2 | unrun |
+| m3_OT12 | 1/4 | 1/4 | 1/4 | 0/2 readable |
+| m3_R | 0/4 | 0/4 | 0/4 | 0/2 readable |
+| m4_OT12 | 1/4 | 1/4 | 0/4 | 0/2 readable |
+
+Primary outcomes are component diagnostics with the correct EN/FI objective supplied. Their legal iid nulls also have random crib prefixes. Those facts prevent treating the primary table alone as an unlabelled natural-crib actual-input gate, regardless of the L20 accuracy result. Its unchanged outputs, grades and equivalence certificates are preserved. L20 reaches the component three-of-four threshold; the Stage5 continuation is interpreted as no actual-eligible rung powered, consistent with the required research tail and the DIFFERENT-skeleton sensitivity replay. The original R rung completes two plants; two further plants and two nulls are unrun because the next unchanged 600-second call cannot fit the remaining 75-minute stage budget. Unrun answers were not opened for grading.
+
+The prospective correction preserves paired natural first49 strings, every S3 window and border, legacy entries, bridge prefixes, body histograms and no doubles, with at least 30 changed ciphertext cells. These shuffles are structurally matched but are not asserted to be full legal model draws; the primary iid controls provide the separate legal-source diagnostic. The bilingual pipeline uses one fixed 0.5 EN + 0.5 FI conditional objective for every case, constant mode 0 and no true-language routing. The active trigram baseline corrects both primary information gaps prospectively; it is not an experiment isolating their individual effects. Its fourgram successor changes only objective context length on a fresh cohort. Both new child clocks include input parsing and record the winning leaf time; no selected leaf after 600 seconds is retained. Earlier unused preparation plans, including the language-labelled fourgram/bridge-order variants, generated no recovery plants and earn no power credit. Each completed matched cohort is independently sealed before its answers are opened.
+
+Historical sensitivity covers **12 main 1228 designs, 72 completed 1228 tails and 34 exact 1230 hosts**. All **118 Eye host cells and 944 current-parent host cells reject under both source contracts**, across **32,904 orientation/contract checks**. All **3,656 new full chronological positive controls** survive their own source contract. The old 1228 parent cohort differs; this replay uses the exact 1230 parents throughout and does not relabel the old cohort. The first adapter precheck omitted a descriptor-only ALIGN constant; a second caught a Fletcher checksum terminal tied by the expanded source. Both were repaired before any root decision. Fletcher controls retain tied terminals and satisfy both checksums by exact repair on two private payload cells per body. Earlier valid precheck inputs replay byte for byte. These are structural replays, not new unknown-key plaintext fits or broader family exclusions.
+
+**No fitted Eye decoder call and no readable Eye output.** No held-back gate or actual route is released by an unpowered or incomplete pipeline. A conditional eight-case gate runner was built and its refusal on the unpowered OT12 result checked; a missing helper is not the reason for withholding the gate. Gate books remain outside all objective training. REQUEST_DRAFT_1242 records any unfinished routes; nothing is submitted. The A27 v3 gold control passes exactly, 32 reduced exhaustive puzzles agree on 1,216 naming assignments, and all completed selected-output seals are checked.
+
 <!-- END_FINAL_OUTCOME1242 -->
 
 ## Reproduction and receipts
 
-Compact receipts are under `results/cleanroom_1242_20261110/`; task bulk, source bytes, evaluator answers, numeric tables, native inputs/outputs, logs, compiler products and caches are ignored under `generated/cr1242/`. Scripts are prefixed `cr1242_`. PINS1242, READS1242, foundation/search freeze seals and the final generated manifest identify exact bytes, source URLs, seeds and invocation order. Historical root primitives are opened only after both independent foundation freezes and are used solely for the expressly requested sensitivity replay; no old module initialization or source generator executes.
+Compact receipts are under `results/cleanroom_1242_20261110/`; task bulk, source bytes, evaluator answers, numeric tables, native inputs/outputs, logs, compiler products and caches are ignored under `generated/cr1242/`. Scripts are prefixed `cr1242_`. FIXED_MODEL_DATA1242.json preserves the fixed law0 constants, source classes and windows as compact data; its exact spec-byte hash is recorded. PINS1242, READS1242, foundation/search freeze seals and the final generated manifest identify exact bytes, source URLs, seeds and invocation order. Historical root primitives are opened only after both independent foundation freezes and are used solely for the expressly requested sensitivity replay; no old module initialization or source generator executes.
 
 The owner 98%-plus-proven-equivalence rule is unchanged. Capped recovery remains UNKNOWN for family exclusion, and synthetic engineering evidence supplies no actual-input permission by itself.

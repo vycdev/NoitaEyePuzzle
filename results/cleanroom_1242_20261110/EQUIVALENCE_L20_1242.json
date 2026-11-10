@@ -1,0 +1,81 @@
+{
+  "utc": "2026-11-10T07:12:36.555060+00:00",
+  "rows": [
+    {
+      "label": "L20_0",
+      "positive": true,
+      "correct": 1027,
+      "both_legal_keys": true,
+      "both_full_ciphertexts_exact": true,
+      "differences": []
+    },
+    {
+      "label": "L20_1",
+      "positive": true,
+      "correct": 1021,
+      "both_legal_keys": true,
+      "both_full_ciphertexts_exact": true,
+      "differences": [
+        {
+          "body": 5,
+          "cell": 52,
+          "planted": 23,
+          "recovered": 24
+        },
+        {
+          "body": 5,
+          "cell": 53,
+          "planted": 25,
+          "recovered": 23
+        },
+        {
+          "body": 7,
+          "cell": 56,
+          "planted": 23,
+          "recovered": 24
+        },
+        {
+          "body": 7,
+          "cell": 57,
+          "planted": 25,
+          "recovered": 23
+        },
+        {
+          "body": 8,
+          "cell": 55,
+          "planted": 23,
+          "recovered": 24
+        },
+        {
+          "body": 8,
+          "cell": 56,
+          "planted": 25,
+          "recovered": 23
+        }
+      ]
+    },
+    {
+      "label": "L20_3",
+      "positive": true,
+      "correct": 1027,
+      "both_legal_keys": true,
+      "both_full_ciphertexts_exact": true,
+      "differences": []
+    },
+    {
+      "label": "L20_4",
+      "positive": false,
+      "selected_key_legal": true,
+      "selected_reencryption_exact": true,
+      "reference_equivalence_claim": false
+    },
+    {
+      "label": "L20_5",
+      "positive": false,
+      "selected_key_legal": true,
+      "selected_reencryption_exact": true,
+      "reference_equivalence_claim": false
+    }
+  ],
+  "qualification": "Positive certificates check both full legal witnesses independently. A protected null has no planted full-text witness; only its selected leaf, if any, is physically certified."
+}

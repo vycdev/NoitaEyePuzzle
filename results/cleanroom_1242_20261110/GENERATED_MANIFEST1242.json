@@ -1,0 +1,102 @@
+{
+  "utc": "2026-11-10T07:21:32.106535+00:00",
+  "files": 4355,
+  "bytes": 818172025,
+  "parts": [
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART000.json",
+      "sha256": "ea3e7d153ec8a5140934c3ac742adad5f2314db902452b65dc2af2069b8c7a24",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART001.json",
+      "sha256": "13209a87853de970ad9455fc8f486fe3dc7de37a7c46bde81ddae7b850b8320c",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART002.json",
+      "sha256": "05efb03dc7e89fbd42bb6dfbead4a8e5c997af62c4134208cbdf5387296cc60f",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART003.json",
+      "sha256": "0e2775f9d797eda870ed66dd970804e72855c6ffcf7fefeed4b5b6710c9da26d",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART004.json",
+      "sha256": "e9d748d9ab7d388ac15d40af82571d5e4d4d4180e93fa5df49a10c2f1aecf135",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART005.json",
+      "sha256": "1f9e938b5907e0b88cb4f5cd8f675980c166a4e6edb3cbb8144b8599222fbe7e",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART006.json",
+      "sha256": "6baf5e88d2d8bc45738253ee80dc267c8618d7ff20868f79dda789b0e5fcd78c",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART007.json",
+      "sha256": "4039e7ad837d8ac256061e8273442cd472aee38db58a291a37ca692cc8b9c592",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART008.json",
+      "sha256": "5ef57e7ba5f1890fce0249b9ac2baeda847ea63c57e649ecc6f2853960298592",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART009.json",
+      "sha256": "d77c951384472de6e1a884a8e9696effcd3e478e66e9f01b3adc31a4b30152f8",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART010.json",
+      "sha256": "5096b92bf82e51471954c6f1168ffce5342b7db837136cbb6e5abeaabdfc2050",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART011.json",
+      "sha256": "38fd2feb15c7f6e87ffd0d0214ecec8ae0fc40d4c9dd06f559f985b27ea09221",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART012.json",
+      "sha256": "b5fae1e440edaf6a3078cf4a0d77d5ba87ede7c71c130c02a1983ae73988043c",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART013.json",
+      "sha256": "d3ad045c5aea31f0fb460127e0be6786442eaf77be9dba28ce4711a368c403b6",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART014.json",
+      "sha256": "1d13d4841a745955c1aee8e56816790c87028f30445aab1e9392588d38de546e",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART015.json",
+      "sha256": "e7811e9175217869f1e9d28b4def2fd6a3885ea303e30529cae67d2bb651a271",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART016.json",
+      "sha256": "6cb2e561eb18cee78480c4ea867e7ebb33e94a91dd903ebfd764f451a8ad8411",
+      "files": 256
+    },
+    {
+      "path": "results/cleanroom_1242_20261110/GENERATED_MANIFEST1242_PART017.json",
+      "sha256": "c6755182eca71fd47a5f69b4624124787dee6df5907e9ed89c0cc97187c6f2fb",
+      "files": 3
+    }
+  ],
+  "dependencies": {
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "platform": "darwin"
+  },
+  "reproduction": "Restore authenticated raw/known-key/source bytes by PINS/SOURCES/manifests into an empty task clone. Run cr1242_skeleton.py,cr1242_model.py,cr1242_ties.py,then cr1242_foundations.py. Compile cr1242_search.cpp; cr1242_run.py prepare/controls/pilot_make/pilot_run/pilot_grade/ladder_make; run L20,OT12and bounded cr1242_primary.py finish/grade. Historical root replay: compile cr1242_root_replay.cpp,then prepare/run. Objective preparation: cr1242_rounds.py prepare1,cr1242_mix.py prepare/controls3/controls4; prospective matched freezes then cr1242_matched.py make/run/grade for the named completed cohorts. Preserve all old outputs; do not rerun into this populated directory. Native caps and node counts depend on machine load."
+}
