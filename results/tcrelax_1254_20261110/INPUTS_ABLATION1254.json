@@ -1,0 +1,158 @@
+{
+  "cap": 300,
+  "cases": [
+    {
+      "answer": {
+        "bytes": 34492,
+        "path": "generated/rx1254/answers/ablation_EN.json",
+        "sha256": "a171d7d3ccd80c95a08927e876a9c5907acae14aef3d248846031fd4c4564770"
+      },
+      "arm": "space",
+      "input": {
+        "bytes": 63785,
+        "path": "generated/rx1254/inputs/ablation_space_EN.json",
+        "sha256": "47a5d8322fc51bb9e77d055799d88570c72f2b6dad0ade22d05942fccb757428"
+      },
+      "language": "EN",
+      "seed": 1254000005000,
+      "supplied": 26,
+      "tag": "ablation_space_EN",
+      "type": "plant",
+      "unknown": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        23,
+        25
+      ]
+    },
+    {
+      "answer": {
+        "bytes": 34492,
+        "path": "generated/rx1254/answers/ablation_EN.json",
+        "sha256": "a171d7d3ccd80c95a08927e876a9c5907acae14aef3d248846031fd4c4564770"
+      },
+      "arm": "next_order_l",
+      "input": {
+        "bytes": 63785,
+        "path": "generated/rx1254/inputs/ablation_next_order_l_EN.json",
+        "sha256": "2fb01d864eb87fd878289689e293987fdf5d41309b3319fb9e510dcdba1f53e2"
+      },
+      "language": "EN",
+      "seed": 1254000005000,
+      "supplied": 11,
+      "tag": "ablation_next_order_l_EN",
+      "type": "plant",
+      "unknown": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        23,
+        25,
+        26
+      ]
+    },
+    {
+      "answer": {
+        "bytes": 34580,
+        "path": "generated/rx1254/answers/ablation_FI.json",
+        "sha256": "b805e87d60e27a7f2c1b173bbd3b5b2060bc37afd1829474e84158beb7f1b6d4"
+      },
+      "arm": "space",
+      "input": {
+        "bytes": 63762,
+        "path": "generated/rx1254/inputs/ablation_space_FI.json",
+        "sha256": "f60249653f143c495ff005dd44173e2a17454832a9fb96379d768476ad532b1b"
+      },
+      "language": "FI",
+      "seed": 1254000005001,
+      "supplied": 26,
+      "tag": "ablation_space_FI",
+      "type": "plant",
+      "unknown": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        23,
+        25
+      ]
+    },
+    {
+      "answer": {
+        "bytes": 34580,
+        "path": "generated/rx1254/answers/ablation_FI.json",
+        "sha256": "b805e87d60e27a7f2c1b173bbd3b5b2060bc37afd1829474e84158beb7f1b6d4"
+      },
+      "arm": "next_order_l",
+      "input": {
+        "bytes": 63762,
+        "path": "generated/rx1254/inputs/ablation_next_order_l_FI.json",
+        "sha256": "ad86fb257719be0b92ad5c8e7201cbd7e6909dbbb084d558bb745e726e0d4ff5"
+      },
+      "language": "FI",
+      "seed": 1254000005001,
+      "supplied": 11,
+      "tag": "ablation_next_order_l_FI",
+      "type": "plant",
+      "unknown": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        23,
+        25,
+        26
+      ]
+    }
+  ],
+  "controller": {
+    "bytes": 2424,
+    "path": "scripts/rx1254_ablation.py",
+    "sha256": "cb63de5e4308f15d93e5c80648a88d152ee300b9a3876c8fefe809d104ce748f"
+  },
+  "fair_conditioning": "Exactly16 unknowns each; same paired plants: first17 minus space versus first17 minus l(index11), the original first16 baseline.",
+  "solver": "Frozen1245 folded matrix SAT; no new relaxation/assumptions.",
+  "utc": "2026-11-10T12:58:04.552802+00:00",
+  "workers": 2
+}
