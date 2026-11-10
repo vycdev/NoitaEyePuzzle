@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-10T04:47:28.222302+00:00",
+  "reason": "Legacy adapter used wrong first3ENTRYcoordinates; stop before any further legacy Eye call. Block future owned binary launches with a temporary task-local exit77stub and signal only child PIDs recorded in this task journal.",
+  "owned_children": [
+    {
+      "pid": 64278,
+      "label": "TAIL0_GATE_TAIL0_random0",
+      "outcome": "PermissionError(1, 'Operation not permitted')"
+    },
+    {
+      "pid": 64291,
+      "label": "TAIL0_GATE_TAIL0_shuffle1",
+      "outcome": "PermissionError(1, 'Operation not permitted')"
+    }
+  ],
+  "archived_binary": "generated/m113_1243/pins/legacy_tail_decoder_core",
+  "sha256": "911540243843340714d5475dfc5a287a8e73f386276f2c079bb54663721cec1c",
+  "exact_parent_lookup": "Sandbox denied ps even for an exact owned child; returned no process metadata. No unrelated process inspected or touched."
+}
