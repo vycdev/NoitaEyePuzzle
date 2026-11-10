@@ -1,0 +1,108 @@
+{
+  "alias_check_pin": {
+    "bytes": 918,
+    "path": "results/fixedpts_1271_20261110/FINAL_ALIAS_CHECK.json",
+    "sha256": "b2f351d6790a0d1bb05743277250d17ee0cc07689d42cd3e9980bc5d67e3d756"
+  },
+  "branch_pin": {
+    "bytes": 39294,
+    "path": "results/fixedpts_1271_20261110/BRANCHES.json",
+    "sha256": "68405fb2359fc7a688728aa8b21f1edf148e9dede154edc0049a9a8ea845a6e0"
+  },
+  "code": [
+    {
+      "bytes": 7894,
+      "path": "scripts/fx1271_common.py",
+      "sha256": "bb3f09d155e0e4b6c193649c0e7da842a22217cbd76115be553c1ece2257d710"
+    },
+    {
+      "bytes": 6602,
+      "path": "scripts/fx1271_measure.py",
+      "sha256": "3ddff431451d5c6f3ad47ec97dc9c711942ec1bd8741de59c31c43b9a50a0ffe"
+    },
+    {
+      "bytes": 2713,
+      "path": "scripts/fx1271_fast.cpp",
+      "sha256": "d698ff618ea8eb0ec0379321107a32a54d12744e5f75dfa5bf8e7c5c774748b1"
+    },
+    {
+      "bytes": 2528,
+      "path": "scripts/fx1271_fastcheck.py",
+      "sha256": "c3732a2d25ca58010f71b951ffa41e1a324f1c5e2e77154a8893edf02421a1f6"
+    },
+    {
+      "bytes": 9889,
+      "path": "scripts/fx1271_controls.py",
+      "sha256": "6298724427bf689c3ff6b24179984a6e71de174dd553f2788a09882c7f6e1b19"
+    },
+    {
+      "bytes": 5415,
+      "path": "scripts/fx1271_sources.py",
+      "sha256": "1a13d4e1b0e73506c973efc83ba47a7e057851a611c5bd1c0f85802f696533aa"
+    },
+    {
+      "bytes": 1510,
+      "path": "scripts/fx1271_aliascheck.py",
+      "sha256": "4deddc8fac16f7a3cf6b80ee4a46a5c54fd5a6caf8c07c3372f2623d9a81979c"
+    },
+    {
+      "bytes": 2367,
+      "path": "scripts/fx1271_driver.py",
+      "sha256": "156fad399e1f419cdf08b45a264b6df2b7d99c82ccc8fbf1ceb49f6188484dd8"
+    }
+  ],
+  "correction": 6,
+  "decision_pin": {
+    "bytes": 395,
+    "path": "results/fixedpts_1271_20261110/STAGE1_DECISION.json",
+    "sha256": "684bab8744c823f428aa278d5970d3fa43201790660e5926f55cd10a4eb4813e"
+  },
+  "descriptive_laws": [
+    "W8",
+    "L1249"
+  ],
+  "eye_decoder_calls": 0,
+  "eye_key_fits": 0,
+  "geometry": "Selected1267 S3 original18 windows, fixed opening+mask background, edits(6,70),(7,83); same1269 implied mode0 maps and reduced-product-length formula.",
+  "keys": "Exact1262 priors, random reset names, readers3a, all729 no-double conditioning; W(s) is perturbation T support after+1, not full move U support.",
+  "laws_for_rejection": [
+    "C0nd",
+    "W16",
+    "W12"
+  ],
+  "main": {
+    "condition": "pilot passes",
+    "fallback_per_law_per_language": 2048,
+    "fallback_rule": "After pilot rate, choose2048 only if40960 packets at the slower observed per-packet pilot rate plus600s closeout reserve would exceed8950 charged seconds. Freeze chosen N before any main draw.",
+    "per_law_per_language": 4096,
+    "sensitivity": "Reuse same controls for min and max Eye statistic over all940 S3 branches, descriptive sensitivity; no new packets and no added rejection decisions.",
+    "store": "Per-packet scalar statistics only, no synthetic packet plaintext/ciphertext/key dumps."
+  },
+  "p": "(1 + number of controls >= Eye)/(N+1), ties included",
+  "parallel_compute_workers": 1,
+  "pilot": {
+    "heldout_laws": [
+      "W8",
+      "L1249"
+    ],
+    "heldout_per_law_language": 10,
+    "pass_rule": "At least6/10 W8 stand-ins have raw upper-tail p<0.0017 against same-language C0nd reference, in EACH language. L1249 descriptive only.",
+    "reference_law": "C0nd",
+    "reference_per_language": 2048,
+    "threshold": 0.0017
+  },
+  "reject": "Corrected p < 0.01 in BOTH languages for a law; untested widths and priors stay open.",
+  "seeds": "1271000000000+phase*10^9+I(FI)*10^8+index; phase reference1/standin2/main3/check4. Key seed adds10^7*(law order+1), laws C0nd,W16,W12,W8,L1249. Index alternates books.",
+  "slow_calls": "Timed, reaped sequential batch children; no detach.",
+  "source": "A27 accent-folded prose; earliest-cell projection onto full original equality+background geometry, then two different-letter physical mutations; two alias-checked fresh works/language, equal alternation; no cipher-based selection.",
+  "source_pin": {
+    "bytes": 6251,
+    "path": "results/fixedpts_1271_20261110/SOURCES.json",
+    "sha256": "e479d39c2c96a0f1fd30328a8a39e469555cb49de415a3f0494ae3333280727d"
+  },
+  "statistic": "fixed_per_nonzero_run",
+  "tail": "one-sided upper",
+  "trim": 0,
+  "version": "fx1271-v1",
+  "worker_limit": 2
+}
