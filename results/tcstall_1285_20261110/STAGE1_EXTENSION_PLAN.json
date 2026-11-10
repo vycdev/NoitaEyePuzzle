@@ -1,0 +1,18 @@
+{
+  "before_primary_diagnostic_verdict": true,
+  "cap_each": 600,
+  "cases": [
+    "FI83",
+    "FI62"
+  ],
+  "code": {
+    "bytes": 7474,
+    "path": "scripts/ts1285_diagnostic.py",
+    "sha256": "3c56764a2e822b92dd80a9acef931b6a125c0e7c5204d91da9bd4a1836472c00"
+  },
+  "only_if_primary_has_no_depth20_witness": true,
+  "original_stage_start_preserved": true,
+  "reason": "Zero-snapshot bidirectional run keeps returning SAT models rejected by lazy gate refinement. Test exact eager gate rows through depth20, while preserving lazy later layers and all legal move/name domains.",
+  "stage_seconds_limit": 3600,
+  "utc": "2026-11-10T22:57:37.718278+00:00"
+}

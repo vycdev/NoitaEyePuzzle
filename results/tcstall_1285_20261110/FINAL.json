@@ -1,0 +1,146 @@
+{
+  "cause": "Native SAT on coupled move products; decisive cause unresolved. Names-only, phase allocation, layer splitting, unread representatives and eager product controls do not clear depth20 within tested budgets.",
+  "code_at_closeout": [
+    {
+      "bytes": 3730,
+      "path": "scripts/ts1285_audit.py",
+      "sha256": "89af5ea7f61f5a178eabc5bce1f447cec4c324fce90d7d5803305b47bcf083b5"
+    },
+    {
+      "bytes": 5286,
+      "path": "scripts/ts1285_common.py",
+      "sha256": "2d7e1bdb7949494edfff5d8950503fac1f922244b46f670b9cab0c85b2eb3a64"
+    },
+    {
+      "bytes": 7474,
+      "path": "scripts/ts1285_diagnostic.py",
+      "sha256": "3c56764a2e822b92dd80a9acef931b6a125c0e7c5204d91da9bd4a1836472c00"
+    },
+    {
+      "bytes": 483,
+      "path": "scripts/ts1285_eager_case.py",
+      "sha256": "ebe6a347733958d1a03858d84e7f003ac40e248c2d573299cd77625670dad0ea"
+    },
+    {
+      "bytes": 1077,
+      "path": "scripts/ts1285_refit.py",
+      "sha256": "762b19b5b913ce9d5f9ab1c39de75dec7016bf58806cf5a78ff951ff0162c776"
+    },
+    {
+      "bytes": 1843,
+      "path": "scripts/ts1285_run.py",
+      "sha256": "72a38957dc7545e5b3732f0d9d0c2007373d095d8ff92b4a110b5ffd1847c636"
+    },
+    {
+      "bytes": 3624,
+      "path": "scripts/ts1285_setup.py",
+      "sha256": "8895b2d27b8e8720198422f408b6c7cdf72afac7b6f91a5faf420b147b146254"
+    },
+    {
+      "bytes": 3283,
+      "path": "scripts/ts1285_solver.py",
+      "sha256": "8e856f644d3c168b12c50dbedbf9a84dc2d69ee762ce36fe2a21bf589487379a"
+    },
+    {
+      "bytes": 2439,
+      "path": "scripts/ts1285_stage1.py",
+      "sha256": "1e93830a8c32dde68b37f4c27c25915dafc055fc25636746d5d78d39cb2b750c"
+    },
+    {
+      "bytes": 1467,
+      "path": "scripts/ts1285_stage1_finish.py",
+      "sha256": "806e0b15e3997c4f7e709b10fdab0c352fcb8950ffd7e454d88660aa2794ee5d"
+    },
+    {
+      "bytes": 3198,
+      "path": "scripts/ts1285_tables.py",
+      "sha256": "10d45a4b49226fb90fe8394e3658d5dba0130471d06b13d3e0493ffafca4bb88"
+    }
+  ],
+  "diagnostic_stage_seconds": 3188.2604145000223,
+  "diagnostic_toggles": {
+    "depth20_certified": 0,
+    "full_certified": 0,
+    "tested": 10
+  },
+  "elapsed_conservative_awake_seconds": 4076.944302,
+  "enumeration": {
+    "duplication_rate": "UNMEASURED",
+    "limit": 1000,
+    "seconds": 235.26348579197656,
+    "valid_partial_keys": 0
+  },
+  "eye_access": false,
+  "fresh": {
+    "certified": 0,
+    "nulls_tested": 0,
+    "tested": 0
+  },
+  "hard_limit_seconds": 12600,
+  "names_unknown_k26": {
+    "budget_planned": 1500,
+    "certified": 0,
+    "nulls_tested": 0,
+    "reason": "Stage1 stop rule bars later stages.",
+    "tested": 0
+  },
+  "new_readable_text": false,
+  "only_supplied_practice_text_verified": true,
+  "owner_gate_credit": 0,
+  "proven_equivalence": {
+    "answer_access": false,
+    "equivalent_key_count_lower_bound": "2402705188004467328665456058981055361",
+    "independent_unused_letters": 6,
+    "log2_lower_bound": 120.8540710565491,
+    "nonreader_sites": 56,
+    "per_letter_legal_options_lower_bound": 1157311,
+    "proof": "Choose identity, either orientation of each 3cycle, or any of the three two-swap pairings on four nonreader sites. Such moves fix every reader and obey the legal no-adjacent-emission rule. All six letters are absent before message terminals, so their moves never affect any later emission; their choices are independent. This degree of freedom alone does not establish the cause of a timed search failure.",
+    "unused_letters": [
+      2,
+      5,
+      16,
+      22,
+      23,
+      25
+    ]
+  },
+  "qualification8": {
+    "certified": 1,
+    "seconds": 352.2388957499061,
+    "tested": 1
+  },
+  "replay": {
+    "children_launched": 17,
+    "children_reaped": 17,
+    "full_certificates": 5,
+    "literal_physical_cycle_replay": true,
+    "pins": true,
+    "prefix_characters": 3960,
+    "prefix_checks": 74,
+    "seals": true,
+    "status": "PASS"
+  },
+  "roundtrips": {
+    "certified": 3,
+    "characters": 3081,
+    "tested": 3
+  },
+  "scientific_status": "NO_REPAIR_PASSED_DIAGNOSTIC_GATE_FAILED",
+  "stage2": {
+    "reason": "Task requires stop when Stage1 fails; no repair qualification, toy/wrong-name checks or name curve.",
+    "tested": 0
+  },
+  "start": "2026-11-10T22:10:16+00:00",
+  "true62_oracles": {
+    "EN_seconds": 276.3644425839884,
+    "FI_seconds": 585.6999926249264,
+    "certified": 1,
+    "tested": 2
+  },
+  "true83_FI": {
+    "certified": 0,
+    "seconds": 586.6108907919843,
+    "tested": 1
+  },
+  "utc": "2026-11-10T23:18:12.944287+00:00"
+}
