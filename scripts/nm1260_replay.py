@@ -20,7 +20,7 @@ def restore():
 
 
 def main():
- clock('input_only_replay');fetched=restore() if '--fetch-sources' in sys.argv else [];rows=[];replayed={}
+ event('REPLAY_CLOCK1260',dict(stage='input_only_replay',scope='No search; deadline-independent input/certificate audit'));fetched=restore() if '--fetch-sources' in sys.argv else [];rows=[];replayed={}
  for i in range(10):
   p,a=plant('EN' if i<5 else 'FI',1260000001000+i,0,30,'K');tag=f'roundtrip{i}';write(G/'replay'/(tag+'.json'),p);assert pin(G/'replay'/(tag+'.json'))['sha256']==pin(G/'inputs'/(tag+'.json'))['sha256'];rows.append(tag)
  for k in (1,4,8):
