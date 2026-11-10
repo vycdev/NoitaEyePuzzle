@@ -36,7 +36,7 @@ def audit():
    if re.search('title|work_name|^work$',k,re.I):titles.add(norm(x))
    numeric.update(int(v)for v in re.findall(r'(?<![\w])(?:PG[:_ -]?)?(\d{1,6})(?![\w])',x,re.I))
    numeric.update(int(v)for v in re.findall(r'gutenberg.org/(?:cache/epub/|ebooks/|files/)(\d+)',x))
-   if x.startswith('WS:'):ids.add(norm(x[3:]))
+   if x.startswith('WS:'):ids.add(norm(re.sub(r'^fi:','',x[3:],flags=re.I)))
    from urllib.parse import unquote
    ids.update(norm(unquote(v))for v in re.findall(r'fi.wikisource.org/wiki/([^\s"<>]+)',x))
  for p in names:
