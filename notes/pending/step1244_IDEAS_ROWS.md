@@ -1,4 +1,4 @@
-Only the synthetic Rautatie case returned complete text, with 1,005 of 1,027 characters correct, and the four-book gate finished with 0 of four cases meeting the owner's 98 percent plus proven equivalence rule. Neither null produced complete readable text, no Eye input was read, and the long job remained unsubmitted while 6 fresh development searches without opening cribs produced 0 complete texts.
+In the gate, only the synthetic Rautatie case returned complete text, with 1,005 of 1,027 characters correct, and the four-book gate finished with 0 of four cases meeting the owner's 98 percent plus proven equivalence rule. Neither null produced complete readable text, no Eye input was read, and the long job remained unsubmitted while 6 fresh development searches without opening cribs produced 0 complete texts.
 
 |Tier|Hypothesis|Test and expected observation|Result|Numerical scope|Receipt|
 |---|---|---|---|---|---|
