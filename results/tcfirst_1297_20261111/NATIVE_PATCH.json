@@ -1,0 +1,44 @@
+{
+  "base": {
+    "bytes": 11061,
+    "path": "scripts/tq1283_search.cpp",
+    "sha256": "8fd09d62e49d4934210e5d363d8876055b9b4b498285114e49ee756fe15b7925"
+  },
+  "binary": {
+    "bytes": 96248,
+    "path": "generated/tf1297/search",
+    "sha256": "edc647b98c4c5dda334d9ca09e9548c37754818e8d2412ce7cee8289884aadf9"
+  },
+  "derived": {
+    "bytes": 11324,
+    "path": "generated/tf1297/search.cpp",
+    "sha256": "5341bc983f6a193842553dde1a28e21502b77a1a3ac671260931233f6daa4c8c"
+  },
+  "replacements": [
+    [
+      "mt19937_64 rng;",
+      "mt19937_64 rng; vector<int> fixednames;"
+    ],
+    [
+      "for(int j=0;j<a;++j)k.t.push_back(randomrow(j));return k;",
+      "for(int j=0;j<a;++j)k.t.push_back(randomrow(j)); if(!fixednames.empty())k.q=fixednames; return k;"
+    ],
+    [
+      "Key fitnames(Key k,const vector<vector<int>>&text){",
+      "Key fitnames(Key k,const vector<vector<int>>&text){\n if(!fixednames.empty())return k;"
+    ],
+    [
+      "if(mode<35){int x=ri(n),y=ri(n-1);if(y>=x)++y;swap(k.q[x],k.q[y]);}",
+      "if(mode<35){int x=ri(n),y=ri(n-1);if(y>=x)++y;if(fixednames.empty())swap(k.q[x],k.q[y]);}"
+    ],
+    [
+      "Key current=randomkey();ifstream warm(argv[6]);",
+      "ifstream nf(string(argv[6])+\".names\"); if(nf){fixednames.resize(n);for(int&x:fixednames)nf>>x;}\n Key current=randomkey();ifstream warm(argv[6]);"
+    ],
+    [
+      "Eval ce=evaluate(current),best=ce;",
+      "if(!fixednames.empty())current.q=fixednames;\n Eval ce=evaluate(current),best=ce;"
+    ]
+  ],
+  "scope": "Only clamped naming: name-swap/Hungarian proposals become no-ops; fresh restarts retain names. Move proposals, score, LM, temperature and candidate selection unchanged."
+}
