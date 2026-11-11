@@ -1,0 +1,159 @@
+{
+  "LM": {
+    "models": [
+      {
+        "heldout": "PG:74896",
+        "heldout_bits_per_letter": 2.3961871246177675,
+        "heldout_letters": 398576,
+        "language": "en",
+        "native_table": {
+          "bytes": 4415040,
+          "path": "generated/tt1298/lm_en.bin",
+          "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+        },
+        "tables": {
+          "bytes": 4416014,
+          "path": "generated/tt1298/lm_en.npz",
+          "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+        },
+        "training": [
+          "PG:75157",
+          "PG:75164"
+        ],
+        "training_letters": 686766
+      },
+      {
+        "heldout": "WS:fi:Lehmus",
+        "heldout_bits_per_letter": 2.720102435874054,
+        "heldout_letters": 13969,
+        "language": "fi",
+        "native_table": {
+          "bytes": 4415040,
+          "path": "generated/tt1298/lm_fi.bin",
+          "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+        },
+        "tables": {
+          "bytes": 4416014,
+          "path": "generated/tt1298/lm_fi.npz",
+          "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+        },
+        "training": [
+          "WS:fi:Naisten_etuja_koskevat_kysymykset_viime_valtiopäivillä",
+          "WS:fi:Kymmenniekka"
+        ],
+        "training_letters": 33260
+      }
+    ],
+    "order": 4,
+    "smoothing": "recursive interpolation, concentration 10; unigram alpha .1",
+    "training_plant_disjoint": true
+  },
+  "binary": {
+    "bytes": 96504,
+    "path": "generated/tt1298/search",
+    "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+  },
+  "fresh_job": "Only if rule qualifies:4 fresh source-disjoint plants(2EN2FI),2nulls,14worker-hours/case,at most2workers; answers never opened by job;48h request.",
+  "frozen_utc": "2026-11-11T03:13:31.073740+00:00",
+  "job_rule": "let gap(t) = true LM - best LM at time t. A rung qualifies if (a) in both seeds gap(2,400 s) <= 0.6 x gap(300 s), and (b) a least-squares line of gap against log2(t) over 300-2,400 s, taken from the slower seed, reaches 0 by 14 worker-hours; or if any pilot run returns a certified legal key with at least 1,007/1,027 correct. If several rungs qualify, the job uses the one with the fewest known letters. If none qualifies, request no job.",
+  "known25": "257 prefix characters: floor(length/4) per message, then add four prefix cells by decreasing fractional remainder, message index breaks ties; no hidden suffix or true names supplied.",
+  "long_run_form": "Back-to-back inclusive 1200s calls; segment1 uses original initialization; odd segments>=3 warm-start from retained best; every even segment uses a fresh restart instead; retain the better under original certificate/objective selection. Original internal 100k-proposal reheat and 3-best/1-fresh cycle unchanged. Each fresh known-prefix call retains <=120s/480-iteration smoother and exact rounding. 3s end reserve unchanged.",
+  "null": {
+    "input": "fi25_shuffle",
+    "known": 257,
+    "rung": "null",
+    "seed": 1298010,
+    "tag": "fi25_shuffle"
+  },
+  "null_readability": "1283 frozen A27v3; on FI diagnostic only, v4 ready:false. Stop on any null certificate or accepted projection. No validated FI readable-null claim.",
+  "original_protocol": {
+    "bytes": 9614,
+    "path": "results/tcladder_1283_20261110/v2/PROTOCOL.json",
+    "sha256": "db3e2bb9d3126674234686a3f93b5bdce5d815859769eedaf57e1e11825e9c6a"
+  },
+  "owner_gate_credit": 0,
+  "p83_credit": 0,
+  "pilot": [
+    {
+      "input": "p29_en",
+      "known": 0,
+      "rung": "en0",
+      "seed": 1298001,
+      "tag": "en0_seed1"
+    },
+    {
+      "input": "p29_en",
+      "known": 0,
+      "rung": "en0",
+      "seed": 1298002,
+      "tag": "en0_seed2"
+    },
+    {
+      "input": "fi25",
+      "known": 257,
+      "rung": "fi25",
+      "seed": 1298001,
+      "tag": "fi25_seed1"
+    },
+    {
+      "input": "fi25",
+      "known": 257,
+      "rung": "fi25",
+      "seed": 1298002,
+      "tag": "fi25_seed2"
+    },
+    {
+      "input": "p29_en_known50",
+      "known": 511,
+      "rung": "en50",
+      "seed": 1298001,
+      "tag": "en50_seed1"
+    },
+    {
+      "input": "p29_en_known50",
+      "known": 511,
+      "rung": "en50",
+      "seed": 1298002,
+      "tag": "en50_seed2"
+    }
+  ],
+  "pins": [
+    {
+      "bytes": 2821,
+      "path": "scripts/tt1298_audit.py",
+      "sha256": "ddfc46287b6da5268d63ff2e5d120a296e102f3459569dde2b166d18ad4a60fa"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1298_child.py",
+      "sha256": "85dcb32be1b095cc159f8f90571c33618a3358ffe201cc9f64c5672431c399c3"
+    },
+    {
+      "bytes": 2978,
+      "path": "scripts/tt1298_common.py",
+      "sha256": "ff3cc67ebfdc2f0f6277420429eec527ff57e08b0d6b28251ec605a287b7651c"
+    },
+    {
+      "bytes": 12532,
+      "path": "scripts/tt1298_run.py",
+      "sha256": "e08cc36ae60372c39cd3c71e4167ec291225a91e56603fa230588af057216775"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 5142,
+      "path": "scripts/tt1298_setup.py",
+      "sha256": "085e789341e2a8bdfb70b6bec5228f33b332e362239a7a01a1968297516b0503"
+    }
+  ],
+  "seed_rule": "Both smoother and native RNG use listed seed+100000*(segment-1); original replay uses1283.",
+  "segment_seconds": 1200,
+  "segments": 2,
+  "selection": "Best LM in the job rule means LM of the unchanged selected best-score state, with certificate priority; trajectory logs every150 inclusive seconds. Final3s release reserve holds the final candidate through nominal segment endpoint.",
+  "slower_seed": "Seed with larger gap at2400; ties larger gap300 then seed number. OLS uses all150s snapshots from300 through2400 inclusive. Nonnegative slope has no finite crossing unless gap already<=0.",
+  "start_utc": "2026-11-11T02:47:45+00:00",
+  "workers": 2
+}
