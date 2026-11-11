@@ -7,11 +7,18 @@ def run(record=False):
     prot=read(R/'PROTOCOL.json')
     for p in prot['pins']:assert pin(ROOT/p['path'])==p
     for k in ('beam_binary','old_protocol','LM'):assert pin(ROOT/prot[k]['path'])==prot[k]
+    oldbeam=read(ROOT/prot['old_protocol']['path'])
+    for pp in oldbeam['pins']:assert pin(ROOT/pp['path'])==pp
     restored=read(R/'RESTORE.json')
     for p in restored['pins']:assert pin(ROOT/p['path'])==p
     for row in restored['language_tables']:assert pin(ROOT/row['table']['path'])==row['table']
     for row in restored['regenerated']:
         for k in ('input','answer'):assert pin(ROOT/row[k]['path'])==row[k]
+    oldrestore=read(ROOT/'results/tcbeam_1291_20261111/v2/RESTORE.json')
+    for new,old in zip(restored['regenerated'],oldrestore['regenerated']):
+        assert new['tag']==old['tag']
+        for k in ('input','answer'):
+            assert new[k]['sha256']==old[k]['sha256'] and new[k]['bytes']==old[k]['bytes']
     assert [r['legal_set'] for r in read(R/'TOY.json')['rows']]==[83520,20880,5400]
     chars=0
     for j in range(6):
