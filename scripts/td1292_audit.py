@@ -56,6 +56,9 @@ def deck_structure():
 
 def run():
  clock('audit_before');protocol=read(R/'PROTOCOL.json')
+ import scipy
+ clocks=[json.loads(v) for v in (R/'CLOCK.jsonl').read_text().splitlines()]
+ dump('ENVIRONMENT',dict(python=sys.version,executable=sys.executable,numpy=np.__version__,scipy=scipy.__version__,platform=sys.platform,worker_limit=2,numerical_thread_environment={k:os.environ[k] for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS')},minimum_recorded_free_bytes=min(v['free_bytes'] for v in clocks),compiler=read(R/'PINS.json')['compiler'],installs=0,awake_charge='UTC elapsed from01:38:34, conservatively charged as awake on the nonsleeping Mac;12600s limit'))
  dump('DECK_STRUCTURE',deck_structure())
  for p in protocol['pins']:assert pin(ROOT/p['path'])==p
  for p in protocol['inherited']['inherited']:assert pin(ROOT/p['path'])==p
@@ -65,7 +68,7 @@ def run():
   pt,draws=source((ROOT/b['body']['path']).read_text(),ans['seed'],ans['kind']=='shuffled');key,tries=keygen(ans['seed']+10**13,p['n'])
   assert pt==ans['plaintext'] and draws==ans['draw_offsets'] and key==ans['key'] and tries==ans['rejection_attempts'];assert encrypt(pt,key,p['n'])==p['ciphertext'];assert decrypt(p['ciphertext'],key,p['n'])==pt
   assert pin(G/'inputs'/(tag+'.json'))==rec['input'];assert pin(G/'answers'/(tag+'.json'))==rec['answer'];regenerated.append(tag)
- rows=read(R/'SUMMARY.json')['rows'];checked=[];reading=[];features,independent,readingpins=readability()
+ rows=read(R/'SUMMARY.json')['rows'];checked=[];reading=[];key_diagnostics=[];features,independent,readingpins=readability()
  for row in rows:
   tag=row['tag'];out=read(G/'outputs'/(tag+'.json'));p=read(G/'inputs'/(tag+'.json'));ans=read(G/'answers'/(tag+'.json'));seal=read(R/(row['seal']+'.json'));s=next(s for s in seal['rows'] if s['tag']==tag)
   assert pin(G/'outputs'/(tag+'.json'))==s['output']
@@ -78,8 +81,16 @@ def run():
   assert row['success']==(row['certified'] and row['characters_correct']>=1007)
   f=features(out['plaintext']);g=independent(out['plaintext']);assert all(abs(f[k]-g[k])<1e-7 for k in f)
   reading.append(dict(tag=tag,kind=row['kind'],language=row['language'],certified=row['certified'],EN_v3=f,EN_v3_valid_readable=row['certified'] and f['accepted_v3'],FI_scope='EN diagnostic only; no validated FI readability rule' if row['language']=='fi' else None))
+  def actionstats(key):
+   return dict(identity_rows=sum(t==list(range(p['n'])) for t in key['T']),exact_planted_rows=sum(t==u for t,u in zip(key['T'],ans['key']['T'])),support_sizes=[sum(i!=v for i,v in enumerate(t)) for t in key['T']])
+  kd=dict(tag=tag,selected=actionstats(out['key']),planted=actionstats(ans['key']),used_letters=sorted({x for r in ans['plaintext'] for x in r}))
+  path=G/'outputs'/(tag+'.warm')
+  if path.exists():
+   vals=list(map(int,path.read_text().split()));n=p['n'];kd['warm']=actionstats(dict(q=vals[:n],T=[vals[n+j*n:n+(j+1)*n] for j in range(27)]))
+  key_diagnostics.append(kd)
   checked.append(tag)
  dump('READABILITY',dict(pins=readingpins,rows=reading,scope='Unchanged1283 ENv3; independent scalar recount agrees. Readability is evaluated separately from physical validity and plaintext recovery. No FI validation credit.'))
+ dump('KEY_DIAGNOSTICS',dict(rows=key_diagnostics,scope='Post-seal diagnostics only. Exact planted action equality is not required for recovery: unused or equivalent actions can differ.'))
  fresh=[r for r in rows if r['tag'].startswith('fresh')]
  if fresh:
   latestseal=max(read(R/(r['seal']+'.json'))['sealed_utc'] for r in fresh)
