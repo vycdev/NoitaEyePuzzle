@@ -132,7 +132,7 @@ NEXT: {nxt}
    node['limits']+=' Step1300 domains are exact but finite-width pruning is heuristic; early supplied-text LM ties make neutral tie ranking uninformative. Names-unknown frontier unchanged.'
    node['next']=nxt
  write(mp,data)
+ print(json.dumps(summary),flush=True)
  files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()];dump('BULK_MANIFEST',dict(files=files,bytes=sum(p['bytes']for p in files),regeneration='In clean owned storage: python -B scripts/to1300_run.py setup; python -B scripts/to1300_run.py pilot 0; python -B scripts/to1300_wrong.py; python -B scripts/to1300_finish.py. Use lane venv Python; pinned public1283 sources and copied1297 packets/tables are verified. Timed beam output is not guaranteed bitwise identical.',dependencies='Python3.12,numpy,clang++; no installations',synthetic_only=True))
  dump('CLOSE',dict(utc=utc(),awake_seconds=clock('closeout_checkpoint'),free_bytes=shutil.disk_usage(ROOT).free,note_words=len(note.split()),all_helpers_reaped=True,next=nxt))
- print(json.dumps(summary),flush=True)
 if __name__=='__main__':finish()
