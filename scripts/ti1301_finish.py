@@ -67,7 +67,7 @@ def finish():
   answer=('Neither TRUE arm recovers its failing practice-message case, and the required two-language lift is absent.'if not passed else'TRUE ties recover the English 50% case, but Finnish at 25% still fails the required lift.')
  else:answer='Equality ties show a development lift; the lower-known-letter and detected-tie outcomes below define its limits.'
  nxt='Test a chronological p29 search that postpones ambiguous moves while enforcing whole copy classes, starting with the same English 50% and Finnish25% synthetic controls.'
- if s1 and not s1['lift']:nxt='Derive exact p29 move constraints from repeated passages before language search, then test them on fresh synthetic known-prefix controls.'
+ if s1 and not s1['lift']:nxt='Add exact copy-class propagation to the p29 chronological solver, then test Finnish25% synthetic controls.'
  if s0['status']!='PASS':nxt='Diagnose the tied75% positive-control failure before running any lower-known-letter experiment.'
  table='\n'.join('|'+('control 'if r['tag']=='positive75'else'')+r['language'].upper()+' '+r['arm']+'|'+str(r['known'])+' → '+str(r['known_after_ties'])+'|'+str(r['correct'])+'/1027|'+('yes'if r['certificate']else'no')+'|'+f"{r['true_LM']:.1f} / {r['selected_LM']:.1f}"+'|'+f"{r['seconds']:.1f}"+'|'for r in rows)
  def low(d):return '; '.join(lang.upper()+': '+(str(int(d[lang]*100))+'%'if lang in d else'none')for lang in ('en','fi'))

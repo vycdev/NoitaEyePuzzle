@@ -28863,6 +28863,8 @@ NEXT: Build a names-clamped lazy backtracker with endpoint propagation, then rep
 <!-- BEGIN_TCTIES1301 -->
 ### TCTIES — step1301
 
+Concurrent1298 untied EN50% passes2/2 other seeds by300s; matched seed1283 remains691/1027 without ties. The TRUE result does not establish that ties are necessary. [TCTIME](TCTIME_20261111.md).
+
 |Tier|Hypothesis|Expected observation /test|Result /scope|
 |---|---|---|---|
 |1|Opening and repeated-passage equalities substitute for known letter names in small-deck practice messages.|p29/L1249 names unknown; TRUE vs matched SHUFFLED at EN50/FI25,1200s each; ≥98% plus exact all-nine replay, or ≥150-character gains in both cells.|NOTHING: no pilot lift; EN TRUE 1027/1027 cert=True; EN SHUFFLED 593/1027 cert=False; FI TRUE 382/1027 cert=False; FI SHUFFLED 328/1027 cert=False. [Report](TCTIES_20261111.md).|
@@ -28872,5 +28874,85 @@ NEXT: Build a names-clamped lazy backtracker with endpoint propagation, then rep
 |---|---|---|---|---|
 |2026-11-11|1301|1283 key annealer/hard classes; narrowL1249, **names unknown,p29,TRUE/DETECTED**|TRUE EN: 50%; FI: none; DETECTED EN: none; FI: none; no fresh frontier credit|1200s/call;0%1800s conditional;≤2workers|
 
-NEXT: Derive exact p29 move constraints from repeated passages before language search, then test them on fresh synthetic known-prefix controls.
+NEXT: Add exact copy-class propagation to the p29 chronological solver, then test Finnish25% synthetic controls.
 <!-- END_TCTIES1301 -->
+
+
+<!-- FOLDED1301 notes/pending/step1298_IDEAS_ROWS.md 635f90d52d6580bc016aa330f6dbc3b0352bf66c72e11cc9e5bf84e9f95ef7db -->
+# Step1298 lane3 pending Tier1 rows
+
+Both EN/50% development seeds recovered all 1027 synthetic characters with certified keys, while doubling the frozen restart budget did not rescue EN/0% or FI/25%. The rule selects the p29 rung with 511 known letters and the six-case tctime_1298 job was requested; fresh answers remain sealed and ungraded, with no p83 or owner-gate credit.
+
+|Date|ID|Hypothesis / expected observation|Test|Result / numerical line|
+|---|---|---|---|---|
+|2026-11-11|TCTIME1298|More time closes the1283 unknown-name annealer LM gap enough to justify14h/case|p29 EN0/FI257/EN511,2 seeds each,2×1200s, plus matched FI257 shuffle|UNCLEAR for time benefit: EN5112/2 exact by300s; EN0/FI2570/4 certificates; control0 certificates/0 accepted projections. EN511 qualifies by recovery override; long job was requested.|
+|2026-11-11|TRACKED_NUMBER1298|Track supplied-letter need without p83 extrapolation|1283 LM annealer / L1249 p29 proxy, A27, names unknown|511/1027 reused EN dev2/2 at2400s(already by300);0/257 no passing rung; fresh4plants+2nulls ungraded. No p83 reduction or owner-gate credit.|
+
+|Rung|Gap decrease per doubling, seed1 / seed2 (nats)|Qualifies|
+|---|---:|---|
+|EN/0%|-1.87 / 40.17|NO|
+|FI/25%|0.00 / 82.66|NO|
+|EN/50%|0.00 / 0.00|YES, certified recovery|
+
+Full report:notes/TCTIME_20261111.md. Receipts:results/tctime_1298_20261111/.
+
+NEXT: Grade tctime_1298 after all six outputs and RESULT.json are sealed; certify equivalence and nulls before any further direction.
+
+
+<!-- FOLDED1301 notes/pending/step1299_IDEAS_ROWS.md e73f860736b73f562bd7dd8ba70a5e7c870ff0052240dfeb3eba8f6935696cf7 -->
+With all the text supplied, giving the moves recovers all 59 card names in 3 of 3 plants, while the joint search and the search with names given have different failures. TCROUND repairs the remaining English case with names given in 444.4 seconds, but the frozen stop rule leaves 83-card joint recovery untested.
+
+|Step / Tier|Idea / finite scope|Result|Class|Receipts|
+|---|---|---|---|---|
+|1299 / 1|Whole-text p59 component diagnosis, unchanged L1249/A27/LM: archived EN + fresh EN/FI|A 1/3 (fresh 1/2), B 2/3, C 3/3; all passing names 59/59; archive coupled, fresh EN moves, FI no wall; frozen mixed stop|UNCLEAR for family exclusion; no SIGNAL/gate credit|notes/TCWALL_20261111.md; results/tcwall_1299_20261111/STAGE1.json|
+|1299 / 1|Pinned1256 full move completion on the failed fresh EN/B case, true names/whole text supplied|1/1 legal all-nine replay in444.4s;59/59 names,24/27 original moves;valid equivalent key has4 identities vs1 planted|Component CONTROL PASS only; not fresh validation|results/tcwall_1299_20261111/TCROUND_COMPARISON.json|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1299|1292 joint + component controls;1256 comparison|L1249/A27/nine resets,p59|1027 supplied: fresh joint1/2; p83 joint untested, tracked number unchanged|1200s/call,≤2workers;comparison444.4s|
+
+NEXT: Build alternating exact name assignment and TCROUND move completion on fresh 59-card whole-text plants.
+
+
+<!-- FOLDED1301 notes/pending/step1302_IDEAS_ROWS.md 9211e3f8476ced49d1dea37e89bfcb0162324f8929635502aba0522233bbf891 -->
+# Step 1302 pending rows
+
+The frozen basin test does not support alternating whole-text naming and move completion from the 1299 near-misses: none of the tested naming levels contracts on all three plants, and the severe move level fails. The 42 synthetic probes yield 0 legal all-nine-message replays; dev and fresh recovery at 59/83 cards were not admitted, and no new readable text or Eye result appeared.
+
+|Date / tier / step|Hypothesis and expected observation|Test and result|
+|---|---|---|
+|2026-11-11 / Tier 1 / 1302 / TCALT|Alternating exact naming and legal move completion can improve both components near the joint annealer outputs; at least one severe-error half should contract, or both reachable mild-error halves should.|NO_CONTRACTION under frozen rule: 24 naming probes at k=2/5/10/20 wrong moves; 18 move probes at j=5/15/30 wrong names; 0/42 legal replays; SAT/UNSAT/CAPPED=0/6/12. Stage2 dev and Stage3 fresh59/83 not run; capped completion UNKNOWN, no model exclusion or owner-gate credit. [Report](TCALT_20261111.md).|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1302|Exact naming + pinned1256 move-completion basin pilot|L1249/A27/nine resets, p59|1,027 supplied; joint59 and fresh83 untested; tracked83 number unchanged|20s naming /300s move call, two workers; conditional2400s joint budget unused|
+
+NEXT: Test short-prefix continuation for joint naming and move recovery on fresh 59-card L1249 plants.
+
+
+<!-- FOLDED1301 notes/pending/step1303_IDEAS_ROWS.md f8ec10f816874ea02dc08265eed9a2f5245a6503ada9204df8e6ca977029d096 -->
+Clock synchronization cannot provide the requested near-exact name start from untouched emissions: even the true-clean oracle pins only 38/35/39 of59 and48/51/56 of83 names. All clean equations and physical replays pass, but both power thresholds fail on all three plants, so the mandated stop leaves blind estimates, controls, baseline, completion and fresh validation unrun.
+
+|Date /Tier /step|Hypothesis and expected observation|Test and numerical result|Disposition|
+|---|---|---|---|
+|2026-11-11 /Tier1 /1303-TCSYNC|Known letters and untouched early emissions determine enough reset card names for exact completion; expect oracle≥55/59 and≥77/83 on at least2/3 plants per size.|True cumulative path-clean oracle over all1,027 supplied letters, shared opening counted once: p59=38/35/39; p83=48/51/56. Clean relation errors0/1,046; independent physical replay6,162 characters; all6 reset faults rejected.|NOTHING / STOP_POWER for this linear start. Blind exact/top3, permuted/C0nd controls and whole-text1297 baseline NOT RUN by the explicit stop; completion/fresh/null calls0. No broad puzzle-family exclusion or recovery credit. [Report](TCSYNC_20261111.md).|
+|2026-11-11 /Tier1 /1303-CHECKS|Clock equation matches the actual pinned advance, with only legal coordinate equivalences graded.|18 unique pins;6/6 known-key round trips; physical push and literal pull traces identical. Fixed advance1, fixed reader bank; simultaneous reader/name/move shift replays6/6, same shift with pinned readers fails6/6. Six inputs/answers/traces regenerate exactly from public sources/seeds.|PASS synthetic correctness; no Eye access or new readable text. Oracle assignment ambiguity is not full-ciphertext equivalence. [Receipts](../results/tcsync_1303_20261111/AUDIT.json).|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1303|True-clean clock-relation power check; names-unknown blind pipeline not admitted|Pinned L1249/A27/nine resets, p59/p83; fixed readers and advance1|All1,027 supplied; oracle38/35/39 of59 and48/51/56 of83. No names-unknown p83 passing rung; tracked number unchanged.|Stage0 stop; zero blind/completion/fresh calls;12,600s task cap,≤2 workers.|
+
+NEXT: Test one-perturbation path equations for the oracle-unpinned names on these synthetic whole-text plants.
+
+
+<!-- FOLDED1301 notes/pending/step1304_IDEAS_ROWS.md cc4e965fea947571431c5f2be357d3a378695423fbff723410db33162c92ac43 -->
+# Step1304 hand-off
+
+The repeated25-letter phrase in W1 at lag30 and E2 at lag35 is already recorded, and MAPSHAPE1269 already measured both same-body maps with20 arrows, no fixed arrows or closed cycles, support floor36 and completed-cycle length floors5/4. Stage0's duplicate-stop rule therefore ends WITHINMAP before new plants or a power pilot; no readable Eye text or new compatible-law verdict appeared.
+
+| Date / tier / step | Hypothesis and test | Result | Scope and evidence |
+|---|---|---|---|
+|2026-11-11 / Tier1 /1304-WITHINMAP-novelty|Same-body maps from repaired S3 closure supply previously unmeasured word-product shapes; audit IDEAS/map/EYE_FACTS and exact historical selected tables.|DUPLICATE / required Stage0 stop:4 S3 and35 U same-body maps already recorded; W1 lag30 and E2 lag35, length25, each20 arrows, fixed0, closed cycles0, support floor36.|[Report](WITHINMAP_20261111.md); [stop](../results/withinmap_1304_20261111/STAGE0_DUPLICATE.json). Exact1267 branch matches1269 contract pin; archival extraction only, no raw ciphertext or new controls.|
+|2026-11-11 / Tier1 /1304-WITHINMAP-handoff|Expose the prior within-body constraints to lanes1–2 without counting closure ties twice.|UNCLEAR / no new law verdict: archived longest-path4/3 forces completed-cycle length≥5/4 for XG5/XG10; copies and source ties remain conditional.|Fact54 corrects the cross-body-only reading. New L1249 correctness checks, power pilot, main/Holm ranks and A^-1 B domain not run under the mandatory duplicate stop; no gap-only support bound, recovered names, hard width cut or recovery credit.|
+
+NEXT: Test the defined relative-gap product A^-1 B with arrow-count-matched synthetic controls, separately from the already measured same-body shapes.
