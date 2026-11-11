@@ -1,0 +1,50 @@
+"""Compact report, logical-replay receipts and the owned lane summary."""
+from tp1305_common import *
+
+ALIASES=['59 archived EN','59 fresh EN','59 fresh FI','83 EN0','83 EN1','83 FI0']
+ARMS=['oracle','blind','random_oracle','random_blind','corrupt','A']
+
+def finish():
+ clock('finish_before');s0=read(R/'STAGE0.json');s1=read(R/'STAGE1.json');s2=read(R/'STAGE2.json');sr=read(R/'STAGE2_RERUN.json');audit=read(R/'AUDIT.json');checks=read(R/'EXACT_ADAPTER_CONTROLS.json');full=read(R/'FULL_NAMES.json')
+ rows=s0['rows'];tags=[r['tag'] for r in rows];by={(r['case'],r['arm']):r for r in s1['rows']+sr['rows']}
+ def status(tag,arm):
+  r=by.get((tag,arm))
+  return '—' if r is None else ('P' if r['certificate'] else ('U' if r['status']=='UNSAT' else 'C'))
+ def passes(arm):return sum(by.get((tag,arm),{}).get('certificate',False) for tag in tags)
+ blind83=sum(by.get((r['tag'],'expanded_blind'),by[(r['tag'],'blind')])['certificate'] for r in rows if r['n']==83)
+ if blind83>=2:raise RuntimeError('STAGE3_REQUIRED_BEFORE_FINISH')
+ fresh=dict(status='INELIGIBLE',reason=f'Flags-free path pipeline passes{blind83}/3dev83, needs2/3',calls=0)
+ dump('STAGE3',dict(utc=utc(),**fresh));elapsed=clock('report_checkpoint');opass=passes('expanded_oracle');bpass=passes('expanded_blind')
+ extra={r['tag']:{m:len(r[m]['extra_pins']) for m in ('oracle','blind')} for r in s2['rows']}
+ next_task=('Develop a flags-free selector for one-crossing paths on these six plants, certifying added names before completion.' if opass else ('Add partial-name clamps to the joint smoother and annealer, then use pinned exact naming and TCROUND on these six plants.' if not full['passes'] else 'Feed correct partial names into numeric graph folding before SAT allocation, then compare on these six synthetic plants.'))
+ summary=dict(utc=utc(),stage1_passes={a:passes(a) for a in ARMS},stage1_total_passes=s1['passes'],stage1_cases=s1['cases'],stage2_extra=extra,full_name_power_passes=full['passes'],stage2_completion_passes=dict(oracle=opass,blind=bpass),blind83dev=blind83,stage3=fresh,interpretation='Cold exact completion also fails full-name power controls; these caps do not establish insufficient partial-name information.',readable_new_text=False,tracked_number_advance=False,owner_gate_credit=0,next=next_task)
+ dump('SUMMARY',summary)
+ answer=f'**The cold exact method fails even with all names supplied: 0/2 full-name controls. Partial-name sufficiency remains UNKNOWN.** Clean clock pins give 0/6 keys at 360 s/case. One-crossing equations give {opass}/6 oracle completions and {bpass}/6 flags-free completions. Both the original blind estimator and completion with correct clean pins fail; no new readable text appeared because all 1,027 plaintext letters were supplied. No Eye ciphertext was read, hashed or fitted.'
+ text=['# TCPARTIAL — step 1305, lane 2','',answer,'',
+ 'Partial arms use the pinned 1256 folded MatrixWords exact solver, adding only glyph→reset-position unit clauses after setup; other names stay free. This tests exact completion directly, without the suggested annealer/Hungarian guesses or a naming smoother. One 360 s round per arm; unchanged 1299 armA uses the same inclusive cap. All-nine legal re-encryption plus independent decode is required. Different names count only with a returned full legal equivalence witness.','',
+ '|Plant|Oracle pins|Blind correct/wrong|Oracle pins recovered|O|B|RO|RB|3W|A|','|---|---:|---:|---:|---|---|---|---|---|---|']
+ for label,r in zip(ALIASES,rows):text.append(f'|{label}|{len(r["oracle_pins"])}|{r["blind_correct"]}/{r["blind_wrong"]}|{r["oracle_pins_recovered"]}|'+ '|'.join(status(r['tag'],a) for a in ARMS)+'|')
+ text+=['',
+ f'Full-name power controls (first plant at each size, all moves unknown): **{full["passes"]}/2** at the same 360 s. These are post-diagnosis controls, separate from primary results. A failure here limits what partial-name failure can establish about information sufficiency.', '',
+ 'P=pass; U=proved contradiction under the supplied clamps; C=budget cap/UNKNOWN. O/B=oracle/blind. RO/RB clamp the same number of randomly chosen **true** names as O/B. 3W cycles three oracle values, preserving all-different but making exactly three wrong. Every arm’s six per-case outcomes are shown above; caps do not exclude L1249.','',
+ '**Blind clocks:** deduplicate supplied-text reset prefixes; maximize satisfied clock equations under all-different by Hungarian assignment. Pin only edges forced in every optimum with ≥2 supporting nodes. No true dirty flags/key enter this rule. It gets 93 correct/164 wrong pins: consistent dirty clocks can dominate clean equations. These are exposed development plants, not technically isolated fresh tests.','',
+ '**One-crossing equations:** if the sole physical crossing is after clock s and emission is at t, u=reader[a_t]+t−s−1 and position0[y]=T[a_s][u]+s+1 (mod p). CP-SAT enforces the remaining path rows as identity, all-different names and exact global L1249 actions; new pins require excluded-value UNSAT. Oracle flags supply only crossing locations. The sound blind version uses text prefixes containing ≤1 non-T0 action, and **replaces** the noisy clock guesses with an empty base. Each call has 300 s including build/proofs; one worker.','',
+ '|Plant|New oracle pins / total|Sound blind total|Expanded O|Sound B|','|---|---:|---:|---|---|']
+ for label,r in zip(ALIASES,s2['rows']):text.append(f'|{label}|{len(r["oracle"]["extra_pins"])}/{len(r["oracle"]["pins"])}|{len(r["blind"]["pins"])}|{status(r["tag"],"expanded_oracle")}|{status(r["tag"],"expanded_blind")}|')
+ text+=['',
+ 'All added pins match truth. Counts are certified lower bounds; unqueried or timed-out names remain UNKNOWN. Unchanged oracle sets replay their sealed Stage1 result; changed sets receive the same 360 s completion. Complete namings use the existing fixed-q input, an adapter branch unreachable in all 36 original Stage1 inputs. This branch is frozen before Stage2 calls.','',
+ f'**Tracked number:** flags-free completion at 83 cards is {blind83}/3, below the 2/3 fresh-run condition. No Stage3 validation plants/nulls were generated or run; “names unknown, whole text,83 cards” does not advance. Owner recovery-gate credit remains zero.','',
+ f'**Checks/resources:** 18 inherited file pins; six byte-exact source/seed restorations and 6,162 known-key characters; all 1,046 clean equations correct. Fresh known-move adapter controls at 59/83 pass, and two contradictory-pin controls prove UNSAT. Independent audit replays {audit["characters_replayed"]:,} characters and {audit["oracle_one_crossing_equations_checked"]} one-crossing equations. All {audit["all_children_reaped"]} monitored children are reaped; ≤2 numerical workers; minimum launch free disk {audit["minimum_launch_free_bytes"]/1024**3:.2f} GiB, above 6 GiB. Start **{START.isoformat()}**; checkpoint **{utc()}**, **{elapsed:.1f} awake seconds** of 12,600. Closeout remains under the same cap. No installs, shared-ledger edits or prohibited actions.','',
+ 'Receipts: `results/tcpartial_1305_20261111/` (protocol, scope/environment, stages, grades/seals, PATHS proofs, controls, audit and manifest). Owned bulk: `generated/tp1305/`. Logical restore/replay: `~/eyeloop/venv/bin/python -B scripts/tp1305_restore.py`, then `~/eyeloop/venv/bin/python -B scripts/tp1305_replay.py`. Runtime traces/timings are hashed and are not claimed byte-restorable.','',
+ '|Date|Step|Solver|Family|Known text / tracked result|Budget|','|---|---|---|---|---|---|',
+ '|2026-11-11|1305|Partial-name exact completion; clock/path pins; A control|Unchanged L1249/A27/nine resets, 59/83 cards|1,027 supplied; tracked result at 83 cards unchanged|360 s/arm;300 s/path;2 workers|','', 'NEXT: '+next_task]
+ (ROOT/'notes/TCPARTIAL_20261111.md').write_text('\n'.join(text)+'\n')
+ pending=[f'The exact solver finished none of the six practice puzzles from verified partial card names, and two controls also failed with every name supplied, so its search power remains the main limitation. No new readable text appeared, the clock consensus rule made 164 wrong guesses, and the tracked result at 83 cards did not advance.','',
+ '|Step|Tier|Hypothesis / expected observation|Test|Result|Evidence|','|---|---|---|---|---|---|',
+ '|1305a|Tier1|Correct partial names may unlock a whole puzzle key|Six dev plants; oracle, blind, two random-count controls,3wrong pins,A|UNCLEAR: oracle0/6; caps remain UNKNOWN|notes/TCPARTIAL_20261111.md;results/tcpartial_1305_20261111/STAGE1.json|',
+ '|1305b|Tier1|Maximum consistent clocks may identify untouched names|Frozen all-different optimum, forced edges with support≥2|NOTHING:93correct/164wrong pins; blind completion0/6|results/tcpartial_1305_20261111/STAGE0.json|',
+ f'|1305c|Tier1|One-crossing equations may add correct names|Exact global L1249 CP and excluded-value proofs; same completion cap|UNCLEAR: oracle{opass}/6, sound blind{bpass}/6; no fresh condition|results/tcpartial_1305_20261111/STAGE2.json;results/tcpartial_1305_20261111/STAGE2_RERUN.json|']
+ pending.append('|1305d|Tier1|Full names should isolate move-completion power|First dev plant per size; same 360 s cold exact solver, no moves supplied|UNCLEAR:0/2; partial-name sufficiency remains UNKNOWN|results/tcpartial_1305_20261111/FULL_NAMES.json;results/tcpartial_1305_20261111/FULL_NAME_FREEZE.json|')
+ (ROOT/'notes/pending/step1305_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+ dump('BULK_MANIFEST',dict(utc=utc(),files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and p.name!='.gitignore'],code=[pin(p) for p in sorted((ROOT/'scripts').glob('tp1305_*')) if p.is_file()],materials=pin(ROOT/'results/tcsync_1303_20261111/MATERIALS.json'),LM=pin(ROOT/'results/tcwall_1299_20261111/LM.json'),dependencies=pin(R/'ENVIRONMENT.json'),restore_commands=[PY+' -B scripts/tp1305_restore.py',PY+' -B scripts/tp1305_replay.py'],runtime_bulk_byte_restorable=False,logical_inputs_and_selected_keys_replayable=True));checkpoint('FINISH')
+if __name__=='__main__':finish()

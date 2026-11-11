@@ -1,0 +1,23 @@
+{
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "python-sat": "1.9.dev17",
+    "ortools": "9.15.6755"
+  },
+  "workers": 2,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "background": "Own children inherit nice10 and set Darwin QOS_CLASS_BACKGROUND; no system changes.",
+  "start_utc": "2026-11-11T06:29:11Z",
+  "deadline_utc": "2026-11-11T09:59:11Z",
+  "run_base_commit": "1047fa5cd49c75c27a9e99a4685fb22c7303ee67"
+}

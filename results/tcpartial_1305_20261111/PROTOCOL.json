@@ -1,0 +1,116 @@
+{
+  "arms": [
+    "oracle",
+    "blind",
+    "random_oracle",
+    "random_blind",
+    "A",
+    "corrupt"
+  ],
+  "baseline": "Unchanged1299 armA joint smoother min(120,cap-30), exhaustive legal rounding, joint annealer;360s inclusive. Partial arms use exact tool directly, so no warm-start naming clamps are needed.",
+  "blind": "Maximum-weight all-different clock assignment on distinct supplied-text prefix nodes; pin only edges forced across every optimum with support>=2. Fixed readers; no dirty flags, key, source offsets or answers.",
+  "case_cap": 360,
+  "frozen_utc": "2026-11-11T06:33:07.421759+00:00",
+  "limit_seconds": 12600,
+  "method": "Pinned 1256 exact MatrixWords/folded completion; partial glyph->position unit clauses added after setup, remaining names free. No guessed full naming or smoother in partial arms. One exact round per arm.",
+  "owner_gate_credit": 0,
+  "pass_rule": "Legal all-nine exact reencryption and independent decode of supplied1027 characters; exact names or returned full legal key witnesses ciphertext equivalence. Failure at cap is UNKNOWN.",
+  "pins": [
+    {
+      "bytes": 2414,
+      "path": "scripts/tw1299_common.py",
+      "sha256": "f859dc9b9d9d0698291c8c2c56d68a08e8a18d164c23723208d8d4c8a02e1aef"
+    },
+    {
+      "bytes": 3462,
+      "path": "scripts/tw1299_child.py",
+      "sha256": "97599811d1d6293d9bbb94cd233a3439526234d23d7f71a87c1f01fbf585d7a4"
+    },
+    {
+      "bytes": 13221,
+      "path": "scripts/tw1299_run.py",
+      "sha256": "c79de6200a490e6443c877b036eddc30ba916848905c08fa5d10ac41317822e2"
+    },
+    {
+      "bytes": 11532,
+      "path": "scripts/tw1299_search.cpp",
+      "sha256": "33d96a449f1135bf549f22b242f384e948668916edc639944d77eefc7cb8d917"
+    },
+    {
+      "bytes": 2412,
+      "path": "scripts/ta1302_common.py",
+      "sha256": "8166bab1d75f5431610c98555257ca0a44e4266cf721831de7ab93b7d7e445eb"
+    },
+    {
+      "bytes": 15681,
+      "path": "scripts/ta1302_run.py",
+      "sha256": "9e2b102328c538ee9b9f5f3eed93c19b8c5e9be6b78ae16246dae0a6a0bf4d1d"
+    },
+    {
+      "bytes": 1693,
+      "path": "scripts/ta1302_tcround.py",
+      "sha256": "d4de4b23b5d5fab453ca87300a1fece2843c20fef6027a464a195650d6bb4dcc"
+    },
+    {
+      "bytes": 11756,
+      "path": "scripts/ta1302_search.cpp",
+      "sha256": "7a8f926f6940104979f3410af9d047a7f7ca8cfe610132d49e6ab87d86bf2aab"
+    },
+    {
+      "bytes": 1693,
+      "path": "scripts/tw1299_tcround.py",
+      "sha256": "d8e553b114f4318c053bec1cdd757ba7f87f565f51df46fc045473aecfa4d4f0"
+    },
+    {
+      "bytes": 8241,
+      "path": "scripts/rd1256_solver.py",
+      "sha256": "6eb49f59fb9f43a108521099386927e774dd83056fb60d384f68e5a89b866cc0"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 17610,
+      "path": "scripts/tc1245_sat.py",
+      "sha256": "6f61d9ef7168cf77d3c9656237ebac3ab42d2d8e5f0e3e79b5d24a7ee337d0c3"
+    },
+    {
+      "bytes": 8059,
+      "path": "scripts/tc1245_fold.py",
+      "sha256": "b16e8ec50db5ba85cf616f79c19b9cb3b9c4c74772edcb1238cb9c606b07cf8d"
+    },
+    {
+      "bytes": 5328,
+      "path": "scripts/tc1245_model.py",
+      "sha256": "12647f98c63fe99fda0a2a9ab11efbac1499359a251d3367bc9ccd39444230e0"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 11061,
+      "path": "scripts/tq1283_search.cpp",
+      "sha256": "8fd09d62e49d4934210e5d363d8876055b9b4b498285114e49ee756fe15b7925"
+    },
+    {
+      "bytes": 10994,
+      "path": "scripts/tf1297_names.py",
+      "sha256": "85e2cd14fc4f77f98aa1a897a926c7fff44f807fd1bd8520f3efab22b55f9113"
+    },
+    {
+      "bytes": 14142,
+      "path": "scripts/tf1297_run.py",
+      "sha256": "17232de846bf6a6e15e82552373253f005d6340b030a0582a10b5fe45c9d3e19"
+    }
+  ],
+  "random": "Same number of true-name clamps as respective oracle/blind arm; seed1305000+case_index; corrupted oracle pins cycle three positions, exactly3wrong.",
+  "stage2": "If any oracle failure: oracle exactly-one-crossing observations, global legal L1249 actions and all-different names;300s/plant including alternative-value proofs. Blind version admits only reset paths containing <=1 non-T0 action, with no true flags. Rerun oracle/blind with respective enlarged pins at360s.",
+  "stage3": "Only blind pipeline passes>=2of3dev83: freeze4fresh83 balancedEN/FI alias-checked works excluding1298reserved plus2wrong-text nulls, same360s.",
+  "start_utc": "2026-11-11T06:29:11+00:00",
+  "synthetic_only": true,
+  "workers": 2
+}
