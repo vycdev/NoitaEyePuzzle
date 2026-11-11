@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1316 -->
 ## Daily summary — November 11, 2026, step1316
 
-We reproduced every saved quarter-known starting result before changing the practice-puzzle program.
-The old rounding already gives the best legal key for its separate soft scores, so combining those scores alone cannot improve it.
-Starts with450 correct letters could recover both languages when almost every true key component was retained.
-The new joint search missed the required improvement rule, and the pilot was withheld by that rule.
-The real puzzle stayed untouched, the known-letter result did not advance, and the next task is to make legal card moves part of the first soft guesses.
+We reproduced all eight saved starting results for practice messages with a quarter of their letters supplied.
+In a separate check, all eight deliberately damaged true keys recovered the whole text, even from starts showing only 450 correct letters.
+The new joint search improved the typical starting text by just five letters, so its longer pilot was not run.
+The other lanes also failed their new reader-layout and forty-three-card English tests, leaving the practical recovery frontier unchanged.
+The real puzzle stayed untouched, and the next task is to make the first guesses use legal card moves from the start.
 <!-- END_DAILY_STEP1316 -->
 
 <!-- BEGIN_DAILY_STEP1309 -->
@@ -29136,3 +29136,49 @@ Tracked row: 2026-11-11 |1316|joint legal beam→1283/1301|29 cards, narrow L124
 
 NEXT: Replace the unconstrained soft move matrices with mixtures over exact L1249 legal moves, then replay the same 25% synthetic plants.
 <!-- END_JOINTROUND_1316 -->
+
+
+<!-- FOLDED1316 notes/pending/step1313_IDEAS_ROWS.md 137a27e2352c3ac9f2ccc40347c30745c5554415930ae53537dad8e77a30724e -->
+# Step 1313 — pending Tier 1 rows for lane 1
+
+We gave the solver the complete practice messages: it found a matching key in all four cases with reader positions supplied and in none when it had to infer them. No new readable Eye text appeared; next, test joint reader and move repairs on fresh 43-card practice cases, starting with card names supplied.
+
+|Date / step|Tier 1 hypothesis and test|Result / numerical scope|Receipts|
+|---|---|---|---|
+|2026-11-11 / 1313|Nonzero advance at prime deck size is absorbed by reader and card-coordinate relabeling.|CONTROL PASS: algebra plus 6/6 nine-message checks at 43/59, 6,162 characters, zero mismatches; 6/6 random-layout round trips and six rotations. No cipher SIGNAL.|notes/TCREADERS_20261111.md; results/tcreaders_1313_20261111/CORRECTNESS.json|
+|2026-11-11 / 1313|The names-unknown 1283 annealer can infer reader positions at 43 cards.|UNCLEAR for general recovery; baseline 2/2 and clamped 2/2; whole-text supplied readers 4/4 versus unknown readers 0/4, each 3/27 readers up to rotation. Stages 2/3 and fresh nulls not run under the Stage 1 stop rule. No Eye fit or new validated tracked number.|notes/TCREADERS_20261111.md; results/tcreaders_1313_20261111/SUMMARY.json|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1313|Legal annealing/LM, Hungarian names, exact rounding, variable readers|L1249, names and reader layout unknown, 43 cards|Not established: 0/4 with all 1027 supplied; development only|1200 s inclusive/call; at most two workers|
+
+
+<!-- FOLDED1316 notes/pending/step1315_IDEAS_ROWS.md 577a83e531df9c50570c53563fd2edb96857c6eb932c85f023022082d432d151 -->
+# Step 1315 — pending lane 1 ledger fold
+
+The frozen 43-card pilot with 75% known certifies 0/3 EN schedules after 2400 s each, while the FI control recovers all 1027 synthetic characters and 43 names in 1200 s. Gap reductions 7.81%/0%/0% trigger PLATEAU, so no fresh plants, nulls or long-job request are produced; owner-gate and 83-card credit remain 0.
+
+|Date|Step / tier|Hypothesis / test|Result / evidence|
+|---|---|---|---|
+|2026-11-11|1315 / Tier 1 synthetic performance|TCTIME43: restarts/time rescue unknown names at 43 cards, supplied readers, 75% known|PLATEAU: EN 0/3 schedules at 2×1200 s; FI 1/1 at 1200 s. EN correct 791/795/792, names 30/33/32, gaps 11559.86/12492.97/12164.32; FI 1027/1027, 43/43, gap 0, exact replay. Gap reductions 7.81%/0%/0%. [report](TCTIME43_20261111.md).|
+|2026-11-11|TRACKED_NUMBER1315|1283 annealer / L1249 A27, 43 cards, names unknown, 766/1027 supplied (75% per-message floor)|Reused-dev pilot only: EN 0/3, FI 1/1. Budget 2400 s per EN seed, 1200 s FI; 1 worker. Fresh 0/0; prior 43 FI/29 bilingual frontier unchanged; no owner-gate or 83-card credit.|
+|2026-11-11|1315 / Tier 1 mechanism/control|Supplied-key and historical replay; initialization diagnostics|Stage 0 PASS: 2 native/physical round trips, 2054 characters; 1292 EN 789/30 and FI 1027/43 reproduce with scores; 45 s child checkpoint. EN initializations 8–11 identities versus 1 true, 11–13 exact action rows/27; all 8 timed children reaped. No causal ablation. Stage 2 not admitted; tctime43_1315 not requested/accepted; fresh-answer hash NA.|
+
+Receipts: results/tctime43_1315_20261111/. No Eye read/hash/fit, private fixture/historical Eye answers, other job clone/process intervention, settings changes, installation or external posting; shared ledgers left to lane 1.
+
+NEXT: Test prefix initialization with fewer identity moves against the unchanged initializer on fresh 43-card EN/FI plants with 75% known, keeping the annealer and exact certifier fixed.
+
+
+<!-- FOLDED1316 notes/pending/step1317_IDEAS_ROWS.md 384d8646d2605729d5bff7adc379eb991a223f8b5cb5569f9f493649bf1db975 -->
+# Step1317 pending Tier1 rows
+
+The joint clock estimator failed its required 20-reader/30-name threshold on all four historical synthetic plants, so the warm-start pilot was not entered and step 1313's 0/4 remains unchanged. Noiseless controls recover every coordinate when every letter is present, but sparse moves rapidly corrupt clock relations; no new readable text or owner-gate credit appeared.
+
+|Date / Tier / ID|Hypothesis and test|Result and numerical line|
+|---|---|---|
+|2026-11-11 /Tier1 /1317-TCLAYOUT|Estimate reset card positions and unknown readers together from known-letter clock equations, T16/32/64/all; whole text, two75% masks and shifted alignment controls.|NOTHING for this estimator:0/4 at 16, 0/4 at 32, 0/4 at 64, 0/4 at all; best readers6/27 and best names14/43 (separate fits); noiseless4/4 exact; Stage2/3not run by stop rule. [Report](TCLAYOUT_20261111.md).|
+|2026-11-11 /Tier1 /1317-CLOCK-CORRECTNESS|Derive sign/offset from1313 pull update and replay selected pass/fail.|PASS mechanics:4/4 key/native round trips /4108characters; saved supplied pass1027hits, unknown fail191hits/3readers;8historical pins preserved. No cipher SIGNAL.|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget/status|
+|---|---|---|---|---|---|
+|2026-11-11|1317|Joint clock layout phase/Hungarian/CP-SAT|L1249 A27 p43 unknown readers/names|Not established; all1027 fails layout threshold;75% measurement only|90s whole fit,30s controls;1200s pilot not entered; no tracked-number improvement|
