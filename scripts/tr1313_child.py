@@ -38,6 +38,7 @@ def solve(ip,op,cap=CAP):
   if mode!='baseline':args.append('1' if mode=='unknown' else '0')
   child=subprocess.Popen(args);child.wait(timeout=max(1,remaining()-1));assert child.returncode==0
   out=(parse if mode=='baseline' else parse_extended)(nativeout);out['key'].setdefault('readers',p['readers']);out['legal_key']=legal(out['key'],p['n'],p['a']);assert out['legal_key']
+  if mode!='unknown':assert out['key']['readers']==p['readers']
   out['certificate']=certificate(p,out['key'],out['plaintext'])
   out.update(status='CERTIFIED' if out['certificate'] else 'CAPPED',reason=None if out['certificate'] else 'BUDGET_NO_COMPLETE_CIPHERTEXT_DECODE',seconds=time.monotonic()-start,own_background_qos_result=qos_result,own_nice_available=nice_available)
   assert out['seconds']<=cap;write(op,out)
