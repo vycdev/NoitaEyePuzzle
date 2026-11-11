@@ -3,7 +3,8 @@ from td1292_run import *
 
 def projection(packet,key):
  n=packet['n'];lookup={r:j for j,r in enumerate(packet['readers'])};push=[inverse([(v+1)%n for v in t]) for t in key['T']]
- tables=np.load(G/f'lm_{packet["language"]}.npz');rows=[];objective=0.;lm=0.;hits=0;known=0
+ with np.load(G/f'lm_{packet["language"]}.npz') as archive:tables={k:archive[k] for k in archive.files}
+ rows=[];objective=0.;lm=0.;hits=0;known=0
  def lp(text,x):
   k=min(4,len(text)+1);return float(tables[f'lp{k}'][tuple((text+[x])[-k:])])
  for ct,crib in zip(packet['ciphertext'],packet['crib']):
@@ -122,7 +123,7 @@ def run():
  dump('AUDIT',dict(status='PASS',utc=utc(),regenerated_seed_packets=regenerated,selected_outputs_independently_replayed=checked,character_checks=len(checked)*1027,pins_equal=True,monitored_children_reaped=len(reaped),initial_interrupted_wrapper_pids=list(interrupted),initial_interruption='The first setup coordinator exited after a source-pagination error. Its wrapper did not return a credited output; its initial TERM was caught by the inherited smoother. Sandbox denied a later signal/ps probe. Its native search had its own1200s deadline. This setup attempt earns no result or replay credit.',fresh_all_outputs_sealed_before_grading=True if fresh else None,scope='Independent Python glyph push, full deck pull re-encryption, objective recount including forced invalid projections; no solver rerun and no Eye access.'))
  bulk=[]
  for p in sorted(G.rglob('*')):
-  if p.is_file() and p.name!='.gitignore':bulk.append(pin(p))
+  if p.is_file() and p.name!='.gitignore' and not (p.parent==G and p.suffix=='.log'):bulk.append(pin(p))
  dump('BULK_MANIFEST',dict(utc=utc(),files=bulk,total_bytes=sum(x['bytes'] for x in bulk),ignored_by='generated/td1292/.gitignore contains *',commands=[f'{PY} -B scripts/td1292_audit.py --restore (exact sources, tables, inputs, answers and selected outputs; no search)','clang++ -O3 -std=c++17 scripts/tq1283_search.cpp -o generated/td1292/search',f'{PY} -B scripts/td1292_audit.py --read-only'],dependencies=dict(python=sys.version,numpy=np.__version__),note='Historical public source bodies and requestedFI75 replay input/answer copied from exact pinned lane1 paths; newly reserved public URLs are inRESERVATIONS1292. Native intermediate traces and soft tables are hashed but not restored by --restore. Exact selected keys and metadata are inSELECTIONS; projected text is reconstructed independently.'))
  clock('audit_after');print(json.dumps(read(R/'AUDIT.json')))
 
