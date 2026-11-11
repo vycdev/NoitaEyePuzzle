@@ -14,3 +14,7 @@ for tag in active:
     if progress:print(tag+': retained candidate '+progress[-1].removeprefix('PROGRESS '))
     else:print(tag+': initialization running; first native progress report pending.')
 if not active:print('No active TCFIRST numerical workers recorded.')
+import sys
+if len(sys.argv)>1 and (r/sys.argv[1]).exists():
+    print(json.dumps(json.loads((r/sys.argv[1]).read_text()),sort_keys=True))
+    raise SystemExit(42)
