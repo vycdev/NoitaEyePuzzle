@@ -1,0 +1,112 @@
+{
+  "W4_W8": "Report both any-spacing detection and correct-spacing detection; descriptive power curve, not extra gates.",
+  "after_power": "If gate fails, Stage2 forbidden; write fact62 unpowered. If gate passes, BEFORE Eye scan generate100 independent L1249 references at EACH s per language; use central90% linear-quantile ranges for F_s counts and C0nd500 at that s.",
+  "arms": [
+    "L1249",
+    "W4",
+    "W8",
+    "C0nd",
+    "GENERIC"
+  ],
+  "before_generation_and_any_new_eye_statistic": true,
+  "calibration": {
+    "C0nd": 500,
+    "GENERIC": 500,
+    "maxT": "Maximum of41 z_s; upper plus-one tail(1+#calmax>=query)/(501), ties extreme. Separate EN/FI banks; Eye conservative p=max(language p). Generic calibration reported separately.",
+    "per_language": true
+  },
+  "code_pins": [
+    {
+      "bytes": 10245,
+      "path": "scripts/rs1323_common.py",
+      "sha256": "e5a89602c7a5c1013437fcadf71e0b974a83277586de3810239cfca84171128c"
+    },
+    {
+      "bytes": 22136,
+      "path": "scripts/rs1323_run.py",
+      "sha256": "fa7721f801b186600b8cfecefd0e1765e01ffd204c7fb5e27b0330d555209cbd"
+    },
+    {
+      "bytes": 1447,
+      "path": "scripts/rs1323_child.py",
+      "sha256": "03685fa4947cd9f7b6df07304ba2f5be2490fbb60bb3a211018d4c46866455d3"
+    },
+    {
+      "bytes": 6922,
+      "path": "scripts/ip1319_power.py",
+      "sha256": "aac1bece40d80790623b8e9fb43074444fa64640ee0070f5ad75fe5b151d9977"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 7422,
+      "path": "scripts/ws1262_common.py",
+      "sha256": "9d80959ae8600ffdfc33dd8d58c8c82fc0b8ed5ed606ea72ee5324ec1929a403"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 4945,
+      "path": "results/eyegeom_1279_20261110/SOURCES.json",
+      "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+    }
+  ],
+  "constraints": "No hard family exclusion, reader names, plaintext or owner-gate permission from a source/key-prior mismatch; no Tier2 promotion. All writes task-local; one worker; all numerical threads1.",
+  "eye": "One read of data/derived/messages.json, header-removed existing order; one41-spacing primary scan. A if conservative C0nd-corrected p<.01; else B. Report generic-calibrated p, top3s, central90% count placements; no key fitting or decoding.",
+  "formula": "M=sum opportunities, R=sum returns, m_s=forbidden opportunities. Expected=R*m_s/M; sd=sqrt(R*(m_s/M)*(1-m_s/M)*(M-R)/(M-1)); z=(expected-observed)/sd. Zero sd -> z0. Empirical maxT handles dependent pairs; no normal tails.",
+  "frozen_utc": "2026-11-11T15:20:56.859395+00:00",
+  "generic": "27 random distinct ordered readers, rejection only if r0-1 belongs to the bank, as required by the mandatory identity row0 and no-double prior. Same exact L1249 endpoint sampler.",
+  "moves": "Exact unchanged1279/1262 Stirling-uniform L1249 defect0/2 even endpoints (one identity in every realized packet), exact W4/W8 support samplers with row0 identity, C0nd free independent legal moves including row0. Only reader-bank argument changes; universal no-double row rejection retained.",
+  "packets_per_arm_language": 10,
+  "power": "L1249 unique argmax equals true s AND maxT-C0nd corrected p<.01 in>=8/10 EACH language. Both C0nd and GENERIC pilot nulls must flag<=1/10 EACH language against C0nd. Generic-calibrated rates also reported, not used to rescue a failed gate.",
+  "prior_eye_knowledge": "Published count138 at gaps4,7,...,40; fact51 fixed3j/+1 weakness with omnibus mod7 driver; all previous Eye selections are exposed. This is a new max41 gap contrast, not a held-out message test.",
+  "seeds": "1323000000000+phase*10^9+language_index*10^8+law_index*10^6+index. phase1cal,2pilot,3fixed-spacing-reference. Reference index=s*1000+i. Reader rng adds17e12; key seed adds19e12. Stage0 uses separate1323000/1323010 ranges.",
+  "seeds_note": "Calibration GENERIC and C0nd use law indices4 and3; no overlap with pilots. References law index0. Supplied-key synthetic checks are not owner recovery-gate credit.",
+  "sensitivity": "Descriptive only: gaps2..40 with same formula; S3-dedup via1263 whole-interval maps on actual-return vertices (all18 candidate windows plus openings); no inferential p. Do not authenticate S3 copies.",
+  "source": "Unchanged1279 tree_source/source T,q=.75; Eye lengths/openings, full-copy projection then the selected two S3 edits; two exact pinned books/language, alternating by packet index.",
+  "source_pins": [
+    {
+      "bytes": 33765,
+      "path": "generated/eg1279/books/fi0.txt",
+      "sha256": "0bbc488de5eaad1ad16122da33a1a63bd5eba38e77afa04137f0d015fea424a9"
+    },
+    {
+      "bytes": 36712,
+      "path": "generated/eg1279/books/fi1.txt",
+      "sha256": "a86d96f59ad6b7c20d893e31162eef4a5fc5a7caa6789d292dce9ce2ac2fc4d2"
+    },
+    {
+      "bytes": 310816,
+      "path": "generated/eg1279/books/en0.txt",
+      "sha256": "3e2463487d3b046df1c08d0d2b018b69c0dc0e8e414919ffba260582e4e98ddd"
+    },
+    {
+      "bytes": 169218,
+      "path": "generated/eg1279/books/en1.txt",
+      "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+    }
+  ],
+  "spacing": "Independent uniform integer s1..41 per evenly spaced packet. Reader sites sign*s*j mod83. Choose sign+ unless it would put82 in the bank, then sign-. Reflection plus translation preserves the unlabeled layout and F_s; this allows mandatory row0 identity under the universal no-double prior. No spacing is rejected.",
+  "statistic": "For each gap2..82 count all within-body equal-glyph pairs, counting a shared reset history through the later endpoint once using1319 LCP cuts. For each s=1..41, F_s is the complement of +/-s*d,d=0..26, mod83; exactly30 nonzero forbidden residues, restricted to measured gaps."
+}
