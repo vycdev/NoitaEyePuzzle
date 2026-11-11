@@ -1,0 +1,81 @@
+{
+  "answer": "Lazy image branching meets the bound, but the Finnish50 control fails; mandatory close.",
+  "branches": 3146791936,
+  "first_true_loss": null,
+  "fresh": "0/0",
+  "last_survival": {
+    "beam": 2048,
+    "event": 16,
+    "generated": 33843241,
+    "group": [
+      5
+    ],
+    "position": 6,
+    "pruned_total": 744208617,
+    "seconds": 421.896714417,
+    "true_candidate_before_pruning": true,
+    "true_partial_aux": -148.42576965521786,
+    "true_partial_lm": -172.69304461770727,
+    "true_rank": 5,
+    "true_rank_before_pruning": 5,
+    "true_survives": true
+  },
+  "next": "Add best-first lazy card-path expansion with an admissible bound on the existing tie score, then repeat the same Finnish50% control.",
+  "nulls": "0/0 untested",
+  "p29": "Proxy only; no passing beam rung established.",
+  "p83": "UNCHANGED",
+  "positive": {
+    "certified": false,
+    "characters_correct": 63,
+    "covered_characters": 63,
+    "failure_diagnosis": "Search failed to return a complete legal decode; no ranking comparison between a full text and an incomplete prefix.",
+    "full_decode": false,
+    "known_letters": 511,
+    "language": "fi",
+    "legal_key": true,
+    "max_first_use_branch": 28,
+    "max_query_branch": 28,
+    "names_correct": 12,
+    "names_total": 29,
+    "p": 29,
+    "readable_complete_output": false,
+    "residual_equivalence_certified": false,
+    "seconds": 1196.1592404999537,
+    "selected_LM": -172.69304461770736,
+    "status": "CAPPED",
+    "success": false,
+    "survival": [
+      {
+        "bulk": {
+          "bytes": 4796,
+          "path": "generated/tz1294/outputs/p29_fi_known50.w2048.json.survival.jsonl",
+          "sha256": "7a44dacd5c882f0134ca8393e0938b1e52d6c70700813db2b946e7095b5d1317"
+        },
+        "events": 16,
+        "first_loss": null,
+        "last": {
+          "beam": 2048,
+          "event": 16,
+          "generated": 33843241,
+          "group": [
+            5
+          ],
+          "position": 6,
+          "pruned_total": 744208617,
+          "seconds": 421.896714417,
+          "true_candidate_before_pruning": true,
+          "true_partial_aux": -148.42576965521786,
+          "true_partial_lm": -172.69304461770727,
+          "true_rank": 5,
+          "true_rank_before_pruning": 5,
+          "true_survives": true
+        },
+        "width": 2048
+      }
+    ],
+    "total_characters": 1027,
+    "true_LM": -2213.418829823415,
+    "true_matched_prefix_LM": -172.69304461770736
+  },
+  "rejected": 2099966517
+}

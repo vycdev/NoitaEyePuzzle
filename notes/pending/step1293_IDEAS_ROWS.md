@@ -1,9 +1,0 @@
-PHASEPOS is powered on fresh synthetic plants: L1249 detection is 19/20 in each language across the P/T source models, but the Eye measurement gives outcome C. The powered Fourier-28 feature is null-like on the Eyes, while the frozen familywise comparison leaves P-source L1249 unresolved, so no names proposal, decoder, hard cut or recovery-gate credit follows.
-
-|Date / Tier / Step|Test|Result and scope|
-|---|---|---|
-|2026-11-11 / Tier1 /1293-PHASEPOS-CONTROL|1283 L1249 +1/A27 and selected1279 S3 P/T geometry; exact wrapped occurrence phase.|PASS:3 p83 round trips,83/83 dense advance-only positions; all144 statistics agree with independent sums;40600 familywise ranks replay. Mod3 wraps, so no permanent residue-class theorem. [Report](../PHASEPOS_20261111.md).|
-|2026-11-11 / Tier1 /1293-PHASEPOS-POWER|10/language/source/law;1023+2047 independent C0nd references/arm; empirical144-feature maxT, alpha.01.|POWERED: EN P/T9/10,10/10; FI9/10,10/10. Same w48 Fourier28 passes8/10,10/10,9/10,10/10. Generic readers4/10,7/10,4/10,8/10; W8 weaker; all40 advance controls and0/40 position shuffles detected. Conditional priors only. [Freeze](../../results/phasepos_1293_20261111/PROTOCOL.json).|
-|2026-11-11 / Tier1 /1293-PHASEPOS-EYE|One public nine-body measurement; no key fit/decoder.|OUTCOME_C / NO_VERDICT: Fourier28/t48=85.608584; C0nd raw upper p.2798–.2954, familywise1.0. Full omnibus conservative p.08740234375; lower-L corrected EN/P.12012,EN/T.00488,FI/P.05225,FI/T.00195. P remains open; no Stage3 partition or B-only alternative. Fact51 added; no hard cut/Tier2/recovery credit. [Eye receipt](../../results/phasepos_1293_20261111/EYE.json).|
-
-NEXT: Calibrate a joint phase/rejoin comparison of random-reader L1249 versus 3j-reader W8 on fresh S3 P/T plants. New direction required; not started.

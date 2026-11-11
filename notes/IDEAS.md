@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1294 -->
+## Daily summary — November 11, 2026, step1294
+
+We rebuilt the practice-puzzle search so it keeps ambiguous card moves open and splits them only when a card observation needs an answer.
+It matched all possible solutions in three small tests and passed six complete-key checks covering 6,162 characters.
+The Finnish test with half the letters supplied still failed because the search could not finish enough observations within twenty minutes.
+No complete readable text appeared, and the required stop rule kept the development ladder, fresh tests and real puzzle untouched.
+The next task is to expand the most promising partial card paths first while preserving the existing scoring rule.
+<!-- END_DAILY_STEP1294 -->
+
 <!-- BEGIN_DAILY_STEP1291 -->
 ## Daily summary — November 11, 2026, step1291
 
@@ -28718,3 +28728,42 @@ Historical1283 results remain: p29 dev50% ENfail/FIpass, dev75% bothpass, fresh5
 
 NEXT: Carry exact action domains for letter14 instead of branching over68,356 whole moves, then repeat the same Finnish50% positive control before any ladder.
 <!-- END_TCBEAM1291 -->
+
+
+<!-- FOLDED1294 notes/pending/step1293_IDEAS_ROWS.md b65b0af2bf6ce3c5e99cf47abbbca193d64071313a2e0bf4c5afb55e74269f1b -->
+PHASEPOS is powered on fresh synthetic plants: L1249 detection is 19/20 in each language across the P/T source models, but the Eye measurement gives outcome C. The powered Fourier-28 feature is null-like on the Eyes, while the frozen familywise comparison leaves P-source L1249 unresolved, so no names proposal, decoder, hard cut or recovery-gate credit follows.
+
+|Date / Tier / Step|Test|Result and scope|
+|---|---|---|
+|2026-11-11 / Tier1 /1293-PHASEPOS-CONTROL|1283 L1249 +1/A27 and selected1279 S3 P/T geometry; exact wrapped occurrence phase.|PASS:3 p83 round trips,83/83 dense advance-only positions; all144 statistics agree with independent sums;40600 familywise ranks replay. Mod3 wraps, so no permanent residue-class theorem. [Report](../PHASEPOS_20261111.md).|
+|2026-11-11 / Tier1 /1293-PHASEPOS-POWER|10/language/source/law;1023+2047 independent C0nd references/arm; empirical144-feature maxT, alpha.01.|POWERED: EN P/T9/10,10/10; FI9/10,10/10. Same w48 Fourier28 passes8/10,10/10,9/10,10/10. Generic readers4/10,7/10,4/10,8/10; W8 weaker; all40 advance controls and0/40 position shuffles detected. Conditional priors only. [Freeze](../../results/phasepos_1293_20261111/PROTOCOL.json).|
+|2026-11-11 / Tier1 /1293-PHASEPOS-EYE|One public nine-body measurement; no key fit/decoder.|OUTCOME_C / NO_VERDICT: Fourier28/t48=85.608584; C0nd raw upper p.2798–.2954, familywise1.0. Full omnibus conservative p.08740234375; lower-L corrected EN/P.12012,EN/T.00488,FI/P.05225,FI/T.00195. P remains open; no Stage3 partition or B-only alternative. Fact51 added; no hard cut/Tier2/recovery credit. [Eye receipt](../../results/phasepos_1293_20261111/EYE.json).|
+
+NEXT: Calibrate a joint phase/rejoin comparison of random-reader L1249 versus 3j-reader W8 on fresh S3 P/T plants. New direction required; not started.
+
+
+<!-- FOLDED1294 notes/pending/step1295_IDEAS_ROWS.md 578cb9436fd8ce0f9581a10ccba3fd68f91e096d3358b0f22c332eaabdcfe451 -->
+PHASEFIT separated narrow regular-reader plants from wider random-reader plants, but its frozen acceptance pilot failed because Finnish template-source plants accepted only 31 of their own 40 held-out cases. No readable text appeared, no Eye compatibility ranks were calculated, and the existing practice law remains a baseline while a larger synthetic coverage audit is the next task.
+
+|Date / Tier / Step|Hypothesis, expected observation and test|Result and scope|
+|---|---|---|
+|2026-11-11 / Tier1 /1295-PHASEFIT-CORRECTNESS|Rebuild1293's frozen phase instrument on918 opening-tree nodes; expect exact public-glyph statistics,3 p83 round trips and83 advance-only positions.|PASS: all144 values exact; Fourier28/t48=85.60858438695561; mod3 windows128.054361488185/171.71611383498177/154.43076199809406;3/3 round trips and83/83 positions. No Eye fit/decoder. [Report](../PHASEFIT_20261111.md).|
+|2026-11-11 / Tier1 /1295-PHASEFIT-PILOT|Three-feature Mahalanobis rank should accept≥36/40 own and reject≥20/40 opposite-law held-outs in EN/FI×P/T. Freeze54 cells;34 feasible distinct,16 aliases,4 infeasible.|UNCLEAR / TOO_WEAK: narrow own40/40/36/31, W8-random own39/39/39/36; cross rejects narrow38/39/40/40 and W8 28/40/40/39. FI/T own31/40 fails.5760 supplied-key plants/5915520 characters pass;288 packets/640 ranks independently replay. [Pilot](../../results/phasefit_1295_20261111/STAGE1.json).|
+|2026-11-11 / Tier1 /1295-PHASEFIT-HANDOFF|Only a passing pilot authorizes200/cell/arm and one Eye rank pass; expect a compatible set and least-departure plant recommendation.|NOT_RUN / FROZEN_RULE_STOP: no main plants, per-cell Eye acceptances or new C0nd ranks. L1249/readers3j/+1 remains UNRESOLVED; retain it only as the existing practice baseline, with no validated replacement or gate credit. Fact52/solver caution added. [Cell statuses](../../results/phasefit_1295_20261111/CELL_STATUS.csv).|
+
+NEXT: Audit synthetic own-law coverage of the frozen three-feature rank using larger independent reference banks, separately for both languages and source arms. Requires new direction; not started.
+
+
+<!-- BEGIN_TCLAZY1294 -->
+### TCLAZY — step1294
+
+|Tier|Hypothesis / expected observation|Test / control|Result / numerical line|
+|---|---|---|---|
+|1|Lazy legal move domains remove eager whole-move branching and lower L1249/p29 supplied-text requirements.|Same1291 plants/readers/law and1283 LM; unlimited toy sets;6 known-key round trips; required FI50≥1007/1027 plus legal all-nine replay before ladder.|UNCLEAR — mandatory positive fails. Toy83520/20880/5400 exact,14515200 tuples;6/6 controls6162chars. First lazy split≤28; FI50 63/1027 correct,63 emitted,12/29names; all-nine certified 0;1196.159s;3,146,791,936 lazy branches. The true partial key survives through position 6 (event 16), at retained rank 5. The next observation expansion times out; no completed layer loses the true path. Full true LM -2213.418830; selected emitted-prefix LM -172.693045; true LM on that same prefix -172.693045. A partial score cannot rank against the full text. EN ladder/fresh/nulls not run; no Eye, gate or family-exclusion credit. [Report](TCLAZY_20261111.md).|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1294|Lazy exact-prefix beam, widths2048/8192/32768, diversity64|L1249 **p=29 proxy**, A27, names unknown|No passing beam rung; FI511 fails, EN untested; historical1283 dev50 ENfail/FIpass andfresh2/4 unchanged|1200s inclusive; at most2 workers; **p83 tracked number unchanged**|
+
+NEXT: Add best-first lazy card-path expansion with an admissible bound on the existing tie score, then repeat the same Finnish50% control.
+<!-- END_TCLAZY1294 -->
