@@ -1,0 +1,161 @@
+{
+  "new_source": {
+    "bytes": 21498,
+    "path": "scripts/ti1301_run.py",
+    "sha256": "eaa5da630a120e77a742a171485d84f79c26521246aadb4c9b444f81ead2f754"
+  },
+  "prior_protocol": {
+    "calls_seconds": 1200,
+    "frozen_utc": "2026-11-11T05:27:31.136757+00:00",
+    "inputs": [
+      {
+        "arm": "TRUE",
+        "class_profile": {
+          "1": 498,
+          "2": 39,
+          "3": 53,
+          "4": 38,
+          "5": 4,
+          "6": 17,
+          "9": 2
+        },
+        "classes": 651,
+        "fraction": 0.75,
+        "input": {
+          "bytes": 68931,
+          "path": "generated/ti1301/inputs/positive75.json",
+          "sha256": "9662de15907c8062c1bf4604fd908b5680f88b01d6087450d22fa76673721389"
+        },
+        "known": 766,
+        "known_after_ties": 829,
+        "language": "en",
+        "tag": "positive75",
+        "ties_sha256": "86e83ae20c8a613e61e25ca50f3c7774d53c284a95049a7a485cfd6c6dc8b472"
+      },
+      {
+        "arm": "TRUE",
+        "class_profile": {
+          "1": 498,
+          "2": 39,
+          "3": 53,
+          "4": 38,
+          "5": 4,
+          "6": 17,
+          "9": 2
+        },
+        "classes": 651,
+        "fraction": 0.5,
+        "input": {
+          "bytes": 69525,
+          "path": "generated/ti1301/inputs/pilot_en_TRUE.json",
+          "sha256": "92d8266ddc9a876f548775e127f342677173c0aba1300cf53bc8da8107fddce8"
+        },
+        "known": 511,
+        "known_after_ties": 599,
+        "language": "en",
+        "tag": "pilot_en_TRUE",
+        "ties_sha256": "86e83ae20c8a613e61e25ca50f3c7774d53c284a95049a7a485cfd6c6dc8b472"
+      },
+      {
+        "arm": "SHUFFLED",
+        "class_profile": {
+          "1": 498,
+          "2": 39,
+          "3": 53,
+          "4": 38,
+          "5": 4,
+          "6": 17,
+          "9": 2
+        },
+        "classes": 651,
+        "fraction": 0.5,
+        "input": {
+          "bytes": 69529,
+          "path": "generated/ti1301/inputs/pilot_en_SHUFFLED.json",
+          "sha256": "6e50fc84272de136789dd32bb6ddc0f927b1d7a2089a71cb33ec0237335aff58"
+        },
+        "known": 511,
+        "known_after_ties": 599,
+        "language": "en",
+        "tag": "pilot_en_SHUFFLED",
+        "ties_sha256": "6d731619de792827fa92b4d4013512bc2c1971d8300a477c259190e3698c04e3"
+      },
+      {
+        "arm": "TRUE",
+        "class_profile": {
+          "1": 498,
+          "2": 39,
+          "3": 53,
+          "4": 38,
+          "5": 4,
+          "6": 17,
+          "9": 2
+        },
+        "classes": 651,
+        "fraction": 0.25,
+        "input": {
+          "bytes": 70181,
+          "path": "generated/ti1301/inputs/pilot_fi_TRUE.json",
+          "sha256": "60625809e2fcf2b8a47cf08b6092aa1e182286567bc219be296b6d34c06e6c57"
+        },
+        "known": 253,
+        "known_after_ties": 253,
+        "language": "fi",
+        "tag": "pilot_fi_TRUE",
+        "ties_sha256": "86e83ae20c8a613e61e25ca50f3c7774d53c284a95049a7a485cfd6c6dc8b472"
+      },
+      {
+        "arm": "SHUFFLED",
+        "class_profile": {
+          "1": 498,
+          "2": 39,
+          "3": 53,
+          "4": 38,
+          "5": 4,
+          "6": 17,
+          "9": 2
+        },
+        "classes": 651,
+        "fraction": 0.25,
+        "input": {
+          "bytes": 70185,
+          "path": "generated/ti1301/inputs/pilot_fi_SHUFFLED.json",
+          "sha256": "3b457a742641b507411de6e585428e692c9b5a85bcffc48854748bc6a02aa0b1"
+        },
+        "known": 253,
+        "known_after_ties": 253,
+        "language": "fi",
+        "tag": "pilot_fi_SHUFFLED",
+        "ties_sha256": "c6a9b5c743ebcb5f32c907a28b0139d0f556d11e1afa7bdfa0808e5d0e3a50db"
+      }
+    ],
+    "law": "L1249 shared reset emit D(reader), advance, identity/3cycle/two swaps; names unknown; p29 A27",
+    "native": {
+      "bytes": 12230,
+      "path": "generated/ti1301/search.cpp",
+      "sha256": "fb9a514fed7d659b621744b4881bc487a05d298a6a2a8a1a451414d23eb042d7"
+    },
+    "nulls": "Original1283 shuffle-before-same-geometry, legal L1249; no certified readable output",
+    "pilot": "EN50 and FI25, TRUE and SHUFFLED; lift iff TRUE passes either cell OR TRUE-SHUFFLED>=150 correct on BOTH cells; all4 outputs seal before grading",
+    "positive": "EN75 TRUE must certify >=1007; failure stops",
+    "prohibited": "No Eye ciphertext read/hash/fit, other-clone writes, private fixture, other processes, system/power changes, posts or contacts",
+    "seed": 1283,
+    "smoother": "Pinned1283/1266; propagate supplied letters through classes then take longest fully known prefix per body; <=120s. Unchanged exact action rounding. All native text proposals and final texts satisfy full classes by assertion.",
+    "source": {
+      "bytes": 21448,
+      "path": "scripts/ti1301_run.py",
+      "sha256": "05e633e21ce3a934a2472d421c356a532b00b34c29424a51d2c2b0e7c6db3e54"
+    },
+    "stage2": "After lift: TRUE FI10 then0 and EN25 then0, stop each language first failure; DETECTED at lowest TRUE pass; shuffle-corpus null with TRUE at each lowest passing rung",
+    "stage3": "Only DETECTED passes both languages: freeze inputs/source/solver/budget, 4fresh p29 per language at respective rung plus2nulls; seal all before reveal. Not an Eye run.",
+    "success": ">=1007/1027 AND legal all-nine exact independent re-encryption with ties/crib; certifies every residual difference as equivalent",
+    "ties": {
+      "bytes": 6926,
+      "path": "results/tcties_1301_20261111/TIES.json",
+      "sha256": "f5d4f02d92f8d78f569e7a04e85b77a6ffb629a290bd0df20b9e5a3d2e61e275"
+    },
+    "zero_known_seconds": 1800
+  },
+  "reason": "Interpret both cells conservatively: each must pass TRUE or improve by at least150 characters. No pilot calls have launched and no pilot outputs exist. Native solver, positive control, inputs, ties, seed and budgets unchanged.",
+  "utc": "2026-11-11T05:36:04.747869+00:00"
+}

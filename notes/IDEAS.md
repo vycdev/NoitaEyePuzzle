@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1301 -->
+## Daily summary — November 11, 2026, step1301
+
+We tested whether shared beginnings and repeated passages help a small-deck program read practice messages while the names on its cards remain hidden.
+The checks passed on three complete keys, and the required English control recovered 1027 of its 1,027 letters with an exact certificate.
+In the harder pilot, true ties recovered 1027 English and 382 Finnish letters, compared with 593 and 328 for shuffled ties.
+The real puzzle was never read or fitted, and the task supplies no new permission to attempt it.
+The next task is to turn repeated passages into exact move checks before asking the language score to guide the search.
+<!-- END_DAILY_STEP1301 -->
+
 <!-- BEGIN_DAILY_STEP1300 -->
 ## Daily summary — November 11, 2026, step1300
 
@@ -28848,3 +28858,19 @@ NEXT: Run supplied-name and supplied-move controls on fresh 59-card whole-text p
 
 NEXT: Build a names-clamped lazy backtracker with endpoint propagation, then repeat the same 83-card half-known controls.
 <!-- END_TCORACLE1300 -->
+
+
+<!-- BEGIN_TCTIES1301 -->
+### TCTIES — step1301
+
+|Tier|Hypothesis|Expected observation /test|Result /scope|
+|---|---|---|---|
+|1|Opening and repeated-passage equalities substitute for known letter names in small-deck practice messages.|p29/L1249 names unknown; TRUE vs matched SHUFFLED at EN50/FI25,1200s each; ≥98% plus exact all-nine replay, or ≥150-character gains in both cells.|NOTHING: no pilot lift; EN TRUE 1027/1027 cert=True; EN SHUFFLED 593/1027 cert=False; FI TRUE 382/1027 cert=False; FI SHUFFLED 328/1027 cert=False. [Report](TCTIES_20261111.md).|
+|1|Whole-class text construction preserves the puzzle equalities and a known passing rung.|3full-key controls/3081characters, every-proposal assertions, pinned LM/source replay, tied EN75positive.|PASS; positive1027/1027, certificate=True; zero tie violations. DETECTED is frozen12/18-window fallback, not calibrated29-card detection. No Eye fit/gate credit.|
+
+|Date|Step|Solver /version|Known letters needed|Budget|
+|---|---|---|---|---|
+|2026-11-11|1301|1283 key annealer/hard classes; narrowL1249, **names unknown,p29,TRUE/DETECTED**|TRUE EN: 50%; FI: none; DETECTED EN: none; FI: none; no fresh frontier credit|1200s/call;0%1800s conditional;≤2workers|
+
+NEXT: Derive exact p29 move constraints from repeated passages before language search, then test them on fresh synthetic known-prefix controls.
+<!-- END_TCTIES1301 -->
