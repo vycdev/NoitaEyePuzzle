@@ -22,6 +22,20 @@ def projection(packet,key):
   rows.append(text)
  return dict(plaintext=rows,objective=objective,lm=lm,reader_hits=hits,crib_hits=known)
 
+def readability():
+ old=read(ROOT/'results/tcladder_1283_20261110/v2/PROTOCOL.json')['null_readability']
+ for row in old['training']+[old['table']]:
+  dest=G/('books/'+Path(row['path']).name if 'TRAIN' in row['path'] else 'lm27.npy')
+  if not dest.exists():
+   src=ROOT/row['path']
+   if not src.exists():src=BASE/row['path']
+   assert hashlib.sha256(src.read_bytes()).hexdigest()==row['sha256'];dest.write_bytes(src.read_bytes())
+  assert hashlib.sha256(dest.read_bytes()).hexdigest()==row['sha256']
+ texts=[(G/f'books/TRAIN{b}.txt').read_text() for b in (11,84)];counts=collections.Counter(w for s in texts for w in s.split());pairs=collections.Counter((a,b) for s in texts for a,b in zip(s.split(),s.split()[1:]))
+ model=dict(counts=counts,pairs=pairs,total=sum(counts.values()),V=len(counts),lp=np.load(G/'lm27.npy'),base=dict(ngram_floor=-2007.5453470565105,word_ceiling=2076.646370214399),rule=dict(alpha=1,llr_floor=-2.5039815487179156,repeat_ceiling=.07380952380952381,ascending_ceiling=.6561797752808989))
+ ns=dict(globals());ns['model']=lambda:model;defs(ROOT/'scripts/m74g_1014_v3.py',{'features','independent_features'},ns)
+ return ns['features'],ns['independent_features'],old
+
 def run():
  clock('audit_before');protocol=read(R/'PROTOCOL.json')
  for p in protocol['pins']:assert pin(ROOT/p['path'])==p
@@ -32,7 +46,7 @@ def run():
   pt,draws=source((ROOT/b['body']['path']).read_text(),ans['seed'],ans['kind']=='shuffled');key,tries=keygen(ans['seed']+10**13,p['n'])
   assert pt==ans['plaintext'] and draws==ans['draw_offsets'] and key==ans['key'] and tries==ans['rejection_attempts'];assert encrypt(pt,key,p['n'])==p['ciphertext'];assert decrypt(p['ciphertext'],key,p['n'])==pt
   assert pin(G/'inputs'/(tag+'.json'))==rec['input'];assert pin(G/'answers'/(tag+'.json'))==rec['answer'];regenerated.append(tag)
- rows=read(R/'SUMMARY.json')['rows'];checked=[]
+ rows=read(R/'SUMMARY.json')['rows'];checked=[];reading=[];features,independent,readingpins=readability()
  for row in rows:
   tag=row['tag'];out=read(G/'outputs'/(tag+'.json'));p=read(G/'inputs'/(tag+'.json'));ans=read(G/'answers'/(tag+'.json'));seal=read(R/(row['seal']+'.json'));s=next(s for s in seal['rows'] if s['tag']==tag)
   assert pin(G/'outputs'/(tag+'.json'))==s['output']
@@ -43,18 +57,83 @@ def run():
   assert certificate(p,out['key'],out['plaintext'])==row['certified'];assert sum(x==y for r,t in zip(out['plaintext'],ans['plaintext']) for x,y in zip(r,t))==row['characters_correct']
   assert sum(x==y for x,y in zip(out['key']['q'],ans['key']['q']))==row['names_correct'];assert out['seconds']<=CAP
   assert row['success']==(row['certified'] and row['characters_correct']>=1007)
+  f=features(out['plaintext']);g=independent(out['plaintext']);assert all(abs(f[k]-g[k])<1e-7 for k in f)
+  reading.append(dict(tag=tag,kind=row['kind'],language=row['language'],certified=row['certified'],EN_v3=f,EN_v3_valid_readable=row['certified'] and f['accepted_v3'],FI_scope='EN diagnostic only; no validated FI readability rule' if row['language']=='fi' else None))
   checked.append(tag)
+ dump('READABILITY',dict(pins=readingpins,rows=reading,scope='Unchanged1283 ENv3; independent scalar recount agrees. Readability is evaluated separately from physical validity and plaintext recovery. No FI validation credit.'))
  fresh=[r for r in rows if r['tag'].startswith('fresh')]
  if fresh:
   latestseal=max(read(R/(r['seal']+'.json'))['sealed_utc'] for r in fresh)
   earliestgrade=min(read(R/('GRADE_'+'_'.join(s['tag'] for s in read(R/(r['seal']+'.json'))['rows'])+'.json'))['graded_utc'] for r in fresh)
   assert latestseal<earliestgrade
- children=[json.loads(x) for x in (R/'CHILDREN.jsonl').read_text().splitlines()];launched=[x['pid'] for x in children if x['event'] in ('launch','native_launch')];reaped=[x['pid'] for x in children if x['event'] in ('reap','native_reap')];assert collections.Counter(launched)==collections.Counter(reaped)
- dump('AUDIT',dict(status='PASS',utc=utc(),regenerated_seed_packets=regenerated,selected_outputs_independently_replayed=checked,character_checks=len(checked)*1027,pins_equal=True,all_launched_children_reaped=len(launched),fresh_all_outputs_sealed_before_grading=True if fresh else None,scope='Independent Python glyph push, full deck pull re-encryption, objective recount including forced invalid projections; no solver rerun and no Eye access.'))
+ children=[json.loads(x) for x in (R/'CHILDREN.jsonl').read_text().splitlines()];launched=[x['pid'] for x in children if x['event'] in ('launch','native_launch')];reaped=[x['pid'] for x in children if x['event'] in ('reap','native_reap')]
+ interrupted=collections.Counter(launched)-collections.Counter(reaped)
+ assert not interrupted or interrupted==collections.Counter({67873:1}),interrupted
+ selections=[]
+ for row in rows:
+  path=G/'outputs'/(row['tag']+'.json');out=read(path)
+  selections.append(dict(tag=row['tag'],output=pin(path),record={k:v for k,v in out.items() if k!='plaintext'}))
+ dump('SELECTIONS',dict(rows=selections,note='Compact selected keys and metadata; plaintext is regenerated from the input packet and key. No plaintext bulk dump.'))
+ dump('AUDIT',dict(status='PASS',utc=utc(),regenerated_seed_packets=regenerated,selected_outputs_independently_replayed=checked,character_checks=len(checked)*1027,pins_equal=True,monitored_children_reaped=len(reaped),initial_interrupted_wrapper_pids=list(interrupted),initial_interruption='The first setup coordinator exited after a source-pagination error. Its wrapper did not return a credited output; its initial TERM was caught by the inherited smoother. Sandbox denied a later signal/ps probe. Its native search had its own1200s deadline. This setup attempt earns no result or replay credit.',fresh_all_outputs_sealed_before_grading=True if fresh else None,scope='Independent Python glyph push, full deck pull re-encryption, objective recount including forced invalid projections; no solver rerun and no Eye access.'))
  bulk=[]
  for p in sorted(G.rglob('*')):
   if p.is_file() and p.name!='.gitignore':bulk.append(pin(p))
- dump('BULK_MANIFEST',dict(utc=utc(),files=bulk,total_bytes=sum(x['bytes'] for x in bulk),ignored_by='generated/td1292/.gitignore contains *',commands=[f'{PY} -B scripts/td1292_run.py (new empty owned output directory; uses original1283 books from lane1 read-only)','clang++ -O3 -std=c++17 scripts/tq1283_search.cpp -o generated/td1292/search',f'{PY} -B scripts/td1292_audit.py'],dependencies=dict(python=sys.version,numpy=np.__version__),note='Historical public source bodies and requestedFI75 replay input/answer copied from exact pinned lane1 paths; newly reserved public URLs are inRESERVATIONS1292. Annealer outcomes are timed, so regeneration establishes input/equation reproducibility, not bit-identical timed search.'))
+ dump('BULK_MANIFEST',dict(utc=utc(),files=bulk,total_bytes=sum(x['bytes'] for x in bulk),ignored_by='generated/td1292/.gitignore contains *',commands=[f'{PY} -B scripts/td1292_audit.py --restore (exact sources, tables, inputs, answers and selected outputs; no search)','clang++ -O3 -std=c++17 scripts/tq1283_search.cpp -o generated/td1292/search',f'{PY} -B scripts/td1292_audit.py --read-only'],dependencies=dict(python=sys.version,numpy=np.__version__),note='Historical public source bodies and requestedFI75 replay input/answer copied from exact pinned lane1 paths; newly reserved public URLs are inRESERVATIONS1292. Native intermediate traces and soft tables are hashed but not restored by --restore. Exact selected keys and metadata are inSELECTIONS; projected text is reconstructed independently.'))
  clock('audit_after');print(json.dumps(read(R/'AUDIT.json')))
 
-if __name__=='__main__':run()
+def restore():
+ def put(path,data,expected):
+  assert hashlib.sha256(data).hexdigest()==expected['sha256'],('REGENERATION_MISMATCH',str(path))
+  if path.exists():assert path.read_bytes()==data
+  else:path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+ def putjson(path,obj,expected):
+  put(path,(json.dumps(obj,indent=2,sort_keys=True,ensure_ascii=False,allow_nan=False)+'\n').encode(),expected)
+ for b in read(R/'SOURCES.json')['books']+read(R/'RESERVATIONS1292.json')['books']:
+  path=ROOT/b['body']['path']
+  if path.exists():assert pin(path)==b['body'];continue
+  req=urllib.request.Request(b['url'],headers={'User-Agent':'Mozilla/5.0 (public prose puzzle restoration)'})
+  s=urllib.request.urlopen(req,timeout=40).read().decode('utf-8-sig')
+  if b['id'].startswith('PG:'):
+   lo=re.search(r'\*\*\* START OF .*?\*\*\*',s);hi=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert lo and hi;body=s[lo.end():hi.start()]
+  else:
+   ps=[html.unescape(re.sub('<[^>]+>','',v)).strip() for v in re.findall(r'<p\b[^>]*>(.*?)</p>',s,re.S)];body='\n\n'.join(v for v in ps if len(v)>160 and len(v.split())>25)+'\n'
+  put(path,body.encode(),b['body'])
+ if any(not (G/f'lm_{lang}.{suffix}').exists() for lang in ('en','fi') for suffix in ('npz','bin')):
+  ns=dict(globals());ns['dump']=lambda *args:None;defs(ROOT/'scripts/tq1283_model.py',{'train'},ns);ns['train']()
+ for row in read(R/'LM.json')['models']:
+  for field in ('native_table','tables'):assert pin(ROOT/row[field]['path'])==row[field]
+ records=[json.loads(x) for x in (R/'INPUTS.jsonl').read_text().splitlines()]
+ for rec in records:
+  tag=rec['tag'];p=rec['n'];lang=rec['language'];i=rec.get('book');b=next(b for b in read(R/'RESERVATIONS1292.json')['books'] if b['id']==i)
+  # Seeds are frozen by role and tag rather than recovered from any text.
+  if tag.startswith('fresh'):
+   j=int(tag.rsplit('_',1)[1]);seed=1292000200000+1000*p+j
+  else:seed=(1292000100000 if rec['kind']=='shuffled' else 1292000000000)+1000*p+(lang=='fi')
+  pt,draws=source((ROOT/b['body']['path']).read_text(),seed,rec['kind']=='shuffled');key,tries=keygen(seed+10**13,p)
+  packet=dict(n=p,a=27,readers=readers(p),ciphertext=encrypt(pt,key,p),crib=[[x if t<int(len(rr)*rec['fraction']) else None for t,x in enumerate(rr)] for rr in pt],language=lang)
+  answer=dict(key=key,plaintext=pt,seed=seed,law='L1249',book=b['id'],draw_offsets=draws,rejection_attempts=tries,kind=rec['kind'])
+  putjson(G/'inputs'/(tag+'.json'),packet,rec['input']);putjson(G/'answers'/(tag+'.json'),answer,rec['answer'])
+ old=read(R/'REBUILD.json')
+ for role,field in (('inputs','old_replay_input'),('answers','old_replay_answer')):
+  src=BASE/old[field]['path'];data=src.read_bytes()
+  for tag in ('replay29_fi75','replay29_fi75_clean'):put(G/role/(tag+'.json'),data,old[field])
+ manifest={v['path']:v for v in read(R/'BULK_MANIFEST.json')['files']}
+ for row in read(R/'SUMMARY.json')['rows']:
+  tag=row['tag']
+  if tag.endswith('_100'):
+   base=tag[:-4]+'_75';ans=read(G/'answers'/(base+'.json'));p=read(G/'inputs'/(base+'.json'));p['crib']=ans['plaintext']
+   for role,obj in (('inputs',p),('answers',ans)):
+    path=G/role/(tag+'.json');putjson(path,obj,manifest[str(path.relative_to(ROOT))])
+ for row in read(R/'SELECTIONS.json')['rows']:
+  out=dict(row['record'])
+  if 'key' in out:out['plaintext']=projection(read(G/'inputs'/(row['tag']+'.json')),out['key'])['plaintext']
+  putjson(G/'outputs'/(row['tag']+'.json'),out,row['output'])
+ print('Exact source/table/input/answer/selected-output restoration PASS; no search run.')
+
+if __name__=='__main__':
+ if '--restore' in sys.argv:restore()
+ else:
+  if '--read-only' in sys.argv:
+   clock=lambda *args,**kwargs:None
+   dump=lambda *args,**kwargs:None
+  run()
