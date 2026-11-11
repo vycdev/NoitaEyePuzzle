@@ -1,0 +1,100 @@
+{
+  "basin_requirements": {
+    "en": {
+      "component": "moves",
+      "moves": 27,
+      "names": 16
+    },
+    "fi": {
+      "component": "both",
+      "moves": 27,
+      "names": 29
+    }
+  },
+  "calibration_rows": [
+    {
+      "certificate": true,
+      "correct": 1027,
+      "iterations": 80,
+      "moves": 25,
+      "names": 29,
+      "objective": 14183.735562831705,
+      "pass_rule": true,
+      "reader_hits": 1027,
+      "tag": "cal_0p1",
+      "temperature": 0.1
+    },
+    {
+      "certificate": true,
+      "correct": 1027,
+      "iterations": 80,
+      "moves": 25,
+      "names": 29,
+      "objective": 14183.735562831705,
+      "pass_rule": true,
+      "reader_hits": 1027,
+      "tag": "cal_0p7",
+      "temperature": 0.7
+    },
+    {
+      "certificate": true,
+      "correct": 1027,
+      "iterations": 80,
+      "moves": 25,
+      "names": 29,
+      "objective": 14183.735562831705,
+      "pass_rule": true,
+      "reader_hits": 1027,
+      "tag": "cal_1p4",
+      "temperature": 1.4
+    },
+    {
+      "certificate": true,
+      "correct": 1027,
+      "iterations": 80,
+      "moves": 25,
+      "names": 29,
+      "objective": 14183.735562831705,
+      "pass_rule": true,
+      "reader_hits": 1027,
+      "tag": "cal_2p8",
+      "temperature": 2.8
+    }
+  ],
+  "config": {
+    "iterations": 80,
+    "temperature": 2.8
+  },
+  "formulation": {
+    "formulation": "For each letter enumerate78562 identity/3cycle/two-swap permutations; discard reader-forbidden moves. Gibbs weights exp(sum row log(expected transition count + inherited prior)/temperature). P is the exact weighted average of legal pull permutations; damped updates remain convex. Resume saved1309 prefix/chronological tables after mixture projection. Names, cribs, classes, chronology, LM, damping and rounding unchanged.",
+    "iterations": 80,
+    "selection": "Highest temperature among calibrations that retain1027 characters, preserving the broadest mixture allowed by the75% control. If no passing configuration, diagnose on75 only before25 grading.",
+    "source": {
+      "bytes": 6582,
+      "path": "scripts/tx1320_soft.py",
+      "sha256": "db88ada6ea77ed703ca308b2b67e2331c6b97c2895144ee4288124a3596a3cd7"
+    },
+    "source_known_percent": 75,
+    "source_tag": "positive1",
+    "temperatures": [
+      0.1,
+      0.7,
+      1.4,
+      2.8
+    ],
+    "utc": "2026-11-11T14:28:09.148737+00:00"
+  },
+  "grade_scope": "Reused synthetic development, no fresh cohort, no owner gate or Eye credit. Outputs sealed before grades.",
+  "runner": {
+    "bytes": 23567,
+    "path": "scripts/tx1320_run.py",
+    "sha256": "caa9f6b9e3b7ed7d7d8c30850a3179a786966c95c4218acff00313bed2001358"
+  },
+  "source": {
+    "bytes": 6582,
+    "path": "scripts/tx1320_soft.py",
+    "sha256": "db88ada6ea77ed703ca308b2b67e2331c6b97c2895144ee4288124a3596a3cd7"
+  },
+  "success": "Pooled8 NONE/TRUE warm median >=435.5 (1316 median375.5+60), OR >=2/8 meet the frozen component basin thresholds, including at least the tolerated accuracy in the other component; SHUFFLED gain no larger than NONE pooled and per language. Four25% NONE pilots only on success; >=2/4 admits10% NONE one seed/language.",
+  "utc": "2026-11-11T14:32:24.099932+00:00"
+}

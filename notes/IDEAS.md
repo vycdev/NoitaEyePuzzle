@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1320 -->
+## Daily summary — November 11, 2026, step1320
+
+We reproduced all eight saved starts for practice messages with a quarter of their letters supplied.
+Their guesses had only two to five completely correct card moves, despite several hundred correct letters.
+The separate name and move damage tests recovered 1 of four practice texts within the same search budget.
+The new way of guessing card moves missed the required improvement, and the longer search was skipped because the rule failed.
+The real puzzle stayed untouched, the tracked recovery result did not advance, and this lane closes this warm-start line.
+<!-- END_DAILY_STEP1320 -->
+
 <!-- BEGIN_DAILY_STEP1316 -->
 ## Daily summary — November 11, 2026, step1316
 
@@ -29182,3 +29192,20 @@ The joint clock estimator failed its required 20-reader/30-name threshold on all
 |Date|Step|Solver|Family version|Known letters needed|Budget/status|
 |---|---|---|---|---|---|
 |2026-11-11|1317|Joint clock layout phase/Hungarian/CP-SAT|L1249 A27 p43 unknown readers/names|Not established; all1027 fails layout threshold;75% measurement only|90s whole fit,30s controls;1200s pilot not entered; no tracked-number improvement|
+
+
+<!-- BEGIN_LEGALMIX_1320 -->
+### LEGALMIX — step1320
+
+|Tier|Hypothesis / expected observation|Test|Result / scope|
+|---|---|---|---|
+|1|Warm starts miss the legal key basin because moves and names have different repair tolerances.|Reproduce eight old keys; four fixed-work oracle name/move corruption calls.|UNCLEAR for general recovery: 1/4 certified; saved EN 16–17 names/2 moves, FI 18 names/5 moves. English needs accurate moves in the tested directions; Finnish fails both directions. [Report](LEGALMIX_20261111.md).|
+|1|Mixtures over every exact legal move improve 25% warm keys by ≥60 characters or put 2/8 inside the required component basin.|78,562 candidates before reader filter; 75% calibration; eight NONE/TRUE outputs plus four SHUFFLED controls.|NOTHING for this lane 1 warm-start line; closed after 1309/1316/1320. Median 375.5→362.5, basin 0/8; shuffled rule False. No Eye, fresh-cohort or gate credit.|
+|1|Legal-mixture correctness preserves known keys and the easier warm control.|One-hot 2/2 true keys; 75% EN no loss; independent full physical replay; unchanged annealer pilot conditional on Stage 2.|UNCLEAR for recovery; correctness PASS; pilot 0/0, SKIPPED_RULE. Bounded failures do not exclude L1249.|
+
+Numerical line: legal-mixture medians EN NONE 373.0; EN TRUE 370.0; EN SHUFFLED 322.5; FI NONE 363.0; FI TRUE 355.0; FI SHUFFLED 316.0; warm passes0/12; pilot0/0.
+
+Tracked row: 2026-11-11|1320|legal-mixture→unchanged1309|29 cards, narrow L1249, names unknown:75% EN/FI passes;50% FI only (fresh2/4);25% and below fail;83-card number unchanged|8392960 proposals/call,80updates/table,12600s total.
+
+NEXT: Develop an exact multi-card transition likelihood on tiny synthetic decks to measure which joint state information the projected smoother loses.
+<!-- END_LEGALMIX_1320 -->
