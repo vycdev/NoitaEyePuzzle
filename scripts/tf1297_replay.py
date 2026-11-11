@@ -70,10 +70,9 @@ def replay():
         assert all(sorted(r)==list(range(n)) for r in est['ranked_positions'])
         assert np.max(np.abs(np.array(est['posterior']).sum(axis=0)-1))<1e-9
         assert np.max(np.abs(np.array(est['independent_posterior']).sum(axis=1)-1))<1e-9
-        if n==29:
-            tag=f'{row["arm"]}_{row["language"]}_{row["case"]}'
-            ans=read(G/'answers'/(tag+'.json'));met=metrics(est,ans['q'])
-            for k,v in met.items():assert row[k]==v
+        tag=f'{row["arm"]}_{row["language"]}_{row["case"]}' if n==29 else f'scaling83_{row["language"]}_{row["case"]}'
+        ans=read(G/'answers'/(tag+'.json'));met=metrics(est,ans['q'])
+        for k,v in met.items():assert row[k]==v
         recount.append(row['estimate'])
     # All launched children must have exactly one successful reap receipt.
     children=[]

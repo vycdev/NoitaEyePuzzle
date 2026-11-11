@@ -139,6 +139,8 @@ def stage1():
                 # C0nd's actual free move is M=T+1. M is uniform conditioned
                 # on no-double; it is applied directly, with no advance step.
                 p=packet_for(pt,key,29,lang,0)
+                assert decrypt(p['ciphertext'],key,29)==pt
+                assert all(x!=y for rr in p['ciphertext'] for x,y in zip(rr,rr[1:]))
                 if arm=='C0nd':
                     moves=[[(v+1)%29 for v in t] for t in key['T']];ct=[]
                     for text in pt:
@@ -161,7 +163,11 @@ def stage1():
         for case in range(4):
             seed=1297003000000+1000*li+case;b=books[case%2]
             pt,draws=source((ROOT/b['body']['path']).read_text(),seed);key,_=keygen(seed+10**13,83)
-            pp=packet_for(pt,key,83,lang,0);est=estimate(pp);ep=G/'names'/f'scaling83_{lang}_{case}.json';write(ep,est)
+            pp=packet_for(pt,key,83,lang,0)
+            assert decrypt(pp['ciphertext'],key,83)==pt
+            write(G/'inputs'/f'scaling83_{lang}_{case}.json',pp)
+            write(G/'answers'/f'scaling83_{lang}_{case}.json',dict(q=key['q'],seed=seed,book=b['id']))
+            est=estimate(pp);ep=G/'names'/f'scaling83_{lang}_{case}.json';write(ep,est)
             rows.append(dict(language=lang,case=case,arm='L1249',fraction=0,p=83,**metrics(est,key['q']),estimate=pin(ep)))
     dump('NAMES_ROWS',dict(rows=rows))
     summary=[]
