@@ -1,0 +1,352 @@
+{
+  "chosen_backend": "round",
+  "controls_clean": true,
+  "fi_certificates": 1,
+  "rows": [
+    {
+      "backend": "round",
+      "certified": 1,
+      "input": {
+        "bytes": 55437,
+        "path": "generated/tn1290/inputs/round_FI83.json",
+        "sha256": "312a09a27f91c525880816146a5d9005a1f6fb8338a41b19d706f8b7f62a6fff"
+      },
+      "log": {
+        "bytes": 41,
+        "path": "generated/tn1290/outputs/round_FI83.log",
+        "sha256": "15555b324fe9c8d610565d13d21f823533a92298b0bb0560ecfca7819993b341"
+      },
+      "output": {
+        "bytes": 384553,
+        "path": "generated/tn1290/outputs/round_FI83.json",
+        "sha256": "bac6a3ef3d5a275d96a0f8877837153b39864f845c0f3f2c9071132f459f8196"
+      },
+      "peak_rss_bytes": 1261010944,
+      "progress": {
+        "clauses": 3371666,
+        "default_transition_clauses": 0,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": null,
+            "10": null,
+            "11": null,
+            "12": null,
+            "13": null,
+            "14": null,
+            "15": null,
+            "16": null,
+            "17": null,
+            "18": null,
+            "19": null,
+            "2": null,
+            "20": null,
+            "21": null,
+            "22": null,
+            "23": null,
+            "24": null,
+            "25": null,
+            "26": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null,
+            "9": null
+          },
+          "cyclic_color_components": 24061,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 51768,
+          "known_word_observations": 1027,
+          "numeric_action_rows": [
+            83,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "residual_edges": 29345,
+          "residual_graph_nodes": 28465,
+          "state_merges": 23303
+        },
+        "function_gates": 226,
+        "function_rows": 12374,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 1261109248,
+        "phase": "finished",
+        "rounds": 695,
+        "seconds": 355.5693707499886,
+        "solver": {
+          "conflicts": 7203,
+          "decisions": 5098892,
+          "propagations": 341301414,
+          "restarts": 957
+        },
+        "variables": 589739,
+        "word_equations": 3,
+        "workers": 1
+      },
+      "reason": "INDEPENDENT_PHYSICAL_AND_PULL_REPLAY",
+      "seconds": 356.3762518329313,
+      "status": "SAT",
+      "tag": "round_FI83"
+    },
+    {
+      "backend": "core",
+      "certified": 0,
+      "input": {
+        "bytes": 55365,
+        "path": "generated/tn1290/inputs/core_EN83.json",
+        "sha256": "316d8922f241d0da4a5b2f49f82f5d5ffcb84389fdfa6dc4221e18d942aea2cb"
+      },
+      "log": {
+        "bytes": 0,
+        "path": "generated/tn1290/outputs/core_EN83.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "output": {
+        "bytes": 101,
+        "path": "generated/tn1290/outputs/core_EN83.json",
+        "sha256": "04f76c5c157e3309fbb43f623c8c689ee1ab32284d4e176ec96334775d441c83"
+      },
+      "peak_rss_bytes": 4302503936,
+      "progress": {
+        "clauses": 23475275,
+        "constraint_family_clauses": {
+          "action_bijection": 527841,
+          "action_onehot": 527841,
+          "fixed_word_channel": 48,
+          "membership_equivalence": 4315,
+          "moved_word_channel": 15751920,
+          "narrow_support_count": 59982,
+          "narrow_support_selector": 156,
+          "word_onehot": 6603171
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 4111761408,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 307,
+          "arc_visits": 39313,
+          "graph_edges": 29334,
+          "graph_nodes": 28444,
+          "remaining_action_values": 178188,
+          "remaining_word_values": 2352913,
+          "singleton_word_nodes": 83,
+          "word_values_removed": 1133
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 2,
+          "restarts": 0
+        },
+        "seconds": 124.25509287510067,
+        "variables": 4990166,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 141.21088341705035,
+      "status": "CAPPED",
+      "tag": "core_EN83"
+    },
+    {
+      "backend": "round",
+      "certified": 0,
+      "input": {
+        "bytes": 55365,
+        "path": "generated/tn1290/inputs/round_EN83.json",
+        "sha256": "316d8922f241d0da4a5b2f49f82f5d5ffcb84389fdfa6dc4221e18d942aea2cb"
+      },
+      "log": {
+        "bytes": 736,
+        "path": "generated/tn1290/outputs/round_EN83.log",
+        "sha256": "2cee245d84f8a2430f56028abf2cc8b9cf5bce8f59530c2292bc0bf6ca9f6b30"
+      },
+      "output": {
+        "bytes": 378151,
+        "path": "generated/tn1290/outputs/round_EN83.json",
+        "sha256": "b9b47df05854546aec7141ff839242907d5b3c5efc1125ff26119d00e2c3ffc2"
+      },
+      "peak_rss_bytes": 2703540224,
+      "progress": {
+        "clauses": 6658769,
+        "default_transition_clauses": 0,
+        "fold": {
+          "candidate_action_counts": {
+            "0": 1,
+            "1": null,
+            "10": null,
+            "11": null,
+            "12": null,
+            "13": null,
+            "14": null,
+            "15": null,
+            "16": null,
+            "17": null,
+            "18": null,
+            "19": null,
+            "2": null,
+            "20": null,
+            "21": null,
+            "22": null,
+            "23": null,
+            "24": null,
+            "25": null,
+            "26": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null,
+            "9": null
+          },
+          "cyclic_color_components": 26854,
+          "entailed_numeric_edges_added": 0,
+          "feedback_rounds": 1,
+          "initial_graph_nodes": 52089,
+          "known_word_observations": 1027,
+          "numeric_action_rows": [
+            83,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "residual_edges": 29334,
+          "residual_graph_nodes": 28444,
+          "state_merges": 23645
+        },
+        "function_gates": 762,
+        "function_rows": 31622,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 2703884288,
+        "phase": "finished",
+        "rounds": 1004,
+        "seconds": 587.6235054160934,
+        "solver": {
+          "conflicts": 14274,
+          "decisions": 19247460,
+          "propagations": 609579945,
+          "restarts": 2665
+        },
+        "variables": 677849,
+        "word_equations": 13,
+        "workers": 1
+      },
+      "reason": "TIME_LIMIT_WITH_OUTPUT_RESERVE",
+      "seconds": 588.6322362080682,
+      "status": "CAPPED",
+      "tag": "round_EN83"
+    },
+    {
+      "backend": "core",
+      "certified": 0,
+      "input": {
+        "bytes": 55437,
+        "path": "generated/tn1290/inputs/core_FI83.json",
+        "sha256": "312a09a27f91c525880816146a5d9005a1f6fb8338a41b19d706f8b7f62a6fff"
+      },
+      "log": {
+        "bytes": 0,
+        "path": "generated/tn1290/outputs/core_FI83.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "output": {
+        "bytes": 101,
+        "path": "generated/tn1290/outputs/core_FI83.json",
+        "sha256": "cec70ed0aae1b1375a1318c583675d9766ceea36e5b8e9f950a1f2620a5c7bca"
+      },
+      "peak_rss_bytes": 4305518592,
+      "progress": {
+        "clauses": 23115000,
+        "constraint_family_clauses": {
+          "action_bijection": 526110,
+          "action_onehot": 526110,
+          "fixed_word_channel": 1362,
+          "membership_equivalence": 4311,
+          "moved_word_channel": 16081499,
+          "narrow_support_count": 59982,
+          "narrow_support_selector": 156,
+          "word_onehot": 5915469
+        },
+        "core_sizes": [],
+        "peak_rss_bytes": 4094754816,
+        "phase": "encode_membership_and_word_channels",
+        "propagation": {
+          "action_values_removed": 884,
+          "arc_visits": 50726,
+          "graph_edges": 29345,
+          "graph_nodes": 28465,
+          "remaining_action_values": 177611,
+          "remaining_word_values": 2353757,
+          "singleton_word_nodes": 83,
+          "word_values_removed": 2032
+        },
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 6,
+          "restarts": 0
+        },
+        "seconds": 119.2431921249954,
+        "variables": 4527170,
+        "workers": 1
+      },
+      "reason": "OWN_RSS_4_GIB",
+      "seconds": 128.02617291698698,
+      "status": "CAPPED",
+      "tag": "core_FI83"
+    }
+  ],
+  "status": "PASS"
+}

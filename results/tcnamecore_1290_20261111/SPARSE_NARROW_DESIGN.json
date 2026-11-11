@@ -1,0 +1,73 @@
+{
+  "changes": [
+    "replace exact-s propagation by admissible moved counts {0,3,4}",
+    "selector-gated exact moved-count constraints {0,3,4}",
+    "reciprocity on support4 makes two disjoint swaps",
+    "full 83-card candidate pools, no ranked support restriction"
+  ],
+  "code": [
+    {
+      "bytes": 3835,
+      "path": "scripts/tn1290_backend.py",
+      "sha256": "4a8d163c26b180b61a043c0fb376aba70d225401438a184b4ea0adeea076067f"
+    },
+    {
+      "bytes": 5290,
+      "path": "scripts/tn1290_common.py",
+      "sha256": "5ad4487668f2f5138eabf2cc4b756c9e40470fd0a0bc35c803e6615b4e73649b"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/tn1290_run.py",
+      "sha256": "a55889b9853b3feb5b8e0c6196e00ee43f3f4837e92bce3148c1e94060eb62b7"
+    }
+  ],
+  "finite_names_supplied": {
+    "rows": [
+      {
+        "a": 2,
+        "brute_keys": 2,
+        "complete": true,
+        "exact_keys": 2,
+        "n": 4,
+        "seconds": 0.005488415947183967,
+        "whole_text_letters": 4
+      },
+      {
+        "a": 2,
+        "brute_keys": 1,
+        "complete": true,
+        "exact_keys": 1,
+        "n": 5,
+        "seconds": 0.004859459004364908,
+        "whole_text_letters": 16
+      },
+      {
+        "a": 2,
+        "brute_keys": 1,
+        "complete": true,
+        "exact_keys": 1,
+        "n": 6,
+        "seconds": 0.004869625088758767,
+        "whole_text_letters": 36
+      }
+    ],
+    "status": "PASS"
+  },
+  "known_key_checks": 6,
+  "law": "emit, advance +1, then identity / 3-cycle / two disjoint swaps; T0 identity; fixed reader bank",
+  "names_mapping": "q[glyph] is reset card-origin position; inverse is glyph=name(card)",
+  "pinned_backend": "679f53478",
+  "pinned_rounding": "9845ec761",
+  "proposal_effect": "1256 soft tables are retractable assumptions only; sparse core uses no soft scores, phases, or support guesses",
+  "unchanged": [
+    "all-word graph",
+    "sparse one-hot action/word channels",
+    "arc consistency",
+    "bijections",
+    "cyclic component sharing",
+    "single cadical195 search",
+    "4GiB own-child cap"
+  ],
+  "utc": "2026-11-11T00:16:11.977136+00:00"
+}

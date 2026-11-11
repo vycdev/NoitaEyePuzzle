@@ -1,0 +1,357 @@
+{
+  "clean": true,
+  "rows": [
+    {
+      "backend": "round",
+      "certified": 0,
+      "input": {
+        "bytes": 55365,
+        "path": "generated/tn1290/inputs/round_EN_wrong83.json",
+        "sha256": "8100e288e669474bb936eddb8f09bb8786e389b1e5454a8d79a5b922942f56da"
+      },
+      "log": {
+        "bytes": 34,
+        "path": "generated/tn1290/outputs/round_EN_wrong83.log",
+        "sha256": "a0bc4f041a99a31c8bf9d7aedda177a47567cebc6fbb7c1e8eee38b5d926b021"
+      },
+      "output": {
+        "bytes": 366372,
+        "path": "generated/tn1290/outputs/round_EN_wrong83.json",
+        "sha256": "de9dccd465fefc85813f2f0fdcd4c838a41f0aed052448d6d305233f14eed066"
+      },
+      "peak_rss_bytes": 362168320,
+      "progress": {
+        "clauses": 1284557,
+        "default_transition_clauses": 0,
+        "fold": {
+          "contradiction": "DISTINCT_CARD_ORIGINS"
+        },
+        "function_gates": 0,
+        "function_rows": 0,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 383975424,
+        "phase": "finished",
+        "rounds": 0,
+        "seconds": 125.60106637491845,
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 755,
+          "restarts": 0
+        },
+        "variables": 552449,
+        "word_equations": 0,
+        "workers": 1
+      },
+      "reason": "EXACT_INITIAL_CONTRADICTION",
+      "seconds": 126.31277870794293,
+      "status": "UNSAT",
+      "tag": "round_EN_wrong83"
+    },
+    {
+      "backend": "round",
+      "certified": 0,
+      "input": {
+        "bytes": 21887,
+        "path": "generated/tn1290/inputs/round_EN_shuffle83.json",
+        "sha256": "067c9092dea153834f41c64d26c60205ea6d4b2274d6262192caf5deb46381e0"
+      },
+      "log": {
+        "bytes": 34,
+        "path": "generated/tn1290/outputs/round_EN_shuffle83.log",
+        "sha256": "a0bc4f041a99a31c8bf9d7aedda177a47567cebc6fbb7c1e8eee38b5d926b021"
+      },
+      "output": {
+        "bytes": 349006,
+        "path": "generated/tn1290/outputs/round_EN_shuffle83.json",
+        "sha256": "5ae894fa813482a27b74d4834111f6e2c166b742cecda5ecd260e78242ca449f"
+      },
+      "peak_rss_bytes": 378224640,
+      "progress": {
+        "clauses": 1284557,
+        "default_transition_clauses": 0,
+        "fold": null,
+        "function_gates": 0,
+        "function_rows": 0,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 383139840,
+        "phase": "finished",
+        "rounds": 0,
+        "seconds": 126.44007570797112,
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 755,
+          "restarts": 0
+        },
+        "variables": 552449,
+        "word_equations": 0,
+        "workers": 1
+      },
+      "reason": "EXACT_INITIAL_CONTRADICTION",
+      "seconds": 126.94434649997856,
+      "status": "UNSAT",
+      "tag": "round_EN_shuffle83"
+    },
+    {
+      "backend": "core",
+      "certified": 0,
+      "input": {
+        "bytes": 55365,
+        "path": "generated/tn1290/inputs/core_EN_wrong83.json",
+        "sha256": "8100e288e669474bb936eddb8f09bb8786e389b1e5454a8d79a5b922942f56da"
+      },
+      "log": {
+        "bytes": 62,
+        "path": "generated/tn1290/outputs/core_EN_wrong83.log",
+        "sha256": "a82f1792f3f0231695aa2b0815ada669b5db49da8410072191221eb3cca09e49"
+      },
+      "output": {
+        "bytes": 642,
+        "path": "generated/tn1290/outputs/core_EN_wrong83.json",
+        "sha256": "ded293008986cf71f91f14cfc8e978c4922bb2fdccf29474d5e02118c16553ea"
+      },
+      "peak_rss_bytes": 1671168,
+      "progress": {
+        "clauses": 1,
+        "constraint_family_clauses": {},
+        "core_sizes": [],
+        "peak_rss_bytes": 31162368,
+        "phase": "graph_and_action_domains",
+        "propagation": {},
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1,
+          "restarts": 0
+        },
+        "seconds": 0.45201341598294675,
+        "variables": 1,
+        "workers": 1
+      },
+      "reason": "DISTINCT_CARD_ORIGINS",
+      "seconds": 0.708416625042446,
+      "status": "UNSAT",
+      "tag": "core_EN_wrong83"
+    },
+    {
+      "backend": "core",
+      "certified": 0,
+      "input": {
+        "bytes": 21887,
+        "path": "generated/tn1290/inputs/core_EN_shuffle83.json",
+        "sha256": "067c9092dea153834f41c64d26c60205ea6d4b2274d6262192caf5deb46381e0"
+      },
+      "log": {
+        "bytes": 62,
+        "path": "generated/tn1290/outputs/core_EN_shuffle83.log",
+        "sha256": "1ba2d09cd1b0e42468a4da20ef8b43ed6f15f8092d19fcd7165d2ed029fecc00"
+      },
+      "output": {
+        "bytes": 641,
+        "path": "generated/tn1290/outputs/core_EN_shuffle83.json",
+        "sha256": "9f3c54aa72d6742be9b9386cc05631a5ea262462f0b3cf7f66a153df2399d132"
+      },
+      "peak_rss_bytes": 163840,
+      "progress": {
+        "clauses": 1,
+        "constraint_family_clauses": {},
+        "core_sizes": [],
+        "peak_rss_bytes": 30834688,
+        "phase": "graph_and_action_domains",
+        "propagation": {},
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1,
+          "restarts": 0
+        },
+        "seconds": 0.4758604159578681,
+        "variables": 1,
+        "workers": 1
+      },
+      "reason": "DISTINCT_CARD_ORIGINS",
+      "seconds": 0.7101630829274654,
+      "status": "UNSAT",
+      "tag": "core_EN_shuffle83"
+    },
+    {
+      "backend": "round",
+      "certified": 0,
+      "input": {
+        "bytes": 55437,
+        "path": "generated/tn1290/inputs/round_FI_wrong83.json",
+        "sha256": "ce18f355e93a6efc97537925be7d8400ddf545ef7e14c417201193ec8e513225"
+      },
+      "log": {
+        "bytes": 34,
+        "path": "generated/tn1290/outputs/round_FI_wrong83.log",
+        "sha256": "a0bc4f041a99a31c8bf9d7aedda177a47567cebc6fbb7c1e8eee38b5d926b021"
+      },
+      "output": {
+        "bytes": 316654,
+        "path": "generated/tn1290/outputs/round_FI_wrong83.json",
+        "sha256": "553dd2c32464ce5f1fb166c557f9b0b0b6ae730ef3c0653b7ee9bde933987c5c"
+      },
+      "peak_rss_bytes": 272007168,
+      "progress": {
+        "clauses": 1284557,
+        "default_transition_clauses": 0,
+        "fold": {
+          "contradiction": "DISTINCT_CARD_ORIGINS"
+        },
+        "function_gates": 0,
+        "function_rows": 0,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 380715008,
+        "phase": "finished",
+        "rounds": 0,
+        "seconds": 124.3010537920054,
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 755,
+          "restarts": 0
+        },
+        "variables": 552449,
+        "word_equations": 0,
+        "workers": 1
+      },
+      "reason": "EXACT_INITIAL_CONTRADICTION",
+      "seconds": 124.59324433398433,
+      "status": "UNSAT",
+      "tag": "round_FI_wrong83"
+    },
+    {
+      "backend": "core",
+      "certified": 0,
+      "input": {
+        "bytes": 55437,
+        "path": "generated/tn1290/inputs/core_FI_wrong83.json",
+        "sha256": "ce18f355e93a6efc97537925be7d8400ddf545ef7e14c417201193ec8e513225"
+      },
+      "log": {
+        "bytes": 62,
+        "path": "generated/tn1290/outputs/core_FI_wrong83.log",
+        "sha256": "9936cce09428364f88407e7397ded59d8228685e6a6c839bda5d509503dcb268"
+      },
+      "output": {
+        "bytes": 641,
+        "path": "generated/tn1290/outputs/core_FI_wrong83.json",
+        "sha256": "ab632ad90f0df3d9803847dfa5d321a72bd385c248fd3bf3e20dfa7419b1e4ea"
+      },
+      "peak_rss_bytes": 114688,
+      "progress": {
+        "clauses": 1,
+        "constraint_family_clauses": {},
+        "core_sizes": [],
+        "peak_rss_bytes": 31293440,
+        "phase": "graph_and_action_domains",
+        "propagation": {},
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1,
+          "restarts": 0
+        },
+        "seconds": 0.5004113749600947,
+        "variables": 1,
+        "workers": 1
+      },
+      "reason": "DISTINCT_CARD_ORIGINS",
+      "seconds": 0.6825296669267118,
+      "status": "UNSAT",
+      "tag": "core_FI_wrong83"
+    },
+    {
+      "backend": "round",
+      "certified": 0,
+      "input": {
+        "bytes": 21959,
+        "path": "generated/tn1290/inputs/round_FI_shuffle83.json",
+        "sha256": "a72f9ae35d45e4c7a3511f6fd88f53a56859454f79109d6913cf631b308a2c42"
+      },
+      "log": {
+        "bytes": 34,
+        "path": "generated/tn1290/outputs/round_FI_shuffle83.log",
+        "sha256": "a0bc4f041a99a31c8bf9d7aedda177a47567cebc6fbb7c1e8eee38b5d926b021"
+      },
+      "output": {
+        "bytes": 289129,
+        "path": "generated/tn1290/outputs/round_FI_shuffle83.json",
+        "sha256": "7bf4da8fdd318a64eb9091f91197753e22f7d4623ed36c2167974668cdefc400"
+      },
+      "peak_rss_bytes": 363773952,
+      "progress": {
+        "clauses": 1284557,
+        "default_transition_clauses": 0,
+        "fold": null,
+        "function_gates": 0,
+        "function_rows": 0,
+        "group_permutations": 0,
+        "path_conflict_clauses": 0,
+        "peak_rss_bytes": 385335296,
+        "phase": "finished",
+        "rounds": 0,
+        "seconds": 125.15212695801165,
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 755,
+          "restarts": 0
+        },
+        "variables": 552449,
+        "word_equations": 0,
+        "workers": 1
+      },
+      "reason": "EXACT_INITIAL_CONTRADICTION",
+      "seconds": 126.01774258294608,
+      "status": "UNSAT",
+      "tag": "round_FI_shuffle83"
+    },
+    {
+      "backend": "core",
+      "certified": 0,
+      "input": {
+        "bytes": 21959,
+        "path": "generated/tn1290/inputs/core_FI_shuffle83.json",
+        "sha256": "a72f9ae35d45e4c7a3511f6fd88f53a56859454f79109d6913cf631b308a2c42"
+      },
+      "log": {
+        "bytes": 62,
+        "path": "generated/tn1290/outputs/core_FI_shuffle83.log",
+        "sha256": "61018e6b5be3520de28a2d1d04db8efb0cb535019d745bae7af0261c0fe15335"
+      },
+      "output": {
+        "bytes": 641,
+        "path": "generated/tn1290/outputs/core_FI_shuffle83.json",
+        "sha256": "627d12b08184cb9a4e240feb823dc2c76d55b9bfe1615320719b49d18ac8f1c1"
+      },
+      "peak_rss_bytes": 1671168,
+      "progress": {
+        "clauses": 1,
+        "constraint_family_clauses": {},
+        "core_sizes": [],
+        "peak_rss_bytes": 31113216,
+        "phase": "graph_and_action_domains",
+        "propagation": {},
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1,
+          "restarts": 0
+        },
+        "seconds": 0.4313097499543801,
+        "variables": 1,
+        "workers": 1
+      },
+      "reason": "DISTINCT_CARD_ORIGINS",
+      "seconds": 0.7108734999783337,
+      "status": "UNSAT",
+      "tag": "core_FI_shuffle83"
+    }
+  ]
+}

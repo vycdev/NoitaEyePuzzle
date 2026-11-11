@@ -1,0 +1,24 @@
+{
+  "backend": "same proposal-free sparse-name backend",
+  "before_ladder_results": true,
+  "cap": 600,
+  "cases": [
+    "EN",
+    "FI"
+  ],
+  "code": [
+    {
+      "bytes": 5968,
+      "path": "scripts/tn1290_names.py",
+      "sha256": "541f20d22a49d9ba36b426ce3bd1fe44528add8d9de5cbfa7a96b1e02db8a414"
+    },
+    {
+      "bytes": 749,
+      "path": "scripts/tn1290_diagnose.py",
+      "sha256": "a370445c7b890164509061d4ac41fdb295d586933df8fcea703d64fd8c740aa2"
+    }
+  ],
+  "purpose": "Separate removal of the pinned soft move proposals from the effect of making names unknown; no tuning or regrading",
+  "trigger": "zero-name stage2 certificates=0",
+  "utc": "2026-11-11T00:29:23.631036+00:00"
+}

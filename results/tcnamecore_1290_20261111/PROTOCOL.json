@@ -1,0 +1,42 @@
+{
+  "eye_access": false,
+  "hard_seconds": 12600,
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/TCROUND_20261110.md",
+    "notes/TCCORE_20261110.md",
+    "notes/TCPOOL_20261110.md",
+    "notes/TCSTALL_20261110.md",
+    "notes/TCLONG_20261110.md",
+    "notes/TCHYBRID_20261110.md",
+    "results/tchorizon_1266_20261110/SOURCES1266.json",
+    "results/tclong_1276_20261110/INPUTS.json",
+    "results/cleanroom_1242_20261110/S3_CONTRACT_REPLAY1242.json",
+    "results/coreskel3_1225_20261109/SKELETON1225.json",
+    "exact pinned source paths and public body paths in PINS/SOURCES"
+  ],
+  "min_free_bytes": 6442450944,
+  "owned": [
+    "scripts/tn1290*",
+    "generated/tn1290",
+    "results/tcnamecore_1290_20261111",
+    "notes/TCNAMECORE_20261111.md",
+    "notes/pending/step1290_IDEAS_ROWS.md"
+  ],
+  "stage1": {
+    "backends": [
+      "1256",
+      "core_narrow"
+    ],
+    "cap": 600,
+    "names": 83,
+    "retry": "if both FI cap, canonical identity on six witness-never-read actions, independently verify ciphertext first",
+    "shuffled": "shuffle each supplied text row; remove copy assertions",
+    "text": "whole",
+    "wrong_names": "swap earliest two glyph names"
+  },
+  "start_utc": "2026-11-11T00:09:18+00:00",
+  "stop": "No FI certificate after required canonical retry: stop after Stage1",
+  "synthetic_only": true,
+  "workers": 2
+}
