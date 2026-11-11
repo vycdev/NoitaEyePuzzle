@@ -26,6 +26,8 @@ def finish():
     dump('PROGRESS_CHECKPOINTS',dict(rows=progress,branch_count_is_lower_bound=observed_only))
     count_prefix='at least ' if observed_only else ''
     selected='none' if row['selected_LM'] is None else f"{row['selected_LM']:.1f} (incomplete prefix)"
+    key_state='legal' if row['legal_key'] else 'none returned' if 'key' not in out else 'illegal'
+    score_explanation='No selected text or prefix was returned, so there is no true-versus-selected ranking comparison.' if row['selected_LM'] is None else f"The true text on the same emitted prefix scores {row['true_matched_prefix_LM']:.1f}; partial and full scores cannot form a ranking test."
     folded=[];ledger=ROOT/'notes/IDEAS.md';text=ledger.read_text()
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
         blob=p.read_bytes();sha=hashlib.sha256(blob).hexdigest();relative=str(p.relative_to(ROOT));mark=f'<!-- FOLDED1291 {relative} {sha} -->'
@@ -66,7 +68,7 @@ NEXT: {NEXT}
 
 {rungrows}
 
-The FI control supplies511/1027 letters. It returns **{row['characters_correct']}/1027 correct**, covering {row['covered_characters']} emitted characters, names **{row['names_correct'] if row['names_correct'] is not None else 'none'}/29**, legal candidate key **{row['legal_key']}**, all-nine exact re-encryption **{row['certified']}**, in **{call_seconds:.3f}s** inclusive. Full true LM **{row['true_LM']:.1f} nats**; selected score **{selected}**. The true text on the same emitted prefix scores {row['true_matched_prefix_LM'] if row['true_matched_prefix_LM'] is not None else 'none'}; partial and full scores cannot form a ranking test. {diagnosis} No passing rung exists for this beam in either language; the English ladder was barred by Stage0, not measured.
+The FI control supplies 511/1027 letters. It returns **{row['characters_correct']}/1027 correct**, covering {row['covered_characters']} emitted characters, names **{row['names_correct'] if row['names_correct'] is not None else 'none'}/29**, candidate key **{key_state}**, all-nine exact re-encryption **{row['certified']}**, in **{call_seconds:.3f}s** inclusive. Full true LM **{row['true_LM']:.1f} nats**; selected score **{selected}**. {score_explanation} {diagnosis} No passing rung is established; the English ladder was barred by Stage 0, not measured.
 
 Primary results use **v2** after correcting an undersized move index: letter14 has68,356 legal choices, exceeding a signed16-bit index. All-domain index checks, toy sets and full-key checks were repeated before the new positive control. The original bounded run is preserved as uncredited implementation preflight; its stop signal was sandbox-denied, so its own timeout/reap completed. Model, scoring and beam policy did not change.
 
@@ -74,7 +76,7 @@ The unchanged1283 four-gram float64 tables were rebuilt bitwise from their pinne
 
 Each beam node holds exact physical decks, an injective partial reset naming, and a complete legal action chosen when its letter is first used; unused actions retain their full legal domain. Exact replay of supplied prefixes forces further names, including singleton bijection completion. Every retained prefix therefore has a legal key completion for its emitted observations. Groups with identical ciphertext prefixes advance together, by position. Primary ranking is the unchanged1283 LM; the unchanged known-prefix smoother only orders LM ties in key space. Recent-three-letter suffix diversity cap64 applies at unknown events. Frozen widening widths2048,8192,32768 share1200s; a capped earlier width can consume the call. Committing an entire move on first use leaves substantial unobserved branching; finite beam pruning can lose a true path.
 
-Checks pass: **14,515,200** toy key/text pairs; full legal solution sets **83,520 /20,880 /5,400** at0/1/2 supplied letters, exactly equal to independent permutation enumeration. Six known-key round trips independently replay **6,162 characters**, with six injected wrong-glyph certificates rejected. Two p41 cases here are supplied-key checks only. Positive search: **{count_prefix}{branches:,} branches /{count_prefix}{rejects:,} exact rejects** across {len(passes)} width calls; seePOSITIVE and sealed width receipts. Independent physical push replay, seals, grades, frozen pins and all child reaps pass.
+Checks pass: **14,515,200** toy key/text pairs (four letters, seven cards, one variable action); full legal solution sets **83,520 /20,880 /5,400** at 0/1/2 supplied letters, exactly equal to independent permutation enumeration. Six known-key round trips independently replay **6,162 characters**, with six wrong-glyph certificates rejected. Two p41 cases are supplied-key checks only. Positive search: **{count_prefix}{branches:,} branches /{count_prefix}{rejects:,} exact rejects**. Only width 2048 ran; 8192/32768 were not reached. Twenty groups completed through position 7; the next group reads letter 14 at position 8, with 68,356 move choices. The native timeout killed and reaped the child before a candidate dump. Independent push replay, seals, grades, pins and all child reaps pass.
 
 Fresh: **0/0**; nulls: **0/0**, no readable-null or false-positive claim. Historical1283 dev50% EN691/FI1027, dev75% both1027, fresh50%2/4 remain separate. The frozen bilingual readability limitation remains; no new readability threshold was selected.
 
@@ -98,7 +100,7 @@ NEXT: {NEXT}
             updated.append(node['id'])
     write(mp,data)
     dump('STAGES',dict(stage0='FAIL: mandatory FI50 exact1027 prerequisite',stage1='NOT_RUN: Stage0 stop rule',stage2='NOT_RUN: Stage0 stop rule',stage3='NOT_RUN: Stage0 stop rule',fresh_certified=0,fresh_tested=0,nulls_tested=0,readable_complete_outputs=int(readable),p83_tracked_number='UNCHANGED',research_map_nodes_updated=updated))
-    dump('SUMMARY',dict(answer='Required FI50 positive control failed; mandatory early close.',positive=row,branches=branches,rejected=rejects,width_calls=passes,fresh='0/0',nulls='0/0 untested',p83='UNCHANGED',next=NEXT))
+    dump('SUMMARY',dict(answer='Required FI50 positive control failed; mandatory early close.',positive=row,branches=branches,rejected=rejects,branch_count_is_lower_bound=observed_only,width_calls=passes,fresh='0/0',nulls='0/0 untested',p83='UNCHANGED',next=NEXT))
     files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
     dump('BULK_MANIFEST',dict(files=files,regeneration='Restore the exact public1283 v2 bodies/inputs with python -B scripts/tq1283_restore.py if absent; rebuild tables and plants with python -B scripts/tb1291_v2_restore.py; clang++ -std=c++17 -O3 -DNDEBUG scripts/tb1291_v2_beam.cpp -o generated/tb1291/v2/beam; timed beam --selftest; positive: python -B scripts/tb1291_v2_run.py solve p29_fi_known50 1200. Seeds are pinned in the1283 v2 PROTOCOL stage1 and1291 known-key control source. Historical wall clocks are not reset.',dependencies='Python3.12,numpy,scipy,clang++; no new install',bytes=sum(p['bytes'] for p in files)))
     clock('stage0_closeout_checkpoint');print(json.dumps(dict(status='PASS',note_words=len(note.split()),folded=len(folded),map_nodes=updated)))

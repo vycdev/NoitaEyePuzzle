@@ -25,11 +25,19 @@ def physical(packet,key,text):
     return sum(map(len,text))
 
 def run():
-    clock('audit_before');prot=read(R/'PROTOCOL.json')
+    record='--record' in sys.argv
+    if record:clock('audit_before')
+    prot=read(R/'PROTOCOL.json')
     for p in prot['pins']:assert pin(ROOT/p['path'])==p
     assert pin(G/'beam')==prot['beam_binary']
+    for name in ('old_protocol','LM','domain_indices'):
+        if name in prot:assert pin(ROOT/prot[name]['path'])==prot[name]
     restored=read(R/'RESTORE.json')
     for p in restored['pins']:assert pin(ROOT/p['path'])==p
+    for row in restored['language_tables']:
+        assert pin(ROOT/row['table']['path'])==row['table']
+    for row in restored['regenerated']:
+        for name in ('input','answer'):assert pin(ROOT/row[name]['path'])==row[name]
     assert [r['legal_set'] for r in read(R/'TOY.json')['rows']]==[83520,20880,5400]
     chars=0
     for j in range(6):
@@ -53,7 +61,9 @@ def run():
     assert all(r['reaped'] for r in reaps)
     # Process intervals can nest (idle Python controller, native numerical worker).
     # All numerical kernels and the known-prefix smoother are single-threaded.
-    dump('REPLAY',dict(status='PASS',known_key_cases=6,independent_physical_characters=chars,selected_prefix_characters=prefixes,exact_toy_sets=[83520,20880,5400],frozen_pins_unchanged=True,seal_and_grade_equal=True,children_launched=len(launches),children_reaped=len(reaps),historical_1283_receipts_preserved=True))
-    clock('audit_after');print(json.dumps(read(R/'REPLAY.json')))
+    result=dict(status='PASS',known_key_cases=6,independent_physical_characters=chars,selected_prefix_characters=prefixes,exact_toy_sets=[83520,20880,5400],frozen_pins_unchanged=True,seal_and_grade_equal=True,children_launched=len(launches),children_reaped=len(reaps),historical_1283_receipts_preserved=True)
+    if record:
+        dump('REPLAY',result);clock('audit_after')
+    print(json.dumps(result))
 
 if __name__=='__main__':run()

@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1291 -->
+## Daily summary — November 11, 2026, step1291
+
+We built a search that keeps legal card moves and exact card-name constraints while reading practice messages from the beginning.
+It matched every possible answer in three small tests and passed six complete-key checks covering 6,162 letters.
+The required Finnish test with half the letters supplied did not recover the whole message, so the task's stop rule prevented the development ladder and fresh tests.
+A complete readable practice message did not appear, and the real puzzle and the eighty-three-card recovery result remain untouched.
+The next task is to keep ambiguous card moves open longer before repeating this same Finnish check.
+<!-- END_DAILY_STEP1291 -->
+
 <!-- BEGIN_DAILY_STEP1283 -->
 ## Daily summary — November 10, 2026, step1283
 
@@ -28655,3 +28665,56 @@ The p83 tracked number is unchanged. Bigger decks and fresh four-case ciphertext
 
 NEXT: Build and validate a ciphertext-only prefix beam at p=29 with exact completion of partial names and moves, using the successful Finnish50% case as a positive control.
 <!-- END_TCLADDER1283 -->
+
+
+<!-- FOLDED1291 notes/pending/step1289_IDEAS_ROWS.md a93b383448375accfafb743c8e63bfcda59670703940bc013ea665967678e41a -->
+The supplied-name Finnish baseline stalls at unit depths 17/16, while fixing six provably unread moves to identity crosses depth 20 in 6.25 seconds and completes depth 21. Neither curve qualifies a 36-hour full-certificate job; names-unknown fits remain unsupported, no job was requested, and only supplied practice prose was readable.
+
+|Step / Tier|Hypothesis / expected observation|Test|Result / numerical line|
+|---|---|---|---|
+|1289 / Tier1|The pinned1266 Finnish depth20 stall is a slow wall that a ≤36h job can cross to a full certificate.|Pins7d913182f/9c1d33cd6; regenerated1276 EN/FI seeds1266000030000/1; unit layers with83/62/unknown names and whole1027-character text; timed/reaped children≤900s; exponential/power fits with censoring and replay overhead.|NOTHING for long-job gate; UNKNOWN for asymptotic hardness/family exclusion. FI83 completes16, stalls17≥253.76s/39343conflicts; FI62 completes15, stalls16≥142.94s/33933. Optimistic/pessimistic h: FI83 2.7e12/1.0e51, FI62 2.9e14/2.5e62; unknown unestimated, actual depth4 capped900.08s. No job; names-unknown line remains paused.|
+|1289 / Tier1|Globally unread move redundancy causes avoidable SAT work; legal identity representatives should improve the curve.|Fix letters2/5/16/22/23/25 to identity; prove reset dependency absence and re-encrypt all1027 characters; same FI83 unit pipeline.|UNCLEAR for full recovery; real prefix speedup. Depth20 SAT-prefix6.254s/1241conflicts/1334465clauses, depth21 81.641s; no full key. Best extrapolation313h, pessimistic2.1e14h; gate fails. Two accepted prefix variants expose replay sensitivity.|
+
+Reference EN62/k8 unknown certificates280.11/407.00s; wrong-name controls UNSAT5.30/6.05s; independent6full+310prefix checks/25785characters pass;45/45children reaped,≤2workers. Whole text supplied: zero owner recovery-gate credit; no Eye read/hash/fit. [Report](../TCSCALE_20261111.md); receipts `results/tcscale_1289_20261111/`.
+
+NEXT: Checkpoint the identity variant after validated depth21 and test depth22 without replaying earlier layers, using only the supplied-name synthetic plant.
+
+
+<!-- FOLDED1291 notes/pending/step1290_IDEAS_ROWS.md fdf507014099cebac92f23f515976ac1c01152c005f8ee58f55b044101717eb7 -->
+# TCNAMECORE — step 1290, lane 2
+
+The older 1256 exact path certifies the pinned Finnish plant with all 83 names supplied, while the narrow sparse core runs out of memory during encoding. The new joint naming backend certifies 0/2 zero-name development plants; lowest certified supplied-name rung is EN none / FI 83, and no new readable text appeared.
+
+|Tier|Hypothesis / expected observation|Test|Result and scope|
+|---|---|---|---|
+|1|A different exact backend clears the FI all-names wall.|1256 and narrow-law TCCORE, 1276 EN/FI pilot26, whole 1,027-character text, all83 names, 600s/call; wrong-pair and shuffle controls.|UNCLEAR for family exclusion; 1256 EN capped588.6s / FI SAT356.4s, TCCORE EN/FI memory capped141.2/128.0s; all8 controls UNSAT. [Report](../TCNAMECORE_20261111.md).|
+|1|An exact sparse naming bijection inside the qualifying whole-text path certifies names unknown.|No soft proposals or depth layers; 62/40/20 names at600s, 0 names at1500s; both plants; same wrong-name/shuffled controls at0/62.|UNCLEAR for family exclusion; zero-name 0/2, frontier EN none / FI 83; 0/8 legal controls. Three complete names-unknown finite sets and a reset fault pass. The predeclared proposal-free 83-name checks also cap on EN/FI (585.3/586.3s), so these runs do not isolate a naming bottleneck. Fresh plants **0/0**; fresh shuffled nulls **0/0**. Stage 3 is barred because the zero-name development gate fails.|
+
+|Date|Step|Tracked solver / family|Known letters / names supplied|Budget / result|
+|---|---|---|---|---|
+|2026-11-11|1290|1256 exact folded-word sparse reset-name bijection; L1249; k26|1,027 whole-text letters; names unknown at rung0|1,500s inclusive/case; dev 0/2; frontier EN none / FI 83; fresh 0/0; zero Eye recovery-gate credit|
+
+NEXT: Add partial-name-aware move proposals to the new exact naming backend, qualifying FI-83 before repeating the name ladder.
+
+
+<!-- FOLDED1291 notes/pending/step1292_IDEAS_ROWS.md be114f8282c2580a6b0de64cf996b62d091a536959acb67d5316dbc86e150e92 -->
+# Step1292 — pending lane1 ledger fold
+
+TCDECK is running a synthetic deck-size climb with the unchanged1283 names-unknown solver at75% supplied prefix letters. Stage0 checks and a replay qualify the43/59/83 ladder; final measurements will replace this checkpoint.
+
+
+<!-- BEGIN_TCBEAM1291 -->
+### TCBEAM — step1291
+
+|Tier|Hypothesis / expected observation|Test / control|Result / numerical line|
+|---|---|---|---|
+|1|Exact legal-prefix beam lowers the supplied-text requirement for L1249/A27 practice puzzles at p29.|Unchanged1283 LM/readers/law/geometry; unlimited toy at0/1/2 known;6 full-key controls; required FI50 exact1027 positive control; stop on failure.|UNCLEAR — prerequisite failed. Toy legal sets83520/20880/5400 exactly match all14515200 enumerated key/text tuples;6/6 controls,6162chars. FI50 0/1027 correct across 0 emitted characters; full certificate 0/1; at least 14,525,316 branches, at least 3,594,925 exact rejects; 1198.085s inclusive. EN dev0/0, fresh0/0, null0/0. Full true LM -2213.4; selected none. No Eye access, owner-gate credit or family exclusion. [Report](TCBEAM_20261111.md).|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1291|Exact-prefix beam; widths2048/8192/32768, diversity64|L1249 **p=29 proxy**, A27, names unknown|No passing beam rung; FI511-letter positive fails; EN50/25/10/0 and FI25/10/0 not run under mandatory stop|1200s inclusive positive; planned1200/1800s ladder; at most2 numerical workers|
+
+Historical1283 results remain: p29 dev50% ENfail/FIpass, dev75% bothpass, fresh50%2/4. **p83 tracked number unchanged**; the two supplied-key p41 round trips are correctness controls, not Stage3 recovery. Nulls untested, not passed; fresh0/0, not0/4. No complete readable text appeared.
+
+NEXT: Carry exact action domains for letter14 instead of branching over68,356 whole moves, then repeat the same Finnish50% positive control before any ladder.
+<!-- END_TCBEAM1291 -->
