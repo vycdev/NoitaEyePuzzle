@@ -1,9 +1,0 @@
-The two copy maps agree on some observed cards, but the test cannot tell whether the letter moves are narrow or free. The repeat detector loses the separation visible with known true repeats, and no readable Eye text appeared.
-
-|Tier|Task|Hypothesis|Expected observation|Test|Verdict|Numerical result|Receipts|
-|---|---|---|---|---|---|---|---|
-|1|EDITDRIFT1286|Short aligned edits preserve most copy-map arrows under narrow letter moves.|L1249 direct agreement exceeds C0nd after detection and minimum repair at the Eye's card count.|Frozen n=2/4 direct-card statistic; 20 known-key algebra controls,80 fresh bilingual pilot plants,400 C0nd references; one descriptive Eye measurement and all complete repair branches.|UNCLEAR — mandatory power fails; no additional law rejection or width ceiling; no readable text.|Algebra200/200 exact; pilot strict wins EN0/10 FI0/10, only1/10 and3/10 L1249 have12 cards; C0nd valid15/200 and17/200. S3 7/12 (n2 4/9,n4 3/3), U10/27 (9/23,1/4). All940 S3 primary .454545/.600000/.714286; all6216 U .269231/.370370/.500000.480 repairs exact,0 caps.|[Report](../EDITDRIFT_20261111.md), [protocol](../../results/editdrift_1286_20261111/PROTOCOL.json), [pilot](../../results/editdrift_1286_20261111/STAGE1.json), [pairs](../../results/editdrift_1286_20261111/EYE_PAIRS.csv), [robustness](../../results/editdrift_1286_20261111/BRANCH_ROBUSTNESS.json)|
-
-Constraints for the solver lanes: **no verdict**. Do not turn these partial direct agreements into a width ceiling, free-move rejection, named letters, authenticated copies or an Eye recovery authorization. The fact48 pair contributes zero primary cards; keep its closure-enriched2/3 statement separate. Largest tested W(s) not rejected isW16; source hypotheses remain separate.
-
-NEXT: Build and power-test a repeat detector linking runs across one or two aligned edits on fresh synthetic plants.

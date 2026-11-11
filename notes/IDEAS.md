@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1283 -->
+## Daily summary — November 10, 2026, step1283
+
+We tested nine practice messages with every letter and card name hidden, but neither language was recovered on the smallest deck of twenty-nine cards.
+The program passed every small exhaustive check and all sixty tests with the correct key supplied, so the larger decks remain untested because the first recovery level failed.
+The other lanes found a limit on a simple rule for repeated passages and stopped a naming helper when its required Finnish test could not finish.
+Supplying half of each message recovered 1 of two development texts and 2 of four fresh texts, while supplying three quarters recovered 2 of two development texts; no real puzzle text was read or fitted.
+The next task is to build a prefix search that keeps exact card constraints while proposing likely letters.
+<!-- END_DAILY_STEP1283 -->
+
 <!-- BEGIN_DAILY_STEP1276 -->
 ## Daily summary — November 10, 2026, step 1276
 
@@ -28533,3 +28543,115 @@ NEXT: Validate reset-weighted naming with fixed reader-bank offsets on fresh EYE
 
 NEXT: Test conditional FI suffix completion with witnessed prefix rows hard-fixed, without a global-entailment claim; keep names-unknown work paused.
 <!-- END_TCLONG1276 -->
+
+
+<!-- FOLDED1283 notes/pending/step1281_IDEAS_ROWS.md 1cf64487248f5f63b2d265bf1a93198779121e70a119cf0457c3e4f4ab84356f -->
+# Step1281 — TCFIX, lane2
+
+Releasable witnessed-row completion passes all correctness controls but FI caps without a full suffix certificate. All later development/fresh/null stages remain gated off; there is no readable Eye output, owner-gate credit or passing known-letter rung, and this partial-text route is closed.
+
+|Tier|Hypothesis / expected observation|Test|Result / numerical scope|Evidence|
+|---|---|---|---|---|
+|1|Prefix-witnessed rows, held as assumptions, make unknown suffixes tractable without proving row entailment.|Pinned1249 law; full variable action rows; literal deck provenance; native UNSAT-core release;900s FI completion.|UNCLEAR: 1522 witnessed, 0 released, 1522 kept; 196 SAT calls; 0 full suffixes; full characters not gradable: no full selected text; uniqueness UNKNOWN. Capped search, no family exclusion; EN/fresh75/50/25/nulls NOT_RUN.|[Report](TCFIX_20261110.md); results/tcfix_1281_20261110/DEV_FI.json|
+|1|A wrong witnessed row can be located and released without weakening known letters.|1278 suite plus wrong-selector core, exact recovery after release and finite assumption enumeration.|PASS:10/10 exact three-row controls;66-key/12-row finite agreement;wrong selector in core;release-only-wrong andautomatic loop exact;Stage0 11.13s.|results/tcfix_1281_20261110/STAGE0.json; REPLAY.json|
+
+Tracked number: TCFIX1281 | 1249 narrow law; names supplied;k=26 | known766/1027, counts[73,76,87,75,102,92,88,89,84];lowest passing rungUNESTABLISHED | prefix840s+completion900s | fresh0 tested/0 credited.
+
+NEXT: Test sparse-move inverse-path propagation on fresh 1249 plants with all plaintext supplied.
+
+
+<!-- FOLDED1283 notes/pending/step1282_IDEAS_ROWS.md 245b45a519df4f4035643db45a148e67f319575b1653a68f9b7bb431bc7a0f00 -->
+AFFINEREP1282 proves that both selected full repaired copy branches are jointly non-affine under every naming; conditionally on literal copies and a transitive move group, either branch forces A83. No readable Eye text appeared, and the 60-plant maximum-subset pilot remains unresolved because only one exact optimization finished.
+
+|Tier|Idea|Expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|---|
+|1|AFFINEREP1282 repaired-branch affine representation|One common naming makes all repaired run maps affine|Rebuild1267/1269 maps; exact fixed-point/agree-twice certificates; minimality witnesses|NOTHING for affine under either selected full branch; exact conditional fact|S3 core6/7, U core38; subgroup options allUNSAT; run maxima 4–17 (CAPPED)/26,4–30 (CAPPED)/44; window maxima 2–10 (CAPPED)/18,1–15 (CAPPED)/29|
+|1|AFFINEREP1282 matched subset power|AFF maximum fraction beats both control95ths in8/10 per language|60 fresh1279-geometry EN/FI plants with detected windows only|UNCLEAR, CAPPED; no powered Eye comparison|AFF oracle20/20; exact maxima1/60;1530 tiny naming checks agree|
+
+Report: [AFFINEREP](AFFINEREP_20261110.md). NEXT: Check all 940 repaired S3 branches and trace source provenance of affine obstructions into guarded clauses.
+
+
+<!-- FOLDED1283 notes/pending/step1284_IDEAS_ROWS.md 5719a3e22c75aef9930ffe453d6ef5410137672c9089ea0b41c437148d868238 -->
+The required check solved the English practice puzzle with 62 card names supplied, but the Finnish check ran out of its allowed time. The hybrid was therefore not tested, and no new readable text appeared.
+
+|Step / tier|Hypothesis|Expected observation|Test|Result / numerical line|
+|---|---|---|---|---|
+|1284 / Tier 1 — TCHYBRID|Confident soft card names, supplied as releasable assumptions, can help the exact solver while conflict cores remove wrong guesses.|Both true-62-name oracles certify; then at least 1/2 development hybrids certify and shuffled controls certify zero.|Task-owned 7d913182f depth-layered rebuild and 8d39b29af core method; 5 full-size known-key controls; requested 1276 EN/FI oracle pair; mandatory stop on oracle failure.|**UNCLEAR / prerequisite failed:** round trips 5/5 (5,135 characters); true-62-name oracle **1/2**, EN SAT 276.581s, FI CAPPED 587.441s, depth 12 completed / 20 attempted, 15 model retractions. Wrong-name controls, precision m=20/40/62/83, hybrid releases, development, fresh plants and nulls not run. Hybrid/fresh **0/0 tested**; no family exclusion or recovery-gate credit. [Report](TCHYBRID_20261110.md)|
+
+Tracked number: TCHYBRID1284 / 1249 narrow law, k26 / names unknown, whole 1,027-character text known / dev 0/0 and fresh 0/0 certified/tested / 1,500s hybrid budget planned but untested; separate true-62 oracle 1/2 at 600s/case.
+
+NEXT: Measure the true-name threshold on the 1276 FI plant with the original pinned 1266 calibration arm before another hybrid attempt.
+
+
+<!-- FOLDED1283 notes/pending/step1285_IDEAS_ROWS.md ec211ccde4f182f27e4e8ea61e55cca928f01f3f3dc7026e9b7c961aceb5b653 -->
+The Finnish practice puzzle still stalled even when every card name was supplied, and none of ten diagnostic cases completed the twenty-character search stage. No new readable text appeared, and the failed prerequisite prevented a names-unknown retry.
+
+|ID / Tier|Hypothesis / expected observation|Test and scope|Verdict / numbers|
+|---|---|---|---|
+|TCSTALL1285-A / Tier 1|Names alone cause the FI stall; true names should clear it.|Pinned 1266 on regenerated 1276 k = 26 pilots; whole text supplied; 62 true names, plus FI with all 83.|UNCLEAR: with 62 true names, EN 1/1 at 276.4s, FI 0/1 at 585.7s; FI 83 0/1 at 586.6s. Rebuild 3/3 round trips; shortened FI reproduces 12→20 at 298.4s; k = 8 names-unknown reference 1/1 at 352.2s.|
+|TCSTALL1285-B / Tier 1|Slice allocation, layer jump, unread choices or lazy products cause the wall.|Five paired FI variants at 83 and 62 true names, including full eager rows through 20; cached soft ordering; same narrow law; H3 uses exact equivalence representatives.|UNCLEAR: 0/10 depth 20 completions and 0/10 full certificates. H1 600s; other initial toggles 240s; eager 600s. Fine layers reach 18/14; eager FI 62 single depth 20 call 478.9s / 189,851 conflicts / 0 assumptions.|
+|TCSTALL1285-C / Tier 1|Ciphertext-equivalent unread move choices explain the blow-up.|Timed blocking-clause enumeration, up to 1,000 depth 20 partial keys; separate unused-move proof from supplied text.|UNCLEAR: 0 validated keys at 235.3s, so duplication rate unmeasured. Six unused FI moves prove ≥2^120.854 equivalent keys; canonicalizing them plus witnessed snapshots still stalls.|
+|TCSTALL1285-D / Tier 1|A repaired solver can retry k = 26 with names unknown.|L1249 emit/advance/identity-or-3cycle-or-two-swaps; whole 1,027-character text supplied; 1,500s planned/case.|UNCLEAR (not run): Stage 1 prerequisite fails; repair, name curve, dev/fresh/nulls all 0/0. Zero owner recovery-gate credit; no Eye access or SIGNAL.|
+
+Report: notes/TCSTALL_20261110.md. Compact receipts: results/tcstall_1285_20261110/; bulk: generated/ts1285/. Independent replay: 5 full certificates and 74 prefixes / 3,960 characters; 17/17 children reaped. Stage 1 duration 3,188.3s; both frozen pins preserved; controller-only corrections retain all numerical outputs and clocks.
+
+NEXT: Test full-text graph folding with hard-name constants and unused-move representatives on FI with 62 true names before another names-unknown attempt.
+
+
+<!-- FOLDED1283 notes/pending/step1286_IDEAS_ROWS.md 9cd6a47eb5a923ee891622602a83bccb274d8be4e269b82ffa0db34752bdbf4b -->
+The two copy maps agree on some observed cards, but the test cannot tell whether the letter moves are narrow or free. The repeat detector loses the separation visible with known true repeats, and no readable Eye text appeared.
+
+|Tier|Task|Hypothesis|Expected observation|Test|Verdict|Numerical result|Receipts|
+|---|---|---|---|---|---|---|---|
+|1|EDITDRIFT1286|Short aligned edits preserve most copy-map arrows under narrow letter moves.|L1249 direct agreement exceeds C0nd after detection and minimum repair at the Eye's card count.|Frozen n=2/4 direct-card statistic; 20 known-key algebra controls,80 fresh bilingual pilot plants,400 C0nd references; one descriptive Eye measurement and all complete repair branches.|UNCLEAR — mandatory power fails; no additional law rejection or width ceiling; no readable text.|Algebra200/200 exact; pilot strict wins EN0/10 FI0/10, only1/10 and3/10 L1249 have12 cards; C0nd valid15/200 and17/200. S3 7/12 (n2 4/9,n4 3/3), U10/27 (9/23,1/4). All940 S3 primary .454545/.600000/.714286; all6216 U .269231/.370370/.500000.480 repairs exact,0 caps.|[Report](EDITDRIFT_20261111.md), [protocol](../results/editdrift_1286_20261111/PROTOCOL.json), [pilot](../results/editdrift_1286_20261111/STAGE1.json), [pairs](../results/editdrift_1286_20261111/EYE_PAIRS.csv), [robustness](../results/editdrift_1286_20261111/BRANCH_ROBUSTNESS.json)|
+
+Constraints for the solver lanes: **no verdict**. Do not turn these partial direct agreements into a width ceiling, free-move rejection, named letters, authenticated copies or an Eye recovery authorization. The fact48 pair contributes zero primary cards; keep its closure-enriched2/3 statement separate. Largest tested W(s) not rejected isW16; source hypotheses remain separate.
+
+NEXT: Build and power-test a repeat detector linking runs across one or two aligned edits on fresh synthetic plants.
+
+
+<!-- FOLDED1283 notes/pending/step1287_IDEAS_ROWS.md 862812e8d126b6db66e901a5ef9266eeb3b604ebea57729359af4ff457b61fd2 -->
+# Step 1287 Tier1 rows — lane 3
+
+|Hypothesis|Expected observation|Test|Result|Numbers|
+|---|---|---|---|---|
+|EDITLINK can join edit-split copied runs with a small change of card names|Fresh L1249 link counts exceed free moves at controlled false-link rates|Frozen dev-selected detector; 80 fresh law plants, 400 C0nd references; frequency/no-double shuffles and wrong offsets|UNCLEAR|EN 7/10 above reference 95th percentile=1; FI 5/10 above reference 95th percentile=1; required 8/10 each; old dev recall 11/18 and 12/18; 24 tiny enumerations and 50 known-key split witnesses pass|
+|EDITLINK restores power to 1286 direct common-card agreement|Enough samples at 12 and 27 cards and ≥8/10 strict reference exceedances per language|Same frozen accepted-link selection in plants/references; missing samples fail|UNCLEAR|S3 target 12 unpowered; U target 27 unpowered; no extra width rejection|
+
+The new detector passes its finite correctness checks but does not pass the fresh copied-run count power test. No readable Eye text appeared; the mandatory stop rule leaves the Eye measurement unrun and the optional extension empty.
+
+Report: [EDITLINK](EDITLINK_20261111.md). Compact receipts: results/editlink_1287_20261111/.
+
+
+<!-- FOLDED1283 notes/pending/step1288_IDEAS_ROWS.md 0908c02d27015a2636ab014246ebff0b226e72cd888bb583eb29d4462da6cf22 -->
+# Step 1288 pending Tier1 rows
+
+With whole practice text and names supplied, TCCORE certifies 4/4 development pools at +16 wrong rows, 1/4 at +32, 0/4 at +64 and 0/4 with full pools; contradiction growth certifies 1/4. No new readable text appeared, and the widest passing fresh width is none at s≥6, with no Eye access or owner-gate credit.
+
+|Date|Step|Tier|Solver / law / known information|Certified / tested|Budget / receipt|
+|---|---|---|---|---:|---|
+|2026-11-10|1288|Tier1|Pinned TCCORE; W(6), k = 26; whole text and names known|3/3 known-key round trips;1/1 supplied-superset replay;1/1 finite solution set;1/1 fault rejected|Stage 0 ≤1500 s; STAGE0.json|
+|2026-11-10|1288|Tier1|TCCORE 679f53478; W(6), k = 26; whole 1,027 text and 83 names; supplied true-support supersets +16/32/64/full|5/16; full 0/4|600 s/case; 2700 s stage; CURVE.json|
+|2026-11-10|1288|Tier1|TCCORE + exact-s support-cut assumption master; W(6), k = 26; whole text and names|1/4|600 s/case; 3000 s stage; GROWTH_AUDITED.json|
+|2026-11-10|1288|Tier1|Fresh pool method; W(6), k = 26; whole 1,027 text and 83 names|0/0 plants; 0/0 legal null keys|600 s/case; barred by Stage 2 failure|
+|2026-11-10|1288|Tier1|Fresh pool method; W(8), k = 26; whole 1,027 text and 83 names|0/0 plants; 0/0 legal null keys|600 s/case; barred by Stage 2 failure|
+
+NEXT: Track per-image assumption explanations through zero-action word-edge ancestors, then retest W(6) pool growth on graded development cases.
+
+
+<!-- BEGIN_TCLADDER1283 -->
+### TCLADDER — step1283
+
+|Tier|Hypothesis / expected observation|Test/control|Result / scope|
+|---|---|---|---|
+|1|Ciphertext and a letter model identify a legal narrow-law key/text on some A27 deck p≥29.|Frozen p29 EN/FI,1200s inclusive each, no known letters/names; shuffled EN and free-move FI nulls; conditional prefix/fresh rungs.|UNCLEAR for ciphertext-only frontier; Ciphertext-only0/2;50%1/2;75%2/2; Fresh 50% supplied-prefix check: **2/4**. p29_en 142/1027 chars,0/29 names,CAPPED; p29_fi 132/1027 chars,0/29 names,CAPPED; p29_en_known50 691/1027 chars,25/29 names,CAPPED; p29_fi_known50 1027/1027 chars,29/29 names,CERTIFIED; p29_en_known75 1027/1027 chars,29/29 names,CERTIFIED; p29_fi_known75 1027/1027 chars,29/29 names,CERTIFIED; knownfresh29_0 668/1027 chars,23/29 names,CAPPED; knownfresh29_1 713/1027 chars,21/29 names,CAPPED; knownfresh29_2 1027/1027 chars,29/29 names,CERTIFIED; knownfresh29_3 1026/1027 chars,29/29 names,CERTIFIED. Caps are UNKNOWN for family exclusion; no Eye access, owner-gate or p83 tracked-number credit. [Report](TCLADDER_20261110.md).|
+|1|Exact physical checks and source separation make the small-deck test interpretable.|60 keys/61620chars;12 native controls;14515200 toy key/text tuples;3 exhaustive rounding controls;public provider/title/linked-alias audit.|PASS;0 roundtrip/consistency mismatches. Heldout EN2.396187/FI2.720102 bits/letter. FI v4 has no selected usable rule; ENv3 FI scoring diagnostic only. Nulls 0/4 valid/readable, 0/4 projected ENv3 accepts; the sole certified EN plant also fails ENv3, so readability power on this artificial source is unestablished.|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-10|1283|Physical key annealing + four-gram LM; optional prefix soft proposal|L1249 **p=29**, A27, names unknown|511/1027: lowest passing dev grid rung; fresh2/4|1200s inclusive/case;2 workers; p83 not tested|
+
+The p83 tracked number is unchanged. Bigger decks and fresh four-case ciphertext-only testing fail the entry rule; this is not an exclusion or a readable-null calibration pass. Primary results use the source-disjoint **v2** restart. Three original training works appeared in concurrent1282 plants; v1 remains diagnostic only, with known50% calls interrupted. Replacement sources and unchanged decoder mathematics were refrozen before fresh seeds (SOURCE_RESTART.json). Primary receipts: `results/tcladder_1283_20261110/v2/`.
+
+NEXT: Build and validate a ciphertext-only prefix beam at p=29 with exact completion of partial names and moves, using the successful Finnish50% case as a positive control.
+<!-- END_TCLADDER1283 -->

@@ -32,6 +32,7 @@ def finish():
         if r['tag'].startswith('knownfresh'):label+=' '+r['language']
         table+=f'|{label}|{r["known_letters"]}|{r.get("characters_correct","—")}|{r.get("names_correct","—")}|{"YES" if r["certified"] else "NO"}/{"YES" if r["success"] else "NO"}|{r["seconds"]:.1f}|\n'
     oracle='; '.join(f'{r["tag"].replace("p29_","")}: {r["oracle_LM"]:.1f}/{r["selected_LM"]:.1f}' for r in plants if 'oracle_LM' in r and not r['tag'].startswith(('knownfresh','fresh')))
+    equiv_note=' '.join(f'{r["tag"]} has {1027-r["characters_correct"]} certified ciphertext-equivalent difference(s), with selected-minus-true LM {(-r["oracle_minus_selected_LM"]):.3f} nats.' for r in plants if r['success'] and r['characters_correct']<1027)
     nexttask='Build and validate a ciphertext-only prefix beam at p=29 with exact completion of partial names and moves, using the successful Finnish50% case as a positive control.'
     note=f'''# TCLADDER — step1283, lane1
 
@@ -40,9 +41,9 @@ def finish():
 {restart_note}
 
 {table}
-Counts include supplied letters. Uncertified rows are **invalid projections**, not recovered text. Success requires≥1007/1027 correct and independent exact all-nine-message re-encryption under a legal key, certifying every residual difference as ciphertext-equivalent. Seconds are inclusive call/certificate-release times; native selection times remain in receipts.
+{equiv_note} Counts include supplied letters. Uncertified rows are **invalid projections**, not recovered text. Success requires≥1007/1027 correct and independent exact all-nine-message re-encryption under a legal key, certifying every residual difference as ciphertext-equivalent. Seconds are inclusive call/certificate-release times; native selection times remain in receipts.
 
-Nulls: {len(nulls)} tested, {sum(r['certified'] for r in nulls)} legal decodes, **{validread} valid readable outputs**;{accepts}/{len(nulls)} projections pass frozen English A27v3. Per-null counts/features are in SUMMARY. Finnish v4 is `ready:false`; ENv3 on folded Finnish is **diagnostic only**, so no validated bilingual readable-null pass is claimed. Shuffle nulls scramble corpus letters before the same geometry; C0nd nulls use free no-double moves. Conditional known-prefix fresh checks supply the same fraction to nulls.
+Nulls: {len(nulls)} tested, {sum(r['certified'] for r in nulls)} legal decodes, **{validread} valid readable outputs**;{accepts}/{len(nulls)} projections pass frozen English A27v3. Per-null counts/features are in SUMMARY. Finnish v4 is `ready:false`; ENv3 on folded Finnish is **diagnostic only**, so no validated bilingual readable-null pass is claimed. Shuffle nulls scramble corpus letters before the same geometry; C0nd nulls use free no-double moves. Conditional known-prefix fresh checks supply the same fraction to nulls. The English rule also rejects the certified English plant, so readability power on this artificial source is unestablished.
 
 The decoder anneals legal names/moves with four-gram scoring, physical glyph-location decoding, Hungarian proposals and reheating. Non-readers cost12 nats; projections never certify. Complete candidates take priority. Known-prefix calls include≤120s of the pinned1266 prefix smoother and exhaustive legal rounding within1200s. A27 readers: floor(pj/27), except3j at83. Law: advance+1, then identity/3-cycle/two swaps; identity letter0,729 no-double constraints, shared reset deck. Historical reduced-alphabet N7/N9/N11 tests are a separate branch.
 
@@ -123,6 +124,7 @@ Primary results use the source-disjoint v2 restart; the initial source-overlap r
 
 |Date|Step|Solver|Family version|Known letters needed|Budget|
 |---|---|---|---|---|---|
+|2026-11-10|1273|Exact modular consensus; hand-off not reached|L1249 **p=83**, names unknown, k26 diagnostic|1,027 supplied; no lower rung established|120s inclusive/case; later 600s paths not eligible|
 |2026-11-10|1283|Physical key annealing + letter LM|L1249 **p=29**, A27; card names unknown|{rung_status}; p83 not tested|1200s inclusive/case;≤2 numerical workers|
 
 Folded handoffs: [TCFIX](notes/TCFIX_20261110.md) capped without a full suffix; [TCHYBRID](notes/TCHYBRID_20261110.md) was not tested after its Finnish prerequisite capped; [AFFINEREP](notes/AFFINEREP_20261110.md) proves selected literal-copy branches non-affine, while its subset-power pilot remains unresolved.
