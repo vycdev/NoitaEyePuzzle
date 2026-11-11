@@ -1,0 +1,13 @@
+{
+  "commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tk1310_run.py stage0",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tk1310_run.py stage1",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tk1310_verify.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tk1310_calibrate.py freeze",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tk1310_calibrate.py pilot",
+    "Only if PILOT gate passes: /Users/vycdev/eyeloop/venv/bin/python -B scripts/tk1310_main.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tk1310_finish.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tk1310_document.py"
+  ],
+  "notes": "For a later rerun set a new START in a task copy. Keep the captured protocol/code pins and original timed receipts. Timed alternative lists replay by recorded firstK with a larger verification-only budget. Main/feature stages are mandatory stops if pilot fails. The unused original main seed namespace overlaps pilotT; the prospective main wrapper corrects it before sampling. Document writer is single-use against fact57."
+}

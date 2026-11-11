@@ -1,0 +1,85 @@
+{
+  "blind_input": "Only ciphertext, measured openings, frozen1267 S3 background coordinates; no true letters, edits, nominal windows, key or upper bound enter repair.",
+  "code_pins": [
+    {
+      "bytes": 12930,
+      "path": "scripts/tk1310_calibrate.py",
+      "sha256": "2096805cecf2ecfa334a6de904f82463f8f2b934c7e81cfaeab6a6533927c83d"
+    },
+    {
+      "bytes": 4777,
+      "path": "scripts/tk1310_common.py",
+      "sha256": "a8bb7df0fc31bf7ef7e35205cc1647e8d86cf1cb3f321851260d36495579e96a"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/tk1310_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "bytes": 6153,
+      "path": "scripts/tk1310_generator.py",
+      "sha256": "732a7ec1d625bd1e2f643f9941ca971da541f93b81583ad4e1483f428dee66b1"
+    },
+    {
+      "bytes": 7360,
+      "path": "scripts/tk1310_model.py",
+      "sha256": "2c2d1d0c37dc939b00577a73812591a2072adcbc2e763f1e43a54e2f2fd852f3"
+    },
+    {
+      "bytes": 8540,
+      "path": "scripts/tk1310_oracle.cpp",
+      "sha256": "a441a364e27f54b13ca65ee33e998354940d3a2f89a80214331e4e16053159b1"
+    },
+    {
+      "bytes": 10057,
+      "path": "scripts/tk1310_run.py",
+      "sha256": "0eb7d4e9f04fadd4a184520a98c46ffd54e3bc6b34a7992e8f5a6dc622b3b537"
+    },
+    {
+      "bytes": 2785,
+      "path": "scripts/tk1310_verify.py",
+      "sha256": "fd8dde7f0b7e7dea9acf43143631d285dc47ae9d51bced624525787ce7e7652a"
+    }
+  ],
+  "construction": "Exact1279 simultaneous full S3 copy/background projection, then its two different-letter punctures(6,70)/(7,83). P independent prose, T1274 with q1/2; no rejection or resampling. Two punctures are the1279 protocol anchor, not an estimated Eye edit rate.",
+  "detector": "Frozen1279/core751 exact detector, unchanged thresholds, all detected windows retained.",
+  "features": "Descriptive pair-error fractions by distance to actual synthetic puncture(0,1-2,3-7,8+), endpoint body pair, longest direct detected window(24-29,30-39,40+,transitive-only). Not independent observations or heldout prediction.",
+  "frozen_before_plants": true,
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "laws": [
+    "L1249",
+    "W8",
+    "C0nd"
+  ],
+  "main": "Aim>=200 per law/language, balanced P/T, one worker, time-sized after pilot; seeds1310020000000+language*1e8+model*1e7+index; common source across laws, distinct key seeds inherited1279.",
+  "main_success": "Observed zero-wrong-pair share>=.95 in EVERY law/language/source arm, complete pipelines and no capped enumeration;95% exact binomial intervals reported separately. No model-transfer guarantee.",
+  "no_eye_key_fit": true,
+  "outputs": "Hash blind repair/tie partitions before consulting planted text; retain per-plant summaries and hashes, no packets.",
+  "pilot": "10 per law/language, alternating P/T (5 each);60 total, seeds1310010000000+language*1e8+model*1e7+index. Pilot excluded from main.",
+  "pilot_gate": ">=90% exact minima overall and each law/language. Projected95% halfwidth for mean per-plant wrong-pair fraction <=.02 at planned main n, using1.96*pilotSD/sqrt(n), each rule/law/language/source. Also report projected exact binomial intervals for any-wrong incidence; no precision claim for that distinct estimand.",
+  "q": 0.5,
+  "recovery_gate_credit": 0,
+  "repair": "Exact1267 physical endpoint cardinality and chart closure; enumerate5000 or20seconds. Minimum unresolved is pipeline failure; complete minimum but capped alternatives is reported. No planted upper bound.",
+  "rules": {
+    "a_selected": "Max retained equality rank, distinct asserted pairs, raw window offsets, then lexicographically first edits, exactly1267/1279. Over listed optima if capped.",
+    "b_intersection": "Pairs tied in every enumerated minimum repair. Exact all-minimum core only if complete. Capped cases remain explicitly listed-only; no certification or passing-rule claim from a capped case.",
+    "c_random": "Uniform among listed minimum repairs, independent Random(1310030000000+plant_id); exact uniform among all only if complete."
+  },
+  "source_books": {
+    "bytes": 4945,
+    "path": "results/eyegeom_1279_20261110/SOURCES.json",
+    "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+  },
+  "source_scope": "Reuse exact1279 four public prose works; none of1298 reserved works. Fresh seeds. No book-independence claim.",
+  "sources": [
+    "P",
+    "T"
+  ],
+  "start": "2026-11-11T07:45:24+00:00",
+  "ties": "All unordered position pairs in the transitive class partition, including fixed background; wrong iff true letters differ. Also report independent tie rank and pair error fraction per plant.",
+  "version": "tk1310-v1"
+}
