@@ -5,6 +5,7 @@ letter. This audit-only adapter avoids that repeated I/O; no search imports
 this file, and neither arithmetic nor the frozen verdict changes.
 """
 from tt1298_audit import *
+import tt1298_audit as frozen_audit
 def run():
     original=np.load;cache={}
     for lang in ('en','fi'):
@@ -17,7 +18,25 @@ def run():
     np.load=cached
     try:
         for row in read(OLD/'PROTOCOL.json')['pins']:assert pin(ROOT/row['path'])==row
-        audit()
+        # An exact recovery has gap300=0, so the descriptive gap ratio is
+        # undefined. Preserve the frozen success comparisons verbatim and
+        # replace only that reporting division with a null value.
+        tree=ast.parse((ROOT/'scripts/tt1298_run.py').read_text());fn=next(n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name=='verdict');fn.name='verdict_zero_safe'
+        fixes=0
+        for node in ast.walk(fn):
+            if isinstance(node,ast.keyword) and node.arg=='gap_ratio':
+                old=node.value;assert isinstance(old,ast.BinOp) and isinstance(old.op,ast.Div)
+                node.value=ast.IfExp(test=ast.Compare(left=old.right,ops=[ast.NotEq()],comparators=[ast.Constant(0)]),body=old,orelse=ast.Constant(None));fixes+=1
+        assert fixes==1
+        def native_scalars(x):
+            if isinstance(x,np.generic):return x.item()
+            if isinstance(x,dict):return {k:native_scalars(v) for k,v in x.items()}
+            if isinstance(x,list):return [native_scalars(v) for v in x]
+            return x
+        def reporting_dump(name,obj):dump(name,native_scalars(obj))
+        ns=dict(globals());ns['dump']=reporting_dump;exec(compile(ast.fix_missing_locations(ast.Module(body=[fn],type_ignores=[])),'zero_safe_reporting_adapter','exec'),ns)
+        frozen_audit.verdict=ns['verdict_zero_safe']
+        frozen_audit.audit()
         # The frozen protocol explicitly treats an already closed gap as
         # reached. The generic negative-slope helper returns None for a flat
         # zero curve; correct that reporting degeneracy without changing any
@@ -34,7 +53,7 @@ def run():
         if fixed:
             bytag={x['tag']:x for r in v['rungs'] for x in r['runs']};v['runs']=[bytag[x['tag']] for x in v['runs']]
             dump('VERDICT_GENERIC_HELPER',original_verdict);dump('VERDICT',v)
-            dump('ZERO_GAP_EVALUATION',dict(rule_unchanged=True,qualification_unchanged=True,selected_rung_unchanged=True,already_closed_by_seconds=300,tags=fixed,reason='Flat nonpositive gaps from certified recoveries are already closed, as the frozen protocol explicitly states.'))
+            dump('ZERO_GAP_EVALUATION',dict(rule_unchanged=True,qualification_unchanged=True,selected_rung_unchanged=True,solver_unchanged=True,json_native_scalar_normalization=True,zero_denominator_ratios=None,already_closed_by_seconds=300,tags=fixed,reason='Ratios with zero denominators are undefined and logged null. Flat nonpositive gaps from certified recoveries are already closed, as the frozen protocol explicitly states. Frozen recovery-override comparisons remain verbatim.'))
         m=read(R/'BULK_MANIFEST.json')
         m['regeneration']=[f'{PY} -B scripts/tt1298_setup.py','TMPDIR=generated/tt1298/tmp CLANG_MODULE_CACHE_PATH=generated/tt1298/cache/clang clang++ -O3 -std=c++17 scripts/tt1298_search.cpp -o generated/tt1298/search',*[f'{PY} -B scripts/tt1298_run.py {stage}' for stage in ('stage0','freeze','pilot')],f'{PY} -B scripts/tt1298_cached_audit.py']
         m['audit_adapter']=pin(Path(__file__))

@@ -1,0 +1,41 @@
+{
+  "Eye_authorization": false,
+  "case_worker_seconds": 50400,
+  "chosen_rung": "en50",
+  "inputs": {
+    "bytes": 2557,
+    "path": "results/tctime_1298_20261111/LONGJOB_INPUTS.json",
+    "sha256": "39f84e989d0a7b3beb10374687cc8e4cdfa1c0e7a887f8a568ef2cc811504ffb"
+  },
+  "maximum_nominal_wall_hours": 42,
+  "nulls": 2,
+  "pilot_verdict": {
+    "bytes": 5770,
+    "path": "results/tctime_1298_20261111/VERDICT_AT_SELECTION.json",
+    "sha256": "5581ed1b56471149bcb82373695e9e2d2eaf337b6f0dc68549e6e8d9ca5d1f25"
+  },
+  "plants": 4,
+  "protocol": {
+    "bytes": 6635,
+    "path": "results/tctime_1298_20261111/JOB_PROTOCOL.json",
+    "sha256": "c2871709939a1e0316f8d8338d75bcf81f65d32facb8374ec7ec9d5954fa7e0e"
+  },
+  "request": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tt1298_longjob.py"
+    ],
+    "max_hours": 48,
+    "name": "tctime_1298",
+    "purpose": "Measure whether the frozen p29 decoder with unknown card names and 50% supplied prefixes recovers four fresh practice plants while rejecting two nulls within 14 worker-hours per case.",
+    "step": 1298,
+    "workers": 2
+  },
+  "restart_test": {
+    "bytes": 2533,
+    "path": "results/tctime_1298_20261111/JOB_RESTART_TEST.json",
+    "sha256": "4706aa1e62f6ab242476a80647fb2413bc7236ba7a8c4d978cc7f0c0ce2073a9"
+  },
+  "synthetic_only": true
+}
