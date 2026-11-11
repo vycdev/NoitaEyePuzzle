@@ -1,0 +1,42 @@
+{
+  "cap": 1200,
+  "pins": [
+    {
+      "bytes": 1693,
+      "path": "scripts/tw1299_tcround.py",
+      "sha256": "d8e553b114f4318c053bec1cdd757ba7f87f565f51df46fc045473aecfa4d4f0"
+    },
+    {
+      "bytes": 4780,
+      "path": "scripts/tw1299_compare.py",
+      "sha256": "8349680679f0d716839daa65cdd0b74137cd425ff3da30c85f079f66c1292ef4"
+    },
+    {
+      "bytes": 8241,
+      "path": "scripts/rd1256_solver.py",
+      "sha256": "6eb49f59fb9f43a108521099386927e774dd83056fb60d384f68e5a89b866cc0"
+    },
+    {
+      "bytes": 17610,
+      "path": "scripts/tc1245_sat.py",
+      "sha256": "6f61d9ef7168cf77d3c9656237ebac3ab42d2d8e5f0e3e79b5d24a7ee337d0c3"
+    },
+    {
+      "bytes": 5328,
+      "path": "scripts/tc1245_model.py",
+      "sha256": "12647f98c63fe99fda0a2a9ab11efbac1499359a251d3367bc9ccd39444230e0"
+    },
+    {
+      "bytes": 8059,
+      "path": "scripts/tc1245_fold.py",
+      "sha256": "b16e8ec50db5ba85cf616f79c19b9cb3b9c4c74772edcb1238cb9c606b07cf8d"
+    }
+  ],
+  "purpose": "Diagnose failure of restricted1292 moves arm; no retuning and no fresh-validation credit. Stop after this comparison as frozen for mixed/unexplained Stage1.",
+  "solver": "Pinned1256 soft120s/240iterations, top8 legal moves per letter,64-key beam,128 moved-row retractable SAT assumptions; exact folded1245 completion. No identity assumptions.",
+  "targets": [
+    "fresh2_en59"
+  ],
+  "utc": "2026-11-11T05:11:43.815990+00:00",
+  "workers": 1
+}
