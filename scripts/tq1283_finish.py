@@ -32,7 +32,7 @@ def finish():
         if r['tag'].startswith('knownfresh'):label+=' '+r['language']
         table+=f'|{label}|{r["known_letters"]}|{r.get("characters_correct","—")}|{r.get("names_correct","—")}|{"YES" if r["certified"] else "NO"}/{"YES" if r["success"] else "NO"}|{r["seconds"]:.1f}|\n'
     oracle='; '.join(f'{r["tag"].replace("p29_","")}: {r["oracle_LM"]:.1f}/{r["selected_LM"]:.1f}' for r in plants if 'oracle_LM' in r and not r['tag'].startswith(('knownfresh','fresh')))
-    nexttask='Build a constraint-guided hidden-letter prefix beam at p=29, with exact deferred completion of card names and moves, and validate it against finite toy puzzles before a fresh ciphertext-only pilot.'
+    nexttask='Build and validate a ciphertext-only prefix beam at p=29 with exact completion of partial names and moves, using the successful Finnish50% case as a positive control.'
     note=f'''# TCLADDER — step1283, lane1
 
 {answer} {fresh_status} {recovery_status} No Eye input was read, hashed or fitted; **zero owner-gate or p83 credit**. Larger decks are untested by the failed ciphertext-only entry rule, not excluded.
@@ -79,7 +79,7 @@ NEXT: {nexttask}
             if marker not in ledger:ledger+='\n\n'+marker+'\n'+body.rstrip()+'\n'
             p.unlink();folds.append(rec)
     priorfold=read(R/'LEDGER_FOLD.json')['rows'] if (R/'LEDGER_FOLD.json').exists() else []
-    merged=priorfold+[f for f in folds if f['path'] not in {p['path'] for p in priorfold}]
+    merged=priorfold+[f for f in folds if (f['path'],f['sha256']) not in {(p['path'],p['sha256']) for p in priorfold}]
     dump('LEDGER_FOLD',dict(rows=merged,relative_markdown_links_rebased=True))
     p29=[r for r in base if r['p']==29]
     desc='; '.join(f'{r["tag"]} {r.get("characters_correct","unavailable")}/1027 chars,{r.get("names_correct","unavailable")}/{r["p"]} names,{r["status"]}' for r in plants)
