@@ -1,0 +1,105 @@
+{
+  "checks": {
+    "all_39_same_body_geometries_match_archived_census": true,
+    "archived_arrow_counts_and_injectivity": true,
+    "contract_matches_historical_pin": true,
+    "two_motif_censuses_identical_in_S3_U": true
+  },
+  "completed": "Archival novelty check and receipt consistency, documentary hand-off",
+  "contract_historical_commit": "6c56d1b48",
+  "eye_key_fits": 0,
+  "long_job_access": false,
+  "main": "NOT_RUN_REQUIRED_DUPLICATE_STOP",
+  "new_eye_ciphertext_reads": 0,
+  "new_known_key_checks": "NOT_RUN_REQUIRED_DUPLICATE_STOP; historical controls are not new controls",
+  "new_plants": 0,
+  "pilot": {
+    "plants": 0,
+    "status": "NOT_RUN_REQUIRED_DUPLICATE_STOP",
+    "verdict": "NO_NEW_VERDICT"
+  },
+  "pins": [
+    {
+      "bytes": 244220,
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "bytes": 1882,
+      "path": "results/mapshape_1269_20261110/PINS.json",
+      "sha256": "e8fa8f22f7ae42829990352acf5bbb71208116c0c82e0bf7facc1350dc93d828"
+    },
+    {
+      "bytes": 1276,
+      "path": "results/mapshape_1269_20261110/STAGE0.json",
+      "sha256": "610539e76569e8645f3841957fe8b6c4e5b6228229c1793124c74c91fe601894"
+    },
+    {
+      "bytes": 3044,
+      "path": "results/mapshape_1269_20261110/LAW.md",
+      "sha256": "4aa9065fda9d061a338de9c8fc2adf572db906f58d90e35eec6e17cc22ffe4eb"
+    },
+    {
+      "bytes": 3076,
+      "path": "scripts/ms1269_census.py",
+      "sha256": "5b727dc0ae14c12e3965ec842c7491d7037ad972fff7c57acdd83504a1caf27b"
+    },
+    {
+      "bytes": 4813,
+      "path": "notes/MAPSHAPE_20261110.md",
+      "sha256": "3945781e3f3512b3913ded1fc5bb2e3352e93bd45926faaba189f8b622663310"
+    },
+    {
+      "bytes": 13326,
+      "path": "notes/RELABELJOIN_20261109.md",
+      "sha256": "9f67ac807effd496e068375c7f672a3dfe8e06720aad4b2125ccfd0c2d12b872"
+    },
+    {
+      "bytes": 19555,
+      "path": "notes/REPEAT_MAP_REDTEAM_20261029.md",
+      "sha256": "7ee3a797fda37907c8aace293624d96309acfa871579d733d6442a75025c0ebd"
+    },
+    {
+      "bytes": 16982,
+      "path": "results/mapshape_1269_20261110/SELECTED_S3.csv",
+      "sha256": "c86c69802bcde40176426c26d806755d722bb6296575396bb3b28ff08a508938"
+    },
+    {
+      "bytes": 32907,
+      "path": "results/mapshape_1269_20261110/SELECTED_U.csv",
+      "sha256": "c7e2230e8cff03f5661418bc38c1de56ddd13bc5833eda5773755becd9ff5a46"
+    }
+  ],
+  "reason": "MAPSHAPE1269 SELECTED_S3/U already record same-body arrow, fixed, cycle, chain and support quantities for this exact repaired contract.",
+  "relative_gap_map": "NOT_MEASURED; no new A^-1 B domain or gap-only bound",
+  "searched": [
+    {
+      "path": "notes/IDEAS.md",
+      "relevant": "RM-graph: lag30/35 span25"
+    },
+    {
+      "path": "data/research-map.json",
+      "relevant": "same-body graph audit"
+    },
+    {
+      "path": "notes/EYE_FACTS.md",
+      "relevant": "exact invariant, fact41 MAPSHAPE1269"
+    },
+    {
+      "path": "notes/REPEAT_MAP_REDTEAM_20261029.md",
+      "relevant": "Stage1 same-body spans"
+    },
+    {
+      "path": "notes/RELABELJOIN_20261109.md",
+      "relevant": "50 same-body segment constraints"
+    },
+    {
+      "path": "notes/MAPSHAPE_20261110.md",
+      "relevant": "selected per-run censuses include same-body maps"
+    }
+  ],
+  "stage1": "NOT_RUN_REQUIRED_DUPLICATE_STOP",
+  "start_utc": "2026-11-11T06:23:19Z",
+  "status": "STOP_DUPLICATE_REQUIRED_BY_STAGE0",
+  "workers": 1
+}
