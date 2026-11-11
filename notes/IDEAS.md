@@ -29074,3 +29074,38 @@ Numerical line: TRUE75% 3/3; median1027/1027; warm[1027, 1027, 1027]; prefix1027
 
 NEXT: Build joint legal rounding of the FI25% smoother, enforcing shared letters and card moves together.
 <!-- END_TCCHRON2_1309 -->
+
+
+<!-- FOLDED1309 notes/pending/step1312_IDEAS_ROWS.md 38ca18e7561fe7ba16f921a764880065765caa7073eb73d9df6bda404f651f68 -->
+The tested-end experiment was stopped when a late synonym check found that its passed-test score was already measured as detector richness. No readable Eye text or new validated tie set appeared; the completed diagnostic outputs and51-plant stopped prefix are preserved.
+
+|Tier / step|Hypothesis|Test|Result / numbers|Scope|
+|---|---|---|---|---|
+|Tier1 /1312-COPYEND /late duplicate stop|Tested-cell endpoints yield safe copy ties.|Required duplicate check missed richness synonym initially; step814 proof/measurements and1085 richness measurements later found.|DUPLICATE_STOP: no credit for passed-test score; own fresh worker stopped/collected at51/120. No new weights/ties released.|User explicitly required stop if a passed-test window score had already been measured.|
+|Tier1 /1312-diagnostics /provisional|Untested tails explain overextension.|60 existing dev plants; six rules and partial fresh prefix before late duplicate recognition.|Tails2592/2709=95.68% selected,1341/1376=97.46% intersection. Best dev52/60, stopped-prefix fresh45/51; potential60 Eye copies/841 classes, unvalidated.|Retain1311 SAFE_TIES retractably:51 copies/850 classes. No readable Eye text, fitted key or recovery-gate credit. notes/COPYEND_20261111.md; results/copyend_1312_20261111/.|
+
+
+<!-- FOLDED1309 notes/pending/step1314_IDEAS_ROWS.md 02b8d2e2cc21e088250e65202584367a95fe504bd8ea65dd2c953563ebb33b01 -->
+# Step1314 lane3 Tier1 hand-off
+
+Endpoint trimming improves development reliability but fails the declared added-value tradeoff because it discards too many Eye ties. The new 120-plant paired calibration releases 60 weighted copy ties in 7 retractable windows, with 841 free classes, while the hard-tie bar failed and no readable Eye text appeared.
+
+|Step/Tier|Question|Result|Receipt|
+|---|---|---|---|
+|1314/Tier1/paired|Does endpoint trim add value over identical richness/support?|NO by declared tradeoff: off22/37/45 vs on46/52/55 of60; Eye ties84/81/81 vs60/60/60. Richness is reused814/1085, exact pairing new.|notes/COPYVAL_20261111.md; results/copyval_1314_20261111/DEV_GRID.csv|
+|1314/Tier1/fresh|Fresh richness5 paired error incidence and window weights?|On113/120 Wilson95 88.4–97.1%; off92/120 68.3–83.3%; difference+21, McNemar p=9.53674e-07; one populated frozen bin per rule: trimmed10/2052 wrong direct ties,10/161 any-error windows; smoothed.511%/6.481%, cost2.736221; stopped1312 prefix excluded.|results/copyval_1314_20261111/STAGE2.json; FROZEN.json|
+|1314/Tier1/solver|Can copy preferences be handed off with fresh retraction weights?|60 copy ties/841 classes,7 whole-window groups; hard bar failed; no Eye fit or recovery-gate credit. COPY-TIE CALIBRATION CLOSED.|results/copyval_1314_20261111/COPY_TIES_WEIGHTED.json; scripts/cv1314_load.py|
+|1314/Tier1/replay|Do historical and sealed fresh results replay?|PASS940 Eye repairs724/641; historical52/60 and46/60;366 graph partitions;120 supplied-key round trips;240 independent pair scores; all-window loader/retraction replay.|results/copyval_1314_20261111/VERIFICATION.json|
+
+NEXT: Benchmark lane1’s retractable-window solver on fresh synthetic plants using the frozen COPYVAL groups and costs.
+
+
+<!-- FOLDED1309 notes/pending/step1315_IDEAS_ROWS.md ef8868ae4c96ec57029a97fa3cb2d49f2ec9e44ae3d3bd53f729e441e497c6cb -->
+# Step 1315 — pending lane 1 fold
+
+Stage 0 independently reproduces the 1292 43-card EN failure and FI certificate, and both supplied-key round trips pass. The frozen one-worker seed pilot is running; no fresh plants or job request yet, no Eye access or owner-gate credit.
+
+|Date|Step / tier|Hypothesis / test|Result|
+|---|---|---|---|
+|2026-11-11|1315 / Tier 1 synthetic performance|TCTIME43: unknown names, supplied readers, 766/1027 known at 43 cards; 3 EN seeds × 2 × 1200s and FI × 1200s|IN PROGRESS; Stage0 PASS.|
+|2026-11-11|TRACKED_NUMBER1315|1283 annealer, L1249 A27, 43 cards, names unknown, 75% known|Pilot pending; 2400s/EN seed, 1200s FI; fresh0/0, owner credit0.|
