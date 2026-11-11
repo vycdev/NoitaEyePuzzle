@@ -1,0 +1,96 @@
+{
+  "controls": {
+    "matching": "same pair and frozen distance bin, without replacement; sampled from all postfork aligned cells, excluding forced fork d0; no conditioning on equal glyph",
+    "percentile": "midrank of free-class reductions, including all sets; also report contradiction rate",
+    "random_sets": 1000
+  },
+  "estimator": "Exact 1 only for the same selected-branch class. Other cells use run-bin precision pooled over the frozen1272 pair-cells, separately per law/source/language. Distance, position and anchor features are marginal diagnostics, not a post-Eye tuned classifier. Run bins with inadequate pilot-predicted effective packet sample size back off to overall nonredundant precision; freeze backoff after pilot before Eye features.",
+  "eye_fit": false,
+  "features": {
+    "body_position": [
+      "0-31",
+      "32-63",
+      "64+"
+    ],
+    "distance_from_fork": [
+      "1-4",
+      "5-15",
+      "16-31",
+      "32+"
+    ],
+    "run": [
+      1,
+      2,
+      "3-4",
+      "5+"
+    ],
+    "structural": [
+      "same_class",
+      "distinct_with_anchored_endpoint",
+      "distinct_unanchored"
+    ]
+  },
+  "framing": "1272 full shorter-end postfork cells; zero-based body original c1=0; selected1279 repaired S3 branch only",
+  "frozen_before_new_eye_features": true,
+  "hard_rule": "robust_precision = minimum point precision across every retained law/source/language; HARD iff >=.97. Also report min working lower95 and W16-inclusive sensitivity. Precision is conditional marginal calibration, never a proof of any individual tie.",
+  "interval": "95% Wilson with Kish packet effective sample size (sum agreement cells)^2/sum squared packet agreement cells; a conservative perfect within-packet correlation working interval, not simultaneous coverage and not a 98-cell joint guarantee.",
+  "main": {
+    "C0nd_q": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "P_included": true,
+    "W16_q": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "max_plants_per_arm": 16384,
+    "min_plants_per_arm": 4096,
+    "retained_q": {
+      "L1249": [
+        4,
+        5,
+        6
+      ],
+      "W4": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "W8": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "target_effective_packet_n": 600
+  },
+  "models_conditional": true,
+  "pilot": {
+    "auc": "orientation-free Mann-Whitney including ties for all four frozen features on nonredundant cells; pass any >=.7 separately under each L1249/W8 language with P/T pooled; also report each source arm",
+    "languages": [
+      "en",
+      "fi"
+    ],
+    "laws": [
+      "L1249",
+      "W8",
+      "C0nd"
+    ],
+    "plants_per_arm": 10,
+    "sources": [
+      "P",
+      "T4"
+    ]
+  },
+  "readability": "No Eye plaintext decoder or language scoring."
+}

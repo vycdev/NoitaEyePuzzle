@@ -1,0 +1,3101 @@
+{
+  "backoff_use_run_bin": {
+    "C0nd": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "L1249": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "W16": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "W4": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "W8": [
+      true,
+      true,
+      false,
+      false
+    ]
+  },
+  "feature_policy": "Use frozen run-bin precision where pilot predicts >=600 effective packets; otherwise overall nonredundant precision. Other features remain diagnostics even if stronger.",
+  "feature_separation": true,
+  "main_size": 4096,
+  "no_feature_fallback": false,
+  "pass_rule": "At least one frozen feature AUC>=.7 in each L1249/W8 language (P/T pooled); plain precision allowed if not. Width\u2264.1 is mandatory and rechecked on actual main data.",
+  "passed": true,
+  "plants": 120,
+  "pooled": [
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 641,
+          "orientation_free": 0.5375819562793837,
+          "raw": 0.46241804372061635,
+          "true": 1766
+        },
+        "body_position": {
+          "false": 641,
+          "orientation_free": 0.9009360374414976,
+          "raw": 0.09906396255850235,
+          "true": 1766
+        },
+        "distance_from_fork": {
+          "false": 641,
+          "orientation_free": 0.9180847981371123,
+          "raw": 0.08191520186288766,
+          "true": 1766
+        },
+        "run_length": {
+          "false": 641,
+          "orientation_free": 0.6272126649505392,
+          "raw": 0.6272126649505392,
+          "true": 1766
+        }
+      },
+      "language": "en",
+      "law": "L1249",
+      "separates": true
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 587,
+          "orientation_free": 0.5467742590017549,
+          "raw": 0.4532257409982451,
+          "true": 2057
+        },
+        "body_position": {
+          "false": 587,
+          "orientation_free": 0.9235129308738433,
+          "raw": 0.07648706912615666,
+          "true": 2057
+        },
+        "distance_from_fork": {
+          "false": 587,
+          "orientation_free": 0.9377539941314778,
+          "raw": 0.06224600586852225,
+          "true": 2057
+        },
+        "run_length": {
+          "false": 587,
+          "orientation_free": 0.658332084153582,
+          "raw": 0.658332084153582,
+          "true": 2057
+        }
+      },
+      "language": "fi",
+      "law": "L1249",
+      "separates": true
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 703,
+          "orientation_free": 0.524392813866498,
+          "raw": 0.47560718613350195,
+          "true": 918
+        },
+        "body_position": {
+          "false": 703,
+          "orientation_free": 0.9163063992785355,
+          "raw": 0.08369360072146449,
+          "true": 918
+        },
+        "distance_from_fork": {
+          "false": 703,
+          "orientation_free": 0.9388839303699985,
+          "raw": 0.06111606963000152,
+          "true": 918
+        },
+        "run_length": {
+          "false": 703,
+          "orientation_free": 0.6275850153559132,
+          "raw": 0.6275850153559132,
+          "true": 918
+        }
+      },
+      "language": "en",
+      "law": "W8",
+      "separates": true
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 767,
+          "orientation_free": 0.5297270998726866,
+          "raw": 0.4702729001273134,
+          "true": 1021
+        },
+        "body_position": {
+          "false": 767,
+          "orientation_free": 0.8948042860043391,
+          "raw": 0.10519571399566087,
+          "true": 1021
+        },
+        "distance_from_fork": {
+          "false": 767,
+          "orientation_free": 0.9192945536178325,
+          "raw": 0.08070544638216744,
+          "true": 1021
+        },
+        "run_length": {
+          "false": 767,
+          "orientation_free": 0.6530288964343315,
+          "raw": 0.6530288964343315,
+          "true": 1021
+        }
+      },
+      "language": "fi",
+      "law": "W8",
+      "separates": true
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 746,
+          "orientation_free": 0.6228137367547555,
+          "raw": 0.37718626324524446,
+          "true": 105
+        },
+        "body_position": {
+          "false": 746,
+          "orientation_free": 0.517094344440189,
+          "raw": 0.4829056555598111,
+          "true": 105
+        },
+        "distance_from_fork": {
+          "false": 746,
+          "orientation_free": 0.5179752329886378,
+          "raw": 0.4820247670113622,
+          "true": 105
+        },
+        "run_length": {
+          "false": 746,
+          "orientation_free": 0.5002106472615856,
+          "raw": 0.5002106472615856,
+          "true": 105
+        }
+      },
+      "language": "en",
+      "law": "C0nd",
+      "separates": false
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 803,
+          "orientation_free": 0.5941113680839708,
+          "raw": 0.4058886319160292,
+          "true": 112
+        },
+        "body_position": {
+          "false": 803,
+          "orientation_free": 0.5298323252090376,
+          "raw": 0.47016767479096244,
+          "true": 112
+        },
+        "distance_from_fork": {
+          "false": 803,
+          "orientation_free": 0.5447095712506671,
+          "raw": 0.45529042874933284,
+          "true": 112
+        },
+        "run_length": {
+          "false": 803,
+          "orientation_free": 0.5123476694538338,
+          "raw": 0.48765233054616614,
+          "true": 112
+        }
+      },
+      "language": "fi",
+      "law": "C0nd",
+      "separates": false
+    }
+  ],
+  "predicted_max_width": 0.03183878971692233,
+  "predicted_worst_overall_effective_packets": 3785.668745137933,
+  "rows": [
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 325,
+          "orientation_free": 0.5115665064102564,
+          "raw": 0.5115665064102564,
+          "true": 384
+        },
+        "body_position": {
+          "false": 325,
+          "orientation_free": 0.9015544871794872,
+          "raw": 0.09844551282051282,
+          "true": 384
+        },
+        "distance_from_fork": {
+          "false": 325,
+          "orientation_free": 0.9107692307692308,
+          "raw": 0.08923076923076922,
+          "true": 384
+        },
+        "run_length": {
+          "false": 325,
+          "orientation_free": 0.5304246794871795,
+          "raw": 0.5304246794871795,
+          "true": 384
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 807,
+          "effective_packets": 9.543927781115817,
+          "false": 325,
+          "packets_with_cells": 10,
+          "precision": 0.59727385377943,
+          "true": 482,
+          "working95": [
+            0.3051395450615299,
+            0.8335751089233114
+          ]
+        },
+        "already_same_class": {
+          "agree": 98,
+          "effective_packets": 9.780040733197556,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 98,
+          "working95": [
+            0.7179856149100254,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 515,
+          "effective_packets": 8.830531047111704,
+          "false": 232,
+          "packets_with_cells": 10,
+          "precision": 0.5495145631067961,
+          "true": 283,
+          "working95": [
+            0.2601533838748787,
+            0.8088554918202602
+          ]
+        },
+        "distance1-4": {
+          "agree": 105,
+          "effective_packets": 6.938325991189427,
+          "false": 4,
+          "packets_with_cells": 10,
+          "precision": 0.9619047619047619,
+          "true": 101,
+          "working95": [
+            0.5969202979502696,
+            0.9976826316824216
+          ]
+        },
+        "distance16-31": {
+          "agree": 138,
+          "effective_packets": 8.664240218380346,
+          "false": 52,
+          "packets_with_cells": 10,
+          "precision": 0.6231884057971014,
+          "true": 86,
+          "working95": [
+            0.3141199434664419,
+            0.8565756628504038
+          ]
+        },
+        "distance32+": {
+          "agree": 298,
+          "effective_packets": 9.587993953789677,
+          "false": 254,
+          "packets_with_cells": 10,
+          "precision": 0.1476510067114094,
+          "true": 44,
+          "working95": [
+            0.033596696104522566,
+            0.4632822796801418
+          ]
+        },
+        "distance5-15": {
+          "agree": 168,
+          "effective_packets": 7.47457627118644,
+          "false": 15,
+          "packets_with_cells": 10,
+          "precision": 0.9107142857142857,
+          "true": 153,
+          "working95": [
+            0.5543948637405068,
+            0.9881830320173456
+          ]
+        },
+        "nonredundant": {
+          "agree": 709,
+          "effective_packets": 9.3708591987771,
+          "false": 325,
+          "packets_with_cells": 10,
+          "precision": 0.5416078984485191,
+          "true": 384,
+          "working95": [
+            0.26056796863893866,
+            0.7984529779267562
+          ]
+        },
+        "position0-31": {
+          "agree": 362,
+          "effective_packets": 8.316029953039726,
+          "false": 54,
+          "packets_with_cells": 10,
+          "precision": 0.850828729281768,
+          "true": 308,
+          "working95": [
+            0.5110835169271463,
+            0.9688679393961835
+          ]
+        },
+        "position32-63": {
+          "agree": 163,
+          "effective_packets": 9.574414414414415,
+          "false": 102,
+          "packets_with_cells": 10,
+          "precision": 0.37423312883435583,
+          "true": 61,
+          "working95": [
+            0.14880271035470422,
+            0.6716869256098081
+          ]
+        },
+        "position64+": {
+          "agree": 184,
+          "effective_packets": 9.265462506841818,
+          "false": 169,
+          "packets_with_cells": 10,
+          "precision": 0.08152173913043478,
+          "true": 15,
+          "working95": [
+            0.011848829018711704,
+            0.39649512313892854
+          ]
+        },
+        "run1": {
+          "agree": 666,
+          "effective_packets": 9.413327674023769,
+          "false": 316,
+          "packets_with_cells": 10,
+          "precision": 0.5255255255255256,
+          "true": 350,
+          "working95": [
+            0.24920387724101367,
+            0.7870517253549516
+          ]
+        },
+        "run2": {
+          "agree": 43,
+          "effective_packets": 5.179271708683474,
+          "false": 9,
+          "packets_with_cells": 7,
+          "precision": 0.7906976744186046,
+          "true": 34,
+          "working95": [
+            0.37398774679230956,
+            0.9598216350516771
+          ]
+        },
+        "run3-4": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 194,
+          "effective_packets": 9.547437848807713,
+          "false": 93,
+          "packets_with_cells": 10,
+          "precision": 0.520618556701031,
+          "true": 101,
+          "working95": [
+            0.24704357698363272,
+            0.7823620407449168
+          ]
+        }
+      },
+      "cells_per_plant": 80.7,
+      "language": "en",
+      "law": "L1249",
+      "nonredundant_per_plant": 70.9,
+      "precision": {
+        "agree": 709,
+        "effective_packets": 9.3708591987771,
+        "false": 325,
+        "packets_with_cells": 10,
+        "precision": 0.5416078984485191,
+        "true": 384,
+        "working95": [
+          0.26056796863893866,
+          0.7984529779267562
+        ]
+      },
+      "source": "P"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 316,
+          "orientation_free": 0.5708086794042756,
+          "raw": 0.4291913205957244,
+          "true": 1382
+        },
+        "body_position": {
+          "false": 316,
+          "orientation_free": 0.9067016706662514,
+          "raw": 0.09329832933374856,
+          "true": 1382
+        },
+        "distance_from_fork": {
+          "false": 316,
+          "orientation_free": 0.9262935298320174,
+          "raw": 0.07370647016798255,
+          "true": 1382
+        },
+        "run_length": {
+          "false": 316,
+          "orientation_free": 0.647988834746927,
+          "raw": 0.647988834746927,
+          "true": 1382
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 1812,
+          "effective_packets": 9.795821921486494,
+          "false": 316,
+          "packets_with_cells": 10,
+          "precision": 0.82560706401766,
+          "true": 1496,
+          "working95": [
+            0.5125959177044019,
+            0.9551789819688934
+          ]
+        },
+        "already_same_class": {
+          "agree": 114,
+          "effective_packets": 9.771428571428572,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 114,
+          "working95": [
+            0.7178071991606245,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 1196,
+          "effective_packets": 9.685259665515607,
+          "false": 259,
+          "packets_with_cells": 10,
+          "precision": 0.7834448160535117,
+          "true": 937,
+          "working95": [
+            0.46915208279812287,
+            0.9367463096495785
+          ]
+        },
+        "distance1-4": {
+          "agree": 414,
+          "effective_packets": 8.34937646141855,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 414,
+          "working95": [
+            0.6848896132383474,
+            0.9999999999999999
+          ]
+        },
+        "distance16-31": {
+          "agree": 334,
+          "effective_packets": 9.193670677435305,
+          "false": 36,
+          "packets_with_cells": 10,
+          "precision": 0.8922155688622755,
+          "true": 298,
+          "working95": [
+            0.5724222212800463,
+            0.9808366896038334
+          ]
+        },
+        "distance32+": {
+          "agree": 432,
+          "effective_packets": 9.843037974683543,
+          "false": 265,
+          "packets_with_cells": 10,
+          "precision": 0.38657407407407407,
+          "true": 167,
+          "working95": [
+            0.15845050541652644,
+            0.6783786140028085
+          ]
+        },
+        "distance5-15": {
+          "agree": 518,
+          "effective_packets": 9.60701754385965,
+          "false": 15,
+          "packets_with_cells": 10,
+          "precision": 0.971042471042471,
+          "true": 503,
+          "working95": [
+            0.6748274234252951,
+            0.9981578517149301
+          ]
+        },
+        "nonredundant": {
+          "agree": 1698,
+          "effective_packets": 9.774765734123486,
+          "false": 316,
+          "packets_with_cells": 10,
+          "precision": 0.8138987043580683,
+          "true": 1382,
+          "working95": [
+            0.5004512553933357,
+            0.9502296638280502
+          ]
+        },
+        "position0-31": {
+          "agree": 1112,
+          "effective_packets": 9.511291612823825,
+          "false": 33,
+          "packets_with_cells": 10,
+          "precision": 0.9703237410071942,
+          "true": 1079,
+          "working95": [
+            0.6719444096221956,
+            0.9980877722007491
+          ]
+        },
+        "position32-63": {
+          "agree": 383,
+          "effective_packets": 9.578126020241593,
+          "false": 115,
+          "packets_with_cells": 10,
+          "precision": 0.6997389033942559,
+          "true": 268,
+          "working95": [
+            0.3907423998936483,
+            0.8943818286918981
+          ]
+        },
+        "position64+": {
+          "agree": 203,
+          "effective_packets": 9.466804502641857,
+          "false": 168,
+          "packets_with_cells": 10,
+          "precision": 0.1724137931034483,
+          "true": 35,
+          "working95": [
+            0.04307877196494331,
+            0.49086574008664624
+          ]
+        },
+        "run1": {
+          "agree": 1192,
+          "effective_packets": 9.673111486302489,
+          "false": 298,
+          "packets_with_cells": 10,
+          "precision": 0.75,
+          "true": 894,
+          "working95": [
+            0.4373898157300755,
+            0.9204873222983023
+          ]
+        },
+        "run2": {
+          "agree": 343,
+          "effective_packets": 8.57062723100459,
+          "false": 11,
+          "packets_with_cells": 10,
+          "precision": 0.967930029154519,
+          "true": 332,
+          "working95": [
+            0.6482364355701524,
+            0.9979811032661374
+          ]
+        },
+        "run3-4": {
+          "agree": 118,
+          "effective_packets": 6.687800192122959,
+          "false": 7,
+          "packets_with_cells": 9,
+          "precision": 0.940677966101695,
+          "true": 111,
+          "working95": [
+            0.5649427790995336,
+            0.9948622713359694
+          ]
+        },
+        "run5+": {
+          "agree": 45,
+          "effective_packets": 4.879518072289157,
+          "false": 0,
+          "packets_with_cells": 7,
+          "precision": 1.0,
+          "true": 45,
+          "working95": [
+            0.5595150786622445,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 502,
+          "effective_packets": 9.722376543209876,
+          "false": 57,
+          "packets_with_cells": 10,
+          "precision": 0.8864541832669323,
+          "true": 445,
+          "working95": [
+            0.5757953858792915,
+            0.9782150375174024
+          ]
+        }
+      },
+      "cells_per_plant": 181.2,
+      "language": "en",
+      "law": "L1249",
+      "nonredundant_per_plant": 169.8,
+      "precision": {
+        "agree": 1698,
+        "effective_packets": 9.774765734123486,
+        "false": 316,
+        "packets_with_cells": 10,
+        "precision": 0.8138987043580683,
+        "true": 1382,
+        "working95": [
+          0.5004512553933357,
+          0.9502296638280502
+        ]
+      },
+      "source": "T4"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 305,
+          "orientation_free": 0.513590692755156,
+          "raw": 0.513590692755156,
+          "true": 403
+        },
+        "body_position": {
+          "false": 305,
+          "orientation_free": 0.905398039295448,
+          "raw": 0.09460196070455193,
+          "true": 403
+        },
+        "distance_from_fork": {
+          "false": 305,
+          "orientation_free": 0.9218524996949111,
+          "raw": 0.07814750030508888,
+          "true": 403
+        },
+        "run_length": {
+          "false": 305,
+          "orientation_free": 0.5154863116788024,
+          "raw": 0.5154863116788024,
+          "true": 403
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 801,
+          "effective_packets": 9.628877583179506,
+          "false": 305,
+          "packets_with_cells": 10,
+          "precision": 0.6192259675405742,
+          "true": 496,
+          "working95": [
+            0.32369689228229864,
+            0.8467535273307099
+          ]
+        },
+        "already_same_class": {
+          "agree": 93,
+          "effective_packets": 9.663687150837989,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 93,
+          "working95": [
+            0.7155559200328789,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 517,
+          "effective_packets": 8.919444722528114,
+          "false": 218,
+          "packets_with_cells": 10,
+          "precision": 0.5783365570599613,
+          "true": 299,
+          "working95": [
+            0.28278562202014235,
+            0.8267236440099435
+          ]
+        },
+        "distance1-4": {
+          "agree": 84,
+          "effective_packets": 4.852819807427785,
+          "false": 0,
+          "packets_with_cells": 9,
+          "precision": 1.0,
+          "true": 84,
+          "working95": [
+            0.5581624439468953,
+            1
+          ]
+        },
+        "distance16-31": {
+          "agree": 133,
+          "effective_packets": 8.965534718702484,
+          "false": 44,
+          "packets_with_cells": 10,
+          "precision": 0.6691729323308271,
+          "true": 89,
+          "working95": [
+            0.35579286154259954,
+            0.8810661317271347
+          ]
+        },
+        "distance32+": {
+          "agree": 308,
+          "effective_packets": 9.725651014968218,
+          "false": 248,
+          "packets_with_cells": 10,
+          "precision": 0.19480519480519481,
+          "true": 60,
+          "working95": [
+            0.053446725676983775,
+            0.5089924079543129
+          ]
+        },
+        "distance5-15": {
+          "agree": 183,
+          "effective_packets": 7.967880085653105,
+          "false": 13,
+          "packets_with_cells": 10,
+          "precision": 0.9289617486338798,
+          "true": 170,
+          "working95": [
+            0.587095810776152,
+            0.9917538270490066
+          ]
+        },
+        "nonredundant": {
+          "agree": 708,
+          "effective_packets": 9.486449659348978,
+          "false": 305,
+          "packets_with_cells": 10,
+          "precision": 0.5692090395480226,
+          "true": 403,
+          "working95": [
+            0.2826640470961708,
+            0.815858248525428
+          ]
+        },
+        "position0-31": {
+          "agree": 340,
+          "effective_packets": 8.20207180360437,
+          "false": 38,
+          "packets_with_cells": 10,
+          "precision": 0.888235294117647,
+          "true": 302,
+          "working95": [
+            0.5476086603330653,
+            0.9811953687149998
+          ]
+        },
+        "position32-63": {
+          "agree": 181,
+          "effective_packets": 9.747396608152336,
+          "false": 97,
+          "packets_with_cells": 10,
+          "precision": 0.46408839779005523,
+          "true": 84,
+          "working95": [
+            0.2088887469698139,
+            0.7395918838813385
+          ]
+        },
+        "position64+": {
+          "agree": 187,
+          "effective_packets": 9.52055540430166,
+          "false": 170,
+          "packets_with_cells": 10,
+          "precision": 0.09090909090909091,
+          "true": 17,
+          "working95": [
+            0.014633284841267469,
+            0.40240480540259144
+          ]
+        },
+        "run1": {
+          "agree": 677,
+          "effective_packets": 9.41301267174632,
+          "false": 297,
+          "packets_with_cells": 10,
+          "precision": 0.5612998522895125,
+          "true": 380,
+          "working95": [
+            0.27579787289967367,
+            0.8112695423052938
+          ]
+        },
+        "run2": {
+          "agree": 29,
+          "effective_packets": 6.138686131386861,
+          "false": 8,
+          "packets_with_cells": 8,
+          "precision": 0.7241379310344828,
+          "true": 21,
+          "working95": [
+            0.34746264517287423,
+            0.9282672997057777
+          ]
+        },
+        "run3-4": {
+          "agree": 2,
+          "effective_packets": 2.0,
+          "false": 0,
+          "packets_with_cells": 2,
+          "precision": 1.0,
+          "true": 2,
+          "working95": [
+            0.34238022750665303,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 191,
+          "effective_packets": 9.22402022756005,
+          "false": 87,
+          "packets_with_cells": 10,
+          "precision": 0.5445026178010471,
+          "true": 104,
+          "working95": [
+            0.26106117273207435,
+            0.8017751067889713
+          ]
+        }
+      },
+      "cells_per_plant": 80.1,
+      "language": "fi",
+      "law": "L1249",
+      "nonredundant_per_plant": 70.8,
+      "precision": {
+        "agree": 708,
+        "effective_packets": 9.486449659348978,
+        "false": 305,
+        "packets_with_cells": 10,
+        "precision": 0.5692090395480226,
+        "true": 403,
+        "working95": [
+          0.2826640470961708,
+          0.815858248525428
+        ]
+      },
+      "source": "P"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 282,
+          "orientation_free": 0.5853486497380089,
+          "raw": 0.4146513502619911,
+          "true": 1654
+        },
+        "body_position": {
+          "false": 282,
+          "orientation_free": 0.9375927259941513,
+          "raw": 0.0624072740058487,
+          "true": 1654
+        },
+        "distance_from_fork": {
+          "false": 282,
+          "orientation_free": 0.9495002444107129,
+          "raw": 0.05049975558928709,
+          "true": 1654
+        },
+        "run_length": {
+          "false": 282,
+          "orientation_free": 0.6914111073949248,
+          "raw": 0.6914111073949248,
+          "true": 1654
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 2043,
+          "effective_packets": 9.790390339673626,
+          "false": 282,
+          "packets_with_cells": 10,
+          "precision": 0.8619676945668135,
+          "true": 1761,
+          "working95": [
+            0.550363206279284,
+            0.9695669922537027
+          ]
+        },
+        "already_same_class": {
+          "agree": 107,
+          "effective_packets": 9.517040731504572,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 107,
+          "working95": [
+            0.7124333608214366,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 1331,
+          "effective_packets": 9.662655925297669,
+          "false": 235,
+          "packets_with_cells": 10,
+          "precision": 0.8234410217881293,
+          "true": 1096,
+          "working95": [
+            0.5082229570100978,
+            0.9546432677593608
+          ]
+        },
+        "distance1-4": {
+          "agree": 501,
+          "effective_packets": 9.099184339314846,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 501,
+          "working95": [
+            0.703147766830821,
+            1
+          ]
+        },
+        "distance16-31": {
+          "agree": 399,
+          "effective_packets": 9.092523844879777,
+          "false": 30,
+          "packets_with_cells": 10,
+          "precision": 0.924812030075188,
+          "true": 369,
+          "working95": [
+            0.6074042422054449,
+            0.9898771386226684
+          ]
+        },
+        "distance32+": {
+          "agree": 458,
+          "effective_packets": 9.691554241360192,
+          "false": 251,
+          "packets_with_cells": 10,
+          "precision": 0.4519650655021834,
+          "true": 207,
+          "working95": [
+            0.20009021497490076,
+            0.7311101509700494
+          ]
+        },
+        "distance5-15": {
+          "agree": 578,
+          "effective_packets": 9.210012681259304,
+          "false": 1,
+          "packets_with_cells": 10,
+          "precision": 0.9982698961937716,
+          "true": 577,
+          "working95": [
+            0.7032338858071547,
+            0.9999928824461477
+          ]
+        },
+        "nonredundant": {
+          "agree": 1936,
+          "effective_packets": 9.758887702762518,
+          "false": 282,
+          "packets_with_cells": 10,
+          "precision": 0.8543388429752066,
+          "true": 1654,
+          "working95": [
+            0.5417308897127766,
+            0.9667786502989986
+          ]
+        },
+        "position0-31": {
+          "agree": 1327,
+          "effective_packets": 9.658928973018632,
+          "false": 19,
+          "packets_with_cells": 10,
+          "precision": 0.9856819894498869,
+          "true": 1308,
+          "working95": [
+            0.695449467300503,
+            0.9995183975123224
+          ]
+        },
+        "position32-63": {
+          "agree": 392,
+          "effective_packets": 9.590812632630133,
+          "false": 96,
+          "packets_with_cells": 10,
+          "precision": 0.7551020408163265,
+          "true": 296,
+          "working95": [
+            0.4408823848136067,
+            0.9234098176143677
+          ]
+        },
+        "position64+": {
+          "agree": 217,
+          "effective_packets": 9.787778008729994,
+          "false": 167,
+          "packets_with_cells": 10,
+          "precision": 0.2304147465437788,
+          "true": 50,
+          "working95": [
+            0.07027776913290126,
+            0.5425192424268143
+          ]
+        },
+        "run1": {
+          "agree": 1243,
+          "effective_packets": 9.733634467943023,
+          "false": 272,
+          "packets_with_cells": 10,
+          "precision": 0.7811745776347546,
+          "true": 971,
+          "working95": [
+            0.4677206917771267,
+            0.9354957726969427
+          ]
+        },
+        "run2": {
+          "agree": 385,
+          "effective_packets": 8.580318379160637,
+          "false": 9,
+          "packets_with_cells": 10,
+          "precision": 0.9766233766233766,
+          "true": 376,
+          "working95": [
+            0.6595621159386591,
+            0.9988912200987925
+          ]
+        },
+        "run3-4": {
+          "agree": 268,
+          "effective_packets": 6.911470361816782,
+          "false": 1,
+          "packets_with_cells": 10,
+          "precision": 0.996268656716418,
+          "true": 267,
+          "working95": [
+            0.6379803974149584,
+            0.9999752803686884
+          ]
+        },
+        "run5+": {
+          "agree": 40,
+          "effective_packets": 4.624277456647399,
+          "false": 0,
+          "packets_with_cells": 7,
+          "precision": 1.0,
+          "true": 40,
+          "working95": [
+            0.5462345276481433,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 605,
+          "effective_packets": 9.678848137081207,
+          "false": 47,
+          "packets_with_cells": 10,
+          "precision": 0.9223140495867769,
+          "true": 558,
+          "working95": [
+            0.615895986745161,
+            0.9887520534024079
+          ]
+        }
+      },
+      "cells_per_plant": 204.3,
+      "language": "fi",
+      "law": "L1249",
+      "nonredundant_per_plant": 193.6,
+      "precision": {
+        "agree": 1936,
+        "effective_packets": 9.758887702762518,
+        "false": 282,
+        "packets_with_cells": 10,
+        "precision": 0.8543388429752066,
+        "true": 1654,
+        "working95": [
+          0.5417308897127766,
+          0.9667786502989986
+        ]
+      },
+      "source": "T4"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 372,
+          "orientation_free": 0.5032653868988719,
+          "raw": 0.5032653868988719,
+          "true": 163
+        },
+        "body_position": {
+          "false": 372,
+          "orientation_free": 0.8871792334586714,
+          "raw": 0.11282076654132858,
+          "true": 163
+        },
+        "distance_from_fork": {
+          "false": 372,
+          "orientation_free": 0.9055511577280824,
+          "raw": 0.09444884227191767,
+          "true": 163
+        },
+        "run_length": {
+          "false": 372,
+          "orientation_free": 0.5406359258526288,
+          "raw": 0.5406359258526288,
+          "true": 163
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 602,
+          "effective_packets": 9.738378029773742,
+          "false": 372,
+          "packets_with_cells": 10,
+          "precision": 0.38205980066445183,
+          "true": 230,
+          "working95": [
+            0.1548499285266966,
+            0.675995425702008
+          ]
+        },
+        "already_same_class": {
+          "agree": 67,
+          "effective_packets": 8.583173996175908,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 67,
+          "working95": [
+            0.6908191270265762,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 398,
+          "effective_packets": 9.664673581452105,
+          "false": 276,
+          "packets_with_cells": 10,
+          "precision": 0.3065326633165829,
+          "true": 122,
+          "working95": [
+            0.10959122582130987,
+            0.6135273395762876
+          ]
+        },
+        "distance1-4": {
+          "agree": 80,
+          "effective_packets": 6.2745098039215685,
+          "false": 1,
+          "packets_with_cells": 9,
+          "precision": 0.9875,
+          "true": 79,
+          "working95": [
+            0.6049968393072401,
+            0.9997546467676725
+          ]
+        },
+        "distance16-31": {
+          "agree": 85,
+          "effective_packets": 8.611442193087008,
+          "false": 71,
+          "packets_with_cells": 10,
+          "precision": 0.16470588235294117,
+          "true": 14,
+          "working95": [
+            0.0376204989787218,
+            0.4986536738257632
+          ]
+        },
+        "distance32+": {
+          "agree": 295,
+          "effective_packets": 9.602228842546618,
+          "false": 276,
+          "packets_with_cells": 10,
+          "precision": 0.06440677966101695,
+          "true": 19,
+          "working95": [
+            0.008013537188248043,
+            0.36973669195558034
+          ]
+        },
+        "distance5-15": {
+          "agree": 75,
+          "effective_packets": 7.47011952191235,
+          "false": 24,
+          "packets_with_cells": 10,
+          "precision": 0.68,
+          "true": 51,
+          "working95": [
+            0.34024142164976884,
+            0.8975010884081844
+          ]
+        },
+        "nonredundant": {
+          "agree": 535,
+          "effective_packets": 9.737862756438608,
+          "false": 372,
+          "packets_with_cells": 10,
+          "precision": 0.30467289719626167,
+          "true": 163,
+          "working95": [
+            0.10896530012484684,
+            0.6108927930926201
+          ]
+        },
+        "position0-31": {
+          "agree": 205,
+          "effective_packets": 9.234234234234235,
+          "false": 70,
+          "packets_with_cells": 10,
+          "precision": 0.6585365853658537,
+          "true": 135,
+          "working95": [
+            0.3507483609958681,
+            0.8731730721265134
+          ]
+        },
+        "position32-63": {
+          "agree": 148,
+          "effective_packets": 9.58180227471566,
+          "false": 130,
+          "packets_with_cells": 10,
+          "precision": 0.12162162162162163,
+          "true": 18,
+          "working95": [
+            0.024241114073385,
+            0.4355702118213397
+          ]
+        },
+        "position64+": {
+          "agree": 182,
+          "effective_packets": 9.512923607122344,
+          "false": 172,
+          "packets_with_cells": 10,
+          "precision": 0.054945054945054944,
+          "true": 10,
+          "working95": [
+            0.005974375402508697,
+            0.3599605577680437
+          ]
+        },
+        "run1": {
+          "agree": 516,
+          "effective_packets": 9.73157894736842,
+          "false": 368,
+          "packets_with_cells": 10,
+          "precision": 0.2868217054263566,
+          "true": 148,
+          "working95": [
+            0.0990959974602505,
+            0.5952154103529319
+          ]
+        },
+        "run2": {
+          "agree": 19,
+          "effective_packets": 3.311926605504587,
+          "false": 4,
+          "packets_with_cells": 5,
+          "precision": 0.7894736842105263,
+          "true": 15,
+          "working95": [
+            0.2972449448416555,
+            0.9708003342003642
+          ]
+        },
+        "run3-4": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 137,
+          "effective_packets": 9.080309627479439,
+          "false": 96,
+          "packets_with_cells": 10,
+          "precision": 0.29927007299270075,
+          "true": 41,
+          "working95": [
+            0.10222634702678945,
+            0.6156621299199935
+          ]
+        }
+      },
+      "cells_per_plant": 60.2,
+      "language": "en",
+      "law": "W8",
+      "nonredundant_per_plant": 53.5,
+      "precision": {
+        "agree": 535,
+        "effective_packets": 9.737862756438608,
+        "false": 372,
+        "packets_with_cells": 10,
+        "precision": 0.30467289719626167,
+        "true": 163,
+        "working95": [
+          0.10896530012484684,
+          0.6108927930926201
+        ]
+      },
+      "source": "P"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 331,
+          "orientation_free": 0.5351553590364339,
+          "raw": 0.46484464096356615,
+          "true": 755
+        },
+        "body_position": {
+          "false": 331,
+          "orientation_free": 0.9316780376543087,
+          "raw": 0.06832196234569136,
+          "true": 755
+        },
+        "distance_from_fork": {
+          "false": 331,
+          "orientation_free": 0.9531221864308437,
+          "raw": 0.04687781356915628,
+          "true": 755
+        },
+        "run_length": {
+          "false": 331,
+          "orientation_free": 0.6464916668333966,
+          "raw": 0.6464916668333966,
+          "true": 755
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 1144,
+          "effective_packets": 9.73226051132561,
+          "false": 331,
+          "packets_with_cells": 10,
+          "precision": 0.7106643356643356,
+          "true": 813,
+          "working95": [
+            0.4025562937498105,
+            0.8995333759981473
+          ]
+        },
+        "already_same_class": {
+          "agree": 58,
+          "effective_packets": 9.191256830601093,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 58,
+          "working95": [
+            0.7052449448390785,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 777,
+          "effective_packets": 9.387647525306713,
+          "false": 253,
+          "packets_with_cells": 10,
+          "precision": 0.6743886743886743,
+          "true": 524,
+          "working95": [
+            0.3662070403465951,
+            0.8812925812829873
+          ]
+        },
+        "distance1-4": {
+          "agree": 303,
+          "effective_packets": 8.698152534343913,
+          "false": 1,
+          "packets_with_cells": 10,
+          "precision": 0.9966996699669967,
+          "true": 302,
+          "working95": [
+            0.6890998034550627,
+            0.9999756982980955
+          ]
+        },
+        "distance16-31": {
+          "agree": 141,
+          "effective_packets": 9.208429828624363,
+          "false": 58,
+          "packets_with_cells": 10,
+          "precision": 0.5886524822695035,
+          "true": 83,
+          "working95": [
+            0.2943037853659736,
+            0.8308084181247009
+          ]
+        },
+        "distance32+": {
+          "agree": 315,
+          "effective_packets": 9.846680559690384,
+          "false": 265,
+          "packets_with_cells": 10,
+          "precision": 0.15873015873015872,
+          "true": 50,
+          "working95": [
+            0.03852274128434363,
+            0.47048647928863185
+          ]
+        },
+        "distance5-15": {
+          "agree": 327,
+          "effective_packets": 8.947284746046355,
+          "false": 7,
+          "packets_with_cells": 10,
+          "precision": 0.9785932721712538,
+          "true": 320,
+          "working95": [
+            0.6706420543659987,
+            0.9990265899869463
+          ]
+        },
+        "nonredundant": {
+          "agree": 1086,
+          "effective_packets": 9.690692171169395,
+          "false": 331,
+          "packets_with_cells": 10,
+          "precision": 0.6952117863720073,
+          "true": 755,
+          "working95": [
+            0.3883555404105562,
+            0.8912359792307262
+          ]
+        },
+        "position0-31": {
+          "agree": 713,
+          "effective_packets": 9.412323415600525,
+          "false": 50,
+          "packets_with_cells": 10,
+          "precision": 0.9298737727910238,
+          "true": 663,
+          "working95": [
+            0.6197436503689159,
+            0.9908157967771934
+          ]
+        },
+        "position32-63": {
+          "agree": 193,
+          "effective_packets": 9.733211392735825,
+          "false": 119,
+          "packets_with_cells": 10,
+          "precision": 0.38341968911917096,
+          "true": 74,
+          "working95": [
+            0.15566317052162598,
+            0.6771576947821418
+          ]
+        },
+        "position64+": {
+          "agree": 180,
+          "effective_packets": 9.64860035735557,
+          "false": 162,
+          "packets_with_cells": 10,
+          "precision": 0.1,
+          "true": 18,
+          "working95": [
+            0.017428623178990826,
+            0.4103811303583246
+          ]
+        },
+        "run1": {
+          "agree": 855,
+          "effective_packets": 9.762229077360683,
+          "false": 328,
+          "packets_with_cells": 10,
+          "precision": 0.6163742690058479,
+          "true": 527,
+          "working95": [
+            0.3230288393698567,
+            0.8439953207342471
+          ]
+        },
+        "run2": {
+          "agree": 162,
+          "effective_packets": 6.593969849246231,
+          "false": 2,
+          "packets_with_cells": 10,
+          "precision": 0.9876543209876543,
+          "true": 160,
+          "working95": [
+            0.6165320914894598,
+            0.9997488474450046
+          ]
+        },
+        "run3-4": {
+          "agree": 39,
+          "effective_packets": 3.682808716707022,
+          "false": 1,
+          "packets_with_cells": 6,
+          "precision": 0.9743589743589743,
+          "true": 38,
+          "working95": [
+            0.46495850543235084,
+            0.9993985517652277
+          ]
+        },
+        "run5+": {
+          "agree": 30,
+          "effective_packets": 2.2613065326633164,
+          "false": 0,
+          "packets_with_cells": 3,
+          "precision": 1.0,
+          "true": 30,
+          "working95": [
+            0.3705380105134235,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 309,
+          "effective_packets": 9.653321201091902,
+          "false": 78,
+          "packets_with_cells": 10,
+          "precision": 0.7475728155339806,
+          "true": 231,
+          "working95": [
+            0.43484883755556253,
+            0.9193473635162481
+          ]
+        }
+      },
+      "cells_per_plant": 114.4,
+      "language": "en",
+      "law": "W8",
+      "nonredundant_per_plant": 108.6,
+      "precision": {
+        "agree": 1086,
+        "effective_packets": 9.690692171169395,
+        "false": 331,
+        "packets_with_cells": 10,
+        "precision": 0.6952117863720073,
+        "true": 755,
+        "working95": [
+          0.3883555404105562,
+          0.8912359792307262
+        ]
+      },
+      "source": "T4"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 392,
+          "orientation_free": 0.5114864864864865,
+          "raw": 0.5114864864864865,
+          "true": 185
+        },
+        "body_position": {
+          "false": 392,
+          "orientation_free": 0.8596800882515168,
+          "raw": 0.14031991174848318,
+          "true": 185
+        },
+        "distance_from_fork": {
+          "false": 392,
+          "orientation_free": 0.8687672366243795,
+          "raw": 0.1312327633756205,
+          "true": 185
+        },
+        "run_length": {
+          "false": 392,
+          "orientation_free": 0.5134514616657474,
+          "raw": 0.5134514616657474,
+          "true": 185
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 633,
+          "effective_packets": 9.59895072227679,
+          "false": 392,
+          "packets_with_cells": 10,
+          "precision": 0.3807266982622433,
+          "true": 241,
+          "working95": [
+            0.15299684655129253,
+            0.6766365374310077
+          ]
+        },
+        "already_same_class": {
+          "agree": 56,
+          "effective_packets": 9.063583815028903,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 56,
+          "working95": [
+            0.702328854764074,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 437,
+          "effective_packets": 9.284311342311245,
+          "false": 294,
+          "packets_with_cells": 10,
+          "precision": 0.32723112128146453,
+          "true": 143,
+          "working95": [
+            0.11897569855703716,
+            0.6366134912025339
+          ]
+        },
+        "distance1-4": {
+          "agree": 50,
+          "effective_packets": 6.684491978609626,
+          "false": 5,
+          "packets_with_cells": 9,
+          "precision": 0.9,
+          "true": 45,
+          "working95": [
+            0.5213052635248618,
+            0.9867337426275729
+          ]
+        },
+        "distance16-31": {
+          "agree": 98,
+          "effective_packets": 8.194539249146757,
+          "false": 65,
+          "packets_with_cells": 10,
+          "precision": 0.336734693877551,
+          "true": 33,
+          "working95": [
+            0.11681587860868203,
+            0.6608703670551882
+          ]
+        },
+        "distance32+": {
+          "agree": 311,
+          "effective_packets": 9.802472889429412,
+          "false": 287,
+          "packets_with_cells": 10,
+          "precision": 0.07717041800643087,
+          "true": 24,
+          "working95": [
+            0.011223539444142422,
+            0.38121324455626593
+          ]
+        },
+        "distance5-15": {
+          "agree": 118,
+          "effective_packets": 6.188444444444444,
+          "false": 35,
+          "packets_with_cells": 10,
+          "precision": 0.7033898305084746,
+          "true": 83,
+          "working95": [
+            0.3322772124641196,
+            0.9187056003096541
+          ]
+        },
+        "nonredundant": {
+          "agree": 577,
+          "effective_packets": 9.504382083416598,
+          "false": 392,
+          "packets_with_cells": 10,
+          "precision": 0.32062391681109187,
+          "true": 185,
+          "working95": [
+            0.11659117817282932,
+            0.6279196632940458
+          ]
+        },
+        "position0-31": {
+          "agree": 230,
+          "effective_packets": 8.017581085177326,
+          "false": 79,
+          "packets_with_cells": 10,
+          "precision": 0.6565217391304348,
+          "true": 151,
+          "working95": [
+            0.33083579998263607,
+            0.8808045596134075
+          ]
+        },
+        "position32-63": {
+          "agree": 164,
+          "effective_packets": 9.417366946778712,
+          "false": 146,
+          "packets_with_cells": 10,
+          "precision": 0.10975609756097561,
+          "true": 18,
+          "working95": [
+            0.020106974780501635,
+            0.4255347294755335
+          ]
+        },
+        "position64+": {
+          "agree": 183,
+          "effective_packets": 9.681699913269732,
+          "false": 167,
+          "packets_with_cells": 10,
+          "precision": 0.08743169398907104,
+          "true": 16,
+          "working95": [
+            0.013840691654036619,
+            0.3954152948941537
+          ]
+        },
+        "run1": {
+          "agree": 547,
+          "effective_packets": 9.45159048551663,
+          "false": 375,
+          "packets_with_cells": 10,
+          "precision": 0.31444241316270566,
+          "true": 172,
+          "working95": [
+            0.11277937673233984,
+            0.6233512458408598
+          ]
+        },
+        "run2": {
+          "agree": 30,
+          "effective_packets": 6.818181818181818,
+          "false": 17,
+          "packets_with_cells": 9,
+          "precision": 0.43333333333333335,
+          "true": 13,
+          "working95": [
+            0.15891385925951235,
+            0.7558026926498049
+          ]
+        },
+        "run3-4": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 140,
+          "effective_packets": 9.2018779342723,
+          "false": 98,
+          "packets_with_cells": 10,
+          "precision": 0.3,
+          "true": 42,
+          "working95": [
+            0.10332968682696836,
+            0.6144763283932224
+          ]
+        }
+      },
+      "cells_per_plant": 63.3,
+      "language": "fi",
+      "law": "W8",
+      "nonredundant_per_plant": 57.7,
+      "precision": {
+        "agree": 577,
+        "effective_packets": 9.504382083416598,
+        "false": 392,
+        "packets_with_cells": 10,
+        "precision": 0.32062391681109187,
+        "true": 185,
+        "working95": [
+          0.11659117817282932,
+          0.6279196632940458
+        ]
+      },
+      "source": "P"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 375,
+          "orientation_free": 0.550531100478469,
+          "raw": 0.4494688995215311,
+          "true": 836
+        },
+        "body_position": {
+          "false": 375,
+          "orientation_free": 0.9009537480063796,
+          "raw": 0.09904625199362041,
+          "true": 836
+        },
+        "distance_from_fork": {
+          "false": 375,
+          "orientation_free": 0.9330015948963317,
+          "raw": 0.06699840510366827,
+          "true": 836
+        },
+        "run_length": {
+          "false": 375,
+          "orientation_free": 0.6853684210526316,
+          "raw": 0.6853684210526316,
+          "true": 836
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 1283,
+          "effective_packets": 9.792028791529104,
+          "false": 375,
+          "packets_with_cells": 10,
+          "precision": 0.7077162899454403,
+          "true": 908,
+          "working95": [
+            0.40077392769340847,
+            0.8976037067706871
+          ]
+        },
+        "already_same_class": {
+          "agree": 72,
+          "effective_packets": 8.84641638225256,
+          "false": 0,
+          "packets_with_cells": 10,
+          "precision": 1.0,
+          "true": 72,
+          "working95": [
+            0.697233874131898,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 894,
+          "effective_packets": 9.529689512090428,
+          "false": 303,
+          "packets_with_cells": 10,
+          "precision": 0.6610738255033557,
+          "true": 591,
+          "working95": [
+            0.356900350619873,
+            0.8726960172265602
+          ]
+        },
+        "distance1-4": {
+          "agree": 424,
+          "effective_packets": 8.835938267964218,
+          "false": 1,
+          "packets_with_cells": 10,
+          "precision": 0.9976415094339622,
+          "true": 423,
+          "working95": [
+            0.6937086311598358,
+            0.9999873422618463
+          ]
+        },
+        "distance16-31": {
+          "agree": 152,
+          "effective_packets": 8.771450265755504,
+          "false": 58,
+          "packets_with_cells": 10,
+          "precision": 0.618421052631579,
+          "true": 94,
+          "working95": [
+            0.31185240647102114,
+            0.8528557296864396
+          ]
+        },
+        "distance32+": {
+          "agree": 348,
+          "effective_packets": 9.75072463768116,
+          "false": 287,
+          "packets_with_cells": 10,
+          "precision": 0.1752873563218391,
+          "true": 61,
+          "working95": [
+            0.04507122151285098,
+            0.4890457826351065
+          ]
+        },
+        "distance5-15": {
+          "agree": 287,
+          "effective_packets": 9.596761039263662,
+          "false": 29,
+          "packets_with_cells": 10,
+          "precision": 0.8989547038327527,
+          "true": 258,
+          "working95": [
+            0.5874945312057904,
+            0.982323941489619
+          ]
+        },
+        "nonredundant": {
+          "agree": 1211,
+          "effective_packets": 9.770748802409173,
+          "false": 375,
+          "packets_with_cells": 10,
+          "precision": 0.6903385631709331,
+          "true": 836,
+          "working95": [
+            0.38520175131116924,
+            0.8880456659554055
+          ]
+        },
+        "position0-31": {
+          "agree": 805,
+          "effective_packets": 9.550706695553492,
+          "false": 73,
+          "packets_with_cells": 10,
+          "precision": 0.9093167701863354,
+          "true": 732,
+          "working95": [
+            0.5984173632449961,
+            0.9853962721044436
+          ]
+        },
+        "position32-63": {
+          "agree": 195,
+          "effective_packets": 9.546824002008536,
+          "false": 114,
+          "packets_with_cells": 10,
+          "precision": 0.4153846153846154,
+          "true": 81,
+          "working95": [
+            0.1745841071165669,
+            0.7047419878751631
+          ]
+        },
+        "position64+": {
+          "agree": 211,
+          "effective_packets": 9.752683461117195,
+          "false": 188,
+          "packets_with_cells": 10,
+          "precision": 0.10900473933649289,
+          "true": 23,
+          "working95": [
+            0.020362919963487075,
+            0.4186229412996769
+          ]
+        },
+        "run1": {
+          "agree": 863,
+          "effective_packets": 9.752753224644797,
+          "false": 362,
+          "packets_with_cells": 10,
+          "precision": 0.5805330243337196,
+          "true": 501,
+          "working95": [
+            0.2944694771945707,
+            0.8210824518384003
+          ]
+        },
+        "run2": {
+          "agree": 235,
+          "effective_packets": 6.996705941973901,
+          "false": 13,
+          "packets_with_cells": 10,
+          "precision": 0.9446808510638298,
+          "true": 222,
+          "working95": [
+            0.5788286233670364,
+            0.9953093826609142
+          ]
+        },
+        "run3-4": {
+          "agree": 97,
+          "effective_packets": 5.826006191950464,
+          "false": 0,
+          "packets_with_cells": 9,
+          "precision": 1.0,
+          "true": 97,
+          "working95": [
+            0.6026405251356299,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 16,
+          "effective_packets": 4.0,
+          "false": 0,
+          "packets_with_cells": 5,
+          "precision": 1.0,
+          "true": 16,
+          "working95": [
+            0.5101091635454027,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 317,
+          "effective_packets": 9.50790046362002,
+          "false": 72,
+          "packets_with_cells": 10,
+          "precision": 0.7728706624605678,
+          "true": 245,
+          "working95": [
+            0.45627237270525267,
+            0.9324244992361079
+          ]
+        }
+      },
+      "cells_per_plant": 128.3,
+      "language": "fi",
+      "law": "W8",
+      "nonredundant_per_plant": 121.1,
+      "precision": {
+        "agree": 1211,
+        "effective_packets": 9.770748802409173,
+        "false": 375,
+        "packets_with_cells": 10,
+        "precision": 0.6903385631709331,
+        "true": 836,
+        "working95": [
+          0.38520175131116924,
+          0.8880456659554055
+        ]
+      },
+      "source": "T4"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 410,
+          "orientation_free": 0.5146849593495935,
+          "raw": 0.4853150406504065,
+          "true": 48
+        },
+        "body_position": {
+          "false": 410,
+          "orientation_free": 0.5246951219512195,
+          "raw": 0.47530487804878047,
+          "true": 48
+        },
+        "distance_from_fork": {
+          "false": 410,
+          "orientation_free": 0.5119156504065041,
+          "raw": 0.48808434959349595,
+          "true": 48
+        },
+        "run_length": {
+          "false": 410,
+          "orientation_free": 0.5121951219512195,
+          "raw": 0.4878048780487805,
+          "true": 48
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 460,
+          "effective_packets": 9.786328739247063,
+          "false": 410,
+          "packets_with_cells": 10,
+          "precision": 0.10869565217391304,
+          "true": 50,
+          "working95": [
+            0.020312878559064967,
+            0.4176834993446583
+          ]
+        },
+        "already_same_class": {
+          "agree": 2,
+          "effective_packets": 2.0,
+          "false": 0,
+          "packets_with_cells": 2,
+          "precision": 1.0,
+          "true": 2,
+          "working95": [
+            0.34238022750665303,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 346,
+          "effective_packets": 9.758395826540593,
+          "false": 311,
+          "packets_with_cells": 10,
+          "precision": 0.10115606936416185,
+          "true": 35,
+          "working95": [
+            0.017920599016636174,
+            0.4097090265765769
+          ]
+        },
+        "distance1-4": {
+          "agree": 8,
+          "effective_packets": 3.2,
+          "false": 6,
+          "packets_with_cells": 4,
+          "precision": 0.25,
+          "true": 2,
+          "working95": [
+            0.03869213032618912,
+            0.7340822278369568
+          ]
+        },
+        "distance16-31": {
+          "agree": 72,
+          "effective_packets": 8.697986577181208,
+          "false": 70,
+          "packets_with_cells": 10,
+          "precision": 0.027777777777777776,
+          "true": 2,
+          "working95": [
+            0.0015589322604258327,
+            0.34332715799177627
+          ]
+        },
+        "distance32+": {
+          "agree": 329,
+          "effective_packets": 9.754077678651887,
+          "false": 294,
+          "packets_with_cells": 10,
+          "precision": 0.10638297872340426,
+          "true": 35,
+          "working95": [
+            0.01953386593912604,
+            0.4156673853897681
+          ]
+        },
+        "distance5-15": {
+          "agree": 49,
+          "effective_packets": 5.371364653243848,
+          "false": 40,
+          "packets_with_cells": 8,
+          "precision": 0.1836734693877551,
+          "true": 9,
+          "working95": [
+            0.03287683307458916,
+            0.5982666160058268
+          ]
+        },
+        "nonredundant": {
+          "agree": 458,
+          "effective_packets": 9.77920745920746,
+          "false": 410,
+          "packets_with_cells": 10,
+          "precision": 0.10480349344978165,
+          "true": 48,
+          "working95": [
+            0.019073690939126475,
+            0.41344913205796574
+          ]
+        },
+        "position0-31": {
+          "agree": 96,
+          "effective_packets": 7.396468699839486,
+          "false": 83,
+          "packets_with_cells": 10,
+          "precision": 0.13541666666666666,
+          "true": 13,
+          "working95": [
+            0.02434614086955411,
+            0.49573810801780627
+          ]
+        },
+        "position32-63": {
+          "agree": 154,
+          "effective_packets": 9.478816946442846,
+          "false": 140,
+          "packets_with_cells": 10,
+          "precision": 0.09090909090909091,
+          "true": 14,
+          "working95": [
+            0.014586366381636656,
+            0.4031887743863263
+          ]
+        },
+        "position64+": {
+          "agree": 208,
+          "effective_packets": 9.288106483469301,
+          "false": 187,
+          "packets_with_cells": 10,
+          "precision": 0.10096153846153846,
+          "true": 21,
+          "working95": [
+            0.01724343580851595,
+            0.41818163182967666
+          ]
+        },
+        "run1": {
+          "agree": 448,
+          "effective_packets": 9.820138956845092,
+          "false": 400,
+          "packets_with_cells": 10,
+          "precision": 0.10714285714285714,
+          "true": 48,
+          "working95": [
+            0.019866757508282096,
+            0.4153513193422883
+          ]
+        },
+        "run2": {
+          "agree": 10,
+          "effective_packets": 2.272727272727273,
+          "false": 10,
+          "packets_with_cells": 3,
+          "precision": 0.0,
+          "true": 0,
+          "working95": [
+            0,
+            0.6282862120973666
+          ]
+        },
+        "run3-4": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 112,
+          "effective_packets": 9.44578313253012,
+          "false": 99,
+          "packets_with_cells": 10,
+          "precision": 0.11607142857142858,
+          "true": 13,
+          "working95": [
+            0.022172012255684215,
+            0.4319651161471914
+          ]
+        }
+      },
+      "cells_per_plant": 46.0,
+      "language": "en",
+      "law": "C0nd",
+      "nonredundant_per_plant": 45.8,
+      "precision": {
+        "agree": 458,
+        "effective_packets": 9.77920745920746,
+        "false": 410,
+        "packets_with_cells": 10,
+        "precision": 0.10480349344978165,
+        "true": 48,
+        "working95": [
+          0.019073690939126475,
+          0.41344913205796574
+        ]
+      },
+      "source": "P"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 336,
+          "orientation_free": 0.7159304511278195,
+          "raw": 0.28406954887218044,
+          "true": 57
+        },
+        "body_position": {
+          "false": 336,
+          "orientation_free": 0.5111998746867168,
+          "raw": 0.4888001253132832,
+          "true": 57
+        },
+        "distance_from_fork": {
+          "false": 336,
+          "orientation_free": 0.5220342522974102,
+          "raw": 0.4779657477025898,
+          "true": 57
+        },
+        "run_length": {
+          "false": 336,
+          "orientation_free": 0.5099467418546366,
+          "raw": 0.5099467418546366,
+          "true": 57
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 396,
+          "effective_packets": 9.268085106382978,
+          "false": 336,
+          "packets_with_cells": 10,
+          "precision": 0.15151515151515152,
+          "true": 60,
+          "working95": [
+            0.03431656436342226,
+            0.47294512955842505
+          ]
+        },
+        "already_same_class": {
+          "agree": 3,
+          "effective_packets": 1.8,
+          "false": 0,
+          "packets_with_cells": 2,
+          "precision": 1.0,
+          "true": 3,
+          "working95": [
+            0.31906640768114797,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 283,
+          "effective_packets": 8.751939678723637,
+          "false": 263,
+          "packets_with_cells": 10,
+          "precision": 0.0706713780918728,
+          "true": 20,
+          "working95": [
+            0.008799106448754423,
+            0.39446631051344244
+          ]
+        },
+        "distance1-4": {
+          "agree": 17,
+          "effective_packets": 4.188405797101449,
+          "false": 8,
+          "packets_with_cells": 6,
+          "precision": 0.5294117647058824,
+          "true": 9,
+          "working95": [
+            0.16982245881216584,
+            0.8608601022671566
+          ]
+        },
+        "distance16-31": {
+          "agree": 56,
+          "effective_packets": 8.71111111111111,
+          "false": 50,
+          "packets_with_cells": 9,
+          "precision": 0.10714285714285714,
+          "true": 6,
+          "working95": [
+            0.018251428622110072,
+            0.4364861684095348
+          ]
+        },
+        "distance32+": {
+          "agree": 284,
+          "effective_packets": 9.391709361900325,
+          "false": 245,
+          "packets_with_cells": 10,
+          "precision": 0.13732394366197184,
+          "true": 39,
+          "working95": [
+            0.029359629576234253,
+            0.4558508556759602
+          ]
+        },
+        "distance5-15": {
+          "agree": 36,
+          "effective_packets": 4.695652173913044,
+          "false": 33,
+          "packets_with_cells": 7,
+          "precision": 0.08333333333333333,
+          "true": 3,
+          "working95": [
+            0.007146235326195016,
+            0.5344968942134454
+          ]
+        },
+        "nonredundant": {
+          "agree": 393,
+          "effective_packets": 9.242355334809407,
+          "false": 336,
+          "packets_with_cells": 10,
+          "precision": 0.1450381679389313,
+          "true": 57,
+          "working95": [
+            0.031842160693809546,
+            0.46667052938084075
+          ]
+        },
+        "position0-31": {
+          "agree": 89,
+          "effective_packets": 7.168325791855204,
+          "false": 73,
+          "packets_with_cells": 10,
+          "precision": 0.1797752808988764,
+          "true": 16,
+          "working95": [
+            0.03865591321587297,
+            0.544355890574419
+          ]
+        },
+        "position32-63": {
+          "agree": 125,
+          "effective_packets": 9.350688210652304,
+          "false": 107,
+          "packets_with_cells": 10,
+          "precision": 0.144,
+          "true": 18,
+          "working95": [
+            0.03170179704640891,
+            0.4636275083225491
+          ]
+        },
+        "position64+": {
+          "agree": 179,
+          "effective_packets": 8.917617589757862,
+          "false": 156,
+          "packets_with_cells": 10,
+          "precision": 0.12849162011173185,
+          "true": 23,
+          "working95": [
+            0.025341792533918994,
+            0.4553463769451594
+          ]
+        },
+        "run1": {
+          "agree": 379,
+          "effective_packets": 9.335218041203614,
+          "false": 325,
+          "packets_with_cells": 10,
+          "precision": 0.1424802110817942,
+          "true": 54,
+          "working95": [
+            0.031109619210968997,
+            0.46230966721814915
+          ]
+        },
+        "run2": {
+          "agree": 14,
+          "effective_packets": 3.769230769230769,
+          "false": 11,
+          "packets_with_cells": 5,
+          "precision": 0.21428571428571427,
+          "true": 3,
+          "working95": [
+            0.033260295980048926,
+            0.683736944756528
+          ]
+        },
+        "run3-4": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 110,
+          "effective_packets": 9.166666666666666,
+          "false": 73,
+          "packets_with_cells": 10,
+          "precision": 0.33636363636363636,
+          "true": 37,
+          "working95": [
+            0.12342950248700768,
+            0.6459454160656372
+          ]
+        }
+      },
+      "cells_per_plant": 39.6,
+      "language": "en",
+      "law": "C0nd",
+      "nonredundant_per_plant": 39.3,
+      "precision": {
+        "agree": 393,
+        "effective_packets": 9.242355334809407,
+        "false": 336,
+        "packets_with_cells": 10,
+        "precision": 0.1450381679389313,
+        "true": 57,
+        "working95": [
+          0.031842160693809546,
+          0.46667052938084075
+        ]
+      },
+      "source": "T4"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 450,
+          "orientation_free": 0.5195238095238095,
+          "raw": 0.4804761904761905,
+          "true": 21
+        },
+        "body_position": {
+          "false": 450,
+          "orientation_free": 0.6805820105820106,
+          "raw": 0.6805820105820106,
+          "true": 21
+        },
+        "distance_from_fork": {
+          "false": 450,
+          "orientation_free": 0.668941798941799,
+          "raw": 0.668941798941799,
+          "true": 21
+        },
+        "run_length": {
+          "false": 450,
+          "orientation_free": 0.5177777777777778,
+          "raw": 0.4822222222222222,
+          "true": 21
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 473,
+          "effective_packets": 9.668913954794935,
+          "false": 450,
+          "packets_with_cells": 10,
+          "precision": 0.048625792811839326,
+          "true": 23,
+          "working95": [
+            0.0048474238567891015,
+            0.34908626202433574
+          ]
+        },
+        "already_same_class": {
+          "agree": 2,
+          "effective_packets": 2.0,
+          "false": 0,
+          "packets_with_cells": 2,
+          "precision": 1.0,
+          "true": 2,
+          "working95": [
+            0.34238022750665303,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 354,
+          "effective_packets": 9.385560215698023,
+          "false": 339,
+          "packets_with_cells": 10,
+          "precision": 0.0423728813559322,
+          "true": 15,
+          "working95": [
+            0.0036727180621187183,
+            0.3468858822463865
+          ]
+        },
+        "distance1-4": {
+          "agree": 3,
+          "effective_packets": 3.0,
+          "false": 3,
+          "packets_with_cells": 3,
+          "precision": 0.0,
+          "true": 0,
+          "working95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "distance16-31": {
+          "agree": 85,
+          "effective_packets": 9.180432020330368,
+          "false": 84,
+          "packets_with_cells": 10,
+          "precision": 0.011764705882352941,
+          "true": 1,
+          "working95": [
+            0.0003134781009689058,
+            0.31127483387409516
+          ]
+        },
+        "distance32+": {
+          "agree": 315,
+          "effective_packets": 9.507042253521126,
+          "false": 296,
+          "packets_with_cells": 10,
+          "precision": 0.06031746031746032,
+          "true": 19,
+          "working95": [
+            0.007067529433266856,
+            0.3666328643926927
+          ]
+        },
+        "distance5-15": {
+          "agree": 68,
+          "effective_packets": 7.0920245398773005,
+          "false": 67,
+          "packets_with_cells": 9,
+          "precision": 0.014705882352941176,
+          "true": 1,
+          "working95": [
+            0.00037908528959351706,
+            0.3700470309063403
+          ]
+        },
+        "nonredundant": {
+          "agree": 471,
+          "effective_packets": 9.64903657953112,
+          "false": 450,
+          "packets_with_cells": 10,
+          "precision": 0.044585987261146494,
+          "true": 21,
+          "working95": [
+            0.0041284207001285045,
+            0.34440455197708253
+          ]
+        },
+        "position0-31": {
+          "agree": 128,
+          "effective_packets": 8.865800865800866,
+          "false": 128,
+          "packets_with_cells": 10,
+          "precision": 0.0,
+          "true": 0,
+          "working95": [
+            0,
+            0.3023042666529234
+          ]
+        },
+        "position32-63": {
+          "agree": 149,
+          "effective_packets": 9.540610227761066,
+          "false": 142,
+          "packets_with_cells": 10,
+          "precision": 0.04697986577181208,
+          "true": 7,
+          "working95": [
+            0.004501652011497381,
+            0.3495461397986821
+          ]
+        },
+        "position64+": {
+          "agree": 194,
+          "effective_packets": 9.311232063334982,
+          "false": 180,
+          "packets_with_cells": 10,
+          "precision": 0.07216494845360824,
+          "true": 14,
+          "working95": [
+            0.00958452417680497,
+            0.38465784266622904
+          ]
+        },
+        "run1": {
+          "agree": 455,
+          "effective_packets": 9.708999671715988,
+          "false": 434,
+          "packets_with_cells": 10,
+          "precision": 0.046153846153846156,
+          "true": 21,
+          "working95": [
+            0.004421320980298432,
+            0.34521069904766133
+          ]
+        },
+        "run2": {
+          "agree": 16,
+          "effective_packets": 4.571428571428571,
+          "false": 16,
+          "packets_with_cells": 6,
+          "precision": 0.0,
+          "true": 0,
+          "working95": [
+            0,
+            0.45661597994180075
+          ]
+        },
+        "run3-4": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 117,
+          "effective_packets": 9.31858407079646,
+          "false": 111,
+          "packets_with_cells": 10,
+          "precision": 0.05128205128205128,
+          "true": 6,
+          "working95": [
+            0.005182151834819904,
+            0.35934637384235935
+          ]
+        }
+      },
+      "cells_per_plant": 47.3,
+      "language": "fi",
+      "law": "C0nd",
+      "nonredundant_per_plant": 47.1,
+      "precision": {
+        "agree": 471,
+        "effective_packets": 9.64903657953112,
+        "false": 450,
+        "packets_with_cells": 10,
+        "precision": 0.044585987261146494,
+        "true": 21,
+        "working95": [
+          0.0041284207001285045,
+          0.34440455197708253
+        ]
+      },
+      "source": "P"
+    },
+    {
+      "aucs": {
+        "anchored_endpoint": {
+          "false": 353,
+          "orientation_free": 0.6146219219873611,
+          "raw": 0.3853780780126389,
+          "true": 91
+        },
+        "body_position": {
+          "false": 353,
+          "orientation_free": 0.6004576160383526,
+          "raw": 0.39954238396164743,
+          "true": 91
+        },
+        "distance_from_fork": {
+          "false": 353,
+          "orientation_free": 0.616474177380693,
+          "raw": 0.38352582261930707,
+          "true": 91
+        },
+        "run_length": {
+          "false": 353,
+          "orientation_free": 0.5100862310494039,
+          "raw": 0.48991376895059613,
+          "true": 91
+        }
+      },
+      "bins": {
+        "all": {
+          "agree": 444,
+          "effective_packets": 9.58739422235191,
+          "false": 353,
+          "packets_with_cells": 10,
+          "precision": 0.20495495495495494,
+          "true": 91,
+          "working95": [
+            0.057544215100588075,
+            0.5211669151603484
+          ]
+        },
+        "already_same_class": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "anchored": {
+          "agree": 320,
+          "effective_packets": 9.365282604719225,
+          "false": 271,
+          "packets_with_cells": 10,
+          "precision": 0.153125,
+          "true": 49,
+          "working95": [
+            0.03516139543700503,
+            0.472880399451047
+          ]
+        },
+        "distance1-4": {
+          "agree": 12,
+          "effective_packets": 2.88,
+          "false": 4,
+          "packets_with_cells": 3,
+          "precision": 0.6666666666666666,
+          "true": 8,
+          "working95": [
+            0.20252549044393747,
+            0.9403006467994148
+          ]
+        },
+        "distance16-31": {
+          "agree": 60,
+          "effective_packets": 8.910891089108912,
+          "false": 46,
+          "packets_with_cells": 10,
+          "precision": 0.23333333333333334,
+          "true": 14,
+          "working95": [
+            0.06801977618669527,
+            0.5593057535283095
+          ]
+        },
+        "distance32+": {
+          "agree": 312,
+          "effective_packets": 9.617071724955542,
+          "false": 261,
+          "packets_with_cells": 10,
+          "precision": 0.16346153846153846,
+          "true": 51,
+          "working95": [
+            0.03984412157025807,
+            0.4791948237523802
+          ]
+        },
+        "distance5-15": {
+          "agree": 60,
+          "effective_packets": 5.187319884726225,
+          "false": 42,
+          "packets_with_cells": 9,
+          "precision": 0.3,
+          "true": 18,
+          "working95": [
+            0.07430551686666781,
+            0.6958817895688278
+          ]
+        },
+        "nonredundant": {
+          "agree": 444,
+          "effective_packets": 9.58739422235191,
+          "false": 353,
+          "packets_with_cells": 10,
+          "precision": 0.20495495495495494,
+          "true": 91,
+          "working95": [
+            0.057544215100588075,
+            0.5211669151603484
+          ]
+        },
+        "position0-31": {
+          "agree": 100,
+          "effective_packets": 6.887052341597796,
+          "false": 66,
+          "packets_with_cells": 10,
+          "precision": 0.34,
+          "true": 34,
+          "working95": [
+            0.10809956583980113,
+            0.6864798761747339
+          ]
+        },
+        "position32-63": {
+          "agree": 149,
+          "effective_packets": 9.540610227761066,
+          "false": 118,
+          "packets_with_cells": 10,
+          "precision": 0.2080536912751678,
+          "true": 31,
+          "working95": [
+            0.0587898692433825,
+            0.5249298188120665
+          ]
+        },
+        "position64+": {
+          "agree": 195,
+          "effective_packets": 9.580498866213151,
+          "false": 169,
+          "packets_with_cells": 10,
+          "precision": 0.13333333333333333,
+          "true": 26,
+          "working95": [
+            0.028309824539693912,
+            0.4482420069856228
+          ]
+        },
+        "run1": {
+          "agree": 432,
+          "effective_packets": 9.694753246753248,
+          "false": 342,
+          "packets_with_cells": 10,
+          "precision": 0.20833333333333334,
+          "true": 90,
+          "working95": [
+            0.059465697799159556,
+            0.5227458766727832
+          ]
+        },
+        "run2": {
+          "agree": 12,
+          "effective_packets": 2.5714285714285716,
+          "false": 11,
+          "packets_with_cells": 3,
+          "precision": 0.08333333333333333,
+          "true": 1,
+          "working95": [
+            0.004208571685586415,
+            0.6616428596853539
+          ]
+        },
+        "run3-4": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "run5+": {
+          "agree": 0,
+          "effective_packets": 0,
+          "false": 0,
+          "packets_with_cells": 0,
+          "precision": null,
+          "true": 0,
+          "working95": [
+            0,
+            1
+          ]
+        },
+        "unanchored": {
+          "agree": 124,
+          "effective_packets": 9.044705882352941,
+          "false": 82,
+          "packets_with_cells": 10,
+          "precision": 0.3387096774193548,
+          "true": 42,
+          "working95": [
+            0.12395401670014605,
+            0.6496289596113688
+          ]
+        }
+      },
+      "cells_per_plant": 44.4,
+      "language": "fi",
+      "law": "C0nd",
+      "nonredundant_per_plant": 44.4,
+      "precision": {
+        "agree": 444,
+        "effective_packets": 9.58739422235191,
+        "false": 353,
+        "packets_with_cells": 10,
+        "precision": 0.20495495495495494,
+        "true": 91,
+        "working95": [
+          0.057544215100588075,
+          0.5211669151603484
+        ]
+      },
+      "source": "T4"
+    }
+  ]
+}

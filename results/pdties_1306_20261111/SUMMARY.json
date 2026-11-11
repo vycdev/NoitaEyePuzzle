@@ -1,0 +1,106 @@
+{
+  "control_percentile": 0.0,
+  "eye_cells": 98,
+  "eye_decoder": false,
+  "eye_key_fit": false,
+  "feature_separation": true,
+  "free_classes_remaining": 651,
+  "free_classes_removed": 0,
+  "hard_count": 17,
+  "hard_with_W16_count": 17,
+  "law_precision": [
+    {
+      "cellwise_calibrated_sum_range": [
+        23.37506493100439,
+        43.11558692093364
+      ],
+      "law": "C0nd",
+      "nonredundant_precision_range": [
+        0.07865584508044995,
+        0.3220710813018813
+      ],
+      "note": "Sums of marginal predictions over98 Eye cells are source-model summaries, not a recovered count or posterior interval.",
+      "overall_planted_nonredundant_agree": 2104024,
+      "overall_planted_nonredundant_true": 356577,
+      "pooled_nonredundant_precision": 0.1694738272947457
+    },
+    {
+      "cellwise_calibrated_sum_range": [
+        55.60417125012025,
+        80.00462514743481
+      ],
+      "law": "L1249",
+      "nonredundant_precision_range": [
+        0.4992542202768446,
+        0.8360696129132961
+      ],
+      "note": "Sums of marginal predictions over98 Eye cells are source-model summaries, not a recovered count or posterior interval.",
+      "overall_planted_nonredundant_agree": 3989904,
+      "overall_planted_nonredundant_true": 2888423,
+      "pooled_nonredundant_precision": 0.7239329567829201
+    },
+    {
+      "cellwise_calibrated_sum_range": [
+        55.44582738692897,
+        85.2631279530643
+      ],
+      "law": "W4",
+      "nonredundant_precision_range": [
+        0.49627972047441393,
+        0.8979866613222489
+      ],
+      "note": "Sums of marginal predictions over98 Eye cells are source-model summaries, not a recovered count or posterior interval.",
+      "overall_planted_nonredundant_agree": 6220272,
+      "overall_planted_nonredundant_true": 4888181,
+      "pooled_nonredundant_precision": 0.7858468247047717
+    },
+    {
+      "cellwise_calibrated_sum_range": [
+        42.14622633227033,
+        84.29458617629015
+      ],
+      "law": "W8",
+      "nonredundant_precision_range": [
+        0.32852792055361146,
+        0.8978515416684056
+      ],
+      "note": "Sums of marginal predictions over98 Eye cells are source-model summaries, not a recovered count or posterior interval.",
+      "overall_planted_nonredundant_agree": 6388152,
+      "overall_planted_nonredundant_true": 4736904,
+      "pooled_nonredundant_precision": 0.7415139777513121
+    },
+    {
+      "cellwise_calibrated_sum_range": [
+        32.68714275833498,
+        76.48770122233059
+      ],
+      "law": "W16",
+      "nonredundant_precision_range": [
+        0.20291676128478792,
+        0.8150180167834197
+      ],
+      "note": "Sums of marginal predictions over98 Eye cells are source-model summaries, not a recovered count or posterior interval.",
+      "overall_planted_nonredundant_agree": 4224716,
+      "overall_planted_nonredundant_true": 2520126,
+      "pooled_nonredundant_precision": 0.5965196240410007
+    }
+  ],
+  "load": "SOFT_TIES.json for optional preferences; HARD_TIES.json contains only whatever the frozen threshold selects. Validate synthetic solver benefit before use; no Eye-run permission.",
+  "main_arms": 54,
+  "main_plants": 221184,
+  "novel_hard_count": 0,
+  "pilot": "PASS",
+  "plants_per_arm": 4096,
+  "readable_eye_text": false,
+  "redundant_exact_ties": 17,
+  "robust_nonredundant_range": [
+    0.30818715343455316,
+    0.32852792055361146
+  ],
+  "robust_nonredundant_with_W16_range": [
+    0.19251238759405395,
+    0.20291676128478792
+  ],
+  "stage0": "PASS",
+  "used_interval_max_width": 0.07528267796030103
+}
