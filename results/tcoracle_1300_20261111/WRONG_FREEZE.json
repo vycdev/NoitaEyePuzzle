@@ -1,0 +1,32 @@
+{
+  "cap": 60,
+  "code": {
+    "bytes": 3806,
+    "path": "scripts/to1300_wrong.py",
+    "sha256": "bf1451edacd50008c5377966f906b6869ea99ca1c2ce4b88b5b834b719ddd4c7"
+  },
+  "driver": {
+    "bytes": 11625,
+    "path": "scripts/to1300_run.py",
+    "sha256": "ec887722773ca42b1536b4a66937ff7968b717034945cf0dde62a26f5f605fd0"
+  },
+  "fraction": 0.5,
+  "groups": "two dev plants per language; k=1,2,5,20 random transpositions, three independent draws per k; sample pairs with replacement across transpositions",
+  "known": 511,
+  "matched_controls": "Four true-name60s calls, same native binary/LM/width and supplied511 positions; observer disabled in both timing arms. Pilot1200s also preserved separately.",
+  "native": {
+    "bytes": 167528,
+    "path": "generated/to1300/beam",
+    "sha256": "a1807467e48c963555de09c79e0c40beecc28b4d56e042c03d6295fb760db78a"
+  },
+  "pruning_rule": "No-survivor result is exact only before any beam pruning. A capped or previously pruned call is UNKNOWN for inconsistency. LM gaps compare identical covered positions, not full truth against prefixes.",
+  "seed": "1300003000000 + language_index*100000 + case*10000 + k*100 + draw",
+  "source": {
+    "bytes": 22527,
+    "path": "scripts/to1300_beam.cpp",
+    "sha256": "f4236dd05ebb9c740ae37239ee972d50f16603427d6c58678fc81ef06cb786a9"
+  },
+  "synthetic_only": true,
+  "utc": "2026-11-11T04:42:45.473188+00:00",
+  "width": 2048
+}

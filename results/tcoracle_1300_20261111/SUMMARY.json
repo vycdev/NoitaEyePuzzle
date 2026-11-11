@@ -1,0 +1,143 @@
+{
+  "answer": "True card names do not make this finite-width lazy search tractable at83 cards: both half-known pilots fail before reading the missing text.",
+  "lowest_passing": {
+    "en": null,
+    "fi": null
+  },
+  "next": "Build a names-clamped lazy backtracker with endpoint propagation, then repeat the same 83-card half-known controls.",
+  "owner_gate_credit": 0,
+  "pilot": [
+    {
+      "branches": 1842792430,
+      "certificate": false,
+      "correct": 0,
+      "covered": 0,
+      "events": 28,
+      "known": 511,
+      "language": "en",
+      "physical_prefix_characters": 0,
+      "rejected": 1797238177,
+      "seconds": 780.127798625,
+      "selected_LM": null,
+      "status": "BEAM_EXHAUSTED",
+      "success": false,
+      "survival": {
+        "events": 28,
+        "first_loss": {
+          "beam": 2048,
+          "event": 4,
+          "generated": 6562,
+          "group": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "position": 2,
+          "pruned_total": 4514,
+          "seconds": 10.701608,
+          "true_candidate_before_pruning": true,
+          "true_partial_aux": 0,
+          "true_partial_lm": -102.93021074121947,
+          "true_rank": -1,
+          "true_rank_before_pruning": -1,
+          "true_survives": false
+        },
+        "last": {
+          "beam": 0,
+          "event": 28,
+          "generated": 0,
+          "group": [
+            4
+          ],
+          "position": 9,
+          "pruned_total": 22529422,
+          "seconds": 780.127311375,
+          "true_candidate_before_pruning": false,
+          "true_rank": -1,
+          "true_rank_before_pruning": -1,
+          "true_survives": false
+        }
+      },
+      "tag": "pilot0_en",
+      "total_events": 918,
+      "true_LM": -2460.97340218581,
+      "true_matched_prefix_LM": null,
+      "width": 2048
+    },
+    {
+      "branches": 143529844,
+      "certificate": false,
+      "correct": 0,
+      "covered": 0,
+      "events": 40,
+      "known": 511,
+      "language": "fi",
+      "physical_prefix_characters": 0,
+      "rejected": 140063211,
+      "seconds": 155.086026083,
+      "selected_LM": null,
+      "status": "BEAM_EXHAUSTED",
+      "success": false,
+      "survival": {
+        "events": 40,
+        "first_loss": {
+          "beam": 2048,
+          "event": 4,
+          "generated": 6642,
+          "group": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "position": 2,
+          "pruned_total": 4594,
+          "seconds": 10.778714875,
+          "true_candidate_before_pruning": true,
+          "true_partial_aux": 0,
+          "true_partial_lm": -75.23729133608762,
+          "true_rank": -1,
+          "true_rank_before_pruning": -1,
+          "true_survives": false
+        },
+        "last": {
+          "beam": 0,
+          "event": 40,
+          "generated": 0,
+          "group": [
+            0,
+            1,
+            2
+          ],
+          "position": 12,
+          "pruned_total": 1669449,
+          "seconds": 155.08538775,
+          "true_candidate_before_pruning": false,
+          "true_rank": -1,
+          "true_rank_before_pruning": -1,
+          "true_survives": false
+        }
+      },
+      "tag": "pilot0_fi",
+      "total_events": 918,
+      "true_LM": -2166.1819432057573,
+      "true_matched_prefix_LM": null,
+      "width": 2048
+    }
+  ],
+  "readable_complete_recovery_outputs": 0,
+  "stage2": "NOT_RUN: no Stage1 pass",
+  "stage4": "NOT_RUN: no common passing rung",
+  "wrong_names": {
+    "all_deaths": 12,
+    "calls": 48,
+    "capped": 36,
+    "exact_deaths": 8,
+    "uncertified_beam_deaths": 4
+  }
+}

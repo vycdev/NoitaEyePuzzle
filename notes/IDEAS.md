@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1300 -->
+## Daily summary — November 11, 2026, step1300
+
+We supplied every correct card name and tested whether the search could read eighty-three-card practice messages with half their letters given.
+Both English and Finnish searches stopped before recovering the missing text, and neither returned a complete readable answer.
+The exact move checks passed, but keeping only two thousand forty-eight possibilities removed the true move explanation at the third character.
+Forty-eight wrong-name tests produced 8 certain rejections, while the remaining cases need the limits recorded in the report.
+The next task is to keep ambiguous moves open until later supplied letters can reject them, using the known card names to shorten each check.
+<!-- END_DAILY_STEP1300 -->
+
 <!-- BEGIN_DAILY_STEP1297 -->
 ## Daily summary — November 11, 2026, step1297
 
@@ -28822,3 +28832,19 @@ At 75% known, the unchanged 1283 decoder passes Finnish at 43 cards but fails En
 |Largest 75%-known deck, names unknown|43 FI only; EN 29 and bilingual 29 (1283 EN prior + FI replay)|43 EN/FI PASS; 59 EN FAIL / FI PASS|1,200 s inclusive/call; 2 workers|
 
 NEXT: Run supplied-name and supplied-move controls on fresh 59-card whole-text plants to isolate the joint-search bottleneck.
+
+
+<!-- BEGIN_TCORACLE1300 -->
+### TCORACLE83 — step1300
+
+|Tier|Hypothesis|Test /control|Result /scope|
+|---|---|---|---|
+|1|Supplying true reset names makes missing-text lazy move search tractable at83cards.|PinnedL1249/3j/1283LM,511supplied; EN/FI1200s; exact toy sets,3full-key roundtrips,2true-key exactness audits.|UNCLEAR for family; solver fails0/2. EN0/1027, FI0/1027, no all-nine certificates; truth width-pruned at third character. Lower ladder/fresh stopped by prerequisite. [Report](TCORACLE_20261111.md).|
+|1|Wrong reset names are cheap to reject exactly.|2plants/language, k1/2/5/20,3draws each,60s each;4matched true-name controls.|8/48 certified deaths; 4 other beam deaths; 36 caps. No readable recovery, Eye fit or owner-gate credit. [Individual calls](../results/tcoracle_1300_20261111/STAGE3.json).|
+
+|Date|Step|Solver /version|Known letters needed|Budget|
+|---|---|---|---|---|
+|2026-11-11|1300|Compact lazy exact domains /narrowL1249, **names supplied, p83**|No passing rung; EN/FI511 fail; lower untested|1200s/call,width2048; wrong names60s;≤2workers|
+
+NEXT: Build a names-clamped lazy backtracker with endpoint propagation, then repeat the same 83-card half-known controls.
+<!-- END_TCORACLE1300 -->

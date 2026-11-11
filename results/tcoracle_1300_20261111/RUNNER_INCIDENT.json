@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-11T04:48:36.480809+00:00",
+  "english": "deadline kill after valid output saved at58.434s; explicitly reaped",
+  "finnish": {
+    "utc": "2026-11-11T04:48:36.480809+00:00",
+    "event": "reap",
+    "tag": "wrong_fi_0_k1_d1",
+    "pid": 86421,
+    "returncode": null,
+    "reaped": true,
+    "reaped_by": "OS adopter after controller exception",
+    "verified_absent": true,
+    "lifecycle_exception": "absent; OS has already reaped the child after controller exit"
+  },
+  "root_cause": "asserting first child returncode before reaping the second; cleanup can overrun the two-second grace",
+  "native_unchanged": true,
+  "outputs_exist": true
+}

@@ -1,0 +1,34 @@
+--- frozen/scripts/to1300_run.py
++++ scripts/to1300_run.py
+@@ -119 +119 @@
+- assert len(specs)<=2;clock('batch_before',True);jobs=[]
++ assert len(specs)<=2;clock('batch_before',True);jobs=[];done={}
+@@ -120,0 +121,3 @@
++  seal=R/('SEAL_'+tag+'.json')
++  if seal.exists():
++   ss=read(seal);assert pin(ROOT/ss['output']['path'])==ss['output'];done[tag]=read(R/('GRADE_'+tag+'.json'));continue
+@@ -122,6 +125,13 @@
+-  jobs.append(launch([G/'beam',ip,G/f'lm_{p["language"]}.bin',op,cap-2,width,64,'-',obs,mode],tag,cap))
+- rows=[]
+- for spec,j in zip(specs,jobs):
+-  c=reap(j);tag=spec[0];op=G/'outputs'/(tag+'.json');assert c['returncode']==0 and op.exists(),(tag,c)
+-  dump('SEAL_'+tag,dict(utc=utc(),output=pin(op),child=c));row=grade(tag);rows.append(row);print(json.dumps(row),flush=True)
+- clock('batch_after');return rows
++  jobs.append((tag,launch([G/'beam',ip,G/f'lm_{p["language"]}.bin',op,cap-2,width,64,'-',obs,mode],tag,cap)))
++ reaped={}
++ try:
++  for tag,j in jobs:reaped[tag]=reap(j)
++ finally:
++  for tag,j in jobs:
++   if tag not in reaped:reaped[tag]=reap(j)
++ for tag,j in jobs:
++  c=reaped[tag];op=G/'outputs'/(tag+'.json');assert op.exists(),(tag,c)
++  # A deadline-killed cleanup is acceptable only after a complete saved result.
++  assert c['returncode']==0 or c['capped'],(tag,c)
++  dump('SEAL_'+tag,dict(utc=utc(),output=pin(op),child=c));done[tag]=grade(tag);print(json.dumps(done[tag]),flush=True)
++ clock('batch_after');return[done[s[0]]for s in specs]
+--- frozen/scripts/to1300_wrong.py
++++ scripts/to1300_wrong.py
+@@ -23 +23 @@
+- dump('WRONG_FREEZE',dict(utc=utc(),source=pin(ROOT/'scripts/to1300_beam.cpp'),driver=pin(ROOT/'scripts/to1300_run.py'),code=pin(ROOT/'scripts/to1300_wrong.py'),native=pin(G/'beam'),fraction=.5,known=511,width=2048,cap=CAP,groups='two dev plants per language; k=1,2,5,20 random transpositions, three independent draws per k; sample pairs with replacement across transpositions',seed='1300003000000 + language_index*100000 + case*10000 + k*100 + draw',pruning_rule='No-survivor result is exact only before any beam pruning. A capped or previously pruned call is UNKNOWN for inconsistency. LM gaps compare identical covered positions, not full truth against prefixes.',matched_controls='Four true-name60s calls, same native binary/LM/width and supplied511 positions; observer disabled in both timing arms. Pilot1200s also preserved separately.',synthetic_only=True))
++ if not (R/'WRONG_FREEZE.json').exists():dump('WRONG_FREEZE',dict(utc=utc(),source=pin(ROOT/'scripts/to1300_beam.cpp'),driver=pin(ROOT/'scripts/to1300_run.py'),code=pin(ROOT/'scripts/to1300_wrong.py'),native=pin(G/'beam'),fraction=.5,known=511,width=2048,cap=CAP,groups='two dev plants per language; k=1,2,5,20 random transpositions, three independent draws per k; sample pairs with replacement across transpositions',seed='1300003000000 + language_index*100000 + case*10000 + k*100 + draw',pruning_rule='No-survivor result is exact only before any beam pruning. A capped or previously pruned call is UNKNOWN for inconsistency. LM gaps compare identical covered positions, not full truth against prefixes.',matched_controls='Four true-name60s calls, same native binary/LM/width and supplied511 positions; observer disabled in both timing arms. Pilot1200s also preserved separately.',synthetic_only=True))
