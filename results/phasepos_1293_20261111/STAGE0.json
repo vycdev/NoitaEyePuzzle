@@ -1,0 +1,65 @@
+{
+  "advance_control": {
+    "analytic_occurrence_times": 4482,
+    "characters": 4482,
+    "exact_starting_positions": 83,
+    "formula": "(p-t) mod83 in {0,3,...,78}",
+    "messages": 27,
+    "wrap_correction": "When p<t within the first turn, t mod3=(p+2) mod3, rather than p mod3. The exact modulo83 support is used; a single mod3 class is not universally exact."
+  },
+  "eye_read": false,
+  "geometry": {
+    "bytes": 252692,
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "opening_tree_nodes": 918,
+  "passed": true,
+  "pins": [
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    }
+  ],
+  "roundtrips": [
+    {
+      "characters": 1027,
+      "pinned1283_equal": true,
+      "roundtrip": true,
+      "seed": 1293000100000
+    },
+    {
+      "characters": 1027,
+      "pinned1283_equal": true,
+      "roundtrip": true,
+      "seed": 1293000100001
+    },
+    {
+      "characters": 1027,
+      "pinned1283_equal": true,
+      "roundtrip": true,
+      "seed": 1293000100002
+    }
+  ]
+}
