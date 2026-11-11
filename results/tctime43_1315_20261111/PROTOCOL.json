@@ -1,0 +1,105 @@
+{
+  "LM": {
+    "exact1292": true,
+    "tables": [
+      {
+        "bytes": 4416014,
+        "path": "generated/tt1315/lm_en.npz",
+        "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+      },
+      {
+        "bytes": 4415040,
+        "path": "generated/tt1315/lm_en.bin",
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      {
+        "bytes": 4416014,
+        "path": "generated/tt1315/lm_fi.npz",
+        "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+      },
+      {
+        "bytes": 4415040,
+        "path": "generated/tt1315/lm_fi.bin",
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      }
+    ]
+  },
+  "binary": {
+    "bytes": 96504,
+    "path": "generated/tt1315/search",
+    "sha256": "fc6036a5eae707ef8e7c72eabf78fd767cf4caa9e789321a1c78571e6226578c"
+  },
+  "frozen_utc": "2026-11-11T10:56:26.458940+00:00",
+  "gap": "true penalized objective minus selected penalized objective; LM gap separately diagnostic",
+  "known_fraction": 0.75,
+  "known_letters": 766,
+  "longjob_rule": "Only after qualifying pilot:4 fresh43 plants2EN2FI at766 known plus matched shuffle/C0nd nulls;>=3/4owner98%+equivalence and both nulls no legal readable decode; practice only, zero83card/Eye credit.",
+  "n": 43,
+  "names": "unknown",
+  "pilot": [
+    {
+      "input": "p43_en_75",
+      "seed": 1315001,
+      "segments": 2,
+      "tag": "en_seed1"
+    },
+    {
+      "input": "p43_en_75",
+      "seed": 1315002,
+      "segments": 2,
+      "tag": "en_seed2"
+    },
+    {
+      "input": "p43_en_75",
+      "seed": 1315003,
+      "segments": 2,
+      "tag": "en_seed3"
+    },
+    {
+      "input": "p43_fi_75",
+      "seed": 1315004,
+      "segments": 1,
+      "tag": "fi_control"
+    }
+  ],
+  "readers": "supplied standard bank",
+  "rule": "FI must certify >=1007 correct, else IMPLEMENTATION_FAULT. At least1EN certificate>=1007 and FI success =>SEED_EFFECT, request fresh job. NoEN certificate and all3 gaps reduce<40% from1200to2400 =>PLATEAU, no job. Otherwise fit each seed gap against log2(t) at all150s snapshots300..2400; extrapolation permits a job only if all3 cross zero by14worker-hours (largest crossing governs).",
+  "segment_rule": "1298 schedule: first two segments are independent fresh initializations, segment2 seed=base+100000; retain certificate first then original objective, certificate ties use LM. Every segment includes original<=120s/480iteration proposal and3s release reserve.",
+  "segment_seconds": 1200,
+  "selection_sealing": "dev outputs sealed before per-segment grades; fresh cohort answers sealed before solver access, all6 final outputs sealed before any answer reveal",
+  "solver_pins": [
+    {
+      "bytes": 2353,
+      "path": "scripts/tt1315_common.py",
+      "sha256": "ecd5cae9fdaa0e66126f00459f4c88751ee2d57aa2f91d92595063c7a9a3b8c6"
+    },
+    {
+      "bytes": 12233,
+      "path": "scripts/tt1315_run.py",
+      "sha256": "553ce83cb1e435ddd04b903ceb07a8d851147b43f621244ce42db01aff726d32"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1315_child.py",
+      "sha256": "5c55bf9ae3f75fa02ca41051bebc5f2bcd7addb20456c6fa0a25b8b216d45670"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1315_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    }
+  ],
+  "success": ">=1007/1027 and legal key, independent exact all9 re-encryption; residual differences certified by alternative plaintext/key same ciphertext",
+  "total_letters": 1027,
+  "workers": 1
+}
