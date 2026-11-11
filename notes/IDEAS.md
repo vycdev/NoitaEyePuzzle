@@ -29252,3 +29252,30 @@ Tracked row:2026-11-11|1322|move-only SA+forced-name beam128|29 cards,L1249,name
 
 NEXT: Close the moves-first line and test an exact multi-card transition likelihood on tiny synthetic decks, measuring the joint information lost by marginal warm starts.
 <!-- END_MOVESFIRST_1322 -->
+
+
+<!-- FOLDED1322 notes/pending/step1319_IDEAS_ROWS.md ce50c6e7a8fa8de45cc7f35f79936669f06bca19f63e2df2b9be233a5bd714db -->
+# Step 1319 — IDPRIOR, lane3
+
+The identity-count power pilot passes EN 10/10, FI 10/10, but the Eye return count 138 lies outside every matched central 90% interval and supplies no count bound. The 43-card pilot yields no certified English output in three calls while Finnish is exact; no readable Eye text or fresh owner-gate credit is produced.
+
+|Tier1 idea|Hypothesis / expected observation|Test and numerical result|Status|
+|---|---|---|---|
+|IDPRIOR phase returns|More identity rows reduce forbidden-phase same-glyph returns|80 matched 1279/T packets;1-vs9 strict ordering EN 10/10, FI 10/10; Eye 138 outside all central 90% count intervals; empty supported grid|UNCLEAR: powered prior sensitivity, no Eye count fact|
+|IDPRIOR43 start prior|Reducing identity-heavy starts rescues EN 75% known|Four 1,200 s dev calls; EN arm(a) certificates 0/2; ceiling False; FI True; IDENTITY_COUNT_NOT_THE_CAUSE_UNDER_TESTED_STARTS|NOTHING for this rescue; solver/model exclusion UNKNOWN|
+
+[Report](IDPRIOR_20261111.md); [power](../results/idprior_1319_20261111/POWER.json); [decode](../results/idprior_1319_20261111/DECODE.json); [audit](../results/idprior_1319_20261111/AUDIT.json). No 83-card/Eye recovery authorization or tracked-number promotion follows.
+
+
+<!-- FOLDED1322 notes/pending/step1323_IDEAS_ROWS.md 40b0ea3e19ef322b6dd37ff4f150b1c67f30c7a0e282d6c7261e41f95a1cc8fe -->
+# Step1323 — READERSTEP, lane 3
+
+The all-spacing same-glyph return screen is unpowered: correct-spacing L1249 detections are EN 3/10 and FI 5/10 against the required 8/10 each. The mandatory stop leaves the Eye spacing question unanswered; no raw Eye scan, key fit or readable text occurred.
+
+|Date / Tier / ID|Hypothesis and expected observation|Test|Result and numerical receipt|
+|---|---|---|---|
+|2026-11-11 / Tier1 / READERSTEP1323-correctness|Evenly spaced 27-reader banks under nonzero constant advance forbid 30 residues without perturbation; the counter must preserve relabelling/reset-prefix dedup.|Eight pure-rotation controls at s3/s2, four independent counters, exact legacy sampler replay, all 41 banks/all 82 advances.|PASS: 0 planted-forbidden returns in 8/8;12,324 physical characters; published 138 replayed from committed receipt only. [Report](READERSTEP_20261111.md).|
+|2026-11-11 / Tier1 / READERSTEP1323-power|A max41 within-packet contrast must recover random planted spacing before an Eye scan.|10/arm/language;500 C0nd + 500 generic calibrations/language; unchanged 1279 repaired-S3/T source; one worker.|UNCLEAR / UNPOWERED: L1249 correct s+detected EN 3/10, FI 5/10; any-spacing L1249 EN 4/10, FI 5/10; W4 EN 6/10, FI 8/10; W8 EN 0/10, FI 3/10; C0nd EN 0/10, FI 0/10; GENERIC EN 0/10, FI 0/10. [Pilot](../results/readerstep_1323_20261111/STAGE1.json).|
+|2026-11-11 / Tier1 / READERSTEP1323-Eye|A powered depleted spacing could supply a conditional reader layout.|Only after frozen pilot pass; no key fitting or decoding.|NOT RUN: mandatory unpowered stop; top s/p/C0nd placement N/A; no width/reader-family exclusion or recovery credit.|
+
+NEXT: Validate a predeclared short-gap reader-spacing scan on fresh matched plants, diagnosing spacing-dependent no-double conditioning before any Eye measurement.
