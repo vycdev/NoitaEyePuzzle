@@ -1,0 +1,86 @@
+{
+  "dependencies": "Python3.12, scipy, python-sat, Apple clang++; one worker, all numerical thread limits1; no installation.",
+  "files": [
+    {
+      "bytes": 3298128,
+      "path": "generated/tt1311/attributed_wrong_pairs.jsonl",
+      "sha256": "5e680f825eecfbd69e14f50eef73c6da2e2a76bc896d3a3eaf97e13ba8788b69"
+    },
+    {
+      "bytes": 873,
+      "path": "generated/tt1311/attribution.log",
+      "sha256": "4c88de9db21e8356d1065fa9455ac3c75d7c4266b65b95b6bbe47dd52151f334"
+    },
+    {
+      "bytes": 1698,
+      "path": "generated/tt1311/controls.log",
+      "sha256": "8689ea98a00dab13f8c027372613dc5aaa8f2a89714549d2a2c05e48cb9c99d1"
+    },
+    {
+      "bytes": 33552,
+      "path": "generated/tt1311/detect.dylib",
+      "sha256": "2b221a6807385e0cb28cab876e8aa8a9dc1b073146794a2a4a12df6be96bf41a"
+    },
+    {
+      "bytes": 513508,
+      "path": "generated/tt1311/dev.jsonl",
+      "sha256": "6f9e328dff3f2658fa3bf318838bb0ae4eb7c6ac59efba4581c37012cdf54644"
+    },
+    {
+      "bytes": 11720,
+      "path": "generated/tt1311/dev_seals.jsonl",
+      "sha256": "541d80f83bd6b26a63a9ddb5ea9978f61ae1978f474c52c7937e1d583da27402"
+    },
+    {
+      "bytes": 125040,
+      "path": "generated/tt1311/oracle.dylib",
+      "sha256": "e436845766dedd61f9da9a116123090b688d2f4e996155deed78fd42f97a5f2c"
+    },
+    {
+      "bytes": 3946953,
+      "path": "generated/tt1311/pair_features.csv",
+      "sha256": "f148b4cad952bc6e8b98866d1aad3994d9aa2e017d2cc112d1e1e556ee1e6100"
+    },
+    {
+      "bytes": 1441,
+      "path": "generated/tt1311/stage0.log",
+      "sha256": "1d6c8344cea0064fa2c2b36bd4459fea6e58c7a7ed6ef6a5f394328dbfa48709"
+    },
+    {
+      "bytes": 17560,
+      "path": "generated/tt1311/stage1.log",
+      "sha256": "148394d0248ef00aa636ab4ce19523312ee71c02a4c5090207983e7e21bf5d0f"
+    },
+    {
+      "bytes": 304,
+      "path": "generated/tt1311/stage2.log",
+      "sha256": "59ccf7295372642325c8e69efdc2fb28b9ee56f7283175aff6abc47e1e894a51"
+    },
+    {
+      "bytes": 137,
+      "path": "generated/tt1311/stage4.log",
+      "sha256": "8a25a3c70c35d17e2c9917e4873f1e2be82ec2872da0f77e299d6c0aec186e5f"
+    },
+    {
+      "bytes": 162865,
+      "path": "generated/tt1311/trim_dev.jsonl",
+      "sha256": "99218a3745186e2f81baf415a3d4a6820699567b550700482401d12bb1362609"
+    },
+    {
+      "bytes": 6460,
+      "path": "generated/tt1311/trim_dev_seals.jsonl",
+      "sha256": "f3d1c4913f2a0c1799478617bd771124c6843498450ebb9c558d5cd19e4934e7"
+    },
+    {
+      "bytes": 3298194,
+      "path": "generated/tt1311/wrong_pairs.jsonl",
+      "sha256": "7df5020a71778c1ca090ae156e636e0facc59486d4265e095104687c3a109657"
+    }
+  ],
+  "regenerate": [
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tt1311_run.py stage0",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tt1311_run.py stage1",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tt1311_run.py stage2",
+    "Run stage3 only if STAGE2.passed; then run stage4. Existing cohorts must be preserved; use a fresh task-local generated directory for regeneration."
+  ]
+}

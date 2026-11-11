@@ -1,0 +1,33 @@
+{
+  "attributed_share": {
+    "a_selected": 1.0,
+    "b_intersection": 1.0
+  },
+  "features": "All tied pairs in pair_features.csv; direct-window features when direct, otherwise extrema over the witness path. Support is number of distinct detected maximal windows each establishing the pair alone with fixed background. Distances use blind selected punctures; -1 means none.",
+  "features_receipt": {
+    "bytes": 3946953,
+    "path": "generated/tt1311/pair_features.csv",
+    "sha256": "f148b4cad952bc6e8b98866d1aad3994d9aa2e017d2cc112d1e1e556ee1e6100"
+  },
+  "pair_weighted": {
+    "a_selected": {
+      "i_spurious_or_alignment": 1313,
+      "ii_overextension": 2709,
+      "iii_unpunctured_edit": 138
+    },
+    "b_intersection": {
+      "i_spurious_or_alignment": 662,
+      "ii_overextension": 1376,
+      "iii_unpunctured_edit": 73
+    }
+  },
+  "parent": "Same body pair and offset with at least24 nominal overlapping cells; otherwise spurious/alignment. Exterior of every nominal same-alignment interval is overextension; interior edited endpoints are unpunctured edits.",
+  "path": "Lexicographically ordered shortest path in the selected repaired window/background graph, from the earlier flat endpoint; first link whose planted letters differ. Intersection pairs use the same selected-branch witness because every core pair belongs to that branch.",
+  "per_pair_receipt": {
+    "bytes": 3298194,
+    "path": "generated/tt1311/wrong_pairs.jsonl",
+    "sha256": "7df5020a71778c1ca090ae156e636e0facc59486d4265e095104687c3a109657"
+  },
+  "post_divergence": "Overextension records distinguish an already anchored copy-map arrow, a new bijective arrow, and a different segment/map; equal-glyph status separately retained.",
+  "success": true
+}
