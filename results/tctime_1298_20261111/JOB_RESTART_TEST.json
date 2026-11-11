@@ -1,0 +1,92 @@
+{
+  "all_children_reaped": true,
+  "case_worker_seconds": 50400,
+  "children": [
+    {
+      "cap": 1200,
+      "event": "launch",
+      "pid": 90078,
+      "seed": 1298001,
+      "segment": 1,
+      "tag": "finished_dev50",
+      "utc": "2026-11-11T05:26:40.260492+00:00"
+    },
+    {
+      "early_certificate": true,
+      "event": "reap",
+      "pid": 90078,
+      "returncode": 1,
+      "seconds": 93.12899904209189,
+      "segment": 1,
+      "tag": "finished_dev50",
+      "utc": "2026-11-11T05:28:13.381218+00:00"
+    },
+    {
+      "cap": 1200,
+      "event": "launch",
+      "pid": 91601,
+      "seed": 1498001,
+      "segment": 3,
+      "tag": "interrupted_dev0",
+      "utc": "2026-11-11T05:28:18.576404+00:00"
+    },
+    {
+      "early_certificate": false,
+      "event": "reap",
+      "pid": 91601,
+      "returncode": 1,
+      "seconds": 82.47815616696607,
+      "segment": 3,
+      "tag": "interrupted_dev0",
+      "utc": "2026-11-11T05:29:41.045486+00:00"
+    },
+    {
+      "cap": 1200,
+      "event": "launch",
+      "pid": 91798,
+      "seed": 1498001,
+      "segment": 3,
+      "tag": "interrupted_dev0",
+      "utc": "2026-11-11T05:29:41.363358+00:00"
+    },
+    {
+      "early_certificate": false,
+      "event": "reap",
+      "pid": 91798,
+      "returncode": 1,
+      "seconds": 15.504169708001427,
+      "segment": 3,
+      "tag": "interrupted_dev0",
+      "utc": "2026-11-11T05:29:56.859743+00:00"
+    }
+  ],
+  "finished_case_launches": 1,
+  "finished_state_before": {
+    "best": {
+      "path": "state/finished_dev50_best_after_1.json",
+      "sha256": "a4a689a3fa3665122cfa8dd339104969b3d4679395472bda2e023d4510c225ee"
+    },
+    "charged_seconds": 93.13025154208299,
+    "completed_segments": 1,
+    "last_segment_reason": "early_certificate",
+    "plan_sha256": "788623135d6cc5944e0c5055b1b193d11ce3da4ecc42b00ab854c509e4f14aa2",
+    "status": "CERTIFIED",
+    "tag": "finished_dev50"
+  },
+  "finished_state_hash_unchanged": true,
+  "first_run_seconds": 180,
+  "formal_blinding": false,
+  "limit": "Separate dev-only fixture. Fresh job cases and answers were not used by the test.",
+  "odd_segment_warm_start_verified_twice": true,
+  "restart_seconds": 15,
+  "resumed_only_unfinished_segment": true,
+  "segment_seconds": 1200,
+  "status": "PASS",
+  "test_plan": {
+    "bytes": 2089,
+    "path": "generated/tt1298/job_restart_test/JOB_PLAN.json",
+    "sha256": "788623135d6cc5944e0c5055b1b193d11ce3da4ecc42b00ab854c509e4f14aa2"
+  },
+  "two_previously_sealed_dev_segments_skipped": true,
+  "workers": 1
+}
