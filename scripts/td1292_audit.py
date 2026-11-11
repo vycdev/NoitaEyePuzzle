@@ -36,8 +36,27 @@ def readability():
  ns=dict(globals());ns['model']=lambda:model;defs(ROOT/'scripts/m74g_1014_v3.py',{'features','independent_features'},ns)
  return ns['features'],ns['independent_features'],old
 
+def deck_structure():
+ rows=[]
+ for n in (29,43,59,83):
+  bank=readers(n);total=1+2*math.comb(n,3)+3*math.comb(n,4);offdiag=math.comb(n-1,2)
+  forced=[j for j in range(1,27) if (bank[j]-1)%n in bank]
+  small=(n-27)*offdiag;large=total-27*offdiag
+  logkeys=math.lgamma(n+1)/math.log(2)+len(forced)*math.log2(small)+(26-len(forced))*math.log2(large)
+  rows.append(dict(p=n,readers=bank,unknown_move_rows=26,identity_forbidden_rows=len(forced),identity_forbidden_letters=forced,all_endpoint_actions_before_no_double=total,legal_actions_per_forced_row=small,legal_actions_per_unforced_row=large,nominal_log2_keys=logkeys))
+ # Complete independent7! endpoint enumeration checks both formula branches.
+ n=7;a=4;bank=readers(n,a);counts=[0]*a
+ for p in itertools.permutations(range(n)):
+  if defect(p) not in (0,2):continue
+  for j in range(a):
+   if all((p[r]+1)%n!=bank[j] for r in bank):counts[j]+=1
+ total=1+2*math.comb(n,3)+3*math.comb(n,4);b=math.comb(n-1,2)
+ expected=[(n-a)*b if (r-1)%n in bank else total-a*b for r in bank];assert counts==expected
+ return dict(rows=rows,tiny=dict(p=n,a=a,enumerated=math.factorial(n),counts=counts,formula=expected),proof='All even defect<=2 endpoints:1+2*C(n,3)+3*C(n,4). For a fixed off-diagonal image T[s]=f there are C(n-1,2) endpoints, by symmetry over moved f. No-double requires T^{-1}(r_j-1) outside the a-reader bank. If that predecessor is a reader, legal count=(n-a)*C(n-1,2); otherwise total-a*C(n-1,2). Letter0 is fixed identity. Counts are named parameter keys, not distinct plaintext or ciphertext classes.',interpretation='Deck growth increases naming dimension and weakens the same no-double prior. This exact structural fact is not a causal ablation or a universal recovery threshold.')
+
 def run():
  clock('audit_before');protocol=read(R/'PROTOCOL.json')
+ dump('DECK_STRUCTURE',deck_structure())
  for p in protocol['pins']:assert pin(ROOT/p['path'])==p
  for p in protocol['inherited']['inherited']:assert pin(ROOT/p['path'])==p
  regenerated=[];records=[json.loads(x) for x in (R/'INPUTS.jsonl').read_text().splitlines()]
