@@ -50,6 +50,15 @@ def sources():
     norm,audit,fetch,available=[ns[k] for k in ('norm','audit','fetch','available')]
     a=audit();books=[];attempts=[]
     _,page=fetch('https://fi.wikisource.org/wiki/Luokka:Novellit','fi_category.html')
+    current=page
+    for page_index in range(1,8):
+        links=re.findall(r'href="([^"]+pagefrom=[^"]+)"',current)
+        if not links:break
+        query=urllib.parse.parse_qs(urllib.parse.urlsplit(html.unescape(links[-1])).query)
+        u='https://fi.wikisource.org/wiki/Luokka:Novellit?'+urllib.parse.urlencode({'pagefrom':query['pagefrom'][0]})
+        _,current=fetch(u,f'fi_category_{page_index}.html');page+=current
+    _,novels=fetch('https://fi.wikisource.org/wiki/Luokka:Romaanit','fi_novels.html')
+    page+=novels
     candidates=list(dict.fromkeys(html.unescape(urllib.parse.unquote(v[6:])).replace('_',' ') for v in re.findall(r'href="(/wiki/[^"#]+)"',page) if ':' not in urllib.parse.unquote(v[6:])))
     for title in candidates:
         if len(books)==2:break
@@ -67,7 +76,8 @@ def sources():
             bp=G/'books'/f'fi{len(books)}.txt';bp.write_text(body+'\n')
             books.append(dict(id='WS:fi:'+title.replace(' ','_'),title=title,language='fi',url=u,raw=pin(p),body=pin(bp),PG_aliases=aliases,provider_links=links))
             print('RESERVED',title,flush=True)
-        except Exception as e:attempts.append(dict(title=title,error=str(e)))
+        except Exception as e:attempts.append(dict(title=title,error=str(e)));print('SKIP_FI',title,str(e),flush=True)
+    dump('SOURCE_ATTEMPTS',dict(attempts=attempts))
     assert len(books)==2,'NEED_TWO_NEW_FI_WORKS'
     for bid in range(75500,75940):
         if len(books)==4:break
@@ -77,7 +87,7 @@ def sources():
             lo=re.search(r'\*\*\* START OF .*?\*\*\*',s);hi=re.search(r'\*\*\* END OF .*?\*\*\*',s);assert lo and hi,'MARKERS'
             head=s[:lo.start()];assert re.search(r'^Language:\s*(.+)',head,re.M)[1].strip()=='English','NOT_EN'
             title=re.search(r'^Title:\s*(.+)',head,re.M)[1].strip();assert available(title,a),'TITLE_USED'
-            assert not re.search('poem|magazine|journal|history|manual|science|guide|dictionary|report|essays|biograph|papers|how to|craft|vol\.',title,re.I),'NOT_PROSE'
+            assert not re.search(r'poem|magazine|journal|history|manual|science|guide|dictionary|report|essays|biograph|papers|how to|craft|vol\.',title,re.I),'NOT_PROSE'
             mp,mh=fetch(f'https://www.gutenberg.org/ebooks/{bid}',f'PG{bid}_metadata.html')
             subs=[html.unescape(re.sub('<[^>]+>','',v)).strip() for v in re.findall(r'<a[^>]*href="/ebooks/subject/[^>]*>(.*?)</a>',mh,re.S)]
             assert any(re.search('fiction|stories',v,re.I) for v in subs),'NOT_NARRATIVE'
