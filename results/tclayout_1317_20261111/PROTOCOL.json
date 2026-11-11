@@ -1,0 +1,42 @@
+{
+  "budgets": {
+    "full": 90,
+    "mask75": 30,
+    "noiseless": 30,
+    "shifted": 30
+  },
+  "code": [
+    {
+      "bytes": 3217,
+      "path": "scripts/tl1317_common.py",
+      "sha256": "3d9f89fa5f5bf28c3bc538c77bc6c3a8227d276fc4179f7d0481bb169b8d1883"
+    },
+    {
+      "bytes": 5327,
+      "path": "scripts/tl1317_estimator.py",
+      "sha256": "35cf1a9907be372d3421cc7f4952232736126dac4b59e8ef5d3219c727702bb9"
+    },
+    {
+      "bytes": 8084,
+      "path": "scripts/tl1317_stage1.py",
+      "sha256": "2ee048a68f294b759a9ea284128ce65fe5806477333ea41d89c680f117a3ce71"
+    }
+  ],
+  "cutoffs": [
+    16,
+    32,
+    64,
+    null
+  ],
+  "fit": "Normalized complex phase synchronization; exact-inlier Hungarian refinement from spectral plus12 fixed random starts; CP-SAT weighted modular max-consensus with distinct N and readers, reader0=0 and reader0-1 outside bank; all variables remain free.",
+  "grade": "Shared rotation maximizes reader+name hits; report both marginal maxima too. Random baseline distribution includes best-rotation selection.",
+  "masks": "Exactly770/1027 known positions, independent random samples with seed131775000+i*10+mask; two masks shared across all cutoffs",
+  "selection": "For each plant choose cutoff maximizing weighted inliers / total edge weight minus 0.5*70/edge_count, using observations only; all cutoff grades also reported. No truth-based estimator/cutoff selection.",
+  "stage1_limit_seconds": 3600,
+  "stage1_start_awake_seconds": 286.772037,
+  "success": "At a common cutoff, >=20/27 readers and >=30/43 names after one shared global rotation in>=3/4 plants; no plaintext or gate credit.",
+  "synthetic_only": true,
+  "utc": "2026-11-11T11:46:38.773816+00:00",
+  "weights": "max(1,round(1000 exp(-4t/43))); duplicate(glyph,letter,time) triples get one vote",
+  "wrong_alignment": "Cyclically shift supplied text by17 within each message; ciphertext/time unchanged"
+}

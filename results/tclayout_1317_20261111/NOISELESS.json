@@ -1,0 +1,147 @@
+{
+  "original_precheck": {
+    "absent_letters": [
+      9,
+      16,
+      23,
+      25
+    ],
+    "names_correct": 43,
+    "observed_readers": 23,
+    "output": "generated/tl1317/outputs/noiseless_original0.json",
+    "plant": 0,
+    "readers_correct": 23,
+    "reason": "Four absent readers have no equations. Full-coverage identity control added; primary original plants remain unchanged.",
+    "status": "EXACT_ON_OBSERVED_COORDINATES"
+  },
+  "original_text_coverage": [
+    {
+      "absent_letters": [
+        9,
+        16,
+        23,
+        25
+      ],
+      "letters_present": 23,
+      "plant": 0,
+      "scope": "Absent readers are unidentifiable from clock equations, even with identity moves. Main estimator still uses original text."
+    },
+    {
+      "absent_letters": [
+        9,
+        16,
+        23,
+        25
+      ],
+      "letters_present": 23,
+      "plant": 1,
+      "scope": "Absent readers are unidentifiable from clock equations, even with identity moves. Main estimator still uses original text."
+    },
+    {
+      "absent_letters": [
+        1,
+        5,
+        16,
+        22,
+        23,
+        25
+      ],
+      "letters_present": 21,
+      "plant": 2,
+      "scope": "Absent readers are unidentifiable from clock equations, even with identity moves. Main estimator still uses original text."
+    },
+    {
+      "absent_letters": [
+        1,
+        2,
+        5,
+        16,
+        22,
+        23,
+        25
+      ],
+      "letters_present": 20,
+      "plant": 3,
+      "scope": "Absent readers are unidentifiable from clock equations, even with identity moves. Main estimator still uses original text."
+    }
+  ],
+  "rows": [
+    {
+      "all_readers_present": 27,
+      "control_seed": 131700000,
+      "cp_status": "OPTIMAL",
+      "grade": {
+        "name_marginal_max": 43,
+        "names": 43,
+        "reader_marginal_max": 27,
+        "readers": 27,
+        "rotation": 9
+      },
+      "identity_moves_diagnostic_only": true,
+      "plant": 0,
+      "sealed": {
+        "bytes": 1135,
+        "path": "generated/tl1317/outputs/noiseless_0.json",
+        "sha256": "3a13d41ff9bb88246e53c04b0a59e46ba2b1616589910c57cee90fa6deeccae7"
+      }
+    },
+    {
+      "all_readers_present": 27,
+      "control_seed": 131700001,
+      "cp_status": "OPTIMAL",
+      "grade": {
+        "name_marginal_max": 43,
+        "names": 43,
+        "reader_marginal_max": 27,
+        "readers": 27,
+        "rotation": 39
+      },
+      "identity_moves_diagnostic_only": true,
+      "plant": 1,
+      "sealed": {
+        "bytes": 1137,
+        "path": "generated/tl1317/outputs/noiseless_1.json",
+        "sha256": "82583cd2c86dcdc3f628dced7d57611523446226309592046b5fae8577052639"
+      }
+    },
+    {
+      "all_readers_present": 27,
+      "control_seed": 131700002,
+      "cp_status": "OPTIMAL",
+      "grade": {
+        "name_marginal_max": 43,
+        "names": 43,
+        "reader_marginal_max": 27,
+        "readers": 27,
+        "rotation": 22
+      },
+      "identity_moves_diagnostic_only": true,
+      "plant": 2,
+      "sealed": {
+        "bytes": 1138,
+        "path": "generated/tl1317/outputs/noiseless_2.json",
+        "sha256": "7c6be8a21a90e1622aa6302351c79a72a25dd5103ea54eed8f54e03ebd0ef5fa"
+      }
+    },
+    {
+      "all_readers_present": 27,
+      "control_seed": 131700003,
+      "cp_status": "OPTIMAL",
+      "grade": {
+        "name_marginal_max": 43,
+        "names": 43,
+        "reader_marginal_max": 27,
+        "readers": 27,
+        "rotation": 7
+      },
+      "identity_moves_diagnostic_only": true,
+      "plant": 3,
+      "sealed": {
+        "bytes": 1136,
+        "path": "generated/tl1317/outputs/noiseless_3.json",
+        "sha256": "6238254dac0786ba1e049980f04fa721898363b5df1656e8158bd33c308a7306"
+      }
+    }
+  ],
+  "status": "PASS"
+}
