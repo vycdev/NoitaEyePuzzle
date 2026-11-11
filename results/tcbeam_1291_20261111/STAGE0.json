@@ -1,9 +1,28 @@
 {
-  "cap_seconds": 1200,
-  "diversity_cap": 64,
   "known_key_controls": 6,
-  "positive_control": "p29_fi_known50",
-  "status": "CHECKS_PASS_POSITIVE_PENDING",
-  "toy": true,
-  "width": 8192
+  "positive": {
+    "certified": false,
+    "characters_correct": 0,
+    "covered_characters": 0,
+    "failure_diagnosis": "Search failed to return a complete legal decode; no ranking comparison between a full text and an incomplete prefix.",
+    "full_decode": false,
+    "known_letters": 511,
+    "language": "fi",
+    "legal_key": false,
+    "names_correct": null,
+    "names_total": 29,
+    "p": 29,
+    "readable_complete_output": false,
+    "residual_equivalence_certified": false,
+    "seconds": 1198.0507365419762,
+    "selected_LM": null,
+    "status": "CAPPED",
+    "success": false,
+    "total_characters": 1027,
+    "true_LM": -2213.418829823415,
+    "true_matched_prefix_LM": null
+  },
+  "status": "FAIL",
+  "stop": "MANDATORY_FI50_POSITIVE_CONTROL_FAILED",
+  "toy": true
 }

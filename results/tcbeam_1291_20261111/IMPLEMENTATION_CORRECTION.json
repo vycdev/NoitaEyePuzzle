@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-11T01:41:50.939102+00:00",
+  "primary_revision": "v2",
+  "v1_status": "UNCREDITED_IMPLEMENTATION_PREFLIGHT",
+  "problem": "Hyp.move used signed short. Letter14 at p29 has68356 legal actions, so some candidate indices overflow. Neither law nor beam policy changes.",
+  "fix": "Use int; add all-domain candidate-index round-trip check at p29, then rerun all finite, supplied-key and FI50 checks.",
+  "preserved": [
+    "scripts/tb1291_beam.cpp",
+    "scripts/tb1291_run.py",
+    "results/tcbeam_1291_20261111/",
+    "generated/tb1291/"
+  ],
+  "new_owned_paths": [
+    "scripts/tb1291_v2_*",
+    "results/tcbeam_1291_20261111/v2/",
+    "generated/tb1291/v2/"
+  ],
+  "signal_attempt": "os.kill(63892,SIGINT) denied EPERM by sandbox; no signal delivered. ps of exact own PIDs also denied. Existing child remains bounded by original1200s cleanup; no other process touched.",
+  "simultaneous_numerical_workers": "At most2: original timed preflight and one corrected numerical worker. Controllers idle while children run."
+}
