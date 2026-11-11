@@ -1,0 +1,122 @@
+{
+  "cases": [
+    "archived2_en59",
+    "fresh2_en59",
+    "fresh2_fi59"
+  ],
+  "caveat": "Reused supplied-text basin diagnostics; not blind recovery or owner gate credit.",
+  "frozen_utc": "2026-11-11T05:32:42.957702+00:00",
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/TCWALL_20261111.md",
+    "notes/TCROUND_20261110.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/ta1302_*",
+    "scripts/td1292_audit.py and its explicitly pinned imports",
+    "scripts/tw1299_* and their explicitly pinned imports",
+    "results/tcwall_1299_20261111/*.json",
+    "results/tcwall_1299_20261111/INPUTS.jsonl",
+    "results/tcdeck_1292_20261111/PROTOCOL.json and read-only audit inputs",
+    "generated/tw1299/inputs/archived2_en59,fresh2_en59,fresh2_fi59",
+    "generated/tw1299/answers/archived2_en59,fresh2_en59,fresh2_fi59",
+    "generated/tw1299/lm_{en,fi}.{npz,bin}",
+    "generated/tw1299/outputs/fresh2_en59_C.json",
+    "generated/tw1299/outputs/tcround_fresh2_en59.json"
+  ],
+  "law": "Unchanged L1249/A27/nine resets, fixed T0; pinned1299 LM/certifier/source",
+  "limit_seconds": 14400,
+  "owned": [
+    "scripts/ta1302_*",
+    "generated/ta1302/",
+    "results/tcalt_1302_20261111/",
+    "notes/TCALT_20261111.md",
+    "notes/pending/step1302_IDEAS_ROWS.md"
+  ],
+  "pins": [
+    {
+      "bytes": 2412,
+      "path": "scripts/ta1302_common.py",
+      "sha256": "8166bab1d75f5431610c98555257ca0a44e4266cf721831de7ab93b7d7e445eb"
+    },
+    {
+      "bytes": 15681,
+      "path": "scripts/ta1302_run.py",
+      "sha256": "9e2b102328c538ee9b9f5f3eed93c19b8c5e9be6b78ae16246dae0a6a0bf4d1d"
+    },
+    {
+      "bytes": 1693,
+      "path": "scripts/ta1302_tcround.py",
+      "sha256": "d4de4b23b5d5fab453ca87300a1fece2843c20fef6027a464a195650d6bb4dcc"
+    },
+    {
+      "bytes": 11756,
+      "path": "scripts/ta1302_search.cpp",
+      "sha256": "7a8f926f6940104979f3410af9d047a7f7ca8cfe610132d49e6ab87d86bf2aab"
+    },
+    {
+      "bytes": 11532,
+      "path": "scripts/tw1299_search.cpp",
+      "sha256": "33d96a449f1135bf549f22b242f384e948668916edc639944d77eefc7cb8d917"
+    },
+    {
+      "bytes": 1693,
+      "path": "scripts/tw1299_tcround.py",
+      "sha256": "d8e553b114f4318c053bec1cdd757ba7f87f565f51df46fc045473aecfa4d4f0"
+    },
+    {
+      "bytes": 8241,
+      "path": "scripts/rd1256_solver.py",
+      "sha256": "6eb49f59fb9f43a108521099386927e774dd83056fb60d384f68e5a89b866cc0"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 17610,
+      "path": "scripts/tc1245_sat.py",
+      "sha256": "6f61d9ef7168cf77d3c9656237ebac3ab42d2d8e5f0e3e79b5d24a7ee337d0c3"
+    },
+    {
+      "bytes": 8059,
+      "path": "scripts/tc1245_fold.py",
+      "sha256": "b16e8ec50db5ba85cf616f79c19b9cb3b9c4c74772edcb1238cb9c606b07cf8d"
+    },
+    {
+      "bytes": 5328,
+      "path": "scripts/tc1245_model.py",
+      "sha256": "12647f98c63fe99fda0a2a9ab11efbac1499359a251d3367bc9ccd39444230e0"
+    }
+  ],
+  "stage1": {
+    "beam": 64,
+    "contraction_rule": "A half contracts at a level only if its mean output fraction correct exceeds its input fraction correct across all six probes AND separately for each of the three case means. Naming compares names/59 to (26-k)/26; moves compares (exact_rows-1)/26 to (59-j)/59. Severe eligibility: naming k20 OR moves j30 contracts. Milder eligibility: both halves contract at some k<=10 and j<=15, and each of the three stored arm-A final or warm keys reaches both associated error bounds. Otherwise stop; no Stage2/3.",
+    "legal_top_r": 8,
+    "move_cap_seconds": 300,
+    "moves_j": [
+      5,
+      15,
+      30
+    ],
+    "naming_k": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "normalization": "T0 is fixed; exclude it from fractional move accuracy. Original move equality is diagnostic, while legal ciphertext-equivalent keys count as recovery.",
+    "perturbation": "Choose exactly k distinct non-T0 rows; replace by the corresponding legal row of an independently keygen-sampled key, rejecting equality. Choose j name sites and shuffle until all j differ.",
+    "replay": "Every selected key receives independent push/pull replay and exact Python score recount. SAT key, if any, selected first; otherwise top-ranked rounded proposal is the selection. Also report best matching top-eight and beam proposal as diagnostics only.",
+    "seed_recipe": "130200000 + case_index*10000 + side*1000 + error_level*10 + replicate; side0 names,side1 moves",
+    "seeds": 2,
+    "soft_iterations": 240,
+    "soft_seconds": 120
+  },
+  "stage2": "Only after Stage1 permits: separately freeze implementation/pass rule before any call; all3 dev pass required;2400s inclusive per case,600s arm-A start.",
+  "stage3": "Only after3/3dev: four fresh59 then four fresh83, balanced EN/FI, with two nulls per size;>=3/4plants and0legalnulls at each size.",
+  "start_utc": "2026-11-11T05:29:20+00:00",
+  "synthetic_only": true,
+  "workers": 2
+}
