@@ -24,13 +24,28 @@ def projection(packet,key):
 
 def readability():
  old=read(ROOT/'results/tcladder_1283_20261110/v2/PROTOCOL.json')['null_readability']
- for row in old['training']+[old['table']]:
-  dest=G/('books/'+Path(row['path']).name if 'TRAIN' in row['path'] else 'lm27.npy')
+ for row in old['training']:
+  dest=G/'books'/Path(row['path']).name
   if not dest.exists():
+   assert not globals().get('READ_ONLY',False),'Run --restore before read-only replay'
    src=ROOT/row['path']
    if not src.exists():src=BASE/row['path']
-   assert hashlib.sha256(src.read_bytes()).hexdigest()==row['sha256'];dest.write_bytes(src.read_bytes())
+   if src.exists():data=src.read_bytes()
+   else:
+    bid=int(re.search(r'TRAIN(\d+)',dest.name)[1]);req=urllib.request.Request(f'https://www.gutenberg.org/cache/epub/{bid}/pg{bid}.txt',headers={'User-Agent':'Mozilla/5.0 (public puzzle corpus restoration)'})
+    text=urllib.request.urlopen(req,timeout=40).read().decode('utf-8-sig');lo=re.search(r'\*\*\* START OF .*?\*\*\*',text);hi=re.search(r'\*\*\* END OF .*?\*\*\*',text);assert lo and hi
+    data=' '.join(re.sub('[^a-z]+',' ',text[lo.end():hi.start()].lower()).split()).encode()
+   assert hashlib.sha256(data).hexdigest()==row['sha256'];dest.write_bytes(data)
   assert hashlib.sha256(dest.read_bytes()).hexdigest()==row['sha256']
+ table=G/'lm27.npy'
+ if not table.exists():
+  assert not globals().get('READ_ONLY',False),'Run --restore before read-only replay'
+  src=ROOT/old['table']['path']
+  if not src.exists():src=BASE/old['table']['path']
+  if src.exists():table.write_bytes(src.read_bytes())
+  else:
+   ns=dict(globals());ns['_MODEL']=None;defs(ROOT/'scripts/fs1076_readability.py',{'model'},ns);ns['model']()
+ assert hashlib.sha256(table.read_bytes()).hexdigest()==old['table']['sha256']
  texts=[(G/f'books/TRAIN{b}.txt').read_text() for b in (11,84)];counts=collections.Counter(w for s in texts for w in s.split());pairs=collections.Counter((a,b) for s in texts for a,b in zip(s.split(),s.split()[1:]))
  model=dict(counts=counts,pairs=pairs,total=sum(counts.values()),V=len(counts),lp=np.load(G/'lm27.npy'),base=dict(ngram_floor=-2007.5453470565105,word_ceiling=2076.646370214399),rule=dict(alpha=1,llr_floor=-2.5039815487179156,repeat_ceiling=.07380952380952381,ascending_ceiling=.6561797752808989))
  ns=dict(globals());ns['model']=lambda:model;defs(ROOT/'scripts/m74g_1014_v3.py',{'features','independent_features'},ns)
@@ -144,9 +159,16 @@ def restore():
   answer=dict(key=key,plaintext=pt,seed=seed,law='L1249',book=b['id'],draw_offsets=draws,rejection_attempts=tries,kind=rec['kind'])
   putjson(G/'inputs'/(tag+'.json'),packet,rec['input']);putjson(G/'answers'/(tag+'.json'),answer,rec['answer'])
  old=read(R/'REBUILD.json')
- for role,field in (('inputs','old_replay_input'),('answers','old_replay_answer')):
-  src=BASE/old[field]['path'];data=src.read_bytes()
-  for tag in ('replay29_fi75','replay29_fi75_clean'):put(G/role/(tag+'.json'),data,old[field])
+ # Regenerate the explicitly requested old replay from its public source and
+ # frozen seed too; no upstream answer file is needed by this restoration.
+ original=read(ROOT/'results/tcladder_1283_20261110/v2/PROTOCOL.json')
+ spec=next(s for s in original['stage1'] if s['tag']=='p29_fi')
+ b=[b for b in read(R/'SOURCES.json')['books'] if b['language']=='fi' and b['role']=='plant'][spec['book_index']]
+ pt,draws=source((ROOT/b['body']['path']).read_text(),spec['seed']);key,tries=keygen(spec['seed']+10**13,29)
+ packet=dict(n=29,a=27,readers=readers(29),ciphertext=encrypt(pt,key,29),crib=[[x if t<int(.75*len(rr)) else None for t,x in enumerate(rr)] for rr in pt],language='fi')
+ answer=dict(key=key,plaintext=pt,seed=spec['seed'],law='L1249',book=b['id'],draw_offsets=draws,rejection_attempts=tries)
+ for role,field,obj in (('inputs','old_replay_input',packet),('answers','old_replay_answer',answer)):
+  for tag in ('replay29_fi75','replay29_fi75_clean'):putjson(G/role/(tag+'.json'),obj,old[field])
  manifest={v['path']:v for v in read(R/'BULK_MANIFEST.json')['files']}
  for row in read(R/'SUMMARY.json')['rows']:
   tag=row['tag']
@@ -158,12 +180,14 @@ def restore():
   out=dict(row['record'])
   if 'key' in out:out['plaintext']=projection(read(G/'inputs'/(row['tag']+'.json')),out['key'])['plaintext']
   putjson(G/'outputs'/(row['tag']+'.json'),out,row['output'])
+ readability()
  print('Exact source/table/input/answer/selected-output restoration PASS; no search run.')
 
 if __name__=='__main__':
  if '--restore' in sys.argv:restore()
  else:
   if '--read-only' in sys.argv:
+   READ_ONLY=True
    clock=lambda *args,**kwargs:None
    dump=lambda *args,**kwargs:None
   run()
