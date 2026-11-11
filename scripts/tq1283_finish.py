@@ -19,13 +19,13 @@ def finish():
     compact_status=f'Ciphertext-only0/2;50%{k50}/2;75%{k75}/2; '+fresh_status
     largest=max((r['p'] for r in passed),default=None)
     if largest:answer=f'Largest development deck cracked from ciphertext alone: **p={largest}**.'
-    elif knownpassed:answer=f'No ciphertext-only deck passed. At p=29, the lowest passing supplied-prefix rung was **{min(r["known_letters"] for r in knownpassed)}/1027 letters**.'
+    elif knownpassed:answer=f'No ciphertext-only deck passed. At p=29, the lowest passing development rung supplied **{min(r["known_letters"] for r in knownpassed)}/1027 letters**.'
     else:answer='**No ciphertext-only frontier was established: p=29 failed both languages, and neither the 50% nor 75% supplied-prefix rung produced a complete legal decode.**'
     validread=sum(r.get('readable_valid_output',False) for r in nulls)
     accepts=sum(r.get('EN_readability_v3',{}).get('accepted_v3',False) for r in nulls)
     lm=read(R/'LM.json')['models'];elapsed=clock('report_clock')
     primary_path=str(R.relative_to(ROOT));variant='v2_' if R.name=='v2' else ''
-    restart_note='Primary results are the source-disjoint **v2** restart. A late audit found three original training works in concurrent1282 plants; v1 is retained as diagnostic only, its known50% calls interrupted. Replacement training works were reserved and the same decoder/LM mathematics refrozen before fresh seeds. SOURCE_RESTART.json preserves the correction.' if variant else ''
+    restart_note='Primary results use the source-disjoint **v2** restart. Three original training works appeared in concurrent1282 plants; v1 remains diagnostic only, with known50% calls interrupted. Replacement sources and unchanged decoder mathematics were refrozen before fresh seeds (SOURCE_RESTART.json).' if variant else ''
     table='|Case (p=29)|Known letters|Correct /1027|Names /29|Legal /≥98%|Seconds|\n|---|---:|---:|---:|---|---:|\n'
     for r in plants:
         label=r['tag'].replace('p29_','').replace('_known','/').replace('knownfresh29_','fresh ')
@@ -44,15 +44,15 @@ Counts include supplied letters. Uncertified rows are **invalid projections**, n
 
 Nulls: {len(nulls)} tested, {sum(r['certified'] for r in nulls)} legal decodes, **{validread} valid readable outputs**;{accepts}/{len(nulls)} projections pass frozen English A27v3. Per-null counts/features are in SUMMARY. Finnish v4 is `ready:false`; ENv3 on folded Finnish is **diagnostic only**, so no validated bilingual readable-null pass is claimed. Shuffle nulls scramble corpus letters before the same geometry; C0nd nulls use free no-double moves. Conditional known-prefix fresh checks supply the same fraction to nulls.
 
-The decoder anneals legal names/moves, physically decodes glyph locations, and scores four-grams; a non-reader costs12 nats and gets an explicitly projected continuation. Hungarian name proposals and reheating are heuristic. Complete legal candidates take priority over projections. Known-prefix calls first spend≤120s on the pinned1266 prefix-only smoother and exhaustive legal rounding, inside the same1200s budget. A27 readers are floor(pj/27), except3j at83. The law is +1 then identity/3-cycle/two swaps, fixed identity letter0, all729 no-double constraints, reset between messages. This A27/L1249 ladder differs from historical reduced-alphabet N7/N9/N11 tests.
+The decoder anneals legal names/moves with four-gram scoring, physical glyph-location decoding, Hungarian proposals and reheating. Non-readers cost12 nats; projections never certify. Complete candidates take priority. Known-prefix calls include≤120s of the pinned1266 prefix smoother and exhaustive legal rounding within1200s. A27 readers: floor(pj/27), except3j at83. Law: advance+1, then identity/3-cycle/two swaps; identity letter0,729 no-double constraints, shared reset deck. Historical reduced-alphabet N7/N9/N11 tests are a separate branch.
 
-Held-out bits/letter: **EN {lm[0]['heldout_bits_per_letter']:.6f}; FI {lm[1]['heldout_bits_per_letter']:.6f}**. Training/held-out/plant works are disjoint by provider ID, normalized whole title and visible PG/Runeberg aliases at the audited revision. Sources are independent prose on the opening tree, then public1279 S3 copy projection/two edits: artificial copied prose. Inputs expose ciphertext, fixed readers, language and authorized prefix letters only. No1279 dev answers are read. Outputs are sealed before answers; all six fresh outputs precede fresh grading. Separation is procedural, not OS blinding.
+Held-out bits/letter: **EN {lm[0]['heldout_bits_per_letter']:.6f}; FI {lm[1]['heldout_bits_per_letter']:.6f}**. Provider/title/visible PG–Runeberg aliases separate training, held-out and planted works. Plants use independent prose on the opening tree, public1279 S3 copy projection and two edits. Inputs expose ciphertext, readers, language and authorized prefixes only. No1279 dev answers were read. All six fresh outputs were sealed before grading; separation is procedural, not OS blinding.
 
 True/selected LM log scores, higher better: {oracle}. Invalid outputs diagnose constraint/search failure, not model exclusion. A valid output below98% that beats the true LM is instead a model-ranking failure; per-case diagnoses and fresh scores are in SUMMARY.
 
-Correctness:60/60 keys, **61,620 characters, zero mismatches**;12 native controls,6 rejected faults;4-letter/7-card, one-variable-action exhaustive comparison over **14,515,200 key/text pairs**, all45 legal actions,7! names and4³ texts, zero discrepancies at0/1/2 known letters. Three exhaustive rounding/assignment maxima agree. Independent replay regenerates inputs, physically re-encrypts plants/certificates, recounts projections/grades, and checks pins, seals and reaped children.
+Correctness:60/60 keys, **61,620 characters, zero mismatches**;12 native controls,6 rejected faults. Toy4-letter/7-card exhaustive comparison: **14,515,200 key/text pairs**,45 legal actions,7! names,4³ texts; zero discrepancies at0/1/2 known letters. Three exhaustive rounding/assignment maxima agree. Independent replay verifies source/key/input regeneration, physical certificates, projections, grades, pins, seals and reaped children.
 
-Start **{START.isoformat()}**, pin `aeb471ade2932f11dfe26310195ba98d62f34aba`; report {elapsed:.1f} awake seconds under4h. At most2 single-thread numerical workers, background QoS,1200s inclusive/call, all children timed/reaped, disk≥6GiB before each solver child. Nice is sandbox-denied; QoS succeeds. Bulk/temp/cache stay in generated/tq1283. No installs, game/account access, external post/contact, other-process intervention or settings changes. AGENTS/history preserved.
+Start **{START.isoformat()}**, pin `aeb471ade2932f11dfe26310195ba98d62f34aba`; report {elapsed:.1f} awake seconds under4h. At most2 single-thread workers; background QoS;1200s inclusive/call; all children timed/reaped; disk≥6GiB before each child. Bulk/temp/cache: generated/tq1283. No installs, game/accounts, external posting/contact, other-process intervention or settings changes. AGENTS/history preserved.
 
 |Date|Step|Solver|Family version|Known letters needed|Budget|
 |---|---|---|---|---|---|
@@ -86,10 +86,10 @@ NEXT: {nexttask}
     daily=f'''<!-- BEGIN_DAILY_STEP1283 -->
 ## Daily summary — November 10, 2026, step1283
 
-We tested practice messages with every letter and card name hidden, then supplied half or three quarters of each message when the first tests failed.
-The program passed every small exhaustive check and all sixty tests with the correct key supplied, while the recovery counts are recorded separately for each level.
+We tested nine practice messages with every letter and card name hidden, but neither language was recovered on the smallest deck of twenty-nine cards.
+The program passed every small exhaustive check and all sixty tests with the correct key supplied, so the larger decks remain untested because the first recovery level failed.
 The other lanes found a limit on a simple rule for repeated passages and stopped a naming helper when its required Finnish test could not finish.
-{recovery_status.rstrip('.')}, and the control outcomes are recorded separately without reading or fitting the real messages.
+Supplying half of each message recovered {k50} of two development texts and {sum(r['success'] for r in fresh)} of four fresh texts, while supplying three quarters recovered {k75} of two development texts; no real puzzle text was read or fitted.
 The next task is to build a prefix search that keeps exact card constraints while proposing likely letters.
 <!-- END_DAILY_STEP1283 -->
 
@@ -126,6 +126,8 @@ Primary results use the source-disjoint v2 restart; the initial source-overlap r
 |2026-11-10|1283|Physical key annealing + letter LM|L1249 **p=29**, A27; card names unknown|{rung_status}; p83 not tested|1200s inclusive/case;≤2 numerical workers|
 
 Folded handoffs: [TCFIX](notes/TCFIX_20261110.md) capped without a full suffix; [TCHYBRID](notes/TCHYBRID_20261110.md) was not tested after its Finnish prerequisite capped; [AFFINEREP](notes/AFFINEREP_20261110.md) proves selected literal-copy branches non-affine, while its subset-power pilot remains unresolved.
+
+[TCSTALL](notes/TCSTALL_20261110.md) still stalls with every name supplied; [EDITDRIFT](notes/EDITDRIFT_20261111.md) and [EDITLINK](notes/EDITLINK_20261111.md) miss mandatory detector power; [TCPOOL](notes/TCPOOL_20261110.md) pool growth fails its development gate in the separate W(6) law.
 
 NEXT: Build a constraint-guided hidden-letter prefix beam at29 cards, with exact deferred completion of names and moves, before a fresh ciphertext-only pilot.
 ''')
@@ -167,6 +169,18 @@ NEXT: Build a constraint-guided hidden-letter prefix beam at29 cards, with exact
             detector['observed']+=' Step1286 EDITDRIFT: algebra200/200;80 bilingual pilot plants and400 C0nd references; strict wins EN0/10 FI0/10, only1/10 and3/10 L1249 packets have12 primary cards. S3 direct agreement7/12,U10/27; all940/all6216 branch endpoints descriptive;480 exact repairs,0 caps.'
             detector['limits']+=' Step1286 mandatory detector power fails: no width ceiling, free-move rejection, authenticated copies, named letters or Eye recovery permission. Keep fact48 closure-enriched2/3 separate from its zero primary cards; largest tested unrejected W(s) remainsW16.'
             detector['next']='Build and power-test a repeat detector linking runs across one or two aligned edits on fresh synthetic plants.'
+    if any('1287' in f['path'] for f in folds):
+        detector=next(n for n in data['nodes'] if n['id']=='isomorph-selection-matched')
+        if not any(e['path']=='notes/EDITLINK_20261111.md' for e in detector['evidence']):
+            detector['evidence'].append(dict(label='Step1287 edit-link finite checks pass; fresh bilingual power fails',path='notes/EDITLINK_20261111.md'))
+            detector['observed']+=' Step1287 EDITLINK:24 tiny enumerations/50 known-key split witnesses pass;80 fresh law plants/400 C0nd references yield EN7/10,FI5/10 strict count wins versus95th-percentile1, below8/10 in each. Old-dev recall11/18,12/18; S3 target12 and U27 sample cards remain unpowered.'
+            detector['limits']+=' Step1287 mandatory stop leaves the Eye measurement unrun and optional extension empty; no extra width rejection or readable Eye text.'
+            detector['next']='Keep EDITLINK target comparisons parked until a materially changed detector passes both-language count and minimum-sample power on fresh synthetic plants.'
+    if any('1288' in f['path'] for f in folds):
+        for target in (node,deck):
+            if not any(e['path']=='notes/TCPOOL_20261110.md' for e in target['evidence']):
+                target['evidence'].append(dict(label='Step1288 separate W(6) support-pool growth1/4; fresh W6/W8 not run',path='notes/TCPOOL_20261110.md'))
+                target['observed']+=' Step1288 TCPOOL, separate W(6) law with whole1027-character text and all83 names supplied: true-support supersets+16 certify4/4,+32 1/4,+64 0/4,full0/4; contradiction growth1/4. Stage0 known-key3/3, finite set/superset/fault checks pass. Fresh W6/W8 each0/0 after development failure; no width>=6 fresh pass, no owner-gate or Eye credit.'
     if any('1282' in f['path'] for f in folds):
         affine=next(n for n in data['nodes'] if n['id']=='idea-marathon-five-passage-groupoid')
         if not any(e['path']=='notes/AFFINEREP_20261110.md' for e in affine['evidence']):

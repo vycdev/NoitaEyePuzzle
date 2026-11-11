@@ -33,6 +33,7 @@ def run(live=True):
     if live:clock('replay_before')
     protocol=read(R/'PROTOCOL.json')
     for row in protocol['pins']:assert pin(ROOT/row['path'])==row
+    assert pin(ROOT/protocol['binary']['path'])==protocol['binary']
     assert pin(R/'LM.json')==protocol['LM'];assert pin(R/'SOURCES.json')==protocol['sources']
     for model in read(R/'LM.json')['models']:
         for field in ('tables','native_table'):assert pin(ROOT/model[field]['path'])==model[field]
@@ -41,13 +42,17 @@ def run(live=True):
     for line in (R/'INPUTS.jsonl').read_text().splitlines():
         captured=json.loads(line)
         for field in ('input','answer'):assert pin(ROOT/captured[field]['path'])==captured[field]
-    seals={}
+    seals={};fresh_seals=[];fresh_grades=[]
     for file in sorted(R.glob('SEAL_*.json')):
         seal=read(file)
         graded=read(R/('GRADE_'+file.name[len('SEAL_'):]))
         assert dt.datetime.fromisoformat(graded['graded_utc'])>=dt.datetime.fromisoformat(seal['sealed_utc'])
+        if any(row['tag'].startswith(('knownfresh','fresh')) for row in seal['rows']):
+            fresh_seals.append(dt.datetime.fromisoformat(seal['sealed_utc']))
+            fresh_grades.append(dt.datetime.fromisoformat(graded['graded_utc']))
         for row in seal['rows']:
             assert pin(ROOT/row['output']['path'])==row['output'];seals[row['tag']]=dict(file=file.name,time=seal['sealed_utc'])
+    if fresh_seals:assert max(fresh_seals)<=min(fresh_grades),'FRESH_GRADED_BEFORE_ALL_OUTPUTS_SEALED'
     records=[]
     for row in read(R/'SUMMARY.json')['rows']:
         tag=row['tag'];assert tag in seals
@@ -70,7 +75,7 @@ def run(live=True):
         records.append(rec)
     children=[json.loads(line) for line in (R/'CHILDREN.jsonl').read_text().splitlines()]
     assert sorted(r['pid'] for r in children if r['event']=='launch')==sorted(r['pid'] for r in children if r['event']=='reap')
-    result=dict(status='PASS',rows=records,planted_physical_characters=len(records)*1027,all_children_reaped=True,decoder_source_pins_unchanged=True,stage0=pin(R/'STAGE0.json'),formal_blinding=False,limit='Answer separation and sealing are procedural. No OS isolation claim; only this task synthetic answers are opened.')
+    result=dict(status='PASS',rows=records,planted_physical_characters=len(records)*1027,all_children_reaped=True,decoder_source_pins_unchanged=True,binary_pin_unchanged=True,all_fresh_outputs_sealed_before_any_fresh_grade=bool(fresh_seals),stage0=pin(R/'STAGE0.json'),formal_blinding=False,limit='Answer separation and sealing are procedural. No OS isolation claim; only this task synthetic answers are opened.')
     if live:
         dump('REPLAY',result);clock('replay_after')
     else:
