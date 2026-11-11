@@ -1,0 +1,46 @@
+{
+  "LM": {
+    "bytes": 1479,
+    "path": "results/tcladder_1283_20261110/v2/LM.json",
+    "sha256": "978068398f3c2b39c13b6b5a89d670e25eec19d299552018cb379238309b5c13"
+  },
+  "beam": "Lockstep ciphertext-prefix groups; exact partial reset-name injection; legal complete action chosen on first use; exact supplied-prefix replay and singleton name completion; unset actions retain full legal domains. No projected letters.",
+  "beam_binary": {
+    "bytes": 125304,
+    "path": "generated/tb1291/beam",
+    "sha256": "0e082780d14326fed178c4ec1b666471370abfb3ff6ca98add0089a8fd3bd979"
+  },
+  "diversity": 64,
+  "failure_rule": "Any Stage0 check fails: stop; no development ladder, fresh cohort or p41 recovery.",
+  "frozen_utc": "2026-11-11T01:31:16.388716+00:00",
+  "inclusive_seconds": 1200,
+  "input_scope": "Synthetic only; no Eye read/hash/fit.",
+  "max_workers": 2,
+  "nulls": "Shuffled corpus letters before the same pinned geometry, per language. No legal null decode required by the requested fresh criterion.",
+  "old_protocol": {
+    "bytes": 9614,
+    "path": "results/tcladder_1283_20261110/v2/PROTOCOL.json",
+    "sha256": "db3e2bb9d3126674234686a3f93b5bdce5d815859769eedaf57e1e11825e9c6a"
+  },
+  "pins": [
+    {
+      "bytes": 12684,
+      "path": "scripts/tb1291_beam.cpp",
+      "sha256": "7e704f08959ca2560d7eeb97458345358bc290261c581255f44cf41e02d9e206"
+    },
+    {
+      "bytes": 15037,
+      "path": "scripts/tb1291_run.py",
+      "sha256": "7316f95c152420340362e788de1ab3f4dd9ccaf201225f49ed6691e58532690a"
+    }
+  ],
+  "positive": "FI50 exactly1027",
+  "ranking": "1283 four-gram LM primary; unchanged 1283 known-prefix smoother is a deterministic secondary key/name ordering only for tied LM scores; recent-three-letter multi-message suffix diversity on unknown events only.",
+  "success": ">=1007/1027 correct, independent all-nine legal re-encryption, every residual certified ciphertext-equivalent; fresh>=3/4. p29 proxy, p83 unchanged.",
+  "widths": [
+    2048,
+    8192,
+    32768
+  ],
+  "zero_known_seconds": 1800
+}
