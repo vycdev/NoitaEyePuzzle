@@ -1,0 +1,6 @@
+{
+  "reason": "The shell did not expose python despite the environment description. The initial source-copy command using that alias did not run, so the first compile child failed with no source. Used explicit venv Python, created the source and reran Stage0 to PASS. No scientific output was regraded.",
+  "stage0_pass": true,
+  "failed_process_reaped": true,
+  "log_provenance": "The retry redirected to the same own stage0.log, replacing its failed-bootstrap contents. The failed child receipt remains in CHILDREN.jsonl and its captured stdout remains in the tool transcript. generated/ip1319/bootstrap_failure_summary.txt documents this; it is a summary, not recovered original log bytes."
+}

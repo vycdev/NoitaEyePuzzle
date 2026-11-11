@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-11T15:04:26.042454+00:00",
+  "issue": "The post-run artifact guard found that the new generated/ip1319 directory lacked its own ignore file. All writes were repository-local and no bulk was staged or committed.",
+  "correction": "Added task-local .gitignore containing *; Stage0 restoration now creates it on regeneration. Frozen solver/model/prior/inputs and selected outputs are unchanged.",
+  "first_audit": "Scientific source, physical, prefix-event, objective, certificate and child checks passed; final ignore guard failed. Original log retained as generated/ip1319/audit_ignore_precheck.log.",
+  "validation": "Rerun complete independent audit and artifact guard after the housekeeping fix."
+}

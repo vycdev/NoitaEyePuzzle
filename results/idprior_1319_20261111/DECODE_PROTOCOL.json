@@ -1,0 +1,88 @@
+{
+  "binary": {
+    "bytes": 96072,
+    "path": "generated/ip1319/search",
+    "sha256": "d9e320d9f89a89b20990f63d806ff866de6b5242dbe91d513cdd3c2f8b7c12e6"
+  },
+  "failure_interpretation": "a fails,b passes: identity bias is real but cap is not enough. both fail: identity count is not the cause under this tested initialization intervention; neither finite failure excludes all identity-prior methods.",
+  "frozen_utc": "2026-11-11T13:43:42.035392+00:00",
+  "k": 3,
+  "known": 766,
+  "pins": [
+    {
+      "bytes": 11374,
+      "path": "scripts/ip1319_search.cpp",
+      "sha256": "f65422d2c7c7d314db0599b84bb1adf4ee1851d4ebfe68502acfd9615d79ba59"
+    },
+    {
+      "bytes": 3313,
+      "path": "scripts/ip1319_common.py",
+      "sha256": "88f43e318ced465b6d5d3a41ea6f57ec1ad384cdeb04641f1f554192961ad7cd"
+    },
+    {
+      "bytes": 1172,
+      "path": "scripts/ip1319_prior.py",
+      "sha256": "de9985bf3d0fa49e6377149147c9efb3f0f5d1bd6c6c18f4335a4b5ba11f8d18"
+    },
+    {
+      "bytes": 1881,
+      "path": "scripts/ip1319_child.py",
+      "sha256": "3d9977ebbd59d350f96962cf00d482d0682e4314a41d16ae8fddc3ce59a1eb4f"
+    },
+    {
+      "bytes": 5141,
+      "path": "scripts/ip1319_decode.py",
+      "sha256": "e6e75c1d0c9b497cc7881a62aee0e179248eeecd6e6d153ff6a3a75d4baae475"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    }
+  ],
+  "plants": "same1292/1315 EN and FI dev plants; answers previously authorized, no fresh validation credit",
+  "prior_basis": "predeclared generator-agnostic fallback; no usable Eye count range",
+  "proposal": "unchanged seeded1315 prefix-only<=120s,480iterations; identical exhaustive1283 round with uniform unary identity penalty at the candidate-score line. Starting at0, double penalty until identity count<=k, then12fixed bisections; no proposal/candidate/annealer/objective changes.",
+  "readers": "supplied unchanged43-card bank",
+  "seconds_per_call": 1200,
+  "selection_sealing": "native certificate-first unchanged; output seal before grading each reused dev case; no claim of blindness or owner-gate credit",
+  "specs": [
+    {
+      "arm": "a",
+      "k": 3,
+      "language": "fi",
+      "seed": 1315004,
+      "tag": "fi_control"
+    },
+    {
+      "arm": "a",
+      "k": 3,
+      "language": "en",
+      "seed": 1315001,
+      "tag": "en_a1"
+    },
+    {
+      "arm": "a",
+      "k": 3,
+      "language": "en",
+      "seed": 1315002,
+      "tag": "en_a2"
+    },
+    {
+      "arm": "b_true_count_ceiling",
+      "k": 1,
+      "language": "en",
+      "seed": 1315001,
+      "tag": "en_b1"
+    }
+  ],
+  "stage3": "only success admits fresh longjob tctime43b_1319 under same settings; otherwise do not generate fresh plants/nulls or submit request",
+  "success": "at least1/2 EN arm(a) selected outputs certified with>=1007/1027, plus FI control certified>=1007; all legal, prefix consistent and exact independent all9 re-encryption; every residual has a constructive legal-key same-ciphertext witness",
+  "total": 1027,
+  "workers": 1
+}

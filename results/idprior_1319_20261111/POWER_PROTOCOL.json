@@ -1,0 +1,44 @@
+{
+  "code_pins": [
+    {
+      "bytes": 6922,
+      "path": "scripts/ip1319_power.py",
+      "sha256": "aac1bece40d80790623b8e9fb43074444fa64640ee0070f5ad75fe5b151d9977"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    }
+  ],
+  "eye": "one measurement if powered; central90% linear-interpolated matched intervals by count and language; take union of supported sampled counts; no interpolation to untested counts, source conditional, no hard key constraint",
+  "frozen_utc": "2026-11-11T13:42:41.204411+00:00",
+  "gap_derivation": "With no perturbation along the relevant card path, equality requires d = 3*(a-b) mod83. For1<=d<83, d=1 mod3 is impossible with readers0,3,...,78. More advance-only rows should reduce these forbidden returns. Small nonidentity moves can also miss the tracked path, limiting power.",
+  "identities": [
+    0,
+    1,
+    4,
+    9
+  ],
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "paired": "same plaintext, q and nonidentity rows across four counts; nested uniformly shuffled identity-letter subset, row0 retained whenever count>=1",
+  "paired_sets": 10,
+  "power": "at least8/10 strict score9>score1 in EACH language; fixed statistic, no secondary rescue; read Eye ciphertext only after pass",
+  "seeds": "source131900000+1000*language_index+pair; key=source_seed+10000000",
+  "source": "unchanged1279 tree_source/source, T q=.75, full-copy projection and two S3 edits, two committed books/language alternating",
+  "statistic": "negative count of within-body equal-glyph returns at gaps4,7,...,40; collapse common reset-prefix occurrences using ciphertext LCP cuts; score9>score1 is correct, ties fail",
+  "zero_control": "Total identity count0 is impossible under the pinned practice T[0]=identity model. Only this arm unpins row0, retains legal even defect2/no-double moves. It supplies no pinned-model count0 claim."
+}
