@@ -18,12 +18,10 @@ def run_tags(tags,mode='full',reserve=180):
  return grade(done)if done else[]
 
 def warm_only():
- assert read(R/'STAGE1.json')['status']=='PASS';clock('stage2a_before')
- tags=[f'{lang}_{int(frac*100)}_{arm}_{seed}'for lang in ('fi','en')for frac in (.25,.1,0)for arm in ('NONE','TRUE','SHUFFLED')for seed in (1309001,1309002)]
- # At0% no prefix is available; its frozen work allocation transfers to
- # an equal second block of chronological sweeps, keeping about120s warm work.
- rows=run_tags(tags,'warm');dump('STAGE2A',dict(rows=rows,status='COMPLETE'if len(rows)==len(tags)else'TIME_LIMIT',zero_prefix_note='At0% no prefix phase: twice the frozen chronological sweeps, decided before any graded output.'))
- clock('stage2a_checkpoint',calls=len(rows));print('STAGE2A',len(rows),flush=True)
+ # Reuse the proven per-batch reporter; one36-tag receipt name would exceed
+ # the filesystem filename limit. Solver work and pilot ordering are unchanged.
+ from tc1309_warm_overlap import main
+ main()
 
 def pilot():
  assert read(R/'STAGE2A.json')['status']=='COMPLETE';clock('stage2b_before')

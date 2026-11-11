@@ -1,0 +1,28 @@
+{
+  "all_earlier_calls_completed_fixed_work": true,
+  "applied_before_any_full25percent_call": true,
+  "exact_replacements": [
+    {
+      "after": "max(1,LIMIT-clock('native_budget')-180)",
+      "before": "min(1800,LIMIT-clock('native_budget')-180)"
+    },
+    {
+      "after": "max(1,LIMIT-clock('controller_deadline')-120)",
+      "before": "max(1,min(1800,LIMIT-clock('controller_deadline')-120)-(time.monotonic()-beg))"
+    }
+  ],
+  "new_source": {
+    "bytes": 19602,
+    "path": "scripts/tc1309_run.py",
+    "sha256": "de95b7a3ca12bd5e30c8e4760009260148eb7c61e00321f8fae4f953122813f4"
+  },
+  "old_source": {
+    "bytes": 19638,
+    "path": "scripts/tc1309_run.py",
+    "sha256": "d79f1b83b33a5f1db94df637568c7c6dfaae2d24d854281e101fdc163559a1c6"
+  },
+  "old_source_reconstructs_exactly": true,
+  "reason": "Use the original absolute12600-second task deadline. Remove an arbitrary1800-second fallback and avoid subtracting elapsed time twice when reaping the second child late in the task.",
+  "solver_or_counts_changed": false,
+  "utc": "2026-11-11T09:03:11.566679+00:00"
+}

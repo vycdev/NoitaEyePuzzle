@@ -1,0 +1,46 @@
+{
+  "calibration": "Two identical concurrent fixed-work samples, counts calibrated once with maximum phase timings; no answer grading; freeze all future calls. Prefix-only uses twice the prefix work. Prefix-only respects the inherited480-sweep maximum.",
+  "chrono_steps": 158,
+  "ladder": {
+    "bytes": 4490,
+    "path": "scripts/tc1309_ladder.py",
+    "sha256": "2c9c12924545a5688473826c0b74e32c3d3cc829a60f8a5a684cb4a59dd6fa01"
+  },
+  "native": {
+    "bytes": 12573,
+    "path": "generated/tc1309/search.cpp",
+    "sha256": "405ec09fe89340bf7c77928bd21a88a5ab27e904420e5178e6358c68a031928b"
+  },
+  "prefix_steps": 333,
+  "proposals": 8392960,
+  "samples": [
+    {
+      "chrono_seconds": 3.7667017920175567,
+      "native_seconds": 12.85292179195676,
+      "prefix_seconds": 3.575856333016418,
+      "rounding_and_overhead": 1.114439000026323,
+      "tag": "cal1"
+    },
+    {
+      "chrono_seconds": 3.7886209168937057,
+      "native_seconds": 12.85464958299417,
+      "prefix_seconds": 3.604966208105907,
+      "rounding_and_overhead": 1.0771590839140117,
+      "tag": "cal2"
+    }
+  ],
+  "smoother": {
+    "bytes": 5239,
+    "path": "scripts/tc1309_soft.py",
+    "sha256": "7b0b7ba19db1ec152596f0c727bd01636d97b7ac60e7568d0f2a1b730478fcd7"
+  },
+  "source": {
+    "bytes": 19714,
+    "path": "scripts/tc1309_run.py",
+    "sha256": "aee1c4c09db4cad0d7ac60e1c0a2a2e916a52a4656c8afcb9e7532f9eabf11e6"
+  },
+  "target_seconds": 1200,
+  "utc": "2026-11-11T07:33:05.950334+00:00",
+  "watchdog": "Absolute original task deadline, with180s native /120s controller closeout reserve; no separate wall stopping of fixed work.",
+  "zero_known_rule": "When no prefix is supplied: omit prefix phase, double chronological sweeps; fixed before graded output."
+}

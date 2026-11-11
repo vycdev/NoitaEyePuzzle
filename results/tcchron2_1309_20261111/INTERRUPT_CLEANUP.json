@@ -1,0 +1,16 @@
+{
+  "exact_insertion": " def interrupted(*_):raise TimeoutError('OWN_CONTROLLER_TERMINATED')\n signal.signal(signal.SIGTERM,interrupted)\n",
+  "new": {
+    "bytes": 19714,
+    "path": "scripts/tc1309_run.py",
+    "sha256": "aee1c4c09db4cad0d7ac60e1c0a2a2e916a52a4656c8afcb9e7532f9eabf11e6"
+  },
+  "numerical_solver_and_fixed_work_unchanged": true,
+  "old": {
+    "bytes": 19602,
+    "path": "scripts/tc1309_run.py",
+    "sha256": "de95b7a3ca12bd5e30c8e4760009260148eb7c61e00321f8fae4f953122813f4"
+  },
+  "reason": "On controller SIGTERM raise through the existing child finally block, which kills and waits for its own native child. Avoid an orphan if the global budget interrupts a batch.",
+  "utc": "2026-11-11T10:13:34.872774+00:00"
+}

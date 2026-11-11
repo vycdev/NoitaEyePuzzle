@@ -156,6 +156,8 @@ def warm(tag,counts,prefix_only=False):
  return wp
 
 def solve(tag,mode):
+ def interrupted(*_):raise TimeoutError('OWN_CONTROLLER_TERMINATED')
+ signal.signal(signal.SIGTERM,interrupted)
  priority();clock('solve_before',solver=True,tag=tag,mode=mode);beg=time.monotonic()
  counts=dict(prefix_steps=20,chrono_steps=10,proposals=100000)if mode=='cal'else read(R/'WORK.json')
  wp=warm(tag,counts,mode=='prefix');stem=G/'outputs'/tag;p=read(G/'inputs'/(tag+'.json'))

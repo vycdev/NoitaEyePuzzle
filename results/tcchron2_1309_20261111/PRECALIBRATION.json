@@ -1,0 +1,27 @@
+{
+  "calibrate_once": true,
+  "chrono_steps": 10,
+  "prefix_steps": 20,
+  "proposals": 100000,
+  "seeds": [
+    1309001,
+    1309002,
+    1309003
+  ],
+  "smoother": {
+    "bytes": 5239,
+    "path": "scripts/tc1309_soft.py",
+    "sha256": "7b0b7ba19db1ec152596f0c727bd01636d97b7ac60e7568d0f2a1b730478fcd7"
+  },
+  "source": {
+    "bytes": 19454,
+    "path": "scripts/tc1309_run.py",
+    "sha256": "e98661aa394a222447a335f914a0dc72a21ae1f2044364152fe995118f6deadb"
+  },
+  "stage1": "At least2of3 TRUE seeds; one prefix-only seed1309001. Failure stops all lower stages.",
+  "stage2a": "EN/FI25,10,0; NONE/TRUE/cleanSHUFFLED;2seeds warm only",
+  "stage2b": "FI25 and EN25 NONE/TRUE2seeds; lift=one more passing seed OR median correct+150",
+  "stage3": "SHUFFLED2 on lifted cells, same lift rule; TRUE10 then0, stop first rung without pass; at lowest TRUE pass DETECTED2 plus shuffled-corpus TRUE null; time permitting",
+  "success": ">=1007/1027 AND legal all-nine physical replay satisfying crib and arm ties",
+  "utc": "2026-11-11T07:32:25.458517+00:00"
+}

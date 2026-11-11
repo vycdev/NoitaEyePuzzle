@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1309 -->
+## Daily summary — November 11, 2026, step1309
+
+We fixed the amount of work per practice-message search so repeating the same starting choices produces the same answer.
+The repeat check gave identical answers, and the easier English control passed 3 of three tries.
+With a quarter of the letters provided, searches succeeded in 0 of 4 English tries and 0 of 4 Finnish tries.
+The repeat clues met our rule for useful improvement in 0 of two languages.
+The real puzzle was untouched, and the next task is to make the first card-move guesses obey the exact puzzle rules.
+<!-- END_DAILY_STEP1309 -->
+
 <!-- BEGIN_DAILY_STEP1307 -->
 ## Daily summary — November 11, 2026, step1307
 
@@ -29000,3 +29010,67 @@ The98 published post-divergence agreements supply no new hard equality under the
 Full report: notes/PDTIES_20261111.md. Compact receipts: results/pdties_1306_20261111/. Bulk: generated/pt1306/. Fact55 and the solver constraint line are in notes/EYE_FACTS.md; shared lane1 ledgers/maps are untouched.
 
 NEXT: Test the calibrated soft ties against no-tie controls on fresh copies-only synthetic solver packets.
+
+
+<!-- FOLDED1309 notes/pending/step1305_IDEAS_ROWS.md 1fc5969c1292643302b8cecac1353ba76dd9edbfd5cb71980d3a39843498ae7a -->
+The exact solver finished none of the six practice puzzles from verified partial card names, and two controls also failed with every name supplied, so its search power remains the main limitation. No new readable text appeared, the clock consensus rule made 164 wrong guesses, and the tracked result at 83 cards did not advance.
+
+|Step|Tier|Hypothesis / expected observation|Test|Result|Evidence|
+|---|---|---|---|---|---|
+|1305a|Tier1|Correct partial names may unlock a whole puzzle key|Six dev plants; oracle, blind, two random-count controls,3wrong pins,A|UNCLEAR: oracle0/6; caps remain UNKNOWN|notes/TCPARTIAL_20261111.md;results/tcpartial_1305_20261111/STAGE1.json|
+|1305b|Tier1|Maximum consistent clocks may identify untouched names|Frozen all-different optimum, forced edges with support≥2|NOTHING:93correct/164wrong pins; blind completion0/6|results/tcpartial_1305_20261111/STAGE0.json|
+|1305c|Tier1|One-crossing equations may add correct names|Exact global L1249 CP and excluded-value proofs; same completion cap|UNCLEAR: oracle0/6, sound blind0/6; no fresh condition|results/tcpartial_1305_20261111/STAGE2.json;results/tcpartial_1305_20261111/STAGE2_RERUN.json|
+|1305d|Tier1|Full names should isolate move-completion power|First dev plant per size; same 360 s cold exact solver, no moves supplied|UNCLEAR:0/2; partial-name sufficiency remains UNKNOWN|results/tcpartial_1305_20261111/FULL_NAMES.json;results/tcpartial_1305_20261111/FULL_NAME_FREEZE.json|
+
+
+<!-- FOLDED1309 notes/pending/step1308_IDEAS_ROWS.md 879074650a807ed3f8c7db44eaa6be9ae4efd44dccb81f3ce09c1bb5ac4af776 -->
+# Step1308 pending Tier1 rows
+
+The joint shape pilot cannot reliably distinguish a blank field followed by resumed text from the existing source models at Eye geometry. Its required stop leaves every new Eye joint p-value unavailable, with no new tie, template skeleton or readable Eye text.
+
+|Tier|Step / test|Result|Scope / receipt|
+|---|---|---|---|
+|1|1308-PDSHAPE-PINS|864 profile rows/98 cells exact;2 seeded arms bit-exact;19 initial round trips|[Report](PDSHAPE_20261111.md), results/pdshape_1308_20261111/STAGE0.json|
+|1|1308-PDSHAPE-SOURCE|354 arms;3,084,756 training/calibration/pilot packets; B/P/T separation fails8/10 criterion after Holm354|NO_VERDICT; main 0; Eye joint p=N/A all families; results/pdshape_1308_20261111/PILOT.json|
+|1|1308-PDSHAPE-WIDTH|EN fixed8, e=0: L→W16 10/10, W16→L 0/10; FI fixed8, e=0: L→W16 10/10, W16→L 0/10|Synthetic diagnostic only; no Eye width/field range, skeleton or new hard tie;651 classes remain|
+|1|1308-PDSHAPE-REPLAY|1081 independent source/key/physical packets;1253160 Holm values and all scalar/joint margins replay|No Eye key fit/decoder/recovery credit; results/pdshape_1308_20261111/VERIFICATION.json|
+
+
+<!-- FOLDED1309 notes/pending/step1310_IDEAS_ROWS.md b394fc8fc5975004d89b9ce3c01b895e84a772e1f8d6829e1ec6cb57041d9c33 -->
+# Step 1310 — Tier 1 rows for lane 1
+
+|Step|Tier|Idea|Result|Evidence|
+|---|---|---|---|---|
+|1310|1|Intersect every minimum physical-cell repair before forming Eye copy classes|S3 core 724/641 pairs; union 649/798;111 branch-dependent positions. Capped U core 611/1081; union 537/1260;95 varying. Common core 724/641. All cores pass necessary closure.|notes/TIECORE_20261111.md; results/tiecore_1310_20261111/STAGE1.json|
+|1310|1|Measure blind detector/repair position-pair contamination on Eye-faithful practice puzzles|pilot 60; (a) selected 0/59 zero-wrong, 703.80 mean classes; (b) intersection 0/59 zero-wrong, 768.29 mean classes; (c) random 0/59 zero-wrong, 704.00 mean classes. No 95%-zero-wrong rule; caps 23; main 0, mandatory pilot stop. No readable Eye text or gate credit.|results/tiecore_1310_20261111/TIE_CORE.json; results/tiecore_1310_20261111/CALIBRATION.csv|
+
+We found which copy-based letter ties survive every equally small repair, leaving 724 conditional letter classes instead of 651. Fresh practice messages show that selecting or intersecting minimal repairs can still impose wrong letter ties, so the exact solver must keep this source premise conditional.
+
+
+<!-- FOLDED1309 notes/pending/step1311_IDEAS_ROWS.md 0f46ec1deaceb107c2194838f285a2f879708b72b9206b4eebc966143cad4721 -->
+# Step1311 — TIETRIM — pending lane1 integration
+
+|Tier|Hypothesis / test|Result|Evidence|
+|---|---|---|---|
+|1|Replay1310 and attribute wrong transitive ties to the first wrong selected-branch link.|CONTROLLED ATTRIBUTION: all6271 wrong pairs fall in spurious/alignment, overextension or unpunctured-edit categories; no other root. Repair minima exceed2 in21/59 cases.|notes/TIETRIM_20261111.md; results/tietrim_1311_20261111/CAUSES.json|
+|1|Eight blind trimming rules; select≥58/60 zero-wrong and≥30 Eye copy ties beyond background.|NO QUALIFYING RULE / MANDATORY FRESH STOP; diagnostic trim4_redundant 46/60, Eye 51 copy ties/850 classes; fresh not run.|results/tietrim_1311_20261111/TRADEOFF.csv; results/tietrim_1311_20261111/SAFE_TIES.json|
+
+Detected copy errors arise from window extensions, spurious alignments and unpunctured source edits, so the minimum chart-repair count need not equal the number of planted edits. None of the eight rules qualifies for the fresh test, and no readable Eye text or Eye key fit appeared.
+
+
+<!-- BEGIN_TCCHRON2_1309 -->
+### TCCHRON2 — step1309
+
+|Tier|Hypothesis|Expected observation/test|Result/scope|
+|---|---|---|---|
+|1|Fixed work makes the chronological tie-aware small-deck control reproducible over runs and robust over seeds.|Repeat1309001 twice bitwise; TRUE EN75 seeds1309001–3 require2/3 passes; prefix-only seed1309001; ≥1007 plus legal all-nine replay.|UNCLEAR: The fixed-work warm start does not establish the required NONE-versus-TRUE lift at 25%. [Report](TCCHRON2_20261111.md).|
+|1|True ties replace supplied letters at 25%, then10% and0%.|Warm-only EN/FI NONE/TRUE/SHUFFLED2seeds per cell; full25% NONE/TRUE2seeds; lift=one extra pass or150 median characters.|UNCLEAR: conditional results in report and SUMMARY. No Eye fit, family exclusion or recovery-gate credit.|
+
+Numerical line: TRUE75% 3/3; median1027/1027; warm[1027, 1027, 1027]; prefix1027/1027. Repeated seed bitwise identical.
+
+|Date|Step|Solver|Version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1309|Fixed-work chronological1266+1283/1301|Narrow L1249,names unknown,p29;NONE/TRUE/DETECTED|NONE EN:none,FI:none; TRUE EN:75%control,FI:none; DETECTED EN:unrun,FI:unrun; this run only|8,392,960 proposals+fixed sweeps;1200s calibration target;12600s total;2workers|
+
+NEXT: Build joint legal rounding of the FI25% smoother, enforcing shared letters and card moves together.
+<!-- END_TCCHRON2_1309 -->

@@ -1,0 +1,11 @@
+{
+  "algorithm_or_input_changes": false,
+  "rule": "After all3TRUE outputs sealed and graded passing, run one warm-only worker alongside the independent prefix-only comparison. Switch to two warm workers only after STAGE1.json exists and prefix controller has been reaped. Full pilot still waits for both completed stages.",
+  "source": {
+    "bytes": 2330,
+    "path": "scripts/tc1309_warm_overlap.py",
+    "sha256": "fc4f34756070ccad95c3a1c93a66dd66dbe127ce14da23d16fac6d3ea862b2c7"
+  },
+  "utc": "2026-11-11T08:15:06.561492+00:00",
+  "workers_max": 2
+}

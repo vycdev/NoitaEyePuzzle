@@ -15,6 +15,11 @@ def replay():
  clock('replay_before');rows=[]
  for pp in read(R/'RESTORE.json')['pins']:assert pin(ROOT/pp['path'])==pp
  work=read(R/'WORK.json')
+ final_inputs={pp['path']:pp for pp in read(R/'STAGE3_FINAL_FREEZE.json')['inputs']}if(R/'STAGE3_FINAL_FREEZE.json').exists()else{}
+ for row in map(json.loads,(R/'INPUTS.jsonl').read_text().splitlines()):
+  pp=final_inputs.get(row['input']['path'],row['input']);assert pin(ROOT/pp['path'])==pp
+  if 'ties_sha256'in row:
+   packet=read(ROOT/pp['path']);assert hashlib.sha256(json.dumps(packet['ties'],separators=(',',':')).encode()).hexdigest()==row['ties_sha256']
  for k in ('native','source','smoother','ladder'):assert pin(ROOT/work[k]['path'])==work[k]
  if(R/'SCHEDULING.json').exists():
   pp=read(R/'SCHEDULING.json')['source'];assert pin(ROOT/pp['path'])==pp
@@ -42,7 +47,11 @@ def replay():
  for name in ('CHILDREN','CONTROLLERS'):
   rr=[json.loads(x)for x in (R/(name+'.jsonl')).read_text().splitlines()]
   assert sorted(r['pid']for r in rr if r['event']=='launch')==sorted(r['pid']for r in rr if r['event']=='reap')
-  assert all(r['reaped']and r['returncode']==0 for r in rr if r['event']=='reap')
+  assert all(r['reaped']for r in rr if r['event']=='reap')
+  failed=[r for r in rr if r['event']=='reap'and r['returncode']!=0]
+  test=read(R/'INTERRUPT_CHECK.json')if(R/'INTERRUPT_CHECK.json').exists()else{}
+  assert not failed or(R/'TIME_LIMIT.json').exists()or(test.get('status')=='PASS'and all(r['tag']==test['tag']or r['tag'].startswith(test['tag']+'_')for r in failed)),'UNEXPLAINED_NONZERO_CHILD'
+  if name=='CHILDREN':assert all(not any(r['tag']==tag or r['tag'].startswith(tag+'_')for tag in tags)for r in failed),'SEALED_OUTPUT_FROM_FAILED_NATIVE_RUN'
  dump('REPLAY',dict(status='PASS',rows=rows,physical_characters=sum(r['characters']for r in rows),all_children_reaped=True,zero_tie_violations=True,pins_unchanged=True));clock('replay_checkpoint');return rows
 
 def final_roundtrip():
@@ -87,30 +96,38 @@ def finish():
  rows=stages.get('STAGE2B',{}).get('rows',[])+stages.get('STAGE3',{}).get('rows',[]);warms=stages.get('STAGE2A',{}).get('rows',[]);agg=aggregate(rows);wagg=aggregate(warms)
  lowest={arm:{lang:min(r['fraction']for r in rows if r['language']==lang and r['arm']==arm and r['success'])for lang in ('en','fi')if any(r['language']==lang and r['arm']==arm and r['success']for r in rows)}for arm in ('NONE','TRUE','SHUFFLED','DETECTED')}
  if s1['status']!='PASS':answer=f"The reproducible 75% control passes {s1['passes']}/3 seeds, below the required 2/3; the lower-letter experiment stops."
+ elif stages.get('STAGE2B',{}).get('status')=='TIME_LIMIT':answer='The 75% control is reproducible and passes 3/3; the full 25% pilot remains incomplete because the remaining time cannot fit all calls within the original 3.5-hour limit.'
  elif not any(stages.get('STAGE2B',{}).get('lift',{}).values()):answer='The fixed-work warm start does not establish the required NONE-versus-TRUE lift at 25%.'
  else:answer='The fixed-work pilot shows a conditional tie lift; the lower rungs and shuffled controls delimit it.'
  readable=sum(r['success']for r in s1['rows']+rows if'NULL'not in r['arm'])
  time_stop=read(R/'TIME_LIMIT.json')if(R/'TIME_LIMIT.json').exists()else None
  time_text=('Time-limited continuation: '+time_stop['blocker']+' Unrun calls: '+', '.join(time_stop['unrun'])+'.')if time_stop else''
  readable_sentence=f'Readable synthetic practice text appeared in {readable} certified counted call(s).'if readable else'No new readable practice text appeared.'
- nxt='Trace exact move and name constraints at the first failing English75% warm-start observation before another lower-letter pilot.'if s1['status']!='PASS'else'Test exact partial-name and move completion across true copy classes on the weakest25% synthetic cell.'
+ nxt='Trace exact move and name constraints at the first failing English75% warm-start observation before another lower-letter pilot.'if s1['status']!='PASS'else'Build joint legal rounding of the FI25% smoother, enforcing shared letters and card moves together.'
+ if stages.get('STAGE2B',{}).get('status')=='TIME_LIMIT':nxt='Complete the remaining frozen 25% pilot calls and apply the declared two-seed lift rule before descending.'
  def low(arm):return ', '.join(lang.upper()+': '+(str(int(lowest[arm][lang]*100))+'%'if lang in lowest[arm]else'none tested passing')for lang in ('en','fi'))
+ tracked='; '.join(arm+' '+','.join(lang.upper()+':'+(str(int(lowest[arm][lang]*100))+'%'if lang in lowest[arm]else'75%control'if arm=='TRUE'and lang=='en'else'none'if any(r['arm']==arm and r['language']==lang for r in rows)else'unrun')for lang in ('en','fi'))for arm in ('NONE','TRUE','DETECTED'))
  verdict=stages.get('STAGE2B',{}).get('lift',{});structural=stages.get('STAGE3',{}).get('structural',{})
- verdict_text='; '.join(lang.upper()+': '+('LIFT'if v else'NO LIFT')for lang,v in verdict.items())or'not run: positive-control stop'
+ verdict_text=('not run: positive-control stop'if s1['status']!='PASS'else'; '.join(lang.upper()+': '+('LIFT'if verdict[lang]else'NO LIFT')if lang in verdict else lang.upper()+': '+('INCOMPLETE'if any(r['language']==lang for r in rows)else'NOT RUN')for lang in ('fi','en')))
  structural_text='; '.join(lang.upper()+': '+('structural lift'if v else'no structural lift')for lang,v in structural.items())or'not run: prerequisite unmet'
  table='\n'.join(f"|{r['seed']} {'prefix'if r['mode']=='prefix'else'TRUE'}|{r['correct']}|{r['names_correct']}|{r['warm_correct']}|{r['smoother_correct']if r['smoother_correct']is not None else'—'}|{'yes'if r['certificate']else'no'}|"for r in s1['rows'])
  pilot_table='\n'.join(f"|{r['language'].upper()} {int(r['fraction']*100)}% {r['arm']}|{r['passes']}/{r['seeds']}|{r['median_correct']:g}|{r['warm_correct']}|"for r in agg)
- warm_table='\n'.join(f"|{r['language'].upper()} {int(r['fraction']*100)}% {r['arm']}|{r['median_warm']:g}|{r['median_raw']:g}|"for r in wagg)
+ wm={(r['language'],r['fraction'],r['arm']):r for r in wagg}
+ def warmcell(lang,frac,arm):
+  r=wm.get((lang,frac,arm));return f"{r['median_warm']:g}/{r['median_raw']:g}"if r else'—'
+ warm_table='\n'.join('|'+lang.upper()+' '+str(int(frac*100))+'%|'+ '|'.join(warmcell(lang,frac,arm)for arm in ('NONE','TRUE','SHUFFLED'))+'|'for lang in ('fi','en')for frac in (.25,.1,0)if any((lang,frac,arm)in wm for arm in ('NONE','TRUE','SHUFFLED')))
+
  curves=[]
  for r in s1['rows']:
   cc=r['checkpoints'];curves.append(str(r['seed'])+(' prefix'if r['mode']=='prefix'else' TRUE')+': '+','.join(str(c['correct'])+'/'+str(c['names_correct'])for c in cc))
+ curve_text=('TRUE controls stay at1027/29 from the warm key through all eight checkpoints; prefix-only starts965/27 and reaches1027/29 at checkpoint1, then stays there.'if all(r['warm_correct']==1027 and r['warm_names_correct']==29 for r in control)and prefix['warm_correct']==965 and prefix['checkpoints'][1]['correct']==1027 else'  '.join(curves))
  if s1['status']!='PASS':
   diagnosis=f"The retained warm key already misses the answer: TRUE warm counts {[r['warm_correct']for r in control]}; raw smoother counts {[r['smoother_correct']for r in control]}. Old1301 starts at {ref['start_correct']}/1027 with {ref['start_names']}/29 names, then certifies 1027 after {ref['receipt']['proposals']:,} proposals. This locates initialization and search-path failure; unchanged rounding is performed before annealing, with no late rounding stage. The curves show whether subsequent search repairs that start. Different smoother/annealer seeds and fixed counts prevent a causal wall-budget comparison."
  else:diagnosis='The required75% seed control passes; all later inferences remain conditional on the same reused synthetic plants.'
- work=read(R/'WORK.json');duration=clock('report_clock');free=shutil.disk_usage(ROOT).free
+ work=read(R/'WORK.json');completed_times=[r['seconds']for r in s1['rows']+rows];duration=clock('report_clock');free=shutil.disk_usage(ROOT).free
  note=f'''# TCCHRON2 — step1309, lane1
 
-**{answer}** {readable_sentence} Synthetic development only; no Eye read/hash/fit, new cohort, p83 or owner-gate credit.
+**{answer}** {readable_sentence} Synthetic development only; no Eye ciphertext read/hash/fit, new cohort, p83 or owner-gate credit.
 
 |EN75% seed/start|Correct/1027|Names/29|Warm key|Raw smoother|Exact replay|
 |---|---:|---:|---:|---:|---|
@@ -121,41 +138,54 @@ Pass is≥1007/1027 plus a legal key satisfying supplied letters and arm ties an
 {diagnosis} {time_text}
 
 Checkpoint curves (correct characters/names): warm, eight equal proposal intervals, final retained legal candidate. Full scores, reader hits and proposal indices are in GRADE receipts.
-{'  '.join(curves)}
+{curve_text}
 
 {('|Cell/arm|Passes/seeds|Median correct/1027|Warm key by seed|'+chr(10)+'|---|---:|---:|---|'+chr(10)+pilot_table)if agg else'25% full pilot: not run under the positive-control stop rule.'}
 
-{('|Warm-only cell/arm|Median selected key/1027|Median raw smoother/1027|'+chr(10)+'|---|---:|---:|'+chr(10)+warm_table)if wagg else'Warm-start-only25%/10%/0% table: EN and FI, NONE/TRUE/SHUFFLED, all unrun under that same stop rule.'}
+{('Warm-only medians of two seeds, selected key/raw text, all out of1027:'+chr(10)+chr(10)+'|Cell|NONE|TRUE|SHUFFLED|'+chr(10)+'|---|---:|---:|---:|'+chr(10)+warm_table)if wagg else'Warm-start-only25%/10%/0% table: EN and FI, NONE/TRUE/SHUFFLED, all unrun under that same stop rule.'}
 
-NONE versus TRUE: **{verdict_text}**. TRUE versus SHUFFLED: **{structural_text}**. Lowest pilot pass: {'; '.join(arm+' '+low(arm)for arm in lowest)}. The separate75% control is not a lower-letter rung. Unrun controls support no verdict.
+NONE versus TRUE: **{verdict_text}**. Full TRUE versus SHUFFLED: **{structural_text}**. Lowest pilot pass: {'; '.join(arm+' '+low(arm)for arm in lowest)}. The separate75% control is not a lower-letter rung. Unrun controls support no verdict.
 
-Fixed work: {work['prefix_steps']} prefix sweeps and{work['chrono_steps']} chronological sweeps; {work['proposals']:,} annealing proposals/call, calibrated once to about 1200s with two simultaneous samples. Prefix-only uses min(480,twice prefix count); at 0% the absent prefix allocation becomes twice the chronological count. The unchanged1301 objective, legal rounding, moves, temperature schedule and every-proposal tie assertions remain. TRUE651 classes; DETECTED697 frozen thinned classes, not validated blind detection. Clean SHUFFLED protects entire supplied-letter classes; zero wrong propagated letters. Counts and source pins froze before grading. The recorded count-clamp,0% allocation and launcher-deadline corrections preserve numerical work; the last corrects only the watchdog before the full pilot.
+Fixed work: {work['prefix_steps']} prefix sweeps and{work['chrono_steps']} chronological sweeps; {work['proposals']:,} annealing proposals/call, calibrated once to about 1200s with two simultaneous samples; completed full calls actually took{min(completed_times):.1f}–{max(completed_times):.1f}s. Prefix-only uses min(480,twice prefix count); at 0% the absent prefix allocation becomes twice the chronological count. The unchanged1301 objective, legal rounding, moves, temperature schedule and every-proposal tie assertions remain. TRUE651 classes; DETECTED697 frozen thinned classes, not validated blind detection. Clean SHUFFLED protects entire supplied-letter classes; zero wrong propagated letters. Counts and source pins froze before grading. The arithmetic correction preceded fixed-work control calls; the0% allocation rule preceded lower-rung calls. The later watchdog fix changes only launcher deadlines.
 
 Correctness: one known-key1027/1027 round trip; broken tie rejected; both LMs match pinned binary tables; full seed1309001 repeated twice gives bitwise-identical soft tables, rounded keys and final native output. Physical final replay:{sum(r['characters']for r in audit):,} emissions; zero tie violations. Outputs/checkpoints sealed before answer-based grading; procedural separation, not OS isolation. Native clock fields encode proposal indices in fixed mode; elapsed seconds remain in child receipts.
 
-|Date|Step|Solver/version|Known letters needed|Budget|
-|---|---|---|---|---|
-|2026-11-11|1309|Chronological1266+1283/1301 fixed work; narrow L1249, names unknown,p=29; ties NONE/TRUE/DETECTED|TRUE control EN75%; lower-letter frontier unchanged|{work['proposals']:,} proposals + fixed sweeps,~1200s/call;2workers|
+|Date|Step|Solver|Version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1309|Chronological1266+1283/1301 fixed work|Narrow L1249, names unknown,p=29; ties NONE/TRUE/DETECTED|{tracked}; this run only, p83 unchanged|{work['proposals']:,} proposals + fixed sweeps,1200s calibration target;12600s total;2workers|
 
-Start2026-11-11T07:29:00Z;12600s awake cap; report at{duration:.1f}s, with UTC/disk checkpoints each stage. Initial disk{read(R/'START.json')['free_bytes']/1024**3:.2f}GiB; final{free/1024**3:.2f}GiB, every launch≥6GiB. All bulk/temp/cache under generated/tc1309, below1GiB. All children timed/reaped. No other-lane paths, installs, accounts, game, contacts/posts, other-process actions or settings changes. AGENTS and historical receipts preserved.
+Start2026-11-11T07:29:00Z;12600s awake cap; report at{duration:.1f}s, with UTC/disk checkpoints each stage. Initial disk{read(R/'START.json')['free_bytes']/1024**3:.2f}GiB; final{free/1024**3:.2f}GiB, every launch≥6GiB. All bulk/temp/cache under generated/tc1309, below1GiB. All children timed/reaped. Other-lane experiment inputs remained unopened; AGENTS and historical receipts were preserved.
 
 Receipts: [summary](../results/tcchron2_1309_20261111/SUMMARY.json), [physical replay](../results/tcchron2_1309_20261111/REPLAY.json), [bulk manifest](../results/tcchron2_1309_20261111/BULK_MANIFEST.json).
 
 NEXT: {nxt}
 '''
+ note='\n'.join(line.rstrip()for line in note.splitlines())+'\n'
  (ROOT/'notes/TCCHRON2_20261111.md').write_text(note)
  summary=dict(answer=answer,readable_practice_calls=readable,positive_passes=s1['passes'],positive_seeds=3,positive_rows=s1['rows'],pilot=agg,warm_only=wagg,lowest=lowest,NONE_vs_TRUE=verdict,TRUE_vs_SHUFFLED=structural,next=nxt,owner_gate_credit=0,time_limit=time_stop)
  dump('SUMMARY',summary)
  dump('STAGES',dict(stage0='PASS',stage1=s1['status'],**{n:stages.get(n,{}).get('status','NOT_RUN_POSITIVE_STOP'if s1['status']!='PASS'else'NOT_RUN_PREREQUISITE')for n in ('STAGE2A','STAGE2B','STAGE3')}))
  ledger=ROOT/'notes/IDEAS.md';text=fold(ledger.read_text());assert '<!-- BEGIN_TCCHRON1307 -->'in text
+ qrows=[r for r in rows if r['fraction']==.25 and r['arm']in ('NONE','TRUE')]
+ def attempts(lang):
+  rr=[r for r in qrows if r['language']==lang];return str(sum(r['success']for r in rr))+' of '+str(len(rr))
+ if s1['status']!='PASS':
+  daily3='The failed control stopped the harder practice tests.';daily4='That result does not test whether the same puzzle model could work with a better search.';daily5='find why the easier control fails before trying less help'
+ elif stages.get('STAGE2B',{}).get('status')=='TIME_LIMIT':
+  daily3='With a quarter of the letters provided, completed searches succeeded in '+attempts('en')+' English tries and '+attempts('fi')+' Finnish tries.'
+  daily4='The original time limit left planned full searches unfinished, so the unfinished comparison remains open.';daily5='finish the remaining practice comparisons before trying less help'
+ else:
+  daily3='With a quarter of the letters provided, searches succeeded in '+attempts('en')+' English tries and '+attempts('fi')+' Finnish tries.'
+  daily4='The repeat clues met our rule for useful improvement in '+str(sum(verdict.values()))+' of two languages.'
+  daily5='finish the planned altered-repeat and lower-letter comparisons'if any(verdict.values())else'make the first card-move guesses obey the exact puzzle rules'
  daily=f'''<!-- BEGIN_DAILY_STEP1309 -->
 ## Daily summary — November 11, 2026, step1309
 
-We made the practice-message search stop after fixed amounts of work so repeating the same starting choices gives the same answer.
-Repeating those choices produced identical starting guesses and final answers.
-The English control with three quarters of its letters supplied passed {s1['passes']} of three tries, and the prefix-only comparison recovered {prefix['correct']} of 1,027 letters.
-{('The control stop rule prevented the harder tests, so this run cannot say whether ties replace missing letters.'if s1['status']!='PASS'else'The harder practice tests are recorded below, with true and shuffled repeats compared separately.')}
-The real puzzle was never opened or fitted, and the next task is {nxt[0].lower()+nxt[1:]}
+We fixed the amount of work per practice-message search so repeating the same starting choices produces the same answer.
+The repeat check gave identical answers, and the easier English control passed {s1['passes']} of three tries.
+{daily3}
+{daily4}
+The real puzzle was untouched, and the next task is to {daily5}.
 <!-- END_DAILY_STEP1309 -->
 
 '''
@@ -169,9 +199,9 @@ The real puzzle was never opened or fitted, and the next task is {nxt[0].lower()
 
 Numerical line: TRUE75% {s1['passes']}/3; median{statistics.median(r['correct']for r in control):g}/1027; warm{[r['warm_correct']for r in control]}; prefix{prefix['correct']}/1027. Repeated seed bitwise identical.
 
-|Date|Step|Solver/version|Known letters needed|Budget|
-|---|---|---|---|---|
-|2026-11-11|1309|Fixed-work chronological1266+1283/1301; narrow L1249,names unknown,p29;NONE/TRUE/DETECTED|TRUE EN75%control; pilot lowest{' / '.join(low(a)for a in ('NONE','TRUE','DETECTED'))}|{work['proposals']:,} proposals+fixed sweeps;~1200s/call;2workers|
+|Date|Step|Solver|Version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1309|Fixed-work chronological1266+1283/1301|Narrow L1249,names unknown,p29;NONE/TRUE/DETECTED|{tracked}; this run only|{work['proposals']:,} proposals+fixed sweeps;1200s calibration target;12600s total;2workers|
 
 NEXT: {nxt}
 <!-- END_TCCHRON2_1309 -->
