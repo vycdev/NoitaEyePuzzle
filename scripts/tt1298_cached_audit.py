@@ -18,6 +18,23 @@ def run():
     try:
         for row in read(OLD/'PROTOCOL.json')['pins']:assert pin(ROOT/row['path'])==row
         audit()
+        # The frozen protocol explicitly treats an already closed gap as
+        # reached. The generic negative-slope helper returns None for a flat
+        # zero curve; correct that reporting degeneracy without changing any
+        # pilot, threshold, selected state or recovery-override decision.
+        v=read(R/'VERDICT.json');original_verdict=json.loads(json.dumps(v));fixed=[]
+        for rung in v['rungs']:
+            for row in rung['runs']:
+                tr=read(R/(row['tag']+'_TRAJECTORY.json'))['rows']
+                if row['legal'] and row['correct']>=1007 and all(x['gap']<=0 for x in tr if 300<=x['t']<=2400):
+                    row['crossing_worker_seconds']=300.;fixed.append(row['tag'])
+            slower=next(x for x in rung['runs'] if x['seed']==rung['slower_seed'])
+            rung['condition_b']=slower['crossing_worker_seconds'] is not None and slower['crossing_worker_seconds']<=50400
+            assert rung['qualifies']==((rung['condition_a'] and rung['condition_b']) or rung['certified_recovery_override'])
+        if fixed:
+            bytag={x['tag']:x for r in v['rungs'] for x in r['runs']};v['runs']=[bytag[x['tag']] for x in v['runs']]
+            dump('VERDICT_GENERIC_HELPER',original_verdict);dump('VERDICT',v)
+            dump('ZERO_GAP_EVALUATION',dict(rule_unchanged=True,qualification_unchanged=True,selected_rung_unchanged=True,already_closed_by_seconds=300,tags=fixed,reason='Flat nonpositive gaps from certified recoveries are already closed, as the frozen protocol explicitly states.'))
         m=read(R/'BULK_MANIFEST.json')
         m['regeneration']=[f'{PY} -B scripts/tt1298_setup.py','TMPDIR=generated/tt1298/tmp CLANG_MODULE_CACHE_PATH=generated/tt1298/cache/clang clang++ -O3 -std=c++17 scripts/tt1298_search.cpp -o generated/tt1298/search',*[f'{PY} -B scripts/tt1298_run.py {stage}' for stage in ('stage0','freeze','pilot')],f'{PY} -B scripts/tt1298_cached_audit.py']
         m['audit_adapter']=pin(Path(__file__))
