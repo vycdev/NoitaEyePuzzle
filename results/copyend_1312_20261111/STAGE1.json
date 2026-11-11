@@ -1,0 +1,637 @@
+{
+  "categories": {
+    "overextension_cells": {
+      "cells": 1337,
+      "forward_tested": 37,
+      "forward_tested_share": 0.027673896783844427,
+      "in_untested_end_tail": 1221,
+      "in_untested_end_tail_share": 0.9132385938668661,
+      "reverse_tested": 26,
+      "reverse_tested_share": 0.01944652206432311,
+      "tested_either": 63,
+      "tested_either_share": 0.04712041884816754,
+      "wrong_cells": 1143,
+      "wrong_in_untested_end_tail": 1100
+    },
+    "spurious_or_misaligned_cells": {
+      "cells": 568,
+      "forward_tested": 21,
+      "forward_tested_share": 0.03697183098591549,
+      "in_untested_end_tail": 418,
+      "in_untested_end_tail_share": 0.7359154929577465,
+      "reverse_tested": 14,
+      "reverse_tested_share": 0.02464788732394366,
+      "tested_either": 35,
+      "tested_either_share": 0.061619718309859156,
+      "wrong_cells": 502,
+      "wrong_in_untested_end_tail": 389
+    },
+    "true_copy_cells": {
+      "cells": 18750,
+      "forward_tested": 2940,
+      "forward_tested_share": 0.1568,
+      "in_untested_end_tail": 2487,
+      "in_untested_end_tail_share": 0.13264,
+      "reverse_tested": 2958,
+      "reverse_tested_share": 0.15776,
+      "tested_either": 5635,
+      "tested_either_share": 0.3005333333333333,
+      "wrong_cells": 158,
+      "wrong_in_untested_end_tail": 32
+    }
+  },
+  "control_replicates_per_window": 256,
+  "control_scope": "Uniform starts in the same two bodies, same length; original start pair excluded. Includes other genuine alignments. Whole-bijection survival and at-least-observed passed-test count give smoothed descriptive chance-pass likelihood; not a detector-selection-adjusted p-value.",
+  "labels": "A forward/reverse test sees a previously seen glyph on either side in that direction. Both glyphs new gives no test. All detected tests pass. True-copy label uses full projected pre-edit components; overextension requires the1311 >=24 parent match; others spurious/misaligned.",
+  "observed": {
+    "cells": 20655,
+    "forward_passed": 2998,
+    "forward_tested": 2998,
+    "reverse_tested": 2998,
+    "tested_either": 5733
+  },
+  "overextension_pair_coverage": {
+    "a_selected": {
+      "forward_untested": 2707,
+      "pairs": 2709,
+      "remaining_forward_tested": 2,
+      "remaining_tested_either": 3,
+      "share": 0.9568106312292359,
+      "tail_covered": 2592,
+      "untested_either_direction": 2706
+    },
+    "b_intersection": {
+      "forward_untested": 1374,
+      "pairs": 1376,
+      "remaining_forward_tested": 2,
+      "remaining_tested_either": 3,
+      "share": 0.9745639534883721,
+      "tail_covered": 1341,
+      "untested_either_direction": 1373
+    }
+  },
+  "passed": true,
+  "plants": 60,
+  "random_alignments": {
+    "as_many_passes_and_bijective": 62,
+    "cells": 5287680,
+    "failed": 1402927,
+    "forward_passed": 14865,
+    "forward_tested": 1417792,
+    "reverse_passed": 14805,
+    "reverse_tested": 1417300,
+    "tested_either": 2577622,
+    "whole_pass": 144
+  },
+  "sealing": "Ciphertext-only feature hashes written before category/answer scoring. Historical development answers were previously exposed, so this is deterministic hash-before-score practice, not independent fresh blinding.",
+  "success80": true,
+  "uncovered_examples": [
+    {
+      "case": "L1249_fi_P_0",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 2,
+      "offset": 3,
+      "reverse_tested": false,
+      "right_tail": 5,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "left",
+        "left": [
+          0,
+          51
+        ],
+        "nominal_parents": [
+          0
+        ],
+        "offset": 3,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          2,
+          63
+        ],
+        "touching_true_edit": false,
+        "window": 0
+      },
+      "rule": "a_selected",
+      "window": 0
+    },
+    {
+      "case": "L1249_fi_P_0",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 2,
+      "offset": 3,
+      "reverse_tested": false,
+      "right_tail": 5,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "left",
+        "left": [
+          0,
+          51
+        ],
+        "nominal_parents": [
+          0
+        ],
+        "offset": 3,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          2,
+          63
+        ],
+        "touching_true_edit": false,
+        "window": 0
+      },
+      "rule": "b_intersection",
+      "window": 0
+    },
+    {
+      "case": "W8_fi_P_0",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 0,
+      "offset": 25,
+      "reverse_tested": false,
+      "right_tail": 0,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "right",
+        "left": [
+          0,
+          77
+        ],
+        "nominal_parents": [
+          0
+        ],
+        "offset": 25,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          2,
+          89
+        ],
+        "touching_true_edit": false,
+        "window": 4
+      },
+      "rule": "a_selected",
+      "window": 4
+    },
+    {
+      "case": "W8_fi_P_0",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 0,
+      "offset": 25,
+      "reverse_tested": false,
+      "right_tail": 0,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "right",
+        "left": [
+          0,
+          77
+        ],
+        "nominal_parents": [
+          0
+        ],
+        "offset": 25,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          2,
+          89
+        ],
+        "touching_true_edit": false,
+        "window": 4
+      },
+      "rule": "a_selected",
+      "window": 4
+    },
+    {
+      "case": "W8_fi_P_0",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 0,
+      "offset": 25,
+      "reverse_tested": false,
+      "right_tail": 0,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "right",
+        "left": [
+          0,
+          77
+        ],
+        "nominal_parents": [
+          0
+        ],
+        "offset": 25,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          2,
+          89
+        ],
+        "touching_true_edit": false,
+        "window": 4
+      },
+      "rule": "a_selected",
+      "window": 4
+    },
+    {
+      "case": "W8_fi_P_0",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 0,
+      "offset": 25,
+      "reverse_tested": false,
+      "right_tail": 0,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "right",
+        "left": [
+          0,
+          77
+        ],
+        "nominal_parents": [
+          0
+        ],
+        "offset": 25,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          2,
+          89
+        ],
+        "touching_true_edit": false,
+        "window": 4
+      },
+      "rule": "a_selected",
+      "window": 4
+    },
+    {
+      "case": "W8_fi_P_0",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 0,
+      "offset": 25,
+      "reverse_tested": false,
+      "right_tail": 0,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "right",
+        "left": [
+          0,
+          77
+        ],
+        "nominal_parents": [
+          0
+        ],
+        "offset": 25,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          2,
+          89
+        ],
+        "touching_true_edit": false,
+        "window": 4
+      },
+      "rule": "b_intersection",
+      "window": 4
+    },
+    {
+      "case": "W8_fi_P_0",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 0,
+      "offset": 25,
+      "reverse_tested": false,
+      "right_tail": 0,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "right",
+        "left": [
+          0,
+          77
+        ],
+        "nominal_parents": [
+          0
+        ],
+        "offset": 25,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          2,
+          89
+        ],
+        "touching_true_edit": false,
+        "window": 4
+      },
+      "rule": "b_intersection",
+      "window": 4
+    },
+    {
+      "case": "L1249_en_P_1",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 0,
+      "offset": 33,
+      "reverse_tested": false,
+      "right_tail": 0,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "right",
+        "left": [
+          6,
+          107
+        ],
+        "nominal_parents": [
+          8,
+          9
+        ],
+        "offset": 33,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          7,
+          110
+        ],
+        "touching_true_edit": false,
+        "window": 8
+      },
+      "rule": "a_selected",
+      "window": 8
+    },
+    {
+      "case": "L1249_en_P_1",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 0,
+      "offset": 33,
+      "reverse_tested": false,
+      "right_tail": 0,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "right",
+        "left": [
+          6,
+          107
+        ],
+        "nominal_parents": [
+          8,
+          9
+        ],
+        "offset": 33,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          7,
+          110
+        ],
+        "touching_true_edit": false,
+        "window": 8
+      },
+      "rule": "b_intersection",
+      "window": 8
+    },
+    {
+      "case": "W8_en_P_1",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 3,
+      "offset": 4,
+      "reverse_tested": false,
+      "right_tail": 2,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "left",
+        "left": [
+          7,
+          66
+        ],
+        "nominal_parents": [
+          14,
+          15,
+          16
+        ],
+        "offset": 4,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          8,
+          64
+        ],
+        "touching_true_edit": false,
+        "window": 7
+      },
+      "rule": "a_selected",
+      "window": 7
+    },
+    {
+      "case": "W8_en_P_1",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 3,
+      "offset": 4,
+      "reverse_tested": false,
+      "right_tail": 2,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "left",
+        "left": [
+          7,
+          66
+        ],
+        "nominal_parents": [
+          14,
+          15,
+          16
+        ],
+        "offset": 4,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          8,
+          64
+        ],
+        "touching_true_edit": false,
+        "window": 7
+      },
+      "rule": "a_selected",
+      "window": 7
+    },
+    {
+      "case": "W8_en_P_1",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 3,
+      "offset": 4,
+      "reverse_tested": false,
+      "right_tail": 2,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "left",
+        "left": [
+          7,
+          66
+        ],
+        "nominal_parents": [
+          14,
+          15,
+          16
+        ],
+        "offset": 4,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          8,
+          64
+        ],
+        "touching_true_edit": false,
+        "window": 7
+      },
+      "rule": "a_selected",
+      "window": 7
+    },
+    {
+      "case": "W8_en_P_1",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 3,
+      "offset": 4,
+      "reverse_tested": false,
+      "right_tail": 2,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "left",
+        "left": [
+          7,
+          66
+        ],
+        "nominal_parents": [
+          14,
+          15,
+          16
+        ],
+        "offset": 4,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          8,
+          64
+        ],
+        "touching_true_edit": false,
+        "window": 7
+      },
+      "rule": "a_selected",
+      "window": 7
+    },
+    {
+      "case": "W8_en_P_1",
+      "distance": 1,
+      "forward_tested": false,
+      "left_tail": 3,
+      "offset": 4,
+      "reverse_tested": false,
+      "right_tail": 2,
+      "root": {
+        "cause": "ii_overextension",
+        "edge_distance": 1,
+        "equal_glyphs": false,
+        "extension_side": "left",
+        "left": [
+          7,
+          66
+        ],
+        "nominal_parents": [
+          14,
+          15,
+          16
+        ],
+        "offset": 4,
+        "post_divergence_agreement": "novel_bijective_arrow",
+        "right": [
+          8,
+          64
+        ],
+        "touching_true_edit": false,
+        "window": 7
+      },
+      "rule": "a_selected",
+      "window": 7
+    }
+  ],
+  "window_distributions": {
+    "matched_or_induced_window": {
+      "forward_passed_tests": {
+        "max": 14,
+        "mean": 4.410898379970545,
+        "median": 4,
+        "min": 3
+      },
+      "left_untested_tail": {
+        "max": 14,
+        "mean": 3.082474226804124,
+        "median": 2,
+        "min": 0
+      },
+      "reverse_passed_tests": {
+        "max": 14,
+        "mean": 4.410898379970545,
+        "median": 4,
+        "min": 3
+      },
+      "right_untested_tail": {
+        "max": 15,
+        "mean": 2.988217967599411,
+        "median": 3,
+        "min": 0
+      }
+    },
+    "spurious_window": {
+      "forward_passed_tests": {
+        "max": 3,
+        "mean": 3,
+        "median": 3,
+        "min": 3
+      },
+      "left_untested_tail": {
+        "max": 4,
+        "mean": 4,
+        "median": 4,
+        "min": 4
+      },
+      "reverse_passed_tests": {
+        "max": 3,
+        "mean": 3,
+        "median": 3,
+        "min": 3
+      },
+      "right_untested_tail": {
+        "max": 0,
+        "mean": 0,
+        "median": 0,
+        "min": 0
+      }
+    }
+  },
+  "windows": 680
+}

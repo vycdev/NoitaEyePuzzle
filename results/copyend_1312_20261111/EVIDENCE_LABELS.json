@@ -1,0 +1,187 @@
+{
+  "categories": {
+    "overextension_cells": {
+      "cells": {
+        "cells": 1337,
+        "forward_tested": 37,
+        "forward_tested_share": 0.027673896783844427,
+        "in_untested_end_tail": 1221,
+        "in_untested_end_tail_share": 0.9132385938668661,
+        "reverse_tested": 26,
+        "reverse_tested_share": 0.01944652206432311,
+        "tested_either": 63,
+        "tested_either_share": 0.04712041884816754,
+        "wrong_cells": 1143,
+        "wrong_in_untested_end_tail": 1100
+      },
+      "window_distributions": {
+        "forward_passed_tests": {
+          "max": 14,
+          "mean": 4.555084745762712,
+          "median": 4.0,
+          "min": 3,
+          "n": 472
+        },
+        "left_untested_tail": {
+          "max": 14,
+          "mean": 3.2521186440677967,
+          "median": 2.0,
+          "min": 0,
+          "n": 472
+        },
+        "reverse_passed_tests": {
+          "max": 14,
+          "mean": 4.555084745762712,
+          "median": 4.0,
+          "min": 3,
+          "n": 472
+        },
+        "right_untested_tail": {
+          "max": 15,
+          "mean": 3.1970338983050848,
+          "median": 3.0,
+          "min": 0,
+          "n": 472
+        }
+      }
+    },
+    "spurious_or_misaligned_cells": {
+      "cells": {
+        "cells": 568,
+        "forward_tested": 21,
+        "forward_tested_share": 0.03697183098591549,
+        "in_untested_end_tail": 418,
+        "in_untested_end_tail_share": 0.7359154929577465,
+        "reverse_tested": 14,
+        "reverse_tested_share": 0.02464788732394366,
+        "tested_either": 35,
+        "tested_either_share": 0.061619718309859156,
+        "wrong_cells": 502,
+        "wrong_in_untested_end_tail": 389
+      },
+      "window_distributions": {
+        "forward_passed_tests": {
+          "max": 6,
+          "mean": 3.4301075268817205,
+          "median": 3,
+          "min": 3,
+          "n": 93
+        },
+        "left_untested_tail": {
+          "max": 12,
+          "mean": 3.967741935483871,
+          "median": 3,
+          "min": 0,
+          "n": 93
+        },
+        "reverse_passed_tests": {
+          "max": 6,
+          "mean": 3.4301075268817205,
+          "median": 3,
+          "min": 3,
+          "n": 93
+        },
+        "right_untested_tail": {
+          "max": 14,
+          "mean": 3.247311827956989,
+          "median": 3,
+          "min": 0,
+          "n": 93
+        }
+      }
+    },
+    "true_copy_cells": {
+      "cells": {
+        "cells": 18750,
+        "forward_tested": 2940,
+        "forward_tested_share": 0.1568,
+        "in_untested_end_tail": 2487,
+        "in_untested_end_tail_share": 0.13264,
+        "reverse_tested": 2958,
+        "reverse_tested_share": 0.15776,
+        "tested_either": 5635,
+        "tested_either_share": 0.3005333333333333,
+        "wrong_cells": 158,
+        "wrong_in_untested_end_tail": 32
+      },
+      "window_distributions": {
+        "forward_passed_tests": {
+          "max": 14,
+          "mean": 4.410898379970545,
+          "median": 4,
+          "min": 3,
+          "n": 679
+        },
+        "left_untested_tail": {
+          "max": 14,
+          "mean": 3.082474226804124,
+          "median": 2,
+          "min": 0,
+          "n": 679
+        },
+        "reverse_passed_tests": {
+          "max": 14,
+          "mean": 4.410898379970545,
+          "median": 4,
+          "min": 3,
+          "n": 679
+        },
+        "right_untested_tail": {
+          "max": 15,
+          "mean": 2.988217967599411,
+          "median": 3,
+          "min": 0,
+          "n": 679
+        }
+      }
+    }
+  },
+  "caveat": "Cells partition by category; mixed windows appear in multiple distribution rows. True-copy means pre-edit projected equality components.",
+  "overextension_pair_coverage": {
+    "a_selected": {
+      "forward_untested": 2707,
+      "pairs": 2709,
+      "remaining_forward_tested": 2,
+      "remaining_tested_either": 3,
+      "share": 0.9568106312292359,
+      "tail_covered": 2592,
+      "untested_either_direction": 2706
+    },
+    "b_intersection": {
+      "forward_untested": 1374,
+      "pairs": 1376,
+      "remaining_forward_tested": 2,
+      "remaining_tested_either": 3,
+      "share": 0.9745639534883721,
+      "tail_covered": 1341,
+      "untested_either_direction": 1373
+    }
+  },
+  "spurious_whole_windows": {
+    "forward_passed_tests": {
+      "max": 3,
+      "mean": 3,
+      "median": 3,
+      "min": 3
+    },
+    "left_untested_tail": {
+      "max": 4,
+      "mean": 4,
+      "median": 4,
+      "min": 4
+    },
+    "reverse_passed_tests": {
+      "max": 3,
+      "mean": 3,
+      "median": 3,
+      "min": 3
+    },
+    "right_untested_tail": {
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "min": 0
+    }
+  },
+  "status": "PROVISIONAL_DIAGNOSTIC_BEFORE_LATE_DUPLICATE_STOP"
+}

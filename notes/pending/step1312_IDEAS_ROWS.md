@@ -1,0 +1,6 @@
+The tested-end experiment was stopped when a late synonym check found that its passed-test score was already measured as detector richness. No readable Eye text or new validated tie set appeared; the completed diagnostic outputs and51-plant stopped prefix are preserved.
+
+|Tier / step|Hypothesis|Test|Result / numbers|Scope|
+|---|---|---|---|---|
+|Tier1 /1312-COPYEND /late duplicate stop|Tested-cell endpoints yield safe copy ties.|Required duplicate check missed richness synonym initially; step814 proof/measurements and1085 richness measurements later found.|DUPLICATE_STOP: no credit for passed-test score; own fresh worker stopped/collected at51/120. No new weights/ties released.|User explicitly required stop if a passed-test window score had already been measured.|
+|Tier1 /1312-diagnostics /provisional|Untested tails explain overextension.|60 existing dev plants; six rules and partial fresh prefix before late duplicate recognition.|Tails2592/2709=95.68% selected,1341/1376=97.46% intersection. Best dev52/60, stopped-prefix fresh45/51; potential60 Eye copies/841 classes, unvalidated.|Retain1311 SAFE_TIES retractably:51 copies/850 classes. No readable Eye text, fitted key or recovery-gate credit. notes/COPYEND_20261111.md; results/copyend_1312_20261111/.|

@@ -1,0 +1,92 @@
+{
+  "arms": "L1249/W8/C0nd x en/fi x P/T(q1/2), 10 per full arm",
+  "blind": "Outputs and feature hashes sealed before answer scoring; no tuning or replacement after fresh generation.",
+  "book_index": "(index+1)%2; alternate1279 work at same index; none of1298 reserved works",
+  "budget": "20s repair/5000 alternatives; same solver as1310. Listed-only intersections explicitly flagged; unresolved minima fail.",
+  "code_pins": [
+    {
+      "bytes": 4780,
+      "path": "scripts/ce1312_common.py",
+      "sha256": "ff76715cc879bd6667a1b52202666037c845b98a44e0dd63fa63f0c31c08341c"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/ce1312_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "bytes": 6224,
+      "path": "scripts/ce1312_evidence.py",
+      "sha256": "4fe6da4e523326d1a00ab5a69f3eba0b6bfd9c560febc774e55fc839e2dcddbb"
+    },
+    {
+      "bytes": 6151,
+      "path": "scripts/ce1312_generator.py",
+      "sha256": "72dfa4ea564564bfacc8a5fd8a93e4ab79fd93ee0e2097f56ec5c740435bc9f6"
+    },
+    {
+      "bytes": 4125,
+      "path": "scripts/ce1312_legacy_controls.py",
+      "sha256": "6a4a64676ccc8ebe031f3b0d05812a5f278e2e10480c0461f239555a792bdca9"
+    },
+    {
+      "bytes": 30948,
+      "path": "scripts/ce1312_legacy_run.py",
+      "sha256": "daa44521488d381404fa660dcee002229c7664972b53ad7516c4e31adde13507"
+    },
+    {
+      "bytes": 7360,
+      "path": "scripts/ce1312_model.py",
+      "sha256": "bdb62f3cbc69fe7329cc32024d7f59a7d3de87bab8e601c9ee97e3dac30906ac"
+    },
+    {
+      "bytes": 8540,
+      "path": "scripts/ce1312_oracle.cpp",
+      "sha256": "a441a364e27f54b13ca65ee33e998354940d3a2f89a80214331e4e16053159b1"
+    },
+    {
+      "bytes": 5668,
+      "path": "scripts/ce1312_pipeline.py",
+      "sha256": "21379ca955aa74730670d90ab085e05b75284ce6ae5485687a21dffd24d2fd6b"
+    },
+    {
+      "bytes": 23401,
+      "path": "scripts/ce1312_run.py",
+      "sha256": "3376aaad4498a09038a5e8d39b0fcb26a05cadb49692ac63d6067d7f6d9b6458"
+    },
+    {
+      "bytes": 1835,
+      "path": "scripts/ce1312_trim.py",
+      "sha256": "6f37aab49410539267ea38979f59e0b6865ee6399dbf489e9351731e1729cbbf"
+    },
+    {
+      "bytes": 4556,
+      "path": "scripts/ce1312_verify.py",
+      "sha256": "ab49862c8f9efb70ef0a8b6c8a0440b788390a3fb99f603a26a603a473d438ff"
+    }
+  ],
+  "eligible_hard_rule": false,
+  "fresh_independence": "New unique source/key seeds per plant; unchanged finite four-book corpus and projection law. Conditional synthetic rates, not authentication of Eye plaintext.",
+  "plants": 120,
+  "rules": [
+    {
+      "min_tests": 4,
+      "name": "tested_ends_tests4_redundant",
+      "redundant_alignment": true
+    },
+    {
+      "max_chance": 0.02,
+      "min_tests": 4,
+      "name": "tested_ends_tests4_chance02_redundant",
+      "redundant_alignment": true
+    }
+  ],
+  "seed": "1312310000000 + 100*plant_id + 17; plant_id=index*12+arm_index, arm order product(en,fi;P,T;L1249,W8,C0nd)",
+  "source_pin": {
+    "bytes": 4945,
+    "path": "results/eyegeom_1279_20261110/SOURCES.json",
+    "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+  },
+  "success": "Frozen eligible rule only: >=114/120 zero-wrong and >=18/20 for each law x language arm, plus>=9/10 in each full law/language/source arm. Marginal exact Clopper-Pearson95 and conservative Bonferroni pooled bounds reported.",
+  "utc": "2026-11-11T09:15:18.408834+00:00"
+}

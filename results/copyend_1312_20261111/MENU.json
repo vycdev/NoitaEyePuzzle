@@ -1,0 +1,35 @@
+{
+  "caps": "Historical unresolved dev minimum counts as failure. Capped intersections remain listed-only, as in1310/1311. Fresh repair cap20s/5000 sets; unresolved minimum emits background and counts as failure.",
+  "definition": "Trim left through its reverse-untested prefix and right through its forward-untested suffix; retain only1310 listed intersection atoms, then close. Redundant alignment has the1311 deletion-of-every-support-group meaning. Tests are counted on the original detected window; no rule sees source labels.",
+  "max_rules": 6,
+  "rules": [
+    {
+      "keep_untested": 0,
+      "name": "tested_ends"
+    },
+    {
+      "keep_untested": 2,
+      "name": "tested_ends_keep2"
+    },
+    {
+      "name": "tested_ends_redundant",
+      "redundant_alignment": true
+    },
+    {
+      "min_tests": 4,
+      "name": "tested_ends_tests4_redundant",
+      "redundant_alignment": true
+    },
+    {
+      "min_tests": 8,
+      "name": "tested_ends_tests8"
+    },
+    {
+      "max_chance": 0.02,
+      "min_tests": 4,
+      "name": "tested_ends_tests4_chance02_redundant",
+      "redundant_alignment": true
+    }
+  ],
+  "selection": "Among >=58/60 dev zero-wrong with>=30 Eye copy ties, maximize Eye copy ties, then dev successes, then name. If none, rank preference rules with>=30 copy ties by dev successes then Eye copy ties; test best two once."
+}
