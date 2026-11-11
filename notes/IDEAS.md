@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1316 -->
+## Daily summary — November 11, 2026, step1316
+
+We reproduced every saved quarter-known starting result before changing the practice-puzzle program.
+The old rounding already gives the best legal key for its separate soft scores, so combining those scores alone cannot improve it.
+Starts with450 correct letters could recover both languages when almost every true key component was retained.
+The new joint search missed the required improvement rule, and the pilot was withheld by that rule.
+The real puzzle stayed untouched, the known-letter result did not advance, and the next task is to make legal card moves part of the first soft guesses.
+<!-- END_DAILY_STEP1316 -->
+
 <!-- BEGIN_DAILY_STEP1309 -->
 ## Daily summary — November 11, 2026, step1309
 
@@ -29109,3 +29119,20 @@ Stage 0 independently reproduces the 1292 43-card EN failure and FI certificate,
 |---|---|---|---|
 |2026-11-11|1315 / Tier 1 synthetic performance|TCTIME43: unknown names, supplied readers, 766/1027 known at 43 cards; 3 EN seeds × 2 × 1200s and FI × 1200s|IN PROGRESS; Stage0 PASS.|
 |2026-11-11|TRACKED_NUMBER1315|1283 annealer, L1249 A27, 43 cards, names unknown, 75% known|Pilot pending; 2400s/EN seed, 1200s FI; fresh0/0, owner credit0.|
+
+
+<!-- BEGIN_JOINTROUND_1316 -->
+### JOINTROUND — step1316
+
+|Tier|Hypothesis / expected observation|Test|Result / scope|
+|---|---|---|---|
+|1|Independent soft rounding causes the25% failure; joint names/moves should recover≥60 warm characters.|Exact1309 replay; additive optimum versus LP bound; fixed beam allNONE/TRUE/SHUFFLED seeds.|UNCLEAR for exclusion; warm criterion fails. The tested joint beam does not repair the 25% failure. Existing independent rounding already attains the maximum additive soft-table score; its same-objective joint gap is zero. [Report](JOINTROUND_20261111.md).|
+|1|Near-true keys reveal whether the smoother’s count can reach a repairable basin.|8 fixed-work25% NONE calls, real start controls near450/600/750/900.|8/8 certified; lowest start EN450/FI450; FI high rung actually809. Oracle key directions, no general accuracy threshold.|
+|1|Joint legal/key-class correctness and matched wrong-tie control delimit any lift.|2 known-key soft controls;3 saved75% controls; SHUFFLED2seeds/language; independent physical replay.|Controls PASS; ≥60 rule=False; shuffled rule=False; pilot0/0. No Eye fit, fresh cohort, exclusion or recovery-gate credit.|
+
+Numerical line: joint median gains EN NONE -1.0; EN TRUE 5.5; EN SHUFFLED 10.0; FI NONE 13.0; FI TRUE -13.0; FI SHUFFLED 5.0; same-objective legal score gap0; pilotSKIPPED_RULE.
+
+Tracked row: 2026-11-11 |1316|joint legal beam→1283/1301|29 cards, narrow L1249, names unknown:75% EN/FI passes;50% FI only (fresh2/4);25% and below fail;83-card number unchanged|8392960proposals/call,90s/table,12600s total.
+
+NEXT: Replace the unconstrained soft move matrices with mixtures over exact L1249 legal moves, then replay the same 25% synthetic plants.
+<!-- END_JOINTROUND_1316 -->

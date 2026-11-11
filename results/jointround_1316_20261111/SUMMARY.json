@@ -1,0 +1,93 @@
+{
+  "answer": "The tested joint beam does not repair the 25% failure. Existing independent rounding already attains the maximum additive soft-table score; its same-objective joint gap is zero.",
+  "charged_awake_seconds": 8745.825278,
+  "joint": [
+    {
+      "arm": "NONE",
+      "counts": [
+        383,
+        381
+      ],
+      "existing_median": 383.0,
+      "joint_median": 382.0,
+      "language": "en",
+      "median_gain": -1.0,
+      "passes": 0
+    },
+    {
+      "arm": "TRUE",
+      "counts": [
+        380,
+        371
+      ],
+      "existing_median": 370.0,
+      "joint_median": 375.5,
+      "language": "en",
+      "median_gain": 5.5,
+      "passes": 0
+    },
+    {
+      "arm": "SHUFFLED",
+      "counts": [
+        330,
+        335
+      ],
+      "existing_median": 322.5,
+      "joint_median": 332.5,
+      "language": "en",
+      "median_gain": 10.0,
+      "passes": 0
+    },
+    {
+      "arm": "NONE",
+      "counts": [
+        370,
+        384
+      ],
+      "existing_median": 364.0,
+      "joint_median": 377.0,
+      "language": "fi",
+      "median_gain": 13.0,
+      "passes": 0
+    },
+    {
+      "arm": "TRUE",
+      "counts": [
+        348,
+        366
+      ],
+      "existing_median": 370.0,
+      "joint_median": 357.0,
+      "language": "fi",
+      "median_gain": -13.0,
+      "passes": 0
+    },
+    {
+      "arm": "SHUFFLED",
+      "counts": [
+        319,
+        342
+      ],
+      "existing_median": 325.5,
+      "joint_median": 330.5,
+      "language": "fi",
+      "median_gain": 5.0,
+      "passes": 0
+    }
+  ],
+  "lowest_basin": {
+    "en": 450,
+    "fi": 450
+  },
+  "next": "Replace the unconstrained soft move matrices with mixtures over exact L1249 legal moves, then replay the same 25% synthetic plants.",
+  "owner_gate_credit": 0,
+  "pilot": {
+    "calls": 0,
+    "not_time_blocked": true,
+    "passes": 0,
+    "reason": "Joint warm gain/control rule failed",
+    "status": "SKIPPED_RULE"
+  },
+  "readable": "Readable synthetic text appeared in 8/8 oracle basin controls and 0/12 joint warm tests; pilot 0/0.",
+  "tracked_number": "29 cards, narrow L1249, names unknown:75% EN/FI passes;50% FI only (fresh2/4);25% and below fail;83-card number unchanged"
+}
