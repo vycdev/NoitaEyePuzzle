@@ -1877,5 +1877,5 @@
       "sha256": "b479551aee7c572129a3733d574f2b02b1653b78606977bb4b70fd007431b257"
     }
   ],
-  "regeneration": "Restore SOURCES raw/body hashes from recorded public URLs; run pp1293_setup.py stage0; freeze original PROTOCOL before pp1293_run.py pilot. pp1293_stage2.py run only on powered stage1, once; alternative only B; pp1293_names.py freeze/run only A. Replay scripts never reopen original Eye data. Use a fresh output directory or clean copy for reproduction, preserving original frozen receipts."
+  "regeneration": "Restore exact SOURCES raw/body captures from recorded public URLs, enforcing hashes; use the frozen pp1293_common.plant/statistics and PROTOCOL seeds to rebuild synthetic arrays only. Preserve the original protocol and scientific receipts; ARM receipts are resume markers, so archive them in an isolated replay checkout before invoking pilot. Set a fresh bookkeeping START in memory for a later replay, preserving code/statistics. Stage2 synthetic Lcal/Lref seeds are separately frozen. Do not rerun the original Eye measurement; pp1293_close.rank_replay uses stored values only. Stage3 was not run under outcome C and no names implementation is claimed."
 }
