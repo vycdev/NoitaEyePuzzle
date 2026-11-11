@@ -67,7 +67,7 @@ def replay():
             if physical:assert encrypt(text,out['key'],p['n'])==p['ciphertext']
             assert abs(lm_score(out['plaintext'],p['language'])-out['lm'])<1e-7
             cases.append(dict(tag=tag,physical=physical,correct=sum(x==y for rr,tt in zip(ans['plaintext'],out['plaintext']) for x,y in zip(rr,tt)),characters=1027))
-    stage=read(R/'STAGE1.json');recount=[]
+    stage=read(R/'STAGE1.json');recount=[];recomputed=0
     for row in read(R/'NAMES_ROWS.json')['rows']:
         assert pin(ROOT/row['estimate']['path'])==row['estimate']
         est=read(ROOT/row['estimate']['path']);n=row['p']
@@ -78,6 +78,16 @@ def replay():
         tag=f'{row["arm"]}_{row["language"]}_{row["case"]}' if n==29 else f'scaling83_{row["language"]}_{row["case"]}'
         ans=read(G/'answers'/(tag+'.json'));met=metrics(est,ans['q'])
         for k,v in met.items():assert row[k]==v
+        if n==29 and row['arm']=='L1249' and row['case']==0:
+            p=read(G/'inputs'/(tag+'.json'))
+            book=next(b for b in read(OLD/'SOURCES.json')['books'] if b['id']==ans['book'])
+            pt,_=source((ROOT/book['body']['path']).read_text(),ans['seed'])
+            key,_=keygen(ans['seed']+10**13,n)
+            assert key['q']==ans['q'] and encrypt(pt,key,n)==p['ciphertext']
+            p['crib']=[[x if t<int(row['fraction']*len(rr)) else None for t,x in enumerate(rr)] for rr in pt]
+            again=estimate(p)
+            assert again==est
+            recomputed+=1
         recount.append(row['estimate'])
     # All launched children must have exactly one successful reap receipt.
     children=[]
@@ -87,7 +97,14 @@ def replay():
         assert sorted(launches)==sorted(reaps)
         assert all(r.get('returncode')==0 and r.get('reaped') for r in lines if r['event']=='reap')
         children.extend(launches)
-    dump('REPLAY',dict(status='PASS',literal_physical_cases=cases,naming_outputs_checked=len(recount),all_children_reaped=len(children),frozen_1283_sources_unchanged=True,no_eye_access=True))
+    launches={x['tag']:x for x in [json.loads(line) for line in (R/'BATCH_CHILDREN.jsonl').read_text().splitlines()] if x['event']=='launch'}
+    inclusive=[]
+    for case in cases:
+        tag=case['tag'];opened=dt.datetime.fromisoformat(launches[tag]['utc']).timestamp()
+        released=(G/'outputs'/(tag+'.json')).stat().st_mtime
+        seconds=released-opened;assert 0<seconds<=1200,(tag,seconds)
+        inclusive.append(dict(tag=tag,launch_to_certificate_release_seconds=seconds,within_1200=True))
+    dump('REPLAY',dict(status='PASS',literal_physical_cases=cases,naming_outputs_checked=len(recount),naming_seed_input_and_estimator_recomputations=recomputed,all_children_reaped=len(children),inclusive_call_budgets=inclusive,frozen_1283_sources_unchanged=True,no_eye_access=True))
     clock('replay_after')
     print(json.dumps(dict(status='PASS',naming_outputs=len(recount),cases=len(cases),children=len(children))))
 

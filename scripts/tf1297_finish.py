@@ -8,7 +8,10 @@ def fold_pending(text):
         def rebase(match):
             target=match[2]
             if not target.startswith('../'):return match[0]
-            path,sep,anchor=target.partition('#');dest=(p.parent/path).resolve()
+            path,sep,anchor=target.partition('#')
+            # Some lanes already write links relative to IDEAS.md.
+            if (ROOT/'notes'/path).resolve().exists():return match[0]
+            dest=(p.parent/path).resolve()
             if not dest.is_relative_to(ROOT):return match[0]
             return match[1]+os.path.relpath(dest,ROOT/'notes')+(sep+anchor if sep else '')+match[3]
         body=re.sub(r'(\[[^\]\n]*\]\()([^\s)]+)(\))',rebase,body)
@@ -52,7 +55,7 @@ def finish():
     if all(r['success'] for r in oracle):
         nxt='Build a shared-move-aware reset-naming likelihood on fresh p29 synthetic plants, retaining the fixed1283 LM and oracle controls.'
     else:
-        nxt='Build a fixed-name legal-move initializer from supplied-prefix constraints, and validate it on the same p29 oracle25% controls before lowering the known-letter rung.'
+        nxt='Clamp reset names inside the pinned prefix smoother, round its legal moves, and retest the same p29 oracle25% controls with the unchanged annealer.'
     ans='Phase-first names do not qualify the estimated-name ladder.' if not stage1['estimated_ladder_authorized'] else 'The estimated-name ladder does not improve the1283 recovery frontier.'
     result=f'The true-name oracle passes {passes}/4 calls at25% and0% known.'
     scale=[r for r in stage1['rows'] if r['p']==83]
@@ -88,7 +91,7 @@ Medians over10 fixed dev-style plants per language at each fraction. Mean absolu
 {' '.join(controls)} W8 is robustness only. Atp83, four zero-known plants/language give exact/top3 medians **{p83}**; naming only with the pinned83-card3j bank, no solve and no recovery tracked-number change.
 
 {ladder}
-Estimated arm: {'see table; descend per language until first failure' if stage1['estimated_ladder_authorized'] else 'EN/FI50/25/10/0 all NOT_RUN, required Stage1 stop'}. Oracle supplies all29 true reset names, never true moves or missing text. Shuffled-corpus nulls use the original1283 construction at the lowest run rung0%, with the same naming arm; **{legalnull}/2 legal decodes**. {sum(r['valid_readable'] for r in diag if r['tag'].startswith('shuffle'))}/2 valid English-rule readable nulls; FI diagnostic only, since frozen FIv4 is not validated. Invalid projections are not readable recoveries. Every successful row independently re-encrypts all nine messages under a legal key, certifying the joint residual text as ciphertext-equivalent; every capped row has no such certificate. True/selected LM comparisons diagnose search failure when truth has the higher score; a wrong valid output outranking truth would instead diagnose ranking.
+Estimated arm: {'see table; descend per language until first failure' if stage1['estimated_ladder_authorized'] else 'EN/FI50/25/10/0 all NOT_RUN, required Stage1 stop'}. Oracle supplies all29 true reset names, never true moves or missing text. Shuffled-corpus nulls use the original1283 construction at the lowest run rung0%, with the same naming arm; **{legalnull}/2 returned legal decodes**. {sum(r['valid_readable'] for r in diag if r['tag'].startswith('shuffle'))}/2 valid English-rule readable nulls; FI diagnostic only, since frozen FIv4 is not validated. Counts include supplied prefixes; invalid projections are not readable recoveries. Every successful row independently re-encrypts all nine messages under a legal key, certifying the joint residual text as ciphertext-equivalent; every capped row has no such certificate. True/selected LM comparisons diagnose search failure when truth has the higher score; a wrong valid output outranking truth would instead diagnose ranking.
 
 Design frozen before plants: independent-glyph backward phase likelihood through clock47, reader emissions from pinned LM unigrams or supplied letters, identity letter0 exact, other-card disturbance4/p, shared opening tree counted once,100 Sinkhorn iterations plus Hungarian one-to-one assignment. Annealer **clamps names**: name swaps/Hungarian naming proposals become no-ops and all restarts preserve the clamp. Scoring, moves, four-gram tables and reheating are1283 unchanged; the same≤120s supplied-prefix smoother/rounding proposes warm moves, then names are overwritten with the arm naming. {limits}
 
