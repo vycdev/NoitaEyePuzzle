@@ -1,0 +1,72 @@
+{
+  "call_seconds": 1200,
+  "code": {
+    "bytes": 14142,
+    "path": "scripts/tf1297_run.py",
+    "sha256": "17232de846bf6a6e15e82552373253f005d6340b030a0582a10b5fe45c9d3e19"
+  },
+  "derived_native": {
+    "bytes": 11324,
+    "path": "generated/tf1297/search.cpp",
+    "sha256": "5341bc983f6a193842553dde1a28e21502b77a1a3ac671260931233f6daa4c8c"
+  },
+  "driver": {
+    "bytes": 5002,
+    "path": "scripts/tf1297_ladder.py",
+    "sha256": "3e014df116616911a73057464dc63fafa49d441586a9c3d148707b12688f43ca"
+  },
+  "estimated_authorized": false,
+  "estimator": {
+    "bytes": 10994,
+    "path": "scripts/tf1297_names.py",
+    "sha256": "85e2cd14fc4f77f98aa1a897a926c7fff44f807fd1bd8520f3efab22b55f9113"
+  },
+  "frozen_utc": "2026-11-11T03:06:47.078541+00:00",
+  "native": {
+    "bytes": 96248,
+    "path": "generated/tf1297/search",
+    "sha256": "edc647b98c4c5dda334d9ca09e9548c37754818e8d2412ce7cee8289884aadf9"
+  },
+  "oracle_inputs": "Only true reset names; moves and missing plaintext hidden. Same dev ciphertext and original prefixes.",
+  "seed": 1283,
+  "settings": {
+    "LM": {
+      "bytes": 1479,
+      "path": "results/tcladder_1283_20261110/v2/LM.json",
+      "sha256": "978068398f3c2b39c13b6b5a89d670e25eec19d299552018cb379238309b5c13"
+    },
+    "controls": "C0nd: independent uniform free no-double moves with NO advance. Position shuffle: random permutation of all 918 opening-tree glyph nodes, preserving common openings; supplied letters remain aligned to the original plaintext. Repeat per fraction. Conditional reset-letter information may exceed naive permutation chance; report empirical permutation baseline and significance, do not call an informative control chance.",
+    "estimator": "Independent-glyph backward likelihood on the ciphertext opening tree through clock47, 918 total nodes. State=physical position; emission at readers weighted by pinned LM unigram frequencies (or a delta for a supplied letter). A glyph not observed is excluded at a known reader. Transition is advance -1 with probability 1-4/p, else uniform mixing; letter0 has exact advance, unknown letter uses unigram expected identity probability. Child likelihoods multiply; common openings counted once. Per-glyph uniform reset prior; Sinkhorn scales likelihoods to a doubly stochastic surrogate posterior, Hungarian selects one-to-one reset naming. This is an approximate posterior, not a legal-key certificate.",
+    "estimator_fractions": [
+      0,
+      0.25,
+      0.5
+    ],
+    "frozen_utc": "2026-11-11T02:44:25.518545+00:00",
+    "names_mode": "CLAMP, no naming changes in annealer or fresh restarts",
+    "no_eye": true,
+    "old_protocol": {
+      "bytes": 9614,
+      "path": "results/tcladder_1283_20261110/v2/PROTOCOL.json",
+      "sha256": "db3e2bb9d3126674234686a3f93b5bdce5d815859769eedaf57e1e11825e9c6a"
+    },
+    "pins": [
+      {
+        "bytes": 14142,
+        "path": "scripts/tf1297_run.py",
+        "sha256": "17232de846bf6a6e15e82552373253f005d6340b030a0582a10b5fe45c9d3e19"
+      }
+    ],
+    "primary_seeds": "1297002000000 + 1000*language_index + case_index, ten per language; same plants at each known fraction",
+    "robustness": "W8 advance followed by a uniform 8-site derangement, all no-double; report only",
+    "scaling": "p83 four per language, zero known, no solve",
+    "sinkhorn_iterations": 100,
+    "stage0_positive": "EN dev75%, true names only; pinned1283prefix smoother warm moves;1200s inclusive; exact1027 and legal all-nine replay required.",
+    "stage1_gate": "At 0 or25%: both language medians exact>=20/29 and top3>=26/29, both controls at permutation chance (upper-tail p>.01). If not, only oracle25/0 plus lowest-rung matched shuffle nulls.",
+    "stage2": "Same1283dev EN/FI at50,25,10,0%;1200s inclusive per call; descend separately, stop each language first failure. True names clamped oracle25/0 in both languages. Same pinned prefix smoother/rounding warm moves with reset names overwritten by arm naming; no true moves supplied.",
+    "stage2_gate": "Both languages pass below511 supplied letters, or EN50 pass. Oracle results diagnose moves, do not qualify the estimated-names pipeline for fresh validation.",
+    "stage3": "Only estimated-names Stage2 gate: freeze,4unused alias-checked works2EN2FI plus2nulls at lowest common passing rung; seal before grading;>=3/4 and0legalnull",
+    "success": ">=1007/1027 plus exact independent legal all-nine reencryption, residual differences certified equivalent by returned witness",
+    "window": 48
+  }
+}

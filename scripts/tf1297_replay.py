@@ -51,12 +51,17 @@ def literal(ct,key,rs):
 
 def replay():
     clock('replay_before');arithmetic();cases=[]
+    for frozen in read(OLD/'PROTOCOL.json')['pins']:
+        assert pin(ROOT/frozen['path'])==frozen
+    for book in read(OLD/'SOURCES.json')['books']:
+        assert pin(ROOT/book['body']['path'])==book['body']
     for sealpath in sorted(R.glob('SEAL_*.json')):
         seal=read(sealpath)
         for s in seal['outputs']:
             assert pin(ROOT/s['path'])==s
             tag=Path(s['path']).stem;p=read(G/'inputs'/(tag+'.json'));out=read(ROOT/s['path']);ans=read(G/'answers'/(tag+'.json'))
             assert out['key']['q']==p['fixed_q']
+            assert legal(out['key'],p['n'])
             text=literal(p['ciphertext'],out['key'],p['readers']);physical=text==out['plaintext'] and text is not None and legal(out['key'],p['n'])
             assert physical==out['certificate']
             if physical:assert encrypt(text,out['key'],p['n'])==p['ciphertext']

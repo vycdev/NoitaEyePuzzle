@@ -14,7 +14,9 @@ def fold_pending(text):
         body=re.sub(r'(\[[^\]\n]*\]\()([^\s)]+)(\))',rebase,body)
         if marker not in text:text+='\n\n'+marker+'\n'+body.rstrip()+'\n'
         rows.append(rec);p.unlink()
-    dump('LEDGER_FOLD',dict(rows=rows,links_rebased=True))
+    prior=read(R/'LEDGER_FOLD.json')['rows'] if (R/'LEDGER_FOLD.json').exists() else []
+    merged=prior+[r for r in rows if (r['path'],r['sha256']) not in {(p['path'],p['sha256']) for p in prior}]
+    dump('LEDGER_FOLD',dict(rows=merged,links_rebased=True))
     return text,rows
 
 def readability(rows):
@@ -83,7 +85,7 @@ def finish():
 {table}
 Medians over10 fixed dev-style plants per language at each fraction. Mean absolute circular-position errors (median over plants): {offset}. Gate requires both-language exact≥20 and top3≥26 at0or25%, plus controls at chance: **{gate_text}**. Full ranked namings, per-glyph surrogate posteriors and individual offsets are hashed inNAMES_ROWS; STAGE1 holds2,047-permutation control tails.
 
-{' '.join(controls)} W8 is robustness only. Atp83, four zero-known plants/language give exact/top3 medians **{p83}**; naming only, no solve and no recovery tracked-number change.
+{' '.join(controls)} W8 is robustness only. Atp83, four zero-known plants/language give exact/top3 medians **{p83}**; naming only with the pinned83-card3j bank, no solve and no recovery tracked-number change.
 
 {ladder}
 Estimated arm: {'see table; descend per language until first failure' if stage1['estimated_ladder_authorized'] else 'EN/FI50/25/10/0 all NOT_RUN, required Stage1 stop'}. Oracle supplies all29 true reset names, never true moves or missing text. Shuffled-corpus nulls use the original1283 construction at the lowest run rung0%, with the same naming arm; **{legalnull}/2 legal decodes**. {sum(r['valid_readable'] for r in diag if r['tag'].startswith('shuffle'))}/2 valid English-rule readable nulls; FI diagnostic only, since frozen FIv4 is not validated. Invalid projections are not readable recoveries. Every successful row independently re-encrypts all nine messages under a legal key, certifying the joint residual text as ciphertext-equivalent; every capped row has no such certificate. True/selected LM comparisons diagnose search failure when truth has the higher score; a wrong valid output outranking truth would instead diagnose ranking.
@@ -92,7 +94,7 @@ Design frozen before plants: independent-glyph backward phase likelihood through
 
 Stage0:22 frozen source pins,10 public bodies, both bitwise-rebuilt LMs and original dev packets match; the six-row1283 dev table replays from receipts without reruns. Three known-key round trips cover3,081 characters without mismatch; true-name EN75 control1027/1027 and legal all-nine replay. Two-clock hidden-path enumeration differs by≤2.3e-16; opening-tree counts323 early/918 total. Independent literal deck replay checks{len(replay['literal_physical_cases'])} selected calls and{replay['naming_outputs_checked']} naming outputs; all{replay['all_children_reaped']} children reaped.
 
-Start **{START.isoformat()}**; report checkpoint **{elapsed:.1f} awake seconds**, hard12600s cap. Free disk at start~14.6GiB and≥6GiB before children. At most2 single-thread numerical workers, background QoS; each call1200s inclusive with timed/reaped native children. Bulk/temp/cache:generated/tf1297; compact receipts:results/tcfirst_1297_20261111. All synthetic; no installs, game/accounts, contact/external post, other-lane writes, settings changes or AGENTS/historical edits.
+Start **{START.isoformat()}**; report checkpoint **{elapsed:.1f} awake seconds**, hard12600s cap. Free disk at first observation~14.46GiB and≥6GiB before children. At most2 single-thread numerical workers, background QoS; each call1200s inclusive with timed/reaped native children. Bulk/temp/cache:generated/tf1297; compact receipts:results/tcfirst_1297_20261111. All synthetic; no installs, game/accounts, contact/external post, other-lane writes, settings changes or AGENTS/historical edits.
 
 |Date|Step|Solver|Family version|Known letters needed|Budget|
 |---|---|---|---|---|---|
