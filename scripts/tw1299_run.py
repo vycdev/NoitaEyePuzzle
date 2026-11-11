@@ -109,10 +109,12 @@ def grade(tag,seal):
 def stage1():
     clock('stage1_before');assert read(R/'STAGE0.json')['status']=='PASS';protocol=read(R/'PROTOCOL.json')
     for x in protocol['pins']:assert pin(ROOT/x['path'])==x
+    for role in ('inputs','answers'):
+        shutil.copyfile(G/role/'archived_en59.json',G/role/'archived2_en59.json')
     for lang in ('en','fi'):
         b=next(b for b in read(R/'RESERVATIONS.json')['books'] if b['language']==lang)
-        make_case('fresh_'+lang+'59',59,lang,1299000000000+(lang=='fi'),b)
-    cases=['archived_en59','fresh_en59','fresh_fi59'];tags=[]
+        make_case('fresh2_'+lang+'59',59,lang,1299000100000+(lang=='fi'),b)
+    cases=['archived2_en59','fresh2_en59','fresh2_fi59'];tags=[]
     # Cheap exact name controls run first; all outputs still seal before grading.
     for arm in ('C','B','A'):
         for case in cases:
@@ -123,7 +125,7 @@ def stage1():
     for ts in (tags[:2],tags[2:3],tags[3:5],tags[5:7],tags[7:]):
         if ts:seals.append((ts,batch(ts)));checkpoint('stage1_batch_'+str(len(seals)))
     rows=[grade(tag,seal) for ts,seal in seals for tag in ts]
-    old=read(R/'STAGE0.json');rows.append(dict(case='archived_en59',arm='A',p=59,language='en',success=False,certified=False,names_correct=old['archived_names'],names_total=59,move_rows_exact=old['archived_moves'],identity_count=old['archived_identity'],true_objective=old['archived_true_objective'],selected_objective=old['archived_selected_objective'],seconds=1197.1,source='1292 archived selection, exact independent replay; no rerun'))
+    old=read(R/'STAGE0.json');rows.append(dict(case=cases[0],arm='A',p=59,language='en',success=False,certified=False,names_correct=old['archived_names'],names_total=59,move_rows_exact=old['archived_moves'],identity_count=old['archived_identity'],true_objective=old['archived_true_objective'],selected_objective=old['archived_selected_objective'],seconds=1197.1,source='1292 archived selection, exact independent replay; no rerun'))
     labels={}
     for case in cases:
         d={r['arm']:r for r in rows if r['case']==case};a,b,c=[d[k]['success'] for k in 'ABC']

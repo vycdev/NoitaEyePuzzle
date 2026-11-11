@@ -19,7 +19,9 @@ def conditional(ip,op,cap):
     try:
         n=p['n'];a=p['a'];arm=p['arm']
         if arm=='B':
-            T,meta=ss['relax'](p,min(120.,remaining()-30),seed=1254,max_iterations=240)
+            #1254 stores glyph->reset position;1292 stores position->glyph.
+            softpacket=dict(p,fixed_q=inverse(p['fixed_q']))
+            T,meta=ss['relax'](softpacket,min(120.,remaining()-30),seed=1254,max_iterations=240)
             Q=np.full((n,n),1e-250)
             for r,g in enumerate(p['fixed_q']):Q[g,r]=1
             np.savez(str(stem)+'.soft.npz',T=T,Q=Q);write(str(stem)+'.soft.json',meta)

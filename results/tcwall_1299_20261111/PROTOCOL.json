@@ -5,7 +5,7 @@
     "sha256": "8f952feef2eb882a1bb4ba46ab2b4d8ce70f04266526e625fc999ea7fd93339f"
   },
   "call_seconds": 1200,
-  "frozen_utc": "2026-11-11T04:05:46.377395+00:00",
+  "frozen_utc": "2026-11-11T04:11:04.955988+00:00",
   "law": "Unchanged1283/1292 L1249 A27, nine resets; 27 readers floor(p*j/27), 3*j at83; T0identity and729no-double rules",
   "limit_seconds": 14400,
   "owner_gate_credit": 0,
@@ -16,14 +16,14 @@
       "sha256": "f859dc9b9d9d0698291c8c2c56d68a08e8a18d164c23723208d8d4c8a02e1aef"
     },
     {
-      "bytes": 3316,
+      "bytes": 3462,
       "path": "scripts/tw1299_child.py",
-      "sha256": "b8d17abc8a97a781d1ba7015edcd589fb6720754021073de8a2d102e406414f1"
+      "sha256": "97599811d1d6293d9bbb94cd233a3439526234d23d7f71a87c1f01fbf585d7a4"
     },
     {
-      "bytes": 13104,
+      "bytes": 13221,
       "path": "scripts/tw1299_run.py",
-      "sha256": "3ed2015d64463146d4aeb55f8e47aa4f39ea91bcc82447580634f0bf528a02cc"
+      "sha256": "c79de6200a490e6443c877b036eddc30ba916848905c08fa5d10ac41317822e2"
     },
     {
       "bytes": 11532,
@@ -31,19 +31,22 @@
       "sha256": "33d96a449f1135bf549f22b242f384e948668916edc639944d77eefc7cb8d917"
     }
   ],
+  "revision": 2,
   "separation": "Procedural only; child inputs contain only authorized fixed component/text, no seeds, books, or other answers",
   "source": "Unchanged1283 source function and public1279 S3 copy projection with2 edits; unused source work per language, alias checked against current committed reservations",
   "stage1": {
     "A": "Unchanged1292 smoother120s + exact legal rounding + native annealing, fresh cases only; archived A is replay only",
     "B": "Names fixed; pinned1254 fixed-name smoother120s/240 iterations;1292 exhaustive legal rounding;1292 annealer restricted to moves",
+    "B_name_conversion": "Native fixed_q is1292 position->glyph; invert for1254 relaxation only. Verified by independent TCROUND literal physical and pull encoders and true-key forward-loss checks.",
     "C": "Moves fixed;1292 exact Hungarian fitnames on supplied whole text, followed by names-only search if necessary; exits on complete replay",
     "ambiguity": "The prompt also says unexplained if B fails; interpreted as fallback after its more specific C-pass/B-fail moves clause, otherwise the moves branch is unreachable.",
     "cases": [
-      "archived_en59",
-      "fresh_en59",
-      "fresh_fi59"
+      "archived2_en59",
+      "fresh2_en59",
+      "fresh2_fi59"
     ],
     "decision": "Per plant: names if B pass/A fail/C fail; moves if C pass/B fail; coupled if B,C pass/A fail; unexplained otherwise when B fails. A pass is no observed wall. Campaign: choose a fix only if all failing-A plants have one same diagnosed label; any unexplained/mixed label stops after TCROUND comparison.",
+    "fresh_seed": "1299000100000+language_index",
     "pass_rule": "Legal key re-encrypts all9 supplied texts exactly; every name correct or certified same-ciphertext legal equivalent. Exact move-row equality diagnostic only."
   },
   "stage2": {
