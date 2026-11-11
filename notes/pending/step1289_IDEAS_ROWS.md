@@ -1,0 +1,10 @@
+The supplied-name Finnish baseline stalls at unit depths 17/16, while fixing six provably unread moves to identity crosses depth 20 in 6.25 seconds and completes depth 21. Neither curve qualifies a 36-hour full-certificate job; names-unknown fits remain unsupported, no job was requested, and only supplied practice prose was readable.
+
+|Step / Tier|Hypothesis / expected observation|Test|Result / numerical line|
+|---|---|---|---|
+|1289 / Tier1|The pinned1266 Finnish depth20 stall is a slow wall that a ≤36h job can cross to a full certificate.|Pins7d913182f/9c1d33cd6; regenerated1276 EN/FI seeds1266000030000/1; unit layers with83/62/unknown names and whole1027-character text; timed/reaped children≤900s; exponential/power fits with censoring and replay overhead.|NOTHING for long-job gate; UNKNOWN for asymptotic hardness/family exclusion. FI83 completes16, stalls17≥253.76s/39343conflicts; FI62 completes15, stalls16≥142.94s/33933. Optimistic/pessimistic h: FI83 2.7e12/1.0e51, FI62 2.9e14/2.5e62; unknown unestimated, actual depth4 capped900.08s. No job; names-unknown line remains paused.|
+|1289 / Tier1|Globally unread move redundancy causes avoidable SAT work; legal identity representatives should improve the curve.|Fix letters2/5/16/22/23/25 to identity; prove reset dependency absence and re-encrypt all1027 characters; same FI83 unit pipeline.|UNCLEAR for full recovery; real prefix speedup. Depth20 SAT-prefix6.254s/1241conflicts/1334465clauses, depth21 81.641s; no full key. Best extrapolation313h, pessimistic2.1e14h; gate fails. Two accepted prefix variants expose replay sensitivity.|
+
+Reference EN62/k8 unknown certificates280.11/407.00s; wrong-name controls UNSAT5.30/6.05s; independent6full+310prefix checks/25785characters pass;45/45children reaped,≤2workers. Whole text supplied: zero owner recovery-gate credit; no Eye read/hash/fit. [Report](../TCSCALE_20261111.md); receipts `results/tcscale_1289_20261111/`.
+
+NEXT: Checkpoint the identity variant after validated depth21 and test depth22 without replaying earlier layers, using only the supplied-name synthetic plant.

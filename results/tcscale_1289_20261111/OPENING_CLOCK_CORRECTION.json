@@ -1,0 +1,7 @@
+{
+  "affected_finished_primary_FI_cases": false,
+  "implementation": "scripts/sc1289_layer.py",
+  "reason": "The adaptive min(30,cap*.08) would shorten opening when a remaining case allowance falls below375 seconds. Corrected before any such primary target child launched. Known-key/wrong-name controls completed before either cutoff.",
+  "rule": "Unit children always use the pinned 30-second opening. A smaller outer child allowance does not rescale that opening.",
+  "utc": "2026-11-11T01:01:35.730632+00:00"
+}

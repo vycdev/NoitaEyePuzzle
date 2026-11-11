@@ -1,0 +1,655 @@
+{
+  "candidate_gates": {
+    "FI83": {
+      "observed_certificate": false,
+      "passes": false,
+      "raw_numerical_gate": false,
+      "unit_depth20_attempted": false
+    },
+    "FI83identity": {
+      "observed_certificate": false,
+      "passes": false,
+      "raw_numerical_gate": false,
+      "unit_depth20_attempted": true
+    }
+  },
+  "cases": {
+    "EN62": {
+      "completed_layers": 9,
+      "last_complete_depth": 20,
+      "models": {
+        "exponential": {
+          "censored_lower_bounds": [],
+          "estimable": true,
+          "intercept": -2.1293124186288166,
+          "log_rmse": 1.455890610478469,
+          "pessimistic_hours": 170051211388.37292,
+          "pessimistic_log10_hours": 11.230579730049463,
+          "pessimistic_with_replay_hours": 818001614707.8154,
+          "pessimistic_with_replay_log10_hours": 11.912754160954943,
+          "remaining_from_depth": 21,
+          "remaining_hours": 9247177910.23844,
+          "remaining_log10_hours": 9.966009213278351,
+          "replay_remaining_hours": 44481932238.57669,
+          "residuals": [
+            {
+              "depth": 12,
+              "log_residual": -1.0399192237211508,
+              "observed_seconds": 5.513549832976423,
+              "predicted_seconds": 1.9489474250411527
+            },
+            {
+              "depth": 13,
+              "log_residual": 0.46212816427330033,
+              "observed_seconds": 1.5499325840501115,
+              "predicted_seconds": 2.4604385344598017
+            },
+            {
+              "depth": 14,
+              "log_residual": -0.9255683741481655,
+              "observed_seconds": 7.837799582979642,
+              "predicted_seconds": 3.106167823755878
+            },
+            {
+              "depth": 15,
+              "log_residual": 0.3775337547043366,
+              "observed_seconds": 2.6882922910153866,
+              "predicted_seconds": 3.921365404665407
+            },
+            {
+              "depth": 16,
+              "log_residual": -0.44052157818762705,
+              "observed_seconds": 7.690698749967851,
+              "predicted_seconds": 4.950507348412746
+            },
+            {
+              "depth": 17,
+              "log_residual": 2.361438806510822,
+              "observed_seconds": 0.5892536250175908,
+              "predicted_seconds": 6.249742239662492
+            },
+            {
+              "depth": 18,
+              "log_residual": 1.2861329778139314,
+              "observed_seconds": 2.1802889169193804,
+              "predicted_seconds": 7.889954566928354
+            },
+            {
+              "depth": 19,
+              "log_residual": 0.8557020488136107,
+              "observed_seconds": 4.2331164999632165,
+              "predicted_seconds": 9.960632083853016
+            },
+            {
+              "depth": 20,
+              "log_residual": -2.9369265760590553,
+              "observed_seconds": 237.13207470800262,
+              "predicted_seconds": 12.574748139330193
+            }
+          ],
+          "scope": "Descriptive extrapolation of unit-layer cost, conditional on fitted form continuing; not a confidence interval or complexity proof",
+          "seconds_rmse": 74.95805614724554,
+          "slope_or_power": 0.23305015528662734,
+          "total_to_depth": 136
+        },
+        "polynomial": {
+          "censored_lower_bounds": [],
+          "estimable": true,
+          "intercept": -7.468171058936871,
+          "log_rmse": 1.4798438042365596,
+          "pessimistic_hours": 1012.0944091560644,
+          "pessimistic_log10_hours": 3.0052210258072742,
+          "pessimistic_with_replay_hours": 26819.00139005613,
+          "pessimistic_with_replay_log10_hours": 4.4284426027899135,
+          "remaining_from_depth": 21,
+          "remaining_hours": 52.462022490768504,
+          "remaining_log10_hours": 1.7198450292899665,
+          "replay_remaining_hours": 1390.1658198846185,
+          "residuals": [
+            {
+              "depth": 12,
+              "log_residual": -1.009306249690047,
+              "observed_seconds": 5.513549832976423,
+              "predicted_seconds": 2.0095331247397854
+            },
+            {
+              "depth": 13,
+              "log_residual": 0.5227329094733324,
+              "observed_seconds": 1.5499325840501115,
+              "predicted_seconds": 2.6141639816124576
+            },
+            {
+              "depth": 14,
+              "log_residual": -0.8544749994083376,
+              "observed_seconds": 7.837799582979642,
+              "predicted_seconds": 3.335034853454073
+            },
+            {
+              "depth": 15,
+              "log_residual": 0.4423061585530378,
+              "observed_seconds": 2.6882922910153866,
+              "predicted_seconds": 4.183768161597321
+            },
+            {
+              "depth": 16,
+              "log_residual": -0.39670834190110726,
+              "observed_seconds": 7.690698749967851,
+              "predicted_seconds": 5.172226752350645
+            },
+            {
+              "depth": 17,
+              "log_residual": 2.371430746412833,
+              "observed_seconds": 0.5892536250175908,
+              "predicted_seconds": 6.312502313811832
+            },
+            {
+              "depth": 18,
+              "log_residual": 1.2509127270184974,
+              "observed_seconds": 2.1802889169193804,
+              "predicted_seconds": 7.616905049693032
+            },
+            {
+              "depth": 19,
+              "log_residual": 0.7651111147833702,
+              "observed_seconds": 4.2331164999632165,
+              "predicted_seconds": 9.097954406752322
+            },
+            {
+              "depth": 20,
+              "log_residual": -3.092004065241566,
+              "observed_seconds": 237.13207470800262,
+              "predicted_seconds": 10.768370694983506
+            }
+          ],
+          "scope": "Descriptive extrapolation of unit-layer cost, conditional on fitted form continuing; not a confidence interval or complexity proof",
+          "seconds_rmse": 75.5489321006465,
+          "slope_or_power": 3.286269719015551,
+          "total_to_depth": 136
+        }
+      },
+      "optimistic_log10_hours": 1.7198450292899665,
+      "pessimistic_log10_hours": 11.912754160954943,
+      "quadratic_log_curvature": 0.15450594124293152,
+      "stalled_depth": null,
+      "superexponential_diagnostic": true
+    },
+    "FI62": {
+      "completed_layers": 4,
+      "last_complete_depth": 15,
+      "models": {
+        "exponential": {
+          "censored_lower_bounds": [
+            {
+              "depth": 16,
+              "predicted_seconds": 307.59007152908845,
+              "seconds": 142.93800462502986
+            }
+          ],
+          "estimable": true,
+          "intercept": -13.428600846883139,
+          "log_rmse": 0.8614939228493909,
+          "pessimistic_hours": 1.7204570615667488e+62,
+          "pessimistic_log10_hours": 62.23564383815582,
+          "pessimistic_with_replay_hours": 2.464830423991558e+62,
+          "pessimistic_with_replay_log10_hours": 62.39178704594264,
+          "remaining_from_depth": 16,
+          "remaining_hours": 3.071565100109378e+61,
+          "remaining_log10_hours": 61.48735972438247,
+          "replay_remaining_hours": 4.4005091886023467e+61,
+          "residuals": [
+            {
+              "depth": 12,
+              "log_residual": -0.4413841532962557,
+              "observed_seconds": 3.978122250060551,
+              "predicted_seconds": 2.558511791997379
+            },
+            {
+              "depth": 13,
+              "log_residual": -0.033217535098271966,
+              "observed_seconds": 8.758098750025965,
+              "predicted_seconds": 8.471955101285682
+            },
+            {
+              "depth": 14,
+              "log_residual": 1.3905875300852912,
+              "observed_seconds": 6.98321441700682,
+              "predicted_seconds": 28.05303593389653
+            },
+            {
+              "depth": 15,
+              "log_residual": -0.9159858416907767,
+              "observed_seconds": 232.15801783290226,
+              "predicted_seconds": 92.89152453004162
+            }
+          ],
+          "scope": "Descriptive extrapolation of unit-layer cost, conditional on fitted form continuing; not a confidence interval or complexity proof",
+          "seconds_rmse": 70.42938077902866,
+          "slope_or_power": 1.197335550423755,
+          "total_to_depth": 136
+        },
+        "polynomial": {
+          "censored_lower_bounds": [
+            {
+              "depth": 16,
+              "predicted_seconds": 239.37798432973312,
+              "seconds": 142.93800462502986
+            }
+          ],
+          "estimable": true,
+          "intercept": -38.38833953957188,
+          "log_rmse": 0.8957786761335008,
+          "pessimistic_hours": 1737118433447294.5,
+          "pessimistic_log10_hours": 15.239829428832373,
+          "pessimistic_with_replay_hours": 1.4190520251882944e+16,
+          "pessimistic_with_replay_log10_hours": 16.15199831782394,
+          "remaining_from_depth": 16,
+          "remaining_hours": 289578261671698.7,
+          "remaining_log10_hours": 14.461765956729614,
+          "replay_remaining_hours": 2365564781096991.5,
+          "residuals": [
+            {
+              "depth": 12,
+              "log_residual": -0.4543145981876442,
+              "observed_seconds": 3.978122250060551,
+              "predicted_seconds": 2.5256420643417608
+            },
+            {
+              "depth": 13,
+              "log_residual": 0.022908441949452296,
+              "observed_seconds": 8.758098750025965,
+              "predicted_seconds": 8.961048907222242
+            },
+            {
+              "depth": 14,
+              "log_residual": 1.4218737873893161,
+              "observed_seconds": 6.98321441700682,
+              "predicted_seconds": 28.944584318701768
+            },
+            {
+              "depth": 15,
+              "log_residual": -0.9904676311511444,
+              "observed_seconds": 232.15801783290226,
+              "predicted_seconds": 86.2241775200231
+            }
+          ],
+          "scope": "Descriptive extrapolation of unit-layer cost, conditional on fitted form continuing; not a confidence interval or complexity proof",
+          "seconds_rmse": 73.79217167809907,
+          "slope_or_power": 15.821453436183027,
+          "total_to_depth": 136
+        }
+      },
+      "optimistic_log10_hours": 14.461765956729614,
+      "pessimistic_log10_hours": 62.39178704594264,
+      "quadratic_log_curvature": null,
+      "stalled_depth": 16,
+      "superexponential_diagnostic": null,
+      "unreached_target_depth": null
+    },
+    "FI83": {
+      "completed_layers": 5,
+      "last_complete_depth": 16,
+      "models": {
+        "exponential": {
+          "censored_lower_bounds": [
+            {
+              "depth": 17,
+              "predicted_seconds": 253.76314474990127,
+              "seconds": 253.76314474991523
+            }
+          ],
+          "estimable": true,
+          "intercept": -10.795745716558429,
+          "log_rmse": 2.3993450141716535,
+          "pessimistic_hours": 6.1993627121507994e+50,
+          "pessimistic_log10_hours": 50.792347046785075,
+          "pessimistic_with_replay_hours": 1.0041395301188712e+51,
+          "pessimistic_with_replay_log10_hours": 51.00179406435317,
+          "remaining_from_depth": 17,
+          "remaining_hours": 5.108606446926754e+48,
+          "remaining_log10_hours": 48.70830244711142,
+          "replay_remaining_hours": 8.274646790911118e+48,
+          "residuals": [
+            {
+              "depth": 12,
+              "log_residual": -0.9646144879340448,
+              "observed_seconds": 5.45996925001964,
+              "predicted_seconds": 2.0809586353978693
+            },
+            {
+              "depth": 13,
+              "log_residual": -2.244654907495972,
+              "observed_seconds": 51.32603404193651,
+              "predicted_seconds": 5.438717079878996
+            },
+            {
+              "depth": 14,
+              "log_residual": 1.6466878454639262,
+              "observed_seconds": 2.7389369999291375,
+              "predicted_seconds": 14.214431258655019
+            },
+            {
+              "depth": 15,
+              "log_residual": 2.60677585563543,
+              "observed_seconds": 2.7406535419868305,
+              "predicted_seconds": 37.150315605592084
+            },
+            {
+              "depth": 16,
+              "log_residual": 3.6480768219914723,
+              "observed_seconds": 2.528458874905482,
+              "predicted_seconds": 97.09470076438971
+            }
+          ],
+          "scope": "Descriptive extrapolation of unit-layer cost, conditional on fitted form continuing; not a confidence interval or complexity proof",
+          "seconds_rmse": 49.750476354752756,
+          "slope_or_power": 0.9607145322084003,
+          "total_to_depth": 136
+        },
+        "polynomial": {
+          "censored_lower_bounds": [
+            {
+              "depth": 17,
+              "predicted_seconds": 253.76314474991568,
+              "seconds": 253.76314474991523
+            }
+          ],
+          "estimable": true,
+          "intercept": -33.979794358650025,
+          "log_rmse": 2.4840402615437904,
+          "pessimistic_hours": 383848003665153.0,
+          "pessimistic_log10_hours": 14.584159286249463,
+          "pessimistic_with_replay_hours": 3480694039721106.0,
+          "pessimistic_with_replay_log10_hours": 15.541665849569632,
+          "remaining_from_depth": 17,
+          "remaining_hours": 2670234048948.522,
+          "remaining_log10_hours": 12.426549329421507,
+          "replay_remaining_hours": 24213406478839.637,
+          "residuals": [
+            {
+              "depth": 12,
+              "log_residual": -1.0190436147161948,
+              "observed_seconds": 5.45996925001964,
+              "predicted_seconds": 1.9707211527714008
+            },
+            {
+              "depth": 13,
+              "log_residual": -2.143404241085198,
+              "observed_seconds": 51.32603404193651,
+              "predicted_seconds": 6.018234046699585
+            },
+            {
+              "depth": 14,
+              "log_residual": 1.8208436807495454,
+              "observed_seconds": 2.7389369999291375,
+              "predicted_seconds": 16.918599343674
+            },
+            {
+              "depth": 15,
+              "log_residual": 2.782494078870368,
+              "observed_seconds": 2.7406535419868305,
+              "predicted_seconds": 44.28696942169708
+            },
+            {
+              "depth": 16,
+              "log_residual": 3.7632304562413723,
+              "observed_seconds": 2.528458874905482,
+              "predicted_seconds": 108.9447020684761
+            }
+          ],
+          "scope": "Descriptive extrapolation of unit-layer cost, conditional on fitted form continuing; not a confidence interval or complexity proof",
+          "seconds_rmse": 55.34717263869038,
+          "slope_or_power": 13.94748326049476,
+          "total_to_depth": 136
+        }
+      },
+      "optimistic_log10_hours": 12.426549329421507,
+      "pessimistic_log10_hours": 51.00179406435317,
+      "quadratic_log_curvature": -0.12224485921768215,
+      "stalled_depth": 17,
+      "superexponential_diagnostic": false,
+      "unreached_target_depth": null
+    },
+    "FI83identity": {
+      "completed_layers": 10,
+      "last_complete_depth": 21,
+      "models": {
+        "exponential": {
+          "censored_lower_bounds": [
+            {
+              "depth": 22,
+              "predicted_seconds": 15.02449050772965,
+              "seconds": 1.314348291954957
+            }
+          ],
+          "estimable": true,
+          "intercept": -3.8452961094169757,
+          "log_rmse": 0.8898073801619701,
+          "pessimistic_hours": 54184063750737.28,
+          "pessimistic_log10_hours": 13.733871573571601,
+          "pessimistic_with_replay_hours": 210289481554346.47,
+          "pessimistic_with_replay_log10_hours": 14.322817550303299,
+          "remaining_from_depth": 22,
+          "remaining_hours": 9141020928128.463,
+          "remaining_log10_hours": 12.960994703249337,
+          "replay_remaining_hours": 35476492879835.16,
+          "residuals": [
+            {
+              "depth": 12,
+              "log_residual": -0.8499237393455398,
+              "observed_seconds": 1.7861634589498863,
+              "predicted_seconds": 0.7634911553714946
+            },
+            {
+              "depth": 13,
+              "log_residual": -0.2862710698665975,
+              "observed_seconds": 1.3693974999478087,
+              "predicted_seconds": 1.0284983153909049
+            },
+            {
+              "depth": 14,
+              "log_residual": 0.6203701904589325,
+              "observed_seconds": 0.7450403750408441,
+              "predicted_seconds": 1.3854892454480734
+            },
+            {
+              "depth": 15,
+              "log_residual": -0.2982563570618415,
+              "observed_seconds": 2.5149758749175817,
+              "predicted_seconds": 1.8663914374256299
+            },
+            {
+              "depth": 16,
+              "log_residual": 0.2102188841956566,
+              "observed_seconds": 2.037536541931331,
+              "predicted_seconds": 2.514214389711239
+            },
+            {
+              "depth": 17,
+              "log_residual": 0.07751569592677865,
+              "observed_seconds": 3.1342760419938713,
+              "predicted_seconds": 3.386896162656093
+            },
+            {
+              "depth": 18,
+              "log_residual": 1.271871054847764,
+              "observed_seconds": 1.2788949590176344,
+              "predicted_seconds": 4.56248507030939
+            },
+            {
+              "depth": 19,
+              "log_residual": 0.964585682878332,
+              "observed_seconds": 2.3425387910101563,
+              "predicted_seconds": 6.146119933145936
+            },
+            {
+              "depth": 20,
+              "log_residual": 0.28048728721582594,
+              "observed_seconds": 6.254412541049533,
+              "predicted_seconds": 8.279433170847
+            },
+            {
+              "depth": 21,
+              "log_residual": -1.9905976292493084,
+              "observed_seconds": 81.6405168339843,
+              "predicted_seconds": 11.153217700949478
+            }
+          ],
+          "scope": "Descriptive extrapolation of unit-layer cost, conditional on fitted form continuing; not a confidence interval or complexity proof",
+          "seconds_rmse": 22.360888147082722,
+          "slope_or_power": 0.297953530892182,
+          "total_to_depth": 136
+        },
+        "polynomial": {
+          "censored_lower_bounds": [
+            {
+              "depth": 22,
+              "predicted_seconds": 11.553990812186079,
+              "seconds": 1.314348291954957
+            }
+          ],
+          "estimable": true,
+          "intercept": -11.579129324868106,
+          "log_rmse": 0.934189612556421,
+          "pessimistic_hours": 2026.2126586955687,
+          "pessimistic_log10_hours": 3.3066850242677277,
+          "pessimistic_with_replay_hours": 43346.725279606464,
+          "pessimistic_with_replay_log10_hours": 4.636956293352791,
+          "remaining_from_depth": 22,
+          "remaining_hours": 312.7938724085926,
+          "remaining_log10_hours": 2.495258236698547,
+          "replay_remaining_hours": 6691.59280900369,
+          "residuals": [
+            {
+              "depth": 12,
+              "log_residual": -0.8834891581294179,
+              "observed_seconds": 1.7861634589498863,
+              "predicted_seconds": 0.7382895718979656
+            },
+            {
+              "depth": 13,
+              "log_residual": -0.2545818592620312,
+              "observed_seconds": 1.3693974999478087,
+              "predicted_seconds": 1.061612525626995
+            },
+            {
+              "depth": 14,
+              "log_residual": 0.6903841022604111,
+              "observed_seconds": 0.7450403750408441,
+              "predicted_seconds": 1.4859692231478303
+            },
+            {
+              "depth": 15,
+              "log_residual": -0.2131284319178015,
+              "observed_seconds": 2.5149758749175817,
+              "predicted_seconds": 2.032232168029987
+            },
+            {
+              "depth": 16,
+              "log_residual": 0.2902484080517752,
+              "observed_seconds": 2.037536541931331,
+              "predicted_seconds": 2.723696346568466
+            },
+            {
+              "depth": 17,
+              "log_residual": 0.13468679746031298,
+              "observed_seconds": 3.1342760419938713,
+              "predicted_seconds": 3.586170848642915
+            },
+            {
+              "depth": 18,
+              "log_residual": 1.290455192897607,
+              "observed_seconds": 1.2788949590176344,
+              "predicted_seconds": 4.648067699275518
+            },
+            {
+              "depth": 19,
+              "log_residual": 0.9305560160377272,
+              "observed_seconds": 2.3425387910101563,
+              "predicted_seconds": 5.940488153334078
+            },
+            {
+              "depth": 20,
+              "log_residual": 0.18125662410768073,
+              "observed_seconds": 6.254412541049533,
+              "predicted_seconds": 7.497306669539647
+            },
+            {
+              "depth": 21,
+              "log_residual": -2.166387691506287,
+              "observed_seconds": 81.6405168339843,
+              "predicted_seconds": 9.355252750590855
+            }
+          ],
+          "scope": "Descriptive extrapolation of unit-layer cost, conditional on fitted form continuing; not a confidence interval or complexity proof",
+          "seconds_rmse": 22.920843279643883,
+          "slope_or_power": 4.537679581780435,
+          "total_to_depth": 136
+        }
+      },
+      "optimistic_log10_hours": 2.495258236698547,
+      "pessimistic_log10_hours": 14.322817550303299,
+      "quadratic_log_curvature": 0.08602815933354319,
+      "stalled_depth": 22,
+      "superexponential_diagnostic": true,
+      "unreached_target_depth": null
+    },
+    "FIunknown": {
+      "completed_layers": 0,
+      "last_complete_depth": 0,
+      "models": {
+        "exponential": {
+          "censored": 0,
+          "completed": 0,
+          "estimable": false,
+          "reason": "Fewer than three completed target layers; no supported extrapolation"
+        },
+        "polynomial": {
+          "censored": 0,
+          "completed": 0,
+          "estimable": false,
+          "reason": "Fewer than three completed target layers; no supported extrapolation"
+        }
+      },
+      "optimistic_log10_hours": null,
+      "pessimistic_log10_hours": null,
+      "quadratic_log_curvature": null,
+      "stalled_depth": 4,
+      "superexponential_diagnostic": null,
+      "unreached_target_depth": 12
+    },
+    "K8unknown": {
+      "completed_layers": 0,
+      "last_complete_depth": 0,
+      "models": {
+        "exponential": {
+          "censored": 0,
+          "completed": 0,
+          "estimable": false,
+          "reason": "Fewer than three completed target layers; no supported extrapolation"
+        },
+        "polynomial": {
+          "censored": 0,
+          "completed": 0,
+          "estimable": false,
+          "reason": "Fewer than three completed target layers; no supported extrapolation"
+        }
+      },
+      "optimistic_log10_hours": null,
+      "pessimistic_log10_hours": null,
+      "quadratic_log_curvature": null,
+      "stalled_depth": 1,
+      "superexponential_diagnostic": null,
+      "unreached_target_depth": 12
+    }
+  },
+  "gate_pass": false,
+  "interpretation": "Operational verdict under the requested gate and measured development curves. Finite capped runs do not prove exponential asymptotics, a universal 36-hour lower bound, or a family exclusion. Unestimable curves cannot qualify a job. The requested unread-identity normalization is a legal equivalent-key representative, not a different puzzle law. The requested negative-verdict wording is only the full-certificate scheduling decision; the identity representative actually crosses unit depth20.",
+  "long_job_requested": false,
+  "observed_depth20_crossing": {
+    "full_certificate": false,
+    "seconds": 6.254412541049533,
+    "setting": "FI83identity"
+  },
+  "selected_variant": null,
+  "verdict": "the depth-20 wall of the 1266 encoding is not crossable by a long job"
+}

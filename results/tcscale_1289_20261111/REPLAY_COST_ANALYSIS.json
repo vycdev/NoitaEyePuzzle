@@ -1,0 +1,9 @@
+{
+  "analysis_amendment_before_fitting": true,
+  "confidence_interval": false,
+  "optimistic": "Minimum exponential/power-law sum of remaining unit-layer costs.",
+  "owner_numeric_thresholds_unchanged": true,
+  "pessimistic": "Maximum over both fits of cumulative replay cost for each remaining target child, including observed prefix/setup and completed-layer costs, multiplied by exp(2*log_RMSE).",
+  "reason": "Pessimistic scheduling must include the repeated prefix work actually required by the timed-child method. Original logical per-layer estimates remain reported.",
+  "utc": "2026-11-11T01:04:14.431227+00:00"
+}

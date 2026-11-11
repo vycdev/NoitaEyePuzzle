@@ -1,0 +1,60 @@
+{
+  "call": {
+    "input": {
+      "bytes": 56058,
+      "path": "generated/sc1289/inputs/marker_H2_FI83.json",
+      "sha256": "a7edf082759f8c9aa9576538278e02bb9e3fa530356f4aa687469aee0651d310"
+    },
+    "log": {
+      "bytes": 7,
+      "path": "generated/sc1289/outputs/marker_H2_FI83.log",
+      "sha256": "9493eda169fd93141077f06c946c1472ad3e22f5e9c2341743f5b0e9943e3ea7"
+    },
+    "outer_reason": null,
+    "output": {
+      "bytes": 739,
+      "path": "generated/sc1289/outputs/marker_H2_FI83.json",
+      "sha256": "ba821b0f03ed6e1291ad87f2c9f848b0cf17ba66eb71de94a6543bb75fae32b7"
+    },
+    "returncode": 0,
+    "seconds": 234.34066704206634,
+    "status": "CAPPED",
+    "tag": "marker_H2_FI83"
+  },
+  "input_hashes_match": true,
+  "known_key_roundtrips": 3,
+  "marker": {
+    "keys": [],
+    "layers": {
+      "attempted_depth": 18,
+      "completed_depth": 16,
+      "retractions": 31
+    },
+    "progress": {
+      "clauses": 1590301,
+      "default_transition_clauses": 75032,
+      "fold": null,
+      "function_gates": 452,
+      "function_rows": 230,
+      "group_permutations": 0,
+      "path_conflict_clauses": 0,
+      "peak_rss_bytes": 426000384,
+      "phase": "layer_checkpoint",
+      "rounds": 80,
+      "seconds": 234.07723725005053,
+      "solver": {
+        "conflicts": 97587,
+        "decisions": 2830028,
+        "propagations": 1767518341,
+        "restarts": 753
+      },
+      "variables": 647712,
+      "word_equations": 162,
+      "workers": 1
+    },
+    "reason": "LAYER_SLICE_LIMIT",
+    "seconds": 234.12613912508823,
+    "status": "CAPPED"
+  },
+  "status": "FAIL"
+}
