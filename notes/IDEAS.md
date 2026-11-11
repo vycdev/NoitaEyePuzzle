@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1307 -->
+## Daily summary — November 11, 2026, step1307
+
+We changed the practice-puzzle warm start so repeated passages share one letter choice from the beginning of the search.
+The rebuilt program passed three complete-key checks and recovered 857 of 1,027 letters in the English control with three quarters supplied.
+The control stop rule prevented the harder pilot.
+The real puzzle was never read or fitted, and the development result gives no permission to attempt it.
+The next task is to diagnose why the time-bounded warm start loses the required control before trying the harder cases.
+<!-- END_DAILY_STEP1307 -->
+
 <!-- BEGIN_DAILY_STEP1301 -->
 ## Daily summary — November 11, 2026, step1301
 
@@ -28956,3 +28966,21 @@ The repeated25-letter phrase in W1 at lag30 and E2 at lag35 is already recorded,
 |2026-11-11 / Tier1 /1304-WITHINMAP-handoff|Expose the prior within-body constraints to lanes1–2 without counting closure ties twice.|UNCLEAR / no new law verdict: archived longest-path4/3 forces completed-cycle length≥5/4 for XG5/XG10; copies and source ties remain conditional.|Fact54 corrects the cross-body-only reading. New L1249 correctness checks, power pilot, main/Holm ranks and A^-1 B domain not run under the mandatory duplicate stop; no gap-only support bound, recovered names, hard width cut or recovery credit.|
 
 NEXT: Test the defined relative-gap product A^-1 B with arrow-count-matched synthetic controls, separately from the already measured same-body shapes.
+
+
+<!-- BEGIN_TCCHRON1307 -->
+### TCCHRON — step1307
+
+|Tier|Hypothesis|Expected observation /test|Result /scope|
+|---|---|---|---|
+|1|Chronological copy-class smoothing substitutes for supplied letters on the29-card practice puzzle.|FI25% and EN25%, NONE/TRUE, two seeds each,900s; structural control SHUFFLED only after lift; ≥1007/1027 plus exact all-nine certificate.|UNCLEAR: The English75% full-pipeline correctness control failed; the prescribed stop rule prevents the pilot. not run. [Report](TCCHRON_20261111.md).|
+|1|The smoother respects all ties and clean shuffled controls avoid wrong-letter propagation.|3 known keys/3081 characters, whole text1027,0%-known arms, English75%positive; hash every tie set before grading.|Exact checks PASS; full pipeline FAIL: zero tie violations; positive 857/1027, certificate=False; zero wrong SHUFFLED propagated letters. No Eye fit or owner-gate credit.|
+
+Numerical line: EN 75% TRUE 0/1 passes, median 857/1027, warm [852]. The uncounted setup timing diagnostic recovered 1027/1027 but exceeded its warm allowance by0.23s.
+
+|Date|Step|Solver /version|Known letters needed|Budget|
+|---|---|---|---|---|
+|2026-11-11|1307|Chronological1266 +1283/1301; narrow L1249, names unknown,p29; NONE/TRUE/DETECTED|NONE EN: none; FI: none; TRUE EN: none; FI: none; DETECTED EN: none; FI: none|900s/call;0%1500s conditional;120s warm;2workers|
+
+NEXT: Diagnose the English75% chronological warm-start control before another lower-known-letter pilot.
+<!-- END_TCCHRON1307 -->
