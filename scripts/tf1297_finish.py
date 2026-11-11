@@ -1,6 +1,27 @@
 """Compact TCFIRST1297 report, lane1 ledger reconciliation and artifact receipts."""
 from tf1297_names import *
 
+def polish_note(note):
+    replacements={
+        'at25%':'at 25%', 'and0%':'and 0%', 'required75%':'required 75%',
+        'fresh0/0':'fresh 0/0', 'over10':'over 10', 'at0or25%':'at 0% or 25%',
+        'inNAMES_ROWS':'in NAMES_ROWS', 'holds2,047':'holds 2,047',
+        'Atp83':'At p = 83', 'of83':'of 83', 'pinned83-card3j':'pinned 83-card 3j',
+        'all29':'all 29', 'original1283':'original 1283', 'rung0%':'rung 0%',
+        'FIv4':'FI v4', 'clock47':'clock 47', 'letter0':'letter 0',
+        'disturbance4/p':'disturbance 4/p', 'once,100':'once, 100',
+        'are1283':'are 1283', 'same≤120s':'same ≤120s', 'Stage0:22':'Stage 0: 22',
+        'pins,10':'pins, 10', 'six-row1283':'six-row 1283', 'cover3,081':'cover 3,081',
+        'EN75 control1027':'EN 75% control 1027', 'counts323':'counts 323',
+        'early/918':'early / 918', 'checks7':'checks 7', 'and248':'and 248',
+        'all18':'all 18', 'hard12600s':'hard 12,600s', 'observation~':'observation ~',
+        'and≥6':'and ≥6', 'most2':'most 2', 'call1200s':'call 1200s',
+        'frontier511':'frontier 511', ';1283':'; 1283', 'fresh2/4':'fresh 2/4',
+        'Legal /pass':'Exact replay /pass'
+    }
+    for before,after in replacements.items():note=note.replace(before,after)
+    return note
+
 def fold_pending(text):
     rows=[]
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
@@ -64,8 +85,9 @@ def finish():
         rr=[next(r for r in primary if r['fraction']==frac and r['language']==lang) for lang in ('en','fi')]
         table+=f'|{int(frac*100)}%|'+ '|'.join(f'{r["median_exact"]:g} /{r["median_top3"]:g}' for r in rr)+'|\n'
     ladder='|Names arm /language|Known|Correct /1027|Legal /pass|True /selected LM|Seconds|\n|---|---:|---:|---|---:|---:|\n'
+    inclusive={r['tag']:r['launch_to_certificate_release_seconds'] for r in replay['inclusive_call_budgets']}
     for r in rows:
-        ladder+=f'|{r["arm"]} /{r["language"]}|{r["known"]}|{r["characters_correct"]}|{int(r["certificate"])}/{int(r["success"])}|{r["true_LM"]:.1f} /{r["selected_LM"]:.1f}|{r["seconds"]:.1f}|\n'
+        ladder+=f'|{r["arm"]} /{r["language"]}|{r["known"]}|{r["characters_correct"]}|{int(r["certificate"])}/{int(r["success"])}|{r["true_LM"]:.1f} /{r["selected_LM"]:.1f}|{inclusive[r["tag"]]:.1f}|\n'
     controls=[]
     for arm in ('C0nd','SHUFFLE','W8'):
         parts=[]
@@ -105,7 +127,9 @@ Start **{START.isoformat()}**; report checkpoint **{elapsed:.1f} awake seconds**
 
 NEXT: {nxt}
 '''
+    note=polish_note(note)
     (ROOT/'notes/TCFIRST_20261111.md').write_text(note)
+    dump('SUMMARY',dict(answer=ans,estimated_ladder_run=stage1['estimated_ladder_authorized'],naming_accuracy=[{k:r[k] for k in ('language','fraction','median_exact','median_top3','median_mean_abs_offset')} for r in primary],oracle_calls=oracle,oracle_passes=passes,nulls_returned_legal=legalnull,nulls_tested=len(nulls),fresh_tested=0,fresh_skip='Stage1 naming gate failed',owner_gate_credit=0,p83_recovery='UNCHANGED; naming-only scaling was tested',tracked_number=tracked,note=pin(ROOT/'notes/TCFIRST_20261111.md'),next=nxt))
     ledger=ROOT/'notes/IDEAS.md';text,folds=fold_pending(ledger.read_text())
     daily=f'''<!-- BEGIN_DAILY_STEP1297 -->
 ## Daily summary — November 11, 2026, step1297

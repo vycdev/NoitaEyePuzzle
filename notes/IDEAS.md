@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1297 -->
+## Daily summary — November 11, 2026, step1297
+
+We tested whether the timing of early symbols can reveal the names on the practice puzzle's cards before searching for their moves.
+The naming estimates missed the required standard, so the experiment did not run the estimated-name recovery ladder.
+Giving the program every correct card name produced 0 successful answers in four tests with a quarter or none of the letters supplied.
+The comparison messages produced 0 legal decodes, and the real puzzle was never read or fitted.
+The next task is to initialize legal card moves from the supplied beginnings before another test with names given.
+<!-- END_DAILY_STEP1297 -->
+
 <!-- BEGIN_DAILY_STEP1294 -->
 ## Daily summary — November 11, 2026, step1294
 
@@ -28767,3 +28777,31 @@ NEXT: Audit synthetic own-law coverage of the frozen three-feature rank using la
 
 NEXT: Add best-first lazy card-path expansion with an admissible bound on the existing tie score, then repeat the same Finnish50% control.
 <!-- END_TCLAZY1294 -->
+
+
+<!-- FOLDED1297 notes/pending/step1296_IDEAS_ROWS.md 70e30d64f89bcecaa3ed3383052a9df163948b87413f553a43a430e004b3b7b7 -->
+PHASECOV exactly replayed the earlier failure and found sound pooled split coverage, but no generator mismatch or larger bank that met every coverage requirement. The cause remains unexplained, so the required stop prevents an Eye compatibility map; no readable text appeared and the current practice law remains unresolved.
+
+|Date / Tier / Step|Hypothesis, expected observation and test|Result and scope|
+|---|---|---|
+|2026-11-11 / Tier1 /1296-PHASECOV-CORRECTNESS|Replay1295's two targets in all four arms from committed seeds, public Eye vector, and a p83 known-key round trip.|PASS:16 arrays and640 ranks byte-for-byte,144 Eye values exact,1027-character round trip. Independent96-packet/98592-character replay and direct statistics pass, max error1.85e-13; fixed-cloud ranks1..41 exact. [Report](PHASECOV_20261111.md).|
+|2026-11-11 / Tier1 /1296-PHASECOV-DIAGNOSIS|Reference-only240-plant ten-split coverage, held-out/reference swaps,2000-permutation feature means and nested40/100/200 banks should identify a generation or bank-size fix.|UNCLEAR / CLASS_IV: split93.95–96.55%, swap93.05–97.55%; no raw generator mean p<.05, all Holm24 p=1; standardized book spread.096–.202 versus law gap2.965–3.097. FI/T narrow own182/178/176 of200 at banks40/100/200; neither larger bank passes every case.7040 fresh plants plus640 historical replays round-trip. [Diagnosis](../results/phasecov_1296_20261111/STAGE1.json).|
+|2026-11-11 / Tier1 /1296-PHASECOV-HANDOFF|Only a diagnosed generation/small-bank fix and passing refrozen pilot permit a single Eye map.|NOT_RUN / EXPLICIT_CLASS_IV_STOP: no refreeze, fresh pilot, Eye cell scores or C0nd map controls. Compatible set, narrow membership and nearest replacement remainUNRESOLVED; retain3j/L1249/+1 only as practice baseline. Fact53 records the required source-agnostic no-verdict status, without asserting demonstrated book dominance. No readable Eye text, decoder, key fit or recovery-gate credit. [Stop](../results/phasecov_1296_20261111/STAGE2_3_SKIP.json).|
+
+NEXT: Measure FI/T conditional coverage across independent200-plant banks, with books stratified and the phase vector frozen. Requires new direction; not started.
+
+
+<!-- BEGIN_TCFIRST1297 -->
+### TCFIRST — step1297
+
+|Tier|Hypothesis / expected observation|Test / control|Result / numerical line|
+|---|---|---|---|
+|1|Early phase identifies reset names well enough to lower the fixed1283 p29 known-letter rung.|10 plants/language at0/25/50%; C0nd no-advance and position-shuffle chance controls; W8 diagnostic;4p83 plants/language naming only.|UNCLEAR: Stage1 FAIL_GATE; 0% accuracy=False, controls-at-chance=True; 25% accuracy=False, controls-at-chance=False. Estimated ladder skipped under the declared gate. [Report](TCFIRST_20261111.md); [accuracy/control receipts](../results/tcfirst_1297_20261111/STAGE1.json).|
+|1|Supplying true names separates naming failure from move search.|Unchanged1283 scoring/moves, clamped29 names; EN/FI at253and0known;1200s/call, two matched zero-known shuffle nulls.|Oracle 0/4 physical98% passes; null legal 0/2. Readable practice text appeared in the required75% true-name positive control. No Eye access, owner-gate or p83 recovery credit. [Ladder](../results/tcfirst_1297_20261111/STAGE2.json).|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-11|1297|Phase-first naming plus clamped1283; oracle diagnostic|L1249 **p29**, A27; p83 naming only|No new names-unknown passing rung;1283 p29 frontier511/1027 remains historical (fresh2/4); oracle naming supplied, no frontier credit|1200s inclusive;≤2 workers|
+
+NEXT: Clamp reset names inside the pinned prefix smoother, round its legal moves, and retest the same p29 oracle25% controls with the unchanged annealer.
+<!-- END_TCFIRST1297 -->
