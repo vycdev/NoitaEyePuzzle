@@ -1,0 +1,27 @@
+{
+  "current": {
+    "bytes": 18941,
+    "path": "scripts/hw1321_run.py",
+    "sha256": "203267a277ed7c4a1561fc375bdab825b838f0d138e0542024e52445267cae4d"
+  },
+  "error": "NumPy bool scalar in true_move_marginal_maximum was not JSON serializable. Both English selected outputs had already completed and been sealed.",
+  "prior": {
+    "bytes": 18935,
+    "path": "scripts/hw1321_run.py",
+    "sha256": "c0bbaeaa27fc0703f8fd4665e2deba5f623890d26c8a4563bc7ad55db75e55b5"
+  },
+  "repair": "Convert only the diagnostic comparison to Python bool; regrade those exact seal-pinned outputs. No solver, plant, selection, scorer, budget, or search result changes. Resume only the two never-started Finnish calls.",
+  "sealed_outputs": [
+    {
+      "bytes": 44229,
+      "path": "generated/hw1321/outputs/whole_w4_en0.json",
+      "sha256": "9006791ce9ebd5bb303997680225e71573a063757c8b1865bb47442a62a644d7"
+    },
+    {
+      "bytes": 44187,
+      "path": "generated/hw1321/outputs/whole_w4_en1.json",
+      "sha256": "69cfd4ef06bd465c98d19c2dc2a57338c3679eb9f7c96d2645dd45b00333480a"
+    }
+  ],
+  "utc": "2026-11-11T15:29:51.954376+00:00"
+}

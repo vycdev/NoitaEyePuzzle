@@ -126,7 +126,7 @@ def rank_moves(soft,key):
   f=(rs[j]-1)%29;pre=np.full(len(S),f)
   for k in range(4):pre=np.where((V[:,k]==f)&(S[:,k]!=V[:,k]),S[:,k],pre)
   ok=~np.isin(pre,rs);true=sum(W[r,v]for r,v in enumerate(key['T'][j]));best=float(scores[ok].max()) if j else true
-  rr.append(dict(letter=j,rank=1+int(np.count_nonzero(scores[ok]>true+1e-8))if j else 1,legal_candidates=int(ok.sum())if j else 1,true_score=float(true),best_score=best,true_maximum=abs(best-true)<1e-8))
+  rr.append(dict(letter=j,rank=1+int(np.count_nonzero(scores[ok]>true+1e-8))if j else 1,legal_candidates=int(ok.sum())if j else 1,true_score=float(true),best_score=best,true_maximum=bool(abs(best-true)<1e-8)))
  return rr
 
 def setup_soft():
