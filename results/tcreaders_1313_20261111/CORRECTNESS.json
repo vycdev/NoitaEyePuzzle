@@ -1,0 +1,143 @@
+{
+  "advance_equivalences": [
+    {
+      "advance": 9,
+      "characters": 1027,
+      "inverse": 24,
+      "messages": 9,
+      "mismatches": 0,
+      "n": 43,
+      "seed": 1313004300,
+      "status": "PASS"
+    },
+    {
+      "advance": 30,
+      "characters": 1027,
+      "inverse": 33,
+      "messages": 9,
+      "mismatches": 0,
+      "n": 43,
+      "seed": 1313004301,
+      "status": "PASS"
+    },
+    {
+      "advance": 19,
+      "characters": 1027,
+      "inverse": 34,
+      "messages": 9,
+      "mismatches": 0,
+      "n": 43,
+      "seed": 1313004302,
+      "status": "PASS"
+    },
+    {
+      "advance": 6,
+      "characters": 1027,
+      "inverse": 10,
+      "messages": 9,
+      "mismatches": 0,
+      "n": 59,
+      "seed": 1313005900,
+      "status": "PASS"
+    },
+    {
+      "advance": 15,
+      "characters": 1027,
+      "inverse": 4,
+      "messages": 9,
+      "mismatches": 0,
+      "n": 59,
+      "seed": 1313005901,
+      "status": "PASS"
+    },
+    {
+      "advance": 30,
+      "characters": 1027,
+      "inverse": 2,
+      "messages": 9,
+      "mismatches": 0,
+      "n": 59,
+      "seed": 1313005902,
+      "status": "PASS"
+    }
+  ],
+  "identity_layout_condition": "(reader[0]-advance) mod n is outside reader bank; random layouts rejection-sampled under that necessary law condition",
+  "proof": "Set phi(u)=c*u. Dprime[u]=D[phi(u)], Rprime=c^-1*R, Tprime=phi^-1*T*phi. Then Dprime_next[u]=Dprime[Tprime(u)+1]. Conjugacy preserves cycle type and the no-double constraints. Nonzero c is a unit at prime n; c=0 is outside this claim. Card-position names, not emitted glyph labels, are changed.",
+  "random_layout_roundtrips": [
+    {
+      "characters": 1027,
+      "messages": 9,
+      "n": 43,
+      "seed": 1313004300,
+      "status": "PASS"
+    },
+    {
+      "characters": 1027,
+      "messages": 9,
+      "n": 43,
+      "seed": 1313004301,
+      "status": "PASS"
+    },
+    {
+      "characters": 1027,
+      "messages": 9,
+      "n": 43,
+      "seed": 1313004302,
+      "status": "PASS"
+    },
+    {
+      "characters": 1027,
+      "messages": 9,
+      "n": 59,
+      "seed": 1313005900,
+      "status": "PASS"
+    },
+    {
+      "characters": 1027,
+      "messages": 9,
+      "n": 59,
+      "seed": 1313005901,
+      "status": "PASS"
+    },
+    {
+      "characters": 1027,
+      "messages": 9,
+      "n": 59,
+      "seed": 1313005902,
+      "status": "PASS"
+    }
+  ],
+  "rotation_checks": [
+    {
+      "n": 43,
+      "shift": 25,
+      "status": "PASS"
+    },
+    {
+      "n": 43,
+      "shift": 3,
+      "status": "PASS"
+    },
+    {
+      "n": 43,
+      "shift": 21,
+      "status": "PASS"
+    },
+    {
+      "n": 59,
+      "shift": 29,
+      "status": "PASS"
+    },
+    {
+      "n": 59,
+      "shift": 35,
+      "status": "PASS"
+    },
+    {
+      "n": 59,
+      "shift": 39,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}
