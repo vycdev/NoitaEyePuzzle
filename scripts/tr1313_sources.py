@@ -30,7 +30,7 @@ def reserve(attempt=0):
    i=sum(b['language']=='fi' for b in books);bp=G/'books'/f'new_fi{i}.txt';bp.write_text(body)
    books.append(dict(id='WS:fi:'+title.replace(' ','_'),title=title,language='fi',url=u,raw=pin(p),body=pin(bp),PG_aliases=aliases,provider_links=links,index=i,role='pilot' if i<2 else 'fresh' if i<4 else 'wrong_text_null'));print('RESERVED',title,flush=True)
   except Exception as e:attempts.append(dict(title=title,error=str(e)))
- for bid in range(77700,78200):
+ for bid in range(67196,74000):
   if sum(b['language']=='en' for b in books)==5:break
   if bid in prior['numeric']:continue
   if LIMIT-clock('source_en_candidate',id=bid)<8400:break
@@ -42,6 +42,7 @@ def reserve(attempt=0):
    body=s[lo.end():hi.start()];assert len(normalize(body))>=12000,'SHORT';i=sum(b['language']=='en' for b in books);bp=G/'books'/f'new_en{i}.txt';bp.write_text(body)
    books.append(dict(id='PG:'+str(bid),title=title,language='en',url=u,raw=pin(p),body=pin(bp),metadata=pin(mp),PG_aliases=[bid],subjects=subs,index=i,role='pilot' if i<2 else 'fresh' if i<4 else 'wrong_text_null'));print('RESERVED',bid,title,flush=True)
   except Exception as e:attempts.append(dict(id=bid,error=str(e)))
+ dump('SOURCE_DISCOVERY',dict(utc=utc(),books=books,attempts=attempts,range_correction='Initial77700..78199 menu contained only IDs already present in prior reservation/discovery metadata; no EN fetch or plant occurred. Expanded unused-ID pool before any pilot generation.'))
  assert all(sum(b['language']==lang for b in books)>=2 for lang in ('en','fi')),'SOURCE_RESERVATION_INCOMPLETE'
  assert len(set(norm(b['title']) for b in books))==len(books)
  subprocess.run(['git','fetch','origin','main'],check=True,timeout=60);latest=audit()
