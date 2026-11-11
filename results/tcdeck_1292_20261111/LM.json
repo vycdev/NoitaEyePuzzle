@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "heldout": "PG:74896",
+      "heldout_bits_per_letter": 2.3961871246177675,
+      "heldout_letters": 398576,
+      "language": "en",
+      "native_table": {
+        "bytes": 4415040,
+        "path": "generated/td1292/lm_en.bin",
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      "tables": {
+        "bytes": 4416014,
+        "path": "generated/td1292/lm_en.npz",
+        "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+      },
+      "training": [
+        "PG:75157",
+        "PG:75164"
+      ],
+      "training_letters": 686766
+    },
+    {
+      "heldout": "WS:fi:Lehmus",
+      "heldout_bits_per_letter": 2.720102435874054,
+      "heldout_letters": 13969,
+      "language": "fi",
+      "native_table": {
+        "bytes": 4415040,
+        "path": "generated/td1292/lm_fi.bin",
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      },
+      "tables": {
+        "bytes": 4416014,
+        "path": "generated/td1292/lm_fi.npz",
+        "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+      },
+      "training": [
+        "WS:fi:Naisten_etuja_koskevat_kysymykset_viime_valtiopäivillä",
+        "WS:fi:Kymmenniekka"
+      ],
+      "training_letters": 33260
+    }
+  ],
+  "order": 4,
+  "smoothing": "recursive interpolation, concentration 10; unigram alpha .1",
+  "training_plant_disjoint": true
+}
