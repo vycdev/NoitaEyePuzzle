@@ -1,0 +1,2370 @@
+{
+  "bank_sizes_meeting_all_arms": [],
+  "book_spread": [
+    {
+      "arm": [
+        "en",
+        "P"
+      ],
+      "book_dominates": false,
+      "law_gap": 2.965043551848471,
+      "max_book_spread": 0.11764395676352336,
+      "per_feature_law_gap": [
+        37.03575309497256,
+        31.525547688626702,
+        70.10201338740347
+      ],
+      "per_feature_max_book_spread": [
+        1.5392606453023063,
+        1.4983040427708971,
+        2.9186788957328247
+      ],
+      "scale": [
+        21.087907155333404,
+        19.251352528513515,
+        40.303188650093155
+      ]
+    },
+    {
+      "arm": [
+        "en",
+        "T"
+      ],
+      "book_dominates": false,
+      "law_gap": 3.0602683342351917,
+      "max_book_spread": 0.20217660249585004,
+      "per_feature_law_gap": [
+        42.66252907633674,
+        35.95283258192859,
+        82.16739346196496
+      ],
+      "per_feature_max_book_spread": [
+        3.1962585498372107,
+        1.067965843388663,
+        6.451892150384651
+      ],
+      "scale": [
+        23.55299305741336,
+        21.29910524186785,
+        45.684190048504206
+      ]
+    },
+    {
+      "arm": [
+        "fi",
+        "P"
+      ],
+      "book_dominates": false,
+      "law_gap": 3.0184773449319042,
+      "max_book_spread": 0.0961202688928431,
+      "per_feature_law_gap": [
+        42.27436143700295,
+        33.77132636744163,
+        82.96850037427737
+      ],
+      "per_feature_max_book_spread": [
+        0.125464950581744,
+        1.9252413073491255,
+        0.619815906191576
+      ],
+      "scale": [
+        23.70552369765644,
+        20.165374740767632,
+        46.92416799494306
+      ]
+    },
+    {
+      "arm": [
+        "fi",
+        "T"
+      ],
+      "book_dominates": false,
+      "law_gap": 3.096726853052707,
+      "max_book_spread": 0.1223998949698242,
+      "per_feature_law_gap": [
+        46.02949858446583,
+        36.98981469510882,
+        89.72024008960338
+      ],
+      "per_feature_max_book_spread": [
+        1.8547617690183529,
+        1.819555890732346,
+        3.7019664982302913
+      ],
+      "scale": [
+        25.09461529803347,
+        21.688269403509615,
+        49.26647643287692
+      ]
+    }
+  ],
+  "cause_class": "iv",
+  "code_path_audit": {
+    "books": "same alternating two books per language",
+    "seeds": "stage1 and stage2 offsets only; independent random.Random constructed per plant",
+    "shared_functions": [
+      "source",
+      "tree_source",
+      "key_for",
+      "vector"
+    ],
+    "source_q": 0.75,
+    "tree_node_reuse": "same tree_source and S3 projection per plant; no state between plants"
+  },
+  "complete": true,
+  "eye_cell_scored": false,
+  "full_rank_receipt": {
+    "bytes": 1033152,
+    "path": "generated/pc1296/STAGE1_FULL.json",
+    "sha256": "10f5158405f2796dca2170a58f6a7461b37b5cf9149ef9eda67d84669108d9b9"
+  },
+  "generator_code_mismatch": false,
+  "interpretation": "Full conformal95% coverage is marginal over the random bank and query; the40 old queries share one bank, so a binomial five-sigma calculation is not justified. Ten split estimates also reuse one pool and are dependent.",
+  "next_stage_allowed": false,
+  "old_bank_fresh_reference_queries": [
+    {
+      "accepted": 232,
+      "arm": [
+        "en",
+        "P"
+      ],
+      "denominator": 41,
+      "target": "regular_W3_one",
+      "total": 240
+    },
+    {
+      "accepted": 237,
+      "arm": [
+        "en",
+        "P"
+      ],
+      "denominator": 41,
+      "target": "random_W8_one",
+      "total": 240
+    },
+    {
+      "accepted": 232,
+      "arm": [
+        "en",
+        "T"
+      ],
+      "denominator": 41,
+      "target": "regular_W3_one",
+      "total": 240
+    },
+    {
+      "accepted": 237,
+      "arm": [
+        "en",
+        "T"
+      ],
+      "denominator": 41,
+      "target": "random_W8_one",
+      "total": 240
+    },
+    {
+      "accepted": 229,
+      "arm": [
+        "fi",
+        "P"
+      ],
+      "denominator": 41,
+      "target": "regular_W3_one",
+      "total": 240
+    },
+    {
+      "accepted": 223,
+      "arm": [
+        "fi",
+        "P"
+      ],
+      "denominator": 41,
+      "target": "random_W8_one",
+      "total": 240
+    },
+    {
+      "accepted": 221,
+      "arm": [
+        "fi",
+        "T"
+      ],
+      "denominator": 41,
+      "target": "regular_W3_one",
+      "total": 240
+    },
+    {
+      "accepted": 225,
+      "arm": [
+        "fi",
+        "T"
+      ],
+      "denominator": 41,
+      "target": "random_W8_one",
+      "total": 240
+    }
+  ],
+  "rows": [
+    {
+      "arm": [
+        "en",
+        "P"
+      ],
+      "bank_sizes": [
+        {
+          "accepted": 181,
+          "bank_size": 40,
+          "denominator": 41,
+          "old_heldout": {
+            "accepted": 38,
+            "denominator": 41,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 184,
+          "bank_size": 100,
+          "denominator": 101,
+          "old_heldout": {
+            "accepted": 36,
+            "denominator": 101,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 180,
+          "bank_size": 200,
+          "denominator": 201,
+          "old_heldout": {
+            "accepted": 37,
+            "denominator": 201,
+            "total": 40
+          },
+          "total": 200
+        }
+      ],
+      "book_feature_test": {
+        "a_minus_b": [
+          1.5392606453023063,
+          -1.1004987400943094,
+          2.9186788957328247
+        ],
+        "mean_a": [
+          122.52427206933652,
+          155.16093529292056,
+          240.80741807774044
+        ],
+        "mean_b": [
+          120.98501142403421,
+          156.26143403301487,
+          237.8887391820076
+        ],
+        "p": [
+          0.3103448275862069,
+          0.4472763618190905,
+          0.33883058470764615
+        ],
+        "permutations": 2000
+      },
+      "forward": {
+        "coverage": 0.9494999999999999,
+        "maximum": 1.0,
+        "minimum": 0.82,
+        "pooled_accepted": 1899,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 164,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 200,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 184,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "generator_feature_test": {
+        "a_minus_b": [
+          -0.6805896939407319,
+          -1.030164232894009,
+          -2.0418013174133876
+        ],
+        "holm24": [
+          1,
+          1,
+          1
+        ],
+        "mean_a": [
+          121.75464174668532,
+          155.71118466296775,
+          239.34807862987404
+        ],
+        "mean_b": [
+          122.43523144062605,
+          156.74134889586176,
+          241.38987994728743
+        ],
+        "p": [
+          0.5247376311844077,
+          0.3268365817091454,
+          0.3598200899550225
+        ],
+        "permutations": 2000
+      },
+      "split": {
+        "coverage": 0.96,
+        "maximum": 1.0,
+        "minimum": 0.825,
+        "pooled_accepted": 1920,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 165,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 200,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "swap": {
+        "coverage": 0.961,
+        "maximum": 0.99,
+        "minimum": 0.91,
+        "pooled_accepted": 1922,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 182,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "target": "regular_W3_one"
+    },
+    {
+      "arm": [
+        "en",
+        "P"
+      ],
+      "bank_sizes": [
+        {
+          "accepted": 191,
+          "bank_size": 40,
+          "denominator": 41,
+          "old_heldout": {
+            "accepted": 38,
+            "denominator": 41,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 196,
+          "bank_size": 100,
+          "denominator": 101,
+          "old_heldout": {
+            "accepted": 40,
+            "denominator": 101,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 187,
+          "bank_size": 200,
+          "denominator": 201,
+          "old_heldout": {
+            "accepted": 37,
+            "denominator": 201,
+            "total": 40
+          },
+          "total": 200
+        }
+      ],
+      "book_feature_test": {
+        "a_minus_b": [
+          0.28510154270024657,
+          -1.4983040427708971,
+          -0.44401298694143065
+        ],
+        "mean_a": [
+          84.86143942306293,
+          123.43648495295558,
+          169.02405874899975
+        ],
+        "mean_b": [
+          84.57633788036269,
+          124.93478899572648,
+          169.46807173594118
+        ],
+        "p": [
+          0.7931034482758621,
+          0.280359820089955,
+          0.8315842078960519
+        ],
+        "permutations": 2000
+      },
+      "forward": {
+        "coverage": 0.9730000000000001,
+        "maximum": 0.995,
+        "minimum": 0.945,
+        "pooled_accepted": 1946,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 189,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "generator_feature_test": {
+        "a_minus_b": [
+          -0.45424045925018675,
+          -1.0349025929816804,
+          -1.2936633689454595
+        ],
+        "holm24": [
+          1,
+          1,
+          1
+        ],
+        "mean_a": [
+          84.71888865171276,
+          124.18563697434105,
+          169.24606524247056
+        ],
+        "mean_b": [
+          85.17312911096295,
+          125.22053956732273,
+          170.53972861141602
+        ],
+        "p": [
+          0.5282358820589705,
+          0.30934532733633185,
+          0.3498250874562719
+        ],
+        "permutations": 2000
+      },
+      "split": {
+        "coverage": 0.9630000000000001,
+        "maximum": 0.985,
+        "minimum": 0.925,
+        "pooled_accepted": 1926,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 185,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "swap": {
+        "coverage": 0.952,
+        "maximum": 0.995,
+        "minimum": 0.83,
+        "pooled_accepted": 1904,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 182,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 166,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "target": "random_W8_one"
+    },
+    {
+      "arm": [
+        "en",
+        "T"
+      ],
+      "bank_sizes": [
+        {
+          "accepted": 188,
+          "bank_size": 40,
+          "denominator": 41,
+          "old_heldout": {
+            "accepted": 39,
+            "denominator": 41,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 188,
+          "bank_size": 100,
+          "denominator": 101,
+          "old_heldout": {
+            "accepted": 40,
+            "denominator": 101,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 192,
+          "bank_size": 200,
+          "denominator": 201,
+          "old_heldout": {
+            "accepted": 40,
+            "denominator": 201,
+            "total": 40
+          },
+          "total": 200
+        }
+      ],
+      "book_feature_test": {
+        "a_minus_b": [
+          -3.1962585498372107,
+          -1.067965843388663,
+          -6.451892150384651
+        ],
+        "mean_a": [
+          129.2663069285511,
+          163.354796709282,
+          255.85806067964677
+        ],
+        "mean_b": [
+          132.4625654783883,
+          164.42276255267066,
+          262.3099528300314
+        ],
+        "p": [
+          0.030984507746126936,
+          0.5037481259370314,
+          0.03548225887056472
+        ],
+        "permutations": 2000
+      },
+      "forward": {
+        "coverage": 0.9625,
+        "maximum": 0.99,
+        "minimum": 0.925,
+        "pooled_accepted": 1925,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 185,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 185,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 187,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "generator_feature_test": {
+        "a_minus_b": [
+          -1.0190686904968516,
+          0.7829136041879963,
+          -2.2238176531436693
+        ],
+        "holm24": [
+          1,
+          1,
+          1
+        ],
+        "mean_a": [
+          130.86443620346967,
+          163.88877963097622,
+          259.08400675483904
+        ],
+        "mean_b": [
+          131.88350489396652,
+          163.10586602678822,
+          261.3078244079827
+        ],
+        "p": [
+          0.32733633183408295,
+          0.48875562218890556,
+          0.3003498250874563
+        ],
+        "permutations": 2000
+      },
+      "split": {
+        "coverage": 0.9490000000000001,
+        "maximum": 0.98,
+        "minimum": 0.905,
+        "pooled_accepted": 1898,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 189,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 181,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 187,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 182,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 183,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "swap": {
+        "coverage": 0.9359999999999999,
+        "maximum": 0.975,
+        "minimum": 0.85,
+        "pooled_accepted": 1872,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 170,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 186,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 186,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 180,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "target": "regular_W3_one"
+    },
+    {
+      "arm": [
+        "en",
+        "T"
+      ],
+      "bank_sizes": [
+        {
+          "accepted": 200,
+          "bank_size": 40,
+          "denominator": 41,
+          "old_heldout": {
+            "accepted": 40,
+            "denominator": 41,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 198,
+          "bank_size": 100,
+          "denominator": 101,
+          "old_heldout": {
+            "accepted": 38,
+            "denominator": 101,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 195,
+          "bank_size": 200,
+          "denominator": 201,
+          "old_heldout": {
+            "accepted": 36,
+            "denominator": 201,
+            "total": 40
+          },
+          "total": 200
+        }
+      ],
+      "book_feature_test": {
+        "a_minus_b": [
+          1.800191238607752,
+          -0.40307308250932294,
+          2.329902758124007
+        ],
+        "mean_a": [
+          89.10200274643675,
+          127.7344105077929,
+          178.08156467193615
+        ],
+        "mean_b": [
+          87.301811507829,
+          128.13748359030222,
+          175.75166191381214
+        ],
+        "p": [
+          0.08095952023988005,
+          0.7701149425287356,
+          0.24287856071964017
+        ],
+        "permutations": 2000
+      },
+      "forward": {
+        "coverage": 0.9644999999999999,
+        "maximum": 1.0,
+        "minimum": 0.895,
+        "pooled_accepted": 1929,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 179,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 200,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 200,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 180,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "generator_feature_test": {
+        "a_minus_b": [
+          1.0661313097737661,
+          -0.31891669060783556,
+          2.780286997854887
+        ],
+        "holm24": [
+          1,
+          1,
+          1
+        ],
+        "mean_a": [
+          88.20190712713293,
+          127.93594704904763,
+          176.91661329287408
+        ],
+        "mean_b": [
+          87.13577581735916,
+          128.25486373965546,
+          174.1363262950192
+        ],
+        "p": [
+          0.1469265367316342,
+          0.7201399300349826,
+          0.05697151424287856
+        ],
+        "permutations": 2000
+      },
+      "split": {
+        "coverage": 0.9654999999999999,
+        "maximum": 1.0,
+        "minimum": 0.895,
+        "pooled_accepted": 1931,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 179,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 200,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 200,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 184,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "swap": {
+        "coverage": 0.9305,
+        "maximum": 0.975,
+        "minimum": 0.82,
+        "pooled_accepted": 1861,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 184,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 189,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 164,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 181,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 185,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 186,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "target": "random_W8_one"
+    },
+    {
+      "arm": [
+        "fi",
+        "P"
+      ],
+      "bank_sizes": [
+        {
+          "accepted": 178,
+          "bank_size": 40,
+          "denominator": 41,
+          "old_heldout": {
+            "accepted": 33,
+            "denominator": 41,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 183,
+          "bank_size": 100,
+          "denominator": 101,
+          "old_heldout": {
+            "accepted": 34,
+            "denominator": 101,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 185,
+          "bank_size": 200,
+          "denominator": 201,
+          "old_heldout": {
+            "accepted": 34,
+            "denominator": 201,
+            "total": 40
+          },
+          "total": 200
+        }
+      ],
+      "book_feature_test": {
+        "a_minus_b": [
+          -0.125464950581744,
+          1.9252413073491255,
+          -0.459932064843656
+        ],
+        "mean_a": [
+          127.18041887007546,
+          160.30818087277643,
+          252.07338230094328
+        ],
+        "mean_b": [
+          127.3058838206572,
+          158.3829395654273,
+          252.53331436578694
+        ],
+        "p": [
+          0.9420289855072463,
+          0.1714142928535732,
+          0.8865567216391804
+        ],
+        "permutations": 2000
+      },
+      "forward": {
+        "coverage": 0.9369999999999999,
+        "maximum": 0.975,
+        "minimum": 0.875,
+        "pooled_accepted": 1874,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 177,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 184,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 175,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 189,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "generator_feature_test": {
+        "a_minus_b": [
+          -0.3699950804515879,
+          0.908339919657351,
+          -1.1318354998751659
+        ],
+        "holm24": [
+          1,
+          1,
+          1
+        ],
+        "mean_a": [
+          127.24315134536623,
+          159.34556021910186,
+          252.30334833336488
+        ],
+        "mean_b": [
+          127.61314642581782,
+          158.4372202994445,
+          253.43518383324005
+        ],
+        "p": [
+          0.7536231884057971,
+          0.35282358820589704,
+          0.6271864067966016
+        ],
+        "permutations": 2000
+      },
+      "split": {
+        "coverage": 0.9435,
+        "maximum": 0.985,
+        "minimum": 0.89,
+        "pooled_accepted": 1887,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 181,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 187,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 178,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "swap": {
+        "coverage": 0.9755,
+        "maximum": 1.0,
+        "minimum": 0.91,
+        "pooled_accepted": 1951,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 200,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 200,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 182,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "target": "regular_W3_one"
+    },
+    {
+      "arm": [
+        "fi",
+        "P"
+      ],
+      "bank_sizes": [
+        {
+          "accepted": 198,
+          "bank_size": 40,
+          "denominator": 41,
+          "old_heldout": {
+            "accepted": 40,
+            "denominator": 41,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 194,
+          "bank_size": 100,
+          "denominator": 101,
+          "old_heldout": {
+            "accepted": 39,
+            "denominator": 101,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 193,
+          "bank_size": 200,
+          "denominator": 201,
+          "old_heldout": {
+            "accepted": 39,
+            "denominator": 201,
+            "total": 40
+          },
+          "total": 200
+        }
+      ],
+      "book_feature_test": {
+        "a_minus_b": [
+          0.09502853529137667,
+          0.35715979554210264,
+          0.619815906191576
+        ],
+        "mean_a": [
+          85.01630417600889,
+          125.75281374943138,
+          169.6447559121831
+        ],
+        "mean_b": [
+          84.92127564071751,
+          125.39565395388928,
+          169.0249400059915
+        ],
+        "p": [
+          0.920039980009995,
+          0.8085957021489255,
+          0.7701149425287356
+        ],
+        "permutations": 2000
+      },
+      "forward": {
+        "coverage": 0.9285,
+        "maximum": 0.995,
+        "minimum": 0.785,
+        "pooled_accepted": 1857,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 189,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 187,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 178,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 157,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 169,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "generator_feature_test": {
+        "a_minus_b": [
+          -1.1549727285881204,
+          -0.3163605859011227,
+          -2.8386514399642806
+        ],
+        "holm24": [
+          1,
+          1,
+          1
+        ],
+        "mean_a": [
+          84.96878990836328,
+          125.57423385166022,
+          169.3348479590875
+        ],
+        "mean_b": [
+          86.1237626369514,
+          125.89059443756135,
+          172.1734993990518
+        ],
+        "p": [
+          0.13343328335832083,
+          0.7666166916541729,
+          0.06546726636681659
+        ],
+        "permutations": 2000
+      },
+      "split": {
+        "coverage": 0.9414999999999999,
+        "maximum": 0.995,
+        "minimum": 0.84,
+        "pooled_accepted": 1883,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 189,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 184,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 168,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 181,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "swap": {
+        "coverage": 0.9475,
+        "maximum": 0.975,
+        "minimum": 0.89,
+        "pooled_accepted": 1895,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 184,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 182,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 178,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "target": "random_W8_one"
+    },
+    {
+      "arm": [
+        "fi",
+        "T"
+      ],
+      "bank_sizes": [
+        {
+          "accepted": 182,
+          "bank_size": 40,
+          "denominator": 41,
+          "old_heldout": {
+            "accepted": 36,
+            "denominator": 41,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 178,
+          "bank_size": 100,
+          "denominator": 101,
+          "old_heldout": {
+            "accepted": 33,
+            "denominator": 101,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 176,
+          "bank_size": 200,
+          "denominator": 201,
+          "old_heldout": {
+            "accepted": 30,
+            "denominator": 201,
+            "total": 40
+          },
+          "total": 200
+        }
+      ],
+      "book_feature_test": {
+        "a_minus_b": [
+          -1.8547617690183529,
+          -1.819555890732346,
+          -2.453659152371756
+        ],
+        "mean_a": [
+          133.14126492151044,
+          162.88370012748692,
+          264.4975062529288
+        ],
+        "mean_b": [
+          134.9960266905288,
+          164.70325601821926,
+          266.95116540530057
+        ],
+        "p": [
+          0.22088955522238882,
+          0.20189905047476261,
+          0.4362818590704648
+        ],
+        "permutations": 2000
+      },
+      "forward": {
+        "coverage": 0.9535,
+        "maximum": 0.99,
+        "minimum": 0.895,
+        "pooled_accepted": 1907,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 183,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 180,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 179,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "generator_feature_test": {
+        "a_minus_b": [
+          0.501096932939106,
+          -0.8968052936986908,
+          0.6159517535962777
+        ],
+        "holm24": [
+          1,
+          1,
+          1
+        ],
+        "mean_a": [
+          134.06864580601956,
+          163.79347807285305,
+          265.72433582911486
+        ],
+        "mean_b": [
+          133.56754887308045,
+          164.69028336655174,
+          265.1083840755186
+        ],
+        "p": [
+          0.6551724137931034,
+          0.4217891054472764,
+          0.7711144427786107
+        ],
+        "permutations": 2000
+      },
+      "split": {
+        "coverage": 0.9550000000000001,
+        "maximum": 0.995,
+        "minimum": 0.895,
+        "pooled_accepted": 1910,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 183,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 179,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 184,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "swap": {
+        "coverage": 0.9734999999999999,
+        "maximum": 0.995,
+        "minimum": 0.93,
+        "pooled_accepted": 1947,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 186,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 199,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "target": "regular_W3_one"
+    },
+    {
+      "arm": [
+        "fi",
+        "T"
+      ],
+      "bank_sizes": [
+        {
+          "accepted": 191,
+          "bank_size": 40,
+          "denominator": 41,
+          "old_heldout": {
+            "accepted": 37,
+            "denominator": 41,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 191,
+          "bank_size": 100,
+          "denominator": 101,
+          "old_heldout": {
+            "accepted": 38,
+            "denominator": 101,
+            "total": 40
+          },
+          "total": 200
+        },
+        {
+          "accepted": 190,
+          "bank_size": 200,
+          "denominator": 201,
+          "old_heldout": {
+            "accepted": 37,
+            "denominator": 201,
+            "total": 40
+          },
+          "total": 200
+        }
+      ],
+      "book_feature_test": {
+        "a_minus_b": [
+          -1.583718718730978,
+          0.5815078168019454,
+          -3.7019664982302913
+        ],
+        "mean_a": [
+          87.24728786218826,
+          127.09441728614517,
+          174.15311249039627
+        ],
+        "mean_b": [
+          88.83100658091924,
+          126.51290946934323,
+          177.85507898862656
+        ],
+        "p": [
+          0.13043478260869565,
+          0.6846576711644178,
+          0.07896051974012994
+        ],
+        "permutations": 2000
+      },
+      "forward": {
+        "coverage": 0.9465,
+        "maximum": 0.99,
+        "minimum": 0.865,
+        "pooled_accepted": 1893,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 178,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 196,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 173,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 181,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 190,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 191,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 198,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "generator_feature_test": {
+        "a_minus_b": [
+          -0.548030524099616,
+          -1.8592059339761846,
+          -1.0138088879008933
+        ],
+        "holm24": [
+          1,
+          1,
+          1
+        ],
+        "mean_a": [
+          88.03914722155373,
+          126.80366337774423,
+          176.00409573951148
+        ],
+        "mean_b": [
+          88.58717774565335,
+          128.6628693117204,
+          177.01790462741238
+        ],
+        "p": [
+          0.44677661169415295,
+          0.051974012993503245,
+          0.5112443778110944
+        ],
+        "permutations": 2000
+      },
+      "split": {
+        "coverage": 0.9395,
+        "maximum": 0.985,
+        "minimum": 0.865,
+        "pooled_accepted": 1879,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 181,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 192,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 173,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 180,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 185,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 197,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "swap": {
+        "coverage": 0.9339999999999999,
+        "maximum": 0.975,
+        "minimum": 0.85,
+        "pooled_accepted": 1868,
+        "pooled_total": 2000,
+        "splits": [
+          {
+            "accepted": 188,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 170,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 195,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 194,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 187,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 193,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 184,
+            "denominator": 41,
+            "total": 200
+          },
+          {
+            "accepted": 171,
+            "denominator": 41,
+            "total": 200
+          }
+        ]
+      },
+      "target": "random_W8_one"
+    }
+  ],
+  "selected_bank_size": null,
+  "split_sound": true
+}

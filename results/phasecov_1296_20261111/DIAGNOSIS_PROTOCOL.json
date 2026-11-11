@@ -1,0 +1,17 @@
+{
+  "bank_size": "Disjoint fresh 200-reference/200-query shared-generator pools, nested banks40/100/200; report fresh own coverage and old31/40 cohort placements separately. Select smallest of100/200 giving90..99 percent fresh coverage in all eight arm/target rows; preserve40 as comparator.",
+  "book_dominance": "Within each arm, compare Euclidean mean-book spread (maximum across two targets) to narrow-vs-W8 mean gap after scaling each frozen feature by its pooled standard deviation. Report per-feature ratios too. Dominance if the vector book spread exceeds law gap; no feature tuning.",
+  "cause_rule": "Generator mismatch requires a code/distribution difference; small-bank instability requires sound split coverage, no book dominance and corrected larger-bank coverage. Otherwise unexplained. Under book dominance or unexplained stop; no Eye cell ranks.",
+  "features": [
+    "w48:fourier28",
+    "w24:mod3",
+    "w48:mod3"
+  ],
+  "no_decoder": true,
+  "no_key_fit": true,
+  "old_seed_rule": "1295000000000 + arm*100000000 + stage*10000000 + grid_index*10000 + plant_index; stages1 pilot ref,2 target heldout,3 main ref,4 C0nd ref. Key seed adds10^13. Book alternates by plant_index%2.",
+  "permutation": "Two-sided absolute difference of each feature mean, 2000 label permutations, plus-one p; report raw and Holm24 for eight generator contrasts. Book contrasts separately within each law/arm.",
+  "rank": "For each query append to reference. Compute mean and sample covariance symmetrically on n+1 points; shrink covariance 5% to its own diagonal. Squared Mahalanobis distance with symmetric pseudoinverse. Upper rank count distances>=query-1e-10 divided by n+1. Accept p>.05. This is the central95% region by outward depth; ties conservative. No Gaussian tail. n40 pilot and n200 main.",
+  "split": "Per arm/target 240 old-reference-generator plants, old stage1 indices1000..1239, ten seeded random40/200 splits. Report individual and pooled coverage; pooled90..99 percent is the stated coverage check.",
+  "swap": "240 old-heldout-generator plants, old stage2 indices1000..1239. Ten seeded random40 heldout-bank/200 reference-query draws. Also forward40 reference-bank/200 heldout-query draws. Both generators use exactly the same source/key functions."
+}
