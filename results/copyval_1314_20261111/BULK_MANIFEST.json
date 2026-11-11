@@ -1,0 +1,62 @@
+{
+  "dependencies": "Python3.12/scipy/python-sat/Apple clang++; one serial worker; numerical thread caps1; no packages installed.",
+  "files": [
+    {
+      "bytes": 33552,
+      "path": "generated/cv1314/detect.dylib",
+      "sha256": "643dfc09c414fd097bcf5fd53389b3991a93dc994385ed20b68c78431ca8aef7"
+    },
+    {
+      "bytes": 713585,
+      "path": "generated/cv1314/dev_features.jsonl",
+      "sha256": "fd9b53cc23149382fa8e99fbffebf93f0eb3d0c33a101f2d0fe6fc67caab6c33"
+    },
+    {
+      "bytes": 98245,
+      "path": "generated/cv1314/dev_grid.jsonl",
+      "sha256": "199bcb474977d07350d6b0f5f5857afe005c663fc2a1a694c93c33c78f035de9"
+    },
+    {
+      "bytes": 6580,
+      "path": "generated/cv1314/dev_seals.jsonl",
+      "sha256": "456c9782b0a47f6095ac4ee1d60ec981df1c8994053d487e74460c026afc5280"
+    },
+    {
+      "bytes": 32273,
+      "path": "generated/cv1314/eye_features.json",
+      "sha256": "8bf12bf501093ae00559739b44c7d232778d10dd649903587a6cd96f8e86a924"
+    },
+    {
+      "bytes": 466561,
+      "path": "generated/cv1314/fresh.jsonl",
+      "sha256": "74b34e58ca67f898b40488f959b4083c85436e3a37d7e8a80ce4d11a552fde05"
+    },
+    {
+      "bytes": 5154615,
+      "path": "generated/cv1314/fresh_outputs.jsonl",
+      "sha256": "2dc65bfc082045f1df945245be46635a1399896dc15382c55e25c84baa285829"
+    },
+    {
+      "bytes": 102574,
+      "path": "generated/cv1314/fresh_seals.jsonl",
+      "sha256": "a5d1d99717c2fc85de8f9d493f6a3a4a70a9dca9ad507291f261d37810c4780f"
+    },
+    {
+      "bytes": 125040,
+      "path": "generated/cv1314/oracle.dylib",
+      "sha256": "3b04f7d8c7ac712c8d26c21b329ee6daa122fa92a233ec778f0f6d9b4e6d9bf7"
+    },
+    {
+      "bytes": 6580,
+      "path": "generated/cv1314/stage0_seals.jsonl",
+      "sha256": "6ea118d21355bef71c6fdac91d9bf342753188472fc032625d2d3bb4b8fe8a0c"
+    }
+  ],
+  "preservation": "Regenerate in an isolated repository copy/new generated directory; do not overwrite existing cohorts. Four1279 source bodies required, already pinned.",
+  "regenerate": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cv1314_run.py stage0",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cv1314_run.py stage1",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cv1314_run.py stage2",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cv1314_run.py stage3"
+  ]
+}
