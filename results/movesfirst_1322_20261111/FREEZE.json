@@ -1,0 +1,70 @@
+{
+  "calibration": [
+    {
+      "certificate": false,
+      "correct": 112,
+      "depth": 112,
+      "moves": 15,
+      "names": 17,
+      "objective": 9016.636157710738,
+      "pass_rule": false,
+      "proposals": 611722,
+      "temperature": 8
+    },
+    {
+      "certificate": false,
+      "correct": 112,
+      "depth": 112,
+      "moves": 8,
+      "names": 16,
+      "objective": 9016.636157710738,
+      "pass_rule": false,
+      "proposals": 620502,
+      "temperature": 64
+    }
+  ],
+  "cap": 300,
+  "plan": {
+    "beam_width": 128,
+    "calibration_seconds": 60,
+    "call_seconds": 300,
+    "cooling_ratio": 0.025,
+    "corrupted_letters": [
+      6,
+      20,
+      3,
+      13,
+      12,
+      21,
+      15,
+      16
+    ],
+    "corruption_seed": 132275,
+    "objective": "64 per clash-free emitted character +20 per supplied-letter match + unchanged inherited conditional 1-4gram LM. Clashes always forbidden. A dead beam returns its deepest surviving prefix, with unvisited text=-1.",
+    "proposal": "Change one of26 variable moves;35% exact uniformly selected legal endpoint;65% conjugation by one random transposition with80 retries, then endpoint fallback. Reject exact score ties to preserve untouched start moves.",
+    "random_row_probability": 0.35,
+    "reheat_seconds": 30,
+    "selection": "Highest completed depth, then inherited LM, then lower temperature. No25% outer search results consulted.",
+    "source": "1309 positive1, EN75%",
+    "temperatures": [
+      8,
+      64
+    ],
+    "utc": "2026-11-11T15:00:46.908444+00:00"
+  },
+  "runner": {
+    "bytes": 23350,
+    "path": "scripts/mf1322_run.py",
+    "sha256": "b8f4f4c62d52d848c61ea6e53df621aa5dacd13263ac07e2078c58b340c6510f"
+  },
+  "source": {
+    "bytes": 6887,
+    "path": "scripts/mf1322_beam.cpp",
+    "sha256": "78d52b7731a1f05867dd02717d44b6293f5e1c18e43c33564c98cf300ca2400a"
+  },
+  "stage1_success": "At least1007/1027 plus legal exact nine-body replay at k>=15 in at least one language, and higher correct-character count than unchanged control at k8 or15 in at least one matched cell.",
+  "stage2_success": "2of4 certified at25%; dev only. Then10% one per language. No fresh cohort or owner-gate credit.",
+  "temperature": 8,
+  "utc": "2026-11-11T15:02:47.195641+00:00",
+  "width": 128
+}

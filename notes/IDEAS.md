@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1322 -->
+## Daily summary — November 11, 2026, step1322
+
+We built a practice-puzzle decoder that guesses card moves and lets the text force the names on the cards.
+With the right moves and a quarter of the letters supplied, it reads all 1,027 letters in both English and Finnish.
+Starting with damaged moves, the new search recovered 0 of eight practice messages under the fixed budget.
+The shuffled-message check produced no complete readable answer, and the from-scratch stage was skipped because the required basin result failed.
+The real puzzle stayed untouched, and the tracked recovery result remains unchanged.
+<!-- END_DAILY_STEP1322 -->
+
 <!-- BEGIN_DAILY_STEP1320 -->
 ## Daily summary — November 11, 2026, step1320
 
@@ -29225,3 +29235,20 @@ The reader positions are not uniquely determined by these four practice texts, b
 Tracked row: 2026-11-11 /1318 /exact paths+reader blocks /L1249, A27,n43,names/readers unknown /known letters not established (0/4 at 1,027) /600 s exact,1,200 s annealing,≤ 2 workers,development only; no owner-gate or 83-card improvement.
 
 [Report](READERBR_20261111.md); [receipts](../results/readerbr_1318_20261111).
+
+
+<!-- BEGIN_MOVESFIRST_1322 -->
+### MOVESFIRST — step1322
+
+|Tier|Hypothesis / expected observation|Test|Result / scope|
+|---|---|---|---|
+|1|Fixed moves force unknown card names clock by clock, preserving exact text.|87,480 toy key/text pairs; full-text forced naming; width128 true-move25% ceiling.|UNCLEAR for move recovery; correctness PASS; EN/FI1027/1027 certified. [Report](MOVESFIRST_20261111.md).|
+|1|Searching moves alone repairs larger damaged-move basins than the unchanged joint annealer.|k3/8/15/26 per language,300s each; four matched controls; one shuffled k8 packet.|NOTHING for the frozen move-search basin rule. Passes0/8; largest k EN0/FI0; null certified=False. Scorer ceiling passes, so search landscape is the tested wall.|
+|1|Moves-first from random legal moves can advance the25% development rung.|Four calls only on basin success; conditional10%.|SKIPPED_RULE: 0/0 from-scratch passes. No fresh-cohort, Eye or owner-gate credit.|
+
+Numerical line: beam true-move ceiling EN/FI1027/1027; basin0/8; largest k{'en': 0, 'fi': 0}; null certificateFalse; from scratch0/0.
+
+Tracked row:2026-11-11|1322|move-only SA+forced-name beam128|29 cards,L1249,names unknown,readers supplied:75% EN/FI pass;50% FI only(fresh2/4);25% and below fail;83-card result unchanged|300s/call,12600s total.
+
+NEXT: Close the moves-first line and test an exact multi-card transition likelihood on tiny synthetic decks, measuring the joint information lost by marginal warm starts.
+<!-- END_MOVESFIRST_1322 -->

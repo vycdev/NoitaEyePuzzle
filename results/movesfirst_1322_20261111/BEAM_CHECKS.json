@@ -1,0 +1,74 @@
+{
+  "ceiling_gate": true,
+  "ceilings": [
+    {
+      "certificate": true,
+      "complete": true,
+      "correct": 1027,
+      "depth": 1027,
+      "language": "en",
+      "moves": 27,
+      "names": 29,
+      "pass_rule": true,
+      "width": 128
+    },
+    {
+      "certificate": true,
+      "complete": true,
+      "correct": 1027,
+      "depth": 1027,
+      "language": "fi",
+      "moves": 27,
+      "names": 29,
+      "pass_rule": true,
+      "width": 128
+    }
+  ],
+  "clock_order": "Increasing clock t, then body b. Every body has its own reset deck; all share an injective origin-to-glyph naming. Supplied letters are exact constraints. Missing names are completed arbitrarily only on save.",
+  "objective": "64 per clash-free emitted character +20 per supplied-letter match + unchanged inherited conditional 1-4gram LM. Clashes always forbidden. A dead beam returns its deepest surviving prefix, with unvisited text=-1.",
+  "status": "PASS",
+  "toy": {
+    "cards": 5,
+    "explicit_key_text_pairs": 87480,
+    "letters": 3,
+    "masks": [
+      {
+        "beam_width": 4096,
+        "compatible_pairs": 12,
+        "mask": 0,
+        "score": -32.72934923837775,
+        "status": "PASS"
+      },
+      {
+        "beam_width": 4096,
+        "compatible_pairs": 6,
+        "mask": 1,
+        "score": -32.72934923837775,
+        "status": "PASS"
+      },
+      {
+        "beam_width": 4096,
+        "compatible_pairs": 6,
+        "mask": 2,
+        "score": -32.72934923837775,
+        "status": "PASS"
+      }
+    ],
+    "status": "PASS"
+  },
+  "whole_text": [
+    {
+      "certificate": true,
+      "correct": 1027,
+      "language": "en",
+      "names": 29
+    },
+    {
+      "certificate": true,
+      "correct": 1027,
+      "language": "fi",
+      "names": 29
+    }
+  ],
+  "width": 128
+}

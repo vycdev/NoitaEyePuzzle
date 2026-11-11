@@ -1,0 +1,28 @@
+{
+  "beam_width": 128,
+  "calibration_seconds": 60,
+  "call_seconds": 300,
+  "cooling_ratio": 0.025,
+  "corrupted_letters": [
+    6,
+    20,
+    3,
+    13,
+    12,
+    21,
+    15,
+    16
+  ],
+  "corruption_seed": 132275,
+  "objective": "64 per clash-free emitted character +20 per supplied-letter match + unchanged inherited conditional 1-4gram LM. Clashes always forbidden. A dead beam returns its deepest surviving prefix, with unvisited text=-1.",
+  "proposal": "Change one of26 variable moves;35% exact uniformly selected legal endpoint;65% conjugation by one random transposition with80 retries, then endpoint fallback. Reject exact score ties to preserve untouched start moves.",
+  "random_row_probability": 0.35,
+  "reheat_seconds": 30,
+  "selection": "Highest completed depth, then inherited LM, then lower temperature. No25% outer search results consulted.",
+  "source": "1309 positive1, EN75%",
+  "temperatures": [
+    8,
+    64
+  ],
+  "utc": "2026-11-11T15:00:46.908444+00:00"
+}
