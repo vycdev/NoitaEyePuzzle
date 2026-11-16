@@ -1,6 +1,7 @@
 {
   "build": "TMPDIR=generated/mr1338/tmp CLANG_MODULE_CACHE_PATH=generated/mr1338/cache/clang clang++ -O3 -std=c++17 scripts/tt1298_search.cpp -o generated/mr1338/search",
   "dependencies": "Python3.12.15/numpy/scipy/clang++; macOS Apple Silicon; numerical threads1",
+  "excluded": "cache/, tmp/, .gitignore and top-level mutable controller logs; finished output logs remain pinned",
   "files": [
     {
       "bytes": 20423,
@@ -28,11 +29,6 @@
       "sha256": "d865a291c5c7ffd93289866dbaa7125235e398875031424c9a8a221df01edb4a"
     },
     {
-      "bytes": 0,
-      "path": "generated/mr1338/audit.log",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
       "bytes": 70662,
       "path": "generated/mr1338/books/en3.txt",
       "sha256": "82162ae7fd0bfbc0d75154d97fc91f26b3782d400a8c77af8dfc79137cd6b118"
@@ -51,11 +47,6 @@
       "bytes": 28241,
       "path": "generated/mr1338/books/fi4.txt",
       "sha256": "1ea051852527696300a5dada304f788976292445dfef77aa5915aaba7b1638df"
-    },
-    {
-      "bytes": 538,
-      "path": "generated/mr1338/freeze.log",
-      "sha256": "9352c2c4ad5ab9db89089db737fb2cf7a74b90eaf9bb3e276e24dd4673d75dc7"
     },
     {
       "bytes": 21872,
@@ -1073,16 +1064,6 @@
       "sha256": "a5777dd9a787a87c888818bea728248c25872ba7f814777a4e6a4c89be86b967"
     },
     {
-      "bytes": 3941,
-      "path": "generated/mr1338/pilot.log",
-      "sha256": "6dae4f7d43b6312d4ecbc14676cf82185f8f158b9d0c64d71a1bfe9300061d87"
-    },
-    {
-      "bytes": 569,
-      "path": "generated/mr1338/positive.log",
-      "sha256": "1f95bda3478944c39cf4f471357a5d765da7ad4fdc7ce1f720bb2222188b06bc"
-    },
-    {
       "bytes": 96488,
       "path": "generated/mr1338/replay",
       "sha256": "10cbb76c224f7959eb9f809d9b9173c43ff9c401a37895189e320a8e71442abb"
@@ -1098,11 +1079,6 @@
       "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
     },
     {
-      "bytes": 815,
-      "path": "generated/mr1338/stage0.log",
-      "sha256": "4eda8cdb0450c9444c3c4614e7e464b385c9312d1497e599ae24730bb6c1acc6"
-    },
-    {
       "bytes": 1017,
       "path": "generated/mr1338/status.py",
       "sha256": "a6bcf9434c3971ac623cd515ec0ab9d3cb2d051e6689047721f9dc94f4acf814"
@@ -1115,5 +1091,6 @@
     "/Users/vycdev/eyeloop/venv/bin/python -B scripts/mr1338_run.py positive",
     "/Users/vycdev/eyeloop/venv/bin/python -B scripts/mr1338_run.py pilot",
     "/Users/vycdev/eyeloop/venv/bin/python -B scripts/mr1338_run.py audit"
-  ]
+  ],
+  "regeneration_storage": "Use fresh task-owned ignored storage in an isolated checkout; preserve existing historical outputs."
 }

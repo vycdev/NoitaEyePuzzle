@@ -1,0 +1,24 @@
+{
+  "changed": [
+    {
+      "current": {
+        "bytes": 488,
+        "path": "generated/mr1338/audit.log",
+        "sha256": "3b11bcb981ae9d208ed0a21c75f45381a6a125338653e72e9c423f1fcd83e935"
+      },
+      "old": {
+        "bytes": 0,
+        "path": "generated/mr1338/audit.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "prior_manifest": {
+    "bytes": 41094,
+    "path": "results/midrung_1338_20261116/BULK_MANIFEST.json",
+    "sha256": "7ceadf03e7b5495866c656ab830bf58fa5b39b8bdce3d43fde420778d633ac55"
+  },
+  "reason": "Mutable top-level audit controller log continued through checkpoint delivery; scientific bulk is unchanged. Exclude controller logs prospectively; retain prior committed receipt in history.",
+  "research_outputs_changed": false,
+  "utc": "2026-11-16T21:57:54.598780+00:00"
+}

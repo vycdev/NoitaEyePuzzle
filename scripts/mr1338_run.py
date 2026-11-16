@@ -233,9 +233,14 @@ def audit():
     for p in read(R/'PROTOCOL.json')['pins']:assert pin(ROOT/p['path'])==p
     assert pin(G/'search')==read(R/'PROTOCOL.json')['binary']
     dump('AUDIT',dict(status='PASS',rows=checked,all_controller_children_reaped=True,peak_workers=peak,native_cleanup='Pinned solve finally kills and waits for its native child on interruption; no unrelated process inspection.',frozen_pins_unchanged=True))
-    files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(x in ('cache','tmp') for x in p.relative_to(G).parts) and p.name!='.gitignore']
-    dump('BULK_MANIFEST',dict(files=files,dependencies='Python3.12.15/numpy/scipy/clang++; macOS Apple Silicon; numerical threads1',regeneration=[f'{PY} -B scripts/mr1338_run.py stage0',f'{PY} -B scripts/mr1338_run.py prepare_pilot',f'{PY} -B scripts/mr1338_run.py positive',f'{PY} -B scripts/mr1338_run.py pilot',f'{PY} -B scripts/mr1338_run.py audit'],build='TMPDIR=generated/mr1338/tmp CLANG_MODULE_CACHE_PATH=generated/mr1338/cache/clang clang++ -O3 -std=c++17 scripts/tt1298_search.cpp -o generated/mr1338/search',limit='Timed search varies with load; sealed proposals/output hashes are observations. Fixed-proposal Stage0 replay is exact. Practice inputs regenerate from pinned public bodies and seeds.'))
+    manifest()
     clock('audit_after');checkpoint('independent final replay and bulk manifest')
+
+def manifest():
+    # Controller logs continue through git delivery; their moving tails are
+    # administrative diagnostics, excluded from immutable scientific bulk pins.
+    files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(x in ('cache','tmp') for x in p.relative_to(G).parts) and p.name!='.gitignore' and not (p.parent==G and p.suffix=='.log')]
+    dump('BULK_MANIFEST',dict(files=files,excluded='cache/, tmp/, .gitignore and top-level mutable controller logs; finished output logs remain pinned',dependencies='Python3.12.15/numpy/scipy/clang++; macOS Apple Silicon; numerical threads1',regeneration=[f'{PY} -B scripts/mr1338_run.py stage0',f'{PY} -B scripts/mr1338_run.py prepare_pilot',f'{PY} -B scripts/mr1338_run.py positive',f'{PY} -B scripts/mr1338_run.py pilot',f'{PY} -B scripts/mr1338_run.py audit'],regeneration_storage='Use fresh task-owned ignored storage in an isolated checkout; preserve existing historical outputs.',build='TMPDIR=generated/mr1338/tmp CLANG_MODULE_CACHE_PATH=generated/mr1338/cache/clang clang++ -O3 -std=c++17 scripts/tt1298_search.cpp -o generated/mr1338/search',limit='Timed search varies with load; sealed proposals/output hashes are observations. Fixed-proposal Stage0 replay is exact. Practice inputs regenerate from pinned public bodies and seeds.'))
 
 def read_language(path):
     name=Path(path).name
