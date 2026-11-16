@@ -29572,3 +29572,24 @@ Tracked row:2026-11-16/1340;TRAJLAZYv2,L1249,p43,A27,readers supplied,names unkn
 
 NEXT: Test inverse and trajectory-state MRV branching against the fixed lazy order on the English fourteen-row development cell.
 <!-- END_TRAJLAZY_1340 -->
+
+
+<!-- FOLDED1340 notes/pending/step1341_IDEAS_ROWS.md 63eb15803838461993137425c899d1eb6ecf75d50358cb3c32114b7cb5b08c1f -->
+# Step 1341 — lane 3 outside-source handoff
+
+Inventoried 74 previously examined outside-source groups and 18 source gaps, then surveyed 27,320 Wayback captures across 6,558 canonical URLs and fetched 53 of a fixed 60-snapshot menu. A 55-word hidden release-notes letter is a source-grounded crib candidate, unchanged from October 2, 2020 to the current page; no Eye plaintext, key, move rule, literal trial or fitted recovery resulted.
+
+| Tier 1 ID | Question / finite scope | Result and limitation | Receipt |
+| --- | --- | --- | --- |
+| OUT1341-A | Repository-only outside-source inventory | OBSERVED: 74 examined groups, 18 initial gap questions; bounded Wayback and robots work addresses two, leaving 16. Old resolved access gaps retained as historical, login/game/private routes excluded. | `notes/OUTSIDE_SOURCES_20261116.md`; `results/outside_1341_20261116/inventory.md` |
+| OUT1341-B | Four-domain 2019–2021 public CDX | OBSERVED: noitagame 346 URLs/1,869 captures; nolla 23/315; kloonigames 1,285/8,263; hempuli 4,904/16,873. Counts reproduce offline; canonical URLs differ from raw spellings. | `results/outside_1341_20261116/cdx_summary.json`; `verification.json` |
+| OUT1341-C | Short windows, digest changes, odd paths and media versus normal churn | UNCLEAR source priorities: 4,400 overlapping retrieval flags, including 683 launch-window digest-change URLs. October 2 broad crawl and sparse controls prevent treating index absence/churn as an Eye clue; no stronger puzzle-keyword path found. | `results/outside_1341_20261116/flags.json`; `churn_and_sampling.json` |
+| OUT1341-D | Fixed ranked menu of 60 raw archived snapshots, each <2 MB | 53 successful/7 connection errors, 21 neighbouring comparisons; 53 payload digests/timestamps match. Ordinary launch/privacy/blog changes; no authenticated Eye key/rule or vanished Eye-related page. | `results/outside_1341_20261116/snapshot_manifest.json`; `manual_review.json` |
+| OUT1341-E / OS1341-C01 | Hidden developer release-notes letter as a crib source | UNCLEAR candidate: 55 words, 345 raw ASCII/CRLF bytes, 248 letters; identical Oct 2/26 and Nov 1 2020/current. No prior exact-phrase hit in 1,622 allowed notes; no community novelty claim. No cipher/key/alignment supplied, no Eye read/hash/fit or literal trial; source spelling/typos must remain unchanged. | `results/outside_1341_20261116/candidate_manifest.json`; raw `generated/os1341/candidates/seeker_comment_verbatim.txt`, SHA-256 `f370ddaed1541f64d4c74f2d934b46091fb1d7acc3716375b94aee72d82467a4` |
+| OUT1341-F | Cheapest unchecked public robots/declared-sitemap item | NOTHING actionable: Noita/Nolla 404, two ordinary robots files, no declared sitemaps; no form/contact or restricted-path follow. Live candidate-source check confirms persistence. | `results/outside_1341_20261116/stage4_manifest.json` |
+
+Lanes 1–2 handoff: OS1341-C01 is independent website prose, **not identified Eye plaintext**. The linked candidate manifest records raw-comment offsets in three reproducible archived source bodies and an unchanged live copy. Reconstruct from the pinned raw snapshot if the ignored 345-byte file is absent; verify its SHA-256 before use. Choose normalisation, framing, solver, budget and controls before a fresh benchmark; any fitted actual-input attempt still requires the unchanged owner gate. No arbitrary letter-as-key menu is selected here.
+
+Top remaining outside-source questions: original full October 2021 Eye Q&A (30–90 min), longer November 2021 museum interview (45–120 min), original promotional glyph GIF/post (30–90 min), all as public locator work without login/contact. The native suppression lifecycle stays retired. This lane did not edit shared ledgers, AGENTS, README or the research map and did not touch the named concurrent-job paths.
+
+NEXT: Validate the source-pinned seeker-letter crib on fresh synthetic controls before considering any fitted Eye use.
