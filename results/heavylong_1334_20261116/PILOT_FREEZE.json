@@ -1,0 +1,50 @@
+{
+  "budget_per_case": 4800,
+  "credit": "Development only, no fresh/owner-gate or p83 credit. Synthetic only.",
+  "go_rule": "GO iff at least one final selected output certifies and has >=1007 correct, OR both cases gain >=100 correct from1200 to4800; otherwise STOP.",
+  "names": "unknown; no names or moves supplied",
+  "observation": "At600/1200/2400 seal latest atomic native incumbent file, whose save interval is30s. Record actual age; final4800 is native final selection. Correct/names/moves grade the solver-selected objective incumbent, not an answer-selected candidate. Native cert-priority final selection unchanged.",
+  "points": [
+    600,
+    1200,
+    2400,
+    4800
+  ],
+  "repeats": "Each development plant runs once for4800 inclusive seconds; no restarts by wrapper.",
+  "solver": "Verbatim 1321 smoother <=120s/480 iterations, exhaustive221474 W4 rounding, single uninterrupted original annealer, seed1283, 3-second end reserve.",
+  "specs": [
+    {
+      "answer": {
+        "bytes": 20401,
+        "path": "generated/hl1334/answers/en.json",
+        "sha256": "740e9adf41eb5da5b8bd492c98b18e8aff3423626a4840c46643e0e0fc638244"
+      },
+      "development_book": "PG:74922",
+      "input": {
+        "bytes": 21545,
+        "path": "generated/hl1334/inputs/en.json",
+        "sha256": "874a09bb6f0683b720eff99c4f012bbcf1a65203cb2e0c4004c98a02edb84f09"
+      },
+      "plant_seed": 1321001,
+      "tag": "en"
+    },
+    {
+      "answer": {
+        "bytes": 20416,
+        "path": "generated/hl1334/answers/fi.json",
+        "sha256": "9a5dfca4772e28bec5ed46922c11bc3004941cf9a4cb4e50486c7dc6f191b51a"
+      },
+      "development_book": "WS:fi:Tuonelassa_matkustanut",
+      "input": {
+        "bytes": 21536,
+        "path": "generated/hl1334/inputs/fi.json",
+        "sha256": "6dfced4f00ab8dab6bd23bbcfe6c2d9ec254b91e99a370ec3f244408cdfd0eeb"
+      },
+      "plant_seed": 1321101,
+      "tag": "fi"
+    }
+  ],
+  "supplied": 511,
+  "utc": "2026-11-16T18:01:41.507168+00:00",
+  "workers": 2
+}

@@ -1,0 +1,37 @@
+{
+  "discrepancy": "1321 used sealed manual review, with no selected threshold. 1326 grades physical recovery and accuracy; it does not invoke an automatic readability check. The 1298 lineage additionally pins A27v3, diagnostic only on Finnish. There is no shared validated bilingual automatic rule to reuse.",
+  "inherited_manual_rule": "Read all nine selected synthetic message bodies after sealing. Character-shuffled sequences remain incoherent throughout; scattered short words do not form readable passages. No readability threshold was selected or tuned.",
+  "pins": [
+    {
+      "bytes": 1038,
+      "path": "results/heavymove_1321_20261111/READABILITY_REVIEW.json",
+      "sha256": "b6f2b361954ac7e2f4617ced6054a9912b57b9926f0375f6c2137024716d033b"
+    },
+    {
+      "bytes": 1075,
+      "path": "results/tcladder_1283_20261110/READABILITY.json",
+      "sha256": "7e651b6a11ccdb0e5f446b14488281677c211837a98bb8483ad9f37ab925dca8"
+    },
+    {
+      "bytes": 2150,
+      "path": "scripts/fs1076_readability.py",
+      "sha256": "00d66307eba842b27849dad85e87804375ab30a263c45361f31f7f29c3dabaec"
+    },
+    {
+      "bytes": 4550,
+      "path": "scripts/m74g_1014_v3.py",
+      "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+    },
+    {
+      "bytes": 6681,
+      "path": "scripts/tc1326_grade.py",
+      "sha256": "57f5ec8434a230fc442658a8748cf871c21283fa8da2efd25f98510ae20c68b1"
+    },
+    {
+      "bytes": 12532,
+      "path": "scripts/tt1298_run.py",
+      "sha256": "e08cc36ae60372c39cd3c71e4167ec291225a91e56603fa230588af057216775"
+    }
+  ],
+  "resolution": "Preserve original manual coherence review; retain A27v3 as the frozen EN diagnostic with its explicit Finnish limitation. No new thresholds or tuning."
+}
