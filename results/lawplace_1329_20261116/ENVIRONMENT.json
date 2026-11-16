@@ -1,0 +1,43 @@
+{
+  "awake": "UTC elapsed charged conservatively; nonsleeping Mac",
+  "input_allowlist": [
+    "scripts/lp1329_common.py",
+    "scripts/lp1329_run.py",
+    "scripts/sg1328_common.py",
+    "scripts/sg1328_run.py",
+    "scripts/ip1319_power.py",
+    "scripts/eg1279_priors.py",
+    "scripts/eg1279_common.py",
+    "scripts/eg1279_generator.py",
+    "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "results/retwidth_1264_20261110/SOURCES1264.json",
+    "results/eyegeom_1279_20261110/SOURCES.json",
+    "results/idprior_1319_20261111/POWER.json",
+    "generated/ip1319/outputs/power_en_0_1.json",
+    "eight named source bodies from1264/1279 receipts",
+    "data/derived/messages.json ONLY after successful Stage1"
+  ],
+  "limit_awake_seconds": 7200,
+  "owned": [
+    "scripts/lp1329_*",
+    "generated/lp1329/",
+    "results/lawplace_1329_20261116/",
+    "notes/LAWPLACE_20261116.md",
+    "notes/EYE_FACTS.md fact64 and solver bullet",
+    "notes/pending/step1329_IDEAS_ROWS.md"
+  ],
+  "python": "/Users/vycdev/eyeloop/venv/bin/python",
+  "start_utc": "2026-11-16T17:00:31+00:00",
+  "thread_limits": {
+    "BLIS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "RAYON_NUM_THREADS": "1",
+    "UV_THREADPOOL_SIZE": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "untouched": "tctime_1298_resume directory and job clone; shared ledger/map; other clones/processes; private fixture; historical Eye answers",
+  "workers": 1
+}
