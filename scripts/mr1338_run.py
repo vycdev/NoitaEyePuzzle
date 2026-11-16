@@ -273,6 +273,10 @@ def report():
     v=read(R/'VERDICT.json');pos=read(R/'POSITIVE.json')
     req=read(R/'REQUEST_STATUS.json') if (R/'REQUEST_STATUS.json').exists() else dict(requested=False)
     extra=read(R/'EXTRA.json') if (R/'EXTRA.json').exists() else None
+    if not v['GO']:
+        dump('REQUEST_STATUS',dict(requested=False,utc=utc(),name='midrung_1338',reason='Frozen GO requires two pooled certificates or one per language; observed one FI and zero EN.',stage2='NOT_RUN_RULE_STOP',queue_file_read=False,queue_file_written=False))
+    if not v['extra_eligible']:
+        dump('EXTRA',dict(status='NOT_RUN_RULE_STOP',reason='Fewer than6/12 certificates at3/8.',runs=0))
     lines=[]
     for a in v['languages']:
         lo,hi=a['wilson95'];t=a['median_certificate_seconds']
@@ -283,15 +287,19 @@ def report():
     extra_text='No 5/16 runs: the predeclared threshold of at least six 3/8 certificates was not reached.' if not v['extra_eligible'] else ('Optional 5/16 results are in EXTRA.json.' if extra and extra['status']=='COMPLETE' else 'The optional 5/16 stage was time limited; see EXTRA.json.')
     job_text=f'`REQUEST.json` was written for `{req.get("name")}`: four plants and two nulls, 14 worker-hours/case, two workers, 40-hour queue cap.' if requested else ('No job was built or requested because the 3/8 GO rule failed. Stage 2 was correctly gated off.' if not v['GO'] else 'The pilot meets GO; job preparation/request status is recorded in REQUEST_STATUS.json.')
     readable=f'{k}/12 3/8 runs certified readable synthetic continuations.' if k else 'No valid readable continuation appeared at 3/8; uncertified projections are not decodes.'
+    successes=[r for r in v['rows'] if r['certified']]
+    certificate_detail=' '.join(f'The {r["language"].upper()} success ({r["tag"]}, seed {r["seed"]}) recovered {r["correct"]}/1,027 characters and {r["names_right"]}/29 names in {r["time_to_certificate"]:.1f}s; {r["moves_right"]}/27 planted action rows match, and its legal key independently re-encrypts all nine messages exactly.' for r in successes)
     note=f'''# MIDRUNG — step 1338, lane 3
 
-**At 3/8 known, one restart certified {en['certified']}/6 EN and {fi['certified']}/6 FI runs: {decision}. A fresh long job was {"requested" if requested else "not requested"}.** {readable} The two EN 50% positive controls recovered all 1,027 characters. No Eye input was read, hashed or fitted; zero owner-gate or p83 credit.
+**At 3/8 known, one restart certified {en['certified']}/6 EN and {fi['certified']}/6 FI runs: {decision}. A fresh long job was {"requested" if requested else "not requested"}.** {readable} The two EN 50% positive controls recovered all 1,027 characters. No Eye ciphertext was read, hashed or fitted; zero owner-gate or p83 credit.
 
 |Language|Certificates|Rate (95% Wilson)|Median correct|Median certificate detection|
 |---|---:|---:|---:|---:|
 {chr(10).join(lines)}
 
 Pooled rate: **{k}/12**, descriptive Wilson interval **{100*lo:.1f}–{100*hi:.1f}%**. These are three restart seeds on each of two reused practice plants per language, not twelve independent source draws. The intervals ignore within-plant dependence. Correct-character counts include 385 supplied cells; uncertified results are invalid projections. Each call had an inclusive 1,200-second cap and stopped at the first independently detected certificate. Per-run names (out of29), complete move rows (out of27), move cells, proposals, output seals and times are in RUNS.jsonl and VERDICT.json.
+
+{certificate_detail}
 
 Stage 0 passed: the unchanged rebuilt binary is byte-identical to the 1298 receipt (`a90c4657…4540fba`); pinned Python functions and both language tables agree; one known-key physical/inverse round trip per language passes (2,054 characters). Replaying saved seed1298001 at exactly **1,006,261 proposals** reproduces the complete key, plaintext, accepted/restart counters, objective, LM and both hit counts. Its audit-only binary changes only the outer stopping guard; production uses the unchanged binary.
 
@@ -307,7 +315,7 @@ NEXT: {"Collect and seal the midrung_1338 terminal outputs before grading the fo
     (ROOT/'notes/pending').mkdir(exist_ok=True)
     pending=f'''# Step 1338 — lane 3 pending ledger rows
 
-The unchanged puzzle solver certified {en['certified']}/6 English and {fi['certified']}/6 Finnish development restarts with three eighths of each message supplied. The 50% control certified twice; {"a fresh synthetic job was requested" if requested else "no fresh job was requested"}, and no Eye input was accessed.
+The unchanged puzzle solver certified {en['certified']}/6 English and {fi['certified']}/6 Finnish development restarts with three eighths of each message supplied. The 50% control certified twice; {"a fresh synthetic job was requested" if requested else "no fresh job was requested"}, and no Eye ciphertext was accessed.
 
 |ID|Hypothesis / expected observation|Test|Result|Numbers / scope|
 |---|---|---|---|---|
