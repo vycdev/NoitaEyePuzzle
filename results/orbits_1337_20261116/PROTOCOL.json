@@ -1,0 +1,112 @@
+{
+  "counts_per_law": 20,
+  "eye_key_fit": false,
+  "frozen_before_plants": true,
+  "gate": "Each transitive law one component >=16/20; all60 intransitive controls refine true orbits. Otherwise descriptive Eye only; no new fact.",
+  "inference": "Connectivity sufficient for transitivity, disconnected measured components are lower bounds on orbit coalescence, not proved true orbits.",
+  "inputs": [
+    {
+      "bytes": 22418,
+      "path": "scripts/ob1337_orbits.py",
+      "sha256": "6e917329aeffc85ba73ebfe1b573159bf2eb1fb7bc8522099657c8ed41dd1de2"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 3511,
+      "path": "scripts/af1282_common.py",
+      "sha256": "9590b6b6981ffa5bb84f484dbbf3c761f73150b6ba2e685d67cd2a0bc6f8aac8"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 4945,
+      "path": "results/eyegeom_1279_20261110/SOURCES.json",
+      "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+    },
+    {
+      "bytes": 244220,
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "bytes": 16982,
+      "path": "results/mapshape_1269_20261110/SELECTED_S3.csv",
+      "sha256": "c86c69802bcde40176426c26d806755d722bb6296575396bb3b28ff08a508938"
+    },
+    {
+      "bytes": 32907,
+      "path": "results/mapshape_1269_20261110/SELECTED_U.csv",
+      "sha256": "c7e2230e8cff03f5661418bc38c1de56ddd13bc5833eda5773755becd9ff5a46"
+    },
+    {
+      "bytes": 4237,
+      "path": "results/mapshape_1269_20261110/EXPLICIT_S3.csv",
+      "sha256": "ee2b547db50fee84a9afcb24912c58f9c175228b7ff413f60eb3d4341673ac0d"
+    },
+    {
+      "bytes": 7081,
+      "path": "results/mapshape_1269_20261110/EXPLICIT_U.csv",
+      "sha256": "3f13ee97b0f91011e034d1849b774a7f4d8910b2c17074f02fff43887d4ba0a1"
+    },
+    {
+      "bytes": 834847,
+      "path": "data/derived/messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "bytes": 33765,
+      "path": "generated/eg1279/books/fi0.txt",
+      "sha256": "0bbc488de5eaad1ad16122da33a1a63bd5eba38e77afa04137f0d015fea424a9"
+    },
+    {
+      "bytes": 36712,
+      "path": "generated/eg1279/books/fi1.txt",
+      "sha256": "a86d96f59ad6b7c20d893e31162eef4a5fc5a7caa6789d292dce9ce2ac2fc4d2"
+    },
+    {
+      "bytes": 310816,
+      "path": "generated/eg1279/books/en0.txt",
+      "sha256": "3e2463487d3b046df1c08d0d2b018b69c0dc0e8e414919ffba260582e4e98ddd"
+    },
+    {
+      "bytes": 169218,
+      "path": "generated/eg1279/books/en1.txt",
+      "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+    }
+  ],
+  "intransitive": "Independent uniform block permutations conditioned on feasible reader no-double inequalities. 42+41; 82+1 and81+1+1, singleton slots78 and75/78 are readers. Singleton self-pair exceptions necessarily retained, doubles counted.",
+  "language_and_books": "10 EN + 10 FI per law; language alternates; book index=(i//2)%2",
+  "law_order": [
+    "L1249",
+    "W4",
+    "C0nd",
+    "SPLIT42_41",
+    "FIX1",
+    "FIX2"
+  ],
+  "leave_one_out": "Remove one original parent window at a time before rebuilding all source and chart closure; fixed background remains.",
+  "readers": "Eye reset-reader glyph names are unknown except the common first emitted glyph. Do not equate glyph IDs with numeric reader slots.",
+  "recovery_gate_credit": false,
+  "seeds": "source=1337000000000+i, paired across six laws; key=1337100000000+1000*law_index+i",
+  "source_model": "1279 T(q=.75), unchanged S3 projection and two edits",
+  "stage0_seed": 1337900000000,
+  "union": "All83 glyph vertices, including unobserved synthetic glyphs. Rebuilt source/chart closure; direct equality union cross-check. No detected accidental windows.",
+  "workers": 1
+}

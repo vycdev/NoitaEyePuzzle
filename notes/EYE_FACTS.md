@@ -343,7 +343,38 @@ The frozen320-plant comparison (20 per L1249/W4/W8/C0nd × EN/FI × P/T(q3/4) ar
 
 65. **Controlled measurement — LAWPLACE2_1331.** **Fresh gate FAIL; return-count line closed. Zero Eye reads; no new Eye counts, percentiles or A/B/C verdict.** Exact1329 protocol,3,600 vectors/120 grades, four pure+1/3j F0 controls and glyph invariance pass. Existing-data LOBO union135–149/150; median book-shift/within-book-IQR0.0923, max1.0; fiveG2/twoF/twoR pilot misses do not establish systematic book shift. Frozen balanced eight-book central99.5% calibration:150/book/law/language,7,200 packets, unchanged repaired-S3/T(q=.75), then120 packets on two unused alias-checked Wikisource books/language. Own-law EN/FI out of10: **L1249 8/10, W4 10/10, W8 10/10, GEN-N 10/10, GEN-W4 10/9, C0nd 10/9**. Separation EN/FI: **C0nd accepted by L1249: 0/0 (limit 1/10); L1249 accepted by GEN-N: 0/4 (limit 3/10)**. Every required coverage/separation check is mandatory; no retuning. New7,320 vectors/grades plus24 independent physical/history/glyph/seed controls pass. Conditional source/key-prior result only; W8 overlaps random-reader laws, so W8-only A would be weak. No readable Eye text, fitted key, Tier2 or recovery credit; owner98%+proven-equivalence gate unchanged. [Report](LAWPLACE2_20261116.md), [freeze](../results/lawplace2_1331_20261116/PROTOCOL.json), [pilot](../results/lawplace2_1331_20261116/STAGE2.json), [audit](../results/lawplace2_1331_20261116/AUDIT.json).
 
+**ORBITS1337 — unpowered descriptive measurement; no new numbered fact.** The
+prescribed power gate fails: fresh one-component rates are L1249 8/20, W4 7/20,
+free moves 6/20 (required ≥16/20 each). All 60 intransitive controls refine their
+true orbits; exact orbit recovery is 2/20 for 42+41, 4/20 for 82+1 and 7/20 for
+81+1+1. The selected repaired S3 arrow union is **81+1+1**, isolates **28/35**;
+all 940 certified S3 repairs are disconnected (920 with 81+1+1, 20 with
+80+1+1+1, adding isolate 76). Selected U connects **83**, but only 28/29
+leave-one-window-out unions connect: removing window 17 isolates 27/52.
+S3 never connects under any single-window deletion. Transitive controls have
+exactly two isolates in 2/20, 2/20, 5/20, so disconnected observed components
+are not established group orbits. Five hundred tiny group checks, one known-key
+3,504-arrow witness, saved 3,473/3,999-arrow map replays and all 120 physical
+practice round trips pass. The explicit failed-power stop withholds any new
+A83 or sub-deck exclusion; fact 48's transitivity condition stays unchanged.
+[Report](ORBITS_20261116.md), [pilot](../results/orbits_1337_20261116/STAGE1.json),
+[Eye census](../results/orbits_1337_20261116/STAGE2.json),
+[decision and theorem reference](../results/orbits_1337_20261116/DECISION.json).
+
 ## Constraints for the solver lanes
+
+- **ORBITS1337, lanes 1–2: no new hard cut or A83 promotion.** The power gate
+  fails; S3's 81+1+1 components are descriptive, and U's connected union depends
+  on window 17. Preserve separate full repaired-source guards and fact 48's
+  existing transitivity condition. A concrete arrow-compatible hypothesis is
+  `S81 × 1 × 1`, fixing glyphs 28/35: 27 independent unconditioned move tables
+  have 10,831.501 nominal bits (343.780 fewer than S83), excluding reader/reset
+  freedoms, gauge and legality adjustments. If these are exactly the true
+  orbits, reader counts must be 25/1/1; the large orbit contains known reset
+  reader glyph 66, and singleton readers would be 28/35, with letter names
+  unknown. This is no complete-key witness or preferred family. Keep the owner
+  98% plus proven-equivalence recovery gate unchanged; no readable text, key fit
+  or Eye-run authorization follows. See the unnumbered ORBITS1337 measurement.
 
 - **LAWPLACE2_1331, lanes1–2:** The final return-count coverage/separation gate failed and the line is closed; no3j, random-reader or free-move compatibility verdict is validated for the Eyes.
   Keep all source/key-prior qualifications and the98%+proven-equivalence gate; this count screen supplies no new hard constraint or Eye-run authorization. See fact65.
