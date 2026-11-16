@@ -1,0 +1,98 @@
+{
+  "adapter": "Only this controller subprocess.Popen.terminate sends SIGINT to its own Python puzzle workers; KeyboardInterrupt escapes the initializer, and existing finally blocks reap native children.",
+  "all_new_children_reaped": true,
+  "answers_opened": false,
+  "certified_states_unchanged": true,
+  "first_saved_state": {
+    "best": {
+      "path": "state/fresh_1_en_plant_best_after_39.json",
+      "sha256": "501817faa8f62c30aa91a5e035660d97f67c49409aa65622f8c506b416365bb3"
+    },
+    "charged_seconds": 48010.29881333397,
+    "completed_segments": 39,
+    "last_segment_reason": "interrupted_partial",
+    "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+    "status": "PENDING",
+    "tag": "fresh_1_en_plant"
+  },
+  "initialization_stop_and_native_restart": true,
+  "model_solver_inputs_and_selection_unchanged": true,
+  "original_segment_and_case_caps": true,
+  "runs": [
+    {
+      "all_new_children_reaped": true,
+      "children": [
+        {
+          "cap": 1200,
+          "event": "launch",
+          "pid": 19631,
+          "seed": 1301940001,
+          "segment": 40,
+          "tag": "fresh_1_en_plant",
+          "utc": "2026-11-16T16:27:45.011063+00:00"
+        },
+        {
+          "early_certificate": false,
+          "event": "reap",
+          "pid": 19631,
+          "returncode": -2,
+          "seconds": 10.298314374987967,
+          "segment": 40,
+          "tag": "fresh_1_en_plant",
+          "utc": "2026-11-16T16:27:55.297827+00:00"
+        }
+      ],
+      "elapsed_seconds": 12.870420082996134,
+      "interrupt_phase": "initialization",
+      "label": "stop_adapter_initializer_10s",
+      "log": {
+        "bytes": 0,
+        "path": "generated/tc1326/stop_adapter_initializer_10s.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "requested_minimum_seconds": 10
+    },
+    {
+      "all_new_children_reaped": true,
+      "children": [
+        {
+          "cap": 1200,
+          "event": "launch",
+          "pid": 20893,
+          "seed": 1301940001,
+          "segment": 40,
+          "tag": "fresh_1_en_plant",
+          "utc": "2026-11-16T16:27:55.762001+00:00"
+        },
+        {
+          "early_certificate": false,
+          "event": "reap",
+          "pid": 20893,
+          "returncode": -2,
+          "seconds": 52.05536933301482,
+          "segment": 40,
+          "tag": "fresh_1_en_plant",
+          "utc": "2026-11-16T16:28:47.812952+00:00"
+        }
+      ],
+      "elapsed_seconds": 52.492068292049225,
+      "interrupt_phase": "native search, after initializer",
+      "label": "stop_adapter_native_restart",
+      "log": {
+        "bytes": 0,
+        "path": "generated/tc1326/stop_adapter_native_restart.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "requested_minimum_seconds": 20
+    }
+  ],
+  "seed_state_unchanged": true,
+  "status": "PASS",
+  "utc": "2026-11-16T16:28:48.269746+00:00",
+  "workers": 1,
+  "wrapper": {
+    "bytes": 3206,
+    "path": "scripts/tc1326_resume.py",
+    "sha256": "1f01a59ed9ddfedfe732ab68881f14c28abe48166503c78cdf1c352514d1abdc"
+  }
+}

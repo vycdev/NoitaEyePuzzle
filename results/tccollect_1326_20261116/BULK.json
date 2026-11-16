@@ -1,0 +1,34 @@
+{
+  "commands": [
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tc1326_collect.py",
+      "copy_state"
+    ],
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tc1326_resume_test.py"
+    ],
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tc1326_stop_test.py"
+    ]
+  ],
+  "conditions": "Use a fresh task scratch tree and the saved source state; scripts preserve existing test copies. The source-state hashes are exact. Timed search outputs are sealed observations; reruns under a different load need not be bit-identical. Source state contains no answers.",
+  "dependencies": "Python3.12.15, numpy/scipy from the allowed venv, frozen search and LM binary hashes in JOB_PLAN.json; LONGJOB_WORKERS=1 for tests. Runtime archive is independently SHA256-verified.",
+  "files": 5955,
+  "manifest": {
+    "bytes": 1364076,
+    "path": "generated/tc1326/BULK_MANIFEST.json",
+    "sha256": "ecdc1864a77f651dfbb638bb8b9a1dd6547e1929c3cfcacdcb49096e395dcd36"
+  },
+  "original_state": {
+    "bytes": 214739,
+    "path": "results/tccollect_1326_20261116/STATE_COPY_MANIFEST.json",
+    "sha256": "ddeb0bc3cc8dc69492e4d13d75a875828cb2c01d2ddec485ca6818fa00f6df66"
+  },
+  "total_bytes": 317455663
+}

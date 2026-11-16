@@ -1,0 +1,43 @@
+{
+  "correction": "Use the seed CHILDREN row count as the initial baseline; collect only the new launch/reap pair from the completed180s run, then continue its actual restart.",
+  "first_run_preserved": true,
+  "frozen_program_changed": false,
+  "initial_assertion": "The first bootstrap included old copied CHILDREN rows because the destination did not exist at baseline.",
+  "production_state_changed": false,
+  "recovered_receipt": {
+    "all_new_children_reaped": true,
+    "children": [
+      {
+        "cap": 1200,
+        "event": "launch",
+        "pid": 19038,
+        "seed": 1301940001,
+        "segment": 40,
+        "tag": "fresh_1_en_plant",
+        "utc": "2026-11-16T16:15:26.503434+00:00"
+      },
+      {
+        "early_certificate": false,
+        "event": "reap",
+        "pid": 19038,
+        "returncode": 1,
+        "seconds": 182.17769287497504,
+        "segment": 40,
+        "tag": "fresh_1_en_plant",
+        "utc": "2026-11-16T16:18:28.673372+00:00"
+      }
+    ],
+    "elapsed_includes_bootstrap": true,
+    "elapsed_seconds": 184.978809,
+    "label": "resume_first_180s",
+    "log": {
+      "bytes": 0,
+      "path": "generated/tc1326/resume_first_180s.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "recovered_after_harness_metadata_error": true,
+    "requested_seconds": 180,
+    "wrapper_returncode": 0
+  },
+  "utc": "2026-11-16T16:19:33.188348+00:00"
+}

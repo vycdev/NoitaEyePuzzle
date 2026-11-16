@@ -1,0 +1,250 @@
+{
+  "all_new_children_reaped": true,
+  "answers_opened": false,
+  "certified_case_state_hashes_unchanged": {
+    "fresh_0_en_plant": "7a7ac54b46e8d145d34c97bcc6198e151fd23d5f1748467a5e8ba1465521cef5",
+    "fresh_2_fi_plant": "98dff7b4d3636e3063eea321feace29c39ddd8e8abe37e6ebec290878319bb94",
+    "fresh_3_fi_plant": "93f5dd70cc33baba47b85397a5be89a12f296da03b9ca16d01639cc976afa6b0"
+  },
+  "exact_copy_runs": [
+    {
+      "all_new_children_reaped": true,
+      "children": [
+        {
+          "cap": 1200,
+          "event": "launch",
+          "pid": 19328,
+          "seed": 1301940001,
+          "segment": 40,
+          "tag": "fresh_1_en_plant",
+          "utc": "2026-11-16T16:21:51.157034+00:00"
+        },
+        {
+          "early_certificate": false,
+          "event": "reap",
+          "pid": 19328,
+          "returncode": 1,
+          "seconds": 181.3575817500241,
+          "segment": 40,
+          "tag": "fresh_1_en_plant",
+          "utc": "2026-11-16T16:24:52.504081+00:00"
+        }
+      ],
+      "elapsed_seconds": 184.2245019999682,
+      "interrupt_phase": "native search, after initializer",
+      "label": "resume_v2_first_180s",
+      "log": {
+        "bytes": 0,
+        "path": "generated/tc1326/resume_v2_first_180s.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "requested_minimum_seconds": 180
+    },
+    {
+      "all_new_children_reaped": true,
+      "children": [
+        {
+          "cap": 1200,
+          "event": "launch",
+          "pid": 19445,
+          "seed": 1301940001,
+          "segment": 40,
+          "tag": "fresh_1_en_plant",
+          "utc": "2026-11-16T16:24:52.881693+00:00"
+        },
+        {
+          "early_certificate": false,
+          "event": "reap",
+          "pid": 19445,
+          "returncode": -2,
+          "seconds": 52.183847290987615,
+          "segment": 40,
+          "tag": "fresh_1_en_plant",
+          "utc": "2026-11-16T16:25:45.059625+00:00"
+        }
+      ],
+      "elapsed_seconds": 52.679491958988365,
+      "interrupt_phase": "native search, after initializer",
+      "label": "resume_v2_second",
+      "log": {
+        "bytes": 0,
+        "path": "generated/tc1326/resume_v2_second.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "requested_minimum_seconds": 20
+    }
+  ],
+  "initializer_stop_adapter_test": {
+    "bytes": 3185,
+    "path": "results/tccollect_1326_20261116/STOP_ADAPTER_TEST.json",
+    "sha256": "8ce2ff4358b448d62c3804f51c4342269c8e0dd297c1d799019a94980b0092b4"
+  },
+  "isolated_scheduler_probes": [
+    {
+      "all_new_children_reaped": true,
+      "changed_test_only_statuses": [
+        "fresh_1_en_plant"
+      ],
+      "children": [
+        {
+          "cap": 1200,
+          "event": "launch",
+          "pid": 19492,
+          "seed": 1301640004,
+          "segment": 37,
+          "tag": "fresh_4_en_shuffled",
+          "utc": "2026-11-16T16:25:47.134059+00:00"
+        },
+        {
+          "early_certificate": false,
+          "event": "reap",
+          "pid": 19492,
+          "returncode": -2,
+          "seconds": 21.737109625013545,
+          "segment": 37,
+          "tag": "fresh_4_en_shuffled",
+          "utc": "2026-11-16T16:26:08.858302+00:00"
+        }
+      ],
+      "elapsed_seconds": 22.3205347500043,
+      "interrupt_phase": "native search, after initializer",
+      "label": "probe_v2_fresh_4_en_shuffled",
+      "log": {
+        "bytes": 0,
+        "path": "generated/tc1326/probe_v2_fresh_4_en_shuffled.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "original_next_segment": 37,
+      "requested_minimum_seconds": 20,
+      "warm_start_matches": true
+    },
+    {
+      "all_new_children_reaped": true,
+      "changed_test_only_statuses": [
+        "fresh_1_en_plant",
+        "fresh_4_en_shuffled"
+      ],
+      "children": [
+        {
+          "cap": 1200,
+          "event": "launch",
+          "pid": 19511,
+          "seed": 1298040005,
+          "segment": 1,
+          "tag": "fresh_5_fi_free",
+          "utc": "2026-11-16T16:26:11.020134+00:00"
+        },
+        {
+          "early_certificate": false,
+          "event": "reap",
+          "pid": 19511,
+          "returncode": -2,
+          "seconds": 57.447228665987495,
+          "segment": 1,
+          "tag": "fresh_5_fi_free",
+          "utc": "2026-11-16T16:27:08.458127+00:00"
+        }
+      ],
+      "elapsed_seconds": 58.19193945801817,
+      "interrupt_phase": "native search, after initializer",
+      "label": "probe_v2_fresh_5_fi_free",
+      "log": {
+        "bytes": 0,
+        "path": "generated/tc1326/probe_v2_fresh_5_fi_free.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "original_next_segment": 1,
+      "requested_minimum_seconds": 35,
+      "warm_start_matches": null
+    }
+  ],
+  "limit": "Scratch state only. Unfinished segments may repeat within frozen charges; completed work does not. Separate null probes hold preceding pending statuses capped. The initializer SIGTERM exception-catching defect is resolved solely by the wrapper stop adapter, tested by interruption during initialization and restart into native search; the frozen program and puzzle settings are unchanged.",
+  "next_segments": {
+    "fresh_1_en_plant": 40,
+    "fresh_4_en_shuffled": 37,
+    "fresh_5_fi_free": 1
+  },
+  "old_completed_segments_not_repeated": true,
+  "original_case_worker_seconds": 50400,
+  "original_segment_seconds": 1200,
+  "real_copied_state_unchanged": true,
+  "scratch_final_cases": [
+    {
+      "best": {
+        "path": "state/fresh_0_en_plant_best_after_1.json",
+        "sha256": "79ad68982e8a94e301b6020bcd3f718e65c4f2bb3daf2b6c852eb30111b4f0b9"
+      },
+      "charged_seconds": 155.35602362500504,
+      "completed_segments": 1,
+      "last_segment_reason": "early_certificate",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "CERTIFIED",
+      "tag": "fresh_0_en_plant"
+    },
+    {
+      "best": {
+        "path": "state/fresh_1_en_plant_partial_40_1794846292506994000.json",
+        "sha256": "501817faa8f62c30aa91a5e035660d97f67c49409aa65622f8c506b416365bb3"
+      },
+      "charged_seconds": 48233.54304033297,
+      "completed_segments": 39,
+      "last_segment_reason": "interrupted_partial",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "PENDING",
+      "tag": "fresh_1_en_plant"
+    },
+    {
+      "best": {
+        "path": "state/fresh_2_fi_plant_best_after_2.json",
+        "sha256": "c714404af556a53124ee288e9501fe858840f5bc20b7ec80387b0bba8b81b128"
+      },
+      "charged_seconds": 1351.6385666249553,
+      "completed_segments": 2,
+      "last_segment_reason": "early_certificate",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "CERTIFIED",
+      "tag": "fresh_2_fi_plant"
+    },
+    {
+      "best": {
+        "path": "state/fresh_3_fi_plant_best_after_2.json",
+        "sha256": "5602b96435aceadb28b2370f3c3f2e4927176b2d2fcceb238427beb9dc7efe17"
+      },
+      "charged_seconds": 1351.9419509579893,
+      "completed_segments": 2,
+      "last_segment_reason": "early_certificate",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "CERTIFIED",
+      "tag": "fresh_3_fi_plant"
+    },
+    {
+      "best": {
+        "path": "state/fresh_4_en_shuffled_best_after_36.json",
+        "sha256": "c56e1c9ace4b079e6110b815b27d509ac8680ba198108ce3fcde51d8a3f22a1d"
+      },
+      "charged_seconds": 44400,
+      "completed_segments": 36,
+      "last_segment_reason": "released_output",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "PENDING",
+      "tag": "fresh_4_en_shuffled"
+    },
+    {
+      "best": null,
+      "charged_seconds": 0,
+      "completed_segments": 0,
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "PENDING",
+      "tag": "fresh_5_fi_free"
+    }
+  ],
+  "status": "PASS",
+  "unclean_reservation_charge_seconds_each": 1200,
+  "utc": "2026-11-16T16:27:09.058386+00:00",
+  "workers": 1,
+  "wrapper_final": {
+    "bytes": 3206,
+    "path": "scripts/tc1326_resume.py",
+    "sha256": "1f01a59ed9ddfedfe732ab68881f14c28abe48166503c78cdf1c352514d1abdc"
+  }
+}

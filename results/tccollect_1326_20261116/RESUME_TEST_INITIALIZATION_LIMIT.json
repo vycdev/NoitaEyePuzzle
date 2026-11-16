@@ -1,0 +1,36 @@
+{
+  "action": "Preserve the failed scratch copy and rerun the entire test on a new exact copy, waiting for native search before clean interruptions. No frozen program change.",
+  "answers_opened": false,
+  "parent_log": {
+    "bytes": 1300,
+    "path": "generated/tc1326/resume_second_20s.log",
+    "sha256": "3a8ab77c7f67be55b61ff3b1bff39dc73dd286de2d7c51169a1f640ae17498b7"
+  },
+  "phase": "20-second restart stop during initialization",
+  "production_state_changed": false,
+  "reason": "The frozen smoother catches TimeoutError (including the SIGTERM handler exception), so the first20s parent wait timed out; its finally block sent another termination and waited successfully. Parent exited1 after reaping its worker; the worker traceback shows its native-child cleanup path. The inflight reservation remains and would be charged conservatively on restart.",
+  "state": {
+    "best": {
+      "path": "state/fresh_1_en_plant_partial_40_1794845908675520000.json",
+      "sha256": "501817faa8f62c30aa91a5e035660d97f67c49409aa65622f8c506b416365bb3"
+    },
+    "charged_seconds": 48182.17823525,
+    "completed_segments": 39,
+    "inflight": {
+      "cap": 1200,
+      "launched_utc": "2026-11-16T16:19:33.614115+00:00",
+      "segment": 40
+    },
+    "last_segment_reason": "interrupted_partial",
+    "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+    "status": "PENDING",
+    "tag": "fresh_1_en_plant"
+  },
+  "status": "PRELIMINARY_TEST_FAILED",
+  "utc": "2026-11-16T16:21:47.772739+00:00",
+  "worker_log": {
+    "bytes": 1193,
+    "path": "generated/tc1326/resume_test/exact_job_copy/outputs/fresh_1_en_plant_seg40.log",
+    "sha256": "767b9fffc5cec47520185f6d8680a35a0beb0d4f95497d60055a213632038a21"
+  }
+}

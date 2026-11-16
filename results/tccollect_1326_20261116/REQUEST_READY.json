@@ -1,0 +1,61 @@
+{
+  "Eye_authorization": false,
+  "answer_access": false,
+  "case_worker_seconds": 50400,
+  "copy_manifest": {
+    "bytes": 214739,
+    "path": "results/tccollect_1326_20261116/STATE_COPY_MANIFEST.json",
+    "sha256": "ddeb0bc3cc8dc69492e4d13d75a875828cb2c01d2ddec485ca6818fa00f6df66"
+  },
+  "immutable_seed_storage": "results/tctime_1298/generated",
+  "lifecycle_adapter": "Controller-owned worker termination uses SIGINT so the initializer cannot swallow its TimeoutError-based SIGTERM handler.",
+  "next_segments": {
+    "fresh_1_en_plant": 40,
+    "fresh_4_en_shuffled": 37,
+    "fresh_5_fi_free": 1
+  },
+  "original_program_unchanged": true,
+  "plan": {
+    "bytes": 3819,
+    "path": "results/tctime_1298/generated/JOB_PLAN.json",
+    "sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0"
+  },
+  "remaining_worker_seconds_after_frozen_crash_charges": {
+    "fresh_1_en_plant": 2400,
+    "fresh_4_en_shuffled": 6000,
+    "fresh_5_fi_free": 50400
+  },
+  "request": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tc1326_resume.py"
+    ],
+    "max_hours": 20,
+    "name": "tctime_1298_resume",
+    "purpose": "Complete the stopped p29 synthetic puzzle benchmark from its sealed checkpoints, preserving the three certified plants and original 14-worker-hour case caps while finishing the remaining plant and two null controls.",
+    "step": 1326,
+    "workers": 2
+  },
+  "requested_job_workers": 2,
+  "restart_test": {
+    "bytes": 8491,
+    "path": "results/tccollect_1326_20261116/RESUME_TEST.json",
+    "sha256": "108fb219ae985b7646f8b1615ea89675b8852317a6bb794c5d3acf4d1ee8cee7"
+  },
+  "resume_storage": "results/tctime_1298_resume/generated",
+  "runtime": {
+    "bytes": 968,
+    "path": "results/tccollect_1326_20261116/RUNTIME_REPAIR.json",
+    "sha256": "07b0374c883f3bc08c5b3ac44d5db1f69b1517c5c4830d959765f763b35237f0"
+  },
+  "segment_seconds": 1200,
+  "synthetic_only": true,
+  "unclean_reservation_charge_each": 1200,
+  "workers_during_executor": 1,
+  "wrapper": {
+    "bytes": 3206,
+    "path": "scripts/tc1326_resume.py",
+    "sha256": "1f01a59ed9ddfedfe732ab68881f14c28abe48166503c78cdf1c352514d1abdc"
+  }
+}

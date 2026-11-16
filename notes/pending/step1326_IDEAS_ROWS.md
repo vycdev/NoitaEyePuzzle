@@ -1,0 +1,6 @@
+Three certified p29 synthetic plants recovered 1027, 1025 and 1027 of 1027 characters, with legal keys, exact nine-message re-encryption, all 511 supplied letters, and certified equivalence for the two Finnish differences. The unchanged job passes a one-worker scratch kill/restart test and has a 20-hour, two-worker resume request for the fourth plant and both nulls, which remain ungraded.
+
+|Date|Step|Tier|Question / result|Scope and next action|
+|---|---|---|---|---|
+|2026-11-16|1326|Tier 1|TCCOLLECT: 3/3 terminal plants pass 98% + proven equivalence; 3079/3081 characters; certificates 3/3; residuals 0/2/0, all equivalent.|L1249 p29 proxy, names unknown, 511 supplied characters; fourth plant and both nulls unopened/ungraded. Zero owner-gate/p83 credit; no Eye access. Report: notes/TCCOLLECT_20261116.md; receipts: results/tccollect_1326_20261116/.|
+|2026-11-16|1326|Tier 1|Stopped tctime_1298 is expired; 1189-file copy hash-verified; original solver unchanged; actual scratch kill/restart and null-start probes PASS.|Resume request tctime_1298_resume: 20h, 2 workers; original 50400s/case, 1200s segments, crash charges preserved; next segments 40/37/1. NEXT: collect, seal and grade remaining plant + nulls, no Eye access.|
