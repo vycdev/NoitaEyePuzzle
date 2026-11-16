@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1327 -->
+## Daily summary — November 16, 2026, step1327
+
+We built an exact check that finds contradictory card observations using only the supplied practice text.
+It agreed with every possible naming in the small puzzle and reproduced both saved English contradictions.
+Many different move keys passed the supplied text, so a zero-conflict result still needs a full decode certificate.
+The directed repair recovered 0 of six damaged starts and did not beat both comparison methods as required, so the saved-key and fresh tests stopped under the rule.
+The real puzzle stayed untouched, and the next task is to test whether changing two implicated moves together can clear the remaining contradictions.
+<!-- END_DAILY_STEP1327 -->
+
 <!-- BEGIN_DAILY_STEP1324 -->
 ## Daily summary — November 16, 2026, step1324
 
@@ -29317,3 +29327,27 @@ Tracked row:2026-11-16|1324|1283+forced-name beam256/exact L1249 alternation|43 
 
 NEXT: Build exact constraints linking card names across the known 43-card prefixes to repair incompatible moves before annealing, starting with tiny exhaustive puzzles.
 <!-- END_BEAMPOLISH_1324 -->
+
+
+<!-- FOLDED1327 notes/pending/step1326_IDEAS_ROWS.md 0b08178ac2aaf7fcc0689044c61c906c4ff01319f6a44e0e8429249386e2e9fa -->
+Three certified p29 synthetic plants recovered 1027, 1025 and 1027 of 1027 characters, with legal keys, exact nine-message re-encryption, all 511 supplied letters, and certified equivalence for the two Finnish differences. The unchanged job passes a one-worker scratch kill/restart test and has a 20-hour, two-worker resume request for the fourth plant and both nulls, which remain ungraded.
+
+|Date|Step|Tier|Question / result|Scope and next action|
+|---|---|---|---|---|
+|2026-11-16|1326|Tier 1|TCCOLLECT: 3/3 terminal plants pass 98% + proven equivalence; 3079/3081 characters; certificates 3/3; residuals 0/2/0, all equivalent.|L1249 p29 proxy, names unknown, 511 supplied characters; fourth plant and both nulls unopened/ungraded. Zero owner-gate/p83 credit; no Eye access. Report: notes/TCCOLLECT_20261116.md; receipts: results/tccollect_1326_20261116/.|
+|2026-11-16|1326|Tier 1|Stopped tctime_1298 is expired; 1189-file copy hash-verified; original solver unchanged; actual scratch kill/restart and null-start probes PASS.|Resume request tctime_1298_resume: 20h, 2 workers; original 50400s/case, 1200s segments, crash charges preserved; next segments 40/37/1. NEXT: collect, seal and grade remaining plant + nulls, no Eye access.|
+
+
+<!-- BEGIN_CONFLICTREPAIR_1327 -->
+### CONFLICTREPAIR — step1327
+
+|Tier|Hypothesis / expected observation|Test|Result / numerical line|
+|---|---|---|---|
+|1|Exact supplied-prefix origin/glyph conflicts detect impossible move keys without names.|True43-card EN/FI; seven-card complete move/naming enumeration; saved1324 contradictions.|PASS:0 true conflicts;17161 tuples/4 feasible;4495134 dependency checks; both saved contradictions at68. [Report](CONFLICTREPAIR_20261116.md).|
+|1|Zero conflicts nearly identifies moves at75% known.|Two random43-card keys, exhaustive one-row legal neighbourhood.|UNCLEAR for plaintext: 385441/1170774 zero-conflict move sets out of5726501 each; not key-unique.|
+|1|Conflict-directed legal-row repair beats random-letter and unchanged1283 controls.|EN/FI,k3/8/14,300s; unchanged1283 at k8/14; beam256/certify.|NOTHING for frozen success rule: directed0/6,uniform0/6,annealer0/4; no qualifying k≥8 win. Plateau/fresh/null stages skipped by rule; no Eye/gate credit.|
+
+Tracked row:2026-11-16|1327|exact prefix conflict repair+beam256|43 cards,L1249,A27,names unknown,readers supplied,766/1027 known: damaged-move basin directed0/6,uniform0/6,annealer0/4;Stage1 FAIL;plateau0/0;fresh0/0;43 FI/29 bilingual and83-card numbers unchanged|300s/arm,12600s cap.
+
+NEXT: Test whether jointly changing two culprit-letter moves can remove the remaining exact prefix conflicts, starting with a tiny exhaustive oracle and a supplied-component control.
+<!-- END_CONFLICTREPAIR_1327 -->

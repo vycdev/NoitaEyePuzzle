@@ -1,0 +1,30 @@
+{
+  "beam_width": 256,
+  "code": [
+    {
+      "bytes": 8104,
+      "path": "scripts/cr1327_search.cpp",
+      "sha256": "b3c641242d9e384c43c1a2663eda87a487fedd6dd65f026a5b9017c5528c8e07"
+    },
+    {
+      "bytes": 6500,
+      "path": "scripts/cr1327_common.py",
+      "sha256": "6a8d78ea2b678e49b8739564a43cde87bdc4f8c48f39175087dc99a466698368"
+    },
+    {
+      "bytes": 12118,
+      "path": "scripts/cr1327_run.py",
+      "sha256": "d45ab49f74ce04d5157822b50ffdec67092cebbe43cfd28203db0b8efbcac486"
+    }
+  ],
+  "culprits": "Union of letters applied strictly before each witness emission in its reset body. Letter0 stays fixed by L1249; witness must include an incorrect variable row. A row outside the union cannot affect either origin.",
+  "initial_names": "No names supplied to repair or beam. Annealer receives maximum-agreement Hungarian naming from supplied prefixes only, without answer names.",
+  "objective": "Exact number of incompatible unordered pairs of supplied emissions: same origin/different glyph or same glyph/different origin. Zero iff an injective naming exists, extendable to a bijection.",
+  "seeds": "Corruption1327100+100*language_index+k; search1327200+100*language_index+k, same across arms.",
+  "selection": "At each step choose uniformly among eligible variable culprit letters, enumerate every legal L1249 row; minimize conflicts, then maximize first-conflict depth. Reject exact ties. Letter tabu lasts two sweeps. Every30s restart from best and replace one eligible row uniformly. Catalogue traversal starts at seeded random offset. The uniform control uses all26 variable letters instead of culprits.",
+  "stage1_seconds": 300,
+  "stage2": "Only after Stage1 success: two saved EN keys600s each, FI no-loss; at least1EN certificate.",
+  "stage3": "Only after Stage2 success; separately freeze before fresh plants.",
+  "success": "At least1007/1027, legal key/exact independent nine-message replay, at k>=8 in one language and successful while both matched controls fail in the same cell. Otherwise stop; do not repair plateaus or generate fresh cohort.",
+  "utc": "2026-11-16T16:42:06.071472+00:00"
+}
