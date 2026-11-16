@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-16T17:22:53.022471+00:00",
+  "solver": "CaDiCaL1.9.5",
+  "pysat": "1.9.dev17",
+  "runtime": "3.12.16 (main, Nov 11 2026, 00:09:12) [Clang 23.1.3 ]",
+  "solver_pins": [
+    {
+      "path": "scripts/em1330_model.py",
+      "bytes": 9132,
+      "sha256": "e56a1b0fc0554a178ac16d023cde4323e0c3633b7d4c565f5778ecca5439f1ab"
+    },
+    {
+      "path": "scripts/em1330_run.py",
+      "bytes": 14332,
+      "sha256": "ce386bd0a5512198774d833957c3f24356399f56e4a99f0a5218e2772049b607"
+    }
+  ],
+  "budget": "1200 seconds per development solve including import/build; child exits 8 seconds before deadline; outer watchdog kills/reaps at1200; uniqueness600",
+  "workers": "two independent single-threaded children maximum; controller sleeps",
+  "inputs": "Only four named1325 synthetic pilot packets/answers; no Eye input",
+  "stages": "0 correctness;1 names supplied>=3/4;2 names unknown plus two nulls only if1 passes;fresh only if2 passes;3 only if fresh passes and50min remain",
+  "nulls": "shuffle supplied text, oneW8/onefree; only if Stage1 passes",
+  "support": "Exact hard support<=8 cardinality, or unrestricted permutations; T0identity; supplied readers; generator no-double constraint",
+  "language_model": false,
+  "diagnostics": "IPASIR observer contributes no constraints/decisions; records permanent key-edge assignments and maximum Boolean decision level",
+  "initial_guard_failures": "AS thenDATA setrlimit rejected before model construction despite reported infinity. Removed both optional guards; conservative prebuild estimate enforced; actualRSS checkpointed.",
+  "uniqueness": "Block all primary key edges, never auxiliary assignments. Legal unread-position gauge trivial: full P0rotation plus fixed reader0 force identity.",
+  "owned": [
+    "scripts/em1330_*",
+    "generated/em1330/",
+    "results/exactmoves_1330_20261116/",
+    "notes/EXACTMOVES_20261116.md",
+    "notes/pending/step1330_IDEAS_ROWS.md"
+  ]
+}

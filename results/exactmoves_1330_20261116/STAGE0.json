@@ -1,0 +1,408 @@
+{
+  "choice": "CaDiCaL exact SAT: binary deck states avoid cubic label tables.\nPermutation edges plus guarded bit equalities exactly implement every reset/emission/move; no language score.",
+  "pass_all": true,
+  "plants": [
+    {
+      "answer": {
+        "bytes": 20379,
+        "path": "generated/as1325/answers/pilot_W8_en.json",
+        "sha256": "35c67fbb327879b52b4ef92b45c2d87831359b925def2da38965c98476e5fc2d"
+      },
+      "input": {
+        "bytes": 20308,
+        "path": "generated/as1325/inputs/pilot_W8_en.json",
+        "sha256": "b094693f1bc70d214b8063ef2a30e990502b29555508d5fd282c13dd3ed07593"
+      },
+      "planning": {
+        "allowed": true,
+        "allowed_peak_GiB": 12,
+        "clauses_upper_estimate": 7387344,
+        "estimated_peak_GiB": 2.7016000747680664,
+        "estimated_peak_bytes": 2900820992,
+        "method": "320 bytes/clause including learned-clause reserve +512MiB; streaming CNF, no Python formula copy",
+        "names_known": true,
+        "nonidentity_prefix_edges": 846
+      },
+      "roundtrip": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "tag": "pilot_W8_en"
+    },
+    {
+      "answer": {
+        "bytes": 20417,
+        "path": "generated/as1325/answers/pilot_W8_fi.json",
+        "sha256": "6c20df5b6edc66f236f02ab84d7d31cec57aea8388c5fc23bfae42ce27d8d7c6"
+      },
+      "input": {
+        "bytes": 20385,
+        "path": "generated/as1325/inputs/pilot_W8_fi.json",
+        "sha256": "f18075bcf5252b324d795ba5b8f1baaf041874ab67d127d5acb01f7845bbf7fa"
+      },
+      "planning": {
+        "allowed": true,
+        "allowed_peak_GiB": 12,
+        "clauses_upper_estimate": 6958434,
+        "estimated_peak_GiB": 2.5737749338150024,
+        "estimated_peak_bytes": 2763569792,
+        "method": "320 bytes/clause including learned-clause reserve +512MiB; streaming CNF, no Python formula copy",
+        "names_known": true,
+        "nonidentity_prefix_edges": 795
+      },
+      "roundtrip": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "tag": "pilot_W8_fi"
+    },
+    {
+      "answer": {
+        "bytes": 20340,
+        "path": "generated/as1325/answers/pilot_free_en.json",
+        "sha256": "9f0257323777922e69a9a337297e5095991a4c65b35b9d5cd631434be688b7f3"
+      },
+      "input": {
+        "bytes": 20271,
+        "path": "generated/as1325/inputs/pilot_free_en.json",
+        "sha256": "480d1058088f444948ec74c245d1d5b77a3d254073636f6f34c48c35471368f8"
+      },
+      "planning": {
+        "allowed": true,
+        "allowed_peak_GiB": 12,
+        "clauses_upper_estimate": 7463034,
+        "estimated_peak_GiB": 2.724157452583313,
+        "estimated_peak_bytes": 2925041792,
+        "method": "320 bytes/clause including learned-clause reserve +512MiB; streaming CNF, no Python formula copy",
+        "names_known": true,
+        "nonidentity_prefix_edges": 855
+      },
+      "roundtrip": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "tag": "pilot_free_en"
+    },
+    {
+      "answer": {
+        "bytes": 20380,
+        "path": "generated/as1325/answers/pilot_free_fi.json",
+        "sha256": "ecec57ec5b37fce6f55910c773635bd454f2fce8d103ee978b5f50d3c9012ead"
+      },
+      "input": {
+        "bytes": 20332,
+        "path": "generated/as1325/inputs/pilot_free_fi.json",
+        "sha256": "10d3f5a28d108a0b000a2b4170405ae93afe41997f51444cab95a4555569540f"
+      },
+      "planning": {
+        "allowed": true,
+        "allowed_peak_GiB": 12,
+        "clauses_upper_estimate": 6882744,
+        "estimated_peak_GiB": 2.551217555999756,
+        "estimated_peak_bytes": 2739348992,
+        "method": "320 bytes/clause including learned-clause reserve +512MiB; streaming CNF, no Python formula copy",
+        "names_known": true,
+        "nonidentity_prefix_edges": 786
+      },
+      "roundtrip": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "tag": "pilot_free_fi"
+    }
+  ],
+  "protocol": "1325 readers supplied: floor(29*j/27); emit then pull deck[(T[x][r]+1)%29]; T[0]=identity; no-double law; shared reset q.",
+  "stages_have_separate_time_caps": true,
+  "tiny": {
+    "equivalence": "Full raw key sets agree, a stronger check than quotienting unobserved-position relabelings.",
+    "pass_all": true,
+    "tests": [
+      {
+        "a": 3,
+        "brute_keys": 2304,
+        "exact_set_agreement": true,
+        "exact_solution_keys": 1,
+        "law": "free",
+        "model": {
+          "clauses_emitted": 2410,
+          "fixed_includes_identity_row": 5,
+          "fixed_move_entries_lower_bound": 15,
+          "fixed_observed_edges": 50,
+          "live_solver_clauses": 1023,
+          "max_decision_depth": 0,
+          "move_entries_total": 15,
+          "nonidentity_transitions": 15,
+          "prefix_states": 20,
+          "sat": {
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 356,
+            "restarts": 0
+          },
+          "variables": 356
+        },
+        "n": 5,
+        "names_supplied": true
+      },
+      {
+        "a": 3,
+        "brute_keys": 276480,
+        "exact_set_agreement": true,
+        "exact_solution_keys": 1,
+        "law": "free",
+        "model": {
+          "clauses_emitted": 2764,
+          "fixed_includes_identity_row": 5,
+          "fixed_move_entries_lower_bound": 10,
+          "fixed_observed_edges": 42,
+          "live_solver_clauses": 2146,
+          "max_decision_depth": 1,
+          "move_entries_total": 15,
+          "nonidentity_transitions": 15,
+          "prefix_states": 20,
+          "sat": {
+            "conflicts": 4,
+            "decisions": 4,
+            "propagations": 1208,
+            "restarts": 0
+          },
+          "variables": 436
+        },
+        "n": 5,
+        "names_supplied": false
+      },
+      {
+        "a": 3,
+        "brute_keys": 152,
+        "exact_set_agreement": true,
+        "exact_solution_keys": 1,
+        "law": "W3",
+        "model": {
+          "clauses_emitted": 1904,
+          "fixed_includes_identity_row": 5,
+          "fixed_move_entries_lower_bound": 15,
+          "fixed_observed_edges": 50,
+          "live_solver_clauses": 526,
+          "max_decision_depth": 9,
+          "move_entries_total": 15,
+          "nonidentity_transitions": 12,
+          "prefix_states": 22,
+          "sat": {
+            "conflicts": 0,
+            "decisions": 9,
+            "propagations": 323,
+            "restarts": 0
+          },
+          "variables": 323
+        },
+        "n": 5,
+        "names_supplied": true
+      },
+      {
+        "a": 3,
+        "brute_keys": 18240,
+        "exact_set_agreement": true,
+        "exact_solution_keys": 1,
+        "law": "W3",
+        "model": {
+          "clauses_emitted": 2336,
+          "fixed_includes_identity_row": 5,
+          "fixed_move_entries_lower_bound": 15,
+          "fixed_observed_edges": 50,
+          "live_solver_clauses": 1120,
+          "max_decision_depth": 9,
+          "move_entries_total": 15,
+          "nonidentity_transitions": 12,
+          "prefix_states": 22,
+          "sat": {
+            "conflicts": 0,
+            "decisions": 9,
+            "propagations": 403,
+            "restarts": 0
+          },
+          "variables": 403
+        },
+        "n": 5,
+        "names_supplied": false
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "build_seconds": 56.98581941600423,
+      "certificate": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "child_returncode": 0,
+      "elapsed_seconds": 57.74161408300279,
+      "iterations": 1,
+      "launch_to_reap_seconds": 65.59431670798222,
+      "launch_utc": "2026-11-16T17:20:41.030230+00:00",
+      "law": "W8",
+      "model": {
+        "clauses_emitted": 6824038,
+        "fixed_includes_identity_row": 29,
+        "fixed_move_entries_lower_bound": 783,
+        "fixed_observed_edges": 21866,
+        "live_solver_clauses": 6324366,
+        "max_decision_depth": 26,
+        "move_entries_total": 783,
+        "nonidentity_transitions": 795,
+        "prefix_states": 910,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 26,
+          "propagations": 183734,
+          "restarts": 0
+        },
+        "variables": 183734
+      },
+      "names_supplied": true,
+      "outer_timeout": false,
+      "peak_rss_bytes": 552550400,
+      "solver": "CaDiCaL1.9.5/PySAT1.9.dev17",
+      "status": "SAT",
+      "tag": "WITNESS_pilot_W8_fi",
+      "utc": "2026-11-16T17:21:44.437425+00:00"
+    },
+    {
+      "build_seconds": 58.03830616699997,
+      "certificate": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "child_returncode": 0,
+      "elapsed_seconds": 59.64252883300651,
+      "iterations": 1,
+      "launch_to_reap_seconds": 66.34540700004436,
+      "launch_utc": "2026-11-16T17:20:41.016512+00:00",
+      "law": "W8",
+      "model": {
+        "clauses_emitted": 7252948,
+        "fixed_includes_identity_row": 29,
+        "fixed_move_entries_lower_bound": 783,
+        "fixed_observed_edges": 21866,
+        "live_solver_clauses": 6814271,
+        "max_decision_depth": 0,
+        "move_entries_total": 783,
+        "nonidentity_transitions": 846,
+        "prefix_states": 910,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 191129,
+          "restarts": 0
+        },
+        "variables": 191129
+      },
+      "names_supplied": true,
+      "outer_timeout": false,
+      "peak_rss_bytes": 557072384,
+      "solver": "CaDiCaL1.9.5/PySAT1.9.dev17",
+      "status": "SAT",
+      "tag": "WITNESS_pilot_W8_en",
+      "utc": "2026-11-16T17:21:46.359765+00:00"
+    },
+    {
+      "build_seconds": 80.13599499996053,
+      "certificate": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "child_returncode": 0,
+      "elapsed_seconds": 82.00293591700029,
+      "iterations": 1,
+      "launch_to_reap_seconds": 86.03391783300322,
+      "launch_utc": "2026-11-16T17:21:47.996877+00:00",
+      "law": "free",
+      "model": {
+        "clauses_emitted": 6739274,
+        "fixed_includes_identity_row": 29,
+        "fixed_move_entries_lower_bound": 783,
+        "fixed_observed_edges": 21866,
+        "live_solver_clauses": 6243117,
+        "max_decision_depth": 0,
+        "move_entries_total": 783,
+        "nonidentity_transitions": 786,
+        "prefix_states": 910,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 178061,
+          "restarts": 0
+        },
+        "variables": 178061
+      },
+      "names_supplied": true,
+      "outer_timeout": false,
+      "peak_rss_bytes": 701743104,
+      "solver": "CaDiCaL1.9.5/PySAT1.9.dev17",
+      "status": "SAT",
+      "tag": "WITNESS_pilot_free_fi",
+      "utc": "2026-11-16T17:23:10.841789+00:00"
+    },
+    {
+      "build_seconds": 83.15136829100084,
+      "certificate": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "child_returncode": 0,
+      "elapsed_seconds": 85.68076170800487,
+      "iterations": 1,
+      "launch_to_reap_seconds": 90.49812937498791,
+      "launch_utc": "2026-11-16T17:21:47.365803+00:00",
+      "law": "free",
+      "model": {
+        "clauses_emitted": 7319564,
+        "fixed_includes_identity_row": 29,
+        "fixed_move_entries_lower_bound": 783,
+        "fixed_observed_edges": 21866,
+        "live_solver_clauses": 6967222,
+        "max_decision_depth": 0,
+        "move_entries_total": 783,
+        "nonidentity_transitions": 855,
+        "prefix_states": 910,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 188066,
+          "restarts": 0
+        },
+        "variables": 188066
+      },
+      "names_supplied": true,
+      "outer_timeout": false,
+      "peak_rss_bytes": 746520576,
+      "solver": "CaDiCaL1.9.5/PySAT1.9.dev17",
+      "status": "SAT",
+      "tag": "WITNESS_pilot_free_en",
+      "utc": "2026-11-16T17:23:13.644453+00:00"
+    }
+  ]
+}

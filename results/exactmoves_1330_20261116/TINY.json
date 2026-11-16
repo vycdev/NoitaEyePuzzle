@@ -1,0 +1,114 @@
+{
+  "equivalence": "Full raw key sets agree, a stronger check than quotienting unobserved-position relabelings.",
+  "pass_all": true,
+  "tests": [
+    {
+      "a": 3,
+      "brute_keys": 2304,
+      "exact_set_agreement": true,
+      "exact_solution_keys": 1,
+      "law": "free",
+      "model": {
+        "clauses_emitted": 2410,
+        "fixed_includes_identity_row": 5,
+        "fixed_move_entries_lower_bound": 15,
+        "fixed_observed_edges": 50,
+        "live_solver_clauses": 1023,
+        "max_decision_depth": 0,
+        "move_entries_total": 15,
+        "nonidentity_transitions": 15,
+        "prefix_states": 20,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 356,
+          "restarts": 0
+        },
+        "variables": 356
+      },
+      "n": 5,
+      "names_supplied": true
+    },
+    {
+      "a": 3,
+      "brute_keys": 276480,
+      "exact_set_agreement": true,
+      "exact_solution_keys": 1,
+      "law": "free",
+      "model": {
+        "clauses_emitted": 2764,
+        "fixed_includes_identity_row": 5,
+        "fixed_move_entries_lower_bound": 10,
+        "fixed_observed_edges": 42,
+        "live_solver_clauses": 2146,
+        "max_decision_depth": 1,
+        "move_entries_total": 15,
+        "nonidentity_transitions": 15,
+        "prefix_states": 20,
+        "sat": {
+          "conflicts": 4,
+          "decisions": 4,
+          "propagations": 1208,
+          "restarts": 0
+        },
+        "variables": 436
+      },
+      "n": 5,
+      "names_supplied": false
+    },
+    {
+      "a": 3,
+      "brute_keys": 152,
+      "exact_set_agreement": true,
+      "exact_solution_keys": 1,
+      "law": "W3",
+      "model": {
+        "clauses_emitted": 1904,
+        "fixed_includes_identity_row": 5,
+        "fixed_move_entries_lower_bound": 15,
+        "fixed_observed_edges": 50,
+        "live_solver_clauses": 526,
+        "max_decision_depth": 9,
+        "move_entries_total": 15,
+        "nonidentity_transitions": 12,
+        "prefix_states": 22,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 9,
+          "propagations": 323,
+          "restarts": 0
+        },
+        "variables": 323
+      },
+      "n": 5,
+      "names_supplied": true
+    },
+    {
+      "a": 3,
+      "brute_keys": 18240,
+      "exact_set_agreement": true,
+      "exact_solution_keys": 1,
+      "law": "W3",
+      "model": {
+        "clauses_emitted": 2336,
+        "fixed_includes_identity_row": 5,
+        "fixed_move_entries_lower_bound": 15,
+        "fixed_observed_edges": 50,
+        "live_solver_clauses": 1120,
+        "max_decision_depth": 9,
+        "move_entries_total": 15,
+        "nonidentity_transitions": 12,
+        "prefix_states": 22,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 9,
+          "propagations": 403,
+          "restarts": 0
+        },
+        "variables": 403
+      },
+      "n": 5,
+      "names_supplied": false
+    }
+  ]
+}
