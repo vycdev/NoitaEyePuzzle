@@ -1,0 +1,446 @@
+{
+  "G": 24,
+  "before_any_eye_read": true,
+  "before_any_fresh_generation": true,
+  "code_pins": [
+    {
+      "bytes": 13043,
+      "path": "scripts/sg1328_common.py",
+      "sha256": "adfa49c9230950d1b5580369e1e0e617abc7528f9455dea35cfe12bbfdf186c1"
+    },
+    {
+      "bytes": 19272,
+      "path": "scripts/sg1328_run.py",
+      "sha256": "1dfc0200b9ac099c91d351b6f578bf22e7830d9e3c526a5b97654cef63c78882"
+    },
+    {
+      "bytes": 1389,
+      "path": "scripts/sg1328_child.py",
+      "sha256": "af3179184af1fcc7081aa517515271fe7547776478ad083b6c01b08e83c305b8"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 7422,
+      "path": "scripts/ws1262_common.py",
+      "sha256": "9d80959ae8600ffdfc33dd8d58c8c82fc0b8ed5ed606ea72ee5324ec1929a403"
+    },
+    {
+      "bytes": 2417,
+      "path": "results/shortgap_1328_20261116/PREPLAN.json",
+      "sha256": "40781aac5464c35f8a8fbfb896a34efc06331f995514e31e27bdb01b4aa45b44"
+    },
+    {
+      "bytes": 17965,
+      "path": "results/shortgap_1328_20261116/CENTERS.json",
+      "sha256": "1277e166e4f867ddf148c26d45f0a0035b6c298de9c22d5b89a88ca0f8e018e6"
+    },
+    {
+      "bytes": 7272,
+      "path": "results/shortgap_1328_20261116/SOURCES.json",
+      "sha256": "9a2042f81891e47c6aaf0bfaaf1c94d51df4327174c23c5bc1fb8c5933807401"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    }
+  ],
+  "frozen_utc": "2026-11-16T16:44:22.451853+00:00",
+  "preplan": {
+    "dev": "10 L1249/language using disjoint1264 books; same ten packets reused across all eight options, spacing uniform among G24 testable spacings. A true s untestable under a shorter option cannot count as correctly detected. 500 development C0nd/language for option-specific maxT.",
+    "diagnostic": "50 packets/language each C0nd and GENERIC, plus paired unrestricted rows; use C0nd raw-z mean as fixed per-spacing no-double center for all options.",
+    "eye": "Only if powered: freeze first, then generate100 L1249 references/spacing/language before one raw Eye read. One primary scan; conservative p=max(EN,FI), A iff C0nd p<.01 else B. Report generic p, top3, s3, central90 count placement, S3-dd descriptive only.",
+    "fresh": "500 C0nd and500 GENERIC calibration/language,10 each L1249,W4,W8,C0nd,GENERIC/language, original1279 books; spacings uniform among selected testable set.",
+    "options": [
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        12,
+        false
+      ],
+      [
+        12,
+        true
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        true
+      ],
+      [
+        24,
+        false
+      ],
+      [
+        24,
+        true
+      ]
+    ],
+    "p": "Upper plus-one (1+#maxT>=score)/(501), ties extreme; maxT over testable spacings only. Each calibration uses the SAME Stage0 C0nd centering.",
+    "power": "L1249 unique argmax equals true s AND C0nd-corrected p<.01 >=8/10 EACH language; C0nd and GENERIC flags<=1/10 EACH language. W4/W8 descriptive.",
+    "seeds": "1328000000000+phase*1e9+language_index*1e8+law_index*1e6+index; phases0diagnostic,1devcal,2devplants,3freshcal,4freshpilot,5references,6correctness. Reader rng+17e12,key+19e12. All dev options use identical ten packets/language. No retries of failed plants.",
+    "selection": "Maximize pooled correct-unique-spacing plus C0nd corrected p<.01 count; tie: larger minimum language count, then pooled unique-correct count, then larger G, then unit weighting. No fresh draw until PROTOCOL hash exists.",
+    "statistic": "Shared reset histories counted once through later endpoint; within-packet gap opportunities. Unit contrast exactly1323. Weighted contrast E=Rw*mw/Mw, O=sumF w*c; Var=R(M-R)/(M(M-1))*sum_g m_g*w_g^2*(F-alpha)^2, alpha=mw/Mw. Unit arithmetic retained exactly. Subtract Stage0 C0nd raw-z mean; empirical maxT only.",
+    "survival_p": 0.04819277108433735,
+    "utc": "2026-11-16T16:42:03.604500+00:00"
+  },
+  "prior_knowledge": "Facts51 mod7 driver,61 spacing3 return138,62 unpowered all-gap scan exposed; no held-out message or independent discovery claim.",
+  "selection": {
+    "G": 24,
+    "option": "G24_unit",
+    "rates": {
+      "en": {
+        "correct_spacing": 4,
+        "detected": 5,
+        "generic_cal_detected": 0,
+        "identified": 4,
+        "rows": [
+          {
+            "correct_spacing": true,
+            "corrected_p": {
+              "C0nd": 0.007984031936127744
+            },
+            "detected": true,
+            "identified": true,
+            "max_z": 4.572633077948713,
+            "seed": 1330000000000,
+            "spacing": 17,
+            "top_spacing": 17,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": true,
+            "corrected_p": {
+              "C0nd": 0.007984031936127744
+            },
+            "detected": true,
+            "identified": true,
+            "max_z": 5.0079346452530045,
+            "seed": 1330000000001,
+            "spacing": 6,
+            "top_spacing": 6,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": false,
+            "max_z": 6.879231836507809,
+            "seed": 1330000000002,
+            "spacing": 4,
+            "top_spacing": 34,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.46706586826347307
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 2.6019803512929114,
+            "seed": 1330000000003,
+            "spacing": 21,
+            "top_spacing": 7,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.033932135728542916
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 3.9653399446504247,
+            "seed": 1330000000004,
+            "spacing": 25,
+            "top_spacing": 11,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": true,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": true,
+            "max_z": 6.543214756271758,
+            "seed": 1330000000005,
+            "spacing": 8,
+            "top_spacing": 8,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.1596806387225549
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 3.261822336648534,
+            "seed": 1330000000006,
+            "spacing": 31,
+            "top_spacing": 37,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.017964071856287425
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 4.193447096474421,
+            "seed": 1330000000007,
+            "spacing": 7,
+            "top_spacing": 38,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": true,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": true,
+            "max_z": 6.770965620436305,
+            "seed": 1330000000008,
+            "spacing": 22,
+            "top_spacing": 22,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.2055888223552894
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 3.0756545428243394,
+            "seed": 1330000000009,
+            "spacing": 37,
+            "top_spacing": 29,
+            "unique_top": true
+          }
+        ],
+        "total": 10
+      },
+      "fi": {
+        "correct_spacing": 3,
+        "detected": 6,
+        "generic_cal_detected": 0,
+        "identified": 3,
+        "rows": [
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": false,
+            "max_z": 5.025198726166753,
+            "seed": 1330100000000,
+            "spacing": 4,
+            "top_spacing": 34,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": true,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": true,
+            "max_z": 7.23655289156072,
+            "seed": 1330100000001,
+            "spacing": 27,
+            "top_spacing": 27,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": false,
+            "max_z": 4.800886592742606,
+            "seed": 1330100000002,
+            "spacing": 26,
+            "top_spacing": 39,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": true,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": true,
+            "max_z": 5.977496319132,
+            "seed": 1330100000003,
+            "spacing": 18,
+            "top_spacing": 18,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": false,
+            "max_z": 6.31299552397045,
+            "seed": 1330100000004,
+            "spacing": 30,
+            "top_spacing": 7,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.1277445109780439
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 3.3707645556324635,
+            "seed": 1330100000005,
+            "spacing": 41,
+            "top_spacing": 6,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": true,
+            "corrected_p": {
+              "C0nd": 0.001996007984031936
+            },
+            "detected": true,
+            "identified": true,
+            "max_z": 5.904131334324421,
+            "seed": 1330100000006,
+            "spacing": 34,
+            "top_spacing": 34,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.07385229540918163
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 3.566381946913139,
+            "seed": 1330100000007,
+            "spacing": 37,
+            "top_spacing": 11,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.12375249500998003
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 3.3788221053606673,
+            "seed": 1330100000008,
+            "spacing": 11,
+            "top_spacing": 26,
+            "unique_top": true
+          },
+          {
+            "correct_spacing": false,
+            "corrected_p": {
+              "C0nd": 0.1536926147704591
+            },
+            "detected": false,
+            "identified": false,
+            "max_z": 3.2899870092019765,
+            "seed": 1330100000009,
+            "spacing": 41,
+            "top_spacing": 34,
+            "unique_top": true
+          }
+        ],
+        "total": 10
+      }
+    },
+    "selection_rank": [
+      7,
+      3,
+      7,
+      24,
+      1
+    ],
+    "weighted": false
+  },
+  "source_pins": [
+    {
+      "bytes": 13777,
+      "path": "generated/rw1264/books/fi0.txt",
+      "sha256": "41f88118c0498d4c0c59685671e241b7fdad256748ce47b911ebce58b6636be2"
+    },
+    {
+      "bytes": 58017,
+      "path": "generated/rw1264/books/fi1.txt",
+      "sha256": "a99dd102de003a77f828ad40f4c7db6b1a8cd8e67f031a70859a31894a3c1854"
+    },
+    {
+      "bytes": 576812,
+      "path": "generated/rw1264/books/en0.txt",
+      "sha256": "b459edf82649816aaf75a427000d2310f099e1461974e793606b1776964e2e4b"
+    },
+    {
+      "bytes": 308532,
+      "path": "generated/rw1264/books/en1.txt",
+      "sha256": "99ed963c6520f1a903bc518d6f170cfdc587f0b3d3c17b0d23b563332bd2d345"
+    },
+    {
+      "bytes": 33765,
+      "path": "generated/eg1279/books/fi0.txt",
+      "sha256": "0bbc488de5eaad1ad16122da33a1a63bd5eba38e77afa04137f0d015fea424a9"
+    },
+    {
+      "bytes": 36712,
+      "path": "generated/eg1279/books/fi1.txt",
+      "sha256": "a86d96f59ad6b7c20d893e31162eef4a5fc5a7caa6789d292dce9ce2ac2fc4d2"
+    },
+    {
+      "bytes": 310816,
+      "path": "generated/eg1279/books/en0.txt",
+      "sha256": "3e2463487d3b046df1c08d0d2b018b69c0dc0e8e414919ffba260582e4e98ddd"
+    },
+    {
+      "bytes": 169218,
+      "path": "generated/eg1279/books/en1.txt",
+      "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+    }
+  ],
+  "weighted": false
+}

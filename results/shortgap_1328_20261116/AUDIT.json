@@ -1,0 +1,34 @@
+{
+  "all_conditioning_center_values_replayed": true,
+  "all_dev_and_pilot_ranks_replayed": true,
+  "counter_packets_replayed": 3320,
+  "deterministic_seed_replays": 44,
+  "finite_weighted_and_unit_variance_oracle": true,
+  "frozen_code_and_sources_unchanged": true,
+  "implementation_errors": [
+    {
+      "cause": "A pre-run edit matched the legacy variance line instead of the new weighted line; NameError before diagnostic packets. Corrected before Stage0 rerun, dev or freeze.",
+      "preserved_log": {
+        "bytes": 1027,
+        "path": "generated/sg1328/stage0_implementation_error.log",
+        "sha256": "e8f390ecea2c1932f3b1fd3d4ab6fc97bcc370e5b74627fb763a54ea6ac16215"
+      }
+    },
+    {
+      "cause": "numpy boolean produced an int64 summary count that JSON rejected; cast unique-top flag to native bool, then serialize the identical saved dev packets and scores. No new draws, threshold or rank change; corrected before freeze or fresh generation.",
+      "preserved_log": {
+        "bytes": 6899,
+        "path": "generated/sg1328/dev_serialization_error.log",
+        "sha256": "6fc850ed2e7271ece32d77b7b982258e5d6832ada78f3f1faea65b6924318d49"
+      }
+    }
+  ],
+  "independent_physical_characters": 45188,
+  "independent_signature_physical_glyph_packets": 44,
+  "no_fitted_key_or_unknown_decode": true,
+  "no_new_raw_eye_read": true,
+  "one_numerical_worker": true,
+  "owner_gate_credit": 0,
+  "peak_timed_children": 1,
+  "status": "PASS"
+}
