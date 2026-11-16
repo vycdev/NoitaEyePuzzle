@@ -1,0 +1,30 @@
+{
+  "AST_comparisons_changed": 1,
+  "audit_wrapper": {
+    "bytes": 2159,
+    "path": "scripts/lp1331_audit.py",
+    "sha256": "1fe3cfddc760c398f4adb30c10748259b5409f873ff84a2827071722023b526b"
+  },
+  "differing_top_level_fields": [
+    "U"
+  ],
+  "full_packet_JSON_normalized_equal": true,
+  "generated_row_type": "tuple",
+  "initial_failure": "audit() assert regenerated==packet at lp1331_run.py:264; Python tuple rows differ from JSON list rows.",
+  "no_new_pilot_or_calibration_packets": true,
+  "no_rule_packet_interval_grade_or_gate_change": true,
+  "original_frozen_code_untouched": {
+    "bytes": 20533,
+    "path": "scripts/lp1331_run.py",
+    "sha256": "c8afba978e5313d7624d484c5fd3a6798bb9bc4e27c314d52e770b60c9655cea"
+  },
+  "patch": "Only audit seed-replay comparison normalizes generated packet through JSON, as1329 auditor already did.",
+  "raw_eye_reads": 0,
+  "stored_row_type": "list",
+  "utc": "2026-11-16T17:48:20.341141+00:00",
+  "witness": {
+    "bytes": 44767,
+    "path": "generated/lp1331/packets/cal_en_L1249_0.json",
+    "sha256": "f9c0770f683c629bf17e6988d59fc2791d3f9ed1a051dabdc3e9aa6654c7aa55"
+  }
+}
