@@ -1,0 +1,70 @@
+{
+  "domain": "F_x(p)=(T_x(p)+1)%n; G_child=G_parent o F_x; identical prefixes merged; terminal moves omitted; T0identity; no-double edges; same frozen1330 family",
+  "input_allowlist": [
+    "results/assignround_1325_20261116/PLANTS_pilot.json",
+    "generated/as1325/inputs/pilot_{W8,free}_{en,fi}.json",
+    "generated/as1325/answers/pilot_{W8,free}_{en,fi}.json",
+    "scripts/em1330_model.py",
+    "scripts/em1330_run.py",
+    "results/exactmoves_1330_20261116/",
+    "notes/EXACTMOVES_20261116.md",
+    "notes/ASSIGNROUND_20261116.md"
+  ],
+  "ladder": {
+    "cap_seconds": 300,
+    "engines": [
+      "traj",
+      "frozen1330 SAT"
+    ],
+    "hidden": "letter IDs1..k; fixed true complete rows for all other letters; names and whole text supplied",
+    "k": [
+      1,
+      3,
+      8,
+      14,
+      26
+    ],
+    "root": "fixpoint before branching; supplied entries included; separate search-time permanent lower bound for SAT",
+    "stop": "no solution at k>=8 and no clear ladder advantage; clear advantage means larger solved rung, or >2x combined speed at a common fully solved rung"
+  },
+  "owned": [
+    "scripts/tp1335_*",
+    "generated/tp1335/",
+    "results/trajprop_1335_20261116/",
+    "notes/TRAJPROP_20261116.md",
+    "notes/pending/step1335_IDEAS_ROWS.md"
+  ],
+  "owner_gate_credit": 0,
+  "solver": "TRAJPROP C++17 v1; exact forward/inverse permutation domains; composition arc consistency; matching/SCC all-different; exact support upper bound; MRV key branching; geometric node restarts; no LM",
+  "solver_pins": [
+    {
+      "bytes": 9988,
+      "path": "scripts/tp1335_solver.cpp",
+      "sha256": "7e47048e215e70ca1372ec2300af8792b3e7f7b58ad2949a9baa4eff8b77fcce"
+    },
+    {
+      "bytes": 14684,
+      "path": "scripts/tp1335_run.py",
+      "sha256": "38d97f3eb9fc731d86ab87ddc533755a82410697a072bcd6827e7954c160880a"
+    },
+    {
+      "bytes": 9132,
+      "path": "scripts/em1330_model.py",
+      "sha256": "e56a1b0fc0554a178ac16d023cde4323e0c3633b7d4c565f5778ecca5439f1ab"
+    }
+  ],
+  "stage1": "four names-supplied plants1200s each; require3/4 exact replay plus600s uniqueness checks",
+  "stage2": "only after stage1 pass; four plants unknown naming plusW8/free shuffled-text nulls; fresh2EN2FI only after pass",
+  "stage3": "only after fresh3/4 and50min remaining;75% known letters; no language model",
+  "start": {
+    "free_start_bytes": 124108800000,
+    "hard_awake_seconds": 10800,
+    "python": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/as1325/python/bin/python3",
+    "start_monotonic": 375591.82768995804,
+    "start_utc": "2026-11-16T18:11:16Z",
+    "workers": 2
+  },
+  "synthetic_only": true,
+  "utc": "2026-11-16T18:16:20.957419+00:00",
+  "workers": 2
+}

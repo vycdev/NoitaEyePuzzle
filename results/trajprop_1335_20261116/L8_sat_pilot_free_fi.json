@@ -1,0 +1,69 @@
+{
+  "certificate": {
+    "characters": 1027,
+    "exact_decrypt": true,
+    "exact_encrypt": true,
+    "legal": true,
+    "messages": 9
+  },
+  "child_returncode": 0,
+  "elapsed_seconds": 28.233056833036244,
+  "engine": "sat",
+  "k": 8,
+  "launch_to_reap_seconds": 30.3923631249927,
+  "law": "free",
+  "model": {
+    "clauses_emitted": 6739042,
+    "fixed_includes_identity_row": 29,
+    "fixed_move_entries_lower_bound": 667,
+    "fixed_observed_edges": 18610,
+    "live_solver_clauses": 6243117,
+    "max_decision_depth": 1620,
+    "move_entries_total": 783,
+    "nonidentity_transitions": 786,
+    "prefix_states": 910,
+    "sat": {
+      "conflicts": 0,
+      "decisions": 1620,
+      "propagations": 178061,
+      "restarts": 0
+    },
+    "variables": 178061
+  },
+  "nodes": 1620,
+  "outer_timeout": false,
+  "peak_rss_bytes": 928120832,
+  "planning": {
+    "allowed": true,
+    "allowed_peak_GiB": 12,
+    "clauses_upper_estimate": 6882744,
+    "estimated_peak_GiB": 2.551217555999756,
+    "estimated_peak_bytes": 2739348992,
+    "method": "320 bytes/clause including learned-clause reserve +512MiB; streaming CNF, no Python formula copy",
+    "names_known": true,
+    "nonidentity_prefix_edges": 786
+  },
+  "root_consistent": true,
+  "root_fixed": 667,
+  "root_model": {
+    "clauses_emitted": 6739042,
+    "fixed_includes_identity_row": 29,
+    "fixed_move_entries_lower_bound": 667,
+    "fixed_observed_edges": 18610,
+    "live_solver_clauses": 6243117,
+    "max_decision_depth": 0,
+    "move_entries_total": 783,
+    "nonidentity_transitions": 786,
+    "prefix_states": 910,
+    "sat": {
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 168309,
+      "restarts": 0
+    },
+    "variables": 178061
+  },
+  "root_seconds": 28.182899500010535,
+  "status": "SAT",
+  "tag": "L8_sat_pilot_free_fi"
+}

@@ -1,0 +1,72 @@
+{
+  "cap_seconds": 1200,
+  "choice": "Optional frozen arm testing whether root-domain deductions assist SAT clause learning; same family and four development inputs.",
+  "controller": {
+    "bytes": 22714,
+    "path": "scripts/tp1335_run.py",
+    "sha256": "65110d12baa0bccb4483f6579828e21ff10802b2f2528783b62a2be67f5c6cf6"
+  },
+  "native": {
+    "bytes": 10271,
+    "path": "scripts/tp1335_solver.cpp",
+    "sha256": "2666d0245eee7916f0cbcfa46a7780c244e4541f49dce3c860292b32da2a4a41"
+  },
+  "root_pins": [
+    {
+      "bytes": 8049,
+      "path": "generated/tp1335/outputs/V2_L26_traj_pilot_W8_en.json",
+      "sha256": "8d827f09f13e6df4564008063803b0d1d8f40ac7cecc3072c7b4d09dd5a9207c"
+    },
+    {
+      "bytes": 8081,
+      "path": "generated/tp1335/outputs/V2_L26_traj_pilot_W8_fi.json",
+      "sha256": "06027350064e57b40421c0e2b4018611d8b92ab3be2e9ba345ce13dc12b2c4f3"
+    },
+    {
+      "bytes": 8081,
+      "path": "generated/tp1335/outputs/V2_L26_traj_pilot_free_en.json",
+      "sha256": "33c1cdc9ccb5d12d40113201ea1c6f4af557f30c7508ff67ac930a1d0de95849"
+    },
+    {
+      "bytes": 8032,
+      "path": "generated/tp1335/outputs/V2_L26_traj_pilot_free_fi.json",
+      "sha256": "b71223ac7a104ac14fbcbdbdb48628375b4afa89ba6b6fd68542785debcd0ecd"
+    }
+  ],
+  "root_true_key_checks": [
+    {
+      "entries_checked": 812,
+      "tag": "pilot_W8_en",
+      "true_key_retained": true
+    },
+    {
+      "entries_checked": 812,
+      "tag": "pilot_W8_fi",
+      "true_key_retained": true
+    },
+    {
+      "entries_checked": 812,
+      "tag": "pilot_free_en",
+      "true_key_retained": true
+    },
+    {
+      "entries_checked": 812,
+      "tag": "pilot_free_fi",
+      "true_key_retained": true
+    }
+  ],
+  "sat": {
+    "bytes": 9132,
+    "path": "scripts/em1330_model.py",
+    "sha256": "e56a1b0fc0554a178ac16d023cde4323e0c3633b7d4c565f5778ecca5439f1ab"
+  },
+  "solver": {
+    "bytes": 6676,
+    "path": "scripts/tp1335_hybrid.py",
+    "sha256": "2a8e75a015e1c441bc98bdb03c5a616f88450953e2c91afb4fe122b40f0638fd"
+  },
+  "uniqueness_seconds": 600,
+  "units": "All excluded forward move edges and singleton positives from the names-supplied, k26 trajectory root; no guesses/probing or answer moves",
+  "utc": "2026-11-16T19:45:30.480390+00:00",
+  "workers": 2
+}

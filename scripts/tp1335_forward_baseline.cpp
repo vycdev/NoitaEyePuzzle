@@ -1,0 +1,151 @@
+// TRAJPROP: exact synthetic card-puzzle trajectory domains. No language model.
+#include <algorithm>
+#include <chrono>
+#include <cstdint>
+#include <cstdio>
+#include <fstream>
+#include <functional>
+#include <iostream>
+#include <numeric>
+#include <random>
+#include <string>
+#include <vector>
+#include <sys/resource.h>
+#include <unistd.h>
+using namespace std;
+using Mask=uint32_t;
+static int pc(Mask m){return __builtin_popcount(m);}
+static int bit(Mask m){return __builtin_ctz(m);}
+struct Link{int b,f,c;};
+struct Change{int v;Mask old;};
+struct Stop{};
+struct Solver{
+ int n,a,support,states,enumlim; double cap; unsigned seed; bool restarts;
+ Mask full; vector<Mask>d; vector<Link> links;vector<vector<int>> adj;
+ vector<int> queue; size_t head=0; vector<char> dirty; vector<Change> trail;
+ vector<int> freq; vector<double> activity; vector<vector<int>> solutions;
+ vector<int> blocked; vector<int> nodepath;
+ uint64_t nodes=0,fails=0,propops=0,restart_count=0,node_limit=0;
+ int rootfixed=0,bestfixed=0,maxdepth=0; bool rootok=false,rootdone=false,exhaustive=false;
+ string status="CAPPED",out; mt19937 rng; chrono::steady_clock::time_point start;
+ double lastwrite=0,rootseconds=0; size_t peaktrail=0;
+ double elapsed(){return chrono::duration<double>(chrono::steady_clock::now()-start).count();}
+ int ix(int p,int r,bool inv=false){return p*2*n+(inv?n:0)+r;}
+ void schedule(int id){if(!dirty[id]){dirty[id]=1;queue.push_back(id);}}
+ void changed(int p){schedule(p);for(int l:adj[p])schedule(int(adj.size())+l);}
+ void clearq(){for(size_t i=head;i<queue.size();++i)dirty[queue[i]]=0;queue.clear();head=0;}
+ bool reduce(int v,Mask m){
+  Mask old=d[v];m&=old;if(m==old)return true;
+  trail.push_back({v,old});d[v]=m;peaktrail=max(peaktrail,trail.size());
+  int p=v/(2*n),t=v%(2*n),r=t%n;bool inv=t>=n;
+  changed(p);
+  Mask gone=old&~m;
+  while(gone){int c=bit(gone);gone&=gone-1;int w=ix(p,c,!inv);Mask z=d[w];
+   if(z&(Mask(1)<<r)){trail.push_back({w,z});d[w]=z&~(Mask(1)<<r);if(!d[w])return false;}}
+  return m!=0;
+ }
+ bool assign(int p,int r,int y){return reduce(ix(p,r),Mask(1)<<y);}
+ void undo(size_t t){clearq();while(trail.size()>t){auto c=trail.back();trail.pop_back();d[c.v]=c.old;}}
+ bool perm(int p){
+  // Singleton and inverse-singleton filtering before exact matching/SCC pruning.
+  for(int inv=0;inv<2;++inv)for(int r=0;r<n;++r){Mask m=d[ix(p,r,inv)];if(!m)return false;
+   if(pc(m)==1){int c=bit(m);for(int s=0;s<n;++s)if(s!=r&&!reduce(ix(p,s,inv),full&~(Mask(1)<<c)))return false;}}
+  if(p<a&&p>0&&support<n){int forced=0;for(int r=0;r<n;++r)forced+=!(d[ix(p,r)]&(Mask(1)<<((r+1)%n)));
+   if(forced>support)return false;
+   if(forced==support)for(int r=0;r<n;++r){Mask z=Mask(1)<<((r+1)%n);if(d[ix(p,r)]&z)if(!reduce(ix(p,r),z))return false;}}
+  vector<int> match(n,-1),rowmatch(n,-1);
+  function<bool(int,Mask&)> aug=[&](int r,Mask& seen){Mask m=d[ix(p,r)]&~seen;while(m){int c=bit(m);m&=m-1;seen|=Mask(1)<<c;
+    if(match[c]<0||aug(match[c],seen)){match[c]=r;rowmatch[r]=c;return true;}}return false;};
+  vector<int>order(n);iota(order.begin(),order.end(),0);stable_sort(order.begin(),order.end(),[&](int x,int y){return pc(d[ix(p,x)])<pc(d[ix(p,y)]);});
+  for(int r:order){Mask seen=0;if(!aug(r,seen))return false;}
+  vector<vector<int>>graph(2*n);for(int r=0;r<n;++r){Mask m=d[ix(p,r)];while(m){int c=bit(m);m&=m-1;if(rowmatch[r]==c)graph[n+c].push_back(r);else graph[r].push_back(n+c);}}
+  vector<int>idx(2*n,-1),low(2*n),stack,comp(2*n,-1);vector<char>on(2*n,0);int clock=0,cc=0;
+  function<void(int)> visit=[&](int v){idx[v]=low[v]=clock++;stack.push_back(v);on[v]=1;for(int w:graph[v]){if(idx[w]<0){visit(w);low[v]=min(low[v],low[w]);}else if(on[w])low[v]=min(low[v],idx[w]);}
+   if(low[v]==idx[v]){while(true){int w=stack.back();stack.pop_back();on[w]=0;comp[w]=cc;if(w==v)break;}++cc;}};
+  for(int v=0;v<2*n;++v)if(idx[v]<0)visit(v);
+  for(int r=0;r<n;++r){Mask m=d[ix(p,r)],keep=0;while(m){int c=bit(m);m&=m-1;if(rowmatch[r]==c||comp[r]==comp[n+c])keep|=Mask(1)<<c;}if(!reduce(ix(p,r),keep))return false;}
+  return true;
+ }
+ bool composition(int b,bool bi,int f,bool fi,int c,bool ci){
+  // C=B o F. Arc consistency also uses the inverse fact that every B row is used.
+  for(int p=0;p<n;++p){Mask options=d[ix(f,p,fi)],keep=0,u=0,cm=d[ix(c,p,ci)];
+   while(options){int s=bit(options);options&=options-1;Mask bm=d[ix(b,s,bi)];if(bm&cm){keep|=Mask(1)<<s;u|=bm;}}
+   if(!reduce(ix(f,p,fi),keep)||!reduce(ix(c,p,ci),u))return false;}
+  for(int s=0;s<n;++s){Mask options=d[ix(f,s,!fi)],u=0;while(options){int p=bit(options);options&=options-1;u|=d[ix(c,p,ci)];if(u==full)break;}
+   if(!reduce(ix(b,s,bi),u))return false;}
+  return true;
+ }
+ bool propagate(){
+  while(head<queue.size()){
+   int id=queue[head++];dirty[id]=0;++propops;
+   if((propops&255)==0&&elapsed()>=cap)throw Stop();
+   bool ok;if(id<int(adj.size()))ok=perm(id);else{auto l=links[id-adj.size()];ok=composition(l.b,0,l.f,0,l.c,0)&&composition(l.f,1,l.b,1,l.c,1);}
+   if(!ok){clearq();return false;}
+  }clearq();
+  if(!blocked.empty()){
+   int missing=0,last=-1;bool differs=false;
+   for(int j=0;j<a+1&&!differs;++j)for(int r=0;r<n;++r){int y=blocked[j*n+r];Mask m=d[ix(j,r)];if(!(m&(Mask(1)<<y))){differs=true;break;}if(pc(m)>1){++missing;last=j*n+r;}}
+   if(!differs&&missing==0)return false;
+   if(!differs&&missing==1){int j=last/n,r=last%n;if(!reduce(ix(j,r),full&~(Mask(1)<<blocked[last])))return false;return propagate();}
+  }
+  return true;
+ }
+ int fixed(){int z=0;for(int j=0;j<a;++j)for(int r=0;r<n;++r)z+=pc(d[ix(j,r)])==1;return z;}
+ vector<int> key(){vector<int>k;for(int j=0;j<a+1;++j)for(int r=0;r<n;++r)k.push_back(bit(d[ix(j,r)]));return k;}
+ void output(){
+  string temp=out+".tmp";ofstream o(temp);struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
+  o<<"{\"status\":\""<<status<<"\",\"elapsed_seconds\":"<<elapsed()<<",\"root_seconds\":"<<rootseconds<<",\"root_complete\":"<<(rootdone?"true":"false")<<",\"root_consistent\":"<<(rootok?"true":"false")<<",\"root_fixed\":"<<rootfixed<<",\"best_search_fixed\":"<<bestfixed<<",\"nodes\":"<<nodes<<",\"failures\":"<<fails<<",\"propagator_operations\":"<<propops<<",\"restarts\":"<<restart_count<<",\"maximum_depth\":"<<maxdepth<<",\"peak_trail_entries\":"<<peaktrail<<",\"peak_rss_bytes\":"<<ru.ru_maxrss<<",\"solutions\":[";
+  for(size_t k=0;k<solutions.size();++k){if(k)o<<',';o<<'[';for(size_t i=0;i<solutions[k].size();++i){if(i)o<<',';o<<solutions[k][i];}o<<']';}o<<"],\"root_domains\":[";
+  // Captured separately at the root; search guesses are never called permanent fixes.
+  for(size_t i=0;i<rootdomains.size();++i){if(i)o<<',';o<<rootdomains[i];}o<<"]}\n";o.close();rename(temp.c_str(),out.c_str());lastwrite=elapsed();
+ }
+ vector<Mask>rootdomains;
+ int dfs(int depth,uint64_t limit){
+  if(elapsed()>=cap)throw Stop();if(nodes>=limit)return 2;
+  if(elapsed()-lastwrite>5)output();
+  ++nodes;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+  int bp=-1,br=-1,sz=100;double score=-1;vector<pair<int,int>>ties;
+  for(int p=1;p<a+1;++p)for(int r=0;r<n;++r){int cnt=pc(d[ix(p,r)]);if(cnt<2)continue;
+   double v=(p<a?freq[p]+activity[p]:1.0);if(cnt<sz||(cnt==sz&&v>score)){sz=cnt;score=v;ties={{p,r}};}else if(cnt==sz&&v==score)ties.push_back({p,r});}
+  if(ties.empty()){
+   solutions.push_back(key());if(int(solutions.size())>=enumlim)return 1;return 0;
+  }
+  auto chosen=ties[restart_count?rng()%ties.size():0];bp=chosen.first;br=chosen.second;
+  Mask opts=d[ix(bp,br)];int y=bit(opts);if(bp<a&&support<n&&(opts&(Mask(1)<<((br+1)%n))))y=(br+1)%n;
+  else if(restart_count){int v=rng()%pc(opts);while(v--)opts&=opts-1;y=bit(opts);}
+  size_t mark=trail.size();
+  for(int arm=0;arm<2;++arm){bool ok=arm==0?reduce(ix(bp,br),Mask(1)<<y):reduce(ix(bp,br),full&~(Mask(1)<<y));
+   int result=0;if(ok&&propagate())result=dfs(depth+1,limit);else{++fails;if(bp<a)activity[bp]+=1.0;}
+   undo(mark);if(result)return result;
+  }return 0;
+ }
+ void run(){
+  try{
+   rootok=propagate();rootdone=true;rootseconds=elapsed();rootfixed=fixed();bestfixed=rootfixed;
+   for(int p=0;p<a+1;++p)for(int r=0;r<n;++r)rootdomains.push_back(d[ix(p,r)]);
+   output();if(!rootok){status="UNSAT";exhaustive=true;output();return;}
+   trail.clear();uint64_t allowance=512;
+   while(true){size_t mark=trail.size();uint64_t lim=restarts?nodes+allowance:UINT64_MAX;int result=dfs(0,lim);undo(mark);
+    if(result==1){status="SAT";break;}if(result==0){status=solutions.empty()?"UNSAT":"ALL";exhaustive=true;break;}
+    ++restart_count;allowance=min<uint64_t>(allowance*2,1ull<<40);
+   }
+  }catch(Stop&){status="CAPPED";}output();
+ }
+ void read(string path){
+  ifstream in(path);in>>n>>a>>support>>cap>>enumlim>>seed>>restarts;full=(Mask(1)<<n)-1;rng.seed(seed);
+  vector<int>q(n),T(a*n);for(auto&v:q)in>>v;for(auto&v:T)in>>v;
+  int edges,obs;in>>states>>edges>>obs;int np=a+states;d.assign(np*2*n,full);adj.resize(np);freq.assign(a,0);activity.assign(a,0);
+  for(int i=0;i<edges;++i){int b,c,x;in>>b>>c>>x;links.push_back({a+b,x,a+c});adj[a+b].push_back(i);adj[x].push_back(i);adj[a+c].push_back(i);++freq[x];}
+  dirty.assign(np+edges,0);
+  for(int p=0;p<np;++p)schedule(p);for(int l=0;l<edges;++l)schedule(np+l);
+  bool ok=true;for(int r=0;r<n;++r)if(q[r]>=0)ok=assign(a,r,q[r])&&ok;
+  for(int x=0;x<a;++x)for(int r=0;r<n;++r){if(T[x*n+r]>=0)ok=assign(x,r,(T[x*n+r]+1)%n)&&ok;
+   if(x==0)ok=assign(x,r,(r+1)%n)&&ok;
+   if(r==n)abort();}
+  for(int x=1;x<a;++x)for(int j=0;j<a;++j)ok=reduce(ix(x,n*j/a),full&~(Mask(1)<<(n*x/a)))&&ok;
+  for(int i=0;i<obs;++i){int g,p,y;in>>g>>p>>y;ok=assign(a+g,p,y)&&ok;}
+  int blocksize=0;in>>blocksize;blocked.resize(blocksize);for(auto&v:blocked)in>>v;
+  if(!in)throw runtime_error("bad input");if(!ok){status="UNSAT";rootdone=true;rootok=false;rootfixed=fixed();rootseconds=elapsed();output();exit(0);}
+ }
+};
+int main(int argc,char**argv){if(argc!=3)return 2;nice(10);Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}

@@ -1,0 +1,292 @@
+{
+  "pass_all": true,
+  "roundtrips": [
+    {
+      "answer_pin": {
+        "bytes": 20379,
+        "path": "generated/as1325/answers/pilot_W8_en.json",
+        "sha256": "35c67fbb327879b52b4ef92b45c2d87831359b925def2da38965c98476e5fc2d"
+      },
+      "certificate": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "input_pin": {
+        "bytes": 20308,
+        "path": "generated/as1325/inputs/pilot_W8_en.json",
+        "sha256": "b094693f1bc70d214b8063ef2a30e990502b29555508d5fd282c13dd3ed07593"
+      },
+      "tag": "pilot_W8_en"
+    },
+    {
+      "answer_pin": {
+        "bytes": 20417,
+        "path": "generated/as1325/answers/pilot_W8_fi.json",
+        "sha256": "6c20df5b6edc66f236f02ab84d7d31cec57aea8388c5fc23bfae42ce27d8d7c6"
+      },
+      "certificate": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "input_pin": {
+        "bytes": 20385,
+        "path": "generated/as1325/inputs/pilot_W8_fi.json",
+        "sha256": "f18075bcf5252b324d795ba5b8f1baaf041874ab67d127d5acb01f7845bbf7fa"
+      },
+      "tag": "pilot_W8_fi"
+    },
+    {
+      "answer_pin": {
+        "bytes": 20340,
+        "path": "generated/as1325/answers/pilot_free_en.json",
+        "sha256": "9f0257323777922e69a9a337297e5095991a4c65b35b9d5cd631434be688b7f3"
+      },
+      "certificate": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "input_pin": {
+        "bytes": 20271,
+        "path": "generated/as1325/inputs/pilot_free_en.json",
+        "sha256": "480d1058088f444948ec74c245d1d5b77a3d254073636f6f34c48c35471368f8"
+      },
+      "tag": "pilot_free_en"
+    },
+    {
+      "answer_pin": {
+        "bytes": 20380,
+        "path": "generated/as1325/answers/pilot_free_fi.json",
+        "sha256": "ecec57ec5b37fce6f55910c773635bd454f2fce8d103ee978b5f50d3c9012ead"
+      },
+      "certificate": {
+        "characters": 1027,
+        "exact_decrypt": true,
+        "exact_encrypt": true,
+        "legal": true,
+        "messages": 9
+      },
+      "input_pin": {
+        "bytes": 20332,
+        "path": "generated/as1325/inputs/pilot_free_fi.json",
+        "sha256": "10d3f5a28d108a0b000a2b4170405ae93afe41997f51444cab95a4555569540f"
+      },
+      "tag": "pilot_free_fi"
+    }
+  ],
+  "tiny": {
+    "pass_all": true,
+    "tests": [
+      {
+        "brute_candidates": 2304,
+        "exact_set_agreement": true,
+        "root_fixed": 15,
+        "solutions": 1,
+        "tag": "TINY_free_True",
+        "trajectory_nodes": 1
+      },
+      {
+        "brute_candidates": 276480,
+        "exact_set_agreement": true,
+        "root_fixed": 15,
+        "solutions": 1,
+        "tag": "TINY_free_False",
+        "trajectory_nodes": 1
+      },
+      {
+        "brute_candidates": 152,
+        "exact_set_agreement": true,
+        "root_fixed": 15,
+        "solutions": 1,
+        "tag": "TINY_W3_True",
+        "trajectory_nodes": 1
+      },
+      {
+        "brute_candidates": 18240,
+        "exact_set_agreement": true,
+        "root_fixed": 15,
+        "solutions": 1,
+        "tag": "TINY_W3_False",
+        "trajectory_nodes": 1
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "best_search_fixed": 783,
+      "certificates": [
+        {
+          "characters": 1027,
+          "exact_decrypt": true,
+          "exact_encrypt": true,
+          "legal": true,
+          "messages": 9
+        }
+      ],
+      "child_returncode": 0,
+      "elapsed_seconds": 0.102593,
+      "engine": "traj",
+      "failures": 0,
+      "k": null,
+      "launch_to_reap_seconds": 0.43026320805074647,
+      "law": "W8",
+      "maximum_depth": 0,
+      "nodes": 1,
+      "outer_timeout": false,
+      "peak_rss_bytes": 17350656,
+      "peak_trail_entries": 813644,
+      "planning": {
+        "allowed": true,
+        "estimated_peak_GiB": 0.14524546265602112,
+        "estimated_peak_bytes": 155956128,
+        "links": 909,
+        "method": "128MiB baseline +100x domain storage for reversible trail/queues/search",
+        "prefix_states": 910
+      },
+      "propagator_operations": 3664,
+      "restarts": 0,
+      "root_complete": true,
+      "root_consistent": true,
+      "root_domains_sha256": "a1d40f435640da719544905d3903a5cbcafe53343f05dff984819ab4164a7a8b",
+      "root_fixed": 783,
+      "root_seconds": 0.101235,
+      "solution_count": 1,
+      "status": "SAT",
+      "tag": "WITNESS_pilot_W8_en"
+    },
+    {
+      "best_search_fixed": 783,
+      "certificates": [
+        {
+          "characters": 1027,
+          "exact_decrypt": true,
+          "exact_encrypt": true,
+          "legal": true,
+          "messages": 9
+        }
+      ],
+      "child_returncode": 0,
+      "elapsed_seconds": 0.116632,
+      "engine": "traj",
+      "failures": 0,
+      "k": null,
+      "launch_to_reap_seconds": 0.4137579169473611,
+      "law": "W8",
+      "maximum_depth": 0,
+      "nodes": 1,
+      "outer_timeout": false,
+      "peak_rss_bytes": 17383424,
+      "peak_trail_entries": 813644,
+      "planning": {
+        "allowed": true,
+        "estimated_peak_GiB": 0.14524546265602112,
+        "estimated_peak_bytes": 155956128,
+        "links": 909,
+        "method": "128MiB baseline +100x domain storage for reversible trail/queues/search",
+        "prefix_states": 910
+      },
+      "propagator_operations": 3664,
+      "restarts": 0,
+      "root_complete": true,
+      "root_consistent": true,
+      "root_domains_sha256": "786decdc5218139a344a2eb9f91695b9a0ce2355c115ba3888d2aa9cff78c0a3",
+      "root_fixed": 783,
+      "root_seconds": 0.114405,
+      "solution_count": 1,
+      "status": "SAT",
+      "tag": "WITNESS_pilot_W8_fi"
+    },
+    {
+      "best_search_fixed": 783,
+      "certificates": [
+        {
+          "characters": 1027,
+          "exact_decrypt": true,
+          "exact_encrypt": true,
+          "legal": true,
+          "messages": 9
+        }
+      ],
+      "child_returncode": 0,
+      "elapsed_seconds": 0.0720144,
+      "engine": "traj",
+      "failures": 0,
+      "k": null,
+      "launch_to_reap_seconds": 0.41994212503777817,
+      "law": "free",
+      "maximum_depth": 0,
+      "nodes": 1,
+      "outer_timeout": false,
+      "peak_rss_bytes": 17367040,
+      "peak_trail_entries": 813644,
+      "planning": {
+        "allowed": true,
+        "estimated_peak_GiB": 0.14524546265602112,
+        "estimated_peak_bytes": 155956128,
+        "links": 909,
+        "method": "128MiB baseline +100x domain storage for reversible trail/queues/search",
+        "prefix_states": 910
+      },
+      "propagator_operations": 3664,
+      "restarts": 0,
+      "root_complete": true,
+      "root_consistent": true,
+      "root_domains_sha256": "53daaa88ec24825b16e570cea7b679848108d2627c81383e339cf189c7405310",
+      "root_fixed": 783,
+      "root_seconds": 0.0705822,
+      "solution_count": 1,
+      "status": "SAT",
+      "tag": "WITNESS_pilot_free_en"
+    },
+    {
+      "best_search_fixed": 783,
+      "certificates": [
+        {
+          "characters": 1027,
+          "exact_decrypt": true,
+          "exact_encrypt": true,
+          "legal": true,
+          "messages": 9
+        }
+      ],
+      "child_returncode": 0,
+      "elapsed_seconds": 0.0699776,
+      "engine": "traj",
+      "failures": 0,
+      "k": null,
+      "launch_to_reap_seconds": 0.40679900004761294,
+      "law": "free",
+      "maximum_depth": 0,
+      "nodes": 1,
+      "outer_timeout": false,
+      "peak_rss_bytes": 17367040,
+      "peak_trail_entries": 813644,
+      "planning": {
+        "allowed": true,
+        "estimated_peak_GiB": 0.14524546265602112,
+        "estimated_peak_bytes": 155956128,
+        "links": 909,
+        "method": "128MiB baseline +100x domain storage for reversible trail/queues/search",
+        "prefix_states": 910
+      },
+      "propagator_operations": 3664,
+      "restarts": 0,
+      "root_complete": true,
+      "root_consistent": true,
+      "root_domains_sha256": "393f1c2473f01493711d2776cb2e12d156468ad4d0fdbc457f00b2f3d42f1558",
+      "root_fixed": 783,
+      "root_seconds": 0.068667,
+      "solution_count": 1,
+      "status": "SAT",
+      "tag": "WITNESS_pilot_free_fi"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "budget": "Same300s ladder and1200s names-supplied;2workers; parent kill margin increased to1.5s before nominal cap",
+  "change": "MRV now considers forward and inverse key/state domains; unchanged constraints and propagation. Partial-key blocking skips explicitly unread entries. Forward-key-only v1 baseline preserved.",
+  "controller": {
+    "bytes": 22714,
+    "path": "scripts/tp1335_run.py",
+    "sha256": "65110d12baa0bccb4483f6579828e21ff10802b2f2528783b62a2be67f5c6cf6"
+  },
+  "controls": "Reuse frozenSAT controls with identical fixed rows; no SAT model changes",
+  "source": {
+    "bytes": 10271,
+    "path": "scripts/tp1335_solver.cpp",
+    "sha256": "2666d0245eee7916f0cbcfa46a7780c244e4541f49dce3c860292b32da2a4a41"
+  },
+  "uniqueness": "Trace every emission backward through the selected key; block only F/Q entries on those paths, leaving all other entries unconstrained. Alternative keys are independently replayed.",
+  "utc": "2026-11-16T18:54:23.108032+00:00"
+}

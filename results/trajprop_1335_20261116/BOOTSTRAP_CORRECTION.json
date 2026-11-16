@@ -1,0 +1,30 @@
+{
+  "corrected_controller": {
+    "bytes": 14773,
+    "path": "scripts/tp1335_run.py",
+    "sha256": "d22d34bb14965f2526f66a076c720a533a24038b53571289489a2ccd53f02701"
+  },
+  "error": "Optional os.nice(10) denied by Mac sandbox before SAT model construction; handled as optional, matching1330. No cipher constraint changed.",
+  "original_receipt": {
+    "child_returncode": 1,
+    "engine": "sat",
+    "k": 1,
+    "launch_to_reap_seconds": 1.207819124974776,
+    "law": "W8",
+    "outer_timeout": false,
+    "planning": {
+      "allowed": true,
+      "allowed_peak_GiB": 12,
+      "clauses_upper_estimate": 7387344,
+      "estimated_peak_GiB": 2.7016000747680664,
+      "estimated_peak_bytes": 2900820992,
+      "method": "320 bytes/clause including learned-clause reserve +512MiB; streaming CNF, no Python formula copy",
+      "names_known": true,
+      "nonidentity_prefix_edges": 846
+    },
+    "status": "NO_OUTPUT",
+    "tag": "L1_sat_pilot_W8_en"
+  },
+  "reaped": true,
+  "utc": "2026-11-16T18:16:47.891639+00:00"
+}

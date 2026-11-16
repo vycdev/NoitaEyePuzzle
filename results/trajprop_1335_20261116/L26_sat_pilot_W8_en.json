@@ -1,0 +1,62 @@
+{
+  "child_returncode": 0,
+  "elapsed_seconds": 295.0369589169859,
+  "engine": "sat",
+  "k": 26,
+  "launch_to_reap_seconds": 296.5683830829803,
+  "law": "W8",
+  "model": {
+    "clauses_emitted": 7252194,
+    "fixed_includes_identity_row": 29,
+    "fixed_move_entries_lower_bound": 33,
+    "fixed_observed_edges": 1016,
+    "live_solver_clauses": 6644825,
+    "max_decision_depth": 514,
+    "move_entries_total": 783,
+    "nonidentity_transitions": 846,
+    "prefix_states": 910,
+    "sat": {
+      "conflicts": 67753,
+      "decisions": 501224,
+      "propagations": 83685173,
+      "restarts": 4144
+    },
+    "variables": 191129
+  },
+  "nodes": 501224,
+  "outer_timeout": false,
+  "peak_rss_bytes": 2303868928,
+  "planning": {
+    "allowed": true,
+    "allowed_peak_GiB": 12,
+    "clauses_upper_estimate": 7387344,
+    "estimated_peak_GiB": 2.7016000747680664,
+    "estimated_peak_bytes": 2900820992,
+    "method": "320 bytes/clause including learned-clause reserve +512MiB; streaming CNF, no Python formula copy",
+    "names_known": true,
+    "nonidentity_prefix_edges": 846
+  },
+  "root_consistent": true,
+  "root_fixed": 33,
+  "root_model": {
+    "clauses_emitted": 7252194,
+    "fixed_includes_identity_row": 29,
+    "fixed_move_entries_lower_bound": 33,
+    "fixed_observed_edges": 1016,
+    "live_solver_clauses": 6814271,
+    "max_decision_depth": 0,
+    "move_entries_total": 783,
+    "nonidentity_transitions": 846,
+    "prefix_states": 910,
+    "sat": {
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 7910,
+      "restarts": 0
+    },
+    "variables": 191129
+  },
+  "root_seconds": 30.178670791967306,
+  "status": "CAPPED",
+  "tag": "L26_sat_pilot_W8_en"
+}
