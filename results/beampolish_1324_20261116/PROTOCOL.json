@@ -1,0 +1,83 @@
+{
+  "calibrated_without_changes": true,
+  "calibration": "en_a1",
+  "calibration_receipt": {
+    "bytes": 6866,
+    "path": "results/beampolish_1324_20261116/CASE_en_a1.json",
+    "sha256": "5a375b36a4646703673651ca982329230b1aa599d486565027640e5603cc2819"
+  },
+  "code": [
+    {
+      "bytes": 7532,
+      "path": "scripts/bp1324_common.py",
+      "sha256": "cbf31aefb28380fd11b9bcef21663e4cfe782b95485be55b860c1d4acfd92f89"
+    },
+    {
+      "bytes": 1428,
+      "path": "scripts/bp1324_round.py",
+      "sha256": "eb84beab6cc0851b544b27f76608f462117159d8f72dce63d73ee738545cda32"
+    },
+    {
+      "bytes": 11234,
+      "path": "scripts/bp1324_run.py",
+      "sha256": "cbb51671adfc90dd0eb57501ceaf48da431c3824d94957cf36c175c4e7abd32a"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 11061,
+      "path": "scripts/tq1283_search.cpp",
+      "sha256": "8fd09d62e49d4934210e5d363d8876055b9b4b498285114e49ee756fe15b7925"
+    },
+    {
+      "bytes": 6887,
+      "path": "scripts/mf1322_beam.cpp",
+      "sha256": "78d52b7731a1f05867dd02717d44b6293f5e1c18e43c33564c98cf300ca2400a"
+    }
+  ],
+  "frozen_utc": "2026-11-16T16:19:08.207310+00:00",
+  "settings": {
+    "alternations": 3,
+    "beam_call_limit_seconds": 300,
+    "early_stop": "stop alternations on certified >=1007? No truth-based stopping: stop only on a complete certified beam; FI gets the same rule",
+    "fixed_moves_decode_only": true,
+    "matched_control": "unchanged1283 native annealer, same saved key, same actual polish wall seconds, seed1324001; no new initialization",
+    "move_update": "unchanged1254 fixed-name prefix smoother, inverse naming adapter, then unchanged1283 exhaustive L1249 per-letter rounding; names held fixed",
+    "names": "discard all saved names; beam first-use injective bindings; unknown-name completion ascending as1322",
+    "pass_rule": "at least1 EN certified>=1007, or polish correct minus matched control correct>=100 on both EN keys; FI must retain exact certificate",
+    "polish_cap_seconds": 600,
+    "seed": 1324001,
+    "selection": "retain original or legal full beam candidates by certificate first, then unchanged native objective (LM for certificate ties); report raw beam prefixes separately",
+    "smoother_max_iterations": 240,
+    "smoother_seconds": 60,
+    "stage2": "only after stage1 pass; separately freeze1200s annealer plus<=600s polish, four fresh alias-checked plants2EN2FI and shuffled-text null before generation; no actual Eye run",
+    "supplied_text": "766 per-message prefix letters; never fill suffix from answers",
+    "width": 256
+  },
+  "specs": [
+    {
+      "correct": 778,
+      "language": "en",
+      "moves": 13,
+      "names": 32,
+      "tag": "en_a1"
+    },
+    {
+      "correct": 790,
+      "language": "en",
+      "moves": 15,
+      "names": 34,
+      "tag": "en_a2"
+    },
+    {
+      "correct": 1027,
+      "language": "fi",
+      "moves": 20,
+      "names": 43,
+      "tag": "fi_control"
+    }
+  ]
+}

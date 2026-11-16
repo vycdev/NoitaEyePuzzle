@@ -1,0 +1,47 @@
+{
+  "calibration_key": "en_a1",
+  "frozen_utc": "2026-11-16T16:14:28.008223+00:00",
+  "owner_gate_credit": 0,
+  "settings": {
+    "alternations": 3,
+    "beam_call_limit_seconds": 300,
+    "early_stop": "stop alternations on certified >=1007? No truth-based stopping: stop only on a complete certified beam; FI gets the same rule",
+    "fixed_moves_decode_only": true,
+    "matched_control": "unchanged1283 native annealer, same saved key, same actual polish wall seconds, seed1324001; no new initialization",
+    "move_update": "unchanged1254 fixed-name prefix smoother, inverse naming adapter, then unchanged1283 exhaustive L1249 per-letter rounding; names held fixed",
+    "names": "discard all saved names; beam first-use injective bindings; unknown-name completion ascending as1322",
+    "pass_rule": "at least1 EN certified>=1007, or polish correct minus matched control correct>=100 on both EN keys; FI must retain exact certificate",
+    "polish_cap_seconds": 600,
+    "seed": 1324001,
+    "selection": "retain original or legal full beam candidates by certificate first, then unchanged native objective (LM for certificate ties); report raw beam prefixes separately",
+    "smoother_max_iterations": 240,
+    "smoother_seconds": 60,
+    "stage2": "only after stage1 pass; separately freeze1200s annealer plus<=600s polish, four fresh alias-checked plants2EN2FI and shuffled-text null before generation; no actual Eye run",
+    "supplied_text": "766 per-message prefix letters; never fill suffix from answers",
+    "width": 256
+  },
+  "specs": [
+    {
+      "correct": 778,
+      "language": "en",
+      "moves": 13,
+      "names": 32,
+      "tag": "en_a1"
+    },
+    {
+      "correct": 790,
+      "language": "en",
+      "moves": 15,
+      "names": 34,
+      "tag": "en_a2"
+    },
+    {
+      "correct": 1027,
+      "language": "fi",
+      "moves": 20,
+      "names": 43,
+      "tag": "fi_control"
+    }
+  ],
+  "synthetic_reused_development": true
+}

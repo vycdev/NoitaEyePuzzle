@@ -1,0 +1,22 @@
+{
+  "first_failed_round": "AST loader default namespace was common instead of child module; corrected explicit globals before any numerical smoother iteration; settings unchanged",
+  "preserved": [
+    {
+      "bytes": 570,
+      "path": "generated/bp1324/tmp/bootstrap_fixed_name_namespace.log",
+      "sha256": "8042005d16d58acea17f4b7ec77dfcbc84f9c7891e94bd2d88d0beb65074a535"
+    },
+    {
+      "bytes": 6543,
+      "path": "generated/bp1324/inherited/bootstrap_firstbeam.out",
+      "sha256": "d6e168c7d6a049a5609704e468714862c4fbd9553e28df6bd7a6843514b200da"
+    },
+    {
+      "bytes": 913,
+      "path": "generated/bp1324/tmp/runtime_install.log",
+      "sha256": "885063acb3d5ec81beae82454aec0bfcaabfa0bcefe62cf6e1041cb37c7254fd"
+    }
+  ],
+  "runtime": "Configured Python3.12 symlink target absent; isolated Python3.14.7 venv under generated/bp1324/runtime; binary-only numpy2.5.5 scipy1.18.1 installed; no shared runtime changed",
+  "runtime_bootstrap_temp_correction": "The initial venv creation preceded setting task-local TMPDIR; ensurepip uses the standard Mac temporary directory. Its temporary files were managed by ensurepip, not audited or revisited. The subsequent pip install used explicit generated/bp1324/tmp and cache; all numerical experiments inherit task-local temp/cache paths."
+}

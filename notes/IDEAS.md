@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1324 -->
+## Daily summary — November 16, 2026, step1324
+
+We tested whether wrong card names explain the stalled forty-three-card English practice messages.
+With the true moves, the decoder reads all 1,027 letters in both English and Finnish without any names supplied.
+Both saved English guesses instead force contradictory card names while the text is still known, so their moves need repair.
+Three rounds of name and move polishing produced no certified English completion, and the fresh tests were skipped under the stopping rule.
+The Finnish success was preserved, the other lane's four smaller wide-move successes were recorded, and the real puzzle stayed untouched.
+<!-- END_DAILY_STEP1324 -->
+
 <!-- BEGIN_DAILY_STEP1322 -->
 ## Daily summary — November 11, 2026, step1322
 
@@ -29279,3 +29289,31 @@ The all-spacing same-glyph return screen is unpowered: correct-spacing L1249 det
 |2026-11-11 / Tier1 / READERSTEP1323-Eye|A powered depleted spacing could supply a conditional reader layout.|Only after frozen pilot pass; no key fitting or decoding.|NOT RUN: mandatory unpowered stop; top s/p/C0nd placement N/A; no width/reader-family exclusion or recovery credit.|
 
 NEXT: Validate a predeclared short-gap reader-spacing scan on fresh matched plants, diagnosing spacing-dependent no-double conditioning before any Eye measurement.
+
+
+<!-- FOLDED1324 notes/pending/step1321_IDEAS_ROWS.md e8629b036f2b13f945b51eb76da2a23283401893f51756ac1f486e513e9f5025 -->
+HEAVYMOVE tested the 29-card names-unknown solver under W4 moves touching at most four cards, with exact enumeration and physical certificates. Narrow controls passed 2/2, narrow-on-W4 passed 0/2, W4 whole-text passed 4/4, and W4 at 75% passed 4/4; no Eye input was fitted.
+
+|Date|Step/tag|Hypothesis and expected result|Test|Result and numerical line|
+|---|---|---|---|---|
+|2026-11-11|1321 HEAVYMOVE|Widening legal moves preserves 75% recovery; narrow plants pass and narrow-on-W4 fails.|4 W4 plants, 2 EN/2 FI; 1200s/call; all 221474 moves; whole-text then 75% rule.|SIGNAL for synthetic tracked rung only; whole 4/4, 75% 4/4; narrow 2/2, wrong-law 0/2.|
+|2026-11-11|1321 HEAVYMOVE null|A shuffled-text source should not yield a certificate or readable output.|Matched W4 null, 766 known, 1200s.|No-certificate expectation failed: 1/1 legal certificate; readable 0/1. Physical validity is not a language test.|
+
+Tracked row: 2026-11-11; step 1321; 1283 smoother/exact W4 rounding/annealer; W4, names unknown, 29 cards, A27; known letters: 766/1027 (75%), lowest qualifying tested rung; 4/4 certified; 1200s inclusive, 2 workers.
+
+NEXT: Complete the remaining three W4 50%-known cases with the same frozen 1200-second solver.
+
+
+<!-- BEGIN_BEAMPOLISH_1324 -->
+### BEAMPOLISH — step1324
+
+|Tier|Hypothesis / expected observation|Test|Result / numerical line|
+|---|---|---|---|
+|1|The forced-name beam scales to43 cards with true moves.|EN/FI75% known,no names,width256,300s ceiling; native/PUSH round trips; saved1315 replay.|PASS: both1027/1027 certified; saved791/30names/10moves exact. [Report](BEAMPOLISH_20261116.md).|
+|1|English plateau keys have repairable naming with their moves fixed.|1319 en_a1/en_a2 discard names, beam;3 fixed-name exact-rounding alternations; equal-time unchanged annealer;FI no-loss.|NOTHING for this polish: original names32/34of43,moves13/15of27; first unavoidable naming conflicts after68/68 supplied emissions; polish778/790,controls778/790;EN0/2 certificates;FI1027 retained.|
+|1|A qualifying saved-key polish admits fresh balanced43-card validation.|Only if1EN certifies or both beat control by100; requireFI no-loss.|SKIPPED_RULE: fresh0/0,null0/0; no family exclusion, Eye access or owner-gate credit.|
+
+Tracked row:2026-11-16|1324|1283+forced-name beam256/exact L1249 alternation|43 cards,L1249,A27,names unknown,readers supplied,766/1027 known: EN0/2 saved-key polish certificates;FI1/1 retained;fresh0/0;43 FI/29 bilingual frontier and83-card number unchanged|≤600s polish/equal-time control,10800s total.
+
+NEXT: Build exact constraints linking card names across the known 43-card prefixes to repair incompatible moves before annealing, starting with tiny exhaustive puzzles.
+<!-- END_BEAMPOLISH_1324 -->

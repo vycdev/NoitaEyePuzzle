@@ -1,0 +1,867 @@
+{
+  "answer": "Fixed English moves contradict supplied prefixes; naming-only polish cannot repair them.",
+  "charged_awake_seconds": 1018.16468,
+  "fresh_cases": 0,
+  "next": "Build exact constraints linking card names across the known 43-card prefixes to repair incompatible moves before annealing, starting with tiny exhaustive puzzles.",
+  "nulls": 0,
+  "owner_gate_credit": 0,
+  "rows": [
+    {
+      "control": {
+        "certificate": false,
+        "correct": 778,
+        "moves": 13,
+        "names": 32,
+        "residual_equivalence": false,
+        "success": false,
+        "wrong_move_letters": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          10,
+          12,
+          14,
+          16,
+          17,
+          21,
+          22,
+          24,
+          25
+        ]
+      },
+      "control_native_budget_seconds": 140.04684891697252,
+      "control_wall_seconds": 140.08161362499231,
+      "gain_over_control": 0,
+      "initial": {
+        "certificate": false,
+        "correct": 778,
+        "moves": 13,
+        "names": 32,
+        "residual_equivalence": false,
+        "success": false,
+        "wrong_move_letters": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          10,
+          12,
+          14,
+          16,
+          17,
+          21,
+          22,
+          24,
+          25
+        ]
+      },
+      "language": "en",
+      "polish": {
+        "certificate": false,
+        "correct": 778,
+        "moves": 13,
+        "names": 32,
+        "residual_equivalence": false,
+        "success": false,
+        "wrong_move_letters": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          10,
+          12,
+          14,
+          16,
+          17,
+          21,
+          22,
+          24,
+          25
+        ]
+      },
+      "polish_wall_seconds": 140.04684891697252,
+      "steps": [
+        {
+          "beam": {
+            "certificate": false,
+            "correct": 68,
+            "moves": 13,
+            "names": 14,
+            "residual_equivalence": false,
+            "success": false,
+            "wrong_move_letters": [
+              2,
+              3,
+              5,
+              7,
+              9,
+              10,
+              12,
+              14,
+              16,
+              17,
+              21,
+              22,
+              24,
+              25
+            ]
+          },
+          "complete": false,
+          "conflict": {
+            "all_prior_letters_supplied": true,
+            "correct_prefix_required": true,
+            "depth": 68,
+            "earlier": {
+              "body": 2,
+              "clock": 4,
+              "glyph": 7,
+              "letter": 17,
+              "origin_card": 29
+            },
+            "event": {
+              "body": 5,
+              "clock": 7,
+              "glyph": 7,
+              "letter": 13,
+              "origin_card": 27
+            },
+            "kind": "FORCED_NAMING_CONTRADICTION",
+            "no_names_can_satisfy_these_fixed_moves": true
+          },
+          "depth": 68,
+          "iteration": 0,
+          "rounded_counts": {
+            "moves": 6,
+            "names": 14,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          }
+        },
+        {
+          "beam": {
+            "certificate": false,
+            "correct": 45,
+            "moves": 6,
+            "names": 7,
+            "residual_equivalence": false,
+            "success": false,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          },
+          "complete": false,
+          "conflict": {
+            "all_prior_letters_supplied": true,
+            "correct_prefix_required": true,
+            "depth": 45,
+            "earlier": {
+              "body": 2,
+              "clock": 3,
+              "glyph": 25,
+              "letter": 19,
+              "origin_card": 26
+            },
+            "event": {
+              "body": 0,
+              "clock": 5,
+              "glyph": 25,
+              "letter": 14,
+              "origin_card": 27
+            },
+            "kind": "FORCED_NAMING_CONTRADICTION",
+            "no_names_can_satisfy_these_fixed_moves": true
+          },
+          "depth": 45,
+          "iteration": 1,
+          "rounded_counts": {
+            "moves": 5,
+            "names": 7,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          }
+        },
+        {
+          "beam": {
+            "certificate": false,
+            "correct": 45,
+            "moves": 5,
+            "names": 7,
+            "residual_equivalence": false,
+            "success": false,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          },
+          "complete": false,
+          "conflict": {
+            "all_prior_letters_supplied": true,
+            "correct_prefix_required": true,
+            "depth": 45,
+            "earlier": {
+              "body": 2,
+              "clock": 3,
+              "glyph": 25,
+              "letter": 19,
+              "origin_card": 26
+            },
+            "event": {
+              "body": 0,
+              "clock": 5,
+              "glyph": 25,
+              "letter": 14,
+              "origin_card": 27
+            },
+            "kind": "FORCED_NAMING_CONTRADICTION",
+            "no_names_can_satisfy_these_fixed_moves": true
+          },
+          "depth": 45,
+          "iteration": 2,
+          "rounded_counts": {
+            "moves": 5,
+            "names": 7,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          }
+        },
+        {
+          "beam": {
+            "certificate": false,
+            "correct": 45,
+            "moves": 5,
+            "names": 7,
+            "residual_equivalence": false,
+            "success": false,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          },
+          "complete": false,
+          "conflict": {
+            "all_prior_letters_supplied": true,
+            "correct_prefix_required": true,
+            "depth": 45,
+            "earlier": {
+              "body": 2,
+              "clock": 3,
+              "glyph": 25,
+              "letter": 19,
+              "origin_card": 26
+            },
+            "event": {
+              "body": 0,
+              "clock": 5,
+              "glyph": 25,
+              "letter": 14,
+              "origin_card": 27
+            },
+            "kind": "FORCED_NAMING_CONTRADICTION",
+            "no_names_can_satisfy_these_fixed_moves": true
+          },
+          "depth": 45,
+          "iteration": 3
+        }
+      ],
+      "tag": "en_a1"
+    },
+    {
+      "control": {
+        "certificate": false,
+        "correct": 790,
+        "moves": 15,
+        "names": 34,
+        "residual_equivalence": false,
+        "success": false,
+        "wrong_move_letters": [
+          2,
+          5,
+          7,
+          9,
+          10,
+          12,
+          16,
+          17,
+          19,
+          21,
+          22,
+          24
+        ]
+      },
+      "control_native_budget_seconds": 131.15230666700518,
+      "control_wall_seconds": 131.1828948329785,
+      "gain_over_control": 0,
+      "initial": {
+        "certificate": false,
+        "correct": 790,
+        "moves": 15,
+        "names": 34,
+        "residual_equivalence": false,
+        "success": false,
+        "wrong_move_letters": [
+          2,
+          5,
+          7,
+          9,
+          10,
+          12,
+          16,
+          17,
+          19,
+          21,
+          22,
+          24
+        ]
+      },
+      "language": "en",
+      "polish": {
+        "certificate": false,
+        "correct": 790,
+        "moves": 15,
+        "names": 34,
+        "residual_equivalence": false,
+        "success": false,
+        "wrong_move_letters": [
+          2,
+          5,
+          7,
+          9,
+          10,
+          12,
+          16,
+          17,
+          19,
+          21,
+          22,
+          24
+        ]
+      },
+      "polish_wall_seconds": 131.15230666700518,
+      "steps": [
+        {
+          "beam": {
+            "certificate": false,
+            "correct": 68,
+            "moves": 15,
+            "names": 13,
+            "residual_equivalence": false,
+            "success": false,
+            "wrong_move_letters": [
+              2,
+              5,
+              7,
+              9,
+              10,
+              12,
+              16,
+              17,
+              19,
+              21,
+              22,
+              24
+            ]
+          },
+          "complete": false,
+          "conflict": {
+            "all_prior_letters_supplied": true,
+            "correct_prefix_required": true,
+            "depth": 68,
+            "earlier": {
+              "body": 2,
+              "clock": 4,
+              "glyph": 7,
+              "letter": 17,
+              "origin_card": 31
+            },
+            "event": {
+              "body": 5,
+              "clock": 7,
+              "glyph": 7,
+              "letter": 13,
+              "origin_card": 29
+            },
+            "kind": "FORCED_NAMING_CONTRADICTION",
+            "no_names_can_satisfy_these_fixed_moves": true
+          },
+          "depth": 68,
+          "iteration": 0,
+          "rounded_counts": {
+            "moves": 6,
+            "names": 13,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          }
+        },
+        {
+          "beam": {
+            "certificate": false,
+            "correct": 45,
+            "moves": 6,
+            "names": 7,
+            "residual_equivalence": false,
+            "success": false,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          },
+          "complete": false,
+          "conflict": {
+            "all_prior_letters_supplied": true,
+            "correct_prefix_required": true,
+            "depth": 45,
+            "earlier": {
+              "body": 2,
+              "clock": 3,
+              "glyph": 25,
+              "letter": 19,
+              "origin_card": 26
+            },
+            "event": {
+              "body": 0,
+              "clock": 5,
+              "glyph": 25,
+              "letter": 14,
+              "origin_card": 27
+            },
+            "kind": "FORCED_NAMING_CONTRADICTION",
+            "no_names_can_satisfy_these_fixed_moves": true
+          },
+          "depth": 45,
+          "iteration": 1,
+          "rounded_counts": {
+            "moves": 5,
+            "names": 7,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          }
+        },
+        {
+          "beam": {
+            "certificate": false,
+            "correct": 45,
+            "moves": 5,
+            "names": 7,
+            "residual_equivalence": false,
+            "success": false,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          },
+          "complete": false,
+          "conflict": {
+            "all_prior_letters_supplied": true,
+            "correct_prefix_required": true,
+            "depth": 45,
+            "earlier": {
+              "body": 2,
+              "clock": 3,
+              "glyph": 25,
+              "letter": 19,
+              "origin_card": 26
+            },
+            "event": {
+              "body": 0,
+              "clock": 5,
+              "glyph": 25,
+              "letter": 14,
+              "origin_card": 27
+            },
+            "kind": "FORCED_NAMING_CONTRADICTION",
+            "no_names_can_satisfy_these_fixed_moves": true
+          },
+          "depth": 45,
+          "iteration": 2,
+          "rounded_counts": {
+            "moves": 5,
+            "names": 7,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          }
+        },
+        {
+          "beam": {
+            "certificate": false,
+            "correct": 45,
+            "moves": 5,
+            "names": 7,
+            "residual_equivalence": false,
+            "success": false,
+            "wrong_move_letters": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              14,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          },
+          "complete": false,
+          "conflict": {
+            "all_prior_letters_supplied": true,
+            "correct_prefix_required": true,
+            "depth": 45,
+            "earlier": {
+              "body": 2,
+              "clock": 3,
+              "glyph": 25,
+              "letter": 19,
+              "origin_card": 26
+            },
+            "event": {
+              "body": 0,
+              "clock": 5,
+              "glyph": 25,
+              "letter": 14,
+              "origin_card": 27
+            },
+            "kind": "FORCED_NAMING_CONTRADICTION",
+            "no_names_can_satisfy_these_fixed_moves": true
+          },
+          "depth": 45,
+          "iteration": 3
+        }
+      ],
+      "tag": "en_a2"
+    },
+    {
+      "control": {
+        "certificate": true,
+        "correct": 1027,
+        "moves": 20,
+        "names": 43,
+        "residual_equivalence": true,
+        "success": true,
+        "wrong_move_letters": [
+          1,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ]
+      },
+      "control_native_budget_seconds": 0.15740716696018353,
+      "control_wall_seconds": 0.268752834002953,
+      "gain_over_control": 0,
+      "initial": {
+        "certificate": true,
+        "correct": 1027,
+        "moves": 20,
+        "names": 43,
+        "residual_equivalence": true,
+        "success": true,
+        "wrong_move_letters": [
+          1,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ]
+      },
+      "language": "fi",
+      "polish": {
+        "certificate": true,
+        "correct": 1027,
+        "moves": 20,
+        "names": 43,
+        "residual_equivalence": true,
+        "success": true,
+        "wrong_move_letters": [
+          1,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ]
+      },
+      "polish_wall_seconds": 0.15740716696018353,
+      "steps": [
+        {
+          "beam": {
+            "certificate": true,
+            "correct": 1027,
+            "moves": 20,
+            "names": 43,
+            "residual_equivalence": true,
+            "success": true,
+            "wrong_move_letters": [
+              1,
+              5,
+              6,
+              16,
+              22,
+              23,
+              25
+            ]
+          },
+          "complete": true,
+          "conflict": {
+            "depth": 1027,
+            "kind": "BRANCHING_SUFFIX",
+            "next_event": null
+          },
+          "depth": 1027,
+          "iteration": 0
+        }
+      ],
+      "tag": "fi_control"
+    }
+  ],
+  "tracked_number": "43 cards,L1249,A27,names unknown,readers supplied,766/1027 known: EN0/2 saved-key polish certificates;FI1/1 retained;fresh0/0;43 FI/29 bilingual frontier and83-card number unchanged"
+}
