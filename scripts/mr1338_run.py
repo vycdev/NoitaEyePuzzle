@@ -221,4 +221,81 @@ def read_language(path):
     assert name in ('lm_en.npz','lm_fi.npz')
     return name[3:5]
 
+def extra():
+    import statistics
+    clock('extra_stage_before')
+    v=read(R/'VERDICT.json');assert v['GO'] and v['extra_eligible']
+    if clock('extra_time_check')>10800:
+        dump('EXTRA',dict(status='SKIPPED',reason='Four-hour limit: less than one hour remains for four calls and required job preparation.'))
+        return
+    specs=[]
+    for i,lang in enumerate(('en','fi')):
+        p=read(G/'inputs'/f'{lang}0_r38.json');ans=read(G/'answers'/f'{lang}0_r38.json')
+        p['crib']=crib(ans['plaintext'],5,16);tag=f'{lang}0_r516'
+        write(G/'inputs'/(tag+'.json'),p);write(G/'answers'/(tag+'.json'),ans)
+        for j in range(2):specs.append(dict(tag=tag+f'_s{j}',input=tag,seed=133800600+i*100+j,language=lang,kind='extra'))
+    dump('EXTRA_PROTOCOL',dict(frozen_utc=utc(),specs=specs,known=sum(fraction_counts(5,16)),counts=fraction_counts(5,16),cap_seconds=1200,go='one certificate each language OR pooled at least2/4',descriptive=True))
+    checkpoint('freeze optional 5 sixteenths development edge')
+    rows=[]
+    for i in range(0,4,2):
+        rows.extend(batch(specs[i:i+2],f'extra_pair_{i//2}'));checkpoint(f'5 sixteenths pair {i//2+1}')
+    languages=[]
+    for lang in ('en','fi'):
+        a=[x for x in rows if x['language']==lang];times=[x['time_to_certificate'] for x in a if x['certified']];k=sum(x['certified'] for x in a)
+        languages.append(dict(language=lang,certified=k,runs=2,wilson95=wilson(k,2),median_correct=statistics.median(x['correct'] for x in a),median_certificate_seconds=statistics.median(times) if times else None))
+    go=all(x['certified'] for x in languages) or sum(x['certified'] for x in rows)>=2
+    dump('EXTRA',dict(status='COMPLETE',languages=languages,GO=go,rows=rows,lowest_GO='5/16' if go else '3/8'))
+    clock('extra_stage_after');checkpoint('optional 5 sixteenths GO decision')
+
+def report():
+    clock('report_before')
+    v=read(R/'VERDICT.json');pos=read(R/'POSITIVE.json')
+    req=read(R/'REQUEST_STATUS.json') if (R/'REQUEST_STATUS.json').exists() else dict(requested=False)
+    extra=read(R/'EXTRA.json') if (R/'EXTRA.json').exists() else None
+    lines=[]
+    for a in v['languages']:
+        lo,hi=a['wilson95'];t=a['median_certificate_seconds']
+        lines.append(f'|{a["language"].upper()}|{a["certified"]}/{a["runs"]}|{100*a["rate"]:.1f}% ({100*lo:.1f}–{100*hi:.1f}%)|{a["median_correct"]:g}/1027|{t:.1f}s|' if t is not None else f'|{a["language"].upper()}|{a["certified"]}/{a["runs"]}|{100*a["rate"]:.1f}% ({100*lo:.1f}–{100*hi:.1f}%)|{a["median_correct"]:g}/1027|—|')
+    en,fi=v['languages'];k=v['pooled']['certified'];lo,hi=v['pooled']['wilson95']
+    requested=bool(req.get('requested'))
+    decision='GO' if v['GO'] else 'STOP'
+    extra_text='No 5/16 runs: the predeclared threshold of at least six 3/8 certificates was not reached.' if not v['extra_eligible'] else ('Optional 5/16 results are in EXTRA.json.' if extra and extra['status']=='COMPLETE' else 'The optional 5/16 stage was time limited; see EXTRA.json.')
+    job_text=f'`REQUEST.json` was written for `{req.get("name")}`: four plants and two nulls, 14 worker-hours/case, two workers, 40-hour queue cap.' if requested else ('No job was built or requested because the 3/8 GO rule failed. Stage 2 was correctly gated off.' if not v['GO'] else 'The pilot meets GO; job preparation/request status is recorded in REQUEST_STATUS.json.')
+    readable=f'{k}/12 3/8 runs certified readable synthetic continuations.' if k else 'No valid readable continuation appeared at 3/8; uncertified projections are not decodes.'
+    note=f'''# MIDRUNG — step 1338, lane 3
+
+**At 3/8 known, one restart certified {en['certified']}/6 EN and {fi['certified']}/6 FI runs: {decision}. A fresh long job was {"requested" if requested else "not requested"}.** {readable} The two EN 50% positive controls recovered all 1,027 characters. No Eye input was read, hashed or fitted; zero owner-gate or p83 credit.
+
+|Language|Certificates|Rate (95% Wilson)|Median correct|Median certificate detection|
+|---|---:|---:|---:|---:|
+{chr(10).join(lines)}
+
+Pooled rate: **{k}/12**, descriptive Wilson interval **{100*lo:.1f}–{100*hi:.1f}%**. These are three restart seeds on each of two reused practice plants per language, not twelve independent source draws. The intervals ignore within-plant dependence. Correct-character counts include 385 supplied cells; uncertified results are invalid projections. Each call had an inclusive 1,200-second cap and stopped at the first independently detected certificate. Per-run names (out of29), complete move rows (out of27), move cells, proposals, output seals and times are in RUNS.jsonl and VERDICT.json.
+
+Stage 0 passed: the unchanged rebuilt binary is byte-identical to the 1298 receipt (`a90c4657…4540fba`); pinned Python functions and both language tables agree; one known-key physical/inverse round trip per language passes (2,054 characters). Replaying saved seed1298001 at exactly **1,006,261 proposals** reproduces the complete key, plaintext, accepted/restart counters, objective, LM and both hit counts. Its audit-only binary changes only the outer stopping guard; production uses the unchanged binary.
+
+The positive control uses the original 1283 EN 50% plant and 1298 seeds1298001/1298002: **2/2 certificates, 1,027/1,027 characters and 29/29 names**, detected at **{pos['rows'][0]['charged_seconds']:.1f}s / {pos['rows'][1]['charged_seconds']:.1f}s**. It supplies the original 511 cells. The 3/8 plants use practice works PG74901/PG74902 and Finnish *Lokki*/*Lääkäri (Canth)*, with new local draws and legal L1249 keys. IDs, titles, provider aliases and normalized-body hashes differ from all four fresh1298 works; no fresh1298 answer or body was opened. Prefix counts are **{fraction_counts(3,8)}**, total385, using the 1298 custom25% largest-remainder rule with nearest total and message-index ties. Readers are supplied; card names and move tables are unknown.
+
+The frozen GO rule was a certificate in each language **or at least2/12 pooled**, after a positive-control certificate. {extra_text} {job_text} A failure is a bounded solver result, not a family exclusion or fresh recovery-gate failure.
+
+Start **2026-11-16T19:48:30Z**; report checkpoint **{clock('report_checkpoint'):.1f} measured awake seconds** under14,400 (this Mac never sleeps). Two computational workers, one numerical thread each, background scheduling; controller sleeps between checks. Every controller child is reaped, and pinned child cleanup reaps its native helper. Stage/pair checkpoints are committed and pushed. Compact receipts: `results/midrung_1338_20261116/`; ignored bulk/cache/temp: `generated/mr1338/`, with SHA-256/size manifest and regeneration commands. Shared lane1 files and all prohibited running-job/concurrent-task paths were untouched.
+
+NEXT: {"Collect and seal the midrung_1338 terminal outputs before grading the four plants and two nulls." if requested else "Measure the same unchanged restart solver at 7/16 known on reused EN/FI practice plants to locate the remaining gap below50%."}
+'''
+    (ROOT/'notes/MIDRUNG_20261116.md').write_text(note)
+    (ROOT/'notes/pending').mkdir(exist_ok=True)
+    pending=f'''# Step 1338 — lane 3 pending ledger rows
+
+The unchanged puzzle solver certified {en['certified']}/6 English and {fi['certified']}/6 Finnish development restarts with three eighths of each message supplied. The 50% control certified twice; {"a fresh synthetic job was requested" if requested else "no fresh job was requested"}, and no Eye input was accessed.
+
+|ID|Hypothesis / expected observation|Test|Result|Numbers / scope|
+|---|---|---|---|---|
+|MR1338-A|The frozen p29 L1249 puzzle solver certifies often enough at3/8 for independent fresh restarts.|2EN+2FI reused practice plants,3seeds each,1200s/call,2workers;positive EN50%2seeds first.|{"SIGNAL (synthetic feasibility only)" if v['GO'] else "NOTHING (bounded pilot)"}|EN{en['certified']}/6,FI{fi['certified']}/6;median correct{en['median_correct']:g}/{fi['median_correct']:g} of1027;positive2/2;{decision};zero Eye/owner-gate/p83 credit.|
+
+Report: [MIDRUNG](../MIDRUNG_20261116.md). Receipts: `results/midrung_1338_20261116/`. No shared ledger or map was edited.
+'''
+    (ROOT/'notes/pending/step1338_IDEAS_ROWS.md').write_text(pending)
+    dump('CLOSE',dict(utc=utc(),awake_seconds=clock('report_after'),GO=v['GO'],job_requested=requested,readable_synthetic_3eighths=k,positive_certificates=2,Eye_access=False,owner_gate_credit=0,p83_credit=0,report_words=len(note.split())))
+    checkpoint('final report and lane 1 handoff')
+
 if __name__=='__main__': globals()[sys.argv[1]]()
