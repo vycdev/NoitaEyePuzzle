@@ -15,6 +15,7 @@ L = [98,102,117,101,136,123,118,119,113]
 NODES = [(2,[(0,1,2),(3,4,5,6,7,8)]),(5,[(3,),(4,6,7,8),(5,)]),(9,[(4,),(6,7,8)]),(20,[(6,),(7,),(8,)]),(24,[(0,),(1,),(2,)])]
 for name in ('tmp','cache','inputs','answers','outputs','books'):
     (G/name).mkdir(parents=True, exist_ok=True)
+(G/'.gitignore').write_text('*\n')
 R.mkdir(parents=True, exist_ok=True)
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
 def defs(path,names,ns):
