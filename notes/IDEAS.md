@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1332 -->
+## Daily summary — November 16, 2026, step1332
+
+We built an exact search that chooses each practice-puzzle letter move when that letter first appears.
+It found all four answers in the small exhaustive check and preserved both supplied full-size true keys.
+Wrong moves usually remained undetected until many later letters had appeared, leaving thousands of early choices open.
+The estimated eight-move searches exceeded the declared limit in both languages, so the larger searches stopped under the rule.
+No new readable answer appeared, the real puzzle stayed untouched, and the next task is to constrain two unresolved moves together before choosing them.
+<!-- END_DAILY_STEP1332 -->
+
 <!-- BEGIN_DAILY_STEP1327 -->
 ## Daily summary — November 16, 2026, step1327
 
@@ -29393,3 +29403,17 @@ LAWPLACE calibrated 3,600 synthetic packets and tested 120 fresh packets, but ow
 [Report](LAWPLACE_20261116.md); [pilot](../results/lawplace_1329_20261116/STAGE1.json); [audit](../results/lawplace_1329_20261116/AUDIT.json). Shared ledgers/maps untouched.
 
 NEXT: Diagnose cross-book own-law coverage of the failed return-count calibration on fresh synthetic plants before any Eye placement rerun.
+
+<!-- BEGIN_PREFIXDFS_1332 -->
+### PREFIXDFS — step1332
+
+|Tier|Hypothesis / expected observation|Test|Result / numerical line|
+|---|---|---|---|
+|1|First-use DFS enumerates exactly the names-free feasible move tuples.|Seven-card exhaustive move/naming oracle;43-card EN/FI true-first starts.|PASS:4/17161 tuples,86483957 fresh naming trials;both true keys return in26 row trials,766 emissions each. [Report](PREFIXDFS_20261116.md).|
+|1|Conflicts appear soon enough to prune before another unknown letter branches.|200 wrong legal rows/language;exhaustive per-letter windows;1327 k3/8/14 and all26 estimates.|NOTHING for frozen power rule:detected delay median/p90 EN37/108.9,FI35/79.6;0EN/7FI censored;median surviving rows13776/223000;k8 effective heuristic8.27e23/1.37e31s. Both exceed30000s;stop.|
+|1|First-use order beats random order and prior directed repair at k≥8.|Conditional300s basin and1200s from-scratch/fresh ladder.|SKIPPED_POWER_RULE:DFS0/0,random-order0/0;prior directed0/6 cited only;from-scratch/fresh/null0/0. No readable new recovery,Eye access,owner-gate credit or family exclusion.|
+
+Tracked row:2026-11-16|1332|exact first-use prefix DFS|43 cards,L1249,A27,names unknown,readers supplied,766/1027 known: prefix DFS Stage0 correct; k8 power stop EN/FI; basin0/0,random-order0/0,from-scratch0/0,fresh0/0,null0/0; recovery frontier unchanged|Stage0 stop,10800s task cap.
+
+NEXT: Build exact propagation across two unresolved letter moves before branching, starting with the English eight-row first-use bottleneck and a tiny exhaustive oracle.
+<!-- END_PREFIXDFS_1332 -->
