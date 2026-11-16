@@ -1,0 +1,29 @@
+# OUTSIDECRIB — step 1342, lane 3
+
+**NO-GO: this exact crib test has insufficient demonstrated power, so no Eye input was opened. No new verified Eye plaintext, language, length, key or move rule was found. The full museum interview is located; the original full Eye Q&A and alleged giveaway GIF remain partially located.**
+
+Start **2026-11-16 22:39:14 UTC**, three-hour awake limit. Source closeout **23:02:58 UTC**; solver preparation is conservatively charged from **22:48:41**, with a **23:48:41** Stage 2 deadline. One solver child/thread at a time. [Clock receipts](../results/outside_crib_1342_20261116/checkpoints.jsonl), [source details and limits](../results/outside_crib_1342_20261116/sources.json).
+
+| Requested source | Located and checked | Eye information / remaining limit |
+|---|---|---|
+| October 2021 original full Q&A | [Official schedule](https://www.roguelike.club/event2021.html), [30:25 talk](https://www.youtube.com/watch?v=huMHQGr8PgM), archived talk captions; [raw full-event parent](https://archive.org/details/saturday-pm-broadcast-celebration-2021) | Matching full Eye Q&A not verified. Raw parent lists no caption files; PM media is 8.35 GB, above the 200 MB cap. The already checked [excerpt](https://www.youtube.com/watch?v=ItzQh6K3hP8&t=344s) says “eye decorations do contain a message” (5:44–6:09); “square root of minus one” (6:24.16) is followed by “I don't know at all” (6:26.72). These are historical C32 quotes, not newly verified audio or a move instruction. |
+| November 21, 2021 museum interview | [Official original, 1:56:03](https://www.youtube.com/watch?v=-g7ecK9L7_c); [archived partial English translation](https://web.archive.org/web/20250118102627id_/https://amara.org/videos/oeoVQnw4NUPd/en/3864866/) | Read 348 translated entries: 284 timed through 23:24, then 64 untimed. No Eye-specific statement. No YouTube captions; remaining Finnish speech unverified. No existing transcription package was present; this stage forbids new software. |
+| Promotional glyph GIF/post | [Dated official September 28, 2019 post](https://web.archive.org/web/20200106131603id_/https://devlog.noitagame.com/post/188006360798/huge-thanks-to-all-of-you-for-your-support-and-the), [7.134-second original video](https://ve.media.tumblr.com/tumblr_pyk1c79RA11wvx33k.mp4), matching primary poster | Poster shows ordinary rune tablets, matching the dated entry in the community glyph document. Post gives no giveaway claim or Eye instruction; identity with the alleged GIF is unverified. Existing AVFoundation fails animation decoding; only poster inspected. The familiar BACKGROUND binary is already recorded, not a new Eye key. |
+
+No authenticated fixed Eye key/text was found, so there is no new deterministic literal to replay. The seeker comment's Eye connection remains unestablished. No new Eye fact is proposed for EYE_FACTS.
+
+The [frozen protocol](../results/outside_crib_1342_20261116/protocol.json) uses **248 letters**, or **306 characters including spaces**, preserving source spellings. The [exact model](../results/outside_crib_1342_20261116/MODEL.md) allows unknown names/readers and legal L1249 actions, retaining latent prefix observations; no reader spacing is supplied. Single-message offsets are 0, 2, 5, 9, 20 and 24. The original 136/117 pair is retained as a synthetic sensitivity check. A separately [frozen companion](../results/outside_crib_1342_20261116/actual_pair_protocol.json) matches the published **136/123 lengths and five-character opening**: all 248 letters, or the first 248 space-preserving characters, with six trailing positions unknown. Eight unused English works, shuffling and wrong offsets are controls. Caps are **30 seconds** (original) / **25 seconds** (companion), below the 120-second ceiling; timeout is UNKNOWN. GO requires every true check feasible and at least 90% wrong checks rejected for each normalisation.
+
+Correctness passes **32/32** independent tiny brute-force comparisons and **100** physical replay cases / **11,513 characters**. An initial status-printer exception was corrected before plants; a supplied-key control with latent prefix later capped and is preserved. Separate full-text/full-key witness checks address that control error without changing the frozen unknown-key model or regrading any output. [Corrections](../results/outside_crib_1342_20261116/control_correction.json).
+
+| Frozen test, both normalisations | True feasible without key | Wrong rejected | Capped |
+|---|---:|---:|---:|
+| One message, 30s |0/14|0/28|42/42|
+| Synthetic136/117 pair, 30s |0/2|3/20|19/22|
+| Published136/123 geometry, 25s |0/2|3/20|19/22|
+
+**18/18** full-text/full-key witness controls pass. All six wrong rejections have independent shared-reset-prefix contradiction certificates; they do not demonstrate rejection power on the other controls. Rates are conditional on these plants, not population estimates. All **86** unknown-key cells are **80 capped /6 rejected /0 feasible**. The 90% rule fails; **Stage3 SKIPPED_RULE, zero Eye cells**. This neither rejects the letter nor excludes L1249, and does not measure 120-second power. No readable Eye text appeared.
+
+Stage2 ends **23:45:24 UTC**, **3403.50/3600 charged awake seconds**. All 142 recorded calls and the initial failed precheck child are reaped. [Audit](../results/outside_crib_1342_20261116/audit.json), [reproduction and bulk pins](../results/outside_crib_1342_20261116/REPRODUCE.md). No Eye read/hash/fit, recovery-gate credit or new Eye fact. Shared ledgers/maps remain untouched. Direct GET minimum spacing is 2.104s; search-backend timing is unverified. Early filename enumeration exceeded exact-path discovery scope; no unrelated content was opened/hashed. Other narrow corrections are preserved in receipts.
+
+NEXT: Transcribe and verify 23:24–1:56:03 of the museum interview for Eye-specific statements.
