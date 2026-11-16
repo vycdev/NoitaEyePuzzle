@@ -1,0 +1,167 @@
+{
+  "current": {
+    "accepted": 1794377649,
+    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-tctime_1298",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tt1298_longjob.py"
+    ],
+    "deadline": 1794550449,
+    "max_hours": 48.0,
+    "name": "tctime_1298",
+    "purpose": "Measure whether the frozen p29 decoder with unknown card names and 50% supplied prefixes recovers four fresh practice plants while rejecting two nulls within 14 worker-hours per case.",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "step": 1298,
+    "workers": 2
+  },
+  "files": [
+    {
+      "bytes": 8,
+      "mtime_utc": "2026-11-16T16:02:37.418227+00:00",
+      "path": "/Users/vycdev/eyeloop/longjob/state",
+      "sha256": "1656d715206d46b500d758d70ec43d05ebad709dca39e52008cac8c7586d6763"
+    },
+    {
+      "bytes": 545,
+      "mtime_utc": "2026-11-11T06:17:20.271493+00:00",
+      "path": "/Users/vycdev/eyeloop/longjob/current.json",
+      "sha256": "6e7814d275841e64fed9790ebfcb8d0a4864f8ba52910438305291969f13a5a8"
+    },
+    {
+      "bytes": 3191,
+      "mtime_utc": "2026-11-11T19:20:36.195096+00:00",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-longjob-tctime_1298/results/tctime_1298/generated/PROGRESS.json",
+      "sha256": "aa5ce01e640defc89d98595ed1ae660519c0af45b33b09c5c0dc2adb20b307b2"
+    },
+    {
+      "bytes": 27825,
+      "mtime_utc": "2026-11-11T19:20:57.755024+00:00",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-longjob-tctime_1298/results/tctime_1298/generated/CLOCK.jsonl",
+      "sha256": "60b4552df998eb0d6814930ef8b5f31775b276b42f6ba1de182bbea9a2343b07"
+    },
+    {
+      "bytes": 28042,
+      "mtime_utc": "2026-11-11T19:20:36.194728+00:00",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-longjob-tctime_1298/results/tctime_1298/generated/CHILDREN.jsonl",
+      "sha256": "5736965d6c6b3cad7b382a0d8bc99a068c538f0456f22af178f753a8bb32f372"
+    }
+  ],
+  "last_child": {
+    "cap": 1200,
+    "event": "launch",
+    "pid": 91794,
+    "seed": 1301940001,
+    "segment": 40,
+    "tag": "fresh_1_en_plant",
+    "utc": "2026-11-11T19:20:36.194674+00:00"
+  },
+  "last_clock": {
+    "free_bytes": 127795200000,
+    "stage": "search_child",
+    "tag": "fresh_1_en_plant_seg40",
+    "utc": "2026-11-11T19:20:57.754959+00:00"
+  },
+  "progress": {
+    "active": [
+      {
+        "pid": 91528,
+        "segment": 37,
+        "tag": "fresh_4_en_shuffled"
+      },
+      {
+        "pid": 91794,
+        "segment": 40,
+        "tag": "fresh_1_en_plant"
+      }
+    ],
+    "cases": [
+      {
+        "best": {
+          "path": "state/fresh_0_en_plant_best_after_1.json",
+          "sha256": "79ad68982e8a94e301b6020bcd3f718e65c4f2bb3daf2b6c852eb30111b4f0b9"
+        },
+        "charged_seconds": 155.35602362500504,
+        "completed_segments": 1,
+        "last_segment_reason": "early_certificate",
+        "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+        "status": "CERTIFIED",
+        "tag": "fresh_0_en_plant"
+      },
+      {
+        "best": {
+          "path": "state/fresh_1_en_plant_best_after_39.json",
+          "sha256": "501817faa8f62c30aa91a5e035660d97f67c49409aa65622f8c506b416365bb3"
+        },
+        "charged_seconds": 46800,
+        "completed_segments": 39,
+        "inflight": {
+          "cap": 1200,
+          "launched_utc": "2026-11-11T19:20:36.192155+00:00",
+          "segment": 40
+        },
+        "last_segment_reason": "released_output",
+        "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+        "status": "PENDING",
+        "tag": "fresh_1_en_plant"
+      },
+      {
+        "best": {
+          "path": "state/fresh_2_fi_plant_best_after_2.json",
+          "sha256": "c714404af556a53124ee288e9501fe858840f5bc20b7ec80387b0bba8b81b128"
+        },
+        "charged_seconds": 1351.6385666249553,
+        "completed_segments": 2,
+        "last_segment_reason": "early_certificate",
+        "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+        "status": "CERTIFIED",
+        "tag": "fresh_2_fi_plant"
+      },
+      {
+        "best": {
+          "path": "state/fresh_3_fi_plant_best_after_2.json",
+          "sha256": "5602b96435aceadb28b2370f3c3f2e4927176b2d2fcceb238427beb9dc7efe17"
+        },
+        "charged_seconds": 1351.9419509579893,
+        "completed_segments": 2,
+        "last_segment_reason": "early_certificate",
+        "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+        "status": "CERTIFIED",
+        "tag": "fresh_3_fi_plant"
+      },
+      {
+        "best": {
+          "path": "state/fresh_4_en_shuffled_best_after_36.json",
+          "sha256": "c56e1c9ace4b079e6110b815b27d509ac8680ba198108ce3fcde51d8a3f22a1d"
+        },
+        "charged_seconds": 43200,
+        "completed_segments": 36,
+        "inflight": {
+          "cap": 1200,
+          "launched_utc": "2026-11-11T19:08:21.889763+00:00",
+          "segment": 37
+        },
+        "last_segment_reason": "released_output",
+        "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+        "status": "PENDING",
+        "tag": "fresh_4_en_shuffled"
+      },
+      {
+        "best": null,
+        "charged_seconds": 0,
+        "completed_segments": 0,
+        "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+        "status": "PENDING",
+        "tag": "fresh_5_fi_free"
+      }
+    ],
+    "fatal": null,
+    "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+    "reason": "launched_fresh_1_en_plant",
+    "utc": "2026-11-11T19:20:36.194782+00:00",
+    "workers": 2
+  },
+  "result_exists": false,
+  "state": "expired",
+  "utc": "2026-11-16T16:11:22.559101+00:00"
+}

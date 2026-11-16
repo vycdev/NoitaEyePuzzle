@@ -1,0 +1,99 @@
+{
+  "active": [
+    {
+      "pid": 91528,
+      "segment": 37,
+      "tag": "fresh_4_en_shuffled"
+    },
+    {
+      "pid": 91794,
+      "segment": 40,
+      "tag": "fresh_1_en_plant"
+    }
+  ],
+  "cases": [
+    {
+      "best": {
+        "path": "state/fresh_0_en_plant_best_after_1.json",
+        "sha256": "79ad68982e8a94e301b6020bcd3f718e65c4f2bb3daf2b6c852eb30111b4f0b9"
+      },
+      "charged_seconds": 155.35602362500504,
+      "completed_segments": 1,
+      "last_segment_reason": "early_certificate",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "CERTIFIED",
+      "tag": "fresh_0_en_plant"
+    },
+    {
+      "best": {
+        "path": "state/fresh_1_en_plant_best_after_39.json",
+        "sha256": "501817faa8f62c30aa91a5e035660d97f67c49409aa65622f8c506b416365bb3"
+      },
+      "charged_seconds": 46800,
+      "completed_segments": 39,
+      "inflight": {
+        "cap": 1200,
+        "launched_utc": "2026-11-11T19:20:36.192155+00:00",
+        "segment": 40
+      },
+      "last_segment_reason": "released_output",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "PENDING",
+      "tag": "fresh_1_en_plant"
+    },
+    {
+      "best": {
+        "path": "state/fresh_2_fi_plant_best_after_2.json",
+        "sha256": "c714404af556a53124ee288e9501fe858840f5bc20b7ec80387b0bba8b81b128"
+      },
+      "charged_seconds": 1351.6385666249553,
+      "completed_segments": 2,
+      "last_segment_reason": "early_certificate",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "CERTIFIED",
+      "tag": "fresh_2_fi_plant"
+    },
+    {
+      "best": {
+        "path": "state/fresh_3_fi_plant_best_after_2.json",
+        "sha256": "5602b96435aceadb28b2370f3c3f2e4927176b2d2fcceb238427beb9dc7efe17"
+      },
+      "charged_seconds": 1351.9419509579893,
+      "completed_segments": 2,
+      "last_segment_reason": "early_certificate",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "CERTIFIED",
+      "tag": "fresh_3_fi_plant"
+    },
+    {
+      "best": {
+        "path": "state/fresh_4_en_shuffled_best_after_36.json",
+        "sha256": "c56e1c9ace4b079e6110b815b27d509ac8680ba198108ce3fcde51d8a3f22a1d"
+      },
+      "charged_seconds": 43200,
+      "completed_segments": 36,
+      "inflight": {
+        "cap": 1200,
+        "launched_utc": "2026-11-11T19:08:21.889763+00:00",
+        "segment": 37
+      },
+      "last_segment_reason": "released_output",
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "PENDING",
+      "tag": "fresh_4_en_shuffled"
+    },
+    {
+      "best": null,
+      "charged_seconds": 0,
+      "completed_segments": 0,
+      "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+      "status": "PENDING",
+      "tag": "fresh_5_fi_free"
+    }
+  ],
+  "fatal": null,
+  "plan_sha256": "4d923b90b58378a4148554eb6244e3b49c7ca0f8c5c83d15bf298fb8d1b802f0",
+  "reason": "launched_fresh_1_en_plant",
+  "utc": "2026-11-11T19:20:36.194782+00:00",
+  "workers": 2
+}
