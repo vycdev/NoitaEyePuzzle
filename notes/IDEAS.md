@@ -29489,3 +29489,49 @@ NEXT: Validate solver recovery on fresh random-reader practice packets as a read
 
 Tracked row: 43 cards,L1249,A27,names unknown,readers supplied,766/1027 known: lazy basin0/6 certified;Stage1 FAIL;from-scratch0/0,fresh0/0,null0/0;frontier unchanged. [Report](LAZYROWS_20261116.md). NEXT: Add exact constraints between two unresolved move entries on the same read path, starting with the Finnish three-row stall and the seven-card oracle.
 <!-- END_LAZYROWS_1333 -->
+
+
+<!-- FOLDED1336 notes/pending/step1334_IDEAS_ROWS.md fe6fbe29cfa8485df6fdbf2da0064f07004989a1b0854a5ab808ddf47baad122 -->
+The unchanged 1321 wider four-card solver did not meet the frozen long-job rule at 50% known: English reached 618/1,027 and Finnish 596/1,027 after 4,800 seconds each, with zero certificates and gains of only 6 and 0 over 1,200 seconds. Correctness and selected-path replay passed, but no readable complete recovery appeared and no job request was written; this synthetic 29-card result gives no owner-gate or Eye credit.
+
+|Date / step|Tier1 hypothesis and expected observation|Test|Result and numerical line|
+|---|---|---|---|
+|2026-11-16 / 1334 HEAVYLONG correctness|The unchanged 1321 W4 machinery and saved receipts replay.|EN/FI known-key round trips; saved 75% certificate and 50% receipt; published source/input pins.|PASS: 2/2 round trips, 1,027-character certificate, 618-character projection; 35 unchanged function bodies, 12 matching historical files, identical native binary.|
+|2026-11-16 / 1334 HEAVYLONG power pilot|More time at 50% known earns a certificate with ≥1,007 correct, or ≥100-character gain in both languages.|One EN and one FI spent development plant; 511 supplied characters, names unknown; one 4,800-second call each, 2 workers.|NOTHING for the frozen queue criterion: EN 610→612→618→618; FI 596→596→596→596 at 600/1200/2400/4800s. 0/2 certificates; gains 6/0; STOP, no request. UNKNOWN for family exclusion.|
+
+Tracked-number table receipt for lanes 1–2:
+
+|Date|Step|Solver and family|Known letters|Budget / outcome|
+|---|---|---|---|---|
+|2026-11-16|1334|Unchanged 1283 smoother + exact 221,474-move rounding + 1321 W4 annealer; 29 cards, A27, names unknown|511/1027 (50% per-message prefixes)|4,800s inclusive/case, 2 workers; 0/2 development certificates; EN 618, FI 596 projected correct. Lowest qualifying tested W4 rung remains 1321's 75% (766 letters); no new 50% pass.|
+
+Report: [HEAVYLONG_20261116.md](HEAVYLONG_20261116.md). Receipts: `results/heavylong_1334_20261116/`. No fresh plants or nulls were generated because the frozen STOP branch forbids Stage 2; no actual Eye input or current long-job state/process was accessed. Historical readability provenance differs (1321 manual review; 1326 physical/accuracy grader; A27v3 Finnish diagnostic only); no shared automatic bilingual criterion was invented.
+
+NEXT: Test W4 half-known recovery with initial card names supplied on the same development plants to isolate the bottleneck.
+
+
+<!-- FOLDED1336 notes/pending/step1335_IDEAS_ROWS.md 0be33d19956b3c1051d611548c7bd2d7f04e2eca677dbfee728069701151df70 -->
+# Step 1335 pending Tier 1 rows
+
+Dedicated card-trajectory propagation passes exact tiny checks and substantially improves the fixed-component ladder, but solves 0/4 whole-text 29-card W8/free plants with names supplied; its root-to-SAT arm solves 0/4 at 1200 seconds/case/arm. Readable prose is supplied in synthetic controls; names-unknown/null/fresh/75% stages are gated off, and no new readable plaintext or qualifying recovery number appears.
+
+|Date|Step / Tier|Hypothesis / expected observation / test|Result|Tracked known-letter number / budget|Evidence|
+|---|---|---|---|---|---|
+|2026-11-16|1335 / Tier1|TRAJPROP v2 explicit forward/inverse card paths could expose chain facts hidden by 1330 SAT; exact permutation propagation should recover W8/free actions; test tiny full sets, fixed-row ladder and four whole-text plants|UNCLEAR: strong ladder/root propagation; native 0/4 and root/SAT 0/4, all unknown-key caps UNKNOWN for exclusion|29cards/A27,W8/free,T0 identity,no-double,readers supplied;1027/1027 known in development, required number unestablished;300s ladder/1200s main,2 workers|notes/TRAJPROP_20261116.md;results/trajprop_1335_20261116/|
+|2026-11-16|1335 / Tier1|Trajectory root-domain deductions could make frozen 1330SAT recover unknown wide/free moves; test six complete tiny key sets and four names-supplied plants with every root exclusion added as a unit|UNCLEAR: root/SAT 0/4 legal complete recoveries; caps remain UNKNOWN for exclusion|All1027/1027 supplied;1200s/case,2 workers; no qualifying names-unknown/fresh row|results/trajprop_1335_20261116/HYBRID.json;results/trajprop_1335_20261116/HYBRID_TINY.json|
+
+No cipher SIGNAL, Tier2 promotion, Eye fit or owner-gate credit. The 98%+proven-equivalence gate and historical pins remain unchanged.
+
+NEXT: Factor unused letter moves out of TRAJPROP, complete them legally, and rerun the four whole-text plants.
+
+
+<!-- FOLDED1336 notes/pending/step1337_IDEAS_ROWS.md b704f7a830b8d460924b546e211eee94a4573d6cb60906aa7f01db1a454a61a8 -->
+# Step 1337 Tier 1 rows — ORBITS
+
+|Step|Tier|Direction|Outcome|Evidence|Limits|
+|---|---|---|---|---|---|
+|1337|1|Repaired-copy arrow-union orbit census|UNCLEAR / unpowered: L1249/W4/free one-component 8/7/6 of 20; all 60 intransitive refine truth. S3=81+1+1 (28/35), U=83; all 940 S3 repairs disconnected; U loses connectivity without 17.|notes/ORBITS_20261116.md; results/orbits_1337_20261116/STAGE0.json, STAGE1.json, STAGE2.json, DECISION.json|Failed ≥16/20 gate forbids a new fact or A83/sub-deck exclusion; copies not authenticated; no Eye key fit, readable text or recovery credit.|
+
+The selected repaired S3 maps leave glyphs 28 and 35 isolated in an 81+1+1 union, and none of 940 certified S3 repairs connects all 83 glyphs; U connects 83 but depends on window 17. Fresh transitive controls connect only 8/20, 7/20 and 6/20, so the mandated power gate fails and the notebook records a descriptive limitation instead of a new orbit fact or solver cut.
+
+NEXT: Power a test of U window17's literal-copy premise with fresh edited-copy and no-copy plants before revisiting an A83 claim.
