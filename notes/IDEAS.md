@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1343 -->
+## Daily summary — November 16, 2026, step1343
+
+We built a practice-puzzle search that chooses a letter move at first use and advances each message until its next missing move.
+The small tests matched every possible key, and the supplied correct moves read all 1,027 letters in both languages without card names.
+The easier ladder tests produced six complete synthetic answers, but both eight-move tests lost every retained path.
+Many early move choices stayed tied even after looking ahead, and the shuffled checks did not support the required rank test.
+The real puzzle stayed untouched, the larger tests stopped under the rule, and the next useful task is to constrain two tied moves together.
+<!-- END_DAILY_STEP1343 -->
+
 <!-- BEGIN_DAILY_STEP1340 -->
 ## Daily summary — November 16, 2026, step1340
 
@@ -29593,3 +29603,17 @@ Lanes 1–2 handoff: OS1341-C01 is independent website prose, **not identified E
 Top remaining outside-source questions: original full October 2021 Eye Q&A (30–90 min), longer November 2021 museum interview (45–120 min), original promotional glyph GIF/post (30–90 min), all as public locator work without login/contact. The native suppression lifecycle stays retired. This lane did not edit shared ledgers, AGENTS, README or the research map and did not touch the named concurrent-job paths.
 
 NEXT: Validate the source-pinned seeker-letter crib on fresh synthetic controls before considering any fitted Eye use.
+
+<!-- BEGIN_FIRSTUSE_1343 -->
+### FIRSTUSE — step1343
+
+|Date / Tier1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-16 /1343-CORRECT|First-use branching with unknown injective names preserves the exact reset-card puzzle keys.|PASS:9tiny complete key-set comparisons/879120brute keys;18messages/2054known-key characters;true paths24/18used rows;true-move25% no-name ceilings1027/1027both languages. [Report](FIRSTUSE_20261116.md).|
+|2026-11-16 /1343-POWER|Per-message deterministic lookahead ranks moves well enough for a64-path beam to recover k8 at25% known.|UNCLEAR / STOP: k8 EN97/FI143correct,0/2certificates;all26 EN50/FI73,0/2. Six weaker ladder cells certify1027/1027; ENk1 and FIprefix-unused involve no used missing move. Width caps are UNKNOWN for exclusion.|
+|2026-11-16 /1343-RANK|Real suffixes separate true move ranks from prefix-preserving no-repeat suffix shuffles.|NOTHING for GO: k8median midpoint EN4.5/14902.5,FI198.25/376real/control; ties and reader filtering invalidate a raw78562uniform-null interpretation. Full rank intervals retained;Stage2/fresh0/0,zero Eye or owner-gate credit.|
+
+Tracked row:2026-11-16/1343;FIRSTUSEv2,L1249,p29,A27,names unknown,readers supplied;253/1027known plus fixed oracle rows;300s k1/3/8,1200s prefix-unused/all;Stage1STOP,tracked25% frontier unchanged.
+
+NEXT: Test a joint two-row lookahead constraint at the first tied p29 first-use events, with unknown names and the same25% synthetic plants.
+<!-- END_FIRSTUSE_1343 -->

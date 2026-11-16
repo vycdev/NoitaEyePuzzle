@@ -1,0 +1,205 @@
+{
+  "budgets": "300s at1/3/8;1200s absent/all;2 workers maximum;12600s task cap",
+  "control": "Per-message suffix-only multiset shuffle conditioned on no adjacent repeat including prefix boundary; exact prefix retained. Score from same real true-spine state using control future glyphs. It is a diagnostic, not a claim of exchangeability when lookahead stays inside the prefix.",
+  "go": "k8 recovered in both languages within300s, true-row median midpoint rank<=785.62 on real suffixes and control not; null ranks must not show concentrated real-suffix evidence.",
+  "jobs": [
+    {
+      "cap": 300,
+      "k": 1,
+      "label": "1",
+      "language": "en",
+      "missing": [
+        25
+      ],
+      "seed": 1343100,
+      "tag": "en_k1"
+    },
+    {
+      "cap": 300,
+      "k": 3,
+      "label": "3",
+      "language": "en",
+      "missing": [
+        25,
+        21,
+        13
+      ],
+      "seed": 1343100,
+      "tag": "en_k3"
+    },
+    {
+      "cap": 300,
+      "k": 8,
+      "label": "8",
+      "language": "en",
+      "missing": [
+        25,
+        21,
+        13,
+        16,
+        14,
+        18,
+        7,
+        22
+      ],
+      "seed": 1343100,
+      "tag": "en_k8"
+    },
+    {
+      "cap": 1200,
+      "k": 3,
+      "label": "absent",
+      "language": "en",
+      "missing": [
+        16,
+        23,
+        25
+      ],
+      "seed": 1343100,
+      "tag": "en_kabsent"
+    },
+    {
+      "cap": 1200,
+      "k": 26,
+      "label": "26",
+      "language": "en",
+      "missing": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "seed": 1343100,
+      "tag": "en_k26"
+    },
+    {
+      "cap": 300,
+      "k": 1,
+      "label": "1",
+      "language": "fi",
+      "missing": [
+        18
+      ],
+      "seed": 1343101,
+      "tag": "fi_k1"
+    },
+    {
+      "cap": 300,
+      "k": 3,
+      "label": "3",
+      "language": "fi",
+      "missing": [
+        18,
+        10,
+        15
+      ],
+      "seed": 1343101,
+      "tag": "fi_k3"
+    },
+    {
+      "cap": 300,
+      "k": 8,
+      "label": "8",
+      "language": "fi",
+      "missing": [
+        18,
+        10,
+        15,
+        1,
+        11,
+        2,
+        8,
+        13
+      ],
+      "seed": 1343101,
+      "tag": "fi_k8"
+    },
+    {
+      "cap": 1200,
+      "k": 8,
+      "label": "absent",
+      "language": "fi",
+      "missing": [
+        1,
+        2,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "seed": 1343101,
+      "tag": "fi_kabsent"
+    },
+    {
+      "cap": 1200,
+      "k": 26,
+      "label": "26",
+      "language": "fi",
+      "missing": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "seed": 1343101,
+      "tag": "fi_k26"
+    }
+  ],
+  "raw_rows": 78562,
+  "score": "Unchanged1322:64 per emission+20 per supplied match+conditional1-4gram LM; dead rows have -infinity rank score; names bind injectively. Each reset body advances until its next unknown move; choose the earliest blocked first use by message clock/body. Rank at oracle true-spine first use with earlier missing rows supplied in trace only. Beam receives only supplied rows, never missing truth.",
+  "solver": {
+    "bytes": 12967,
+    "path": "scripts/fu1343_search.cpp",
+    "sha256": "a5ecf4c730f4653e4ea31c7576efcf4b01f3ea682ce81579ccec5b7b824d0f80"
+  },
+  "ties": "Report inclusive low/high ranks and midpoint; no arbitrary tie order counted as evidence.",
+  "utc": "2026-11-16T23:01:34.944733+00:00",
+  "version": "v2_per_message_lookahead",
+  "width": 64
+}
