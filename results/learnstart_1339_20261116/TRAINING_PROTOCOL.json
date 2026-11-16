@@ -1,0 +1,70 @@
+{
+  "code": [
+    {
+      "bytes": 9039,
+      "path": "scripts/ls1339_network.py",
+      "sha256": "0b6c13c0a034470f74e4d06caf6426ffa87d3c617249d21119d72409fdc8ae03"
+    },
+    {
+      "bytes": 6882,
+      "path": "scripts/ls1339_train.py",
+      "sha256": "738c5282da5befd6abe853eb9fb11a59a2b287801a3612cec97f4684019efab8"
+    },
+    {
+      "bytes": 19561,
+      "path": "scripts/ls1339_data.py",
+      "sha256": "8bba767a15c9291bff7dcb3f1e8edc188549f674a30cd4d2fe45c1bfe15e866c"
+    }
+  ],
+  "frozen_before_training": true,
+  "initial_weights_seed": 13391339,
+  "isolation": {
+    "bytes": 13390,
+    "path": "results/learnstart_1339_20261116/DATA_ISOLATION.json",
+    "sha256": "755c88ec29ecde66c3a52f01d44c1dd3e38956e8489d27d10a687fb2bb7f0029"
+  },
+  "language_control": "greedy inherited conditional1-4gram continuation from prefixes; no ciphertext",
+  "model": {
+    "dropout": 0,
+    "features": [
+      "canonical glyph first occurrence",
+      "known letter or unknown",
+      "reset message index",
+      "position in message",
+      "same-body previous-occurrence gap capped at63"
+    ],
+    "heads": 1,
+    "layers": 1,
+    "mlp": 32,
+    "parameters": 6923,
+    "width": 16
+  },
+  "optimizer": "Adam learning rate0.001; batch4, EN/FI alternating; cross entropy on unknown positions only",
+  "samples": "Fresh 9-body1027-letter sets, fresh uniform legal L1249 keys, unknown names, supplied readers; independent prefix fraction U(.15,.40); uniform work choice among2 training works per language",
+  "source": {
+    "bytes": 15245,
+    "path": "results/learnstart_1339_20261116/SOURCES.json",
+    "sha256": "0d5f794ec8dd0ed2773e792460a0e7550bb30de7102f240b395e8acb314ad49a"
+  },
+  "stage2": {
+    "cases": [
+      "en_25_NONE_1309001",
+      "en_25_NONE_1309002",
+      "fi_25_NONE_1309001",
+      "fi_25_NONE_1309002"
+    ],
+    "go": "W >=1 certificate OR median final correct(W)-median final correct(C)>=150",
+    "note": "Four inherited dev packets; two underlying texts, each with two solver seeds. Reuse is development only.",
+    "rounding": "exact Hungarian name assignment and exhaustive L1249 endpoint rounding, legal proposals only",
+    "seconds_per_arm": 1200,
+    "success": ">=1007/1027 plus independent legal-key exact all-nine re-encryption satisfying prefixes; residual differences certified equivalent",
+    "untrained": "unchanged1309 prefix333/chronological158 warm path plus1283 annealer",
+    "warm": "same path; add network log probabilities with coefficient1 to chronological local letter score; select legal prefix/chronological key by inherited objective"
+  },
+  "stage3": "If EN or FI final accuracy minus accuracy at90minutes >=.01, request resumable40h training job; do not close merely on a2h limit",
+  "training_seed_base": 1339000000000,
+  "training_wall_seconds": 7200,
+  "utc": "2026-11-16T21:10:20.905592+00:00",
+  "validation": "48 fixed25% sets per language, separate work; every600s and final, unknown positions only",
+  "wrong_key_control": "independent ciphertext and independent text/key, original known prefixes and original target retained"
+}

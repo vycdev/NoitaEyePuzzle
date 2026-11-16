@@ -1,0 +1,33 @@
+{
+  "architecture": "one bidirectional full-set transformer; MLP=2*width; five embeddings; 27-letter head",
+  "batch_sizes": [
+    1,
+    4
+  ],
+  "compute_only": "feature generation and evaluation excluded: optimistic upper bound on end-to-end throughput",
+  "corpus": "new artificial uniform letters, shared 2-letter reset opening; not prose and no inference-quality claim",
+  "invariance": "canonical first-occurrence glyphs and earlier-occurrence gap, checked under random renaming",
+  "kind": "CPU throughput entry check, not language training",
+  "known_fraction": [
+    0.15,
+    0.4
+  ],
+  "layers": 1,
+  "loss": "cross entropy averaged only over unknown positions",
+  "measured_epochs": 2,
+  "minimum_projected_sets_in_7200_seconds": 200000,
+  "models": [
+    {
+      "heads": 2,
+      "width": 32
+    },
+    {
+      "heads": 1,
+      "width": 16
+    }
+  ],
+  "optimizer": "SGD .001",
+  "samples": 64,
+  "seed": 133900100,
+  "sequence_length": 1027
+}

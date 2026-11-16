@@ -1,0 +1,143 @@
+{
+  "backend": "CPU-only source build; same installed Python frontend",
+  "best_projected_sets_in_7200_seconds": 493080.3908885712,
+  "cpu_library": {
+    "bytes": 20472416,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ls1339/cpu_python/mlx/lib/libmlx.dylib",
+    "sha256": "3fa1a858a0b1481dba964c439b3bfa0a46e36e996ceebfa2835bdba10eb263e7"
+  },
+  "generation_seconds": 4.281508041953202,
+  "interpretation": "Optimistic compute ceiling; source generation, source checks and held-out evaluation would lower throughput. This is not a learning-curve result.",
+  "mlx_version": "0.32.4",
+  "package_version": "0.32.4",
+  "required": 200000,
+  "rows": [
+    {
+      "batch_size": 1,
+      "best_sets_per_second": 31.757677676275858,
+      "epochs": [
+        {
+          "epoch": 0,
+          "final_loss": 3.439926862716675,
+          "projected_sets_in_7200_seconds": 228655.2792691862,
+          "seconds": 2.015260708052665,
+          "sets": 64,
+          "sets_per_second": 31.757677676275858
+        },
+        {
+          "epoch": 1,
+          "final_loss": 3.4296114444732666,
+          "projected_sets_in_7200_seconds": 226013.88504676922,
+          "seconds": 2.0388127919868566,
+          "sets": 64,
+          "sets_per_second": 31.390817367606836
+        }
+      ],
+      "hand_accuracy_counter_checked": true,
+      "hand_unknown_correct": 94,
+      "hand_unknown_total": 745,
+      "heads": 2,
+      "initial_loss": 3.4209206104278564,
+      "parameters": 17915,
+      "projected_sets_in_7200_seconds": 228655.27926918617,
+      "training_step": true,
+      "width": 32
+    },
+    {
+      "batch_size": 4,
+      "best_sets_per_second": 36.61469318281289,
+      "epochs": [
+        {
+          "epoch": 0,
+          "final_loss": 3.4418585300445557,
+          "projected_sets_in_7200_seconds": 263625.7909162528,
+          "seconds": 1.747932167025283,
+          "sets": 64,
+          "sets_per_second": 36.61469318281289
+        },
+        {
+          "epoch": 1,
+          "final_loss": 3.438356876373291,
+          "projected_sets_in_7200_seconds": 263143.5870250799,
+          "seconds": 1.7511352080036886,
+          "sets": 64,
+          "sets_per_second": 36.547720420149986
+        }
+      ],
+      "hand_accuracy_counter_checked": true,
+      "hand_unknown_correct": 64,
+      "hand_unknown_total": 745,
+      "heads": 2,
+      "initial_loss": 3.439943313598633,
+      "parameters": 17915,
+      "projected_sets_in_7200_seconds": 263625.7909162528,
+      "training_step": true,
+      "width": 32
+    },
+    {
+      "batch_size": 1,
+      "best_sets_per_second": 62.93796897907278,
+      "epochs": [
+        {
+          "epoch": 0,
+          "final_loss": 3.4414114952087402,
+          "projected_sets_in_7200_seconds": 453153.376649324,
+          "seconds": 1.0168742499663495,
+          "sets": 64,
+          "sets_per_second": 62.93796897907278
+        },
+        {
+          "epoch": 1,
+          "final_loss": 3.436777114868164,
+          "projected_sets_in_7200_seconds": 448711.25133811275,
+          "seconds": 1.0269410419859923,
+          "sets": 64,
+          "sets_per_second": 62.32100713029344
+        }
+      ],
+      "hand_accuracy_counter_checked": true,
+      "hand_unknown_correct": 0,
+      "hand_unknown_total": 745,
+      "heads": 1,
+      "initial_loss": 3.4463765621185303,
+      "parameters": 6923,
+      "projected_sets_in_7200_seconds": 453153.376649324,
+      "training_step": true,
+      "width": 16
+    },
+    {
+      "batch_size": 4,
+      "best_sets_per_second": 68.48338762341267,
+      "epochs": [
+        {
+          "epoch": 0,
+          "final_loss": 3.450770139694214,
+          "projected_sets_in_7200_seconds": 493080.3908885712,
+          "seconds": 0.934533209016081,
+          "sets": 64,
+          "sets_per_second": 68.48338762341267
+        },
+        {
+          "epoch": 1,
+          "final_loss": 3.449497699737549,
+          "projected_sets_in_7200_seconds": 467043.1408088975,
+          "seconds": 0.9866326249903068,
+          "sets": 64,
+          "sets_per_second": 64.86710289012466
+        }
+      ],
+      "hand_accuracy_counter_checked": true,
+      "hand_unknown_correct": 0,
+      "hand_unknown_total": 745,
+      "heads": 1,
+      "initial_loss": 3.4438822269439697,
+      "parameters": 6923,
+      "projected_sets_in_7200_seconds": 493080.3908885712,
+      "training_step": true,
+      "width": 16
+    }
+  ],
+  "status": "COMPUTE_CEILING_ABOVE_THRESHOLD",
+  "tiny_cpu_matmul": true,
+  "training_step": true
+}

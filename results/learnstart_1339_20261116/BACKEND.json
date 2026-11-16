@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-16T20:45:12.420925+00:00",
+  "gpu_import_error": "ImportError: [metal::load_device] No Metal device available. This typically occurs in headless, sandboxed, or virtualized macOS sessions where the GPU is not accessible.",
+  "cpu_select_before_import_error": "same Metal initialization error; preloading installed library and selecting CPU does not avoid its Metal allocator",
+  "installed_cpp_cpu_error": "same Metal initialization error on CPU matmul",
+  "fallback": "build upstream MLX v0.32.4 with MLX_BUILD_METAL=OFF in generated/ls1339 only; shared venv unchanged",
+  "source_url": "https://github.com/ml-explore/mlx/tree/v0.32.4",
+  "archive": {
+    "path": "generated/ls1339/mlx-v0.32.4.tar.gz",
+    "bytes": 4535793,
+    "sha256": "0276db8d7bf1af8db6d4ae25c7c550abea4d5b3b6a16207610a5d4a0c19fe1a0"
+  },
+  "build_workers": 2
+}
