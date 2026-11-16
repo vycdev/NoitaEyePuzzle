@@ -50,7 +50,12 @@ def pin(path):
 
 def clock(stage, launch=False, **extra):
     start = read(R / 'START.json')
-    elapsed = time.monotonic() - start['monotonic_start']
+    # Apple's system Python 3.9 uses a process-local monotonic origin; Python
+    # 3.12 uses the machine-wide origin. Use explicit raw awake uptime across
+    # interpreters, retaining the original UTC start and the correction receipt.
+    anchor = read(R / 'CLOCK_ANCHOR.json') if (R / 'CLOCK_ANCHOR.json').exists() else None
+    elapsed = (time.clock_gettime(time.CLOCK_UPTIME_RAW) - anchor['raw_uptime_start']
+               if anchor else time.monotonic() - start['monotonic_start'])
     free = shutil.disk_usage(ROOT).free
     row = dict(utc=utc(), stage=stage, awake_seconds=elapsed, free_bytes=free, **extra)
     with (R / 'CLOCK.jsonl').open('a') as handle:
