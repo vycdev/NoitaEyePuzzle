@@ -1,0 +1,55 @@
+{
+  "precommit_utc": "2026-11-16T22:34:47.741950+00:00",
+  "elapsed_awake_seconds_conservative": 1934.74195,
+  "hard_cap_seconds": 10800,
+  "research_complete": true,
+  "source_candidate_count": 1,
+  "eye_readable_plaintext": false,
+  "eye_reads_hashes_fits_trials": 0,
+  "own_background_sessions": "all research commands terminal",
+  "script_pins": [
+    {
+      "path": "scripts/os1341_inventory.py",
+      "bytes": 5010,
+      "sha256": "552c724083be80f2bea7b950a010d48f2d92abbcb2d0d90b0348283e059b929d"
+    },
+    {
+      "path": "scripts/os1341_rank.py",
+      "bytes": 8541,
+      "sha256": "1f1ecadcb9ae78258abb37b38224510a6d796c57d071a9e3f38f20eead5d13af"
+    },
+    {
+      "path": "scripts/os1341_review.py",
+      "bytes": 8634,
+      "sha256": "7a83ac638439157e2472ab41c5bf16f07e5aba6604f61fa409ac4b44112272a6"
+    },
+    {
+      "path": "scripts/os1341_survey.py",
+      "bytes": 19217,
+      "sha256": "c35a18a697b2672ee921043117eeb9e87fd990d14939a17c8d0b0c706d949f3b"
+    },
+    {
+      "path": "scripts/os1341_verify.py",
+      "bytes": 9976,
+      "sha256": "7448c837aff0a64a800a9922037f1a4e24fe09ad71deb753092ec3507d318881"
+    }
+  ],
+  "checks": {
+    "independent_CDX_recount": "PASS: four domains, 27320 captures",
+    "cached_summary_replay": "PASS: all four full queries",
+    "snapshot_payload_digest_and_time": "PASS: 53/53",
+    "three_manual_flag_spot_checks": "PASS: recorded separately",
+    "Python_AST_and_JSON": "PASS",
+    "local_report_links": "PASS",
+    "owned_file_scope": "PASS",
+    "report_words": 1165,
+    "staged_diff_whitespace": "PASS",
+    "artifact_budget_first_check": "PASS: 27 result files, 1725659 added bytes, largest 799072 bytes; repeated on final staging"
+  },
+  "limitations": [
+    "Seven snapshot connection failures; selected 60-URL cap exhausted",
+    "Unselected captures and linked resources not fully read",
+    "Letter has no established Eye link, cipher, key or alignment; handed off as source only"
+  ],
+  "shared_files_edited": []
+}
