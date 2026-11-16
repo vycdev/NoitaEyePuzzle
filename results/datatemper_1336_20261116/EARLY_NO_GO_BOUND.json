@@ -1,0 +1,12 @@
+{
+  "A_certified": 0,
+  "A_characters_correct": [357, 361, 364, 363],
+  "A_pooled_median": 362,
+  "baseline_median_lower_bound": 253,
+  "maximum_possible_median_lift": 109,
+  "required_median_lift": 150,
+  "decision": "NO_GO_ALREADY_FORCED",
+  "proof": "Each full projected candidate exactly preserves all 253 supplied letters, as asserted in every evaluation and independently checked by the evaluator. Thus each complete baseline output has at least 253 matching characters and its pooled median is at least 253. Arm A's median lift is at most 362-253=109<150. Arm A also certifies zero development cases, so neither frozen GO branch can pass.",
+  "remaining_work": "Finish the requested baseline calls and diagnosis; do not generate a fresh cohort.",
+  "scope": "Frozen synthetic development GO criterion only; no cipher-family exclusion or owner recovery-gate credit."
+}

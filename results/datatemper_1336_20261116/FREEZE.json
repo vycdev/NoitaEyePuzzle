@@ -1,0 +1,721 @@
+{
+  "A": {
+    "bytes": 122,
+    "path": "generated/dt1336/A.ladder",
+    "sha256": "1e69460f52a9f18d952b3dd5de6118ff981956c0f199b5e1b61732cd6d792866"
+  },
+  "B": {
+    "bytes": 129,
+    "path": "generated/dt1336/B.ladder",
+    "sha256": "b5c4dfcedc946cb91dbebb4ac2c18fec488e9c86fffb8e37f81cdcef78ba37b7"
+  },
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "base": {
+    "bytes": 12573,
+    "path": "generated/dt1336/base.cpp",
+    "sha256": "405ec09fe89340bf7c77928bd21a88a5ab27e904420e5178e6358c68a031928b"
+  },
+  "binary": {
+    "bytes": 153320,
+    "path": "generated/dt1336/exchange",
+    "sha256": "5e0f2cfb1e665a3fa354da6f59324adc0de924eace1aa3722c9764d81d7bd35e"
+  },
+  "budget_note": "1000s calibration target instead of1200 because18calls/2workers at1200 would alone consume the entire3h cap. Exact shared work frozen before25% calls.",
+  "calibration": [
+    {
+      "capped": false,
+      "event": "reap",
+      "pid": 86588,
+      "reaped": true,
+      "returncode": 0,
+      "seconds": 22.175419125007465,
+      "tag": "hot_calB"
+    },
+    {
+      "capped": false,
+      "event": "reap",
+      "pid": 86589,
+      "reaped": true,
+      "returncode": 0,
+      "seconds": 22.152272082981654,
+      "tag": "hot_calC"
+    }
+  ],
+  "certification": "legal key, all9 exact independent re-encryption,>=1007/1027 correct, residual ciphertext-equivalence via witness",
+  "code": {
+    "bytes": 8841,
+    "path": "scripts/dt1336_exchange.cpp",
+    "sha256": "51ad5273389065375af06fb3e45af696797cd1823aac6cef641c048383d12b22"
+  },
+  "controller": {
+    "bytes": 19919,
+    "path": "scripts/dt1336_run.py",
+    "sha256": "0ff114c0ca8f464de3a0981d2b6abf23f3c1e409620cf973106aa63951143b50"
+  },
+  "go_rule": "A certifies>=one25% dev seed OR pooled25 median correct gain>=150 AND pooled median true-score-gap closure>=30% against EACH B and C",
+  "hot_overlap_trials": [
+    {
+      "base": 64.0,
+      "ladder": [
+        [
+          6,
+          64.0
+        ],
+        [
+          10,
+          64.0
+        ],
+        [
+          16,
+          64.0
+        ],
+        [
+          25,
+          64.0
+        ],
+        [
+          40,
+          64.0
+        ],
+        [
+          64,
+          64.0
+        ],
+        [
+          136,
+          64.0
+        ],
+        [
+          136,
+          32.0
+        ],
+        [
+          136,
+          16.0
+        ],
+        [
+          136,
+          8.0
+        ],
+        [
+          136,
+          4.0
+        ],
+        [
+          136,
+          2.0
+        ],
+        [
+          136,
+          1.0
+        ],
+        [
+          136,
+          0.5
+        ],
+        [
+          136,
+          0.4
+        ]
+      ],
+      "loss": 0.05483322361202546,
+      "rates": [
+        0.3333333333333333,
+        0.16129032258064516,
+        0.0,
+        0.0,
+        0.015873015873015872,
+        0.21774193548387097,
+        0.5476190476190477,
+        0.4435483870967742,
+        0.5714285714285714,
+        0.5080645161290323,
+        0.42857142857142855,
+        0.5161290322580645,
+        0.1984126984126984,
+        0.41935483870967744
+      ],
+      "receipts": [
+        {
+          "capped": false,
+          "event": "reap",
+          "pid": 86024,
+          "reaped": true,
+          "returncode": 0,
+          "seconds": 16.110642833984457,
+          "tag": "hot64_1309001"
+        },
+        {
+          "capped": false,
+          "event": "reap",
+          "pid": 86025,
+          "reaped": true,
+          "returncode": 0,
+          "seconds": 16.095101249986328,
+          "tag": "hot64_1309002"
+        }
+      ]
+    },
+    {
+      "base": 128.0,
+      "ladder": [
+        [
+          6,
+          128.0
+        ],
+        [
+          10,
+          128.0
+        ],
+        [
+          16,
+          128.0
+        ],
+        [
+          25,
+          128.0
+        ],
+        [
+          40,
+          128.0
+        ],
+        [
+          64,
+          128.0
+        ],
+        [
+          136,
+          128.0
+        ],
+        [
+          136,
+          64.0
+        ],
+        [
+          136,
+          32.0
+        ],
+        [
+          136,
+          16.0
+        ],
+        [
+          136,
+          8.0
+        ],
+        [
+          136,
+          4.0
+        ],
+        [
+          136,
+          2.0
+        ],
+        [
+          136,
+          1.0
+        ],
+        [
+          136,
+          0.5
+        ],
+        [
+          136,
+          0.4
+        ]
+      ],
+      "loss": 0.06033898305084746,
+      "rates": [
+        0.5932203389830508,
+        0.4915254237288136,
+        0.576271186440678,
+        0.3220338983050847,
+        0.0,
+        0.13559322033898305,
+        0.19491525423728814,
+        0.6440677966101694,
+        0.6694915254237288,
+        0.5423728813559322,
+        0.6101694915254238,
+        0.3220338983050847,
+        0.3644067796610169,
+        0.23728813559322035,
+        0.211864406779661
+      ],
+      "receipts": [
+        {
+          "capped": false,
+          "event": "reap",
+          "pid": 86501,
+          "reaped": true,
+          "returncode": 0,
+          "seconds": 17.03053812502185,
+          "tag": "hot128_1309001"
+        },
+        {
+          "capped": false,
+          "event": "reap",
+          "pid": 86502,
+          "reaped": true,
+          "returncode": 0,
+          "seconds": 17.021404707978945,
+          "tag": "hot128_1309002"
+        }
+      ]
+    }
+  ],
+  "hot_tuning_code": {
+    "bytes": 2058,
+    "path": "scripts/dt1336_hot_tune.py",
+    "sha256": "0489b3682d5819e01fed91ad02b4047b3642f26395643eb159c5cb6b9032635a"
+  },
+  "initial_freeze_superseded": {
+    "bytes": 10562,
+    "path": "results/datatemper_1336_20261116/INITIAL_FREEZE_SUPERSEDED.json",
+    "sha256": "1ea23ae2f47a1d475f1219f333a840185907cf95d5eb58e4e8c18c98b298eaea"
+  },
+  "inputs": [
+    {
+      "bytes": 74661,
+      "path": "generated/dt1336/inputs/en25_1309001.json",
+      "sha256": "a06900a6e5bec4a4b0948184726485acd16055c36caaccdde2ef01d253cb69ec"
+    },
+    {
+      "bytes": 74661,
+      "path": "generated/dt1336/inputs/en25_1309002.json",
+      "sha256": "eccfa22a2effb3239cfd06ccd1f71775088b5c4a5976c7ef37486d7082628dee"
+    },
+    {
+      "bytes": 74020,
+      "path": "generated/dt1336/inputs/en50_1309001.json",
+      "sha256": "1d89da29e04ae24b1c2cd633d186220013ed6e8ec9689fb64fd0a9fa33d3e430"
+    },
+    {
+      "bytes": 68917,
+      "path": "generated/dt1336/inputs/en50_1309001.smoother.json",
+      "sha256": "cdbb1bbdb2ce9dd9ea859481fa4fb7b719645125c10dbbc4c3462e73fcc1b0e9"
+    },
+    {
+      "bytes": 20187,
+      "path": "generated/dt1336/inputs/en50_1309001.warm.json",
+      "sha256": "dffe2c4c8bcfbfbca4626a754da7d3f86c4e2e47efb74e18d4675a58fc95c03f"
+    },
+    {
+      "bytes": 74020,
+      "path": "generated/dt1336/inputs/en50_1309002.json",
+      "sha256": "d1387118614947f79babc8d0bba3ef942be3371daa797b538dcc7f7ce10f6021"
+    },
+    {
+      "bytes": 68953,
+      "path": "generated/dt1336/inputs/en50_1309002.smoother.json",
+      "sha256": "97031c9d751f0928a522768be2a7c64c05c8ffa5cd312cdec11716b74cce9727"
+    },
+    {
+      "bytes": 20194,
+      "path": "generated/dt1336/inputs/en50_1309002.warm.json",
+      "sha256": "a3a5a575973ee2d5ad08523470b1a5e191d15a01d817c6afa4669accdfe7dc1a"
+    },
+    {
+      "bytes": 21569,
+      "path": "generated/dt1336/inputs/en50_original.json",
+      "sha256": "f4349e8c263ababfa3e832209dd57ab5a8038abc6d19de85ab0eda8c5cd1a483"
+    },
+    {
+      "bytes": 74712,
+      "path": "generated/dt1336/inputs/fi25_1309001.json",
+      "sha256": "5a640346bf101e50e9ccb0a3a3a1a9b23d5428115adf109c3662c11761e1c733"
+    },
+    {
+      "bytes": 74712,
+      "path": "generated/dt1336/inputs/fi25_1309002.json",
+      "sha256": "1d02e5ba479969a09a48423518f5bca884a5ea25f59e3ac4fb2dc2bbd862818b"
+    }
+  ],
+  "original1309_proposals": 8392960,
+  "positive_rule": "A>=1/2 EN50 desired; if all arms0/2 continue diagnosis only",
+  "proposals_per_call": 5410560,
+  "sampler_correction": "A/B retain35%name swaps15%row replacement50%conjugation. Replacement Hastings ratio uses exact two-transposition multiplicities; conjugation tries once with illegal self-loop. Irreversible fitnames and restart steps belong to C only.",
+  "seeds": [
+    1309001,
+    1309002
+  ],
+  "selected": {
+    "base": 64.0,
+    "ladder": [
+      [
+        6,
+        64.0
+      ],
+      [
+        10,
+        64.0
+      ],
+      [
+        16,
+        64.0
+      ],
+      [
+        25,
+        64.0
+      ],
+      [
+        40,
+        64.0
+      ],
+      [
+        64,
+        64.0
+      ],
+      [
+        136,
+        64.0
+      ],
+      [
+        136,
+        32.0
+      ],
+      [
+        136,
+        16.0
+      ],
+      [
+        136,
+        8.0
+      ],
+      [
+        136,
+        4.0
+      ],
+      [
+        136,
+        2.0
+      ],
+      [
+        136,
+        1.0
+      ],
+      [
+        136,
+        0.5
+      ],
+      [
+        136,
+        0.4
+      ]
+    ],
+    "loss": 0.05483322361202546,
+    "rates": [
+      0.3333333333333333,
+      0.16129032258064516,
+      0.0,
+      0.0,
+      0.015873015873015872,
+      0.21774193548387097,
+      0.5476190476190477,
+      0.4435483870967742,
+      0.5714285714285714,
+      0.5080645161290323,
+      0.42857142857142855,
+      0.5161290322580645,
+      0.1984126984126984,
+      0.41935483870967744
+    ],
+    "receipts": [
+      {
+        "capped": false,
+        "event": "reap",
+        "pid": 86024,
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 16.110642833984457,
+        "tag": "hot64_1309001"
+      },
+      {
+        "capped": false,
+        "event": "reap",
+        "pid": 86025,
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 16.095101249986328,
+        "tag": "hot64_1309002"
+      }
+    ]
+  },
+  "selection": "Mean distance of each neighbour acceptance from[.2,.5], without answer grading; extra positive-only overlap repair follows zero short-prefix swaps in initial tuning. B uses exactly the same temperatures as A at full length.",
+  "target_seconds_per_call": 1000,
+  "ties": "NONE/singletons",
+  "tuning": [
+    {
+      "attempt": 0,
+      "base_temperature": 8.0,
+      "ladder": [
+        [
+          6,
+          8.0
+        ],
+        [
+          10,
+          8.0
+        ],
+        [
+          16,
+          8.0
+        ],
+        [
+          25,
+          8.0
+        ],
+        [
+          40,
+          8.0
+        ],
+        [
+          64,
+          8.0
+        ],
+        [
+          136,
+          8.0
+        ],
+        [
+          136,
+          4.0
+        ],
+        [
+          136,
+          2.0
+        ],
+        [
+          136,
+          1.0
+        ],
+        [
+          136,
+          0.5
+        ],
+        [
+          136,
+          0.2
+        ]
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09615384615384616,
+        0.5949367088607594,
+        0.40384615384615385,
+        0.5,
+        0.46153846153846156,
+        0.3924050632911392
+      ],
+      "seconds": [
+        15.98049429198727,
+        16.12416474998463
+      ]
+    },
+    {
+      "attempt": 1,
+      "base_temperature": 16.0,
+      "ladder": [
+        [
+          6,
+          16.0
+        ],
+        [
+          10,
+          16.0
+        ],
+        [
+          16,
+          16.0
+        ],
+        [
+          25,
+          16.0
+        ],
+        [
+          40,
+          16.0
+        ],
+        [
+          64,
+          16.0
+        ],
+        [
+          136,
+          16.0
+        ],
+        [
+          136,
+          8.0
+        ],
+        [
+          136,
+          4.0
+        ],
+        [
+          136,
+          2.0
+        ],
+        [
+          136,
+          1.0
+        ],
+        [
+          136,
+          0.4
+        ]
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.01282051282051282,
+        0.012658227848101266,
+        0.24358974358974358,
+        0.4873417721518987,
+        0.3974358974358974,
+        0.4810126582278481,
+        0.1858974358974359,
+        0.2468354430379747
+      ],
+      "seconds": [
+        14.706852708011866,
+        14.698471834009979
+      ]
+    },
+    {
+      "attempt": 2,
+      "base_temperature": 32.0,
+      "ladder": [
+        [
+          6,
+          32.0
+        ],
+        [
+          10,
+          32.0
+        ],
+        [
+          16,
+          32.0
+        ],
+        [
+          25,
+          32.0
+        ],
+        [
+          40,
+          32.0
+        ],
+        [
+          64,
+          32.0
+        ],
+        [
+          136,
+          32.0
+        ],
+        [
+          136,
+          16.0
+        ],
+        [
+          136,
+          8.0
+        ],
+        [
+          136,
+          4.0
+        ],
+        [
+          136,
+          2.0
+        ],
+        [
+          136,
+          0.8
+        ]
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.012658227848101266,
+        0.5641025641025641,
+        0.5443037974683544,
+        0.4807692307692308,
+        0.2911392405063291,
+        0.3076923076923077,
+        0.04430379746835443
+      ],
+      "seconds": [
+        14.975859957979992,
+        15.016343624971341
+      ]
+    }
+  ],
+  "utc": "2026-11-16T19:13:00.471506+00:00",
+  "warm_keys": [
+    {
+      "bytes": 2156,
+      "path": "generated/dt1336/inputs/en25_1309001.warm",
+      "sha256": "5283b5909b46e6d5f7f5446ada4b8f1ef48fcb88cc13dcf5ed11288a19dfe1c0"
+    },
+    {
+      "bytes": 2156,
+      "path": "generated/dt1336/inputs/en25_1309002.warm",
+      "sha256": "6ee4a1644d62e81e5bb93637d533d6a16a2e4f7c88996bdbac4e1671ccd2a098"
+    },
+    {
+      "bytes": 2184,
+      "path": "generated/dt1336/inputs/en50_1309001.chronological.warm",
+      "sha256": "b7090b35e12d9b7212675b218d1784dbf511965004c67636636caaf47825d5ba"
+    },
+    {
+      "bytes": 2184,
+      "path": "generated/dt1336/inputs/en50_1309001.prefix.warm",
+      "sha256": "f6a00ccd9ee609c85fcde4130bfd234b973bdc453ffc920974a0a80859f146a1"
+    },
+    {
+      "bytes": 2156,
+      "path": "generated/dt1336/inputs/en50_1309001.warm",
+      "sha256": "d0a4ae9a29df948f11781df51120f0af5f031101bb72f6815ea1e148909cbbf0"
+    },
+    {
+      "bytes": 2184,
+      "path": "generated/dt1336/inputs/en50_1309002.chronological.warm",
+      "sha256": "cf15789fc9fd8a276676e3681fbb39d5b4dfcde890a72dabea1476ad6abda393"
+    },
+    {
+      "bytes": 2184,
+      "path": "generated/dt1336/inputs/en50_1309002.prefix.warm",
+      "sha256": "d1b809f520c7556bbb263de314d09d9702771caef0710e8f00615f36d87ed429"
+    },
+    {
+      "bytes": 2156,
+      "path": "generated/dt1336/inputs/en50_1309002.warm",
+      "sha256": "f04d48a6c7d20f6550f198ded5168e5b6e420658665a50d406243b4e1e533658"
+    },
+    {
+      "bytes": 2156,
+      "path": "generated/dt1336/inputs/fi25_1309001.warm",
+      "sha256": "a1d832ff35849c6640f87d96a38ccf2cb80e73f669f8c9f5b3b253dc337e3b7d"
+    },
+    {
+      "bytes": 2156,
+      "path": "generated/dt1336/inputs/fi25_1309002.warm",
+      "sha256": "e258de65782ce7a454aa3b64860356e92bf038f8dab55d604f79309474998a91"
+    }
+  ],
+  "work_definition": "One local proposal is one1309 proposal unit; exchange cross-evaluations and archive evaluations separately charged by elapsed time. Cached warm keys shared identically across arms; positive warm keys rebuilt with333/158 sweeps.",
+  "workers": 2
+}

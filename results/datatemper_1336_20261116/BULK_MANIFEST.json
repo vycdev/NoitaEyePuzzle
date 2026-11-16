@@ -1,0 +1,29 @@
+{
+  "dependencies": "Python3.12,numpy,scipy,matplotlib(for plots);clang++17; pinned public1283 source and1309 synthetic plants/tables; no new corpus downloads",
+  "file_count": 3686,
+  "regeneration": [
+    "mkdir -p generated/dt1336/{tmp,cache,inputs,answers,outputs}",
+    "cp generated/tc1309/search.cpp generated/dt1336/base.cpp",
+    "cp generated/tc1309/search generated/dt1336/base",
+    "clang++ -O3 -std=c++17 scripts/dt1336_exchange.cpp -o generated/dt1336/exchange",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/dt1336_run.py stage0",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/dt1336_run.py tune",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/dt1336_hot_tune.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/dt1336_run.py pilot",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/dt1336_firstcert.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/dt1336_run.py dev # only if POSITIVE.continue_dev",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/dt1336_plot.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/dt1336_finish.py"
+  ],
+  "scope": "Scientific inputs, outputs, sources, binaries and plot; temporary logs and caches excluded.",
+  "seeds": [
+    1309001,
+    1309002
+  ],
+  "sha256_size_index": {
+    "bytes": 711462,
+    "path": "generated/dt1336/BULK_INDEX.json",
+    "sha256": "e0e30591b889ec3a6741dd6cdfdf50a8418df626531f0f05d5ebf9330a6af062"
+  },
+  "total_bytes": 41803896
+}

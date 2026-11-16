@@ -1,3 +1,25 @@
+<!-- BEGIN_DAILY_STEP1336 -->
+## Daily summary — November 16, 2026, step 1336
+
+We built a practice-puzzle search whose copies exchange keys while reading different amounts of text.
+It reproduced the saved search exactly and passed the small exhaustive sampling and full-size known-answer checks.
+The six half-known English runs returned 6 certified answers, and the quarter-known comparison returned 0 in 12 scheduled runs.
+The frozen pilot rule led to stopping before fresh tests, and the tracked recovery result did not advance.
+The real puzzle stayed untouched, and the next task is to test reversible swaps of the move rows used in a supplied prefix on the same25% synthetic plants.
+<!-- END_DAILY_STEP1336 -->
+
+<!-- BEGIN_DATATEMPER_1336 -->
+## Step1336 — DATATEMPER
+
+|Date / Tier1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-16 /1336-CORRECT|Truncated message scores and stationary exchange preserve the exact practice-puzzle objective.|PASS: bitwise1309 replay;42full-score keys;2×1027known-key characters;144-key tiny enumeration, maxTV0.00488<0.06. [Report](DATATEMPER_20261116.md).|
+|2026-11-16 /1336-POWER|Short-prefix replicas can exchange useful keys with full-text replicas at equal total work.|UNCLEAR / STOP: EN50 A/B/C=2/2/2of2 each;25% A/B/C=0/0/0of4each;5,410,560proposals/call,15replicas. Caps UNKNOWN for exclusion; no Eye/fresh gate credit.|
+|2026-11-16 /1336-DIAG|Known prefix dependency and full-score checkpoint curves identify transport bottlenecks.|Post-answer diagnosis only: per-pair swaps, exact moves, prefix coverage, first certificate and score gaps retained; fresh=SKIPPED_RULE. Historical recovery number unchanged.|
+
+NEXT: Test reversible swaps of the move rows used in a supplied prefix on the same25% synthetic plants.
+<!-- END_DATATEMPER_1336 -->
+
 <!-- BEGIN_DAILY_STEP1333 -->
 ## Daily summary — November 16, 2026, step1333
 
