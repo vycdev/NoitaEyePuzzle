@@ -1,0 +1,44 @@
+{
+  "beam_change": "Exactly inherited1324/1327 capacity-only32-to64 widening; unchanged1322 algorithm.",
+  "beam_seconds_cap": 300,
+  "beam_seed": 1327001,
+  "beam_source": {
+    "bytes": 6887,
+    "path": "generated/cr1327/beam.cpp",
+    "sha256": "d4fb2c83bcde981bf2ceaeed12ab3e35de27c5e9590074c46bec24ce3ba9f362"
+  },
+  "beam_width": 256,
+  "blank_damaged_rows": true,
+  "controls": [
+    "unchanged1332 eager-first-use",
+    "lazy random feasible-value order"
+  ],
+  "lazy_reuse": "Reuse Stage0 pilot after exact fixed-row equality check: blank rows are erased before search, and warm names are discarded. The two starts thus specify identical lazy problems.",
+  "no_answer_names": true,
+  "same_fixed_rows": true,
+  "sources": [
+    {
+      "bytes": 8768,
+      "path": "scripts/lz1333_search.cpp",
+      "sha256": "53915ccf4fb58c7a35f47dcb6b8d75834fe4872e324e752567ffa98914d6f04a"
+    },
+    {
+      "bytes": 5408,
+      "path": "scripts/lz1333_basin.py",
+      "sha256": "12ce4a1d2e9c5c5615d4309cad99c1faf7eeabb1915895c76917a6cd109b94c8"
+    },
+    {
+      "bytes": 8028,
+      "path": "scripts/pd1332_search.cpp",
+      "sha256": "b8716b764fd47335afb4e5188999cb164ea001194b796623ef0ed722f9014fc3"
+    },
+    {
+      "bytes": 6887,
+      "path": "scripts/mf1322_beam.cpp",
+      "sha256": "78d52b7731a1f05867dd02717d44b6293f5e1c18e43c33564c98cf300ca2400a"
+    }
+  ],
+  "stage1_search_seconds": 300,
+  "success": "certified>=1007 at k>=8 in either language while eager control fails same cell",
+  "utc": "2026-11-16T18:15:10.175637+00:00"
+}

@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1333 -->
+## Daily summary — November 16, 2026, step1333
+
+We built a practice-puzzle search that decides only the parts of each letter move needed by a known read.
+It passed every small and full-size completion check and found all four small-puzzle answers.
+The timed ladder and matched controls did not establish the required recovery with eight moves missing.
+The larger development and fresh tests stopped under the declared rule, leaving the recovery frontier unchanged.
+Only partial practice text was read, and the real puzzle stayed untouched; the next task is to constrain two unresolved entries together.
+<!-- END_DAILY_STEP1333 -->
+
 <!-- BEGIN_DAILY_STEP1332 -->
 ## Daily summary — November 16, 2026, step1332
 
@@ -29417,3 +29427,43 @@ Tracked row:2026-11-16|1332|exact first-use prefix DFS|43 cards,L1249,A27,names 
 
 NEXT: Build exact propagation across two unresolved letter moves before branching, starting with the English eight-row first-use bottleneck and a tiny exhaustive oracle.
 <!-- END_PREFIXDFS_1332 -->
+
+
+<!-- FOLDED1333 notes/pending/step1330_IDEAS_ROWS.md 93150ccfeb7518859ce308c233505a136a50e6a9275c1248208f69f4671bb42b -->
+# Step 1330 pending Tier 1 rows
+
+Exact SAT passed complete tiny solution-set checks and all four full-size planted-key round trips, but solved 0/4 W8/free whole-text cases when starting names were supplied. The names-unknown, null, fresh and 75%-known stages were skipped under the required gate; readable synthetic prose appeared only in supplied-key controls, with no new recovery or Eye/gate credit.
+
+|Date|Step / Tier|Idea / family|Result|Tracked known-letter number / budget|Evidence|
+|---|---|---|---|---|---|
+|2026-11-16|1330 / Tier 1|EXACTMOVES v1 binary CaDiCaL SAT;29-card,A27,W8/free,T0identity,no-double,readers supplied|UNCLEAR: names supplied 0/4 exact keys at cap; tiny set equality 297,176 candidates;36 known-key messages pass|Whole1027/1027 supplied; required known-letter number unestablished;1200s/case,2 workers; later stages SKIPPED_RULE|notes/EXACTMOVES_20261116.md;results/exactmoves_1330_20261116/|
+
+No cipher SIGNAL, family exclusion, actual-input authorization or new qualifying names-unknown recovery row. Preserve prior1321/1325 results and the 98%+proven-equivalence owner gate unchanged.
+
+NEXT: Test a bidirectional card-trajectory propagator on these four names-supplied whole-text plants, starting with fixed-component controls.
+
+
+<!-- FOLDED1333 notes/pending/step1331_IDEAS_ROWS.md 6965bd66711556b3bdaf92061d0e18459bf9ee23c13209cd9b412fc342a86b87 -->
+# Step1331 — pending Tier1 rows for lane1
+
+LAWPLACE2 replayed the prior protocol, diagnosed weak tail and joint coverage, and froze a balanced eight-book calibration with central 99.5% marginal intervals before a 120-packet fresh pilot. The fresh gate failed with 116/120 own-law acceptances, closing the return-count line with zero Eye reads; no readable Eye text appeared.
+
+|Tier|ID|Idea and result|Control and limit|Receipt|
+|---|---|---|---|---|
+|1|LAWPLACE2-DIAG1331|Nine prior misses: fiveG2/twoF/twoR; median book shift0.0923 IQR; systematic book shift unproved.|3,600 existing packets,24 LOBO folds, union135–149/150; two books/language.|[Diagnosis](LAWPLACE2_20261116.md)|
+|1|LAWPLACE2-GATE1331|**Fresh gate FAIL; return-count line closed. Zero Eye reads; no new Eye counts, percentiles or A/B/C verdict.** Own-law EN/FI: L1249 8/10, W4 10/10, W8 10/10, GEN-N 10/10, GEN-W4 10/9, C0nd 10/9.|7,200 balanced calibration packets; frozen99.5% marginals; fresh120 on four alias-checked books; C0nd accepted by L1249: 0/0 (limit 1/10); L1249 accepted by GEN-N: 0/4 (limit 3/10).|[Pilot](../results/lawplace2_1331_20261116/STAGE2.json)|
+
+NEXT: Validate solver recovery on fresh random-reader practice packets as a reader-layout sensitivity check, without reopening the closed return-count line.
+
+
+<!-- BEGIN_LAZYROWS_1333 -->
+### LAZYROWS — step1333
+
+|Date/Tier/ID|Hypothesis|Expected observation and test|Result and numerical line|
+|---|---|---|---|
+|2026-11-16/Tier1/1333-correctness|Lazy pull-entry decisions preserve all legal prefix explanations.|Structural completion versus catalogue; exact seven-card tuple oracle; supplied true-key physical replay.|PASS:11000 partials,4/17161 exact tuple IDs,2 true43-card keys/1532 known emissions/2054 physical characters.|
+|2026-11-16/Tier1/1333-pilot|Deferring unread move entries removes eager first-use fanout.|3/8/14/all blanks per language,300s/call; measured node growth.|UNCLEAR:power_stop=False;EN N8/N3=84.74, per extra used row=3.034, heuristic all=4.69e+10s; FI N8/N3=0.7845, both rungs capped, all-row completion time not estimable. Capped growth is heuristic, no exclusion.|
+|2026-11-16/Tier1/1333-basin|Lazy search certifies a>=8-row cell where eager fails.|1327 damaged subsets blanked; lazy,eager,random at equal300s;unchanged beam256.|NOTHING for qualifying win;lazy0/6 certificates;Stage1FAIL;from-scratch/fresh/null0/0. No Eye or owner-gate credit.|
+
+Tracked row: 43 cards,L1249,A27,names unknown,readers supplied,766/1027 known: lazy basin0/6 certified;Stage1 FAIL;from-scratch0/0,fresh0/0,null0/0;frontier unchanged. [Report](LAZYROWS_20261116.md). NEXT: Add exact constraints between two unresolved move entries on the same read path, starting with the Finnish three-row stall and the seven-card oracle.
+<!-- END_LAZYROWS_1333 -->

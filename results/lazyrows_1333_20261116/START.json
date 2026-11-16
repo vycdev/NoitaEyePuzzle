@@ -1,0 +1,29 @@
+{
+  "clock": "UTC elapsed, including setup and waits, on nonsleeping Mac",
+  "hard_limit_seconds": 12600,
+  "initial_disk_utc": "2026-11-16T17:48:00Z",
+  "initial_free_bytes": 151961600000,
+  "input_allowlist": [
+    "generated/pd1332/inputs/{tiny,en,fi}.{in,warm}",
+    "generated/cr1327/inputs/{p43_en_75,p43_fi_75,tiny,en_k3,en_k8,en_k14,fi_k3,fi_k8,fi_k14}.json",
+    "generated/cr1327/inputs/{en_k3,en_k8,en_k14,fi_k3,fi_k8,fi_k14}.warm",
+    "generated/cr1327/answers/p43_{en,fi}_75.json",
+    "generated/cr1327/lm_{en,fi}.bin",
+    "scripts/{cr1327,pd1332,mf1322,tq1283}_*",
+    "named predecessor notes/receipts",
+    "ledger/README/map",
+    "notes/pending/*_IDEAS_ROWS.md"
+  ],
+  "no_venv_writes": true,
+  "numerical_threads": 1,
+  "owned": [
+    "scripts/lz1333_*",
+    "generated/lz1333/",
+    "results/lazyrows_1333_20261116/",
+    "notes/LAZYROWS_20261116.md",
+    "lane1 ledger/README/map"
+  ],
+  "start_utc": "2026-11-16T17:48:00+00:00",
+  "synthetic_only": true,
+  "workers": 2
+}

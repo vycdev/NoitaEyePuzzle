@@ -1,0 +1,48 @@
+{
+  "branch_order": "Prefer origins already named with observed glyph when remaining trace is resolved; then unchanged entry, then increasing source. Random-order arm shuffles all feasible values.",
+  "certification": "Legal key; all nine ciphertexts re-encrypt exactly; independent physical replay; supplied prefixes match;>=1007/1027; residual plaintext differences are witnessed ciphertext-equivalent by recovered legal key.",
+  "event_order": "Unchanged1332 increasing clock then body0..8; supplied prefixes only,766 emissions.",
+  "extension": "Exact structural completion to identity,3-cycle or two disjoint swaps; injectivity and reader no-double legality checked after every entry choice. Unqueried entries completed only at a prefix-feasible leaf.",
+  "model": "L1249,43 cards,A27,readers supplied,names unknown,row0 identity",
+  "naming": "Global bijection extended by resolved origins; never supplied or guessed.",
+  "node_definition": "nodes counts extendable entry children actually visited; value_trials includes completion-rejected and known-name-rejected values; calls also include observations.",
+  "projection": "Heuristic exponential growth N8/N3 per added prefix-used blank row; project300s-capped k8 time to all used rows at constant cost/node. Capped N8 is observed work, not a complete tree. Record nominal and effective unknown counts.",
+  "seeds": {
+    "search_en": 1333001,
+    "search_fi": 1333002,
+    "validation": "1333000+n"
+  },
+  "sources": [
+    {
+      "bytes": 8768,
+      "path": "scripts/lz1333_search.cpp",
+      "sha256": "53915ccf4fb58c7a35f47dcb6b8d75834fe4872e324e752567ffa98914d6f04a"
+    },
+    {
+      "bytes": 12030,
+      "path": "scripts/lz1333_run.py",
+      "sha256": "461532debc069de0b8feec50f58b79932431a1b19389014a94a023dd281e0eaf"
+    },
+    {
+      "bytes": 8104,
+      "path": "scripts/cr1327_search.cpp",
+      "sha256": "b3c641242d9e384c43c1a2663eda87a487fedd6dd65f026a5b9017c5528c8e07"
+    },
+    {
+      "bytes": 8028,
+      "path": "scripts/pd1332_search.cpp",
+      "sha256": "b8716b764fd47335afb4e5188999cb164ea001194b796623ef0ed722f9014fc3"
+    },
+    {
+      "bytes": 6887,
+      "path": "scripts/mf1322_beam.cpp",
+      "sha256": "78d52b7731a1f05867dd02717d44b6293f5e1c18e43c33564c98cf300ca2400a"
+    }
+  ],
+  "stage0": "10000 partials at7,1000 at43 versus full catalogue; seven-card4/17161 oracle; both fully specified true keys pass766. Ladder300s each:1327 damaged subsets3,8,14 blanked,then all prefix-used rows blank.",
+  "stage1": "Same1327 damaged starts; undamaged fixed,damaged blank;300s search/arm,then unchanged1322 beam256 on first prefix-feasible key. Lazy,eager1332,random-lazy. Need certified>=1007 at k>=8 with eager failing.",
+  "stage2": "Only after basin success:2EN+2FI development,1200s/case,up to1000 prefix-feasible keys; then only if>=2/4 certify freeze fresh alias-checked2EN+2FI+shuffled-text null before generation. Fresh3/4 plus null unreadable/capped. No Eye fit.",
+  "stop": "Both k8 unsolved and both all-used projections>120000s:stop after ladder. Otherwise basin.",
+  "trace": "For a read at clock t, trace its reader backward through t prior moves; each step pulls (T[position]+1)%n. Only branch when an entry on this dependency path is undecided.",
+  "utc": "2026-11-16T17:52:47.829923+00:00"
+}

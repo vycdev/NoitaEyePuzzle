@@ -1,0 +1,59 @@
+{
+  "assertion": "Assertion failed: (n<=32&&a<=27&&m<=9), function main, file mf1322_beam.cpp, line 102.",
+  "correction": "Use exact inherited1327 beam.cpp: only row/name capacities and n assertion widen32 to64; algorithm/scoring/width/seed unchanged.",
+  "failed_output_absent": true,
+  "failed_returncode": -6,
+  "failed_tag": "basin_en_k3_lazy_beam",
+  "initial_basin_protocol": {
+    "beam_seconds_cap": 300,
+    "beam_seed": 1327001,
+    "beam_width": 256,
+    "blank_damaged_rows": true,
+    "controls": [
+      "unchanged1332 eager-first-use",
+      "lazy random feasible-value order"
+    ],
+    "lazy_reuse": "Reuse Stage0 pilot after exact fixed-row equality check: blank rows are erased before search, and warm names are discarded. The two starts thus specify identical lazy problems.",
+    "no_answer_names": true,
+    "same_fixed_rows": true,
+    "sources": [
+      {
+        "bytes": 8768,
+        "path": "scripts/lz1333_search.cpp",
+        "sha256": "53915ccf4fb58c7a35f47dcb6b8d75834fe4872e324e752567ffa98914d6f04a"
+      },
+      {
+        "bytes": 4922,
+        "path": "scripts/lz1333_basin.py",
+        "sha256": "8a88c7e230d6ff131453cfcca176dbb554c45883aa559d936ce79e6e3ac6941a"
+      },
+      {
+        "bytes": 8028,
+        "path": "scripts/pd1332_search.cpp",
+        "sha256": "b8716b764fd47335afb4e5188999cb164ea001194b796623ef0ed722f9014fc3"
+      },
+      {
+        "bytes": 6887,
+        "path": "scripts/mf1322_beam.cpp",
+        "sha256": "78d52b7731a1f05867dd02717d44b6293f5e1c18e43c33564c98cf300ca2400a"
+      }
+    ],
+    "stage1_search_seconds": 300,
+    "success": "certified>=1007 at k>=8 in either language while eager control fails same cell",
+    "utc": "2026-11-16T18:13:42.662628+00:00"
+  },
+  "initial_failed_log": {
+    "bytes": 87,
+    "path": "generated/lz1333/tmp/basin_en_k3_lazy_beam.log",
+    "sha256": "ba0d6574ba8225cbfbb9f4c95996bb0067ea0707a66691aa3dd6bf82b8b0e90c"
+  },
+  "kind": "wrong_capacity_beam_build",
+  "log": {
+    "bytes": 87,
+    "path": "generated/lz1333/tmp/beam32_capacity_failure.log",
+    "sha256": "ba0d6574ba8225cbfbb9f4c95996bb0067ea0707a66691aa3dd6bf82b8b0e90c"
+  },
+  "pilot_outputs_unchanged": true,
+  "preservation": "Exact failed log restored from observed output after the successful retry reused its original log path; SHA-256 equals the original pre-retry receipt.",
+  "utc": "2026-11-16T18:15:09.533064+00:00"
+}
