@@ -71,13 +71,22 @@ def fold_pending(ledger):
 def manifest():
     clock('manifest_before')
     files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
+    replay=('import sys; sys.path.insert(0,"scripts"); import lz1333_run as x; '
+            'x.START=x.dt.datetime.now(x.dt.timezone.utc); '
+            'x.G=x.ROOT/"generated/lz1333/replay_bulk"; x.R=x.ROOT/"generated/lz1333/replay_receipts"; '
+            '[p.mkdir(parents=True,exist_ok=True) for p in [x.R]+[x.G/d for d in ("tmp","cache","inputs","outputs")]]; '
+            'x.os.environ.update(TMPDIR=str(x.G/"tmp"),TMP=str(x.G/"tmp"),TEMP=str(x.G/"tmp"),XDG_CACHE_HOME=str(x.G/"cache"),CLANG_MODULE_CACHE_PATH=str(x.G/"cache/clang")); '
+            'x.setup(); x.pilot(); import lz1333_basin as b; '
+            'b.basin() if not x.read(x.R/"STAGE0.json")["power_stop"] else None; '
+            'import lz1333_finish as f; f.audit(); f.manifest()')
+    ast.parse(replay)
     dump('BULK_MANIFEST',dict(files=files,
          regeneration=['/Users/vycdev/eyeloop/venv/bin/python3 scripts/lz1333_run.py setup',
                        '/Users/vycdev/eyeloop/venv/bin/python3 scripts/lz1333_run.py pilot',
                        'If Stage0 admits basin: /Users/vycdev/eyeloop/venv/bin/python3 scripts/lz1333_basin.py',
                        '/Users/vycdev/eyeloop/venv/bin/python3 scripts/lz1333_finish.py finish'],
-         future_replay='In an isolated clone with the allowlisted ignored predecessor packets copied, run one Python process: sys.path.insert(0,"scripts"); import lz1333_run as x; x.START=x.dt.datetime.now(x.dt.timezone.utc); x.setup(); x.pilot(); then, if admitted, import lz1333_basin as b; b.basin(); finally import lz1333_finish as f; f.finish(). This resets only the elapsed-time watchdog origin. Preserve original receipts; timed node counts vary with machine load.',
-         isolated_copy_regeneration_command='/Users/vycdev/eyeloop/venv/bin/python3 -c \'import sys; sys.path.insert(0,"scripts"); import lz1333_run as x; x.START=x.dt.datetime.now(x.dt.timezone.utc); x.setup(); x.pilot(); import lz1333_basin as b; b.basin() if not x.read(x.R/"STAGE0.json")["power_stop"] else None; import lz1333_finish as f; f.finish()\'',
+         future_replay='Use an isolated clone with the allowlisted ignored predecessor packets copied and initially empty replay_bulk/replay_receipts directories. The command resets the watchdog origin and sends experiment outputs to fresh ignored directories; it audits and manifests those outputs without rewriting the historical note or ledger. Settings, budgets and seeds stay fixed. Timed node counts vary with machine load. Historical regeneration commands above describe the original sequence and timestamp.',
+         isolated_copy_regeneration_command="/Users/vycdev/eyeloop/venv/bin/python3 -c '"+replay+"'",
          dependencies=['Python3.12 stdlib','clang++ C++17','existing1327 synthetic inputs and1322 LM tables'],
          seeds=read(R/'PROTOCOL.json')['seeds'],bulk_ignored=True,no_install=True))
 
