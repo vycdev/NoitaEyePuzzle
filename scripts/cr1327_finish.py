@@ -41,6 +41,13 @@ def fold_pending(ledger):
     rows=[]
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
         old=pin(p);body=p.read_text();already=bool(re.search(r'<!-- FOLDED\S* '+re.escape(old['path'])+' '+old['sha256']+r' -->',ledger))
+        def relative_link(match):
+            label,target=match[1],match[2]
+            if not target.startswith('../'):return match[0]
+            path,sep,anchor=target.partition('#');dest=(p.parent/path).resolve()
+            if not dest.is_relative_to(ROOT):return match[0]
+            return '['+label+']('+os.path.relpath(dest,ROOT/'notes')+(sep+anchor if sep else'')+')'
+        body=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',relative_link,body)
         if not already:ledger+='\n\n<!-- FOLDED1327 '+old['path']+' '+old['sha256']+' -->\n'+body.rstrip()+'\n'
         rows.append(dict(**old,already_folded=already));p.unlink()
     event('LEDGER_FOLD',dict(rows=rows));return ledger,rows

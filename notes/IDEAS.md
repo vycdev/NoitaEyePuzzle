@@ -4,8 +4,8 @@
 We built an exact check that finds contradictory card observations using only the supplied practice text.
 It agreed with every possible naming in the small puzzle and reproduced both saved English contradictions.
 Many different move keys passed the supplied text, so a zero-conflict result still needs a full decode certificate.
-The directed repair recovered 0 of six damaged starts and did not beat both comparison methods as required, so the saved-key and fresh tests stopped under the rule.
-The real puzzle stayed untouched, and the next task is to test whether changing two implicated moves together can clear the remaining contradictions.
+Repair failed on all six damaged starts, so the saved-key and fresh tests stopped; the next task is to change two implicated moves together.
+The other lanes also missed their wider-move and reader test requirements, and the real puzzle stayed untouched.
 <!-- END_DAILY_STEP1327 -->
 
 <!-- BEGIN_DAILY_STEP1324 -->
@@ -29351,3 +29351,45 @@ Tracked row:2026-11-16|1327|exact prefix conflict repair+beam256|43 cards,L1249,
 
 NEXT: Test whether jointly changing two culprit-letter moves can remove the remaining exact prefix conflicts, starting with a tiny exhaustive oracle and a supplied-component control.
 <!-- END_CONFLICTREPAIR_1327 -->
+
+
+<!-- FOLDED1327 notes/pending/step1325_IDEAS_ROWS.md 8f1050bbb2cb6d5d49fcee4f6a44b52275fd46060f92aba6b6ca2f9e368b4257 -->
+Assignment rounding passes 2,000 seven-card optimum checks and retains all 89 previously recovered used W4 rows, but the widened whole-text pilot certifies 0/4. The 3/4 prerequisite fails, so no 75% or null calls were launched and no Eye-input credit is claimed.
+
+|Date|Step|Tier|Idea / scope|Outcome|Evidence|
+|---|---|---|---|---|---|
+|2026-11-16|1325|Tier 1|ASSIGNROUND: 29-card W8/free move assignment rounding, names unknown, supplied floor(29j/27) readers|Correctness PASS; W4 89/89 row no-loss; whole text 0/4 certified; 75% SKIPPED_RULE; bounded solver result, no exclusion or SIGNAL|[report](ASSIGNROUND_20261116.md); [receipts](../results/assignround_1325_20261116/PILOT.json)|
+
+Tracked-number row: 2026-11-16 / 1325 / 1283 smoother + assignment rounding + annealer / W8/free unknown names,29/A27 / 75% not established / 1200s core budget; outer max1203.8s,2 workers / no qualifying new free-move row.
+
+NEXT: Test move-density-matched smoother priors on fresh W8 whole-text plants, with card names supplied.
+
+
+<!-- FOLDED1327 notes/pending/step1328_IDEAS_ROWS.md 189ef4408a3eec727ad1f5315484356052c500331a9a4df52ccc7db5a1e489af -->
+# Step 1328 — SHORTGAP lane 3 hand-off
+
+The frozen short-gap test remains unpowered: correct-spacing L1249 detection is EN 6/10 and FI 4/10 after development chose G24/unit at 4/10 and 3/10. Stage2 was stopped with zero Eye ciphertext reads, so this run supplies no reader-layout verdict, width exclusion or readable text.
+
+|Tier|Idea|Evidence and scope|Result|
+|---|---|---|---|
+|1|Short-gap evenly spaced-reader depletion, eight dev options|Counter/sampler/physical checks pass; untestable spacings reported; pre-fresh freeze; [report](SHORTGAP_20261116.md)|UNKNOWN / unpowered; no Eye scan|
+|1|No-double conditioning creates spacing-dependent depletion|50 C0nd and50 generic packets/language plus unrestricted-row pairs; conditioned mean subtracted; fresh500-per-null/language maxT|Descriptive bias diagnostic; no new cipher SIGNAL|
+|1|Fresh G24/unit layout identification|L1249 identified EN 6/10, FI 4/10; W4 detected 7/10,6/10; W8 4/10,5/10; C0nd flags 0/10,0/10; generic flags 0/10,1/10 (EN,FI)|Mandatory bilingual8/10 power rule fails; fact63; no key/recovery/Tier2 credit|
+
+NEXT: Test a joint return-gap and position-phase layout discriminant on fresh synthetic plants, with no Eye access until correct-spacing power passes.
+
+
+<!-- FOLDED1327 notes/pending/step1329_IDEAS_ROWS.md 785a38a7a64cc17f68143d221f92e98051d669d153ea0afcd1d0ce9e984e02c3 -->
+# Step1329 — LAWPLACE, lane3
+
+LAWPLACE calibrated 3,600 synthetic packets and tested 120 fresh packets, but own-law coverage failed in L1249/fi 8/10, GEN-W4/en 7/10. The required stop left Eye placement and A/B/C unmeasured, with zero Eye reads and no readable Eye text.
+
+|Tier1 row|Hypothesis|Test / numerical line|Result|
+|---|---|---|---|
+|LAWPLACE1329-correctness|The fixed forbidden-gap counter and supplied-key samplers preserve reset histories and glyph invariance.|ArchivedF57; committedEyeF138 receipt-only;12 sampler round trips,4 pure-rotationF0,16,432 physical chars.|PASS; no Eye decode.|
+|LAWPLACE1329-calibration|A four-count rectangle transfers between disjoint books before Eye placement.|3,600 dev +120 fresh; own EN/FI /10: L1249 10/8, W4 9/10, W8 10/9, GEN-N 10/9, GEN-W4 7/10, C0nd 10/9; C0nd accepted by L1249: EN 1/10, FI 0/10 (limit 1/10; pass); L1249 accepted by GEN-N: EN 0/10, FI 0/10 (limit 3/10; pass).|UNCLEAR / FAIL_OWN_LAW_COVERAGE; L1249/fi 8/10, GEN-W4/en 7/10; zero Eye reads.|
+|LAWPLACE1329-hand-off|Compatible practice priors guide synthetic solver tests.|This failed calibration does not establish that any 3j law, random-reader law or free-move prior fits or fails the Eyes. Lanes 1–2 retain their existing laws only as practice baselines; no replacement plant law, layout/width cut or frozen Eye recovery permission follows.|No family exclusion, spacing identification, Tier2 or recovery-gate credit.|
+
+[Report](LAWPLACE_20261116.md); [pilot](../results/lawplace_1329_20261116/STAGE1.json); [audit](../results/lawplace_1329_20261116/AUDIT.json). Shared ledgers/maps untouched.
+
+NEXT: Diagnose cross-book own-law coverage of the failed return-count calibration on fresh synthetic plants before any Eye placement rerun.

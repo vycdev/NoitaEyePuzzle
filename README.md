@@ -16,4 +16,6 @@
 
 [TCCOLLECT](notes/TCCOLLECT_20261116.md) records three terminal29-card plants passing98% plus equivalence (3079/3081 characters); the fourth plant and both nulls remain ungraded. This earns no83-card or owner-gate credit.
 
+[ASSIGNROUND](notes/ASSIGNROUND_20261116.md) certified 0/4 wider-move whole-text plants, so its 75% stage stopped. [SHORTGAP](notes/SHORTGAP_20261116.md) and [LAWPLACE](notes/LAWPLACE_20261116.md) failed their reader-test calibration requirements; neither ran its Eye scan.
+
 NEXT: Test whether jointly changing two culprit-letter moves can remove the remaining exact prefix conflicts, starting with a tiny exhaustive oracle and a supplied-component control.
