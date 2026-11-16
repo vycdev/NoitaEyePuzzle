@@ -24,10 +24,11 @@ The smoother, LM, evaluator, mutation rates, conjugation moves and annealing sch
 
 |Date|Step|Solver/family tracked row|Known letters needed|Budget/result|
 |---|---|---|---|---|
-|2026-11-16|1325|1283 smoother + assignment rounding + annealer; W8/free, unknown names, 29 cards/A27|not established at 75%; full text supplied in pilot|1200s inclusive/call; 0/4 pilot certificates; no new qualifying free-move row|
+|2026-11-16|1325|1283 smoother + assignment rounding + annealer; W8/free, unknown names, 29 cards/A27|not established at 75%; full text supplied in pilot|1200s core budget; outer max1203.8s; 0/4 pilot certificates; no new qualifying free-move row|
 
 Sources: unused alias-checked public Wikisource narratives, with the unchanged 1321 generator geometry; reservation checks cover 1,660 prior metadata records including 1298/1313/1315/1319/1321. Gutenberg HTTP503 failures were preserved before the public-source fallback. The broken shared Python link was bypassed with a task-local pinned Python3.12.16 runtime, reusing existing NumPy2.5.4/SciPy1.18.1; no global or shared-environment edits. See ENVIRONMENT.json, RESERVATIONS_pilot.json, STAGE0.json, PILOT.json, TRUE_ROW_RANKS.json, AUDIT.json and BULK_MANIFEST.json.
 
 Start 2026-11-16 16:08:30 UTC; initial free disk 46.92 GiB; no launch below 6 GiB. At most two numerical workers, background priority; timed native children reaped. CLOSE.json records final elapsed time and disk. All new writes are task-owned; historical records and lane-1 shared ledgers remain unchanged.
+Budget audit: solver-core clocks were 1197.1–1197.7s; observed launch-to-reap times were 1199.2–1203.8s. The two free wrappers exceeded 1200s by 3.8s including imports/scheduling. All selected candidates were found earlier; all fail replay and earn no recovery credit. See BUDGET_AUDIT.json.
 
 NEXT: Test move-density-matched smoother priors on fresh W8 whole-text plants, with card names supplied.

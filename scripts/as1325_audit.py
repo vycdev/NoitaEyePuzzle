@@ -40,6 +40,12 @@ def run():
   for e in w:
    count+=1 if e['event']=='launch'else-1;peak=max(peak,count);assert 0<=count<=2
   assert count==0
+  timing=[]
+  for e in w:
+   if e['event']!='reap':continue
+   o=read(G/'outputs'/(e['tag']+'.json'))
+   timing.append(dict(tag=e['tag'],solver_seconds=o['seconds'],launch_to_reap_seconds=e['seconds'],planned_call_budget=1200,observed_outer_excess_seconds=max(0,e['seconds']-1200),selected_at_native_seconds=o['selected_at_native_seconds'],native_seconds=o['native_seconds'],selected_by_process_seconds_upper_bound=e['seconds']-o['native_seconds']+o['selected_at_native_seconds'],certificate=o['certificate']))
+  dump('BUDGET_AUDIT',dict(utc=utc(),rows=timing,interpretation='Core solver clocks start after dependency imports. Free launch-to-reap observations exceed1200s by3.8s; core clocks are1197.1–1197.7s. Every selected candidate was found before1200s and fails physical replay. No qualifying or owner-gate credit. Do not label these strictly inclusive1200s process calls.',research_rule='No reruns or tuning; failed whole-text gate stops Stage2/3.'))
  else:peak=0
  # Bytewise preservation of the original native program outside randomrow.
  base=(ROOT/'scripts/hw1321_search.cpp').read_text();now=(ROOT/'scripts/as1325_search.cpp').read_text()
