@@ -189,4 +189,36 @@ def summarize():
     dump('VERDICT',dict(rung='3/8',known=sum(fraction_counts(3,8)),languages=langs,pooled=dict(certified=k,runs=12,rate=k/12,wilson95=wilson(k,12)),GO=go,extra_eligible=k>=6,job_requested=False,rows=rows,limit='Development practice books, repeated seeds within four plants; Wilson intervals are descriptive run-level intervals and ignore within-plant dependence. Certificate rate is not a fresh98% success rate.'))
     clock('stage1_summary_after');checkpoint('3 eighths restart rate and GO decision')
 
+def audit():
+    clock('audit_before')
+    from types import SimpleNamespace
+    tables=model_tables()
+    # Frozen independent physical projection, with the same bit-exact arrays
+    # held in memory instead of unpacking their NPZ archive at every letter.
+    ns=dict(globals());ns['np']=SimpleNamespace(load=lambda path:tables[read_language(path)],argmax=np.argmax)
+    defs(ROOT/'scripts/tq1283_replay.py',{'projection'},ns)
+    checked=[]
+    for row in run_rows():
+        path=ROOT/row['output']['path'];assert pin(path)==row['output']
+        p=read(G/'inputs'/(row['input']+'.json'));out=read(path);ans=read(G/'answers'/(row['input']+'.json'))
+        replay=ns['projection'](p,out['key'])
+        assert replay['text']==out['plaintext']
+        assert abs(replay['objective']-out['objective'])<1e-7
+        assert replay['reader_hits']==out['reader_hits'] and replay['crib_hits']==out['crib_hits']
+        assert all(row[k]==v for k,v in grade(p,ans,out).items())
+        checked.append(dict(tag=row['tag'],projection_exact=True,certificate=row['certified'],physical_reencrypt=row['certified']))
+    kids=[json.loads(s) for s in (R/'CHILDREN.jsonl').read_text().splitlines()]
+    assert sorted(x['pid'] for x in kids if x['event']=='launch')==sorted(x['pid'] for x in kids if x['event']=='reap')
+    for p in read(R/'PROTOCOL.json')['pins']:assert pin(ROOT/p['path'])==p
+    assert pin(G/'search')==read(R/'PROTOCOL.json')['binary']
+    dump('AUDIT',dict(status='PASS',rows=checked,all_controller_children_reaped=True,native_cleanup='Pinned solve finally kills and waits for its native child on interruption; no unrelated process inspection.',frozen_pins_unchanged=True))
+    files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(x in ('cache','tmp') for x in p.relative_to(G).parts) and p.name!='.gitignore']
+    dump('BULK_MANIFEST',dict(files=files,dependencies='Python3.12.15/numpy/scipy/clang++; macOS Apple Silicon; numerical threads1',regeneration=[f'{PY} -B scripts/mr1338_run.py stage0',f'{PY} -B scripts/mr1338_run.py prepare_pilot',f'{PY} -B scripts/mr1338_run.py positive',f'{PY} -B scripts/mr1338_run.py pilot',f'{PY} -B scripts/mr1338_run.py audit'],build='TMPDIR=generated/mr1338/tmp CLANG_MODULE_CACHE_PATH=generated/mr1338/cache/clang clang++ -O3 -std=c++17 scripts/tt1298_search.cpp -o generated/mr1338/search',limit='Timed search varies with load; sealed proposals/output hashes are observations. Fixed-proposal Stage0 replay is exact. Practice inputs regenerate from pinned public bodies and seeds.'))
+    clock('audit_after');checkpoint('independent final replay and bulk manifest')
+
+def read_language(path):
+    name=Path(path).name
+    assert name in ('lm_en.npz','lm_fi.npz')
+    return name[3:5]
+
 if __name__=='__main__': globals()[sys.argv[1]]()
