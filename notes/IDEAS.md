@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1340 -->
+## Daily summary — November 16, 2026, step1340
+
+We tested a solver that tracks each card through practice messages with three quarters of the letters supplied.
+The small checks matched exhaustive counting, and the saved English case with three missing moves has fifteen possible keys.
+The stronger pruning completed the eight-move tests, but the larger searches did not meet the rule for further decoding.
+The declared rule stopped development decoding and fresh trials, so no new readable answer or recovery milestone appeared.
+The real puzzle stayed untouched, and the next useful experiment is to change which unresolved card relation the solver tries first.
+<!-- END_DAILY_STEP1340 -->
+
 <!-- BEGIN_DAILY_STEP1336 -->
 ## Daily summary — November 16, 2026, step 1336
 
@@ -29535,3 +29545,30 @@ NEXT: Factor unused letter moves out of TRAJPROP, complete them legally, and rer
 The selected repaired S3 maps leave glyphs 28 and 35 isolated in an 81+1+1 union, and none of 940 certified S3 repairs connects all 83 glyphs; U connects 83 but depends on window 17. Fresh transitive controls connect only 8/20, 7/20 and 6/20, so the mandated power gate fails and the notebook records a descriptive limitation instead of a new orbit fact or solver cut.
 
 NEXT: Power a test of U window17's literal-copy premise with fresh edited-copy and no-copy plants before revisiting an A83 claim.
+
+
+<!-- FOLDED1340 notes/pending/step1338_IDEAS_ROWS.md 2ed63b35508c7a9abf161a103114e52be6921dad9f3138ae457ed5fcd535e36e -->
+# Step 1338 — lane 3 pending ledger rows
+
+The unchanged puzzle solver certified 0/6 English and 1/6 Finnish development restarts with three eighths of each message supplied. The 50% control certified twice; no fresh job was requested, and no Eye ciphertext was accessed.
+
+|ID|Hypothesis / expected observation|Test|Result|Numbers / scope|
+|---|---|---|---|---|
+|MR1338-A|The frozen p29 L1249 puzzle solver certifies often enough at 3/8 for independent fresh restarts.|2 EN + 2 FI reused practice plants, 3 seeds each, 1,200 s/call, 2 workers; positive EN 50%, 2 seeds first.|NOTHING (bounded pilot)|EN 0/6, FI 1/6; median correct 513.5/577 of 1,027; positive 2/2; STOP; zero Eye/owner-gate/p83 credit.|
+
+Report: [MIDRUNG](MIDRUNG_20261116.md). Receipts: `results/midrung_1338_20261116/`. No shared ledger or map was edited.
+
+
+<!-- BEGIN_TRAJLAZY_1340 -->
+### TRAJLAZY — step1340
+
+|Date / Tier1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-16 /1340-CORRECT|Trajectory pruning with unknown bijective names preserves exactly the L1249 prefix-puzzle keys.|PASS:tiny full sets72/30/9/4;4/17161 toy tuples;10000 partials5118/4882;18messages/2054characters;EN3all15keys;116272 root entries and4999696 mirror pairs.|
+|2026-11-16 /1340-POWER|Pruning every lazy entry choice should solve both k14 cells and at least one all-row cell, admitting suffix decoding.|UNCLEAR / STOP:EN3/8exhaust15/206640full keys;FI3/8/14exhaust;larger English/all-row cells failGO at300/1200s. Stage2/fresh/null0/0, no certificate/readable decode or qualifying recovery number. Caps UNKNOWN for exclusion.|
+|2026-11-16 /1340-FACTOR|Unread move rows can be counted independently without retaining duplicate prefix explanations.|PASS:672tiny keys=12×56;v2EN8count206640matches preserved full v1 enumeration15×13776. This is a counting/storage correction, not language recovery.|
+
+Tracked row:2026-11-16/1340;TRAJLAZYv2,L1249,p43,A27,readers supplied,names unknown;766/1027known;300s3/8/14,1200sall,2workers;Stage1STOP,frontier unchanged. [Report](TRAJLAZY_20261116.md).
+
+NEXT: Test inverse and trajectory-state MRV branching against the fixed lazy order on the English fourteen-row development cell.
+<!-- END_TRAJLAZY_1340 -->

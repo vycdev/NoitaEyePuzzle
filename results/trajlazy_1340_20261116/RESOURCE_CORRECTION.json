@@ -1,0 +1,12 @@
+{
+  "cause": "The first Stage1 EN8 run enumerated an unused blank row and retained/repeatedly rewrote206640 independent full keys. Its controller was interrupted during redundant Python replay after every native child had exited. All original outputs are preserved.",
+  "controller_interruption": "Ctrl-C after all native children were reaped; Python was redundantly replaying206640 keys.",
+  "process_list_attempt": "Task-scoped pgrep was unavailable (sysmond missing); controller was interrupted via its owned exec session after children had exited.",
+  "scientific_correctness_failure": false,
+  "stage0_preserved": true,
+  "utc": "2026-11-16T22:14:18.512406+00:00",
+  "v1_en8_child_reaped_seconds": 141.03329712501727,
+  "v1_en8_exhaustive_keys": 206640,
+  "v1_en8_receipt_bytes": 689169391,
+  "v2_change": "At most256 stored examples; ladder-only independent unused-row completion counts, validated on a tiny full key set and against the exact206640-key v1 EN8 result. Search constraints unchanged."
+}
