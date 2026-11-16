@@ -1,0 +1,27 @@
+{
+  "current": {
+    "bytes": 21832,
+    "path": "scripts/as1325_run.py",
+    "sha256": "cddbc56640ad5e57e51028ce5e1b9640e50220751eb4cb82940c8c4ef4e5a87d"
+  },
+  "frozen": {
+    "bytes": 21827,
+    "path": "scripts/as1325_run.py",
+    "sha256": "7deb4db6cc9ce46c68715b375893914e1aefefaa18f3d99fe4a211773faa9cda"
+  },
+  "issue": "NumPy int64 assignment_correct_entries in post-answer row diagnostic cannot serialize to JSON.",
+  "outputs": [
+    {
+      "bytes": 44204,
+      "path": "generated/as1325/outputs/whole_W8_en.json",
+      "sha256": "f77dca59aadfd04b00fe0309c27dedae0673280f3237e6684fee96c2308671cf"
+    },
+    {
+      "bytes": 44306,
+      "path": "generated/as1325/outputs/whole_W8_fi.json",
+      "sha256": "bd85e2461b4e5fda70e593873d09eeebfc544a7da7a6e74ecf96233905446aff"
+    }
+  ],
+  "repair": "Convert this diagnostic count to Python int; exact same seal-pinned W8 outputs graded. No solver, smoother, rounding, budget, source, selection or output changes. Resume only the two never-started free calls.",
+  "utc": "2026-11-16T16:38:27.399891+00:00"
+}

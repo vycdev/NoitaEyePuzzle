@@ -1,0 +1,44 @@
+{
+  "LM": [
+    {
+      "bytes": 4415040,
+      "path": "generated/as1325/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/as1325/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  ],
+  "budget_seconds": 1200,
+  "gate": "Whole pilot requires>=3/4 certificates; else stop.75% pass>=3/4 per law; null must be unreadable.",
+  "lambda_freeze": {
+    "bytes": 2505,
+    "path": "results/assignround_1325_20261116/LAMBDA_FREEZE.json",
+    "sha256": "5c6f22cbe74123805d15b55b1773a499574be5ff0ccdce020099af8a31ceba18"
+  },
+  "model": "29 cards,27 letters; unknown names; supplied floor(29j/27) readers; letter0 identity; no adjacent equal outputs; reset nine messages.",
+  "null": "75% prefix supplied from shuffled source, same geometry and model; character-language readability review frozen from1321; legal certificate expected and harmless when text is unreadable.",
+  "priors": "W8: uniform over support<=8 then no-double rejection; free: uniform permutations then no-double rejection. Uniform names.",
+  "readability": "Use unchanged1321 manual review: all nine bodies must contain coherent passages to count readable; scattered short words are insufficient. No numeric threshold selected or tuned.",
+  "rounding": "Exact all-permutation assignment of log marginals plus fixed-point bonus. W8 uses frozen penalty escalation until support<=8; not an exact hard-cardinality optimizer.",
+  "selection": "Unchanged1283 best complete physical candidate byLM else highest objective. Pair outputs hashed/sealed before evaluator reads answers. Synthetic development, no owner-gate or Eye-run credit.",
+  "smoother": "Unchanged1283 prefix-only projected smoother,120s/480sweeps; unchangedLM/annealer/evaluator/seed1283; only native randomrow law changes.",
+  "solver": [
+    {
+      "bytes": 21827,
+      "path": "scripts/as1325_run.py",
+      "sha256": "7deb4db6cc9ce46c68715b375893914e1aefefaa18f3d99fe4a211773faa9cda"
+    },
+    {
+      "bytes": 11848,
+      "path": "scripts/as1325_search.cpp",
+      "sha256": "97eef694b3f261047c310ea7bc10ce3c9581d787760e0cdbc52110c64bd48e2e"
+    }
+  ],
+  "source": "Unchanged1283 tree/copy/edit geometry on fresh alias-checked prose.",
+  "success": ">=1007/1027, legal law-specific key, exact independent9-message physical replay, all supplied letters; certifies all residuals as ciphertext-equivalent.",
+  "utc": "2026-11-16T16:17:58.313399+00:00",
+  "workers": 2
+}
