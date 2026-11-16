@@ -2,8 +2,23 @@
 from mr1338_common import *
 import signal
 
+def historical_pins():
+    old=ROOT/'results/tctime_1298_20261111/BULK_MANIFEST.json'
+    files={p['path']:p for p in read(old)['files']}
+    names=['outputs/en50_seed1_seg1.native_output.at150','outputs/en50_seed1_seg1.native_input','outputs/en50_seed1_seg1.warm','inputs/p29_en.json','inputs/p29_fi.json','answers/p29_en.json','answers/p29_fi.json','inputs/p29_en_known50.json','answers/p29_en_known50.json']
+    checked=[]
+    for name in names:
+        path=ROOT/'generated/tt1298'/name;row=files[str(path.relative_to(ROOT))]
+        assert pin(path)==row,('HISTORICAL_FILE_PIN_MISMATCH',name)
+        checked.append(row)
+    for lang in ('en','fi'):
+        ans=read(ROOT/f'generated/tt1298/answers/p29_{lang}.json')
+        assert legal(ans['key'],29)
+    dump('HISTORICAL_PINS',dict(status='PASS',utc=utc(),manifest=pin(old),rows=checked,known_roundtrip_keys_legal=True,qualification='Direct committed bulk-manifest chain checked during final pilot; original Stage0 already checked frozen source/LM/binary pins and exact replay fields.'))
+
 def stage0():
     clock('stage0_before')
+    historical_pins()
     old = ROOT/'results/tctime_1298_20261111'
     protocol = read(old/'PROTOCOL.json')
     checked=[]
@@ -191,6 +206,7 @@ def summarize():
 
 def audit():
     clock('audit_before')
+    historical_pins()
     from types import SimpleNamespace
     tables=model_tables()
     # Frozen independent physical projection, with the same bit-exact arrays
