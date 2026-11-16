@@ -209,9 +209,14 @@ def audit():
         checked.append(dict(tag=row['tag'],projection_exact=True,certificate=row['certified'],physical_reencrypt=row['certified']))
     kids=[json.loads(s) for s in (R/'CHILDREN.jsonl').read_text().splitlines()]
     assert sorted(x['pid'] for x in kids if x['event']=='launch')==sorted(x['pid'] for x in kids if x['event']=='reap')
+    live=set();peak=0
+    for x in kids:
+        if x['event']=='launch':live.add(x['pid']);peak=max(peak,len(live))
+        else:live.remove(x['pid'])
+    assert not live and peak<=2
     for p in read(R/'PROTOCOL.json')['pins']:assert pin(ROOT/p['path'])==p
     assert pin(G/'search')==read(R/'PROTOCOL.json')['binary']
-    dump('AUDIT',dict(status='PASS',rows=checked,all_controller_children_reaped=True,native_cleanup='Pinned solve finally kills and waits for its native child on interruption; no unrelated process inspection.',frozen_pins_unchanged=True))
+    dump('AUDIT',dict(status='PASS',rows=checked,all_controller_children_reaped=True,peak_workers=peak,native_cleanup='Pinned solve finally kills and waits for its native child on interruption; no unrelated process inspection.',frozen_pins_unchanged=True))
     files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(x in ('cache','tmp') for x in p.relative_to(G).parts) and p.name!='.gitignore']
     dump('BULK_MANIFEST',dict(files=files,dependencies='Python3.12.15/numpy/scipy/clang++; macOS Apple Silicon; numerical threads1',regeneration=[f'{PY} -B scripts/mr1338_run.py stage0',f'{PY} -B scripts/mr1338_run.py prepare_pilot',f'{PY} -B scripts/mr1338_run.py positive',f'{PY} -B scripts/mr1338_run.py pilot',f'{PY} -B scripts/mr1338_run.py audit'],build='TMPDIR=generated/mr1338/tmp CLANG_MODULE_CACHE_PATH=generated/mr1338/cache/clang clang++ -O3 -std=c++17 scripts/tt1298_search.cpp -o generated/mr1338/search',limit='Timed search varies with load; sealed proposals/output hashes are observations. Fixed-proposal Stage0 replay is exact. Practice inputs regenerate from pinned public bodies and seeds.'))
     clock('audit_after');checkpoint('independent final replay and bulk manifest')
