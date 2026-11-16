@@ -1,0 +1,367 @@
+{
+  "initial_plan": {
+    "go": "k8 certifies both languages in300s, control uncertified and larger sets or more nodes at equal time. Otherwise STOP. Larger ladder cells are descriptive and do not override k8 GO.",
+    "inputs": "Exact1343 plants,nested damaged sets and no-repeat prefix-preserving shuffled suffixes;253of1027supplied,names unknown.",
+    "jobs": [
+      {
+        "cap": 300,
+        "control": false,
+        "k": 8,
+        "language": "en"
+      },
+      {
+        "cap": 300,
+        "control": true,
+        "k": 8,
+        "language": "en"
+      },
+      {
+        "cap": 300,
+        "control": false,
+        "k": 8,
+        "language": "fi"
+      },
+      {
+        "cap": 300,
+        "control": true,
+        "k": 8,
+        "language": "fi"
+      },
+      {
+        "cap": 1200,
+        "control": false,
+        "k": 14,
+        "language": "en"
+      },
+      {
+        "cap": 1200,
+        "control": true,
+        "k": 14,
+        "language": "en"
+      },
+      {
+        "cap": 1200,
+        "control": false,
+        "k": 14,
+        "language": "fi"
+      },
+      {
+        "cap": 1200,
+        "control": true,
+        "k": 14,
+        "language": "fi"
+      },
+      {
+        "cap": 1200,
+        "control": false,
+        "k": 26,
+        "language": "en"
+      },
+      {
+        "cap": 1200,
+        "control": true,
+        "k": 26,
+        "language": "en"
+      },
+      {
+        "cap": 1200,
+        "control": false,
+        "k": 26,
+        "language": "fi"
+      },
+      {
+        "cap": 1200,
+        "control": true,
+        "k": 26,
+        "language": "fi"
+      }
+    ],
+    "score": "Unchanged1322:64/legal emission+20/supplied match+conditional1-4gram LM. Chronological emission beam; move ties stay within one text/name node. Shared row domains in union-of-products retain all correlations.",
+    "seed_en": 1343100,
+    "seed_fi": 1343101,
+    "solver": {
+      "bytes": 15522,
+      "path": "scripts/ry1344_search.cpp",
+      "sha256": "20fbb21e3de1b32a3902a4fd500ef4aa9572043fe0cfc3b1cf90c1403a9d0b9d"
+    },
+    "version": "ROWSETSv1",
+    "width": 64
+  },
+  "initial_stage0": {
+    "known_key_roundtrips": [
+      {
+        "cap": 120,
+        "certificate": true,
+        "control": false,
+        "correct": 1027,
+        "depth": 1027,
+        "domain_objects": 27,
+        "exact_moves": 27,
+        "exact_names": 29,
+        "k": 0,
+        "language": "en",
+        "largest_true_split_set": 0,
+        "median_nodes": 1,
+        "operations": 61682,
+        "partitions": 0,
+        "pass_rule": true,
+        "peak_boxes_per_node": 1,
+        "peak_nodes": 1,
+        "peak_set_size": 1,
+        "pruned_text_nodes": 0,
+        "seconds": 0.410726584,
+        "selected_boxes": 1,
+        "status": "COMPLETE",
+        "tag": "en_k0",
+        "witness": false
+      },
+      {
+        "cap": 120,
+        "certificate": true,
+        "control": false,
+        "correct": 1027,
+        "depth": 1027,
+        "domain_objects": 27,
+        "exact_moves": 27,
+        "exact_names": 29,
+        "k": 0,
+        "language": "fi",
+        "largest_true_split_set": 0,
+        "median_nodes": 1,
+        "operations": 60442,
+        "partitions": 0,
+        "pass_rule": true,
+        "peak_boxes_per_node": 1,
+        "peak_nodes": 1,
+        "peak_set_size": 1,
+        "pruned_text_nodes": 0,
+        "seconds": 0.411877084,
+        "selected_boxes": 1,
+        "status": "COMPLETE",
+        "tag": "fi_k0",
+        "witness": false
+      }
+    ],
+    "regressions": [
+      {
+        "cap": 300,
+        "certificate": true,
+        "control": false,
+        "correct": 1027,
+        "depth": 1027,
+        "domain_objects": 27,
+        "exact_moves": 26,
+        "exact_names": 29,
+        "k": 1,
+        "language": "en",
+        "largest_true_split_set": 0,
+        "median_nodes": 1,
+        "operations": 61682,
+        "partitions": 0,
+        "pass_rule": true,
+        "peak_boxes_per_node": 1,
+        "peak_nodes": 1,
+        "peak_set_size": 756,
+        "pruned_text_nodes": 0,
+        "seconds": 0.398867375,
+        "selected_boxes": 1,
+        "status": "COMPLETE",
+        "tag": "en_k1",
+        "witness": false
+      },
+      {
+        "cap": 300,
+        "certificate": true,
+        "control": false,
+        "correct": 1027,
+        "depth": 1027,
+        "domain_objects": 85,
+        "exact_moves": 27,
+        "exact_names": 29,
+        "k": 1,
+        "language": "fi",
+        "largest_true_split_set": 0,
+        "median_nodes": 1,
+        "operations": 63733,
+        "partitions": 3,
+        "pass_rule": true,
+        "peak_boxes_per_node": 1,
+        "peak_nodes": 11,
+        "peak_set_size": 756,
+        "pruned_text_nodes": 0,
+        "seconds": 0.409512291,
+        "selected_boxes": 1,
+        "status": "COMPLETE",
+        "tag": "fi_k1",
+        "witness": false
+      },
+      {
+        "cap": 300,
+        "certificate": true,
+        "control": false,
+        "correct": 1027,
+        "depth": 1027,
+        "domain_objects": 769,
+        "exact_moves": 26,
+        "exact_names": 29,
+        "k": 3,
+        "language": "en",
+        "largest_true_split_set": 0,
+        "median_nodes": 42,
+        "operations": 2436302,
+        "partitions": 147,
+        "pass_rule": true,
+        "peak_boxes_per_node": 1,
+        "peak_nodes": 64,
+        "peak_set_size": 756,
+        "pruned_text_nodes": 583,
+        "seconds": 0.747853,
+        "selected_boxes": 1,
+        "status": "COMPLETE",
+        "tag": "en_k3",
+        "witness": false
+      },
+      {
+        "cap": 300,
+        "certificate": true,
+        "control": false,
+        "correct": 1027,
+        "depth": 1027,
+        "domain_objects": 1143,
+        "exact_moves": 27,
+        "exact_names": 29,
+        "k": 3,
+        "language": "fi",
+        "largest_true_split_set": 0,
+        "median_nodes": 1,
+        "operations": 744810,
+        "partitions": 134,
+        "pass_rule": true,
+        "peak_boxes_per_node": 1,
+        "peak_nodes": 64,
+        "peak_set_size": 756,
+        "pruned_text_nodes": 298,
+        "seconds": 0.517153875,
+        "selected_boxes": 1,
+        "status": "COMPLETE",
+        "tag": "fi_k3",
+        "witness": false
+      }
+    ],
+    "status": "PASS",
+    "tiny": {
+      "rows": [
+        {
+          "brute_keys": 2324,
+          "brute_trials": 25920,
+          "seconds": 0.023835,
+          "status": "PASS",
+          "tag": "tiny_5_0",
+          "text_nodes": 1250,
+          "tree_keys": 2324
+        },
+        {
+          "brute_keys": 399,
+          "brute_trials": 25920,
+          "seconds": 0.0126129,
+          "status": "PASS",
+          "tag": "tiny_5_1",
+          "text_nodes": 278,
+          "tree_keys": 399
+        },
+        {
+          "brute_keys": 43,
+          "brute_trials": 25920,
+          "seconds": 0.00975775,
+          "status": "PASS",
+          "tag": "tiny_5_2",
+          "text_nodes": 39,
+          "tree_keys": 43
+        },
+        {
+          "brute_keys": 294,
+          "brute_trials": 40320,
+          "seconds": 0.01687,
+          "status": "PASS",
+          "tag": "tiny_6_0",
+          "text_nodes": 132,
+          "tree_keys": 294
+        },
+        {
+          "brute_keys": 10,
+          "brute_trials": 40320,
+          "seconds": 0.0138168,
+          "status": "PASS",
+          "tag": "tiny_6_1",
+          "text_nodes": 5,
+          "tree_keys": 10
+        },
+        {
+          "brute_keys": 2,
+          "brute_trials": 40320,
+          "seconds": 0.0128845,
+          "status": "PASS",
+          "tag": "tiny_6_2",
+          "text_nodes": 1,
+          "tree_keys": 2
+        },
+        {
+          "brute_keys": 5678,
+          "brute_trials": 226800,
+          "seconds": 0.128364,
+          "status": "PASS",
+          "tag": "tiny_7_0",
+          "text_nodes": 2560,
+          "tree_keys": 5678
+        },
+        {
+          "brute_keys": 313,
+          "brute_trials": 226800,
+          "seconds": 0.0570104,
+          "status": "PASS",
+          "tag": "tiny_7_1",
+          "text_nodes": 223,
+          "tree_keys": 313
+        },
+        {
+          "brute_keys": 53,
+          "brute_trials": 226800,
+          "seconds": 0.0798696,
+          "status": "PASS",
+          "tag": "tiny_7_2",
+          "text_nodes": 35,
+          "tree_keys": 53
+        }
+      ],
+      "status": "PASS"
+    },
+    "truth_membership": {
+      "cap": 600,
+      "certificate": true,
+      "control": false,
+      "correct": 1027,
+      "depth": 1027,
+      "domain_objects": 6807,
+      "exact_moves": 26,
+      "exact_names": 29,
+      "k": 8,
+      "language": "en",
+      "largest_true_split_set": 68356,
+      "median_nodes": 1,
+      "operations": 1082246,
+      "partitions": 431,
+      "pass_rule": true,
+      "peak_boxes_per_node": 119,
+      "peak_nodes": 1,
+      "peak_set_size": 68356,
+      "pruned_text_nodes": 0,
+      "seconds": 0.689912666,
+      "selected_boxes": 1,
+      "status": "WITNESS_PASS",
+      "tag": "en_k8_witness",
+      "witness": true
+    },
+    "truth_membership_method": "Width0 symbolic true-interpretation spine: all row alternatives within that text/name node retained; after generating every successor verify the true interpretation and true move tuple remain represented at every emission. Other text/name branches are not enumerated in this diagnostic."
+  },
+  "note": "A compile precheck lacked a helper declaration; then the truth-file loader compared zero-filled padding positions29..31 against the32-byte row catalogue. Both were corrected before symbolic truth-path traversal. No key-set equality or transition invariant failed. The final complete Stage0 and ladder use the corrected loader. Initial child failures are retained in CHILDREN.jsonl."
+}

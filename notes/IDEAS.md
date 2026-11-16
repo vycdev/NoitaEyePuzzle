@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1344 -->
+## Daily summary — November 17, 2026, step1344
+
+We built a practice-puzzle search that keeps indistinguishable letter moves together until a card read separates them.
+It matched every small-puzzle key and reproduced all four easier English and Finnish answers.
+With eight moves missing, it returned only 84 English and 117 Finnish letters, all already supplied.
+The correct move choices survived inside sets, but too many equally scored card-name choices filled the 64 available paths.
+The real puzzle stayed untouched, larger recovery stages stopped under the rule, and the next useful task is to keep tied card names together too.
+<!-- END_DAILY_STEP1344 -->
+
 <!-- BEGIN_DAILY_STEP1343 -->
 ## Daily summary — November 16, 2026, step1343
 
@@ -29617,3 +29627,17 @@ Tracked row:2026-11-16/1343;FIRSTUSEv2,L1249,p29,A27,names unknown,readers suppl
 
 NEXT: Test a joint two-row lookahead constraint at the first tied p29 first-use events, with unknown names and the same25% synthetic plants.
 <!-- END_FIRSTUSE_1343 -->
+
+<!-- BEGIN_ROWSETS_1344 -->
+### ROWSETS — step1344
+
+|Date / Tier1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1344-CORRECT|Lazy correlated move sets preserve the exact unknown-name reset-card puzzle keys.|PASS:9 tiny sets/879120 brute trials;18 known-key messages/2054 chars; unpruned true-interpretation k8 spine1027 events;4/4 k1/k3 exact certificates. [Report](ROWSETS_20261117.md).|
+|2026-11-17 /1344-POWER|Grouping tied moves into one node lets beam64 certify both k8 quarter-known plants.|UNCLEAR / STOP: k8 EN84/FI117 correct emitted, k14 EN87/FI117, k26 EN68/FI75;0/6 ladder certificates. Truth survives before pruning at events49/37, then equal-score name nodes exceed64. Caps UNKNOWN for exclusion.|
+|2026-11-17 /1344-CONTROL|Prefix-preserving shuffled suffixes leave more unresolved sets/nodes at equal work.|NOTHING for GO:0/6 control certificates; all6 real/control search trajectories identical, none reaches shuffled suffix. Conditional true-domain ranks1..68356/68356 legal or1..756/756 legal are full ties; raw78562 denominator is also recorded. Stage2/fresh0calls, no Eye or owner-gate credit.|
+
+Tracked row:2026-11-17/1344;ROWSETSv1,L1249,p29,A27,readers supplied,names unknown;253/1027 supplied plus oracle fixed rows;300s k8/1200s k14/26;Stage1STOP,tracked25% frontier unchanged.
+
+NEXT: Keep tied card-name bindings inside each row-set node and retest the same k=8 synthetic plants.
+<!-- END_ROWSETS_1344 -->
