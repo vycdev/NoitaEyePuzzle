@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1345 -->
+## Daily summary — November 17, 2026, step1345
+
+We kept every possible card naming together with its possible moves while reading the supplied practice text.
+The small exhaustive checks passed, and all four easier English and Finnish cases produced complete readable synthetic answers.
+With eight moves missing, both searches kept the correct answer but exceeded their memory allowance before finishing the known text.
+The shuffled checks stopped before reaching any changed text, so they could not test whether later guesses were meaningful.
+The real puzzle stayed untouched, larger recovery stages stopped, and the next task is to constrain all known reads together before listing their possible names.
+<!-- END_DAILY_STEP1345 -->
+
 <!-- BEGIN_DAILY_STEP1344 -->
 ## Daily summary — November 17, 2026, step1344
 
@@ -29641,3 +29651,18 @@ Tracked row:2026-11-17/1344;ROWSETSv1,L1249,p29,A27,readers supplied,names unkno
 
 NEXT: Keep tied card-name bindings inside each row-set node and retest the same k=8 synthetic plants.
 <!-- END_ROWSETS_1344 -->
+
+<!-- BEGIN_BINDSETS_1345 -->
+### BINDSETS — step1345
+
+|Date / Tier1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1345-CORRECT|A lossless list of name bindings with correlated move boxes preserves every tiny puzzle key and the easier supplied-prefix certificates.|PASS:9 exact tiny sets/879120 brute trials;18 known-key messages/2054 chars;4/4 k1/k3 certificates. [Report](BINDSETS_20261117.md).|
+|2026-11-17 /1345-COUNT|Exact full-prefix truth-binding boxes provide certified interpretation counts without mistaking early tied frontiers for complete-prefix solutions.|PASS bounds:EN157743936..9647820386608039551369216;FI342921600..106702443271632013295616 legal(move,name) keys;truth included;8096 independent supplied-character replay checks. Distinct binding counts remain bounded, not exactly enumerated.|
+|2026-11-17 /1345-POWER|Keeping all tied names until unsupplied text lets k8 recover both quarter-known plants.|UNCLEAR/STOP:0/6 ladder certificates;all k8/14/26 memory-capped at768MiB inside known text, no width pruning or truth loss. k8 EN55/FI58 correct;peak64386/1439442 carried bindings and5977034/4285536 boxes. Caps UNKNOWN for exclusion.|
+|2026-11-17 /1345-CONTROL|An unchanged-prefix shuffled-suffix control reaches changed text and remains uncertified.|UNINFORMATIVE:0/6 certify,0/6 reach shuffled suffix;common prefix frontiers equal. Stage2/fresh0calls/certificates;no Eye or owner-gate credit.|
+
+Tracked row:2026-11-17/1345;BINDSETSv1,L1249,p29,A27,readers supplied,names unknown;253/1027 supplied plus oracle fixed rows;300s k8/1200s k14/26;768MiB resource cap;Stage1STOP,quarter-known frontier unchanged.
+
+NEXT: Encode all supplied reads jointly in SAT or CP to constrain card names before enumerating the same k8 prefix interpretations.
+<!-- END_BINDSETS_1345 -->
