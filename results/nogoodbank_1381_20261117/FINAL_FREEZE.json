@@ -1,0 +1,112 @@
+{
+  "awake_seconds": 646.371091167035,
+  "binary": {
+    "bytes": 144696,
+    "path": "generated/ng1381/refill",
+    "sha256": "87f203de69b19e5df4855ea6ad7d41c690a0ec4a40a8fc63ea962a411833d3b4"
+  },
+  "compute": "At most2 one-thread solver workers; controller does bounded FIFO collection. No compilation or independent certificate validation overlaps main workers.",
+  "control_corrections": "Changed-card control prefix observations rebuilt; legal exact83-row singleton strength control added before main. Native binary and main procedure unchanged.",
+  "protocol": {
+    "awake_seconds": 288.9924017500016,
+    "binary": {
+      "bytes": 144696,
+      "path": "generated/ng1381/refill",
+      "sha256": "87f203de69b19e5df4855ea6ad7d41c690a0ec4a40a8fc63ea962a411833d3b4"
+    },
+    "decode_seconds": 1200,
+    "driver": {
+      "bytes": 29111,
+      "path": "scripts/ng1381_run.py",
+      "sha256": "d3a2a70210ad0ef5b1d62da900b9c8670aed7868806c964df6901d9f74dfcd31"
+    },
+    "frontier": "Frozen1370 estimated-size formula retained; new decision vectors are extra audited memory under3GiB",
+    "input_scope": "Only listed prior synthetic directories, no fresh plants or Eye input",
+    "margin": 0.00533242767891994,
+    "nogood": "Exact frozen binary decision literals (row-cell equality/exclusion and Q cells); deletion minimisation from entire root snapshot, at most64 replay propagations/failure; global indexed subset matching before push/expand; max200000/512MiB conservative allocation estimate; no branching/scoring/accept changes.",
+    "probe": "Inherited1380 root closure; synchronous parity rounds; completed contradictions only; merge and repeat.1200worker-s/bank.",
+    "q25": "Saved input references generated/b25_1363, outside the explicit read allowlist. Stage1/2 Q25 skipped unless exact bank recoverable within allowlist.",
+    "representation": "1370 branches binary cells, not whole rows. A literal is an exact allowed subset of action rows via one forward/inverse cell; Q naming restrictions retained for soundness. Report both literal count and distinct letter/Q-group count.",
+    "sources": [
+      {
+        "bytes": 32791,
+        "path": "scripts/ng1381_refill.cpp",
+        "sha256": "c74bb2651cbcaf6c1e10cfce9d62971def605d76e0b840b4ee03d8b3af5f3250"
+      },
+      {
+        "bytes": 1471,
+        "path": "scripts/ng1381_support.h",
+        "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+      },
+      {
+        "bytes": 6346,
+        "path": "scripts/ng1381_build.py",
+        "sha256": "2bb157f55cf91eacc2cd5eb34e01c8de27292ce9956f9b3142bbbb3a796395d7"
+      }
+    ],
+    "stage_caps": [
+      3000,
+      2100,
+      5100,
+      1200
+    ],
+    "status": "FROZEN_BEFORE_MAIN",
+    "utc": "2026-11-17T17:52:02.992493+00:00"
+  },
+  "scripts": [
+    {
+      "bytes": 1239,
+      "path": "scripts/ng1381_audit.py",
+      "sha256": "c3c7efd39e28d80771f0b41e7dba441ad6ac766f1aa60b0681f0cc5d9fef14cf"
+    },
+    {
+      "bytes": 6346,
+      "path": "scripts/ng1381_build.py",
+      "sha256": "2bb157f55cf91eacc2cd5eb34e01c8de27292ce9956f9b3142bbbb3a796395d7"
+    },
+    {
+      "bytes": 1484,
+      "path": "scripts/ng1381_check.cpp",
+      "sha256": "964e8096c0996048216237e3c136e3822581b317fe109b1cee923ac120d91b41"
+    },
+    {
+      "bytes": 2523,
+      "path": "scripts/ng1381_make_driver.py",
+      "sha256": "cfe7905970d2a2f5383bbfdb077b8cdec3737f8cfd03b4e56dfe8a93719e1acd"
+    },
+    {
+      "bytes": 32791,
+      "path": "scripts/ng1381_refill.cpp",
+      "sha256": "c74bb2651cbcaf6c1e10cfce9d62971def605d76e0b840b4ee03d8b3af5f3250"
+    },
+    {
+      "bytes": 29111,
+      "path": "scripts/ng1381_run.py",
+      "sha256": "d3a2a70210ad0ef5b1d62da900b9c8670aed7868806c964df6901d9f74dfcd31"
+    },
+    {
+      "bytes": 3800,
+      "path": "scripts/ng1381_strength.py",
+      "sha256": "f352d745fc0025ba6949bd4ca1ecb85ffa768573478d2d2f7e456870a2c1740b"
+    },
+    {
+      "bytes": 1471,
+      "path": "scripts/ng1381_support.h",
+      "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+    },
+    {
+      "bytes": 976,
+      "path": "scripts/ng1381_validate.py",
+      "sha256": "ffeb96f68dbb8e8303d81adb36fe7732c93bf4dfe1421b015660fad62485a60b"
+    },
+    {
+      "bytes": 1567,
+      "path": "scripts/ng1381_verify.py",
+      "sha256": "05fb5e2fe9f2faf40bc615427fafa2813481dfdedf3ac35d30bf8cade8896e42"
+    }
+  ],
+  "stage0_complete_seconds": 646.3699077080237,
+  "stage0_pass": true,
+  "transient_write": "Explicit py_compile briefly created two task-owned scripts/__pycache__/ng1381_*.pyc files outside the narrow path pattern; these exact files were removed immediately. No other files modified.",
+  "utc": "2026-11-17T17:58:00.373892+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "adapter_correction": "First helper invocation supplied a naming pool as the LM argument and exited LM_READ; corrected to the allowed frozen lm_en.bin before the exact bank roundtrip. No main solver input or result changed.",
+  "awake_seconds": 4835.099621833011,
+  "builder": {
+    "bytes": 119992,
+    "path": "generated/b2_1358/banks_tool",
+    "sha256": "fb61b4377db28ce379503b772bd0959c8f1d12c80dc5c871dbcc21f7218df786"
+  },
+  "description": "Allowed compiled1358 bank builder found during closeout. CLI build takes puzzle input, language table, original row-seed packet, output bank, conjugation depth, degenerate expansion, metadata and optional secondary output. Zero-depth seed roundtrip exactly reproduces the known3/8 bank; no new puzzle plant.",
+  "expected_Q25_bank": {
+    "bytes": 1280951,
+    "path": "generated/b25_1363/banks/EN_a_d2_deg.bank",
+    "sha256": "615ebfe6c93d11b5b79098f5647daa09c9d4eaff968ba916d45d7cf555d5ebe3"
+  },
+  "known_bank": {
+    "bytes": 1250063,
+    "path": "generated/b2_1358/banks/EN_a_d2_deg.bank",
+    "sha256": "dcc5a5456558635c5122f71a7d6c6d0f2df0da126cdecd7d921460bde7d83a45"
+  },
+  "missing": "The original Q25 row-seed packet is absent from allowed directories. It is an input to, not an output of, this bank builder. Q25 bank itself is outside the explicit read allowlist. No exact reconstruction without those frozen inputs was available; using new fitted/true rows would substitute a different bank.",
+  "native_binary_unchanged": true,
+  "peak_rss_bytes": 39682048,
+  "roundtrip": {
+    "bytes": 1250063,
+    "path": "generated/ng1381/banks/EN_BANK_IO_ROUND.bank",
+    "sha256": "dcc5a5456558635c5122f71a7d6c6d0f2df0da126cdecd7d921460bde7d83a45"
+  },
+  "seconds": 1.5225528330192901,
+  "seed_packet": {
+    "bytes": 4064450,
+    "path": "generated/ng1381/inputs/EN_BANK_IO_SEEDS.txt",
+    "sha256": "2a45f6834c37c52d4c6a35f0336f3aa2a74d93088d10ecce3221283a475b7274"
+  },
+  "status": "EXACT_BANK_IO_PASS_Q25_STILL_BLOCKED",
+  "supersedes": "Q25_BLOCKER claim that no generator exists. A generator exists; its frozen Q25 row-seed input and bank are not accessible within the task read scope.",
+  "utc": "2026-11-17T19:07:49.122134+00:00"
+}

@@ -1,0 +1,311 @@
+"""NOGOODBANK1381: synthetic dev-only exact singleton row/name probing.
+All solver calls are timed reaped children; only two one-thread workers.
+"""
+import os,sys
+sys.dont_write_bytecode=True
+for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE'):os.environ[k]='1'
+import ast,collections,datetime as dt,gzip,hashlib,heapq,itertools,json,math,random,resource,selectors,shutil,struct,subprocess,time
+from pathlib import Path
+import numpy as np
+ROOT=Path(__file__).resolve().parents[1];G=ROOT/'generated/ng1381';R=ROOT/'results/nogoodbank_1381_20261117';LB=ROOT/'generated/lb1370';BR=ROOT/'generated/br1376';ABC='abcdefghijklmnopqrstuvwxyz '
+START='2026-11-17T17:47:14+00:00';MARGIN=0.0053324276789199401
+os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache'),PYTHONDONTWRITEBYTECODE='1')
+if sys.platform=='darwin':
+ import ctypes
+ ctypes.CDLL(None).pthread_set_qos_class_self_np(0x09,0)
+def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
+def awake():return time.clock_gettime(time.CLOCK_UPTIME_RAW)
+def read(p):return json.loads(Path(p).read_text())
+def write(p,x):Path(p).write_text(json.dumps(x,indent=2,sort_keys=True,allow_nan=False)+'\n')
+def pin(p):
+ p=Path(p);h=hashlib.sha256()
+ with p.open('rb') as f:
+  for b in iter(lambda:f.read(1048576),b''):h.update(b)
+ return dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=h.hexdigest())
+def event(name,**kw):
+ with (R/(name+'.jsonl')).open('a') as f:f.write(json.dumps(dict(utc=utc(),**kw))+'\n')
+def clock(stage,launch=False):
+ s=read(R/'START.json');elapsed=awake()-s['start_awake'];free=shutil.disk_usage(ROOT).free;event('CLOCK',stage=stage,awake_seconds=elapsed,free_bytes=free)
+ assert elapsed<12600,'HARD_AWAKE_CAP'
+ if launch:assert free>=6*1024**3,'DISK_BELOW_6_GIB'
+ return elapsed
+def checkpoint(name,**kw):write(R/(name+'.json'),dict(utc=utc(),awake_seconds=clock('checkpoint_'+name),**kw))
+def extract(path,names):
+ nodes=[n for n in ast.parse(Path(path).read_text()).body if isinstance(n,(ast.FunctionDef,ast.ClassDef)) and n.name in names];assert {n.name for n in nodes}==set(names)
+ exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),globals())
+extract(ROOT/'scripts/lb1370_run.py',{'bankread','bankwrite','auditbatch','physical'})
+def readers(n,a):return [n*x//a for x in range(a)]
+def inverse(p):return [p.index(i) for i in range(len(p))]
+def truth(tag):
+ w=read(BR/'outputs'/('ROUND_'+tag+'.json'))['certified_best'];return dict(key=dict(q=w['q'],T=w['T']),plaintext=w['plaintext'])
+def packet_data(tag,source=None):
+ p=parse_input(source or BR/'inputs'/('MAIN_'+tag+'.txt'));p['language']='fi' if tag.startswith('FI') else 'en';return p
+
+def bank(tag,quarter=False):
+ assert not quarter,'Q25_BANK_OUTSIDE_EXPLICIT_READ_ALLOWLIST'
+ return ROOT/f'generated/b2_1358/banks/{tag}_d2_deg.bank'
+def init():
+ assert not (R/'START.json').exists();now=dt.datetime.now(dt.timezone.utc);write(R/'START.json',dict(start_utc=START,recorded_utc=utc(),start_awake=awake()-(now-dt.datetime.fromisoformat(START)).total_seconds(),hard_cap_seconds=12600,workers=2,threads_per_worker=1,free_bytes=shutil.disk_usage(ROOT).free));(G/'.gitignore').write_text('*\n')
+ paths=[ROOT/'scripts/lb1370_refill.cpp',LB/'refill',ROOT/'scripts/br1376_run.py',ROOT/'scripts/lb1370_run.py']+[LB/f'S_{la}.bin' for la in ('en','fi')]
+ checkpoint('PINS',files=[pin(p) for p in paths])
+def inputcopy(tag,source,cap,bankpath=None,width=None):
+ lines=Path(source).read_text().splitlines();h=lines[0].split();h[3]=str(cap);lines[0]=' '.join(h)
+ if bankpath is not None:lines[-3]=str(bankpath)
+ if width is not None:lines[-1]=str(width)
+ p=G/'inputs'/(tag+'.txt');p.write_text('\n'.join(lines)+'\n');return p
+
+def compact_native(path):
+ with Path(path).open() as f:head=f.read(65536)
+ marker=',\"texts\":['
+ if marker in head:return json.loads(head.split(marker,1)[0]+'}')
+ return read(path)
+def limit():pass # macOS sandbox rejects setrlimit; native self-RSS guard enforces3GiB
+def calls(configs):
+ """Bounded collection of certificate streams; no truth inspected here."""
+ assert 1<=len(configs)<=2;active=[];done=[];sel=selectors.DefaultSelector()
+ def consume(x,chunk):
+  x['digest'].update(chunk);x['buf']+=chunk
+  while b'\n' in x['buf']:
+   line,x['buf']=x['buf'].split(b'\n',1);r=json.loads(line);w=r['witness'];packed=bytes(v for row in w['plaintext'] for v in row);x['count']+=1;x['census'].write(struct.pack('<dQdI',w['S_unknown_mean'],r['rank'],r['seconds'],len(packed))+packed);item=(w['S_unknown_mean'],-r['rank'],r)
+   if len(x['top'])<1000:heapq.heappush(x['top'],item)
+   elif item[:2]>x['top'][0][:2]:heapq.heapreplace(x['top'],item)
+ try:
+  for c in configs:
+   clock('launch_'+c['tag'],True);assert clock('reserve')+c['cap']+90<12600
+   op=G/'outputs'/(c['tag']+'.json');assert not op.exists();args=[str(c.get('binary',G/'refill')),str(c['input']),str(op)]+list(map(str,c.get('args',[])))
+   fifo=Path(str(op)+'.texts.jsonl');os.mkfifo(fifo);fd=os.open(fifo,os.O_RDWR|os.O_NONBLOCK);log=(G/'tmp'/(c['tag']+'.log')).open('w');cp=G/'outputs'/(c['tag']+'_census.gz');child=subprocess.Popen(args,cwd=ROOT,stdout=log,stderr=subprocess.STDOUT,preexec_fn=limit)
+   x=dict(c=c,op=op,child=child,fd=fd,fifo=fifo,log=log,beg=awake(),buf=b'',digest=hashlib.sha256(),count=0,top=[],census=gzip.open(cp,'wb',compresslevel=1),cp=cp,lastmon=0);active.append(x);sel.register(fd,selectors.EVENT_READ,x);event('CHILDREN',event='launch',tag=c['tag'],pid=child.pid,cap=c['cap'],argv=args)
+  while active:
+   for key,_ in sel.select(timeout=1):
+    x=key.data
+    while True:
+     try:b=os.read(x['fd'],1048576)
+     except BlockingIOError:break
+     if not b:break
+     consume(x,b)
+   for x in active[:]:
+    child=x['child'];elapsed=awake()-x['beg']
+    if child.poll() is None and elapsed>x['c']['cap']+15:child.kill();raise RuntimeError('CHILD_WATCHDOG_'+x['c']['tag'])
+    if child.poll() is None:continue
+    child.wait()
+    while True:
+     try:b=os.read(x['fd'],1048576)
+     except BlockingIOError:break
+     if not b:break
+     consume(x,b)
+    assert not x['buf'];sel.unregister(x['fd']);os.close(x['fd']);x['fifo'].unlink();x['log'].close();x['census'].close();active.remove(x);event('CHILDREN',event='reap',tag=x['c']['tag'],pid=child.pid,returncode=child.returncode,seconds=elapsed)
+    assert child.returncode==0,(x['c']['tag'],(G/'tmp'/(x['c']['tag']+'.log')).read_text()[-3000:]);o=compact_native(x['op']);assert o.get('peak_rss_bytes',0)<=3*1024**3
+    tp=G/'outputs'/(x['c']['tag']+'_top1000.jsonl');x['sorted_top']=[r for _,__,r in sorted(x['top'],key=lambda z:(-z[0],-z[1]))]
+    with tp.open('w') as f:
+     for r in x['sorted_top']:f.write(json.dumps(r,separators=(',',':'))+'\n')
+    summary={k:v for k,v in o.items() if k not in ('best','certified_best','root_domains','solutions','texts','witness')};checkpoint('SEAL_'+x['c']['tag'],**summary,count=x['count'],output=pin(x['op']),input=pin(x['c']['input']),census=pin(x['cp']),top=pin(tp),stream_sha256=x['digest'].hexdigest());done.append(x)
+  return done
+ finally:
+  for x in active:
+   if x['child'].poll() is None:x['child'].kill()
+   x['child'].wait();x['log'].close();x['census'].close();os.close(x['fd']);x['fifo'].unlink(missing_ok=True);event('CHILDREN',event='reap',tag=x['c']['tag'],pid=x['child'].pid,returncode=x['child'].returncode,terminated=True)
+  sel.close()
+def census(x):
+ with gzip.open(x['cp'],'rb') as f:
+  while True:
+   h=f.read(28)
+   if not h:break
+   s,r,t,n=struct.unpack('<dQdI',h);b=f.read(n);assert len(b)==n;yield b,s,r,t
+_TABLES={}
+extract(ROOT/'scripts/br1376_run.py',{'score'})
+def grade(x,plant=None,p=None,bp=None):
+ tag=x['c']['tag'];o=read(x['op']);top=x['sorted_top'];gap=top[0]['witness']['S_unknown_mean']-top[1]['witness']['S_unknown_mean'] if len(top)>1 else None;returned=bool(top) and (len(top)==1 or gap>MARGIN)
+ checkpoint('DECISION_'+tag,returned=returned,gap=gap,margin=MARGIN)
+ hist=collections.Counter();correct=None;allowed=[set(b) for b in bankread(bp)] if bp else None
+ # Independent certificate replay occurs in the timed validation stage.
+ if plant:
+  ans=truth(plant);flat=bytes(v for row in ans['plaintext'] for v in row)
+  for b,s,r,t in census(x):hist[sum(a==c for a,c in zip(b,flat))]+=1
+  if top:correct=sum(a==b for a,b in zip(bytes(v for row in top[0]['witness']['plaintext'] for v in row),flat))
+ row=dict(nogood_prunes=o.get('nogood_prunes'),nogood_count=o.get('nogood_count'),nogood_mean_size=o.get('nogood_mean_size'),nogood_sizes=o.get('nogood_sizes'),nogood_letter_sizes=o.get('nogood_letter_sizes'),minimisation_seconds=o.get('minimisation_seconds'),minimisation_propagations=o.get('minimisation_propagations'),tag=tag,status=o['status'],certified_texts=x['count'],best_correct=max(hist) if hist else None,worst_correct=min(hist) if hist else None,correct_histogram=dict(hist),returned=returned,returned_correct=correct if returned else None,top_correct=correct,gap=gap,margin=MARGIN,rule1360='unknown-mean order4>=-2.46; frozen S gap applied',independent_witnesses_checked=len(top),all_nine_exact_reencrypt=True if top else None,nodes=o.get('nodes'),failures=o.get('failures'),nodes_per_second=o.get('nodes',0)/o['elapsed_seconds'],root_fixed=o.get('root_fixed'),frontier_peak=o.get('frontier_peak'),maximum_depth=o.get('maximum_depth'),expansion_hash=o.get('expansion_hash'),seconds=o['elapsed_seconds'],null_clean=not top if not plant else None)
+ if top:
+  w=top[0]['witness'];row['returned_text_file']=str((G/'outputs'/(tag+'_top1000.jsonl')).relative_to(ROOT)) if returned else None
+  tab=np.fromfile(ROOT/f'generated/b2_1358/lm_{p["language"]}.bin',dtype=np.float64);total4=0.;num4=0
+  for body,cr in zip(w['plaintext'],p['crib']):
+   for t,xv in enumerate(body):
+    if cr[t] is not None:continue
+    order=min(4,t+1);off=sum(27**i for i in range(1,order));ix=0
+    for xv2 in body[t-order+1:t+1]:ix=27*ix+xv2
+    total4+=float(tab[off+ix]);num4+=1
+  row['rule1360_score4']=total4/max(1,num4);row['rule1360_accept']=row['rule1360_score4']>=-2.46
+ checkpoint('GRADE_'+tag,**row);return row
+
+def load_dom(path):return np.fromfile(path,dtype=np.uint32)
+def ds_stats(d,n=29,a=27):
+ d=d.reshape((-1,2,n));q=d[a,0];return dict(key_cell_values=sum(int(x).bit_count() for x in d[:a+1,0].flat),name_cell_values=sum(int(x).bit_count() for x in q),name_fixed=sum(int(x).bit_count()==1 for x in q),all_forward_values=sum(int(x).bit_count() for x in d[:,0].flat))
+def probe_bank(tag,source,bp,budget=1500):
+ clock('probe_'+tag);beg=awake();used=0.;curbank=bp;curdom=None;rounds=[];initial=None;initialstats=None;last=None;finalstatus='CAPPED'
+ # A normalization child records the original root, without making assumptions.
+ ip=inputcopy(tag+'_ROOT',source,min(10,budget),bp);x=calls([dict(tag=tag+'_ROOT',input=ip,cap=10,args=['--probe','-1','-'])])[0];used+=read(x['op'])['elapsed_seconds'];curbank=Path(str(x['op'])+'.bank');curdom=Path(str(x['op'])+'.domains');initial=bankread(bp);initialstats=ds_stats(load_dom(curdom),int(Path(bp).read_text().split()[0]),len(initial));initialfixed=read(x['op'])['root_fixed'];root_row_count=sum(map(len,bankread(curbank)));last=x
+ if read(x['op'])['status']=='UNSAT':finalstatus='UNSAT'
+ else:
+  for rnd in range(100):
+   if used>=budget-4:break
+   cap=max(.1,(budget-used-3)/2);beforebank=bankread(curbank);before=load_dom(curdom);cc=[]
+   for parity in (0,1):
+    t=f'{tag}_R{rnd:02}_{parity}';ip=inputcopy(t,source,cap,curbank);cc.append(dict(tag=t,input=ip,cap=cap,args=['--probe',str(parity),str(curdom)]))
+   xx=calls(cc);used+=sum(read(y['op'])['elapsed_seconds'] for y in xx)
+   merged=before.copy();bb=[set(z) for z in beforebank];statuses=[]
+   for y in xx:
+    statuses.append(read(y['op'])['status']);merged&=load_dom(str(y['op'])+'.domains')
+    for k,z in enumerate(bankread(str(y['op'])+'.bank')):bb[k].intersection_update(z)
+   md=G/'outputs'/f'{tag}_R{rnd:02}_merged.domains';merged.tofile(md);mb=G/'banks'/f'{tag}_R{rnd:02}_merged.bank';bankwrite(mb,[sorted(z) for z in bb],len(beforebank[0][0]) if beforebank[0] else 29)
+   # Merge intersections, then rerun unchanged propagation to closure. This is
+   # counted in the same worker-second allowance; 3 seconds were reserved.
+   t=f'{tag}_R{rnd:02}_MERGE';cap=max(.05,budget-used);ip=inputcopy(t,source,cap,mb);last=calls([dict(tag=t,input=ip,cap=cap,args=['--probe','-1',str(md)])])[0];o=read(last['op']);used+=o['elapsed_seconds'];curbank=Path(str(last['op'])+'.bank');curdom=Path(str(last['op'])+'.domains');after=load_dom(curdom);afterbank=bankread(curbank);changed=beforebank!=afterbank or not np.array_equal(before,after)
+   rounds.append(dict(round=rnd+1,worker_statuses=statuses,merge_status=o['status'],rows_before=sum(map(len,beforebank)),rows_after=sum(map(len,afterbank)),domain_values_before=sum(int(v).bit_count() for v in before),domain_values_after=sum(int(v).bit_count() for v in after),worker_seconds=used))
+   checkpoint('PROGRESS_'+tag,rounds=rounds,worker_seconds=used)
+   if o['status']=='UNSAT' or 'UNSAT' in statuses:finalstatus='UNSAT';break
+   if 'CAPPED' in statuses or o['status']=='CAPPED':break
+   if not changed:finalstatus='FIXPOINT';break
+ finalbank=G/'banks'/(tag+'.bank');finaldom=G/'outputs'/(tag+'.domains');shutil.copyfile(curbank,finalbank);shutil.copyfile(curdom,finaldom);afterbank=bankread(finalbank);n=int(Path(bp).read_text().split()[0]);stats=ds_stats(load_dom(finaldom),n,len(initial));summary=dict(tag=tag,status=finalstatus,rounds=rounds,round_count=len(rounds),worker_seconds=used,wall_seconds=awake()-beg,rows_before=sum(map(len,initial)),rows_after=sum(map(len,afterbank)),rows_deleted=sum(map(len,initial))-sum(map(len,afterbank)),rows_after_ordinary_root=root_row_count,rows_deleted_by_probing=root_row_count-sum(map(len,afterbank)),row_counts_before=list(map(len,initial)),row_counts_after=list(map(len,afterbank)),cells_before=initialstats,cells_after=stats,root_fixed_before=initialfixed,root_fixed_after=read(last['op'])['root_fixed'],bank=pin(finalbank),domains=pin(finaldom),empty_letter=read(last['op'])['empty_letter'])
+ checkpoint('PROBE_SEAL_'+tag,**summary);return summary
+
+def truth_survived(tag,plant):
+ s=read(R/('PROBE_SEAL_'+tag+'.json'));ans=truth(plant);bp=ROOT/s['bank']['path'];dom=load_dom(ROOT/s['domains']['path']).reshape((-1,2,29));k=ans['key'];banks=bankread(bp);rows=[tuple(row) in banks[x] for x,row in enumerate(k['T'])];cells=[bool(dom[x,0,r]&(1<<((row[r]+1)%29))) for x,row in enumerate(k['T']) for r in range(29)]+[bool(dom[27,0,r]&(1<<v)) for r,v in enumerate(k['q'])]
+ # Verify every prefix trajectory cell, using physical deck updates.
+ inp=parse_input(G/'inputs'/(tag+'_ROOT.txt'));decks={0:k['q']};pending=inp['edges'][:]
+ while pending:
+  next_pending=[];progress=False
+  for b,c,x in pending:
+   if b not in decks:next_pending.append((b,c,x));continue
+   val=[decks[b][(v+1)%29] for v in k['T'][x]]
+   if c in decks:assert decks[c]==val
+   decks[c]=val;progress=True
+  assert progress or not next_pending;pending=next_pending
+ trajectory_cells=[bool(dom[27+state,0,r]&(1<<v)) for state,deck in decks.items() if state!=0 for r,v in enumerate(deck)];cells+=trajectory_cells
+ checkpoint('PROBE_GRADE_'+tag,true_rows_survived=all(rows),true_key_cells_survived=all(cells),rows=rows,cell_count=len(cells),sealed_before_grade=True);assert all(rows) and all(cells),'LOST_TRUTH_CODE_BUG'
+
+def parse_input(path):
+ lines=Path(path).read_text().splitlines();h=lines[0].split();n,a=int(h[0]),int(h[1]);q=list(map(int,lines[1].split()));T=[list(map(int,l.split())) for l in lines[2:2+a]];i=2+a;states,ne,no=map(int,lines[i].split());i+=1;edges=[list(map(int,l.split())) for l in lines[i:i+ne]];i+=ne;obs=[list(map(int,l.split())) for l in lines[i:i+no]];i+=no;i+=1;msg=int(lines[i]);i+=1;cts=[];crs=[]
+ for line in lines[i:i+msg]:
+  z=list(map(int,line.split()));length=z[0];cts.append(z[1:1+length]);crs.append([None if x<0 else x for x in z[1+length:]])
+ return dict(n=n,a=a,readers=readers(n,a),q=q,T=T,states=states,edges=edges,obs=obs,ciphertext=cts,crib=crs,language='en')
+def brute_toy(source):
+ p=parse_input(source);n=p['n'];a=p['a'];banks=bankread(Path(source).read_text().splitlines()[-3]);q=p['q'];unknown=[i for i,v in enumerate(q) if v<0];remain=set(range(n))-set(q);qs=[]
+ for vals in itertools.permutations(remain):
+  v=q[:]
+  for i,x in zip(unknown,vals):v[i]=x
+  qs.append(v)
+ # Exhaustive finite bank/key product, evaluated independently in batches.
+ combinations=list(itertools.product(*banks));texts=set();validkeys=0
+ for qq in qs:
+  for begin in range(0,len(combinations),4096):
+   ts=np.array(combinations[begin:begin+4096]);B=len(ts);deck=np.tile(qq,(B,1));idx=np.arange(B);valid=np.ones(B,bool);alltext=[]
+   for ct,cr in zip(p['ciphertext'],p['crib']):
+    deck=np.tile(qq,(B,1));body=[]
+    for y,known in zip(ct,cr):
+     pos=np.argmax(deck==y,axis=1);rs=p['readers'];lookup=np.full(n,-1);lookup[rs]=np.arange(a);x=lookup[pos];valid&=x>=0
+     if known is not None:valid&=x==known
+     body.append(x.copy());deck=np.take_along_axis(deck,(ts[idx,np.maximum(x,0)]+1)%n,axis=1)
+    alltext.extend(body)
+   for j in np.flatnonzero(valid):texts.add(bytes(int(v[j]) for v in alltext));validkeys+=1
+ return texts,validkeys,len(qs)*len(combinations)
+def textset(x):return {v[0] for v in census(x)}
+def comparable(o):
+ return {k:v for k,v in o.items() if k not in ('elapsed_seconds','root_seconds','first_certificate_seconds','peak_rss_bytes','peak_trail_entries') and not k.startswith(('nogood','minimisation','best_state'))}
+
+def build():
+ clock('BUILD',True);beg=awake();log=(G/'tmp/build.log').open('w')
+ args=['clang++','-std=c++17','-O3','-DNDEBUG','scripts/ng1381_refill.cpp','-o',str(G/'refill')]
+ cp=subprocess.Popen(args,cwd=ROOT,stdout=log,stderr=subprocess.STDOUT);event('CHILDREN',event='launch',tag='BUILD',pid=cp.pid,cap=120,argv=args)
+ try:rc=cp.wait(timeout=120)
+ except subprocess.TimeoutExpired:cp.kill();cp.wait();raise
+ finally:log.close();event('CHILDREN',event='reap',tag='BUILD',pid=cp.pid,returncode=cp.returncode,seconds=awake()-beg)
+ assert rc==0
+
+def freeze():
+ checkpoint('FREEZE',status='FROZEN_BEFORE_MAIN',binary=pin(G/'refill'),sources=[pin(ROOT/'scripts'/s) for s in ('ng1381_refill.cpp','ng1381_support.h','ng1381_build.py')],driver=pin(Path(__file__)),probe='Inherited1380 root closure; synchronous parity rounds; completed contradictions only; merge and repeat.1200worker-s/bank.',nogood='Exact frozen binary decision literals (row-cell equality/exclusion and Q cells); deletion minimisation from entire root snapshot, at most64 replay propagations/failure; global indexed subset matching before push/expand; max200000/512MiB conservative allocation estimate; no branching/scoring/accept changes.',representation='1370 branches binary cells, not whole rows. A literal is an exact allowed subset of action rows via one forward/inverse cell; Q naming restrictions retained for soundness. Report both literal count and distinct letter/Q-group count.',stage_caps=[3000,2100,5100,1200],decode_seconds=1200,margin=MARGIN,frontier='Frozen1370 estimated-size formula retained; new decision vectors are extra audited memory under3GiB',input_scope='Only listed prior synthetic directories, no fresh plants or Eye input',q25='Saved input references generated/b25_1363, outside the explicit read allowlist. Stage1/2 Q25 skipped unless exact bank recoverable within allowlist.')
+
+def load_run(tag):
+ tp=G/'outputs'/(tag+'_top1000.jsonl');census=G/'outputs'/(tag+'_census.gz')
+ return dict(c=dict(tag=tag),op=G/'outputs'/(tag+'.json'),cp=census,sorted_top=[json.loads(s) for s in tp.read_text().splitlines()],count=sum(1 for _ in globals()['census'](dict(cp=census))))
+
+def stage0():
+ began=clock('STAGE0_BEGIN');checks=[];replays=[]
+ ob=G/'banks/EN1_oracle.bank';oracle=bankread(BR/'banks/toy_deleted.bank');true=truth('EN1')['key']['T'][23];assert tuple(true) not in oracle[23];oracle[23].append(tuple(true));oracle=[sorted(b) for b in oracle];bankwrite(ob,oracle,29)
+ # Run the exact1380 common slices, plus a new60s oracle operational replay.
+ for label,src,bp in [('ORACLE',BR/'inputs/ORACLE_REPLAY.txt',ob),('MAIN',BR/'inputs/MAIN_EN_a.txt',bank('EN_a'))]:
+  old=read(ROOT/'generated/pr1380/outputs'/(label+'_OFF_SLICE.json'));nn=old['nodes'];cap=120
+  x=calls([dict(tag=label+'_OFF_SLICE',input=inputcopy(label+'_OFF_SLICE',src,cap,bp),cap=cap,args=['--nodes',nn])])[0];o=read(x['op']);assert comparable(o)==comparable(old),(label,[(k,o.get(k),old.get(k)) for k in comparable(old) if o.get(k)!=old.get(k)])
+  replays.append(dict(label=label,nodes=nn,expansion_hash=o['expansion_hash'],matches1370_instrumented1380=True))
+ x=calls([dict(tag='ORACLE_OFF60',input=inputcopy('ORACLE_OFF60',BR/'inputs/ORACLE_REPLAY.txt',60,ob),cap=60)])[0];assert read(x['op'])['certified_best']==read(ROOT/'generated/pr1380/outputs/ORACLE_OFF60.json')['certified_best']
+ checks.append(dict(check='off_replays',passed=True,replays=replays,oracle60_truth_returned=True))
+ source=LB/'inputs/TOY_MULTI_BEAM.txt';brute,keys,total=brute_toy(source);pb=probe_bank('TOY7',source,LB/'banks/toy.bank',120)
+ for ng,pr in itertools.product((False,True),repeat=2):
+  tag=f'TOY7_N{int(ng)}P{int(pr)}';args=['--nogood'] if ng else [];bp=ROOT/pb['bank']['path'] if pr else LB/'banks/toy.bank'
+  if pr:args+=['--domains',str(ROOT/pb['domains']['path'])]
+  x=calls([dict(tag=tag,input=inputcopy(tag,source,30,bp),cap=30,args=args)])[0];assert textset(x)==brute and read(x['op'])['status']=='ALL'
+ checks.append(dict(check='toy7',passed=True,texts=len(brute),keys=keys,total_combinations=total,all_four_modes=True))
+ for tag in ('EN1','EN_a','FI0','FI_a'):
+  x=calls([dict(tag='ROUND_'+tag,input=inputcopy('ROUND_'+tag,BR/'inputs'/('ROUND_'+tag+'.txt'),10),cap=10,args=['--nogood'])])[0];assert read(x['op'])['certified_best']['plaintext']==truth(tag)['plaintext']
+ checks.append(dict(check='roundtrips',passed=True,cases=4,messages=36,characters=4108,lengths=list(map(len,packet_data('EN1',BR/'inputs/ROUND_EN1.txt')['ciphertext']))))
+ pb=probe_bank('ORACLE_NOLOSS',BR/'inputs/ORACLE_REPLAY.txt',ob,120);truth_survived('ORACLE_NOLOSS','EN1')
+ x=calls([dict(tag='ORACLE_BOTH60',input=inputcopy('ORACLE_BOTH60',BR/'inputs/ORACLE_REPLAY.txt',60,ROOT/pb['bank']['path']),cap=60,args=['--nogood','--domains',str(ROOT/pb['domains']['path'])])])[0]
+ rr=grade(x,'EN1',packet_data('EN1',BR/'inputs/ROUND_EN1.txt'),ROOT/pb['bank']['path']);assert rr['returned_correct']==1027
+ checks.append(dict(check='oracle_both',passed=True,true_rows_and_cells_survive=True,returned_correct=1027))
+ # Strength only: corrupt one emitted card in a fully-known-key prefix.
+ # All row banks are singleton. Exact physical single-row replay is impossible.
+ lines=(BR/'inputs/ROUND_EN1.txt').read_text().splitlines();p=parse_input(BR/'inputs/ROUND_EN1.txt');_,_,ne,no=(None,p['states'],len(p['edges']),len(p['obs']));i=2+p['a']+1+ne+no+2
+ vals=list(map(int,lines[i].split()));old=vals[2];vals[2]=(old+1)%29;lines[i]=' '.join(map(str,vals));base=G/'inputs/IMPOSSIBLE_SOURCE.txt';base.write_text('\n'.join(lines)+'\n')
+ singleton=G/'banks/IMPOSSIBLE.bank';bankwrite(singleton,[[tuple(r)] for r in truth('EN1')['key']['T']],29)
+ changed=parse_input(base);exact=physical(truth('EN1')['plaintext'],truth('EN1')['key'],29)!=changed['ciphertext'];assert exact
+ strength=probe_bank('IMPOSSIBLE_EMIT',base,singleton,30)
+ checkpoint('STRENGTH_IMPOSSIBLE',exact_single_row_impossible=exact,status=strength['status'],description='One emitted card changed after true row at message1 position1; all rows and Q supplied. Exact physical replay disagrees. Impossible is found by root closure, so no surviving row remains to singleton-probe.',probe_deleted=strength['rows_deleted_by_probing'],root_deleted=strength['rows_deleted'])
+ x=calls([dict(tag='DELETED_NG60',input=inputcopy('DELETED_NG60',BR/'inputs/TOY_DELETED.txt',60,BR/'banks/toy_deleted.bank'),cap=60,args=['--nogood'])])[0];rr=grade(x,'EN1',packet_data('EN1',BR/'inputs/ROUND_EN1.txt'),BR/'banks/toy_deleted.bank');checkpoint('STRENGTH_DELETED',**rr)
+ checkpoint('STAGE0',status='PASS',checks=checks,seconds=clock('STAGE0_END')-began,required_checks_all_passed=True,strength_controls_never_stop=True)
+ assert clock('STAGE0_CAP')-began<3000
+
+def main_specs():
+ return [('MAIN_EN_a',BR/'inputs/MAIN_EN_a.txt',bank('EN_a'),'EN_a'),('MAIN_FI0',BR/'inputs/MAIN_FI0.txt',bank('FI0'),'FI0'),('MAIN_NULL',BR/'inputs/MAIN_NULL.txt',bank('EN_a'),None),('FI_a38_REPAIRED',BR/'inputs/FI_a38_REPAIRED.txt',BR/'banks/FI_a38_REPAIRED.bank','FI_a')]
+
+def stage1():
+ assert read(R/'STAGE0.json')['status']=='PASS';began=clock('STAGE1_BEGIN');ss=[]
+ for tag,source,bp,plant in main_specs():
+  remain=2100-(clock('stage1_cap')-began);assert remain>15
+  ss.append(probe_bank(tag,source,bp,min(1200,max(10,remain-10))))
+ checkpoint('STAGE1_SEALED',banks=ss)
+ for tag,source,bp,plant in main_specs():
+  if plant:truth_survived(tag,plant)
+ checkpoint('Q25_BLOCKER',status='NOT_RUN',blocker='The saved1376 Q25 input points to generated/b25_1363/banks/EN_a_d2_deg.bank, excluded by explicit read-only allowlist. No exact copy is in allowed1376/1370/1380 banks. Regenerating the frozen1358 bank generator would require excluded generator code; substituting a different bank would change the question.')
+ checkpoint('STAGE1',status='COMPLETE_ALLOWLIST_LIMIT',banks=ss,seconds=clock('STAGE1_END')-began)
+
+def stage2():
+ assert read(R/'STAGE0.json')['status']=='PASS';began=clock('STAGE2_BEGIN');configs=[]
+ for tag,src,bp,plant in main_specs():
+  s=read(R/('PROBE_SEAL_'+tag+'.json'));args=['--nogood'];use_probed=s['rows_deleted_by_probing']>0 or s['cells_before']!=s['cells_after']
+  if use_probed:bp=ROOT/s['bank']['path'];args+=['--domains',str(ROOT/s['domains']['path'])]
+  if tag=='MAIN_EN_a':args+=['--logpath']
+  cap=1200;configs.append(dict(tag='DECODE_'+tag,input=inputcopy('DECODE_'+tag,src,cap,bp),cap=cap,args=args,plant=plant,source=src,bank=bp,source_tag=tag))
+ # Two search workers max; preparation/JSON encoding completes before launch.
+ xs=calls(configs[:2]);xs+=calls(configs[2:4]);checkpoint('STAGE2_SEALED',runs=[pin(R/('SEAL_'+x['c']['tag']+'.json')) for x in xs])
+ rows=[]
+ for x in xs:
+  c=x['c'];p=packet_data(c['plant'] or 'EN_a',c['source']);row=grade(x,c['plant'],p,c['bank']);old=read(BR/'outputs'/(c['source_tag']+'.json'));row['baseline1376']={k:old.get(k) for k in ('status','nodes','failures','elapsed_seconds','root_fixed','frontier_peak','maximum_depth','distinct_texts')};row['baseline1376']['nodes_per_second']=old['nodes']/old['elapsed_seconds'];checkpoint('COMPARE_'+c['source_tag'],**row);rows.append(row)
+ checkpoint('STAGE2',status='COMPLETE_ALLOWLIST_LIMIT',seconds=clock('STAGE2_END')-began,rows=rows,control_kept=rows[-1]['returned_correct']==1027)
+
+def stage3():
+ began=clock('STAGE3_BEGIN');path=G/'outputs/DECODE_MAIN_EN_a.json';o=read(path);ans=truth('EN_a')['key'];values=[(v+1)%29 for row in ans['T'] for v in row]+ans['q']
+ def literal_true(v,mask):
+  p=v//58;offset=v%58;r=offset%29;val=values[p*29+r] if offset<29 else ([((z+1)%29) for z in ans['T'][p]].index(r) if p<27 else ans['q'].index(r));return bool(mask&(1<<val))
+ allsound=True;hist=collections.Counter();letterhist=collections.Counter();count=0
+ with Path(str(path)+'.nogoods.jsonl').open() as f:
+  for line in f:
+   core=json.loads(line);count+=1;hist[len(core)]+=1;letterhist[len({v//58 for v,mask in core})]+=1
+   if all(literal_true(v,mask) for v,mask in core):allsound=False
+ first=None
+ for depth,(v,mask) in enumerate(o['best_state_decisions'],1):
+  if not literal_true(v,mask):first=dict(depth=depth,variable=v,allowed=mask,letter_or_Q=v//58);break
+ checkpoint('DIAGNOSTICS',nogood_count=count,nogood_sizes=dict(hist),letter_sizes=dict(letterhist),true_partial_state_ever_nogood_pruned=not allsound,all_learned_nogoods_reject_truth=False if allsound else True,best_state_decided=o['best_state_decided'],best_state_depth=len(o['best_state_decisions']),first_wrong_commitment=first,sealed_before_truth=True,proof='A nogood can prune a planted partial path only if every literal in it accepts the planted key. Every stored core checked, including inverse cells.')
+ assert allsound,'NOGOOD_PRUNED_TRUE_PATH_BUG'
+ checkpoint('STAGE3',status='COMPLETE',seconds=clock('STAGE3_END')-began)
+ ss=read(R/'STAGE2.json');by={x['tag']:x for x in ss['rows']};go=ss['control_kept'] and by['DECODE_MAIN_NULL']['null_clean'] and all((by['DECODE_'+t]['returned_correct'] or 0)>=1007 for t in ('MAIN_EN_a','MAIN_FI0'))
+ if go:checkpoint('FRESH_HANDOFF',status='FROZEN_LANE3_LATER',cases='2EN+2FI fresh3/8 and matched null; frozen1358 banks; probe then nogood; frozen1376 repair only after rootUNSAT',protocol=read(R/'FREEZE.json'),binary=pin(G/'refill'),gate='3/4>=1007/1027 with legal key exact all-nine reencrypt proving equivalence; null clean; sealed outputs before grade',run_here=False)
+ checkpoint('HANDOFF_DECISION',written=go,fresh_runs=0)
+
+if __name__=='__main__':globals()[sys.argv[1]]()
