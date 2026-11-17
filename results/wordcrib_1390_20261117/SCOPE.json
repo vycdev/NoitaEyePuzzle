@@ -1,0 +1,66 @@
+{
+  "task": 1390,
+  "authorized": [
+    "The named fairgate and multicert protocol, build, replay and rule pins, and the exact synthetic development dependencies they identify",
+    "The named el1378, bfb1374 and bs1368 development packets and answers",
+    "Read-only frozen fg1386 and mc1383 assets on lane 1",
+    "Frozen lane-2 S tables at the exact paths in GATE_FREEZE.json"
+  ],
+  "additional_reads": [
+    {
+      "paths": [
+        "notes/ENGLADDER_20261117.md",
+        "notes/FAIRGATE_20261117.md"
+      ],
+      "reason": "Identify the frozen 1378 fallback binary, its build and synthetic dev-packet receipts"
+    },
+    {
+      "paths": [
+        "results/fairgate_1386_20261117/BUILD.json",
+        "results/fairgate_1386_20261117/DECODER_CHOICE.json",
+        "results/fairgate_1386_20261117/GRADE_DECODE_en0.json",
+        "results/multicert_1383_20261117/REGRADE_DECODE_en0.json",
+        "results/multicert_1383_20261117/BUILD.json"
+      ],
+      "reason": "Verify the chosen historical fallback, selection floor, input format and en0 replay target"
+    },
+    {
+      "paths": [
+        "scripts/check_artifact_budget.py"
+      ],
+      "reason": "Required staged artifact check"
+    },
+    {
+      "paths": [
+        "results/engladder_1378_20261117/REPRODUCE.md",
+        "results/engladder_1378_20261117/BULK_MANIFEST.json",
+        "results/engladder_1378_20261117/STAGE3_FREEZE.json",
+        "results/engladder_1378_20261117/STAGE0.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/em1379/lm_en.bin",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/em1379/lm_fi.bin"
+      ],
+      "reason": "Locate exact 1378 controls and resolve the frozen four-gram table pins absent at the local paths"
+    },
+    {
+      "paths": [
+        "scripts/el1378_run.py",
+        "scripts/bfb1374_run.py",
+        "scripts/tq1283_common.py",
+        "results/engladder_1378_20261117/PINS.json",
+        "results/engladder_1378_20261117/PRE_RUN_NOTE.md",
+        "results/fairgate_1386_20261117/OFF_REPLAY.json",
+        "results/fairgate_1386_20261117/BULK_MANIFEST.json",
+        "results/blankbest_1374_20261117/BULK_MANIFEST.json",
+        "results/blankbest_1374_20261117/REPRODUCE.md"
+      ],
+      "reason": "Audit the original prefix graph/framing and fixture pin provenance for extensions and the replay"
+    },
+    {
+      "paths": [
+        "notes/IDEAS.md (Tier 1 table header and WORDCRIB metadata only)"
+      ],
+      "reason": "Match the shared ledger row format while leaving the ledger untouched"
+    }
+  ],
+  "excluded": "All Eye and fresh gate data, prohibited historical outputs and private fixture; no other clone writes"
+}

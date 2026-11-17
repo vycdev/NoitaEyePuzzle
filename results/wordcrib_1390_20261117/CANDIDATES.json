@@ -1,0 +1,19 @@
+{
+  "awake_seconds": 1155.5449965830194,
+  "beam_width_per_depth_and_space_count": 1024,
+  "boundary_rule": "Complete the word in progress, if any, then the next nonempty word through its trailing SPACE",
+  "condition": "en1 wrong UNSAT >= 90/180 and true in beam top 20 at >= 5/9 boundaries; no true UNSAT",
+  "max_characters": 48,
+  "max_wrong_per_boundary": 20,
+  "oracle_access_by_generator": false,
+  "score": "Frozen order-5 S mean over added characters including SPACE",
+  "seal": {
+    "bytes": 15801161,
+    "path": "generated/wc1390/pilot_candidates.jsonl.gz",
+    "sha256": "bfda15409283f8421cc5b20560e99b9ce7b582bab9d4a809dd171d06afac0186"
+  },
+  "sort": "S descending; alphabet-order deterministic tie breaks",
+  "stage": "stage1_candidates_sealed",
+  "stage1_call_cap_seconds": 10,
+  "utc": "2026-11-17T22:11:06.250339+00:00"
+}
