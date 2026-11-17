@@ -1,0 +1,110 @@
+{
+  "awake_seconds": 328.0111244159634,
+  "checks": [
+    {
+      "check": "a_packet_pins",
+      "count": 5,
+      "passed": true
+    },
+    {
+      "bank": {
+        "bytes": 1250063,
+        "path": "generated/rb1388/banks/DEV_EN_a_d2_deg.bank",
+        "sha256": "dcc5a5456558635c5122f71a7d6c6d0f2df0da126cdecd7d921460bde7d83a45"
+      },
+      "check": "b_frozen_expansion",
+      "passed": true,
+      "saved_pool": {
+        "bytes": 12476,
+        "path": "generated/rb1388/inputs/DEV_EN_a.pool",
+        "sha256": "6d03bb67f944efbcd961319afa598c2c8622e9589a58fbe4ee192372d6b75aa5"
+      }
+    },
+    {
+      "characters": 2054,
+      "check": "c_roundtrips_both_languages",
+      "lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "messages": 18,
+      "passed": true
+    },
+    {
+      "brute_keys": 15,
+      "brute_texts": 15,
+      "check": "d_sevencard_repair_probe_decoder_brute",
+      "passed": true,
+      "status": "PASS",
+      "total_keys": 102966
+    },
+    {
+      "check": "e_saved1378_R2",
+      "passed": true,
+      "rows": [
+        {
+          "correct_reproduced_by_identical_text_hash": 1022,
+          "count": 42,
+          "rules": {
+            "R0": {
+              "correct": null,
+              "false_accept": false,
+              "returned": true,
+              "score4": -2.1661022220111006,
+              "text_sha256": "2ccfabd900279b4ce36d4246ee072a9bb6a6624f5525cf80d1851bf3b109eec5"
+            },
+            "R2": {
+              "correct": null,
+              "false_accept": false,
+              "returned": true,
+              "score4": -2.1888258330528862,
+              "text_sha256": "0fd09c2304cac81c8334ea1e0c22ff68cc045ca0a6da149d490851119c8c6a25"
+            }
+          },
+          "source": {
+            "bytes": 217174,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/el1378/outputs/DECODE_en0.json.texts.jsonl",
+            "sha256": "c70370ef611ab2114df4b121494e5b242c64233d206aeab979d88a09fc38f6f5"
+          },
+          "tag": "en0"
+        },
+        {
+          "correct_reproduced_by_identical_text_hash": 1027,
+          "count": 2,
+          "rules": {
+            "R0": {
+              "correct": null,
+              "false_accept": false,
+              "returned": true,
+              "score4": -2.377486633441777,
+              "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+            },
+            "R2": {
+              "correct": null,
+              "false_accept": false,
+              "returned": true,
+              "score4": -2.377486633441777,
+              "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+            }
+          },
+          "source": {
+            "bytes": 10347,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/el1378/outputs/DECODE_fi0.json.texts.jsonl",
+            "sha256": "ba0c7f74ff4352d181560c3a528195051a7f7434b733016bd5f91beadcc1caf2"
+          },
+          "tag": "fi0"
+        }
+      ]
+    }
+  ],
+  "seconds": 4.754533458035439,
+  "status": "PASS",
+  "utc": "2026-11-17T21:04:50.012066+00:00"
+}
