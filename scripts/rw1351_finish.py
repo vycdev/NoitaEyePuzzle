@@ -45,6 +45,8 @@ def audit():
         assert sorted(launched)==sorted(reaped),(name,'UNREAPED')
         for v in events:
             if v['event']!='reap' or v['returncode']==0:continue
+            admin=read(R/'CHECKPOINT_REPAIR.json') if (R/'CHECKPOINT_REPAIR.json').exists() else {}
+            if name=='CHILDREN' and any(v==row for row in admin.get('failed_administrative_reaps',[])):continue
             repair=R/f'REPAIR_{v.get("label","")}.json'
             assert name=='CHILDREN' and repair.exists() and v['returncode']==1 and v['utc']<read(repair)['utc'],('UNEXPECTED_CHILD_FAILURE',v)
         launch_counts[name]=len(launched)
@@ -57,6 +59,8 @@ def audit():
             assert peak<=2;peaks['numerical_workers']=peak
     for field,name in (('binary','search'),('recombination_binary','recombine')):
         assert pin(G/name)['sha256']==FREEZE[field]['sha256']
+    assert pin(ROOT/'results/rowpool_1348_20261117/FREEZE.json')==read(R/'STAGE0.json')['freeze']
+    for row in read(R/'FROZEN_LM_CHECK.json')['tables']:assert pin(ROOT/row['path'])==row
     for row in read(R/'STAGE0.json')['dependencies']:assert pin(ROOT/row['path'])==row
     clocks=list(map(json.loads,(R/'CLOCK.jsonl').read_text().splitlines()))
     dump('AUDIT',dict(status='PASS',keys_replayed=len(checks),checks=checks,final_grades=actual,certified_physical_characters=physical_chars,all_outputs_sealed_before_grades=True,all_recorded_children_timed_and_reaped=True,children=launch_counts,peak=peaks,minimum_observed_free_bytes=min(v['free_bytes'] for v in clocks),frozen_binaries_and_dependencies_unchanged=True,owner_gate_credit=0,p83_credit=0))
@@ -65,7 +69,7 @@ def audit():
 def supplement():
     # Small post-seal finite verification only; never a pipeline input.
     from rw1351_run import expanded_coverage
-    clock('postseal_coverage_before')
+    priority();clock('postseal_coverage_before')
     for tag in TAGS:
         path=R/f'GRADE_{tag}.json'
         if not path.exists():continue

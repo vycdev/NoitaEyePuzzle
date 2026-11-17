@@ -1,0 +1,15 @@
+{
+  "cause": "Concurrent origin main advanced; old in-memory wrapper logged after staging, so pull --rebase saw unstaged own trace files.",
+  "failed_administrative_reaps": [
+    {
+      "event": "reap",
+      "label": "rebase",
+      "pid": 49360,
+      "returncode": 128,
+      "seconds": 0.5313002920011058,
+      "utc": "2026-11-17T04:56:17.477590+00:00"
+    }
+  ],
+  "solver_impact": "None: both case outputs sealed and workers/helpers already reaped before checkpoint. Resume from seals; zero solver recalls.",
+  "utc": "2026-11-17T04:56:46.157288+00:00"
+}
