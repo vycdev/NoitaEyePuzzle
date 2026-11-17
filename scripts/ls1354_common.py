@@ -48,7 +48,7 @@ def crib(text,num,den):
     return [[x if t<counts[b] else None for t,x in enumerate(row)] for b,row in enumerate(text)]
 def checkpoint(label):
     clock('checkpoint_'+label)
-    paths=['scripts/ls1354_common.py','scripts/ls1354_run.py','scripts/ls1354_receipts.py','results/langswap_1354_20261117','notes/LANGSWAP_20261117.md','notes/pending/step1354_IDEAS_ROWS.md']
+    paths=['scripts/ls1354_common.py','scripts/ls1354_run.py','scripts/ls1354_receipts.py','scripts/ls1354_finish.py','results/langswap_1354_20261117','notes/LANGSWAP_20261117.md','notes/pending/step1354_IDEAS_ROWS.md']
     paths=[s for s in paths if (ROOT/s).exists()]
     subprocess.run(['git','add','--',*paths],check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)

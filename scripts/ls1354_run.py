@@ -19,6 +19,10 @@ def stage0():
     dump('START',dict(start_utc=START.isoformat(),limit_seconds=14400,workers=1,numerical_threads=1,synthetic_only=True,clock='UTC elapsed; Mac never sleeps'))
     prev=read(ROOT/'results/rung716_1346_20261117/STAGE0.json')
     for p in prev['pins']:assert pin(ROOT/p['path'])==p,p['path']
+    dependency_path=ROOT/'results/rung716_1346_20261117/DEPENDENCIES.json'
+    deps=read(dependency_path)['pins']
+    for p in deps:assert pin(ROOT/p['path'])==p,p['path']
+    dump('PREPARATION_PINS',dict(status='PASS',source_receipt=str(dependency_path.relative_to(ROOT)),receipt_sha256=pin(dependency_path)['sha256'],pins=deps,verified_utc=utc()))
     subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/tt1298_search.cpp'),'-o',str(G/'search')],check=True,timeout=120)
     assert pin(G/'search')['sha256']==EXPECTED,'REBUILT_BINARY_MISMATCH_STOP'
     copies=[]
