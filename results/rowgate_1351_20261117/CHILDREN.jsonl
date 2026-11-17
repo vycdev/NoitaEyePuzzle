@@ -50,3 +50,9 @@
 {"utc": "2026-11-17T04:56:15.572010+00:00", "event": "reap", "label": "commit", "pid": 49351, "returncode": 0, "seconds": 1.1296471249661408}
 {"utc": "2026-11-17T04:56:16.952024+00:00", "event": "launch", "label": "rebase", "pid": 49360, "argv": ["git", "-c", "pack.threads=1", "pull", "--rebase", "origin", "main"]}
 {"utc": "2026-11-17T04:56:17.477590+00:00", "event": "reap", "label": "rebase", "pid": 49360, "returncode": 128, "seconds": 0.5313002920011058}
+{"utc": "2026-11-17T04:57:09.096492+00:00", "event": "launch", "label": "build_postseal_coverage", "pid": 49455, "argv": ["clang++", "-O3", "-std=c++17", "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rw1351_coverage.cpp", "-o", "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/coverage_oracle"]}
+{"utc": "2026-11-17T04:57:11.586815+00:00", "event": "reap", "label": "build_postseal_coverage", "pid": 49455, "returncode": 0, "seconds": 2.497656374995131}
+{"utc": "2026-11-17T04:57:11.600444+00:00", "event": "launch", "label": "postseal_coverage_EN_a", "pid": 49458, "argv": ["/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/coverage_oracle", "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/outputs/EN_a_coverage_oracle.in"]}
+{"utc": "2026-11-17T04:57:12.012971+00:00", "event": "reap", "label": "postseal_coverage_EN_a", "pid": 49458, "returncode": 0, "seconds": 0.418168084055651}
+{"utc": "2026-11-17T04:57:12.759163+00:00", "event": "launch", "label": "postseal_coverage_FI_a", "pid": 49459, "argv": ["/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/coverage_oracle", "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/outputs/FI_a_coverage_oracle.in"]}
+{"utc": "2026-11-17T04:57:12.873519+00:00", "event": "reap", "label": "postseal_coverage_FI_a", "pid": 49459, "returncode": 0, "seconds": 0.1200232919654809}

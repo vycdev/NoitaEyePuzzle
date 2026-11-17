@@ -1,0 +1,385 @@
+{
+  "components": {
+    "polish0": {
+      "certified": false,
+      "correct": 466,
+      "equivalence_certified": false,
+      "objective": -1062.320083151062,
+      "output": {
+        "bytes": 20215,
+        "path": "generated/rw1351/outputs/recombine_EN_a_polish0.json",
+        "sha256": "24cabe2e5035c5521633c6e493f500a7c9fb64338656e228da5f50a4bc98b86b"
+      },
+      "physical_certificate": false,
+      "residual": 561
+    },
+    "polish1": {
+      "certified": false,
+      "correct": 467,
+      "equivalence_certified": false,
+      "objective": -1017.7340494415658,
+      "output": {
+        "bytes": 20216,
+        "path": "generated/rw1351/outputs/recombine_EN_a_polish1.json",
+        "sha256": "077e1c36ad66293242e134ba039fdbc07a261739df31b1a4b167c8256c0e9f8c"
+      },
+      "physical_certificate": false,
+      "residual": 560
+    },
+    "top0": {
+      "certified": false,
+      "correct": 460,
+      "equivalence_certified": false,
+      "objective": -1115.7087644736603,
+      "output": {
+        "bytes": 20150,
+        "path": "generated/rw1351/outputs/recombine_EN_a_top0.json",
+        "sha256": "7b973280372defbe0cf019302d982f4c8f1f97557c4a65474c66861e5be9bd61"
+      },
+      "physical_certificate": false,
+      "residual": 567
+    },
+    "top1": {
+      "certified": false,
+      "correct": 458,
+      "equivalence_certified": false,
+      "objective": -1123.9694486650037,
+      "output": {
+        "bytes": 20148,
+        "path": "generated/rw1351/outputs/recombine_EN_a_top1.json",
+        "sha256": "ba9b3747722fa87d998b8c7f7dcf7dbb6cf311a7c19d835bb080b972422f457e"
+      },
+      "physical_certificate": false,
+      "residual": 569
+    }
+  },
+  "coverage_caveat": "Conditional row equivalence with remaining planted key. Incomplete original-pool coverage does not prove absence from the expanded legal-neighbour bank.",
+  "expanded_bank": {
+    "candidate_counts_nonidentity": [
+      222,
+      123,
+      77,
+      77,
+      186,
+      123,
+      100,
+      52,
+      245,
+      178,
+      100,
+      186,
+      52,
+      77,
+      144,
+      261,
+      52,
+      101,
+      213,
+      272,
+      265,
+      101,
+      225,
+      243,
+      252,
+      145
+    ],
+    "definition": "Every original pooled row and legal one-position-transposition conjugate, deduplicated exactly as frozen. A row counts iff it encrypts every planted message identically when substituted into the otherwise planted key. No solver feedback.",
+    "exact_planted_rows_present": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24
+    ],
+    "expanded_equivalent_rows": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25
+    ],
+    "oracle_only": true,
+    "original_equivalent_rows": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      13,
+      14,
+      15,
+      17,
+      22,
+      25
+    ],
+    "planted_roundtrip": true,
+    "seconds_cap": 120,
+    "source": {
+      "bytes": 2241,
+      "path": "scripts/rw1351_coverage.cpp",
+      "sha256": "be4699cacee753fcccfb1e13ac7a07aafc75735e8f240b30458389dd802782f7"
+    }
+  },
+  "failure_component": "expanded_candidate_coverage_too_low",
+  "final": {
+    "certified": false,
+    "correct": 467,
+    "equivalence_certified": false,
+    "objective": -1017.7340494415658,
+    "output": {
+      "bytes": 20540,
+      "path": "generated/rw1351/outputs/EN_a_FINAL.json",
+      "sha256": "7600a933fb160539bed8b1d1184af39d5a748e2961722c4133c8d89cf092b0e4"
+    },
+    "physical_certificate": false,
+    "residual": 560
+  },
+  "graded_utc": "2026-11-17T04:57:12.014223+00:00",
+  "polish_added_certificate": false,
+  "pool": [
+    {
+      "certified": false,
+      "correct": 453,
+      "equivalence_certified": false,
+      "objective": -2263.519900076107,
+      "output": {
+        "bytes": 20220,
+        "path": "generated/rw1351/outputs/EN_a_pool0.json",
+        "sha256": "886674ca0e735768125b8aedbe9de3b9354bca80b78ad9041838541ddcfa4a43"
+      },
+      "physical_certificate": false,
+      "residual": 574,
+      "restart": 0,
+      "rows": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        17,
+        22,
+        25
+      ]
+    },
+    {
+      "certified": false,
+      "correct": 463,
+      "equivalence_certified": false,
+      "objective": -2262.527733993015,
+      "output": {
+        "bytes": 20230,
+        "path": "generated/rw1351/outputs/EN_a_pool1.json",
+        "sha256": "31e29a98ae7942c972a6e3d03f637a273be3cdbc295e43cf432e508ffc9e5bde"
+      },
+      "physical_certificate": false,
+      "residual": 564,
+      "restart": 1,
+      "rows": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14,
+        17,
+        25
+      ]
+    },
+    {
+      "certified": false,
+      "correct": 471,
+      "equivalence_certified": false,
+      "objective": -2254.579908645579,
+      "output": {
+        "bytes": 20243,
+        "path": "generated/rw1351/outputs/EN_a_pool2.json",
+        "sha256": "5bf4aa615ba05df8447765fa7197e20982aad372c051b6aaa9a0480f6aade946"
+      },
+      "physical_certificate": false,
+      "residual": 556,
+      "restart": 2,
+      "rows": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        17,
+        22,
+        25
+      ]
+    },
+    {
+      "certified": false,
+      "correct": 468,
+      "equivalence_certified": false,
+      "objective": -2064.5608795337675,
+      "output": {
+        "bytes": 20241,
+        "path": "generated/rw1351/outputs/EN_a_pool3.json",
+        "sha256": "e0800383e8e58e61f85734157346170a4edf89f1cbb930020382bc80bcf5ba9c"
+      },
+      "physical_certificate": false,
+      "residual": 559,
+      "restart": 3,
+      "rows": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        17,
+        25
+      ]
+    },
+    {
+      "certified": false,
+      "correct": 483,
+      "equivalence_certified": false,
+      "objective": -1632.6370433533511,
+      "output": {
+        "bytes": 20213,
+        "path": "generated/rw1351/outputs/EN_a_pool4.json",
+        "sha256": "f8159fc10831d3153fc52679722e7a49ba8acd6eb9b61c0792f91dc2c0233ffc"
+      },
+      "physical_certificate": false,
+      "residual": 544,
+      "restart": 4,
+      "rows": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        17,
+        22,
+        25
+      ]
+    },
+    {
+      "certified": false,
+      "correct": 465,
+      "equivalence_certified": false,
+      "objective": -2174.0970681559043,
+      "output": {
+        "bytes": 20229,
+        "path": "generated/rw1351/outputs/EN_a_pool5.json",
+        "sha256": "4c4e1d4fb7f32363c47b265c3166d257eae0022302a4f8c308b42be3bd0f0678"
+      },
+      "physical_certificate": false,
+      "residual": 562,
+      "restart": 5,
+      "rows": [
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        17,
+        22,
+        25
+      ]
+    }
+  ],
+  "pool_coverage_curve": [
+    12,
+    13,
+    13,
+    13,
+    13,
+    13
+  ],
+  "pool_only": {
+    "certified": false,
+    "correct": 483,
+    "equivalence_certified": false,
+    "objective": -1632.6370433533511,
+    "output": {
+      "bytes": 20213,
+      "path": "generated/rw1351/outputs/EN_a_pool4.json",
+      "sha256": "f8159fc10831d3153fc52679722e7a49ba8acd6eb9b61c0792f91dc2c0233ffc"
+    },
+    "physical_certificate": false,
+    "residual": 544
+  },
+  "pool_union_coverage": 13,
+  "pool_union_denominator": 26,
+  "pool_union_rows": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    13,
+    14,
+    15,
+    17,
+    22,
+    25
+  ],
+  "recombination_added_certificate": false,
+  "recombined_with_polish": {
+    "certified": false,
+    "correct": 467,
+    "equivalence_certified": false,
+    "objective": -1017.7340494415658,
+    "output": {
+      "bytes": 20372,
+      "path": "generated/rw1351/outputs/recombine_EN_a.json",
+      "sha256": "584e381689e77f4fd96d09ad313f3aa058bd286a3c1a9126d6098491936215fc"
+    },
+    "physical_certificate": false,
+    "residual": 560
+  },
+  "single_restart_certified": false,
+  "tag": "EN_a"
+}
