@@ -1,0 +1,96 @@
+{
+  "additional_worker_seconds_per_arm": 780,
+  "ascent_seconds": 180,
+  "bank_freeze": {
+    "bytes": 4064,
+    "path": "results/bank25_1363_20261117/BANK_FREEZE.json",
+    "sha256": "8b3524a2650f29664c31d187339b1798f09a91236072028b08ba69410e0abbf9"
+  },
+  "banks": {
+    "EN_a": {
+      "one": {
+        "bytes": 328099,
+        "path": "generated/b25_1363/banks/EN_a_d1.bank",
+        "sha256": "fb112e3780bbf4c7493d84c9bd43bb8bb72a7f4aa49c56a81f031d520d779a56"
+      },
+      "two": {
+        "bytes": 1280951,
+        "path": "generated/b25_1363/banks/EN_a_d2_deg.bank",
+        "sha256": "615ebfe6c93d11b5b79098f5647daa09c9d4eaff968ba916d45d7cf555d5ebe3"
+      }
+    },
+    "FI0": {
+      "one": {
+        "bytes": 266238,
+        "path": "generated/b25_1363/banks/FI0_d1.bank",
+        "sha256": "42d25d49280b5ad862bf09015d24d1b845901a5fbaeee50ab2f3c6d3ff56b64d"
+      },
+      "two": {
+        "bytes": 1140940,
+        "path": "generated/b25_1363/banks/FI0_d2_deg.bank",
+        "sha256": "f0cc20d69e74b4ceb3f3bb7582f25ad661db33b6a7b39da520c6c967caebd95d"
+      }
+    }
+  },
+  "banks_binary": {
+    "bytes": 119992,
+    "path": "generated/b25_1363/banks_tool",
+    "sha256": "fb61b4377db28ce379503b772bd0959c8f1d12c80dc5c871dbcc21f7218df786"
+  },
+  "common_pool_worker_seconds": 5400,
+  "frozen_utc": "2026-11-17T10:06:02.744622+00:00",
+  "full_pipeline_worker_seconds": 6180,
+  "polish_seconds": [
+    300,
+    300
+  ],
+  "recombine_binary": {
+    "bytes": 134744,
+    "path": "generated/b25_1363/recombine",
+    "sha256": "c0784526120dd08f6727320dfefa77b3437d2126a3f992358a6538c113f29587"
+  },
+  "search_binary": {
+    "bytes": 96504,
+    "path": "generated/b25_1363/search",
+    "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+  },
+  "source_pins": [
+    {
+      "bytes": 1736,
+      "path": "scripts/b2_1358_pass.cpp",
+      "sha256": "207b1b24c02699f816ca85cc1d362f4a76b9b96428f3e0ddec7dfb055223d73d"
+    },
+    {
+      "bytes": 11216,
+      "path": "scripts/b2_1358_run.py",
+      "sha256": "1626a3e513841dcc6937e6922d526cbdd74584312017f14b87d32266c28e982a"
+    },
+    {
+      "bytes": 5252,
+      "path": "scripts/b2_1358_banks.cpp",
+      "sha256": "de8585b4d7ce749544c2c705307f6cb68a2dd3db10aa1ba54b0ff41e3f56ed8e"
+    },
+    {
+      "bytes": 4311,
+      "path": "scripts/b2_1358_recombine.cpp",
+      "sha256": "e684743809b066e067e8cb7b0d4f265a87e92dc0eadd23045ce472737aa165fc"
+    },
+    {
+      "bytes": 5185,
+      "path": "scripts/b2_1358_common.py",
+      "sha256": "b7798d3da032fb6980f1891e5a32fedc408226a076a356eb513e5eee1fc9c2ac"
+    },
+    {
+      "bytes": 14770,
+      "path": "scripts/b2_1358_stages.py",
+      "sha256": "d7397d70bac59a6b7b6273eee898fcaaaa72d29d4667a7c5739a208ccbd75c7b"
+    },
+    {
+      "bytes": 29710,
+      "path": "results/bank25_1363_20261117/run.py",
+      "sha256": "c6797b4cecee45445026356b4233d3be095c6e90c5cdf99a29bf3654a2c7b103"
+    }
+  ],
+  "threads": 1,
+  "workers": 2
+}
