@@ -1,0 +1,17 @@
+{
+  "commands": [
+    "python -B scripts/fb1385_start.py",
+    "python -B scripts/fb1385_build.py",
+    "python -B -c 'import sys;sys.path.insert(0,\"scripts\");import fb1385_run as f;f.compile_solver()'",
+    "python -B scripts/fb1385_stages.py stage0",
+    "python -B scripts/fb1385_stages.py pilot",
+    "python -B scripts/fb1385_stages.py main",
+    "If scalar verification hits120s: python -B scripts/fb1385_resume.py (reuses or creates the complete EN proof)",
+    "python -B scripts/fb1385_diagnostic.py",
+    "python -B scripts/fb1385_finish.py"
+  ],
+  "dependencies": "Python3.12/numpy,clang++; frozen exact synthetic inputs, banks, domains and LM/S binaries named in INPUT_FREEZE/FREEZE and per-call inputs; no new plants or downloads",
+  "destination": "Clean checkout without task receipts required: existing outputs are deliberately not overwritten",
+  "notes": "Stage0 verifier adapter corrections are recorded; all corrected checks reran before freeze. Source/case truth is existing open development data, never fresh-gate validation.",
+  "python": "/Users/vycdev/eyeloop/venv/bin/python"
+}

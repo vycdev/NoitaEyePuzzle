@@ -1,0 +1,92 @@
+{
+  "accept_rule": "Top distinct certified text, S gap strictly greater than 0.00533242767891994 (one text has infinite gap), unknown-mean order4 >= -2.46; otherwise abstain",
+  "arms": {
+    "A": [
+      "--freq-order"
+    ],
+    "B": [
+      "--freq-order",
+      "--ng-cap",
+      "4"
+    ],
+    "C": [
+      "--ng-cap",
+      "0"
+    ]
+  },
+  "awake_seconds": 600.6233212089865,
+  "best_state": "Maximum frozen frontier priority, decided count, depth, then earliest expanded tie",
+  "binary": {
+    "bytes": 161608,
+    "path": "generated/fb1385/refill",
+    "sha256": "959ea99a79373196bc3b90109f1317c60a3ed4d0c0b2e9e5388b96044d9836be"
+  },
+  "budgets": {
+    "main": 1200,
+    "pilot": 300,
+    "stage0": 2400,
+    "stage1": 1500,
+    "stage2": 5400,
+    "stage3": 1200
+  },
+  "frequency_rule": "Exact1378 conditional: known count descending, MRV for equal counts, ascending letter/cell final tie; Q omitted from prefix phase and handled by original needed-cell suffix",
+  "frontier": "Original1381 estimated-size formula, same3912 main states; logging fields excluded from estimate;3GiB child guard",
+  "models": [
+    {
+      "bytes": 4415040,
+      "path": "generated/b2_1358/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/b2_1358/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/lb1370/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/lb1370/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "pilot_choice": "Most distinct certified texts, then deepest first-wrong commitment in best expanded state, then nodes per second; alphabetical arm as final tie",
+  "scope": "Existing synthetic development cases only. Exact LM/S binary dependencies referenced by allowed inputs are read-only; no Eye or fresh packet.",
+  "sources": [
+    {
+      "bytes": 35575,
+      "path": "scripts/fb1385_refill.cpp",
+      "sha256": "72ed035eaf90257c35bd147ba9f9ce92d9334f098a86e23c69de9d7987d42aa8"
+    },
+    {
+      "bytes": 1471,
+      "path": "scripts/fb1385_support.h",
+      "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+    },
+    {
+      "bytes": 5026,
+      "path": "scripts/fb1385_build.py",
+      "sha256": "59891e722bea12ea7606d44eb363ce35d46515e2f2ac544ae416f02be777de69"
+    },
+    {
+      "bytes": 15101,
+      "path": "scripts/fb1385_run.py",
+      "sha256": "76c867b13790dae1ce041b4a12b6095be9ceb46075ba29d98a67e937c9e1d826"
+    },
+    {
+      "bytes": 1644,
+      "path": "scripts/fb1385_verify.py",
+      "sha256": "ff8c4a50c255b3d32c29d0b31b305f660b6111c118859ea290bcd2e62da7774d"
+    },
+    {
+      "bytes": 11152,
+      "path": "scripts/fb1385_stages.py",
+      "sha256": "b031ff46aba32780892fa119c6169d6692a4158baafe48e457334477fff24cc6"
+    }
+  ],
+  "status": "BEFORE_STAGE1",
+  "utc": "2026-11-17T19:27:31.625456+00:00"
+}
