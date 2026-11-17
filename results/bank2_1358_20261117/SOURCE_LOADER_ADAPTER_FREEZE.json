@@ -1,0 +1,54 @@
+{
+  "adapter_source": {
+    "bytes": 3394,
+    "path": "scripts/b2_1358_prepare_adapter.py",
+    "sha256": "d549094dde5e2cafaa07effb4945ef3746a58db3b2bc057f5ea537e85f0fd2ea"
+  },
+  "before_new_generation": true,
+  "catalog": {
+    "3137": {
+      "aliases": [
+        "The Rise of Roscoe Paine"
+      ],
+      "language": "en",
+      "title": "The Rise of Roscoe Paine",
+      "url": "https://www.gutenberg.org/ebooks/3137"
+    },
+    "46070": {
+      "aliases": [
+        "Arkielämää: Kertomus",
+        "Arkielämää"
+      ],
+      "language": "fi",
+      "title": "Arkielämää: Kertomus",
+      "url": "https://www.gutenberg.org/ebooks/46070"
+    }
+  },
+  "changed_seed_or_budget": false,
+  "changed_solver_settings": false,
+  "changed_source_generator": false,
+  "frozen_utc": "2026-11-17T08:11:54.686178+00:00",
+  "frozen_worker_source": {
+    "bytes": 17364,
+    "path": "scripts/b2_1358_fresh.py",
+    "sha256": "3ecaf33d2f1f40f5ec930dd2009374e2c9e6ccf31fb5086cf4b29b4da3e6ae34"
+  },
+  "old_freeze": {
+    "bytes": 6334,
+    "path": "results/bank2_1358_20261117/FRESH_FREEZE.json",
+    "sha256": "8a39b741d0ee68fb9c6d92415d800380faaee150c1cb603c42a0fd449cc42e5d"
+  },
+  "raws": [
+    {
+      "bytes": 769091,
+      "path": "generated/b2_1358/books/EN_c_PG3137_raw.txt",
+      "sha256": "c6896c0f95e16a4ec42f8c2d65696adfb156ce204caa68bdbb7c47737ef35aca"
+    },
+    {
+      "bytes": 174402,
+      "path": "generated/b2_1358/books/HEADER_DIAGNOSTIC_46070.txt",
+      "sha256": "4c308fdcdefd0e252e06d535b6d2cbd70f18eb5a4c519f385a775af66df2c7a5"
+    }
+  ],
+  "reason": "Current pglaf raw text may begin directly at START and omit Title/Language. Earlier attempts stop before generation. Official catalog metadata supplies only those fields; no normalized-body byte changes."
+}
