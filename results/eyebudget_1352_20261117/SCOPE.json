@@ -1,0 +1,45 @@
+{
+  "task": "EYEBUDGET1352",
+  "start_utc": "2026-11-17T03:38:52Z",
+  "start_monotonic": 409647.647070875,
+  "awake_cap_seconds": 9000,
+  "workers": 1,
+  "solver_call_cap_seconds": 300,
+  "owned": [
+    "scripts/eb1352*",
+    "generated/eb1352/",
+    "results/eyebudget_1352_20261117/",
+    "notes/EYEBUDGET_20261117.md",
+    "notes/pending/step1352_IDEAS_ROWS.md",
+    "notes/EYE_FACTS.md (only task addition)"
+  ],
+  "eye_allowlist": [
+    "results/eyegeom_1279_20261110/EYE_GEOMETRY.json: lengths, opening_tree, opening_pairs, S3 and counts.S3 only",
+    "notes/EYE_FACTS.md: committed facts only"
+  ],
+  "source_allowlist": [
+    "scripts/tt1298_common.py",
+    "scripts/tt1298_setup.py",
+    "scripts/tt1298_search.cpp",
+    "scripts/tq1283_common.py",
+    "scripts/tq1283_model.py",
+    "results/tcladder_1283_20261110/v2/LM.json",
+    "results/tcladder_1283_20261110/v2/SOURCES.json",
+    "exact six train/heldout book paths referenced there, own clone or read-only lane1",
+    "scripts/eg1279_common.py",
+    "scripts/eg1279_priors.py",
+    "scripts/eg1279_model.py",
+    "scripts/tw1249_common.py",
+    "scripts/eg1279_sources.py",
+    "notes/READERBR_20261111.md",
+    "notes/TCCOLLECT_20261116.md",
+    "notes/ROWPOOL_20261117.md",
+    "notes/ASSIGNROUND_20261116.md",
+    "notes/EXACTMOVES_20261116.md",
+    "notes/TRAJPROP_20261116.md",
+    "notes/IDEAS.md: cited receipt rows only"
+  ],
+  "restrictions": "No Eye glyphs/fit, private fixture, forbidden task/job subtrees, shared environment edits or writes outside owned repository; no other-agent work. Imports of historical modules are forbidden because of top-level writes.",
+  "initial_clock_error": "System Python monotonic origin differs from venv Python3.12; first stage check stopped before work. Corrected with the venv clock and conservative UTC elapsed; original CLOCK row retained.",
+  "clock_interpreter": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]"
+}

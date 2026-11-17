@@ -1,0 +1,7 @@
+# EYEBUDGET1352 receipt guide
+
+Run `/Users/vycdev/eyeloop/venv/bin/python scripts/eb1352_reproduce.py` from the repository root. It writes a fresh timestamped directory below ignored `generated/eb1352/`, preserving these receipts, and verifies exact row/gauge tables, all40 census rungs, both native LM hashes and the independent25,948,800-key audit. No solver call exceeds300s; one numerical worker and thread. Source metadata and exact public book pins are in LM_SOURCE_PINS.json; the six books are read-only in lane1 if missing locally. No package install or Eye glyph reader is used.
+
+ROW_COUNTS/GAUGE_COUNTS hold exact combinatorics. COUNT_CHECKS/GAUGE_CHECKS are finite proofs by enumeration; LANGUAGE holds heldout costs. STAGE1_FREEZE precedes generation; CENSUS_SUMMARY is the40-rung table, CENSUS includes exact completion multiplicities and signatures. DIRECTIONS29 tests the requested labels; DIRECTIONS29_ROBUSTNESS is post-result sensitivity only, not a regrade. AUDIT enumerates every full key in four six-card cells by independent push decoding. STAGE1 is STOP; Stage2, its83-card tables and random-tie controls must not be inferred from these counts. REPLAY is the verified fresh-directory rerun; CLOCK/CLOSEOUT retain corrections and budget checkpoints.
+
+The initial invalid clock row is retained as an audit error, not elapsed research time. This is a Tier1 measurement, not a fresh recovery gate or model exclusion. Full-key uniqueness is stronger than the owner's plaintext/equivalence gate.

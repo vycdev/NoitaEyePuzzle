@@ -361,6 +361,8 @@ A83 or sub-deck exclusion; fact 48's transitivity condition stays unchanged.
 [Eye census](../results/orbits_1337_20261116/STAGE2.json),
 [decision and theorem reference](../results/orbits_1337_20261116/DECISION.json).
 
+**EYEBUDGET1352 — calibration STOP; unnumbered synthetic measurement.** Exact L1249/W4/W8/free row and no-double counts pass20 law/size checks over all409,080 permutations at5–9 cards; five reader/gauge/run-weight checks pass. The unchanged1298 heldout four-gram cross-entropies are2.3962 EN/2.7201 FI bits per letter. A frozen scalar occupancy budget matches8/10 tiny cells (32/40 known-fraction rungs), with40/40 shuffled controls having zero or multiple keys, but fails the requested29-card W8/full and free/full labels; L1249/50% and75% labels match in both languages. Independent push decoding checks25,948,800 complete keys and reproduces32 counts. One terminal-only-action witness has131 keys,one plaintext andzero finite-language null solutions, distinguishing raw key uniqueness from the owner's equivalence/null rule. No83-card key budget, known-letter target, random-tie comparison, law-pinning conclusion, new solver constraint or Eye-run permission follows; Stage2 is skipped by the calibration rule. The cited1325/1330/1335 reports are search caps, not themselves certified null/wrong-key witnesses. [Report](EYEBUDGET_20261117.md), [calibration](../results/eyebudget_1352_20261117/STAGE1.json), [independent audit](../results/eyebudget_1352_20261117/AUDIT.json).
+
 ## Constraints for the solver lanes
 
 - **ORBITS1337, lanes 1–2: no new hard cut or A83 promotion.** The power gate

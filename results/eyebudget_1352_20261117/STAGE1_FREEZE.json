@@ -1,0 +1,109 @@
+{
+  "alphabet": 3,
+  "cell_score": "all four known fractions agree; ten primary cells, need at least eight; also report all40 rung comparisons",
+  "cells": [
+    {
+      "law": "L1249",
+      "lengths": [
+        3,
+        4
+      ],
+      "n": 6
+    },
+    {
+      "law": "W4",
+      "lengths": [
+        3,
+        4
+      ],
+      "n": 6
+    },
+    {
+      "law": "L1249",
+      "lengths": [
+        12,
+        13
+      ],
+      "n": 6
+    },
+    {
+      "law": "W4",
+      "lengths": [
+        12,
+        13
+      ],
+      "n": 6
+    },
+    {
+      "law": "L1249",
+      "lengths": [
+        7,
+        9
+      ],
+      "n": 7
+    },
+    {
+      "law": "W4",
+      "lengths": [
+        7,
+        9
+      ],
+      "n": 7
+    },
+    {
+      "law": "L1249",
+      "lengths": [
+        4,
+        5
+      ],
+      "n": 8
+    },
+    {
+      "law": "W4",
+      "lengths": [
+        4,
+        5
+      ],
+      "n": 8
+    },
+    {
+      "law": "L1249",
+      "lengths": [
+        18,
+        21
+      ],
+      "n": 8
+    },
+    {
+      "law": "W4",
+      "lengths": [
+        18,
+        21
+      ],
+      "n": 8
+    }
+  ],
+  "directions29": [
+    "L1249 at50% pinned",
+    "L1249 at75% pinned",
+    "W8 whole text not pinned",
+    "free whole text not pinned"
+  ],
+  "key": "all n! initial names, T0 identity, every legal T1 and T2; readers supplied",
+  "known_fractions": [
+    0,
+    0.5,
+    0.75,
+    1
+  ],
+  "language": "eight distinct uniform generated message pairs with exact two-letter shared opening; fixed before target key generation; no natural text",
+  "language_choices": 8,
+  "null": "shuffle each suffix independently with fixed opening, reject adjacent equal glyphs or equal two branch emissions; same crib and prediction; zero solutions or >=2 are no unique key",
+  "observed_pinned": "exactly one raw full key; additionally report distinct text and read-path signatures without using these to tune the rule",
+  "predicted_pinned": "mu < 0.5 (less than half an accidental key/text pair); expected planted survivors=1+mu",
+  "prediction": "mu=|K| * |finite_language_matching_crib| / [n*(n-1)^(M-2)*(n-2)], M=sum(lengths)-2; all reset-prefix observations count once; exact finite-language cardinality avoids an independent-tie approximation",
+  "readers": "floor(n*j/3)",
+  "seed": 1352001001,
+  "stage2_rule": "only if >=8/10 cells AND every29 direction AND no null cell has a unique key; otherwise STOP with no83 extrapolation",
+  "version": "eb1352-capacity-v1"
+}
