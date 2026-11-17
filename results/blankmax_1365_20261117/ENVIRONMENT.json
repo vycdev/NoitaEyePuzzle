@@ -1,0 +1,20 @@
+{
+  "installs": 0,
+  "machine": "arm64",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.4",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "postprocessing_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/bm1365_finish.py",
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "regeneration": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/bm1365_run.py setup",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/bm1365_run.py stage0",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/bm1365_run.py freeze",
+    "git add -- scripts/bm1365_run.py results/blankmax_1365_20261117 && git commit -m \"Freeze BLANKMAX seeds before ladder\"",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/bm1365_run.py ladder"
+  ],
+  "scope": "Open1346 development inputs only; source hashes and read-only lane1 originals in PINS; original source ln1350_refill.cpp compiled unchanged. Use fresh task storage for exact regeneration; time-capped enumeration counts depend on CPU contention.",
+  "threads": 1,
+  "venv_edited": false,
+  "workers": 1
+}
