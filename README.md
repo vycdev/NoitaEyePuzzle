@@ -1,11 +1,12 @@
 # Noita Eye Messages
 
-**MULTICERT: 1/3 required plants recover; both Finnish texts exact; null clean.** [Complete row branching](notes/MULTICERT_20261117.md) passes the exhaustive and284812-node historical replay checks. R2 was frozen on27 saved development sets; certificate counts[0, 0, 2, 0, 6]. No fresh handoff qualifies. No Eye or fresh-gate credit.
+**FAIRGATE: baseline recovers 3/4 development texts; fresh gate blocked by read scope.** [Fair subtree scheduling](notes/FAIRGATE_20261117.md) passes the exhaustive and 284,812-expansion historical checks. Both fair en1 arms produced zero certificates, so the unchanged binary decoder is selected. Frozen R2 is unchanged; readable synthetic text appeared and the saved null stays clean. The complete public-work exclusion inventory is outside the named read paths, so no fresh plants were generated and no Eye recovery credit is claimed.
 
-[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/multicert_1383_20261117/)
+[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/fairgate_1386_20261117/)
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-17 /1386|unchanged1378_binary+R2; L1249, names unknown,29cards|7/16,449/1027|3/4 dev;null clean;fresh BLOCKED_READ_SCOPE|1200s fresh;900s dev|
 |2026-11-17 /1383|complete-row best-first plusR2; L1249, names unknown,29cards|7/16,449/1027|1/3 required;2/4 with FI1;null clean|900s|
 |2026-11-17 /1378|frequent-letter binary best-first; L1249,29cards|7/16,449/1027|exact en0/fi0; en1 none;nullclean|900s|
 |2026-11-17 /1379|emission-first W4; names unknown,29cards|75% and50%|zero full-blank certificates;nullsclean|600s|
@@ -20,4 +21,4 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - [QRORB](notes/QRORB_20261117.md): expected URL plus7 remainder bits; residual noise and the saved comment provide no verified Eye link or extra text.
 
-NEXT: Test fair scheduling across equal-S first-row alternatives on en1, preserving frozen S, R2 and the matched null.
+NEXT: Complete the public-work exclusion audit under an explicit metadata allowlist and run the frozen decoder on five sealed fresh cases.

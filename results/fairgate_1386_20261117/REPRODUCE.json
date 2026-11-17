@@ -1,0 +1,41 @@
+{
+  "awake_seconds": 3195.4788290419965,
+  "commands": [
+    "export FG1386_REPLAY_ROOT=$PWD/generated/fg1386/replays/run1",
+    "python -B scripts/fg1386_run.py init",
+    "python -B scripts/fg1386_run.py build",
+    "python -B scripts/fg1386_run.py basic",
+    "python -B scripts/fg1386_run.py rulecheck",
+    "python -B scripts/fg1386_run.py replay",
+    "python -B scripts/fg1386_run.py stage0check",
+    "python -B scripts/fg1386_run.py stage1start",
+    "python -B scripts/fg1386_run.py arm A & python -B scripts/fg1386_run.py arm B & wait",
+    "python -B scripts/fg1386_run.py arm C",
+    "python -B scripts/fg1386_run.py stage1finish",
+    "python -B scripts/fg1386_run.py stage2start",
+    "python -B scripts/fg1386_run.py choose",
+    "python -B scripts/fg1386_finish.py blocked_gate"
+  ],
+  "no_fresh_or_eye": true,
+  "notes": "Real run: basic and rulecheck overlapped the fixed-node replay within2 workers; all completed before Stage0. Original Stage1Start receipt includes45s wrapper correction. Source-scope receipt is required to reproduce the blocked close. No fresh-generator implementation or gate pass is claimed.",
+  "python": "/Users/vycdev/eyeloop/venv/bin/python",
+  "required_inputs": "Named EL1378/BFB1374 development inputs and full-key roundtrip witnesses; mc1383 scripts/receipts; exact tables pinned in BUILD",
+  "sources": [
+    {
+      "bytes": 32469,
+      "path": "scripts/fg1386_refill.cpp",
+      "sha256": "16caa3d12783b63d00fe3ecc7a7fe3a5bf86a1ce93c65a021ceaa6d2c91631f6"
+    },
+    {
+      "bytes": 24103,
+      "path": "scripts/fg1386_run.py",
+      "sha256": "48764497da08c04caa4484c5f92cb4ac85055cdd95a26132e1a88704b8149651"
+    },
+    {
+      "bytes": 16410,
+      "path": "scripts/fg1386_finish.py",
+      "sha256": "b440e61f21133da507172104e3843f22f40f32c41fe7dba1507ed51678dfe04c"
+    }
+  ],
+  "utc": "2026-11-17T20:58:29.493887+00:00"
+}

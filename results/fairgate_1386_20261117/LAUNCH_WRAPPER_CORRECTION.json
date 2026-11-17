@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-17T20:25:44.234945+00:00",
+  "attempts": [
+    "ARM_A",
+    "ARM_B"
+  ],
+  "native_exec_occurred": false,
+  "answers_graded": false,
+  "error": "Python setrlimit RLIMIT_DATA at3GiB rejected on macOS: current limit exceeds maximum limit",
+  "fix": "Remove optional Python preexec memory setter; preserve inherited limits, native setter, sampled RSS3GiB watchdog and same stage clock"
+}

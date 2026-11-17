@@ -1,0 +1,28 @@
+{
+  "awake_seconds": 1290.2401268340182,
+  "content_of_listed_paths_opened": false,
+  "decision": "Complete permitted Stage0/Stage1 and decoder eligibility; if eligible, block new plants rather than assert an unverified unused-work audit.",
+  "evidence": [
+    {
+      "bytes": 10863,
+      "path": "scripts/cs1356_fresh.py",
+      "sha256": "b10b86057d403f480a41210ef72af5d1d2b14cc1b1e117533e23c6aa560dfd3a"
+    },
+    {
+      "bytes": 17364,
+      "path": "scripts/b2_1358_fresh.py",
+      "sha256": "3ecaf33d2f1f40f5ec930dd2009374e2c9e6ccf31fb5086cf4b29b4da3e6ae34"
+    }
+  ],
+  "first_required_outside_scope": [
+    "results/lnsrepair_1350_20261117/SOURCE_AUDIT.json",
+    "results/lnsrepair_1350_20261117/FRESH_SOURCES.json",
+    "results/rowgate_1351_20261117/SOURCES.json"
+  ],
+  "not_an_implementation_blocker": true,
+  "prohibited_fresh_plants_opened": false,
+  "reason": "cs1356 source_audit and b2_1358 prepare require these historical public-work metadata inventories. Task read paths permit mc1383 results and named scripts plus el1378/bfb1374 generated development data, not these inventories; no complete later-used-work inventory exists in the permitted records.",
+  "required_for": "Stage3 unused-work alias check against every work used before",
+  "status": "UNAVAILABLE_WITHIN_EXPLICIT_READ_SCOPE",
+  "utc": "2026-11-17T20:26:44.246418+00:00"
+}

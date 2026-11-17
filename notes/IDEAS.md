@@ -1,3 +1,32 @@
+<!-- BEGIN_DAILY_FAIRGATE_1386 -->
+## Daily summary — November 17, 2026, step 1386
+
+We tested sharing search time between early card moves on synthetic English and Finnish puzzles.
+The small exhaustive check, known-key controls, and unchanged-search replay all passed.
+The chosen decoder recovered at least 98 percent of 3 of four practice texts under the fixed selection rule.
+Readable synthetic text appeared and the saved shuffled control stayed unreadable, but the fresh test could not audit unused books within the permitted read paths.
+The next task is to complete that public-source audit and run the fresh comparison.
+<!-- END_DAILY_FAIRGATE_1386 -->
+
+<!-- BEGIN_FAIRGATE_1386 -->
+## Step 1386 — FAIRGATE
+
+|Date / Tier1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1386-CORRECT|Fair equal-score subtree scheduling preserves toy texts and flag-off historical order.|PASS:1 toy text from102966 keys in brute/binary/complete;36 known-key messages/4108 characters;284812 expansions and first-certificate hash exact;R2 regrade1022/1027 EN,1027/1027 FI.|
+|2026-11-17 /1386-FAIR|Equal-score first-decision alternatives share work and recover en1 at98% under frozen R2.|UNCLEAR within 900s calls: ARM_A:0 certificates/None correct returned; ARM_B:0 certificates/None correct returned; ARM_C:12482 certificates/1021 correct returned; all three outputs sealed before grading; no model exclusion.|
+|2026-11-17 /1386-ELIGIBLE|The chosen decoder passes3/4 development cases with its matched null clean.|unchanged1378_binary: 3/4 at98%;saved null clean;eligibility=True; saved baseline results count as exposed development, not fresh trials.|
+|2026-11-17 /1386-FRESH|A fresh sealed2EN+2FI+null gate validates the frozen decoder at1200s/case.|UNCLEAR: BLOCKED_READ_SCOPE;0 plants generated/decoded; required complete public-work alias inventory outside explicit read scope; no fresh/Eye credit.|
+
+|Date|Step|Solver|Version|Known fraction|Dev result|Fresh result|Budget per case|
+|---|---:|---|---|---|---|---|---|
+|2026-11-17|1386|unchanged1378_binary plus frozen R2|L1249, names unknown, 29 cards|7/16;449/1027|3/4 at98%;null clean|BLOCKED_READ_SCOPE|1,200s fresh;900s dev|
+
+[Report](FAIRGATE_20261117.md) · [Receipts](../results/fairgate_1386_20261117/)
+
+NEXT: Complete the public-work exclusion audit under an explicit metadata allowlist and run the frozen decoder on five sealed fresh cases.
+<!-- END_FAIRGATE_1386 -->
+
 <!-- BEGIN_DAILY_MULTICERT_1383 -->
 ## Daily summary — November 17, 2026, step1383
 
