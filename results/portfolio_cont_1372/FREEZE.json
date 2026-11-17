@@ -1,0 +1,57 @@
+{
+  "allocation": "Original round-robin queue fresh1_en,fresh0_en; remove only by frozen input-only assess; next22/23seeds,30total per plant; no new nulls; endpoint only; every started seed spent at most once.",
+  "answers": "No answer content or answer hash access by the job; later aggregate grading only after output seals are committed.",
+  "clock": "New owner-directed12hour absolute job deadline,independent of1360 clock; inclusive1200second restart clock begins before worker import.",
+  "handoff": {
+    "bytes": 9007,
+    "path": "results/portfolio_1360_20261117/LONGJOB_HANDOFF.json",
+    "sha256": "71b3b621ab82bf79dfd73f116b5faf882f43edc67757170b9da581a13fde9f33"
+  },
+  "output": "Raw output byte seal before parsing,then unchanged assess; atomic CHECKPOINT/PROGRESS at least every30seconds and each transition.",
+  "restart_interruption": "A partial interrupted restart is spent as an abstention; its seed is never repeated and no extra allowance is added.",
+  "runtime_sources": [
+    {
+      "bytes": 12731,
+      "path": "scripts/pc1372_job.py",
+      "sha256": "893d1fb3be90d84ddd45546bdc363a63f4a7e04ec55b1966da3b4402815e51a7"
+    },
+    {
+      "bytes": 4857,
+      "path": "scripts/pf1360_common.py",
+      "sha256": "3748b17b41087c583fafd0b736f28ca59320ddf4ed95f56026848dfaa5af6294"
+    },
+    {
+      "bytes": 5746,
+      "path": "scripts/tq1283_replay.py",
+      "sha256": "8490a75dce3a183967628fca6811ce695d03221243f86b3b712718a0b0282b54"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1298_child.py",
+      "sha256": "85dcb32be1b095cc159f8f90571c33618a3358ffe201cc9f64c5672431c399c3"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 3490,
+      "path": "scripts/tq1283_child.py",
+      "sha256": "0772e5a52620b4b26df69af9e159e39689f35509f0cfe18b28f078b7ed5e2abf"
+    }
+  ],
+  "threshold": -2.46,
+  "utc": "2026-11-17T14:04:18.709513+00:00",
+  "workers": "LONGJOB_WORKERS,1or2; all numerical thread limits1"
+}
