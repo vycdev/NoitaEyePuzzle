@@ -1,0 +1,18 @@
+{
+  "prelaunch_corrections": [
+    {
+      "issue": "Darwin rejected a finite RLIMIT_RSS before exec; zero native search occurred.",
+      "resolution": "Monitor each own child with proc_pid_rusage and kill/reap above3GiB; keep inherited system limits."
+    },
+    {
+      "issue": "Toy vote-file path collided with the serialized puzzle input before search.",
+      "resolution": "Separated vote pool and puzzle input paths. Successful original/brute/no-vote calls were preserved and replayed; final vote-order check passed."
+    },
+    {
+      "issue": "Initial compiler invocation did not explicitly set task-local TMPDIR. No non-task source was read; all declared outputs are task-local.",
+      "resolution": "Every runtime child inherits task-local TMPDIR and caches. This initial temporary-directory control gap is recorded rather than claiming a clean full-run temporary-path audit."
+    }
+  ],
+  "correctness_failure": false,
+  "new_model_or_source_tuning": false
+}

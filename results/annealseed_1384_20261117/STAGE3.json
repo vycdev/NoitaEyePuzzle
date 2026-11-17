@@ -1,0 +1,53 @@
+{
+  "status": "COMPLETE",
+  "rows": [
+    {
+      "language": "en",
+      "letter": "SPACE",
+      "row": 26,
+      "nodes_below_wrong_seed": 0,
+      "refuted": true,
+      "status": "UNSAT",
+      "deepest_emissions": -1,
+      "V_subtree": {
+        "first_wrong_letter": 26,
+        "branch": {
+          "letter": 26,
+          "choice": 0,
+          "nodes": 0,
+          "maxdepth_global": 0,
+          "refuted": true
+        },
+        "refuted": true,
+        "qualification": "The raw native refuted field means branch exhaustion. It is counted as logical refutation here only when the complete V run contains zero certificates. Maxdepth is global, not a local depth bound."
+      },
+      "interpretation": "A wrong planted row can still admit equivalent texts;only exhaustiveUNSAT counts as refutation."
+    },
+    {
+      "language": "fi",
+      "letter": "SPACE",
+      "row": 26,
+      "nodes_below_wrong_seed": 17474,
+      "refuted": false,
+      "status": "CAPPED",
+      "deepest_emissions": 24,
+      "V_subtree": {
+        "first_wrong_letter": 26,
+        "branch": {
+          "letter": 26,
+          "choice": 0,
+          "nodes": 246,
+          "maxdepth_global": 4,
+          "refuted": false
+        },
+        "refuted": false,
+        "qualification": "The raw native refuted field means branch exhaustion. It is counted as logical refutation here only when the complete V run contains zero certificates. Maxdepth is global, not a local depth bound."
+      },
+      "interpretation": "A wrong planted row can still admit equivalent texts;only exhaustiveUNSAT counts as refutation."
+    }
+  ],
+  "seconds": 482.58237004099647,
+  "cap_per_call": 480,
+  "utc": "2026-11-17T21:41:58.144809+00:00",
+  "awake_seconds": 9175.096071499982
+}

@@ -1,0 +1,61 @@
+{
+  "status": "FROZEN",
+  "inherited_source": {
+    "path": "generated/as1384/em1379_refill.cpp",
+    "bytes": 38057,
+    "sha256": "295b5d0c00fe2507384a2ee844be579baaec44b704853a89c7aad4e16445ecd1"
+  },
+  "original_binary": {
+    "path": "generated/as1384/refill",
+    "bytes": 212920,
+    "sha256": "92e2b549c68996530e9a2ee1a7bd5e870be866098cf810e59f0afba760772d81"
+  },
+  "vote_binary": {
+    "path": "generated/as1384/refill_votes",
+    "bytes": 178032,
+    "sha256": "ccf30add357e9a4cb3c4d9ee07e77f0d716f316e6b16389bd06710fc1c72ba49"
+  },
+  "annealer": {
+    "path": "generated/as1384/anneal",
+    "bytes": 96184,
+    "sha256": "d5824aa61907a00df36d548473bd031104896117fed1e7971553c1acf0f4fb80"
+  },
+  "blocked_inputs": [
+    "Inherited order-5 S files referenced by em1379 inputs are outside the explicit read allowlist.",
+    "Inherited tt1298 evaluator/smoother source also outside allowlist."
+  ],
+  "resolution": "Complete DFS and independent physical checking remain possible. Frozen S ranking,1360 selection verdict,and a fresh handoff are unavailable; no substitute S is fitted.",
+  "vote_definition": "Final saved1334 endpoint and one original1321 endpoint per trajectory when present, plus3 new600s native restarts. Counts descending,ties first occurrence. Saved correlated snapshots graded but not extra votes.",
+  "restart_definition": "Unchanged copied1321 native W4 annealer and saved rounded smoother warm start. Cached initializer reused;600native seconds per new seed (extra search relative to600inclusive historical endpoint). Null uses unchanged native default initializer; reported separately.",
+  "seeds": {
+    "en": [
+      1384101,
+      1384102,
+      1384103
+    ],
+    "fi": [
+      1384201,
+      1384202,
+      1384203
+    ],
+    "null": [
+      1384301
+    ]
+  },
+  "V": "Complete whole-row DFS: nonidentity letters by descending supplied-prefix frequency,ties ID; votes first,then full inherited legal catalogue order. Names never supplied. No beam pruning.",
+  "H": "Saved original1379 emit DFS;top-voted rows of k=1,2,4,6 nonidentity letters by supplied frequency. No S-based best-first is possible under allowlist.",
+  "accept_rule1360": {
+    "unknown_order4_floor": -2.46,
+    "S_top_two_abstain_margin": 0.00533242768,
+    "source": "1379 saved runner and report;S unavailable"
+  },
+  "caps": {
+    "oracle": 300,
+    "restart": 600,
+    "V": 900,
+    "H": 300,
+    "stage3": 600
+  },
+  "utc": "2026-11-17T19:16:56.497376+00:00",
+  "awake_seconds": 473.49529683298897
+}
