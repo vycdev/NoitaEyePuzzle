@@ -1,0 +1,320 @@
+{
+  "answers_sealed_before_any_fresh_solver": true,
+  "artifact_transfer": {
+    "answers": "Future aggregate evaluator alone resolves answer_origin_absolute or a separately copied evaluator-only answer with matching seal. No answer passed to worker.",
+    "copy_before_run": [
+      "generated/b2_1358/search",
+      "generated/b2_1358/recombine",
+      "generated/b2_1358/banks_tool",
+      "generated/b2_1358/lm_en.bin",
+      "generated/b2_1358/lm_en.npz",
+      "generated/b2_1358/lm_fi.bin",
+      "generated/b2_1358/lm_fi.npz",
+      "generated/b2_1358/books/TRAIN11.txt",
+      "generated/b2_1358/books/TRAIN84.txt",
+      "generated/b2_1358/lm27.npy"
+    ],
+    "copy_method": "shutil.copy2 into the own clone; chmod0755 the three own binary copies; verify all SHA256 pins before calls.",
+    "destination": "The future executor own clone only",
+    "inputs": "Each worker prefers its own generated/b2_1358/inputs/TAG.json if its SHA matches the seal; otherwise read the recorded input_origin_absolute and copy to that own path. Do not write the source clone.",
+    "source_repository": "/Users/vycdev/code/NoitaEyePuzzle-lane2"
+  },
+  "binaries": {
+    "banks_tool": {
+      "bytes": 119992,
+      "path": "generated/b2_1358/banks_tool",
+      "sha256": "fb61b4377db28ce379503b772bd0959c8f1d12c80dc5c871dbcc21f7218df786"
+    },
+    "recombine": {
+      "bytes": 134744,
+      "path": "generated/b2_1358/recombine",
+      "sha256": "c0784526120dd08f6727320dfefa77b3437d2126a3f992358a6538c113f29587"
+    },
+    "search": {
+      "bytes": 96504,
+      "path": "generated/b2_1358/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    }
+  },
+  "cases": [
+    {
+      "answer_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/answers/EN_b.json",
+      "answer_seal": {
+        "bytes": 20391,
+        "path": "generated/rw1351/answers/EN_b.json",
+        "sha256": "6b884bc84877abe46f7f0d6e46d0e17acc712c344a43b6c7f45d24b12c1c8347"
+      },
+      "input": {
+        "bytes": 21840,
+        "path": "generated/rw1351/inputs/EN_b.json",
+        "sha256": "710b8380d9fd24492d98de6d3b9a26b7574c3c0dc80f646b2ad46b5cca267e99"
+      },
+      "input_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/inputs/EN_b.json",
+      "pool_seeds": [
+        135830000,
+        135830001,
+        135830002,
+        135830003,
+        135830004,
+        135830005
+      ],
+      "recombine_seed": 135840000,
+      "source": "1351 sealed unused plant",
+      "tag": "EN_b"
+    },
+    {
+      "answer_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/answers/FI_b.json",
+      "answer_seal": {
+        "bytes": 20442,
+        "path": "generated/rw1351/answers/FI_b.json",
+        "sha256": "f987414e77fafc598c35c6f9e4107607be1b94d0911b0a7dcfcb55ec60b66365"
+      },
+      "input": {
+        "bytes": 21879,
+        "path": "generated/rw1351/inputs/FI_b.json",
+        "sha256": "4854056e896c67a51658c46fea7c904a86ef7023b008c4b815f9eea485bf4e6b"
+      },
+      "input_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/inputs/FI_b.json",
+      "pool_seeds": [
+        135830100,
+        135830101,
+        135830102,
+        135830103,
+        135830104,
+        135830105
+      ],
+      "recombine_seed": 135840100,
+      "source": "1351 sealed unused plant",
+      "tag": "FI_b"
+    },
+    {
+      "answer_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/b2_1358/answers/EN_c.json",
+      "answer_seal": {
+        "bytes": 20427,
+        "path": "generated/b2_1358/answers/EN_c.json",
+        "sha256": "1ea0b0eb3e386d1b53a57eac912ad93794f37562e6220a78b31349d161cd85b2"
+      },
+      "input": {
+        "bytes": 21834,
+        "path": "generated/b2_1358/inputs/EN_c.json",
+        "sha256": "54e6d6c99fc47985da89917031757abae2bac7d2e5b76a7882547d6e1c050b2e"
+      },
+      "input_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/b2_1358/inputs/EN_c.json",
+      "key_seed": 135860200,
+      "language": "en",
+      "pool_seeds": [
+        135830200,
+        135830201,
+        135830202,
+        135830203,
+        135830204,
+        135830205
+      ],
+      "recombine_seed": 135840200,
+      "source": {
+        "PG_aliases": [
+          3137
+        ],
+        "body": {
+          "bytes": 673890,
+          "path": "generated/b2_1358/books/EN_c_PG3137_catalog_body.txt",
+          "sha256": "99a071332aa43f3ebd34670f5ac9c2826247b45c4aff4e14442437002f50f642"
+        },
+        "catalog_url": "https://www.gutenberg.org/ebooks/3137",
+        "id": "PG:3137",
+        "language": "en",
+        "loader": "catalog fallback for stripped mirror header; body normalization unchanged",
+        "metadata": {
+          "bytes": 381,
+          "path": "generated/b2_1358/books/EN_c_PG3137_catalog_metadata.json",
+          "sha256": "d3f730f30835f6a07b938082f070dfc458d1075ed38957bf077bb6a36d974fbb"
+        },
+        "raw": {
+          "bytes": 769091,
+          "path": "generated/b2_1358/books/EN_c_PG3137_raw.txt",
+          "sha256": "c6896c0f95e16a4ec42f8c2d65696adfb156ce204caa68bdbb7c47737ef35aca"
+        },
+        "tag": "EN_c",
+        "title": "The Rise of Roscoe Paine",
+        "title_aliases": [
+          "The Rise of Roscoe Paine"
+        ],
+        "url": "https://gutenberg.pglaf.org/3/1/3/3137/3137-0.txt"
+      },
+      "tag": "EN_c",
+      "text_seed": 135850200
+    },
+    {
+      "answer_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/b2_1358/answers/FI_c.json",
+      "answer_seal": {
+        "bytes": 20459,
+        "path": "generated/b2_1358/answers/FI_c.json",
+        "sha256": "02abe17e66218437f08693040da076c9ef8c2b35bae78e0216d5259cf993c678"
+      },
+      "input": {
+        "bytes": 21853,
+        "path": "generated/b2_1358/inputs/FI_c.json",
+        "sha256": "b1fee523e21f33269f87ba75d196f5a277c2d0c0f63c7c21c5d34625913965ab"
+      },
+      "input_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/b2_1358/inputs/FI_c.json",
+      "key_seed": 135860300,
+      "language": "fi",
+      "pool_seeds": [
+        135830300,
+        135830301,
+        135830302,
+        135830303,
+        135830304,
+        135830305
+      ],
+      "recombine_seed": 135840300,
+      "source": {
+        "PG_aliases": [
+          46070
+        ],
+        "body": {
+          "bytes": 152529,
+          "path": "generated/b2_1358/books/FI_c_PG46070_catalog_body.txt",
+          "sha256": "46fee6769eb3f3e2fd3151160635fe1f5c0fdad2ef88a5ba288c55e67b6f58f3"
+        },
+        "catalog_url": "https://www.gutenberg.org/ebooks/46070",
+        "id": "PG:46070",
+        "language": "fi",
+        "loader": "catalog fallback for stripped mirror header; body normalization unchanged",
+        "metadata": {
+          "bytes": 402,
+          "path": "generated/b2_1358/books/FI_c_PG46070_catalog_metadata.json",
+          "sha256": "7909d837235bd56e3c1f573de9fd1617729f1b46edecbd0ff813598b581b2943"
+        },
+        "raw": {
+          "bytes": 174402,
+          "path": "generated/b2_1358/books/HEADER_DIAGNOSTIC_46070.txt",
+          "sha256": "4c308fdcdefd0e252e06d535b6d2cbd70f18eb5a4c519f385a775af66df2c7a5"
+        },
+        "tag": "FI_c",
+        "title": "Arkielämää: Kertomus",
+        "title_aliases": [
+          "Arkielämää: Kertomus",
+          "Arkielämää"
+        ],
+        "url": "https://gutenberg.pglaf.org/4/6/0/7/46070/46070-0.txt"
+      },
+      "tag": "FI_c",
+      "text_seed": 135850300
+    },
+    {
+      "input": {
+        "bytes": 21859,
+        "path": "generated/rw1351/inputs/null.json",
+        "sha256": "44faee112e9f096c2ffbb4c29e0dfbfeb28a08ad4be526ec8365ce334a7a7f8f"
+      },
+      "input_origin_absolute": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/inputs/null.json",
+      "pool_seeds": [
+        135830400,
+        135830401,
+        135830402,
+        135830403,
+        135830404,
+        135830405
+      ],
+      "recombine_seed": 135840400,
+      "source": "1351 sealed unused matched null",
+      "tag": "gate_null"
+    }
+  ],
+  "created_utc": "2026-11-17T08:12:04.426638+00:00",
+  "current_run_EN_b_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2_1358_fresh.py worker EN_b",
+  "fresh_freeze": {
+    "bytes": 6334,
+    "path": "results/bank2_1358_20261117/FRESH_FREEZE.json",
+    "sha256": "8a39b741d0ee68fb9c6d92415d800380faaee150c1cb603c42a0fd449cc42e5d"
+  },
+  "full_commands": {
+    "EN_b": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2_1358_fresh.py worker EN_b --new-authorized-task-clock",
+    "EN_c": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2_1358_fresh.py worker EN_c --new-authorized-task-clock",
+    "FI_b": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2_1358_fresh.py worker FI_b --new-authorized-task-clock",
+    "FI_c": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2_1358_fresh.py worker FI_c --new-authorized-task-clock",
+    "gate_null": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2_1358_fresh.py worker gate_null --new-authorized-task-clock"
+  },
+  "future_clock": "The --new-authorized-task-clock flag is only for a newly authorized lane3 task; that orchestrator owns the overall job cap. This1358 run uses its original clock and never resets it.",
+  "future_evaluation": "Seal every remaining plant and null output before aggregate reveal. Independent physical forward/inverse checks;>=1007 and same-ciphertext equivalence witness for every residual; null frozenA27v3. Owner/p83 credit zero.",
+  "language_models": [
+    {
+      "bytes": 4415040,
+      "path": "generated/b2_1358/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/b2_1358/lm_en.npz",
+      "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/b2_1358/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/b2_1358/lm_fi.npz",
+      "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+    }
+  ],
+  "outputs_before_answer_reveal": true,
+  "per_case_budget": {
+    "ascent": 180,
+    "nominal_worker_seconds": 6180,
+    "outer_cap_seconds": 6205,
+    "polish": [
+      300,
+      300
+    ],
+    "pool": [
+      1200,
+      1200,
+      1200,
+      600,
+      600,
+      600
+    ]
+  },
+  "source_pins": [
+    {
+      "bytes": 1736,
+      "path": "scripts/b2_1358_pass.cpp",
+      "sha256": "207b1b24c02699f816ca85cc1d362f4a76b9b96428f3e0ddec7dfb055223d73d"
+    },
+    {
+      "bytes": 11216,
+      "path": "scripts/b2_1358_run.py",
+      "sha256": "1626a3e513841dcc6937e6922d526cbdd74584312017f14b87d32266c28e982a"
+    },
+    {
+      "bytes": 5252,
+      "path": "scripts/b2_1358_banks.cpp",
+      "sha256": "de8585b4d7ce749544c2c705307f6cb68a2dd3db10aa1ba54b0ff41e3f56ed8e"
+    },
+    {
+      "bytes": 4311,
+      "path": "scripts/b2_1358_recombine.cpp",
+      "sha256": "e684743809b066e067e8cb7b0d4f265a87e92dc0eadd23045ce472737aa165fc"
+    },
+    {
+      "bytes": 5185,
+      "path": "scripts/b2_1358_common.py",
+      "sha256": "b7798d3da032fb6980f1891e5a32fedc408226a076a356eb513e5eee1fc9c2ac"
+    },
+    {
+      "bytes": 14770,
+      "path": "scripts/b2_1358_stages.py",
+      "sha256": "d7397d70bac59a6b7b6273eee898fcaaaa72d29d4667a7c5739a208ccbd75c7b"
+    }
+  ],
+  "threads": 1,
+  "worker_source": {
+    "bytes": 17364,
+    "path": "scripts/b2_1358_fresh.py",
+    "sha256": "3ecaf33d2f1f40f5ec930dd2009374e2c9e6ccf31fb5086cf4b29b4da3e6ae34"
+  },
+  "workers_max": 2
+}
