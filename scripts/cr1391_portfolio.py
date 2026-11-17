@@ -5,6 +5,7 @@ from collections import Counter
 import datetime as dt
 from functools import lru_cache
 import hashlib
+import json
 from pathlib import Path
 import shutil
 import subprocess
@@ -38,13 +39,14 @@ def frozen_asset(pin, *, restore=True):
     local = ROOT / pin["path"]
     if local.is_file():
         return check(local, pin)
+    snapshot = COPY / "1360_pins" / pin["path"]
+    if restore and snapshot.is_file():
+        return check(snapshot, pin)
     fallback = check(LANE1 / pin["path"], pin)
     if not restore:
         return fallback
-    snapshot = COPY / "1360_pins" / pin["path"]
     snapshot.parent.mkdir(parents=True, exist_ok=True)
-    if not snapshot.exists():
-        shutil.copyfile(fallback, snapshot)
+    shutil.copyfile(fallback, snapshot)
     return check(snapshot, pin)
 
 
@@ -134,7 +136,6 @@ def original_run_rows(state):
     assert sealed == state["runs"]
     answer_history = []
     for line in (PORT / "ANSWER_OPEN.jsonl").read_text().splitlines():
-        import json
         event = json.loads(line)
         proof = file_proofs[event["seal"]["path"]]
         assert proof["file"] == event["seal"]

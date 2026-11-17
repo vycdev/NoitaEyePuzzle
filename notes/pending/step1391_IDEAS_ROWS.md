@@ -1,0 +1,7 @@
+| Date / Tier 1 / ID | Hypothesis, expected observation and test | Result and numerical scope |
+|---|---|---|
+| 2026-11-17 / Tier 1 / 1391 PORTFOLIO close | Frozen 1360 acceptance rule, 7/16 known. Verify continuation output seals and replay input-only acceptance across both original and continued restarts. | NOTHING. Gate FAIL 2/4, both Finnish exact. Null 0/3 accepted. 44 continuation endpoints verified, one spent startup. Report-only English best 631 and 788 of 1,027. See [CRIBRECALL](../CRIBRECALL_20261117.md). |
+| 2026-11-17 / Tier 1 / 1391 CRIBRECALL C | Frozen order-5 S with incremental propagation after every character could expose the true continuation in the top 20 at five en1 boundaries. Seal the same 27 boundaries and compare with language-only and shuffled controls. | NOTHING. Ranked C en1/en0/fi0 1/9, 1/9, 2/9. Same-menu LM only 1/9 each. Shuffled 0/9 each. True survival 27/27. |
+| 2026-11-17 / Tier 1 / 1391 CRIBRECALL D | Work-separated word bigrams and the original 10-second propagation could reach the same threshold at an equal 256-call budget. | NOTHING. Ranked D 2/9 each. LM only 0/9, 1/9, 2/9. Shuffled 0/9, 0/9, 2/9. True survival 27/27. No Stage B2 decoding. |
+
+The fresh portfolio passed on the two Finnish practice messages and failed its three-of-four requirement. Both new word-guessing methods preserved every correct continuation under the puzzle rules, but neither found enough of them near the top of its list to continue at 7/16 known.
