@@ -1,0 +1,7458 @@
+{
+  "all_development_answers_opened_only_after_sealing": true,
+  "awake_seconds": 466.3884506250033,
+  "fresh_answers_opened": false,
+  "metrics": {
+    "1356": {
+      "combined_recall": 0.7213063708951867,
+      "complete_blocks": 0,
+      "name_recall": 0.6308760683760684,
+      "row_recall": 0.811736673414305
+    },
+    "S-CF": {
+      "combined_recall": 0.7498119798695456,
+      "complete_blocks": 0,
+      "complete_hard_states": 0,
+      "go": false,
+      "name_recall": 0.6316773504273504,
+      "row_recall": 0.867946609311741,
+      "two_block_coverage_ceiling": 7
+    },
+    "S-HYB": {
+      "combined_recall": 0.6250286674217596,
+      "complete_blocks": 0,
+      "complete_hard_states": 0,
+      "go": false,
+      "name_recall": 0.5588675213675214,
+      "row_recall": 0.6911898134759977,
+      "two_block_coverage_ceiling": 8
+    },
+    "S-LOC": {
+      "combined_recall": 0.4875616525287578,
+      "complete_blocks": 0,
+      "complete_hard_states": 0,
+      "go": false,
+      "name_recall": 0.5588675213675214,
+      "row_recall": 0.4162557836899942,
+      "two_block_coverage_ceiling": 8
+    },
+    "random": {
+      "combined_recall": 0.5310337850868407,
+      "complete_blocks": 0.0078125,
+      "name_recall": 0.4477034609541934,
+      "row_recall": 0.614364109219488
+    },
+    "v2": {
+      "combined_recall": 0.8685159412955465,
+      "complete_blocks": 2,
+      "name_recall": 0.9375,
+      "row_recall": 0.7995318825910931
+    }
+  },
+  "rows": [
+    {
+      "absent": [
+        9,
+        16,
+        21,
+        23,
+        25
+      ],
+      "arms": {
+        "1356": {
+          "B": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            22,
+            24
+          ],
+          "N": [
+            4,
+            10,
+            11,
+            13,
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            24,
+            25,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.6923076923076923,
+          "missed_names": [
+            0,
+            18,
+            27
+          ],
+          "missed_rows": [
+            16,
+            21,
+            23,
+            25,
+            26
+          ],
+          "name_recall": 0.7692307692307693,
+          "row_recall": 0.6153846153846154,
+          "selected_wrong_names": 10,
+          "selected_wrong_rows": 8
+        },
+        "S-CF": {
+          "B": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            10,
+            14,
+            15,
+            16,
+            17,
+            18,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "B2": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            19,
+            20,
+            21,
+            25,
+            26
+          ],
+          "N": [
+            6,
+            10,
+            11,
+            13,
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            24,
+            25,
+            28
+          ],
+          "N2": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            9,
+            12,
+            14,
+            15,
+            18,
+            23,
+            26,
+            27
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.7307692307692308,
+          "missed_names": [
+            0,
+            4,
+            18,
+            27
+          ],
+          "missed_rows": [
+            7,
+            19,
+            26
+          ],
+          "name_rank": [
+            10,
+            22,
+            11,
+            21,
+            13,
+            24,
+            25,
+            17,
+            28,
+            19,
+            20,
+            6,
+            16,
+            18,
+            27,
+            26,
+            23,
+            0,
+            9,
+            14,
+            4,
+            2,
+            15,
+            12,
+            1,
+            8,
+            5,
+            3,
+            7
+          ],
+          "name_recall": 0.6923076923076923,
+          "row_rank": [
+            21,
+            16,
+            9,
+            25,
+            1,
+            10,
+            23,
+            3,
+            6,
+            14,
+            5,
+            22,
+            24,
+            17,
+            15,
+            18,
+            12,
+            11,
+            13,
+            2,
+            19,
+            7,
+            8,
+            20,
+            26,
+            4
+          ],
+          "row_recall": 0.7692307692307693,
+          "selected_wrong_names": 9,
+          "selected_wrong_rows": 10,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 13,
+            "selected_wrong_rows": 13
+          }
+        },
+        "S-HYB": {
+          "B": [
+            1,
+            4,
+            6,
+            7,
+            9,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            25,
+            26
+          ],
+          "B2": [
+            2,
+            3,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            5,
+            7,
+            9,
+            10,
+            18,
+            19,
+            21,
+            24,
+            25,
+            27,
+            28
+          ],
+          "N2": [
+            2,
+            3,
+            4,
+            8,
+            11,
+            12,
+            13,
+            14,
+            17,
+            20,
+            22,
+            23,
+            26
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.7307692307692308,
+          "missed_names": [
+            4,
+            11,
+            17,
+            20,
+            22
+          ],
+          "missed_rows": [
+            3,
+            10
+          ],
+          "name_rank": [
+            18,
+            27,
+            19,
+            1,
+            5,
+            28,
+            24,
+            10,
+            9,
+            25,
+            7,
+            0,
+            21,
+            23,
+            13,
+            12,
+            20,
+            26,
+            14,
+            17,
+            11,
+            4,
+            22,
+            8,
+            3,
+            2,
+            6,
+            16,
+            15
+          ],
+          "name_recall": 0.6153846153846154,
+          "row_rank": [
+            9,
+            16,
+            21,
+            23,
+            25,
+            11,
+            6,
+            19,
+            26,
+            17,
+            1,
+            4,
+            12,
+            18,
+            7,
+            20,
+            13,
+            3,
+            5,
+            8,
+            15,
+            14,
+            22,
+            24,
+            2,
+            10
+          ],
+          "row_recall": 0.8461538461538461,
+          "selected_wrong_names": 8,
+          "selected_wrong_rows": 11,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 13,
+            "selected_wrong_rows": 13
+          }
+        },
+        "S-LOC": {
+          "B": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            11,
+            12,
+            13,
+            17,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            6,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            1,
+            5,
+            7,
+            9,
+            10,
+            18,
+            19,
+            21,
+            24,
+            25,
+            27,
+            28
+          ],
+          "N2": [
+            2,
+            3,
+            4,
+            8,
+            11,
+            12,
+            13,
+            14,
+            17,
+            20,
+            22,
+            23,
+            26
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.6153846153846154,
+          "missed_names": [
+            4,
+            11,
+            17,
+            20,
+            22
+          ],
+          "missed_rows": [
+            9,
+            10,
+            16,
+            23,
+            25
+          ],
+          "name_rank": [
+            18,
+            27,
+            19,
+            1,
+            5,
+            28,
+            24,
+            10,
+            9,
+            25,
+            7,
+            0,
+            21,
+            23,
+            13,
+            12,
+            20,
+            26,
+            14,
+            17,
+            11,
+            4,
+            22,
+            8,
+            3,
+            2,
+            6,
+            16,
+            15
+          ],
+          "name_recall": 0.6153846153846154,
+          "row_rank": [
+            11,
+            6,
+            19,
+            26,
+            17,
+            1,
+            21,
+            4,
+            12,
+            18,
+            7,
+            20,
+            13,
+            3,
+            5,
+            8,
+            15,
+            14,
+            22,
+            24,
+            2,
+            9,
+            10,
+            16,
+            23,
+            25
+          ],
+          "row_recall": 0.6153846153846154,
+          "selected_wrong_names": 8,
+          "selected_wrong_rows": 8,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 13,
+            "selected_wrong_rows": 13
+          }
+        },
+        "random": {
+          "all_wrong_contained": 0.0,
+          "combined_recall": 0.5335787259615384,
+          "complete_blocks": 0,
+          "draws": 1024,
+          "name_recall": 0.4518479567307692,
+          "row_recall": 0.6153094951923077
+        },
+        "v2": {
+          "B": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            9,
+            16,
+            21,
+            22,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.8461538461538461,
+          "missed_names": [],
+          "missed_rows": [
+            10,
+            17,
+            18,
+            19
+          ],
+          "name_recall": 1.0,
+          "row_recall": 0.6923076923076923,
+          "selected_wrong_names": 13,
+          "selected_wrong_rows": 9
+        }
+      },
+      "baseline": {
+        "LM": -4659.648846699864,
+        "certified": false,
+        "correct": 539,
+        "move_cells_right": 727,
+        "moves_right": 14,
+        "names_right": 16
+      },
+      "cf_evaluated": 87230,
+      "cf_seconds": 11.124036875,
+      "cf_status": "ALL",
+      "onsets": [
+        {
+          "known": 43,
+          "message": 0,
+          "onset": 43,
+          "window_before": 12
+        },
+        {
+          "known": 45,
+          "message": 1,
+          "onset": 45,
+          "window_before": 12
+        },
+        {
+          "known": 51,
+          "message": 2,
+          "onset": 51,
+          "window_before": 12
+        },
+        {
+          "known": 44,
+          "message": 3,
+          "onset": 44,
+          "window_before": 12
+        },
+        {
+          "known": 59,
+          "message": 4,
+          "onset": 59,
+          "window_before": 12
+        },
+        {
+          "known": 54,
+          "message": 5,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 6,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 7,
+          "onset": 53,
+          "window_before": 12
+        },
+        {
+          "known": 49,
+          "message": 8,
+          "onset": 49,
+          "window_before": 12
+        }
+      ],
+      "tag": "en0_r716_s0",
+      "wrong_name_diagnosis": [
+        {
+          "current_name": 26,
+          "onset_score": 0.18257418583505536,
+          "origin": 0,
+          "planted_name": 5,
+          "prefix_support": 8,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -469.4783135799951
+        },
+        {
+          "current_name": 6,
+          "onset_score": 0.0773927254256989,
+          "origin": 4,
+          "planted_name": 13,
+          "prefix_support": 6,
+          "selected_by": [],
+          "suffix_pair_best_delta": -479.53645928233834
+        },
+        {
+          "current_name": 5,
+          "onset_score": 0.07750416828555688,
+          "origin": 11,
+          "planted_name": 12,
+          "prefix_support": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -200.60723428177505
+        },
+        {
+          "current_name": 18,
+          "onset_score": 0.07828110346054964,
+          "origin": 17,
+          "planted_name": 25,
+          "prefix_support": 2,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -296.23770124971395
+        },
+        {
+          "current_name": 16,
+          "onset_score": 0.42726005299178815,
+          "origin": 18,
+          "planted_name": 1,
+          "prefix_support": 10,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -446.21424151267144
+        },
+        {
+          "current_name": 21,
+          "onset_score": 0.3446571607975014,
+          "origin": 19,
+          "planted_name": 17,
+          "prefix_support": 4,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -321.72969667789334
+        },
+        {
+          "current_name": 13,
+          "onset_score": 0.11744630939119628,
+          "origin": 20,
+          "planted_name": 6,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -321.72969667789334
+        },
+        {
+          "current_name": 17,
+          "onset_score": 0.17112440042239466,
+          "origin": 21,
+          "planted_name": 21,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -200.60723428177505
+        },
+        {
+          "current_name": 25,
+          "onset_score": 0.07273929674533079,
+          "origin": 22,
+          "planted_name": 26,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -191.41065269545032
+        },
+        {
+          "current_name": 1,
+          "onset_score": 0.23400181364882558,
+          "origin": 24,
+          "planted_name": 9,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -265.0200890221365
+        },
+        {
+          "current_name": 9,
+          "onset_score": 0.21213203435596423,
+          "origin": 25,
+          "planted_name": 15,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -265.0200890221365
+        },
+        {
+          "current_name": 15,
+          "onset_score": 0.34667874133173787,
+          "origin": 27,
+          "planted_name": 18,
+          "prefix_support": 6,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -446.6626414423523
+        },
+        {
+          "current_name": 12,
+          "onset_score": 0.27633284052083806,
+          "origin": 28,
+          "planted_name": 16,
+          "prefix_support": 3,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -299.9223147164736
+        }
+      ],
+      "wrong_names": [
+        0,
+        4,
+        11,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        27,
+        28
+      ],
+      "wrong_row_diagnosis": [
+        {
+          "conflicting_prefix_paths": 22,
+          "label": "b",
+          "letter": 1,
+          "matched_prefix_paths": 1,
+          "onset_score": 0.25,
+          "prefix_only_best_delta": 2,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -124.24000983124841
+        },
+        {
+          "conflicting_prefix_paths": 44,
+          "label": "d",
+          "letter": 3,
+          "matched_prefix_paths": 16,
+          "onset_score": 0.13595561037761797,
+          "prefix_only_best_delta": 2,
+          "prefix_uses": 6,
+          "selected_by": [
+            "S-CF",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -157.35251120135706
+        },
+        {
+          "conflicting_prefix_paths": 245,
+          "label": "h",
+          "letter": 7,
+          "matched_prefix_paths": 195,
+          "onset_score": 0.19306632425083747,
+          "prefix_only_best_delta": 3,
+          "prefix_uses": 38,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -438.31245586812935
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "j",
+          "letter": 9,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -59.22232255843636
+        },
+        {
+          "conflicting_prefix_paths": 109,
+          "label": "k",
+          "letter": 10,
+          "matched_prefix_paths": 61,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 5,
+          "prefix_uses": 5,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -137.71965804387526
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "q",
+          "letter": 16,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -9.39016981506984
+        },
+        {
+          "conflicting_prefix_paths": 134,
+          "label": "r",
+          "letter": 17,
+          "matched_prefix_paths": 87,
+          "onset_score": 0.2596873475995654,
+          "prefix_only_best_delta": 4,
+          "prefix_uses": 23,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -323.2080813427513
+        },
+        {
+          "conflicting_prefix_paths": 204,
+          "label": "s",
+          "letter": 18,
+          "matched_prefix_paths": 90,
+          "onset_score": 0.1986310936021342,
+          "prefix_only_best_delta": 5,
+          "prefix_uses": 25,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -346.77821133533774
+        },
+        {
+          "conflicting_prefix_paths": 239,
+          "label": "t",
+          "letter": 19,
+          "matched_prefix_paths": 165,
+          "onset_score": 0.37737783050283047,
+          "prefix_only_best_delta": 4,
+          "prefix_uses": 36,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -416.53195453089523
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "v",
+          "letter": 21,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.25,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": 9.728160536955158
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "x",
+          "letter": 23,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -151.37047827498122
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "z",
+          "letter": 25,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -73.73589551395162
+        },
+        {
+          "conflicting_prefix_paths": 242,
+          "label": "SPACE",
+          "letter": 26,
+          "matched_prefix_paths": 165,
+          "onset_score": 0.2864785526919593,
+          "prefix_only_best_delta": -3,
+          "prefix_uses": 82,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -585.7330445111047
+        }
+      ],
+      "wrong_rows": [
+        1,
+        3,
+        7,
+        9,
+        10,
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        25,
+        26
+      ]
+    },
+    {
+      "absent": [
+        9,
+        16,
+        21,
+        23,
+        25
+      ],
+      "arms": {
+        "1356": {
+          "B": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            16,
+            17,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            3,
+            10,
+            11,
+            13,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            25,
+            27
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.875,
+          "missed_names": [
+            4,
+            28
+          ],
+          "missed_rows": [
+            18
+          ],
+          "name_recall": 0.8333333333333334,
+          "row_recall": 0.9166666666666666,
+          "selected_wrong_names": 10,
+          "selected_wrong_rows": 11
+        },
+        "S-CF": {
+          "B": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            10,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "B2": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            16,
+            18,
+            20,
+            21,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            3,
+            6,
+            10,
+            11,
+            13,
+            18,
+            19,
+            20,
+            21,
+            24,
+            25,
+            27
+          ],
+          "N2": [
+            1,
+            2,
+            4,
+            8,
+            9,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            26,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.7083333333333333,
+          "missed_names": [
+            4,
+            17,
+            22,
+            28
+          ],
+          "missed_rows": [
+            7,
+            18,
+            26
+          ],
+          "name_rank": [
+            19,
+            20,
+            18,
+            10,
+            11,
+            25,
+            0,
+            27,
+            21,
+            24,
+            3,
+            13,
+            6,
+            23,
+            17,
+            2,
+            22,
+            26,
+            16,
+            28,
+            14,
+            4,
+            1,
+            9,
+            8,
+            15,
+            7,
+            5,
+            12
+          ],
+          "name_recall": 0.6666666666666666,
+          "row_rank": [
+            16,
+            21,
+            25,
+            9,
+            23,
+            1,
+            3,
+            6,
+            19,
+            5,
+            17,
+            10,
+            14,
+            15,
+            24,
+            22,
+            11,
+            12,
+            26,
+            7,
+            18,
+            2,
+            13,
+            8,
+            20,
+            4
+          ],
+          "row_recall": 0.75,
+          "selected_wrong_names": 8,
+          "selected_wrong_rows": 9,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 12,
+            "selected_wrong_rows": 12
+          }
+        },
+        "S-HYB": {
+          "B": [
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            23,
+            25,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            11,
+            15,
+            16,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            17,
+            18,
+            19,
+            22,
+            25
+          ],
+          "N2": [
+            2,
+            4,
+            8,
+            10,
+            12,
+            14,
+            20,
+            21,
+            23,
+            24,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.6666666666666667,
+          "missed_names": [
+            4,
+            10,
+            20,
+            21,
+            28
+          ],
+          "missed_rows": [
+            1,
+            7,
+            19
+          ],
+          "name_rank": [
+            0,
+            25,
+            1,
+            5,
+            3,
+            11,
+            22,
+            9,
+            17,
+            7,
+            19,
+            13,
+            18,
+            21,
+            23,
+            12,
+            20,
+            14,
+            27,
+            28,
+            26,
+            10,
+            4,
+            8,
+            2,
+            24,
+            6,
+            16,
+            15
+          ],
+          "name_recall": 0.5833333333333334,
+          "row_rank": [
+            9,
+            16,
+            21,
+            23,
+            25,
+            11,
+            4,
+            26,
+            20,
+            13,
+            10,
+            6,
+            12,
+            18,
+            14,
+            17,
+            5,
+            15,
+            3,
+            19,
+            8,
+            7,
+            22,
+            2,
+            24,
+            1
+          ],
+          "row_recall": 0.75,
+          "selected_wrong_names": 7,
+          "selected_wrong_rows": 9,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 12,
+            "selected_wrong_rows": 12
+          }
+        },
+        "S-LOC": {
+          "B": [
+            3,
+            4,
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            20,
+            21,
+            25,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            9,
+            11,
+            13,
+            16,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            17,
+            18,
+            19,
+            22,
+            25
+          ],
+          "N2": [
+            2,
+            4,
+            8,
+            10,
+            12,
+            14,
+            20,
+            21,
+            23,
+            24,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.5416666666666667,
+          "missed_names": [
+            4,
+            10,
+            20,
+            21,
+            28
+          ],
+          "missed_rows": [
+            1,
+            7,
+            9,
+            16,
+            19,
+            23
+          ],
+          "name_rank": [
+            0,
+            25,
+            1,
+            5,
+            3,
+            11,
+            22,
+            9,
+            17,
+            7,
+            19,
+            13,
+            18,
+            21,
+            23,
+            12,
+            20,
+            14,
+            27,
+            28,
+            26,
+            10,
+            4,
+            8,
+            2,
+            24,
+            6,
+            16,
+            15
+          ],
+          "name_recall": 0.5833333333333334,
+          "row_rank": [
+            11,
+            4,
+            26,
+            20,
+            13,
+            25,
+            21,
+            10,
+            6,
+            12,
+            18,
+            14,
+            17,
+            5,
+            15,
+            3,
+            19,
+            8,
+            7,
+            22,
+            2,
+            24,
+            1,
+            9,
+            16,
+            23
+          ],
+          "row_recall": 0.5,
+          "selected_wrong_names": 7,
+          "selected_wrong_rows": 6,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 12,
+            "selected_wrong_rows": 12
+          }
+        },
+        "random": {
+          "all_wrong_contained": 0.0,
+          "combined_recall": 0.5308837890625,
+          "complete_blocks": 0,
+          "draws": 1024,
+          "name_recall": 0.4454752604166667,
+          "row_recall": 0.6162923177083334
+        },
+        "v2": {
+          "B": [
+            1,
+            3,
+            6,
+            7,
+            9,
+            10,
+            16,
+            17,
+            21,
+            22,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.875,
+          "missed_names": [],
+          "missed_rows": [
+            18,
+            19,
+            26
+          ],
+          "name_recall": 1.0,
+          "row_recall": 0.75,
+          "selected_wrong_names": 12,
+          "selected_wrong_rows": 9
+        }
+      },
+      "baseline": {
+        "LM": -4818.461786151277,
+        "certified": false,
+        "correct": 540,
+        "move_cells_right": 729,
+        "moves_right": 15,
+        "names_right": 17
+      },
+      "cf_evaluated": 87230,
+      "cf_seconds": 11.364467333,
+      "cf_status": "ALL",
+      "onsets": [
+        {
+          "known": 43,
+          "message": 0,
+          "onset": 43,
+          "window_before": 12
+        },
+        {
+          "known": 45,
+          "message": 1,
+          "onset": 45,
+          "window_before": 12
+        },
+        {
+          "known": 51,
+          "message": 2,
+          "onset": 51,
+          "window_before": 12
+        },
+        {
+          "known": 44,
+          "message": 3,
+          "onset": 44,
+          "window_before": 12
+        },
+        {
+          "known": 59,
+          "message": 4,
+          "onset": 59,
+          "window_before": 12
+        },
+        {
+          "known": 54,
+          "message": 5,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 6,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 7,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 49,
+          "message": 8,
+          "onset": 53,
+          "window_before": 12
+        }
+      ],
+      "tag": "en0_r716_s1",
+      "wrong_name_diagnosis": [
+        {
+          "current_name": 16,
+          "onset_score": 0.4582092760212968,
+          "origin": 0,
+          "planted_name": 5,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -249.1457371744848
+        },
+        {
+          "current_name": 12,
+          "onset_score": 0.28733227933929545,
+          "origin": 3,
+          "planted_name": 3,
+          "prefix_support": 1,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -263.0956422199843
+        },
+        {
+          "current_name": 6,
+          "onset_score": 0.06479390965872467,
+          "origin": 4,
+          "planted_name": 13,
+          "prefix_support": 5,
+          "selected_by": [],
+          "suffix_pair_best_delta": -376.2408655416208
+        },
+        {
+          "current_name": 25,
+          "onset_score": 0.07273929674533079,
+          "origin": 10,
+          "planted_name": 7,
+          "prefix_support": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -214.11432501014593
+        },
+        {
+          "current_name": 7,
+          "onset_score": 0.27499999999999997,
+          "origin": 11,
+          "planted_name": 12,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -226.89144224919625
+        },
+        {
+          "current_name": 1,
+          "onset_score": 0.21650635094610965,
+          "origin": 17,
+          "planted_name": 25,
+          "prefix_support": 4,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -293.3312751793007
+        },
+        {
+          "current_name": 26,
+          "onset_score": 0.18257418583505536,
+          "origin": 18,
+          "planted_name": 1,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -180.04877580210854
+        },
+        {
+          "current_name": 21,
+          "onset_score": 0.20639253126191756,
+          "origin": 19,
+          "planted_name": 17,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -82.31844014359622
+        },
+        {
+          "current_name": 13,
+          "onset_score": 0.10749885235636882,
+          "origin": 20,
+          "planted_name": 6,
+          "prefix_support": 2,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -82.31844014359622
+        },
+        {
+          "current_name": 17,
+          "onset_score": 0.16427444261800475,
+          "origin": 21,
+          "planted_name": 21,
+          "prefix_support": 4,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -256.1225544261289
+        },
+        {
+          "current_name": 3,
+          "onset_score": 0.22369413836889224,
+          "origin": 22,
+          "planted_name": 26,
+          "prefix_support": 2,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -314.54835113687733
+        },
+        {
+          "current_name": 5,
+          "onset_score": 0.07750416828555688,
+          "origin": 28,
+          "planted_name": 16,
+          "prefix_support": 5,
+          "selected_by": [],
+          "suffix_pair_best_delta": -357.6167405593221
+        }
+      ],
+      "wrong_names": [
+        0,
+        3,
+        4,
+        10,
+        11,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        28
+      ],
+      "wrong_row_diagnosis": [
+        {
+          "conflicting_prefix_paths": 19,
+          "label": "b",
+          "letter": 1,
+          "matched_prefix_paths": 4,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 2,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -75.7786518030404
+        },
+        {
+          "conflicting_prefix_paths": 262,
+          "label": "h",
+          "letter": 7,
+          "matched_prefix_paths": 178,
+          "onset_score": 0.055835172042892865,
+          "prefix_only_best_delta": 4,
+          "prefix_uses": 38,
+          "selected_by": [],
+          "suffix_joint_best_delta": -295.23853088611776
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "j",
+          "letter": 9,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -31.754786444924093
+        },
+        {
+          "conflicting_prefix_paths": 114,
+          "label": "k",
+          "letter": 10,
+          "matched_prefix_paths": 56,
+          "onset_score": 0.22360679774997896,
+          "prefix_only_best_delta": 3,
+          "prefix_uses": 5,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -161.23943974664326
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "q",
+          "letter": 16,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -25.31627464930493
+        },
+        {
+          "conflicting_prefix_paths": 137,
+          "label": "r",
+          "letter": 17,
+          "matched_prefix_paths": 84,
+          "onset_score": 0.13961462953199863,
+          "prefix_only_best_delta": 5,
+          "prefix_uses": 23,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -150.00354801518586
+        },
+        {
+          "conflicting_prefix_paths": 213,
+          "label": "s",
+          "letter": 18,
+          "matched_prefix_paths": 81,
+          "onset_score": 0.14480292059421715,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 25,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -305.3235529152872
+        },
+        {
+          "conflicting_prefix_paths": 256,
+          "label": "t",
+          "letter": 19,
+          "matched_prefix_paths": 148,
+          "onset_score": 0.11384306933450077,
+          "prefix_only_best_delta": 8,
+          "prefix_uses": 36,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -100.48588990733215
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "v",
+          "letter": 21,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.24253562503633297,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -26.05065052587274
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "x",
+          "letter": 23,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -38.49496644078057
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "z",
+          "letter": 25,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.2773500981126146,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -31.704634495159766
+        },
+        {
+          "conflicting_prefix_paths": 259,
+          "label": "SPACE",
+          "letter": 26,
+          "matched_prefix_paths": 148,
+          "onset_score": 0.3082847726581398,
+          "prefix_only_best_delta": 5,
+          "prefix_uses": 82,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -280.49257463171176
+        }
+      ],
+      "wrong_rows": [
+        1,
+        7,
+        9,
+        10,
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        25,
+        26
+      ]
+    },
+    {
+      "absent": [
+        9,
+        16,
+        21,
+        23,
+        25
+      ],
+      "arms": {
+        "1356": {
+          "B": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22
+          ],
+          "N": [
+            0,
+            1,
+            4,
+            10,
+            13,
+            17,
+            18,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.7638888888888888,
+          "missed_names": [
+            19,
+            20
+          ],
+          "missed_rows": [
+            7,
+            23,
+            25,
+            26
+          ],
+          "name_recall": 0.7777777777777778,
+          "row_recall": 0.75,
+          "selected_wrong_names": 7,
+          "selected_wrong_rows": 12
+        },
+        "S-CF": {
+          "B": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            23,
+            25
+          ],
+          "B2": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            20,
+            21,
+            22,
+            23,
+            24,
+            26
+          ],
+          "N": [
+            0,
+            1,
+            4,
+            10,
+            13,
+            17,
+            18,
+            21,
+            22,
+            23,
+            25,
+            27,
+            28
+          ],
+          "N2": [
+            2,
+            6,
+            7,
+            9,
+            11,
+            12,
+            14,
+            15,
+            16,
+            19,
+            20,
+            24,
+            26
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.7951388888888888,
+          "missed_names": [
+            19,
+            20
+          ],
+          "missed_rows": [
+            7,
+            8,
+            26
+          ],
+          "name_rank": [
+            22,
+            27,
+            1,
+            18,
+            21,
+            17,
+            0,
+            13,
+            28,
+            25,
+            23,
+            4,
+            10,
+            20,
+            24,
+            16,
+            6,
+            19,
+            26,
+            15,
+            9,
+            7,
+            12,
+            11,
+            14,
+            2,
+            3,
+            8,
+            5
+          ],
+          "name_recall": 0.7777777777777778,
+          "row_rank": [
+            21,
+            14,
+            3,
+            23,
+            16,
+            6,
+            17,
+            1,
+            25,
+            9,
+            10,
+            5,
+            19,
+            12,
+            11,
+            18,
+            22,
+            7,
+            8,
+            2,
+            20,
+            24,
+            15,
+            13,
+            26,
+            4
+          ],
+          "row_recall": 0.8125,
+          "selected_wrong_names": 7,
+          "selected_wrong_rows": 13,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 9,
+            "selected_wrong_rows": 16
+          }
+        },
+        "S-HYB": {
+          "B": [
+            4,
+            5,
+            6,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            11,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            5,
+            7,
+            9,
+            10,
+            11,
+            18,
+            19,
+            21,
+            23,
+            25,
+            27
+          ],
+          "N2": [
+            2,
+            3,
+            4,
+            8,
+            12,
+            13,
+            14,
+            17,
+            20,
+            22,
+            24,
+            26,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.5590277777777778,
+          "missed_names": [
+            4,
+            20,
+            22,
+            28
+          ],
+          "missed_rows": [
+            1,
+            3,
+            7,
+            8,
+            14,
+            17,
+            19
+          ],
+          "name_rank": [
+            27,
+            21,
+            0,
+            1,
+            5,
+            11,
+            18,
+            10,
+            9,
+            7,
+            25,
+            19,
+            23,
+            13,
+            12,
+            20,
+            26,
+            14,
+            4,
+            28,
+            22,
+            17,
+            8,
+            3,
+            2,
+            24,
+            6,
+            16,
+            15
+          ],
+          "name_recall": 0.5555555555555556,
+          "row_rank": [
+            9,
+            16,
+            21,
+            23,
+            25,
+            18,
+            5,
+            15,
+            26,
+            13,
+            4,
+            24,
+            10,
+            6,
+            12,
+            20,
+            11,
+            17,
+            19,
+            3,
+            8,
+            14,
+            22,
+            7,
+            2,
+            1
+          ],
+          "row_recall": 0.5625,
+          "selected_wrong_names": 5,
+          "selected_wrong_rows": 9,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 9,
+            "selected_wrong_rows": 16
+          }
+        },
+        "S-LOC": {
+          "B": [
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            19,
+            20,
+            24,
+            25,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            18,
+            21,
+            22,
+            23,
+            26
+          ],
+          "N": [
+            0,
+            1,
+            5,
+            7,
+            9,
+            10,
+            11,
+            18,
+            19,
+            21,
+            23,
+            25,
+            27
+          ],
+          "N2": [
+            2,
+            3,
+            4,
+            8,
+            12,
+            13,
+            14,
+            17,
+            20,
+            22,
+            24,
+            26,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.5277777777777778,
+          "missed_names": [
+            4,
+            20,
+            22,
+            28
+          ],
+          "missed_rows": [
+            1,
+            3,
+            7,
+            8,
+            14,
+            16,
+            21,
+            23
+          ],
+          "name_rank": [
+            27,
+            21,
+            0,
+            1,
+            5,
+            11,
+            18,
+            10,
+            9,
+            7,
+            25,
+            19,
+            23,
+            13,
+            12,
+            20,
+            26,
+            14,
+            4,
+            28,
+            22,
+            17,
+            8,
+            3,
+            2,
+            24,
+            6,
+            16,
+            15
+          ],
+          "name_recall": 0.5555555555555556,
+          "row_rank": [
+            18,
+            5,
+            15,
+            26,
+            13,
+            9,
+            4,
+            24,
+            10,
+            25,
+            6,
+            12,
+            20,
+            11,
+            17,
+            19,
+            3,
+            8,
+            14,
+            22,
+            7,
+            2,
+            1,
+            16,
+            21,
+            23
+          ],
+          "row_recall": 0.5,
+          "selected_wrong_names": 5,
+          "selected_wrong_rows": 8,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 9,
+            "selected_wrong_rows": 16
+          }
+        },
+        "random": {
+          "all_wrong_contained": 0.0,
+          "combined_recall": 0.5307345920138888,
+          "complete_blocks": 0,
+          "draws": 1024,
+          "name_recall": 0.4506293402777778,
+          "row_recall": 0.61083984375
+        },
+        "v2": {
+          "B": [
+            1,
+            2,
+            6,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            21,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.75,
+          "missed_names": [],
+          "missed_rows": [
+            3,
+            7,
+            8,
+            14,
+            17,
+            18,
+            19,
+            26
+          ],
+          "name_recall": 1.0,
+          "row_recall": 0.5,
+          "selected_wrong_names": 9,
+          "selected_wrong_rows": 8
+        }
+      },
+      "baseline": {
+        "LM": -4890.339610260909,
+        "certified": false,
+        "correct": 540,
+        "move_cells_right": 719,
+        "moves_right": 11,
+        "names_right": 20
+      },
+      "cf_evaluated": 87230,
+      "cf_seconds": 11.401966583,
+      "cf_status": "ALL",
+      "onsets": [
+        {
+          "known": 43,
+          "message": 0,
+          "onset": 43,
+          "window_before": 12
+        },
+        {
+          "known": 45,
+          "message": 1,
+          "onset": 45,
+          "window_before": 12
+        },
+        {
+          "known": 51,
+          "message": 2,
+          "onset": 51,
+          "window_before": 12
+        },
+        {
+          "known": 44,
+          "message": 3,
+          "onset": 44,
+          "window_before": 12
+        },
+        {
+          "known": 59,
+          "message": 4,
+          "onset": 59,
+          "window_before": 12
+        },
+        {
+          "known": 54,
+          "message": 5,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 6,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 7,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 49,
+          "message": 8,
+          "onset": 49,
+          "window_before": 12
+        }
+      ],
+      "tag": "en0_r716_s2",
+      "wrong_name_diagnosis": [
+        {
+          "current_name": 21,
+          "onset_score": 0.3478138874992271,
+          "origin": 0,
+          "planted_name": 5,
+          "prefix_support": 2,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -238.3140342195791
+        },
+        {
+          "current_name": 18,
+          "onset_score": 0.07828110346054964,
+          "origin": 4,
+          "planted_name": 13,
+          "prefix_support": 5,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -289.8391672673986
+        },
+        {
+          "current_name": 26,
+          "onset_score": 0.18257418583505536,
+          "origin": 19,
+          "planted_name": 17,
+          "prefix_support": 8,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -363.5216555423514
+        },
+        {
+          "current_name": 13,
+          "onset_score": 0.11844105509467903,
+          "origin": 20,
+          "planted_name": 6,
+          "prefix_support": 8,
+          "selected_by": [],
+          "suffix_pair_best_delta": -304.3910422109664
+        },
+        {
+          "current_name": 16,
+          "onset_score": 0.42726005299178815,
+          "origin": 21,
+          "planted_name": 21,
+          "prefix_support": 2,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -150.5361817868686
+        },
+        {
+          "current_name": 6,
+          "onset_score": 0.0773927254256989,
+          "origin": 22,
+          "planted_name": 26,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -104.07093172893136
+        },
+        {
+          "current_name": 17,
+          "onset_score": 0.1848243160311744,
+          "origin": 25,
+          "planted_name": 15,
+          "prefix_support": 5,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -272.61193046696104
+        },
+        {
+          "current_name": 15,
+          "onset_score": 0.4350670889800563,
+          "origin": 27,
+          "planted_name": 18,
+          "prefix_support": 3,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -104.07093172893136
+        },
+        {
+          "current_name": 5,
+          "onset_score": 0.07750416828555688,
+          "origin": 28,
+          "planted_name": 16,
+          "prefix_support": 2,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -240.20527931890143
+        }
+      ],
+      "wrong_names": [
+        0,
+        4,
+        19,
+        20,
+        21,
+        22,
+        25,
+        27,
+        28
+      ],
+      "wrong_row_diagnosis": [
+        {
+          "conflicting_prefix_paths": 20,
+          "label": "b",
+          "letter": 1,
+          "matched_prefix_paths": 3,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 6,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -47.95790748090843
+        },
+        {
+          "conflicting_prefix_paths": 45,
+          "label": "d",
+          "letter": 3,
+          "matched_prefix_paths": 15,
+          "onset_score": 0.13595561037761797,
+          "prefix_only_best_delta": 1,
+          "prefix_uses": 6,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": 14.038209491855127
+        },
+        {
+          "conflicting_prefix_paths": 238,
+          "label": "h",
+          "letter": 7,
+          "matched_prefix_paths": 202,
+          "onset_score": 0.06567821408778311,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 38,
+          "selected_by": [],
+          "suffix_joint_best_delta": -183.86516759570978
+        },
+        {
+          "conflicting_prefix_paths": 172,
+          "label": "i",
+          "letter": 8,
+          "matched_prefix_paths": 78,
+          "onset_score": 0.10729850001922066,
+          "prefix_only_best_delta": 3,
+          "prefix_uses": 15,
+          "selected_by": [],
+          "suffix_joint_best_delta": -204.16907161368528
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "j",
+          "letter": 9,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.2581988897471611,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -57.117693296133666
+        },
+        {
+          "conflicting_prefix_paths": 114,
+          "label": "k",
+          "letter": 10,
+          "matched_prefix_paths": 56,
+          "onset_score": 0.22360679774997896,
+          "prefix_only_best_delta": 4,
+          "prefix_uses": 5,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -72.48047234148606
+        },
+        {
+          "conflicting_prefix_paths": 62,
+          "label": "m",
+          "letter": 12,
+          "matched_prefix_paths": 23,
+          "onset_score": 0.16873413973626214,
+          "prefix_only_best_delta": 2,
+          "prefix_uses": 8,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -119.80490816442062
+        },
+        {
+          "conflicting_prefix_paths": 183,
+          "label": "o",
+          "letter": 14,
+          "matched_prefix_paths": 77,
+          "onset_score": 0.10421770548138957,
+          "prefix_only_best_delta": 11,
+          "prefix_uses": 23,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": 25.45831983936148
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "q",
+          "letter": 16,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -37.74844736479366
+        },
+        {
+          "conflicting_prefix_paths": 135,
+          "label": "r",
+          "letter": 17,
+          "matched_prefix_paths": 86,
+          "onset_score": 0.1448849482310815,
+          "prefix_only_best_delta": 5,
+          "prefix_uses": 23,
+          "selected_by": [
+            "S-CF",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -47.739052651779105
+        },
+        {
+          "conflicting_prefix_paths": 201,
+          "label": "s",
+          "letter": 18,
+          "matched_prefix_paths": 93,
+          "onset_score": 0.37099327976825824,
+          "prefix_only_best_delta": 1,
+          "prefix_uses": 25,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -143.09970095069937
+        },
+        {
+          "conflicting_prefix_paths": 235,
+          "label": "t",
+          "letter": 19,
+          "matched_prefix_paths": 169,
+          "onset_score": 0.14302316167125181,
+          "prefix_only_best_delta": 6,
+          "prefix_uses": 36,
+          "selected_by": [
+            "S-CF",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -96.43990081424647
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "v",
+          "letter": 21,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": 46.14190817257679
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "x",
+          "letter": 23,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -31.20923569862896
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "z",
+          "letter": 25,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.20851441405707477,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -52.38591805530416
+        },
+        {
+          "conflicting_prefix_paths": 238,
+          "label": "SPACE",
+          "letter": 26,
+          "matched_prefix_paths": 169,
+          "onset_score": 0.317302642034472,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 82,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -400.02122146796023
+        }
+      ],
+      "wrong_rows": [
+        1,
+        3,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        25,
+        26
+      ]
+    },
+    {
+      "absent": [
+        9,
+        16,
+        23,
+        25
+      ],
+      "arms": {
+        "1356": {
+          "B": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            20,
+            21,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            1,
+            4,
+            5,
+            6,
+            8,
+            10,
+            11,
+            13,
+            14,
+            21,
+            22,
+            23,
+            25
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.65,
+          "missed_names": [
+            3,
+            12
+          ],
+          "missed_rows": [
+            22
+          ],
+          "name_recall": 0.5,
+          "row_recall": 0.8,
+          "selected_wrong_names": 2,
+          "selected_wrong_rows": 4
+        },
+        "S-CF": {
+          "B": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "B2": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            10,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            14,
+            19,
+            20,
+            22,
+            25
+          ],
+          "N2": [
+            3,
+            4,
+            9,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            21,
+            23,
+            26,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.875,
+          "missed_names": [
+            3
+          ],
+          "missed_rows": [],
+          "name_rank": [
+            6,
+            22,
+            25,
+            20,
+            19,
+            10,
+            1,
+            8,
+            14,
+            5,
+            2,
+            7,
+            12,
+            15,
+            21,
+            9,
+            13,
+            3,
+            26,
+            18,
+            28,
+            23,
+            11,
+            17,
+            4,
+            16,
+            24,
+            27,
+            0
+          ],
+          "name_recall": 0.75,
+          "row_rank": [
+            16,
+            9,
+            25,
+            23,
+            10,
+            21,
+            5,
+            15,
+            11,
+            2,
+            6,
+            1,
+            24,
+            20,
+            12,
+            22,
+            14,
+            17,
+            19,
+            8,
+            7,
+            3,
+            18,
+            13,
+            4,
+            26
+          ],
+          "row_recall": 1.0,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 5,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 5
+          }
+        },
+        "S-HYB": {
+          "B": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            5,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            11,
+            15,
+            16,
+            18,
+            25,
+            27,
+            28
+          ],
+          "N2": [
+            1,
+            2,
+            4,
+            7,
+            12,
+            13,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            24
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.675,
+          "missed_names": [
+            12
+          ],
+          "missed_rows": [
+            10,
+            22
+          ],
+          "name_rank": [
+            5,
+            9,
+            3,
+            10,
+            0,
+            25,
+            16,
+            27,
+            18,
+            11,
+            6,
+            28,
+            15,
+            14,
+            24,
+            4,
+            21,
+            1,
+            7,
+            22,
+            12,
+            17,
+            19,
+            13,
+            23,
+            2,
+            8,
+            20,
+            26
+          ],
+          "name_recall": 0.75,
+          "row_rank": [
+            9,
+            16,
+            23,
+            25,
+            18,
+            17,
+            26,
+            3,
+            19,
+            7,
+            24,
+            4,
+            6,
+            13,
+            8,
+            11,
+            22,
+            2,
+            20,
+            14,
+            15,
+            1,
+            5,
+            10,
+            12,
+            21
+          ],
+          "row_recall": 0.6,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 3,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 5
+          }
+        },
+        "S-LOC": {
+          "B": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            17,
+            18,
+            19,
+            20,
+            22,
+            24,
+            26
+          ],
+          "B2": [
+            1,
+            3,
+            5,
+            7,
+            10,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            11,
+            15,
+            16,
+            18,
+            25,
+            27,
+            28
+          ],
+          "N2": [
+            1,
+            2,
+            4,
+            7,
+            12,
+            13,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            24
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.575,
+          "missed_names": [
+            12
+          ],
+          "missed_rows": [
+            10,
+            16,
+            25
+          ],
+          "name_rank": [
+            5,
+            9,
+            3,
+            10,
+            0,
+            25,
+            16,
+            27,
+            18,
+            11,
+            6,
+            28,
+            15,
+            14,
+            24,
+            4,
+            21,
+            1,
+            7,
+            22,
+            12,
+            17,
+            19,
+            13,
+            23,
+            2,
+            8,
+            20,
+            26
+          ],
+          "name_recall": 0.75,
+          "row_rank": [
+            18,
+            17,
+            26,
+            3,
+            19,
+            7,
+            24,
+            4,
+            6,
+            13,
+            8,
+            11,
+            22,
+            9,
+            2,
+            20,
+            14,
+            15,
+            1,
+            5,
+            10,
+            12,
+            16,
+            21,
+            23,
+            25
+          ],
+          "row_recall": 0.4,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 2,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 5
+          }
+        },
+        "random": {
+          "all_wrong_contained": 0.0009765625,
+          "combined_recall": 0.5288330078125,
+          "complete_blocks": 1,
+          "draws": 1024,
+          "name_recall": 0.449462890625,
+          "row_recall": 0.608203125
+        },
+        "v2": {
+          "B": [
+            2,
+            5,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16,
+            21,
+            22,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.875,
+          "missed_names": [
+            3
+          ],
+          "missed_rows": [],
+          "name_recall": 0.75,
+          "row_recall": 1.0,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 5
+        }
+      },
+      "baseline": {
+        "LM": -3452.5116199002614,
+        "certified": false,
+        "correct": 839,
+        "move_cells_right": 758,
+        "moves_right": 22,
+        "names_right": 25
+      },
+      "cf_evaluated": 87230,
+      "cf_seconds": 10.976594666,
+      "cf_status": "ALL",
+      "onsets": [
+        {
+          "known": 43,
+          "message": 0,
+          "onset": 88,
+          "window_before": 12
+        },
+        {
+          "known": 45,
+          "message": 1,
+          "onset": null,
+          "window_before": 12
+        },
+        {
+          "known": 51,
+          "message": 2,
+          "onset": null,
+          "window_before": 12
+        },
+        {
+          "known": 44,
+          "message": 3,
+          "onset": 47,
+          "window_before": 12
+        },
+        {
+          "known": 59,
+          "message": 4,
+          "onset": null,
+          "window_before": 12
+        },
+        {
+          "known": 54,
+          "message": 5,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 6,
+          "onset": 63,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 7,
+          "onset": 56,
+          "window_before": 12
+        },
+        {
+          "known": 49,
+          "message": 8,
+          "onset": 67,
+          "window_before": 12
+        }
+      ],
+      "tag": "en1_r716_s0",
+      "wrong_name_diagnosis": [
+        {
+          "current_name": 7,
+          "onset_score": 0.31783804212369077,
+          "origin": 3,
+          "planted_name": 12,
+          "prefix_support": 17,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -1125.504068540189
+        },
+        {
+          "current_name": 6,
+          "onset_score": 0.39574597753339535,
+          "origin": 5,
+          "planted_name": 26,
+          "prefix_support": 15,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -1014.1023415542995
+        },
+        {
+          "current_name": 12,
+          "onset_score": 0.10734788783934701,
+          "origin": 6,
+          "planted_name": 7,
+          "prefix_support": 11,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -825.0876225827733
+        },
+        {
+          "current_name": 26,
+          "onset_score": 0.0507726496537452,
+          "origin": 12,
+          "planted_name": 6,
+          "prefix_support": 15,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -1083.3258450210442
+        }
+      ],
+      "wrong_names": [
+        3,
+        5,
+        6,
+        12
+      ],
+      "wrong_row_diagnosis": [
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "j",
+          "letter": 9,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.08333333333333333,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -4.343217207010639
+        },
+        {
+          "conflicting_prefix_paths": 3,
+          "label": "k",
+          "letter": 10,
+          "matched_prefix_paths": 21,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -65.10400335203576
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "q",
+          "letter": 16,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -1.9423965968981065
+        },
+        {
+          "conflicting_prefix_paths": 7,
+          "label": "w",
+          "letter": 22,
+          "matched_prefix_paths": 424,
+          "onset_score": 0.08374323906951037,
+          "prefix_only_best_delta": -35,
+          "prefix_uses": 13,
+          "selected_by": [
+            "S-CF",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -1558.6744537691166
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "z",
+          "letter": 25,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -21.082037350898645
+        }
+      ],
+      "wrong_rows": [
+        9,
+        10,
+        16,
+        22,
+        25
+      ]
+    },
+    {
+      "absent": [
+        9,
+        16,
+        23,
+        25
+      ],
+      "arms": {
+        "1356": {
+          "B": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            20,
+            21,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            6,
+            8,
+            10,
+            11,
+            13,
+            14,
+            21,
+            22,
+            23,
+            25,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.5625,
+          "missed_names": [
+            3,
+            5,
+            12
+          ],
+          "missed_rows": [
+            22
+          ],
+          "name_recall": 0.25,
+          "row_recall": 0.875,
+          "selected_wrong_names": 1,
+          "selected_wrong_rows": 7
+        },
+        "S-CF": {
+          "B": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            20,
+            21,
+            23,
+            24,
+            25
+          ],
+          "B2": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            1,
+            6,
+            8,
+            10,
+            14,
+            15,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25
+          ],
+          "N2": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            13,
+            16,
+            18,
+            26,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.5625,
+          "missed_names": [
+            3,
+            5,
+            12
+          ],
+          "missed_rows": [
+            22
+          ],
+          "name_rank": [
+            1,
+            25,
+            22,
+            6,
+            8,
+            14,
+            10,
+            20,
+            19,
+            21,
+            23,
+            0,
+            15,
+            3,
+            16,
+            13,
+            26,
+            5,
+            11,
+            12,
+            9,
+            7,
+            18,
+            28,
+            4,
+            2,
+            17,
+            27,
+            24
+          ],
+          "name_recall": 0.25,
+          "row_rank": [
+            14,
+            25,
+            9,
+            16,
+            23,
+            21,
+            6,
+            15,
+            10,
+            5,
+            2,
+            20,
+            11,
+            24,
+            1,
+            12,
+            17,
+            22,
+            19,
+            8,
+            7,
+            3,
+            18,
+            13,
+            4,
+            26
+          ],
+          "row_recall": 0.875,
+          "selected_wrong_names": 1,
+          "selected_wrong_rows": 7,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 8
+          }
+        },
+        "S-HYB": {
+          "B": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            20,
+            23,
+            24,
+            25,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            5,
+            7,
+            9,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            26,
+            27
+          ],
+          "N2": [
+            1,
+            2,
+            6,
+            7,
+            10,
+            12,
+            15,
+            19,
+            21,
+            22,
+            24,
+            25,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.5625,
+          "missed_names": [
+            6,
+            12
+          ],
+          "missed_rows": [
+            14,
+            21,
+            22
+          ],
+          "name_rank": [
+            0,
+            9,
+            18,
+            17,
+            14,
+            16,
+            3,
+            27,
+            4,
+            26,
+            13,
+            5,
+            20,
+            12,
+            22,
+            28,
+            21,
+            15,
+            19,
+            6,
+            7,
+            10,
+            25,
+            1,
+            24,
+            2,
+            11,
+            23,
+            8
+          ],
+          "name_recall": 0.5,
+          "row_rank": [
+            9,
+            16,
+            23,
+            25,
+            24,
+            20,
+            6,
+            11,
+            26,
+            4,
+            3,
+            17,
+            12,
+            8,
+            13,
+            10,
+            19,
+            18,
+            22,
+            7,
+            21,
+            14,
+            2,
+            5,
+            15,
+            1
+          ],
+          "row_recall": 0.625,
+          "selected_wrong_names": 2,
+          "selected_wrong_rows": 5,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 8
+          }
+        },
+        "S-LOC": {
+          "B": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            17,
+            18,
+            19,
+            20,
+            22,
+            24,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            9,
+            11,
+            14,
+            15,
+            16,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            26,
+            27
+          ],
+          "N2": [
+            1,
+            2,
+            6,
+            7,
+            10,
+            12,
+            15,
+            19,
+            21,
+            22,
+            24,
+            25,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.375,
+          "missed_names": [
+            6,
+            12
+          ],
+          "missed_rows": [
+            9,
+            14,
+            16,
+            21,
+            23,
+            25
+          ],
+          "name_rank": [
+            0,
+            9,
+            18,
+            17,
+            14,
+            16,
+            3,
+            27,
+            4,
+            26,
+            13,
+            5,
+            20,
+            12,
+            22,
+            28,
+            21,
+            15,
+            19,
+            6,
+            7,
+            10,
+            25,
+            1,
+            24,
+            2,
+            11,
+            23,
+            8
+          ],
+          "name_recall": 0.5,
+          "row_rank": [
+            24,
+            20,
+            6,
+            11,
+            26,
+            4,
+            3,
+            17,
+            12,
+            8,
+            13,
+            10,
+            19,
+            18,
+            22,
+            7,
+            21,
+            14,
+            2,
+            5,
+            15,
+            1,
+            9,
+            16,
+            23,
+            25
+          ],
+          "row_recall": 0.25,
+          "selected_wrong_names": 2,
+          "selected_wrong_rows": 2,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 8
+          }
+        },
+        "random": {
+          "all_wrong_contained": 0.0009765625,
+          "combined_recall": 0.5316162109375,
+          "complete_blocks": 1,
+          "draws": 1024,
+          "name_recall": 0.449951171875,
+          "row_recall": 0.61328125
+        },
+        "v2": {
+          "B": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            16,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.8125,
+          "missed_names": [
+            3
+          ],
+          "missed_rows": [
+            14
+          ],
+          "name_recall": 0.75,
+          "row_recall": 0.875,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 7
+        }
+      },
+      "baseline": {
+        "LM": -4472.366454659993,
+        "certified": false,
+        "correct": 662,
+        "move_cells_right": 747,
+        "moves_right": 19,
+        "names_right": 25
+      },
+      "cf_evaluated": 87230,
+      "cf_seconds": 10.828041167,
+      "cf_status": "ALL",
+      "onsets": [
+        {
+          "known": 43,
+          "message": 0,
+          "onset": 43,
+          "window_before": 12
+        },
+        {
+          "known": 45,
+          "message": 1,
+          "onset": 45,
+          "window_before": 12
+        },
+        {
+          "known": 51,
+          "message": 2,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 44,
+          "message": 3,
+          "onset": 45,
+          "window_before": 12
+        },
+        {
+          "known": 59,
+          "message": 4,
+          "onset": 105,
+          "window_before": 12
+        },
+        {
+          "known": 54,
+          "message": 5,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 6,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 7,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 49,
+          "message": 8,
+          "onset": 49,
+          "window_before": 12
+        }
+      ],
+      "tag": "en1_r716_s1",
+      "wrong_name_diagnosis": [
+        {
+          "current_name": 7,
+          "onset_score": 0.2520784472015478,
+          "origin": 3,
+          "planted_name": 12,
+          "prefix_support": 17,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -657.4566487850861
+        },
+        {
+          "current_name": 6,
+          "onset_score": 0.1348169433203611,
+          "origin": 5,
+          "planted_name": 26,
+          "prefix_support": 15,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -666.3937770655689
+        },
+        {
+          "current_name": 12,
+          "onset_score": 0.09187431842106274,
+          "origin": 6,
+          "planted_name": 7,
+          "prefix_support": 11,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -467.199791940001
+        },
+        {
+          "current_name": 26,
+          "onset_score": 0.12185435916898849,
+          "origin": 12,
+          "planted_name": 6,
+          "prefix_support": 15,
+          "selected_by": [],
+          "suffix_pair_best_delta": -667.7308367562478
+        }
+      ],
+      "wrong_names": [
+        3,
+        5,
+        6,
+        12
+      ],
+      "wrong_row_diagnosis": [
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "j",
+          "letter": 9,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": 22.439826170947526
+        },
+        {
+          "conflicting_prefix_paths": 4,
+          "label": "k",
+          "letter": 10,
+          "matched_prefix_paths": 20,
+          "onset_score": 0.12909944487358055,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -163.4446676835696
+        },
+        {
+          "conflicting_prefix_paths": 41,
+          "label": "o",
+          "letter": 14,
+          "matched_prefix_paths": 184,
+          "onset_score": 0.06527912098338669,
+          "prefix_only_best_delta": 33,
+          "prefix_uses": 18,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": 1170.298765273882
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "q",
+          "letter": 16,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -26.4153422751815
+        },
+        {
+          "conflicting_prefix_paths": 24,
+          "label": "v",
+          "letter": 21,
+          "matched_prefix_paths": 98,
+          "onset_score": 0.07858378663969906,
+          "prefix_only_best_delta": 3,
+          "prefix_uses": 9,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -133.83411220545622
+        },
+        {
+          "conflicting_prefix_paths": 43,
+          "label": "w",
+          "letter": 22,
+          "matched_prefix_paths": 388,
+          "onset_score": 0.09622504486493763,
+          "prefix_only_best_delta": -34,
+          "prefix_uses": 13,
+          "selected_by": [
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -937.8864028426883
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "x",
+          "letter": 23,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -69.68355359785437
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "z",
+          "letter": 25,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": 36.307755719949455
+        }
+      ],
+      "wrong_rows": [
+        9,
+        10,
+        14,
+        16,
+        21,
+        22,
+        23,
+        25
+      ]
+    },
+    {
+      "absent": [
+        9,
+        16,
+        23,
+        25
+      ],
+      "arms": {
+        "1356": {
+          "B": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            20,
+            21,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            1,
+            4,
+            5,
+            6,
+            8,
+            10,
+            11,
+            13,
+            14,
+            21,
+            22,
+            23,
+            25
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.65,
+          "missed_names": [
+            3,
+            12
+          ],
+          "missed_rows": [
+            22
+          ],
+          "name_recall": 0.5,
+          "row_recall": 0.8,
+          "selected_wrong_names": 2,
+          "selected_wrong_rows": 4
+        },
+        "S-CF": {
+          "B": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "B2": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            10,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            1,
+            3,
+            6,
+            7,
+            8,
+            10,
+            14,
+            15,
+            19,
+            20,
+            21,
+            22,
+            25
+          ],
+          "N2": [
+            2,
+            4,
+            5,
+            9,
+            11,
+            12,
+            13,
+            16,
+            18,
+            23,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.75,
+          "missed_names": [
+            5,
+            12
+          ],
+          "missed_rows": [],
+          "name_rank": [
+            19,
+            25,
+            8,
+            6,
+            22,
+            20,
+            21,
+            10,
+            7,
+            1,
+            15,
+            14,
+            3,
+            12,
+            2,
+            9,
+            26,
+            18,
+            5,
+            28,
+            11,
+            13,
+            4,
+            16,
+            23,
+            27,
+            17,
+            0,
+            24
+          ],
+          "name_recall": 0.5,
+          "row_rank": [
+            16,
+            25,
+            9,
+            10,
+            23,
+            21,
+            5,
+            15,
+            11,
+            2,
+            6,
+            1,
+            24,
+            20,
+            12,
+            22,
+            14,
+            17,
+            19,
+            3,
+            8,
+            7,
+            18,
+            13,
+            4,
+            26
+          ],
+          "row_recall": 1.0,
+          "selected_wrong_names": 2,
+          "selected_wrong_rows": 5,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 5
+          }
+        },
+        "S-HYB": {
+          "B": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            13,
+            16,
+            17,
+            18,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            5,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            18,
+            20,
+            21,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            16,
+            18,
+            25,
+            27,
+            28
+          ],
+          "N2": [
+            1,
+            2,
+            7,
+            12,
+            13,
+            14,
+            15,
+            17,
+            19,
+            21,
+            22,
+            23,
+            24
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.775,
+          "missed_names": [
+            12
+          ],
+          "missed_rows": [
+            10
+          ],
+          "name_rank": [
+            3,
+            5,
+            10,
+            0,
+            11,
+            9,
+            16,
+            27,
+            6,
+            4,
+            18,
+            25,
+            28,
+            24,
+            21,
+            22,
+            15,
+            12,
+            7,
+            17,
+            19,
+            14,
+            13,
+            23,
+            2,
+            1,
+            8,
+            20,
+            26
+          ],
+          "name_recall": 0.75,
+          "row_rank": [
+            9,
+            16,
+            23,
+            25,
+            26,
+            18,
+            3,
+            7,
+            24,
+            6,
+            13,
+            22,
+            8,
+            19,
+            4,
+            17,
+            20,
+            11,
+            2,
+            14,
+            15,
+            1,
+            5,
+            10,
+            12,
+            21
+          ],
+          "row_recall": 0.8,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 4,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 5
+          }
+        },
+        "S-LOC": {
+          "B": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            11,
+            13,
+            14,
+            17,
+            18,
+            19,
+            20,
+            22,
+            24,
+            26
+          ],
+          "B2": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            12,
+            15,
+            16,
+            18,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            16,
+            18,
+            25,
+            27,
+            28
+          ],
+          "N2": [
+            1,
+            2,
+            7,
+            12,
+            13,
+            14,
+            15,
+            17,
+            19,
+            21,
+            22,
+            23,
+            24
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.475,
+          "missed_names": [
+            12
+          ],
+          "missed_rows": [
+            9,
+            10,
+            16,
+            25
+          ],
+          "name_rank": [
+            3,
+            5,
+            10,
+            0,
+            11,
+            9,
+            16,
+            27,
+            6,
+            4,
+            18,
+            25,
+            28,
+            24,
+            21,
+            22,
+            15,
+            12,
+            7,
+            17,
+            19,
+            14,
+            13,
+            23,
+            2,
+            1,
+            8,
+            20,
+            26
+          ],
+          "name_recall": 0.75,
+          "row_rank": [
+            26,
+            18,
+            3,
+            7,
+            24,
+            6,
+            13,
+            22,
+            8,
+            19,
+            4,
+            17,
+            20,
+            11,
+            2,
+            14,
+            15,
+            1,
+            5,
+            9,
+            10,
+            12,
+            16,
+            21,
+            23,
+            25
+          ],
+          "row_recall": 0.2,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 1,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 5
+          }
+        },
+        "random": {
+          "all_wrong_contained": 0.005859375,
+          "combined_recall": 0.536474609375,
+          "complete_blocks": 6,
+          "draws": 1024,
+          "name_recall": 0.44580078125,
+          "row_recall": 0.6271484375
+        },
+        "v2": {
+          "B": [
+            1,
+            5,
+            9,
+            10,
+            13,
+            15,
+            16,
+            18,
+            21,
+            22,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": true,
+          "combined_recall": 1.0,
+          "missed_names": [],
+          "missed_rows": [],
+          "name_recall": 1.0,
+          "row_recall": 1.0,
+          "selected_wrong_names": 4,
+          "selected_wrong_rows": 5
+        }
+      },
+      "baseline": {
+        "LM": -3409.018726328014,
+        "certified": false,
+        "correct": 833,
+        "move_cells_right": 761,
+        "moves_right": 22,
+        "names_right": 25
+      },
+      "cf_evaluated": 87230,
+      "cf_seconds": 10.807641083,
+      "cf_status": "ALL",
+      "onsets": [
+        {
+          "known": 43,
+          "message": 0,
+          "onset": null,
+          "window_before": 12
+        },
+        {
+          "known": 45,
+          "message": 1,
+          "onset": null,
+          "window_before": 12
+        },
+        {
+          "known": 51,
+          "message": 2,
+          "onset": null,
+          "window_before": 12
+        },
+        {
+          "known": 44,
+          "message": 3,
+          "onset": 47,
+          "window_before": 12
+        },
+        {
+          "known": 59,
+          "message": 4,
+          "onset": null,
+          "window_before": 12
+        },
+        {
+          "known": 54,
+          "message": 5,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 6,
+          "onset": 63,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 7,
+          "onset": 56,
+          "window_before": 12
+        },
+        {
+          "known": 49,
+          "message": 8,
+          "onset": 66,
+          "window_before": 12
+        }
+      ],
+      "tag": "en1_r716_s2",
+      "wrong_name_diagnosis": [
+        {
+          "current_name": 7,
+          "onset_score": 0.31783804212369077,
+          "origin": 3,
+          "planted_name": 12,
+          "prefix_support": 17,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -1098.9730473869722
+        },
+        {
+          "current_name": 6,
+          "onset_score": 0.252830489914638,
+          "origin": 5,
+          "planted_name": 26,
+          "prefix_support": 15,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -1242.5797613917803
+        },
+        {
+          "current_name": 12,
+          "onset_score": 0.1276569477008451,
+          "origin": 6,
+          "planted_name": 7,
+          "prefix_support": 11,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -917.1783255372211
+        },
+        {
+          "current_name": 26,
+          "onset_score": 0.0507726496537452,
+          "origin": 12,
+          "planted_name": 6,
+          "prefix_support": 15,
+          "selected_by": [],
+          "suffix_pair_best_delta": -1169.2833194042341
+        }
+      ],
+      "wrong_names": [
+        3,
+        5,
+        6,
+        12
+      ],
+      "wrong_row_diagnosis": [
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "j",
+          "letter": 9,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -73.01416311609228
+        },
+        {
+          "conflicting_prefix_paths": 3,
+          "label": "k",
+          "letter": 10,
+          "matched_prefix_paths": 21,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -78.16214662480161
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "q",
+          "letter": 16,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": 6.928031483128507
+        },
+        {
+          "conflicting_prefix_paths": 7,
+          "label": "w",
+          "letter": 22,
+          "matched_prefix_paths": 424,
+          "onset_score": 0.12029677734062005,
+          "prefix_only_best_delta": -35,
+          "prefix_uses": 13,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -1520.4695834746144
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "z",
+          "letter": 25,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -16.736685959221177
+        }
+      ],
+      "wrong_rows": [
+        9,
+        10,
+        16,
+        22,
+        25
+      ]
+    },
+    {
+      "absent": [
+        9,
+        16,
+        21,
+        23,
+        25
+      ],
+      "arms": {
+        "1356": {
+          "B": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            0,
+            3,
+            4,
+            9,
+            11,
+            14,
+            18,
+            19,
+            20,
+            22,
+            24,
+            26,
+            27
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.7017543859649122,
+          "missed_names": [
+            1,
+            5,
+            6,
+            15,
+            16
+          ],
+          "missed_rows": [
+            2,
+            11,
+            18,
+            20,
+            22
+          ],
+          "name_recall": 0.6666666666666666,
+          "row_recall": 0.7368421052631579,
+          "selected_wrong_names": 10,
+          "selected_wrong_rows": 14
+        },
+        "S-CF": {
+          "B": [
+            1,
+            5,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25
+          ],
+          "B2": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            11,
+            13,
+            15,
+            16,
+            18,
+            21,
+            22,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            3,
+            4,
+            5,
+            11,
+            13,
+            14,
+            15,
+            18,
+            19,
+            24,
+            26,
+            27
+          ],
+          "N2": [
+            1,
+            7,
+            8,
+            9,
+            10,
+            12,
+            16,
+            17,
+            20,
+            21,
+            22,
+            25,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.7017543859649122,
+          "missed_names": [
+            1,
+            6,
+            9,
+            16,
+            20
+          ],
+          "missed_rows": [
+            2,
+            6,
+            11,
+            18,
+            22
+          ],
+          "name_rank": [
+            0,
+            18,
+            3,
+            4,
+            24,
+            14,
+            19,
+            26,
+            5,
+            13,
+            11,
+            27,
+            15,
+            9,
+            12,
+            20,
+            22,
+            8,
+            7,
+            21,
+            16,
+            10,
+            1,
+            25,
+            17,
+            28,
+            6,
+            23,
+            2
+          ],
+          "name_recall": 0.6666666666666666,
+          "row_rank": [
+            23,
+            9,
+            25,
+            21,
+            16,
+            15,
+            1,
+            24,
+            10,
+            5,
+            12,
+            17,
+            19,
+            14,
+            8,
+            20,
+            7,
+            6,
+            22,
+            11,
+            18,
+            2,
+            3,
+            4,
+            13,
+            26
+          ],
+          "row_recall": 0.7368421052631579,
+          "selected_wrong_names": 10,
+          "selected_wrong_rows": 14,
+          "two_block": {
+            "all_wrong_contained": false,
+            "combined_recall": 0.9666666666666667,
+            "missed_names": [
+              6
+            ],
+            "missed_rows": [],
+            "name_recall": 0.9333333333333333,
+            "row_recall": 1.0,
+            "selected_wrong_names": 14,
+            "selected_wrong_rows": 19
+          }
+        },
+        "S-HYB": {
+          "B": [
+            4,
+            5,
+            9,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            25,
+            26
+          ],
+          "B2": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            12,
+            15,
+            16,
+            18,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            16,
+            17,
+            19,
+            21,
+            22,
+            25,
+            26
+          ],
+          "N2": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7,
+            13,
+            14,
+            15,
+            18,
+            20,
+            23,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.5491228070175438,
+          "missed_names": [
+            0,
+            1,
+            3,
+            6,
+            14,
+            15,
+            18,
+            20
+          ],
+          "missed_rows": [
+            1,
+            2,
+            6,
+            8,
+            15,
+            22,
+            24
+          ],
+          "name_rank": [
+            25,
+            22,
+            19,
+            9,
+            21,
+            8,
+            26,
+            17,
+            16,
+            11,
+            10,
+            4,
+            5,
+            7,
+            23,
+            14,
+            28,
+            20,
+            3,
+            13,
+            15,
+            18,
+            6,
+            2,
+            0,
+            1,
+            12,
+            27,
+            24
+          ],
+          "name_recall": 0.4666666666666667,
+          "row_rank": [
+            9,
+            16,
+            21,
+            23,
+            25,
+            18,
+            20,
+            17,
+            4,
+            26,
+            5,
+            14,
+            13,
+            11,
+            19,
+            10,
+            1,
+            3,
+            2,
+            15,
+            6,
+            8,
+            12,
+            7,
+            24,
+            22
+          ],
+          "row_recall": 0.631578947368421,
+          "selected_wrong_names": 7,
+          "selected_wrong_rows": 12,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 15,
+            "selected_wrong_rows": 19
+          }
+        },
+        "S-LOC": {
+          "B": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            26
+          ],
+          "B2": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            12,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "N": [
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            16,
+            17,
+            19,
+            21,
+            22,
+            25,
+            26
+          ],
+          "N2": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7,
+            13,
+            14,
+            15,
+            18,
+            20,
+            23,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.5228070175438597,
+          "missed_names": [
+            0,
+            1,
+            3,
+            6,
+            14,
+            15,
+            18,
+            20
+          ],
+          "missed_rows": [
+            6,
+            8,
+            9,
+            16,
+            21,
+            22,
+            24,
+            25
+          ],
+          "name_rank": [
+            25,
+            22,
+            19,
+            9,
+            21,
+            8,
+            26,
+            17,
+            16,
+            11,
+            10,
+            4,
+            5,
+            7,
+            23,
+            14,
+            28,
+            20,
+            3,
+            13,
+            15,
+            18,
+            6,
+            2,
+            0,
+            1,
+            12,
+            27,
+            24
+          ],
+          "name_recall": 0.4666666666666667,
+          "row_rank": [
+            18,
+            20,
+            17,
+            4,
+            26,
+            23,
+            5,
+            14,
+            13,
+            11,
+            19,
+            10,
+            1,
+            3,
+            2,
+            15,
+            6,
+            8,
+            12,
+            7,
+            24,
+            9,
+            16,
+            21,
+            22,
+            25
+          ],
+          "row_recall": 0.5789473684210527,
+          "selected_wrong_names": 7,
+          "selected_wrong_rows": 11,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 15,
+            "selected_wrong_rows": 19
+          }
+        },
+        "random": {
+          "all_wrong_contained": 0.0,
+          "combined_recall": 0.5291718064692983,
+          "complete_blocks": 0,
+          "draws": 1024,
+          "name_recall": 0.44583333333333336,
+          "row_recall": 0.6125102796052632
+        },
+        "v2": {
+          "B": [
+            5,
+            6,
+            9,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            22,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.7894736842105263,
+          "missed_names": [],
+          "missed_rows": [
+            1,
+            2,
+            8,
+            10,
+            11,
+            18,
+            20,
+            24
+          ],
+          "name_recall": 1.0,
+          "row_recall": 0.5789473684210527,
+          "selected_wrong_names": 15,
+          "selected_wrong_rows": 11
+        }
+      },
+      "baseline": {
+        "LM": -4857.693716669091,
+        "certified": false,
+        "correct": 552,
+        "move_cells_right": 698,
+        "moves_right": 8,
+        "names_right": 14
+      },
+      "cf_evaluated": 87230,
+      "cf_seconds": 11.348824583,
+      "cf_status": "ALL",
+      "onsets": [
+        {
+          "known": 43,
+          "message": 0,
+          "onset": 43,
+          "window_before": 12
+        },
+        {
+          "known": 45,
+          "message": 1,
+          "onset": 46,
+          "window_before": 12
+        },
+        {
+          "known": 51,
+          "message": 2,
+          "onset": 51,
+          "window_before": 12
+        },
+        {
+          "known": 44,
+          "message": 3,
+          "onset": 44,
+          "window_before": 12
+        },
+        {
+          "known": 59,
+          "message": 4,
+          "onset": 59,
+          "window_before": 12
+        },
+        {
+          "known": 54,
+          "message": 5,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 6,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 7,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 49,
+          "message": 8,
+          "onset": 49,
+          "window_before": 12
+        }
+      ],
+      "tag": "fresh0_en",
+      "wrong_name_diagnosis": [
+        {
+          "current_name": 5,
+          "onset_score": 0.051549131177645154,
+          "origin": 0,
+          "planted_name": 4,
+          "prefix_support": 3,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -139.58377876794611
+        },
+        {
+          "current_name": 2,
+          "onset_score": 0.05085012755775775,
+          "origin": 1,
+          "planted_name": 6,
+          "prefix_support": 12,
+          "selected_by": [],
+          "suffix_pair_best_delta": -469.99993720715804
+        },
+        {
+          "current_name": 19,
+          "onset_score": 0.07911548052852399,
+          "origin": 3,
+          "planted_name": 10,
+          "prefix_support": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -203.40271481707055
+        },
+        {
+          "current_name": 25,
+          "onset_score": 0.211366124190504,
+          "origin": 4,
+          "planted_name": 2,
+          "prefix_support": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -213.42177915554566
+        },
+        {
+          "current_name": 26,
+          "onset_score": 0.18763823817092393,
+          "origin": 5,
+          "planted_name": 18,
+          "prefix_support": 9,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -305.680846094677
+        },
+        {
+          "current_name": 13,
+          "onset_score": 0.05483690516249484,
+          "origin": 6,
+          "planted_name": 26,
+          "prefix_support": 27,
+          "selected_by": [],
+          "suffix_pair_best_delta": -691.9645078762594
+        },
+        {
+          "current_name": 11,
+          "onset_score": 0.315472027972028,
+          "origin": 9,
+          "planted_name": 19,
+          "prefix_support": 5,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -335.6705193292021
+        },
+        {
+          "current_name": 12,
+          "onset_score": 0.2553846153846154,
+          "origin": 11,
+          "planted_name": 0,
+          "prefix_support": 4,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -320.1851481832937
+        },
+        {
+          "current_name": 20,
+          "onset_score": 0.1321057268891969,
+          "origin": 14,
+          "planted_name": 12,
+          "prefix_support": 7,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -284.65833584627467
+        },
+        {
+          "current_name": 18,
+          "onset_score": 0.05936630097137902,
+          "origin": 15,
+          "planted_name": 5,
+          "prefix_support": 8,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -333.6482068276348
+        },
+        {
+          "current_name": 6,
+          "onset_score": 0.26624251073304983,
+          "origin": 16,
+          "planted_name": 1,
+          "prefix_support": 7,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -440.4589119831097
+        },
+        {
+          "current_name": 4,
+          "onset_score": 0.0551198189805123,
+          "origin": 18,
+          "planted_name": 20,
+          "prefix_support": 3,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -139.58377876794611
+        },
+        {
+          "current_name": 1,
+          "onset_score": 0.3367876570272817,
+          "origin": 19,
+          "planted_name": 13,
+          "prefix_support": 4,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -291.9275496411435
+        },
+        {
+          "current_name": 10,
+          "onset_score": 0.0911840875834524,
+          "origin": 20,
+          "planted_name": 25,
+          "prefix_support": 10,
+          "selected_by": [],
+          "suffix_pair_best_delta": -355.71831250157993
+        },
+        {
+          "current_name": 0,
+          "onset_score": 0.29615384615384616,
+          "origin": 26,
+          "planted_name": 11,
+          "prefix_support": 3,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -291.9275496411435
+        }
+      ],
+      "wrong_names": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9,
+        11,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        26
+      ],
+      "wrong_row_diagnosis": [
+        {
+          "conflicting_prefix_paths": 31,
+          "label": "b",
+          "letter": 1,
+          "matched_prefix_paths": 17,
+          "onset_score": 0.13606462274755673,
+          "prefix_only_best_delta": 1,
+          "prefix_uses": 7,
+          "selected_by": [
+            "S-CF",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -70.74045604626372
+        },
+        {
+          "conflicting_prefix_paths": 184,
+          "label": "c",
+          "letter": 2,
+          "matched_prefix_paths": 256,
+          "onset_score": 0.10616598010212307,
+          "prefix_only_best_delta": -9,
+          "prefix_uses": 23,
+          "selected_by": [
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -500.8333918566982
+        },
+        {
+          "conflicting_prefix_paths": 25,
+          "label": "f",
+          "letter": 5,
+          "matched_prefix_paths": 18,
+          "onset_score": 0.26218941013778485,
+          "prefix_only_best_delta": 2,
+          "prefix_uses": 3,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -118.42721737929969
+        },
+        {
+          "conflicting_prefix_paths": 126,
+          "label": "g",
+          "letter": 6,
+          "matched_prefix_paths": 106,
+          "onset_score": 0.08045790159515243,
+          "prefix_only_best_delta": 1,
+          "prefix_uses": 12,
+          "selected_by": [],
+          "suffix_joint_best_delta": -313.675250343932
+        },
+        {
+          "conflicting_prefix_paths": 99,
+          "label": "i",
+          "letter": 8,
+          "matched_prefix_paths": 95,
+          "onset_score": 0.05342967087424112,
+          "prefix_only_best_delta": 1,
+          "prefix_uses": 14,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -205.96081954904867
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "j",
+          "letter": 9,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -19.913554512053224
+        },
+        {
+          "conflicting_prefix_paths": 84,
+          "label": "k",
+          "letter": 10,
+          "matched_prefix_paths": 104,
+          "onset_score": 0.15309310892394865,
+          "prefix_only_best_delta": 3,
+          "prefix_uses": 7,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -95.02186237627006
+        },
+        {
+          "conflicting_prefix_paths": 184,
+          "label": "l",
+          "letter": 11,
+          "matched_prefix_paths": 247,
+          "onset_score": 0.19655202083843798,
+          "prefix_only_best_delta": -3,
+          "prefix_uses": 20,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -385.52662053772974
+        },
+        {
+          "conflicting_prefix_paths": 144,
+          "label": "o",
+          "letter": 14,
+          "matched_prefix_paths": 129,
+          "onset_score": 0.2509358030542703,
+          "prefix_only_best_delta": 5,
+          "prefix_uses": 23,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -195.05306953834747
+        },
+        {
+          "conflicting_prefix_paths": 11,
+          "label": "p",
+          "letter": 15,
+          "matched_prefix_paths": 8,
+          "onset_score": 0.09386571070383733,
+          "prefix_only_best_delta": 1,
+          "prefix_uses": 3,
+          "selected_by": [
+            "S-CF",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -64.44781949546245
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "q",
+          "letter": 16,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -53.24686270508869
+        },
+        {
+          "conflicting_prefix_paths": 90,
+          "label": "r",
+          "letter": 17,
+          "matched_prefix_paths": 55,
+          "onset_score": 0.3375879454429937,
+          "prefix_only_best_delta": 5,
+          "prefix_uses": 12,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -148.6867828566874
+        },
+        {
+          "conflicting_prefix_paths": 181,
+          "label": "s",
+          "letter": 18,
+          "matched_prefix_paths": 217,
+          "onset_score": 0.5277356033531694,
+          "prefix_only_best_delta": -9,
+          "prefix_uses": 32,
+          "selected_by": [
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -424.3611079876214
+        },
+        {
+          "conflicting_prefix_paths": 124,
+          "label": "u",
+          "letter": 20,
+          "matched_prefix_paths": 78,
+          "onset_score": 0.44362532581584585,
+          "prefix_only_best_delta": -3,
+          "prefix_uses": 13,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -302.2694765778592
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "v",
+          "letter": 21,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -34.985859984988565
+        },
+        {
+          "conflicting_prefix_paths": 131,
+          "label": "w",
+          "letter": 22,
+          "matched_prefix_paths": 104,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": -5,
+          "prefix_uses": 8,
+          "selected_by": [],
+          "suffix_joint_best_delta": -336.67658831595895
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "x",
+          "letter": 23,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.2773500981126146,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": 62.26852121143929
+        },
+        {
+          "conflicting_prefix_paths": 41,
+          "label": "y",
+          "letter": 24,
+          "matched_prefix_paths": 23,
+          "onset_score": 0.02142747821777417,
+          "prefix_only_best_delta": 3,
+          "prefix_uses": 3,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -82.82274558702034
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "z",
+          "letter": 25,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -23.450821889923418
+        }
+      ],
+      "wrong_rows": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "absent": [
+        16,
+        23,
+        25
+      ],
+      "arms": {
+        "1356": {
+          "B": [
+            1,
+            2,
+            5,
+            9,
+            10,
+            12,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            0,
+            3,
+            6,
+            8,
+            9,
+            10,
+            14,
+            16,
+            19,
+            21,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.875,
+          "missed_names": [
+            17
+          ],
+          "missed_rows": [],
+          "name_recall": 0.75,
+          "row_recall": 1.0,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 7
+        },
+        "S-CF": {
+          "B": [
+            1,
+            2,
+            5,
+            9,
+            10,
+            12,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "B2": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            14,
+            15,
+            16,
+            19,
+            21,
+            23,
+            25,
+            26
+          ],
+          "N": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            14,
+            16,
+            19,
+            22,
+            27,
+            28
+          ],
+          "N2": [
+            1,
+            3,
+            7,
+            10,
+            12,
+            13,
+            15,
+            17,
+            18,
+            20,
+            21,
+            25,
+            26
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.875,
+          "missed_names": [
+            17
+          ],
+          "missed_rows": [],
+          "name_rank": [
+            0,
+            28,
+            6,
+            9,
+            27,
+            19,
+            22,
+            8,
+            14,
+            2,
+            5,
+            4,
+            16,
+            21,
+            26,
+            10,
+            7,
+            17,
+            18,
+            20,
+            15,
+            3,
+            13,
+            1,
+            25,
+            12,
+            11,
+            24,
+            23
+          ],
+          "name_recall": 0.75,
+          "row_rank": [
+            9,
+            16,
+            21,
+            25,
+            15,
+            23,
+            10,
+            2,
+            1,
+            22,
+            24,
+            5,
+            20,
+            12,
+            18,
+            17,
+            7,
+            4,
+            19,
+            8,
+            6,
+            3,
+            14,
+            11,
+            13,
+            26
+          ],
+          "row_recall": 1.0,
+          "selected_wrong_names": 3,
+          "selected_wrong_rows": 7,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 7
+          }
+        },
+        "S-HYB": {
+          "B": [
+            1,
+            4,
+            5,
+            6,
+            8,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            25,
+            26
+          ],
+          "B2": [
+            2,
+            3,
+            7,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            5,
+            7,
+            8,
+            13,
+            14,
+            16,
+            19,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27
+          ],
+          "N2": [
+            0,
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            15,
+            17,
+            18,
+            20,
+            24,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.48214285714285715,
+          "missed_names": [
+            0,
+            6,
+            17
+          ],
+          "missed_rows": [
+            9,
+            21
+          ],
+          "name_rank": [
+            19,
+            7,
+            21,
+            13,
+            14,
+            27,
+            16,
+            22,
+            26,
+            25,
+            23,
+            8,
+            5,
+            20,
+            10,
+            15,
+            24,
+            1,
+            28,
+            12,
+            0,
+            17,
+            18,
+            3,
+            9,
+            6,
+            2,
+            11,
+            4
+          ],
+          "name_recall": 0.25,
+          "row_rank": [
+            16,
+            23,
+            25,
+            19,
+            17,
+            18,
+            15,
+            8,
+            6,
+            1,
+            12,
+            13,
+            4,
+            26,
+            14,
+            5,
+            20,
+            3,
+            7,
+            11,
+            21,
+            22,
+            2,
+            9,
+            10,
+            24
+          ],
+          "row_recall": 0.7142857142857143,
+          "selected_wrong_names": 1,
+          "selected_wrong_rows": 5,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 7
+          }
+        },
+        "S-LOC": {
+          "B": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            26
+          ],
+          "B2": [
+            2,
+            6,
+            8,
+            9,
+            10,
+            11,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "N": [
+            5,
+            7,
+            8,
+            13,
+            14,
+            16,
+            19,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27
+          ],
+          "N2": [
+            0,
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            15,
+            17,
+            18,
+            20,
+            24,
+            28
+          ],
+          "all_wrong_contained": false,
+          "combined_recall": 0.26785714285714285,
+          "missed_names": [
+            0,
+            6,
+            17
+          ],
+          "missed_rows": [
+            9,
+            16,
+            21,
+            23,
+            25
+          ],
+          "name_rank": [
+            19,
+            7,
+            21,
+            13,
+            14,
+            27,
+            16,
+            22,
+            26,
+            25,
+            23,
+            8,
+            5,
+            20,
+            10,
+            15,
+            24,
+            1,
+            28,
+            12,
+            0,
+            17,
+            18,
+            3,
+            9,
+            6,
+            2,
+            11,
+            4
+          ],
+          "name_recall": 0.25,
+          "row_rank": [
+            19,
+            17,
+            18,
+            15,
+            8,
+            6,
+            1,
+            12,
+            13,
+            4,
+            26,
+            14,
+            5,
+            20,
+            3,
+            7,
+            11,
+            21,
+            22,
+            2,
+            9,
+            10,
+            16,
+            23,
+            24,
+            25
+          ],
+          "row_recall": 0.2857142857142857,
+          "selected_wrong_names": 1,
+          "selected_wrong_rows": 2,
+          "two_block": {
+            "all_wrong_contained": true,
+            "combined_recall": 1.0,
+            "missed_names": [],
+            "missed_rows": [],
+            "name_recall": 1.0,
+            "row_recall": 1.0,
+            "selected_wrong_names": 4,
+            "selected_wrong_rows": 7
+          }
+        },
+        "random": {
+          "all_wrong_contained": 0.0,
+          "combined_recall": 0.5269775390625,
+          "complete_blocks": 0,
+          "draws": 1024,
+          "name_recall": 0.442626953125,
+          "row_recall": 0.611328125
+        },
+        "v2": {
+          "B": [
+            1,
+            5,
+            9,
+            10,
+            12,
+            15,
+            16,
+            18,
+            19,
+            21,
+            23,
+            25
+          ],
+          "N": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "all_wrong_contained": true,
+          "combined_recall": 1.0,
+          "missed_names": [],
+          "missed_rows": [],
+          "name_recall": 1.0,
+          "row_recall": 1.0,
+          "selected_wrong_names": 4,
+          "selected_wrong_rows": 7
+        }
+      },
+      "baseline": {
+        "LM": -4089.2702470680306,
+        "certified": false,
+        "correct": 772,
+        "move_cells_right": 753,
+        "moves_right": 20,
+        "names_right": 25
+      },
+      "cf_evaluated": 87230,
+      "cf_seconds": 11.08309525,
+      "cf_status": "ALL",
+      "onsets": [
+        {
+          "known": 43,
+          "message": 0,
+          "onset": 57,
+          "window_before": 12
+        },
+        {
+          "known": 45,
+          "message": 1,
+          "onset": null,
+          "window_before": 12
+        },
+        {
+          "known": 51,
+          "message": 2,
+          "onset": 69,
+          "window_before": 12
+        },
+        {
+          "known": 44,
+          "message": 3,
+          "onset": 44,
+          "window_before": 12
+        },
+        {
+          "known": 59,
+          "message": 4,
+          "onset": 59,
+          "window_before": 12
+        },
+        {
+          "known": 54,
+          "message": 5,
+          "onset": 54,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 6,
+          "onset": 52,
+          "window_before": 12
+        },
+        {
+          "known": 52,
+          "message": 7,
+          "onset": 62,
+          "window_before": 12
+        },
+        {
+          "known": 49,
+          "message": 8,
+          "onset": 60,
+          "window_before": 12
+        }
+      ],
+      "tag": "fresh1_en",
+      "wrong_name_diagnosis": [
+        {
+          "current_name": 13,
+          "onset_score": 0.0918558653543692,
+          "origin": 0,
+          "planted_name": 24,
+          "prefix_support": 6,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -734.9861319834044
+        },
+        {
+          "current_name": 24,
+          "onset_score": 0.04800548665487304,
+          "origin": 6,
+          "planted_name": 13,
+          "prefix_support": 16,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_pair_best_delta": -736.892357524569
+        },
+        {
+          "current_name": 0,
+          "onset_score": 0.22450662753346864,
+          "origin": 16,
+          "planted_name": 19,
+          "prefix_support": 3,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_pair_best_delta": -936.1835830867767
+        },
+        {
+          "current_name": 19,
+          "onset_score": 0.09103244351813991,
+          "origin": 17,
+          "planted_name": 0,
+          "prefix_support": 15,
+          "selected_by": [],
+          "suffix_pair_best_delta": -1063.7879351264783
+        }
+      ],
+      "wrong_names": [
+        0,
+        6,
+        16,
+        17
+      ],
+      "wrong_row_diagnosis": [
+        {
+          "conflicting_prefix_paths": 4,
+          "label": "j",
+          "letter": 9,
+          "matched_prefix_paths": 10,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 3,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": 0.8491660213148862
+        },
+        {
+          "conflicting_prefix_paths": 32,
+          "label": "m",
+          "letter": 12,
+          "matched_prefix_paths": 399,
+          "onset_score": 0.2354351609030479,
+          "prefix_only_best_delta": -16,
+          "prefix_uses": 19,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -1166.0399518142112
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "p",
+          "letter": 15,
+          "matched_prefix_paths": 2,
+          "onset_score": 0.3227486121839514,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF",
+            "S-HYB",
+            "S-LOC"
+          ],
+          "suffix_joint_best_delta": -74.50555325473397
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "q",
+          "letter": 16,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -29.942801487025463
+        },
+        {
+          "conflicting_prefix_paths": 1,
+          "label": "v",
+          "letter": 21,
+          "matched_prefix_paths": 9,
+          "onset_score": 0.03726779962499649,
+          "prefix_only_best_delta": 1,
+          "prefix_uses": 1,
+          "selected_by": [
+            "S-CF"
+          ],
+          "suffix_joint_best_delta": -51.85750514193842
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "x",
+          "letter": 23,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -92.55453363401739
+        },
+        {
+          "conflicting_prefix_paths": 0,
+          "label": "z",
+          "letter": 25,
+          "matched_prefix_paths": 0,
+          "onset_score": 0.0,
+          "prefix_only_best_delta": 0,
+          "prefix_uses": 0,
+          "selected_by": [
+            "S-CF",
+            "S-HYB"
+          ],
+          "suffix_joint_best_delta": -66.56307559995457
+        }
+      ],
+      "wrong_rows": [
+        9,
+        12,
+        15,
+        16,
+        21,
+        23,
+        25
+      ]
+    }
+  ],
+  "status": "STOP",
+  "two_block_caveat": "Freeze both blocks on initial input-only ranks. Second takes unselected entries before backfilling:16rows/13names each. Grade union as an optimistic two-round coverage ceiling for THIS nonadaptive schedule if first refill fixes everything inside it. No claim to bound adaptive re-ranking or actual refill success.",
+  "winner": null
+}
