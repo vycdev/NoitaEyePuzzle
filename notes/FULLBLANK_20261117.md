@@ -1,0 +1,24 @@
+# FULLBLANK — step 1367, lane 3
+
+**English decoding from nothing is NOT TESTED: required Stage 0(c) failed, so the explicit STOP rule blocked Stage 1.** The new full-blank fi0 replay produced **24,574 distinct legal nine-message texts in 120 seconds**; the unchanged 1360 rule rejected every one. Finnish-like synthetic fragments appeared, but **0 texts passed the frozen readability check**. Best accuracy was **984/1,027 (95.81%)**, below 98%. This is a development regression result, without fresh, bilingual, 83-card or Eye credit.
+
+The task-owned copy leaves the legal L1249 catalogue and prefix propagator unchanged. It omits rows absent from prefix transitions from the initial MRV choice, then queries inverse action cells only as needed to decode ciphertext glyphs. Once all nine physical texts are determined, an exact text set blocks repeats **before** constructing a complete key; remaining rows receive the first legal completion consistent with their domains. Identity is not a generally legal unused-row choice. Names and prefix-used rows still branch normally; duplicate partial derivations can remain. A capped search therefore has no completeness or uniqueness claim.
+
+|Required check|Result|
+|---|---|
+|(a) Seven-card exhaustive toy|PASS: independent **102,966** candidates; unchanged **23** prefix keys versus new **1** complete key; both exhaust and have exactly the same **1 physical text**. The other 22 unchanged keys have invalid suffix trajectories, not decoded texts. The observationally logged control also has exactly the original 23-key set.|
+|(b) Saved fi0 wrong-text family|PASS: unused c/x/z rows each admit **756** legal choices, giving **432,081,216** same-text keys. With names/used rows fixed, the new solver exhausts at **one representative**, with exact all-nine re-encryption, in **0.343 s**.|
+|(c) Full-blank fi0 reproduces that specific text|**FAIL at the selected 120 s Stage 0 replay cap**: 24,574 other texts, no match to the saved 1365 text. The saved text is admitted by (b); this finite search-order miss does not show it is unreachable. No longer replay or further search was launched after the failure.|
+|(d) Unchanged 1360 rule|PASS: FREEZE and dependencies match the a2b702ed6 pins; saved text mean **−2.730923846836**, reproducing −2.730924; **reject** against **−2.46**.|
+
+The full-blank fi0 run supplies only the readers and **449/1,027 known characters (7/16 framing)**; all 27 row IDs and all 29 names are blank, with row 0 forced to identity by the model. All **24,574/24,574** constructed keys certify; accuracy counts are 979:4,809; 980:12,044; 981:5,946; 982:1,521; 983:243; 984:11. Suffix means span **−2.910451 to −2.776606**. Every verdict is reject; the decoder abstains; planted-text rank is absent. Enumeration caps rather than exhausts.
+
+Throughput is **204.78 distinct texts and complete keys/s**, first certificate **11.431 s**, root **0.664 s**. There are **85,477 nodes**, **162 propagation failures**, **12,272 duplicate partial-text derivations**, **5,724 invalid suffixes**, and **1,848,716,375 trace queries**. Thus eliminating repeated complete keys does not eliminate repeated tracing. There is no measured partition of runtime. Maximum RSS is **148.7 MB**. No full-size equal-time speed comparison is available.
+
+**Stage 1 en0/new, fi0/new and en0/unchanged: all NOT RUN, 0 s each** because (c) failed. Their requested 1,200 s caps were not reduced or substituted by the Stage 0 check. Stages 2–3, the null, 3/8 probe and fresh handoff are not triggered. **Tracked number remains 449/1,027 known; no fresh handoff was written.**
+
+Start **2026-11-17T11:01:05Z**; initial free disk **85.07 GiB**; all launches above 6 GiB; one worker/thread. CLOCK and CLOSEOUT give measured awake time and child accounting. All owned children are reaped. The initial binary-basename/signature mismatch was corrected; the rebuilt unchanged binary then matches 1365 byte-for-byte. The first per-text verifier hit its 180 s cap and was reaped; the same completed replay was verified in **61.039 s** using exact batch legality, all-nine physical encryption and frozen suffix tables, with eight unchanged `assess()` comparisons. A closeout helper name-scope error was corrected without another refill. CORRECTIONS and ERRORS preserve these events.
+
+Receipts: `results/fullblank_1367_20261117/`. **RUNS.jsonl contains one compact line per distinct certified text per call**, with its schema and full witness pointers in RUNS_SCHEMA; keys, texts and expanded verdicts remain under ignored `generated/fb1367`, pinned by BULK_MANIFEST. Only authorized open synthetic practice data were used. No Eye/live sealed case access, other-clone writes, venv changes, shared-ledger edits, or external posting occurred.
+
+NEXT: Preserve the original refill's first-witness traversal while skipping unused-row families, then recheck the saved fi0 full-blank regression before English trials.
