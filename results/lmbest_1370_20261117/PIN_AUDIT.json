@@ -1,0 +1,30 @@
+{
+  "awake_seconds": 1046.7367751249694,
+  "binary": {
+    "bytes": 159064,
+    "path": "generated/lb1370/refill",
+    "sha256": "7f0565105007edd5cca9065d039035c61aba3acb4c29142e94544ac5c52b38aa"
+  },
+  "build_command": "python -B scripts/lb1370_build.py; TMPDIR=generated/lb1370/tmp CLANG_MODULE_CACHE_PATH=generated/lb1370/cache/clang clang++ -std=c++17 -O3 -DNDEBUG scripts/lb1370_refill.cpp -o generated/lb1370/refill",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "extra1363_banks": [
+    {
+      "bytes": 1299047,
+      "path": "generated/b25_1363/banks/FI_a_d2_deg.bank",
+      "sha256": "d0c87973a304cbfad1097a68d6c99d6a198a09f26b1cfc6920aa88c55974c37d"
+    },
+    {
+      "bytes": 1140940,
+      "path": "generated/b25_1363/banks/FI0_d2_deg.bank",
+      "sha256": "f0cc20d69e74b4ceb3f3bb7582f25ad661db33b6a7b39da520c6c967caebd95d"
+    }
+  ],
+  "historical1369_binary_source_match": true,
+  "source": {
+    "bytes": 23532,
+    "path": "scripts/lb1370_refill.cpp",
+    "sha256": "9a96cec930d9a720e3b031083b243d788cfbb6ff7562c3cb495e34f1b4b14faf"
+  },
+  "status": "PASS",
+  "utc": "2026-11-17T12:29:38.742374+00:00"
+}

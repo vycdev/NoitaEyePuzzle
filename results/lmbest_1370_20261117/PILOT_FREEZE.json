@@ -1,0 +1,72 @@
+{
+  "S": {
+    "bytes": 6713,
+    "path": "results/lmbest_1370_20261117/S_FREEZE.json",
+    "sha256": "9dc00d58c1e6e42419a2fab2f9f41207046dd8a29f6bc3b847626ad94dd7c077"
+  },
+  "awake_seconds": 1219.3472108750138,
+  "beam_width": 20000,
+  "binary": {
+    "bytes": 159064,
+    "path": "generated/lb1370/refill",
+    "sha256": "7f0565105007edd5cca9065d039035c61aba3acb4c29142e94544ac5c52b38aa"
+  },
+  "branching": "same prefix MRV then first needed inverse action cell; both value/complement arms exact",
+  "calls": [
+    {
+      "arm": "BEAM",
+      "bank": {
+        "bytes": 102265,
+        "path": "generated/bf1369/banks/oracle_plus50.bank",
+        "sha256": "dd5b4f51b8b4ee87738c771070787bf94e01e82d5dae9efe727a3ed03257786a"
+      },
+      "plant": "EN1"
+    },
+    {
+      "arm": "DFS",
+      "bank": {
+        "bytes": 102265,
+        "path": "generated/bf1369/banks/oracle_plus50.bank",
+        "sha256": "dd5b4f51b8b4ee87738c771070787bf94e01e82d5dae9efe727a3ed03257786a"
+      },
+      "plant": "EN1"
+    },
+    {
+      "arm": "BEAM",
+      "bank": {
+        "bytes": 102265,
+        "path": "generated/lb1370/banks/FI_a_plus50.bank",
+        "sha256": "577bf5a0513ee4c09d36c237976263e59f165030b818542c297b0d068a7a945c"
+      },
+      "plant": "FI_a"
+    },
+    {
+      "arm": "DFS",
+      "bank": {
+        "bytes": 102265,
+        "path": "generated/lb1370/banks/FI_a_plus50.bank",
+        "sha256": "577bf5a0513ee4c09d36c237976263e59f165030b818542c297b0d068a7a945c"
+      },
+      "plant": "FI_a"
+    }
+  ],
+  "caps_seconds": 900,
+  "collapse": "exact packed complete-text set; same semantics as1369",
+  "decoder": "topS certified distinct text; abstain if runner-up gap <= calibrated margin; one certified text has infinite gap; no S absolute cutoff added",
+  "driver": {
+    "bytes": 33158,
+    "path": "scripts/lb1370_run.py",
+    "sha256": "5052a14941fb18f9a887758900877395d6a894e05635796fce793674659a6ae6"
+  },
+  "frontier_memory_bytes": 268435456,
+  "go": "A returned >=1007/1027 from BEAM on at least one oracle, with paired DFS not returning>=1007; every returned key certifies.",
+  "margin": 0.00533242767891994,
+  "priority": "mean S over decided unknown characters +0.35*(decided unknown/total unknown); no-decided mean -3.5. Tie: more decided, greater depth, earlier serial.",
+  "source": {
+    "bytes": 23532,
+    "path": "scripts/lb1370_refill.cpp",
+    "sha256": "9a96cec930d9a720e3b031083b243d788cfbb6ff7562c3cb495e34f1b4b14faf"
+  },
+  "status": "FROZEN_BEFORE_GRADING",
+  "utc": "2026-11-17T12:32:31.354180+00:00"
+}

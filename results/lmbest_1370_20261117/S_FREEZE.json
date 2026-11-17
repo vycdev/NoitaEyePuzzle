@@ -1,0 +1,194 @@
+{
+  "alias_registry_pins": [
+    {
+      "bytes": 68674,
+      "path": "results/rowgate_1351_20261117/SOURCES.json",
+      "sha256": "0b5971bd0da856af4070458632b1900ee7305b8106f866921fe0a1fdc9eac68a"
+    },
+    {
+      "bytes": 2703,
+      "path": "results/bank2_1358_20261117/FRESH_SOURCE_SELECTION.json",
+      "sha256": "2458f9109e82f76e2328c2c0d91551182773f64d03577924f37444a4328ff179"
+    }
+  ],
+  "alias_scope": "Exact provider IDs, numeric aliases and normalized whole-title aliases excluded against1351 source lineage and1358 public source selections; original1283 train/heldout and two Finnish novels reserved1370. No fresh packets or answers opened. Future handoff must exclude these works.",
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "awake_seconds": 329.01706920797005,
+  "driver": {
+    "bytes": 20464,
+    "path": "scripts/lb1370_run.py",
+    "sha256": "401066221cf29bd167d9e5212cf7384cb74aa38672fd4ba949bcd31375ac30a8"
+  },
+  "excluded_source_rows": 38,
+  "order": 5,
+  "original_score": {
+    "order": 4,
+    "tables": [
+      {
+        "bytes": 4416014,
+        "path": "generated/b2_1358/lm_en.npz",
+        "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+      },
+      {
+        "bytes": 4416014,
+        "path": "generated/b2_1358/lm_fi.npz",
+        "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+      }
+    ],
+    "threshold": -2.46,
+    "untouched": true
+  },
+  "scoring": "mean conditional log probability over every unknown character, history uses all preceding up to4 characters within its message",
+  "smoothing": "recursive interpolation concentration10; unigram alpha0.1; separate works do not cross",
+  "status": "FROZEN_BEFORE_ANY_GRADING",
+  "tables": [
+    {
+      "bytes": 344,
+      "path": "generated/lb1370/S_en_1.npy",
+      "sha256": "e652cfefcac4379b4b7606af33c58fb71579553afa5b6bcd75d12dc7d6d2313f"
+    },
+    {
+      "bytes": 5960,
+      "path": "generated/lb1370/S_en_2.npy",
+      "sha256": "d642d3dbaaa7204ace9ad1bb78f18d207bf783b1e126b7f49b2b2b676fa1f9e3"
+    },
+    {
+      "bytes": 157592,
+      "path": "generated/lb1370/S_en_3.npy",
+      "sha256": "0909d079ef66cde7993caab8375a559589e654e5da68414d649c992b9b3a720d"
+    },
+    {
+      "bytes": 4251656,
+      "path": "generated/lb1370/S_en_4.npy",
+      "sha256": "467ece982059231fb3d24409705d62ea3254acd15b30e545fcf94c620bd5b484"
+    },
+    {
+      "bytes": 114791384,
+      "path": "generated/lb1370/S_en_5.npy",
+      "sha256": "e14502265279ac48e1b64cc0ba40572b0fe384442c86176d02c6c3e8172eb814"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/lb1370/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 344,
+      "path": "generated/lb1370/S_fi_1.npy",
+      "sha256": "cb59cc56d806aec6394b28e8000fa3e57ebf9873c86b7c83d51464c20aeb88b2"
+    },
+    {
+      "bytes": 5960,
+      "path": "generated/lb1370/S_fi_2.npy",
+      "sha256": "6e1966034c8b02cbec6d21188414be2ae8c5c0e4516d506bc96de7c3fb178dfd"
+    },
+    {
+      "bytes": 157592,
+      "path": "generated/lb1370/S_fi_3.npy",
+      "sha256": "4628cb029b56b648b10571fabf9745e067570daed9912cb5007110bc5f0d0934"
+    },
+    {
+      "bytes": 4251656,
+      "path": "generated/lb1370/S_fi_4.npy",
+      "sha256": "4415979a17a0f5694464a5c32739ffc4c0c485232cc5a377877630dd1319f48e"
+    },
+    {
+      "bytes": 114791384,
+      "path": "generated/lb1370/S_fi_5.npy",
+      "sha256": "a2d8db2803dbe8ae5fb86ac7ac45885293d458ba8e163ff13487d03e65a8c568"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/lb1370/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "training": [
+    {
+      "id": "PG:74880",
+      "language": "en",
+      "normalized": {
+        "bytes": 198356,
+        "path": "generated/lb1370/books/en0.txt",
+        "sha256": "a3438dc67278479d2259fe0a15de9dab6da237e7cd8bae3a02c97128b8196685"
+      },
+      "previous_role": "train",
+      "raw": {
+        "bytes": 221918,
+        "path": "generated/lb1370/books/en0.raw",
+        "sha256": "7fa2988eb96922aeaa80dcf0bc165ce8f01169abe05f13b1cb5287e300c34fb2"
+      },
+      "title": "The story of Aaron (so named) the son of Ben Ali",
+      "url": "https://www.gutenberg.org/cache/epub/74880/pg74880.txt"
+    },
+    {
+      "id": "PG:74888",
+      "language": "en",
+      "normalized": {
+        "bytes": 149057,
+        "path": "generated/lb1370/books/en1.txt",
+        "sha256": "d88543530893594293ffb380a5fac2b9168b70565626cbcc64a59762d4e02903"
+      },
+      "previous_role": "train",
+      "raw": {
+        "bytes": 163170,
+        "path": "generated/lb1370/books/en1.raw",
+        "sha256": "fb7a207ef84fd0970622fe546641e9740594a0250ddc96c03616fa92d3455628"
+      },
+      "title": "No talent, and Phil's pansies",
+      "url": "https://www.gutenberg.org/cache/epub/74888/pg74888.txt"
+    },
+    {
+      "id": "PG:74896",
+      "language": "en",
+      "normalized": {
+        "bytes": 398577,
+        "path": "generated/lb1370/books/en2.txt",
+        "sha256": "34b580b715e2aa7f82e2748bbee43ad356babeaa59de8a231dcaee47373d904e"
+      },
+      "previous_role": "heldout",
+      "raw": {
+        "bytes": 447925,
+        "path": "generated/lb1370/books/en2.raw",
+        "sha256": "6397068f607689b9cde49bab3f23ba7f585dcec5052819e4791a46b599e1e6f1"
+      },
+      "title": "A gentle pioneer",
+      "url": "https://www.gutenberg.org/cache/epub/74896/pg74896.txt"
+    },
+    {
+      "id": "PG:11940",
+      "language": "fi",
+      "normalized": {
+        "bytes": 601602,
+        "path": "generated/lb1370/books/fi11940.txt",
+        "sha256": "2f7d670596cde4e2487364b0885a12baba13b425a1b588edbc7d0b5629b34f6e"
+      },
+      "previous_role": "reserved1370",
+      "raw": {
+        "bytes": 691477,
+        "path": "generated/lb1370/books/fi11940.raw",
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      "title": "Seitsemän veljestä",
+      "url": "https://www.gutenberg.org/ebooks/11940"
+    },
+    {
+      "id": "PG:36190",
+      "language": "fi",
+      "normalized": {
+        "bytes": 519448,
+        "path": "generated/lb1370/books/fi36190.txt",
+        "sha256": "b53dea018c2b3b4cfaaa3f306624292772e6d6ae517420a473b69e6ec13810cb"
+      },
+      "previous_role": "reserved1370",
+      "raw": {
+        "bytes": 598274,
+        "path": "generated/lb1370/books/fi36190.raw",
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      "title": "Välskärin kertomuksia 1",
+      "url": "https://www.gutenberg.org/ebooks/36190"
+    }
+  ],
+  "utc": "2026-11-17T12:17:41.018881+00:00"
+}
