@@ -1,0 +1,30 @@
+{
+  "all_new_nulls_are_actual_suffix_shuffles": true,
+  "cells": 12,
+  "compact_receipt_and_bulk_hash_checks": true,
+  "frozen_code_hashes_unchanged": true,
+  "full_second_regeneration_run": false,
+  "independent_complete_keys": 26498880,
+  "independent_key_text_comparisons": 32,
+  "null_resampling_fallbacks": 0,
+  "post_freeze_additions": [
+    {
+      "bytes": 4624,
+      "path": "scripts/ep1353_resume.py",
+      "sha256": "6c66ee877fcd4b53872b28220997dc4adea54afd707e33d498079943120487c6"
+    },
+    {
+      "bytes": 6898,
+      "path": "scripts/ep1353_closeout.py",
+      "sha256": "8f5252749cda8245422c387eccc33ebddcc41b9aa5670e8201c006a4925c698a"
+    },
+    {
+      "bytes": 3388,
+      "path": "scripts/ep1353_reproduce.py",
+      "sha256": "bdb95a1e7e9f30821785b7a0409a0994c730ec914eb3ecdc08ee606545a3d8a1"
+    }
+  ],
+  "reason": "Independent full-key enumeration and physical witness replay already reproduce the counts; no unnecessary repeat of the billion-trial census.",
+  "rungs": 48,
+  "status": "PASS"
+}
