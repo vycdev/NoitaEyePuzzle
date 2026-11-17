@@ -1,0 +1,180 @@
+{
+  "awake_seconds": 188.886668,
+  "beam_change": "Only storage capacities32->128 and size assertion; decode-only, no move catalogue",
+  "beam_source": {
+    "bytes": 6890,
+    "path": "generated/d83_1366/beam.cpp",
+    "sha256": "e16dd9d3f7d4b7054de3cf34c6b7e359365f0b45a94663c97520e6739add1518"
+  },
+  "native83_hash": {
+    "bytes": 96504,
+    "path": "generated/d83_1366/search",
+    "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+  },
+  "native_original_hash": {
+    "bytes": 96504,
+    "path": "generated/pf1360/search",
+    "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+  },
+  "native_runtime_card_count": true,
+  "native_source": {
+    "bytes": 11632,
+    "path": "scripts/tt1298_search.cpp",
+    "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+  },
+  "null": {
+    "input": {
+      "bytes": 21216,
+      "path": "generated/d83_1366/inputs/null75.json",
+      "sha256": "97464ab8a3456f8a6fd62511e9db7a61756c24af91328f21e1e0b3d12535b135"
+    },
+    "kind": "independently shuffled pooled unknown ciphertext suffix; known prefixes preserved",
+    "seed": 1366099
+  },
+  "pins": [
+    {
+      "bytes": 96504,
+      "path": "generated/pf1360/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/pf1360/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/pf1360/lm_en.npz",
+      "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/pf1360/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/pf1360/lm_fi.npz",
+      "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 20423,
+      "path": "generated/rg1346/answers/en0_r716.json",
+      "sha256": "51401c171e8e2e1cb10736e4d6e6645b3420482041700e39512d02f211af311a"
+    },
+    {
+      "bytes": 20426,
+      "path": "generated/rg1346/answers/fi0_r716.json",
+      "sha256": "e647c04a7754646aafde61744ae8c89f6e49f3191fd89e9c2b40460c657b5bd9"
+    }
+  ],
+  "plants": [
+    {
+      "answer": {
+        "bytes": 38373,
+        "path": "generated/d83_1366/answers/en.json",
+        "sha256": "2dc78cf759ca7aa56b793e707b799bba4f659be0e5ef5d58757acd887e50d143"
+      },
+      "beam": {
+        "accepted": true,
+        "accuracy": 1.0,
+        "certificate": true,
+        "correct": 1027,
+        "depth": 1027,
+        "exact_reencrypt": true,
+        "legal": true,
+        "moves": 27,
+        "names": 83,
+        "passes": true,
+        "physical_correct": 1027,
+        "seconds": 0.33149437501560897,
+        "suffix_mean": -1.9084705706459812
+      },
+      "input": {
+        "bytes": 21216,
+        "path": "generated/d83_1366/inputs/en75.json",
+        "sha256": "56f074d943399dc4ad943241f326ecac2f97f0ae12bce938b96ea155ed05f237"
+      },
+      "known": 766,
+      "language": "en",
+      "roundtrip": 1027
+    },
+    {
+      "answer": {
+        "bytes": 38375,
+        "path": "generated/d83_1366/answers/fi.json",
+        "sha256": "68ef214e53217edb42cc89c877c2e3254a441e6154bddfde58278c2ba81e62c4"
+      },
+      "beam": {
+        "accepted": true,
+        "accuracy": 1.0,
+        "certificate": true,
+        "correct": 1027,
+        "depth": 1027,
+        "exact_reencrypt": true,
+        "legal": true,
+        "moves": 27,
+        "names": 83,
+        "passes": true,
+        "physical_correct": 1027,
+        "seconds": 0.06771658302750438,
+        "suffix_mean": -2.3152460638617596
+      },
+      "input": {
+        "bytes": 21207,
+        "path": "generated/d83_1366/inputs/fi75.json",
+        "sha256": "ab518b978fd02da533e97460da8f0b99c7eeffa9d56c072a5cb69f14318a07a8"
+      },
+      "known": 766,
+      "language": "fi",
+      "roundtrip": 1027
+    }
+  ],
+  "rates": [
+    {
+      "cards": 29,
+      "proposals": 222639,
+      "proposals_per_second": 11131.900602191077,
+      "seconds": 20.00008875,
+      "sweep_definition": "27 single-proposal full-packet evaluations; includes periodic naming assignment",
+      "sweeps_per_second": 412.2926148959658
+    },
+    {
+      "cards": 83,
+      "proposals": 112368,
+      "proposals_per_second": 5618.331842611835,
+      "seconds": 20.000242625,
+      "sweep_definition": "27 single-proposal full-packet evaluations; includes periodic naming assignment",
+      "sweeps_per_second": 208.08636454117905
+    }
+  ],
+  "saved29": {
+    "endpoint": {
+      "bytes": 20238,
+      "path": "generated/rg1346/outputs/en0_r716_s0.json",
+      "sha256": "0b42e367010695d486c3bad2175a28844d6851ec0bb1955678ddcd8a5b78bba5"
+    },
+    "exact_fields": [
+      "objective",
+      "lm",
+      "reader_hits",
+      "crib_hits",
+      "plaintext"
+    ],
+    "input": {
+      "bytes": 21718,
+      "path": "generated/rg1346/inputs/en0_r716.json",
+      "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+    },
+    "lm": -4659.648846699864,
+    "objective": -1501.8488466998624,
+    "suffix_mean": -6.306329422361547
+  },
+  "status": "PASS",
+  "sweep_rate_ratio83_to29": 0.5047055344265278
+}
