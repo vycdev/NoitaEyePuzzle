@@ -39,4 +39,7 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 - [Step 1376](notes/BANKREPAIR_20261117.md): complete banks recovered no text in three calls; one-letter Finnish repair recovered 1,027/1,027; both nulls were clean.
 - [Step 1380](notes/PROBEBANK_20261117.md): the mandatory correctness stop fired because deleting a true row still allowed 498,261 texts, including a readable 976/1,027 alternative; main and null benchmarks were not run.
 
+
+- [ENGLADDER_20261117](notes/ENGLADDER_20261117.md): Step 1378: a frequency-based priority decoded 2/3 development plants under the narrower 29-card L1249 rule with 449/1027 characters supplied; the null was clean, and no fresh or Eye run occurred.
+
 NEXT: Test space-only and single-row ablations of the successful four-row W4 scaffold on these same open plants, with all names blank and the solver frozen.
