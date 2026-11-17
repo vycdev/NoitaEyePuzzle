@@ -1,11 +1,12 @@
 # Noita Eye Messages
 
-**The 83-card exact refill found no certified text at 75% known, and search from its partial keys accepted 0/4 plants.** [PREFIX83](notes/PREFIX83_20261117.md) passed the required exact checks, then capped English/Finnish/null full-blank calls at 600s with 0/0/0 certified texts. Deepest partials explained 88/42/88 emissions; the prescribed extra calls supplied plant starts explaining 18/24. Five 1440s anneals matched EN[31, 26], FI[20, 25] of 261 hidden characters, with a clean null and no physical certificates. The 50% and fresh stages were skipped by the GO rule. Only controls with true rows supplied recovered readable complete text; no Eye input or owner-gate credit.
+**Indexed 83-card refill: 0/4 accepted full-blank plant calls at 75% known.** [INDEX83](notes/INDEX83_20261117.md) preserves the exact catalogue and passes its correctness checks, with a 62.54× node-rate gain in the paired 60-second benchmark. Both arms certified zero texts on English, Finnish and the null; neither null call accepted a text. The true-row ladder and source-provenance limitation are recorded in the report. No Eye input or owner-gate credit.
 
-[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/prefix83_1371_20261117/)
+[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/index83_1375_20261117/)
 
 |Date / step|Solver / version|Known|Result|Budget per restart|
 |---|---|---|---|---|
+|2026-11-17 /1375|indexed exact DFS/best-first; names unknown, 83 cards|75%, 766/1027|zero certificates; 0/4 accepted; null clean|600s; ladder 300s|
 |2026-11-17 /1371|exact refill + unchanged1298; names unknown,83cards|75%,766/1027|0/4accepted;EN[31, 26],FI[20, 25]/261;nullclean|600s refill;1440s annealer|
 |2026-11-17 /1366|unchanged 1298 plus frozen 1360 rule; names unknown, 83 cards|75%, 766/1027|EN 0/2, FI 0/2; null 0/2 accepted|1,440s|
 |2026-11-17 /1361|unchanged 1298 long job, 29 cards|50%, 511/1027|Fresh 3/4 pass; both nulls clean|14 worker-hours/case|
@@ -24,4 +25,6 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - [step1372](notes/GRADE1362_20261117.md): The fresh BANK2 gate at three-eighths known text failed with one exact Finnish recovery out of four plants, while the null stayed unreadable. We sealed and independently checked the outputs, then prepared and requested the unchanged English PORTFOLIO continuation after its restart and resource-guard smoke passed.
 
-NEXT: Index the 83-card legal rows by forced support sites, verify exact toy text-set equality, and retest full-prefix completion on the same open development plants.
+- [step1373](notes/BANKBEST_20261117.md): Neither EN1 nor FI_a produced a certified text at 3/8, and the larger-frontier EN1 diagnostic also abstained. The failed pilot gate stopped main, 25%, null and fresh runs; the pinned FI_a and EN1 banks each lack a used true row, so no clean-null or recovery-gate credit is claimed.
+
+NEXT: Test emission-directed branching in the indexed solver, preserving exhaustive toy text sets, on the same open 83-card development plants and null.

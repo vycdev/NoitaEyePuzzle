@@ -1,0 +1,56 @@
+{
+  "status": "UNRESOLVED_ALLOWLIST",
+  "training_works": [
+    {
+      "id": "PG:74880",
+      "language": "en",
+      "title": null
+    },
+    {
+      "id": "PG:74888",
+      "language": "en",
+      "title": null
+    },
+    {
+      "id": "PG:74896",
+      "language": "en",
+      "title": null
+    },
+    {
+      "id": "PG:11940",
+      "language": "fi",
+      "title": "Seitsemän veljestä"
+    },
+    {
+      "id": "PG:36190",
+      "language": "fi",
+      "title": "Välskärin kertomuksia 1"
+    }
+  ],
+  "training_evidence": "notes/LMBEST_20261117.md and scripts/lb1370_run.py/finish.py; S table hashes pinned before runs",
+  "plant_sources": [
+    {
+      "language": "en",
+      "plant": "generated/d83_1366/inputs/en75.json",
+      "source_packet": {
+        "bytes": 20423,
+        "path": "generated/rg1346/answers/en0_r716.json",
+        "sha256": "51401c171e8e2e1cb10736e4d6e6645b3420482041700e39512d02f211af311a"
+      },
+      "whole_work_provenance": "not present in allowed input packet"
+    },
+    {
+      "language": "fi",
+      "plant": "generated/d83_1366/inputs/fi75.json",
+      "source_packet": {
+        "bytes": 20426,
+        "path": "generated/rg1346/answers/fi0_r716.json",
+        "sha256": "e647c04a7754646aafde61744ae8c89f6e49f3191fd89e9c2b40460c657b5bd9"
+      },
+      "whole_work_provenance": "not present in allowed input packet"
+    }
+  ],
+  "reason": "The task read-only allowlist omits both whole-work source registries and the rg1346 source packets; the allowed DECK83 answers preserve packet hashes but no work IDs/titles. No forbidden lineage file was opened. Cannot prove work alias disjointness or choose exclusions from the allowed files.",
+  "effect": "All runs remain open-development diagnostics; no fresh gate or handoff may claim alias clearance. No demonstrated overlap, so S unchanged. This is an input-provenance limitation, not a solver-stage failure.",
+  "allowed_ledger_audit": "notes/IDEAS.md traces1346 to1338 reused practice plants and1283 source-disjoint v2, but gives no whole-work IDs for en0/fi0; exact lineage packets/registries remain outside the read allowlist."
+}

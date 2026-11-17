@@ -1,0 +1,22 @@
+{
+  "awake_seconds": 1939.7046691669966,
+  "baseline": {
+    "en75": {
+      "emissions": 88,
+      "names": 83,
+      "rows": 7
+    },
+    "fi75": {
+      "emissions": 42,
+      "names": 7,
+      "rows": 5
+    }
+  },
+  "budget": 1200,
+  "frontier_bytes": 1073741824,
+  "frontier_states": 100000,
+  "reason": "English B fixes8 rows versus prior7 while emissions remain88; this triggers the requested diagnostic even if no emission gain appears.",
+  "rule": "B went deeper means any recorded deepest-partial metric exceeds1371: emissions, fixed rows, or fixed names. No answer accuracy used. Choose lexicographically greatest(emission gain,row gain,name gain),tieEN.",
+  "stage1_english_sealed": true,
+  "utc": "2026-11-17T14:56:21.709223+00:00"
+}

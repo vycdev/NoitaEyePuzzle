@@ -1,3 +1,30 @@
+<!-- BEGIN_DAILY_INDEX83_1375 -->
+## Daily summary — November 17, 2026, step 1375
+
+We indexed the legal card moves to speed up exact searches on synthetic English and Finnish messages with eighty-three cards.
+The small puzzle, supplied-move controls, and one thousand comparisons of partial search states passed their correctness checks.
+The indexed method visited about 62.5 times as many search nodes per second in the paired short comparison.
+With three quarters of each message given, the full blank searches accepted 0 plant texts, while both shuffled-control searches stayed unaccepted.
+Readable complete text appeared in controls with moves provided, and the next useful test is to choose card moves by the next unexplained symbol.
+<!-- END_DAILY_INDEX83_1375 -->
+
+<!-- BEGIN_INDEX83_1375 -->
+## Step 1375 — INDEX83
+
+|Date / Tier 1 / ID|Hypothesis and expected observation / test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1375-CORRECT|Touched-site incidence preserves exact card-move propagation and certified texts.|PASS: seven-card original/DFS/best-first sets 2=2=2; true-row oracle 1027/1027, wrong prefix UNSAT; EN/FI all-nine round trips; 1,000 full-domain letter-boundary comparisons. 62.54× paired 60s node rate; 90,576,240 index bytes. [Report](INDEX83_20261117.md).|
+|2026-11-17 /1375-BLANK|Indexing and frozen language ordering certify a 98% text from blank 83-card rows and names.|NOTHING within cap: certified counts [0, 0, 0, 0, 0, 0]; best accuracy N/A in every call; accepted plants 0/4; null 0/2; 600s/call. No family exclusion or owner-gate credit.|
+|2026-11-17 /1375-LADDER|Supplied 20/13 rows reveal distance from the solvable regime.|ladder20_en: 238 texts, best/worst 1027/1021, abstained; ladder20_fi: 1 texts, best/worst 1027/1027, accepted; ladder13_en: 0 texts, best/worst —, abstained; ladder13_fi: 0 texts, best/worst —, abstained; 300s ceiling/call. Larger-frontier diagnostic: 0 texts / 88 emissions,1200s.|
+|2026-11-17 /1375-PROVENANCE|Training and plant whole works have no aliases in common.|UNCLEAR: S works identified; allowed DECK83 answers retain source packet hashes without work identities. Whole-work alias clearance blocked by exact read allowlist; no forbidden lineage read, no fresh gate/handoff.|
+
+|Date|Step|Solver|Version|Known fraction|Dev result|Budget per call|
+|---|---|---|---|---|---|---|
+|2026-11-17|1375|indexed exact refill, DFS / frozen1370 best-first|names unknown, 83 cards|75%,766/1027|certificates [0, 0, 0, 0, 0, 0]; accepted 0/4; null 0/2|600s; true-row 20/13 ladder 300s; conditional larger-frontier 1200s|
+
+NEXT: Test emission-directed branching in the indexed solver, preserving exhaustive toy text sets, on the same open 83-card development plants and null.
+<!-- END_INDEX83_1375 -->
+
 <!-- BEGIN_DAILY_PREFIX83_1371 -->
 ## Daily summary — November 17, 2026, step1371
 
@@ -30124,3 +30151,13 @@ The fresh BANK2 gate at three-eighths known text failed with one exact Finnish r
 |2026-11-17|1372|unchanged1298 plus1360 frozen input-only portfolio rule|29cards,L1249,threshold-2.46|7/16,449/1027|ACCEPTED 2026-11-17T14:07:14+00:00;2prior FI passes,English answers remain sealed|1200/restart;fresh0_en22,fresh1_en23remaining|
 
 NEXT: Grade the sealed PORTFOLIO English continuation after it finishes, preserving its frozen acceptance rule and answer separation.
+
+
+<!-- FOLDED_step1373_IDEAS_ROWS -->
+# Step 1373 Tier 1 handoff
+
+|Tier|Task|Result|Scope / receipt|
+|---|---|---|---|
+|1|BANKBEST frozen 1370 decoder on 1358/1363 dev banks|3/8 pilot 0/2, main not run;25% not run; Stage 1 STOP|29-card L1249, names unknown/readers supplied; 1900 nominal worker-s; notes/BANKBEST_20261117.md; results/bankbest_1373_20261117/|
+
+Neither EN1 nor FI_a produced a certified text at 3/8, and the larger-frontier EN1 diagnostic also abstained. The failed pilot gate stopped main, 25%, null and fresh runs; the pinned FI_a and EN1 banks each lack a used true row, so no clean-null or recovery-gate credit is claimed.
