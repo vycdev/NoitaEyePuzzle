@@ -6,6 +6,7 @@
   },
   "allocation": "Waves of up to2: reserve one slot for null in waves1,3,5 (exactly3 null restarts even if accepted); other slots from persistent round-robin plant queue in manifest order, removing accepted plants between waves. No duplicate plant within a wave unless only one unresolved remains. Run all planned nulls even if plant gate already reached; stop after >=3 validated accepted plants plus3 nulls, or cannot launch full1200s wave before close reserve.",
   "budget": "14400 awake seconds overall; no wave launches after elapsed+1200>12900;1200s includes relaxation/import/round/search; no warm-start or snapshot selection; endpoint only",
+  "budget_max_restarts": 30,
   "cases": [
     {
       "answer": {
@@ -69,19 +70,20 @@
       "tag": "fresh_null_en"
     }
   ],
+  "clarification": "Final execution wrapper pinned before any fresh call. Initial development candidate and premature STOP label preserved with correction; final threshold -2.46 separates every75dev endpoint. Null waves1,3,5. At undecided close leave all unresolved answers sealed; accepted plants only are evaluated. No actual Eye-input authorization claimed from this practice deck.",
   "dev_separation": {
-    "bytes": 72546,
+    "bytes": 72539,
     "path": "results/portfolio_1360_20261117/DEV_SEPARATION.json",
-    "sha256": "e4f1f38acd3cab17c55c6ae7f17427b0f6f8d02c1ed98afb72dbfd3fd08810cb"
+    "sha256": "7ae2b5a54e7bec651a41e5d19acaeb87c666a3173f9e5f3aac64f6f9b32852a0"
   },
   "driver_source": {
-    "bytes": 11307,
+    "bytes": 11315,
     "path": "scripts/pf1360_run.py",
-    "sha256": "e6e6634f482ba517153fe91adffbaf743b6634105032e19142086c2bac3e3844"
+    "sha256": "c53a75230b97c55246028f9f64edf96a02f804f07aeb4fad6c41610f17c9ac92"
   },
   "family": "L1249,29 cards,27 letters including space,supplied readers floor(29x/27),reset per message,unknown names and moves",
   "fresh_answers_parsed": false,
-  "frozen_utc": "2026-11-17T07:19:21.073508+00:00",
+  "frozen_utc": "2026-11-17T07:21:06.165311+00:00",
   "gate": ">=3/4 accepted and graded>=1007/1027, all residuals certified equivalent by legal planted+recovered witnesses for exact ciphertext; null3/3unaccepted and unreadable. Gate assessed at29card practice scope only; no Eye run.",
   "handoff_cap_per_unresolved_plant": 30,
   "known": 449,
@@ -147,7 +149,12 @@
       "sha256": "0772e5a52620b4b26df69af9e159e39689f35509f0cfe18b28f078b7ed5e2abf"
     }
   ],
-  "rule": "assess() in pinned pf1360_common.py; legal full physical certificate, exact all-nine re-encryption, suffix LM mean >= -3.5",
+  "portfolio_source": {
+    "bytes": 9834,
+    "path": "scripts/pf1360_portfolio.py",
+    "sha256": "16aafe69199acdd378cb33649c1f81e07600ea75ec0217634bfa7e93b63cb626"
+  },
+  "rule": "legal full physical certificate, exact all-nine re-encryption, suffix conditional frozen4gram LM mean >= -2.46 in packet language",
   "seal": "Commit each wave outputs and input-only decisions before accepted-answer reveal. Unresolved plants stay sealed if undecided; no accuracy-driven continuation or rule tuning.",
   "seconds_per_restart": 1200,
   "seeds": {

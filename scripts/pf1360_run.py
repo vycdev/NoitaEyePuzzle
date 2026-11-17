@@ -93,7 +93,7 @@ def pilot():
     go=not errors
     min_good=min(r['suffix_mean'] for r in good);max_bad=max(r['suffix_mean'] for r in bad)
     margin=dict(min_good_suffix_mean=min_good,max_bad_suffix_mean=max_bad,raw_lm_separation=min_good-max_bad,good_above_threshold=min_good-threshold,bad_below_threshold=threshold-max_bad,threshold=threshold,certified_bad_max=max((r['suffix_mean'] for r in bad if r['certified']),default=None))
-    dump('DEV_SEPARATION',dict(status='GO' if go else 'STOP',rule='legal complete all-nine physical certificate and exact re-encryption; suffix conditional frozen 4gram LM mean >= -3.5 in packet language',threshold=threshold,rows=rows,total=len(rows),good=len(good),bad=len(bad),null_states=sum(r['correct'] is None for r in rows),errors=errors,margin=margin,seconds=clock('stage1_pilot_after')-begin,fresh_answers_parsed=False,development_only=True))
+    dump('DEV_SEPARATION',dict(status='GO' if go else 'STOP',rule=f'legal complete all-nine physical certificate and exact re-encryption; suffix conditional frozen 4gram LM mean >= {threshold} in packet language',threshold=threshold,rows=rows,total=len(rows),good=len(good),bad=len(bad),null_states=sum(r['correct'] is None for r in rows),errors=errors,margin=margin,seconds=clock('stage1_pilot_after')-begin,fresh_answers_parsed=False,development_only=True))
     assert clock('stage1_pilot_check')-begin<=2400
     if not go:
         dump('STAGE1',dict(status='STOP',reason='Development acceptance overlaps accuracy/null classes',errors=errors,margin=margin));checkpoint('Stage 1 STOP development accept overlap');return

@@ -1,0 +1,321 @@
+{
+  "accept_rule_source": {
+    "bytes": 4857,
+    "path": "scripts/pf1360_common.py",
+    "sha256": "3748b17b41087c583fafd0b736f28ca59320ddf4ed95f56026848dfaa5af6294"
+  },
+  "allocation": "Waves of up to2: reserve one slot for null in waves1,3,5 (exactly3 null restarts even if accepted); other slots from persistent round-robin plant queue in manifest order, removing accepted plants between waves. No duplicate plant within a wave unless only one unresolved remains. Run all planned nulls even if plant gate already reached; stop after >=3 validated accepted plants plus3 nulls, or cannot launch full1200s wave before close reserve.",
+  "budget": "14400 awake seconds overall; no wave launches after elapsed+1200>12900;1200s includes relaxation/import/round/search; no warm-start or snapshot selection; endpoint only",
+  "cases": [
+    {
+      "answer": {
+        "bytes": 20418,
+        "path": "generated/cs1356/answers/fresh0_en.json",
+        "sha256": "2393014d2d7c334af95fe769689a81fcbbee046b25ccaad35bab4f1783fe03cf"
+      },
+      "input": {
+        "bytes": 21699,
+        "path": "generated/cs1356/inputs/fresh0_en.json",
+        "sha256": "c0326d0ba1a2b93e80ff1e3aa31040e8ff823c892ea8b39d5f5aa22edabcb2db"
+      },
+      "tag": "fresh0_en"
+    },
+    {
+      "answer": {
+        "bytes": 20447,
+        "path": "generated/cs1356/answers/fresh1_en.json",
+        "sha256": "2dceefa7c2a56bcde894d76a8da9734eed6813a1e0a034c2ebb6f81090bd0b66"
+      },
+      "input": {
+        "bytes": 21702,
+        "path": "generated/cs1356/inputs/fresh1_en.json",
+        "sha256": "69c453b2bb7cdf621b3a2c8e788b5401de24a4d6fbf2d0c4d800d65922f3d27f"
+      },
+      "tag": "fresh1_en"
+    },
+    {
+      "answer": {
+        "bytes": 20453,
+        "path": "generated/cs1356/answers/fresh2_fi.json",
+        "sha256": "13f7cd9e4b34589313e86eaacd7a6228707032d04c273da0db3c014450e41f37"
+      },
+      "input": {
+        "bytes": 21730,
+        "path": "generated/cs1356/inputs/fresh2_fi.json",
+        "sha256": "6ad7a55ed37f24c956ae842451538b559b25d47851431fb5d0f9cb52f32e72bb"
+      },
+      "tag": "fresh2_fi"
+    },
+    {
+      "answer": {
+        "bytes": 20459,
+        "path": "generated/cs1356/answers/fresh3_fi.json",
+        "sha256": "b7da7926eb6c6debf23bdcfc2d4e8b57a79cb935a21f429bef702b5bdfd1b791"
+      },
+      "input": {
+        "bytes": 21748,
+        "path": "generated/cs1356/inputs/fresh3_fi.json",
+        "sha256": "bff6f99184f17123240600e056df4a9480942bc1b38f1b3e4b96e7e55c16b622"
+      },
+      "tag": "fresh3_fi"
+    },
+    {
+      "input": {
+        "bytes": 21702,
+        "path": "generated/cs1356/inputs/fresh_null_en.json",
+        "sha256": "c852ee4c37af56d18b4ff0c7a52cb868683983da27535e3c155ddb3d869ec6bb"
+      },
+      "matched_to": "fresh1_en",
+      "tag": "fresh_null_en"
+    }
+  ],
+  "dev_separation": {
+    "bytes": 72546,
+    "path": "results/portfolio_1360_20261117/DEV_SEPARATION.json",
+    "sha256": "e4f1f38acd3cab17c55c6ae7f17427b0f6f8d02c1ed98afb72dbfd3fd08810cb"
+  },
+  "driver_source": {
+    "bytes": 11307,
+    "path": "scripts/pf1360_run.py",
+    "sha256": "e6e6634f482ba517153fe91adffbaf743b6634105032e19142086c2bac3e3844"
+  },
+  "family": "L1249,29 cards,27 letters including space,supplied readers floor(29x/27),reset per message,unknown names and moves",
+  "fresh_answers_parsed": false,
+  "frozen_utc": "2026-11-17T07:19:21.073508+00:00",
+  "gate": ">=3/4 accepted and graded>=1007/1027, all residuals certified equivalent by legal planted+recovered witnesses for exact ciphertext; null3/3unaccepted and unreadable. Gate assessed at29card practice scope only; no Eye run.",
+  "handoff_cap_per_unresolved_plant": 30,
+  "known": 449,
+  "null_waves": [
+    1,
+    3,
+    5
+  ],
+  "pins": [
+    {
+      "bytes": 96504,
+      "path": "generated/pf1360/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/pf1360/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/pf1360/lm_en.npz",
+      "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/pf1360/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/pf1360/lm_fi.npz",
+      "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1298_child.py",
+      "sha256": "85dcb32be1b095cc159f8f90571c33618a3358ffe201cc9f64c5672431c399c3"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 3490,
+      "path": "scripts/tq1283_child.py",
+      "sha256": "0772e5a52620b4b26df69af9e159e39689f35509f0cfe18b28f078b7ed5e2abf"
+    }
+  ],
+  "rule": "assess() in pinned pf1360_common.py; legal full physical certificate, exact all-nine re-encryption, suffix LM mean >= -3.5",
+  "seal": "Commit each wave outputs and input-only decisions before accepted-answer reveal. Unresolved plants stay sealed if undecided; no accuracy-driven continuation or rule tuning.",
+  "seconds_per_restart": 1200,
+  "seeds": {
+    "fresh0_en": [
+      136000001,
+      136000002,
+      136000003,
+      136000004,
+      136000005,
+      136000006,
+      136000007,
+      136000008,
+      136000009,
+      136000010,
+      136000011,
+      136000012,
+      136000013,
+      136000014,
+      136000015,
+      136000016,
+      136000017,
+      136000018,
+      136000019,
+      136000020,
+      136000021,
+      136000022,
+      136000023,
+      136000024,
+      136000025,
+      136000026,
+      136000027,
+      136000028,
+      136000029,
+      136000030
+    ],
+    "fresh1_en": [
+      136010001,
+      136010002,
+      136010003,
+      136010004,
+      136010005,
+      136010006,
+      136010007,
+      136010008,
+      136010009,
+      136010010,
+      136010011,
+      136010012,
+      136010013,
+      136010014,
+      136010015,
+      136010016,
+      136010017,
+      136010018,
+      136010019,
+      136010020,
+      136010021,
+      136010022,
+      136010023,
+      136010024,
+      136010025,
+      136010026,
+      136010027,
+      136010028,
+      136010029,
+      136010030
+    ],
+    "fresh2_fi": [
+      136020001,
+      136020002,
+      136020003,
+      136020004,
+      136020005,
+      136020006,
+      136020007,
+      136020008,
+      136020009,
+      136020010,
+      136020011,
+      136020012,
+      136020013,
+      136020014,
+      136020015,
+      136020016,
+      136020017,
+      136020018,
+      136020019,
+      136020020,
+      136020021,
+      136020022,
+      136020023,
+      136020024,
+      136020025,
+      136020026,
+      136020027,
+      136020028,
+      136020029,
+      136020030
+    ],
+    "fresh3_fi": [
+      136030001,
+      136030002,
+      136030003,
+      136030004,
+      136030005,
+      136030006,
+      136030007,
+      136030008,
+      136030009,
+      136030010,
+      136030011,
+      136030012,
+      136030013,
+      136030014,
+      136030015,
+      136030016,
+      136030017,
+      136030018,
+      136030019,
+      136030020,
+      136030021,
+      136030022,
+      136030023,
+      136030024,
+      136030025,
+      136030026,
+      136030027,
+      136030028,
+      136030029,
+      136030030
+    ],
+    "fresh_null_en": [
+      136040001,
+      136040002,
+      136040003,
+      136040004,
+      136040005,
+      136040006,
+      136040007,
+      136040008,
+      136040009,
+      136040010,
+      136040011,
+      136040012,
+      136040013,
+      136040014,
+      136040015,
+      136040016,
+      136040017,
+      136040018,
+      136040019,
+      136040020,
+      136040021,
+      136040022,
+      136040023,
+      136040024,
+      136040025,
+      136040026,
+      136040027,
+      136040028,
+      136040029,
+      136040030
+    ]
+  },
+  "stage1_start_awake": 227.0589756249683,
+  "status": "GO",
+  "threads_each": 1,
+  "threshold": -2.46,
+  "total": 1027,
+  "workers": 2
+}
