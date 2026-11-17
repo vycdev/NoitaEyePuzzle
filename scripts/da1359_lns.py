@@ -62,7 +62,7 @@ def run():
         refs=[m['path'] for tag in blockseal['references'] for m in pp['members'] if m['tag']==tag]
         jobs.append(dict(tag=s['tag']+'_disagree',packet=s['packet'],state=s['state'],selector=s1['winner'],references=refs,seed=135930000+i*100,cap=900))
     nullstate=f['states'][3];en1=next(p for p in seals['panels'] if p['plant']=='en1_r716')
-    jobs.append(dict(tag='null_en1_disagree',packet='generated/ln1350/inputs/null_en1.json',state=nullstate['state'],selector=s1['winner'],references=[m['path'] for m in en1['members']],seed=135931000,cap=540))
+    jobs.append(dict(tag='null_en1_disagree',packet='generated/ln1350/inputs/null_en1.json',state=nullstate['state'],selector=s1['winner'],references=[m['path'] for m in en1['members'] if m['path']!=nullstate['state']],seed=135931000,cap=540))
     dump('STAGE2_JOBS',dict(jobs=jobs,start_monotonic=start,control='six historical1350v2 arms, fresh controls unrun unless time permits'))
     active=[];pending=jobs[:];done=[]
     try:
