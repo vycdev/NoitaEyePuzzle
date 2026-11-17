@@ -22,4 +22,6 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - [step1370](notes/LMBEST_20261117.md): The true text ranks first under both scores on both Stage 0 sets, and best-first returns both oracle texts exactly. Both DFS controls also pass the 98% rule, so the differential gate fails and full-bank recovery remains untested; no Eye input or fresh plant was accessed.
 
+- [step1372](notes/GRADE1362_20261117.md): The fresh BANK2 gate at three-eighths known text failed with one exact Finnish recovery out of four plants, while the null stayed unreadable. We sealed and independently checked the outputs, then prepared and requested the unchanged English PORTFOLIO continuation after its restart and resource-guard smoke passed.
+
 NEXT: Index the 83-card legal rows by forced support sites, verify exact toy text-set equality, and retest full-prefix completion on the same open development plants.
