@@ -51,17 +51,19 @@ def timed(cmd,label,timeout=120,**kw):
     assert rc==0,(label,rc)
 def checkpoint(label):
     clock('checkpoint_'+label)
-    paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('rw1351_*.py')]+['results/rowgate_1351_20261117']
+    paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('rw1351_*') if p.is_file()]+['results/rowgate_1351_20261117']
     for p in ('notes/ROWGATE_20261117.md','notes/pending/step1351_IDEAS_ROWS.md'):
         if (ROOT/p).exists():paths.append(p)
-    timed(['git','add','--',*paths],'git_add')
-    timed([PY,'scripts/check_artifact_budget.py'],'artifact_budget')
-    timed(['git','diff','--cached','--check'],'diff_check')
+    # Stage boundaries have no live workers. Avoid writing the tracked trace
+    # after staging, so a concurrent-lane push rejection can rebase cleanly.
+    subprocess.run(['git','add','--',*paths],check=True,timeout=60)
+    subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True,timeout=60)
+    subprocess.run(['git','diff','--cached','--check'],check=True,timeout=60)
     if subprocess.run(['git','diff','--cached','--quiet']).returncode:
-        timed(['git','-c','pack.threads=1','commit','-m','ROWGATE1351: '+label],'commit')
+        subprocess.run(['git','-c','pack.threads=1','commit','-m','ROWGATE1351: '+label],check=True,timeout=60)
     for _ in range(12):
         if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60).returncode==0:return
-        timed(['git','-c','pack.threads=1','pull','--rebase','origin','main'],'rebase',timeout=60)
+        subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)
     raise RuntimeError('PUSH_FAILED')
 def solver_functions():
     from scipy.optimize import linear_sum_assignment
@@ -100,7 +102,7 @@ def stage0():
     for field,name in (('binary','search'),('recombination_binary','recombine')):
         src=ROOT/FREEZE[field]['path'];expected=FREEZE[field]
         assert pin(src)==expected,(field,pin(src))
-        shutil.copyfile(src,G/name);assert pin(G/name)['sha256']==expected['sha256']
+        shutil.copy2(src,G/name);assert pin(G/name)['sha256']==expected['sha256']
         pins.append(dict(expected=expected,local=pin(G/name)))
     deps=read(ROOT/'results/tctime_1298_20261111/PROTOCOL.json')['pins']
     for row in deps:assert pin(ROOT/row['path'])==row

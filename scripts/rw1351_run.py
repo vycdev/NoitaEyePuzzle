@@ -34,8 +34,19 @@ def worker():
         seed=FREEZE['fresh_seed_namespace']['pool'][index][j]
         op=G/f'outputs/{tag}_pool{j}.json';assert not op.exists()
         clock('pool_before',True,tag=tag,restart=j,cap=cap,seed=seed)
-        os.environ['TT1298_STARTED_MONO']=str(time.monotonic())
-        solve(G/f'inputs/{tag}.json',op,cap,seed)
+        repair=R/f'REPAIR_{tag}.json'
+        if j==0 and repair.exists():
+            # Infrastructure continuation: the original prefix preparation is
+            # preserved; all repair/idle time remains inside its original cap.
+            receipt=read(repair);os.environ['TT1298_STARTED_MONO']=str(receipt['original_started_monotonic'])
+            stem=op.with_suffix('');warm=Path(str(stem)+'.warm')
+            timed([G/'search','--round',str(stem)+'.soft.txt',warm],'repaired_round_'+tag,timeout=30)
+            vals=list(map(int,warm.read_text().split()));key=dict(q=vals[:29],T=[vals[29+k*29:29+(k+1)*29] for k in range(27)])
+            assert legal(key,29);wp=Path(str(stem)+'.prepared_key.json');write(wp,dict(key=key))
+            solve(G/f'inputs/{tag}.json',op,cap,seed,wp)
+        else:
+            os.environ['TT1298_STARTED_MONO']=str(time.monotonic())
+            solve(G/f'inputs/{tag}.json',op,cap,seed)
         event('OUTPUT_SEALS',dict(tag=tag,component='pool',restart=j,output=pin(op)))
         event('JOBS',dict(tag=tag,component='pool',restart=j,seed=seed,cap=cap,seconds=read(op)['seconds']))
         paths.append(op)
@@ -52,13 +63,6 @@ def worker():
     components=paths+[G/f'outputs/recombine_{tag}_{s}.json' for s in ('top0','top1','polish0','polish1')]
     dump('SEALED_'+tag,dict(tag=tag,sealed_utc=utc(),final=pin(final),components=[pin(p) for p in components],pool=pin(pool),full_pipeline_seconds=out['full_pipeline_seconds'],nominal_worker_seconds=6180))
     clock('worker_after',tag=tag)
-    recomb=G/f'outputs/recombine_{tag}.json'
-    p=read(G/f'inputs/{tag}.json');best=select(p,paths+[recomb]);out=dict(best[3]);out['selected_pipeline_component']=best[2]
-    out['total_pipeline_seconds']=time.monotonic()-started
-    final=G/f'outputs/{tag}_FINAL.json';write(final,out)
-    components=paths+[recomb]+[G/f'outputs/recombine_{tag}{suffix}.json' for suffix in ('_top0','_polish0','_top1','_polish1')]
-    dump('SEALED_'+tag,dict(sealed_utc=utc(),tag=tag,final=pin(final),components=[pin(p) for p in components],pool=pin(pool),nominal_worker_seconds=6180,actual_pipeline_seconds=out['total_pipeline_seconds']))
-    clock('worker_after',tag=tag)
 def lm_score(text,lang):
     with np.load(G/f'lm_{lang}.npz') as z:tables={k:z[k] for k in z}
     return sum(float(tables[f'lp{min(i+1,4)}'][tuple(row[max(0,i-3):i+1])]) for row in text for i in range(len(row)))
@@ -70,6 +74,19 @@ def grade_one(p,a,path):
     equivalence=c and encrypt(a['plaintext'],a['key'],29)==p['ciphertext']
     assert abs(lm_score(o['plaintext'],p['language'])-o['lm'])<1e-7
     return dict(correct=correct,physical_certificate=c,certified=bool(c and correct>=1007 and equivalence),residual=1027-correct,equivalence_certified=equivalence,objective=o['objective'],output=pin(path))
+def expanded_coverage(p,a,tag,expected_union):
+    binary=G/'coverage_oracle'
+    if not binary.exists():timed(['clang++','-O3','-std=c++17',ROOT/'scripts/rw1351_coverage.cpp','-o',binary],'build_postseal_coverage',timeout=120)
+    numbers=[29,27,9,*p['readers'],*a['key']['q'],*sum(a['key']['T'],[])]
+    for pt,ct in zip(a['plaintext'],p['ciphertext']):numbers += [len(pt),*pt,*ct]
+    numbers += [6]
+    for j in range(6):numbers+=sum(read(G/f'outputs/{tag}_pool{j}.json')['key']['T'],[])
+    ip=G/f'outputs/{tag}_coverage_oracle.in';ip.write_text(' '.join(map(str,numbers))+'\n')
+    op=G/f'outputs/{tag}_coverage_oracle.json'
+    with op.open('w') as fd:timed([binary,ip],'postseal_coverage_'+tag,timeout=120,stdout=fd)
+    v=read(op);assert v['original_equivalent_rows']==sorted(expected_union),('INDEPENDENT_POOL_COVERAGE_MISMATCH',tag)
+    v.update(oracle_only=True,seconds_cap=120,source=pin(ROOT/'scripts/rw1351_coverage.cpp'),definition='Every original pooled row and legal one-position-transposition conjugate, deduplicated exactly as frozen. A row counts iff it encrypts every planted message identically when substituted into the otherwise planted key. No solver feedback.')
+    return v
 def grade_case(tag):
     clock('grade_before',tag=tag)
     seal=read(R/f'SEALED_{tag}.json')
@@ -83,20 +100,25 @@ def grade_case(tag):
     rec=grade_one(p,a,G/f'outputs/recombine_{tag}.json')
     components={name:grade_one(p,a,G/f'outputs/recombine_{tag}_{name}.json') for name in ('top0','top1','polish0','polish1')}
     final=grade_one(p,a,G/f'outputs/{tag}_FINAL.json')
+    expanded=expanded_coverage(p,a,tag,union)
     result=dict(tag=tag,graded_utc=utc(),final=final,pool=pool,pool_only=grade_one(p,a,Path(common[2])),single_restart_certified=any(v['certified'] for v in pool),pool_union_rows=sorted(union),pool_union_coverage=len(union),pool_union_denominator=26,pool_coverage_curve=curve,recombined_with_polish=rec,components=components,
         recombination_added_certificate=any(v['certified'] for k,v in components.items() if k.startswith('top')) and not any(v['certified'] for v in pool),
         polish_added_certificate=rec['certified'] and not any(v['certified'] for k,v in components.items() if k.startswith('top')),
-        failure_component=None if final['certified'] else ('coverage_present_but_recombination_missed' if len(union)==26 else 'original_pool_coverage_too_low'),
+        expanded_bank=expanded,
+        failure_component=None if final['certified'] else ('coverage_present_but_recombination_missed' if len(expanded['expanded_equivalent_rows'])==26 else 'expanded_candidate_coverage_too_low'),
         coverage_caveat='Conditional row equivalence with remaining planted key. Incomplete original-pool coverage does not prove absence from the expanded legal-neighbour bank.')
     dump('GRADE_'+tag,result);clock('grade_after',tag=tag)
     print(json.dumps(dict(tag=tag,certified=final['certified'],correct=final['correct'],coverage=len(union),pool_only=result['pool_only']['correct'])),flush=True)
     return result
 def pair(tags,label):
     clock(label+'_before',True);live=[]
+    if all((R/f'SEALED_{tag}.json').exists() for tag in tags):
+        checkpoint(label+' retained outputs sealed; no solver recall')
+        return [read(R/f'GRADE_{tag}.json') if (R/f'GRADE_{tag}.json').exists() else grade_null(tag) if tag=='null' else grade_case(tag) for tag in tags]
     try:
         for tag in tags:
             clock('launch_case',True,tag=tag)
-            fd=(G/f'outputs/{tag}.log').open('w');start=time.monotonic()
+            fd=(G/f'outputs/{tag}.log').open('a');start=time.monotonic()
             cmd=[PY,'-B',ROOT/'scripts/rw1351_run.py','worker',tag]
             p=subprocess.Popen(list(map(str,cmd)),stdout=fd,stderr=subprocess.STDOUT,start_new_session=True)
             event('CHILDREN',dict(event='launch',label=tag,pid=p.pid,argv=list(map(str,cmd))))
