@@ -8,7 +8,9 @@ ROOT=Path(__file__).resolve().parents[1];G=ROOT/'generated/ln1350';R=ROOT/'resul
 ABC='abcdefghijklmnopqrstuvwxyz '
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
 def defs(path,names,ns):
-    nodes=[n for n in ast.parse(Path(path).read_text()).body if isinstance(n,(ast.FunctionDef,ast.ClassDef)) and n.name in names]
+    source=Path(path).read_text()
+    if Path(path).name=="tq1283_replay.py":source=source.replace('''np.load(G/f'lm_{packet["language"]}.npz')''', 'tables_for(packet["language"])')
+    nodes=[n for n in ast.parse(source).body if isinstance(n,(ast.FunctionDef,ast.ClassDef)) and n.name in names]
     assert {n.name for n in nodes}==set(names)
     exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),ns)
 defs(ROOT/'scripts/tq1283_common.py',{'utc','read','write','dump','pin','event','readers','inverse','defect','legal','keygen','encrypt','decrypt','certificate'},globals())
@@ -23,7 +25,7 @@ def clock(stage,launch=False):
 
 def checkpoint(label):
     clock('checkpoint_'+label)
-    subprocess.run(['git','add','--','scripts/ln1350_run.py','scripts/ln1350_refill.cpp','results/lnsrepair_1350_20261117'],check=True)
+    subprocess.run(['git','add','--','scripts/ln1350_run.py','scripts/ln1350_refill.cpp','scripts/ln1350_lns.py','results/lnsrepair_1350_20261117'],check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
     subprocess.run(['git','diff','--cached','--check'],check=True)
     if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','LNSREPAIR1350: '+label],check=True)
@@ -32,8 +34,13 @@ def checkpoint(label):
         subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True,timeout=60)
     raise RuntimeError('PUSH_FAILED')
 
+_TABLES={}
+def tables_for(language):
+    if language not in _TABLES:
+        with np.load(G/f'lm_{language}.npz') as data:_TABLES[language]={k:data[k] for k in data.files}
+    return _TABLES[language]
 def lm_score(text,language='en'):
-    tables=np.load(G/f'lm_{language}.npz')
+    tables=tables_for(language)
     return sum(float(tables[f'lp{min(t+1,4)}'][tuple(row[max(0,t-3):t+1])]) for row in text for t in range(len(row)))
 def grade(p,ans,out):
     key=out['key'];text=out['plaintext'];assert legal(key,p['n'],p['a'])
@@ -102,6 +109,15 @@ def batch(configs):
             if c.poll() is None:c.kill()
             c.wait();fd.close();event('CHILDREN',dict(event='reap',tag=cfg['tag'],pid=c.pid,returncode=c.returncode,exception=True))
     return records
+
+def setup():
+    for name in ('tmp','cache','inputs','outputs','books','answers'):(G/name).mkdir(parents=True,exist_ok=True)
+    (G/'.gitignore').write_text('*\n');R.mkdir(parents=True,exist_ok=True)
+    if not (R/'START.json').exists():dump('START',dict(start_utc=utc(),start_monotonic=time.monotonic(),hard_cap_seconds=14400,free_bytes=shutil.disk_usage(ROOT).free,synthetic_only=True))
+    clock('timed_refill_build_before',True);expected=pin(G/'refill')['sha256'] if (G/'refill').exists() else None;beg=time.monotonic()
+    subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/ln1350_refill.cpp'),'-o',str(G/'refill')],check=True,timeout=120)
+    if expected:assert pin(G/'refill')['sha256']==expected
+    dump('BUILD',dict(status='PASS',source=pin(ROOT/'scripts/ln1350_refill.cpp'),binary=pin(G/'refill'),seconds=time.monotonic()-beg,hard_timeout_seconds=120,identical_to_tested_binary=bool(expected)))
 
 def stage0a():
     clock('stage0_before',True)
