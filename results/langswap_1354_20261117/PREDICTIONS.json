@@ -1,0 +1,142 @@
+{
+  "LM": "Negative unchanged language-specific log probability /1027, per-message resets; between-language scales are descriptive",
+  "analysis": "Within-step label permutation for each of 8 features; two-sided absolute sum of within-step centered feature times certificate; exact if <=200000 joint assignments, otherwise 99999 seeded permutations with plus-one p. Runs reused by receipts are dependent; no causal conclusion.",
+  "feature_count": 8,
+  "features": [
+    {
+      "direction": "higher predicts success",
+      "name": "distinct_letters"
+    },
+    {
+      "direction": "higher predicts failure",
+      "name": "letters_le5"
+    },
+    {
+      "direction": "higher predicts failure",
+      "name": "letters_le10"
+    },
+    {
+      "direction": "higher predicts failure",
+      "name": "absent_from_prefix"
+    },
+    {
+      "direction": "higher predicts failure",
+      "name": "true_LM_cost_per_letter"
+    },
+    {
+      "direction": "higher predicts success",
+      "name": "identity_rows"
+    },
+    {
+      "direction": "higher predicts success",
+      "name": "three_cycle_rows"
+    },
+    {
+      "direction": "higher predicts failure",
+      "name": "two_swap_rows"
+    }
+  ],
+  "frozen_utc": "2026-11-17T04:40:07.059041+00:00",
+  "hypothesis": "Text-driven: low-use or unobserved letters make complete English move inference harder; key row-type counts are secondary",
+  "no_solver_change": true,
+  "prior_exposure": "Task prompt and published 1346 EN0/6 FI6/6; no feature table built yet",
+  "rare_counts": "Includes zero-use alphabet letters in <=5 and <=10; 27 indices including space; distinct counts positive uses",
+  "schedule": [
+    {
+      "input": "en0_swap",
+      "key_donor": "fi0",
+      "kind": "swap",
+      "language": "en",
+      "seed": 133800100,
+      "tag": "en0_swap_s0",
+      "text_donor": "en0"
+    },
+    {
+      "input": "fi0_swap",
+      "key_donor": "en0",
+      "kind": "swap",
+      "language": "fi",
+      "seed": 133800200,
+      "tag": "fi0_swap_s0",
+      "text_donor": "fi0"
+    },
+    {
+      "input": "en1_swap",
+      "key_donor": "fi1",
+      "kind": "swap",
+      "language": "en",
+      "seed": 133800110,
+      "tag": "en1_swap_s0",
+      "text_donor": "en1"
+    },
+    {
+      "input": "fi1_swap",
+      "key_donor": "en1",
+      "kind": "swap",
+      "language": "fi",
+      "seed": 133800210,
+      "tag": "fi1_swap_s0",
+      "text_donor": "fi1"
+    },
+    {
+      "input": "en0_swap",
+      "key_donor": "fi0",
+      "kind": "swap",
+      "language": "en",
+      "seed": 133800101,
+      "tag": "en0_swap_s1",
+      "text_donor": "en0"
+    },
+    {
+      "input": "fi0_swap",
+      "key_donor": "en0",
+      "kind": "swap",
+      "language": "fi",
+      "seed": 133800201,
+      "tag": "fi0_swap_s1",
+      "text_donor": "fi0"
+    },
+    {
+      "input": "en1_swap",
+      "key_donor": "fi1",
+      "kind": "swap",
+      "language": "en",
+      "seed": 133800111,
+      "tag": "en1_swap_s1",
+      "text_donor": "en1"
+    },
+    {
+      "input": "fi1_swap",
+      "key_donor": "en1",
+      "kind": "swap",
+      "language": "fi",
+      "seed": 133800211,
+      "tag": "fi1_swap_s1",
+      "text_donor": "fi1"
+    },
+    {
+      "input": "en0_orig",
+      "key_donor": "en0",
+      "kind": "load_control",
+      "language": "en",
+      "seed": 133800100,
+      "tag": "en0_control_s0",
+      "text_donor": "en0"
+    },
+    {
+      "input": "fi0_orig",
+      "key_donor": "fi0",
+      "kind": "load_control",
+      "language": "fi",
+      "seed": 133800200,
+      "tag": "fi0_control_s0",
+      "text_donor": "fi0"
+    }
+  ],
+  "verdict": {
+    "key_driven": "FI-key runs certify >=3/4 and EN-key runs <=1/4",
+    "load_control": "If unswapped FI control does not certify, machine load changed the budget: Stage 2 unclear",
+    "otherwise": "mixed or unclear",
+    "text_driven": "FI texts certify >=3/4 and EN texts <=1/4"
+  }
+}
