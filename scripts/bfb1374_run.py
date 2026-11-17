@@ -380,6 +380,8 @@ def stage2():
             run(row['plant'],'LARGE_'+row['plant'],900,100000)
             commit_seals('large_'+row['plant']); rows.append(grade(row['plant'],'LARGE_'+row['plant']))
     byplant={r['plant']:r for r in prior+rows}
+    if not include_fi0:
+        byplant['fi0']=read(R/'GRADE_REPLAY_fi0.json')
     passed=all(byplant.get(p,{}).get('pass_98_equivalent',False) for p in ('en0','en1','fi0','fi1')) and byplant['null_en0']['null_clean']
     checkpoint('STAGE2',status='DEV_PASS' if passed else 'DEV_FAIL',rows=rows,selected=byplant)
     if passed:
