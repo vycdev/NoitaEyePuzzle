@@ -27,6 +27,12 @@ def exclusion_snapshot():
     lane=[]
     for p in names:
         raw=p.read_bytes();lane.append(dict(path=str(p),bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()));rows+=list(book_rows(json.loads(raw)))
+    for base in (ROOT,LANE1,Path('/Users/vycdev/code/NoitaEyePuzzle-lane3')):
+        folder=base/'results/rung716_1346_20261117'
+        if not folder.exists():continue
+        for p in sorted(folder.iterdir()):
+            if p.suffix=='.json' and any(v in p.name for v in ('SOURCE','RESERV','FRESH','FREEZE')):
+                raw=p.read_bytes();lane.append(dict(path=str(p),bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()));rows+=list(book_rows(json.loads(raw)))
     normalized=[];seen=set()
     for b in rows:
         if 'body' not in b or not isinstance(b['body'],dict) or 'sha256' not in b['body']:continue
