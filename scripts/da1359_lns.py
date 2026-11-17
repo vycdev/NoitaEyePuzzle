@@ -5,10 +5,12 @@ from da1359_select import selectors
 
 def selected_block(p,out,rng,iteration):
     cfg=c.ACTIVE_JOB;tag=cfg['tag']+f'_select{iteration:02d}'
+    remain=cfg['cap']-(time.monotonic()-c.ACTIVE_STARTED)
+    if remain<8 and hasattr(c,'LAST_BLOCK'):
+        return c.LAST_BLOCK
     native=G/'inputs'/(tag+'.txt');dest=G/'outputs'/(tag+'.json')
     c.suffix_input(p,out['key'],native)
-    remain=cfg['cap']-(time.monotonic()-c.ACTIVE_STARTED)
-    cap=max(.1,min(180.,remain-2.))
+    cap=max(.1,min(180.,remain-6.))
     timed([G/'suffix',native,G/f'lm_{p["language"]}.bin',dest,str(cap),'1'],tag,cap+1)
     evidence=read(dest);cfB=[-1e99]*p['a'];cfN=[-1e99]*p['n']
     for row in evidence['rows']:cfB[row['letter']]=row['delta']
@@ -17,7 +19,8 @@ def selected_block(p,out,rng,iteration):
     others=[read(ROOT/path)['key'] for path in cfg['references']]
     result=selectors(out['key'],others,cfB,cfN)['blocks'][cfg['selector']]
     event('LNS_SELECTIONS',dict(tag=cfg['tag'],iteration=iteration,evidence=pin(dest),B=result['B'],N=result['N']))
-    return result['B'],result['N']
+    c.LAST_BLOCK=(result['B'],result['N'])
+    return c.LAST_BLOCK
 
 def worker(config_path):
     # AST-load unchanged loop/native helpers into task-owned globals. No old
@@ -44,7 +47,7 @@ def prepare():
                             row_language_max_seconds=180,selection_included_in_state_cap=True,
                             state_cap_seconds=900,null_cap_seconds=540,stage_cap_seconds=4200,
                             budget='8states900s=3600s two-worker wall; null540s;60s overhead margin. Reuse six1350v2 controls; fresh controls not scheduled unless space opens.',
-                            changes='Replace only block() in1350full_child. Fixed independent restart panel, recompute disagreement+single-changeLM scores at each iteration. All other loop, acceptance,certificate,readability,20srefill,60sanneal rules unchanged.',
+                            changes='Replace only block() in1350full_child. Fixed independent restart panel, recompute disagreement+single-changeLM scores at each iteration; retain last block in final<8s to reserve refill/reaping time. All other loop, acceptance,certificate,readability,20srefill,60sanneal rules unchanged.',
                             control='historical1350v2 two ofsix>=98%; fresh controls optional, unrun if stage cap prevents them'))
     checkpoint('freeze GO-only selector LNS implementation and null budget',extras=['scripts/da1359_lns.py','scripts/da1359_select.py','scripts/da1359_evaluate.py'])
 

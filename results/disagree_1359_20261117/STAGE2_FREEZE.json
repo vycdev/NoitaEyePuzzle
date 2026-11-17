@@ -1,6 +1,6 @@
 {
   "budget": "8states900s=3600s two-worker wall; null540s;60s overhead margin. Reuse six1350v2 controls; fresh controls not scheduled unless space opens.",
-  "changes": "Replace only block() in1350full_child. Fixed independent restart panel, recompute disagreement+single-changeLM scores at each iteration. All other loop, acceptance,certificate,readability,20srefill,60sanneal rules unchanged.",
+  "changes": "Replace only block() in1350full_child; fixed panel, recompute disagreement andS-CF, retain last block in final<8s to reserve reaping; no changes to refill/anneal/objective/certificate/readability.",
   "control": "historical1350v2 two ofsix>=98%; fresh controls optional, unrun if stage cap prevents them",
   "frozen_utc": "2026-11-17T06:05:03.162985+00:00",
   "native_loop": {
@@ -11,9 +11,9 @@
   "null_cap_seconds": 540,
   "row_language_max_seconds": 180,
   "script": {
-    "bytes": 7839,
+    "bytes": 8006,
     "path": "scripts/da1359_lns.py",
-    "sha256": "b5ad60c0d24c6245715ded49153410272e17e7651b12a6ca17844d94ca3fc092"
+    "sha256": "1e730250f576cdcdbdb23d4111416b602a32d79993b42e0c1c09be0be513998b"
   },
   "selection_included_in_state_cap": true,
   "selector": {
