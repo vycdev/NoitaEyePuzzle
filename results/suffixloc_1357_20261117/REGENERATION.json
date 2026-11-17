@@ -1,0 +1,29 @@
+{
+  "commands": [
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/sl1357_run.py stage0",
+    "Via sl1357_common.timed: clang++ -O3 -std=c++17 scripts/sl1357_suffix.cpp -o generated/sl1357/suffix (120s cap; free disk>=6GiB)",
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/sl1357_run.py check_selector",
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/sl1357_run.py freeze",
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/sl1357_run.py select_all",
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/sl1357_grade.py",
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/sl1357_finish.py audit"
+  ],
+  "determinism": "All row searches exhaustive; compare all fields except timing/process metadata. Native LM and binary SHA pins are in Stage0/Freeze. Freeze and select checkpoints commit to the disposable clone before grading.",
+  "environment": "macOS Apple Silicon; clang++ -O3 -std=c++17; Python3.12 with numpy; all numerical thread env vars1",
+  "external_access": "None; no public fetching or package installs; missing ignored inputs would require source regeneration under a separate task. All inputs were present here.",
+  "initialization": "Use a disposable clone with these ignored prerequisites copied into the same relative paths. Create generated/sl1357/{tmp,cache,inputs,outputs,workerroots}, results/suffixloc_1357_20261117; generated/sl1357/.gitignore contains *. Write START.json with current UTC/start_monotonic/hard_cap_seconds14400. Do not overwrite historical receipts.",
+  "input_allowlist": [
+    "results/confsel_1356_20261117/{DEV_STATES,STAGE0_AB,FRESH_INPUTS,STAGE1}.json",
+    "generated/cs1356/{search,refill,lm_en.bin,lm_en.npz,lm_fi.bin,lm_fi.npz}",
+    "generated/rg1346/inputs/en{0,1}_r716.json",
+    "generated/rg1346/outputs/en{0,1}_r716_s{0,1,2}.json",
+    "generated/rg1346/answers/en{0,1}_r716.json (development grading only after committed seals)",
+    "generated/ln1350/{inputs,answers}/fresh{0,1}_en.json (previously graded development; answers only after committed seals)",
+    "generated/ln1350/outputs/{fresh0_en_FRESH_FINAL,fresh1_en_FRESH_FINAL,en1_r716_s0_lns_v2_FINAL}.json",
+    "results/lnsrepair_1350_20261117/en1_r716_s0_lns_v2_FINAL.json",
+    "generated/cs1356/inputs/fresh{0_en,1_en,2_fi,3_fi,_null_en}.json (integrity hashes only)",
+    "generated/cs1356/answers/fresh{0_en,1_en,2_fi,3_fi}.json (integrity hashes only; never parse)",
+    "exact repository script files named in FREEZE.json and selected AST helper definitions"
+  ],
+  "seeds": "v2 control135610000+i*100; random135720000+i for1024uniformblocks/state; tiny1357010; roundtrip1357007"
+}

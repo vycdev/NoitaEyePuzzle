@@ -1,3 +1,27 @@
+<!-- BEGIN_DAILY_STEP1357 -->
+## Daily summary — November 17, 2026, step 1357
+
+We tested three ways to use the unknown ends of practice messages to choose which puzzle moves and card names need replacing.
+None selected every mistake in any of eight saved English searches, so the required repair and fresh tests did not run.
+The strongest method found about eighty-seven percent of wrong moves and sixty-three percent of wrong names, below the earlier rule overall.
+Wrong moves and names can still support each other, and most detected language breaks sat at the edge of the supplied text.
+Only a saved synthetic certificate replay was readable, the new practice answers remain sealed, and the real puzzle stayed untouched.
+<!-- END_DAILY_STEP1357 -->
+
+<!-- BEGIN_SUFFIXLOC1357 -->
+## Step 1357 — SUFFIXLOC
+
+|Date / Tier1 / ID|Hypothesis and expected observation / test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1357-CORRECT|Pinned tools and independent suffix scoring reproduce synthetic controls before selection.|PASS: byte-identical1298/refill; saved dev/certificate replay;7-card known-key and exhaustive130row/21pair score checks;208row maxima/3248pair scores replay; fresh seals intact. [Report](SUFFIXLOC_20261117.md).|
+|2026-11-17 /1357-LOC|Sustained suffix surprisal localizes all wrong rows/names in a16/13block.|NOTHING: S-LOC41.63%rows/55.89%names,48.76%combined,0/8complete; ideal two-block ceiling8/8.45/64onsets at known boundary.|
+|2026-11-17 /1357-CF|Best single legal row/name counterfactual under prefix+suffixLM exposes protected errors.|NOTHING: S-CF86.79%/63.17%,74.98%combined,0/8complete; ideal two-block ceiling7/8;697840row+3248pair changes; w still loses938–1559score units.|
+|2026-11-17 /1357-HYB|Absent-letter rows plus onset ranking and trimmed1350name closure cover hidden rare errors.|NOTHING: S-HYB69.12%/55.89%,62.50%combined,0/8complete; ideal two-block ceiling8/8. v2combined86.85%,2/8complete;1356combined72.13%,0/8; random53.10%,8/8192draws.|
+|2026-11-17 /1357-LNS-FRESH|Passing suffix selector enables paired LNS and sealed bilingual validation.|NOT_RUN_STAGE1_STOP: selector/control0/0attempts,null unattempted,fresh gate unrun;4plants+null intact. No Eye fit,new recovery credit or qualifying tracked row.|
+
+NEXT: Test coupled legal move-and-name counterfactuals with suffix language on the eight development states, starting with the strongly supported w move.
+<!-- END_SUFFIXLOC1357 -->
+
 <!-- BEGIN_DAILY_STEP1356 -->
 ## Daily summary — November 17, 2026, step 1356
 
