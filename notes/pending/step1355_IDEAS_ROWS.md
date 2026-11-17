@@ -2,6 +2,7 @@
 
 |Hypothesis|Expected observation|Test|Result|Numbers|
 |---|---|---|---|---|
-|Rows missed by the existing pool are close under legal position relabelling|Two legal conjugations recover the missing row effects|Answer-only finite diagnostic on four hard practice plants|UNCLEAR — diagnostic coverage improves, search not yet graded|13→26,18→25,21→25,23→26 of26 rows|
+|Diversity away from current pooled rows increases missing-row coverage at3/8 known|At least3 new row effects over matched control, then2/4 hard plants certify|Frozen TABOO/FORCE pilots; unchanged1348 recombination/polish ifGO|UNCLEAR — FI fallback time-blocked|EN_a: TABOO 13/26, FORCE 13/26; main not run|
 
-The frozen tools and six known-key round trips pass, and two legal conjugations cover nearly every missing row effect. Diversity pilots are in progress; all work is synthetic and the reserved 1351 cases remain sealed.
+INCOMPLETE: neither EN_a diversity pilot clears the three-row power check. The required FI_a fallback cannot fit Stage2’s50-minute cap; the four-plant main stage is unrun.
+No certified readable text appeared; the reserved1351 cases remain sealed and no Eye input was used.
