@@ -30,6 +30,8 @@ defs(ROOT/'scripts/tq1283_model.py',{'source','Union'},globals())
 defs(ROOT/'scripts/rp1348_run.py',{'priority','correct_rows'},globals())
 import numpy as np
 FREEZE = read(ROOT/'results/rowpool_1348_20261117/FREEZE.json')
+ABC='abcdefghijklmnopqrstuvwxyz '
+L=FREEZE['framing']['lengths']
 def clock(stage,solver=False,**kw):
     anchor=read(R/'START.json') if (R/'START.json').exists() else None
     elapsed=time.monotonic()-anchor['start_monotonic'] if anchor else (dt.datetime.now(dt.timezone.utc)-START).total_seconds()
@@ -63,7 +65,25 @@ def checkpoint(label):
     raise RuntimeError('PUSH_FAILED')
 def solver_functions():
     from scipy.optimize import linear_sum_assignment
-    ns=globals();ns.update(linear_sum_assignment=linear_sum_assignment)
+    ns=dict(globals());ns.update(linear_sum_assignment=linear_sum_assignment)
+    # Observe the pinned helper/native processes without changing their calls.
+    import types
+    real=subprocess
+    class ObservedProcess:
+        def __init__(self,*args,**kw):
+            self.p=real.Popen(*args,**kw);self.start=time.monotonic();self.done=False
+            event('HELPERS',dict(event='launch',pid=self.p.pid,argv=list(map(str,args[0]))))
+        def __getattr__(self,name):return getattr(self.p,name)
+        def wait(self,*args,**kw):
+            rc=self.p.wait(*args,**kw)
+            if not self.done:
+                event('HELPERS',dict(event='reap',pid=self.p.pid,returncode=rc,seconds=time.monotonic()-self.start));self.done=True
+            return rc
+    def observed_run(*args,**kw):
+        start=time.monotonic();event('HELPERS',dict(event='run_start',argv=list(map(str,args[0])),timeout=kw.get('timeout')))
+        try:return real.run(*args,**kw)
+        finally:event('HELPERS',dict(event='run_reaped',argv=list(map(str,args[0])),seconds=time.monotonic()-start))
+    ns['subprocess']=types.SimpleNamespace(Popen=ObservedProcess,run=observed_run)
     defs(ROOT/'scripts/rx1254_soft.py',{'sinkhorn','evidence','initialise'},ns)
     defs(ROOT/'scripts/nh1266_soft.py',{'hard','anchors','model_banks','bootstrap','joint_step','joint_relax'},ns)
     defs(ROOT/'scripts/tt1298_child.py',{'prepare','solve'},ns)

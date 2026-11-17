@@ -1,1 +1,11 @@
 {"utc": "2026-11-17T03:04:20.933909+00:00", "event": "launch", "label": "git_add", "pid": 39986, "argv": ["git", "add", "--", "scripts/rw1351_common.py", "results/rowgate_1351_20261117"]}
+{"utc": "2026-11-17T03:04:21.378512+00:00", "event": "reap", "label": "git_add", "pid": 39986, "returncode": 0, "seconds": 0.4535060000489466}
+{"utc": "2026-11-17T03:04:21.385981+00:00", "event": "launch", "label": "artifact_budget", "pid": 39987, "argv": ["/Users/vycdev/eyeloop/venv/bin/python", "scripts/check_artifact_budget.py"]}
+{"utc": "2026-11-17T03:04:21.958084+00:00", "event": "reap", "label": "artifact_budget", "pid": 39987, "returncode": 0, "seconds": 0.5778712499886751}
+{"utc": "2026-11-17T03:04:21.969409+00:00", "event": "launch", "label": "diff_check", "pid": 40002, "argv": ["git", "diff", "--cached", "--check"]}
+{"utc": "2026-11-17T03:04:22.103905+00:00", "event": "reap", "label": "diff_check", "pid": 40002, "returncode": 0, "seconds": 0.14448633301071823}
+{"utc": "2026-11-17T03:04:22.179498+00:00", "event": "launch", "label": "commit", "pid": 40004, "argv": ["git", "-c", "pack.threads=1", "commit", "-m", "ROWGATE1351: Stage 0 frozen hashes and EN0 certificate replay"]}
+{"utc": "2026-11-17T03:04:23.686141+00:00", "event": "reap", "label": "commit", "pid": 40004, "returncode": 0, "seconds": 1.5140498749678954}
+{"utc": "2026-11-17T03:12:41.476807+00:00", "event": "launch", "label": "source_fetch", "pid": 40299, "argv": ["git", "fetch", "origin"]}
+{"utc": "2026-11-17T03:12:43.087894+00:00", "event": "reap", "label": "source_fetch", "pid": 40299, "returncode": 0, "seconds": 1.6215024999692105}
+{"utc": "2026-11-17T03:12:43.736320+00:00", "event": "launch", "label": "git_add", "pid": 40308, "argv": ["git", "add", "--", "scripts/rw1351_run.py", "scripts/rw1351_common.py", "scripts/rw1351_select.py", "results/rowgate_1351_20261117"]}
