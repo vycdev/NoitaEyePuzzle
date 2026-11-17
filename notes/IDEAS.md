@@ -1,3 +1,27 @@
+<!-- BEGIN_DAILY_STEP1350 -->
+## Daily summary — November 17, 2026
+
+We tested whether exact replacements for a few missing moves and card names can repair stalled practice puzzle searches.
+The small exhaustive checks passed, and supplying the error locations produced readable synthetic answers in all six saved English states.
+The repair used the full time limit and returned 2 legal decodes out of six, including 2 that met the required accuracy, compared with 0 for continuing the original search.
+The shuffled control was unreadable, and the fresh trials remain incomplete because this run reached its time limit.
+The real puzzle stayed untouched, and these practice results do not authorize a run on it.
+<!-- END_DAILY_STEP1350 -->
+
+
+<!-- BEGIN_LNSREPAIR1350 -->
+## Step1350 — LNSREPAIR
+
+|Date / Tier1 / ID|Hypothesis and expected observation / test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1350-CORRECT|Exact legal row/name refills match complete enumeration and preserve planted paths.|PASS:1298 binary pin and six saved EN replays;102,966 tiny candidates,23 complete prefix keys;four three-row controls1027/1027. [Report](LNSREPAIR_20261117.md).|
+|2026-11-17 /1350-ORACLE|Blanking true errors can close the English plateau.|UNCLEAR / diagnostic only:6/6 basic,6/6 plus3 certify; largest19 rows/9 names; selected1015 EN0/1022 EN1; all full-size enumerations CAPPED, no optimum claim.|
+|2026-11-17 /1350-BLIND|Input-only blank selection + exact refills beat equal-budget continuation.|UNCLEAR / GO,full-budgetv2:LNS2/6,control0/6 at900s/arm; null certified=False,readable=False;fresh=PARTIAL_TIME_LIMIT. Reused two works, three seeds; no Eye/p83 or family-exclusion credit.|
+|2026-11-17 /1350-FRESH|The frozen repair transfers to new alias-disjoint EN/FI works.|UNCLEAR / PARTIAL_TIME_LIMIT: 1/3 completed plants meet≥1007 and legal exact all-message replay; 1 cases remain sealed. Up to1200s plain +1200s LNS, late cases receive the pre-frozen clock cap; no new tracked row unless3/4 and null pass.|
+
+NEXT: Build an exact known-prefix conflict-core selector for joint row and name blanks on the saved English states.
+<!-- END_LNSREPAIR1350 -->
+
 <!-- BEGIN_DAILY_STEP1346 -->
 ## Daily summary — November 17, 2026, step 1346
 
@@ -29729,3 +29753,71 @@ NEXT: Test a one-thread CPU Finnish speech backend against the museum interview'
 
 NEXT: Measure additional independent 7/16 English restarts before sizing a four-case fresh job in lane 3.
 <!-- END_RUNG716_1346 -->
+
+
+<!-- FOLDED1350 notes/pending/step1348_IDEAS_ROWS.md 493aff2bf7d215ad8f22c660d61641bfb9398726823bc23cf2ec35e2fb187a7b -->
+# Step 1348 — pending Tier1 rows
+
+Row pooling with legal neighbours and polish certified EN0 and FI1 at three-eighths known, while equal-budget cold controls certified none. EN0 is the single new solved plant beyond the common pools, and fresh validation remains unrun, so the tracked frontier stays at fifty percent known.
+
+|Date|Step|Tier|Idea|Result|Scope and evidence|
+|---|---|---|---|---|---|
+|2026-11-17|1348|1|Pool ciphertext-equivalent move rows across failed 1298 restarts|Final unions EN0/EN1/FI0/FI1=17/21/23/26 of 26; failed-only 17/21/23/21; two null starts union 15; coverage GO|Four reused p29/A27 L1249 practice plants, readers supplied, 385/1027 known; Stage 0 replay PASS; results/rowpool_1348_20261117/STAGE1.json|
+|2026-11-17|1348|1|Blind pooled rows + legal conjugation neighbours + names reassignment + unchanged polish|2/4 exact certificates versus 0/4 cold; common-inclusive 2/4 versus 1/4; null uncertified/unreadable; development GO|180 s recombination +2×300 s polish versus 780 s cold; all outputs sealed before grades; FREEZE retained, fresh 0 cases due time; notes/ROWPOOL_20261117.md; results/rowpool_1348_20261117/STAGE2.json|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-17|1348|1298 + ROWPOOL v1|L1249, p29/A27; supplied readers; names/moves unknown|385/1027 development only; tracked 50% (511/1027) unchanged|5,400 s pool +780 s/arm/case; 2 workers|
+
+No Eye input, owner-gate or p83 credit. Fresh gate needs 6,180 s/case, at least 15,450 awake seconds for four plants plus a matched null with two workers.
+
+
+<!-- FOLDED1350 notes/pending/step1349_IDEAS_ROWS.md 7e22b567f1fb85f99ea7b533e916b6b6c9f3fa118dcb6513642eb7b5c35f5f83 -->
+The CPU speech models processed the entire 92.65-minute untranslated museum interview, and the control matched 25 of 40 topics against zero at both shifted times. No Eye-specific statement or usable recovery clue was identified, but garbled speech leaves 26.3 minutes flagged for an accurate-model follow-up.
+
+| ID | Tier | Hypothesis | Expected observation | Test and numerical result | Status |
+|---|---|---|---|---|---|
+| CPUASR-1349 | 1 | The untranslated museum interview states an Eye language, length, plaintext, key or deck rule. | A direct Eye-specific statement survives timed control and accurate bilingual audio rechecks. | CPU int8 / 2 threads; small/turbo RTF 0.98/2.76; Amara control 25/40 versus 0/40 at +5 min and 0/40 at +10 min; 19/19 Finnish chunks, 92.65 minutes plus aligned English text; 4/4 bilingual context checks; 0 Eye keyword hits or identified Eye constraints; 0 trials/cribs. | UNCLEAR — bounded negative ASR screen; word errors prevent a verified absence claim. [Report](OUTSIDE_ASR_CPU_20261117.md), [receipts](../results/outside_asr_cpu_1349_20261117/REPRODUCE.md). |
+
+NEXT: Re-transcribe the flagged 26.3 minutes with the accurate CPU model, then check any new Eye-related hits in Finnish and English.
+
+
+<!-- FOLDED1350 notes/pending/step1351_IDEAS_ROWS.md a7e98916c9ed7054d97be3f0458766b47b0d7aca70b7c3cadcaf33565e65a4ce -->
+# Step 1351 Tier 1 rows
+
+|Hypothesis|Expected observation|Test|Result|Numbers|
+|---|---|---|---|---|
+|Frozen 1348 row pooling generalizes to unseen 29-card practice messages at 3/8 known|At least 3/4 certified and matched null uncertified/unreadable|Frozen six-restart pool, legal neighbours, names reassignment and polish; fresh 2 EN + 2 FI sealed before calls|NOTHING — fresh gate failed by futility|0/2 completed; EN_a 467/1027, FI_a 561/1027; pool coverage 13/26 and 18/26, expanded 18/26 and 19/26; 6,180 seconds/case|
+
+The frozen pipeline certified neither completed fresh practice plant, so the futility rule stopped the gate before round 2 and no certified readable recovery appeared.
+The validated frontier remains 511/1,027 (50%) for the 29-card family with supplied readers and unknown names/moves; both failures have insufficient row coverage, and no Eye input was read, hashed or fitted.
+
+
+<!-- FOLDED1350 notes/pending/step1352_IDEAS_ROWS.md 14193071b756130c308bdcbfa0c6eda7e163cff91e5184e520e5014398969e0d -->
+# Step 1352 — EYEBUDGET pending Tier 1 rows
+
+Exact row, no-double and gauge counts pass, and the unchanged 1298 language tables reproduce with English/Finnish full-context heldout costs of 2.3962/2.7201 bits per letter. Calibration is STOP: 8/10 tiny cells match, but only the L1249 50%/75% requirements match, so no 83-card target is released for any law or reader setting; no readable text was recovered.
+
+|Date|Step / tier|Idea and scope|Result and control|Receipts|
+|---|---|---|---|---|
+|2026-11-17|1352 / Tier 1|Exact L1249, support≤4/8 and free row counts with no-double restrictions; initial-name/reader gauges|PASS: 20 law/size checks over all409,080 permutations at5–9; five layout/gauge and weighted-run checks; full exact counts at29/43/83. Supplied3j requires smaller alphabets below83; A27 receipt banks counted separately.|[report](EYEBUDGET_20261117.md);[counts](../results/eyebudget_1352_20261117/ROW_COUNTS.csv);[gauges](../results/eyebudget_1352_20261117/GAUGE_CHECKS.json)|
+|2026-11-17|1352 / Tier 1|Scalar key bits + finite-language uncertainty versus opening/no-double ciphertext capacity|STOP:8/10 cells,32/40 rungs; independent25,948,800 complete keys reproduce32 counts. Shuffled nulls26 empty/14 multiple/0 unique. Requested29-card L1249 50% and75% match; W8/full and free/full miss in both languages. Cited1325/1330/1335 notes are caps, not replayable null-certification witnesses.|[freeze](../results/eyebudget_1352_20261117/STAGE1_FREEZE.json);[census](../results/eyebudget_1352_20261117/CENSUS_SUMMARY.csv);[directions](../results/eyebudget_1352_20261117/DIRECTIONS29.json)|
+|2026-11-17|1352 / Tier 1|Distinguish full-key uniqueness from plaintext/equivalence recovery|Finite witness:131 legal keys,one text,zero matched-null solutions; terminal-only letter leaves its move unconstrained. No numbered fact, solver constraint, law exclusion, Eye fit or gate credit. All83-card budgets/known-letter targets/random-tie controls skipped by calibration rule.|[audit](../results/eyebudget_1352_20261117/AUDIT.json)|
+
+NEXT: Locate and independently replay the claimed 29-card W8/free null-certification witnesses, without Eye access.
+
+
+<!-- FOLDED1350 notes/pending/step1353_IDEAS_ROWS.md 36634411f31073096e6e1d71f71b92eabc797243b50592ed0df8047522b9b851 -->
+EYEPIN's plaintext-level predictor matches 8/10 fresh primary cells, below the required 9/10, and six held-out shuffled-null rungs admit one toy text. The corrected old suite matches 10/10, but no 83-card margin, threshold or Eye pinning claim is released and nothing readable appeared.
+
+|Date|Step / tier|Hypothesis and test|Result|Numerical receipt|
+|---|---|---|---|---|
+|2026-11-17|1353 / Tier 1|Check whether 1325/1330/1335 certify W8/free nulls or different texts at29 cards.|NOTHING for a null/different-text witness; FOUND equivalent alternative keys only.|159 committed receipt files; same-text key lower bounds16/128/16/256; results/eyepin_1353_20261117/RECORD_CHECK.json|
+|2026-11-17|1353 / Tier 1|Rebuild1352 row counts, gauges and LM costs from its recipe before changing the criterion.|PASS prerequisite; no cipher SIGNAL.|409,080 permutations;20 law/size +5 layout checks;2 native hashes and all LM costs exact; REBUILD.json|
+|2026-11-17|1353 / Tier 1|Count plaintexts rather than raw keys; freeze backward dependency projection and finite-source occupancy before fresh cells.|UNCLEAR / calibration STOP.|8/10 primary cells,38/40 rungs; W8/free2/2 supplementary cells;6/48 null rungs singleton texts; STAGE2.json|
+|2026-11-17|1353 / Tier 1|Check old cells separately and independently enumerate complete keys on a fresh subset.|PASS counting audit, not held-out predictor validation.|Old10/10;9 old singleton-null rungs;26,498,880 complete keys,32 exact key/text comparisons;519 physical witness characters; OLD_CELLS.json,AUDIT.json,FIBER_DIAGNOSIS.json|
+|2026-11-17|1353 / Tier 1|Release83-card pinning and known-letter targets only after>=9/10 held-out calibration with null controls.|SKIPPED_RULE after failed prerequisite; zero owner-gate credit.|No83 margins/random ties,29 threshold or EYE_FACTS/constraints edit; STAGE3.json,STAGE4.json|
+
+Report: notes/EYEPIN_20261117.md. All compact receipts: results/eyepin_1353_20261117/; ignored bulk: generated/ep1353. One numerical worker; one capped attempt completed by disjoint sequential source partition with unchanged frozen predictor/enumerator. No Eye glyph read/hash/fit, shared ledger/map/AGENTS or venv edit, prohibited-job access, external research posting or game/system intervention.
+
+NEXT: Derive a plaintext-collision predictor from exact same-text key fibers and validate it on a new fixed toy cohort before83-card extrapolation.
