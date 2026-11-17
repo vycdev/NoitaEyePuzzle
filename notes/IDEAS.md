@@ -1,3 +1,81 @@
+<!-- BEGIN_DAILY_STEP1360 -->
+## Daily summary — November 17, 2026, step 1360
+
+We tested whether repeated ordinary searches can solve practice messages when their output is accepted by a fixed language and re-encryption check.
+The development rule separated all seventy-five saved endpoint rows, with a smallest score margin of about eight hundredths of a language-score unit per unknown character.
+The fresh test accepted 2 of four practice plants, and 2 met the required accuracy and exact re-encryption checks.
+The shuffled control received 3 searches and remained unaccepted and unreadable.
+The result remains undecided, the unresolved answers remain sealed, and a frozen continuation is ready.
+<!-- END_DAILY_STEP1360 -->
+
+<!-- BEGIN_PORTFOLIO1360 -->
+## Step1360 — PORTFOLIO
+
+|Date / Tier1 / ID|Hypothesis and expected observation / test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1360-CORRECT|Pinned1298 solver and independent physical replay preserve the practice family and sealed inputs.|PASS:exact1027certificate/native replay;7-card13-character round trip;5input+4answer seals;all fresh endpoints replay;max2workers,reaped. [Report](PORTFOLIO_20261117.md).|
+|2026-11-17 /1360-ACCEPT|An input-only language threshold plus physical certificate distinguishes every saved≥98%endpoint from stuck outputs and nulls.|GO:75rows,28good/47other,4nulls;threshold−2.46;gap0.17346392,min margin0.08251337. Initial−3.5candidate failed on two986/1027states;corrected within development before fresh. Reused/duplicate endpoints are not independent validation.|
+|2026-11-17 /1360-PORTFOLIO|Frozen independent1200s restarts stopped by this accept rule recover≥3/4fresh plants.|UNDECIDED_TIME_LIMIT: 2/4 fresh plants meet the frozen gate; 2/4 accepted; null 3 calls, unaccepted/unreadable;fresh0_en 8, fresh1_en 7, fresh2_fi 1, fresh3_fi 1, fresh_null_en 3;24000allocated worker-seconds,23942.19measured. Unknown capped searches supply no family exclusion or Eye credit.|
+|2026-11-17 /1360-CONTINUE|A resumable frozen portfolio can carry unresolved sealed plants into a separate long job.|READY_FOR_REQUEST:30total restarts/unresolved plant,2workers,next seeds sealed;not launched.|
+
+|Date|Step|Solver|Version|Known|Result|Worker-seconds/case|
+|---|---|---|---|---|---|---|
+|2026-11-17|1360|unchanged 1298 restart portfolio plus frozen accept rule|names unknown, 29|7/16|UNDECIDED_TIME_LIMIT;2/4|fresh0_en:9600;fresh1_en:8400;fresh2_fi:1200;fresh3_fi:1200;fresh_null_en:3600|
+
+NEXT: Run the frozen PORTFOLIO1360 long-job handoff on the still-sealed unresolved plants, up to30 total restarts each at2workers.
+<!-- END_PORTFOLIO1360 -->
+
+# Step1354 lane3 pending Tier1 rows
+
+The unchanged 1298 solver gave EN-text/FI-key 0/4 and FI-text/EN-key 0/4 certificates at 449/1027 known, producing the frozen verdict MIXED OR UNCLEAR. All eight known-key transfer controls pass; the historical 48-endpoint association is strongest for ≤5-use letter counts (p=0.00092), with no Eye access or owner-gate credit.
+
+|Date|ID|Hypothesis / expected observation|Test|Result / numerical line|
+|---|---|---|---|---|
+|2026-11-17|LANGSWAP1354-A|Practice-deck English failure follows text rather than key|Frozen two seeds × four transferred plants, unchanged 1298/L1249/p29/A27, supplied readers, 449 known, 1,200 s/call; two unswapped load controls|MIXED OR UNCLEAR; EN text/FI key 0/4, FI text/EN key 0/4; EN/FI controls 0/1,1/1.|
+|2026-11-17|LANGSWAP1354-B|Rare-letter or key row composition tracks certificates|48 committed receipt endpoints, eight features, labels permuted within step|DESCRIPTIVE ONLY;≤5-use counts p=0.00092,8-feature correction 0.00736; direction opposite prediction; repeated sources/seeds and differing rungs confound causality.|
+
+Report: notes/LANGSWAP_20261117.md. Receipts: results/langswap_1354_20261117/. Lane1 owns folding and map rebuild.
+
+NEXT: Run a fresh balanced 29-card text-by-key crossed design stratified by active alphabet size and 3-cycle row count.
+
+# Step1358 pending Tier1 rows
+
+Two-step row banks certify 2/4 hard 29-card development plants against 0/4 matched one-step controls, with readable synthetic recovery and independent re-encryption on EN_a and FI0. The new independently pooled shuffled-suffix null is uncertified and unreadable, and a frozen five-case lane3 fresh handoff is prepared.
+
+|Date|Step|Tier|Idea / scope|Result|Budget|Receipt|
+|---|---|---|---|---|---|---|
+|2026-11-17|1358|1|BANK2,29-card L1249,names unknown/readers supplied,385/1027 (3/8),dev|GO; two 2/4 versus one 0/4; null uncertified/unreadable; fresh pending|5,400s shared pool +780s/arm; fresh/null6,180s|notes/BANK2_20261117.md; results/bank2_1358_20261117/VERDICT.json|
+
+NEXT: Run the five sealed fresh cases in FRESH_HANDOFF.json on lane 3, then apply the frozen 98% plus equivalence gate.
+
+|Date|Step / tier|Model and supplied information|Tracked result|Budget / scope|Evidence|
+|---|---|---|---|---|---|
+|2026-11-17|1361 / Tier 1|L1249 29-card practice deck, 27 letters; readers supplied, names/moves unknown; 511/1,027 prefix characters known|Sealed fresh 50% PASS: 3/4 plants at 98% plus proven equivalence (1,027/612/1,025/1,027 correct); both nulls clean in 83 incumbents plus 83 raw endpoints under frozen checks; Finnish readability diagnostic. Frozen 1360 rule: 0/124 false accepts, 3/3 positive accepts; closest negative margin −3.505815 nats/letter; 17 distinct negative states, none certified.|14 worker-hours/case, unchanged completed job; grading only, one worker/thread; no Eye run or p83 credit.|[TCGRADE](TCGRADE_20261117.md); results/tcgrade_1361_20261117/|
+
+The finished long job passes the 50% known-text practice-deck rung with three certified readable plants, while fresh_1 remains stuck at 612 of 1,027 correct characters and both nulls remain unreadable under the frozen checks. Lane 1's unchanged accept rule rejects all 124 negative entries, but they contain no certified wrong text and use more known characters than its 7/16 experiment, so this does not establish that experiment's success or authorize an Eye run.
+
+# Step 1362 — BANK2FRESH (lane 3)
+
+Transferred the sealed BANK2 fresh-gate inputs after matching every pin and built a resumable long-job coordinator. The development restart test passed and bank2_fresh_1362 was accepted at 08:45:40 UTC with an estimated finish around 13:56 UTC; its four plants and matched null remain ungraded, so the 50% known frontier is unchanged.
+
+| Hypothesis | Expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+| Frozen two-transposition row banks may extend the 29-card L1249 practice frontier to 3/8 known, with names unknown and readers supplied. | At least 3/4 fresh plants meet 98% plus legal same-ciphertext equivalence; the matched null stays uncertified/unreadable. | Prepare lane 2's five sealed cases for an unchanged, resumable long job; grade only in a later lane 3 step. | UNCLEAR — long job accepted; fresh gate pending. No Eye run or new recovery credit. | 76 pin checks matched; 15 artifacts/inputs transferred; 4 plants + 1 null at 6,180 nominal worker-seconds each, 6,205-second outer caps, <=2 numerical workers. |
+
+|Hypothesis|Falsifier|Test|Result|Evidence|
+|---|---|---|---|---|
+|Frozen1358 two-step row banks reach25% known in29-card L1249|Neither pilot covers24/26 with4-row random-bank lift|Six restarts1200×3+600×3; same seeds and frozen banks; answers only grade|GO — EN_a 14/26/26 one/two/three, random two 19.162; FI0 19/23/24 one/two/three, random two 18.315|results/bank25_1363_20261117/STAGE1.json|
+
+The frozen 25% pilot passes its coverage GO rule on unchanged synthetic texts and keys. Matched recombination is pending.
+
+An exact puzzle model passed all four supplied-key controls but capped on both full-size attempts to find inaccurate text. No new readable text or certified inaccurate challenge appeared, so the frozen accept rule's rejection guarantee remains untested.
+
+|Date / step / tier|Hypothesis and test|Result|Numerical receipt|
+|---|---|---|---|
+|2026-11-17 / WRONGCERT1364 / Tier 1|At 7/16 known on L1249 p29, seek legal all-nine witnesses ≥21 suffix letters from the open planted text, then challenge frozen 1360 acceptance.|UNCLEAR; Stage 1 STOP, both full pilots CAPPED; en1/fi1 and readable decoy blocked by pilot rule.|4/4 fixed controls certified; 2/2 invalid controls rejected; full en0 603.65s and fi0 600.72s; frozen positives 4/4, false accepts 0/0 negatives, no closest margin. [Note](WRONGCERT_20261117.md)|
+
+NEXT: Table-encode the legal L1249 action rows and repeat the full-size 21-difference pilot on en0 and fi0.
+
 <!-- BEGIN_DAILY_STEP1359 -->
 ## Daily summary — November 17, 2026, step 1359
 
