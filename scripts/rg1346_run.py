@@ -76,6 +76,9 @@ def stage0():
     lane=Path('/Users/vycdev/code/NoitaEyePuzzle-lane3')
     old=ROOT/'results/tctime_1298_20261111'; mr=ROOT/'results/midrung_1338_20261116'
     protocol=read(old/'PROTOCOL.json'); captures=[]
+    dependencies=read(mr/'PROTOCOL.json')['pins']
+    for row in dependencies:assert pin(ROOT/row['path'])==row,row['path']
+    dump('DEPENDENCIES',dict(status='PASS',utc=utc(),pins=dependencies,binary_expected=protocol['binary']['sha256']))
     for row in protocol['pins']:
         assert pin(ROOT/row['path'])==row, row['path']
     subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/tt1298_search.cpp'),'-o',str(G/'search')],check=True,timeout=120)
