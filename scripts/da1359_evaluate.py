@@ -35,7 +35,7 @@ def seal():
         for K in (2,3):
             refs=[m for m in pp['members'] if m['path']!=s['state']][:K-1 if inside else K]
             assert len(refs)==(K-1 if inside else K)
-            other=[read(ROOT[m['path']])['key'] for m in refs]
+            other=[read(ROOT/m['path'])['key'] for m in refs]
             got=selectors(target,other,cfB,cfN)
             blocks=dict(got['blocks'],**{'S-CF':prior['selectors']['S-CF'],'v2':prior['v2_control']})
             randoms={}
