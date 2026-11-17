@@ -1,0 +1,288 @@
+{
+  "allocation": "Persistent round-robin over unresolved plants; remove on frozen input-only acceptance; no new null calls (exactly3 completed); endpoint only; seal+commit before accepted-answer evaluation.",
+  "already_accepted": {
+    "fresh2_fi": {
+      "accuracy": 1.0,
+      "all_nine_exact_reencrypt": true,
+      "all_residuals_ciphertext_equivalent": true,
+      "correct": 1027,
+      "graded_utc": "2026-11-17T08:02:24.659349+00:00",
+      "output": {
+        "bytes": 20265,
+        "path": "generated/pf1360/outputs/fresh2_fi_r01.json",
+        "sha256": "ac31b66a78a920293e1d5364ccb86b9ce8f16524bc71474a6a2a2db822202d0c"
+      },
+      "pass_rule": true,
+      "planted_key_legal": true,
+      "recovered_key_legal": true,
+      "residual_characters": 0,
+      "total": 1027
+    },
+    "fresh3_fi": {
+      "accuracy": 1.0,
+      "all_nine_exact_reencrypt": true,
+      "all_residuals_ciphertext_equivalent": true,
+      "correct": 1027,
+      "graded_utc": "2026-11-17T08:22:36.545534+00:00",
+      "output": {
+        "bytes": 20282,
+        "path": "generated/pf1360/outputs/fresh3_fi_r01.json",
+        "sha256": "a60351696ab477433d62e7ef3eb93234f2b096ff19aedf20e03217a888049027"
+      },
+      "pass_rule": true,
+      "planted_key_legal": true,
+      "recovered_key_legal": true,
+      "residual_characters": 0,
+      "total": 1027
+    }
+  },
+  "cap_interpretation": "30 total restarts per unresolved plant, including calls completed here; remaining seeds explicitly frozen before this first portfolio run.",
+  "cases": [
+    {
+      "answer": {
+        "bytes": 20418,
+        "path": "generated/cs1356/answers/fresh0_en.json",
+        "sha256": "2393014d2d7c334af95fe769689a81fcbbee046b25ccaad35bab4f1783fe03cf"
+      },
+      "completed_restarts": 8,
+      "input": {
+        "bytes": 21699,
+        "path": "generated/cs1356/inputs/fresh0_en.json",
+        "sha256": "c0326d0ba1a2b93e80ff1e3aa31040e8ff823c892ea8b39d5f5aa22edabcb2db"
+      },
+      "next_restart": 9,
+      "next_seeds": [
+        136000009,
+        136000010,
+        136000011,
+        136000012,
+        136000013,
+        136000014,
+        136000015,
+        136000016,
+        136000017,
+        136000018,
+        136000019,
+        136000020,
+        136000021,
+        136000022,
+        136000023,
+        136000024,
+        136000025,
+        136000026,
+        136000027,
+        136000028,
+        136000029,
+        136000030
+      ],
+      "remaining_restart_cap": 22,
+      "tag": "fresh0_en",
+      "total_restart_cap": 30
+    },
+    {
+      "answer": {
+        "bytes": 20447,
+        "path": "generated/cs1356/answers/fresh1_en.json",
+        "sha256": "2dceefa7c2a56bcde894d76a8da9734eed6813a1e0a034c2ebb6f81090bd0b66"
+      },
+      "completed_restarts": 7,
+      "input": {
+        "bytes": 21702,
+        "path": "generated/cs1356/inputs/fresh1_en.json",
+        "sha256": "69c453b2bb7cdf621b3a2c8e788b5401de24a4d6fbf2d0c4d800d65922f3d27f"
+      },
+      "next_restart": 8,
+      "next_seeds": [
+        136010008,
+        136010009,
+        136010010,
+        136010011,
+        136010012,
+        136010013,
+        136010014,
+        136010015,
+        136010016,
+        136010017,
+        136010018,
+        136010019,
+        136010020,
+        136010021,
+        136010022,
+        136010023,
+        136010024,
+        136010025,
+        136010026,
+        136010027,
+        136010028,
+        136010029,
+        136010030
+      ],
+      "remaining_restart_cap": 23,
+      "tag": "fresh1_en",
+      "total_restart_cap": 30
+    }
+  ],
+  "freeze": {
+    "bytes": 9288,
+    "path": "results/portfolio_1360_20261117/FREEZE.json",
+    "sha256": "4f4cc24f9833e34b7b02fb7bf4e2b0a7630eba97527bc2c3a692922fba01da56"
+  },
+  "launch_authorization": "A lane3 long-job request is required after the current job ends; this file does not start it.",
+  "null_completed": [
+    {
+      "accepted": false,
+      "cap": 1200,
+      "certified": false,
+      "exact_reencrypt": false,
+      "input": {
+        "bytes": 21702,
+        "path": "generated/pf1360/inputs/fresh_null_en.json",
+        "sha256": "c852ee4c37af56d18b4ff0c7a52cb868683983da27535e3c155ddb3d869ec6bb"
+      },
+      "legal": true,
+      "output": {
+        "bytes": 20231,
+        "path": "generated/pf1360/outputs/fresh_null_en_r01.json",
+        "sha256": "401ae1bcd2cceb18a46b8fd6a3f68433eea734321f242459f96da1ee8fe4f4a8"
+      },
+      "readable": false,
+      "restart": 1,
+      "seconds": 1197.0485380419996,
+      "seed": 136040001,
+      "suffix_lm": -4017.5093181723273,
+      "suffix_mean": -6.950708162927902,
+      "tag": "fresh_null_en",
+      "unknown_characters": 578,
+      "wave": 1
+    },
+    {
+      "accepted": false,
+      "cap": 1200,
+      "certified": false,
+      "exact_reencrypt": false,
+      "input": {
+        "bytes": 21702,
+        "path": "generated/pf1360/inputs/fresh_null_en.json",
+        "sha256": "c852ee4c37af56d18b4ff0c7a52cb868683983da27535e3c155ddb3d869ec6bb"
+      },
+      "legal": true,
+      "output": {
+        "bytes": 20229,
+        "path": "generated/pf1360/outputs/fresh_null_en_r02.json",
+        "sha256": "6b6587e5e0b2efbc30839a9f5ca1c3906532dbb0c91658bb820482917849b472"
+      },
+      "readable": false,
+      "restart": 2,
+      "seconds": 1197.144392916991,
+      "seed": 136040002,
+      "suffix_lm": -3848.000250296786,
+      "suffix_mean": -6.657439879406204,
+      "tag": "fresh_null_en",
+      "unknown_characters": 578,
+      "wave": 3
+    },
+    {
+      "accepted": false,
+      "cap": 1200,
+      "certified": false,
+      "exact_reencrypt": false,
+      "input": {
+        "bytes": 21702,
+        "path": "generated/pf1360/inputs/fresh_null_en.json",
+        "sha256": "c852ee4c37af56d18b4ff0c7a52cb868683983da27535e3c155ddb3d869ec6bb"
+      },
+      "legal": true,
+      "output": {
+        "bytes": 20251,
+        "path": "generated/pf1360/outputs/fresh_null_en_r03.json",
+        "sha256": "2bf20dc4657ca296e95c82f7a416fab34e3c460d478d9767ed5edce0ae8593b8"
+      },
+      "readable": false,
+      "restart": 3,
+      "seconds": 1197.2003612499684,
+      "seed": 136040003,
+      "suffix_lm": -3920.0020904412236,
+      "suffix_mean": -6.782010537095543,
+      "tag": "fresh_null_en",
+      "unknown_characters": 578,
+      "wave": 5
+    }
+  ],
+  "portfolio_source": {
+    "bytes": 9805,
+    "path": "scripts/pf1360_portfolio.py",
+    "sha256": "5ff13b9e835a0c3d69f71029a24088e8c7e5834214161351795e5cac3caada78"
+  },
+  "preserve_unresolved_answers_sealed": true,
+  "resume": "Use pinned assess/solver functions and next seeds; unchanged frozen allocation,1200s inclusive cap,2workers; checkpoint seals before grading. Current driver wave() has this short-run14400s clock; long-job wrapper must use its own externally authorized clock without changing solver or acceptance.",
+  "rule_source": {
+    "bytes": 4857,
+    "path": "scripts/pf1360_common.py",
+    "sha256": "3748b17b41087c583fafd0b736f28ca59320ddf4ed95f56026848dfaa5af6294"
+  },
+  "seconds_per_restart": 1200,
+  "solver": "unchanged1298",
+  "solver_pins": [
+    {
+      "bytes": 96504,
+      "path": "generated/pf1360/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/pf1360/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/pf1360/lm_en.npz",
+      "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/pf1360/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/pf1360/lm_fi.npz",
+      "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1298_child.py",
+      "sha256": "85dcb32be1b095cc159f8f90571c33618a3358ffe201cc9f64c5672431c399c3"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 3490,
+      "path": "scripts/tq1283_child.py",
+      "sha256": "0772e5a52620b4b26df69af9e159e39689f35509f0cfe18b28f078b7ed5e2abf"
+    }
+  ],
+  "status": "READY_FOR_LANE3_REQUEST_NOT_LAUNCHED",
+  "step": 1360,
+  "threads_each": 1,
+  "threshold": -2.46,
+  "utc": "2026-11-17T10:44:37.750168+00:00",
+  "workers": 2
+}
