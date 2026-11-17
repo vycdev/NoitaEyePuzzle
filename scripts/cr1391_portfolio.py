@@ -124,8 +124,6 @@ def seals():
 
 
 def original_run_rows(state):
-    waves = load(PORT / "FREEZE.json")["budget_max_restarts"]
-    del waves  # The count of recorded waves comes from the completed state.
     file_proofs = {}
     sealed = []
     for wave in sorted({r["wave"] for r in state["runs"]}):

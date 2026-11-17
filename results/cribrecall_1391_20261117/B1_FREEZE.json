@@ -1,0 +1,73 @@
+{
+  "C": "Frozen S character log probabilities. Cap after each prefix extension. Beam expansion scores sum; rank terminal survivors by mean added-character score.",
+  "C_cap": 0.5,
+  "D": "Work-separated unigram and interpolated word bigram (concentration 10). At a mid-word cut rank product of current completion and subsequent word probabilities.",
+  "D_cap": 10,
+  "awake_seconds": 771.6911673750146,
+  "budget": 256,
+  "cap_policy": "CAPPED remains unrefuted. Oracle soundness after candidate seal: true C prefixes and D whole extensions, plus all their earlier checks; any false refutation stops.",
+  "cases": [
+    "en1",
+    "en0",
+    "fi0"
+  ],
+  "drop_order": [
+    "fi0",
+    "en0"
+  ],
+  "framing": "1390: finish the current word if mid-word, then one whole word through its trailing space",
+  "gate": "At least 5/9 en1 true top-20 for C or D and 100% true survival in both.",
+  "max_calls_per_C_depth": 48,
+  "max_continuation_characters": 48,
+  "ordered_boundaries": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "plain_control": "Within the same ranked proposal pool, retain all tested terminal guesses and rank by LM. Also run a width- and budget-matched C search with the propagator disabled.",
+  "shuffle_control": "C rebuilds each beam with seeded random character priorities, using the same rules and ceiling. D replays verified uncapped root decisions on its shuffled menu and rechecks capped words at 10 s.",
+  "shuffle_seed": 139120261117,
+  "sources": [
+    {
+      "bytes": 25764,
+      "path": "scripts/cr1391_pilot.py",
+      "sha256": "4b0d59f4bc81a7266e4d0e60b3aa18fd54ce5e3d4e3b223efbf26e938ac2607e"
+    },
+    {
+      "bytes": 9436,
+      "path": "scripts/cr1391_words.py",
+      "sha256": "f938e014c1390f6f0b6eab78acd1de2372232e2ff98db797fe71cb0c2b07cd24"
+    },
+    {
+      "bytes": 5143,
+      "path": "scripts/cr1391_prefix.cpp",
+      "sha256": "2fe7f7606a7f7cc09ff2e6d1b76ea18a2e079c69274a015c309706bdce25f647"
+    },
+    {
+      "bytes": 1152,
+      "path": "scripts/cr1391_common.py",
+      "sha256": "0e719c13c214dabe18e439837f58cdc78fb178339afeed462632610c50b3a199"
+    }
+  ],
+  "stage": "B1_freeze",
+  "staged_answers": "No pilot comparisons until all candidate files are sealed. Known-key and toy controls access only their own established witnesses. Procedural separation.",
+  "timing": {
+    "bytes": 23658,
+    "path": "results/cribrecall_1391_20261117/TIMING.json",
+    "sha256": "546bc398aae785c43624f695fb5d6a84bef568065cf0ac81665911f452b172e4"
+  },
+  "two_worker_target_seconds": 5400,
+  "utc": "2026-11-17T22:36:46.695403+00:00",
+  "width_per_depth_and_space_count": 8,
+  "word_sources": {
+    "bytes": 9347,
+    "path": "results/cribrecall_1391_20261117/WORD_SOURCES.json",
+    "sha256": "07ddb64286f537cdfad00530583789054dafd121eabbafe1200264c4557047bd"
+  }
+}
