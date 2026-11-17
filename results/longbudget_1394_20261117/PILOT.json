@@ -1,0 +1,93 @@
+{
+  "case": "1389_en1",
+  "certificates": 0,
+  "chosen_budget_seconds": 14400,
+  "command": [
+    "/usr/bin/time",
+    "-l",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lb1394/assets/refill",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lb1394/pilot/input.txt",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lb1394/pilot/native.json"
+  ],
+  "expanded": 8537,
+  "extrapolation": "Maximum RSS * case seconds / 600, rounded up to bytes",
+  "files": [
+    {
+      "bytes": 15529,
+      "path": "generated/lb1394/pilot/input.txt",
+      "sha256": "371a54b850e0a3712b4c7dcec711494536e6a677c746cdb576aa11d6710aabcd"
+    },
+    {
+      "bytes": 8544,
+      "path": "generated/lb1394/pilot/native.json",
+      "sha256": "eb2e38bc52b76eb439f25ab0bf5e0245a77bb4291ffcca034723260d08076150"
+    },
+    {
+      "bytes": 1899932,
+      "path": "generated/lb1394/pilot/native.json.expansions.jsonl",
+      "sha256": "c678a68f41d23ec6b4d188eb8bca70c4acf4321bfaa8a991a4cea32aab483079"
+    },
+    {
+      "bytes": 143,
+      "path": "generated/lb1394/pilot/native.json.observation.json",
+      "sha256": "972c54e1ff6ed6d6f398fb3524cf4fad80f9702874c88ac97be8ea348bdc268b"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/lb1394/pilot/native.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 106,
+      "path": "generated/lb1394/pilot/time.log",
+      "sha256": "f76521aa438063d66e9698c9d1c244d54329367b492e7351c7d27dc77f436a41"
+    }
+  ],
+  "max_rss_bytes": 147636224,
+  "native_max_rss_bytes": 147636224,
+  "native_seconds": 600.001791708,
+  "projected_14400_bytes": 3543269376,
+  "projected_chosen_bytes": 3543269376,
+  "rss_cross_check": {
+    "child_self_bytes": 145489920,
+    "files": [
+      {
+        "bytes": 15528,
+        "path": "generated/lb1394/rss_crosscheck/input.txt",
+        "sha256": "22abf4e450d23131827a0be109697485c8d5984e14223915b977b45d74659699"
+      },
+      {
+        "bytes": 8529,
+        "path": "generated/lb1394/rss_crosscheck/native.json",
+        "sha256": "4cbbea72bc2aa1b46000e9328f8f37783c09a1a705febbb006d1d30f37fc0a7f"
+      },
+      {
+        "bytes": 84250,
+        "path": "generated/lb1394/rss_crosscheck/native.json.expansions.jsonl",
+        "sha256": "7a1f64758afea009c964e90e3cb3be53cf68f4b45cc18dd123dc9e15c32c94dc"
+      },
+      {
+        "bytes": 142,
+        "path": "generated/lb1394/rss_crosscheck/native.json.observation.json",
+        "sha256": "98d93f1d219bb9eade70abc40a51d5399a4875ee042136f0dea4a4a2966535be"
+      },
+      {
+        "bytes": 0,
+        "path": "generated/lb1394/rss_crosscheck/native.json.texts.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 0,
+        "path": "generated/lb1394/rss_crosscheck/solver.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "parent_child_bytes": 145489920,
+    "seconds": 30
+  },
+  "rss_source": "Frozen decoder getrusage(RUSAGE_SELF) ru_maxrss",
+  "status": "PASS",
+  "time_returncode": 1,
+  "time_wall_seconds": 600.03,
+  "utc": "2026-11-17T23:55:24.557920+00:00"
+}

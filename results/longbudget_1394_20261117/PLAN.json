@@ -1,0 +1,177 @@
+{
+  "answers": "Separate generated/lb1394/answers; job code never opens this directory",
+  "assets": [
+    {
+      "bytes": 159912,
+      "path": "generated/lb1394/assets/refill",
+      "sha256": "b6e0859aa03a3a8f8b58a1a8db2a601de43ea972894b561c96962332ee94bb80"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/lb1394/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/lb1394/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/lb1394/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/lb1394/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "beam_bytes": 268435456,
+  "beam_width": 20000,
+  "budget_pilot": {
+    "bytes": 3210,
+    "path": "results/longbudget_1394_20261117/PILOT.json",
+    "sha256": "84ffae6125e5d9ee5eeadd35afaf6d802251154deec53d5065cb9aa3f3480aae"
+  },
+  "budget_seconds": 14400,
+  "cases": [
+    {
+      "case": "1389_en1",
+      "input": {
+        "bytes": 15590,
+        "path": "generated/lb1394/inputs/1389_en1.txt",
+        "sha256": "8ec18fc324eb7888e46cfaa6fe1f795b7061692104f023f5db4fd902ec96caaa"
+      },
+      "language": "en"
+    },
+    {
+      "case": "1389_en0",
+      "input": {
+        "bytes": 15532,
+        "path": "generated/lb1394/inputs/1389_en0.txt",
+        "sha256": "d12888850b29c9ab14b234552cc189d27fec458d25255f5f69f80d66d134e06b"
+      },
+      "language": "en"
+    },
+    {
+      "case": "1389_fi1",
+      "input": {
+        "bytes": 15541,
+        "path": "generated/lb1394/inputs/1389_fi1.txt",
+        "sha256": "0aff5144c01d8389bc3297a407e20ae6387b5118cc69aa3356319cbb77901cba"
+      },
+      "language": "fi"
+    },
+    {
+      "case": "1389_null_en0",
+      "input": {
+        "bytes": 15532,
+        "path": "generated/lb1394/inputs/1389_null_en0.txt",
+        "sha256": "83e0a0f335ab2b3dbe9a8214fafa8867a913698099722c6ce25a1612103a3be5"
+      },
+      "language": "en"
+    },
+    {
+      "case": "fresh0_en",
+      "input": {
+        "bytes": 15549,
+        "path": "generated/lb1394/inputs/fresh0_en.txt",
+        "sha256": "04b48f1e8d88faec01eeb5509de5024ae4c7375b22ba801847104fb5e5063948"
+      },
+      "language": "en"
+    },
+    {
+      "case": "fresh1_en",
+      "input": {
+        "bytes": 15570,
+        "path": "generated/lb1394/inputs/fresh1_en.txt",
+        "sha256": "6cbf533058b98995f7592bd45a731cd5c3e39b3a2cccc24bb4c900dd595ff18e"
+      },
+      "language": "en"
+    },
+    {
+      "case": "1378_en1",
+      "input": {
+        "bytes": 15493,
+        "path": "generated/lb1394/inputs/1378_en1.txt",
+        "sha256": "a68978357f01ee4c61d24e05b5782057c54eeecfe3dec7dc73d5ef363e8843c0"
+      },
+      "language": "en"
+    }
+  ],
+  "clock": {
+    "awake_seconds": 1146.3593190829988,
+    "free_bytes": 88064000000,
+    "utc": "2026-11-17T23:55:30.365440+00:00"
+  },
+  "created_before_request": true,
+  "cutoffs_seconds": [
+    1200,
+    3600,
+    7200,
+    14400
+  ],
+  "decision": {
+    "R2": "Stable descending S top 20, majority by character, nearest certificate, all within 2%, old4 >= -2.46",
+    "cap_without_return": "Failure",
+    "correct_required": 1007,
+    "english_kept": 5,
+    "english_required": 3,
+    "limit": "A successful revealed pilot justifies a new fresh long-budget gate. It gives no fresh-gate credit.",
+    "null": "1389_null_en0",
+    "pass_rule": "At full inclusive budget at least three kept English plants and fi1 reach 1007 of 1027 with R2 and independent legal all-nine matches for both keys. The null must have no R2 return and no native certificate at or above the -2.46 readability floor.",
+    "required_finnish": "1389_fi1"
+  },
+  "decoder": "Unchanged 1378 frequent binary search as frozen by 1386 and used by 1389",
+  "decoder_freeze": {
+    "bytes": 3391,
+    "path": "results/fairgate_1386_20261117/GATE_FREEZE.json",
+    "sha256": "aba99ec32727a489f14d078933c052ad6d7ff3855ae6a6445f5139606e705fa4"
+  },
+  "dropped": [],
+  "fairness": "Fixed original revealed inputs and one native wall-capped child per case",
+  "historical_cutoff_witnesses": "Seal top-1000 witness snapshots around cutoffs. If a top-20 witness was evicted between snapshots, reconstruct only by matching the sealed certificate ordinals, scores and text hashes in a separately timed replay.",
+  "inputs_scope": "Revealed synthetic development plants only",
+  "job": "longbudget_1394",
+  "known_characters": 449,
+  "known_fraction": "7/16",
+  "max_hours": 18,
+  "native_certificate_time": "Inclusive elapsed seconds from the frozen native certificate stream",
+  "order": [
+    [
+      "1389_en1",
+      "1389_en0"
+    ],
+    [
+      "1389_null_en0",
+      "fresh1_en"
+    ],
+    [
+      "fresh0_en",
+      "1378_en1"
+    ],
+    [
+      "1389_fi1"
+    ]
+  ],
+  "purpose": "Test whether more search time lets the frozen 1378 puzzle decoder plus R2 recover the revealed 7/16 English practice plants. Three English returns of at least 98%, a matching Finnish return and a clean null justify a fresh gate. Resume skips sealed cases and reruns each unfinished case from the top. The search order is deterministic, so a rerun uses a separate attempt.",
+  "requested_cutoffs_seconds": [
+    1200,
+    3600,
+    7200,
+    14400
+  ],
+  "rule_freeze": {
+    "bytes": 3703,
+    "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+    "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+  },
+  "runtime_flags": [],
+  "search_mode": "frequent",
+  "step": 1394,
+  "threads_per_child": 1,
+  "total_characters": 1027,
+  "wall_capped_prefix_length_may_vary_by_load": true,
+  "workers": 2
+}
