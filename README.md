@@ -30,4 +30,6 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - [step1373](notes/BANKBEST_20261117.md): Neither EN1 nor FI_a produced a certified text at 3/8, and the larger-frontier EN1 diagnostic also abstained. The failed pilot gate stopped main, 25%, null and fresh runs; the pinned FI_a and EN1 banks each lack a used true row, so no clean-null or recovery-gate credit is claimed.
 
+- [step1374](notes/BLANKBEST_20261117.md): The narrower 29-card move rule returned both Finnish development texts exactly at 7/16 known, while neither English plant returned text; the null stayed clean. No fresh gate or Eye run.
+
 NEXT: Test emission-directed branching before prefix MRV in the indexed W4 solver on these same open plants and null, preserving exhaustive toy text sets.

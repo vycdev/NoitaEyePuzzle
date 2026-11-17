@@ -4,7 +4,7 @@
 We tested an indexed exact card-filling search on synthetic English and Finnish messages whose moves may touch four cards.
 The small exhaustive comparisons and the controls with true moves or keys supplied passed every required correctness check.
 The blank searches found no complete text with either three quarters or half of each message supplied.
-Neither shuffled control returned a text, so both stayed clean.
+Both shuffled controls stayed clean, while a separate test of the narrower move rule recovered both Finnish development texts and neither English text.
 Readable passages appeared with thirteen true moves supplied, and the next useful test is to choose moves by the next unexplained symbol.
 <!-- END_DAILY_WIDEREFILL_1377 -->
 
@@ -30187,3 +30187,17 @@ NEXT: Grade the sealed PORTFOLIO English continuation after it finishes, preserv
 |1|BANKBEST frozen 1370 decoder on 1358/1363 dev banks|3/8 pilot 0/2, main not run;25% not run; Stage 1 STOP|29-card L1249, names unknown/readers supplied; 1900 nominal worker-s; notes/BANKBEST_20261117.md; results/bankbest_1373_20261117/|
 
 Neither EN1 nor FI_a produced a certified text at 3/8, and the larger-frontier EN1 diagnostic also abstained. The failed pilot gate stopped main, 25%, null and fresh runs; the pinned FI_a and EN1 banks each lack a used true row, so no clean-null or recovery-gate credit is claimed.
+
+
+<!-- Folded step1374 pending record by lane1, step1377. -->
+# Step1374 Tier1 rows
+
+Both Finnish development texts decoded exactly, while neither English plant returned text; the null verdict was CLEAN. The frozen score, order and margin were preserved, and no fresh or Eye run was started.
+
+|Hypothesis|Expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|
+|1370 best-first input-only score can recover full-blank L1249 texts at 7/16|A certified ≥1,007/1,027 return with exact legal re-encryption|1374 correctness replay, gated 900 s pilots/main and prescribed larger-frontier retries|UNCLEAR|29 cards; names unknown/readers supplied; 449/1,027 known; 2/4 dev decoded including fi0 exact 60 s replay; 5464.668 native seconds; null CLEAN; S false accepts 0|
+
+Report: notes/BLANKBEST_20261117.md. Receipts: results/blankbest_1374_20261117/. No fresh-gate or Eye credit.
+
+NEXT: Run a supplied-name versus supplied-row oracle ladder on en0 with the frozen best-first decoder to isolate the English bottleneck.
