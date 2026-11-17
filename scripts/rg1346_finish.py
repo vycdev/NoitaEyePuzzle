@@ -46,6 +46,14 @@ def audit():
     for x in children:
         n+=1 if x['event']=='launch' else -1;maximum=max(maximum,n);assert 0<=n<=2
     assert n==0
+    fresh_children=[]
+    if (R/'FRESH_CHILDREN.jsonl').exists():
+        fresh_children=[json.loads(s) for s in (R/'FRESH_CHILDREN.jsonl').read_text().splitlines()]
+        assert sorted(x['pid'] for x in fresh_children if x['event']=='launch')==sorted(x['pid'] for x in fresh_children if x['event']=='reap')
+        n=0
+        for x in fresh_children:
+            n+=1 if x['event']=='launch' else -1;assert 0<=n<=2
+        assert n==0
     dump('AUDIT',dict(status='PASS',rows=rec,all_controller_children_reaped=True,native_children_reaped_by_pinned_worker_finally=True,max_computational_workers=maximum,numerical_threads=1,unchanged_binary=True,synthetic_only=True,Eye_access=False,awake_seconds=clock('final_audit_after')))
 
 def manifest():
@@ -53,7 +61,7 @@ def manifest():
     dump('BULK_MANIFEST',dict(files=files,total_bytes=sum(p['bytes'] for p in files),regenerate=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/rg1346_run.py stage0','/Users/vycdev/eyeloop/venv/bin/python -B scripts/rg1346_run.py prepare_pilot','/Users/vycdev/eyeloop/venv/bin/python -B scripts/rg1346_run.py pilot','/Users/vycdev/eyeloop/venv/bin/python -B scripts/rg1346_finish.py finish'],dependencies='Python3.12 numpy scipy; Apple Silicon clang++; original1298 source and 1338 practice packets/LM read-only from lane3, exact receipt hashes checked',timing_limit='Time-capped proposal counts vary with machine load; exact fixed-count Stage0 replay is deterministic. Replay-only source changes the stopping guard, never the production binary.'))
 
 def fold_pending():
-    target=ROOT/'notes/IDEAS.md';text=target.read_text();folded=[]
+    target=ROOT/'notes/IDEAS.md';text=target.read_text();folded=read(R/'LEDGER_FOLD.json')['rows'] if (R/'LEDGER_FOLD.json').exists() else []
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
         raw=p.read_bytes();digest=hashlib.sha256(raw).hexdigest()
         marker=f'<!-- FOLDED1346 {p.relative_to(ROOT)} {digest} -->'
@@ -75,9 +83,11 @@ def finish():
     assert fresh['status']!='PENDING', 'FINISH_FRESH_STAGE_FIRST'
     langs=pilot['languages'];en,fi=[x['certified'] for x in langs];k=en+fi
     elapsed=clock('report_checkpoint')
+    tracked=bool(fresh.get('tracked_row'))
     next_task='Run the unchanged solver on four fresh 7/16 practice plants plus a matched null using the measured restart budget in lane 3.'
     if not s['stratified_R']:
         next_task='Measure additional independent 7/16 restarts on the weaker language before sizing a four-case fresh job in lane 3.'
+    if tracked:next_task='Measure the unchanged restart solver at13/32 known on reused English and Finnish practice plants.'
     lines=[]
     for lang in ('en','fi'):
         rr=[r for r in runs if r['language']==lang];kk=sum(r['certified'] for r in rr);lo,hi=wilson(kk,6)
@@ -85,6 +95,8 @@ def finish():
         lines.append(f"|{lang.upper()}|{kk}/6|{100*kk/6:.1f}% ({100*lo:.1f}–{100*hi:.1f}%)|{statistics.median(r['correct'] for r in rr):g}/1027|{statistics.median(times):.1f}s|" if times else f"|{lang.upper()}|{kk}/6|{100*kk/6:.1f}% ({100*lo:.1f}–{100*hi:.1f}%)|{statistics.median(r['correct'] for r in rr):g}/1027|—|")
     decisions='GO' if pilot['GO'] else 'STOP'
     fresh_text=f"Fresh stage: **{fresh['status']}**, {fresh['passes']}/{fresh['graded']} graded plants passed."
+    if pilot['GO']:fresh_text+=f" Frozen R={fresh.get('R')}; null result is in FRESH.json."
+    if tracked:fresh_text+=' This establishes a new tracked p29 practice row at449 known letters.'
     if not pilot['GO']:fresh_text='The required pilot threshold failed, so fresh plants and the null were **not generated or run**; no fresh pass is claimed.'
     plan=(f"The pooled point estimate p={k}/12 gives **R={s['pooled_R']} restarts per case**: q=1−(1−p)^R and P(≥3/4)=q⁴+4(1−q)q³={s['pooled_probability']:.4f}; R−1 gives {s['pooled_previous_probability']:.4f}. Four plants require at most {s['worker_hours_four_cases']:.2f} worker-hours; with one null, {s['worker_hours_four_cases_plus_one_null']:.2f}." if s['pooled_R'] else 'Zero observed pooled certificates supplies no finite plug-in restart count for an 80% success probability.')
     strat=(f"Using separate language rates for two EN and two FI cases gives R={s['stratified_R']}." if s['stratified_R'] else 'A zero observed language rate gives no finite stratified plug-in budget for ≥3/4.')
@@ -106,7 +118,7 @@ Practice works and keys are precisely1338's PG74901, PG74902, *Lokki* and *Lää
 
 |Date|Step|Solver|Family version|Known letters needed|Budget / result|
 |---|---|---|---|---|---|
-|2026-11-17|1346|Unchanged1298 restart annealer|L1249 p29 practice proxy, A27, supplied readers; names/moves unknown|449/1027 measured; no new tracked row unless fresh3/4 plus null passes|3×1200s/plant pilot; EN{en}/6,FI{fi}/6; fresh{fresh['passes']}/{fresh['graded']}|
+|2026-11-17|1346|Unchanged1298 restart annealer|L1249 p29 practice proxy, A27, supplied readers; names/moves unknown|449/1027; {'new tracked p29 row' if tracked else 'no new tracked row'}|3×1200s/plant pilot; EN{en}/6,FI{fi}/6; fresh{fresh['passes']}/{fresh['graded']}|
 |2026-11-16|1326|1298 frozen restart schedule|Same p29 proxy|511/1027; historical3/3 terminal fresh passes|Fourth plant and nulls still ungraded; job clone untouched|
 
 Start **2026-11-16T23:53:23Z**; report checkpoint **{elapsed:.1f} measured awake seconds** under14400. This Mac never sleeps. Launches check≥6GiB free; starting free space117,964,800,000bytes (109.86GiB). AUDIT.json verifies all13 controller calls reaped and selected projections independently replayed; pinned worker cleanup reaps native children. All new bulk/cache/temp lives in ignored `generated/rg1346/`; compact receipts and exact regeneration commands are in `results/rung716_1346_20261117/`. No Eye read/hash/fit, protected task access, other-clone write, global installation, external research post or system change occurred. Shared pending rows were folded, the five-sentence daily summary and ledger updated, and map/tests/artifact checks run.
@@ -124,7 +136,7 @@ We tested the unchanged practice-puzzle solver with seven sixteenths of each mes
 The saved replay and both language round trips passed, and the easier English control returned a complete readable synthetic answer.
 The pilot certified {en} of six English runs and {fi} of six Finnish runs under the fixed time limit.
 {('Fresh trials passed '+str(fresh['passes'])+' of '+str(fresh['graded'])+' graded plants.' if pilot['GO'] else 'The pilot missed its required threshold, so the fresh trials and shuffled control did not start.')}
-The real puzzle stayed untouched, and the next task is to measure the weaker language more closely before a fresh restart campaign.
+The real puzzle stayed untouched, and the next task is {'to measure a smaller known fraction' if tracked else 'to establish a reliable fresh restart budget'}.
 <!-- END_DAILY_STEP1346 -->
 
 '''
@@ -148,7 +160,7 @@ NEXT: {next_task}
     manifest()
     subprocess.run([PY,'scripts/build_research_map.py'],check=True)
     subprocess.run(['node','tests/test_research_map.cjs'],check=True)
-    subprocess.run(['git','add','--','scripts/rg1346_finish.py','notes/IDEAS.md','notes/pending','research-map.html'],check=True)
+    subprocess.run(['git','add','--','scripts/rg1346_finish.py','scripts/rg1346_fresh.py','notes/IDEAS.md','notes/pending','research-map.html'],check=True)
     checkpoint('final pilot rates sizing report ledger and checks')
 
 if __name__=='__main__':globals()[sys.argv[1]]()
