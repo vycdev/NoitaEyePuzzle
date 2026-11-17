@@ -1,0 +1,72 @@
+{
+  "awake_seconds": 1880.3801752500003,
+  "blocker": "User Stage0 FAIL: stop and report rule forbids Stage1 and Stage2. This is a false UNSAT premise, not a proven probe soundness error.",
+  "checks": {
+    "deletion_toy": {
+      "passed": false,
+      "reason": "The prescribed deleted-row bank is SAT; independently verified legal full-ciphertext witness. Exact enumeration finds498261 distinct texts, so no sound probe can make it UNSAT. The frozen60s decoder abstained; no singleton wrong-text acceptance occurred."
+    },
+    "no_loss": {
+      "passed": true
+    },
+    "roundtrips": {
+      "cases": 4,
+      "characters": 4108,
+      "messages": 36,
+      "passed": true
+    },
+    "toy7": {
+      "keys": 15,
+      "passed": true,
+      "texts": 15,
+      "total_keys": 102966
+    }
+  },
+  "enumeration": {
+    "DELETED_EXACT": {
+      "branches": 2081105,
+      "characters_checked": 646461730,
+      "distinct_texts": 498261,
+      "elapsed_seconds": 273.936712375,
+      "failures": 894933,
+      "nodes": 2081106,
+      "peak_rss_bytes": 1874755584,
+      "status": "ALL"
+    },
+    "ORACLE_EXACT": {
+      "branches": 2081208,
+      "characters_checked": 646549821,
+      "distinct_texts": 498294,
+      "elapsed_seconds": 284.07335325,
+      "failures": 894940,
+      "nodes": 2081209,
+      "peak_rss_bytes": 1434370048,
+      "status": "ALL"
+    }
+  },
+  "hard_stage_cap_seconds": 2400,
+  "replays": [
+    {
+      "common_expansions": 29313,
+      "copied_frozen_source_equals_probe_off": true,
+      "expansion_hash": 5873614511006402548,
+      "input": "ORACLE",
+      "native60_certificates": 33,
+      "native60_same_best": true,
+      "probe_off60_certificates": 33
+    },
+    {
+      "common_expansions": 1345,
+      "copied_frozen_source_equals_probe_off": true,
+      "expansion_hash": 14788374932173552129,
+      "input": "MAIN",
+      "native60_certificates": 0,
+      "native60_same_best": true,
+      "probe_off60_certificates": 0
+    }
+  ],
+  "seconds": 1880.3796870419756,
+  "status": "FAIL_REQUIRED_UNSAT_PREMISE",
+  "stop_required": true,
+  "utc": "2026-11-17T17:34:23.387640+00:00"
+}

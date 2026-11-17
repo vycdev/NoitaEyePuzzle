@@ -1,0 +1,56 @@
+{
+  "awake_seconds": 390.38898220798,
+  "baseline": {
+    "bytes": 122776,
+    "path": "generated/pr1380/baseline",
+    "sha256": "6f533b0747e5442846635dc7c3b3b26ded1e9b33f8c35d2c08e62724adf34b42"
+  },
+  "binary": {
+    "bytes": 139864,
+    "path": "generated/pr1380/refill",
+    "sha256": "fbf9810dc3fb67d8d271ad394a397f72d3964362072214aad80e859bdaeb7dab"
+  },
+  "certificate_adapter": "Self-contained support header to avoid opening non-allowlisted frozen1298 source; off mode checked against frozen native executable and instrumented frozen-source baseline",
+  "decode_cap": 1200,
+  "decoder": "same1370 MRV/activity/needed-cell choice, S5 priority, 20000/256MiB frontier; gap 0.0053324276789199401",
+  "driver": {
+    "bytes": 15237,
+    "path": "scripts/pr1380_run.py",
+    "sha256": "dfe83f9bd9b7317870de2af50ea0b95f9bf8aa4af9eb89768679a871a2835f1f"
+  },
+  "hidden_name_cells": "29 Q forward cells, card labels0..28; inverse assignment is equivalent and handled by reduce",
+  "probe": "root propagation; synchronous two-worker rounds partition rows by letter parity and Q forward name cells by position parity; assign, existing propagation, delete only on completed contradiction; intersect snapshots and propagate; repeat to fixpoint/1500 worker-s including root/merge",
+  "probe_cap_worker_seconds": 1500,
+  "replay": "two native60s runs per input and frozen-source observational baseline; common expansion-count replay required because time caps admit different node counts",
+  "sources": [
+    {
+      "bytes": 27913,
+      "path": "scripts/pr1380_refill.cpp",
+      "sha256": "f7489e057fb500e48b5543e70fa2d326983f4f49d1c3fd60e7ffc67ce7ba83d1"
+    },
+    {
+      "bytes": 24294,
+      "path": "scripts/pr1380_baseline.cpp",
+      "sha256": "f006fdbd303abdc4d0b9fa3a9111a4609a0d96fd061823e78ea7c71ca9e2217b"
+    },
+    {
+      "bytes": 1471,
+      "path": "scripts/pr1380_support.h",
+      "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+    },
+    {
+      "bytes": 5894,
+      "path": "scripts/pr1380_build.py",
+      "sha256": "3a1232eaa5a6aa39de9a95f788aff4ae147ab2a0aba10a69f8c6dca9aa31892d"
+    }
+  ],
+  "stage_caps": [
+    2400,
+    3600,
+    5100,
+    1500
+  ],
+  "status": "FROZEN_BEFORE_DEV",
+  "synthetic_only": true,
+  "utc": "2026-11-17T17:09:33.389580+00:00"
+}
