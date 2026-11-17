@@ -35,7 +35,7 @@ def select_jobs(f,state):
         tag=state['queue'].pop(0)
         if tag in state['accepted']:continue
         state['queue'].append(tag)
-        if tag in chosen and len(state['queue'])>1:continue
+        if tag in chosen:break
         chosen.add(tag);jobs.insert(0,tag)
     return wave,jobs
 
