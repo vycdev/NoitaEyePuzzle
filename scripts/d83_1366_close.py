@@ -1,5 +1,6 @@
 """Compact task record and lane-one shared-ledger integration."""
 from d83_1366_common import *
+import re
 def main():
     background();clock('close_before');s0=read(R/'STAGE0.json');s1=read(R/'STAGE1.json')
     assert s1['status']=='STOP_NO_GO','GO requires conditional ladder and potential fresh handoff before close'
@@ -39,11 +40,15 @@ Start **2026-11-17T10:56:19Z**; close checkpoint **{clock('report'):.1f}/14400 a
 NEXT: {nxt}
 '''
     (ROOT/'notes/DECK83_20261117.md').write_text(note)
-    ledger=ROOT/'notes/IDEAS.md';text=ledger.read_text();folded=[]
+    ledger=ROOT/'notes/IDEAS.md';text=ledger.read_text();folded=[];folded_summaries=[]
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
         receipt=pin(p);body=p.read_text().replace('](../','](');marker='<!-- FOLDED1366 '+receipt['path']+' '+receipt['sha256']+' -->'
         if receipt['sha256'] not in text:text+='\n\n'+marker+'\n'+body.rstrip()+'\n'
-        folded.append(receipt);p.unlink()
+        folded.append(receipt)
+        prose=next((line.strip() for line in body.splitlines() if line.strip() and not line.startswith(('|','NEXT:','TRACKED_NUMBER','Tracked-number'))),'See folded ledger row.')
+        link=re.search(r'\[Report\]\(([^)]+)\)',body)
+        folded_summaries.append(dict(step=p.stem.split('_')[0],summary=prose[:450],report=('notes/'+link.group(1)) if link else 'notes/IDEAS.md'))
+        p.unlink()
     dump('LEDGER_FOLD',dict(utc=utc(),rows=folded))
     summary='''<!-- BEGIN_DAILY_STEP1366 -->
 ## Daily summary — November 17, 2026, step1366
@@ -51,7 +56,7 @@ NEXT: {nxt}
 We tested the current practice-puzzle decoder on the real deck size of eighty-three cards using synthetic English and Finnish texts.
 With three quarters of each message supplied, neither language produced an accepted physical decode in two independent searches, and both shuffled controls stayed unreadable.
 The search ran at about half the smaller deck's speed, while supplying the true moves let the naming beam recover every character in both languages.
-The separate blank-key experiment's finished record was folded into the shared ledger without opening its working data.
+Finished records from the other lanes were folded into the shared ledger without opening their working data.
 The next useful test is an initializer that repairs move contradictions across the known prefixes before ordinary search begins.
 <!-- END_DAILY_STEP1366 -->
 '''
@@ -78,18 +83,32 @@ The next useful test is an initializer that repairs move contradictions across t
 '''
     old=old.replace('NEXT: Request the frozen English continuation after the current long job ends, up to 30 total restarts per plant at two workers.','NEXT: '+nxt)
     old+='\nFolded step1365 BLANKMAX: nominal19 blank rows on both dev plants; full Finnish27-row blank gives984/1027 and is rejected;44calls,0/20wrong selections accepted. [Ledger](notes/IDEAS.md).\n'
-    readme.write_text(brief+old)
+    old+='\n'+'\n'.join('- ['+x['step']+']('+x['report']+'): '+x['summary'] for x in folded_summaries)+'\n'
+    table='''[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/deck83_1366_20261117/)
+
+|Date / step|Solver / version|Known|Result|Budget per restart|
+|---|---|---|---|---|
+|2026-11-17 /1366|unchanged1298 plus frozen1360 rule; names unknown,83cards|75%,766/1027|EN0/2,FI0/2;null0/2accepted|1440s|
+|2026-11-17 /1361|unchanged1298 long job,29cards|50%,511/1027|Fresh3/4pass;bothnullsclean|14worker-hours/case|
+|2026-11-17 /1360|unchanged1298 plus frozen rule,29cards|7/16,449/1027|Fresh2/4accepted,undecided;null0/3accepted|1200s|
+
+The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PORTFOLIO_20261117.md) retain their separate scopes. Their fresh outcomes give no83-card or actual Eye-input recovery credit.
+
+'''
+    pending='\n'.join('- ['+x['step']+']('+x['report']+'): '+x['summary'] for x in folded_summaries)
+    readme.write_text(brief+table+pending+'\n\nNEXT: '+nxt+'\n')
     mp=ROOT/'data/research-map.json';data=read(mp)
     for n in data['nodes']:
         if n['id'] in ('deck-shuffles','tc-k0-unpowered-1234'):
             n['observed']+=' Step1366 DECK83: unchanged1298+frozen1360 at83cards,readers3j,names/movesunknown,766/1027known;EN0/2,FI0/2accepted;null0/2accepted/unreadable,1440s/call;true-move beam EN/FI1027/1027;throughput83/29='+f'{ratio:.6f}'+';true-move name-only '+diagtext+'. Step1365 BLANKMAX pending record folded:nominal19blank rows bothdev,fi27blank984/1027rejected,44calls,0/20wrong selected accepted;no new fresh recovery.'
             n['limits']+=' DECK83 is an opened-text,new-key synthetic dev pilot at75%;forced known-letter projections are not physical plaintext. NO GO;50% ladder/fresh handoff skipped. Stage1 matched-control cap limits each restart1440s. No Eye or owner-gate credit;finite capped search is UNKNOWN for exclusion.'
+            n['observed']+=' Shared pending records folded: '+'; '.join(x['step']+': '+x['summary'] for x in folded_summaries)
             n['next']=nxt
             if not any(e['path']=='notes/DECK83_20261117.md' for e in n['evidence']):n['evidence'].append(dict(label='DECK83 1366:83-card75% synthetic pilot',path='notes/DECK83_20261117.md'))
     mp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
     call([PY,'scripts/build_research_map.py'],'build_map',60);call(['node','tests/test_research_map.cjs'],'test_map',60)
     files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
-    dump('BULK_MANIFEST',dict(files=files,total_bytes=sum(x['bytes'] for x in files),restore=['python -B scripts/d83_1366_stage0.py','python -B scripts/d83_1366_run.py freeze','python -B scripts/d83_1366_run.py pilot','python -B scripts/d83_1366_diagnose.py (only STOP_NO_GO)','python -B scripts/d83_1366_close.py'],dependencies='Python3.12,numpy,scipy,clang++,node;all numerical thread env variables1',note='Synthetic source hashes and frozen keys/seeds in STAGE0/FREEZE;elapsed-time annealing endpoints are hardware/scheduling dependent;byte-for-byte search rerun is not claimed. Existing raw native endpoints enable exact score/certificate replay. Run close once;ledger integration is not a research rerun.'))
+    dump('BULK_MANIFEST',dict(files=files,total_bytes=sum(x['bytes'] for x in files),restore=['python -B scripts/d83_1366_rebuild.py (deterministic inputs, keys, null, tables and tools only; preserves all receipts/endpoints)'],original_run=['python -B scripts/d83_1366_stage0.py','python -B scripts/d83_1366_run.py freeze','python -B scripts/d83_1366_run.py pilot','python -B scripts/d83_1366_diagnose.py (only STOP_NO_GO)','python -B scripts/d83_1366_close.py'],dependencies='Python3.12,numpy,scipy,clang++,node;all numerical thread env variables1',note='Synthetic source hashes and frozen keys/seeds in STAGE0/FREEZE;elapsed-time annealing endpoints are hardware/scheduling dependent;byte-for-byte search rerun is not claimed. Existing raw native endpoints enable exact score/certificate replay. Run close once;ledger integration is not a research rerun.'))
     dump('CLOSE',dict(utc=utc(),awake_seconds=clock('close_complete'),outcome='NO_GO_83CARD75',accepted=0,plant_restarts=4,null_restarts=2,allocated_worker_seconds=6*1440,measured_worker_seconds=sum(r['seconds'] for r in rows),stage2='SKIPPED_RULE',fresh_cases=0,Eye_access=False,next=nxt))
     subprocess.run(['git','add','--','notes/IDEAS.md','notes/pending','README.md','data/research-map.json','research-map.html'],check=True)
     checkpoint('close')

@@ -1,5 +1,18 @@
 """Conditional fixed-true-move diagnostic using1298's own name proposals."""
 from d83_1366_common import *
+def physical_prefixes(p,key,answer):
+    """Count actual decoder emissions, stopping rather than forcing each crib."""
+    n=p['n'];lookup={r:j for j,r in enumerate(p['readers'])}
+    pushes=[inverse([(v+1)%n for v in t]) for t in key['T']];rows=[]
+    for b,(ct,cr) in enumerate(zip(p['ciphertext'],p['crib'])):
+        pos=inverse(key['q']);text=[];reason='END'
+        for t,y in enumerate(ct):
+            x=lookup.get(pos[y])
+            if x is None:reason='NOT_AT_READER';break
+            if cr[t] is not None and x!=cr[t]:reason='KNOWN_LETTER_CONFLICT';break
+            text.append(x);pos=[pushes[x][v] for v in pos]
+        rows.append(dict(body=b,emitted=len(text),correct=sum(x==y for x,y in zip(text,answer['plaintext'][b])),stop=reason))
+    return dict(rows=rows,emitted=sum(x['emitted'] for x in rows),correct=sum(x['correct'] for x in rows))
 def prefix_conflict(p,key):
     decks=[list(range(p['n'])) for _ in p['ciphertext']];names={};glyphs={};depth=0
     for t in range(max(map(len,p['ciphertext']))):
@@ -37,7 +50,8 @@ def main():
     for row in s1['rows']:
         if row['case']=='null75':continue
         o=read(G/f'outputs/{row["tag"]}.json');p=read(G/f'inputs/{row["case"]}.json')
-        conflicts.append(dict(tag=row['tag'],**prefix_conflict(p,o['key'])))
+        a=read(G/f'answers/{row["case"][:2]}.json')
+        conflicts.append(dict(tag=row['tag'],**prefix_conflict(p,o['key']),physical_prefixes=physical_prefixes(p,o['key'],a)))
     dump('DIAGNOSIS',dict(status='COMPLETE',rows=rows,pilot_fixed_move_conflicts=conflicts,diagnostic_only=True,no_recovery_gate_credit=True,awake_seconds=clock('diagnosis_complete')))
     checkpoint('diagnosis')
 if __name__=='__main__':main()
