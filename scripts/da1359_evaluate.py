@@ -7,6 +7,8 @@ NAMES=['D-RANK','D-ALL','D-ALL-16x13','D-ALL-19x9','S-CF','v2']
 def seal():
     clock('stage1_seal_before',True); f=read(R/'FREEZE.json');panel=read(R/'PANEL.json')
     assert panel['K']==f['K']==3
+    for p in f['pins']+[f['binary'],f['refill']]+list(read(R/'STAGE0.json')['pins'].values()):
+        assert pin(ROOT/p['path'])==p
     old=read(ROOT/f['control_seals']['path']);assert pin(ROOT/f['control_seals']['path'])==f['control_seals']
     rows=[];panels=[]
     for pp in f['panels']:
