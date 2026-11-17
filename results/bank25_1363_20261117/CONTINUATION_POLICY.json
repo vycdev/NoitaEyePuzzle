@@ -1,0 +1,27 @@
+{
+  "before_pilot_grades": true,
+  "calculation": {
+    "all_stage2_minimum_wall_seconds": 8520,
+    "both_extra_arms_worker_seconds": 3120,
+    "both_extra_pools_worker_seconds": 10800,
+    "extra_two_case_minimum_wall_seconds": 6960,
+    "pilot_four_arms_worker_seconds": 3120,
+    "single_extra_case_pool_minimum_wall_seconds": 3000,
+    "single_extra_case_with_two_arms_seconds": 3780
+  },
+  "cumulative_stage2_ceiling_seconds": 12600,
+  "frozen_utc": "2026-11-17T10:09:48.782105+00:00",
+  "hard_task_seconds": 14400,
+  "interpretation": "Carry all unused Stage0/1 time forward, using their20+100 plus Stage2 90 minute cumulative ceiling. Stage3 is conditional on dev GO and cannot be borrowed backward. The optional two-case extension cannot fit this ceiling after the pilot.",
+  "no_solver_or_budget_change": true,
+  "order": [
+    "FI_a",
+    "EN1"
+  ],
+  "policy": "If the owner100-minute hard-task remaining-time floor holds, complete FI_a with unchanged six calls and both780s arms. Next complete EN1 only if its full frozen case fits the carried stage ceiling. Never truncate or rerun a completed call. If fewer than2 two-step certificates remain mathematically possible, STOP by futility. GO with an unrun case requires the frozen GO inequality to hold for every possible outcome of that case; otherwise incomplete due the precise stage time ceiling.",
+  "source": {
+    "bytes": 4568,
+    "path": "results/bank25_1363_20261117/continue.py",
+    "sha256": "a26d6063bc4947c55ea62067751b806682980328f30b2d7d9a692f2e4b0672a1"
+  }
+}
