@@ -1,0 +1,114 @@
+{
+  "interpretation": "PASS means exact agreement with the unchanged stored projection/certificate, not six certificates. The three documented CAPPED projections fail physical re-encryption as expected.",
+  "rows": [
+    {
+      "LM_replay": true,
+      "certificate": true,
+      "exact_reencrypt": true,
+      "independent": {
+        "independent_decode": true,
+        "independent_reencryption": true,
+        "legal_L1249": true,
+        "messages": 9,
+        "reencryption_characters": 1027,
+        "supplied_characters": 511,
+        "supplied_matches": 511
+      },
+      "legal": true,
+      "objective_replay": true,
+      "physical_crib_hits": 511,
+      "projection_replay": true,
+      "reader_hits": 1027,
+      "reencryption_matches": 1027,
+      "supplied_text_matches": 511,
+      "tag": "fresh_0_en_plant"
+    },
+    {
+      "LM_replay": true,
+      "certificate": false,
+      "exact_reencrypt": false,
+      "independent": null,
+      "legal": true,
+      "objective_replay": true,
+      "physical_crib_hits": 303,
+      "projection_replay": true,
+      "reader_hits": 1012,
+      "reencryption_matches": 810,
+      "supplied_text_matches": 511,
+      "tag": "fresh_1_en_plant"
+    },
+    {
+      "LM_replay": true,
+      "certificate": true,
+      "exact_reencrypt": true,
+      "independent": {
+        "independent_decode": true,
+        "independent_reencryption": true,
+        "legal_L1249": true,
+        "messages": 9,
+        "reencryption_characters": 1027,
+        "supplied_characters": 511,
+        "supplied_matches": 511
+      },
+      "legal": true,
+      "objective_replay": true,
+      "physical_crib_hits": 511,
+      "projection_replay": true,
+      "reader_hits": 1027,
+      "reencryption_matches": 1027,
+      "supplied_text_matches": 511,
+      "tag": "fresh_2_fi_plant"
+    },
+    {
+      "LM_replay": true,
+      "certificate": true,
+      "exact_reencrypt": true,
+      "independent": {
+        "independent_decode": true,
+        "independent_reencryption": true,
+        "legal_L1249": true,
+        "messages": 9,
+        "reencryption_characters": 1027,
+        "supplied_characters": 511,
+        "supplied_matches": 511
+      },
+      "legal": true,
+      "objective_replay": true,
+      "physical_crib_hits": 511,
+      "projection_replay": true,
+      "reader_hits": 1027,
+      "reencryption_matches": 1027,
+      "supplied_text_matches": 511,
+      "tag": "fresh_3_fi_plant"
+    },
+    {
+      "LM_replay": true,
+      "certificate": false,
+      "exact_reencrypt": false,
+      "independent": null,
+      "legal": true,
+      "objective_replay": true,
+      "physical_crib_hits": 507,
+      "projection_replay": true,
+      "reader_hits": 1025,
+      "reencryption_matches": 1022,
+      "supplied_text_matches": 511,
+      "tag": "fresh_4_en_shuffled"
+    },
+    {
+      "LM_replay": true,
+      "certificate": false,
+      "exact_reencrypt": false,
+      "independent": null,
+      "legal": true,
+      "objective_replay": true,
+      "physical_crib_hits": 117,
+      "projection_replay": true,
+      "reader_hits": 996,
+      "reencryption_matches": 622,
+      "supplied_text_matches": 511,
+      "tag": "fresh_5_fi_free"
+    }
+  ],
+  "status": "PASS"
+}
