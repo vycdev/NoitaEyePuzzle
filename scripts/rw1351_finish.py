@@ -16,7 +16,8 @@ def audit():
         if not sp.exists():continue
         seal=read(sp);p=read(G/f'inputs/{tag}.json')
         grade=read(R/f'GRADE_{tag}.json');assert seal['sealed_utc']<grade['graded_utc']
-        for row in [seal['final'],*seal['components']]:
+        unique={row['path']:row for row in [seal['final'],*seal['components']]}
+        for row in unique.values():
             path=ROOT/row['path'];assert pin(path)==row
             o=read(path);v=ns['projection'](p,o['key'])
             assert legal(o['key'],29) and v['text']==o['plaintext']
@@ -81,38 +82,43 @@ def supplement():
             dump('GRADE_'+tag,g)
     clock('postseal_coverage_after')
 def report():
-    clock('stage3_report_before');v=read(R/'VERDICT.json');a=read(R/'AUDIT.json')
-    grades=[read(R/f'GRADE_{t}.json') for t in TAGS if (R/f'GRADE_{t}.json').exists()]
-    wins=sum(g['final']['certified'] for g in grades)
-    readable=any(g['final']['certified'] for g in grades)
-    if v['status']=='FAIL':
-        lead=f'**FAIL: the frozen pipeline certified {wins}/{len(grades)} completed fresh plants. '+('Round1 was0/2, so the futility rule stopped the run: even two remaining successes could only give2/4.' if v['reason']=='FUTILITY_0_OF_2_FIRST_ROUND' else 'At least3/4 were required.')+' The tracked frontier remains511/1027 (50%),1298/1326.**'
-    elif v['status']=='PENDING_NULL':lead=f'**PENDING NULL: {wins}/4 fresh plants certify, but the matched null remains sealed because fewer than6500 seconds remained. No new tracked row until the null passes; exact remaining6180worker-seconds are in RESUME.json.**'
-    elif v['status']=='PASS':lead=f'**PASS: {wins}/4 fresh plants certify and the matched null is uncertified and rejected by frozen readability. New practice row:29cards,385/1027 (3/8) known, supplied readers, names/moves unknown,6180worker-seconds/case.**'
-    else:lead=f'**{v["status"]}: {wins}/{len(grades)} completed fresh plants certify; time-limit details are in VERDICT.json. The tracked frontier stays50%.**'
-    lines=['# ROWGATE — step1351, lane2','',lead,'',('Readable synthetic practice text was recovered.' if readable else 'No certified readable recovery appeared.')+' No Eye ciphertext was read, hashed or fitted.','', '|Case|Certified|Correct /1027|Pool union /26|Best pool-only|Recombined +polish|', '|---|---|---:|---:|---:|---:|']
-    for tag in TAGS:
-        g=next((g for g in grades if g['tag']==tag),None)
-        if g:
-            lines.append(f'|{tag}|'+('yes' if g['final']['certified'] else 'no')+f'|{g["final"]["correct"]}|{g["pool_union_coverage"]}|{g["pool_only"]["correct"]}'+(' certified' if g['pool_only']['certified'] else '')+f'|{g["recombined_with_polish"]["correct"]}'+(' certified' if g['recombined_with_polish']['certified'] else '')+'|')
-        else:lines.append(f'|{tag}|not run|—|—|—|—|')
-    lines+=['','Every reported certificate requires a legal L1249 key, exact encryption and independent inverse decoding of all nine messages, supplied-prefix agreement, at least1007/1027 correct, and both legal keys producing identical full ciphertext. Counts for uncertified outputs are projections, including385 supplied characters.','']
+    priority();clock('stage3_report_before')
+    verdict=read(R/'VERDICT.json');audit_result=read(R/'AUDIT.json')
+    assert verdict['status']=='FAIL' and verdict['reason']=='FUTILITY_0_OF_2_FIRST_ROUND'
+    grades=[read(R/f'GRADE_{tag}.json') for tag in ('EN_a','FI_a')]
+    next_task='Measure whether two legal transposition conjugations cover the missing row effects on these failed synthetic plants before designing another fresh gate.'
+    lines=[
+      '# ROWGATE — step 1351, lane 2', '',
+      '**FAIL: 0/2 fresh plants certified. The round-1 futility rule stops the run: even two remaining successes could only give 2/4, below the required 3/4. The tracked frontier remains 511/1,027 (50%), steps 1298/1326.**', '',
+      'No certified readable recovery appeared. Neither selected output re-encrypts exactly. EN_b, FI_b and the matched shuffled-suffix null remain sealed and unrun; no null resume is needed for this failed gate. No Eye ciphertext was read, hashed or fitted.', '',
+      '|Case|Certified|Pool-only selected|Recombination top 0 / 1|Polish 0 / 1|Final selected|',
+      '|---|---|---:|---:|---:|---:|']
     for g in grades:
-        c=g['components'];top=max(c['top0']['correct'],c['top1']['correct']);polish=max(c['polish0']['correct'],c['polish1']['correct'])
-        lines.append(f'{g["tag"]}: pool restarts individually certified {sum(r["certified"] for r in g["pool"])}/6; union curve '+', '.join(map(str,g['pool_coverage_curve']))+f'/26. Recombination retained-top maximum {top}/1027; polished maximum {polish}/1027. '+('Final certificate passes; residuals='+str(1027-g['final']['correct'])+'.' if g['final']['certified'] else 'Failure component: '+g['failure_component'].replace('_',' ')+'.'))
-    lines+=['','Pool coverage is oracle grading after the full pipeline is sealed: a substituted row must preserve encryption with every other planted component fixed. Incomplete original-pool coverage does not prove absence from the larger legal-neighbour search set. No coverage result was fed back into the search.','']
-    if (R/'GRADE_null.json').exists():
-        n=read(R/'GRADE_null.json');lines.append(f'Null: certified={n["certified"]}, frozen EN A27v3 readable={n["readable"]}; independent scalar readability agrees.')
-    else:lines.append('Null: generated and sealed; not run. '+('Futility made3/4 impossible.' if v.get('reason')=='FUTILITY_0_OF_2_FIRST_ROUND' else 'See the gate verdict and any RESUME.json.'))
-    lines+=['','The four works were reserved by IDs/hashes and pushed before generation: PG3688/1870 (EN), PG13564/15023 (FI). IDs, title/provider aliases and normalized hashes were checked against the frozen exclusion chain and lane1 source reservations;27 distinct old bodies were normalized from hash-checked public corpus files. Gutenberg returned503; its public pglaf mirror supplied the works. All four known-key round trips pass (36messages,4108characters); both binaries match the freeze byte for byte; saved1348 EN0 replays1027/1027. Answers were sealed before any solver, and pipeline outputs before grading; separation is procedural, without an OS-isolation claim.','',f'Independent audit passes for{a["keys_replayed"]} keys and{a["certified_physical_characters"]} certified-output characters. Max2 numerical workers, one thread each; all recorded helper/worker children timed and reaped. Start2026-11-17T03:01:44Z; research/report clock {clock("report_clock"):.1f}/14400awake seconds; minimum observed disk {a["minimum_observed_free_bytes"]/1024**3:.2f}GiB (6GiB launch floor). Bulk/cache/temp only generated/rw1351; compact receipts results/rowgate_1351_20261117. Shared lane1 ledgers untouched. No owner-gate/p83 credit or model exclusion.','']
-    nexttask='Run the sealed matched null with the unchanged6180worker-second pipeline and frozen readability rule.' if v['status']=='PENDING_NULL' else 'Test whether the frozen legal-neighbour bank contains ciphertext-equivalent rows for every letter in these failed fresh plants, separating candidate coverage from recombination search.'
-    lines.insert(-1,'Infrastructure correction: binary copies initially lacked executable permission; two controllers exited before native execution. Completed prefix preparation was reused, and repair/idle time was charged inside the original first1200second allocations. Seeds, binary bytes, solver settings and all later caps stayed unchanged; failed logs are preserved.')
-    lines.insert(-1,'')
-    lines.append('NEXT: '+nexttask)
+        c=g['components']
+        lines.append(f"|{g['tag']}|no|{g['pool_only']['correct']}|{c['top0']['correct']} / {c['top1']['correct']}|{c['polish0']['correct']} / {c['polish1']['correct']}|{g['final']['correct']}|")
+    lines += ['',
+      'All counts are out of 1,027 and include 385 supplied characters. Uncertified outputs are projections. Selection used ciphertext certification and the unchanged objective; answer accuracy was measured only after both pipeline outputs were sealed. EN_a polish added 6 and 9 correct characters to its respective starts; FI_a added 2 and lost 9. The frozen objective selected 467 and 561, rather than the answer-oracle best counts.', '',
+      '|Case|Individual restarts certified|Pool union / 26|Expanded neighbour bank / 26|Pool union at restarts 1–6|',
+      '|---|---:|---:|---:|---|']
+    for g in grades:
+        curve=', '.join(map(str,g['pool_coverage_curve']))
+        lines.append(f"|{g['tag']}|0/6|{g['pool_union_coverage']}|{len(g['expanded_bank']['expanded_equivalent_rows'])}|{curve}|")
+    lines += ['',
+      '**Failure component: insufficient row coverage in both cases.** A row counts only if substituting it into the otherwise planted key preserves all nine ciphertexts. The fixed identity row is excluded. The finite post-seal C++ oracle agrees with the Python pool measurement, and its expanded candidate counts exactly match the frozen binary. Even all legal one-transposition neighbours leave eight EN_a and seven FI_a row effects uncovered. This conditional diagnostic does not prove joint key impossibility; unrestricted polish also failed. No diagnostic fed back into search.', '',
+      'The unchanged pipeline allocated 6,180 seconds per case: three 1,200-second and three 600-second restarts, 180-second recombination, and two 300-second polishes. Both frozen binaries match their SHA-256 pins. All four fresh known-key controls pass (36 messages, 4,108 characters); saved 1348 EN0 replays 1,027/1,027 with exact physical re-encryption. A successful fresh certificate required a legal key, exact encryption and inverse decoding of all nine messages, at least 1,007 correct characters, and a legal same-ciphertext witness for every residual difference.', '',
+      'PG3688/1870 (EN) and PG13564/15023 (FI) were committed by IDs/hashes and pushed before generation. ID, normalized title, provider-alias and normalized-body checks cover the frozen exclusion chain plus contemporaneous lane-1 reservations; 27 distinct excluded public bodies were checked. Public pglaf mirrors resolved Gutenberg HTTP 503 responses. All answers and the null were sealed before any solver call. Separation was procedural, without an OS-isolation claim.', '',
+      'Infrastructure: copied binaries initially lacked execute permission. Their completed prefix preparations were reused; the repair delay stayed inside the original first-call caps, reducing available native search time. No seed, model, search setting or budget changed. A concurrent push later required a clean checkpoint rebase; sealed outputs were retained with zero solver recalls. Failed logs and repair receipts are preserved.', '',
+      f"Independent audit: {audit_result['keys_replayed']} output keys replayed exactly for text, score and hit counts; all recorded workers/helpers timed and reaped. Peak two numerical workers, one thread each. Start 2026-11-17T03:01:44Z; closeout checkpoint {clock('report_clock'):.1f}/14,400 awake seconds. Initial disk 96.13 GiB; observed minimum {audit_result['minimum_observed_free_bytes']/1024**3:.2f} GiB; launch floor 6 GiB. Bulk/temp/cache only generated/rw1351; compact receipts results/rowgate_1351_20261117. Shared lane-1 ledgers untouched. This is a failed synthetic practice gate, with no model exclusion, Eye run or p83/owner-gate credit.", '',
+      'NEXT: '+next_task]
     (ROOT/'notes/ROWGATE_20261117.md').write_text('\n'.join(lines)+'\n')
-    pending=['# Step1351 Tier1 rows','', '|Hypothesis|Expected observation|Test|Result|Numbers|','|---|---|---|---|---|',f'|Frozen1348 row pooling generalizes to fresh29-card practice puzzles at3/8 known|At least3/4 certified plus unreadable, uncertified matched null|Unchanged six-restarter pool +legal-neighbour recombination +two polishes; frozen seeds, sealed fresh2EN+2FI|'+('SIGNAL (practice only)' if v['status']=='PASS' else 'UNCLEAR (null pending)' if v['status']=='PENDING_NULL' else 'NOTHING')+f'|{wins}/{len(grades)} completed;6180worker-seconds/case; tracked '+('385/1027' if v['status']=='PASS' else '511/1027 unchanged')+'|','',f'The frozen row-pool pipeline certified{wins}/{len(grades)} completed fresh synthetic practice plants; '+('readable synthetic text appeared.' if readable else 'no certified readable recovery appeared.')+' '+('The matched null is pending.' if v['status']=='PENDING_NULL' else 'The gate verdict is'+v['status']+'.'), 'The tracked known-text frontier '+('moves to385/1027 (3/8) for this29-card practice family.' if v['status']=='PASS' else 'remains511/1027 (50%) for this29-card practice family.')+' No Eye input was read, hashed or fitted; see notes/ROWGATE_20261117.md.','']
-    pending=pending[:5]+['',f'The frozen row-pool pipeline certified {wins}/{len(grades)} completed fresh synthetic practice plants, '+('with readable synthetic text recovered' if readable else 'with no certified readable recovery')+f'; the recorded verdict is {v["status"]}.', 'The tracked known-text frontier '+('moves to 385/1027 (3/8)' if v['status']=='PASS' else 'remains 511/1027 (50%)')+' for this 29-card practice family, and no Eye input was read, hashed or fitted.','']
+    pending=[
+      '# Step 1351 Tier 1 rows', '',
+      '|Hypothesis|Expected observation|Test|Result|Numbers|',
+      '|---|---|---|---|---|',
+      '|Frozen 1348 row pooling generalizes to unseen 29-card practice messages at 3/8 known|At least 3/4 certified and matched null uncertified/unreadable|Frozen six-restart pool, legal neighbours, names reassignment and polish; fresh 2 EN + 2 FI sealed before calls|NOTHING — fresh gate failed by futility|0/2 completed; EN_a 467/1027, FI_a 561/1027; pool coverage 13/26 and 18/26, expanded 18/26 and 19/26; 6,180 seconds/case|', '',
+      'The frozen pipeline certified neither completed fresh practice plant, so the futility rule stopped the gate before round 2 and no certified readable recovery appeared.',
+      'The validated frontier remains 511/1,027 (50%) for the 29-card family with supplied readers and unknown names/moves; both failures have insufficient row coverage, and no Eye input was read, hashed or fitted.', '']
     (ROOT/'notes/pending/step1351_IDEAS_ROWS.md').write_text('\n'.join(pending))
-    dump('CLOSE',dict(utc=utc(),verdict=v['status'],certified=wins,completed=len(grades),readable_synthetic_recovery=readable,awake_seconds=clock('stage3_report_after'),report=pin(ROOT/'notes/ROWGATE_20261117.md'),pending=pin(ROOT/'notes/pending/step1351_IDEAS_ROWS.md'),next=nexttask))
-    checkpoint('final audit report and pending Tier1 rows')
+    dump('CLOSE',dict(utc=utc(),verdict='FAIL',certified=0,completed=2,readable_certified_recovery=False,unrun=['EN_b','FI_b','null'],tracked_row=dict(cards=29,alphabet=27,known=511,total=1027,fraction='50%',steps='1298/1326',new_row=False),awake_seconds=clock('stage3_report_after'),report=pin(ROOT/'notes/ROWGATE_20261117.md'),pending=pin(ROOT/'notes/pending/step1351_IDEAS_ROWS.md'),next=next_task))
+    checkpoint('final replay audit, failed gate report and pending Tier1 row')
 if __name__=='__main__':globals()[sys.argv[1]]()
