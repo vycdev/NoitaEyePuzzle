@@ -105,7 +105,31 @@ def prefix_depth(p,k):
             if x!=want:break
             z+=1;d=[d[(v+1)%p['n']] for v in k['T'][x]]
         counts.append(z)
-    return dict(prefix_depth=sum(counts),per_body_prefix_depth=counts)
+    # Separate coordinate-only checks: permit any consistent shared naming.
+    # Counts depend on scheduling, so retain body order and round-robin order.
+    names={};where={};explained=0;conflict=None
+    for b,(ct,cr) in enumerate(zip(p['ciphertext'],p['crib'])):
+        d=list(range(p['n']))
+        for t,(g,x) in enumerate(zip(ct,cr)):
+            if x is None:break
+            slot=d[rs[x]]
+            if (slot in names and names[slot]!=g) or (g in where and where[g]!=slot):
+                conflict=dict(body=b,position=t,slot=slot,glyph=g);break
+            names[slot]=g;where[g]=slot;explained+=1
+            d=[d[(v+1)%p['n']] for v in k['T'][x]]
+        if conflict is not None:break
+    body_explained,body_conflict=explained,conflict
+    names={};where={};explained=0;conflict=None;decks=[list(range(p['n'])) for _ in p['ciphertext']]
+    for t in range(max(map(len,p['crib']))):
+        for b,(ct,cr) in enumerate(zip(p['ciphertext'],p['crib'])):
+            if t>=len(cr) or cr[t] is None:continue
+            g,x=ct[t],cr[t];slot=decks[b][rs[x]]
+            if (slot in names and names[slot]!=g) or (g in where and where[g]!=slot):
+                conflict=dict(body=b,position=t,slot=slot,glyph=g);break
+            names[slot]=g;where[g]=slot;explained+=1
+            decks[b]=[decks[b][(v+1)%p['n']] for v in k['T'][x]]
+        if conflict is not None:break
+    return dict(prefix_depth=sum(counts),per_body_prefix_depth=counts,naming_consistency_depth=explained,naming_conflict=conflict,body_order_naming_consistency_depth=body_explained,body_order_naming_conflict=body_conflict)
 def prefix(p):
     trie={};states=1;edges=[];obs=[]
     for ct,cr in zip(p['ciphertext'],p['crib']):
@@ -188,6 +212,53 @@ def verify_refill(tag,plant,answer=True):
     z={k:raw[k] for k in ('status','elapsed_seconds','root_complete','root_consistent','root_seconds','nodes','failures','prefix_completions','certified_completions','distinct_texts','deepest_emissions','deepest_fixed_cells','deepest_fixed_rows','deepest_fixed_names')}
     z.update(tag=tag,plant=plant,enumeration_finished=finished,rule_pass_texts=len(accepted),decoder_accepted=selected is not None,selected=selected,best_correct=max((r.get('correct',0) for r in rows),default=None),worst_correct=min((r.get('correct',0) for r in rows),default=None),output=pin(op),certificates=pin(G/'outputs'/(tag+'_CERTIFICATES.json')))
     event('CALLS',**z);print(json.dumps(z),flush=True);return z
+def verifyone():
+    tag,plant=sys.argv[2:4]
+    write(R/(tag+'_VERIFIED.json'),verify_refill(tag,plant,plant!='null75'))
+def endpoint():
+    tag,plant=sys.argv[2:4];o=parse_native(G/'outputs'/(tag+'.native'))
+    write(G/'outputs'/(tag+'.json'),o)
+    p=read(D/'inputs'/(plant+'.json'));ans=None if plant=='null75' else read(D/'answers'/(p['language']+'.json'))
+    z=dict(tag=tag,plant=plant,**assess(p,o['key'],o['plaintext'],ans),native_seconds=o['native_seconds'],proposals=o['proposals'],output=pin(G/'outputs'/(tag+'.native')))
+    write(R/(tag+'_VERIFIED.json'),z)
+def replay0():
+    textsets=[]
+    for variant in ('old','new'):
+        op=G/'outputs'/('toy_'+variant+'.json');data=read(op);assert data['status']=='ALL'
+        textsets.append({tuple(map(tuple,json.loads(line)['witness']['plaintext'])) for line in Path(str(op)+'.texts.jsonl').open()})
+    assert textsets[0]==textsets[1] and len(textsets[0])==2
+    p83=read(D/'inputs/en75.json');ans=read(D/'answers/en.json')
+    for n in (29,83):
+        key=ans['key'] if n==83 else randomkey(29,27,13710029)
+        op=read(G/'outputs'/f'oracle{n}.json');w=op['certified_best'];k=dict(q=w['q'],T=w['T'])
+        assert op['status']=='ALL' and op['distinct_texts']==1 and legal(k,n,27)
+        assert w['plaintext']==ans['plaintext'] and encrypt(w['plaintext'],k,n,27)==encrypt(ans['plaintext'],key,n,27)
+        wrong=read(G/'outputs'/f'oracle{n}_wrong.json');assert wrong['status']=='UNSAT' and wrong['certified_completions']==0
+    for lang in ('en','fi'):
+        p=read(D/'inputs'/(lang+'75.json'));a=read(D/'answers'/(lang+'.json'))
+        assert legal(a['key'],83,27) and encrypt(a['plaintext'],a['key'],83,27)==p['ciphertext']
+        text,_,_=decode(p['ciphertext'],a['key'],83,27);assert text==a['plaintext']
+    controls=[]
+    for plant in ('en75','fi75','null75'):
+        for rep in (1,2):
+            p=read(D/'inputs'/(plant+'.json'));o=read(D/'outputs'/f'{plant}_r{rep}.json');ans=None if plant=='null75' else read(D/'answers'/(p['language']+'.json'))
+            parsed=parse_native(D/'outputs'/f'{plant}_r{rep}.native_output')
+            assert parsed['key']==o['key'] and parsed['plaintext']==o['plaintext'] and abs(parsed['lm']-o['lm'])<1e-7
+            grade=assess(p,o['key'],o['plaintext'],ans);assert abs(grade['full_lm']-o['lm'])<1e-7
+            controls.append(dict(tag=f'{plant}_r{rep}',**grade))
+    write(R/'ORIGINAL_START_CONTROLS.json',controls)
+    write(R/'TIMED_CORRECTNESS_REPLAY.json',dict(status='PASS',toy_distinct_texts=2,oracles=[29,83],wrong_prefixes_rejected=2,roundtrip_characters=2054))
+def certify0():
+    timed([sys.executable,'-B',__file__,'replay0'],'timed_correctness_replay',120)
+def startcontrols():
+    rows=[]
+    for plant in ('en75','fi75','null75'):
+        p=read(D/'inputs'/(plant+'.json'))
+        for rep in (1,2):
+            path=D/'outputs'/f'{plant}_r{rep}.warm';v=list(map(int,path.read_text().split()));n=p['n']
+            k=dict(q=v[:n],T=[v[n+x*n:n+(x+1)*n] for x in range(p['a'])]);assert legal(k,n,p['a'])
+            rows.append(dict(tag=f'{plant}_r{rep}',**prefix_depth(p,k),input=pin(path)))
+    write(R/'ORIGINAL_WARM_CONTROLS.json',rows)
 def stage0():
     beg=clock('stage0_start');f=read(ROOT/'results/portfolio_1360_20261117/FREEZE.json');assert f['threshold']==-2.46
     pins=[pin(ROOT/'results/portfolio_1360_20261117/FREEZE.json')]
@@ -259,7 +330,8 @@ def complete_partial(p,flat,seed):
         if len(known)==n:T.append(row);continue
         # Random support sets include every forced moved site. Rejection sampling
         # covers identity, both3-cycle orientations and all disjoint-swap rows.
-        forced=[r for r,v in known.items() if r!=v];others=[r for r in range(n) if r not in forced]
+        forced=sorted({s for r,v in known.items() if r!=v for s in (r,v)})
+        others=[r for r in range(n) if r not in forced]
         candidates=[]
         if not forced and all(r==v for r,v in known.items()):candidates.append(list(range(n)))
         attempts=0
@@ -278,11 +350,22 @@ def complete_partial(p,flat,seed):
     k=dict(q=q,T=T);assert legal(k,n,a)
     assert all(v<0 or v==w for v,w in zip(flat,sum(T,[])+q))
     return k
+def makewarm():
+    tag,plant,source,seed=sys.argv[2:6];seed=int(seed)
+    p=read(D/'inputs'/(plant+'.json'));raw=read(G/'outputs'/(source+'.json'))
+    flat=raw['deepest_partial'];assert flat,('NO_PARTIAL',plant)
+    warmkey=complete_partial(p,flat,seed);warm=G/'inputs'/(tag+'.warm')
+    warm.write_text(' '.join(map(str,warmkey['q']+sum(warmkey['T'],[])))+'\n')
+    depth=prefix_depth(p,warmkey)
+    assert depth['prefix_depth']>=raw['deepest_emissions'],'PARTIAL_EXPORT_PHYSICAL_REPLAY_MISMATCH'
+    write(G/'inputs'/(tag+'_WARM_META.json'),dict(tag=tag,plant=plant,seed=seed,refill_source=source,partial_emissions=raw['deepest_emissions'],partial_rows=raw['deepest_fixed_rows'],partial_names=raw['deepest_fixed_names'],initial_prefix_depth=depth,warm=pin(warm),seconds=1440))
 def stage2():
     if read(R/'STAGE1.json')['status']=='GO':checkpoint('STAGE2',status='SKIPPED_RULE',reason='Stage1 accepted >=98% on both plants');return
     beg=clock('stage2_start');sources={}
+    write(R/'STAGE2_FREEZE.json',dict(utc=utc(),solver=pin(D/'search'),refill=pin(G/'refill'),seconds_each=1440,restarts=dict(en75=2,fi75=2,null75=1),waves=[['fi75_1','en75_1'],['null75_1','fi75_2'],['en75_2']],accept='legal key, exact all-nine physical decode/re-encryption, all known prefixes, conditional suffix frozen4gram mean>=-2.46',go='any accepted plant >=98% by open answer; null unaccepted',source='Stage1 deepest explained emissions; if <=90 use best of three extra120s calls per plant, ties most singleton cells',completion='legal random rows preserving every singleton; uniform remaining name permutation; seeds13713000+100*wave_index+rep+(10FI/20null)',extra_seed_rule='13712000+j,j=0,1,2; unchanged distinct DFS is deterministic, so these are seeded repeated timed calls, not independent randomized search evidence'))
     for plant in ('en75','fi75','null75'):sources[plant]='blank_'+plant
     extras=[]
+    extra_sources={}
     for plant in ('en75','fi75'):
         if read(G/'outputs'/(sources[plant]+'.json'))['deepest_emissions']<=90:
             for j in range(3):extras.append((plant,j))
@@ -291,27 +374,29 @@ def stage2():
         for plant,j in extras[i:i+2]:jobs.append(refilljob(read(D/'inputs'/(plant+'.json')),f'extra_{plant}_{j}',120,seed=13712000+j))
         wave(jobs)
         for plant,j in extras[i:i+2]:
-            tag=f'extra_{plant}_{j}';verify_refill(tag,plant)
+            tag=f'extra_{plant}_{j}'
+            timed([sys.executable,'-B',__file__,'verifyone',tag,plant],'certify_'+tag,120)
             key=lambda t:(read(G/'outputs'/(t+'.json'))['deepest_emissions'],read(G/'outputs'/(t+'.json'))['deepest_fixed_cells'])
-            if key(tag)>key(sources[plant]):sources[plant]=tag
+            if plant not in extra_sources or key(tag)>key(extra_sources[plant]):extra_sources[plant]=tag
+    sources.update(extra_sources)
     plans=[]
     for waveidx,pairs in enumerate(((('fi75',1),('en75',1)),(('null75',1),('fi75',2)),(('en75',2),))):
         jobs=[]
         for plant,rep in pairs:
             p=read(D/'inputs'/(plant+'.json'));raw=read(G/'outputs'/(sources[plant]+'.json'));tag=f'anneal_{plant}_{rep}';seed=13713000+100*waveidx+rep+(10 if plant=='fi75' else 20 if plant=='null75' else 0)
             # Empty fixed-point snapshot still has row0; preserve known singleton names.
-            flat=raw['deepest_partial'];assert flat,('NO_PARTIAL',plant)
-            warmkey=complete_partial(p,flat,seed);warm=G/'inputs'/(tag+'.warm');warm.write_text(' '.join(map(str,warmkey['q']+sum(warmkey['T'],[])))+'\n')
+            timed([sys.executable,'-B',__file__,'makewarm',tag,plant,sources[plant],seed],'complete_'+tag,120)
+            warm=G/'inputs'/(tag+'.warm')
             ip=G/'inputs'/(tag+'.txt');native_input(p,ip);op=G/'outputs'/(tag+'.native')
-            meta=dict(tag=tag,plant=plant,seed=seed,refill_source=sources[plant],partial_emissions=raw['deepest_emissions'],partial_rows=raw['deepest_fixed_rows'],partial_names=raw['deepest_fixed_names'],initial_prefix_depth=prefix_depth(p,warmkey),warm=pin(warm),seconds=1440)
+            meta=read(G/'inputs'/(tag+'_WARM_META.json'))
             plans.append(meta);write(R/'STAGE2_PLANS.json',plans)
             jobs.append((tag,[D/'search',ip,D/f'lm_{p["language"]}.bin',op,1440,seed,warm],1450))
         assert clock('before_anneal_wave')+1440<12900,'CLOSE_RESERVE'
         wave(jobs)
         for plant,rep in pairs:
-            tag=f'anneal_{plant}_{rep}';o=parse_native(G/'outputs'/(tag+'.native'));write(G/'outputs'/(tag+'.json'),o)
-            p=read(D/'inputs'/(plant+'.json'));ans=None if plant=='null75' else read(D/'answers'/(p['language']+'.json'))
-            z=dict(tag=tag,plant=plant,**assess(p,o['key'],o['plaintext'],ans),native_seconds=o['native_seconds'],proposals=o['proposals'],output=pin(G/'outputs'/(tag+'.native')))
+            tag=f'anneal_{plant}_{rep}'
+            timed([sys.executable,'-B',__file__,'endpoint',tag,plant],'certify_'+tag,120)
+            z=read(R/(tag+'_VERIFIED.json'))
             event('ANNEAL',**z);print(json.dumps(z),flush=True)
         checkpoint('STAGE2_PARTIAL',completed_waves=waveidx+1)
     rows=[json.loads(x) for x in (R/'ANNEAL.jsonl').read_text().splitlines()]
