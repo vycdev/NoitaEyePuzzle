@@ -1,0 +1,131 @@
+{
+  "checks": [
+    {
+      "decision": {
+        "accepted": true,
+        "certified": true,
+        "exact_reencrypt": true,
+        "legal": true,
+        "readable": true,
+        "suffix_lm": -1350.994760564585,
+        "suffix_mean": -2.337361177447379,
+        "unknown_characters": 578
+      },
+      "exactly_reproduced": true,
+      "input_pin": {
+        "bytes": 21688,
+        "path": "generated/ln1350/inputs/fresh1_en.json",
+        "sha256": "33ceef1e21825781c5c59f8c106eb67805691ca2d0cc93bd6dcd15b7d10b93a1"
+      },
+      "label": "1359_fresh1_en_d1",
+      "state_pin": {
+        "bytes": 20261,
+        "path": "generated/da1359/outputs/fresh1_en_d1.json",
+        "sha256": "4a3442c8a11445807c1fa4c7895c9592e9030fc58080f7c224ed15ce429a379f"
+      }
+    },
+    {
+      "decision": {
+        "accepted": true,
+        "certified": true,
+        "exact_reencrypt": true,
+        "legal": true,
+        "readable": true,
+        "suffix_lm": -1374.1872741293473,
+        "suffix_mean": -2.3774866334417775,
+        "unknown_characters": 578
+      },
+      "exactly_reproduced": true,
+      "input_pin": {
+        "bytes": 21693,
+        "path": "generated/rg1346/inputs/fi0_r716.json",
+        "sha256": "7df368f1c59ac71b886520309c6384e1e3824b8a11bd4003160516ba5dc62cb0"
+      },
+      "label": "1346_fi0_r716_s0",
+      "state_pin": {
+        "bytes": 20253,
+        "path": "generated/rg1346/outputs/fi0_r716_s0.json",
+        "sha256": "cf9dda2518fa4063b04c3bfcc1c5edd3e093b5809464adb52731c9745c7475c7"
+      }
+    },
+    {
+      "decision": {
+        "accepted": false,
+        "certified": false,
+        "exact_reencrypt": false,
+        "legal": true,
+        "readable": false,
+        "suffix_lm": -4023.211141864464,
+        "suffix_mean": -6.960572909800111,
+        "unknown_characters": 578
+      },
+      "exactly_reproduced": true,
+      "input_pin": {
+        "bytes": 21688,
+        "path": "generated/ln1350/inputs/fresh_null_en.json",
+        "sha256": "0016d304dc54a503caa65fec936540ce6dd7a1db3427c3c12468b0c85271811b"
+      },
+      "label": "1350_fresh_null_en_FRESH_FINAL",
+      "state_pin": {
+        "bytes": 34443,
+        "path": "generated/ln1350/outputs/fresh_null_en_FRESH_FINAL.json",
+        "sha256": "9aa7cb5ec1b1bce3710018fd3383861a3665ac522201bc822b9a3fd1575bc33f"
+      }
+    }
+  ],
+  "commit": "a2b702ed6",
+  "pins": [
+    {
+      "bytes": 4857,
+      "path": "scripts/pf1360_common.py",
+      "sha256": "3748b17b41087c583fafd0b736f28ca59320ddf4ed95f56026848dfaa5af6294"
+    },
+    {
+      "bytes": 11315,
+      "path": "scripts/pf1360_run.py",
+      "sha256": "c53a75230b97c55246028f9f64edf96a02f804f07aeb4fad6c41610f17c9ac92"
+    },
+    {
+      "bytes": 9805,
+      "path": "scripts/pf1360_portfolio.py",
+      "sha256": "5ff13b9e835a0c3d69f71029a24088e8c7e5834214161351795e5cac3caada78"
+    },
+    {
+      "bytes": 72539,
+      "path": "results/portfolio_1360_20261117/DEV_SEPARATION.json",
+      "sha256": "7ae2b5a54e7bec651a41e5d19acaeb87c666a3173f9e5f3aac64f6f9b32852a0"
+    },
+    {
+      "bytes": 9288,
+      "path": "results/portfolio_1360_20261117/FREEZE.json",
+      "sha256": "4f4cc24f9833e34b7b02fb7bf4e2b0a7630eba97527bc2c3a692922fba01da56"
+    },
+    {
+      "expected": {
+        "bytes": 4416014,
+        "path": "generated/pf1360/lm_en.npz",
+        "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+      },
+      "source": {
+        "bytes": 4416014,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1360/lm_en.npz",
+        "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+      }
+    },
+    {
+      "expected": {
+        "bytes": 4416014,
+        "path": "generated/pf1360/lm_fi.npz",
+        "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+      },
+      "source": {
+        "bytes": 4416014,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1360/lm_fi.npz",
+        "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+      }
+    }
+  ],
+  "rule_import": "Unchanged assess() AST, unchanged dependencies and pinned tables; shared module top-level writes are not executed.",
+  "status": "PASS",
+  "threshold": -2.46
+}

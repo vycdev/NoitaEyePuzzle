@@ -1,0 +1,161 @@
+{
+  "Eye_run_authorized": false,
+  "answers_opened": [
+    "fresh_1_en_plant",
+    "fresh_4_en_shuffled",
+    "fresh_5_fi_free"
+  ],
+  "checkpoint": {
+    "awake_seconds": 1482.9605373750092,
+    "free_bytes": 99942400000,
+    "stage": "stage1_checkpoint",
+    "utc": "2026-11-17T08:17:06.968188+00:00"
+  },
+  "fresh_plants": 4,
+  "gate_pass": true,
+  "nulls_clean_frozen": true,
+  "plant_passes": 3,
+  "prior_plants": [
+    {
+      "accuracy": 1.0,
+      "at_least_98_percent": true,
+      "certificate": true,
+      "charged_worker_seconds": 155.35602362500504,
+      "correct": 1027,
+      "difference_positions": [],
+      "equivalence_proof": "Both complete texts independently re-encrypt to the identical nine ciphertexts under legal L1249 keys; no residual differences makes the check trivial.",
+      "every_residual_difference_ciphertext_equivalent": true,
+      "legal_L1249": true,
+      "original_1298_grade": {
+        "LM": -2222.692034754384,
+        "correct": 1027,
+        "crib_hits": 511,
+        "gap": 0.0,
+        "legal": true,
+        "legal_move_table": true,
+        "names": 29,
+        "reader_hits": 1027
+      },
+      "reencryption_messages": 9,
+      "residual_differences": 0,
+      "supplied_matches": 511,
+      "tag": "fresh_0_en_plant",
+      "total": 1027
+    },
+    {
+      "accuracy": 0.9980525803310614,
+      "at_least_98_percent": true,
+      "certificate": true,
+      "charged_worker_seconds": 1351.6385666249553,
+      "correct": 1025,
+      "difference_positions": [
+        [
+          6,
+          115
+        ],
+        [
+          6,
+          116
+        ]
+      ],
+      "equivalence_proof": "Both complete texts independently re-encrypt to the identical nine ciphertexts under legal L1249 keys.",
+      "every_residual_difference_ciphertext_equivalent": true,
+      "legal_L1249": true,
+      "original_1298_grade": {
+        "LM": -2220.830847805424,
+        "correct": 1025,
+        "crib_hits": 511,
+        "gap": -6.095395605440444,
+        "legal": true,
+        "legal_move_table": true,
+        "names": 29,
+        "reader_hits": 1027
+      },
+      "reencryption_messages": 9,
+      "residual_differences": 2,
+      "supplied_matches": 511,
+      "tag": "fresh_2_fi_plant",
+      "total": 1027
+    },
+    {
+      "accuracy": 1.0,
+      "at_least_98_percent": true,
+      "certificate": true,
+      "charged_worker_seconds": 1351.9419509579893,
+      "correct": 1027,
+      "difference_positions": [],
+      "equivalence_proof": "Both complete texts independently re-encrypt to the identical nine ciphertexts under legal L1249 keys; no residual differences makes the check trivial.",
+      "every_residual_difference_ciphertext_equivalent": true,
+      "legal_L1249": true,
+      "original_1298_grade": {
+        "LM": -2092.254548280044,
+        "correct": 1027,
+        "crib_hits": 511,
+        "gap": 0.0,
+        "legal": true,
+        "legal_move_table": true,
+        "names": 29,
+        "reader_hits": 1027
+      },
+      "reencryption_messages": 9,
+      "residual_differences": 0,
+      "supplied_matches": 511,
+      "tag": "fresh_3_fi_plant",
+      "total": 1027
+    }
+  ],
+  "reason": "The eyes have no known text; this rung supplies 511 known characters.",
+  "seal_commit": "6c2f7ad4636b2b34be1510e830453a8761a191b7",
+  "selected": [
+    {
+      "at_least_98": false,
+      "certified": false,
+      "every_difference_certified_equivalent": false,
+      "original_1298_grade": {
+        "LM": -4436.2375884490975,
+        "correct": 612,
+        "crib_hits": 303,
+        "gap": 1909.1411848111802,
+        "legal": false,
+        "legal_move_table": true,
+        "names": 15,
+        "reader_hits": 1012
+      },
+      "tag": "fresh_1_en_plant"
+    },
+    {
+      "at_least_98": false,
+      "certified": false,
+      "every_difference_certified_equivalent": false,
+      "original_1298_grade": {
+        "LM": -6251.494237184403,
+        "correct": 996,
+        "crib_hits": 507,
+        "gap": -46.99516815498646,
+        "legal": false,
+        "legal_move_table": true,
+        "names": 26,
+        "reader_hits": 1025
+      },
+      "tag": "fresh_4_en_shuffled"
+    },
+    {
+      "at_least_98": false,
+      "certified": false,
+      "every_difference_certified_equivalent": false,
+      "original_1298_grade": {
+        "LM": -4444.305151380954,
+        "correct": 536,
+        "crib_hits": 117,
+        "gap": 2075.563316518878,
+        "legal": false,
+        "legal_move_table": true,
+        "names": 2,
+        "reader_hits": 996
+      },
+      "tag": "fresh_5_fi_free"
+    }
+  ],
+  "utc": "2026-11-17T08:17:06.941928+00:00",
+  "verdict": "Sealed fresh pass at the 50% known-text rung on the 29-card practice deck under the frozen checks."
+}
