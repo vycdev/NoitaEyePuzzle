@@ -1,0 +1,77 @@
+{
+  "awake_seconds": 183.60138429200742,
+  "decoder": "unchanged1370 binary, S, priority, exact refill; 20000 states/256MiB; frozen gap",
+  "hard_awake_seconds": 12600,
+  "outputs": "stage-wide seals before grade; max1000 retained full witnesses per call; compressed packed-text census for complete post-seal accuracy counts",
+  "stage0": {
+    "oracle_seconds": 60,
+    "roundtrips": [
+      "EN_a",
+      "FI_a",
+      "EN1",
+      "FI0"
+    ],
+    "toy_letter": 23,
+    "toy_seconds": 60
+  },
+  "stage1": {
+    "cap": 1200,
+    "null": "EN_a_3/8 shuffled unknown suffix seed137600901; same EN_a bank",
+    "plants": [
+      "EN_a_3/8",
+      "FI0_3/8",
+      "EN_a_25%"
+    ]
+  },
+  "stage2": {
+    "decode_seconds": 1200,
+    "drop_order": [
+      "EN1_3/8",
+      "FI_a_25%"
+    ],
+    "null_seed": 137600902,
+    "order": [
+      "FI_a_3/8",
+      "FI_a_3/8_null",
+      "FI_a_25%",
+      "EN1_3/8"
+    ],
+    "selection": "all letters not UNSAT; if >3 choose earliest certificate, otherwise least frontier_peak, ties letter index; no witness read",
+    "sweep_letters": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "sweep_seconds": 60
+  },
+  "stage3": "handoff only if EN_a3/8,FI03/8,repaired FI_a3/8 pass and both nulls clean; run nothing fresh",
+  "status": "FROZEN",
+  "success": "returned >=1007/1027; independent legal-key all-nine re-encryption certifies every residual; frozen A27v3 null unreadable",
+  "synthetic_only": true,
+  "total_worker_seconds": 15000,
+  "utc": "2026-11-17T14:37:42.601754+00:00"
+}
