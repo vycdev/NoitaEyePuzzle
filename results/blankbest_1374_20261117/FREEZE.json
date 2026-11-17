@@ -1,0 +1,36 @@
+{
+  "awake_seconds": 289.48846366704674,
+  "binary": {
+    "bytes": 195720,
+    "path": "generated/bfb1374/refill",
+    "sha256": "8b159694c2428323a3175fb56f0d3fa3d311b59d3051e9d3cf0d7156751d95b4"
+  },
+  "cap_seconds": 900,
+  "driver": {
+    "bytes": 23337,
+    "path": "scripts/bfb1374_run.py",
+    "sha256": "740f71f3a1e48a46004f9312dcbdd1ea6cf392a8b858aac86bd8f2d03be84355"
+  },
+  "frontier_bytes": 268435456,
+  "frontier_states": 20000,
+  "large_frontier_bytes": 1073741824,
+  "large_frontier_states": 100000,
+  "margin": 0.00533242767891994,
+  "max_main_worker_seconds": 6300,
+  "output": "top1000 by S plus SHA256/scalar metadata for every distinct certificate",
+  "pilot": [
+    "en0",
+    "fi1"
+  ],
+  "selection": "top S certified text; abstain if top-two gap <= frozen1370 margin; singleton returns",
+  "source": {
+    "bytes": 25314,
+    "path": "scripts/bfb1374_refill.cpp",
+    "sha256": "8b50c2a77e18daff77d12ef8e62a7f4f84ae40aed794e31547e5ea2851613545"
+  },
+  "stage0_fail": "STOP on toy/roundtrip or fi0 exact-text failure",
+  "stage0_fi0_seconds": 60,
+  "stages": "Pilot: GO iff any certificate; otherwise one large en0 and stop. Main: en1,fi0,null; large retry English capped without certificate. Fresh handoff iff4/4+clean null.",
+  "status": "FROZEN",
+  "utc": "2026-11-17T14:24:55.489052+00:00"
+}

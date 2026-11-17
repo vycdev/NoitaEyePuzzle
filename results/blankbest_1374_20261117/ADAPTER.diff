@@ -1,0 +1,99 @@
+--- frozen1370
++++ bfb1374
+@@ -1,4 +1,4 @@
+-// LMBEST1370: global bounded best-first refill for synthetic card puzzles.
++// BLANKBEST1374 observational copy of LMBEST1370: global bounded best-first refill for synthetic card puzzles.
+ // Unchanged DFS is retained as an observationally logged equal-cap control.
+ // Trajectory propagation adapted from tp1335_solver.cpp. Frozen1298 evaluation.
+ #define main frozen_1298_main
+@@ -18,6 +18,8 @@
+ #include <set>
+ #include <memory>
+ #include <tuple>
++#include <sstream>
++#include <CommonCrypto/CommonDigest.h>
+ #include <sys/resource.h>
+ #include <unistd.h>
+ using namespace std;
+@@ -97,12 +99,38 @@
+    if(direct(e.text,k)!=fullcipher)throw runtime_error("physical re-encryption failed");
+    ++certificates;if(firstcert<0)firstcert=elapsed();
+    if(seen_text.insert(packed(e.text)).second){
+-    ofstream log(out+".texts.jsonl",ios::app);log.precision(17);
+-    log<<"{\"rank\":"<<seen_text.size()<<",\"seconds\":"<<elapsed()<<",\"key_visit\":"<<survivors<<",\"witness\":";
+-    keyjson(log,k,e);log<<"}\n";log.flush();
++    logcertificate(k,e);
+    }
+    if(!havecert||e.lm>certeval.lm){havecert=true;certkey=k;certeval=e;}
+   }
++ }
++
++ struct Saved{double S;uint64_t rank;string record;};
++ vector<Saved> saved;
++ string texthash(const vector<vector<int>>& text){
++  string z=packed(text);unsigned char h[CC_SHA256_DIGEST_LENGTH];
++  CC_SHA256(z.data(),CC_LONG(z.size()),h);static const char* hex="0123456789abcdef";string s;
++  for(unsigned char b:h){s+=hex[b>>4];s+=hex[b&15];}return s;
++ }
++ double old_unknown(const vector<vector<int>>& text){
++  double sum=0;int count=0;
++  for(size_t b=0;b<text.size();++b){vector<int> body;
++   for(size_t t=0;t<text[b].size();++t){int x=text[b][t];if(knowntext[b][t]<0){sum+=letterlp(body,x);++count;}body.push_back(x);}}
++  return sum/max(1,count);
++ }
++ void logcertificate(const Key& k,const Eval& e){
++  double S=fullS(e.text),old=old_unknown(e.text),when=elapsed();uint64_t rank=seen_text.size();
++  ofstream meta(out+".certificates.jsonl",ios::app);meta.precision(17);
++  meta<<"{\"rank\":"<<rank<<",\"seconds\":"<<when<<",\"S\":"<<S<<",\"old4\":"<<old<<",\"text_sha256\":\""<<texthash(e.text)<<"\"}\n";
++  if(saved.size()<1000||S>saved.back().S){
++   ostringstream log;log.precision(17);log<<"{\"rank\":"<<rank<<",\"seconds\":"<<when<<",\"key_visit\":"<<survivors<<",\"witness\":";
++   keyjson(log,k,e);log<<"}";saved.push_back({S,rank,log.str()});
++   stable_sort(saved.begin(),saved.end(),[](const Saved&x,const Saved&y){return x.S>y.S;});if(saved.size()>1000)saved.pop_back();
++  }
++ }
++ void savecertificates(){
++  ofstream f(out+".texts.jsonl.tmp");for(const auto& x:saved)f<<x.record<<'\n';f.close();
++  rename((out+".texts.jsonl.tmp").c_str(),(out+".texts.jsonl").c_str());
+  }
+  void keyjson(ostream& o,const Key& k,const Eval& e){
+   o<<"{\"S_unknown_mean\":"<<fullS(e.text)<<",\"q\":[";for(int r=0;r<n;++r){if(r)o<<',';o<<k.q[r];}o<<"],\"T\":[";
+@@ -209,11 +237,12 @@
+  int fixed(){int z=0;for(int j=0;j<a;++j)for(int r=0;r<n;++r)z+=pc(d[ix(j,r)])==1;return z;}
+  vector<int> key(){vector<int>k;for(int j=0;j<a+1;++j)for(int r=0;r<n;++r)k.push_back(bit(d[ix(j,r)]));return k;}
+  void output(){
++  savecertificates();
+   string temp=out+".tmp";ofstream o(temp);o.precision(17);struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
+-  o<<"{\"frontier_cap\":"<<frontier_cap<<",\"frontier_peak\":"<<frontier_peak<<",\"beam_pruned\":"<<beam_pruned<<",\"enqueued\":"<<enqueued<<",\"expanded\":"<<expanded<<",\"distinct_texts\":"<<seen_text.size()<<",\"partial_text_revisits\":"<<partial_text_revisits<<",\"invalid_suffixes\":"<<invalid_suffixes<<",\"trace_queries\":"<<trace_queries<<",\"status\":\""<<status<<"\",\"elapsed_seconds\":"<<elapsed()<<",\"root_seconds\":"<<rootseconds<<",\"root_complete\":"<<(rootdone?"true":"false")<<",\"root_consistent\":"<<(rootok?"true":"false")<<",\"root_fixed\":"<<rootfixed<<",\"best_search_fixed\":"<<bestfixed<<",\"nodes\":"<<nodes<<",\"failures\":"<<fails<<",\"propagator_operations\":"<<propops<<",\"restarts\":"<<restart_count<<",\"maximum_depth\":"<<maxdepth<<",\"peak_trail_entries\":"<<peaktrail<<",\"peak_rss_bytes\":"<<ru.ru_maxrss<<",\"solutions\":[";
++  o<<"{\"first_prune_depth\":"<<first_prune_depth<<",\"first_discarded_depth\":"<<first_discarded_depth<<",\"first_prune_seconds\":"<<first_prune_seconds<<",\"frontier_cap\":"<<frontier_cap<<",\"frontier_peak\":"<<frontier_peak<<",\"beam_pruned\":"<<beam_pruned<<",\"enqueued\":"<<enqueued<<",\"expanded\":"<<expanded<<",\"distinct_texts\":"<<seen_text.size()<<",\"partial_text_revisits\":"<<partial_text_revisits<<",\"invalid_suffixes\":"<<invalid_suffixes<<",\"trace_queries\":"<<trace_queries<<",\"status\":\""<<status<<"\",\"elapsed_seconds\":"<<elapsed()<<",\"root_seconds\":"<<rootseconds<<",\"root_complete\":"<<(rootdone?"true":"false")<<",\"root_consistent\":"<<(rootok?"true":"false")<<",\"root_fixed\":"<<rootfixed<<",\"best_search_fixed\":"<<bestfixed<<",\"nodes\":"<<nodes<<",\"failures\":"<<fails<<",\"propagator_operations\":"<<propops<<",\"restarts\":"<<restart_count<<",\"maximum_depth\":"<<maxdepth<<",\"peak_trail_entries\":"<<peaktrail<<",\"peak_rss_bytes\":"<<ru.ru_maxrss<<",\"solutions\":[";
+   for(size_t k=0;k<solutions.size();++k){if(k)o<<',';o<<'[';for(size_t i=0;i<solutions[k].size();++i){if(i)o<<',';o<<solutions[k][i];}o<<']';}o<<"],\"prefix_completions\":"<<survivors<<",\"certified_completions\":"<<certificates<<",\"first_certificate_seconds\":"<<firstcert<<",\"best\":";
+-  if(havebest)keyjson(o,bestkey,besteval);else o<<"null";
+-  o<<",\"certified_best\":";if(havecert)keyjson(o,certkey,certeval);else o<<"null";
++  o<<"null";
++  o<<",\"certified_best\":";o<<"null";
+   o<<",\"root_domains\":[";
+   // Captured separately at the root; search guesses are never called permanent fixes.
+   for(size_t i=0;i<rootdomains.size();++i){if(i)o<<',';o<<rootdomains[i];}o<<"]}\n";o.close();rename(temp.c_str(),out.c_str());lastwrite=elapsed();
+@@ -287,6 +316,7 @@
+  }
+  vector<double> slp;
+  size_t beam_width=20000,frontier_cap=0,frontier_peak=0;
++ int first_prune_depth=-1,first_discarded_depth=-1;double first_prune_seconds=-1;
+  uint64_t beam_pruned=0,enqueued=0,expanded=0;
+  double partial_progress_bonus=.35;
+  double Sletter(const vector<int>& body,int x){
+@@ -335,13 +365,13 @@
+   multiset<shared_ptr<BeamState>,BeamLess> frontier;
+   int unknown=0;for(const auto&row:knowntext)for(int x:row)unknown+=x<0;
+   size_t estimated_state_bytes=d.size()*sizeof(Mask)+sizeof(BeamState)+128;
+-  frontier_cap=beam_width?min(beam_width,max(size_t(1),size_t(256ull<<20)/estimated_state_bytes)):0;
++  frontier_cap=beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0;
+   auto enqueue=[&](int depth){
+    Partial p=partial();if(p.bad){++invalid_suffixes;return;}
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+    st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
+    frontier.insert(std::move(st));
+-   if(frontier_cap&&frontier.size()>frontier_cap){frontier.erase(frontier.begin());++beam_pruned;}
++   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}frontier.erase(frontier.begin());++beam_pruned;}
+    frontier_peak=max(frontier_peak,frontier.size());
+   };
+   enqueue(0);
