@@ -1,0 +1,24 @@
+{
+  "Eye_ciphertext_read_or_hash": false,
+  "external_post_or_contact": false,
+  "global_install_or_system_change": false,
+  "inputs": "Pinned1298 source and LM; six saved EN1346 outputs;1338 synthetic practice input/answer packets; exact source-only metadata chains for possible fresh work audit",
+  "other_clone_writes": false,
+  "owned": [
+    "scripts/ln1350_*.py",
+    "scripts/ln1350_refill.cpp",
+    "generated/ln1350/",
+    "results/lnsrepair_1350_20261117/",
+    "notes/LNSREPAIR_20261117.md",
+    "notes/IDEAS.md",
+    "notes/pending/*_IDEAS_ROWS.md",
+    "data/research-map.json",
+    "research-map.html"
+  ],
+  "protected_fixture_access": false,
+  "protected_task_access": false,
+  "stage3_only_exception": "Read only any freeze JSON files in lane2/results/rowpool_1348_20261117 for source exclusion, if Stage2 GO; never follow them into protected outputs or generated data",
+  "synthetic_only": true,
+  "temporary_directory_caveat": "Initial refill compile did not explicitly pin TMPDIR; its location is UNKNOWN. The later timed task-local rebuild matched the tested binary; every research child pins task-local temp/cache.",
+  "worker_limits": "At most2 numerical workers,1 numerical thread each; timed own children only; no unrelated process inspection/intervention"
+}

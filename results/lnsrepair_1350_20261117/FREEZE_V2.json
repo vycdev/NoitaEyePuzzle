@@ -1,0 +1,168 @@
+{
+  "anneal_seconds": 60,
+  "cap_seconds": 900,
+  "cases": [
+    {
+      "arm": "lns",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 13502000,
+      "state": "generated/rg1346/outputs/en0_r716_s0.json",
+      "tag": "en0_r716_s0_lns_v2"
+    },
+    {
+      "arm": "lns",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 13502100,
+      "state": "generated/rg1346/outputs/en0_r716_s1.json",
+      "tag": "en0_r716_s1_lns_v2"
+    },
+    {
+      "arm": "lns",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 13502200,
+      "state": "generated/rg1346/outputs/en0_r716_s2.json",
+      "tag": "en0_r716_s2_lns_v2"
+    },
+    {
+      "arm": "lns",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 13502300,
+      "state": "generated/rg1346/outputs/en1_r716_s0.json",
+      "tag": "en1_r716_s0_lns_v2"
+    },
+    {
+      "arm": "lns",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 13502400,
+      "state": "generated/rg1346/outputs/en1_r716_s1.json",
+      "tag": "en1_r716_s1_lns_v2"
+    },
+    {
+      "arm": "lns",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 13502500,
+      "state": "generated/rg1346/outputs/en1_r716_s2.json",
+      "tag": "en1_r716_s2_lns_v2"
+    },
+    {
+      "arm": "lns",
+      "cap": 900,
+      "packet": "generated/ln1350/inputs/null_en1.json",
+      "seed": 13503000,
+      "state": "generated/rg1346/outputs/en1_r716_s0.json",
+      "tag": "null_en1_lns_v2"
+    }
+  ],
+  "control_specs": [
+    {
+      "arm": "control",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 13502001,
+      "state": "generated/rg1346/outputs/en0_r716_s0.json",
+      "tag": "en0_r716_s0_control"
+    },
+    {
+      "arm": "control",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 13502101,
+      "state": "generated/rg1346/outputs/en0_r716_s1.json",
+      "tag": "en0_r716_s1_control"
+    },
+    {
+      "arm": "control",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 13502201,
+      "state": "generated/rg1346/outputs/en0_r716_s2.json",
+      "tag": "en0_r716_s2_control"
+    },
+    {
+      "arm": "control",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 13502301,
+      "state": "generated/rg1346/outputs/en1_r716_s0.json",
+      "tag": "en1_r716_s0_control"
+    },
+    {
+      "arm": "control",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 13502401,
+      "state": "generated/rg1346/outputs/en1_r716_s1.json",
+      "tag": "en1_r716_s1_control"
+    },
+    {
+      "arm": "control",
+      "cap": 900,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 13502501,
+      "state": "generated/rg1346/outputs/en1_r716_s2.json",
+      "tag": "en1_r716_s2_control"
+    }
+  ],
+  "controls": "Reuse the unchanged900s continuation outputs with the same saved starts and new seeds; seal their receipts before v2 solving",
+  "corrects": {
+    "bytes": 6608,
+    "path": "results/lnsrepair_1350_20261117/FREEZE.json",
+    "sha256": "9ac4d37bea01c34396910247db201375d5d5431d61a912971653c074d5c01e1f"
+  },
+  "development_only": true,
+  "frozen_utc": "2026-11-17T02:55:53.972090+00:00",
+  "maximum_additional_worker_hours": 1.75,
+  "no_fresh_validation_claim": true,
+  "numerical_threads": 1,
+  "readability": "exact legal nine-message physical certificate AND unknown-position conditional four-gram mean >= -3.5",
+  "reason": "v1 stopped at a physical certificate before the requested60s continuation; a selected986/1027 readable certificate is below the recovery threshold. Preserve v1; remove only early stopping and retain best physical certificate through the whole budget.",
+  "refill_cap_seconds": 20,
+  "selection": "Retain highest-LM physical certificate if any; otherwise best unchanged1298 objective. No answer access in workers.",
+  "source": {
+    "bytes": 7588,
+    "path": "scripts/ln1350_lns_v2.py",
+    "sha256": "bc1ba35fed2d3c31d51201fa8f6d799e0abe3b7172a411b2dd8c79902387d073"
+  },
+  "stop_on_physical_certificate": false,
+  "success": "LNS certificates>=2/6, control certificates strictly fewer, null unreadable; record>=1007correct and exact equivalent re-encryption separately",
+  "unchanged": "Same initial keys, inputs, RNG seeds, row/name block rules, k schedule, objective, LM, exact refill and native annealer; no rowpool or new truth-dependent choice",
+  "unchanged_pins": [
+    {
+      "bytes": 14474,
+      "path": "scripts/ln1350_run.py",
+      "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+    },
+    {
+      "bytes": 12793,
+      "path": "scripts/ln1350_lns.py",
+      "sha256": "f87da418b07634316a6f06b8b82fa32c701efeb41cf077762673d8020a9aa1b9"
+    },
+    {
+      "bytes": 13978,
+      "path": "scripts/ln1350_refill.cpp",
+      "sha256": "4498a242ea03bb17b44ea812a1847d538bcb68bc47daab2cf89f8be49f36f26b"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 96504,
+      "path": "generated/ln1350/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    },
+    {
+      "bytes": 138200,
+      "path": "generated/ln1350/refill",
+      "sha256": "11babad34fa3b06a5c864fb68d69b97616badeb5a99be44a47f5cbd11bcb697a"
+    }
+  ],
+  "workers": 2
+}
