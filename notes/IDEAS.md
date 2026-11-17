@@ -1,3 +1,29 @@
+<!-- BEGIN_DAILY_EMITBRANCH_1379 -->
+## Daily summary — November 17, 2026, step 1379
+
+We tested choosing the next hidden letter before filling the card moves on synthetic English and Finnish practice puzzles.
+The small checks and the controls with known moves and keys all passed.
+The blank searches returned no complete passage with either three quarters or half of each message supplied.
+Both shuffled controls returned no text and stayed clean, and finished reports from the other lanes were added to the shared record.
+Readable synthetic passages appeared with a few moves provided, and the next useful test will find which of those provided moves are needed.
+<!-- END_DAILY_EMITBRANCH_1379 -->
+
+<!-- BEGIN_EMITBRANCH_1379 -->
+## Step 1379 — EMITBRANCH
+
+|Date / Tier 1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1379-CORRECT|Emission-first branching preserves every legal practice text and MRV control.|PASS: W4 five texts / L1249 two texts in both orders and both traversals, independent brute force; MRV 128-node replay with 24 emissions; oracle 1027/1027, wrong prefix UNSAT; 18 round trips / 2054 characters. [Report](EMITBRANCH_20261117.md).|
+|2026-11-17 /1379-BLANK|Scoring each hidden-letter choice makes blank W4 search reach certified readable practice texts.|UNCLEAR within caps: certificates [0, 0, 0, 0, 0, 0], 98% returns 0/4, best None; depths [9, 9, 36, 36, 9, 55]; null clean True; no fresh/Eye or owner-gate credit.|
+|2026-11-17 /1379-LADDER|Seven and four frequent true rows permit near-plant certificates; 1377 supplied thirteen random rows.|Certificates [2947, 1013, 2927, 1007]; best [1023, 1027, 1023, 1027]; 300 s/call; Finnish returns 1026/1027 with equivalence proof at both rungs, English abstains; 83-card EN/null each zero certificates.|
+
+|Date|Step|Solver|Version|Known fraction|Dev result|Budget per call|
+|---|---|---|---|---|---|---|
+|2026-11-17|1379|indexed exact refill, emission-first, frozen S priority|W4, names unknown, 29 cards|75%=766/1027;50%=511/1027|certificates [0, 0, 0, 0, 0, 0]; 98% returns 0/4; null clean|75% 600 s; 50% 600 s; MRV 60 s; ladder 300 s|
+
+NEXT: Test space-only and single-row ablations of the successful four-row W4 scaffold on these same open plants, with all names blank and the solver frozen.
+<!-- END_EMITBRANCH_1379 -->
+
 <!-- BEGIN_DAILY_WIDEREFILL_1377 -->
 ## Daily summary — November 17, 2026, step1377
 
@@ -30201,3 +30227,27 @@ Both Finnish development texts decoded exactly, while neither English plant retu
 Report: notes/BLANKBEST_20261117.md. Receipts: results/blankbest_1374_20261117/. No fresh-gate or Eye credit.
 
 NEXT: Run a supplied-name versus supplied-row oracle ladder on en0 with the frozen best-first decoder to isolate the English bottleneck.
+
+
+# Step 1376 Tier 1 handoff
+
+|Tier|Hypothesis / test|Result|Numerical evidence / receipt|
+|---|---|---|---|
+|1|BANKREPAIR: complete real banks plus input-only single-letter L1249 repair|UNCLEAR; synthetic dev recovery, no Eye SIGNAL|Complete-bank 0/3; FI_a 3/8 repair 1/1; nulls 2/2 clean; 12078.728 worker-s; notes/BANKREPAIR_20261117.md; results/bankrepair_1376_20261117/|
+
+The frozen 1370 decoder's results on EN_a 3/8, FI0 3/8 and EN_a 25% were abstain, abstain and abstain, with 0, 0 and 0 certificates respectively. FI_a 3/8 chose repair letters [14] against true missing [14] and returned 1027; both nulls were clean, and no fresh or Eye run occurred.
+
+
+# Step 1380 Tier 1 handoff
+
+|Tier|Date / step|Hypothesis / test|Result|Numerical evidence / receipt|
+|---|---|---|---|---|
+|1|2026-11-17 /1380|PROBEBANK exact root singleton rows and name cells before frozen1370 search|UNCLEAR; mandatory Stage0 stop|7-card15/15 texts match brute force;36 known-key messages pass; EN1 oracle27/27 true rows and8,555 true cells survive. Deleted true-row23 toy is SAT:498,261 texts, independently replayed976/1,027-correct readable synthetic alternative. Main banks/null not run; no handoff. notes/PROBEBANK_20261117.md; results/probebank_1380_20261117/|
+
+The deleted-row EN1 oracle is satisfiable, so the required UNSAT correctness check cannot pass for any sound probe. The mandatory Stage0 stop prevented the complete-bank/null benchmark; the frozen decoder abstained on the deletion replay, and no fresh or Eye run occurred.
+
+|Date|Step|Solver|Setting|Known fraction|Dev result|Budget per call|
+|---|---:|---|---|---|---|---|
+|2026-11-17|1380|frozen1370 best-first plus exact root row/Q singleton probing|names unknown, 29 cards, L1249|385/1,027 (3/8);253/1,027 (25%) planned|Main0/3 measured; Stage0 deleted-bank UNSAT premise disproved; readable SAT counterexample976/1,027, no gate credit|Probe≤1,500 worker-s/bank planned; decode1,200s planned; controls60s; exact finite checks≤600s;≤2 native workers|
+
+NEXT: Replace the impossible EN1 deletion-UNSAT prerequisite with a sound negative-control rule before rerunning PROBEBANK.

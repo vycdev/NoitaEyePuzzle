@@ -1,13 +1,16 @@
 # Noita Eye Messages
 
+**Emission-first W4 refill: 0/4 blank-start plant calls return 98%.** [EMITBRANCH](notes/EMITBRANCH_20261117.md) passes all correctness checks; certified counts [0, 0, 0, 0, 0, 0] at 75%/50%, nulls clean. Four frequent supplied rows permit near-plant certificates: Finnish returns 1,026/1,027 with proven equivalence; English abstains. No fresh handoff or Eye run.
+
 **W4 indexed refill: no full-blank recovery at 75% or 50% known.** [WIDEREFILL](notes/WIDEREFILL_20261117.md) passes all correctness checks, but all six plant/null calls certify zero texts at 600 seconds each. Both nulls are clean. Supplying thirteen true move rows returns English 1,027/1,027 and Finnish 1,026/1,027; these diagnostics earn no fresh-gate or Eye credit.
 
 **Indexed 83-card refill: 0/4 accepted full-blank plant calls at 75% known.** [INDEX83](notes/INDEX83_20261117.md) preserves the exact catalogue and passes its correctness checks, with a 62.54× node-rate gain in the paired 60-second benchmark. Both arms certified zero texts on English, Finnish and the null; neither null call accepted a text. The true-row ladder and source-provenance limitation are recorded in the report. No Eye input or owner-gate credit.
 
-[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/index83_1375_20261117/)
+[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/emitbranch_1379_20261117/)
 
 |Date / step|Solver / version|Known|Result|Budget per restart|
 |---|---|---|---|---|
+|2026-11-17 /1379|indexed emission-first; W4, names unknown, 29 cards|75%,766/1027;50%,511/1027|certificates[0, 0, 0, 0, 0, 0];0/4 accepted at98%;nullclean=True|600s;MRV60s;ladder300s|
 |2026-11-17 /1377|indexed exact best-first; W4, names unknown, 29 cards|75%, 766/1027; 50%, 511/1027|zero full-blank certificates; 0/4 plant calls accepted; both nulls clean|600s; ladder 300s ceiling|
 |2026-11-17 /1375|indexed exact DFS/best-first; names unknown, 83 cards|75%, 766/1027|zero certificates; 0/4 accepted; null clean|600s; ladder 300s|
 |2026-11-17 /1371|exact refill + unchanged1298; names unknown,83cards|75%,766/1027|0/4accepted;EN[31, 26],FI[20, 25]/261;nullclean|600s refill;1440s annealer|
@@ -32,4 +35,8 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - [step1374](notes/BLANKBEST_20261117.md): The narrower 29-card move rule returned both Finnish development texts exactly at 7/16 known, while neither English plant returned text; the null stayed clean. No fresh gate or Eye run.
 
-NEXT: Test emission-directed branching before prefix MRV in the indexed W4 solver on these same open plants and null, preserving exhaustive toy text sets.
+
+- [Step 1376](notes/BANKREPAIR_20261117.md): complete banks recovered no text in three calls; one-letter Finnish repair recovered 1,027/1,027; both nulls were clean.
+- [Step 1380](notes/PROBEBANK_20261117.md): the mandatory correctness stop fired because deleting a true row still allowed 498,261 texts, including a readable 976/1,027 alternative; main and null benchmarks were not run.
+
+NEXT: Test space-only and single-row ablations of the successful four-row W4 scaffold on these same open plants, with all names blank and the solver frozen.

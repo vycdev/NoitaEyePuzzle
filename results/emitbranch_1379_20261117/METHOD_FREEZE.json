@@ -1,0 +1,128 @@
+{
+  "LM": [
+    {
+      "bytes": 4415040,
+      "path": "generated/em1379/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/em1379/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  ],
+  "S": [
+    {
+      "bytes": 119206296,
+      "path": "../NoitaEyePuzzle-lane2/generated/lb1370/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "../NoitaEyePuzzle-lane2/generated/lb1370/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "S_rule": "Unchanged mean order5 S +.35*decided fraction; empty -3.5. Assigned emission letters count as decided under their retained exact observation. Return top certified S, abstain gap<=.00533242768.",
+  "awake_seconds": 314.0414487500093,
+  "branch": "Earliest hidden position, tie message; multiway letter observation; backward exact path from supplied prefix state; MRV forced-endpoint dependency cells before next letter; prefix MRV only after no emission pending. Singleton endpoint filtering uses unchanged reduce/propagate; unresolved observations retained in each frontier state.",
+  "budgets": {
+    "ix83": 600,
+    "ladder": 300,
+    "mrv_stats": 60,
+    "p50_expanded": 1200,
+    "p50_fallback": 600,
+    "p75": 600
+  },
+  "builder": {
+    "bytes": 8177,
+    "path": "scripts/em1379_build.py",
+    "sha256": "b516da060847a5a9f472f94c4ce91af9d5296a089a1b96cc4803cc67b21fff67"
+  },
+  "catalogue": "Unchanged W4 support<=4 / row0 identity / 221474 moves at29cards",
+  "frontier_bytes": 268435456,
+  "frontier_states": 20000,
+  "inputs": [
+    {
+      "bytes": 441,
+      "path": "generated/em1379/inputs/toy.json",
+      "sha256": "83b1bc55f772614040bfb084daa8fd8a98cd3cd9e4894d7c9ff00e8af5c18eaf"
+    },
+    {
+      "bytes": 20934,
+      "path": "generated/em1379/inputs/w4_en0_p75.json",
+      "sha256": "7014340e78a4bf859a04cb55a9a9cd78ff2884caa89ae719d28122fd6ecd0d5f"
+    },
+    {
+      "bytes": 21545,
+      "path": "generated/em1379/inputs/w4_en0_p50.json",
+      "sha256": "874a09bb6f0683b720eff99c4f012bbcf1a65203cb2e0c4004c98a02edb84f09"
+    },
+    {
+      "bytes": 20952,
+      "path": "generated/em1379/inputs/w4_en1_p75.json",
+      "sha256": "fde007c7bb104d8f004fbc680b1f213d8215b5a59d33fe82001f66e624f45747"
+    },
+    {
+      "bytes": 21554,
+      "path": "generated/em1379/inputs/w4_en1_p50.json",
+      "sha256": "89013a7c39d8b3a34eb844563d343c8b2a0eea9f93490379017013ec1999783a"
+    },
+    {
+      "bytes": 20929,
+      "path": "generated/em1379/inputs/w4_fi0_p75.json",
+      "sha256": "be047aa43f80c4acd5eced9e048dde34945e2cb7fb199d4ae7fddc70a9122164"
+    },
+    {
+      "bytes": 21536,
+      "path": "generated/em1379/inputs/w4_fi0_p50.json",
+      "sha256": "6dfced4f00ab8dab6bd23bbcfe6c2d9ec254b91e99a370ec3f244408cdfd0eeb"
+    },
+    {
+      "bytes": 20910,
+      "path": "generated/em1379/inputs/w4_fi1_p75.json",
+      "sha256": "46ffa840c0469722f94a89d30bfb6b640bf3457a8bd26c98fb2f22d5e2312f36"
+    },
+    {
+      "bytes": 21532,
+      "path": "generated/em1379/inputs/w4_fi1_p50.json",
+      "sha256": "813a8b45e6305b1ec1713be6a4a62e311421cb18f6e2ae7ca08dfb3a8b06bf42"
+    },
+    {
+      "bytes": 20991,
+      "path": "generated/em1379/inputs/null_p75.json",
+      "sha256": "ba09685105560e3d4dc6d4ec47f671dabff02ef92dcd112c82780596d8238474"
+    },
+    {
+      "bytes": 21586,
+      "path": "generated/em1379/inputs/null_p50.json",
+      "sha256": "c9c5e0058e8930031010493fe8514b8e4e6583af23f595abfb2b62bbf9be4f26"
+    }
+  ],
+  "ladder": "Top7 nonzero letters by hidden-suffix occurrence; ties letter ID, nested top4 only if7certifies",
+  "predecessor": {
+    "bytes": 31985,
+    "path": "scripts/wr1377_refill.cpp",
+    "sha256": "3b271ad3b4c120ea4ad31c7e958cd271364ec4a173ad6cf22ff50d4b9584a26a"
+  },
+  "rule1360": "legal full physical certificate, exact all-nine re-encryption, suffix conditional frozen4gram LM mean >= -2.46 in packet language",
+  "runner": {
+    "bytes": 14313,
+    "path": "scripts/em1379_run.py",
+    "sha256": "3c8e5731a3e73b141d2dad908e3cd3d0a704110ecd3dc035aaffb06bcc78972c"
+  },
+  "source": {
+    "bytes": 38057,
+    "path": "scripts/em1379_refill.cpp",
+    "sha256": "295b5d0c00fe2507384a2ee844be579baaec44b704853a89c7aad4e16445ecd1"
+  },
+  "source_provenance": "Same open1321 plants/seeds as1377; no fresh plant or source fetch; no S change",
+  "stage_caps": [
+    2700,
+    2400,
+    3600,
+    2400
+  ],
+  "status": "FROZEN_BEFORE_ANY_DEV_RUN",
+  "utc": "2026-11-17T16:53:48.041784+00:00"
+}
