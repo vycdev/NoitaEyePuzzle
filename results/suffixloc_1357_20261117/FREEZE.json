@@ -1,0 +1,239 @@
+{
+  "LM": [
+    {
+      "bytes": 4416014,
+      "path": "generated/sl1357/lm_en.npz",
+      "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/sl1357/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/sl1357/lm_fi.npz",
+      "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/sl1357/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  ],
+  "all_writes": "generated/sl1357,results/suffixloc_1357_20261117,task scripts and requested documentation",
+  "binary": {
+    "bytes": 114280,
+    "path": "generated/sl1357/suffix",
+    "sha256": "1c6770d0623f820733db7340258ca3303fc2444baada3c9fb2b0d7d4818e8992"
+  },
+  "family": "L1249,29cards,27letters,reader floor(29x/27),reset per message,emit then pull(T+1),unknown names and moves",
+  "fresh_answers_opened": false,
+  "frozen_utc": "2026-11-17T05:42:22.830972+00:00",
+  "grading": "After all24first blocks and24second blocks sealed+committed, open only eight previously graded development answers; mean combined recall=(row recall+name recall)/2 averaged across8.",
+  "known_characters": 449,
+  "pins": [
+    {
+      "bytes": 3603,
+      "path": "scripts/sl1357_common.py",
+      "sha256": "34f52dc8be4d4c2510b9f0b7968893edfe94d5e724714df2bbcce426f650bbc8"
+    },
+    {
+      "bytes": 13287,
+      "path": "scripts/sl1357_run.py",
+      "sha256": "34648d2cf2efc9e9257cb9f62cff397785969762ad882bd385167d6d8b891ebb"
+    },
+    {
+      "bytes": 4009,
+      "path": "scripts/sl1357_select.py",
+      "sha256": "63e54fb4aa965f43e42ae7f01f6196f0dd69deb3de1340fb1c658e8c2341ad37"
+    },
+    {
+      "bytes": 4105,
+      "path": "scripts/sl1357_suffix.cpp",
+      "sha256": "1965eeb948d4586675c7d9a8768f4f3e7aff8415784ee5c34966160c5e0030a6"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 13978,
+      "path": "scripts/ln1350_refill.cpp",
+      "sha256": "4498a242ea03bb17b44ea812a1847d538bcb68bc47daab2cf89f8be49f36f26b"
+    },
+    {
+      "bytes": 12793,
+      "path": "scripts/ln1350_lns.py",
+      "sha256": "f87da418b07634316a6f06b8b82fa32c701efeb41cf077762673d8020a9aa1b9"
+    },
+    {
+      "bytes": 7588,
+      "path": "scripts/ln1350_lns_v2.py",
+      "sha256": "bc1ba35fed2d3c31d51201fa8f6d799e0abe3b7172a411b2dd8c79902387d073"
+    }
+  ],
+  "selectors": {
+    "S_CF": "Enumerate every legal different identity/3cycle/two-swap row with other key entries fixed; then all406name-pair swaps. Joint score20*known-prefix reader matches+redecoded unknown-suffix frozenLM; no projection invalid-reader penalty or distance term. Best change per row/name endpoint, descending, lowerID ties; cap180s/state for row search; always finish name swaps. Unevaluated row score-1e99. Pick16rows/13names.",
+    "S_HYB": "S-LOC rows, priority to all letters absent from supplied prefixes when within16. Names:1350v2 name_block closure for those16rows, ordered by S-LOC name scores, trim13, backfill from same rank only if closure smaller.",
+    "S_LOC": "Frozen1298 projected decode; first pair of consecutive8char suffix windows both mean surprisal>4.5nats; no onset if absent. Score each row and emitted initial name origin in positions onset-12 through onset, weight1/(1+distance), divided by sqrt(total decoded usage across all messages). Higher scores first; lowerID ties. Pick16 nonfixed rows and13names.",
+    "primary": "S-LOC frozen first"
+  },
+  "stage1_go": "One frozen selector contains EVERY wrong row and name in>=3/8,including>=1en0 or prior-freshEN,and mean combined recall>v2.",
+  "stage2": {
+    "control": "Unchanged1350v2fullbudgetLNS",
+    "go": ">=4/8certified98percent+equivalence,includingen0orpriorfreshEN,control lower;1350null uncertified/unreadable",
+    "on": "Stage1GO",
+    "readability": "physical legal all-nine certificate AND unknown suffix LM mean>=-3.5",
+    "seconds_per_arm_state": 900,
+    "seeds": "135610000+i*100 for both arms",
+    "selector": "Winning frozen selector; tie by complete count,mean recall,LOC/CF/HYB order. Recompute after each refill/anneal; cap selector by remaining total time.16/13cut.",
+    "states": 8,
+    "workers": 2
+  },
+  "stage3": {
+    "cases": "2EN,2FI,1null",
+    "fresh_manifest": "results/confsel_1356_20261117/FRESH_INPUTS.json",
+    "less_time": "FRESH_HANDOFF.json for lane3longjob, no fresh unseal here",
+    "on": "Stage2GO and>=6600seconds remain",
+    "pass_rule": ">=3/4>=98percent with residual legal-key ciphertext equivalence and exact all-nine re-encryption;null uncertified and unreadable",
+    "sealing": "all5outputs before answer reveal",
+    "seconds_plain": 1200,
+    "seconds_selector": 1200
+  },
+  "states": [
+    {
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "packet_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "state": "generated/rg1346/outputs/en0_r716_s0.json",
+      "state_pin": {
+        "bytes": 20238,
+        "path": "generated/rg1346/outputs/en0_r716_s0.json",
+        "sha256": "0b42e367010695d486c3bad2175a28844d6851ec0bb1955678ddcd8a5b78bba5"
+      },
+      "tag": "en0_r716_s0",
+      "v2_seed": 135610000
+    },
+    {
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "packet_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "state": "generated/rg1346/outputs/en0_r716_s1.json",
+      "state_pin": {
+        "bytes": 20257,
+        "path": "generated/rg1346/outputs/en0_r716_s1.json",
+        "sha256": "4254c2bf4ae1060975fe628fac33eb3fdefa89ab275572909a682b3852c94f14"
+      },
+      "tag": "en0_r716_s1",
+      "v2_seed": 135610100
+    },
+    {
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "packet_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "state": "generated/rg1346/outputs/en0_r716_s2.json",
+      "state_pin": {
+        "bytes": 20230,
+        "path": "generated/rg1346/outputs/en0_r716_s2.json",
+        "sha256": "03e8dc9e589624b787bf78cc3d36395d4e4836c0cb6849211ed1d18c57fca30e"
+      },
+      "tag": "en0_r716_s2",
+      "v2_seed": 135610200
+    },
+    {
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "packet_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "state": "generated/rg1346/outputs/en1_r716_s0.json",
+      "state_pin": {
+        "bytes": 20201,
+        "path": "generated/rg1346/outputs/en1_r716_s0.json",
+        "sha256": "3bece962b2e8f3517fca73d886e0806cb06362094cf53d6c49dba85007d72ce4"
+      },
+      "tag": "en1_r716_s0",
+      "v2_seed": 135610300
+    },
+    {
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "packet_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "state": "generated/rg1346/outputs/en1_r716_s1.json",
+      "state_pin": {
+        "bytes": 20253,
+        "path": "generated/rg1346/outputs/en1_r716_s1.json",
+        "sha256": "ee19d9cde892fb563699649053d0b80e0440750c16a6a39d606afed05d25e710"
+      },
+      "tag": "en1_r716_s1",
+      "v2_seed": 135610400
+    },
+    {
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "packet_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "state": "generated/rg1346/outputs/en1_r716_s2.json",
+      "state_pin": {
+        "bytes": 20213,
+        "path": "generated/rg1346/outputs/en1_r716_s2.json",
+        "sha256": "5d21afaf9164744f2d7788d1c946711d7aa96f281cfa372cdff1b255a1930840"
+      },
+      "tag": "en1_r716_s2",
+      "v2_seed": 135610500
+    },
+    {
+      "packet": "generated/ln1350/inputs/fresh0_en.json",
+      "packet_pin": {
+        "bytes": 21678,
+        "path": "generated/ln1350/inputs/fresh0_en.json",
+        "sha256": "f69d428732e4adf9ecae087fae3e86e452f1c2a3e54a37303482593460d52bf0"
+      },
+      "state": "generated/ln1350/outputs/fresh0_en_FRESH_FINAL.json",
+      "state_pin": {
+        "bytes": 34752,
+        "path": "generated/ln1350/outputs/fresh0_en_FRESH_FINAL.json",
+        "sha256": "9535914ed5dba63a3844f5709e8c8a42c82a1c1ad18513e4d721e5f186ffe5fc"
+      },
+      "tag": "fresh0_en",
+      "v2_seed": 135610600
+    },
+    {
+      "packet": "generated/ln1350/inputs/fresh1_en.json",
+      "packet_pin": {
+        "bytes": 21688,
+        "path": "generated/ln1350/inputs/fresh1_en.json",
+        "sha256": "33ceef1e21825781c5c59f8c106eb67805691ca2d0cc93bd6dcd15b7d10b93a1"
+      },
+      "state": "generated/ln1350/outputs/fresh1_en_FRESH_FINAL.json",
+      "state_pin": {
+        "bytes": 21818,
+        "path": "generated/ln1350/outputs/fresh1_en_FRESH_FINAL.json",
+        "sha256": "023784f9ebc6b519163ce7a3d1560394527b7cf79c4b3700a82d52601566b702"
+      },
+      "tag": "fresh1_en",
+      "v2_seed": 135610700
+    }
+  ],
+  "total_characters": 1027,
+  "two_block_upper_bound": "Freeze both blocks on initial input-only ranks. Second takes unselected entries before backfilling:16rows/13names each. Grade union as an optimistic two-round coverage ceiling for THIS nonadaptive schedule if first refill fixes everything inside it. No claim to bound adaptive re-ranking or actual refill success.",
+  "v2_control": "Literal1350v2 block loop0..6 with unchanged RNG advancement and1356 per-state seeds;12row first ranked block and uncapped original27..29name closure; deliberately report unequal cut. 1356 blocks reused unchanged; random1024uniform16of26/13of29 blocks per state seed135720000+i.",
+  "workers": 2
+}
