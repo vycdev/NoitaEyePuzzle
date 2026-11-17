@@ -3,7 +3,7 @@ from b2_1358_common import *
 def report():
     priority();elapsed=clock('final_report_before',True)
     s0=read(R/'STAGE0.json');s1=read(R/'STAGE1.json');s2=read(R/'STAGE2.json');s3=read(R/'STAGE3.json')
-    assert read(R/'BANK_AUDIT.json')['status']=='PASS' and read(R/'OUTPUT_AUDIT.json')['status']=='PASS'
+    assert read(R/'BANK_AUDIT.json')['status']=='PASS' and read(R/'OUTPUT_AUDIT.json')['status']=='PASS' and read(R/'OUTPUT_AUDIT_EXTRA.json')['status']=='PASS'
     fresh=read(R/'FRESH_HANDOFF.json') if (R/'FRESH_HANDOFF.json').exists() else None
     enb=read(R/'EN_b_SCHEDULING.json') if (R/'EN_b_SCHEDULING.json').exists() else None
     if s3['status']=='GO':assert fresh is not None
@@ -25,12 +25,13 @@ def report():
         selected=', '.join(f'{v["tag"]} {v["source"]["id"]}' for v in new)
         freshtext=f'Stage4 freezes four plants plus the1351 null at6,180 nominal solver worker-seconds/case. New works {selected} pass the recorded1351-lineage ID/title/provider-alias/normalized-body checks and were reserved before generation; all inputs/answers are sealed before a fresh solver call. Full commands, binaries, budgets and seals are in FRESH_HANDOFF.json. FI_b and the1351 null stay opaque here. '
         if enb and enb['status']=='RUN_SEALED_UNGRADED':freshtext+=f'EN_b ran for{enb["actual_worker_seconds"]:.2f}s and is sealed, physical certificate={enb["physical_certificate"]}; its answer remains unopened for aggregate fresh evaluation. '
-        else:freshtext+='EN_b was handed off unrun because the complete call and closeout reserve did not fit the remaining original clock. '
+        else:freshtext+=f'EN_b was handed off unrun: {enb["remaining_awake_seconds"]:.0f}s remained at scheduling, below its6,180s nominal pipeline before closeout. '
+        freshtext+='A catalog-only source adapter handles stripped mirror headers; it was frozen before generation and preserves the normalized bodies, worker, seeds and budgets. '
         freshtext+='The fresh gate is pending, not passed; no frontier or owner-gate credit.'
     lead=(f'**GO: two-step banks certify {wins["two"]}/4 hard practice plants versus {wins["one"]}/4 one-step controls.**' if s3['status']=='GO' else f'**STOP: two-step banks certify {wins["two"]}/4 hard practice plants versus {wins["one"]}/4 one-step controls, below the main GO rule.**')
     text=f'''# BANK2 — step1358, lane2
 
-{lead} Readable synthetic recovery appeared on certified dev outputs; the historical FI1 replay also reproduces readable text. The new shuffled-suffix null is uncertified and rejected by frozen A27v3. No Eye ciphertext was read, hashed or fitted.
+{lead} EN_a and FI0 recover readable synthetic text; the historical FI1 replay also reproduces readable text. The new shuffled-suffix null is uncertified and rejected by frozen A27v3. No Eye ciphertext was read, hashed or fitted.
 
 |Plant|Coverage one → base/repaired two /26|Rows/letter one → two|One correct / cert|Two correct / cert|Wall one / two, s|
 |---|---:|---:|---|---|---:|
@@ -57,7 +58,7 @@ Start2026-11-17T05:55:18Z; closeout checkpoint{elapsed:.1f}/14,400 awake seconds
 NEXT: {nexttask}
 '''
     (ROOT/'notes/BANK2_20261117.md').write_text(text)
-    summary=f'Two-step row banks certify{wins["two"]}/4 hard29-card development plants against{wins["one"]}/4 matched one-step controls, with all certified text readable and independently re-encrypted. The new independently pooled shuffled-suffix null is uncertified/unreadable, and '+('a frozen five-case lane3 fresh handoff is prepared.' if fresh else 'the main GO rule stops further work.')
+    summary=f'Two-step row banks certify {wins["two"]}/4 hard 29-card development plants against {wins["one"]}/4 matched one-step controls, with readable synthetic recovery and independent re-encryption on EN_a and FI0. The new independently pooled shuffled-suffix null is uncertified and unreadable, and '+('a frozen five-case lane3 fresh handoff is prepared.' if fresh else 'the main GO rule stops further work.')
     pending=f'''# Step1358 pending Tier1 rows
 
 {summary}
@@ -70,7 +71,7 @@ NEXT: {nexttask}
 '''
     (ROOT/'notes/pending/step1358_IDEAS_ROWS.md').write_text(pending)
     files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
-    dump('BULK_MANIFEST',dict(files=files,bytes=sum(v['bytes'] for v in files),commands=[f'{PY} -B scripts/b2_1358_stages.py stage0',f'{PY} -B scripts/b2_1358_stages.py stage0_finish',f'{PY} -B scripts/b2_1358_stages.py stage1',f'{PY} -B scripts/b2_1358_run.py stage2',f'{PY} -B scripts/b2_1358_evaluate.py pilot',f'{PY} -B scripts/b2_1358_evaluate.py launch_main',f'{PY} -B scripts/b2_1358_audit.py audit_banks',f'{PY} -B scripts/b2_1358_nullcheck.py',f'{PY} -B scripts/b2_1358_audit.py audit_outputs'],fresh_handoff=pin(R/'FRESH_HANDOFF.json') if fresh else None,dependencies='Python3.12 numpy scipy,AppleClang C++17; pinned1348/1298 sources/LM and named synthetic packet/pool pins. Seeds/rules in BANK_FREEZE/RUN_FREEZE/FRESH_FREEZE.',regeneration='Historical commands; use a new task namespace and preserve prior receipts. Time-capped settings/seeds reproduce the experiment, not machine-dependent iteration counts.'))
+    dump('BULK_MANIFEST',dict(files=files,bytes=sum(v['bytes'] for v in files),commands=[f'{PY} -B scripts/b2_1358_stages.py stage0',f'{PY} -B scripts/b2_1358_stages.py stage0_finish',f'{PY} -B scripts/b2_1358_stages.py stage1',f'{PY} -B scripts/b2_1358_run.py stage2',f'{PY} -B scripts/b2_1358_evaluate.py pilot',f'{PY} -B scripts/b2_1358_evaluate.py launch_main',f'{PY} -B scripts/b2_1358_audit.py audit_banks',f'{PY} -B scripts/b2_1358_nullcheck.py',f'{PY} -B scripts/b2_1358_audit.py audit_outputs',f'{PY} -B scripts/b2_1358_audit_extra.py',f'{PY} -B scripts/b2_1358_fresh.py freeze',f'{PY} -B scripts/b2_1358_prepare_adapter.py',f'{PY} -B scripts/b2_1358_fresh.py launch_EN_b'],fresh_handoff=pin(R/'FRESH_HANDOFF.json') if fresh else None,dependencies='Python3.12 numpy scipy,AppleClang C++17; pinned1348/1298 sources/LM and named synthetic packet/pool pins. Seeds/rules in BANK_FREEZE/RUN_FREEZE/FRESH_FREEZE; catalog fallback in SOURCE_LOADER_ADAPTER_FREEZE.',regeneration='Historical commands; use a new task namespace and preserve prior receipts. Time-capped settings/seeds reproduce the experiment, not machine-dependent iteration counts.'))
     dump('CLOSE',dict(utc=utc(),awake_seconds=clock('final_report_complete'),verdict=pin(R/'VERDICT.json'),report=pin(ROOT/'notes/BANK2_20261117.md'),all_recorded_children_reaped=True))
     checkpoint('Final main verdict, fresh status, independent audit and pending Tier1 row')
 if __name__=='__main__':report()
