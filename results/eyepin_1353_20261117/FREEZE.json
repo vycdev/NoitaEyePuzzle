@@ -1,0 +1,171 @@
+{
+  "awake_cap_seconds": 9000,
+  "call_cap_seconds": 299,
+  "choices": 8,
+  "ciphertext_formula": "C=n*(n-1)^(sum(lengths)-4)*(n-2), opening-deduplicated no-double sibling capacity, exactly1352",
+  "code": [
+    {
+      "bytes": 3427,
+      "path": "scripts/ep1353_common.py",
+      "sha256": "d2f8d437918b15b70d11c9037e3eeee6033ad0ca4dce8fd2a62e35b69a6453cc"
+    },
+    {
+      "bytes": 6783,
+      "path": "scripts/ep1353_predict.py",
+      "sha256": "b413753cd7aff1b4e421b68210b386a81f62fca32867534cff1eac3bc08c129f"
+    },
+    {
+      "bytes": 10468,
+      "path": "scripts/ep1353_stage2.py",
+      "sha256": "eedfdec63fca838701bb1c4626ed6f29815f88cef569961cbebd67cc6f8acf95"
+    },
+    {
+      "bytes": 5306,
+      "path": "scripts/ep1353_census.cpp",
+      "sha256": "8a19efed7ca7d57288a98a378083cba84f9bedec01e09d47f2867947fefd16f1"
+    },
+    {
+      "bytes": 3673,
+      "path": "scripts/ep1353_audit.cpp",
+      "sha256": "5707471c8dd5e41d2922845d2eb79e6a63624c8db6865d66f04fcbb3f48ad3c3"
+    }
+  ],
+  "directions29": "Capped/noncertified searches are UNKNOWN, not negative identifiability labels. Record L1249 at50/75 as uncertified-null solver observations, not unique-text proofs. W8/free supplied-key or unused-row witnesses are not alternative-plaintext witnesses. No invented labels.",
+  "directions29_scoring": "Compare against definitive plaintext-multiplicity witnesses if present; uncertified-null observations must stay UNKNOWN and must not be contradicted by claims of a certified readable null. Compatibility with a capped observation is not positive validation.",
+  "effective_key_formula": "K_eff(s)=(n)_{|D(s)|} product_{x=1..a-1}|{T_x restricted to Q_x(s): T_x legal}|. Backward emission paths through F_x(r)=(T_x(r)+1)%n derive D,Q from the move law and candidate lengths/syntax. Final updates have no paths, terminal-only rows contribute1. Universal marginal-image closure is conservative when row uses are correlated.",
+  "independent_subset": [
+    0,
+    1,
+    2,
+    11
+  ],
+  "key": "all initial namings; T0 identity; every legal row1..a-1; exact no-double constraint",
+  "known_fractions": [
+    0,
+    0.5,
+    0.75,
+    1
+  ],
+  "language": "Eight fresh distinct uniform synthetic candidate message pairs; each has a shared two-letter opening and distinct sibling letters at position2. Not natural language; candidate membership is only a finite-source surrogate.",
+  "null": "Independently shuffle suffixes after shared opening, preserving counts/no-doubles/distinct sibling emissions; if1000 attempts fail,1352 matched no-double resampling fallback. Require no singleton candidate plaintext at any rung, stronger than no unique readable natural text; toy strings do not establish natural readability.",
+  "observed": "exact number of distinct candidate plaintexts with >=1 legal key; count one text regardless of unobserved move/name completions",
+  "plaintext_formula": "B=number of crib-compatible source texts; mu=(B-1)/B sum_s min(1,K_eff(s)/C); predict unique text iff mu<0.5. B=1 implies unique text conditional on a legal witness. This is an occupancy approximation, not an identifiability theorem.",
+  "primary_cells": [
+    {
+      "a": 3,
+      "law": "L1249",
+      "lengths": [
+        5,
+        8
+      ],
+      "n": 6
+    },
+    {
+      "a": 3,
+      "law": "W4",
+      "lengths": [
+        5,
+        8
+      ],
+      "n": 6
+    },
+    {
+      "a": 4,
+      "law": "L1249",
+      "lengths": [
+        4,
+        6
+      ],
+      "n": 6
+    },
+    {
+      "a": 4,
+      "law": "W4",
+      "lengths": [
+        4,
+        6
+      ],
+      "n": 6
+    },
+    {
+      "a": 3,
+      "law": "L1249",
+      "lengths": [
+        6,
+        10
+      ],
+      "n": 8
+    },
+    {
+      "a": 3,
+      "law": "W4",
+      "lengths": [
+        6,
+        10
+      ],
+      "n": 8
+    },
+    {
+      "a": 4,
+      "law": "L1249",
+      "lengths": [
+        5,
+        9
+      ],
+      "n": 8
+    },
+    {
+      "a": 4,
+      "law": "W4",
+      "lengths": [
+        5,
+        9
+      ],
+      "n": 8
+    },
+    {
+      "a": 3,
+      "law": "L1249",
+      "lengths": [
+        14,
+        16
+      ],
+      "n": 9
+    },
+    {
+      "a": 3,
+      "law": "W4",
+      "lengths": [
+        14,
+        16
+      ],
+      "n": 9
+    }
+  ],
+  "readers": "floor(n*j/a), supplied in tiny calibration",
+  "scoring": "Primary cell correct only if all four known-fraction predictions agree. Need>=9/10 primary cells, both supplementary cells correct, every heldout null non-singleton, independent second-enumerator subset exact, and all real29-card identifiability directions matched. Re-score1352 separately without gate credit.",
+  "seed": 1353002001,
+  "stage3": "Only on full calibration PASS; otherwise no83-card margins, thresholds or random-tie table and no EYE_FACTS edit.",
+  "supplementary_cells": [
+    {
+      "a": 3,
+      "law": "W8",
+      "lengths": [
+        7,
+        9
+      ],
+      "n": 5
+    },
+    {
+      "a": 3,
+      "law": "free",
+      "lengths": [
+        7,
+        9
+      ],
+      "n": 5
+    }
+  ],
+  "unknown_reader_formula": "Sum projected K_eff over legal ordered reader-bank rotation orbits (reader0=0, predecessor outside bank). At83 use the1352 exact reader-run weights, plus names, minus no further empirical correction. Free unanchored bank gauge contributes zero; T0 pinned here.",
+  "version": "ep1353-plaintext-occupancy-v1"
+}

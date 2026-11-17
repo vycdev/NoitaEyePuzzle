@@ -1,0 +1,137 @@
+{
+  "limitation": "Predictive cross-entropy under the solvers own finite-order model, not a proof of source entropy. Heldout role verified against pinned 1283 metadata; no whole-repository novelty claim.",
+  "models": [
+    {
+      "exact_1298_native_model": true,
+      "full_context_bpl": 2.3961871246177675,
+      "heldout": "PG:74896",
+      "heldout_letters": 398576,
+      "heldout_was_never_used_as_plant_in_1283_or_this_task": true,
+      "independent_unigram_bpl": 4.064705674924833,
+      "language": "en",
+      "measurements": [
+        {
+          "bits_per_unknown_letter": 2.4213983822781833,
+          "known_fraction": 0,
+          "suffix_bits": 964869.1417766814,
+          "unknown_letters": 398476
+        },
+        {
+          "bits_per_unknown_letter": 2.3921889263715057,
+          "known_fraction": 0.25,
+          "suffix_bits": 718403.0408564797,
+          "unknown_letters": 300312
+        },
+        {
+          "bits_per_unknown_letter": 2.3876658262631705,
+          "known_fraction": 0.5,
+          "suffix_bits": 478029.7997444968,
+          "unknown_letters": 200208
+        },
+        {
+          "bits_per_unknown_letter": 2.3908668672157236,
+          "known_fraction": 0.75,
+          "suffix_bits": 242118.3059092019,
+          "unknown_letters": 101268
+        }
+      ],
+      "native": {
+        "bytes": 4415040,
+        "path": "generated/ep1353/lm_en.bin",
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      "nonoverlapping_nine_message_blocks": 388,
+      "same_suffix_conditioning": [
+        {
+          "known_fraction": 0.25,
+          "letters": 300312,
+          "prefix_gain_bits_per_message": 2.9095881151729253,
+          "suffix_reset_bpl": 2.426021346314851,
+          "with_prefix_bpl": 2.39218892637098
+        },
+        {
+          "known_fraction": 0.5,
+          "letters": 200208,
+          "prefix_gain_bits_per_message": 2.920603467366701,
+          "suffix_reset_bpl": 2.438606584414769,
+          "with_prefix_bpl": 2.3876658262630244
+        },
+        {
+          "known_fraction": 0.75,
+          "letters": 101268,
+          "prefix_gain_bits_per_message": 2.9450900352186333,
+          "suffix_reset_bpl": 2.492421696016409,
+          "with_prefix_bpl": 2.3908668672157667
+        }
+      ],
+      "unconditional_message_bpl": 2.4213983822781833
+    },
+    {
+      "exact_1298_native_model": true,
+      "full_context_bpl": 2.720102435874054,
+      "heldout": "WS:fi:Lehmus",
+      "heldout_letters": 13969,
+      "heldout_was_never_used_as_plant_in_1283_or_this_task": true,
+      "independent_unigram_bpl": 3.8533032355965386,
+      "language": "fi",
+      "measurements": [
+        {
+          "bits_per_unknown_letter": 2.733601898104502,
+          "known_fraction": 0,
+          "suffix_bits": 36496.31894159321,
+          "unknown_letters": 13351
+        },
+        {
+          "bits_per_unknown_letter": 2.721963138008413,
+          "known_fraction": 0.25,
+          "suffix_bits": 27388.39309464065,
+          "unknown_letters": 10062
+        },
+        {
+          "bits_per_unknown_letter": 2.724976935716122,
+          "known_fraction": 0.5,
+          "suffix_bits": 18279.145284783746,
+          "unknown_letters": 6708
+        },
+        {
+          "bits_per_unknown_letter": 2.7082825621360036,
+          "known_fraction": 0.75,
+          "suffix_bits": 9189.20273332746,
+          "unknown_letters": 3393
+        }
+      ],
+      "native": {
+        "bytes": 4415040,
+        "path": "generated/ep1353/lm_fi.bin",
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      },
+      "nonoverlapping_nine_message_blocks": 13,
+      "same_suffix_conditioning": [
+        {
+          "known_fraction": 0.25,
+          "letters": 10062,
+          "prefix_gain_bits_per_message": 1.7808879520939354,
+          "suffix_reset_bpl": 2.7426711374513637,
+          "with_prefix_bpl": 2.7219631380084106
+        },
+        {
+          "known_fraction": 0.5,
+          "letters": 6708,
+          "prefix_gain_bits_per_message": 1.8979154835020366,
+          "suffix_reset_bpl": 2.7580801127539503,
+          "with_prefix_bpl": 2.724976935716124
+        },
+        {
+          "known_fraction": 0.75,
+          "letters": 3393,
+          "prefix_gain_bits_per_message": 1.9796952411657587,
+          "suffix_reset_bpl": 2.7765479152796515,
+          "with_prefix_bpl": 2.7082825621360045
+        }
+      ],
+      "unconditional_message_bpl": 2.733601898104502
+    }
+  ],
+  "order": 4,
+  "status": "PASS"
+}
