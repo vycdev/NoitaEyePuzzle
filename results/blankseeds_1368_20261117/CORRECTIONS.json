@@ -1,0 +1,26 @@
+{
+  "events": [
+    {
+      "stage": "initialization",
+      "issue": "The task named a source under results/fullblank_1367_20261117; the pinned source actually resides at scripts/fb1367_refill.cpp.",
+      "resolution": "Copied that exact pinned source into the owned results directory."
+    },
+    {
+      "stage": "initialization",
+      "issue": "The login shell did not resolve python.",
+      "resolution": "Used /Users/vycdev/eyeloop/venv/bin/python explicitly throughout. No package or environment changes."
+    },
+    {
+      "stage": "build",
+      "issue": "The grader's initial include used a nested main macro, causing a duplicate main compiler error.",
+      "resolution": "Added a compile-only main guard and rebuilt before numerical checks."
+    },
+    {
+      "stage": "build",
+      "issue": "Static review caught an off-by-one minimum grader argument count before any grader call.",
+      "resolution": "Corrected it and rebuilt; four known-key evaluator round trips and unchanged-rule comparisons pass."
+    }
+  ],
+  "all_before_pilot": true,
+  "effect_on_frozen_decoder_or_selected_parameters": "none"
+}
