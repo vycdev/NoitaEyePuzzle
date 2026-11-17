@@ -1,3 +1,25 @@
+<!-- BEGIN_DAILY_STEP1356 -->
+## Daily summary — November 17, 2026, step 1356
+
+We tested whether the supplied parts of practice messages reveal which moves and card names need replacing.
+The new method covered every wrong move and name in none of eight saved English searches, so the planned repair runs stopped at the required checkpoint.
+It covered about eighty-one percent of wrong moves and sixty-three percent of wrong names, beating random choices but falling below the earlier rule overall.
+Only the saved certificate replays produced readable synthetic English, and the real puzzle stayed untouched.
+Four new practice messages and a shuffled control remain sealed, and the next task is to test moves and names together when their current mistakes support each other.
+<!-- END_DAILY_STEP1356 -->
+
+<!-- BEGIN_CONFSEL1356 -->
+## Step 1356 — CONFSEL
+
+|Date / Tier1 / ID|Hypothesis and expected observation / test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1356-CORRECT|Rebuild pinned practice solvers, reproduce saved certificates/counts and verify exact selector arithmetic.|PASS: byte-identical1298/refill; oracle1022 and v21026 legal replay; all8 development counts;3tiny exhaustive catalogue/70block checks;4sealed fresh round trips. [Report](CONFSEL_20261117.md).|
+|2026-11-17 /1356-SELECT|Exact weak-prefix-support selection jointly erases all wrong move/name assumptions.|NOTHING / STOP:16rows+13names contains all errors0/8, vs frozenv22/8; move/name mean81.17%/63.09% vs79.95%/93.75%, random61.59%/44.53%; combined72.13% vs86.85%/53.06%. No family exclusion; support cover necessary only.|
+|2026-11-17 /1356-LNS-FRESH|Passing selector recall enables paired refills and bilingual fresh validation.|NOT_RUN_STAGE1_STOP: en0/en1/prior-freshEN LNS and controls unattempted, null unattempted;4new plants+null sealed. No qualifying tracked row, Eye run, gate change or recovery credit; conditional fresh protocol held,3.333worker-hours, no job requested.|
+
+NEXT: Build exact coupled row-and-name confidence tests on the eight development states, starting with the strongly supported w move that single-row tests miss.
+<!-- END_CONFSEL1356 -->
+
 <!-- BEGIN_DAILY_STEP1350 -->
 ## Daily summary — November 17, 2026
 

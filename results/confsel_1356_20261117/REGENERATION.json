@@ -1,0 +1,29 @@
+{
+  "before_commands": "Create generated/cs1356/{tmp,cache,inputs,outputs,answers,books,workerroots} and fresh task-local START.json; historical receipts never overwrite. Replays use explicitly named authorized development data and public source pins. Do not rerun stopped later stages or unseal1350fresh3_fi.",
+  "clock": "monotonic, never sleeping Mac; four-hour task cap",
+  "commands": [
+    "PY=/Users/vycdev/eyeloop/venv/bin/python; $PY -B scripts/cs1356_common.py stage0ab",
+    "$PY -B scripts/cs1356_fresh.py reserve; $PY -B scripts/cs1356_fresh.py generate",
+    "$PY -B -c \"import sys;sys.path.insert(0,'scripts');from cs1356_common import *;timed(['clang++','-O3','-std=c++17',ROOT/'scripts/cs1356_confidence.cpp','-o',G/'confidence'],'build_confidence',120)\"",
+    "$PY -B scripts/cs1356_stage1.py tiny_check; $PY -B scripts/cs1356_stage1.py freeze",
+    "$PY -B scripts/cs1356_export_check.py; $PY -B scripts/cs1356_stage1.py select_all; $PY -B scripts/cs1356_stage1.py grade_all",
+    "$PY -B scripts/cs1356_finish.py"
+  ],
+  "dependencies": [
+    "Apple clang++ C++17 -O3",
+    "Python3.12",
+    "numpy",
+    "scipy",
+    "ortools"
+  ],
+  "max_workers": 2,
+  "numerical_threads": 1,
+  "owned_paths": [
+    "generated/cs1356",
+    "results/confsel_1356_20261117",
+    "scripts/cs1356_*",
+    "notes/CONFSEL_20261117.md",
+    "notes/IDEAS.md; fold notes/pending/*_IDEAS_ROWS.md; rebuild research-map.html"
+  ],
+  "seeds": "FRESH_GENERATION_FREEZE.json; FREEZE.json; SELECTOR_CHECK.json"
+}
