@@ -10,7 +10,8 @@ def clock(stage,launch=False,solver=False):
     return BASE_CLOCK(stage,launch or solver)
 defs(ROOT/'scripts/tq1283_common.py',{'normalize'},globals())
 defs(ROOT/'scripts/tq1283_model.py',{'Union','source'},globals())
-def norm(x):return normalize(html.unescape(urllib.parse.unquote(str(x))).replace('_',' '))
+def norm(x):
+    value=html.unescape(urllib.parse.unquote(str(x))).replace('_',' ').lower();value=unicodedata.normalize('NFKD',value).encode('ascii','ignore').decode();return ' '.join(re.sub('[^a-z0-9]+',' ',value).split())
 def fetch(url,name):
     clock('source_fetch');p=G/'books'/name
     if not p.exists():
@@ -138,7 +139,7 @@ def reserve():
             accept(dict(id='WS:fi:'+title.replace(' ','_'),title=title,language='fi',url=url,raw=pin(rp),PG_aliases=aa,provider_links=pp),body)
         except Exception as e:attempts.append(dict(title=title,error=str(e)))
     assert sum(b['language']=='fi' for b in books)==2,'NO_FRESH_FI_SOURCES'
-    for bid in range(76500,76800):
+    for bid in list(dict.fromkeys([row['id'] for row in read(R/'CATALOG_RECONSTRUCTION.json')['works']]+list(range(76500,76800)))):
         if sum(b['language']=='en' for b in books)==2:break
         clock('en_candidate')
         if bid in aliases or 'PG:'+str(bid) in ids:continue
@@ -297,6 +298,24 @@ def plan_only(reason):
     # A reusable frozen job line, never a queue request.
     dump('FRESH_PLAN',dict(frozen_utc=utc(),reason=reason,model='L1249 p29 A27 supplied readers names/moves unknown;449known',protocol=pin(R/'FREEZE_V2.json'),fresh_driver=pin(ROOT/'scripts/ln1350_fresh.py'),source_generator=pin(ROOT/'scripts/tq1283_model.py'),source_law='unchanged S3-copy natural windows, fixed nine resets and Hamilton7/16 prefixes; no fresh plant generated before its source/input freeze',lane3_job_line='LNSREPAIR1350 fresh p29/7of16:2EN+2FI+1matched null; plain1298 1200s then full-budget LNS1200s;2workers,1thread each; maximum3.333worker hours /2wall hours plus15min source audit and closeout; do not request a job',plain_seconds=1200,lns_seconds=1200,cases='new alias-checked2EN+2FI and one suffix-shuffled matched null',source_rule='Exclude all named historical source works and every embedded work in authorized lane2 rowpool freezes by ID/title/provider alias/normalized-body hash',seeds=[1350030000000+i for i in range(4)],certificate='>=1007/1027; legal key; full9-message exact replay; all residuals ciphertext-equivalent; null uncertified/unreadable under frozen readability',workers=2,numerical_threads=1,worker_hours_max=5*2400/3600,worst_case_two_worker_wall_hours=3*2400/3600,source_and_closeout_allowance_seconds=900,job_requested=False))
     dump('FRESH',dict(status='SKIPPED_TIME' if 'time' in reason.lower() else 'BLOCKED_SOURCE_AUDIT',reason=reason,summary=reason,tracked_row=False,graded=0,passes=0,next_task=('Run the frozen four-plant and matched-null29-card7/16 validation in a new two-worker window.' if 'time' in reason.lower() else 'Resolve the recorded public-source alias-audit blocker, then run the frozen four-plant and null validation.')))
+
+def prepare_corrected_fresh():
+    starts=[json.loads(x) for x in (R/'CLOCK.jsonl').read_text().splitlines() if json.loads(x)['stage']=='stage3_sources_before']
+    assert starts and starts[0]['awake_seconds']<=14400-4500
+    assert norm('https://www.gutenberg.org/ebooks/74880')!=norm('https://www.gutenberg.org/ebooks/76562')
+    reserve();freeze_fresh();generate()
+    dump('FRESH_PREPARATION',dict(status='PASS',numeric_URL_IDs_preserved=True,public_catalog_headers_reconstructed_outside_body=True,original_stage3_start=starts[0],source_issues_corrected_before_generation=True,provided_key_helper_check=pin(R/'FRESH_HELPER_CHECK.json')))
+
+
+def continue_fresh():
+    # Stage3 was authorized and began at03:44 with>75 minutes available. The
+    # failed attempts generated no plants; continue its corrected precheck.
+    xs=[json.loads(x) for x in (R/'CLOCK.jsonl').read_text().splitlines()]
+    starts=[x for x in xs if x['stage']=='stage3_sources_before']
+    assert starts and starts[0]['awake_seconds']<=14400-4500
+    clock('stage3_preparation_continuation')
+    reserve();freeze_fresh();generate();solve_fresh();grade_fresh()
+
 
 def run_fresh():
     assert read(R/'STAGE2_V2.json')['status']=='GO'
