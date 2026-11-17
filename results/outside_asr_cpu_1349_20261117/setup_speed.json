@@ -1,0 +1,83 @@
+{
+  "stage0_end_utc": "2026-11-17T00:55:10.274357+00:00",
+  "stage0_elapsed_seconds": 1195.2743549346924,
+  "python": "3.9.6",
+  "benchmarks": [
+    {
+      "label": "correctness60",
+      "model": "small",
+      "start": 0,
+      "end": 60,
+      "task": "transcribe",
+      "seconds": 114.583884125,
+      "real_time_factor": 1.9097314020833334,
+      "duration_after_vad": 59.28,
+      "settings": {
+        "language": "fi",
+        "beam_size": 3,
+        "temperature": 0,
+        "condition_on_previous_text": false,
+        "vad_filter": true,
+        "vad_parameters": {
+          "min_silence_duration_ms": 500,
+          "speech_pad_ms": 400
+        }
+      }
+    },
+    {
+      "label": "speed_small180_beam1",
+      "model": "small",
+      "start": 180,
+      "end": 360,
+      "task": "transcribe",
+      "seconds": 175.74576008399998,
+      "real_time_factor": 0.9763653337999999,
+      "duration_after_vad": 169.216,
+      "settings": {
+        "language": "fi",
+        "beam_size": 1,
+        "temperature": 0,
+        "condition_on_previous_text": false,
+        "vad_filter": true,
+        "vad_parameters": {
+          "min_silence_duration_ms": 500,
+          "speech_pad_ms": 400
+        }
+      }
+    },
+    {
+      "label": "speed_turbo180_beam1",
+      "model": "large-v3-turbo",
+      "start": 180,
+      "end": 360,
+      "task": "transcribe",
+      "seconds": 497.48067741700004,
+      "real_time_factor": 2.7637815412055557,
+      "duration_after_vad": 169.216,
+      "settings": {
+        "language": "fi",
+        "beam_size": 1,
+        "temperature": 0,
+        "condition_on_previous_text": false,
+        "vad_filter": true,
+        "vad_parameters": {
+          "min_silence_duration_ms": 500,
+          "speech_pad_ms": 400
+        }
+      }
+    }
+  ],
+  "correctness": "Plausible Finnish about welcoming the museum audience, Noita exhibition and December 12 closing date; names and several words are incorrect; no silence or repeated loop. Executor text review, not human audio verification.",
+  "corrections": [
+    "The first beam-size-3 speed attempt was interrupted while unfinished; no RTF assigned. Final speed checks use beam size 1.",
+    "nice background-priority request was denied by the sandbox; execution continued at inherited priority. No system setting changed.",
+    "An own-worker process lookup failed because sysmond is unavailable; no process list was returned. Own worker was interrupted through its tool session.",
+    "numpy matmul emitted floating-point warnings; input waveform is finite and recognizable speech was produced.",
+    "Turbo is used only for Finnish speech because it is not trained for English translation."
+  ],
+  "documentation": [
+    "https://github.com/SYSTRAN/faster-whisper",
+    "https://github.com/openai/whisper#command-line-usage"
+  ],
+  "GPU_attempts": 0
+}

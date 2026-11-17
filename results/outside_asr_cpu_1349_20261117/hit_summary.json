@@ -1,0 +1,118 @@
+{
+  "definition": "Hit segment contains at least one listed keyword stem; FI and EN counted separately; Noita may also be a Finnish pronoun; extra hidden/mystery synonyms included",
+  "patterns": {
+    "eye": "\\b(?:\\w*silm\\w*|eye(?:s)?)\\b",
+    "cipher": "\\b(?:salakirj\\w*|salakood\\w*|salakiel\\w*|krypt\\w*|salau\\w*|cipher\\w*|encrypt\\w*)\\b",
+    "message": "\\b(?:\\w*viest\\w*|message\\w*)\\b",
+    "code": "\\b(?:\\w*kood\\w*|code\\w*|coding)\\b",
+    "puzzle": "\\b(?:arvoit\\w*|pulm\\w*|puzzl\\w*|riddl\\w*)\\b",
+    "secret": "\\b(?:\\w*salais\\w*|salajut\\w*|salaperä\\w*|secret\\w*|hidden|piilo\\w*|mysteer\\w*|myster\\w*|easter\\w*|pääsiäismun\\w*)\\b",
+    "noita": "\\bnoi(?:ta|da)\\w*\\b",
+    "card": "\\b(?:\\w*kort\\w*|cards?)\\b",
+    "deck": "\\b(?:\\w*pakk\\w*|paka(?:n|s|l|t)\\w*|pako(?:i|j)\\w*|decks?)\\b",
+    "permutation": "\\bpermut\\w*\\b",
+    "language": "\\b(?:\\w*kiel\\w*|languag\\w*)\\b",
+    "alphabet": "\\b(?:aakkos\\w*|alphabet\\w*)\\b"
+  },
+  "counts": {
+    "control_en": {
+      "audio_seconds": 1404,
+      "hit_segments": 12,
+      "terms": {
+        "eye": 0,
+        "cipher": 0,
+        "message": 0,
+        "code": 6,
+        "puzzle": 0,
+        "secret": 0,
+        "noita": 7,
+        "card": 0,
+        "deck": 0,
+        "permutation": 0,
+        "language": 2,
+        "alphabet": 0
+      },
+      "hit_segments_per_hour": 30.76923076923077,
+      "term_occurrences_per_hour": {
+        "eye": 0.0,
+        "cipher": 0.0,
+        "message": 0.0,
+        "code": 15.384615384615385,
+        "puzzle": 0.0,
+        "secret": 0.0,
+        "noita": 17.94871794871795,
+        "card": 0.0,
+        "deck": 0.0,
+        "permutation": 0.0,
+        "language": 5.128205128205129,
+        "alphabet": 0.0
+      }
+    },
+    "main_fi": {
+      "audio_seconds": 5559,
+      "hit_segments": 73,
+      "terms": {
+        "eye": 0,
+        "cipher": 0,
+        "message": 3,
+        "code": 3,
+        "puzzle": 0,
+        "secret": 11,
+        "noita": 18,
+        "card": 22,
+        "deck": 13,
+        "permutation": 0,
+        "language": 11,
+        "alphabet": 0
+      },
+      "hit_segments_per_hour": 47.274689692390716,
+      "term_occurrences_per_hour": {
+        "eye": 0.0,
+        "cipher": 0.0,
+        "message": 1.9427954668105774,
+        "code": 1.9427954668105774,
+        "puzzle": 0.0,
+        "secret": 7.123583378305451,
+        "noita": 11.656772800863465,
+        "card": 14.247166756610902,
+        "deck": 8.41878035617917,
+        "permutation": 0.0,
+        "language": 7.123583378305451,
+        "alphabet": 0.0
+      }
+    },
+    "main_en_text": {
+      "audio_seconds": 5559,
+      "hit_segments": 78,
+      "terms": {
+        "eye": 0,
+        "cipher": 0,
+        "message": 4,
+        "code": 6,
+        "puzzle": 2,
+        "secret": 13,
+        "noita": 20,
+        "card": 21,
+        "deck": 15,
+        "permutation": 0,
+        "language": 6,
+        "alphabet": 0
+      },
+      "hit_segments_per_hour": 50.51268213707501,
+      "term_occurrences_per_hour": {
+        "eye": 0.0,
+        "cipher": 0.0,
+        "message": 2.5903939557474365,
+        "code": 3.8855909336211547,
+        "puzzle": 1.2951969778737182,
+        "secret": 8.41878035617917,
+        "noita": 12.951969778737183,
+        "card": 13.599568267674043,
+        "deck": 9.713977334052887,
+        "permutation": 0.0,
+        "language": 3.8855909336211547,
+        "alphabet": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "versions": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.0",
+    "av": "15.1.0",
+    "onnxruntime": "1.19.2",
+    "numpy": "2.0.2",
+    "tokenizers": "0.22.2"
+  },
+  "device": "cpu",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "num_workers": 1,
+  "settings": {
+    "language": "fi",
+    "beam_size": 1,
+    "temperature": 0,
+    "condition_on_previous_text": false,
+    "vad_filter": true,
+    "vad_parameters": {
+      "min_silence_duration_ms": 500,
+      "speech_pad_ms": 400
+    }
+  },
+  "environment": "generated/as1349/env",
+  "initial_correctness_settings": "60-second correctness check used beam size 3; later runs use beam size 1",
+  "text_translation": "Executor assistant translation of Finnish ASR, retained separately from direct audio translation",
+  "initial_prompt": null,
+  "hotwords": null
+}

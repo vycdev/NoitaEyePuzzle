@@ -1,0 +1,43 @@
+{
+  "step": 1349,
+  "lane": 3,
+  "start_utc": "2026-11-17T00:35:15Z",
+  "hard_awake_cap_seconds": 12600,
+  "clock": "Elapsed UTC on the never-sleeping Mac; monotonic durations only compared within a worker.",
+  "free_start_bytes": 110592000000,
+  "free_lowest_recorded_bytes": 103219200000,
+  "free_floor_bytes": 6442450944,
+  "owned_paths": [
+    "generated/as1349/",
+    "results/outside_asr_cpu_1349_20261117/",
+    "scripts/as1349_cpu.py",
+    "scripts/as1349_review.py",
+    "scripts/as1349_quotes.py",
+    "scripts/as1349_finalize.py",
+    "notes/OUTSIDE_ASR_CPU_20261117.md",
+    "notes/pending/step1349_IDEAS_ROWS.md"
+  ],
+  "source_inputs": [
+    "generated/oa1347/audio.webm",
+    "generated/oc1342/cache/museum_translation.json"
+  ],
+  "source_receipts_read": [
+    "notes/OUTSIDE_ASR_REPOS_20261117.md",
+    "results/outside_asr_1347_20261117/source_manifest.json",
+    "results/outside_crib_1342_20261116/sources.json"
+  ],
+  "duplicate_check": "Prior step receipts state no ASR completed. A later targeted string check of the shared ledger/map found no CPUASR entry; no shared file was edited.",
+  "speech_parallelism": "One speech worker with two CPU inference threads. Decode/VAD/BLAS serial; model stages sequential.",
+  "GPU_attempts": 0,
+  "audio_redownloads": 0,
+  "shared_venv_modified": false,
+  "eye_input_files_read_or_hashed": [],
+  "fitted_eye_searches": 0,
+  "other_clone_or_named_concurrent_job_paths_accessed": false,
+  "game_or_saves_accessed": false,
+  "login_or_contact_or_external_research_post": false,
+  "persistent_system_or_power_setting_changes": false,
+  "shared_ledgers_edited": false,
+  "map_build_run": false,
+  "git_publication": "Only this step artifacts are authorized for commit/push to origin main."
+}
