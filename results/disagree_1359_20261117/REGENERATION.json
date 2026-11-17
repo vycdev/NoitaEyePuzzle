@@ -1,0 +1,22 @@
+{
+  "commands": [
+    "python -B scripts/da1359_run.py stage0",
+    "python -B scripts/da1359_run.py freeze",
+    "python -B scripts/da1359_lns.py prepare",
+    "python -B scripts/da1359_run.py panel",
+    "python -B scripts/da1359_evaluate.py seal",
+    "python -B scripts/da1359_evaluate.py grade_all"
+  ],
+  "dependencies": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "initial_start": "Create task-local START.json with current monotonic/UTC and14400s cap; code uses absolute repository/task paths. Historical originals must never be overwritten.",
+  "inputs": "Four allowed prior task generated roots; stage0 copies pinned binaries/LMs. DEV_STATES/FREEZE identify every dev packet/state and source seed. Reserved1356answers hash-only.",
+  "new_calls": 5,
+  "nondeterminism": "Unchanged1298 is clock-bounded; replay saved sealed outputs for exact result reproduction. Fresh reruns use same fixed seeds/budgets but proposal counts can differ. Selector/rand blocks deterministic for pinned outputs.",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "reused_calls": 7,
+  "stage2_on_stop": "Do not run da1359_lns.py run or write a fresh handoff after this STOP."
+}

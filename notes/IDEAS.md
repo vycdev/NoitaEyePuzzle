@@ -1,3 +1,27 @@
+<!-- BEGIN_DAILY_STEP1359 -->
+## Daily summary — November 17, 2026, step 1359
+
+We compared independent searches to see whether their disagreements reveal every mistaken move and card name in practice puzzles.
+The strongest disagreement ranking covered every mistake in only one of eight saved states and performed worse overall than the earlier repair rule.
+Several searches agreed on the same wrong move and names, so the exact replacement line stopped at its required checkpoint.
+One new ordinary search recovered all 1,027 characters of readable synthetic English and re-encrypted every message exactly, but this was a development result.
+The real puzzle stayed untouched, the later practice answers remain sealed, and the next task is to test whether the ordinary search success repeats on new English books.
+<!-- END_DAILY_STEP1359 -->
+
+<!-- BEGIN_DISAGREE1359 -->
+## Step 1359 — DISAGREE
+
+|Date / Tier1 / ID|Hypothesis and expected observation / test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 / 1359-CORRECT|Independent restarts and disagreement scores use the same physical origins and legal moves.|PASS: 1298/refill pins and six 1346 preparation pins; saved 1026 certificate replay; seven-card round trip; 5,040 namings, 393 per-reader rows, 24 fraction patterns; 12 full-size key/text/score replays; all fresh seals intact. [Report](DISAGREE_20261117.md).|
+|2026-11-17 / 1359-PANEL|Three independent full-budget restarts per plant expose different error basins.|Four plants/12 keys: 7 reused + 5 new 1200 s calls. One new unchanged restart is 1027/1027, legal/readable and exact all-nine replay; 1/5 new calls, 1/12 panel keys, 1/4 plants. Development only; no fresh gate or Eye credit.|
+|2026-11-17 / 1359-RANK|Disagreement fraction with suffix counterfactual tie-break selects every planted mismatch within 16 rows/13 names.|NOTHING / STOP: 89.64% wrong-row recall, 71.82% names, 80.73% combined; 1/8 complete vs required 3/8 and v2 86.85% combined, 2/8 complete. K=2: 80.30%, 1/8; K=3: 80.73%, 1/8; K=4 not run because 9 missing calls exceed the 75-minute stage cap.|
+|2026-11-17 / 1359-ALL|All disagreements fit demonstrated exact-refill envelopes and contain every planted mismatch.|NOTHING: uncapped 90.00% rows/54.94% names, 72.47% combined, 1/8 complete; 16/13 cap 70.87%, 1/8; 19/9 cap 66.33%, 1/8. en1 unanimously protects wrong w and all 4 wrong names. S-CF 74.98%, 0/8; matched 16/13 random 53.04%, 5/8192.|
+|2026-11-17 / 1359-LNS-FRESH|Passing selection enables 900 s selector LNS and a sealed fresh handoff.|NOT_RUN_STAGE1_STOP: selector LNS 0/0 attempts, new null unrun; historical v2 2/6 is a reused reference. No handoff written; four 1356 plants + null remain sealed. The exact-refill selection line rests.|
+
+NEXT: Replicate unchanged 1298 at seven sixteenths known on new English books, with frozen independent restarts and matched nulls.
+<!-- END_DISAGREE1359 -->
+
 <!-- BEGIN_DAILY_STEP1357 -->
 ## Daily summary — November 17, 2026, step 1357
 

@@ -1,16 +1,16 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** [SUFFIXLOC](notes/SUFFIXLOC_20261117.md) tested three suffix-language selectors on the 29-card practice deck with 449/1027 supplied characters. Each contained every wrong move and name in 0/8 development states, versus 2/8 for the earlier v2 rule. The strongest selector recalled 86.79% of wrong moves and 63.17% of wrong names. The required stop rule kept LNS and fresh validation unrun; four fresh plants and their null remain sealed. Only a saved synthetic certificate replay produced readable text.
+**Readable synthetic English appeared; no readable Eye text appeared.** [DISAGREE](notes/DISAGREE_20261117.md) compared three independent restarts on each of four 29-card practice plants with 449/1027 characters supplied. One new unchanged restart recovered 1027/1027 characters with exact all-nine re-encryption. The disagreement selector covered every planted mismatch in 1/8 saved states, below the required 3/8, and its 80.73% combined recall fell below v2’s 86.85%. Exact refills and fresh validation stopped under the rule; four reserved plants and their null remain sealed.
 
 [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
 |Date/step|Solver and family|Known letters / result|Budget|
 |---|---|---|---|
-|2026-11-11/1321|Physical-key annealing, L1249 p29, names unknown|75% (766/1027), fresh4/4 certified; null legal but unreadable|1200s/case|
-|2026-11-17/1350|Exact refill +1298 full-budget v2, same practice family|449/1027; saved EN2/6 vs control0/6; fresh1/3 partial|900s/arm; fresh up to1200+1200s|
-|2026-11-17/1356|Exact prefix-support selection, same practice family|449/1027;0/8 complete blocks; later stages stopped|240s confidence cap/state|
-|2026-11-17/1357|Suffix localization / single-change counterfactuals|449/1027; all selectors0/8 complete blocks; no new recovery row|180s cap/state, actual10.81–11.40s|
+|2026-11-11/1321|Physical-key annealing, L1249 p29, names unknown|766/1027; fresh 4/4 certified; null legal but unreadable|1200 s/case|
+|2026-11-17/1350|Exact refill + 1298 full-budget v2, same practice family|449/1027; saved EN 2/6 vs control 0/6; fresh 1/3 partial|900 s/arm; fresh up to1200+1200 s|
+|2026-11-17/1357|Suffix localization / single-change counterfactuals|449/1027; all selectors 0/8 complete blocks; later stages stopped|180 s cap/state|
+|2026-11-17/1359|Cross-restart disagreement + planned exact refill|449/1027; D-RANK 1/8 complete; one separate ordinary restart exact; no new recovery row|K=3 × 1200 s/plant; 5 new calls; LNS unlaunched|
 
-Wrong moves and names can jointly support a misleading prefix fit. Suffix evidence improved move selection but still missed the names needed for an exact refill. These practice results leave the recovery frontier unchanged and do not authorize an Eye run.
+Independent searches can agree on the same wrong moves and names. The exact-refill selection line rests, and no fresh handoff was written. These development results do not authorize an Eye run.
 
-NEXT: Test coupled legal move-and-name counterfactuals with suffix language on the eight development states, starting with the strongly supported w move.
+NEXT: Replicate unchanged 1298 at seven sixteenths known on new English books, with frozen independent restarts and matched nulls.
