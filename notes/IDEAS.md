@@ -30381,4 +30381,3 @@ BANKRETRO stopped at the mandatory input-pin check: all five original 1362 banks
 |2026-11-17|1387|Input-only repair + root probing + frequency arm A; acceptance rule unselected|L1249, names unknown, 29 cards|3/8|UNMEASURED: 0/4 attempted; gate_null unmeasured; missing pinned bank inputs|1,200 s per decode planned; 0 s executed|
 
 NEXT: Restore and hash-verify the five original 1362 banks from their archived builder outputs, then rerun BANKRETRO on these same opened dev cases.
-
