@@ -1,4 +1,4 @@
-"""Synthetic suffix-localization practice puzzles; task-local writes only."""
+"""Synthetic restart-disagreement practice puzzles; task-local writes only."""
 import os, sys
 sys.dont_write_bytecode = True
 for name in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE'):
@@ -53,4 +53,4 @@ def checkpoint(label,extras=()):
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
     subprocess.run(['git','diff','--cached','--check'],check=True)
     if subprocess.run(['git','diff','--cached','--quiet']).returncode:
-        subprocess.run(['git','-c','pack.threads=1','commit','-m','SUFFIXLOC1357: '+label],check=True)
+        subprocess.run(['git','-c','pack.threads=1','commit','-m','DISAGREE1359: '+label],check=True)
