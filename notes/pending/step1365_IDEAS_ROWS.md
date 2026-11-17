@@ -1,5 +1,0 @@
-|2026-11-17|1365|BLANKMAX: can full-row/name blanks remove the English row selector?|L1249 p29/A27, supplied readers; 449/1027 known; true retained rows|UNCLEAR: nominal k_max 19 (18 nonidentity) on en0 (3/3) and fi0 (2/3), all 29 names blank, 50s; fi0 full27 certifies984/1027 at100s, rejected;44 calls, 20 wrong selections, 0/20 accepted; LNS/null/fresh not run|[Report](../BLANKMAX_20261117.md)|
-
-Tracked-number row: 2026-11-17 | step1365 | exact1350 refill capacity | 29-card practice proxy, supplied readers | 449/1,027 known (7/16), unchanged | development k_max19/19; no new qualifying fresh row, no Eye/83-card or owner-gate credit.
-
-The exact refill recovered at least 98 percent of both development texts after blanking nineteen row IDs and all twenty-nine names, but larger blanks did not meet the required random-set success threshold. A completely blank Finnish key produced a valid but inaccurate text, and its unused letters alone admit more than four hundred million equivalent keys for that same text, making duplicate completion avoidance the best next test.

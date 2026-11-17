@@ -1,3 +1,30 @@
+<!-- BEGIN_DAILY_STEP1366 -->
+## Daily summary — November 17, 2026, step1366
+
+We tested the current practice-puzzle decoder on the real deck size of eighty-three cards using synthetic English and Finnish texts.
+With three quarters of each message supplied, neither language produced an accepted physical decode in two independent searches, and both shuffled controls stayed unreadable.
+The search ran at about half the smaller deck's speed, while supplying the true moves let the naming beam recover every character in both languages.
+Finished records from the other lanes were folded into the shared ledger without opening their working data.
+The next useful test is an initializer that repairs move contradictions across the known prefixes before ordinary search begins.
+<!-- END_DAILY_STEP1366 -->
+
+
+<!-- BEGIN_DECK83_1366 -->
+## Step1366 — DECK83
+
+|Date / Tier1 / ID|Hypothesis and expected observation / test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1366-CORRECT|Runtime1298 and naming beam preserve83-card physical puzzles.|PASS:EN/FI roundtrip+true-move beam each1027/1027;29-card saved dev endpoint both scores exact;83/29 throughput ratio0.504706. [Report](DECK83_20261117.md).|
+|2026-11-17 /1366-PILOT|Unchanged restarts plus1360 acceptance carry to83 cards at75% known.|NOTHING in finite pilot:EN0/2,FI0/2accepted;null0/2accepted/unreadable;1440s each,6 calls;all unaccepted projections remain uncertified. Stage2/fresh skipped by GO rule. No Eye or gate credit.|
+|2026-11-17 /1366-DIAGNOSE|True moves separate naming failure from move search.|EN 1027/1027, certificate True, 0.92s; FI 1027/1027, certificate True, 0.53s;fixed moves/name-only diagnostic earns no unknown-key recovery credit.|
+
+|Date|Step|Solver|Version|Known|Dev result|Budget per restart|
+|---|---|---|---|---|---|---|
+|2026-11-17|1366|unchanged 1298 restarts plus frozen 1360 accept rule|names unknown, 83 cards|75%,766/1027|dev EN0/2,FI0/2;null0/2accepted;NO GO|1440s/restart|
+
+NEXT: Build an 83-card move initializer that enforces shared card-name consistency across known prefixes, starting with tiny exhaustive controls.
+<!-- END_DECK83_1366 -->
+
 <!-- BEGIN_DAILY_STEP1360 -->
 ## Daily summary — November 17, 2026, step 1360
 
@@ -29986,3 +30013,43 @@ NEXT: Derive a plaintext-collision predictor from exact same-text key fibers and
 
 EN_a TABOO and FORCE each added zero rows; the FI_a fallback and main remain unrun because the fallback cannot fit the Stage 2 cap.
 No certified readable text appeared; the reserved 1351 cases remain sealed and no Eye input was used.
+
+
+<!-- FOLDED1366 notes/pending/step1363_IDEAS_ROWS.md 132e07fc9afe83f09904e02a9a06dfd5ddc1f0dd806e7b918dc6482d5549365a -->
+|Hypothesis|Falsifier|Test|Result|Evidence|
+|---|---|---|---|---|
+|Six-restart pools stay within two conjugations at 25%|Neither pilot covers 24/26 with a 4-row random-bank lift|Frozen 1348 pools and 1358 banks, same dev texts/keys/seeds|GO, synthetic diagnostic only — EN_a 26 versus 19.162 expected; FI0 23 versus 18.315; three-step 26/24|results/bank25_1363_20261117/STAGE1.json|
+|Frozen two-step recombination certifies the 25% rung|Fewer than 2/4 two-step certificates or control not lower|780 worker-s/arm; sealed outputs; physical/equivalence and frozen A27v3 grading|STOP — two 0/3, one 0/3; EN1 unrun|results/bank25_1363_20261117/STAGE2.json|
+
+Two-step banks cover all 26 EN_a rows and 23 FI0 rows at 25%, versus 26/26 on both at 3/8. Matched recombination certifies 0/3 tested plants versus 0/3 one-step controls, with EN1 unrun and no fresh handoff or Eye access.
+
+
+<!-- FOLDED1366 notes/pending/step1365_IDEAS_ROWS.md 12202b980caccfcb47f10d6f08200c0d728da9b161106e1df24b14d66a722c02 -->
+|2026-11-17|1365|BLANKMAX: can full-row/name blanks remove the English row selector?|L1249 p29/A27, supplied readers; 449/1027 known; true retained rows|UNCLEAR: nominal k_max 19 (18 nonidentity) on en0 (3/3) and fi0 (2/3), all 29 names blank, 50s; fi0 full27 certifies984/1027 at100s, rejected;44 calls, 20 wrong selections, 0/20 accepted; LNS/null/fresh not run|[Report](BLANKMAX_20261117.md)|
+
+Tracked-number row: 2026-11-17 | step1365 | exact1350 refill capacity | 29-card practice proxy, supplied readers | 449/1,027 known (7/16), unchanged | development k_max19/19; no new qualifying fresh row, no Eye/83-card or owner-gate credit.
+
+The exact refill recovered at least 98 percent of both development texts after blanking nineteen row IDs and all twenty-nine names, but larger blanks did not meet the required random-set success threshold. A completely blank Finnish key produced a valid but inaccurate text, and its unused letters alone admit more than four hundred million equivalent keys for that same text, making duplicate completion avoidance the best next test.
+
+
+<!-- FOLDED1366 notes/pending/step1367_IDEAS_ROWS.md 7262f6df5db76e453612ec7166d76ae874b36f0fabc6cfe0f35fb8bcb33fe8d0 -->
+Synthetic full-blank fi0 enumeration produced 24,574 distinct legal texts in 120 seconds, all rejected by the unchanged 1360 rule; its best accuracy was 984/1,027. The seven-card text set and unused-row family checks passed, but the full-blank replay missed 1365's specific saved wrong text, triggering the required stop before English or fresh trials.
+
+| Tier | Step / idea | Status | Evidence / limits |
+|---|---|---|---|
+| 1 | 1367 FULLBLANK: construct one complete key per distinct physical text, canonicalizing unneeded legal rows | UNCLEAR / STOP at required Stage 0(c) | Toy: unchanged 23 keys versus new 1, same one physical text, exhaustive 102,966-candidate oracle. Saved fi0 family 756^3 → 1 representative; exact all-nine certificate; saved mean −2.730924 rejected. Full blank fi0: 24,574 texts/120s, 979–984 correct/1,027, 0 accepted, saved reference text absent. English, equal-time control, null and fresh handoff not run. [Report](FULLBLANK_20261117.md). |
+
+TRACKED_NUMBER | step1367 | 29-card L1249 practice, supplied readers, 7/16 | UNCHANGED: 449/1,027 known | English NOT TESTED after mandatory regression STOP; no new bilingual/fresh/83-card/Eye credit.
+
+NEXT: Preserve the original refill's first-witness traversal while skipping unused-row families, then recheck the saved fi0 full-blank regression before English trials.
+
+
+<!-- FOLDED1366 notes/pending/step1369_IDEAS_ROWS.md e1869c71bf98d639846ff704eb132a6e5ca730de973d2d3db222f838b93f7cf1 -->
+The bank-restricted refill did not reach its required EN1 true-plus-50 oracle solution: 152,767 certified texts in 300 seconds topped out at 994/1,027 correct, so the BANK2 pilot and every later stage were stopped. Ten texts below 98% passed the unchanged readability cutoff at 3/8 framing, but the multiple-accept rule abstained; only the singleton true-row control recovered exact readable synthetic text.
+
+|Tier|Step|Idea / scope|Result|Evidence|
+|---|---|---|---|---|
+|1|1369 BANKFILL|Exact text-distinct refill with per-letter legal row banks; names unknown, readers supplied, 29 cards, L1249, 385/1,027 known|Stage 0(c) FAIL: singleton EN1 exact in 0.426 s; true+50: 152,767 certified alternatives / 300 s, best 994, planted key/text absent, 0 at 98%; 10 wrong cutoff accepts, abstain|notes/BANKFILL_20261117.md; results/bankfill_1369_20261117/ORACLES.json; DIAGNOSIS.json|
+|1|1369 controls / boundary|Seven-card allow-list equivalence, four known-key adapters, frozen1360 score replay|PASS: no/full list same 1 text; dropped true row 0; 36 messages/4,108 characters; saved score reproduced exactly. EN1/FI_a BANK2 arms, 25% cases, null and fresh handoff NOT RUN under explicit Stage0 STOP; no Eye or fresh-gate credit|results/bankfill_1369_20261117/TOY.json; ROUNDTRIPS.json; ACCEPT_REPLAY.json; STAGE0.json|
+
+NEXT: Develop input-only language ordering for the bank-restricted refill, beginning with the EN1 true-plus-50 oracle and checking false accepts at 3/8.
