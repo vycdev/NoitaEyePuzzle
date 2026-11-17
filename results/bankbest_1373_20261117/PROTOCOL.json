@@ -1,0 +1,43 @@
+{
+  "awake_seconds": 306.0601954580052,
+  "retention": "at most1000 full certified witnesses/run on disk; complete stream hash and per-certificate hashes/scores; packed plaintext census transient memory until post-seal grade",
+  "score": "unchanged1370 S; top certified distinct text; abstain if gap<=exact frozen margin",
+  "stage1": {
+    "cap": 600,
+    "go": "at least one certified text across both",
+    "plants": [
+      "EN1",
+      "FI_a"
+    ]
+  },
+  "stage2": {
+    "cap": 1200,
+    "gate": "all four dev plants >=1007 correct with legal all-nine equivalence, clean null",
+    "null": "1358 EN_a shuffled suffix, EN1 bank",
+    "plants": [
+      "EN_a",
+      "FI_a",
+      "EN1",
+      "FI0"
+    ]
+  },
+  "stage3": {
+    "cap": 1200,
+    "drop_order": [
+      "FI0",
+      "FI_a"
+    ],
+    "minimum_remaining_seconds": 3000,
+    "null_base": "EN_a at25%; EN_a bank",
+    "null_seed": 137300901,
+    "plants": [
+      "EN_a",
+      "FI_a",
+      "FI0"
+    ]
+  },
+  "status": "FROZEN",
+  "success": "returned >=1007/1027, every residual same-ciphertext legal-key equivalence; abstain fails",
+  "synthetic_only": true,
+  "utc": "2026-11-17T14:06:05.060516+00:00"
+}

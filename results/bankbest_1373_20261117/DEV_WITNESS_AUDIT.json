@@ -1,0 +1,218 @@
+{
+  "awake_seconds": 781.8685173749691,
+  "correction": "The real banks match1358 seals, but FI_a lacks true row14 and EN1 lacks true row23. Historical25 means25/26 nonfixed equivalent rows, not complete25/25 used-row coverage. The fully supplied1370/1369 round witnesses equal the original1358 dev diagnostics exactly. No answer is used by search.",
+  "input_adapter": [
+    {
+      "new_input": {
+        "bytes": 14325,
+        "path": "generated/bb1373/inputs/PILOT_EN1.txt",
+        "sha256": "678ca17c3626158d4716a568317c025774635cb9c1fd4c0551246c87a32d4a83"
+      },
+      "old_input": {
+        "bytes": 14327,
+        "path": "generated/lb1370/inputs/EN1_BEAM.txt",
+        "sha256": "2e6569e3611e90e180d6bbb06ba70cf8dd1c81765830e65b41c80fe73d0676d2"
+      },
+      "only_changed": "time cap900to600 and supplied row bank; all other serialized tokens identical",
+      "plant": "EN1"
+    },
+    {
+      "new_input": {
+        "bytes": 14373,
+        "path": "generated/bb1373/inputs/PILOT_FI_a.txt",
+        "sha256": "adf16b7d963b256830a3a6dcd4daa531c7854e08dc5ac61ca00c63cc45ffadf2"
+      },
+      "old_input": {
+        "bytes": 14372,
+        "path": "generated/lb1370/inputs/FI_a_BEAM.txt",
+        "sha256": "8413ba7adccaa980718007faeea6dd6424cdf1f4bca92876fa95699b800dbee8"
+      },
+      "only_changed": "time cap900to600 and supplied row bank; all other serialized tokens identical",
+      "plant": "FI_a"
+    }
+  ],
+  "rows": [
+    {
+      "bank_matches1358_seal": true,
+      "certificate": true,
+      "diagnostic": {
+        "bytes": 7692,
+        "path": "generated/b2_1358/outputs/EN_a_answer_diagnostic.in",
+        "sha256": "205748c7010a908bb4159a2b098e0e739fe91c353ca85b8f3433c2b023c75017"
+      },
+      "historical_equivalent_coverage": 26,
+      "missing_nonfixed": [],
+      "nonfixed_exact_rows_present": 26,
+      "nonfixed_rows": 26,
+      "plant": "EN_a",
+      "saved_round_key_and_text_identical": true,
+      "true_rows_present": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "bank_matches1358_seal": true,
+      "certificate": true,
+      "diagnostic": {
+        "bytes": 7720,
+        "path": "generated/b2_1358/outputs/FI_a_answer_diagnostic.in",
+        "sha256": "7eddc03320eec7b868fab46f719799ef46a9d71e3bd080bd8ab13cb5657a5eb1"
+      },
+      "historical_equivalent_coverage": 25,
+      "missing_nonfixed": [
+        14
+      ],
+      "nonfixed_exact_rows_present": 25,
+      "nonfixed_rows": 26,
+      "plant": "FI_a",
+      "saved_round_key_and_text_identical": true,
+      "true_rows_present": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "bank_matches1358_seal": true,
+      "certificate": true,
+      "diagnostic": {
+        "bytes": 7667,
+        "path": "generated/b2_1358/outputs/EN1_answer_diagnostic.in",
+        "sha256": "6a285fd826b2d757b4772818ef3e477449f0782eec2a731f639ae7d143229a7a"
+      },
+      "historical_equivalent_coverage": 25,
+      "missing_nonfixed": [
+        23
+      ],
+      "nonfixed_exact_rows_present": 25,
+      "nonfixed_rows": 26,
+      "plant": "EN1",
+      "saved_round_key_and_text_identical": true,
+      "true_rows_present": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "bank_matches1358_seal": true,
+      "certificate": true,
+      "diagnostic": {
+        "bytes": 7709,
+        "path": "generated/b2_1358/outputs/FI0_answer_diagnostic.in",
+        "sha256": "6da29bbf98ad81871fec083e6d8fd0dc5bdae46386d6eaaa55a620c7d805da50"
+      },
+      "historical_equivalent_coverage": 26,
+      "missing_nonfixed": [],
+      "nonfixed_exact_rows_present": 26,
+      "nonfixed_rows": 26,
+      "plant": "FI0",
+      "saved_round_key_and_text_identical": true,
+      "true_rows_present": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "status": "PASS",
+  "utc": "2026-11-17T14:14:00.871665+00:00"
+}
