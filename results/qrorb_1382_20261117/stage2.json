@@ -1,0 +1,118 @@
+{
+  "absolute_pointer_scan_conclusion": "All five interior-address raw matches resolve to relative-call displacements targeting the compiler cookie checker at 0xdfccca; none is a loader function pointer.",
+  "buffer_absolute_xrefs": [
+    "0x8119ad",
+    "0x8119cb",
+    "0x8119e2",
+    "0xefde92",
+    "0xefdea1"
+  ],
+  "caller_dataflow": "Returned image in ESI is checked for dimensions >1; 0x6cb133 reads its pixel-buffer pointer and 0x6cb136 writes opaque white at zero-based pixel (1,1). No pixel value is read there. ESI is then overwritten by saved GUI context at 0x6cb164.",
+  "credits_asset": {
+    "bytes": 2739,
+    "marker_present": false,
+    "sha256": "3261386b8f18aa2e0aad5d95cb1257cde67a35be271d3f91d48e2585fb565833",
+    "thanks_present": false
+  },
+  "display_result": "No draw of this decoded buffer was found. The traced credits renderer draws data/credits.txt text and data/ui_gfx/credits/logos.png; neither is a demonstrated QR-buffer consumer. The marker is not a proven displayed texture name.",
+  "gating": "Sole direct caller at 0x6cb0ed is guarded by ending_game_completed_with_34_orbs; the loader accepts [__34_orb_end_credits] or Kiitoksia kaloista!.",
+  "image_struct_global": "0x1153568",
+  "limits": "Absence of a traced draw is reported as such, not proof that every runtime rendering path is absent. Whole-blob/key/signature absence in early builds does not exclude changed images or changed loaders.",
+  "loader_absolute_function_pointer_refs": [
+    {
+      "classified_raw_matches": [
+        {
+          "containing_instruction": "005eb36a e85b198100               call     0xdfccca",
+          "is_relative_call_displacement": true,
+          "raw_match": "0x5eb36b"
+        }
+      ],
+      "value": "0x81195b"
+    },
+    {
+      "classified_raw_matches": [
+        {
+          "containing_instruction": "005eb336 e88f198100               call     0xdfccca",
+          "is_relative_call_displacement": true,
+          "raw_match": "0x5eb337"
+        }
+      ],
+      "value": "0x81198f"
+    },
+    {
+      "classified_raw_matches": [
+        {
+          "containing_instruction": "005eb302 e8c3198100               call     0xdfccca",
+          "is_relative_call_displacement": true,
+          "raw_match": "0x5eb303"
+        }
+      ],
+      "value": "0x8119c3"
+    },
+    {
+      "classified_raw_matches": [
+        {
+          "containing_instruction": "005eb2ce e8f7198100               call     0xdfccca",
+          "is_relative_call_displacement": true,
+          "raw_match": "0x5eb2cf"
+        }
+      ],
+      "value": "0x8119f7"
+    },
+    {
+      "classified_raw_matches": [
+        {
+          "containing_instruction": "005eb298 e82d1a8100               call     0xdfccca",
+          "is_relative_call_displacement": true,
+          "raw_match": "0x5eb299"
+        }
+      ],
+      "value": "0x811a2d"
+    }
+  ],
+  "loader_branches": [
+    {
+      "instruction": "006cb0ed e85e681400               call     0x811950",
+      "source": "0x6cb0ed",
+      "target": "0x811950"
+    }
+  ],
+  "loader_entry": "0x811950",
+  "nearby_aligned_short_branches": [
+    "0081195f 7514                     jne      0x811975",
+    "0081196f 7504                     jne      0x811975",
+    "00811993 744c                     je       0x8119e1",
+    "008119a9 7436                     je       0x8119e1",
+    "008119f1 7731                     ja       0x811a24",
+    "008119f9 7229                     jb       0x811a24",
+    "00811a1b 72e3                     jb       0x811a00",
+    "00811a36 eb08                     jmp      0x811a40",
+    "00811a63 75db                     jne      0x811a40"
+  ],
+  "non_display_result": "Dimensions, allocator metadata and buffer pointer read; one pixel write; no pixel search, checksum, comparison of pixel values or random-seed use found on the traced path.",
+  "oct2020": [
+    {
+      "bytes": 11377664,
+      "loader_scalar_signature_offset": -1,
+      "marker_offset": -1,
+      "path": "/Users/vycdev/noita_game/oct2020/noita.exe",
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+      "thanks_offset": -1,
+      "whole_blob_offset": -1,
+      "xor_key_dword_offset": -1
+    },
+    {
+      "bytes": 14116864,
+      "loader_scalar_signature_offset": -1,
+      "marker_offset": -1,
+      "path": "/Users/vycdev/noita_game/oct2020/noita_dev.exe",
+      "sha256": "9fbbef4179516d4abfc57206dceb25759c00175c856f42a423a6d1b3a2f4a28f",
+      "thanks_offset": -1,
+      "whole_blob_offset": -1,
+      "xor_key_dword_offset": -1
+    }
+  ],
+  "pixel_buffer_global": "0x1153580",
+  "scope": "Static only; no executable or game asset was run or emulated. Raw rel32/absolute xrefs checked; no exhaustive proof against arbitrary computed-address/indirect reads.",
+  "xor_loop_entry": "0x811975"
+}

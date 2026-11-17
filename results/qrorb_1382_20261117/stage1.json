@@ -1,0 +1,172 @@
+{
+  "alignment_bits": [],
+  "best": {
+    "distance": 7,
+    "level": "L",
+    "mask": 3,
+    "mode": "byte",
+    "slash": true
+  },
+  "codewords_hex": "43d68747470733a2f2f6e6f69746167616d652e636f6d2f666f725f7468655f7365656b6572735f6f665f7472756573745f6f665f6b6e6f776c656467652f0ec11ec11ec11ec11ec11ec11ec11ec11ec4f23b481428a6f08891196108a7f387a2054bcef",
+  "conclusion": "Nonstandard modules",
+  "data_codewords_hex": "43d68747470733a2f2f6e6f69746167616d652e636f6d2f666f725f7468655f7365656b6572735f6f665f7472756573745f6f665f6b6e6f776c656467652f0ec11ec11ec11ec11ec11ec11ec11ec11ec",
+  "differing_modules": [
+    {
+      "col": 0,
+      "observed": 0,
+      "row": 21,
+      "standard": 1,
+      "vote_margins": {
+        "B": 120,
+        "G": 128,
+        "R": 124,
+        "combined": 144
+      }
+    },
+    {
+      "col": 0,
+      "observed": 1,
+      "row": 22,
+      "standard": 0,
+      "vote_margins": {
+        "B": 134,
+        "G": 122,
+        "R": 124,
+        "combined": 142
+      }
+    },
+    {
+      "col": 1,
+      "observed": 1,
+      "row": 22,
+      "standard": 0,
+      "vote_margins": {
+        "B": 120,
+        "G": 126,
+        "R": 134,
+        "combined": 144
+      }
+    },
+    {
+      "col": 0,
+      "observed": 1,
+      "row": 23,
+      "standard": 0,
+      "vote_margins": {
+        "B": 130,
+        "G": 132,
+        "R": 128,
+        "combined": 142
+      }
+    },
+    {
+      "col": 1,
+      "observed": 0,
+      "row": 23,
+      "standard": 1,
+      "vote_margins": {
+        "B": 124,
+        "G": 116,
+        "R": 124,
+        "combined": 140
+      }
+    },
+    {
+      "col": 0,
+      "observed": 0,
+      "row": 24,
+      "standard": 1,
+      "vote_margins": {
+        "B": 136,
+        "G": 126,
+        "R": 120,
+        "combined": 144
+      }
+    },
+    {
+      "col": 1,
+      "observed": 1,
+      "row": 24,
+      "standard": 0,
+      "vote_margins": {
+        "B": 134,
+        "G": 128,
+        "R": 130,
+        "combined": 144
+      }
+    }
+  ],
+  "extra_payload": null,
+  "feasible": 224,
+  "format_bch_distance": 0,
+  "format_copies_hex": [
+    "0x789d",
+    "0x789d"
+  ],
+  "format_level": "L",
+  "format_mask": 3,
+  "global_minimum_proof": {
+    "conclusion": "Other format is >=14 away; another L/3 codeword stream is >=21+7=28 away. This proves 7 is the global minimum even for unenumerated gratuitous segment splits.",
+    "different_format_at_least_modules": 14,
+    "same_format_different_RS_stream_at_least_codeword_bits": 21,
+    "same_format_remainder_difference_bits": 7
+  },
+  "hamming_distance": 7,
+  "independent_encoder_agreement_cases": 32,
+  "mode_scope": "Byte mode plus every subset of maximal alphanumeric-eligible runs; automatic segmentation is byte; no numeric characters. Noncanonical gratuitous splits within byte runs not enumerated.",
+  "padding_hex": "ec11ec11ec11ec11ec11ec11ec11ec11ec",
+  "padding_standard": true,
+  "payload": "https://noitagame.com/for_the_seekers_of_truest_of_knowledge/",
+  "remainder_bits": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "remainder_standard": false,
+  "rs_blocks": [
+    {
+      "data": 80,
+      "total": 100
+    }
+  ],
+  "rs_syndromes": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "standard_encoders": [
+    "qrcode 8.2",
+    "qrcodegen 1.8.0"
+  ],
+  "terminator_bits": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "trials": 768,
+  "url_length": 61
+}

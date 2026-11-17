@@ -1,0 +1,620 @@
+{
+  "exact_original_generator_identified": false,
+  "normal_candidates": 7140,
+  "normal_probes": [
+    {
+      "bank_sign_agreement": 0.5257452574525745,
+      "compared_bank_positions": 3690,
+      "family": "numpy_PCG64",
+      "normal_transform": "Marsaglia_polar",
+      "origin": 4,
+      "seed": 43
+    },
+    {
+      "bank_sign_agreement": 0.5260162601626016,
+      "compared_bank_positions": 3690,
+      "family": "MT19937",
+      "normal_transform": "sum_12_uniforms",
+      "origin": 3,
+      "seed": 8
+    },
+    {
+      "bank_sign_agreement": 0.5249322493224933,
+      "compared_bank_positions": 3690,
+      "family": "MSVC",
+      "normal_transform": "Box_Muller",
+      "origin": 0,
+      "seed": 20
+    },
+    {
+      "bank_sign_agreement": 0.526829268292683,
+      "compared_bank_positions": 3690,
+      "family": "ANSI",
+      "normal_transform": "Marsaglia_polar",
+      "origin": 1,
+      "seed": 47
+    },
+    {
+      "bank_sign_agreement": 0.5241192411924119,
+      "compared_bank_positions": 3690,
+      "family": "NR_LCG",
+      "normal_transform": "sum_12_uniforms",
+      "origin": 4,
+      "seed": 38
+    },
+    {
+      "bank_sign_agreement": 0.5276422764227642,
+      "compared_bank_positions": 3690,
+      "family": "MINSTD",
+      "normal_transform": "Box_Muller",
+      "origin": 2,
+      "seed": 23
+    },
+    {
+      "bank_sign_agreement": 0.526829268292683,
+      "compared_bank_positions": 3690,
+      "family": "xorshift32",
+      "normal_transform": "Marsaglia_polar",
+      "origin": 4,
+      "seed": 51
+    }
+  ],
+  "normal_scope": "Finite seed menu; bank origin 0..4. No candidate passed 70% bank-sign agreement; exact whole-row comparisons are recorded separately in stage3_exact_rows.json. MINSTD and xorshift32 normalize zero seed to one; LCGs retain seed zero. This is not an exclusion of arbitrary seeds or composed generators.",
+  "offset_law_probes": [
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 469
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1405
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 469
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1405
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 469
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1405
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "xorshift32_13_17_5",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "xorshift32_13_17_5",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 16,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "xorshift32_13_17_5",
+      "observations": 12,
+      "order": "channel_major",
+      "output_shift": 20,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 469
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1405
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "MSVC",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 469
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1405
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "ANSI",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 469
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 469
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1405
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "NR_LCG",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unknown",
+      "stride": 1405
+    },
+    {
+      "family": "xorshift32_13_17_5",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 0,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "xorshift32_13_17_5",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 16,
+      "status": "unsat",
+      "stride": 1
+    },
+    {
+      "family": "xorshift32_13_17_5",
+      "observations": 12,
+      "order": "RGB_per_row",
+      "output_shift": 20,
+      "status": "unsat",
+      "stride": 1
+    }
+  ],
+  "offset_probe_counts": {
+    "unknown": 36,
+    "unsat": 24
+  },
+  "seed_zero_correction": "Initial helper normalized zero for all families; corrected for the three LCG families and reran the normal and exact-row menus. Unchanged capped offset-law receipts preserved.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    83,
+    101,
+    1382,
+    20261117
+  ]
+}

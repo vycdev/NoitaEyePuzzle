@@ -1,0 +1,48 @@
+{
+  "commands": [
+    "PIP_CACHE_DIR=\"$PWD/generated/qr1382/cache/pip\" /Users/vycdev/eyeloop/venv/bin/python -m pip install segno==1.6.6 qrcode==8.2 qrcodegen==1.8.0 zxing-cpp==3.1.1",
+    "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/qr1382_run.py --replay"
+  ],
+  "dependencies": {
+    "Pillow": "13.0.0",
+    "capstone": "5.0.9",
+    "numpy": "2.5.4",
+    "pefile": "2024.8.26",
+    "qrcode": "8.2",
+    "qrcodegen": "1.8.0",
+    "segno": "1.6.6",
+    "z3-solver": "5.3.2.0",
+    "zxing-cpp": "3.1.1"
+  },
+  "exploratory_scripts_reviewed": "/Users/vycdev/eyeloop/logs/qr_34orb_20261117/*.py [read only; no old script executed]",
+  "ledger_context_read": [
+    "AGENTS.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/game_assets.py [WAK reader reviewed; not imported]"
+  ],
+  "network": "Packages only for reproduction; game files and saved page already local. No Noita/YouTube fetch required.",
+  "numerical_threads": 1,
+  "owned_paths": [
+    "scripts/qr1382_*",
+    "results/qrorb_1382_20261117/",
+    "generated/qr1382/",
+    "notes/QRORB_20261117.md",
+    "notes/pending/step1382_IDEAS_ROWS.md"
+  ],
+  "public_implementation_sources_reviewed_without_identification": [
+    "https://raw.githubusercontent.com/python-pillow/Pillow/main/src/libImaging/Effects.c",
+    "https://raw.githubusercontent.com/GNOME/gegl/master/operations/common/noise-rgb.c",
+    "https://raw.githubusercontent.com/GNOME/gegl/master/gegl/gegl-random.c"
+  ],
+  "source_inputs": [
+    "/Users/vycdev/noita_game/current/noita.exe",
+    "/Users/vycdev/noita_game/README.md",
+    "/Users/vycdev/noita_game/oct2020/noita.exe",
+    "/Users/vycdev/noita_game/oct2020/noita_dev.exe",
+    "/Users/vycdev/noita_game/current/data/data.wak [index and data/credits.txt only]",
+    "/Users/vycdev/eyeloop/logs/qr_34orb_20261117/seekers_page_20261117.html"
+  ],
+  "stage_order_note": "The bounded static trace was checkpointed while noise work began; the page stage took under one second and all stages stayed under their local caps.",
+  "workers": 1
+}
