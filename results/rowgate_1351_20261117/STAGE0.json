@@ -1,0 +1,78 @@
+{
+  "EN0_replay": {
+    "correct": 1027,
+    "exact_reencryption": true,
+    "independent_physical": true,
+    "messages": 9,
+    "output": {
+      "bytes": 20417,
+      "path": "generated/rp1348/outputs/recombine_en0_r38.json",
+      "sha256": "0f9c88274a619abca843713bb5e399e6b6676cf920ab665804221355abd20ade"
+    }
+  },
+  "dependencies": [
+    {
+      "bytes": 2821,
+      "path": "scripts/tt1298_audit.py",
+      "sha256": "ddfc46287b6da5268d63ff2e5d120a296e102f3459569dde2b166d18ad4a60fa"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1298_child.py",
+      "sha256": "85dcb32be1b095cc159f8f90571c33618a3358ffe201cc9f64c5672431c399c3"
+    },
+    {
+      "bytes": 2978,
+      "path": "scripts/tt1298_common.py",
+      "sha256": "ff3cc67ebfdc2f0f6277420429eec527ff57e08b0d6b28251ec605a287b7651c"
+    },
+    {
+      "bytes": 12532,
+      "path": "scripts/tt1298_run.py",
+      "sha256": "e08cc36ae60372c39cd3c71e4167ec291225a91e56603fa230588af057216775"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 5142,
+      "path": "scripts/tt1298_setup.py",
+      "sha256": "085e789341e2a8bdfb70b6bec5228f33b332e362239a7a01a1968297516b0503"
+    }
+  ],
+  "freeze": {
+    "bytes": 4913,
+    "path": "results/rowpool_1348_20261117/FREEZE.json",
+    "sha256": "4c9ac15e130601c4c02ceeebf14fd749d43b9c821c56f80aa13f01a224259e90"
+  },
+  "fresh_roundtrips": "PENDING_GENERATION",
+  "frozen_binaries": [
+    {
+      "expected": {
+        "bytes": 96504,
+        "path": "generated/rp1348/search",
+        "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+      },
+      "local": {
+        "bytes": 96504,
+        "path": "generated/rw1351/search",
+        "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+      }
+    },
+    {
+      "expected": {
+        "bytes": 134744,
+        "path": "generated/rp1348/recombine",
+        "sha256": "0154d1dc773f4f0b5820801a8f112465ed2df35f10acf581445c3e2e294afd1c"
+      },
+      "local": {
+        "bytes": 134744,
+        "path": "generated/rw1351/recombine",
+        "sha256": "0154d1dc773f4f0b5820801a8f112465ed2df35f10acf581445c3e2e294afd1c"
+      }
+    }
+  ],
+  "status": "PASS"
+}
