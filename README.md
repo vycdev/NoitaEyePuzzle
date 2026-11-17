@@ -1,11 +1,14 @@
 # Noita Eye Messages
 
+**W4 indexed refill: no full-blank recovery at 75% or 50% known.** [WIDEREFILL](notes/WIDEREFILL_20261117.md) passes all correctness checks, but all six plant/null calls certify zero texts at 600 seconds each. Both nulls are clean. Supplying thirteen true move rows returns English 1,027/1,027 and Finnish 1,026/1,027; these diagnostics earn no fresh-gate or Eye credit.
+
 **Indexed 83-card refill: 0/4 accepted full-blank plant calls at 75% known.** [INDEX83](notes/INDEX83_20261117.md) preserves the exact catalogue and passes its correctness checks, with a 62.54× node-rate gain in the paired 60-second benchmark. Both arms certified zero texts on English, Finnish and the null; neither null call accepted a text. The true-row ladder and source-provenance limitation are recorded in the report. No Eye input or owner-gate credit.
 
 [Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/index83_1375_20261117/)
 
 |Date / step|Solver / version|Known|Result|Budget per restart|
 |---|---|---|---|---|
+|2026-11-17 /1377|indexed exact best-first; W4, names unknown, 29 cards|75%, 766/1027; 50%, 511/1027|zero full-blank certificates; 0/4 plant calls accepted; both nulls clean|600s; ladder 300s ceiling|
 |2026-11-17 /1375|indexed exact DFS/best-first; names unknown, 83 cards|75%, 766/1027|zero certificates; 0/4 accepted; null clean|600s; ladder 300s|
 |2026-11-17 /1371|exact refill + unchanged1298; names unknown,83cards|75%,766/1027|0/4accepted;EN[31, 26],FI[20, 25]/261;nullclean|600s refill;1440s annealer|
 |2026-11-17 /1366|unchanged 1298 plus frozen 1360 rule; names unknown, 83 cards|75%, 766/1027|EN 0/2, FI 0/2; null 0/2 accepted|1,440s|
@@ -27,4 +30,4 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - [step1373](notes/BANKBEST_20261117.md): Neither EN1 nor FI_a produced a certified text at 3/8, and the larger-frontier EN1 diagnostic also abstained. The failed pilot gate stopped main, 25%, null and fresh runs; the pinned FI_a and EN1 banks each lack a used true row, so no clean-null or recovery-gate credit is claimed.
 
-NEXT: Test emission-directed branching in the indexed solver, preserving exhaustive toy text sets, on the same open 83-card development plants and null.
+NEXT: Test emission-directed branching before prefix MRV in the indexed W4 solver on these same open plants and null, preserving exhaustive toy text sets.

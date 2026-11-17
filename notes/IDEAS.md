@@ -1,3 +1,29 @@
+<!-- BEGIN_DAILY_WIDEREFILL_1377 -->
+## Daily summary — November 17, 2026, step1377
+
+We tested an indexed exact card-filling search on synthetic English and Finnish messages whose moves may touch four cards.
+The small exhaustive comparisons and the controls with true moves or keys supplied passed every required correctness check.
+The blank searches found no complete text with either three quarters or half of each message supplied.
+Neither shuffled control returned a text, so both stayed clean.
+Readable passages appeared with thirteen true moves supplied, and the next useful test is to choose moves by the next unexplained symbol.
+<!-- END_DAILY_WIDEREFILL_1377 -->
+
+<!-- BEGIN_WIDEREFILL_1377 -->
+## Step1377 — WIDEREFILL
+
+|Date / Tier1 / ID|Hypothesis and expected observation / test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1377-CORRECT|Indexed propagation preserves every legal W4 puzzle text.|PASS:407/221474catalogues; exhaustive W4sets5=5=5,L1249sets2=2; oracle1027/1027,wrong prefixUNSAT;18known-key messages/2054characters. [Report](WIDEREFILL_20261117.md).|
+|2026-11-17 /1377-BLANK|Frozen1370 best-first returns a98% text from blank W4 rows/names at75% then50%.|UNCLEAR within caps:certified counts[0, 0, 0, 0, 0, 0];bestNone;98%returns0/4;nullclean=True;no fresh or Eye credit.|
+|2026-11-17 /1377-LADDER|Thirteen true rows identify the remaining solver distance.|Certificates[1, 2706];best[1027, 1027];largerfrontier=not triggered;300s/ladder call.|
+
+|Date|Step|Solver|Version|Known fraction|Dev result|Budget per call|
+|---|---|---|---|---|---|---|
+|2026-11-17|1377|indexed exact refill, frozen1370 best-first|W4, names unknown, 29 cards|75%=766/1027;50%=511/1027|certificates[0, 0, 0, 0, 0, 0];98%returns0/4;nullclean=True|75%600s;50%600s;ladder300s;conditional large900s|
+
+NEXT: Test emission-directed branching before prefix MRV in the indexed W4 solver on these same open plants and null, preserving exhaustive toy text sets.
+<!-- END_WIDEREFILL_1377 -->
+
 <!-- BEGIN_DAILY_INDEX83_1375 -->
 ## Daily summary — November 17, 2026, step 1375
 
