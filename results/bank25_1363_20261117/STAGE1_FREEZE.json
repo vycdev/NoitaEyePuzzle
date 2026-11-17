@@ -1,0 +1,124 @@
+{
+  "answer_use": "Diagnostics/grading only; no answer data in search, bank generation or selection",
+  "ceiling_awake_seconds": 6168.208181,
+  "frozen_utc": "2026-11-17T08:32:49.209002+00:00",
+  "go": "Two-step frozen bank covers >=24/26 and exceeds hypergeometric same-size expected equivalent coverage by >=4 rows on at least one pilot",
+  "jobs": [
+    {
+      "args": [
+        "pool_child",
+        "EN_a",
+        "0"
+      ],
+      "cap": 1200,
+      "tag": "EN_a_pool0"
+    },
+    {
+      "args": [
+        "pool_child",
+        "FI0",
+        "0"
+      ],
+      "cap": 1200,
+      "tag": "FI0_pool0"
+    },
+    {
+      "args": [
+        "pool_child",
+        "EN_a",
+        "1"
+      ],
+      "cap": 1200,
+      "tag": "EN_a_pool1"
+    },
+    {
+      "args": [
+        "pool_child",
+        "FI0",
+        "1"
+      ],
+      "cap": 1200,
+      "tag": "FI0_pool1"
+    },
+    {
+      "args": [
+        "pool_child",
+        "EN_a",
+        "2"
+      ],
+      "cap": 1200,
+      "tag": "EN_a_pool2"
+    },
+    {
+      "args": [
+        "pool_child",
+        "FI0",
+        "2"
+      ],
+      "cap": 1200,
+      "tag": "FI0_pool2"
+    },
+    {
+      "args": [
+        "pool_child",
+        "EN_a",
+        "3"
+      ],
+      "cap": 600,
+      "tag": "EN_a_pool3"
+    },
+    {
+      "args": [
+        "pool_child",
+        "FI0",
+        "3"
+      ],
+      "cap": 600,
+      "tag": "FI0_pool3"
+    },
+    {
+      "args": [
+        "pool_child",
+        "EN_a",
+        "4"
+      ],
+      "cap": 600,
+      "tag": "EN_a_pool4"
+    },
+    {
+      "args": [
+        "pool_child",
+        "FI0",
+        "4"
+      ],
+      "cap": 600,
+      "tag": "FI0_pool4"
+    },
+    {
+      "args": [
+        "pool_child",
+        "EN_a",
+        "5"
+      ],
+      "cap": 600,
+      "tag": "EN_a_pool5"
+    },
+    {
+      "args": [
+        "pool_child",
+        "FI0",
+        "5"
+      ],
+      "cap": 600,
+      "tag": "FI0_pool5"
+    }
+  ],
+  "one": "1348 pooled rows plus every legal one-transposition conjugate",
+  "pool_seconds_per_plant": 5400,
+  "seeds": "Reuse the same six per-plant seeds as each 3/8 counterpart, in restart order",
+  "stage1_start_awake": 168.208181,
+  "threads": 1,
+  "three": "Three conjugation steps; count and grade only, never recombine",
+  "two": "1358 two legal conjugation steps plus frozen small-bank fallback",
+  "workers": 2
+}
