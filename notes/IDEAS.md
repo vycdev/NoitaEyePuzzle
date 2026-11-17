@@ -1,3 +1,61 @@
+<!-- BEGIN_DAILY_MULTICERT_1383 -->
+## Daily summary — November 17, 2026, step1383
+
+We tested choosing complete card moves and selecting a text from several checked alternatives on synthetic English and Finnish puzzles.
+The exhaustive small puzzle, known-key controls, and unchanged-search replay all passed.
+The frozen selection rule was chosen from 27 saved development and shuffled-control sets before the official full searches.
+The new searches returned at least 98 percent of 2 of 4 practice texts, and the shuffled control stayed clean.
+No fresh handoff qualified, the finished lane reports were filed, and the next task will share the search budget across early moves with equal scores.
+<!-- END_DAILY_MULTICERT_1383 -->
+
+<!-- BEGIN_MULTICERT_1383 -->
+## Step1383 — MULTICERT
+
+|Date / Tier1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1383-CORRECT|Complete legal-row branching preserves the exact toy texts and flag-off1378 order.|PASS: toy1=1=1;102966 candidate keys; en1 true rows/blank names exact and wrong legal row UNSAT;36 known-key messages;284812-node historical hash replay. [Report](MULTICERT_20261117.md).|
+|2026-11-17 /1383-RULE|Agreement or consensus selects accurate certificates without false accepts on saved development sets.|Frozen R2; 27 sets; rule returned/false counts {'R0': (13, 0), 'R1': (15, 0), 'R2': (16, 0), 'R3': (16, 0)}; W4 different-law calibration included.|
+|2026-11-17 /1383-BLANK|Complete row children plus frozen certificate selection return98% en0/en1/fi0 and clean null.|UNCLEAR within caps: certificates[0, 0, 2, 0, 6]; best[None, None, 1027, None, 1027];98% returns2/4;nullclean=True;handoff=False; no fresh/Eye or owner-gate credit.|
+
+|Date|Step|Solver|Version|Known fraction|Dev result|Budget per call|
+|---|---|---|---|---|---|---|
+|2026-11-17|1383|complete legal-row best-first; frozen R2|L1249, names unknown, 29 cards|7/16;449/1027|2/4 at98%;nullclean=True|900s per plant|
+
+NEXT: Test fair scheduling across equal-S first-row alternatives on en1, preserving frozen S, R2 and the matched null.
+<!-- END_MULTICERT_1383 -->
+
+# Step 1382 — QRORB handoff
+
+The 34-orb QR contains its expected URL and seven nonstandard remainder bits, while its only traced caller whitens one pixel without a proven draw of the buffer. Its noise shares a short bank with excess repeated row starts, and the saved comment preserves chorus word lengths without repeating its encoded lines; neither supplies a verified link to the Eye Messages.
+
+|Date / Tier 1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1382-CORRECT|Static loader extraction and independent QR decoding recover the same image and URL.|PASS: pinned executable SHA; XOR derived from loader; second extraction equal; three channel grids agree; minimum combined vote margin134/144; known-string encoder/decoder roundtrip. Report: notes/QRORB_20261117.md.|
+|2026-11-17 /1382-MODULES|A nonstandard module/padding region carries an extra message.|NOTHING beyond the URL: closest standard v4/L/mask3 distance7/1089, exclusively remainder1111111; standard URL/padding and20 zero RS syndromes.768 encoding settings;32 independent byte-reference agreements; global minimum bound covers arbitrary segment splits.|
+|2026-11-17 /1382-USE|The decoded image is drawn or its pixels feed another puzzle computation.|UNCLEAR display destination: sole traced caller in34-orb credits setup writes pixel(1,1) white, then discards local image reference; no QR draw, pixel search/checksum/seed found. Exact blob/key/marker absent in bothOctober2020 executables; computed aliases remain a static-trace limit.|
+|2026-11-17 /1382-NOISE|Recycled rows expose a generator or an encoded residual message.|UNCLEAR generator, no text:1404/1404 rows,160337 alignments,one consistent chain; fitted bank+0..9 inward noise exactly reconstructs657072 RGB values.1017 starts versus1153–1223 in199 uniform controls; max-test p=.005.Conditional199-control seven-bit entropy p=.030,two-variant bounds .010/.060.14280 bank/scale candidates give0exact rows;24 offset lawsUNSAT/36UNKNOWN.320 QR views+same20controls give0hits; no new cipher SIGNAL.|
+|2026-11-17 /1382-COMMENT|A consistent substitution preserves repeated chorus lines.|NOTHING for that rule: saved-page only;60unique lines,368tokens/367unique,60symbols withoutw/W;sixchoruses,0/90 identical corresponding pairs. Exact known literals and a mechanical61-byte position run recorded for later review; no lyrics committed, no Eye trial.|
+
+No recovery-gate credit or change; no game execution/emulation, new Noita/YouTube fetch, private fixture access or other-lane changes. Compact receipts: results/qrorb_1382_20261117/; scripts: scripts/qr1382_*; ignored bulk: generated/qr1382/.
+
+NEXT: Identify the offline noise generator from the recovered row-start collisions and bounded fine-noise law using synthetic-only exact replay.
+
+[Full QRORB report](QRORB_20261117.md).
+
+# Pending Tier1 rows — step1381, 2026-11-17
+
+Root probing deleted additional rows while preserving all planted values; exact learned nogoods were sound but did not recover both main3/8 banks. Q25 bank and original row-seed inputs were unavailable within the explicit read allowlist; no fresh plants or Eye data were opened.
+
+|Date|Step|Solver|Puzzle|Known fraction|Dev result|Budget per call|Verdict|
+|---|---:|---|---|---|---|---|---|
+|2026-11-17|1381|NOGOODBANK root probe + exact learned nogoods|names unknown, 29 cards, L1249|385/1027 (3/8)|MAIN_EN_a: 0 certified; return abstain; 266 failures/301 NG prunes|≤1200 worker-s probing;1200s decode|NOTHING|
+|2026-11-17|1381|NOGOODBANK root probe + exact learned nogoods|names unknown, 29 cards, L1249|385/1027 (3/8)|MAIN_FI0: 2 certified; return 1027; 0 failures/0 NG prunes|≤1200 worker-s probing;1200s decode|UNCLEAR|
+|2026-11-17|1381|NOGOODBANK root probe + exact learned nogoods|names unknown, 29 cards, L1249|385/1027 (3/8)|MAIN_NULL: 0 certified; return abstain; 250 failures/265 NG prunes|≤1200 worker-s probing;1200s decode|NOTHING|
+|2026-11-17|1381|NOGOODBANK root probe + exact learned nogoods|names unknown, 29 cards, L1249|385/1027 (3/8)|FI_a38_REPAIRED: 5 certified; return 1027; 0 failures/0 NG prunes|≤1200 worker-s probing;1200s decode|UNCLEAR|
+|2026-11-17|1381|NOGOODBANK|names unknown, 29 cards, L1249|253/1027 (25%)|Q25_EN_a not run: exact bank outside explicit input allowlist|not launched|UNCLEAR|
+
+[Full NOGOODBANK report](NOGOODBANK_20261117.md).
+
 <!-- BEGIN_DAILY_EMITBRANCH_1379 -->
 ## Daily summary — November 17, 2026, step 1379
 

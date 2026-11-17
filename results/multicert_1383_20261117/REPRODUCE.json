@@ -1,0 +1,77 @@
+{
+  "commands": [
+    "python -B scripts/mc1383_run.py init",
+    "python -B scripts/mc1383_run.py stage0",
+    "python -B scripts/mc1383_run.py stage1",
+    "python -B scripts/mc1383_run.py stage2",
+    "python -B scripts/mc1383_run.py stage3",
+    "python -B scripts/mc1383_run.py certification_audit",
+    "python -B scripts/mc1383_run.py scoring_audit",
+    "python -B scripts/mc1383_finish.py"
+  ],
+  "generated_only": "generated/mc1383",
+  "interpreter": "/Users/vycdev/eyeloop/venv/bin/python",
+  "no_new_sources": true,
+  "official_native_argv": [
+    {
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/refill",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/inputs/FINAL_en1.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/replays/manual/FINAL_en1.json",
+        "--rowbranch",
+        "complete"
+      ],
+      "outer_cap": 915,
+      "tag": "FINAL_en1"
+    },
+    {
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/refill",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/inputs/FINAL_en0.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/replays/manual/FINAL_en0.json",
+        "--rowbranch",
+        "complete"
+      ],
+      "outer_cap": 915,
+      "tag": "FINAL_en0"
+    },
+    {
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/refill",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/inputs/FINAL_fi0.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/replays/manual/FINAL_fi0.json",
+        "--rowbranch",
+        "complete"
+      ],
+      "outer_cap": 915,
+      "tag": "FINAL_fi0"
+    },
+    {
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/refill",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/inputs/FINAL_null_en0.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/replays/manual/FINAL_null_en0.json",
+        "--rowbranch",
+        "complete"
+      ],
+      "outer_cap": 915,
+      "tag": "FINAL_null_en0"
+    },
+    {
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/refill",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/inputs/FINAL_fi1.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/mc1383/replays/manual/FINAL_fi1.json",
+        "--rowbranch",
+        "complete"
+      ],
+      "outer_cap": 915,
+      "tag": "FINAL_fi1"
+    }
+  ],
+  "parallel_null": "During the recorded run, FINAL_null_en0 ran alongside FINAL_en0; stage2() reuses its completed seal. All official native argv, inputs, caps and hashes are in CHILDREN.jsonl and SEAL_FINAL_*.json. Sequential replay can budget-drop optional fi1; replay it separately with the saved input to cover all five calls.",
+  "replay_environment": {
+    "MC1383_REPLAY_ROOT": "$PWD/generated/mc1383/replays/run1"
+  },
+  "requirements": "macOS clang++; Python3.12 numpy; named saved EL1378/BFB1374/EM1379/PR1380 sets and LB1370 S tables"
+}
