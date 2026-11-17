@@ -20,7 +20,9 @@ def finish():
     en=[r['unknown_correct'] for r in plants if r['plant']=='en75'];fi=[r['unknown_correct'] for r in plants if r['plant']=='fi75']
     names=[r['naming_consistency_depth'] for r in plants]
     fullblank=' / '.join(str(r['distinct_texts']) for r in s1['rows'])
-    start=read(R/'START.json');free=start['free_bytes']/1024**3
+    start=read(R/'START.json')
+    disk=read(R/'START_DISK_RECEIPT.json') if (R/'START_DISK_RECEIPT.json').exists() else start
+    free=disk['free_bytes']/1024**3
     st1='\n'.join(f'|{r["plant"]}|{r["distinct_texts"]}|No|N/A|{r["deepest_emissions"]}|{r["deepest_fixed_rows"]} / {r["deepest_fixed_names"]}|' for r in s1['rows'])
     st2='\n'.join(f'|{r["tag"].replace("anneal_","")}|{str(r.get("unknown_correct","—"))}|{r["prefix_depth"]}|{r["naming_consistency_depth"]}|{r["suffix_mean"]:.6f}|{r["accepted"]}|' for r in rows)
     accepted=sum(r['accepted'] for r in plants)
@@ -52,17 +54,38 @@ Because neither plant partial exceeded90 emissions, the specified three extra120
 
 Stage2 takes{s2['seconds']:.1f}s; **{accepted}/4 accepted plants,0/1 accepted null; NO GO**. Stage3 is SKIPPED_RULE: no50% rung, fresh gate/handoff or long job. No family exclusion or owner-gate credit.
 
-Start **{start['start_utc']}**; initial free disk{free:.2f}GiB; four-hour measured-awake cap,6GiB launch floor, at most two one-thread numerical workers. All solver/completion/certifier children are timed and reaped. Bulk/cache/temp files stay ignored under `generated/p83_1371`; hashes, clocks, plans, checkpoints and replay receipts are in `results/prefix83_1371_20261117`. Historical input/source pins are preserved; no prohibited external or system action occurs.
+Start **{start['start_utc']}**; initial free disk {free:.2f} GiB; four-hour measured-awake cap, 6 GiB launch floor, at most two one-thread numerical workers. Solver, completion and final independent certification children are timed and reaped. Bulk/cache/temp files stay ignored under `generated/p83_1371`; hashes, clocks, plans, checkpoints and replay receipts are in `results/prefix83_1371_20261117`. Historical input/source pins are preserved; no prohibited external or system action occurs.
 
 NEXT: {NEXT}
 '''
+    for old,new in (
+        ('total1,027','total 1,027'),('/261','/ 261'),('unchanged1360','unchanged 1360'),
+        ('suffix4-gram mean','suffix 4-gram mean '),('its29-card7/16','its 29-card 7/16'),
+        ('validate83-card75%','validate 83-card 75%'),('copied1367','copied 1367'),
+        ('uses128-bit','uses 128-bit'),(';83-card','; 83-card'),('use3j','use 3j'),
+        ('exhaustive7-card','exhaustive 7-card'),('at29 and83','at 29 and 83'),
+        ('tolerance1e','tolerance 1e'),('Stage1','Stage 1'),('Stage2','Stage 2'),('Stage3','Stage 3'),
+        ('Stage 1,600s','Stage 1, 600s'),('Stage 2,1,440','Stage 2, 1,440'),
+        ('Calls measure600','Calls measure 600'),('; stage1201','; stage 1201'),
+        ('passing1360','passing 1360'),('Row0','Row 0'),('Original1366','Original 1366'),
+        ('EN20/18,FI56/48','EN 20/18, FI 56/48'),('sums67/64/73/82','sums 67/64/73/82'),
+        ('contradictions87/87/90/90','contradictions 87/87/90/90'),('exceeded90','exceeded 90'),
+        ('extra120s','extra 120s'),('certify0','certify 0'),('EN18/FI24','EN 18 / FI 24'),
+        ("Stage 1's88/42","Stage 1's 88/42"),('explain18/24','explain 18/24'),
+        ('EN87,FI86/90','EN 87, FI 86/90'),('Stage 1:91','Stage 1: 91'),
+        ('contradiction87','contradiction 87'),('Stage 2 takes','Stage 2 takes '),
+        ('plants,0/1','plants, 0/1'),('no50%','no 50%')):
+        note=note.replace(old,new)
     (ROOT/'notes/PREFIX83_20261117.md').write_text(note)
     ledger=ROOT/'notes/IDEAS.md';text=ledger.read_text()
     folded=[]
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
         raw=p.read_text();mark='<!-- FOLDED_'+p.stem+' -->'
-        if mark not in text:text+='\n\n'+mark+'\n'+raw.rstrip()+'\n'
+        moved=re.sub(r'\]\(\.\./([^/()]+\.md)\)',r'](\1)',raw)
+        if mark not in text:text+='\n\n'+mark+'\n'+moved.rstrip()+'\n'
+        else:text=text.replace(mark+'\n'+raw.rstrip(),mark+'\n'+moved.rstrip())
         refs=list(dict.fromkeys(re.findall(r'notes/[A-Za-z0-9_./-]+\.md',raw)))
+        refs+=['notes/'+x for x in re.findall(r'\]\(\.\./([^/()]+\.md)\)',raw)]
         refs=[x for x in refs if x!='notes/IDEAS.md' and (ROOT/x).is_file()]
         prose=next((line.strip() for line in raw.splitlines() if line.strip() and not line.startswith(('#','|','<!--','NEXT:'))),'Finished research rows folded into the shared ledger.')
         folded.append(dict(source=pin(p),note=refs[0] if refs else None,summary=prose[:450]))
@@ -117,11 +140,15 @@ NEXT: {NEXT}
     text=text.replace(sep,sep+f'\n|2026-11-17 /1371|exact refill + unchanged1298; names unknown,83cards|75%,766/1027|0/4accepted;EN{en},FI{fi}/261;nullclean|600s refill;1440s annealer|',1)
     for x in folded:
         label=Path(x['source']['path']).stem.replace('_IDEAS_ROWS','')
+        if x['note']:text=text.replace(f'[{label}](notes/IDEAS.md)',f'[{label}]({x["note"]})')
         if f'[{label}]' not in text:
             line=f'- [{label}]({x["note"] or "notes/IDEAS.md"}): {x["summary"]}\n'
             text=text.replace('\nNEXT:', '\n'+line+'\nNEXT:',1)
     text=re.sub(r'^NEXT:.*$', 'NEXT: '+NEXT,text,flags=re.M);rp.write_text(text)
-    write(R/'FOLDED_PENDING.json',dict(count=len(folded),rows=folded))
+    oldfolds=read(R/'FOLDED_PENDING.json')['rows'] if (R/'FOLDED_PENDING.json').exists() else []
+    combined={x['source']['path']:x for x in oldfolds}
+    combined.update({x['source']['path']:x for x in folded})
+    write(R/'FOLDED_PENDING.json',dict(count=len(combined),rows=list(combined.values())))
     # Deletion follows durable ledger/map/README writes and is staged with them.
     for x in folded:(ROOT/x['source']['path']).unlink()
     write(R/'FINAL_DECISION.json',dict(status='NO_GO',accepted_plants=accepted,plant_calls=4,accepted_nulls=0,null_calls=1,unknown_correct=dict(en=en,fi=fi),fullblank_distinct=[r['distinct_texts'] for r in s1['rows']],enumerations_finished=[r['enumeration_finished'] for r in s1['rows']],stage3='SKIPPED_RULE',readable='Only supplied-true-row controls; no accepted unknown-key text',next=NEXT,report_words=len(note.split())))

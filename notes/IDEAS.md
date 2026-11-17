@@ -1,3 +1,30 @@
+<!-- BEGIN_DAILY_PREFIX83_1371 -->
+## Daily summary — November 17, 2026, step1371
+
+We tested whether an exact card-filling method can prepare a useful starting key for synthetic messages with eighty-three cards.
+The small exhaustive check and the controls with true moves supplied recovered the expected texts, so the enlarged implementation passed its required checks.
+With three quarters of each message given, ten-minute full searches found no fully checked text in English, Finnish, or the shuffled control.
+Four searches from partial starting keys matched 20 to 31 of the two hundred sixty-one hidden characters, and none produced an accepted decode.
+The shuffled control stayed unreadable, and the next useful task is to index the legal card moves so that exact prefix constraints can be explored faster.
+<!-- END_DAILY_PREFIX83_1371 -->
+
+<!-- BEGIN_PREFIX83_1371 -->
+## Step1371 — PREFIX83
+
+|Date /Tier1 /ID|Hypothesis and expected observation /test|Result and numerical scope|
+|---|---|---|
+|2026-11-17 /1371-CORRECT|Wider domains and sparse row enumeration preserve exact puzzle texts.|PASS: exhaustive7-card sets2=2;29/83 true-row oracles exact with wrong-prefix rejection; EN/FI all-nine roundtrip1027/1027. [Report](PREFIX83_20261117.md).|
+|2026-11-17 /1371-REFILL|Known75% prefixes alone certify a complete83-card text or give a deep consistent partial.|NOTHING within cap: EN/FI/null certified0/0/0, no exhaustion, accuracy N/A; deepest emissions88/42/88;600s each. No uniqueness or family-exclusion claim.|
+|2026-11-17 /1371-SEED|Exact-refill partials give unchanged1298 a useful prefix-consistent75% start.|NOTHING: selected extra partials18/24 emissions, all six120s extra calls0certificates; EN unknown[31, 26],FI[20, 25] of261;0/4 accepted or98% plants;null0/1 accepted/unreadable;1440s each. Original18–56unknown and87–90move contradictions remain the comparison;new contradictions54–90.|
+|2026-11-17 /1371-RUNG|A passing75% arm transfers to50% and justifies a sealed fresh handoff.|SKIPPED_RULE: no accepted98% plant; no50% or fresh case generated/opened, no handoff or long job, no Eye/gate credit.|
+
+|Date|Step|Solver|Version|Known fraction|Dev result|Budget per call|
+|---|---|---|---|---|---|---|
+|2026-11-17|1371|exact1367 refill plus unchanged1298/frozen1360 accept rule|names unknown, 83 cards|75%,766/1027|fullblank EN/FI/null0/0/0certificates; seeded EN[31, 26],FI[20, 25]/261unknown;0/4accepted;nullclean|600s refill;3×120s fallback/plant;1440s annealer|
+
+NEXT: Index the 83-card legal rows by forced support sites, verify exact toy text-set equality, and retest full-prefix completion on the same open development plants.
+<!-- END_PREFIX83_1371 -->
+
 <!-- BEGIN_DAILY_STEP1366 -->
 ## Daily summary — November 17, 2026, step1366
 
@@ -30053,3 +30080,26 @@ The bank-restricted refill did not reach its required EN1 true-plus-50 oracle so
 |1|1369 controls / boundary|Seven-card allow-list equivalence, four known-key adapters, frozen1360 score replay|PASS: no/full list same 1 text; dropped true row 0; 36 messages/4,108 characters; saved score reproduced exactly. EN1/FI_a BANK2 arms, 25% cases, null and fresh handoff NOT RUN under explicit Stage0 STOP; no Eye or fresh-gate credit|results/bankfill_1369_20261117/TOY.json; ROUNDTRIPS.json; ACCEPT_REPLAY.json; STAGE0.json|
 
 NEXT: Develop input-only language ordering for the bank-restricted refill, beginning with the EN1 true-plus-50 oracle and checking false accepts at 3/8.
+
+
+<!-- FOLDED_step1368_IDEAS_ROWS -->
+# Step 1368 — Tier 1 pending row
+
+Short random restarts failed to decode either synthetic practice set, while language-guided search recovered the Finnish pilot exactly. The full development result does not pass the three-of-four rule, so no fresh handoff or Eye run is authorized.
+
+|Step|Hypothesis / expected observation|Test|Result|Numerical evidence|
+|---|---|---|---|---|
+|1368 BLANKSEEDS|Short seeded restarts escape the early wrong-choice subtree and select a >=98% legal text under the frozen rule.|Toy set equality, four round trips, eight ×120 s seeded and 960 s language runs on en0/fi0; unchanged en0 960 s control.|UNCLEAR; dev pass failed|Toy 1 identical physical text for all orders; first default departure depth 85; seeded/en0: no text, 0 accepted; seeded/fi0: best 992/1027, 0 accepted; lm/en0: no text, 0 accepted; lm/fi0: best 1027/1027, 1 accepted; control/en0: no text, 0 accepted; Stage 2 1/4 correct, null 0 accepted. [Report](BLANKSEEDS_20261117.md).|
+
+
+<!-- FOLDED_step1370_IDEAS_ROWS -->
+# step 1370 — lane 2 pending rows
+
+The true text ranks first under both scores on both Stage 0 sets, and best-first returns both oracle texts exactly. Both DFS controls also pass the 98% rule, so the differential gate fails and full-bank recovery remains untested; no Eye input or fresh plant was accessed.
+
+|Tier|Hypothesis|Expected observation|Test / numerical result|Result|
+|---|---|---|---|---|
+|1|A stronger input-only language score separates the planted text from certified wrong alternatives at 3/8.|True text ranks first with positive margin.|EN1 152,767 and FI_a 165,800 alternatives; old/S margins 0.335773/0.433869 and 0.127512/0.159251; zero wrong texts above either truth.|UNCLEAR: finite synthetic selection support; no cipher SIGNAL|
+|1|Global best-first exact refill escapes DFS wrong neighbourhoods.|At least one returned≥1,007/1,027 where paired DFS does not.|Best-first EN1/FI_a=1,027/1,027; DFS=1,027/1,010; Stage 1 STOP; Stage 2 NOT_RUN. See notes/LMBEST_20261117.md and compact receipts.|NOTHING: frozen 98% differential gate not met; exact recovery improves, no exclusion|
+
+NEXT: Test the frozen best-first method on the full 1358 banks at 3/8 with the matched null under new orchestrator direction.
