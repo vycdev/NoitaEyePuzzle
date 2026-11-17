@@ -1,0 +1,37 @@
+{
+  "binary": {
+    "bytes": 99640,
+    "path": "generated/dp1355/diversity",
+    "sha256": "6332c9be532688f3f409c5896904b331a226f245b9378811aebcb6eef2438548"
+  },
+  "diagnostic_separation": "All variants and constants predeclared before Stage1 table inspected; table never supplies search data.",
+  "force": "Best current pool key by certificate then unchanged objective; choose7 letters of least exact pairwise agreement (index ties); random legal rows not in that letter pool values; forbid pool values on those rows for first25% of native anneal, including reheats; no other repair changes.",
+  "frozen_utc": "2026-11-17T05:07:48.730816+00:00",
+  "main": "One winning variant selected by greatest EN_a gain, TABOO tie. Five600s restarts plus unchanged180s recombination+2x300s polish =3780 additional worker-s/case; initial old6 reused, same case/variant pilot restarts reused and charged. Pool old6+new5. If both pass, run best only to preserve time.",
+  "pilot_caps": [
+    600,
+    600,
+    600
+  ],
+  "pilot_go": ">=3 new equivalent-row union coverage over matched old control (13 EN_a,18 FI_a) after1800 added worker seconds; compare also fresh600s unchanged control appended to old pool; require >=3 over max of historical/fresh control for EN_a.",
+  "pilot_time": "50-minute search allowance per language pilot; FI fallback only if no EN variant gains3; each pilot has3x600 per variant on2workers. All preparation/release included.",
+  "seeds": "135500000+case_index*10000+TABOO1000/FORCE2000/NONE3000+restart; fresh unchanged control135503999",
+  "source": {
+    "bytes": 14095,
+    "path": "scripts/dp1355_search.cpp",
+    "sha256": "2a49c93c1a9adc29cee6fa358a694d59dd5013ac6f4f072952452a3c9f188571"
+  },
+  "stage3_go": ">=2/4 hard dev plants certify vs recorded0/4; >=1007 correct, legal key, independent full inverse+physical encryption, both legal planted/recovered witnesses for every residual. No fresh gate run; write freeze only if GO.",
+  "taboo": "Cold unchanged prefix preparation included in600s; penalty40 for equality to exact modal pool row on13 randomly drawn nonidentity letters; modal ties lexicographic. Updated pool = original6 plus previous own variant outputs. Explore penalized, retain/output by unchanged objective and certificate priority.",
+  "unchanged_recombination": {
+    "bytes": 134744,
+    "path": "generated/dp1355/recombine",
+    "sha256": "0154d1dc773f4f0b5820801a8f112465ed2df35f10acf581445c3e2e294afd1c"
+  },
+  "unchanged_search": {
+    "bytes": 96504,
+    "path": "generated/dp1355/search",
+    "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+  },
+  "workers": 2
+}

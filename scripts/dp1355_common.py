@@ -21,7 +21,7 @@ def paths(tag):
   base=ROOT/'generated/rw1351';return base/f'inputs/{tag}.json',base/f'answers/{tag}.json',[base/f'outputs/{tag}_pool{j}.json' for j in range(6)]
  old={'EN0':'en0_r38','EN1':'en1_r38','FI0':'fi0_r38','FI1':'fi1_r38'}[tag];base=ROOT/'generated/rp1348'
  return base/f'inputs/{old}.json',base/f'answers/{old}.json',[base/'saved'/f'{old}_s{j}.json' for j in range(3)]+[base/'outputs'/f'{old}_extra{j}.json' for j in range(3)]
-def clock(stage):
+def clock(stage,**kw):
  elapsed=(dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(START)).total_seconds();event('CLOCK',dict(stage=stage,awake_seconds=elapsed,free_bytes=shutil.disk_usage(ROOT).free));assert elapsed<14400;return elapsed
 
 def run(cmd,label,timeout=120,**kw):
