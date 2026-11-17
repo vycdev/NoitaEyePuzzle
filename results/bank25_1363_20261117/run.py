@@ -51,15 +51,19 @@ def run(cmd,label,timeout=120,**kw):
     assert rc==0,(label,rc)
 def checkpoint(label):
     dump('CHECKPOINT',dict(stage=label,utc=utc(),awake_seconds=clock('checkpoint_'+label)))
+    # Git bookkeeping must not append to tracked receipts after staging them.
+    def command(cmd,check=True):
+        assert shutil.disk_usage(ROOT).free>=6*1024**3,'DISK_BELOW_6_GIB'
+        return subprocess.run(cmd,check=check,timeout=60)
     owned=['results/bank25_1363_20261117','notes/BANK25_20261117.md','notes/pending/step1363_IDEAS_ROWS.md']
     for cmd in (['git','add','--',*owned],[PY,'scripts/check_artifact_budget.py'],['git','diff','--cached','--check']):
-        run(cmd,'checkpoint_check',timeout=60)
+        command(cmd)
     if subprocess.run(['git','diff','--cached','--quiet']).returncode:
-        run(['git','-c','pack.threads=1','commit','-m','BANK25 1363: '+label],'commit',60)
+        command(['git','-c','pack.threads=1','commit','-m','BANK25 1363: '+label])
     for _ in range(20):
-        p=subprocess.run(['git','-c','pack.threads=1','push','origin','main'],timeout=60)
+        p=command(['git','-c','pack.threads=1','push','origin','main'],False)
         if p.returncode==0:return
-        run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],'rebase',60)
+        command(['git','-c','pack.threads=1','pull','--rebase','origin','main'])
     raise RuntimeError('PUSH_FAILED')
 def canonical(o):return json.dumps(o,sort_keys=True,separators=(',',':')).encode()
 def stage0():
@@ -286,6 +290,32 @@ def stage2_pilot():
     rows=arm_grades(['EN_a','FI0'])
     dump('STAGE2_PILOT',dict(rows=rows,certified={arm:sum(x[arm]['certified'] for x in rows) for arm in ('one','two')},remaining_awake_seconds=14400-clock('stage2_pilot_after'),all_outputs_sealed_before_grade=True))
     checkpoint('Stage 2 pilot graded')
+def stage2_remainder():
+    priority();clock('stage2_remainder_before',True)
+    assert (R/'STAGE2_PILOT.json').exists()
+    remaining=14400-clock('stage2_remaining_check')
+    if remaining<6000:
+        dump('STAGE2',dict(status='INCOMPLETE_TIME_LIMIT',reason='The requested 100-minute remaining-time floor for additional pools is not met',pilot=read(R/'STAGE2_PILOT.json'),remaining_awake_seconds=remaining,unrun=['FI_a','EN1']))
+        return
+    specs=[dict(tag=f'{tag}_pool{j}',args=['pool_child',tag,str(j)],cap=c) for j,c in enumerate([1200]*3+[600]*3) for tag in ('FI_a','EN1')]
+    # The requested extra pools alone require 90 minutes on two workers.
+    # Stop launching before the hard task ceiling rather than truncate a call.
+    jobs(specs,'stage2_additional_pools',14340)
+    # Only input-side banks are needed here; no answer-driven extra diagnostics.
+    f=read(R/'RUN_FREEZE.json')
+    for tag in ('FI_a','EN1'):
+        make_pool(tag);one=build_bank(tag,1);two=build_bank(tag,2,1)
+        f['banks'][tag]=dict(one=one['bank'],two=two['bank'])
+    dump('RUN_FREEZE',f)
+    dump('MAIN_BANK_SEALS',dict(utc=utc(),banks={t:f['banks'][t] for t in ('FI_a','EN1')},settings_changed=False))
+    specs=[dict(tag=f'{tag}_{arm}',args=['pipeline',tag,arm],cap=780) for tag in ('FI_a','EN1') for arm in ('one','two')]
+    jobs(specs,'stage2_main_arms',14350)
+    checkpoint('Stage 2 all four development arms sealed before remaining grades')
+    rows=read(R/'STAGE2_PILOT.json')['rows']+arm_grades(['FI_a','EN1'])
+    wins={arm:sum(x[arm]['certified'] for x in rows) for arm in ('one','two')}
+    go=wins['two']>=2 and wins['one']<wins['two']
+    dump('STAGE2',dict(status='GO' if go else 'STOP',rows=rows,certified=wins,all_outputs_sealed_before_grade=True,extra_pool_floor_satisfied=True,awake_seconds=clock('stage2_after')))
+    checkpoint('Stage 2 development '+('GO' if go else 'STOP'))
 def report_final():
     s=read(R/'STAGE1.json');go=s['status']=='GO'
     text=['# BANK25 — step 1363, lane 2','',f'**{s["status"]}: '+('the frozen two-step coverage condition passes.' if go else 'the frozen two-step coverage condition fails; recombination and fresh generation were not run.'),'','No new certified readable recovery appeared. The saved 1358 EN_a certificate replays readable synthetic text exactly. No Eye input was read, hashed or fitted.','','|Plant|25% pool / one / two / three, /26|Random one / two|3/8 one / two, /26|25% restart endpoints|3/8 counterparts|','|---|---|---:|---|---|---|']
