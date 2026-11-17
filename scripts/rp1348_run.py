@@ -64,7 +64,8 @@ def checkpoint(label):
     raise RuntimeError('PUSH_FAILED')
 def lm_score(text,lang):
     with np.load(G/f'lm_{lang}.npz') as z:
-        return sum(float(z[f'lp{min(i+1,4)}'][tuple(row[max(0,i-3):i+1])]) for row in text for i in range(len(row)))
+        tables={k:z[k] for k in z}
+    return sum(float(tables[f'lp{min(i+1,4)}'][tuple(row[max(0,i-3):i+1])]) for row in text for i in range(len(row)))
 def grade(p,a,o):
     c=certificate(p,o['key'],o['plaintext'])
     assert legal(o['key'],29)
@@ -72,13 +73,13 @@ def grade(p,a,o):
                 names_right=sum(x==y for x,y in zip(a['key']['q'],o['key']['q'])),
                 moves_right=sum(x==y for x,y in zip(a['key']['T'],o['key']['T'])),
                 certified=c)
-def names_from_rows(p,T,tag):
+def names_from_rows(p,T,tag,binary='names'):
     assert legal(dict(q=list(range(29)),T=T),29)
     stem=G/'outputs'/tag
     native_input(p,str(stem)+'.in')
     Path(str(stem)+'.rows').write_text(' '.join(map(str,sum(T,[])))+'\n')
     with Path(str(stem)+'.names.log').open('w') as log:
-        timed([G/'names',str(stem)+'.in',G/f'lm_{p["language"]}.bin',str(stem)+'.rows',str(stem)+'.native'],tag,stderr=log)
+        timed([G/binary,str(stem)+'.in',G/f'lm_{p["language"]}.bin',str(stem)+'.rows',str(stem)+'.native'],tag,stderr=log)
     o=parse(str(stem)+'.native');o['certificate']=certificate(p,o['key'],o['plaintext'])
     write(str(stem)+'.json',o)
     return o
