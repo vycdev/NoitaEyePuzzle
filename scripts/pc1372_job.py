@@ -45,14 +45,22 @@ def external_clock(stage,launch=False,solver=False,**kw):
  assert deadline>time.time(),'AUTHORIZED_LONGJOB_CLOCK_EXPIRED'
  return 43200-(deadline-time.time())
 
-def namespace(solver=False):
- import numpy as np
+def runtime_links():
  runtime=B/'runtime';(runtime/'tmp').mkdir(parents=True,exist_ok=True)
  for name in ('search','lm_en.bin','lm_en.npz','lm_fi.bin','lm_fi.npz'):
   dest=runtime/name;target=ROOT/'generated/pf1360'/name
   if dest.is_symlink():assert dest.resolve()==target.resolve()
-  elif not dest.exists():dest.symlink_to(target)
+  elif not dest.exists():
+   try:dest.symlink_to(target)
+   except FileExistsError:
+    # Another own worker may have created this exact pinned link meanwhile.
+    assert dest.is_symlink() and dest.resolve()==target.resolve()
   else:assert dest.read_bytes()==target.read_bytes()
+ return runtime
+
+def namespace(solver=False):
+ import numpy as np
+ runtime=runtime_links()
  ns=dict(os=os,sys=sys,ast=ast,collections=collections,dt=dt,hashlib=hashlib,itertools=itertools,json=json,math=math,random=random,shutil=shutil,subprocess=subprocess,time=time,Path=Path,np=np,ROOT=ROOT,G=runtime,R=B,PY=PY,ABC='abcdefghijklmnopqrstuvwxyz ',_TABLES={},clock=external_clock,signal=signal)
  defs(ROOT/'scripts/tq1283_common.py',{'utc','read','write','dump','pin','event','readers','inverse','defect','legal','encrypt','decrypt','certificate'},ns)
  defs(ROOT/'scripts/pf1360_common.py',{'tables_for','assess'},ns)
@@ -128,6 +136,7 @@ def run(resume,smoke):
  try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
  except BlockingIOError:raise RuntimeError('PRIOR_OWN_GUARDIAN_STILL_ACTIVE')
  h=read(H);cases,cap,initial_queue=verify(h,smoke);bytag={c['tag']:c for c in cases}
+ runtime_links()  # Complete immutable shared links before any worker launches.
  sp=B/'CHECKPOINT.json'
  if sp.exists():
   assert resume,'USE_RESUME';s=read(sp)

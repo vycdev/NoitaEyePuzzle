@@ -1,0 +1,148 @@
+{
+  "active_job_files_modified": false,
+  "current": {
+    "accepted": 1794924434,
+    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-portfolio_cont_1372",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/pc1372_job.py",
+      "--resume"
+    ],
+    "deadline": 1794967634,
+    "max_hours": 12.0,
+    "name": "portfolio_cont_1372",
+    "purpose": "Continue the two sealed English synthetic PORTFOLIO puzzle plants under unchanged1298 search,frozen1360 input-only acceptance and remaining seeds,for later sealed gate grading.",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "step": 1372,
+    "workers": 2
+  },
+  "diagnosis": "Two workers concurrently created the exact same runtime symlink;fresh0_en_r09 exited before prepare/solve began. No key search or answer content was evaluated for that restart.",
+  "initial_failure_log": "Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-portfolio_cont_1372/scripts/pc1372_job.py\", line 213, in <module>\n    elif args.worker:worker(*args.worker)\n                     ^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-portfolio_cont_1372/scripts/pc1372_job.py\", line 95, in worker\n    ns=namespace(solver=True);ns['solve'](ip,op,float(cap),int(seed))\n       ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-portfolio_cont_1372/scripts/pc1372_job.py\", line 54, in namespace\n    elif not dest.exists():dest.symlink_to(target)\n                           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/venv/tc1326_runtime/python/lib/python3.12/pathlib.py\", line 1386, in symlink_to\n    os.symlink(target, self, target_is_directory)\nFileExistsError: [Errno 17] File exists: '/Users/vycdev/code/NoitaEyePuzzle-longjob-portfolio_cont_1372/generated/pf1360/search' -> '/Users/vycdev/code/NoitaEyePuzzle-longjob-portfolio_cont_1372/results/portfolio_cont_1372/generated/runtime/search'\n",
+  "initial_infrastructure_abstention": {
+    "cap": 1200.0,
+    "input": {
+      "bytes": 21699,
+      "path": "generated/cs1356/inputs/fresh0_en.json",
+      "sha256": "c0326d0ba1a2b93e80ff1e3aa31040e8ff823c892ea8b39d5f5aa22edabcb2db"
+    },
+    "name": "fresh0_en_r09",
+    "restart": 9,
+    "seed": 136000009,
+    "status": "spent_without_output",
+    "summary": {
+      "reason": "worker_exit",
+      "returncode": 1,
+      "utc": "2026-11-17T14:08:47.280077+00:00",
+      "wall_seconds": 0.6527023750240915,
+      "worker_reaped": true
+    },
+    "tag": "fresh0_en"
+  },
+  "live_patch_blocker": "Task explicitly restricts writes to own repository and requires job-copy files read only; other-process intervention is prohibited.",
+  "no_added_seeds_or_budget": true,
+  "progress": {
+    "accepted": {},
+    "active": [
+      "fresh1_en_r08"
+    ],
+    "answers_opened": 0,
+    "best_suffix_mean": {
+      "fresh0_en": -1e+100,
+      "fresh1_en": null
+    },
+    "completed": [
+      {
+        "cap": 1200.0,
+        "input": {
+          "bytes": 21699,
+          "path": "generated/cs1356/inputs/fresh0_en.json",
+          "sha256": "c0326d0ba1a2b93e80ff1e3aa31040e8ff823c892ea8b39d5f5aa22edabcb2db"
+        },
+        "name": "fresh0_en_r09",
+        "restart": 9,
+        "seed": 136000009,
+        "status": "spent_without_output",
+        "summary": {
+          "reason": "worker_exit",
+          "returncode": 1,
+          "utc": "2026-11-17T14:08:47.280077+00:00",
+          "wall_seconds": 0.6527023750240915,
+          "worker_reaped": true
+        },
+        "tag": "fresh0_en"
+      }
+    ],
+    "counts": {
+      "fresh0_en": 9,
+      "fresh1_en": 8
+    },
+    "created_utc": "2026-11-17T14:08:46.441580+00:00",
+    "deadline_epoch": 1794967726.441974,
+    "free_bytes": 77414400000,
+    "handoff": {
+      "bytes": 9007,
+      "path": "results/portfolio_1360_20261117/LONGJOB_HANDOFF.json",
+      "sha256": "71b3b621ab82bf79dfd73f116b5faf882f43edc67757170b9da581a13fde9f33"
+    },
+    "name": "portfolio_cont_1372",
+    "null_calls": 0,
+    "queue": [
+      "fresh1_en",
+      "fresh0_en"
+    ],
+    "remaining_restarts": {
+      "fresh0_en": 21,
+      "fresh1_en": 22
+    },
+    "reservations": [
+      {
+        "cap": 1200.0,
+        "input": "/Users/vycdev/code/NoitaEyePuzzle-longjob-portfolio_cont_1372/generated/cs1356/inputs/fresh1_en.json",
+        "log": "results/portfolio_cont_1372/generated/restarts/fresh1_en_r08/worker.log",
+        "name": "fresh1_en_r08",
+        "output": "results/portfolio_cont_1372/generated/restarts/fresh1_en_r08/output.json",
+        "reserved_utc": "2026-11-17T14:08:46.444843+00:00",
+        "restart": 8,
+        "seed": 136010008,
+        "summary": "results/portfolio_cont_1372/generated/restarts/fresh1_en_r08/CHILD.json",
+        "tag": "fresh1_en"
+      },
+      {
+        "cap": 1200.0,
+        "input": "/Users/vycdev/code/NoitaEyePuzzle-longjob-portfolio_cont_1372/generated/cs1356/inputs/fresh0_en.json",
+        "log": "results/portfolio_cont_1372/generated/restarts/fresh0_en_r09/worker.log",
+        "name": "fresh0_en_r09",
+        "output": "results/portfolio_cont_1372/generated/restarts/fresh0_en_r09/output.json",
+        "reserved_utc": "2026-11-17T14:08:46.456735+00:00",
+        "restart": 9,
+        "seed": 136000009,
+        "summary": "results/portfolio_cont_1372/generated/restarts/fresh0_en_r09/CHILD.json",
+        "tag": "fresh0_en"
+      }
+    ],
+    "smoke": false,
+    "started_epoch": 1794924526.441973,
+    "status": "running",
+    "updated_utc": "2026-11-17T14:11:21.179129+00:00",
+    "wave": 1,
+    "workers": 2
+  },
+  "repair_validation": {
+    "active_job_modified": false,
+    "all_targets_exact": true,
+    "caught_collisions": [
+      "search"
+    ],
+    "concurrent_workers": 2,
+    "forced_search_collision": true,
+    "numerical_workers": 0,
+    "search_link_attempts": 2,
+    "solver_calls": 0,
+    "status": "PASS",
+    "utc": "2026-11-17T14:11:02.070180+00:00"
+  },
+  "source_repair": "Own wrapper now initializes links before launch and accepts a concurrently created exact target. Active copy remains on launched revision6b5902713; existing runtime links let later workers proceed.",
+  "state": "running",
+  "utc": "2026-11-17T14:11:33.366864+00:00"
+}

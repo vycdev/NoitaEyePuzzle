@@ -1,0 +1,125 @@
+{
+  "checkpoint": {
+    "bytes": 3434,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gr1372/smoke/repo/results/portfolio_cont_1372/generated/CHECKPOINT.json",
+    "sha256": "e0fecf6c1566d2e13d15187922a7c19722d82d4b54a9e2b0a7cb041b3d15461e"
+  },
+  "clock": {
+    "awake_seconds": 670.8209908750141,
+    "free_bytes": 79462400000,
+    "stage": "stage2_smoke_complete",
+    "utc": "2026-11-17T14:05:04.825817+00:00"
+  },
+  "completed": [
+    {
+      "assessment": {
+        "accepted": false,
+        "certified": false,
+        "exact_reencrypt": false,
+        "legal": true,
+        "readable": false,
+        "suffix_lm": -3687.536669002712,
+        "suffix_mean": -6.379821226648291,
+        "unknown_characters": 578
+      },
+      "cap": 45.0,
+      "input": {
+        "path": "generated/gr1372/dev_en.json"
+      },
+      "name": "dev_en0_r01",
+      "output": {
+        "bytes": 20229,
+        "path": "results/portfolio_cont_1372/generated/restarts/dev_en0_r01/output.json",
+        "sha256": "61671932a407408e10581bdd667c3cb8abeab372bf06dbf0fa5f9f6fdb8fa6c5"
+      },
+      "restart": 1,
+      "seal": {
+        "bytes": 336,
+        "path": "results/portfolio_cont_1372/generated/seals/dev_en0_r01.json",
+        "sha256": "bc088bb61bb7a6665e9a30d5fd1b14351290c61f015609a449935742275eb9e6"
+      },
+      "seconds": 42.07118737499695,
+      "seed": 13720001,
+      "status": "sealed",
+      "summary": {
+        "reason": "worker_exit",
+        "returncode": 0,
+        "utc": "2026-11-17T14:05:01.561659+00:00",
+        "wall_seconds": 42.45850474998588,
+        "worker_reaped": true
+      },
+      "tag": "dev_en0"
+    },
+    {
+      "cap": 45.0,
+      "input": {
+        "path": "generated/gr1372/dev_en.json"
+      },
+      "name": "dev_en1_r01",
+      "restart": 1,
+      "seed": 13720002,
+      "status": "spent_without_output",
+      "summary": {
+        "reason": "coordinator_interrupted",
+        "returncode": -15,
+        "utc": "2026-11-17T14:05:02.989298+00:00",
+        "wall_seconds": 0.7190700409701094,
+        "worker_reaped": true
+      },
+      "tag": "dev_en1"
+    }
+  ],
+  "coordinator_returncodes": [
+    -9,
+    0,
+    0
+  ],
+  "development_only": true,
+  "development_source": {
+    "bytes": 21718,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/rg1346/inputs/en0_r716.json",
+    "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+  },
+  "first_output": {
+    "bytes": 20229,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gr1372/smoke/repo/results/portfolio_cont_1372/generated/restarts/dev_en0_r01/output.json",
+    "sha256": "61671932a407408e10581bdd667c3cb8abeab372bf06dbf0fa5f9f6fdb8fa6c5"
+  },
+  "first_output_unchanged": true,
+  "guardian": {
+    "reason": "coordinator_interrupted",
+    "returncode": -15,
+    "utc": "2026-11-17T14:05:02.989298+00:00",
+    "wall_seconds": 0.7190700409701094,
+    "worker_reaped": true
+  },
+  "guards": [
+    {
+      "check": "disk",
+      "reason": "AssertionError: DISK_BELOW_6_GIB",
+      "returncode": 1
+    },
+    {
+      "check": "workers",
+      "reason": "AssertionError: WORKERS_MUST_BE_1_OR_2",
+      "returncode": 1
+    }
+  ],
+  "interrupted_seed_spent_without_replay": true,
+  "no_finished_restart_repeated": true,
+  "progress": {
+    "bytes": 3648,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gr1372/smoke/repo/results/portfolio_cont_1372/generated/PROGRESS.json",
+    "sha256": "f379f4b8954e844afbf4c4c055bf8af3bc48c6222466a679525bf54835dc1c0b"
+  },
+  "reservations": 2,
+  "result": {
+    "bytes": 3518,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gr1372/smoke/repo/results/portfolio_cont_1372/generated/RESULT.json",
+    "sha256": "c7b8ef39f26cb457b6f6cb503e1ddfdfe2fa62bb75799f6f885dd6cbc227ce61"
+  },
+  "smoke_cap": 45,
+  "status": "PASS",
+  "utc": "2026-11-17T14:05:04.824356+00:00",
+  "workers": 1
+}
