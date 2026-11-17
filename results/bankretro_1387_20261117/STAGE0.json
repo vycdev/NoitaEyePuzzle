@@ -1,0 +1,45 @@
+{
+  "blocker": "All five exact 1362 banks, their five original row-seed pools, and all 50 saved builder components are absent in the allowed lane3 bulk directories. Public ciphertext packets and hash receipts cannot substitute for these pinned banks. A new timed builder search would create replacement banks, not verify the originals.",
+  "checkpoint": {
+    "awake_seconds": 174.18591004097834,
+    "free_bytes": 88064000000,
+    "stage": "STAGE0_DEPENDENCIES_END",
+    "utc": "2026-11-17T20:53:12.186179+00:00"
+  },
+  "checks": [
+    {
+      "check": "a_expansion_replay",
+      "status": "NOT_RUN_REQUIRED_STAGE0_STOP"
+    },
+    {
+      "check": "b_toy_bruteforce",
+      "status": "NOT_RUN_REQUIRED_STAGE0_STOP"
+    },
+    {
+      "check": "c_known_key_roundtrips",
+      "status": "NOT_RUN_REQUIRED_STAGE0_STOP"
+    },
+    {
+      "check": "d_R2_saved1378_regrade",
+      "status": "NOT_RUN_REQUIRED_STAGE0_STOP"
+    },
+    {
+      "answer_fields": "absent in 5/5 packets",
+      "bank_load_and_hash": "0/5 possible",
+      "check": "e_five_pinned_banks",
+      "missing_tags": [
+        "FI_c",
+        "EN_b",
+        "gate_null",
+        "EN_c",
+        "FI_b"
+      ],
+      "packet_pins": "5/5 PASS",
+      "status": "FAIL_MISSING_FROZEN_INPUTS"
+    }
+  ],
+  "dependency_check_run_first": true,
+  "seconds": 0.009162374946754426,
+  "status": "FAIL_MISSING_FROZEN_INPUTS",
+  "stop_instruction": "Stage 0 FAIL: stop and report"
+}
