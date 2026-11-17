@@ -86,7 +86,7 @@ def finish():
     tracked=bool(fresh.get('tracked_row'))
     next_task='Run the unchanged solver on four fresh 7/16 practice plants plus a matched null using the measured restart budget in lane 3.'
     if not s['stratified_R']:
-        next_task='Measure additional independent 7/16 restarts on the weaker language before sizing a four-case fresh job in lane 3.'
+        next_task='Measure additional independent 7/16 English restarts before sizing a four-case fresh job in lane 3.'
     if tracked:next_task='Measure the unchanged restart solver at13/32 known on reused English and Finnish practice plants.'
     lines=[]
     for lang in ('en','fi'):
@@ -98,30 +98,30 @@ def finish():
     if pilot['GO']:fresh_text+=f" Frozen R={fresh.get('R')}; null result is in FRESH.json."
     if tracked:fresh_text+=' This establishes a new tracked p29 practice row at449 known letters.'
     if not pilot['GO']:fresh_text='The required pilot threshold failed, so fresh plants and the null were **not generated or run**; no fresh pass is claimed.'
-    plan=(f"The pooled point estimate p={k}/12 gives **R={s['pooled_R']} restarts per case**: q=1−(1−p)^R and P(≥3/4)=q⁴+4(1−q)q³={s['pooled_probability']:.4f}; R−1 gives {s['pooled_previous_probability']:.4f}. Four plants require at most {s['worker_hours_four_cases']:.2f} worker-hours; with one null, {s['worker_hours_four_cases_plus_one_null']:.2f}." if s['pooled_R'] else 'Zero observed pooled certificates supplies no finite plug-in restart count for an 80% success probability.')
-    strat=(f"Using separate language rates for two EN and two FI cases gives R={s['stratified_R']}." if s['stratified_R'] else 'A zero observed language rate gives no finite stratified plug-in budget for ≥3/4.')
+    plan=(f"The pooled point estimate p={k}/12 gives **R={s['pooled_R']} restarts per case**: q=1−(1−p)^R and P(≥3/4)=q⁴+4(1−q)q³={s['pooled_probability']:.4f}; R−1 gives {s['pooled_previous_probability']:.4f}. Four plants require at most {s['worker_hours_four_cases']:.2f} worker hours; with one null, {s['worker_hours_four_cases_plus_one_null']:.2f}." if s['pooled_R'] else 'Zero observed pooled certificates supplies no finite plug-in restart count for an 80% success probability.')
+    strat=(f"Using separate language rates for two EN and two FI cases gives R={s['stratified_R']}." if s['stratified_R'] else 'With the separate EN 0/6 and FI 6/6 point estimates, the chance of at least 3/4 is zero for every finite restart budget. This reflects the small observed sample and does not establish a zero true English success rate.')
     note=f'''# RUNG716 — step 1346, lane 1
 
-**At 7/16 known, the unchanged restart solver certified {en}/6 EN and {fi}/6 FI runs: {decisions}.** Readable synthetic text appeared in the positive control{f' and {k} pilot restarts' if k else ''}; the real Eyes were untouched. {fresh_text} No 83-card or owner recovery-gate credit is claimed.
+**Not established. At 7/16 known, the unchanged restart solver certified {en}/6 EN and {fi}/6 FI runs: {decisions}.** Readable synthetic text appeared in the positive control{f' and {k} pilot restarts' if k else ''}; the real Eyes were untouched. {fresh_text} No 83-card or owner recovery-gate credit is claimed.
 
 |Language|Certificates|Rate (descriptive 95% Wilson)|Median correct|Median certificate detection|
 |---|---:|---:|---:|---:|
 {chr(10).join(lines)}
 
-Pooled: **{k}/12**, beside step1338 at 3/8: **EN0/6, FI1/6, pooled1/12**. Each rate comes from three reused seeds on two plants per language, not six independent source draws. Correct counts include all449 supplied cells; uncertified projections are not valid decodes. Per-run correct characters, names/29, complete planted move rows/27, move cells, seconds, proposals and seals are in RUNS.jsonl. A different legal key may certify without matching every planted move row.
+Pooled: **{k}/12**, beside step 1338 at 3/8: **EN 0/6, FI 1/6, pooled 1/12**. Each rate comes from three reused seeds on two plants per language, not six independent source draws. Correct counts include all 449 supplied cells; uncertified projections are not valid decodes. Per-run correct characters, names/29, complete planted move rows/27, move cells, seconds, proposals and seals are in RUNS.jsonl. A different legal key may certify without matching every planted move row.
 
-The **1283 EN50% positive control, seed1298001, certified {pos['rows'][0]['correct']}/1027** in {pos['rows'][0]['time_to_certificate']:.1f}s. Stage0 passed: rebuilt binary SHA-256 `a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba`; nine-message round trips in both languages (2054characters); saved seed1298001 replay at **1,006,261 proposals** exactly reproduces key, plaintext, objective, language score, accepted/restart counters and hit counts. Only the audit binary changes its stopping guard.
+The **1283 EN 50% positive control, seed 1298001, certified {pos['rows'][0]['correct']}/1027** in {pos['rows'][0]['time_to_certificate']:.1f}s. Stage 0 passed: rebuilt binary SHA-256 `a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba`; nine-message round trips in both languages (2,054 characters); saved seed 1298001 replay at **1,006,261 proposals** exactly reproduces key, plaintext, objective, language score, accepted/restart counters and hit counts. Only the audit binary changes its stopping guard.
 
-Practice works and keys are precisely1338's PG74901, PG74902, *Lokki* and *Lääkäri (Canth)*, verified against committed input/answer hashes before recutting. Hamilton largest remainder, nearest total and message-index ties gives **[43,45,51,44,59,54,52,52,49]**, totaling **449=round(7×1027/16)**. Readers are supplied; names and moves are unknown. Each call has an inclusive1200s cap; two single-thread numerical workers fill a queue, stopping at first independent legal-key, inverse-decode, prefix and exact-nine-message re-encryption certificate. GO required the positive plus≥4/12 and≥1 in each language.
+Practice works and keys are precisely 1338's PG74901, PG74902, *Lokki* and *Lääkäri (Canth)*, verified against committed input/answer hashes before recutting. Hamilton largest remainder, nearest total and message-index ties gives **[43, 45, 51, 44, 59, 54, 52, 52, 49]**, totaling **449=round(7×1027/16)**. Readers are supplied; names and moves are unknown. Each call has an inclusive 1,200 s cap, with two workers and one numerical thread each. Every restart stops at its first independently detected certificate: a legal key, an inverse decode consistent with supplied prefixes, and exact physical re-encryption of all nine messages. GO required the positive plus at least 4/12 and at least one in each language.
 
-{plan} {strat} At3/8 the pooled1/12 estimate requires R={s['three_eighths']['pooled_R']}. These calculations assume independent restarts and transferable fixed success rates; reused sources, within-plant dependence and the small sample prevent a reliable80% fresh guarantee. The calculation also assumes the null passes. **No job was requested.**
+{plan} {strat} At 3/8 the pooled 1/12 estimate requires R={s['three_eighths']['pooled_R']}. These calculations assume independent restarts and transferable fixed success rates; reused sources, within-plant dependence and the small sample prevent a reliable 80% fresh guarantee. The calculation also assumes the null passes. **No job was requested.**
 
 |Date|Step|Solver|Family version|Known letters needed|Budget / result|
 |---|---|---|---|---|---|
-|2026-11-17|1346|Unchanged1298 restart annealer|L1249 p29 practice proxy, A27, supplied readers; names/moves unknown|449/1027; {'new tracked p29 row' if tracked else 'no new tracked row'}|3×1200s/plant pilot; EN{en}/6,FI{fi}/6; fresh{fresh['passes']}/{fresh['graded']}|
-|2026-11-16|1326|1298 frozen restart schedule|Same p29 proxy|511/1027; historical3/3 terminal fresh passes|Fourth plant and nulls still ungraded; job clone untouched|
+|2026-11-17|1346|Unchanged 1298 restart annealer|L1249 p29 practice proxy, A27, supplied readers; names/moves unknown|449/1027; {'new tracked p29 row' if tracked else 'no new tracked row'}|3 × 1,200 s/plant pilot; EN {en}/6, FI {fi}/6; fresh {fresh['passes']}/{fresh['graded']}|
+|2026-11-16|1326|1298 frozen restart schedule|Same p29 proxy|511/1027; historical 3/3 terminal fresh passes|Fourth plant and nulls still ungraded; job clone untouched|
 
-Start **2026-11-16T23:53:23Z**; report checkpoint **{elapsed:.1f} measured awake seconds** under14400. This Mac never sleeps. Launches check≥6GiB free; starting free space117,964,800,000bytes (109.86GiB). AUDIT.json verifies all13 controller calls reaped and selected projections independently replayed; pinned worker cleanup reaps native children. All new bulk/cache/temp lives in ignored `generated/rg1346/`; compact receipts and exact regeneration commands are in `results/rung716_1346_20261117/`. No Eye read/hash/fit, protected task access, other-clone write, global installation, external research post or system change occurred. Shared pending rows were folded, the five-sentence daily summary and ledger updated, and map/tests/artifact checks run.
+Start **2026-11-16T23:53:23Z**; report checkpoint **{elapsed:.1f} measured awake seconds** under 14,400. This Mac never sleeps. Launches check at least 6 GiB free; starting free space 117,964,800,000 bytes (109.86 GiB). AUDIT.json verifies all 13 controller calls reaped and selected projections independently replayed; pinned worker cleanup reaps native children. All new bulk/cache/temp lives in ignored `generated/rg1346/`; compact receipts and exact regeneration commands are in `results/rung716_1346_20261117/`. No Eye read/hash/fit, protected task access, other-clone write, global installation, external research post or system change occurred. Shared pending rows were folded, the five-sentence daily summary and ledger updated, and map/tests/artifact checks run.
 
 NEXT: {next_task}
 '''
@@ -136,7 +136,7 @@ We tested the unchanged practice-puzzle solver with seven sixteenths of each mes
 The saved replay and both language round trips passed, and the easier English control returned a complete readable synthetic answer.
 The pilot certified {en} of six English runs and {fi} of six Finnish runs under the fixed time limit.
 {('Fresh trials passed '+str(fresh['passes'])+' of '+str(fresh['graded'])+' graded plants.' if pilot['GO'] else 'The pilot missed its required threshold, so the fresh trials and shuffled control did not start.')}
-The real puzzle stayed untouched, and the next task is {'to measure a smaller known fraction' if tracked else 'to establish a reliable fresh restart budget'}.
+The real puzzle stayed untouched, and the next task is {'to measure a smaller known fraction' if tracked else 'to test more English attempts before planning fresh cases'}.
 <!-- END_DAILY_STEP1346 -->
 
 '''
@@ -145,7 +145,7 @@ The real puzzle stayed untouched, and the next task is {'to measure a smaller kn
 
 |Tier1 / ID|Hypothesis and expected observation|Test|Result and numerical scope|
 |---|---|---|---|
-|1346-CORRECT|The unchanged1298 binary and initialization replay exactly.|Byte-identical rebuild;2×9known-key round trips;seed1298001 at1006261proposals;Hamilton prefix check.|PASS;2054characters;449known;allkey/text/counterfields exact. [Report](RUNG716_20261117.md).|
+|1346-CORRECT|The unchanged1298 binary and initialization replay exactly.|Byte-identical rebuild;2×9known-key round trips;seed 1298001 at1006261proposals;Hamilton prefix check.|PASS;2,054 characters;449known;allkey/text/counterfields exact. [Report](RUNG716_20261117.md).|
 |1346-PILOT|Seven sixteenths is sufficient for at least4/12 certificates, with each language represented.|Same1338 four plants/three seeds each;1200s/restart;EN50 positive1298001.|{decisions};EN{en}/6,FI{fi}/6;positive1/1 exact;3/8 baseline0/6EN,1/6FI. Bounded solver result, no family exclusion.|
 |1346-FRESH|A frozen restart budget recovers≥3/4 fresh texts with legal ciphertext-equivalent residuals and unreadable null.|GO-gated2EN2FI+one suffix-shuffle null.|{fresh['status']};{fresh['passes']}/{fresh['graded']} graded; no new tracked row or owner/p83 credit. No job request.|
 |1346-SIZING|Measured restart rates can size a subsequent fresh campaign.|q=1−(1−p)^R;P≥3of4=q⁴+4(1−q)q³;target.8.|Pooled7/16R={s['pooled_R']};stratifiedR={s['stratified_R']};pooled3/8R={s['three_eighths']['pooled_R']}. Independence/transfer assumptions; planning estimate only.|

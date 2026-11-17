@@ -5,7 +5,7 @@ We tested the unchanged practice-puzzle solver with seven sixteenths of each mes
 The saved replay and both language round trips passed, and the easier English control returned a complete readable synthetic answer.
 The pilot certified 0 of six English runs and 6 of six Finnish runs under the fixed time limit.
 The pilot missed its required threshold, so the fresh trials and shuffled control did not start.
-The real puzzle stayed untouched, and the next task is to establish a reliable fresh restart budget.
+The real puzzle stayed untouched, and the next task is to test more English attempts before planning fresh cases.
 <!-- END_DAILY_STEP1346 -->
 
 <!-- BEGIN_DAILY_STEP1345 -->
@@ -29727,5 +29727,5 @@ NEXT: Test a one-thread CPU Finnish speech backend against the museum interview'
 |1346-FRESH|A frozen restart budget recovers≥3/4 fresh texts with legal ciphertext-equivalent residuals and unreadable null.|GO-gated2EN2FI+one suffix-shuffle null.|SKIPPED_RULE;0/0 graded; no new tracked row or owner/p83 credit. No job request.|
 |1346-SIZING|Measured restart rates can size a subsequent fresh campaign.|q=1−(1−p)^R;P≥3of4=q⁴+4(1−q)q³;target.8.|Pooled7/16R=3;stratifiedR=None;pooled3/8R=18. Independence/transfer assumptions; planning estimate only.|
 
-NEXT: Measure additional independent 7/16 restarts on the weaker language before sizing a four-case fresh job in lane 3.
+NEXT: Measure additional independent 7/16 English restarts before sizing a four-case fresh job in lane 3.
 <!-- END_RUNG716_1346 -->
