@@ -182,7 +182,78 @@ def manifest():
         elif 'local' in row:
             assert pin(row['local']['path'])==row['local']
     import importlib.metadata
-    checkpoint('BULK_MANIFEST',files=files,total_bytes=sum(p['bytes'] for p in files),versions={p:importlib.metadata.version(p) for p in ('ortools','numpy')},regeneration=[PY+' -B scripts/wc1364_run.py start',PY+' -B scripts/wc1364_run.py stage0',PY+' -B scripts/wc1364_run.py stage1',PY+' -B scripts/wc1364_run.py audit_stop',PY+' -B scripts/wc1364_run.py manifest'],historical_pins_preserved=True,all_children_reaped=True,children=len(launches),sealed_inputs_answers_or_states_opened=False,Eye_access=False,other_clone_writes=False,new_installations=False)
+    checkpoint('BULK_MANIFEST',files=files,total_bytes=sum(p['bytes'] for p in files),sources=[pin(ROOT/'scripts'/f'wc1364_{s}.py') for s in ('common','model','run')],versions={p:importlib.metadata.version(p) for p in ('ortools','numpy')},regeneration=[PY+' -B scripts/wc1364_run.py start',PY+' -B scripts/wc1364_run.py stage0',PY+' -B scripts/wc1364_run.py stage1',PY+' -B scripts/wc1364_run.py audit_stop',PY+' -B scripts/wc1364_run.py report_stop',PY+' -B scripts/wc1364_run.py manifest'],historical_pins_preserved=True,all_children_reaped=True,children=len(launches),sealed_inputs_answers_or_states_opened=False,Eye_access=False,other_clone_writes=False,new_installations=False)
     checkpoint('STAGE4',status='COMPLETE',tracked_number='Unchanged: 449/1027 supplied (7/16) on the 29-card practice deck; no Eye/83-card or owner-gate credit.',solver_constraint='A certified same-ciphertext alternative is equivalent under the existing certifier; the unresolved challenge is a legal witness at distance >=21, not non-equivalence.',research_outcome='UNKNOWN; pilot stopped without a full-size decision.')
+
+def report_stop():
+    clock('report_before')
+    p=read(R/'STAGE1.json');accept=read(R/'STAGE3.json');assert p['status']=='STOP'
+    children=[json.loads(s) for s in (R/'CHILDREN.jsonl').read_text().splitlines()]
+    durations={r['tag']:r['seconds'] for r in children if r['event']=='reap'}
+    solves=[json.loads(s) for s in (R/'SOLVES.jsonl').read_text().splitlines()]
+    summaries=[];superseded=[]
+    for row in solves:
+        rec={k:v for k,v in row.items() if k!='output'}
+        if row['output'] and pin(row['output']['path'])==row['output']:
+            out=read(row['output']['path'])
+            rec['statistics']=dict(line.split(': ',1) for line in out.get('stats','').splitlines() if ': ' in line)
+        else:superseded.append(dict(record=row,reason='Unfrozen preliminary fixed-key control repeated after fixing its internal decomposition coordinates; summary/hash retained, work file reused. No historical input or frozen output was replaced.'))
+        summaries.append(rec)
+    checkpoint('SOLVER_STATISTICS',rows=summaries,superseded_precheck_records=superseded)
+    lines=[]
+    for tag in ('en0','fi0'):
+        r=[x for x in p['rows'] if x['tag']==tag]
+        cells=[]
+        for size in (40,80,0):
+            x=next(x for x in r if x['size']==size)
+            cells.append(f"{x['outcome'].replace('PROVEN_NONE','NONE')} {x['solver_seconds']:.2f}s / {durations[x['label']]:.2f}s")
+        lines.append('| '+tag+' | '+' | '.join(cells)+' |')
+    positive_lines=['| '+r['tag']+f" | {r['suffix_mean']:.6f} | {r['margin']:+.6f} | {'accept' if r['accepted'] else 'reject'} |" for r in accept['rows'] if r['role']=='planted_positive']
+    next_task='Table-encode the legal L1249 action rows and repeat the full-size 21-difference pilot on en0 and fi0.'
+    note=f'''# WRONGCERT — step 1364, lane 3
+
+**Unresolved: neither full-size pilot produced a certified alternative or a proof of none. The frozen accept rule therefore has zero certified inaccurate negatives to test; rejection of wrong text remains unvalidated. No new readable recovery appeared.**
+
+The exact CP-SAT model shares 29 unknown card names and 27 action rows across nine reset messages, with suffix letters and deck states explicit. Supplied readers are floor(29x/27); timing is emit → advance → action. Two swaps represent exactly identity/3-cycle/disjoint swaps; first-row identity and reader prohibition are enforced. All 449 prefix cells are fixed; 578 suffix cells are unknown. The planted witness is only a hint. Distance ≥21 fails 98% accuracy.
+
+Stage 0 **PASS**: 4/4 planted round trips and fixed-key/text CP witnesses certify (4,108 characters). An illegal single-swap row and wrong prefix under the planted key are INFEASIBLE. Exhausting 120 five-card permutations confirms exactly 36 legal rows. An initial control capped during presolve; supplying the known key's internal swap coordinates resolved this, and controls were repeated before freezing the pilot. Preliminary statuses remain recorded.
+
+The 1298 binary hash is `a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba`. Rule, certifier dependencies and FREEZE match `a2b702ed6`; PINS.json records full hashes. Unmodified `assess()` uses pinned tables and threshold **−2.46 nats/letter**.
+
+Times are **solver / whole child seconds**. All 360 cells at size 40 are known: NONE is trivial. Size 80 has 720 cells; full size has 1,027. CAPPED implies no uniqueness result.
+
+|Plant|40/message|80/message|Full size|
+|---|---|---|---|
+{chr(10).join(lines)}
+
+Full size has 193,634 variables and 437,753 constraints. Both pilots remain undecided, triggering Stage 1 STOP. **en1/fi1 full searches: not run, 0s**, blocked by that rule. Five-state collection and readable decoys were not attempted; largest satisfiable decoy match is **unmeasured**.
+
+Stage 3 rechecks source/table hashes and runs the unchanged rule: **{accept['positive_accepts']}/4 positives accepted; false accepts 0/0 certified negatives; closest negative margin unavailable.** Margin = suffix mean +2.46.
+
+|Planted positive|Suffix mean|Margin|Decision|
+|---|---:|---:|---|
+{chr(10).join(positive_lines)}
+
+Definition conflict: the existing certifier calls any two legal same-ciphertext witnesses equivalent, including distance ≥21. Excluding every equivalent state excludes the entire challenge class. Accuracy is a separate requirement. This distance-21 search establishes neither uniqueness nor accept-rule robustness.
+
+Tracked-number note: **unchanged**, 449/1,027 known on the 29-card practice deck; no Eye/83-card or owner-gate credit.
+
+Constraint for solver lanes: challenge certification plus **distance ≥21**; ciphertext equivalence alone does not establish 98% accuracy.
+
+Start **2026-11-17T08:53:41Z**; CLOCK/CHILDREN.jsonl record awake time and reaping. One worker/thread; all children reaped. Only four open development answers were read. No live sealed/Eye access, other-clone writes, installation or shared-ledger edit. Receipts: `results/wrongcert_1364_20261117/`; ignored bulk: `generated/wc1364/`. BULK_MANIFEST.json records versions, hashes, sizes and original commands (fresh task storage required for replay).
+
+NEXT: {next_task}
+'''
+    (ROOT/'notes/WRONGCERT_20261117.md').write_text(note)
+    pending=f'''An exact puzzle model passed all four supplied-key controls but capped on both full-size attempts to find inaccurate text. No new readable text or certified inaccurate challenge appeared, so the frozen accept rule's rejection guarantee remains untested.
+
+|Date / step / tier|Hypothesis and test|Result|Numerical receipt|
+|---|---|---|---|
+|2026-11-17 / WRONGCERT1364 / Tier 1|At 7/16 known on L1249 p29, seek legal all-nine witnesses ≥21 suffix letters from the open planted text, then challenge frozen 1360 acceptance.|UNCLEAR; Stage 1 STOP, both full pilots CAPPED; en1/fi1 and readable decoy blocked by pilot rule.|4/4 fixed controls certified; 2/2 invalid controls rejected; full en0 {next(x for x in p['rows'] if x['tag']=='en0' and x['size']==0)['solver_seconds']:.2f}s and fi0 {next(x for x in p['rows'] if x['tag']=='fi0' and x['size']==0)['solver_seconds']:.2f}s; frozen positives {accept['positive_accepts']}/4, false accepts 0/0 negatives, no closest margin. [Note](../WRONGCERT_20261117.md)|
+
+NEXT: {next_task}
+'''
+    (ROOT/'notes/pending/step1364_IDEAS_ROWS.md').write_text(pending)
+    print(json.dumps(dict(note_words=len(note.split()),positive_accepts=accept['positive_accepts'],false_accepts=0,negatives=0)),flush=True)
 
 if __name__=='__main__':globals()[sys.argv[1]]()
