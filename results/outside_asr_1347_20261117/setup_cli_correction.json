@@ -1,0 +1,64 @@
+{
+  "start": {
+    "stage": "stage1_setup_start",
+    "utc": "2026-11-16T23:59:00.961878+00:00",
+    "monotonic": 396456.683014916,
+    "free_bytes": 117964800000
+  },
+  "status": "SKIPPED_SETUP_FAILURE",
+  "commands": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-m",
+        "venv",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/env"
+      ],
+      "returncode": 0,
+      "elapsed_s": 6.250324832974002
+    },
+    {
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/env/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--only-binary=:all:",
+        "yt-dlp"
+      ],
+      "returncode": 0,
+      "elapsed_s": 11.020686417003162
+    },
+    {
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/env/bin/python",
+        "-m",
+        "yt_dlp",
+        "--ignore-config",
+        "--no-cookies",
+        "--no-netrc",
+        "--no-playlist",
+        "--socket-timeout",
+        "20",
+        "--retries",
+        "0",
+        "--fragment-retries",
+        "0",
+        "--max-filesize",
+        "200M",
+        "--write-info-json",
+        "--no-cache-dir",
+        "-f",
+        "bestaudio",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/audio.%(ext)s",
+        "https://www.youtube.com/watch?v=-g7ecK9L7_c"
+      ],
+      "returncode": 2,
+      "elapsed_s": 0.7243379590217955
+    }
+  ],
+  "log_sha256": "3371d4f7bacda4ffed8ac3b62252ce97a4774b774bc9d69030d9fa8c8d0cb95c",
+  "audio_files": [],
+  "no_auth_browser_cookies_or_retry_workarounds": true
+}

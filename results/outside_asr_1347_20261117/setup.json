@@ -1,0 +1,98 @@
+{
+  "start": {
+    "stage": "stage1_setup_start",
+    "utc": "2026-11-16T23:59:52.598808+00:00",
+    "monotonic": 396508.319684208,
+    "free_bytes": 117964800000
+  },
+  "commands": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-m",
+        "venv",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/env"
+      ],
+      "returncode": 0,
+      "elapsed_s": 3.404158291989006
+    },
+    {
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/env/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--only-binary=:all:",
+        "yt-dlp"
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.856163166987244
+    },
+    {
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/env/bin/python",
+        "-m",
+        "yt_dlp",
+        "--ignore-config",
+        "--no-cookies",
+        "--no-playlist",
+        "--socket-timeout",
+        "20",
+        "--retries",
+        "0",
+        "--fragment-retries",
+        "0",
+        "--max-filesize",
+        "200M",
+        "--write-info-json",
+        "--no-cache-dir",
+        "-f",
+        "bestaudio",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/audio.%(ext)s",
+        "https://www.youtube.com/watch?v=-g7ecK9L7_c"
+      ],
+      "returncode": 0,
+      "elapsed_s": 22.212566083006095
+    },
+    {
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/env/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--only-binary=:all:",
+        "mlx-whisper",
+        "imageio-ffmpeg"
+      ],
+      "returncode": 0,
+      "elapsed_s": 146.34997820900753
+    },
+    {
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/oa1347/env/bin/python",
+        "-c",
+        "from huggingface_hub import snapshot_download; snapshot_download('mlx-community/whisper-large-v3-turbo', max_workers=1)"
+      ],
+      "returncode": 0,
+      "elapsed_s": 30.348715625004843
+    }
+  ],
+  "log_sha256": "8c5227ff80f66512cf4c3575f6d724b1d79617916c17e8f107667c0f607d537a",
+  "audio_files": [
+    {
+      "path": "generated/oa1347/audio.info.json",
+      "bytes": 56686
+    },
+    {
+      "path": "generated/oa1347/audio.webm",
+      "bytes": 77793956
+    }
+  ],
+  "no_auth_browser_cookies_or_retry_workarounds": true,
+  "dependency_audio_weight_download_status": "PASS",
+  "status": "BLOCKED_GPU_RUNTIME",
+  "runtime_error": "ImportError: [metal::load_device] No Metal device available.",
+  "setup_clock_start_including_local_cli_correction": "2026-11-16T23:59:00.961878+00:00",
+  "local_cli_correction": "Unsupported --no-netrc removed before any request; netrc is opt-in and --ignore-config disables inherited configuration. Original parser failure retained separately."
+}

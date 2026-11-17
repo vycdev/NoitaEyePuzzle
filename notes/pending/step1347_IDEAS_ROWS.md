@@ -1,0 +1,8 @@
+The 23 previously head-only public Purho repository histories and six control histories supplied no identified Eye plaintext, key or per-letter deck rule. The museum audio and model downloaded, but unavailable Metal access blocked transcription before the correctness control, leaving the untranslated interview open.
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Verdict | Numerical result / receipt |
+|---|---|---|---|---|---|
+| OA1347-R | Deleted or renamed public repository source contains an Eye encoder or natural key. | Letters map to 83 puzzle symbols, or each letter selects a deck permutation. | All eligible historical snapshots of the 23 repositories, six identical controls, text/table/path searches, source review and independent coverage replay. | NOTHING within reachable public text history; no family exclusion. | New: 3,287 commits / 7,084 text versions; controls: 1,223 eligible commits / 4,626 text versions; 0 identified real leads, 0 Eye trials. [Report](../OUTSIDE_ASR_REPOS_20261117.md). |
+| OA1347-A | The untranslated museum interview supplies Eye plaintext, language, a key or a move rule. | Validated Finnish ASR, at least 20 matched control lines, then a specific Eye statement. | Step-local anonymous audio/model setup and attempted correctness-control pass. | UNCLEAR — runtime blocked, not an interview negative. | 77,793,956 audio bytes; 0/20 matched lines, 0 transcribed minutes; Eye hits/rates/quotes unmeasured because no Metal device is exposed. [Error](../../results/outside_asr_1347_20261117/control_comparison.json). |
+
+NEXT: Test a one-thread CPU Finnish speech backend against the museum interview's first 23:24 before transcribing the remainder.
