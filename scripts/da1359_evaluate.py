@@ -114,6 +114,17 @@ def grade_all():
                       interpretation='D-ALL uncapped is diagnostic only; full error coverage outside demonstrated envelopes does not qualify.',
                       awake_seconds=clock('stage1_after')))
     dump('AUDIT',dict(status='PASS',rows=audit,fresh_answers_parsed=False,panel_outputs_sealed_before_grading=True))
+    panel_grades=[]
+    for pp in seals['panels']:
+        spec=next(s for s in f['states'] if s['packet']==pp['packet'])
+        packet=read(ROOT/spec['packet']);answer=read(ROOT/spec['answer'])
+        assert certificate(packet,answer['key'],answer['plaintext'])
+        for member in pp['members']:
+            out=read(ROOT/member['path']);result=grade(packet,answer,out)
+            panel_grades.append(dict(tag=member['tag'],reused=member['reused'],readability=readability(packet,out),
+                                     **result,pass_98=result['certified'] and result['correct']>=1007,
+                                     interpretation='unchanged restart panel diagnostic; not selector LNS or held-out validation'))
+    dump('PANEL_GRADES',dict(rows=panel_grades,graded_after_block_seals=True))
     if not go:
         dump('STAGE2',dict(status='NOT_RUN_STAGE1_STOP',certificates=0,attempts=0,null='NOT_RUN',control='historical1350v2:2/6, not a new run'))
         dump('STAGE3',dict(status='NOT_RUN_STAGE1_STOP',handoff_written=False,fresh_answers_parsed=False))
