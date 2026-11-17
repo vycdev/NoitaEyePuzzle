@@ -36,6 +36,23 @@ def extract(raw,pg):
         return raw[lo.end():hi.start()]
     ps=[html.unescape(re.sub('<[^>]+>','',v)).strip() for v in re.findall(r'<p\b[^>]*>(.*?)</p>',raw,re.S)]
     return '\n\n'.join(v for v in ps if len(v)>160 and len(v.split())>25)+'\n'
+def restores_body_pin(body,receipt):
+    # Reconstruct only newline conventions/boundaries, then require the exact
+    # old SHA256. Normalized prose must remain byte-for-byte identical.
+    normalized=normalize(body);bare=body.strip('\r\n')
+    for newline in ('\n','\r\n','\r\r\n'):
+        core=bare.replace('\n',newline).encode();nl=newline.encode();extra=receipt['bytes']-len(core)
+        if extra<0 or extra%len(nl):continue
+        total=extra//len(nl)
+        if total>128:continue
+        for lead in range(total+1):
+            candidate=nl*lead+core+nl*(total-lead)
+            if hashlib.sha256(candidate).hexdigest()==receipt['sha256']:
+                assert normalize(candidate.decode())==normalized
+                event('BODY_RESTORE',dict(expected=receipt,newline=repr(newline),leading=lead,trailing=total-lead,normalized_sha256=hashlib.sha256(normalized.encode()).hexdigest()))
+                return True
+    return False
+
 def walk_dicts(x):
     if isinstance(x,dict):
         yield x
@@ -80,8 +97,7 @@ def prior_works():
             else:
                 assert url,('NO_PUBLIC_SOURCE_URL',b['id']);_,raw=fetch(url,f'prior_raw_{i}.txt');body=extract(raw,str(b['id']).startswith('PG:'))
                 if bodypin.get('sha256'):
-                    stems=[body,body.strip(),body.strip()+'\n',body.lstrip('\n'),body.rstrip()+'\n'];variants=[v for stem in stems for v in (stem,stem.replace('\n','\r\n'),stem.replace('\n','\r\r\n'))]
-                    assert any(hashlib.sha256(v.encode()).hexdigest()==bodypin['sha256'] for v in variants),('PUBLIC_BODY_CHANGED',b['id'])
+                    assert restores_body_pin(body,bodypin),('PUBLIC_BODY_CHANGED',b['id'])
                 method='public body regenerated and exact pin checked'
             h=hashlib.sha256(normalize(body).encode()).hexdigest()
         aliases=b.get('PG_aliases',[])
