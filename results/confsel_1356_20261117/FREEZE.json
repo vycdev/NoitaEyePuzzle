@@ -1,0 +1,165 @@
+{
+  "block": {
+    "names": 13,
+    "rows": 16,
+    "source": "1350 Stage1 en0_s0/s1PLUS3 demonstrate16/13 and15/12;16/13 is largest demonstrated total.19/9 separately exists; no19/13 assumption.",
+    "total": 29
+  },
+  "confidence_binary": {
+    "bytes": 113832,
+    "path": "generated/cs1356/confidence",
+    "sha256": "05264f58e901736cbff6794b824498a1b333e16731df3aa9c682d867f3fe1a05"
+  },
+  "confidence_cap_seconds": 240,
+  "controls": {
+    "random": "1024 independent uniform blocks per state,16of26move rows and13of29names; seeds135620000+i; same size as selector.",
+    "v2": "Literal frozen1350block/name functions on unchanged start for iterations0through6, retaining RNG advancement; use iteration6, the first ranked12rowblock. Preserve its uncapped original name closure. No same-size claim for v2."
+  },
+  "development_states": [
+    {
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 135610000,
+      "state": "generated/rg1346/outputs/en0_r716_s0.json",
+      "tag": "en0_r716_s0"
+    },
+    {
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 135610100,
+      "state": "generated/rg1346/outputs/en0_r716_s1.json",
+      "tag": "en0_r716_s1"
+    },
+    {
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "seed": 135610200,
+      "state": "generated/rg1346/outputs/en0_r716_s2.json",
+      "tag": "en0_r716_s2"
+    },
+    {
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 135610300,
+      "state": "generated/rg1346/outputs/en1_r716_s0.json",
+      "tag": "en1_r716_s0"
+    },
+    {
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 135610400,
+      "state": "generated/rg1346/outputs/en1_r716_s1.json",
+      "tag": "en1_r716_s1"
+    },
+    {
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "seed": 135610500,
+      "state": "generated/rg1346/outputs/en1_r716_s2.json",
+      "tag": "en1_r716_s2"
+    },
+    {
+      "packet": "generated/ln1350/inputs/fresh0_en.json",
+      "seed": 135610600,
+      "state": "generated/ln1350/outputs/fresh0_en_FRESH_FINAL.json",
+      "tag": "fresh0_en"
+    },
+    {
+      "packet": "generated/ln1350/inputs/fresh1_en.json",
+      "seed": 135610700,
+      "state": "generated/ln1350/outputs/fresh1_en_FRESH_FINAL.json",
+      "tag": "fresh1_en"
+    }
+  ],
+  "exact_optimization": "CP-SAT num_search_workers1,10s per solve; OPTIMAL plus bound equality required; prefix trajectory clauses are exact necessary conditions only; all55lexicographic decisions must finish",
+  "family": "L1249 p29 A27, supplied readers, names/moves unknown; known449/1027; reset every message; emit then pull(T+1)",
+  "frozen_utc": "2026-11-17T05:24:57.495440+00:00",
+  "name_score": "100000*(best_prefix_assignment_hits-best_assignment_fixing_this_current_name)+floor(100000/(1+current_name_matched_prefix_uses))",
+  "numerical_threads": 1,
+  "pins": [
+    {
+      "bytes": 8152,
+      "path": "scripts/cs1356_common.py",
+      "sha256": "6fa575796e69c3cd8879b0aef55a474697002f545bc41003e5ec218a4f0ac071"
+    },
+    {
+      "bytes": 6734,
+      "path": "scripts/cs1356_selector.py",
+      "sha256": "9a76b7695c979784d7b9cb08f5a8acefcb1e70c538d1cbc465c451bc77259032"
+    },
+    {
+      "bytes": 14556,
+      "path": "scripts/cs1356_stage1.py",
+      "sha256": "2637a094f757d0a9c4e5d756201f066c1577286d8929c3211b55bc56e45342df"
+    },
+    {
+      "bytes": 2924,
+      "path": "scripts/cs1356_confidence.cpp",
+      "sha256": "cf64aea7edb8c1724f6934dbabbc0b2a3767beaadc5e1d5674d23058795bbb45"
+    },
+    {
+      "bytes": 12793,
+      "path": "scripts/ln1350_lns.py",
+      "sha256": "f87da418b07634316a6f06b8b82fa32c701efeb41cf077762673d8020a9aa1b9"
+    },
+    {
+      "bytes": 7588,
+      "path": "scripts/ln1350_lns_v2.py",
+      "sha256": "bc1ba35fed2d3c31d51201fa8f6d799e0abe3b7172a411b2dd8c79902387d073"
+    },
+    {
+      "bytes": 13978,
+      "path": "scripts/ln1350_refill.cpp",
+      "sha256": "4498a242ea03bb17b44ea812a1847d538bcb68bc47daab2cf89f8be49f36f26b"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    }
+  ],
+  "readability": "Legal exact all-nine physical decode/re-encryption AND unknown-position frozen1298conditional4grammean>=-3.5",
+  "recall": "Per-state row and name fractions; combined mean is mean((row_recall+name_recall)/2) across8; random averaged over1024blocks/state.",
+  "row_score": "100000*(best_other_row_prefix_hits-current_prefix_hits)+floor(100000/(1+matched_backward_path_cell_uses))",
+  "selector": "Exact enumeration of every legal single-row replacement, with other moves/names fixed, maximizing all449known prefix hits. Exact naming-assignment regret and current matched-prefix support. Exact joint Boolean optimization selects16rows/13names, covers every inconsistent backward trajectory; lower-ID lexicographic tie break. Does not claim a sufficient full-prefix completion or unique original key.",
+  "source_safety": "Workers export one packet and saved key only, code, frozen LM and confidence binary; no evaluator answers or historical run folders. Process separation, no OS isolation claim. No forbidden data or real Eye access.",
+  "stage1_go": "All wrong rows AND all wrong names contained on>=3/8states, including>=1en0or1350freshEN; mean of row/name recall across eight strictly greater than v2 and random; truth only after all8blocks sealed",
+  "stage2": {
+    "annealer_pin": {
+      "bytes": 96504,
+      "path": "generated/cs1356/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    },
+    "annealer_seconds": 60,
+    "cap_seconds_per_arm": 900,
+    "cases": 8,
+    "control": "literal1350v2loop same starts and caps; no reused old search arm",
+    "go": ">=4/8with>=1007/1027correct, legal exact all-nine physical replay and every residual equivalent;>=1en0or1350freshEN; control fewer; null uncertified/unreadable",
+    "null": "1350generated/ln1350/inputs/null_en1.json, same selector loop900s, no physical certificate and frozen unreadable",
+    "on": "Stage1GO only",
+    "refill_pin": {
+      "bytes": 138200,
+      "path": "generated/cs1356/refill",
+      "sha256": "11babad34fa3b06a5c864fb68d69b97616badeb5a99be44a47f5cbd11bcb697a"
+    },
+    "refill_seconds": 20,
+    "selection": "highest-LM physical certificate if any; otherwise best unchanged1298 objective; refill accepted on improved objective; full budget even after physical certificate",
+    "selector_seconds_included": true,
+    "workers": 2
+  },
+  "stage3": {
+    "case_seconds": 2400,
+    "fresh_generation": {
+      "bytes": 2706,
+      "path": "results/confsel_1356_20261117/FRESH_GENERATION_FREEZE.json",
+      "sha256": "428041a9b7bdd0484c260e987d0dfc1ea1bcea7ee26cbcdbdbd86ffbd7bb0cc8"
+    },
+    "inputs": {
+      "bytes": 2634,
+      "path": "results/confsel_1356_20261117/FRESH_INPUTS.json",
+      "sha256": "3fba42d316fd0bce67b131b27de51da5650f2e49839d4a460af2c4be8c26a41f"
+    },
+    "maximum_worker_hours": 3.3333333333333335,
+    "on": "Stage2GO plus>=6600seconds remain",
+    "otherwise": "FRESH_HANDOFF.json with frozen protocol and worker-hours; no job request",
+    "plain_seconds": 1200,
+    "selector_LNS_seconds": 1200
+  },
+  "synthetic_only": true,
+  "task": "CONFSEL1356",
+  "workers": 2
+}
