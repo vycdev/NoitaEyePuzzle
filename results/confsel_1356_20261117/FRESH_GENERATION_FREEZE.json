@@ -1,0 +1,100 @@
+{
+  "cases": [
+    {
+      "book_index": 0,
+      "key_seed": 11356003000000,
+      "language": "en",
+      "search_seed": 1356004000,
+      "source_seed": 1356003000000,
+      "tag": "fresh0_en"
+    },
+    {
+      "book_index": 1,
+      "key_seed": 11356003000001,
+      "language": "en",
+      "search_seed": 1356004100,
+      "source_seed": 1356003000001,
+      "tag": "fresh1_en"
+    },
+    {
+      "book_index": 0,
+      "key_seed": 11356003000002,
+      "language": "fi",
+      "search_seed": 1356004200,
+      "source_seed": 1356003000002,
+      "tag": "fresh2_fi"
+    },
+    {
+      "book_index": 1,
+      "key_seed": 11356003000003,
+      "language": "fi",
+      "search_seed": 1356004300,
+      "source_seed": 1356003000003,
+      "tag": "fresh3_fi"
+    }
+  ],
+  "family": "L1249 identity/3cycle/two disjoint swaps; reset29,A27; emit then pull(T+1);readers supplied; names and moves unknown",
+  "frozen_utc": "2026-11-17T05:17:58.284391+00:00",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "null_matched": "fresh1_en",
+  "null_seed": 1356005000,
+  "numerical_threads": 1,
+  "pins": [
+    {
+      "bytes": 8152,
+      "path": "scripts/cs1356_common.py",
+      "sha256": "6fa575796e69c3cd8879b0aef55a474697002f545bc41003e5ec218a4f0ac071"
+    },
+    {
+      "bytes": 10863,
+      "path": "scripts/cs1356_fresh.py",
+      "sha256": "b10b86057d403f480a41210ef72af5d1d2b14cc1b1e117533e23c6aa560dfd3a"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    }
+  ],
+  "plain_seconds": 1200,
+  "prefix_counts": [
+    43,
+    45,
+    51,
+    44,
+    59,
+    54,
+    52,
+    52,
+    49
+  ],
+  "selector_LNS_seconds": 1200,
+  "solver_freeze": "No recovery call before selector/method FREEZE.json is committed; generation frozen now, execution permitted only after both requested GO tests; not an unsupervised Eye gate.",
+  "sources": {
+    "bytes": 4779,
+    "path": "results/confsel_1356_20261117/FRESH_SOURCES.json",
+    "sha256": "01c288aa2fb0f271bef8f6b8965e93fe8dcdb948c3bbca7b460e794212a4970f"
+  },
+  "success": "3of4>=1007/1027; legal all-nine exact physical decode/re-encryption; all residuals equivalent by two legal witnesses; matched suffix null uncertified and unreadable",
+  "workers": 2
+}
