@@ -32,9 +32,10 @@ def main():
     # Diagnostic only: hold the supplied moves fixed; naming mutations and
     # Hungarian fitnames remain unchanged. All fresh internal resets retain T.
     changed=source.replace('int mode=ri(100);','int mode=ri(35);').replace('ce=evaluate(current);}', 'current.t=bk.t;ce=evaluate(current);}')
-    assert changed!=source and changed.count('current.t=bk.t;')==1
+    changed=changed.replace('++iterations;\n  double now=elapsed();','++iterations;\n  if(havecert)break;\n  double now=elapsed();')
+    assert changed!=source and changed.count('current.t=bk.t;')==1 and changed.count('if(havecert)break;')==1
     (G/'name_search.cpp').write_text(changed)
-    dump('DIAGNOSIS_FREEZE',dict(utc=utc(),seconds_per_language=300,starting_names='identity, unknown; not original',moves='true supplied and fixed',changes=['mutationmode range100->35:onlyexisting name swaps','internal random-key restart copies retained fixed moves'],source=pin(G/'name_search.cpp'),selection='original certified endpoint preference and objective unchanged',reason='No complete physical plaintext reached50%; invalid forced-letter projections do not count as physical recovery'))
+    dump('DIAGNOSIS_FREEZE',dict(utc=utc(),seconds_ceiling_per_language=300,starting_names='identity, unknown; not original',moves='true supplied and fixed',changes=['mutationmode range100->35:onlyexisting name swaps','internal random-key restart copies retained fixed moves','stop at first internally complete physical certificate, then independently re-encrypt; no truth-based stopping'],source=pin(G/'name_search.cpp'),selection='original certified-key preference; early certificate stop is diagnostic only',reason='No complete physical plaintext reached50%; invalid forced-letter projections do not count as physical recovery'))
     checkpoint('diagnosis_frozen')
     call(['clang++','-O3','-std=c++17',G/'name_search.cpp','-o',G/'name_search'],'compile_name_search',120)
     rows=[]

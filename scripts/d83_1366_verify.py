@@ -52,11 +52,15 @@ def main():
             assert e['pid'] in active;active.remove(e['pid'])
             if e['returncode']:failed.append(e['tag'])
     assert not active and peak<=2 and failed==['fi75_r1','en75_r1']
+    prior=read(R/'BOOTSTRAP_CORRECTION.json')['original_worker_log']
+    prefix=(R/'WORKERS.jsonl').read_bytes()[:prior['bytes']]
+    assert hashlib.sha256(prefix).hexdigest()==prior['sha256']
+    (R/'BOOTSTRAP_WORKERS_SNAPSHOT.jsonl').write_bytes(prefix)
     # All research children before this verifier must already be reaped.
     active={};numeric_peak=0
     for e in map(json.loads,(R/'CHILDREN.jsonl').read_text().splitlines()):
         if e['event']=='launch':active[e['pid']]=e['tag'];numeric_peak=max(numeric_peak,len(active))
         else:assert e['pid'] in active;del active[e['pid']]
     assert list(active.values())==['final_verifier'] and numeric_peak<=2
-    dump('AUDIT',dict(status='PASS',replayed=replayed,stage0_certificates_rechecked=True,source_and_input_pins_unchanged=True,peak_solver_workers=peak,peak_timed_research_children=numeric_peak,threads_each=1,all_prior_children_reaped=True,bootstrap_failures_before_any_solver=failed,physical_decode_required=True,synthetic_only=True,no_Eye_access=True,awake_seconds=clock('verification_complete')))
+    dump('AUDIT',dict(status='PASS',replayed=replayed,stage0_certificates_rechecked=True,source_and_input_pins_unchanged=True,peak_solver_workers=peak,peak_timed_research_children=numeric_peak,threads_each=1,all_prior_children_reaped=True,bootstrap_failures_before_any_solver=failed,bootstrap_worker_log_prefix_matches_original_pin=True,physical_decode_required=True,synthetic_only=True,no_Eye_access=True,awake_seconds=clock('verification_complete')))
 if __name__=='__main__':main()
