@@ -2,9 +2,9 @@
 from d83_1366_common import *
 import numpy as np, signal
 from scipy.optimize import linear_sum_assignment
-defs(ROOT/'scripts/rx1254_soft.py',{'sinkhorn','evidence','initialise'})
-defs(ROOT/'scripts/nh1266_soft.py',{'hard','anchors','model_banks','bootstrap','joint_step','joint_relax'})
-defs(ROOT/'scripts/tt1298_child.py',{'prepare'})
+defs(ROOT/'scripts/rx1254_soft.py',{'sinkhorn','evidence','initialise'},globals())
+defs(ROOT/'scripts/nh1266_soft.py',{'hard','anchors','model_banks','bootstrap','joint_step','joint_relax'},globals())
+defs(ROOT/'scripts/tt1298_child.py',{'prepare'},globals())
 def solve(ip,op,cap,seed):
     background();start=time.monotonic();p=read(ip);op=Path(op);child=None
     def remaining():return cap-(time.monotonic()-start)
