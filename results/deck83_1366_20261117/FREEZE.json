@@ -1,0 +1,75 @@
+{
+  "accept_rule": "legal full physical certificate, exact all-nine re-encryption, suffix conditional frozen4gram LM mean >= -2.46 in packet language",
+  "budget_per_restart": 1440,
+  "budget_reason": "Six matched calls (four plants plus two null) in three two-worker waves require <=1500s/call under75min pilot cap;1440 leaves180s for certificates and checkpoints. Rate-scaled1200s would be2378s and cannot fit the mandated controls. Finite negative is search failure only.",
+  "code": [
+    {
+      "bytes": 2258,
+      "path": "scripts/d83_1366_child.py",
+      "sha256": "8cb45e0f97cf925a8db782568ead3f9b97aae5f3aedcab09990172fede58cf66"
+    },
+    {
+      "bytes": 5562,
+      "path": "scripts/d83_1366_common.py",
+      "sha256": "05d6ed82248eb3e928a04a4afa205355b29c44067790151917aad7876dec8092"
+    },
+    {
+      "bytes": 1009,
+      "path": "scripts/d83_1366_audit.py",
+      "sha256": "c57d36d7dde4510f26265ed249cb1504c9686f6f98f0fc126fc17e3fe5a4f8de"
+    },
+    {
+      "bytes": 4066,
+      "path": "scripts/d83_1366_run.py",
+      "sha256": "23c24557f8177d73108f451632c6b45ffedb24184f38c4467a1488204efc9d5a"
+    }
+  ],
+  "diagnosis": "On noGO, run solver own name-only search with true moves on both languages under timed calls; Stage2 ladder skipped.",
+  "go": "Any75% plant endpoint accepted and >=1007/1027 correct. No certificates means no physical readable recovery; invalid projections reported only as diagnostics.",
+  "known": 766,
+  "lm": [
+    {
+      "bytes": 4415040,
+      "path": "generated/d83_1366/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/d83_1366/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  ],
+  "model": "L1249 n83 a27, supplied readers3j, names/moves unknown, reset each message",
+  "native": {
+    "bytes": 96504,
+    "path": "generated/d83_1366/search",
+    "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+  },
+  "seeds": {
+    "en75": [
+      1366201,
+      1366202,
+      1366203,
+      1366204
+    ],
+    "fi50": [
+      1366501,
+      1366502
+    ],
+    "fi75": [
+      1366301,
+      1366302
+    ],
+    "null75": [
+      1366401,
+      1366402
+    ]
+  },
+  "stage2": "Only onGO:FI50 two calls ifFI75pass; EN75 two extra calls ifEN75fail; null already two matched calls. Fresh handoff only if both languages accepted>=98% at same rung and null clean; create sealed unused alias-checked2EN2FI+null, launch nothing.",
+  "sweep_ratio": 0.5047055344265278,
+  "threads_each": 1,
+  "threshold": -2.46,
+  "total": 1027,
+  "utc": "2026-11-17T11:00:43.614131+00:00",
+  "workers": 2
+}
