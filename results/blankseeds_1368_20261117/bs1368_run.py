@@ -4,7 +4,14 @@ sys.dont_write_bytecode=True
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE'):os.environ[k]='1'
 import ast,collections,datetime as dt,hashlib,itertools,json,math,random,shutil,struct,subprocess,time
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[2];R=Path(__file__).resolve().parent;G=ROOT/'generated/bs1368';OLD=ROOT/'generated/bm1365';PY='/Users/vycdev/eyeloop/venv/bin/python'
+ROOT=Path(__file__).resolve().parents[2];SRC=Path(__file__).resolve().parent;R=SRC;G=ROOT/'generated/bs1368';OLD=ROOT/'generated/bm1365';PY='/Users/vycdev/eyeloop/venv/bin/python'
+if os.environ.get('BS1368_REPLAY_ROOT'):
+ replay=Path(os.environ['BS1368_REPLAY_ROOT']).resolve()
+ assert replay.is_relative_to(ROOT/'generated/bs1368/replays'),'Replay storage must be under generated/bs1368/replays.'
+ R=replay/'receipts';G=replay/'bulk';R.mkdir(parents=True,exist_ok=True)
+ for folder in ('inputs','outputs','tmp','cache'):(G/folder).mkdir(parents=True,exist_ok=True)
+ if not (R/'START.json').exists():
+  (R/'START.json').write_text(json.dumps(dict(start_utc=dt.datetime.now(dt.timezone.utc).isoformat(),start_awake=time.clock_gettime(time.CLOCK_UPTIME_RAW),cap_seconds=10800,stage0_cap_seconds=2100,one_worker=True,synthetic_only=True),indent=2)+'\n')
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def awake():return time.clock_gettime(time.CLOCK_UPTIME_RAW)
@@ -73,7 +80,7 @@ def setup():
  for lang in ('en','fi'):
   for ext in ('bin','npz'):shutil.copyfile(ROOT/f'generated/fb1367/lm_{lang}.{ext}',G/f'lm_{lang}.{ext}')
  for source,out in (('bs1368_refill.cpp','refill'),('bs1368_grade.cpp','grade')):
-  timed(['clang++','-O3','-std=c++17','-I',ROOT/'scripts',R/source,'-o',G/out],'build_'+out,120)
+  timed(['clang++','-O3','-std=c++17','-I',ROOT/'scripts',SRC/source,'-o',G/out],'build_'+out,120)
  write(R/'PINS.json',dict(inherited_freeze_sha256='4f4cc24f9833e34b7b02fb7bf4e2b0a7630eba97527bc2c3a692922fba01da56',freeze_base_commit='a2b702ed6',threshold=-2.46,protected_freeze_not_opened=True,pins=pins,builds=[pin(G/'refill'),pin(G/'grade')]))
  for plant in ('en0','fi0','en1','fi1'):
   p=read(OLD/'inputs'/(plant+'.json'));ans=read(OLD/'answers'/(plant+'.json'));assert legal(ans['key'],29,27) and physical(ans['plaintext'],ans['key'],29)==p['ciphertext'] and decrypt(p['ciphertext'],ans['key'],29,27)==ans['plaintext']
@@ -129,7 +136,7 @@ def grade(plant,tag,ip,files):
   assert sample['certified'] and sample['exact_reencrypt'] and abs(sample['suffix_mean']-float(row['suffix_mean']))<1e-10 and sample['accepted']==bool(int(row['accepted']))
  event('GRADES',tag=tag,plant=plant,**d,report=pin(report),per_text=pin(str(report)+'.csv'),unchanged_assess_sample=sample);return d
 def grader_check():
- common();timed(['clang++','-O3','-std=c++17','-I',ROOT/'scripts',R/'bs1368_grade.cpp','-o',G/'grade'],'rebuild_grade',120);checks=[]
+ common();timed(['clang++','-O3','-std=c++17','-I',ROOT/'scripts',SRC/'bs1368_grade.cpp','-o',G/'grade'],'rebuild_grade',120);checks=[]
  for plant in ('en0','fi0','en1','fi1'):
   ans=read(OLD/'answers'/(plant+'.json'));k=ans['key'];values=k['q']+sum(k['T'],[])+sum(ans['plaintext'],[]);bp=G/'outputs'/(plant+'_KNOWN.bin');bp.write_bytes(struct.pack('<dQ',0,1)+struct.pack('<'+'i'*len(values),*values));ip=serialize(plant,plant+'_KNOWN',1)
   d=grade(plant,plant+'_KNOWN',ip,[bp]);assert d['best_correct']==1027 and d['true_text_seen'] and d['distinct_texts']==1;checks.append(dict(plant=plant,**d))
@@ -186,7 +193,7 @@ def stage2():
  passed=correct>=3 and results['null_en0']['accepted_texts']==0
  checkpoint('STAGE2',status='DEV_PASS' if passed else 'DEV_FAIL',winner=arm,correct_plants=correct,results=results)
  if passed:
-  checkpoint('FRESH_HANDOFF',status='READY_NOT_RUN',family='L1249 p29 A27 supplied readers 7/16 449/1027 known; all row/name cells blank',arm=arm,binary=pin(G/'refill'),source=pin(R/'bs1368_refill.cpp'),seeds=SEEDS if arm=='seeded' else None,caps=([120]*8 if arm=='seeded' else [960]),threshold=-2.46,accept_rule='exact legal all-nine re-encryption; frozen suffix conditional 4gram mean >= -2.46; exactly one distinct accepted text across the arm',fresh_cases='2 EN + 2 FI from unused alias-checked works plus one matched shuffled-suffix null; create input-only packets and seal all answers before running; no fresh cases run here',grading='>=98% per plant plus proven legal ciphertext equivalence for every residual difference and exact all-nine re-encryption; at least 3/4; no accepted readable null',answers='sealed until all decoder outputs sealed; decoder never reads answers',command='Use serialize()/run()/grade() from this task with fresh input-only paths; grade only after all output seals. Freeze aliases, source pins, inputs, answer seals and budget before release.')
+  checkpoint('FRESH_HANDOFF',status='READY_NOT_RUN',family='L1249 p29 A27 supplied readers 7/16 449/1027 known; all row/name cells blank',arm=arm,binary=pin(G/'refill'),source=pin(SRC/'bs1368_refill.cpp'),seeds=SEEDS if arm=='seeded' else None,caps=([120]*8 if arm=='seeded' else [960]),threshold=-2.46,accept_rule='exact legal all-nine re-encryption; frozen suffix conditional 4gram mean >= -2.46; exactly one distinct accepted text across the arm',fresh_cases='2 EN + 2 FI from unused alias-checked works plus one matched shuffled-suffix null; create input-only packets and seal all answers before running; no fresh cases run here',grading='>=98% per plant plus proven legal ciphertext equivalence for every residual difference and exact all-nine re-encryption; at least 3/4; no accepted readable null',answers='sealed until all decoder outputs sealed; decoder never reads answers',command='Use serialize()/run()/grade() from this task with fresh input-only paths; grade only after all output seals. Freeze aliases, source pins, inputs, answer seals and budget before release.')
 def main():
  common()
  command=sys.argv[1]
@@ -194,5 +201,8 @@ def main():
  elif command=='grader_check':grader_check()
  elif command=='stage1':stage1()
  elif command=='stage2':stage2()
+ elif command=='config':
+  assert all((SRC/f).is_file() for f in ('bs1368_refill.cpp','bs1368_grade.cpp'))
+  print(json.dumps(dict(receipts=str(R),bulk=str(G),source=str(SRC),elapsed=clock('config'),solver_launched=False)))
  else:raise ValueError(command)
 if __name__=='__main__':main()

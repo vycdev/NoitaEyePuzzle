@@ -54,12 +54,16 @@ to the same evaluator record format. Optional binary logging changes recording
 overhead in the new arms; this is a budgeted decoder comparison, not an isolated
 measurement of ordering overhead or speed.
 
-Reproduce from repository root with Python 3.12, NumPy and clang++:
+Reproduce from repository root with the pinned open 1365/1367 inputs present,
+Python 3.12, NumPy and clang++. Choose a new replay directory each time:
 
+    export BS1368_REPLAY_ROOT="$PWD/generated/bs1368/replays/replay_001"
     /Users/vycdev/eyeloop/venv/bin/python -B results/blankseeds_1368_20261117/bs1368_run.py stage0
     /Users/vycdev/eyeloop/venv/bin/python -B results/blankseeds_1368_20261117/bs1368_run.py stage1
 
 Only after STAGE1 GO, run the same driver with `stage2`. All outputs belong
-under `generated/bs1368`; original packets, historical results and protected
-cases remain untouched. Delete no historical outputs. Reproduction must use
-a new task-owned output directory or preserve existing outputs before running.
+under the ignored replay directory, with a newly initialized three-hour clock;
+original packets, historical results and protected cases remain untouched.
+Do not run the historical closeout helper during a replay: it writes this
+task's report and pending row. Replay results already have their own stage
+receipts and per-text grades. Delete no historical outputs.
