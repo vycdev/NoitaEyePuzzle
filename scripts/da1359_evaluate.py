@@ -15,7 +15,12 @@ def seal():
             p=pin(ROOT/m['path'])
             if m['reused']:assert p==m['pin']
             else:assert p==next(r['output'] for r in panel['new'] if r['tag']==m['tag'])
-            members.append(dict(m,pin=p))
+            packet=read(ROOT/pp['packet']);out=read(ROOT/m['path'])
+            assert legal(out['key'],packet['n'],packet['a'])
+            projected=projection(packet,out['key'])
+            assert projected['text']==out['plaintext'] and abs(projected['objective']-out['objective'])<1e-7
+            assert abs(lm_score(out['plaintext'],packet['language'])-out['lm'])<1e-7
+            members.append(dict(m,pin=p,independent_key_text_objective_replay=True))
         panels.append(dict(pp,members=members))
     for i,s in enumerate(f['states']):
         assert pin(ROOT/s['state'])==s['state_pin'];assert pin(ROOT/s['packet'])==s['packet_pin']
