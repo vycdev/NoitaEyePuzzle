@@ -1,7 +1,73 @@
 {
-  "graded": 0,
-  "passes": 0,
-  "status": "RUNNING_SEALED",
-  "summary": "All four fresh plants and the matched null are sealed; input-only workers running; no fresh answer graded.",
-  "tracked_row": false
+  "awake_seconds": 14008.522173000034,
+  "graded": 3,
+  "next_task": "Complete the remaining sealed fresh cases under the unchanged1350 protocol, then grade the full cohort and null.",
+  "null": {
+    "any_certificate_seen": false,
+    "certified": false,
+    "pass_rule": true,
+    "readable": false,
+    "tag": "fresh_null_en",
+    "unknown_LM": -4023.211141864464,
+    "unknown_characters": 578,
+    "unknown_mean": -6.960572909800111
+  },
+  "passes": 1,
+  "rows": [
+    {
+      "LM": -4857.693716669091,
+      "LNS_cap": 1200,
+      "assigned_total_cap": 2400,
+      "certified": false,
+      "correct": 552,
+      "move_cells_right": 698,
+      "moves_right": 8,
+      "names_right": 14,
+      "pass_rule": false,
+      "plain_cap": 1200,
+      "plain_certificate": false,
+      "residuals_equivalent": false,
+      "tag": "fresh0_en",
+      "total_seconds": 2396.8589088330045
+    },
+    {
+      "LM": -4089.2702470680306,
+      "LNS_cap": 61.79892162501346,
+      "assigned_total_cap": 386.38506320799934,
+      "certified": false,
+      "correct": 772,
+      "move_cells_right": 753,
+      "moves_right": 20,
+      "names_right": 25,
+      "pass_rule": false,
+      "plain_cap": 325.38506320799934,
+      "plain_certificate": false,
+      "residuals_equivalent": false,
+      "tag": "fresh1_en",
+      "total_seconds": 383.7336214159732
+    },
+    {
+      "LM": -2362.4833400501348,
+      "LNS_cap": 301.1864898749627,
+      "assigned_total_cap": 385.03275270794984,
+      "certified": true,
+      "correct": 1027,
+      "move_cells_right": 745,
+      "moves_right": 20,
+      "names_right": 29,
+      "pass_rule": true,
+      "plain_cap": 324.03275270794984,
+      "plain_certificate": true,
+      "residuals_equivalent": true,
+      "tag": "fresh2_fi",
+      "total_seconds": 382.6609439169988
+    }
+  ],
+  "status": "PARTIAL_TIME_LIMIT",
+  "summary": "1/3 fresh plants meet>=1007 and exact ciphertext equivalence; null pass. All completed outputs were sealed before answer evaluation.",
+  "time_capped": true,
+  "tracked_row": false,
+  "unrun": [
+    "fresh3_fi"
+  ]
 }
