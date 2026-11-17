@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1346 -->
+## Daily summary — November 17, 2026, step 1346
+
+We tested the unchanged practice-puzzle solver with seven sixteenths of each message supplied.
+The saved replay and both language round trips passed, and the easier English control returned a complete readable synthetic answer.
+The pilot certified 0 of six English runs and 6 of six Finnish runs under the fixed time limit.
+The pilot missed its required threshold, so the fresh trials and shuffled control did not start.
+The real puzzle stayed untouched, and the next task is to establish a reliable fresh restart budget.
+<!-- END_DAILY_STEP1346 -->
+
 <!-- BEGIN_DAILY_STEP1345 -->
 ## Daily summary — November 17, 2026, step1345
 
@@ -29682,3 +29692,40 @@ The full museum interview was located, alongside a dated rune-promo candidate an
 No addition for EYE_FACTS: no new fact specifically about the Eyes was established. Existing owner 98%+proven-equivalence gate and all historical records remain unchanged; no shared ledger/map/README/AGENTS edit.
 
 NEXT: Transcribe and verify 23:24–1:56:03 of the museum interview for Eye-specific statements.
+
+
+<!-- FOLDED1346 notes/pending/step1339_IDEAS_ROWS.md 329a177d16661d7e7d92facc22b35f30cb40531b5eb3f60e459fe5995f2ba0d0 -->
+The small network learned unknown letters at 30.72% English and 36.18% Finnish, but all four selected legal starts equal the untrained control and both arms certify 0/4 development calls. The curve is flat, the median final lift is zero, the shuffled-ciphertext null has no valid decode, and this letter-proposal line closes without a long-job request or new tracked rung.
+
+|Date|Step/Tier|Idea|Result|Evidence|
+|---|---|---|---|---|
+|2026-11-16|1339/Tier1|LEARNSTART: generated-practice neural warm starts for L1249, p29, 25% known|NOTHING: 265,368 training sets; W/C identical starts and final counts; 0/4 certificates each; null 0 legal decodes; no fresh cohort or Eye input|notes/LEARNSTART_20261116.md; results/learnstart_1339_20261116/|
+
+|Date|Step|Solver|Family version|Known letters needed|Budget|
+|---|---|---|---|---|---|
+|2026-11-16|1339|LEARNSTART→1309/1283|L1249, p29, names unknown, readers supplied|No reduction: 25% 253/1027 development 0/4; fresh unrun|2 h training; 1,200 s/call; 2 workers|
+
+
+<!-- FOLDED1346 notes/pending/step1347_IDEAS_ROWS.md dcb0a9be72a90182cb1bf0dd11dee055d78e91d72423d851ae0a4d3c60e393e8 -->
+The 23 previously head-only public Purho repository histories and six control histories supplied no identified Eye plaintext, key or per-letter deck rule. The museum audio and model downloaded, but unavailable Metal access blocked transcription before the correctness control, leaving the untranslated interview open.
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Verdict | Numerical result / receipt |
+|---|---|---|---|---|---|
+| OA1347-R | Deleted or renamed public repository source contains an Eye encoder or natural key. | Letters map to 83 puzzle symbols, or each letter selects a deck permutation. | All eligible historical snapshots of the 23 repositories, six identical controls, text/table/path searches, source review and independent coverage replay. | NOTHING within reachable public text history; no family exclusion. | New: 3,287 commits / 7,084 text versions; controls: 1,223 eligible commits / 4,626 text versions; 0 identified real leads, 0 Eye trials. [Report](OUTSIDE_ASR_REPOS_20261117.md). |
+| OA1347-A | The untranslated museum interview supplies Eye plaintext, language, a key or a move rule. | Validated Finnish ASR, at least 20 matched control lines, then a specific Eye statement. | Step-local anonymous audio/model setup and attempted correctness-control pass. | UNCLEAR — runtime blocked, not an interview negative. | 77,793,956 audio bytes; 0/20 matched lines, 0 transcribed minutes; Eye hits/rates/quotes unmeasured because no Metal device is exposed. [Error](../results/outside_asr_1347_20261117/control_comparison.json). |
+
+NEXT: Test a one-thread CPU Finnish speech backend against the museum interview's first 23:24 before transcribing the remainder.
+
+
+<!-- BEGIN_RUNG716_1346 -->
+## Step 1346 — seven-sixteenths practice rung
+
+|Tier1 / ID|Hypothesis and expected observation|Test|Result and numerical scope|
+|---|---|---|---|
+|1346-CORRECT|The unchanged1298 binary and initialization replay exactly.|Byte-identical rebuild;2×9known-key round trips;seed1298001 at1006261proposals;Hamilton prefix check.|PASS;2054characters;449known;allkey/text/counterfields exact. [Report](RUNG716_20261117.md).|
+|1346-PILOT|Seven sixteenths is sufficient for at least4/12 certificates, with each language represented.|Same1338 four plants/three seeds each;1200s/restart;EN50 positive1298001.|STOP;EN0/6,FI6/6;positive1/1 exact;3/8 baseline0/6EN,1/6FI. Bounded solver result, no family exclusion.|
+|1346-FRESH|A frozen restart budget recovers≥3/4 fresh texts with legal ciphertext-equivalent residuals and unreadable null.|GO-gated2EN2FI+one suffix-shuffle null.|SKIPPED_RULE;0/0 graded; no new tracked row or owner/p83 credit. No job request.|
+|1346-SIZING|Measured restart rates can size a subsequent fresh campaign.|q=1−(1−p)^R;P≥3of4=q⁴+4(1−q)q³;target.8.|Pooled7/16R=3;stratifiedR=None;pooled3/8R=18. Independence/transfer assumptions; planning estimate only.|
+
+NEXT: Measure additional independent 7/16 restarts on the weaker language before sizing a four-case fresh job in lane 3.
+<!-- END_RUNG716_1346 -->

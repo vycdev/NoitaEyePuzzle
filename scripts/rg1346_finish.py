@@ -25,7 +25,7 @@ def audit():
     clock('final_audit_before')
     stage0=read(R/'STAGE0.json')
     assert pin(G/'search')==stage0['binary']
-    for receipt in stage0['pins']:assert pin(ROOT/receipt['path'])==receipt
+    for receipt in stage0['pins']+read(R/'DEPENDENCIES.json')['pins']:assert pin(ROOT/receipt['path'])==receipt
     seals={x['tag']:x['output'] for x in [json.loads(s) for s in (R/'SEALS.jsonl').read_text().splitlines()]}
     rec=[]
     for row in rows():

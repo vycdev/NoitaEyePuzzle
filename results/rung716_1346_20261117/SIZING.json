@@ -1,0 +1,24 @@
+{
+  "assumptions": "Independent restarts and fresh cases with the same success rates as reused plants; no null-failure penalty. Three seeds per plant are dependent source draws. Point estimates are planning diagnostics, not 80% confidence or a guaranteed fresh success rate.",
+  "formula": "q=1-(1-p)^R; P(at least3of4)=q^4+4(1-q)q^3; two-language formula e^2f^2+2(1-e)ef^2+2(1-f)fe^2",
+  "job_requested": false,
+  "language_rates": {
+    "en": 0.0,
+    "fi": 1.0
+  },
+  "pooled_R": 3,
+  "pooled_previous_probability": 0.73828125,
+  "pooled_probability": 0.921142578125,
+  "rate": 0.5,
+  "stratified_R": null,
+  "stratified_probability": null,
+  "three_eighths": {
+    "certified": 1,
+    "en": 0,
+    "fi": 1,
+    "pooled_R": 18,
+    "runs": 12
+  },
+  "worker_hours_four_cases": 4.0,
+  "worker_hours_four_cases_plus_one_null": 5.0
+}
