@@ -56,7 +56,7 @@ def run():
         frozen_validation_exact=True, raw_network_predictions_exact=True, known_key_checks=read(R / "SOLVER_CHECKS.json"),
         hand=dict(answer="1027 repeated a; glyph at position t is t modulo29 after every reset",
                   unknown_correct=direct_hand_correct, unknown_total=int(mask.sum()), metric_counter_exact=True),
-        no_eye_access=True, own_children_timed_and_reaped=True))
+        no_eye_ciphertext_access=True, own_children_timed_and_reaped=True))
     clock("replay_checkpoint")
 
 

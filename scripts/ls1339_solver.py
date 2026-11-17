@@ -72,10 +72,15 @@ def neural(p):
     from ls1339_network import Net, encode, mx
     frozen = read(os.environ.get("LS1339_WEIGHTS_FREEZE", str(R / "WEIGHTS_FREEZE.json")))
     assert pin(frozen["weights"]["path"]) == frozen["weights"]
+    for item in frozen.get("code", []) + frozen.get("language_tables", []):
+        assert pin(item["path"]) == item, ("FROZEN_SETTING_CHANGED", item["path"])
+    if "native" in frozen:
+        assert pin(frozen["native"]["path"]) == frozen["native"]
     model = Net()
     model.load_weights(frozen["weights"]["path"])
     features = [mx.array(x[None]) for x in encode(p["ciphertext"], p["crib"])]
-    scores = np.array(mx.log_softmax(model(features), axis=-1))[0]
+    logits = model(features)
+    scores = np.array(logits - mx.logsumexp(logits, axis=-1, keepdims=True))[0]
     result, offset = [], 0
     for n in L:
         result.append(scores[offset:offset + n])
@@ -86,13 +91,17 @@ def neural(p):
 
 
 def solve(tag, arm, cap=1200., label=None):
+    import signal
+    def interrupted(*_):
+        raise TimeoutError("OWN_SOLVER_CONTROLLER_TERMINATED")
+    signal.signal(signal.SIGTERM, interrupted)
     priority()
     clock("solver_arm_before_" + tag + "_" + arm)
     started = time.monotonic()
     remaining = lambda: cap - (time.monotonic() - started)
     p = read(G / "inputs" / (tag + ".json"))
-    label = arm if label is None else label
-    stem = G / "outputs" / (tag + "_" + label)
+    output_label = arm if label is None else label
+    stem = G / "outputs" / (tag + "_" + output_label)
     native_input(p, str(stem) + ".in")
     network, raw = neural(p) if arm == "W" else (None, None)
     tables = np.load(G / f'lm_{p["language"]}.npz')
@@ -120,7 +129,7 @@ def solve(tag, arm, cap=1200., label=None):
         certificate=certificate(p, out["key"], out["plaintext"]))
     assert out["seconds"] <= cap
     write(str(stem) + ".json", out)
-    write(R / ("SEAL_" + tag + "_" + label + ".json"), dict(output=pin(str(stem) + ".json"),
+    write(R / ("SEAL_" + tag + "_" + output_label + ".json"), dict(output=pin(str(stem) + ".json"),
         native=pin(str(stem) + ".native"), warm=pin(str(stem) + ".warm.json")))
     clock("solver_arm_checkpoint_" + tag + "_" + arm)
 

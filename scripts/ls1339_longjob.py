@@ -59,7 +59,7 @@ def run():
         if time.time() < state["deadline_epoch"]:
             progress(job, interrupted=True, checkpoint_samples=state["samples"])
             raise SystemExit(130)
-        freeze = dict(weights=pin(state["weights"]), optimizer=pin(state["optimizer"]),
+        freeze = dict(read(R / "WEIGHTS_FREEZE.json"), weights=pin(state["weights"]), optimizer=pin(state["optimizer"]),
                       protocol=pin(R / "TRAINING_PROTOCOL.json"), utc=dt.datetime.now(dt.timezone.utc).isoformat(),
                       samples=state["samples"], unchanged_network=True, unchanged_warm_solver=True)
         write(J / "WEIGHTS_FREEZE.json", freeze)

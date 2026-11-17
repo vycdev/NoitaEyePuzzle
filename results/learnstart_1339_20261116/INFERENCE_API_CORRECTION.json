@@ -1,0 +1,38 @@
+{
+  "development_answers_not_graded": true,
+  "error": "mlx.core.log_softmax does not exist in0.32.4",
+  "failed_before_key_fit_or_annealing": true,
+  "failed_launches": [
+    {
+      "bytes": 665,
+      "path": "generated/ls1339/tmp/inference_failed_en_1309001.log",
+      "sha256": "bfe7e0e5cb286982e749b2588eb0fc373ef96c6fde12356304a8bbf31e262ad9"
+    },
+    {
+      "bytes": 665,
+      "path": "generated/ls1339/tmp/inference_failed_en_1309002.log",
+      "sha256": "bfe7e0e5cb286982e749b2588eb0fc373ef96c6fde12356304a8bbf31e262ad9"
+    }
+  ],
+  "frozen_inference_4packet_checks": "PASS: exp(logprob) rows sum to1 within1e-5; no answer grading",
+  "old_freeze": {
+    "bytes": 1897,
+    "path": "results/learnstart_1339_20261116/WEIGHTS_FREEZE_API_SUPERSEDED.json",
+    "sha256": "2bcd3a392ead689b09ab2d5f95e612a32a9f374af088eee21d6367e3f85ab76a"
+  },
+  "original_solver_matches_superseded_freeze": true,
+  "original_solver_source": {
+    "bytes": 12262,
+    "path": "generated/ls1339/archive/solver_before_api_fix.py",
+    "sha256": "543038c3e8453c9648a3110ff95cf8f29ac2c8a23052dcc05913ca8fc3fb8f96"
+  },
+  "replacement": "logits - mx.logsumexp(logits,axis=-1,keepdims=True)",
+  "same_mathematical_log_probabilities": true,
+  "source_after": {
+    "bytes": 12304,
+    "path": "scripts/ls1339_solver.py",
+    "sha256": "62c95816e2a82c5cfd8b18fabde5a1ec48ed6a8dd6dd3e380b68cb2dcb7f7929"
+  },
+  "utc": "2026-11-16T23:13:23.719398+00:00",
+  "weights_unchanged": true
+}

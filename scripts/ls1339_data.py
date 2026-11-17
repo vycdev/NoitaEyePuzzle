@@ -185,36 +185,6 @@ def reserve():
             print("RESERVED_EN", title, len(body), flush=True)
         except Exception as error:
             attempts.append(dict(title=title, error=str(error)))
-    for bid in []:
-        if sum(b["language"] == "en" for b in books) >= 5:
-            break
-        if bid in prior["numeric"]:
-            continue
-        try:
-            url = f"https://www.gutenberg.org/cache/epub/{bid}/pg{bid}.txt"
-            path, page = fetch(url, f"PG{bid}.txt")
-            lo = re.search(r"\*\*\* START OF .*?\*\*\*", page)
-            hi = re.search(r"\*\*\* END OF .*?\*\*\*", page)
-            assert lo and hi, "NO_MARKERS"
-            header = page[:lo.start()]
-            assert re.search(r"^Language:\s*(.+)", header, re.M)[1].strip() == "English", "NOT_EN"
-            title = re.search(r"^Title:\s*(.+)", header, re.M)[1].strip()
-            assert norm(title) not in prior["titles"] and norm(title) not in prior["strings"], "TITLE_USED"
-            assert not re.search("poem|magazine|journal|history|manual|science|guide|dictionary|report|essays|biograph|papers|how to|craft|vol\\.", title, re.I), "NOT_PROSE"
-            mp, metadata = fetch(f"https://www.gutenberg.org/ebooks/{bid}", f"PG{bid}_metadata.html")
-            subjects = [html.unescape(re.sub("<[^>]+>", "", value)).strip()
-                for value in re.findall(r'<a[^>]*href="/ebooks/subject/[^>]*>(.*?)</a>', metadata, re.S)]
-            assert any(re.search("fiction|stories", value, re.I) for value in subjects), "NOT_NARRATIVE"
-            text = normalize(page[lo.end():hi.start()])
-            assert len(text) >= 12000, "SHORT"
-            bp = G / "books" / ("en_" + str(sum(b["language"] == "en" for b in books)) + ".txt")
-            bp.write_text(text)
-            books.append(dict(id="PG:" + str(bid), title=title, language="en", url=url,
-                raw=pin(path), metadata=pin(mp), PG_aliases=[bid], subjects=subjects, body=pin(bp)))
-            write(G / "sources_partial.json", dict(books=books, attempts=attempts))
-            print("RESERVED", bid, title, len(text), flush=True)
-        except Exception as error:
-            attempts.append(dict(id=bid, error=str(error)))
     assert len(books) == 10, "NEED_FIVE_UNUSED_ENGLISH_WORKS"
     for language in ("en", "fi"):
         for index, book in enumerate(b for b in books if b["language"] == language):
@@ -349,6 +319,26 @@ def isolation():
     clock("stage0_isolation_checkpoint")
 
 
+def restore_sources():
+    """Restore frozen choices, rather than selecting against a changed ledger."""
+    clock("restore_public_sources_before")
+    source = json.loads((R / "SOURCES.json").read_text())
+    rows = []
+    for book in source["books"]:
+        body_path = G / "books" / Path(book["body"]["path"]).name
+        if not body_path.exists():
+            raw_name = Path(book["raw"]["path"]).name
+            raw, page = fetch(book["url"], raw_name)
+            paragraphs = prose_paragraphs(page)
+            body = normalize("\n\n".join(value for value in paragraphs if len(value) > 160 and len(value.split()) > 25))
+            assert hashlib.sha256(body.encode()).hexdigest() == book["body"]["sha256"], ("FROZEN_PUBLIC_BODY_CHANGED", book["id"])
+            body_path.write_text(body)
+        assert hashlib.sha256(body_path.read_bytes()).hexdigest() == book["body"]["sha256"]
+        rows.append(dict(id=book["id"], restored=pin(body_path)))
+    write(R / "SOURCE_RESTORE.json", dict(status="PASS", rows=rows, frozen_roles_retained=True))
+    clock("restore_public_sources_checkpoint")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "sources":
         reserve()
@@ -356,3 +346,5 @@ if __name__ == "__main__":
         fast_check()
     elif sys.argv[1] == "isolation":
         isolation()
+    elif sys.argv[1] == "restore":
+        restore_sources()
