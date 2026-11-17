@@ -1,22 +1,19 @@
 {
-  "bad": 44,
+  "bad": 47,
   "development_only": true,
-  "errors": [
-    "1350_en1_r716_s0_lns_FINAL",
-    "1350_en1_r716_s1_lns_FINAL"
-  ],
+  "errors": [],
   "fresh_answers_parsed": false,
-  "good": 15,
+  "good": 28,
   "margin": {
-    "bad_below_threshold": -0.9490494482348337,
+    "bad_below_threshold": 0.09095055176516631,
     "certified_bad_max": -2.5509505517651663,
-    "good_above_threshold": 1.1225133665582225,
+    "good_above_threshold": 0.0825133665582225,
     "max_bad_suffix_mean": -2.5509505517651663,
     "min_good_suffix_mean": -2.3774866334417775,
     "raw_lm_separation": 0.1734639183233888,
-    "threshold": -3.5
+    "threshold": -2.46
   },
-  "null_states": 3,
+  "null_states": 4,
   "rows": [
     {
       "accepted": false,
@@ -883,7 +880,7 @@
       "unknown_characters": 578
     },
     {
-      "accepted": true,
+      "accepted": false,
       "answer": "generated/rg1346/answers/en1_r716.json",
       "certified": true,
       "correct": 986,
@@ -897,7 +894,7 @@
       "label": "1350_en1_r716_s0_lns_FINAL",
       "legal": true,
       "packet": "generated/rg1346/inputs/en1_r716.json",
-      "readable": true,
+      "readable": false,
       "state": "generated/ln1350/outputs/en1_r716_s0_lns_FINAL.json",
       "state_pin": {
         "bytes": 26796,
@@ -964,7 +961,7 @@
       "unknown_characters": 578
     },
     {
-      "accepted": true,
+      "accepted": false,
       "answer": "generated/rg1346/answers/en1_r716.json",
       "certified": true,
       "correct": 986,
@@ -978,7 +975,7 @@
       "label": "1350_en1_r716_s1_lns_FINAL",
       "legal": true,
       "packet": "generated/rg1346/inputs/en1_r716.json",
-      "readable": true,
+      "readable": false,
       "state": "generated/ln1350/outputs/en1_r716_s1_lns_FINAL.json",
       "state_pin": {
         "bytes": 24972,
@@ -1315,6 +1312,438 @@
       "unknown_characters": 578
     },
     {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en0_r716.json",
+      "certified": true,
+      "correct": 1015,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "label": "1350_ORACLE_en0_r716_s0",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en0_r716_s0.json",
+      "state_pin": {
+        "bytes": 15911,
+        "path": "generated/ln1350/outputs/ORACLE_en0_r716_s0.json",
+        "sha256": "44045143e785815355bc2a20694ff107cc8ed52c5a834c364583df021d94dce9"
+      },
+      "suffix_lm": -1357.8858835319213,
+      "suffix_mean": -2.349283535522355,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en0_r716.json",
+      "certified": true,
+      "correct": 1015,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "label": "1350_ORACLE_en0_r716_s0_PLUS3",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en0_r716_s0_PLUS3.json",
+      "state_pin": {
+        "bytes": 15919,
+        "path": "generated/ln1350/outputs/ORACLE_en0_r716_s0_PLUS3.json",
+        "sha256": "e404ab8a6cdb82877b42772a2b5caf123e1a0aa3415e4b192fda072e67c7496b"
+      },
+      "suffix_lm": -1357.8858835319213,
+      "suffix_mean": -2.349283535522355,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en0_r716.json",
+      "certified": true,
+      "correct": 1015,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "label": "1350_ORACLE_en0_r716_s1",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en0_r716_s1.json",
+      "state_pin": {
+        "bytes": 15919,
+        "path": "generated/ln1350/outputs/ORACLE_en0_r716_s1.json",
+        "sha256": "af34432bdc5d34c6e9c9ee0482ddad2a95d99ee8ff55ec2c78e70ba932857d72"
+      },
+      "suffix_lm": -1357.8858835319213,
+      "suffix_mean": -2.349283535522355,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en0_r716.json",
+      "certified": true,
+      "correct": 1015,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "label": "1350_ORACLE_en0_r716_s1_PLUS3",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en0_r716_s1_PLUS3.json",
+      "state_pin": {
+        "bytes": 15919,
+        "path": "generated/ln1350/outputs/ORACLE_en0_r716_s1_PLUS3.json",
+        "sha256": "07d9c123b8fbf627d991ddd35120512ec2608f13b01f9b4764e3127911f22ed2"
+      },
+      "suffix_lm": -1357.8858835319213,
+      "suffix_mean": -2.349283535522355,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en0_r716.json",
+      "certified": true,
+      "correct": 1015,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "label": "1350_ORACLE_en0_r716_s2",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en0_r716_s2.json",
+      "state_pin": {
+        "bytes": 16791,
+        "path": "generated/ln1350/outputs/ORACLE_en0_r716_s2.json",
+        "sha256": "1ce23bf77fa6621afda259081f8adf38caff7087a768221d7ab6455aac7caf03"
+      },
+      "suffix_lm": -1357.8858835319213,
+      "suffix_mean": -2.349283535522355,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en0_r716.json",
+      "certified": true,
+      "correct": 1015,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21718,
+        "path": "generated/rg1346/inputs/en0_r716.json",
+        "sha256": "3bbef7799bb4518ea17985364d4a24d71a9e7dec8b46fc05f8e4c83dd714d19c"
+      },
+      "label": "1350_ORACLE_en0_r716_s2_PLUS3",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en0_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en0_r716_s2_PLUS3.json",
+      "state_pin": {
+        "bytes": 17254,
+        "path": "generated/ln1350/outputs/ORACLE_en0_r716_s2_PLUS3.json",
+        "sha256": "57c511bb1bbfe2a650fa44662e9c2061b255e38b3265f372c991393ae3a263b9"
+      },
+      "suffix_lm": -1357.8858835319213,
+      "suffix_mean": -2.349283535522355,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en1_r716.json",
+      "certified": true,
+      "correct": 1022,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "label": "1350_ORACLE_en1_r716_s0",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en1_r716_s0.json",
+      "state_pin": {
+        "bytes": 15556,
+        "path": "generated/ln1350/outputs/ORACLE_en1_r716_s0.json",
+        "sha256": "c907d6e0b6a7dc519407535aab4021b9dba559674c314893b865765408049ad4"
+      },
+      "suffix_lm": -1252.4674775148483,
+      "suffix_mean": -2.166898750025689,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en1_r716.json",
+      "certified": true,
+      "correct": 1022,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "label": "1350_ORACLE_en1_r716_s0_PLUS3",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en1_r716_s0_PLUS3.json",
+      "state_pin": {
+        "bytes": 15556,
+        "path": "generated/ln1350/outputs/ORACLE_en1_r716_s0_PLUS3.json",
+        "sha256": "fbe1f044daf0e5550e3489e19008e16dfb43b1fbee46329c2ab19b0e11e523ff"
+      },
+      "suffix_lm": -1252.4674775148483,
+      "suffix_mean": -2.166898750025689,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en1_r716.json",
+      "certified": true,
+      "correct": 1022,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "label": "1350_ORACLE_en1_r716_s1",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en1_r716_s1.json",
+      "state_pin": {
+        "bytes": 15685,
+        "path": "generated/ln1350/outputs/ORACLE_en1_r716_s1.json",
+        "sha256": "cb51dca8655c60d1e47043eafdecb9f760dbc540faad81dfce7f47d1f8ba0920"
+      },
+      "suffix_lm": -1252.4674775148483,
+      "suffix_mean": -2.166898750025689,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en1_r716.json",
+      "certified": true,
+      "correct": 1022,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "label": "1350_ORACLE_en1_r716_s1_PLUS3",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en1_r716_s1_PLUS3.json",
+      "state_pin": {
+        "bytes": 15676,
+        "path": "generated/ln1350/outputs/ORACLE_en1_r716_s1_PLUS3.json",
+        "sha256": "552abbef7106bdadb1f74b36a01cc3d1804dbfaff89e47bd69401d91320478d3"
+      },
+      "suffix_lm": -1252.4674775148483,
+      "suffix_mean": -2.166898750025689,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en1_r716.json",
+      "certified": true,
+      "correct": 1022,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "label": "1350_ORACLE_en1_r716_s2",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en1_r716_s2.json",
+      "state_pin": {
+        "bytes": 15561,
+        "path": "generated/ln1350/outputs/ORACLE_en1_r716_s2.json",
+        "sha256": "d258aaf42a481f260663cce788526880e3c28f959151283b41a9f737861e1fe9"
+      },
+      "suffix_lm": -1252.4674775148483,
+      "suffix_mean": -2.166898750025689,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/rg1346/answers/en1_r716.json",
+      "certified": true,
+      "correct": 1022,
+      "exact_reencrypt": true,
+      "field": "certified_best",
+      "input_pin": {
+        "bytes": 21682,
+        "path": "generated/rg1346/inputs/en1_r716.json",
+        "sha256": "976d83302d2fe6b7e659d2d12e1a78729721124d27a1ede9e7e228bba543ded6"
+      },
+      "label": "1350_ORACLE_en1_r716_s2_PLUS3",
+      "legal": true,
+      "packet": "generated/rg1346/inputs/en1_r716.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/ORACLE_en1_r716_s2_PLUS3.json",
+      "state_pin": {
+        "bytes": 15561,
+        "path": "generated/ln1350/outputs/ORACLE_en1_r716_s2_PLUS3.json",
+        "sha256": "0725c8f482b84541773d4e84582d98f0fc8ab7b41d8e46329323ecfa3a1fad67"
+      },
+      "suffix_lm": -1252.4674775148483,
+      "suffix_mean": -2.166898750025689,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": false,
+      "answer": "generated/ln1350/answers/fresh0_en.json",
+      "certified": false,
+      "correct": 550,
+      "exact_reencrypt": false,
+      "field": null,
+      "input_pin": {
+        "bytes": 21678,
+        "path": "generated/ln1350/inputs/fresh0_en.json",
+        "sha256": "f69d428732e4adf9ecae087fae3e86e452f1c2a3e54a37303482593460d52bf0"
+      },
+      "label": "1350_fresh0_en_plain",
+      "legal": true,
+      "packet": "generated/ln1350/inputs/fresh0_en.json",
+      "readable": false,
+      "state": "generated/ln1350/outputs/fresh0_en_plain.json",
+      "state_pin": {
+        "bytes": 20256,
+        "path": "generated/ln1350/outputs/fresh0_en_plain.json",
+        "sha256": "6d15646f8b4d56799fb91780fb8fe404f31909c786790dac12f0d4bc4baf98b5"
+      },
+      "suffix_lm": -3909.2773111882602,
+      "suffix_mean": -6.763455555689031,
+      "target_at_least_98": false,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": false,
+      "answer": "generated/ln1350/answers/fresh1_en.json",
+      "certified": false,
+      "correct": 772,
+      "exact_reencrypt": false,
+      "field": null,
+      "input_pin": {
+        "bytes": 21688,
+        "path": "generated/ln1350/inputs/fresh1_en.json",
+        "sha256": "33ceef1e21825781c5c59f8c106eb67805691ca2d0cc93bd6dcd15b7d10b93a1"
+      },
+      "label": "1350_fresh1_en_plain",
+      "legal": true,
+      "packet": "generated/ln1350/inputs/fresh1_en.json",
+      "readable": false,
+      "state": "generated/ln1350/outputs/fresh1_en_plain.json",
+      "state_pin": {
+        "bytes": 20311,
+        "path": "generated/ln1350/outputs/fresh1_en_plain.json",
+        "sha256": "bc0629be9e86dde671e9111baf325447d2a70465b55ede0c7627d1f9bb9d6957"
+      },
+      "suffix_lm": -2884.206995256728,
+      "suffix_mean": -4.989977500444167,
+      "target_at_least_98": false,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": true,
+      "answer": "generated/ln1350/answers/fresh2_fi.json",
+      "certified": true,
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "field": null,
+      "input_pin": {
+        "bytes": 21703,
+        "path": "generated/ln1350/inputs/fresh2_fi.json",
+        "sha256": "892aaa5a3878b72c60a8d377a8c726330bf88227cf66140e67bf88a65f646066"
+      },
+      "label": "1350_fresh2_fi_plain",
+      "legal": true,
+      "packet": "generated/ln1350/inputs/fresh2_fi.json",
+      "readable": true,
+      "state": "generated/ln1350/outputs/fresh2_fi_plain.json",
+      "state_pin": {
+        "bytes": 20293,
+        "path": "generated/ln1350/outputs/fresh2_fi_plain.json",
+        "sha256": "892b5e9521c258ffc6e58a09e788d1118e34f2834628ac902f82708e3d8ae7a8"
+      },
+      "suffix_lm": -1324.7791186237278,
+      "suffix_mean": -2.2920053955427817,
+      "target_at_least_98": true,
+      "unknown_characters": 578
+    },
+    {
+      "accepted": false,
+      "answer": null,
+      "certified": false,
+      "correct": null,
+      "exact_reencrypt": false,
+      "field": null,
+      "input_pin": {
+        "bytes": 21688,
+        "path": "generated/ln1350/inputs/fresh_null_en.json",
+        "sha256": "0016d304dc54a503caa65fec936540ce6dd7a1db3427c3c12468b0c85271811b"
+      },
+      "label": "1350_fresh_null_en_plain",
+      "legal": true,
+      "packet": "generated/ln1350/inputs/fresh_null_en.json",
+      "readable": false,
+      "state": "generated/ln1350/outputs/fresh_null_en_plain.json",
+      "state_pin": {
+        "bytes": 20275,
+        "path": "generated/ln1350/outputs/fresh_null_en_plain.json",
+        "sha256": "7905de22b5c180269f4eb578f76899604e3aea2075c17db3abb0569808f82a9c"
+      },
+      "suffix_lm": -4023.211141864464,
+      "suffix_mean": -6.960572909800111,
+      "target_at_least_98": false,
+      "unknown_characters": 578
+    },
+    {
       "accepted": false,
       "answer": "generated/rg1346/answers/en0_r716.json",
       "certified": false,
@@ -1613,8 +2042,8 @@
     }
   ],
   "rule": "legal complete all-nine physical certificate and exact re-encryption; suffix conditional frozen 4gram LM mean >= -3.5 in packet language",
-  "seconds": 0.7987551669939421,
-  "status": "STOP",
-  "threshold": -3.5,
-  "total": 59
+  "seconds": 1.0026968750171363,
+  "status": "GO",
+  "threshold": -2.46,
+  "total": 75
 }

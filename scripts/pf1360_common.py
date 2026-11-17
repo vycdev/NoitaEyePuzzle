@@ -11,6 +11,7 @@ PY = '/Users/vycdev/eyeloop/venv/bin/python'; ABC = 'abcdefghijklmnopqrstuvwxyz 
 for name in ('tmp','cache','inputs','outputs','workerroots'):
     (G/name).mkdir(parents=True, exist_ok=True)
 R.mkdir(parents=True, exist_ok=True)
+(G/'.gitignore').write_text('*\n')
 os.environ.update(TMPDIR=str(G/'tmp'), TMP=str(G/'tmp'), TEMP=str(G/'tmp'), XDG_CACHE_HOME=str(G/'cache'), CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'), PYTHONDONTWRITEBYTECODE='1')
 def defs(path,names):
     src=Path(path).read_text()

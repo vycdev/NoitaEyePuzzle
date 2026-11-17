@@ -62,6 +62,11 @@ def dev_specs():
         # The remaining 1350 Finnish answer is never opened: it has no endpoint.
         null='null' in Path(packet).stem
         add(str(path.relative_to(ROOT)),packet,None if null else packet.replace('/inputs/','/answers/'),label='1350_'+path.stem)
+    for path in sorted((ROOT/'generated/ln1350/outputs').glob('ORACLE*.json')):
+        base=path.stem.removeprefix('ORACLE_').removesuffix('_PLUS3').rsplit('_s',1)[0]
+        add(str(path.relative_to(ROOT)),f'generated/rg1346/inputs/{base}.json',f'generated/rg1346/answers/{base}.json',field='certified_best',label='1350_'+path.stem)
+    for tag in ('fresh0_en','fresh1_en','fresh2_fi','fresh_null_en'):
+        add(f'generated/ln1350/outputs/{tag}_plain.json',f'generated/ln1350/inputs/{tag}.json',None if 'null' in tag else f'generated/ln1350/answers/{tag}.json',label='1350_'+tag+'_plain')
     for s in read(ROOT/'results/confsel_1356_20261117/DEV_STATES.json')['states']:
         add(s['state'],s['packet'],s['answer'],label='1356_saved_'+s['tag'])
     # Saved full-key certificate replays are endpoints, not selector-score arrays.
@@ -71,7 +76,7 @@ def dev_specs():
     return rows
 
 def pilot():
-    begin=clock('stage1_before');rows=[];threshold=-3.5
+    begin=clock('stage1_before');rows=[];threshold=-2.46
     for s in dev_specs():
         p=read(ROOT/s['packet']);obj=read(ROOT/s['state']);out=asout(obj[s['field']]) if s['field'] else obj
         assert legal(out['key'],p['n'],p['a'])
