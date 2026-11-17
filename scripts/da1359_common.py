@@ -27,11 +27,11 @@ defs(ROOT/'scripts/tq1283_replay.py',{'physical','projection'})
 defs(ROOT/'scripts/ln1350_run.py',{'lm_score','grade','asout','prefix','serialize'})
 defs(ROOT/'scripts/tq1283_child.py',{'parse','native_input'})
 defs(ROOT/'scripts/ln1350_lns.py',{'name_block','row_weights','block','readability'})
-def clock(stage,launch=False):
+def clock(stage,launch=False,solver=False,**kw):
     elapsed=time.monotonic()-read(R/'START.json')['start_monotonic']; free=shutil.disk_usage(ROOT).free
     event('CLOCK',dict(stage=stage,awake_seconds=elapsed,free_bytes=free))
     assert elapsed<14400,'FOUR_HOUR_CAP'
-    if launch: assert free>=6*1024**3,'DISK_BELOW_6_GIB'
+    if launch or solver: assert free>=6*1024**3,'DISK_BELOW_6_GIB'
     return elapsed
 def timed(args,tag,cap,cwd=ROOT):
     clock('launch_'+tag,True); beg=time.monotonic(); child=None
