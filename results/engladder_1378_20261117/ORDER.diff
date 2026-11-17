@@ -1,0 +1,27 @@
+--- scripts/el1378_refill.cpp
++++ scripts/el1378_decode.cpp
+@@ -374,14 +374,21 @@
+   }return outp;
+  }
+  int prefix_choice(){
++  // One input-only change: supplied-text frequency estimates unknown frequency.
++  // MRV within the most frequent observed letter; then original name/trace logic.
++  if(experiment=="frequent"){
++   int pick=-1,weight=-1,small=100;
++   for(int p=1;p<a;++p){if(!freq[p])continue;for(int r=0;r<n;++r){int v=ix(p,r),cnt=pc(d[v]);if(cnt<2)continue;
++    if(knownfreq[p]>weight||(knownfreq[p]==weight&&cnt<small)){pick=v;weight=knownfreq[p];small=cnt;}}}
++   if(pick>=0)return pick;
++  }
++
+   int bv=-1,sz=100;double score=-1;
+   // The same prefix MRV and needed-cell branching as the DFS control.
+   for(int p=1;p<a+1;++p){if(p<a&&!freq[p])continue;
+    for(int r=0;r<n;++r){int v=ix(p,r),cnt=pc(d[v]);if(cnt<2)continue;
+     double weight=(p<a?freq[p]+activity[p]:1.0);
+-    if(experiment=="frequent"&&p<a){weight=knownfreq[p];
+-     if(bv<0||weight>score||(weight==score&&cnt<sz)){sz=cnt;score=weight;bv=v;}}
+-    else if(experiment!="frequent"&&(cnt<sz||(cnt==sz&&weight>score))){sz=cnt;score=weight;bv=v;}
++    if(cnt<sz||(cnt==sz&&weight>score)){sz=cnt;score=weight;bv=v;}
+    }
+   }return bv;
+  }

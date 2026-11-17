@@ -1,0 +1,7 @@
+# ENGLADDER pre-run decision — step1378
+
+Diagnosis C: the English truth partial is stalled at depth32, ranks2–50, while all7,207 logged branches score zero unknown characters. Finnish reaches useful language evidence and returns exact truth. No Eye or fresh inputs are involved.
+
+ONE input-only change: Branch observed letters by descending frequency in the 449 supplied characters, with MRV within a letter; retain original name and needed-cell suffix branching after those rows are fixed. Diagnosis C exposes no English unknown-character S values to normalise. Frequent true rows unlock en0 and produce en1 certificates where supplied names do not; rare rows also solve en0, so the specific remedy remains uncertain and this uses the requested most-frequent-first fallback. True unknown-letter counts and oracle keys are excluded from decode inputs.
+
+Freeze: 900 s each on en0, en1, null_en0 and fi0, one worker, same 20,000 requested/256 MiB frontier, exact L1249 propagation, S tables, legal certificates and top-S selection; abstain at gap≤0.00533242767891994. No oracle components or logging truth file are supplied. Seal all outputs before grading. Pass plants at≥1,007/1,027 with every residual proven equivalent by legal all-nine re-encryption; null must produce no certificate or abstain; any returned text must fail frozen A27v3. No fresh run; handoff only if both English plants, fi0 and null pass.

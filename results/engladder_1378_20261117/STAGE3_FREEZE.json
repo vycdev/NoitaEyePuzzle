@@ -1,0 +1,38 @@
+{
+  "awake_seconds": 2911.4081684579724,
+  "binary": {
+    "bytes": 196808,
+    "path": "generated/el1378/decode",
+    "sha256": "ee14e133f2b3cb4b9820e0608c24629e1d45a4d3e750e07c215cccfc5c84ddf0"
+  },
+  "caps": {
+    "en0": 900,
+    "en1": 900,
+    "fi0": 900,
+    "null_en0": 900
+  },
+  "charged_before": 2538.631814581,
+  "description": "Branch observed letters by descending frequency in the 449 supplied characters, with MRV within a letter; retain original name and needed-cell suffix branching after those rows are fixed.",
+  "estimate": "Known-character empirical frequency estimates unknown-character frequency; ties use MRV then original alphabet/cell order.",
+  "fresh_run": false,
+  "frontier_bytes": 268435456,
+  "frontier_width": 20000,
+  "margin": 0.00533242767891994,
+  "mode": "frequent",
+  "note": {
+    "bytes": 1419,
+    "path": "results/engladder_1378_20261117/PRE_RUN_NOTE.md",
+    "sha256": "0b5e5321f0bcc7de41cff2f4e3af68984e7553debc0f3852b7fb011bd033a81d"
+  },
+  "oracle_evidence": "en0 all five rungs exact; en1 names0, top7 10103 certificates, top S1024/1027, truth rank3, gap.0021548736 -> abstain",
+  "oracle_input": false,
+  "reason": "Diagnosis C exposes no English unknown-character S values to normalise. Frequent true rows unlock en0 and produce en1 certificates where supplied names do not; rare rows also solve en0, so the specific remedy remains uncertain and this uses the requested most-frequent-first fallback. True unknown-letter counts and oracle keys are excluded from decode inputs.",
+  "source": {
+    "bytes": 29364,
+    "path": "scripts/el1378_decode.cpp",
+    "sha256": "0277f8cf5ec8d34b2440351b84a08a249e2ef54ec4d681a7a9e3142e120ed878"
+  },
+  "success": ">=1007/1027 and all-nine legal equivalence; clean null",
+  "tracker": false,
+  "utc": "2026-11-17T16:56:04.424236+00:00"
+}
