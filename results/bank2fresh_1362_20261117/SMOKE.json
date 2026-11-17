@@ -1,0 +1,199 @@
+{
+  "abrupt_coordinator_kill_guardian_reaped_worker": true,
+  "answers_opened": 0,
+  "cases": [
+    {
+      "attempts": [
+        {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/bf1362_job.py",
+            "--smoke-child",
+            "SMOKE_A"
+          ],
+          "ended_utc": "2026-11-17T08:36:21.047690+00:00",
+          "free_bytes_at_launch": 99532800000,
+          "guarded_child_summary": "results/bank2_fresh_1362/generated/SMOKE_A.attempt1.child.json",
+          "number": 1,
+          "outer_cap_seconds": 125,
+          "pid": 73251,
+          "returncode": 0,
+          "started_utc": "2026-11-17T08:34:49.994464+00:00",
+          "status": "done",
+          "wall_seconds": 91.04647333401954,
+          "worker_receipt": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/bf1362_job.py",
+              "--smoke-child",
+              "SMOKE_A"
+            ],
+            "ended_utc": "2026-11-17T08:36:20.416452+00:00",
+            "reason": "worker_exit",
+            "returncode": 0,
+            "tag": "SMOKE_A",
+            "wall_seconds": 90.31282275001286,
+            "worker_pid": 73254,
+            "worker_reaped": true
+          }
+        }
+      ],
+      "returncode": 0,
+      "seal": {
+        "bytes": 1943,
+        "path": "results/bank2_1358_20261117/FRESH_SEALED_SMOKE_A.json",
+        "sha256": "ae4385795def652b64abb4943e39f5814f992ca7f3c9a92911ef36ef9d583f6c"
+      },
+      "sealed_output": {
+        "bytes": 20214,
+        "path": "generated/b2_1358/outputs/fresh_SMOKE_A.json",
+        "sha256": "6f1763c69ab7c37a89d5154f217125df13200a60fb0d94853decfc74199d4558"
+      },
+      "status": "done",
+      "tag": "SMOKE_A",
+      "total_attempt_wall_seconds": 91.04647333401954,
+      "wall_seconds": 91.04647333401954
+    },
+    {
+      "attempts": [
+        {
+          "archived_paths": [
+            "generated/bf1362/interrupted/SMOKE_B/attempt1/generated/b2_1358/outputs/fresh_SMOKE_B_pool0.native_input",
+            "generated/bf1362/interrupted/SMOKE_B/attempt1/generated/b2_1358/inputs/SMOKE_B.in"
+          ],
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/bf1362_job.py",
+            "--smoke-child",
+            "SMOKE_B"
+          ],
+          "free_bytes_at_launch": 99532800000,
+          "guarded_child_summary": "results/bank2_fresh_1362/generated/SMOKE_B.attempt1.child.json",
+          "interruption": "previous_coordinator_ended",
+          "number": 1,
+          "observed_utc": "2026-11-17T08:36:28.495393+00:00",
+          "outer_cap_seconds": 125,
+          "pid": 73304,
+          "returncode": null,
+          "started_utc": "2026-11-17T08:36:21.055397+00:00",
+          "status": "interrupted",
+          "wall_seconds": 3.416177249979228,
+          "worker_receipt": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/bf1362_job.py",
+              "--smoke-child",
+              "SMOKE_B"
+            ],
+            "ended_utc": "2026-11-17T08:36:28.141426+00:00",
+            "reason": "parent_ended",
+            "returncode": -9,
+            "tag": "SMOKE_B",
+            "wall_seconds": 6.95144137495663,
+            "worker_pid": 73305,
+            "worker_reaped": true
+          }
+        },
+        {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/bf1362_job.py",
+            "--smoke-child",
+            "SMOKE_B"
+          ],
+          "ended_utc": "2026-11-17T08:37:58.967365+00:00",
+          "free_bytes_at_launch": 99532800000,
+          "guarded_child_summary": "results/bank2_fresh_1362/generated/SMOKE_B.attempt2.child.json",
+          "number": 2,
+          "outer_cap_seconds": 125,
+          "pid": 73308,
+          "returncode": 0,
+          "started_utc": "2026-11-17T08:36:28.502549+00:00",
+          "status": "done",
+          "wall_seconds": 90.45580929098651,
+          "worker_receipt": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/bf1362_job.py",
+              "--smoke-child",
+              "SMOKE_B"
+            ],
+            "ended_utc": "2026-11-17T08:37:58.813441+00:00",
+            "reason": "worker_exit",
+            "returncode": 0,
+            "tag": "SMOKE_B",
+            "wall_seconds": 90.17543433303945,
+            "worker_pid": 73309,
+            "worker_reaped": true
+          }
+        }
+      ],
+      "returncode": 0,
+      "seal": {
+        "bytes": 1939,
+        "path": "results/bank2_1358_20261117/FRESH_SEALED_SMOKE_B.json",
+        "sha256": "a4ac23e480da8a68b88b52bc8bc0f52f33e15314cdebc784ba6566963cf3252a"
+      },
+      "sealed_output": {
+        "bytes": 20214,
+        "path": "generated/b2_1358/outputs/fresh_SMOKE_B.json",
+        "sha256": "870623df6035f50552ba008fe2bca39c7066ea8f78867eec9ae9af9ccb93d8b7"
+      },
+      "status": "done",
+      "tag": "SMOKE_B",
+      "total_attempt_wall_seconds": 93.87198654096574,
+      "wall_seconds": 90.45580929098651
+    }
+  ],
+  "checkpoint": {
+    "bytes": 5313,
+    "path": "results/bank2_fresh_1362/generated/CHECKPOINT.json",
+    "sha256": "d45d458346f913d9e3e3d7a755b86c42f5982e39cd2ec2d5dcda33842a90df69"
+  },
+  "checkpoint_utc": "2026-11-17T08:37:59.190631+00:00",
+  "completed_case_unchanged": true,
+  "completed_third_restart_no_new_attempts": true,
+  "development_input": {
+    "bytes": 21859,
+    "path": "generated/rw1351/inputs/EN_a.json",
+    "sha256": "8c04f8237d826b2f5cc2b655ca35f2017f9154d463bbab398513d9063a8c989b"
+  },
+  "development_only": true,
+  "fresh_cases_started": 0,
+  "interrupted_case_restarted_from_seed": true,
+  "low_disk_refused": true,
+  "pipeline": "Unchanged frozen45s solve, two-step bank builder,3s recombination,45s warm polish; coordinator125s cap. Same EN_a input for both logical smoke cases; no fresh input in smoke copy.",
+  "progress": {
+    "bytes": 5368,
+    "path": "results/bank2_fresh_1362/generated/PROGRESS.json",
+    "sha256": "35e10633ea77cf3c09c2709c79285f51979b5d18748b8d70c386f3cd59725c5b"
+  },
+  "real_soft_checkpoint": {
+    "bytes": 188874,
+    "path": "generated/b2_1358/outputs/fresh_SMOKE_A_pool0.soft.npz",
+    "sha256": "a291fd41c5e9ace7b7d03a18edfd38f4783a42fe1465e75ab55c9146bdb501d6"
+  },
+  "result": {
+    "bytes": 5581,
+    "path": "results/bank2_fresh_1362/generated/RESULT.json",
+    "sha256": "29941dca1863872ce81f3066d6ed0d7e199e1774c084734c46c807c36a5d2e16"
+  },
+  "returncodes": [
+    -9,
+    0,
+    0
+  ],
+  "status": "PASS",
+  "workers_above_two_refused": true,
+  "wrapper": {
+    "bytes": 19194,
+    "path": "scripts/bf1362_job.py",
+    "sha256": "7176feb8a0dfc17d141ee2cd429652c8787bdf4cc0abba4d7a56d5c3cf2b15e6"
+  }
+}
