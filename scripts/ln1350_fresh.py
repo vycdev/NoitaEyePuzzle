@@ -14,9 +14,22 @@ def norm(x):return normalize(html.unescape(urllib.parse.unquote(str(x))).replace
 def fetch(url,name):
     clock('source_fetch');p=G/'books'/name
     if not p.exists():
-        req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (public prose puzzle research)'})
-        with urllib.request.urlopen(req,timeout=15) as response:p.write_bytes(response.read())
+        candidates=[url];bid=re.search(r'gutenberg.org/(?:cache/epub/|ebooks/|files/)(\d+)',url)
+        if bid:
+            ident=bid[1]
+            if re.search(r'/ebooks/\d+/?$',url):candidates.append(f'https://gutenberg.pglaf.org/cache/epub/{ident}/pg{ident}.rdf')
+            else:candidates.append('https://gutenberg.pglaf.org/'+'/'.join(ident[:-1])+'/'+ident+'/'+ident+'-0.txt')
+        last=None
+        for actual in candidates:
+            clock('source_fetch_attempt')
+            try:
+                req=urllib.request.Request(actual,headers={'User-Agent':'Mozilla/5.0 (public prose puzzle research)'})
+                with urllib.request.urlopen(req,timeout=15) as response:raw=response.read()
+                p.write_bytes(raw);event('FETCH',dict(requested=url,actual=actual,status='OK',bytes=len(raw),cache=pin(p)));break
+            except Exception as e:last=e;event('FETCH',dict(requested=url,actual=actual,status=type(e).__name__,error=str(e)))
+        else:raise last
     return p,p.read_text(encoding='utf-8-sig')
+
 def extract(raw,pg):
     if pg:
         lo=re.search(r'\*\*\* START OF .*?\*\*\*',raw);hi=re.search(r'\*\*\* END OF .*?\*\*\*',raw);assert lo and hi
@@ -117,7 +130,14 @@ def reserve():
             url=f'https://www.gutenberg.org/cache/epub/{bid}/pg{bid}.txt';rp,raw=fetch(url,f'PG{bid}.txt');head=raw.split('*** START OF')[0]
             assert re.search(r'^Language:\s*(.+)',head,re.M)[1].strip()=='English';title=re.search(r'^Title:\s*(.+)',head,re.M)[1].strip()
             assert not re.search('poem|magazine|journal|history|manual|science|guide|dictionary|report|essays|biograph|papers|how to|craft|vol\\.',title,re.I)
-            mp,mh=fetch(f'https://www.gutenberg.org/ebooks/{bid}',f'PG{bid}_meta.html');subjects=[html.unescape(re.sub('<[^>]+>','',v)).strip() for v in re.findall(r'<a[^>]*href="/ebooks/subject/[^>]*>(.*?)</a>',mh,re.S)]
+            mp,mh=fetch(f'https://www.gutenberg.org/ebooks/{bid}',f'PG{bid}_meta.html')
+            if mh.lstrip().startswith('<?xml'):
+                import xml.etree.ElementTree as ET
+                tree=ET.fromstring(mh);ns={'d':'http://purl.org/dc/terms/','r':'http://www.w3.org/1999/02/22-rdf-syntax-ns#','p':'http://www.gutenberg.org/2009/pgterms/'}
+                ebook=tree.find('p:ebook',ns);assert ebook is not None and ebook.attrib['{'+ns['r']+'}about'].rstrip('/').endswith('/'+str(bid))
+                subjects=[node.text or '' for node in tree.findall('.//d:subject//r:value',ns)]
+                canonical=ebook.findtext('d:title',default='',namespaces=ns);assert norm(title) in norm(canonical) or norm(canonical) in norm(title);title=canonical
+            else:subjects=[html.unescape(re.sub('<[^>]+>','',v)).strip() for v in re.findall(r'<a[^>]*href="/ebooks/subject/[^>]*>(.*?)</a>',mh,re.S)]
             assert any(re.search('fiction|stories',v,re.I) for v in subjects)
             accept(dict(id='PG:'+str(bid),title=title,language='en',url=url,raw=pin(rp),metadata=pin(mp),subjects=subjects,PG_aliases=[bid],provider_links=[]),extract(raw,True))
         except Exception as e:attempts.append(dict(id=bid,error=str(e)))
