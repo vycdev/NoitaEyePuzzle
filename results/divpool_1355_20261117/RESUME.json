@@ -1,0 +1,18 @@
+{
+  "FI_a_commands": [
+    "python -B scripts/dp1355_run.py pilot FI_a",
+    "python -B scripts/dp1355_run.py mainstage # only if pilotGO"
+  ],
+  "FI_a_worker_seconds": 3600,
+  "clock": "New owner/orchestrator task must supply a new task-owned clock/wrapper; preserve all frozen search settings, seeds, binaries and sealed EN outputs. Do not reset this task clock.",
+  "fresh_gate_run": false,
+  "reason": "Required FI_a fallback needs at least1800awake seconds on2workers; fewer remain inside the user50-minuteStage2cap.",
+  "recorded_utc": "2026-11-17T05:47:48.108858+00:00",
+  "reserved_cases_untouched": [
+    "EN_b",
+    "FI_b",
+    "1351 null"
+  ],
+  "stage2_remaining_seconds": 591.891153,
+  "status": "INCOMPLETE_STAGE2_TIME_LIMIT"
+}

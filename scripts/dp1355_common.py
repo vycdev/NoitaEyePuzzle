@@ -34,7 +34,7 @@ def run(cmd,label,timeout=120,**kw):
 
 def checkpoint(label):
  clock('checkpoint_'+label);dump('CHECKPOINT',dict(stage=label,utc=utc(),elapsed=clock(label+'_checkpoint')))
- owned=['scripts/dp1355_common.py','scripts/dp1355_stages.py','scripts/dp1355_diagnostic.cpp','scripts/dp1355_search.cpp','scripts/dp1355_run.py','results/divpool_1355_20261117','notes/DIVPOOL_20261117.md','notes/pending/step1355_IDEAS_ROWS.md']
+ owned=['scripts/dp1355_common.py','scripts/dp1355_stages.py','scripts/dp1355_diagnostic.cpp','scripts/dp1355_search.cpp','scripts/dp1355_run.py','scripts/dp1355_finish.py','scripts/dp1355_test.cpp','scripts/dp1355_exact.cpp','scripts/dp1355_verify.py','results/divpool_1355_20261117','notes/DIVPOOL_20261117.md','notes/pending/step1355_IDEAS_ROWS.md']
  owned=[p for p in owned if (ROOT/p).exists()]
  subprocess.run(['git','add','--',*owned],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
  subprocess.run(['git','diff','--cached','--check'],check=True)

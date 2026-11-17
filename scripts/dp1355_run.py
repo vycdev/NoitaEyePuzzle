@@ -81,7 +81,8 @@ def freeze():
 
 def pilot():
  tag=sys.argv[2];jobs=[dict(label=f'pilot_{tag}_{v}',args=['worker',tag,v,'3','600','pilot']) for v in ('TABOO','FORCE')]
- launch_jobs(jobs,'pilot_'+tag,1900)
+ jobs=[j for j in jobs if not (R/f"SEALED_pilot_{tag}_{j['args'][2]}.json").exists()]
+ if jobs:launch_jobs(jobs,'pilot_'+tag,1900)
  # Both arms sealed before any accuracy/coverage grade.
  clock('pilot_'+tag+'_grade');rows=[];fresh=set()
  p=read(paths(tag)[0]);a=read(paths(tag)[1]);old=paths(tag)[2]
@@ -93,7 +94,51 @@ def pilot():
   for k in range(3):
    path=G/f'outputs/pilot_{tag}_{variant}_{k}.json';out=read(path);union.update(correct_rows(p,a,out['key']));curve.append(len(union));grades.append(grade(tag,path))
   rows.append(dict(variant=variant,curve=curve,final_union=len(union),gain_over_historical=len(union)-len(base),gain_over_fresh_control=len(union)-ref,go=len(union)-ref>=3,grades=grades))
- dump('PILOT_'+tag,dict(tag=tag,graded_utc=utc(),base=len(base),fresh_control_union=ref,control_curve=[len(base)]*3,rows=rows,status='GO' if any(r['go'] for r in rows) else 'STOP',outputs_sealed_before_grades=True))
+ dump('PILOT_'+tag,dict(tag=tag,graded_utc=utc(),base=len(base),fresh_control_union=ref,control_curve=[len(base)]*3,fresh_control_grade=grade(tag,G/'outputs/control_EN_a.json') if tag=='EN_a' else None,rows=rows,status='GO' if any(r['go'] for r in rows) else 'STOP',outputs_sealed_before_grades=True))
+ if tag=='EN_a' and not any(r['go'] for r in rows):
+  sched=read(R/'STAGE2_SCHEDULING.json');remaining=(dt.datetime.fromisoformat(sched['deadline_utc'])-dt.datetime.now(dt.timezone.utc)).total_seconds()
+  if remaining<1800:
+   dump('RESUME',dict(status='INCOMPLETE_STAGE2_TIME_LIMIT',recorded_utc=utc(),reason='Required FI_a fallback needs at least1800awake seconds on2workers; fewer remain inside the user50-minuteStage2cap.',stage2_remaining_seconds=remaining,FI_a_worker_seconds=3600,FI_a_commands=['python -B scripts/dp1355_run.py pilot FI_a','python -B scripts/dp1355_run.py mainstage # only if pilotGO'],clock='New owner/orchestrator task must supply a new task-owned clock/wrapper; preserve all frozen search settings, seeds, binaries and sealed EN outputs. Do not reset this task clock.',reserved_cases_untouched=['EN_b','FI_b','1351 null'],fresh_gate_run=False))
  checkpoint('Stage 2 '+tag+' pilot sealed and graded')
+
+
+def mainworker():
+ priority();tag,variant=sys.argv[2:4];ps=paths(tag)[2][:];used=[];started=time.monotonic()
+ for k in range(5):
+  pilot=G/f'outputs/pilot_{tag}_{variant}_{k}.json'
+  if k<3 and pilot.exists():op=pilot
+  else:op=solve_variant(tag,variant,k,600,ps,f'main_{tag}_{variant}_{k}')
+  used.append(op);ps.append(op)
+ p=read(paths(tag)[0]);pool=poolfile(tag,ps,'main_'+tag);stem=G/f'outputs/recombine_{tag}';ni=Path(str(stem)+'.in');native_input(p,ni);seed=135580000+TAGS.index(tag)*1000
+ run([G/'recombine',ni,G/f'lm_{p["language"]}.bin',pool,stem,180,seed,str(stem)+'.receipt.json'],'recombine_'+tag,timeout=190)
+ assert read(str(stem)+'.receipt.json')['top_count']==2
+ solve=solver_functions();components=[]
+ for k in range(2):
+  native=Path(str(stem)+f'_top{k}.native');o=parse(native);o['certificate']=certificate(p,o['key'],o['plaintext']);dest=Path(str(stem)+f'_top{k}.json');write(dest,o);components.append(dest)
+  op=Path(str(stem)+f'_polish{k}.json');os.environ['TT1298_STARTED_MONO']=str(time.monotonic());solve(paths(tag)[0],op,300,seed+k+1,dest);components.append(op)
+ best=select(p,ps+components);out=read(best);out.update(selected_from=str(best.relative_to(ROOT)),variant=variant);final=G/f'outputs/{tag}_FINAL.json';write(final,out)
+ dump('MAIN_SEALED_'+tag,dict(sealed_utc=utc(),tag=tag,variant=variant,pool=pin(pool),new_outputs=[pin(v) for v in used],components=[pin(v) for v in components],final=pin(final),additional_worker_seconds=3780,worker_seconds_after_pilot=time.monotonic()-started,old_pool_reused=5400))
+
+def mainstage():
+ clock('stage3_start');pilots=[read(R/f'PILOT_{tag}.json') for tag in ('EN_a','FI_a') if (R/f'PILOT_{tag}.json').exists()];good=[(r['gain_over_fresh_control'],r['variant'],p['tag']) for p in pilots for r in p['rows'] if r['go']];assert good
+ # Larger pilot gain wins, TABOO tie, EN pilot tie. No answer-based row choices.
+ winner=sorted(good,key=lambda v:(-v[0],v[1]!='TABOO',v[2]!='EN_a'))[0][1]
+ dump('MAIN_FREEZE',dict(frozen_utc=utc(),winner=winner,cases=TAGS,restarts=5,restart_cap=600,recombination_cap=180,polish_caps=[300,300],per_case_additional_worker_seconds=3780,total_from_scratch_worker_seconds=9180,pilot_outputs_reused=True,control='Recorded1348 EN1=846/FI0=671;1351 EN_a=467/FI_a=561;0/4 certificates',go='At least2/4 certificates; dev only; freeze fresh gate but do not run',selection='Ciphertext certificate then unchanged objective; all four finals sealed before grading'))
+ assert 14400-clock('main_remaining')>7600+1500,'INSUFFICIENT_MAIN_TIME_WITH_25MIN_CLOSEOUT'
+ jobs=[dict(label='main_'+tag,args=['mainworker',tag,winner]) for tag in TAGS];launch_jobs(jobs,'main',7650)
+ checkpoint('Stage 3 all four final outputs sealed before grading')
+ rows=[]
+ for tag in TAGS:
+  p=read(paths(tag)[0]);a=read(paths(tag)[1]);seal=read(R/f'MAIN_SEALED_{tag}.json');assert seal['sealed_utc']<utc();ps=paths(tag)[2];union=set().union(*(set(correct_rows(p,a,read(op)['key'])) for op in ps));curve=[]
+  for v in seal['new_outputs']:
+   op=ROOT/v['path'];assert pin(op)==v;union.update(correct_rows(p,a,read(op)['key']));curve.append(len(union))
+  result=grade(tag,ROOT/seal['final']['path']);checks=[]
+  for v in [*seal['new_outputs'],*seal['components'],seal['final']]:
+   op=ROOT/v['path'];o=read(op);pr=projection(p,o['key']);assert pr['text']==o['plaintext'] and abs(pr['objective']-o['objective'])<1e-7;checks.append(dict(path=v['path'],projection_and_objective_exact=True))
+  rows.append(dict(tag=tag,coverage_curve=curve,union=len(union),final=result,replayed=checks))
+ wins=sum(v['final']['certified'] for v in rows);dump('MAIN',dict(status='GO' if wins>=2 else 'STOP',certified=wins,plants=4,control_certified=0,rows=rows,graded_utc=utc(),all_four_outputs_sealed_before_any_grade=True))
+ if wins>=2:
+  dump('FREEZE',dict(frozen_utc=utc(),dev_only=True,never_authorizes_Eye_run=True,family='29card L1249 A27, supplied readers, unknown names/moves,385/1027 supplied',pipeline=read(R/'PILOT_FREEZE.json'),main=read(R/'MAIN_FREEZE.json'),cases=['sealed1351 EN_b','sealed1351 FI_b','new alias-checked English plant','new alias-checked Finnish plant'],null='Matched shuffled suffix, same entire9180s pipeline; original1351 null remains sealed until later authorized gate',per_case_worker_seconds=9180,initial_pool_caps=[1200,1200,1200,600,600,600],diversity_caps=[600]*5,recombination=180,polish=[300,300],pass_rule='>=3/4 with>=1007correct, legal all-nine exact re-encryption, independent inverse, legal same-ciphertext residual witnesses; matched null uncertified/unreadable under frozenA27v3.',inputs='Retain1351 sealed hashes without opening inputs/answers; generate only two new alias-checked plants after source exclusions pinned; seal all outputs before grading.',fresh_started=False))
+ checkpoint('Stage 3 development verdict')
 
 if __name__=='__main__':globals()[sys.argv[1]]()

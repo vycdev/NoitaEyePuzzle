@@ -1,0 +1,9 @@
+{
+  "conditional": "If EN_a passes, proceed to main. If EN_a fails, the required full FI_a fallback cannot fit the remaining Stage2cap; record the exact time blocker and retain the frozen FI_a pilot instructions for a new authorized run. Do not claim the overall power check or four-plant main was completed.",
+  "correction": "The pilot_time field in PILOT_FREEZE described a per-language allowance; the user specifies50minutes for allStage2. Enforce the user total cap. No search constants, seeds, outputs, or solver budgets changed.",
+  "deadline_utc": "2026-11-17T05:57:40+00:00",
+  "recorded_utc": "2026-11-17T05:24:44.853560+00:00",
+  "resource_lower_bound": "Two languages each2variants x3calls x600s =7200worker-s; plus fresh600s control =7800worker-s. On2workers this needs>=3900awake seconds, exceeding3000even before sequential fallback.",
+  "stage2_cap_seconds": 3000,
+  "stage2_start": "2026-11-17T05:07:40+00:00"
+}
