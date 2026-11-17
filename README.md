@@ -1,11 +1,12 @@
 # Noita Eye Messages
 
-**FAIRGATE: baseline recovers 3/4 development texts; fresh gate blocked by read scope.** [Fair subtree scheduling](notes/FAIRGATE_20261117.md) passes the exhaustive and 284,812-expansion historical checks. Both fair en1 arms produced zero certificates, so the unchanged binary decoder is selected. Frozen R2 is unchanged; readable synthetic text appeared and the saved null stays clean. The complete public-work exclusion inventory is outside the named read paths, so no fresh plants were generated and no Eye recovery credit is claimed.
+**Fresh 7/16 practice gate FAIL, 0/4 pass, null clean.** The frozen decoder uses supplied readers and 449 known characters on a 29-card deck. The four new texts come from independently audited English and Finnish works. [FRESHGATE716 report](notes/FRESHGATE716_20261117.md)
 
-[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/fairgate_1386_20261117/)
+[Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/freshgate716_1389_20261117/)
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-17 / 1389|1378 binary plus R2, L1249, names unknown, 29 cards|7/16, 449/1,027|FAIL, 0/4 pass, null clean|1,200 s|
 |2026-11-17 /1386|unchanged1378_binary+R2; L1249, names unknown,29cards|7/16,449/1027|3/4 dev;null clean;fresh BLOCKED_READ_SCOPE|1200s fresh;900s dev|
 |2026-11-17 /1383|complete-row best-first plusR2; L1249, names unknown,29cards|7/16,449/1027|1/3 required;2/4 with FI1;null clean|900s|
 |2026-11-17 /1378|frequent-letter binary best-first; L1249,29cards|7/16,449/1027|exact en0/fi0; en1 none;nullclean|900s|
@@ -24,4 +25,8 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 - [FREQBANK](notes/FREQBANK_20261117.md): exact English and Finnish development recoveries at 3/8 known; another English cluster abstains; null clean.
 - [BANKRETRO](notes/BANKRETRO_20261117.md): mandatory stop for missing pinned banks; recovery and null outcomes remain unmeasured.
 
-NEXT: Complete the public-work exclusion audit under an explicit metadata allowlist and run the frozen decoder on five sealed fresh cases.
+- Step 1384 checked whether annealer row votes could guide complete W4 refill on the same half-known synthetic development plants. The physical comparison produced 0 vote-ordered certificates, while the original S-ranked comparison remains incomplete because its scoring files are outside the explicit read allowlist; no fresh or Eye run and no handoff occurred. [Step 1384](notes/ANNEALSEED_20261117.md)
+
+- The puzzle rules ruled out most of the English guesses for en1, and every true continuation survived. The language model left all nine of those continuations outside its top 20, so the planned decoding experiment stopped at the pilot. [Step 1390](notes/WORDCRIB_20261117.md)
+
+NEXT: Trace when the frozen search loses the planted move rows on the two failed English cases.

@@ -1,3 +1,29 @@
+## Daily summary — November 17, 2026
+
+We checked the same card-puzzle decoder against its earlier replay.
+We checked 50 prior source works and their alternate titles before choosing new English and Finnish books.
+0 of four practice cases met the full test.
+The decoder returned readable practice prose and the shuffled control stayed unreadable.
+Next we will check which search choices caused the program to miss known answers.
+
+<!-- BEGIN_FRESHGATE716_1389 -->
+## Step 1389 — FRESHGATE716
+
+|Date / Tier 1 / ID|Hypothesis and test|Result|
+|---|---|---|
+|2026-11-17 / 1389-REPLAY|The unchanged puzzle decoder preserves the first certificate and the fixed-key round trip.|PASS. First certificate and legal all-nine replay checked against frozen pins.|
+|2026-11-17 / 1389-SOURCES|Older plant sources and their aliases can be resolved from public-work metadata.|PASS. 50 work groups excluded.|
+|2026-11-17 / 1389-FRESH|The frozen decoder returns three equivalent 98% recoveries on four fresh mixed-language plants, with a clean null.|FAIL, 0/4 pass, null clean. 1/4 accuracy-and-equivalence returns. Capped cases leave the model unresolved.|
+
+|Date|Step|Solver|Version|Known|Fresh result|Budget per case|
+|---|---:|---|---|---|---|---|
+|2026-11-17|1389|1378 binary plus R2|L1249, names unknown, 29 cards|7/16|FAIL, 0/4 pass, null clean|1,200 s|
+
+[Report](FRESHGATE716_20261117.md) · [Receipts](../results/freshgate716_1389_20261117/)
+
+NEXT: Trace when the frozen search loses the planted move rows on the two failed English cases.
+<!-- END_FRESHGATE716_1389 -->
+
 <!-- BEGIN_DAILY_FAIRGATE_1386 -->
 ## Daily summary — November 17, 2026, step 1386
 
@@ -30381,3 +30407,23 @@ BANKRETRO stopped at the mandatory input-pin check: all five original 1362 banks
 |2026-11-17|1387|Input-only repair + root probing + frequency arm A; acceptance rule unselected|L1249, names unknown, 29 cards|3/8|UNMEASURED: 0/4 attempted; gate_null unmeasured; missing pinned bank inputs|1,200 s per decode planned; 0 s executed|
 
 NEXT: Restore and hash-verify the five original 1362 banks from their archived builder outputs, then rerun BANKRETRO on these same opened dev cases.
+
+
+<!-- Folded step1384_IDEAS_ROWS.md by FRESHGATE716 -->
+Step 1384 checked whether annealer row votes could guide complete W4 refill on the same half-known synthetic development plants. The physical comparison produced 0 vote-ordered certificates, while the original S-ranked comparison remains incomplete because its scoring files are outside the explicit read allowlist; no fresh or Eye run and no handoff occurred.
+
+|Date|Step|Tracked-number experiment|Model|Known|Development result|Budget|Evidence|
+|---|---:|---|---|---:|---|---|---|
+|2026-11-17|1384|annealer votes + exact refill|W4, names unknown, 29 cards|50%|V en:0,fi:0,null:0 certificates; frozen S-selection blocked by input allowlist; no handoff|900 s per plant|[Report](ANNEALSEED_20261117.md); results/annealseed_1384_20261117/|
+
+|Idea|Expected observation|Test|Tier 1 result|
+|---|---|---|---|
+|Use annealer per-letter row votes as exact refill child order.|Correct frequent rows rise early enough for certified ≥98% texts.|Three600s restarts per EN/FI plant, own null vote pool; complete900s V and300s hard-seed ladder; independent physical replay.|UNCLEAR for the requested frozen method: inherited S inputs forbidden; complete physical comparison recorded, no gate credit. NEXT: original S-ranked comparison with its tables explicitly allowlisted.|
+
+
+<!-- Folded step1390_IDEAS_ROWS.md by FRESHGATE716 -->
+| Date / Tier 1 / ID | Hypothesis, expected observation and test | Result and numerical scope |
+|---|---|---|
+| 2026-11-17 / Tier 1 / 1390 WORDCRIB | L1249, 29 cards, unknown names, supplied readers, 7/16 known. Rank boundary continuations using only frozen S, then propagate each proposed crib for at most 10 s. Advance at ≥90/180 en1 wrong refutations and ≥5/9 true top-20 ranks. | Threshold stop. Wrong refutations were en1 175/180, en0 128/180, and fi0 177/180. All 27 true continuations survived. True top-20 counts were 0/9, 1/9, and 0/9. The fixed-node en0 replay returned 1,022/1,027 under R2. Zero extended decode or null calls. See [WORDCRIB](WORDCRIB_20261117.md). |
+
+The puzzle rules ruled out most of the English guesses for en1, and every true continuation survived. The language model left all nine of those continuations outside its top 20, so the planned decoding experiment stopped at the pilot.
