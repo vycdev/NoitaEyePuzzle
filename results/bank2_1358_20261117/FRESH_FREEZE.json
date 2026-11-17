@@ -1,0 +1,198 @@
+{
+  "ascent_seconds": 180,
+  "bank_input_preparation": "Same input-only builder, accounted separately; full case outer cap6205s, no added native search allocation.",
+  "bank_rule": {
+    "bytes": 3742,
+    "path": "results/bank2_1358_20261117/BANK_FREEZE.json",
+    "sha256": "c3665b224440101c4cc4d423a6b8250d8a2d7467d4f0db12bf238f3791afa88b"
+  },
+  "before_new_source_selection_and_generation": true,
+  "binaries": {
+    "banks_tool": {
+      "bytes": 119992,
+      "path": "generated/b2_1358/banks_tool",
+      "sha256": "fb61b4377db28ce379503b772bd0959c8f1d12c80dc5c871dbcc21f7218df786"
+    },
+    "recombine": {
+      "bytes": 134744,
+      "path": "generated/b2_1358/recombine",
+      "sha256": "c0784526120dd08f6727320dfefa77b3437d2126a3f992358a6538c113f29587"
+    },
+    "search": {
+      "bytes": 96504,
+      "path": "generated/b2_1358/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    }
+  },
+  "cases": [
+    {
+      "answer_seal": {
+        "bytes": 20391,
+        "path": "generated/rw1351/answers/EN_b.json",
+        "sha256": "6b884bc84877abe46f7f0d6e46d0e17acc712c344a43b6c7f45d24b12c1c8347"
+      },
+      "input": {
+        "bytes": 21840,
+        "path": "generated/rw1351/inputs/EN_b.json",
+        "sha256": "710b8380d9fd24492d98de6d3b9a26b7574c3c0dc80f646b2ad46b5cca267e99"
+      },
+      "pool_seeds": [
+        135830000,
+        135830001,
+        135830002,
+        135830003,
+        135830004,
+        135830005
+      ],
+      "recombine_seed": 135840000,
+      "source": "1351 sealed unused plant",
+      "tag": "EN_b"
+    },
+    {
+      "answer_seal": {
+        "bytes": 20442,
+        "path": "generated/rw1351/answers/FI_b.json",
+        "sha256": "f987414e77fafc598c35c6f9e4107607be1b94d0911b0a7dcfcb55ec60b66365"
+      },
+      "input": {
+        "bytes": 21879,
+        "path": "generated/rw1351/inputs/FI_b.json",
+        "sha256": "4854056e896c67a51658c46fea7c904a86ef7023b008c4b815f9eea485bf4e6b"
+      },
+      "pool_seeds": [
+        135830100,
+        135830101,
+        135830102,
+        135830103,
+        135830104,
+        135830105
+      ],
+      "recombine_seed": 135840100,
+      "source": "1351 sealed unused plant",
+      "tag": "FI_b"
+    },
+    {
+      "key_seed": 135860200,
+      "language": "en",
+      "pool_seeds": [
+        135830200,
+        135830201,
+        135830202,
+        135830203,
+        135830204,
+        135830205
+      ],
+      "recombine_seed": 135840200,
+      "tag": "EN_c",
+      "text_seed": 135850200
+    },
+    {
+      "key_seed": 135860300,
+      "language": "fi",
+      "pool_seeds": [
+        135830300,
+        135830301,
+        135830302,
+        135830303,
+        135830304,
+        135830305
+      ],
+      "recombine_seed": 135840300,
+      "tag": "FI_c",
+      "text_seed": 135850300
+    },
+    {
+      "input": {
+        "bytes": 21859,
+        "path": "generated/rw1351/inputs/null.json",
+        "sha256": "44faee112e9f096c2ffbb4c29e0dfbfeb28a08ad4be526ec8365ce334a7a7f8f"
+      },
+      "pool_seeds": [
+        135830400,
+        135830401,
+        135830402,
+        135830403,
+        135830404,
+        135830405
+      ],
+      "recombine_seed": 135840400,
+      "source": "1351 sealed unused matched null",
+      "tag": "gate_null"
+    }
+  ],
+  "fresh_worker_source": {
+    "bytes": 17364,
+    "path": "scripts/b2_1358_fresh.py",
+    "sha256": "3ecaf33d2f1f40f5ec930dd2009374e2c9e6ccf31fb5086cf4b29b4da3e6ae34"
+  },
+  "frozen_utc": "2026-11-17T08:03:11.911550+00:00",
+  "gate_rule": "At least3/4 plants recover>=1007/1027, legal full all-nine forward/inverse/prefix certificate, every residual difference has a same-ciphertext equivalence witness;1351 null must be uncertified AND rejected by frozen A27v3. All fresh solver outputs sealed before aggregate answer reveal. No Eye authorization from this29-card practice gate.",
+  "generator": {
+    "bytes": 5666,
+    "path": "scripts/tq1283_model.py",
+    "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+  },
+  "keep_opaque_here": [
+    "FI_b answer",
+    "1351 null input/output"
+  ],
+  "key_generator": {
+    "bytes": 6435,
+    "path": "scripts/tq1283_common.py",
+    "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+  },
+  "language_models": [
+    {
+      "bytes": 4415040,
+      "path": "generated/b2_1358/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/b2_1358/lm_en.npz",
+      "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/b2_1358/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/b2_1358/lm_fi.npz",
+      "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+    }
+  ],
+  "model": "29-card L1249,A27, names/moves unknown, readers supplied,385/1027 known (3/8). Same source generator/geometry and original1348 framing.",
+  "nominal_solver_worker_seconds_per_case": 6180,
+  "polish_seconds": [
+    300,
+    300
+  ],
+  "pool_caps": [
+    1200,
+    1200,
+    1200,
+    600,
+    600,
+    600
+  ],
+  "public_framing_metadata": {
+    "bytes": 252692,
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "search_settings": {
+    "bytes": 9122,
+    "path": "results/bank2_1358_20261117/RUN_FREEZE.json",
+    "sha256": "aef1486d623ec7d3c08862da4733a3c4d805db5018575b8bdb789de6ee40c7cb"
+  },
+  "source_exclusion_snapshot": {
+    "bytes": 68674,
+    "path": "results/rowgate_1351_20261117/SOURCES.json",
+    "sha256": "0b5971bd0da856af4070458632b1900ee7305b8106f866921fe0a1fdc9eac68a"
+  },
+  "source_rule": "One English and one Finnish public Gutenberg work. Before plants: exclude IDs, normalized full titles and aliases, provider numeric aliases, body hashes, and normalized body hashes against the complete1351 source/exclusion snapshot and each other. Language verified from public header; if missing, Finnish ja/och check as1351. No author-independence claim. No forbidden task directories or long-job clone used.",
+  "threads": 1,
+  "workers": 2
+}
