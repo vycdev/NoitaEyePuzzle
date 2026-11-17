@@ -1,0 +1,63 @@
+{
+  "additional_paths": [
+    {
+      "path": "generated/fg1386/inputs/OFF_REPLAY_en0.txt",
+      "reason": "Frozen 1386 native reference packet, exact seal in SEAL_OFF_REPLAY_en0.json"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/el1378/inputs/DECODE_en0.txt",
+      "reason": "Frozen development puzzle input, pinned by R2 and step 1378"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/el1378/inputs/DECODE_en1.txt",
+      "reason": "Frozen development puzzle input, pinned by R2 and step 1378"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/el1378/outputs/ROUND_en0.json.texts.jsonl",
+      "reason": "Known-key control pinned by the step 1378 bulk manifest, used to annotate the trace"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/el1378/outputs/ROUND_en1.json.texts.jsonl",
+      "reason": "Known-key control pinned by the step 1378 bulk manifest, used to annotate the trace"
+    },
+    {
+      "path": "scripts/fg1389_run.py",
+      "reason": "1389 generation-freeze-pinned source consulted for native witness retention and frozen evaluator use"
+    },
+    {
+      "path": "generated/fg1386/outputs/OFF_REPLAY_en0.json.expansions.jsonl",
+      "reason": "Pinned fairgate reference output used for partial-prefix audit after watchdog reaped."
+    },
+    {
+      "path": "generated/fg1386/outputs/OFF_REPLAY_en0.json.certificates.jsonl",
+      "reason": "Pinned fairgate reference output used for partial-prefix audit after watchdog reaped."
+    }
+  ],
+  "administrative_checks": [
+    "AGENTS.md",
+    "data/research-map.json",
+    "scripts/build_research_map.py",
+    "tests/test_research_map.cjs",
+    "scripts/check_artifact_budget.py",
+    "research-map.html"
+  ],
+  "explicit_scopes": [
+    "results/freshgate716_1389_20261117",
+    "generated/fg1389",
+    "results/fairgate_1386_20261117 and frozen pins",
+    "results/engladder_1378_20261117 with exact pinned development inputs and scripts"
+  ],
+  "no_eye_data": true,
+  "no_other_lane_writes": true,
+  "no_private_fixture": true,
+  "task": "Revealed synthetic development plant diagnostics",
+  "unavailable_arms": [],
+  "utc": "2026-11-17T22:42:01.126611+00:00",
+  "writes": [
+    "generated/nc1392/",
+    "results/nodecost_1392_20261117/",
+    "scripts/nc1392_*",
+    "notes/NODECOST_20261117.md",
+    "notes/IDEAS.md and consumed notes/pending/*_IDEAS_ROWS.md"
+  ]
+}

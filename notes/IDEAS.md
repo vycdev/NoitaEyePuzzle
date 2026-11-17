@@ -1,3 +1,28 @@
+## Daily summary — November 17, 2026, step 1392
+
+We checked that the card-puzzle decoder and its scoring files still matched the earlier run.
+The supplied key reproduced all nine messages in the revealed English practice case.
+The earlier English reference returned exactly the 1,027 characters used to make it.
+The 20-minute cutoff left the full replay unfinished, so we stopped before measuring search cost or testing a faster decoder.
+Next we will give the fixed reference replay enough time to finish before tracing the search choices.
+
+<!-- BEGIN_NODECOST_1392 -->
+## Step 1392 — NODECOST
+
+|Date / Tier 1 / ID|Hypothesis and test|Result|
+|---|---|---|
+|2026-11-17 / 1392-CORRECT|Frozen replay reaches 284,812 expansions and reproduces the first reference certificate, with all nine messages passing a separate planted-key round trip.|UNCLEAR at the time cap. First certificate matched and replayed at 1,027/1,027. The round trip passed. Stage 0 stopped at 238,729 checkpointed expansions, with 239,014 logged branch records matching the prior run.|
+|2026-11-17 / 1392-TRACE|Trace planted branch departures and measure where node time goes on the revealed 7/16 cases.|Stopped at the Stage 0 replay requirement. No search trace, speed comparison, or longer decode ran.|
+
+|Date|Step|Solver|Version|Known fraction|Dev result|Budget|
+|---|---:|---|---|---|---|---|
+|2026-11-17|1392|Frozen 1378 binary|L1249, 29 cards, names unknown, readers supplied|7/16, 449/1,027|Reference first certificate 1,027/1,027, full order replay incomplete; step 1389 recovery and null untested|1,200 seconds for Stage 0|
+
+[Report](NODECOST_20261117.md) · [Receipts](../results/nodecost_1392_20261117/)
+
+NEXT: Give the frozen 284,812-node reference replay a dedicated 25-minute allowance and verify the complete order hash before tracing.
+<!-- END_NODECOST_1392 -->
+
 ## Daily summary — November 17, 2026
 
 We checked the same card-puzzle decoder against its earlier replay.
