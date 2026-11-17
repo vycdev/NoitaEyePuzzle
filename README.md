@@ -21,4 +21,7 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - [QRORB](notes/QRORB_20261117.md): expected URL plus7 remainder bits; residual noise and the saved comment provide no verified Eye link or extra text.
 
+- [FREQBANK](notes/FREQBANK_20261117.md): exact English and Finnish development recoveries at 3/8 known; another English cluster abstains; null clean.
+- [BANKRETRO](notes/BANKRETRO_20261117.md): mandatory stop for missing pinned banks; recovery and null outcomes remain unmeasured.
+
 NEXT: Complete the public-work exclusion audit under an explicit metadata allowlist and run the frozen decoder on five sealed fresh cases.

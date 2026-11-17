@@ -5,7 +5,7 @@ We tested sharing search time between early card moves on synthetic English and 
 The small exhaustive check, known-key controls, and unchanged-search replay all passed.
 The chosen decoder recovered at least 98 percent of 3 of four practice texts under the fixed selection rule.
 Readable synthetic text appeared and the saved shuffled control stayed unreadable, but the fresh test could not audit unused books within the permitted read paths.
-The next task is to complete that public-source audit and run the fresh comparison.
+We filed two finished reports from the other lanes, and the next task is to complete the public-source audit and run the fresh comparison.
 <!-- END_DAILY_FAIRGATE_1386 -->
 
 <!-- BEGIN_FAIRGATE_1386 -->
@@ -30352,3 +30352,33 @@ English full-blank search spends its budget expanding branches with no decoded u
 Report: notes/ENGLADDER_20261117.md. Receipts: results/engladder_1378_20261117/. Diagnostic development evidence only; no fresh-gate credit.
 
 NEXT: Test complete legal-row branching on en1, preserving the frozen S/margin and en0, fi0 and null controls.
+
+
+<!-- Folded step1385_IDEAS_ROWS.md after concurrent origin update; original hash in FAIRGATE HOUSEKEEPING.json. -->
+Frequency ordering with nogoods off returns EN_a and FI0 exactly at 3/8 known while the matched null returns no text. EN1/K23 supplies 12,031 legal texts all above 98%, but the frozen S gap forces abstention, so no fresh handoff or Eye run is authorized by this development result.
+
+|Date|Step|Tier|Solver|Setting|Known|Development result|Budget per call|
+|---|---:|---|---|---|---|---|---|
+|2026-11-17|1385|1|1381 probed-bank refill + exact 1378 frequency order; nogoods off|names unknown, 29 cards, L1249|3/8 (385/1,027)|EN_a 1027 exact; FI0 1027 exact; null 0 texts (UNSAT); EN1/K23 best 1027, top 1024, abstain on gap 0.001940; no fresh-gate credit|300s pilots;1,200s main caps (EN_a 673.6s, null 405.2s, FI0 1200.0s, EN1 504.0s)|
+
+Receipt: notes/FREQBANK_20261117.md; results/freqbank_1385_20261117/CALLS.json and STAGE3.json.
+
+NEXT: Test equivalence-aware acceptance for the 3/8 EN1/K23 certificate cluster, retaining FI0 and the null controls.
+
+
+
+<!-- Folded step1387_IDEAS_ROWS.md after concurrent origin update; original hash in FAIRGATE HOUSEKEEPING.json. -->
+# Step 1387 — pending Tier 1 rows
+
+BANKRETRO stopped at the mandatory input-pin check: all five original 1362 banks, five seed pools and 50 saved builder components are missing from the allowed lane-3 bulk directories, although all five answer-free puzzle packets match their 1372 hashes. No recovery or null result was measured, no readable text appeared, and no fresh-gate handoff was written.
+
+|Date|Step|Tier|Idea / scope|Status|Evidence|
+|---|---|---|---|---|---|
+|2026-11-17|1387|1|BANKRETRO: input-only repair + 1381 probing + 1385 arm A on the opened 1372 builder-made banks|BLOCKED: Stage 0(e), missing exact historical banks; no solver conclusion, gate credit or Eye run|[Report](BANKRETRO_20261117.md); [input audit](../results/bankretro_1387_20261117/INPUT_AUDIT.json)|
+
+|Date|Step|Solver|Model / information|Known fraction|Dev result on builder-made banks|Decode budget|
+|---|---|---|---|---|---|---|
+|2026-11-17|1387|Input-only repair + root probing + frequency arm A; acceptance rule unselected|L1249, names unknown, 29 cards|3/8|UNMEASURED: 0/4 attempted; gate_null unmeasured; missing pinned bank inputs|1,200 s per decode planned; 0 s executed|
+
+NEXT: Restore and hash-verify the five original 1362 banks from their archived builder outputs, then rerun BANKRETRO on these same opened dev cases.
+
