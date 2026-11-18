@@ -1,0 +1,223 @@
+--- fast.cpp
++++ refill.cpp
+@@ -14,6 +14,7 @@
+ #include <string>
+ #include <vector>
+ #include "nc1393_fast.h"
++#include "w4x1414_moves.h"
+ #include <set>
+ #include <memory>
+ #include <tuple>
+@@ -30,6 +31,42 @@
+ struct Stop{};
+ struct Solver{
+  bool rowcomplete=false, use_dfs=false, retainall=false;
++ bool wide_moves=false, all_keys=false;
++ double propagation_seconds=0, partial_seconds=0, certificate_seconds=0, output_seconds=0;
++ int planted_expanded_depth=-1, planted_expanded_emissions=-1;
++ int live_rank=-1, live_depth=-1, deepest_expanded_emissions=-1;
++ uint64_t planted_expansions=0;
++ void make_w4_catalogue(){
++  catalogue.resize(a);vector<bool> is_reader(n,false);
++  for(int r:readers)is_reader[r]=true;
++  vector<int> identity(n);iota(identity.begin(),identity.end(),0);
++  catalogue[0].push_back(identity);
++  for_each_w4_move(n,[&](const auto& row,const auto& inverse){
++   for(int x=1;x<a;++x){
++    int previous=(readers[x]+n-1)%n;
++    if(!is_reader[inverse[previous]])catalogue[x].push_back(row);
++   }
++  });
++ }
++ // Count exactly the known emissions independently traced by step 1379.
++ int prefix_emissions(){
++  int count=0;
++  for(size_t b=0;b<knowntext.size();++b){
++   array<int,32> pos,upto{};pos.fill(-1);
++   for(size_t t=0;t<knowntext[b].size()&&knowntext[b][t]>=0;++t){
++    int g=fullcipher[b][t];
++    if(pos[g]<0){Mask cell=d[ix(a,g,true)];if(pc(cell)!=1)break;pos[g]=bit(cell);}
++    while(upto[g]<int(t)){
++     int x=knowntext[b][upto[g]];Mask cell=d[ix(x,pos[g],true)];
++     if(pc(cell)!=1)break;
++     pos[g]=bit(cell);++upto[g];
++    }
++    if(upto[g]!=int(t)||pos[g]!=readers[knowntext[b][t]])break;
++    ++count;
++   }
++  }
++  return count;
++ }
+  uint64_t scored_enqueues=0,scored_characters=0,branch_nodes=0,propagated_children=0;
+  vector<int> legalrows(int x){vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
+  bool setrow(int x,int j){for(int r=0;r<n;++r)if(!assign(x,r,(catalogue[x][j][r]+1)%n))return false;return true;}
+@@ -56,7 +93,19 @@
+   for(size_t i=0;i<d.size();++i)if(!(d[i]&(Mask(1)<<truthvals[i])))return false;return true;}
+  string sequencehash(){auto ctx=sequence_ctx;unsigned char h[32];CC_SHA256_Final(h,&ctx);string s;const char*z="0123456789abcdef";for(auto c:h){s+=z[c>>4];s+=z[c&15];}return s;}
+  void observation_summary(){ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned<<"}\n";expansions.flush();}
+- int legalcount(int x){int count=0;for(const auto&row:catalogue[x]){bool ok=true;
++ int legalcount(int x){
++  int count=0;
++  if(wide_moves){
++   Mask required=0;const Mask* domains=d.data()+ix(x,0);
++   for(int r=0;r<n;++r)if(!(domains[r]&baseline_mask[r]))required|=Mask(1)<<r;
++   for(const auto&row:sparse_rows[x]){
++    if(required&~row.moved)continue;
++    int k=0;for(;k<row.changes;++k)if(!(domains[row.cells[k]]&row.targets[k]))break;
++    count+=k==row.changes;
++   }
++   return count;
++  }
++  for(const auto&row:catalogue[x]){bool ok=true;
+   for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}count+=ok;}return count;}
+  int n,a,support,states,enumlim; double cap; unsigned seed; bool restarts; bool branch_all=true;
+  Mask full; vector<Mask>d; vector<Link> links;vector<vector<int>> adj;
+@@ -115,7 +164,8 @@
+   return true;
+  }
+  void leaf(vector<int> flat={}){
+-  ++survivors;if(flat.empty())flat=key();if(keepall)solutions.push_back(flat);
++  W4Clock clock(wide_moves?&certificate_seconds:nullptr);
++  ++survivors;if(flat.empty())flat=key();if(keepall&&!all_keys)solutions.push_back(flat);
+   Key k;k.q.assign(flat.begin()+a*n,flat.end());k.t.resize(a,vector<int>(n));
+   for(int x=0;x<a;++x)for(int r=0;r<n;++r)k.t[x][r]=(flat[x*n+r]+n-1)%n;
+   Eval e=evaluate(k,true);
+@@ -123,6 +173,7 @@
+   int total=0,known=0;for(auto&row:fullcipher)total+=row.size();for(auto&row:knowntext)for(int x:row)known+=x>=0;
+   if(e.valid==total&&e.known==known){
+    if(direct(e.text,k)!=fullcipher)throw runtime_error("physical re-encryption failed");
++   if(all_keys&&keepall)solutions.push_back(flat);
+    ++certificates;if(firstcert<0)firstcert=elapsed();
+    if(seen_text.insert(packed(e.text)).second){
+     logcertificate(k,e);
+@@ -146,7 +197,7 @@
+  }
+  void logcertificate(const Key& k,const Eval& e){
+   double S=fullS(e.text),old=old_unknown(e.text),when=elapsed();uint64_t rank=seen_text.size();
+-  if(rowcomplete||retainall){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
++  if(rowcomplete||retainall||wide_moves){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
+   ofstream meta(out+".certificates.jsonl",ios::app);meta.precision(17);
+   meta<<"{\"rank\":"<<rank<<",\"seconds\":"<<when<<",\"S\":"<<S<<",\"old4\":"<<old<<",\"text_sha256\":\""<<texthash(e.text)<<"\"}\n";
+   if(retainall||saved.size()<1000||S>saved.back().S){
+@@ -262,6 +313,7 @@
+   return true;
+  }
+  bool propagate(){
++  W4Clock clock(wide_moves?&propagation_seconds:nullptr);
+   while(head<queue.size()){
+    int id=queue[head++];dirty[id]=0;++propops;
+    if((propops&255)==0){struct rusage ru{};getrusage(RUSAGE_SELF,&ru);if(ru.ru_maxrss>3ull*1024*1024*1024)throw runtime_error("RSS_3_GIB");if(elapsed()>=cap)throw Stop();}
+@@ -279,6 +331,19 @@
+  int fixed(){int z=0;for(int j=0;j<a;++j)for(int r=0;r<n;++r)z+=pc(d[ix(j,r)])==1;return z;}
+  vector<int> key(){vector<int>k;for(int j=0;j<a+1;++j)for(int r=0;r<n;++r)k.push_back(bit(d[ix(j,r)]));return k;}
+  void output(){
++  W4Clock clock(wide_moves?&output_seconds:nullptr);
++  if(wide_moves){
++   ofstream data(out+".w4.json.tmp");data.precision(17);
++   data<<"{\"propagation_seconds\":"<<propagation_seconds
++       <<",\"partial_seconds\":"<<partial_seconds<<",\"certificate_seconds\":"<<certificate_seconds
++       <<",\"output_seconds\":"<<output_seconds<<",\"planted_expansions\":"<<planted_expansions
++       <<",\"planted_expanded_depth\":"<<planted_expanded_depth
++       <<",\"planted_expanded_emissions\":"<<planted_expanded_emissions
++       <<",\"max_expanded_emissions\":"<<deepest_expanded_emissions
++       <<",\"queue_rank\":"<<live_rank<<",\"queue_depth\":"<<live_depth
++       <<",\"evicted_depth\":"<<truth_pruned<<"}\n";
++   data.close();rename((out+".w4.json.tmp").c_str(),(out+".w4.json").c_str());
++  }
+   observation_summary();
+   savecertificates();
+   string temp=out+".tmp";ofstream o(temp);o.precision(17);struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
+@@ -379,6 +444,7 @@
+  }
+  struct Partial{int need=-1,decided=0;double sum=0;bool bad=false;vector<vector<int>> text;};
+  Partial partial(){
++  W4Clock clock(wide_moves?&partial_seconds:nullptr);
+   Partial outp;
+   for(size_t b=0;b<fullcipher.size();++b){
+    vector<int> pos(n,-1),upto(n,0),body;
+@@ -441,10 +507,17 @@
+   };
+   enqueue(0,-1);
+   while(!frontier.empty()){
+-   if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
+-   if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
++   if(!wide_moves){
++    if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
++    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
++   }
+    int truthrank=-1,truthdepth=-1,truthdecided=-1;double truthpriority=0;
+    if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
++   if(wide_moves){
++    live_rank=truthrank;live_depth=truthdepth;
++    if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
++    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
++   }
+    auto it=prev(frontier.end());
+    // FAIRGATE: score ties share work across the first decision's subtrees.
+    // Scan in the historical order; that order resolves equal expansion counts.
+@@ -458,6 +531,15 @@
+    auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
++   if(wide_moves){
++    int emissions=prefix_emissions();
++    deepest_expanded_emissions=max(deepest_expanded_emissions,emissions);
++    if(current_true){
++     ++planted_expansions;
++     planted_expanded_depth=max(planted_expanded_depth,depth);
++     planted_expanded_emissions=max(planted_expanded_emissions,emissions);
++    }
++   }
+    int bv=prefix_choice();
+    if(bv<0){
+     Partial p=partial();if(p.bad){++invalid_suffixes;continue;}bv=p.need;
+@@ -486,6 +568,7 @@
+    ++branch_nodes;propagated_children+=legalchildren;
+    expansions.precision(17);expansions<<"{\"node\":"<<expanded<<",\"depth\":"<<depth<<",\"letter\":"<<bp<<",\"cell\":"<<br<<",\"inverse\":"<<inverse<<",\"children\":"<<legalchildren<<",\"legal_rows\":"<<rowcount<<",\"frontier\":"<<frontier.size()<<",\"truth\":"<<st->truth<<",\"truth_rank\":"<<truthrank<<",\"truth_depth\":"<<truthdepth<<",\"truth_decided\":"<<truthdecided<<",\"truth_priority\":"<<truthpriority<<",\"priority\":"<<st->priority<<",\"decided\":"<<st->decided<<",\"subtree\":"<<st->subtree<<"}\n";
+   }
++  if(wide_moves){live_rank=-1;live_depth=-1;}
+   exhaustive=beam_pruned==0;status=exhaustive?(survivors?"ALL":"UNSAT"):"BEAM_EXHAUSTED";
+  }
+ 
+@@ -495,13 +578,18 @@
+    for(int p=0;p<a+1;++p)for(int r=0;r<n;++r)rootdomains.push_back(d[ix(p,r)]);
+    output();if(!rootok){status="UNSAT";exhaustive=true;output();return;}
+    if(tracker||rowcomplete){ofstream f(out+".letters.json");f<<'[';for(int x=0;x<a;++x){if(x)f<<',';f<<"{\"letter\":"<<x<<",\"known_count\":"<<knownfreq[x]<<",\"prefix_transitions\":"<<freq[x]<<",\"catalogue_rows\":"<<catalogue[x].size()<<",\"root_legal_rows\":"<<legalcount(x)<<'}';}f<<"]\n";}
+-   trail.clear();if(use_dfs){complete_dfs(0);exhaustive=true;status=survivors?"ALL":"UNSAT";}else best_first();
++   trail.clear();
++   if(all_keys){
++    if(!wide_moves||!keepall||beam_width!=0)throw runtime_error("all-keys requires W4, uncapped queue and kept solutions");
++    legacy_dfs(0,UINT64_MAX);exhaustive=true;status=certificates?"ALL":"UNSAT";
++   }else if(use_dfs){complete_dfs(0);exhaustive=true;status=survivors?"ALL":"UNSAT";}else best_first();
+   }catch(Stop&){status="CAPPED";}output();
+  }
+  void read(string path){
+   ifstream in(path);in>>n>>a>>support>>cap>>enumlim>>seed>>restarts;full=(Mask(1)<<n)-1;rng.seed(seed);
+   vector<int>q(n),T(a*n);for(auto&v:q)in>>v;for(auto&v:T)in>>v;
+-  readers.resize(a);for(int x=0;x<a;++x)readers[x]=n*x/a;makecatalogue();
++  readers.resize(a);for(int x=0;x<a;++x)readers[x]=n*x/a;
++  if(wide_moves)make_w4_catalogue();else makecatalogue();
+   int edges,obs;in>>states>>edges>>obs;int np=a+states;d.assign(np*2*n,full);adj.resize(np);freq.assign(a,0);activity.assign(a,0);
+   for(int i=0;i<edges;++i){int b,c,x;in>>b>>c>>x;links.push_back({a+b,x,a+c});adj[a+b].push_back(i);adj[x].push_back(i);adj[a+c].push_back(i);++freq[x];}
+   dirty.assign(np+edges,0);
+@@ -529,10 +617,19 @@
+  }
+ };
+ int main(int argc,char**argv){if(argc<3)return 2;
++ if(string(argv[1])=="--list-w4"){
++  if(argc!=4)return 2;
++  int deck_size=stoi(argv[2]);if(deck_size<4||deck_size>29)return 2;
++  ofstream catalogue(argv[3]);
++  for_each_w4_move(deck_size,[&](const auto& row,const auto&){
++   for(int r=0;r<deck_size;++r)catalogue<<row[r]<<(r+1==deck_size?'\n':' ');
++  });
++  return catalogue?0:3;
++ }
+ #ifdef __APPLE__
+  pthread_set_qos_class_self_np(QOS_CLASS_BACKGROUND,0);
+ #endif
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else if(arg=="--w4")s.wide_moves=true;else if(arg=="--all-keys")s.all_keys=true;else return 2;}
+  try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}

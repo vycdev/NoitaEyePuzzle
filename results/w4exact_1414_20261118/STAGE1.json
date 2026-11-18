@@ -1,0 +1,50 @@
+{
+  "awake_seconds": 410.59718691703165,
+  "base_build": {
+    "bytes": 156536,
+    "path": "generated/nc1393/fast",
+    "sha256": "94efa73fc830de2580f1dc90eab7e13c763a5e0764ba58c23b90094771ab5dec"
+  },
+  "binary": {
+    "bytes": 173976,
+    "path": "generated/w4x1414/refill",
+    "sha256": "84028ae442f4637d8e284844209ba371b0c487083f89493a1d0a9c883320f247"
+  },
+  "deadline_awake_seconds": 3028.885320375033,
+  "exactness_checks": [
+    "STAGE1_PREFIX",
+    "STAGE1_TOY",
+    "STAGE1_CATALOGUE"
+  ],
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-Wno-deprecated-declarations"
+  ],
+  "free_bytes": 80281600000,
+  "materialized_source": {
+    "bytes": 36065,
+    "path": "generated/w4x1414/refill.cpp",
+    "sha256": "b6820aa5f907bd3b4a8f573aa6ee8684c991af087147d4ccfcc0b4a31bc12630"
+  },
+  "move_header": {
+    "bytes": 2297,
+    "path": "scripts/w4x1414_moves.h",
+    "sha256": "bf9ab6752d1f2f3d49ee0bcd0d244492110518a6d3c480f802a70b713b78f9ab"
+  },
+  "oracle": {
+    "correct": 1027,
+    "elapsed": 0.344020834,
+    "first_certificate_seconds": 0.339760917,
+    "messages": 9,
+    "wrong_elapsed": 0.297854834,
+    "wrong_prefix": "UNSAT"
+  },
+  "patch": {
+    "bytes": 12829,
+    "path": "scripts/w4x1414_decoder.patch",
+    "sha256": "de7eb975b025a0ec6f74fdf0de15b5c966fde3ef497b56b0b9e86589fbc93646"
+  },
+  "status": "PASS",
+  "utc": "2026-11-18T10:15:13.598518+00:00"
+}
