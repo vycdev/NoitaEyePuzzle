@@ -5,7 +5,7 @@ import resource
 import sys
 import time
 
-from pysat import pysolvers
+import pysolvers
 from pysat.card import CardEnc, EncType
 from pysat.solvers import Cadical300
 
