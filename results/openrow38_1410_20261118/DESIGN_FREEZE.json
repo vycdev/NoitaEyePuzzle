@@ -1,0 +1,389 @@
+{
+  "awake_seconds": 989.2380594169954,
+  "beams": {
+    "original": 20000,
+    "wider": 60000
+  },
+  "binaries": {
+    "bytes": 970,
+    "path": "results/openrow38_1410_20261118/BINARIES.json",
+    "sha256": "1929b23c51f342a3b13d44b36cab989a4165bace8644bb2c1d3277aae463b99d"
+  },
+  "branch": "Keep the original closed-row and naming priority. With those prefix cells fixed, resolve still-open crib rows by ascending letter. Use the trace's needed cell for suffix-only work. Filter all rows by current domains and exact replay of every known prefix position when reset names and other prefix moves are fixed. For up to 256 supported rows per node, enqueue Bridge rows first, then additions in inherited catalogue order. Over 256, use the original binary cell split without dropping rows. Beam score and frontier eviction are unchanged.",
+  "budget_per_beam_seconds": 1200,
+  "flags": "Zero-based nonzero letter with more than 16,384 Bridge eligible additions. Take at most two, ordered by descending eligibility then ascending letter.",
+  "guard": {
+    "bytes": 1231,
+    "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+    "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+  },
+  "no_flags": "Use the unmodified 1400 binaries with the Bridge bank.",
+  "panel": {
+    "EN_a": {
+      "bridge": {
+        "bytes": 1797601,
+        "path": "generated/bb1406/banks/EN_a_bridge.bank",
+        "sha256": "5c1b2fd527ecb2429716d351a9b9629eadf1c9fbaae660f4db2463a3e6d26030"
+      },
+      "build": {
+        "bytes": 6083,
+        "path": "results/bankbuild_1406_20261118/BUILD_EN_a.json",
+        "sha256": "a410e3519a96907341f9ee13aad7e33f3be636d1d74937d8e07c4ee59d597ba1"
+      },
+      "packet": {
+        "bytes": 21859,
+        "path": "generated/b2_1358/inputs/EN_a.json",
+        "sha256": "8c04f8237d826b2f5cc2b655ca35f2017f9154d463bbab398513d9063a8c989b"
+      }
+    },
+    "EN_b": {
+      "bridge": {
+        "bytes": 1729148,
+        "path": "generated/bb1406/banks/EN_b_bridge.bank",
+        "sha256": "5b18ab786194b014d5e9e44a227497dfbbc0d53249e462ee7f0f37209af79500"
+      },
+      "build": {
+        "bytes": 6077,
+        "path": "results/bankbuild_1406_20261118/BUILD_EN_b.json",
+        "sha256": "444ce0d3e00c1a06b30c11c2f1244fe1b75bdd60df09727ec04aec8af33726b7"
+      },
+      "packet": {
+        "bytes": 21840,
+        "path": "generated/rb1388/inputs/EN_b.json",
+        "sha256": "710b8380d9fd24492d98de6d3b9a26b7574c3c0dc80f646b2ad46b5cca267e99"
+      }
+    },
+    "EN_c": {
+      "bridge": {
+        "bytes": 2493836,
+        "path": "generated/bb1406/banks/EN_c_bridge.bank",
+        "sha256": "a1d6e6980cf26bd558af632d068818eda2877bcaf86994a764ca96f64cacbb74"
+      },
+      "build": {
+        "bytes": 6080,
+        "path": "results/bankbuild_1406_20261118/BUILD_EN_c.json",
+        "sha256": "24ee00aedfb36bbf3d3542246b9b1ebf628e46d1930151fe58d4b5b3acd24e03"
+      },
+      "packet": {
+        "bytes": 21834,
+        "path": "generated/bp1400/inputs/EN_c.json",
+        "sha256": "54e6d6c99fc47985da89917031757abae2bac7d2e5b76a7882547d6e1c050b2e"
+      }
+    },
+    "FI0": {
+      "bridge": {
+        "bytes": 1367171,
+        "path": "generated/bb1406/banks/FI0_bridge.bank",
+        "sha256": "5db8e1d94d416afe77dd7b3c3cfef3f4c4133f7e626db6b73016362555e2a9f9"
+      },
+      "build": {
+        "bytes": 6068,
+        "path": "results/bankbuild_1406_20261118/BUILD_FI0.json",
+        "sha256": "bb99807e5d9241259195fc75792ed2a23c958d736fe6f9d9002634e5bbaf10f3"
+      },
+      "packet": {
+        "bytes": 21835,
+        "path": "generated/b2_1358/inputs/FI0.json",
+        "sha256": "d7cdcb5c1d1b3d465b8fadb8247dfef9aeee5f7ba54653663a71ae2c24280872"
+      }
+    },
+    "FI_b": {
+      "bridge": {
+        "bytes": 1347767,
+        "path": "generated/bb1406/banks/FI_b_bridge.bank",
+        "sha256": "74f2a6ae529f47ec20295daf19c510b8fd4b0c960a883d636ef88b1601918813"
+      },
+      "build": {
+        "bytes": 6099,
+        "path": "results/bankbuild_1406_20261118/BUILD_FI_b.json",
+        "sha256": "c39c15faeec4933d904cac41e57d5b02828b6b2101abc47db8a75b86e3dbc23b"
+      },
+      "packet": {
+        "bytes": 21879,
+        "path": "generated/rb1388/inputs/FI_b.json",
+        "sha256": "4854056e896c67a51658c46fea7c904a86ef7023b008c4b815f9eea485bf4e6b"
+      }
+    },
+    "FI_c": {
+      "bridge": {
+        "bytes": 1302645,
+        "path": "generated/bb1406/banks/FI_c_bridge.bank",
+        "sha256": "57afe8bae69a9de2c659a7aea2b6a66da5df12458e295905027b35e28d94c9bd"
+      },
+      "build": {
+        "bytes": 6049,
+        "path": "results/bankbuild_1406_20261118/BUILD_FI_c.json",
+        "sha256": "87bdcf98b84ee3c36926287bae6ea4ca2688620cadbc0b6a19d66f82e115dfdf"
+      },
+      "packet": {
+        "bytes": 21853,
+        "path": "generated/rb1388/inputs/FI_c.json",
+        "sha256": "b1fee523e21f33269f87ba75d196f5a277c2d0c0f63c7c21c5d34625913965ab"
+      }
+    },
+    "Q25_EN": {
+      "bridge": {
+        "bytes": 2594937,
+        "path": "generated/bb1406/banks/Q25_EN_bridge.bank",
+        "sha256": "8c6cb2a2027eda7867c5c6214ddc9f2e03c72e8fc3ca09f534d344aec56015e3"
+      },
+      "build": {
+        "bytes": 5919,
+        "path": "results/bankbuild_1406_20261118/BUILD_Q25_EN.json",
+        "sha256": "b0bc304c354a9c51f94e39f34244b4f727ab0962d7b3b752269ba0cb7c942ad0"
+      },
+      "packet": {
+        "bytes": 22145,
+        "path": "generated/bb1406/inputs/Q25_EN.json",
+        "sha256": "032ec037ed61674a6a0860c1d4f09655a447b11e27738e21573a4c8f8a9e6c40"
+      }
+    },
+    "Q25_FI": {
+      "bridge": {
+        "bytes": 3226336,
+        "path": "generated/bb1406/banks/Q25_FI_bridge.bank",
+        "sha256": "61c4f659bd8bb211864c51e9101341230c94cadb1860766024f8017671e0d5e1"
+      },
+      "build": {
+        "bytes": 5919,
+        "path": "results/bankbuild_1406_20261118/BUILD_Q25_FI.json",
+        "sha256": "b18958d5c95b6426627a3693f39184db4546d887f24f49c1cffee3194a9b390d"
+      },
+      "packet": {
+        "bytes": 22161,
+        "path": "generated/bb1406/inputs/Q25_FI.json",
+        "sha256": "8b298716395bd84102914eed70970863c2b620496e7a4bd4a30c7f57f852712e"
+      }
+    },
+    "gate_null": {
+      "bridge": {
+        "bytes": 1853965,
+        "path": "generated/bb1406/banks/gate_null_bridge.bank",
+        "sha256": "2d58b789aca2f0ad18b002e54f68e2c2ad393fbc2c8243be290036cb7ae1a6bc"
+      },
+      "build": {
+        "bytes": 6122,
+        "path": "results/bankbuild_1406_20261118/BUILD_gate_null.json",
+        "sha256": "872cfe3f5ca34c8c6107a2c598465c6a8b96fa03f2ac628233605a33cdcecdcd"
+      },
+      "packet": {
+        "bytes": 21859,
+        "path": "generated/rb1388/inputs/gate_null.json",
+        "sha256": "44faee112e9f096c2ffbb4c29e0dfbfeb28a08ad4be526ec8365ce334a7a7f8f"
+      }
+    }
+  },
+  "preprocessing": "Apply the same 120 s crib-only Bridge singleton filter to both beams, passing its sound domains and using the original bank with OPEN supplements.",
+  "prior": {
+    "bytes": 1948,
+    "path": "results/bankport3_1400_20261118/PORTFOLIO_FREEZE.json",
+    "sha256": "c9806ff28dfeaf6f9baa35e72799b41ab5d34f12a4786043d1261d090c8eb590"
+  },
+  "quarter": {
+    "cases": [
+      "Q25_EN",
+      "Q25_FI",
+      "Q25_null"
+    ],
+    "minimum_remaining_seconds": 3600,
+    "null_method": "1404 matched ciphertext-suffix shuffle with unchanged prefixes, per-message suffix multiset and no adjacent equality.",
+    "null_parent": "Q25_EN",
+    "null_seed": 14102500,
+    "pool_caps": [
+      1200,
+      1200,
+      1200,
+      600,
+      600,
+      600
+    ],
+    "pool_seeds": [
+      14102510,
+      14102511,
+      14102512,
+      14102513,
+      14102514,
+      14102515
+    ]
+  },
+  "remaining_awake_seconds": 13410.761940583005,
+  "runtime": [
+    {
+      "bytes": 161608,
+      "path": "generated/rb1388/refill",
+      "sha256": "959ea99a79373196bc3b90109f1317c60a3ed4d0c0b2e9e5388b96044d9836be"
+    },
+    {
+      "bytes": 162568,
+      "path": "generated/bf1396/refill",
+      "sha256": "2672f00fd3086946d8d54ba9c8eb4e0c0dc8beb5d75cfbcc5ccc558def42618a"
+    },
+    {
+      "bytes": 96504,
+      "path": "generated/rb1388/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rb1388/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rb1388/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/rb1388/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/rb1388/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "selection": {
+    "cutoffs": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    },
+    "floor": -2.46,
+    "gap": 0.00533242767891994,
+    "guard": "worst_message",
+    "pool": "All verified certificates in original then wider emission order. Deduplicate by complete key.",
+    "rule": "R0"
+  },
+  "sources": [
+    {
+      "bytes": 5277,
+      "path": "scripts/op1410_common.py",
+      "sha256": "3408b205dc55489835bd813b5643fa1871b8e4183742f39ebedf2ba6e4053ebf"
+    },
+    {
+      "bytes": 10521,
+      "path": "scripts/op1410_support.py",
+      "sha256": "8f2890c544a903f8c9c320b4b09624ea2c450aa1db72a6719cd8a6fe1e22f5d0"
+    },
+    {
+      "bytes": 6464,
+      "path": "scripts/op1410_open.inc",
+      "sha256": "44d1c1095e9ccc1cbcba8c2ac5fe10d9922a031f8887cd77892c4f738c64b803"
+    },
+    {
+      "bytes": 2627,
+      "path": "scripts/op1410_compile.py",
+      "sha256": "1ca4f27d07c3fc38efd178d0fed786096355f568aed71a0abf2660d9be56906c"
+    },
+    {
+      "bytes": 18732,
+      "path": "scripts/op1410_portfolio.py",
+      "sha256": "85f4abe7aa7674c8760f0e696f6710d095ffe0be5e8d1ede8426eb7507b5e9d0"
+    },
+    {
+      "bytes": 7312,
+      "path": "scripts/op1410_quarter.py",
+      "sha256": "3f8707ce46e66758c7f37b27201e8be23f94d4fe43578c585027524195449bff"
+    },
+    {
+      "bytes": 35575,
+      "path": "scripts/fb1385_refill.cpp",
+      "sha256": "72ed035eaf90257c35bd147ba9f9ce92d9334f098a86e23c69de9d7987d42aa8"
+    },
+    {
+      "bytes": 38602,
+      "path": "scripts/bf1396_refill.cpp",
+      "sha256": "ff3580dd1a47dc7db3206460b05a89a9585f63ae8b3dda672a6a29b46da8567f"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 1471,
+      "path": "scripts/ng1381_support.h",
+      "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+    },
+    {
+      "bytes": 24825,
+      "path": "scripts/bp1400_run.py",
+      "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+    },
+    {
+      "bytes": 11515,
+      "path": "scripts/bp1400_build.py",
+      "sha256": "c4bc5dc247d68ab714220f0609242440a578065146dafc31f3b88e5645f7183d"
+    },
+    {
+      "bytes": 33211,
+      "path": "scripts/mc1383_run.py",
+      "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+    },
+    {
+      "bytes": 1543,
+      "path": "scripts/sl1403_rule.py",
+      "sha256": "13c6a5cb3355cde3faf205ca4b0a2b9cfbeff63396ce2e49d01a2c3981fd55f9"
+    },
+    {
+      "bytes": 2974,
+      "path": "scripts/gd1404_guard.py",
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "bytes": 24813,
+      "path": "scripts/fg1389_run.py",
+      "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+    },
+    {
+      "bytes": 19313,
+      "path": "scripts/bb1406_run.py",
+      "sha256": "222630e766af8a8cd3d59d580bc8a8d50371181cf3f1e7891633c717551a31ed"
+    },
+    {
+      "bytes": 3383,
+      "path": "scripts/bb1406_expand.cpp",
+      "sha256": "02c6490fd2dd2aca433ca91e2bed89f59735fe301199e8d8e76a6a7f7d7a00e7"
+    },
+    {
+      "bytes": 3494,
+      "path": "scripts/bb1406_probe.cpp",
+      "sha256": "559d2725843dddc039be21e1ae58a18d9daf3f34e23739b400e31a7bc647165f"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1298_child.py",
+      "sha256": "85dcb32be1b095cc159f8f90571c33618a3358ffe201cc9f64c5672431c399c3"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    }
+  ],
+  "stage3": [
+    "EN_c",
+    "EN_a",
+    "gate_null"
+  ],
+  "status": "FROZEN_BEFORE_DECODING",
+  "success": {
+    "all_messages_reencrypted": 9,
+    "null": "Both beams have an unpruned, completed endpoint and the guard abstains.",
+    "required_correct": 1007
+  },
+  "support": {
+    "bytes": 9268,
+    "path": "results/openrow38_1410_20261118/STAGE1.json",
+    "sha256": "6ccde01906754917ccab43de07e6d8c44e1fb74a9ead8a5d57e8519b85b19b2e"
+  },
+  "utc": "2026-11-18T08:59:15.242865+00:00",
+  "variant": "One delayed open-row variant in both beams. Keep all Bridge rows; expose the full legal catalogue for each flagged row and use it in exact domain propagation.",
+  "workers": 2
+}
