@@ -1,0 +1,77 @@
+--- fast1393.cpp
++++ fast29.cpp
+@@ -38,6 +38,13 @@
+  string experiment="unchanged"; uint64_t expansion_limit=0;
+  CC_SHA256_CTX sequence_ctx; ofstream expansions;
+  int truth_pruned=-1;
++ // Observations are never used for branching or scoring.
++ int cs_expanded_depth=-1,cs_queued_depth=-1;
++ void cs_observe(){
++  ofstream f(out+".planted.json");
++  f<<"{\"expanded_depth\":"<<cs_expanded_depth<<",\"queued_depth\":"<<cs_queued_depth
++   <<",\"pruned_depth\":"<<truth_pruned<<"}\n";
++ }
+  void loadtracker(const string& path){
+   CC_SHA256_Init(&sequence_ctx);expansions.open(out+".expansions.jsonl");
+   knownfreq.assign(a,0);for(const auto&row:knowntext)for(int x:row)if(x>=0)++knownfreq[x];
+@@ -146,6 +153,7 @@
+  }
+  void logcertificate(const Key& k,const Eval& e){
+   double S=fullS(e.text),old=old_unknown(e.text),when=elapsed();uint64_t rank=seen_text.size();
++  if(rank==1){ofstream first(out+".first.json");first.precision(17);keyjson(first,k,e);first<<'\n';}
+   if(rowcomplete||retainall){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
+   ofstream meta(out+".certificates.jsonl",ios::app);meta.precision(17);
+   meta<<"{\"rank\":"<<rank<<",\"seconds\":"<<when<<",\"S\":"<<S<<",\"old4\":"<<old<<",\"text_sha256\":\""<<texthash(e.text)<<"\"}\n";
+@@ -264,7 +272,7 @@
+  bool propagate(){
+   while(head<queue.size()){
+    int id=queue[head++];dirty[id]=0;++propops;
+-   if((propops&255)==0){struct rusage ru{};getrusage(RUSAGE_SELF,&ru);if(ru.ru_maxrss>3ull*1024*1024*1024)throw runtime_error("RSS_3_GIB");if(elapsed()>=cap)throw Stop();}
++   if((propops&255)==0){struct rusage ru{};getrusage(RUSAGE_SELF,&ru);if(ru.ru_maxrss>4ull*1024*1024*1024)throw runtime_error("RSS_4_GIB");if(elapsed()>=cap)throw Stop();}
+    bool ok;if(id<int(adj.size()))ok=perm(id);else{auto l=links[id-adj.size()];ok=composition(l.b,0,l.f,0,l.c,0)&&composition(l.f,1,l.b,1,l.c,1);}
+    if(!ok){clearq();return false;}
+   }clearq();
+@@ -434,6 +442,7 @@
+    scored_enqueues+=p.decided>0;scored_characters+=p.decided;
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+    st->truth=truthcompatible();st->subtree=subtree;
++   if(st->truth)cs_queued_depth=max(cs_queued_depth,depth);
+    st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
+    frontier.insert(std::move(st));
+    if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
+@@ -444,7 +453,7 @@
+    if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
+    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
+    int truthrank=-1,truthdepth=-1,truthdecided=-1;double truthpriority=0;
+-   if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
++   // Depth is logged without scanning the frontier for observational ranks.
+    auto it=prev(frontier.end());
+    // FAIRGATE: score ties share work across the first decision's subtrees.
+    // Scan in the historical order; that order resolves equal expansion counts.
+@@ -456,6 +465,7 @@
+     }
+    }
+    auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   if(st->truth)cs_expanded_depth=max(cs_expanded_depth,depth);
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+    int bv=prefix_choice();
+@@ -471,7 +481,7 @@
+    int y=bit(opts),baseline=inverse?(br+n-1)%n:(br+1)%n;
+    if(bp<a&&support<n&&(opts&(Mask(1)<<baseline)))y=baseline;
+    size_t mark=trail.size();
+-   int legalchildren=0,rowcount=tracker&&bp<a?legalcount(bp):-1;
++   int legalchildren=0,rowcount=-1;
+    if(rowcomplete&&bp<a){
+     auto rows=legalrows(bp);rowcount=rows.size();
+     for(int j:rows){if(elapsed()>=cap)throw Stop();bool ok=setrow(bp,j);
+@@ -532,7 +542,7 @@
+ #ifdef __APPLE__
+  pthread_set_qos_class_self_np(QOS_CLASS_BACKGROUND,0);
+ #endif
+- struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
++ struct rlimit memlimit{4ull*1024*1024*1024,4ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+  for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
+- try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}
++ try{s.read(argv[1]);s.run();s.cs_observe();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}

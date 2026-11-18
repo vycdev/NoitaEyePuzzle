@@ -1,0 +1,219 @@
+{
+  "awake_seconds": 1051.0276302080601,
+  "code": [
+    {
+      "bytes": 4103,
+      "path": "scripts/cs1423_audit.cpp",
+      "sha256": "a94bb5d1f7176fa1eb57bcd1ee3511474cb6ddc002ce07df4a4ef90726c724d6"
+    },
+    {
+      "bytes": 4109,
+      "path": "scripts/cs1423_build.py",
+      "sha256": "c9cb6a0833ff7689473f3c87ad3ce2aa30f2c2a9c3799eb3744cbb15bc7edcc7"
+    },
+    {
+      "bytes": 6984,
+      "path": "scripts/cs1423_capacity.patch",
+      "sha256": "d63fda200aba1528a1681197eb3abd612e3506ca28996ed12b89081a97aff604"
+    },
+    {
+      "bytes": 14047,
+      "path": "scripts/cs1423_close.py",
+      "sha256": "6d04ba28232f523ce13f0810925f54857dcb5274f1634f07ac6ce2932176a7c2"
+    },
+    {
+      "bytes": 5592,
+      "path": "scripts/cs1423_fast.h",
+      "sha256": "0e77ba72856606b1f6194fe3876ad52fd44fa4115519f2604132cf4f989c3ab3"
+    },
+    {
+      "bytes": 5226,
+      "path": "scripts/cs1423_observe29.patch",
+      "sha256": "0ea99e02857c1fc3d9f4387aa9e40f45ceb14ec97ec61d64a9cf814f3f371f8a"
+    },
+    {
+      "bytes": 11928,
+      "path": "scripts/cs1423_packets.py",
+      "sha256": "815e0162089983bd04a42872bef0d8a80b62a750a9bfe103424f5744563cf852"
+    },
+    {
+      "bytes": 20122,
+      "path": "scripts/cs1423_run.py",
+      "sha256": "f6d0d35a5d9f3aebe01556c59d0733ff2415f63ad6d894956ee94189f9a3dce3"
+    },
+    {
+      "bytes": 5739,
+      "path": "scripts/cs1423_runtime.py",
+      "sha256": "b7286e83f2198c2856589e394ebc005e6862a6b6dd98cdcbbe6350540acb7f2e"
+    }
+  ],
+  "decoder": {
+    "beam_width": 20000,
+    "binary": {
+      "bytes": 156440,
+      "path": "generated/cs1423/fast43",
+      "sha256": "1a2534b0f1ad0c09ab1de75964ddfad11c07a2c7aee7014a379a156f0d79acd3"
+    },
+    "branch_order": "frequent",
+    "control_binary": {
+      "bytes": 156632,
+      "path": "generated/cs1423/fast29",
+      "sha256": "d6167255e7cf00b654fd06485b4a8d0ca30aa6f75c5bbb4b4272c0092bd7c0b9"
+    },
+    "observer": "true key feeds only root move counts and max visited/queued compatible depth",
+    "restarts": 0,
+    "score": "pinned 1393 S and LM",
+    "seed": "historical 1315 seed labels; flag-off best-first never draws RNG",
+    "solver_disk_floor_bytes": 6442450944,
+    "timing": "one native child at a time, 8 seconds reap grace",
+    "watchdog_rss_bytes": 4294967296
+  },
+  "framing": {
+    "en_fi_43_known": 766,
+    "en_fi_43_prefixes": [
+      73,
+      76,
+      87,
+      75,
+      102,
+      92,
+      88,
+      89,
+      84
+    ],
+    "fi_29_known": 449,
+    "fi_29_prefixes": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ],
+    "initial_deck": "unknown names, reset per message",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "readers": "supplied standard bank, floor(n*letter/27)",
+    "rows": "identity for letter zero, other legal rows unknown"
+  },
+  "free_bytes": 69632000000,
+  "grading": {
+    "correct_required": 1007,
+    "equivalence": "Independent legal all-nine re-encryption for the selected key and the planted key; report disagreement positions.",
+    "first": "First distinct certificate, independently replayed.",
+    "pass_rule": "3 of 4 plant runs at >=1007 under R2 and null abstention under both rules. Count distinct plant inputs separately.",
+    "primary": "Frozen 1419 R2, descending five-gram, encounter order on ties, top 20 consensus and <=2% spread with four-gram floor -2.46.",
+    "report_only": "Frozen 1419 C1: R2 or guarded R0 using frozen language floors."
+  },
+  "inherited": [
+    {
+      "bytes": 2052,
+      "path": "results/selectfi_1419_20261118/PROTOCOL.json",
+      "sha256": "11e21d17006859ce160ba7640646963bf982ce838fe23756d8491711edfc5622"
+    },
+    {
+      "bytes": 195001,
+      "path": "results/select38_1403_20261118/SELECTION_FREEZE.json",
+      "sha256": "61392b963a0e6eaadf50719ebebe9eee3f654cf3e8cc2768fc03116281414443"
+    },
+    {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    {
+      "bytes": 4440,
+      "path": "results/guard38_1404_20261118/GUARD_DESIGNS.json",
+      "sha256": "860e37c6d600ea7ec0287a4e6cf2706d01c88388846522b19652fa02d0f4a6d0"
+    },
+    {
+      "bytes": 614,
+      "path": "results/guard38_1404_20261118/SELECTION.json",
+      "sha256": "45dc38edca62b79d7a02fc8afffee4bd90b37f054c00038c6f624bf69775111c"
+    },
+    {
+      "bytes": 1712,
+      "path": "results/nodecost2_1393_20261117/GRADE_decode_fi1_1200.json",
+      "sha256": "25e5d9cca60f9484b745e3aa01a07050601266c7ac2905f51f02b647df0e02a7"
+    },
+    {
+      "bytes": 10757,
+      "path": "scripts/sf1419_common.py",
+      "sha256": "65b30a73d9b96c62a0aaa06e4519a67b5ad4b246792005f8a30b3cc8783d364d"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 2974,
+      "path": "scripts/gd1404_guard.py",
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "bytes": 24825,
+      "path": "scripts/bp1400_run.py",
+      "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+    }
+  ],
+  "label": "PROTOCOL",
+  "model": "L1249",
+  "panel": {
+    "close_reserve_seconds": 120,
+    "drop_order": [
+      "1315004",
+      "1315003"
+    ],
+    "null": {
+      "maximum_draws": 100000,
+      "rule": "Shuffle pooled 261 hidden symbols with Python Random, preserve prefix, redistribute by original lengths, take first draw without adjacent equalities including the seam",
+      "seed": 1423099,
+      "template": "1315001"
+    },
+    "null_budget_seconds": 600,
+    "order": [
+      "1315001",
+      "1315002",
+      "null_1423099",
+      "1315003",
+      "1315004"
+    ],
+    "plant_budget_seconds": 1800
+  },
+  "pilot": {
+    "budget_seconds": 600,
+    "continue_if": "43-card R2 certifies >=1007/1027, or max expanded planted depth at 43 cards is at least half the observed 29-card depth and both depths are available",
+    "control": "1389 Finnish fi1, 449/1027 at 29 cards. Step 1393 certified the exact text at 406.93s in its 1200s run.",
+    "order": [
+      "1389_fi1",
+      "1315001"
+    ]
+  },
+  "provenance": "Revealed synthetic practice inputs. Three historical EN search seeds share one plant; FI is the second 43-card plant. No fresh gate credit.",
+  "selection_replay": {
+    "bytes": 1947,
+    "path": "results/cardscale43_1423_20261118/SELECTION_REPLAY.json",
+    "sha256": "8ea3db33667a45be8be97947c9796481b69b12d71e1066408c3173e59965d53c"
+  },
+  "stage0": {
+    "bytes": 16689,
+    "path": "results/cardscale43_1423_20261118/STAGE0.json",
+    "sha256": "c3905362329dfb59d86f7b6ea27cc10eee262454e2fa34d50ffa9baa760ee198"
+  },
+  "status": "FROZEN",
+  "step": 1423,
+  "utc": "2026-11-18T15:01:29.030749+00:00"
+}
