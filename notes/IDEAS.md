@@ -1,3 +1,76 @@
+## Daily summary — November 18, 2026, step 1402
+
+We confirmed that the earlier searches spent almost all their time on a wrong early guess.
+We made the program give other queued guesses short turns.
+Both controls produced exact readable practice text.
+The longer search found no verified answer in either of the two practice puzzles that had previously stalled.
+Next we will give each waiting guess a turn before giving any guess more time.
+
+<!-- BEGIN_SUBTREE716_1402 -->
+## Step 1402 — SUBTREE716
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1402-TRACE | Exact early alternatives stayed reachable in the capped practice runs. | SIGNAL for search diagnosis. Queue ranks 81, 42 and 40 at the cap. |
+| 1402-EXACT | The new order keeps certificate legality and all-nine replay. | PASS. Identical exhaustive seven-card text sets and exact first controls. |
+| 1402-DEPTH | A shallow rotation reaches more of the planted path in 600 seconds. | PASS. en0 24 vs at most 16, fi0 11 vs at most 11. |
+| 1402-DECODE | Rescheduling reaches certified 98% recovery on the capped practice cases. | 0/2 tested reach 98%, controls certify. |
+
+[Report](SUBTREE716_20261118.md) · [Receipts](../results/subtree716_1402_20261118/)
+
+<!-- END_SUBTREE716_1402 -->
+
+
+# Step 1400 Tier 1 rows
+
+The two-beam portfolio returned readable synthetic text for all five plants at or above 98% and found zero certificates on the matched null. The selector returned equivalent alternatives for both exact reproduction controls, so the fresh gate stayed unsealed.
+
+| Date | Step | Tier | Model and solver | Outcome | Budget |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-18 | 1400 | 1 | L1249, 29 cards, 3/8 known, original 1388 and wider 1396 beams with frozen R2R0 | EN_b 1027, FI_c 1025, FI_b 1027, EN_a 1014, FI0 1026 of 1027. Clean null. Both controls miss exact reproduction. | 1,200 s per beam per case, two workers |
+| 2026-11-18 | 1400 | 1 | EN_c development extension with the frozen 1388 bank rebuild and the same portfolio | 25/27 planted bank rows. Both beams exhausted the bank without pruning or a certificate. | 5,390.1 builder and 1,159.1 probing worker-s, 1,200 s decode cap per beam |
+
+[Step report](BANKPORT3_20261118.md)
+
+
+# MOVE83 step 1401
+
+The new 83-card solver processed the same English search decisions 22.55 times faster and passed every exactness check. Finnish certified all 1,027 characters with all names and nine moves supplied, while English and the Finnish three-move runs produced no certificates.
+
+| Tier 1 hypothesis | Expected observation | Test | Result |
+|---|---|---|---|
+| Parametric L1249 move domains can speed up the 83-card solver while preserving its search decisions. | Matching full root domains, tiny witnesses and sealed branch prefixes, with at least 10× throughput. | Compare all 5,040 toy permutations, four 83-card roots, 300 sealed step 1399 branches, and 2,000 sealed step 1397 branches. | Supported as a solver result. All checks match, with 57.38 vs 2.54 nodes/s on the identical English prefix. |
+| Revealed frequent moves can permit a full-text certificate with the other moves unknown. | A legal key exactly re-encrypts all nine messages on an English or Finnish full-text plant. | L1249, 83 cards, readers and all starting names supplied, nine moves per language, then three in Finnish. | Finnish nine moves certified 1,027/1,027 in 3.13 s. English nine moves and Finnish three moves gave zero at both caps. The deranged map gave zero. |
+
+| Date | Step | Solver | Model and supplied information | Known level | Result | Budget |
+|---|---:|---|---|---|---|---|
+| 2026-11-18 | 1401 | Parametric move graphs and inverse-domain composition | L1249, 83 cards, readers, 83 names, 9 or 3 moves | 100%, 1,027/1,027 | English 0/2 runs. Finnish 1/3 runs, exact all-nine replay. | 600 s per rung and 1,800 s at first zero |
+
+[Report](MOVE83_20261118.md)
+
+
+# Step 1403 Tier 1 rows
+
+The simplest selection rule recovered all five 3/8 practice texts exactly and also returned the exact English text from the recent 7/16 run. All four tested rules accepted one inaccurate practice text from an earlier pool, so the fresh gate packet stayed unsealed.
+
+| Date | Step | Tier | Model and solver | Expected observation and test | Outcome | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-18 | 1403 | 1 | L1249, 29 cards, unknown names, supplied readers, 385 or 449 known, four frozen certificate rules | One rule should return all five pooled 3/8 plants and reject all null and wrong-only pools. Replay 134 saved full-length pools with nine separate finite controls. | NOTHING. R0 ranked first with five exact panel returns, 33 returns overall and one 989/1,027 false accept shared by all four rules. Fresh packet withheld. | 35 min scoring allocation within 3 h awake cap |
+| 2026-11-18 | 1403 | 1 | Saved 1398 en1, 449 known | R0 should recover the high-scoring exact certificate that R2 abstained on. Replay the original pool and both tie conventions. | Readable synthetic text, 1,027/1,027 under R0 and R2R0. R2 abstained with spread 31 in the frozen replay. The old diagnostic used a different tie-break and gave 27. | Saved-pool replay within the same budget |
+
+[Step report](SELECT38_20261118.md)
+
+
+# Step 1404 Tier 1 rows
+
+Checking the least readable message in each R0 return removed the single inaccurate return and kept all five exact 3/8 practice texts plus the exact 1398 English return. The four fresh practice packets and one matched null are sealed for lane 3, while independent calibration still shows overlap between plausible prose and corrupted text.
+
+| Date | Step | Tier | Model and solver | Expected observation and test | Outcome | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-18 | 1404 | 1 | L1249, 29 cards, unknown names, supplied readers, R0 with three independently calibrated readability guards | Replay all 134 SELECT38 pools and retain all five 3/8 panel successes and 1398 en1 while eliminating the false accept. | Readable synthetic text. Worst-message floor retained 32 valid returns including 31 exact, 5/5 exact panel and exact 1398 en1. Zero false accepts and all 24 saved nulls abstained. Held-out positives 1,043/1,152, negatives accepted 246/768. | 3.5 h awake task cap |
+| 2026-11-18 | 1404 | 1 | Frozen 1388 builder, 1400 dual-beam portfolio and R0 with worst-message floor | Seal four new works' 385-known-character packets and a matched null before decoding. | Four supplied-key plants re-encrypt all 36 messages. Packets, planted-answer hashes and lane 3 handoff on origin at `c5584fc1e`. Fresh gate pending. | 1,200 s per beam, two workers, about 8 h expected awake |
+| 2026-11-18 | 1404 | 1 | Saved EN_c expansion and fallback audit | Locate the first omission of planted rows 14 and 17 in six unions. | Reproduced both row sets for every union. Row 14's fallback rank 42,609 exceeded its 1,000 cap. Row 17 needed a three-cycle and the 702 conjugates were double swaps. Repair skipped at `ROUND_DONE`. | Diagnosis within the same cap |
+
 ## Daily summary — November 18, 2026, step 1398
 
 The faster program repeated the same search choices in its five-minute check.

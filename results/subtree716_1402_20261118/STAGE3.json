@@ -1,0 +1,214 @@
+{
+  "awake_seconds": 7483.10180158302,
+  "controls": {
+    "1393_fi1": {
+      "certificates": 1,
+      "source": "Stage 2 fallback"
+    },
+    "1398_en1": {
+      "certificates": 11934,
+      "source": "Stage 3"
+    }
+  },
+  "dropped": [
+    {
+      "case": "fi1",
+      "remaining_native_seconds": 401,
+      "step": "1398"
+    },
+    {
+      "case": "en0",
+      "remaining_native_seconds": 401,
+      "step": "1393"
+    },
+    {
+      "case": "fi1",
+      "remaining_native_seconds": 401,
+      "step": "1393"
+    }
+  ],
+  "handoff": false,
+  "null_full_budget_or_exhausted": false,
+  "results": {
+    "1398_en0": {
+      "beam_pruned": 0,
+      "best_correct": null,
+      "best_old4": null,
+      "case": "en0",
+      "certificates": 0,
+      "child_pid": 71815,
+      "deepest_planted_depth": 24,
+      "elapsed_seconds": 3600.003805459,
+      "first_certificate_seconds": null,
+      "first_correct": null,
+      "frontier_cap": 3215,
+      "frozen": {
+        "basis": "results/subtree716_1402_20261118/TRACE_1398_en0.json",
+        "planted_depth": 16
+      },
+      "has_exact_text": false,
+      "input": {
+        "bytes": 15525,
+        "path": "generated/st1402/inputs/decode_1398_en0.txt",
+        "sha256": "19a4a7bece448b3624efd9ab6a330e4b2637a13559d8c14e183742175e0e5a41"
+      },
+      "maximum_depth": 128,
+      "native_cap_seconds": 3600,
+      "nodes": 245629,
+      "nodes_per_second": 68.23020565354162,
+      "peak_rss_bytes": 391790592,
+      "returncode": 0,
+      "status": "CAPPED",
+      "step": "1398",
+      "sweep": {
+        "active": true,
+        "deepest_planted": 24,
+        "deepest_planted_seconds": 423.146712834,
+        "global_pops": 40192,
+        "interrupted_planted": false,
+        "nested_pulses": 66,
+        "planted_pruned": -1,
+        "queued_planted": 25,
+        "recruited": 16,
+        "side_pops": 180861
+      },
+      "tag": "decode_1398_en0"
+    },
+    "1398_en1": {
+      "beam_pruned": 238269,
+      "best_correct": 1027,
+      "best_old4": -2.212408916429519,
+      "case": "en1",
+      "certificates": 11934,
+      "child_pid": 4032,
+      "deepest_planted_depth": 48,
+      "elapsed_seconds": 597.490208083,
+      "first_certificate_seconds": 109.545779916,
+      "first_correct": 1027,
+      "frontier_cap": 3215,
+      "frozen": {
+        "basis": "Archived prefix replay with the same queue until planted path closed",
+        "bound": "exact",
+        "planted_depth": 48
+      },
+      "has_exact_text": true,
+      "input": {
+        "bytes": 15498,
+        "path": "generated/st1402/inputs/decode_1398_en1.txt",
+        "sha256": "c296949c1df9900a99f328f09f85fbb46782cb017d621effda9d1802ea8bcae1"
+      },
+      "maximum_depth": 139,
+      "native_cap_seconds": 1102,
+      "nodes": 413303,
+      "nodes_per_second": 691.731838294137,
+      "peak_rss_bytes": 490602496,
+      "returncode": 0,
+      "status": "BEAM_EXHAUSTED",
+      "step": "1398",
+      "sweep": {
+        "active": true,
+        "deepest_planted": 48,
+        "deepest_planted_seconds": 109.542604791,
+        "global_pops": 388727,
+        "interrupted_planted": false,
+        "nested_pulses": 0,
+        "planted_pruned": -1,
+        "queued_planted": -1,
+        "recruited": 0,
+        "side_pops": 0
+      },
+      "tag": "decode_1398_en1"
+    },
+    "1398_fi0": {
+      "beam_pruned": 0,
+      "best_correct": null,
+      "best_old4": null,
+      "case": "fi0",
+      "certificates": 0,
+      "child_pid": 71816,
+      "deepest_planted_depth": 22,
+      "elapsed_seconds": 3600.003671459,
+      "first_certificate_seconds": null,
+      "first_correct": null,
+      "frontier_cap": 3215,
+      "frozen": {
+        "basis": "results/subtree716_1402_20261118/TRACE_1398_fi0.json",
+        "planted_depth": 11
+      },
+      "has_exact_text": false,
+      "input": {
+        "bytes": 15586,
+        "path": "generated/st1402/inputs/decode_1398_fi0.txt",
+        "sha256": "dadeec696c0437e6974e767a7307e8d20a096dd2cd175f8242366dc1e0245755"
+      },
+      "maximum_depth": 77,
+      "native_cap_seconds": 3600,
+      "nodes": 140723,
+      "nodes_per_second": 39.08968235662053,
+      "peak_rss_bytes": 268156928,
+      "returncode": 0,
+      "status": "CAPPED",
+      "step": "1398",
+      "sweep": {
+        "active": true,
+        "deepest_planted": 22,
+        "deepest_planted_seconds": 889.046403917,
+        "global_pops": 29184,
+        "interrupted_planted": false,
+        "nested_pulses": 43,
+        "planted_pruned": -1,
+        "queued_planted": 23,
+        "recruited": 18,
+        "side_pops": 86963
+      },
+      "tag": "decode_1398_fi0"
+    },
+    "1398_null_en0": {
+      "beam_pruned": 0,
+      "best_correct": null,
+      "best_old4": null,
+      "case": "null_en0",
+      "certificates": 0,
+      "child_pid": 4033,
+      "deepest_planted_depth": null,
+      "elapsed_seconds": 1102.004591542,
+      "first_certificate_seconds": null,
+      "first_correct": null,
+      "frontier_cap": 3215,
+      "frozen": {
+        "basis": "Shuffled null has no planted key",
+        "planted_depth": null
+      },
+      "has_exact_text": false,
+      "input": {
+        "bytes": 15449,
+        "path": "generated/st1402/inputs/decode_1398_null_en0.txt",
+        "sha256": "6b766dfd86e145fbc82771c4d4c8b88126bb7d2a003872e3559da41e14b11633"
+      },
+      "maximum_depth": 128,
+      "native_cap_seconds": 1102,
+      "nodes": 74030,
+      "nodes_per_second": 67.17757854022383,
+      "peak_rss_bytes": 305217536,
+      "returncode": 0,
+      "status": "CAPPED",
+      "step": "1398",
+      "sweep": {
+        "active": true,
+        "deepest_planted": -1,
+        "deepest_planted_seconds": -1,
+        "global_pops": 18176,
+        "interrupted_planted": false,
+        "nested_pulses": 29,
+        "planted_pruned": -1,
+        "queued_planted": -1,
+        "recruited": 16,
+        "side_pops": 31278
+      },
+      "tag": "decode_1398_null_en0"
+    }
+  },
+  "status": "NO_PASS",
+  "successes": [],
+  "utc": "2026-11-18T06:49:07.143469+00:00"
+}
