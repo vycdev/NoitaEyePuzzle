@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+<!-- BEGIN_W4BLIND_1427 -->
+**W4 decision order, step 1427.** All three W4 decision orders increased blind branching on both stalled cases. The frozen rule stopped the trial before the pilot and the main panel. [Report](notes/W4BLIND_20261118.md)
+<!-- END_W4BLIND_1427 -->
+
 <!-- BEGIN_W4EXACT_1414 -->
 **W4 practice search, step 1414.** W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable. [Report](notes/W4EXACT_20261118.md)
 - The new exact move rule stayed on the planted English path through depth 30, compared with depth 18 in step 1401, and every exactness check passed. English produced zero certificates, and Finnish recovered all 1,027 characters with all names and nine moves supplied. [Report](notes/MOVE83B_20261118.md) <!-- FOLDED_W4EXACT_step1405_IDEAS_ROWS -->
@@ -21,6 +25,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-18 / 1427|Indexed exact W4 best-first, 29 cards, unknown names and moves, supplied readers|50% (511/1,027)|0/3 orders cleared the walk screen. Pilot and panel unrun.|180 s cap per diagnostic walk|
 |2026-11-18 / 1414|W4, 29 cards, unknown names and move rows, supplied readers|75% (766/1,027) and 50% (511/1,027)|W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.|600 s pilots, 1,200 s at 75%, 3,600 s at 50%, 1,800 s null|
 |2026-11-17 / 1389|1378 binary plus R2, L1249, names unknown, 29 cards|7/16, 449/1,027|FAIL, 0/4 pass, null clean|1,200 s|
 |2026-11-17 /1386|unchanged1378_binary+R2; L1249, names unknown,29cards|7/16,449/1027|3/4 dev;null clean;fresh BLOCKED_READ_SCOPE|1200s fresh;900s dev|

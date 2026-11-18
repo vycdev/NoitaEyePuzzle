@@ -1,3 +1,28 @@
+## Daily summary — November 18, 2026, step 1427
+
+We followed the correct guesses in four practice puzzles to see when new letters first appeared.
+Two puzzles each passed forty-three guesses with two possible answers before revealing a hidden letter.
+Changing which guess came first made both of those puzzles branch more.
+The correct text came back when we followed the answer key, and no order qualified for the timed trial.
+Next we will test whether the known part of each message can reveal where to look for the first hidden letter.
+
+<!-- BEGIN_W4BLIND_1427 -->
+## Step 1427 — W4BLIND
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1427-BLIND|Walk the four planted paths to measure how much branching occurs before language can rank a guess.|SIGNAL for the search bottleneck. fi0 and en1 both have 43 binary splits before any hidden letter is decided. The four full baseline walks recover their planted text.|
+|1427-ORDER|Choose decisions that expose hidden text or that propagation forces and require 100-fold cuts on both stalled cases without hurting either comparison.|NOTHING under the frozen rule. All 3 orders increased blind branching on both stalled cases.|
+|1427-HALF|Require 3 of 4 under C1 at 98% plus exact replay and null abstention.|UNRUN. No candidate passed the walk rule, so exactness search controls, the pilot, the panel and the null were withheld.|
+
+|Date / step|Solver and settings|Known|Development result|Budget|
+|---|---|---|---|---|
+|2026-11-18 / 1427|Indexed exact W4 best-first, 29 cards, unknown names and moves, supplied readers|50% (511/1,027)|0/3 orders cleared the walk screen. Pilot and panel unrun.|180 s cap per diagnostic walk|
+
+[Report](W4BLIND_20261118.md) · [Receipts](../results/w4blind_1427_20261118/)
+
+<!-- END_W4BLIND_1427 -->
+
 ## Daily summary — November 18, 2026, step 1421
 
 We traced which guesses the card puzzle search tried first.
