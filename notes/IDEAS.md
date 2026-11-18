@@ -1,3 +1,24 @@
+## Daily summary — November 18, 2026, step 1398
+
+The faster program repeated the same search choices in its five-minute check.
+We built four new practice puzzles from two English books and two Finnish books.
+The program met the recovery standard on 0 of the four puzzles.
+The search found one exact English answer that the selection rule withheld, and the shuffled comparison finished clean.
+The next task is to trace the capped plants that produced no certificate to see whether their planted keys are still reachable at the cap.
+
+<!-- BEGIN_FRESHGATE716B_1398 -->
+## Step 1398 — FRESHGATE716B
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1398-PREFIX | The faster frozen decoder reproduces the archived choices and certifies a supplied key. | PASS. 13,981 matching records and nine exact messages. |
+| 1398-SOURCES | Work-group and edition checks give two fresh English and two fresh Finnish sources. | PASS. Fifty inherited groups and the requested cohorts excluded. All 36 planted messages reproduced. |
+| 1398-FRESH | With 449 letters supplied, the frozen decoder and R2 recover at least 98% with equivalent keys on three fresh puzzles and leave the null clean. | FAIL. 0/4 pass and the null verdict is clean after up to 3,600 s per case. |
+
+[Report](FRESHGATE716B_20261118.md) · [Receipts](../results/freshgate716b_1398_20261118/)
+
+<!-- END_FRESHGATE716B_1398 -->
+
 ## Daily summary — November 18, 2026, step 1393
 
 The five-minute replay matched 9,238 earlier search records.
@@ -30508,3 +30529,45 @@ The 83-card resize matched the first 6,951 historical branch records and recover
 | 2026-11-18 | 1395 | Resized frozen 1378 frequency order | L1249, 83 cards, names and moves unknown, readers supplied | 100%, 1,027/1,027 | 0/2 certificates, 0 nodes, 0.00 nodes/s. The 75% cases and null were skipped. | 600 s per case, watchdog at 612 s |
 
 [Report](FREQ83_20261118.md)
+
+
+<!-- Folded step1396_IDEAS_ROWS.md by step 1398. -->
+Readable synthetic puzzle text appeared. The frozen pipeline returned at least 98% on 2/3 completed plants, and the null was clean.
+
+|Date|Step|Hypothesis and test|Tier 1 result|Tracked number|
+|---|---|---|---|---|
+|2026-11-18|1396|Exact fixed-prefix trace and wider frequency beam on preserved banks.|Pass in opened development. [BANKFINISH](BANKFINISH_20261118.md)|2026-11-18 \| 1396 \| compact wider frequency beam + R2R0 \| L1249, 29 cards \| 3/8 \| 2/3 completed plants ≥98%, null clean \| 1,200 s per decode, 5,400 worker-s per rebuild, 3.5 h awake|
+|2026-11-18|1396|Freeze the original fallback only after the saved-set replay, then test the matched null and plant panel.|2/3 ≥98%, null clean, handoff withheld.|2026-11-18 \| 1396 \| compact wider frequency beam + R2R0 \| L1249, 29 cards \| 3/8 \| 2/3 completed plants ≥98%, null clean \| 1,200 s per decode, 5,400 worker-s per rebuild, 3.5 h awake|
+
+
+<!-- Folded step1397_IDEAS_ROWS.md by step 1398. -->
+## SPARSE83 step 1397 — November 18, 2026
+
+Exact sparse filtering let the 83-card decoder finish root propagation in under four seconds and kept every planted row. The full-text searches produced no certificates at either time limit, so the 75% tests and shuffled control were skipped.
+
+| Tier 1 hypothesis | Expected observation | Test | Result |
+|---|---|---|---|
+| Exact sparse row filtering makes the 83-card root tractable and may let the frozen search recover a key. | Dense and sparse roots agree, followed by at least one exact all-nine certificate on a full-text DECK83 plant. | Seven-card exhaustive toy, 29-card sealed branch prefix, restricted 83-card dense control and two full-text EN/FI rungs. | Root improvement confirmed. NOTHING for unknown-key recovery at these budgets. 145,408,006 EN and 139,069,184 FI root survivors, 0/4 certificates. |
+
+| Date | Step | Solver | Model and supplied information | Known level | Result | Budget |
+|---|---:|---|---|---|---|---|
+| 2026-11-18 | 1397 | Sparse support index, frozen frequency order | L1249, 83 cards, names and moves unknown, readers supplied | 100%, 1,027/1,027 | 0/4 certificates. EN 735 nodes, depth 482. FI 867 nodes, depth 229. | 600 s and 1,800 s per language |
+
+[Report](SPARSE83_20261118.md)
+
+
+<!-- Folded step1399_IDEAS_ROWS.md by step 1398. -->
+## NAMES83 step 1399, November 18, 2026
+
+Giving the solver every correct starting card name removed very few possible moves, and four timed searches found no key that reproduced all nine messages. The decoder read both synthetic texts exactly when given their full keys.
+
+| Tier 1 hypothesis | Expected observation | Test | Result |
+|---|---|---|---|
+| Unknown starting card names are the main obstacle in the 83-card full-text puzzle search. | Supplying all names sharply reduces the move catalogue or yields an exact all-nine certificate. | Hash-pinned DECK83 English and Finnish, L1249 readers supplied, full text, correct and deranged names. | NOTHING at these budgets. Correct names left 145,108,785 English and 139,038,620 Finnish rows, down 0.206% and 0.022%. All 54 planted rows survived. Both derangements contradicted the openings and none of the four timed searches certified. |
+| The most frequent planted moves make the English full-text search tractable once all names are supplied. | At least one exact all-nine certificate with three or nine moves supplied. | English DECK83 at 100% known, all 83 planted names, top three and top nine move rows, 600 s per rung. | NOTHING at this budget. The roots retained 122,149,285 and 60,774,712 rows, respectively, with zero certificates in both runs. |
+
+| Date | Step | Solver | Model and supplied information | Known level | Result | Budget |
+|---|---:|---|---|---|---|---|
+| 2026-11-18 | 1399 | Sparse support index with fixed-name input | L1249, 83 cards, readers and all planted names supplied, moves unknown | 100%, 1,027/1,027 | 0/4 certificates. EN 418/875 nodes, FI 216/505 nodes. | 600 and 1,800 s per language |
+
+[Report](NAMES83_20261118.md)
