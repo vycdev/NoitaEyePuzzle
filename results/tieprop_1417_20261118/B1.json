@@ -1,0 +1,123 @@
+{
+  "awake_seconds": 920.4981055351673,
+  "build": {
+    "binary": {
+      "bytes": 175616,
+      "path": "generated/tp1417/refill_early",
+      "sha256": "f69e27536e6df034cc2b485e2a6574ca3d8c55099b625cdd675edff643ab94ed"
+    },
+    "flags": [
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations"
+    ],
+    "source": {
+      "bytes": 33164,
+      "path": "generated/tp1417/early.cpp",
+      "sha256": "939f0e7aecbcce4e292e824cb513f6bedce7176b5a493a28a80f287cec5ffdf9"
+    }
+  },
+  "current_longjob": "gate38_1411",
+  "empty_prefix": {
+    "input": {
+      "bytes": 15472,
+      "path": "generated/tp1417/prefix_source.txt",
+      "sha256": "634a5d06e529274d81ad68ff1f6c3cc45a18f869907820d38a63c47f2cb4ab89"
+    },
+    "native": {
+      "bytes": 8556,
+      "path": "generated/tp1417/prefix_empty.json",
+      "sha256": "02dfe473937ca49e453a70f523d38a71261e9111b454e64fa07173e156f1839e"
+    },
+    "prefix_sha256": "73a4ab0b4a14b8d1b5c90ae1cda3d89153ea837cd4d9675ed7a4b90d2f3ce35d",
+    "records": 5000
+  },
+  "free_bytes": 75366400000,
+  "gate_accepted_utc": "2026-11-18T13:10:26+00:00",
+  "status": "PASS",
+  "tied_runs": [
+    {
+      "case": "fi1",
+      "certificate_hashes": [
+        "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+      ],
+      "early": {
+        "checks": 2228289,
+        "empty": 11,
+        "forward_checks": 1006,
+        "narrowed": 3995,
+        "singletons": 1
+      },
+      "expanded": 3718,
+      "historical_nodes": 3856,
+      "native": {
+        "bytes": 8648,
+        "path": "generated/tp1417/b1_fi1.json",
+        "sha256": "8531d3a8c29cc3ef0db21e3b5412911a693f6d9664a8c6c5cf96b56e6d0a0d8a"
+      },
+      "node_cutoff": null,
+      "seconds": 71.696623375,
+      "status": "ALL"
+    },
+    {
+      "case": "en0",
+      "certificate_hashes": [
+        "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+      ],
+      "early": {
+        "checks": 9093858,
+        "empty": 232,
+        "forward_checks": 147299,
+        "narrowed": 60413,
+        "singletons": 14947
+      },
+      "expanded": 17147,
+      "historical_nodes": 24030,
+      "native": {
+        "bytes": 8283,
+        "path": "generated/tp1417/b1_en0.json",
+        "sha256": "e0979ec0ab1edcecbc18d7e7f233638938d98dec2093fc63d3e225f4c529d67d"
+      },
+      "node_cutoff": null,
+      "seconds": 336.781279125,
+      "status": "ALL"
+    }
+  ],
+  "toy": [
+    {
+      "early": {
+        "checks": 813,
+        "empty": 88,
+        "forward_checks": 552,
+        "narrowed": 60,
+        "singletons": 60
+      },
+      "expanded": 318,
+      "fixture": 0,
+      "hashes": [
+        "d3d4d3260c80dcc292f18a13c3298c5b36eee2b3a270d14cbe6abc0605dfdb41",
+        "d62a330ab65932dda8a43e2f9ab50a02b808de2f8d72be684077fb4904fa0426",
+        "fe42725fd7b7610e8c1aab4172925db3aa3cad422fcba4a0019a33bff42887ff"
+      ],
+      "keys_checked": 17520,
+      "legal_rows": 146
+    },
+    {
+      "early": {
+        "checks": 1234,
+        "empty": 48,
+        "forward_checks": 395,
+        "narrowed": 95,
+        "singletons": 95
+      },
+      "expanded": 307,
+      "fixture": 1,
+      "hashes": [
+        "0749032206280a4e4b4603078e2f1a5ad6c638e89647fd892f03a6bcb8c54ef5"
+      ],
+      "keys_checked": 17520,
+      "legal_rows": 146
+    }
+  ],
+  "utc": "2026-11-18T13:22:39.501831+00:00"
+}
