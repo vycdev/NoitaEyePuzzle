@@ -1,3 +1,26 @@
+## Daily summary — November 18, 2026, step 1436
+
+We checked the sealed trial that supplied about seven letters out of every sixteen.
+The published trial matched every letter in all four practice sets, and its shuffled control stayed empty.
+We tested the same solver with fewer letters supplied at the start of each message.
+With those shorter clues, the solver recovered close to the full text on two of the four practice sets.
+Next we will give older guesses a regular turn in the search.
+
+<!-- BEGIN_PASS716TO38_1436 -->
+## Step 1436 · PASS716TO38
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1436-GATE|Check all sealed 7/16 returns independently and rerun fi0.|SIGNAL for sealed synthetic recovery. 4/4 exact, null UNSAT, certificate bytes and R2 match.|
+|1436-TRANSFER|Try the same engine at 3/8, then widen only after planted-key pruning.|NOTHING for the three-of-four target. The 7/16 engine reached 98% on 2/4 three-eighths practice plants at its frozen width and 2/4 after the prescribed retries.|
+
+|Date / step|Solver and settings|Known|Development result|Budget and width|
+|---|---|---|---|---|
+|2026-11-18 / 1436|Frozen 1393 + 1394 R2 / guarded R0, L1249, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|Revealed C1 2/4 at frozen width, 2/4 after retries, clean final shuffle.|1,200 then up to 2,400 s, nominal widths 20,000|
+
+[Report](PASS716TO38_20261118.md) · [Receipts](../results/pass716to38_1436_20261118/)
+<!-- END_PASS716TO38_1436 -->
+
 ## Daily summary — November 18, 2026, step 1432
 
 We changed when the practice solver checks each word guess.
@@ -31178,3 +31201,52 @@ The long-job runner accepted the sealed fg1412 gate after the wrapper removed th
 | RUNEART format | The inscription corpus reproduces the nine lengths, opening tree and E1/W1 mask above a length-matched English control. | One exact letter length out of nine, maximum sized prefix 3 letters, zero qualifying pairs and zero joint matches. The 4,096 control draws also yield zero joint matches. | **NOTHING** for the tested format. |
 
 [Report](FGSUBMIT_RUNEART_20261118.md)
+
+
+<!-- FOLDED_step1434_IDEAS_ROWS_129d23827aee -->
+# CERTREPAIR · step 1434
+
+Window repair left EN_a and fi0 below 98% even though it reached every wrong position across its windows. C1 preserved two readable synthetic English returns and the matched null produced no certificate.
+
+| Hypothesis | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- |
+| Exact repair around high-surprise letters improves the closest certified texts. | EN_a or fi0 rises to 1,007 correct letters under C1. | Four synthetic REPAIR cases with 1,200 awake seconds each following the saved 1426 pools. | NOTHING within budget. EN_a 1,001, fi0 1,005, EN_c 1,025 and en1 1,027. C1 stays 2/4. |
+| Surprisal-guided releases outperform uniform positions. | Targeted windows reach and repair more errors. | Compare the two frozen fixed-seed RANDOM controls. | NOTHING for recovery. REPAIR reached 26/26 and 22/22 wrong positions, RANDOM reached 13/26 and 5/22. Both found zero legal alternatives. |
+| A clean null and three C1 successes justify a fresh-gate handoff. | At least three plants at 98% with legal re-encryption, zero null returns. | Run all four plants and the 1400 matched null with pinned P. | NOTHING for handoff. 2/4 and null UNSAT with zero certificates. |
+
+[Report](CERTREPAIR_20261118.md)
+
+
+<!-- FOLDED_step1435_IDEAS_ROWS_1a593263da22 -->
+# Step 1435 Tier 1 rows
+
+| Hypothesis | Expected | Test | Result | Numerical receipt |
+| --- | --- | --- | --- | --- |
+| Factored 43-card L1249 encoding | 10× fewer clauses and under 3 GiB | Canonical slot SAT on synthetic revealed prefixes | UNCLEAR | 3,772,237 clauses and 1.979 GiB in the pilot and 2 panel runs, 0 distinct certificates, 0 C1 returns. [Report](LAZY43_20261118.md) |
+| Fresh 29-card 7/16 gate | Three of four certified at 98% and clean null | Checkpoint and frozen grading when finished | PASS, 4/4, clean null | [Runner and seal](../results/lazy43_1435_20261118/GATE.json) |
+
+The factored encoding represented moves by their active positions and used 3,772,237 clauses and 1.979 GiB in the pilot. The 43-card panel logged 2 panel runs, 0 distinct certificates, 0 C1 returns, while fg1412 recorded PASS, 4/4, clean null.
+
+
+<!-- FOLDED_step1437_IDEAS_ROWS_43e19f81bd09 -->
+# TAILSOLVE · step 1437
+
+Freeing one message suffix raised the Finnish certificate from 1,005 to 1,012 correct letters, but C1 still withheld it. The two readable English returns kept C1 at 2/4, and the matched null produced zero certificates.
+
+| Hypothesis | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- |
+| Propagating repeated glyphs makes exact enumeration of a full hidden suffix practical. | A whole suffix exhausts within 120 seconds in the pilot. | Frozen 29-card, 3/8 practice search after replaying the 1426 pools. | Passed the pilot on fi0 messages 2 and 3 in 0.038–0.061 seconds. EN_a message 8 timed out and fi0 message 8 reached 2,000 fillings. |
+| R2 surprise targets repairs that a uniform message draw misses. | TAIL finds a better legal leader on EN_a or fi0. | Compare the 1,200-second TAIL and fixed-seed RANDOM arms for those cases. | fi0 gained seven correct letters under TAIL. EN_a stayed at 1,001 and neither RANDOM control improved. |
+| Three C1 returns and a clean null justify a fresh-gate handoff. | At least three returns at 1,007 correct with exact re-encryption and a null abstention. | Replace each saved R2 leader with the final repair and rerank under frozen C1. | No handoff. C1 stayed 2/4, fi0 failed the guarded selection, and the saved null was UNSAT with zero certificates. |
+
+[Report](TAILSOLVE_20261118.md)
+
+
+<!-- FOLDED_step1438_IDEAS_ROWS_7e27d716661f -->
+# Step 1438 Tier 1 row
+
+| Hypothesis | Expected | Test | Result | Numerical receipt |
+| --- | --- | --- | --- | --- |
+| The passing 7/16 engine transfers to 3/8 prefixes | At least 3/4 plants at 1,007/1,027 with equivalent text and clean null | Fresh sealed 29-card L1249 panel with 385 known characters, four plants and one matched null, 14,400 s per case | Accepted, verdict pending | Freeze `754c57358`. Both 600 s practice cases had zero certificates and R2 abstained. [Report](FRESHGATE38_20261118.md) |
+
+The frozen engine matched its pins and recovered all 1,027 characters when given the key. The fresh four-case test and matched null are sealed, with the grading steps recorded for lane 3.

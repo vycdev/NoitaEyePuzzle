@@ -19,6 +19,10 @@
   "history": [
     {
       "date": "2026-11-18",
+      "summary": "fg1412 sealed fresh 7/16 gate passed 4/4 exactly with a clean null. Step 1436 recorded the independent check and the three-eighths transfer."
+    },
+    {
+      "date": "2026-11-18",
       "summary": "Step 1432 WORDLAZY. C1 cleared 0 of four three-eighths-known practice sets, and the shuffle stayed clean."
     },
     {
@@ -13680,6 +13684,37 @@
       "rule": "Unknown-action key search even with full text, contrasted with text-and-actions-supplied naming recovery.",
       "status": "open",
       "title": "TC/K0 recovery: ciphertext-only p29 fails; supplied-prefix frontier measured"
+    },
+    {
+      "id": "fg1412-sealed-seven-sixteenths",
+      "parent": "tc-k0-unpowered-1234",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Sealed fresh 7/16 prefix gate passed",
+      "entryCondition": "29-card L1249 practice model, nine resets, 449 known prefix letters, fixed readers and unknown names and moves.",
+      "rule": "Use the pinned faster 1393 solver, frozen 1394 tables and R2 with the −2.46 floor.",
+      "observed": "Published PASS with 4/4 exact texts, 1,027 characters per plant and legal replay of all nine messages at each cutoff from 1,200 to 14,400 s. The matched null was UNSAT with no certificates. Output seal 9b2966c3a, witness seal 1be683558, grade 58db3541a. Step 1436 independently confirmed the result and reproduced the Finnish certificate byte for byte.",
+      "description": "Fresh synthetic benchmark with sealed inputs and outputs in separate solver and evaluator trees.",
+      "limits": "This gate supplies known prefixes on 29 cards. It establishes recovery only under that framing and model.",
+      "next": "Use a separate frozen fresh gate for a successful three-eighths practice protocol.",
+      "evidence": [
+        {
+          "label": "Published output seal",
+          "path": "results/freshgate716c_1412_20261118/JOB_SEALED_OUTPUTS.json"
+        },
+        {
+          "label": "Witness replay seal",
+          "path": "results/freshgate716c_1412_20261118/WITNESS_REPLAYS.json"
+        },
+        {
+          "label": "Published sealed gate grade",
+          "path": "results/freshgate716c_1412_20261118/JOB_GRADE.json"
+        },
+        {
+          "label": "Independent transfer audit",
+          "path": "notes/PASS716TO38_20261118.md"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",

@@ -1,0 +1,115 @@
+{
+  "awake_seconds": 7344.161769583006,
+  "cases": {
+    "EN_a": {
+      "link": "passed",
+      "passed": true
+    },
+    "EN_c": {
+      "link": "time",
+      "passed": false
+    },
+    "en1": {
+      "link": "time",
+      "passed": false
+    },
+    "fi0": {
+      "link": "passed",
+      "passed": true
+    }
+  },
+  "clean_null": true,
+  "equivalence": {
+    "EN_a": {
+      "correct": 1014,
+      "plant_and_return_replayed_messages": 9,
+      "residual_positions_zero_based": [
+        879,
+        883,
+        884,
+        888,
+        897,
+        899,
+        901,
+        908,
+        909,
+        910,
+        911,
+        912,
+        913
+      ],
+      "selected_witness": {
+        "bytes": 18275,
+        "path": "generated/pt1436/runs/S1_EN_a.json.selected_25.json",
+        "sha256": "d4ffc43332e75389d88f5a461e032b4904d47911efbfb36430de746341350797"
+      }
+    },
+    "fi0": {
+      "correct": 1027,
+      "plant_and_return_replayed_messages": 9,
+      "residual_positions_zero_based": [],
+      "selected_witness": {
+        "bytes": 18292,
+        "path": "generated/pt1436/runs/S1_fi0.json.selected_1.json",
+        "sha256": "623fa9f2706026548ffb4064f5a895888c4f154b0f82eacd598db6116d473ff2"
+      }
+    }
+  },
+  "free_bytes": 113459200000,
+  "next": "Test a fixed schedule that periodically expands the oldest queued branch on the time-limited 3/8 practice plants at the same width.",
+  "proposal": null,
+  "queued_at_cap": {
+    "stage1": {
+      "EN_c": {
+        "depth": 8,
+        "last_expanded": 96230,
+        "minimum_final_rank": 39,
+        "observed_before": 96229,
+        "rank": 41
+      },
+      "en1": {
+        "depth": 6,
+        "last_expanded": 201844,
+        "minimum_final_rank": 38,
+        "observed_before": 201843,
+        "rank": 40
+      }
+    },
+    "stage2": {
+      "EN_c": {
+        "depth": 8,
+        "last_expanded": 104464,
+        "minimum_final_rank": 38,
+        "observed_before": 104463,
+        "rank": 40
+      },
+      "en1": {
+        "depth": 6,
+        "last_expanded": 231763,
+        "minimum_final_rank": 42,
+        "observed_before": 231762,
+        "rank": 44
+      }
+    }
+  },
+  "same_width_branch_prefixes": {
+    "EN_c": {
+      "first_difference": null,
+      "matched_complete_records": 96229,
+      "sha256": "0d8fb3783a6e94a503b5ac7d54644fe9444b62cd2a0bc68012ba34602b01f14f"
+    },
+    "en1": {
+      "first_difference": null,
+      "matched_complete_records": 201843,
+      "sha256": "cb9c68728af9ef2537bc28762e5b3a4675de9823182d7728d5838591a52b8e5b"
+    },
+    "gate_null": {
+      "first_difference": null,
+      "matched_complete_records": 48218,
+      "sha256": "31bb0f709bb71eed85a1ab2c445f480ac6cb1e8561e601559743581732ec223e"
+    }
+  },
+  "stage0_disagreement": false,
+  "status": "NO_HANDOFF",
+  "utc": "2026-11-18T23:13:34.156899+00:00"
+}
