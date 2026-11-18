@@ -1,3 +1,28 @@
+## Daily summary — November 18, 2026, step 1421
+
+We traced which guesses the card puzzle search tried first.
+The original search kept trying deeper guesses while two correct guesses waited.
+The new search found the same answers as an exhaustive check on a small puzzle.
+The two scoring rules recovered 1 and 2 of the four practice puzzles to the required accuracy.
+Next we will test a search that tracks how often it departs from its first choices.
+
+<!-- BEGIN_W4ORDER_1421 -->
+## Step 1421 — W4ORDER
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1421-ORDER|The two half-known delays come from queue ordering.|SIGNAL for search order. The two planted nodes waited through 46,579 and 36,651 earlier expansions.|
+|1421-EXACT|A depth scheduler preserves the W4 certificates.|PASS. Exhaustive 7 keys and 5 texts. Supplied moves recovered 1,027/1,027. A legal wrong row was unsatisfiable.|
+|1421-HALF|The reordered search recovers at least 3/4 practice plants at 98% under one rule and abstains on the shuffle.|R2 passed 1/4 and guarded R0 passed 2/4. The 50% benchmark was missed.|
+
+|Date / step|Model and settings|Known|Development result|Budget|
+|---|---|---|---|---|
+|2026-11-18 / 1421|W4, 29 cards, unknown names and moves, supplied readers|50% (511/1,027)|R2 passed 1/4 and guarded R0 passed 2/4. The 50% benchmark was missed.|3,600 s stalled, 1,200 s comparisons, 1,800 s shuffle|
+
+[Report](W4ORDER_20261118.md) · [Receipts](../results/w4order_1421_20261118/)
+
+<!-- END_W4ORDER_1421 -->
+
 ## Daily summary — November 18, 2026, step 1418
 
 We indexed the legal card moves to make the practice search faster.
@@ -30868,3 +30893,96 @@ The archived Finnish 1394 run contained the exact practice text in its first cer
 | 2026-11-18 | 1417 | Same solver versus unchanged 1413 tied control | `en0` paired pilot, synthetic S3 geometry | 1/4, 257 positions in 148 classes | Depth 10 and zero certificates in both arms. Early 50,418 nodes / 50,350 failures versus 40,982 / 40,920, with 19,083,708 checks and zero class reductions. Frozen stop leaves the larger panel and matched null unrun. | 600 s per arm, serial |
 
 [Report](TIEPROP_20261118.md) and [pilot receipt](../results/tieprop_1417_20261118/B2.json).
+
+
+<!-- FOLDED_step1419_IDEAS_ROWS_57eaaee44f33 -->
+<!-- BEGIN_SELECTFI_1419 -->
+## Step 1419 — SELECTFI
+
+The fallback picked the exact readable text in both Finnish practice cases where the original rule abstained. The fallback also picked incorrect English text when the correct answers were removed, so the sealed gate keeps its original rule.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1419-REPLAY | Compare the frozen selectors on saved full-size synthetic pools. | Available stored decisions matched, including 28 long-budget cutoffs, 11 W4 grades and 15 COPYRUNG grades. Of 134 SELECT38 pools, 54 replayed from allowed inputs and 67 from empty-pool receipts, with 13 nonempty pools outside the allowlist. |
+| 1419-FALLBACK | A guarded fallback should recover Finnish text missed by R2 while preserving its returns and rejecting wrong-only pools. | NOTHING for amendment. C1 added four exact Finnish pool or cutoff returns with zero original-pool false accepts and four truth-removed false accepts. C2 also added four, lost five R2 returns and had one truth-removed false accept. All rules abstained on all 30 matched null rows. |
+
+| Date / step | Model and settings | Known | Development result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-18 / 1419 | L1249 and W4, frozen R2, guarded R0 and first-certificate comparator | Saved fractions from 1/4 through 3/4 | Exact synthetic Finnish fallback on two reused cases. Required wrong-only control failed. fg1412 keeps R2. | Three-hour awake cap, one worker, saved-pool scoring only |
+
+[Report](SELECTFI_20261118.md) · [Receipts](../results/selectfi_1419_20261118)
+
+<!-- END_SELECTFI_1419 -->
+
+
+<!-- FOLDED_step1420_IDEAS_ROWS_22091126eace -->
+# CLAUSELEAN · step 1420
+
+The smaller solver saved 50 legal EN_a texts in the pilot at 2.24 GiB, with 999 correct letters on the best candidate. Each selection rule recovered at least 98% on one of four three-eighths-known plants, and both quarter-known pools were empty.
+
+| Hypothesis | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- |
+| Binary transport reduces repeated-glyph prefix storage. | Fewer initial clauses with exact replay. | Compare the stock and adaptive formulas and both seven-card text sets. | SIGNAL for compactness. EN_a initial clauses fell 45.4%, and the two exhaustive text sets matched. |
+| Compact clause learning can fill a legal candidate pool within memory. | EN_a returns under 3 GiB or reaches 98%. | Run a frozen 900-second pilot. | SIGNAL for memory. 50 texts at 2.242 GiB, first/best 966 / 999 of 1,027, and both selectors abstained. |
+| The frozen pool can supply a three-eighths handoff or a quarter certificate. | Three of four under one selector with clean nulls, or a legal quarter-known text. | Four 3/8 plants, two quarter plants and matched nulls. | UNCLEAR for recovery. R2 1/4, guarded R0 1/4, 0 quarter certificates. Both matched nulls abstained under both selectors. |
+
+[Report](CLAUSELEAN_20261118.md)
+
+
+<!-- FOLDED_step1422_IDEAS_ROWS_655b56c7b8fb -->
+<!-- BEGIN_SELECTFI2_1422 -->
+## Step 1422 — SELECTFI2
+
+The fallback found one additional exact English text on 48 held-out views and added no wrong returns on the controls that could be graded. The sealed gate keeps R2 because the saved witnesses resolved ten of the twenty missing controls, below the required fifteen.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1422-REPLAY | Replay ten stored decisions per frozen rule and compare on held-out pools. | 10/10 per rule. H had 46 plant or reference views and two nulls. C1 added exact `DECODE_EN_b`, with zero Finnish additions or losses. |
+| 1422-CONTROLS | Compare the rules after deleting every certificate at 1,007/1,027 or above. | Both rules shared all five false-accept views at 1,006/1,027 and abstained on all 32 null views. Ten of 20 unresolved controls closed. NOTHING for the amendment. |
+
+| Date / step | Model and settings | Known | Development result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-18 / 1422 | L1249 and W4, frozen R2 and C1 | Saved practice fractions | C1 added one English return in H with zero added false accepts among graded controls. Missing archived witnesses prevented the required comparison. fg1412 keeps R2. | 2.5-hour awake cap, one worker, zero solver calls |
+
+[Report](SELECTFI2_20261118.md) · [Receipts](../results/selectfi2_1422_20261118)
+
+<!-- END_SELECTFI2_1422 -->
+
+
+<!-- FOLDED_step1423_IDEAS_ROWS_f3f9048f3993 -->
+<!-- BEGIN_CARDSCALE43_1423 -->
+## Step 1423 — CARDSCALE43
+
+The 43-card pilot reached planted depth 4 against the required 34, so the main panel and null were withheld. The 29-card control recovered the exact readable Finnish text.
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1423-EXACT | Widen the 1393 practice solver to 43 cards and replay exactness controls. | PASS, two identical 20,000-record pins, one toy text and 8/8 exact full-size controls. |
+| 1423-SCALE | Probe English at 43 cards against a certified 29-card control. | UNCLEAR beyond the bounded run. 43 cards ran at 10.13 nodes/s, depth 4, with zero certificates. The 29-card control ran at 282.81 nodes/s, depth 67, with one exact certificate. |
+
+| Date / step | Model and settings | Known | Development result | Budget |
+|---|---|---|---|---|
+| 2026-11-18 / 1423 | L1249, 43 cards, resized 1393, R2 | 766/1,027 | English pilot capped, panel withheld by frozen rule | 600 s pilot, 1,800 s panel per plant, 600 s null |
+
+[Report](CARDSCALE43_20261118.md) · [Receipts](../results/cardscale43_1423_20261118)
+
+<!-- END_CARDSCALE43_1423 -->
+
+
+<!-- FOLDED_step1424_IDEAS_ROWS_533609dfe342 -->
+<!-- BEGIN_DOMAIN43_1424 -->
+## Step 1424 — DOMAIN43
+
+The frozen rule classified the 43-card problem as a data wall because supplying card names alone left both median move domains unchanged. Supplying the other true moves pinned most rows, and the 90% panel yielded 0/2 plants with readable certificates.
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1424-FLOORS | Count exact catalogue support at the 1393 root, with names supplied and with the other true moves supplied, on revealed synthetic practice inputs. | NOTHING for a names-only improvement. EN 288,533 / 288,533 / 1, FI 316,115.5 / 316,115.5 / 1, 29-card control 370 / 370 / 1. |
+| 1424-PANEL | Give the unchanged 43-card solver the frozen fallback of 90% known after no tested rung reached the 3,700-row target. | EN abstain, FI abstain, null R2 abstain and C1 abstain. |
+
+| Deck | Version | Known fraction | Budget | Result (R2) |
+|---|---|---|---|---|
+| 43 | L1249, step 1423 resized 1393 | 90% (920/1,027) | 1,800 s per plant, 600 s null | EN abstain, FI abstain, null abstain |
+
+[Report](DOMAIN43_20261118.md) · [Receipts](../results/domain43_1424_20261118)
+<!-- END_DOMAIN43_1424 -->

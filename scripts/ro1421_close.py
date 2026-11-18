@@ -110,10 +110,14 @@ def render():
             row = pilot["rows"][case]
             details.append(f"{case} depth {row['path']['expanded_depth']} ({row['depth_gain']:+d}), "
                            f"{row['native']['certificates']:,} certificates")
-        text += [f"The 600-second pilot was {pilot['status']}. " + " · ".join(details) + ". "
-                 + reference("STAGE3", "Pilot") + " The solver used no answer key. "
-                 "The depth audit used Stage 1 labels after the outputs were hashed.", ""]
+        decision = "met" if pilot["status"] == "GO" else "missed"
+        text += [f"The 600-second pilot {decision} the continuation rule. " + " · ".join(details) + ". "
+                 "The solver used no answer key. The depth audit used Stage 1 labels after "
+                 "the outputs were hashed. " + reference("STAGE3", "Pilot"), ""]
     if rows:
+        stalled = " and ".join(f"{rows[case]['nodes']:,}" for case in STALLED)
+        text += [f"The two stalled searches expanded {stalled} nodes respectively in 3,600 seconds each. "
+                 "Both ended with zero certificates and zero queue evictions.", ""]
         text += ["|50% case|R2 correct / 1,027|Guarded R0 correct / 1,027|Certificates / at floor|",
                  "|---|---:|---:|---:|"]
         for case in (*ORIGINAL, "null", *main.get("optional", {})):
@@ -125,8 +129,11 @@ def render():
                  + reference("STAGE4", "Grading"), ""]
         if main.get("optional"):
             text += ["The later practice draws used two alias-checked public books. "
+                     "Two mirrors returned byte-identical editions after the first download failed. "
+                     "Their searches ran serially to leave room for the disk-backed queue. "
                      "[The Story of Bawn](https://www.gutenberg.org/ebooks/17784) · "
-                     "[Hellettä](https://www.gutenberg.org/ebooks/79187)", ""]
+                     "[Hellettä](https://www.gutenberg.org/ebooks/79187) · "
+                     + reference("OPTIONAL_TRANSPORT", "Source receipt"), ""]
         elif main.get("optional_status") in ("BLOCKED", "SKIPPED_TIME"):
             why = main.get("optional_detail") or "The optional budget did not fit before closeout."
             text += [f"The optional practice draws were skipped. {why}", ""]
@@ -144,14 +151,20 @@ def render():
     start = receipt("START")
     text += [f"Started {start['start_utc'][11:19]} UTC with {start['initial_free_bytes']/2**30:.2f} GiB "
              "free. All decoding used revealed synthetic practice inputs with up to two workers. "
-             "This run earns no fresh-gate credit. " +
+             "Startup discovery listed filenames across the results tree. Content reads used named "
+             "inputs and receipts. This run earns no fresh-gate credit. " +
              (f"A [lane 3 handoff]({BACK}HANDOFF.md) was written." if handoff else "No handoff was written."), ""]
     recommendation = next_task(main, pilot, handoff, second)
     text += ["NEXT: " + recommendation, ""]
     REPORT.write_text("\n".join(text))
 
-    order = "Both stalled cases met the order-bound rule." if all(diagnoses.values()) else "The order test did not finish."
-    control = ("The rotated search agreed with an exhaustive check on a small puzzle." if exact else
+    if all(diagnoses.values()):
+        overtakes = [diagnoses[case]["audit"]["queued"]["passed"] for case in STALLED]
+        order = (f"SIGNAL for search order. The two planted nodes waited through "
+                 f"{overtakes[0]:,} and {overtakes[1]:,} earlier expansions.")
+    else:
+        order = "UNCLEAR. The order test did not finish."
+    control = ("The new search found the same answers as an exhaustive check on a small puzzle." if exact else
                "We rebuilt and checked the earlier search." if pins else "The rebuild did not finish.")
     if rows:
         stated = (f"The two scoring rules recovered {passing['R2']} and {passing['R0_guard']} "
@@ -166,14 +179,15 @@ def render():
          if all(diagnoses.values()) else "The order test did not finish."),
         control,
         stated,
-        "Next we will " + recommendation[0].lower() + recommendation[1:],
+        ("Next we will prepare a fresh test with hidden answers." if handoff else
+         "Next we will test a search that tracks how often it departs from its first choices."),
     ]
     six = ["## Daily summary — November 18, 2026, step 1421", "", *summary, "", MARKER,
            "## Step 1421 — W4ORDER", "",
            "|Tier 1 ID|Hypothesis and test|Result|", "|---|---|---|",
            f"|1421-ORDER|The two half-known delays come from queue ordering.|{order}|",
            "|1421-EXACT|A depth scheduler preserves the W4 certificates.|"
-           + ("PASS. Exhaustive 7 keys and 5 texts; supplied moves 1027/1027; wrong legal row UNSAT.|" if exact
+           + ("PASS. Exhaustive 7 keys and 5 texts. Supplied moves recovered 1,027/1,027. A legal wrong row was unsatisfiable.|" if exact
               else "UNCLEAR. Exact controls did not finish.|"),
            f"|1421-HALF|The reordered search recovers at least 3/4 practice plants at 98% under one rule and abstains on the shuffle.|{result}|",
            "", *track_header, tracked, "",
@@ -184,7 +198,12 @@ def render():
 
 def fold(own_block):
     ledger = LEDGER.read_text()
-    if MARKER not in ledger:
+    if MARKER in ledger:
+        begin = ledger.index("## Daily summary — November 18, 2026, step 1421")
+        end_marker = "<!-- END_W4ORDER_1421 -->"
+        end = ledger.index(end_marker, begin) + len(end_marker)
+        ledger = ledger[:begin] + own_block + ledger[end:].lstrip("\n")
+    else:
         ledger = own_block + ledger
     folder = ROOT / "notes/pending"
     archive = WORK / "pending"
@@ -236,6 +255,7 @@ def bulk():
                    "Commit and push the freeze before the next command.",
                    f"{python} scripts/ro1421_run.py stage3",
                    f"{python} scripts/ro1421_run.py stage4",
+                   f"{python} scripts/ro1421_resume.py if the recorded public transport fails",
                    f"{python} scripts/ro1421_run.py stage5",
                    f"{python} scripts/ro1421_close.py",
                ], timed_outputs="Native timings and cap endpoints vary. The frozen 5,000-branch prefix "
