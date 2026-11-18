@@ -1,0 +1,155 @@
+{
+  "utc": "2026-11-18T19:52:53.389666+00:00",
+  "awake_seconds": 8475.34885233303,
+  "remaining_seconds": 5924.6509850419825,
+  "free_bytes": 111820800000,
+  "status": "COLLECTED",
+  "runner": "long job: gate38_1411 finished, accepted 11-18 13:10Z, cap 18.0 h, log ~/eyeloop/longjob/job.log",
+  "gate": {
+    "runner_state": "finished",
+    "grade": {
+      "cases": [
+        {
+          "case": "en0",
+          "correct": 0,
+          "equivalent": false,
+          "exact": false,
+          "passed": false,
+          "planted_rows": {
+            "expanded_bank": {
+              "count": 27,
+              "missing": []
+            },
+            "final_bank": {
+              "count": 27,
+              "missing": []
+            }
+          },
+          "returned": false
+        },
+        {
+          "case": "en1",
+          "correct": 0,
+          "equivalent": false,
+          "exact": false,
+          "passed": false,
+          "planted_rows": {
+            "expanded_bank": {
+              "count": 26,
+              "missing": [
+                14
+              ]
+            },
+            "final_bank": {
+              "count": 25,
+              "missing": [
+                14,
+                24
+              ]
+            }
+          },
+          "returned": false
+        },
+        {
+          "case": "fi0",
+          "correct": 1027,
+          "equivalent": true,
+          "exact": true,
+          "passed": true,
+          "planted_rows": {
+            "expanded_bank": {
+              "count": 27,
+              "missing": []
+            },
+            "final_bank": {
+              "count": 27,
+              "missing": []
+            }
+          },
+          "returned": true
+        },
+        {
+          "case": "fi1",
+          "correct": 1027,
+          "equivalent": true,
+          "exact": true,
+          "passed": true,
+          "planted_rows": {
+            "expanded_bank": {
+              "count": 26,
+              "missing": [
+                16
+              ]
+            },
+            "final_bank": {
+              "count": 26,
+              "missing": [
+                16
+              ]
+            }
+          },
+          "returned": true
+        },
+        {
+          "case": "null_en0",
+          "clean": true
+        }
+      ],
+      "output_commit": "2063835c65b6200eefc39728fa143abefa08fff9",
+      "plant_passes": 2,
+      "status": "FAIL"
+    },
+    "timing": {
+      "tag": "gate_grade",
+      "command": [
+        "/bin/bash",
+        "generated/cq1429/tmp/gate_grade.sh"
+      ],
+      "pid": 4778,
+      "cap_seconds": 240,
+      "launched_utc": "2026-11-18T19:51:40.008115+00:00",
+      "free_bytes_before": 113049600000,
+      "sampled_rss_bytes": 2441216,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 25.895120000001043,
+      "peak_rss_bytes": 119652352,
+      "cpu_seconds": 13.978254,
+      "log": {
+        "path": "generated/cq1429/outputs/gate_grade.log",
+        "bytes": 1624,
+        "sha256": "5e883bf43e50e8d08dc62845b1125fa95336c84837567dce7481270a4ad57525"
+      }
+    },
+    "r2": "not evaluated by the frozen guarded R0 gate",
+    "grade_commit": "8ad6c7c681d110d041feca499ceb766336e97b9b"
+  },
+  "fg1412": {
+    "state": "no request written",
+    "timing": {
+      "tag": "fg1412_submit",
+      "command": [
+        "/bin/bash",
+        "generated/cq1429/tmp/fg1412_submit.sh"
+      ],
+      "pid": 5368,
+      "cap_seconds": 120,
+      "launched_utc": "2026-11-18T19:52:05.949619+00:00",
+      "free_bytes_before": 112640000000,
+      "sampled_rss_bytes": 2326528,
+      "watchdog": null,
+      "returncode": 1,
+      "reaped": true,
+      "elapsed_seconds": 1.537712457939051,
+      "peak_rss_bytes": 43925504,
+      "cpu_seconds": 0.757787,
+      "log": {
+        "path": "generated/cq1429/outputs/fg1412_submit.log",
+        "bytes": 173,
+        "sha256": "7ec8472b3f2bc12cfab8f66d8b9a1f15e5a83a91839a70df6959cf6a537560df"
+      }
+    },
+    "blocker": "From https://github.com/vycdev/NoitaEyePuzzle\n * branch                main       -> FETCH_HEAD\ncp: /Users/vycdev/code/NoitaEyePuzzle-fg1412-intake: Operation not permitted\n"
+  }
+}

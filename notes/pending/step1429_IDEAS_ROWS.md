@@ -12,7 +12,7 @@ The frozen joint solver reproduced the 29-card control and recovered all 1,027 c
 | Model | Cards | Card names | Known | Tracked result |
 | --- | ---: | --- | --- | --- |
 | L1249 | 43 | Unknown | 920 or 766 of 1,027 | 0 certificates in two 300 s memory probes. Main panel withheld. |
-| L1249 | 29 | Unknown | 3/8 (385/1,027) | gate38_1411 running at the experiment closeout. Grade and fg1412 request pending. |
+| L1249 | 29 | Unknown | 3/8 (385/1,027) | gate38_1411 FAIL, 2/4 with equivalence and a clean null. EN0 and EN1 abstained, FI0 and FI1 returned 1,027/1,027. R2 ungraded. fg1412 intake write denied. |
 
 [Report](../CLAUSE43_20261118.md) · [Receipts](../../results/clause43_1429_20261118/)
 <!-- END_CLAUSE43_1429 -->
