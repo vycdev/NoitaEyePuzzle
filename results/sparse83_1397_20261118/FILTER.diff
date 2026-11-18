@@ -1,0 +1,518 @@
+--- generated/fq1395/fq1395_decode.cpp
++++ scripts/sf1397_decode.cpp
+@@ -20,0 +21 @@
++#include <unordered_map>
+@@ -27,16 +28 @@
+-// Four sorted seven-bit sites plus an orientation. Row order and values
+-// are identical to the dense vectors. The dense 83-card catalogue would
+-// require over 50 GB; this keeps the original row iteration within memory.
+-struct PackedRow {
+- uint32_t code;
+- int operator[](int r) const {
+-  static constexpr int image[6][4]={{0,1,2,3},{1,2,0,3},{2,0,1,3},
+-                                    {1,0,3,2},{2,3,0,1},{3,2,1,0}};
+-  const int kind=code>>28;
+-  if(!kind)return r;
+-  for(int i=0;i<(kind<3?3:4);++i){
+-   if(int((code>>(7*i))&127)==r)return (code>>(7*image[kind][i]))&127;
+-  }
+-  return r;
+- }
+-};
++#include "sf1397_index.h"
+@@ -52 +37,0 @@
+- using Row=conditional_t<is_same_v<Mask,uint32_t>,vector<int>,PackedRow>;
+@@ -85,2 +70 @@
+- int legalcount(int x){int count=0;for(const auto&row:catalogue[x]){bool ok=true;
+-  for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}count+=ok;}return count;}
++ int legalcount(int x){row_index.sync(x,&d[ix(x,0)]);return row_index.letters[x].count;}
+@@ -92 +76,2 @@
+- vector<vector<Row>> catalogue;
++ RowIndex<Mask> row_index;
++ bool root_only=false,dump_rows=false;
+@@ -101,24 +86,18 @@
+- void makecatalogue(){
+-  catalogue.resize(a); vector<int> id(n);iota(id.begin(),id.end(),0);
+-  for(int x=0;x<a;++x){
+-   auto add=[&](const vector<int>& row,unsigned packed){
+-    for(int r:readers)if((row[r]+1)%n==readers[x])return;
+-    if constexpr(is_same_v<Row,PackedRow>)catalogue[x].push_back({packed});
+-    else catalogue[x].push_back(row);
+-   };
+-   add(id,0);if(!x)continue;
+-   for(int u=0;u<n;++u)for(int v=u+1;v<n;++v)for(int w=v+1;w<n;++w){
+-    const unsigned sites=u|(v<<7)|(w<<14);
+-    auto row=id;row[u]=v;row[v]=w;row[w]=u;add(row,sites|(1u<<28));
+-    row=id;row[u]=w;row[w]=v;row[v]=u;add(row,sites|(2u<<28));
+-    for(int z=w+1;z<n;++z){
+-     const unsigned four=sites|(z<<21);
+-     row=id;swap(row[u],row[v]);swap(row[w],row[z]);add(row,four|(3u<<28));
+-     row=id;swap(row[u],row[w]);swap(row[v],row[z]);add(row,four|(4u<<28));
+-     row=id;swap(row[u],row[z]);swap(row[v],row[w]);add(row,four|(5u<<28));
+-    }
+-   }
+-  }
+- }
+- // Optional BANK2 format: n a, then each letter's count and T rows.
+- // Intersect in original catalogue order so a full bank preserves traversal.
++ PackedRow pack_bank_row(const vector<int>& row){
++  unsigned code=0;
++  int sites[4],count=0;
++  for(int r=0;r<n;++r)if(row[r]!=r){
++   if(count==4)throw runtime_error("illegal row in bank");
++   sites[count]=r;code|=unsigned(r)<<(7*count++);
++  }
++  if(count==0)return {0};
++  if(count<3)throw runtime_error("illegal row in bank");
++  for(unsigned kind=count==3?1:3;kind<=(count==3?2:5);++kind){
++   PackedRow candidate{code|(kind<<28)};
++   bool match=true;
++   for(int j=0;j<count;++j)match&=candidate[sites[j]]==row[sites[j]];
++   if(match)return candidate;
++  }
++  throw runtime_error("illegal row in bank");
++ }
++ // BANK2 is optional. Assign accepted rows their original catalogue IDs.
+@@ -128,0 +108 @@
++  unordered_map<uint32_t,vector<int>> owners;
+@@ -131,12 +111,10 @@
+-   set<vector<int>> allowed;
+-   for(int j=0;j<count;++j){vector<int> row(n);for(int&v:row)bank>>v;
+-    if(!bank)throw runtime_error("truncated row bank");allowed.insert(row);}
+-   vector<Row> filtered;
+-   for(const auto&row:catalogue[x]){
+-    if constexpr(is_same_v<Row,PackedRow>){
+-     vector<int> dense(n);for(int r=0;r<n;++r)dense[r]=row[r];
+-     if(allowed.erase(dense))filtered.push_back(row);
+-    }else if(allowed.erase(row))filtered.push_back(row);
+-   }
+-   if(!allowed.empty())throw runtime_error("illegal row in bank");
+-   catalogue[x].swap(filtered);
++   set<uint32_t> unique;
++   for(int j=0;j<count;++j){
++    vector<int> row(n);for(int& v:row)bank>>v;
++    if(!bank)throw runtime_error("truncated row bank");
++    if(any_of(readers.begin(),readers.end(),[&](int r){return (row[r]+1)%n==readers[x];}))
++     throw runtime_error("illegal bank reader adjacency");
++    const auto packed=pack_bank_row(row);
++    if(!x&&packed.code!=0)throw runtime_error("nonidentity row zero in bank");
++    if(unique.insert(packed.code).second)owners[packed.code].push_back(x);
++   }
+@@ -144,0 +123,10 @@
++  vector<vector<uint32_t>> ids(a);
++  for(uint32_t id=0;id<row_index.rows.size()&&!owners.empty();++id){
++   if((id&16383)==0)check_clock();
++   auto found=owners.find(row_index.rows[id].code);
++   if(found==owners.end())continue;
++   for(int x:found->second)ids[x].push_back(id);
++   owners.erase(found);
++  }
++  if(!owners.empty())throw runtime_error("illegal row in bank");
++  for(int x=0;x<a;++x)row_index.restrict_bank(x,ids[x]);
+@@ -147,7 +135,3 @@
+-  vector<Mask> unions(n,0);int count=0;
+-  for(const auto& row:catalogue[p]){
+-   bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(p,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}
+-   if(ok){++count;for(int r=0;r<n;++r)unions[r]|=Mask(1)<<((row[r]+1)%n);}
+-  }
+-  if(!count)return false;
+-  for(int r=0;r<n;++r)if(!reduce(ix(p,r),unions[r]))return false;
++  row_index.sync(p,&d[ix(p,0)]);
++  if(!row_index.letters[p].count)return false;
++  for(int r=0;r<n;++r)if(!reduce(ix(p,r),row_index.support(p,r)))return false;
+@@ -226,5 +210,4 @@
+-  for(int x=0;x<a;++x){bool found=false;
+-   for(const auto& row:catalogue[x]){
+-    bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}
+-    if(ok){for(int r=0;r<n;++r)flat.push_back((row[r]+1)%n);found=true;break;}
+-   }if(!found)throw runtime_error("no canonical legal row");
++  for(int x=0;x<a;++x){
++   row_index.sync(x,&d[ix(x,0)]);
++   const auto row=row_index.first(x);
++   for(int r=0;r<n;++r)flat.push_back((row[r]+1)%n);
+@@ -238 +221 @@
+- string status="CAPPED",out; mt19937 rng; chrono::steady_clock::time_point start;
++ string status="CAPPED",out; mt19937 rng; double start=0;
+@@ -240 +223,76 @@
+- double elapsed(){return chrono::duration<double>(chrono::steady_clock::now()-start).count();}
++ static double awake(){return double(clock_gettime_nsec_np(CLOCK_UPTIME_RAW))*1e-9;}
++ double elapsed(){return awake()-start;}
++ double next_memory_check=0;
++ void check_clock(){
++  const double now=elapsed();
++  if(now>=cap)throw Stop();
++  if(now>=next_memory_check){
++   rusage usage{};getrusage(RUSAGE_SELF,&usage);
++   if(uint64_t(usage.ru_maxrss)>=4ull<<30)throw runtime_error("4 GiB resident memory cap");
++   next_memory_check=now+.5;
++  }
++ }
++ struct RootPass {
++  double seconds;
++  uint64_t operations,removed,postings;
++  vector<uint32_t> counts;
++  bool complete;
++ };
++ vector<RootPass> rootpasses;
++ vector<uint32_t> initial_row_counts;
++ double setupseconds=0,pass_begin=0;
++ uint64_t op_begin=0,removed_begin=0,postings_begin=0;
++ size_t pass_end=0;
++ void record_pass(bool complete){
++  RootPass pass{elapsed()-pass_begin,propops-op_begin,row_index.rows_removed-removed_begin,
++                row_index.posting_visits-postings_begin,{},complete};
++  for(const auto& letter:row_index.letters)pass.counts.push_back(letter.count);
++  rootpasses.push_back(std::move(pass));
++  pass_begin=elapsed();op_begin=propops;removed_begin=row_index.rows_removed;
++  postings_begin=row_index.posting_visits;pass_end=queue.size();
++ }
++ void save_root(){
++  if(setupseconds==0)setupseconds=elapsed();
++  if(!rootdone)rootseconds=elapsed();
++  rootdomains.clear();
++  for(int p=0;p<a+1;++p)for(int r=0;r<n;++r)
++   if(size_t(ix(p,r))<d.size())rootdomains.push_back(d[ix(p,r)]);
++  ofstream f(out+".root.json.tmp");f.precision(17);
++  auto counts=[&](const auto& values){
++   f<<'[';bool comma=false;
++   for(auto value:values){if(comma)f<<',';f<<value;comma=true;}
++   f<<']';
++  };
++  f<<"{\"setup_seconds\":"<<setupseconds<<",\"propagation_seconds\":"<<max(0.0,rootseconds-setupseconds)
++   <<",\"complete\":"<<(rootdone?"true":"false")<<",\"consistent\":"<<(rootok?"true":"false")
++   <<",\"universal_rows\":"<<row_index.rows.size()<<",\"posting_ids\":"<<row_index.postings.size()
++   <<",\"initial_rows\":";
++  counts(initial_row_counts);
++  f<<",\"counts_reconciled\":"<<((rootdone&&rootok)?"true":"false")<<",\"passes\":[";
++  for(size_t i=0;i<rootpasses.size();++i){
++   if(i)f<<',';
++   auto& pass=rootpasses[i];
++   f<<"{\"seconds\":"<<pass.seconds<<",\"operations\":"<<pass.operations<<",\"rows_removed\":"<<pass.removed
++    <<",\"posting_visits\":"<<pass.postings<<",\"complete\":"<<(pass.complete?"true":"false")<<",\"rows\":";
++   counts(pass.counts);f<<'}';
++  }
++  f<<"],\"rows\":";
++  vector<uint32_t> final_counts;
++  for(const auto& letter:row_index.letters)final_counts.push_back(letter.count);
++  counts(final_counts);
++  f<<"}\n";f.close();
++  rename((out+".root.json.tmp").c_str(),(out+".root.json").c_str());
++  if(dump_rows&&rootdone&&rootok){
++   ofstream rows_file(out+".rows");
++   for(int x=0;x<a;++x){
++    const auto& live=row_index.letters[x].live;
++    for(size_t w=0;w<live.size();++w)RowIndex<Mask>::each(live[w],w,[&](uint32_t id){
++     const auto row=row_index.rows[id];
++     for(int r=0;r<n;++r){if(r)rows_file<<' ';rows_file<<row[r];}
++     rows_file<<'\n';
++    });
++    rows_file<<'\n';
++   }
++  }
++ }
++
+@@ -290 +348 @@
+-   if((propops&255)==0&&elapsed()>=cap)throw Stop();
++   if((propops&31)==0)check_clock();
+@@ -291,0 +350,6 @@
++   if(ok&&!rootdone&&head==pass_end){
++    // Reconcile diagnostic counts at the queue boundary without changing
++    // domains, queue order or the filtering performed by perm().
++    for(int x=0;x<a;++x)row_index.sync(x,&d[ix(x,0)]);
++    record_pass(true);
++   }
+@@ -487,0 +552 @@
++   setupseconds=pass_begin=elapsed();pass_end=queue.size();
+@@ -489,3 +554,7 @@
+-   for(int p=0;p<a+1;++p)for(int r=0;r<n;++r)rootdomains.push_back(d[ix(p,r)]);
+-   output();if(!rootok){status="UNSAT";exhaustive=true;output();return;}
+-   if(tracker){ofstream f(out+".letters.json");f<<'[';for(int x=0;x<a;++x){if(x)f<<',';f<<"{\"letter\":"<<x<<",\"known_count\":"<<knownfreq[x]<<",\"prefix_transitions\":"<<freq[x]<<",\"catalogue_rows\":"<<catalogue[x].size()<<",\"root_legal_rows\":"<<legalcount(x)<<'}';}f<<"]\n";}
++   for(int x=0;x<a;++x)row_index.sync(x,&d[ix(x,0)]);
++   save_root();
++   if(!rootok){status="UNSAT";exhaustive=true;output();return;}
++   if(root_only){status="ROOT_COMPLETE";output();return;}
++   row_index.freeze_root();
++   output();
++   if(tracker){ofstream f(out+".letters.json");f<<'[';for(int x=0;x<a;++x){if(x)f<<',';f<<"{\"letter\":"<<x<<",\"known_count\":"<<knownfreq[x]<<",\"prefix_transitions\":"<<freq[x]<<",\"catalogue_rows\":"<<row_index.rows.size()<<",\"root_legal_rows\":"<<legalcount(x)<<'}';}f<<"]\n";}
+@@ -493 +562 @@
+-  }catch(Stop&){status="CAPPED";}output();
++  }catch(Stop&){status="CAPPED";if(!rootdone){record_pass(false);save_root();rootfixed=fixed();}}output();
+@@ -500 +569 @@
+-  readers.resize(a);for(int x=0;x<a;++x)readers[x]=(n==83&&a==27)?3*x:n*x/a;makecatalogue();
++  readers.resize(a);for(int x=0;x<a;++x)readers[x]=(n==83&&a==27)?3*x:n*x/a;
+@@ -509 +578 @@
+-  for(int x=1;x<a;++x)for(int j=0;j<a;++j)ok=reduce(ix(x,readers[j]),full&~(Mask(1)<<readers[x]))&&ok;
++  for(int x=0;x<a;++x)for(int j=0;j<a;++j)ok=reduce(ix(x,readers[j]),full&~(Mask(1)<<readers[x]))&&ok;
+@@ -517 +586 @@
+-  if(!in)throw runtime_error("bad input");string bankpath;if(in>>bankpath)allowlist(bankpath);
++  if(!in)throw runtime_error("bad input");string bankpath;in>>bankpath;
+@@ -522 +591,12 @@
+-  if(!ok){status="UNSAT";rootdone=true;rootok=false;rootfixed=fixed();rootseconds=elapsed();output();exit(0);}
++  if(!ok){status="UNSAT";rootdone=true;rootok=false;rootfixed=fixed();rootseconds=elapsed();save_root();output();return;}
++  row_index.check=[&]{check_clock();};
++  row_index.build(n,a);
++  allowlist(bankpath);
++  for(int x=0;x<a;++x){
++   vector<Mask> structural(n,full);
++   for(int r:readers)structural[r]&=~(Mask(1)<<readers[x]);
++   row_index.sync(x,structural.data());
++   initial_row_counts.push_back(row_index.letters[x].count);
++  }
++  removed_begin=row_index.rows_removed;
++  postings_begin=row_index.posting_visits;
+@@ -526 +606,19 @@
+- Solver<Mask> s;s.start=chrono::steady_clock::now();s.out=argv[2];if(argc==4)s.branch_all=string(argv[3])!="keys";if(argc==4&&string(argv[3])=="legacy"){s.distinct=false;s.branch_all=false;}try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;
++ Solver<Mask> s;
++ s.start=s.awake();
++ s.out=argv[2];
++ if(argc==4){
++  const string mode=argv[3];
++  s.root_only=mode=="root"||mode=="root-rows";
++  s.dump_rows=mode=="root-rows";
++  s.branch_all=mode!="keys";
++  if(mode=="legacy"){s.distinct=false;s.branch_all=false;}
++ }
++ try{
++  s.read(argv[1]);
++  if(!s.rootdone)s.run();
++ }catch(Stop&){
++  s.save_root();s.output();
++ }catch(const exception& e){
++  cerr<<e.what()<<'\n';return 3;
++ }
++ return 0;
+--- /dev/null
++++ scripts/sf1397_index.h
+@@ -0,0 +1,232 @@
++// Exact moved-pair postings shared by all letters. The untouched value is
++// implicit, with a per-site bitmap for its complement.
++#pragma once
++
++struct PackedRow {
++ uint32_t code;
++ static constexpr int image[6][4] = {{0,1,2,3}, {1,2,0,3}, {2,0,1,3},
++                                     {1,0,3,2}, {2,3,0,1}, {3,2,1,0}};
++ int site(int i) const { return (code >> (7*i)) & 127; }
++ int kind() const { return code >> 28; }
++ int size() const { return kind() == 0 ? 0 : kind() < 3 ? 3 : 4; }
++ int operator[](int r) const {
++  for(int i=0;i<size();++i) if(site(i)==r) return site(image[kind()][i]);
++  return r;
++ }
++};
++
++template<class Mask> struct RowIndex {
++ using Word = uint64_t;
++ using ClockCheck = function<void()>;
++ struct Letter {
++  vector<Word> live, base;
++  vector<uint32_t> pair_count, moved;
++  vector<Mask> domains;
++  uint32_t count=0;
++ };
++ int n=0, words=0;
++ vector<PackedRow> rows;
++ vector<uint32_t> offsets, postings, pair_totals;
++ vector<vector<Word>> touched;
++ vector<Letter> letters;
++ uint64_t posting_visits=0, rows_added=0, rows_removed=0;
++ ClockCheck check;
++
++ int advance(int t) const { return t+1==n ? 0 : t+1; }
++ int pair(int r,int v) const { return r*n+v; }
++ template<class Visit> void literals(PackedRow row, Visit visit) const {
++  for(int j=0;j<row.size();++j)
++   visit(row.site(j),advance(row.site(PackedRow::image[row.kind()][j])));
++ }
++ static bool has(const vector<Word>& bits,uint32_t id) {
++  return bits[id/64] & (Word(1)<<(id%64));
++ }
++ static void set(vector<Word>& bits,uint32_t id) { bits[id/64] |= Word(1)<<(id%64); }
++ static int bit(Mask m) {
++  const uint64_t low=uint64_t(m);
++  return low ? __builtin_ctzll(low) : 64+__builtin_ctzll(uint64_t(__uint128_t(m)>>64));
++ }
++ template<class Visit> static void each(Word word,size_t offset,Visit visit) {
++  while(word){
++   const uint32_t id=uint32_t(offset*64+__builtin_ctzll(word));
++   word &= word-1;
++   visit(id);
++  }
++ }
++ void build(int cards,int a) {
++  n=cards;
++  const size_t triples=n<3 ? 0 : size_t(n)*(n-1)*(n-2)/6;
++  const size_t quads=n<4 ? 0 : size_t(n)*(n-1)*(n-2)*(n-3)/24;
++  rows.reserve(1+2*triples+3*quads);
++  rows.push_back({0});
++  for(int u=0;u<n;++u){
++   check();
++   for(int v=u+1;v<n;++v)for(int w=v+1;w<n;++w){
++    const unsigned sites=u|(v<<7)|(w<<14);
++    rows.push_back({sites|(1u<<28)});
++    rows.push_back({sites|(2u<<28)});
++    for(int z=w+1;z<n;++z){
++     const unsigned four=sites|(z<<21);
++     for(unsigned kind=3;kind<=5;++kind) rows.push_back({four|(kind<<28)});
++    }
++   }
++  }
++  words=int((rows.size()+63)/64);
++  touched.assign(n,vector<Word>(words));
++  pair_totals.assign(n*n,0);
++  vector<uint32_t> moved_totals(n,0);
++  for(uint32_t id=0;id<rows.size();++id){
++   if((id&16383)==0) check();
++   literals(rows[id],[&](int r,int v){
++    ++pair_totals[pair(r,v)];
++    ++moved_totals[r];
++    set(touched[r],id);
++   });
++  }
++  offsets.assign(n*n+1,0);
++  partial_sum(pair_totals.begin(),pair_totals.end(),offsets.begin()+1);
++  postings.resize(offsets.back());
++  vector<uint32_t> cursor=offsets;
++  for(uint32_t id=0;id<rows.size();++id){
++   if((id&16383)==0) check();
++   literals(rows[id],[&](int r,int v){ postings[cursor[pair(r,v)]++]=id; });
++  }
++  letters.resize(a);
++  for(int x=0;x<a;++x){
++   check();
++   auto& letter=letters[x];
++   letter.live.assign(words,~Word(0));
++   if(rows.size()%64) letter.live.back()=(Word(1)<<(rows.size()%64))-1;
++   letter.count=uint32_t(rows.size());
++   letter.pair_count=pair_totals;
++   letter.moved=moved_totals;
++   letter.domains.assign(n,(Mask(1)<<n)-1);
++  }
++  restrict_bank(0,{0});
++ }
++ void count_row(Letter& letter,uint32_t id,int step) {
++  letter.count+=step;
++  literals(rows[id],[&](int r,int v){
++   letter.pair_count[pair(r,v)]+=step;
++   letter.moved[r]+=step;
++  });
++ }
++ void restrict_bank(int x,const vector<uint32_t>& ids) {
++  auto& letter=letters[x];
++  fill(letter.live.begin(),letter.live.end(),0);
++  fill(letter.pair_count.begin(),letter.pair_count.end(),0);
++  fill(letter.moved.begin(),letter.moved.end(),0);
++  letter.count=0;
++  for(uint32_t id:ids){
++   set(letter.live,id);
++   count_row(letter,id,1);
++  }
++ }
++ void freeze_root() {
++  for(auto& letter:letters) letter.base=letter.live;
++ }
++ bool matches(uint32_t id,const Mask* domains,Mask forced) const {
++  const PackedRow row=rows[id];
++  Mask sites=0;
++  for(int j=0;j<row.size();++j){
++   const int r=row.site(j);
++   const int v=advance(row.site(PackedRow::image[row.kind()][j]));
++   if(!(domains[r]&(Mask(1)<<v))) return false;
++   sites|=Mask(1)<<r;
++  }
++  return (forced&~sites)==0;
++ }
++ template<class Visit> void posting(int key,Visit visit) {
++  for(uint32_t i=offsets[key];i<offsets[key+1];++i){
++   if((i&16383)==0) check();
++   visit(postings[i]);
++  }
++ }
++ void sync(int x,const Mask* domains) {
++  auto& letter=letters[x];
++  // Forward and inverse reductions keep the forward cells authoritative.
++  Mask forced=0, baseline_removed=0, baseline_restored=0;
++  for(int r=0;r<n;++r){
++   const Mask baseline=Mask(1)<<advance(r);
++   if(!(domains[r]&baseline)){
++    forced|=Mask(1)<<r;
++    if(letter.domains[r]&baseline) baseline_removed|=Mask(1)<<r;
++   }else if(!(letter.domains[r]&baseline)) baseline_restored|=Mask(1)<<r;
++  }
++  auto remove=[&](uint32_t id){
++   if(!has(letter.live,id)) return;
++   letter.live[id/64]&=~(Word(1)<<(id%64));
++   count_row(letter,id,-1);
++   ++rows_removed;
++  };
++  auto restore=[&](uint32_t id){
++   if(has(letter.live,id)||!has(letter.base,id)||!matches(id,domains,forced)) return;
++   set(letter.live,id);
++   count_row(letter,id,1);
++   ++rows_added;
++  };
++  if(baseline_removed){
++   // Losing an implicit baseline can discard nearly the entire row set.
++   // Intersect its complement and rebuild counts from the small retained set.
++   Letter retained;
++   retained.live.resize(words);
++   retained.pair_count.resize(n*n);
++   retained.moved.resize(n);
++   for(int w=0;w<words;++w){
++    if((w&2047)==0) check();
++    Word keep=letter.live[w];
++    for(Mask sites=baseline_removed;sites&&keep;sites&=sites-1) keep&=touched[bit(sites)][w];
++    each(keep,w,[&](uint32_t id){
++     if(matches(id,domains,forced)){
++      set(retained.live,id);
++      count_row(retained,id,1);
++     }
++    });
++   }
++   rows_removed+=letter.count-retained.count;
++   letter.live.swap(retained.live);
++   letter.pair_count.swap(retained.pair_count);
++   letter.moved.swap(retained.moved);
++   letter.count=retained.count;
++  }else{
++   for(int r=0;r<n;++r){
++    for(Mask gone=letter.domains[r]&~domains[r];gone;gone&=gone-1){
++     const int k=pair(r,bit(gone));
++     if(!letter.pair_count[k]) continue;
++     posting_visits+=offsets[k+1]-offsets[k];
++     posting(k,remove);
++    }
++   }
++  }
++  if(baseline_restored){
++   for(int w=0;w<words;++w){
++    if((w&2047)==0) check();
++    const Word possible=letter.base.at(w)&~letter.live[w];
++    Word affected=0;
++    for(Mask sites=baseline_restored;sites;sites&=sites-1) affected|=~touched[bit(sites)][w];
++    each(possible&affected,w,restore);
++   }
++  }
++  for(int r=0;r<n;++r){
++   const Mask baseline=Mask(1)<<advance(r);
++   for(Mask added=domains[r]&~letter.domains[r]&~baseline;added;added&=added-1){
++    const int k=pair(r,bit(added));
++    posting_visits+=offsets[k+1]-offsets[k];
++    posting(k,restore);
++   }
++  }
++  copy_n(domains,n,letter.domains.begin());
++ }
++ Mask support(int x,int r) const {
++  const auto& letter=letters[x];
++  Mask keep=letter.count>letter.moved[r] ? Mask(1)<<advance(r) : 0;
++  for(int v=0;v<n;++v) if(letter.pair_count[pair(r,v)]) keep|=Mask(1)<<v;
++  return keep;
++ }
++ PackedRow first(int x) const {
++  const auto& letter=letters[x];
++  for(size_t w=0;w<letter.live.size();++w)
++   if(letter.live[w]) return rows[w*64+__builtin_ctzll(letter.live[w])];
++  throw runtime_error("no canonical legal row");
++ }
++};
