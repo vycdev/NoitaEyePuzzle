@@ -1,0 +1,22 @@
+{
+  "summary": "The initial 7/8 first-certificate attempt capped in both engines before either produced text. The agreement check used a smaller 31/32 unknown-key control, and the Stage 0 checks were repeated on the final build.",
+  "terminal": {
+    "eager": {
+      "status": "CAPPED",
+      "expanded": 22,
+      "elapsed_seconds": 240.05931875,
+      "certified_completions": 0
+    },
+    "lazy": {
+      "status": "CAPPED",
+      "expanded": 11877,
+      "elapsed_seconds": 240.032414209,
+      "certified_completions": 0
+    }
+  },
+  "archive": "generated/wl1432/preflight",
+  "watchdog_precheck": {
+    "archive": "generated/wl1432/preflight_watchdog",
+    "result": "Old watchdog received EPERM for a process-group signal after a fast local child completed. The revised runner rechecks exit races and signals only the individual owned child."
+  }
+}

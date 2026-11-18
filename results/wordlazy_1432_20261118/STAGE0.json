@@ -1,0 +1,201 @@
+{
+  "awake_seconds": 1111.177666625008,
+  "built": {
+    "binary": {
+      "bytes": 340152,
+      "path": "generated/wl1432/wordlazy",
+      "sha256": "ed3d0b7915531ef49b3a2f46b0acc31ab3f0fa1352ba26efd4b3e7f8db37b9ab"
+    },
+    "materialized": {
+      "bytes": 42881,
+      "path": "generated/wl1432/wordlazy.cpp",
+      "sha256": "d7eecf47049d9341448e497dda89d8a9850ef3cc4a6130f3c7d55827142643e0"
+    },
+    "old_materialized": {
+      "bytes": 42409,
+      "path": "generated/wf1431/wordfill.cpp",
+      "sha256": "356b631ec24f965528c142b6216c7ee56b028aea9e32aa755c844afc0d6e2259"
+    },
+    "snapshots": {
+      "bytes": 3424,
+      "path": "generated/wl1432/wl1432_snapshots.h",
+      "sha256": "db858030513d58bf8a2a0f71cbaa1864cea10c39bfb0002d3db044387650077e"
+    },
+    "snapshots_foundation": {
+      "bytes": 3396,
+      "path": "scripts/ro1421_order.h",
+      "sha256": "e457e66b16f83647f15c8117d42c149444b4c43e66b81a195e985f5515afb333"
+    }
+  },
+  "first": {
+    "bytes": 5197,
+    "path": "results/wordlazy_1432_20261118/CONTROL_FIRST.json",
+    "sha256": "abcf129d33eb8449669307eda08525ce953a8a73ceb016c7e645c714f1e5693b"
+  },
+  "first_known": 11,
+  "free_bytes": 127385600000,
+  "inputs": {
+    "bytes": 4609,
+    "path": "results/wordlazy_1432_20261118/INPUTS.json",
+    "sha256": "809449a04a9ba4b5ff425af9a0768230d0b8ca0d614f5a31f5ea837ac29cbe40"
+  },
+  "lexicon_coverage": {
+    "EN_a": {
+      "covered": 94,
+      "fraction": 0.7966101694915254,
+      "tokens": 118
+    },
+    "EN_c": {
+      "covered": 101,
+      "fraction": 0.7952755905511811,
+      "tokens": 127
+    },
+    "en1": {
+      "covered": 92,
+      "fraction": 0.7540983606557377,
+      "tokens": 122
+    },
+    "fi0": {
+      "covered": 33,
+      "fraction": 0.35106382978723405,
+      "tokens": 94
+    }
+  },
+  "replay": {
+    "bytes": 8646,
+    "path": "results/wordlazy_1432_20261118/CONTROL_REPLAY.json",
+    "sha256": "f69eb73f4949b6d03c56bb821bfd2b40e38c46f3a4cf6e1c804216221458f94b"
+  },
+  "speed": {
+    "eager": {
+      "expanded": 8,
+      "lazy": {
+        "accepted_explicit_characters": 0,
+        "contradicted_prefix_hits": 0,
+        "deepest_expanded": 0,
+        "lazy": false,
+        "popped_children": 0,
+        "rejected_children": 0,
+        "snapshots": 0,
+        "spill_capped": false,
+        "word_pops": 0
+      },
+      "per_second": 0.0666601332564556,
+      "seal": [
+        {
+          "bytes": 8373,
+          "path": "generated/wl1432/outputs/speed_eager.json",
+          "sha256": "95ce6d50a0312f88030737ec4cb50482a16bb118cc50e59207e7eff4bde80e85"
+        },
+        {
+          "bytes": 0,
+          "path": "generated/wl1432/outputs/speed_eager.json.expansions.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 189,
+          "path": "generated/wl1432/outputs/speed_eager.json.lazy.json",
+          "sha256": "2dbeb157c7f5dc363611847fc11f8fa415510694a8dfcdb208790ebff63eaa7b"
+        },
+        {
+          "bytes": 140,
+          "path": "generated/wl1432/outputs/speed_eager.json.observation.json",
+          "sha256": "5e9a373b3e90279cfe08336f4a6d1d378a013d4f39fa020c3eb32b15218de51c"
+        },
+        {
+          "bytes": 0,
+          "path": "generated/wl1432/outputs/speed_eager.json.texts.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 457,
+          "path": "generated/wl1432/outputs/speed_eager.json.w4.json",
+          "sha256": "01585fa178561ae2259c23b4c986e01d11e1a9df0b0e7e6dfd48bee378ffe177"
+        },
+        {
+          "bytes": 133,
+          "path": "generated/wl1432/outputs/speed_eager.json.word.json",
+          "sha256": "12bbc977eccaf8c7f5bc7455a08c614a47f65e0b1858fbbf074ab27025c12cb1"
+        }
+      ],
+      "seconds": 120.011761291,
+      "word": {
+        "deepest_hidden": 59,
+        "emission_attempts": 63662,
+        "letter_children": 182,
+        "spill_bytes": 422019647,
+        "trie_arcs": 49179,
+        "word_children": 7360
+      }
+    },
+    "lazy": {
+      "expanded": 2211,
+      "lazy": {
+        "accepted_explicit_characters": 3616,
+        "contradicted_prefix_hits": 45492,
+        "deepest_expanded": 385,
+        "lazy": true,
+        "popped_children": 60838,
+        "rejected_children": 58628,
+        "snapshots": 836,
+        "spill_capped": false,
+        "word_pops": 58038
+      },
+      "per_second": 18.42345376036455,
+      "seal": [
+        {
+          "bytes": 8390,
+          "path": "generated/wl1432/outputs/speed_lazy.json",
+          "sha256": "dcdae5206a3572994c94da538521802a891ac4e2f60fb93c48fc3cfea3094947"
+        },
+        {
+          "bytes": 0,
+          "path": "generated/wl1432/outputs/speed_lazy.json.expansions.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 211,
+          "path": "generated/wl1432/outputs/speed_lazy.json.lazy.json",
+          "sha256": "fc1e8766c1f9f1aab620b1984d2ec75abc52d1ebe91c8e5884fb96260e8241ac"
+        },
+        {
+          "bytes": 143,
+          "path": "generated/wl1432/outputs/speed_lazy.json.observation.json",
+          "sha256": "1505e6ea269fb70c19ff33bc05468973cbd9d75c5e99ab9bcd9783f85a021c76"
+        },
+        {
+          "bytes": 0,
+          "path": "generated/wl1432/outputs/speed_lazy.json.texts.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 454,
+          "path": "generated/wl1432/outputs/speed_lazy.json.w4.json",
+          "sha256": "7dc6f56eba90cc251febc4b0eaaca2a0b2f31cd0bbc663a73bf43d1301585c15"
+        },
+        {
+          "bytes": 129,
+          "path": "generated/wl1432/outputs/speed_lazy.json.word.json",
+          "sha256": "c6c3b36a6f54f87ff6467e0fb4cc11dd4a6c21eaba47963f32519f09ac236bf1"
+        }
+      ],
+      "seconds": 120.010071334,
+      "word": {
+        "deepest_hidden": 385,
+        "emission_attempts": 59390,
+        "letter_children": 1755,
+        "spill_bytes": 37533119,
+        "trie_arcs": 0,
+        "word_children": 455
+      }
+    },
+    "ratio": 276.3788918555808
+  },
+  "status": "PASS",
+  "toy": {
+    "bytes": 3249,
+    "path": "results/wordlazy_1432_20261118/CONTROL_TOY.json",
+    "sha256": "9787376b4478340b5579c876d283a85d7b91aa0a76ffa2d0d5fdc06aac983d7f"
+  },
+  "utc": "2026-11-18T18:59:21.182197+00:00"
+}

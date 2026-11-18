@@ -1,0 +1,249 @@
+{
+  "answers": "Revealed practice only. Timed solver argv has no answer or tracker. Seal before character grading.",
+  "awake_seconds": 1122.894769167062,
+  "build": {
+    "binary": {
+      "bytes": 340152,
+      "path": "generated/wl1432/wordlazy",
+      "sha256": "ed3d0b7915531ef49b3a2f46b0acc31ab3f0fa1352ba26efd4b3e7f8db37b9ab"
+    },
+    "materialized": {
+      "bytes": 42881,
+      "path": "generated/wl1432/wordlazy.cpp",
+      "sha256": "d7eecf47049d9341448e497dda89d8a9850ef3cc4a6130f3c7d55827142643e0"
+    },
+    "old_materialized": {
+      "bytes": 42409,
+      "path": "generated/wf1431/wordfill.cpp",
+      "sha256": "356b631ec24f965528c142b6216c7ee56b028aea9e32aa755c844afc0d6e2259"
+    },
+    "snapshots": {
+      "bytes": 3424,
+      "path": "generated/wl1432/wl1432_snapshots.h",
+      "sha256": "db858030513d58bf8a2a0f71cbaa1864cea10c39bfb0002d3db044387650077e"
+    },
+    "snapshots_foundation": {
+      "bytes": 3396,
+      "path": "scripts/ro1421_order.h",
+      "sha256": "e457e66b16f83647f15c8117d42c149444b4c43e66b81a195e985f5515afb333"
+    }
+  },
+  "concurrency": 2,
+  "control_EN_a": "Uses the five-eighths letter arm from Stage 2.",
+  "disk_floor_bytes": 6442450944,
+  "free_bytes": 127385600000,
+  "guarded_r0_cutoffs": {
+    "bytes": 1231,
+    "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+    "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+  },
+  "inputs": {
+    "bytes": 4609,
+    "path": "results/wordlazy_1432_20261118/INPUTS.json",
+    "sha256": "809449a04a9ba4b5ff425af9a0768230d0b8ca0d614f5a31f5ea837ac29cbe40"
+  },
+  "language": "Top 50000 observed normalized word types by frequency and lexical ties. Unigram counts and bigram counts in each work separately. Interpolate bigram counts with 10 unigram pseudo-observations; condition on the already fixed word stem. Word score in bits is log2 probability minus 1. A fallback letter is the language's frozen R2 order-4 natural log probability converted to log2, minus 1 bit (factor 1/2). Word ends with space or fixed message end. Forced letters add no scored decision.",
+  "minimum_correct": 1007,
+  "optional_known": 253,
+  "optional_seconds": 1200,
+  "panel": [
+    [
+      "EN_a",
+      "EN_a",
+      1800,
+      true
+    ],
+    [
+      "EN_c",
+      "EN_c",
+      1800,
+      true
+    ],
+    [
+      "en1",
+      "en1",
+      1800,
+      true
+    ],
+    [
+      "fi0",
+      "fi0",
+      1800,
+      true
+    ],
+    [
+      "gate_null",
+      "gate_null",
+      1200,
+      true
+    ],
+    [
+      "letters_fi0",
+      "fi0",
+      900,
+      false
+    ]
+  ],
+  "pilot": [
+    [
+      "pilot_words",
+      "pilot",
+      1200,
+      true
+    ],
+    [
+      "pilot_letters",
+      "pilot",
+      1200,
+      false
+    ]
+  ],
+  "previous_rule": {
+    "bytes": 7188,
+    "path": "results/wordfill_1431_20261118/FREEZE.json",
+    "sha256": "2f988b8541602453c03691b1a4154b76026da31ba7a17ab9f4f9cf5dee7e6489"
+  },
+  "r2": {
+    "bytes": 3703,
+    "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+    "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+  },
+  "rank": "Follow each planted path using 1431's exact trie and fallback oracle. Sum log2 of surviving raw child ranks per decision; prefer the planted word when present. Compare with the 1430 letter costs. Diagnostic only.",
+  "ranking_seconds": 300,
+  "readability_floor": -2.46,
+  "science_rule": "C1 at >=1007/1027 in 3/4 practice sets, every return independently legal and exact on all nine messages, and null has no in-budget certificate at the readability floor and all rules abstain. Both legal witnesses replay the same ciphertext, certifying residual equivalence. A passing practice result permits only a proposed fresh gate.",
+  "search": "One queue item per live successor stream. Merge raw model scores by emitted length under the 1431 path priority: cumulative log2 score per explicit character plus 1.5 times the decided fraction. The proposal credits the parent and explicit emissions; unknowable forced progress is credited after propagation. Tie by proposed progress, depth and queue serial; model score ties within a length use lexical order and word precedence. No lookahead propagation. Pop, advance the parent cursor, apply all explicit emissions with the exact 1428 transitions, then close implied prefixes. A surviving child immediately expands at its realized priority, which is at least the popped proposal score. Key-only splitting and the fallback restriction follow 1431. A pop can reject a prefix if an earlier pop proved the same prefix contradictory at the same parent. No beam or candidate limits.",
+  "selection": "One decision for each complete distinct certified pool: C1 uses R2 if it returns, otherwise guarded R0. R2 uses the stable top 20 by order-5 S, their symbol consensus medoid, all within 2% of it and mean unknown order-4 score >= -2.46. R0 uses top S, strict frozen gap or singleton, the same order-4 floor and the frozen per-language worst-message floor.",
+  "sources": [
+    {
+      "bytes": 1667,
+      "path": "scripts/mc1383_eval.h",
+      "sha256": "f59fa9fca7d2c55f17b0b103ac7f5407b3c49e419c513652d012fccbe11f2ffd"
+    },
+    {
+      "bytes": 5440,
+      "path": "scripts/nc1393_fast.h",
+      "sha256": "78b6037c969611c8d338039685e8811c7c14354fc7391c0f95c34fe1ea2b4534"
+    },
+    {
+      "bytes": 2297,
+      "path": "scripts/w4x1414_moves.h",
+      "sha256": "bf9ab6752d1f2f3d49ee0bcd0d244492110518a6d3c480f802a70b713b78f9ab"
+    },
+    {
+      "bytes": 9363,
+      "path": "scripts/wi1418_index.h",
+      "sha256": "fe095becba12e6fea1f2e6035b5930167a8640b469d9fbfdaead8c5cccaef5c7"
+    },
+    {
+      "bytes": 2014,
+      "path": "scripts/ro1421_trace.h",
+      "sha256": "f51b4f49a8f90b3c86736ea7a8dcf9dead2681697bc0f7f6ab9c3786b7701124"
+    },
+    {
+      "bytes": 3396,
+      "path": "scripts/ro1421_order.h",
+      "sha256": "e457e66b16f83647f15c8117d42c149444b4c43e66b81a195e985f5515afb333"
+    },
+    {
+      "bytes": 3164,
+      "path": "scripts/bl1427_choice.h",
+      "sha256": "941a1a17b3171b54abf171711e9810581cb954c3d7e77611e27f8ef3c73e1ae4"
+    },
+    {
+      "bytes": 6111,
+      "path": "scripts/vf1428_value.h",
+      "sha256": "28515fab9ce18bc6cc67bcbaf7fd438fa9cc171d290926e5bf59097f8ce9b9f0"
+    },
+    {
+      "bytes": 5984,
+      "path": "scripts/gf1430_screen.h",
+      "sha256": "c55a2736194449ecea2009f35e0561543af48dab8e1eb9becdd72833c009663d"
+    },
+    {
+      "bytes": 10177,
+      "path": "scripts/gf1430_inputs.py",
+      "sha256": "19f00be3e263bff5a7ca307e20cca8204fb763804feacb45c761babe15528462"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 18081,
+      "path": "scripts/bl1427_run.py",
+      "sha256": "ebef8d200783ac40d5c59b407d0cf0f8bdd823e3a5765cd3c2b80a2b758e851a"
+    },
+    {
+      "bytes": 5148,
+      "path": "scripts/ro1421_build.py",
+      "sha256": "24e5039ed3b24ac2d1bc15bfd3c2a41b68d695706928535c1479d7d8f01aee38"
+    },
+    {
+      "bytes": 1813,
+      "path": "scripts/wf1431_build.py",
+      "sha256": "69dcd3086daf2108baf515431d376ea563cf655451536640a4b1adf2beb84635"
+    },
+    {
+      "bytes": 12739,
+      "path": "scripts/wf1431_inputs.py",
+      "sha256": "f9563bef1df65a7a0116c9d8a6fba9af54627380bf8f4c9d0d98729b02a6755a"
+    },
+    {
+      "bytes": 2377,
+      "path": "scripts/wf1431_model.h",
+      "sha256": "da9752dd8061f138b4b84a627bbb53a9d0b378fa5a97e7a215d88fbd70c056ac"
+    },
+    {
+      "bytes": 21514,
+      "path": "scripts/wf1431_run.py",
+      "sha256": "1256d8cf15ba6c08a5e63a789c7206f902d01764a442f50de1e5ae7dcee028cf"
+    },
+    {
+      "bytes": 9276,
+      "path": "scripts/wf1431_search.h",
+      "sha256": "fc822c52e9fe5cd2025eb74636fdca4a03995177b84af9e7bf308f4c5e36f487"
+    },
+    {
+      "bytes": 24059,
+      "path": "scripts/wl1432_run.py",
+      "sha256": "9415bde866d8b800c86671564aef5afd28c1b8c9328fef82770af3ca9a8f4537"
+    },
+    {
+      "bytes": 2596,
+      "path": "scripts/wl1432_build.py",
+      "sha256": "8c1de50d5f0db7f4ad0255259467f82f150889ab0526f230c10fc91529217d2e"
+    },
+    {
+      "bytes": 11470,
+      "path": "scripts/wl1432_search.h",
+      "sha256": "02159f6ee3c6c7030da6b7eafe43a19a090dff68d3227d0ea1af0be3234e9969"
+    },
+    {
+      "bytes": 18081,
+      "path": "scripts/bl1427_run.py",
+      "sha256": "ebef8d200783ac40d5c59b407d0cf0f8bdd823e3a5765cd3c2b80a2b758e851a"
+    },
+    {
+      "bytes": 3396,
+      "path": "scripts/ro1421_order.h",
+      "sha256": "e457e66b16f83647f15c8117d42c149444b4c43e66b81a195e985f5515afb333"
+    }
+  ],
+  "spill_bytes": 16106127360,
+  "stage0": {
+    "bytes": 6468,
+    "path": "results/wordlazy_1432_20261118/STAGE0.json",
+    "sha256": "86ca23a81a9df9cc8fd6c39d8d3e78b32c15891cfb5af60c76e5adbaa01b7da1"
+  },
+  "stage2_rule": "Report results and always proceed to Stage 3.",
+  "status": "FROZEN_BEFORE_STAGES_2_AND_3",
+  "utc": "2026-11-18T18:59:32.899352+00:00",
+  "watchdog_rss_bytes": 4294967296
+}
