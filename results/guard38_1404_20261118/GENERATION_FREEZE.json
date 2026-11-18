@@ -1,0 +1,368 @@
+{
+  "awake_seconds": 1193.5855670414749,
+  "beam_wall_caps": 1200,
+  "beam_widths": {
+    "original": 20000,
+    "wider": 60000
+  },
+  "binary_build_sources": [
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 5252,
+      "path": "scripts/b2_1358_banks.cpp",
+      "sha256": "de8585b4d7ce749544c2c705307f6cb68a2dd3db10aa1ba54b0ff41e3f56ed8e"
+    },
+    {
+      "bytes": 2974,
+      "path": "scripts/rp1348_names.cpp",
+      "sha256": "48d3702d3aa42687ca1fcabc21d5d79cc9f560ec050b5b6568fdb8f53729ead3"
+    },
+    {
+      "bytes": 35575,
+      "path": "scripts/fb1385_refill.cpp",
+      "sha256": "72ed035eaf90257c35bd147ba9f9ce92d9334f098a86e23c69de9d7987d42aa8"
+    },
+    {
+      "bytes": 1471,
+      "path": "scripts/fb1385_support.h",
+      "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+    },
+    {
+      "bytes": 38602,
+      "path": "scripts/bf1396_refill.cpp",
+      "sha256": "ff3580dd1a47dc7db3206460b05a89a9585f63ae8b3dda672a6a29b46da8567f"
+    }
+  ],
+  "builder": {
+    "bytes": 2857,
+    "path": "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+    "sha256": "2a13375c8c55a9e32a661467e598961a400eb834595a467dff0263074876b1da"
+  },
+  "builder_dependency_receipt": {
+    "bytes": 2091,
+    "path": "results/bankrebuild_1388_20261117/DEPENDENCIES.json",
+    "sha256": "966554265430d87f9273ffd617daabe9c722d9ca2fe1346804e9b5bbeb5ba45d"
+  },
+  "cases": [
+    "en0",
+    "en1",
+    "fi0",
+    "fi1",
+    "null_en0"
+  ],
+  "condition_recipe": "Frozen 1388 root, conditional single-row or paired expansion and 1,200 worker-second parity probing.",
+  "draw_commitment": {
+    "bytes": 32,
+    "sha256": "b5bb4f95249784b2c3ca6077362dd0d4ac5b84b3b842c5508a299d7ccb0ea140"
+  },
+  "expand_recipe": "Six nested key-prefix unions, distance 2 and degree 1 via BANK2.",
+  "framing": {
+    "cards": 29,
+    "known_characters": 385,
+    "known_prefixes": [
+      37,
+      38,
+      44,
+      38,
+      51,
+      46,
+      44,
+      45,
+      42
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ]
+  },
+  "free_bytes": 81920000000,
+  "fresh_sources": {
+    "bytes": 6074,
+    "path": "results/guard38_1404_20261118/FRESH_SOURCES.json",
+    "sha256": "0b7947f9d72b1a0e98a8f111efbaa3699b36b9ef753e36c72d2247bce369736c"
+  },
+  "generator": {
+    "bytes": 11701,
+    "path": "scripts/gd1404_gate.py",
+    "sha256": "cc9f112b5ae52c775b373fbbc4858b2c3db90f6ef8baa195ce9e5b1b606cda02"
+  },
+  "generator_dependencies": [
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 24813,
+      "path": "scripts/fg1389_run.py",
+      "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+    },
+    {
+      "bytes": 33158,
+      "path": "scripts/lb1370_run.py",
+      "sha256": "5052a14941fb18f9a887758900877395d6a894e05635796fce793674659a6ae6"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    }
+  ],
+  "grading": "At least three of four plants with >=1007/1027 and exactly matching nine ciphertexts under independently checked legal selected and planted keys, and the matched null must abstain. Exact recoveries reported separately. Report which planted rows survived at grading, without feeding selection.",
+  "label": "Stage 3 pre-generation checkpoint",
+  "long_job_awake_plan": {
+    "hard_seconds": 61200,
+    "normal_seconds": 28800,
+    "reserve_for_grade_and_closeout": 1800
+  },
+  "model": "L1249, 29 cards, unknown names, supplied readers, 27 letters",
+  "native_worker_timeout_plan": {
+    "decode_parallel": 1200,
+    "expand_each": 180,
+    "pair_repair_each": 315,
+    "parity_probe_watchdog_allowance": 3050,
+    "parity_probe_worker": 1200,
+    "pool_margin": 15,
+    "repair_wave": 75,
+    "repair_waves": 14,
+    "root": 75
+  },
+  "null_matched_to": "en0",
+  "null_recipe": "Frozen 1389 independent suffix shuffle per message. Preserve supplied prefixes and suffix multisets, change each suffix, disallow adjacent repeats.",
+  "pick": "Exact 1403 R0 on the verified 1400 union. Apply the frozen worst-message guard only to its selected text. Guard failure means abstention.",
+  "pool_awake_caps": [
+    1200,
+    1200,
+    1200,
+    600,
+    600,
+    600
+  ],
+  "pool_seeds": {
+    "en0": [
+      140400000,
+      140400001,
+      140400002,
+      140400003,
+      140400004,
+      140400005
+    ],
+    "en1": [
+      140400100,
+      140400101,
+      140400102,
+      140400103,
+      140400104,
+      140400105
+    ],
+    "fi0": [
+      140400200,
+      140400201,
+      140400202,
+      140400203,
+      140400204,
+      140400205
+    ],
+    "fi1": [
+      140400300,
+      140400301,
+      140400302,
+      140400303,
+      140400304,
+      140400305
+    ],
+    "null_en0": [
+      140400400,
+      140400401,
+      140400402,
+      140400403,
+      140400404,
+      140400405
+    ]
+  },
+  "portfolio": {
+    "bytes": 1948,
+    "path": "results/bankport3_1400_20261118/PORTFOLIO_FREEZE.json",
+    "sha256": "c9806ff28dfeaf6f9baa35e72799b41ab5d34f12a4786043d1261d090c8eb590"
+  },
+  "portfolio_binary_receipt": {
+    "bytes": 7537,
+    "path": "results/bankport3_1400_20261118/PINS.json",
+    "sha256": "87faf205a1173ccd2e941ccc6178250005d040f4e2f921509e69e94ded41845e"
+  },
+  "seals": "Publish puzzle packets and opaque planted-answer digests before decoding. Publish all five selected-output receipts before evaluator answer access.",
+  "selection": {
+    "bytes": 614,
+    "path": "results/guard38_1404_20261118/SELECTION.json",
+    "sha256": "45dc38edca62b79d7a02fc8afffee4bd90b37f054c00038c6f624bf69775111c"
+  },
+  "source_exclusions": {
+    "bytes": 5860,
+    "path": "results/guard38_1404_20261118/CALIBRATION_SOURCES.json",
+    "sha256": "5dd88f1e28677a7c124487beee69df2d864cccf83679d1d7844fbb88335ff696"
+  },
+  "source_generation": "Frozen 1283 generator with the published geometry manifest. Domain-separated SHA-256 of evaluator entropy yields per-case source and key seeds and an independent matched-null seed.",
+  "static_runtime": [
+    {
+      "bytes": 11515,
+      "path": "scripts/bp1400_build.py",
+      "sha256": "c4bc5dc247d68ab714220f0609242440a578065146dafc31f3b88e5645f7183d"
+    },
+    {
+      "bytes": 24825,
+      "path": "scripts/bp1400_run.py",
+      "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+    },
+    {
+      "bytes": 20488,
+      "path": "scripts/rb1388_run.py",
+      "sha256": "66aae61a4471f8d28786d6fdd3d5bbc5eb70a7ad99e60a35a4823b0bbe79411f"
+    },
+    {
+      "bytes": 9108,
+      "path": "scripts/rb1388_pipeline.py",
+      "sha256": "2f4692d45af18641a9ed5ac3bf7d3b4ed56d62c946646c214d689eca12a3064b"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1298_child.py",
+      "sha256": "85dcb32be1b095cc159f8f90571c33618a3358ffe201cc9f64c5672431c399c3"
+    },
+    {
+      "bytes": 3490,
+      "path": "scripts/tq1283_child.py",
+      "sha256": "0772e5a52620b4b26df69af9e159e39689f35509f0cfe18b28f078b7ed5e2abf"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 14474,
+      "path": "scripts/ln1350_run.py",
+      "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+    },
+    {
+      "bytes": 33158,
+      "path": "scripts/lb1370_run.py",
+      "sha256": "5052a14941fb18f9a887758900877395d6a894e05635796fce793674659a6ae6"
+    },
+    {
+      "bytes": 29111,
+      "path": "scripts/ng1381_run.py",
+      "sha256": "d3a2a70210ad0ef5b1d62da900b9c8670aed7868806c964df6901d9f74dfcd31"
+    },
+    {
+      "bytes": 15101,
+      "path": "scripts/fb1385_run.py",
+      "sha256": "76c867b13790dae1ce041b4a12b6095be9ceb46075ba29d98a67e937c9e1d826"
+    },
+    {
+      "bytes": 33211,
+      "path": "scripts/mc1383_run.py",
+      "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+    },
+    {
+      "bytes": 2636,
+      "path": "scripts/gd1404_clock.py",
+      "sha256": "725341a70a90342503fb5d78f92be75927f99191305804f5dc896eb3735ed035"
+    },
+    {
+      "bytes": 2974,
+      "path": "scripts/gd1404_guard.py",
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "bytes": 11190,
+      "path": "scripts/gd1404_job.py",
+      "sha256": "2e075387ebeaeccee7c49481fcd7b50669f21675b9dd9bf11d629f4cef49b7b8"
+    }
+  ],
+  "static_runtime_assets": [
+    {
+      "bytes": 96504,
+      "path": "generated/rb1388/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    },
+    {
+      "bytes": 119992,
+      "path": "generated/rb1388/banks_tool",
+      "sha256": "fb61b4377db28ce379503b772bd0959c8f1d12c80dc5c871dbcc21f7218df786"
+    },
+    {
+      "bytes": 161608,
+      "path": "generated/rb1388/refill",
+      "sha256": "959ea99a79373196bc3b90109f1317c60a3ed4d0c0b2e9e5388b96044d9836be"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rb1388/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/rb1388/lm_en.npz",
+      "sha256": "846b3fc68ab67fb9fae1a96802b84d58b4b8b22037957a11911b7a41dc3e9f1d"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/rb1388/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rb1388/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 4416014,
+      "path": "generated/rb1388/lm_fi.npz",
+      "sha256": "af8276812ffdccbbfd1293bae394383d636e7bfc7c1890caa7a237441f337590"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/rb1388/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "bytes": 162568,
+      "path": "generated/bf1396/refill",
+      "sha256": "2672f00fd3086946d8d54ba9c8eb4e0c0dc8beb5d75cfbcc5ccc558def42618a"
+    }
+  ],
+  "thresholds": {
+    "bytes": 1231,
+    "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+    "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+  },
+  "timeouts": "A cap with complete evidence already recorded may count if its decision passes. A missing null endpoint fails the clean-null requirement.",
+  "utc": "2026-11-18T06:29:22.590687+00:00",
+  "workers": 2
+}
