@@ -1,0 +1,127 @@
+{
+  "awake_seconds": 10596.21550891595,
+  "bulk_manifest": {
+    "bytes": 42072,
+    "path": "results/copyrung_1413_20261118/BULK_MANIFEST.json",
+    "sha256": "0f4696cd8673f2664d95bbc68c2107675e1021d926be66966c54f94f6a38fe0b"
+  },
+  "counts": {
+    "1_4": {
+      "base": {
+        "rules": {
+          "R2": {
+            "pass98": 0,
+            "returns": 0
+          },
+          "guarded_R0": {
+            "pass98": 0,
+            "returns": 0
+          }
+        },
+        "tested": 0
+      },
+      "ties": {
+        "rules": {
+          "R2": {
+            "pass98": 0,
+            "returns": 0
+          },
+          "guarded_R0": {
+            "pass98": 0,
+            "returns": 0
+          }
+        },
+        "tested": 4
+      }
+    },
+    "3_8": {
+      "base": {
+        "rules": {
+          "R2": {
+            "pass98": 2,
+            "returns": 2
+          },
+          "guarded_R0": {
+            "pass98": 3,
+            "returns": 3
+          }
+        },
+        "tested": 4
+      },
+      "ties": {
+        "rules": {
+          "R2": {
+            "pass98": 3,
+            "returns": 3
+          },
+          "guarded_R0": {
+            "pass98": 3,
+            "returns": 3
+          }
+        },
+        "tested": 4
+      }
+    }
+  },
+  "free_bytes": 79052800000,
+  "null": {
+    "awake_seconds": 10448.381428749999,
+    "budget": 900,
+    "case": "null",
+    "certificates_in_budget": 0,
+    "fraction": "3_8",
+    "free_bytes": 79052800000,
+    "known_classes": 251,
+    "known_positions": 414,
+    "max_old4": null,
+    "native": {
+      "beam_pruned": 0,
+      "certified_completions": 0,
+      "distinct_texts": 0,
+      "elapsed_seconds": 192.780144625,
+      "expanded": 14931,
+      "first_certificate_seconds": -1,
+      "frontier_cap": 3562,
+      "invalid_suffixes": 1,
+      "maximum_depth": 71,
+      "root_consistent": true,
+      "root_fixed": 156,
+      "status": "UNSAT"
+    },
+    "null_clean": true,
+    "observed": null,
+    "output_seal": {
+      "bytes": 1523,
+      "path": "generated/cr1413/runs/null_3_8_ties/SEALED.json",
+      "sha256": "9367ffebf3eb772fd3e0ceb0872774f8595d2149e452433945ca0e88a3dd7a5e"
+    },
+    "r0_before_guard": null,
+    "readable": 0,
+    "returns": {
+      "R2": null,
+      "guarded_R0": null
+    },
+    "seconds": 192.87129441695288,
+    "ties": true,
+    "top_replayed": 0,
+    "utc": "2026-11-18T12:58:50.967123+00:00",
+    "worst_message": null
+  },
+  "readable_synthetic": 203,
+  "source_exclusions": [
+    {
+      "bytes": 12870,
+      "path": "results/freshgate716c_1412_20261118/FRESH_CHOICE.json",
+      "sha256": "f4143c23ff61a368ad4b8ae7ec2bf736dac680eabc35659329d95fe3eabaf8fc"
+    },
+    {
+      "bytes": 6074,
+      "path": "results/guard38_1404_20261118/FRESH_SOURCES.json",
+      "sha256": "0b7947f9d72b1a0e98a8f111efbaa3699b36b9ef753e36c72d2247bce369736c"
+    }
+  ],
+  "status": "NEGATIVE",
+  "total_native_seconds": 9522.211486249,
+  "utc": "2026-11-18T13:01:18.801955+00:00",
+  "winners": []
+}

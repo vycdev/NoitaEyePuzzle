@@ -23,6 +23,7 @@ PY
 # Commit the exact toy and frozen branch-prefix checks.
 "$PY" -B scripts/cr1413_run.py pilot
 "$PY" -B scripts/cr1413_dispatch.py
+"$PY" -B scripts/cr1413_close.py
 ```
 
 The preparation step rebuilds the tie-aware binary from the verified 1393 source and the task patch. Packet and answer hashes come from the fixed sources and seeds. The native logs, cutoff counts, and progress times depend on available compute. The first 5,000 empty-tie branch records must match the historical digest at equal work. The null recipes are generated before decoding, and the executed rung is chosen by the predeclared plant-return rule.
