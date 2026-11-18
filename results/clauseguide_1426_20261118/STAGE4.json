@@ -1,0 +1,140 @@
+{
+  "utc": "2026-11-18T19:28:58.078803+00:00",
+  "awake_seconds": 8739.037632790976,
+  "remaining_seconds": 5660.962160084047,
+  "free_bytes": 127385600000,
+  "status": "COMPLETE",
+  "better_arm": "P",
+  "cases": [
+    {
+      "case": "EN_c",
+      "arm": "P",
+      "receipt": {
+        "path": "results/clauseguide_1426_20261118/CONFIRM_EN_C_P.json",
+        "bytes": 29291,
+        "sha256": "cc5c031f358e267696637fc6ca1dc19a76b26f0a3a818493fd7293f456121e0d"
+      },
+      "peak_bytes": 3402039296,
+      "stop": "CAPPED",
+      "pool": 44,
+      "first": 1025,
+      "best": 1026,
+      "best_r2_rank": 3,
+      "decisions": {
+        "C1": {
+          "rank": 1,
+          "seconds": 436.51839741691947,
+          "correct": 1025,
+          "total": 1027,
+          "reencrypted": 9,
+          "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2",
+          "all_differences_equivalent": true,
+          "eligible": true,
+          "old4": -1.879238843392551,
+          "S": -1.933531485931955
+        },
+        "R2": {
+          "rank": 1,
+          "seconds": 436.51839741691947,
+          "correct": 1025,
+          "total": 1027,
+          "reencrypted": 9,
+          "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2",
+          "all_differences_equivalent": true,
+          "eligible": true,
+          "old4": -1.879238843392551,
+          "S": -1.933531485931955
+        },
+        "R0_guarded": null
+      },
+      "meets_98": {
+        "C1": true,
+        "R2": true,
+        "R0_guarded": false
+      }
+    },
+    {
+      "case": "cr_en1",
+      "arm": "P",
+      "receipt": {
+        "path": "results/clauseguide_1426_20261118/CONFIRM_CR_EN1_P.json",
+        "bytes": 15735,
+        "sha256": "035c8828ad680726b1d7f330ec3e5bab9ce8597c8657b506aa60b8f73a34200f"
+      },
+      "peak_bytes": 3962404864,
+      "stop": "CAPPED",
+      "pool": 12,
+      "first": 1027,
+      "best": 1027,
+      "best_r2_rank": 1,
+      "decisions": {
+        "C1": {
+          "rank": 1,
+          "seconds": 207.1748025410343,
+          "correct": 1027,
+          "total": 1027,
+          "reencrypted": 9,
+          "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+          "all_differences_equivalent": true,
+          "eligible": true,
+          "old4": -2.106570004676571,
+          "S": -2.0480240146378623,
+          "worst_message": -2.5714671485444156,
+          "worst_message_floor": -3.6062936532422634
+        },
+        "R2": null,
+        "R0_guarded": {
+          "rank": 1,
+          "seconds": 207.1748025410343,
+          "correct": 1027,
+          "total": 1027,
+          "reencrypted": 9,
+          "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+          "all_differences_equivalent": true,
+          "eligible": true,
+          "old4": -2.106570004676571,
+          "S": -2.0480240146378623,
+          "worst_message": -2.5714671485444156,
+          "worst_message_floor": -3.6062936532422634
+        }
+      },
+      "meets_98": {
+        "C1": true,
+        "R2": false,
+        "R0_guarded": true
+      }
+    }
+  ],
+  "counts_3_8": {
+    "C1": 2,
+    "R2": 1,
+    "R0_guarded": 1
+  },
+  "null": {
+    "case": "gate_null",
+    "arm": "P",
+    "receipt": {
+      "path": "results/clauseguide_1426_20261118/NULL_GATE_NULL_P.json",
+      "bytes": 5179,
+      "sha256": "a825026d613d63ea4a9f94aeef2f9a02a9a75d87366991189ae51ef7ebf4b791"
+    },
+    "peak_bytes": 2482356224,
+    "stop": "UNSAT",
+    "pool": 0,
+    "first": null,
+    "best": null,
+    "best_r2_rank": null,
+    "decisions": {
+      "C1": null,
+      "R2": null,
+      "R0_guarded": null
+    },
+    "meets_98": {
+      "C1": false,
+      "R2": false,
+      "R0_guarded": false
+    }
+  },
+  "null_clean": true,
+  "handoff": false
+}

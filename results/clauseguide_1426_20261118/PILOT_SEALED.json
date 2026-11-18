@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-18T17:24:32.469271+00:00",
+  "awake_seconds": 1273.4605001659365,
+  "remaining_seconds": 13126.536320209038,
+  "free_bytes": 97484800000,
+  "status": "SEALED_SYNTHETIC_OUTPUTS",
+  "rows": {
+    "pilot_EN_a_P": {
+      "status": "WATCHDOG_TIME",
+      "timing": {
+        "tag": "pilot_EN_a_P",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cg1426_pool.py",
+          "solve",
+          "B",
+          "generated/cg1426/inputs/EN_a.txt",
+          "generated/cg1426/inputs/EN_a.root.json",
+          "generated/cg1426/outputs/pilot_EN_a_P.json",
+          "545586.357255125",
+          "400",
+          "544987.157255125",
+          "adaptive"
+        ],
+        "pid": 73615,
+        "cap_seconds": 600,
+        "launched_utc": "2026-11-18T17:14:32.240941+00:00",
+        "free_bytes_before": 97484800000,
+        "sampled_rss_bytes": 2525544448,
+        "watchdog": "time",
+        "saved_before_kill": {
+          "path": "generated/cg1426/outputs/pilot_EN_a_P.watchdog.json",
+          "bytes": 7194658,
+          "sha256": "f4078591b429ef2bfed9165ecea4d56ae836979ee63dbd2b99846bb84043806f"
+        },
+        "returncode": -9,
+        "reaped": true,
+        "elapsed_seconds": 600.0936403340893,
+        "peak_rss_bytes": 2525544448,
+        "cpu_seconds": 530.693156,
+        "log": {
+          "path": "generated/cg1426/outputs/pilot_EN_a_P.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cg1426/outputs/pilot_EN_a_P.watchdog.json",
+        "bytes": 7194658,
+        "sha256": "f4078591b429ef2bfed9165ecea4d56ae836979ee63dbd2b99846bb84043806f"
+      }
+    },
+    "pilot_EN_a_G": {
+      "status": "CAPPED",
+      "timing": {
+        "tag": "pilot_EN_a_G",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cg1426_pool.py",
+          "solve",
+          "B",
+          "generated/cg1426/inputs/EN_a.txt",
+          "generated/cg1426/inputs/EN_a.root.json",
+          "generated/cg1426/outputs/pilot_EN_a_G.json",
+          "545586.357703708",
+          "400",
+          "544987.157703708",
+          "adaptive",
+          "--guided"
+        ],
+        "pid": 73616,
+        "cap_seconds": 600,
+        "launched_utc": "2026-11-18T17:14:32.249040+00:00",
+        "free_bytes_before": 97484800000,
+        "sampled_rss_bytes": 3568861184,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 599.1886555840028,
+        "peak_rss_bytes": 3568861184,
+        "cpu_seconds": 529.76788,
+        "log": {
+          "path": "generated/cg1426/outputs/pilot_EN_a_G.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cg1426/outputs/pilot_EN_a_G.json",
+        "bytes": 3147,
+        "sha256": "52f55315aeac393c16322a291a0a9e8be04a592f74e7a12a5568cb3ae835e1f3"
+      }
+    }
+  }
+}

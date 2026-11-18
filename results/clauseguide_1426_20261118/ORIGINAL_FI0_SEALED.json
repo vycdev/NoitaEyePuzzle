@@ -1,0 +1,72 @@
+{
+  "utc": "2026-11-18T18:26:30.252886+00:00",
+  "awake_seconds": 4991.232032499975,
+  "remaining_seconds": 9408.767670834088,
+  "free_bytes": 124518400000,
+  "status": "G_REAPED_P_TIMING_INCOMPLETE",
+  "G": {
+    "status": "CAPPED",
+    "timing": {
+      "tag": "main_cr_fi0_cr_fi0_G",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cg1426_pool.py",
+        "solve",
+        "B",
+        "generated/cg1426/inputs/cr_fi0.txt",
+        "generated/cg1426/inputs/cr_fi0.root.json",
+        "generated/cg1426/outputs/main_cr_fi0_cr_fi0_G.json",
+        "549209.386057666",
+        "400",
+        "547410.186057666",
+        "adaptive",
+        "--guided"
+      ],
+      "pid": 85816,
+      "cap_seconds": 1800,
+      "launched_utc": "2026-11-18T17:54:55.284486+00:00",
+      "free_bytes_before": 96256000000,
+      "sampled_rss_bytes": 3566075904,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 1799.3340528749395,
+      "peak_rss_bytes": 3566075904,
+      "cpu_seconds": 1750.990767,
+      "log": {
+        "path": "generated/cg1426/outputs/main_cr_fi0_cr_fi0_G.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "output": {
+      "path": "generated/cg1426/outputs/main_cr_fi0_cr_fi0_G.json",
+      "bytes": 94581,
+      "sha256": "650c23c36141ee671101ffff969e657dfb4e5452e494d586f19d66414a540f3b"
+    }
+  },
+  "P": {
+    "last": {
+      "path": "generated/cg1426/outputs/main_cr_fi0_cr_fi0_P.json",
+      "bytes": 632547,
+      "sha256": "d483bed8db44a4f4719fdbb84cb95ccae91626814d50c4b1af3ecb213d902c81"
+    },
+    "watchdog": {
+      "path": "generated/cg1426/outputs/main_cr_fi0_cr_fi0_P.watchdog.json",
+      "bytes": 632547,
+      "sha256": "d483bed8db44a4f4719fdbb84cb95ccae91626814d50c4b1af3ecb213d902c81"
+    },
+    "log": {
+      "path": "generated/cg1426/outputs/main_cr_fi0_cr_fi0_P.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "error": {
+    "path": "results/clauseguide_1426_20261118/STAGE3_ERROR.json",
+    "bytes": 239,
+    "sha256": "c404e4a2f0f752ff7689416adbfb248201e6a07a5025607601019ec9feb465e4"
+  },
+  "treatment": "Preserve the interrupted P output without scoring it. Retry only P at the frozen cap."
+}

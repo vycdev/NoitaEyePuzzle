@@ -1,0 +1,239 @@
+{
+  "utc": "2026-11-18T17:54:55.272739+00:00",
+  "awake_seconds": 3096.260163665982,
+  "remaining_seconds": 11303.73959316709,
+  "free_bytes": 96256000000,
+  "status": "CAPPED",
+  "timing": {
+    "tag": "main_EN_a_EN_a_G",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cg1426_pool.py",
+      "solve",
+      "B",
+      "generated/cg1426/inputs/EN_a.txt",
+      "generated/cg1426/inputs/EN_a.root.json",
+      "generated/cg1426/outputs/main_EN_a_EN_a_G.json",
+      "547400.614617166",
+      "400",
+      "545601.414617166",
+      "adaptive",
+      "--guided"
+    ],
+    "pid": 74833,
+    "cap_seconds": 1800,
+    "launched_utc": "2026-11-18T17:24:46.507651+00:00",
+    "free_bytes_before": 97484800000,
+    "sampled_rss_bytes": 3419799552,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 1799.1386080000084,
+    "peak_rss_bytes": 3419799552,
+    "cpu_seconds": 1733.0030279999999,
+    "log": {
+      "path": "generated/cg1426/outputs/main_EN_a_EN_a_G.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "output": {
+    "path": "generated/cg1426/outputs/main_EN_a_EN_a_G.json",
+    "bytes": 3149,
+    "sha256": "297c71076d624b000dd88a4dbd88685bae1fc3ad8103d41613f8d3835de9fcbc"
+  },
+  "solver": {
+    "status": "CAPPED",
+    "initial_cnf": {
+      "variables": 617469,
+      "clauses": 3858827,
+      "literals": 9840440
+    },
+    "current_cnf": {
+      "variables": 617469,
+      "clauses": 3858827,
+      "literals": 9840440
+    },
+    "topology": {
+      "prefix_decks": 250,
+      "prefix_states": 268,
+      "prefix_links": 249,
+      "sparse_prefix_links": 249,
+      "emissions": 285,
+      "suffix_links": 9,
+      "crib_phase_emissions": 9,
+      "crib_phase_literals": 243
+    },
+    "elapsed": 1798.6763209999772,
+    "initial_families": {
+      "key_and_root": {
+        "variables": 63104,
+        "clauses": 161691,
+        "literals": 408972
+      },
+      "prefix_deck": {
+        "variables": 518933,
+        "clauses": 1024526,
+        "literals": 2377178
+      },
+      "prefix_transport": {
+        "variables": 33650,
+        "clauses": 2611213,
+        "literals": 6872766
+      },
+      "suffix_transport": {
+        "variables": 1305,
+        "clauses": 59480,
+        "literals": 177465
+      },
+      "emissions": {
+        "variables": 477,
+        "clauses": 1917,
+        "literals": 4059
+      }
+    },
+    "families": {
+      "key_and_root": {
+        "variables": 63104,
+        "clauses": 161691,
+        "literals": 408972
+      },
+      "prefix_deck": {
+        "variables": 518933,
+        "clauses": 1024526,
+        "literals": 2377178
+      },
+      "prefix_transport": {
+        "variables": 33650,
+        "clauses": 2611213,
+        "literals": 6872766
+      },
+      "suffix_transport": {
+        "variables": 1305,
+        "clauses": 59480,
+        "literals": 177465
+      },
+      "emissions": {
+        "variables": 477,
+        "clauses": 1917,
+        "literals": 4059
+      }
+    },
+    "native_clauses": {
+      "irredundant": 3649690,
+      "redundant": 365811
+    },
+    "policy": {
+      "mode": "adaptive",
+      "predicted_stock_bytes": 1605141055,
+      "stock_ceiling_bytes": 1520435200,
+      "sparse_prefix": true,
+      "stock_suffix_links": 192,
+      "phase_guidance": "frozen_r2_known_neighbours",
+      "guided_edges_precomputed": 642
+    },
+    "solver_startup_seconds": 0.26201974996365607,
+    "build_and_root_seconds": 22.834238333976828,
+    "sat": {
+      "restarts": 49736,
+      "conflicts": 8017584,
+      "decisions": 9561024,
+      "propagations": 1721406327
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        37,
+        38,
+        44,
+        38,
+        51,
+        46,
+        44,
+        45,
+        42
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        37,
+        38,
+        44,
+        38,
+        51,
+        46,
+        44,
+        45,
+        42
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "complete_sat_models": 0,
+    "rejected_partial_models": 0,
+    "duplicate_text_models": 0,
+    "learned_path_clause_lengths": {},
+    "deepest_model_replay_by_message": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_rss_bytes": 3419799552
+  },
+  "text_hashes": [],
+  "case": "EN_a",
+  "arm": "G",
+  "peak_bytes": 3419799552,
+  "grading": {
+    "certificates": 0,
+    "all_verified": 0,
+    "certificate_grades": [],
+    "first": null,
+    "best_correct": null,
+    "R2": null,
+    "R0_unguarded": null,
+    "R0_guarded": null,
+    "readable_scores": 0,
+    "C1": null,
+    "C1_rule": null,
+    "best_r2_rank": null,
+    "accuracy_distribution": {},
+    "meets_98": {
+      "C1": false,
+      "R2": false,
+      "R0_guarded": false
+    }
+  }
+}

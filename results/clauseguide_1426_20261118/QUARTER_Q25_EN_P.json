@@ -1,0 +1,234 @@
+{
+  "utc": "2026-11-18T20:09:47.673395+00:00",
+  "awake_seconds": 11188.61646641593,
+  "remaining_seconds": 3211.3832623750204,
+  "free_bytes": 122470400000,
+  "status": "CAPPED",
+  "timing": {
+    "tag": "quarter_Q25_EN_P",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cg1426_pool.py",
+      "solve",
+      "B",
+      "generated/cg1426/inputs/Q25_EN.txt",
+      "generated/cg1426/inputs/Q25_EN.root.json",
+      "generated/cg1426/outputs/quarter_Q25_EN_P.json",
+      "555453.287055666",
+      "400",
+      "553054.087055666",
+      "adaptive"
+    ],
+    "pid": 99604,
+    "cap_seconds": 2400,
+    "launched_utc": "2026-11-18T19:28:59.206073+00:00",
+    "free_bytes_before": 127385600000,
+    "sampled_rss_bytes": 2241003520,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 2399.7601375409868,
+    "peak_rss_bytes": 2241314816,
+    "cpu_seconds": 2335.3494640000004,
+    "log": {
+      "path": "generated/cg1426/outputs/quarter_Q25_EN_P.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "output": {
+    "path": "generated/cg1426/outputs/quarter_Q25_EN_P.json",
+    "bytes": 2997,
+    "sha256": "e1e908204d18cf226824ef77dc5605bb1be0411551dbb05aadf21e5c964341d1"
+  },
+  "solver": {
+    "status": "CAPPED",
+    "initial_cnf": {
+      "variables": 375316,
+      "clauses": 3905430,
+      "literals": 10027385
+    },
+    "current_cnf": {
+      "variables": 375316,
+      "clauses": 3905430,
+      "literals": 10027385
+    },
+    "topology": {
+      "prefix_decks": 129,
+      "prefix_states": 137,
+      "prefix_links": 128,
+      "emissions": 153,
+      "collapsed_suffix_links": 1,
+      "suffix_links": 7
+    },
+    "elapsed": 2399.3459761659615,
+    "initial_families": {
+      "key_and_root": {
+        "variables": 66091,
+        "clauses": 169242,
+        "literals": 428651
+      },
+      "prefix_deck": {
+        "variables": 267138,
+        "clauses": 527421,
+        "literals": 1223772
+      },
+      "prefix_transport": {
+        "clauses": 3129172,
+        "literals": 8163786,
+        "variables": 39663
+      },
+      "emissions": {
+        "variables": 469,
+        "clauses": 1685,
+        "literals": 3591
+      },
+      "suffix_transport": {
+        "variables": 1955,
+        "clauses": 77910,
+        "literals": 207585
+      }
+    },
+    "families": {
+      "key_and_root": {
+        "variables": 66091,
+        "clauses": 169242,
+        "literals": 428651
+      },
+      "prefix_deck": {
+        "variables": 267138,
+        "clauses": 527421,
+        "literals": 1223772
+      },
+      "prefix_transport": {
+        "clauses": 3129172,
+        "literals": 8163786,
+        "variables": 39663
+      },
+      "emissions": {
+        "variables": 469,
+        "clauses": 1685,
+        "literals": 3591
+      },
+      "suffix_transport": {
+        "variables": 1955,
+        "clauses": 77910,
+        "literals": 207585
+      }
+    },
+    "native_clauses": {
+      "irredundant": 3705089,
+      "redundant": 142979
+    },
+    "policy": {
+      "mode": "adaptive",
+      "predicted_stock_bytes": 888105160,
+      "stock_ceiling_bytes": 1520435200,
+      "sparse_prefix": false,
+      "stock_suffix_links": 448
+    },
+    "solver_startup_seconds": 0.22667483403347433,
+    "build_and_root_seconds": 18.991292124963365,
+    "sat": {
+      "restarts": 42433,
+      "conflicts": 582684,
+      "decisions": 2571023,
+      "propagations": 6126932682
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        24,
+        25,
+        29,
+        25,
+        34,
+        30,
+        29,
+        29,
+        28
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        24,
+        25,
+        29,
+        25,
+        34,
+        30,
+        29,
+        29,
+        28
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "complete_sat_models": 0,
+    "rejected_partial_models": 0,
+    "duplicate_text_models": 0,
+    "learned_path_clause_lengths": {},
+    "deepest_model_replay_by_message": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_rss_bytes": 2241314816
+  },
+  "text_hashes": [],
+  "case": "Q25_EN",
+  "arm": "P",
+  "grading": {
+    "certificates": 0,
+    "all_verified": 0,
+    "certificate_grades": [],
+    "first": null,
+    "best_correct": null,
+    "R2": null,
+    "R0_unguarded": null,
+    "R0_guarded": null,
+    "readable_scores": 0,
+    "C1": null,
+    "C1_rule": null,
+    "best_r2_rank": null,
+    "accuracy_distribution": {},
+    "meets_98": {
+      "C1": false,
+      "R2": false,
+      "R0_guarded": false
+    }
+  },
+  "peak_bytes": 2241314816
+}

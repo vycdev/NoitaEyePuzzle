@@ -1,0 +1,127 @@
+{
+  "utc": "2026-11-18T18:56:31.352996+00:00",
+  "awake_seconds": 6792.319657499902,
+  "remaining_seconds": 7607.679921042058,
+  "free_bytes": 126976000000,
+  "status": "COMPLETE_AFTER_WATCHDOG_RECOVERY",
+  "counts": {
+    "P": {
+      "C1": 0,
+      "R2": 0,
+      "R0_guarded": 0
+    },
+    "G": {
+      "C1": 0,
+      "R2": 0,
+      "R0_guarded": 0
+    }
+  },
+  "better_arm": "P",
+  "cases": [
+    {
+      "case": "EN_a",
+      "arm": "P",
+      "receipt": {
+        "path": "results/clauseguide_1426_20261118/MAIN_EN_A_EN_A_P.json",
+        "bytes": 189989,
+        "sha256": "931975e47ee9ac1c08944a310d6c84965833ab27dafde0ff46aac9adc247152c"
+      },
+      "peak_bytes": 2777563136,
+      "stop": "TEXT_LIMIT",
+      "pool": 400,
+      "first": 966,
+      "best": 1001,
+      "best_r2_rank": 1,
+      "decisions": {
+        "C1": null,
+        "R2": null,
+        "R0_guarded": null
+      },
+      "meets_98": {
+        "C1": false,
+        "R2": false,
+        "R0_guarded": false
+      }
+    },
+    {
+      "case": "EN_a",
+      "arm": "G",
+      "receipt": {
+        "path": "results/clauseguide_1426_20261118/MAIN_EN_A_EN_A_G.json",
+        "bytes": 5307,
+        "sha256": "26d9e06b6433ca19ffebeb7ae7676c239f60fd642813b45e860eab30fa675e1c"
+      },
+      "peak_bytes": 3419799552,
+      "stop": "CAPPED",
+      "pool": 0,
+      "first": null,
+      "best": null,
+      "best_r2_rank": null,
+      "decisions": {
+        "C1": null,
+        "R2": null,
+        "R0_guarded": null
+      },
+      "meets_98": {
+        "C1": false,
+        "R2": false,
+        "R0_guarded": false
+      }
+    },
+    {
+      "case": "cr_fi0",
+      "arm": "P",
+      "receipt": {
+        "path": "results/clauseguide_1426_20261118/REPLAY_MAIN_CR_FI0_P.json",
+        "bytes": 19005,
+        "sha256": "57407057599e6507c47b7b034384750b38df1451ed1a40eb346d0ed6e6ff8e67"
+      },
+      "peak_bytes": 4111515648,
+      "stop": "WATCHDOG_TIME",
+      "pool": 21,
+      "first": 817,
+      "best": 1005,
+      "best_r2_rank": 1,
+      "decisions": {
+        "C1": null,
+        "R2": null,
+        "R0_guarded": null
+      },
+      "meets_98": {
+        "C1": false,
+        "R2": false,
+        "R0_guarded": false
+      }
+    },
+    {
+      "case": "cr_fi0",
+      "arm": "G",
+      "receipt": {
+        "path": "results/clauseguide_1426_20261118/MAIN_CR_FI0_CR_FI0_G.json",
+        "bytes": 9212,
+        "sha256": "28ecc3d87dc1a4362d980d4b4ea2eda4687cdacb279052e644491e530ae58c8c"
+      },
+      "peak_bytes": 3566075904,
+      "stop": "CAPPED",
+      "pool": 3,
+      "first": 837,
+      "best": 837,
+      "best_r2_rank": 2,
+      "decisions": {
+        "C1": null,
+        "R2": null,
+        "R0_guarded": null
+      },
+      "meets_98": {
+        "C1": false,
+        "R2": false,
+        "R0_guarded": false
+      }
+    }
+  ],
+  "recovery": {
+    "path": "results/clauseguide_1426_20261118/ORIGINAL_FI0_SEALED.json",
+    "bytes": 2377,
+    "sha256": "ce9e6a92042a3d1b08d716cb58bf55b119c047c770791e9e968af5b667a3021d"
+  }
+}

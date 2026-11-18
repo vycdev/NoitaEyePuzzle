@@ -1,0 +1,91 @@
+{
+  "utc": "2026-11-18T19:26:40.228478+00:00",
+  "awake_seconds": 8601.18807991594,
+  "remaining_seconds": 5798.810687959078,
+  "free_bytes": 127385600000,
+  "status": "SEALED_SYNTHETIC_OUTPUTS",
+  "rows": {
+    "confirm_EN_c_P": {
+      "status": "CAPPED",
+      "timing": {
+        "tag": "confirm_EN_c_P",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cg1426_pool.py",
+          "solve",
+          "B",
+          "generated/cg1426/inputs/EN_c.txt",
+          "generated/cg1426/inputs/EN_c.root.json",
+          "generated/cg1426/outputs/confirm_EN_c_P.json",
+          "552914.456652208",
+          "400",
+          "551115.256652208",
+          "adaptive"
+        ],
+        "pid": 97493,
+        "cap_seconds": 1800,
+        "launched_utc": "2026-11-18T18:56:40.369256+00:00",
+        "free_bytes_before": 127385600000,
+        "sampled_rss_bytes": 3402039296,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 1799.8222082499415,
+        "peak_rss_bytes": 3402039296,
+        "cpu_seconds": 1627.8919740000001,
+        "log": {
+          "path": "generated/cg1426/outputs/confirm_EN_c_P.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cg1426/outputs/confirm_EN_c_P.json",
+        "bytes": 1318530,
+        "sha256": "64cf1e5f32a5670e820bd010c624ad7fc097438df6493dab98ff4a96af9c8fde"
+      }
+    },
+    "confirm_cr_en1_P": {
+      "status": "CAPPED",
+      "timing": {
+        "tag": "confirm_cr_en1_P",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cg1426_pool.py",
+          "solve",
+          "B",
+          "generated/cg1426/inputs/cr_en1.txt",
+          "generated/cg1426/inputs/cr_en1.root.json",
+          "generated/cg1426/outputs/confirm_cr_en1_P.json",
+          "552914.457804750",
+          "400",
+          "551115.257804750",
+          "adaptive"
+        ],
+        "pid": 97494,
+        "cap_seconds": 1800,
+        "launched_utc": "2026-11-18T18:56:40.376822+00:00",
+        "free_bytes_before": 127385600000,
+        "sampled_rss_bytes": 3936354304,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 1799.3905376669718,
+        "peak_rss_bytes": 3962404864,
+        "cpu_seconds": 1627.309228,
+        "log": {
+          "path": "generated/cg1426/outputs/confirm_cr_en1_P.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cg1426/outputs/confirm_cr_en1_P.json",
+        "bytes": 363780,
+        "sha256": "f19ae3304dfe45f07c5780cc58cf4747c49e9fd8a05acc8d8c3935620f01c305"
+      }
+    }
+  }
+}
