@@ -1,0 +1,70 @@
+{
+  "awake_seconds": 668.3877176669193,
+  "correct": {
+    "bank": {
+      "bytes": 2139,
+      "path": "generated/bx1415/inputs/singleton_EN_c.domains",
+      "sha256": "ae6d2b59cfac80f6f501548bae7e018c68d0a086d92f7568812d13226c74c24d"
+    },
+    "nodes": 1,
+    "output": {
+      "bytes": 5480,
+      "path": "generated/bx1415/outputs/singleton_EN_c.json",
+      "sha256": "a747e11258271b7f1180491bb32bca81bccfa600462cdfb105e678ddb0d44f39"
+    },
+    "status": "ALL",
+    "texts": 1,
+    "timing": {
+      "awake_at_launch": 667.2789817079902,
+      "awake_seconds": 0.48727316700387746,
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/bankexact",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/inputs/singleton_EN_c.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/outputs/singleton_EN_c.json",
+        "--log-all-texts"
+      ],
+      "free_bytes_before": 79872000000,
+      "launched_utc": "2026-11-18T12:11:32.282753+00:00",
+      "pid": 4450,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog_seconds": 75
+    }
+  },
+  "correct_characters": 1027,
+  "free_bytes": 79872000000,
+  "independent_reencryption": true,
+  "status": "PASS",
+  "utc": "2026-11-18T12:11:33.391488+00:00",
+  "wrong": {
+    "bank": {
+      "bytes": 2139,
+      "path": "generated/bx1415/inputs/singleton_EN_c_wrong.domains",
+      "sha256": "e14974be6184ac4adf54b401f738bd9019f8e52ad4d971cefd4ef548ee51f419"
+    },
+    "nodes": 0,
+    "output": {
+      "bytes": 5564,
+      "path": "generated/bx1415/outputs/singleton_EN_c_wrong.json",
+      "sha256": "9efc7b081eaa7ef9cb8baa1289f94be435a9804fc22887697d34db3328fa0bc1"
+    },
+    "status": "UNSAT",
+    "texts": 0,
+    "timing": {
+      "awake_at_launch": 667.7843247919809,
+      "awake_seconds": 0.6000873750308529,
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/bankexact",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/inputs/singleton_EN_c_wrong.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/outputs/singleton_EN_c_wrong.json",
+        "--log-all-texts"
+      ],
+      "free_bytes_before": 79872000000,
+      "launched_utc": "2026-11-18T12:11:32.788078+00:00",
+      "pid": 4451,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog_seconds": 75
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "arm": "unrestricted",
+  "awake_seconds": 1376.8266254169866,
+  "bank": null,
+  "best_correct": null,
+  "budget_seconds": 600,
+  "case": "EN_c",
+  "certificates": 0,
+  "certificates_after_cutoff": 0,
+  "character_grades": {
+    "bytes": 0,
+    "path": "generated/bx1415/outputs/EN_c_unrestricted.json.certificate_grades.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "distinct_text_stream": null,
+  "flags": [],
+  "free_bytes": 79462400000,
+  "input": {
+    "bytes": 14346,
+    "path": "generated/bx1415/inputs/EN_c_unrestricted.txt",
+    "sha256": "9cb44005e7c97fd8fc9740e37ad4a15143d3ca816932b26bf30f10eda41c8b7a"
+  },
+  "native": {
+    "beam_pruned": 0,
+    "certified_completions": 0,
+    "distinct_texts": 0,
+    "elapsed_seconds": 600.0058965,
+    "expanded": 25980,
+    "first_certificate_seconds": -1,
+    "frontier_cap": 3911,
+    "frontier_peak": 61,
+    "maximum_depth": 87,
+    "nodes": 25980,
+    "peak_rss_bytes": 148242432,
+    "root_consistent": true,
+    "root_seconds": 0.565491542,
+    "status": "CAPPED"
+  },
+  "native_output": {
+    "bytes": 8615,
+    "path": "generated/bx1415/outputs/EN_c_unrestricted.json",
+    "sha256": "a84b15e8211ca85e3b4ff6bcd84b78a98903448461f2e3c00c5ce89cba1b93fd"
+  },
+  "nodes_per_second": 43.29957447343187,
+  "planted_branch": {
+    "active_depth": -1,
+    "max_depth": 7,
+    "max_fixed_key_cells": 94,
+    "max_fixed_move_rows": 2,
+    "queue_depth": 8,
+    "queue_rank": 39
+  },
+  "r0_guarded": null,
+  "r0_unguarded": null,
+  "r2": null,
+  "readable_certificates": 0,
+  "score_stream": null,
+  "timing": {
+    "awake_at_launch": 669.0280537499348,
+    "awake_seconds": 600.0424307089997,
+    "command": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/bankexact",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/inputs/EN_c_unrestricted.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/outputs/EN_c_unrestricted.json",
+      "--log-all-texts"
+    ],
+    "free_bytes_before": 79872000000,
+    "launched_utc": "2026-11-18T12:11:34.031836+00:00",
+    "pid": 4462,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog_seconds": 615
+  },
+  "total_verified": 0,
+  "utc": "2026-11-18T12:23:21.832140+00:00"
+}

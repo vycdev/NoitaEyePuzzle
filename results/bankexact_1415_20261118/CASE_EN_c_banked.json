@@ -1,0 +1,82 @@
+{
+  "arm": "banked",
+  "awake_seconds": 1376.798796707997,
+  "bank": {
+    "bytes": 1155265,
+    "path": "generated/bx1415/inputs/EN_c_banked.domains",
+    "sha256": "83a6b9bcc98e30dc9741881e7d942f56c60c6c35d75ec3d35cb2d0409427e1e6"
+  },
+  "best_correct": null,
+  "budget_seconds": 600,
+  "case": "EN_c",
+  "certificates": 0,
+  "certificates_after_cutoff": 0,
+  "character_grades": {
+    "bytes": 0,
+    "path": "generated/bx1415/outputs/EN_c_banked.json.certificate_grades.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "distinct_text_stream": null,
+  "flags": [
+    14
+  ],
+  "free_bytes": 79462400000,
+  "input": {
+    "bytes": 14428,
+    "path": "generated/bx1415/inputs/EN_c_banked.txt",
+    "sha256": "04f08653dc1587031da9bc0442a49a7bb1cf52b9bae85bfa82e28c96496b7661"
+  },
+  "native": {
+    "beam_pruned": 0,
+    "certified_completions": 0,
+    "distinct_texts": 0,
+    "elapsed_seconds": 600.004996625,
+    "expanded": 25996,
+    "first_certificate_seconds": -1,
+    "frontier_cap": 3911,
+    "frontier_peak": 61,
+    "maximum_depth": 87,
+    "nodes": 25996,
+    "peak_rss_bytes": 149323776,
+    "root_consistent": true,
+    "root_seconds": 0.683208333,
+    "status": "CAPPED"
+  },
+  "native_output": {
+    "bytes": 8615,
+    "path": "generated/bx1415/outputs/EN_c_banked.json",
+    "sha256": "6cbe6a5bf2922a613fd537f433bd5127a78b1e4cd8de1a38ba63142fe735a966"
+  },
+  "nodes_per_second": 43.326305857828324,
+  "planted_branch": {
+    "active_depth": -1,
+    "max_depth": 7,
+    "max_fixed_key_cells": 94,
+    "max_fixed_move_rows": 2,
+    "queue_depth": 8,
+    "queue_rank": 35
+  },
+  "r0_guarded": null,
+  "r0_unguarded": null,
+  "r2": null,
+  "readable_certificates": 0,
+  "score_stream": null,
+  "timing": {
+    "awake_at_launch": 669.0203823749907,
+    "awake_seconds": 600.047299082973,
+    "command": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/bankexact",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/inputs/EN_c_banked.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/bx1415/outputs/EN_c_banked.json",
+      "--log-all-texts"
+    ],
+    "free_bytes_before": 79872000000,
+    "launched_utc": "2026-11-18T12:11:34.024159+00:00",
+    "pid": 4461,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog_seconds": 615
+  },
+  "total_verified": 0,
+  "utc": "2026-11-18T12:23:21.804021+00:00"
+}
