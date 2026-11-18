@@ -1,0 +1,118 @@
+--- refill.cpp
++++ indexed.cpp
+@@ -15,6 +15,7 @@
+ #include <vector>
+ #include "nc1393_fast.h"
+ #include "w4x1414_moves.h"
++#include "wi1418_index.h"
+ #include <set>
+ #include <memory>
+ #include <tuple>
+@@ -31,8 +32,10 @@
+ struct Stop{};
+ struct Solver{
+  bool rowcomplete=false, use_dfs=false, retainall=false;
+- bool wide_moves=false, all_keys=false;
++ bool wide_moves=false, all_keys=false, use_w4_index=false;
++ vector<W4RowIndex> w4_indices;
+  double propagation_seconds=0, partial_seconds=0, certificate_seconds=0, output_seconds=0;
++ double row_filter_seconds=0, composition_seconds=0;
+  int planted_expanded_depth=-1, planted_expanded_emissions=-1;
+  int live_rank=-1, live_depth=-1, deepest_expanded_emissions=-1;
+  uint64_t planted_expansions=0;
+@@ -68,7 +71,9 @@
+   return count;
+  }
+  uint64_t scored_enqueues=0,scored_characters=0,branch_nodes=0,propagated_children=0;
+- vector<int> legalrows(int x){vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
++ vector<int> legalrows(int x){
++  if(use_w4_index)return w4_indices[x].matching_rows(d.data()+ix(x,0));
++  vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
+  bool setrow(int x,int j){for(int r=0;r<n;++r)if(!assign(x,r,(catalogue[x][j][r]+1)%n))return false;return true;}
+  // ENGLADDER1378: truth is an observational log input, never a decision input.
+  vector<int> truthvals,knownfreq; bool tracker=false,current_true=true;
+@@ -94,6 +99,7 @@
+  string sequencehash(){auto ctx=sequence_ctx;unsigned char h[32];CC_SHA256_Final(h,&ctx);string s;const char*z="0123456789abcdef";for(auto c:h){s+=z[c>>4];s+=z[c&15];}return s;}
+  void observation_summary(){ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned<<"}\n";expansions.flush();}
+  int legalcount(int x){
++  if(use_w4_index)return w4_indices[x].lookup(d.data()+ix(x,0),sparse_rows[x],baseline_mask.data()).count;
+   int count=0;
+   if(wide_moves){
+    Mask required=0;const Mask* domains=d.data()+ix(x,0);
+@@ -158,6 +164,13 @@
+  vector<vector<SparseRow>> sparse_rows;
+  array<Mask, 32> baseline_mask{};
+  bool legalfilter(int p){
++  W4Clock clock(wide_moves?&row_filter_seconds:nullptr);
++  if(use_w4_index){
++   const auto& result=w4_indices[p].lookup(d.data()+ix(p,0),sparse_rows[p],baseline_mask.data());
++   if(!result.count)return false;
++   for(int r=0;r<n;++r)if(!reduce(ix(p,r),result.support[r]))return false;
++   return true;
++  }
+   array<Mask, 32> unions{};
+   if(!legal_row_union(sparse_rows[p],d.data()+ix(p,0),baseline_mask.data(),n,full,unions.data()))return false;
+   for(int r=0;r<n;++r)if(!reduce(ix(p,r),unions[r]))return false;
+@@ -236,7 +249,14 @@
+  }
+  vector<int> canonical(){
+   vector<int> flat;
+-  for(int x=0;x<a;++x){bool found=false;
++  for(int x=0;x<a;++x){
++   if(use_w4_index){
++    const auto& result=w4_indices[x].lookup(d.data()+ix(x,0),sparse_rows[x],baseline_mask.data());
++    if(result.first<0)throw runtime_error("no canonical legal row");
++    for(int destination:catalogue[x][result.first])flat.push_back((destination+1)%n);
++    continue;
++   }
++   bool found=false;
+    for(const auto& row:catalogue[x]){
+     bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}
+     if(ok){for(int r=0;r<n;++r)flat.push_back((row[r]+1)%n);found=true;break;}
+@@ -287,6 +307,7 @@
+   return true;
+  }
+  bool composition(int b,bool bi,int f,bool fi,int c,bool ci){
++  W4Clock clock(wide_moves?&composition_seconds:nullptr);
+   // C=B o F. Use the inverse B domains to find the same supported F values
+   // when there are fewer target values in C than candidates in F.
+   const Mask* bp=d.data()+ix(b,0,bi);
+@@ -333,14 +354,19 @@
+  void output(){
+   W4Clock clock(wide_moves?&output_seconds:nullptr);
+   if(wide_moves){
++   uint64_t index_queries=0,index_hits=0;
++   for(const auto& index:w4_indices){index_queries+=index.queries;index_hits+=index.hits;}
+    ofstream data(out+".w4.json.tmp");data.precision(17);
+    data<<"{\"propagation_seconds\":"<<propagation_seconds
++       <<",\"row_filter_seconds\":"<<row_filter_seconds
++       <<",\"composition_seconds\":"<<composition_seconds
+        <<",\"partial_seconds\":"<<partial_seconds<<",\"certificate_seconds\":"<<certificate_seconds
+        <<",\"output_seconds\":"<<output_seconds<<",\"planted_expansions\":"<<planted_expansions
+        <<",\"planted_expanded_depth\":"<<planted_expanded_depth
+        <<",\"planted_expanded_emissions\":"<<planted_expanded_emissions
+        <<",\"max_expanded_emissions\":"<<deepest_expanded_emissions
+        <<",\"queue_rank\":"<<live_rank<<",\"queue_depth\":"<<live_depth
++       <<",\"index_queries\":"<<index_queries<<",\"index_hits\":"<<index_hits
+        <<",\"evicted_depth\":"<<truth_pruned<<"}\n";
+    data.close();rename((out+".w4.json.tmp").c_str(),(out+".w4.json").c_str());
+   }
+@@ -608,6 +634,10 @@
+   ::lp.resize(27+27*27+27*27*27+27*27*27*27);ifstream lm(lmpath,ios::binary);lm.read((char*)::lp.data(),::lp.size()*sizeof(double));if(!lm)throw runtime_error("bad LM");
+   if(!in)throw runtime_error("bad input");string bankpath;if(in>>bankpath)allowlist(bankpath);
+   sparse_rows=sparse_catalogue(catalogue,n);
++  if(use_w4_index){
++   w4_indices.reserve(a);
++   for(const auto& rows:sparse_rows)w4_indices.emplace_back(n,rows);
++  }
+   for(int r=0;r<n;++r)baseline_mask[r]=Mask(1)<<((r+1)%n);
+   string spath;in>>spath>>beam_width;if(!in)throw runtime_error("missing S/beam");
+   size_t sz=0,power=1;for(int k=1;k<=5;++k){power*=27;sz+=power;}slp.resize(sz);
+@@ -631,5 +661,6 @@
+ #endif
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else if(arg=="--w4")s.wide_moves=true;else if(arg=="--all-keys")s.all_keys=true;else return 2;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else if(arg=="--w4")s.wide_moves=true;else if(arg=="--w4-index")s.use_w4_index=true;else if(arg=="--all-keys")s.all_keys=true;else return 2;}
++ if(s.use_w4_index&&!s.wide_moves)return 2;
+  try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}

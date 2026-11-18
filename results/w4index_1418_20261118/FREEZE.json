@@ -1,0 +1,390 @@
+{
+  "awake_seconds": 1670.530171624967,
+  "beam_width": 20000,
+  "binary": {
+    "bytes": 192520,
+    "path": "generated/wi1418/indexed",
+    "sha256": "ca53bf4b557839d844d4477b0878543192bd7950fb16329d59c0a4fdc83b45bd"
+  },
+  "branch": "frequent, binary",
+  "build_receipts": [
+    {
+      "bytes": 6979,
+      "path": "results/w4index_1418_20261118/STAGE0.json",
+      "sha256": "7d4847e3352d88f88f99c2bff2ef1ae38cc73484b820a3f0601272ea1d314333"
+    },
+    {
+      "bytes": 4959,
+      "path": "results/w4index_1418_20261118/STAGE1_EXACT.json",
+      "sha256": "b58de909fc51234490ec0b2c5fd3a9b0f2e4ed437e5cf3d6dcc680c2431e2437"
+    },
+    {
+      "bytes": 3349,
+      "path": "results/w4index_1418_20261118/STAGE1.json",
+      "sha256": "226f509fe6b162a5958f774eca2da6257786e70e091553fdec41c0ca419343d5"
+    }
+  ],
+  "comparison": {
+    "en1": {
+      "constraint_share": 0.9581882873240641,
+      "nodes_per_second": 52.186064885376155,
+      "planted_depth": 5
+    },
+    "fi0": {
+      "constraint_share": 0.9841198460235623,
+      "nodes_per_second": 64.69160916376882,
+      "planted_depth": 8
+    }
+  },
+  "dependencies": [
+    {
+      "bytes": 4149,
+      "path": "scripts/nc1393_fast.patch",
+      "sha256": "eb9f5b6296002d590a46b22985ce23d42c16fe04694ecd6b144c0d8c0b7e2a6f"
+    },
+    {
+      "bytes": 32469,
+      "path": "scripts/fg1386_refill.cpp",
+      "sha256": "16caa3d12783b63d00fe3ecc7a7fe3a5bf86a1ce93c65a021ceaa6d2c91631f6"
+    },
+    {
+      "bytes": 5440,
+      "path": "scripts/nc1393_fast.h",
+      "sha256": "78b6037c969611c8d338039685e8811c7c14354fc7391c0f95c34fe1ea2b4534"
+    },
+    {
+      "bytes": 1667,
+      "path": "scripts/mc1383_eval.h",
+      "sha256": "f59fa9fca7d2c55f17b0b103ac7f5407b3c49e419c513652d012fccbe11f2ffd"
+    },
+    {
+      "bytes": 12829,
+      "path": "scripts/w4x1414_decoder.patch",
+      "sha256": "de7eb975b025a0ec6f74fdf0de15b5c966fde3ef497b56b0b9e86589fbc93646"
+    },
+    {
+      "bytes": 2297,
+      "path": "scripts/w4x1414_moves.h",
+      "sha256": "bf9ab6752d1f2f3d49ee0bcd0d244492110518a6d3c480f802a70b713b78f9ab"
+    },
+    {
+      "bytes": 7583,
+      "path": "scripts/w4x1414_common.py",
+      "sha256": "c3da7eb3c2f4518fe0184293571080be947fe71c3114fa41f4daeb4a761390c9"
+    },
+    {
+      "bytes": 11174,
+      "path": "scripts/w4x1414_setup.py",
+      "sha256": "edb9d52871d41fc0f85a8347c1deebadc8235b300fade81c50f30a3913e2d9df"
+    },
+    {
+      "bytes": 16176,
+      "path": "scripts/w4x1414_run.py",
+      "sha256": "6d975c153771b1b59685fd6469e0c0e06651a7e564caed79b19ce8040c85a560"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 2974,
+      "path": "scripts/gd1404_guard.py",
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "bytes": 9363,
+      "path": "scripts/wi1418_index.h",
+      "sha256": "fe095becba12e6fea1f2e6035b5930167a8640b469d9fbfdaead8c5cccaef5c7"
+    },
+    {
+      "bytes": 6982,
+      "path": "scripts/wi1418_decoder.patch",
+      "sha256": "a062ad38552ab95c54780044d1c792a806c9024c3157de487599620e7051c7a7"
+    },
+    {
+      "bytes": 28777,
+      "path": "scripts/wi1418_run.py",
+      "sha256": "6f9290fd4557c46808741c54e317c1227ea595af9093adb8cf3d1250145e9662"
+    }
+  ],
+  "dimensions": [
+    29,
+    27
+  ],
+  "flags": [
+    "--w4",
+    "--w4-index"
+  ],
+  "free_bytes": 72908800000,
+  "inputs": {
+    "en0": {
+      "answer": {
+        "bytes": 18147,
+        "path": "generated/wi1418/inputs/en0.truth.json",
+        "sha256": "693a59fae981d31e91e1bc09f89d9ea6c4e5b0db0970c3839e8960a6c83ed51d"
+      },
+      "characters": 1027,
+      "messages": 9,
+      "packet": {
+        "bytes": 21545,
+        "path": "generated/wi1418/inputs/en0_50.json",
+        "sha256": "874a09bb6f0683b720eff99c4f012bbcf1a65203cb2e0c4004c98a02edb84f09"
+      },
+      "tracker": {
+        "bytes": 2156,
+        "path": "generated/wi1418/inputs/en0.key",
+        "sha256": "61e052307b000cf317deb52c51c07c9291bb4b8b5a2f573d69884bbd27dc7756"
+      }
+    },
+    "en1": {
+      "answer": {
+        "bytes": 18128,
+        "path": "generated/wi1418/inputs/en1.truth.json",
+        "sha256": "56969bcb8c82bc57a28c823ac7bab0c12fb533f0103bab6982005f544bce3545"
+      },
+      "characters": 1027,
+      "messages": 9,
+      "packet": {
+        "bytes": 21554,
+        "path": "generated/wi1418/inputs/en1_50.json",
+        "sha256": "89013a7c39d8b3a34eb844563d343c8b2a0eea9f93490379017013ec1999783a"
+      },
+      "tracker": {
+        "bytes": 2156,
+        "path": "generated/wi1418/inputs/en1.key",
+        "sha256": "2a2889d977f0666989bc5323a3eccb22dcf13577612492670f2259e6ce5a42c1"
+      }
+    },
+    "fi0": {
+      "answer": {
+        "bytes": 18149,
+        "path": "generated/wi1418/inputs/fi0.truth.json",
+        "sha256": "b1d1c259f2b173f69b5038cb9937e115b3b2c03d635cf5ddac73ff98eb106f4d"
+      },
+      "characters": 1027,
+      "messages": 9,
+      "packet": {
+        "bytes": 21536,
+        "path": "generated/wi1418/inputs/fi0_50.json",
+        "sha256": "6dfced4f00ab8dab6bd23bbcfe6c2d9ec254b91e99a370ec3f244408cdfd0eeb"
+      },
+      "tracker": {
+        "bytes": 2156,
+        "path": "generated/wi1418/inputs/fi0.key",
+        "sha256": "c576d20a8e6f3e0388890acd05827503c7fdd24136b50813c7b5acb077e44a44"
+      }
+    },
+    "fi1": {
+      "answer": {
+        "bytes": 18121,
+        "path": "generated/wi1418/inputs/fi1.truth.json",
+        "sha256": "ae4b17a7112d8b0d74618f07143076723a9b9ffb96e07b7e96c55f17df348676"
+      },
+      "characters": 1027,
+      "messages": 9,
+      "packet": {
+        "bytes": 21532,
+        "path": "generated/wi1418/inputs/fi1_50.json",
+        "sha256": "813a8b45e6305b1ec1713be6a4a62e311421cb18f6e2ae7ca08dfb3a8b06bf42"
+      },
+      "tracker": {
+        "bytes": 2156,
+        "path": "generated/wi1418/inputs/fi1.key",
+        "sha256": "5717c2c6039e021df50f885cb9becc7e5044730dca803d0072758d6d9e866b4d"
+      }
+    },
+    "null": {
+      "answer": {
+        "bytes": 18186,
+        "path": "generated/wi1418/inputs/null.truth.json",
+        "sha256": "7f4fadec8cf94484c33952f432c561a5167d1e53c9fd0c65d76ea658c1aad17c"
+      },
+      "characters": 1027,
+      "messages": 9,
+      "packet": {
+        "bytes": 21586,
+        "path": "generated/wi1418/inputs/null_50.json",
+        "sha256": "c9c5e0058e8930031010493fe8514b8e4e6583af23f595abfb2b62bbf9be4f26"
+      },
+      "tracker": null
+    }
+  },
+  "known_characters": 511,
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "main": {
+    "equivalence": "Independently replay legal recovered and planted keys on all nine messages.",
+    "floor": -2.46,
+    "minimum_correct": 1007,
+    "minimum_per_rule": 3,
+    "null": "Zero certificates at the floor and both rules abstain.",
+    "optional": [
+      "fi0",
+      75,
+      1200
+    ],
+    "selection": [
+      "R2",
+      "R0_guard"
+    ],
+    "short_control_cap": 600,
+    "waves": [
+      [
+        [
+          "fi0",
+          3600
+        ],
+        [
+          "en1",
+          3600
+        ]
+      ],
+      [
+        [
+          "en0",
+          1200
+        ],
+        [
+          "fi1",
+          1200
+        ]
+      ],
+      [
+        [
+          "null",
+          1800
+        ]
+      ]
+    ]
+  },
+  "native_packets": [
+    {
+      "bytes": 16808,
+      "path": "generated/wi1418/inputs/fi0_50_600_0.txt",
+      "sha256": "71c6b1ea56e0f2c66bf4641639e53053427392f2daaac2d1a24c36742fbd6e4f"
+    },
+    {
+      "bytes": 16823,
+      "path": "generated/wi1418/inputs/en1_50_600_0.txt",
+      "sha256": "0cba15aaa55075f4bc1cbd9e9a85693bfed05d726ffe8a03692f38005ea63a76"
+    },
+    {
+      "bytes": 16809,
+      "path": "generated/wi1418/inputs/fi0_50_3600_0.txt",
+      "sha256": "5c723394a744ce72459cb7c83ca704ca6dc72d68b74b4e33eb3842c8622e7ed1"
+    },
+    {
+      "bytes": 16824,
+      "path": "generated/wi1418/inputs/en1_50_3600_0.txt",
+      "sha256": "fc0f09c2af34a6525128f1343a6e81b72ad0e6309da1002f5037bb278077e795"
+    },
+    {
+      "bytes": 16815,
+      "path": "generated/wi1418/inputs/en0_50_1200_0.txt",
+      "sha256": "60983e10e7d69f957d5ae324b344917d382310b99d689d9e01d612e5d23b006e"
+    },
+    {
+      "bytes": 16827,
+      "path": "generated/wi1418/inputs/fi1_50_1200_0.txt",
+      "sha256": "c8cf1cf746f4b7b4ac7330116d474fa72b50bc275367b9d7406f886d59d68568"
+    },
+    {
+      "bytes": 16858,
+      "path": "generated/wi1418/inputs/null_50_1800_0.txt",
+      "sha256": "5c426fab9113e07b67152f12ac280fc3a93991e34b85bf76539dc263deb54aef"
+    },
+    {
+      "bytes": 16814,
+      "path": "generated/wi1418/inputs/en0_50_600_0.txt",
+      "sha256": "b933a3184fad9a22975f89c0f4495598b7c2562fc399734f5e13565c352483bb"
+    },
+    {
+      "bytes": 16826,
+      "path": "generated/wi1418/inputs/fi1_50_600_0.txt",
+      "sha256": "c900c765cd05ea7f3fb3b3ed2156603bef1275007b08ceff364865cf022f74b6"
+    },
+    {
+      "bytes": 21780,
+      "path": "generated/wi1418/inputs/fi0_75_1200_0.txt",
+      "sha256": "680fe0d46f95f3087406cbc41d085d173f524e57eccad541b14043e553a5ebf3"
+    }
+  ],
+  "optional_input": {
+    "bytes": 20929,
+    "path": "generated/wi1418/inputs/fi0_75.json",
+    "sha256": "be047aa43f80c4acd5eced9e048dde34945e2cb7fb199d4ae7fddc70a9122164"
+  },
+  "owner_gate_eligibility": false,
+  "pilot": {
+    "any_case_and_any_condition": true,
+    "cap": 600,
+    "cases": [
+      "fi0",
+      "en1"
+    ],
+    "min_depth_gain": 4,
+    "min_speedup": 3
+  },
+  "readers": "floor(29*x/27)",
+  "rule_margin_r0": 0.00533242767891994,
+  "rules": [
+    {
+      "bytes": 3703,
+      "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+      "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+    },
+    {
+      "bytes": 614,
+      "path": "results/guard38_1404_20261118/SELECTION.json",
+      "sha256": "45dc38edca62b79d7a02fc8afffee4bd90b37f054c00038c6f624bf69775111c"
+    },
+    {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    }
+  ],
+  "seed": 1377001,
+  "source": {
+    "bytes": 37572,
+    "path": "generated/wi1418/indexed.cpp",
+    "sha256": "d54f41cedeeb1b8bfe9b554ab51607fa01cbf0f67d13208a1f3eda88366ae91e"
+  },
+  "status": "FROZEN",
+  "support": 4,
+  "tables": [
+    {
+      "bytes": 4415040,
+      "path": "generated/wi1418/tables/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/wi1418/tables/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/wi1418/tables/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/wi1418/tables/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "tracker": "Revealed practice key is used only as an observational tracker. Null has no tracker.",
+  "utc": "2026-11-18T13:45:52.538377+00:00",
+  "workers": 2
+}
