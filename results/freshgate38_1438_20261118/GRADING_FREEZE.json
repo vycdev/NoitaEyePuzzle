@@ -1,0 +1,44 @@
+{
+  "both_legal_keys_replay_same_ciphertext": true,
+  "cutoffs_seconds": [
+    1200,
+    3600,
+    7200,
+    14400
+  ],
+  "exact_reencrypt_messages": 9,
+  "framing_adapter": {
+    "bytes": 749,
+    "path": "scripts/fg1438_runtime.py",
+    "sha256": "f41af472a9f8f42461413003d209078ace4abad9c949933eb1eec88825d1497d"
+  },
+  "frozen_launch_commit": "580857c93",
+  "grader": {
+    "bytes": 20779,
+    "path": "scripts/fg1412_grade.py",
+    "sha256": "5bd9247b64830917ca30e4f27071e01c0c216eb4347eceb523674e36d4c87094"
+  },
+  "handoff_adapter": {
+    "bytes": 4290,
+    "path": "scripts/fg1438_handoff.py",
+    "sha256": "0aa0cc22648f542247d623752186bd87c28abcac8bf4a386b1d957493e5f0341"
+  },
+  "inclusive": true,
+  "launch_adapter": {
+    "bytes": 4263,
+    "path": "scripts/fg1438_launch.py",
+    "sha256": "819df0139bed0fe9cec01956dcd4e521c68596fe0c8c5afcf6975c979cae9754"
+  },
+  "minimum_correct": 1007,
+  "minimum_plants": 3,
+  "null_maximum_readable_certificates": 0,
+  "null_required_r2": "abstain",
+  "publish_output_and_replay_seals_before_answers": true,
+  "rule": {
+    "agreement": 0.98,
+    "readability_floor": -2.46,
+    "rule": "R2",
+    "top": 20
+  },
+  "verdict_at_seconds": 14400
+}
