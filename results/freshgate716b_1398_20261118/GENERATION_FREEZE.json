@@ -1,0 +1,90 @@
+{
+  "awake_seconds": 571.7283071669517,
+  "cases": [
+    {
+      "case": "en0",
+      "id": "PG:79070",
+      "key_seed": 11398003000000,
+      "search_seed": 1398004000,
+      "source_seed": 1398003000000
+    },
+    {
+      "case": "en1",
+      "id": "PG:77802",
+      "key_seed": 11398003000001,
+      "search_seed": 1398004001,
+      "source_seed": 1398003000001
+    },
+    {
+      "case": "fi0",
+      "id": "PG:79199",
+      "key_seed": 11398003000002,
+      "search_seed": 1398004002,
+      "source_seed": 1398003000002
+    },
+    {
+      "case": "fi1",
+      "id": "PG:79245",
+      "key_seed": 11398003000003,
+      "search_seed": 1398004003,
+      "source_seed": 1398003000003
+    }
+  ],
+  "decoder": {
+    "bytes": 7910,
+    "path": "results/freshgate716b_1398_20261118/FREEZE.json",
+    "sha256": "db0a4be1247bbb995365ab69b7e11f2b37fe7b6131118ce3368bc2ff00c7194a"
+  },
+  "driver": {
+    "bytes": 22170,
+    "path": "scripts/fg1398_run.py",
+    "sha256": "ba2772dfe98ee893990f0f5c1570a6cd22a54e0c7a26fdb35feeb7e15a207be4"
+  },
+  "known_characters": 449,
+  "min_passing_plants": 3,
+  "no_eye_input": true,
+  "null_recipe": "1378 null_en0 lineage: independently shuffle each en0 ciphertext suffix; preserve all supplied prefix cells and suffix multisets; require a changed suffix and no adjacent repeat including the seam",
+  "null_search_seed": 1398004004,
+  "null_seed": 1398005000,
+  "prior_generator": {
+    "bytes": 24813,
+    "path": "scripts/fg1389_run.py",
+    "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+  },
+  "seals": "Commit input and opaque answer digests before any decode; commit native output digests and R2 decisions before opening any answer",
+  "seconds_per_case": 3600,
+  "source_model_pins": [
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 14474,
+      "path": "scripts/ln1350_run.py",
+      "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+    },
+    {
+      "bytes": 20937,
+      "path": "scripts/bm1365_run.py",
+      "sha256": "a4b3f93c71fa3df930bd4c66335a5a14242b73e7335b2fab030913b6c5d49189"
+    }
+  ],
+  "threshold_correct": 1007,
+  "utc": "2026-11-18T02:25:17.732908+00:00",
+  "work_selection": {
+    "bytes": 8275,
+    "path": "results/freshgate716b_1398_20261118/FRESH_CHOICE.json",
+    "sha256": "5341eaf29e1d872d66c34f3827b7319114aababcea1f8bf1a8048f809c0be835"
+  }
+}
