@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-18T17:54:02.254520+00:00",
+  "awake_seconds": 1344.2496148750652,
+  "remaining_seconds": 13055.750155707938,
+  "free_bytes": 96256000000,
+  "status": "FROZEN_BEFORE_MAIN",
+  "pilot_commit": "381866135fc234485ace594c4d7a57e0cc7b6e9e",
+  "pilot_plan": {
+    "path": "results/clause43_1429_20261118/PILOT_FREEZE.json",
+    "bytes": 26646,
+    "sha256": "190abaddac30884efdd349dabae5e3b7ec90a0c2da4c4606449b5881bd51f039"
+  },
+  "stage1": {
+    "path": "results/clause43_1429_20261118/STAGE1.json",
+    "bytes": 9017,
+    "sha256": "0c66dd4e3c17bac741535be76c5df3573e144268c0444f14ee1bfb05aefce243"
+  },
+  "admitted_fractions": [],
+  "settings": {
+    "main_90_seconds": 1800,
+    "main_75_seconds": 1200,
+    "null_seconds": 600,
+    "selector": "C1 uses R2 first, then guarded R0, with the packet's language.",
+    "continuation": "75% requires an eligible 75% probe and at least one 90% C1 return at 1007/1027 or better.",
+    "null_rule": "Run the frozen 1424 suffix shuffle at the 75% reveal when that stage runs. If any 90% case returns and 75% is withheld, run the same null at its original 90% reveal.",
+    "clean_null": "A completed or capped evaluable run with zero scores at or above the frozen readability floor, with all selectors abstaining.",
+    "transfer": "At least three of four 75% cases at 1007/1027 or better under C1 with full legal replay and a clean null. Practice transfer only.",
+    "drop_order": [
+      "fresh_fi_75",
+      "fresh_en_75"
+    ]
+  }
+}
