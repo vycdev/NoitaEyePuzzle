@@ -1,7 +1,29 @@
 // Add legal action rows to the unchanged bank for a synthetic practice puzzle.
-#define main frozen_bank_builder
-#include "b2_1358_banks.cpp"
-#undef main
+#define RP1348_LIBRARY
+#include "rp1348_names.cpp"
+#include <set>
+
+// Shared with the frozen bank builder.
+using Bank=vector<set<vector<int>>>;
+vector<int> conj(vector<int> p,int x,int y){
+ swap(p[x],p[y]);for(int&v:p){if(v==x)v=y;else if(v==y)v=x;}return p;
+}
+vector<vector<int>> universe(){
+ set<vector<int>>all;vector<int>p(n);iota(p.begin(),p.end(),0);all.insert(p);
+ for(int i=0;i<n;++i)for(int j=i+1;j<n;++j)for(int k=j+1;k<n;++k){
+  auto q=p;q[i]=j;q[j]=k;q[k]=i;all.insert(q);q[i]=k;q[k]=j;q[j]=i;all.insert(q);
+ }
+ for(int i=0;i<n;++i)for(int j=i+1;j<n;++j)for(int k=j+1;k<n;++k)for(int l=k+1;l<n;++l){
+  auto q=p;swap(q[i],q[j]);swap(q[k],q[l]);all.insert(q);
+  q=p;swap(q[i],q[k]);swap(q[j],q[l]);all.insert(q);
+  q=p;swap(q[i],q[l]);swap(q[j],q[k]);all.insert(q);
+ }
+ return {all.begin(),all.end()};
+}
+void savebank(string path,const Bank&banks){
+ ofstream f(path);f<<n<<' '<<a<<'\n';for(auto&bank:banks){f<<bank.size()<<'\n';for(auto&row:bank){for(int v:row)f<<v<<' ';f<<'\n';}}
+}
+
 
 Bank readbank(const string& path) {
     ifstream in(path);
