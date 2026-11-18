@@ -1,0 +1,98 @@
+{
+  "awake_seconds": 4095.0963274579844,
+  "certificates_at_floor": 17350,
+  "counts": {
+    "original": 17439,
+    "wider": 17439
+  },
+  "max_certificate_order4": -2.1360239930274063,
+  "origins": [
+    "original",
+    "wider"
+  ],
+  "returned": {
+    "bytes": 18273,
+    "path": "generated/bp1400/outputs/EN_a_RETURNED.json",
+    "sha256": "e4d92230287a30291f45b02fab5e14d47a0b865a3494e66125a40ee9069c7b85"
+  },
+  "rule": "R2",
+  "runs": [
+    {
+      "beam": "original",
+      "input": {
+        "bytes": 14355,
+        "path": "generated/bp1400/inputs/EN_a_original.txt",
+        "sha256": "ddad517ea514327dcf1ddeb56b1aa7e1c540041d516fd49e91520c2877008eea"
+      },
+      "native_snapshot": {
+        "beam_pruned": 151659,
+        "distinct_texts": 17439,
+        "elapsed_seconds": 706.754054917,
+        "enqueued": 461153,
+        "expanded": 309494,
+        "expansion_hash": 10365491957343717766,
+        "first_certificate_seconds": 174.836242459,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 110783,
+        "maximum_depth": 205,
+        "nodes": 309494,
+        "peak_rss_bytes": 492781568,
+        "status": "BEAM_EXHAUSTED",
+        "trace_queries": 19544835783
+      },
+      "output": {
+        "bytes": 18885,
+        "path": "generated/bp1400/outputs/EN_a_original.json",
+        "sha256": "ab6e2b476799202087b642930a355f9ec85d9d18b94f399bb617e49c4888e4a5"
+      },
+      "returncode": 0,
+      "stream": {
+        "bytes": 89467421,
+        "path": "generated/bp1400/outputs/EN_a_original.json.texts.jsonl",
+        "sha256": "b33e95a555de56632d5c48275afbbbf42e0b49f3a2ebb27a6b11af34fa8169d5"
+      },
+      "wall_seconds": 706.9334994579549,
+      "watchdog_capped": false
+    },
+    {
+      "beam": "wider",
+      "input": {
+        "bytes": 14355,
+        "path": "generated/bp1400/inputs/EN_a_wider.txt",
+        "sha256": "5b0eee6dbe6cd65fc5bd003e1eff29f8a58a0318a97e48fb1c6b5eeb20275eb5"
+      },
+      "native_snapshot": {
+        "beam_pruned": 151659,
+        "distinct_texts": 17439,
+        "elapsed_seconds": 460.077864041,
+        "enqueued": 461153,
+        "expanded": 309494,
+        "expansion_hash": 14152221469464249723,
+        "first_certificate_seconds": 172.921495333,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 110783,
+        "maximum_depth": 205,
+        "nodes": 309494,
+        "peak_rss_bytes": 493060096,
+        "status": "BEAM_EXHAUSTED",
+        "trace_queries": 10457735857
+      },
+      "output": {
+        "bytes": 18935,
+        "path": "generated/bp1400/outputs/EN_a_wider.json",
+        "sha256": "5400a841d48d643a9955cfe61b87ee20b56339bbb7ec4078ce96ab93306b1a04"
+      },
+      "returncode": 0,
+      "stream": {
+        "bytes": 89459612,
+        "path": "generated/bp1400/outputs/EN_a_wider.json.texts.jsonl",
+        "sha256": "8ee8db8731874cc5628b97fe9c0b4d6c9710af0d0920b1e54e9792d5ef74d4e9"
+      },
+      "wall_seconds": 460.21992070798296,
+      "watchdog_capped": false
+    }
+  ],
+  "selected_order4": -2.251901122062452,
+  "unique_certificate_keys": 17439,
+  "utc": "2026-11-18T04:04:53.117461+00:00"
+}

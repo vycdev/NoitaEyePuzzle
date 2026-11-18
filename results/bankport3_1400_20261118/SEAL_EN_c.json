@@ -1,0 +1,83 @@
+{
+  "awake_seconds": 9470.705035832943,
+  "certificates_at_floor": 0,
+  "counts": {
+    "original": 0,
+    "wider": 0
+  },
+  "max_certificate_order4": null,
+  "origins": [],
+  "returned": null,
+  "rule": null,
+  "runs": [
+    {
+      "beam": "original",
+      "input": {
+        "bytes": 14312,
+        "path": "generated/bp1400/inputs/EN_c_original.txt",
+        "sha256": "d649f7f3c46a79349ac7e33b147f97e34bdeee0916eee1587c5134eaec344e7c"
+      },
+      "native_snapshot": {
+        "beam_pruned": 0,
+        "distinct_texts": 0,
+        "elapsed_seconds": 312.144719709,
+        "enqueued": 10604,
+        "expanded": 10604,
+        "expansion_hash": 2591455935465540967,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 0,
+        "maximum_depth": 65,
+        "nodes": 10604,
+        "peak_rss_bytes": 145162240,
+        "status": "UNSAT",
+        "trace_queries": 1393911
+      },
+      "output": {
+        "bytes": 8254,
+        "path": "generated/bp1400/outputs/EN_c_original.json",
+        "sha256": "87141d66ac25e0032aa710e66d7d405a4bfabfb36bf09cd41783fc563b1290d8"
+      },
+      "returncode": 0,
+      "stream": null,
+      "wall_seconds": 312.33908908296144,
+      "watchdog_capped": false
+    },
+    {
+      "beam": "wider",
+      "input": {
+        "bytes": 14312,
+        "path": "generated/bp1400/inputs/EN_c_wider.txt",
+        "sha256": "88c7b47d5405648c62ef38403c066aa2adb820554c27841b44b57a31eee4c27d"
+      },
+      "native_snapshot": {
+        "beam_pruned": 0,
+        "distinct_texts": 0,
+        "elapsed_seconds": 310.69898475,
+        "enqueued": 10604,
+        "expanded": 10604,
+        "expansion_hash": 17819413018688096401,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 0,
+        "maximum_depth": 65,
+        "nodes": 10604,
+        "peak_rss_bytes": 146636800,
+        "status": "UNSAT",
+        "trace_queries": 1393911
+      },
+      "output": {
+        "bytes": 8310,
+        "path": "generated/bp1400/outputs/EN_c_wider.json",
+        "sha256": "814d95006ef632ce9ff8f3e9b4cd858940e94a6c22fa3c6053049479f1f4500e"
+      },
+      "returncode": 0,
+      "stream": null,
+      "wall_seconds": 310.79942729201866,
+      "watchdog_capped": false
+    }
+  ],
+  "selected_order4": null,
+  "unique_certificate_keys": 0,
+  "utc": "2026-11-18T05:34:28.754987+00:00"
+}

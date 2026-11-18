@@ -1,0 +1,97 @@
+{
+  "awake_seconds": 2083.4416355829453,
+  "certificates_at_floor": 3,
+  "counts": {
+    "original": 5841,
+    "wider": 62
+  },
+  "max_certificate_order4": -2.2471148447961284,
+  "origins": [
+    "original"
+  ],
+  "returned": {
+    "bytes": 18262,
+    "path": "generated/bp1400/outputs/EN_b_RETURNED.json",
+    "sha256": "96f1a43487306f2b570b168436c9df36d24ed78c1ec0fdcc561ed89f2506f21f"
+  },
+  "rule": "R0",
+  "runs": [
+    {
+      "beam": "original",
+      "input": {
+        "bytes": 14319,
+        "path": "generated/bp1400/inputs/EN_b_original.txt",
+        "sha256": "bd29736473d5580f730205cd4574864ece82badb116598a05cbef31c5f6c5355"
+      },
+      "native_snapshot": {
+        "beam_pruned": 83784,
+        "distinct_texts": 5841,
+        "elapsed_seconds": 660.945544042,
+        "enqueued": 473006,
+        "expanded": 389222,
+        "expansion_hash": 17071725814612333005,
+        "first_certificate_seconds": 89.755639542,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 293627,
+        "maximum_depth": 148,
+        "nodes": 389222,
+        "peak_rss_bytes": 473120768,
+        "status": "BEAM_EXHAUSTED",
+        "trace_queries": 21411916926
+      },
+      "output": {
+        "bytes": 16424,
+        "path": "generated/bp1400/outputs/EN_b_original.json",
+        "sha256": "2cbc14248a263ab5dea8f7b22023b6822ac8cc8ec907151aadb23e4fca053a28"
+      },
+      "returncode": 0,
+      "stream": {
+        "bytes": 29882748,
+        "path": "generated/bp1400/outputs/EN_b_original.json.texts.jsonl",
+        "sha256": "44f512a972cb71d26027fb9002628275bfc9050d7d517db2f6cbe8a032696ed5"
+      },
+      "wall_seconds": 661.2056528340327,
+      "watchdog_capped": false
+    },
+    {
+      "beam": "wider",
+      "input": {
+        "bytes": 14319,
+        "path": "generated/bp1400/inputs/EN_b_wider.txt",
+        "sha256": "a4bf17b3b163bd30ae4b37e463b9b22e4b1327587d738303df1b8b40a3f815a4"
+      },
+      "native_snapshot": {
+        "beam_pruned": 654499,
+        "distinct_texts": 62,
+        "elapsed_seconds": 1200.050616125,
+        "enqueued": 2105758,
+        "expanded": 1398083,
+        "expansion_hash": 15621836260515107509,
+        "first_certificate_seconds": 369.626884416,
+        "frontier_cap": 53176,
+        "invalid_suffixes": 690231,
+        "maximum_depth": 155,
+        "nodes": 1398083,
+        "peak_rss_bytes": 434274304,
+        "status": "CAPPED",
+        "trace_queries": 47272932383
+      },
+      "output": {
+        "bytes": 16462,
+        "path": "generated/bp1400/outputs/EN_b_wider.json",
+        "sha256": "1a2407af2995d8424a4988a32bb0c29a063dbf5a9bbc86f0f16322fab0030703"
+      },
+      "returncode": 0,
+      "stream": {
+        "bytes": 316932,
+        "path": "generated/bp1400/outputs/EN_b_wider.json.texts.jsonl",
+        "sha256": "22f7d487eb984564fb6e99e13c4dd0fb573c58a99106f6d9b687bc7ce5337f4e"
+      },
+      "wall_seconds": 1200.1599339590175,
+      "watchdog_capped": false
+    }
+  ],
+  "selected_order4": -2.2471148447961284,
+  "unique_certificate_keys": 5903,
+  "utc": "2026-11-18T03:31:21.450811+00:00"
+}
