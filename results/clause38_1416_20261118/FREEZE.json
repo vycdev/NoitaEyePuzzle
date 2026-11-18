@@ -1,0 +1,222 @@
+{
+  "utc": "2026-11-18T12:40:43.645824+00:00",
+  "awake_seconds": 749.6431062080665,
+  "remaining_seconds": 13650.356719375006,
+  "free_bytes": 79052800000,
+  "status": "FROZEN_BEFORE_TARGET_DECODES",
+  "step": 1416,
+  "stage0": {
+    "path": "results/clause38_1416_20261118/STAGE0.json",
+    "bytes": 3477,
+    "sha256": "b92ea41143e32eb6bfd0951dae482f436b47856a5d1805443d6b213ebbdc0f1a"
+  },
+  "stage1": {
+    "path": "results/clause38_1416_20261118/STAGE1.json",
+    "bytes": 33579,
+    "sha256": "144923ab053a3b741e1d4b88b6f387d29f572df3b21114189c6a3a8a1944863f"
+  },
+  "source_pins": [
+    {
+      "path": "scripts/cl1416_run.py",
+      "bytes": 13179,
+      "sha256": "1fa801b37d641db4992c42876d5a64abf7e168d4fbe5937ef5d155fa9daf2bdf"
+    },
+    {
+      "path": "scripts/cl1416_pool.py",
+      "bytes": 8910,
+      "sha256": "249e34c56e579d8a8086336d5b5334efc7f47dd215250f4bd5c6cad0a9822de2"
+    },
+    {
+      "path": "scripts/cl1416_stages.py",
+      "bytes": 22302,
+      "sha256": "25fa9cea5ba1f9cf165a8a76536ab813b7e23bd4e805c63d5ce3bd35ea5f19fd"
+    },
+    {
+      "path": "scripts/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "scripts/sc1409_replay_io.py",
+      "bytes": 5193,
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "path": "scripts/sc1409_replay_sat.py",
+      "bytes": 19846,
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "path": "scripts/nm1399_run.py",
+      "bytes": 29838,
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "path": "scripts/mb1405_decode.cpp",
+      "bytes": 36309,
+      "sha256": "2ffd859eabda7baf7c21ec8ae8d2f606ae7008356ef517a0d8093e5cdf80ff47"
+    },
+    {
+      "path": "scripts/mb1405_moves.h",
+      "bytes": 13908,
+      "sha256": "6664f57098cf4d57e9d9cd36530767746fefb0c6327b173b854f3550eb387421"
+    },
+    {
+      "path": "scripts/mb1405_transport.h",
+      "bytes": 12294,
+      "sha256": "c1bd581505c00f14e831839a3e116b443e41bcdaafd85780989410d79a7eb14d"
+    },
+    {
+      "path": "scripts/tt1298_search.cpp",
+      "bytes": 11632,
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "path": "scripts/mv1401_matching.h",
+      "bytes": 3758,
+      "sha256": "94fdfe7bfd4695e159fd40bd2ea81bd5277a45cdfa50f28e3a83f7d6a7d190e9"
+    },
+    {
+      "path": "scripts/mc1383_run.py",
+      "bytes": 33211,
+      "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+    },
+    {
+      "path": "scripts/bp1400_run.py",
+      "bytes": 24825,
+      "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+    },
+    {
+      "path": "scripts/gd1404_guard.py",
+      "bytes": 2974,
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "path": "scripts/tq1283_common.py",
+      "bytes": 6435,
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "path": "scripts/fg1386_run.py",
+      "bytes": 24103,
+      "sha256": "48764497da08c04caa4484c5f92cb4ac85055cdd95a26132e1a88704b8149651"
+    },
+    {
+      "path": "scripts/bx1415_run.py",
+      "bytes": 13049,
+      "sha256": "ab8eb9062cd6742f24d3a63db124aeefd7790c11751b3410a6b646a1ad39a755"
+    },
+    {
+      "path": "scripts/lb1394_common.py",
+      "bytes": 8299,
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    }
+  ],
+  "root_binary": {
+    "path": "generated/cl1416/stock/root_export",
+    "bytes": 411608,
+    "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+  },
+  "python": "3.12.15",
+  "pysat": "1.9.dev17",
+  "numpy": "2.5.4",
+  "engine": {
+    "variant": "B",
+    "seed": 1409,
+    "max_distinct_texts": 20,
+    "workers": 2,
+    "solver_threads": 1,
+    "watchdog_rss_bytes": 4294967296,
+    "conflicts_per_slice": 240,
+    "decisions_per_slice": "max(12000, 2 * variables)",
+    "blocker": "One hidden-text clause per emitted text. Missing emission literals are exact fixed-path match predicates refined at duplicate replay."
+  },
+  "sizing": {
+    "limit_bytes": 3758096384,
+    "hidden_per_message": 24,
+    "prices": {
+      "variables": 160,
+      "clauses": 135,
+      "literals": 30
+    },
+    "reserve_bytes": 536870912,
+    "drop_order": [
+      "Q25_FI",
+      "Q25_EN",
+      "EN_a"
+    ],
+    "drops": []
+  },
+  "scoring": {
+    "r2": {
+      "bytes": 3703,
+      "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+      "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+    },
+    "guard": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    "thresholds": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    },
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "assets": [
+      {
+        "path": "generated/cl1416/assets/S_en.bin",
+        "bytes": 119206296,
+        "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+      },
+      {
+        "path": "generated/cl1416/assets/S_fi.bin",
+        "bytes": 119206296,
+        "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+      },
+      {
+        "path": "generated/cl1416/assets/lm_en.bin",
+        "bytes": 4415040,
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      {
+        "path": "generated/cl1416/assets/lm_fi.bin",
+        "bytes": 4415040,
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      }
+    ],
+    "required": 1007,
+    "inclusive_cutoff": true,
+    "rules": [
+      "R2",
+      "R0_guarded"
+    ],
+    "equivalence": "Both legal keys independently re-encrypt all nine messages."
+  },
+  "pilot": {
+    "cases": [
+      "EN_a",
+      "EN_c"
+    ],
+    "seconds": 600,
+    "continue_rule": "At least one independently replayed in-budget pilot certificate, including below the accuracy/readability threshold, within memory."
+  },
+  "main": {
+    "cases": [
+      "EN_c",
+      "EN_a",
+      "Q25_EN",
+      "Q25_FI"
+    ],
+    "seconds": 1800,
+    "null_cases": [
+      "gate_null",
+      "Q25_null"
+    ],
+    "null_seconds": 1200,
+    "handoff": "Both plants at a level pass with one common frozen selector and both null pools completed and abstained under both selectors."
+  },
+  "actual_input_runs": 0,
+  "recovery_gate_credit": 0
+}
