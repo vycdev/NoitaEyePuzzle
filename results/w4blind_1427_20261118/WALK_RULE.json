@@ -1,0 +1,42 @@
+{
+  "awake_seconds": 315.86330937501043,
+  "baseline": {
+    "bytes": 1063,
+    "path": "results/w4blind_1427_20261118/STAGE1_BASELINE.json",
+    "sha256": "9ffd60052640c56a9858ca02ff4653e5823d2d2c894c34d134970933491fd20f"
+  },
+  "candidates": {
+    "1": "D1 reveal-first. For each distinct live blocker in the nine partial traces, probe the original binary split. Maximize mean new hidden characters over propagated, trace-consistent arms. Ties use the fewest legal move rows, then fewest values, nearest hidden position, most blocked messages, and cell index.",
+    "2": "D2 forced-first. Probe the live blockers plus the tightest forward cell of each row or name table. Prefer one surviving arm, then the fewest legal move rows and the D1 secondary ties. A zero-arm split proves a dead node.",
+    "3": "D3 nearest hidden. The baseline spends 43 binary splits on each stalled path. Try the live blocker closest to a hidden position, with ties by fewest cell values, most blocked messages, and cell index, without lookahead."
+  },
+  "code": [
+    {
+      "bytes": 2671,
+      "path": "scripts/bl1427_build.py",
+      "sha256": "ba2a8b99481e1b5b3a5fad38f2142f239e92abe5c9c37fa276670c531e06cc82"
+    },
+    {
+      "bytes": 3164,
+      "path": "scripts/bl1427_choice.h",
+      "sha256": "941a1a17b3171b54abf171711e9810581cb954c3d7e77611e27f8ef3c73e1ae4"
+    },
+    {
+      "bytes": 18081,
+      "path": "scripts/bl1427_run.py",
+      "sha256": "ebef8d200783ac40d5c59b407d0cf0f8bdd823e3a5765cd3c2b80a2b758e851a"
+    }
+  ],
+  "free_bytes": 97484800000,
+  "metric": "First planted node with at least one decided hidden character. Multiply accepted child counts at all parent depths strictly below that node depth. Include the split that enters the first scored depth.",
+  "name_table_tie_count": "Number of legal values at the chosen name position.",
+  "no_blocker_fallback": "The original prefix or remaining-key choice.",
+  "selection": "Require branching at most 1/100 of the baseline independently on fi0 and en1, and at most the original branching independently on en0 and fi1. Take at most two. Prefer lower worst stalled branching, then lower product of the two stalled branch counts, then the simpler order.",
+  "simpler_first": [
+    3,
+    1,
+    2
+  ],
+  "status": "BEFORE_CANDIDATE_WALKS",
+  "utc": "2026-11-18T17:18:33.736762+00:00"
+}
