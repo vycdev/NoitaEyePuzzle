@@ -1,0 +1,89 @@
+{
+  "awake_seconds": 4695.813795749971,
+  "beams": [
+    {
+      "awake_seconds": 1200.1839847499505,
+      "beam": "original",
+      "child_reaped": true,
+      "input": {
+        "bytes": 14362,
+        "path": "generated/op1410/inputs/gate_null_original.txt",
+        "sha256": "79e80749296c78eb0564ff813b68fbbf1b307a8ba1832cc2b24067df8537d03b"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "best_search_fixed": 218,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.005198292,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 0,
+        "nodes": 39699,
+        "root_fixed": 57,
+        "status": "CAPPED"
+      },
+      "output": {
+        "bytes": 8836,
+        "path": "generated/op1410/outputs/gate_null_original.json",
+        "sha256": "75c0c94f817e5283199c573f264dedef0cd1600fa16ee410baec40a154356b92"
+      },
+      "pid": 54519,
+      "returncode": 0,
+      "stream": null,
+      "watchdog_capped": false
+    },
+    {
+      "awake_seconds": 1200.1439562500454,
+      "beam": "wider",
+      "child_reaped": true,
+      "input": {
+        "bytes": 14362,
+        "path": "generated/op1410/inputs/gate_null_wider.txt",
+        "sha256": "1c39ec7346e172c4eef0fd2d63538345a2ec50f89cad84e182206c04918e0c6d"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "best_search_fixed": 218,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.005492334,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 0,
+        "nodes": 40308,
+        "root_fixed": 57,
+        "status": "CAPPED"
+      },
+      "output": {
+        "bytes": 8890,
+        "path": "generated/op1410/outputs/gate_null_wider.json",
+        "sha256": "27c9cb1c7adab48e97bdc69a5aadb4d6225eea9c8f978916dfe617a9a1419be6"
+      },
+      "pid": 54520,
+      "returncode": 0,
+      "stream": null,
+      "watchdog_capped": false
+    }
+  ],
+  "case": "gate_null",
+  "prefilter": {
+    "bank": {
+      "bytes": 1853965,
+      "path": "generated/op1410/banks/gate_null_decoder.bank",
+      "sha256": "2d58b789aca2f0ad18b002e54f68e2c2ad393fbc2c8243be290036cb7ae1a6bc"
+    },
+    "domains": {
+      "bytes": 68440,
+      "path": "generated/op1410/outputs/gate_null_decoder_probe.json.domains",
+      "sha256": "798cb6b509b6e9456119a5bca637eb3a749c06ca31fe725de0dcec742f4be9ee"
+    },
+    "receipt": {
+      "bytes": 217,
+      "path": "generated/op1410/outputs/gate_null_decoder_probe.json",
+      "sha256": "7b6ad9d2fb3d756b3676e8a27b362c7e5eef6175ee5af0531fd64c2d626df541"
+    },
+    "seconds": 1.6413065830129199,
+    "status": "ROUND_DONE"
+  },
+  "remaining_awake_seconds": 9704.186204250029,
+  "utc": "2026-11-18T10:01:01.839695+00:00"
+}

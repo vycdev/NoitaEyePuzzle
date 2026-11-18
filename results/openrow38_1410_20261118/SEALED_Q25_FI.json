@@ -1,0 +1,97 @@
+{
+  "awake_seconds": 7114.328716750024,
+  "beams": [
+    {
+      "awake_seconds": 1200.0693300000275,
+      "beam": "original",
+      "child_reaped": true,
+      "input": {
+        "bytes": 11757,
+        "path": "generated/op1410/inputs/Q25_FI_original.txt",
+        "sha256": "f21c6560e5dcdb578e6f5719a7ddf79e7c6f62eaebc4f8d6145c060a8cdc286b"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "best_search_fixed": 311,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.006679708,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 7022,
+        "invalid_suffixes": 0,
+        "nodes": 127081,
+        "open_cell_splits": 0,
+        "open_replay_rejects": 0,
+        "open_row_branches": 0,
+        "open_row_fills": 0,
+        "root_fixed": 75,
+        "status": "CAPPED"
+      },
+      "output": {
+        "bytes": 8891,
+        "path": "generated/op1410/outputs/Q25_FI_original.json",
+        "sha256": "6b4c71bb1ac48b0ed8b65c5db1cca85f54769c8350c86d1d75d62abd964acd08"
+      },
+      "pid": 72264,
+      "returncode": 0,
+      "stream": null,
+      "watchdog_capped": false
+    },
+    {
+      "awake_seconds": 1200.0955456669908,
+      "beam": "wider",
+      "child_reaped": true,
+      "input": {
+        "bytes": 11757,
+        "path": "generated/op1410/inputs/Q25_FI_wider.txt",
+        "sha256": "64dde4ae4b3f512f3f6e3102e52d3aaf4e3aed2bfa7fc4de65256d038687df47"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "best_search_fixed": 311,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.001029459,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 7022,
+        "invalid_suffixes": 0,
+        "nodes": 129047,
+        "open_cell_splits": 0,
+        "open_replay_rejects": 0,
+        "open_row_branches": 0,
+        "open_row_fills": 0,
+        "root_fixed": 75,
+        "status": "CAPPED"
+      },
+      "output": {
+        "bytes": 8943,
+        "path": "generated/op1410/outputs/Q25_FI_wider.json",
+        "sha256": "7cf30064e76ffbcc3ecd9f43956e0b71482ec7fb5cafd469a465dd8ae2148606"
+      },
+      "pid": 72263,
+      "returncode": 0,
+      "stream": null,
+      "watchdog_capped": false
+    }
+  ],
+  "case": "Q25_FI",
+  "prefilter": {
+    "bank": {
+      "bytes": 6459643,
+      "path": "generated/op1410/banks/Q25_FI_decoder.bank",
+      "sha256": "47545a358a37416138f1b3f929154c92146b21c837bcfbcfcd82a2a941d27253"
+    },
+    "domains": {
+      "bytes": 38048,
+      "path": "generated/op1410/outputs/Q25_FI_decoder_probe.json.domains",
+      "sha256": "2d160a53bbb0df18b47e2cde2323b81c2d216586e56e581a8b81d631783cd51c"
+    },
+    "receipt": {
+      "bytes": 209,
+      "path": "generated/op1410/outputs/Q25_FI_decoder_probe.json",
+      "sha256": "13443826f5ab79ba53a55f5628190f46fe81575641ca4fc53768c1cb3fa58d2b"
+    },
+    "seconds": 2.0140422920230776,
+    "status": "ROUND_DONE"
+  },
+  "remaining_awake_seconds": 7285.671283249976,
+  "utc": "2026-11-18T10:41:20.364670+00:00"
+}

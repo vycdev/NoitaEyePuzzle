@@ -1,0 +1,89 @@
+{
+  "awake_seconds": 3493.066440291994,
+  "beams": [
+    {
+      "awake_seconds": 1200.0568432079745,
+      "beam": "original",
+      "child_reaped": true,
+      "input": {
+        "bytes": 14357,
+        "path": "generated/op1410/inputs/EN_a_original.txt",
+        "sha256": "f959420ac99ea13434c2a9bf6e59e3515f63040482afffd5e767049e3a089d35"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "best_search_fixed": 218,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.008568708,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 0,
+        "nodes": 40076,
+        "root_fixed": 57,
+        "status": "CAPPED"
+      },
+      "output": {
+        "bytes": 8832,
+        "path": "generated/op1410/outputs/EN_a_original.json",
+        "sha256": "14e790dc6c90e3a04cae2d46771e0ecd11cb7000fb315b03ca45e2d5a0c0964d"
+      },
+      "pid": 49946,
+      "returncode": 0,
+      "stream": null,
+      "watchdog_capped": false
+    },
+    {
+      "awake_seconds": 1200.0733041249914,
+      "beam": "wider",
+      "child_reaped": true,
+      "input": {
+        "bytes": 14357,
+        "path": "generated/op1410/inputs/EN_a_wider.txt",
+        "sha256": "cc66b17d3b664f62e31cd0fbb86f2a80f314cd085bb850050d8fac03d185bbdc"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "best_search_fixed": 218,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.001158833,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 0,
+        "nodes": 40695,
+        "root_fixed": 57,
+        "status": "CAPPED"
+      },
+      "output": {
+        "bytes": 8890,
+        "path": "generated/op1410/outputs/EN_a_wider.json",
+        "sha256": "80dbb311edfd614ce2e7ef89a64af76be89fb7bf60e4b637c8edb0ddf04b1879"
+      },
+      "pid": 49945,
+      "returncode": 0,
+      "stream": null,
+      "watchdog_capped": false
+    }
+  ],
+  "case": "EN_a",
+  "prefilter": {
+    "bank": {
+      "bytes": 1797601,
+      "path": "generated/op1410/banks/EN_a_decoder.bank",
+      "sha256": "5c1b2fd527ecb2429716d351a9b9629eadf1c9fbaae660f4db2463a3e6d26030"
+    },
+    "domains": {
+      "bytes": 68440,
+      "path": "generated/op1410/outputs/EN_a_decoder_probe.json.domains",
+      "sha256": "798cb6b509b6e9456119a5bca637eb3a749c06ca31fe725de0dcec742f4be9ee"
+    },
+    "receipt": {
+      "bytes": 209,
+      "path": "generated/op1410/outputs/EN_a_decoder_probe.json",
+      "sha256": "6d40f2886e3be605c797e99c739c84073071eab482b53350e8d61dafccf1faea"
+    },
+    "seconds": 1.633460000040941,
+    "status": "ROUND_DONE"
+  },
+  "remaining_awake_seconds": 10906.933559708006,
+  "utc": "2026-11-18T09:40:59.086704+00:00"
+}

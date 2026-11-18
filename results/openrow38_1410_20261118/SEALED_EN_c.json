@@ -1,0 +1,97 @@
+{
+  "awake_seconds": 2232.740381416981,
+  "beams": [
+    {
+      "awake_seconds": 1200.2135302919778,
+      "beam": "original",
+      "child_reaped": true,
+      "input": {
+        "bytes": 14314,
+        "path": "generated/op1410/inputs/EN_c_original.txt",
+        "sha256": "ab3027dc5dd30e618df1c5b755a02e3a0084e9b5357c35ffec0f6a49fae8a953"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "best_search_fixed": 294,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.002832333,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 0,
+        "nodes": 53081,
+        "open_cell_splits": 0,
+        "open_replay_rejects": 0,
+        "open_row_branches": 0,
+        "open_row_fills": 0,
+        "root_fixed": 81,
+        "status": "CAPPED"
+      },
+      "output": {
+        "bytes": 8865,
+        "path": "generated/op1410/outputs/EN_c_original.json",
+        "sha256": "673180afd74cb02800ed93a4e7b0b2de8ade8fffc85f167c5c4c96b73cbc785f"
+      },
+      "pid": 45122,
+      "returncode": 0,
+      "stream": null,
+      "watchdog_capped": false
+    },
+    {
+      "awake_seconds": 1200.1122872089618,
+      "beam": "wider",
+      "child_reaped": true,
+      "input": {
+        "bytes": 14314,
+        "path": "generated/op1410/inputs/EN_c_wider.txt",
+        "sha256": "a50249629b253c4adbbcb6b6e112c0de802cda36eaf464cb128395462484890e"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "best_search_fixed": 294,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.005233375,
+        "first_certificate_seconds": -1,
+        "frontier_cap": 3912,
+        "invalid_suffixes": 0,
+        "nodes": 53978,
+        "open_cell_splits": 0,
+        "open_replay_rejects": 0,
+        "open_row_branches": 0,
+        "open_row_fills": 0,
+        "root_fixed": 81,
+        "status": "CAPPED"
+      },
+      "output": {
+        "bytes": 8921,
+        "path": "generated/op1410/outputs/EN_c_wider.json",
+        "sha256": "6133411e2c25c11870ef2571be0a1b7620f940c32ecd472747563801e29ffd66"
+      },
+      "pid": 45121,
+      "returncode": 0,
+      "stream": null,
+      "watchdog_capped": false
+    }
+  ],
+  "case": "EN_c",
+  "prefilter": {
+    "bank": {
+      "bytes": 6418680,
+      "path": "generated/op1410/banks/EN_c_decoder.bank",
+      "sha256": "b8b4cb751508773850e97909147cc4f59addce469b0387d0adead5c37c2975c6"
+    },
+    "domains": {
+      "bytes": 68440,
+      "path": "generated/op1410/outputs/EN_c_decoder_probe.json.domains",
+      "sha256": "5c2592135f18bfae049a9db40eb2515102761b9d1f88966c63587a53b27cfd39"
+    },
+    "receipt": {
+      "bytes": 216,
+      "path": "generated/op1410/outputs/EN_c_decoder_probe.json",
+      "sha256": "179a22364f529b20faf00f3f3fff99e04a254b2f08ef536ce73fce0b12af313c"
+    },
+    "seconds": 9.873789333971217,
+    "status": "ROUND_DONE"
+  },
+  "remaining_awake_seconds": 12167.259618583019,
+  "utc": "2026-11-18T09:19:58.751514+00:00"
+}
