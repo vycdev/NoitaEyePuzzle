@@ -1,0 +1,93 @@
+{
+  "event": "RUN_check_fi9_A",
+  "utc": "2026-11-18T08:06:07.353117+00:00",
+  "awake_seconds": 1351.3491856660112,
+  "status": "WATCHDOG_TIME",
+  "variant": "A",
+  "elapsed": 450.0186434999923,
+  "known": 1027,
+  "supplied_names": 83,
+  "supplied_moves": [
+    0,
+    4,
+    8,
+    10,
+    13,
+    18,
+    19,
+    20,
+    26
+  ],
+  "certificates": 0,
+  "distinct_texts": 0,
+  "texts": [],
+  "first_grade": null,
+  "cap_seconds": 450,
+  "root_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 3.4823694169754162,
+    "cpu_seconds": 3.041134,
+    "sampled_rss_bytes": 572915712,
+    "peak_rss_bytes": 642859008,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_fi9_A_root.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sat_timing": {
+    "watchdog": "time",
+    "returncode": -9,
+    "elapsed": 446.49646366602974,
+    "cpu_seconds": 373.367912,
+    "sampled_rss_bytes": 234766336,
+    "peak_rss_bytes": 234766336,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_fi9_A_sat.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sealed": {
+    "path": "generated/sm1408/runs/check_fi9_A.seal",
+    "bytes": 512,
+    "sha256": "caf0a2e38f414efe859c08e62555a81fa84889b1bd656cc0329051751e6153c4"
+  },
+  "fixed": {
+    "root": 20,
+    "final": 0
+  },
+  "metrics": {
+    "variant": "A",
+    "status": "CAPPED",
+    "input_cnf": {
+      "variables": 150746,
+      "clauses": 395613,
+      "literals": 1001694
+    },
+    "topology": {
+      "trie_states": 910,
+      "encoded_decks": 1,
+      "variable_move_edges": 0,
+      "sparse_implication_groups": 0,
+      "bit_implication_groups": 0
+    },
+    "build_seconds": 1.1691100829630159,
+    "elapsed": 441.6796361670131,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 2,
+      "decisions": 911808000,
+      "propagations": 2957761580
+    },
+    "models": 0,
+    "explicit_theory_clauses": 0,
+    "explicit_theory_literals": 0,
+    "explicit_theory_clause_sizes": {},
+    "first_model_seconds": null,
+    "peak_rss_bytes": 234766336
+  }
+}

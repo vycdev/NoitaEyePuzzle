@@ -1,0 +1,102 @@
+{
+  "event": "RUN_pilot_en9_B",
+  "utc": "2026-11-18T08:21:31.917539+00:00",
+  "awake_seconds": 2275.9087666249834,
+  "status": "WATCHDOG_TIME",
+  "variant": "B",
+  "elapsed": 600.046743999992,
+  "known": 1027,
+  "supplied_names": 83,
+  "supplied_moves": [
+    0,
+    4,
+    7,
+    13,
+    14,
+    17,
+    18,
+    19,
+    26
+  ],
+  "certificates": 0,
+  "distinct_texts": 0,
+  "texts": [],
+  "first_grade": null,
+  "cap_seconds": 600,
+  "root_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 1.0182209159829654,
+    "cpu_seconds": 0.772789,
+    "sampled_rss_bytes": 114688,
+    "peak_rss_bytes": 246726656,
+    "disk_free_bytes": 81510400000,
+    "log": {
+      "path": "generated/sm1408/runs/pilot_en9_B_root.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sat_timing": {
+    "watchdog": "time",
+    "returncode": -9,
+    "elapsed": 598.9747167089954,
+    "cpu_seconds": 531.874047,
+    "sampled_rss_bytes": 664125440,
+    "peak_rss_bytes": 664125440,
+    "disk_free_bytes": 81510400000,
+    "log": {
+      "path": "generated/sm1408/runs/pilot_en9_B_sat.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sealed": {
+    "path": "generated/sm1408/runs/pilot_en9_B.seal",
+    "bytes": 511,
+    "sha256": "e725c33086b7b29298c09bda580c4df92d06170f49856121e7d5c751bf806f82"
+  },
+  "fixed": {
+    "root": {
+      "open_fixed": [],
+      "open_fixed_matching_plant": []
+    },
+    "final": {
+      "open_fixed": [],
+      "open_fixed_matching_plant": []
+    }
+  },
+  "metrics": {
+    "variant": "B",
+    "status": "CAPPED",
+    "input_cnf": {
+      "variables": 354962,
+      "clauses": 931011,
+      "literals": 2351046
+    },
+    "topology": {},
+    "build_seconds": 2.9322141250013374,
+    "elapsed": 594.2523445420084,
+    "sat": {
+      "restarts": 9386,
+      "conflicts": 179792,
+      "decisions": 10528333,
+      "propagations": 1829046218
+    },
+    "models": 1337,
+    "explicit_theory_clauses": 16044,
+    "explicit_theory_literals": 56910,
+    "explicit_theory_clause_sizes": {
+      "2": 4295,
+      "3": 4939,
+      "5": 2808,
+      "4": 2445,
+      "6": 1325,
+      "7": 164,
+      "9": 41,
+      "8": 27
+    },
+    "first_model_seconds": null,
+    "peak_rss_bytes": 664125440
+  }
+}

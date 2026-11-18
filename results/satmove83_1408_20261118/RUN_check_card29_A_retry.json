@@ -1,0 +1,121 @@
+{
+  "event": "RUN_check_card29_A_retry",
+  "utc": "2026-11-18T08:09:34.016361+00:00",
+  "awake_seconds": 1558.0113527909853,
+  "status": "KEY_LIMIT",
+  "variant": "A",
+  "elapsed": 1.5965854169917293,
+  "known": 1027,
+  "supplied_names": 29,
+  "supplied_moves": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "certificates": 1,
+  "distinct_texts": 1,
+  "texts": [
+    "2ccfabd900279b4ce36d4246ee072a9bb6a6624f5525cf80d1851bf3b109eec5"
+  ],
+  "first_grade": {
+    "correct": 1027,
+    "total": 1027,
+    "reencrypted": 9,
+    "text_sha256": "2ccfabd900279b4ce36d4246ee072a9bb6a6624f5525cf80d1851bf3b109eec5"
+  },
+  "cap_seconds": 90,
+  "root_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 0.2537811250076629,
+    "cpu_seconds": 0.18396,
+    "sampled_rss_bytes": 180224,
+    "peak_rss_bytes": 141508608,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_card29_A_retry_root.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sat_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 1.3087508330354467,
+    "cpu_seconds": 0.990117,
+    "sampled_rss_bytes": 47955968,
+    "peak_rss_bytes": 50216960,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_card29_A_retry_sat.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sealed": {
+    "path": "generated/sm1408/runs/check_card29_A_retry.seal",
+    "bytes": 538,
+    "sha256": "c9157bb16e546ad7e4f220eddd4b8858f0828f3d0df58eeb10df14cc97575a87"
+  },
+  "fixed": {
+    "root": 27,
+    "final": 27
+  },
+  "metrics": {
+    "variant": "A",
+    "status": "KEY_LIMIT",
+    "input_cnf": {
+      "variables": 1,
+      "clauses": 1,
+      "literals": 1
+    },
+    "topology": {
+      "trie_states": 910,
+      "encoded_decks": 1,
+      "variable_move_edges": 0,
+      "sparse_implication_groups": 0,
+      "bit_implication_groups": 0
+    },
+    "build_seconds": 0.042416750045958906,
+    "elapsed": 0.05033479200210422,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 4
+    },
+    "models": 1,
+    "explicit_theory_clauses": 0,
+    "explicit_theory_literals": 0,
+    "explicit_theory_clause_sizes": {},
+    "first_model_seconds": 0.05033087503397837,
+    "peak_rss_bytes": 50135040,
+    "proof_additions": 0,
+    "proof_additions_during_build": 0,
+    "proof_bytes": 0,
+    "proof_units": 0
+  }
+}

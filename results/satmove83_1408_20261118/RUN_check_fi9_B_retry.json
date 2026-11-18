@@ -1,0 +1,98 @@
+{
+  "event": "RUN_check_fi9_B_retry",
+  "utc": "2026-11-18T08:09:59.443580+00:00",
+  "awake_seconds": 1583.438445458014,
+  "status": "KEY_LIMIT",
+  "variant": "B",
+  "elapsed": 9.689576958015095,
+  "known": 1027,
+  "supplied_names": 83,
+  "supplied_moves": [
+    0,
+    4,
+    8,
+    10,
+    13,
+    18,
+    19,
+    20,
+    26
+  ],
+  "certificates": 1,
+  "distinct_texts": 1,
+  "texts": [
+    "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+  ],
+  "first_grade": {
+    "correct": 1027,
+    "total": 1027,
+    "reencrypted": 9,
+    "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+  },
+  "cap_seconds": 450,
+  "root_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 3.8118062499561347,
+    "cpu_seconds": 3.0224070000000003,
+    "sampled_rss_bytes": 445595648,
+    "peak_rss_bytes": 642859008,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_fi9_B_retry_root.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sat_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 5.833217832958326,
+    "cpu_seconds": 4.627825,
+    "sampled_rss_bytes": 238239744,
+    "peak_rss_bytes": 250134528,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_fi9_B_retry_sat.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sealed": {
+    "path": "generated/sm1408/runs/check_fi9_B_retry.seal",
+    "bytes": 530,
+    "sha256": "112be0d606231edb51e25467038bf4b03e44e13e86ebdfd20d293baea952b057"
+  },
+  "fixed": {
+    "root": 20,
+    "final": 20
+  },
+  "metrics": {
+    "variant": "B",
+    "status": "KEY_LIMIT",
+    "input_cnf": {
+      "variables": 150746,
+      "clauses": 395613,
+      "literals": 1001694
+    },
+    "topology": {},
+    "build_seconds": 1.5226212499546818,
+    "elapsed": 3.946460457984358,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 7,
+      "decisions": 56511,
+      "propagations": 159148
+    },
+    "models": 1,
+    "explicit_theory_clauses": 0,
+    "explicit_theory_literals": 0,
+    "explicit_theory_clause_sizes": {},
+    "first_model_seconds": 3.9464531669509597,
+    "peak_rss_bytes": 238288896,
+    "proof_additions": 206542,
+    "proof_additions_during_build": 0,
+    "proof_bytes": 4348374,
+    "proof_units": 0
+  }
+}

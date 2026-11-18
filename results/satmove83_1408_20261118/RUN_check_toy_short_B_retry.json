@@ -1,0 +1,88 @@
+{
+  "event": "RUN_check_toy_short_B_retry",
+  "utc": "2026-11-18T08:09:48.129909+00:00",
+  "awake_seconds": 1572.124833916023,
+  "status": "EXHAUSTED",
+  "variant": "B",
+  "elapsed": 1.4043639579904266,
+  "known": 5,
+  "supplied_names": 7,
+  "supplied_moves": [],
+  "certificates": 76,
+  "distinct_texts": 1,
+  "texts": [
+    "060dc63e5595dffbd161c9ec98bc06fcf67cb22e2e75ecdf0003821388aeee4d"
+  ],
+  "first_grade": {
+    "correct": 5,
+    "total": 5,
+    "reencrypted": 1,
+    "text_sha256": "060dc63e5595dffbd161c9ec98bc06fcf67cb22e2e75ecdf0003821388aeee4d"
+  },
+  "cap_seconds": 55,
+  "root_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 0.1944519589887932,
+    "cpu_seconds": 0.141589,
+    "sampled_rss_bytes": 163840,
+    "peak_rss_bytes": 125534208,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_toy_short_B_retry_root.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sat_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 1.2062985829543322,
+    "cpu_seconds": 0.934377,
+    "sampled_rss_bytes": 48627712,
+    "peak_rss_bytes": 50216960,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_toy_short_B_retry_sat.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sealed": {
+    "path": "generated/sm1408/runs/check_toy_short_B_retry.seal",
+    "bytes": 542,
+    "sha256": "82f41b7b97292d5c839b0ae60aef6a8fbf3853115734b0e3f9ffbeee226adddc"
+  },
+  "fixed": {
+    "root": 1,
+    "final": 1
+  },
+  "metrics": {
+    "variant": "B",
+    "status": "EXHAUSTED",
+    "input_cnf": {
+      "variables": 123,
+      "clauses": 308,
+      "literals": 808
+    },
+    "topology": {},
+    "build_seconds": 0.003951625025365502,
+    "elapsed": 0.03582170803565532,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 97,
+      "decisions": 5894,
+      "propagations": 11544
+    },
+    "models": 76,
+    "explicit_theory_clauses": 0,
+    "explicit_theory_literals": 0,
+    "explicit_theory_clause_sizes": {},
+    "first_model_seconds": 0.019837958039715886,
+    "peak_rss_bytes": 50135040,
+    "proof_additions": 305,
+    "proof_additions_during_build": 0,
+    "proof_bytes": 3749,
+    "proof_units": 9
+  }
+}

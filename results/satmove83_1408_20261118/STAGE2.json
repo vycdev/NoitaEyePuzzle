@@ -1,0 +1,83 @@
+{
+  "event": "STAGE2",
+  "utc": "2026-11-18T08:10:01.262950+00:00",
+  "awake_seconds": 1585.2577947080135,
+  "status": "PASS",
+  "results": {
+    "A": {
+      "toy": {
+        "status": "EXHAUSTED",
+        "certificates": 1,
+        "receipt": "RUN_check_toy_A_retry.json"
+      },
+      "toy_short": {
+        "status": "EXHAUSTED",
+        "certificates": 76,
+        "receipt": "RUN_check_toy_short_A_retry.json"
+      },
+      "card29": {
+        "status": "KEY_LIMIT",
+        "certificates": 1,
+        "receipt": "RUN_check_card29_A_retry.json"
+      },
+      "fi9": {
+        "status": "KEY_LIMIT",
+        "certificates": 1,
+        "receipt": "RUN_check_fi9_A_retry.json"
+      },
+      "deranged": {
+        "status": "UNSAT",
+        "certificates": 0,
+        "receipt": "RUN_check_deranged_A_retry.json"
+      }
+    },
+    "B": {
+      "toy": {
+        "status": "EXHAUSTED",
+        "certificates": 1,
+        "receipt": "RUN_check_toy_B_retry.json"
+      },
+      "toy_short": {
+        "status": "EXHAUSTED",
+        "certificates": 76,
+        "receipt": "RUN_check_toy_short_B_retry.json"
+      },
+      "card29": {
+        "status": "KEY_LIMIT",
+        "certificates": 1,
+        "receipt": "RUN_check_card29_B_retry.json"
+      },
+      "fi9": {
+        "status": "KEY_LIMIT",
+        "certificates": 1,
+        "receipt": "RUN_check_fi9_B_retry.json"
+      },
+      "deranged": {
+        "status": "UNSAT",
+        "certificates": 0,
+        "receipt": "RUN_check_deranged_B_retry.json"
+      }
+    }
+  },
+  "toy_permutations": 5040,
+  "toy_legal_rows": 146,
+  "toy_exact_keys": {
+    "toy": 1,
+    "toy_short": 76
+  },
+  "card29": {
+    "hidden_move": 26,
+    "historical": {
+      "bytes": 5172,
+      "path": "generated/el1378/outputs/ROUND_en0.json.texts.jsonl",
+      "sha256": "bc946fcdc789ac6dfbc6a515e0121f6dbe1afeeec5ae915adbb6f94d358028df"
+    },
+    "historical_seal": {
+      "path": "results/engladder_1378_20261117/SEAL_ROUND_en0.json",
+      "bytes": 11028,
+      "sha256": "ec74b48b86f6155378165f81e06f271e7d76accdf1fecb1a099fc1d9a1f6785c"
+    },
+    "historical_text_sha256": "2ccfabd900279b4ce36d4246ee072a9bb6a6624f5525cf80d1851bf3b109eec5"
+  },
+  "fi83_text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+}

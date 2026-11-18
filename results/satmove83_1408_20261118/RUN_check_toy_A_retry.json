@@ -1,0 +1,94 @@
+{
+  "event": "RUN_check_toy_A_retry",
+  "utc": "2026-11-18T08:09:30.843827+00:00",
+  "awake_seconds": 1554.8388273750315,
+  "status": "EXHAUSTED",
+  "variant": "A",
+  "elapsed": 1.3760551249724813,
+  "known": 120,
+  "supplied_names": 7,
+  "supplied_moves": [],
+  "certificates": 1,
+  "distinct_texts": 1,
+  "texts": [
+    "a575eb9af013b41662d4a61c8e081f2c80479f2d2c8d1d71217a266d86a7ba39"
+  ],
+  "first_grade": {
+    "correct": 120,
+    "total": 120,
+    "reencrypted": 4,
+    "text_sha256": "a575eb9af013b41662d4a61c8e081f2c80479f2d2c8d1d71217a266d86a7ba39"
+  },
+  "cap_seconds": 55,
+  "root_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 0.17260262498166412,
+    "cpu_seconds": 0.13822299999999998,
+    "sampled_rss_bytes": 163840,
+    "peak_rss_bytes": 125747200,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_toy_A_retry_root.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sat_timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 1.1973197089973837,
+    "cpu_seconds": 0.928538,
+    "sampled_rss_bytes": 48709632,
+    "peak_rss_bytes": 49790976,
+    "disk_free_bytes": 81920000000,
+    "log": {
+      "path": "generated/sm1408/runs/check_toy_A_retry_sat.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sealed": {
+    "path": "generated/sm1408/runs/check_toy_A_retry.seal",
+    "bytes": 525,
+    "sha256": "17c2daf531beaf649bfb1fbd1cbc3d05c0bf0354b9978cb905fd2d02ce80a923"
+  },
+  "fixed": {
+    "root": 2,
+    "final": 2
+  },
+  "metrics": {
+    "variant": "A",
+    "status": "EXHAUSTED",
+    "input_cnf": {
+      "variables": 1,
+      "clauses": 1,
+      "literals": 1
+    },
+    "topology": {
+      "trie_states": 115,
+      "encoded_decks": 1,
+      "variable_move_edges": 0,
+      "sparse_implication_groups": 0,
+      "bit_implication_groups": 0
+    },
+    "build_seconds": 0.004241916991304606,
+    "elapsed": 0.005797958001494408,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 4
+    },
+    "models": 1,
+    "explicit_theory_clauses": 0,
+    "explicit_theory_literals": 0,
+    "explicit_theory_clause_sizes": {},
+    "first_model_seconds": 0.005748874973505735,
+    "peak_rss_bytes": 49709056,
+    "proof_additions": 0,
+    "proof_additions_during_build": 0,
+    "proof_bytes": 0,
+    "proof_units": 0
+  }
+}
