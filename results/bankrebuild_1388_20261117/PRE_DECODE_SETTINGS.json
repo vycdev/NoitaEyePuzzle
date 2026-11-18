@@ -1,0 +1,33 @@
+{
+  "awake_seconds": 3064.3759458750137,
+  "builder": "Frozen1358 six inclusive pool restarts and unmodified two-step degenerate expansion",
+  "current_source_pins": [
+    {
+      "bytes": 19284,
+      "path": "scripts/rb1388_run.py",
+      "sha256": "a80ebcfe91702ee0f1db98282bd04487d888d7667b6ffe7629dd12822de7fa98"
+    },
+    {
+      "bytes": 8535,
+      "path": "scripts/rb1388_pipeline.py",
+      "sha256": "7b0b41eba680deb52918c2be7527f64e389a357706932cc9f99776f13f0fff9f"
+    },
+    {
+      "bytes": 9117,
+      "path": "scripts/rb1388_grade.py",
+      "sha256": "5c48a67b6d51d6a117380764945b3860511117795f6bddde2e2b77a844cbdd3d"
+    },
+    {
+      "bytes": 600,
+      "path": "scripts/rb1388_repaircheck.py",
+      "sha256": "0dc0db4492faebfb1153f10cb6b6af7824fea33188c486b60b8ef0e099da58b0"
+    }
+  ],
+  "decoder": "Frozen1385 armA --freq-order; nogoods off;1200s",
+  "probing": "Frozen1381 synchronous parity snapshots, <=1200worker-seconds; parity calls may run sequentially when sharing slots with the next builder",
+  "repair": "Frozen1376 full legal row sets and single-letter sweep27x60s; choose up-to-three survivors by certificate first-time / frontier peak / letter; if no survivor, pairwise relaxation of up-to-three largest-search-node UNSAT letters, <=900s total, CAPPED",
+  "rule": "R2 top20 consensus medoid, <=2% maximum cluster distance and selected order4>=-2.46",
+  "truth": "No answer access until all Stage1 outputs sealed; all later coverage and accuracy are development only",
+  "utc": "2026-11-17T21:50:26.391247+00:00",
+  "worker_limit": "Two inherited file-lock slots across case controllers and pool workers; initialEN_b pool wave runs alone with its own two-worker ceiling"
+}

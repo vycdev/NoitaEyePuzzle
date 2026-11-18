@@ -1,0 +1,202 @@
+{
+  "awake_seconds": 11547.351642208,
+  "blocker": "Stage1 search reservation interrupted decoder before frozen1200s ceiling",
+  "final_bank": {
+    "bytes": 949839,
+    "path": "generated/rb1388/banks/gate_null_CONT_PROBE.bank",
+    "sha256": "0c50d18a50099527c4988a0e6d663e2fbcee67d78b4034c775b6c12b80865917"
+  },
+  "partial_decoder": {
+    "awake_seconds": 11547.349499166012,
+    "decoder_seconds": 539.917824,
+    "frozen_decoder_ceiling": 1200,
+    "full_null_verdict": "UNMEASURED",
+    "observed_certificates": 0,
+    "reason": "Controller five-minute grading reservation ended search at185minutes inside the190-minute stage; this is not a completed1200-second control.",
+    "recovered_complete_lines": {
+      "bytes": 59,
+      "path": "generated/rb1388/outputs/DECODE_gate_null_INTERRUPTED.witnesses.gz",
+      "sha256": "2d43fa2495553386afb26eca46f20a9e319e83e8ad2102a917342d79d3f71851"
+    },
+    "status": "INCOMPLETE_STAGE_SEARCH_RESERVE",
+    "unsealed_original": {
+      "bytes": 0,
+      "path": "generated/rb1388/outputs/DECODE_gate_null.json.witnesses.gz",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "utc": "2026-11-18T00:11:49.412829+00:00"
+  },
+  "probing": {
+    "awake_seconds": 10943.96688379097,
+    "bank": {
+      "bytes": 949839,
+      "path": "generated/rb1388/banks/gate_null_CONT_PROBE.bank",
+      "sha256": "0c50d18a50099527c4988a0e6d663e2fbcee67d78b4034c775b6c12b80865917"
+    },
+    "cells_after": {
+      "all_forward_values": 206215,
+      "key_cell_values": 18643,
+      "name_cell_values": 779,
+      "name_fixed": 1
+    },
+    "cells_before": {
+      "all_forward_values": 208512,
+      "key_cell_values": 19152,
+      "name_cell_values": 783,
+      "name_fixed": 1
+    },
+    "domains": {
+      "bytes": 68440,
+      "path": "generated/rb1388/outputs/gate_null_CONT_PROBE.domains",
+      "sha256": "3ce01f3348026ccc4d086fd995692a594cffa4136f4e1fe1b0af3d87619566fd"
+    },
+    "empty_letter": -1,
+    "root_fixed_after": 69,
+    "root_fixed_before": 66,
+    "round_count": 5,
+    "rounds": [
+      {
+        "domain_values_after": 413126,
+        "domain_values_before": 417024,
+        "merge_status": "ROUND_DONE",
+        "round": 1,
+        "rows_after": 12227,
+        "rows_before": 12510,
+        "worker_seconds": 178.36633612600002,
+        "worker_statuses": [
+          "ROUND_DONE",
+          "ROUND_DONE"
+        ]
+      },
+      {
+        "domain_values_after": 412496,
+        "domain_values_before": 413126,
+        "merge_status": "ROUND_DONE",
+        "round": 2,
+        "rows_after": 12183,
+        "rows_before": 12227,
+        "worker_seconds": 341.172355042,
+        "worker_statuses": [
+          "ROUND_DONE",
+          "ROUND_DONE"
+        ]
+      },
+      {
+        "domain_values_after": 412436,
+        "domain_values_before": 412496,
+        "merge_status": "ROUND_DONE",
+        "round": 3,
+        "rows_after": 12178,
+        "rows_before": 12183,
+        "worker_seconds": 498.152206083,
+        "worker_statuses": [
+          "ROUND_DONE",
+          "ROUND_DONE"
+        ]
+      },
+      {
+        "domain_values_after": 412430,
+        "domain_values_before": 412436,
+        "merge_status": "ROUND_DONE",
+        "round": 4,
+        "rows_after": 12176,
+        "rows_before": 12178,
+        "worker_seconds": 657.444538167,
+        "worker_statuses": [
+          "ROUND_DONE",
+          "ROUND_DONE"
+        ]
+      },
+      {
+        "domain_values_after": 412430,
+        "domain_values_before": 412430,
+        "merge_status": "ROUND_DONE",
+        "round": 5,
+        "rows_after": 12176,
+        "rows_before": 12176,
+        "worker_seconds": 949.136880583,
+        "worker_statuses": [
+          "ROUND_DONE",
+          "ROUND_DONE"
+        ]
+      }
+    ],
+    "row_counts_after": [
+      1,
+      544,
+      333,
+      323,
+      296,
+      509,
+      679,
+      357,
+      21,
+      756,
+      692,
+      346,
+      694,
+      304,
+      484,
+      463,
+      756,
+      274,
+      298,
+      435,
+      339,
+      752,
+      325,
+      702,
+      460,
+      756,
+      277
+    ],
+    "row_counts_before": [
+      1,
+      546,
+      512,
+      426,
+      402,
+      525,
+      756,
+      456,
+      402,
+      756,
+      702,
+      402,
+      702,
+      702,
+      2508,
+      512,
+      756,
+      426,
+      402,
+      566,
+      702,
+      756,
+      456,
+      702,
+      492,
+      756,
+      525
+    ],
+    "rows_after": 12176,
+    "rows_after_ordinary_root": 12510,
+    "rows_before": 16849,
+    "rows_deleted": 4673,
+    "rows_deleted_by_probing": 334,
+    "status": "FIXPOINT",
+    "tag": "gate_null_CONT_PROBE",
+    "utc": "2026-11-18T00:01:46.026663+00:00",
+    "wall_seconds": 525.7747753340518,
+    "worker_seconds": 949.136880583
+  },
+  "repair": {
+    "awake_seconds": 10418.178889249975,
+    "repair_set": [],
+    "root_status": "ROUND_DONE",
+    "status": "NOT_NEEDED",
+    "utc": "2026-11-17T23:53:00.233764+00:00"
+  },
+  "status": "INCOMPLETE_TIME_LIMIT",
+  "utc": "2026-11-18T00:11:49.414975+00:00"
+}

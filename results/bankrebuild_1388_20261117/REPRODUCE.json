@@ -1,0 +1,31 @@
+{
+  "actual_continuation": "Original controller exited after a deliberate pre-numerical restart75; see CONTROLLER_MIGRATION_* and CONTROLLER_CONTINUATION_FREEZE. Resume used scripts/rb1388_resume.py resume, retaining prior outputs and charging the interrupted probe. Do not rerun sealed restarts.",
+  "clean_task_paths_required": true,
+  "commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rb1388_run.py init",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rb1388_run.py stage0",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rb1388_run.py pools EN_b",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rb1388_pipeline.py stage1",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rb1388_grade.py all",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rb1388_close.py summarize"
+  ],
+  "existing_bulk": "Preserve this clone generated/rb1388. Existing timed outputs are not disposable and should not be rerun merely for byte equality.",
+  "existing_receipts": "Refuse overwrites; future authorized reproduction needs new task-owned paths and a new authorized clock. Frozen builder commands/seeds and every actual native argv are in FRESH_HANDOFF and CHILDREN.jsonl.",
+  "frozen_builder": {
+    "bytes": 11926,
+    "path": "results/bank2_1358_20261117/FRESH_HANDOFF.json",
+    "sha256": "ddae6c42574726b9e3fc3fb8b546e72674b06af8779bb7614e32f19864e8ea81"
+  },
+  "input_only_replay": "scripts/rb1388_grade.py preverify EN_b / FI_c; hashes prevent repeated replay after verification. New-case answers are opened only after STAGE1_ALL_OUTPUTS_SEALED.",
+  "interpreter": "/Users/vycdev/eyeloop/venv/bin/python",
+  "pins": {
+    "bytes": 2091,
+    "path": "results/bankrebuild_1388_20261117/DEPENDENCIES.json",
+    "sha256": "966554265430d87f9273ffd617daabe9c722d9ca2fe1346804e9b5bbeb5ba45d"
+  },
+  "stage1_completion": {
+    "bytes": 569,
+    "path": "results/bankrebuild_1388_20261117/STAGE1_COMPLETED.json",
+    "sha256": "bc32a1dd5917268b716ff45c40505894aed31ebeeeb1fbef60c299c9e169a1f1"
+  }
+}

@@ -67,6 +67,8 @@ def limit():pass # macOS sandbox rejects setrlimit; parent samples own-child RSS
 def tokenpopen(args,**kw):
  if os.environ.get('RB1388_TOKEN_HELD')=='1':return subprocess.Popen(args,**kw)
  while True:
+  deadline=R/'STAGE1_BEGIN.json'
+  if deadline.exists() and not (R/'STAGE1.json').exists() and awake()>=read(deadline)['deadline_awake']-2:raise TimeoutError('STAGE1_190_MINUTE_CAP')
   for slot in range(2):
    fd=os.open(G/'tmp'/f'worker{slot}.lock',os.O_CREAT|os.O_RDWR,0o600)
    try:fcntl.flock(fd,fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -76,9 +78,9 @@ def tokenpopen(args,**kw):
    finally:os.close(fd)
   monitor();time.sleep(.25)
 def timed(args,tag,cap=120):
- clock('launch_'+tag,True);beg=awake();log=G/'tmp'/(tag+'.log');peak=0
+ clock('launch_'+tag,True);queued=awake();log=G/'tmp'/(tag+'.log');peak=0
  with log.open('w') as f:
-  p=tokenpopen(list(map(str,args)),cwd=ROOT,stdout=f,stderr=subprocess.STDOUT)
+  p=tokenpopen(list(map(str,args)),cwd=ROOT,stdout=f,stderr=subprocess.STDOUT);beg=awake()
   event('CHILDREN',event='launch',tag=tag,pid=p.pid,cap=cap,args=list(map(str,args)))
   try:
    while p.poll() is None:
@@ -92,7 +94,7 @@ def timed(args,tag,cap=120):
  assert p.returncode==0,(tag,log.read_text()[-2500:]);return awake()-beg
 # Original FIFO collection, with only task paths, reserve and own-child RSS checks changed.
 s=ast.parse((ROOT/'scripts/fb1385_run.py').read_text());f=next(n for n in s.body if isinstance(n,ast.FunctionDef) and n.name=='calls')
-src=ast.unparse(f).replace('subprocess.Popen','tokenpopen').replace('12600','14400').replace('for x in active[:]:','monitor()\n            for x in active[:]:')
+src=ast.unparse(f).replace('subprocess.Popen','tokenpopen').replace('12600','14400').replace("if child.poll() is None and elapsed > x['c']['cap'] + 15:","if child.poll() is None and (elapsed > x['c']['cap'] + 15 or ((R/'STAGE1_BEGIN.json').exists() and not (R/'STAGE1.json').exists() and awake() >= read(R/'STAGE1_BEGIN.json')['deadline_awake']-2)):").replace('for x in active[:]:','monitor()\n            for x in active[:]:')
 exec(compile(src,'rb1388_fifo_adapter','exec'))
 _rawcalls=calls
 def calls(configs):
@@ -188,6 +190,13 @@ def stage0():
 def brute(spec,out):
  s=read(spec);texts,keys,total=brute_toy(s['source']);assert texts=={bytes.fromhex(v) for v in s['expected']};write(out,dict(status='PASS',brute_texts=len(texts),brute_keys=keys,total_keys=total))
 def poolworker(tag,j):
+ request=G/'tmp/CONTROLLER_MIGRATION.request'
+ if tag=='gate_null' and j>=2 and request.exists():
+  # Do not start another numerical restart while the scheduler is migrated.
+  # The two active frozen restarts finish and seal naturally first.
+  while not all((R/f'POOL_gate_null_{k}.json').exists() for k in (0,1)):time.sleep(.25)
+  checkpoint('CONTROLLER_MIGRATION_READY',status='RESTART_NEEDED',pid=os.getpid(),parent_pid=os.getppid(),tag=tag,restart=j,numerical_restart_started=False,reason='Replace starvation-prone controller, preserve every sealed pool and native output')
+  raise SystemExit(75)
  from scipy.optimize import linear_sum_assignment
  ns=dict(globals());ns.update(linear_sum_assignment=linear_sum_assignment,ABC='abcdefghijklmnopqrstuvwxyz ')
  class Managed:
@@ -214,12 +223,17 @@ def poolworker(tag,j):
  ns['subprocess']=types.SimpleNamespace(Popen=Managed,run=observed_run)
  for file,names in [('rx1254_soft.py',{'sinkhorn','evidence','initialise'}),('nh1266_soft.py',{'hard','anchors','model_banks','bootstrap','joint_step','joint_relax'}),('tt1298_child.py',{'prepare','solve'})]:defs(ROOT/'scripts'/file,names,ns)
  hand=read(ROOT/'results/bank2_1358_20261117/FRESH_HANDOFF.json');entry=next(x for x in hand['cases'] if x['tag']==tag);cap=hand['per_case_budget']['pool'][j];op=G/'outputs'/f'fresh_{tag}_pool{j}.json';assert not op.exists()
+ deadline=R/'STAGE1_BEGIN.json'
+ if deadline.exists() and awake()+cap+10>read(deadline)['deadline_awake']:
+  checkpoint(f'POOL_CAPPED_{tag}_{j}',status='NOT_LAUNCHED_STAGE1_TIME_LIMIT',requested_cap=cap,remaining_seconds=read(deadline)['deadline_awake']-awake());raise TimeoutError('FROZEN_POOL_CAP_DOES_NOT_FIT_STAGE1')
  os.environ['TT1298_STARTED_MONO']=str(time.monotonic());ns['solve'](G/'inputs'/(tag+'.json'),op,cap,entry['pool_seeds'][j])
  checkpoint(f'POOL_{tag}_{j}',status='SEALED',output=pin(op),seed=entry['pool_seeds'][j],cap=cap,seconds=read(op)['seconds'],peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 def pools(tag):
  assert read(R/'STAGE0.json')['status']=='PASS';beg=clock('POOL_BEGIN_'+tag,True);queue=list(range(6));live=[];elapsed=[]
  try:
   while queue or live:
+   deadline=R/'STAGE1_BEGIN.json'
+   if deadline.exists() and awake()>=read(deadline)['deadline_awake']-2:raise TimeoutError('STAGE1_190_MINUTE_CAP')
    while queue and len(live)<2:
     j=queue.pop(0);cap=[1200,1200,1200,600,600,600][j];label=f'POOL_{tag}_{j}';clock('launch_'+label,True);fd=(G/'tmp'/(label+'.log')).open('w');args=[PY,'-B',__file__,'pool',tag,str(j)];p=tokenpopen(args,stdout=fd,stderr=subprocess.STDOUT,cwd=ROOT,start_new_session=True);event('CHILDREN',event='launch',tag=label,pid=p.pid,cap=cap,args=args);live.append(dict(p=p,fd=fd,j=j,start=awake(),cap=cap,label=label))
    for z in live[:]:
