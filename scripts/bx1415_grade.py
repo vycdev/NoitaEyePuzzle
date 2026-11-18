@@ -2,6 +2,7 @@
 
 from functools import lru_cache
 import hashlib
+import itertools
 from itertools import islice, zip_longest
 import json
 

@@ -18,10 +18,7 @@ STATS = ("status", "elapsed_seconds", "nodes", "expanded", "frontier_cap", "fron
          "root_consistent", "distinct_texts", "certified_completions", "maximum_depth")
 
 
-def confirm_freeze():
-    path = RESULTS / "FREEZE.json"
-    freeze = load(path)
-    require(freeze["status"] == "FROZEN_BEFORE_FULL_SIZE_DECODING", "freeze is incomplete")
+def pushed_receipt(path):
     rel = path.relative_to(ROOT).as_posix()
     command = lambda *args: subprocess.check_output(["git", *args], cwd=ROOT, timeout=15)
     commit = command("log", "-1", "--format=%H", "--", rel).decode().strip()
@@ -29,7 +26,28 @@ def confirm_freeze():
             "freeze is not committed")
     subprocess.run(["git", "merge-base", "--is-ancestor", commit, "origin/main"],
                    cwd=ROOT, check=True, timeout=15)
-    for spec in [*freeze["sources"], freeze["stage0"], freeze["stage1"], freeze["flags"],
+    return commit
+
+
+def confirm_freeze():
+    path = RESULTS / "FREEZE.json"
+    freeze = load(path)
+    require(freeze["status"] == "FROZEN_BEFORE_FULL_SIZE_DECODING", "freeze is incomplete")
+    commit = pushed_receipt(path)
+    correction_path = RESULTS / "GRADING_RUNTIME_FIX.json"
+    sources = {row["path"]: row for row in freeze["sources"]}
+    if correction_path.exists():
+        pushed_receipt(correction_path)
+        correction = load(correction_path)
+        for change in correction["source_changes"]:
+            original, replacement = change["before"], change["after"]
+            require(sources[original["path"]] == original and
+                    replacement["path"] == original["path"], "invalid runtime source lineage")
+            sources[original["path"]] = replacement
+        saved = load(verified(correction["native_seal"]))
+        for spec in [saved["reaped"], saved["original_failure"], *saved["files"]]:
+            verified(spec)
+    for spec in [*sources.values(), freeze["stage0"], freeze["stage1"], freeze["flags"],
                  freeze["decoder"]["binary"], freeze["decoder"]["generated_source"],
                  freeze["grading"]["r2"], freeze["grading"]["guard"]]:
         verified(spec)
@@ -41,7 +59,7 @@ def confirm_freeze():
     return commit
 
 
-def setup(tag, arm, cap, tracked):
+def setup(tag, arm, cap, tracked, *, reuse=False):
     label = f"{tag}_{arm}"
     item = inputs()[tag]
     packet = load(verified(item["packet"]))
@@ -50,14 +68,19 @@ def setup(tag, arm, cap, tracked):
     if arm == "banked":
         rows = bankread(verified(item["bank"]))
         domains = [None if j in item["flags"] else row for j, row in enumerate(rows)]
-        bank = bank_file(label, domains, packet["n"])
+        bank = (WORK / f"inputs/{label}.domains" if reuse
+                else bank_file(label, domains, packet["n"]))
     truth = None
     if tracked:
-        key = answer_for(tag, packet)["key"]
         truth = WORK / f"inputs/{tag}_observational.txt"
-        truth.write_text("\n".join(map(line, [key["q"], *key["T"]])) + "\n")
-    path = packet_file(label, packet, cap, bank, track=truth)
-    require(not out(label).exists(), f"{label}: output already exists")
+        if not reuse:
+            key = answer_for(tag, packet)["key"]
+            truth.write_text("\n".join(map(line, [key["q"], *key["T"]])) + "\n")
+    if reuse:
+        path = WORK / f"inputs/{label}.txt"
+    else:
+        require(not out(label).exists(), f"{label}: output already exists")
+        path = packet_file(label, packet, cap, bank, track=truth)
     return dict(label=label, tag=tag, arm=arm, cap=cap, packet=packet, domains=domains,
                 input=path, bank=bank, truth=truth)
 
@@ -115,7 +138,16 @@ def do_wave(stage, jobs, *, tracked=False):
 
 
 def pilot(commit):
-    cases, power = do_wave("PILOT", RUNS["PILOT"], tracked=True)
+    reaped_path = RESULTS / "PILOT_REAPED.json"
+    if reaped_path.exists():
+        require((RESULTS / "GRADING_RUNTIME_FIX.json").exists(), "pilot replay needs the runtime receipt")
+        reaped = load(reaped_path)
+        cases = [arm_receipt(setup(*job, True, reuse=True), timing)
+                 for job, timing in zip(RUNS["PILOT"], reaped["child_timings"], strict=True)]
+        power = {name: reaped[name] for name in (
+            "wall_awake_seconds", "own_children_cpu_seconds", "mean_active_cpu_cores")}
+    else:
+        cases, power = do_wave("PILOT", RUNS["PILOT"], tracked=True)
     banked, control = cases
     gain = banked["planted_branch"]["max_depth"] - control["planted_branch"]["max_depth"]
     go = banked["certificates"] > 0 or gain >= MIN_DEPTH_GAIN

@@ -1,0 +1,43 @@
+{
+  "awake_seconds": 1361.1876205418957,
+  "change": "Bind itertools in the grader and replay pinned, already reaped pilot outputs.",
+  "free_bytes": 79462400000,
+  "invocation_changed": false,
+  "native_seal": {
+    "bytes": 3578,
+    "path": "results/bankexact_1415_20261118/PILOT_NATIVE_SEAL.json",
+    "sha256": "5e1dd20ce5bb7318ae341d39c604d466526a7be5bb567226f28ee89611c168a9"
+  },
+  "new_native_calls": 0,
+  "reason": "The copied flat helper referenced itertools before that module was imported.",
+  "rules_changed": false,
+  "solver_changed": false,
+  "source_changes": [
+    {
+      "after": {
+        "bytes": 6370,
+        "path": "scripts/bx1415_grade.py",
+        "sha256": "6bacffb8f9b863f2cc816991252b8364191ffd3fd73de2f5a803a92e920a2044"
+      },
+      "before": {
+        "bytes": 6353,
+        "path": "scripts/bx1415_grade.py",
+        "sha256": "97f453762f2ad500b42ae30cebc792bd068a3a1766736f5664bdf173c4c2a2ca"
+      }
+    },
+    {
+      "after": {
+        "bytes": 11008,
+        "path": "scripts/bx1415_experiment.py",
+        "sha256": "64a60eec3bfbb3dc122e30f0c5cf1053dd65d40d44563dcef36aaab123e3246b"
+      },
+      "before": {
+        "bytes": 9473,
+        "path": "scripts/bx1415_experiment.py",
+        "sha256": "e29087a753d328f7ce89eb7e543ef9f77fda4352fdf27405d2e9f859cfeb30ed"
+      }
+    }
+  ],
+  "status": "FROZEN_BEFORE_PILOT_GRADING_REPLAY",
+  "utc": "2026-11-18T12:23:06.192773+00:00"
+}
