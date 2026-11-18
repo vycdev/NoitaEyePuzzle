@@ -1,0 +1,91 @@
+{
+  "event": "COUNT_en1",
+  "utc": "2026-11-18T08:44:45.944920+00:00",
+  "awake_seconds": 740.9418524580542,
+  "status": "COUNTED",
+  "root_binary": {
+    "path": "generated/sm1408/root_export",
+    "bytes": 411608,
+    "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+  },
+  "input": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/fg1398/inputs/en1.txt",
+    "bytes": 15422,
+    "sha256": "5779d111af818e032b70ac2bda06dec712bbdce67289b0c83547fed855fc8f0d"
+  },
+  "prep": {
+    "input": {
+      "path": "generated/sc1409/runs/practice_en1.root-input",
+      "bytes": 12146,
+      "sha256": "2f25be96b4a2fd9a559b6d1b7533d9a4022cf88ab488376081eb4c29a494c330"
+    },
+    "masks": {
+      "path": "generated/sc1409/runs/practice_en1.root",
+      "bytes": 99428,
+      "sha256": "bb4c0e8b37394c2c7b5926c887f1930a19266bb6700106b65478549061869c17"
+    },
+    "timing": {
+      "watchdog": null,
+      "returncode": 0,
+      "elapsed": 0.17732099996646866,
+      "cpu_seconds": 0.159364,
+      "sampled_rss_bytes": 114688,
+      "peak_rss_bytes": 127827968,
+      "disk_free_bytes": 81510400000,
+      "log": {
+        "path": "generated/sc1409/runs/practice_en1_root.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "status": "ROOT_COMPLETE",
+    "prefix_lengths": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ]
+  },
+  "timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 32.8328365420457,
+    "cpu_seconds": 30.49595,
+    "sampled_rss_bytes": 97157120,
+    "peak_rss_bytes": 97386496,
+    "disk_free_bytes": 81510400000,
+    "log": {
+      "path": "generated/sc1409/runs/en1_count.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "cnf": {
+    "variables": 2233048,
+    "clauses": 20302448,
+    "literals": 53231755
+  },
+  "topology": {
+    "prefix_decks": 267,
+    "prefix_states": 332,
+    "prefix_links": 266,
+    "emissions": 918,
+    "suffix_links": 576,
+    "mux_routes": 569,
+    "collapsed_suffix_links": 2
+  },
+  "estimated_storage_bytes": 2160312408,
+  "price": {
+    "clause": 48,
+    "literal": 8,
+    "variable": 160,
+    "reserve": 402653184
+  },
+  "peak_rss_bytes": 97370112,
+  "passes": true
+}
