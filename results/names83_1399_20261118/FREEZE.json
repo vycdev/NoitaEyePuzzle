@@ -1,0 +1,168 @@
+{
+  "awake_seconds": 315.7381434169947,
+  "budgets": {
+    "full": [
+      600,
+      1800
+    ],
+    "moves": 600,
+    "partial_text": 1200,
+    "regression": 300,
+    "roots": 180,
+    "rounds": 300,
+    "subsets": 600,
+    "toy": 60,
+    "wrong": 600
+  },
+  "exposed_synthetic_practice": true,
+  "frontier_bytes": 268435456,
+  "frontier_width": 20000,
+  "historical_receipts": {
+    "en100_600": {
+      "bytes": 6904,
+      "path": "results/sparse83_1397_20261118/SEAL_en100_600.json",
+      "sha256": "5228c5850fcad9818260ec0d9297e93079a181e04858dceb35aeb6c2cafefbeb"
+    },
+    "en_round": {
+      "bytes": 3951,
+      "path": "results/sparse83_1397_20261118/SEAL_en_round.json",
+      "sha256": "a3aa0dda550a1b1d53fd3ee4c277413f27bd300609b92028c6a369e1de3d02a1"
+    },
+    "fi100_600": {
+      "bytes": 11835,
+      "path": "results/sparse83_1397_20261118/SEAL_fi100_600.json",
+      "sha256": "be69de6b44422d9b6cb4cbecbaa9e26791a07b9b3e27939532cb3acafb6f1806"
+    },
+    "fi_round": {
+      "bytes": 3951,
+      "path": "results/sparse83_1397_20261118/SEAL_fi_round.json",
+      "sha256": "58a85d8fe7a4f50e457fc1b3bb76dc1cca07b17067fc54fb92e7efc8b53bdbe0"
+    }
+  },
+  "inputs": {
+    "en100_600": {
+      "bytes": 32235,
+      "path": "generated/sf1397/inputs/en100_600.txt",
+      "sha256": "6adcf18d73167a4e6b8803ec1bcebc1a3cd70d04e78e08d69e5a5a6565cd1909"
+    },
+    "en_round": {
+      "bytes": 12983,
+      "path": "generated/sf1397/inputs/en_round_300.txt",
+      "sha256": "537aa5a175ea00a837e4c2ac9f496767d56f3672de1c221ca82c3f3d9bbb83c4"
+    },
+    "fi100_600": {
+      "bytes": 32119,
+      "path": "generated/sf1397/inputs/fi100_600.txt",
+      "sha256": "3354b87793d9972b2d4d6bd518b8c194254d5faf2316232c510908c94dc7e0c5"
+    },
+    "fi_round": {
+      "bytes": 12963,
+      "path": "generated/sf1397/inputs/fi_round_300.txt",
+      "sha256": "f979059e055c82fb477c05998487c47792e29480b6a8898fad4fcb94be2cb1ae"
+    }
+  },
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "memory_cap_bytes": 4294967296,
+  "mode": "frequent",
+  "model": "L1249",
+  "plants": {
+    "en75": {
+      "bytes": 21216,
+      "path": "generated/fq1395/inputs/en75.json",
+      "sha256": "56f074d943399dc4ad943241f326ecac2f97f0ae12bce938b96ea155ed05f237"
+    },
+    "en_answer": {
+      "bytes": 38373,
+      "path": "generated/fq1395/inputs/en_answer.json",
+      "sha256": "2dc78cf759ca7aa56b793e707b799bba4f659be0e5ef5d58757acd887e50d143"
+    },
+    "fi75": {
+      "bytes": 21207,
+      "path": "generated/fq1395/inputs/fi75.json",
+      "sha256": "ab518b978fd02da533e97460da8f0b99c7eeffa9d56c072a5cb69f14318a07a8"
+    },
+    "fi_answer": {
+      "bytes": 38375,
+      "path": "generated/fq1395/inputs/fi_answer.json",
+      "sha256": "68ef214e53217edb42cc89c877c2e3254a441e6154bddfde58278c2ba81e62c4"
+    }
+  },
+  "readers": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78
+  ],
+  "regression_prefix_records": 64,
+  "status": "PASS",
+  "subset_counts": [
+    42,
+    21
+  ],
+  "subset_seeds": {
+    "en": 139908351,
+    "fi": 139908352
+  },
+  "success": "legal key, supplied information obeyed, exact all-message re-encryption; grade against plant",
+  "tables": {
+    "S_en.bin": {
+      "bytes": 119206296,
+      "path": "generated/sf1397/tables/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    "S_fi.bin": {
+      "bytes": 119206296,
+      "path": "generated/sf1397/tables/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    "lm_en.bin": {
+      "bytes": 4415040,
+      "path": "generated/sf1397/tables/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    "lm_fi.bin": {
+      "bytes": 4415040,
+      "path": "generated/sf1397/tables/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  },
+  "toy_seed": 1397007,
+  "utc": "2026-11-18T02:36:00.740176+00:00",
+  "wrong_seeds": {
+    "en": 139908301,
+    "fi": 139908302
+  }
+}

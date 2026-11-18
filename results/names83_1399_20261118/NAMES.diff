@@ -1,0 +1,35 @@
+--- scripts/sf1397_decode.cpp
++++ scripts/nm1399_decode.cpp
+@@ -561,6 +561,24 @@
+    trail.clear();best_first();
+   }catch(Stop&){status="CAPPED";if(!rootdone){record_pass(false);save_root();rootfixed=fixed();}}output();
+  }
++ bool supply_names(istream& in){
++  string option;
++  if(!(in>>option))return true;
++  int count=0;
++  if(option!="names"||!(in>>count)||count<0||count>n)
++   throw runtime_error("expected names followed by a count and card/glyph pairs");
++  vector<bool> named(n,false);
++  bool ok=true;
++  for(int i=0;i<count;++i){
++   int card,glyph;
++   if(!(in>>card>>glyph)||card<0||card>=n||glyph<0||glyph>=n||named[card])
++    throw runtime_error("invalid supplied card name");
++   named[card]=true;
++   ok=assign(a,card,glyph)&&ok;
++  }
++  if(in>>option)throw runtime_error("trailing supplied name data");
++  return ok;
++ }
+  void read(string path){
+   ifstream in(path);in>>n>>a>>support>>cap>>enumlim>>seed>>restarts;
+   if(!in||n<1||n>83||n>=int(sizeof(Mask)*8))throw runtime_error("unsupported card count");
+@@ -588,6 +606,7 @@
+   size_t sz=0,power=1;for(int k=1;k<=5;++k){power*=27;sz+=power;}slp.resize(sz);
+   ifstream sf(spath,ios::binary);sf.read((char*)slp.data(),slp.size()*sizeof(double));if(!sf)throw runtime_error("bad S model");
+   string trackpath;in>>trackpath>>expansion_limit>>experiment;if(!in)throw runtime_error("missing1378 options");loadtracker(trackpath);
++  ok=supply_names(in)&&ok;
+   if(!ok){status="UNSAT";rootdone=true;rootok=false;rootfixed=fixed();rootseconds=elapsed();save_root();output();return;}
+   row_index.check=[&]{check_clock();};
+   row_index.build(n,a);
