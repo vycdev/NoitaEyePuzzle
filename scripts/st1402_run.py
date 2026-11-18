@@ -1,6 +1,7 @@
 """Timed synthetic Noita puzzle search-order comparisons for step 1402."""
 import hashlib
 from itertools import islice
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -15,6 +16,9 @@ HIST = ROOT / "results/nodecost2_1393_20261117"
 BUILD = HIST / "BUILD_fast.json"
 PREFIX = 8192
 read, write, pin = puzzle.read, puzzle.write, puzzle.pin
+os.environ.update(TMPDIR=str(WORK / "tmp"), TMP=str(WORK / "tmp"),
+                  TEMP=str(WORK / "tmp"), XDG_CACHE_HOME=str(WORK / "cache"),
+                  CLANG_MODULE_CACHE_PATH=str(WORK / "cache/clang"))
 
 
 def checkpoint(name, **data):

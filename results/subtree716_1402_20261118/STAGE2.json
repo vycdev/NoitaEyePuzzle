@@ -1,0 +1,154 @@
+{
+  "archived_baselines": [
+    {
+      "bytes": 1276,
+      "path": "results/subtree716_1402_20261118/BASELINE_1393_fi1.json",
+      "sha256": "7c78aa5d2148e81d72453f8c9502d6eb3614522ab1f658e624086f7b34bf8731"
+    },
+    {
+      "bytes": 1261,
+      "path": "results/subtree716_1402_20261118/BASELINE_1398_en1.json",
+      "sha256": "c1471cbd131aafffefe98311b6561eade20a9ce74e7c58874daeb7cddea47827"
+    },
+    {
+      "bytes": 1215,
+      "path": "results/subtree716_1402_20261118/TRACE_1393_en0.json",
+      "sha256": "41122e7e73c33ace68989fb188dd8bb14a92ac90e6d95360727b29687e749277"
+    }
+  ],
+  "awake_seconds": 2165.5635305420146,
+  "build": [
+    {
+      "bytes": 157832,
+      "path": "generated/st1402/sweep",
+      "sha256": "45d87e20f0dd82f5dd923c9f251e425c0ff46a9f3c769606368d412b77ffc2f5"
+    },
+    {
+      "bytes": 33969,
+      "path": "generated/st1402/sweep.cpp",
+      "sha256": "56fc933f37c26244964f34a7af40e397083a4447907d6dc33abd3ddd338b4762"
+    },
+    {
+      "bytes": 4454,
+      "path": "scripts/st1402_order.h",
+      "sha256": "d5002c4cf1d9fa1bd95db0e174924aa9885db2e1a3d26e9f5f6ef4f782ea78e3"
+    },
+    {
+      "bytes": 12797,
+      "path": "scripts/st1402_sweep.patch",
+      "sha256": "57f4a9c34870e2a21b21eaa4603d94eae8b78daaabba12ae5149820e06114aa2"
+    },
+    {
+      "bytes": 10157,
+      "path": "scripts/st1402_check.py",
+      "sha256": "63f551729c5825ead02753b11aaa58258db55048fd1d8da7795f8a6d81fe74a4"
+    }
+  ],
+  "build_flags": [
+    "-O3",
+    "-std=c++17",
+    "-Wno-deprecated-declarations",
+    "-I",
+    "scripts"
+  ],
+  "controls": {
+    "check_1393_fi1": {
+      "beam_pruned": 377200,
+      "best_correct": 1027,
+      "best_old4": -2.168387272494244,
+      "certificates": 1,
+      "elapsed_seconds": 1000.003231584,
+      "first_certificate_seconds": 433.475273209,
+      "first_correct": 1027,
+      "frontier_cap": 3215,
+      "has_exact_text": true,
+      "maximum_depth": 231,
+      "nodes": 485938,
+      "nodes_per_second": 485.9364296556089,
+      "packet": {
+        "bytes": 15616,
+        "path": "generated/st1402/inputs/check_1393_fi1.txt",
+        "sha256": "ad695096bf021e20438e3489116099f51ea0179f0d668200fc5751191f6eb530"
+      },
+      "peak_rss_bytes": 462848000,
+      "status": "CAPPED",
+      "sweep": {
+        "active": true,
+        "deepest_planted": 67,
+        "deepest_planted_seconds": 433.471014917,
+        "global_pops": 460982,
+        "interrupted_planted": false,
+        "nested_pulses": 0,
+        "planted_pruned": -1,
+        "queued_planted": -1,
+        "recruited": 22,
+        "side_pops": 380
+      },
+      "tag": "check_1393_fi1"
+    },
+    "check_1398_en1": {
+      "beam_pruned": 238269,
+      "best_correct": 1027,
+      "best_old4": -2.212408916429519,
+      "certificates": 11934,
+      "elapsed_seconds": 760.293273375,
+      "first_certificate_seconds": 145.083738875,
+      "first_correct": 1027,
+      "frontier_cap": 3215,
+      "has_exact_text": true,
+      "maximum_depth": 139,
+      "nodes": 413303,
+      "nodes_per_second": 543.6099653562846,
+      "packet": {
+        "bytes": 15497,
+        "path": "generated/st1402/inputs/check_1398_en1.txt",
+        "sha256": "8c0cb2229616d41ae170e705da3d49ebacf62099e824657cfcd29ed568293c3c"
+      },
+      "peak_rss_bytes": 490471424,
+      "status": "BEAM_EXHAUSTED",
+      "sweep": {
+        "active": true,
+        "deepest_planted": 48,
+        "deepest_planted_seconds": 145.081020333,
+        "global_pops": 388727,
+        "interrupted_planted": false,
+        "nested_pulses": 0,
+        "planted_pruned": -1,
+        "queued_planted": -1,
+        "recruited": 0,
+        "side_pops": 0
+      },
+      "tag": "check_1398_en1"
+    }
+  },
+  "flags": [
+    "--subtree-sweep",
+    "--audit-witnesses"
+  ],
+  "frozen_controller": {
+    "bytes": 7256,
+    "path": "scripts/st1402_decode.py",
+    "sha256": "51938443d9ca6dcf65811faafd399669227bc6b62831de25a42a7f8c568514f9"
+  },
+  "parameters": {
+    "depth": 25,
+    "global_quantum": 256,
+    "initial_side_quantum": 256,
+    "largest_traced_shallow_rank": 13,
+    "max_side_quantum": 2048,
+    "mode": "--subtree-sweep",
+    "nested_shallow_pulse_every": 2,
+    "rationale": "The actual cap ranks inside depth 25 were 9, 13 and 8. Round up to sixteen parked slots. The fixed warmup covers the two archived first-certificate node counts (7932 and 22608). Alternate a finite frozen-priority slice with round-robin side slices. After the warmup, use the oldest early node within a slot as a temporary priority root on every other visit.",
+    "side_quantum_doubles_every": 2,
+    "slots": 16,
+    "warmup_nodes": 24576
+  },
+  "required_checks_finished_awake_seconds": 2046.9263761670445,
+  "status": "PASS",
+  "toy": {
+    "bytes": 1675,
+    "path": "results/subtree716_1402_20261118/TOY.json",
+    "sha256": "573c00a0c2f14ae1a3f55a7a2d48fb878f02067d0a47b8706dcb7f8e3f592e17"
+  },
+  "utc": "2026-11-18T05:20:29.575712+00:00"
+}

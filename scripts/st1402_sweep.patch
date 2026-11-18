@@ -1,0 +1,179 @@
+--- fast.cpp
++++ sweep.cpp
+@@ -14,6 +14,7 @@
+ #include <string>
+ #include <vector>
+ #include "nc1393_fast.h"
++#include "st1402_order.h"
+ #include <set>
+ #include <memory>
+ #include <tuple>
+@@ -30,6 +31,25 @@
+ struct Stop{};
+ struct Solver{
+  bool rowcomplete=false, use_dfs=false, retainall=false;
++ bool use_sweep=false, audit_witnesses=false;
++ int deepest_planted=-1, queued_planted=-1;
++ bool active_planted=false;
++ double deepest_planted_seconds=-1;
++ void sweep_observation(){
++  if(!use_sweep)return;
++  ofstream f(out+".sweep.json.tmp");
++  f.precision(17);
++  f<<"{\"active\":"<<(sweep.active?"true":"false")
++   <<",\"global_pops\":"<<sweep.global_pops<<",\"side_pops\":"<<sweep.side_pops
++   <<",\"recruited\":"<<sweep.recruited<<",\"nested_pulses\":"<<sweep.nested_pulses
++   <<",\"deepest_planted\":"<<deepest_planted
++   <<",\"deepest_planted_seconds\":"<<deepest_planted_seconds
++   <<",\"queued_planted\":"<<queued_planted<<",\"interrupted_planted\":"
++   <<(status=="CAPPED"&&active_planted?"true":"false")
++   <<",\"planted_pruned\":"<<truth_pruned<<"}\n";
++  f.close();
++  rename((out+".sweep.json.tmp").c_str(),(out+".sweep.json").c_str());
++ }
+  uint64_t scored_enqueues=0,scored_characters=0,branch_nodes=0,propagated_children=0;
+  vector<int> legalrows(int x){vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
+  bool setrow(int x,int j){for(int r=0;r<n;++r)if(!assign(x,r,(catalogue[x][j][r]+1)%n))return false;return true;}
+@@ -146,7 +166,7 @@
+  }
+  void logcertificate(const Key& k,const Eval& e){
+   double S=fullS(e.text),old=old_unknown(e.text),when=elapsed();uint64_t rank=seen_text.size();
+-  if(rowcomplete||retainall){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
++  if(rowcomplete||retainall||audit_witnesses){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
+   ofstream meta(out+".certificates.jsonl",ios::app);meta.precision(17);
+   meta<<"{\"rank\":"<<rank<<",\"seconds\":"<<when<<",\"S\":"<<S<<",\"old4\":"<<old<<",\"text_sha256\":\""<<texthash(e.text)<<"\"}\n";
+   if(retainall||saved.size()<1000||S>saved.back().S){
+@@ -280,6 +300,7 @@
+  vector<int> key(){vector<int>k;for(int j=0;j<a+1;++j)for(int r=0;r<n;++r)k.push_back(bit(d[ix(j,r)]));return k;}
+  void output(){
+   observation_summary();
++  sweep_observation();
+   savecertificates();
+   string temp=out+".tmp";ofstream o(temp);o.precision(17);struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
+   o<<"{\"scored_enqueues\":"<<scored_enqueues<<",\"scored_characters\":"<<scored_characters<<",\"branch_nodes\":"<<branch_nodes<<",\"propagated_children\":"<<propagated_children<<",\"first_prune_depth\":"<<first_prune_depth<<",\"first_discarded_depth\":"<<first_discarded_depth<<",\"first_prune_seconds\":"<<first_prune_seconds<<",\"frontier_cap\":"<<frontier_cap<<",\"frontier_peak\":"<<frontier_peak<<",\"beam_pruned\":"<<beam_pruned<<",\"enqueued\":"<<enqueued<<",\"expanded\":"<<expanded<<",\"distinct_texts\":"<<seen_text.size()<<",\"partial_text_revisits\":"<<partial_text_revisits<<",\"invalid_suffixes\":"<<invalid_suffixes<<",\"trace_queries\":"<<trace_queries<<",\"status\":\""<<status<<"\",\"elapsed_seconds\":"<<elapsed()<<",\"root_seconds\":"<<rootseconds<<",\"root_complete\":"<<(rootdone?"true":"false")<<",\"root_consistent\":"<<(rootok?"true":"false")<<",\"root_fixed\":"<<rootfixed<<",\"best_search_fixed\":"<<bestfixed<<",\"nodes\":"<<nodes<<",\"failures\":"<<fails<<",\"propagator_operations\":"<<propops<<",\"restarts\":"<<restart_count<<",\"maximum_depth\":"<<maxdepth<<",\"peak_trail_entries\":"<<peaktrail<<",\"peak_rss_bytes\":"<<ru.ru_maxrss<<",\"solutions\":[";
+@@ -422,10 +443,12 @@
+  struct BeamLess{bool operator()(const shared_ptr<BeamState>& x,const shared_ptr<BeamState>& y)const{
+   return make_tuple(x->priority,x->decided,x->depth,UINT64_MAX-x->serial)<make_tuple(y->priority,y->decided,y->depth,UINT64_MAX-y->serial);
+  }};
++ using Frontier = multiset<shared_ptr<BeamState>,BeamLess>;
++ SubtreeSweep<Frontier> sweep;
+  bool fair=false;
+  vector<uint64_t> subtree_expanded;
+  void best_first(){
+-  multiset<shared_ptr<BeamState>,BeamLess> frontier;
++  Frontier frontier;
+   int unknown=0;for(const auto&row:knowntext)for(int x:row)unknown+=x<0;
+   size_t estimated_state_bytes=d.size()*sizeof(Mask)+sizeof(BeamState)+128;
+   frontier_cap=beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0;
+@@ -435,8 +458,18 @@
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+    st->truth=truthcompatible();st->subtree=subtree;
+    st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
++   if(use_sweep){
++    sweep.insert(st);
++    if(st->truth)queued_planted=depth;
++   }
+    frontier.insert(std::move(st));
+-   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
++   if(frontier_cap&&frontier.size()>frontier_cap){
++    const auto& discarded=*frontier.begin();
++    if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=discarded->depth;first_prune_seconds=elapsed();}
++    if(discarded->truth){truth_pruned=discarded->depth;queued_planted=-1;}
++    if(use_sweep)sweep.remove(discarded);
++    frontier.erase(frontier.begin());++beam_pruned;
++   }
+    frontier_peak=max(frontier_peak,frontier.size());
+   };
+   enqueue(0,-1);
+@@ -444,8 +477,8 @@
+    if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
+    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
+    int truthrank=-1,truthdepth=-1,truthdecided=-1;double truthpriority=0;
+-   if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
+-   auto it=prev(frontier.end());
++   if(tracker&&!use_sweep){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
++   auto it=use_sweep?sweep.select(frontier,expanded):prev(frontier.end());
+    // FAIRGATE: score ties share work across the first decision's subtrees.
+    // Scan in the historical order; that order resolves equal expansion counts.
+    if(fair){double top=(*it)->priority;uint64_t count=UINT64_MAX;
+@@ -455,15 +488,27 @@
+      if(used<count){count=used;it=prev(ri.base());}
+     }
+    }
+-   auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   auto st=*it;
++   if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);
++   if(use_sweep){
++    sweep.remove(st,true);
++    active_planted=st->truth;
++    if(active_planted){
++     queued_planted=-1;
++     if(st->depth>deepest_planted){deepest_planted=st->depth;deepest_planted_seconds=elapsed();}
++    }
++   }
++   frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   const int child_subtree=depth==0&&!sweep.active?int(subtree_expanded.size()):st->subtree;
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+    int bv=prefix_choice();
+    if(bv<0){
+-    Partial p=partial();if(p.bad){++invalid_suffixes;continue;}bv=p.need;
++    Partial p=partial();if(p.bad){++invalid_suffixes;active_planted=false;continue;}bv=p.need;
+     if(bv<0){
+-     if(seen_text.count(packed(p.text))){++partial_text_revisits;continue;}
++     if(seen_text.count(packed(p.text))){++partial_text_revisits;active_planted=false;continue;}
+      leaf(canonical());if(!seen_text.count(packed(p.text)))throw runtime_error("beam trace/certificate disagreement");
++     active_planted=false;
+      if(enumlim>0&&survivors>=uint64_t(enumlim)){status="SAT";return;}continue;
+     }
+    }
+@@ -471,18 +516,19 @@
+    int y=bit(opts),baseline=inverse?(br+n-1)%n:(br+1)%n;
+    if(bp<a&&support<n&&(opts&(Mask(1)<<baseline)))y=baseline;
+    size_t mark=trail.size();
+-   int legalchildren=0,rowcount=tracker&&bp<a?legalcount(bp):-1;
++   int legalchildren=0,rowcount=tracker&&!use_sweep&&bp<a?legalcount(bp):-1;
+    if(rowcomplete&&bp<a){
+     auto rows=legalrows(bp);rowcount=rows.size();
+     for(int j:rows){if(elapsed()>=cap)throw Stop();bool ok=setrow(bp,j);
+-     if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;activity[bp]+=1.0;}undo(mark);}
++     if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0&&!sweep.active?int(subtree_expanded.size()):child_subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;activity[bp]+=1.0;}undo(mark);}
+    }else{
+    for(int arm=0;arm<2;++arm){
+     bool ok=arm==0?reduce(bv,Mask(1)<<y):reduce(bv,full&~(Mask(1)<<y));
+-    if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;if(bp<a)activity[bp]+=1.0;}
++    if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0&&!sweep.active?int(subtree_expanded.size()):child_subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;if(bp<a)activity[bp]+=1.0;}
+     undo(mark);
+    }
+    }
++   active_planted=false;
+    ++branch_nodes;propagated_children+=legalchildren;
+    expansions.precision(17);expansions<<"{\"node\":"<<expanded<<",\"depth\":"<<depth<<",\"letter\":"<<bp<<",\"cell\":"<<br<<",\"inverse\":"<<inverse<<",\"children\":"<<legalchildren<<",\"legal_rows\":"<<rowcount<<",\"frontier\":"<<frontier.size()<<",\"truth\":"<<st->truth<<",\"truth_rank\":"<<truthrank<<",\"truth_depth\":"<<truthdepth<<",\"truth_decided\":"<<truthdecided<<",\"truth_priority\":"<<truthpriority<<",\"priority\":"<<st->priority<<",\"decided\":"<<st->decided<<",\"subtree\":"<<st->subtree<<"}\n";
+   }
+@@ -494,7 +540,7 @@
+    rootok=propagate();rootdone=true;rootseconds=elapsed();rootfixed=fixed();bestfixed=rootfixed;
+    for(int p=0;p<a+1;++p)for(int r=0;r<n;++r)rootdomains.push_back(d[ix(p,r)]);
+    output();if(!rootok){status="UNSAT";exhaustive=true;output();return;}
+-   if(tracker||rowcomplete){ofstream f(out+".letters.json");f<<'[';for(int x=0;x<a;++x){if(x)f<<',';f<<"{\"letter\":"<<x<<",\"known_count\":"<<knownfreq[x]<<",\"prefix_transitions\":"<<freq[x]<<",\"catalogue_rows\":"<<catalogue[x].size()<<",\"root_legal_rows\":"<<legalcount(x)<<'}';}f<<"]\n";}
++   if((tracker&&!use_sweep)||rowcomplete){ofstream f(out+".letters.json");f<<'[';for(int x=0;x<a;++x){if(x)f<<',';f<<"{\"letter\":"<<x<<",\"known_count\":"<<knownfreq[x]<<",\"prefix_transitions\":"<<freq[x]<<",\"catalogue_rows\":"<<catalogue[x].size()<<",\"root_legal_rows\":"<<legalcount(x)<<'}';}f<<"]\n";}
+    trail.clear();if(use_dfs){complete_dfs(0);exhaustive=true;status=survivors?"ALL":"UNSAT";}else best_first();
+   }catch(Stop&){status="CAPPED";}output();
+  }
+@@ -534,5 +580,15 @@
+ #endif
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
+- try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;
++  else if(arg=="--subtree-sweep")s.use_sweep=true;
++  else if(arg=="--subtree-sweep-toy"){s.use_sweep=true;s.sweep.toy=true;}
++  else if(arg=="--audit-witnesses")s.audit_witnesses=true;
++  else return 2;
++ }
++ if(s.use_sweep&&(s.fair||s.use_dfs||s.rowcomplete))return 2;
++ try{
++  s.read(argv[1]);
++  if(s.sweep.toy&&(s.n!=7||s.beam_width!=0))return 2;
++  s.run();
++ }catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}

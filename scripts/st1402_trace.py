@@ -4,8 +4,8 @@ import heapq
 import json
 
 from st1402_run import (
-    BUILD, FRESH, ROOT, RESULTS, checkpoint, input_pair, output,
-    packet, puzzle, read, run, suffix, verify_pin,
+    BUILD, FRESH, HIST, ROOT, RESULTS, checkpoint, input_pair, output,
+    packet, pin, puzzle, read, run, suffix, verify_pin,
 )
 
 CASES = ("en0", "fi0", "fi1")
@@ -19,10 +19,18 @@ def records(path):
             yield json.loads(line)
 
 
-def trace(case):
-    files = read(FRESH / f"SEAL_{case}.json")["files"]
-    archive = next(p for p in files if p["path"].endswith(".expansions.jsonl"))
-    frozen_output = next(p for p in files if p["path"].endswith(f"/{case}.json"))
+def trace(case, step="1398"):
+    if step == "1398":
+        receipts = FRESH
+        files = read(FRESH / f"SEAL_{case}.json")["files"]
+        tag = case
+    else:
+        assert (step, case) == ("1393", "en0")
+        receipts = ROOT / "results/freshgate716_1389_20261117"
+        files = read(HIST / "BULK_MANIFEST.json")["files"]
+        tag = "decode_en0_3600"
+    archive = next(p for p in files if p["path"].endswith(f"/{tag}.json.expansions.jsonl"))
+    frozen_output = next(p for p in files if p["path"].endswith(f"/{tag}.json"))
     for entry in archive, frozen_output:
         verify_pin(entry)
     summary = read(ROOT / frozen_output["path"])
@@ -32,11 +40,11 @@ def trace(case):
     assert summary["expanded"] - summary["branch_nodes"] in (0, 1)
     original = ROOT / archive["path"]
 
-    source, answer = input_pair(FRESH, case)
+    source, answer = input_pair(receipts, case)
     truth = read(answer)
     puzzle.verify(truth, puzzle.parse(source))
     binary = ROOT / verify_pin(read(BUILD)["binary"])["path"]
-    tag = f"prefix_truth_1398_{case}"
+    tag = f"prefix_truth_{step}_{case}"
     child = run(tag, [binary, packet(tag, source, 30, tracker=truth, limit=WITNESS_PREFIX),
                       output(tag)], 35)
     assert read(output(tag))["status"] == "NODE_LIMIT"
@@ -114,18 +122,13 @@ def trace(case):
     shallow_rank = 1 + sum(item[0] < -depth or (item[0] == -depth and item[1] < expected_truth)
                            for item in queue if -item[0] <= 25)
     return dict(
-        archive=archive, frozen_summary=frozen_output, witness_prefix=pin_prefix(tag),
+        archive=archive, frozen_summary=frozen_output, witness_prefix=pin(suffix(tag, "expansions.jsonl")),
         witness_child=child, first_departure=dict(**departures[first], expansions=descendants[first]),
         cap_subtree=dict(**departures[wrong_root], expansions=descendants[wrong_root]),
         cap_rank=rank, cap_rank_depth_le_25=shallow_rank, queued_planted_depth=depth,
         deepest_planted_depth=deepest, frozen_600_upper_bound=deepest,
         total_expansions=summary["expanded"], frontier_at_cap=len(queue),
         roots_visited=len(departures), archived_node_timestamps=False)
-
-
-def pin_prefix(tag):
-    from st1402_run import pin
-    return pin(suffix(tag, "expansions.jsonl"))
 
 
 def stage1():
