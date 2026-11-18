@@ -1,0 +1,96 @@
+--- base.cpp
++++ ties.cpp
+@@ -28,7 +28,12 @@
+ struct Link{int b,f,c;};
+ struct Change{int v;Mask old;};
+ struct Stop{};
++#include "cr1413_ties.h"
+ struct Solver{
++ CopyClasses copies;
++ CopyObserver observer;
++ string copy_path, observer_path;
++ bool observed_parent = false;
+  bool rowcomplete=false, use_dfs=false, retainall=false;
+  uint64_t scored_enqueues=0,scored_characters=0,branch_nodes=0,propagated_children=0;
+  vector<int> legalrows(int x){vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
+@@ -121,7 +126,7 @@
+   Eval e=evaluate(k,true);
+   if(!havebest||e.score>besteval.score){havebest=true;bestkey=k;besteval=e;}
+   int total=0,known=0;for(auto&row:fullcipher)total+=row.size();for(auto&row:knowntext)for(int x:row)known+=x>=0;
+-  if(e.valid==total&&e.known==known){
++  if(e.valid==total&&e.known==known&&copies.accepts_text(e.text)){
+    if(direct(e.text,k)!=fullcipher)throw runtime_error("physical re-encryption failed");
+    ++certificates;if(firstcert<0)firstcert=elapsed();
+    if(seen_text.insert(packed(e.text)).second){
+@@ -280,6 +285,7 @@
+  vector<int> key(){vector<int>k;for(int j=0;j<a+1;++j)for(int r=0;r<n;++r)k.push_back(bit(d[ix(j,r)]));return k;}
+  void output(){
+   observation_summary();
++  observer.output(out);
+   savecertificates();
+   string temp=out+".tmp";ofstream o(temp);o.precision(17);struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
+   o<<"{\"scored_enqueues\":"<<scored_enqueues<<",\"scored_characters\":"<<scored_characters<<",\"branch_nodes\":"<<branch_nodes<<",\"propagated_children\":"<<propagated_children<<",\"first_prune_depth\":"<<first_prune_depth<<",\"first_discarded_depth\":"<<first_discarded_depth<<",\"first_prune_seconds\":"<<first_prune_seconds<<",\"frontier_cap\":"<<frontier_cap<<",\"frontier_peak\":"<<frontier_peak<<",\"beam_pruned\":"<<beam_pruned<<",\"enqueued\":"<<enqueued<<",\"expanded\":"<<expanded<<",\"distinct_texts\":"<<seen_text.size()<<",\"partial_text_revisits\":"<<partial_text_revisits<<",\"invalid_suffixes\":"<<invalid_suffixes<<",\"trace_queries\":"<<trace_queries<<",\"status\":\""<<status<<"\",\"elapsed_seconds\":"<<elapsed()<<",\"root_seconds\":"<<rootseconds<<",\"root_complete\":"<<(rootdone?"true":"false")<<",\"root_consistent\":"<<(rootok?"true":"false")<<",\"root_fixed\":"<<rootfixed<<",\"best_search_fixed\":"<<bestfixed<<",\"nodes\":"<<nodes<<",\"failures\":"<<fails<<",\"propagator_operations\":"<<propops<<",\"restarts\":"<<restart_count<<",\"maximum_depth\":"<<maxdepth<<",\"peak_trail_entries\":"<<peaktrail<<",\"peak_rss_bytes\":"<<ru.ru_maxrss<<",\"solutions\":[";
+@@ -380,6 +386,7 @@
+  struct Partial{int need=-1,decided=0;double sum=0;bool bad=false;vector<vector<int>> text;};
+  Partial partial(){
+   Partial outp;
++  vector<int> seen_copies(copies.count,-1);
+   for(size_t b=0;b<fullcipher.size();++b){
+    vector<int> pos(n,-1),upto(n,0),body;
+    bool blocked_here=false;
+@@ -392,7 +399,8 @@
+     }
+     if(need>=0){if(outp.need<0)outp.need=need;blocked_here=true;break;}
+     int x=::lookup[pos[g]];
+-    if(x<0||(knowntext[b][t]>=0&&knowntext[b][t]!=x)){outp.bad=true;return outp;}
++    if(x<0||(knowntext[b][t]>=0&&knowntext[b][t]!=x)||
++       !copies.accepts(b,t,x,seen_copies)){outp.bad=true;return outp;}
+     if(knowntext[b][t]<0){outp.sum+=Sletter(body,x);++outp.decided;}
+     body.push_back(x);
+    }
+@@ -418,7 +426,7 @@
+    }
+   }return bv;
+  }
+- struct BeamState{vector<Mask> domains;double priority;int decided,depth;uint64_t serial;bool truth=false;int subtree=-1;};
++ struct BeamState{vector<Mask> domains;double priority;int decided,depth;uint64_t serial;bool truth=false,observed=false;int subtree=-1;};
+  struct BeamLess{bool operator()(const shared_ptr<BeamState>& x,const shared_ptr<BeamState>& y)const{
+   return make_tuple(x->priority,x->decided,x->depth,UINT64_MAX-x->serial)<make_tuple(y->priority,y->decided,y->depth,UINT64_MAX-y->serial);
+  }};
+@@ -434,9 +442,10 @@
+    scored_enqueues+=p.decided>0;scored_characters+=p.decided;
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+    st->truth=truthcompatible();st->subtree=subtree;
++   st->observed=observer.compatible(d,trail,observed_parent,depth);
+    st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
+    frontier.insert(std::move(st));
+-   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
++   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;if((*frontier.begin())->observed)observer.pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
+    frontier_peak=max(frontier_peak,frontier.size());
+   };
+   enqueue(0,-1);
+@@ -456,6 +465,8 @@
+     }
+    }
+    auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   observed_parent=st->observed;
++   if(observed_parent)observer.record(depth,elapsed());
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+    int bv=prefix_choice();
+@@ -525,6 +536,8 @@
+   size_t sz=0,power=1;for(int k=1;k<=5;++k){power*=27;sz+=power;}slp.resize(sz);
+   ifstream sf(spath,ios::binary);sf.read((char*)slp.data(),slp.size()*sizeof(double));if(!sf)throw runtime_error("bad S model");
+   string trackpath;in>>trackpath>>expansion_limit>>experiment;if(!in)throw runtime_error("missing1378 options");loadtracker(trackpath);
++  copies.load(copy_path,knowntext);
++  observer.load(observer_path,n,d.size());
+   if(!ok){status="UNSAT";rootdone=true;rootok=false;rootfixed=fixed();rootseconds=elapsed();output();exit(0);}
+  }
+ };
+@@ -534,5 +547,5 @@
+ #endif
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else if(arg=="--ties"&&j+1<argc)s.copy_path=argv[++j];else if(arg=="--observe"&&j+1<argc)s.observer_path=argv[++j];else return 2;}
+  try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}

@@ -1,0 +1,241 @@
+{
+  "alphabet": 27,
+  "awake_seconds": 719.1614891249919,
+  "books": [
+    {
+      "body": {
+        "bytes": 310816,
+        "path": "generated/eg1279/books/en0.txt",
+        "sha256": "3e2463487d3b046df1c08d0d2b018b69c0dc0e8e414919ffba260582e4e98ddd"
+      },
+      "id": "PG:74791",
+      "language": "en",
+      "title": "Round Robin",
+      "url": "https://www.gutenberg.org/cache/epub/74791/pg74791.txt"
+    },
+    {
+      "body": {
+        "bytes": 169218,
+        "path": "generated/eg1279/books/en1.txt",
+        "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+      },
+      "id": "PG:74793",
+      "language": "en",
+      "title": "What happened to Tad",
+      "url": "https://www.gutenberg.org/cache/epub/74793/pg74793.txt"
+    },
+    {
+      "body": {
+        "bytes": 33765,
+        "path": "generated/eg1279/books/fi0.txt",
+        "sha256": "0bbc488de5eaad1ad16122da33a1a63bd5eba38e77afa04137f0d015fea424a9"
+      },
+      "id": "WS:fi:Italialaisen_tyt\u00e4r",
+      "language": "fi",
+      "title": "Italialaisen tyt\u00e4r",
+      "url": "https://fi.wikisource.org/wiki/Italialaisen_tyt%C3%A4r"
+    },
+    {
+      "body": {
+        "bytes": 36712,
+        "path": "generated/eg1279/books/fi1.txt",
+        "sha256": "a86d96f59ad6b7c20d893e31162eef4a5fc5a7caa6789d292dce9ce2ac2fc4d2"
+      },
+      "id": "WS:fi:Japanilainen_kummitusjuttu",
+      "language": "fi",
+      "title": "Japanilainen kummitusjuttu",
+      "url": "https://fi.wikisource.org/wiki/Japanilainen_kummitusjuttu"
+    }
+  ],
+  "code": [
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 3882,
+      "path": "scripts/cr1413_ties.h",
+      "sha256": "84e907dc7c345eb52094631e3b4c09ae88529bee8f1453173b8555c892a33040"
+    },
+    {
+      "bytes": 7279,
+      "path": "scripts/cr1413_ties.patch",
+      "sha256": "30b60186abf9417abcea8335f5dfcb50cb13718dd7ff3766c8b17990c908fd78"
+    },
+    {
+      "bytes": 6275,
+      "path": "scripts/cr1413_check.py",
+      "sha256": "510fc91d1b2a15be214c741842fabdd5432f747aea538e2b5358b0d992e16ba9"
+    },
+    {
+      "bytes": 13075,
+      "path": "scripts/cr1413_run.py",
+      "sha256": "aa1e426c553dcb585dcacc185c3ce675e3f6514cfcb68d4ae97a592baeab1cfb"
+    }
+  ],
+  "decision": "Report guarded R0 and R2 separately; a rung wins if either rule, applied identically to both arms, returns legally at >=1007/1027 on >=2/4 tie cases and <=1/4 no-tie cases with both null rules abstaining and zero certificates at the frozen readability floor. Use the effective crib mask for scoring.",
+  "free_bytes": 80281600000,
+  "geometry": {
+    "bytes": 252692,
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "law": "L1249: uniform even defect <= 2 per row; identity row 0; no-double",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "n": 29,
+  "names_supplied": false,
+  "native_build": {
+    "binary": {
+      "bytes": 157528,
+      "path": "generated/cr1413/refill_ties",
+      "sha256": "6222d72d97a096a0274efc64b2e620380bbf4c655829f8fd3da5e0acced28a2a"
+    },
+    "flags": [
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations"
+    ],
+    "source": {
+      "bytes": 32680,
+      "path": "generated/cr1413/ties.cpp",
+      "sha256": "31dc08bc0078ee8c3c5ced4728230ca50c49389d64f388464e603fc39a8bb8b6"
+    }
+  },
+  "null_recipe": "For each possible null rung drawn from en0, independently shuffle each body outside all known cells, protected openings, fixed background and full S3 windows including edits; preserve eligible multisets and reject unchanged rows or adjacent repeated cards. Run only the lowest fraction with any plant return including pilot.",
+  "null_seconds": 900,
+  "null_seeds": {
+    "1_4": 14130200002,
+    "3_8": 14130200001,
+    "7_16": 14130200000
+  },
+  "pilot": {
+    "case": "en0",
+    "seconds": 600
+  },
+  "pilot_advance": "Tie R2 legal >=1007/1027 or deeper expanded planted path; otherwise >=1s earlier to the no-tie deepest non-root expanded depth",
+  "plant_seconds": 900,
+  "prefixes": {
+    "1_4": [
+      25,
+      26,
+      29,
+      25,
+      34,
+      31,
+      29,
+      30,
+      28
+    ],
+    "3_8": [
+      37,
+      38,
+      44,
+      38,
+      51,
+      46,
+      44,
+      45,
+      42
+    ],
+    "7_16": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ]
+  },
+  "quota": "One native worker. Reserve 900s for the required null and 120s for closeout. Drop 1/4 Finnish before 3/8 no-tie Finnish. 1/4 no-tie cases are required only if at least two paired tie-arm candidates clear the same rule. A 1/4 win requires the comparator bound even if the awake limit prevents extras.",
+  "readers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "scores": {
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "r2_agreement": 0.98,
+    "r2_k": 20,
+    "worst_message_guard": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    }
+  },
+  "search": "1393 frequent, 20,000 / 256 MiB beam, no row bank; pilot observer reads concrete synthetic states but cannot choose an expansion or branch",
+  "seed_plan": {
+    "en0": {
+      "key": 14130100000,
+      "text": 14130000000
+    },
+    "en1": {
+      "key": 14130100001,
+      "text": 14130000001
+    },
+    "fi0": {
+      "key": 14130100002,
+      "text": 14130000002
+    },
+    "fi1": {
+      "key": 14130100003,
+      "text": 14130000003
+    }
+  },
+  "source_metadata": {
+    "bytes": 4945,
+    "path": "results/eyegeom_1279_20261110/SOURCES.json",
+    "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+  },
+  "source_model": "1279 P independent prose branches, full selected S3 projection, two edits",
+  "stage0": {
+    "bytes": 4104,
+    "path": "results/copyrung_1413_20261118/STAGE0.json",
+    "sha256": "8cc4a62f472d935713ba8c3fe9d21d02bcddd714e465c9d134abbc5801fa9be6"
+  },
+  "task": "COPYRUNG",
+  "utc": "2026-11-18T10:16:41.694103+00:00",
+  "writer": {
+    "bytes": 13158,
+    "path": "scripts/cr1413_prepare.py",
+    "sha256": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0"
+  }
+}
