@@ -1,0 +1,274 @@
+{
+  "awake_seconds": 8539.534360541962,
+  "missing": {
+    "EN_c": "Complete frozen builder and decode projected to exceed 3.5-hour cap"
+  },
+  "pool_restarts": {
+    "EN_c": 0,
+    "FI_b": 6
+  },
+  "results": [
+    {
+      "beam_pruned": 0,
+      "best_correct": null,
+      "cap_seconds": 1200,
+      "cert_floor_or_above": 0,
+      "certificates": 0,
+      "chosen": "R2R0",
+      "clean_null": true,
+      "correct_histogram": {},
+      "elapsed_seconds": 520.288212208,
+      "expansion_hash": 17808113471541807349,
+      "first_certificate_seconds": -1,
+      "frontier_cap": 3912,
+      "independent_all_nine_round_trip": false,
+      "label": "DEV_gate_null",
+      "max_depth": 60,
+      "max_order4": null,
+      "nodes": 18879,
+      "pass98": false,
+      "peak_rss_bytes": 147488768,
+      "planted_rows_present": null,
+      "residual_positions": null,
+      "residuals_ciphertext_equivalent": null,
+      "returned": false,
+      "returned_correct": null,
+      "root_variable_masks": 15810,
+      "rules": {
+        "R0": {
+          "correct": null,
+          "false_accept": false,
+          "order4": null,
+          "returned": false,
+          "text_sha256": null
+        },
+        "R2": {
+          "correct": null,
+          "false_accept": false,
+          "order4": null,
+          "returned": false,
+          "text_sha256": null
+        },
+        "R2R0": {
+          "correct": null,
+          "false_accept": false,
+          "order4": null,
+          "returned": false,
+          "text_sha256": null
+        }
+      },
+      "selected_witness": null,
+      "state_domain_masks": 17110,
+      "status": "UNSAT",
+      "tag": "gate_null"
+    },
+    {
+      "beam_pruned": 1069595,
+      "best_correct": 1027,
+      "cap_seconds": 1200,
+      "cert_floor_or_above": 96,
+      "certificates": 99,
+      "chosen": "R2R0",
+      "clean_null": null,
+      "correct_histogram": {
+        "1010": 2,
+        "1011": 5,
+        "1012": 23,
+        "1013": 32,
+        "1014": 5,
+        "1017": 1,
+        "1018": 1,
+        "1019": 1,
+        "1021": 1,
+        "1022": 3,
+        "1023": 7,
+        "1024": 14,
+        "1025": 1,
+        "1026": 2,
+        "1027": 1
+      },
+      "elapsed_seconds": 1200.070199625,
+      "expansion_hash": 13785590563149057170,
+      "first_certificate_seconds": 0.863532167,
+      "frontier_cap": 60000,
+      "independent_all_nine_round_trip": true,
+      "label": "DEV_FI_c",
+      "max_depth": 227,
+      "max_order4": -2.2523069009522336,
+      "nodes": 1291489,
+      "pass98": true,
+      "peak_rss_bytes": 471400448,
+      "planted_rows_present": 27,
+      "residual_positions": [
+        886,
+        888
+      ],
+      "residuals_ciphertext_equivalent": true,
+      "returned": true,
+      "returned_correct": 1025,
+      "root_variable_masks": 1064,
+      "rules": {
+        "R0": {
+          "correct": 1027,
+          "false_accept": false,
+          "order4": -2.2523069009522336,
+          "returned": true,
+          "text_sha256": "011e0aadf4a3888d9830a97955393b661c8c0f3f9188b8ff5ae1d63774a70ce8"
+        },
+        "R2": {
+          "correct": 1025,
+          "false_accept": false,
+          "order4": -2.2985737629448906,
+          "returned": true,
+          "text_sha256": "16bd66f0061935377821291fdf4d31c525fa68c17dc18bd199502d26bf903dfb"
+        },
+        "R2R0": {
+          "correct": 1025,
+          "false_accept": false,
+          "order4": -2.2985737629448906,
+          "returned": true,
+          "text_sha256": "16bd66f0061935377821291fdf4d31c525fa68c17dc18bd199502d26bf903dfb"
+        }
+      },
+      "selected_witness": {
+        "bytes": 18325,
+        "path": "generated/bf1396/outputs/DEV_FI_c_RETURNED.json",
+        "sha256": "9d61f8dbe34fd3c4690a8e46e58279b0823e673b9912e085e540e28cb7b94750"
+      },
+      "state_domain_masks": 1064,
+      "status": "CAPPED",
+      "tag": "FI_c"
+    },
+    {
+      "beam_pruned": 664629,
+      "best_correct": 989,
+      "cap_seconds": 1200,
+      "cert_floor_or_above": 2,
+      "certificates": 62,
+      "chosen": "R2R0",
+      "clean_null": null,
+      "correct_histogram": {
+        "982": 1,
+        "983": 9,
+        "984": 32,
+        "985": 11,
+        "986": 5,
+        "987": 2,
+        "988": 1,
+        "989": 1
+      },
+      "elapsed_seconds": 1200.064898542,
+      "expansion_hash": 16592309616860353106,
+      "first_certificate_seconds": 303.396348625,
+      "frontier_cap": 53176,
+      "independent_all_nine_round_trip": false,
+      "label": "DEV_EN_b",
+      "max_depth": 155,
+      "max_order4": -2.432473924729396,
+      "nodes": 1426882,
+      "pass98": false,
+      "peak_rss_bytes": 434307072,
+      "planted_rows_present": 27,
+      "residual_positions": null,
+      "residuals_ciphertext_equivalent": null,
+      "returned": false,
+      "returned_correct": null,
+      "root_variable_masks": 1218,
+      "rules": {
+        "R0": {
+          "correct": null,
+          "false_accept": false,
+          "order4": null,
+          "returned": false,
+          "text_sha256": null
+        },
+        "R2": {
+          "correct": null,
+          "false_accept": false,
+          "order4": null,
+          "returned": false,
+          "text_sha256": null
+        },
+        "R2R0": {
+          "correct": null,
+          "false_accept": false,
+          "order4": null,
+          "returned": false,
+          "text_sha256": null
+        }
+      },
+      "selected_witness": null,
+      "state_domain_masks": 1218,
+      "status": "CAPPED",
+      "tag": "EN_b"
+    },
+    {
+      "blocker": "Complete frozen builder and decode projected to exceed 3.5-hour cap",
+      "status": "INCOMPLETE",
+      "tag": "EN_c"
+    },
+    {
+      "beam_pruned": 0,
+      "best_correct": 1027,
+      "cap_seconds": 1200,
+      "cert_floor_or_above": 1,
+      "certificates": 1,
+      "chosen": "R2R0",
+      "clean_null": null,
+      "correct_histogram": {
+        "1027": 1
+      },
+      "elapsed_seconds": 0.522717917,
+      "expansion_hash": 11753875096244137027,
+      "first_certificate_seconds": 0.521465125,
+      "frontier_cap": 60000,
+      "independent_all_nine_round_trip": true,
+      "label": "DEV_FI_b",
+      "max_depth": 0,
+      "max_order4": -2.027200354596784,
+      "nodes": 1,
+      "pass98": true,
+      "peak_rss_bytes": 145063936,
+      "planted_rows_present": 27,
+      "residual_positions": [],
+      "residuals_ciphertext_equivalent": true,
+      "returned": true,
+      "returned_correct": 1027,
+      "root_variable_masks": 406,
+      "rules": {
+        "R0": {
+          "correct": 1027,
+          "false_accept": false,
+          "order4": -2.027200354596784,
+          "returned": true,
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "order4": -2.027200354596784,
+          "returned": true,
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "R2R0": {
+          "correct": 1027,
+          "false_accept": false,
+          "order4": -2.027200354596784,
+          "returned": true,
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        }
+      },
+      "selected_witness": {
+        "bytes": 18317,
+        "path": "generated/bf1396/outputs/DEV_FI_b_RETURNED.json",
+        "sha256": "d8787ec417086f56d20814ce29ed28b967347c47994ae6db2e57c0661b8635a1"
+      },
+      "state_domain_masks": 406,
+      "status": "ALL",
+      "tag": "FI_b"
+    }
+  ],
+  "rule": "R2R0",
+  "status": "DONE",
+  "utc": "2026-11-18T02:49:59.581389+00:00"
+}

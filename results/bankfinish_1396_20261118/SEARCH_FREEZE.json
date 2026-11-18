@@ -1,0 +1,49 @@
+{
+  "awake_seconds": 1710.963197916979,
+  "decode_cap_seconds": 1200,
+  "early_stop_on_readability": false,
+  "frequency_order": true,
+  "hypothesis": "FI_c lost a 460-decided state to a 378-decided cutoff by 0.0000516. Keep a wider frontier by storing only root non-singletons and raise the resolved-character weight for compact roots from 0.35 to 0.75. Keep the dense-root beam and frequency branch order.",
+  "known_prefix_shortcut": "Only if every earlier crib action and Q are fixed and observations match.",
+  "lean_diagnostics": "Serial/depth hash in the new solver; the frozen trace uses the full domain hash.",
+  "max_estimated_frontier_bytes": 268435456,
+  "nogoods": false,
+  "nominal_width": 60000,
+  "optional_second_FI_c_rung_seconds": 3600,
+  "priority": "Frozen partial mean plus progress weight times decided_unknown / total_unknown.",
+  "progress_weight": {
+    "compact_root": 0.75,
+    "dense_root": 0.35
+  },
+  "source": {
+    "bytes": 38602,
+    "path": "scripts/bf1396_refill.cpp",
+    "sha256": "ff3580dd1a47dc7db3206460b05a89a9585f63ae8b3dda672a6a29b46da8567f"
+  },
+  "state_layout": "Store only root non-singletons when they are under half the domain array.",
+  "status": "FROZEN_BEFORE_SEARCH",
+  "trace": {
+    "bytes": 1194,
+    "path": "results/bankfinish_1396_20261118/TRACE_FI_c.json",
+    "sha256": "84ac5c16e382c874e29a90695bde39e195f2b0a4d46bcf58f60feb489536ec7a"
+  },
+  "trace_loss": {
+    "beam_rank": 3913,
+    "best_decided": 375,
+    "best_priority": -1.9197450219248735,
+    "cut_decided": 378,
+    "cut_depth": 59,
+    "cut_priority": -1.967587066993257,
+    "cut_serial": 6027,
+    "decided": 460,
+    "depth": 14,
+    "higher_priority": 3912,
+    "mean_dominator_decided": 381.01048057259715,
+    "node": 7483,
+    "priority": -1.9676386675109923,
+    "same_priority": 0,
+    "score_gap_to_cut": 5.160051773533958e-05,
+    "serial": 170
+  },
+  "utc": "2026-11-18T00:56:10.973516+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "actual_input": false,
+  "awake_seconds": 4131.39952329197,
+  "builder_pool_seconds": [
+    1200,
+    1200,
+    1200,
+    600,
+    600,
+    600
+  ],
+  "builders_worker_seconds": 5400,
+  "drop_priority": [
+    "EN_c",
+    "FI_b"
+  ],
+  "order": [
+    "gate_null",
+    "FI_c",
+    "EN_b",
+    "EN_c",
+    "FI_b"
+  ],
+  "primary_decode_seconds": 1200,
+  "rule": "R2R0",
+  "scheduling": "Mandatory decode launches in stated order. Fill idle slots with EN_c pools, then FI_b pools when both projected builds fit. When the projection can support one rebuild, drop EN_c first and run FI_b.",
+  "seal_before_eval": true,
+  "search_freeze": {
+    "bytes": 1932,
+    "path": "results/bankfinish_1396_20261118/SEARCH_FREEZE.json",
+    "sha256": "38a9442b7db1b8d4869afff01aa58376a748eae0b16f42d9eb905661fbd28330"
+  },
+  "utc": "2026-11-18T01:36:31.423414+00:00",
+  "workers": 2
+}

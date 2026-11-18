@@ -1,0 +1,347 @@
+{
+  "awake_seconds": 297.1273273329716,
+  "manifest": {
+    "bytes": 180624,
+    "path": "results/bankrebuild_1388_20261117/BULK_MANIFEST.json",
+    "sha256": "1d7e8610e3abd817093063eae50a242a1cfab83cb37a5ad8d6146211f3fb08f0"
+  },
+  "pin_receipts": [
+    {
+      "bytes": 2857,
+      "path": "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+      "sha256": "2a13375c8c55a9e32a661467e598961a400eb834595a467dff0263074876b1da"
+    },
+    {
+      "bytes": 2091,
+      "path": "results/bankrebuild_1388_20261117/DEPENDENCIES.json",
+      "sha256": "966554265430d87f9273ffd617daabe9c722d9ca2fe1346804e9b5bbeb5ba45d"
+    },
+    {
+      "bytes": 11926,
+      "path": "results/bank2_1358_20261117/FRESH_HANDOFF.json",
+      "sha256": "ddae6c42574726b9e3fc3fb8b546e72674b06af8779bb7614e32f19864e8ea81"
+    },
+    {
+      "bytes": 3154,
+      "path": "results/freqbank_1385_20261117/FREEZE.json",
+      "sha256": "360e514e8553cf62936c7b181243a68c6f2dfb82dd51d3168a7a964332a97d84"
+    },
+    {
+      "bytes": 8497,
+      "path": "results/bankrepair_1376_20261117/PINS.json",
+      "sha256": "4637d8461e3ff3d6c3a0d96394d8e0ecbe473e9ff4d84b80b61de7f061f65b49"
+    },
+    {
+      "bytes": 2138,
+      "path": "results/nogoodbank_1381_20261117/FREEZE.json",
+      "sha256": "46ee7873c1b3b498bc442438349e2b293ad5cec9495bd8e78d49e349ed6ec2b7"
+    },
+    {
+      "bytes": 3703,
+      "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+      "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+    }
+  ],
+  "source_pins": {
+    "scripts/b2_1358_banks.cpp": {
+      "pin": {
+        "bytes": 5252,
+        "path": "scripts/b2_1358_banks.cpp",
+        "sha256": "de8585b4d7ce749544c2c705307f6cb68a2dd3db10aa1ba54b0ff41e3f56ed8e"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+        "results/bankrebuild_1388_20261117/DEPENDENCIES.json",
+        "results/bank2_1358_20261117/FRESH_HANDOFF.json"
+      ]
+    },
+    "scripts/b2_1358_common.py": {
+      "pin": {
+        "bytes": 5185,
+        "path": "scripts/b2_1358_common.py",
+        "sha256": "b7798d3da032fb6980f1891e5a32fedc408226a076a356eb513e5eee1fc9c2ac"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+        "results/bank2_1358_20261117/FRESH_HANDOFF.json"
+      ]
+    },
+    "scripts/b2_1358_fresh.py": {
+      "pin": {
+        "bytes": 17364,
+        "path": "scripts/b2_1358_fresh.py",
+        "sha256": "3ecaf33d2f1f40f5ec930dd2009374e2c9e6ccf31fb5086cf4b29b4da3e6ae34"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+        "results/bank2_1358_20261117/FRESH_HANDOFF.json"
+      ]
+    },
+    "scripts/b2_1358_pass.cpp": {
+      "pin": {
+        "bytes": 1736,
+        "path": "scripts/b2_1358_pass.cpp",
+        "sha256": "207b1b24c02699f816ca85cc1d362f4a76b9b96428f3e0ddec7dfb055223d73d"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+        "results/bank2_1358_20261117/FRESH_HANDOFF.json"
+      ]
+    },
+    "scripts/b2_1358_recombine.cpp": {
+      "pin": {
+        "bytes": 4311,
+        "path": "scripts/b2_1358_recombine.cpp",
+        "sha256": "e684743809b066e067e8cb7b0d4f265a87e92dc0eadd23045ce472737aa165fc"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+        "results/bank2_1358_20261117/FRESH_HANDOFF.json"
+      ]
+    },
+    "scripts/b2_1358_run.py": {
+      "pin": {
+        "bytes": 11216,
+        "path": "scripts/b2_1358_run.py",
+        "sha256": "1626a3e513841dcc6937e6922d526cbdd74584312017f14b87d32266c28e982a"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+        "results/bank2_1358_20261117/FRESH_HANDOFF.json"
+      ]
+    },
+    "scripts/b2_1358_stages.py": {
+      "pin": {
+        "bytes": 14770,
+        "path": "scripts/b2_1358_stages.py",
+        "sha256": "d7397d70bac59a6b7b6273eee898fcaaaa72d29d4667a7c5739a208ccbd75c7b"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+        "results/bank2_1358_20261117/FRESH_HANDOFF.json"
+      ]
+    },
+    "scripts/bb1373_run.py": {
+      "pin": {
+        "bytes": 24164,
+        "path": "scripts/bb1373_run.py",
+        "sha256": "117e76481491d7ebce95de967a4ac5b2a70e29c6891399923178b2913a376fca"
+      },
+      "receipts": [
+        "results/bankrepair_1376_20261117/PINS.json"
+      ]
+    },
+    "scripts/br1376_run.py": {
+      "git_ref": "50d8ad4f8",
+      "pin": {
+        "bytes": 27173,
+        "path": "scripts/br1376_run.py",
+        "sha256": "b85bef769ed790e8706b5506f5bd693f653bc7a770b6c16ef70e967edc1f94ac"
+      }
+    },
+    "scripts/fb1385_build.py": {
+      "pin": {
+        "bytes": 5026,
+        "path": "scripts/fb1385_build.py",
+        "sha256": "59891e722bea12ea7606d44eb363ce35d46515e2f2ac544ae416f02be777de69"
+      },
+      "receipts": [
+        "results/freqbank_1385_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/fb1385_refill.cpp": {
+      "pin": {
+        "bytes": 35575,
+        "path": "scripts/fb1385_refill.cpp",
+        "sha256": "72ed035eaf90257c35bd147ba9f9ce92d9334f098a86e23c69de9d7987d42aa8"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/DEPENDENCIES.json",
+        "results/freqbank_1385_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/fb1385_run.py": {
+      "pin": {
+        "bytes": 15101,
+        "path": "scripts/fb1385_run.py",
+        "sha256": "76c867b13790dae1ce041b4a12b6095be9ceb46075ba29d98a67e937c9e1d826"
+      },
+      "receipts": [
+        "results/freqbank_1385_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/fb1385_stages.py": {
+      "pin": {
+        "bytes": 11152,
+        "path": "scripts/fb1385_stages.py",
+        "sha256": "b031ff46aba32780892fa119c6169d6692a4158baafe48e457334477fff24cc6"
+      },
+      "receipts": [
+        "results/freqbank_1385_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/fb1385_support.h": {
+      "pin": {
+        "bytes": 1471,
+        "path": "scripts/fb1385_support.h",
+        "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+      },
+      "receipts": [
+        "results/freqbank_1385_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/fb1385_verify.py": {
+      "pin": {
+        "bytes": 1644,
+        "path": "scripts/fb1385_verify.py",
+        "sha256": "ff8c4a50c255b3d32c29d0b31b305f660b6111c118859ea290bcd2e62da7774d"
+      },
+      "receipts": [
+        "results/freqbank_1385_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/lb1370_refill.cpp": {
+      "pin": {
+        "bytes": 23532,
+        "path": "scripts/lb1370_refill.cpp",
+        "sha256": "9a96cec930d9a720e3b031083b243d788cfbb6ff7562c3cb495e34f1b4b14faf"
+      },
+      "receipts": [
+        "results/bankrepair_1376_20261117/PINS.json",
+        "results/bankrepair_1376_20261117/PINS.json"
+      ]
+    },
+    "scripts/lb1370_run.py": {
+      "pin": {
+        "bytes": 33158,
+        "path": "scripts/lb1370_run.py",
+        "sha256": "5052a14941fb18f9a887758900877395d6a894e05635796fce793674659a6ae6"
+      },
+      "receipts": [
+        "results/bankrepair_1376_20261117/PINS.json"
+      ]
+    },
+    "scripts/ln1350_run.py": {
+      "pin": {
+        "bytes": 14474,
+        "path": "scripts/ln1350_run.py",
+        "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+      },
+      "receipts": [
+        "results/bankrepair_1376_20261117/PINS.json"
+      ]
+    },
+    "scripts/m74g_1014_v3.py": {
+      "pin": {
+        "bytes": 4550,
+        "path": "scripts/m74g_1014_v3.py",
+        "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+      },
+      "receipts": [
+        "results/bankrepair_1376_20261117/PINS.json"
+      ]
+    },
+    "scripts/mc1383_eval.h": {
+      "pin": {
+        "bytes": 1667,
+        "path": "scripts/mc1383_eval.h",
+        "sha256": "f59fa9fca7d2c55f17b0b103ac7f5407b3c49e419c513652d012fccbe11f2ffd"
+      },
+      "receipts": [
+        "results/multicert_1383_20261117/RULE_FREEZE.json"
+      ]
+    },
+    "scripts/mc1383_refill.cpp": {
+      "pin": {
+        "bytes": 31588,
+        "path": "scripts/mc1383_refill.cpp",
+        "sha256": "43e63f0a76716249eec6dc5193695c97887f1baea1f26fcd6ec6e9f042e9b3c6"
+      },
+      "receipts": [
+        "results/multicert_1383_20261117/RULE_FREEZE.json"
+      ]
+    },
+    "scripts/mc1383_run.py": {
+      "pin": {
+        "bytes": 33211,
+        "path": "scripts/mc1383_run.py",
+        "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+      },
+      "receipts": [
+        "results/bankrebuild_1388_20261117/DEPENDENCIES.json"
+      ]
+    },
+    "scripts/ng1381_build.py": {
+      "pin": {
+        "bytes": 6346,
+        "path": "scripts/ng1381_build.py",
+        "sha256": "2bb157f55cf91eacc2cd5eb34e01c8de27292ce9956f9b3142bbbb3a796395d7"
+      },
+      "receipts": [
+        "results/nogoodbank_1381_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/ng1381_refill.cpp": {
+      "pin": {
+        "bytes": 32791,
+        "path": "scripts/ng1381_refill.cpp",
+        "sha256": "c74bb2651cbcaf6c1e10cfce9d62971def605d76e0b840b4ee03d8b3af5f3250"
+      },
+      "receipts": [
+        "results/nogoodbank_1381_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/ng1381_run.py": {
+      "pin": {
+        "bytes": 29111,
+        "path": "scripts/ng1381_run.py",
+        "sha256": "d3a2a70210ad0ef5b1d62da900b9c8670aed7868806c964df6901d9f74dfcd31"
+      },
+      "receipts": [
+        "results/nogoodbank_1381_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/ng1381_support.h": {
+      "pin": {
+        "bytes": 1471,
+        "path": "scripts/ng1381_support.h",
+        "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+      },
+      "receipts": [
+        "results/nogoodbank_1381_20261117/FREEZE.json"
+      ]
+    },
+    "scripts/pf1360_common.py": {
+      "git_ref": "HEAD",
+      "pin": {
+        "bytes": 4857,
+        "path": "scripts/pf1360_common.py",
+        "sha256": "3748b17b41087c583fafd0b736f28ca59320ddf4ed95f56026848dfaa5af6294"
+      }
+    },
+    "scripts/tq1283_common.py": {
+      "pin": {
+        "bytes": 6435,
+        "path": "scripts/tq1283_common.py",
+        "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+      },
+      "receipts": [
+        "results/bankrepair_1376_20261117/PINS.json"
+      ]
+    },
+    "scripts/tt1298_search.cpp": {
+      "pin": {
+        "bytes": 11632,
+        "path": "scripts/tt1298_search.cpp",
+        "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+      },
+      "receipts": [
+        "results/bankrepair_1376_20261117/PINS.json"
+      ]
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-18T00:32:37.128848+00:00",
+  "verified_bytes": 395141718,
+  "verified_files": 970
+}

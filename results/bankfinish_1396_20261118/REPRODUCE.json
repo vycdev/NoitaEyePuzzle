@@ -1,0 +1,43 @@
+{
+  "awake_seconds": 8644.626368374971,
+  "commands": [
+    "python -B scripts/bf1396_preflight.py stage0",
+    "python -B scripts/bf1396_preflight.py stage1",
+    "python -B scripts/bf1396_run.py freeze 60000 'FI_c lost a 460-decided state to a 378-decided cutoff by 0.0000516. Keep a wider frontier by storing only root non-singletons and raise the resolved-character weight for compact roots from 0.35 to 0.75. Keep the dense-root beam and frequency branch order.'",
+    "python -B scripts/bf1396_run.py stage2",
+    "python -B scripts/bf1396_run.py stage3",
+    "python -B scripts/bf1396_run.py stage4",
+    "python -B scripts/bf1396_close.py"
+  ],
+  "frozen_builder": {
+    "bytes": 2857,
+    "path": "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+    "sha256": "2a13375c8c55a9e32a661467e598961a400eb834595a467dff0263074876b1da"
+  },
+  "prepare_dirs": [
+    "generated/bf1396/banks",
+    "generated/bf1396/cache",
+    "generated/bf1396/inputs",
+    "generated/bf1396/outputs",
+    "generated/bf1396/tmp"
+  ],
+  "python": "/Users/vycdev/eyeloop/venv/bin/python",
+  "readonly_links": {
+    "S_en.bin": "../rb1388/S_en.bin",
+    "S_fi.bin": "../rb1388/S_fi.bin",
+    "banks_tool": "../rb1388/banks_tool",
+    "lm_en.bin": "../rb1388/lm_en.bin",
+    "lm_fi.bin": "../rb1388/lm_fi.bin",
+    "search": "../rb1388/search"
+  },
+  "recorded_native_argv": "CHILDREN.jsonl",
+  "search_freeze": {
+    "bytes": 1932,
+    "path": "results/bankfinish_1396_20261118/SEARCH_FREEZE.json",
+    "sha256": "38a9442b7db1b8d4869afff01aa58376a748eae0b16f42d9eb905661fbd28330"
+  },
+  "timed_outputs_are_clock_dependent": true,
+  "trace_history": "This run resumed via recover using TRACE_FIXED_PREFIX.json. Stage1 now uses the same fixed node counts directly.",
+  "utc": "2026-11-18T02:51:44.673975+00:00",
+  "working_paths": "Use a clean task-owned output directory with a newly authorized clock."
+}
