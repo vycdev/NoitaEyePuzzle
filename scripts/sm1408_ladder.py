@@ -44,7 +44,7 @@ def stage1():
     checkpoint("ENCODING_FREEZE", status="FROZEN", files=list(map(pin, freeze_files)),
                sat=dict(backend="CaDiCaL 3.0, PySAT", seed=1408, proof="binary DRAT",
                         threads=1, baseline_arc_phases=True, internal_restarts="backend defaults",
-                        conflict_chunk=300, decision_chunk=12000),
+                        conflict_chunk=300, decision_chunk="max(12000, 3 * formula.variables)"),
                A="Full-text trie with exact slot-to-glyph permutations and conditional transport. "
                  "Collapse singleton-update edges. Use explicit arc implications for sparse rows "
                  "and linked position bits for dense rows; both directions are constrained.",
@@ -181,7 +181,7 @@ def stage2():
         outputs = {}
         for name, cap in CHECKS:
             case = dict(toy=toy, toy_short=short, card29=card29, fi9=fi, deranged=deranged)[name]
-            tag = f"check_{name}_{variant}"
+            tag = f"check_{name}_{variant}_retry"
             result = run_case(tag, variant, case, case.crib, cap, deadline, 0 if name in exact else 1)
             outputs[name] = result
             if name in exact:
@@ -196,7 +196,7 @@ def stage2():
             else:
                 assert result["certificates"] == 0 and result["status"] == "UNSAT"
         results[variant] = {name: {"status": row["status"], "certificates": row["certificates"],
-                                   "receipt": f"RUN_check_{name}_{variant}.json"}
+                                   "receipt": f"RUN_check_{name}_{variant}_retry.json"}
                             for name, row in outputs.items()}
     checkpoint("STAGE2", status="PASS", results=results, toy_permutations=5040,
                toy_legal_rows=len(legal), toy_exact_keys={name: len(rows) for name, rows in exact.items()},

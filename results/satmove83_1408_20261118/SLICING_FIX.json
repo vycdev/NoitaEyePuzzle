@@ -1,0 +1,34 @@
+{
+  "event": "SLICING_FIX",
+  "utc": "2026-11-18T08:01:21.076722+00:00",
+  "awake_seconds": 1065.071939541027,
+  "status": "FROZEN",
+  "original_commit": "bf224ead9",
+  "old_freeze": {
+    "path": "results/satmove83_1408_20261118/ENCODING_FREEZE.json",
+    "bytes": 4002,
+    "sha256": "404c5a97ad6422eefc64607f9801989ff1533d7524b5f43d32097482c4da203c"
+  },
+  "new_freeze": {
+    "path": "results/satmove83_1408_20261118/ENCODING_FREEZE.json",
+    "bytes": 4032,
+    "sha256": "ef6e023b67cbb725c434042af27c75d5cc75fe989aa15670d363d5536ef7f506"
+  },
+  "earlier_fi9_snapshot": {
+    "path": "generated/sm1408/runs/short_decision_budget/fi9_A.sat.json",
+    "bytes": 17462,
+    "sha256": "56bf7542976d097ba8eb22c54b04dbb1b57bcec4a793aad51fd3d88c47489155"
+  },
+  "snapshot_stats": {
+    "restarts": 0,
+    "conflicts": 2,
+    "decisions": 196740000,
+    "propagations": 638200166
+  },
+  "snapshot_formula": {
+    "variables": 150746,
+    "clauses": 395613,
+    "literals": 1001694
+  },
+  "change": "Scale decision slice to formula size so that easy SAT calls can cross a complete assignment. The original 12000-decision calls repeatedly ended with very few conflicts and no proposal on a 150746-variable exactness control. No clause, phase, or English pilot setting was tuned on English outputs."
+}

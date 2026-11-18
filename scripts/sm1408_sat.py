@@ -419,6 +419,9 @@ def main(variant, input_path, root_path, output_path, seconds, limit):
             checker = Trajectories(case, names, moves) if variant == "B" else None
         solver.set_phases(formula.phases)
         initial = formula.counts()
+        # A limited solve returns to the root. Leave room for a complete
+        # assignment even when a control has many unobserved move variables.
+        decision_budget = max(12000, 3 * formula.variables)
         build_proof_additions, _, _ = binary_proof(solver)
         build_seconds = awake() - started
         keys = []
@@ -449,7 +452,7 @@ def main(variant, input_path, root_path, output_path, seconds, limit):
         snapshot()
         while awake() < deadline:
             solver.conf_budget(300)
-            solver.dec_budget(12000)
+            solver.dec_budget(decision_budget)
             result = solver.solve_limited()
             if result is False:
                 status = "EXHAUSTED" if keys else "UNSAT"

@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "scripts/sm1408_sat.py",
-      "bytes": 19619,
-      "sha256": "c0843063981cc718a1ae0ffaeec8b37c5a7bf7a08f276990e5f2355673413e03"
+      "bytes": 19839,
+      "sha256": "18df66cb8b2c62db2a013f2d1a254ae0d1a80af2a57a5ea8e92ddc843ae3fa61"
     },
     {
       "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/sm1408_ladder.py",
@@ -48,7 +48,7 @@
     "baseline_arc_phases": true,
     "internal_restarts": "backend defaults",
     "conflict_chunk": 300,
-    "decision_chunk": 12000
+    "decision_chunk": "max(12000, 3 * formula.variables)"
   },
   "A": "Full-text trie with exact slot-to-glyph permutations and conditional transport. Collapse singleton-update edges. Use explicit arc implications for sparse rows and linked position bits for dense rows; both directions are constrained.",
   "B": "Incremental SAT over shared names and move arcs. For each proposal walk the glyphs in order of path length, adding up to 12 distinct subset-minimal conflicts from paths that fail between a reset or previous emission and the next read.",
