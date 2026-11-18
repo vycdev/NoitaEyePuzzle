@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-18T13:50:22.308863+00:00",
+  "awake_seconds": 4928.285072874976,
+  "remaining_seconds": 9471.714689207962,
+  "free_bytes": 71680000000,
+  "status": "GRADED",
+  "cases": {
+    "EN_c": {
+      "status": "PRE_WATCHDOG_CHECKPOINT",
+      "receipt": {
+        "path": "results/clause38_1416_20261118/MAIN1_EN_c.json",
+        "bytes": 6535,
+        "sha256": "8c240cf1fdb37d55701e365ad9353372907f8c9d66bb1006ffa29cc5fe3c6bd9"
+      },
+      "checkpoint": {
+        "path": "generated/cl1416/outputs/main1_EN_c.json",
+        "bytes": 92963,
+        "sha256": "7edb29d6436d941156575a25285a1796e82db49d8a1808aa48dbdba91e988cc2"
+      },
+      "snapshot_peak_rss_bytes": 4253401088,
+      "watchdog_peak_rss_bytes": 4332568576,
+      "grading": {
+        "certificates": 3,
+        "all_verified": 3,
+        "certificate_grades": [
+          {
+            "rank": 1,
+            "seconds": 359.82353158306796,
+            "correct": 1025,
+            "total": 1027,
+            "reencrypted": 9,
+            "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2",
+            "all_differences_equivalent": true,
+            "eligible": true,
+            "old4": -1.879238843392551,
+            "S": -1.933531485931955
+          },
+          {
+            "rank": 2,
+            "seconds": 403.1218328330433,
+            "correct": 1025,
+            "total": 1027,
+            "reencrypted": 9,
+            "text_sha256": "bc0a3b8462b4245e7fa125f411ebcbbf904877a5968d895e93abef161ea4e097",
+            "all_differences_equivalent": true,
+            "eligible": true,
+            "old4": -1.8837690834360215,
+            "S": -1.933543864606968
+          },
+          {
+            "rank": 3,
+            "seconds": 404.78774533304386,
+            "correct": 1026,
+            "total": 1027,
+            "reencrypted": 9,
+            "text_sha256": "e2b3f228ad1fae347296bf1475853be8bf41ff35606f70dd63a633ea5b4d8858",
+            "all_differences_equivalent": true,
+            "eligible": true,
+            "old4": -1.8808932718863511,
+            "S": -1.9347991386560375
+          }
+        ],
+        "first": {
+          "rank": 1,
+          "seconds": 359.82353158306796,
+          "correct": 1025,
+          "total": 1027,
+          "reencrypted": 9,
+          "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2",
+          "all_differences_equivalent": true,
+          "eligible": true,
+          "old4": -1.879238843392551,
+          "S": -1.933531485931955
+        },
+        "best_correct": 1026,
+        "R2": {
+          "rank": 1,
+          "seconds": 359.82353158306796,
+          "correct": 1025,
+          "total": 1027,
+          "reencrypted": 9,
+          "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2",
+          "all_differences_equivalent": true,
+          "eligible": true,
+          "old4": -1.879238843392551,
+          "S": -1.933531485931955
+        },
+        "R0_unguarded": null,
+        "R0_guarded": null,
+        "readable_scores": 3
+      }
+    }
+  },
+  "rule": "Use the frozen selectors on complete witnesses in a saved snapshot whose cumulative RSS peak was strictly below the watchdog limit.",
+  "frozen_full_run_grades_preserved": true,
+  "new_solver_calls": 0
+}

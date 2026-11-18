@@ -1,0 +1,157 @@
+{
+  "utc": "2026-11-18T13:49:10.081089+00:00",
+  "awake_seconds": 4856.057513333042,
+  "remaining_seconds": 9543.942078332999,
+  "free_bytes": 72908800000,
+  "status": "UNSAT",
+  "timings": {
+    "tag": "null1_gate_null",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cl1416_pool.py",
+      "solve",
+      "B",
+      "generated/cl1416/inputs/gate_null.txt",
+      "generated/cl1416/inputs/gate_null.root.json",
+      "generated/cl1416/outputs/null1_gate_null.json",
+      "532664.142427458",
+      "20",
+      "531464.942427458"
+    ],
+    "pid": 22766,
+    "cap_seconds": 1200,
+    "launched_utc": "2026-11-18T13:29:09.946038+00:00",
+    "free_bytes_before": 74956800000,
+    "sampled_rss_bytes": 3014836224,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 653.6927148749819,
+    "peak_rss_bytes": 3014852608,
+    "cpu_seconds": 158.469622,
+    "log": {
+      "path": "generated/cl1416/outputs/null1_gate_null.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "raw_output": {
+    "path": "generated/cl1416/outputs/null1_gate_null.json",
+    "bytes": 1620,
+    "sha256": "340379a3d5ae8d96b69a8d824bc474b4233d2b4d484648619802046910b647aa"
+  },
+  "solver": {
+    "status": "UNSAT",
+    "initial_cnf": {
+      "variables": 656128,
+      "clauses": 7071363,
+      "literals": 18184219
+    },
+    "current_cnf": {
+      "variables": 656128,
+      "clauses": 7071363,
+      "literals": 18184219
+    },
+    "topology": {
+      "prefix_decks": 250,
+      "prefix_states": 268,
+      "prefix_links": 249,
+      "emissions": 285,
+      "suffix_links": 9
+    },
+    "elapsed": 653.0683700840455,
+    "solver_startup_seconds": 0.3664882079465315,
+    "build_and_root_seconds": 78.24821187509224,
+    "sat": {
+      "restarts": 956,
+      "conflicts": 16952,
+      "decisions": 55796,
+      "propagations": 174275259
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        37,
+        38,
+        44,
+        38,
+        51,
+        46,
+        44,
+        45,
+        42
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "fixed": {
+      "unsupplied_moves": [
+        4,
+        26
+      ],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        37,
+        38,
+        44,
+        38,
+        51,
+        46,
+        44,
+        45,
+        42
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "complete_sat_models": 0,
+    "rejected_partial_models": 0,
+    "duplicate_text_models": 0,
+    "learned_path_clause_lengths": {},
+    "deepest_model_replay_by_message": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_rss_bytes": 3014852608
+  },
+  "grading": {
+    "certificates": 0,
+    "all_verified": 0,
+    "certificate_grades": [],
+    "first": null,
+    "best_correct": null,
+    "R2": null,
+    "R0_unguarded": null,
+    "R0_guarded": null,
+    "readable_scores": 0
+  }
+}

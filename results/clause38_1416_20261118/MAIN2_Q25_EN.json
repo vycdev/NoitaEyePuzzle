@@ -1,0 +1,155 @@
+{
+  "utc": "2026-11-18T13:29:09.936469+00:00",
+  "awake_seconds": 3655.9190377080813,
+  "remaining_seconds": 10744.080465207924,
+  "free_bytes": 74956800000,
+  "status": "CAPPED",
+  "timings": {
+    "tag": "main2_Q25_EN",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cl1416_pool.py",
+      "solve",
+      "B",
+      "generated/cl1416/inputs/Q25_EN.txt",
+      "generated/cl1416/inputs/Q25_EN.root.json",
+      "generated/cl1416/outputs/main2_Q25_EN.json",
+      "531464.527940500",
+      "20",
+      "529665.327940500"
+    ],
+    "pid": 9025,
+    "cap_seconds": 1800,
+    "launched_utc": "2026-11-18T12:59:10.322504+00:00",
+    "free_bytes_before": 79052800000,
+    "sampled_rss_bytes": 2171895808,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 1799.5741508339997,
+    "peak_rss_bytes": 2171895808,
+    "cpu_seconds": 1200.96791,
+    "log": {
+      "path": "generated/cl1416/outputs/main2_Q25_EN.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "raw_output": {
+    "path": "generated/cl1416/outputs/main2_Q25_EN.json",
+    "bytes": 1638,
+    "sha256": "b5a991c4e524b9bca194cbc62742a0c0e67896dc444d43bb43b29759246820ab"
+  },
+  "solver": {
+    "status": "CAPPED",
+    "initial_cnf": {
+      "variables": 375316,
+      "clauses": 3905430,
+      "literals": 10027385
+    },
+    "current_cnf": {
+      "variables": 375316,
+      "clauses": 3905430,
+      "literals": 10027385
+    },
+    "topology": {
+      "prefix_decks": 129,
+      "prefix_states": 137,
+      "prefix_links": 128,
+      "emissions": 153,
+      "collapsed_suffix_links": 1,
+      "suffix_links": 7
+    },
+    "elapsed": 1799.0391387499403,
+    "solver_startup_seconds": 0.26777879102155566,
+    "build_and_root_seconds": 9.43947099999059,
+    "sat": {
+      "restarts": 21802,
+      "conflicts": 264324,
+      "decisions": 1440068,
+      "propagations": 2818469707
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        24,
+        25,
+        29,
+        25,
+        34,
+        30,
+        29,
+        29,
+        28
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        24,
+        25,
+        29,
+        25,
+        34,
+        30,
+        29,
+        29,
+        28
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "complete_sat_models": 0,
+    "rejected_partial_models": 0,
+    "duplicate_text_models": 0,
+    "learned_path_clause_lengths": {},
+    "deepest_model_replay_by_message": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_rss_bytes": 2171895808
+  },
+  "grading": {
+    "certificates": 0,
+    "all_verified": 0,
+    "certificate_grades": [],
+    "first": null,
+    "best_correct": null,
+    "R2": null,
+    "R0_unguarded": null,
+    "R0_guarded": null,
+    "readable_scores": 0
+  }
+}

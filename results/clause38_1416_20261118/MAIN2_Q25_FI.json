@@ -1,0 +1,202 @@
+{
+  "utc": "2026-11-18T13:29:09.941320+00:00",
+  "awake_seconds": 3655.9238643330755,
+  "remaining_seconds": 10744.075599832926,
+  "free_bytes": 74956800000,
+  "status": "WATCHDOG_MEMORY",
+  "timings": {
+    "tag": "main2_Q25_FI",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cl1416_pool.py",
+      "solve",
+      "B",
+      "generated/cl1416/inputs/Q25_FI.txt",
+      "generated/cl1416/inputs/Q25_FI.root.json",
+      "generated/cl1416/outputs/main2_Q25_FI.json",
+      "531464.529005500",
+      "20",
+      "529665.329005500"
+    ],
+    "pid": 9026,
+    "cap_seconds": 1800,
+    "launched_utc": "2026-11-18T12:59:10.329197+00:00",
+    "free_bytes_before": 79052800000,
+    "sampled_rss_bytes": 4296736768,
+    "watchdog": "memory",
+    "returncode": -9,
+    "reaped": true,
+    "elapsed_seconds": 1220.4402791250031,
+    "peak_rss_bytes": 4296736768,
+    "cpu_seconds": 878.280021,
+    "log": {
+      "path": "generated/cl1416/outputs/main2_Q25_FI.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "raw_output": {
+    "path": "generated/cl1416/outputs/main2_Q25_FI.json",
+    "bytes": 2172,
+    "sha256": "cccfea5381e402979c5c22e63c339ff6594a1bd3f1d9845dda2762eed2dccce5"
+  },
+  "solver": {
+    "status": "CAPPED",
+    "initial_cnf": {
+      "variables": 334613,
+      "clauses": 3420985,
+      "literals": 8759442
+    },
+    "current_cnf": {
+      "variables": 1524145,
+      "clauses": 14108354,
+      "literals": 37362853
+    },
+    "topology": {
+      "prefix_decks": 114,
+      "prefix_states": 137,
+      "prefix_links": 113,
+      "emissions": 577,
+      "collapsed_suffix_links": 3,
+      "suffix_links": 429,
+      "mux_routes": 423
+    },
+    "elapsed": 1192.256472292007,
+    "solver_startup_seconds": 0.2668517080601305,
+    "build_and_root_seconds": 8.228288208018057,
+    "sat": {
+      "restarts": 16626,
+      "conflicts": 272439,
+      "decisions": 1710245,
+      "propagations": 2017996222
+    },
+    "root_fixed": {
+      "unsupplied_moves": [
+        13
+      ],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        25,
+        25,
+        29,
+        25,
+        34,
+        30,
+        29,
+        29,
+        28
+      ],
+      "unknown_text_positions": [
+        [
+          24
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 1
+    },
+    "fixed": {
+      "unsupplied_moves": [
+        4,
+        8,
+        9,
+        11,
+        12,
+        13,
+        18,
+        19,
+        20,
+        21
+      ],
+      "name_slots": 28,
+      "contiguous_text_positions": [
+        27,
+        25,
+        29,
+        32,
+        35,
+        30,
+        29,
+        29,
+        28
+      ],
+      "unknown_text_positions": [
+        [
+          24,
+          25,
+          26
+        ],
+        [],
+        [],
+        [
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        [
+          34
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 11
+    },
+    "complete_sat_models": 2,
+    "rejected_partial_models": 2,
+    "duplicate_text_models": 0,
+    "learned_path_clause_lengths": {
+      "67": 1,
+      "28": 1,
+      "27": 1,
+      "25": 1,
+      "102": 1,
+      "105": 1,
+      "45": 1,
+      "77": 1,
+      "72": 1,
+      "33": 1,
+      "92": 1,
+      "31": 1,
+      "52": 1,
+      "58": 1,
+      "21": 1,
+      "37": 1
+    },
+    "deepest_model_replay_by_message": [
+      77,
+      53,
+      107,
+      101,
+      66,
+      99,
+      78,
+      119,
+      97
+    ],
+    "peak_rss_bytes": 4180688896
+  },
+  "grading": {
+    "certificates": 0,
+    "all_verified": 0,
+    "certificate_grades": [],
+    "first": null,
+    "best_correct": null,
+    "R2": null,
+    "R0_unguarded": null,
+    "R0_guarded": null,
+    "readable_scores": 0
+  }
+}

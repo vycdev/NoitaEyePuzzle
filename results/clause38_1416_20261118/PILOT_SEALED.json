@@ -1,0 +1,85 @@
+{
+  "utc": "2026-11-18T12:51:36.663724+00:00",
+  "awake_seconds": 1402.6577449169708,
+  "remaining_seconds": 12997.341286332929,
+  "free_bytes": 79052800000,
+  "status": "SEALED",
+  "outputs": {
+    "pilot_EN_a": {
+      "path": "generated/cl1416/outputs/pilot_EN_a.json",
+      "bytes": 599728,
+      "sha256": "1379cba8f2c51d211555c1645541d5f8798b8ee4d711e7d31a7efb780e822872"
+    },
+    "pilot_EN_c": {
+      "path": "generated/cl1416/outputs/pilot_EN_c.json",
+      "bytes": 93050,
+      "sha256": "664c7af12c5261f1e067299dacc50cf1f15b81ec5b3000f3774de912b5afa84d"
+    }
+  },
+  "timing": {
+    "pilot_EN_a": {
+      "tag": "pilot_EN_a",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cl1416_pool.py",
+        "solve",
+        "B",
+        "generated/cl1416/inputs/EN_a.txt",
+        "generated/cl1416/inputs/EN_a.root.json",
+        "generated/cl1416/outputs/pilot_EN_a.json",
+        "529210.760225583",
+        "20",
+        "528611.560225583"
+      ],
+      "pid": 8486,
+      "cap_seconds": 600,
+      "launched_utc": "2026-11-18T12:41:36.549070+00:00",
+      "free_bytes_before": 79052800000,
+      "sampled_rss_bytes": 3919577088,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 478.7343436660012,
+      "peak_rss_bytes": 3919593472,
+      "cpu_seconds": 431.43066899999997,
+      "log": {
+        "path": "generated/cl1416/outputs/pilot_EN_a.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "pilot_EN_c": {
+      "tag": "pilot_EN_c",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cl1416_pool.py",
+        "solve",
+        "B",
+        "generated/cl1416/inputs/EN_c.txt",
+        "generated/cl1416/inputs/EN_c.root.json",
+        "generated/cl1416/outputs/pilot_EN_c.json",
+        "529210.760749375",
+        "20",
+        "528611.560749375"
+      ],
+      "pid": 8487,
+      "cap_seconds": 600,
+      "launched_utc": "2026-11-18T12:41:36.557056+00:00",
+      "free_bytes_before": 79052800000,
+      "sampled_rss_bytes": 4249092096,
+      "watchdog": "time",
+      "returncode": -9,
+      "reaped": true,
+      "elapsed_seconds": 600.0998858750099,
+      "peak_rss_bytes": 4249092096,
+      "cpu_seconds": 548.313592,
+      "log": {
+        "path": "generated/cl1416/outputs/pilot_EN_c.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

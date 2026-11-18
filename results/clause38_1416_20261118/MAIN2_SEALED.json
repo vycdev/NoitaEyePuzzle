@@ -1,0 +1,85 @@
+{
+  "utc": "2026-11-18T13:29:09.909922+00:00",
+  "awake_seconds": 3655.8924997920403,
+  "remaining_seconds": 10744.104077375028,
+  "free_bytes": 74956800000,
+  "status": "SEALED",
+  "outputs": {
+    "main2_Q25_EN": {
+      "path": "generated/cl1416/outputs/main2_Q25_EN.json",
+      "bytes": 1638,
+      "sha256": "b5a991c4e524b9bca194cbc62742a0c0e67896dc444d43bb43b29759246820ab"
+    },
+    "main2_Q25_FI": {
+      "path": "generated/cl1416/outputs/main2_Q25_FI.json",
+      "bytes": 2172,
+      "sha256": "cccfea5381e402979c5c22e63c339ff6594a1bd3f1d9845dda2762eed2dccce5"
+    }
+  },
+  "timing": {
+    "main2_Q25_FI": {
+      "tag": "main2_Q25_FI",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cl1416_pool.py",
+        "solve",
+        "B",
+        "generated/cl1416/inputs/Q25_FI.txt",
+        "generated/cl1416/inputs/Q25_FI.root.json",
+        "generated/cl1416/outputs/main2_Q25_FI.json",
+        "531464.529005500",
+        "20",
+        "529665.329005500"
+      ],
+      "pid": 9026,
+      "cap_seconds": 1800,
+      "launched_utc": "2026-11-18T12:59:10.329197+00:00",
+      "free_bytes_before": 79052800000,
+      "sampled_rss_bytes": 4296736768,
+      "watchdog": "memory",
+      "returncode": -9,
+      "reaped": true,
+      "elapsed_seconds": 1220.4402791250031,
+      "peak_rss_bytes": 4296736768,
+      "cpu_seconds": 878.280021,
+      "log": {
+        "path": "generated/cl1416/outputs/main2_Q25_FI.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "main2_Q25_EN": {
+      "tag": "main2_Q25_EN",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cl1416_pool.py",
+        "solve",
+        "B",
+        "generated/cl1416/inputs/Q25_EN.txt",
+        "generated/cl1416/inputs/Q25_EN.root.json",
+        "generated/cl1416/outputs/main2_Q25_EN.json",
+        "531464.527940500",
+        "20",
+        "529665.327940500"
+      ],
+      "pid": 9025,
+      "cap_seconds": 1800,
+      "launched_utc": "2026-11-18T12:59:10.322504+00:00",
+      "free_bytes_before": 79052800000,
+      "sampled_rss_bytes": 2171895808,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 1799.5741508339997,
+      "peak_rss_bytes": 2171895808,
+      "cpu_seconds": 1200.96791,
+      "log": {
+        "path": "generated/cl1416/outputs/main2_Q25_EN.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}
