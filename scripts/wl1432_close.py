@@ -52,7 +52,8 @@ def child_receipts():
         for path in sorted(OUT.glob(f"{kind}_*.json")):
             path.replace(archive / path.name)
     entries = []
-    for directory in (archive, WORK / "preflight", WORK / "preflight_high_known"):
+    for directory in (archive, WORK / "preflight", WORK / "preflight_watchdog",
+                      WORK / "preflight_high_known"):
         for start in sorted(directory.glob("LAUNCH_*.json")):
             tag = start.stem.removeprefix("LAUNCH_")
             reap = directory / f"CHILD_{tag}.json"
@@ -159,9 +160,13 @@ def write_report(stage0, stage2, stage3, summary, tracked, next_task, children):
              f"[Freeze]({RECEIPTS}FREEZE.json) · [Panel receipt]({RECEIPTS}STAGE3.json)", "",
              HEADER, tracked, ""]
     start = current("START")
+    missing = children["launched"] - children["reaped"]
+    reap_note = (f"The first watchdog left {missing} preflight calls without controller reap receipts. "
+                 "The final reruns of both reachability checks were reaped. " if missing else "")
     text += [
         f"Started {start['start_utc']} with {start['initial_free_bytes']/2**30:.1f} GiB free. "
-        f"Reaped {children['reaped']} of {children['launched']} timed children. The launch floor was "
+        f"Recorded {children['reaped']} reaps for {children['launched']} timed launches. "
+        f"{reap_note}The launch floor was "
         "6 GiB, the memory watchdog 4 GiB and the spill limit 15 GiB per child. The practice result "
         "earns zero owner-gate credit. "
         f"[Child receipts]({RECEIPTS}CHILDREN.json)", "", f"NEXT: {next_task}"]
