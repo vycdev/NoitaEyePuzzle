@@ -1,0 +1,344 @@
+{
+  "a": 27,
+  "awake_seconds": 910.7606913330383,
+  "cases": [
+    {
+      "author": "Cecil Roberts",
+      "book": 75969,
+      "case": "Q25_EN",
+      "key_seed": 140629000,
+      "language": "en",
+      "original_year": "1923",
+      "pool_seeds": [
+        140650000,
+        140650001,
+        140650002,
+        140650003,
+        140650004,
+        140650005
+      ],
+      "text_seed_candidates": 16,
+      "text_seed_start": 140625000,
+      "title": "Scissors",
+      "title_aliases": [
+        "Scissors: A novel of youth"
+      ]
+    },
+    {
+      "author": "Aino Malmberg",
+      "book": 76313,
+      "case": "Q25_FI",
+      "key_seed": 140629001,
+      "language": "fi",
+      "original_year": "1927",
+      "pool_seeds": [
+        140650100,
+        140650101,
+        140650102,
+        140650103,
+        140650104,
+        140650105
+      ],
+      "text_seed_candidates": 16,
+      "text_seed_start": 140625100,
+      "title": "Voimatonta v\u00e4ke\u00e4",
+      "title_aliases": []
+    }
+  ],
+  "command": "python -B scripts/bb1406_outlook.py run",
+  "design": {
+    "bytes": 5839,
+    "path": "results/bankbuild_1406_20261118/DESIGN_FREEZE.json",
+    "sha256": "f3a38b05b605a4b8e6aa71bec4ef69cdedcbf96907526ad4ecbc62a33a47989b"
+  },
+  "draw_rule": "Use the initial text seed plus the first offset with valid geometry, without evaluating a bank.",
+  "frozen_1388": {
+    "bytes": 2857,
+    "path": "results/bankrebuild_1388_20261117/FROZEN_BUILDER_PINS.json",
+    "sha256": "2a13375c8c55a9e32a661467e598961a400eb834595a467dff0263074876b1da"
+  },
+  "geometry": {
+    "bytes": 252692,
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "known_prefixes": [
+    24,
+    25,
+    29,
+    25,
+    34,
+    30,
+    29,
+    29,
+    28
+  ],
+  "law": "L1249",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "n": 29,
+  "pool_caps": [
+    1200,
+    1200,
+    1200,
+    600,
+    600,
+    600
+  ],
+  "rosters": [
+    {
+      "bytes": 5860,
+      "path": "results/guard38_1404_20261118/CALIBRATION_SOURCES.json",
+      "sha256": "5dd88f1e28677a7c124487beee69df2d864cccf83679d1d7844fbb88335ff696"
+    },
+    {
+      "bytes": 6074,
+      "path": "results/guard38_1404_20261118/FRESH_SOURCES.json",
+      "sha256": "0b7947f9d72b1a0e98a8f111efbaa3699b36b9ef753e36c72d2247bce369736c"
+    },
+    {
+      "bytes": 64026,
+      "path": "results/freshgate716_1389_20261117/USED_WORKS.json",
+      "sha256": "e18a8bd76e10ce5aae64c6383184c3259100f659b9e9892bed438fd4bee15511"
+    },
+    {
+      "bytes": 4908,
+      "path": "results/freshgate716_1389_20261117/FRESH_CHOICE.json",
+      "sha256": "3490fdfeb1b6cc44e8058f28e8fb13426d80fa77865b6f6bba26b8456c59b8a0"
+    },
+    {
+      "bytes": 8275,
+      "path": "results/freshgate716b_1398_20261118/FRESH_CHOICE.json",
+      "sha256": "5341eaf29e1d872d66c34f3827b7319114aababcea1f8bf1a8048f809c0be835"
+    },
+    {
+      "bytes": 4779,
+      "path": "results/confsel_1356_20261117/FRESH_SOURCES.json",
+      "sha256": "01c288aa2fb0f271bef8f6b8965e93fe8dcdb948c3bbca7b460e794212a4970f"
+    },
+    {
+      "bytes": 2703,
+      "path": "results/bank2_1358_20261117/FRESH_SOURCE_SELECTION.json",
+      "sha256": "2458f9109e82f76e2328c2c0d91551182773f64d03577924f37444a4328ff179"
+    },
+    {
+      "bytes": 68674,
+      "path": "results/rowgate_1351_20261117/SOURCES.json",
+      "sha256": "0b5971bd0da856af4070458632b1900ee7305b8106f866921fe0a1fdc9eac68a"
+    },
+    {
+      "bytes": 6029,
+      "path": "results/tctime_1298_20261111/PROTOCOL.json",
+      "sha256": "fe62e0cea681081fc103d4a11c8ece8561b5a14657d60b042afcee1f94ef3455"
+    },
+    {
+      "bytes": 4696,
+      "path": "results/rung716_1346_20261117/PROTOCOL.json",
+      "sha256": "00e44682f0aada49b3fc36a20d179a4d62c5e21bc5ddff0bb113662fa844ae32"
+    },
+    {
+      "bytes": 14928,
+      "path": "results/tcladder_1283_20261110/SOURCES.json",
+      "sha256": "87212112776e0d049776955d556ba6ee84d5a3cb9fccdbd2908d212e755ccf4a"
+    },
+    {
+      "bytes": 6713,
+      "path": "results/lmbest_1370_20261117/S_FREEZE.json",
+      "sha256": "9dc00d58c1e6e42419a2fab2f9f41207046dd8a29f6bc3b847626ad94dd7c077"
+    }
+  ],
+  "runtime": [
+    {
+      "bytes": 96504,
+      "path": "generated/rb1388/search",
+      "sha256": "a90c465737f9954d8e80fa9544ddbcf3a50cc87503edd792f35f6e9814540fba"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rb1388/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rb1388/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119992,
+      "path": "generated/bp1400/banks_tool",
+      "sha256": "fb61b4377db28ce379503b772bd0959c8f1d12c80dc5c871dbcc21f7218df786"
+    },
+    {
+      "bytes": 117864,
+      "path": "generated/bb1406/expand",
+      "sha256": "374cc212b1d7ca9022b43441578b43d90cc4996cf49116e478ac6b060e4b56c5"
+    },
+    {
+      "bytes": 162328,
+      "path": "generated/bb1406/condition",
+      "sha256": "c83b8a644531f7aff9550f73cf637210841772e09c759f28d1ed34e028e8b654"
+    }
+  ],
+  "sources": [
+    {
+      "bytes": 14253,
+      "path": "scripts/bb1406_outlook.py",
+      "sha256": "7e6a586f103d355f1d8f1333dd5be6c52ef9372fab964fbe10f06dd7f6abfb22"
+    },
+    {
+      "bytes": 11515,
+      "path": "scripts/bp1400_build.py",
+      "sha256": "c4bc5dc247d68ab714220f0609242440a578065146dafc31f3b88e5645f7183d"
+    },
+    {
+      "bytes": 24825,
+      "path": "scripts/bp1400_run.py",
+      "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/tt1298_child.py",
+      "sha256": "85dcb32be1b095cc159f8f90571c33618a3358ffe201cc9f64c5672431c399c3"
+    },
+    {
+      "bytes": 3490,
+      "path": "scripts/tq1283_child.py",
+      "sha256": "0772e5a52620b4b26df69af9e159e39689f35509f0cfe18b28f078b7ed5e2abf"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 5252,
+      "path": "scripts/b2_1358_banks.cpp",
+      "sha256": "de8585b4d7ce749544c2c705307f6cb68a2dd3db10aa1ba54b0ff41e3f56ed8e"
+    },
+    {
+      "bytes": 2974,
+      "path": "scripts/rp1348_names.cpp",
+      "sha256": "48d3702d3aa42687ca1fcabc21d5d79cc9f560ec050b5b6568fdb8f53729ead3"
+    },
+    {
+      "bytes": 11632,
+      "path": "scripts/tt1298_search.cpp",
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "bytes": 35575,
+      "path": "scripts/fb1385_refill.cpp",
+      "sha256": "72ed035eaf90257c35bd147ba9f9ce92d9334f098a86e23c69de9d7987d42aa8"
+    },
+    {
+      "bytes": 1471,
+      "path": "scripts/fb1385_support.h",
+      "sha256": "2118aa520c67cb55526b72c44e0e478f94ae6f45d7bdcfd453d256835ed3f346"
+    },
+    {
+      "bytes": 29111,
+      "path": "scripts/ng1381_run.py",
+      "sha256": "d3a2a70210ad0ef5b1d62da900b9c8670aed7868806c964df6901d9f74dfcd31"
+    },
+    {
+      "bytes": 24825,
+      "path": "scripts/bp1400_run.py",
+      "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+    },
+    {
+      "bytes": 11515,
+      "path": "scripts/bp1400_build.py",
+      "sha256": "c4bc5dc247d68ab714220f0609242440a578065146dafc31f3b88e5645f7183d"
+    },
+    {
+      "bytes": 2974,
+      "path": "scripts/gd1404_guard.py",
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "bytes": 33211,
+      "path": "scripts/mc1383_run.py",
+      "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+    },
+    {
+      "bytes": 15101,
+      "path": "scripts/fb1385_run.py",
+      "sha256": "76c867b13790dae1ce041b4a12b6095be9ceb46075ba29d98a67e937c9e1d826"
+    },
+    {
+      "bytes": 3490,
+      "path": "scripts/tq1283_child.py",
+      "sha256": "0772e5a52620b4b26df69af9e159e39689f35509f0cfe18b28f078b7ed5e2abf"
+    },
+    {
+      "bytes": 14474,
+      "path": "scripts/ln1350_run.py",
+      "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+    },
+    {
+      "bytes": 20488,
+      "path": "scripts/rb1388_run.py",
+      "sha256": "66aae61a4471f8d28786d6fdd3d5bbc5eb70a7ad99e60a35a4823b0bbe79411f"
+    },
+    {
+      "bytes": 33158,
+      "path": "scripts/lb1370_run.py",
+      "sha256": "5052a14941fb18f9a887758900877395d6a894e05635796fce793674659a6ae6"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 19313,
+      "path": "scripts/bb1406_run.py",
+      "sha256": "222630e766af8a8cd3d59d580bc8a8d50371181cf3f1e7891633c717551a31ed"
+    },
+    {
+      "bytes": 3383,
+      "path": "scripts/bb1406_expand.cpp",
+      "sha256": "02c6490fd2dd2aca433ca91e2bed89f59735fe301199e8d8e76a6a7f7d7a00e7"
+    },
+    {
+      "bytes": 3494,
+      "path": "scripts/bb1406_probe.cpp",
+      "sha256": "559d2725843dddc039be21e1ae58a18d9daf3f34e23739b400e31a7bc647165f"
+    }
+  ],
+  "stage2": {
+    "bytes": 55318,
+    "path": "results/bankbuild_1406_20261118/STAGE2.json",
+    "sha256": "aab48249bbc8723ede42cd7e6b83d7a2dae69f0802e4162e65d9d816b93f3bf8"
+  },
+  "status": "FROZEN_BEFORE_25_PERCENT_GENERATION",
+  "threads_per_worker": 1,
+  "use": "Retention only. No decoder or fresh gate.",
+  "utc": "2026-11-18T06:56:35.727506+00:00",
+  "variant": "bridge",
+  "workers": 2
+}
