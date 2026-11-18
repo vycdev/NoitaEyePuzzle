@@ -1,0 +1,224 @@
+{
+  "utc": "2026-11-18T16:56:56.898586+00:00",
+  "awake_seconds": 10850.834270082996,
+  "remaining_seconds": 3549.165210959036,
+  "free_bytes": 96665600000,
+  "status": "CAPPED",
+  "timing": {
+    "tag": "nulls_Q25_null",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cn1420_pool.py",
+      "solve",
+      "B",
+      "generated/cn1420/inputs/Q25_null.txt",
+      "generated/cl1416/inputs/Q25_null.root.json",
+      "generated/cn1420/outputs/nulls_Q25_null.json",
+      "543928.034200041",
+      "50",
+      "542728.834200041",
+      "adaptive"
+    ],
+    "pid": 60362,
+    "cap_seconds": 1200,
+    "launched_utc": "2026-11-18T16:36:53.908834+00:00",
+    "free_bytes_before": 95027200000,
+    "sampled_rss_bytes": 2141945856,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 1199.4745389170712,
+    "peak_rss_bytes": 2141945856,
+    "cpu_seconds": 986.988515,
+    "log": {
+      "path": "generated/cn1420/outputs/nulls_Q25_null.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "output": {
+    "path": "generated/cn1420/outputs/nulls_Q25_null.json",
+    "bytes": 2995,
+    "sha256": "d19fcf7cb36f299b796cf0aafc53fb6e790512e01727757b5d55f36415b36f3a"
+  },
+  "solver": {
+    "status": "CAPPED",
+    "initial_cnf": {
+      "variables": 375316,
+      "clauses": 3905430,
+      "literals": 10027385
+    },
+    "current_cnf": {
+      "variables": 375316,
+      "clauses": 3905430,
+      "literals": 10027385
+    },
+    "topology": {
+      "prefix_decks": 129,
+      "prefix_states": 137,
+      "prefix_links": 128,
+      "emissions": 153,
+      "collapsed_suffix_links": 1,
+      "suffix_links": 7
+    },
+    "elapsed": 1198.9403198329965,
+    "initial_families": {
+      "key_and_root": {
+        "variables": 66091,
+        "clauses": 169242,
+        "literals": 428651
+      },
+      "prefix_deck": {
+        "variables": 267138,
+        "clauses": 527421,
+        "literals": 1223772
+      },
+      "prefix_transport": {
+        "clauses": 3129172,
+        "literals": 8163786,
+        "variables": 39663
+      },
+      "emissions": {
+        "variables": 469,
+        "clauses": 1685,
+        "literals": 3591
+      },
+      "suffix_transport": {
+        "variables": 1955,
+        "clauses": 77910,
+        "literals": 207585
+      }
+    },
+    "families": {
+      "key_and_root": {
+        "variables": 66091,
+        "clauses": 169242,
+        "literals": 428651
+      },
+      "prefix_deck": {
+        "variables": 267138,
+        "clauses": 527421,
+        "literals": 1223772
+      },
+      "prefix_transport": {
+        "clauses": 3129172,
+        "literals": 8163786,
+        "variables": 39663
+      },
+      "emissions": {
+        "variables": 469,
+        "clauses": 1685,
+        "literals": 3591
+      },
+      "suffix_transport": {
+        "variables": 1955,
+        "clauses": 77910,
+        "literals": 207585
+      }
+    },
+    "native_clauses": {
+      "irredundant": 3732755,
+      "redundant": 75997
+    },
+    "policy": {
+      "mode": "adaptive",
+      "predicted_stock_bytes": 888105160,
+      "stock_ceiling_bytes": 1520435200,
+      "sparse_prefix": false,
+      "stock_suffix_links": 448
+    },
+    "solver_startup_seconds": 0.33068033400923014,
+    "build_and_root_seconds": 26.80930041591637,
+    "sat": {
+      "restarts": 18821,
+      "conflicts": 213634,
+      "decisions": 1324262,
+      "propagations": 2279695431
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        24,
+        25,
+        29,
+        25,
+        34,
+        30,
+        29,
+        29,
+        28
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        24,
+        25,
+        29,
+        25,
+        34,
+        30,
+        29,
+        29,
+        28
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "complete_sat_models": 0,
+    "rejected_partial_models": 0,
+    "duplicate_text_models": 0,
+    "learned_path_clause_lengths": {},
+    "deepest_model_replay_by_message": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_rss_bytes": 2141945856
+  },
+  "text_hashes": [],
+  "grading": {
+    "certificates": 0,
+    "all_verified": 0,
+    "certificate_grades": [],
+    "first": null,
+    "best_correct": null,
+    "R2": null,
+    "R0_unguarded": null,
+    "R0_guarded": null,
+    "readable_scores": 0
+  },
+  "known": 253,
+  "peak_bytes": 2141945856
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-18",
+  "step": 1420,
+  "solver": "Adaptive compact CaDiCaL",
+  "version": {
+    "model": "L1249",
+    "cards": 29,
+    "python_sat": "1.9.dev17",
+    "seed": 1409
+  },
+  "known_letters": {
+    "three_eighths": 385,
+    "quarter": 253,
+    "total": 1027
+  },
+  "result": {
+    "three_eighths_returns": {
+      "R2": 1,
+      "R0_guarded": 1
+    },
+    "quarter_certificates": {
+      "Q25_FI": 0,
+      "Q25_EN": 0
+    },
+    "null_clean": {
+      "gate_null": true,
+      "Q25_null": true
+    },
+    "handoff": "NO_HANDOFF"
+  },
+  "budget": {
+    "pilot": 900,
+    "three_eighths": 1800,
+    "quarter": 2400,
+    "nulls": 1200,
+    "unit": "awake seconds per case",
+    "peak_bytes_per_child": 4294967296
+  }
+}

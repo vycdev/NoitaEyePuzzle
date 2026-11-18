@@ -1,0 +1,96 @@
+{
+  "utc": "2026-11-18T16:36:53.893040+00:00",
+  "awake_seconds": 9647.837407500017,
+  "remaining_seconds": 4752.161436625058,
+  "free_bytes": 95027200000,
+  "status": "SEALED_PRACTICE_OUTPUTS",
+  "rows": {
+    "Q25_FI": {
+      "status": "WATCHDOG_MEMORY",
+      "timing": {
+        "tag": "quarter_Q25_FI",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cn1420_pool.py",
+          "solve",
+          "B",
+          "generated/cn1420/inputs/Q25_FI.txt",
+          "generated/cl1416/inputs/Q25_FI.root.json",
+          "generated/cn1420/outputs/quarter_Q25_FI.json",
+          "542728.684111500",
+          "50",
+          "540329.484111500",
+          "adaptive"
+        ],
+        "pid": 58855,
+        "cap_seconds": 2400,
+        "launched_utc": "2026-11-18T15:56:54.540623+00:00",
+        "free_bytes_before": 20643840000,
+        "sampled_rss_bytes": 4343087104,
+        "watchdog": "memory",
+        "saved_before_kill": {
+          "path": "generated/cn1420/outputs/quarter_Q25_FI.watchdog.json",
+          "bytes": 3706,
+          "sha256": "0a5215fc13db34b8e5c487f13063a82be959a39bc6a7cc6c91a85b07f45dcf94"
+        },
+        "returncode": -9,
+        "reaped": true,
+        "elapsed_seconds": 1060.8291582920356,
+        "peak_rss_bytes": 4343087104,
+        "cpu_seconds": 939.001435,
+        "log": {
+          "path": "generated/cn1420/outputs/quarter_Q25_FI.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cn1420/outputs/quarter_Q25_FI.watchdog.json",
+        "bytes": 3706,
+        "sha256": "0a5215fc13db34b8e5c487f13063a82be959a39bc6a7cc6c91a85b07f45dcf94"
+      }
+    },
+    "Q25_EN": {
+      "status": "CAPPED",
+      "timing": {
+        "tag": "quarter_Q25_EN",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cn1420_pool.py",
+          "solve",
+          "B",
+          "generated/cn1420/inputs/Q25_EN.txt",
+          "generated/cl1416/inputs/Q25_EN.root.json",
+          "generated/cn1420/outputs/quarter_Q25_EN.json",
+          "542728.685164041",
+          "50",
+          "540329.485164041",
+          "adaptive"
+        ],
+        "pid": 58856,
+        "cap_seconds": 2400,
+        "launched_utc": "2026-11-18T15:56:54.548802+00:00",
+        "free_bytes_before": 20643840000,
+        "sampled_rss_bytes": 2310799360,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 2399.3282958329655,
+        "peak_rss_bytes": 2310995968,
+        "cpu_seconds": 2164.4653710000002,
+        "log": {
+          "path": "generated/cn1420/outputs/quarter_Q25_EN.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cn1420/outputs/quarter_Q25_EN.json",
+        "bytes": 2995,
+        "sha256": "3231047b3eddccc08ff5095a8980858389ac7d3182d66c75a31388a6b128f301"
+      }
+    }
+  }
+}

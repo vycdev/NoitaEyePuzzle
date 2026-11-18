@@ -1,0 +1,96 @@
+{
+  "utc": "2026-11-18T15:26:54.231210+00:00",
+  "awake_seconds": 5448.196917666006,
+  "remaining_seconds": 8951.801951125031,
+  "free_bytes": 63488000000,
+  "status": "SEALED_PRACTICE_OUTPUTS",
+  "rows": {
+    "EN_c": {
+      "status": "WATCHDOG_TIME",
+      "timing": {
+        "tag": "main38a_EN_c",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cn1420_pool.py",
+          "solve",
+          "B",
+          "generated/cn1420/inputs/EN_c.txt",
+          "generated/cl1416/inputs/EN_c.root.json",
+          "generated/cn1420/outputs/main38a_EN_c.json",
+          "538528.244604500",
+          "50",
+          "536729.044604500",
+          "adaptive"
+        ],
+        "pid": 52474,
+        "cap_seconds": 1800,
+        "launched_utc": "2026-11-18T14:56:54.078070+00:00",
+        "free_bytes_before": 70041600000,
+        "sampled_rss_bytes": 4283056128,
+        "watchdog": "time",
+        "saved_before_kill": {
+          "path": "generated/cn1420/outputs/main38a_EN_c.watchdog.json",
+          "bytes": 1288613,
+          "sha256": "a26e6ef116ddc39db33b034dfeffa62c406d43870cba85301089e0e445e0f0fe"
+        },
+        "returncode": -9,
+        "reaped": true,
+        "elapsed_seconds": 1800.0823258330347,
+        "peak_rss_bytes": 4294049792,
+        "cpu_seconds": 1457.514242,
+        "log": {
+          "path": "generated/cn1420/outputs/main38a_EN_c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cn1420/outputs/main38a_EN_c.watchdog.json",
+        "bytes": 1288613,
+        "sha256": "a26e6ef116ddc39db33b034dfeffa62c406d43870cba85301089e0e445e0f0fe"
+      }
+    },
+    "EN_a": {
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "tag": "main38a_EN_a",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cn1420_pool.py",
+          "solve",
+          "B",
+          "generated/cn1420/inputs/EN_a.txt",
+          "generated/cl1416/inputs/EN_a.root.json",
+          "generated/cn1420/outputs/main38a_EN_a.json",
+          "538528.245191000",
+          "50",
+          "536729.045191000",
+          "adaptive"
+        ],
+        "pid": 52475,
+        "cap_seconds": 1800,
+        "launched_utc": "2026-11-18T14:56:54.094200+00:00",
+        "free_bytes_before": 70041600000,
+        "sampled_rss_bytes": 2457862144,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 493.5498905000277,
+        "peak_rss_bytes": 2457862144,
+        "cpu_seconds": 329.349228,
+        "log": {
+          "path": "generated/cn1420/outputs/main38a_EN_a.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cn1420/outputs/main38a_EN_a.json",
+        "bytes": 1497043,
+        "sha256": "6ace8a6887fd840aa56c7d2598fce3b526f0f97a29125c41b9057cd34bd29494"
+      }
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "utc": "2026-11-18T16:56:56.893485+00:00",
+  "awake_seconds": 10850.829164874973,
+  "remaining_seconds": 3549.170462750015,
+  "free_bytes": 96665600000,
+  "status": "UNSAT",
+  "timing": {
+    "tag": "nulls_gate_null",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cn1420_pool.py",
+      "solve",
+      "B",
+      "generated/cn1420/inputs/gate_null.txt",
+      "generated/cl1416/inputs/gate_null.root.json",
+      "generated/cn1420/outputs/nulls_gate_null.json",
+      "543928.032595875",
+      "50",
+      "542728.832595875",
+      "adaptive"
+    ],
+    "pid": 60361,
+    "cap_seconds": 1200,
+    "launched_utc": "2026-11-18T16:36:53.901431+00:00",
+    "free_bytes_before": 95027200000,
+    "sampled_rss_bytes": 2347745280,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 230.73287837498356,
+    "peak_rss_bytes": 2348335104,
+    "cpu_seconds": 162.424083,
+    "log": {
+      "path": "generated/cn1420/outputs/nulls_gate_null.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "output": {
+    "path": "generated/cn1420/outputs/nulls_gate_null.json",
+    "bytes": 3032,
+    "sha256": "13e41f9c992f51fa8a3742dbe76cb08e5e5fdd8d1a6c44c104fea43d3d18f3b1"
+  },
+  "solver": {
+    "status": "UNSAT",
+    "initial_cnf": {
+      "variables": 617469,
+      "clauses": 3858827,
+      "literals": 9840440
+    },
+    "current_cnf": {
+      "variables": 617469,
+      "clauses": 3858827,
+      "literals": 9840440
+    },
+    "topology": {
+      "prefix_decks": 250,
+      "prefix_states": 268,
+      "prefix_links": 249,
+      "sparse_prefix_links": 249,
+      "emissions": 285,
+      "suffix_links": 9
+    },
+    "elapsed": 230.20942679210566,
+    "initial_families": {
+      "key_and_root": {
+        "variables": 63104,
+        "clauses": 161691,
+        "literals": 408972
+      },
+      "prefix_deck": {
+        "variables": 518933,
+        "clauses": 1024526,
+        "literals": 2377178
+      },
+      "prefix_transport": {
+        "variables": 33650,
+        "clauses": 2611213,
+        "literals": 6872766
+      },
+      "suffix_transport": {
+        "variables": 1305,
+        "clauses": 59480,
+        "literals": 177465
+      },
+      "emissions": {
+        "variables": 477,
+        "clauses": 1917,
+        "literals": 4059
+      }
+    },
+    "families": {
+      "key_and_root": {
+        "variables": 63104,
+        "clauses": 161691,
+        "literals": 408972
+      },
+      "prefix_deck": {
+        "variables": 518933,
+        "clauses": 1024526,
+        "literals": 2377178
+      },
+      "prefix_transport": {
+        "variables": 33650,
+        "clauses": 2611213,
+        "literals": 6872766
+      },
+      "suffix_transport": {
+        "variables": 1305,
+        "clauses": 59480,
+        "literals": 177465
+      },
+      "emissions": {
+        "variables": 477,
+        "clauses": 1917,
+        "literals": 4059
+      }
+    },
+    "native_clauses": {
+      "irredundant": 2486364,
+      "redundant": 3308
+    },
+    "policy": {
+      "mode": "adaptive",
+      "predicted_stock_bytes": 1605141055,
+      "stock_ceiling_bytes": 1520435200,
+      "sparse_prefix": true,
+      "stock_suffix_links": 192
+    },
+    "solver_startup_seconds": 0.33363316592294723,
+    "build_and_root_seconds": 32.991764209000394,
+    "sat": {
+      "restarts": 1182,
+      "conflicts": 30012,
+      "decisions": 117071,
+      "propagations": 287204039
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        37,
+        38,
+        44,
+        38,
+        51,
+        46,
+        44,
+        45,
+        42
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "fixed": {
+      "unsupplied_moves": [
+        4,
+        13,
+        17,
+        26
+      ],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        37,
+        38,
+        44,
+        38,
+        51,
+        46,
+        44,
+        45,
+        42
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "complete_sat_models": 0,
+    "rejected_partial_models": 0,
+    "duplicate_text_models": 0,
+    "learned_path_clause_lengths": {},
+    "deepest_model_replay_by_message": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_rss_bytes": 2348335104
+  },
+  "text_hashes": [],
+  "grading": {
+    "certificates": 0,
+    "all_verified": 0,
+    "certificate_grades": [],
+    "first": null,
+    "best_correct": null,
+    "R2": null,
+    "R0_unguarded": null,
+    "R0_guarded": null,
+    "readable_scores": 0
+  },
+  "known": 385,
+  "peak_bytes": 2348335104
+}
