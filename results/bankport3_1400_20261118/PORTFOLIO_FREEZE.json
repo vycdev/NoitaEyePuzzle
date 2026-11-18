@@ -1,0 +1,51 @@
+{
+  "R0_strict_gap": 0.00533242767891994,
+  "awake_seconds": 287.7170931249857,
+  "beam_args": [
+    "--freq-order",
+    "--domains",
+    "same sealed domains"
+  ],
+  "beam_inputs": "Same bank, domains, models and packet. Only the frozen beam width differs.",
+  "beam_order": [
+    "original",
+    "wider"
+  ],
+  "cap_rule": "Include complete native certificate records stamped at or before the cap. Kill and reap at the watchdog cap.",
+  "concurrent": true,
+  "controls": "EN_a and FI0 must match exact historical text hashes. Null passes if no selected text reaches the floor.",
+  "equivalence": "Returned and planted legal keys independently re-encrypt their texts to all nine identical ciphertexts.",
+  "input_order": [
+    "gate_null",
+    "EN_b",
+    "FI_c",
+    "FI_b",
+    "EN_a",
+    "FI0"
+  ],
+  "min_correct": 1007,
+  "model": "L1249 / 29 cards / names unknown / readers supplied / first 3/8",
+  "pooling": "Verify every emitted certificate independently. Original stream then wider stream in emission order. Deduplicate by complete key, retaining both origins.",
+  "readability_floor": -2.46,
+  "runner": {
+    "bytes": 24825,
+    "path": "scripts/bp1400_run.py",
+    "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+  },
+  "selection": "Apply the frozen R2R0 once to the pooled certificates in stable order. R2 medoid of top 20 and cluster radius .02; if R2 abstains use R0 with the frozen strict gap. No return fails a plant.",
+  "source_and_input_pins": {
+    "bytes": 7537,
+    "path": "results/bankport3_1400_20261118/PINS.json",
+    "sha256": "87faf205a1173ccd2e941ccc6178250005d040f4e2f921509e69e94ded41845e"
+  },
+  "status": "FROZEN",
+  "success": "EN_b, FI_c and FI_b all pass; both controls reproduce; null passes.",
+  "threads_per_beam": 1,
+  "utc": "2026-11-18T03:01:25.718007+00:00",
+  "wall_cap_each_seconds": 1200,
+  "widths": {
+    "original": 20000,
+    "wider": 60000
+  },
+  "workers": 2
+}

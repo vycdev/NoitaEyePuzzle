@@ -1,0 +1,112 @@
+{
+  "awake_seconds": 266.3672745829681,
+  "known_key": {
+    "characters": 1027,
+    "exact": true,
+    "messages": 9,
+    "tag": "FI0"
+  },
+  "prefix": {
+    "nodes": 10000,
+    "original_hash": 15558210960593202968,
+    "original_historical_match": true,
+    "wider_hash": 15819628080144352697,
+    "wider_source_rebuild_match": true
+  },
+  "status": "PASS",
+  "toy": {
+    "counts": {
+      "original": 15,
+      "wider": 15
+    },
+    "decision": {
+      "certificates_at_floor": 0,
+      "max_certificate_order4": -5.7917535250938865,
+      "rule": null,
+      "selected_order4": null
+    },
+    "key_and_text_sets_match": true,
+    "keys": 15,
+    "runs": [
+      {
+        "beam": "original",
+        "input": {
+          "bytes": 386,
+          "path": "generated/bp1400/inputs/TOY_original.txt",
+          "sha256": "abede732fa4bf909dc7bda950726eb79e45958a4ab4fb1125d62e7c1f30dd042"
+        },
+        "native_snapshot": {
+          "beam_pruned": 0,
+          "distinct_texts": 15,
+          "elapsed_seconds": 0.349879375,
+          "enqueued": 2277,
+          "expanded": 2277,
+          "expansion_hash": 11639818100458847115,
+          "first_certificate_seconds": 0.218149875,
+          "frontier_cap": 0,
+          "invalid_suffixes": 2248,
+          "maximum_depth": 22,
+          "nodes": 2277,
+          "peak_rss_bytes": 125911040,
+          "status": "ALL",
+          "trace_queries": 127540
+        },
+        "output": {
+          "bytes": 1565,
+          "path": "generated/bp1400/outputs/TOY_original.json",
+          "sha256": "ba3a2a6060a94a64c069b17386b9e1075ebc23884b5cbb427e10843783ee9c88"
+        },
+        "returncode": 0,
+        "stream": {
+          "bytes": 4584,
+          "path": "generated/bp1400/outputs/TOY_original.json.texts.jsonl",
+          "sha256": "241347a4d566ec8916dd0b2d0f46df3824473c23b83490eef80557aa68a916b0"
+        },
+        "wall_seconds": 0.3928591249859892,
+        "watchdog_capped": false
+      },
+      {
+        "beam": "wider",
+        "input": {
+          "bytes": 386,
+          "path": "generated/bp1400/inputs/TOY_wider.txt",
+          "sha256": "abede732fa4bf909dc7bda950726eb79e45958a4ab4fb1125d62e7c1f30dd042"
+        },
+        "native_snapshot": {
+          "beam_pruned": 0,
+          "distinct_texts": 15,
+          "elapsed_seconds": 0.308419375,
+          "enqueued": 2277,
+          "expanded": 2277,
+          "expansion_hash": 5708408892689850794,
+          "first_certificate_seconds": 0.192225583,
+          "frontier_cap": 0,
+          "invalid_suffixes": 2248,
+          "maximum_depth": 22,
+          "nodes": 2277,
+          "peak_rss_bytes": 125861888,
+          "status": "ALL",
+          "trace_queries": 119138
+        },
+        "output": {
+          "bytes": 1597,
+          "path": "generated/bp1400/outputs/TOY_wider.json",
+          "sha256": "a91e491e8cf1f6a3ac56363033362e0479f653b4e5f71d6cc10de8560390e874"
+        },
+        "returncode": 0,
+        "stream": {
+          "bytes": 4578,
+          "path": "generated/bp1400/outputs/TOY_wider.json.texts.jsonl",
+          "sha256": "cab4c627be84823657185c5f7042e96ed0a45801968e28ec6478718820b6f5ec"
+        },
+        "wall_seconds": 0.44429454201599583,
+        "watchdog_capped": false
+      }
+    ],
+    "selected": false,
+    "selection_matches": true,
+    "texts": 15,
+    "trials": 102966
+  },
+  "utc": "2026-11-18T03:01:04.368584+00:00"
+}
