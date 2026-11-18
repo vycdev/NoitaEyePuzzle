@@ -1,0 +1,238 @@
+{
+  "audit": "Disjoint by source ID, whole-title and provider aliases, raw body and normalized body hashes.",
+  "awake_seconds": 564.2206289171008,
+  "exclusion_sources": [
+    {
+      "bytes": 68674,
+      "path": "results/rowgate_1351_20261117/SOURCES.json",
+      "sha256": "0b5971bd0da856af4070458632b1900ee7305b8106f866921fe0a1fdc9eac68a"
+    },
+    {
+      "bytes": 2703,
+      "path": "results/bank2_1358_20261117/FRESH_SOURCE_SELECTION.json",
+      "sha256": "2458f9109e82f76e2328c2c0d91551182773f64d03577924f37444a4328ff179"
+    },
+    {
+      "bytes": 6613,
+      "path": "results/copyrung_1413_20261118/PROTOCOL.json",
+      "sha256": "dd3ef1d64a70035cd1636bdf94bcff7b5cf0be8099b8f8d255a82ed9be53247f"
+    }
+  ],
+  "exclusions": {
+    "EN_a": {
+      "aliases": [
+        "3688",
+        "httpsgutenbergpglaforg368368836888txt",
+        "pg3688",
+        "thechroniclesofclovis"
+      ],
+      "body": {
+        "bytes": 295362,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/books/EN_a.txt",
+        "sha256": "7488440a52c7599dc929c4751f166f14abddba2898f9317e8578f6838aefe444"
+      },
+      "id": "PG:3688",
+      "normalized_sha256": "7488440a52c7599dc929c4751f166f14abddba2898f9317e8578f6838aefe444",
+      "title": "The Chronicles of Clovis",
+      "url": "https://gutenberg.pglaf.org/3/6/8/3688/3688-8.txt"
+    },
+    "EN_c": {
+      "aliases": [
+        "3137",
+        "httpsgutenbergpglaforg313313731370txt",
+        "pg3137",
+        "theriseofroscoepaine"
+      ],
+      "body": {
+        "bytes": 673890,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/b2_1358/books/EN_c_PG3137_catalog_body.txt",
+        "sha256": "99a071332aa43f3ebd34670f5ac9c2826247b45c4aff4e14442437002f50f642"
+      },
+      "id": "PG:3137",
+      "normalized_sha256": "99a071332aa43f3ebd34670f5ac9c2826247b45c4aff4e14442437002f50f642",
+      "title": "The Rise of Roscoe Paine",
+      "url": "https://gutenberg.pglaf.org/3/1/3/3137/3137-0.txt"
+    },
+    "en1": {
+      "aliases": [
+        "httpswwwgutenbergorgcacheepub74793pg74793txt",
+        "pg74793",
+        "whathappenedtotad"
+      ],
+      "body": {
+        "bytes": 169218,
+        "path": "generated/gf1430/sources/en1.txt",
+        "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+      },
+      "id": "PG:74793",
+      "normalized_sha256": "86f3c0cd7dbb7fa76100e74b8077c5a43582ce9bf89ec65870d20800eff6e15f",
+      "title": "What happened to Tad",
+      "url": "https://www.gutenberg.org/cache/epub/74793/pg74793.txt"
+    },
+    "fi0": {
+      "aliases": [
+        "httpsfiwikisourceorgwikiitalialaisentytc3a4r",
+        "italialaisentytar",
+        "wsfiitalialaisentytar"
+      ],
+      "body": {
+        "bytes": 33765,
+        "path": "generated/gf1430/sources/fi0.txt",
+        "sha256": "0bbc488de5eaad1ad16122da33a1a63bd5eba38e77afa04137f0d015fea424a9"
+      },
+      "id": "WS:fi:Italialaisen_tyt\u00e4r",
+      "normalized_sha256": "43e6b77039f1e1a13ae0807abf8c65bb08d79df8f6b67b46a39ec101e6c59cc2",
+      "title": "Italialaisen tyt\u00e4r",
+      "url": "https://fi.wikisource.org/wiki/Italialaisen_tyt%C3%A4r"
+    },
+    "gate_null": {
+      "aliases": [
+        "3688",
+        "httpsgutenbergpglaforg368368836888txt",
+        "pg3688",
+        "thechroniclesofclovis"
+      ],
+      "body": {
+        "bytes": 295362,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/books/EN_a.txt",
+        "sha256": "7488440a52c7599dc929c4751f166f14abddba2898f9317e8578f6838aefe444"
+      },
+      "derived_from": "EN_a",
+      "id": "PG:3688",
+      "normalized_sha256": "7488440a52c7599dc929c4751f166f14abddba2898f9317e8578f6838aefe444",
+      "original_packet": {
+        "bytes": 21859,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rw1351/inputs/null.json",
+        "sha256": "44faee112e9f096c2ffbb4c29e0dfbfeb28a08ad4be526ec8365ce334a7a7f8f"
+      },
+      "shuffle_seed": 134850000,
+      "title": "The Chronicles of Clovis",
+      "url": "https://gutenberg.pglaf.org/3/6/8/3688/3688-8.txt"
+    }
+  },
+  "free_bytes": 126566400000,
+  "max_types": 50000,
+  "models": {
+    "en": {
+      "bigrams": 62029,
+      "model": {
+        "bytes": 700361,
+        "path": "generated/wf1431/sources/words_en.txt",
+        "sha256": "1b83b21b4095b422db8d0d48135251133355bafc26e97cd07ef49411889df793"
+      },
+      "sources": [
+        {
+          "aliases": [
+            "75157",
+            "httpswwwgutenbergorgcacheepub75157pg75157txt",
+            "pg75157",
+            "thebishopmurdercase"
+          ],
+          "body": {
+            "bytes": 522033,
+            "path": "generated/wf1431/sources/train_en0.txt",
+            "sha256": "8895e1c44849243d176902600822224c1e821a1f8af251002c056a8f0464ba1e"
+          },
+          "id": "PG:75157",
+          "normalized_sha256": "96b49246021f7317f6e6df2a577bd6bbf6b5c2889b40d79435e5a5f436a88393",
+          "raw": {
+            "bytes": 553326,
+            "path": "generated/tq1283/v2/books/PG75157.txt",
+            "sha256": "665595515bbaa9ad58f3cd8a14ba34965dff4ea468800a80bbb8792db0ef4e7a"
+          },
+          "title": "The Bishop murder case",
+          "url": "https://www.gutenberg.org/cache/epub/75157/pg75157.txt"
+        },
+        {
+          "aliases": [
+            "75164",
+            "httpswwwgutenbergorgcacheepub75164pg75164txt",
+            "pg75164",
+            "royblakeleysroundabouthike"
+          ],
+          "body": {
+            "bytes": 236719,
+            "path": "generated/wf1431/sources/train_en1.txt",
+            "sha256": "d9f07b58df7d3d780d8447b379f7776c188ba371064ccdccfdb81c3f03741100"
+          },
+          "id": "PG:75164",
+          "normalized_sha256": "3d14b2207d667041c75a22fc8dccd3050a73455dd31e38db57b71466ad9ff3a9",
+          "raw": {
+            "bytes": 261846,
+            "path": "generated/tq1283/v2/books/PG75164.txt",
+            "sha256": "8d4b60f2b34fc3c6db30c32b569c8aace6942a53e600b51a550c91f558a5e3fb"
+          },
+          "title": "Roy Blakeley's roundabout hike",
+          "url": "https://www.gutenberg.org/cache/epub/75164/pg75164.txt"
+        }
+      ],
+      "tokens": 130699,
+      "types": 9934
+    },
+    "fi": {
+      "bigrams": 4142,
+      "model": {
+        "bytes": 65384,
+        "path": "generated/wf1431/sources/words_fi.txt",
+        "sha256": "a436c5bf255f15bb9626f72c05233bbd6e72e42cfcd18ae042e92b5d0198f7da"
+      },
+      "sources": [
+        {
+          "aliases": [
+            "httpsfiwikisourceorgwikinaistenetujakoskevatkysymyksetviimevaltiopc3a4ivillc3a4",
+            "naistenetujakoskevatkysymyksetviimevaltiopaivilla",
+            "wsfinaistenetujakoskevatkysymyksetviimevaltiopaivilla"
+          ],
+          "body": {
+            "bytes": 19140,
+            "path": "generated/wf1431/sources/train_fi0.txt",
+            "sha256": "496f7fb1e7bd364aa6fb36cde0a6b2c725174947e63f9d77f852eed8403466d6"
+          },
+          "id": "WS:fi:Naisten_etuja_koskevat_kysymykset_viime_valtiop\u00e4ivill\u00e4",
+          "normalized_sha256": "72546cd64a458b581d21a636449ebf64be44cd3399bc09a274b9a1dfbe9204ec",
+          "raw": {
+            "bytes": 73925,
+            "path": "generated/tq1283/v2/books/WS_dade125a45de.html",
+            "sha256": "8b8f7542c1aaaf27ac6b5823a71ef47fc1bebc975f1c4d5baf334b939535bec1"
+          },
+          "title": "Naisten etuja koskevat kysymykset viime valtiop\u00e4ivill\u00e4",
+          "url": "https://fi.wikisource.org/wiki/Naisten_etuja_koskevat_kysymykset_viime_valtiop%C3%A4ivill%C3%A4"
+        },
+        {
+          "aliases": [
+            "httpsfiwikisourceorgwikikymmenniekka",
+            "kymmenniekka",
+            "wsfikymmenniekka"
+          ],
+          "body": {
+            "bytes": 17602,
+            "path": "generated/wf1431/sources/train_fi1.txt",
+            "sha256": "870b85aa497d420d69fe5d9bc0cd65e59f940a3ea94b1d6f2a36bc8d0ea9c0fe"
+          },
+          "id": "WS:fi:Kymmenniekka",
+          "normalized_sha256": "2e07c32a87bb58af54f1a0a283f2e336d0109098c00dba94e8e2778c1c3fd1ad",
+          "raw": {
+            "bytes": 84066,
+            "path": "generated/tq1283/books/WS_2a0802e7fcaa.html",
+            "sha256": "02cc2020a029d9a197b6bcf117387c530ea0523b45bd4f6fea6d2fb850cbf3a2"
+          },
+          "title": "Kymmenniekka",
+          "url": "https://fi.wikisource.org/wiki/Kymmenniekka"
+        }
+      ],
+      "tokens": 4366,
+      "types": 2282
+    }
+  },
+  "source_catalog": {
+    "bytes": 8508,
+    "path": "results/tctime_1298_20261111/SOURCES.json",
+    "sha256": "4fddcb07a5c7007c3cef1d865f96491c46e63a5e1296911299b12ee4388a652b"
+  },
+  "source_of_training_ids": {
+    "bytes": 1467,
+    "path": "results/tctime_1298_20261111/LM.json",
+    "sha256": "e5fa048777090e8b568e2f8630276fc2e48153650eafa26cbec8f08ed5ee2e6a"
+  },
+  "utc": "2026-11-18T18:13:44.223086+00:00"
+}

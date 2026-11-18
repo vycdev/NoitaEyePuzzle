@@ -1,0 +1,189 @@
+{
+  "answers": "Revealed practice only. Timed solver argv has no answer or tracker. Seal before character grading.",
+  "awake_seconds": 603.2206334171351,
+  "binary": {
+    "bytes": 297448,
+    "path": "generated/wf1431/wordfill",
+    "sha256": "ca90eb26cdab5015dc45227ae73de4b3eb173a6a79d643face88e7619832d4ab"
+  },
+  "corpus": {
+    "bytes": 8869,
+    "path": "results/wordfill_1431_20261118/CORPUS.json",
+    "sha256": "f3ed2ecc69b54a7364e362f35991bbb46d9d1409300b129d57916e2896fccbb5"
+  },
+  "free_bytes": 126566400000,
+  "guarded_r0_cutoffs": {
+    "bytes": 1231,
+    "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+    "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+  },
+  "inputs": {
+    "bytes": 6880,
+    "path": "results/wordfill_1431_20261118/INPUTS.json",
+    "sha256": "98cd1e465ef807c484df319f1d006a9a61d000d8a9830f15692387f433e38b3e"
+  },
+  "language": "Top 50000 observed normalized word types by frequency and lexical ties. Unigram counts and bigram counts in each work separately. Interpolate bigram counts with 10 unigram pseudo-observations; condition on the already fixed word stem. Word score in bits is log2 probability minus 1. A fallback letter is the language's frozen R2 order-4 natural log probability converted to log2, minus 1 bit (factor 1/2). Word ends with space or fixed message end. Forced letters add no scored decision.",
+  "minimum_correct": 1007,
+  "optional_known": 253,
+  "optional_seconds": 1200,
+  "panel": [
+    [
+      "EN_a",
+      "EN_a",
+      1800,
+      true
+    ],
+    [
+      "EN_c",
+      "EN_c",
+      1800,
+      true
+    ],
+    [
+      "en1",
+      "en1",
+      1800,
+      true
+    ],
+    [
+      "fi0",
+      "fi0",
+      1800,
+      true
+    ],
+    [
+      "gate_null",
+      "gate_null",
+      1200,
+      true
+    ],
+    [
+      "letters_EN_a",
+      "EN_a",
+      900,
+      false
+    ],
+    [
+      "letters_fi0",
+      "fi0",
+      900,
+      false
+    ]
+  ],
+  "pilot_seconds": 600,
+  "pilot_success": "Any in-budget independently replayed certificate at >=1007/1027. Report C1 and component outputs separately. On failure run the identical input with letter-only search for 600 s and close without Stages 2 and 3.",
+  "r2": {
+    "bytes": 3703,
+    "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+    "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+  },
+  "ranking_seconds": 380,
+  "readability_floor": -2.46,
+  "science_rule": "C1 at >=1007/1027 in 3/4 practice sets, every return independently legal and exact on all nine messages, and null has no in-budget certificate at the readability floor and all rules abstain. Both legal witnesses replay the same ciphertext, certifying residual equivalence. A passing practice result permits only a proposed fresh gate.",
+  "search": "Unpruned best-first queue ordered by cumulative log2 scores divided by explicit characters plus 1.5 times hidden-character completion fraction. Ties prefer more decided characters, greater depth, earlier enqueue. Process earliest pending body. Try lexicon trie with exact propagation per emission and closure after whole words. Fallback owns out-of-lexicon tokens one character at a time. Letter-only removes word branch and the out-of-lexicon restriction. Branch key cells after text when needed; stop completing a text once an exact key is certified. Diagnostics rank surviving children by raw bits, word first on ties, then alphabet-symbol order. Prefer planted word when present. No rank gate.",
+  "selection": "One decision for each complete distinct certified pool: C1 uses R2 if it returns, otherwise guarded R0. R2 uses the stable top 20 by order-5 S, their symbol consensus medoid, all within 2% of it and mean unknown order-4 score >= -2.46. R0 uses top S, strict frozen gap or singleton, the same order-4 floor and the frozen per-language worst-message floor.",
+  "sources": [
+    {
+      "bytes": 1667,
+      "path": "scripts/mc1383_eval.h",
+      "sha256": "f59fa9fca7d2c55f17b0b103ac7f5407b3c49e419c513652d012fccbe11f2ffd"
+    },
+    {
+      "bytes": 5440,
+      "path": "scripts/nc1393_fast.h",
+      "sha256": "78b6037c969611c8d338039685e8811c7c14354fc7391c0f95c34fe1ea2b4534"
+    },
+    {
+      "bytes": 2297,
+      "path": "scripts/w4x1414_moves.h",
+      "sha256": "bf9ab6752d1f2f3d49ee0bcd0d244492110518a6d3c480f802a70b713b78f9ab"
+    },
+    {
+      "bytes": 9363,
+      "path": "scripts/wi1418_index.h",
+      "sha256": "fe095becba12e6fea1f2e6035b5930167a8640b469d9fbfdaead8c5cccaef5c7"
+    },
+    {
+      "bytes": 2014,
+      "path": "scripts/ro1421_trace.h",
+      "sha256": "f51b4f49a8f90b3c86736ea7a8dcf9dead2681697bc0f7f6ab9c3786b7701124"
+    },
+    {
+      "bytes": 3396,
+      "path": "scripts/ro1421_order.h",
+      "sha256": "e457e66b16f83647f15c8117d42c149444b4c43e66b81a195e985f5515afb333"
+    },
+    {
+      "bytes": 3164,
+      "path": "scripts/bl1427_choice.h",
+      "sha256": "941a1a17b3171b54abf171711e9810581cb954c3d7e77611e27f8ef3c73e1ae4"
+    },
+    {
+      "bytes": 6111,
+      "path": "scripts/vf1428_value.h",
+      "sha256": "28515fab9ce18bc6cc67bcbaf7fd438fa9cc171d290926e5bf59097f8ce9b9f0"
+    },
+    {
+      "bytes": 5984,
+      "path": "scripts/gf1430_screen.h",
+      "sha256": "c55a2736194449ecea2009f35e0561543af48dab8e1eb9becdd72833c009663d"
+    },
+    {
+      "bytes": 10177,
+      "path": "scripts/gf1430_inputs.py",
+      "sha256": "19f00be3e263bff5a7ca307e20cca8204fb763804feacb45c761babe15528462"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 18081,
+      "path": "scripts/bl1427_run.py",
+      "sha256": "ebef8d200783ac40d5c59b407d0cf0f8bdd823e3a5765cd3c2b80a2b758e851a"
+    },
+    {
+      "bytes": 5148,
+      "path": "scripts/ro1421_build.py",
+      "sha256": "24e5039ed3b24ac2d1bc15bfd3c2a41b68d695706928535c1479d7d8f01aee38"
+    },
+    {
+      "bytes": 1813,
+      "path": "scripts/wf1431_build.py",
+      "sha256": "69dcd3086daf2108baf515431d376ea563cf655451536640a4b1adf2beb84635"
+    },
+    {
+      "bytes": 12739,
+      "path": "scripts/wf1431_inputs.py",
+      "sha256": "f9563bef1df65a7a0116c9d8a6fba9af54627380bf8f4c9d0d98729b02a6755a"
+    },
+    {
+      "bytes": 2377,
+      "path": "scripts/wf1431_model.h",
+      "sha256": "da9752dd8061f138b4b84a627bbb53a9d0b378fa5a97e7a215d88fbd70c056ac"
+    },
+    {
+      "bytes": 21514,
+      "path": "scripts/wf1431_run.py",
+      "sha256": "1256d8cf15ba6c08a5e63a789c7206f902d01764a442f50de1e5ae7dcee028cf"
+    },
+    {
+      "bytes": 9276,
+      "path": "scripts/wf1431_search.h",
+      "sha256": "fc822c52e9fe5cd2025eb74636fdca4a03995177b84af9e7bf308f4c5e36f487"
+    }
+  ],
+  "stage0": {
+    "bytes": 5928,
+    "path": "results/wordfill_1431_20261118/STAGE0.json",
+    "sha256": "4dd5634c2fe20da06eb0e37a1aee24309354d209be20002b1887043d668599e0"
+  },
+  "status": "FROZEN_BEFORE_PILOT_AND_PANEL",
+  "utc": "2026-11-18T18:14:23.223264+00:00"
+}
