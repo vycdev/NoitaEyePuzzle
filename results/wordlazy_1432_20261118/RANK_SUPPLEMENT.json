@@ -1,0 +1,133 @@
+{
+  "awake_seconds": 8522.770514708012,
+  "free_bytes": 125747200000,
+  "freeze": {
+    "bytes": 9235,
+    "path": "results/wordlazy_1432_20261118/FREEZE.json",
+    "sha256": "abbb4cd07d652e5b51714c87419d4359b740cbc3035d9a4314c9b889f7d7c058"
+  },
+  "implementation": [
+    {
+      "bytes": 9276,
+      "path": "scripts/wf1431_search.h",
+      "sha256": "fc822c52e9fe5cd2025eb74636fdca4a03995177b84af9e7bf308f4c5e36f487"
+    },
+    {
+      "bytes": 9397,
+      "path": "generated/wl1432/wl1432_rank_shared.h",
+      "sha256": "c40af4e17e44f1f1cf77ae0f971ea515bc13f2810e21de938f6dc2be9d0c318a"
+    },
+    {
+      "bytes": 42943,
+      "path": "generated/wl1432/wl1432_rank.cpp",
+      "sha256": "986ba7f93fe643f0e8f0721dd17adc3e3720e06401f34b70fe92dafa702a66a0"
+    },
+    {
+      "bytes": 357128,
+      "path": "generated/wl1432/wl1432_rank",
+      "sha256": "d388e149e03cd24e95958287468023ca598755b0e0fd50f4814478c36de6bb10"
+    },
+    {
+      "bytes": 3356,
+      "path": "scripts/wl1432_rank.h",
+      "sha256": "46c6c229b2193c94434e23d402fb5389d87bc262181f71339aba45d1d296a777"
+    },
+    {
+      "bytes": 4761,
+      "path": "scripts/wl1432_rank.py",
+      "sha256": "745ca44e5b77613dd26b16fa8b408fe835820a8520cee392165d4b0445242fc3"
+    }
+  ],
+  "method": "Count only viable children strictly ahead of the planted edge under the unchanged 1431 raw score and ties. Shared trie propagation removes only subtrees with zero such candidates. Compare every overlapping original rank and every reachable-path edge. This diagnostic ran after the frozen panel.",
+  "ranks": {
+    "EN_a": {
+      "choices": 311,
+      "complete": true,
+      "coverage": {
+        "covered": 94,
+        "fraction": 0.7966101694915254,
+        "tokens": 118
+      },
+      "matched_prefix_ranks": 22,
+      "old_letter_bits": 658.4313704208906,
+      "original_choices": 22,
+      "output": {
+        "bytes": 3627,
+        "path": "generated/wl1432/outputs/rank_filter_EN_a.json",
+        "sha256": "8070b729698d576d8011a5ba99077db18038c3f8f36cccb4d80fc0d081dec93a"
+      },
+      "partial_bits": 862.5730431695114,
+      "word_bits": 862.5730431695114,
+      "word_choices": 95
+    },
+    "EN_c": {
+      "choices": 279,
+      "complete": true,
+      "coverage": {
+        "covered": 101,
+        "fraction": 0.7952755905511811,
+        "tokens": 127
+      },
+      "matched_prefix_ranks": 34,
+      "old_letter_bits": 648.8891238778076,
+      "original_choices": 34,
+      "output": {
+        "bytes": 3245,
+        "path": "generated/wl1432/outputs/rank_filter_EN_c.json",
+        "sha256": "292320606b698c55cc62235a6c89e8a3eb83e20bb786fc2d43b50967d7227e78"
+      },
+      "partial_bits": 737.5873286717961,
+      "word_bits": 737.5873286717961,
+      "word_choices": 101
+    },
+    "en1": {
+      "choices": 305,
+      "complete": true,
+      "coverage": {
+        "covered": 92,
+        "fraction": 0.7540983606557377,
+        "tokens": 122
+      },
+      "matched_prefix_ranks": 40,
+      "old_letter_bits": 648.9253155070619,
+      "original_choices": 40,
+      "output": {
+        "bytes": 3562,
+        "path": "generated/wl1432/outputs/rank_filter_en1.json",
+        "sha256": "083d88edc48b39a9516e9c01cf3918bbacbbf55313610333843701a1bbe7216c"
+      },
+      "partial_bits": 843.9761945175677,
+      "word_bits": 843.9761945175677,
+      "word_choices": 92
+    },
+    "fi0": {
+      "choices": 232,
+      "complete": true,
+      "coverage": {
+        "covered": 33,
+        "fraction": 0.35106382978723405,
+        "tokens": 94
+      },
+      "matched_prefix_ranks": 163,
+      "old_letter_bits": 321.90618719673654,
+      "original_choices": 163,
+      "output": {
+        "bytes": 2604,
+        "path": "generated/wl1432/outputs/rank_filter_fi0.json",
+        "sha256": "065e1c09620008ebf77343200f59923ec039718b82089ffd144dc04133bcce43"
+      },
+      "partial_bits": 369.0992058052056,
+      "word_bits": 369.0992058052056,
+      "word_choices": 18
+    }
+  },
+  "readability_floor": -2.46,
+  "seconds_per_child": 1200,
+  "stage2": {
+    "bytes": 4777,
+    "path": "results/wordlazy_1432_20261118/STAGE2.json",
+    "sha256": "d886b286bacea9aad946e7c39889d0c0a03676a1e7f7856639f743cdf6948afa"
+  },
+  "status": "EXACT_FILTERED_RANKS",
+  "utc": "2026-11-18T21:02:52.816007+00:00"
+}

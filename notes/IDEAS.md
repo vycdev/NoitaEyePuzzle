@@ -1,3 +1,28 @@
+## Daily summary — November 18, 2026, step 1432
+
+We changed when the practice solver checks each word guess.
+The practice messages all replayed with their original card setups.
+The new search handled more states per second.
+C1 cleared 0 of four three-eighths-known practice sets, and the shuffle stayed clean.
+Next we will use exact propagation to choose which of the nine tails to continue, and compare the planted-path rank cost against the fixed message order.
+
+<!-- BEGIN_WORDLAZY_1432 -->
+## Step 1432 · WORDLAZY
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1432-EXACT|Defer word propagation and compare legal solutions and replay with the reference.|PASS. Seven-card sets match, wrong row UNSAT, 4/4 exact replays and paths, same first certificate.|
+|1432-SPEED|Expand more states in the same 120 s on EN_a with five-eighths known.|276.38× expanded states per second in the paired 120 s comparison.|
+|1432-PILOT|Compare word and letter branches at five-eighths and measure surviving planted ranks.|0 word and 0 letter certificates in 1,200 s per arm.|
+|1432-PANEL|Return three of four practice texts at 98% with exact replay and a clean shuffle.|NOTHING. C1 cleared 0 of four three-eighths-known practice sets, and the shuffle stayed clean.|
+
+|Date / step|Solver and settings|Known|Development result|Budget|
+|---|---|---|---|---|
+|2026-11-18 / 1432|L1249 lazy word engine, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|C1 0/4 at ≥98%. The shuffle stayed clean.|1,800 s per plant|
+
+[Report](WORDLAZY_20261118.md) · [Receipts](../results/wordlazy_1432_20261118/)
+<!-- END_WORDLAZY_1432 -->
+
 ## Daily summary — November 18, 2026, step 1431
 
 We tried completing whole words in practice messages with known beginnings.
@@ -31103,3 +31128,53 @@ Repeated-card paths reduced median 43-card move domains by 1.38% for English and
 
 [Report](JOINT43_20261118.md) · [Receipts](../results/joint43_1425_20261118)
 <!-- END_JOINT43_1425 -->
+
+
+<!-- FOLDED_step1426_IDEAS_ROWS_506ce5fffde6 -->
+# CLAUSEGUIDE · step 1426
+
+The bigger pool found 1,001 correct letters for EN_a and 1,005 for fi0, both below the 1,007-letter bar. C1 returned two readable synthetic English plants, and the matched null stayed empty.
+
+| Hypothesis | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- |
+| A 400-text pool can reach more accurate legal texts. | The EN_a pool beats 999 and gives the selector a 98% candidate. | Replay the 50-text prefix and compare with the P pilot and main run. | SIGNAL for enumeration. The main pool contains 400 texts and reaches 1,001. |
+| Phases from the known neighbouring letters improve certificate order. | G reaches 98% on more of the two misses under C1. | Compare P and G on EN_a and 1413 fi0 with 1,800-second caps. | NOTHING for 98% on these two cases. P bests 1,001 and 1,005, G gives 0 and 3 certificates, and C1 abstains each time. |
+| The better arm qualifies for a fresh 3/8 handoff. | C1 returns at least three of four and the null abstains. | Combine the two P misses with EN_c and en1, then run the 1400 null. | NOTHING for the handoff. C1 2/4, R2 1/4, zero null certificates. |
+| The 400-text cap produces a quarter-known certificate. | A legal text appears for Q25_EN. | Run the better arm for 2,400 seconds at 253 known letters. | NOTHING in 2,400 seconds. Zero complete proposals or certificates at 582,684 conflicts. |
+
+[Report](CLAUSEGUIDE_20261118.md)
+
+
+<!-- FOLDED_step1429_IDEAS_ROWS_40e1b41f2fc7 -->
+<!-- BEGIN_CLAUSE43_1429 -->
+## Step 1429 · CLAUSE43
+
+The frozen joint solver reproduced the 29-card control and recovered all 1,027 characters with the 43-card key supplied. Both unknown-key 43-card builds hit the memory watchdog before producing a certificate, and the legal wrong row was rejected.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1429-PIN | The rebuilt adaptive solver reproduces the 29-card three-eighths practice replay and the seven-card exhaustive result. | PASS on the control. Three certificate digests matched and guarded R0 returned 1,027/1,027. The toy produced two texts by both methods. |
+| 1429-SIZE | The frozen 43-card formula fits the 300 s memory probe and admits a comparison to the per-letter filter. | UNCLEAR for recovery. The 90% and 75% encodings contained 58,636,358 and 47,730,298 clauses. Peaks of 4.163 and 4.009 GiB stopped both before a certificate. |
+| 1429-DECODE | Use the joint pool and C1 to decode unknown names and moves at 90%, then continue to 75% on a qualifying return. | Withheld by the frozen rule. Both probe pools were empty. The longer cases and null were ungraded. |
+
+| Model | Cards | Card names | Known | Tracked result |
+| --- | ---: | --- | --- | --- |
+| L1249 | 43 | Unknown | 920 or 766 of 1,027 | 0 certificates in two 300 s memory probes. Main panel withheld. |
+| L1249 | 29 | Unknown | 3/8 (385/1,027) | gate38_1411 FAIL, 2/4 with equivalence and a clean null. EN0 and EN1 abstained, FI0 and FI1 returned 1,027/1,027. R2 ungraded. fg1412 intake write denied. |
+
+[Report](CLAUSE43_20261118.md) · [Receipts](../results/clause43_1429_20261118)
+<!-- END_CLAUSE43_1429 -->
+
+
+<!-- FOLDED_step1433_IDEAS_ROWS_579336761363 -->
+# Step 1433 · November 18, 2026 · Tier 1
+
+The long-job runner accepted the sealed fg1412 gate after the wrapper removed the copied evaluator directories and checked the frozen inputs. The art scan recovered readable Noita inscriptions, and none matched the nine-message format against the ordinary English controls.
+
+| Direction | Expected observation | Test and numerical result | Outcome |
+| --- | --- | --- | --- |
+| FGSUBMIT | The sealed fg1412 gate starts from lane 3 with the frozen solver settings. | Published wrapper `580857c93`. Two rehearsals verified all 16 launch files and deleted a dummy answer directory across a restart. Runner accepted at 20:12:01 UTC and launched two 14,400-second slots after removing 33 answer directories from its copy. | **RUNNING**, grade pending. |
+| RUNEART | Static artwork contains verifiable pixel inscriptions. | 17,219 sources, 17,321 rasters, 4/4 plants, zero final shuffled runs. Local locations for 45 inscriptions, including all 12 buried English and nine Finnish orb texts. | **READABLE GAME ART**. |
+| RUNEART format | The inscription corpus reproduces the nine lengths, opening tree and E1/W1 mask above a length-matched English control. | One exact letter length out of nine, maximum sized prefix 3 letters, zero qualifying pairs and zero joint matches. The 4,096 control draws also yield zero joint matches. | **NOTHING** for the tested format. |
+
+[Report](FGSUBMIT_RUNEART_20261118.md)

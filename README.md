@@ -1,5 +1,12 @@
 # Noita Eye Messages
 
+<!-- BEGIN_WORDLAZY_1432 -->
+**Lazy word search, step 1432.** C1 cleared 0 of four three-eighths-known practice sets, and the shuffle stayed clean. [Report](notes/WORDLAZY_20261118.md)
+- The bigger pool found 1,001 correct letters for EN_a and 1,005 for fi0, both below the 1,007-letter bar. C1 returned two readable synthetic English plants, and the matched null stayed empty. [Step 1426](notes/CLAUSEGUIDE_20261118.md) <!-- FOLDED_WORDLAZY_1432_step1426_IDEAS_ROWS -->
+- The frozen joint solver reproduced the 29-card control and recovered all 1,027 characters with the 43-card key supplied. Both unknown-key 43-card builds hit the memory watchdog before producing a certificate, and the legal wrong row was rejected. [Step 1429](notes/CLAUSE43_20261118.md) <!-- FOLDED_WORDLAZY_1432_step1429_IDEAS_ROWS -->
+- The long-job runner accepted the sealed fg1412 gate after the wrapper removed the copied evaluator directories and checked the frozen inputs. The art scan recovered readable Noita inscriptions, and none matched the nine-message format against the ordinary English controls. [Step 1433](notes/FGSUBMIT_RUNEART_20261118.md) <!-- FOLDED_WORDLAZY_1432_step1433_IDEAS_ROWS -->
+<!-- END_WORDLAZY_1432 -->
+
 <!-- BEGIN_WORDFILL_1431 -->
 **Three-eighths-known word search, step 1431.** The five-eighths-known pilot produced 0 word-search and 0 letter-only certificates, with the word search below 98%. The three-eighths panel stayed unrun. [Report](notes/WORDFILL_20261118.md)
 <!-- END_WORDFILL_1431 -->
@@ -38,6 +45,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-18 / 1432|L1249 lazy word engine, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|C1 0/4 at ≥98%. The shuffle stayed clean.|1,800 s per plant|
 |2026-11-18 / 1431|L1249 word search, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|5/8 word pilot missed 98%. 3/8 panel unrun.|1,800 s per planned plant|
 |2026-11-18 / 1430|L1249 gap-fill, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|0/4 eligible for continuation. Recovery panel unrun.|565 s cap per practice control|
 |2026-11-18 / 1428|Indexed value-first W4, 29 cards, names and moves unknown, supplied readers|50% (511/1,027)|Walk rule stopped (0/4 component checks passed). Recovery panel unrun.|600 s cap per planted walk|
