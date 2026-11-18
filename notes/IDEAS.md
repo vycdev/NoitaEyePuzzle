@@ -1,3 +1,27 @@
+## Daily summary — November 18, 2026, step 1431
+
+We tried completing whole words in practice messages with known beginnings.
+All four sets of practice messages replayed with the correct card setup.
+The longer-prefix word search fell short of the required accuracy.
+The main trial stayed unrun.
+The next step is to let the search queue score and pull word completions incrementally, then repeat the five-eighths-known pilot at the same budget.
+
+<!-- BEGIN_WORDFILL_1431 -->
+## Step 1431 · WORDFILL
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1431-EXACT|Check that word and letter branches preserve each legal solution using brute force and planted-key replays.|PASS. Four full replays, the exhaustive seven-card check, the wrong-row rejection and four reachable tails.|
+|1431-PILOT|Certify at least 98% accuracy on an English set with five-eighths supplied.|NOTHING. The 600 s word run had 0 certificates and best —/1,027. The letter control had 0 certificates.|
+|1431-PANEL|Return three of four practice texts at 98% with exact legal replay and a clean shuffle.|Unrun.|
+
+|Date / step|Solver and settings|Known|Development result|Budget|
+|---|---|---|---|---|
+|2026-11-18 / 1431|L1249 word search, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|5/8 word pilot missed 98%. 3/8 panel unrun.|1,800 s per planned plant|
+
+[Report](WORDFILL_20261118.md) · [Receipts](../results/wordfill_1431_20261118/)
+<!-- END_WORDFILL_1431 -->
+
 ## Daily summary — November 18, 2026, step 1430
 
 We checked whether clues on both sides of a blank would help us fill in missing letters.

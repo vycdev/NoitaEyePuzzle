@@ -1,0 +1,31 @@
+{
+  "awake_seconds": 1836.0533539580647,
+  "checks": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/build_research_map.py"
+      ],
+      "output": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 296, \"routes\": 7, \"scoped_exclusions\": 105}"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (6.749666ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (20.052459ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (5.213375ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (12.70725ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (1.019666ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (817.526417ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (5.46925ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.736917ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (6.466041ms)\n\u2714 page script references only IDs present in the HTML template (1.18625ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (329.138ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 1230.113625"
+    }
+  ],
+  "free_bytes": 126566400000,
+  "fresh_gate_handoff": false,
+  "next": "Let the search queue score and pull word completions incrementally, then repeat the five-eighths-known pilot at the same budget.",
+  "report": {
+    "bytes": 3663,
+    "path": "notes/WORDFILL_20261118.md",
+    "sha256": "8ce5e01e06986eeeea53b7296242970f4bcd0ad9e69b23ad4ab259c6ba51f0ca"
+  },
+  "status": "RESEARCH_AND_LEDGER_CLOSED",
+  "tracked": "|2026-11-18 / 1431|L1249 word search, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|5/8 word pilot missed 98%. 3/8 panel unrun.|1,800 s per planned plant|",
+  "utc": "2026-11-18T18:34:56.061127+00:00"
+}

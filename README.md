@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+<!-- BEGIN_WORDFILL_1431 -->
+**Three-eighths-known word search, step 1431.** The five-eighths-known pilot produced 0 word-search and 0 letter-only certificates, with the word search below 98%. The three-eighths panel stayed unrun. [Report](notes/WORDFILL_20261118.md)
+<!-- END_WORDFILL_1431 -->
+
 <!-- BEGIN_GAPFILL_1430 -->
 **Three-eighths-known gap-fill, step 1430.** All four three-eighths-known practice sets had nine hidden tails and zero gaps between known letters. The frozen screen stopped before the pilot. [Report](notes/GAPFILL_20261118.md)
 <!-- END_GAPFILL_1430 -->
@@ -34,6 +38,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-18 / 1431|L1249 word search, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|5/8 word pilot missed 98%. 3/8 panel unrun.|1,800 s per planned plant|
 |2026-11-18 / 1430|L1249 gap-fill, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|0/4 eligible for continuation. Recovery panel unrun.|565 s cap per practice control|
 |2026-11-18 / 1428|Indexed value-first W4, 29 cards, names and moves unknown, supplied readers|50% (511/1,027)|Walk rule stopped (0/4 component checks passed). Recovery panel unrun.|600 s cap per planted walk|
 |2026-11-18 / 1427|Indexed exact W4 best-first, 29 cards, unknown names and moves, supplied readers|50% (511/1,027)|0/3 orders cleared the walk screen. Pilot and panel unrun.|180 s cap per diagnostic walk|
