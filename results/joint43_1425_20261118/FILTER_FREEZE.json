@@ -1,0 +1,146 @@
+{
+  "awake_seconds": 1084.5420606661355,
+  "builds": {
+    "29": {
+      "base": {
+        "bytes": 32333,
+        "path": "generated/dm1424/fast29.cpp",
+        "sha256": "015a22d6592e2ed603329a8cf00d7fc43b4feb72e96a62efb8f26082c19b473a"
+      },
+      "binary": {
+        "bytes": 178584,
+        "path": "generated/jp1425/joint29",
+        "sha256": "4d8fbdaa126877161d2aace7221e1c3c426d39e6f63ba4da05d077930b312612"
+      },
+      "child": {
+        "checked_free_bytes": 95436800000,
+        "cpu_seconds": 9.521039,
+        "log": {
+          "bytes": 0,
+          "path": "generated/jp1425/runs/build29.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 213942272,
+        "returncode": 0,
+        "sampled_rss_bytes": 15679488,
+        "seconds": 10.320155292050913,
+        "tag": "build29",
+        "watchdog": null
+      },
+      "source": {
+        "bytes": 32523,
+        "path": "generated/jp1425/joint29.cpp",
+        "sha256": "13104a3d8bfbcca0a0d51c2e8f0f4220a5a58efdf639cbe4814345064e4f2c9b"
+      }
+    },
+    "43": {
+      "base": {
+        "bytes": 32424,
+        "path": "generated/dm1424/fast43.cpp",
+        "sha256": "c4d07a37392606d79710c6f09d05f878768810d496c4d9d58bb21e0923780156"
+      },
+      "binary": {
+        "bytes": 178200,
+        "path": "generated/jp1425/joint43",
+        "sha256": "45e94cb5eda5b12c7923ce39a864f8461adeacd77146b8791c1fe89131ce02b3"
+      },
+      "child": {
+        "checked_free_bytes": 95436800000,
+        "cpu_seconds": 8.569592,
+        "log": {
+          "bytes": 0,
+          "path": "generated/jp1425/runs/build43.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 212566016,
+        "returncode": 0,
+        "sampled_rss_bytes": 15728640,
+        "seconds": 9.04267700004857,
+        "tag": "build43",
+        "watchdog": null
+      },
+      "source": {
+        "bytes": 32614,
+        "path": "generated/jp1425/joint43.cpp",
+        "sha256": "9f58578579a740dda37f07325ee0f07a91979b095a9ecf7b6b99f37fced6a987"
+      }
+    }
+  },
+  "cases": [
+    "1315001",
+    "1315004",
+    "1389_fi1"
+  ],
+  "engine": "1424 binaries for baseline, corresponding generated 1393 sources for root-only hook",
+  "files": [
+    {
+      "bytes": 10843,
+      "path": "scripts/jp1425_fresh.py",
+      "sha256": "8309b799e341fd2658566dfb713a56444321567edd8dce6d1eec499dcfd0a9e4"
+    },
+    {
+      "bytes": 4656,
+      "path": "scripts/jp1425_gate.py",
+      "sha256": "07b6666d13c687ff1793998b7a1939c2ab735c0521311ccf35a0cb92140eb321"
+    },
+    {
+      "bytes": 4177,
+      "path": "scripts/jp1425_grade.py",
+      "sha256": "4e1b7722f9011aa66249d06f2594bef000029c06c67aedd84161efc5f858ac11"
+    },
+    {
+      "bytes": 1905,
+      "path": "scripts/jp1425_manifest.py",
+      "sha256": "71673d1b63640450185208cce44bf58a4d847720bbd2c8dca9082055aaaf37c0"
+    },
+    {
+      "bytes": 5275,
+      "path": "scripts/jp1425_packets.py",
+      "sha256": "c0b2f0f22cfa71ce8f0cfb0945195529a38da40625449777d3cdb175f17d2e9d"
+    },
+    {
+      "bytes": 4792,
+      "path": "scripts/jp1425_pilot.py",
+      "sha256": "a051866d7668fc1369bd3e36349a534e01ec91dec99894042bccd4bdbc0b0beb"
+    },
+    {
+      "bytes": 1718,
+      "path": "scripts/jp1425_replay.py",
+      "sha256": "e4d6b73d56c5c89c8de583afa32d510d8881fd4fe08f79d04f55a5b562a9dfda"
+    },
+    {
+      "bytes": 12619,
+      "path": "scripts/jp1425_run.py",
+      "sha256": "8977ae2f795eeac89fdea71038d7ae8b5fcb139d7060aa877073d1f048b0f4d2"
+    },
+    {
+      "bytes": 5877,
+      "path": "scripts/jp1425_runtime.py",
+      "sha256": "fbfd2d179a13ac2ab8133b2c8ba82f3cd6a9f92f1174c1d431bd51cce04116e4"
+    },
+    {
+      "bytes": 16336,
+      "path": "scripts/jp1425_tracks.h",
+      "sha256": "4daeb294a1e47a323855accb7bf7f4d6811914e58fd6bac229e2c62f618af10b"
+    }
+  ],
+  "filter": "Saturate shared trajectory point and move-row support. Require a path in each repeated-card gap using the same candidate row at every occurrence of its letter, and the current union of rows at other steps. Repeat to fixed point. Only filter root and install row/track restrictions before unchanged search.",
+  "free_bytes": 97484800000,
+  "label": "FILTER_FREEZE",
+  "panel": {
+    "null_seconds": 600,
+    "null_seed": 1423099,
+    "plant_seconds": 1800,
+    "selection": "frozen 1419 R2 primary, C1 report only"
+  },
+  "pilot": {
+    "case": "1315001",
+    "continue_certificate": "R2 >=1007/1027 and legal exact re-encryption",
+    "continue_depth": 34,
+    "seconds": 600
+  },
+  "status": "FROZEN",
+  "use_of_answer": "Unknown names. Practice tracker verifies retained moves and positions after filtering only.",
+  "utc": "2026-11-18T17:15:53.813451+00:00",
+  "verdict": "SHRINK exactly when filtered median <= (a)/20 on each named 43-card puzzle; omit structural a; otherwise NO SHRINK."
+}
