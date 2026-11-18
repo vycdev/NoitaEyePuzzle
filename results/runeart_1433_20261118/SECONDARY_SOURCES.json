@@ -1,0 +1,42 @@
+{
+  "reference_keys": {
+    "grand": "https://docs.google.com/document/d/1YoMPK_CNa9IkinfhNfXF8vDUnNvJ_ujqqWSaF95oJjk/edit",
+    "lore": "https://noita.wiki.gg/wiki/Game_Lore",
+    "holy": "https://noita.wiki.gg/wiki/Holy_Mountain",
+    "mysteries": "https://noita.wiki.gg/wiki/Mysteries_and_Oddities",
+    "meditation": "https://noita.wiki.gg/wiki/Meditation_Chamber",
+    "koipi": "https://noita.wiki.gg/wiki/Kolmisilman_koipi",
+    "ring": "notes/ALTAR_PARTITION_SOURCE_20261023.md"
+  },
+  "inscriptions": [
+    {"id":"rubedo","text":"RUBEDO","where":"WASD tutorial stone","refs":["mysteries","grand"],"local":[["data/biome_impl/mountain/left_entrance_background.png",[163,349,191,361]]]},
+    {"id":"life","text":"ETERNAL LIFE","where":"Mouse tutorial stone","refs":["mysteries","grand"],"local":[["data/biome_impl/mountain/left_entrance_background.png",[267,406,293,425]]]},
+    {"id":"bammalam","text":"BAMMALAM 552","where":"Removed Giant Tree memorial","refs":["grand"]},
+    {"id":"hiidet","text":"HIIDET","where":"Hiisi Base wall graffiti","refs":["lore","grand"]},
+    {"id":"barracs","text":"BARRACS","where":"Hiisi Base bedquarters","refs":["grand"],"local":[["data/biome_impl/snowcastle/bedroom_background.png",[68,60,110,71]]]},
+    {"id":"open-bar","text":"OPEN BAR","where":"Hiisi Base neon bar","refs":["grand"],"local":[["data/biome_impl/snowcastle/bar_visual.png",[43,60,158,87]]]},
+    {"id":"sealed","text":"SEALED","where":"Temple of the Art background","refs":["grand"]},
+    {"id":"deser","text":"WHAT YOU DESER","where":"The Work ending background, visible fragment","refs":["grand"],"local":[["data/biome_impl/boss_victoryroom_background.png",[213,196,295,258]]]},
+    {"id":"your-reward","text":"YOUR REWARD","where":"Pyramid boss pedestal","refs":["koipi","grand"],"local":[["data/biome_impl/pyramid/reward_visual.png",[218,257,287,271]]]},
+    {"id":"bring","text":"BRING THE TREASURE HERE","where":"Floating altar above the mountain","refs":["grand"],"match":"RINGTHETRE","local":[["data/biome_impl/mountain/floating_island_visual.png",[218,394,318,398]],["data/biome_impl/mountain/floating_island.png",[218,394,318,398]]]},
+    {"id":"teleport","text":"TELEPORT","where":"Below a Holy Mountain entry portal","refs":["grand"],"local":[["data/biome_impl/temple/altar_top_visual.png",[237,137,290,147]]]},
+    {"id":"refresh","text":"REFRESHIMG","where":"Holy Mountain spell refresher and full health platform","refs":["grand"],"match":"REFRESHIMG"},
+    {"id":"seek","text":"SEEKTHEEND","where":"Holy Mountain perk platform","refs":["holy","grand"],"match":"SEEKTHEEND","local":[["data/biome_impl/temple/altar_visual.png",[482,141,508,145]],["data/biome_impl/temple/altar_right_visual.png",[4,141,26,145]]]},
+    {"id":"friend","text":"FRIENDHSIP","where":"Friend Cavern wall","refs":["lore"],"match":"FRIENDHSIP","source_filter":"cavern_background.png"},
+    {"id":"friend-or-avarice","text":"FRIENDHSIP OR AVARICE","where":"Tower Avarice Diamond, current full wording","refs":["grand"],"local":[["data/biome_impl/greed_treasure_background.png",[227,222,283,244],["current"]]]},
+    {"id":"avarice","text":"AVARICE","where":"Tower Avarice Diamond word in both builds","refs":["grand"],"match":"AVARICE","source_filter":"greed_treasure_background.png"},
+    {"id":"moon","text":"CONVERGE THE EDGES","where":"Centre of the Moon","refs":["grand"],"local":[["data/biome_impl/spliced/moon_background.png",[186,238,334,286]]]},
+    {"id":"dark-moon","text":"WHAT HATCHED","where":"Centre of the Dark Moon","refs":["grand"],"local":[["data/biome_impl/spliced/moon_dark_background.png",[172,243,349,272]]]},
+    {"id":"death","text":"DEATH","where":"Alchemist altar border, repeated; also reported at the two chests","refs":["grand","lore"],"match":"DEATH","source_filter":"alchemist_secret"},
+    {"id":"climb","text":"CLIMB THE STEP","where":"Snowy Wasteland music pillar","refs":["grand"]},
+    {"id":"essences","text":"KNOWLEDGE THROUGH PAIN WISDOM THROUGH SACRIFICE","where":"Essence diamond inscriptions; the lower group is upside down","refs":["grand"],"local":[["data/biome_impl/essenceroom_visual.png",[224,223,286,235]],["data/biome_impl/essenceroom_visual.png",[222,279,291,292]]]},
+    {"id":"meditate","text":"MEDITATE","where":"Rotated meditation cube face; also reported in chamber","refs":["meditation"],"local":[["data/biome_impl/excavationsite/meditation_cube_visual.png",[3,6,32,33]]]},
+    {"id":"magick","text":"MAGICK","where":"Inner repeated ring with no unique starting angle","refs":["lore","ring"],"local":[["data/particles/image_emitters/animated_emitter_large.png",[114,116,225,227]]]},
+    {"id":"mgick","text":"MGICK","where":"Outer repeated ring with no unique starting angle, as published","refs":["lore","ring"],"local":[["data/particles/image_emitters/animated_emitter_large.png",[15,17,325,327]]]},
+    {"id":"mimic-nota","text":"NOT A","where":"Top line of the mimic sign, exact rune fragment","refs":[],"match":"NOTA","source_filter":"mimic_sign_visual.png"},
+    {"id":"end-card","text":"THE END! NO MORAL","where":"Painted Latin ending plaque","refs":[],"local":[["data/biome_impl/ending_placeholder_victory_visual.png",[193,252,320,299]],["data/biome_impl/ending_placeholder_victory.png",[193,252,320,299]]]},
+    {"id":"trailer-card","text":"AN ACTION ROGUELITE WHERE EVERY PIXEL IS SIMULATED","where":"Trailer typography stored in the game archive","refs":[],"local":[["data/biome_impl/trailer/mountain_hall_text_visual.png",[116,316,305,396]]]},
+    {"id":"hang-card","text":"Well, this is embarrassing, looks like you've found a bug. Or your computer is really slow and the loading is taking forever. I guess the game isn't bug free. Here's a workaround you can try, 1) hit SPACE BAR and the game will quit (or crash) 2) start the game and it should load in a single threaded manner. It might work. But if your CPU is older than i5 than, it's likely that you'll encounter other crashes and bugs. Best wishes: Nolla Games' coders, trying desperately to fix this issue","where":"Latin troubleshooting splash. The handwritten replacement is read in place of the struck-out Early Access wording.","refs":[],"local":[["data/ui_gfx/loading_splash/game_hangs.png",[18,22,539,343]]]},
+    {"id":"fish","language":"fi","text":"KIITOKSIA KALOISTA","where":"Publicly documented native 34-orb QR trigger string; not an art caption","refs":["mysteries"],"encoded_note":"The QR joke points to a redirect. The mechanism needs no letter table and its payload is outside the inscription framing."}
+  ]
+}

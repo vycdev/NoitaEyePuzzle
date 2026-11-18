@@ -1,0 +1,20 @@
+{
+  "tier": 1,
+  "stage": "B scope, after queue submission",
+  "inputs": [
+    "~/noita_game/current/data/data.wak and noita.exe",
+    "~/noita_game/oct2020/data/data.wak, noita.exe and noita_dev.exe",
+    "data/raw/glyph_lore_wiki.html (pinned public wiki revision 84974)",
+    "Public Noita Wiki alphabet images and relevant documented inscriptions",
+    "results/altar_glyph_identification_20261023/WIKI_SOURCES.json and WIKI_COMPARISON.json",
+    "results/altar_partition_source_20261023/PIXEL_RECEIPT.json",
+    "results/divergence_text_hunt_20261023/PROFILES.json (published lengths, group forks and binary E1/W1 mask only)"
+  ],
+  "image_scope": "Each raster-signature or image-extension member of both data.wak archives, every frame, Photoshop composite/layer/mask, FastLZ pixel scene, validated raw/XOR42 PE PNG and bitmap/icon resources where present. Identical decoded rasters reuse scan results while retaining build and path.",
+  "glyph_scope": "English world runes (documented tall, short, alternate and lower styles), Finnish orb language, and any labelled sprite font found. Read exact same-color or binary-alpha masks at native scale and nearest-neighbor 2x. Test shape, interior negatives and a one-native-pixel foreground moat. Report same-baseline color/alpha runs of at least three contextually supported glyphs, with native coordinates. Keep all mechanical candidates separately.",
+  "controls": "Plant known regular and orb strings at both scales on copies of a real game background. Shuffle each used template's pixels at fixed seed and rerun the same matcher on the same copies. Keep the unscreened occurrence candidates and report false runs explicitly.",
+  "screen": "Deduplicate whole normalized inscriptions; compare exact length availability and legal lengths of whole-source starts. Reuse the prior exact shared-opening tree and width-1 equality scorer on letters and separately on words. Use the published complete 98-site E1/W1 mask and record its 49-site early portion. A handoff requires the nine-role tree and exact full pair mask with a joint pair assignment, plus a score above length-matched ordinary English control. Individual hits and partial scores are diagnostics.",
+  "null_seed": 143320261118,
+  "control_replicates": 512,
+  "limits": "Static asset bytes and published summaries only. Artwork changes, unknown alphabets, unsupported storage, different render scales and unverified transcriptions constrain the result."
+}
