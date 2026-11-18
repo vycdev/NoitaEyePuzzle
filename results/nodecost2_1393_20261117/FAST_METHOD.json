@@ -1,0 +1,19 @@
+{
+  "awake_seconds": 3102.0443780420464,
+  "composition": "An F choice intersects C through B exactly when it belongs to the inverse B union over C. Reductions keep the original order.",
+  "matching": "Explore each destination once per augmenting path and preserve row-size order. Alternating cycles give the same feasible arc union for any perfect matching.",
+  "profile_en1": {
+    "certificate": 0.0,
+    "composition": 70.50415242342355,
+    "frontier": 0.14598433300000166,
+    "io": 0.7470254169999416,
+    "matching": 131.68751358363454,
+    "other": 2.297864433000101,
+    "partial_score": 0.09076031899999988,
+    "propagate_other": 2.0633272149942803,
+    "row_filter": 392.46535815100026
+  },
+  "row_union": "Test required moved cells plus explicit changed targets. Restore each baseline cell if any surviving row leaves it fixed.",
+  "summary": "The candidate compresses the legal move rows, avoids repeated matching work, and uses inverse domains to find the same composition supports.",
+  "utc": "2026-11-17T23:52:32.062109+00:00"
+}

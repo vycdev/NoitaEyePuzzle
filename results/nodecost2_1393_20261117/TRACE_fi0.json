@@ -1,0 +1,200 @@
+{
+  "alive_at_cap": false,
+  "alive_at_cap_basis": null,
+  "awake_seconds": 1898.090526709042,
+  "full_frontier": {
+    "count": 0,
+    "depth": null,
+    "rank": null
+  },
+  "last": {
+    "deepest_full": 62,
+    "deepest_rows": 62,
+    "departure": {
+      "depth": 63,
+      "node": 157,
+      "nodes_below_inclusive": 10963,
+      "parent_node": 128
+    },
+    "depth": 96,
+    "full_consistent": false,
+    "interrupted": false,
+    "node": 157553,
+    "row_departure": {
+      "depth": 63,
+      "node": 157,
+      "nodes_below_inclusive": 10963,
+      "parent_node": 128
+    },
+    "rows_consistent": false,
+    "seconds": 299.999806083
+  },
+  "last_departure": {
+    "depth": 50,
+    "node": 74113,
+    "nodes_below_inclusive": 106,
+    "parent_node": 115
+  },
+  "last_row_departure": {
+    "depth": 50,
+    "node": 74113,
+    "nodes_below_inclusive": 106,
+    "parent_node": 115
+  },
+  "max_full_depth": 72,
+  "max_row_depth": 72,
+  "normalized_prefix": {
+    "historical": {
+      "bytes": 203338823,
+      "path": "generated/fg1389/outputs/fi0.json.expansions.jsonl",
+      "sha256": "95fb89d1822632c34ed9283b3f9bb3fbbb6fabc2e674bb512d026a4409e69c3d"
+    },
+    "records": 157107
+  },
+  "prunes": 136978,
+  "row_frontier": {
+    "count": 0,
+    "depth": null,
+    "rank": null
+  },
+  "row_prunes": 0,
+  "run": {
+    "beam_pruned": 136978,
+    "branch_nodes": 157107,
+    "child": {
+      "pid": 18321,
+      "returncode": 0,
+      "seconds": 300.201887458039,
+      "tag": "trace_fi0",
+      "watchdog": false
+    },
+    "distinct_texts": 201,
+    "elapsed_seconds": 300.012570958,
+    "expanded": 157553,
+    "first_certificate_seconds": 8.722998292,
+    "input": {
+      "bytes": 15559,
+      "path": "generated/nc1393/inputs/trace_fi0.txt",
+      "sha256": "7ff50295dd9b7ff8baec9370357f0352c6b012d28b81c09febb1b78e4bb05f29"
+    },
+    "maximum_depth": 173,
+    "nodes": 157553,
+    "nodes_per_second": 525.1546610093765,
+    "peak_rss_bytes": 461881344,
+    "scored_enqueues": 297663,
+    "status": "CAPPED",
+    "trace_queries": 10384341871
+  },
+  "samples": [
+    {
+      "current_depth": 0,
+      "deepest_full": 0,
+      "deepest_rows": 0,
+      "full_frontier": {
+        "count": 1,
+        "depth": 0,
+        "rank": 1
+      },
+      "node": 1,
+      "row_frontier": {
+        "count": 1,
+        "depth": 0,
+        "rank": 1
+      },
+      "seconds": 0.948160167
+    },
+    {
+      "current_depth": 110,
+      "deepest_full": 63,
+      "deepest_rows": 63,
+      "full_frontier": {
+        "count": 0,
+        "depth": null,
+        "rank": null
+      },
+      "node": 26660,
+      "row_frontier": {
+        "count": 0,
+        "depth": null,
+        "rank": null
+      },
+      "seconds": 60.000639
+    },
+    {
+      "current_depth": 81,
+      "deepest_full": 31,
+      "deepest_rows": 31,
+      "full_frontier": {
+        "count": 0,
+        "depth": null,
+        "rank": null
+      },
+      "node": 57403,
+      "row_frontier": {
+        "count": 0,
+        "depth": null,
+        "rank": null
+      },
+      "seconds": 120.001241292
+    },
+    {
+      "current_depth": 71,
+      "deepest_full": 31,
+      "deepest_rows": 31,
+      "full_frontier": {
+        "count": 0,
+        "depth": null,
+        "rank": null
+      },
+      "node": 88152,
+      "row_frontier": {
+        "count": 0,
+        "depth": null,
+        "rank": null
+      },
+      "seconds": 180.002461333
+    },
+    {
+      "current_depth": 112,
+      "deepest_full": 36,
+      "deepest_rows": 36,
+      "full_frontier": {
+        "count": 0,
+        "depth": null,
+        "rank": null
+      },
+      "node": 121588,
+      "row_frontier": {
+        "count": 0,
+        "depth": null,
+        "rank": null
+      },
+      "seconds": 240.001022833
+    }
+  ],
+  "seconds_by_group": {
+    "bookkeeping": 29.036343942728422,
+    "io": 5.964140030966451,
+    "propagation": 61.99920205789862,
+    "scoring": 203.01333213401017
+  },
+  "seconds_by_routine": {
+    "certificate": 0.3220629599999999,
+    "composition": 1.2151110820000792,
+    "frontier": 5.060585977992946,
+    "io": 5.964140030966451,
+    "matching": 13.80242424189371,
+    "other": 23.975757964735475,
+    "partial_score": 202.69126917401016,
+    "propagate_other": 0.16583675100231893,
+    "row_filter": 46.815829983002516
+  },
+  "terminal_truth": [
+    {
+      "depth": 72,
+      "node": 1469
+    }
+  ],
+  "truth_prunes": 0,
+  "utc": "2026-11-17T23:32:28.102139+00:00"
+}

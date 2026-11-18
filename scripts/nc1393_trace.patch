@@ -1,0 +1,185 @@
+--- scripts/fg1386_refill.cpp
++++ generated/nc1393/trace.cpp
+@@ -2,6 +2,7 @@
+ // Unchanged DFS is retained as an observationally logged equal-cap control.
+ // Trajectory propagation adapted from tp1335_solver.cpp. Frozen1298 evaluation.
+ #include "mc1383_eval.h"
++#include "nc1393_trace.h"
+ #include <algorithm>
+ #include <chrono>
+ #include <cstdint>
+@@ -28,6 +29,7 @@
+ struct Change{int v;Mask old;};
+ struct Stop{};
+ struct Solver{
++ NCTrace nc;
+  bool rowcomplete=false, use_dfs=false, retainall=false;
+  uint64_t scored_enqueues=0,scored_characters=0,branch_nodes=0,propagated_children=0;
+  vector<int> legalrows(int x){vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
+@@ -54,7 +56,7 @@
+  bool truthcompatible(){if(!tracker||!current_true)return false;
+   for(size_t i=0;i<d.size();++i)if(!(d[i]&(Mask(1)<<truthvals[i])))return false;return true;}
+  string sequencehash(){auto ctx=sequence_ctx;unsigned char h[32];CC_SHA256_Final(h,&ctx);string s;const char*z="0123456789abcdef";for(auto c:h){s+=z[c>>4];s+=z[c&15];}return s;}
+- void observation_summary(){ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned<<"}\n";expansions.flush();}
++ void observation_summary(){nc.log.flush();ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned<<"}\n";expansions.flush();}
+  int legalcount(int x){int count=0;for(const auto&row:catalogue[x]){bool ok=true;
+   for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}count+=ok;}return count;}
+  int n,a,support,states,enumlim; double cap; unsigned seed; bool restarts; bool branch_all=true;
+@@ -106,6 +108,7 @@
+   string extra;if(bank>>extra)throw runtime_error("trailing row bank content");
+  }
+  bool legalfilter(int p){
++  NCTrace::Scope nc_scope(nc,NCTrace::Row);
+   vector<Mask> unions(n,0);int count=0;
+   for(const auto& row:catalogue[p]){
+    bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(p,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}
+@@ -116,6 +119,7 @@
+   return true;
+  }
+  void leaf(vector<int> flat={}){
++  NCTrace::Scope nc_scope(nc,NCTrace::Certificate);
+   ++survivors;if(flat.empty())flat=key();if(keepall)solutions.push_back(flat);
+   Key k;k.q.assign(flat.begin()+a*n,flat.end());k.t.resize(a,vector<int>(n));
+   for(int x=0;x<a;++x)for(int r=0;r<n;++r)k.t[x][r]=(flat[x*n+r]+n-1)%n;
+@@ -126,6 +130,7 @@
+    if(direct(e.text,k)!=fullcipher)throw runtime_error("physical re-encryption failed");
+    ++certificates;if(firstcert<0)firstcert=elapsed();
+    if(seen_text.insert(packed(e.text)).second){
++    nc.certificate(expanded);
+     logcertificate(k,e);
+    }
+    if(!havecert||e.lm>certeval.lm){havecert=true;certkey=k;certeval=e;}
+@@ -147,6 +152,7 @@
+  }
+  void logcertificate(const Key& k,const Eval& e){
+   double S=fullS(e.text),old=old_unknown(e.text),when=elapsed();uint64_t rank=seen_text.size();
++  NCTrace::Scope nc_io(nc,NCTrace::Log);
+   if(rowcomplete||retainall){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
+   ofstream meta(out+".certificates.jsonl",ios::app);meta.precision(17);
+   meta<<"{\"rank\":"<<rank<<",\"seconds\":"<<when<<",\"S\":"<<S<<",\"old4\":"<<old<<",\"text_sha256\":\""<<texthash(e.text)<<"\"}\n";
+@@ -185,6 +191,7 @@
+   }return -1;
+  }
+  vector<int> canonical(){
++  NCTrace::Scope nc_scope(nc,NCTrace::Certificate);
+   vector<int> flat;
+   for(int x=0;x<a;++x){bool found=false;
+    for(const auto& row:catalogue[x]){
+@@ -218,6 +225,7 @@
+  bool assign(int p,int r,int y){return reduce(ix(p,r),Mask(1)<<y);}
+  void undo(size_t t){clearq();while(trail.size()>t){auto c=trail.back();trail.pop_back();d[c.v]=c.old;}}
+  bool perm(int p){
++  NCTrace::Scope nc_scope(nc,NCTrace::Perm);
+   if(p<a&&!legalfilter(p))return false;
+   // Singleton and inverse-singleton filtering before exact matching/SCC pruning.
+   for(int inv=0;inv<2;++inv)for(int r=0;r<n;++r){Mask m=d[ix(p,r,inv)];if(!m)return false;
+@@ -239,6 +247,7 @@
+   return true;
+  }
+  bool composition(int b,bool bi,int f,bool fi,int c,bool ci){
++  NCTrace::Scope nc_scope(nc,NCTrace::Composition);
+   // C=B o F. Arc consistency also uses the inverse fact that every B row is used.
+   for(int p=0;p<n;++p){Mask options=d[ix(f,p,fi)],keep=0,u=0,cm=d[ix(c,p,ci)];
+    while(options){int s=bit(options);options&=options-1;Mask bm=d[ix(b,s,bi)];if(bm&cm){keep|=Mask(1)<<s;u|=bm;}}
+@@ -248,6 +257,7 @@
+   return true;
+  }
+  bool propagate(){
++  NCTrace::Scope nc_scope(nc,NCTrace::Propagate);
+   while(head<queue.size()){
+    int id=queue[head++];dirty[id]=0;++propops;
+    if((propops&255)==0){struct rusage ru{};getrusage(RUSAGE_SELF,&ru);if(ru.ru_maxrss>3ull*1024*1024*1024)throw runtime_error("RSS_3_GIB");if(elapsed()>=cap)throw Stop();}
+@@ -265,6 +275,7 @@
+  int fixed(){int z=0;for(int j=0;j<a;++j)for(int r=0;r<n;++r)z+=pc(d[ix(j,r)])==1;return z;}
+  vector<int> key(){vector<int>k;for(int j=0;j<a+1;++j)for(int r=0;r<n;++r)k.push_back(bit(d[ix(j,r)]));return k;}
+  void output(){
++  NCTrace::Scope nc_io(nc,NCTrace::Log);
+   observation_summary();
+   savecertificates();
+   string temp=out+".tmp";ofstream o(temp);o.precision(17);struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
+@@ -365,6 +376,7 @@
+  }
+  struct Partial{int need=-1,decided=0;double sum=0;bool bad=false;vector<vector<int>> text;};
+  Partial partial(){
++  NCTrace::Scope nc_scope(nc,NCTrace::Partial);
+   Partial outp;
+   for(size_t b=0;b<fullcipher.size();++b){
+    vector<int> pos(n,-1),upto(n,0),body;
+@@ -416,13 +428,20 @@
+   size_t estimated_state_bytes=d.size()*sizeof(Mask)+sizeof(BeamState)+128;
+   frontier_cap=beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0;
+   auto enqueue=[&](int depth,int subtree){
++   NCTrace::Scope nc_scope(nc,NCTrace::Frontier);
+    Partial p=partial();if(p.bad){++invalid_suffixes;return;}
+    scored_enqueues+=p.decided>0;scored_characters+=p.decided;
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+    st->truth=truthcompatible();st->subtree=subtree;
+    st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
++   {
++    NCTrace::Scope nc_scope(nc,NCTrace::Log);
++    bool rows=tracker&&nc.current_rows;
++    if(!st->truth)for(int i=0;rows&&i<a*2*n;++i)rows=bool(d[i]&(Mask(1)<<truthvals[i]));
++    nc.queued(st->serial,depth,st->truth,rows,st->decided,st->priority);
++   }
+    frontier.insert(std::move(st));
+-   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
++   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;nc.discarded((*frontier.begin())->serial,(*frontier.begin())->truth,elapsed());frontier.erase(frontier.begin());++beam_pruned;}
+    frontier_peak=max(frontier_peak,frontier.size());
+   };
+   enqueue(0,-1);
+@@ -430,7 +449,7 @@
+    if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
+    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
+    int truthrank=-1,truthdepth=-1,truthdecided=-1;double truthpriority=0;
+-   if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
++   // Step 1393 reconstructs rank from the trace without scanning the live frontier.
+    auto it=prev(frontier.end());
+    // FAIRGATE: score ties share work across the first decision's subtrees.
+    // Scan in the historical order; that order resolves equal expansion counts.
+@@ -441,7 +460,7 @@
+      if(used<count){count=used;it=prev(ri.base());}
+     }
+    }
+-   auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   auto st=*it;NCTrace::Node nc_node(nc,expanded+1,st->serial,frontier.size(),st->depth,st->truth,elapsed());if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+    int bv=prefix_choice();
+@@ -457,19 +476,27 @@
+    int y=bit(opts),baseline=inverse?(br+n-1)%n:(br+1)%n;
+    if(bp<a&&support<n&&(opts&(Mask(1)<<baseline)))y=baseline;
+    size_t mark=trail.size();
+-   int legalchildren=0,rowcount=tracker&&bp<a?legalcount(bp):-1;
++   int legalchildren=0,rowcount=-1;
++   nc.decision(expanded,bv,y,tracker?truthvals[bv]:-1);
+    if(rowcomplete&&bp<a){
+     auto rows=legalrows(bp);rowcount=rows.size();
+     for(int j:rows){if(elapsed()>=cap)throw Stop();bool ok=setrow(bp,j);
+      if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;activity[bp]+=1.0;}undo(mark);}
+    }else{
+    for(int arm=0;arm<2;++arm){
++    nc.arm=arm;
+     bool ok=arm==0?reduce(bv,Mask(1)<<y):reduce(bv,full&~(Mask(1)<<y));
+-    if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;if(bp<a)activity[bp]+=1.0;}
++    if(ok&&propagate()){++legalchildren;
++     if(!nc.oracle||depth>=nc.oracle||truthcompatible()){
++      enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);
++      if(depth==0)subtree_expanded.push_back(0);
++     }
++    }else{++fails;if(bp<a)activity[bp]+=1.0;}
+     undo(mark);
+    }
+    }
+    ++branch_nodes;propagated_children+=legalchildren;
++   NCTrace::Scope nc_log(nc,NCTrace::Log);
+    expansions.precision(17);expansions<<"{\"node\":"<<expanded<<",\"depth\":"<<depth<<",\"letter\":"<<bp<<",\"cell\":"<<br<<",\"inverse\":"<<inverse<<",\"children\":"<<legalchildren<<",\"legal_rows\":"<<rowcount<<",\"frontier\":"<<frontier.size()<<",\"truth\":"<<st->truth<<",\"truth_rank\":"<<truthrank<<",\"truth_depth\":"<<truthdepth<<",\"truth_decided\":"<<truthdecided<<",\"truth_priority\":"<<truthpriority<<",\"priority\":"<<st->priority<<",\"decided\":"<<st->decided<<",\"subtree\":"<<st->subtree<<"}\n";
+   }
+   exhaustive=beam_pruned==0;status=exhaustive?(survivors?"ALL":"UNSAT"):"BEAM_EXHAUSTED";
+@@ -518,5 +545,5 @@
+ #endif
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
+- try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else if(arg=="--nc-oracle"&&j+1<argc)s.nc.oracle=stoi(argv[++j]);else return 2;}
++ try{s.nc.open(s.out);s.read(argv[1]);if(s.nc.oracle&&!s.tracker)return 2;s.run();s.nc.finish();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}

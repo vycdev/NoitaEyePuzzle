@@ -1,0 +1,73 @@
+--- scripts/fg1386_refill.cpp
++++ generated/nc1393/fast.cpp
+@@ -15,0 +16 @@
++#include "nc1393_fast.h"
+@@ -107,0 +109,2 @@
++ vector<vector<SparseRow>> sparse_rows;
++ array<Mask, 32> baseline_mask{};
+@@ -109,6 +112,2 @@
+-  vector<Mask> unions(n,0);int count=0;
+-  for(const auto& row:catalogue[p]){
+-   bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(p,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}
+-   if(ok){++count;for(int r=0;r<n;++r)unions[r]|=Mask(1)<<((row[r]+1)%n);}
+-  }
+-  if(!count)return false;
++  array<Mask, 32> unions{};
++  if(!legal_row_union(sparse_rows[p],d.data()+ix(p,0),baseline_mask.data(),n,full,unions.data()))return false;
+@@ -224 +223,5 @@
+-   if(pc(m)==1){int c=bit(m);for(int s=0;s<n;++s)if(s!=r&&!reduce(ix(p,s,inv),full&~(Mask(1)<<c)))return false;}}
++   if(pc(m)==1){
++    int c=bit(m);Mask others=d[ix(p,c,!inv)]&~(Mask(1)<<r);
++    for(;others;others&=others-1){int s=bit(others);if(!reduce(ix(p,s,inv),full&~(Mask(1)<<c)))return false;}
++   }}
++
+@@ -228,11 +231,5 @@
+-  vector<int> match(n,-1),rowmatch(n,-1);
+-  function<bool(int,Mask&)> aug=[&](int r,Mask& seen){Mask m=d[ix(p,r)]&~seen;while(m){int c=bit(m);m&=m-1;seen|=Mask(1)<<c;
+-    if(match[c]<0||aug(match[c],seen)){match[c]=r;rowmatch[r]=c;return true;}}return false;};
+-  vector<int>order(n);iota(order.begin(),order.end(),0);stable_sort(order.begin(),order.end(),[&](int x,int y){return pc(d[ix(p,x)])<pc(d[ix(p,y)]);});
+-  for(int r:order){Mask seen=0;if(!aug(r,seen))return false;}
+-  vector<vector<int>>graph(2*n);for(int r=0;r<n;++r){Mask m=d[ix(p,r)];while(m){int c=bit(m);m&=m-1;if(rowmatch[r]==c)graph[n+c].push_back(r);else graph[r].push_back(n+c);}}
+-  vector<int>idx(2*n,-1),low(2*n),stack,comp(2*n,-1);vector<char>on(2*n,0);int clock=0,cc=0;
+-  function<void(int)> visit=[&](int v){idx[v]=low[v]=clock++;stack.push_back(v);on[v]=1;for(int w:graph[v]){if(idx[w]<0){visit(w);low[v]=min(low[v],low[w]);}else if(on[w])low[v]=min(low[v],idx[w]);}
+-   if(low[v]==idx[v]){while(true){int w=stack.back();stack.pop_back();on[w]=0;comp[w]=cc;if(w==v)break;}++cc;}};
+-  for(int v=0;v<2*n;++v)if(idx[v]<0)visit(v);
+-  for(int r=0;r<n;++r){Mask m=d[ix(p,r)],keep=0;while(m){int c=bit(m);m&=m-1;if(rowmatch[r]==c||comp[r]==comp[n+c])keep|=Mask(1)<<c;}if(!reduce(ix(p,r),keep))return false;}
++  const Mask* domains=d.data()+ix(p,0);
++  if(all_of(domains,domains+n,[](Mask m){return pc(m)==1;}))return true;
++  MatchingSupport matching(domains,n);
++  if(!matching.solve())return false;
++  for(int r=0;r<n;++r)if(!reduce(ix(p,r),matching.supported(r,domains[r])))return false;
+@@ -242,6 +239,23 @@
+-  // C=B o F. Arc consistency also uses the inverse fact that every B row is used.
+-  for(int p=0;p<n;++p){Mask options=d[ix(f,p,fi)],keep=0,u=0,cm=d[ix(c,p,ci)];
+-   while(options){int s=bit(options);options&=options-1;Mask bm=d[ix(b,s,bi)];if(bm&cm){keep|=Mask(1)<<s;u|=bm;}}
+-   if(!reduce(ix(f,p,fi),keep)||!reduce(ix(c,p,ci),u))return false;}
+-  for(int s=0;s<n;++s){Mask options=d[ix(f,s,!fi)],u=0;while(options){int p=bit(options);options&=options-1;u|=d[ix(c,p,ci)];if(u==full)break;}
+-   if(!reduce(ix(b,s,bi),u))return false;}
++  // C=B o F. Use the inverse B domains to find the same supported F values
++  // when there are fewer target values in C than candidates in F.
++  const Mask* bp=d.data()+ix(b,0,bi);
++  const Mask* binv=d.data()+ix(b,0,!bi);
++  const Mask* fp=d.data()+ix(f,0,fi);
++  const Mask* finv=d.data()+ix(f,0,!fi);
++  const Mask* cp=d.data()+ix(c,0,ci);
++  for(int p=0;p<n;++p){
++   Mask options=fp[p],cm=cp[p],keep=0,u=0;
++   if(cm==full||pc(cm)<pc(options)){
++    keep=cm==full?options:options&domain_union(binv,cm,full);
++    u=domain_union(bp,keep,full);
++   }else{
++    for(Mask remaining=options;remaining;remaining&=remaining-1){
++     int s=bit(remaining);Mask bm=bp[s];
++     if(bm&cm){keep|=Mask(1)<<s;u|=bm;}
++    }
++   }
++   if(!reduce(ix(f,p,fi),keep)||!reduce(ix(c,p,ci),u))return false;
++  }
++  for(int s=0;s<n;++s){
++   if(!reduce(ix(b,s,bi),domain_union(cp,finv[s],full)))return false;
++  }
+@@ -507,0 +522,2 @@
++  sparse_rows=sparse_catalogue(catalogue,n);
++  for(int r=0;r<n;++r)baseline_mask[r]=Mask(1)<<((r+1)%n);

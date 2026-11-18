@@ -1,10 +1,28 @@
-## Daily summary — November 17, 2026, step 1392
+## Daily summary — November 18, 2026, step 1393
 
-We checked that the card-puzzle decoder and its scoring files still matched the earlier run.
-The supplied key reproduced all nine messages in the revealed English practice case.
-The earlier English reference returned exactly the 1,027 characters used to make it.
-The 20-minute cutoff left the full replay unfinished, so we stopped before measuring search cost or testing a faster decoder.
-Next we will give the fixed reference replay enough time to finish before tracing the search choices.
+The five-minute replay matched 9,238 earlier search records.
+The exact planted answer was still waiting in the search queue in 3 traced practice cases.
+The redesigned decoder ran 8.38 times as fast on the measured English case.
+The selection rule returned readable text in 3 practice runs.
+Next we will run a freshly sealed 7/16 gate under the handed-off 3,600-second budget.
+
+<!-- BEGIN_NODECOST2_1393 -->
+## Step 1393 — NODECOST2
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1393-PREFIX|Match both five-minute replay logs to the archived branch order.|SIGNAL for reproducibility only. Frozen 9,238, logging 8,867 identical complete records.|
+|1393-TRACE|Use revealed rows to locate the departure, queued truth and per-node cost.|SIGNAL for search diagnosis only. The planted key remained reachable at the cap in en0, en1, fi1.|
+|1393-SPEED|Test exact faster propagation against frozen branches and first certificate.|SIGNAL. KEPT, 8.38×.|
+|1393-DECODE|Check certified 98% recovery using R2 at the per-case budgets.|SIGNAL on revealed plants. 2/5 plant runs pass, null clean.|
+
+|Step|Law and settings|Known|Budget per case|Development result|
+|---|---|---|---|---|
+|1393|L1249, 29 cards, blank names, supplied readers|7/16, 449/1,027|1,200 s, English also 3,600 s|2/5 plant runs pass, null clean|
+
+[Report](NODECOST2_20261117.md) · [Receipts](../results/nodecost2_1393_20261117/)
+
+<!-- END_NODECOST2_1393 -->
 
 <!-- BEGIN_NODECOST_1392 -->
 ## Step 1392 — NODECOST
@@ -30452,3 +30470,41 @@ Step 1384 checked whether annealer row votes could guide complete W4 refill on t
 | 2026-11-17 / Tier 1 / 1390 WORDCRIB | L1249, 29 cards, unknown names, supplied readers, 7/16 known. Rank boundary continuations using only frozen S, then propagate each proposed crib for at most 10 s. Advance at ≥90/180 en1 wrong refutations and ≥5/9 true top-20 ranks. | Threshold stop. Wrong refutations were en1 175/180, en0 128/180, and fi0 177/180. All 27 true continuations survived. True top-20 counts were 0/9, 1/9, and 0/9. The fixed-node en0 replay returned 1,022/1,027 under R2. Zero extended decode or null calls. See [WORDCRIB](WORDCRIB_20261117.md). |
 
 The puzzle rules ruled out most of the English guesses for en1, and every true continuation survived. The language model left all nine of those continuations outside its top 20, so the planned decoding experiment stopped at the pilot.
+
+<!-- Folded step1388_IDEAS_ROWS.md by NODECOST2 -->
+Three frozen 1358 banks were rebuilt and retained; EN_b contains an exact readable English candidate, but frozen R2 abstains on both completed plants (0/2 returned at least 98%). FI_c remains a search failure with all 27 planted rows present, and the null decoder was interrupted after 539.9 s, so no fresh handoff or gate credit follows.
+
+|Date|Step|Hypothesis / expected observation / test|Tier1 result|Tracked number|
+|---|---|---|---|---|
+|2026-11-17|1388|Frozen builder banks plus input-only repair, probing, frequency order and R2 should return >=98% on the opened 1372 cases; test fixed order and matched null.|UNCLEAR — dev only; [report](BANKREBUILD_20261117.md).|2026-11-17 \| 1388 \| frozen 1358 builder +1376 repair +1381 probing +1385 frequency A +R2 \| L1249, names unknown, 29 cards \| 3/8 \| dev 0/2 selected returns >=98%; exact EN_b candidate present; null incomplete \| 1,200 s per decode \| builder worker-seconds: EN_b 5389.3; FI_c 5391.4; gate_null 5388.8|
+
+<!-- Folded step1391_IDEAS_ROWS.md by NODECOST2 -->
+| Date / Tier 1 / ID | Hypothesis, expected observation and test | Result and numerical scope |
+|---|---|---|
+| 2026-11-17 / Tier 1 / 1391 PORTFOLIO close | Frozen 1360 acceptance rule, 7/16 known. Verify continuation output seals and replay input-only acceptance across both original and continued restarts. | NOTHING. Gate FAIL 2/4, both Finnish exact. Null 0/3 accepted. 44 continuation endpoints verified, one spent startup. Report-only English best 631 and 788 of 1,027. See [CRIBRECALL](CRIBRECALL_20261117.md). |
+| 2026-11-17 / Tier 1 / 1391 CRIBRECALL C | Frozen order-5 S with incremental propagation after every character could expose the true continuation in the top 20 at five en1 boundaries. Seal the same 27 boundaries and compare with language-only and shuffled controls. | NOTHING. Ranked C en1/en0/fi0 1/9, 1/9, 2/9. Same-menu LM only 1/9 each. Shuffled 0/9 each. True survival 27/27. |
+| 2026-11-17 / Tier 1 / 1391 CRIBRECALL D | Work-separated word bigrams and the original 10-second propagation could reach the same threshold at an equal 256-call budget. | NOTHING. Ranked D 2/9 each. LM only 0/9, 1/9, 2/9. Shuffled 0/9, 0/9, 2/9. True survival 27/27. No Stage B2 decoding. |
+
+The fresh portfolio passed on the two Finnish practice messages and failed its three-of-four requirement. Both new word-guessing methods preserved every correct continuation under the puzzle rules, but neither found enough of them near the top of its list to continue at 7/16 known.
+
+<!-- Folded step1394_IDEAS_ROWS.md by NODECOST2 -->
+| Date / Tier 1 / ID | Hypothesis, expected observation and test | Result and numerical scope |
+|---|---|---|
+| 2026-11-17 / Tier 1 / 1394 LONGBUDGET | A four-hour cap may let the unchanged 1378 decoder reach legal English puzzle certificates at 7/16 known. Grade R2 at four inclusive times on five revealed English plants, fi1 and one matched null. | UNCLEAR. `longbudget_1394` accepted for seven cases with two workers. The 600 s en1 pilot found zero certificates in 8,537 expansions. The 60 s restart test yielded two unique completions. [LONGBUDGET](LONGBUDGET_20261117.md). |
+
+The Mac runner accepted a four-hour search for all seven practice packs after the decoder matched its historical branch log and the restart test preserved the completed case. The preparation produced no new readable text, and the longer search still needs to be scored against the practice answers.
+
+<!-- Folded step1395_IDEAS_ROWS.md by NODECOST2 -->
+## FREQ83 step 1395 — November 18, 2026
+
+The 83-card resize matched the first 6,951 historical branch records and recovered all 1,027 characters of each practice text when given its planted key. With the keys hidden and the complete texts supplied, both runs reached their time limits before branching, so the 75% trials and shuffled null were skipped.
+
+| Tier 1 hypothesis | Expected observation | Test | Result |
+|---|---|---|---|
+| The 1378 frequency-ordered solver can recover 83-card L1249 practice moves with full text supplied. | At least one exact all-nine re-encryption certificate, allowing that language to advance to 75%. | Hash-checked DECK83 EN/FI, supplied readers and 1,027 crib characters, names and moves unknown, 600 s per case. | NOTHING at this budget. 0/2 certificates, 0 nodes per case, both stopped in root propagation. The 75% and null outcomes remain open. |
+
+| Date | Step | Solver | Model and supplied information | Known level | Result | Budget |
+|---|---:|---|---|---|---|---|
+| 2026-11-18 | 1395 | Resized frozen 1378 frequency order | L1249, 83 cards, names and moves unknown, readers supplied | 100%, 1,027/1,027 | 0/2 certificates, 0 nodes, 0.00 nodes/s. The 75% cases and null were skipped. | 600 s per case, watchdog at 612 s |
+
+[Report](FREQ83_20261118.md)

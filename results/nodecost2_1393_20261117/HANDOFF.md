@@ -1,0 +1,3 @@
+# Fresh 7/16 gate handoff
+
+Freeze this exact binary and R2 before generating two new English and two new Finnish 29-card L1249 plants with blank names, supplied readers, and 449 of 1,027 characters known. Use a 3,600-second measured awake search budget per case and the same budget for the matched null, using the frozen suffix shuffle that preserves the supplied prefixes. The demonstrated null check used 1,200 seconds. Hold the branch order, scoring tables, 256 MiB frontier, R2, and legality checks fixed. Seal outputs before revealing the answers. Apply the owner's existing three-of-four 98% and proven-equivalence gate with independent all-nine re-encryption. Use the [tested binary](STAGE3.json), [build](BUILD_fast.json), and [verified scoring and R2 pins](STAGE0.json).

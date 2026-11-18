@@ -1,0 +1,162 @@
+{
+  "awake_seconds": 5297.900151917012,
+  "checks": {
+    "dev_en0": {
+      "branch_records": 19997,
+      "expansions": 20000,
+      "sha256": "cffc6a99567b896af7002cb6744c5d21d4b0b8528d283d5d3b3d23fbfce3da86"
+    },
+    "en1": {
+      "archived_baseline": {
+        "historical": {
+          "bytes": 3228113,
+          "path": "generated/fg1389/outputs/en1.json.expansions.jsonl",
+          "sha256": "5272fe331b167980f9fbaa81727398a02be79da221583aae1b742aff6168b1df"
+        },
+        "records": 14481
+      },
+      "branch_records": 20000,
+      "domain_depth_sha256": "52f99e5afb1494709ff21e2583c0e67d224f9b2fb9cfd91ae1cd645a473d7c2d",
+      "expansions": 20000,
+      "sha256": "d391e5c080864a1e009f20ce91c622d0a2bd4f86a58b74dbf72986c12f8a1246"
+    },
+    "fi0": {
+      "expected": {
+        "S": -2.066014993093531,
+        "old4": -2.0721519919167317,
+        "rank": 1,
+        "seconds": 6.772522417,
+        "text_sha256": "7d3be0bee136d296f5b140de02d3358d5863a5a7796b846bd24b7025670e6e18"
+      },
+      "first_certificate": {
+        "S": -2.066014993093531,
+        "old4": -2.0721519919167317,
+        "rank": 1,
+        "seconds": 3.159584541,
+        "text_sha256": "7d3be0bee136d296f5b140de02d3358d5863a5a7796b846bd24b7025670e6e18"
+      },
+      "reencrypted": true
+    }
+  },
+  "executable": {
+    "bytes": 156536,
+    "path": "generated/nc1393/fast",
+    "sha256": "94efa73fc830de2580f1dc90eab7e13c763a5e0764ba58c23b90094771ab5dec"
+  },
+  "kept": true,
+  "runs": {
+    "baseline": {
+      "beam_pruned": 0,
+      "branch_nodes": 20000,
+      "child": {
+        "pid": 24588,
+        "returncode": 0,
+        "seconds": 2184.2044944589725,
+        "tag": "frozen_en1",
+        "watchdog": false
+      },
+      "distinct_texts": 0,
+      "elapsed_seconds": 2184.000764042,
+      "expanded": 20000,
+      "first_certificate_seconds": -1,
+      "input": {
+        "bytes": 15594,
+        "path": "generated/nc1393/inputs/frozen_en1.txt",
+        "sha256": "8ac8b3c53898b6ed8906bf373f73f083dfcc35bfae19f01b037f664c85e76e07"
+      },
+      "maximum_depth": 83,
+      "nodes": 20000,
+      "nodes_per_second": 9.157505953883167,
+      "peak_rss_bytes": 147636224,
+      "scored_enqueues": 0,
+      "status": "NODE_LIMIT",
+      "trace_queries": 720774
+    },
+    "fast": {
+      "dev_en0": {
+        "beam_pruned": 0,
+        "branch_nodes": 19997,
+        "child": {
+          "pid": 24744,
+          "returncode": 0,
+          "seconds": 322.60280012496514,
+          "tag": "fast_dev_en0",
+          "watchdog": false
+        },
+        "distinct_texts": 3,
+        "elapsed_seconds": 322.445518541,
+        "expanded": 20000,
+        "first_certificate_seconds": 320.747304583,
+        "input": {
+          "bytes": 15587,
+          "path": "generated/nc1393/inputs/fast_dev_en0.txt",
+          "sha256": "b80325b4ce0b9e0b89ab8098d1abad7640e1790b7fce8a71a1a991862f25c949"
+        },
+        "maximum_depth": 174,
+        "nodes": 20000,
+        "nodes_per_second": 62.02598222017756,
+        "peak_rss_bytes": 147800064,
+        "scored_enqueues": 1977,
+        "status": "NODE_LIMIT",
+        "trace_queries": 72572805
+      },
+      "en1": {
+        "beam_pruned": 0,
+        "branch_nodes": 20000,
+        "child": {
+          "pid": 24589,
+          "returncode": 0,
+          "seconds": 260.9074872909696,
+          "tag": "fast_en1",
+          "watchdog": false
+        },
+        "distinct_texts": 0,
+        "elapsed_seconds": 260.489589167,
+        "expanded": 20000,
+        "first_certificate_seconds": -1,
+        "input": {
+          "bytes": 15594,
+          "path": "generated/nc1393/inputs/fast_en1.txt",
+          "sha256": "8ac8b3c53898b6ed8906bf373f73f083dfcc35bfae19f01b037f664c85e76e07"
+        },
+        "maximum_depth": 83,
+        "nodes": 20000,
+        "nodes_per_second": 76.77850029997931,
+        "peak_rss_bytes": 149585920,
+        "scored_enqueues": 0,
+        "status": "NODE_LIMIT",
+        "trace_queries": 720774
+      },
+      "fi0": {
+        "beam_pruned": 0,
+        "branch_nodes": 201,
+        "child": {
+          "pid": 29328,
+          "returncode": 0,
+          "seconds": 3.2927100000088103,
+          "tag": "fast_fi0",
+          "watchdog": false
+        },
+        "distinct_texts": 1,
+        "elapsed_seconds": 3.161790958,
+        "expanded": 202,
+        "first_certificate_seconds": 3.159514833,
+        "input": {
+          "bytes": 15489,
+          "path": "generated/nc1393/inputs/fast_fi0.txt",
+          "sha256": "81c5989368f71af08c6bcafe5e5a4ac23cd907118f3913d300a46f2ae107d4d3"
+        },
+        "maximum_depth": 77,
+        "nodes": 202,
+        "nodes_per_second": 63.88784163257133,
+        "peak_rss_bytes": 156467200,
+        "scored_enqueues": 243,
+        "status": "SAT",
+        "trace_queries": 8405085
+      }
+    }
+  },
+  "speedup": 8.384215165857688,
+  "status": "KEPT",
+  "utc": "2026-11-18T00:29:07.932018+00:00"
+}

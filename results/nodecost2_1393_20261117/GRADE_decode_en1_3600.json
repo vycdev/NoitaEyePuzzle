@@ -1,0 +1,59 @@
+{
+  "awake_seconds": 11307.57330925006,
+  "case": "en1",
+  "certified_residuals": [
+    660,
+    663
+  ],
+  "ciphertext_sha256": "4445add4bded0c3824d91144f17fbd862f7d86acdb6fedf21805f3320edce491",
+  "correct": 1025,
+  "passes": true,
+  "r2": "return",
+  "readable_certificates": 11709,
+  "retained": 1000,
+  "rule": {
+    "bytes": 3703,
+    "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+    "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+  },
+  "run": {
+    "beam_pruned": 204753,
+    "branch_nodes": 366052,
+    "child": {
+      "pid": 46433,
+      "returncode": 0,
+      "seconds": 2113.528889374982,
+      "tag": "decode_en1_3600",
+      "watchdog": false
+    },
+    "distinct_texts": 14016,
+    "elapsed_seconds": 2113.429991791,
+    "expanded": 384641,
+    "first_certificate_seconds": 1633.631101208,
+    "input": {
+      "bytes": 15590,
+      "path": "generated/nc1393/inputs/decode_en1_3600.txt",
+      "sha256": "1a741971efbef593d1e566a537f2a7579c26db97e4de61e2ccfa1a1ce938868d"
+    },
+    "maximum_depth": 203,
+    "nodes": 384641,
+    "nodes_per_second": 181.99845819072567,
+    "peak_rss_bytes": 495337472,
+    "scored_enqueues": 511137,
+    "status": "BEAM_EXHAUSTED",
+    "trace_queries": 19060812422
+  },
+  "selected": {
+    "discovery_rank": 24,
+    "exact_all_nine_reencryption": true,
+    "score4": -2.223059528696116,
+    "score5": -2.3644423170986397,
+    "text_sha256": "d29e85b9d6a625abb02c79757a16666908ce8c3281f1337862a6fd7d46a76885",
+    "witness": {
+      "bytes": 18305,
+      "path": "generated/nc1393/outputs/decode_en1_3600_R2_RETURNED.json",
+      "sha256": "61f2cbadb25702a99756ef4ebe3a195093e359a9be98617486889acc1f9f7015"
+    }
+  },
+  "utc": "2026-11-18T02:09:17.637599+00:00"
+}
