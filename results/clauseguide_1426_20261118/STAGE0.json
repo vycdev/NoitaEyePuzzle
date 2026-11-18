@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-18T17:09:55.323891+00:00",
+  "awake_seconds": 396.3214915829012,
+  "remaining_seconds": 14003.67809137504,
+  "free_bytes": 97894400000,
+  "status": "PASS",
+  "engine": {
+    "path": "generated/cg1426/stock/cn1420_pool.py",
+    "bytes": 17529,
+    "sha256": "eacf5499502b228401bfa27adbf72f316ccf92016cab75e3e9fd070371b4d781"
+  },
+  "prior": {
+    "path": "results/clauselean_1420_20261118/MAIN38A_EN_a.json",
+    "bytes": 30682,
+    "sha256": "ee4177ac6074294e8b15f5435d94d668d50d37a5dce3750683dfe9b86a9f9631"
+  },
+  "input": {
+    "path": "generated/cn1420/inputs/EN_a.txt",
+    "bytes": 14318,
+    "sha256": "ccea5cdbc15c7b0919437031a13ba5a270fe93c85ef07d7c5ddbea746b5c749a"
+  },
+  "root": {
+    "path": "generated/cl1416/inputs/EN_a.root.json",
+    "bytes": 83482,
+    "sha256": "c122ce7d1a01943082760e917360d3ea5c0d8524d4f3889076d352d97a625fa0"
+  },
+  "timing": {
+    "tag": "prefix_EN_a",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "generated/cg1426/stock/cn1420_pool.py",
+      "solve",
+      "B",
+      "generated/cn1420/inputs/EN_a.txt",
+      "generated/cl1416/inputs/EN_a.root.json",
+      "generated/cg1426/outputs/prefix_EN_a.json",
+      "546181.253200833",
+      "50",
+      "544382.053200833",
+      "adaptive"
+    ],
+    "pid": 68831,
+    "cap_seconds": 1800,
+    "launched_utc": "2026-11-18T17:04:27.131656+00:00",
+    "free_bytes_before": 95436800000,
+    "sampled_rss_bytes": 2482094080,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 326.7850039169425,
+    "peak_rss_bytes": 2482159616,
+    "cpu_seconds": 299.039671,
+    "log": {
+      "path": "generated/cg1426/outputs/prefix_EN_a.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "output": {
+    "path": "generated/cg1426/outputs/prefix_EN_a.json",
+    "bytes": 1497044,
+    "sha256": "de929312e619288aad39c9d428161718576dba65c9077ce5b8cc8dc535a4c517"
+  },
+  "stop": "TEXT_LIMIT",
+  "pool": 50,
+  "prefix_matches": true,
+  "first": {
+    "correct": 966,
+    "total": 1027,
+    "reencrypted": 9,
+    "text_sha256": "21ebebd2022ae73adb733c4335ca66bc6abde5180550cf869f82a7093e117d5d"
+  },
+  "first_expected": "21ebebd2022ae73adb733c4335ca66bc6abde5180550cf869f82a7093e117d5d",
+  "best": 999,
+  "message_replays": 450
+}
