@@ -1,3 +1,28 @@
+## Daily summary — November 18, 2026, step 1414
+
+We widened the practice puzzle so that each move could touch any four cards.
+The wider program found the same keys and text as an exhaustive check of a seven-card puzzle.
+Readable synthetic text appeared in the blank-start search.
+The shuffled practice message stayed unreadable.
+Next we will make the move checks faster so the search can reach more guesses.
+
+<!-- BEGIN_W4EXACT_1414 -->
+## Step 1414 — W4EXACT
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1414-EXACT|Catalogue widening preserves exact search and certification.|PASS. 221,474 moves, 5,000 matched L1249 records, 7 toy keys, 5 texts, and an exact supplied-row result with a rejected wrong prefix.|
+|1414-PILOT|The fast full W4 catalogue improves 75% practice search.|GO. Scores and planted paths are in the stage receipt.|
+|1414-MAIN|Blank W4 move rows and unknown names are recoverable at 75% and 50%.|W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.|
+
+|Date / step|Model and settings|Known|Development result|Budget|
+|---|---|---|---|---|
+|2026-11-18 / 1414|W4, 29 cards, unknown names and move rows, supplied readers|75% (766/1,027) and 50% (511/1,027)|W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.|600 s pilots, 1,200 s at 75%, 3,600 s at 50%, 1,800 s null|
+
+[Report](W4EXACT_20261118.md) · [Receipts](../results/w4exact_1414_20261118/)
+
+<!-- END_W4EXACT_1414 -->
+
 ## Daily summary — November 18, 2026, step 1407
 
 We tested two ways of sharing search time across early guesses in a practice version of the puzzle.
@@ -30719,3 +30744,46 @@ The fresh four-hour 7/16 gate is sealed and ready behind the two preceding long 
 | 2026-11-18 | 1412 | L1249, 29 cards, blank names, supplied readers | 449/1,027 (7/16) | Revealed 1394 snapshot had 3/4 English plants pass, a clean null and two cases pending. Fresh gate sealed, verdict pending. | 14,400 s/case |
 
 [Report](FRESHGATE716C_20261118.md)
+
+
+<!-- FOLDED_step1405_IDEAS_ROWS_1a2e991a1de8 -->
+# MOVE83B step 1405
+
+The new exact move rule stayed on the planted English path through depth 30, compared with depth 18 in step 1401, and every exactness check passed. English produced zero certificates, and Finnish recovered all 1,027 characters with all names and nine moves supplied.
+
+| Tier 1 hypothesis | Expected observation | Test | Result |
+|---|---|---|---|
+| Whole-move glyph transport tests can narrow the letter decisions that trap the 83-card search. | Deeper planted-compatible English search and a legal full-text certificate. | Match sealed step 1401 decisions, freeze one exact variant, validate the toy and four roots, then run the English pilot and ladder. | UNCLEAR. First historical divergence at English depth 19 and Finnish depth 8. The English pilot expanded planted depth 30, and the longer retry stayed there with zero certificates. |
+| The exact rule can descend the exposed full-text oracle ladder. | A legal key re-encrypts all nine messages with fewer supplied moves. | L1249, 83 cards and supplied readers, all 83 names, nine moves per language and three in Finnish. | Finnish nine moves certified 1,027/1,027 in 3.27 s. English nine moves and Finnish three moves gave zero. The derangement gave zero. The stage limit blocked the Finnish 1,800 s retry. |
+
+| Date | Step | Solver | Model and supplied information | Known level | Result | Budget |
+|---|---:|---|---|---|---|---|
+| 2026-11-18 | 1405 | Exact glyph transport projection and whole-move branching | L1249, 83 cards, 27 readers, 83 names, 9 or 3 supplied moves | 100%, 1,027/1,027 | English 0/3 runs. Finnish 1/2 runs with exact all-nine replay. | 600 s per rung, 1,800 s English retry, 60 s Finnish nine-move check |
+
+[Report](MOVE83B_20261118.md)
+
+
+<!-- FOLDED_step1406_IDEAS_ROWS_aa65dd7ca357 -->
+# Step 1406 · BANKBUILD2
+
+Both builders restored EN_c’s missing three-cycle but dropped its double swap at the bank cap, so the decoder and null check were skipped. On two new quarter-known plants, Bridge kept 26/27 English and 26/27 Finnish rows, compared with 26/27 and 20/27 in the frozen builder.
+
+| Date | Step | Solver | Version | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-18 | 1406 | 1388 baseline plus Types and Bridge bank expansion | L1249, 29 cards, unknown names, supplied readers | 385/1,027 saved panel, 253/1,027 new outlook | Both 5/6 plants at 27/27. EN_c 26/27 blocked decoding. Quarter-known Bridge 26/27 EN and 26/27 FI. | Max 3× expanded rows, 16,384 additions per letter, 5,393.1 s on two workers for 12 outlook restarts, 3.5 h awake task cap. |
+
+
+<!-- FOLDED_step1415_IDEAS_ROWS_884449eac58a -->
+# Step 1415 · BANKEXACT
+
+The decoder read the entire English practice message set when given the planted moves. With the moves unknown, the banked and unrestricted searches reached the same point and read nothing, so the quarter-known tests stayed unrun.
+
+| ID | Tier | Test | Result |
+| --- | ---: | --- | --- |
+| 1415-REPLAY | 1 | Rebuild the pinned fast decoder and compare fixed branch records. | Two 5,000-record matches, byte-identical stock rebuild and independent re-encryption of all 36 planted messages. |
+| 1415-DOMAINS | 1 | Restrict each letter to its Bridge moves while keeping flagged rows open. | Four seven-card checks match brute force. The supplied EN_c move rows recover 1,027/1,027 and re-encrypt all nine messages. A wrong legal row is unsatisfiable. |
+| 1415-PILOT | 1 | Pair Bridge plus open row 14 against unrestricted EN_c at 600 seconds. | Both reach planted depth 7. Queue ranks 35/39, rates 43.33/43.30 nodes/s and zero certificates. All 56,421 root-supported moves are shared. Pilot stop, quarter-known panel unrun, zero gate credit. |
+
+| Date | Step | Solver | Version | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-18 | 1415 | Fast exact decoder, Bridge and open row 14 | L1249, 29 cards, names unknown, readers supplied | 385/1,027 | Both arms reached planted depth 7 with zero certificates. Quarter-known runs stopped at pilot. | 600 s per arm, two workers |

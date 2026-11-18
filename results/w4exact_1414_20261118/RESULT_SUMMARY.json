@@ -1,0 +1,18 @@
+{
+  "awake_seconds": 11062.846329250024,
+  "daily_summary": [
+    "We widened the practice puzzle so that each move could touch any four cards.",
+    "The wider program found the same keys and text as an exhaustive check of a seven-card puzzle.",
+    "Readable synthetic text appeared in the blank-start search.",
+    "The shuffled practice message stayed unreadable.",
+    "Next we will make the move checks faster so the search can reach more guesses."
+  ],
+  "free_bytes": 77824000000,
+  "fresh_handoff": null,
+  "ledger_block": "## Daily summary \u2014 November 18, 2026, step 1414\n\nWe widened the practice puzzle so that each move could touch any four cards.\nThe wider program found the same keys and text as an exhaustive check of a seven-card puzzle.\nReadable synthetic text appeared in the blank-start search.\nThe shuffled practice message stayed unreadable.\nNext we will make the move checks faster so the search can reach more guesses.\n\n<!-- BEGIN_W4EXACT_1414 -->\n## Step 1414 \u2014 W4EXACT\n\n|Tier 1 ID|Hypothesis and test|Result|\n|---|---|---|\n|1414-EXACT|Catalogue widening preserves exact search and certification.|PASS. 221,474 moves, 5,000 matched L1249 records, 7 toy keys, 5 texts, and an exact supplied-row result with a rejected wrong prefix.|\n|1414-PILOT|The fast full W4 catalogue improves 75% practice search.|GO. Scores and planted paths are in the stage receipt.|\n|1414-MAIN|Blank W4 move rows and unknown names are recoverable at 75% and 50%.|W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.|\n\n|Date / step|Model and settings|Known|Development result|Budget|\n|---|---|---|---|---|\n|2026-11-18 / 1414|W4, 29 cards, unknown names and move rows, supplied readers|75% (766/1,027) and 50% (511/1,027)|W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.|600 s pilots, 1,200 s at 75%, 3,600 s at 50%, 1,800 s null|\n\n[Report](W4EXACT_20261118.md) \u00b7 [Receipts](../results/w4exact_1414_20261118/)\n\n<!-- END_W4EXACT_1414 -->\n\n",
+  "next_task": "Index the compressed W4 rows by moved position and destination, then compare equal branch prefixes and planted-path progress on the two half-known practice cases.",
+  "readable_blank_start": true,
+  "statement": "W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.",
+  "tracked_number": "|2026-11-18 / 1414|W4, 29 cards, unknown names and move rows, supplied readers|75% (766/1,027) and 50% (511/1,027)|W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.|600 s pilots, 1,200 s at 75%, 3,600 s at 50%, 1,800 s null|",
+  "utc": "2026-11-18T13:12:45.905468+00:00"
+}

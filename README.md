@@ -1,5 +1,12 @@
 # Noita Eye Messages
 
+<!-- BEGIN_W4EXACT_1414 -->
+**W4 practice search, step 1414.** W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable. [Report](notes/W4EXACT_20261118.md)
+- The new exact move rule stayed on the planted English path through depth 30, compared with depth 18 in step 1401, and every exactness check passed. English produced zero certificates, and Finnish recovered all 1,027 characters with all names and nine moves supplied. [Report](notes/MOVE83B_20261118.md) <!-- FOLDED_W4EXACT_step1405_IDEAS_ROWS -->
+- Both builders restored EN_c’s missing three-cycle but dropped its double swap at the bank cap, so the decoder and null check were skipped. On two new quarter-known plants, Bridge kept 26/27 English and 26/27 Finnish rows, compared with 26/27 and 20/27 in the frozen builder. [Report](notes/BANKBUILD2_20261118.md) <!-- FOLDED_W4EXACT_step1406_IDEAS_ROWS -->
+- The decoder read the entire English practice message set when given the planted moves. With the moves unknown, the banked and unrestricted searches reached the same point and read nothing, so the quarter-known tests stayed unrun. [Report](notes/BANKEXACT_20261118.md) <!-- FOLDED_W4EXACT_step1415_IDEAS_ROWS -->
+<!-- END_W4EXACT_1414 -->
+
 <!-- BEGIN_SWEEP716 -->
 **7/16 practice search, step 1407.** 0/3 capped step 1398 cases reach 98%, 2/2 exact controls, the null was clean. [SWEEP716 report](notes/SWEEP716_20261118.md)
 - Both SAT encodings reproduced the readable Finnish control with all 83 names and nine moves supplied. The English pilot produced zero certificates, so the lower 83-card rungs stayed closed. [Report](notes/SATMOVE83_20261118.md)
@@ -14,6 +21,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-18 / 1414|W4, 29 cards, unknown names and move rows, supplied readers|75% (766/1,027) and 50% (511/1,027)|W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.|600 s pilots, 1,200 s at 75%, 3,600 s at 50%, 1,800 s null|
 |2026-11-17 / 1389|1378 binary plus R2, L1249, names unknown, 29 cards|7/16, 449/1,027|FAIL, 0/4 pass, null clean|1,200 s|
 |2026-11-17 /1386|unchanged1378_binary+R2; L1249, names unknown,29cards|7/16,449/1027|3/4 dev;null clean;fresh BLOCKED_READ_SCOPE|1200s fresh;900s dev|
 |2026-11-17 /1383|complete-row best-first plusR2; L1249, names unknown,29cards|7/16,449/1027|1/3 required;2/4 with FI1;null clean|900s|
