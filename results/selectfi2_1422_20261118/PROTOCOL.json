@@ -1,0 +1,91 @@
+{
+  "begin": {
+    "awake_seconds": 166.70218604196558,
+    "free_bytes": 72089600000,
+    "label": "Stage 1 freeze begins",
+    "utc": "2026-11-18T14:19:59.703210+00:00"
+  },
+  "eligibility": {
+    "a": "Every matched null, old and new, makes C1 abstain.",
+    "b": "Over 1419 pools, H, every truth-removal control and the 1404 hard negatives, C1 makes no false accept that R2 does not also make on the same input.",
+    "c": "At least 15 of the 20 unresolved 1419 truth-removal controls are resolved; give the identity and reason for every remaining unresolved control.",
+    "d": "C1 loses no R2 return.",
+    "e": "H adds no Finnish false accept of any kind, including held-out truth-removal controls."
+  },
+  "grade": "Count valid returns at 1007/1027 or better after legal all-nine re-encryption of the planted and selected text; count exact returns, false accepts and abstentions separately by language. A return from a null, a result below 1007, or a failed re-encryption is a false accept. Keep unavailable rows explicit.",
+  "interpretation": "Development evidence. This comparative bar was set after the 1419 results. Pools H never scored in 1419 are the check against that reuse.",
+  "inventory": "Roster and file/receipt metadata may be checked in Stage 0. Hold out certificate payloads and per-selection scoring until this protocol is published. Grade correct-certificate presence when the payloads are first replayed under the freeze.",
+  "language": "Use the packet's model language for the guard and floor, the same language used for the native scores consumed by R2 and the fg1412 grader. R2 receives precomputed scores and does not independently classify language. For saved controls without a native packet, use the explicitly pinned model language.",
+  "prior_implementation_commit": "163515cce",
+  "prior_protocol_commit": "93d627285",
+  "rule_pins": [
+    {
+      "path": "results/selectfi_1419_20261118/PROTOCOL.json",
+      "revision": "93d627285",
+      "sha256": "11e21d17006859ce160ba7640646963bf982ce838fe23756d8491711edfc5622"
+    },
+    {
+      "path": "scripts/lb1394_common.py",
+      "revision": "93d627285",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "path": "scripts/lb1394_job.py",
+      "revision": "93d627285",
+      "sha256": "05835d6d100d1fb4649bc4c4ffe85dc0883ddb0a01101a9b67d66fb10e417e34"
+    },
+    {
+      "path": "scripts/fg1412_grade.py",
+      "revision": "93d627285",
+      "sha256": "5bd9247b64830917ca30e4f27071e01c0c216eb4347eceb523674e36d4c87094"
+    },
+    {
+      "path": "scripts/gd1404_guard.py",
+      "revision": "93d627285",
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "path": "scripts/mc1383_run.py",
+      "revision": "93d627285",
+      "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+    },
+    {
+      "path": "results/select38_1403_20261118/SELECTION_FREEZE.json",
+      "revision": "93d627285",
+      "sha256": "61392b963a0e6eaadf50719ebebe9eee3f654cf3e8cc2768fc03116281414443"
+    },
+    {
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "revision": "93d627285",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    {
+      "path": "scripts/sf1419_common.py",
+      "revision": "163515cce",
+      "sha256": "65b30a73d9b96c62a0aaa06e4519a67b5ad4b246792005f8a30b3cc8783d364d"
+    },
+    {
+      "path": "scripts/sf1419_pools.py",
+      "revision": "163515cce",
+      "sha256": "516d4f230af4a0ec323158613f399330f456ee172c63dee0be5f933e20ae4dd4"
+    },
+    {
+      "path": "scripts/sf1419_run.py",
+      "revision": "163515cce",
+      "sha256": "2110530b26757e0ab11d850f6dc2e8d759ae01a2e3423f188028b8b561a6097c"
+    },
+    {
+      "path": "results/selectfi_1419_20261118/STAGE2.json",
+      "revision": "163515cce",
+      "sha256": "b1b9d8be098caacc082eee9e3784ee17fbc25485ed67b74802622220fd2a29f6"
+    }
+  ],
+  "rules": {
+    "C1": "Use R2 when it returns. When R2 abstains, use guarded R0 with the frozen 1404 language floors.",
+    "R2": "Use the frozen fg1412 top-20 consensus, 2% agreement and -2.46 readability rule with its existing tie order."
+  },
+  "scope": "Re-score all 1419 rows; add the 13 previously unscored nonempty 1388/1396 pools, other saved distinct 1388/1396 full-size pool endpoints with known plants or matched nulls, 1415 bankexact, 1416 clause practice including its proposals and checkpoints, and 1418 indexed practice/profile/control outputs. Keep saved time cutoffs and distinguish uncertified proposals, unrun stages, and missing witnesses. No puzzle solver.",
+  "stage3": "Amend only if every item passes and fg1412 remains unaccepted with no fresh output. Use four cutoffs at 1200, 3600, 7200 and 14400 seconds; preserve the gate criteria and report R2 in parallel.",
+  "step": 1422,
+  "truth_removal": "For each row with a correct certificate remove every certificate at or above 1007/1027. Where witnesses are missing, use only saved data or exact logical bounds. Count a control resolved only when both rules are determined on that input, with an exact false-accept/abstention determination."
+}
