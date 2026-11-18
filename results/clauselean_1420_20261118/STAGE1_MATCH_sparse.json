@@ -1,0 +1,213 @@
+{
+  "utc": "2026-11-18T14:23:58.726642+00:00",
+  "awake_seconds": 1672.7146443329984,
+  "remaining_seconds": 12727.284640458995,
+  "free_bytes": 71680000000,
+  "status": "NO_MATCH",
+  "mode": "sparse",
+  "expected": [
+    "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2",
+    "e2b3f228ad1fae347296bf1475853be8bf41ff35606f70dd63a633ea5b4d8858"
+  ],
+  "matched": [],
+  "run": {
+    "status": "CAPPED",
+    "timing": {
+      "tag": "match_sparse",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cn1420_pool.py",
+        "solve",
+        "B",
+        "generated/cl1416/inputs/EN_c.txt",
+        "generated/cl1416/inputs/EN_c.root.json",
+        "generated/cn1420/outputs/match_sparse.json",
+        "534752.790672291",
+        "50",
+        "534153.590672291",
+        "sparse"
+      ],
+      "pid": 43541,
+      "cap_seconds": 600,
+      "launched_utc": "2026-11-18T14:13:58.612972+00:00",
+      "free_bytes_before": 72089600000,
+      "sampled_rss_bytes": 2769059840,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 599.1368926250143,
+      "peak_rss_bytes": 2779627520,
+      "cpu_seconds": 494.952671,
+      "log": {
+        "path": "generated/cn1420/outputs/match_sparse.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "output": {
+      "path": "generated/cn1420/outputs/match_sparse.json",
+      "bytes": 2814,
+      "sha256": "171c5d026d5a65483020a063f1cd14a836c1a69ed6153802641ea6a81b891fa0"
+    },
+    "solver": {
+      "status": "CAPPED",
+      "initial_cnf": {
+        "variables": 615946,
+        "clauses": 3550171,
+        "literals": 8913290
+      },
+      "current_cnf": {
+        "variables": 615946,
+        "clauses": 3550171,
+        "literals": 8913290
+      },
+      "topology": {
+        "prefix_decks": 258,
+        "prefix_states": 268,
+        "prefix_links": 257,
+        "sparse_prefix_links": 257,
+        "emissions": 285,
+        "suffix_links": 9
+      },
+      "elapsed": 598.6591861250345,
+      "initial_families": {
+        "key_and_root": {
+          "variables": 61337,
+          "clauses": 157273,
+          "literals": 397387
+        },
+        "prefix_deck": {
+          "variables": 518679,
+          "clauses": 1023784,
+          "literals": 2375234
+        },
+        "prefix_transport": {
+          "variables": 34148,
+          "clauses": 2330327,
+          "literals": 6027380
+        },
+        "suffix_transport": {
+          "variables": 1305,
+          "clauses": 36870,
+          "literals": 109230
+        },
+        "emissions": {
+          "variables": 477,
+          "clauses": 1917,
+          "literals": 4059
+        }
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 61337,
+          "clauses": 157273,
+          "literals": 397387
+        },
+        "prefix_deck": {
+          "variables": 518679,
+          "clauses": 1023784,
+          "literals": 2375234
+        },
+        "prefix_transport": {
+          "variables": 34148,
+          "clauses": 2330327,
+          "literals": 6027380
+        },
+        "suffix_transport": {
+          "variables": 1305,
+          "clauses": 36870,
+          "literals": 109230
+        },
+        "emissions": {
+          "variables": 477,
+          "clauses": 1917,
+          "literals": 4059
+        }
+      },
+      "native_clauses": {
+        "irredundant": 3442076,
+        "redundant": 104988
+      },
+      "solver_startup_seconds": 0.2676918340148404,
+      "build_and_root_seconds": 18.929998000035994,
+      "sat": {
+        "restarts": 12882,
+        "conflicts": 2124097,
+        "decisions": 2566264,
+        "propagations": 350229067
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 2,
+        "contiguous_text_positions": [
+          37,
+          38,
+          44,
+          38,
+          51,
+          46,
+          44,
+          45,
+          42
+        ],
+        "unknown_text_positions": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 0
+      },
+      "fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 2,
+        "contiguous_text_positions": [
+          37,
+          38,
+          44,
+          38,
+          51,
+          46,
+          44,
+          45,
+          42
+        ],
+        "unknown_text_positions": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 0
+      },
+      "complete_sat_models": 0,
+      "rejected_partial_models": 0,
+      "duplicate_text_models": 0,
+      "learned_path_clause_lengths": {},
+      "deepest_model_replay_by_message": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_rss_bytes": 2779627520
+    },
+    "text_hashes": []
+  }
+}

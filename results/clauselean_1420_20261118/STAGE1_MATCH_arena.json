@@ -1,0 +1,389 @@
+{
+  "utc": "2026-11-18T14:34:19.971343+00:00",
+  "awake_seconds": 2293.9559758329997,
+  "remaining_seconds": 12106.043789542047,
+  "free_bytes": 71680000000,
+  "status": "NO_MATCH",
+  "mode": "arena",
+  "expected": [
+    "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2",
+    "e2b3f228ad1fae347296bf1475853be8bf41ff35606f70dd63a633ea5b4d8858"
+  ],
+  "matched": [],
+  "matched_replays": [],
+  "run": {
+    "status": "CAPPED",
+    "timing": {
+      "tag": "match_arena",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cn1420_pool.py",
+        "solve",
+        "B",
+        "generated/cl1416/inputs/EN_c.txt",
+        "generated/cl1416/inputs/EN_c.root.json",
+        "generated/cn1420/outputs/match_arena.json",
+        "535374.007897833",
+        "50",
+        "534774.807897833",
+        "arena"
+      ],
+      "pid": 45882,
+      "cap_seconds": 600,
+      "launched_utc": "2026-11-18T14:24:19.841420+00:00",
+      "free_bytes_before": 71680000000,
+      "sampled_rss_bytes": 3261906944,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 599.6556192080025,
+      "peak_rss_bytes": 3276374016,
+      "cpu_seconds": 433.002986,
+      "log": {
+        "path": "generated/cn1420/outputs/match_arena.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "output": {
+      "path": "generated/cn1420/outputs/match_arena.json",
+      "bytes": 4918,
+      "sha256": "a0779c68b4829438f62cf7f855d7944ba5c2e00e4a39aec85e960a3f77373939"
+    },
+    "solver": {
+      "status": "CAPPED",
+      "initial_cnf": {
+        "variables": 650369,
+        "clauses": 6351205,
+        "literals": 16150065
+      },
+      "current_cnf": {
+        "variables": 1813486,
+        "clauses": 16765157,
+        "literals": 44017037
+      },
+      "topology": {
+        "prefix_decks": 258,
+        "prefix_states": 268,
+        "prefix_links": 257,
+        "emissions": 699,
+        "suffix_links": 423,
+        "mux_routes": 414
+      },
+      "elapsed": 598.7142233339837,
+      "initial_families": {
+        "key_and_root": {
+          "variables": 61337,
+          "clauses": 157273,
+          "literals": 397387
+        },
+        "prefix_deck": {
+          "variables": 518679,
+          "clauses": 1023784,
+          "literals": 2375234
+        },
+        "prefix_transport": {
+          "clauses": 5099151,
+          "literals": 13199735,
+          "variables": 67356
+        },
+        "suffix_transport": {
+          "variables": 2520,
+          "clauses": 69080,
+          "literals": 173650
+        },
+        "emissions": {
+          "variables": 477,
+          "clauses": 1917,
+          "literals": 4059
+        }
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 61337,
+          "clauses": 157273,
+          "literals": 397387
+        },
+        "prefix_deck": {
+          "variables": 518679,
+          "clauses": 1023784,
+          "literals": 2375234
+        },
+        "prefix_transport": {
+          "clauses": 5099151,
+          "literals": 13199735,
+          "variables": 67356
+        },
+        "suffix_transport": {
+          "variables": 62550,
+          "clauses": 3550820,
+          "literals": 10618870
+        },
+        "emissions": {
+          "variables": 22419,
+          "clauses": 90099,
+          "literals": 190773
+        },
+        "suffix_route": {
+          "variables": 1081145,
+          "clauses": 6844018,
+          "literals": 17234360
+        },
+        "replay": {
+          "clauses": 12,
+          "literals": 678
+        }
+      },
+      "native_clauses": {
+        "irredundant": 6041119,
+        "redundant": 7627
+      },
+      "solver_startup_seconds": 0.2827004580758512,
+      "build_and_root_seconds": 33.88827124994714,
+      "sat": {
+        "restarts": 3733,
+        "conflicts": 41177,
+        "decisions": 326627,
+        "propagations": 668708175
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 2,
+        "contiguous_text_positions": [
+          37,
+          38,
+          44,
+          38,
+          51,
+          46,
+          44,
+          45,
+          42
+        ],
+        "unknown_text_positions": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 0
+      },
+      "fixed": {
+        "unsupplied_moves": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          20,
+          26
+        ],
+        "name_slots": 27,
+        "contiguous_text_positions": [
+          38,
+          55,
+          60,
+          40,
+          71,
+          46,
+          62,
+          64,
+          63
+        ],
+        "unknown_text_positions": [
+          [
+            37
+          ],
+          [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ],
+          [
+            38,
+            39,
+            41,
+            42,
+            43,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            58,
+            59,
+            60,
+            61,
+            63,
+            64,
+            72
+          ],
+          [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          [],
+          [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          [
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        ],
+        "unknown_letters": 132
+      },
+      "complete_sat_models": 2,
+      "rejected_partial_models": 2,
+      "duplicate_text_models": 0,
+      "learned_path_clause_lengths": {
+        "46": 1,
+        "82": 1,
+        "20": 1,
+        "50": 2,
+        "13": 1,
+        "124": 1,
+        "83": 1,
+        "69": 1,
+        "32": 1,
+        "80": 1,
+        "29": 1
+      },
+      "deepest_model_replay_by_message": [
+        98,
+        93,
+        111,
+        101,
+        112,
+        123,
+        103,
+        119,
+        100
+      ],
+      "peak_rss_bytes": 3276374016
+    },
+    "text_hashes": []
+  }
+}

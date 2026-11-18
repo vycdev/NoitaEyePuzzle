@@ -1,0 +1,381 @@
+{
+  "utc": "2026-11-18T14:23:58.730569+00:00",
+  "awake_seconds": 1672.7185311659705,
+  "remaining_seconds": 12727.281195875024,
+  "free_bytes": 71680000000,
+  "status": "NO_MATCH",
+  "mode": "thin_400",
+  "expected": [
+    "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2",
+    "e2b3f228ad1fae347296bf1475853be8bf41ff35606f70dd63a633ea5b4d8858"
+  ],
+  "matched": [],
+  "run": {
+    "status": "WATCHDOG_TIME",
+    "timing": {
+      "tag": "match_thin_400",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cn1420_pool.py",
+        "solve",
+        "B",
+        "generated/cl1416/inputs/EN_c.txt",
+        "generated/cl1416/inputs/EN_c.root.json",
+        "generated/cn1420/outputs/match_thin_400.json",
+        "534752.791192291",
+        "50",
+        "534153.591192291",
+        "thin_400"
+      ],
+      "pid": 43542,
+      "cap_seconds": 600,
+      "launched_utc": "2026-11-18T14:13:58.620845+00:00",
+      "free_bytes_before": 72089600000,
+      "sampled_rss_bytes": 3814965248,
+      "watchdog": "time",
+      "saved_before_kill": {
+        "path": "generated/cn1420/outputs/match_thin_400.watchdog.json",
+        "bytes": 4793,
+        "sha256": "f30885fe364c51e72e81b905ab27bcb7025de480729978703e9ceacaa3c84f47"
+      },
+      "returncode": -9,
+      "reaped": true,
+      "elapsed_seconds": 600.0995093339588,
+      "peak_rss_bytes": 3815161856,
+      "cpu_seconds": 495.921174,
+      "log": {
+        "path": "generated/cn1420/outputs/match_thin_400.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "output": {
+      "path": "generated/cn1420/outputs/match_thin_400.watchdog.json",
+      "bytes": 4793,
+      "sha256": "f30885fe364c51e72e81b905ab27bcb7025de480729978703e9ceacaa3c84f47"
+    },
+    "solver": {
+      "status": "CAPPED",
+      "initial_cnf": {
+        "variables": 650369,
+        "clauses": 6351205,
+        "literals": 16150065
+      },
+      "current_cnf": {
+        "variables": 1806172,
+        "clauses": 16809597,
+        "literals": 44225383
+      },
+      "topology": {
+        "prefix_decks": 258,
+        "prefix_states": 268,
+        "prefix_links": 257,
+        "emissions": 706,
+        "suffix_links": 430,
+        "mux_routes": 421,
+        "thin_mux_routes": 30
+      },
+      "elapsed": 597.0993171669543,
+      "initial_families": {
+        "key_and_root": {
+          "variables": 61337,
+          "clauses": 157273,
+          "literals": 397387
+        },
+        "prefix_deck": {
+          "variables": 518679,
+          "clauses": 1023784,
+          "literals": 2375234
+        },
+        "prefix_transport": {
+          "clauses": 5099151,
+          "literals": 13199735,
+          "variables": 67356
+        },
+        "suffix_transport": {
+          "variables": 2520,
+          "clauses": 69080,
+          "literals": 173650
+        },
+        "emissions": {
+          "variables": 477,
+          "clauses": 1917,
+          "literals": 4059
+        }
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 61337,
+          "clauses": 157273,
+          "literals": 397387
+        },
+        "prefix_deck": {
+          "variables": 518679,
+          "clauses": 1023784,
+          "literals": 2375234
+        },
+        "prefix_transport": {
+          "clauses": 5099151,
+          "literals": 13199735,
+          "variables": 67356
+        },
+        "suffix_transport": {
+          "variables": 63565,
+          "clauses": 3609690,
+          "literals": 10795480
+        },
+        "emissions": {
+          "variables": 22790,
+          "clauses": 91590,
+          "literals": 193930
+        },
+        "suffix_route": {
+          "variables": 1072445,
+          "clauses": 6828092,
+          "literals": 17262470
+        },
+        "replay": {
+          "clauses": 17,
+          "literals": 1147
+        }
+      },
+      "native_clauses": {
+        "irredundant": 6630588,
+        "redundant": 33881
+      },
+      "solver_startup_seconds": 0.2657195000210777,
+      "build_and_root_seconds": 33.90511874994263,
+      "sat": {
+        "restarts": 5157,
+        "conflicts": 55110,
+        "decisions": 540658,
+        "propagations": 996717866
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 2,
+        "contiguous_text_positions": [
+          37,
+          38,
+          44,
+          38,
+          51,
+          46,
+          44,
+          45,
+          42
+        ],
+        "unknown_text_positions": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 0
+      },
+      "fixed": {
+        "unsupplied_moves": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          20,
+          22,
+          26
+        ],
+        "name_slots": 26,
+        "contiguous_text_positions": [
+          38,
+          55,
+          60,
+          40,
+          71,
+          46,
+          62,
+          64,
+          63
+        ],
+        "unknown_text_positions": [
+          [
+            37
+          ],
+          [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ],
+          [
+            38,
+            39
+          ],
+          [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          [],
+          [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          [
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        ],
+        "unknown_letters": 114
+      },
+      "complete_sat_models": 6,
+      "rejected_partial_models": 6,
+      "duplicate_text_models": 0,
+      "learned_path_clause_lengths": {
+        "46": 2,
+        "82": 1,
+        "27": 2,
+        "13": 1,
+        "124": 1,
+        "83": 2,
+        "53": 1,
+        "87": 1,
+        "80": 1,
+        "68": 1,
+        "115": 1,
+        "20": 1,
+        "64": 1,
+        "129": 1
+      },
+      "deepest_model_replay_by_message": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "peak_rss_bytes": 3815161856
+    },
+    "text_hashes": []
+  }
+}

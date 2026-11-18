@@ -1,0 +1,70 @@
+{
+  "utc": "2026-11-18T14:36:20.815145+00:00",
+  "awake_seconds": 2414.7990976660512,
+  "remaining_seconds": 11985.199495458975,
+  "free_bytes": 71680000000,
+  "status": "PASS",
+  "mode": "adaptive",
+  "en1": {
+    "output": {
+      "path": "generated/cn1420/outputs/en1_empty_adaptive.json",
+      "bytes": 33605,
+      "sha256": "b59fbb0437868d76b8b7ca95579fd9273f28379f4ce922176d28e7ad0deee92f"
+    },
+    "timing": {
+      "tag": "en1_empty_adaptive",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cn1420_pool.py",
+        "solve",
+        "B",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/fg1398/inputs/en1.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/sc1409/runs/practice_en1.root",
+        "generated/cn1420/outputs/en1_empty_adaptive.json",
+        "536011.628310416",
+        "1",
+        "535412.428310416",
+        "adaptive"
+      ],
+      "pid": 46377,
+      "cap_seconds": 600,
+      "launched_utc": "2026-11-18T14:34:57.455385+00:00",
+      "free_bytes_before": 71680000000,
+      "sampled_rss_bytes": 2391113728,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 83.32220979209524,
+      "peak_rss_bytes": 2391244800,
+      "cpu_seconds": 61.378811999999996,
+      "log": {
+        "path": "generated/cn1420/outputs/en1_empty_adaptive.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "result": {
+      "correct": null,
+      "total": 1027,
+      "reencrypted": 9,
+      "text_sha256": "bf086f61c01a01025f9f08165305c0c3cd52be8003726d0f3ddc1d1235491a4b"
+    },
+    "sat": {
+      "restarts": 50,
+      "conflicts": 1819,
+      "decisions": 717720,
+      "propagations": 15728495
+    },
+    "checked_fields": [
+      "initial_cnf",
+      "current_cnf",
+      "sat",
+      "complete_sat_models",
+      "rejected_partial_models",
+      "root_fixed",
+      "fixed"
+    ],
+    "first_seconds": 82.98688812495675
+  }
+}
