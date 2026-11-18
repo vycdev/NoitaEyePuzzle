@@ -1,0 +1,118 @@
+{
+  "awake_seconds": 467.63498075003736,
+  "binary": {
+    "bytes": 276472,
+    "path": "generated/gf1430/gapfill",
+    "sha256": "3c7d2a7449d93177c339834c6225055240470df7cd76f79378f7d5e87080c34f"
+  },
+  "free_bytes": 96256000000,
+  "prior_source": {
+    "bytes": 41405,
+    "path": "generated/vf1428/value.cpp",
+    "sha256": "e756069652e86d24d93e5d24ec45d0ac586b7cde87cd385f0f8b644bbc79e347"
+  },
+  "propagator": "1428 indexed solver with full L1249 catalogue",
+  "replay": {
+    "case": "1428 value-first en1",
+    "packet": {
+      "bytes": 16819,
+      "path": "generated/gf1430/inputs/replay.native",
+      "sha256": "2c1d681447f914e84b724ffbd02e95d431f63293c9fd483eb2e07fae0f42a530"
+    },
+    "records": 5000,
+    "reference": {
+      "bytes": 1770946,
+      "path": "generated/vf1428/outputs/value_en1.json.order.tsv",
+      "sha256": "54feaacfc0b4c9824c6fb850e61c77f2450f11ca450f20811142eaf4a12f697a"
+    },
+    "reference_packet": {
+      "bytes": 16819,
+      "path": "generated/vf1428/inputs/value_en1.txt",
+      "sha256": "ddc10a2caf050896f3852a540f9b6ce41415d8c04618755589226707cb94adc0"
+    },
+    "sha256": "e9c6c49d82c93c969b5574caa40d7d1068337a0ecb3da9b3ed978691a374a90b"
+  },
+  "source": {
+    "bytes": 41872,
+    "path": "generated/gf1430/gapfill.cpp",
+    "sha256": "01bff6b5ff0a7226fbd54f3d9fb29e3311e11dd54554b4946602fbb9a369dcbe"
+  },
+  "status": "PASS",
+  "supplied_keys": {
+    "EN_a": {
+      "certificate": {
+        "bytes": 5071,
+        "path": "generated/gf1430/outputs/round_EN_a.json.alltexts.jsonl",
+        "sha256": "76fc6a2fdaa23e6e72392df7a4f741520d25747ab3f1033997135576cd937f53"
+      },
+      "correct": 1027,
+      "messages": 9,
+      "output": {
+        "bytes": 7612,
+        "path": "generated/gf1430/outputs/round_EN_a.json",
+        "sha256": "be1d5246c192f7972b6946156bd3e476d826e740ae5bc423e28b65aa8164756f"
+      }
+    },
+    "EN_c": {
+      "certificate": {
+        "bytes": 5075,
+        "path": "generated/gf1430/outputs/round_EN_c.json.alltexts.jsonl",
+        "sha256": "e86d571d78428c3584174b898481ec54ae7b872669858dcecafd8f2df7a165b5"
+      },
+      "correct": 1027,
+      "messages": 9,
+      "output": {
+        "bytes": 7628,
+        "path": "generated/gf1430/outputs/round_EN_c.json",
+        "sha256": "820938a26d76713c07c1aa78365dfdbb07664a964a0fd43fc54ad0788ddf3346"
+      }
+    },
+    "en1": {
+      "certificate": {
+        "bytes": 5085,
+        "path": "generated/gf1430/outputs/round_en1.json.alltexts.jsonl",
+        "sha256": "2d8d40d4d342174a1a1f6a115eb42135647629a5d73d005a9bb926c1fdb39c5e"
+      },
+      "correct": 1027,
+      "messages": 9,
+      "output": {
+        "bytes": 7628,
+        "path": "generated/gf1430/outputs/round_en1.json",
+        "sha256": "4177060dc13214e3184b5b039d4a45294cdc023710390e4eac903cf7227d2691"
+      }
+    },
+    "fi0": {
+      "certificate": {
+        "bytes": 5087,
+        "path": "generated/gf1430/outputs/round_fi0.json.alltexts.jsonl",
+        "sha256": "b9a52da443e2fa4eb8e9a043d1b3059a998a9e9c0163867160421dd88d4e895d"
+      },
+      "correct": 1027,
+      "messages": 9,
+      "output": {
+        "bytes": 7628,
+        "path": "generated/gf1430/outputs/round_fi0.json",
+        "sha256": "1d80f2be422379ae7c42ed7b32fca23cf0f090bc41d5cd0c71b0204f7b8c7e9c"
+      }
+    }
+  },
+  "toy": {
+    "compared_keys_after_first_emissions": 17520,
+    "deck": 7,
+    "gap_check": {
+      "bounded_runs": 5,
+      "independently_ranked": true,
+      "output": {
+        "bytes": 387,
+        "path": "generated/gf1430/outputs/toy_gaps.json",
+        "sha256": "9c64d705e28fd16e3c4ae2f1af76630063c9e7fb7b742a666e236a13b78b21ba"
+      },
+      "planted_fillings_survived": 5,
+      "scored_fillings": 12
+    },
+    "solution_count": 1,
+    "status": "ALL",
+    "wrong_legal_row": "UNSAT"
+  },
+  "utc": "2026-11-18T17:56:05.634853+00:00"
+}

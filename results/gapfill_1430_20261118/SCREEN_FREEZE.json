@@ -1,0 +1,53 @@
+{
+  "awake_seconds": 487.0937746670097,
+  "cases": [
+    "EN_a",
+    "EN_c",
+    "en1",
+    "fi0"
+  ],
+  "code": [
+    {
+      "bytes": 1318,
+      "path": "scripts/gf1430_build.py",
+      "sha256": "c831c8365613524e179b29fb208818c99d1baebcec4744753aec8f10880f8540"
+    },
+    {
+      "bytes": 5984,
+      "path": "scripts/gf1430_screen.h",
+      "sha256": "c55a2736194449ecea2009f35e0561543af48dab8e1eb9becdd72833c009663d"
+    },
+    {
+      "bytes": 10177,
+      "path": "scripts/gf1430_inputs.py",
+      "sha256": "19f00be3e263bff5a7ca307e20cca8204fb763804feacb45c761babe15528462"
+    },
+    {
+      "bytes": 14891,
+      "path": "scripts/gf1430_run.py",
+      "sha256": "776ae3a13681ab568c4a4fe8227643ac7417c21b93a87b61bd8c3ddd4ace5ff2"
+    }
+  ],
+  "continuation": "At least 3 of 4 plants must have a measured planted rank in the raw k-best list for at least 95% of eligible runs and at least 7 bits lower cost than the 1428 control on matching positions. Otherwise stop before Stage 2.",
+  "control": "Step 1428 left-only S (order 5), increasing packet body and hidden offset along the planted path, with exact propagation and automatic prefix closure. Forced letters have rank one and cost zero. Report full-tail costs separately. Compare only positions belonging to the same eligible bounded runs.",
+  "cost": "Sum log2 of one-based surviving ranks. Rankings outside k or incomplete comparisons do not get manufactured ranks. Coverage is on all eligible runs; a missing rank cannot establish a finite cost gain. A packet with zero eligible runs has undefined recall and gain, and cannot qualify.",
+  "eligible": "Maximal hidden runs immediately flanked by two supplied letters in the unchanged 385-position crib.",
+  "exact_filter": "From the root, constrain the inverse deck cell and attach its letter's transition for each candidate emission; propagate, then restore root.",
+  "free_bytes": 126566400000,
+  "gap_score": "Frozen bp1400 lm_en.bin or lm_fi.bin, the order-4 R2 model. Score the filling and up to three consecutive supplied letters to its right, conditioned on up to three consecutive supplied letters to its left. Deterministic lexical ties.",
+  "inputs": {
+    "bytes": 4620,
+    "path": "results/gapfill_1430_20261118/INPUTS.json",
+    "sha256": "17afff0108656f315587cdce7f60f0ceef7b22ccf43c652ec3a0bef76c204255"
+  },
+  "k": 2000,
+  "native_seconds_per_child": 565,
+  "null": "The untouched step 1400 shuffle is reserved for the conditional full panel.",
+  "stage0": {
+    "bytes": 3845,
+    "path": "results/gapfill_1430_20261118/STAGE0.json",
+    "sha256": "e9253049f60abd720257e2cd52dd6ec2d466030e47d1afa0e42af5100cb1accf"
+  },
+  "status": "FROZEN_BEFORE_SCREEN",
+  "utc": "2026-11-18T17:56:25.093744+00:00"
+}
