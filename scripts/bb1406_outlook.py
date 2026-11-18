@@ -204,8 +204,7 @@ def restart(case, index):
     cap, seed = POOL_CAPS[index], case["pool_seeds"][index]
     receipt = R / f"POOL_{label}_{index}.json"
     if not receipt.exists():
-        port.timed([sys.executable, "-B", ROOT / "scripts/bp1400_build.py", "pool", label,
-                    index, seed, RB, R, port.HARD_CAP], f"Q25_restart_{label}_{index}", cap + 15)
+        port.timed([sys.executable, "-B", ROOT / "scripts/bb1406_pool.py", label, index, seed], f"Q25_restart_{label}_{index}", cap + 15)
     row = read(receipt)
     assert (row["seed"], row["cap"]) == (seed, cap)
     check_pin(row["output"])
@@ -216,8 +215,16 @@ def run():
     freeze_path = R / "OUTLOOK_FREEZE.json"
     assert_committed(freeze_path)
     manifest = read(freeze_path)
+    fix_path = R / "OUTLOOK_RUNTIME_FIX.json"
+    assert_committed(fix_path)
+    fix = read(fix_path)
+    source = Path(__file__).relative_to(ROOT).as_posix()
+    assert fix["original_runner"] == next(row for row in manifest["sources"] if row["path"] == source)
     for spec in [*manifest["sources"], *manifest["runtime"], *manifest["rosters"],
                  *[manifest[name] for name in ("design", "stage2", "frozen_1388", "geometry")]]:
+        if spec["path"] != source:
+            check_pin(spec)
+    for spec in fix["replacement_sources"]:
         check_pin(spec)
     port.clock("Stage 5 public source reservation", duration=MINIMUM_AWAKE_AT_LAUNCH)
     cases = manifest["cases"]

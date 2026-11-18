@@ -1,0 +1,40 @@
+{
+  "awake_seconds": 1009.9316835420323,
+  "effect": "Pool launcher configuration only. The generated packet bytes, sources, model, seeds, time budgets, bank algorithms and scoring rule are identical.",
+  "initial_logs": [
+    {
+      "bytes": 1445,
+      "path": "generated/bb1406/tmp/Q25_restart_Q25_EN_0_initial.log",
+      "sha256": "d4c283e854f24f40439cfbc745bc79492b179195030e2733b0010d8f13aa39cc"
+    },
+    {
+      "bytes": 1445,
+      "path": "generated/bb1406/tmp/Q25_restart_Q25_FI_0_initial.log",
+      "sha256": "5d353abea363228a420ceba87816b4d9dcfc454a5912c8604bb290e7141a4eb7"
+    }
+  ],
+  "issue": "The historical CLI defaulted to the old input folder and stopped before creating either first pool. Both wrapper children returned FileNotFoundError and were reaped.",
+  "original_freeze": {
+    "bytes": 10112,
+    "path": "results/bankbuild_1406_20261118/OUTLOOK_FREEZE.json",
+    "sha256": "878bbfcec89b25b40bd84c834ab6ffb5823f1287b9c41740e4762db871a19340"
+  },
+  "original_runner": {
+    "bytes": 14253,
+    "path": "scripts/bb1406_outlook.py",
+    "sha256": "7e6a586f103d355f1d8f1333dd5be6c52ef9372fab964fbe10f06dd7f6abfb22"
+  },
+  "replacement_sources": [
+    {
+      "bytes": 14571,
+      "path": "scripts/bb1406_outlook.py",
+      "sha256": "1766bd6c331a7d4e57d68c53dc6b00bba0a1d4301337e31f386e6bec10670510"
+    },
+    {
+      "bytes": 325,
+      "path": "scripts/bb1406_pool.py",
+      "sha256": "ec3ea2f7705a4d6d98135905ac333897dca9ca34c6657d23f93abc4f3e25f660"
+    }
+  ],
+  "utc": "2026-11-18T06:58:14.898755+00:00"
+}
