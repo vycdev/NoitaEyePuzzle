@@ -1,3 +1,27 @@
+## Daily summary — November 18, 2026, step 1430
+
+We checked whether clues on both sides of a blank would help us fill in missing letters.
+All four practice sets supplied letters only at the beginning of each message.
+We replayed every practice message when given the correct card setup and moves.
+The planned search stopped because there were no blanks with clues on both sides.
+Next we will try new practice sets with the same number of clues spread across each message.
+
+<!-- BEGIN_GAPFILL_1430 -->
+## Step 1430 · GAPFILL
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1430-EXACT|Restrict the indexed propagator to L1249, then compare known keys, a wrong row and a seven-card brute-force oracle.|PASS. Four 1,027-character replays, one wrong legal row UNSAT, one toy solution matched and 5,000 earlier walk records reproduced.|
+|1430-RANK|Two-sided scoring and propagation should put the planted run in the top 2,000 at least 95% of the time and lower cost by 7 bits.|UNCLEAR. All four masks contain zero bounded gaps, so the frozen rule stopped the search. The left-only tail controls ran on all four sets.|
+|1430-PANEL|Recover at least 98% with a legal certificate on three of four plants under C1 and keep the null clean.|UNRUN under the screen rule. No gate credit.|
+
+|Date / step|Solver and settings|Known|Development result|Budget|
+|---|---|---|---|---|
+|2026-11-18 / 1430|L1249 gap-fill, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|0/4 eligible for continuation. Recovery panel unrun.|565 s cap per practice control|
+
+[Report](GAPFILL_20261118.md) · [Receipts](../results/gapfill_1430_20261118/)
+<!-- END_GAPFILL_1430 -->
+
 ## Daily summary — November 18, 2026, step 1428
 
 We tried guessing a hidden letter before deciding how the cards moved.
