@@ -1,0 +1,138 @@
+{
+  "awake_seconds": 624.9932470825152,
+  "bases_per_book_per_fold": 96,
+  "calibration_cutoff": "Per language, if feasible, choose least restrictive cutoff with zero fit negatives. Otherwise minimize accepted fit negatives with at least 90% fit positives retained, then maximize fit positive retention among tied cutoffs. Drop a guard retaining less than 90% of check positives across languages.",
+  "candidates": [
+    "four_gram",
+    "worst_message",
+    "repair_burden"
+  ],
+  "corpus_splits": "Each book supplies 96 nine-message draws per fold. Fit uses the normalized 5\u201345% range, check uses 55\u201395%. Passages may recur within a fold.",
+  "features": {
+    "four_gram": "Mean frozen order-four log probability over hidden columns",
+    "repair_burden": "Negative sum of posterior single-letter corruption probabilities. Use order-five likelihood of a uniform substitution versus the observed letter and prior probability 0.02.",
+    "worst_message": "Minimum of nine per-message hidden order-four means"
+  },
+  "framing": "Cycle evenly between 385 and 449 known prefix characters.",
+  "free_bytes": 81920000000,
+  "implementation": [
+    {
+      "bytes": 2636,
+      "path": "scripts/gd1404_clock.py",
+      "sha256": "725341a70a90342503fb5d78f92be75927f99191305804f5dc896eb3735ed035"
+    },
+    {
+      "bytes": 2974,
+      "path": "scripts/gd1404_guard.py",
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "bytes": 12122,
+      "path": "scripts/gd1404_calibrate.py",
+      "sha256": "f5d0edc30fc80c5a6ccda2aa958cfc8e243549a5eb571f3287fd99c3ce60cf04"
+    },
+    {
+      "bytes": 6867,
+      "path": "scripts/gd1404_sources.py",
+      "sha256": "212ba75b3404f9dcee831f470aae363e03bbb8f6f2c8d7feae5a421d188dfc47"
+    }
+  ],
+  "label": "Guard design checkpoint before calibration scoring",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "masks": {
+    "bytes": 6117373,
+    "path": "generated/gd1404/difference_masks.json",
+    "sha256": "5679013b2b128c6581ad9b1ce7016d8f9bc2532ee5608845be1092aa2394de74"
+  },
+  "minimum_positive_retention": 0.9,
+  "model_pins": [
+    {
+      "bytes": 4415040,
+      "path": "generated/rb1388/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/rb1388/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rb1388/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/rb1388/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "negative_random_sizes": [
+    21,
+    24,
+    31,
+    40,
+    50,
+    65,
+    90
+  ],
+  "negative_recipe": "Uniform random-position hidden substitutions at seven sizes and directed-class mask transfer sampled uniformly by available size.",
+  "parameters": {
+    "four_gram": 2,
+    "repair_burden": 3,
+    "worst_message": 2
+  },
+  "pick_order": [
+    "fewest false accepts among all 134 pools (zero required)",
+    "most of the five 3/8 portfolio panel plants passing 98% and equivalence",
+    "1398 en1 passing 98% and equivalence",
+    "most total returns",
+    "fewest fitted parameters",
+    "declaration order"
+  ],
+  "positive_recipe": "Exact, uniform 1 to 20 random hidden substitutions, and transfer of a randomly trimmed directed-class mask of 1 to 20 hidden changes.",
+  "prefixes": {
+    "385": [
+      37,
+      38,
+      44,
+      38,
+      51,
+      46,
+      44,
+      45,
+      42
+    ],
+    "449": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ]
+  },
+  "quality_higher_is_better": true,
+  "repair_prior": 0.02,
+  "replacements": "Draw one replacement code per directed mask class, weighted by the fresh text histogram plus one, excluding original codes at every position in that group. Random-position corruption draws uniformly among the other 26 codes.",
+  "seed": 1404003812,
+  "source_roster": {
+    "bytes": 5860,
+    "path": "results/guard38_1404_20261118/CALIBRATION_SOURCES.json",
+    "sha256": "5dd88f1e28677a7c124487beee69df2d864cccf83679d1d7844fbb88335ff696"
+  },
+  "utc": "2026-11-18T06:19:53.996847+00:00"
+}
