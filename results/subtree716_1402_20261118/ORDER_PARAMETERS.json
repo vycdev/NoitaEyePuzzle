@@ -1,0 +1,13 @@
+{
+  "depth": 25,
+  "slots": 16,
+  "largest_traced_shallow_rank": 13,
+  "warmup_nodes": 24576,
+  "global_quantum": 256,
+  "initial_side_quantum": 256,
+  "max_side_quantum": 2048,
+  "side_quantum_doubles_every": 2,
+  "nested_shallow_pulse_every": 2,
+  "mode": "--subtree-sweep",
+  "rationale": "The actual cap ranks inside depth 25 were 9, 13 and 8. Round up to sixteen parked slots. The fixed warmup covers the two archived first-certificate node counts (7932 and 22608). Alternate a finite frozen-priority slice with round-robin side slices. After the warmup, use the oldest early node within a slot as a temporary priority root on every other visit."
+}
