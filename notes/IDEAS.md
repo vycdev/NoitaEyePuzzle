@@ -1,3 +1,27 @@
+## Daily summary — November 18, 2026, step 1428
+
+We tried guessing a hidden letter before deciding how the cards moved.
+This let the language score start immediately in the practice puzzles.
+We recovered all four practice texts by following the correct guesses.
+The correct guesses ranked too low for the planned search to go ahead.
+Next we will check whether scoring short groups of letters together improves those ranks.
+
+<!-- BEGIN_VALUEFIRST_1428 -->
+## Step 1428 · VALUEFIRST
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1428-REPLAY|The rebuilt baseline preserves the original search trace and planted paths.|PASS. The 5,000-record pin and all four full walks matched.|
+|1428-VALUE|Exact letter choices expose language earlier and reduce planted rank cost under the frozen rule.|Early visibility confirmed on synthetic practice. NOTHING under the full-path rule, 0/4 component checks passed. All four guided paths recovered 1,027/1,027 and replayed nine messages.|
+|1428-PANEL|Reach at least 98% on three of four under C1, with exact replay and a clean shuffle.|UNRUN. The walk rule withheld the timed pilot, search controls, panel and null.|
+
+|Date / step|Solver and settings|Known|Development result|Budget|
+|---|---|---|---|---|
+|2026-11-18 / 1428|Indexed value-first W4, 29 cards, names and moves unknown, supplied readers|50% (511/1,027)|Walk rule stopped (0/4 component checks passed). Recovery panel unrun.|600 s cap per planted walk|
+
+[Report](VALUEFIRST_20261118.md) · [Receipts](../results/valuefirst_1428_20261118/)
+<!-- END_VALUEFIRST_1428 -->
+
 ## Daily summary — November 18, 2026, step 1427
 
 We followed the correct guesses in four practice puzzles to see when new letters first appeared.
@@ -31011,3 +31035,23 @@ The frozen rule classified the 43-card problem as a data wall because supplying 
 
 [Report](DOMAIN43_20261118.md) · [Receipts](../results/domain43_1424_20261118)
 <!-- END_DOMAIN43_1424 -->
+
+
+<!-- FOLDED_step1425_IDEAS_ROWS_937ded5f1a88 -->
+<!-- BEGIN_JOINT43_1425 -->
+## Step 1425 · JOINT43
+
+Repeated-card paths reduced median 43-card move domains by 1.38% for English and 0.73% for Finnish, short of the frozen 20× entry bar for the decode pilot. The 29-card control returned the same readable Finnish text as before, and both fresh 43-card count runs also fell short of a twentyfold reduction.
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1425-PATHS | Test whether the same legal row can support every occurrence of its move letter along each repeated-card path. | NOTHING under the frozen 20× rule. EN 288,533 → 284,557, FI 316,115.5 → 313,816.5. Planted rows held. |
+| 1425-CONTROL | Exhaustively check removed seven-card rows and replay the 29-card control with the filter enabled. | All 61 removals had no legal completion. The 29-card median was 370 → 368. R2 returned 1,027/1,027 with all nine ciphertexts replayed. |
+| 1425-FRESH | Repeat the root count check on new English and Finnish sources and generated keys. | EN 20,538 → 19,813, FI 318,115.5 → 291,760.5. |
+
+| Deck | Model | Card names | Known fraction | Tracked gate result |
+|---|---|---|---|---|
+| 29 | L1249 | Unknown | 3/8 (385/1,027) | gate38_1411 running at closeout. Grade and fg1412 submission pending. |
+
+[Report](JOINT43_20261118.md) · [Receipts](../results/joint43_1425_20261118)
+<!-- END_JOINT43_1425 -->

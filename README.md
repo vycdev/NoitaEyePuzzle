@@ -1,5 +1,10 @@
 # Noita Eye Messages
 
+<!-- BEGIN_VALUEFIRST_1428 -->
+**W4 letter decisions, step 1428.** Choosing letters first exposed hidden text immediately. The full-path rank cost rose on all four cases and 0/4 comparisons met the frozen rule. The pilot, half-known panel and shuffle were withheld. [Report](notes/VALUEFIRST_20261118.md)
+- Repeated-card paths reduced median 43-card move domains by 1.38% for English and 0.73% for Finnish, short of the frozen 20× entry bar for the decode pilot. The 29-card control returned the same readable Finnish text as before, and both fresh 43-card count runs also fell short of a twentyfold reduction. [Step 1425](notes/JOINT43_20261118.md) <!-- FOLDED_VALUEFIRST_step1425_IDEAS_ROWS -->
+<!-- END_VALUEFIRST_1428 -->
+
 <!-- BEGIN_W4BLIND_1427 -->
 **W4 decision order, step 1427.** All three W4 decision orders increased blind branching on both stalled cases. The frozen rule stopped the trial before the pilot and the main panel. [Report](notes/W4BLIND_20261118.md)
 <!-- END_W4BLIND_1427 -->
@@ -25,6 +30,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-18 / 1428|Indexed value-first W4, 29 cards, names and moves unknown, supplied readers|50% (511/1,027)|Walk rule stopped (0/4 component checks passed). Recovery panel unrun.|600 s cap per planted walk|
 |2026-11-18 / 1427|Indexed exact W4 best-first, 29 cards, unknown names and moves, supplied readers|50% (511/1,027)|0/3 orders cleared the walk screen. Pilot and panel unrun.|180 s cap per diagnostic walk|
 |2026-11-18 / 1414|W4, 29 cards, unknown names and move rows, supplied readers|75% (766/1,027) and 50% (511/1,027)|W4 fell short of the 50% development benchmark. At 75%, R2 passed 3/4 and guarded R0 passed 3/4. At 50%, R2 passed 1/4 and guarded R0 passed 2/4. The 50% shuffle stayed unreadable.|600 s pilots, 1,200 s at 75%, 3,600 s at 50%, 1,800 s null|
 |2026-11-17 / 1389|1378 binary plus R2, L1249, names unknown, 29 cards|7/16, 449/1,027|FAIL, 0/4 pass, null clean|1,200 s|
