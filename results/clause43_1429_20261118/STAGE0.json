@@ -1,0 +1,424 @@
+{
+  "utc": "2026-11-18T17:45:35.421625+00:00",
+  "awake_seconds": 837.4174057500204,
+  "remaining_seconds": 13562.5821901249,
+  "free_bytes": 96665600000,
+  "status": "PASS",
+  "sources": [
+    {
+      "path": "generated/cq1429/stock/cn1420_pool.py",
+      "bytes": 17529,
+      "sha256": "eacf5499502b228401bfa27adbf72f316ccf92016cab75e3e9fd070371b4d781"
+    },
+    {
+      "path": "generated/cq1429/stock/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "generated/cq1429/stock/sc1409_replay_sat.py",
+      "bytes": 19846,
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    }
+  ],
+  "root_source": {
+    "path": "generated/cq1429/stock/root_export.cpp",
+    "bytes": 36314,
+    "sha256": "9e5e56b9787889326a77854e5b55db45a236a9e488aa5f90c48f0ba7b6abcf0b"
+  },
+  "root_binary": {
+    "path": "generated/cq1429/stock/root_export",
+    "bytes": 411608,
+    "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+  },
+  "build": {
+    "tag": "root_build",
+    "command": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations",
+      "-I",
+      "scripts",
+      "generated/cq1429/stock/root_export.cpp",
+      "-o",
+      "generated/cq1429/stock/root_export"
+    ],
+    "pid": 80405,
+    "cap_seconds": 120,
+    "launched_utc": "2026-11-18T17:34:31.359916+00:00",
+    "free_bytes_before": 97075200000,
+    "sampled_rss_bytes": 15695872,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 19.97805345908273,
+    "peak_rss_bytes": 313180160,
+    "cpu_seconds": 18.697146,
+    "log": {
+      "path": "generated/cq1429/outputs/root_build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "input": {
+    "input": {
+      "path": "generated/cq1429/inputs/cr_en1_pin.txt",
+      "bytes": 14341,
+      "sha256": "b8c519632282bf003e5403a61e935bed68c1b08e3cc0f02fb54e49b1c84db768"
+    },
+    "language": "en",
+    "source": {
+      "path": "generated/cq1429/inputs/cr_en1_pin.root-input.txt",
+      "bytes": 10596,
+      "sha256": "0c27c5c9c5a381913b75660c967a944397445dd1da84539ca92f70604604395a"
+    },
+    "root": {
+      "path": "generated/cq1429/inputs/cr_en1_pin.root.json",
+      "bytes": 82940,
+      "sha256": "4e7bd3b1414dc98761451c7ac0ba99c90d7aa5f605c30bd2f805a077395c0b46"
+    },
+    "timing": {
+      "tag": "cr_en1_pin_root",
+      "command": [
+        "generated/cq1429/stock/root_export",
+        "generated/cq1429/inputs/cr_en1_pin.root-input.txt",
+        "generated/cq1429/inputs/cr_en1_pin.root.json",
+        "root"
+      ],
+      "pid": 80429,
+      "cap_seconds": 95,
+      "launched_utc": "2026-11-18T17:34:51.355889+00:00",
+      "free_bytes_before": 97075200000,
+      "sampled_rss_bytes": 125878272,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 0.5207354589365423,
+      "peak_rss_bytes": 127418368,
+      "cpu_seconds": 0.147148,
+      "log": {
+        "path": "generated/cq1429/outputs/cr_en1_pin_root.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "status": "ROOT_COMPLETE",
+    "known_lengths": [
+      37,
+      38,
+      44,
+      38,
+      51,
+      46,
+      44,
+      45,
+      42
+    ]
+  },
+  "answer": {
+    "path": "generated/cr1413/answers/en1.json",
+    "bytes": 19087,
+    "sha256": "ec627a7161ce39431758a6fe51c20f54c307d79f11168b439002910cc9c27bf7"
+  },
+  "sealed": {
+    "output": {
+      "path": "generated/cq1429/outputs/cr_en1_pin.json",
+      "bytes": 94204,
+      "sha256": "7601ccf2c74e4a3b2eb91bd19022d4b8dbb54dcdcd9e65c7daa05ed9a346569e"
+    },
+    "timing": {
+      "tag": "cr_en1_pin",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "generated/cq1429/stock/cn1420_pool.py",
+        "solve",
+        "B",
+        "generated/cq1429/inputs/cr_en1_pin.txt",
+        "generated/cq1429/inputs/cr_en1_pin.root.json",
+        "generated/cq1429/outputs/cr_en1_pin.json",
+        "547585.997408333",
+        "3",
+        "546206.797408333",
+        "adaptive"
+      ],
+      "pid": 80430,
+      "cap_seconds": 1380,
+      "launched_utc": "2026-11-18T17:34:51.883927+00:00",
+      "free_bytes_before": 97075200000,
+      "sampled_rss_bytes": 4164861952,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "elapsed_seconds": 617.6092998749809,
+      "peak_rss_bytes": 4164861952,
+      "cpu_seconds": 585.702038,
+      "log": {
+        "path": "generated/cq1429/outputs/cr_en1_pin.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "cap": 1380
+  },
+  "expected_prefix": [
+    "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+    "f134c3c0882019f0da004354e733561c80a0de7d809854603795da09463882cd",
+    "94992ce776e3c16c902b63f50b0e2925200c30da6ee72b51ca86fc6c1924d6ef"
+  ],
+  "scored": {
+    "solver": {
+      "status": "TEXT_LIMIT",
+      "initial_cnf": {
+        "variables": 605852,
+        "clauses": 6640201,
+        "literals": 17086607
+      },
+      "current_cnf": {
+        "variables": 1958839,
+        "clauses": 18913825,
+        "literals": 50063262
+      },
+      "policy": {
+        "mode": "adaptive",
+        "predicted_stock_bytes": 1505961665,
+        "stock_ceiling_bytes": 1520435200,
+        "sparse_prefix": false,
+        "stock_suffix_links": 448
+      },
+      "topology": {
+        "prefix_decks": 233,
+        "prefix_states": 268,
+        "prefix_links": 232,
+        "emissions": 786,
+        "suffix_links": 509,
+        "collapsed_suffix_links": 1,
+        "mux_routes": 501,
+        "text_blocking_clauses": 2,
+        "deferred_match_literals": 438,
+        "deferred_match_refinements": 415,
+        "thin_mux_routes": 61
+      },
+      "build_and_root_seconds": 34.638988084043376,
+      "sat": {
+        "restarts": 3088,
+        "conflicts": 46794,
+        "decisions": 8177076,
+        "propagations": 1408152807
+      },
+      "complete_sat_models": 425,
+      "rejected_partial_models": 7,
+      "duplicate_text_models": 415,
+      "deepest_model_replay_by_message": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ]
+    },
+    "all_verified": 3,
+    "pool": 3,
+    "certificate_grades": [
+      {
+        "correct": 1027,
+        "total": 1027,
+        "reencrypted": 9,
+        "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+        "rank": 1,
+        "seconds": 196.9630279999692,
+        "all_differences_equivalent": true,
+        "eligible": true,
+        "old4": -2.106570004676571,
+        "S": -2.0480240146378623,
+        "worst_message": -2.5714671485444156
+      },
+      {
+        "correct": 946,
+        "total": 1027,
+        "reencrypted": 9,
+        "text_sha256": "f134c3c0882019f0da004354e733561c80a0de7d809854603795da09463882cd",
+        "rank": 2,
+        "seconds": 473.59131195791997,
+        "all_differences_equivalent": true,
+        "eligible": true,
+        "old4": -3.0535596128402505,
+        "S": -3.17266442984639
+      },
+      {
+        "correct": 942,
+        "total": 1027,
+        "reencrypted": 9,
+        "text_sha256": "94992ce776e3c16c902b63f50b0e2925200c30da6ee72b51ca86fc6c1924d6ef",
+        "rank": 3,
+        "seconds": 617.1644289579708,
+        "all_differences_equivalent": true,
+        "eligible": true,
+        "old4": -3.0890383115913673,
+        "S": -3.174301570527295
+      }
+    ],
+    "best_correct": {
+      "correct": 1027,
+      "total": 1027,
+      "reencrypted": 9,
+      "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+      "rank": 1,
+      "seconds": 196.9630279999692,
+      "all_differences_equivalent": true,
+      "eligible": true,
+      "old4": -2.106570004676571,
+      "S": -2.0480240146378623,
+      "worst_message": -2.5714671485444156
+    },
+    "best_language": {
+      "correct": 1027,
+      "total": 1027,
+      "reencrypted": 9,
+      "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+      "rank": 1,
+      "seconds": 196.9630279999692,
+      "all_differences_equivalent": true,
+      "eligible": true,
+      "old4": -2.106570004676571,
+      "S": -2.0480240146378623,
+      "worst_message": -2.5714671485444156
+    },
+    "C1": {
+      "correct": 1027,
+      "total": 1027,
+      "reencrypted": 9,
+      "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+      "rank": 1,
+      "seconds": 196.9630279999692,
+      "all_differences_equivalent": true,
+      "eligible": true,
+      "old4": -2.106570004676571,
+      "S": -2.0480240146378623,
+      "worst_message": -2.5714671485444156
+    },
+    "C1_source": "R0_guarded",
+    "R2": null,
+    "R0_guarded": {
+      "correct": 1027,
+      "total": 1027,
+      "reencrypted": 9,
+      "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+      "rank": 1,
+      "seconds": 196.9630279999692,
+      "all_differences_equivalent": true,
+      "eligible": true,
+      "old4": -2.106570004676571,
+      "S": -2.0480240146378623,
+      "worst_message": -2.5714671485444156
+    },
+    "readable_scores": 1
+  },
+  "toy": {
+    "spec": {
+      "input": {
+        "path": "generated/cq1429/inputs/toy.txt",
+        "bytes": 475,
+        "sha256": "dfcbcfed79926943d17ee777362e1d69a7bb896e6ee9cb3844ee9b76a492eb70"
+      },
+      "language": "en",
+      "source": {
+        "path": "generated/cq1429/inputs/toy.root-input.txt",
+        "bytes": 363,
+        "sha256": "8c0d0ed5dd54f69e79050ab4abfcd4907c4f40661d17a15b05e1c411a761bc98"
+      },
+      "root": {
+        "path": "generated/cq1429/inputs/toy.root.json",
+        "bytes": 806,
+        "sha256": "e4a0127c128dcfecfb02f777caae981e0bdadd1ed9027a9a8f54312443d2dc3d"
+      },
+      "known_lengths": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "status": "ROOT_COMPLETE",
+      "timing": {
+        "tag": "toy_root",
+        "command": [
+          "generated/cq1429/stock/root_export",
+          "generated/cq1429/inputs/toy.root-input.txt",
+          "generated/cq1429/inputs/toy.root.json",
+          "root"
+        ],
+        "pid": 83787,
+        "cap_seconds": 95,
+        "launched_utc": "2026-11-18T17:45:34.693742+00:00",
+        "free_bytes_before": 96665600000,
+        "sampled_rss_bytes": 114688,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 0.1409125420032069,
+        "peak_rss_bytes": 125534208,
+        "cpu_seconds": 0.123422,
+        "log": {
+          "path": "generated/cq1429/outputs/toy_root.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "sealed": {
+      "output": {
+        "path": "generated/cq1429/outputs/toy.json",
+        "bytes": 6108,
+        "sha256": "44d23eed44a289af3761df924401b7c93fc53c469aafba15179eddbf3cf74c14"
+      },
+      "timing": {
+        "tag": "toy",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "generated/cq1429/stock/cn1420_pool.py",
+          "solve",
+          "B",
+          "generated/cq1429/inputs/toy.txt",
+          "generated/cq1429/inputs/toy.root.json",
+          "generated/cq1429/outputs/toy.json",
+          "546909.162649208",
+          "50",
+          "546849.962649208",
+          "adaptive"
+        ],
+        "pid": 83795,
+        "cap_seconds": 60,
+        "launched_utc": "2026-11-18T17:45:35.052439+00:00",
+        "free_bytes_before": 96665600000,
+        "sampled_rss_bytes": 36683776,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 0.3654894580831751,
+        "peak_rss_bytes": 36847616,
+        "cpu_seconds": 0.32039,
+        "log": {
+          "path": "generated/cq1429/outputs/toy.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "cap": 60
+    },
+    "distinct_texts": 2,
+    "compatible_keys": 2,
+    "row_catalogue": 146
+  },
+  "deck_parameter": "Existing case.n and native n, no engine edits"
+}
