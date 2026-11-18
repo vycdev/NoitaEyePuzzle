@@ -1,0 +1,122 @@
+{
+  "event": "ENCODING_FREEZE",
+  "utc": "2026-11-18T07:57:30.237421+00:00",
+  "awake_seconds": 834.233728583029,
+  "status": "FROZEN",
+  "files": [
+    {
+      "path": "scripts/sm1408_sat.py",
+      "bytes": 19630,
+      "sha256": "d002640254db6aeefc6e64b87505bc74c8fc002e760782d75504dea976d482ac"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/sm1408_ladder.py",
+      "bytes": 15159,
+      "sha256": "631d42aa28780095f8fc33a153915d2c8d005ae03c1d8aba8be76b0ac14e24f7"
+    },
+    {
+      "path": "scripts/sm1408_run.py",
+      "bytes": 7911,
+      "sha256": "56e8152feb46c455d02d6b98181275417bb34d4385490fe30a2270895d48d363"
+    },
+    {
+      "path": "scripts/sm1408_io.py",
+      "bytes": 5193,
+      "sha256": "0271e17f633e7948b4c7de6e4a75e7ec8e845f2745660191a9998b5ef87e0d2d"
+    },
+    {
+      "path": "scripts/mb1405_decode.cpp",
+      "bytes": 36309,
+      "sha256": "2ffd859eabda7baf7c21ec8ae8d2f606ae7008356ef517a0d8093e5cdf80ff47"
+    },
+    {
+      "path": "scripts/mb1405_moves.h",
+      "bytes": 13908,
+      "sha256": "6664f57098cf4d57e9d9cd36530767746fefb0c6327b173b854f3550eb387421"
+    },
+    {
+      "path": "scripts/mb1405_transport.h",
+      "bytes": 12294,
+      "sha256": "c1bd581505c00f14e831839a3e116b443e41bcdaafd85780989410d79a7eb14d"
+    }
+  ],
+  "sat": {
+    "backend": "CaDiCaL 3.0, PySAT",
+    "seed": 1408,
+    "proof": "binary DRAT",
+    "threads": 1,
+    "baseline_arc_phases": true,
+    "internal_restarts": "backend defaults",
+    "conflict_chunk": 300,
+    "decision_chunk": 12000
+  },
+  "A": "Full-text trie with exact slot-to-glyph permutations and conditional transport. Collapse singleton-update edges. Use explicit arc implications for sparse rows and linked position bits for dense rows; both directions are constrained.",
+  "B": "Incremental SAT over shared names and move arcs. For each proposal walk the glyphs in order of path length, adding up to 12 distinct subset-minimal conflicts from paths that fail between a reset or previous emission and the next read.",
+  "key_law": "Identity, 3-cycle, two swaps; letter zero identity; no read-after-move into the same letter's reader.",
+  "root": "Unchanged MOVE83B root-only propagation, with all forward domain masks exported; no DFS branches.",
+  "exactness": {
+    "checks": [
+      [
+        "toy",
+        55
+      ],
+      [
+        "toy_short",
+        55
+      ],
+      [
+        "card29",
+        90
+      ],
+      [
+        "fi9",
+        450
+      ],
+      [
+        "deranged",
+        12
+      ]
+    ],
+    "variants": [
+      "A",
+      "B"
+    ],
+    "tiny": "block to exhaustion",
+    "toy_short": "first message through the first nonzero move's next read",
+    "card29": "sealed 1378 English en0 control, full text, names and all but the most frequent nonidentity move supplied",
+    "full": "83-card Finnish plus nine, match two historical plaintext hashes"
+  },
+  "pilot": {
+    "order": [
+      "A",
+      "B"
+    ],
+    "wall_cap": 900,
+    "per_variant_cap": 600,
+    "key_limit": 21,
+    "selection": "earliest independently replayed English certificate, then A; stop on zero across both",
+    "time_conflict": "second child receives remaining stage seconds if under 600"
+  },
+  "ladder": {
+    "order": [
+      "en",
+      "fi"
+    ],
+    "rungs": [
+      9,
+      3,
+      0,
+      null
+    ],
+    "caps": [
+      600,
+      1800
+    ],
+    "key_limit": 21,
+    "stop": "on first failed rung in each language, retry once then stop that language",
+    "reuse": "successful English pilot already enumerates up to 21 keys",
+    "limits": "stay within 3900 awake seconds; a retry needs its full budget"
+  },
+  "pilot_progress": "Export fixed root rows and SAT proof-unit row completions, compare post-run to plant. Count SAT backend conflicts, DRAT additions and explicit theory clauses separately.",
+  "verification": "Seal output before grading with MOVE83 independent physical replay. For each rung all supplied plaintext characters must match exactly."
+}
