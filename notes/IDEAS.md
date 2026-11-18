@@ -1,10 +1,23 @@
-## Daily summary — November 18, 2026, step 1402
+## Daily summary — November 18, 2026, step 1407
 
-We confirmed that the earlier searches spent almost all their time on a wrong early guess.
-We made the program give other queued guesses short turns.
-Both controls produced exact readable practice text.
-The longer search found no verified answer in either of the two practice puzzles that had previously stalled.
-Next we will give each waiting guess a turn before giving any guess more time.
+We tested two ways of sharing search time across early guesses in a practice version of the puzzle.
+On a seven-card puzzle, both orders found the same answer as checking every legal key.
+A replay using the original order also recovered readable English practice text.
+Both check texts came back exactly, and the shuffled test produced no readable answer.
+Next we will set aside part of the search queue for early guesses that are waiting for a first turn.
+
+<!-- BEGIN_SWEEP716_1407 -->
+## Step 1407 — SWEEP716
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1407-REPLAY|The disabled scheduler preserves the archived branch prefix and supplied-key replay.|PASS. 8,192 exact branch records and all 9 messages.|
+|1407-EXACT|Both queue orders preserve the exhaustive seven-card certificate set.|PASS. 102,966 keys, one text, identical tracked traversal per order.|
+|1407-SWEEP|Every waiting shallow alternative gets a turn, or early first-choice rejections prioritize the search.|0/3 capped step 1398 cases reach 98%, 2/2 exact controls, the null was clean.|
+
+[Report](SWEEP716_20261118.md) · [Receipts](../results/sweep716_1407_20261118/)
+
+<!-- END_SWEEP716_1407 -->
 
 <!-- BEGIN_SUBTREE716_1402 -->
 ## Step 1402 — SUBTREE716
@@ -30644,3 +30657,50 @@ Giving the solver every correct starting card name removed very few possible mov
 | 2026-11-18 | 1399 | Sparse support index with fixed-name input | L1249, 83 cards, readers and all planted names supplied, moves unknown | 100%, 1,027/1,027 | 0/4 certificates. EN 418/875 nodes, FI 216/505 nodes. | 600 and 1,800 s per language |
 
 [Report](NAMES83_20261118.md)
+
+<!-- Folded step1408_IDEAS_ROWS.md by SWEEP716 -->
+# SATMOVE83 step 1408
+
+Both SAT encodings reproduced the readable Finnish control with all 83 names and nine moves supplied. The English pilot produced zero certificates, so the lower 83-card rungs stayed closed.
+
+| Tier 1 hypothesis | Expected observation | Test | Result |
+|---|---|---|---|
+| Clause learning can clear the 83-card English full-text wall. | A legal English key with all names and nine moves supplied re-encrypts all nine messages. | Direct trajectory CNF and smaller CaDiCaL loop learning from failed glyph paths, with 600 s per variant. | UNCLEAR. Direct construction crossed 4 GiB. The smaller run capped with 179,792 conflicts and 16,044 trajectory clauses at its last checkpoint, with zero certificates. |
+| An exact clause-learning solver can descend the exposed full-text oracle ladder. | An independently verified key at fewer supplied moves or names. | Compare exhaustive seven-card controls, saved 29-card English and 83-card Finnish controls, and deranged names before the English pilot. | The two toy sets and both historical hashes matched, deranged names were UNSAT, and both Finnish checks certified 1,027/1,027. The English stop rule left lower rungs unrun. |
+
+| Date | Step | Solver | Model and supplied information | Known level | Result | Budget |
+|---|---:|---|---|---|---|---|
+| 2026-11-18 | 1408 | Direct and learned trajectory CaDiCaL encodings | L1249, 83 cards, 27 readers, 83 names, nine supplied moves | 100%, 1,027/1,027 | English 0/2. Finnish 2/2 control runs with one distinct plaintext and exact all-nine replay. | 600 s per English variant, 450 s per Finnish exactness check, 4 GiB RSS cap |
+
+[Report](SATMOVE83_20261118.md)
+
+<!-- Folded step1409_IDEAS_ROWS.md by SWEEP716 -->
+## CLAUSE716, step 1409
+
+The smaller clause-learning solver recovered eight readable synthetic English messages exactly, with all 30 character differences in the seventh message and 997 of 1,027 correct overall. Neither encoding met the first-certificate requirement, so the three capped cases and their matched null were left unrun.
+
+| Tier 1 hypothesis | Expected observation | Test | Result |
+|---|---|---|---|
+| Building all 29-card L1249 transitions at once can fit and certify the English 1 control. | A legal first certificate with at least 1,007/1,027 correct in 600 seconds. | Names and moves unknown, readers and 449/1,027 characters supplied, one worker and 4 GiB watchdog. | NOTHING at this budget. 2,233,048 variables and 20,302,448 clauses, 0 certificates, memory stop at 58.22 s. Both toy certificates recovered. |
+| Adding suffix constraints only after a failed replay makes clause learning fast enough to qualify. | At least 98% correct on the first control certificate, then a certificate or more permanently fixed values on a capped plant at 600 seconds. | Same inputs, with an exact known-prefix core and suffix clauses added when needed. | UNCLEAR for recovery. Both toy certificates recovered. English 1 certified in 51.84 s with exact nine-message re-encryption and 997/1,027 correct. Stop before the pilots and matched null. |
+
+| Date | Step | Model and supplied information | Known level | Result | Budget |
+|---|---:|---|---|---|---|
+| 2026-11-18 | 1409 | L1249, 29 cards, unknown names and moves, readers supplied | 7/16, 449/1,027 | A 0, B 1 at 97.08%. Both failed control qualification. | 600 s per control, 4 GiB watchdog, one solver worker |
+
+[Report](CLAUSE716_20261118.md)
+
+<!-- Folded step1411_IDEAS_ROWS.md by SWEEP716 -->
+# Step 1411
+
+Three finished English practice cases returned readable text that independently re-encrypted all nine messages, and the matched null stayed clean. The fresh three-eighths-prefix gate is ready to submit after the two remaining long-budget cases are graded and archived.
+
+| Idea | Expected observation | Test | Tier 1 result |
+|---|---|---|---|
+| More search time lets frozen R2 recover revealed 7/16 Noita puzzle practice texts | Three English plants and the required Finnish plant reach 1,007/1,027 with legal equivalent witnesses, and the null stays clean | Recomputed R2 and replayed all returned keys at 1,200, 3,600, 7,200 and 14,400 seconds in five finished cases | UNCLEAR for the full practice benchmark. Three of four finished English plants passed, with 1,027, 1,027 and 1,025 correct. Zero readable null certificates. One English and one Finnish case remain. |
+
+| Date | Step | Model | Known | Full-budget result | Budget |
+|---|---:|---|---|---|---:|
+| 2026-11-18 | 1411 | L1249, 29 cards, names unknown, readers supplied | 449/1,027 (7/16) | 3/4 English plants passed plus one clean null, two pending | 14,400 s/case |
+
+[Report](GATE38READY_20261118.md)

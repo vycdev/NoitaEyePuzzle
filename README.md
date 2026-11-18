@@ -1,5 +1,12 @@
 # Noita Eye Messages
 
+<!-- BEGIN_SWEEP716 -->
+**7/16 practice search, step 1407.** 0/3 capped step 1398 cases reach 98%, 2/2 exact controls, the null was clean. [SWEEP716 report](notes/SWEEP716_20261118.md)
+- Both SAT encodings reproduced the readable Finnish control with all 83 names and nine moves supplied. The English pilot produced zero certificates, so the lower 83-card rungs stayed closed. [Report](notes/SATMOVE83_20261118.md)
+- The smaller clause-learning solver recovered eight readable synthetic English messages exactly, with all 30 character differences in the seventh message and 997 of 1,027 correct overall. Neither encoding met the first-certificate requirement, so the three capped cases and their matched null were left unrun. [Report](notes/CLAUSE716_20261118.md)
+- Three finished English practice cases returned readable text that independently re-encrypted all nine messages, and the matched null stayed clean. The fresh three-eighths-prefix gate is ready to submit after the two remaining long-budget cases are graded and archived. [Report](notes/GATE38READY_20261118.md)
+<!-- END_SWEEP716 -->
+
 **Fresh 7/16 practice gate FAIL, 0/4 pass, null clean.** The frozen decoder uses supplied readers and 449 known characters on a 29-card deck. The four new texts come from independently audited English and Finnish works. [FRESHGATE716 report](notes/FRESHGATE716_20261117.md)
 
 [Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Receipts](results/freshgate716_1389_20261117/)
