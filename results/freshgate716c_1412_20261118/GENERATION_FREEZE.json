@@ -1,0 +1,149 @@
+{
+  "cases": [
+    {
+      "case": "en0",
+      "id": "PG:78045",
+      "key_seed": 11412003000000,
+      "search_seed": 1412004000,
+      "source_seed": 1412003000000
+    },
+    {
+      "case": "en1",
+      "id": "PG:77959",
+      "key_seed": 11412003000001,
+      "search_seed": 1412004001,
+      "source_seed": 1412003000001
+    },
+    {
+      "case": "fi0",
+      "id": "PG:74503",
+      "key_seed": 11412003000002,
+      "search_seed": 1412004002,
+      "source_seed": 1412003000002
+    },
+    {
+      "case": "fi1",
+      "id": "PG:76529",
+      "key_seed": 11412003000003,
+      "search_seed": 1412004003,
+      "source_seed": 1412003000003
+    }
+  ],
+  "choices": {
+    "bytes": 12870,
+    "path": "results/freshgate716c_1412_20261118/FRESH_CHOICE.json",
+    "sha256": "f4143c23ff61a368ad4b8ae7ec2bf736dac680eabc35659329d95fe3eabaf8fc"
+  },
+  "framing": {
+    "cards": 29,
+    "known_characters": 449,
+    "known_fraction": "7/16",
+    "known_prefixes": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ],
+    "law": "L1249",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "moves": "unknown except structural identity row0",
+    "names": "blank",
+    "null": "Same known-prefix-preserving suffix shuffle as1378 null_en0",
+    "readers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "source_requirement": "Two English and two Finnish unused, alias-checked public works; same source and framing protocol as1378; complete prior-work inventory required"
+  },
+  "no_eye_input": true,
+  "null_recipe": "1378 null_en0 lineage: independently shuffle each en0 ciphertext suffix; preserve all supplied prefix cells and suffix multisets; require a changed suffix and no adjacent repeat including the seam",
+  "null_search_seed": 1412004004,
+  "null_seed": 1412005000,
+  "solver": {
+    "bytes": 2659,
+    "path": "results/freshgate716c_1412_20261118/RUN_FREEZE.json",
+    "sha256": "14e329a23c0a6d6ef1f39ec5a80bf15aa42be1e3c025be7297759573fb7dedd8"
+  },
+  "source_model_pins": [
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 14474,
+      "path": "scripts/ln1350_run.py",
+      "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+    },
+    {
+      "bytes": 20937,
+      "path": "scripts/bm1365_run.py",
+      "sha256": "a4b3f93c71fa3df930bd4c66335a5a14242b73e7335b2fab030913b6c5d49189"
+    },
+    {
+      "bytes": 24813,
+      "path": "scripts/fg1389_run.py",
+      "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+    },
+    {
+      "bytes": 15957,
+      "path": "scripts/fg1412_sources.py",
+      "sha256": "a5c76a644b7604030a77149d28f323c5b37a19b3f8f13e31aa913be966b0ac76"
+    },
+    {
+      "bytes": 16459,
+      "path": "scripts/fg1389_sources.py",
+      "sha256": "5fb4c7cebb0f237e3adca5cfecd339b786c69c407f296866e6dcf4015bd2b4e4"
+    }
+  ]
+}

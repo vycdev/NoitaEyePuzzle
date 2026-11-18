@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "bytes": 156536,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/refill",
+      "sha256": "94efa73fc830de2580f1dc90eab7e13c763a5e0764ba58c23b90094771ab5dec"
+    },
+    {
+      "bytes": 4415040,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "beam_bytes": 268435456,
+  "beam_width": 20000,
+  "code": [
+    {
+      "bytes": 2582,
+      "path": "scripts/fg1412_common.py",
+      "sha256": "f2d96bbfd0ff64318992da9d5b4589c01b5bb1fb5566942ec7050a40097788bf"
+    },
+    {
+      "bytes": 9210,
+      "path": "scripts/fg1412_job.py",
+      "sha256": "2fbb78147be0d19e2b07a91c8fd58fcd713d230719aea223a4eb6eb051198868"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 12363,
+      "path": "scripts/lb1394_job.py",
+      "sha256": "05835d6d100d1fb4649bc4c4ffe85dc0883ddb0a01101a9b67d66fb10e417e34"
+    }
+  ],
+  "cutoff_is_inclusive": true,
+  "cutoffs_seconds": [
+    1200,
+    3600,
+    7200,
+    14400
+  ],
+  "equivalence": "Both legal keys must independently re-encrypt all nine messages to the same ciphertext.",
+  "interpretation": "Frozen frequent search plus R2",
+  "one_worker_per_case": true,
+  "runtime_flags": [],
+  "score": {
+    "agreement": 0.98,
+    "readability_floor": -2.46,
+    "rule": "R2",
+    "top": 20
+  },
+  "seconds_per_case": 14400,
+  "stage0": {
+    "bytes": 6829,
+    "path": "results/freshgate716c_1412_20261118/STAGE0.json",
+    "sha256": "bfab5db7b8bcfec6557521d3a1a312f388fe06e8684e65c1fc4943c4d6aa899d"
+  },
+  "success": {
+    "correct_required": 1007,
+    "null_r2": "abstain",
+    "null_readable_certificates": 0,
+    "plants_required": 3
+  },
+  "tip": "Commit the input seal before decoding and the output seal before opening answers.",
+  "utc": "2026-11-18T09:44:01.887955+00:00"
+}
