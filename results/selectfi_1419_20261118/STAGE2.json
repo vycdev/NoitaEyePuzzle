@@ -1,0 +1,7896 @@
+{
+  "begin": {
+    "conservative_awake_seconds": 1115.3744817500701,
+    "free_bytes": 72089600000,
+    "label": "stage 2 scoring begin",
+    "utc": "2026-11-18T14:08:21.038168+00:00"
+  },
+  "eligibility": "NO_AMENDMENT",
+  "eligibility_checks": {
+    "C1": {
+      "extra_Finnish": 4,
+      "incomplete_required_controls": true,
+      "observed_R2_losses": 0,
+      "observed_false_accepts": 4
+    },
+    "C2": {
+      "extra_Finnish": 4,
+      "incomplete_required_controls": true,
+      "observed_R2_losses": 5,
+      "observed_false_accepts": 1
+    }
+  },
+  "end": {
+    "conservative_awake_seconds": 1212.377588084084,
+    "free_bytes": 72089600000,
+    "label": "stage 2 scoring checkpoint",
+    "utc": "2026-11-18T14:09:58.041852+00:00"
+  },
+  "extra_finnish": {
+    "C1": [
+      "1389_fi1@3600",
+      "1389_fi1@7200",
+      "1389_fi1@14400",
+      "fi1_50_3600@3600"
+    ],
+    "C2": [
+      "1389_fi1@3600",
+      "1389_fi1@7200",
+      "1389_fi1@14400",
+      "fi1_50_3600@3600"
+    ],
+    "C3": [
+      "1389_fi1@3600",
+      "1389_fi1@7200",
+      "1389_fi1@14400",
+      "fi1_50_3600@3600"
+    ]
+  },
+  "hard_negatives": {
+    "calibration_singletons": [
+      {
+        "C1": [
+          108,
+          384
+        ],
+        "C2": [
+          0,
+          134
+        ],
+        "C3": [
+          0,
+          134
+        ],
+        "R2": [
+          108,
+          384
+        ],
+        "fold": "fit",
+        "language": "en",
+        "negatives": 384
+      },
+      {
+        "C1": [
+          145,
+          384
+        ],
+        "C2": [
+          0,
+          98
+        ],
+        "C3": [
+          0,
+          98
+        ],
+        "R2": [
+          145,
+          384
+        ],
+        "fold": "fit",
+        "language": "fi",
+        "negatives": 384
+      },
+      {
+        "C1": [
+          123,
+          384
+        ],
+        "C2": [
+          0,
+          137
+        ],
+        "C3": [
+          0,
+          137
+        ],
+        "R2": [
+          123,
+          384
+        ],
+        "fold": "check",
+        "language": "en",
+        "negatives": 384
+      },
+      {
+        "C1": [
+          141,
+          384
+        ],
+        "C2": [
+          0,
+          109
+        ],
+        "C3": [
+          0,
+          109
+        ],
+        "R2": [
+          141,
+          384
+        ],
+        "fold": "check",
+        "language": "fi",
+        "negatives": 384
+      }
+    ],
+    "interpretation": "Ranges count readiness to return a singleton by readability. These calibration perturbations are not puzzle certificates and have no legal re-encryption.",
+    "row_scores": "outside input allowlist",
+    "wrong_only_pool": {
+      "C1": "abstain",
+      "C2": "abstain",
+      "C3": "unavailable",
+      "R2": "abstain",
+      "best": 989,
+      "case": "SEARCH_EN_b",
+      "count": 3,
+      "evidence": "stored R2 and guarded R0 decisions, first-certificate scores unavailable"
+    }
+  },
+  "losses_vs_R2": {
+    "C1": [],
+    "C2": [
+      "fresh1_en@1200",
+      "fresh1_en@3600",
+      "fresh1_en@7200",
+      "fresh1_en@14400",
+      "trace_fi0@300.0"
+    ],
+    "C3": [
+      "FI_c@1200"
+    ]
+  },
+  "nulls": {
+    "C1": {
+      "en": {
+        "abstentions": 30,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      },
+      "fi": {
+        "abstentions": 0,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      }
+    },
+    "C2": {
+      "en": {
+        "abstentions": 30,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      },
+      "fi": {
+        "abstentions": 0,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      }
+    },
+    "C3": {
+      "en": {
+        "abstentions": 30,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      },
+      "fi": {
+        "abstentions": 0,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      }
+    },
+    "R2": {
+      "en": {
+        "abstentions": 30,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      },
+      "fi": {
+        "abstentions": 0,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      }
+    }
+  },
+  "protocol_commit": "93d627285fdbbb25220fd82392681808b899323f",
+  "rows": [
+    {
+      "best_saved": null,
+      "case": "1389_en1",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_en1",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 3600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_en1",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 7200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "1389_en1",
+      "certificates": 14016,
+      "cohort": "1394 cutoffs",
+      "cutoff": 14400,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 24,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "d29e85b9d6a625abb02c79757a16666908ce8c3281f1337862a6fd7d46a76885"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "20d3c0a3731db37c1984a888af77af9306e6a02a695693d247f6eb15dd8ff4b4"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "20d3c0a3731db37c1984a888af77af9306e6a02a695693d247f6eb15dd8ff4b4"
+        },
+        "R2": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 24,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "d29e85b9d6a625abb02c79757a16666908ce8c3281f1337862a6fd7d46a76885"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": null,
+      "case": "1389_en0",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_en0",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 3600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_en0",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 7200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_en0",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 14400,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_fi1",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "1389_fi1",
+      "certificates": 1515,
+      "cohort": "1394 cutoffs",
+      "cutoff": 3600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "1389_fi1",
+      "certificates": 1515,
+      "cohort": "1394 cutoffs",
+      "cutoff": 7200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "1389_fi1",
+      "certificates": 1515,
+      "cohort": "1394 cutoffs",
+      "cutoff": 14400,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": null,
+      "case": "1389_null_en0",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_null_en0",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 3600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_null_en0",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 7200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1389_null_en0",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 14400,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "fresh0_en",
+      "certificates": 10056,
+      "cohort": "1394 cutoffs",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        },
+        "C3": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "89d77bf8e296abc2c9465e65a84cfb572434bf12ef682e9ea3e64137ae968444"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "fresh0_en",
+      "certificates": 10056,
+      "cohort": "1394 cutoffs",
+      "cutoff": 3600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        },
+        "C3": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "89d77bf8e296abc2c9465e65a84cfb572434bf12ef682e9ea3e64137ae968444"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "fresh0_en",
+      "certificates": 10056,
+      "cohort": "1394 cutoffs",
+      "cutoff": 7200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        },
+        "C3": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "89d77bf8e296abc2c9465e65a84cfb572434bf12ef682e9ea3e64137ae968444"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "fresh0_en",
+      "certificates": 10056,
+      "cohort": "1394 cutoffs",
+      "cutoff": 14400,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        },
+        "C3": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "89d77bf8e296abc2c9465e65a84cfb572434bf12ef682e9ea3e64137ae968444"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "165764ff8cda5db8be8525703298c464113638051728ff4a97915408b55fbf93"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "fresh1_en",
+      "certificates": 27690,
+      "cohort": "1394 cutoffs",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 11,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1694b6e928df4598990f4447dde0281a2cf141777d44ebfc3214dfe445b9133b"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1ccb0a77d5542aa2b5d437352061a389656550c4272d1d8e5cad659d31af7890"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 11,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1694b6e928df4598990f4447dde0281a2cf141777d44ebfc3214dfe445b9133b"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "fresh1_en",
+      "certificates": 27690,
+      "cohort": "1394 cutoffs",
+      "cutoff": 3600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 11,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1694b6e928df4598990f4447dde0281a2cf141777d44ebfc3214dfe445b9133b"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1ccb0a77d5542aa2b5d437352061a389656550c4272d1d8e5cad659d31af7890"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 11,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1694b6e928df4598990f4447dde0281a2cf141777d44ebfc3214dfe445b9133b"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "fresh1_en",
+      "certificates": 27690,
+      "cohort": "1394 cutoffs",
+      "cutoff": 7200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 11,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1694b6e928df4598990f4447dde0281a2cf141777d44ebfc3214dfe445b9133b"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1ccb0a77d5542aa2b5d437352061a389656550c4272d1d8e5cad659d31af7890"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 11,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1694b6e928df4598990f4447dde0281a2cf141777d44ebfc3214dfe445b9133b"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "fresh1_en",
+      "certificates": 27690,
+      "cohort": "1394 cutoffs",
+      "cutoff": 14400,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 11,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1694b6e928df4598990f4447dde0281a2cf141777d44ebfc3214dfe445b9133b"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1ccb0a77d5542aa2b5d437352061a389656550c4272d1d8e5cad659d31af7890"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 11,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "1694b6e928df4598990f4447dde0281a2cf141777d44ebfc3214dfe445b9133b"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": null,
+      "case": "1378_en1",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1378_en1",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 3600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1378_en1",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 7200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "1378_en1",
+      "certificates": 0,
+      "cohort": "1394 cutoffs",
+      "cutoff": 14400,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "en0_50_3600",
+      "certificates": 7820,
+      "cohort": "1414 W4",
+      "cutoff": 3600,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "correct": 1021,
+          "false_accept": false,
+          "rank": 29,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "8f052f121fb794be028de5d62ce2a3698f516757255632faa617a4d9d1258022"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "R2": {
+          "correct": 1021,
+          "false_accept": false,
+          "rank": 29,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "8f052f121fb794be028de5d62ce2a3698f516757255632faa617a4d9d1258022"
+        }
+      },
+      "known": 511,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 7564,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "correct": 1006,
+          "false_accept": true,
+          "rank": 3651,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "569950141428453084d9f32c1081145fd6c0d58d66c57a90a6e6b29022212ddf"
+        },
+        "C2": {
+          "correct": 1004,
+          "false_accept": true,
+          "rank": 544,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "30d6fe457b6e57e7ab26534ef81b0d4f2ad2e1c644c495bd4182862154625c22"
+        },
+        "C3": {
+          "correct": 1004,
+          "false_accept": true,
+          "rank": 544,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "30d6fe457b6e57e7ab26534ef81b0d4f2ad2e1c644c495bd4182862154625c22"
+        },
+        "R2": {
+          "correct": 1006,
+          "false_accept": true,
+          "rank": 3651,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "569950141428453084d9f32c1081145fd6c0d58d66c57a90a6e6b29022212ddf"
+        }
+      },
+      "witnesses": 7820
+    },
+    {
+      "best_saved": 1027,
+      "case": "en0_75_1200",
+      "certificates": 5955,
+      "cohort": "1414 W4",
+      "cutoff": 1200,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "correct": 1021,
+          "false_accept": false,
+          "rank": 28,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "8f052f121fb794be028de5d62ce2a3698f516757255632faa617a4d9d1258022"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "R2": {
+          "correct": 1021,
+          "false_accept": false,
+          "rank": 28,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "8f052f121fb794be028de5d62ce2a3698f516757255632faa617a4d9d1258022"
+        }
+      },
+      "known": 766,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 5712,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 5955
+    },
+    {
+      "best_saved": 1027,
+      "case": "en0_75_600",
+      "certificates": 5955,
+      "cohort": "1414 W4",
+      "cutoff": 600,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "correct": 1021,
+          "false_accept": false,
+          "rank": 28,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "8f052f121fb794be028de5d62ce2a3698f516757255632faa617a4d9d1258022"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "R2": {
+          "correct": 1021,
+          "false_accept": false,
+          "rank": 28,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "8f052f121fb794be028de5d62ce2a3698f516757255632faa617a4d9d1258022"
+        }
+      },
+      "known": 766,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 5712,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 5955
+    },
+    {
+      "best_saved": null,
+      "case": "en1_50_3600",
+      "certificates": 0,
+      "cohort": "1414 W4",
+      "cutoff": 3600,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 511,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "en1_75_1200",
+      "certificates": 8944,
+      "cohort": "1414 W4",
+      "cutoff": 1200,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "correct": 1020,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "2519d171987d712649523c819889c0d8d737e9f168889af1608265538a92f2e2"
+        },
+        "C2": {
+          "correct": 1020,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "2519d171987d712649523c819889c0d8d737e9f168889af1608265538a92f2e2"
+        },
+        "C3": {
+          "correct": 1018,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "8240572d3fd378bda5923714473f73a471d9e518e2a546f50b9cc8caed4a2baf"
+        },
+        "R2": {
+          "correct": 1020,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "2519d171987d712649523c819889c0d8d737e9f168889af1608265538a92f2e2"
+        }
+      },
+      "known": 766,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 8944,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 8944
+    },
+    {
+      "best_saved": null,
+      "case": "fi0_50_3600",
+      "certificates": 0,
+      "cohort": "1414 W4",
+      "cutoff": 3600,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 511,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "fi0_75_1200",
+      "certificates": 0,
+      "cohort": "1414 W4",
+      "cutoff": 1200,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 766,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "fi0_75_600",
+      "certificates": 0,
+      "cohort": "1414 W4",
+      "cutoff": 600,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 766,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "fi1_50_3600",
+      "certificates": 704,
+      "cohort": "1414 W4",
+      "cutoff": 3600,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f993f4b1e5daad9640425b33ffd981adb03ffba5946017f8e5ea9e7e96796e49"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f993f4b1e5daad9640425b33ffd981adb03ffba5946017f8e5ea9e7e96796e49"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f993f4b1e5daad9640425b33ffd981adb03ffba5946017f8e5ea9e7e96796e49"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 511,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 704
+    },
+    {
+      "best_saved": 1027,
+      "case": "fi1_75_1200",
+      "certificates": 1,
+      "cohort": "1414 W4",
+      "cutoff": 1200,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f993f4b1e5daad9640425b33ffd981adb03ffba5946017f8e5ea9e7e96796e49"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f993f4b1e5daad9640425b33ffd981adb03ffba5946017f8e5ea9e7e96796e49"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f993f4b1e5daad9640425b33ffd981adb03ffba5946017f8e5ea9e7e96796e49"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f993f4b1e5daad9640425b33ffd981adb03ffba5946017f8e5ea9e7e96796e49"
+        }
+      },
+      "known": 766,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "null_50_1800",
+      "certificates": 472,
+      "cohort": "1414 W4",
+      "cutoff": 1800,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 511,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": null,
+      "witnesses": 472
+    },
+    {
+      "best_saved": 1027,
+      "case": "oracle",
+      "certificates": 1,
+      "cohort": "1414 W4 controls",
+      "cutoff": 180.0,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "4a9b8d883026dfd64263c2d600e4057a6aad99db8cb3797ada6adf2686967e45"
+        }
+      },
+      "known": 511,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "wrong_prefix",
+      "certificates": 0,
+      "cohort": "1414 W4 controls",
+      "cutoff": 180.0,
+      "family": "W4",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 511,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "prefix_copy",
+      "certificates": 0,
+      "cohort": "1414 L1249 controls",
+      "cutoff": 63.466559125,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "prefix_frozen",
+      "certificates": 0,
+      "cohort": "1414 L1249 controls",
+      "cutoff": 63.389605833,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "en0_1_4_ties",
+      "certificates": 0,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 257,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "en0_3_8_base",
+      "certificates": 3456,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "en0_3_8_ties",
+      "certificates": 1,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        }
+      },
+      "known": 414,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "en0_7_16_base",
+      "certificates": 2008,
+      "cohort": "1413 practice",
+      "cutoff": 600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": 1027,
+      "case": "en0_7_16_ties",
+      "certificates": 1,
+      "cohort": "1413 practice",
+      "cutoff": 600,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "5ca5868bad38e5981c1c320753ec9cf81d8db1421acd87c419db8e973ec6763c"
+        }
+      },
+      "known": 500,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "en1_1_4_ties",
+      "certificates": 0,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 257,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "en1_3_8_base",
+      "certificates": 0,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "en1_3_8_ties",
+      "certificates": 0,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 414,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "fi0_1_4_ties",
+      "certificates": 0,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 257,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "fi0_3_8_base",
+      "certificates": 274,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 273,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 274
+    },
+    {
+      "best_saved": 1027,
+      "case": "fi0_3_8_ties",
+      "certificates": 1,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+        }
+      },
+      "known": 414,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "fi1_1_4_ties",
+      "certificates": 0,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 257,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "fi1_3_8_base",
+      "certificates": 1,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "fi1_3_8_ties",
+      "certificates": 1,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f1229d3ce855e5ac2b8bd315f78845830b620c524ffde51cf04ec091e7f6e671"
+        }
+      },
+      "known": 414,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "null_3_8_ties",
+      "certificates": 0,
+      "cohort": "1413 practice",
+      "cutoff": 900,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 414,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "prefix_base",
+      "certificates": 0,
+      "cohort": "1413 controls",
+      "cutoff": 68.469325208,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "prefix_ties",
+      "certificates": 0,
+      "cohort": "1413 controls",
+      "cutoff": 79.102505334,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "EN_a",
+      "certificates": 17439,
+      "cohort": "1400 portfolio",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1014,
+          "false_accept": false,
+          "rank": 25,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "ffecb3ff59afd9f1a1c6a62ba68519cd19f16531e2713a03cb4afa1c641f59fb"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "def1e5d3df05164a8baa67875fe9019b426ceff4cbd3190aad88076cdaa18d6f"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "def1e5d3df05164a8baa67875fe9019b426ceff4cbd3190aad88076cdaa18d6f"
+        },
+        "R2": {
+          "correct": 1014,
+          "false_accept": false,
+          "rank": 25,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "ffecb3ff59afd9f1a1c6a62ba68519cd19f16531e2713a03cb4afa1c641f59fb"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 13675,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "correct": 1006,
+          "false_accept": true,
+          "rank": 378,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cc9663b351516a7c4161131b6fd86fba0758f114c0fdd8ff8cc7499ee9816d69"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "correct": 1006,
+          "false_accept": true,
+          "rank": 378,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cc9663b351516a7c4161131b6fd86fba0758f114c0fdd8ff8cc7499ee9816d69"
+        }
+      },
+      "witnesses": 17439
+    },
+    {
+      "best_saved": 1027,
+      "case": "EN_a/original",
+      "certificates": 17439,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1014,
+          "false_accept": false,
+          "rank": 25,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "ffecb3ff59afd9f1a1c6a62ba68519cd19f16531e2713a03cb4afa1c641f59fb"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "def1e5d3df05164a8baa67875fe9019b426ceff4cbd3190aad88076cdaa18d6f"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "def1e5d3df05164a8baa67875fe9019b426ceff4cbd3190aad88076cdaa18d6f"
+        },
+        "R2": {
+          "correct": 1014,
+          "false_accept": false,
+          "rank": 25,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "ffecb3ff59afd9f1a1c6a62ba68519cd19f16531e2713a03cb4afa1c641f59fb"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 13675,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "correct": 1006,
+          "false_accept": true,
+          "rank": 378,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cc9663b351516a7c4161131b6fd86fba0758f114c0fdd8ff8cc7499ee9816d69"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "correct": 1006,
+          "false_accept": true,
+          "rank": 378,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cc9663b351516a7c4161131b6fd86fba0758f114c0fdd8ff8cc7499ee9816d69"
+        }
+      },
+      "witnesses": 17439
+    },
+    {
+      "best_saved": 1027,
+      "case": "EN_a/wider",
+      "certificates": 17439,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1014,
+          "false_accept": false,
+          "rank": 25,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "ffecb3ff59afd9f1a1c6a62ba68519cd19f16531e2713a03cb4afa1c641f59fb"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "def1e5d3df05164a8baa67875fe9019b426ceff4cbd3190aad88076cdaa18d6f"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "def1e5d3df05164a8baa67875fe9019b426ceff4cbd3190aad88076cdaa18d6f"
+        },
+        "R2": {
+          "correct": 1014,
+          "false_accept": false,
+          "rank": 25,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "ffecb3ff59afd9f1a1c6a62ba68519cd19f16531e2713a03cb4afa1c641f59fb"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 13675,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "correct": 1006,
+          "false_accept": true,
+          "rank": 378,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cc9663b351516a7c4161131b6fd86fba0758f114c0fdd8ff8cc7499ee9816d69"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "correct": 1006,
+          "false_accept": true,
+          "rank": 378,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cc9663b351516a7c4161131b6fd86fba0758f114c0fdd8ff8cc7499ee9816d69"
+        }
+      },
+      "witnesses": 17439
+    },
+    {
+      "best_saved": 1027,
+      "case": "FI0",
+      "certificates": 3,
+      "cohort": "1400 portfolio",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "c90169b0b1e247db53f60b0c0616d4a7e200c3efdcd2515356df1666736f6092"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "R2": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "c90169b0b1e247db53f60b0c0616d4a7e200c3efdcd2515356df1666736f6092"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 3,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 3
+    },
+    {
+      "best_saved": 1027,
+      "case": "FI0/original",
+      "certificates": 2,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 2,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 2
+    },
+    {
+      "best_saved": 1027,
+      "case": "FI0/wider",
+      "certificates": 3,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "c90169b0b1e247db53f60b0c0616d4a7e200c3efdcd2515356df1666736f6092"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "R2": {
+          "correct": 1026,
+          "false_accept": false,
+          "rank": 2,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "c90169b0b1e247db53f60b0c0616d4a7e200c3efdcd2515356df1666736f6092"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 3,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 3
+    },
+    {
+      "best_saved": 1027,
+      "case": "EN_b",
+      "certificates": 5903,
+      "cohort": "1400 portfolio",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "bccc1bebd34e37238d0e06edc4f7734392a0c02500fe21d160b3cae6052297b7"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "bccc1bebd34e37238d0e06edc4f7734392a0c02500fe21d160b3cae6052297b7"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "bccc1bebd34e37238d0e06edc4f7734392a0c02500fe21d160b3cae6052297b7"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 5903
+    },
+    {
+      "best_saved": 1027,
+      "case": "EN_b/original",
+      "certificates": 5841,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "bccc1bebd34e37238d0e06edc4f7734392a0c02500fe21d160b3cae6052297b7"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "bccc1bebd34e37238d0e06edc4f7734392a0c02500fe21d160b3cae6052297b7"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "bccc1bebd34e37238d0e06edc4f7734392a0c02500fe21d160b3cae6052297b7"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 5841
+    },
+    {
+      "best_saved": 989,
+      "case": "EN_b/wider",
+      "certificates": 62,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 62
+    },
+    {
+      "best_saved": 1027,
+      "case": "FI_c",
+      "certificates": 129,
+      "cohort": "1400 portfolio",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 26,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "16bd66f0061935377821291fdf4d31c525fa68c17dc18bd199502d26bf903dfb"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 24,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "011e0aadf4a3888d9830a97955393b661c8c0f3f9188b8ff5ae1d63774a70ce8"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 26,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "16bd66f0061935377821291fdf4d31c525fa68c17dc18bd199502d26bf903dfb"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 106,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 129
+    },
+    {
+      "best_saved": 899,
+      "case": "FI_c/original",
+      "certificates": 23,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 23
+    },
+    {
+      "best_saved": 1027,
+      "case": "FI_c/wider",
+      "certificates": 106,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 3,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "16bd66f0061935377821291fdf4d31c525fa68c17dc18bd199502d26bf903dfb"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "011e0aadf4a3888d9830a97955393b661c8c0f3f9188b8ff5ae1d63774a70ce8"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "011e0aadf4a3888d9830a97955393b661c8c0f3f9188b8ff5ae1d63774a70ce8"
+        },
+        "R2": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 3,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "16bd66f0061935377821291fdf4d31c525fa68c17dc18bd199502d26bf903dfb"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 106,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 106
+    },
+    {
+      "best_saved": 1027,
+      "case": "FI_b",
+      "certificates": 1,
+      "cohort": "1400 portfolio",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "FI_b/original",
+      "certificates": 1,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "FI_b/wider",
+      "certificates": 1,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "fb60a8bccb6b6dfd243123a1e64df510d1d97b71cf4527dce1964a998d74cb1a"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null",
+      "certificates": 0,
+      "cohort": "1400 portfolio",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null/original",
+      "certificates": 0,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null/wider",
+      "certificates": 0,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_c",
+      "certificates": 0,
+      "cohort": "1400 portfolio",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_c/original",
+      "certificates": 0,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_c/wider",
+      "certificates": 0,
+      "cohort": "1400 individual beams",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "PREFIX_original",
+      "certificates": 1,
+      "cohort": "1400 fixed prefixes",
+      "cutoff": "fixed prefix endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "PREFIX_wider",
+      "certificates": 2,
+      "cohort": "1400 fixed prefixes",
+      "cutoff": "fixed prefix endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 2,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 2
+    },
+    {
+      "best_saved": 1027,
+      "case": "PREFIX_WIDER_REBUILT",
+      "certificates": 2,
+      "cohort": "1400 fixed prefixes",
+      "cutoff": "fixed prefix endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9e25a75ed652e0a6da0380a6c4e8dbb458825eaa2740c97b38f7eb0ed9742e8a"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 2,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 2
+    },
+    {
+      "best_saved": 1027,
+      "case": "CONTROL_EN_a",
+      "certificates": 17439,
+      "cohort": "1396 development and controls",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 17439
+    },
+    {
+      "best_saved": 1027,
+      "case": "CONTROL_FI0",
+      "certificates": 3,
+      "cohort": "1396 development and controls",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 3
+    },
+    {
+      "best_saved": 989,
+      "case": "DEV_EN_b",
+      "certificates": 62,
+      "cohort": "1396 development and controls",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": false,
+      "witnesses": 62
+    },
+    {
+      "best_saved": 1027,
+      "case": "DEV_FI_b",
+      "certificates": 1,
+      "cohort": "1396 development and controls",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "DEV_FI_c",
+      "certificates": 99,
+      "cohort": "1396 development and controls",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 99
+    },
+    {
+      "best_saved": null,
+      "case": "DEV_gate_null",
+      "certificates": 0,
+      "cohort": "1396 development and controls",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 989,
+      "case": "SEARCH_EN_b",
+      "certificates": 3,
+      "cohort": "1396 development and controls",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": false,
+      "witnesses": 3
+    },
+    {
+      "best_saved": 1027,
+      "case": "SEARCH_FI_c",
+      "certificates": 88,
+      "cohort": "1396 development and controls",
+      "cutoff": 1200,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 88
+    },
+    {
+      "best_saved": 1027,
+      "case": "TRACE_DOMAIN_FI0_LOGGED",
+      "certificates": 1,
+      "cohort": "1396 fixed prefixes",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "TRACE_DOMAIN_FI0_REFERENCE",
+      "certificates": 1,
+      "cohort": "1396 fixed prefixes",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "DECODE_EN_b",
+      "certificates": 5841,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 5841
+    },
+    {
+      "best_saved": 899,
+      "case": "DECODE_FI_c",
+      "certificates": 23,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": false,
+      "witnesses": 23
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_CONT_CLOSURE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_CONT_PROBE_R00_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_CONT_PROBE_R00_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_CONT_PROBE_R00_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_CONT_PROBE_R01_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_CONT_PROBE_R01_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_CONT_PROBE_R01_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_CONT_PROBE_ROOT",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_PROBE_R00_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_PROBE_ROOT",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K00",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K01",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K02",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K03",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K04",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K05",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K06",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K07",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K08",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K09",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K10",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K11",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K12",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K13",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K14",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K15",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K16",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K17",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K18",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K19",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K20",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K21",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K22",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K23",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K24",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K25",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_REPAIR_K26",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "EN_b_ROOT",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_CONT_CLOSURE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_CONT_PROBE_R00_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_CONT_PROBE_R00_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_CONT_PROBE_R00_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_CONT_PROBE_R01_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_CONT_PROBE_R01_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_CONT_PROBE_R01_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_CONT_PROBE_ROOT",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_PROBE_ROOT",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "FI_c_ROOT",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "ROUND_EN_a",
+      "certificates": 1,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": 1027,
+      "case": "ROUND_FI0",
+      "certificates": 1,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "known": 385,
+      "language": "fi",
+      "null": false,
+      "source": "nonempty pool pinned outside input allowlist",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R00_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R00_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R00_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R01_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R01_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R01_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R02_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R02_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R02_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R03_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R03_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R03_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R04_0",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R04_1",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_R04_MERGE",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_PROBE_ROOT",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "gate_null_CONT_ROOT",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "DECODE_gate_null_interrupted",
+      "certificates": 0,
+      "cohort": "1388 bank rebuild",
+      "cutoff": "saved endpoint",
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 385,
+      "language": "en",
+      "null": true,
+      "source": "verified committed empty-pool decision",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "en0",
+      "certificates": 0,
+      "cohort": "1398 fresh",
+      "cutoff": 3600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "en1",
+      "certificates": 11934,
+      "cohort": "1398 fresh",
+      "cutoff": 3600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "d3f46422c4d2df3dc4edda9010f2d1881a3358f92015b226ab8d4e7544c4eea7"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "d3f46422c4d2df3dc4edda9010f2d1881a3358f92015b226ab8d4e7544c4eea7"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "d3f46422c4d2df3dc4edda9010f2d1881a3358f92015b226ab8d4e7544c4eea7"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 8,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": null,
+      "case": "fi0",
+      "certificates": 0,
+      "cohort": "1398 fresh",
+      "cutoff": 3600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "fi1",
+      "certificates": 0,
+      "cohort": "1398 fresh",
+      "cutoff": 3600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "null_en0",
+      "certificates": 0,
+      "cohort": "1398 fresh",
+      "cutoff": 3600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "dev_en0",
+      "certificates": 0,
+      "cohort": "1398 preflight",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "dev_roundtrip_en0",
+      "certificates": 1,
+      "cohort": "1398 preflight",
+      "cutoff": 15.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cb1fab9be7a75dfdcb8832a1ceabaf1bfaa844d0ac6bfaaa4ebc684d62359a86"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cb1fab9be7a75dfdcb8832a1ceabaf1bfaa844d0ac6bfaaa4ebc684d62359a86"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cb1fab9be7a75dfdcb8832a1ceabaf1bfaa844d0ac6bfaaa4ebc684d62359a86"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "cb1fab9be7a75dfdcb8832a1ceabaf1bfaa844d0ac6bfaaa4ebc684d62359a86"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "decode_en0_1200",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 1200.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "decode_en1_1200",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 1200.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "decode_fi1_1200",
+      "certificates": 1,
+      "cohort": "1393 development",
+      "cutoff": 1200.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "9ad7a5c5ddfde745f85f0d885cdf28e1e24c566897e09b42705ee282c7e0c667"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "decode_null_en0_1200",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 1200.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": true,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "decode_en0_3600",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 3600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "decode_en1_3600",
+      "certificates": 14016,
+      "cohort": "1393 development",
+      "cutoff": 3600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 24,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "d29e85b9d6a625abb02c79757a16666908ce8c3281f1337862a6fd7d46a76885"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "20d3c0a3731db37c1984a888af77af9306e6a02a695693d247f6eb15dd8ff4b4"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "20d3c0a3731db37c1984a888af77af9306e6a02a695693d247f6eb15dd8ff4b4"
+        },
+        "R2": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 24,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "d29e85b9d6a625abb02c79757a16666908ce8c3281f1337862a6fd7d46a76885"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 1000,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "unavailable"
+        },
+        "C2": {
+          "status": "unavailable"
+        },
+        "C3": {
+          "status": "unavailable"
+        },
+        "R2": {
+          "status": "unavailable"
+        }
+      },
+      "truth_removed_retained_only": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R0": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1000
+    },
+    {
+      "best_saved": null,
+      "case": "trace_en0",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "trace_en1",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "trace_fi0",
+      "certificates": 201,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 5,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f7dd88036f7b636d8c623219254b10afe98f7cf6cb01b6f563aa15390b296605"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "7d3be0bee136d296f5b140de02d3358d5863a5a7796b846bd24b7025670e6e18"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 5,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "f7dd88036f7b636d8c623219254b10afe98f7cf6cb01b6f563aa15390b296605"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 201,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 201
+    },
+    {
+      "best_saved": null,
+      "case": "trace_fi1",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 600.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "trace_reference",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1027,
+      "case": "fast_dev_en0",
+      "certificates": 3,
+      "cohort": "1393 development",
+      "cutoff": 1300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "2ccfabd900279b4ce36d4246ee072a9bb6a6624f5525cf80d1851bf3b109eec5"
+        },
+        "C2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "2ccfabd900279b4ce36d4246ee072a9bb6a6624f5525cf80d1851bf3b109eec5"
+        },
+        "C3": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "2ccfabd900279b4ce36d4246ee072a9bb6a6624f5525cf80d1851bf3b109eec5"
+        },
+        "R2": {
+          "correct": 1027,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "2ccfabd900279b4ce36d4246ee072a9bb6a6624f5525cf80d1851bf3b109eec5"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "removed_witnesses": 3,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 3
+    },
+    {
+      "best_saved": null,
+      "case": "fast_en1",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 3000.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": 1025,
+      "case": "fast_fi0",
+      "certificates": 1,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "7d3be0bee136d296f5b140de02d3358d5863a5a7796b846bd24b7025670e6e18"
+        },
+        "C2": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "7d3be0bee136d296f5b140de02d3358d5863a5a7796b846bd24b7025670e6e18"
+        },
+        "C3": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "7d3be0bee136d296f5b140de02d3358d5863a5a7796b846bd24b7025670e6e18"
+        },
+        "R2": {
+          "correct": 1025,
+          "false_accept": false,
+          "rank": 1,
+          "reencrypted": true,
+          "status": "return",
+          "text_sha256": "7d3be0bee136d296f5b140de02d3358d5863a5a7796b846bd24b7025670e6e18"
+        }
+      },
+      "known": 449,
+      "language": "fi",
+      "null": false,
+      "removed_witnesses": 1,
+      "source": "saved certificates",
+      "truth_present": true,
+      "truth_removed": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "witnesses": 1
+    },
+    {
+      "best_saved": null,
+      "case": "frozen_en1",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 3000.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "oracle_en0_k1",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "oracle_en0_k2",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "oracle_en0_k4",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "oracle_en0_k8",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "oracle_en1_k1",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "oracle_en1_k2",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "oracle_en1_k4",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    },
+    {
+      "best_saved": null,
+      "case": "oracle_en1_k8",
+      "certificates": 0,
+      "cohort": "1393 development",
+      "cutoff": 300.0,
+      "family": "L1249",
+      "grades": {
+        "C1": {
+          "status": "abstain"
+        },
+        "C2": {
+          "status": "abstain"
+        },
+        "C3": {
+          "status": "abstain"
+        },
+        "R2": {
+          "status": "abstain"
+        }
+      },
+      "known": 449,
+      "language": "en",
+      "null": false,
+      "source": "saved certificates",
+      "truth_present": false,
+      "witnesses": 0
+    }
+  ],
+  "totals": {
+    "C1": {
+      "en": {
+        "abstentions": 111,
+        "exact": 18,
+        "false_accepts": 0,
+        "pass98": 27,
+        "unavailable": 5
+      },
+      "fi": {
+        "abstentions": 20,
+        "exact": 18,
+        "false_accepts": 0,
+        "pass98": 23,
+        "unavailable": 8
+      }
+    },
+    "C2": {
+      "en": {
+        "abstentions": 115,
+        "exact": 22,
+        "false_accepts": 0,
+        "pass98": 23,
+        "unavailable": 5
+      },
+      "fi": {
+        "abstentions": 21,
+        "exact": 21,
+        "false_accepts": 0,
+        "pass98": 22,
+        "unavailable": 8
+      }
+    },
+    "C3": {
+      "en": {
+        "abstentions": 111,
+        "exact": 18,
+        "false_accepts": 0,
+        "pass98": 27,
+        "unavailable": 5
+      },
+      "fi": {
+        "abstentions": 21,
+        "exact": 20,
+        "false_accepts": 0,
+        "pass98": 22,
+        "unavailable": 8
+      }
+    },
+    "R2": {
+      "en": {
+        "abstentions": 116,
+        "exact": 13,
+        "false_accepts": 0,
+        "pass98": 22,
+        "unavailable": 5
+      },
+      "fi": {
+        "abstentions": 24,
+        "exact": 14,
+        "false_accepts": 0,
+        "pass98": 19,
+        "unavailable": 8
+      }
+    }
+  },
+  "truth_removed": {
+    "C1": {
+      "en": {
+        "abstentions": 13,
+        "exact": 0,
+        "false_accepts": 4,
+        "pass98": 0,
+        "unavailable": 13
+      },
+      "fi": {
+        "abstentions": 23,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 7
+      }
+    },
+    "C2": {
+      "en": {
+        "abstentions": 16,
+        "exact": 0,
+        "false_accepts": 1,
+        "pass98": 0,
+        "unavailable": 13
+      },
+      "fi": {
+        "abstentions": 23,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 7
+      }
+    },
+    "C3": {
+      "en": {
+        "abstentions": 16,
+        "exact": 0,
+        "false_accepts": 1,
+        "pass98": 0,
+        "unavailable": 13
+      },
+      "fi": {
+        "abstentions": 23,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 7
+      }
+    },
+    "R2": {
+      "en": {
+        "abstentions": 13,
+        "exact": 0,
+        "false_accepts": 4,
+        "pass98": 0,
+        "unavailable": 13
+      },
+      "fi": {
+        "abstentions": 23,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 7
+      }
+    }
+  },
+  "truth_removed_retained_only": {
+    "C1": {
+      "en": {
+        "abstentions": 10,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      },
+      "fi": {
+        "abstentions": 0,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      }
+    },
+    "C2": {
+      "en": {
+        "abstentions": 10,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      },
+      "fi": {
+        "abstentions": 0,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      }
+    },
+    "C3": {
+      "en": {
+        "abstentions": 10,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      },
+      "fi": {
+        "abstentions": 0,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      }
+    },
+    "R2": {
+      "en": {
+        "abstentions": 10,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      },
+      "fi": {
+        "abstentions": 0,
+        "exact": 0,
+        "false_accepts": 0,
+        "pass98": 0,
+        "unavailable": 0
+      }
+    }
+  }
+}
