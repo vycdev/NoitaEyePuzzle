@@ -1,0 +1,166 @@
+{
+  "event": "PRIOR_SEARCH",
+  "utc": "2026-11-18T08:55:06.924137+00:00",
+  "awake_seconds": 1361.9186671660282,
+  "status": "RECEIPTS_ONLY",
+  "step1398": {
+    "en0": {
+      "receipt": {
+        "path": "results/freshgate716b_1398_20261118/RUN_en0.json",
+        "bytes": 383,
+        "sha256": "0aff7b29723cfa6077ba34c5c2ece3cb8125e8083e114e44339eca6113fe3d18"
+      },
+      "status": "CAPPED",
+      "seconds": 3600.0025435,
+      "texts": 0,
+      "first_seconds": null
+    },
+    "en1": {
+      "receipt": {
+        "path": "results/freshgate716b_1398_20261118/RUN_en1.json",
+        "bytes": 408,
+        "sha256": "73237c129e20c484e51da184163409641d5b4adab5c675dd53fbef0776a7d23d"
+      },
+      "status": "BEAM_EXHAUSTED",
+      "seconds": 716.305827875,
+      "texts": 11934,
+      "first_seconds": 143.270943416
+    },
+    "fi0": {
+      "receipt": {
+        "path": "results/freshgate716b_1398_20261118/RUN_fi0.json",
+        "bytes": 385,
+        "sha256": "36b72c5a0c09eefb33038dc27c5aa6c8579dbd1cd39b88cb4ce8e36dd3c974cc"
+      },
+      "status": "CAPPED",
+      "seconds": 3600.003853917,
+      "texts": 0,
+      "first_seconds": null
+    },
+    "fi1": {
+      "receipt": {
+        "path": "results/freshgate716b_1398_20261118/RUN_fi1.json",
+        "bytes": 380,
+        "sha256": "99ba7c019a59ce3045d6b2eaf8c038b3b68424630135d16b7c8147402d0edc30"
+      },
+      "status": "CAPPED",
+      "seconds": 3600.00368675,
+      "texts": 0,
+      "first_seconds": null
+    },
+    "null_en0": {
+      "receipt": {
+        "path": "results/freshgate716b_1398_20261118/RUN_null_en0.json",
+        "bytes": 391,
+        "sha256": "5f67c21c5d8680a0add32022452dbca121edf87312faa664c24188255d79dc79"
+      },
+      "status": "CAPPED",
+      "seconds": 3600.003848792,
+      "texts": 0,
+      "first_seconds": null
+    }
+  },
+  "step1402": {
+    "en0": {
+      "pin": {
+        "path": "results/subtree716_1402_20261118/TRACE_1398_en0.json",
+        "bytes": 1191,
+        "sha256": "7baa920fea1b243c75e235e90634c268c0c90967cef75c89710476afd643f88f"
+      },
+      "first_wrong_depth": 17,
+      "planted_rank_at_cap": 81,
+      "deepest_planted": 16
+    },
+    "fi0": {
+      "pin": {
+        "path": "results/subtree716_1402_20261118/TRACE_1398_fi0.json",
+        "bytes": 1192,
+        "sha256": "10e05d422e0fc58244295b014a01e44440996c66fa7cae78d56e1dc5eb3b72e0"
+      },
+      "first_wrong_depth": 12,
+      "planted_rank_at_cap": 42,
+      "deepest_planted": 11
+    },
+    "fi1": {
+      "pin": {
+        "path": "results/subtree716_1402_20261118/TRACE_1398_fi1.json",
+        "bytes": 1191,
+        "sha256": "55c1afecf8366bfc3fa535d4b021c78844bd5438d2fff1181ed701806d26a031"
+      },
+      "first_wrong_depth": 17,
+      "planted_rank_at_cap": 40,
+      "deepest_planted": 16
+    }
+  },
+  "step1402_rotation": {
+    "en0": {
+      "pin": {
+        "path": "results/subtree716_1402_20261118/RUN_decode_1398_en0.json",
+        "bytes": 1206,
+        "sha256": "2436b9c4aa82f4a0304805fdbcb5dca2eac1be6a0fb2297aaec9263891061a35"
+      },
+      "status": "CAPPED",
+      "seconds": 3600.003805459,
+      "first_seconds": null,
+      "deepest_planted": 24
+    },
+    "en1": {
+      "pin": {
+        "path": "results/subtree716_1402_20261118/RUN_decode_1398_en1.json",
+        "bytes": 1275,
+        "sha256": "e387ca1b8446f2ef001a7986d38f35d10d94d987aa2ec5d93386004ae0133cbb"
+      },
+      "status": "BEAM_EXHAUSTED",
+      "seconds": 597.490208083,
+      "first_seconds": 109.545779916,
+      "deepest_planted": 48
+    },
+    "fi0": {
+      "pin": {
+        "path": "results/subtree716_1402_20261118/RUN_decode_1398_fi0.json",
+        "bytes": 1205,
+        "sha256": "ce0d8bda49971b13959f08dd301535d8eb6650c6b7e79a405c33c863546444a5"
+      },
+      "status": "CAPPED",
+      "seconds": 3600.003671459,
+      "first_seconds": null,
+      "deepest_planted": 22
+    }
+  },
+  "step1407_pilots": {
+    "commit": "bfd6526e0",
+    "receipt": "results/sweep716_1407_20261118/STAGE2.json",
+    "sha256": "d163b9353435dbf66fad88313cf9cf1a7524cf274d70cd9daae3afcff6b1cfde",
+    "chosen": "discrepancy",
+    "results": {
+      "discrepancy": {
+        "en0": {
+          "native_cap_seconds": 600,
+          "certificates": 0,
+          "planted_depth": 28,
+          "status": "CAPPED"
+        },
+        "fi0": {
+          "native_cap_seconds": 600,
+          "certificates": 0,
+          "planted_depth": 23,
+          "status": "CAPPED"
+        }
+      },
+      "round-robin": {
+        "en0": {
+          "native_cap_seconds": 600,
+          "certificates": 0,
+          "planted_depth": 24,
+          "status": "CAPPED"
+        },
+        "fi0": {
+          "native_cap_seconds": 600,
+          "certificates": 0,
+          "planted_depth": 11,
+          "status": "CAPPED"
+        }
+      }
+    }
+  }
+}

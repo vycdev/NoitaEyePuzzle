@@ -1,0 +1,205 @@
+{
+  "event": "RUN_en1_B",
+  "utc": "2026-11-18T08:53:49.685047+00:00",
+  "awake_seconds": 1284.6795948330546,
+  "status": "KEY_LIMIT",
+  "case": "en1_B",
+  "variant": "B",
+  "input": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/fg1398/inputs/en1.txt",
+    "bytes": 15422,
+    "sha256": "5779d111af818e032b70ac2bda06dec712bbdce67289b0c83547fed855fc8f0d"
+  },
+  "root": {
+    "path": "generated/sc1409/runs/practice_en1.root",
+    "bytes": 99428,
+    "sha256": "bb4c0e8b37394c2c7b5926c887f1930a19266bb6700106b65478549061869c17"
+  },
+  "cap_seconds": 600,
+  "timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 52.130871542030945,
+    "cpu_seconds": 49.351397,
+    "sampled_rss_bytes": 2512683008,
+    "peak_rss_bytes": 2545516544,
+    "disk_free_bytes": 81510400000,
+    "log": {
+      "path": "generated/sc1409/runs/en1_B.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 1,
+  "verified_all_nine": 1,
+  "distinct_plaintexts": 1,
+  "first_certificate_seconds": 51.83550741698127,
+  "exact_checks": [
+    {
+      "text_sha256": "bf086f61c01a01025f9f08165305c0c3cd52be8003726d0f3ddc1d1235491a4b",
+      "seconds": 50.93378770799609
+    }
+  ],
+  "sealed_solver_output": {
+    "path": "generated/sc1409/runs/en1_B.sat",
+    "bytes": 32006,
+    "sha256": "ffcd186f724cd3869e521362bf59411dba99bcff6b5ffcb0273f8d0ffdb65ca3"
+  },
+  "metrics": {
+    "status": "KEY_LIMIT",
+    "initial_cnf": {
+      "variables": 634570,
+      "clauses": 6088173,
+      "literals": 15318720
+    },
+    "current_cnf": {
+      "variables": 1089932,
+      "clauses": 10142512,
+      "literals": 26128755
+    },
+    "topology": {
+      "prefix_decks": 267,
+      "prefix_states": 332,
+      "prefix_links": 266,
+      "emissions": 511,
+      "suffix_links": 169,
+      "collapsed_suffix_links": 2,
+      "mux_routes": 162
+    },
+    "elapsed": 50.958795041020494,
+    "solver_startup_seconds": 0.9017197089851834,
+    "build_and_root_seconds": 15.62335854099365,
+    "sat": {
+      "restarts": 50,
+      "conflicts": 1819,
+      "decisions": 717720,
+      "propagations": 15728495
+    },
+    "root_fixed": {
+      "unsupplied_moves": [
+        4
+      ],
+      "name_slots": 2,
+      "contiguous_text_positions": [
+        43,
+        45,
+        51,
+        44,
+        59,
+        54,
+        52,
+        52,
+        49
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "fixed": {
+      "unsupplied_moves": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26
+      ],
+      "name_slots": 29,
+      "contiguous_text_positions": [
+        43,
+        45,
+        51,
+        45,
+        59,
+        54,
+        71,
+        53,
+        50
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [
+          44
+        ],
+        [],
+        [],
+        [
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70
+        ],
+        [
+          52
+        ],
+        [
+          49
+        ]
+      ],
+      "unknown_letters": 22
+    },
+    "complete_sat_models": 3,
+    "rejected_partial_models": 2,
+    "learned_path_clause_lengths": {
+      "38": 1,
+      "109": 1,
+      "74": 1,
+      "71": 1,
+      "49": 1
+    },
+    "deepest_model_replay_by_message": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "peak_rss_bytes": 2545401856
+  },
+  "supplied_characters": 449
+}

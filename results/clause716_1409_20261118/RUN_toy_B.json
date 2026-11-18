@@ -1,0 +1,192 @@
+{
+  "event": "RUN_toy_B",
+  "utc": "2026-11-18T08:52:57.513344+00:00",
+  "awake_seconds": 1232.5081292080577,
+  "status": "EXHAUSTED",
+  "case": "toy_B",
+  "variant": "B",
+  "input": {
+    "path": "generated/sc1409/runs/toy.txt",
+    "bytes": 535,
+    "sha256": "ad8d0b5381b1ebff3fd01214d4dd5195844de7495317b8b9104488f097e7fa5f"
+  },
+  "root": {
+    "path": "generated/sc1409/runs/toy.root",
+    "bytes": 806,
+    "sha256": "26ee24790d46798bf839f7820be561d81bde121210da891449ecc91fd153d822"
+  },
+  "cap_seconds": 120,
+  "timing": {
+    "watchdog": null,
+    "returncode": 0,
+    "elapsed": 1.0212561250082217,
+    "cpu_seconds": 0.9442599999999999,
+    "sampled_rss_bytes": 50937856,
+    "peak_rss_bytes": 51003392,
+    "disk_free_bytes": 81510400000,
+    "log": {
+      "path": "generated/sc1409/runs/toy_B.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 2,
+  "verified_all_nine": 2,
+  "distinct_plaintexts": 2,
+  "first_certificate_seconds": 0.9796467910055071,
+  "exact_checks": [
+    {
+      "text_sha256": "cf813e264642fa7ccaf75c93242a350897bc9aa7b3c35c648ce8e9fb8e41166f",
+      "seconds": 0.034776790998876095
+    },
+    {
+      "text_sha256": "552c5a3c22a910c2edcdd36b1341aa0d52f562c255a174090c010c70f239016e",
+      "seconds": 0.03767774999141693
+    }
+  ],
+  "sealed_solver_output": {
+    "path": "generated/sc1409/runs/toy_B.sat",
+    "bytes": 4606,
+    "sha256": "acf946173264277dcd7734f3060b92e9d29f5e2ec0fde61afaeb45ccacafa6db"
+  },
+  "metrics": {
+    "status": "EXHAUSTED",
+    "initial_cnf": {
+      "variables": 320,
+      "clauses": 1356,
+      "literals": 3199
+    },
+    "current_cnf": {
+      "variables": 824,
+      "clauses": 3549,
+      "literals": 8560
+    },
+    "topology": {
+      "prefix_decks": 2,
+      "prefix_states": 3,
+      "prefix_links": 1,
+      "emissions": 9,
+      "collapsed_suffix_links": 2,
+      "mux_routes": 3,
+      "suffix_links": 3
+    },
+    "elapsed": 0.03928491595434025,
+    "solver_startup_seconds": 0.944870000006631,
+    "build_and_root_seconds": 0.0069677080027759075,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 79,
+      "decisions": 549,
+      "propagations": 13813
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 3,
+      "contiguous_text_positions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "unknown_text_positions": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [],
+        [],
+        [],
+        [
+          1
+        ],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 3
+    },
+    "fixed": {
+      "unsupplied_moves": [
+        1
+      ],
+      "name_slots": 7,
+      "contiguous_text_positions": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5
+      ],
+      "unknown_text_positions": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "unknown_letters": 19
+    },
+    "complete_sat_models": 3,
+    "rejected_partial_models": 1,
+    "learned_path_clause_lengths": {
+      "2": 3,
+      "5": 1
+    },
+    "deepest_model_replay_by_message": [
+      3,
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      5
+    ],
+    "peak_rss_bytes": 50921472
+  },
+  "supplied_characters": 15
+}

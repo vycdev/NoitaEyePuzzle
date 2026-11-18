@@ -1,0 +1,148 @@
+{
+  "event": "RUN_en1_A",
+  "utc": "2026-11-18T08:52:56.482810+00:00",
+  "awake_seconds": 1231.4776079580188,
+  "status": "WATCHDOG_MEMORY",
+  "case": "en1_A",
+  "variant": "A",
+  "input": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/fg1398/inputs/en1.txt",
+    "bytes": 15422,
+    "sha256": "5779d111af818e032b70ac2bda06dec712bbdce67289b0c83547fed855fc8f0d"
+  },
+  "root": {
+    "path": "generated/sc1409/runs/practice_en1.root",
+    "bytes": 99428,
+    "sha256": "bb4c0e8b37394c2c7b5926c887f1930a19266bb6700106b65478549061869c17"
+  },
+  "cap_seconds": 600,
+  "timing": {
+    "watchdog": "memory",
+    "returncode": -9,
+    "elapsed": 58.21694595803274,
+    "cpu_seconds": 54.237085,
+    "sampled_rss_bytes": 4343578624,
+    "peak_rss_bytes": 4343578624,
+    "disk_free_bytes": 81510400000,
+    "log": {
+      "path": "generated/sc1409/runs/en1_A.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "verified_all_nine": 0,
+  "distinct_plaintexts": 0,
+  "first_certificate_seconds": null,
+  "exact_checks": [],
+  "sealed_solver_output": {
+    "path": "generated/sc1409/runs/en1_A.sat",
+    "bytes": 1639,
+    "sha256": "8b93c29094174b77aefb1e4137badb129ef7fafe5e15dbd216be9a04e9f4ee66"
+  },
+  "metrics": {
+    "status": "CAPPED",
+    "initial_cnf": {
+      "variables": 2233048,
+      "clauses": 20302448,
+      "literals": 53231755
+    },
+    "current_cnf": {
+      "variables": 2233048,
+      "clauses": 20302448,
+      "literals": 53231755
+    },
+    "topology": {
+      "prefix_decks": 267,
+      "prefix_states": 332,
+      "prefix_links": 266,
+      "emissions": 918,
+      "suffix_links": 576,
+      "mux_routes": 569,
+      "collapsed_suffix_links": 2
+    },
+    "elapsed": 55.59167845902266,
+    "solver_startup_seconds": 0.9654393749660812,
+    "build_and_root_seconds": 55.59165075002238,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 90
+    },
+    "root_fixed": {
+      "unsupplied_moves": [
+        4
+      ],
+      "name_slots": 2,
+      "contiguous_text_positions": [
+        43,
+        45,
+        51,
+        44,
+        59,
+        54,
+        52,
+        52,
+        49
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "fixed": {
+      "unsupplied_moves": [
+        4
+      ],
+      "name_slots": 2,
+      "contiguous_text_positions": [
+        43,
+        45,
+        51,
+        44,
+        59,
+        54,
+        52,
+        52,
+        49
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "complete_sat_models": 0,
+    "rejected_partial_models": 0,
+    "learned_path_clause_lengths": {},
+    "deepest_model_replay_by_message": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_rss_bytes": 3056254976
+  },
+  "supplied_characters": 449
+}

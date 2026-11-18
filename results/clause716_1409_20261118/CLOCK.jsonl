@@ -32,3 +32,27 @@
 {"event": "COUNT_null_en0", "utc": "2026-11-18T08:46:39.478554+00:00", "awake_seconds": 854.4751779580256, "status": "COUNTED"}
 {"event": "DIRECT_SIZE", "utc": "2026-11-18T08:46:39.480307+00:00", "awake_seconds": 854.4769335830351, "status": "COMPLETE"}
 {"event": "ENCODING_FREEZE", "utc": "2026-11-18T08:51:47.112067+00:00", "awake_seconds": 1162.107476208068, "status": "FROZEN"}
+{"event": "launch", "utc": "2026-11-18T08:51:56.623414+00:00", "awake_seconds": 1171.6188979580184, "tag": "toy_root", "child": 44755, "cap_seconds": 25, "disk_free_bytes": 81510400000}
+{"event": "reaped", "utc": "2026-11-18T08:51:56.773207+00:00", "awake_seconds": 1171.768298458017, "tag": "toy_root", "watchdog": null, "returncode": 0, "elapsed": 0.15628966694930568, "cpu_seconds": 0.136674, "sampled_rss_bytes": 131072, "peak_rss_bytes": 125534208, "disk_free_bytes": 81510400000, "log": {"path": "generated/sc1409/runs/toy_root.log", "bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}}
+{"event": "TOY_ORACLE", "utc": "2026-11-18T08:51:57.015287+00:00", "awake_seconds": 1172.0103683330235, "status": "COMPLETE"}
+{"event": "launch", "utc": "2026-11-18T08:51:57.020294+00:00", "awake_seconds": 1172.0154012080166, "tag": "toy_A", "child": 44757, "cap_seconds": 120, "disk_free_bytes": 81510400000}
+{"event": "reaped", "utc": "2026-11-18T08:51:58.214609+00:00", "awake_seconds": 1173.209692250064, "tag": "toy_A", "watchdog": null, "returncode": 0, "elapsed": 1.1970904999761842, "cpu_seconds": 1.001483, "sampled_rss_bytes": 48660480, "peak_rss_bytes": 51445760, "disk_free_bytes": 81510400000, "log": {"path": "generated/sc1409/runs/toy_A.log", "bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}}
+{"event": "RUN_toy_A", "utc": "2026-11-18T08:51:58.246895+00:00", "awake_seconds": 1173.2419753750437, "status": "EXHAUSTED"}
+{"event": "launch", "utc": "2026-11-18T08:51:58.259191+00:00", "awake_seconds": 1173.254293041071, "tag": "en1_A", "child": 44764, "cap_seconds": 600, "disk_free_bytes": 81510400000}
+{"event": "reaped", "utc": "2026-11-18T08:52:56.469645+00:00", "awake_seconds": 1231.4644548750366, "tag": "en1_A", "watchdog": "memory", "returncode": -9, "elapsed": 58.21694595803274, "cpu_seconds": 54.237085, "sampled_rss_bytes": 4343578624, "peak_rss_bytes": 4343578624, "disk_free_bytes": 81510400000, "log": {"path": "generated/sc1409/runs/en1_A.log", "bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}}
+{"event": "RUN_en1_A", "utc": "2026-11-18T08:52:56.482810+00:00", "awake_seconds": 1231.4776079580188, "status": "WATCHDOG_MEMORY"}
+{"event": "EXACTNESS_A", "utc": "2026-11-18T08:52:56.484898+00:00", "awake_seconds": 1231.4796826660167, "status": "FAILED"}
+{"event": "launch", "utc": "2026-11-18T08:52:56.493794+00:00", "awake_seconds": 1231.48864545807, "tag": "toy_B", "child": 44834, "cap_seconds": 120, "disk_free_bytes": 81510400000}
+{"event": "reaped", "utc": "2026-11-18T08:52:57.509053+00:00", "awake_seconds": 1232.5038501250674, "tag": "toy_B", "watchdog": null, "returncode": 0, "elapsed": 1.0212561250082217, "cpu_seconds": 0.9442599999999999, "sampled_rss_bytes": 50937856, "peak_rss_bytes": 51003392, "disk_free_bytes": 81510400000, "log": {"path": "generated/sc1409/runs/toy_B.log", "bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}}
+{"event": "RUN_toy_B", "utc": "2026-11-18T08:52:57.513344+00:00", "awake_seconds": 1232.5081292080577, "status": "EXHAUSTED"}
+{"event": "launch", "utc": "2026-11-18T08:52:57.526851+00:00", "awake_seconds": 1232.5216529160389, "tag": "en1_B", "child": 44836, "cap_seconds": 600, "disk_free_bytes": 81510400000}
+{"event": "reaped", "utc": "2026-11-18T08:53:49.651374+00:00", "awake_seconds": 1284.6459142080275, "tag": "en1_B", "watchdog": null, "returncode": 0, "elapsed": 52.130871542030945, "cpu_seconds": 49.351397, "sampled_rss_bytes": 2512683008, "peak_rss_bytes": 2545516544, "disk_free_bytes": 81510400000, "log": {"path": "generated/sc1409/runs/en1_B.log", "bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}}
+{"event": "RUN_en1_B", "utc": "2026-11-18T08:53:49.685047+00:00", "awake_seconds": 1284.6795948330546, "status": "KEY_LIMIT"}
+{"event": "EXACTNESS_B", "utc": "2026-11-18T08:53:49.721456+00:00", "awake_seconds": 1284.71599866607, "status": "FAILED"}
+{"event": "STAGE1", "utc": "2026-11-18T08:53:49.723384+00:00", "awake_seconds": 1284.7179058330366, "status": "STOP_NO_QUALIFIED_ENGINE"}
+{"event": "STAGE2", "utc": "2026-11-18T08:53:49.725526+00:00", "awake_seconds": 1284.7200587080442, "status": "NOT_RUN"}
+{"event": "STAGE3", "utc": "2026-11-18T08:53:49.726811+00:00", "awake_seconds": 1284.7213292500237, "status": "NOT_RUN"}
+{"event": "STAGE4", "utc": "2026-11-18T08:53:49.727934+00:00", "awake_seconds": 1284.7224548330414, "status": "NOT_RUN"}
+{"event": "PRIOR_SEARCH", "utc": "2026-11-18T08:55:06.924137+00:00", "awake_seconds": 1361.9186671660282, "status": "RECEIPTS_ONLY"}
+{"event": "CONTROL_READABILITY", "utc": "2026-11-18T08:57:11.900641+00:00", "awake_seconds": 1486.8945191250532, "status": "GRADED"}
+{"event": "CLOSE", "utc": "2026-11-18T08:58:49.552540+00:00", "awake_seconds": 1584.5458955410286, "status": "STOPPED_AT_CONTROL"}
