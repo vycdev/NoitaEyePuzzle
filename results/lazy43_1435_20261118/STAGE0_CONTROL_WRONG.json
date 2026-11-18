@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-18T20:51:04.851709+00:00",
+  "remaining_seconds": 13798.149279882666,
+  "free_bytes": 119603200000,
+  "sealed": {
+    "output": {
+      "path": "generated/lz1435/outputs/STAGE0_CONTROL_wrong.json",
+      "bytes": 675,
+      "sha256": "8daccffed1c0c773801e5f081feeb66914bfd31f99a8ec1cf21996ea1b8e5e63"
+    },
+    "timing": {
+      "tag": "STAGE0_CONTROL_wrong",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "generated/cq1429/stock/cn1420_pool.py",
+        "solve",
+        "B",
+        "generated/cq1429/inputs/supplied_wrong.txt",
+        "generated/cq1429/inputs/supplied_wrong.root.json",
+        "generated/lz1435/outputs/STAGE0_CONTROL_wrong.json",
+        "558278.058468041",
+        "1",
+        "557978.758473625",
+        "adaptive"
+      ],
+      "launched_utc": "2026-11-18T20:51:03.906287+00:00",
+      "cap_seconds": 300,
+      "free_bytes_before": 119603200000,
+      "elapsed_seconds": 0.9370107079157606,
+      "peak_rss_bytes": 37797888,
+      "cpu_seconds": 0.250639,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/lz1435/outputs/STAGE0_CONTROL_wrong.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "cap": 300
+  },
+  "grade": {
+    "solver": {
+      "status": "UNSAT_ROOT",
+      "initial_cnf": {
+        "variables": 1,
+        "clauses": 2,
+        "literals": 1
+      },
+      "current_cnf": {
+        "variables": 1,
+        "clauses": 2,
+        "literals": 1
+      },
+      "policy": {
+        "mode": "adaptive",
+        "predicted_stock_bytes": null,
+        "stock_ceiling_bytes": 1520435200,
+        "sparse_prefix": false,
+        "stock_suffix_links": 448
+      }
+    },
+    "all_verified": 0,
+    "pool": 0,
+    "certificate_grades": [],
+    "best_correct": null,
+    "best_language": null,
+    "C1": null,
+    "C1_source": null,
+    "R2": null,
+    "R0_guarded": null,
+    "readable_scores": 0
+  },
+  "awake_seconds": 601.8507201173343
+}

@@ -1,0 +1,134 @@
+{
+  "utc": "2026-11-18T20:57:46.429060+00:00",
+  "remaining_seconds": 13396.573581174714,
+  "free_bytes": 126156800000,
+  "sealed": {
+    "output": {
+      "path": "generated/lz1435/outputs/history375_demand.json",
+      "bytes": 1339,
+      "sha256": "c160a6a8709987dd88929335dcf43ad8c1eca9bd8977b1fff0cd9a1366671ad6"
+    },
+    "timing": {
+      "tag": "history375_demand",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/lz1435_solver.py",
+        "solve",
+        "generated/cq1429/inputs/cr_en1_pin.txt",
+        "generated/lz1435/outputs/history375_demand.json",
+        "209.3",
+        "20",
+        "demand",
+        "generated/cq1429/inputs/cr_en1_pin.root.json"
+      ],
+      "launched_utc": "2026-11-18T20:54:16.342646+00:00",
+      "cap_seconds": 210,
+      "free_bytes_before": 118784000000,
+      "elapsed_seconds": 210.04872637498192,
+      "peak_rss_bytes": 445562880,
+      "cpu_seconds": 178.693306,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/lz1435/outputs/history375_demand.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "cap": 210
+  },
+  "status": "CAPPED",
+  "known": 385,
+  "initial": {
+    "variables": 51207,
+    "clauses": 732288,
+    "literals": 2191534
+  },
+  "current": {
+    "variables": 51207,
+    "clauses": 732288,
+    "literals": 2191534
+  },
+  "build_seconds": 3.4162779999896884,
+  "families": {
+    "key_and_root": {
+      "variables": 1,
+      "clauses": 1,
+      "literals": 1
+    },
+    "key": {
+      "variables": 8411,
+      "clauses": 91761,
+      "literals": 257695
+    },
+    "anchored_intervals": {
+      "variables": 638,
+      "clauses": 3470,
+      "literals": 10986
+    },
+    "known_transport": {
+      "variables": 41680,
+      "clauses": 635141,
+      "literals": 1918800
+    },
+    "emissions": {
+      "variables": 477,
+      "clauses": 1915,
+      "literals": 4052
+    }
+  },
+  "peak_rss_bytes": 445562880,
+  "lazy_rounds": 0,
+  "complete_models": 0,
+  "first": null,
+  "solver": {
+    "status": "CAPPED",
+    "initial_cnf": {
+      "variables": 51207,
+      "clauses": 732288,
+      "literals": 2191534
+    },
+    "current_cnf": {
+      "variables": 51207,
+      "clauses": 732288,
+      "literals": 2191534
+    },
+    "topology": {
+      "emissions": 285,
+      "factored_links": 240,
+      "fixed_links": 36
+    },
+    "build_and_root_seconds": 3.4162779999896884,
+    "sat": {
+      "restarts": 32495,
+      "conflicts": 348206,
+      "decisions": 1422966,
+      "propagations": 396977489
+    },
+    "complete_sat_models": 0,
+    "deepest_model_replay_by_message": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "all_verified": 0,
+  "pool": 0,
+  "certificate_grades": [],
+  "best_correct": null,
+  "best_language": null,
+  "C1": null,
+  "C1_source": null,
+  "R2": null,
+  "R0_guarded": null,
+  "readable_scores": 0,
+  "awake_seconds": 1003.4264188252855
+}

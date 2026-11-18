@@ -1,0 +1,90 @@
+{
+  "utc": "2026-11-18T20:54:05.636612+00:00",
+  "remaining_seconds": 13617.36541209172,
+  "free_bytes": 118784000000,
+  "sealed": {
+    "output": {
+      "path": "generated/lz1435/outputs/FACTORED_CONTROL_wrong.json",
+      "bytes": 1028,
+      "sha256": "c110b8a2d889386179f35360143cc85a3b3b706efe03fe872b452c6032cc43b1"
+    },
+    "timing": {
+      "tag": "FACTORED_CONTROL_wrong",
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/lz1435_solver.py",
+        "solve",
+        "generated/cq1429/inputs/supplied_wrong.txt",
+        "generated/lz1435/outputs/FACTORED_CONTROL_wrong.json",
+        "299.3",
+        "1",
+        "demand"
+      ],
+      "launched_utc": "2026-11-18T20:52:34.431103+00:00",
+      "cap_seconds": 300,
+      "free_bytes_before": 118784000000,
+      "elapsed_seconds": 0.9714950000634417,
+      "peak_rss_bytes": 39157760,
+      "cpu_seconds": 0.695302,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/lz1435/outputs/FACTORED_CONTROL_wrong.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "cap": 300
+  },
+  "grade": {
+    "solver": {
+      "status": "UNSAT",
+      "initial_cnf": {
+        "variables": 478,
+        "clauses": 1942,
+        "literals": 2289
+      },
+      "current_cnf": {
+        "variables": 478,
+        "clauses": 1942,
+        "literals": 2289
+      },
+      "topology": {
+        "emissions": 820,
+        "fixed_links": 811
+      },
+      "build_and_root_seconds": 0.618647166993469,
+      "sat": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 1
+      },
+      "complete_sat_models": 0,
+      "deepest_model_replay_by_message": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "all_verified": 0,
+    "pool": 0,
+    "certificate_grades": [],
+    "best_correct": null,
+    "best_language": null,
+    "C1": null,
+    "C1_source": null,
+    "R2": null,
+    "R0_guarded": null,
+    "readable_scores": 0
+  },
+  "awake_seconds": 782.6345879082801
+}
