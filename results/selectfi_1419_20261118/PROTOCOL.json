@@ -1,0 +1,22 @@
+{
+  "step": 1419,
+  "scope": "Re-score allowed revealed synthetic certificate pools and their saved cutoffs. Use the 1403 freeze roster, corrected null labels, the 1394 archive, the 1413 revealed runs, the 1414 revealed practice pools, and the 1404 hard negatives. Use one worker. Run no puzzle solver.",
+  "rules": {
+    "R2": "Use the frozen fg1412 top-20 consensus, 2% agreement and -2.46 readability rule with its existing tie order.",
+    "C1": "Use R2 when it returns. When R2 abstains, use guarded R0 with the frozen 1404 language floors.",
+    "C2": "Use guarded R0 alone with the frozen 1404 language floors.",
+    "C3": "Report only, never eligible. Return the first certificate if it clears the -2.46 floor and the frozen 1404 guard."
+  },
+  "frozen_references": {
+    "R2": "scripts/lb1394_common.py:select_r2, as used by scripts/fg1412_grade.py",
+    "R0": "results/select38_1403_20261118/SELECTION_FREEZE.json and scripts/mc1383_run.py:applyrule",
+    "guard": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json:cutoffs.worst_message"
+  },
+  "grade": "Count valid returns at 1007/1027 or better after legal all-nine re-encryption of the planted and selected text; count exact returns, false accepts and abstentions separately by language. A return from a null, a result below 1007, or a failed re-encryption is a false accept. Keep unavailable rows explicit.",
+  "controls": {
+    "a": "Every saved matched null must abstain.",
+    "b": "For each pool and cutoff with a correct certificate, remove all certificates matching at least 1007 characters and rerun. An abstention or a valid return at 1007 or better passes. Any wrong return is a false accept.",
+    "c": "Report the 1404 hard negatives per rule."
+  },
+  "eligibility": "Require zero false accepts across all pools and controls (a), (b) and (c), no case or cutoff where R2 returns and the candidate abstains, and at least one additional Finnish return. Prefer C1 if both qualify. Eligibility requires all required checks. This is developmental evidence on reused lineages."
+}
