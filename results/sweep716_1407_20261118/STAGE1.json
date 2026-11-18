@@ -1,0 +1,68 @@
+{
+  "awake_seconds": 606.3899522499996,
+  "build": [
+    {
+      "bytes": 34975,
+      "path": "generated/sw1407/sweep.cpp",
+      "sha256": "e57bcfab240a747ad6cc51a926a98db71636967f79b2ff95196a38969f72b11a"
+    },
+    {
+      "bytes": 176760,
+      "path": "generated/sw1407/sweep",
+      "sha256": "ab13576913ec4dd9f090e48cd0c923b7512df10c60799ca6c39769722e3967de"
+    },
+    {
+      "bytes": 3690,
+      "path": "scripts/sw1407_build.py",
+      "sha256": "aa0d996fe77255a278140f42bc9c4bf35f34bb79ee134557f0bf6c46271b48b9"
+    },
+    {
+      "bytes": 5550,
+      "path": "scripts/sw1407_order.h",
+      "sha256": "99958d520d2da2380b3e4afabe882d934e825d9d86d47c9d6191e753a6753043"
+    },
+    {
+      "bytes": 21581,
+      "path": "scripts/sw1407_run.py",
+      "sha256": "e49553c5ce5649ee2a5f0600fe6204aa153ec65d74482d0a6d7592ba80c11a7e"
+    }
+  ],
+  "compile_flags": [
+    "-O3",
+    "-std=c++17",
+    "-Wno-deprecated-declarations",
+    "-I",
+    "scripts"
+  ],
+  "settings": {
+    "depth_limit": 32,
+    "discrepancy": {
+      "arm": "reject first-choice value",
+      "cycle": "Visit discrepancy counts 0 through 32, retaining pending nodes.",
+      "warmup_expansions": 4096
+    },
+    "growth": "double after each full cycle",
+    "initial_quantum": 128,
+    "pilot": {
+      "eligibility": "Certify at least one case, or strictly exceed the reference depth on both.",
+      "references": {
+        "1398_en0": 24,
+        "1398_fi0": 11
+      },
+      "seconds": 600,
+      "selection": "Highest summed planted depth among eligible variants; round-robin wins ties."
+    },
+    "round_robin": {
+      "cycle": "Snapshot all queued shallow roots, then older deep tails.",
+      "shallow_slots": "unlimited",
+      "warmup_expansions": 24576
+    }
+  },
+  "status": "PASS",
+  "toy": {
+    "bytes": 4090,
+    "path": "results/sweep716_1407_20261118/TOY.json",
+    "sha256": "896e0463653f5139455bbd474577f91e598f3af398857af7ec8272bebabdb04a"
+  },
+  "utc": "2026-11-18T07:04:49.393035+00:00"
+}
