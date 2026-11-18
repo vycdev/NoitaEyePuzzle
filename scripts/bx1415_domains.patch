@@ -1,0 +1,118 @@
+--- stock.cpp
++++ bankexact.cpp
+@@ -29,7 +29,7 @@
+ struct Change{int v;Mask old;};
+ struct Stop{};
+ struct Solver{
+- bool rowcomplete=false, use_dfs=false, retainall=false;
++ bool rowcomplete=false, use_dfs=false, retainall=false, logalltexts=false;
+  uint64_t scored_enqueues=0,scored_characters=0,branch_nodes=0,propagated_children=0;
+  vector<int> legalrows(int x){vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
+  bool setrow(int x,int j){for(int r=0;r<n;++r)if(!assign(x,r,(catalogue[x][j][r]+1)%n))return false;return true;}
+@@ -88,14 +88,16 @@
+    }
+   }
+  }
+- // Optional BANK2 format: n a, then each letter's count and T rows.
++ // Optional per-letter BANK2 domains: n a, then a row count and T rows per letter.
++ // A count of -1 keeps the full legal domain for that letter.
+  // Intersect in original catalogue order so a full bank preserves traversal.
+  void allowlist(const string& path){
+   if(path=="-")return;
+   ifstream bank(path);int nn,aa;bank>>nn>>aa;
+   if(!bank||nn!=n||aa!=a)throw runtime_error("bad row bank dimensions");
+   for(int x=0;x<a;++x){
+-   int count;bank>>count;if(!bank||count<0)throw runtime_error("bad row bank count");
++   int count;bank>>count;if(!bank||count < -1)throw runtime_error("bad row bank count");
++   if(count == -1)continue;
+    set<vector<int>> allowed;
+    for(int j=0;j<count;++j){vector<int> row(n);for(int&v:row)bank>>v;
+     if(!bank)throw runtime_error("truncated row bank");allowed.insert(row);}
+@@ -146,7 +148,7 @@
+  }
+  void logcertificate(const Key& k,const Eval& e){
+   double S=fullS(e.text),old=old_unknown(e.text),when=elapsed();uint64_t rank=seen_text.size();
+-  if(rowcomplete||retainall){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
++  if(rowcomplete||retainall||logalltexts){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
+   ofstream meta(out+".certificates.jsonl",ios::app);meta.precision(17);
+   meta<<"{\"rank\":"<<rank<<",\"seconds\":"<<when<<",\"S\":"<<S<<",\"old4\":"<<old<<",\"text_sha256\":\""<<texthash(e.text)<<"\"}\n";
+   if(retainall||saved.size()<1000||S>saved.back().S){
+@@ -439,10 +441,29 @@
+    if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
+    frontier_peak=max(frontier_peak,frontier.size());
+   };
++  int max_truth_depth=-1, max_truth_fixed_cells=-1, max_truth_fixed_rows=-1;
++  int active_truth_depth=-1;
++  auto record_truth_end=[&]{
++   if(!tracker)return;
++   int rank=0, queue_rank=-1, queue_depth=-1;
++   for(auto it=frontier.rbegin();it!=frontier.rend();++it){
++    ++rank;
++    if((*it)->truth){queue_rank=rank;queue_depth=(*it)->depth;break;}
++   }
++   ofstream log(out+".truth_progress.json");
++   if(!log)throw runtime_error("cannot write planted branch receipt");
++   log<<"{\"max_depth\":"<<max_truth_depth
++      <<",\"max_fixed_key_cells\":"<<max_truth_fixed_cells
++      <<",\"max_fixed_move_rows\":"<<max_truth_fixed_rows
++      <<",\"queue_rank\":"<<queue_rank<<",\"queue_depth\":"<<queue_depth
++      <<",\"active_depth\":"<<active_truth_depth<<"}\n";
++  };
+   enqueue(0,-1);
++  try{
+   while(!frontier.empty()){
++   active_truth_depth=-1;
+    if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
+-   if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
++   if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";record_truth_end();return;}
+    int truthrank=-1,truthdepth=-1,truthdecided=-1;double truthpriority=0;
+    if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
+    auto it=prev(frontier.end());
+@@ -456,6 +477,19 @@
+     }
+    }
+    auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   if(st->truth){
++    active_truth_depth=depth;
++    max_truth_depth=max(max_truth_depth,depth);
++    int cells=0, rows=0;
++    for(int p=0;p<=a;++p){
++     const Mask* first=d.data()+ix(p,0);
++     int fixed=count_if(first,first+n,[](Mask mask){return pc(mask)==1;});
++     cells+=fixed;
++     rows+=p<a&&fixed==n;
++    }
++    max_truth_fixed_cells=max(max_truth_fixed_cells,cells);
++    max_truth_fixed_rows=max(max_truth_fixed_rows,rows);
++   }
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+    int bv=prefix_choice();
+@@ -464,7 +498,7 @@
+     if(bv<0){
+      if(seen_text.count(packed(p.text))){++partial_text_revisits;continue;}
+      leaf(canonical());if(!seen_text.count(packed(p.text)))throw runtime_error("beam trace/certificate disagreement");
+-     if(enumlim>0&&survivors>=uint64_t(enumlim)){status="SAT";return;}continue;
++     if(enumlim>0&&survivors>=uint64_t(enumlim)){status="SAT";record_truth_end();return;}continue;
+     }
+    }
+    int bp=bv/(2*n),br=bv%n;bool inverse=(bv%(2*n))>=n;Mask opts=d[bv];
+@@ -486,5 +520,11 @@
+    ++branch_nodes;propagated_children+=legalchildren;
+    expansions.precision(17);expansions<<"{\"node\":"<<expanded<<",\"depth\":"<<depth<<",\"letter\":"<<bp<<",\"cell\":"<<br<<",\"inverse\":"<<inverse<<",\"children\":"<<legalchildren<<",\"legal_rows\":"<<rowcount<<",\"frontier\":"<<frontier.size()<<",\"truth\":"<<st->truth<<",\"truth_rank\":"<<truthrank<<",\"truth_depth\":"<<truthdepth<<",\"truth_decided\":"<<truthdecided<<",\"truth_priority\":"<<truthpriority<<",\"priority\":"<<st->priority<<",\"decided\":"<<st->decided<<",\"subtree\":"<<st->subtree<<"}\n";
+   }
++  }catch(const Stop&){
++   record_truth_end();
++   throw;
++  }
++  active_truth_depth=-1;
++  record_truth_end();
+   exhaustive=beam_pruned==0;status=exhaustive?(survivors?"ALL":"UNSAT"):"BEAM_EXHAUSTED";
+  }
+@@ -534,5 +574,5 @@
+ #endif
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else if(arg=="--log-all-texts")s.logalltexts=true;else return 2;}
+  try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}
