@@ -1,0 +1,31 @@
+{
+  "variant": "transport",
+  "model": "L1249",
+  "trace_basis": "English first off-path at depth 19, after 19 successive i arc decisions. Finnish first off-path at depth 8. Several other letters had much smaller move domains. Composition dominates timing beyond depth 64.",
+  "root": "Capture and retain the unchanged 1401 root before any extra propagation.",
+  "propagation": {
+    "shortlist_letters": 3,
+    "rank": "Smallest positive unresolved whole-move count among letters used by the observed prefix, ties by known letter frequency then letter index.",
+    "max_rows_per_letter": 131072,
+    "max_passes_per_node": 4,
+    "one_link": "For every occurrence and glyph, require at least one allowed predecessor/successor position pair under the candidate move. Skip constraints with more than four unmodified witnesses or an arc already fixed to a valid witness. Evaluate no-baseline constraints first.",
+    "repeated_letter_window": "For each occurrence, consider its nearest preceding occurrence of the same letter within six trie links inclusive. Keep up to 128 glyph-window constraints per letter, ordered by endpoint candidate product, window length, final link and glyph; allow at most four candidate positions at each endpoint. Both occurrences share the candidate full move. Intermediate positions intersect the glyph position domains; other letters' arcs are relaxed to their individual domains.",
+    "supports": "Take the union of surviving moves' arcs; intersect the current letter domains and run unmodified propagation when support shrinks. Empty candidate set is a contradiction."
+  },
+  "branch": {
+    "whole_move_max": 24,
+    "row_order": "Canonical 1401 move tuple order. Each child pins the complete move and propagates.",
+    "large_bucket_split": "When filtered count exceeds 24, choose the nonbaseline forward arc closest to a balanced partition, ties by cell then destination. Try arc present first when supported by at least one quarter of surviving rows; otherwise try absence first.",
+    "fallback": "Retain 1401 cell branching when no eligible projected used letter remains, including name and suffix decisions.",
+    "queue": "Unchanged 1401 frontier ordering, priority, sizing and pruning. Enqueue only the exact propagated children."
+  },
+  "validation": {
+    "pilot_seconds": 600,
+    "pilot_qualification": "An independently checked certificate or a strictly deeper expanded planted-path depth than in the sealed English 600-second baseline; also report the unnormalized overall baseline depth of 109.",
+    "partial_floor": -2.46,
+    "full_rung_seconds": 600,
+    "retry_seconds": 1800,
+    "workers": 1,
+    "truth": "Diagnostic only, taken from the already exposed synthetic reference. It is never used to rank choices, constrain the variant or grade readability without independent re-encryption."
+  }
+}
