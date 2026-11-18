@@ -1,0 +1,129 @@
+--- v1
++++ v2
+@@ -72,0 +73,2 @@
++ uint64_t queue_epoch=1;
++ vector<uint64_t> scheduled_epoch;
+@@ -290,2 +292,8 @@
+- void changed(int p){schedule(p);for(int l:adj[p])schedule(int(adj.size())+l);}
+- void clearq(){for(size_t i=head;i<queue.size();++i)dirty[queue[i]]=0;queue.clear();head=0;}
++ void changed(int p){
++  // No queue entry is consumed inside one propagator call. Schedule each
++  // changed permutation and its incident links once until the next dequeue.
++  if(scheduled_epoch[p]==queue_epoch)return;
++  scheduled_epoch[p]=queue_epoch;
++  schedule(p);for(int l:adj[p])schedule(int(adj.size())+l);
++ }
++ void clearq(){for(size_t i=head;i<queue.size();++i)dirty[queue[i]]=0;queue.clear();head=0;++queue_epoch;}
+@@ -345 +353,2 @@
+-  const Mask* bp=d.data()+ix(b,0,bi);
++  const int b_offset=ix(b,0,bi), f_offset=ix(f,0,fi), c_offset=ix(c,0,ci);
++  const Mask* bp=d.data()+b_offset;
+@@ -347 +356 @@
+-  const Mask* fp=d.data()+ix(f,0,fi);
++  const Mask* fp=d.data()+f_offset;
+@@ -349 +358,5 @@
+-  const Mask* cp=d.data()+ix(c,0,ci);
++  const Mask* cp=d.data()+c_offset;
++
++  // B is read-only during the first pass. Repeated input pairs have the same
++  // supports, even when an earlier position shrinks F or C.
++  Mask prior_options=0,prior_target=0,keep=0,united=0;
+@@ -352,8 +365,10 @@
+-   Mask keep=0,united=0;
+-   if(cm==full||pc(cm)<pc(options)){
+-    keep=options&domain_union(binv,cm);
+-    united=domain_union(bp,keep);
+-   }else{
+-    for(Mask remaining=options;remaining;remaining&=remaining-1){
+-     const int s=bit(remaining);
+-     if(bp[s]&cm){keep|=Mask(1)<<s;united|=bp[s];}
++   if(options!=prior_options||cm!=prior_target){
++    prior_options=options;prior_target=cm;keep=0;united=0;
++    if(cm==full||pc(cm)<pc(options)){
++     keep=options&domain_union(binv,cm);
++     united=domain_union(bp,keep);
++    }else{
++     for(Mask remaining=options;remaining;remaining&=remaining-1){
++      const int s=bit(remaining);
++      if(bp[s]&cm){keep|=Mask(1)<<s;united|=bp[s];}
++     }
+@@ -362,4 +377,11 @@
+-   if(!reduce(ix(f,p,fi),keep)||!reduce(ix(c,p,ci),united))return false;
+-  }
+-  for(int s=0;s<n;++s)
+-   if(!reduce(ix(b,s,bi),domain_union(cp,finv[s])))return false;
++   if(keep!=options&&!reduce(f_offset+p,keep))return false;
++   if((united&cm)!=cm&&!reduce(c_offset+p,united))return false;
++  }
++  // F and C are read-only during the second pass.
++  prior_options=0;
++  united=0;
++  for(int s=0;s<n;++s){
++   const Mask options=finv[s];
++   if(options!=prior_options){prior_options=options;united=domain_union(cp,options);}
++   if((united&bp[s])!=bp[s]&&!reduce(b_offset+s,united))return false;
++  }
+@@ -370 +392 @@
+-   int id=queue[head++];dirty[id]=0;++propops;
++   int id=queue[head++];dirty[id]=0;++propops;++queue_epoch;
+@@ -612 +634 @@
+-  dirty.assign(np+edges,0);
++  dirty.assign(np+edges,0);scheduled_epoch.assign(np,0);
+--- v2
++++ final
+@@ -343,8 +343,14 @@
+- Mask domain_union(const Mask* rows,Mask options){
+-  if(options==full)return full;
+-  Mask result=0;
+-  for(;options;options&=options-1){
+-   result|=rows[bit(options)];
+-   if(result==full)break;
+-  }
+-  return result;
++ Mask reached(const Mask* forward,const Mask* inverse,Mask origins,Mask targets){
++  if(origins==full)return targets;
++  Mask remaining=origins,missing=targets;
++  // A few forward witnesses usually cover the dense common domains.
++  for(int j=0;j<3&&remaining&&missing;++j){
++   missing&=~forward[bit(remaining)];
++   remaining&=remaining-1;
++  }
++  // Check only the targets still uncovered against the remaining origins.
++  if(remaining)for(Mask need=missing;need;need&=need-1){
++   const int t=bit(need);
++   if(inverse[t]&remaining)missing^=Mask(1)<<t;
++  }
++  return targets&~missing;
+@@ -358,0 +365 @@
++  const Mask* cinv=d.data()+ix(c,0,!ci);
+@@ -366,10 +373,3 @@
+-    prior_options=options;prior_target=cm;keep=0;united=0;
+-    if(cm==full||pc(cm)<pc(options)){
+-     keep=options&domain_union(binv,cm);
+-     united=domain_union(bp,keep);
+-    }else{
+-     for(Mask remaining=options;remaining;remaining&=remaining-1){
+-      const int s=bit(remaining);
+-      if(bp[s]&cm){keep|=Mask(1)<<s;united|=bp[s];}
+-     }
+-    }
++    prior_options=options;prior_target=cm;
++    keep=reached(binv,bp,cm,options);
++    united=reached(bp,binv,options,cm);
+@@ -378 +378 @@
+-   if((united&cm)!=cm&&!reduce(c_offset+p,united))return false;
++   if(united!=cm&&!reduce(c_offset+p,united))return false;
+@@ -381,2 +381 @@
+-  prior_options=0;
+-  united=0;
++  prior_options=0;prior_target=0;united=0;
+@@ -384,3 +383,6 @@
+-   const Mask options=finv[s];
+-   if(options!=prior_options){prior_options=options;united=domain_union(cp,options);}
+-   if((united&bp[s])!=bp[s]&&!reduce(b_offset+s,united))return false;
++   const Mask options=finv[s],bm=bp[s];
++   if(options!=prior_options||bm!=prior_target){
++    prior_options=options;prior_target=bm;
++    united=reached(cp,cinv,options,bm);
++   }
++   if(united!=bm&&!reduce(b_offset+s,united))return false;

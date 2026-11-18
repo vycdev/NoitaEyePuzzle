@@ -1,0 +1,90 @@
+{
+  "event": "STAGE1",
+  "utc": "2026-11-18T04:44:36.182832+00:00",
+  "awake_seconds": 1050.1780136670568,
+  "status": "PASS",
+  "toy": {
+    "permutations": 5040,
+    "legal": 146,
+    "surviving_rows": [
+      1,
+      1
+    ],
+    "certificates": 1
+  },
+  "roots": {
+    "root_en_unknown": {
+      "rows": 145408006,
+      "seconds": 0.17944908299250528,
+      "all_domains_equal": true
+    },
+    "root_en_all": {
+      "rows": 145108785,
+      "seconds": 0.18993650004267693,
+      "all_domains_equal": true
+    },
+    "root_fi_unknown": {
+      "rows": 139069184,
+      "seconds": 0.22985183401033282,
+      "all_domains_equal": true
+    },
+    "root_fi_all": {
+      "rows": 139038620,
+      "seconds": 0.22152516699861735,
+      "all_domains_equal": true
+    }
+  },
+  "round_trips": {
+    "en": {
+      "correct": 1027,
+      "total": 1027,
+      "exact_messages": 9,
+      "witnesses": 1,
+      "elapsed": 0.2526510839816183,
+      "timing": {
+        "awake_seconds": 0.2798705830355175,
+        "peak_rss_bytes": 140722176,
+        "cpu_seconds": 0.173288
+      }
+    },
+    "fi": {
+      "correct": 1027,
+      "total": 1027,
+      "exact_messages": 9,
+      "witnesses": 1,
+      "elapsed": 0.19904658396262676,
+      "timing": {
+        "awake_seconds": 0.22332491696579382,
+        "peak_rss_bytes": 140722176,
+        "cpu_seconds": 0.150874
+      }
+    }
+  },
+  "branch_prefixes": {
+    "card83": {
+      "records": 300,
+      "sha256": "28cb366c34e243bc4261c34136439b37a22451bd4fbb3b4fb79cbb516674da81",
+      "historical_log": {
+        "path": "generated/nm1399/outputs/en_all_600.json.expansions.jsonl",
+        "bytes": 87877,
+        "sha256": "fbc3a48a8b0566133e8a11d337671e43b8652d0a459f25ac9fb4f33fdda88807"
+      }
+    },
+    "card29": {
+      "records": 2000,
+      "sha256": "a28d29682e7afd48db49764873e6e302e9f59be8293bf004dc71fe82d09ea329",
+      "historical_log": {
+        "path": "generated/sf1397/outputs/replay29.json.expansions.jsonl",
+        "bytes": 2178886,
+        "sha256": "71f7fea0f746db06087db153d88edd5ee494f7bc80955296e48d9b9446df02b3"
+      }
+    },
+    "nodes": 300,
+    "candidate_seconds": 5.227887374989223,
+    "baseline_seconds": 117.88724062498659,
+    "candidate_nodes_per_second": 57.38455679730829,
+    "baseline_nodes_per_second": 2.5448046659632646,
+    "historical_600_nodes_per_second": 0.6966541389872749,
+    "speedup": 22.54969018440831
+  }
+}
