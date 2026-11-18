@@ -1,0 +1,58 @@
+{
+  "awake_seconds": 1447.9413657500409,
+  "free_bytes": 117964800000,
+  "launch_receipt": {
+    "answer_directories": [
+      {
+        "files": [
+          {
+            "bytes": 23,
+            "hash_source": "revealed dummy bytes",
+            "path": "results/fg1433_dummy/generated/answers/dummy.txt",
+            "sha256": "3d9dd36ffd6c459dc14531ac2b2471ee202c349818ee97ef2d50eb98f19299d0"
+          }
+        ],
+        "path": "results/fg1433_dummy/generated/answers"
+      },
+      {
+        "files": [
+          {
+            "bytes": 23,
+            "hash_source": "revealed dummy bytes",
+            "path": "generated/fg1438/answers/dummy.txt",
+            "sha256": "3d9dd36ffd6c459dc14531ac2b2471ee202c349818ee97ef2d50eb98f19299d0"
+          }
+        ],
+        "path": "generated/fg1438/answers"
+      }
+    ],
+    "frozen_job_root": "generated/fg1438/launch_tree",
+    "last_start_utc": "2026-11-18T22:39:08.633613+00:00",
+    "purge_complete": true,
+    "purge_finished_utc": "2026-11-18T22:39:08.636801+00:00",
+    "started_utc": "2026-11-18T22:39:08.633125+00:00",
+    "verified_input_files": 17,
+    "worker_slots": 2
+  },
+  "request": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/fg1438_launch.py",
+      "--verify-only"
+    ],
+    "max_hours": 18,
+    "name": "freshgate38_1438_20261118_dummy",
+    "purpose": "Run the frozen Noita puzzle engine on four sealed fresh 3/8 plants and a matched null, then seal the four cutoff results.",
+    "step": 1438,
+    "workers": 2
+  },
+  "runner_request_published": false,
+  "solver_children": 0,
+  "status": "PASS",
+  "stdout": [
+    "fg1438: purged 2 answer directories and verified 17 frozen inputs",
+    "Verified 5 packets and five pinned runtime assets."
+  ],
+  "utc": "2026-11-18T22:39:09.937777+00:00"
+}
