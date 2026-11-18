@@ -1,0 +1,114 @@
+{
+  "allowlisted_inputs": [
+    {
+      "bytes": 2659,
+      "path": "results/freshgate716c_1412_20261118/RUN_FREEZE.json",
+      "sha256": "14e329a23c0a6d6ef1f39ec5a80bf15aa42be1e3c025be7297759573fb7dedd8"
+    },
+    {
+      "bytes": 3378,
+      "path": "results/freshgate716c_1412_20261118/SEALED_INPUTS.json",
+      "sha256": "9d110960d220b54a50987c489216507e6719bfc2ec0438a0b906bd8c2f3a36e6"
+    },
+    {
+      "bytes": 2582,
+      "path": "scripts/fg1412_common.py",
+      "sha256": "f2d96bbfd0ff64318992da9d5b4589c01b5bb1fb5566942ec7050a40097788bf"
+    },
+    {
+      "bytes": 9210,
+      "path": "scripts/fg1412_job.py",
+      "sha256": "2fbb78147be0d19e2b07a91c8fd58fcd713d230719aea223a4eb6eb051198868"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 12363,
+      "path": "scripts/lb1394_job.py",
+      "sha256": "05835d6d100d1fb4649bc4c4ffe85dc0883ddb0a01101a9b67d66fb10e417e34"
+    },
+    {
+      "bytes": 156536,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/refill",
+      "sha256": "94efa73fc830de2580f1dc90eab7e13c763a5e0764ba58c23b90094771ab5dec"
+    },
+    {
+      "bytes": 4415040,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "bytes": 15534,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/packets/en0.txt",
+      "sha256": "0a5eed680f54591e080ed11454bf6270314fbf5be82073bc742907b63c3a90d7"
+    },
+    {
+      "bytes": 15612,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/packets/en1.txt",
+      "sha256": "6c5626b1d45d5321ad3927f3bb6888535a08dba8b4e32ba09f4d2172d90406e7"
+    },
+    {
+      "bytes": 15565,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/packets/fi0.txt",
+      "sha256": "65b8cd856e5a7f60a65efb9f621a9b83332eba50f2735577075a78422543c490"
+    },
+    {
+      "bytes": 15591,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/packets/fi1.txt",
+      "sha256": "abaf12ca14d39ffa0d5f9610961ba0c2fd6a90943790139a3ab75adb57bb61f4"
+    },
+    {
+      "bytes": 15534,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/packets/null_en0.txt",
+      "sha256": "288f31ab9b4a39602a6a50aec0b9062c033dbe92e6a00cc6803cf7b27281dc1d"
+    }
+  ],
+  "amended_command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/fg1433_launch.py"
+  ],
+  "answer_directories": 33,
+  "answer_files_with_existing_hash": 1209,
+  "answer_hash_policy": "Use pre-existing file commitments without opening evaluator files.",
+  "answer_inventory_bytes": 316903,
+  "answer_inventory_sha256": "ebf86d4d6d1e2ca8fd00ed6c33263a71accfa4f8b08392e03febad78d49c1831",
+  "base_request": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/fg1412_job.py"
+    ],
+    "max_hours": 18,
+    "name": "freshgate716c_1412_20261118",
+    "purpose": "Run the frozen four-hour Noita puzzle decoder on four fresh 7/16 plants and a matched null, then seal the outputs for independent grading.",
+    "step": 1412,
+    "workers": 2
+  },
+  "change": "Use the whole lane-3 copy for runner intake. Purge answer directories before invoking the frozen entry point from the existing byte-identical generated launch tree.",
+  "collector_job_root_suffix": "results/freshgate716c_1412_20261118/generated/launch_tree",
+  "collector_note": "Pass the launch tree suffix under the runner clone as --job-root to the frozen grader collect. Progress and result links at the outer root are for the runner.",
+  "frozen_settings": "All frozen solver bytes, five cases, two slots, 14,400 seconds per case, four cutoffs, 18-hour runner cap and R2 grading remain identical.",
+  "gate": "freshgate716c_1412_20261118",
+  "historical_answer_files_without_existing_hash": {},
+  "step": 1433,
+  "utc": "2026-11-18T20:02:27.877642+00:00"
+}
