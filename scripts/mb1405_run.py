@@ -6,6 +6,7 @@ from itertools import islice
 import json
 import os
 from pathlib import Path
+import re
 import select
 import shutil
 import subprocess
@@ -14,8 +15,17 @@ import time
 
 from nm1399_run import packet_for, physical, read_jsonl
 
+os.environ.update(OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", VECLIB_MAXIMUM_THREADS="1",
+                  MKL_NUM_THREADS="1", NUMEXPR_NUM_THREADS="1")
+
 WORK = Path("generated/mb1405")
 OUT = Path("results/move83b_1405_20261118")
+REPLAY = os.environ.get("MB1405_REPLAY")
+if REPLAY:
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", REPLAY):
+        raise ValueError("invalid MB1405_REPLAY tag")
+    WORK = WORK / "replays" / REPLAY
+    OUT = WORK / "receipts"
 OLD = Path("generated/mv1401")
 RECEIPTS = Path("results/move83_1401_20261118")
 BASE = OLD / "decode"
@@ -52,6 +62,12 @@ def write(path, data):
 def start():
     path = OUT / "START.json"
     if not path.exists():
+        for directory in (OUT, *(WORK / name for name in ("inputs", "outputs", "tmp", "cache"))):
+            directory.mkdir(parents=True, exist_ok=True)
+        if REPLAY:
+            write(path, dict(utc=utc(), awake_start=awake(), hard_seconds=HARD, workers=1,
+                             disk_free_bytes=shutil.disk_usage(WORK).free, awake_origin="CLOCK_UPTIME_RAW"))
+            return read(path)["awake_start"]
         # The turn's first shell check is the conservative part of the awake budget.
         initial = datetime.fromisoformat("2026-11-18T06:17:26+00:00")
         offset = max(0, (datetime.now(timezone.utc) - initial).total_seconds())
@@ -77,6 +93,7 @@ def checkpoint(name, **data):
 
 
 def begin(stage):
+    started = start()
     name = f"STAGE{stage}_START"
     path = OUT / f"{name}.json"
     disk = shutil.disk_usage(WORK).free
@@ -86,7 +103,7 @@ def begin(stage):
         item = read(path)
         event(f"{name}_resume", disk_free_bytes=disk)
     stage_end = item["awake_seconds"] + CAPS[stage] if stage < 5 else HARD
-    deadline = start() + min(stage_end, HARD - 120)
+    deadline = started + min(stage_end, HARD - 120)
     if awake() >= deadline:
         raise TimeoutError(name)
     return deadline
@@ -128,7 +145,6 @@ def run(tag, argv, cap, deadline):
     env = os.environ.copy()
     env.update({key: str((WORK / "tmp").resolve()) for key in ("TMPDIR", "TMP", "TEMP")})
     env.update({key: str((WORK / "cache").resolve()) for key in ("XDG_CACHE_HOME", "CLANG_MODULE_CACHE_PATH")})
-    env.update(OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", VECLIB_MAXIMUM_THREADS="1")
     logpath = WORK / "tmp" / (tag + ".log")
     launched = awake()
     with logpath.open("w") as log, subprocess.Popen(argv, stdout=log, stderr=subprocess.STDOUT,

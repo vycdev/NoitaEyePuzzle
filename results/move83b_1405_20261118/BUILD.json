@@ -1,0 +1,41 @@
+{
+  "event": "BUILD",
+  "utc": "2026-11-18T06:36:37.298224+00:00",
+  "awake_seconds": 1151.2942202499253,
+  "status": "PASS",
+  "timing": {
+    "awake_seconds": 19.259367917024065,
+    "cpu_seconds": 17.986549,
+    "peak_rss_bytes": 325402624,
+    "disk_free_bytes": 81920000000
+  },
+  "binary": {
+    "path": "generated/mb1405/decode",
+    "bytes": 411608,
+    "sha256": "7dade9709a43d937daf25e0b568221b42890055f1d6b1a960dc487075c0a13ad"
+  },
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-Wno-deprecated-declarations",
+    "-I",
+    "scripts"
+  ],
+  "sources": [
+    {
+      "path": "scripts/mb1405_decode.cpp",
+      "bytes": 36309,
+      "sha256": "2ffd859eabda7baf7c21ec8ae8d2f606ae7008356ef517a0d8093e5cdf80ff47"
+    },
+    {
+      "path": "scripts/mb1405_moves.h",
+      "bytes": 13908,
+      "sha256": "6664f57098cf4d57e9d9cd36530767746fefb0c6327b173b854f3550eb387421"
+    },
+    {
+      "path": "scripts/mb1405_transport.h",
+      "bytes": 12294,
+      "sha256": "c1bd581505c00f14e831839a3e116b443e41bcdaafd85780989410d79a7eb14d"
+    }
+  ]
+}
