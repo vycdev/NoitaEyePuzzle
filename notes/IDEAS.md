@@ -1,3 +1,28 @@
+## Daily summary — November 18, 2026, step 1418
+
+We indexed the legal card moves to make the practice search faster.
+The small puzzle and the branch-by-branch checks agreed with the original search.
+The practice decoder returned readable English in the branch-by-branch check.
+The half-known search still fell short of the practice benchmark.
+Next we will speed up the checks that combine several card moves.
+
+<!-- BEGIN_W4INDEX_1418 -->
+## Step 1418 — W4INDEX
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1418-EXACT|An index preserves the W4 move checks and search order on archived practice inputs.|PASS. 5,000 branch records per case, 7 exhaustive toy keys, 5 texts and exact all-nine replay with supplied moves.|
+|1418-PROFILE|Faster move checks advance the two stalled half-known branches.|NOTHING at the continuation threshold. 600-second planted depths 8 and 5.|
+|1418-MAIN|At least three of four half-known W4 plants pass under one frozen rule and the null abstains.|SKIPPED. The 600-second pilot failed its continuation rule on both stalled cases. The current four-case grade and shuffle were skipped under the pilot rule.|
+
+|Date / step|Model and settings|Known|Development result|Budget|
+|---|---|---|---|---|
+|2026-11-18 / 1418|W4, 29 cards, unknown names and rows, supplied readers, indexed|50% (511/1,027)|The 600-second pilot failed its continuation rule on both stalled cases. The current four-case grade and shuffle were skipped under the pilot rule.|300 s profiles and 600 s pilots for fi0/en1|
+
+[Report](W4INDEX_20261118.md) · [Receipts](../results/w4index_1418_20261118/)
+
+<!-- END_W4INDEX_1418 -->
+
 ## Daily summary — November 18, 2026, step 1414
 
 We widened the practice puzzle so that each move could touch any four cards.
@@ -30787,3 +30812,59 @@ The decoder read the entire English practice message set when given the planted 
 | Date | Step | Solver | Version | Known letters | Result | Budget |
 | --- | ---: | --- | --- | --- | --- | --- |
 | 2026-11-18 | 1415 | Fast exact decoder, Bridge and open row 14 | L1249, 29 cards, names unknown, readers supplied | 385/1,027 | Both arms reached planted depth 7 with zero certificates. Quarter-known runs stopped at pilot. | 600 s per arm, two workers |
+
+
+<!-- FOLDED_step1410_IDEAS_ROWS_b94d4480c7c3 -->
+# Step 1410 · OPENROW38
+
+The rule flagged the missing move in all three plants, and exact replay left 1, 1 and 91 candidates when the other planted moves were supplied. All twelve full-size beams capped with zero certificates, and both nulls abstained with incomplete searches.
+
+| Date | Step | Solver | Version | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-18 | 1410 | Bridge plus delayed open-row portfolio, R0 and worst-message guard | L1249, 29 cards, names unknown, readers supplied | 385/1,027 and 253/1,027 | Row 14 flagged in all three misses. Oracle 1/1/91. Twelve caps, zero certificates and zero guarded returns. | 1,200 s per beam, two workers, 11,466 awake seconds at closeout. |
+
+
+<!-- FOLDED_step1413_IDEAS_ROWS_4b87222c7796 -->
+# Step 1413 · COPYRUNG
+
+At 3/8 known, the S3 copy ties recovered three of four synthetic texts exactly under both rules, while the untied controls recovered three under guarded R0 and two under R2, so the lower-crib rule did not pass. All four quarter-known tied runs and the matched 3/8 shuffled null produced zero certificates.
+
+| Date | Step | Solver | Version | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-18 | 1413 | 1393 exact decoder, empty ties versus selected S3 | 29 cards, L1249, supplied readers and unknown names, 1279 P | 7/16, 449 untied versus 500 tied across 295 classes | Guarded R0 exact 1/1 in both arms. R2 exact 1/1 tied and 0/1 untied. One tied certificate versus 2,008 untied. | 600 s per arm, one worker |
+| 2026-11-18 | 1413 | Same paired decoder with 1404 worst-message guard and R2 | Same model, two English and two Finnish plants | 3/8, 385 untied versus 414 tied across 251 classes | Exact and legal all-nine returns 3/4 versus 3/4 under guarded R0 and 3/4 versus 2/4 under R2. Matched tied shuffled null exhausted with zero certificates and both rules abstained. | 900 s per arm and null, one worker |
+| 2026-11-18 | 1413 | Same decoder, selected S3 only | Same four plants | 1/4, 257 positions across 148 classes | Four caps, zero certificates. Conditional untied comparator did not trigger. Clean negative under the declared rule. | 900 s per arm, 9,522.2 native seconds across the full experiment |
+
+[Report](COPYRUNG_20261118.md) and [receipts](../results/copyrung_1413_20261118/STAGE4.json).
+
+
+<!-- FOLDED_step1416_IDEAS_ROWS_48896f056b45 -->
+# Step 1416 · CLAUSE38
+
+The clause-learning solver recovered readable English from the EN_c practice case with 385 letters supplied, and its selected text matched 1,025 of 1,027 characters. EN_a fell short, neither quarter-known case produced a verified text, and both matched nulls returned nothing.
+
+| ID | Tier | Hypothesis and test | Result |
+| --- | ---: | --- | --- |
+| 1416-POOL | 1 | Blocking the whole hidden text can enumerate genuinely different candidates. Compare the pool to exhaustive seven-card search. | Both text sets match, two and four distinct texts for two and 24 legal keys. All 54 toy messages and 36 target plant messages re-encrypt. The 7/16 stock and empty-pool certificates match the 1409 hash. |
+| 1416-PILOT | 1 | Clause learning can certify a 3/8 practice text within 600 s. Run EN_a and EN_c with the frozen limits. | EN_a produces 20 texts with 982/1,027 best and both rules abstaining. EN_c certifies three texts and R2 selects 1,025/1,027 with certified equivalence. |
+| 1416-MAIN | 1 | A common frozen selector can recover both plants at either known level while both matched nulls abstain. | UNCLEAR beyond EN_c. Its 3.96 GiB pre-watchdog snapshot again selects 1,025/1,027 under R2. EN_a and quarter Finnish reach 4 GiB. Quarter English caps at 1,800 s. Neither quarter plant certifies. Both nulls abstain. Zero owner-gate credit. |
+
+| Date | Step | Solver | Version | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-18 | 1416 | CaDiCaL variant B with a distinct-text pool | L1249, 29 cards, unknown names, supplied readers | 385 or 253 of 1,027 | One 99.81% R2 practice return at 3/8. Zero quarter certificates. Both nulls abstain. | 600 s pilots, 1,800 s plants, 1,200 s nulls, 4 GiB per child |
+
+[Report](CLAUSE38_20261118.md)
+
+
+<!-- FOLDED_step1417_IDEAS_ROWS_9b90bfa25fed -->
+# Step 1417 · TIEPROP
+
+The archived Finnish 1394 run contained the exact practice text in its first certificate, but R2 abstained at every cutoff on both final cases, and the runner accepted the sealed three-eighths request at 13:10:26 UTC. Early copy ties preserved both three-eighths certificate sets and pruned some search, while the quarter-known English pilot reached depth 10 with zero certificates in both arms and stopped the panel.
+
+| Date | Step | Solver | Version | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- | --- |
+| 2026-11-18 | 1417 | Frozen 1394 grader, R2 | Two final revealed practice cases | Frozen 1394 cribs | `1378_en1` capped with zero certificates. `1389_fi1` exhausted the beam with 1,515, including a first certificate at 1,335.806 s matching 1,027/1,027 with exact all-nine replay. R2 abstained at every cutoff on both. | 1,200 / 3,600 / 7,200 / 14,400 s cutoffs |
+| 2026-11-18 | 1417 | 1393 exact solver with early S3 letter-set intersections | 29-card L1249, supplied readers and unknown names | 3/8, 414 positions in 251 classes | `fi1` and `en0` retain their full one-certificate sets and exact all-nine replay. Nodes fall from 3,856 to 3,718 and from 24,030 to 17,147. Two exhaustive seven-card fixtures and 5,000 frozen empty-tie branch records match. | 900 s caps, one worker |
+| 2026-11-18 | 1417 | Same solver versus unchanged 1413 tied control | `en0` paired pilot, synthetic S3 geometry | 1/4, 257 positions in 148 classes | Depth 10 and zero certificates in both arms. Early 50,418 nodes / 50,350 failures versus 40,982 / 40,920, with 19,083,708 checks and zero class reductions. Frozen stop leaves the larger panel and matched null unrun. | 600 s per arm, serial |
+
+[Report](TIEPROP_20261118.md) and [pilot receipt](../results/tieprop_1417_20261118/B2.json).

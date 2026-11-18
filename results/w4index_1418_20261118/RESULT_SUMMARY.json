@@ -1,0 +1,12 @@
+{
+  "awake_seconds": 2351.5825852910057,
+  "free_bytes": 72499200000,
+  "handoff": false,
+  "ledger_block": "## Daily summary \u2014 November 18, 2026, step 1418\n\nWe indexed the legal card moves to make the practice search faster.\nThe small puzzle and the branch-by-branch checks agreed with the original search.\nThe practice decoder returned readable English in the branch-by-branch check.\nThe half-known search still fell short of the practice benchmark.\nNext we will speed up the checks that combine several card moves.\n\n<!-- BEGIN_W4INDEX_1418 -->\n## Step 1418 \u2014 W4INDEX\n\n|Tier 1 ID|Hypothesis and test|Result|\n|---|---|---|\n|1418-EXACT|An index preserves the W4 move checks and search order on archived practice inputs.|PASS. 5,000 branch records per case, 7 exhaustive toy keys, 5 texts and exact all-nine replay with supplied moves.|\n|1418-PROFILE|Faster move checks advance the two stalled half-known branches.|NOTHING at the continuation threshold. 600-second planted depths 8 and 5.|\n|1418-MAIN|At least three of four half-known W4 plants pass under one frozen rule and the null abstains.|SKIPPED. The 600-second pilot failed its continuation rule on both stalled cases. The current four-case grade and shuffle were skipped under the pilot rule.|\n\n|Date / step|Model and settings|Known|Development result|Budget|\n|---|---|---|---|---|\n|2026-11-18 / 1418|W4, 29 cards, unknown names and rows, supplied readers, indexed|50% (511/1,027)|The 600-second pilot failed its continuation rule on both stalled cases. The current four-case grade and shuffle were skipped under the pilot rule.|300 s profiles and 600 s pilots for fi0/en1|\n\n[Report](W4INDEX_20261118.md) \u00b7 [Receipts](../results/w4index_1418_20261118/)\n\n<!-- END_W4INDEX_1418 -->\n\n",
+  "main_success": false,
+  "next_task": "Optimize exact composition checks, then repeat the matched 5,000-branch checks and half-known pilot.",
+  "pilot": "STOP",
+  "readable_prefix_count": 2,
+  "tracked_number": "|2026-11-18 / 1418|W4, 29 cards, unknown names and rows, supplied readers, indexed|50% (511/1,027)|The 600-second pilot failed its continuation rule on both stalled cases. The current four-case grade and shuffle were skipped under the pilot rule.|300 s profiles and 600 s pilots for fi0/en1|",
+  "utc": "2026-11-18T13:57:13.594300+00:00"
+}
