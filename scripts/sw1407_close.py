@@ -1,4 +1,5 @@
 """Write the SWEEP716 report and fold pushed, completed lane ledger rows."""
+import hashlib
 import json
 import re
 import subprocess
@@ -30,8 +31,6 @@ def archived_control():
     precheck = optional("STAGE0")
     if precheck.get("status") != "PASS" or not native_path.exists():
         return {}
-    import hashlib
-
     source, truth = case_input("1398", "en1")
     model = puzzle.parse(source)
     planted = flat(truth["plaintext"])
@@ -205,7 +204,8 @@ def write_report(precheck, toy, pilot, main, gate, replay, description):
                    for row in main["results"].values() if row["tracker"]["planted_pruned"] >= 0]
         if evicted:
             lines += ["The original eviction rule discarded the tracked planted branch in " +
-                      ", ".join(evicted) + ".", ""]
+                      ", ".join(evicted[:-1]) + " and " + evicted[-1] + "." if len(evicted) > 1 else
+                      "The original eviction rule discarded the tracked planted branch in " + evicted[0] + ".", ""]
         if not pilot:
             raise ValueError("The published main run requires the frozen pilot")
     elif pilot and not pilot["chosen"]:
@@ -236,22 +236,28 @@ def git(*args):
 def pending_rows():
     tracked = git("ls-tree", "--name-only", "-r", "origin/main", "--", "notes/pending").splitlines()
     folded = []
+    prior = {row["path"]: row for row in optional("HOUSEKEEPING").get("folded", [])}
     for relative in tracked:
         match = re.fullmatch(r"notes/pending/step(\d+)_IDEAS_ROWS\.md", relative)
         if not match or int(match[1]) in RUNNING:
             continue
         path = ROOT / relative
-        if not path.is_file():
+        if not path.is_file() and relative not in prior:
             continue
         source = git("show", "origin/main:" + relative)
-        if path.read_text() != source:
-            continue
+        raw = source.encode("utf-8")
+        proposal = dict(path=relative, bytes=len(raw), sha256=hashlib.sha256(raw).hexdigest())
+        if path.is_file():
+            if pin(path) != proposal:
+                continue
+        elif proposal != prior[relative]:
+            raise ValueError(f"Pushed pending row changed after folding: {relative}")
         body = re.sub(r"(?<=\]\()\.\./", "", source)
         match_summary = re.search(r"\n\n([^#|\n][^\n]+)", body)
         summary = match_summary[1].strip() if match_summary else path.stem
         report_link = next((link for link in re.findall(r"\]\(([^)]+)\)", body)
                             if (IDEAS.parent / link).is_file() and not link.startswith("../")), None)
-        folded.append((path, body, summary, report_link))
+        folded.append((path, body, summary, report_link, proposal))
     return folded
 
 
@@ -274,7 +280,7 @@ def ledgers(description, precheck, toy):
         "", "[Report](SWEEP716_20261118.md) · [Receipts](../results/sweep716_1407_20261118/)",
         "", f"<!-- END_{MARKER} -->", "",
     ]
-    for path, body, _, _ in folded:
+    for path, body, _, _, _ in folded:
         marker = f"<!-- Folded {path.name} by SWEEP716 -->"
         if marker not in original:
             original = original.rstrip() + "\n\n" + marker + "\n" + body.rstrip() + "\n"
@@ -284,7 +290,7 @@ def ledgers(description, precheck, toy):
     readme = re.sub(r"<!-- BEGIN_SWEEP716 -->.*?<!-- END_SWEEP716 -->\n*", "", readme, flags=re.S)
     brief = ["<!-- BEGIN_SWEEP716 -->",
              f"**7/16 practice search, step 1407.** {compact} [SWEEP716 report]({REPORT})"]
-    for _, _, summary, link in folded:
+    for _, _, summary, link, _ in folded:
         brief.append(f"- {summary}" + (f" [Report](notes/{link})" if link else ""))
     brief += ["<!-- END_SWEEP716 -->", ""]
     readme = readme.replace("# Noita Eye Messages\n\n",
@@ -294,7 +300,7 @@ def ledgers(description, precheck, toy):
     record = read(MAP)
     history = [item for item in record["history"] if not item["summary"].startswith("Step 1407 SWEEP716:")]
     headline = f"Step 1407 SWEEP716: {compact}"
-    additions = [headline] + [f"Shared pending {path.stem} folded: {item}" for path, _, item, _ in folded]
+    additions = [headline] + [f"Shared pending {path.stem} folded: {item}" for path, _, item, _, _ in folded]
     present = {item["summary"] for item in history}
     record["history"] = [{"date": "2026-11-18", "summary": item} for item in additions
                          if item not in present] + history
@@ -305,9 +311,9 @@ def ledgers(description, precheck, toy):
         dict(path=REPORT, label="SWEEP716 queue sweep and discrepancy comparison")]
     record["updated"] = "2026-11-18"
     MAP.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n")
-    pins = [pin(path) for path, _, _, _ in folded]
-    for path, _, _, _ in folded:
-        path.unlink()
+    pins = [spec for _, _, _, _, spec in folded]
+    for path, _, _, _, _ in folded:
+        path.unlink(missing_ok=True)
     checkpoint("HOUSEKEEPING", folded=pins, daily_summary_sentences=len(daily),
                explicitly_left_running_steps=sorted(RUNNING), preserved_agent_instructions=True)
 
