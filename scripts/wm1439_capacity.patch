@@ -1,0 +1,149 @@
+--- fg1412.cpp
++++ wm1439.cpp
+@@ -16 +16,2 @@
+-#include "nc1393_fast.h"
++#include "wm1439_fast.h"
++#include <cassert>
+@@ -25,3 +26,3 @@
+-using Mask=uint32_t;
+-static int pc(Mask m){return __builtin_popcount(m);}
+-static int bit(Mask m){return __builtin_ctz(m);}
++using Mask=RowMask;
++static int pc(Mask m){return __builtin_popcountll(m);}
++static int bit(Mask m){return __builtin_ctzll(m);}
+@@ -34,2 +35,11 @@
+- vector<int> legalrows(int x){vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
+- bool setrow(int x,int j){for(int r=0;r<n;++r)if(!assign(x,r,(catalogue[x][j][r]+1)%n))return false;return true;}
++ vector<int> legalrows(int x){
++  vector<int> rows;
++  const Mask* domains=d.data()+ix(x,0);
++  Mask required=required_cells(domains,baseline_mask.data(),n);
++  for(size_t j=0;j<catalogue[x].size();++j)if(catalogue[x][j].fits(required,domains))rows.push_back(j);
++  return rows;
++ }
++ bool setrow(int x,int j){
++  for(int r=0;r<n;++r)if(!assign(x,r,catalogue[x][j].target(r,n)))return false;
++  return true;
++ }
+@@ -40 +50,2 @@
+- int truth_pruned=-1;
++ int truth_pruned=-1,truth_queued=-1,truth_active=-1,truth_returned=-1;
++ bool root_only=false,enumerate_keys=false;
+@@ -58,3 +69,10 @@
+- void observation_summary(){ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned<<"}\n";expansions.flush();}
+- int legalcount(int x){int count=0;for(const auto&row:catalogue[x]){bool ok=true;
+-  for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}count+=ok;}return count;}
++ void observation_summary(){ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned
++  <<",\"truth_queued_depth\":"<<truth_queued<<",\"truth_active_depth\":"<<truth_active
++  <<",\"truth_returned_depth\":"<<truth_returned<<"}\n";expansions.flush();}
++ int legalcount(int x){
++  const Mask* domains=d.data()+ix(x,0);
++  Mask required=required_cells(domains,baseline_mask.data(),n);
++  return count_if(catalogue[x].begin(),catalogue[x].end(),[&](const SparseRow& row){
++   return row.fits(required,domains);
++  });
++ }
+@@ -66 +84 @@
+- vector<vector<vector<int>>> catalogue;
++ vector<vector<SparseRow>> catalogue;
+@@ -76 +94,2 @@
+-  catalogue.resize(a); vector<int> id(n);iota(id.begin(),id.end(),0);
++  catalogue.resize(a);
++  for(int r=0;r<n;++r)baseline_mask[r]=Mask(1)<<((r+1)%n);
+@@ -78,5 +97,18 @@
+-   auto add=[&](const vector<int>& row){for(int r:readers)if((row[r]+1)%n==readers[x])return;catalogue[x].push_back(row);};
+-   add(id);if(!x)continue;
+-   for(int u=0;u<n;++u)for(int v=u+1;v<n;++v)for(int w=v+1;w<n;++w){
+-    auto row=id;row[u]=v;row[v]=w;row[w]=u;add(row);
+-    row=id;row[u]=w;row[w]=v;row[v]=u;add(row);
++   const int blocked=(readers[x]+n-1)%n;
++   array<bool,CardCapacity> is_reader{};
++   for(int r:readers)is_reader[r]=true;
++   auto add=[&](initializer_list<pair<int,int>> cells){
++    SparseRow row;
++    int blocked_source=blocked;
++    for(auto [r,old]:cells){
++     row.moved|=Mask(1)<<r;
++     row.cells[row.changes]=r;
++     row.targets[row.changes++]=(old+1)%n;
++     if(old==blocked)blocked_source=r;
++    }
++    if(!is_reader[blocked_source])catalogue[x].push_back(row);
++   };
++   add({});if(!x)continue;
++   for(int u=0;u<n;++u)for(int v=u+1;v<n;++v)for(int w=v+1;w<n;++w){
++    add({{u,v},{v,w},{w,u}});
++    add({{u,w},{v,u},{w,v}});
+@@ -84,3 +116,3 @@
+-     row=id;swap(row[u],row[v]);swap(row[w],row[z]);add(row);
+-     row=id;swap(row[u],row[w]);swap(row[v],row[z]);add(row);
+-     row=id;swap(row[u],row[z]);swap(row[v],row[w]);add(row);
++     add({{u,v},{v,u},{w,z},{z,w}});
++     add({{u,w},{v,z},{w,u},{z,v}});
++     add({{u,z},{v,w},{w,v},{z,u}});
+@@ -102,2 +134,6 @@
+-   vector<vector<int>> filtered;
+-   for(const auto&row:catalogue[x])if(allowed.erase(row))filtered.push_back(row);
++   vector<SparseRow> filtered;
++   vector<int> dense(n);
++   for(const auto&row:catalogue[x]){
++    for(int r=0;r<n;++r)dense[r]=(row.target(r,n)+n-1)%n;
++    if(allowed.erase(dense))filtered.push_back(row);
++   }
+@@ -109,2 +145 @@
+- vector<vector<SparseRow>> sparse_rows;
+- array<Mask, 32> baseline_mask{};
++ array<Mask, CardCapacity> baseline_mask{};
+@@ -112,2 +147,2 @@
+-  array<Mask, 32> unions{};
+-  if(!legal_row_union(sparse_rows[p],d.data()+ix(p,0),baseline_mask.data(),n,full,unions.data()))return false;
++  array<Mask, CardCapacity> unions{};
++  if(!legal_row_union(catalogue[p],d.data()+ix(p,0),baseline_mask.data(),n,full,unions.data()))return false;
+@@ -188,0 +224,2 @@
++   const Mask* domains=d.data()+ix(x,0);
++   Mask required=required_cells(domains,baseline_mask.data(),n);
+@@ -190,2 +227,4 @@
+-    bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}
+-    if(ok){for(int r=0;r<n;++r)flat.push_back((row[r]+1)%n);found=true;break;}
++    if(row.fits(required,domains)){
++     for(int r=0;r<n;++r)flat.push_back(row.target(r,n));
++     found=true;break;
++    }
+@@ -436,0 +476 @@
++   if(st->truth)truth_queued=depth;
+@@ -439 +479 @@
+-   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
++   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth){truth_pruned=(*frontier.begin())->depth;truth_queued=-1;}frontier.erase(frontier.begin());++beam_pruned;}
+@@ -443,0 +484 @@
++   truth_active=-1;
+@@ -458,0 +500 @@
++   if(st->truth){truth_queued=-1;truth_active=depth;}
+@@ -464,0 +507 @@
++     if(st->truth)truth_returned=depth;
+@@ -474 +517 @@
+-   int legalchildren=0,rowcount=tracker&&bp<a?legalcount(bp):-1;
++   int legalchildren=0,rowcount=tracker&&bp<a&&n<=32?legalcount(bp):-1;
+@@ -488,0 +532 @@
++  truth_active=-1;
+@@ -497 +541,7 @@
+-   if(tracker||rowcomplete){ofstream f(out+".letters.json");f<<'[';for(int x=0;x<a;++x){if(x)f<<',';f<<"{\"letter\":"<<x<<",\"known_count\":"<<knownfreq[x]<<",\"prefix_transitions\":"<<freq[x]<<",\"catalogue_rows\":"<<catalogue[x].size()<<",\"root_legal_rows\":"<<legalcount(x)<<'}';}f<<"]\n";}
++   if(tracker||rowcomplete||root_only){ofstream f(out+".letters.json");f<<'[';for(int x=0;x<a;++x){if(x)f<<',';f<<"{\"letter\":"<<x<<",\"known_count\":"<<knownfreq[x]<<",\"prefix_transitions\":"<<freq[x]<<",\"catalogue_rows\":"<<catalogue[x].size()<<",\"root_legal_rows\":"<<legalcount(x)<<'}';}f<<"]\n";}
++   if(root_only){status="ROOT";output();return;}
++   if(enumerate_keys){
++    if(n!=7||!keepall||enumlim)throw runtime_error("key enumeration is for seven-card controls");
++    distinct=false;branch_all=false;trail.clear();legacy_dfs(0,UINT64_MAX);
++    status=survivors?"ALL":"UNSAT";output();return;
++   }
+@@ -502 +552,2 @@
+-  ifstream in(path);in>>n>>a>>support>>cap>>enumlim>>seed>>restarts;full=(Mask(1)<<n)-1;rng.seed(seed);
++  ifstream in(path);in>>n>>a>>support>>cap>>enumlim>>seed>>restarts;if(!in||n<1||n>CardCapacity||a<1||a>n||a>27)throw runtime_error("unsupported deck or alphabet size");
++  assert(n<=64);full=~Mask(0)>>(CardCapacity-n);rng.seed(seed);
+@@ -522,2 +572,0 @@
+-  sparse_rows=sparse_catalogue(catalogue,n);
+-  for(int r=0;r<n;++r)baseline_mask[r]=Mask(1)<<((r+1)%n);
+@@ -537 +586,4 @@
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;
++  else if(arg=="--root-only")s.root_only=true;
++  else if(arg=="--enumerate-keys")s.enumerate_keys=true;
++  else return 2;}

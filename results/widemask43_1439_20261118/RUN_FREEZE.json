@@ -1,0 +1,398 @@
+{
+  "advance": 1,
+  "awake_seconds": 581.3616416249424,
+  "baseline_domain_runs": [
+    {
+      "bytes": 1463,
+      "path": "results/domain43_1424_20261118/RUN_panel_en.json",
+      "sha256": "65f47e106d0ef67f530c94bc0eb1418578201bdc5d2a889dafb0e76b7eedbdb5"
+    },
+    {
+      "bytes": 1462,
+      "path": "results/domain43_1424_20261118/RUN_panel_fi.json",
+      "sha256": "666f58b49f71ffbd975a34d5484bf4c8f8073d26392caf9835cd9c2000780947"
+    }
+  ],
+  "beam_limit_bytes": 268435456,
+  "beam_width": 20000,
+  "clean_null_rule": "Evaluable within-budget endpoint, no R2 or C1 pick and zero certificates at the readability floor.",
+  "disk_floor_bytes": 6442450944,
+  "exactness": {
+    "bytes": 235,
+    "path": "results/widemask43_1439_20261118/STAGE0.json",
+    "sha256": "31ae3d95ba17b7c9d1a792072a7bb0cf47d5afac35633e7659cf9c404720081a"
+  },
+  "fg1412_freeze": {
+    "bytes": 2659,
+    "path": "results/freshgate716c_1412_20261118/RUN_FREEZE.json",
+    "sha256": "14e329a23c0a6d6ef1f39ec5a80bf15aa42be1e3c025be7297759573fb7dedd8"
+  },
+  "free_bytes": 114278400000,
+  "full_budget_feasibility": "Full 90%, 75%, 7/16 and two nulls maximum 12600 solver seconds. The hard 10800 awake limit takes precedence.",
+  "inputs": {
+    "1315001_716": {
+      "fraction": "716",
+      "input": {
+        "bytes": 16992,
+        "path": "generated/wm1439/inputs/1315001_716.txt",
+        "sha256": "9e9cb2cd6551ec35f3b8b5a105af0c82dd58eaa5b4ae2832dd18cd4b25db4582"
+      },
+      "known": 449,
+      "known_by_message": [
+        43,
+        45,
+        51,
+        44,
+        59,
+        54,
+        52,
+        52,
+        49
+      ],
+      "language": "en",
+      "stage_seconds": 1800,
+      "tracker": {
+        "bytes": 3332,
+        "path": "generated/wm1439/inputs/1315001.truth",
+        "sha256": "ec642f5c72fb1c12a692f2b951a360224538dea8af6473245c82a28616aed013"
+      }
+    },
+    "1315001_75": {
+      "fraction": "75",
+      "input": {
+        "bytes": 23300,
+        "path": "generated/wm1439/inputs/1315001_75.txt",
+        "sha256": "b53a268b87661ae5a76ffdeebf1b9213d6dbe37894b7701303d410f6610aaff0"
+      },
+      "known": 766,
+      "known_by_message": [
+        73,
+        76,
+        87,
+        75,
+        102,
+        92,
+        88,
+        89,
+        84
+      ],
+      "language": "en",
+      "stage_seconds": 1800,
+      "tracker": {
+        "bytes": 3332,
+        "path": "generated/wm1439/inputs/1315001.truth",
+        "sha256": "ec642f5c72fb1c12a692f2b951a360224538dea8af6473245c82a28616aed013"
+      }
+    },
+    "1315001_90": {
+      "fraction": "90",
+      "input": {
+        "bytes": 26330,
+        "path": "generated/wm1439/inputs/1315001_90.txt",
+        "sha256": "460296324e8204e93fa6571adc6eb47f333dcee9ec343801102a5f9b9a476d6a"
+      },
+      "known": 920,
+      "known_by_message": [
+        88,
+        91,
+        105,
+        90,
+        122,
+        110,
+        106,
+        107,
+        101
+      ],
+      "language": "en",
+      "stage_seconds": 1800,
+      "tracker": {
+        "bytes": 3332,
+        "path": "generated/wm1439/inputs/1315001.truth",
+        "sha256": "ec642f5c72fb1c12a692f2b951a360224538dea8af6473245c82a28616aed013"
+      }
+    },
+    "1315004_716": {
+      "fraction": "716",
+      "input": {
+        "bytes": 16984,
+        "path": "generated/wm1439/inputs/1315004_716.txt",
+        "sha256": "3c3242bf6372cef8e488698f34bd5401d15acdc7951b1b5d441769b8304d031f"
+      },
+      "known": 449,
+      "known_by_message": [
+        43,
+        45,
+        51,
+        44,
+        59,
+        54,
+        52,
+        52,
+        49
+      ],
+      "language": "fi",
+      "stage_seconds": 1800,
+      "tracker": {
+        "bytes": 3332,
+        "path": "generated/wm1439/inputs/1315004.truth",
+        "sha256": "6794569701236db359937c103bce8e0a583490cb4126a1394a2c629769ce661a"
+      }
+    },
+    "1315004_75": {
+      "fraction": "75",
+      "input": {
+        "bytes": 23335,
+        "path": "generated/wm1439/inputs/1315004_75.txt",
+        "sha256": "c9d37c30e636aaaac2eb67c2e4e3c7b68ce359b780fa68c35b7e255fa7fbce15"
+      },
+      "known": 766,
+      "known_by_message": [
+        73,
+        76,
+        87,
+        75,
+        102,
+        92,
+        88,
+        89,
+        84
+      ],
+      "language": "fi",
+      "stage_seconds": 1800,
+      "tracker": {
+        "bytes": 3332,
+        "path": "generated/wm1439/inputs/1315004.truth",
+        "sha256": "6794569701236db359937c103bce8e0a583490cb4126a1394a2c629769ce661a"
+      }
+    },
+    "1315004_90": {
+      "fraction": "90",
+      "input": {
+        "bytes": 26404,
+        "path": "generated/wm1439/inputs/1315004_90.txt",
+        "sha256": "6bbf3392f01b9363eaaa3d4875e1c240ace672b6fb0b32194c09fe0b6170a8c0"
+      },
+      "known": 920,
+      "known_by_message": [
+        88,
+        91,
+        105,
+        90,
+        122,
+        110,
+        106,
+        107,
+        101
+      ],
+      "language": "fi",
+      "stage_seconds": 1800,
+      "tracker": {
+        "bytes": 3332,
+        "path": "generated/wm1439/inputs/1315004.truth",
+        "sha256": "6794569701236db359937c103bce8e0a583490cb4126a1394a2c629769ce661a"
+      }
+    },
+    "null_716": {
+      "fraction": "716",
+      "input": {
+        "bytes": 16955,
+        "path": "generated/wm1439/inputs/null_716.txt",
+        "sha256": "62b92036f7e66bce2a2ab5d5668e0975234d85519dbe2785e2b9c7f0f9fd1f08"
+      },
+      "known": 449,
+      "known_by_message": [
+        43,
+        45,
+        51,
+        44,
+        59,
+        54,
+        52,
+        52,
+        49
+      ],
+      "language": "en",
+      "stage_seconds": 900
+    },
+    "null_75": {
+      "fraction": "75",
+      "input": {
+        "bytes": 23263,
+        "path": "generated/wm1439/inputs/null_75.txt",
+        "sha256": "d0904c043e810171b9ec81ac8fe926a483b40f4d38b4630dce14e6d6c66531fe"
+      },
+      "known": 766,
+      "known_by_message": [
+        73,
+        76,
+        87,
+        75,
+        102,
+        92,
+        88,
+        89,
+        84
+      ],
+      "language": "en",
+      "stage_seconds": 900
+    },
+    "null_90": {
+      "fraction": "90",
+      "input": {
+        "bytes": 26293,
+        "path": "generated/wm1439/inputs/null_90.txt",
+        "sha256": "9db6e66c36613f3b6642328239248919fb24b045263078ddef2433943ca0567b"
+      },
+      "known": 920,
+      "known_by_message": [
+        88,
+        91,
+        105,
+        90,
+        122,
+        110,
+        106,
+        107,
+        101
+      ],
+      "language": "en",
+      "stage_seconds": 900
+    }
+  },
+  "memory_layout": "64-bit masks and compact ordered catalogue; frozen frontier byte formula applied to the larger state.",
+  "nulls": {
+    "716": {
+      "seed": 1439099,
+      "shuffle_attempts_by_message": [
+        2,
+        4,
+        8,
+        4,
+        4,
+        2,
+        21,
+        4,
+        1
+      ]
+    },
+    "75": {
+      "seed": 1439099,
+      "shuffle_attempts_by_message": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        8,
+        3
+      ]
+    },
+    "90": {
+      "seed": 1439099,
+      "shuffle_attempts_by_message": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "order": "frequent",
+  "order_rule": "90% EN then FI then 90% null. Stop if both have zero certificates and both true branches were pruned. Otherwise 75% EN then FI; try 7/16 only after a passing 75% C1 return. Run a null at the lowest fraction reached. Keep full case budgets and reserve the matching null.",
+  "readers": "Frozen floor(n*x/27) spacing for 43 cards.",
+  "rss_limit_bytes": 4294967296,
+  "seal_order": "Practice answers are revealed and tracker is observation only. Pin output before grading.",
+  "search_flags": [],
+  "selection": {
+    "C1": "R2 first, then R0 with the packet-language worst-message guard.",
+    "R2": "Frozen top 20 by S, medoid within 2% of each, order-4 floor -2.46.",
+    "code": [
+      {
+        "bytes": 33211,
+        "path": "scripts/mc1383_run.py",
+        "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+      },
+      {
+        "bytes": 24825,
+        "path": "scripts/bp1400_run.py",
+        "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+      },
+      {
+        "bytes": 2974,
+        "path": "scripts/gd1404_guard.py",
+        "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+      }
+    ],
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "source": {
+      "bytes": 21885,
+      "path": "results/lazy43_1435_20261118/FREEZE.json",
+      "sha256": "50d2df2861267f42b1eac29b42e1fe1881e9318e7e7d42c38037141ed055a9dc"
+    },
+    "thresholds": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    "worst_message": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    }
+  },
+  "solver": {
+    "bytes": 156136,
+    "path": "generated/wm1439/wm1439",
+    "sha256": "437a0b8a2610169087ff77a75f1ab3f41983a501cf5a6ab7477772d95ec1bddb"
+  },
+  "sources": [
+    {
+      "bytes": 8393,
+      "path": "scripts/wm1439_capacity.patch",
+      "sha256": "acb8221ff05bdd3e5671f12c569b9302eaef051cbd4657d36b8db0b64f8c398e"
+    },
+    {
+      "bytes": 12383,
+      "path": "scripts/wm1439_exact.py",
+      "sha256": "db1864426fc040d27ba6baf09c2cf1c6bb645da3e856324351726260eda9aa8b"
+    },
+    {
+      "bytes": 5300,
+      "path": "scripts/wm1439_fast.h",
+      "sha256": "bd2f23ce03a264755397a834688cca3b40794b50822221dee1d72bc85abbc7a9"
+    },
+    {
+      "bytes": 4948,
+      "path": "scripts/wm1439_grade.py",
+      "sha256": "c5fd8329a1668f856bb9fa3b5a2aff9539d2d65f0179b92c8a5c95c9dc56cbbd"
+    },
+    {
+      "bytes": 6321,
+      "path": "scripts/wm1439_packets.py",
+      "sha256": "83555c0edfb4d410ef85f9cb5cff87122b57931effe74b53779b47b507b1ab2f"
+    },
+    {
+      "bytes": 10557,
+      "path": "scripts/wm1439_run.py",
+      "sha256": "9f6f0aae0b83a7fdb044c754b1875b786c9aade4b6d7eae68a6ce8bee22c6a91"
+    },
+    {
+      "bytes": 6170,
+      "path": "scripts/wm1439_runtime.py",
+      "sha256": "1de165e9ddc6bf9cdd40d58de398e466faf17b48397f87fb3b439fc2e9455b1a"
+    }
+  ],
+  "status": "FROZEN",
+  "success_min_correct": 1007,
+  "success_rule": "At least one 90% C1 return at 1007/1027 or greater with both legal keys independently replaying all nine messages, and an abstaining 90% null with zero texts at the floor.",
+  "supplied_names": false,
+  "utc": "2026-11-18T23:03:59.090657+00:00",
+  "workers": 1
+}
