@@ -1,0 +1,856 @@
+{
+  "utc": "2026-11-19T09:40:09.527362+00:00",
+  "awake_seconds": 247.52598108397797,
+  "remaining_seconds": 12352.474012541003,
+  "free_bytes": 99532800000,
+  "status": "PASS",
+  "opened": 2,
+  "dev": 4,
+  "controls_clean": 4,
+  "round_trip": {
+    "correct": 1027,
+    "total": 1027,
+    "reencrypted": 9,
+    "text_sha256": "def1e5d3df05164a8baa67875fe9019b426ceff4cbd3190aad88076cdaa18d6f"
+  },
+  "cases": {
+    "opened_en0": {
+      "c1": null,
+      "pass_98": false,
+      "message_checks": 0
+    },
+    "opened_en1": {
+      "c1": {
+        "correct": 1027,
+        "equivalent": true,
+        "residual_positions": [],
+        "exact_messages": 9,
+        "sources": [
+          "TAILENC"
+        ],
+        "text_sha256": "6873958fef8786a66f5917107a1796717b2aee08c21e09f77a8f078aff7f1df1"
+      },
+      "pass_98": true,
+      "message_checks": 13257
+    },
+    "opened_fi0": {
+      "c1": {
+        "correct": 1027,
+        "equivalent": true,
+        "residual_positions": [],
+        "exact_messages": 9,
+        "sources": [
+          "clause",
+          "TAILENC",
+          "fg1412",
+          "endpoint repair"
+        ],
+        "text_sha256": "4ee81f248d5d167ffd5f8f5ed6ab7e3a140daccb5d2b1cc295f80156b7d9ccc9"
+      },
+      "pass_98": true,
+      "message_checks": 4275
+    },
+    "opened_fi1": {
+      "c1": null,
+      "pass_98": false,
+      "message_checks": 11484
+    },
+    "dev_EN_a": {
+      "c1": {
+        "correct": 1014,
+        "equivalent": true,
+        "residual_positions": [
+          879,
+          883,
+          884,
+          888,
+          897,
+          899,
+          901,
+          908,
+          909,
+          910,
+          911,
+          912,
+          913
+        ],
+        "exact_messages": 9,
+        "sources": [
+          "fg1412"
+        ],
+        "text_sha256": "ffecb3ff59afd9f1a1c6a62ba68519cd19f16531e2713a03cb4afa1c641f59fb"
+      },
+      "pass_98": true,
+      "message_checks": 12735
+    },
+    "dev_EN_c": {
+      "c1": {
+        "correct": 1025,
+        "equivalent": true,
+        "residual_positions": [
+          545,
+          553
+        ],
+        "exact_messages": 9,
+        "sources": [
+          "clause/TAILENC",
+          "endpoint repair"
+        ],
+        "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2"
+      },
+      "pass_98": true,
+      "message_checks": 477
+    },
+    "dev_en1": {
+      "c1": {
+        "correct": 1027,
+        "equivalent": true,
+        "residual_positions": [],
+        "exact_messages": 9,
+        "sources": [
+          "clause/TAILENC",
+          "endpoint repair"
+        ],
+        "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503"
+      },
+      "pass_98": true,
+      "message_checks": 198
+    },
+    "dev_fi0": {
+      "c1": {
+        "correct": 1027,
+        "equivalent": true,
+        "residual_positions": [],
+        "exact_messages": 9,
+        "sources": [
+          "fg1412"
+        ],
+        "text_sha256": "e1937f50bca23f607c84edec9e69c503f503072c792d483c7814bf7e6b34a882"
+      },
+      "pass_98": true,
+      "message_checks": 9540
+    },
+    "control_null_en0": {
+      "c1": null,
+      "pass_98": false,
+      "message_checks": 0
+    },
+    "control_shuffled_en1": {
+      "c1": null,
+      "pass_98": false,
+      "message_checks": 0
+    },
+    "scrambled_EN_a": {
+      "c1": null,
+      "pass_98": false,
+      "message_checks": 18
+    },
+    "scrambled_fi0": {
+      "c1": null,
+      "pass_98": false,
+      "message_checks": 18
+    }
+  },
+  "dependencies": [
+    {
+      "path": "scripts/er1459_checks.py",
+      "bytes": 11708,
+      "sha256": "b0cb4214e1f82eedaf52340c6d0d4c62a32fc7cadbf69ed2ba6c57e8d6429423"
+    },
+    {
+      "path": "scripts/er1459_dev.py",
+      "bytes": 1783,
+      "sha256": "ff776a3c3e83fb652a086f68f797a418c1ec6d7463cfd1baf6d19a8a48aa7338"
+    },
+    {
+      "path": "scripts/er1459_grade.py",
+      "bytes": 6903,
+      "sha256": "190ee8f899a36c0c3f019c25571e8436aed6951d741f081cbd5ed29f60b937cf"
+    },
+    {
+      "path": "scripts/er1459_inputs.py",
+      "bytes": 9292,
+      "sha256": "4bfe2d5c16abaef519cc52a84268deb96d83b48015c3eceefcc0d88d3088622b"
+    },
+    {
+      "path": "scripts/er1459_manifest.py",
+      "bytes": 2195,
+      "sha256": "e2aa9c9d31f66aacca21b9404ff387d6c4c723955c1704d1b0e512718852e5b2"
+    },
+    {
+      "path": "scripts/er1459_model.py",
+      "bytes": 9427,
+      "sha256": "023a50632b2cdd8298924d961b6d2616c1c1954ac3bb14090d02357e6838494e"
+    },
+    {
+      "path": "scripts/er1459_panel.py",
+      "bytes": 12940,
+      "sha256": "1aea7bb3f558ac619d1f97ae75dee898205fff2171774f7c93415f824a62695c"
+    },
+    {
+      "path": "scripts/er1459_preflight.py",
+      "bytes": 1554,
+      "sha256": "5a340cb36ea7a68d05e41ea70d1e3e4a3cd4f4b42809daa0ea0d311a90774e8b"
+    },
+    {
+      "path": "scripts/er1459_search.py",
+      "bytes": 3606,
+      "sha256": "4db41e3ede12c851ac69de1ede8a826dcbc1c79831bc1969cda48dc0407fd818"
+    },
+    {
+      "path": "scripts/er1459_watch.py",
+      "bytes": 1395,
+      "sha256": "871b361262706be6bc0a3bb41e85d861fbcd225c6286eb1aed34a4957b9dbd1f"
+    },
+    {
+      "path": "results/clausefresh_1453_20261119/FREEZE.json",
+      "bytes": 5197,
+      "sha256": "62c3919fb2d8807f6275eae9d78f29924f39bb37afe0d6a57358e4f30ec36982"
+    },
+    {
+      "path": "results/tailenc_1444_20261119/FREEZE.json",
+      "bytes": 10348,
+      "sha256": "5f1972a679fadc82d8016a3795c89d592d1388ac779fe39bfd3578fcf3448eb0"
+    },
+    {
+      "path": "generated/cg1426/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "generated/cg1426/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "path": "generated/cg1426/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "generated/cg1426/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "generated/to1442/stock/to1442_root.dylib",
+      "bytes": 274384,
+      "sha256": "748c5c73518f946e266699389997a07f61db39f9d7f82eb31293bf9bd8b4f440"
+    },
+    {
+      "path": "results/endrepair_1459_20261119/STAGE0.json",
+      "bytes": 11136,
+      "sha256": "a052d05798d928ffa40eb81a21915d7e4be900b9f863749088b3deada194c5c6"
+    },
+    {
+      "path": "results/endrepair_1459_20261119/STAGE1.json",
+      "bytes": 47400,
+      "sha256": "e7a16b4616edf9e278e98aa70c3cfaa60f7b05bddb7ca062082f3983e6753905"
+    },
+    {
+      "path": "results/endrepair_1459_20261119/FREEZE.json",
+      "bytes": 13500,
+      "sha256": "411dc9b9c43937c24ed6301850ddc4ee47f193517f71872abfe814aae5f72610"
+    },
+    {
+      "path": "results/endrepair_1459_20261119/STAGE3.json",
+      "bytes": 36765,
+      "sha256": "cf9a0d43d841d66ebc0d3e0434c02d1e513a0b82dc0aa40cdc2f4623771b1223"
+    },
+    {
+      "path": "results/endrepair_1459_20261119/GRADE.json",
+      "bytes": 37680,
+      "sha256": "b4f24c22e8951c412a35785d57766f9916757892643a1ce3ff212f187e8dc9a0"
+    },
+    {
+      "path": "scripts/cf1453_data.py",
+      "bytes": 9713,
+      "sha256": "b792a72cf4c5dbde2f2556207a17aac7861064ec11fba3abbc660c202da6e234"
+    },
+    {
+      "path": "scripts/cf1453_watch.py",
+      "bytes": 5609,
+      "sha256": "38234c31d9426f39c415601e8c3d6e79bbc2f58631898559a7091b2a3d02d108"
+    },
+    {
+      "path": "scripts/cf1453_prepare.py",
+      "bytes": 763,
+      "sha256": "d06580a2f1ca50a882d2ae3a9b866d0273601e50ffeaba0c1eb6b1e70a060b25"
+    },
+    {
+      "path": "scripts/cf1453_run.py",
+      "bytes": 11050,
+      "sha256": "0c7dc9c8f9bccf9612310084502d398cc0336cc821c130abc393f052eff364d6"
+    },
+    {
+      "path": "scripts/cf1453_evaluate.py",
+      "bytes": 4814,
+      "sha256": "7f592f776d4f2c9e606c8b4d576e5a8a4cf00b725d297ebf4f5fe427aaa2fb43"
+    },
+    {
+      "path": "scripts/cf1453_freeze.py",
+      "bytes": 5375,
+      "sha256": "fead87505f8a2176504fca4224f3fd1c4787663bc5972bae5388d80f8c15066c"
+    },
+    {
+      "path": "scripts/pf1451_freeze.py",
+      "bytes": 6013,
+      "sha256": "d60da9d0db8819ba2a1d34e7c0c4075385f0f3d8c76ce8834fbbabf277653d28"
+    },
+    {
+      "path": "scripts/pf1451_pool.py",
+      "bytes": 17429,
+      "sha256": "8b616fc2991a87eabac4a0a7b9b05f766a80f775dc42de842e7a06f50578ef76"
+    },
+    {
+      "path": "scripts/pf1451_fresh.py",
+      "bytes": 11611,
+      "sha256": "f006f82f59d225fafec331a506d7e7da1bff4c7a738dc37c9c523dbc8214cc21"
+    },
+    {
+      "path": "scripts/cg1426_pool.py",
+      "bytes": 20246,
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "path": "scripts/te1444_model.py",
+      "bytes": 15724,
+      "sha256": "04a748fe7b7dc2216fb01b5a54a3b2256ce0e6a52a0785f4f0ef3322a641a027"
+    },
+    {
+      "path": "scripts/te1444_search.py",
+      "bytes": 5025,
+      "sha256": "579974e118a306d4c59161f363241985e18b6baf30b697ab14a59215a970f15d"
+    },
+    {
+      "path": "scripts/lr1434_score.py",
+      "bytes": 3339,
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "path": "scripts/mc1383_run.py",
+      "bytes": 33211,
+      "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+    },
+    {
+      "path": "scripts/cn1420_stages.py",
+      "bytes": 36922,
+      "sha256": "f4c9574bcbf1afce0a1601c6e5bce0e5cf529b98e3ff27abb0bee849f84a96a7"
+    },
+    {
+      "path": "scripts/bt1440_run.py",
+      "bytes": 19175,
+      "sha256": "e2d0711b3a9db929281921bf6ed2c5f59ba81693cb128171de580f972172148c"
+    },
+    {
+      "path": "scripts/to1442_search.py",
+      "bytes": 7002,
+      "sha256": "4ffcd11b178d4b9c6e04141cc1c3e5056572bcb5fc6f68fcea18dd5574dd0ff0"
+    },
+    {
+      "path": "scripts/lb1394_common.py",
+      "bytes": 8299,
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "path": "scripts/sl1450_audit.py",
+      "bytes": 18628,
+      "sha256": "ecdafe6c73bec13f6e9ea7e4ab7279cc6e2ba24f31645c4cfadbc502521ffd6d"
+    },
+    {
+      "path": "results/portfolio38_1451_20261119/FREEZE.json",
+      "bytes": 6782,
+      "sha256": "b67005a11e6cb8193be9c53fd2c71dae52a08795955e4a85085bf03204c55840"
+    },
+    {
+      "path": "scripts/to1442_model.py",
+      "bytes": 8482,
+      "sha256": "6b205938ff3cd78de71274e2911fb3c602dc08491dafa7e2e868194c913c1835"
+    },
+    {
+      "path": "scripts/te1444_pins.py",
+      "bytes": 8534,
+      "sha256": "1292ea105846baed6f0ab072a5e971270d4be1254c1452f8a10c5873fff836f2"
+    },
+    {
+      "path": "scripts/sc1409_replay_io.py",
+      "bytes": 5193,
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "path": "scripts/nm1399_run.py",
+      "bytes": 29838,
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    }
+  ],
+  "sources": {
+    "opened_lane3": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/launch_tree/results/freshgate716c_1412_20261118/generated/intake/packets/en0.txt",
+        "bytes": 14250,
+        "sha256": "1e96b993be57613947434d8b7ad85c7cd02ec01597e33636a9d70039ac605b40"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/answers/en0.json",
+        "bytes": 18614,
+        "sha256": "ee1902a3610e29281a6e1235cb8904114de19c41b5b46e0bce2520755d95b708"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/launch_tree/results/freshgate716c_1412_20261118/generated/intake/packets/en1.txt",
+        "bytes": 14273,
+        "sha256": "67e0f913b9f669cd742d4b3089f3381ccffe5f4b4f2c8c845ce667d7c2b77442"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/answers/en1.json",
+        "bytes": 18612,
+        "sha256": "f894d9ec01d65bba0344d023282c7ee47ed328afdc8c2efa92016a1e40633e7a"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/launch_tree/results/freshgate716c_1412_20261118/generated/intake/packets/fi0.txt",
+        "bytes": 14267,
+        "sha256": "d1e75d18ecc37b8e42208bc7065d8329cac51b111ea34d17ec768f78170c3a7c"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/answers/fi0.json",
+        "bytes": 18602,
+        "sha256": "ce4832c4e8a64b47ba9497626c27a753067c569f9337f08db94527188d47d80b"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/launch_tree/results/freshgate716c_1412_20261118/generated/intake/packets/fi1.txt",
+        "bytes": 14315,
+        "sha256": "8d4d3b62a95a5b9ad91c6b96c9aa71e4bd0560370528d08f2c9ed8f65698d483"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/answers/fi1.json",
+        "bytes": 18654,
+        "sha256": "90e6a79cff5efe3463862f794a786dcfdecbd61697b437af690a7c73ea7071fb"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fg1438/launch_tree/results/freshgate716c_1412_20261118/generated/intake/packets/null_en0.txt",
+        "bytes": 14250,
+        "sha256": "903b1410c83457b4e5e5d91c02e3919ad23d0270127f032da8dfa7af4627b505"
+      }
+    ],
+    "development_lane1": {
+      "S1_EN_a": {
+        "certificates": 17437,
+        "items": [
+          {
+            "bytes": 3042311,
+            "path": "generated/pt1436/runs/S1_EN_a.json.certificates.jsonl",
+            "sha256": "4e9bec6edb39a92d8b37f690f7f42c1f4c78ad3fb7ec73b497e03dfcf4e739b5"
+          },
+          {
+            "bytes": 5126947,
+            "path": "generated/pt1436/runs/S1_EN_a.json.texts.jsonl",
+            "sha256": "bf3fac5dbd072961915f8c885e5e3a7d64bb692a9591ba7e4d2623d39fe5aa40"
+          }
+        ]
+      },
+      "S1_EN_c": {
+        "certificates": 0,
+        "items": [
+          {
+            "bytes": 0,
+            "path": "generated/pt1436/runs/S1_EN_c.json.texts.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "S1_en1": {
+        "certificates": 0,
+        "items": [
+          {
+            "bytes": 0,
+            "path": "generated/pt1436/runs/S1_en1.json.texts.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "S1_fi0": {
+        "certificates": 10875,
+        "items": [
+          {
+            "bytes": 1895455,
+            "path": "generated/pt1436/runs/S1_fi0.json.certificates.jsonl",
+            "sha256": "e2c9d31324d3158df885182d5073afcea87a4d2d706d6a2740370491ba00db24"
+          },
+          {
+            "bytes": 5142246,
+            "path": "generated/pt1436/runs/S1_fi0.json.texts.jsonl",
+            "sha256": "7cf8569a11c62e46f6ea59a715cb7ca4fb9a83b4d4691a452ce43f211d23e8f5"
+          }
+        ]
+      },
+      "S2_EN_c": {
+        "certificates": 0,
+        "items": [
+          {
+            "bytes": 0,
+            "path": "generated/pt1436/runs/S2_EN_c.json.texts.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "S2_en1": {
+        "certificates": 0,
+        "items": [
+          {
+            "bytes": 0,
+            "path": "generated/pt1436/runs/S2_en1.json.texts.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "protocol": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/pass716to38_1436_20261118/PROTOCOL.json",
+        "bytes": 13204,
+        "sha256": "165bd5082e62e3014b5485e97859e746db6134f787c27995b3ca10677eea392d"
+      }
+    }
+  },
+  "timings": {
+    "opened_archive": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "opened",
+        "604301.709274041"
+      ],
+      "launched_utc": "2026-11-19T09:38:07.816970+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 300,
+      "awake_seconds": 3.794915874954313,
+      "watchdog": null,
+      "peak_rss_bytes": 164675584,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/opened_archive.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_opened_en0": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "opened_en0",
+        "604245.506111958"
+      ],
+      "launched_utc": "2026-11-19T09:38:11.613666+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 2.2624819580232725,
+      "watchdog": null,
+      "peak_rss_bytes": 103546880,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_opened_en0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_opened_fi0": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "opened_fi0",
+        "604247.770665291"
+      ],
+      "launched_utc": "2026-11-19T09:38:13.878248+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 14.849107334041037,
+      "watchdog": null,
+      "peak_rss_bytes": 263454720,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_opened_fi0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_dev_EN_a": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "dev_EN_a",
+        "604262.623941458"
+      ],
+      "launched_utc": "2026-11-19T09:38:28.731602+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 41.958217167062685,
+      "watchdog": null,
+      "peak_rss_bytes": 344768512,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_dev_EN_a.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_dev_en1": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "dev_en1",
+        "604304.585523958"
+      ],
+      "launched_utc": "2026-11-19T09:39:10.693495+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 2.8807750419946387,
+      "watchdog": null,
+      "peak_rss_bytes": 127336448,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_dev_en1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_control_null_en0": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "control_null_en0",
+        "604307.468833375"
+      ],
+      "launched_utc": "2026-11-19T09:39:13.576733+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 2.2868887910153717,
+      "watchdog": null,
+      "peak_rss_bytes": 103448576,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_control_null_en0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_scrambled_EN_a": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "scrambled_EN_a",
+        "604309.757896"
+      ],
+      "launched_utc": "2026-11-19T09:39:15.865830+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 2.22508674999699,
+      "watchdog": null,
+      "peak_rss_bytes": 116621312,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_scrambled_EN_a.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "pins": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "pins",
+        "604121.696729125"
+      ],
+      "launched_utc": "2026-11-19T09:38:07.804195+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 120,
+      "awake_seconds": 3.1260648330207914,
+      "watchdog": null,
+      "peak_rss_bytes": 103579648,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/pins.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "dev_archive": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "dev",
+        "604184.8265465"
+      ],
+      "launched_utc": "2026-11-19T09:38:10.934107+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 180,
+      "awake_seconds": 3.590136875049211,
+      "watchdog": null,
+      "peak_rss_bytes": 134610944,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/dev_archive.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_opened_en1": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "opened_en1",
+        "604248.418929041"
+      ],
+      "launched_utc": "2026-11-19T09:38:14.526529+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 43.24185408395715,
+      "watchdog": null,
+      "peak_rss_bytes": 357400576,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_opened_en1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_opened_fi1": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "opened_fi1",
+        "604291.663334291"
+      ],
+      "launched_utc": "2026-11-19T09:38:57.771173+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 35.21463075000793,
+      "watchdog": null,
+      "peak_rss_bytes": 342441984,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_opened_fi1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_dev_EN_c": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "dev_EN_c",
+        "604326.879888125"
+      ],
+      "launched_utc": "2026-11-19T09:39:32.987972+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 3.5092244159895927,
+      "watchdog": null,
+      "peak_rss_bytes": 142868480,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_dev_EN_c.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_dev_fi0": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "dev_fi0",
+        "604330.391458375"
+      ],
+      "launched_utc": "2026-11-19T09:39:36.499528+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 28.205205540987663,
+      "watchdog": null,
+      "peak_rss_bytes": 269877248,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_dev_fi0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_control_shuffled_en1": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "control_shuffled_en1",
+        "604358.598805375"
+      ],
+      "launched_utc": "2026-11-19T09:40:04.707142+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 2.882902249926701,
+      "watchdog": null,
+      "peak_rss_bytes": 103612416,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_control_shuffled_en1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "replay_scrambled_fi0": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "replay",
+        "scrambled_fi0",
+        "604361.483810833"
+      ],
+      "launched_utc": "2026-11-19T09:40:07.592049+00:00",
+      "free_bytes_before": 99532800000,
+      "budget_seconds": 240,
+      "awake_seconds": 1.9298584170173854,
+      "watchdog": null,
+      "peak_rss_bytes": 115458048,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/replay_scrambled_fi0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}
