@@ -1,0 +1,588 @@
+{
+  "utc": "2026-11-19T07:19:23.558127+00:00",
+  "awake_seconds": 5235.306817416917,
+  "remaining_seconds": 7364.693176833098,
+  "free_bytes": 102809600000,
+  "status": "CLEAN",
+  "cases": {
+    "null_en0": {
+      "solver": {
+        "root": {
+          "child": {
+            "command": [
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cn1420/stock/root_export",
+              "generated/cf1453/inputs/null_en0.root-input.txt",
+              "generated/cf1453/inputs/null_en0.root.json",
+              "root"
+            ],
+            "launched_utc": "2026-11-19T06:50:06.922763+00:00",
+            "free_bytes_before": 103219200000,
+            "budget_seconds": 90,
+            "awake_seconds": 0.5445512910373509,
+            "watchdog": null,
+            "peak_rss_bytes": 127418368,
+            "returncode": 0,
+            "reaped": true,
+            "log": {
+              "path": "generated/cf1453/outputs/null_en0_root.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "output": {
+            "path": "generated/cf1453/inputs/null_en0.root.json",
+            "bytes": 82929,
+            "sha256": "e9a385ea0e2dd803ccb8899e1b88302c10918e2e0701b4fa61ac43f53c1e89d4"
+          },
+          "status": "ROOT_COMPLETE"
+        },
+        "search": {
+          "trace": {
+            "status": "UNSAT",
+            "elapsed": 1141.9334965000162,
+            "root_fixed": {
+              "unsupplied_moves": [
+                0
+              ],
+              "name_slots": 1,
+              "contiguous_text_positions": [
+                37,
+                38,
+                44,
+                38,
+                51,
+                46,
+                44,
+                45,
+                42
+              ],
+              "unknown_text_positions": [
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                []
+              ],
+              "unknown_letters": 0
+            },
+            "fixed": {
+              "unsupplied_moves": [
+                0
+              ],
+              "name_slots": 2,
+              "contiguous_text_positions": [
+                37,
+                38,
+                44,
+                38,
+                51,
+                46,
+                44,
+                45,
+                42
+              ],
+              "unknown_text_positions": [
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                []
+              ],
+              "unknown_letters": 0
+            },
+            "build_and_root_seconds": 25.491112041054294,
+            "complete_sat_models": 1,
+            "rejected_partial_models": 1,
+            "deepest_model_replay_by_message": [
+              52,
+              96,
+              77,
+              101,
+              90,
+              52,
+              56,
+              59,
+              44
+            ],
+            "sat": {
+              "restarts": 19330,
+              "conflicts": 277615,
+              "decisions": 1021109,
+              "propagations": 2753812042
+            },
+            "certificates": 0,
+            "fixed_move_cells_lower_bound": 29
+          },
+          "certificates": 0,
+          "child": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "scripts/cg1426_pool.py",
+              "solve",
+              "B",
+              "generated/cf1453/inputs/null_en0.txt",
+              "generated/cf1453/inputs/null_en0.root.json",
+              "generated/cf1453/outputs/null_en0_search.json",
+              "595721.3743243329",
+              "400",
+              "593922.174324333",
+              "adaptive"
+            ],
+            "launched_utc": "2026-11-19T06:50:07.475112+00:00",
+            "free_bytes_before": 103219200000,
+            "budget_seconds": 1800,
+            "awake_seconds": 1142.6578177079791,
+            "watchdog": null,
+            "peak_rss_bytes": 2811576320,
+            "returncode": 0,
+            "reaped": true,
+            "log": {
+              "path": "generated/cf1453/outputs/null_en0_search.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "first_certificate_seconds": null,
+          "output": {
+            "path": "generated/cf1453/outputs/null_en0_search.json",
+            "bytes": 3374,
+            "sha256": "f44e2a2bd7aef06244a8e7cbaf0e00e1b3e0939772501170289918feb2fa700e"
+          }
+        },
+        "repair": {
+          "status": "NO_CLAUSE_LEADER",
+          "spans": [],
+          "awake_seconds": 0,
+          "budget_seconds": 1200
+        },
+        "packet": {
+          "path": "generated/cf1453/inputs/null_en0.txt",
+          "bytes": 14289,
+          "sha256": "7cd6550b469f4bbf6b32721332a0d38027d9227a55d2e4c254e1ede8c88b1cc5"
+        },
+        "certificates": {
+          "path": "generated/cf1453/outputs/null_en0.certificates.json",
+          "bytes": 36,
+          "sha256": "10a2811a07dec4ced75f8ea7e58ced9826a6cdb5773799a4814f3b9a86a09788"
+        },
+        "supplied_move_rows": []
+      },
+      "grade": {
+        "child": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/cf1453_evaluate.py",
+            "case",
+            "null_en0"
+          ],
+          "launched_utc": "2026-11-19T07:19:20.406908+00:00",
+          "free_bytes_before": 102809600000,
+          "budget_seconds": 240,
+          "awake_seconds": 3.1470531249651685,
+          "watchdog": null,
+          "peak_rss_bytes": 103235584,
+          "returncode": 0,
+          "reaped": true,
+          "log": {
+            "path": "generated/cf1453/outputs/grade_null_en0.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "by_stage": {
+          "clause": {
+            "certificates": 0,
+            "unique_digests": 0,
+            "best_correct": null,
+            "accuracy_histogram": {},
+            "equivalent_at_98": 0,
+            "exact_message_checks": 0,
+            "individual_grades": {
+              "path": "generated/cf1453/outputs/null_en0.clause.per_certificate.json",
+              "bytes": 3,
+              "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+            }
+          },
+          "TAILENC": {
+            "certificates": 0,
+            "unique_digests": 0,
+            "best_correct": null,
+            "accuracy_histogram": {},
+            "equivalent_at_98": 0,
+            "exact_message_checks": 0,
+            "individual_grades": {
+              "path": "generated/cf1453/outputs/null_en0.TAILENC.per_certificate.json",
+              "bytes": 3,
+              "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+            }
+          }
+        },
+        "clause_c1": {
+          "records_by_source": {
+            "clause": {
+              "records": 0,
+              "complete_replayed": 0,
+              "exact_message_checks": 0
+            },
+            "TAILENC": {
+              "records": 0,
+              "complete_replayed": 0,
+              "exact_message_checks": 0
+            }
+          },
+          "unique_digests": 0,
+          "unique_replayed": 0,
+          "metadata_only": 0,
+          "c1": null,
+          "checks": {
+            "reason": "empty certificate pool"
+          },
+          "best_correct": null,
+          "per_source_best_correct": {
+            "clause": null,
+            "TAILENC": null
+          },
+          "equivalent_at_98": 0,
+          "top_digests": [],
+          "missing_required_ordinals": []
+        },
+        "oracle_excluded_from_union": false
+      }
+    },
+    "shuffled_en1": {
+      "solver": {
+        "root": {
+          "child": {
+            "command": [
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cn1420/stock/root_export",
+              "generated/cf1453/inputs/shuffled_en1.root-input.txt",
+              "generated/cf1453/inputs/shuffled_en1.root.json",
+              "root"
+            ],
+            "launched_utc": "2026-11-19T06:50:06.947337+00:00",
+            "free_bytes_before": 103219200000,
+            "budget_seconds": 90,
+            "awake_seconds": 0.5431612499523908,
+            "watchdog": null,
+            "peak_rss_bytes": 127664128,
+            "returncode": 0,
+            "reaped": true,
+            "log": {
+              "path": "generated/cf1453/outputs/shuffled_en1_root.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "output": {
+            "path": "generated/cf1453/inputs/shuffled_en1.root.json",
+            "bytes": 81048,
+            "sha256": "9921dbd7246b5dc4df57ddf00913feeb89cc098dfa8ba48bbdd0470f6201fd0d"
+          },
+          "status": "ROOT_COMPLETE"
+        },
+        "search": {
+          "trace": {
+            "status": "CAPPED",
+            "elapsed": 1740.7509872079827,
+            "root_fixed": {
+              "unsupplied_moves": [
+                0,
+                4,
+                19,
+                26
+              ],
+              "name_slots": 1,
+              "contiguous_text_positions": [
+                37,
+                38,
+                44,
+                38,
+                51,
+                46,
+                44,
+                45,
+                42
+              ],
+              "unknown_text_positions": [
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                []
+              ],
+              "unknown_letters": 0
+            },
+            "fixed": {
+              "unsupplied_moves": [
+                0,
+                1,
+                2,
+                4,
+                5,
+                6,
+                8,
+                11,
+                12,
+                14,
+                17,
+                18,
+                19,
+                20,
+                22,
+                24,
+                26
+              ],
+              "name_slots": 29,
+              "contiguous_text_positions": [
+                43,
+                44,
+                44,
+                41,
+                55,
+                52,
+                47,
+                52,
+                46
+              ],
+              "unknown_text_positions": [
+                [
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  42
+                ],
+                [
+                  38,
+                  39,
+                  40,
+                  41,
+                  42,
+                  43
+                ],
+                [],
+                [
+                  38,
+                  39,
+                  40
+                ],
+                [
+                  51,
+                  52,
+                  53,
+                  54
+                ],
+                [
+                  46,
+                  47,
+                  48,
+                  49,
+                  50,
+                  51
+                ],
+                [
+                  44,
+                  45,
+                  46,
+                  48
+                ],
+                [
+                  45,
+                  46,
+                  47,
+                  48,
+                  49,
+                  50,
+                  51
+                ],
+                [
+                  42,
+                  43,
+                  44,
+                  45,
+                  47,
+                  48
+                ]
+              ],
+              "unknown_letters": 42
+            },
+            "build_and_root_seconds": 19.951201541000046,
+            "complete_sat_models": 5,
+            "rejected_partial_models": 5,
+            "deepest_model_replay_by_message": [
+              98,
+              102,
+              117,
+              101,
+              136,
+              123,
+              118,
+              112,
+              113
+            ],
+            "sat": {
+              "restarts": 20633,
+              "conflicts": 312262,
+              "decisions": 2781940,
+              "propagations": 4607831917
+            },
+            "certificates": 0,
+            "fixed_move_cells_lower_bound": 493
+          },
+          "certificates": 0,
+          "child": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "scripts/cg1426_pool.py",
+              "solve",
+              "B",
+              "generated/cf1453/inputs/shuffled_en1.txt",
+              "generated/cf1453/inputs/shuffled_en1.root.json",
+              "generated/cf1453/outputs/shuffled_en1_search.json",
+              "595721.4031490829",
+              "400",
+              "593922.203149083",
+              "adaptive"
+            ],
+            "launched_utc": "2026-11-19T06:50:07.503852+00:00",
+            "free_bytes_before": 103219200000,
+            "budget_seconds": 1800,
+            "awake_seconds": 1752.7816486250376,
+            "watchdog": "memory",
+            "peak_rss_bytes": 4390240256,
+            "returncode": -9,
+            "reaped": true,
+            "log": {
+              "path": "generated/cf1453/outputs/shuffled_en1_search.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "first_certificate_seconds": null,
+          "output": {
+            "path": "generated/cf1453/outputs/shuffled_en1_search.json",
+            "bytes": 4331,
+            "sha256": "aaddec349287550d01d3ee14b852578db0a93bb59c1090276f2637f7fd850185"
+          }
+        },
+        "repair": {
+          "status": "NO_CLAUSE_LEADER",
+          "spans": [],
+          "awake_seconds": 0,
+          "budget_seconds": 1200
+        },
+        "packet": {
+          "path": "generated/cf1453/inputs/shuffled_en1.txt",
+          "bytes": 14310,
+          "sha256": "16480ceaf0b10c9a09929a07254ee84a599269d7f671d7669fbe458bc936c046"
+        },
+        "certificates": {
+          "path": "generated/cf1453/outputs/shuffled_en1.certificates.json",
+          "bytes": 36,
+          "sha256": "10a2811a07dec4ced75f8ea7e58ced9826a6cdb5773799a4814f3b9a86a09788"
+        },
+        "supplied_move_rows": []
+      },
+      "grade": {
+        "child": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/cf1453_evaluate.py",
+            "case",
+            "shuffled_en1"
+          ],
+          "launched_utc": "2026-11-19T07:19:20.416583+00:00",
+          "free_bytes_before": 102809600000,
+          "budget_seconds": 240,
+          "awake_seconds": 3.140233500045724,
+          "watchdog": null,
+          "peak_rss_bytes": 103596032,
+          "returncode": 0,
+          "reaped": true,
+          "log": {
+            "path": "generated/cf1453/outputs/grade_shuffled_en1.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "by_stage": {
+          "clause": {
+            "certificates": 0,
+            "unique_digests": 0,
+            "best_correct": null,
+            "accuracy_histogram": {},
+            "equivalent_at_98": 0,
+            "exact_message_checks": 0,
+            "individual_grades": {
+              "path": "generated/cf1453/outputs/shuffled_en1.clause.per_certificate.json",
+              "bytes": 3,
+              "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+            }
+          },
+          "TAILENC": {
+            "certificates": 0,
+            "unique_digests": 0,
+            "best_correct": null,
+            "accuracy_histogram": {},
+            "equivalent_at_98": 0,
+            "exact_message_checks": 0,
+            "individual_grades": {
+              "path": "generated/cf1453/outputs/shuffled_en1.TAILENC.per_certificate.json",
+              "bytes": 3,
+              "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+            }
+          }
+        },
+        "clause_c1": {
+          "records_by_source": {
+            "clause": {
+              "records": 0,
+              "complete_replayed": 0,
+              "exact_message_checks": 0
+            },
+            "TAILENC": {
+              "records": 0,
+              "complete_replayed": 0,
+              "exact_message_checks": 0
+            }
+          },
+          "unique_digests": 0,
+          "unique_replayed": 0,
+          "metadata_only": 0,
+          "c1": null,
+          "checks": {
+            "reason": "empty certificate pool"
+          },
+          "best_correct": null,
+          "per_source_best_correct": {
+            "clause": null,
+            "TAILENC": null
+          },
+          "equivalent_at_98": 0,
+          "top_digests": [],
+          "missing_required_ordinals": []
+        },
+        "oracle_excluded_from_union": false
+      }
+    }
+  },
+  "search_budget_seconds": 1800,
+  "repair_budget_seconds": 1200
+}
