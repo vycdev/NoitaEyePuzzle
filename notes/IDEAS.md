@@ -1,3 +1,23 @@
+## Daily summary — November 19, 2026, step 1445
+
+We gave the practice messages the same shared openings and repeated passage lengths found in the puzzle.
+The solver reproduced the full Finnish passage from the earlier trial, and the small checks matched every possible answer.
+When the first quarter of each message was supplied, the repeats gave away none of the remaining letters.
+The ties supplied no deeper correct guess or complete text, so the four-case test stopped at the pilot.
+Next we will test whether card relabeling inside repeated passages can rule out candidate moves before any letters are supplied on fresh synthetic puzzles.
+
+<!-- BEGIN_EYETIES_1445 -->
+## Step 1445 · EYETIES
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1445-COVERAGE | The shared openings and 18 copied windows could spread known prefix letters into the hidden tails. | NOTHING at 1/4. Ties reached 0/770 tail positions, 6/899 at 1/8, and 27/642 at 3/8. |
+| 1445-SEARCH | At 1/4 known, true copy constraints should reach a deeper planted branch or certify a complete text. | NOTHING. The true ties did not improve the quarter-known pilot. |
+| 1445-LADDER | Three of four eye-shaped practice packets should pass the 98% and exact replay criterion below 7/16. | UNCLEAR for the four-case threshold. The pilot stop left the four-case ladder and shifted/null controls unrun. |
+
+[Report](EYETIES_20261119.md) · [Receipts](../results/eyeties_1445_20261119/)
+<!-- END_EYETIES_1445 -->
+
 ## Daily summary — November 19, 2026, step 1441
 
 We tested two ways to give older guesses another turn on practice messages made for this experiment.
