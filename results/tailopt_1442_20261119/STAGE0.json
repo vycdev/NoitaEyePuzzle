@@ -1,0 +1,134 @@
+{
+  "utc": "2026-11-18T23:47:59.253291+00:00",
+  "awake_seconds": 154.2529780830955,
+  "remaining_seconds": 10645.74668916699,
+  "free_bytes": 110182400000,
+  "status": "PASS",
+  "cases": {
+    "EN_a": {
+      "leader": 235,
+      "start": {
+        "correct": 1001,
+        "total": 1027,
+        "reencrypted": 9,
+        "text_sha256": "07926cd28ac13f05c853b1124042d2c7dbaeb76c20854b12058a4b7a059dcbce"
+      },
+      "start_R2": -2.3714850904955878,
+      "pool": 400,
+      "C1": null,
+      "planted_R2": -2.0685361940111746
+    },
+    "EN_c": {
+      "leader": 0,
+      "start": {
+        "correct": 1025,
+        "total": 1027,
+        "reencrypted": 9,
+        "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2"
+      },
+      "start_R2": -1.933531485931955,
+      "pool": 44,
+      "C1": 1025
+    },
+    "cr_en1": {
+      "leader": 0,
+      "start": {
+        "correct": 1027,
+        "total": 1027,
+        "reencrypted": 9,
+        "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503"
+      },
+      "start_R2": -2.0480240146378623,
+      "pool": 12,
+      "C1": 1027
+    },
+    "cr_fi0": {
+      "leader": 9,
+      "start": {
+        "correct": 1005,
+        "total": 1027,
+        "reencrypted": 9,
+        "text_sha256": "e5c1b56e4c8c21c9e64acd0cd7fc375919f0e3285bbf220c403d6bb13660391a"
+      },
+      "start_R2": -2.6441527960272575,
+      "pool": 21,
+      "C1": null,
+      "planted_R2": -2.3722010329026055
+    }
+  },
+  "replayed": 477,
+  "pins": [
+    {
+      "path": "results/besttail_1440_20261119/FREEZE.json",
+      "bytes": 13180,
+      "sha256": "dafccb41d0e51e215b8fba0bb82c25145e449f5d8f4a094862dadc8474c1dda3"
+    },
+    {
+      "path": "results/besttail_1440_20261119/STAGE0.json",
+      "bytes": 11187,
+      "sha256": "b7af5f9beac3cc38255dd0ec98520bfd9c54b3974bdcba0cf4dde64fdd1913a0"
+    },
+    {
+      "path": "results/besttail_1440_20261119/STAGE1.json",
+      "bytes": 17229,
+      "sha256": "38652439b9961cbd5538396d6e0445046ee2b1e388035f35625907a9f2bd5ba8"
+    },
+    {
+      "path": "results/besttail_1440_20261119/PILOT.json",
+      "bytes": 3987,
+      "sha256": "06d4c85ff53b0a6d48b59eafeaaa262357cd7fff94e1e35a51e23a625d7308be"
+    },
+    {
+      "path": "results/besttail_1440_20261119/PILOT_SEAL.json",
+      "bytes": 5330,
+      "sha256": "b97fe026e1a6a45e7f9aa1b96f14c1badda1ab6b1dba98cdd468f2597d946499"
+    },
+    {
+      "path": "results/tailsolve_1437_20261118/FREEZE.json",
+      "bytes": 11321,
+      "sha256": "3517b9579275a7ecd2937b638a4a38e4eb53ba1ca26e4cd0f6de9d1343796541"
+    },
+    {
+      "path": "results/tailsolve_1437_20261118/STAGE0.json",
+      "bytes": 7848,
+      "sha256": "70c4338a20de481945ad7cac9d2bb0357d4259dc0113566205c8909322a23e60"
+    },
+    {
+      "path": "results/tailsolve_1437_20261118/STAGE1.json",
+      "bytes": 10723,
+      "sha256": "37697e3794b1fc0420296f12ee4553fd6f07d6255cde82d40c1a13557f809924"
+    },
+    {
+      "path": "results/tailsolve_1437_20261118/PREFIX.json",
+      "bytes": 2938,
+      "sha256": "856ee7398650a845cadbc92abb6ffe6f4b21f994b3d5360f4ab94c399e3f085c"
+    },
+    {
+      "path": "results/tailsolve_1437_20261118/STAGE2.json",
+      "bytes": 9276,
+      "sha256": "f83da24a5f573db99421598bda451d7f242cb7ae879436c6510d5ee5b50ec24f"
+    },
+    {
+      "path": "results/tailsolve_1437_20261118/STAGE3.json",
+      "bytes": 99323,
+      "sha256": "a189798f0b9226107c61a4ea0bd2e5393a604ece37d0a83f31ed74269fd631d8"
+    }
+  ],
+  "fi0_repair": {
+    "correct": 1012,
+    "total": 1027,
+    "reencrypted": 9,
+    "text_sha256": "4abb7e6f81ab8279091b37c7cade39528fb603e992e56631ab68a8f97a00089b",
+    "R2": -2.600940335076009
+  },
+  "null_pool": {
+    "path": "generated/lr1434/outputs/pool_null.json",
+    "bytes": 3029,
+    "sha256": "c57c111c6c2eaf3249e7c608979576e053c8384e6d40a19a2041133990a514f6"
+  },
+  "versions": {
+    "ortools": "9.15.6755",
+    "python-sat": "1.9.dev17",
+    "numpy": "2.5.4"
+  }
+}

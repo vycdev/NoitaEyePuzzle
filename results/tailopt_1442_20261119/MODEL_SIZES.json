@@ -1,0 +1,363 @@
+{
+  "utc": "2026-11-19T00:03:05.699427+00:00",
+  "awake_seconds": 1060.691157833091,
+  "remaining_seconds": 9739.30846029194,
+  "free_bytes": 109772800000,
+  "status": "PASS",
+  "models": {
+    "size_EN_a_whole": {
+      "status": "PASS",
+      "width": "whole",
+      "message": 8,
+      "start": 45,
+      "size": {
+        "cnf_variables": 1601223,
+        "cnf_clauses": 10536150,
+        "cnf_literals": 26952597,
+        "key_and_prefix": {
+          "key_and_root": {
+            "variables": 53167,
+            "clauses": 136127,
+            "literals": 343982
+          },
+          "prefix_deck": {
+            "variables": 1316948,
+            "clauses": 2598659,
+            "literals": 6028256
+          },
+          "prefix_transport": {
+            "variables": 88390,
+            "clauses": 6224588,
+            "literals": 16228176
+          },
+          "suffix_transport": {
+            "variables": 10730,
+            "clauses": 620730,
+            "literals": 1862125
+          },
+          "emissions": {
+            "variables": 3922,
+            "clauses": 15762,
+            "literals": 33374
+          },
+          "suffix_route": {
+            "variables": 128066,
+            "clauses": 940284,
+            "literals": 2456684
+          }
+        },
+        "open_names": 26,
+        "open_rows": 24,
+        "open_letter_positions": 74,
+        "bigram_auxiliaries": 53217,
+        "trigram_auxiliaries_upper_bound": 1417905,
+        "total_variables": 1654440,
+        "total_constraints": 10642657
+      },
+      "root_seconds": 0.17274562502279878,
+      "timing": {
+        "tag": "size_EN_a_whole",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/to1442_checks.py",
+          "size",
+          "generated/cg1426/inputs/EN_a.txt",
+          "generated/to1442/outputs/size_EN_a_whole.json",
+          "generated/lr1434/inputs/EN_a_seed.json",
+          "whole"
+        ],
+        "pid": 9570,
+        "cap_seconds": 300,
+        "launched_utc": "2026-11-18T23:57:50.762976+00:00",
+        "free_bytes_before": 109772800000,
+        "sampled_rss_bytes": 2143911936,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 163.35801404097583,
+        "peak_rss_bytes": 2143911936,
+        "cpu_seconds": 149.508924,
+        "log": {
+          "path": "generated/to1442/outputs/size_EN_a_whole.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "size_cr_fi0_whole": {
+      "status": "PASS",
+      "width": "whole",
+      "message": 8,
+      "start": 45,
+      "size": {
+        "cnf_variables": 87385,
+        "cnf_clauses": 716676,
+        "cnf_literals": 1882194,
+        "key_and_prefix": {
+          "key_and_root": {
+            "variables": 21121,
+            "clauses": 54369,
+            "literals": 138641
+          },
+          "suffix_transport": {
+            "variables": 5075,
+            "clauses": 290010,
+            "literals": 865960
+          },
+          "emissions": {
+            "variables": 1855,
+            "clauses": 7455,
+            "literals": 15785
+          },
+          "suffix_route": {
+            "variables": 59334,
+            "clauses": 364842,
+            "literals": 861808
+          }
+        },
+        "open_names": 0,
+        "open_rows": 8,
+        "open_letter_positions": 35,
+        "bigram_auxiliaries": 24786,
+        "trigram_auxiliaries_upper_bound": 650268,
+        "total_variables": 112171,
+        "total_constraints": 766282
+      },
+      "root_seconds": 0.25459108292125165,
+      "timing": {
+        "tag": "size_cr_fi0_whole",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/to1442_checks.py",
+          "size",
+          "generated/cg1426/inputs/cr_fi0.txt",
+          "generated/to1442/outputs/size_cr_fi0_whole.json",
+          "generated/lr1434/inputs/cr_fi0_seed.json",
+          "whole"
+        ],
+        "pid": 9571,
+        "cap_seconds": 300,
+        "launched_utc": "2026-11-18T23:57:50.774764+00:00",
+        "free_bytes_before": 109772800000,
+        "sampled_rss_bytes": 375324672,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 17.6239286250202,
+        "peak_rss_bytes": 375324672,
+        "cpu_seconds": 13.390984,
+        "log": {
+          "path": "generated/to1442/outputs/size_cr_fi0_whole.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "size_EN_a_32": {
+      "status": "PASS",
+      "width": "32",
+      "message": 8,
+      "start": 87,
+      "size": {
+        "cnf_variables": 1538536,
+        "cnf_clauses": 9859681,
+        "cnf_literals": 25037262,
+        "key_and_prefix": {
+          "key_and_root": {
+            "variables": 50593,
+            "clauses": 129499,
+            "literals": 327274
+          },
+          "prefix_deck": {
+            "variables": 1335809,
+            "clauses": 2635859,
+            "literals": 6114542
+          },
+          "prefix_transport": {
+            "variables": 89665,
+            "clauses": 6381866,
+            "literals": 16663282
+          },
+          "suffix_transport": {
+            "variables": 4640,
+            "clauses": 266230,
+            "literals": 798660
+          },
+          "emissions": {
+            "variables": 1696,
+            "clauses": 6816,
+            "literals": 14432
+          },
+          "suffix_route": {
+            "variables": 56133,
+            "clauses": 439411,
+            "literals": 1119072
+          }
+        },
+        "open_names": 26,
+        "open_rows": 23,
+        "open_letter_positions": 32,
+        "bigram_auxiliaries": 22599,
+        "trigram_auxiliaries_upper_bound": 591219,
+        "total_variables": 1561135,
+        "total_constraints": 9904910
+      },
+      "root_seconds": 0.2009898329852149,
+      "timing": {
+        "tag": "size_EN_a_32",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/to1442_checks.py",
+          "size",
+          "generated/cg1426/inputs/EN_a.txt",
+          "generated/to1442/outputs/size_EN_a_32.json",
+          "generated/lr1434/inputs/EN_a_seed.json",
+          "32"
+        ],
+        "pid": 9635,
+        "cap_seconds": 300,
+        "launched_utc": "2026-11-19T00:00:34.127256+00:00",
+        "free_bytes_before": 109772800000,
+        "sampled_rss_bytes": 2010562560,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 151.56765358301345,
+        "peak_rss_bytes": 2011299840,
+        "cpu_seconds": 138.270425,
+        "log": {
+          "path": "generated/to1442/outputs/size_EN_a_32.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "size_cr_fi0_32": {
+      "status": "PASS",
+      "width": "32",
+      "message": 8,
+      "start": 87,
+      "size": {
+        "cnf_variables": 83017,
+        "cnf_clauses": 664897,
+        "cnf_literals": 1740363,
+        "key_and_prefix": {
+          "key_and_root": {
+            "variables": 20611,
+            "clauses": 53037,
+            "literals": 135269
+          },
+          "prefix_deck": {
+            "variables": 1903,
+            "clauses": 3755,
+            "literals": 8710
+          },
+          "prefix_transport": {
+            "variables": 130,
+            "clauses": 7172,
+            "literals": 14344
+          },
+          "emissions": {
+            "variables": 1692,
+            "clauses": 6700,
+            "literals": 14198
+          },
+          "suffix_transport": {
+            "variables": 4495,
+            "clauses": 260275,
+            "literals": 780390
+          },
+          "suffix_route": {
+            "variables": 54186,
+            "clauses": 333958,
+            "literals": 787452
+          }
+        },
+        "open_names": 0,
+        "open_rows": 8,
+        "open_letter_positions": 32,
+        "bigram_auxiliaries": 22545,
+        "trigram_auxiliaries_upper_bound": 589707,
+        "total_variables": 105562,
+        "total_constraints": 710018
+      },
+      "root_seconds": 0.295969916973263,
+      "timing": {
+        "tag": "size_cr_fi0_32",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/to1442_checks.py",
+          "size",
+          "generated/cg1426/inputs/cr_fi0.txt",
+          "generated/to1442/outputs/size_cr_fi0_32.json",
+          "generated/lr1434/inputs/cr_fi0_seed.json",
+          "32"
+        ],
+        "pid": 9636,
+        "cap_seconds": 300,
+        "launched_utc": "2026-11-19T00:00:34.137216+00:00",
+        "free_bytes_before": 109772800000,
+        "sampled_rss_bytes": 366002176,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 16.4513469170779,
+        "peak_rss_bytes": 366018560,
+        "cpu_seconds": 12.636409,
+        "log": {
+          "path": "generated/to1442/outputs/size_cr_fi0_32.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "root": {
+    "path": "generated/to1442/stock/to1442_root.dylib",
+    "bytes": 274384,
+    "sha256": "748c5c73518f946e266699389997a07f61db39f9d7f82eb31293bf9bd8b4f440"
+  },
+  "root_source": {
+    "path": "generated/to1442/stock/to1442_root_export.cpp",
+    "bytes": 36314,
+    "sha256": "9e5e56b9787889326a77854e5b55db45a236a9e488aa5f90c48f0ba7b6abcf0b"
+  },
+  "build": {
+    "tag": "root_build",
+    "command": [
+      "clang++",
+      "-std=c++17",
+      "-O3",
+      "-Wno-deprecated-declarations",
+      "-dynamiclib",
+      "-I",
+      "scripts",
+      "-I",
+      "generated/to1442/stock",
+      "scripts/to1442_root.cpp",
+      "-o",
+      "generated/to1442/stock/to1442_root.dylib"
+    ],
+    "pid": 9563,
+    "cap_seconds": 90,
+    "launched_utc": "2026-11-18T23:57:39.324075+00:00",
+    "free_bytes_before": 109772800000,
+    "sampled_rss_bytes": 15712256,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "elapsed_seconds": 11.43159375002142,
+    "peak_rss_bytes": 245907456,
+    "cpu_seconds": 10.844481,
+    "log": {
+      "path": "generated/to1442/outputs/root_build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "objective_choice": "Bigram. Even within the 2M variable limit, trigram conjunctions add many more constraints and break the matched pair-permutation control."
+}
