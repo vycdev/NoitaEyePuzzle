@@ -1,0 +1,117 @@
+{
+  "all_true_unique": false,
+  "awake_seconds": 4402.6794318750035,
+  "build": {
+    "binary": {
+      "bytes": 265224,
+      "path": "generated/sg1470/build/prop1458",
+      "sha256": "5d332d34258c502db6cf07f2ecf172e32a3ee71f2a18223feaabc15583e83b65"
+    },
+    "compile": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts",
+        "-c",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/sg1470/build/prop1458.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/sg1470/build/prop1458.o"
+      ],
+      "awake_seconds": 11.494418333051726,
+      "cap_seconds": 120,
+      "free_bytes": 92569600000,
+      "launched_utc": "2026-11-19T14:33:59.807343+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/sg1470/build/prop1458_compile/log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 227655680,
+      "pid": 47160,
+      "reaped": true,
+      "returncode": 0,
+      "rss": {
+        "bytes": 511,
+        "path": "generated/sg1470/build/prop1458_compile/rss.json",
+        "sha256": "d1af6ffefdfc372fe2d38e010d4865eb89561ceff2a602ce6c4f2881b7e81fa5"
+      },
+      "watchdog": null
+    },
+    "link": {
+      "argv": [
+        "clang++",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/sg1470/build/prop1458.o",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/sg1470/build/prop1458"
+      ],
+      "awake_seconds": 0.28848416707478464,
+      "cap_seconds": 30,
+      "free_bytes": 92569600000,
+      "launched_utc": "2026-11-19T14:34:11.308099+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/sg1470/build/prop1458_link/log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 39780352,
+      "pid": 47164,
+      "reaped": true,
+      "returncode": 0,
+      "rss": {
+        "bytes": 86,
+        "path": "generated/sg1470/build/prop1458_link/rss.json",
+        "sha256": "8546536c92cbf5c5a49186ce533999e14976de08661e623cb0ebde9e7183c517"
+      },
+      "watchdog": null
+    },
+    "source": {
+      "bytes": 45999,
+      "path": "generated/sg1470/build/prop1458.cpp",
+      "sha256": "87f70894b2872430812d1bc544e86451a9d93ad2273c052c1c9a41170affd293"
+    }
+  },
+  "candidates": 82,
+  "cases": {
+    "en0": {
+      "survivors": [
+        "floor-01"
+      ],
+      "true_layout": "floor-01",
+      "true_retained": true,
+      "unique_true_layout": true
+    },
+    "en1": {
+      "survivors": [
+        "floor-02-rev",
+        "floor-03-rev"
+      ],
+      "true_layout": "floor-03-rev",
+      "true_retained": true,
+      "unique_true_layout": false
+    },
+    "fi0": {
+      "survivors": [
+        "stride-01"
+      ],
+      "true_layout": "stride-01",
+      "true_retained": true,
+      "unique_true_layout": true
+    },
+    "fi1": {
+      "survivors": [
+        "stride-15"
+      ],
+      "true_layout": "stride-15",
+      "true_retained": true,
+      "unique_true_layout": true
+    }
+  },
+  "error_recovered": "Receipt field collision after en0; its solver results were reused.",
+  "free_bytes": 92569600000,
+  "remaining_seconds": 8197.320568124996,
+  "status": "COMPLETE",
+  "utc": "2026-11-19T14:37:37.704315+00:00"
+}
