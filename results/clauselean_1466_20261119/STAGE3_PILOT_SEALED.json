@@ -1,0 +1,87 @@
+{
+  "utc": "2026-11-19T12:12:12.952322+00:00",
+  "awake_seconds": 2933.930487458012,
+  "remaining_seconds": 9666.069500374957,
+  "free_bytes": 95846400000,
+  "status": "SEALED_BEFORE_GRADING",
+  "children": {
+    "en0_old": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cl1466_engine.py",
+        "solve",
+        "generated/cl1466/inputs/en0.json",
+        "generated/cl1466/inputs/en0.root.json",
+        "generated/cl1466/outputs/en0_old.json",
+        "613823.099945875",
+        "400",
+        "612623.899945875",
+        "old"
+      ],
+      "launched_utc": "2026-11-19T12:01:49.305210+00:00",
+      "free_bytes_before": 96256000000,
+      "budget_seconds": 1200,
+      "awake_seconds": 97.79504574998282,
+      "watchdog": "memory",
+      "peak_rss_bytes": 4312006656,
+      "returncode": -9,
+      "reaped": true,
+      "rss_trace": {
+        "path": "generated/cl1466/outputs/en0_old.rss.json",
+        "bytes": 4451,
+        "sha256": "315af3ab7adaf0631df118ab5f08e295e092d449c431269ab5456a35bc411312"
+      },
+      "log": {
+        "path": "generated/cl1466/outputs/en0_old.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "en0_lean": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cl1466_engine.py",
+        "solve",
+        "generated/cl1466/inputs/en0.json",
+        "generated/cl1466/inputs/en0.root.json",
+        "generated/cl1466/outputs/en0_lean.json",
+        "613823.1112943749",
+        "400",
+        "612623.911294375",
+        "lean"
+      ],
+      "launched_utc": "2026-11-19T12:01:49.316753+00:00",
+      "free_bytes_before": 96256000000,
+      "budget_seconds": 1200,
+      "awake_seconds": 623.6085526250536,
+      "watchdog": null,
+      "peak_rss_bytes": 1223245824,
+      "returncode": 0,
+      "reaped": true,
+      "rss_trace": {
+        "path": "generated/cl1466/outputs/en0_lean.rss.json",
+        "bytes": 27896,
+        "sha256": "4ef0d38f14fe6d1c5f7ec872344d4e495166aa98ba72d32e8400642aee877c33"
+      },
+      "log": {
+        "path": "generated/cl1466/outputs/en0_lean.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "outputs": {
+    "en0_old": {
+      "path": "generated/cl1466/outputs/en0_old.json",
+      "bytes": 2951,
+      "sha256": "33a185e3d6a6578f3d07942116a9784ca56aa5500cb0432c7d67d0e207769649"
+    },
+    "en0_lean": {
+      "path": "generated/cl1466/outputs/en0_lean.json",
+      "bytes": 11945921,
+      "sha256": "3c3b64baf6a6b1886702769b0b94282798875a34980fc99017ee494b38db85db"
+    }
+  }
+}

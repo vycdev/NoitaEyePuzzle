@@ -1,0 +1,87 @@
+{
+  "utc": "2026-11-19T13:28:59.030977+00:00",
+  "awake_seconds": 7539.984787332942,
+  "remaining_seconds": 5060.015198791982,
+  "free_bytes": 93798400000,
+  "status": "SEALED_BEFORE_GRADING",
+  "children": {
+    "cross_panel_en0_lean": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cl1466_engine.py",
+        "solve",
+        "generated/cl1466/inputs/cross_panel_en0.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ld1460/runs/panel_en0/clause/root.json",
+        "generated/cl1466/outputs/cross_panel_en0_lean.json",
+        "617853.4102035",
+        "400",
+        "616654.2102035",
+        "lean"
+      ],
+      "launched_utc": "2026-11-19T13:08:59.633100+00:00",
+      "free_bytes_before": 94208000000,
+      "budget_seconds": 1200,
+      "awake_seconds": 600.6556323330151,
+      "watchdog": null,
+      "peak_rss_bytes": 1144307712,
+      "returncode": 0,
+      "reaped": true,
+      "rss_trace": {
+        "path": "generated/cl1466/outputs/cross_panel_en0_lean.rss.json",
+        "bytes": 26657,
+        "sha256": "3b0dd26e4b41deaf6d8baacf006f63c6e18883e807088a5c604fc8c56ab64b93"
+      },
+      "log": {
+        "path": "generated/cl1466/outputs/cross_panel_en0_lean.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "cross_fi0_family_gate_lean": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cl1466_engine.py",
+        "solve",
+        "generated/cl1466/inputs/cross_fi0_family_gate.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ld1460/runs/fi0_family_gate/clause/root.json",
+        "generated/cl1466/outputs/cross_fi0_family_gate_lean.json",
+        "617853.4061050409",
+        "400",
+        "616654.206105041",
+        "lean"
+      ],
+      "launched_utc": "2026-11-19T13:08:59.628914+00:00",
+      "free_bytes_before": 94208000000,
+      "budget_seconds": 1200,
+      "awake_seconds": 1199.3650090420851,
+      "watchdog": null,
+      "peak_rss_bytes": 1210449920,
+      "returncode": 0,
+      "reaped": true,
+      "rss_trace": {
+        "path": "generated/cl1466/outputs/cross_fi0_family_gate_lean.rss.json",
+        "bytes": 54409,
+        "sha256": "a325468fac2f65a797ce1c028d4c070c5c37b4fe54a66b8265885d0c182cdceb"
+      },
+      "log": {
+        "path": "generated/cl1466/outputs/cross_fi0_family_gate_lean.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "outputs": {
+    "cross_fi0_family_gate": {
+      "path": "generated/cl1466/outputs/cross_fi0_family_gate_lean.json",
+      "bytes": 124334,
+      "sha256": "daee35dead1b435b5e4383d6b64ed361b6408560a3ffd66fa34fe879a8c3e1b8"
+    },
+    "cross_panel_en0": {
+      "path": "generated/cl1466/outputs/cross_panel_en0_lean.json",
+      "bytes": 11942964,
+      "sha256": "bec4cb36881a4e0cb56ec466f0a3d7b7cfb3bcf402b4ec75443992bdf55269a0"
+    }
+  }
+}
