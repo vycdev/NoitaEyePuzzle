@@ -1,0 +1,47 @@
+{
+  "utc": "2026-11-19T07:24:34.168858+00:00",
+  "awake_seconds": 5545.917233666987,
+  "remaining_seconds": 7054.082700208062,
+  "free_bytes": 102809600000,
+  "status": "FROZEN_REPLAY_ONLY",
+  "first_child": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cf1453_evaluate.py",
+      "union",
+      "primary",
+      "0"
+    ],
+    "launched_utc": "2026-11-19T07:19:25.808883+00:00",
+    "free_bytes_before": 102809600000,
+    "budget_seconds": 240,
+    "awake_seconds": 240.03413445793558,
+    "watchdog": "time",
+    "peak_rss_bytes": 347570176,
+    "returncode": -9,
+    "reaped": true,
+    "log": {
+      "path": "generated/cf1453/outputs/union_primary.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "first_timing_pin": {
+    "path": "generated/cf1453/outputs/union_primary.timing.json",
+    "bytes": 565,
+    "sha256": "0b8906fb37ec5a2378523500dbe8ae76b903a79f4ec56a6cf58d6ad9b2ec7710"
+  },
+  "original_freeze": {
+    "path": "results/clausefresh_1453_20261119/FREEZE.json",
+    "bytes": 5197,
+    "sha256": "62c3919fb2d8807f6275eae9d78f29924f39bb37afe0d6a57358e4f30ec36982"
+  },
+  "implementation": {
+    "path": "scripts/cf1453_shards.py",
+    "bytes": 3895,
+    "sha256": "180be10522e5bc4eed5366940f09b1b3ea827af9342a2716b4ac70ea9ef62549"
+  },
+  "change": "Use the unchanged evaluator in one child per plant, two children at once. Keep 240 s per child, replay all witnesses, and merge case results under C1. The original combined evaluator did not reach an output before its watchdog.",
+  "frozen_scope": "Same settings, certificates, per-case decision rule, and grade. No repeat of any search, repair, or control."
+}
