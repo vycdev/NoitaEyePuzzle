@@ -1,0 +1,37 @@
+{
+  "awake_seconds": 3995.5479717080016,
+  "brute_force_legal_keys": 27000,
+  "child": {
+    "argv": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "-c",
+      "import os,sys,time; time.sleep(5); os.execv(sys.argv[1],sys.argv[1:])",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/prop",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/toy/0/prefix.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/timeout_mutation/result.json",
+      "--rd-free",
+      "--rv-prop",
+      "--rv-root-only",
+      "--reader-layout",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/toy/0/stride-01/readers.txt"
+    ],
+    "awake_seconds": 0.594688415993005,
+    "cap_seconds": 0.5,
+    "free_bytes": 101171200000,
+    "pid": 30342,
+    "reaped": true,
+    "returncode": -9,
+    "sampled_peak_rss": 15794176,
+    "utc": "2026-11-19T08:18:00.970625+00:00",
+    "watchdog": "AWAKE_TIMEOUT"
+  },
+  "correct_status": "CAPPED",
+  "free_bytes": 101171200000,
+  "layout": "stride-01",
+  "mutated_status": "UNSAT",
+  "mutation_incorrect": true,
+  "status": "PASS",
+  "toy": 0,
+  "utc": "2026-11-19T08:18:01.567383+00:00"
+}

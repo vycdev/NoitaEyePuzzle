@@ -1,0 +1,112 @@
+{
+  "C1": "abstain",
+  "correct": null,
+  "distinct": 9582,
+  "exact_nine": false,
+  "grader": {
+    "argv": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/lf1458_grade.py",
+      "family_en0",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/panel/family_en0/jobs.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/panel/family_en0/grade.json"
+    ],
+    "awake_seconds": 70.39772566698957,
+    "cap_seconds": 300,
+    "free_bytes": 101580800000,
+    "pid": 30133,
+    "reaped": true,
+    "returncode": 0,
+    "sampled_peak_rss": 256557056,
+    "utc": "2026-11-19T08:13:38.064509+00:00",
+    "watchdog": null
+  },
+  "original_invalid_seconds": 0.45645695796702057,
+  "passes": false,
+  "per_layout": {
+    "stride-01": {
+      "best_correct": 997,
+      "readable": 10,
+      "streamed": 9582,
+      "within_cutoff": 9582
+    }
+  },
+  "readable": 10,
+  "refute_seconds": 29.93644141696859,
+  "repaired_adapter": true,
+  "residual_equivalence_certified": false,
+  "residuals": [],
+  "search": [
+    {
+      "budget": 1199,
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/refill_layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/panel/family_en0/stride-01/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/panel/family_en0/stride-01/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/panel/family_en0/stride-01/readers.txt"
+        ],
+        "awake_seconds": 792.0161117910175,
+        "cap_seconds": 1207,
+        "free_bytes": 101990400000,
+        "pid": 25378,
+        "reaped": true,
+        "returncode": 0,
+        "sampled_peak_rss": 474120192,
+        "utc": "2026-11-19T07:53:38.678504+00:00",
+        "watchdog": null
+      },
+      "id": "stride-01",
+      "native": {
+        "distinct_texts": 9582,
+        "elapsed_seconds": 791.538593792,
+        "expanded": 755184,
+        "first_certificate_seconds": 703.893278875,
+        "peak_rss_bytes": 474234880,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "output": "generated/lf1458/correction/panel/family_en0/stride-01/native.json",
+      "readers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    }
+  ],
+  "search_seconds": 792.0161117910175,
+  "selected": null,
+  "selected_witness": null,
+  "streamed": 9582,
+  "survivors": [
+    "stride-01"
+  ],
+  "true_layout": "stride-01",
+  "true_rank": 1,
+  "watchdog_orphans": []
+}

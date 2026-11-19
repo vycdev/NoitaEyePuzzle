@@ -1,0 +1,699 @@
+{
+  "case": "family_en0",
+  "fraction": "1/8",
+  "input_positions": 129,
+  "known": 129,
+  "rows": [
+    {
+      "clause": {
+        "counts": {
+          "clauses": 1534291,
+          "literals": 3901839,
+          "variables": 180572
+        },
+        "exact_sat": null,
+        "policy": {
+          "mode": "adaptive",
+          "predicted_stock_bytes": null,
+          "sparse_prefix": false,
+          "stock_ceiling_bytes": 1520435200,
+          "stock_suffix_links": 448
+        },
+        "status": "ROOT_COMPLETE",
+        "timing": {
+          "argv": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/lf1458_refute.py",
+            "clause",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/stride-01/case.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/stride-01/prop.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/stride-01/clause.json"
+          ],
+          "awake_seconds": 6.513439749949612,
+          "cap_seconds": 35,
+          "free_bytes": 101171200000,
+          "pid": 30297,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 250724352,
+          "utc": "2026-11-19T08:17:00.488793+00:00",
+          "watchdog": null
+        },
+        "toy_check": false
+      },
+      "depth": 2,
+      "id": "stride-01",
+      "layer": "clauses",
+      "prop": {
+        "operations": 469,
+        "status": "ROOT_COMPLETE",
+        "timing": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/prop",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/prefix.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/stride-01/prop.json",
+            "--rd-free",
+            "--rv-prop",
+            "--rv-root-only",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/stride-01/readers.txt"
+          ],
+          "awake_seconds": 0.27180270897224545,
+          "cap_seconds": 12,
+          "free_bytes": 101171200000,
+          "pid": 30296,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 638976,
+          "utc": "2026-11-19T08:17:00.211079+00:00",
+          "watchdog": null
+        }
+      },
+      "seconds": 6.796575000043958,
+      "status": "ROOT_COMPLETE"
+    },
+    {
+      "id": "stride-02",
+      "layer": "identity",
+      "seconds": 1.959037035703659e-06,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-03",
+      "layer": "identity",
+      "seconds": 7.080379873514175e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-04",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-05",
+      "layer": "identity",
+      "seconds": 5.409820005297661e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-06",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-07",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-08",
+      "layer": "identity",
+      "seconds": 5.409820005297661e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-09",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-10",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-11",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-12",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-13",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-14",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "depth": 1,
+      "id": "stride-15",
+      "layer": "PROP",
+      "prop": {
+        "operations": 331,
+        "status": "UNSAT",
+        "timing": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/prop",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/prefix.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/stride-15/prop.json",
+            "--rd-free",
+            "--rv-prop",
+            "--rv-root-only",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/stride-15/readers.txt"
+          ],
+          "awake_seconds": 0.38975633296649903,
+          "cap_seconds": 12,
+          "free_bytes": 101171200000,
+          "pid": 30306,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 524288,
+          "utc": "2026-11-19T08:17:07.006242+00:00",
+          "watchdog": null
+        }
+      },
+      "seconds": 0.393270583008416,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-16",
+      "layer": "identity",
+      "seconds": 2.5419285520911217e-06,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-17",
+      "layer": "identity",
+      "seconds": 9.170034900307655e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-18",
+      "layer": "identity",
+      "seconds": 1.2080417945981026e-06,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-19",
+      "layer": "identity",
+      "seconds": 1.7919810488820076e-06,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-20",
+      "layer": "identity",
+      "seconds": 8.329516276717186e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-21",
+      "layer": "identity",
+      "seconds": 8.33999365568161e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-22",
+      "layer": "identity",
+      "seconds": 7.919734343886375e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-23",
+      "layer": "identity",
+      "seconds": 8.33999365568161e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-24",
+      "layer": "identity",
+      "seconds": 8.33999365568161e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-25",
+      "layer": "identity",
+      "seconds": 5.83939254283905e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-26",
+      "layer": "identity",
+      "seconds": 7.919734343886375e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-27",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "stride-28",
+      "layer": "identity",
+      "seconds": 1.2080417945981026e-06,
+      "status": "UNSAT"
+    },
+    {
+      "depth": 1,
+      "id": "floor-00",
+      "layer": "PROP",
+      "prop": {
+        "operations": 228,
+        "status": "UNSAT",
+        "timing": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/prop",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/prefix.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/floor-00/prop.json",
+            "--rd-free",
+            "--rv-prop",
+            "--rv-root-only",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/floor-00/readers.txt"
+          ],
+          "awake_seconds": 0.27887837507296354,
+          "cap_seconds": 12,
+          "free_bytes": 101171200000,
+          "pid": 30307,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 507904,
+          "utc": "2026-11-19T08:17:07.399511+00:00",
+          "watchdog": null
+        }
+      },
+      "seconds": 0.28242737508844584,
+      "status": "UNSAT"
+    },
+    {
+      "depth": 1,
+      "id": "floor-01",
+      "layer": "PROP",
+      "prop": {
+        "operations": 326,
+        "status": "UNSAT",
+        "timing": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/prop",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/prefix.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/floor-01/prop.json",
+            "--rd-free",
+            "--rv-prop",
+            "--rv-root-only",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/floor-01/readers.txt"
+          ],
+          "awake_seconds": 0.3726731661008671,
+          "cap_seconds": 12,
+          "free_bytes": 101171200000,
+          "pid": 30308,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 557056,
+          "utc": "2026-11-19T08:17:07.682361+00:00",
+          "watchdog": null
+        }
+      },
+      "seconds": 0.37674983392935246,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-02",
+      "layer": "identity",
+      "seconds": 2.249958924949169e-06,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-03",
+      "layer": "identity",
+      "seconds": 8.330680429935455e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-04",
+      "layer": "identity",
+      "seconds": 8.329516276717186e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-05",
+      "layer": "identity",
+      "seconds": 6.25033862888813e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-06",
+      "layer": "identity",
+      "seconds": 7.50063918530941e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-07",
+      "layer": "identity",
+      "seconds": 7.910421118140221e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-08",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-09",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-10",
+      "layer": "identity",
+      "seconds": 5.83939254283905e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-11",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-12",
+      "layer": "identity",
+      "seconds": 8.329516276717186e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-13",
+      "layer": "identity",
+      "seconds": 5.828915163874626e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-14",
+      "layer": "identity",
+      "seconds": 7.919734343886375e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-15",
+      "layer": "identity",
+      "seconds": 7.909256964921951e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-16",
+      "layer": "identity",
+      "seconds": 7.08969309926033e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-17",
+      "layer": "identity",
+      "seconds": 8.329516276717186e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-18",
+      "layer": "identity",
+      "seconds": 5.419133231043816e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-19",
+      "layer": "identity",
+      "seconds": 6.25033862888813e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-20",
+      "layer": "identity",
+      "seconds": 5.00003807246685e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-21",
+      "layer": "identity",
+      "seconds": 7.919734343886375e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-22",
+      "layer": "identity",
+      "seconds": 5.409820005297661e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-23",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-24",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-25",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-26",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-00-rev",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-01-rev",
+      "layer": "identity",
+      "seconds": 5.00003807246685e-07,
+      "status": "UNSAT"
+    },
+    {
+      "depth": 1,
+      "id": "floor-02-rev",
+      "layer": "PROP",
+      "prop": {
+        "operations": 261,
+        "status": "UNSAT",
+        "timing": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/prop",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/prefix.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/floor-02-rev/prop.json",
+            "--rd-free",
+            "--rv-prop",
+            "--rv-root-only",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/floor-02-rev/readers.txt"
+          ],
+          "awake_seconds": 0.39232741692103446,
+          "cap_seconds": 12,
+          "free_bytes": 101171200000,
+          "pid": 30309,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 557056,
+          "utc": "2026-11-19T08:17:08.059117+00:00",
+          "watchdog": null
+        }
+      },
+      "seconds": 0.39581333298701793,
+      "status": "UNSAT"
+    },
+    {
+      "depth": 1,
+      "id": "floor-03-rev",
+      "layer": "PROP",
+      "prop": {
+        "operations": 263,
+        "status": "UNSAT",
+        "timing": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/prop",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/prefix.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/floor-03-rev/prop.json",
+            "--rd-free",
+            "--rv-prop",
+            "--rv-root-only",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/curve/family_en0/1_8/floor-03-rev/readers.txt"
+          ],
+          "awake_seconds": 0.42426495905965567,
+          "cap_seconds": 12,
+          "free_bytes": 101171200000,
+          "pid": 30310,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 573440,
+          "utc": "2026-11-19T08:17:08.454944+00:00",
+          "watchdog": null
+        }
+      },
+      "seconds": 0.4279340000357479,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-04-rev",
+      "layer": "identity",
+      "seconds": 2.3330794647336006e-06,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-05-rev",
+      "layer": "identity",
+      "seconds": 8.749775588512421e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-06-rev",
+      "layer": "identity",
+      "seconds": 6.25033862888813e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-07-rev",
+      "layer": "identity",
+      "seconds": 8.749775588512421e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-08-rev",
+      "layer": "identity",
+      "seconds": 9.170034900307655e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-09-rev",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-10-rev",
+      "layer": "identity",
+      "seconds": 9.579816833138466e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-11-rev",
+      "layer": "identity",
+      "seconds": 8.330680429935455e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-12-rev",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-13-rev",
+      "layer": "identity",
+      "seconds": 5.84055669605732e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-14-rev",
+      "layer": "identity",
+      "seconds": 6.25033862888813e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-15-rev",
+      "layer": "identity",
+      "seconds": 5.420297384262085e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-16-rev",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-17-rev",
+      "layer": "identity",
+      "seconds": 7.919734343886375e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-18-rev",
+      "layer": "identity",
+      "seconds": 5.830079317092896e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-19-rev",
+      "layer": "identity",
+      "seconds": 8.75093974173069e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-20-rev",
+      "layer": "identity",
+      "seconds": 7.919734343886375e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-21-rev",
+      "layer": "identity",
+      "seconds": 8.749775588512421e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-22-rev",
+      "layer": "identity",
+      "seconds": 7.919734343886375e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-23-rev",
+      "layer": "identity",
+      "seconds": 7.910421118140221e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-24-rev",
+      "layer": "identity",
+      "seconds": 7.909256964921951e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-25-rev",
+      "layer": "identity",
+      "seconds": 7.909256964921951e-07,
+      "status": "UNSAT"
+    },
+    {
+      "id": "floor-26-rev",
+      "layer": "identity",
+      "seconds": 8.329516276717186e-07,
+      "status": "UNSAT"
+    }
+  ],
+  "seconds": 8.683302749996074,
+  "survivors": [
+    "stride-01"
+  ],
+  "true_layout": "stride-01",
+  "true_rank": 1
+}

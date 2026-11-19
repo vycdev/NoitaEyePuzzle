@@ -1,0 +1,124 @@
+{
+  "C1": "R2",
+  "correct": 1027,
+  "distinct": 21294,
+  "exact_nine": true,
+  "grader": {
+    "argv": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/lf1458_grade.py",
+      "fi1",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/fi1/grade_resume/jobs.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/fi1/grade_resume/grade.json"
+    ],
+    "awake_seconds": 154.04583641700447,
+    "cap_seconds": 300,
+    "free_bytes": 101990400000,
+    "pid": 25264,
+    "reaped": true,
+    "returncode": 0,
+    "sampled_peak_rss": 525516800,
+    "utc": "2026-11-19T07:50:46.039836+00:00",
+    "watchdog": null
+  },
+  "passes": true,
+  "per_layout": {
+    "floor-00": {
+      "best_correct": 1027,
+      "readable": 21294,
+      "streamed": 21294,
+      "within_cutoff": 21294
+    }
+  },
+  "readable": 21294,
+  "refute_seconds": 25.84220350009855,
+  "residual_equivalence_certified": true,
+  "residuals": [],
+  "search": [
+    {
+      "budget": 1200,
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/refill_layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/fi1/floor-00/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/fi1/floor-00/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/fi1/floor-00/readers.txt"
+        ],
+        "awake_seconds": 723.69882666599,
+        "cap_seconds": 1208,
+        "free_bytes": 102400000000,
+        "pid": 23919,
+        "reaped": true,
+        "returncode": 0,
+        "sampled_peak_rss": 507887616,
+        "utc": "2026-11-19T07:34:51.648072+00:00",
+        "watchdog": null
+      },
+      "id": "floor-00",
+      "native": {
+        "distinct_texts": 21294,
+        "elapsed_seconds": 723.268632542,
+        "expanded": 552148,
+        "first_certificate_seconds": 17.504831042,
+        "peak_rss_bytes": 508018688,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "output": "generated/lf1458/panel/fi1/floor-00/native.json",
+      "readers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    }
+  ],
+  "search_seconds": 723.69882666599,
+  "selected": {
+    "S": -1.9398856213790872,
+    "correct": 1027,
+    "layout": "floor-00",
+    "local_rank": 1,
+    "old4": -1.93098572116296,
+    "rank": 1,
+    "seconds": 17.504902167,
+    "text_sha256": "f6a2d14f545ee750ed30a7d7a295934b786bc470b1dd052ff3a7423d9b3b29b4",
+    "worst": -2.3508745783073763
+  },
+  "selected_witness": {
+    "bytes": 18535,
+    "path": "generated/lf1458/panel/fi1/grade_resume/selected.json",
+    "sha256": "1f39cda45d721d62e19423fc326e2dba42f145aaa8b81cc393be9730b0f98cdd"
+  },
+  "streamed": 21294,
+  "survivors": [
+    "floor-00"
+  ],
+  "true_layout": "floor-00",
+  "true_rank": 1,
+  "watchdog_orphans": []
+}

@@ -1,0 +1,107 @@
+{
+  "C1": "abstain",
+  "correct": null,
+  "distinct": 0,
+  "exact_nine": false,
+  "grader": {
+    "argv": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/lf1458_grade.py",
+      "null_en0",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/null_en0/grade_resume/jobs.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/null_en0/grade_resume/grade.json"
+    ],
+    "awake_seconds": 0.45264833292458206,
+    "cap_seconds": 300,
+    "free_bytes": 101990400000,
+    "pid": 25320,
+    "reaped": true,
+    "returncode": 0,
+    "sampled_peak_rss": 557056,
+    "utc": "2026-11-19T07:53:20.092303+00:00",
+    "watchdog": null
+  },
+  "passes": false,
+  "per_layout": {
+    "floor-00": {
+      "best_correct": null
+    }
+  },
+  "readable": 0,
+  "refute_seconds": 29.748869208968244,
+  "residual_equivalence_certified": false,
+  "residuals": [],
+  "search": [
+    {
+      "budget": 1200,
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/refill_layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/null_en0/floor-00/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/null_en0/floor-00/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/null_en0/floor-00/readers.txt"
+        ],
+        "awake_seconds": 1.400276291067712,
+        "cap_seconds": 1208,
+        "free_bytes": 101990400000,
+        "pid": 25093,
+        "reaped": true,
+        "returncode": 0,
+        "sampled_peak_rss": 144031744,
+        "utc": "2026-11-19T07:40:47.774624+00:00",
+        "watchdog": null
+      },
+      "id": "floor-00",
+      "native": {
+        "distinct_texts": 0,
+        "elapsed_seconds": 1.154415667,
+        "expanded": 19,
+        "first_certificate_seconds": -1,
+        "peak_rss_bytes": 146358272,
+        "status": "UNSAT"
+      },
+      "output": "generated/lf1458/panel/null_en0/floor-00/native.json",
+      "readers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    }
+  ],
+  "search_seconds": 1.400276291067712,
+  "selected": null,
+  "selected_witness": null,
+  "streamed": 0,
+  "survivors": [
+    "floor-00"
+  ],
+  "true_layout": null,
+  "true_rank": null,
+  "watchdog_orphans": []
+}
