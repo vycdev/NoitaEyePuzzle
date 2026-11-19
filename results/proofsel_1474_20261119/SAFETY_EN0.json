@@ -1,0 +1,67 @@
+{
+  "awake_seconds": 1076.432863146416,
+  "free_bytes": 87654400000,
+  "remaining_seconds": 11523.567136853584,
+  "result": {
+    "truth": {
+      "child": {
+        "bytes": 1123,
+        "path": "generated/pf1474/safety/1470_en0/truth/child.json",
+        "sha256": "4a4dc75e0f04f040fe12231e6969aa1afeb3e7f5a8a2eccfeea102d432e5a839"
+      },
+      "cnf": {
+        "clauses": 3895434,
+        "literals": 11615529,
+        "variables": 506817
+      },
+      "distance": 42,
+      "peak_rss_bytes": 1960345600,
+      "pure": {
+        "clauses": 3872576,
+        "literals": 11558137,
+        "variables": 495120
+      },
+      "result": {
+        "bytes": 23899,
+        "path": "generated/pf1474/safety/1470_en0/truth/result.json",
+        "sha256": "b2923b4e195bc596199ed5a74a6c2de3e32335f07758df7b08f109e4861b6465"
+      },
+      "seconds": 53.19578512501903,
+      "solver_seconds": 52.40437295904849,
+      "status": "SAT",
+      "watchdog": null
+    },
+    "wrong": {
+      "child": {
+        "bytes": 1264,
+        "path": "generated/pf1474/safety/1470_en0/wrong/child.json",
+        "sha256": "7e53088e9b773d2ca325c60fb920f9039605908c7cebfb7ec42106934db51411"
+      },
+      "cnf": {
+        "clauses": 3895434,
+        "literals": 11615529,
+        "variables": 506817
+      },
+      "distance": 91,
+      "peak_rss_bytes": 1379909632,
+      "pure": {
+        "clauses": 3872576,
+        "literals": 11558137,
+        "variables": 495120
+      },
+      "result": {
+        "bytes": 23904,
+        "path": "generated/pf1474/safety/1470_en0/wrong/result.json",
+        "sha256": "5e1914efb415a1f35717932b07f7173abd1e34add910487a458efcd1b9d2b253"
+      },
+      "seconds": 25.960907832952216,
+      "solver_seconds": 25.21990470797755,
+      "status": "SAT",
+      "watchdog": null
+    },
+    "wrong_fixed_witness": true,
+    "wrong_to_plant": 91
+  },
+  "status": "PASS",
+  "utc": "2026-11-19T16:24:12.436548+00:00"
+}

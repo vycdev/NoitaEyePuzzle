@@ -1,0 +1,135 @@
+{
+  "C1": "Unchanged top-20 R2 followed by guarded R0. Preserve any C1 return.",
+  "checks": [
+    {
+      "bytes": 1076,
+      "path": "results/proofsel_1474_20261119/STAGE0.json",
+      "sha256": "fff467047d37c832bbcbf04b831487086e709b6ad0807027c6278ff86474346c"
+    },
+    {
+      "bytes": 14819,
+      "path": "results/proofsel_1474_20261119/TOYS.json",
+      "sha256": "ff211354e59a84cf4e8089f370e53ed0636c6d2417172ca3edc4988d0fbf2847"
+    },
+    {
+      "bytes": 4101,
+      "path": "results/proofsel_1474_20261119/STAGE1.json",
+      "sha256": "ea295b68d3396f854501d764f89979f87a9aedaf7be85b3b784d6c79e957050b"
+    }
+  ],
+  "distance": {
+    "cardinality": "PySAT sequential counter, a term per hidden position including repeat visits",
+    "over": "hidden positions",
+    "radius": 20,
+    "require_at_least": 21
+  },
+  "fallback": "For the first three distinct C1-ranked pool texts after abstention, skip any with a verified far pool mate. Otherwise run a proof query. Return the first UNSAT case; abstain after exhausting the three candidates.",
+  "formula": "Full eager compact transport with every hard crib and emission. No language phases, language floor, text cap, or key blocking.",
+  "guards": {
+    "bytes": 1231,
+    "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+    "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+  },
+  "implementation": [
+    {
+      "bytes": 7429,
+      "path": "scripts/pf1474_common.py",
+      "sha256": "fcd7f372fa856b387436811d6cbfcff7efa74f5c0f4cc60b527488b3d9bd81a1"
+    },
+    {
+      "bytes": 1407,
+      "path": "scripts/pf1474_archives.py",
+      "sha256": "f5631a6054312bba8297f055331efcff04810798bb16a4dc9b3d572529f9af60"
+    },
+    {
+      "bytes": 6472,
+      "path": "scripts/pf1474_engine.py",
+      "sha256": "81cf7772c0a9a4831a64dacfbf58d5a6be63ed9dcd0233983dcec3e7e9822868"
+    },
+    {
+      "bytes": 4790,
+      "path": "scripts/pf1474_stage1.py",
+      "sha256": "808d261c14cc70142172ac0a86531e908d8a08399f3d7e512193747429d9924b"
+    },
+    {
+      "bytes": 4050,
+      "path": "scripts/pf1474_toys.py",
+      "sha256": "5569d6d8440e1bb8bc60cb2dcfaf98e3240606a83525448c6e8c60c0c9fdb382"
+    },
+    {
+      "bytes": 10311,
+      "path": "scripts/pf1474_select.py",
+      "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+    },
+    {
+      "bytes": 8352,
+      "path": "scripts/pf1474_pilot.py",
+      "sha256": "1df02098140874f4d03b6289a6e8a392d3964261ca5fca7bb3b462fad479d8b9"
+    },
+    {
+      "bytes": 4560,
+      "path": "scripts/lf1458_grade.py",
+      "sha256": "df24eea4b3d7da0efa8d1894c09e6e50117f0beb98fa6ca0b7afb45a450812bd"
+    },
+    {
+      "bytes": 6102,
+      "path": "scripts/ld1460_grade.py",
+      "sha256": "2810ff101138eaac4db0589ce7410c8f6b08c1bcb24509a71b86f232abccafb5"
+    },
+    {
+      "bytes": 3339,
+      "path": "scripts/lr1434_score.py",
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "bytes": 5982,
+      "path": "scripts/rv1454_grade.py",
+      "sha256": "aa3838ea05e3c2b9912ec3a8a484deb0705688407f8710ee2d2d08251025efe7"
+    }
+  ],
+  "max_candidates": 3,
+  "maximum_workers": 2,
+  "opens_only": "Use only named already-graded synthetic archives.",
+  "pins": {
+    "bytes": 3657,
+    "path": "results/proofsel_1474_20261119/PINS.json",
+    "sha256": "68c4c715dbfee3d42012ede6231cc2b6b084ba1659e3365ada30ae9494c9528d"
+  },
+  "proof_budget_seconds": 600,
+  "ranking": "Descending frozen C1 S score, then original encounter rank.",
+  "root_cap_seconds": 90,
+  "rule": "C1-P",
+  "safety": "Fixed witness literals for wrong-reference membership only. Production never passes a witness.",
+  "scoring": [
+    {
+      "bytes": 119206296,
+      "path": "generated/lf1458/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/lf1458/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/lf1458/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/lf1458/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  ],
+  "solver": {
+    "conflict_chunk": 2000,
+    "launch_disk_floor": 6442450944,
+    "python_sat": "1.9.dev17",
+    "seed": 1409,
+    "solver": "CaDiCaL 3.0.0",
+    "watchdog_rss_bytes": 4294967296
+  },
+  "stage2_admission": "At least one proved original abstention and zero proofs on truth-removed copies.",
+  "success": "A certified legal candidate within 20 of every legal text; equivalent residuals use its nine-message legal key."
+}
