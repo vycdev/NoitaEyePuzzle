@@ -1,0 +1,387 @@
+{
+  "utc": "2026-11-19T11:16:30.835523+00:00",
+  "awake_seconds": 2925.981416750001,
+  "remaining_seconds": 9674.018558374955,
+  "free_bytes": 97484800000,
+  "status": "SEALED_BEFORE_GRADING",
+  "runs": {
+    "opened_en0": {
+      "packet": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/inputs/opened_en0_38_B.txt",
+        "bytes": 8829,
+        "sha256": "b44e68d7b3e1d9a3619976fe14a1bae219f9df6f278a00b50780a9a592b4667e"
+      },
+      "certificates": {
+        "path": "generated/cs1464/outputs/opened_en0_38_B.certificates.json",
+        "bytes": 44,
+        "sha256": "4a66870487f81451f6c55c99ec83a24fc5ccc60fc53b4a1133aae71a868071c2"
+      },
+      "clause_candidates": 0,
+      "search": {
+        "status": "CAPPED",
+        "timing": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/cs1464_engine.py",
+            "solve",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/inputs/opened_en0_38_B.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/outputs/audit_opened_en0_38_B.root.json",
+            "generated/cs1464/outputs/opened_en0_38_B.search.json",
+            "609905.184067125",
+            "400",
+            "608105.984067125"
+          ],
+          "launched_utc": "2026-11-19T10:46:31.363682+00:00",
+          "free_bytes_before": 97894400000,
+          "budget_seconds": 1800,
+          "awake_seconds": 1424.9061307909433,
+          "watchdog": "memory",
+          "peak_rss_bytes": 4308779008,
+          "returncode": -9,
+          "reaped": true,
+          "log": {
+            "path": "generated/cs1464/outputs/opened_en0_38_B_search.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "complete_models": 0,
+        "first_certificate_seconds": null,
+        "replay_depth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "initial_cnf": {
+          "variables": 1092790,
+          "clauses": 13413373,
+          "literals": 38142066
+        },
+        "root_fixed": {
+          "unsupplied_moves": [
+            0
+          ],
+          "name_slots": 1,
+          "contiguous_text_positions": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "unknown_text_positions": [
+            [
+              22,
+              23
+            ],
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              17,
+              18
+            ]
+          ],
+          "unknown_letters": 6
+        },
+        "fixed": {
+          "unsupplied_moves": [
+            0
+          ],
+          "name_slots": 1,
+          "contiguous_text_positions": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "unknown_text_positions": [
+            [
+              22,
+              23
+            ],
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              17,
+              18
+            ]
+          ],
+          "unknown_letters": 6
+        },
+        "sat": {
+          "restarts": 60660,
+          "conflicts": 801444,
+          "decisions": 19009721,
+          "propagations": 2523728533
+        },
+        "output": {
+          "path": "generated/cs1464/outputs/opened_en0_38_B.search.json",
+          "bytes": 3433,
+          "sha256": "d1dd1040811a6dcb2c777d8e81dc0c21bc6404aac19f969d93ce01d9a1b0fb04"
+        }
+      },
+      "root": {
+        "input": {
+          "path": "generated/cs1464/inputs/audit_opened_en0_38_B.root.txt",
+          "bytes": 3479,
+          "sha256": "4b20cb77ea848d13ff0401a08ba2687fbb2405d9ace6ca00b3242b246d63fe68"
+        },
+        "output": {
+          "path": "generated/cs1464/outputs/audit_opened_en0_38_B.root.json",
+          "bytes": 12086,
+          "sha256": "926767161ad1d8f52d26b2b57fba7cc153e8383986168e93bfc240dfb15aae6b"
+        },
+        "timing": {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cn1420/stock/root_export",
+            "generated/cs1464/inputs/audit_opened_en0_38_B.root.txt",
+            "generated/cs1464/outputs/audit_opened_en0_38_B.root.json",
+            "root"
+          ],
+          "launched_utc": "2026-11-19T10:39:21.324495+00:00",
+          "free_bytes_before": 97894400000,
+          "budget_seconds": 90,
+          "awake_seconds": 0.21615983301308006,
+          "watchdog": null,
+          "peak_rss_bytes": 125779968,
+          "returncode": 0,
+          "reaped": true,
+          "log": {
+            "path": "generated/cs1464/outputs/audit_opened_en0_38_B_root_export.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "repair": {
+        "status": "NO_CLAUSE_LEADER",
+        "budget_seconds": 1200
+      }
+    },
+    "opened_fi1": {
+      "packet": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/inputs/opened_fi1_38_B.txt",
+        "bytes": 8869,
+        "sha256": "e581382a5f7841ad0b0074033d219815e3439481a5a151434c0a50d54daa9e24"
+      },
+      "certificates": {
+        "path": "generated/cs1464/outputs/opened_fi1_38_B.certificates.json",
+        "bytes": 44,
+        "sha256": "4a66870487f81451f6c55c99ec83a24fc5ccc60fc53b4a1133aae71a868071c2"
+      },
+      "clause_candidates": 0,
+      "search": {
+        "status": "CAPPED",
+        "timing": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/cs1464_engine.py",
+            "solve",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/inputs/opened_fi1_38_B.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/outputs/audit_opened_fi1_38_B.root.json",
+            "generated/cs1464/outputs/opened_fi1_38_B.search.json",
+            "609905.1964843749",
+            "400",
+            "608105.996484375"
+          ],
+          "launched_utc": "2026-11-19T10:46:31.376193+00:00",
+          "free_bytes_before": 97894400000,
+          "budget_seconds": 1800,
+          "awake_seconds": 1799.4403430829989,
+          "watchdog": null,
+          "peak_rss_bytes": 4206247936,
+          "returncode": 0,
+          "reaped": true,
+          "log": {
+            "path": "generated/cs1464/outputs/opened_fi1_38_B_search.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "complete_models": 0,
+        "first_certificate_seconds": null,
+        "replay_depth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "initial_cnf": {
+          "variables": 1082955,
+          "clauses": 13196534,
+          "literals": 37528370
+        },
+        "root_fixed": {
+          "unsupplied_moves": [
+            0
+          ],
+          "name_slots": 1,
+          "contiguous_text_positions": [
+            7,
+            7,
+            7,
+            8,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "unknown_text_positions": [
+            [
+              22,
+              23
+            ],
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [
+              7
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              17,
+              18
+            ]
+          ],
+          "unknown_letters": 7
+        },
+        "fixed": {
+          "unsupplied_moves": [
+            0
+          ],
+          "name_slots": 1,
+          "contiguous_text_positions": [
+            7,
+            7,
+            7,
+            8,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "unknown_text_positions": [
+            [
+              22,
+              23
+            ],
+            [
+              16
+            ],
+            [
+              16
+            ],
+            [
+              7
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              17,
+              18
+            ]
+          ],
+          "unknown_letters": 7
+        },
+        "sat": {
+          "restarts": 85091,
+          "conflicts": 1169048,
+          "decisions": 25910341,
+          "propagations": 3432130787
+        },
+        "output": {
+          "path": "generated/cs1464/outputs/opened_fi1_38_B.search.json",
+          "bytes": 3463,
+          "sha256": "062ed25c9d0e44b473509132d2055fd14b239fad1b6b447d80b3b786857497d9"
+        }
+      },
+      "root": {
+        "input": {
+          "path": "generated/cs1464/inputs/audit_opened_fi1_38_B.root.txt",
+          "bytes": 3459,
+          "sha256": "556e04901049a0aa42b2a0aa8b24bbad589e42ed3e8a51d6c4ec145891327837"
+        },
+        "output": {
+          "path": "generated/cs1464/outputs/audit_opened_fi1_38_B.root.json",
+          "bytes": 12091,
+          "sha256": "b696038937645a5f4703f561ad4f98eaa9025230fb0dd25831c69db1c5ed988c"
+        },
+        "timing": {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cn1420/stock/root_export",
+            "generated/cs1464/inputs/audit_opened_fi1_38_B.root.txt",
+            "generated/cs1464/outputs/audit_opened_fi1_38_B.root.json",
+            "root"
+          ],
+          "launched_utc": "2026-11-19T10:42:05.987431+00:00",
+          "free_bytes_before": 97894400000,
+          "budget_seconds": 90,
+          "awake_seconds": 0.2079744579968974,
+          "watchdog": null,
+          "peak_rss_bytes": 125779968,
+          "returncode": 0,
+          "reaped": true,
+          "log": {
+            "path": "generated/cs1464/outputs/audit_opened_fi1_38_B_root_export.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "repair": {
+        "status": "NO_CLAUSE_LEADER",
+        "budget_seconds": 1200
+      }
+    }
+  }
+}
