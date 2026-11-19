@@ -1,0 +1,643 @@
+{
+  "commands": [
+    "Restore the copied 1452 work directory and its pinned opened artifacts in a disposable checkout.",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rv1454_pins.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rv1454_exactness.py",
+    "To reproduce Stage 2 against the committed freeze, preserve the original committed receipts and satisfy the released code and binary pins.",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rv1454_bite.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/rv1454_run.py"
+  ],
+  "reproducibility": "Native logs contain elapsed time; reproduce deterministic inputs, branch prefixes, key-set digests and rank/count results.",
+  "root_artifacts": [
+    {
+      "bytes": 15534,
+      "path": "generated/rv1454/packets/en0.txt",
+      "sha256": "0a5eed680f54591e080ed11454bf6270314fbf5be82073bc742907b63c3a90d7"
+    },
+    {
+      "bytes": 18597,
+      "path": "generated/rv1454/answers/en0.json",
+      "sha256": "c23388746f6431159564e0b65a1550900e3908cf53528cd7954d3d9b607ae8e8"
+    },
+    {
+      "bytes": 3940,
+      "path": "generated/rv1454/bite/en0/sham.txt",
+      "sha256": "c7c47475713e29f725bd050d4f60223ce8cb7736cc2fa2f917f66cf7a2e9a19c"
+    },
+    {
+      "bytes": 4076,
+      "path": "generated/rv1454/bite/en0/native.json.rv-root",
+      "sha256": "589ad9fb31524bf4374f296b4d32daed2fdf063717e57102a4d8a442253b0e59"
+    },
+    {
+      "bytes": 15612,
+      "path": "generated/rv1454/packets/en1.txt",
+      "sha256": "6c5626b1d45d5321ad3927f3bb6888535a08dba8b4e32ba09f4d2172d90406e7"
+    },
+    {
+      "bytes": 18628,
+      "path": "generated/rv1454/answers/en1.json",
+      "sha256": "0dedafe614d03c90b08188d09decd3cf5a758cd25a3ab9d6c0529cb66509b267"
+    },
+    {
+      "bytes": 3965,
+      "path": "generated/rv1454/bite/en1/sham.txt",
+      "sha256": "34f3929e673eaf38002022814ff37f94702af5ef41e4efd1fa79a2bc4da82617"
+    },
+    {
+      "bytes": 4076,
+      "path": "generated/rv1454/bite/en1/native.json.rv-root",
+      "sha256": "cffb46d07ec84e100baac9f452e24d14ca7b4f465d148db48dfba80beb53155d"
+    },
+    {
+      "bytes": 15565,
+      "path": "generated/rv1454/packets/fi0.txt",
+      "sha256": "65b8cd856e5a7f60a65efb9f621a9b83332eba50f2735577075a78422543c490"
+    },
+    {
+      "bytes": 18638,
+      "path": "generated/rv1454/answers/fi0.json",
+      "sha256": "ac2ed4efa34d4d13881183c8d862c67f7caaf4292f67b57fe9fdb92c10c4716b"
+    },
+    {
+      "bytes": 3952,
+      "path": "generated/rv1454/bite/fi0/sham.txt",
+      "sha256": "f8b25798e5fea8db41852829c584911a9c97e6904a5a801416cf217e0330f6c5"
+    },
+    {
+      "bytes": 3774,
+      "path": "generated/rv1454/bite/fi0/native.json.rv-root",
+      "sha256": "36829f3b40750dc271d9748be92c538dbcdeb6bb037677211e10953c329a1134"
+    },
+    {
+      "bytes": 15591,
+      "path": "generated/rv1454/packets/fi1.txt",
+      "sha256": "abaf12ca14d39ffa0d5f9610961ba0c2fd6a90943790139a3ab75adb57bb61f4"
+    },
+    {
+      "bytes": 18619,
+      "path": "generated/rv1454/answers/fi1.json",
+      "sha256": "e6d833a5c19995760fb82f7e184b9fba6b5b2267eb0b8b637fa221eb303ffd3f"
+    },
+    {
+      "bytes": 3950,
+      "path": "generated/rv1454/bite/fi1/sham.txt",
+      "sha256": "be105375c626178c4ccb2a969ae7767601e21926a5376cf27586234ab53bb6c3"
+    },
+    {
+      "bytes": 3781,
+      "path": "generated/rv1454/bite/fi1/native.json.rv-root",
+      "sha256": "582c8e8c41ce4ef7d8e2f8d988f444a05db7886e3fd07ecd0919d823ed4ae4aa"
+    },
+    {
+      "bytes": 15534,
+      "path": "generated/rv1454/packets/random_en0.txt",
+      "sha256": "595e8d9be687c903b77b04a976e2d708d659c16e149e009becd3f2790f5f73f9"
+    },
+    {
+      "bytes": 18696,
+      "path": "generated/rv1454/answers/random_en0.json",
+      "sha256": "9ed11a56c1c20992d4d561455a06bcf0cac401e2653623d076ec9b1a1e4fc3e2"
+    },
+    {
+      "bytes": 3929,
+      "path": "generated/rv1454/bite/random_en0/sham.txt",
+      "sha256": "9a56f17812ec1a53041db5f90a09c3e3501edd197680904a4f6e3c2423537bbb"
+    },
+    {
+      "bytes": 4076,
+      "path": "generated/rv1454/bite/random_en0/native.json.rv-root",
+      "sha256": "10196233a211f42bd8fcc3e1255f7a469ee0a0c9b3a370c3cced2f38693f8e89"
+    },
+    {
+      "bytes": 15584,
+      "path": "generated/rv1454/packets/random_fi0.txt",
+      "sha256": "e53c57ac66b371351c39635822d8cc32794cfd6873aa7be0382d13bd7c5c0658"
+    },
+    {
+      "bytes": 18728,
+      "path": "generated/rv1454/answers/random_fi0.json",
+      "sha256": "f66ec9f1da35c6725db854b19351eafdde56ec3b7b0aed9ef056cb7b94458e97"
+    },
+    {
+      "bytes": 3953,
+      "path": "generated/rv1454/bite/random_fi0/sham.txt",
+      "sha256": "7fe46772a1f81e708bef657a39a10680d225cc0d686fea39ffe62a8c46ac21be"
+    },
+    {
+      "bytes": 4046,
+      "path": "generated/rv1454/bite/random_fi0/native.json.rv-root",
+      "sha256": "3dcc6eb47e93a8fd778c188be49b96f3809a1e48b4c1128a28ea542d85b1f6c2"
+    }
+  ],
+  "scope": "New generated solver, toy and no-search artifacts. The copied 1452 assets keep the Stage 0 pins.",
+  "solver": [
+    {
+      "bytes": 45253,
+      "path": "generated/rv1454/readvote.cpp",
+      "sha256": "87d780102ae9a580d1c7c6b073804a8304170e274b029b9c50bada6ac22dc6ac"
+    },
+    {
+      "bytes": 265096,
+      "path": "generated/rv1454/readvote",
+      "sha256": "db3332f804bd2bcae74d3d6580973ce44796e435241424758790820b03eceb8f"
+    }
+  ],
+  "stage0_fingerprint": {
+    "bytes": 13559,
+    "path": "generated/rv1454/replay1452/first150.log",
+    "sha256": "012667c23d4a61a18d6783b901b773d6c2e9ab305c0ac020a924348c170b69ed"
+  },
+  "toy_artifacts": [
+    {
+      "bytes": 57140,
+      "path": "generated/rv1454/rv_toys/fixtures.json",
+      "sha256": "4b454a911546c5f8779b3a1210a8771827a59f6f1165c258e475d0d8b91d2517"
+    },
+    {
+      "bytes": 11267,
+      "path": "generated/rv1454/rv_toys/audit.json",
+      "sha256": "391a221aa2bcc3d658be47897381cbdc2a8d061b72cea6f1efc18d85838796b8"
+    },
+    {
+      "bytes": 453,
+      "path": "generated/rv1454/rv_toys/0/input.txt",
+      "sha256": "d6fde6612489856374121b4248c09dc8c968871d014f39a321f81f06d2246bbf"
+    },
+    {
+      "bytes": 893,
+      "path": "generated/rv1454/rv_toys/0/prop/native.json",
+      "sha256": "684e5ca20f92fd370dd047ab975cf6b6ec733ea772afb8d79ec757de5a87a433"
+    },
+    {
+      "bytes": 893,
+      "path": "generated/rv1454/rv_toys/0/combined/native.json",
+      "sha256": "f033bdd943913ea285685716454824c4eccf27ea3113d0e205f10750c0607877"
+    },
+    {
+      "bytes": 449,
+      "path": "generated/rv1454/rv_toys/1/input.txt",
+      "sha256": "15d550e6c467d6edd0861ed1ec5779b23fe02ccf0c1c196c0f3b58418f884c5f"
+    },
+    {
+      "bytes": 889,
+      "path": "generated/rv1454/rv_toys/1/prop/native.json",
+      "sha256": "deaa5c91c3deb22ebb0a72637d53c68d8a51894c07062cf5f128896a16d30b15"
+    },
+    {
+      "bytes": 889,
+      "path": "generated/rv1454/rv_toys/1/combined/native.json",
+      "sha256": "c831d7d6440308a91303c85e96c439e1f248dc9db3d05d05c2c417c81584a7e1"
+    },
+    {
+      "bytes": 449,
+      "path": "generated/rv1454/rv_toys/2/input.txt",
+      "sha256": "3d8f73bde20291129fe67ab54a4a4348ec0fbd81ed85448593b82b12c8eb4649"
+    },
+    {
+      "bytes": 897,
+      "path": "generated/rv1454/rv_toys/2/prop/native.json",
+      "sha256": "68c5a43a5f9325d667c7f899165c467de534d300237d988f08ebac504934f1b7"
+    },
+    {
+      "bytes": 889,
+      "path": "generated/rv1454/rv_toys/2/combined/native.json",
+      "sha256": "2abe3e4478f61316e62c7e1cdf85233c07eca350418a327235c325d40c84b37e"
+    },
+    {
+      "bytes": 446,
+      "path": "generated/rv1454/rv_toys/3/input.txt",
+      "sha256": "cc69fd7bc3462f52990f672705039eb1de267fbf8e14b35e11732c13587c2bc2"
+    },
+    {
+      "bytes": 896,
+      "path": "generated/rv1454/rv_toys/3/prop/native.json",
+      "sha256": "fab864fd9749c97e28c670acfb8a335206ad7f7c3565578d43323c08e7c4416d"
+    },
+    {
+      "bytes": 888,
+      "path": "generated/rv1454/rv_toys/3/combined/native.json",
+      "sha256": "3f6e1e202d281eea0b2d0f2792357644981f9cadc3284ec6256dd46e56d35eb8"
+    },
+    {
+      "bytes": 444,
+      "path": "generated/rv1454/rv_toys/4/input.txt",
+      "sha256": "c768765ee3e6e5f9988db09b229c4d038646579423276a1bfb392def097b9692"
+    },
+    {
+      "bytes": 889,
+      "path": "generated/rv1454/rv_toys/4/prop/native.json",
+      "sha256": "ba79eae103c13df8859d455c3ac4db69bbd5308a282312e4769ad5efee42d8ca"
+    },
+    {
+      "bytes": 881,
+      "path": "generated/rv1454/rv_toys/4/combined/native.json",
+      "sha256": "e9d94f3b93de73e42de4b591cfc881ed377f8e2652e24f205b4ae6f65d56c90b"
+    },
+    {
+      "bytes": 446,
+      "path": "generated/rv1454/rv_toys/5/input.txt",
+      "sha256": "f81c290b02ed81f38182faa05a90a23b2f3f484f68fe36fba33173284998d977"
+    },
+    {
+      "bytes": 893,
+      "path": "generated/rv1454/rv_toys/5/prop/native.json",
+      "sha256": "c74a3d0c536af87da4a14e99a0d58dcb099c52d006e1dc085e2012b976facc89"
+    },
+    {
+      "bytes": 893,
+      "path": "generated/rv1454/rv_toys/5/combined/native.json",
+      "sha256": "6553bc632791bd554cee9a0890dfabd5b637067e5c65cc1927b8963c42cfe848"
+    },
+    {
+      "bytes": 453,
+      "path": "generated/rv1454/rv_toys/6/input.txt",
+      "sha256": "56897b7e3cb0f1ee99d39956e8f9780ff106efee2e55c1d6f62a71fc63abd138"
+    },
+    {
+      "bytes": 901,
+      "path": "generated/rv1454/rv_toys/6/prop/native.json",
+      "sha256": "3ad670bac606876159444c338322a2ff8e7ba4d54264e50a3870b203c60c2541"
+    },
+    {
+      "bytes": 901,
+      "path": "generated/rv1454/rv_toys/6/combined/native.json",
+      "sha256": "eedf663bf62867243fc0e72b38813f60aec27f5d28b975928fc181295325f2fd"
+    },
+    {
+      "bytes": 449,
+      "path": "generated/rv1454/rv_toys/7/input.txt",
+      "sha256": "adc4c1ca0fb62bfdb5d5bdd1f49e5cec8d784f93b60d2cc04b2f98d3495d59fd"
+    },
+    {
+      "bytes": 893,
+      "path": "generated/rv1454/rv_toys/7/prop/native.json",
+      "sha256": "17a94f70e3d80ef14290c77170fa2599ed067ce719144aa6d4feabf6de6a682b"
+    },
+    {
+      "bytes": 877,
+      "path": "generated/rv1454/rv_toys/7/combined/native.json",
+      "sha256": "254307de7592f9f44b5f00c79e21b7b48f1f1e81c76e65f7e1ab428e42a14f63"
+    },
+    {
+      "bytes": 449,
+      "path": "generated/rv1454/rv_toys/8/input.txt",
+      "sha256": "82f44fbcc76d0fe210e97e31709920743b93fa722979bd296310ea81036c12cd"
+    },
+    {
+      "bytes": 889,
+      "path": "generated/rv1454/rv_toys/8/prop/native.json",
+      "sha256": "30db4269bb27f7a3bd5f634b2446abf9bdad5b2c992f249c8f7fd703f922432e"
+    },
+    {
+      "bytes": 873,
+      "path": "generated/rv1454/rv_toys/8/combined/native.json",
+      "sha256": "28c1988a3398fccd5780c0664a42f114e665cd3f2399b409ffec6b40e8fcd6be"
+    },
+    {
+      "bytes": 446,
+      "path": "generated/rv1454/rv_toys/9/input.txt",
+      "sha256": "4a7d340bcd529e1982b7e3cba28934087da77559797ea341cec1c92420eec658"
+    },
+    {
+      "bytes": 875,
+      "path": "generated/rv1454/rv_toys/9/prop/native.json",
+      "sha256": "a8e8547bc78b1a3634e73a8bada3eaf2935a58af4e86d00410e66faa1c8b976a"
+    },
+    {
+      "bytes": 883,
+      "path": "generated/rv1454/rv_toys/9/combined/native.json",
+      "sha256": "007ba6324d073b3e089240ece43be743e6b61f8c4f2c677698cc26c9bdc378b4"
+    },
+    {
+      "bytes": 444,
+      "path": "generated/rv1454/rv_toys/10/input.txt",
+      "sha256": "97c7cd32a100dbbb3105e2ee9c202f626b49d4a9312997ca79bd59e48456448e"
+    },
+    {
+      "bytes": 881,
+      "path": "generated/rv1454/rv_toys/10/prop/native.json",
+      "sha256": "eafc016c4c24492e4f03599d0bcde3ead25116a742396387fb667f6e8c374243"
+    },
+    {
+      "bytes": 871,
+      "path": "generated/rv1454/rv_toys/10/combined/native.json",
+      "sha256": "6868045fadd3a8480af49fe3880d61e3642258476195f4c001fa032e9108a89d"
+    },
+    {
+      "bytes": 446,
+      "path": "generated/rv1454/rv_toys/11/input.txt",
+      "sha256": "3331ebce05cf7d73727e923b0d3bcd87a02abe1bbe881315086eddc0279eff45"
+    },
+    {
+      "bytes": 876,
+      "path": "generated/rv1454/rv_toys/11/prop/native.json",
+      "sha256": "16eadefee6079f0d7a0be9e30ade733b1612c0d722637331c2e96ffa2daeb101"
+    },
+    {
+      "bytes": 874,
+      "path": "generated/rv1454/rv_toys/11/combined/native.json",
+      "sha256": "493e12a30bf34ceb04dd828dab353d70a50ef29071823322012e0e0886e85739"
+    },
+    {
+      "bytes": 470,
+      "path": "generated/rv1454/rv_toys/12/input.txt",
+      "sha256": "2d45e30a987ba039d2a429d756e2943f1744d746e96d0efe2143eb88109b5de2"
+    },
+    {
+      "bytes": 937,
+      "path": "generated/rv1454/rv_toys/12/prop/native.json",
+      "sha256": "c953458d298ef81988dea1e02061ced859a8db511540f525f79a6c14d9b4fdb7"
+    },
+    {
+      "bytes": 945,
+      "path": "generated/rv1454/rv_toys/12/combined/native.json",
+      "sha256": "07365540055bcfd7884ddab6dc970e8edc94509ce8f7e04da79c62e16de0c68a"
+    },
+    {
+      "bytes": 465,
+      "path": "generated/rv1454/rv_toys/13/input.txt",
+      "sha256": "9348d9735fd864d3eeacd66ddc48c9ec6c424252082e25c45b863991490ca091"
+    },
+    {
+      "bytes": 915,
+      "path": "generated/rv1454/rv_toys/13/prop/native.json",
+      "sha256": "1465fc55db226769d0e0efd553613b18fbadbc7ba72cf82d6c671a1837b701c2"
+    },
+    {
+      "bytes": 899,
+      "path": "generated/rv1454/rv_toys/13/combined/native.json",
+      "sha256": "b364f89376870abed93a68b916c57fdda6ec5836d06a1fb015b827c3c97aa807"
+    },
+    {
+      "bytes": 464,
+      "path": "generated/rv1454/rv_toys/14/input.txt",
+      "sha256": "0864b7f98d981fa90c0477e3a57dec762e5400a4b30459de9a013b7d0c6cb538"
+    },
+    {
+      "bytes": 917,
+      "path": "generated/rv1454/rv_toys/14/prop/native.json",
+      "sha256": "d8df33f402abf0f4c115389560f1a45549b2a8bb42e548b19e4babc58f668e17"
+    },
+    {
+      "bytes": 925,
+      "path": "generated/rv1454/rv_toys/14/combined/native.json",
+      "sha256": "79339ff4cdc57bea77b587610c735cab6cc505a4c342e2c199c01d3e820899ab"
+    },
+    {
+      "bytes": 463,
+      "path": "generated/rv1454/rv_toys/15/input.txt",
+      "sha256": "27a204833267b673d9f1b9c10522fcc730dea63f80c6d79fbc5cfc5e5c09c004"
+    },
+    {
+      "bytes": 916,
+      "path": "generated/rv1454/rv_toys/15/prop/native.json",
+      "sha256": "e2b07d8a9be34ff33604c1b059f732c7f4e7b61aaee20022efa45915cbc370e4"
+    },
+    {
+      "bytes": 924,
+      "path": "generated/rv1454/rv_toys/15/combined/native.json",
+      "sha256": "6b546b05bca4ce561378878e357c2abdbd738b01aa8492a040fe39329d264457"
+    },
+    {
+      "bytes": 460,
+      "path": "generated/rv1454/rv_toys/16/input.txt",
+      "sha256": "86d4b34a5ef0124cca2318b5bb1f5a9fc41dfb5d04d3ee35904d3fdf0ca3b95a"
+    },
+    {
+      "bytes": 914,
+      "path": "generated/rv1454/rv_toys/16/prop/native.json",
+      "sha256": "467bc94f8d8ff74c753aba0b9d558137eeb14b0cc933603cbb1ff68a473b5d8b"
+    },
+    {
+      "bytes": 906,
+      "path": "generated/rv1454/rv_toys/16/combined/native.json",
+      "sha256": "8025c88d7367cfcce49211b973afc5eb4419ba93e1cbedebe610bde9ac229d22"
+    },
+    {
+      "bytes": 461,
+      "path": "generated/rv1454/rv_toys/17/input.txt",
+      "sha256": "93e711e7b9c948f4e5f520eb4b5bf6c4e6ea3bfba3a00fb72899451dc7ed1faf"
+    },
+    {
+      "bytes": 929,
+      "path": "generated/rv1454/rv_toys/17/prop/native.json",
+      "sha256": "706deb7d38f2a30c3e4fc895a39f7b624479e295d5aac877bb67fef9e8cc7bbd"
+    },
+    {
+      "bytes": 911,
+      "path": "generated/rv1454/rv_toys/17/combined/native.json",
+      "sha256": "4c7f0ed0883fae1f14aa68bb4dd7ce2dd927a9953317dba1927756864ce35c99"
+    },
+    {
+      "bytes": 470,
+      "path": "generated/rv1454/rv_toys/18/input.txt",
+      "sha256": "e4216d4c207469623ec726f6ad559fee7903e658ba082c89f5fd663a95fe8dcf"
+    },
+    {
+      "bytes": 933,
+      "path": "generated/rv1454/rv_toys/18/prop/native.json",
+      "sha256": "c37ce5762250f50fa15dda4ff6898a542db832269a29dddf6a3734056e954c65"
+    },
+    {
+      "bytes": 941,
+      "path": "generated/rv1454/rv_toys/18/combined/native.json",
+      "sha256": "fb487673aa9eabaa83d85596624b99895a0662bcd32db04e354672f6c8f92c71"
+    },
+    {
+      "bytes": 465,
+      "path": "generated/rv1454/rv_toys/19/input.txt",
+      "sha256": "220770cd40074ffff337d855f55905f974c7e05c830fce8c7a43d03a304f764f"
+    },
+    {
+      "bytes": 922,
+      "path": "generated/rv1454/rv_toys/19/prop/native.json",
+      "sha256": "ef05d4c6fbbd60e1cf90a4d42b4e6a658ff32d8ef0045d1e7fd753871063e730"
+    },
+    {
+      "bytes": 922,
+      "path": "generated/rv1454/rv_toys/19/combined/native.json",
+      "sha256": "d04e203dc67ca020bc021720f154bf1ec82bf33a198ca132425a685112f0d1ff"
+    },
+    {
+      "bytes": 464,
+      "path": "generated/rv1454/rv_toys/20/input.txt",
+      "sha256": "6d26570317b0b17f7b7f4718b1553b09b8ff59e6da698a98cd8f3b100359136a"
+    },
+    {
+      "bytes": 921,
+      "path": "generated/rv1454/rv_toys/20/prop/native.json",
+      "sha256": "2b442fc7df09cb6d1f96482b7898f3c2c7e6aa5cfc1ae08624e4438920bb21b6"
+    },
+    {
+      "bytes": 922,
+      "path": "generated/rv1454/rv_toys/20/combined/native.json",
+      "sha256": "216bde6ea304aa940b89745117ecae996efe2ff0e4cfb5b8e461ee4aac8dd46f"
+    },
+    {
+      "bytes": 463,
+      "path": "generated/rv1454/rv_toys/21/input.txt",
+      "sha256": "4413ce4b857bc3060844d200747d8519ad005a28ec6ae53f9ac1a311410f3e81"
+    },
+    {
+      "bytes": 905,
+      "path": "generated/rv1454/rv_toys/21/prop/native.json",
+      "sha256": "0877abeefa9ec4d8c800ae6487f0b3f6fde21ca2da53ce2da7a38931fb207cc2"
+    },
+    {
+      "bytes": 904,
+      "path": "generated/rv1454/rv_toys/21/combined/native.json",
+      "sha256": "3e693266fbbacc517fe4702b03b6d9ff7ccb9f3fc45a66100e5fa3c416abf6bb"
+    },
+    {
+      "bytes": 460,
+      "path": "generated/rv1454/rv_toys/22/input.txt",
+      "sha256": "5dcb998aaf76e7082b813f913d6b71c9805d2f381391310136f942f880cbe0c2"
+    },
+    {
+      "bytes": 914,
+      "path": "generated/rv1454/rv_toys/22/prop/native.json",
+      "sha256": "9f980486224bb884a99604890e0550789658272fc02ce6f624062097400a1ea0"
+    },
+    {
+      "bytes": 914,
+      "path": "generated/rv1454/rv_toys/22/combined/native.json",
+      "sha256": "60432ec590a63578c9275c23fec11b2a0b78f6221ae535139a8e7fd99d266ee9"
+    },
+    {
+      "bytes": 461,
+      "path": "generated/rv1454/rv_toys/23/input.txt",
+      "sha256": "edd3300421f5b72169009671fa2f2b58f30a6f3fb928dc90f67bfb5202c4571a"
+    },
+    {
+      "bytes": 914,
+      "path": "generated/rv1454/rv_toys/23/prop/native.json",
+      "sha256": "738439cc62cddfcbbae55aa7857fcb39763e16def13ba14313995c6977e16e83"
+    },
+    {
+      "bytes": 930,
+      "path": "generated/rv1454/rv_toys/23/combined/native.json",
+      "sha256": "8a321b2a7cfef8ef6063e2dfe4420333990ab47392e7dffaab859f1aa7721027"
+    },
+    {
+      "bytes": 308,
+      "path": "generated/rv1454/rv_toys/24/input.txt",
+      "sha256": "5a42bda8a9ff87a48ca04eb7c6eb22ceb79689a6e6b1427bf64f0826170192d1"
+    },
+    {
+      "bytes": 338835,
+      "path": "generated/rv1454/rv_toys/24/prop/native.json",
+      "sha256": "085e1a9afc461c3021c25a0a5652edaf9b25e7ff36a69a3fa0d01b45095b3f30"
+    },
+    {
+      "bytes": 338818,
+      "path": "generated/rv1454/rv_toys/24/combined/native.json",
+      "sha256": "63ea924cbbaa25bc2a4a77851cfc74a40005a17baa54664a4af43032328ee0c9"
+    },
+    {
+      "bytes": 296,
+      "path": "generated/rv1454/rv_toys/25/input.txt",
+      "sha256": "39f7ab28257d368ccdaa8373392385d518300adfb76f7eb0a82c15e30b0b1b27"
+    },
+    {
+      "bytes": 977,
+      "path": "generated/rv1454/rv_toys/25/prop/native.json",
+      "sha256": "b433b40bd17456dfcccf32b74924f36b3a52a77ff46f911f73dd706875a5b906"
+    },
+    {
+      "bytes": 977,
+      "path": "generated/rv1454/rv_toys/25/combined/native.json",
+      "sha256": "43df1b2174f616e79cd753445ca33695c00e1b28a5d407b5e6a54d9774302e0b"
+    },
+    {
+      "bytes": 301,
+      "path": "generated/rv1454/rv_toys/26/input.txt",
+      "sha256": "44be81b3958ce0593a6ecb602096f65d9650f35a0ff54526ad5038ddfc9d952c"
+    },
+    {
+      "bytes": 3170,
+      "path": "generated/rv1454/rv_toys/26/prop/native.json",
+      "sha256": "144a7b3ad96486bf87ea87c492ba9a73d59f60dde18b509ff298379ef041b349"
+    },
+    {
+      "bytes": 3178,
+      "path": "generated/rv1454/rv_toys/26/combined/native.json",
+      "sha256": "a5ed2d2884ecb6bd667ba77998912fed0f4e39d9d2e54877083bda683b7b23e4"
+    },
+    {
+      "bytes": 303,
+      "path": "generated/rv1454/rv_toys/27/input.txt",
+      "sha256": "64b323f87aefadfd4621c9b5badb452512924733a49de45094ad6f207cca3e52"
+    },
+    {
+      "bytes": 21484,
+      "path": "generated/rv1454/rv_toys/27/prop/native.json",
+      "sha256": "e5c132d03f890fdd1766e64f7a40fa40185a2e21c2260c5eeff2c9ba31167d3c"
+    },
+    {
+      "bytes": 21484,
+      "path": "generated/rv1454/rv_toys/27/combined/native.json",
+      "sha256": "e033b6efed8061e090d812205e5599f50d79786d2e249885e664b3f86f55c459"
+    },
+    {
+      "bytes": 301,
+      "path": "generated/rv1454/rv_toys/28/input.txt",
+      "sha256": "951398b9a8fa4ce899b6b54122b273ad7a76ad4701b29a1fda799f4c8c5e1b9d"
+    },
+    {
+      "bytes": 3162,
+      "path": "generated/rv1454/rv_toys/28/prop/native.json",
+      "sha256": "81f64b4656ae01f05d9e590a80074fc7c88cf43fde424c2d8d8c563b89633b0f"
+    },
+    {
+      "bytes": 3178,
+      "path": "generated/rv1454/rv_toys/28/combined/native.json",
+      "sha256": "9b6510276c78ebe9da37e1a8d58bdbd093517321f6420bccc4cb9573e94ac7fc"
+    },
+    {
+      "bytes": 296,
+      "path": "generated/rv1454/rv_toys/29/input.txt",
+      "sha256": "06fd0458b57358c4d86f501e63100dd730d9c3f2c470c4918eda2fe0b5578504"
+    },
+    {
+      "bytes": 969,
+      "path": "generated/rv1454/rv_toys/29/prop/native.json",
+      "sha256": "0a1c4a0f1caa3d12b409d379c167d659c021673c576ee52d50b692d7839af7f4"
+    },
+    {
+      "bytes": 976,
+      "path": "generated/rv1454/rv_toys/29/combined/native.json",
+      "sha256": "009b1e14327b9ebc905a4546839514292d4d5900513fca3ee7aa0a5ef8a32a82"
+    },
+    {
+      "bytes": 308,
+      "path": "generated/rv1454/rv_toys/30/input.txt",
+      "sha256": "f15c7713b210c4cce5392aa3910c45c63648fdcf40d5e32fc5ee80622b223c98"
+    },
+    {
+      "bytes": 773,
+      "path": "generated/rv1454/rv_toys/30/prop/native.json",
+      "sha256": "b82fd4f0dfc2dad8d8bc0dc88847a1737c6fca9d027e408dbda64dad8431d977"
+    },
+    {
+      "bytes": 773,
+      "path": "generated/rv1454/rv_toys/30/combined/native.json",
+      "sha256": "2cee5a8282f74faeeac38a55594caabcdc40825991b7f8239ef4198c95496f30"
+    },
+    {
+      "bytes": 296,
+      "path": "generated/rv1454/rv_toys/31/input.txt",
+      "sha256": "a36926fb0ab0b0b38dd1dff669efeed337883e56e289528c3fa25dcf8548d7ea"
+    },
+    {
+      "bytes": 757,
+      "path": "generated/rv1454/rv_toys/31/prop/native.json",
+      "sha256": "c3428495a9eda820240d1f2be2d31529653bafde5f72eca8d793f3be90a4212b"
+    },
+    {
+      "bytes": 773,
+      "path": "generated/rv1454/rv_toys/31/combined/native.json",
+      "sha256": "0076f9343d34d6518ccebb663adb9940bd612668b5859aa382151426e9958606"
+    }
+  ]
+}
