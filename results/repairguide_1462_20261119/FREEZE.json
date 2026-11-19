@@ -1,0 +1,85 @@
+{
+  "utc": "2026-11-19T09:53:32.354842+00:00",
+  "awake_seconds": 1050.3493615420302,
+  "remaining_seconds": 11549.650633124984,
+  "free_bytes": 99123200000,
+  "status": "FROZEN_BEFORE_PILOT",
+  "choice": "G-HINT",
+  "protocol": {
+    "path": "results/repairguide_1462_20261119/DIAGNOSTIC_PROTOCOL.md",
+    "bytes": 4000,
+    "sha256": "6b29cbea515bcc16759d06a652a2357e30d423d80fd96e9e50352048afa4d42e"
+  },
+  "checks": {
+    "path": "results/repairguide_1462_20261119/STAGE1.json",
+    "bytes": 5766,
+    "sha256": "f8f0b55a83123d449c4ba05e498e94a89bd438bd0f003ad15137a23d2b75cd07"
+  },
+  "benchmark_seal": {
+    "path": "results/repairguide_1462_20261119/BASELINE_SEAL.json",
+    "bytes": 14866,
+    "sha256": "9ea8e607af63a769580ebac57c9035e661bcc17b9741b9390567ee3b74abbe76"
+  },
+  "panel_pins": {
+    "path": "results/repairguide_1462_20261119/STAGE0.json",
+    "bytes": 26278,
+    "sha256": "07327e58338dfe2b952ab0d476b718e94e0b7faf39723131f16c7d0dba75b601"
+  },
+  "implementation": [
+    {
+      "path": "scripts/rg1462_bench.py",
+      "bytes": 7442,
+      "sha256": "bd339a886a4ac3d1bb552899f6176209f598f09710a6bd391fffd49c898ad588"
+    },
+    {
+      "path": "scripts/rg1462_checks.py",
+      "bytes": 4236,
+      "sha256": "cc88674225a9ea6776dfd821d91e8deb2ce05ba98f564b6e6c483173a5639bad"
+    },
+    {
+      "path": "scripts/rg1462_child.py",
+      "bytes": 7346,
+      "sha256": "f124c749aecfcff319a00e34c8259965661028dacbe35131f9ab38f50bcda38c"
+    },
+    {
+      "path": "scripts/rg1462_common.py",
+      "bytes": 1058,
+      "sha256": "1b6cef1796ef158409c1bc8f9e76373654391b5f3bdcf260c0b4bc2d6dbe95cf"
+    },
+    {
+      "path": "scripts/rg1462_guide.py",
+      "bytes": 7043,
+      "sha256": "775e5b13c925ae19bbe6cfdc919384968dd64ec3266a6ece4ef379e8a01758fb"
+    },
+    {
+      "path": "scripts/rg1462_run.py",
+      "bytes": 13769,
+      "sha256": "3c302994c5f6cc56faf7ae5ca7ecbb59f303588c67fe4929c7dbd48c3704d5ff"
+    },
+    {
+      "path": "scripts/rg1462_search.py",
+      "bytes": 6558,
+      "sha256": "c40cdc497dbcafb6367a1d6f95ed824ae44969b900b6ac118760ff6c065e4344"
+    },
+    {
+      "path": "scripts/rg1462_splice.py",
+      "bytes": 1208,
+      "sha256": "a1bf2edbe1756a635e5e320f6e9395eec367b471e21fc16f4c339d1248cba6de"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.15",
+    "ortools": "9.15.6755",
+    "numpy": "2.5.4"
+  },
+  "budgets": {
+    "pilot": 600,
+    "panel": 1200,
+    "awake": 12600,
+    "workers": 2,
+    "cp_workers": 1,
+    "rss_bytes": 4294967296,
+    "free_disk_bytes": 6442450944
+  },
+  "seed": 144203
+}
