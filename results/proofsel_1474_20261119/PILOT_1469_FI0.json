@@ -1,0 +1,128 @@
+{
+  "awake_seconds": 1373.3705386464717,
+  "case": {
+    "full": {
+      "C1": "abstain",
+      "C1_P_pick": {
+        "exact_messages": 9,
+        "rank": 1,
+        "text_sha256": "456c4957975d41e71bc0e406c7ca23da0740dd2aa170b44519a28af74127670e",
+        "witness": {
+          "bytes": 18304,
+          "path": "generated/pf1474/pilot/1469_fi0/full/C1-P.json",
+          "sha256": "68fe659f482af62295404181cfd8640efa93916bbe83514e99096d34bf76bea0"
+        }
+      },
+      "C1_pick": null,
+      "attempts": [
+        {
+          "candidate_sha256": "456c4957975d41e71bc0e406c7ca23da0740dd2aa170b44519a28af74127670e",
+          "child": {
+            "bytes": 1156,
+            "path": "generated/pf1474/pilot/1469_fi0/full/proof_1/child.json",
+            "sha256": "d096ae38ceaa8606329053015271b2fe3d321dd4eaea77a56fb1d4e7d3812689"
+          },
+          "cnf": {
+            "clauses": 3978631,
+            "literals": 11857443,
+            "variables": 520505
+          },
+          "distance": null,
+          "peak_rss_bytes": 1997537280,
+          "pure": {
+            "clauses": 3955773,
+            "literals": 11800051,
+            "variables": 508808
+          },
+          "rank": 1,
+          "result": {
+            "bytes": 1770,
+            "path": "generated/pf1474/pilot/1469_fi0/full/proof_1/result.json",
+            "sha256": "78d1cfdca5c2b5b1effd39c4c0e761c15ef3ef95941816e461ab70b15e2593bd"
+          },
+          "seconds": 38.978321208036505,
+          "solver_seconds": 38.24682245904114,
+          "status": "UNSAT",
+          "watchdog": null
+        }
+      ],
+      "correct": 1027,
+      "count": 1,
+      "reencrypted_messages": 9,
+      "residuals": [],
+      "source": {
+        "archive_retained_only": false,
+        "available": 1,
+        "eligible": 1,
+        "files": [
+          {
+            "bytes": 166,
+            "path": "generated/fe1469/panel/solver/fi0/native.json.certificates.jsonl",
+            "sha256": "f32eec98879eecddc3e70a21b14e84a78711a2d77250b982e01c2e8925302eaf"
+          },
+          {
+            "bytes": 5100,
+            "path": "generated/fe1469/panel/solver/fi0/native.json.alltexts.jsonl",
+            "sha256": "e84fb7e0a4129603858ef16c466ef7bf2ee9d77efc1bc71759d979009f8b327a"
+          }
+        ],
+        "native": {
+          "bytes": 8846,
+          "path": "generated/fe1469/panel/solver/fi0/native.json",
+          "sha256": "7628878d72a9cd4636522bd5179cd31584725fea55c4bc1a99c7ccbf59331344"
+        },
+        "packet": {
+          "bytes": 22223,
+          "path": "generated/pf1474/pilot/1469_fi0.packet.json",
+          "sha256": "986754923fb332a60bec85f1f4308946f1ee8e878d215d2b53b6809de5e1069c"
+        },
+        "retained_only": false,
+        "watchdog": null
+      },
+      "status": "PROVED"
+    },
+    "name": "1469_fi0",
+    "removed": 1,
+    "truth_removed": {
+      "C1": "abstain",
+      "C1_P_pick": null,
+      "C1_pick": null,
+      "attempts": [],
+      "count": 0,
+      "source": {
+        "archive_retained_only": false,
+        "available": 1,
+        "eligible": 1,
+        "files": [
+          {
+            "bytes": 166,
+            "path": "generated/fe1469/panel/solver/fi0/native.json.certificates.jsonl",
+            "sha256": "f32eec98879eecddc3e70a21b14e84a78711a2d77250b982e01c2e8925302eaf"
+          },
+          {
+            "bytes": 5100,
+            "path": "generated/fe1469/panel/solver/fi0/native.json.alltexts.jsonl",
+            "sha256": "e84fb7e0a4129603858ef16c466ef7bf2ee9d77efc1bc71759d979009f8b327a"
+          }
+        ],
+        "native": {
+          "bytes": 8846,
+          "path": "generated/fe1469/panel/solver/fi0/native.json",
+          "sha256": "7628878d72a9cd4636522bd5179cd31584725fea55c4bc1a99c7ccbf59331344"
+        },
+        "packet": {
+          "bytes": 22223,
+          "path": "generated/pf1474/pilot/1469_fi0.packet.json",
+          "sha256": "986754923fb332a60bec85f1f4308946f1ee8e878d215d2b53b6809de5e1069c"
+        },
+        "retained_only": false,
+        "watchdog": null
+      },
+      "status": "EMPTY"
+    }
+  },
+  "free_bytes": 86835200000,
+  "remaining_seconds": 11226.629461353528,
+  "status": "PROVED",
+  "utc": "2026-11-19T16:29:09.375704+00:00"
+}
