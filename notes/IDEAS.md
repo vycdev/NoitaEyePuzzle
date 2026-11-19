@@ -1,3 +1,23 @@
+## Daily summary — November 19, 2026, step 1455
+
+We tried to learn where each letter reads from the deck while also learning how the cards move.
+The solver matched every possible answer on thirty-two small practice puzzles.
+On both larger practice puzzles with the reader positions hidden, it found no complete candidate and fixed only the starting position we had set.
+Giving the solver the reader positions let it recover all 1,027 letters of an English practice puzzle and reproduce all nine encrypted messages.
+Next we will test whether following repeated cards helps the solver reach a complete guess with the reader positions hidden.
+
+<!-- BEGIN_READSAT_1455 -->
+## Step 1455 · READSAT
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1455-EXACT | Joint clauses preserve the full legal solution set over reader layouts, and clamping preserves the stock solver. | CONTROL PASS. All 32 seven-card sets matched 5,702 legal keys in aggregate. A deliberately wrong rule lost one key. Clamped en0 matched stock clause order and counters for 14 chunks. |
+| 1455-PILOT | Joint learning makes a complete candidate or steadily fixes readers at 7/16 known text. | NOTHING. Free en0 and random en0 processed 2,019,451 and 2,045,990 conflicts with no complete proposals and only the anchor fixed. Both C1 results abstained. |
+| 1455-C1 | The unchanged C1 selector recovers at least 98 percent of opened practice text with legal replay. | Supplied en0 passed at 1,027/1,027, guarded R0, 213 certificates. The free pilot stopped the panel, including the timed null and SHUFFLED. |
+
+[Report](READSAT_20261119.md) · [Receipts](../results/readsat_1455_20261119/)
+<!-- END_READSAT_1455 -->
+
 ## Daily summary — November 19, 2026, steps 1452 and 1454
 
 We tested whether the solver could learn where each letter reads from the deck.

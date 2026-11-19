@@ -1,5 +1,7 @@
 # Noita Eye Messages
 
+**READSAT, step 1455.** At 7/16 known text, the supplied-reader clause run recovered all 1,027 characters of an opened English practice puzzle. The two free-reader pilots found no complete candidate and fixed only the anchor. [Report](notes/READSAT_20261119.md)
+
 **Hidden reader positions, steps 1452 and 1454.** The free-reader pilot recovered no complete text. The follow-up removed at most 4.93 bits of layout uncertainty, and only one of six cases ranked at least 14 true reader positions in the top three. [READERS716](notes/READERS716_20261119.md) · [READVOTE](notes/READVOTE_20261119.md)
 
 <!-- BEGIN_WORDLAZY_1432 -->
@@ -47,6 +49,8 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-19 / 1455|L1249, names and readers unknown, 29 cards|7/16 (449/1,027)|0/2 pilot certificates, C1 abstained twice, no full reader layout|600 s per pilot|
+|2026-11-19 / 1455|L1249, names unknown, readers supplied, 29 cards|7/16 (449/1,027)|en0 C1 1,027/1,027, exact replay of all nine messages|600 s|
 |2026-11-18 / 1432|L1249 lazy word engine, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|C1 0/4 at ≥98%. The shuffle stayed clean.|1,800 s per plant|
 |2026-11-18 / 1431|L1249 word search, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|5/8 word pilot missed 98%. 3/8 panel unrun.|1,800 s per planned plant|
 |2026-11-18 / 1430|L1249 gap-fill, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|0/4 eligible for continuation. Recovery panel unrun.|565 s cap per practice control|
