@@ -1,0 +1,88 @@
+{
+  "utc": "2026-11-19T15:17:00.393078+00:00",
+  "awake_seconds": 1108.3865342909703,
+  "remaining_seconds": 11491.613449000055,
+  "free_bytes": 90521600000,
+  "status": "PASS",
+  "n": 7,
+  "rungs": {
+    "A": {
+      "rows": 176,
+      "types": {
+        "identity": 1,
+        "3-cycle": 70,
+        "two swaps": 105
+      },
+      "membership_equal": true,
+      "counts": {
+        "variables": 318,
+        "clauses": 696,
+        "literals": 1746
+      }
+    },
+    "B": {
+      "rows": 197,
+      "types": {
+        "identity": 1,
+        "swap": 21,
+        "3-cycle": 70,
+        "two swaps": 105
+      },
+      "membership_equal": true,
+      "counts": {
+        "variables": 268,
+        "clauses": 1215,
+        "literals": 3016
+      }
+    },
+    "C": {
+      "rows": 407,
+      "types": {
+        "identity": 1,
+        "swap": 21,
+        "3-cycle": 70,
+        "two swaps": 105,
+        "4-cycle": 210
+      },
+      "membership_equal": true,
+      "counts": {
+        "variables": 328,
+        "clauses": 1615,
+        "literals": 4122
+      }
+    }
+  },
+  "output": {
+    "path": "generated/w4l1473/outputs/catalogue7.json",
+    "bytes": 917,
+    "sha256": "32e590dc8a3defcb830a7136c34afbb78255e1beb7ce626e3b5cd0935edff652"
+  },
+  "child": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/w4l1473_checks.py",
+      "catalogue",
+      "generated/w4l1473/outputs/catalogue7.json"
+    ],
+    "launched_utc": "2026-11-19T15:16:57.748061+00:00",
+    "free_bytes_before": 90521600000,
+    "budget_seconds": 180,
+    "awake_seconds": 2.6417556250235066,
+    "watchdog": null,
+    "peak_rss_bytes": 111542272,
+    "returncode": 0,
+    "reaped": true,
+    "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+    "rss_trace": {
+      "path": "generated/w4l1473/outputs/catalogue7.rss.json",
+      "bytes": 141,
+      "sha256": "19b5e6f9ccf5d41f30f2c204258a677b71234f6bea25562e299ccbe34ad48642"
+    },
+    "log": {
+      "path": "generated/w4l1473/outputs/catalogue7.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

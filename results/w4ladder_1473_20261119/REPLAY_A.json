@@ -1,0 +1,65 @@
+{
+  "utc": "2026-11-19T15:31:23.508455+00:00",
+  "awake_seconds": 1971.4972269579303,
+  "remaining_seconds": 10628.502765625017,
+  "free_bytes": 89702400000,
+  "status": "PASS",
+  "output": {
+    "path": "generated/w4l1473/outputs/replay_A.json",
+    "bytes": 11947727,
+    "sha256": "1423e3a4c94274cec221dfa57479d1f6d00f45d04b111596f554b4b8275346a6"
+  },
+  "child": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/w4l1473_engine.py",
+      "solve",
+      "generated/cl1466/inputs/en1.json",
+      "generated/w4l1473/inputs/replay.root.json",
+      "generated/w4l1473/outputs/replay_A.json",
+      "626131.470797541",
+      "400",
+      "624332.270797541",
+      "--move-types",
+      "A"
+    ],
+    "launched_utc": "2026-11-19T15:16:57.737578+00:00",
+    "free_bytes_before": 90521600000,
+    "budget_seconds": 1800,
+    "awake_seconds": 848.08156099997,
+    "watchdog": null,
+    "peak_rss_bytes": 1278066688,
+    "returncode": 0,
+    "reaped": true,
+    "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+    "rss_trace": {
+      "path": "generated/w4l1473/outputs/replay_A.rss.json",
+      "bytes": 38032,
+      "sha256": "2b981440763a2d33f6412dacbe2ea093b2b05a4309cf9d65dd4c91bd8bbf1bcc"
+    },
+    "log": {
+      "path": "generated/w4l1473/outputs/replay_A.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 400,
+  "C1": {
+    "correct": 1027,
+    "equivalent": true,
+    "residual_positions": [],
+    "exact_messages": 9,
+    "sources": [
+      "L1249"
+    ],
+    "text_sha256": "6873958fef8786a66f5917107a1796717b2aee08c21e09f77a8f078aff7f1df1"
+  },
+  "byte_identical_ordered_texts": true,
+  "exact_replays": 3600,
+  "initial_cnf": {
+    "variables": 144232,
+    "clauses": 1037602,
+    "literals": 3095614
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "utc": "2026-11-19T15:17:36.735621+00:00",
+  "awake_seconds": 1144.7288738749921,
+  "remaining_seconds": 11455.271115917014,
+  "free_bytes": 90521600000,
+  "status": "PASS",
+  "known": 449,
+  "rss_bytes": 285065216,
+  "peak_rss_bytes": 285065216,
+  "load_seconds": 4.4996341249207035,
+  "counts": {
+    "variables": 155389,
+    "clauses": 1141380,
+    "literals": 3433551
+  },
+  "families": {
+    "key_and_root": {
+      "variables": 58275,
+      "clauses": 149495,
+      "literals": 377357
+    },
+    "prefix_deck": {
+      "variables": 38147,
+      "clauses": 22835,
+      "literals": 114169
+    },
+    "prefix_transport": {
+      "variables": 44685,
+      "clauses": 775130,
+      "literals": 2446909
+    },
+    "move_factorization": {
+      "variables": 11015,
+      "clauses": 166188,
+      "literals": 408772
+    },
+    "suffix_transport": {
+      "variables": 2790,
+      "clauses": 25815,
+      "literals": 82285
+    },
+    "emissions": {
+      "variables": 477,
+      "clauses": 1917,
+      "literals": 4059
+    }
+  },
+  "topology": {
+    "prefix_decks": 290,
+    "prefix_states": 332,
+    "prefix_links": 289,
+    "compact_direct_links": 19,
+    "compact_swap_links": 279,
+    "emissions": 349,
+    "suffix_links": 9
+  },
+  "output": {
+    "path": "generated/w4l1473/outputs/profile_A.json",
+    "bytes": 1081,
+    "sha256": "a7811bca888b44d779adc803b0b1ebc963d660dabd6e042d94915cd0cfd4a754"
+  },
+  "child": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/w4l1473_checks.py",
+      "profile",
+      "A",
+      "generated/w4l1473/inputs/row_and_profile_A.json",
+      "generated/w4l1473/inputs/row_and_profile_A.root.json",
+      "generated/w4l1473/outputs/profile_A.json"
+    ],
+    "launched_utc": "2026-11-19T15:17:29.803598+00:00",
+    "free_bytes_before": 90521600000,
+    "budget_seconds": 180,
+    "awake_seconds": 6.928230541059747,
+    "watchdog": null,
+    "peak_rss_bytes": 285065216,
+    "returncode": 0,
+    "reaped": true,
+    "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+    "rss_trace": {
+      "path": "generated/w4l1473/outputs/profile_A.rss.json",
+      "bytes": 292,
+      "sha256": "f6a182f461c6b010f18764cd4e03937a42dbd14424e6c2841db592a03a015c85"
+    },
+    "log": {
+      "path": "generated/w4l1473/outputs/profile_A.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

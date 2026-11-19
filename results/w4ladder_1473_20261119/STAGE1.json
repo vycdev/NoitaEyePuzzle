@@ -1,0 +1,1348 @@
+{
+  "utc": "2026-11-19T15:31:23.510754+00:00",
+  "awake_seconds": 1971.4995168750174,
+  "remaining_seconds": 10628.500479834038,
+  "free_bytes": 89702400000,
+  "status": "PASS",
+  "replay": {
+    "output": {
+      "path": "generated/w4l1473/outputs/replay_A.json",
+      "bytes": 11947727,
+      "sha256": "1423e3a4c94274cec221dfa57479d1f6d00f45d04b111596f554b4b8275346a6"
+    },
+    "child": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/w4l1473_engine.py",
+        "solve",
+        "generated/cl1466/inputs/en1.json",
+        "generated/w4l1473/inputs/replay.root.json",
+        "generated/w4l1473/outputs/replay_A.json",
+        "626131.470797541",
+        "400",
+        "624332.270797541",
+        "--move-types",
+        "A"
+      ],
+      "launched_utc": "2026-11-19T15:16:57.737578+00:00",
+      "free_bytes_before": 90521600000,
+      "budget_seconds": 1800,
+      "awake_seconds": 848.08156099997,
+      "watchdog": null,
+      "peak_rss_bytes": 1278066688,
+      "returncode": 0,
+      "reaped": true,
+      "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+      "rss_trace": {
+        "path": "generated/w4l1473/outputs/replay_A.rss.json",
+        "bytes": 38032,
+        "sha256": "2b981440763a2d33f6412dacbe2ea093b2b05a4309cf9d65dd4c91bd8bbf1bcc"
+      },
+      "log": {
+        "path": "generated/w4l1473/outputs/replay_A.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 400,
+    "C1": {
+      "correct": 1027,
+      "equivalent": true,
+      "residual_positions": [],
+      "exact_messages": 9,
+      "sources": [
+        "L1249"
+      ],
+      "text_sha256": "6873958fef8786a66f5917107a1796717b2aee08c21e09f77a8f078aff7f1df1"
+    },
+    "byte_identical_ordered_texts": true,
+    "exact_replays": 3600,
+    "initial_cnf": {
+      "variables": 144232,
+      "clauses": 1037602,
+      "literals": 3095614
+    }
+  },
+  "tests": {
+    "catalogue7": {
+      "status": "PASS",
+      "n": 7,
+      "rungs": {
+        "A": {
+          "rows": 176,
+          "types": {
+            "identity": 1,
+            "3-cycle": 70,
+            "two swaps": 105
+          },
+          "membership_equal": true,
+          "counts": {
+            "variables": 318,
+            "clauses": 696,
+            "literals": 1746
+          }
+        },
+        "B": {
+          "rows": 197,
+          "types": {
+            "identity": 1,
+            "swap": 21,
+            "3-cycle": 70,
+            "two swaps": 105
+          },
+          "membership_equal": true,
+          "counts": {
+            "variables": 268,
+            "clauses": 1215,
+            "literals": 3016
+          }
+        },
+        "C": {
+          "rows": 407,
+          "types": {
+            "identity": 1,
+            "swap": 21,
+            "3-cycle": 70,
+            "two swaps": 105,
+            "4-cycle": 210
+          },
+          "membership_equal": true,
+          "counts": {
+            "variables": 328,
+            "clauses": 1615,
+            "literals": 4122
+          }
+        }
+      },
+      "output": {
+        "path": "generated/w4l1473/outputs/catalogue7.json",
+        "bytes": 917,
+        "sha256": "32e590dc8a3defcb830a7136c34afbb78255e1beb7ce626e3b5cd0935edff652"
+      },
+      "child": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/w4l1473_checks.py",
+          "catalogue",
+          "generated/w4l1473/outputs/catalogue7.json"
+        ],
+        "launched_utc": "2026-11-19T15:16:57.748061+00:00",
+        "free_bytes_before": 90521600000,
+        "budget_seconds": 180,
+        "awake_seconds": 2.6417556250235066,
+        "watchdog": null,
+        "peak_rss_bytes": 111542272,
+        "returncode": 0,
+        "reaped": true,
+        "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+        "rss_trace": {
+          "path": "generated/w4l1473/outputs/catalogue7.rss.json",
+          "bytes": 141,
+          "sha256": "19b5e6f9ccf5d41f30f2c204258a677b71234f6bea25562e299ccbe34ad48642"
+        },
+        "log": {
+          "path": "generated/w4l1473/outputs/catalogue7.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "toys": {
+      "status": "PASS",
+      "seed": 1471007,
+      "toys": 24,
+      "cases": [
+        {
+          "trial": 0,
+          "keys": 422,
+          "trials": 43056,
+          "texts": 50,
+          "both_rows_unknown": true
+        },
+        {
+          "trial": 1,
+          "keys": 1,
+          "trials": 7176,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 2,
+          "keys": 23,
+          "trials": 7176,
+          "texts": 9,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 3,
+          "keys": 1,
+          "trials": 7176,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 4,
+          "keys": 3,
+          "trials": 7176,
+          "texts": 3,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 5,
+          "keys": 1,
+          "trials": 3456,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 6,
+          "keys": 20,
+          "trials": 20736,
+          "texts": 19,
+          "both_rows_unknown": true
+        },
+        {
+          "trial": 7,
+          "keys": 1,
+          "trials": 3456,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 8,
+          "keys": 1,
+          "trials": 3456,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 9,
+          "keys": 1,
+          "trials": 7176,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 10,
+          "keys": 5,
+          "trials": 7176,
+          "texts": 5,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 11,
+          "keys": 1,
+          "trials": 3456,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 12,
+          "keys": 144,
+          "trials": 89401,
+          "texts": 73,
+          "both_rows_unknown": true
+        },
+        {
+          "trial": 13,
+          "keys": 2,
+          "trials": 7176,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 14,
+          "keys": 1,
+          "trials": 7176,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 15,
+          "keys": 20,
+          "trials": 3456,
+          "texts": 10,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 16,
+          "keys": 48,
+          "trials": 3456,
+          "texts": 3,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 17,
+          "keys": 1,
+          "trials": 3456,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 18,
+          "keys": 34,
+          "trials": 43056,
+          "texts": 32,
+          "both_rows_unknown": true
+        },
+        {
+          "trial": 19,
+          "keys": 1,
+          "trials": 7176,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 20,
+          "keys": 11,
+          "trials": 7176,
+          "texts": 7,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 21,
+          "keys": 1,
+          "trials": 7176,
+          "texts": 1,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 22,
+          "keys": 27,
+          "trials": 3456,
+          "texts": 12,
+          "both_rows_unknown": false
+        },
+        {
+          "trial": 23,
+          "keys": 1,
+          "trials": 7176,
+          "texts": 1,
+          "both_rows_unknown": false
+        }
+      ],
+      "keys": 771,
+      "texts": 236,
+      "three_way_equality": true,
+      "output": {
+        "path": "generated/w4l1473/outputs/toys.json",
+        "bytes": 3069,
+        "sha256": "47b231c03243bb096a4343e3d0a10e22dec206d061e397cc05352977f145817c"
+      },
+      "child": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/w4l1473_checks.py",
+          "toys",
+          "generated/w4l1473/outputs/toys.json"
+        ],
+        "launched_utc": "2026-11-19T15:17:00.394451+00:00",
+        "free_bytes_before": 90521600000,
+        "budget_seconds": 300,
+        "awake_seconds": 20.606922916020267,
+        "watchdog": null,
+        "peak_rss_bytes": 119160832,
+        "returncode": 0,
+        "reaped": true,
+        "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+        "rss_trace": {
+          "path": "generated/w4l1473/outputs/toys.rss.json",
+          "bytes": 889,
+          "sha256": "f74f4c0b087c008bb7312559904866e7f2939945d7ea59aa0f9ca35216a3dea4"
+        },
+        "log": {
+          "path": "generated/w4l1473/outputs/toys.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "A": {
+      "input": {
+        "rung": "A",
+        "language": "en",
+        "source": {
+          "source_id": "PG:77959",
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/freshgate716c_1412_20261118/generated/sources/en1_body.txt",
+          "bytes": 440328,
+          "sha256": "46bbc9b9818983796f254d423161b96a4fb882bc2d397d1a08fb04d27e4a8657"
+        },
+        "text_seed": 14730001,
+        "key_seed": 10000014730001,
+        "attempts": [
+          1,
+          8,
+          89,
+          390,
+          81,
+          509,
+          161,
+          64,
+          65,
+          442,
+          133,
+          83,
+          73,
+          119,
+          3,
+          78,
+          251,
+          414,
+          52,
+          158,
+          724,
+          571,
+          84,
+          283,
+          292,
+          81,
+          111
+        ],
+        "draw_offsets": [
+          269416,
+          29108,
+          96112,
+          407241,
+          261100,
+          46514,
+          417051,
+          168700,
+          198318,
+          296713,
+          236357,
+          261430,
+          85137,
+          263376
+        ],
+        "types": {
+          "identity": 1,
+          "two swaps": 24,
+          "3-cycle": 2
+        },
+        "packet": {
+          "path": "generated/w4l1473/inputs/row_and_profile_A.json",
+          "bytes": 22139,
+          "sha256": "99c2d84c2d8837474612282fe2f960d15f65c4e3c98d74b716f6ce15fe69455b"
+        },
+        "answer": {
+          "path": "generated/w4l1473/answers/row_and_profile_A.json",
+          "bytes": 18126,
+          "sha256": "427a481e1dcf96427ec9a941c9f887465ecce23af4e8afe59e53ca59ddf345c1"
+        },
+        "text_sha256": "43ef51b5bf2e4f382f2177e504383bfd7e663a5fe1fbe88afdda1b3caf422bc7",
+        "round_trip_messages": 9
+      },
+      "root": {
+        "path": "generated/w4l1473/inputs/row_and_profile_A.root.json",
+        "bytes": 100287,
+        "sha256": "bb5898bed72e09bae3f108eef8cff2fd789f207ed6523b7ba0aeb7cbfa15b54d"
+      },
+      "root_child": {
+        "command": [
+          "generated/w4l1473/root_legacy",
+          "generated/w4l1473/inputs/row_and_profile_A.root.txt",
+          "generated/w4l1473/inputs/row_and_profile_A.root.json",
+          "root",
+          "generated/w4l1473/inputs/row_and_profile_A.readers.txt"
+        ],
+        "launched_utc": "2026-11-19T15:17:21.242148+00:00",
+        "free_bytes_before": 90521600000,
+        "budget_seconds": 90,
+        "awake_seconds": 0.21387154201511294,
+        "watchdog": null,
+        "peak_rss_bytes": 127614976,
+        "returncode": 0,
+        "reaped": true,
+        "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+        "rss_trace": {
+          "path": "generated/w4l1473/outputs/root_row_and_profile_A.rss.json",
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "log": {
+          "path": "generated/w4l1473/outputs/root_row_and_profile_A.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "rows": {
+        "status": "PASS",
+        "known": 449,
+        "rss_bytes": 236355584,
+        "peak_rss_bytes": 236355584,
+        "load_seconds": 5.739991000038572,
+        "counts": {
+          "variables": 276777,
+          "clauses": 1584786,
+          "literals": 4213999
+        },
+        "families": {
+          "key_and_root": {
+            "variables": 2466,
+            "clauses": 4873,
+            "literals": 11311
+          },
+          "emissions": {
+            "clauses": 122482,
+            "literals": 259074,
+            "variables": 30634
+          },
+          "suffix_transport": {
+            "variables": 176535,
+            "clauses": 982885,
+            "literals": 2938760
+          },
+          "suffix_route": {
+            "variables": 67142,
+            "clauses": 474546,
+            "literals": 1004854
+          }
+        },
+        "topology": {
+          "prefix_decks": 1,
+          "prefix_states": 332,
+          "prefix_links": 0,
+          "emissions": 918,
+          "collapsed_suffix_links": 9,
+          "compact_swap_links": 569,
+          "mux_routes": 569,
+          "suffix_links": 569
+        },
+        "text_sha256": "43ef51b5bf2e4f382f2177e504383bfd7e663a5fe1fbe88afdda1b3caf422bc7",
+        "characters": 1027,
+        "messages": 9,
+        "names_supplied": false,
+        "output": {
+          "path": "generated/w4l1473/outputs/rows_A.json",
+          "bytes": 1042,
+          "sha256": "b15ff349989b0fe3d45fa2c25708fbc5c4e7871bd3b83f97e8f96bdb5368066d"
+        },
+        "child": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/w4l1473_checks.py",
+            "rows",
+            "A",
+            "generated/w4l1473/inputs/row_and_profile_A.json",
+            "generated/w4l1473/answers/row_and_profile_A.json",
+            "generated/w4l1473/outputs/rows_A.json"
+          ],
+          "launched_utc": "2026-11-19T15:17:21.470176+00:00",
+          "free_bytes_before": 90521600000,
+          "budget_seconds": 180,
+          "awake_seconds": 8.328868334065191,
+          "watchdog": null,
+          "peak_rss_bytes": 258146304,
+          "returncode": 0,
+          "reaped": true,
+          "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+          "rss_trace": {
+            "path": "generated/w4l1473/outputs/rows_A.rss.json",
+            "bytes": 342,
+            "sha256": "cb195d5a3498e6847f085f34c5050c9c1ff574543b61c2467a3e1d5eca448378"
+          },
+          "log": {
+            "path": "generated/w4l1473/outputs/rows_A.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "profile": {
+        "status": "PASS",
+        "known": 449,
+        "rss_bytes": 285065216,
+        "peak_rss_bytes": 285065216,
+        "load_seconds": 4.4996341249207035,
+        "counts": {
+          "variables": 155389,
+          "clauses": 1141380,
+          "literals": 3433551
+        },
+        "families": {
+          "key_and_root": {
+            "variables": 58275,
+            "clauses": 149495,
+            "literals": 377357
+          },
+          "prefix_deck": {
+            "variables": 38147,
+            "clauses": 22835,
+            "literals": 114169
+          },
+          "prefix_transport": {
+            "variables": 44685,
+            "clauses": 775130,
+            "literals": 2446909
+          },
+          "move_factorization": {
+            "variables": 11015,
+            "clauses": 166188,
+            "literals": 408772
+          },
+          "suffix_transport": {
+            "variables": 2790,
+            "clauses": 25815,
+            "literals": 82285
+          },
+          "emissions": {
+            "variables": 477,
+            "clauses": 1917,
+            "literals": 4059
+          }
+        },
+        "topology": {
+          "prefix_decks": 290,
+          "prefix_states": 332,
+          "prefix_links": 289,
+          "compact_direct_links": 19,
+          "compact_swap_links": 279,
+          "emissions": 349,
+          "suffix_links": 9
+        },
+        "output": {
+          "path": "generated/w4l1473/outputs/profile_A.json",
+          "bytes": 1081,
+          "sha256": "a7811bca888b44d779adc803b0b1ebc963d660dabd6e042d94915cd0cfd4a754"
+        },
+        "child": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/w4l1473_checks.py",
+            "profile",
+            "A",
+            "generated/w4l1473/inputs/row_and_profile_A.json",
+            "generated/w4l1473/inputs/row_and_profile_A.root.json",
+            "generated/w4l1473/outputs/profile_A.json"
+          ],
+          "launched_utc": "2026-11-19T15:17:29.803598+00:00",
+          "free_bytes_before": 90521600000,
+          "budget_seconds": 180,
+          "awake_seconds": 6.928230541059747,
+          "watchdog": null,
+          "peak_rss_bytes": 285065216,
+          "returncode": 0,
+          "reaped": true,
+          "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+          "rss_trace": {
+            "path": "generated/w4l1473/outputs/profile_A.rss.json",
+            "bytes": 292,
+            "sha256": "f6a182f461c6b010f18764cd4e03937a42dbd14424e6c2841db592a03a015c85"
+          },
+          "log": {
+            "path": "generated/w4l1473/outputs/profile_A.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      }
+    },
+    "B": {
+      "input": {
+        "rung": "B",
+        "language": "en",
+        "source": {
+          "source_id": "PG:77959",
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/freshgate716c_1412_20261118/generated/sources/en1_body.txt",
+          "bytes": 440328,
+          "sha256": "46bbc9b9818983796f254d423161b96a4fb882bc2d397d1a08fb04d27e4a8657"
+        },
+        "text_seed": 14730001,
+        "key_seed": 10000014730001,
+        "attempts": [
+          1,
+          8,
+          89,
+          390,
+          81,
+          509,
+          161,
+          64,
+          65,
+          442,
+          133,
+          83,
+          73,
+          119,
+          3,
+          78,
+          251,
+          414,
+          52,
+          158,
+          724,
+          571,
+          84,
+          283,
+          292,
+          81,
+          111
+        ],
+        "draw_offsets": [
+          269416,
+          29108,
+          96112,
+          407241,
+          261100,
+          46514,
+          417051,
+          168700,
+          198318,
+          296713,
+          236357,
+          261430,
+          85137,
+          263376
+        ],
+        "types": {
+          "identity": 1,
+          "two swaps": 24,
+          "3-cycle": 2
+        },
+        "packet": {
+          "path": "generated/w4l1473/inputs/row_and_profile_B.json",
+          "bytes": 22139,
+          "sha256": "99c2d84c2d8837474612282fe2f960d15f65c4e3c98d74b716f6ce15fe69455b"
+        },
+        "answer": {
+          "path": "generated/w4l1473/answers/row_and_profile_B.json",
+          "bytes": 18126,
+          "sha256": "427a481e1dcf96427ec9a941c9f887465ecce23af4e8afe59e53ca59ddf345c1"
+        },
+        "text_sha256": "43ef51b5bf2e4f382f2177e504383bfd7e663a5fe1fbe88afdda1b3caf422bc7",
+        "round_trip_messages": 9
+      },
+      "root": {
+        "path": "generated/w4l1473/inputs/row_and_profile_B.root.json",
+        "bytes": 100287,
+        "sha256": "558da7677feb5cce199122d04131e8466013e11d7eb5b1317f64bb1e7a54fee4"
+      },
+      "root_child": {
+        "command": [
+          "generated/w4l1473/root_with_swaps",
+          "generated/w4l1473/inputs/row_and_profile_B.root.txt",
+          "generated/w4l1473/inputs/row_and_profile_B.root.json",
+          "root",
+          "generated/w4l1473/inputs/row_and_profile_B.readers.txt"
+        ],
+        "launched_utc": "2026-11-19T15:17:36.965786+00:00",
+        "free_bytes_before": 90521600000,
+        "budget_seconds": 90,
+        "awake_seconds": 0.7834162910003215,
+        "watchdog": null,
+        "peak_rss_bytes": 128483328,
+        "returncode": 0,
+        "reaped": true,
+        "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+        "rss_trace": {
+          "path": "generated/w4l1473/outputs/root_row_and_profile_B.rss.json",
+          "bytes": 44,
+          "sha256": "825a47a9a4ffe2ada242b34c1044068680726355e273d5df9eab42140b047aaf"
+        },
+        "log": {
+          "path": "generated/w4l1473/outputs/root_row_and_profile_B.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "rows": {
+        "status": "PASS",
+        "known": 449,
+        "rss_bytes": 237682688,
+        "peak_rss_bytes": 237682688,
+        "load_seconds": 5.703916584025137,
+        "counts": {
+          "variables": 276885,
+          "clauses": 1585002,
+          "literals": 4214458
+        },
+        "families": {
+          "key_and_root": {
+            "variables": 1,
+            "clauses": 1,
+            "literals": 1
+          },
+          "name_permutation": {
+            "variables": 2465,
+            "clauses": 4872,
+            "literals": 11310
+          },
+          "move_type_channel": {
+            "variables": 108,
+            "clauses": 216,
+            "literals": 459
+          },
+          "emissions": {
+            "clauses": 122482,
+            "literals": 259074,
+            "variables": 30634
+          },
+          "suffix_transport": {
+            "variables": 176535,
+            "clauses": 982885,
+            "literals": 2938760
+          },
+          "suffix_route": {
+            "variables": 67142,
+            "clauses": 474546,
+            "literals": 1004854
+          }
+        },
+        "topology": {
+          "prefix_decks": 1,
+          "prefix_states": 332,
+          "prefix_links": 0,
+          "emissions": 918,
+          "collapsed_suffix_links": 9,
+          "compact_swap_links": 569,
+          "mux_routes": 569,
+          "suffix_links": 569
+        },
+        "text_sha256": "43ef51b5bf2e4f382f2177e504383bfd7e663a5fe1fbe88afdda1b3caf422bc7",
+        "characters": 1027,
+        "messages": 9,
+        "names_supplied": false,
+        "output": {
+          "path": "generated/w4l1473/outputs/rows_B.json",
+          "bytes": 1239,
+          "sha256": "bd745a9537bb3ed000ab9f8f81cde93306ed3df63d387a2fc8982c66eb834603"
+        },
+        "child": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/w4l1473_checks.py",
+            "rows",
+            "B",
+            "generated/w4l1473/inputs/row_and_profile_B.json",
+            "generated/w4l1473/answers/row_and_profile_B.json",
+            "generated/w4l1473/outputs/rows_B.json"
+          ],
+          "launched_utc": "2026-11-19T15:17:37.766424+00:00",
+          "free_bytes_before": 90521600000,
+          "budget_seconds": 180,
+          "awake_seconds": 8.279276999994181,
+          "watchdog": null,
+          "peak_rss_bytes": 259309568,
+          "returncode": 0,
+          "reaped": true,
+          "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+          "rss_trace": {
+            "path": "generated/w4l1473/outputs/rows_B.rss.json",
+            "bytes": 341,
+            "sha256": "669d91f5bec49d3a86dce7e1426759136753888f44fbb17dc7414d0b83a14337"
+          },
+          "log": {
+            "path": "generated/w4l1473/outputs/rows_B.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "profile": {
+        "status": "PASS",
+        "known": 449,
+        "rss_bytes": 286638080,
+        "peak_rss_bytes": 286638080,
+        "load_seconds": 4.704226749949157,
+        "counts": {
+          "variables": 155358,
+          "clauses": 1210085,
+          "literals": 3562083
+        },
+        "families": {
+          "key_and_root": {
+            "variables": 1,
+            "clauses": 1,
+            "literals": 1
+          },
+          "name_permutation": {
+            "variables": 2124,
+            "clauses": 4194,
+            "literals": 9732
+          },
+          "move_permutation": {
+            "variables": 51909,
+            "clauses": 102498,
+            "literals": 237814
+          },
+          "move_support": {
+            "variables": 1421,
+            "clauses": 3380,
+            "literals": 7584
+          },
+          "prefix_deck": {
+            "variables": 38147,
+            "clauses": 22835,
+            "literals": 114169
+          },
+          "prefix_transport": {
+            "variables": 44685,
+            "clauses": 775130,
+            "literals": 2446909
+          },
+          "move_factorization": {
+            "variables": 13696,
+            "clauses": 206438,
+            "literals": 475361
+          },
+          "move_type_channel": {
+            "variables": 108,
+            "clauses": 67877,
+            "literals": 184169
+          },
+          "suffix_transport": {
+            "variables": 2790,
+            "clauses": 25815,
+            "literals": 82285
+          },
+          "emissions": {
+            "variables": 477,
+            "clauses": 1917,
+            "literals": 4059
+          }
+        },
+        "topology": {
+          "prefix_decks": 290,
+          "prefix_states": 332,
+          "prefix_links": 289,
+          "compact_direct_links": 19,
+          "compact_swap_links": 279,
+          "emissions": 349,
+          "suffix_links": 9
+        },
+        "output": {
+          "path": "generated/w4l1473/outputs/profile_B.json",
+          "bytes": 1486,
+          "sha256": "78045f8cca74f574be821f3414cc73f28df00c9ac4da3ed5d0f1377c613d0649"
+        },
+        "child": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/w4l1473_checks.py",
+            "profile",
+            "B",
+            "generated/w4l1473/inputs/row_and_profile_B.json",
+            "generated/w4l1473/inputs/row_and_profile_B.root.json",
+            "generated/w4l1473/outputs/profile_B.json"
+          ],
+          "launched_utc": "2026-11-19T15:17:46.049649+00:00",
+          "free_bytes_before": 90521600000,
+          "budget_seconds": 180,
+          "awake_seconds": 7.166486792033538,
+          "watchdog": null,
+          "peak_rss_bytes": 286638080,
+          "returncode": 0,
+          "reaped": true,
+          "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+          "rss_trace": {
+            "path": "generated/w4l1473/outputs/profile_B.rss.json",
+            "bytes": 293,
+            "sha256": "58d729694432927cd322efd8615a32f6a8cd3542e8fc6e9d6ecac503fa7a1860"
+          },
+          "log": {
+            "path": "generated/w4l1473/outputs/profile_B.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      }
+    },
+    "C": {
+      "input": {
+        "rung": "C",
+        "language": "en",
+        "source": {
+          "source_id": "PG:77959",
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/freshgate716c_1412_20261118/generated/sources/en1_body.txt",
+          "bytes": 440328,
+          "sha256": "46bbc9b9818983796f254d423161b96a4fb882bc2d397d1a08fb04d27e4a8657"
+        },
+        "text_seed": 14730001,
+        "key_seed": 10000014730001,
+        "attempts": [
+          1,
+          8,
+          23,
+          456,
+          81,
+          76,
+          89,
+          63,
+          13,
+          318,
+          81,
+          61,
+          29,
+          67,
+          1,
+          57,
+          68,
+          112,
+          49,
+          23,
+          42,
+          193,
+          201,
+          177,
+          250,
+          114,
+          258
+        ],
+        "draw_offsets": [
+          269416,
+          29108,
+          96112,
+          407241,
+          261100,
+          46514,
+          417051,
+          168700,
+          198318,
+          296713,
+          236357,
+          261430,
+          85137,
+          263376
+        ],
+        "types": {
+          "identity": 1,
+          "two swaps": 13,
+          "4-cycle": 11,
+          "3-cycle": 2
+        },
+        "packet": {
+          "path": "generated/w4l1473/inputs/row_and_profile_C.json",
+          "bytes": 22158,
+          "sha256": "a7d55b198ab3aea8e35607fc3101bef9248cd51a8b004590a3cc33d6db4ea982"
+        },
+        "answer": {
+          "path": "generated/w4l1473/answers/row_and_profile_C.json",
+          "bytes": 18126,
+          "sha256": "49aeaed1368d5c61b5be62bf596e422f9a709bb621860ccae75c3af544239ec4"
+        },
+        "text_sha256": "43ef51b5bf2e4f382f2177e504383bfd7e663a5fe1fbe88afdda1b3caf422bc7",
+        "round_trip_messages": 9
+      },
+      "root": {
+        "path": "generated/w4l1473/inputs/row_and_profile_C.root.json",
+        "bytes": 100830,
+        "sha256": "31e75a48c594f776da56c2af4bb6df09a9d8cf6f0d03f3ebacb6661f7b7d3994"
+      },
+      "root_child": {
+        "command": [
+          "generated/w4l1473/root_w4",
+          "generated/w4l1473/inputs/row_and_profile_C.root.txt",
+          "generated/w4l1473/inputs/row_and_profile_C.root.json",
+          "root",
+          "generated/w4l1473/inputs/row_and_profile_C.readers.txt"
+        ],
+        "launched_utc": "2026-11-19T15:17:53.496455+00:00",
+        "free_bytes_before": 90521600000,
+        "budget_seconds": 90,
+        "awake_seconds": 0.8615991669939831,
+        "watchdog": null,
+        "peak_rss_bytes": 129564672,
+        "returncode": 0,
+        "reaped": true,
+        "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+        "rss_trace": {
+          "path": "generated/w4l1473/outputs/root_row_and_profile_C.rss.json",
+          "bytes": 44,
+          "sha256": "b6961813cc3da0bc151320b7d7cbc2e28ec2612c451aa1e2dd73db0f72f9ddc1"
+        },
+        "log": {
+          "path": "generated/w4l1473/outputs/root_row_and_profile_C.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "rows": {
+        "status": "PASS",
+        "known": 449,
+        "rss_bytes": 263782400,
+        "peak_rss_bytes": 263782400,
+        "load_seconds": 7.976891084108502,
+        "counts": {
+          "variables": 387867,
+          "clauses": 2171180,
+          "literals": 5728241
+        },
+        "families": {
+          "key_and_root": {
+            "variables": 1,
+            "clauses": 1,
+            "literals": 1
+          },
+          "name_permutation": {
+            "variables": 2465,
+            "clauses": 4872,
+            "literals": 11310
+          },
+          "move_type_channel": {
+            "variables": 135,
+            "clauses": 324,
+            "literals": 702
+          },
+          "emissions": {
+            "clauses": 122482,
+            "literals": 259074,
+            "variables": 30634
+          },
+          "suffix_transport": {
+            "variables": 264730,
+            "clauses": 1364115,
+            "literals": 4025550
+          },
+          "suffix_route": {
+            "variables": 89902,
+            "clauses": 679386,
+            "literals": 1431604
+          }
+        },
+        "topology": {
+          "prefix_decks": 1,
+          "prefix_states": 332,
+          "prefix_links": 0,
+          "emissions": 918,
+          "collapsed_suffix_links": 9,
+          "compact_swap_links": 569,
+          "mux_routes": 569,
+          "suffix_links": 569
+        },
+        "text_sha256": "43ef51b5bf2e4f382f2177e504383bfd7e663a5fe1fbe88afdda1b3caf422bc7",
+        "characters": 1027,
+        "messages": 9,
+        "names_supplied": false,
+        "output": {
+          "path": "generated/w4l1473/outputs/rows_C.json",
+          "bytes": 1240,
+          "sha256": "8200c3a95a75ab136786ed85081bf4708c9d55d155a6054f42557a5811d982e5"
+        },
+        "child": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/w4l1473_checks.py",
+            "rows",
+            "C",
+            "generated/w4l1473/inputs/row_and_profile_C.json",
+            "generated/w4l1473/answers/row_and_profile_C.json",
+            "generated/w4l1473/outputs/rows_C.json"
+          ],
+          "launched_utc": "2026-11-19T15:17:54.376798+00:00",
+          "free_bytes_before": 90521600000,
+          "budget_seconds": 180,
+          "awake_seconds": 10.574754000059329,
+          "watchdog": null,
+          "peak_rss_bytes": 305889280,
+          "returncode": 0,
+          "reaped": true,
+          "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+          "rss_trace": {
+            "path": "generated/w4l1473/outputs/rows_C.rss.json",
+            "bytes": 439,
+            "sha256": "c8e018bb8945ef2cf7eaca8dea9e6243894862a259dbe4bc1e63666e0ebbd710"
+          },
+          "log": {
+            "path": "generated/w4l1473/outputs/rows_C.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "profile": {
+        "status": "PASS",
+        "known": 449,
+        "rss_bytes": 329744384,
+        "peak_rss_bytes": 329744384,
+        "load_seconds": 6.160828166990541,
+        "counts": {
+          "variables": 197924,
+          "clauses": 1632111,
+          "literals": 4870281
+        },
+        "families": {
+          "key_and_root": {
+            "variables": 1,
+            "clauses": 1,
+            "literals": 1
+          },
+          "name_permutation": {
+            "variables": 2281,
+            "clauses": 4506,
+            "literals": 10458
+          },
+          "move_permutation": {
+            "variables": 49063,
+            "clauses": 96992,
+            "literals": 225004
+          },
+          "move_support": {
+            "variables": 1405,
+            "clauses": 3359,
+            "literals": 7516
+          },
+          "prefix_deck": {
+            "variables": 40187,
+            "clauses": 24870,
+            "literals": 124253
+          },
+          "prefix_transport": {
+            "variables": 78860,
+            "clauses": 1103284,
+            "literals": 3487809
+          },
+          "move_factorization": {
+            "variables": 21330,
+            "clauses": 278914,
+            "literals": 668166
+          },
+          "move_type_channel": {
+            "variables": 135,
+            "clauses": 79403,
+            "literals": 218970
+          },
+          "suffix_transport": {
+            "variables": 4185,
+            "clauses": 38865,
+            "literals": 124045
+          },
+          "emissions": {
+            "variables": 477,
+            "clauses": 1917,
+            "literals": 4059
+          }
+        },
+        "topology": {
+          "prefix_decks": 304,
+          "prefix_states": 332,
+          "prefix_links": 303,
+          "compact_swap_links": 255,
+          "compact_direct_links": 57,
+          "emissions": 349,
+          "suffix_links": 9
+        },
+        "output": {
+          "path": "generated/w4l1473/outputs/profile_C.json",
+          "bytes": 1488,
+          "sha256": "4ddddf3b4060e53a6a952709c628958c6fda118faa68713dd4eae3cf03a6592b"
+        },
+        "child": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/w4l1473_checks.py",
+            "profile",
+            "C",
+            "generated/w4l1473/inputs/row_and_profile_C.json",
+            "generated/w4l1473/inputs/row_and_profile_C.root.json",
+            "generated/w4l1473/outputs/profile_C.json"
+          ],
+          "launched_utc": "2026-11-19T15:18:04.956890+00:00",
+          "free_bytes_before": 90521600000,
+          "budget_seconds": 180,
+          "awake_seconds": 8.610593082965352,
+          "watchdog": null,
+          "peak_rss_bytes": 329744384,
+          "returncode": 0,
+          "reaped": true,
+          "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+          "rss_trace": {
+            "path": "generated/w4l1473/outputs/profile_C.rss.json",
+            "bytes": 391,
+            "sha256": "8f19733ee7abbaca5e33eea52db63b7e72ecaa9f49c3dfa46d3084a8f42c40b9"
+          },
+          "log": {
+            "path": "generated/w4l1473/outputs/profile_C.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      }
+    }
+  },
+  "native_with_swaps": {
+    "source": {
+      "path": "generated/w4l1473/root_with_swaps.cpp",
+      "bytes": 36812,
+      "sha256": "38737a250523de988d696e822ac49444191727c2b745f4bb53e27c802ef7ed9f"
+    },
+    "header": {
+      "path": "generated/w4l1473/w4l1473_root_moves.h",
+      "bytes": 15632,
+      "sha256": "900de17b5fa91603fb7bf9e5ab39fe64e749d5b3ed907a008f6d412612d839ff"
+    },
+    "binary": {
+      "path": "generated/w4l1473/root_with_swaps",
+      "bytes": 479440,
+      "sha256": "c93c8798a764d4dd78807c09c26e6822b09d789faea3a0b4cee49dc13b53ee00"
+    },
+    "compile": {
+      "command": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "-c",
+        "generated/w4l1473/root_with_swaps.cpp",
+        "-o",
+        "generated/w4l1473/root_with_swaps.o"
+      ],
+      "launched_utc": "2026-11-19T15:16:38.463625+00:00",
+      "free_bytes_before": 90521600000,
+      "budget_seconds": 120,
+      "awake_seconds": 19.013904083054513,
+      "watchdog": null,
+      "peak_rss_bytes": 334200832,
+      "returncode": 0,
+      "reaped": true,
+      "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+      "rss_trace": {
+        "path": "generated/w4l1473/outputs/build_root_with_swaps.rss.json",
+        "bytes": 757,
+        "sha256": "7c522cdeb8ae4a294c7714952a485d62be60d59beed47797edc8daa98577229e"
+      },
+      "log": {
+        "path": "generated/w4l1473/outputs/build_root_with_swaps.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "link": {
+      "command": [
+        "clang++",
+        "generated/w4l1473/root_with_swaps.o",
+        "-o",
+        "generated/w4l1473/root_with_swaps"
+      ],
+      "launched_utc": "2026-11-19T15:16:57.480703+00:00",
+      "free_bytes_before": 90521600000,
+      "budget_seconds": 45,
+      "awake_seconds": 0.2522777079138905,
+      "watchdog": null,
+      "peak_rss_bytes": 40337408,
+      "returncode": 0,
+      "reaped": true,
+      "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+      "rss_trace": {
+        "path": "generated/w4l1473/outputs/link_root_with_swaps.rss.json",
+        "bytes": 46,
+        "sha256": "42420a586f7f4042e06cdcdf03510a377edd761691dda5e6dd8f4fa22082a283"
+      },
+      "log": {
+        "path": "generated/w4l1473/outputs/link_root_with_swaps.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}
