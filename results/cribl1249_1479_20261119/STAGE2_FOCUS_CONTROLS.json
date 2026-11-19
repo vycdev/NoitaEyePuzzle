@@ -1,0 +1,83 @@
+{
+  "all_synthetic_expected": "SAT",
+  "cases": {
+    "focus_control_c0nd_en1": {
+      "timing": {
+        "awake_seconds": 5.0044,
+        "cap_seconds": 65,
+        "exit_code": 0,
+        "free_bytes": 74137600000,
+        "peak_rss_bytes": 123387904,
+        "reaped": true,
+        "watchdog": null
+      },
+      "verdict": "SAT"
+    },
+    "focus_control_c0nd_fi0": {
+      "timing": {
+        "awake_seconds": 11.3308,
+        "cap_seconds": 65,
+        "exit_code": 0,
+        "free_bytes": 74137600000,
+        "peak_rss_bytes": 124829696,
+        "reaped": true,
+        "watchdog": null
+      },
+      "verdict": "SAT"
+    },
+    "focus_control_c0nd_fi1": {
+      "timing": {
+        "awake_seconds": 5.1664,
+        "cap_seconds": 65,
+        "exit_code": 0,
+        "free_bytes": 74137600000,
+        "peak_rss_bytes": 121290752,
+        "reaped": true,
+        "watchdog": null
+      },
+      "verdict": "SAT"
+    },
+    "focus_control_plant_en0": {
+      "timing": {
+        "awake_seconds": 3.6354,
+        "cap_seconds": 65,
+        "exit_code": 0,
+        "free_bytes": 74137600000,
+        "peak_rss_bytes": 120111104,
+        "reaped": true,
+        "watchdog": null
+      },
+      "verdict": "SAT"
+    },
+    "focus_control_plant_en1": {
+      "timing": {
+        "awake_seconds": 65.0994,
+        "cap_seconds": 65,
+        "exit_code": -9,
+        "free_bytes": 74137600000,
+        "peak_rss_bytes": 136151040,
+        "reaped": true,
+        "watchdog": "time"
+      },
+      "verdict": "TIMEOUT"
+    },
+    "focus_control_plant_fi0": {
+      "timing": {
+        "awake_seconds": 5.6234,
+        "cap_seconds": 65,
+        "exit_code": 0,
+        "free_bytes": 74137600000,
+        "peak_rss_bytes": 122142720,
+        "reaped": true,
+        "watchdog": null
+      },
+      "verdict": "SAT"
+    }
+  },
+  "replay_passes": 5,
+  "version": {
+    "bytes": 6713,
+    "path": "scripts/cl1479_focus.py",
+    "sha256": "98a00723562821e9f2360f249205e363e769321e47f76ac9209f94a3781e35d2"
+  }
+}

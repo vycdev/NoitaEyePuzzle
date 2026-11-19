@@ -1,0 +1,194 @@
+{
+  "children": {
+    "RSS_bytes": 4294967296,
+    "max_workers": 2,
+    "min_free_bytes": 6442450944
+  },
+  "copy_start": "Separate unconstrained charts at both window starts, same rows and readers.",
+  "drop_order": [
+    "W4 descriptive arm",
+    "shuffled controls",
+    "extra Finnish plants beyond two"
+  ],
+  "inputs": [
+    {
+      "bytes": 50723,
+      "path": "results/repeatmatch_1478_20261119/STAGE0.json",
+      "sha256": "a3432f666a221845f42df3e356370202c0bc834e00c6cb031b947c53056cb612"
+    },
+    {
+      "bytes": 29653,
+      "path": "results/repeatmatch_1478_20261119/DESIGN.json",
+      "sha256": "b4f819c0814bd8cd3fe9edc8a9e0eaafcb5348ccf7c57e35069cc865398d68dd"
+    },
+    {
+      "bytes": 6915,
+      "path": "results/repeatmatch_1478_20261119/MANIFEST.json",
+      "sha256": "2054f43fca0c124301c7e6a98fa605fdeb1a51cab3f23977afbbe466d1fe651c"
+    },
+    {
+      "bytes": 843,
+      "path": "results/repeatmatch_1478_20261119/EYE_VERDICTS.json",
+      "sha256": "4a52cce6b7319e75d0d29e60f66632d96d7fb776f3f116181159975805a6f417"
+    },
+    {
+      "bytes": 28633037,
+      "path": "generated/rm1478/corpus.jsonl",
+      "sha256": "20c2949aa5e37e618884f3081088fff43e294765e6b58b702ac31df878961eea"
+    },
+    {
+      "bytes": 11029278,
+      "path": "generated/rm1478/length_candidates.jsonl",
+      "sha256": "74e7a41894209b0666ce7e4b19012571425f235dd3ef3f1fbfd0a5a462239ce7"
+    },
+    {
+      "bytes": 47201,
+      "path": "generated/rm1478/joint_candidates.jsonl",
+      "sha256": "d586c274ceecf8d0bad1d6a07c9d3f02887827d9329f582986aef9a8078c3b18"
+    },
+    {
+      "bytes": 74154,
+      "path": "generated/rm1478/repeat_rows.tsv",
+      "sha256": "2c24079195a9f002267e9bae1ef582a7cdffa68caa3665bb1e9d54e4633fd363"
+    },
+    {
+      "bytes": 7181,
+      "path": "scripts/rm1478_core.py",
+      "sha256": "57ccbbdb460214122d9d8e5affb49fef259c5d0820af99856508ffa8fc83c9ec"
+    },
+    {
+      "bytes": 14176,
+      "path": "scripts/rm1478_run.py",
+      "sha256": "4c113d6809d51eb570dbf88309e3d30e5386a41cc77d46975da0c8729358897c"
+    },
+    {
+      "bytes": 15702,
+      "path": "scripts/rm1478_pilot.py",
+      "sha256": "be5de526ec0974e8fd7c4e2ac8bc74e77da477a6342bf46b0d640c4698f2216a"
+    },
+    {
+      "bytes": 1504,
+      "path": "scripts/w4l1473_moves.py",
+      "sha256": "5724057f2bb66f5a6a8ef2e4c6ddf2419b3ca5059d1c60e4b959e9eb5a9bfd14"
+    },
+    {
+      "bytes": 14074,
+      "path": "results/cribl1249_1479_20261119/SOURCES.json",
+      "sha256": "adab8074db64ee85cb4d2d8b183748dc291a7c9151e738afb0f4143920172c2e"
+    },
+    {
+      "bytes": 146945,
+      "path": "results/cribl1249_1479_20261119/STAGE0.json",
+      "sha256": "05af8abfd2ed52eac9badeece67bdefc825b5611cb1673d0355b847bb57682aa"
+    }
+  ],
+  "orbit_oracle": {
+    "L1249": {
+      "patterns": 202,
+      "possible_one": 4,
+      "possible_two": 175,
+      "rows": 36
+    },
+    "free": {
+      "patterns": 202,
+      "possible_one": 5,
+      "possible_two": 185,
+      "rows": 120
+    }
+  },
+  "plant_source": "One natural A27 passage at the two real geometry offsets in each of eight fresh nine-body plants. All other letters and keys withheld from solver.",
+  "plant_window_ids": [
+    0,
+    3,
+    11,
+    8,
+    4,
+    9,
+    2,
+    17
+  ],
+  "primary_gate": {
+    "denominator": 80,
+    "frozen_child_seconds": 90,
+    "max_per_check_seconds": 600,
+    "timeouts": "count as not rejected",
+    "true_sat_required": 8,
+    "wrong_unsat_min": 40
+  },
+  "scripts": [
+    {
+      "bytes": 14941,
+      "path": "scripts/cl1479_model.py",
+      "sha256": "c46a5a139f6850254c65adf26cf0dcbb1737673f36dd540851e8d0dc6f0ba091"
+    },
+    {
+      "bytes": 8659,
+      "path": "scripts/cl1479_run.py",
+      "sha256": "f24fdcf455b777203307c441105b2dfbf5aeeaaf0cada3acb22c5babb8d1fcef"
+    },
+    {
+      "bytes": 6674,
+      "path": "scripts/cl1479_controls.py",
+      "sha256": "0e4d4af66c01531e77c4f8a98ce8c25a1b0bef793a4112f683a2f6932d715785"
+    },
+    {
+      "bytes": 2584,
+      "path": "scripts/cl1479_oracle.cpp",
+      "sha256": "b4d0ffc6c02e40fd111bbc571b837d2af18f99df138011571adfa504ae37a609"
+    },
+    {
+      "bytes": 24719,
+      "path": "scripts/cl1479_pilot.py",
+      "sha256": "37af370a5a5997ff7d1b5de38021b6ca947527262066586b32e0cade9c66cd88"
+    },
+    {
+      "bytes": 9177,
+      "path": "scripts/cl1479_sources.py",
+      "sha256": "8c7746f738025f86fbd028c547e26ed047595375096ec5cf0d02b16ecc8614f6"
+    },
+    {
+      "bytes": 4025,
+      "path": "scripts/cl1479_orbits.py",
+      "sha256": "cc3e6f9c6d7929bff2f7e942ceb89c6b71a4fcf35b9f18e39fd137d1af51924a"
+    }
+  ],
+  "seed": {
+    "C0nd": 14790320261119,
+    "plants": 14791120261119,
+    "shuffles": 14791220261119
+  },
+  "software": {
+    "ortools": "9.15.6755",
+    "psutil": "7.2.2"
+  },
+  "source_rank": "Same pinned 1478 cache, normalization and per-window four-tier rank. For each selected geometry take its first 10 distinct proposals other than the plant, with the original SHA-256 tie-break.",
+  "stage2": {
+    "hard_limit_letters": 27,
+    "initial_child_seconds": 75,
+    "priority": "Exact 1-letter orbit, then increasing at-most-k feasibility. L1249 witnesses can supply FREE upper bounds.",
+    "retry_child_seconds": 210,
+    "sweep": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      13,
+      27
+    ],
+    "synthetic_and_C0nd": true
+  },
+  "stage3": {
+    "both_copies": "Exact relabelling reduction.",
+    "enabled_only_after_pass": true,
+    "max_child_seconds": 35,
+    "rank": {
+      "bytes": 30721,
+      "path": "generated/rm1478/ranked_cribs.json",
+      "sha256": "54291059227499a85391f5261947862bdfa018f0db52af6f5b6fe7c584e25aca"
+    },
+    "row_count": 200,
+    "verdict_only": true
+  }
+}
