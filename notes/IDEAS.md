@@ -1,3 +1,25 @@
+## Daily summary — November 19, 2026, step 1469
+
+We checked complete practice messages as soon as the search could read them.
+That recovered the opened English stride answer in both versions of the solver.
+Giving shallow branches a turn moved the Finnish search deeper without revealing any hidden letters.
+Two of four fresh practice sets returned nearly complete text, and the shuffled set returned nothing.
+Next we will test whether an exhaustive search with one text that can reproduce the puzzle supports a separate selection rule.
+
+<!-- BEGIN_FRONTENTRY_1469 -->
+## Step 1469 · FRONTENTRY
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1469-ENTRY | Certify completely read states before beam eviction. Reproduce the two floor sequences and the English stride sequence, then run the opened stride pilot. | PRACTICE RECOVERY · Byte-identical expansions and certificate supersets on all three. At depth 83 and 8.56 seconds, A certified the planted English stride state before eviction. C1 selected 1,027/1,027. Finnish abstained at planted depth 5 with zero suffix reads. |
+| 1469-SHALLOW | Give the shallowest queued depth the best pick every eighth expansion. Audit all picks and compare exact toy and floor certificates. | PRACTICE DIAGNOSTIC · Both arms kept all 58 distinct texts on 24 exhaustive toys. AB recovered the same exact English stride answer and advanced Finnish to depth 24 with zero suffix reads. Both floor answers stayed exact, and both AB certificate pools differed from the required baseline. |
+| 1469-PANEL | Transfer A to four fresh synthetic plants and a matched suffix shuffle. Require 3/4 at 98% with exact legal re-encryption. | NOTHING for handoff · 2/4 passed at 1,017 and 1,021 of 1,027. A third exact text fell below C1's readability floor. Shuffle returned no text. The three additional opened new-key comparisons yielded zero certificates. |
+
+L1249, names unknown, true reader layout from family F supplied, 29 cards, 449/1,027 known (7/16), 1,200 seconds per case and arm.
+
+[Report](FRONTENTRY_20261119.md) · [Receipts](../results/frontentry_1469_20261119/)
+<!-- END_FRONTENTRY_1469 -->
+
 ## Daily summary — November 19, 2026, step 1467
 
 We recovered every letter in two practice puzzles that used the original reader positions.
@@ -31685,3 +31707,51 @@ The unchanged solver returned three of four Finnish verse practice sets exactly 
 | 2026-11-19 | 1465 | 1 | In-game English transfers under the same L1249 29-card, supplied-reader, 7/16-known settings. | UNCLEAR. The source member was missing from the specified WAK, blocking generation of all four plants and the matched null. | Unrun. | [Archive audit](../results/styletrans29_1465_20261119/SOURCE_RESERVATION.json) |
 
 [Report](STYLETRANS29_20261119.md)
+
+<!-- FOLDED_step1466_IDEAS_ROWS -->
+<a id="folded-step1466-ideas-rows"></a>
+# Step 1466 pending Tier 1 rows
+
+The old clause engine ran out of memory on two of the four practice puzzles, and the compact engine recovered readable English and Finnish on all four. Three returns were exact, one differed by a single character under an equivalent key, and the shuffled puzzle was unsatisfiable.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1466 | 1 | Profile deck transport, routing and learnt clauses on the opened replay and the two stored watchdog cases. | SIGNAL for transport as the memory sink. Spread en0 had 13.41M emitted clauses, 97.5% for transport and routing. SHUFFLED grew from 3.67M to 12.84M with about 21,000 live learnt clauses. | Three 300 s reruns, 4 GiB per child. | [Memory profiles](../results/clauselean_1466_20261119/STAGE1.json) |
+| 2026-11-19 | 1466 | 1 | L1249, 29 cards, names unknown, supplied true readers from F, 7/16 known. Compare the old engine and exact shared two-swap transport under C1. | SIGNAL for synthetic recovery. Old 2/4 with two memory stops. Lean 4/4 at 98% with legal nine-message replay, three exact, 0/1 null returns. Pilot equal-time RSS fell 82.0%. | 1,200 s and 400 texts per arm, 4 GiB per child. | [CLAUSELEAN](CLAUSELEAN_20261119.md) |
+| 2026-11-19 | 1466 | 1 | Re-run the four published LAYOUTDEC memory stops with the compact engine. | SIGNAL for memory headroom. The highest of the four peaks was 1.142 GiB. C1 passed 1/3 plants and abstained on the null. | 1,200 s and 400 texts per arm, 4 GiB per child. | [Cross-check](../results/clauselean_1466_20261119/CROSSCHECK.json) |
+
+<!-- FOLDED_step1468_IDEAS_ROWS -->
+<a id="folded-step1468-ideas-rows"></a>
+# Step 1468 pending Tier 1 rows
+
+Both selectors recovered readable English from the two orb-room practice plants that ran, with 1,025 and 1,027 characters correct and a clean shuffle. The revised rule rescued the Finnish development miss and made the same choices as the original rule on the English panel, leaving the three-of-four transfer threshold unmeasured.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+|---|---:|---:|---|---|---|---|
+| 2026-11-19 | 1468 | 1 | C1 transfers to WAK-EN-orb-plan English at L1249, 29 cards, unknown names, supplied floor readers and 449/1,027 known prefix characters. | Two-plant fallback returned 2/2 at 98%, one exact and one with two certified equivalent differences. Both keys replayed all nine messages, shuffle 0 certificates, zero panel misses. Pilot search-limited. Three-of-four transfer unmeasured. Mean order-four suffix score −2.186 versus −2.205 for 1412 English. | 600 s pilot, 1,200 s/case panel, 3,215 states | [Panel](../results/styleen29_1468_20261119/STAGE3.json) |
+| 2026-11-19 | 1468 | 1 | C1-S rescues abstentions without wrong returns at L1249, 29 cards, unknown names, supplied floor readers and 449/1,027 known prefix characters on WAK-EN-orb-plan English. | Dev 1 changed decision in 70 views, exact Finnish rescue, zero wrong and nine clean null views. Fresh panel 2/2 at 98%, one exact, zero wrong, zero changed decisions, clean shuffle. Candidate for a fresh sealed gate. | Same saved 600 s pilot and 1,200 s/case panel pools | [Dev](../results/styleen29_1468_20261119/STAGE2.json) · [Panel](../results/styleen29_1468_20261119/STAGE3.json) |
+
+[Report](STYLEEN29_20261119.md)
+
+<!-- FOLDED_step1470_IDEAS_ROWS -->
+<a id="folded-step1470-ideas-rows"></a>
+# Step 1470 · STRUCTGATE716
+
+The compact clause solver recovered readable Finnish from one of four fresh synthetic plants, and the shuffled control yielded no text. Both grading rules missed the gate because they declined two pools that contained near-exact legal text, while the other English case reached the time cap without producing any text.
+
+| Hypothesis and tracked setting | Test and expected result | Tier 1 result |
+|---|---|---|
+| Compact clauses transfer with C1 on L1249, 29 cards, names unknown, true readers from F supplied, 7/16 known (449/1,027), sealed fresh. | 4 plants, 1 matched suffix shuffle, 1,200 s and 400 texts per case. Expect at least 3/4 at 1,007/1,027 with exact nine-message replay and a clean null. | NOTHING for gate transfer. 1/4 exact and above threshold, 2 selection-limited misses, 1 model-limited miss, clean UNSAT null. |
+| C1-S improves selection on L1249, 29 cards, names unknown, true readers from F supplied, 7/16 known (449/1,027), sealed fresh. | Evaluate the frozen secondary selector on the same sealed pools and matched shuffle. Expect more passing plants with a clean null. | NOTHING for selector gain. 1/4 exact and above threshold, zero decision changes, clean UNSAT null. |
+
+[Report](STRUCTGATE716_20261119.md) · [Receipts](../results/structgate716_1470_20261119)
+
+<!-- FOLDED_step1471_IDEAS_ROWS -->
+<a id="folded-step1471-ideas-rows"></a>
+# Step 1471 pending Tier 1 row
+
+The compact W4 engine matched the legal move catalogue and all 24 brute-force toy puzzles. The two half-known W4 pilots produced 0 legal certificates and 0/2 qualifying C1 returns.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1471 | 1 | W4, 29 cards, names unknown, floor readers supplied, 511/1,027 known. Exact compact clauses with frozen C1. | 0/2 qualifying C1 returns, 0 certificates. | 1,200 s and 400 texts per case, 4 GiB watchdog. | [W4CLAUSE](W4CLAUSE_20261119.md) |

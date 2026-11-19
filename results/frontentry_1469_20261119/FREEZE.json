@@ -1,0 +1,137 @@
+{
+  "C1_floor": -2.46,
+  "answers_in_native_solver": false,
+  "arms": {
+    "A": [
+      "--entry"
+    ],
+    "AB": [
+      "--entry-shallow"
+    ]
+  },
+  "awake_seconds": 1909.000136250048,
+  "build": {
+    "base": {
+      "bytes": 35334,
+      "path": "generated/fs1467/build/fixed_observer.cpp",
+      "sha256": "908594b22222ed15e90b7fc3376f890d290c34990e83c60e311d845f680c432a"
+    },
+    "binary": {
+      "bytes": 175688,
+      "path": "generated/fe1469/build/frontentry",
+      "sha256": "5a760935941457a77b8a7ca8e87e9918ff68f763e4f7fd0e8c94451917c234a9"
+    },
+    "child": {
+      "argv": [
+        "/usr/bin/clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry"
+      ],
+      "awake_seconds": 7.565355833037756,
+      "cap_seconds": 85,
+      "free_bytes": 94208000000,
+      "pid": 30745,
+      "reaped": true,
+      "returncode": 0,
+      "sampled_peak_rss": 15728640,
+      "utc": "2026-11-19T13:15:29.438748+00:00",
+      "watchdog": null
+    },
+    "source": {
+      "bytes": 37434,
+      "path": "generated/fe1469/build/frontentry.cpp",
+      "sha256": "4cf74f8f4efb1f80a5b61e8be29f4bf2d81f8f7840c682faa4f152b9aabe79a2"
+    }
+  },
+  "cutoff": 1200,
+  "eye_input": false,
+  "free_bytes": 93388800000,
+  "go_rule": "An arm qualifies if it recovers at least one opened stride case exactly by C1 and preserves exact C1 on both floor controls. AB must also reproduce both floor certificate sets within 1.25 times the archived full run times. Prefer more exact pilot texts, then greater Finnish generated depth, then A.",
+  "max_workers": 2,
+  "optional_misses": [
+    "panel_en0",
+    "panel_en1",
+    "panel_fi0"
+  ],
+  "panel_rule": "Four fresh plants and one suffix-shuffle null. Require at least 1007 of 1027 correct with complete legal re-encryption. Handoff at 3 of 4 with no C1 null text.",
+  "pilot_cases": [
+    "en0_family_gate",
+    "fi0_family_gate"
+  ],
+  "pins": [
+    {
+      "bytes": 9445,
+      "path": "results/frontentry_1469_20261119/PINS.json",
+      "sha256": "5952cbf8a56ccebff20ff2b1d9a2193e2c74610ba773d0986fd3dbdfbf4524f6"
+    },
+    {
+      "bytes": 7466,
+      "path": "results/frontentry_1469_20261119/STAGE0.json",
+      "sha256": "70c4b4d041997bedd442040873181b898973d623922db27a0da193de13584629"
+    },
+    {
+      "bytes": 22102,
+      "path": "results/frontentry_1469_20261119/STAGE1.json",
+      "sha256": "1f5506140628e3af551cc98110331bcafb9f758665ece40d8bb4376f49d076a8"
+    },
+    {
+      "bytes": 54951,
+      "path": "results/frontentry_1469_20261119/TOYS.json",
+      "sha256": "bc67ab695eeaff688e325e5469e6a42cb83c6cc76ffaacc53b456720849bbfde"
+    },
+    {
+      "bytes": 4314,
+      "path": "scripts/fe1469_build.py",
+      "sha256": "ed313ccc622b9898efcce84f692eb922a8ced91c7d800d1c73fcedb0679f4102"
+    },
+    {
+      "bytes": 4196,
+      "path": "scripts/fe1469_run.py",
+      "sha256": "15126de26a57fe5f8c5e4bba6ee3cf325d4b2953a9ae4ce0742279233bac1aaf"
+    },
+    {
+      "bytes": 14708,
+      "path": "scripts/fe1469_stages.py",
+      "sha256": "d70be098f23aab9aedde3779cd655af3cf48012899b999bcf60969fe5f00aaff"
+    },
+    {
+      "bytes": 13399,
+      "path": "scripts/fe1469_panel.py",
+      "sha256": "9354053852a8237258f2d4c50e41cfa5d8fe8f3921f9f1a5fd8d43d68f457317"
+    },
+    {
+      "bytes": 5440,
+      "path": "scripts/nc1393_fast.h",
+      "sha256": "78b6037c969611c8d338039685e8811c7c14354fc7391c0f95c34fe1ea2b4534"
+    },
+    {
+      "bytes": 1667,
+      "path": "scripts/mc1383_eval.h",
+      "sha256": "f59fa9fca7d2c55f17b0b103ac7f5407b3c49e419c513652d012fccbe11f2ffd"
+    },
+    {
+      "bytes": 2951,
+      "path": "scripts/fs1467_trace.h",
+      "sha256": "863fb8b72560ffe773630ff3372098d64d8873f67099c14d5a2a51bb4acc6957"
+    },
+    {
+      "bytes": 1673,
+      "path": "scripts/fs1467_wide.h",
+      "sha256": "012c91c5e36c1f97d04124bd24519f1d9b862a1345e8454a011b4b58216248ff"
+    },
+    {
+      "bytes": 4752,
+      "path": "scripts/rv1454_common.py",
+      "sha256": "c5307cf8774e7127a0f2ac1220c5fe02da85f228bbc970ca54a46490683c60bb"
+    }
+  ],
+  "shallow_rule": "On expansion numbers divisible by eight, expand the best retained state at the shallowest nonempty depth. Eviction keeps the original priority rule.",
+  "utc": "2026-11-19T13:36:50.013471+00:00",
+  "watchdog_bytes": 4294967296
+}

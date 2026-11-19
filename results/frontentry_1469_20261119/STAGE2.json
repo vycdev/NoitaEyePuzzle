@@ -1,0 +1,599 @@
+{
+  "arms": {
+    "A": {
+      "en0_family_gate": {
+        "certificate_text_set_sha256": "c85c241522e8f6181f69f49536978914582fdaf9ca81a9257e23ed698eb28d33",
+        "child": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/A/en0_family_gate/input.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/A/en0_family_gate/native.json",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/A/en0_family_gate/readers.txt",
+            "--entry",
+            "--decision-trace"
+          ],
+          "awake_seconds": 336.0816034170566,
+          "cap_seconds": 1203,
+          "free_bytes": 93388800000,
+          "pid": 40565,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 502153216,
+          "utc": "2026-11-19T13:36:50.459698+00:00",
+          "watchdog": null
+        },
+        "exact_entry": [
+          {
+            "depth": 83,
+            "rank": 1,
+            "serial": 4582
+          }
+        ],
+        "grade": {
+          "C1": "guarded R0",
+          "best_certified_correct": 1027,
+          "correct": 1027,
+          "distinct": 24425,
+          "equivalent": true,
+          "floor_clear": 1,
+          "passes": true,
+          "selected": {
+            "S": -2.0724314495131364,
+            "correct": 1027,
+            "engine": "fg",
+            "equivalent": true,
+            "exact_messages": 9,
+            "local_rank": 1,
+            "old4": -2.219821961678711,
+            "residuals": [],
+            "seconds": 8.562586708,
+            "text_sha256": "798a5d54db9a419bb1b19a6a9c3fbae86d9850fed9d6ad15fc7715d0b70d39f8",
+            "worst": -3.179255485526633
+          },
+          "total_keys": 24425
+        },
+        "index": {
+          "bytes": 59337639,
+          "path": "generated/fe1469/stage2/A/en0_family_gate/index.json",
+          "sha256": "3f98885185e73183e98ea5db4bc58b84198b1122af25f40b3b5dbeaadf3a8142"
+        },
+        "native": {
+          "beam_pruned": 119293,
+          "composition_table_hits": 39591193,
+          "elapsed_seconds": 335.660301541,
+          "expanded": 257563,
+          "first_certificate_seconds": 8.562471458,
+          "root_fixed": 88,
+          "root_seconds": 0.538639541,
+          "status": "BEAM_EXHAUSTED"
+        },
+        "planted_certified": true,
+        "planted_state_certified_on_entry": true,
+        "schedule": {
+          "expansions": 257563,
+          "shallow_picks": 0,
+          "shallow_picks_different_from_normal": 0
+        },
+        "sequence": {
+          "expanded": 257563,
+          "sequence_sha256": "40e442848ac3920769073a72f0161c56e3c95931b234925ff6b85bcea379ea8a",
+          "tracker": false,
+          "truth_pruned_depth": -1
+        },
+        "streams": [
+          {
+            "bytes": 8668,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/native.json",
+            "sha256": "269d56c36dc1d9de80a19c9d67e070427b2ed51be6037fe2b2c078eb656607c3"
+          },
+          {
+            "bytes": 124327575,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/native.json.alltexts.jsonl",
+            "sha256": "561f991e10d78f1a677f3a5e3e28ada4e20653578b44c9e273585b6587290a8b"
+          },
+          {
+            "bytes": 4243479,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/native.json.certificates.jsonl",
+            "sha256": "238649460517ef0fb9ccee667ab3ed2a4dce820af2008eb3d1c3d9e016e362b4"
+          },
+          {
+            "bytes": 34836962,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/native.json.decisions.txt",
+            "sha256": "02edceeca23cc262f8af31c1e5f6ef79eff1ccb6161fabe9cc81711769307bad"
+          },
+          {
+            "bytes": 1039135,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/native.json.entry.jsonl",
+            "sha256": "cba7da5fe5afc27387d06f8c26d833e5c336372296d48e30114b89e256e33eeb"
+          },
+          {
+            "bytes": 62005345,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/native.json.expansions.jsonl",
+            "sha256": "7f715ed08d48f2d7ce3d20b4f9b05128e10a3e55ab7322925e54c8a74ceecafd"
+          },
+          {
+            "bytes": 145,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/native.json.observation.json",
+            "sha256": "494533797771fe55bba67a4986355ed71b2a243fac5d55d4fe9104c589f8e60b"
+          },
+          {
+            "bytes": 5147647,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/native.json.texts.jsonl",
+            "sha256": "c3efaab8c4078d4db789ef978029dc068bee15f2d944d03d224a78b1c2942948"
+          }
+        ],
+        "trace": {
+          "cap_before_next_arm": false,
+          "exclusive_mean_ms": {
+            "composition": 0.00900592343620784,
+            "matching": 0.015490620151186312,
+            "other": 0.3014136484316458,
+            "propagation": 0.003826356037163723,
+            "reader_lookup": 0.8466444431886567,
+            "row_support": 0.009188214662043849,
+            "scoring": 0.10060954470168464
+          },
+          "first_failure": {
+            "depth": 83,
+            "evicted_at_seconds": 11.640498708,
+            "fate": "ranked out",
+            "generated": true,
+            "last_rank": 3215,
+            "maximum_rank": 3215,
+            "rank": 1650,
+            "same_depth_alternatives": 22,
+            "seconds": 8.560001666,
+            "suffix_letters": 578
+          },
+          "maximum_expanded_depth": 82,
+          "maximum_generated_depth": 83,
+          "mean_expansion_ms": 1.2861787506085889,
+          "nodes": 257563,
+          "offline_checks": 84,
+          "path": {
+            "bytes": 63735,
+            "path": "generated/fe1469/stage2/A/en0_family_gate/planted_path.json",
+            "sha256": "e16e6c5f21cc1cd5ea7ed9db62ddaa65a75534d861e7c3ff938db0fef09378e7"
+          },
+          "queued_at_cap": false,
+          "suffix_letters": 578
+        }
+      },
+      "fi0_family_gate": {
+        "certificate_text_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "child": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/A/fi0_family_gate/input.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/A/fi0_family_gate/native.json",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/A/fi0_family_gate/readers.txt",
+            "--entry",
+            "--decision-trace"
+          ],
+          "awake_seconds": 1200.1366973330732,
+          "cap_seconds": 1203,
+          "free_bytes": 92979200000,
+          "pid": 40623,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 147816448,
+          "utc": "2026-11-19T13:42:26.565337+00:00",
+          "watchdog": null
+        },
+        "exact_entry": [],
+        "grade": {
+          "C1": "abstain",
+          "best_certified_correct": null,
+          "correct": null,
+          "distinct": 0,
+          "equivalent": false,
+          "floor_clear": 0,
+          "passes": false,
+          "selected": null,
+          "total_keys": 0
+        },
+        "index": {
+          "bytes": 2658,
+          "path": "generated/fe1469/stage2/A/fi0_family_gate/index.json",
+          "sha256": "d62ac1a497fed87a48767db57bb0f8c7ed8252af959ccf8dc4c6754febd5ffef"
+        },
+        "native": {
+          "beam_pruned": 0,
+          "composition_table_hits": 10586094401,
+          "elapsed_seconds": 1200.002101542,
+          "expanded": 74967,
+          "first_certificate_seconds": -1,
+          "root_fixed": 51,
+          "root_seconds": 0.541368458,
+          "status": "CAPPED"
+        },
+        "planted_certified": false,
+        "planted_state_certified_on_entry": false,
+        "schedule": {
+          "expansions": 74967,
+          "shallow_picks": 0,
+          "shallow_picks_different_from_normal": 0
+        },
+        "sequence": {
+          "expanded": 74967,
+          "sequence_sha256": "2b950497e3de6ce03a35d7eacd62de0d242df4d34fff9afdcae04a7136daaf8a",
+          "tracker": false,
+          "truth_pruned_depth": -1
+        },
+        "streams": [
+          {
+            "bytes": 8771,
+            "path": "generated/fe1469/stage2/A/fi0_family_gate/native.json",
+            "sha256": "338aadb18e919df6b97f389b06df11984730087c2859ddcd080bf32ce10459ac"
+          },
+          {
+            "bytes": 8324961,
+            "path": "generated/fe1469/stage2/A/fi0_family_gate/native.json.decisions.txt",
+            "sha256": "2aa7a0db5d8c4243eb50d4f24c154432eb3f7474ebe594aeaefcd80606aa170e"
+          },
+          {
+            "bytes": 0,
+            "path": "generated/fe1469/stage2/A/fi0_family_gate/native.json.entry.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "bytes": 16713375,
+            "path": "generated/fe1469/stage2/A/fi0_family_gate/native.json.expansions.jsonl",
+            "sha256": "f8f5233878ee6e0eb262b318d49bc163b8330577874c668bf3c1eef04c5b60ad"
+          },
+          {
+            "bytes": 144,
+            "path": "generated/fe1469/stage2/A/fi0_family_gate/native.json.observation.json",
+            "sha256": "2d274df2c57a479530e7ad6b10f5ca2b9756b3826a3e2fe3d508b8e29b951d77"
+          },
+          {
+            "bytes": 0,
+            "path": "generated/fe1469/stage2/A/fi0_family_gate/native.json.texts.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "trace": {
+          "cap_before_next_arm": false,
+          "exclusive_mean_ms": {
+            "composition": 7.347746689743487,
+            "matching": 7.444824393933331,
+            "other": 0.20038456684941375,
+            "propagation": 0.5054462548721438,
+            "reader_lookup": 0.013940479397601612,
+            "row_support": 0.46457587587871996,
+            "scoring": 0.0
+          },
+          "first_failure": {
+            "depth": 5,
+            "fate": "not reached by the budget",
+            "generated": true,
+            "last_rank": 31,
+            "maximum_rank": 43,
+            "rank": 2,
+            "same_depth_alternatives": 1,
+            "seconds": 0.603833417,
+            "suffix_letters": 0
+          },
+          "maximum_expanded_depth": 4,
+          "maximum_generated_depth": 5,
+          "mean_expansion_ms": 15.976918260674697,
+          "nodes": 74967,
+          "offline_checks": 6,
+          "path": {
+            "bytes": 4062,
+            "path": "generated/fe1469/stage2/A/fi0_family_gate/planted_path.json",
+            "sha256": "076247b54e1a1b975454a9d4ee7d79e90c14f80568bccba5c2751e3d0dddc834"
+          },
+          "queued_at_cap": true,
+          "suffix_letters": 0
+        }
+      }
+    },
+    "AB": {
+      "en0_family_gate": {
+        "certificate_text_set_sha256": "26c92acc51d63c5420235a5489452c3e6e87fd15e612612904bb6d22a57d9209",
+        "child": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/AB/en0_family_gate/input.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/AB/en0_family_gate/native.json",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/AB/en0_family_gate/readers.txt",
+            "--entry-shallow",
+            "--decision-trace"
+          ],
+          "awake_seconds": 221.9625188750215,
+          "cap_seconds": 1203,
+          "free_bytes": 93388800000,
+          "pid": 40566,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 488947712,
+          "utc": "2026-11-19T13:36:50.483830+00:00",
+          "watchdog": null
+        },
+        "exact_entry": [
+          {
+            "depth": 83,
+            "rank": 1,
+            "serial": 5000
+          }
+        ],
+        "grade": {
+          "C1": "guarded R0",
+          "best_certified_correct": 1027,
+          "correct": 1027,
+          "distinct": 16626,
+          "equivalent": true,
+          "floor_clear": 1,
+          "passes": true,
+          "selected": {
+            "S": -2.0724314495131364,
+            "correct": 1027,
+            "engine": "fg",
+            "equivalent": true,
+            "exact_messages": 9,
+            "local_rank": 1,
+            "old4": -2.219821961678711,
+            "residuals": [],
+            "seconds": 13.091062583,
+            "text_sha256": "798a5d54db9a419bb1b19a6a9c3fbae86d9850fed9d6ad15fc7715d0b70d39f8",
+            "worst": -3.179255485526633
+          },
+          "total_keys": 16626
+        },
+        "index": {
+          "bytes": 40388354,
+          "path": "generated/fe1469/stage2/AB/en0_family_gate/index.json",
+          "sha256": "bc40b9b1163caa1424c0bdec6aeefcce5558cfda5eaf86457195551eef68a509"
+        },
+        "native": {
+          "beam_pruned": 88369,
+          "composition_table_hits": 102299321,
+          "elapsed_seconds": 221.697114875,
+          "expanded": 159245,
+          "first_certificate_seconds": 13.091022208,
+          "root_fixed": 88,
+          "root_seconds": 0.538368708,
+          "status": "BEAM_EXHAUSTED"
+        },
+        "planted_certified": true,
+        "planted_state_certified_on_entry": true,
+        "schedule": {
+          "expansions": 159245,
+          "shallow_picks": 19905,
+          "shallow_picks_different_from_normal": 19897
+        },
+        "sequence": {
+          "expanded": 159245,
+          "sequence_sha256": "0f30a5b9ee22acc92c3001de865135b7d9982795bbe747e0f993f486a44af2f9",
+          "tracker": false,
+          "truth_pruned_depth": -1
+        },
+        "streams": [
+          {
+            "bytes": 8673,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/native.json",
+            "sha256": "d2f7045bb3e045fb9d7e149a289633f807bff74538af4dce6db5d455680b694c"
+          },
+          {
+            "bytes": 84662972,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/native.json.alltexts.jsonl",
+            "sha256": "d4fbb7304b0fe7f2829b6c957ebe4e4d8a537b52e0ce1cbd9710c1b042d5ed67"
+          },
+          {
+            "bytes": 2879012,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/native.json.certificates.jsonl",
+            "sha256": "154e3227a398d52e54b358fcab2000906a5c623cf13327ae3df4a41994d4e135"
+          },
+          {
+            "bytes": 21744211,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/native.json.decisions.txt",
+            "sha256": "4ef4def58bbaa3f47605b46db877ea7296d5b1e0230341270cdb6d0abd96a099"
+          },
+          {
+            "bytes": 703773,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/native.json.entry.jsonl",
+            "sha256": "fdccfbf84666a2add52d6f07cf48da9c9c07ec9c38e5ee4c6f759c518d7eacd8"
+          },
+          {
+            "bytes": 37048945,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/native.json.expansions.jsonl",
+            "sha256": "8f0ee7c5d13e647d8d50f4a1122fb36bd18cc40094c4d17bfdde6a8f542f465a"
+          },
+          {
+            "bytes": 145,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/native.json.observation.json",
+            "sha256": "c30daf854333aee913615caf67e029d8a130f4239c982d1e92c6f05b73eb79d9"
+          },
+          {
+            "bytes": 5146956,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/native.json.texts.jsonl",
+            "sha256": "656261ec4d5d2e74399b5af8b7260945b6e18e0654a0c67b03d3be9de899f999"
+          }
+        ],
+        "trace": {
+          "cap_before_next_arm": false,
+          "exclusive_mean_ms": {
+            "composition": 0.030420507205877738,
+            "matching": 0.03872903219567333,
+            "other": 0.32491872593802,
+            "propagation": 0.00539075275204873,
+            "reader_lookup": 0.8597912135012088,
+            "row_support": 0.010555612201325002,
+            "scoring": 0.1031735641998179
+          },
+          "first_failure": {
+            "depth": 83,
+            "evicted_at_seconds": 15.455719292,
+            "fate": "ranked out",
+            "generated": true,
+            "last_rank": 3215,
+            "maximum_rank": 3215,
+            "rank": 1650,
+            "same_depth_alternatives": 22,
+            "seconds": 13.090108083,
+            "suffix_letters": 578
+          },
+          "maximum_expanded_depth": 82,
+          "maximum_generated_depth": 83,
+          "mean_expansion_ms": 1.3729794079939714,
+          "nodes": 159245,
+          "offline_checks": 84,
+          "path": {
+            "bytes": 63732,
+            "path": "generated/fe1469/stage2/AB/en0_family_gate/planted_path.json",
+            "sha256": "22b4d49b04dfaa93a804bcd19b9e0f5e990cc0289a9d7353650cade56ad100b7"
+          },
+          "queued_at_cap": false,
+          "suffix_letters": 578
+        }
+      },
+      "fi0_family_gate": {
+        "certificate_text_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "child": {
+          "argv": [
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/AB/fi0_family_gate/input.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/AB/fi0_family_gate/native.json",
+            "--reader-layout",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/stage2/AB/fi0_family_gate/readers.txt",
+            "--entry-shallow",
+            "--decision-trace"
+          ],
+          "awake_seconds": 1200.1188518750714,
+          "cap_seconds": 1203,
+          "free_bytes": 92979200000,
+          "pid": 40624,
+          "reaped": true,
+          "returncode": 0,
+          "sampled_peak_rss": 332234752,
+          "utc": "2026-11-19T13:42:26.585848+00:00",
+          "watchdog": null
+        },
+        "exact_entry": [],
+        "grade": {
+          "C1": "abstain",
+          "best_certified_correct": null,
+          "correct": null,
+          "distinct": 0,
+          "equivalent": false,
+          "floor_clear": 0,
+          "passes": false,
+          "selected": null,
+          "total_keys": 0
+        },
+        "index": {
+          "bytes": 2657,
+          "path": "generated/fe1469/stage2/AB/fi0_family_gate/index.json",
+          "sha256": "275cb38fd067b4ac69781f31370556e6f2b2826ac295275923a4fcb687050008"
+        },
+        "native": {
+          "beam_pruned": 0,
+          "composition_table_hits": 10598107845,
+          "elapsed_seconds": 1200.00341125,
+          "expanded": 74333,
+          "first_certificate_seconds": -1,
+          "root_fixed": 51,
+          "root_seconds": 0.549003708,
+          "status": "CAPPED"
+        },
+        "planted_certified": false,
+        "planted_state_certified_on_entry": false,
+        "schedule": {
+          "expansions": 74333,
+          "shallow_picks": 9291,
+          "shallow_picks_different_from_normal": 9291
+        },
+        "sequence": {
+          "expanded": 74333,
+          "sequence_sha256": "07e79628a6245363ac51bd5e310973115103725c4d4146f0e2d0ec683f5b23c9",
+          "tracker": false,
+          "truth_pruned_depth": -1
+        },
+        "streams": [
+          {
+            "bytes": 8783,
+            "path": "generated/fe1469/stage2/AB/fi0_family_gate/native.json",
+            "sha256": "68f84d972bc9566819b7e7bb3d96652d596be0b0fab3014c4dcd27dd05dca4ab"
+          },
+          {
+            "bytes": 8268991,
+            "path": "generated/fe1469/stage2/AB/fi0_family_gate/native.json.decisions.txt",
+            "sha256": "8ea030f955228683ac6c93702a714bbc1ba876519d8182b40d18ef28c5eaf56e"
+          },
+          {
+            "bytes": 0,
+            "path": "generated/fe1469/stage2/AB/fi0_family_gate/native.json.entry.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "bytes": 16692646,
+            "path": "generated/fe1469/stage2/AB/fi0_family_gate/native.json.expansions.jsonl",
+            "sha256": "0920b6f2ec7bc6237bc2b48da7c3849a00a2f07540850468f09f72f928556d37"
+          },
+          {
+            "bytes": 144,
+            "path": "generated/fe1469/stage2/AB/fi0_family_gate/native.json.observation.json",
+            "sha256": "7a0456c1bbda1d1cb85d94b3894e0aeb0bf0492c41def1de8c50c73660407301"
+          },
+          {
+            "bytes": 0,
+            "path": "generated/fe1469/stage2/AB/fi0_family_gate/native.json.texts.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "trace": {
+          "cap_before_next_arm": false,
+          "exclusive_mean_ms": {
+            "composition": 7.399454298023757,
+            "matching": 7.509460394037641,
+            "other": 0.20498132879071204,
+            "propagation": 0.5103237374920964,
+            "reader_lookup": 0.015033900071300768,
+            "row_support": 0.4719743005125584,
+            "scoring": 0.0
+          },
+          "first_failure": {
+            "depth": 24,
+            "fate": "not reached by the budget",
+            "generated": true,
+            "last_rank": 1145,
+            "maximum_rank": 1180,
+            "rank": 1178,
+            "same_depth_alternatives": 19,
+            "seconds": 1153.434316833,
+            "suffix_letters": 0
+          },
+          "maximum_expanded_depth": 23,
+          "maximum_generated_depth": 24,
+          "mean_expansion_ms": 16.111227958928065,
+          "nodes": 74333,
+          "offline_checks": 25,
+          "path": {
+            "bytes": 18881,
+            "path": "generated/fe1469/stage2/AB/fi0_family_gate/planted_path.json",
+            "sha256": "0166e341f3f8be5c99ee674f7aff5bbad38e661ebe60be6552d20b0398a0f57a"
+          },
+          "queued_at_cap": true,
+          "suffix_letters": 0
+        }
+      }
+    }
+  },
+  "awake_seconds": 4055.8872025000164,
+  "exact_counts": {
+    "A": 1,
+    "AB": 1
+  },
+  "floors_passed": {
+    "A": true,
+    "AB": false
+  },
+  "free_bytes": 92979200000,
+  "selected_arm": "A",
+  "status": "GO",
+  "utc": "2026-11-19T14:12:36.914237+00:00"
+}
