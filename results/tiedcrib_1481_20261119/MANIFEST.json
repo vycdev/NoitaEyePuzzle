@@ -1,0 +1,83 @@
+{
+  "generated": [
+    {
+      "bytes": 128013,
+      "path": "results/tiedcrib_1481_20261119/generated/PILOT_INPUTS.json",
+      "sha256": "f9fb0d3f1ad8d6eafd75c3e7f0494a01721aa1c112bd2786c54a4206ec985099"
+    },
+    {
+      "bytes": 19060,
+      "path": "results/tiedcrib_1481_20261119/generated/oracle.txt",
+      "sha256": "9fd8054b175ba429d7f51cb5097c955158433f02997dec904b65cee46eb8c37d"
+    },
+    {
+      "bytes": 38904,
+      "path": "results/tiedcrib_1481_20261119/generated/oracle",
+      "sha256": "62d8641f0622fa4cd9450125e9567fe85a1589289797d787cb625d5e16f44476"
+    },
+    {
+      "bytes": 20717,
+      "path": "results/tiedcrib_1481_20261119/generated/prefix_progress.json",
+      "sha256": "47d2cb1f271287a92c38b84914a9ec95f5866b9e83f8e237afd3f24392afd2f3"
+    }
+  ],
+  "readonly_predecessors": [
+    "results/cribl1249_1479_20261119",
+    "results/repeatmatch_1478_20261119"
+  ],
+  "receipts": [
+    {
+      "bytes": 59398,
+      "path": "results/tiedcrib_1481_20261119/STAGE0.json",
+      "sha256": "2fc2b7a78f10f785b1841a2a9cb0bb4392abb5b505778f375dfa68db39f29b39"
+    },
+    {
+      "bytes": 44955,
+      "path": "results/tiedcrib_1481_20261119/PREFIX_CONTRAST.json",
+      "sha256": "d74e0514b9a764f257b36ab3ee14a0c7634c989450969096872891bf8783723e"
+    },
+    {
+      "bytes": 7638,
+      "path": "results/tiedcrib_1481_20261119/PREFLIGHT.json",
+      "sha256": "d7e491e89e3f6341f8d0b565dca3a0a165c0826e6e9996d595ac9095a7385e62"
+    },
+    {
+      "bytes": 4641,
+      "path": "results/tiedcrib_1481_20261119/PROTOCOL.json",
+      "sha256": "76340cd3fdc608cf0adf6f5d0f7b73d6d7c1a02f3f8a7c97bd58d8654e0aa232"
+    },
+    {
+      "bytes": 252090,
+      "path": "results/tiedcrib_1481_20261119/PILOT.json",
+      "sha256": "38eca52a8bb18b5740ee1a2ab62f66b6fa6e950beaa0b0ae9193ad1faf69a40b"
+    },
+    {
+      "bytes": 89,
+      "path": "results/tiedcrib_1481_20261119/STAGE2.json",
+      "sha256": "c9fc6aa905fa1249aa1b8646402ab50a11156465ff33f59e60128bab8b69c0e5"
+    },
+    {
+      "bytes": 135,
+      "path": "results/tiedcrib_1481_20261119/STAGE3.json",
+      "sha256": "fab1cc900988384085246b04b2e14f433d2d5d395fbe7167f38578935baf8151"
+    },
+    {
+      "bytes": 29875,
+      "path": "results/tiedcrib_1481_20261119/PREFIX_OPENINGS.json",
+      "sha256": "2247d614278da54bf238bc3a4a6d579b99851335d1ef103101b67c6ef9b29711"
+    },
+    {
+      "bytes": 1525,
+      "path": "results/tiedcrib_1481_20261119/AUDIT.json",
+      "sha256": "657dd424d9576f21db12c0392839adc751d803d73c4a2c7e5aaeb6f7f65c9194"
+    }
+  ],
+  "regenerate": {
+    "audit": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tc1481_audit.py",
+    "expanded_prefix_contrast": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tc1481_prefix_openings.py",
+    "pilot_inputs": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tc1481_audit.py inputs",
+    "stage0_and_pilot": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/tc1481_run.py run",
+    "timed_run_setup": "In a fresh clone create the task generated/tmp folder and a first CLOCK.jsonl row with current UTC, CLOCK_UPTIME_RAW in awake_clock, awake_seconds=0 and current free_bytes. Use preserved frozen public source/cache files in the 1479 SOURCES and MANIFEST and the frozen protocol for the scores."
+  },
+  "storage": "Job files and rebuilt synthetic payloads remain in the task's ignored generated directory."
+}
