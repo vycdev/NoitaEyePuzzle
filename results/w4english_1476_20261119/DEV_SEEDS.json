@@ -1,0 +1,15 @@
+{
+  "known": 449,
+  "letters": 1027,
+  "engine_rung": "C",
+  "budget_seconds": 1200,
+  "text_limit": 400,
+  "new_plants": {
+    "new_en_C1": {"rung": "C", "text_seed": 14760101, "key_seed": 10000014760201},
+    "new_en_C2": {"rung": "C", "text_seed": 14760102, "key_seed": 10000014760202},
+    "new_en_A": {"rung": "A", "text_seed": 14760103, "key_seed": 10000014760203}
+  },
+  "source": "Same pinned public English source as the 1473 freeze, using 1414 draws and move sampler by rejection.",
+  "fixed_plant_labels": ["A_en", "C_en", "C_fi"],
+  "comparisons": "Run the frozen 1473 rung C engine on all new plants. A fixed-arm pass requires C1 >=1007 and all-nine exact legal re-encryption. Panel success requires at least 3 qualifying English fix runs, C_fi exactly 1027, and more qualifying new English fix runs than controls on paired plants."
+}

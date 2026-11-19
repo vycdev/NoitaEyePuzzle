@@ -1,0 +1,28 @@
+{
+  "arms": {
+    "O0": "Unchanged frozen engine at the plant's own rung",
+    "O1": "Unit move-type selectors for each letter, with no labels or positions supplied",
+    "O2": "Unit reset deck labels, with no move information supplied",
+    "O3": "Plant suffix polarities when hidden-letter literals first materialize, without changing clauses",
+    "O4": "Complete known text of message 5 (77 additional letters), with a rebuilt native root"
+  },
+  "cases": [
+    "A_en",
+    "C_en"
+  ],
+  "seconds_per_child": 600,
+  "text_limit": 400,
+  "grading": "Original 449-known packet and unchanged C1 in all arms. Validate all nine re-encryptions and the supplied clue where applicable.",
+  "choice": "If no eligible arm improves on O0 by 30 or more summed best correct characters, record \u201cnot a type, label or phase problem\u201d and choose F2. Otherwise choose the earliest of O1, O2, O3 that reaches C1 >=1007 on both plants. If none does, choose the largest sum of best correct characters. A run without certificates contributes 0. Break ties in O1/O2/O3 order. O4 never selects a fix. A dropped arm is ineligible.",
+  "fixes": {
+    "O1": "F1",
+    "O2": "F3",
+    "O3": "F2",
+    "default": "F2"
+  },
+  "drop_order": [
+    "O4",
+    "O2",
+    "new English rung A plant"
+  ]
+}
