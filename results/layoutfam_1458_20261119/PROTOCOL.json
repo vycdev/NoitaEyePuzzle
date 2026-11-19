@@ -1,0 +1,157 @@
+{
+  "awake_seconds": 640.7345737500582,
+  "curve": {
+    "fractions": [
+      "7/16",
+      "3/8",
+      "1/4",
+      "1/8",
+      "0"
+    ],
+    "rounding": "Frozen 449-position mask at 7/16. At the other positive cuts, round each message length times the fraction to the nearest integer, ties to even.",
+    "zero": "Anonymous shared ciphertext openings and each first reset emission; no letter names. Same root-only layers."
+  },
+  "dependencies": {
+    "numpy": "2.5.4",
+    "python-sat": "1.9.dev17"
+  },
+  "family": "Both index orders, all nonzero strides and floor offsets, normalize r0=0 at advance +1. Physical hole n-1 is checked after deduplication.",
+  "files": [
+    {
+      "bytes": 5291,
+      "path": "scripts/lf1458_build.py",
+      "sha256": "33ee8e8b20608fed76617a70fbb13e6a55b5b83aa921ca1c908f728039ed3454"
+    },
+    {
+      "bytes": 1764,
+      "path": "scripts/lf1458_common.py",
+      "sha256": "3d44011bda71c1a65d5d9ab1c5bb5f08f314713563f104a5a3e9aa69816ea3ed"
+    },
+    {
+      "bytes": 4204,
+      "path": "scripts/lf1458_family.py",
+      "sha256": "7b6484527978a60854e125661cf53a11c1a314de1b0648d822b0d13b77951826"
+    },
+    {
+      "bytes": 4560,
+      "path": "scripts/lf1458_grade.py",
+      "sha256": "df24eea4b3d7da0efa8d1894c09e6e50117f0beb98fa6ca0b7afb45a450812bd"
+    },
+    {
+      "bytes": 2855,
+      "path": "scripts/lf1458_pins.py",
+      "sha256": "904ade3480714ed857d00ca249d3ff6b6ab15998292f80a7d0b318852e6dbd46"
+    },
+    {
+      "bytes": 4102,
+      "path": "scripts/lf1458_prepare.py",
+      "sha256": "c8747efff1df09d5c6906dec8830e4de909fbcae733564eae55e7386bc39c9bb"
+    },
+    {
+      "bytes": 7665,
+      "path": "scripts/lf1458_refute.py",
+      "sha256": "ae880e231c5cb4622acfda4dce7702c763819c08c1641c91fcb3bf448869f416"
+    },
+    {
+      "bytes": 11305,
+      "path": "scripts/lf1458_run.py",
+      "sha256": "d5108e4427f47f944c70da152ef1082a93f61637f946ce0be2617d15edff7405"
+    },
+    {
+      "bytes": 4325,
+      "path": "scripts/lf1458_toys.py",
+      "sha256": "95237e808fb81a1dc086f681464aeb777496c7aa8382b2b1c08d825f012e31c4"
+    },
+    {
+      "bytes": 198,
+      "path": "results/layoutfam_1458_20261119/START.json",
+      "sha256": "1c003c747f58408befddcc3e292de48522ba6679e093910681cc81e9360f8f71"
+    },
+    {
+      "bytes": 3486,
+      "path": "results/layoutfam_1458_20261119/STAGE0_PINS.json",
+      "sha256": "010578d5ea3792e08ab121157cca2fd311c580831d0f5d71a1ec8484fc424b76"
+    },
+    {
+      "bytes": 1096,
+      "path": "results/layoutfam_1458_20261119/STAGE0_REPLAY.json",
+      "sha256": "05f1435b05d20d430cd07facc385aa7d8db061b545c9802467f3481bd692c37f"
+    },
+    {
+      "bytes": 10764,
+      "path": "results/layoutfam_1458_20261119/STAGE0.json",
+      "sha256": "9c48fefb0822524506967a11bd20e42b80c3a1cd15df146ade1090e06444d74b"
+    },
+    {
+      "bytes": 1703,
+      "path": "results/layoutfam_1458_20261119/STAGE1.json",
+      "sha256": "8ff0544bfb74a0c22909963bfec2893ca0472337263880dbb8a8f89b18c074f7"
+    },
+    {
+      "bytes": 106746,
+      "path": "results/layoutfam_1458_20261119/FAMILY.json",
+      "sha256": "b65b0d7cc1fa71eb124ef0c434dbe9804eb403f1b4b7b14330ca2c96dee08374"
+    },
+    {
+      "bytes": 101739,
+      "path": "results/layoutfam_1458_20261119/TOYS.json",
+      "sha256": "f729c8c4891031861b5fd903aeb9879d66dc4a832fea915cc7a7221df14daf5b"
+    }
+  ],
+  "free_bytes": 102809600000,
+  "order": "FAMILY.json order. Rank retained layouts by deepest completed/attempted layer, break depth ties by family order.",
+  "panel": {
+    "C1": "Pool distinct texts. Rank by global S, encounter order on ties. Frozen R2 top 20, 98% agreement and \u22122.46 floor, then unchanged guarded R0.",
+    "RSS_bytes": 4294967296,
+    "drop_order": [
+      "random_fi0",
+      "fi1"
+    ],
+    "grade": "At least 1007/1027 and independently replay both legal keys on all nine messages. 3/4 opened and 1/2 in-family. Out-of-family abstention or a passing text. Null abstains with zero readable certificates.",
+    "max_layouts": 10,
+    "minimum_free_bytes": 6442450944,
+    "native": "Frozen 1393 search and 1394 tables, with supplied layout input and passive all-certificate logging. Archive full witness streams.",
+    "native_seconds": "floor(1200 / number actually run) for each layout; at least 120, total at most 1200 per case.",
+    "order": [
+      "en0",
+      "en1",
+      "fi0",
+      "fi1",
+      "family_en0",
+      "family_fi0",
+      "random_en0",
+      "random_fi0",
+      "null_en0"
+    ],
+    "worker_limit": 2
+  },
+  "pilot": "Continue only when both true layouts survive and each case has at most 12 survivors or 10% of F.",
+  "plants": {
+    "law": "Uniform draw from distinct row-zero-legal F excluding floor-00; independent fresh legal key and fixed source per case.",
+    "seeds": {
+      "key": [
+        11458003000000,
+        11458003000001
+      ],
+      "layout": [
+        145820261119,
+        145820261120
+      ],
+      "search": [
+        1458004000,
+        1458004001
+      ]
+    }
+  },
+  "refuter": {
+    "PROP_seconds": 12,
+    "clause_search": false,
+    "clause_seconds": 35,
+    "clauses": "Frozen READSAT clamped adaptive encoding, truncated to observed prefixes, zero search decisions.",
+    "exact_rejection": "Only a proved contradiction. Keep caps.",
+    "identity": "Reject reader at site n-1 by row zero.",
+    "prop": "Frozen 1454 PROP with all readers assigned before its root pass."
+  },
+  "scope": "Opened synthetic practice only. Structured layouts are an assumption with no Eye evidence.",
+  "utc": "2026-11-19T07:22:06.736488+00:00"
+}
