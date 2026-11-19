@@ -1,0 +1,176 @@
+{
+  "awake_seconds": 4150.506750854431,
+  "cases": {
+    "en0": {
+      "C1": {
+        "correct": 1021,
+        "exact_messages": 9,
+        "residuals": [
+          83,
+          86,
+          90,
+          91,
+          93,
+          94
+        ],
+        "text_sha256": "8b78d26322dfe4040506be5ddd346769156a4e400780199f8472c5deb9187435"
+      },
+      "C1_P": {
+        "correct": 1021,
+        "exact_messages": 9,
+        "residuals": [
+          83,
+          86,
+          90,
+          91,
+          93,
+          94
+        ],
+        "text_sha256": "8b78d26322dfe4040506be5ddd346769156a4e400780199f8472c5deb9187435"
+      },
+      "frontier": {
+        "beam_pruned": 415464,
+        "distinct_texts": 840,
+        "elapsed_seconds": 1200.0131685,
+        "expanded": 809588,
+        "status": "CAPPED"
+      },
+      "pool": 840,
+      "proof": [],
+      "readable_pool": 142,
+      "status": "C1_RETURN"
+    },
+    "en1": {
+      "C1": {
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "text_sha256": "4f82f0c1b9d35a6d9a0aa48197818b563bfffa510edef5d2299ff077f6534233"
+      },
+      "C1_P": {
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "text_sha256": "4f82f0c1b9d35a6d9a0aa48197818b563bfffa510edef5d2299ff077f6534233"
+      },
+      "frontier": {
+        "beam_pruned": 84298,
+        "distinct_texts": 4013,
+        "elapsed_seconds": 388.760846833,
+        "expanded": 469648,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "pool": 4013,
+      "proof": [],
+      "readable_pool": 1,
+      "status": "C1_RETURN"
+    },
+    "fi0": {
+      "C1": {
+        "correct": 1026,
+        "exact_messages": 9,
+        "residuals": [
+          316
+        ],
+        "text_sha256": "f1b99e63b5788b9b681adccabb0a1b43d3436f5366731ad45ed6393d04fcd0e8"
+      },
+      "C1_P": {
+        "correct": 1026,
+        "exact_messages": 9,
+        "residuals": [
+          316
+        ],
+        "text_sha256": "f1b99e63b5788b9b681adccabb0a1b43d3436f5366731ad45ed6393d04fcd0e8"
+      },
+      "frontier": {
+        "beam_pruned": 154214,
+        "distinct_texts": 61781,
+        "elapsed_seconds": 346.989979875,
+        "expanded": 266079,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "pool": 61781,
+      "proof": [],
+      "readable_pool": 640,
+      "status": "C1_RETURN"
+    },
+    "fi1": {
+      "C1": {
+        "correct": 1023,
+        "exact_messages": 9,
+        "residuals": [
+          897,
+          900,
+          902,
+          907
+        ],
+        "text_sha256": "f30b0c3cb8db3dbdeb621519553d05e6e5cd9d0ba2a3e6377a751b019551af1b"
+      },
+      "C1_P": {
+        "correct": 1023,
+        "exact_messages": 9,
+        "residuals": [
+          897,
+          900,
+          902,
+          907
+        ],
+        "text_sha256": "f30b0c3cb8db3dbdeb621519553d05e6e5cd9d0ba2a3e6377a751b019551af1b"
+      },
+      "frontier": {
+        "beam_pruned": 359751,
+        "distinct_texts": 41164,
+        "elapsed_seconds": 511.517066667,
+        "expanded": 458709,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "pool": 41164,
+      "proof": [],
+      "readable_pool": 41164,
+      "status": "C1_RETURN"
+    },
+    "null_en0": {
+      "C1": null,
+      "C1_P": null,
+      "frontier": {
+        "beam_pruned": 0,
+        "distinct_texts": 2,
+        "elapsed_seconds": 1200.003892083,
+        "expanded": 1250353,
+        "status": "CAPPED"
+      },
+      "pool": 2,
+      "proof": [
+        {
+          "candidate_sha256": "76efef08cbb16370522d8c4dcaa1406af9644054d8cc375aedf95322bf3121a3",
+          "distance": 390,
+          "far_sha256": "c9d9aee363eea4844ede0f8c2e9d9bf02616b72ea6a432335a99e79239e7e062",
+          "rank": 2,
+          "seconds": 0,
+          "status": "SAT_POOL"
+        },
+        {
+          "candidate_sha256": "c9d9aee363eea4844ede0f8c2e9d9bf02616b72ea6a432335a99e79239e7e062",
+          "distance": 390,
+          "far_sha256": "76efef08cbb16370522d8c4dcaa1406af9644054d8cc375aedf95322bf3121a3",
+          "rank": 1,
+          "seconds": 0,
+          "status": "SAT_POOL"
+        }
+      ],
+      "readable_pool": 0,
+      "status": "AMBIGUOUS"
+    }
+  },
+  "counts": {
+    "C1": 4,
+    "C1_P": 4
+  },
+  "free_bytes": 79872000000,
+  "null_clean": true,
+  "omitted": [],
+  "output_seal_commit": "ad78297d9c0b40272f407f4438239708d6f844f7",
+  "remaining_seconds": 8449.49324914557,
+  "status": "PASS",
+  "utc": "2026-11-19T17:15:26.514481+00:00"
+}

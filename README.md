@@ -1,5 +1,12 @@
 # Noita Eye Messages
 
+**PROOFSEL, step 1474.** The selector checks for legal texts more than 20 letters from a candidate when C1 abstains. [Report](notes/PROOFSEL_20261119.md)
+
+- **Step 1470.** The compact clause search and both selectors passed 1/4 fresh 7/16 plants with a clean shuffle. [Report](notes/STRUCTGATE716_20261119.md)
+- **Step 1471.** Both half-known compact W4 pilots produced zero certificates. [Report](notes/W4CLAUSE_20261119.md)
+- **Step 1472.** C2 passed 38/67 opened archive views and the same one of three opened 1470 plants as C1. The fresh gate stayed closed. [Report](notes/POOLSEL716_20261119.md)
+- **Step 1473.** The channelled solver passed one of two plants at each move-type rung. The first miss already occurred under L1249. [Report](notes/W4LADDER_20261119.md)
+
 **LAYOUTFAM, step 1458.** At 7/16 known text, the 82-layout family left one layout on each plant drawn from the family. C1 passed 4/4 opened and 0/2 in-family. Both random controls and the shuffled null were clean. [Report](notes/LAYOUTFAM_20261119.md)
 
 **Step 1453.** The two methods together recovered the whole practice text for two of the four message sets. The closest miss was five letters short of the 98 percent target, and both controls gave no return. [Report](notes/CLAUSEFRESH_20261119.md)
@@ -55,6 +62,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-19 / 1474|Arm A with C1-P, L1249, 29 cards, supplied F readers|7/16 (449/1,027)|Fresh 4/4 C1-P and 4/4 C1, clean shuffle|1,200 s frontier and 600 s per proof|
 |2026-11-19 / 1458|L1249, names unknown, readers from family F, 29 cards|7/16 (449/1,027)|4/4 opened and 0/2 in-family, clean controls|1,200 s per case|
 |2026-11-19 / 1455|L1249, names and readers unknown, 29 cards|7/16 (449/1,027)|0/2 pilot certificates, C1 abstained twice, no full reader layout|600 s per pilot|
 |2026-11-19 / 1455|L1249, names unknown, readers supplied, 29 cards|7/16 (449/1,027)|en0 C1 1,027/1,027, exact replay of all nine messages|600 s|

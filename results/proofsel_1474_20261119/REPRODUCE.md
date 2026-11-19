@@ -25,7 +25,7 @@ clock, same two-worker limit and pinned parent assets.
   inputs. Commit and push the output
   and decision seal before `pf1474_panel.py grade`. Use the same Python executable
   for each command. The case seeds, source editions, layout seed and null recipe
-  are in the panel plan. Only the sealer and post-seal grader generate any answer
+  are in the panel plan. Only the sealer and post-seal grader generate the fresh answer
   text. The sealer keeps no answer files.
 - `~/eyeloop/venv/bin/python -B scripts/pf1474_close.py manifest` records file
   hashes and sizes for local bulk evidence. The retained witness pool from
@@ -36,5 +36,4 @@ The opened proof driver checks legal witness replay for any returned key or
 counterexample. To replay one solver query with the same settings, use its
 `launch.json` command and replace the last awake deadline argument before the
 safety flags with the current `CLOCK_UPTIME_RAW` time plus 599.35. Run it through
-the bounded driver so it has the disk and RSS checks. The solver outputs are
-CPU-budgeted, so finish times and capped certificate streams can vary.
+the bounded driver so it has the disk and RSS checks. The searches use awake-time caps, so finish times and capped certificate streams can vary.

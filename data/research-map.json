@@ -848,6 +848,14 @@
     {
       "date": "2026-11-19",
       "summary": "Step 1471 pending Tier 1 rows folded. The compact W4 engine matched the legal move catalogue and all 24 brute-force toy puzzles. The two half-known W4 pilots produced 0 legal certificates and 0/2 qualifying C1 returns."
+    },
+    {
+      "date": "2026-11-19",
+      "summary": "Step 1472 pending Tier 1 rows folded. C2 made 38 passing picks on 67 archived 7/16 views and abstained on every truth-removed view. It recovered only the same exact Finnish plant as C1 in the opened three-pool check, which stopped the fresh gate."
+    },
+    {
+      "date": "2026-11-19",
+      "summary": "Step 1473 pending Tier 1 rows folded. The channelled ladder first missed at rung A, before single swaps or 4-cycles were added. On the paired full-W4 plants, the channelled engine passed 1/2 and the frozen 1471 engine passed 1/2."
     }
   ],
   "nodes": [
@@ -13709,7 +13717,7 @@
       "title": "Sealed fresh 7/16 prefix gate passed",
       "entryCondition": "29-card L1249 practice model, nine resets, 449 known prefix letters, fixed readers and unknown names and moves.",
       "rule": "Use the pinned faster 1393 solver, frozen 1394 tables and R2 with the −2.46 floor.",
-      "observed": "Published PASS with 4/4 exact texts, 1,027 characters per plant and legal replay of all nine messages at each cutoff from 1,200 to 14,400 s. The matched null was UNSAT with no certificates. Output seal 9b2966c3a, witness seal 1be683558, grade 58db3541a. Step 1436 independently confirmed the result and reproduced the Finnish certificate byte for byte. With reader positions hidden, the 1452 opened practice pilot produced no certificates. Step 1454 removed at most 4.93 layout bits and put at least 14 true readers in the top three on only one of six cases, so its recovery pilot stayed unrun. Step 1455 joint reader clauses reached no complete candidate in two 600-second pilots. The supplied-reader en0 baseline recovered 1,027/1,027 with all nine messages replayed. Step 1458 left only the planted layout in each of six opened or re-encrypted practice plants drawn from its 82-layout family. C1 passed 4/4 opened and 0/2 in-family at 1,200 seconds per case, with clean controls. Step 1453. The two methods together recovered the whole practice text for two of the four message sets. The closest miss was five letters short of the 98 percent target, and both controls gave no return. Step 1456. The 64-bit solver found 1,427 legal answers to the 29-card practice puzzle, but none met the readability cutoff and it returned no answer. The required replay failed, so the run stopped before testing larger decks or measuring their ties. Step 1467 supplied true layouts from family F. The English stride branch read the full planted suffix before eviction. The Finnish branch stayed queued at depth 5. Exact composition tables expanded 23.7% more Finnish states, with zero recoveries on both two-case stride pilots. The fresh panel stayed behind the pilot rule. Step 1465 returned 3/4 exact Finnish verse texts with supplied floor readers and a clean shuffle. C1 abstained on the fourth despite a retained exact certificate. The missing translation table blocked the specified English panel. Step 1469 certified complete texts before beam eviction. Both entry arms recovered the opened English stride text exactly. The fixed shallow share advanced the Finnish planted state from depth 5 to 24 without reading any hidden letters. Entry alone passed 2/4 sealed fresh plants with 1,017 and 1,021 correct characters, exact legal replay, and a clean shuffle. C1 abstained on the exact singleton in a third pool. The uniform sample covered two noncanonical reversed floor layouts. The panel fell short of the handoff rule.",
+      "observed": "Published PASS with 4/4 exact texts, 1,027 characters per plant and legal replay of all nine messages at each cutoff from 1,200 to 14,400 s. The matched null was UNSAT with no certificates. Output seal 9b2966c3a, witness seal 1be683558, grade 58db3541a. Step 1436 independently confirmed the result and reproduced the Finnish certificate byte for byte. With reader positions hidden, the 1452 opened practice pilot produced no certificates. Step 1454 removed at most 4.93 layout bits and put at least 14 true readers in the top three on only one of six cases, so its recovery pilot stayed unrun. Step 1455 joint reader clauses reached no complete candidate in two 600-second pilots. The supplied-reader en0 baseline recovered 1,027/1,027 with all nine messages replayed. Step 1458 left only the planted layout in each of six opened or re-encrypted practice plants drawn from its 82-layout family. C1 passed 4/4 opened and 0/2 in-family at 1,200 seconds per case, with clean controls. Step 1453. The two methods together recovered the whole practice text for two of the four message sets. The closest miss was five letters short of the 98 percent target, and both controls gave no return. Step 1456. The 64-bit solver found 1,427 legal answers to the 29-card practice puzzle, but none met the readability cutoff and it returned no answer. The required replay failed, so the run stopped before testing larger decks or measuring their ties. Step 1467 supplied true layouts from family F. The English stride branch read the full planted suffix before eviction. The Finnish branch stayed queued at depth 5. Exact composition tables expanded 23.7% more Finnish states, with zero recoveries on both two-case stride pilots. The fresh panel stayed behind the pilot rule. Step 1465 returned 3/4 exact Finnish verse texts with supplied floor readers and a clean shuffle. C1 abstained on the fourth despite a retained exact certificate. The missing translation table blocked the specified English panel. Step 1469 certified complete texts before beam eviction. Both entry arms recovered the opened English stride text exactly. The fixed shallow share advanced the Finnish planted state from depth 5 to 24 without reading any hidden letters. Entry alone passed 2/4 sealed fresh plants with 1,017 and 1,021 correct characters, exact legal replay, and a clean shuffle. C1 abstained on the exact singleton in a third pool. The uniform sample covered two noncanonical reversed floor layouts. The panel fell short of the handoff rule. Step 1474 proved one exact opened abstention in 39.0 seconds, found twelve ambiguous pools, and returned no proofs after truth removal. With the true layouts supplied, the sealed panel passed 4/4 under both C1 and C1-P, including both stride draws, with a clean matched shuffle. All four plants used C1 returns.",
       "description": "Fresh synthetic benchmark with sealed inputs and outputs in separate solver and evaluator trees.",
       "limits": "This gate supplies known prefixes on 29 cards. It establishes recovery only under that framing and model.",
       "next": "Use a separate frozen fresh gate for a successful three-eighths practice protocol.",
@@ -13769,6 +13777,26 @@
         {
           "label": "Step 1469 frontier entry and shallow-share practice",
           "path": "notes/FRONTENTRY_20261119.md"
+        },
+        {
+          "label": "Step 1474 exact bounded-distance selector",
+          "path": "notes/PROOFSEL_20261119.md"
+        },
+        {
+          "label": "Step 1470 supplied-reader practice",
+          "path": "notes/STRUCTGATE716_20261119.md"
+        },
+        {
+          "label": "Step 1471 supplied-reader practice",
+          "path": "notes/W4CLAUSE_20261119.md"
+        },
+        {
+          "label": "Step 1472 supplied-reader practice",
+          "path": "notes/POOLSEL716_20261119.md"
+        },
+        {
+          "label": "Step 1473 supplied-reader practice",
+          "path": "notes/W4LADDER_20261119.md"
         }
       ]
     }

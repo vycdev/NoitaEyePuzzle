@@ -1,3 +1,22 @@
+## Daily summary — November 19, 2026, step 1474
+
+We built a check for whether any answer that follows the puzzle rules differs from a candidate in more than twenty letters.
+It certified one previously skipped Finnish answer, while twelve other archived choices had different answers that also followed the rules.
+Removing the near-correct candidates produced no false proof.
+Both selectors recovered at least 98 percent of the letters in all four new practice sets.
+Every selected key reproduced all nine coded messages, and both selectors declined the shuffled control.
+
+<!-- BEGIN_PROOFSEL_1474 -->
+## Step 1474 · PROOFSEL
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1474-PROOF | After C1 abstains, try at most three ranked candidates and ask whether a legal text differs in at least 21 hidden letters. Compare with exhaustive toys, opened abstentions and their truth-removed copies. | One exact proof at 39.0 s, twelve ambiguous, zero unknown, and zero proofs after truth removal. All 129 distance verdicts matched the 24 toys. |
+| 1474-PANEL | L1249, 29 cards, names unknown, supplied true F readers, 7/16 known (449/1,027). Run arm A for 1,200 s and C1-P for up to 600 s per proof. | Sealed PASS 4/4 under both selectors at 1,021, 1,027, 1,026 and 1,023. All keys replayed nine messages. The shuffle returned nothing. C1 selected all four plants. |
+
+[Report](PROOFSEL_20261119.md) · [Receipts](../results/proofsel_1474_20261119/)
+<!-- END_PROOFSEL_1474 -->
+
 ## Daily summary — November 19, 2026, step 1469
 
 We checked complete practice messages as soon as the search could read them.
@@ -31755,3 +31774,28 @@ The compact W4 engine matched the legal move catalogue and all 24 brute-force to
 | Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
 | --- | ---: | ---: | --- | --- | --- | --- |
 | 2026-11-19 | 1471 | 1 | W4, 29 cards, names unknown, floor readers supplied, 511/1,027 known. Exact compact clauses with frozen C1. | 0/2 qualifying C1 returns, 0 certificates. | 1,200 s and 400 texts per case, 4 GiB watchdog. | [W4CLAUSE](W4CLAUSE_20261119.md) |
+
+<!-- FOLDED_step1472_IDEAS_ROWS -->
+<a id="folded-step1472-ideas-rows"></a>
+# Step 1472 · POOLSEL716
+
+C2 made 38 passing picks on 67 archived 7/16 views and abstained on every truth-removed view. It recovered only the same exact Finnish plant as C1 in the opened three-pool check, which stopped the fresh gate.
+
+| Hypothesis and tracked setting | Test and expected result | Tier 1 result |
+|---|---|---|
+| C2 improves selection on L1249, 29 cards, names unknown, true readers from F supplied, 7/16 known (449/1,027), sealed fresh. | Pre-register four selectors and require zero wrong archive picks, at least C1’s archive pass count, and 2/3 passing on opened 1470 before the four-plant sealed gate. | NOTHING for fresh transfer. C2 frozen at 38/67 archive passes and 0/67 wrong on truth removal. Opened 1/3 exact with two selection-limited abstentions. Sealed fresh gate unrun. |
+| C1 is the secondary grader on L1249, 29 cards, names unknown, true readers from F supplied, 7/16 known (449/1,027), sealed fresh. | Replay the unchanged C1 decisions, use it as the archive baseline, and compare on the same sealed fresh pools if C2 is admitted. | 85 archived choices reproduced. 36/67 archive passes, one truth-removed wrong pick, and 1/3 exact on opened 1470. Sealed fresh gate unrun. |
+
+[Report](POOLSEL716_20261119.md) · [Receipts](../results/poolsel_1472_20261119)
+
+<!-- FOLDED_step1473_IDEAS_ROWS -->
+<a id="folded-step1473-ideas-rows"></a>
+# Step 1473 pending Tier 1 rows
+
+The channelled ladder first missed at rung A, before single swaps or 4-cycles were added. On the paired full-W4 plants, the channelled engine passed 1/2 and the frozen 1471 engine passed 1/2.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1473 | 1 | L1249, 29 cards, names unknown, floor readers supplied, 7/16 known. Channelled clause search with frozen C1. | 1/2 at or above 1,007/1,027. 430 certificates. | 1,200 s and 400 texts per case, 4 GiB watchdog. | [W4LADDER](W4LADDER_20261119.md) |
+| 2026-11-19 | 1473 | 1 | L1249 plus single swaps, 29 cards, names unknown, floor readers supplied, 7/16 known. Channelled clause search with frozen C1. | 1/2 at or above 1,007/1,027. 427 certificates. | 1,200 s and 400 texts per case, 4 GiB watchdog. | [W4LADDER](W4LADDER_20261119.md) |
+| 2026-11-19 | 1473 | 1 | W4, adding 4-cycles, 29 cards, names unknown, floor readers supplied, 7/16 known. Channelled clause search with frozen C1. | 1/2 at or above 1,007/1,027. 412 certificates. | 1,200 s and 400 texts per case, 4 GiB watchdog. | [W4LADDER](W4LADDER_20261119.md) |
