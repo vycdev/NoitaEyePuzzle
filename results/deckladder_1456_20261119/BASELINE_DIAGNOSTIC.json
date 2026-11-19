@@ -1,0 +1,117 @@
+{
+  "awake_seconds": 597.6730722499778,
+  "comparison": {
+    "ciphertext_exact_messages": 9,
+    "cutoff_from_grade_commit": "58db3541a",
+    "different_input_tokens": [
+      "time cap",
+      "observational tracker path"
+    ],
+    "fg1412_R2_correct": 1027,
+    "fg1412_first_exact_seconds": 121.5286855,
+    "fg1412_frontier_cap": 3215,
+    "fg1412_input": {
+      "bytes": 15534,
+      "path": "results/freshgate716c_1412_20261118/generated/attempts/en0-1795032814449630000/input.txt",
+      "sha256": "0a5eed680f54591e080ed11454bf6270314fbf5be82073bc742907b63c3a90d7"
+    },
+    "fg1412_native": {
+      "bytes": 8434,
+      "path": "results/freshgate716c_1412_20261118/generated/attempts/en0-1795032814449630000/native.json",
+      "sha256": "15151bece531149defa296b2177ecca2c0bff3c8eb212a4d88b7fe95a7ef1545"
+    },
+    "fg1412_seal": {
+      "bytes": 7779,
+      "path": "results/freshgate716c_1412_20261118/generated/attempts/en0-1795032814449630000/SEALED.json",
+      "sha256": "768eb7c513e15b62e1a2510f4e947314456627aea949087054d790a9c733cfdd"
+    }
+  },
+  "files": {
+    "input": {
+      "bytes": 15566,
+      "path": "generated/dl1456/inputs/baseline_29_en0.txt",
+      "sha256": "656f7dbb31dc6cd4b6b07fe374120de6ae3c92b4ee23ba206f050a42dcaf53e2"
+    },
+    "tracker": {
+      "bytes": 2156,
+      "path": "generated/dl1456/inputs/29_en0.truth",
+      "sha256": "3eef820efb179011382f23158dee6fe91227b6b9944f93013c5d58f6821d6cd9"
+    }
+  },
+  "free_bytes": 103219200000,
+  "historical_43": {
+    "binary_ties": 162,
+    "first_informative_characters": 88,
+    "first_informative_depth": 182,
+    "known_fraction": "90%",
+    "log2_tie_product": 162,
+    "receipt": {
+      "bytes": 67552,
+      "path": "results/tieturn43_1443_20261119/STAGE1.json",
+      "sha256": "883aa68b06d1a46a910aa66e0e0b49d52b4091c7c7e1fe0eff31bf752ef600f1"
+    }
+  },
+  "native": {
+    "beam_pruned": 111801,
+    "certified_completions": 1427,
+    "distinct_texts": 1427,
+    "elapsed_seconds": 229.625038958,
+    "first_prune_depth": 37,
+    "first_prune_seconds": 3.397795042,
+    "frontier_cap": 1609,
+    "frontier_peak": 1609,
+    "maximum_depth": 133,
+    "nodes": 179955,
+    "root_consistent": true,
+    "root_seconds": 0.194409875,
+    "status": "BEAM_EXHAUSTED"
+  },
+  "nodes_per_second": 783.6906672573934,
+  "planted_branch": {
+    "depth": 34,
+    "end_frontier_rank": null,
+    "last_completed_before_pop_sample": {
+      "frontier": 1609,
+      "node": 18876,
+      "truth_decided": 578,
+      "truth_depth": 34,
+      "truth_priority": -1.7224314495131363,
+      "truth_rank": 1609
+    },
+    "status": "evicted"
+  },
+  "scores": {
+    "C1": null,
+    "C1_source": null,
+    "R2": null,
+    "best_retained_correct": 950,
+    "eligible_distinct": 1427,
+    "readable": 0,
+    "retained_at_98": 0
+  },
+  "status": "BASELINE_FAILED",
+  "timing": {
+    "argv": [
+      "generated/wm1439/wm1439",
+      "generated/dl1456/inputs/baseline_29_en0.txt",
+      "generated/dl1456/outputs/baseline_29_en0.json"
+    ],
+    "awake_at_launch": 140.49971845792606,
+    "cap_seconds": 600,
+    "cpu_seconds": 217.56649,
+    "elapsed_seconds": 229.9360678329831,
+    "free_bytes_before": 103628800000,
+    "launched_utc": "2026-11-19T06:43:08.500025+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/dl1456/outputs/baseline_29_en0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 424722432,
+    "reaped": true,
+    "returncode": 0,
+    "tag": "baseline_29_en0",
+    "watchdog": null
+  },
+  "utc": "2026-11-19T06:50:45.675368+00:00"
+}
