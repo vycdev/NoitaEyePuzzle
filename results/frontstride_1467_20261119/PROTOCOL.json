@@ -1,0 +1,23 @@
+{
+  "awake_seconds": 729.5298105418915,
+  "cases": [
+    "fi0_family_gate",
+    "en0_family_gate",
+    "fi0_floor_gate"
+  ],
+  "definitions": {
+    "COST": "The stride planted prefix remains queued at the budget cap and mean expansion costs at least three times the matched Finnish floor run.",
+    "ORDER": "The planted prefix is evicted by beam rank or remains queued while another branch at that depth is expanded.",
+    "PRUNE": "A compatible planted arm is rejected by a legality, propagation or suffix check. Stop and fix.",
+    "depth": "Tree depth counts binary decisions. Suffix depth counts deterministically read unknown letters across the nine messages and is the pilot's ten-letter metric.",
+    "pilot": "Proceed if either new C1 recovery is exact where old C1 misses, or both new runs certify at least ten more suffix letters along the planted path, and both floor elapsed ratios are at most 1.25.",
+    "precedence": "A hard rejection is PRUNE. Beam eviction is ORDER. A queued cap is COST at the threefold threshold and otherwise ORDER only if same-depth competitors pass it. Record simultaneous same-depth competition as secondary evidence.",
+    "profile": "Separate exclusive stopwatch totals for propagation, its row checks, matching and composition, reader traversal, scoring and other work. Compare means over finished and timed-out expansions, excluding the root."
+  },
+  "free_bytes": 96256000000,
+  "max_children": 2,
+  "memory_watchdog_bytes": 4294967296,
+  "solver_awake_seconds": 1200,
+  "solver_reads_planted_key": false,
+  "utc": "2026-11-19T11:57:02.066452+00:00"
+}

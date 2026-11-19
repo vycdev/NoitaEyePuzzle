@@ -1,0 +1,54 @@
+{
+  "corrected_child": {
+    "argv": [
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/refill_layout",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/fs1467/stage0_corrected/fi0_family_gate/input.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/fs1467/stage0_corrected/fi0_family_gate/native.json",
+      "--reader-layout",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/fs1467/stage0_corrected/fi0_family_gate/readers.txt"
+    ],
+    "awake_seconds": 120.05131629202515,
+    "cap_seconds": 123,
+    "free_bytes": 96665600000,
+    "pid": 12357,
+    "reaped": true,
+    "returncode": 0,
+    "sampled_peak_rss": 147537920,
+    "utc": "2026-11-19T11:47:38.197067+00:00",
+    "watchdog": null
+  },
+  "corrected_expanded": 6724,
+  "corrected_input": {
+    "bytes": 15487,
+    "path": "generated/fs1467/stage0_corrected/fi0_family_gate/input.txt",
+    "sha256": "a933abdad8cdda5ea139755feed457ba62cb6f71c0057954483e21cf572afcf4"
+  },
+  "initial_child": {
+    "argv": [
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/refill_layout",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/fs1467/stage0/fi0_family_gate/input.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/fs1467/stage0/fi0_family_gate/native.json",
+      "--reader-layout",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/fs1467/stage0/fi0_family_gate/readers.txt"
+    ],
+    "awake_seconds": 0.7848702910123393,
+    "cap_seconds": 123,
+    "free_bytes": 96665600000,
+    "pid": 12313,
+    "reaped": true,
+    "returncode": 0,
+    "sampled_peak_rss": 23183360,
+    "utc": "2026-11-19T11:46:20.086593+00:00",
+    "watchdog": null
+  },
+  "initial_native": {
+    "bytes": 8765,
+    "path": "generated/fs1467/stage0/fi0_family_gate/native.json",
+    "sha256": "60c57c1e11c4a8216b21cad2a39416391f268e62ffdbe051f1c98edc2537d700"
+  },
+  "initially_consistent": false,
+  "initially_expanded": 0,
+  "issue": "The first runner used the serialized floor-coordinate graph with stride readers. It rejected the inconsistent wrapper input before any expansions.",
+  "postprocessing_correction": "The first summary wrapper expected a nested index. The historical grader emits flat records. After reading the existing native results with the corrected wrapper, both exact replay grades passed without rerunning either floor cell.",
+  "resolution": "Rebuild observations with the supplied reader layout using the pinned adapter wrapper, and assert correspondence to the actual archived solver input except for the timed cap."
+}

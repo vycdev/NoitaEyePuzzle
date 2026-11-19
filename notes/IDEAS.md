@@ -1,3 +1,25 @@
+## Daily summary — November 19, 2026, step 1467
+
+We recovered every letter in two practice puzzles that used the original reader positions.
+In the Finnish stride puzzle, the search spent most of its time checking possible card moves and never reached any hidden letters along the planted path.
+In the English stride puzzle, the queue dropped the correct text before the solver could verify it.
+The faster checks expanded almost a quarter more Finnish states, but both stride puzzles still returned no answer and the pilot rule withheld the fresh tests.
+Next we will test whether verifying a complete candidate as soon as it enters the queue saves the English answer.
+
+<!-- BEGIN_FRONTSTRIDE_1467 -->
+## Step 1467 · FRONTSTRIDE
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1467-TRACE | Stride failures start in propagation or queue order. Replay the pinned adapter and reconstruct the planted arm after three answer-free traces. | PRACTICE DIAGNOSTIC · Floor replay 2/2 exact. Finnish stride COST, 17.3× floor per expansion, depth 5 queued at cap with zero suffix reads. English stride ORDER, all 578 suffix letters read at depth 83 before eviction. Zero planted legality failures. |
+| 1467-UNION | Exact subset unions reduce the work of composing possible card moves. Compare every certificate on seven-card floor and stride toys, then replay the two floor controls. | PRACTICE CONTROL · All 78 distinct texts across 24 exhaustive toys. Floor text bytes match in both 29-card cases, with elapsed ratios 1.08 and 1.12. |
+| 1467-PILOT | Faster propagation lifts C1 recovery or advances both planted paths by at least ten suffix letters. Pair old and new on two opened strides at the same cap. | NOTHING for recovery lift · 0/2 old and 0/2 new. Finnish 58,858→72,813 expansions with identical planted depth. English best 962/1,027 in both arms. Fresh panel and matched null withheld at the pilot rule. |
+
+L1249, names unknown, true reader layout from family F supplied, 29 cards, 449/1,027 known, 1,200 seconds per engine and case.
+
+[Report](FRONTSTRIDE_20261119.md) · [Receipts](../results/frontstride_1467_20261119/)
+<!-- END_FRONTSTRIDE_1467 -->
+
 ## Daily summary — November 19, 2026, step 1460
 
 We tested the practice solver with different letter positions and different key draws.
