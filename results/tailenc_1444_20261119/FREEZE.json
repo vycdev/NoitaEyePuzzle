@@ -1,0 +1,299 @@
+{
+  "utc": "2026-11-19T02:47:59.110678+00:00",
+  "awake_seconds": 987.1063884169562,
+  "remaining_seconds": 9812.893282250036,
+  "free_bytes": 107724800000,
+  "status": "FROZEN_SYNTHETIC_PRACTICE",
+  "sources": [
+    {
+      "path": "scripts/te1444_pins.py",
+      "bytes": 8534,
+      "sha256": "1292ea105846baed6f0ab072a5e971270d4be1254c1452f8a10c5873fff836f2"
+    },
+    {
+      "path": "scripts/te1444_model.py",
+      "bytes": 15724,
+      "sha256": "04a748fe7b7dc2216fb01b5a54a3b2256ce0e6a52a0785f4f0ef3322a641a027"
+    },
+    {
+      "path": "scripts/te1444_checks.py",
+      "bytes": 8929,
+      "sha256": "e6c438ffba70db566f0d054a4514817661e66f5135af9d4ec0ab723a19056417"
+    },
+    {
+      "path": "scripts/te1444_checkrun.py",
+      "bytes": 2730,
+      "sha256": "71805f639ac33018592dcddaa186ad1a73e79e8bca90f4cdb11eb347942af8d7"
+    },
+    {
+      "path": "scripts/te1444_search.py",
+      "bytes": 5025,
+      "sha256": "579974e118a306d4c59161f363241985e18b6baf30b697ab14a59215a970f15d"
+    },
+    {
+      "path": "scripts/te1444_run.py",
+      "bytes": 21034,
+      "sha256": "145d62f2259939813099d03bc587595404cf741e5c337a45ca6209330c113e1f"
+    }
+  ],
+  "receipts": [
+    {
+      "path": "results/tailenc_1444_20261119/START.json",
+      "bytes": 373,
+      "sha256": "69c6ea9b46f335222712f34136ff54cef70129f5bf5991967d3c25041f66dfe4"
+    },
+    {
+      "path": "results/tailenc_1444_20261119/STAGE0.json",
+      "bytes": 12716,
+      "sha256": "1d228c6f54f02f2c14c6c0eeb4e0ae7fb147e3063d1102770b17faed269f3c35"
+    },
+    {
+      "path": "results/tailenc_1444_20261119/STAGE1.json",
+      "bytes": 39479,
+      "sha256": "a1850f775ac08d459bb4d629f47dbe5346ba23fe1d6c108f1dcd440c24725f63"
+    }
+  ],
+  "prior": {
+    "path": "results/tailopt_1442_20261119/FREEZE.json",
+    "bytes": 15133,
+    "sha256": "1452d0a0bbc46e3c4c95f36a569928d9686aff8dec1693a22cfe4151d1af11c4"
+  },
+  "versions": {
+    "python": "3.12.15",
+    "ortools": "9.15.6755",
+    "pysat": "1.9.dev17",
+    "numpy": "2.5.4"
+  },
+  "cases": {
+    "EN_a": {
+      "solver_input": {
+        "path": "generated/cg1426/inputs/EN_a.txt",
+        "bytes": 14318,
+        "sha256": "ee7f06ebece16bef0c7e4d2b67ee042465ead1c79751d296f22ccb7d452c9911"
+      },
+      "root": {
+        "path": "generated/cg1426/inputs/EN_a.root.json",
+        "bytes": 83482,
+        "sha256": "c122ce7d1a01943082760e917360d3ea5c0d8524d4f3889076d352d97a625fa0"
+      },
+      "language": "en",
+      "known": 385,
+      "first_incumbent": {
+        "path": "generated/lr1434/inputs/EN_a_seed.json",
+        "bytes": 21984,
+        "sha256": "2afaf75b75c05425e5b72cd2dd1c3828e6230c9128be7117580a2cb5e502f959"
+      },
+      "pool": {
+        "path": "generated/cg1426/outputs/main_EN_a_EN_a_P.json",
+        "bytes": 11937717,
+        "sha256": "86b79cfae36945002a645143826b158245517e3594760562973367c09aab2cd7"
+      }
+    },
+    "cr_fi0": {
+      "solver_input": {
+        "path": "generated/cg1426/inputs/cr_fi0.txt",
+        "bytes": 14228,
+        "sha256": "552778ddf908e9450eeeec8f3415732d40798a75e4b2b2fa3c1699f218504261"
+      },
+      "root": {
+        "path": "generated/cg1426/inputs/cr_fi0.root.json",
+        "bytes": 82745,
+        "sha256": "b062d0dd0ef721d50f5e852e85a7ad41419abd153b34927c3809e93d51762cc9"
+      },
+      "language": "fi",
+      "known": 385,
+      "first_incumbent": {
+        "path": "generated/lr1434/inputs/cr_fi0_seed.json",
+        "bytes": 21997,
+        "sha256": "8573b9640773da65ad8eb23133614d5e730afd18b6e6eb18d159627851ef4576"
+      },
+      "pool": {
+        "path": "generated/cg1426/outputs/replay_main_cr_fi0_P.watchdog.json",
+        "bytes": 632548,
+        "sha256": "32d2308a10c89b4f4659499ffc118d180b63c3dc65e352d2835d5be5b67b2155"
+      }
+    },
+    "EN_c": {
+      "solver_input": {
+        "path": "generated/cg1426/inputs/EN_c.txt",
+        "bytes": 14278,
+        "sha256": "91e0ed70cecc1635e88609795af7fb7d866329486e3efdaf854123e3e876e3b0"
+      },
+      "root": {
+        "path": "generated/cg1426/inputs/EN_c.root.json",
+        "bytes": 82909,
+        "sha256": "3579c193d1832b7c1b08e36ceedc7e975a8b5d42038b8332148dd576a30cc299"
+      },
+      "language": "en",
+      "known": 385,
+      "first_incumbent": {
+        "path": "generated/lr1434/inputs/EN_c_seed.json",
+        "bytes": 21987,
+        "sha256": "7d65b715439668cbf17d5c7c56f188f87f51b7f519d4b9945446c399f6659a15"
+      },
+      "pool": {
+        "path": "generated/cg1426/outputs/confirm_EN_c_P.json",
+        "bytes": 1318530,
+        "sha256": "64cf1e5f32a5670e820bd010c624ad7fc097438df6493dab98ff4a96af9c8fde"
+      }
+    },
+    "cr_en1": {
+      "solver_input": {
+        "path": "generated/cg1426/inputs/cr_en1.txt",
+        "bytes": 14341,
+        "sha256": "1ed1d804de45332b6fe761b54760d5314f493acf650dd71e60edd696c93214cf"
+      },
+      "root": {
+        "path": "generated/cg1426/inputs/cr_en1.root.json",
+        "bytes": 82940,
+        "sha256": "354ca9c3f05ee1cf06cee7b7053ac5a8e593c7879c3e69d47c3495d88958ebb6"
+      },
+      "language": "en",
+      "known": 385,
+      "first_incumbent": {
+        "path": "generated/lr1434/inputs/cr_en1_seed.json",
+        "bytes": 21994,
+        "sha256": "b53eb73b4653e0c30e07fc6f53dc6c08808a9e943f3c2ce1b7b3c3ac601b6578"
+      },
+      "pool": {
+        "path": "generated/cg1426/outputs/confirm_cr_en1_P.json",
+        "bytes": 363780,
+        "sha256": "f19ae3304dfe45f07c5780cc58cf4747c49e9fd8a05acc8d8c3935620f01c305"
+      }
+    }
+  },
+  "scoring": {
+    "r2": {
+      "bytes": 3703,
+      "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+      "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+    },
+    "guard": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    "thresholds": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    },
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "assets": [
+      {
+        "path": "generated/cg1426/assets/S_en.bin",
+        "bytes": 119206296,
+        "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+      },
+      {
+        "path": "generated/cg1426/assets/S_fi.bin",
+        "bytes": 119206296,
+        "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+      },
+      {
+        "path": "generated/cg1426/assets/lm_en.bin",
+        "bytes": 4415040,
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      {
+        "path": "generated/cg1426/assets/lm_fi.bin",
+        "bytes": 4415040,
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      }
+    ],
+    "required": 1007,
+    "inclusive_cutoff": true,
+    "rules": [
+      "R2",
+      "R0_guarded"
+    ],
+    "equivalence": "Both the planted and returned legal keys exactly reproduce all nine ciphertexts, including every differing letter."
+  },
+  "root": {
+    "path": "generated/to1442/stock/to1442_root.dylib",
+    "bytes": 274384,
+    "sha256": "748c5c73518f946e266699389997a07f61db39f9d7f82eb31293bf9bd8b4f440"
+  },
+  "null_pool": {
+    "path": "generated/lr1434/outputs/pool_null.json",
+    "bytes": 3029,
+    "sha256": "c57c111c6c2eaf3249e7c608979576e053c8384e6d40a19a2041133990a514f6"
+  },
+  "framing": {
+    "cards": 29,
+    "letters": 27,
+    "known_prefix_letters": 385,
+    "total": 1027,
+    "supplied_readers": true,
+    "fixed_exterior": "Current leader's letters and shared observed prefixes. All names and rows stay variable wherever the exact rooted domains allow."
+  },
+  "encoding": "Card-at-position integer vectors with AllDifferent and element transport. An open row's identity/triangle/two-swap menu is encoded by endpoint and image element channels plus moved-position counts. Full concrete leader solution as a hint on rank one.",
+  "objective": {
+    "scale": 1000,
+    "shuffle_seed": 144202,
+    "order": 2,
+    "weights_sha256": {
+      "EN_a": {
+        "TAILOPT": "0e52a70b370ff7607d16bcedb6004ba7de3912b831021ae95140be5fd1592910",
+        "SHUFFLED": "693fabe40597ecd770f6c9ce16fb4eed9516c66e1228423ae9edaec66594bf5d"
+      },
+      "cr_fi0": {
+        "TAILOPT": "4087d99ecf113221c3b77c10bf1bed8a11767c77d1a29518510aff0ed5cb98d4",
+        "SHUFFLED": "5b1e6b09360a624bab6922b57637575b631e5b372f3c13a8ab734a560c4101c4"
+      }
+    },
+    "definition": "Unchanged 1442 conditional bigram integer sum, including the boundary pair."
+  },
+  "search": {
+    "workers": 2,
+    "threads_per_worker": 1,
+    "memory_bytes_per_worker": 4294967296,
+    "disk_floor_bytes": 6442450944,
+    "hard_awake_seconds": 10800,
+    "random_seed": 144203,
+    "root_seconds": 20,
+    "absolute_gap": 0,
+    "relative_gap": 0,
+    "solver_memory_mb": 3800,
+    "probing": 0,
+    "symmetry": 0,
+    "linearization": 0,
+    "hint": "full leader on rank one",
+    "acceptance": "Exact replay of nine messages, then strict whole-text R2 gains.",
+    "target": "1437 stable three lowest mean hidden R2 messages per pass. In order, release 16, 32, and the whole hidden suffix, clamped and deduplicated.",
+    "panel_initial_solve": 140,
+    "panel_later_solve": 45,
+    "panel_span_seconds": 300,
+    "panel_case_seconds": 1800,
+    "panel_top_per_span": 20,
+    "panel_rank": "Successive optimization with plaintext-tail blocks. Mark exact ranks only through the last consecutive OPTIMAL status. Log best-found tails otherwise.",
+    "pool": "Replace the stable R2 leader at its original pool index and append the best 20 distinct returns by exact R2 if absent. Apply frozen C1 and guards."
+  },
+  "pilot": {
+    "seconds": 600,
+    "widths": [
+      "whole",
+      "32"
+    ],
+    "message": 8,
+    "cases": [
+      "EN_a",
+      "cr_fi0"
+    ],
+    "gate": "Both EN_a releases build below the 4 GiB watchdog and either has a legal return, or fi0 has a legal return scoring at least its planted value or proves optimum."
+  },
+  "panel": {
+    "cases": [
+      "EN_a",
+      "EN_c",
+      "cr_en1",
+      "cr_fi0"
+    ],
+    "shuffled": [
+      "EN_a",
+      "cr_fi0"
+    ],
+    "saved_null": true,
+    "handoff": "At least 3 of 4 C1 outputs with >=1007 correct and exact re-encryption, and the saved null abstains. Reused practice earns zero fresh-gate credit."
+  }
+}

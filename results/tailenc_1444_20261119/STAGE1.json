@@ -1,0 +1,1348 @@
+{
+  "utc": "2026-11-19T02:47:51.421870+00:00",
+  "awake_seconds": 979.4176130419364,
+  "remaining_seconds": 9820.582108124974,
+  "free_bytes": 107724800000,
+  "status": "PASS",
+  "cases": {
+    "member_EN_a_whole": {
+      "status": "PASS",
+      "width": "whole",
+      "start": 45,
+      "size": {
+        "total_variables": 23565,
+        "total_constraints": 27556,
+        "constraint_types": {
+          "linear": 2989,
+          "element": 21757,
+          "all_diff": 749,
+          "bool_or": 1989,
+          "table": 72
+        },
+        "build_model_stats": "optimization model '': (model_fingerprint: 0xcb568a3b2287b7a3)\n#Variables: 23'565 (#ints: 73 in objective) (22'492 primary variables)\n  - 682 Booleans in [0,1]\n  - 2'260 different domains in [-16013,28] with a largest complexity of 659.\n  - 1 constants in {1} \n#kAllDiff: 749\n#kBoolOr: 1'989 (#literals: 1'989)\n#kElement: 21'757\n#kLinear1: 1'388 (#enforced: 1'388 #multi: 96)\n#kLinear2: 1'577 (#enforced: 504) (#complex_domain: 216)\n#kLinearN: 24 (#terms: 682)\n#kTable: 72",
+        "deck_states": 910,
+        "dynamic_transports": 748,
+        "mux_routes": 72,
+        "open_names": 26,
+        "open_rows": 24,
+        "open_letter_positions": 73,
+        "proto_bytes": 8140412
+      },
+      "build_peak_bytes": 326696960,
+      "root_seconds": 0.20508212503045797,
+      "compatible": true,
+      "membership": {
+        "status": "OPTIMAL",
+        "objective": -200533,
+        "fixed_variables": 23564,
+        "seconds": 0.636868
+      },
+      "timing": {
+        "tag": "member_EN_a_whole",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/te1444_checks.py",
+          "member",
+          "generated/te1444/outputs/member_EN_a_whole.json",
+          "generated/to1442/stock/to1442_root.dylib",
+          "generated/cg1426/inputs/EN_a.txt",
+          "generated/lr1434/inputs/EN_a_seed.json",
+          "whole",
+          "generated/te1444/inputs/member_EN_a.json"
+        ],
+        "pid": 37060,
+        "cap_seconds": 120,
+        "launched_utc": "2026-11-19T02:38:52.547638+00:00",
+        "free_bytes_before": 107724800000,
+        "sampled_rss_bytes": 423985152,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 14.91337254201062,
+        "peak_rss_bytes": 431341568,
+        "cpu_seconds": 12.085719,
+        "log": {
+          "path": "generated/te1444/outputs/member_EN_a_whole.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/te1444/outputs/member_EN_a_whole.json",
+        "bytes": 1194,
+        "sha256": "30f59aa84258d23d8b65edb0b64c1f295aae8042d92b7da5f8a8a8cdd3168025"
+      }
+    },
+    "member_cr_fi0_whole": {
+      "status": "PASS",
+      "width": "whole",
+      "start": 45,
+      "size": {
+        "total_variables": 2616,
+        "total_constraints": 3709,
+        "constraint_types": {
+          "linear": 688,
+          "element": 2069,
+          "bool_or": 883,
+          "all_diff": 35,
+          "table": 34
+        },
+        "build_model_stats": "optimization model '': (model_fingerprint: 0xb4be3547e0c4f906)\n#Variables: 2'616 (#ints: 35 in objective) (2'608 primary variables)\n  - 248 Booleans in [0,1]\n  - 34 in [-20492][-20002][-19818][-19690][-19587] ... ][-961][-913][-838][-732][-555][-549][-545][-330]\n  - 1 in [-15397][-14685][-14315][-13915][-13073][ ... ][-4515][-4450][-4099][-2589][-2126][-1217][-838]\n  - 108 in [0][2,28]\n  - 27 in [0,1][3,28]\n  - 27 in [0,2][4,28]\n  - 81 in [0,3][5,28]\n  - 54 in [0,4][6,28]\n  - 108 in [0,5][7,28]\n  - 27 in [0,6][8,28]\n  - 27 in [0,7][9,28]\n  - 54 in [0,8][10,28]\n  - 27 in [0,9][11,28]\n  - 27 in [0,10][12,28]\n  - 54 in [0,11][13,28]\n  - 27 in [0,12][14,28]\n  - 54 in [0,13][15,28]\n  - 27 in [0,15][17,28]\n  - 27 in [0,16][18,28]\n  - 54 in [0,18][20,28]\n  - 54 in [0,20][22,28]\n  - 54 in [0,21][23,28]\n  - 54 in [0,22][24,28]\n  - 54 in [0,24][26,28]\n  - 81 in [0,25][27,28]\n  - 35 in [0,26]\n  - 1'136 in [0,28]\n  - 54 in [1,28]\n  - 1 constants in {1} \n#kAllDiff: 35\n#kBoolOr: 883 (#literals: 883)\n#kElement: 2'069\n#kLinear1: 504 (#enforced: 504 #multi: 32)\n#kLinear2: 176 (#enforced: 168) (#complex_domain: 72)\n#kLinearN: 8 (#terms: 248)\n#kTable: 34",
+        "deck_states": 910,
+        "dynamic_transports": 35,
+        "mux_routes": 34,
+        "open_names": 0,
+        "open_rows": 8,
+        "open_letter_positions": 35,
+        "proto_bytes": 1288059
+      },
+      "build_peak_bytes": 254869504,
+      "root_seconds": 0.282009041053243,
+      "compatible": true,
+      "membership": {
+        "status": "OPTIMAL",
+        "objective": -180779,
+        "fixed_variables": 2615,
+        "seconds": 0.09034500000000001
+      },
+      "timing": {
+        "tag": "member_cr_fi0_whole",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/te1444_checks.py",
+          "member",
+          "generated/te1444/outputs/member_cr_fi0_whole.json",
+          "generated/to1442/stock/to1442_root.dylib",
+          "generated/cg1426/inputs/cr_fi0.txt",
+          "generated/lr1434/inputs/cr_fi0_seed.json",
+          "whole",
+          "generated/te1444/inputs/member_cr_fi0.json"
+        ],
+        "pid": 37061,
+        "cap_seconds": 120,
+        "launched_utc": "2026-11-19T02:38:52.560132+00:00",
+        "free_bytes_before": 107724800000,
+        "sampled_rss_bytes": 269647872,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 5.79103004198987,
+        "peak_rss_bytes": 269778944,
+        "cpu_seconds": 3.989847,
+        "log": {
+          "path": "generated/te1444/outputs/member_cr_fi0_whole.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/te1444/outputs/member_cr_fi0_whole.json",
+        "bytes": 1900,
+        "sha256": "365ebfd2c82af18df05b7920a13939daf477d27e73805143e5d3d0f0893c1f05"
+      }
+    },
+    "member_EN_a_32": {
+      "status": "PASS",
+      "width": "32",
+      "start": 87,
+      "size": {
+        "total_variables": 21313,
+        "total_constraints": 25326,
+        "constraint_types": {
+          "linear": 2525,
+          "element": 20026,
+          "all_diff": 717,
+          "bool_or": 2027,
+          "table": 31
+        },
+        "build_model_stats": "optimization model '': (model_fingerprint: 0x1f239eb8d159fda1)\n#Variables: 21'313 (#ints: 32 in objective) (20'669 primary variables)\n  - 676 Booleans in [0,1]\n  - 2'411 different domains in [-16013,28] with a largest complexity of 659.\n  - 1 constants in {1} \n#kAllDiff: 717\n#kBoolOr: 2'027 (#literals: 2'027)\n#kElement: 20'026\n#kLinear1: 1'375 (#enforced: 1'375 #multi: 92)\n#kLinear2: 1'127 (#enforced: 483) (#complex_domain: 207)\n#kLinearN: 23 (#terms: 676)\n#kTable: 31",
+        "deck_states": 910,
+        "dynamic_transports": 716,
+        "mux_routes": 31,
+        "open_names": 26,
+        "open_rows": 23,
+        "open_letter_positions": 32,
+        "proto_bytes": 6717976
+      },
+      "build_peak_bytes": 315834368,
+      "root_seconds": 0.2052629169775173,
+      "compatible": false,
+      "membership": {
+        "status": "INFEASIBLE",
+        "objective": null,
+        "seconds": 0.215812
+      },
+      "timing": {
+        "tag": "member_EN_a_32",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/te1444_checks.py",
+          "member",
+          "generated/te1444/outputs/member_EN_a_32.json",
+          "generated/to1442/stock/to1442_root.dylib",
+          "generated/cg1426/inputs/EN_a.txt",
+          "generated/lr1434/inputs/EN_a_seed.json",
+          "32",
+          "generated/te1444/inputs/member_EN_a.json"
+        ],
+        "pid": 37087,
+        "cap_seconds": 120,
+        "launched_utc": "2026-11-19T02:39:07.598408+00:00",
+        "free_bytes_before": 107724800000,
+        "sampled_rss_bytes": 380862464,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 9.08827658300288,
+        "peak_rss_bytes": 384008192,
+        "cpu_seconds": 7.000727,
+        "log": {
+          "path": "generated/te1444/outputs/member_EN_a_32.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/te1444/outputs/member_EN_a_32.json",
+        "bytes": 1161,
+        "sha256": "6e2bb2d1383449cc3ebc8999c4d382256df32bd1d61d1712fa182058a7af4f0e"
+      }
+    },
+    "member_cr_fi0_32": {
+      "status": "PASS",
+      "width": "32",
+      "start": 87,
+      "size": {
+        "total_variables": 2427,
+        "total_constraints": 3523,
+        "constraint_types": {
+          "linear": 682,
+          "element": 1889,
+          "all_diff": 32,
+          "bool_or": 889,
+          "table": 31
+        },
+        "build_model_stats": "optimization model '': (model_fingerprint: 0x44bcc766cf412fad)\n#Variables: 2'427 (#ints: 32 in objective) (2'419 primary variables)\n  - 245 Booleans in [0,1]\n  - 30 in [-20492][-20002][-19818][-19690][-19587] ... ][-961][-913][-838][-732][-555][-549][-545][-330]\n  - 1 in [-20492][-20002][-19818][-19690][-19587][ ... ][-970][-961][-913][-838][-555][-549][-545][-330]\n  - 1 in [-20002][-18920][-11556][-9947][-9765][-9 ... [-2976][-2967][-2803][-2797][-2487][-2042][-1634]\n  - 108 in [0][2,28]\n  - 2 in [0,1][3,5][7,10][12,28]\n  - 24 in [0,1][3,5][7,10][13,28]\n  - 27 in [0,2][4,28]\n  - 6 in [0,3][5,7][9][11,28]\n  - 81 in [0,3][5,28]\n  - 24 in [0,3][6,7][9][11,28]\n  - 27 in [0,4][6,28]\n  - 81 in [0,5][7,28]\n  - 27 in [0,6][8,28]\n  - 27 in [0,7][9,28]\n  - 54 in [0,8][10,28]\n  - 27 in [0,9][11,28]\n  - 27 in [0,11][13,28]\n  - 1 in [0,11][14,26]\n  - 27 in [0,12][14,28]\n  - 54 in [0,13][15,28]\n  - 27 in [0,15][17,28]\n  - 27 in [0,16][18,28]\n  - 54 in [0,18][20,28]\n  - 54 in [0,20][22,28]\n  - 54 in [0,21][23,28]\n  - 54 in [0,22][24,28]\n  - 54 in [0,24][26,28]\n  - 81 in [0,25][27,28]\n  - 31 in [0,26]\n  - 1'035 in [0,28]\n  - 54 in [1,28]\n  - 1 constants in {1} \n#kAllDiff: 32\n#kBoolOr: 889 (#literals: 889)\n#kElement: 1'889\n#kLinear1: 498 (#enforced: 498 #multi: 32)\n#kLinear2: 176 (#enforced: 168) (#complex_domain: 72)\n#kLinearN: 8 (#terms: 245)\n#kTable: 31",
+        "deck_states": 910,
+        "dynamic_transports": 32,
+        "mux_routes": 31,
+        "open_names": 0,
+        "open_rows": 8,
+        "open_letter_positions": 32,
+        "proto_bytes": 1175852
+      },
+      "build_peak_bytes": 254394368,
+      "root_seconds": 0.29448620905168355,
+      "compatible": true,
+      "membership": {
+        "status": "OPTIMAL",
+        "objective": -70561,
+        "fixed_variables": 2426,
+        "seconds": 0.07755200000000001
+      },
+      "timing": {
+        "tag": "member_cr_fi0_32",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/te1444_checks.py",
+          "member",
+          "generated/te1444/outputs/member_cr_fi0_32.json",
+          "generated/to1442/stock/to1442_root.dylib",
+          "generated/cg1426/inputs/cr_fi0.txt",
+          "generated/lr1434/inputs/cr_fi0_seed.json",
+          "32",
+          "generated/te1444/inputs/member_cr_fi0.json"
+        ],
+        "pid": 37088,
+        "cap_seconds": 120,
+        "launched_utc": "2026-11-19T02:39:07.611719+00:00",
+        "free_bytes_before": 107724800000,
+        "sampled_rss_bytes": 268288000,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 5.6373008750379086,
+        "peak_rss_bytes": 268419072,
+        "cpu_seconds": 3.9254550000000004,
+        "log": {
+          "path": "generated/te1444/outputs/member_cr_fi0_32.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/te1444/outputs/member_cr_fi0_32.json",
+        "bytes": 2111,
+        "sha256": "57def0dc9a53112e6fec4bf160ff205ec6fb69b9ae480d0fa8a63b27e7a61122"
+      }
+    },
+    "saved_fi0": {
+      "status": "PASS",
+      "groups": [
+        {
+          "name": "pilot_cr_fi0_whole",
+          "feasible": 4,
+          "best": -283955,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -283955,
+              "fixed_variables": 2615,
+              "seconds": 0.092091
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -312193,
+              "fixed_variables": 2615,
+              "seconds": 0.096917
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -312010,
+              "fixed_variables": 2615,
+              "seconds": 0.076666
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -314021,
+              "fixed_variables": 2615,
+              "seconds": 0.07258200000000001
+            }
+          ]
+        },
+        {
+          "name": "pilot_cr_fi0_32",
+          "feasible": 4,
+          "best": -195259,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -195259,
+              "fixed_variables": 2426,
+              "seconds": 0.059902000000000004
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -199433,
+              "fixed_variables": 2426,
+              "seconds": 0.058768
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -201831,
+              "fixed_variables": 2426,
+              "seconds": 0.057004000000000006
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -204120,
+              "fixed_variables": 2426,
+              "seconds": 0.05433
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span001",
+          "feasible": 4,
+          "best": -57999,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -57999,
+              "fixed_variables": 1534,
+              "seconds": 0.039583
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -70606,
+              "fixed_variables": 1534,
+              "seconds": 0.040663000000000005
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -75954,
+              "fixed_variables": 1534,
+              "seconds": 0.042873
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -87339,
+              "fixed_variables": 1534,
+              "seconds": 0.035427
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span002",
+          "feasible": 4,
+          "best": -195259,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -195259,
+              "fixed_variables": 2426,
+              "seconds": 0.06106400000000001
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -199433,
+              "fixed_variables": 2426,
+              "seconds": 0.064093
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -201831,
+              "fixed_variables": 2426,
+              "seconds": 0.056726000000000006
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -204120,
+              "fixed_variables": 2426,
+              "seconds": 0.062777
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span003",
+          "feasible": 4,
+          "best": -283955,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -283955,
+              "fixed_variables": 2615,
+              "seconds": 0.06399
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -314021,
+              "fixed_variables": 2615,
+              "seconds": 0.061181000000000006
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -310270,
+              "fixed_variables": 2615,
+              "seconds": 0.057795000000000006
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -315141,
+              "fixed_variables": 2615,
+              "seconds": 0.060790000000000004
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span004",
+          "feasible": 1,
+          "best": -30018,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -30018,
+              "fixed_variables": 291,
+              "seconds": 0.005322
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span005",
+          "feasible": 1,
+          "best": -78198,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -78198,
+              "fixed_variables": 291,
+              "seconds": 0.006698000000000001
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span006",
+          "feasible": 1,
+          "best": -176595,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -176595,
+              "fixed_variables": 291,
+              "seconds": 0.0065130000000000006
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span007",
+          "feasible": 1,
+          "best": -37545,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -37545,
+              "fixed_variables": 291,
+              "seconds": 0.006474000000000001
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span008",
+          "feasible": 1,
+          "best": -81177,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -81177,
+              "fixed_variables": 291,
+              "seconds": 0.004627
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span009",
+          "feasible": 1,
+          "best": -208497,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -208497,
+              "fixed_variables": 291,
+              "seconds": 0.004795000000000001
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span010",
+          "feasible": 4,
+          "best": -66348,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -77503,
+              "fixed_variables": 1386,
+              "seconds": 0.036544
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -85276,
+              "fixed_variables": 1386,
+              "seconds": 0.033664
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -77726,
+              "fixed_variables": 1386,
+              "seconds": 0.033917
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -66348,
+              "fixed_variables": 1386,
+              "seconds": 0.035158
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span011",
+          "feasible": 4,
+          "best": -195259,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -195259,
+              "fixed_variables": 2426,
+              "seconds": 0.072758
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -199433,
+              "fixed_variables": 2426,
+              "seconds": 0.06879600000000001
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -201831,
+              "fixed_variables": 2426,
+              "seconds": 0.070111
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -204120,
+              "fixed_variables": 2426,
+              "seconds": 0.075022
+            }
+          ]
+        },
+        {
+          "name": "tailopt_cr_fi0_span012",
+          "feasible": 3,
+          "best": -283955,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -283955,
+              "fixed_variables": 2615,
+              "seconds": 0.07273
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -312193,
+              "fixed_variables": 2615,
+              "seconds": 0.08057900000000001
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -312010,
+              "fixed_variables": 2615,
+              "seconds": 0.070258
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span001",
+          "feasible": 4,
+          "best": -61344,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -61344,
+              "fixed_variables": 1534,
+              "seconds": 0.046977000000000005
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -79316,
+              "fixed_variables": 1534,
+              "seconds": 0.035818
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -62004,
+              "fixed_variables": 1534,
+              "seconds": 0.047723
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -77273,
+              "fixed_variables": 1534,
+              "seconds": 0.041293
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span002",
+          "feasible": 4,
+          "best": -144586,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -144586,
+              "fixed_variables": 2426,
+              "seconds": 0.070705
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -235159,
+              "fixed_variables": 2426,
+              "seconds": 0.07231800000000001
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -203707,
+              "fixed_variables": 2426,
+              "seconds": 0.073391
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -203816,
+              "fixed_variables": 2426,
+              "seconds": 0.068108
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span003",
+          "feasible": 4,
+          "best": -478235,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -491852,
+              "fixed_variables": 2615,
+              "seconds": 0.07756300000000001
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -478235,
+              "fixed_variables": 2615,
+              "seconds": 0.087368
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -495125,
+              "fixed_variables": 2615,
+              "seconds": 0.071106
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -501002,
+              "fixed_variables": 2615,
+              "seconds": 0.07569000000000001
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span004",
+          "feasible": 1,
+          "best": -144138,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -144138,
+              "fixed_variables": 408,
+              "seconds": 0.0041140000000000005
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span005",
+          "feasible": 1,
+          "best": -255920,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -255920,
+              "fixed_variables": 408,
+              "seconds": 0.007253000000000001
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span006",
+          "feasible": 1,
+          "best": -499201,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -499201,
+              "fixed_variables": 408,
+              "seconds": 0.005035
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span007",
+          "feasible": 1,
+          "best": -111875,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -111875,
+              "fixed_variables": 408,
+              "seconds": 0.005822000000000001
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span008",
+          "feasible": 1,
+          "best": -215725,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -215725,
+              "fixed_variables": 408,
+              "seconds": 0.004741
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span009",
+          "feasible": 1,
+          "best": -513759,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -513759,
+              "fixed_variables": 408,
+              "seconds": 0.006534000000000001
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span010",
+          "feasible": 5,
+          "best": -59558,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -63562,
+              "fixed_variables": 1272,
+              "seconds": 0.037369
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -59558,
+              "fixed_variables": 1272,
+              "seconds": 0.032754000000000005
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -66485,
+              "fixed_variables": 1272,
+              "seconds": 0.035432000000000005
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -66326,
+              "fixed_variables": 1272,
+              "seconds": 0.035363000000000006
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -93224,
+              "fixed_variables": 1272,
+              "seconds": 0.031758
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span011",
+          "feasible": 4,
+          "best": -151409,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -151409,
+              "fixed_variables": 2326,
+              "seconds": 0.060475
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -185500,
+              "fixed_variables": 2326,
+              "seconds": 0.06516100000000001
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -169391,
+              "fixed_variables": 2326,
+              "seconds": 0.068625
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -176074,
+              "fixed_variables": 2326,
+              "seconds": 0.067308
+            }
+          ]
+        },
+        {
+          "name": "shuffled_cr_fi0_span012",
+          "feasible": 4,
+          "best": -478235,
+          "proofs": [
+            {
+              "status": "OPTIMAL",
+              "objective": -491852,
+              "fixed_variables": 2615,
+              "seconds": 0.079433
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -478235,
+              "fixed_variables": 2615,
+              "seconds": 0.084218
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -495125,
+              "fixed_variables": 2615,
+              "seconds": 0.077892
+            },
+            {
+              "status": "OPTIMAL",
+              "objective": -506499,
+              "fixed_variables": 2615,
+              "seconds": 0.072503
+            }
+          ]
+        }
+      ],
+      "feasible": 68,
+      "timing": {
+        "tag": "saved_fi0",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/te1444_checks.py",
+          "saved",
+          "generated/te1444/outputs/saved_fi0.json",
+          "generated/to1442/stock/to1442_root.dylib"
+        ],
+        "pid": 37093,
+        "cap_seconds": 420,
+        "launched_utc": "2026-11-19T02:39:16.701840+00:00",
+        "free_bytes_before": 107724800000,
+        "sampled_rss_bytes": 331055104,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 59.07583074993454,
+        "peak_rss_bytes": 331055104,
+        "cpu_seconds": 36.771936,
+        "log": {
+          "path": "generated/te1444/outputs/saved_fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/te1444/outputs/saved_fi0.json",
+        "bytes": 13638,
+        "sha256": "4b43b19df59b49cf04f9d7bded61924a2ac3b59a7dfbd9ffa982cb06f00cdf22"
+      }
+    },
+    "toys": {
+      "status": "PASS",
+      "seed": 144204,
+      "trials": [
+        {
+          "trial": 0,
+          "mode": "SHUFFLED",
+          "message": 2,
+          "start": 2,
+          "feasible_tails": 1,
+          "optimum": -75941
+        },
+        {
+          "trial": 1,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 55,
+          "optimum": -11665
+        },
+        {
+          "trial": 2,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 132,
+          "optimum": -13970
+        },
+        {
+          "trial": 3,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 34,
+          "optimum": -14596
+        },
+        {
+          "trial": 4,
+          "mode": "TAILOPT",
+          "message": 2,
+          "start": 12,
+          "feasible_tails": 1,
+          "optimum": -11867
+        },
+        {
+          "trial": 5,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 9,
+          "optimum": -20736
+        },
+        {
+          "trial": 6,
+          "mode": "SHUFFLED",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 41,
+          "optimum": -26770
+        },
+        {
+          "trial": 7,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 51,
+          "optimum": -15626
+        },
+        {
+          "trial": 8,
+          "mode": "TAILOPT",
+          "message": 3,
+          "start": 5,
+          "feasible_tails": 1,
+          "optimum": -33963
+        },
+        {
+          "trial": 9,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 8,
+          "optimum": -10140
+        },
+        {
+          "trial": 10,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 245,
+          "optimum": -22862
+        },
+        {
+          "trial": 11,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 141,
+          "optimum": -21502
+        },
+        {
+          "trial": 12,
+          "mode": "SHUFFLED",
+          "message": 2,
+          "start": 4,
+          "feasible_tails": 1,
+          "optimum": -63697
+        },
+        {
+          "trial": 13,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 112,
+          "optimum": -13970
+        },
+        {
+          "trial": 14,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 121,
+          "optimum": -22581
+        },
+        {
+          "trial": 15,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 87,
+          "optimum": -16610
+        },
+        {
+          "trial": 16,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 1,
+          "optimum": -53385
+        },
+        {
+          "trial": 17,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 82,
+          "optimum": -16111
+        },
+        {
+          "trial": 18,
+          "mode": "SHUFFLED",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 156,
+          "optimum": -21967
+        },
+        {
+          "trial": 19,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 46,
+          "optimum": -15626
+        },
+        {
+          "trial": 20,
+          "mode": "TAILOPT",
+          "message": 2,
+          "start": 6,
+          "feasible_tails": 1,
+          "optimum": -34749
+        },
+        {
+          "trial": 21,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 18,
+          "optimum": -8094
+        },
+        {
+          "trial": 22,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 58,
+          "optimum": -11665
+        },
+        {
+          "trial": 23,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 96,
+          "optimum": -17541
+        },
+        {
+          "trial": 24,
+          "mode": "SHUFFLED",
+          "message": 3,
+          "start": 5,
+          "feasible_tails": 1,
+          "optimum": -46789
+        },
+        {
+          "trial": 25,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 168,
+          "optimum": -21987
+        },
+        {
+          "trial": 26,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 18,
+          "optimum": -8094
+        },
+        {
+          "trial": 27,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 55,
+          "optimum": -20924
+        },
+        {
+          "trial": 28,
+          "mode": "TAILOPT",
+          "message": 3,
+          "start": 2,
+          "feasible_tails": 1,
+          "optimum": -42318
+        },
+        {
+          "trial": 29,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 3,
+          "optimum": -21380
+        },
+        {
+          "trial": 30,
+          "mode": "SHUFFLED",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 9,
+          "optimum": -25964
+        },
+        {
+          "trial": 31,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 45,
+          "optimum": -21013
+        },
+        {
+          "trial": 32,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 6,
+          "feasible_tails": 1,
+          "optimum": -22882
+        },
+        {
+          "trial": 33,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 192,
+          "optimum": -18416
+        },
+        {
+          "trial": 34,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 20,
+          "optimum": -16270
+        },
+        {
+          "trial": 35,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 56,
+          "optimum": -15527
+        },
+        {
+          "trial": 36,
+          "mode": "SHUFFLED",
+          "message": 1,
+          "start": 10,
+          "feasible_tails": 1,
+          "optimum": -29202
+        },
+        {
+          "trial": 37,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 53,
+          "optimum": -11956
+        },
+        {
+          "trial": 38,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 18,
+          "optimum": -12055
+        },
+        {
+          "trial": 39,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 24,
+          "optimum": -8484
+        },
+        {
+          "trial": 40,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 13,
+          "feasible_tails": 1,
+          "optimum": -7054
+        },
+        {
+          "trial": 41,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 157,
+          "optimum": -17541
+        },
+        {
+          "trial": 42,
+          "mode": "SHUFFLED",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 87,
+          "optimum": -17236
+        },
+        {
+          "trial": 43,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 45,
+          "optimum": -15626
+        },
+        {
+          "trial": 44,
+          "mode": "TAILOPT",
+          "message": 3,
+          "start": 7,
+          "feasible_tails": 1,
+          "optimum": -33478
+        },
+        {
+          "trial": 45,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 118,
+          "optimum": -17541
+        },
+        {
+          "trial": 46,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 9,
+          "optimum": -15438
+        },
+        {
+          "trial": 47,
+          "mode": "TAILOPT",
+          "message": 1,
+          "start": 1,
+          "feasible_tails": 23,
+          "optimum": -8094
+        }
+      ],
+      "wrong_legal_row": {
+        "trial": 0,
+        "letter": 1,
+        "row": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "INFEASIBLE in both encodings"
+      },
+      "timing": {
+        "tag": "toys",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/te1444_checks.py",
+          "toys",
+          "generated/te1444/outputs/toys.json",
+          "generated/to1442/stock/to1442_root.dylib"
+        ],
+        "pid": 37415,
+        "cap_seconds": 420,
+        "launched_utc": "2026-11-19T02:46:15.715190+00:00",
+        "free_bytes_before": 107724800000,
+        "sampled_rss_bytes": 255885312,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "elapsed_seconds": 95.69745025003795,
+        "peak_rss_bytes": 256065536,
+        "cpu_seconds": 89.309402,
+        "log": {
+          "path": "generated/te1444/outputs/toys.log",
+          "bytes": 2042,
+          "sha256": "872b8c3e9702f3e17ce82f956e39d3cc630cff805529e6a6f3e74662080d693b"
+        }
+      },
+      "output": {
+        "path": "generated/te1444/outputs/toys.json",
+        "bytes": 7292,
+        "sha256": "70a848d701cea1ece85a95f4f9ccb148d2c5ee7eb3f7efc36e573b023e772dc0"
+      }
+    }
+  }
+}
