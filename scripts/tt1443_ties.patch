@@ -1,0 +1,198 @@
+--- wm1439.cpp
++++ tt1443.cpp
+@@ -17,6 +17,7 @@
+ #include <cassert>
+ #include <set>
+ #include <memory>
++#include <map>
+ #include <tuple>
+ #include <sstream>
+ #include <CommonCrypto/CommonDigest.h>
+@@ -463,8 +464,114 @@
+  }};
+  bool fair=false;
+  vector<uint64_t> subtree_expanded;
++ // Ties change dispatch only. The historical comparator still governs eviction.
++ enum class Tie { OFF, RR, RAND };
++ Tie tie=Tie::OFF;
++ bool audit_planted=false;
++ mt19937 tie_rng{1443};
++
++ double beam_priority(const Partial& p,int unknown) const {
++  return (p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
++ }
++
++ template<class Accept>
++ pair<int,int> split_node(int bv,Accept accept){
++   int bp=bv/(2*n),br=bv%n;bool inverse=(bv%(2*n))>=n;Mask opts=d[bv];
++   int y=bit(opts),baseline=inverse?(br+n-1)%n:(br+1)%n;
++   if(bp<a&&support<n&&(opts&(Mask(1)<<baseline)))y=baseline;
++   size_t mark=trail.size();
++   int legalchildren=0,rowcount=tracker&&bp<a&&n<=32?legalcount(bp):-1;
++   if(rowcomplete&&bp<a){
++    auto rows=legalrows(bp);rowcount=rows.size();
++    for(int j:rows){if(elapsed()>=cap)throw Stop();bool ok=setrow(bp,j);
++     if(ok&&propagate()){++legalchildren;accept();}else{++fails;activity[bp]+=1.0;}undo(mark);}
++   }else{
++   for(int arm=0;arm<2;++arm){
++    bool ok=arm==0?reduce(bv,Mask(1)<<y):reduce(bv,full&~(Mask(1)<<y));
++    if(ok&&propagate()){++legalchildren;accept();}else{++fails;if(bp<a)activity[bp]+=1.0;}
++    undo(mark);
++   }
++   }
++  return {legalchildren,rowcount};
++ }
++
++ // Separate practice diagnostic. Enumerate each planted parent's children, then
++ // retain the compatible child for the next diagnostic step.
++ void audit_path(){
++  if(!tracker||fair||tie!=Tie::OFF||n!=43)throw runtime_error("audit requires a tracked 43-card OFF case");
++  ofstream audit(out+".planted.jsonl");
++  audit.precision(17);
++  int unknown=0;
++  for(const auto& row:knowntext)for(int x:row)unknown+=x<0;
++  if(!truthcompatible())throw runtime_error("planted key conflicts with root");
++  for(int depth=0;;++depth){
++   if(elapsed()>=cap)throw Stop();
++   Partial here=partial();
++   if(here.bad)throw runtime_error("planted path decodes an invalid prefix");
++   int bv=prefix_choice();
++   if(bv<0)bv=here.need;
++   int total=0,tied=0,child_decided=-1;
++   double next_priority=0;
++   vector<Mask> next;
++   vector<double> priorities;
++   if(bv>=0){
++    split_node(bv,[&]{
++     Partial candidate=partial();
++     if(candidate.bad)return;
++     ++total;
++     double priority=beam_priority(candidate,unknown);
++     priorities.push_back(priority);
++     if(truthcompatible()){
++      if(!next.empty())throw runtime_error("multiple compatible siblings");
++      next=d;
++      next_priority=priority;
++      child_decided=candidate.decided;
++     }
++    });
++    if(next.empty())throw runtime_error("planted child missing");
++    tied=count(priorities.begin(),priorities.end(),next_priority)-1;
++   }else{
++    leaf(canonical());
++    if(certificates!=1)throw runtime_error("planted path has no physical certificate");
++   }
++   audit<<"{\"depth\":"<<depth<<",\"decided\":"<<here.decided
++        <<",\"priority\":"<<beam_priority(here,unknown)<<",\"choice\":"<<bv
++        <<",\"queued_children\":"<<total<<",\"other_tied_siblings\":"<<tied
++        <<",\"child_decided\":"<<child_decided<<",\"child_priority\":"<<next_priority
++        <<",\"certificate\":"<<(bv<0?"true":"false")<<"}\n";
++   if(bv<0){status="AUDIT";return;}
++   d=std::move(next);
++  }
++ }
++
++ using Frontier=multiset<shared_ptr<BeamState>,BeamLess>;
++ Frontier::iterator tie_pick(Frontier& frontier,map<double,int>& rr_cursor){
++  auto best=prev(frontier.end());
++  double top=(*best)->priority;
++  auto first=best;
++  while(first!=frontier.begin()&&(*prev(first))->priority==top)--first;
++  if(tie==Tie::RAND){
++   size_t count=distance(first,frontier.end());
++   size_t offset=uniform_int_distribution<size_t>(0,count-1)(tie_rng);
++   return next(first,offset);
++  }
++  // Each priority rotates in ancestor creation order. Within the selected
++  // ancestor, take the oldest queued node. Below depth six, a node is its own group.
++  auto cursor=rr_cursor.try_emplace(top,-1).first;
++  auto picked=frontier.end();
++  auto pick_order=[&](const auto& it){
++   return make_tuple((*it)->subtree<=cursor->second,(*it)->subtree,(*it)->serial);
++  };
++  for(auto it=first;it!=frontier.end();++it){
++   if(picked==frontier.end()||pick_order(it)<pick_order(picked))picked=it;
++  }
++  cursor->second=(*picked)->subtree;
++  return picked;
++ }
++
+  void best_first(){
+-  multiset<shared_ptr<BeamState>,BeamLess> frontier;
++  Frontier frontier;
++  map<double,int> rr_cursor;
+   int unknown=0;for(const auto&row:knowntext)for(int x:row)unknown+=x<0;
+   size_t estimated_state_bytes=d.size()*sizeof(Mask)+sizeof(BeamState)+128;
+   frontier_cap=beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0;
+@@ -472,9 +579,10 @@
+    Partial p=partial();if(p.bad){++invalid_suffixes;return;}
+    scored_enqueues+=p.decided>0;scored_characters+=p.decided;
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+-   st->truth=truthcompatible();st->subtree=subtree;
++   st->truth=truthcompatible();
++   st->subtree=(tie==Tie::RR&&depth<=6)?int(st->serial):subtree;
+    if(st->truth)truth_queued=depth;
+-   st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
++   st->priority=beam_priority(p,unknown);
+    frontier.insert(std::move(st));
+    if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth){truth_pruned=(*frontier.begin())->depth;truth_queued=-1;}frontier.erase(frontier.begin());++beam_pruned;}
+    frontier_peak=max(frontier_peak,frontier.size());
+@@ -486,7 +594,7 @@
+    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
+    int truthrank=-1,truthdepth=-1,truthdecided=-1;double truthpriority=0;
+    if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
+-   auto it=prev(frontier.end());
++   auto it=tie==Tie::OFF?prev(frontier.end()):tie_pick(frontier,rr_cursor);
+    // FAIRGATE: score ties share work across the first decision's subtrees.
+    // Scan in the historical order; that order resolves equal expansion counts.
+    if(fair){double top=(*it)->priority;uint64_t count=UINT64_MAX;
+@@ -510,22 +618,11 @@
+      if(enumlim>0&&survivors>=uint64_t(enumlim)){status="SAT";return;}continue;
+     }
+    }
+-   int bp=bv/(2*n),br=bv%n;bool inverse=(bv%(2*n))>=n;Mask opts=d[bv];
+-   int y=bit(opts),baseline=inverse?(br+n-1)%n:(br+1)%n;
+-   if(bp<a&&support<n&&(opts&(Mask(1)<<baseline)))y=baseline;
+-   size_t mark=trail.size();
+-   int legalchildren=0,rowcount=tracker&&bp<a&&n<=32?legalcount(bp):-1;
+-   if(rowcomplete&&bp<a){
+-    auto rows=legalrows(bp);rowcount=rows.size();
+-    for(int j:rows){if(elapsed()>=cap)throw Stop();bool ok=setrow(bp,j);
+-     if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;activity[bp]+=1.0;}undo(mark);}
+-   }else{
+-   for(int arm=0;arm<2;++arm){
+-    bool ok=arm==0?reduce(bv,Mask(1)<<y):reduce(bv,full&~(Mask(1)<<y));
+-    if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;if(bp<a)activity[bp]+=1.0;}
+-    undo(mark);
+-   }
+-   }
++   int bp=bv/(2*n),br=bv%n;bool inverse=(bv%(2*n))>=n;
++   auto [legalchildren,rowcount]=split_node(bv,[&]{
++    enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);
++    if(depth==0)subtree_expanded.push_back(0);
++   });
+    ++branch_nodes;propagated_children+=legalchildren;
+    expansions.precision(17);expansions<<"{\"node\":"<<expanded<<",\"depth\":"<<depth<<",\"letter\":"<<bp<<",\"cell\":"<<br<<",\"inverse\":"<<inverse<<",\"children\":"<<legalchildren<<",\"legal_rows\":"<<rowcount<<",\"frontier\":"<<frontier.size()<<",\"truth\":"<<st->truth<<",\"truth_rank\":"<<truthrank<<",\"truth_depth\":"<<truthdepth<<",\"truth_decided\":"<<truthdecided<<",\"truth_priority\":"<<truthpriority<<",\"priority\":"<<st->priority<<",\"decided\":"<<st->decided<<",\"subtree\":"<<st->subtree<<"}\n";
+   }
+@@ -545,7 +642,7 @@
+     distinct=false;branch_all=false;trail.clear();legacy_dfs(0,UINT64_MAX);
+     status=survivors?"ALL":"UNSAT";output();return;
+    }
+-   trail.clear();if(use_dfs){complete_dfs(0);exhaustive=true;status=survivors?"ALL":"UNSAT";}else best_first();
++   trail.clear();if(audit_planted){audit_path();}else if(use_dfs){complete_dfs(0);exhaustive=true;status=survivors?"ALL":"UNSAT";}else best_first();
+   }catch(Stop&){status="CAPPED";}output();
+  }
+  void read(string path){
+@@ -584,7 +681,12 @@
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+  for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;
++  else if(arg=="--audit-planted")s.audit_planted=true;
++  else if(arg=="TIE=OFF")s.tie=Solver::Tie::OFF;
++  else if(arg=="TIE=RR")s.tie=Solver::Tie::RR;
++  else if(arg=="TIE=RAND")s.tie=Solver::Tie::RAND;
+   else if(arg=="--root-only")s.root_only=true;
+   else if(arg=="--enumerate-keys")s.enumerate_keys=true;
+   else return 2;}
++ if(s.tie!=Solver::Tie::OFF&&(s.fair||s.use_dfs||s.enumerate_keys))return 2;
+  try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}
