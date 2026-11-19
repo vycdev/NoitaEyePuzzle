@@ -1,10 +1,10 @@
 # READERSOFF716 reproduction
 
-Use macOS arm64, Python 3.12, NumPy and python-sat with CaDiCaL 3.0.0. Keep OpenBLAS and OpenMP at one thread. The drivers start at most two workers and use the awake clock, a 4 GiB per-child watchdog and a 6 GiB launch disk floor.
+Use macOS arm64, Python 3.12, NumPy 2.5.4 and python-sat 1.9.dev17 with CaDiCaL 3.0.0. Keep OpenBLAS and OpenMP at one thread. The drivers start at most two workers and use the awake clock, a 4 GiB per-child watchdog and a 6 GiB launch disk floor.
 
 Retain `generated/ro1475/` as ignored bulk in a separate reproduction clone. Restore the four scoring tables and the two native programs from their verified pins. The binary build receipts identify the sources and compiler commands. The 1470 archives are the exact paths in its input, refuter and output seals. The 1466 replay uses the published en0 packet, root and lean output from lane 2. The 1469 opened samples use the four packet and evaluator paths from lane 1 in read-only mode.
 
-Initialize a new local clock before a repeat and retain the published receipts separately. Use a clean task output directory and run:
+Initialize a new local clock before a repeat and retain the published receipts separately. Run the two opened drivers in this order from a clean task output directory.
 
 ```sh
 export PATH="/Users/vycdev/eyeloop/venv/bin:$PATH"
