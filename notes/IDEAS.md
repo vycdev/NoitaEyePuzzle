@@ -1,3 +1,47 @@
+## Daily summary — November 19, 2026, step 1458
+
+We tested whether simple ways to place letter readers make the practice cipher easier to solve.
+The first two puzzles each had one surviving layout, and both layouts were correct.
+The full trial recovered 4 of four earlier practice texts and 0 of two texts encrypted with new keys.
+The random-layout and shuffled controls gave no wrong answer.
+Next we will try the clause solver on the missed practice text using the correct layout.
+
+<!-- BEGIN_LAYOUTFAM_1458 -->
+## Step 1458 · LAYOUTFAM
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1458-FAMILY | A short list of layouts can be checked exactly from known prefixes. Compare the clamped refuter with exhaustive seven-card enumeration. | CONTROL PASS. At 29 cards 82 unique layouts reduce to six through the identity move. Across 448 tiny layout checks all 27 feasible layouts survived and all 421 empty layouts were rejected. |
+| 1458-PILOT | Each 7/16-known English case needs at most 12 remaining layout trials. Scan the preregistered family with no search. | CONTROL PASS. The opened and re-planted en0 each left only the true layout, ranked first. |
+| 1458-C1 | Running the unchanged search on survivors recovers at least three opened texts and one re-plant without wrong control returns. | FAIL in opened practice. 4/4 opened and 0/2 in-family. Controls clean. 1,200 s per surviving layout in this panel. |
+| 1458-CURVE | Shorter known prefixes retain more layouts. Repeat the no-search scan at five cuts. | Opened en0 1/1/1/1/6 and family en0 1/1/1/1/6 survivors from 7/16 down to zero. At 83 cards the family has 136 normalized layouts, 110 compatible with the identity move. |
+
+[Report](LAYOUTFAM_20261119.md) · [Receipts](../results/layoutfam_1458_20261119/)
+<!-- END_LAYOUTFAM_1458 -->
+
+<!-- FOLDED_step1453_IDEAS_ROWS -->
+## Step 1453 · CLAUSEFRESH
+
+| ID | Hypothesis | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- | --- |
+| 1453-UNION | The clause and archive engines cover complementary opened 3/8 plants. | At least three of four pass frozen C1 at 1,007/1,027, with legal replay and clean controls. | Run plain clause search and TAILENC on opened en1 and fi1. Grade each legal key, then pool all retained witnesses with the fg1412 archive. | BELOW TARGET · Primary union 2/4. en1 and fi0 exact. en1 clause 400 records with best 1,024 and repair 72 with best 1,027. fi1 clause 265 with best 1,001 and repair five with best 1,002. en0 search produced no certificate. Both solver controls and all four scoring scrambles abstained. Pooling preserved both primary passes. |
+| 1453-ORACLE | Fixed first-prefix moves let the clause solver advance on en0. | A legal full-message certificate appears within 1,200 seconds. | Supply the 16 planted move rows used in message 1's known prefix and verify the first legal return. | PRACTICE DIAGNOSTIC · One certificate at 29.10 s after six complete models. 960/1,027 and exact replay of all nine. The initial deck and 22 of 27 move rows matched the plant. The oracle was excluded from the union. |
+| 1453-COVERAGE | Clause search and the archive can independently cover opened fi0. | Clause-side C1 returns a legal text at 1,007 or better. | Apply the full clause and repair budget to opened fi0 and rerun the frozen union. | PRACTICE PASS · Four clause certificates and nine repair records, both with best 1,027. Both engines and their union returned the exact text via guarded R0. The expanded panel stayed at 2/4 with clean controls. |
+
+The two methods together recovered the whole practice text for two of the four message sets. The closest miss was five letters short of the 98 percent target, and both controls gave no return.
+
+[Report](CLAUSEFRESH_20261119.md) · [Receipts](../results/clausefresh_1453_20261119/)
+
+<!-- FOLDED_step1456_IDEAS_ROWS -->
+## Step 1456 pending Tier 1 rows
+
+The 64-bit solver found 1,427 legal answers to the 29-card practice puzzle, but none met the readability cutoff and it returned no answer. The required replay failed, so the run stopped before testing larger decks or measuring their ties.
+
+| Date | Step | Tier | Model and test | Result | Budget | Receipt |
+|---|---:|---:|---|---|---|---|
+| 2026-11-19 | 1456 | 1 | L1249, names unknown, readers supplied, 29 cards, 7/16 known. Replay opened fg1412 en0 with frozen wm1439. | BASELINE FAIL. C1 and R2 abstained. 1,427 distinct legal certificates, zero at the readability floor. Best retained 950/1,027. Planted branch evicted at depth 34 with a 1,609-state frontier. | 600 s cap, frontier exhausted at 229.625 s. | [DECKLADDER](DECKLADDER_20261119.md) |
+| 2026-11-19 | 1456 | 1 | Planned L1249, names unknown, readers supplied, 31/33/35/37 cards, 7/16 known, and no-search tie audit. | WITHHELD at the Stage 0 gate. No new null, tie fit or passing deck size measured. Historical 29-card fg1412 remains 4/4 exact with a clean null. | 1,200 s planned per case. | [Baseline checkpoint](../results/deckladder_1456_20261119/BASELINE_DIAGNOSTIC.json) |
+
 ## Daily summary — November 19, 2026, step 1455
 
 We tried to learn where each letter reads from the deck while also learning how the cards move.

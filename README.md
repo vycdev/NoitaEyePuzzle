@@ -1,5 +1,11 @@
 # Noita Eye Messages
 
+**LAYOUTFAM, step 1458.** At 7/16 known text, the 82-layout family left one layout on each plant drawn from the family. C1 passed 4/4 opened and 0/2 in-family. Both random controls and the shuffled null were clean. [Report](notes/LAYOUTFAM_20261119.md)
+
+**Step 1453.** The two methods together recovered the whole practice text for two of the four message sets. The closest miss was five letters short of the 98 percent target, and both controls gave no return. [Report](notes/CLAUSEFRESH_20261119.md)
+
+**Step 1456.** The 64-bit solver found 1,427 legal answers to the 29-card practice puzzle, but none met the readability cutoff and it returned no answer. The required replay failed, so the run stopped before testing larger decks or measuring their ties. [Report](notes/DECKLADDER_20261119.md)
+
 **READSAT, step 1455.** At 7/16 known text, the supplied-reader clause run recovered all 1,027 characters of an opened English practice puzzle. The two free-reader pilots found no complete candidate and fixed only the anchor. [Report](notes/READSAT_20261119.md)
 
 **Hidden reader positions, steps 1452 and 1454.** The free-reader pilot recovered no complete text. The follow-up removed at most 4.93 bits of layout uncertainty, and only one of six cases ranked at least 14 true reader positions in the top three. [READERS716](notes/READERS716_20261119.md) · [READVOTE](notes/READVOTE_20261119.md)
@@ -49,6 +55,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-19 / 1458|L1249, names unknown, readers from family F, 29 cards|7/16 (449/1,027)|4/4 opened and 0/2 in-family, clean controls|1,200 s per case|
 |2026-11-19 / 1455|L1249, names and readers unknown, 29 cards|7/16 (449/1,027)|0/2 pilot certificates, C1 abstained twice, no full reader layout|600 s per pilot|
 |2026-11-19 / 1455|L1249, names unknown, readers supplied, 29 cards|7/16 (449/1,027)|en0 C1 1,027/1,027, exact replay of all nine messages|600 s|
 |2026-11-18 / 1432|L1249 lazy word engine, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|C1 0/4 at ≥98%. The shuffle stayed clean.|1,800 s per plant|
@@ -80,4 +87,4 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - The puzzle rules ruled out most of the English guesses for en1, and every true continuation survived. The language model left all nine of those continuations outside its top 20, so the planned decoding experiment stopped at the pilot. [Step 1390](notes/WORDCRIB_20261117.md)
 
-NEXT: Trace when the frozen search loses the planted move rows on the two failed English cases.
+NEXT: Replay the missed in-family plants in the clamped clause solver with their sole surviving layouts to isolate the certificate-search failure.
