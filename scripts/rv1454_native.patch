@@ -1,0 +1,178 @@
+--- rdr.cpp
++++ readvote.cpp
+@@ -31,0 +32 @@
++#include "rv1454_readers.h"
+@@ -78,0 +80,4 @@
++ bool rv_prop=false, rv_vote=false, rv_root_only=false, rv_unsound=false;
++ string rv_shuffle;
++ unique_ptr<ReaderEvidence> evidence;
++ Mask root_holes=0;
+@@ -92 +97,4 @@
+- Mask bound_reader(int x) const {return d[reader_base+x];}
++ Mask bound_reader(int x) const {
++  Mask domain=d[reader_base+x];
++  return pc(domain)==1?domain:0;
++ }
+@@ -96,0 +105 @@
++  if(rv_prop)return d[reader_base+x];
+@@ -108 +117,2 @@
+-  trail.push_back({reader_base+x,0});d[reader_base+x]=site;reader_used|=site;
++  if(rv_prop&&!(d[reader_base+x]&site))return false;
++  trail.push_back({reader_base+x,d[reader_base+x]});d[reader_base+x]=site;reader_used|=site;
+@@ -119,0 +130,105 @@
++ bool propagate_readers(){
++  if(!rv_prop)return propagate();
++  Mask holes=hole_options();
++  while(true){
++   if(!propagate())return false;
++   if(!evidence->consistent)return false;
++   size_t before=trail.size();
++   Mask old_holes=holes;
++   holes&=hole_options();
++   vector<Mask> layout(d.begin()+reader_base,d.end());
++   for(const auto& obs:evidence->observations)
++    layout[obs.letter]&=d[ix(a+obs.state,obs.glyph,true)];
++   if(!evidence->filter_shifts(layout))return false;
++   if(n-a==2){
++    for(auto [state,glyph]:evidence->after_emission){
++     Mask sites=d[ix(a+state,glyph,true)];
++     if(!(sites&anchor_hole()))holes&=sites|anchor_hole();
++    }
++   }
++   for(int x=1;x<a;++x){
++    Mask image=0;
++    for(Mask choices=holes;choices;choices&=choices-1)
++     image|=d[ix(x,bit(choices))] & ~(Mask(1)<<bit(choices));
++    layout[x]&=image;
++   }
++   // Include the known structural hole and one row for each other hole.
++   // The rows for the other holes are interchangeable if there are several.
++   layout.push_back(anchor_hole());
++   layout.resize(n,holes&~anchor_hole());
++   MatchingSupport matching(layout.data(),n);
++   if(!matching.solve())return false;
++   for(int r=0;r<n;++r)layout[r]=matching.supported(r,layout[r]);
++   holes=0;
++   for(int r=a;r<n;++r)holes|=layout[r];
++   for(int x=0;x<a;++x){
++    int index=reader_base+x;
++    if(layout[x]==d[index])continue;
++    trail.push_back({index,d[index]});
++    d[index]=layout[x];
++    schedule(x);
++   }
++   restore_readers();
++   for(const auto& obs:evidence->observations)
++    if(!reduce(ix(a+obs.state,obs.glyph,true),layout[obs.letter]))return false;
++   for(auto [state,glyph]:evidence->after_emission)
++    if(!reduce(ix(a+state,glyph,true),holes))return false;
++   for(int x=1;x<a;++x)
++    if(bound_reader(x)&&!reduce(ix(x,bit(bound_reader(x)),true),holes))return false;
++   if(trail.size()==before&&holes==old_holes){
++    root_holes=holes;
++    return true;
++   }
++  }
++ }
++ vector<int> bound_positions() const {
++  vector<int> result(a,-1);
++  for(int x=0;x<a;++x)if(bound_reader(x))result[x]=bit(bound_reader(x));
++  return result;
++ }
++ vector<Mask> vote_domains() const {
++  vector<Mask> layout(a);
++  for(int x=0;x<a;++x)layout[x]=possible_readers(x);
++  return layout;
++ }
++ vector<int> ordered_sites(int x, Mask options, const ReaderEvidence* votes) const {
++  vector<int> choices;
++  for(;options;options&=options-1)choices.push_back(bit(options));
++  if(rv_vote){
++   auto bound=bound_positions();
++   stable_sort(choices.begin(),choices.end(),[&](int l,int r){
++    return votes->score(x,l,bound)>votes->score(x,r,bound);
++   });
++  }
++  return choices;
++ }
++ void root_diagnostics(bool ok){
++  ofstream f(out+".rv-root");
++  f<<ok<<' '<<root_holes<<'\n';
++  if(!ok)return;
++  auto layout=vote_domains();
++  if(!rv_prop)root_holes=hole_options();
++  for(int x=0;x<a;++x)f<<layout[x]<<(x==a-1?'\n':' ');
++  auto orders=[&](const ReaderEvidence& votes){
++   for(int x=0;x<a;++x){
++    for(int r:ordered_sites(x,layout[x],&votes))f<<r<<' ';
++    f<<'\n';
++   }
++  };
++  orders(*evidence);
++  if(!rv_shuffle.empty()){
++   ifstream plain(rv_shuffle);
++   vector<vector<pair<int,int>>> shuffle(a);
++   int state,x,g;
++   while(plain>>state>>x>>g){
++    if(state<0||state>=states||x<0||x>=a||g<0||g>=n)
++     throw runtime_error("bad shuffle vote observation");
++    shuffle[x].push_back({state,g});
++   }
++   if(!plain.eof()||!plain.is_open())throw runtime_error("malformed shuffle votes");
++   ReaderEvidence control(n,a,states,links,shuffle);
++   control.vote_returns(links);
++   control.rank_root(layout);
++   orders(control);
++  }
++ }
+@@ -542 +657 @@
+-   if(ok&&reader_constraints()&&propagate()){
++   if(ok&&reader_constraints()&&propagate_readers()){
+@@ -561 +676,10 @@
+-   for(int l=1;l<a;++l)if(!bound_reader(l))visit(l,put_reader(l,x),'r');
++   vector<int> letters;
++   for(int l=1;l<a;++l)
++    if(!bound_reader(l)&&(possible_readers(l)&(Mask(1)<<x)))letters.push_back(l);
++   if(rv_vote){
++    auto bound=bound_positions();
++    stable_sort(letters.begin(),letters.end(),[&](int l,int r){
++     return evidence->score(l,x,bound)>evidence->score(r,x,bound);
++    });
++   }
++   for(int l:letters)visit(l,put_reader(l,x),'r');
+@@ -563 +687 @@
+-   for(Mask sites=available_readers();sites;sites&=sites-1){
++   for(int r:ordered_sites(x,possible_readers(x),rv_vote?evidence.get():nullptr)){
+@@ -565 +689 @@
+-    int r=bit(sites);visit(r,put_reader(x,r),'r');
++    visit(r,put_reader(x,r),'r');
+@@ -656 +780,3 @@
+-   rootok=propagate();rootdone=true;rootseconds=elapsed();rootfixed=fixed();bestfixed=rootfixed;
++   rootok=propagate_readers();rootdone=true;rootseconds=elapsed();rootfixed=fixed();bestfixed=rootfixed;
++   if(rootok&&rv_vote)evidence->rank_root(vote_domains());
++   if(rv_root_only){root_diagnostics(rootok);status=rootok?"ROOT_ONLY":"UNSAT";output();return;}
+@@ -687 +813,4 @@
+-  if(variable_readers()){reader_base=d.size();d.resize(d.size()+a,0);}
++  if(variable_readers()){
++   reader_base=d.size();
++   d.resize(d.size()+a,rv_prop?full&~anchor_hole():0);
++  }
+@@ -706,0 +836,4 @@
++  if(variable_readers()&&(rv_prop||rv_vote||rv_root_only)){
++   evidence=make_unique<ReaderEvidence>(n,a,states,links,reader_observations);
++   if(rv_vote||rv_unsound)evidence->vote_returns(links,rv_unsound);
++  }
+@@ -726,0 +860,7 @@
++  if(rv_unsound&&(!exact_keys||n!=7||!rv_prop))throw runtime_error("unsound test is restricted to seven-card toys");
++  if((rv_prop||rv_vote||rv_root_only)&&reader_mode==ReaderMode::Spaced)
++   throw runtime_error("readvote requires free or clamped readers");
++  if(rv_root_only&&(!variable_readers()||!rv_prop||!rv_vote))
++   throw runtime_error("root diagnostics require free readers with PROP and VOTE");
++  // A supplied layout stays on the frozen, unchanged clamped engine.
++  if(!variable_readers()){rv_prop=false;rv_vote=false;}
+@@ -738,0 +879,5 @@
++ else if(arg=="--rv-prop")s.rv_prop=true;
++ else if(arg=="--rv-vote")s.rv_vote=true;
++ else if(arg=="--rv-root-only")s.rv_root_only=true;
++ else if(arg=="--rv-unsound")s.rv_unsound=true;
++ else if(arg=="--rv-shuffle-votes"&&j+1<argc)s.rv_shuffle=argv[++j];

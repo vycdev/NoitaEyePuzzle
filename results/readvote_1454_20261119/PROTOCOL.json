@@ -1,0 +1,340 @@
+{
+  "base": "Step 1452 freeze 9c7ff4552 and report 02d10fcbc. Supplied layouts retain the clamped engine.",
+  "bite": {
+    "cases": [
+      "en0",
+      "en1",
+      "fi0",
+      "fi1",
+      "random_en0",
+      "random_fi0"
+    ],
+    "count": "Exact number of distinct injective layouts in the PROP root masks including the hole mask; later joint constraints may reduce it further. Baseline is 27!/1!.",
+    "gate": "At least two cases including a random control, each removes >=10 root bits or >=14 of 27 true readers rank top three and strictly beat the shuffled vote count.",
+    "key_seeds": [
+      11454003000000,
+      11454003000001
+    ],
+    "layout_seeds": [
+      145420261119,
+      145420261120
+    ],
+    "ranks": "Root candidate order using only singleton assignments made by exact PROP. For the vote control, shuffle glyphs separately within each entire message, retaining the same exact PROP domains to isolate vote ordering.",
+    "search_seeds": [
+      1454004000,
+      1454004001
+    ],
+    "selection": "uniform anchored layouts with r0=0 and hole28; regenerate the whole legal key using the pinned keygen",
+    "vote_shuffle_base_seed": 245420261119
+  },
+  "panel": {
+    "ablation": "If both fit after the panel, 600 seconds each for PROP alone and VOTE alone on en0.",
+    "beam": "Frozen S and four-gram tables, 20,000 configured beam and 256 MiB state-estimate formula. All distinct witness records streamed passively. Original top-1,000 cache remains.",
+    "cases": [
+      "en0",
+      "en1",
+      "fi0",
+      "fi1",
+      "random_en0",
+      "random_fi0",
+      "null_en0",
+      "shuffled"
+    ],
+    "cutoffs": [
+      1200,
+      4800
+    ],
+    "drop_order": [
+      "4800 random controls",
+      "4800 SHUFFLED",
+      "4800 Finnish opened plants",
+      "4800 null then English only as additionally required to retain all 1200 cells"
+    ],
+    "handoff": "Only after a panel pass. Write an unsubmitted plan for a separately sealed, four-fresh-plant practice gate including a null and the original 1412 cap.",
+    "pass_rule": "At a common cutoff at least 3 of the 4 opened plants with >=1007/1027, exact legal re-encryption of both plaintexts (which certifies every residual), and C1 abstains with no readable certificates for null and SHUFFLED.",
+    "selection": "C1 tries R2 (20, 98% pairwise to consensus-nearest, floor -2.46), then S-margin R0 with the pinned 1404 worst-message guard, else abstains."
+  },
+  "pilot": {
+    "cases": [
+      "en0",
+      "fi0"
+    ],
+    "compare": "Step 1452 supplied rates on the same packets, 958.35 and 1016.06 nodes/s. Observe truth after child exit.",
+    "gate": "One certificate, one planted branch live at a node rate >=25% supplied, or one planted depth-one state in the top 10% among its depth-one siblings immediately after the root expansion.",
+    "seconds": 600
+  },
+  "pins": [
+    {
+      "bytes": 9053,
+      "path": "scripts/rv1454_bite.py",
+      "sha256": "1fffd3fa693526601c9b3951e9a3eebf74ab430423a414176af1a0f70a265559"
+    },
+    {
+      "bytes": 4752,
+      "path": "scripts/rv1454_common.py",
+      "sha256": "c5307cf8774e7127a0f2ac1220c5fe02da85f228bbc970ca54a46490683c60bb"
+    },
+    {
+      "bytes": 5107,
+      "path": "scripts/rv1454_exactness.py",
+      "sha256": "6ab34075390dca2984486a0730b1191dec19129b15e25b65eb8d3d03259b91aa"
+    },
+    {
+      "bytes": 5982,
+      "path": "scripts/rv1454_grade.py",
+      "sha256": "aa3838ea05e3c2b9912ec3a8a484deb0705688407f8710ee2d2d08251025efe7"
+    },
+    {
+      "bytes": 6911,
+      "path": "scripts/rv1454_native.patch",
+      "sha256": "2870d0bff84348f18e920556d5d67874a1f72f442bbd8b985cfe53f95f51ecfb"
+    },
+    {
+      "bytes": 6440,
+      "path": "scripts/rv1454_observe.py",
+      "sha256": "7a83e3a51e60651ff8e6f097399be9a007609d9fa530efc3638e21a02bb4cdf0"
+    },
+    {
+      "bytes": 3714,
+      "path": "scripts/rv1454_pins.py",
+      "sha256": "8434ddc7fe8b5f9293d0459cee80a9d7d14f3b32cb9819382dc69fe57496e755"
+    },
+    {
+      "bytes": 6654,
+      "path": "scripts/rv1454_publish.py",
+      "sha256": "e439323bed468758523b4da6203b5209e6a841da90879e39c44c40cbabaa89c5"
+    },
+    {
+      "bytes": 7426,
+      "path": "scripts/rv1454_readers.h",
+      "sha256": "917deba4fe358cacde97dfd43d034c866f7273a7582c8479d1dcfbd4b12015af"
+    },
+    {
+      "bytes": 8014,
+      "path": "scripts/rv1454_run.py",
+      "sha256": "40f3f4410d3c016034bcea29f6d5b35a9af1e3e02b01c9b8d1559c0256a79800"
+    },
+    {
+      "bytes": 10063,
+      "path": "scripts/rv1454_toys.py",
+      "sha256": "278d47f3f2da498182374aca73ee1c0c39a8f85dab742442ef9bb7cac1c0fe18"
+    },
+    {
+      "bytes": 2582,
+      "path": "scripts/fg1412_common.py",
+      "sha256": "f2d96bbfd0ff64318992da9d5b4589c01b5bb1fb5566942ec7050a40097788bf"
+    },
+    {
+      "bytes": 15957,
+      "path": "scripts/fg1412_sources.py",
+      "sha256": "a5c76a644b7604030a77149d28f323c5b37a19b3f8f13e31aa913be966b0ac76"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 6864,
+      "path": "scripts/rd1452_stage0.py",
+      "sha256": "3721a9df762632de74523d3c73c390338e8cdb255a27c0569d364a9b6ed79c5d"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 4948,
+      "path": "scripts/rd1452_catalogue.h",
+      "sha256": "d0735154da243c92179a6639fa19553c38a2de83d884bb5b6d646b08c6cefc9e"
+    },
+    {
+      "bytes": 37072,
+      "path": "results/readers716_1452_20261119/STAGE2.json",
+      "sha256": "166462ce3bd2ff2e5cc02196878f8a1cadbe861a76fe05d8bf13143d5ec1f4dd"
+    },
+    {
+      "bytes": 125,
+      "path": "results/readvote_1454_20261119/START.json",
+      "sha256": "bcd3d8e56ee6ecade161d7999ca4dda174cce7c178eaa4c0244acc11c4e30759"
+    },
+    {
+      "bytes": 8616,
+      "path": "results/readvote_1454_20261119/STAGE0.json",
+      "sha256": "df0d9eadcca33f39874f4adbacc0849b1225d02d9738b013f49d27b07e8b1430"
+    },
+    {
+      "bytes": 27524,
+      "path": "results/readvote_1454_20261119/STAGE1.json",
+      "sha256": "1d60a7b50555450fafc9271581c528be9c4b6f69f680caa71dde84eb7cdbc81e"
+    },
+    {
+      "bytes": 45253,
+      "path": "generated/rv1454/readvote.cpp",
+      "sha256": "87d780102ae9a580d1c7c6b073804a8304170e274b029b9c50bada6ac22dc6ac"
+    },
+    {
+      "bytes": 265096,
+      "path": "generated/rv1454/readvote",
+      "sha256": "db3332f804bd2bcae74d3d6580973ce44796e435241424758790820b03eceb8f"
+    },
+    {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    {
+      "bytes": 156536,
+      "path": "generated/rv1454/assets/refill",
+      "sha256": "94efa73fc830de2580f1dc90eab7e13c763a5e0764ba58c23b90094771ab5dec"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rv1454/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/rv1454/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/rv1454/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/rv1454/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "bytes": 2659,
+      "path": "results/freshgate716c_1412_20261118/RUN_FREEZE.json",
+      "sha256": "14e329a23c0a6d6ef1f39ec5a80bf15aa42be1e3c025be7297759573fb7dedd8"
+    },
+    {
+      "bytes": 3626,
+      "path": "results/freshgate716c_1412_20261118/GENERATION_FREEZE.json",
+      "sha256": "92e1b7f2bb940a87f5d2155a3980d22f222c84c4969e770348bb6a6a55946d00"
+    },
+    {
+      "bytes": 3378,
+      "path": "results/freshgate716c_1412_20261118/SEALED_INPUTS.json",
+      "sha256": "9d110960d220b54a50987c489216507e6719bfc2ec0438a0b906bd8c2f3a36e6"
+    },
+    {
+      "bytes": 7949,
+      "path": "results/freshgate716c_1412_20261118/JOB_GRADE.json",
+      "sha256": "19fc955684fb6693f919c023f4e66c17c80437ef26927b1b8024cffc2b84e4e4"
+    },
+    {
+      "bytes": 15534,
+      "path": "generated/rv1454/packets/en0.txt",
+      "sha256": "0a5eed680f54591e080ed11454bf6270314fbf5be82073bc742907b63c3a90d7"
+    },
+    {
+      "bytes": 18597,
+      "path": "generated/rv1454/answers/en0.json",
+      "sha256": "c23388746f6431159564e0b65a1550900e3908cf53528cd7954d3d9b607ae8e8"
+    },
+    {
+      "bytes": 15612,
+      "path": "generated/rv1454/packets/en1.txt",
+      "sha256": "6c5626b1d45d5321ad3927f3bb6888535a08dba8b4e32ba09f4d2172d90406e7"
+    },
+    {
+      "bytes": 18628,
+      "path": "generated/rv1454/answers/en1.json",
+      "sha256": "0dedafe614d03c90b08188d09decd3cf5a758cd25a3ab9d6c0529cb66509b267"
+    },
+    {
+      "bytes": 15565,
+      "path": "generated/rv1454/packets/fi0.txt",
+      "sha256": "65b8cd856e5a7f60a65efb9f621a9b83332eba50f2735577075a78422543c490"
+    },
+    {
+      "bytes": 18638,
+      "path": "generated/rv1454/answers/fi0.json",
+      "sha256": "ac2ed4efa34d4d13881183c8d862c67f7caaf4292f67b57fe9fdb92c10c4716b"
+    },
+    {
+      "bytes": 15591,
+      "path": "generated/rv1454/packets/fi1.txt",
+      "sha256": "abaf12ca14d39ffa0d5f9610961ba0c2fd6a90943790139a3ab75adb57bb61f4"
+    },
+    {
+      "bytes": 18619,
+      "path": "generated/rv1454/answers/fi1.json",
+      "sha256": "e6d833a5c19995760fb82f7e184b9fba6b5b2267eb0b8b637fa221eb303ffd3f"
+    },
+    {
+      "bytes": 15534,
+      "path": "generated/rv1454/packets/null_en0.txt",
+      "sha256": "288f31ab9b4a39602a6a50aec0b9062c033dbe92e6a00cc6803cf7b27281dc1d"
+    },
+    {
+      "bytes": 39874,
+      "path": "generated/rv1454/build_frozen/rdr.cpp",
+      "sha256": "7ca0b69561037043bd0c052b6f5e73820f75eff1e27d9b9469ec46c22dd54d02"
+    },
+    {
+      "bytes": 191904,
+      "path": "generated/rv1454/rdr",
+      "sha256": "1eff9e7fff9879a7030f9a4cdd2a5a562d25a4b2fa8226a9ca22353024e57629"
+    },
+    {
+      "bytes": 156536,
+      "path": "generated/rv1454/fast",
+      "sha256": "94efa73fc830de2580f1dc90eab7e13c763a5e0764ba58c23b90094771ab5dec"
+    },
+    {
+      "bytes": 31962,
+      "path": "generated/rv1454/fast.cpp",
+      "sha256": "86b7a251484c2c2ad3c00c41b6e9742546acfcff0e2cff73f64a0da26e8b042b"
+    },
+    {
+      "bytes": 1667,
+      "path": "generated/rv1454/mc1383_eval.h",
+      "sha256": "f59fa9fca7d2c55f17b0b103ac7f5407b3c49e419c513652d012fccbe11f2ffd"
+    },
+    {
+      "bytes": 5440,
+      "path": "generated/rv1454/nc1393_fast.h",
+      "sha256": "78b6037c969611c8d338039685e8811c7c14354fc7391c0f95c34fe1ea2b4534"
+    },
+    {
+      "bytes": 15551,
+      "path": "generated/rv1454/packets/shuffled.txt",
+      "sha256": "e621bb75775af4775585ebc0eec36e97b4cca315857e189c6656b1460b39a100"
+    },
+    {
+      "bytes": 176448,
+      "path": "generated/rv1454/pilot/free/en0/native.json.reader-events",
+      "sha256": "e085a4c3fe29f5fa47c0da11a6e715e92018314e6a25b834de91f60bb4ed87bd"
+    },
+    {
+      "bytes": 15460,
+      "path": "generated/rv1454/pilot/free/en0/input.txt",
+      "sha256": "488fd7eb3d01f62d2387084161ab5b1a152cf54d779213b5b6d00f1f3e2c01df"
+    }
+  ],
+  "prop": [
+    "The known observation of glyph g by letter x pins its position domain to the domain of reader x, in both directions.",
+    "Only structural zero edges have a known fixed shift. Within one such trajectory group, reader site plus shift offset is the same iff the observed glyph is the same.",
+    "The glyph just emitted lands at a hole because all legal action rows forbid the emitted reader as a pull from any reader site. Structural row zero fixes site n-1 as a hole.",
+    "With exactly two holes, when an after-emission glyph cannot be at n-1 its position mask must contain the other hole.",
+    "A reader must occur as the pull target of a nonidentical site that can be a hole. Run exact all-different support over readers and holes, then propagate the reduced observations and repeat."
+  ],
+  "purpose": "Opened synthetic Noita puzzle practice, 29 cards, 449/1027 known.",
+  "symmetry": "Anchor reader zero at site zero and normalize nonzero advance to +1; retain permutations of unused letters.",
+  "utc": "2026-11-19T06:24:32.216995+00:00",
+  "vote": "One occurrence of each distinct trajectory-observation pair. Same-path cross-letter equal glyph at gap 1..n-1 votes n+1-gap for r_b-r_a=-gap. Diverging reset paths vote 8-t_later when positive. Reverse differences are symmetric. At root compute 12 synchronous damped max-sum sweeps over static propagated domains. Order siblings at the existing reader branch by summed votes against bound peers, then the static root score, then ascending coordinate (letter for reverse), which only changes serial tie-breaking. Beam comparator, width, progress and language priorities are fixed.",
+  "watchdog": {
+    "awake_seconds": 12600,
+    "launch_min_free_bytes": 6442450944,
+    "rss_bytes": 4294967296,
+    "workers": 2
+  }
+}
