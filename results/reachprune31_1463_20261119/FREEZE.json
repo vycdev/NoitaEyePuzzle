@@ -1,0 +1,217 @@
+{
+  "audit": {
+    "cases": [
+      "en0",
+      "en1",
+      "fi0",
+      "fi1"
+    ],
+    "modes": [
+      "off",
+      "on"
+    ],
+    "sizes": [
+      29,
+      31,
+      33,
+      35,
+      37
+    ]
+  },
+  "awake_seconds": 653.428999583004,
+  "build": {
+    "binary": {
+      "bytes": 175832,
+      "path": "generated/rp1463/rp1463",
+      "sha256": "42355553079b267e98d467418ed65f4f972bbd812876444decb0b8a493fd61d8"
+    },
+    "header": {
+      "bytes": 8560,
+      "path": "scripts/rp1463_reach.h",
+      "sha256": "4d300d5285012f6e7a2ed8b13100ea3e41c99b4eb63aae05b77cc9c9e04068f1"
+    },
+    "patch": {
+      "bytes": 15131,
+      "path": "scripts/rp1463_solver.patch",
+      "sha256": "36656e258a3bc4699e7f307e63856912483bf265677ee61259dce1d213d345b6"
+    },
+    "source": {
+      "bytes": 40166,
+      "path": "generated/rp1463/rp1463.cpp",
+      "sha256": "f1a1082e5ebbd2fdde1aa334c1670d3feca410c090820a1495842f3ea3e50c72"
+    },
+    "timing": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "generated/rp1463/rp1463.cpp",
+        "-o",
+        "generated/rp1463/rp1463"
+      ],
+      "awake_at_launch": 607.2780270830262,
+      "cap_seconds": 90,
+      "cpu_seconds": 7.922797,
+      "elapsed_seconds": 8.27338745794259,
+      "free_bytes_before": 98304000000,
+      "launched_utc": "2026-11-19T10:08:53.472683+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/rp1463/outputs/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 194953216,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "compile",
+      "watchdog": null
+    }
+  },
+  "free_bytes": 98304000000,
+  "frontier": 3215,
+  "historical_plants": {
+    "bytes": 17901,
+    "path": "results/deckladder2_1457_20261119/PLANTS.json",
+    "sha256": "9a9961a4c12b089e1c89671622cfb206bfe8caeaf371cf8d77194a2a13734ec1"
+  },
+  "inputs": {
+    "bytes": 9550,
+    "path": "results/reachprune31_1463_20261119/PINS.json",
+    "sha256": "40e3ee6bf5ff3ee57ebb1ad799afa5faadb3a462a1eab8eb84f05cff63490e73"
+  },
+  "limits": {
+    "awake": 12600,
+    "child_rss_gib": 4,
+    "free_gib": 6,
+    "workers": 2
+  },
+  "panel": {
+    "case_order": [
+      "null",
+      "en1",
+      "fi1",
+      "en0",
+      "fi0"
+    ],
+    "gate": "At least 3 of 4 plants have a C1 selection >=1007/1027 with legal physical replay of all nine messages and certified residuals. The matched null returns no certificate or C1 abstains.",
+    "minimum": 1007,
+    "practice_only": true,
+    "rung_33": "On a 31-card pass and at least 40 minutes of awake time remaining, apply the same settings and gate at 33 cards, plus the matched 33-card null.",
+    "seconds": 1200,
+    "track": "Planted keys supply monitoring only, with no access in the pruning decision."
+  },
+  "pilot": {
+    "cases": [
+      [
+        29,
+        "en0"
+      ],
+      [
+        29,
+        "fi0"
+      ],
+      [
+        31,
+        "en0"
+      ],
+      [
+        31,
+        "en1"
+      ],
+      [
+        31,
+        "fi0"
+      ],
+      [
+        31,
+        "fi1"
+      ]
+    ],
+    "first_scored_depths": {
+      "en1": 77,
+      "fi1": 54
+    },
+    "gate": "Zero planted-path cuts and both 29-card C1 replay selections exactly 1027/1027 with nine-message replay. Also halve pre-score ties on at least two 31-card cases with nonzero baseline ties, or admit the first scored planted state on en1 or fi1 by 600 s.",
+    "seconds": 600
+  },
+  "prune": "For unscored branches only, check known emissions in trailing windows of at most 12 known actions. Backward position masks, then repeated-row-consistent paths with catalogue support. A 384-work cap per window returns possible on exhaustion.",
+  "selection": {
+    "C1": "R2 first, then R0 with the packet-language worst-message guard.",
+    "R2": "Frozen top 20 by S, medoid within 2% of each, order-4 floor -2.46.",
+    "code": [
+      {
+        "bytes": 33211,
+        "path": "scripts/mc1383_run.py",
+        "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+      },
+      {
+        "bytes": 24825,
+        "path": "scripts/bp1400_run.py",
+        "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+      },
+      {
+        "bytes": 2974,
+        "path": "scripts/gd1404_guard.py",
+        "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+      }
+    ],
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "source": {
+      "bytes": 21885,
+      "path": "results/lazy43_1435_20261118/FREEZE.json",
+      "sha256": "50d2df2861267f42b1eac29b42e1fe1881e9318e7e7d42c38037141ed055a9dc"
+    },
+    "thresholds": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    "worst_message": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    }
+  },
+  "source_pins": [
+    {
+      "bytes": 4950,
+      "path": "scripts/rp1463_grade.py",
+      "sha256": "eeb39544e7d2691175c8b72b2f52c41f37903d640e2c4b268b0a0da69ede8dbc"
+    },
+    {
+      "bytes": 4123,
+      "path": "scripts/rp1463_packets.py",
+      "sha256": "55268413e35d6754596f7126d5f4642bd23f6a64f6a9f1ba89575d72a6f4b6e2"
+    },
+    {
+      "bytes": 8560,
+      "path": "scripts/rp1463_reach.h",
+      "sha256": "4d300d5285012f6e7a2ed8b13100ea3e41c99b4eb63aae05b77cc9c9e04068f1"
+    },
+    {
+      "bytes": 28398,
+      "path": "scripts/rp1463_run.py",
+      "sha256": "588c6e4762aaea0eb8de8882657f2f9f59de7e6c58284152d57cdf2dd5bce9ac"
+    },
+    {
+      "bytes": 7885,
+      "path": "scripts/rp1463_runtime.py",
+      "sha256": "8dc47f05cda9abf94e55452589e4ba1202dbef5b95702175b1576cbebc7e4d21"
+    },
+    {
+      "bytes": 15131,
+      "path": "scripts/rp1463_solver.patch",
+      "sha256": "36656e258a3bc4699e7f307e63856912483bf265677ee61259dce1d213d345b6"
+    }
+  ],
+  "stage1": {
+    "bytes": 15694,
+    "path": "results/reachprune31_1463_20261119/STAGE1.json",
+    "sha256": "6bc9b61be2ebddd190d203655582a65de21e9e5a16f8bc81db4629ddfb14edc7"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-19T10:09:39.623908+00:00"
+}
