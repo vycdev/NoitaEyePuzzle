@@ -1,0 +1,158 @@
+{
+  "utc": "2026-11-19T20:49:18.766337+00:00",
+  "awake_seconds": 2853.749145708978,
+  "remaining_seconds": 9746.250852375058,
+  "free_bytes": 56115200000,
+  "status": "READY",
+  "jobs": [
+    [
+      "panel_PR_A_en",
+      "PR",
+      "A_en"
+    ],
+    [
+      "panel_PR_C_en",
+      "PR",
+      "C_en"
+    ],
+    [
+      "panel_PR_new_en_C1",
+      "PR",
+      "new_en_C1"
+    ],
+    [
+      "panel_PR_new_en_C2",
+      "PR",
+      "new_en_C2"
+    ],
+    [
+      "panel_PR_new_en_A",
+      "PR",
+      "new_en_A"
+    ],
+    [
+      "panel_PR_C_fi",
+      "PR",
+      "C_fi"
+    ],
+    [
+      "panel_P_A_en",
+      "P",
+      "A_en"
+    ],
+    [
+      "panel_P_C_en",
+      "P",
+      "C_en"
+    ],
+    [
+      "panel_P_new_en_C1",
+      "P",
+      "new_en_C1"
+    ],
+    [
+      "panel_P_new_en_C2",
+      "P",
+      "new_en_C2"
+    ],
+    [
+      "panel_P_new_en_A",
+      "P",
+      "new_en_A"
+    ],
+    [
+      "panel_control_A_en",
+      "control",
+      "A_en"
+    ],
+    [
+      "panel_control_C_en",
+      "control",
+      "C_en"
+    ],
+    [
+      "panel_control_C_fi",
+      "control",
+      "C_fi"
+    ]
+  ],
+  "omitted": [
+    {
+      "case": "C_fi",
+      "arms": [
+        "P"
+      ],
+      "reason": "Awake-time forecast"
+    }
+  ],
+  "archived_controls": {
+    "new_en_C1": {
+      "case": "new_en_C1",
+      "arm": "control",
+      "rung": "C",
+      "origin": "1476",
+      "certificates": 0,
+      "first_raw_from_launch": null,
+      "first_certificate_from_launch": null,
+      "best_correct": null,
+      "C1": null,
+      "pass_98": false,
+      "complete_models": 5,
+      "status": "CAPPED",
+      "output": {
+        "path": "generated/w4e1476/outputs/control_new_en_C1.json",
+        "bytes": 4440,
+        "sha256": "ec5ec6a5dbf05487ec6ab75d9e12ba255d28a2b159c8dfc3726aaa5eedf7febb"
+      }
+    },
+    "new_en_C2": {
+      "case": "new_en_C2",
+      "arm": "control",
+      "rung": "C",
+      "origin": "1476",
+      "certificates": 0,
+      "first_raw_from_launch": null,
+      "first_certificate_from_launch": null,
+      "best_correct": null,
+      "C1": null,
+      "pass_98": false,
+      "complete_models": 0,
+      "status": "CAPPED",
+      "output": {
+        "path": "generated/w4e1476/outputs/control_new_en_C2.json",
+        "bytes": 4069,
+        "sha256": "be49c1bb9c1245f596bdf50f1c0355d27eca1710e4cfc0a69a8a8a305b0291a9"
+      }
+    },
+    "new_en_A": {
+      "case": "new_en_A",
+      "arm": "control",
+      "rung": "C",
+      "origin": "1476",
+      "certificates": 6,
+      "first_raw_from_launch": null,
+      "first_certificate_from_launch": 1117.3724380410276,
+      "best_correct": 1027,
+      "C1": {
+        "correct": 1027,
+        "residual_positions": [],
+        "text_sha256": "9c5fb3f130c32651d85cc918fa58cb868eabce06a22a85040d6518766d15924f",
+        "exact_messages": 9,
+        "equivalent": true
+      },
+      "pass_98": true,
+      "complete_models": 510,
+      "status": "CAPPED",
+      "output": {
+        "path": "generated/w4e1476/outputs/control_new_en_A.json",
+        "bytes": 183471,
+        "sha256": "77427133f7bad00f568ca9bb8a99d506c3b57158e763b77fe85548ef1f83a168"
+      }
+    }
+  },
+  "pilot": {
+    "path": "results/w4repair_1482_20261119/STAGE2.json",
+    "bytes": 8530,
+    "sha256": "b0f2c70f8407761ca43b9ef7bc75d73b8c7b070989ae87aedb805b7c13593571"
+  }
+}

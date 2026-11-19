@@ -1,0 +1,86 @@
+{
+  "utc": "2026-11-19T20:08:46.162991+00:00",
+  "awake_seconds": 421.1393674169667,
+  "remaining_seconds": 12178.86063025007,
+  "free_bytes": 59392000000,
+  "status": "FROZEN_BEFORE_PILOT",
+  "baseline": "bf6a0a17526ce32260c65281b412e77bf9646ec6",
+  "limit": 400,
+  "budget_per_case": 1200,
+  "seed": 1409,
+  "variance_seed": 1482,
+  "watchdog_gib": 4,
+  "disk_floor_gib": 6,
+  "sources": [
+    {
+      "path": "scripts/w4r1482_checks.py",
+      "bytes": 7413,
+      "sha256": "94ad425738397bb2d32df9320dae947cc95045a19e7ffb1b9e72832723b0d273"
+    },
+    {
+      "path": "scripts/w4r1482_engine.py",
+      "bytes": 16204,
+      "sha256": "7f606e2145cf65c3c2299dfcef53dec463d1a199aaecf9819ff8d13430ae789c"
+    },
+    {
+      "path": "scripts/w4r1482_paths.py",
+      "bytes": 7272,
+      "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+    },
+    {
+      "path": "scripts/w4r1482_run.py",
+      "bytes": 12874,
+      "sha256": "6240d4df407772ce5e0d24c8f4ed709dd9af5ca445e217b965ccffb5c82fd4d5"
+    },
+    {
+      "path": "scripts/w4r1482_watch.py",
+      "bytes": 7475,
+      "sha256": "aa6111232b433540a3b3a7a186bc3c27512f897f80c0859ca672265c2730161d"
+    }
+  ],
+  "stage1": {
+    "path": "results/w4repair_1482_20261119/STAGE1.json",
+    "bytes": 15916,
+    "sha256": "41b302d054174e825f88e4b52eca1ad896b0f67b49640db5b95bd0ae56251d1e"
+  },
+  "path": {
+    "rounds": 12,
+    "nearby": 4,
+    "narrow": 5
+  },
+  "repair": {
+    "sizes": [
+      16,
+      32,
+      64
+    ],
+    "stride": 8,
+    "window_cap_awake_seconds": 18,
+    "windows_per_open_record": 3,
+    "score": "mean of frozen C1 S5 terms in window; strictly higher hidden-text S5 to accept",
+    "assumptions": "every hidden letter outside one contiguous within-message window",
+    "pilot_schedule": "cycle widths; lowest untried first; revisit capped windows after coverage",
+    "panel_schedule": "up to one window per width after each open certificate; restart widths on improvement"
+  },
+  "pilot": {
+    "A_en": "seeded rung A PR; archived 909 start; stage0 truth must outscore wrong",
+    "new_en_C1": "rung C P and rung C pinned control with variance seed",
+    "proceed": "A_en improves by 30 correct characters or P returns a SAT assignment",
+    "raw_and_physical_first_times_reported": true
+  },
+  "panel": {
+    "rung": "C",
+    "arms": [
+      "P",
+      "PR"
+    ],
+    "minimum_correct": 1007,
+    "english_passes": 3,
+    "finnish_required": 1027,
+    "paired": "strictly more English passes than the control",
+    "drop_order": [
+      "P:C_fi",
+      "P:new_en_A"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "utc": "2026-11-19T23:11:33.897899+00:00",
+  "awake_seconds": 11388.893997124978,
+  "remaining_seconds": 1211.105630874983,
+  "free_bytes": 52019200000,
+  "status": "COMPLETE",
+  "start": {
+    "utc": "2026-11-19T20:01:45.022576+00:00",
+    "awake_ns": 641419528157416,
+    "free_bytes": 62259200000,
+    "cap_seconds": 12600
+  },
+  "report": {
+    "path": "notes/W4REPAIR_20261119.md",
+    "bytes": 4493,
+    "sha256": "a585ad006264ecb6828f410d590c8cd757348aa6caa26ee0b788841c165ca552"
+  },
+  "pending": {
+    "path": "notes/pending/step1482_IDEAS_ROWS.md",
+    "bytes": 940,
+    "sha256": "80bc71d051f8cf419f3052807f09d892e984c5e7b655b87ab0bf39a20f9d3bea"
+  },
+  "manifest": {
+    "path": "results/w4repair_1482_20261119/BULK_MANIFEST.json",
+    "bytes": 25198,
+    "sha256": "b84b3dfcb657904d0bb058977c6d82701732b93075d1cc6a48dd9bfefa551a6a"
+  },
+  "free_disk_bytes": 52019200000,
+  "next_task": "Replay C1 on the exact new_en_A pool with and without repair candidates to locate the English abstention.",
+  "repair_audit": {
+    "pilot_PR_A_en": {
+      "verified_window_repairs": 5,
+      "missing_window_metadata": 0
+    },
+    "panel_PR_A_en": {
+      "verified_window_repairs": 23,
+      "missing_window_metadata": 0
+    },
+    "panel_PR_C_en": {
+      "verified_window_repairs": 3,
+      "missing_window_metadata": 0
+    },
+    "panel_PR_new_en_C1": {
+      "verified_window_repairs": 8,
+      "missing_window_metadata": 0
+    },
+    "panel_PR_new_en_C2": {
+      "verified_window_repairs": 21,
+      "missing_window_metadata": 0
+    },
+    "panel_PR_new_en_A": {
+      "verified_window_repairs": 7,
+      "missing_window_metadata": 0
+    },
+    "panel_PR_C_fi": {
+      "verified_window_repairs": 10,
+      "missing_window_metadata": 0
+    }
+  },
+  "exact_PR_cases": [
+    "new_en_A",
+    "C_fi"
+  ],
+  "readable_C1_picks": 4,
+  "best_new_C1": 1027,
+  "handoff_written": false
+}
