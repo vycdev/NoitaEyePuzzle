@@ -1,0 +1,81 @@
+{
+  "C1": null,
+  "C1_source": null,
+  "R2": null,
+  "arm": "F2",
+  "awake_seconds": 6082.619768167031,
+  "beam_pruned": 451336,
+  "best_retained_correct": null,
+  "budget": 1200,
+  "certified_completions": 0,
+  "distinct_texts": 0,
+  "elapsed_seconds": 1200.017213,
+  "eligible_distinct": 0,
+  "evaluable": true,
+  "failure_link": "frontier eviction",
+  "first_certificate_seconds": -1,
+  "first_prune_depth": 99,
+  "free_bytes": 100761600000,
+  "frontier_cap": 6430,
+  "frontier_peak": 6430,
+  "maximum_depth": 315,
+  "memory": {
+    "cells": 22258,
+    "estimated_frontier_bytes": {
+      "F1": 573067320,
+      "F2": 1146134640
+    },
+    "narrow_legacy_cap": 3008,
+    "narrow_state_bytes": 89216,
+    "wide_legacy_cap": 1505,
+    "wide_state_bytes": 178248
+  },
+  "n": 31,
+  "nodes": 909553,
+  "nodes_per_second": 757.9499611727653,
+  "null_clean": false,
+  "passed": false,
+  "planted_branch": {
+    "depth": 34,
+    "last_pre_pop_sample": {
+      "frontier": 6430,
+      "node": 17966,
+      "truth_decided": 134,
+      "truth_depth": 34,
+      "truth_priority": -2.286807006955357,
+      "truth_rank": 6430
+    },
+    "rank_on_eviction": 6431,
+    "status": "pruned"
+  },
+  "readable": 0,
+  "retained_at_98": 0,
+  "root_seconds": 0.346196916,
+  "status": "CAPPED",
+  "tag": "ladder_31_F2_fi0",
+  "timing": {
+    "argv": [
+      "generated/dlb1457/dlb1457",
+      "generated/dl1457/inputs/ladder_31_F2_fi0.txt",
+      "generated/dl1457/outputs/ladder_31_F2_fi0.json",
+      "--frontier-6430"
+    ],
+    "awake_at_launch": 4867.03328583308,
+    "cap_seconds": 1200,
+    "cpu_seconds": 1027.487976,
+    "elapsed_seconds": 1200.1829000830185,
+    "free_bytes_before": 101171200000,
+    "launched_utc": "2026-11-19T08:17:38.274725+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/dl1457/outputs/ladder_31_F2_fi0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 1308213248,
+    "reaped": true,
+    "returncode": 0,
+    "tag": "ladder_31_F2_fi0",
+    "watchdog": null
+  },
+  "utc": "2026-11-19T08:37:53.867498+00:00"
+}

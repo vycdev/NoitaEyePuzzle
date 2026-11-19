@@ -1,0 +1,81 @@
+{
+  "C1": null,
+  "C1_source": null,
+  "R2": null,
+  "arm": "F1",
+  "awake_seconds": 3666.256368500064,
+  "beam_pruned": 377927,
+  "best_retained_correct": null,
+  "budget": 1200,
+  "certified_completions": 0,
+  "distinct_texts": 0,
+  "elapsed_seconds": 1023.351276583,
+  "eligible_distinct": 0,
+  "evaluable": true,
+  "failure_link": "frontier eviction",
+  "first_certificate_seconds": -1,
+  "first_prune_depth": 92,
+  "free_bytes": 101990400000,
+  "frontier_cap": 3215,
+  "frontier_peak": 3215,
+  "maximum_depth": 324,
+  "memory": {
+    "cells": 22258,
+    "estimated_frontier_bytes": {
+      "F1": 573067320,
+      "F2": 1146134640
+    },
+    "narrow_legacy_cap": 3008,
+    "narrow_state_bytes": 89216,
+    "wide_legacy_cap": 1505,
+    "wide_state_bytes": 178248
+  },
+  "n": 31,
+  "nodes": 996987,
+  "nodes_per_second": 974.2373149999568,
+  "null_clean": false,
+  "passed": false,
+  "planted_branch": {
+    "depth": 34,
+    "last_pre_pop_sample": {
+      "frontier": 3215,
+      "node": 9354,
+      "truth_decided": 134,
+      "truth_depth": 34,
+      "truth_priority": -2.286807006955357,
+      "truth_rank": 3215
+    },
+    "rank_on_eviction": 3216,
+    "status": "pruned"
+  },
+  "readable": 0,
+  "retained_at_98": 0,
+  "root_seconds": 0.241110708,
+  "status": "BEAM_EXHAUSTED",
+  "tag": "ladder_31_F1_fi0",
+  "timing": {
+    "argv": [
+      "generated/dlb1457/dlb1457",
+      "generated/dl1457/inputs/ladder_31_F1_fi0.txt",
+      "generated/dl1457/outputs/ladder_31_F1_fi0.json",
+      "--frontier-3215"
+    ],
+    "awake_at_launch": 1852.4249487919733,
+    "cap_seconds": 1200,
+    "cpu_seconds": 986.6499210000001,
+    "elapsed_seconds": 1023.5345720000332,
+    "free_bytes_before": 102809600000,
+    "launched_utc": "2026-11-19T07:27:23.650972+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/dl1457/outputs/ladder_31_F1_fi0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 726040576,
+    "reaped": true,
+    "returncode": 0,
+    "tag": "ladder_31_F1_fi0",
+    "watchdog": null
+  },
+  "utc": "2026-11-19T07:57:37.491622+00:00"
+}

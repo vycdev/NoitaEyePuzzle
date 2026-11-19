@@ -1,0 +1,81 @@
+{
+  "C1": null,
+  "C1_source": null,
+  "R2": null,
+  "arm": "F2",
+  "awake_seconds": 6072.620280542062,
+  "beam_pruned": 358935,
+  "best_retained_correct": null,
+  "budget": 1200,
+  "certified_completions": 0,
+  "distinct_texts": 0,
+  "elapsed_seconds": 1200.014314959,
+  "eligible_distinct": 0,
+  "evaluable": true,
+  "failure_link": "frontier eviction",
+  "first_certificate_seconds": -1,
+  "first_prune_depth": 115,
+  "free_bytes": 100761600000,
+  "frontier_cap": 6430,
+  "frontier_peak": 6430,
+  "maximum_depth": 218,
+  "memory": {
+    "cells": 22258,
+    "estimated_frontier_bytes": {
+      "F1": 573067320,
+      "F2": 1146134640
+    },
+    "narrow_legacy_cap": 3008,
+    "narrow_state_bytes": 89216,
+    "wide_legacy_cap": 1505,
+    "wide_state_bytes": 178248
+  },
+  "n": 31,
+  "nodes": 522966,
+  "nodes_per_second": 435.79980128642694,
+  "null_clean": false,
+  "passed": false,
+  "planted_branch": {
+    "depth": 83,
+    "last_pre_pop_sample": {
+      "frontier": 6430,
+      "node": 43621,
+      "truth_decided": 578,
+      "truth_depth": 83,
+      "truth_priority": -1.7224314495131363,
+      "truth_rank": 6430
+    },
+    "rank_on_eviction": 6431,
+    "status": "pruned"
+  },
+  "readable": 0,
+  "retained_at_98": 0,
+  "root_seconds": 0.242128292,
+  "status": "CAPPED",
+  "tag": "ladder_31_F2_en0",
+  "timing": {
+    "argv": [
+      "generated/dlb1457/dlb1457",
+      "generated/dl1457/inputs/ladder_31_F2_en0.txt",
+      "generated/dl1457/outputs/ladder_31_F2_en0.json",
+      "--frontier-6430"
+    ],
+    "awake_at_launch": 3666.8752213750267,
+    "cap_seconds": 1200,
+    "cpu_seconds": 1173.429341,
+    "elapsed_seconds": 1200.1536927910056,
+    "free_bytes_before": 101990400000,
+    "launched_utc": "2026-11-19T07:57:38.110491+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/dl1457/outputs/ladder_31_F2_en0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 1302102016,
+    "reaped": true,
+    "returncode": 0,
+    "tag": "ladder_31_F2_en0",
+    "watchdog": null
+  },
+  "utc": "2026-11-19T08:37:43.867954+00:00"
+}
