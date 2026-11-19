@@ -1,0 +1,230 @@
+{
+  "utc": "2026-11-19T08:59:59.269298+00:00",
+  "awake_seconds": 3099.4078830830986,
+  "remaining_seconds": 9500.592110541998,
+  "free_bytes": 100352000000,
+  "status": "GO",
+  "go": true,
+  "runs": {
+    "dev_EN_a": {
+      "message": 8,
+      "attempts": [
+        {
+          "message": 8,
+          "start": 45,
+          "release": 74,
+          "status": "OPTIMAL",
+          "width": "whole",
+          "first_legal_seconds": 71.41119654208887,
+          "first_changed_seconds": 168.58699320803862,
+          "leader": "07926cd28ac13f05c853b1124042d2c7dbaeb76c20854b12058a4b7a059dcbce",
+          "exterior": "0329d22acbc3007e85f18e6cc6e22e3acda660c8b8f4c667b5d2b9e0830687f9",
+          "leader_R2": -2.3714850904955878,
+          "root_status": "ROOT_COMPLETE",
+          "root_seconds": 0.18065762496553361,
+          "size": {
+            "total_variables": 37698,
+            "total_constraints": 214908,
+            "constraint_types": {
+              "linear": 212892,
+              "element": 530,
+              "all_diff": 75,
+              "other": 465,
+              "bool_or": 874,
+              "table": 72
+            },
+            "build_model_stats": "optimization model '': (model_fingerprint: 0x5ab5faa67513eb89)\n#Variables: 37'698 (#ints: 73 in objective) (36'194 primary variables)\n  - 11'937 Booleans in [0,1]\n  - 2'296 different domains in [-16013,29] with a largest complexity of 659.\n  - 1 constants in {1} \n#kAllDiff: 75\n#kBoolOr: 874 (#enforced: 29 #multi: 29) (#literals: 845)\n#kElement: 530\n#kExactlyOne: 465 (#literals: 11'255)\n#kLinear1: 40'550 (#enforced: 40'550 #multi: 2'828)\n#kLinear2: 172'294 (#enforced: 171'255 #multi: 17'439) (#complex_domain: 216)\n#kLinear3: 24\n#kLinearN: 24 (#terms: 682)\n#kTable: 72",
+            "deck_states": 910,
+            "dynamic_transports": 748,
+            "mux_routes": 0,
+            "open_names": 26,
+            "open_rows": 24,
+            "open_letter_positions": 73,
+            "endpoint_channels": 465,
+            "conditional_endpoint_writes": 80528,
+            "sparse_auxiliaries": 16223
+          },
+          "hinted_variables": 37697,
+          "built_seconds": 16.183676125016063,
+          "best_bound": -200533.0,
+          "branches": 932860,
+          "conflicts": 93808,
+          "solver_seconds": 931.30214,
+          "seconds": 947.5658198330784,
+          "candidates": 8,
+          "output": {
+            "path": "generated/er1459/outputs/repair_dev_EN_a_whole.json",
+            "bytes": 240631,
+            "sha256": "62baa3bafae79c17ef655ec667d7590ef7d48031ebdfe341c653e9fb7ddca6c4"
+          },
+          "peak_rss_bytes": 3210821632,
+          "watchdog": null,
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "scripts/er1459_search.py",
+              "generated/er1459/inputs/dev_EN_a.txt",
+              "generated/er1459/inputs/dev_EN_a.leader.json",
+              "generated/to1442/stock/to1442_root.dylib",
+              "generated/er1459/outputs/repair_dev_EN_a_whole.json",
+              "whole",
+              "601717.076866"
+            ],
+            "launched_utc": "2026-11-19T08:40:03.163050+00:00",
+            "free_bytes_before": 100761600000,
+            "budget_seconds": 1200,
+            "awake_seconds": 954.3774900829885,
+            "watchdog": null,
+            "peak_rss_bytes": 3210821632,
+            "returncode": 0,
+            "reaped": true,
+            "log": {
+              "path": "generated/er1459/outputs/repair_dev_EN_a_whole.log",
+              "bytes": 11579,
+              "sha256": "94b39f53002860d268415d20c2f9c8c7de15c5137b1e08e0ca908b4d110f879c"
+            }
+          }
+        }
+      ],
+      "status": "OPTIMAL",
+      "tailenc": {
+        "message": 8,
+        "start": 45,
+        "size": {
+          "total_variables": 23565,
+          "total_constraints": 27556,
+          "constraint_types": {
+            "linear": 2989,
+            "element": 21757,
+            "all_diff": 749,
+            "bool_or": 1989,
+            "table": 72
+          },
+          "build_model_stats": "optimization model '': (model_fingerprint: 0x8c888d74deb82140)\n#Variables: 23'565 (#ints: 73 in objective) (22'492 primary variables)\n  - 682 Booleans in [0,1]\n  - 2'260 different domains in [-16013,28] with a largest complexity of 659.\n  - 1 constants in {1} \n#kAllDiff: 749\n#kBoolOr: 1'989 (#literals: 1'989)\n#kElement: 21'757\n#kLinear1: 1'388 (#enforced: 1'388 #multi: 96)\n#kLinear2: 1'577 (#enforced: 504) (#complex_domain: 216)\n#kLinearN: 24 (#terms: 682)\n#kTable: 72",
+          "deck_states": 910,
+          "dynamic_transports": 748,
+          "mux_routes": 72,
+          "open_names": 26,
+          "open_rows": 24,
+          "open_letter_positions": 73
+        },
+        "peak_bytes": 4295688192,
+        "first_legal_seconds": 150.14671787491534,
+        "watchdog": "memory"
+      },
+      "same_exterior_and_release": true,
+      "pilot_success": true
+    },
+    "opened_fi1": {
+      "message": 7,
+      "attempts": [
+        {
+          "message": 7,
+          "start": 44,
+          "release": 74,
+          "status": "FEASIBLE",
+          "width": "whole",
+          "first_legal_seconds": 72.32448950002436,
+          "first_changed_seconds": 924.3492665420054,
+          "leader": "929616dcc58fac98526a6c6029628c1a08885ad3216bd77a17de603a82223908",
+          "exterior": "80db730b607f29f7cdef1bc7db1e8c9ff66ccef1dbc99a145a86c7c442b08e1d",
+          "leader_R2": -2.6373916420293213,
+          "root_status": "ROOT_COMPLETE",
+          "root_seconds": 0.20899845799431205,
+          "size": {
+            "total_variables": 36867,
+            "total_constraints": 207348,
+            "constraint_types": {
+              "linear": 205326,
+              "element": 536,
+              "all_diff": 75,
+              "other": 455,
+              "bool_or": 883,
+              "table": 73
+            },
+            "build_model_stats": "optimization model '': (model_fingerprint: 0x88438b6b7a9359ed)\n#Variables: 36'867 (#ints: 74 in objective) (35'106 primary variables)\n  - 11'686 Booleans in [0,1]\n  - 2'749 different domains in [-20492,29] with a largest complexity of 675.\n  - 1 constants in {1} \n#kAllDiff: 75\n#kBoolOr: 883 (#enforced: 39 #multi: 39) (#literals: 844)\n#kElement: 536\n#kExactlyOne: 455 (#literals: 11'005)\n#kLinear1: 40'114 (#enforced: 40'114 #multi: 2'814)\n#kLinear2: 165'164 (#enforced: 163'858 #multi: 16'626) (#complex_domain: 216)\n#kLinear3: 24\n#kLinearN: 24 (#terms: 681)\n#kTable: 73",
+            "deck_states": 910,
+            "dynamic_transports": 742,
+            "mux_routes": 0,
+            "open_names": 27,
+            "open_rows": 24,
+            "open_letter_positions": 74,
+            "endpoint_channels": 455,
+            "conditional_endpoint_writes": 77300,
+            "sparse_auxiliaries": 15942
+          },
+          "hinted_variables": 36866,
+          "built_seconds": 15.542755082948133,
+          "best_bound": -101590.0,
+          "branches": 1738542,
+          "conflicts": 271739,
+          "solver_seconds": 1174.025155,
+          "seconds": 1189.6216906670015,
+          "candidates": 6,
+          "output": {
+            "path": "generated/er1459/outputs/repair_opened_fi1_whole.json",
+            "bytes": 181334,
+            "sha256": "2792fcbb82e7409100d70ae0c9a7b5aaee59427332d505fabf6c8f76e7383653"
+          },
+          "peak_rss_bytes": 3251748864,
+          "watchdog": null,
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "scripts/er1459_search.py",
+              "generated/er1459/inputs/opened_fi1.txt",
+              "generated/er1459/inputs/opened_fi1.leader.json",
+              "generated/to1442/stock/to1442_root.dylib",
+              "generated/er1459/outputs/repair_opened_fi1_whole.json",
+              "whole",
+              "601717.065229208"
+            ],
+            "launched_utc": "2026-11-19T08:40:03.151178+00:00",
+            "free_bytes_before": 100761600000,
+            "budget_seconds": 1200,
+            "awake_seconds": 1196.1023662920343,
+            "watchdog": null,
+            "peak_rss_bytes": 3251748864,
+            "returncode": 0,
+            "reaped": true,
+            "log": {
+              "path": "generated/er1459/outputs/repair_opened_fi1_whole.log",
+              "bytes": 10903,
+              "sha256": "edade5b5f6a4e68b04746b759544139bac6d5ce2d60685c5fe1e8d6eb764ab84"
+            }
+          }
+        }
+      ],
+      "status": "FEASIBLE",
+      "tailenc": {
+        "message": 7,
+        "start": 44,
+        "size": {
+          "total_variables": 23046,
+          "total_constraints": 27404,
+          "constraint_types": {
+            "linear": 3254,
+            "element": 20954,
+            "all_diff": 743,
+            "bool_or": 2380,
+            "table": 73
+          },
+          "build_model_stats": "optimization model '': (model_fingerprint: 0xb0f22b93b7919e28)\n#Variables: 23'046 (#ints: 74 in objective) (21'706 primary variables)\n  - 681 Booleans in [0,1]\n  - 2'600 different domains in [-20492,28] with a largest complexity of 675.\n  - 1 constants in {1} \n#kAllDiff: 743\n#kBoolOr: 2'380 (#literals: 2'380)\n#kElement: 20'954\n#kLinear1: 1'386 (#enforced: 1'386 #multi: 96)\n#kLinear2: 1'844 (#enforced: 504) (#complex_domain: 216)\n#kLinearN: 24 (#terms: 681)\n#kTable: 73",
+          "deck_states": 910,
+          "dynamic_transports": 742,
+          "mux_routes": 73,
+          "open_names": 27,
+          "open_rows": 24,
+          "open_letter_positions": 74
+        },
+        "peak_bytes": 4304666624,
+        "first_legal_seconds": 136.77386120904703,
+        "watchdog": "memory"
+      },
+      "same_exterior_and_release": true,
+      "pilot_success": true
+    }
+  }
+}
