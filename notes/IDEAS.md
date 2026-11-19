@@ -1,3 +1,23 @@
+## Daily summary — November 19, 2026, step 1449
+
+We tested whether the puzzle solver was revisiting the same card arrangements.
+Both versions of the check passed all 24 small examples, and an independent search checked a thousand dead ends from the practice messages.
+The checks skipped no guesses on the two stalled examples because the branches preserve different choices and all 29 card labels appear in the messages.
+The earlier English and Finnish practice texts reappeared, so the recorded result remains two of four.
+Next we will measure whether reusing smaller card-position calculations can speed up the same search.
+
+<!-- BEGIN_FAILMEMO_1449 -->
+## Step 1449 · FAILMEMO
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1449-LEGAL | Fully closed failures can be shared by identical states or across unnamed-card relabelling. | Both forms matched 107 exhaustive key classes on 24 toys and 1,000 sampled proofs passed an independent search. Omitting deck state failed all 24 toy controls. |
+| 1449-BITE | A legal cache saves at least 30% of expansions on a stalled 3/8 plant. | NOTHING. Maximum 0.00% EXACT and 0.00% RELABEL. The 26,353 EN_c and 55,908 en1 expansions all survived both legal caches. |
+| 1449-C1 | Cache reuse gets new readable practice recoveries under frozen C1. | EN_a and fi0 matched 1,014 and 1,027 correct. The saved null abstained with zero certificates. The 30% stop rule withheld the 3/8 panel and 5/16 handoff. |
+
+[Report](FAILMEMO_20261119.md) · [Receipts](../results/failmemo_1449_20261119/)
+<!-- END_FAILMEMO_1449 -->
+
 ## Daily summary — November 19, 2026, step 1447
 
 We tried to skip guesses whose hidden letters could never reach the solver’s required language score.
@@ -31390,3 +31410,74 @@ The exact puzzle solver improved the Finnish practice text to 1,011 of 1,027 cor
 The fresh 3/8 gate could not be graded during this step. The 43-card audit found its first suffix evidence at depth 182 and triggered the panel stop at a tied-choice product of 2^162.
 
 [Report](GRADE38_TIETURN43_20261119.md) · [Receipts](../results/tieturn43_1443_20261119)
+
+
+<!-- FOLDED_step1444_IDEAS_ROWS_2ac90ded589d -->
+## Daily summary — November 19, 2026, step 1444
+
+The smaller puzzle model proved the best 32-letter English tail below 4 GiB and improved the Finnish practice text to 1,017 of 1,027 letters. The selector kept two readable English texts, withheld the Finnish repair and abstained on the saved null.
+
+<!-- BEGIN_TAILENC_1444 -->
+## Step 1444 · TAILENC
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1444-EXACT | Integer deck transport preserves the full legal tail set and bigram optimum. Compare against brute force and the old clause model. | PASS on 48/48 seven-card spans and 2,604 legal tails. The two planted whole tails and 68 archived Finnish returns passed fixed-witness tests. |
+| 1444-PILOT | Smaller models let EN_a return legal tails below the old memory limit and let fi0 reach the planted bigram values. | Partial. EN_a 32 proved −109,311 at 3.175 GiB and 1,007 correct. Whole EN_a returned its leader before the memory cap. Finnish reached −218,777 / −149,141 vs plants −180,779 / −70,561. |
+| 1444-PANEL | The frozen tail repair and selector clear 98% on three of four plants with a clean saved null. | NOTHING for the threshold. C1 2/4, null abstained. The main Finnish repair reached 1,017, best return 1,018. SHUFFLED repaired to 1,001, best return 1,009. Both Finnish arms abstained. |
+
+[Report](TAILENC_20261119.md) · [Receipts](../results/tailenc_1444_20261119)
+<!-- END_TAILENC_1444 -->
+
+
+<!-- FOLDED_step1448_IDEAS_ROWS_e3925525d766 -->
+# Step 1448 · GRADE38B
+
+| ID | Hypothesis | Expected observation | Test | Tier 1 result |
+|---|---|---|---|---|
+| 1448-GRADE | The passing 7/16 puzzle method transfers to 3/8 known. | Three equivalent R2 returns at 1,007/1,027 or better and a clean matched null. | Published seals and frozen exact replay at four cutoffs. | NOTHING · fresh gate FAIL, 0/4 at all cutoffs, null abstained with zero certificates. Frontier remains sealed 7/16. |
+| 1448-LINK | The sealed runs show where recovery breaks. | Separate failure to generate a certificate from failure to select one. | Audit certificate counts, the top 20 and sealed observation receipts. | UNCLEAR · en0 found no certificates, three plants produced certificates but R2 abstained. C1 returned readable fi0 with legal replay and unmeasured accuracy. Planted branch was untracked. |
+
+Readable passages appeared in the candidates, and all four test cases fell short of the return rule at three-eighths known. The shuffled control produced no candidates, and the failure stopped the proposed test with shorter supplied openings.
+
+[Report](GRADE38B_20261119.md) · [Receipts](../results/grade38b_1448_20261119)
+
+
+<!-- FOLDED_step1450_IDEAS_ROWS_2c87e5b7b0e0 -->
+# Step 1450 · SELECT38
+
+| ID | Hypothesis | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- | --- |
+| 1450-POOL | The 3/8 search produced gate-grade text that R2 rejected. | At least two of three nonempty pools contain a legal witness with at least 1,007 correct characters. | Replay every retained witness and planted key across nine messages, then count exact matches against the planted text. | NOTHING · 1/3 selection misses. fi0 was exact and C1 returned it. en1 and fi1 peaked at 980 and 977 among retained witnesses. en0 had zero certificates. |
+| 1450-CONTROL | The same pool audit reproduces the 7/16 and 3/8 practice returns. | All four 1412 R2 returns pass and both 1436 C1 returns agree with their published counts. | Replay the 1412 and lane-1 1436 retained pools and compare decisions. | CONTROL PASS · 1412 R2 4/4 exact at four cutoffs, 1436 C1 2/4 at 1,014 and 1,027, matched controls clean. |
+
+The existing fallback recovered one Finnish practice text exactly, while the best retained candidates for two other plants fell below 98% and one plant produced none. Only one case cleared the threshold for selector repair, so the run stopped before testing a new selector or requesting a fresh gate.
+
+[Report](SELECT38_20261119.md) · [Receipts](../results/select38_1450_20261119)
+
+
+<!-- FOLDED_step1451_IDEAS_ROWS_36fce1f8929d -->
+# Step 1451 · PORTFOLIO38
+
+| ID | Hypothesis | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- | --- |
+| 1451-UNION | Clause + TAILENC and fg1412 make complementary misses at 3/8. | Frozen C1 returns at least three legal development texts with at least 1,007 correct and no wrong return. | Replay available witnesses, deduplicate by full-text digest, prove that every evicted witness lies below C1's top 20, and apply C1 to each union. | PRACTICE PASS · 4/4 readable. fg1412 returned EN_a 1,014 and fi0 1,027. Clause + TAILENC returned EN_c 1,025 and en1 1,027. All nine messages replayed for each key. Saved 1400 null and four scrambled unions abstained. |
+| 1451-TRANSFER | The clause engine can get past fg1412's en0 bottleneck on the opened panel. | A legal certificate or more fixed move cells in the 600 s en0 pilot permits the full panel. | Run the frozen plain adaptive clause engine on opened en0 and compare its trace with the fg1412 archive. | STOP · 0 certificates, 0 complete models, fixed-cell lower bound 29 throughout versus fg1412 maximum 245. The pilot rule skipped the full panel and SHUFFLED. The opened fg1412 archive returned only fi0 at 1,027, and its null was empty. No handoff. |
+
+Pooling the two engines recovered readable text on all four older practice plants, with each engine supplying two returns. On the opened panel, the clause pilot for en0 produced no certificate and stopped the larger test under the frozen rule.
+
+[Report](PORTFOLIO38_20261119.md) · [Receipts](../results/portfolio38_1451_20261119)
+
+
+<!-- FOLDED_step1452_IDEAS_ROWS_35476267b9c7 -->
+# Step 1452 · READERS716
+
+| ID | Hypothesis | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- | --- |
+| 1452-SPACED | A constant-stride reader bank can preserve the 29-card 7/16 recovery frontier. | One pilot case yields a physical certificate or a live planted path at 25% of the supplied-reader node rate. | Rotate reader zero to zero and test both legal strides on en0 and fi0. | NOTHING · Both layouts fail at the first branch on both off-layout controls. Zero certificates, C1 abstains. |
+| 1452-FREE | Lazy distinct-reader choices preserve the 29-card 7/16 frontier. | One pilot case certifies or retains a live path at 25% of its supplied-reader node rate. | Run the frozen reader-variable beam on en0 and fi0 for 600 s and reconstruct planted ranks from passive logs. | NOTHING · 0/2 certificates, C1 abstains. At cutoff both planted paths are queued at depth 1, ranks 187/206 and 82/95. Rates are 0.53% and 3.45% of supplied-reader runs. |
+| 1452-EXACT | Adding reader choices preserves the original clamped branch order and the exact tiny solution set. | Both arms match brute force on 24 seven-card toys and 150 clamped records match the original. | Enumerate legal moves, reset names and reader layouts, then replay the original 1412 English certificate. | CONTROL PASS · 48/48 exact set comparisons, 150/150 bit-identical records, wrong layout UNSAT and English replay 1,027/1,027. |
+
+The supplied-reader solver reproduced readable English and Finnish practice text. Both unknown-reader arms returned zero certificates, and the free-reader paths stayed queued below the speed threshold, so the four-plant panel and its two controls were skipped.
+
+[Report](READERS716_20261119.md) · [Receipts](../results/readers716_1452_20261119)

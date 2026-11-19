@@ -35,6 +35,7 @@ def report():
     stage = read("STAGE2")
     probes = read("PLANT_PROBES")["cases"]
     audit, toys = read("DEAD_AUDIT"), read("TOYS")
+    freeze = read("PUBLISHED_FREEZE")
     null = stage["cases"][NULL]["arms"]["shadow"]
     before = stage["cases"][NULL]["arms"]["off"]
     case_rows = []
@@ -78,7 +79,9 @@ OFF rates come from the plain 600 s controls. Live cache rates come from
 120 s controls. The shadow left every branch in the original queue and
 logged each expansion and any would-be cut in its ancestry. The plain and
 instrumented searches matched on all shared complete branch records.
-At every sampled depth, both legal forms saved zero. The deliberately
+At every measured depth, both legal forms saved zero. The 192 MiB key
+store stopped admitting entries when full. Binary partitioning rules out
+repeat hits even with unlimited storage. The deliberately
 incomplete form dropped legal certificates on {toys["wrong_rejected"]}/24 toys.
 The saved step-1400 null finished **{status(before)}** in plain OFF and
 **{status(null)}** in shadow, with zero certificates and C1 abstaining in both.
@@ -126,7 +129,10 @@ The awake clock started at {start["utc"][11:19]} UTC with
 {stage["awake_seconds"]:,.0f} of 12,600 awake seconds. All solver children
 were reaped under the two-worker limit, 4 GiB watchdog and 6 GiB launch
 floor. This was revealed synthetic practice, with no recovery-gate credit.
-[Children]({FOLDER}/CHILDREN.json) · [Reproduce]({FOLDER}/REPRODUCE.md)
+Freeze `{freeze["commit"][:9]}` reached origin before the timed controls.
+The validation logs were recovered from a watchdog sampling race after
+both solvers exited successfully.
+[Children]({FOLDER}/CHILDREN.json) · [Controller addendum]({FOLDER}/WATCHDOG_ADDENDUM.md) · [Reproduce]({FOLDER}/REPRODUCE.md)
 
 NEXT: {NEXT}
 """)
