@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-19T17:14:04.714888+00:00",
+  "awake_seconds": 932.4591456659837,
+  "remaining_seconds": 11667.540848292061,
+  "free_bytes": 81100800000,
+  "status": "CAPPED",
+  "output": {
+    "path": "generated/w4e1476/outputs/C_en_O0.json",
+    "bytes": 6501,
+    "sha256": "0fa16ca75b5c2d00edc4a2f33e671ef9cd57d4eb34bf1c09d38223bdbb098b7d"
+  },
+  "certificates": 0,
+  "distinct_legal_keys": 0,
+  "best_correct": null,
+  "C1": null,
+  "pass_98": false,
+  "miss": "search-limited",
+  "C1_reason": "empty certificate pool",
+  "old4_at_or_above_floor": 0,
+  "exact_replays": 0,
+  "initial_cnf": {
+    "variables": 198161,
+    "clauses": 1653537,
+    "literals": 4957561
+  },
+  "final_cnf": {
+    "variables": 544345,
+    "clauses": 4470228,
+    "literals": 13398316
+  },
+  "sat": {
+    "restarts": 37944,
+    "conflicts": 588950,
+    "decisions": 2715701,
+    "propagations": 1972534610
+  },
+  "build_and_root_seconds": 3.700680625042878,
+  "first_certificate_seconds": null,
+  "complete_models": 6,
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/w4l1473_engine.py",
+      "solve",
+      "generated/w4e1476/inputs/C_en.json",
+      "generated/w4e1476/inputs/C_en_C.root.json",
+      "generated/w4e1476/outputs/C_en_O0.json",
+      "631349.0537846249",
+      "400",
+      "630749.853784625",
+      "--move-types",
+      "C"
+    ],
+    "launched_utc": "2026-11-19T17:03:55.341727+00:00",
+    "free_bytes_before": 85196800000,
+    "budget_seconds": 600,
+    "awake_seconds": 609.2025422080187,
+    "watchdog": null,
+    "peak_rss_bytes": 1161347072,
+    "returncode": 0,
+    "reaped": true,
+    "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+    "rss_trace": {
+      "path": "generated/w4e1476/outputs/C_en_O0.rss.json",
+      "bytes": 27461,
+      "sha256": "5910841eac47fd711fa3630571bb016ad328c128a91a8c16e146f25af7bdfd19"
+    },
+    "log": {
+      "path": "generated/w4e1476/outputs/C_en_O0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "first_from_launch": null,
+  "phased_emissions": 0
+}

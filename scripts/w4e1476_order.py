@@ -22,6 +22,7 @@ class LanguageBeam:
         tables = {language: np.memmap(Path(case.lm).with_name(f"lm_{language}.bin"), mode="r", dtype="<f8")
                   for language in ("en", "fi")}
         self.crib = case.crib
+        self.alphabet = CODES[:case.a]
         self.known = [line[:line.index(None)] if None in line else line for line in self.crib]
         self.language = max(tables, key=lambda lang: sum(
             sum(self.terms(tables[lang], prefix)) for prefix in self.known))
@@ -41,7 +42,7 @@ class LanguageBeam:
         contexts = np.zeros(1, dtype=np.int64)
         paths = [b""]
         for position, known in enumerate(crib):
-            letters = CODES if known is None else CODES[known:known + 1]
+            letters = self.alphabet if known is None else self.alphabet[known:known + 1]
             codes = contexts[:, None] * ALPHABET + letters
             totals = (scores[:, None] + self.table[OFFSETS[min(position + 1, ORDER)] + codes]).ravel()
             following = (codes % CONTEXTS).ravel()
@@ -77,6 +78,7 @@ class DecisionOrder(Propagator):
         self.variables = {abs(lit) for lit in self.literals}
         assert len(self.variables) == len(self.literals)
         self.assigned = set()
+        self.permanent = set()
         self.levels = [[]]
         self.branches = 0
         solver.connect_propagator(self)
@@ -88,18 +90,24 @@ class DecisionOrder(Propagator):
 
     def on_assignment(self, lit, fixed=False):
         var = abs(lit)
-        if var in self.variables and var not in self.assigned:
-            self.assigned.add(var)
-            if not fixed:
-                self.levels[-1].append(var)
+        if var not in self.variables:
+            return
+        if fixed:
+            self.permanent.add(var)
+        elif var not in self.assigned:
+            self.levels[-1].append(var)
+        self.assigned.add(var)
 
     def on_backtrack(self, to):
         for level in self.levels[to + 1:]:
-            self.assigned.difference_update(level)
+            self.assigned.difference_update(var for var in level if var not in self.permanent)
         del self.levels[to + 1:]
 
     def check_model(self, model):
         return True
+
+    def add_clause(self):
+        return []
 
     def decide(self):
         if len(self.assigned) == len(self.literals):

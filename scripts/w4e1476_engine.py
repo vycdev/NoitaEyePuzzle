@@ -86,6 +86,9 @@ class OrderPool:
 
     def block_text(self, text):
         super().block_text(text)
+        self.rephase_certificate(text)
+
+    def rephase_certificate(self, text):
         if self.setting == "F2":
             self.beam.consider(text)
             self.preferences = hidden_edges(self, self.beam.lines)

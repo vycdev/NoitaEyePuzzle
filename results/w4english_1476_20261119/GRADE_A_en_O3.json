@@ -1,0 +1,78 @@
+{
+  "utc": "2026-11-19T17:34:04.804843+00:00",
+  "awake_seconds": 2132.560346165905,
+  "remaining_seconds": 10467.439641334,
+  "free_bytes": 79872000000,
+  "status": "CAPPED",
+  "output": {
+    "path": "generated/w4e1476/outputs/A_en_O3.json",
+    "bytes": 483517,
+    "sha256": "8a662b5ed5fe45cd1abf5fa842787d9504ea5276faea5e5b65a3cb14949a721d"
+  },
+  "certificates": 16,
+  "distinct_legal_keys": 16,
+  "best_correct": 915,
+  "C1": null,
+  "pass_98": false,
+  "miss": "search-limited",
+  "C1_reason": "both rules abstained",
+  "old4_at_or_above_floor": 0,
+  "exact_replays": 144,
+  "initial_cnf": {
+    "variables": 142389,
+    "clauses": 1013367,
+    "literals": 3033195
+  },
+  "final_cnf": {
+    "variables": 412019,
+    "clauses": 3193671,
+    "literals": 9528878
+  },
+  "sat": {
+    "restarts": 40825,
+    "conflicts": 384604,
+    "decisions": 6215587,
+    "propagations": 1590631056
+  },
+  "build_and_root_seconds": 3.865265333093703,
+  "first_certificate_seconds": 109.47358041699044,
+  "complete_models": 150,
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/w4e1476_engine.py",
+      "solve",
+      "generated/w4e1476/inputs/A_en.json",
+      "generated/w4e1476/inputs/A_en_A.root.json",
+      "generated/w4e1476/outputs/A_en_O3.json",
+      "632558.2898101249",
+      "400",
+      "631959.089810125",
+      "A",
+      "O3",
+      "generated/w4e1476/inputs/A_en.phases.json"
+    ],
+    "launched_utc": "2026-11-19T17:24:04.568253+00:00",
+    "free_bytes_before": 79872000000,
+    "budget_seconds": 600,
+    "awake_seconds": 599.7352457500529,
+    "watchdog": null,
+    "peak_rss_bytes": 1033732096,
+    "returncode": 0,
+    "reaped": true,
+    "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+    "rss_trace": {
+      "path": "generated/w4e1476/outputs/A_en_O3.rss.json",
+      "bytes": 26298,
+      "sha256": "d7e165237354fff8afbfe9b02ea608da33add38e8e1e436ce2755e963999757e"
+    },
+    "log": {
+      "path": "generated/w4e1476/outputs/A_en_O3.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "first_from_launch": 111.6745321250055,
+  "phased_emissions": 453
+}

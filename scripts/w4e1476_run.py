@@ -45,7 +45,11 @@ def solve_job(tag, case, rung, cap=1200, limit=400, setting="O0", oracle=None):
 
 
 def archived_answer(case):
-    return read(Path("generated/w4l1473/answers") / f"{case}.json")
+    assert case in CASES
+    expected = Path("generated/w4l1473/answers") / f"{case}.json"
+    spec = read(PREVIOUS / "DEV_INPUTS.json")["cases"][case]["answer"]
+    assert Path(spec["path"]) == expected
+    return read(verify(spec)["path"])
 
 
 def run_root(case, rung):
