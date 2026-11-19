@@ -1,3 +1,26 @@
+## Daily summary — November 19, 2026, step 1477
+
+We tested the same practice puzzle solver with 385 of the 1,027 letters supplied.
+It recovered at least 98 percent of the letters in one of four earlier test puzzles and two of four development puzzles.
+Each of the three returned answers reproduced all nine coded messages exactly.
+The two shuffled controls produced no answers.
+Four practice puzzles yielded no legal answer in time, and the remaining miss kept the fresh test closed after the solver found widely differing legal answers.
+
+<!-- BEGIN_FRONTIER38_1477 -->
+## Step 1477 · FRONTIER38
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1477-TRANSFER | The frozen arm A and C1-P pipeline can pass at 3/8 known with supplied floor readers. Test both opened sets and two matched shuffles at 1,200 seconds per case. | NOTHING for transfer. Opened FRESHGATE38 1/4 and 1436 development 2/4 under both selectors. The three returns had 1,027, 1,014 and 1,027 correct letters. All reproduced nine messages. Shuffles returned nothing. |
+| 1477-DIAGNOSIS | Distinguish empty search, legal ambiguity and abstention on a compact pool using written decisions and legal replays. | Four empty searches after the time cap with zero beam evictions. Opened en1 found 156,262 texts and three verified far alternatives at 57, 63 and 59 letters. Its closest text differed in 35 places. The fresh panel stayed closed. |
+
+| Step | Setup | Known text | Result |
+|---|---|---|---|
+| 1477 | L1249, supplied floor readers, 29 cards | 3/8 (385/1,027) | 1/4 FRESHGATE38, 2/4 development, both shuffles silent |
+
+[Report](FRONTIER38_20261119.md) · [Receipts](../results/frontier38_1477_20261119/)
+<!-- END_FRONTIER38_1477 -->
+
 ## Daily summary — November 19, 2026, step 1474
 
 We built a check for whether any answer that follows the puzzle rules differs from a candidate in more than twenty letters.
@@ -31799,3 +31822,27 @@ The channelled ladder first missed at rung A, before single swaps or 4-cycles we
 | 2026-11-19 | 1473 | 1 | L1249, 29 cards, names unknown, floor readers supplied, 7/16 known. Channelled clause search with frozen C1. | 1/2 at or above 1,007/1,027. 430 certificates. | 1,200 s and 400 texts per case, 4 GiB watchdog. | [W4LADDER](W4LADDER_20261119.md) |
 | 2026-11-19 | 1473 | 1 | L1249 plus single swaps, 29 cards, names unknown, floor readers supplied, 7/16 known. Channelled clause search with frozen C1. | 1/2 at or above 1,007/1,027. 427 certificates. | 1,200 s and 400 texts per case, 4 GiB watchdog. | [W4LADDER](W4LADDER_20261119.md) |
 | 2026-11-19 | 1473 | 1 | W4, adding 4-cycles, 29 cards, names unknown, floor readers supplied, 7/16 known. Channelled clause search with frozen C1. | 1/2 at or above 1,007/1,027. 412 certificates. | 1,200 s and 400 texts per case, 4 GiB watchdog. | [W4LADDER](W4LADDER_20261119.md) |
+
+<!-- FOLDED_step1475_IDEAS_ROWS -->
+<a id="folded-step1475-ideas-rows"></a>
+# Step 1475 · READERSOFF716
+
+The solver found the reader positions in the synthetic puzzles without losing any recoveries from the opened comparison. It returned three exact texts in four new puzzles, while the shuffled control returned no text.
+
+| Hypothesis and tracked setting | Test and expected result | Tier 1 result |
+|---|---|---|
+| The 1458 refuter and compact clauses preserve supplied-layout recovery in L1249 at 29 cards with unknown names, family-F readers withheld and 449/1,027 known letters. | Refute all 82 layouts, solve every opened survivor, and compare the union with the supplied-layout pool. Check for any wrong-layout pick below 1,007. | PRACTICE · 8/8 true layouts retained, zero recoveries lost, 4 C2 and 3 C1 passing picks. The three wrong-layout survivors produced zero certificates. The exhaustive seven-card comparison matched all 866 legal pairs across 28 toys. |
+| The unchanged C2 transfers to new family-F puzzles with readers withheld at the same 7/16 framing. | Seal four fresh cases and a matched suffix shuffle under 1,200 seconds and 400 texts per survivor. Require three returns at 1,007 or better, legal exact re-encryption, and clean null and truth-removed controls. | PASS for the frozen synthetic setting. C2 made 3/4 exact returns and C1 passed 3/4 with one legally equivalent 1,009 return. The supplied-layout C2 counterfactual was identical. Both selectors abstained on the shuffle and all four truth-removed pools. |
+
+[Report](READERSOFF716_20261119.md) · [Receipts](../results/readersoff_1475_20261119)
+
+<!-- FOLDED_step1478_IDEAS_ROWS -->
+<a id="folded-step1478-ideas-rows"></a>
+# Step 1478 · November 19, 2026
+
+The known texts supplied thousands of lines of the right length for each Eye repeat, but no source passed both shuffle controls for order and spacing. The exact crib check rejected only 9 of 80 wrong phrases when the prefix letters were withheld, so no crib was tested on the Eyes.
+
+| Date / tier / idea | Hypothesis and test | Result |
+| --- | --- | --- |
+| 2026-11-19 / Tier 1 / 1478-REPEATMATCH | A known line or refrain matches multiple literal copies at the Eye repeat offsets. Replay S3 and discovery, count three length forms, reject incompatible pairs and compare with sentence and word shuffles. | NOTHING in this source scope. 18 S3 and 25 discovery entries replayed; 1,831–5,573 lines per length across the three forms; zero compatible two-text joint fits; 9/9 planted placements and 0/1,029 excesses after both 200-draw controls. Both WAKs lack localization tables. [Report](REPEATMATCH_20261119.md) |
+| 2026-11-19 / Tier 1 / 1478-BOTH-COPIES | Exact copy-chart closure rejects wrong lines placed on both copies. Test four opened 29-card 7/16 plants against 20 wrong lines per case with and without the supplied prefixes. | UNCLEAR for Eye cribs. All four true placements survived both arms. Wrong rejections 46/80 with prefixes and 9/80 with the same information as on the Eyes. Power gate failed, so zero Eye trials. [Pilot](../results/repeatmatch_1478_20261119/PILOT.json) |

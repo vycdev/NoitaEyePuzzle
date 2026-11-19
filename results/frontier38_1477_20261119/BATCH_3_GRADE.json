@@ -1,0 +1,154 @@
+{
+  "awake_seconds": 4698.393695834093,
+  "cases": {
+    "dev_EN_a": {
+      "C1": {
+        "correct": 1014,
+        "exact_messages": 9,
+        "residuals": [
+          879,
+          883,
+          884,
+          888,
+          897,
+          899,
+          901,
+          908,
+          909,
+          910,
+          911,
+          912,
+          913
+        ],
+        "residuals_certified": 13,
+        "text_sha256": "c9d81176597e3d4dd697b17476d65f61395f1afa367552309534a820410807ff"
+      },
+      "C1_P": {
+        "correct": 1014,
+        "exact_messages": 9,
+        "residuals": [
+          879,
+          883,
+          884,
+          888,
+          897,
+          899,
+          901,
+          908,
+          909,
+          910,
+          911,
+          912,
+          913
+        ],
+        "residuals_certified": 13,
+        "text_sha256": "c9d81176597e3d4dd697b17476d65f61395f1afa367552309534a820410807ff"
+      },
+      "C1_P_status": "C1_RETURN",
+      "C1_rule": "R2",
+      "answer_source": {
+        "bytes": 18129,
+        "path": "generated/gf1430/inputs/EN_a.witness.json",
+        "sha256": "cd3467b6d87f95c3798d3ce031c54ddc84961fe3016e9ae26c6c82397196fbac"
+      },
+      "best_correct": 1027,
+      "best_distance": 0,
+      "best_legal_sha256": "def1e5d3df05164a8baa67875fe9019b426ceff4cbd3190aad88076cdaa18d6f",
+      "certificates": 96818,
+      "history": {
+        "step1448": null,
+        "step1453": null,
+        "step1462": {
+          "c1": {
+            "correct": 1014,
+            "equivalent": true,
+            "exact_messages": 9,
+            "residual_positions": [
+              879,
+              883,
+              884,
+              888,
+              897,
+              899,
+              901,
+              908,
+              909,
+              910,
+              911,
+              912,
+              913
+            ],
+            "sources": [
+              "fg1412"
+            ],
+            "text_sha256": "ffecb3ff59afd9f1a1c6a62ba68519cd19f16531e2713a03cb4afa1c641f59fb"
+          },
+          "message_checks": 12735,
+          "pass_98": true
+        }
+      },
+      "native": {
+        "beam_pruned": 151596,
+        "distinct_texts": 96818,
+        "elapsed_seconds": 1114.178572041,
+        "expanded": 343512,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "planted_exact_messages": 9,
+      "proof_attempts": [],
+      "readable_pool": 95289,
+      "watchdog": null
+    },
+    "dev_EN_c": {
+      "C1": null,
+      "C1_P": null,
+      "C1_P_status": "EMPTY",
+      "C1_rule": "abstain",
+      "answer_source": {
+        "bytes": 18132,
+        "path": "generated/gf1430/inputs/EN_c.witness.json",
+        "sha256": "6313dd3ed9b853f00b0fe7c0d868dc7a01b837865090dd2acbab9ff6584194c0"
+      },
+      "best_correct": null,
+      "best_distance": null,
+      "certificates": 0,
+      "history": {
+        "step1448": null,
+        "step1453": null,
+        "step1462": {
+          "c1": {
+            "correct": 1025,
+            "equivalent": true,
+            "exact_messages": 9,
+            "residual_positions": [
+              545,
+              553
+            ],
+            "sources": [
+              "clause/TAILENC",
+              "endpoint repair"
+            ],
+            "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2"
+          },
+          "message_checks": 477,
+          "pass_98": true
+        }
+      },
+      "native": {
+        "beam_pruned": 0,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.001474208,
+        "expanded": 82517,
+        "status": "CAPPED"
+      },
+      "planted_exact_messages": 9,
+      "proof_attempts": [],
+      "readable_pool": 0,
+      "watchdog": null
+    }
+  },
+  "free_bytes": 74137600000,
+  "remaining_seconds": 7901.606304165907,
+  "status": "GRADED",
+  "utc": "2026-11-19T18:42:18.253928+00:00"
+}

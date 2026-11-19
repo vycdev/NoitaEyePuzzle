@@ -1,0 +1,24 @@
+{
+  "status": "ADAPTER_CORRECTED_BEFORE_OPENED_RUN",
+  "initial_early_stop": "The inherited Python packet validator was still scoped to the 449-letter mask. This happened before the 3/8 packet reached arm A.",
+  "correction": "Use the historical fg1438 prefix mask only while framing 3/8 packets. Preserve the original framing for 1474 and 1469 replays.",
+  "aborted_replay": {
+    "launch": {
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en1/input.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/f38_1477/replay/solver/en1/frontier/native.json",
+        "--reader-layout",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en1/readers.txt",
+        "--entry"
+      ],
+      "cap_seconds": 1203,
+      "free_bytes": 79872000000,
+      "launched_utc": "2026-11-19T17:26:24.570242+00:00"
+    },
+    "stop_reason": "Controller stopped after precheck serialization exception",
+    "reaped_by": "pf1474_common.Child.stop",
+    "last_native_sample_rss_bytes": 147636224,
+    "last_native_elapsed_seconds": 60.710318459
+  }
+}
