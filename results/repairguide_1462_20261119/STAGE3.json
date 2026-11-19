@@ -1,0 +1,93 @@
+{
+  "utc": "2026-11-19T10:19:43.629487+00:00",
+  "awake_seconds": 2621.616072374978,
+  "remaining_seconds": 9978.383921790984,
+  "free_bytes": 98304000000,
+  "status": "FI1_ONLY_PILOT_STOP",
+  "eligible": false,
+  "cases": {
+    "opened_fi1": {
+      "c1": null,
+      "pass_98": false,
+      "best_correct": 1002,
+      "checks": {
+        "reason": "both rules abstained",
+        "R2": {
+          "spread": 25,
+          "allowed": 20,
+          "fourgram": -2.57122252450293,
+          "floor": -2.46,
+          "passed": false
+        },
+        "R0": {
+          "margin": 0.008530434511899276,
+          "required_strict_margin": 0.00533242767891994,
+          "fourgram": -2.555361228746231,
+          "floor": -2.46,
+          "worst": -3.808204944675477,
+          "worst_floor": -3.248516788056288,
+          "passed": false
+        }
+      },
+      "qualified": 0,
+      "repair_records": 21,
+      "best_repair_correct": 1002,
+      "top_digests": [
+        "d3fe0e6f8939137c09f184cc6ab17d0547a650515c75e4d04ef20f0ab664445b",
+        "526f3942a2c97e0377ab3882e055840ee635c291be729d79671660d9eeddb911",
+        "dc06533e6221ec27e18058982432cf4d64ab3ec8d8452b707f0dc9811bbadeae",
+        "32e1322b74461c7c2ab0aae0ec81daa21cb35a48030c31eda630bd93f3287460",
+        "222d78758820095381a1c31877b26ea3b5ad0e285b60f873dca220407e13862f",
+        "b5356b2c76e84605adca9f2b038c60ca6eb28a1f8aad07ec5b0b4a5e44c68a03",
+        "763a9e733a9f79bac792701de812d5f88b32f3015021b67b281673bba686a142",
+        "5fce4842391ee70b908968d254d8be7bf21929b7722fc4844715fd75a2c0aae0",
+        "e62e4a19677862f71a9783b1b765803d7836c8407d7e4ab19fd5f06333a15232",
+        "7dbd2608f650c487d616b91adb33dae492f77623abe0b1f712ec34d680fcdb99",
+        "02e9421900a635f5db16fcdaa918dd42e0c798e62d149854b68f17f283a4822c",
+        "217eebb7f37e7fbe25a7c28eab2f5254cd713f87f769c32db84801acbc649dc3",
+        "615d49fa05a604d05fe5f61d522f98e6a7e66d496ba9060bd190f4185f77805b",
+        "8aeddd12c0693f5ff352cd47fb999bcf809c042adc67f428936823d5cf2e93f1",
+        "929616dcc58fac98526a6c6029628c1a08885ad3216bd77a17de603a82223908",
+        "ace630bc876a06f0a80d295902ea8a854a4c4141289fab7a99cf43c984d485ff",
+        "db23f96b7205278152ed0a2b35dc1856403a6e44ea75c177ee41f2546be72e31",
+        "a5fc0b68f954baad38248363aaa9744848c76e932ec89ef068d7644bab28e096",
+        "60ab68bb4f479f9286de58055432fab51e979b71910b181f7912cbfb35bb31fc",
+        "0a60052bcd1db56d0dae374f40c65317daf02bb8d07df125245af97b01703c76"
+      ],
+      "message_checks": 11619
+    }
+  },
+  "opened_pass": 0,
+  "opened_run": 1,
+  "dev_pass": 0,
+  "dev_run": 0,
+  "control_abstentions": [],
+  "passes_turned_to_abstention": [],
+  "timings": {
+    "panel_grade_opened_fi1": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/rg1462_child.py",
+        "panel_grade",
+        "opened_fi1",
+        "generated/rg1462/outputs/panel_opened_fi1_whole.json",
+        "606701.724229375"
+      ],
+      "launched_utc": "2026-11-19T10:19:07.844135+00:00",
+      "free_bytes_before": 98304000000,
+      "budget_seconds": 240,
+      "awake_seconds": 35.78006587503478,
+      "watchdog": null,
+      "peak_rss_bytes": 343441408,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/rg1462/outputs/panel_grade_opened_fi1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "reused": []
+}

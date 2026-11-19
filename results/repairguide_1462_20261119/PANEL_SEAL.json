@@ -1,0 +1,69 @@
+{
+  "utc": "2026-11-19T10:19:07.841701+00:00",
+  "awake_seconds": 2585.828488125,
+  "remaining_seconds": 10014.171506540966,
+  "free_bytes": 98304000000,
+  "status": "SEALED_BEFORE_C1",
+  "full_rerun": false,
+  "runs": {
+    "opened_fi1": {
+      "status": "FEASIBLE",
+      "message": 7,
+      "attempts": [
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "scripts/rg1462_child.py",
+              "solve",
+              "panel_opened_fi1_whole",
+              "G-HINT",
+              "generated/rg1462/inputs/opened_fi1.spec.json",
+              "606465.394261166"
+            ],
+            "launched_utc": "2026-11-19T09:59:11.508340+00:00",
+            "free_bytes_before": 98713600000,
+            "budget_seconds": 1200,
+            "awake_seconds": 1196.3118953750236,
+            "watchdog": null,
+            "peak_rss_bytes": 3232235520,
+            "returncode": 0,
+            "reaped": true,
+            "log": {
+              "path": "generated/rg1462/outputs/panel_opened_fi1_whole.log",
+              "bytes": 12292,
+              "sha256": "6c7eda465631ecf6318641ab1617e31089624ac079c3d7db94b136c60505f231"
+            }
+          },
+          "output": {
+            "path": "generated/rg1462/outputs/panel_opened_fi1_whole.json",
+            "bytes": 630683,
+            "sha256": "cb3bfa49a3a95bab3a2d2ae1c7490a62f26ec9c0690516099a38c4111017fb38"
+          },
+          "width": "whole",
+          "status": "FEASIBLE",
+          "message": 7,
+          "start": 44,
+          "candidates": 21,
+          "objective": -246006,
+          "best_bound": -101590.0,
+          "branches": 1578472,
+          "guide": {
+            "width": 24,
+            "row_limit": 48,
+            "prefixes_checked": 43954,
+            "reached": 74,
+            "seconds": 19.769881208078004,
+            "beam_complete": true,
+            "beam_survivors": 24
+          },
+          "selection": {
+            "metric": "objective",
+            "text_sha256": "d3fe0e6f8939137c09f184cc6ab17d0547a650515c75e4d04ef20f0ab664445b"
+          }
+        }
+      ]
+    }
+  }
+}
