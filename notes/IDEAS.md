@@ -1,3 +1,23 @@
+## Daily summary — November 19, 2026, step 1447
+
+We tried to skip guesses whose hidden letters could never reach the solver’s required language score.
+Small exhaustive tests and a thousand sampled practice states agreed with the score limit.
+The solver repeated the earlier English and Finnish recoveries with 1,014 and 1,027 correct letters out of 1,027.
+The two stalled practice sets fell short of the required reduction in guesses, so the full trial stopped.
+Next we will measure whether reusing repeated card-position checks speeds up those searches without changing their order.
+
+<!-- BEGIN_R2BOUND_1447 -->
+## Step 1447 · R2BOUND
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1447-BOUND | A maximum four-letter score can safely reject below-floor branches. | Exactness passed on 24 exhaustive toys and 1,000 sampled full-size states. The disabled bound reproduced all 150 recorded decisions. |
+| 1447-BITE | The bound should save at least 30% of expansions on a stalled case. | NOTHING. EN_c and en1 saved 0.00% and 0.00%. Both planted branches survived. |
+| 1447-C1 | With priorities and width fixed, pruning should lift C1 above the earlier two of four. | The two validation selections matched. The bite gate withheld the 3/8 panel, null, shuffled decoding control and 5/16 trial. |
+
+[Report](R2BOUND_20261119.md) · [Receipts](../results/r2bound_1447_20261119/)
+<!-- END_R2BOUND_1447 -->
+
 ## Daily summary — November 19, 2026, step 1446
 
 We used repeated passages to check how the cards had moved in practice messages.
