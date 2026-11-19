@@ -1,0 +1,847 @@
+{
+  "utc": "2026-11-19T11:47:01.505572+00:00",
+  "awake_seconds": 1422.491353749996,
+  "remaining_seconds": 11177.508640500018,
+  "free_bytes": 96665600000,
+  "status": "PASS",
+  "profiles": {
+    "replay": {
+      "child": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cl1466_engine.py",
+          "solve",
+          "generated/cf1453/inputs/en1.txt",
+          "generated/cf1453/inputs/en1.root.json",
+          "generated/cl1466/outputs/profile_replay.json",
+          "611451.4845940409",
+          "400",
+          "611152.284594041",
+          "profile"
+        ],
+        "launched_utc": "2026-11-19T11:37:17.680645+00:00",
+        "free_bytes_before": 96665600000,
+        "budget_seconds": 300,
+        "awake_seconds": 299.5089984170627,
+        "watchdog": null,
+        "peak_rss_bytes": 1874771968,
+        "returncode": 0,
+        "reaped": true,
+        "rss_trace": {
+          "path": "generated/cl1466/outputs/profile_replay.rss.json",
+          "bytes": 13717,
+          "sha256": "5cdf6eddbaadab54c25a44fdaf1f0d92da8afd520bf49c7017638b0d8f406cca"
+        },
+        "log": {
+          "path": "generated/cl1466/outputs/profile_replay.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cl1466/outputs/profile_replay.json",
+        "bytes": 6333894,
+        "sha256": "3b5369061eed82470bc054a92c8eccfd5e8507f6f26cf2cd65d78b00088d3b7d"
+      },
+      "detailed_trace": {
+        "path": "generated/cl1466/outputs/profile_replay.profile.jsonl",
+        "bytes": 95772,
+        "sha256": "1b362a246f199f0805d39cf5e47a7435fb53978486e5db471e8bf90aab287f6f"
+      },
+      "just_loaded": {
+        "elapsed": 15.616795209003612,
+        "rss_bytes": 564117504
+      },
+      "initial_cnf": {
+        "variables": 368980,
+        "clauses": 3669046,
+        "literals": 9285940
+      },
+      "initial_groups": {
+        "key_and_root": {
+          "variables": 1,
+          "clauses": 1,
+          "literals": 1
+        },
+        "names_and_root": {
+          "variables": 777
+        },
+        "at_least_one": {
+          "clauses": 8962,
+          "literals": 221734
+        },
+        "at_most_one": {
+          "variables": 212568,
+          "clauses": 629150,
+          "literals": 1258300
+        },
+        "move_row_choice": {
+          "variables": 19343,
+          "clauses": 37554,
+          "literals": 114402
+        },
+        "prefix_deck": {
+          "variables": 94774
+        },
+        "prefix_transport": {
+          "clauses": 2954103,
+          "literals": 7588616,
+          "variables": 40173
+        },
+        "suffix_transport": {
+          "variables": 1105,
+          "clauses": 38605,
+          "literals": 101545
+        },
+        "emissions": {
+          "variables": 239,
+          "clauses": 671,
+          "literals": 1342
+        }
+      },
+      "final_groups": {
+        "key_and_root": {
+          "variables": 1,
+          "clauses": 1,
+          "literals": 1
+        },
+        "names_and_root": {
+          "variables": 777
+        },
+        "at_least_one": {
+          "clauses": 13210,
+          "literals": 344782
+        },
+        "at_most_one": {
+          "variables": 331368,
+          "clauses": 981302,
+          "literals": 1962604
+        },
+        "move_row_choice": {
+          "variables": 19343,
+          "clauses": 37554,
+          "literals": 114402
+        },
+        "prefix_deck": {
+          "variables": 94774
+        },
+        "prefix_transport": {
+          "clauses": 2954103,
+          "literals": 7588616,
+          "variables": 40173
+        },
+        "suffix_transport": {
+          "variables": 11685,
+          "clauses": 647770,
+          "literals": 1925105
+        },
+        "emissions": {
+          "variables": 2183,
+          "clauses": 10391,
+          "literals": 20782
+        },
+        "suffix_route": {
+          "variables": 71531,
+          "clauses": 814426,
+          "literals": 2063588
+        },
+        "replay": {
+          "clauses": 3,
+          "literals": 164
+        },
+        "blocking": {
+          "variables": 730,
+          "clauses": 798,
+          "literals": 159307
+        }
+      },
+      "archive_end": {
+        "elapsed": 583.1478942499962,
+        "current_cnf": {
+          "variables": 738310,
+          "clauses": 6913180,
+          "literals": 18153901
+        },
+        "native_clauses": {
+          "irredundant": 1758964,
+          "redundant": 52901
+        },
+        "peak_rss_bytes": 2071396352
+      },
+      "samples": [
+        {
+          "elapsed": 15.62263316696044,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 368980,
+            "clauses": 3669046,
+            "literals": 9285940
+          },
+          "native_clauses": {
+            "irredundant": 3668648,
+            "redundant": 0
+          },
+          "sat": {
+            "restarts": 0,
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 42
+          },
+          "build_and_root_seconds": 15.622616459033452,
+          "complete_sat_models": 0,
+          "rejected_partial_models": 0,
+          "rss_bytes": 564133888,
+          "certificates": 0
+        },
+        {
+          "elapsed": 58.88903770898469,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 572401,
+            "clauses": 5458835,
+            "literals": 14024328
+          },
+          "native_clauses": {
+            "irredundant": 1671009,
+            "redundant": 1616
+          },
+          "sat": {
+            "restarts": 367,
+            "conflicts": 5294,
+            "decisions": 298497,
+            "propagations": 50740497
+          },
+          "build_and_root_seconds": 15.622616459033452,
+          "complete_sat_models": 78,
+          "rejected_partial_models": 3,
+          "rss_bytes": 1874771968,
+          "certificates": 3
+        },
+        {
+          "elapsed": 120.54430095897987,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 572405,
+            "clauses": 5459330,
+            "literals": 14047804
+          },
+          "native_clauses": {
+            "irredundant": 1658242,
+            "redundant": 9168
+          },
+          "sat": {
+            "restarts": 534,
+            "conflicts": 8160,
+            "decisions": 1954782,
+            "propagations": 184640341
+          },
+          "build_and_root_seconds": 15.622616459033452,
+          "complete_sat_models": 574,
+          "rejected_partial_models": 3,
+          "rss_bytes": 1666629632,
+          "certificates": 10
+        },
+        {
+          "elapsed": 179.49016166699585,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 572484,
+            "clauses": 5459415,
+            "literals": 14100596
+          },
+          "native_clauses": {
+            "irredundant": 1657928,
+            "redundant": 16417
+          },
+          "sat": {
+            "restarts": 2348,
+            "conflicts": 33921,
+            "decisions": 3313508,
+            "propagations": 334120075
+          },
+          "build_and_root_seconds": 15.622616459033452,
+          "complete_sat_models": 659,
+          "rejected_partial_models": 3,
+          "rss_bytes": 1572945920,
+          "certificates": 92
+        },
+        {
+          "elapsed": 239.83604979200754,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 572540,
+            "clauses": 5459485,
+            "literals": 14137824
+          },
+          "native_clauses": {
+            "irredundant": 1658069,
+            "redundant": 20878
+          },
+          "sat": {
+            "restarts": 4212,
+            "conflicts": 62859,
+            "decisions": 3630114,
+            "propagations": 477723014
+          },
+          "build_and_root_seconds": 15.622616459033452,
+          "complete_sat_models": 729,
+          "rejected_partial_models": 3,
+          "rss_bytes": 1517158400,
+          "certificates": 149
+        },
+        {
+          "elapsed": 298.5448085840326,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 572565,
+            "clauses": 5459558,
+            "literals": 14179351
+          },
+          "native_clauses": {
+            "irredundant": 1658077,
+            "redundant": 29108
+          },
+          "sat": {
+            "restarts": 5728,
+            "conflicts": 83734,
+            "decisions": 3892944,
+            "propagations": 597219189
+          },
+          "build_and_root_seconds": 15.622616459033452,
+          "complete_sat_models": 801,
+          "rejected_partial_models": 3,
+          "rss_bytes": 1585430528,
+          "certificates": 212
+        }
+      ]
+    },
+    "block": {
+      "child": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cl1466_engine.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/inputs/opened_en0_38_B.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/outputs/audit_opened_en0_38_B.root.json",
+          "generated/cl1466/outputs/profile_block.json",
+          "611451.4918875829",
+          "400",
+          "611152.291887583",
+          "profile"
+        ],
+        "launched_utc": "2026-11-19T11:37:17.688113+00:00",
+        "free_bytes_before": 96665600000,
+        "budget_seconds": 300,
+        "awake_seconds": 81.04032929206733,
+        "watchdog": "memory",
+        "peak_rss_bytes": 4422729728,
+        "returncode": -9,
+        "reaped": true,
+        "rss_trace": {
+          "path": "generated/cl1466/outputs/profile_block.rss.json",
+          "bytes": 3670,
+          "sha256": "f71ed005b1ef9b6607a008294b965e97c021e9ed826806c6f86afae1c13704a2"
+        },
+        "log": {
+          "path": "generated/cl1466/outputs/profile_block.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cl1466/outputs/profile_block.json",
+        "bytes": 4255,
+        "sha256": "74baa89f1c62769b9a15356b452478f9fdd680c7088b99d9b400708832688347"
+      },
+      "detailed_trace": {
+        "path": "generated/cl1466/outputs/profile_block.profile.jsonl",
+        "bytes": 1169,
+        "sha256": "33a1a3cded94d8aeb6ff9d7fe81d9149f1883c7152fca8d0f62a73ea1b896e42"
+      },
+      "just_loaded": {
+        "elapsed": 52.28241862508003,
+        "rss_bytes": 1831534592
+      },
+      "initial_cnf": {
+        "variables": 1092790,
+        "clauses": 13413373,
+        "literals": 38142066
+      },
+      "initial_groups": {
+        "key_and_root": {
+          "variables": 1,
+          "clauses": 1,
+          "literals": 1
+        },
+        "names_and_root": {
+          "variables": 784
+        },
+        "at_least_one": {
+          "clauses": 2703,
+          "literals": 73729
+        },
+        "at_most_one": {
+          "variables": 70935,
+          "clauses": 210284,
+          "literals": 420568
+        },
+        "move_row_choice": {
+          "variables": 27880,
+          "clauses": 54223,
+          "literals": 166461
+        },
+        "prefix_deck": {
+          "variables": 8128
+        },
+        "prefix_transport": {
+          "clauses": 347092,
+          "literals": 861273,
+          "variables": 5773
+        },
+        "suffix_transport": {
+          "variables": 114370,
+          "clauses": 6523455,
+          "literals": 19555510
+        },
+        "emissions": {
+          "variables": 13635,
+          "clauses": 68175,
+          "literals": 136350
+        },
+        "suffix_route": {
+          "variables": 850978,
+          "clauses": 6205604,
+          "literals": 16924808
+        },
+        "known_letters": {
+          "variables": 306,
+          "clauses": 1836,
+          "literals": 3366
+        }
+      },
+      "final_groups": {
+        "key_and_root": {
+          "variables": 1,
+          "clauses": 1,
+          "literals": 1
+        },
+        "names_and_root": {
+          "variables": 784
+        },
+        "at_least_one": {
+          "clauses": 2703,
+          "literals": 73729
+        },
+        "at_most_one": {
+          "variables": 70935,
+          "clauses": 210284,
+          "literals": 420568
+        },
+        "move_row_choice": {
+          "variables": 27880,
+          "clauses": 54223,
+          "literals": 166461
+        },
+        "prefix_deck": {
+          "variables": 8128
+        },
+        "prefix_transport": {
+          "clauses": 347092,
+          "literals": 861273,
+          "variables": 5773
+        },
+        "suffix_transport": {
+          "variables": 114370,
+          "clauses": 6523455,
+          "literals": 19555510
+        },
+        "emissions": {
+          "variables": 13635,
+          "clauses": 68175,
+          "literals": 136350
+        },
+        "suffix_route": {
+          "variables": 850978,
+          "clauses": 6205604,
+          "literals": 16924808
+        },
+        "known_letters": {
+          "variables": 306,
+          "clauses": 1836,
+          "literals": 3366
+        }
+      },
+      "archive_end": {
+        "elapsed": 1420.6260017920285,
+        "current_cnf": {
+          "variables": 1092790,
+          "clauses": 13413373,
+          "literals": 38142066
+        },
+        "native_clauses": {
+          "irredundant": 10811397,
+          "redundant": 139589
+        },
+        "peak_rss_bytes": 4203102208
+      },
+      "samples": [
+        {
+          "elapsed": 52.3112726660911,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 1092790,
+            "clauses": 13413373,
+            "literals": 38142066
+          },
+          "native_clauses": {
+            "irredundant": 13403575,
+            "redundant": 0
+          },
+          "sat": {
+            "restarts": 0,
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 1879
+          },
+          "build_and_root_seconds": 52.31124770804308,
+          "complete_sat_models": 0,
+          "rejected_partial_models": 0,
+          "rss_bytes": 1831600128,
+          "certificates": 0
+        },
+        {
+          "elapsed": 77.01031112507917,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 1092790,
+            "clauses": 13413373,
+            "literals": 38142066
+          },
+          "native_clauses": {
+            "irredundant": 13332694,
+            "redundant": 1044
+          },
+          "sat": {
+            "restarts": 9,
+            "conflicts": 1685,
+            "decisions": 15859,
+            "propagations": 2139098
+          },
+          "build_and_root_seconds": 52.31124770804308,
+          "complete_sat_models": 0,
+          "rejected_partial_models": 0,
+          "rss_bytes": 3850125312,
+          "certificates": 0
+        }
+      ]
+    },
+    "shuffled": {
+      "child": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cl1466_engine.py",
+          "solve",
+          "generated/cf1453/inputs/shuffled_en1.txt",
+          "generated/cf1453/inputs/shuffled_en1.root.json",
+          "generated/cl1466/outputs/profile_shuffled.json",
+          "611751.0010038329",
+          "400",
+          "611451.801003833",
+          "profile"
+        ],
+        "launched_utc": "2026-11-19T11:42:17.198731+00:00",
+        "free_bytes_before": 96665600000,
+        "budget_seconds": 300,
+        "awake_seconds": 283.9135700830957,
+        "watchdog": "memory",
+        "peak_rss_bytes": 4317511680,
+        "returncode": -9,
+        "reaped": true,
+        "rss_trace": {
+          "path": "generated/cl1466/outputs/profile_shuffled.rss.json",
+          "bytes": 13017,
+          "sha256": "2a11deb5f6484d4f454d202b31d81e4f2c4bca2172b9a994bbd711328a8a09d5"
+        },
+        "log": {
+          "path": "generated/cl1466/outputs/profile_shuffled.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/cl1466/outputs/profile_shuffled.json",
+        "bytes": 4791,
+        "sha256": "a83f2c483cdd9d37120ae96a2da3a4ffe487d0002742880408751987fad56441"
+      },
+      "detailed_trace": {
+        "path": "generated/cl1466/outputs/profile_shuffled.profile.jsonl",
+        "bytes": 16494,
+        "sha256": "e18925e48a1aeebc6c4198f0b4310dea8b9acbf5f6aa1d62a28fcca646d6243a"
+      },
+      "just_loaded": {
+        "elapsed": 18.44059129199013,
+        "rss_bytes": 564002816
+      },
+      "initial_cnf": {
+        "variables": 368980,
+        "clauses": 3669046,
+        "literals": 9285940
+      },
+      "initial_groups": {
+        "key_and_root": {
+          "variables": 1,
+          "clauses": 1,
+          "literals": 1
+        },
+        "names_and_root": {
+          "variables": 777
+        },
+        "at_least_one": {
+          "clauses": 8962,
+          "literals": 221734
+        },
+        "at_most_one": {
+          "variables": 212568,
+          "clauses": 629150,
+          "literals": 1258300
+        },
+        "move_row_choice": {
+          "variables": 19343,
+          "clauses": 37554,
+          "literals": 114402
+        },
+        "prefix_deck": {
+          "variables": 94774
+        },
+        "prefix_transport": {
+          "clauses": 2954103,
+          "literals": 7588616,
+          "variables": 40173
+        },
+        "suffix_transport": {
+          "variables": 1105,
+          "clauses": 38605,
+          "literals": 101545
+        },
+        "emissions": {
+          "variables": 239,
+          "clauses": 671,
+          "literals": 1342
+        }
+      },
+      "final_groups": {
+        "key_and_root": {
+          "variables": 1,
+          "clauses": 1,
+          "literals": 1
+        },
+        "names_and_root": {
+          "variables": 777
+        },
+        "at_least_one": {
+          "clauses": 30851,
+          "literals": 855773
+        },
+        "at_most_one": {
+          "variables": 824718,
+          "clauses": 2443711,
+          "literals": 4887422
+        },
+        "move_row_choice": {
+          "variables": 19343,
+          "clauses": 37554,
+          "literals": 114402
+        },
+        "prefix_deck": {
+          "variables": 94774
+        },
+        "prefix_transport": {
+          "clauses": 2954103,
+          "literals": 7588616,
+          "variables": 40173
+        },
+        "suffix_transport": {
+          "variables": 55580,
+          "clauses": 3175345,
+          "literals": 9492525
+        },
+        "emissions": {
+          "variables": 10256,
+          "clauses": 50756,
+          "literals": 101512
+        },
+        "suffix_route": {
+          "variables": 366345,
+          "clauses": 4144129,
+          "literals": 10527800
+        },
+        "replay": {
+          "clauses": 20,
+          "literals": 891
+        }
+      },
+      "archive_end": {
+        "elapsed": 1740.7509872079827,
+        "current_cnf": {
+          "variables": 1750581,
+          "clauses": 16052612,
+          "literals": 42295248
+        },
+        "native_clauses": {
+          "irredundant": 9955414,
+          "redundant": 136037
+        },
+        "peak_rss_bytes": 4144365568
+      },
+      "samples": [
+        {
+          "elapsed": 18.446250583976507,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 368980,
+            "clauses": 3669046,
+            "literals": 9285940
+          },
+          "native_clauses": {
+            "irredundant": 3668648,
+            "redundant": 0
+          },
+          "sat": {
+            "restarts": 0,
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 42
+          },
+          "build_and_root_seconds": 18.446190209011547,
+          "complete_sat_models": 0,
+          "rejected_partial_models": 0,
+          "rss_bytes": 564019200,
+          "certificates": 0
+        },
+        {
+          "elapsed": 59.66375354200136,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 1150823,
+            "clauses": 10545497,
+            "literals": 27494816
+          },
+          "native_clauses": {
+            "irredundant": 10492714,
+            "redundant": 2625
+          },
+          "sat": {
+            "restarts": 199,
+            "conflicts": 3758,
+            "decisions": 12717,
+            "propagations": 15415822
+          },
+          "build_and_root_seconds": 18.446190209011547,
+          "complete_sat_models": 1,
+          "rejected_partial_models": 1,
+          "rss_bytes": 2085683200,
+          "certificates": 0
+        },
+        {
+          "elapsed": 122.05081766704097,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 1150823,
+            "clauses": 10545497,
+            "literals": 27494816
+          },
+          "native_clauses": {
+            "irredundant": 5437132,
+            "redundant": 3581
+          },
+          "sat": {
+            "restarts": 1329,
+            "conflicts": 14953,
+            "decisions": 146334,
+            "propagations": 120690991
+          },
+          "build_and_root_seconds": 18.446190209011547,
+          "complete_sat_models": 1,
+          "rejected_partial_models": 1,
+          "rss_bytes": 3569106944,
+          "certificates": 0
+        },
+        {
+          "elapsed": 183.67277208401356,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 1150823,
+            "clauses": 10545497,
+            "literals": 27494816
+          },
+          "native_clauses": {
+            "irredundant": 5400280,
+            "redundant": 7945
+          },
+          "sat": {
+            "restarts": 2696,
+            "conflicts": 33644,
+            "decisions": 330834,
+            "propagations": 292070557
+          },
+          "build_and_root_seconds": 18.446190209011547,
+          "complete_sat_models": 1,
+          "rejected_partial_models": 1,
+          "rss_bytes": 3445702656,
+          "certificates": 0
+        },
+        {
+          "elapsed": 238.06938854197506,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 1411967,
+            "clauses": 12836470,
+            "literals": 33568942
+          },
+          "native_clauses": {
+            "irredundant": 7406145,
+            "redundant": 11176
+          },
+          "sat": {
+            "restarts": 3539,
+            "conflicts": 47424,
+            "decisions": 445257,
+            "propagations": 417654735
+          },
+          "build_and_root_seconds": 18.446190209011547,
+          "complete_sat_models": 3,
+          "rejected_partial_models": 3,
+          "rss_bytes": 3946479616,
+          "certificates": 0
+        },
+        {
+          "elapsed": 272.2080438750563,
+          "status": "CAPPED",
+          "current_cnf": {
+            "variables": 1411967,
+            "clauses": 12836470,
+            "literals": 33568942
+          },
+          "native_clauses": {
+            "irredundant": 7406144,
+            "redundant": 21325
+          },
+          "sat": {
+            "restarts": 4397,
+            "conflicts": 60487,
+            "decisions": 561069,
+            "propagations": 531142301
+          },
+          "build_and_root_seconds": 18.446190209011547,
+          "complete_sat_models": 3,
+          "rejected_partial_models": 3,
+          "rss_bytes": 3517333504,
+          "certificates": 0
+        }
+      ]
+    }
+  }
+}

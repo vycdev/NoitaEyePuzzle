@@ -1,0 +1,63 @@
+{
+  "utc": "2026-11-19T11:37:17.227860+00:00",
+  "awake_seconds": 838.2174119999399,
+  "remaining_seconds": 11761.78215570806,
+  "free_bytes": 96665600000,
+  "status": "PASS",
+  "child": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cs1464_engine.py",
+      "solve",
+      "generated/cf1453/inputs/en1.txt",
+      "generated/cf1453/inputs/en1.root.json",
+      "generated/cl1466/outputs/baseline_replay.json",
+      "611657.95137375",
+      "400",
+      "610458.75137375"
+    ],
+    "launched_utc": "2026-11-19T11:25:44.145704+00:00",
+    "free_bytes_before": 97075200000,
+    "budget_seconds": 1200,
+    "awake_seconds": 584.5035526249558,
+    "watchdog": null,
+    "peak_rss_bytes": 2063843328,
+    "returncode": 0,
+    "reaped": true,
+    "rss_trace": {
+      "path": "generated/cl1466/outputs/baseline_replay.rss.json",
+      "bytes": 27180,
+      "sha256": "827ea4cc10cefc7aa21b6c2e6416ef1907c9627e933e46966b00800565c01295"
+    },
+    "log": {
+      "path": "generated/cl1466/outputs/baseline_replay.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "replay": {
+    "path": "generated/cl1466/outputs/baseline_replay.json",
+    "bytes": 11946771,
+    "sha256": "19eb582c6a45a099e489b38f3c284d2acf8d886776c545991e427cce94f9109d"
+  },
+  "certificates": 400,
+  "first": "55b8617344f2143445fdcef0740be82938f0b20cf0426b804f90235e7ca5c435",
+  "nine_message_key_roundtrip": true,
+  "C1": {
+    "correct": 1024,
+    "equivalent": true,
+    "residual_positions": [
+      94,
+      95,
+      97
+    ],
+    "exact_messages": 9,
+    "sources": [
+      "clause"
+    ],
+    "text_sha256": "6ca6c68c717f966df4f8f3b948ebeb621ebc1a7467c4a9fb630a6041e0cdad64"
+  },
+  "best_correct": 1024,
+  "replay_note": "Archive exact text was from TAILENC; clause-only C1 is independently recomputed."
+}

@@ -1,0 +1,257 @@
+{
+  "utc": "2026-11-19T11:48:21.316004+00:00",
+  "awake_seconds": 1502.3017132920213,
+  "remaining_seconds": 11097.698138791951,
+  "free_bytes": 96665600000,
+  "status": "FROZEN",
+  "base_commit": "fa3d5ff1f9aaeb88412b76dd7510d5ec7f32ddcd",
+  "implementation": [
+    {
+      "path": "scripts/cl1466_checks.py",
+      "bytes": 6874,
+      "sha256": "4e7ee34b00ba45b8ac12c43d84e6c45c94c2ca4b354c8a785f59abc23bc3d712"
+    },
+    {
+      "path": "scripts/cl1466_engine.py",
+      "bytes": 1211,
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "path": "scripts/cl1466_grade.py",
+      "bytes": 3317,
+      "sha256": "2ad2acf6c97e1426356b5d236b998f9ee1ece4818f3452abd9c8d027a0cf3e7b"
+    },
+    {
+      "path": "scripts/cl1466_inputs.py",
+      "bytes": 7175,
+      "sha256": "d67bfc723d89270211aa88ad5e7ef4a03e2b28cff78fa9a362c4c27c6fde9945"
+    },
+    {
+      "path": "scripts/cl1466_lean.py",
+      "bytes": 13063,
+      "sha256": "7982ec084a512354d644dc212e8c216db4301480795256017f38e7351ddb82d4"
+    },
+    {
+      "path": "scripts/cl1466_profile.py",
+      "bytes": 4424,
+      "sha256": "cb0bf36eaf32a36f6c377a68158dff87b9858a82c8674785fa3f9d2fd0f5b8d8"
+    },
+    {
+      "path": "scripts/cl1466_run.py",
+      "bytes": 17907,
+      "sha256": "6ce06c2246b2ef6ad4879b0d29b8d10e5626063b309aad665da420a5bce51dfd"
+    },
+    {
+      "path": "scripts/cl1466_watch.py",
+      "bytes": 5909,
+      "sha256": "82a07ad14d87db7e92e4f342244fc337e16d37414dadd8ce162bc8cdca8f1ca2"
+    },
+    {
+      "path": "scripts/cs1464_engine.py",
+      "bytes": 11129,
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "path": "scripts/lf1458_family.py",
+      "bytes": 4204,
+      "sha256": "7b6484527978a60854e125661cf53a11c1a314de1b0648d822b0d13b77951826"
+    },
+    {
+      "path": "scripts/fg1389_run.py",
+      "bytes": 24813,
+      "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+    },
+    {
+      "path": "scripts/tq1283_common.py",
+      "bytes": 6435,
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "path": "generated/cn1420/stock/root_export.cpp",
+      "bytes": 36314,
+      "sha256": "9e5e56b9787889326a77854e5b55db45a236a9e488aa5f90c48f0ba7b6abcf0b"
+    },
+    {
+      "path": "results/freshgate716c_1412_20261118/GENERATION_FREEZE.json",
+      "bytes": 3626,
+      "sha256": "92e1b7f2bb940a87f5d2155a3980d22f222c84c4969e770348bb6a6a55946d00"
+    }
+  ],
+  "pins": {
+    "path": "results/clauselean_1466_20261119/PINS.json",
+    "bytes": 7615,
+    "sha256": "a0f8b40b8f2e9d9f2ac50bce1669e879b68f892c09fa9e84340058633ab1c980"
+  },
+  "profile": {
+    "path": "results/clauselean_1466_20261119/STAGE1.json",
+    "bytes": 23603,
+    "sha256": "f2459d28e85e315593675d487b0f727a0b79a21a15c79c54bb89e0005ab43abf"
+  },
+  "lean": {
+    "method": "Bit decks and shared canonical two-transposition factors",
+    "prefix": "Retain root glyph masks on bits. Incoming transport implies the full deck permutation.",
+    "sparse_move": "Direct guarded bit copies when at most 10 arcs per card in total.",
+    "suffix": "Select the current letter's four endpoint codes, then copy only through two swaps.",
+    "compatibility": "Small opening-only formulas keep stock prefix transport and the first 192 suffix links.",
+    "learned_database": "Same CaDiCaL configuration and search loop",
+    "reason": "Profiling puts the dominant cost in input deck transport and routing, including lazy expansion."
+  },
+  "selector": {
+    "r2": {
+      "bytes": 3703,
+      "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+      "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+    },
+    "guard": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    "thresholds": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    },
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "assets": [
+      {
+        "path": "generated/cg1426/assets/S_en.bin",
+        "bytes": 119206296,
+        "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+      },
+      {
+        "path": "generated/cg1426/assets/S_fi.bin",
+        "bytes": 119206296,
+        "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+      },
+      {
+        "path": "generated/cg1426/assets/lm_en.bin",
+        "bytes": 4415040,
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      {
+        "path": "generated/cg1426/assets/lm_fi.bin",
+        "bytes": 4415040,
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      }
+    ],
+    "required": 1007,
+    "inclusive_cutoff": true,
+    "rules": [
+      "R2",
+      "R0_guarded"
+    ],
+    "equivalence": "Both the planted and returned legal keys exactly reproduce all nine ciphertexts, including every differing letter.",
+    "code": {
+      "path": "scripts/pf1451_pool.py",
+      "bytes": 17429,
+      "sha256": "8b616fc2991a87eabac4a0a7b9b05f766a80f775dc42de842e7a06f50578ef76"
+    }
+  },
+  "known_prefixes": [
+    43,
+    45,
+    51,
+    44,
+    59,
+    54,
+    52,
+    52,
+    49
+  ],
+  "framing": {
+    "cards": 29,
+    "names": {},
+    "structural_move": 0,
+    "known_fraction": "7/16",
+    "readers": "supplied family F, deduplicated, legal row zero, floor-00 excluded"
+  },
+  "eligible_layouts": [
+    "stride-01",
+    "stride-15",
+    "floor-01",
+    "floor-02-rev",
+    "floor-03-rev"
+  ],
+  "seeds": {
+    "en0": {
+      "layout": 14662026119,
+      "key": 11466003000000,
+      "search": 1466004000
+    },
+    "en1": {
+      "layout": 14662026120,
+      "key": 11466003000001,
+      "search": 1466004001
+    },
+    "fi0": {
+      "layout": 14662026121,
+      "key": 11466003000002,
+      "search": 1466004002
+    },
+    "fi1": {
+      "layout": 14662026122,
+      "key": 11466003000003,
+      "search": 1466004003
+    }
+  },
+  "source_answers": {
+    "en0": {
+      "path": "generated/cf1453/inputs/en0.answer.json",
+      "bytes": 18614,
+      "sha256": "ee1902a3610e29281a6e1235cb8904114de19c41b5b46e0bce2520755d95b708"
+    },
+    "en1": {
+      "path": "generated/cf1453/inputs/en1.answer.json",
+      "bytes": 18612,
+      "sha256": "f894d9ec01d65bba0344d023282c7ee47ed328afdc8c2efa92016a1e40633e7a"
+    },
+    "fi0": {
+      "path": "generated/cf1453/inputs/fi0.answer.json",
+      "bytes": 18602,
+      "sha256": "ce4832c4e8a64b47ba9497626c27a753067c569f9337f08db94527188d47d80b"
+    },
+    "fi1": {
+      "path": "generated/cf1453/inputs/fi1.answer.json",
+      "bytes": 18654,
+      "sha256": "90e6a79cff5efe3463862f794a786dcfdecbd61697b437af690a7c73ea7071fb"
+    }
+  },
+  "null_seed": 1466005000,
+  "null": "Unchanged 1412 suffix-only shuffle of en0, same glyph counts and no doubles",
+  "candidate_limit": 400,
+  "solver_seconds_per_arm": 1200,
+  "replay_seconds": 1200,
+  "exactness": {
+    "toy_seed": 1466000300,
+    "toys": 24,
+    "toy_child_cap_seconds": 300,
+    "plant_membership_child_cap": 150
+  },
+  "pilot": {
+    "case": "en0",
+    "both_parallel": true,
+    "equal_elapsed_peak_reduction": 0.3,
+    "alternative": "Lean exact nine-message certificate >=1007/1027 and old memory hit"
+  },
+  "panel": {
+    "baselines": [
+      "en1",
+      "fi0",
+      "fi1"
+    ],
+    "null_engine": "lean",
+    "minimum_correct": 1007,
+    "numerator": 3,
+    "denominator": 4,
+    "require_C1": true,
+    "require_null_abstention": true,
+    "null_no_cert_above_readability_floor": true,
+    "allowed_drop_order": [
+      "stage5 extras",
+      "1460 cross-check",
+      "fi1 old"
+    ]
+  },
+  "scope": "Opened synthetic practice only; no Eye input, no recovery gate credit"
+}

@@ -1,0 +1,226 @@
+{
+  "utc": "2026-11-19T11:25:44.143894+00:00",
+  "awake_seconds": 145.13451925001573,
+  "remaining_seconds": 12454.865463083028,
+  "free_bytes": 97075200000,
+  "status": "OK",
+  "engine": {
+    "path": "scripts/cs1464_engine.py",
+    "bytes": 11129,
+    "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+  },
+  "extension": {
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "bytes": 5172976,
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "package": "1.9.dev17",
+  "python": {
+    "path": "/Users/vycdev/eyeloop/venv/tc1326_runtime/python/bin/python3.12",
+    "bytes": 18652040,
+    "sha256": "02a94126015ed98ed65c5314b9fabb37bde7f20c42cd6a959b1e5b22c71de969"
+  },
+  "backend": "CaDiCaL 3.0.0",
+  "selector": {
+    "r2": {
+      "bytes": 3703,
+      "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+      "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+    },
+    "guard": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    "thresholds": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    },
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "assets": [
+      {
+        "path": "generated/cg1426/assets/S_en.bin",
+        "bytes": 119206296,
+        "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+      },
+      {
+        "path": "generated/cg1426/assets/S_fi.bin",
+        "bytes": 119206296,
+        "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+      },
+      {
+        "path": "generated/cg1426/assets/lm_en.bin",
+        "bytes": 4415040,
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      {
+        "path": "generated/cg1426/assets/lm_fi.bin",
+        "bytes": 4415040,
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      }
+    ],
+    "required": 1007,
+    "inclusive_cutoff": true,
+    "rules": [
+      "R2",
+      "R0_guarded"
+    ],
+    "equivalence": "Both the planted and returned legal keys exactly reproduce all nine ciphertexts, including every differing letter.",
+    "code": {
+      "path": "scripts/pf1451_pool.py",
+      "bytes": 17429,
+      "sha256": "8b616fc2991a87eabac4a0a7b9b05f766a80f775dc42de842e7a06f50578ef76"
+    }
+  },
+  "runtime": [
+    {
+      "path": "scripts/cg1426_pool.py",
+      "bytes": 20246,
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "path": "scripts/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "scripts/sc1409_replay_sat.py",
+      "bytes": 19846,
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "path": "scripts/lr1434_score.py",
+      "bytes": 3339,
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "path": "scripts/sc1409_replay_io.py",
+      "bytes": 5193,
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "path": "scripts/cf1453_watch.py",
+      "bytes": 5609,
+      "sha256": "38234c31d9426f39c415601e8c3d6e79bbc2f58631898559a7091b2a3d02d108"
+    },
+    {
+      "path": "scripts/nm1399_run.py",
+      "bytes": 29838,
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "path": "scripts/cn1420_run.py",
+      "bytes": 9449,
+      "sha256": "ed476c1a92e7ec881e6e070d18e24f74db4045268ae5c27f795fe6209c861a89"
+    },
+    {
+      "path": "generated/cg1426/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "generated/cg1426/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "path": "generated/cg1426/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "generated/cg1426/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "results/multicert_1383_20261117/RULE_FREEZE.json",
+      "bytes": 3703,
+      "sha256": "b177e1b71935a2ffd077ba2211982fbb59be93823ac49ee3364efed9c0823501"
+    },
+    {
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "bytes": 1231,
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    {
+      "path": "generated/cn1420/stock/root_export",
+      "bytes": 411608,
+      "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+    },
+    {
+      "path": "generated/cf1453/inputs/en1.txt",
+      "bytes": 14310,
+      "sha256": "b204fdd85b90cf1ade9861b5b8e6e0e6afb2f54bd6dcf9eb1ee747c47a16dcd8"
+    },
+    {
+      "path": "generated/cf1453/inputs/en1.root.json",
+      "bytes": 81047,
+      "sha256": "b9616709c6b9a86b58c4d0bf5e16bd24764f9306ea83ccb0254ef70a74ceeab1"
+    },
+    {
+      "path": "generated/cf1453/outputs/en1_search.json",
+      "bytes": 11946780,
+      "sha256": "174914fc0ce470c8039c4480cfd44f1ed13ea8ec8c93b311b576c365ce6fc85b"
+    }
+  ],
+  "inputs": {
+    "replay": [
+      {
+        "path": "generated/cf1453/inputs/en1.txt",
+        "bytes": 14310,
+        "sha256": "b204fdd85b90cf1ade9861b5b8e6e0e6afb2f54bd6dcf9eb1ee747c47a16dcd8"
+      },
+      {
+        "path": "generated/cf1453/inputs/en1.root.json",
+        "bytes": 81047,
+        "sha256": "b9616709c6b9a86b58c4d0bf5e16bd24764f9306ea83ccb0254ef70a74ceeab1"
+      },
+      {
+        "path": "generated/cf1453/outputs/en1_search.json",
+        "bytes": 11946780,
+        "sha256": "174914fc0ce470c8039c4480cfd44f1ed13ea8ec8c93b311b576c365ce6fc85b"
+      }
+    ],
+    "block": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/inputs/opened_en0_38_B.txt",
+        "bytes": 8829,
+        "sha256": "b44e68d7b3e1d9a3619976fe14a1bae219f9df6f278a00b50780a9a592b4667e"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cs1464/outputs/audit_opened_en0_38_B.root.json",
+        "bytes": 12086,
+        "sha256": "926767161ad1d8f52d26b2b57fba7cc153e8383986168e93bfc240dfb15aae6b"
+      },
+      {
+        "path": "generated/cs1464/outputs/opened_en0_38_B.search.json",
+        "bytes": 3433,
+        "sha256": "d1dd1040811a6dcb2c777d8e81dc0c21bc6404aac19f969d93ce01d9a1b0fb04"
+      }
+    ],
+    "shuffled": [
+      {
+        "path": "generated/cf1453/inputs/shuffled_en1.txt",
+        "bytes": 14310,
+        "sha256": "16480ceaf0b10c9a09929a07254ee84a599269d7f671d7669fbe458bc936c046"
+      },
+      {
+        "path": "generated/cf1453/inputs/shuffled_en1.root.json",
+        "bytes": 81048,
+        "sha256": "9921dbd7246b5dc4df57ddf00913feeb89cc098dfa8ba48bbdd0470f6201fd0d"
+      },
+      {
+        "path": "generated/cf1453/outputs/shuffled_en1_search.json",
+        "bytes": 4331,
+        "sha256": "aaddec349287550d01d3ee14b852578db0a93bb59c1090276f2637f7fd850185"
+      }
+    ]
+  },
+  "native_root": {
+    "path": "generated/cn1420/stock/root_export",
+    "bytes": 411608,
+    "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+  }
+}
