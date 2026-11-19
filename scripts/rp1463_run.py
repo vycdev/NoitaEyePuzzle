@@ -256,9 +256,9 @@ def toy_checks():
                       historical=pin(TOY_HISTORY))
 
 
-def audit(n, names, modes):
+def audit(n, names, modes, *, label):
     configs = [(n, name, mode) for name in names for mode in modes]
-    jobs = [job(f"walk_{n}_{name}_{mode}", n, name, 100, BINARY, "--audit-planted",
+    jobs = [job(f"{label}_{n}_{name}_{mode}", n, name, 100, BINARY, "--audit-planted",
                 *(("--reach",) if mode == "on" else ())) for _, name, mode in configs]
     timings = children(jobs)
     rows = []
@@ -304,7 +304,7 @@ def stage1():
                current=pin(native_path(tag, ".expansions.jsonl")), timing=timing)
     toys = toy_checks()
     assert toys["status"] == "PASS", "Toy soundness gate failed"
-    audits = [row for n in SIZES[:2] for row in audit(n, CASES, ("on",))]
+    audits = [row for n in SIZES[:2] for row in audit(n, CASES, ("on",), label="proof")]
     assert len(audits) == 8 and not any(row["reach"]["truth_cuts"] for row in audits)
     result = checkpoint("STAGE1", status="PASS", build=build_info, off_records=150,
                         planted_walks=audits, toy_count=toys["toys"],
@@ -356,13 +356,13 @@ def tie_curve():
 
     cases = []
     for n in SIZES:
-        walks = audit(n, CASES, ("off", "on"))
+        walks = audit(n, CASES, ("off", "on"), label="curve")
         for name in CASES:
             off, on = [row for row in walks if row["case"] == name]
             assert off["mode"] == "off" and on["mode"] == "on"
             assert off["first_scored_depth"] == on["first_scored_depth"]
             assert off["certificate_depth"] == on["certificate_depth"]
-            off_trace, on_trace = (lines(row["trace"]["path"]) for row in (off, on))
+            off_trace, on_trace = (lines(Path(row["trace"]["path"])) for row in (off, on))
             cuts = []
             for a, b in zip(off_trace, on_trace, strict=True):
                 same = ("depth", "decided", "priority", "choice", "domain_mask",
