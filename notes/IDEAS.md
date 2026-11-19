@@ -1,3 +1,27 @@
+## Daily summary — November 19, 2026, step 1480
+
+We traced four stalled practice puzzles and found that each correct path was still waiting when time ran out.
+The solver read none of the hidden letters in those four searches, despite exploring more than six hundred thousand possibilities.
+Giving it eleven true card moves for one English practice puzzle let it recover every letter in under a second.
+The new ordering recovered at least 98 percent of the letters in one of four opened puzzles and two of four development puzzles.
+Both shuffled controls produced no answers, and the fresh practice panel stayed closed.
+
+<!-- BEGIN_TRACE38_1480 -->
+## Step 1480 · TRACE38
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1480-TRACE | Reconstruct the compatible arm A path on four empty 3/8 caps and look for a shared timing or ordering bottleneck. | PRACTICE DIAGNOSTIC. All four paths stayed queued at depths 2, 2, 8 and 6, with zero hidden-letter scores in 616,797 expansions and zero evictions. |
+| 1480-ORACLE | Compare known move types, then exact moves at the stalling window, then the initial deck. | PRACTICE DIAGNOSTIC. Smallest legal rungs for opened en0, opened fi1, dev EN_c and dev en1 were 2, 1, 1 and 1. First certificates matched 1,027, 971, 1,027 and 1,027 letters and re-encrypted all nine messages. |
+| 1480-ORDER | Use the first hidden letter's possible reader sites and five-gram probabilities to break unscored queue ties. Test eight opened plants and two shuffles under fixed C1 and C1-P. | NOTHING for recovery lift. Opened 1/4 and development 2/4. Both shuffles silent. All four traced caps again had zero certificates. The fresh panel stayed behind the two-set rule. |
+
+| Step | Setup | Known text | Result |
+|---|---|---|---|
+| 1480 | L1249, supplied floor readers, 29 cards | 3/8 (385/1,027) | 1/4 FRESHGATE38, 2/4 development, both shuffles silent |
+
+[Report](TRACE38_20261119.md) · [Receipts](../results/trace38_1480_20261119/)
+<!-- END_TRACE38_1480 -->
+
 ## Daily summary — November 19, 2026, step 1477
 
 We tested the same practice puzzle solver with 385 of the 1,027 letters supplied.
@@ -31846,3 +31870,51 @@ The known texts supplied thousands of lines of the right length for each Eye rep
 | --- | --- | --- |
 | 2026-11-19 / Tier 1 / 1478-REPEATMATCH | A known line or refrain matches multiple literal copies at the Eye repeat offsets. Replay S3 and discovery, count three length forms, reject incompatible pairs and compare with sentence and word shuffles. | NOTHING in this source scope. 18 S3 and 25 discovery entries replayed; 1,831–5,573 lines per length across the three forms; zero compatible two-text joint fits; 9/9 planted placements and 0/1,029 excesses after both 200-draw controls. Both WAKs lack localization tables. [Report](REPEATMATCH_20261119.md) |
 | 2026-11-19 / Tier 1 / 1478-BOTH-COPIES | Exact copy-chart closure rejects wrong lines placed on both copies. Test four opened 29-card 7/16 plants against 20 wrong lines per case with and without the supplied prefixes. | UNCLEAR for Eye cribs. All four true placements survived both arms. Wrong rejections 46/80 with prefixes and 9/80 with the same information as on the Eyes. Power gate failed, so zero Eye trials. [Pilot](../results/repeatmatch_1478_20261119/PILOT.json) |
+
+<!-- FOLDED_step1476_IDEAS_ROWS -->
+<a id="folded-step1476-ideas-rows"></a>
+# Step 1476 pending Tier 1 row
+
+Supplying reset labels gave the best combined English result among the eligible oracles, and C1 abstained. The fix passed zero of five English runs, and the frozen engine recovered one of the three new English plants exactly.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1476 | 1 | W4 rung C, 29 cards, names unknown, floor readers supplied, 7/16 known. Use two opened English plants to choose one answer-free clause order and test the wider dev panel. | F3 passed 0/5 English cases. On new English plants F3 passed 0/3 and the frozen engine passed 1/3. The Finnish repeat was exact. | 600 s/oracle, 1,200 s/dev, 400 texts/case and a 4 GiB watchdog. | [W4ENGLISH](W4ENGLISH_20261119.md) |
+
+<!-- FOLDED_step1479_IDEAS_ROWS -->
+<a id="folded-step1479-ideas-rows"></a>
+# Step 1479 · CRIBL1249
+
+The exact local checker kept all eight true practice cribs and rejected only seven of eighty wrong source cribs under either move law, so the 200 shortlisted Eye cribs remained untested. Every one of the 18 S3 glyph windows can be produced with exactly two distinct input letters under both L1249 and free fixed moves when the starting deck is free.
+
+| Date | Step | Tier 1 hypothesis and test | Result | Receipt |
+| --- | --- | --- | --- | --- |
+| 2026-11-19 | 1479 | Exact rotation and perturbation constraints could refute wrong isolated-window cribs with every outside letter withheld. Compare L1249 and W4 on eight fresh 83-card refrain plants plus ranked source and shuffled-word negatives. | NOTHING for crib power. Both arms kept 8/8 true cribs and refuted 7/80 wrong source cribs and 3/80 word shuffles, zero caps. Every refutation also followed from generic copy-chart equality. The frozen 40/80 gate withheld all 200 Eye cribs. | [Pilot](results/cribl1249_1479_20261119/PILOT.json) |
+| 2026-11-19 | 1479 | The glyph pattern of a single S3 window could exceed the A27 alphabet limit under the exact local L1249 rule. Prove lower and upper bounds without supplying a crib. | NOTHING for a local exclusion. Exact minimum two for all 18 S3 windows and all sixteen matched windows, under both L1249 and free fixed moves. | [Exact minima](results/cribl1249_1479_20261119/STAGE2_FINAL.json) |
+
+## Candidate Eye fact
+
+**CRIBL1249 (1479).** With injective readers and a free starting deck for each isolated window, S3 IDs 0–17 each have exact minimum two distinct input letters under L1249 and free fixed moves. The minimum concerns local feasibility from glyphs alone. [Receipt](results/cribl1249_1479_20261119/STAGE2_FINAL.json)
+
+<!-- FOLDED_step1481_IDEAS_ROWS -->
+<a id="folded-step1481-ideas-rows"></a>
+# Step 1481 · TIEDCRIB
+
+Both shared-reset checker arms refuted seven of eighty wrong source cribs and timed out on all eight true cribs. This matched the isolated-window refutations and kept the fresh confirmation and all 200 Eye trials closed.
+
+| Date | Step | Tier 1 hypothesis and test | Result | Receipt |
+| --- | --- | --- | --- | --- |
+| 2026-11-19 | 1481 | One exact L1249 reset can carry both copies' observed glyphs through unknown prefix letters. Check both arms against an independent physical oracle and supplied-key replay. | CORRECTNESS · 108 verdicts agree on 24 seven-card toys. Both arms keep all ten 83-card supplied-key cribs. Independent replay covers 10,270 emissions. | [Stage 0](results/tiedcrib_1481_20261119/STAGE0.json) |
+| 2026-11-19 | 1481 | Supplying the true prefixes restores wrong-source refutations on four generated plants. Compare against the published 1478 tally. | UNCLEAR for full-size transfer · Matched 83-card host samples give 7/80 supplied versus 3/80 hidden by exact equality, below the earlier 46/80 supplied on 29 cards. The all-nine diagnostic gives 12/80 supplied at 83 cards and 56/80 at 29. | [Contrast](results/tiedcrib_1481_20261119/PREFIX_CONTRAST.json) |
+| 2026-11-19 | 1481 | Sharing a reset with two hosts or all nine messages refutes wrong lines when the prefix letters are withheld. Score each arm against the regenerated 1479 panel under a frozen 20-second child cap. | NOTHING for crib power · T2 and T9 each refute the same 7/80 wrong cribs as 1479, refute 3/80 shuffles and keep 0/8 true. Each has 158 timeouts. The Eye gate stayed closed. | [Pilot](results/tiedcrib_1481_20261119/PILOT.json) |
+
+<!-- FOLDED_step1483_IDEAS_ROWS -->
+<a id="folded-step1483-ideas-rows"></a>
+# Step 1483 · DECKCLAUSE
+
+The compact clause engine replayed the 29-card case exactly and verified supplied keys through 33 cards. Both 31-card practice pilots ran to the time limit without a legal certificate, so the pilot rule stopped the remaining trials.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | --- | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1483 | 1 | Card-label width can scale with deck size while preserving the 29-card formula. Compare the pinned replay and brute-force toys, and run 31- and 33-card supplied-key controls. | CORRECTNESS PASS. 29-card C1 1,027/1,027 and 400 nine-message replays. Clause hashes and counts match. All 24 toys match. Both larger planted keys pass and both wrong legal rows are rejected. | 1,200 s and 400 texts for the 29-card replay. | [Stage 0](../results/deckclause_1483_20261119/STAGE0.json) |
+| 2026-11-19 | 1483 | 1 | Compact clauses may cross the 31-card L1249 wall at 7/16 known and supplied floor readers. Pair en1 and fi0 against 1457 F1/F2. | NOTHING for recovery. 0/2 certificates, 0/2 C1 returns, 0.702/0.716 GiB peak. First model absent/135.28 s. Pilot stop withheld the remaining panel and gate. | 1,200 s and 400 texts per case, two workers, 4 GiB each. | [Stage 1](../results/deckclause_1483_20261119/STAGE1.json) |

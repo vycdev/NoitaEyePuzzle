@@ -1,0 +1,245 @@
+{
+  "awake_seconds": 10409.578568268684,
+  "cases": {
+    "dev_EN_a": {
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/t38_1480/build/hidden_rank",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/f38_1477/opened/solver/dev_EN_a/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/t38_1480/fixed/dev_EN_a/frontier/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/f38_1477/opened/solver/dev_EN_a/readers.txt",
+          "--entry",
+          "--rank-hidden"
+        ],
+        "awake_seconds": 1200.2449466669932,
+        "cap_seconds": 1203,
+        "free_bytes": 54067200000,
+        "launched_utc": "2026-11-19T22:02:52.757828+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 554762240,
+        "reaped": true,
+        "returncode": 0,
+        "rss": {
+          "bytes": 52669,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/rss.json",
+          "sha256": "c78172ee1fd0679b9b2ee02ad133987d71baaa9d065e154d78b3dee1f2506ca9"
+        },
+        "watchdog": null
+      },
+      "decision": {
+        "C1": "R2",
+        "C1_P_pick": {
+          "exact_messages": 9,
+          "rank": 9051,
+          "text_sha256": "c9d81176597e3d4dd697b17476d65f61395f1afa367552309534a820410807ff",
+          "witness": {
+            "bytes": 18276,
+            "path": "generated/t38_1480/fixed/dev_EN_a/decision/C1-P.json",
+            "sha256": "71cbbb68ff9b8a6d0179c079b8ba110c16ada37813beab614163ee7b58eb913b"
+          }
+        },
+        "C1_pick": {
+          "exact_messages": 9,
+          "rank": 9051,
+          "text_sha256": "c9d81176597e3d4dd697b17476d65f61395f1afa367552309534a820410807ff",
+          "witness": {
+            "bytes": 18276,
+            "path": "generated/t38_1480/fixed/dev_EN_a/decision/C1.json",
+            "sha256": "71cbbb68ff9b8a6d0179c079b8ba110c16ada37813beab614163ee7b58eb913b"
+          }
+        },
+        "attempts": [],
+        "count": 47630,
+        "source": {
+          "archive_retained_only": false,
+          "available": 47630,
+          "eligible": 47630,
+          "files": [
+            {
+              "bytes": 8310229,
+              "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json.certificates.jsonl",
+              "sha256": "0a7d39f2f8ad70bdb133397db94d6fb641523037ae8d870d12564a2effea5adb"
+            },
+            {
+              "bytes": 241645110,
+              "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json.alltexts.jsonl",
+              "sha256": "5db0e41e1e41e54f428a3d519b589bf9394231cfc2c2a9a0e70d38d73bb5bf4d"
+            }
+          ],
+          "native": {
+            "bytes": 8790,
+            "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json",
+            "sha256": "e6eb87ff309f679d395a63c2609be26e0ca2d2df60f87bf7b07ddbc11b714c59"
+          },
+          "packet": {
+            "bytes": 22411,
+            "path": "generated/f38_1477/opened/solver/dev_EN_a/clause.json",
+            "sha256": "38919ed3f68176d7d2e06726cf9a51a1e1af1a1dbc34cb5f8696f483bee0a71a"
+          },
+          "retained_only": false,
+          "watchdog": null
+        },
+        "status": "C1_RETURN"
+      },
+      "decision_file": {
+        "bytes": 1784,
+        "path": "generated/t38_1480/fixed/dev_EN_a/decision/decision.json",
+        "sha256": "5b4803fd4639fceb0be97323760c21df97047418971886cfccdcacb15bf0453b"
+      },
+      "native": {
+        "beam_pruned": 102365,
+        "distinct_texts": 47630,
+        "elapsed_seconds": 1200.054655,
+        "expanded": 219628,
+        "first_certificate_seconds": 607.546951792,
+        "scored_enqueues": 283758,
+        "status": "CAPPED"
+      },
+      "readable_pool": 46960,
+      "streams": [
+        {
+          "bytes": 8790,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json",
+          "sha256": "e6eb87ff309f679d395a63c2609be26e0ca2d2df60f87bf7b07ddbc11b714c59"
+        },
+        {
+          "bytes": 241645110,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json.alltexts.jsonl",
+          "sha256": "5db0e41e1e41e54f428a3d519b589bf9394231cfc2c2a9a0e70d38d73bb5bf4d"
+        },
+        {
+          "bytes": 8310229,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json.certificates.jsonl",
+          "sha256": "0a7d39f2f8ad70bdb133397db94d6fb641523037ae8d870d12564a2effea5adb"
+        },
+        {
+          "bytes": 2029886,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json.entry.jsonl",
+          "sha256": "28945caab7683381f2f9ca7952dc956566cfa66c30ffe75f4c5c3b4ca566bd79"
+        },
+        {
+          "bytes": 52428494,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json.expansions.jsonl",
+          "sha256": "4374f9e006639c63772f6ea3d945b00415e138255cee0e9812a1ff05041982c1"
+        },
+        {
+          "bytes": 145,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json.observation.json",
+          "sha256": "cd4195373bdcb9c5496248069c5592eba68349c2a11f4467bafdc7d94863e28e"
+        },
+        {
+          "bytes": 5131088,
+          "path": "generated/t38_1480/fixed/dev_EN_a/frontier/native.json.texts.jsonl",
+          "sha256": "f1acb0ccb65ad1a86bed57980c248b075fa247dbfc0d311bb0bca2be48bb7eae"
+        }
+      ]
+    },
+    "dev_EN_c": {
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/t38_1480/build/hidden_rank",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/f38_1477/opened/solver/dev_EN_c/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/t38_1480/fixed/dev_EN_c/frontier/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/f38_1477/opened/solver/dev_EN_c/readers.txt",
+          "--entry",
+          "--rank-hidden"
+        ],
+        "awake_seconds": 1200.2327017090283,
+        "cap_seconds": 1203,
+        "free_bytes": 54067200000,
+        "launched_utc": "2026-11-19T22:02:52.782458+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/t38_1480/fixed/dev_EN_c/frontier/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 149487616,
+        "reaped": true,
+        "returncode": 0,
+        "rss": {
+          "bytes": 52699,
+          "path": "generated/t38_1480/fixed/dev_EN_c/frontier/rss.json",
+          "sha256": "e08068b1c72d56e7c5eedc5931732e8ddb12ab65dadd85fed8a0a65e66d983d8"
+        },
+        "watchdog": null
+      },
+      "decision": {
+        "C1": "abstain",
+        "C1_P_pick": null,
+        "C1_pick": null,
+        "attempts": [],
+        "count": 0,
+        "source": {
+          "archive_retained_only": false,
+          "available": 0,
+          "eligible": 0,
+          "files": [],
+          "native": {
+            "bytes": 8661,
+            "path": "generated/t38_1480/fixed/dev_EN_c/frontier/native.json",
+            "sha256": "6b48fd190b25a40923865cde02ea1580e70a4c301af59c92a85bacbbe61bac3f"
+          },
+          "packet": {
+            "bytes": 22386,
+            "path": "generated/f38_1477/opened/solver/dev_EN_c/clause.json",
+            "sha256": "cc9cd2b447a9dd9cc2450405469a57984eb009d82cebcd787746bfb4cd1d4fab"
+          },
+          "retained_only": false,
+          "watchdog": null
+        },
+        "status": "EMPTY"
+      },
+      "decision_file": {
+        "bytes": 673,
+        "path": "generated/t38_1480/fixed/dev_EN_c/decision/decision.json",
+        "sha256": "864164ab264af492a52782ff5fc4934fc55ddf45d53cd9e1a90a2204202d1b6b"
+      },
+      "native": {
+        "beam_pruned": 0,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.003206292,
+        "expanded": 52946,
+        "first_certificate_seconds": -1,
+        "scored_enqueues": 0,
+        "status": "CAPPED"
+      },
+      "readable_pool": 0,
+      "streams": [
+        {
+          "bytes": 8661,
+          "path": "generated/t38_1480/fixed/dev_EN_c/frontier/native.json",
+          "sha256": "6b48fd190b25a40923865cde02ea1580e70a4c301af59c92a85bacbbe61bac3f"
+        },
+        {
+          "bytes": 0,
+          "path": "generated/t38_1480/fixed/dev_EN_c/frontier/native.json.entry.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 11814990,
+          "path": "generated/t38_1480/fixed/dev_EN_c/frontier/native.json.expansions.jsonl",
+          "sha256": "01e44c200627f5b736166e330cdba7ac36506ba85577bafe13ac1c1fca3a245c"
+        },
+        {
+          "bytes": 144,
+          "path": "generated/t38_1480/fixed/dev_EN_c/frontier/native.json.observation.json",
+          "sha256": "0ed6c9d738a67c560a45b5075b4fa89001fae0b88addbdc8a22d0b36416925d1"
+        },
+        {
+          "bytes": 0,
+          "path": "generated/t38_1480/fixed/dev_EN_c/frontier/native.json.texts.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  },
+  "free_bytes": 53657600000,
+  "remaining_seconds": 3990.4214317313163,
+  "utc": "2026-11-19T22:23:22.563249+00:00"
+}
