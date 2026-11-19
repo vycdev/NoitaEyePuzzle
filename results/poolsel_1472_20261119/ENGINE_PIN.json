@@ -1,0 +1,136 @@
+{
+  "build": {
+    "binary": {
+      "bytes": 461544,
+      "path": "generated/ps1472/build/root_export",
+      "sha256": "754fbafcb78d1cf190383e89aefe109b6cfecd2c724135058f9dde928c796a75"
+    },
+    "compile": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts",
+        "-c",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/ps1472/build/root_export.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/ps1472/build/root_export.o"
+      ],
+      "awake_seconds": 19.332228832994588,
+      "cap_seconds": 120,
+      "free_bytes": 92160000000,
+      "launched_utc": "2026-11-19T14:44:29.149895+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ps1472/build/compact_root_compile/log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 326008832,
+      "pid": 51404,
+      "reaped": true,
+      "returncode": 0,
+      "rss": {
+        "bytes": 847,
+        "path": "generated/ps1472/build/compact_root_compile/rss.json",
+        "sha256": "01d8470c43131ae9d3306c6f230cdd1e7a72bb637c1819645266c4957af1d086"
+      },
+      "watchdog": null
+    },
+    "link": {
+      "argv": [
+        "clang++",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/ps1472/build/root_export.o",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/ps1472/build/root_export"
+      ],
+      "awake_seconds": 0.16776616591960192,
+      "cap_seconds": 30,
+      "free_bytes": 92160000000,
+      "launched_utc": "2026-11-19T14:44:48.486973+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ps1472/build/compact_root_link/log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 40304640,
+      "pid": 51436,
+      "reaped": true,
+      "returncode": 0,
+      "rss": {
+        "bytes": 86,
+        "path": "generated/ps1472/build/compact_root_link/rss.json",
+        "sha256": "6aa87d4c92307ff7363f1dd96b1a41851de735bcd12c2e75818d8351c5125d23"
+      },
+      "watchdog": null
+    },
+    "source": {
+      "bytes": 36729,
+      "path": "generated/ps1472/build/root_export.cpp",
+      "sha256": "9311af51ddbf9a4c9ecc2fdde55a55569619152c3fdd0e47749f4bd1c412ad99"
+    }
+  },
+  "implementation": [
+    {
+      "bytes": 1211,
+      "path": "scripts/cl1466_engine.py",
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "bytes": 13063,
+      "path": "scripts/cl1466_lean.py",
+      "sha256": "7982ec084a512354d644dc212e8c216db4301480795256017f38e7351ddb82d4"
+    },
+    {
+      "bytes": 11129,
+      "path": "scripts/cs1464_engine.py",
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "bytes": 4204,
+      "path": "scripts/lf1458_family.py",
+      "sha256": "7b6484527978a60854e125661cf53a11c1a314de1b0648d822b0d13b77951826"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5193,
+      "path": "scripts/sc1409_replay_io.py",
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 29838,
+      "path": "scripts/nm1399_run.py",
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 20246,
+      "path": "scripts/cg1426_pool.py",
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    }
+  ],
+  "numpy": "2.5.4",
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "python_sat": "1.9.dev17",
+  "revision": "2c8154cd2226b274379c4ce506517850df081af2",
+  "root_upstream_source": {
+    "bytes": 36729,
+    "path": "generated/cl1466/root_export.cpp",
+    "sha256": "9311af51ddbf9a4c9ecc2fdde55a55569619152c3fdd0e47749f4bd1c412ad99"
+  },
+  "subject": "Report CLAUSELEAN recovery and memory watchdog comparisons"
+}
