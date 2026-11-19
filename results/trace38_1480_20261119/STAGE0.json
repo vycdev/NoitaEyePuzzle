@@ -1,0 +1,57 @@
+{
+  "awake_seconds": 740.8915337686194,
+  "free_bytes": 73728000000,
+  "parity": {
+    "bytes": 4633,
+    "path": "results/trace38_1480_20261119/STAGE0_PARITY.json",
+    "sha256": "e9e8782a78bdaf25f1ef26b5de0668a661032a4d177a3d3f1a7132d6e9a6a99d"
+  },
+  "regression": {
+    "C1": "guarded R0",
+    "C1_P": {
+      "correct": 1027,
+      "exact_messages": 9,
+      "residuals": [],
+      "residuals_certified": 0,
+      "text_sha256": "4f82f0c1b9d35a6d9a0aa48197818b563bfffa510edef5d2299ff077f6534233"
+    },
+    "certificate_stream": {
+      "bytes": 20460112,
+      "path": "generated/t38_1480/stage0/regression/en1/frontier/native.json.alltexts.jsonl",
+      "sha256": "6c244ff1dbbcfbc3fac80a4b6e7b0cbfc0e54bc6b12023a8e67893768699f64a"
+    },
+    "child": {
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/t38_1480/build/trace",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en1/input.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/t38_1480/stage0/regression/en1/frontier/native.json",
+        "--reader-layout",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en1/readers.txt",
+        "--entry"
+      ],
+      "awake_seconds": 519.8424669579836,
+      "cap_seconds": 1203,
+      "free_bytes": 73728000000,
+      "launched_utc": "2026-11-19T19:33:31.733919+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/t38_1480/stage0/regression/en1/frontier/log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 480149504,
+      "reaped": true,
+      "returncode": 0,
+      "rss": {
+        "bytes": 22488,
+        "path": "generated/t38_1480/stage0/regression/en1/frontier/rss.json",
+        "sha256": "0dbfc3b9e5b7095210c35c0838aab43a8831f02de1c753adace93cb09c4617b4"
+      },
+      "watchdog": null
+    },
+    "count": 4013,
+    "identical_required": true
+  },
+  "remaining_seconds": 13659.10846623138,
+  "status": "PASS",
+  "utc": "2026-11-19T19:42:13.892799+00:00"
+}

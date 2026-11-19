@@ -1,0 +1,163 @@
+{
+  "awake_seconds": 5467.905371643603,
+  "binary": {
+    "bytes": 176376,
+    "path": "generated/t38_1480/build/hidden_rank",
+    "sha256": "ebcd94331af4b1efc841468677e68bd2227aa6bd6be4c9c114d82b47fa0c0d5a"
+  },
+  "build": {
+    "argv": [
+      "/usr/bin/clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations",
+      "-I",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/t38_1480/build/hidden_rank.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/t38_1480/build/hidden_rank"
+    ],
+    "awake_seconds": 9.643595166038722,
+    "cap_seconds": 85,
+    "free_bytes": 56524800000,
+    "launched_utc": "2026-11-19T20:48:05.918873+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/t38_1480/build/hidden_rank_compile/log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 204259328,
+    "reaped": true,
+    "returncode": 0,
+    "rss": {
+      "bytes": 463,
+      "path": "generated/t38_1480/build/hidden_rank_compile/rss.json",
+      "sha256": "35eee95d03c5c47c3d67bd23b0853cc6b04d68f1211217b3e434e9af19d52052"
+    },
+    "watchdog": null
+  },
+  "config": {
+    "cards": 29,
+    "crib": "3/8",
+    "known": 385,
+    "law": "L1249",
+    "readers": "supplied floor"
+  },
+  "description": "Break ties on unscored frontier states by the mean log probability of the first hidden letter across messages. At the last known trajectory state, union the possible positions of the first hidden card through the inverse of the last known move, keep reader sites, and average their frozen five-gram probabilities. Empty support sorts last. The score uses existing propagated domains and is quantized at 512 units per nat.",
+  "development": [
+    "dev_EN_a",
+    "dev_EN_c",
+    "dev_en1",
+    "dev_fi0"
+  ],
+  "diagnostic": {
+    "bytes": 25543,
+    "path": "results/trace38_1480_20261119/TRACE_DIAGNOSIS.json",
+    "sha256": "4fa9ba91d9aba1629d7dd16d51f8e2390074174976f94d3cb759b88803fd2235"
+  },
+  "exact_messages": 9,
+  "exhaustive_toys": 24,
+  "fixed_source": {
+    "bytes": 37695,
+    "path": "generated/t38_1480/build/hidden_rank.cpp",
+    "sha256": "d828e287ad0dbd22314d638bc575cba6338bbfd2e874cf4efeef50ec5f583152"
+  },
+  "flags": [
+    "--rank-hidden"
+  ],
+  "free_bytes": 56524800000,
+  "frontier_cap": 1200,
+  "implementation": [
+    {
+      "bytes": 4456,
+      "path": "scripts/t38_1480_build.py",
+      "sha256": "17ea853a55dc4011683ece66bed287ed9de67f362592492f13f8beda6cacfb55"
+    },
+    {
+      "bytes": 2731,
+      "path": "scripts/t38_1480_close.py",
+      "sha256": "cda741f162db7884a86c03f9fa57f70a6f295a1f1ab3e1a69a5bb660a2b09b8d"
+    },
+    {
+      "bytes": 3374,
+      "path": "scripts/t38_1480_eval.py",
+      "sha256": "f51f17713771995596bfb687fd89c3e55b94c3f793994205b877e18c91e4fd6f"
+    },
+    {
+      "bytes": 4520,
+      "path": "scripts/t38_1480_fix.py",
+      "sha256": "11aff42d95e349716efef2e59040599351a541292f763942b24974b5a45c5733"
+    },
+    {
+      "bytes": 2211,
+      "path": "scripts/t38_1480_hidden.h",
+      "sha256": "1efaa14cd2a68f21479bc143032c8ad90c81660bc37ac648d1709b17ed3e3219"
+    },
+    {
+      "bytes": 2171,
+      "path": "scripts/t38_1480_offline.cpp",
+      "sha256": "ec9f167593a56ec059f1f5067a68d84b19ae5d19888aac4ab9ae86fb261e098a"
+    },
+    {
+      "bytes": 6657,
+      "path": "scripts/t38_1480_opened.py",
+      "sha256": "a697204ba234076e9c78b034da8be388ee6d6b3fa3309ec3f7b756219f4312c2"
+    },
+    {
+      "bytes": 6442,
+      "path": "scripts/t38_1480_run.py",
+      "sha256": "817304b2fb60507fd4c17f0a95d9b60892636895dcc409869b5c73ac721503e4"
+    },
+    {
+      "bytes": 17435,
+      "path": "scripts/t38_1480_trace.py",
+      "sha256": "2d32795ad65c64fba93a07086110eb6c55430df8676844750381ed0564946e4b"
+    }
+  ],
+  "launch_disk_floor_bytes": 6442450944,
+  "max_proofs": 3,
+  "max_workers": 2,
+  "minimum_correct": 1007,
+  "no_answers_in_solver": true,
+  "no_archived_seeds": true,
+  "nulls": [
+    "null_en",
+    "null_fi"
+  ],
+  "opened": [
+    "opened_en0",
+    "opened_en1",
+    "opened_fi0",
+    "opened_fi1"
+  ],
+  "proof_cap": 600,
+  "queue_rule": "The first-hidden rank precedes the depth and serial tiebreaks only within the group of states that have read zero hidden letters.",
+  "regression_case": "1474 en1 at 7/16, exact",
+  "remaining_seconds": 8932.094628356397,
+  "required_per_set": 3,
+  "required_silent_nulls": 2,
+  "root_proof_seconds": 90,
+  "same_intake": {
+    "bytes": 60745,
+    "path": "results/frontier38_1477_20261119/OPENED_INTAKE.json",
+    "sha256": "562c7d941b05203559acef544976334d8e82ad896a64049e71a966f9b6547579"
+  },
+  "selector": {
+    "bytes": 4847,
+    "path": "results/proofsel_1474_20261119/FREEZE.json",
+    "sha256": "8a09ce6d6be991904258239b60717bc48b20026ec7c032a8f4ff3ce7c13fe687"
+  },
+  "selector_root": {
+    "bytes": 461544,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cl1466/root_export",
+    "sha256": "754fbafcb78d1cf190383e89aefe109b6cfecd2c724135058f9dde928c796a75"
+  },
+  "stage1": {
+    "bytes": 30717,
+    "path": "results/trace38_1480_20261119/STAGE1.json",
+    "sha256": "349613c44ddc059dace175ee4860db47807c5f704fa8f8976bebbdf121eb4559"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-19T21:01:00.904819+00:00",
+  "watchdog_bytes": 4294967296
+}
