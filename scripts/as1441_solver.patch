@@ -1,0 +1,137 @@
+--- generated/nc1393/fast.cpp
++++ generated/as1441/fast.cpp
+@@ -14,6 +14,7 @@
+ #include <string>
+ #include <vector>
+ #include "nc1393_fast.h"
++#include "as1441_order.h"
+ #include <set>
+ #include <memory>
+ #include <tuple>
+@@ -30,6 +31,9 @@
+ struct Stop{};
+ struct Solver{
+  bool rowcomplete=false, use_dfs=false, retainall=false;
++ AgeMode age_mode=AgeMode::off;
++ uint64_t side_pops=0, planted_pops=0, last_planted_node=0;
++ int discrepancy_budget=0, deepest_planted=-1;
+  uint64_t scored_enqueues=0,scored_characters=0,branch_nodes=0,propagated_children=0;
+  vector<int> legalrows(int x){vector<int> rows;for(int j=0;j<int(catalogue[x].size());++j){const auto&row=catalogue[x][j];bool ok=true;for(int r=0;r<n;++r)if(!(d[ix(x,r)]&(Mask(1)<<((row[r]+1)%n)))){ok=false;break;}if(ok)rows.push_back(j);}return rows;}
+  bool setrow(int x,int j){for(int r=0;r<n;++r)if(!assign(x,r,(catalogue[x][j][r]+1)%n))return false;return true;}
+@@ -280,6 +284,12 @@
+  vector<int> key(){vector<int>k;for(int j=0;j<a+1;++j)for(int r=0;r<n;++r)k.push_back(bit(d[ix(j,r)]));return k;}
+  void output(){
+   observation_summary();
++  if(age_mode!=AgeMode::off){
++   ofstream schedule(out+".schedule.json");
++   schedule<<"{\"side_pops\":"<<side_pops<<",\"discrepancy_budget\":"<<discrepancy_budget
++           <<",\"planted_pops\":"<<planted_pops<<",\"deepest_planted\":"<<deepest_planted
++           <<",\"last_planted_node\":"<<last_planted_node<<"}\n";
++  }
+   savecertificates();
+   string temp=out+".tmp";ofstream o(temp);o.precision(17);struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
+   o<<"{\"scored_enqueues\":"<<scored_enqueues<<",\"scored_characters\":"<<scored_characters<<",\"branch_nodes\":"<<branch_nodes<<",\"propagated_children\":"<<propagated_children<<",\"first_prune_depth\":"<<first_prune_depth<<",\"first_discarded_depth\":"<<first_discarded_depth<<",\"first_prune_seconds\":"<<first_prune_seconds<<",\"frontier_cap\":"<<frontier_cap<<",\"frontier_peak\":"<<frontier_peak<<",\"beam_pruned\":"<<beam_pruned<<",\"enqueued\":"<<enqueued<<",\"expanded\":"<<expanded<<",\"distinct_texts\":"<<seen_text.size()<<",\"partial_text_revisits\":"<<partial_text_revisits<<",\"invalid_suffixes\":"<<invalid_suffixes<<",\"trace_queries\":"<<trace_queries<<",\"status\":\""<<status<<"\",\"elapsed_seconds\":"<<elapsed()<<",\"root_seconds\":"<<rootseconds<<",\"root_complete\":"<<(rootdone?"true":"false")<<",\"root_consistent\":"<<(rootok?"true":"false")<<",\"root_fixed\":"<<rootfixed<<",\"best_search_fixed\":"<<bestfixed<<",\"nodes\":"<<nodes<<",\"failures\":"<<fails<<",\"propagator_operations\":"<<propops<<",\"restarts\":"<<restart_count<<",\"maximum_depth\":"<<maxdepth<<",\"peak_trail_entries\":"<<peaktrail<<",\"peak_rss_bytes\":"<<ru.ru_maxrss<<",\"solutions\":[";
+@@ -418,7 +428,8 @@
+    }
+   }return bv;
+  }
+- struct BeamState{vector<Mask> domains;double priority;int decided,depth;uint64_t serial;bool truth=false;int subtree=-1;};
++ struct BeamState{vector<Mask> domains;double priority;int decided,depth;uint64_t serial;bool truth=false;uint16_t discrepancy=0;int subtree=-1;};
++ static_assert(sizeof(BeamState)==56, "preserve frozen beam memory accounting");
+  struct BeamLess{bool operator()(const shared_ptr<BeamState>& x,const shared_ptr<BeamState>& y)const{
+   return make_tuple(x->priority,x->decided,x->depth,UINT64_MAX-x->serial)<make_tuple(y->priority,y->decided,y->depth,UINT64_MAX-y->serial);
+  }};
+@@ -426,20 +437,27 @@
+  vector<uint64_t> subtree_expanded;
+  void best_first(){
+   multiset<shared_ptr<BeamState>,BeamLess> frontier;
++  AgeOrder<decltype(frontier)> order(age_mode);
++  auto erase=[&](auto it){
++   order.remove(*it);
++   frontier.erase(it);
++  };
+   int unknown=0;for(const auto&row:knowntext)for(int x:row)unknown+=x<0;
+   size_t estimated_state_bytes=d.size()*sizeof(Mask)+sizeof(BeamState)+128;
+   frontier_cap=beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0;
+-  auto enqueue=[&](int depth,int subtree){
+-   Partial p=partial();if(p.bad){++invalid_suffixes;return;}
++  auto enqueue=[&](int depth,int subtree,int discrepancy){
++   Partial p=partial();if(p.bad){++invalid_suffixes;return false;}
+    scored_enqueues+=p.decided>0;scored_characters+=p.decided;
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+-   st->truth=truthcompatible();st->subtree=subtree;
++   st->truth=truthcompatible();st->subtree=subtree;st->discrepancy=discrepancy;
+    st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
++   order.insert(st);
+    frontier.insert(std::move(st));
+-   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
++   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;erase(frontier.begin());++beam_pruned;}
+    frontier_peak=max(frontier_peak,frontier.size());
++   return true;
+   };
+-  enqueue(0,-1);
++  enqueue(0,-1,0);
+   while(!frontier.empty()){
+    if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
+    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
+@@ -455,7 +473,15 @@
+      if(used<count){count=used;it=prev(ri.base());}
+     }
+    }
+-   auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   it=order.select(frontier,it,expanded+1);
++   side_pops=order.side_pops;
++   discrepancy_budget=order.budget;
++   auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   if(age_mode!=AgeMode::off&&st->truth){
++    ++planted_pops;
++    last_planted_node=expanded+1;
++    deepest_planted=max(deepest_planted,depth);
++   }
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+    int bv=prefix_choice();
+@@ -472,14 +498,23 @@
+    if(bp<a&&support<n&&(opts&(Mask(1)<<baseline)))y=baseline;
+    size_t mark=trail.size();
+    int legalchildren=0,rowcount=tracker&&bp<a?legalcount(bp):-1;
++   bool offered_first_child=false;
++   auto enqueue_child=[&]{
++    ++legalchildren;
++    // Count from the engine's first child that survives propagation and partial decoding.
++    const int discrepancy=age_mode==AgeMode::lds?st->discrepancy+offered_first_child:0;
++    if(enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree,discrepancy))
++     offered_first_child=true;
++    if(depth==0)subtree_expanded.push_back(0);
++   };
+    if(rowcomplete&&bp<a){
+     auto rows=legalrows(bp);rowcount=rows.size();
+     for(int j:rows){if(elapsed()>=cap)throw Stop();bool ok=setrow(bp,j);
+-     if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;activity[bp]+=1.0;}undo(mark);}
++     if(ok&&propagate()){enqueue_child();}else{++fails;activity[bp]+=1.0;}undo(mark);}
+    }else{
+    for(int arm=0;arm<2;++arm){
+     bool ok=arm==0?reduce(bv,Mask(1)<<y):reduce(bv,full&~(Mask(1)<<y));
+-    if(ok&&propagate()){++legalchildren;enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);if(depth==0)subtree_expanded.push_back(0);}else{++fails;if(bp<a)activity[bp]+=1.0;}
++    if(ok&&propagate()){enqueue_child();}else{++fails;if(bp<a)activity[bp]+=1.0;}
+     undo(mark);
+    }
+    }
+@@ -534,5 +569,16 @@
+ #endif
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;
++  else if(arg=="--schedule"&&j+1<argc){
++   const string mode=argv[++j];
++   if(mode=="OFF")s.age_mode=AgeMode::off;
++   else if(mode=="AGE")s.age_mode=AgeMode::age;
++   else if(mode=="LDS")s.age_mode=AgeMode::lds;
++   else if(mode=="RANDOM")s.age_mode=AgeMode::random;
++   else return 2;
++  }
++  else return 2;
++ }
++ if(s.use_dfs&&s.age_mode!=AgeMode::off)return 2;
+  try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}
