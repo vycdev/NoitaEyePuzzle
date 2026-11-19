@@ -1,0 +1,106 @@
+{
+  "utc": "2026-11-19T14:17:48.772967+00:00",
+  "awake_seconds": 1267.7687431660015,
+  "remaining_seconds": 11332.231243166956,
+  "free_bytes": 92979200000,
+  "status": "PASS",
+  "known": 449,
+  "rss_bytes": 351928320,
+  "peak_rss_bytes": 351928320,
+  "seconds": 7.886636749957688,
+  "counts": {
+    "variables": 227800,
+    "clauses": 1807836,
+    "literals": 5445725
+  },
+  "families": {
+    "key_and_root": {
+      "variables": 1,
+      "clauses": 1,
+      "literals": 1
+    },
+    "name_permutation": {
+      "variables": 2296,
+      "clauses": 4536,
+      "literals": 10528
+    },
+    "move_permutation": {
+      "variables": 57425,
+      "clauses": 113414,
+      "literals": 263190
+    },
+    "move_support": {
+      "variables": 1559,
+      "clauses": 3688,
+      "literals": 8301
+    },
+    "prefix_deck": {
+      "variables": 41200,
+      "clauses": 23672,
+      "literals": 118360
+    },
+    "prefix_transport": {
+      "variables": 99980,
+      "clauses": 1336760,
+      "literals": 4245320
+    },
+    "move_factorization": {
+      "variables": 21607,
+      "clauses": 293707,
+      "literals": 699850
+    },
+    "emissions": {
+      "variables": 477,
+      "clauses": 1908,
+      "literals": 4035
+    },
+    "suffix_transport": {
+      "variables": 3255,
+      "clauses": 30150,
+      "literals": 96140
+    }
+  },
+  "topology": {
+    "prefix_decks": 313,
+    "prefix_states": 332,
+    "prefix_links": 312,
+    "compact_swap_links": 319,
+    "emissions": 349,
+    "collapsed_suffix_links": 2,
+    "suffix_links": 7
+  },
+  "child": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/w4c1471_checks.py",
+      "profile",
+      "generated/w4c1471/inputs/profile_en1.json",
+      "generated/w4c1471/inputs/profile_en1.root.json",
+      "generated/w4c1471/outputs/load_profile.json"
+    ],
+    "launched_utc": "2026-11-19T14:17:37.917959+00:00",
+    "free_bytes_before": 92979200000,
+    "budget_seconds": 120,
+    "awake_seconds": 10.849043541005813,
+    "watchdog": null,
+    "peak_rss_bytes": 351928320,
+    "returncode": 0,
+    "reaped": true,
+    "rss_trace": {
+      "path": "generated/w4c1471/outputs/load_profile.rss.json",
+      "bytes": 490,
+      "sha256": "91de58f966df4c51b4a0959369b1d6aab7a85825b2ef34a77db2224c47f1543f"
+    },
+    "log": {
+      "path": "generated/w4c1471/outputs/load_profile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "output": {
+    "path": "generated/w4c1471/outputs/load_profile.json",
+    "bytes": 1377,
+    "sha256": "c3e4239e05bec9ce0c51e3f7e36a80d2aa1616cb4d42f4d3fcf8d7888a3b28a1"
+  }
+}

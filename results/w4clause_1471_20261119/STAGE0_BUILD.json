@@ -1,0 +1,102 @@
+{
+  "utc": "2026-11-19T13:58:47.109398+00:00",
+  "awake_seconds": 126.10893225006294,
+  "remaining_seconds": 12473.891061916947,
+  "free_bytes": 92979200000,
+  "status": "PASS",
+  "root": {
+    "path": "generated/w4c1471/inputs/replay.root.json",
+    "bytes": 100777,
+    "sha256": "c3a179d3a1a3db8ab3bf6e9020e01ea213a814384da619f0eb8e12a930a5500d"
+  },
+  "native_source": {
+    "path": "generated/w4c1471/root_legacy.cpp",
+    "bytes": 36729,
+    "sha256": "9311af51ddbf9a4c9ecc2fdde55a55569619152c3fdd0e47749f4bd1c412ad99"
+  },
+  "compile": {
+    "command": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations",
+      "-I",
+      "scripts",
+      "-c",
+      "generated/w4c1471/root_legacy.cpp",
+      "-o",
+      "generated/w4c1471/root_legacy.o"
+    ],
+    "launched_utc": "2026-11-19T13:58:26.682846+00:00",
+    "free_bytes_before": 92979200000,
+    "budget_seconds": 90,
+    "awake_seconds": 19.522439084015787,
+    "watchdog": null,
+    "peak_rss_bytes": 326565888,
+    "returncode": 0,
+    "reaped": true,
+    "rss_trace": {
+      "path": "generated/w4c1471/outputs/compile_legacy.rss.json",
+      "bytes": 753,
+      "sha256": "782b2fbdc6dd8d535f240b0e856dcd7ae706bd6a82ad1fc6ae2081525edc22d5"
+    },
+    "log": {
+      "path": "generated/w4c1471/outputs/compile_legacy.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "link": {
+    "command": [
+      "clang++",
+      "generated/w4c1471/root_legacy.o",
+      "-o",
+      "generated/w4c1471/root_legacy"
+    ],
+    "launched_utc": "2026-11-19T13:58:46.209233+00:00",
+    "free_bytes_before": 92979200000,
+    "budget_seconds": 30,
+    "awake_seconds": 0.31901470804587007,
+    "watchdog": null,
+    "peak_rss_bytes": 40271872,
+    "returncode": 0,
+    "reaped": true,
+    "rss_trace": {
+      "path": "generated/w4c1471/outputs/link_legacy.rss.json",
+      "bytes": 46,
+      "sha256": "7ced569e884e5008d9c42a88d8e682f812085c1570c5fcf33ecd2c2e2e39b329"
+    },
+    "log": {
+      "path": "generated/w4c1471/outputs/link_legacy.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "root_child": {
+    "command": [
+      "generated/w4c1471/root_legacy",
+      "generated/cl1466/inputs/en1.root.txt",
+      "generated/w4c1471/inputs/replay.root.json",
+      "root",
+      "generated/cl1466/inputs/en1.readers.txt"
+    ],
+    "launched_utc": "2026-11-19T13:58:46.531207+00:00",
+    "free_bytes_before": 92979200000,
+    "budget_seconds": 90,
+    "awake_seconds": 0.5692128749797121,
+    "watchdog": null,
+    "peak_rss_bytes": 127631360,
+    "returncode": 0,
+    "reaped": true,
+    "rss_trace": {
+      "path": "generated/w4c1471/outputs/root_replay.rss.json",
+      "bytes": 44,
+      "sha256": "7ad1bdb61aa0d6be5c82fdab71fcdcdd2c46763a292b2ef351c0a41f862c5c4a"
+    },
+    "log": {
+      "path": "generated/w4c1471/outputs/root_replay.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
