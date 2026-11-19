@@ -25,8 +25,7 @@ class OwnedChild(engine.Child):
     def __init__(self, job):
         super().__init__(job)
         try:
-            self.launch["pid"] = self.proc.pid
-            write(job.directory / "launch.json", self.launch)
+            write(job.directory / "launch.json", dict(self.launch, pid=self.proc.pid))
         except BaseException:
             self.stop()
             raise

@@ -1,0 +1,98 @@
+{
+  "acceptance": {
+    "features": "Weighted order-four mean, worst/second-worst/median message, minimum message regret to the pool\u2019s per-message best, score gap to best other candidate, gap to strongest candidate more than 20 letters away, distance to top-20 consensus, fourth neighbour distance and top-20 maximum distance.",
+    "fit": "Keep only cuts accepting zero wrong labelled views. Greedily cover most full 7/16 positives, then most source lineages, then fewer cuts, then string order. Learn each of the four guards once from these views.",
+    "grid": {
+      "average": [
+        -3.5,
+        0.025
+      ],
+      "consensus": [
+        -100,
+        2
+      ],
+      "envelope": [
+        -4.0,
+        0.05
+      ],
+      "gap": [
+        0,
+        0.001
+      ],
+      "median": [
+        -3.75,
+        0.05
+      ],
+      "nearest": [
+        -100,
+        2
+      ],
+      "second": [
+        -4.75,
+        0.05
+      ],
+      "separate": [
+        0,
+        0.005
+      ],
+      "spread": [
+        -170,
+        5
+      ],
+      "worst": [
+        -5.5,
+        0.075
+      ]
+    },
+    "max_clauses": 3,
+    "rule": "A singleton and a larger pool use disjoint clauses. Each clause uses one or two monotone grid cuts and requires at least one absolute order-four summary. Singleton cuts are absolute only."
+  },
+  "agreement": {
+    "distant_radius": 20,
+    "neighbour_count": 4,
+    "ties": "First encounter for score ties, ranked-order mode tie and nearest-consensus tie.",
+    "top_count": 20
+  },
+  "archive_receipt": {
+    "bytes": 116721,
+    "path": "results/poolsel_1472_20261119/STAGE0.json",
+    "sha256": "457f9d3a060e7bda92b76b10c39f70a24253d31b280ef00576f042e105aa7c1a"
+  },
+  "dev": {
+    "acceptance": "Zero wrong picks across every view and at least as many full 7/16 passes as C1.",
+    "baseline": "Unchanged C1, original and truth-removed.",
+    "choice": "Most full 7/16 passes, then most lineages passed, then fewest clauses, then registered order. Freeze nothing if no candidate is eligible.",
+    "coverage": "Repeated cutoffs and reused plants are reported as archive views. Source lineages are a tie-break only. Calibration and its stress views share source data.",
+    "stage1470": "No 1470 pool read or fit until after the C2 commit. Labels used only offline for guard calibration and grading.",
+    "views": "All named certified archive views plus a truth-removed version of every 7/16 view. Remove every certificate at 1007 or more before recomputing any features or C1. All picks on nulls and truth-removed views count wrong."
+  },
+  "implementation": [
+    {
+      "bytes": 6022,
+      "path": "scripts/ps1472_selector.py",
+      "sha256": "d1cd2e012d36f7044c2c7316b633fa443fe9f6033aa0e69e53e241654ddcf96a"
+    },
+    {
+      "bytes": 9462,
+      "path": "scripts/ps1472_pool.py",
+      "sha256": "b8bd876b894f380bcb72d6443824a3d732eec5e1a257f7342d006065485b8ef6"
+    },
+    {
+      "bytes": 11452,
+      "path": "scripts/ps1472_dev.py",
+      "sha256": "b8c8eff65818b1372bb330c41f3d2c9ebea6ab30df9ce91641a5c9be37bf8ae2"
+    }
+  ],
+  "names": [
+    "mean",
+    "balance",
+    "consensus",
+    "neighbours"
+  ],
+  "rankers": {
+    "balance": "Highest weighted order-four suffix mean plus .12 times the mean of its two weakest messages.",
+    "consensus": "Nearest certificate to the column modes of the top twenty by weighted order-four mean.",
+    "mean": "Highest weighted order-four suffix mean.",
+    "neighbours": "Highest top-twenty weighted order-four mean minus .002 per differing letter to its fourth nearest top-twenty neighbour, or furthest for a smaller set."
+  }
+}

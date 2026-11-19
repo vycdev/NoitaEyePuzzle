@@ -35,6 +35,7 @@ class Archive:
     lineage: str
     pins: list
     metadata_only: int = 0
+    alias: str | None = None
 
 
 def lines(path, tolerate_partial=False):
@@ -85,7 +86,8 @@ def native_entries(label, metadata, retained, cutoff):
     ensure([row["rank"] for row in rows] == list(range(1, len(rows) + 1)),
            f"{label}: the archived cutoff is not an ordinal prefix")
     if any(row["rank"] not in present for row in rows):
-        runs = load(OUT / "STAGE0_REFILL.json")["runs"]
+        final = OUT / "STAGE0_REFILL.json"
+        runs = load(final)["runs"] if final.exists() else load(OUT / "REFILL_PROGRESS.json")
         job = runs[label]
         ensure(job["complete"], f"{label}: full replay only matched {job['matched']}/{job['expected']}")
         assert job["expected"] >= len(rows)
@@ -106,27 +108,33 @@ def gate_pools():
         case = item["case"]
         root = use(item["file"])
         seal = load(root)
-        key = inputs[case]["answer"]
+        key = inputs[case].get("answer")
         packet, truth = read_packet(inputs[case]["input"]), read_truth(key)
         meta = next((use(spec) for spec in seal["files"] if spec["path"].endswith(".certificates.jsonl")), None)
         kept = [use(spec) for spec in seal["files"] if spec["path"].endswith(".texts.jsonl")]
+        prior_counts = {}
         for row, frozen in zip(grade[case], seal["evaluations"], strict=True):
             ensure(row["r2"] == frozen["r2"] and row["certificates"] == frozen["certificates"],
                    f"Published floor grade differs for {case}")
-            expected = dict(frozen["selected"], correct=row["correct"]) if frozen["selected"] else None
+            expected = dict(frozen["selected"], correct=row["correct"]) if frozen.get("selected") else None
             if expected is not None:
                 expected["residual_positions"] = row["residual_positions"]
             label = f"1412_{case}_{row['seconds']}"
-            yield Archive(label, packet, truth,
+            alias = prior_counts.setdefault(row["certificates"], label)
+            same_prefix = alias != label
+            yield Archive(label, packet, truth, [] if same_prefix else
                           native_entries(f"1412_{case}", meta, kept, row["seconds"]), expected,
                           "R2" if expected else None, row["certificates"], "7/16", f"1412_{case}",
-                          [pin(grade_path), item["file"], inputs[case]["input"], *([key] if key else [])])
+                          [pin(grade_path), item["file"], inputs[case]["input"], *([key] if key else [])],
+                          alias=alias if same_prefix else None)
 
 
 def style_pools():
     from se1468_prepare import answer_commitment, make_plant
     from fg1389_run import model_source
 
+    refill_finished = (OUT / "STAGE0_REFILL.json").exists()
+    available = set() if refill_finished else set(load(OUT / "REFILL_PROGRESS.json"))
     for revision, directory, output_file, grade_file, cutoff in (
         (1465, VERSE, "PILOT_SEAL", "STAGE2", 600),
         (1465, VERSE, "PANEL_SEAL", "STAGE3", 1200),
@@ -141,6 +149,10 @@ def style_pools():
             ensure(case in ("en0", "en1", "null_en0") if revision == 1468 else
                    case in ("fi0", "fi1", "fi2", "fi3", "null_fi"), "Unopened style case")
             info, reference = seal[case], inputs[case]
+            label = f"{revision}_{info['tag']}"
+            if (not refill_finished and label not in available
+                    and any(spec["path"].endswith(".certificates.jsonl") for spec in info["outputs"])):
+                continue
             input_file = info["input"]
             packet = read_packet(input_file)
             if case.startswith("null"):
@@ -159,7 +171,6 @@ def style_pools():
             metadata = next((use(spec) for spec in info["outputs"]
                              if spec["path"].endswith(".certificates.jsonl")), None)
             kept = [use(spec) for spec in info["outputs"] if spec["path"].endswith(".texts.jsonl")]
-            label = f"{revision}_{info['tag']}"
             if revision == 1465:
                 summary = row["selection"]
                 count, pick, route = (summary[k] for k in ("eligible_distinct", "C1", "C1_source"))
@@ -333,10 +344,14 @@ def same_decision(archive, pool, truth):
         for key in ("equivalent_differences", "residual_positions"):
             if key in actual:
                 actual[key] = None
-    encode = lambda row: json.dumps(row, sort_keys=True, separators=(",", ":")).encode()
-    ensure(encode(actual) == encode(expected), f"{archive.label}: archived C1 bytes differ: {actual} != {expected}")
+    ensure(decision_bytes(actual) == decision_bytes(expected),
+           f"{archive.label}: archived C1 bytes differ: {actual} != {expected}")
     return dict(text_sha256=picked["text_sha256"], correct=picked["correct"], route=route,
-                comparison_sha256=sha256(encode(actual)).hexdigest())
+                comparison_sha256=sha256(decision_bytes(actual)).hexdigest())
+
+
+def decision_bytes(row):
+    return json.dumps(row, sort_keys=True, separators=(",", ":")).encode()
 
 
 def save(archive):
@@ -347,6 +362,19 @@ def save(archive):
     result_path = CACHE / f"{label}.json"
     if result_path.is_file():
         return load(result_path)
+    if archive.alias:
+        base = load(CACHE / f"{archive.alias}.json")
+        expected = archive.expected
+        if expected is not None:
+            ensure(base["C1"]["comparison_sha256"] == sha256(decision_bytes(expected)).hexdigest()
+                   and base["C1"]["route"] == archive.route, f"{label}: repeated-cutoff C1 bytes differ")
+        else:
+            ensure(base["C1"] is None, f"{label}: repeated-cutoff C1 abstention differs")
+        row = dict(base, label=label, reencrypted_certificates=0, reused_witness_prefix=archive.alias,
+                   source_pins=archive.pins)
+        write(result_path, row)
+        print(label, "verified equal cutoff prefix", archive.alias, flush=True)
+        return row
     pool, truth, replays = build_pool(archive.packet, archive.entries, archive.truth)
     ensure(len(pool.records) == archive.count, f"{label}: pool count changed {len(pool.records)} != {archive.count}")
     check = same_decision(archive, pool, truth)
@@ -373,6 +401,9 @@ def inventory(groups):
 
 def close():
     rows = [load(path) for path in sorted(CACHE.glob("*.json"))]
+    ensure(load(OUT / "STAGE0_REFILL.json")["complete"] == 9
+           and sum(row["label"].startswith(("1412_", "1465_", "1468_")) for row in rows) == 30,
+           "Opened witness reconstruction or grading is still pending")
     ensure(all(row["C1_exact_decision_replay"] for row in rows), "Incomplete C1 replay")
     ensure(len({row["label"] for row in rows}) == len(rows), "Duplicate pool label")
     checkpoint("STAGE0", status="PASS", archives=rows, archive_count=len(rows),

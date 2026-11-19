@@ -62,25 +62,30 @@ def archived_rows(spec):
 
 
 def retained_ordinal(spec, directory):
-    """Salvage a terminal native output from the initial interrupted monitor."""
+    """Salvage a complete verified prefix after an interrupted monitor."""
     native = directory / "native.json"
     meta = directory / "native.json.certificates.jsonl"
     witnesses = directory / "native.json.alltexts.jsonl"
+    samples = directory / "worker/rss.json"
     if not all(path.exists() for path in (native, meta, witnesses)):
         return None
     expected = [native_signature(row) for row in archived_rows(spec)]
     result = load(native)
-    if result["status"] == "CAPPED" or result["distinct_texts"] < len(expected):
+    if not samples.exists() and (result["status"] == "CAPPED" or result["distinct_texts"] < len(expected)):
         return None
     from itertools import islice
 
     with meta.open() as stream:
         actual = [native_signature(row) for row in islice(map(json.loads, stream), len(expected))]
+    if len(actual) < len(expected):
+        return None
     ensure(actual == expected, f"{spec.label}: salvaged ordinal prefix differs")
+    rss = load(samples)[-1][-1] if samples.exists() else result["peak_rss_bytes"]
     return dict(expected=len(expected), matched=len(actual), complete=True,
-                child=None, terminal_native=pin(native), native_peak_rss_bytes=result["peak_rss_bytes"],
+                child=None, terminal_native=pin(native), native_peak_rss_bytes=rss,
                 original_launch=pin(directory / "worker/launch.json"),
-                monitoring_note="Initial group-signal sandbox error. Native terminal receipt and full archived ordinal prefix verified. Kernel reaping and lifetime peak unavailable from the initial controller.",
+                post_wait4_rss=pin(samples) if samples.exists() else None,
+                monitoring_note="Archive controller stopped after native output. Full archived ordinal prefix verified.",
                 witnesses=pin(witnesses), metadata=pin(spec.metadata), source=pin(spec.packet))
 
 
