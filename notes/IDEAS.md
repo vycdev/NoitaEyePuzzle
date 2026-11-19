@@ -1,3 +1,26 @@
+## Daily summary — November 19, 2026, step 1441
+
+We tested two ways to give older guesses another turn on practice messages made for this experiment.
+The small check returned the same answers in every search order.
+The pilot settled on trying guesses in order of how often they depart from the first choice for the larger test.
+The search reached 98 percent on 0 of four practice sets, and the shuffled control yielded no readable text.
+The next step is to test whether reserving space for older guesses keeps the right answer in play.
+
+<!-- BEGIN_AGESCHED_1441 -->
+## Step 1441 · AGESCHED
+
+|Tier 1 ID|Hypothesis and test|Result|
+|---|---|---|
+|1441-ORDER|Give old branches regular turns and compare with discrepancy passes and random turns.|Pilot picked LDS. EN_c / en1 depths and certificates were 18 (0 cert.) / 17 (0 cert.) for AGE and 29 (0 cert.) / 12 (0 cert.) for LDS.|
+|1441-PANEL|Pass C1 on three of four revealed 3/8 prefix plants with a clean shuffle.|NOTHING for the practice threshold. C1 0/4 met 98% with legal exact replay, null clean.|
+
+|Date / step|Solver and settings|Known|Development result|Budget and width|
+|---|---|---|---|---|
+|2026-11-19 / 1441|LDS, L1249, 29 cards, names and moves unknown, supplied readers|3/8 (385/1,027)|C1 0/4 met 98% with legal exact replay, null clean.|2,400 s for EN_c/en1, 1,200 s for EN_a and 1,200 s for fi0, 1,200 s for the null. Effective width 3,911.|
+
+[Report](AGESCHED_20261119.md) · [Receipts](../results/agesched_1441_20261119/)
+<!-- END_AGESCHED_1441 -->
+
 ## Daily summary — November 18, 2026, step 1436
 
 We checked the sealed trial that supplied about seven letters out of every sixteen.
@@ -31250,3 +31273,47 @@ Freeing one message suffix raised the Finnish certificate from 1,005 to 1,012 co
 | The passing 7/16 engine transfers to 3/8 prefixes | At least 3/4 plants at 1,007/1,027 with equivalent text and clean null | Fresh sealed 29-card L1249 panel with 385 known characters, four plants and one matched null, 14,400 s per case | Accepted, verdict pending | Freeze `754c57358`. Both 600 s practice cases had zero certificates and R2 abstained. [Report](FRESHGATE38_20261118.md) |
 
 The frozen engine matched its pins and recovered all 1,027 characters when given the key. The fresh four-case test and matched null are sealed, with the grading steps recorded for lane 3.
+
+# Step 1439 — WIDEMASK43
+
+| ID | Hypothesis | Expected observation | Test | Tier 1 result |
+|---|---|---|---|---|
+| 1439-EXACT | Widened masks preserve puzzle search. | Stock R2 and all legal toy keys agree. | 29-card replay, 24 finite controls, 43-card supplied key and root counts. | PASS |
+| 1439-SCALE | The frozen fg1412 search transfers to 43 cards. | C1 returns 1,007/1,027 or better at 90% and the null abstains. | Frozen practice ladder. | NOTHING. 0/2 C1 passes at 90%, 0/2 at 75%, 0 distinct plant certificates. |
+
+| Date / step | Model | Known | Tracked result | Budget |
+|---|---|---|---|---|
+| 2026-11-18 / 1439 | L1249, 43 cards, fg1412 widened, unknown card names | 90% (920/1,027), 75% (766/1,027) | 0/2 C1 passes at 90%, 0/2 at 75%, 0 distinct plant certificates | 1,800 s per plant, 900 s per null |
+
+The widened solver passed the exactness checks and recovered 0 of 2 90%-known synthetic 43-card texts at the 98% threshold. The capped practice runs recorded 0 distinct plant certificates, and 2 of 2 shuffled-suffix controls were clean.
+
+[Report](../WIDEMASK43_20261118.md) · [Receipts](../../results/widemask43_1439_20261118/)
+
+# BESTTAIL · step 1440
+
+| Hypothesis | Expected observation | Test | Tier 1 result | Numerical receipt |
+| --- | --- | --- | --- | --- |
+| An admissible language-score bound ranks legal suffixes exactly. | Native top 20 matches exhaustive rankings and bounds cover the exact optimum. | Independent seven-card oracle and two completed legacy spans. | PASS on controls | 64 spans, 35 top-20 truncations, 1,340 partial bounds, and both fi0 legacy filling sets matched. [Report](../BESTTAIL_20261119.md) |
+| Best-first search can find or prove a legal message 8 tail fast enough to test scorer choice. | At least one legal filling or closed gap in four frozen pilot releases. | Whole and 32-letter releases on EN_a and fi0, 300 s or 10M pops each. | UNCLEAR, solve time | 0/4 fillings and optima. Whole gaps 0.515090 and 0.302082. The panel and RANDOM were blocked, and C1 abstained on the zero-certificate null. [Pilot](../../results/besttail_1440_20261119/PILOT.json) |
+
+BESTTAIL matched exhaustive rankings on the small cases, and all four full-size pilot releases capped with zero legal fillings and zero proven optima. The pilot rule blocked the panel and RANDOM, and C1 abstained on the saved null.
+
+## Daily summary — November 19, 2026, step 1442
+
+The exact puzzle solver improved the Finnish practice text to 1,011 of 1,027 correct letters, while the English tail searches ran into the memory cap. The selector kept two readable English texts from the saved pools, withheld the Finnish repair and abstained on the null.
+
+<!-- BEGIN_TAILOPT_1442 -->
+## Step 1442 · TAILOPT
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1442-EXACT | Compare CP-SAT's legal suffix set and bigram optimum with brute force on random seven-card spans. | PASS. 48/48 sets and optima match, 2,604 witnesses replay, wrong legal row infeasible. |
+| 1442-PILOT | Rank exactly legal message 8 tails for EN_a and fi0. | UNCLEAR for planted ranks. fi0 returned four certificates on each release, first in 49.84 and 46.41 s. Both EN_a spans hit the 4 GiB watchdog. Neither planted tail appeared. |
+| 1442-PANEL | Reach 98% on three of four synthetic practice plants under C1 with a clean null. | NOTHING for the threshold. C1 2/4, null abstained. fi0 improved 1,005 → 1,011 before selection. SHUFFLED reached 1,009 and also abstained. |
+
+| Date / step | Solver and settings | Known | Practice result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-19 / 1442 | OR-Tools 9.15.6755 and exact L1249 CNF at freeze `7594d3e20` | 385 / 1,027 | C1 2/4 at 98%, no handoff. | 300 s/span, 1,800 s/plant, 4 GiB/worker |
+
+[Report](../TAILOPT_20261119.md) · [Receipts](../../results/tailopt_1442_20261119/)
+<!-- END_TAILOPT_1442 -->

@@ -1,0 +1,303 @@
+{
+  "awake_seconds": 5379.456691333093,
+  "free_bytes": 108544000000,
+  "passed": true,
+  "results": {
+    "pilot_AGE_EN_c": {
+      "beam_pruned": 0,
+      "cap": 600,
+      "case": "EN_c",
+      "certificates": 0,
+      "depth": 18,
+      "expanded": 18607,
+      "frontier_peak": 2119,
+      "input": {
+        "bytes": 14324,
+        "path": "generated/as1441/inputs/pilot_AGE_EN_c.txt",
+        "sha256": "b7bf320a04d8040a50b48178532c39d65477d88cd37b8651bc709a50f4440698"
+      },
+      "mode": "AGE",
+      "nodes_per_second": 31.01142635824516,
+      "schedule": {
+        "deepest_planted": 18,
+        "discrepancy_budget": 0,
+        "last_planted_node": 15656,
+        "planted_pops": 19,
+        "side_pops": 4651
+      },
+      "status": "CAPPED",
+      "timing": {
+        "cap": 618,
+        "launch_free_bytes": 108953600000,
+        "pid": 10550,
+        "returncode": 0,
+        "sampled_peak_rss": 318078976,
+        "seconds": 600.6766163329594,
+        "watchdog": null
+      },
+      "trace": {
+        "depth": 19,
+        "in_flight_possible": true,
+        "last_complete_branch": {
+          "cell": 8,
+          "children": 0,
+          "depth": 66,
+          "inverse": 0,
+          "letter": 14,
+          "node": 18606,
+          "truth": 0
+        },
+        "last_truth_expansion": {
+          "cell": 12,
+          "children": 2,
+          "depth": 18,
+          "inverse": 0,
+          "letter": 4,
+          "node": 15656,
+          "truth": 1
+        },
+        "last_visible": {
+          "depth": 19,
+          "observed_before": 18606,
+          "rank": 1749
+        },
+        "sequence_sha256": "2444c2c65dc07d0ea7321088a7cafef5152879f300da8af9eaf403d1c1ffa3e6",
+        "state": "queued_or_in_flight"
+      }
+    },
+    "pilot_AGE_en1": {
+      "beam_pruned": 0,
+      "cap": 600,
+      "case": "en1",
+      "certificates": 0,
+      "depth": 17,
+      "expanded": 36667,
+      "frontier_peak": 3098,
+      "input": {
+        "bytes": 14377,
+        "path": "generated/as1441/inputs/pilot_AGE_en1.txt",
+        "sha256": "f858edce67f3375fc71536337a56ffc5f56b6fb121fee179ee1db30fe87e8587"
+      },
+      "mode": "AGE",
+      "nodes_per_second": 61.110863428024054,
+      "schedule": {
+        "deepest_planted": 17,
+        "discrepancy_budget": 0,
+        "last_planted_node": 28300,
+        "planted_pops": 18,
+        "side_pops": 9166
+      },
+      "status": "CAPPED",
+      "timing": {
+        "cap": 618,
+        "launch_free_bytes": 108953600000,
+        "pid": 10551,
+        "returncode": 0,
+        "sampled_peak_rss": 398327808,
+        "seconds": 600.6659298340091,
+        "watchdog": null
+      },
+      "trace": {
+        "depth": 18,
+        "in_flight_possible": true,
+        "last_complete_branch": {
+          "cell": 28,
+          "children": 2,
+          "depth": 59,
+          "inverse": 0,
+          "letter": 14,
+          "node": 36666,
+          "truth": 0
+        },
+        "last_truth_expansion": {
+          "cell": 0,
+          "children": 1,
+          "depth": 17,
+          "inverse": 0,
+          "letter": 7,
+          "node": 28300,
+          "truth": 1
+        },
+        "last_visible": {
+          "depth": 18,
+          "observed_before": 36666,
+          "rank": 2655
+        },
+        "sequence_sha256": "867f5c4128110264d7fb0133f9001bcbf064a1af971c9a63e7c4d359fa1009bc",
+        "state": "queued_or_in_flight"
+      }
+    },
+    "pilot_LDS_EN_c": {
+      "beam_pruned": 826,
+      "cap": 600,
+      "case": "EN_c",
+      "certificates": 0,
+      "depth": 29,
+      "expanded": 24649,
+      "frontier_peak": 3911,
+      "input": {
+        "bytes": 14324,
+        "path": "generated/as1441/inputs/pilot_LDS_EN_c.txt",
+        "sha256": "b7bf320a04d8040a50b48178532c39d65477d88cd37b8651bc709a50f4440698"
+      },
+      "mode": "LDS",
+      "nodes_per_second": 41.08097670598002,
+      "schedule": {
+        "deepest_planted": 29,
+        "discrepancy_budget": 4,
+        "last_planted_node": 1663,
+        "planted_pops": 30,
+        "side_pops": 0
+      },
+      "status": "CAPPED",
+      "timing": {
+        "cap": 618,
+        "launch_free_bytes": 108953600000,
+        "pid": 10748,
+        "returncode": 0,
+        "sampled_peak_rss": 465813504,
+        "seconds": 600.1965095829219,
+        "watchdog": null
+      },
+      "trace": {
+        "creation_decision": {
+          "cell": 17,
+          "children": 2,
+          "depth": 29,
+          "inverse": 0,
+          "letter": 8,
+          "node": 1663,
+          "truth": 1
+        },
+        "depth": 30,
+        "eviction_decision": {
+          "cell": 18,
+          "children": 2,
+          "depth": 49,
+          "inverse": 0,
+          "letter": 8,
+          "node": 11435,
+          "truth": 0
+        },
+        "interrupted_eviction": false,
+        "last_complete_branch": {
+          "cell": 26,
+          "children": 1,
+          "depth": 70,
+          "inverse": 0,
+          "letter": 13,
+          "node": 24649,
+          "truth": 0
+        },
+        "last_truth_expansion": {
+          "cell": 17,
+          "children": 2,
+          "depth": 29,
+          "inverse": 0,
+          "letter": 8,
+          "node": 1663,
+          "truth": 1
+        },
+        "last_visible": {
+          "depth": 30,
+          "observed_before": 11435,
+          "rank": 3911
+        },
+        "sequence_sha256": "5b8e807d7a24dedbeceaed18a89a736b311590f9d56ad000a86b67742a9db831",
+        "state": "pruned"
+      }
+    },
+    "pilot_LDS_en1": {
+      "beam_pruned": 4107,
+      "cap": 600,
+      "case": "en1",
+      "certificates": 0,
+      "depth": 12,
+      "expanded": 43961,
+      "frontier_peak": 3911,
+      "input": {
+        "bytes": 14377,
+        "path": "generated/as1441/inputs/pilot_LDS_en1.txt",
+        "sha256": "f858edce67f3375fc71536337a56ffc5f56b6fb121fee179ee1db30fe87e8587"
+      },
+      "mode": "LDS",
+      "nodes_per_second": 73.26703182083286,
+      "schedule": {
+        "deepest_planted": 12,
+        "discrepancy_budget": 6,
+        "last_planted_node": 8422,
+        "planted_pops": 13,
+        "side_pops": 0
+      },
+      "status": "CAPPED",
+      "timing": {
+        "cap": 618,
+        "launch_free_bytes": 108953600000,
+        "pid": 10749,
+        "returncode": 0,
+        "sampled_peak_rss": 465453056,
+        "seconds": 600.1890544169582,
+        "watchdog": null
+      },
+      "trace": {
+        "creation_decision": {
+          "cell": 5,
+          "children": 2,
+          "depth": 12,
+          "inverse": 0,
+          "letter": 4,
+          "node": 8422,
+          "truth": 1
+        },
+        "depth": 13,
+        "eviction_decision": {
+          "cell": 21,
+          "children": 2,
+          "depth": 81,
+          "inverse": 0,
+          "letter": 14,
+          "node": 10240,
+          "truth": 0
+        },
+        "interrupted_eviction": false,
+        "last_complete_branch": {
+          "cell": 8,
+          "children": 0,
+          "depth": 91,
+          "inverse": 0,
+          "letter": 19,
+          "node": 43960,
+          "truth": 0
+        },
+        "last_truth_expansion": {
+          "cell": 5,
+          "children": 2,
+          "depth": 12,
+          "inverse": 0,
+          "letter": 4,
+          "node": 8422,
+          "truth": 1
+        },
+        "last_visible": {
+          "depth": 13,
+          "observed_before": 10240,
+          "rank": 3911
+        },
+        "sequence_sha256": "a39a04086cf43c9d2acf62b179c58afd2109b70647c33af13673dddf574228cb",
+        "state": "pruned"
+      }
+    }
+  },
+  "totals": {
+    "AGE": {
+      "certificates": 0,
+      "depth": 35
+    },
+    "LDS": {
+      "certificates": 0,
+      "depth": 41
+    }
+  },
+  "utc": "2026-11-19T00:50:39.487679+00:00",
+  "winner": "LDS"
+}

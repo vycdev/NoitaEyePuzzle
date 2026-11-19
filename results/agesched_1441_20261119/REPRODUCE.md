@@ -19,6 +19,7 @@ Publish the new replication freeze before running the pilot. The original freeze
 "$as1441_python" -B scripts/as1441_run.py pilot
 "$as1441_python" -B scripts/as1441_run.py panel
 "$as1441_python" -B scripts/as1441_run.py extend
+"$as1441_python" -B scripts/as1441_close.py certificate-audit
 "$as1441_python" -B scripts/as1441_close.py
 ```
 
