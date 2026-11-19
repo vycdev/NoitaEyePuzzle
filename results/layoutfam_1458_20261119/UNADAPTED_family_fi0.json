@@ -1,0 +1,107 @@
+{
+  "C1": "abstain",
+  "correct": null,
+  "distinct": 0,
+  "exact_nine": false,
+  "grader": {
+    "argv": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/lf1458_grade.py",
+      "family_fi0",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/family_fi0/grade_resume/jobs.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/family_fi0/grade_resume/grade.json"
+    ],
+    "awake_seconds": 0.3549879170022905,
+    "cap_seconds": 300,
+    "free_bytes": 101990400000,
+    "pid": 25261,
+    "reaped": true,
+    "returncode": 0,
+    "sampled_peak_rss": 262144,
+    "utc": "2026-11-19T07:50:45.680178+00:00",
+    "watchdog": null
+  },
+  "passes": false,
+  "per_layout": {
+    "stride-15": {
+      "best_correct": null
+    }
+  },
+  "readable": 0,
+  "refute_seconds": 3.2114614580059424,
+  "residual_equivalence_certified": false,
+  "residuals": [],
+  "search": [
+    {
+      "budget": 1200,
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/refill_layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/family_fi0/stride-15/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/family_fi0/stride-15/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/panel/family_fi0/stride-15/readers.txt"
+        ],
+        "awake_seconds": 0.7997331660008058,
+        "cap_seconds": 1208,
+        "free_bytes": 101990400000,
+        "pid": 25090,
+        "reaped": true,
+        "returncode": 0,
+        "sampled_peak_rss": 143065088,
+        "utc": "2026-11-19T07:40:46.557956+00:00",
+        "watchdog": null
+      },
+      "id": "stride-15",
+      "native": {
+        "distinct_texts": 0,
+        "elapsed_seconds": 0.487721167,
+        "expanded": 0,
+        "first_certificate_seconds": -1,
+        "peak_rss_bytes": 143081472,
+        "status": "UNSAT"
+      },
+      "output": "generated/lf1458/panel/family_fi0/stride-15/native.json",
+      "readers": [
+        0,
+        15,
+        1,
+        16,
+        2,
+        17,
+        3,
+        18,
+        4,
+        19,
+        5,
+        20,
+        6,
+        21,
+        7,
+        22,
+        8,
+        23,
+        9,
+        24,
+        10,
+        25,
+        11,
+        26,
+        12,
+        27,
+        13
+      ]
+    }
+  ],
+  "search_seconds": 0.7997331660008058,
+  "selected": null,
+  "selected_witness": null,
+  "streamed": 0,
+  "survivors": [
+    "stride-15"
+  ],
+  "true_layout": "stride-15",
+  "true_rank": 1,
+  "watchdog_orphans": []
+}

@@ -1,0 +1,87 @@
+{
+  "after": "for(int x=1;x<a;++x)for(int r:readers)ok=reduce(ix(x,r),full&~(Mask(1)<<readers[x]))&&ok;",
+  "awake_seconds": 2522.151535165962,
+  "before": "for(int x=1;x<a;++x)for(int j=0;j<a;++j)ok=reduce(ix(x,n*j/a),full&~(Mask(1)<<(n*x/a)))&&ok;",
+  "binary": {
+    "bytes": 156800,
+    "path": "generated/lf1458/correction/refill_layout",
+    "sha256": "97c6c7933636f199017680828684f8dad6e49f744e8f93d492991791d5da57a0"
+  },
+  "budget": "Charge one second per failed adapter attempt. Corrected allocation remains within 1,200 seconds per case.",
+  "compile": {
+    "argv": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations",
+      "-I",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/refill_layout.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/lf1458/correction/refill_layout"
+    ],
+    "awake_seconds": 6.441060165991075,
+    "cap_seconds": 120,
+    "free_bytes": 101990400000,
+    "pid": 25327,
+    "reaped": true,
+    "returncode": 0,
+    "sampled_peak_rss": 15695872,
+    "utc": "2026-11-19T07:53:21.719140+00:00",
+    "watchdog": null
+  },
+  "correction": {
+    "bytes": 8639,
+    "path": "scripts/lf1458_correct.py",
+    "sha256": "98a18f4b961b30eea6b85dd85bb7d07a4f8b1ed3f94745812dc376a4b9dfd0fc"
+  },
+  "fixed": "Same layout survivors and order, seeds, move/name search, scoring tables, physical grading, and C1. The old expression is identical on all floor-00 packets.",
+  "free_bytes": 101990400000,
+  "grader_cap": 300,
+  "native_cap_per_repeat": 1199,
+  "prior": {
+    "family_en0": {
+      "grade": {
+        "bytes": 2631,
+        "path": "results/layoutfam_1458_20261119/UNADAPTED_family_en0.json",
+        "sha256": "ed5d55533f051479fc31a381752f62cda0d897feaf08fc48338bbf85aea0d775"
+      },
+      "native": {
+        "bytes": 7295,
+        "path": "generated/lf1458/panel/family_en0/stride-01/native.json",
+        "sha256": "69e8634728965d62db778f30b8134d0bf7c948082721bb36d44f5134fdac8ae7"
+      },
+      "witness_violations": {
+        "corrected_supplied_constraints": 0,
+        "stale_floor_constraints": 18
+      }
+    },
+    "family_fi0": {
+      "grade": {
+        "bytes": 2633,
+        "path": "results/layoutfam_1458_20261119/UNADAPTED_family_fi0.json",
+        "sha256": "d0a2ebab0c290538ae61a417a732eecd5aa2aaded1a075f3a33bbe24f460a6bb"
+      },
+      "native": {
+        "bytes": 5942,
+        "path": "generated/lf1458/panel/family_fi0/stride-15/native.json",
+        "sha256": "a56b196835b04f2fa57975bea8167e2364087fb416e342b311afe214817a07ec"
+      },
+      "witness_violations": {
+        "corrected_supplied_constraints": 0,
+        "stale_floor_constraints": 25
+      }
+    }
+  },
+  "repeats": [
+    "family_en0",
+    "family_fi0"
+  ],
+  "scope": "One legacy root-legality expression still used the fixed floor layout after loading a different reader layout. Both former returns stopped before search.",
+  "source": {
+    "bytes": 32467,
+    "path": "generated/lf1458/correction/refill_layout.cpp",
+    "sha256": "4c0085e815ed4a2ad13b6238d6fc3579a08f803b612a05d246b250a35fcf66fa"
+  },
+  "utc": "2026-11-19T07:53:28.163328+00:00"
+}
