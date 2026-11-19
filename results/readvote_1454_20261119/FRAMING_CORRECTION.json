@@ -1,0 +1,57 @@
+{
+  "adapter_pins": [
+    {
+      "bytes": 9672,
+      "path": "scripts/rv1454_bite.py",
+      "sha256": "43f5612287add3d5ce9b1765781cd0fe10e300e0fd479566325daa0ee56d7b30"
+    },
+    {
+      "bytes": 8590,
+      "path": "scripts/rv1454_publish.py",
+      "sha256": "7b4cee553ba238ec94e703ff29b5a89e6fc6ccaf2dbe4c1b1d63e4ad845d78ee"
+    },
+    {
+      "bytes": 7957,
+      "path": "scripts/rv1454_run.py",
+      "sha256": "8aea227c961ee5b3c96be1d9c499bddbe12c6c1985242b69e953dc0ee2d8a781"
+    }
+  ],
+  "base": "77d900b8afdf7d8e37ad9dc21c7abf6fb7b69a99",
+  "change": "Convert each serialized prefix observation from its original fixed site to its letter index, as in 1452. No native solver, vote, gate, cutoff, seed or scoring changes.",
+  "failed_child": {
+    "argv": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rv1454/readvote",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rv1454/bite/en0/input.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rv1454/bite/en0/native.json",
+      "--rd-free",
+      "--rv-prop",
+      "--rv-vote",
+      "--rv-root-only",
+      "--rv-shuffle-votes",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rv1454/bite/en0/sham.txt"
+    ],
+    "awake_seconds": 0.34585458307992667,
+    "cap_seconds": 60,
+    "free_bytes": 103628800000,
+    "pid": 88852,
+    "reaped": true,
+    "returncode": 3,
+    "sampled_peak_rss": 622592,
+    "utc": "2026-11-19T06:24:53.441983+00:00",
+    "watchdog": null
+  },
+  "prior_launch_clock": {
+    "awake_seconds": 701.4189193339553,
+    "free_bytes": 103628800000,
+    "published_freeze": "77d900b8afdf7d8e37ad9dc21c7abf6fb7b69a99",
+    "utc": "2026-11-19T06:24:52.560968+00:00"
+  },
+  "regression": "All bytes match the 1452 en0 free-reader runtime packet after rebasing only the asset paths.",
+  "regression_packet": {
+    "bytes": 15460,
+    "path": "generated/rv1454/rv_bite_framing_precheck/en0/corrected_input.txt",
+    "sha256": "49a193f73ac6491d9a859c63d8207bca576197fc10ca6c52b1a3c0e68813f77d"
+  },
+  "rejected_before_propagation": true,
+  "utc": "2026-11-19T06:26:00.392293+00:00"
+}

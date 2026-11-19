@@ -5,11 +5,10 @@ import signal
 import os
 import sys
 
-from fg1412_common import runtime_packet
 from lb1394_common import parse_packet
-from rv1454_bite import BITE_CASES, PLANTS, REPLANTS
+from rv1454_bite import BITE_CASES, PLANTS, REPLANTS, free_runtime
 from rv1454_common import (
-    ASSETS, LIMIT, OUT, PANEL, PILOT, PYTHON, WORK, checkpoint, child, elapsed,
+    LIMIT, OUT, PANEL, PILOT, PYTHON, WORK, checkpoint, child, elapsed,
     load, pin, setup, start_child, wait_children, write,
 )
 from rv1454_exactness import NATIVE
@@ -57,7 +56,7 @@ def launch(stage, jobs):
                 raise RuntimeError(f'Refusing to overwrite run {native}')
             packet = case_dir / 'input.txt'
             source = WORK / 'packets' / f'{case}.txt'
-            runtime_packet(source, packet, cap, parse_packet(source)['language'], ASSETS)
+            free_runtime(source, packet, cap, parse_packet(source))
             argv = [NATIVE, packet, native, '--reader-observe', '--rd-free', *FLAGS[arm]]
             active.append(start_child(argv, case_dir, cap+20))
             launched[case_dir] = (arm, case, cap, native, packet)

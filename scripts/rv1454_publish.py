@@ -2,9 +2,11 @@
 import subprocess
 import sys
 
-from rv1454_common import OUT, ROOT, checkpoint, load, pin, utc, verify_pin, write
+from rv1454_common import OUT, ROOT, WORK, checkpoint, load, pin, utc, verify_pin, write
 
 PROTOCOL = OUT / 'PROTOCOL.json'
+CORRECTION = OUT / 'FRAMING_CORRECTION.json'
+ADAPTERS = {f'scripts/rv1454_{part}.py' for part in ('bite', 'run', 'publish')}
 ARCHIVE = ROOT / 'results/readers716_1452_20261119'
 SHARED = (
     'scripts/fg1412_common.py', 'scripts/fg1412_sources.py', 'scripts/tq1283_common.py',
@@ -73,15 +75,50 @@ def head(command):
                           capture_output=True).stdout
 
 
-def require_published():
-    relative = str(PROTOCOL.relative_to(ROOT))
+def published_revision(path):
+    relative = str(path.relative_to(ROOT))
     revision = head(['log', '-1', '--format=%H', '--', relative]).decode().strip()
-    assert revision and head(['show', f'{revision}:{relative}']) == PROTOCOL.read_bytes()
+    assert revision and head(['show', f'{revision}:{relative}']) == path.read_bytes()
     head(['merge-base', '--is-ancestor', revision, 'origin/main'])
-    pins = load(PROTOCOL)['pins']
-    for spec in pins:
+    return revision
+
+
+def require_published():
+    revision = published_revision(PROTOCOL)
+    pins = {spec['path']: spec for spec in load(PROTOCOL)['pins']}
+    if CORRECTION.exists():
+        correction = load(CORRECTION)
+        assert correction['base'] == revision
+        revision = published_revision(CORRECTION)
+        overrides = {spec['path']: spec for spec in correction['adapter_pins']}
+        assert set(overrides) == ADAPTERS
+        pins.update(overrides)
+    for spec in pins.values():
         verify_pin(spec)
     return revision
+
+
+def freeze_correction():
+    assert not CORRECTION.exists()
+    from rv1454_bite import free_runtime
+    from lb1394_common import parse_packet
+
+    failed = WORK / 'rv_bite_framing_precheck/en0'
+    assert (failed / 'log').read_text().strip() == 'reader observation does not name a letter'
+    assert not (failed / 'native.json').exists()
+    source = WORK / 'packets/en0.txt'
+    target = failed / 'corrected_input.txt'
+    free_runtime(source, target, 600, parse_packet(source))
+    archived = (WORK / 'pilot/free/en0/input.txt').read_bytes().replace(b'generated/rd1452/', b'generated/rv1454/')
+    assert target.read_bytes() == archived
+    write(CORRECTION, dict(
+        base=published_revision(PROTOCOL), utc=utc(),
+        change='Convert each serialized prefix observation from its original fixed site to its letter index, as in 1452. No native solver, vote, gate, cutoff, seed or scoring changes.',
+        failed_child=load(failed / 'child.json'), rejected_before_propagation=True,
+        prior_launch_clock=load(failed.parent / 'STAGE2_START.json'),
+        regression='All bytes match the 1452 en0 free-reader runtime packet after rebasing only the asset paths.',
+        regression_packet=pin(target), adapter_pins=[pin(ROOT/path) for path in sorted(ADAPTERS)],
+    ))
 
 
 if __name__ == '__main__':
@@ -89,5 +126,7 @@ if __name__ == '__main__':
     setup()
     if sys.argv[1:] == ['verify']:
         print(require_published())
+    elif sys.argv[1:] == ['correct-framing']:
+        freeze_correction()
     else:
         freeze()

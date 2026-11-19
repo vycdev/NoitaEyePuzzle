@@ -108,6 +108,18 @@ def count_check():
     assert layout_count(base, (1 << N)-2, N) == perm(N-2, A-1)
 
 
+def free_runtime(source, target, seconds, packet):
+    """The serializer uses clamped sites; free-reader input names letters."""
+    runtime_packet(source, target, seconds, packet['language'], ASSETS)
+    lines = target.read_text().splitlines()
+    _, edges, observations = prefix_graph(packet['ciphertext'], packet['crib'])
+    by_site = {r:x for x,r in enumerate(READERS)}
+    for index, (state, site, glyph) in enumerate(observations, 3 + A + len(edges)):
+        assert tuple(map(int, lines[index].split())) == (state, site, glyph)
+        lines[index] = f'{state} {by_site[site]} {glyph}'
+    target.write_text('\n'.join(lines)+'\n')
+
+
 def shuffle_observations(prepared, target, seed):
     rng = Random(seed)
     shuffled = []
@@ -163,7 +175,7 @@ def bite():
         destination.mkdir(parents=True, exist_ok=True)
         sham, runtime, native = [destination / name for name in ('sham.txt', 'input.txt', 'native.json')]
         shuffle_observations(prepared, sham, seed)
-        runtime_packet(packet, runtime, 45, prepared['language'], ASSETS)
+        free_runtime(packet, runtime, 45, prepared)
         measure = succeeded(child([NATIVE, runtime, native, '--rd-free', '--rv-prop', '--rv-vote',
                                    '--rv-root-only', '--rv-shuffle-votes', sham], destination, 60))
         location = native.with_suffix('.json.rv-root')
