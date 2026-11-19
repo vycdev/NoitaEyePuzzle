@@ -1,7 +1,56 @@
 {
-  "available_styles": [],
-  "awake_seconds": 759.0420644170372,
-  "blind_trace": null,
+  "available_styles": [
+    "V-FI"
+  ],
+  "awake_seconds": 1053.967143084039,
+  "blind_trace": {
+    "binary": {
+      "bytes": 156136,
+      "path": "generated/st1465/trace",
+      "sha256": "15b533c77debab0cc4f7261e08d8f6e2ec70794d8d88264d1477db9f313c200b"
+    },
+    "observation": "Inputs remain blind. Output-only logging records enqueued states' binary ancestry.",
+    "opened_control": {
+      "bytes": 2299,
+      "path": "results/styletrans29_1465_20261119/TRACE_CONTROL.json",
+      "sha256": "fe5de3dd630be9c569811ecaf87c844d89abc06b2467ac39a90385f5e7afd0bc"
+    },
+    "source": {
+      "bytes": 33864,
+      "path": "generated/st1465/trace.cpp",
+      "sha256": "0def55818aa57b6291bb61002de58d63a5524440bc14762c0edb3ae9d2230b83"
+    },
+    "timing": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "generated/st1465/trace.cpp",
+        "-o",
+        "generated/st1465/trace"
+      ],
+      "awake_at_launch": 1020.3002122499747,
+      "cap_seconds": 100,
+      "cpu_seconds": 7.826006,
+      "cwd": ".",
+      "elapsed_seconds": 8.515867874957621,
+      "free_bytes_before": 97484800000,
+      "launched_utc": "2026-11-19T11:08:46.307233+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/st1465/outputs/build_trace.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 180142080,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "build_trace",
+      "watchdog": null
+    }
+  },
   "free_bytes": 97484800000,
   "historical_framing": {
     "cards": 29,
@@ -215,10 +264,10 @@
     }
   ],
   "sources": {
-    "bytes": 7125,
+    "bytes": 6878,
     "path": "results/styletrans29_1465_20261119/SOURCE_RESERVATION.json",
-    "sha256": "3066f184d05426bef31eafb7ad1611fba53ecab6e731e959702323d7526898ab"
+    "sha256": "7cc8b2221620d18de26459e7fb510fc076bf3f0aba841a06117bd7f695e2046d"
   },
   "status": "FROZEN",
-  "utc": "2026-11-19T11:04:25.046226+00:00"
+  "utc": "2026-11-19T11:09:19.974364+00:00"
 }

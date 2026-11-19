@@ -49,10 +49,11 @@ def metadata():
     sources, alias_check = collect(model["normalize"])
     checkpoint("SOURCE_RESERVATION", status="COMPLETE", sources=sources, alias_check=alias_check)
     available = [style for style, source in sources.items() if source["status"] == "READY"]
-    tracer = build(load(OUT / "PINS.json")["source"]) if available else None
-    if tracer:
-        trace_control()
-        tracer["opened_control"] = pin(OUT / "TRACE_CONTROL.json")
+    if not available:
+        raise RuntimeError("No authorized style source is available; see SOURCE_RESERVATION.json")
+    tracer = build(load(OUT / "PINS.json")["source"])
+    trace_control()
+    tracer["opened_control"] = pin(OUT / "TRACE_CONTROL.json")
     rows = []
     for group, (style, lang) in enumerate(STYLES.items()):
         for case in range(4):
@@ -83,13 +84,14 @@ def pack(case, packet, seed):
     return rendered, parsed
 
 
-def make_plants(freeze):
-    assert not INPUTS.exists(), "Preserve the existing seal"
+def make_plants(freeze, recovering=False):
+    assert not INPUTS.exists() or (recovering and not load(INPUTS)["cases"]), "Preserve the existing seal"
     source = load(verify(freeze["sources"])["path"])["sources"]
     for item in freeze["source_generator"]:
         verify(item)
     model = model_source(freeze["historical_framing"])
-    EVALUATOR.mkdir(mode=0o700, exist_ok=False)
+    EVALUATOR.mkdir(mode=0o700, exist_ok=recovering)
+    assert not any(EVALUATOR.iterdir())
     score_rows = defaultdict(list)
     opened_prior = load(OUT / "PINS.json")["historical_opened"]
     for row in opened_prior:
@@ -148,29 +150,35 @@ def own_paths():
     return [*sorted(Path("scripts").glob("st1465_*.py")), *sorted(OUT.glob("*.json"))]
 
 
-def stage1(publish_inputs=True):
+def stage1(recovering=False):
     configure_environment()
+    if recovering:
+        publication = load(OUT / "INPUT_PUBLICATION.json")
+        empty = committed(publication["revision"], INPUTS)
+        assert not empty["cases"] and not (OUT / "STAGE2_START.json").exists()
+        checkpoint("FETCH_RECOVERY", status="RETRY_WITH_PINNED_PUBLIC_MIRROR",
+                   empty_seal_revision=publication["revision"], empty_seal=pin(INPUTS),
+                   previous_protocol=pin(PROTOCOL), previous_source_reservation=pin(OUT / "SOURCE_RESERVATION.json"),
+                   note="Both initial downloads returned HTTP 503. The published empty seal contained no plants, answers or solves. The public mirror succeeded. Two supplemental alias regex scans timed out; a single-thread literal file prefilter now precedes the same identity and alias checks. The work, seeds, source generator and search rule are unchanged.")
     freeze = metadata()
-    revision = publish("Freeze STYLETRANS29 sources, seeds and search rules", own_paths()) if publish_inputs else None
-    if revision:
-        committed(revision, PROTOCOL)
-    seal = make_plants(freeze)
+    revision = publish("Freeze STYLETRANS29 sources, seeds and search rules", own_paths())
+    committed(revision, PROTOCOL)
+    seal = make_plants(freeze, recovering)
     checkpoint("STAGE1", status="PASS" if len(freeze["available_styles"]) == 2 else "AVAILABLE_STYLES_ONLY",
                pre_generation_revision=revision, available_styles=freeze["available_styles"],
                sealed_inputs=pin(INPUTS), source_scores=pin(SCORES), roundtrip_messages=seal["roundtrip_messages"])
-    if publish_inputs:
-        sealed_commit = publish("Seal STYLETRANS29 practice packets before search", own_paths())
-        checkpoint("INPUT_PUBLICATION", status="PUSHED", revision=sealed_commit, sealed=pin(INPUTS))
+    sealed_commit = publish("Seal STYLETRANS29 practice packets before search", own_paths())
+    checkpoint("INPUT_PUBLICATION", status="PUSHED", revision=sealed_commit, sealed=pin(INPUTS))
     return seal
 
 
 if __name__ == "__main__":
     signal.signal(signal.SIGTERM, interrupt)
     signal.signal(signal.SIGHUP, interrupt)
-    if sys.argv[1:] != ["prepare"]:
-        raise SystemExit("Use prepare after the pinned replay has passed")
+    if sys.argv[1:] not in (["prepare"], ["recover"]):
+        raise SystemExit("Use prepare after replay, or recover for the published empty seal")
     try:
-        stage1()
+        stage1(sys.argv[1] == "recover")
     except (Exception, KeyboardInterrupt) as exc:
         if not (OUT / "STAGE1.json").exists():
             checkpoint("STAGE1", status="FAIL", reason=f"{type(exc).__name__}: {exc}")

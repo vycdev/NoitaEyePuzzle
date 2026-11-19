@@ -5,10 +5,10 @@ import io
 from pathlib import Path
 import re
 import struct
-import unicodedata
+import subprocess
 from urllib.request import Request, urlopen
 
-from st1465_runtime import OUT, WORK, committed, git, pin, verify
+from st1465_runtime import WORK, committed, git, pin
 from fg1412_sources import source_inventory
 from fg1389_sources import evidence_record, norm, normalized_body, title_keys
 from historical_wak_source import read_index
@@ -17,12 +17,17 @@ from st1465_replay import FG
 WAK = Path.home() / "noita_game/current/data/data.wak"
 MEMBER = "data/translations/common.csv"
 FINNISH = dict(id="PG:13063", title="Kootut teokset 1: Runoelmia 1868-1885",
-               title_aliases=["Runoelmia 1868-1885", "Erkon kootut teokset 1"],
+               title_aliases=["Runoelmia 1868-1885", "Erkon kootut teokset 1",
+                              "Kootut teokset I: Edellinen osa"],
                author="J. H. Erkko", author_aliases=["Erkko, J. H.", "Juhana Heikki Erkko", "Juhana Erkko"],
                language="fi", style="Finnish verse",
                catalog_url="https://www.gutenberg.org/ebooks/13063",
                fetch_url="https://www.gutenberg.org/cache/epub/13063/pg13063.txt",
                catalog_rights="Public domain in the USA")
+MIRROR_COMMIT = "e3b9ac1c13383d7693f63f9ff03558fe2abca57f"
+MIRROR_SHA256 = "c7a531d118c4efb84012e63334c4850a8542c56883d8191055aa4f3c036cb005"
+MIRROR_URL = ("https://raw.githubusercontent.com/GITenberg/"
+              f"Kootut-teokset-I--Runoelmia-1868-1885_13063/{MIRROR_COMMIT}/13063-8.txt")
 ENGLISH = dict(id="WAK:current:data/translations/common.csv:en",
                title="Noita in-game English translations",
                title_aliases=["Noita common.csv", "data/translations/common.csv"],
@@ -77,25 +82,34 @@ def game(normalize):
 
 def verse():
     raw_path, body_path = WORK / "sources" / "pg13063.txt", WORK / "sources" / "verse_fi.txt"
-    requests = (FINNISH["fetch_url"], "https://www.gutenberg.org/ebooks/13063.txt.utf-8")
+    requests = ((MIRROR_URL, "iso-8859-1"),
+                (FINNISH["fetch_url"], "utf-8-sig"),
+                ("https://www.gutenberg.org/ebooks/13063.txt.utf-8", "utf-8-sig"))
     errors = []
-    for url in requests:
+    titles = (FINNISH["title"], *FINNISH["title_aliases"])
+    for url, encoding in requests:
         request = Request(url, headers={"User-Agent": "Public domain text for a synthetic puzzle benchmark"})
         try:
-            with urlopen(request, timeout=35) as response:
-                raw = response.read(4_000_001)
+            if url == MIRROR_URL and raw_path.exists() and pin(raw_path)["sha256"] == MIRROR_SHA256:
+                raw = raw_path.read_bytes()
+            else:
+                with urlopen(request, timeout=35) as response:
+                    raw = response.read(4_000_001)
+            assert url != MIRROR_URL or hashlib.sha256(raw).hexdigest() == MIRROR_SHA256
             if not 1000 < len(raw) <= 4_000_000:
                 raise ValueError("Unexpected edition length")
-            text = raw.decode("utf-8-sig").replace("\r\n", "\n")
+            text = raw.decode(encoding).replace("\r\n", "\n")
             start, end = [re.search(r"\*\*\*\s*" + label + r" OF [^\n]*\*\*\*", text, re.I)
                           for label in ("START", "END")]
             assert start and end and start.end() < end.start()
-            assert "13063" in start[0] or norm(FINNISH["title"]) in norm(start[0])
+            assert "13063" in start[0] or any(norm(title) in norm(start[0]) for title in titles)
             header, body = text[:start.start()], text[start.end():end.start()]
-            assert all(norm(field) in norm(header) for field in ("J. H. Erkko", "Finnish", "Runoelmia"))
+            assert all(norm(field) in norm(header) for field in ("J. H. Erkko", "Finnish", "13063"))
+            assert any(norm(title) in norm(header) for title in titles)
             raw_path.write_bytes(raw)
             body_path.write_text(body, encoding="utf-8")
             return dict(FINNISH, status="READY", fetch_url=url, failed_fetches=errors, raw=pin(raw_path),
+                        encoding=encoding, mirror_commit=MIRROR_COMMIT if url == MIRROR_URL else None,
                         body=pin(body_path), normalized_body_sha256=hashlib.sha256(
                             normalized_body(body).encode()).hexdigest(),
                         segmentation="Project Gutenberg START/END delimiters, then frozen 1412 normalization")
@@ -126,18 +140,22 @@ def aliases(sources):
                               archive_body_hash_checked=source["status"] == "READY")
         assert not (hits or ids), matches[style]
     terms = [FINNISH["title"], *FINNISH["title_aliases"], FINNISH["author"], *FINNISH["author_aliases"]]
-    pattern = r"PG:13063|/(ebooks|files|etext|cache/epub)/13063([^0-9]|$)|" + "|".join(
-        r"\b" + r"[[:space:][:punct:]]+".join(map(re.escape, re.findall(r"[^\W_]+", spelling)))
-        + r"\b" for term in terms for spelling in dict.fromkeys((term, norm(term))))
-    tracked = git("grep", "-ilE", "-e", pattern, "HEAD", "--", *ALIASES_FROM,
-                  ":!scripts/st1465_*", ":!notes/STYLETRANS29_20261119.md",
-                  ":!notes/pending/step1465_IDEAS_ROWS.md", check=False)
-    assert tracked.returncode in (0, 1), tracked.stderr
-    assert not tracked.stdout, f"Previously recorded work alias: {tracked.stdout}"
+    pattern = r"\bPG:13063\b|/(ebooks|files|etext|cache/epub)/13063([^0-9]|$)|" + "|".join(
+        r"\b" + r"[\W_]+".join(map(re.escape, re.findall(r"[^\W_]+", term))) + r"\b" for term in terms)
+    quick = subprocess.run(
+        ["rg", "--threads", "1", "-ilF", "-g", "*.md", "-g", "*.py", "-g", "*.json",
+         "-g", "!st1465_*", "-g", "!STYLETRANS29_20261119.md", "-g", "!step1465_IDEAS_ROWS.md",
+         "-e", "Erkko", "-e", "13063", "-e", "Runoelmia", "-e", "teokset", *ALIASES_FROM],
+        capture_output=True, text=True, timeout=25)
+    assert quick.returncode in (0, 1), quick.stderr
+    candidates = quick.stdout.splitlines()
+    audit = re.compile(pattern, re.I)
+    hits = [path for path in candidates if audit.search(Path(path).read_text(errors="replace"))]
+    assert not hits, f"Previously recorded work alias: {hits}"
     return dict(matches=matches, reserved_works_checked=len(rows), excluded_ids_checked=len(excluded),
                 inventory=pins + [pin(FG / "FRESH_CHOICE.json")],
                 tracked_supplement=dict(revision=git("rev-parse", "HEAD").stdout.strip(),
-                                        paths=list(ALIASES_FROM), hits=tracked.stdout.splitlines(),
+                                        paths=list(ALIASES_FROM), candidate_files=len(candidates), hits=hits,
                                         work="PG:13063", pattern=pattern))
 
 

@@ -95,25 +95,26 @@
         "reserved_ids": []
       },
       "V-FI": {
-        "archive_body_hash_checked": false,
+        "archive_body_hash_checked": true,
         "conflicting_work_aliases": [],
         "reserved_ids": []
       }
     },
     "reserved_works_checked": 74,
     "tracked_supplement": {
+      "candidate_files": 2,
       "hits": [],
       "paths": [
         "notes",
         "scripts",
         "data/reference_texts/README.md"
       ],
-      "pattern": "PG:13063|/(ebooks|files|etext|cache/epub)/13063([^0-9]|$)|\\bKootut[[:space:][:punct:]]+teokset[[:space:][:punct:]]+1[[:space:][:punct:]]+Runoelmia[[:space:][:punct:]]+1868[[:space:][:punct:]]+1885\\b|\\bkootut[[:space:][:punct:]]+teokset[[:space:][:punct:]]+1[[:space:][:punct:]]+runoelmia[[:space:][:punct:]]+1868[[:space:][:punct:]]+1885\\b|\\bRunoelmia[[:space:][:punct:]]+1868[[:space:][:punct:]]+1885\\b|\\brunoelmia[[:space:][:punct:]]+1868[[:space:][:punct:]]+1885\\b|\\bErkon[[:space:][:punct:]]+kootut[[:space:][:punct:]]+teokset[[:space:][:punct:]]+1\\b|\\berkon[[:space:][:punct:]]+kootut[[:space:][:punct:]]+teokset[[:space:][:punct:]]+1\\b|\\bJ[[:space:][:punct:]]+H[[:space:][:punct:]]+Erkko\\b|\\bj[[:space:][:punct:]]+h[[:space:][:punct:]]+erkko\\b|\\bErkko[[:space:][:punct:]]+J[[:space:][:punct:]]+H\\b|\\berkko[[:space:][:punct:]]+j[[:space:][:punct:]]+h\\b|\\bJuhana[[:space:][:punct:]]+Heikki[[:space:][:punct:]]+Erkko\\b|\\bjuhana[[:space:][:punct:]]+heikki[[:space:][:punct:]]+erkko\\b|\\bJuhana[[:space:][:punct:]]+Erkko\\b|\\bjuhana[[:space:][:punct:]]+erkko\\b",
-      "revision": "519ee54a5e2739f7bbe790303dd7d41c98b10a8e",
+      "pattern": "\\bPG:13063\\b|/(ebooks|files|etext|cache/epub)/13063([^0-9]|$)|\\bKootut[\\W_]+teokset[\\W_]+1[\\W_]+Runoelmia[\\W_]+1868[\\W_]+1885\\b|\\bRunoelmia[\\W_]+1868[\\W_]+1885\\b|\\bErkon[\\W_]+kootut[\\W_]+teokset[\\W_]+1\\b|\\bKootut[\\W_]+teokset[\\W_]+I[\\W_]+Edellinen[\\W_]+osa\\b|\\bJ[\\W_]+H[\\W_]+Erkko\\b|\\bErkko[\\W_]+J[\\W_]+H\\b|\\bJuhana[\\W_]+Heikki[\\W_]+Erkko\\b|\\bJuhana[\\W_]+Erkko\\b",
+      "revision": "e24ab7967f0d78b52bea957ff850f0ae91c4db13",
       "work": "PG:13063"
     }
   },
-  "awake_seconds": 759.0386414170498,
+  "awake_seconds": 1020.2948070419952,
   "free_bytes": 97484800000,
   "sources": {
     "G-EN": {
@@ -148,31 +149,36 @@
         "Juhana Heikki Erkko",
         "Juhana Erkko"
       ],
+      "body": {
+        "bytes": 289550,
+        "path": "generated/st1465/sources/verse_fi.txt",
+        "sha256": "36e36c6f06fb59c8ddb4951fab717b337d8a15b890f5816e6977f0ed67ed98b0"
+      },
       "catalog_rights": "Public domain in the USA",
       "catalog_url": "https://www.gutenberg.org/ebooks/13063",
-      "failures": [
-        {
-          "reason": "HTTPError: HTTP Error 503: Service Unavailable",
-          "url": "https://www.gutenberg.org/cache/epub/13063/pg13063.txt"
-        },
-        {
-          "reason": "HTTPError: HTTP Error 503: Service Unavailable",
-          "url": "https://www.gutenberg.org/ebooks/13063.txt.utf-8"
-        }
-      ],
-      "fetch_url": "https://www.gutenberg.org/cache/epub/13063/pg13063.txt",
+      "encoding": "iso-8859-1",
+      "failed_fetches": [],
+      "fetch_url": "https://raw.githubusercontent.com/GITenberg/Kootut-teokset-I--Runoelmia-1868-1885_13063/e3b9ac1c13383d7693f63f9ff03558fe2abca57f/13063-8.txt",
       "id": "PG:13063",
       "language": "fi",
-      "reason": "Public edition fetch or edition validation failed",
-      "status": "BLOCKED",
+      "mirror_commit": "e3b9ac1c13383d7693f63f9ff03558fe2abca57f",
+      "normalized_body_sha256": "e0395efd44b4b8be05e2b3ffcbaf7be7082bf19cf57e72681c1b93abb98df496",
+      "raw": {
+        "bytes": 314041,
+        "path": "generated/st1465/sources/pg13063.txt",
+        "sha256": "c7a531d118c4efb84012e63334c4850a8542c56883d8191055aa4f3c036cb005"
+      },
+      "segmentation": "Project Gutenberg START/END delimiters, then frozen 1412 normalization",
+      "status": "READY",
       "style": "Finnish verse",
       "title": "Kootut teokset 1: Runoelmia 1868-1885",
       "title_aliases": [
         "Runoelmia 1868-1885",
-        "Erkon kootut teokset 1"
+        "Erkon kootut teokset 1",
+        "Kootut teokset I: Edellinen osa"
       ]
     }
   },
   "status": "COMPLETE",
-  "utc": "2026-11-19T11:04:25.042780+00:00"
+  "utc": "2026-11-19T11:08:46.301803+00:00"
 }
