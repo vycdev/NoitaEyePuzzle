@@ -1,0 +1,84 @@
+{
+  "utc": "2026-11-19T21:04:30.612548+00:00",
+  "awake_seconds": 329.612663625041,
+  "remaining_seconds": 14070.387329082936,
+  "free_bytes": 56115200000,
+  "status": "VERIFIED",
+  "source": {
+    "source": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cn1420/stock/root_export.cpp",
+      "bytes": 36314,
+      "sha256": "9e5e56b9787889326a77854e5b55db45a236a9e488aa5f90c48f0ba7b6abcf0b"
+    },
+    "copied": {
+      "path": "generated/dc1483/root_export.cpp",
+      "bytes": 36314,
+      "sha256": "9e5e56b9787889326a77854e5b55db45a236a9e488aa5f90c48f0ba7b6abcf0b"
+    }
+  },
+  "binary": {
+    "path": "generated/dc1483/root_export",
+    "bytes": 444808,
+    "sha256": "87e90f38ff2bc333f7faacc57eac0ae3c42cac3a3644f224ebf9d3b8dcecfd3f"
+  },
+  "compile": {
+    "command": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations",
+      "-I",
+      "scripts",
+      "-c",
+      "generated/dc1483/root_export.cpp",
+      "-o",
+      "generated/dc1483/root_export.o"
+    ],
+    "launched_utc": "2026-11-19T21:04:11.588069+00:00",
+    "free_bytes_before": 56524800000,
+    "budget_seconds": 120,
+    "awake_seconds": 18.36840579099953,
+    "watchdog": null,
+    "peak_rss_bytes": 322961408,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 13.367690999999999,
+    "rss_trace": {
+      "path": "generated/dc1483/outputs/compile_root.rss.json",
+      "bytes": 752,
+      "sha256": "e0789b88cb7a46b165943c8b3eb5f8a7105bcc6e1eb94b81d391267dae482b65"
+    },
+    "log": {
+      "path": "generated/dc1483/outputs/compile_root.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "link": {
+    "command": [
+      "clang++",
+      "generated/dc1483/root_export.o",
+      "-o",
+      "generated/dc1483/root_export"
+    ],
+    "launched_utc": "2026-11-19T21:04:29.959319+00:00",
+    "free_bytes_before": 56115200000,
+    "budget_seconds": 40,
+    "awake_seconds": 0.6485899580875412,
+    "watchdog": null,
+    "peak_rss_bytes": 40124416,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 0.21405,
+    "rss_trace": {
+      "path": "generated/dc1483/outputs/link_root.rss.json",
+      "bytes": 46,
+      "sha256": "2968dcb9b88fa942cef5620c88fbdc1812127abe3ae87bfe0d5959fb237e6f4c"
+    },
+    "log": {
+      "path": "generated/dc1483/outputs/link_root.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

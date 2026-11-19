@@ -1,0 +1,296 @@
+{
+  "utc": "2026-11-19T21:27:13.455723+00:00",
+  "awake_seconds": 1692.4650731249712,
+  "remaining_seconds": 12707.534912165953,
+  "free_bytes": 54886400000,
+  "status": "STOP_SAME_WALL",
+  "pilot": [
+    "en1",
+    "fi0"
+  ],
+  "cases": {
+    "en1": {
+      "clause": {
+        "status": "CAPPED",
+        "timing": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/dc1483_engine.py",
+            "generated/dc1483/inputs/opened31_en1.json",
+            "generated/dc1483/inputs/opened31_en1.root.json",
+            "generated/dc1483/outputs/opened31_en1.json",
+            "646541.949389791",
+            "400",
+            "645342.749389791"
+          ],
+          "launched_utc": "2026-11-19T21:07:08.237060+00:00",
+          "free_bytes_before": 55705600000,
+          "budget_seconds": 1200,
+          "awake_seconds": 1199.1862062920118,
+          "watchdog": null,
+          "peak_rss_bytes": 753958912,
+          "returncode": 0,
+          "reaped": true,
+          "cpu_seconds": 901.226845,
+          "rss_trace": {
+            "path": "generated/dc1483/outputs/opened31_en1.rss.json",
+            "bytes": 52848,
+            "sha256": "21eaf96c1c97bb1b36bcbbbde85f7e1300e48cfa2c35fde9672c9042160e7e63"
+          },
+          "log": {
+            "path": "generated/dc1483/outputs/opened31_en1.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "output": {
+          "path": "generated/dc1483/outputs/opened31_en1.json",
+          "bytes": 3252,
+          "sha256": "99efb48d20eb78e224fceb9f17dd1aef26c4ae488735b37236df8a001235afa4"
+        },
+        "certificates": 0,
+        "C1": null,
+        "C1_reason": "empty certificate pool",
+        "best_correct": null,
+        "equivalent_at_98": 0,
+        "exact_nine_message_replays": 0,
+        "pass_98": false,
+        "null_clean": null,
+        "certificates_above_readability_floor": 0,
+        "first_certificate_seconds": null,
+        "first_model_seconds": null,
+        "peak_rss_bytes": 753958912,
+        "initial_cnf": {
+          "variables": 190076,
+          "clauses": 1381639,
+          "literals": 4148784
+        },
+        "final_cnf": {
+          "variables": 190076,
+          "clauses": 1381639,
+          "literals": 4148784
+        },
+        "initial_peak_rss_bytes": 258326528,
+        "build_and_root_seconds": 4.717283125035465,
+        "search_seconds": 1192.9095877090003,
+        "conflicts": 1230183,
+        "conflicts_per_search_second": 1031.2457982357103,
+        "models": 0,
+        "rejected_models": 0,
+        "deepest_model_replay_by_message": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "policy": {
+          "mode": "adaptive",
+          "transport": "two_swaps",
+          "prefix": "bit_decks",
+          "stock_suffix_links": 0
+        }
+      },
+      "frontier": {
+        "F1": {
+          "status": "CAPPED",
+          "distinct_texts": 0,
+          "eligible_distinct": 0,
+          "certified_completions": 0,
+          "C1": null,
+          "best_retained_correct": null,
+          "first_certificate_seconds": -1,
+          "nodes_per_second": 37.49489842138335,
+          "planted_branch": {
+            "depth": 3,
+            "last_pre_pop_sample": {
+              "frontier": 67,
+              "node": 44994,
+              "truth_decided": 0,
+              "truth_depth": 3,
+              "truth_priority": -3.5,
+              "truth_rank": 66
+            },
+            "status": "queued"
+          },
+          "budget": 1200,
+          "peak_rss_bytes": 149929984,
+          "receipt": "results/deckladder2_1457_20261119/CASE_ladder_31_F1_en1.json"
+        },
+        "F2": {
+          "status": "CAPPED",
+          "distinct_texts": 0,
+          "eligible_distinct": 0,
+          "certified_completions": 0,
+          "C1": null,
+          "best_retained_correct": null,
+          "first_certificate_seconds": -1,
+          "nodes_per_second": 38.697396649734095,
+          "planted_branch": {
+            "depth": 3,
+            "last_pre_pop_sample": {
+              "frontier": 69,
+              "node": 46436,
+              "truth_decided": 0,
+              "truth_depth": 3,
+              "truth_priority": -3.5,
+              "truth_rank": 68
+            },
+            "status": "queued"
+          },
+          "budget": 1200,
+          "peak_rss_bytes": 149913600,
+          "receipt": "results/deckladder2_1457_20261119/CASE_ladder_31_F2_en1.json"
+        }
+      }
+    },
+    "fi0": {
+      "clause": {
+        "status": "CAPPED",
+        "timing": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/dc1483_engine.py",
+            "generated/dc1483/inputs/opened31_fi0.json",
+            "generated/dc1483/inputs/opened31_fi0.root.json",
+            "generated/dc1483/outputs/opened31_fi0.json",
+            "646541.9533832909",
+            "400",
+            "645342.753383291"
+          ],
+          "launched_utc": "2026-11-19T21:07:08.241117+00:00",
+          "free_bytes_before": 55705600000,
+          "budget_seconds": 1200,
+          "awake_seconds": 1199.1925223750295,
+          "watchdog": null,
+          "peak_rss_bytes": 768802816,
+          "returncode": 0,
+          "reaped": true,
+          "cpu_seconds": 901.43845,
+          "rss_trace": {
+            "path": "generated/dc1483/outputs/opened31_fi0.rss.json",
+            "bytes": 52869,
+            "sha256": "d55947f5957b61913cf4f5dea858df8d02fcca078b11e28f58093819a6bb7857"
+          },
+          "log": {
+            "path": "generated/dc1483/outputs/opened31_fi0.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "output": {
+          "path": "generated/dc1483/outputs/opened31_fi0.json",
+          "bytes": 4623,
+          "sha256": "260302064cae04f612c59a1c0f1e5c4284a04afdcc6325fff136a521fc5330d7"
+        },
+        "certificates": 0,
+        "C1": null,
+        "C1_reason": "empty certificate pool",
+        "best_correct": null,
+        "equivalent_at_98": 0,
+        "exact_nine_message_replays": 0,
+        "pass_98": false,
+        "null_clean": null,
+        "certificates_above_readability_floor": 0,
+        "first_certificate_seconds": null,
+        "first_model_seconds": 135.2761391249951,
+        "peak_rss_bytes": 768802816,
+        "initial_cnf": {
+          "variables": 165382,
+          "clauses": 1083368,
+          "literals": 3231970
+        },
+        "final_cnf": {
+          "variables": 400434,
+          "clauses": 3006272,
+          "literals": 8931279
+        },
+        "initial_peak_rss_bytes": 229244928,
+        "build_and_root_seconds": 3.346096665947698,
+        "search_seconds": 1194.2441628749948,
+        "conflicts": 1174803,
+        "conflicts_per_search_second": 983.7209479607649,
+        "models": 3,
+        "rejected_models": 3,
+        "deepest_model_replay_by_message": [
+          97,
+          102,
+          117,
+          101,
+          136,
+          77,
+          118,
+          112,
+          86
+        ],
+        "policy": {
+          "mode": "adaptive",
+          "transport": "two_swaps",
+          "prefix": "bit_decks",
+          "stock_suffix_links": 0
+        }
+      },
+      "frontier": {
+        "F1": {
+          "status": "BEAM_EXHAUSTED",
+          "distinct_texts": 0,
+          "eligible_distinct": 0,
+          "certified_completions": 0,
+          "C1": null,
+          "best_retained_correct": null,
+          "first_certificate_seconds": -1,
+          "nodes_per_second": 974.2373149999568,
+          "planted_branch": {
+            "depth": 34,
+            "last_pre_pop_sample": {
+              "frontier": 3215,
+              "node": 9354,
+              "truth_decided": 134,
+              "truth_depth": 34,
+              "truth_priority": -2.286807006955357,
+              "truth_rank": 3215
+            },
+            "rank_on_eviction": 3216,
+            "status": "pruned"
+          },
+          "budget": 1200,
+          "peak_rss_bytes": 726040576,
+          "receipt": "results/deckladder2_1457_20261119/CASE_ladder_31_F1_fi0.json"
+        },
+        "F2": {
+          "status": "CAPPED",
+          "distinct_texts": 0,
+          "eligible_distinct": 0,
+          "certified_completions": 0,
+          "C1": null,
+          "best_retained_correct": null,
+          "first_certificate_seconds": -1,
+          "nodes_per_second": 757.9499611727653,
+          "planted_branch": {
+            "depth": 34,
+            "last_pre_pop_sample": {
+              "frontier": 6430,
+              "node": 17966,
+              "truth_decided": 134,
+              "truth_depth": 34,
+              "truth_priority": -2.286807006955357,
+              "truth_rank": 6430
+            },
+            "rank_on_eviction": 6431,
+            "status": "pruned"
+          },
+          "budget": 1200,
+          "peak_rss_bytes": 1308213248,
+          "receipt": "results/deckladder2_1457_20261119/CASE_ladder_31_F2_fi0.json"
+        }
+      }
+    }
+  },
+  "both_loaded_under_memory_cap": true
+}

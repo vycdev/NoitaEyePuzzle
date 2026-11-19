@@ -1,0 +1,541 @@
+{
+  "utc": "2026-11-19T21:07:07.521998+00:00",
+  "awake_seconds": 486.5221480000764,
+  "remaining_seconds": 13913.477846332942,
+  "free_bytes": 55705600000,
+  "status": "PASS",
+  "replay": {
+    "status": "TEXT_LIMIT",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/dc1483_engine.py",
+        "generated/dc1483/inputs/29-replay.json",
+        "generated/dc1483/inputs/29-en0.root.json",
+        "generated/dc1483/outputs/29_replay.json",
+        "646159.818908375",
+        "400",
+        "644960.618908375"
+      ],
+      "launched_utc": "2026-11-19T21:00:46.107081+00:00",
+      "free_bytes_before": 56524800000,
+      "budget_seconds": 1200,
+      "awake_seconds": 368.34066812496167,
+      "watchdog": null,
+      "peak_rss_bytes": 872824832,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 300.54777900000005,
+      "rss_trace": {
+        "path": "generated/dc1483/outputs/29_replay.rss.json",
+        "bytes": 16033,
+        "sha256": "8ca44807f4f79dfe57c67ab4c2123e323d0d520a6e08cb7179b730bd92b6516f"
+      },
+      "log": {
+        "path": "generated/dc1483/outputs/29_replay.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "output": {
+      "path": "generated/dc1483/outputs/29_replay.json",
+      "bytes": 11945959,
+      "sha256": "b5fca39bb677e14acc191f4908e17f4cf0f5f25a772cf4a5c39a212d8b1c5e36"
+    },
+    "certificates": 400,
+    "C1": {
+      "correct": 1027,
+      "equivalent": true,
+      "residual_positions": [],
+      "exact_messages": 9,
+      "sources": [
+        "clause"
+      ],
+      "text_sha256": "afa549061b18b761eaeac51192f4fe8d4c38df9a83de9f15115a99f32cbb9337"
+    },
+    "C1_reason": "guarded R0 accepted",
+    "best_correct": 1027,
+    "equivalent_at_98": 11,
+    "exact_nine_message_replays": 400,
+    "pass_98": true,
+    "null_clean": null,
+    "certificates_above_readability_floor": 11,
+    "first_certificate_seconds": 174.75322441593744,
+    "first_model_seconds": 169.7779392079683,
+    "peak_rss_bytes": 872824832,
+    "initial_cnf": {
+      "variables": 170538,
+      "clauses": 1234140,
+      "literals": 3712989
+    },
+    "final_cnf": {
+      "variables": 286304,
+      "clauses": 2176568,
+      "literals": 6775321
+    },
+    "initial_peak_rss_bytes": null,
+    "build_and_root_seconds": 3.048013959079981,
+    "search_seconds": 364.3120076659834,
+    "conflicts": 319404,
+    "conflicts_per_search_second": 876.7320134362495,
+    "models": 948,
+    "rejected_models": 12,
+    "deepest_model_replay_by_message": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "policy": {
+      "mode": "adaptive",
+      "transport": "two_swaps",
+      "prefix": "bit_decks",
+      "stock_suffix_links": 0
+    }
+  },
+  "archive_initial_cnf": {
+    "variables": 170538,
+    "clauses": 1234140,
+    "literals": 3712989
+  },
+  "archive_final_cnf": {
+    "variables": 286304,
+    "clauses": 2176568,
+    "literals": 6775321
+  },
+  "formula": {
+    "pinned": {
+      "initial": {
+        "variables": 170538,
+        "clauses": 1234140,
+        "literals": 3712989,
+        "sha256": "f6348416d7f0014a504b03d184f6955770466331817e9111489b960281c4347a",
+        "clause_bytes": 19788516
+      },
+      "fully_materialized": {
+        "variables": 514098,
+        "clauses": 4017243,
+        "literals": 12007126,
+        "sha256": "9d7d143061c891a02fcadc68a96e383e478fdbdeb5e6dcf7ea50a0df1cb914a1",
+        "clause_bytes": 64097476
+      },
+      "phases_sha256": "4a5a993241610e4cfbe2226ecaba0d45a8fff2a4439ee05f5a083db640b31fe8",
+      "policy": {
+        "mode": "adaptive",
+        "transport": "two_swaps",
+        "prefix": "bit_decks",
+        "stock_suffix_links": 0
+      },
+      "options": {},
+      "project": true
+    },
+    "general": {
+      "initial": {
+        "variables": 170538,
+        "clauses": 1234140,
+        "literals": 3712989,
+        "sha256": "f6348416d7f0014a504b03d184f6955770466331817e9111489b960281c4347a",
+        "clause_bytes": 19788516
+      },
+      "fully_materialized": {
+        "variables": 514098,
+        "clauses": 4017243,
+        "literals": 12007126,
+        "sha256": "9d7d143061c891a02fcadc68a96e383e478fdbdeb5e6dcf7ea50a0df1cb914a1",
+        "clause_bytes": 64097476
+      },
+      "phases_sha256": "4a5a993241610e4cfbe2226ecaba0d45a8fff2a4439ee05f5a083db640b31fe8",
+      "policy": {
+        "mode": "adaptive",
+        "transport": "two_swaps",
+        "prefix": "bit_decks",
+        "stock_suffix_links": 0
+      },
+      "options": {},
+      "project": true
+    }
+  },
+  "toys": {
+    "seed": 1483007,
+    "cases": [
+      {
+        "n": 7,
+        "trial": 0,
+        "keys": 146,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 1,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 7,
+        "trial": 2,
+        "keys": 1,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 3,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 7,
+        "trial": 4,
+        "keys": 131,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 5,
+        "keys": 131,
+        "texts": 3,
+        "messages": 1,
+        "interior_units": 0
+      },
+      {
+        "n": 7,
+        "trial": 6,
+        "keys": 1,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 7,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 7,
+        "trial": 8,
+        "keys": 131,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 9,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 7,
+        "trial": 10,
+        "keys": 1,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 11,
+        "keys": 78,
+        "texts": 3,
+        "messages": 1,
+        "interior_units": 0
+      },
+      {
+        "n": 9,
+        "trial": 0,
+        "keys": 491,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 1,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 9,
+        "trial": 2,
+        "keys": 1,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 3,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 9,
+        "trial": 4,
+        "keys": 463,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 5,
+        "keys": 1998,
+        "texts": 3,
+        "messages": 1,
+        "interior_units": 0
+      },
+      {
+        "n": 9,
+        "trial": 6,
+        "keys": 1,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 7,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 9,
+        "trial": 8,
+        "keys": 463,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 9,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 9,
+        "trial": 10,
+        "keys": 1,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 11,
+        "keys": 1998,
+        "texts": 3,
+        "messages": 1,
+        "interior_units": 0
+      }
+    ]
+  },
+  "known_keys": [
+    {
+      "n": 31,
+      "label_bits": 5,
+      "truth": "SAT",
+      "wrong_legal_row": "UNSAT",
+      "changed_letter": 1,
+      "first_known_conflict": [
+        0,
+        30
+      ],
+      "reencrypted_messages": 9,
+      "cnf": {
+        "variables": 203698,
+        "clauses": 1458706,
+        "literals": 4192955
+      },
+      "topology": {
+        "prefix_decks": 5,
+        "prefix_states": 332,
+        "prefix_links": 4,
+        "compact_swap_links": 317,
+        "emissions": 918,
+        "collapsed_suffix_links": 265,
+        "mux_routes": 312,
+        "suffix_links": 313
+      }
+    },
+    {
+      "n": 33,
+      "label_bits": 6,
+      "truth": "SAT",
+      "wrong_legal_row": "UNSAT",
+      "changed_letter": 1,
+      "first_known_conflict": [
+        0,
+        25
+      ],
+      "reencrypted_messages": 9,
+      "cnf": {
+        "variables": 238981,
+        "clauses": 1793328,
+        "literals": 5196983
+      },
+      "topology": {
+        "prefix_decks": 5,
+        "prefix_states": 332,
+        "prefix_links": 4,
+        "compact_swap_links": 317,
+        "emissions": 918,
+        "collapsed_suffix_links": 265,
+        "mux_routes": 312,
+        "suffix_links": 313
+      }
+    }
+  ],
+  "final_cnf_equals_archive": true,
+  "checks_timing": {
+    "formula": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/dc1483_checks.py",
+        "hash",
+        "generated/dc1483/outputs/formula.json",
+        "generated/dc1483/inputs/29-replay.json",
+        "generated/dc1483/inputs/29-en0.root.json"
+      ],
+      "launched_utc": "2026-11-19T21:02:38.431776+00:00",
+      "free_bytes_before": 56524800000,
+      "budget_seconds": 300,
+      "awake_seconds": 27.98674966697581,
+      "watchdog": null,
+      "peak_rss_bytes": 137625600,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 23.433129,
+      "rss_trace": {
+        "path": "generated/dc1483/outputs/formula.rss.json",
+        "bytes": 1229,
+        "sha256": "74a986d6f40a91eef724e9bfb65467fa37986d2a384461cdcb3ec76224553e96"
+      },
+      "log": {
+        "path": "generated/dc1483/outputs/formula.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "toy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/dc1483_checks.py",
+        "toys",
+        "generated/dc1483/outputs/toy.json",
+        "generated/dc1483/inputs/29-replay.json"
+      ],
+      "launched_utc": "2026-11-19T21:05:17.481426+00:00",
+      "free_bytes_before": 56115200000,
+      "budget_seconds": 480,
+      "awake_seconds": 12.51031983399298,
+      "watchdog": null,
+      "peak_rss_bytes": 128827392,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 8.843026,
+      "rss_trace": {
+        "path": "generated/dc1483/outputs/toy.rss.json",
+        "bytes": 530,
+        "sha256": "5ca4595b40183884cddde7261ca51cf76656a9eb7e9e795d91a24ffd1660cd84"
+      },
+      "log": {
+        "path": "generated/dc1483/outputs/toy.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "known31": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/dc1483_checks.py",
+        "known",
+        "generated/dc1483/outputs/known31.json",
+        "generated/dc1483/inputs/opened31_en0.json",
+        "generated/dc1483/answers/opened31_en0.json",
+        "generated/dc1483/answers/opened31_en1.json"
+      ],
+      "launched_utc": "2026-11-19T21:03:23.623768+00:00",
+      "free_bytes_before": 56524800000,
+      "budget_seconds": 180,
+      "awake_seconds": 12.301661833073013,
+      "watchdog": null,
+      "peak_rss_bytes": 527073280,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 11.106144,
+      "rss_trace": {
+        "path": "generated/dc1483/outputs/known31.rss.json",
+        "bytes": 530,
+        "sha256": "0e094d2576325fbdb182d068ba8083adfa9e639d57200940a1f4921e23eb2462"
+      },
+      "log": {
+        "path": "generated/dc1483/outputs/known31.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "known33": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/dc1483_checks.py",
+        "known",
+        "generated/dc1483/outputs/known33.json",
+        "generated/dc1483/inputs/opened33_en0.json",
+        "generated/dc1483/answers/opened33_en0.json",
+        "generated/dc1483/answers/opened33_en1.json"
+      ],
+      "launched_utc": "2026-11-19T21:03:35.928521+00:00",
+      "free_bytes_before": 56524800000,
+      "budget_seconds": 180,
+      "awake_seconds": 14.138211874989793,
+      "watchdog": null,
+      "peak_rss_bytes": 622280704,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 12.506789,
+      "rss_trace": {
+        "path": "generated/dc1483/outputs/known33.rss.json",
+        "bytes": 629,
+        "sha256": "17a0d708d2c738e2ddbde0d1e8720599e04a20d39a0956fb62fa9941769755cb"
+      },
+      "log": {
+        "path": "generated/dc1483/outputs/known33.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}
