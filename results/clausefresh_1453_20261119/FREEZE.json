@@ -1,0 +1,130 @@
+{
+  "utc": "2026-11-19T05:59:17.060605+00:00",
+  "awake_seconds": 428.83490954199806,
+  "remaining_seconds": 12171.164856042014,
+  "free_bytes": 104448000000,
+  "status": "FROZEN_BEFORE_TIMED_SOLVING",
+  "stage0": {
+    "path": "results/clausefresh_1453_20261119/STAGE0.json",
+    "bytes": 16640,
+    "sha256": "8d0dc3d91fe0a670505c6244641bf71705e71b58abd9539268fc836a23b0dfbe"
+  },
+  "implementation": [
+    {
+      "path": "scripts/cf1453_data.py",
+      "bytes": 9713,
+      "sha256": "b792a72cf4c5dbde2f2556207a17aac7861064ec11fba3abbc660c202da6e234"
+    },
+    {
+      "path": "scripts/cf1453_watch.py",
+      "bytes": 5609,
+      "sha256": "38234c31d9426f39c415601e8c3d6e79bbc2f58631898559a7091b2a3d02d108"
+    },
+    {
+      "path": "scripts/cf1453_prepare.py",
+      "bytes": 763,
+      "sha256": "d06580a2f1ca50a882d2ae3a9b866d0273601e50ffeaba0c1eb6b1e70a060b25"
+    },
+    {
+      "path": "scripts/cf1453_run.py",
+      "bytes": 11050,
+      "sha256": "0c7dc9c8f9bccf9612310084502d398cc0336cc821c130abc393f052eff364d6"
+    },
+    {
+      "path": "scripts/cf1453_evaluate.py",
+      "bytes": 4814,
+      "sha256": "7f592f776d4f2c9e606c8b4d576e5a8a4cf00b725d297ebf4f5fe427aaa2fb43"
+    },
+    {
+      "path": "scripts/cf1453_freeze.py",
+      "bytes": 5375,
+      "sha256": "fead87505f8a2176504fca4224f3fd1c4787663bc5972bae5388d80f8c15066c"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.15",
+    "ortools": "9.15.6755",
+    "python_sat": "1.9.dev17",
+    "numpy": "2.5.4"
+  },
+  "scope": "Opened synthetic practice only, zero fresh-gate credit.",
+  "framing": {
+    "law": "L1249",
+    "cards": 29,
+    "names_unknown": true,
+    "supplied_readers": true,
+    "messages": 9,
+    "known_letters": 385,
+    "total_letters": 1027
+  },
+  "cases": {
+    "primary": [
+      "en1",
+      "fi1"
+    ],
+    "union": [
+      "en0",
+      "en1",
+      "fi0",
+      "fi1"
+    ],
+    "controls": [
+      "null_en0",
+      "shuffled_en1"
+    ]
+  },
+  "budgets": {
+    "awake_limit_seconds": 12600,
+    "root_export_seconds": 90,
+    "search_seconds": 1800,
+    "repair_seconds": 1200,
+    "archive_seconds": 14400,
+    "memory_watchdog_bytes": 4294967296,
+    "disk_floor_bytes": 6442450944,
+    "workers": 2,
+    "search_threads_per_child": 1,
+    "search_text_limit": 400,
+    "repair_span_seconds": 300,
+    "reserve_seconds": 180,
+    "short_control_search_seconds": 720,
+    "short_control_repair_seconds": 480,
+    "grade_cap_seconds": 240,
+    "optional_order": [
+      "en0_oracle",
+      "fi0"
+    ]
+  },
+  "stages": {
+    "0": "Verify published bytes and opened packets, replay dev EN_c and dev en1, freeze and push.",
+    "1": "Independent parallel en1 and fi1 lanes, plain adaptive B/P then TAILENC. Observe each search at 600 s or terminal if earlier; no cross-plant stop. Grade only after children exit.",
+    "2": "Archived FRESHGATE38 null and prefix-matched SHUFFLED, same parallel clause and TAILENC pipeline. Run each at full budget when it fits; 720+480 s if short.",
+    "3": "Replay and deduplicate frozen retained witnesses, then grade per engine and union. C1 uses R2 followed by guarded R0. Report both decision checks, lost passes and scrambles.",
+    "4": "With at least 50 min left, run en0 adaptive clause for at most 1200 s/one certificate. Supply exactly the distinct nonstructural move rows used in the first message's 37-letter prefix, including the move across the first hidden boundary. No names/hidden text supplied. Exclude oracle certificates from all unions. Next, if at least 30 min and full 1800+1200 s plus root/proof/closeout reserve fit, run fi0 and publish a separate updated coverage union.",
+    "5": "Record the opened practice row. Prepare an unsubmitted fresh-gate handoff only if at least 3/4 pass with clean controls and no wrong return."
+  },
+  "solver": {
+    "search": "1426 adaptive plain B/P, frozen seed and independent runtimes",
+    "repair": "Frozen 1451 TAILENC: best clause S leader, three lowest-R2 hidden messages, releases 16, 32 and whole, strict R2 improvement, same bigram weights and rank caps",
+    "observations": "Read the existing atomic snapshot. Report 29 times fully fixed unsupplied move rows as a lower bound, apart from any oracle-supplied rows."
+  },
+  "selector": {
+    "fourgram_floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "worst_message_floor": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    },
+    "top": 20,
+    "maximum_spread": 20,
+    "minimum_correct": 1007,
+    "order": "Clause first, repair second, archive third. Stable encounter ties.",
+    "certification": "Both legal keys replay all nine messages exactly. Grade all retained witnesses. Require all unavailable distinct digests outside the top 20."
+  },
+  "controls": {
+    "shuffle_seed": 1453,
+    "scramble_seed": 1451,
+    "shuffled": "Keep en1's ciphertext prefix and crib intact in each message and permute its hidden ciphertext multiset until different and without adjacent doubles.",
+    "scrambled": "1451 shared per-message hidden-text permutations, scoring only. Use retained full texts. Exclude metadata-only rows.",
+    "success": "No C1 return for either solver control or for any scoring scramble."
+  }
+}
