@@ -147,8 +147,16 @@ def committed_freeze():
     path = OUT / "FREEZE.json"
     assert subprocess.check_output(["git", "show", f"HEAD:{path}"]) == path.read_bytes()
     spec = read(path)
+    amendment = OUT / "FREEZE_BUILD_AMENDMENT.json"
+    overrides = {}
+    if amendment.exists():
+        assert subprocess.check_output(["git", "show", f"HEAD:{amendment}"]) == amendment.read_bytes()
+        revised = read(amendment)
+        assert revised["freeze"] == pin(path)
+        overrides = {item["path"]: item for item in revised["replacement_implementation_pins"]}
+        assert set(overrides) == {"scripts/cl1466_inputs.py", "scripts/cl1466_run.py"}
     for pin_spec in spec["implementation"] + [spec["pins"]]:
-        verify(pin_spec)
+        verify(overrides.get(pin_spec["path"], pin_spec))
     build = read(spec["pins"]["path"])
     for pin_spec in [build["engine"], build["extension"], build["python"], *build["runtime"]]:
         verify(pin_spec)

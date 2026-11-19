@@ -63,12 +63,16 @@ def build_root():
         assert source.count(old) == 1, old
         source = source.replace(old, new)
     path.write_text(source)
-    timing = solo(Job("compile_clamped_root", 90, lambda _: [
+    obj = path.with_suffix(".o")
+    compile_timing = solo(Job("compile_clamped_root", 90, lambda _: [
         "clang++", "-O3", "-std=c++17", "-Wno-deprecated-declarations",
-        "-I", "scripts", path, "-o", CLAMPED_ROOT,
+        "-I", "scripts", "-c", path, "-o", obj,
     ]))
-    assert timing["returncode"] == 0
-    return dict(source=pin(path), binary=pin(CLAMPED_ROOT), timing=timing)
+    link_timing = solo(Job("link_clamped_root", 30, lambda _: [
+        "clang++", obj, "-o", CLAMPED_ROOT,
+    ]))
+    assert compile_timing["returncode"] == link_timing["returncode"] == 0
+    return dict(source=pin(path), binary=pin(CLAMPED_ROOT), compile=compile_timing, link=link_timing)
 
 
 def root_job(label, case, cap=90):

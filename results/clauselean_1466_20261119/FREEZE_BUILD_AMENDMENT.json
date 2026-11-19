@@ -1,0 +1,111 @@
+{
+  "utc": "2026-11-19T11:49:50.542809+00:00",
+  "awake_seconds": 1591.5269597499864,
+  "remaining_seconds": 11008.472751207999,
+  "free_bytes": 96665600000,
+  "status": "FROZEN_BUILD_ONLY",
+  "freeze": {
+    "path": "results/clauselean_1466_20261119/FREEZE.json",
+    "bytes": 7888,
+    "sha256": "949ec3ecb4c08ff7d6ef76737ad5bf58513e244df8cd023c6cef2006784838d0"
+  },
+  "replacement_implementation_pins": [
+    {
+      "path": "scripts/cl1466_inputs.py",
+      "bytes": 7393,
+      "sha256": "5b2150a3b1a1285ea5ff21a910a7ae1cfab02aeb387e18c7303121265c9afa67"
+    },
+    {
+      "path": "scripts/cl1466_run.py",
+      "bytes": 18404,
+      "sha256": "b5e419ee9c6cad2df9ca1e4773fa051e550b36ed161e6ad5ebe57945a18946c8"
+    }
+  ],
+  "reason": "Apple clang's combined compile/link could not allocate an implicit temporary object. Compile to an explicit workspace object, then link. Original C++ source, compilation settings, variant, seeds, inputs, test and success criteria retained.",
+  "failed_attempt": {
+    "command": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations",
+      "-I",
+      "scripts",
+      "generated/cl1466/root_export.cpp",
+      "-o",
+      "generated/cl1466/root_export"
+    ],
+    "launched_utc": "2026-11-19T11:48:37.978999+00:00",
+    "free_bytes_before": 96665600000,
+    "budget_seconds": 90,
+    "awake_seconds": 0.50438454200048,
+    "watchdog": null,
+    "peak_rss_bytes": 16498688,
+    "returncode": 1,
+    "reaped": true,
+    "rss_trace": {
+      "path": "generated/cl1466/outputs/compile_clamped_root.rss.json",
+      "bytes": 46,
+      "sha256": "8163f1253a099829e9963b41f3e9c2b013076f690711198708d1a823eedaf46b"
+    },
+    "log": {
+      "path": "generated/cl1466/outputs/compile_clamped_root.log",
+      "bytes": 73,
+      "sha256": "7b59b4a6b38732372c426040ebbc7ce856d3bfd47e7d300cee02a74f1eff1d37"
+    }
+  },
+  "probes": [
+    {
+      "command": [
+        "/usr/bin/clang++",
+        "-c",
+        "generated/cl1466/compile_probe.cpp",
+        "-o",
+        "generated/cl1466/compile_probe.cpp.o"
+      ],
+      "launched_utc": "2026-11-19T11:49:25.589628+00:00",
+      "free_bytes_before": 96665600000,
+      "budget_seconds": 30,
+      "awake_seconds": 0.2220337090548128,
+      "watchdog": null,
+      "peak_rss_bytes": 27885568,
+      "returncode": 0,
+      "reaped": true,
+      "rss_trace": {
+        "path": "generated/cl1466/outputs/toolchain_object.rss.json",
+        "bytes": 46,
+        "sha256": "932d263e9fcc5edac322c7a816ccaa5b9de27865f576fc6f43b2cfd9fb1f12ec"
+      },
+      "log": {
+        "path": "generated/cl1466/outputs/toolchain_object.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "command": [
+        "/usr/bin/clang++",
+        "generated/cl1466/compile_probe.cpp.o",
+        "-o",
+        "generated/cl1466/compile_probe.cpp.bin"
+      ],
+      "launched_utc": "2026-11-19T11:49:25.814976+00:00",
+      "free_bytes_before": 96665600000,
+      "budget_seconds": 30,
+      "awake_seconds": 0.4179335840744898,
+      "watchdog": null,
+      "peak_rss_bytes": 39124992,
+      "returncode": 0,
+      "reaped": true,
+      "rss_trace": {
+        "path": "generated/cl1466/outputs/toolchain_link.rss.json",
+        "bytes": 46,
+        "sha256": "795114036196500848468ce0caab9cdd8b99f7c0cff9b566c1296a8d7b105a32"
+      },
+      "log": {
+        "path": "generated/cl1466/outputs/toolchain_link.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}
