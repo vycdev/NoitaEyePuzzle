@@ -28,7 +28,8 @@ input from the diagnostic answers to the fix. Report the two populations
 separately as well.
 
 G-HINT uses a left-to-right beam of width 24, a cap of 48 alternatives per row,
-and a fixed 60-second guide budget including initial feasibility when needed.
+and a fixed 60-second guide budget. When needed, first use at most 30 seconds
+to find a legal seed without optimizing.
 Each branch changes the current emitted letter's move row within the exact
 endpoint menu and fixed root domains. Each retained prefix has a concrete
 deck and legal row table reproducing both the prefix and all known exterior

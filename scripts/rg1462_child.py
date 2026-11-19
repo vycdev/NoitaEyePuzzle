@@ -14,11 +14,15 @@ from lr1434_score import Model
 
 
 def verify_dependencies():
+    from importlib.metadata import version
+
     freeze = PRIOR / "FREEZE.json"
     publish_check(freeze, "4e65cbfcc")
     for name in ("STAGE3", "GRADE", "BULK_MANIFEST"):
         publish_check(PRIOR / f"{name}.json", "d305b5c98")
     protocol = read(freeze)
+    assert protocol["runtime"] == dict(python=sys.version.split()[0],
+                                      ortools=version("ortools"), numpy=version("numpy"))
     specs = [
         *protocol["implementation"], *protocol["prior_freezes"], *protocol["language_assets"],
         protocol["root"], protocol["stage0"], protocol["checks"], pin(freeze),
@@ -28,6 +32,9 @@ def verify_dependencies():
         prior = read(source / "FREEZE.json")
         specs.extend(prior["implementation"])
         specs.append(pin(source / "FREEZE.json"))
+    specs.extend(read(PRIOR / "STAGE0.json")["code"].values())
+    scoring = read(protocol["prior_freezes"][1]["path"])["scoring"]
+    specs.extend([scoring["r2"], scoring["guard"]])
     # Inherited scorer, integer objective, and independent physical replay.
     specs.extend(pin(f"scripts/{name}.py") for name in (
         "to1442_model", "to1442_search", "te1444_model", "te1444_pins", "lr1434_score",
@@ -91,14 +98,21 @@ def panel_case(label, new_paths=(), *, old=False):
         truth = read(verified(spec))
         physical_truth(case, truth)
     repairs = []
+    repair_accuracy = []
     for path in new_paths:
         run = read(path)
         for row in run["candidates"]:
             repairs.append(row)
+            if truth is not None:
+                text = row["witness"]["plaintext"]
+                repair_accuracy.append(sum(left == right for body, target in
+                    zip(text, truth["plaintext"], strict=True)
+                    for left, right in zip(body, target, strict=True)))
     result = decide(case, truth, pools + ([("endpoint repair", repairs)] if repairs else []))
     summary = dict(c1=result["c1"], pass_98=passed(result) if truth else False,
                    best_correct=result["best_correct"], checks=result["checks"],
                    qualified=result["equivalent_at_98"], repair_records=len(repairs),
+                   best_repair_correct=max(repair_accuracy, default=None),
                    top_digests=result["top_digests"], message_checks=sum(
                        row["exact_message_checks"] for row in result["records_by_source"].values()))
     if old:
@@ -133,6 +147,17 @@ if __name__ == "__main__":
     elif mode == "diagnose":
         from rg1462_bench import compare_panel
         compare_panel()
+
+    elif mode == "toys":
+        from rg1462_checks import exact_toys
+        exact_toys(args[0], float(deadline))
+    elif mode == "off":
+        from rg1462_bench import spec_path
+        from rg1462_checks import verify_off
+        from rg1462_search import BASELINE, solve
+        dest = output(f"off_{args[0]}")
+        solve(read(spec_path(args[0])), BASELINE, dest, float(deadline))
+        verify_off(args[0], dest)
 
     elif mode == "panel_grade":
         panel_case(args[0], args[1:])

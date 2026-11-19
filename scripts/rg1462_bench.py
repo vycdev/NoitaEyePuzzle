@@ -94,7 +94,12 @@ def assess(case, run, planted, outside, *, mixed_legal=None):
     selected_correct = correct(selected)
     best_correct = correct(best)
     any_correct = max(map(correct, candidates), default=None)
-    if best_correct == len(line):
+    best_released = (accuracy(line[start:], best["witness"]["plaintext"][message][start:])
+                     if best else None)
+    selected_released = (accuracy(line[start:], selected["witness"]["plaintext"][message][start:])
+                         if selected else None)
+    solved = best_released == len(line) - start
+    if solved:
         label = "solved"
     elif not compatible and mixed_legal is not True:
         label = "infeasible_splice" if mixed_legal is False else "unresolved_splice"
@@ -109,8 +114,8 @@ def assess(case, run, planted, outside, *, mixed_legal=None):
                 bound=bound, selected_correct=selected_correct, objective_leader_correct=best_correct,
                 maximum_found_correct=any_correct, total=len(line), start=start, message=message+1,
                 status=run["status"], candidates=len(candidates), planted_exterior=compatible,
-                splice_legal=True if compatible or best_correct == len(line) else mixed_legal,
-                released_correct=selected_correct-start if selected_correct is not None else None,
+                splice_legal=True if compatible or solved else mixed_legal,
+                released_correct=selected_released,
                 released_total=len(line)-start, pass_98=passing,
                 selected_exact=selected_correct == len(line),
                 any_98=any_correct is not None and any_correct * 100 >= 98 * len(line))
