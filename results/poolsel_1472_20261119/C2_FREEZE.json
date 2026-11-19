@@ -1,0 +1,69 @@
+{
+  "clauses": [
+    {
+      "minimums": [
+        [
+          "worst",
+          -3.625
+        ],
+        [
+          "envelope",
+          -0.1
+        ]
+      ],
+      "singleton": false
+    },
+    {
+      "minimums": [
+        [
+          "worst",
+          -3.775
+        ]
+      ],
+      "singleton": true
+    },
+    {
+      "minimums": [
+        [
+          "median",
+          -1.95
+        ],
+        [
+          "gap",
+          0.004
+        ]
+      ],
+      "singleton": false
+    }
+  ],
+  "development": {
+    "bytes": 24646,
+    "path": "results/poolsel_1472_20261119/STAGE1.json",
+    "sha256": "9364e11ad91adcf496aa50fff7bac20a67c04d19fcea1e101b853e9abc7d39f6"
+  },
+  "implementation": [
+    {
+      "bytes": 6022,
+      "path": "scripts/ps1472_selector.py",
+      "sha256": "d1cd2e012d36f7044c2c7316b633fa443fe9f6033aa0e69e53e241654ddcf96a"
+    },
+    {
+      "bytes": 9462,
+      "path": "scripts/ps1472_pool.py",
+      "sha256": "b8bd876b894f380bcb72d6443824a3d732eec5e1a257f7342d006065485b8ef6"
+    },
+    {
+      "bytes": 11452,
+      "path": "scripts/ps1472_dev.py",
+      "sha256": "b8c8eff65818b1372bb330c41f3d2c9ebea6ab30df9ce91641a5c9be37bf8ae2"
+    }
+  ],
+  "method": "mean",
+  "registration": {
+    "bytes": 3639,
+    "path": "results/poolsel_1472_20261119/CANDIDATES.json",
+    "sha256": "42437121241e1e81d8b3cc2e37a181a1306c2a51ced1bbbfa4843ab73ea757cb"
+  },
+  "registration_commit": "701e644b12b34fa5f036f9fc89036b3ef48c6976",
+  "threshold": 1007
+}
