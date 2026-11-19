@@ -1,0 +1,78 @@
+{
+  "utc": "2026-11-19T21:58:54.899821+00:00",
+  "awake_seconds": 1500.906580458046,
+  "remaining_seconds": 12899.092828916968,
+  "free_bytes": 54067200000,
+  "status": "COMPLETE",
+  "first_failures": [
+    {
+      "model": 1,
+      "first": [
+        1,
+        84
+      ],
+      "method": "direct replay"
+    },
+    {
+      "model": 2,
+      "first": [
+        1,
+        94
+      ],
+      "method": "direct replay"
+    },
+    {
+      "model": 3,
+      "first": [
+        1,
+        98
+      ],
+      "method": "deduced from the archived per-message maximum and two reproduced models"
+    }
+  ],
+  "archived_model_count": 3,
+  "observed_max_lengths": [
+    93,
+    102,
+    117,
+    101,
+    123,
+    70,
+    118,
+    106,
+    80
+  ],
+  "archived_max_lengths": [
+    97,
+    102,
+    117,
+    101,
+    136,
+    77,
+    118,
+    112,
+    86
+  ],
+  "direct_trace_matches_all_archived_aggregates": false,
+  "inferred_failures": [
+    [
+      1,
+      98
+    ],
+    [
+      6,
+      78
+    ],
+    [
+      8,
+      113
+    ],
+    [
+      9,
+      87
+    ]
+  ],
+  "inferred_model_failure_count": 6,
+  "final_conflicts_replay": 1071888,
+  "final_conflicts_archive": 1174803
+}

@@ -1,0 +1,206 @@
+{
+  "utc": "2026-11-19T22:44:30.715562+00:00",
+  "awake_seconds": 4236.721696165972,
+  "remaining_seconds": 10163.27829883399,
+  "free_bytes": 51200000000,
+  "status": "CONTINUE",
+  "cases": {
+    "en0": {
+      "F2": {
+        "status": "CAPPED",
+        "certificates": 0,
+        "first_certificate_seconds": null,
+        "best_correct": null,
+        "C1": null,
+        "pass_98": false,
+        "null_clean": null,
+        "readable": 0,
+        "nodes": 628212,
+        "evictions": 329150,
+        "peak_rss_bytes": 1299988480,
+        "native_seconds": 1198.521674,
+        "timing": {
+          "command": [
+            "generated/dlb1457/dlb1457",
+            "generated/ds1484/inputs/dev30_F2_en0.txt",
+            "generated/ds1484/outputs/dev30_F2_en0.json",
+            "--frontier-6430"
+          ],
+          "launched_utc": "2026-11-19T22:04:25.669601+00:00",
+          "free_bytes_before": 54067200000,
+          "budget_seconds": 1200,
+          "awake_seconds": 1198.706560291932,
+          "watchdog": null,
+          "peak_rss_bytes": 1299988480,
+          "returncode": 0,
+          "reaped": true,
+          "cpu_seconds": 863.776814,
+          "rss_trace": {
+            "path": "generated/ds1484/outputs/dev30_F2_en0.rss.json",
+            "bytes": 54590,
+            "sha256": "bc4c5d503a18a204d15661117d0f3c9ed59b342694b7f2fa40c72374f1077e6f"
+          },
+          "log": {
+            "path": "generated/ds1484/outputs/dev30_F2_en0.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "evaluable": true
+      },
+      "clause": {
+        "status": "CAPPED",
+        "certificates": 346,
+        "first_certificate_seconds": 108.26561825000681,
+        "best_correct": 1027,
+        "C1": {
+          "sha256": "798a5d54db9a419bb1b19a6a9c3fbae86d9850fed9d6ad15fc7715d0b70d39f8",
+          "old4": -2.219821961678711,
+          "S": -2.0724314495131364,
+          "worst_message": -3.179255485526633,
+          "worst_message_floor": -3.6062936532422634,
+          "correct": 1027,
+          "residual_positions": [],
+          "equivalent": true,
+          "exact_messages": 9,
+          "seconds": 109.19236058392562
+        },
+        "pass_98": false,
+        "null_clean": null,
+        "readable": 1,
+        "conflicts": 500086,
+        "first_model_seconds": 102.4640615839744,
+        "models": 812,
+        "rejected_models": 9,
+        "peak_rss_bytes": 885522432,
+        "native_seconds": 1199.0769731249893,
+        "timing": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/dc1483_engine.py",
+            "generated/ds1484/inputs/dev30_en0.json",
+            "generated/ds1484/inputs/dev30_en0.root.json",
+            "generated/ds1484/outputs/dev30_clause_en0.json",
+            "649979.403708166",
+            "400",
+            "648780.203708166"
+          ],
+          "launched_utc": "2026-11-19T22:04:25.674491+00:00",
+          "free_bytes_before": 54067200000,
+          "budget_seconds": 1200,
+          "awake_seconds": 1200.299543375033,
+          "watchdog": "time",
+          "peak_rss_bytes": 885522432,
+          "returncode": -9,
+          "reaped": true,
+          "cpu_seconds": 865.036124,
+          "rss_trace": {
+            "path": "generated/ds1484/outputs/dev30_clause_en0.rss.json",
+            "bytes": 52688,
+            "sha256": "4f1567914c926092287c740dfcb3ee871cff17b3b257bb7a9fd9c61b1aa520cd"
+          },
+          "log": {
+            "path": "generated/ds1484/outputs/dev30_clause_en0.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "evaluable": false
+      }
+    },
+    "fi0": {
+      "F2": {
+        "status": "CAPPED",
+        "certificates": 0,
+        "first_certificate_seconds": null,
+        "best_correct": null,
+        "C1": null,
+        "pass_98": false,
+        "null_clean": null,
+        "readable": 0,
+        "nodes": 1090667,
+        "evictions": 722238,
+        "peak_rss_bytes": 1299775488,
+        "native_seconds": 1198.518622333,
+        "timing": {
+          "command": [
+            "generated/dlb1457/dlb1457",
+            "generated/ds1484/inputs/dev30_F2_fi0.txt",
+            "generated/ds1484/outputs/dev30_F2_fi0.json",
+            "--frontier-6430"
+          ],
+          "launched_utc": "2026-11-19T22:24:24.402005+00:00",
+          "free_bytes_before": 53657600000,
+          "budget_seconds": 1200,
+          "awake_seconds": 1198.760522000026,
+          "watchdog": null,
+          "peak_rss_bytes": 1299775488,
+          "returncode": 0,
+          "reaped": true,
+          "cpu_seconds": 863.5983510000001,
+          "rss_trace": {
+            "path": "generated/ds1484/outputs/dev30_F2_fi0.rss.json",
+            "bytes": 54866,
+            "sha256": "f77bce61288b1ee0e244a20b33c934496cd3af2ca4588a4a3f9fd34aa55aa85d"
+          },
+          "log": {
+            "path": "generated/ds1484/outputs/dev30_F2_fi0.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "evaluable": true
+      },
+      "clause": {
+        "status": "CAPPED",
+        "certificates": 0,
+        "first_certificate_seconds": null,
+        "best_correct": null,
+        "C1": null,
+        "pass_98": false,
+        "null_clean": null,
+        "readable": 0,
+        "conflicts": 685012,
+        "first_model_seconds": 83.90856354101561,
+        "models": 5,
+        "rejected_models": 5,
+        "peak_rss_bytes": 979468288,
+        "native_seconds": 1199.6281602910021,
+        "timing": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/dc1483_engine.py",
+            "generated/ds1484/inputs/dev30_fi0.json",
+            "generated/ds1484/inputs/dev30_fi0.root.json",
+            "generated/ds1484/outputs/dev30_clause_fi0.json",
+            "651179.755027",
+            "400",
+            "649980.555027"
+          ],
+          "launched_utc": "2026-11-19T22:24:26.025561+00:00",
+          "free_bytes_before": 53657600000,
+          "budget_seconds": 1200,
+          "awake_seconds": 1199.9157502909657,
+          "watchdog": null,
+          "peak_rss_bytes": 979468288,
+          "returncode": 0,
+          "reaped": true,
+          "cpu_seconds": 866.25231,
+          "rss_trace": {
+            "path": "generated/ds1484/outputs/dev30_clause_fi0.rss.json",
+            "bytes": 52863,
+            "sha256": "0bfb77217917a815dc23810a96ecb8358f183ea41a3c351d1f53025cc06ba7f7"
+          },
+          "log": {
+            "path": "generated/ds1484/outputs/dev30_clause_fi0.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "evaluable": true
+      }
+    }
+  }
+}

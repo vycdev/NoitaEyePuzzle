@@ -1,0 +1,199 @@
+{
+  "utc": "2026-11-19T21:37:09.455279+00:00",
+  "awake_seconds": 195.45609949994832,
+  "remaining_seconds": 14204.543896291987,
+  "free_bytes": 54886400000,
+  "status": "PASS",
+  "paired_historical_texts": 4,
+  "fresh_keys_reencrypting_all_nine": 4,
+  "known": {
+    "n": 30,
+    "label_bits": 5,
+    "truth": "SAT",
+    "wrong_legal_row": "UNSAT",
+    "changed_letter": 1,
+    "first_known_conflict": [
+      0,
+      39
+    ],
+    "reencrypted_messages": 9,
+    "cnf": {
+      "variables": 197824,
+      "clauses": 1418561,
+      "literals": 4071821
+    },
+    "topology": {
+      "prefix_decks": 5,
+      "prefix_states": 332,
+      "prefix_links": 4,
+      "compact_swap_links": 317,
+      "emissions": 918,
+      "collapsed_suffix_links": 265,
+      "mux_routes": 312,
+      "suffix_links": 313
+    }
+  },
+  "toys": {
+    "seed": 1483007,
+    "cases": [
+      {
+        "n": 7,
+        "trial": 0,
+        "keys": 146,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 1,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 7,
+        "trial": 2,
+        "keys": 1,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 3,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 7,
+        "trial": 4,
+        "keys": 131,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 7,
+        "trial": 5,
+        "keys": 131,
+        "texts": 3,
+        "messages": 1,
+        "interior_units": 0
+      },
+      {
+        "n": 9,
+        "trial": 0,
+        "keys": 491,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 1,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 9,
+        "trial": 2,
+        "keys": 1,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 3,
+        "keys": 1,
+        "texts": 1,
+        "messages": 2,
+        "interior_units": 4
+      },
+      {
+        "n": 9,
+        "trial": 4,
+        "keys": 463,
+        "texts": 1,
+        "messages": 1,
+        "interior_units": 2
+      },
+      {
+        "n": 9,
+        "trial": 5,
+        "keys": 1998,
+        "texts": 3,
+        "messages": 1,
+        "interior_units": 0
+      }
+    ]
+  },
+  "timing": {
+    "known30": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ds1484_checks.py",
+        "known",
+        "generated/ds1484/outputs/known30.json",
+        "generated/ds1484/inputs/dev30_en0.json",
+        "generated/ds1484/answers/dev30_en0.json",
+        "generated/ds1484/answers/dev30_en1.json"
+      ],
+      "launched_utc": "2026-11-19T21:37:02.691496+00:00",
+      "free_bytes_before": 54886400000,
+      "budget_seconds": 180,
+      "awake_seconds": 6.519999374984764,
+      "watchdog": null,
+      "peak_rss_bytes": 511721472,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 5.207942,
+      "rss_trace": {
+        "path": "generated/ds1484/outputs/known30.rss.json",
+        "bytes": 288,
+        "sha256": "1e009316ea47116695ff97aaa07330ba070da05256b90483146b227000ceec37"
+      },
+      "log": {
+        "path": "generated/ds1484/outputs/known30.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "toys": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ds1484_checks.py",
+        "toys",
+        "generated/ds1484/outputs/toys.json",
+        "generated/ds1484/inputs/dev30_en0.json"
+      ],
+      "launched_utc": "2026-11-19T21:37:02.694990+00:00",
+      "free_bytes_before": 54886400000,
+      "budget_seconds": 300,
+      "awake_seconds": 6.758985041989945,
+      "watchdog": null,
+      "peak_rss_bytes": 128548864,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 5.618248,
+      "rss_trace": {
+        "path": "generated/ds1484/outputs/toys.rss.json",
+        "bytes": 336,
+        "sha256": "e7b2fac73ede8c5ef54d54bb990244f0b07c246f1e54e2deb093c841219ab792"
+      },
+      "log": {
+        "path": "generated/ds1484/outputs/toys.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}
