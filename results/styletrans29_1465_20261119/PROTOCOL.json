@@ -1,0 +1,224 @@
+{
+  "available_styles": [],
+  "awake_seconds": 759.0420644170372,
+  "blind_trace": null,
+  "free_bytes": 97484800000,
+  "historical_framing": {
+    "cards": 29,
+    "known_characters": 449,
+    "known_fraction": "7/16",
+    "known_prefixes": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ],
+    "law": "L1249",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "moves": "unknown except structural identity row0",
+    "names": "blank",
+    "null": "Same known-prefix-preserving suffix shuffle as1378 null_en0",
+    "readers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "source_requirement": "Two English and two Finnish unused, alias-checked public works; same source and framing protocol as1378; complete prior-work inventory required"
+  },
+  "nulls": [
+    {
+      "case": "null_en",
+      "language": "en",
+      "parent": "en0",
+      "search_seed": 1465004008,
+      "shuffle_seed": 1465005000,
+      "style": "G-EN"
+    },
+    {
+      "case": "null_fi",
+      "language": "fi",
+      "parent": "fi0",
+      "search_seed": 1465004009,
+      "shuffle_seed": 1465005001,
+      "style": "V-FI"
+    }
+  ],
+  "panel_seconds": 1200,
+  "pilot_seconds": 600,
+  "pins": {
+    "bytes": 5907,
+    "path": "results/styletrans29_1465_20261119/PINS.json",
+    "sha256": "571c368ace94d9653f69d33517c2ef20f55e0713339f4235f8a70cd77ff104c6"
+  },
+  "plants": [
+    {
+      "case": "en0",
+      "index": 0,
+      "key_seed": 11465003000000,
+      "language": "en",
+      "search_seed": 1465004000,
+      "source_seed": 1465003000000,
+      "style": "G-EN"
+    },
+    {
+      "case": "en1",
+      "index": 1,
+      "key_seed": 11465003000001,
+      "language": "en",
+      "search_seed": 1465004001,
+      "source_seed": 1465003000001,
+      "style": "G-EN"
+    },
+    {
+      "case": "en2",
+      "index": 2,
+      "key_seed": 11465003000002,
+      "language": "en",
+      "search_seed": 1465004002,
+      "source_seed": 1465003000002,
+      "style": "G-EN"
+    },
+    {
+      "case": "en3",
+      "index": 3,
+      "key_seed": 11465003000003,
+      "language": "en",
+      "search_seed": 1465004003,
+      "source_seed": 1465003000003,
+      "style": "G-EN"
+    },
+    {
+      "case": "fi0",
+      "index": 0,
+      "key_seed": 11465003000004,
+      "language": "fi",
+      "search_seed": 1465004004,
+      "source_seed": 1465003000004,
+      "style": "V-FI"
+    },
+    {
+      "case": "fi1",
+      "index": 1,
+      "key_seed": 11465003000005,
+      "language": "fi",
+      "search_seed": 1465004005,
+      "source_seed": 1465003000005,
+      "style": "V-FI"
+    },
+    {
+      "case": "fi2",
+      "index": 2,
+      "key_seed": 11465003000006,
+      "language": "fi",
+      "search_seed": 1465004006,
+      "source_seed": 1465003000006,
+      "style": "V-FI"
+    },
+    {
+      "case": "fi3",
+      "index": 3,
+      "key_seed": 11465003000007,
+      "language": "fi",
+      "search_seed": 1465004007,
+      "source_seed": 1465003000007,
+      "style": "V-FI"
+    }
+  ],
+  "replay_seconds": 600,
+  "rules": {
+    "ancestry": "Only if no pilot certificate and the pinned search scored some suffix letters, run a separate blind 600 s ancestry-observation replay. It gives no recovery credit. A first scored planted state counts only when its parent expansion belongs to the byte-identical completed expansion prefix shared with the official run. The evaluator opens only the eligible pilot answer after both logs are sealed. An unobserved or incomparable path is reported separately.",
+    "diagnosis": "Compare planted and best legal incumbent S with 1e-10 absolute tie tolerance. An old4 floor failure, a higher-scoring found competitor or a qualifying retained text not selected by C1 is score-limited. A better feasible planted score with no retained qualifying text is search-limited, including no incumbent. Report ties, tool failures and independent floor vetoes separately.",
+    "panel": "One fresh run per case. Style passes if at least 3 of 4 C1 returns meet 1007/1027 and both the returned and planted legal keys re-encrypt all nine messages; its matched null must have no certificate or C1 abstention. Independently count any null certificate above the historical readability floor.",
+    "pilot": "Any available pilot has a certificate or its planted path reaches the first scored suffix letter within the official run: panel both available styles. Otherwise panel G-EN only. A missing source blocks its plant and null cells.",
+    "resources": "Two one-thread children, 4 GiB RSS watchdog, 6 GiB floor, 12,600 awake seconds from START, 180 s closeout reserve. Priority: both available nulls, G-EN, V-FI.",
+    "sealing": "Commit protocol before generating. Commit input and answer hashes and planted score statistics before search. Record raw outputs and blind C1 selections before answer-bearing panel grading. No tracker input or supplied key is accepted by a solver."
+  },
+  "source_generator": [
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 14474,
+      "path": "scripts/ln1350_run.py",
+      "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+    },
+    {
+      "bytes": 20937,
+      "path": "scripts/bm1365_run.py",
+      "sha256": "a4b3f93c71fa3df930bd4c66335a5a14242b73e7335b2fab030913b6c5d49189"
+    },
+    {
+      "bytes": 24813,
+      "path": "scripts/fg1389_run.py",
+      "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+    },
+    {
+      "bytes": 15957,
+      "path": "scripts/fg1412_sources.py",
+      "sha256": "a5c76a644b7604030a77149d28f323c5b37a19b3f8f13e31aa913be966b0ac76"
+    },
+    {
+      "bytes": 16459,
+      "path": "scripts/fg1389_sources.py",
+      "sha256": "5fb4c7cebb0f237e3adca5cfecd339b786c69c407f296866e6dcf4015bd2b4e4"
+    }
+  ],
+  "sources": {
+    "bytes": 7125,
+    "path": "results/styletrans29_1465_20261119/SOURCE_RESERVATION.json",
+    "sha256": "3066f184d05426bef31eafb7ad1611fba53ecab6e731e959702323d7526898ab"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-19T11:04:25.046226+00:00"
+}
