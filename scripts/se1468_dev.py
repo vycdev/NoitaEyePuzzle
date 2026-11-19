@@ -156,7 +156,7 @@ def copy_pools():
     root = R / "copyrung_1413_20261118"
     inputs = load(root / "INPUTS.json")["cases"]["en0"]
     truth = load(path_for(inputs["answer"]))
-    for arm in ("7_16_base", "7_16_ties"):
+    for arm in ("7_16_base",):
         receipt = root / f"RUN_en0_{arm}.json"
         run = load(receipt)
         raw = load(path_for(inputs["arms"][arm]["packet"]))
@@ -166,7 +166,7 @@ def copy_pools():
         seal_path = path_for(run["output_seal"])
         seal = load(seal_path)
         meta, witnesses = stream_paths(seal_path.parent / "native.json", seal["artifacts"])
-        yield load_sample("1413 C1 copy-tie practice", arm, run["budget"], packet, truth, meta, witnesses,
+        yield load_sample("1413 opened base practice", arm, run["budget"], packet, truth, meta, witnesses,
                           run["certificates_in_budget"], audit=str(receipt))
 
 
@@ -187,36 +187,25 @@ def evaluate(samples, config):
 
 
 def choose(samples):
-    # Prefer retaining baseline decisions. Search strong-to-weak on the scaled
-    # lead within each support requirement and keep the tightest consensus
-    # bound needed by the known selection miss.
-    good = []
-    grid = (0.90, 0.80, 0.70, 0.60, 0.50, 0.40, 0.35, 0.30, 0.25, 0.20,
-            0.15, 0.10, 0.05)
-    for preserve in (True, False):
-        for min_candidates in (20, 10, 5):
-            for max_distance in (10, 15, 20):
-                for ratio in grid:
-                    cfg = dict(preserve_C1=preserve, min_candidates=min_candidates,
-                               max_first_to_consensus=max_distance, min_relative_lead=ratio)
-                    rows = evaluate(samples, cfg)
-                    target, = [r for r in rows if r["pool"] == "1465 V-FI panel" and r["case"] == "fi1"]
-                    if any(r["wrong"] for r in rows) or (target["C1_S"] or {}).get("correct") != 1027:
-                        continue
-                    lost = sum(bool(r["C1"] and not r["C1_S"]) for r in rows)
-                    good.append((lost, not preserve, -ratio, max_distance, -min_candidates, cfg, rows))
-    if not good:
-        return None, None, dict(eligible_configs=0, tried=2*3*3*len(grid))
-    best = min(good, key=lambda row: row[:5])
-    return best[-2], best[-1], dict(eligible_configs=len(good), tried=2*3*3*len(grid),
-                                   ratios=grid, consensus_limits=[10, 15, 20],
-                                   minimum_pools=[20, 10, 5],
-                                   selection="Minimize lost C1 returns, preserve C1 on ties, favor the "
-                                             "highest relative margin then the tightest consensus and largest pool.")
+    # The full top-20 range was dominated by a gap below the leading
+    # cluster. Use the median runner gap so that one split cannot set the scale.
+    config = dict(min_candidates=20, max_first_to_consensus=15, min_gap_ratio=2.5)
+    rows = evaluate(samples, config)
+    target, = [r for r in rows if r["pool"] == "1465 V-FI panel" and r["case"] == "fi1"]
+    passed = not any(r["wrong"] for r in rows) and (target["C1_S"] or {}).get("correct") == 1027
+    return (config if passed else None, rows if passed else None,
+            dict(candidate=config, passed=passed, prior_prototype=pin(OUT / "DEV_RANGE_PROTOTYPE.json"),
+                 rule="Keep C1 returns. On abstention, the highest-S candidate must be the top-20 "
+                      "medoid, pass both language floors and lie within 15 characters of the column "
+                      "consensus. Its S lead must be at least 2.5 times the median adjacent S gap "
+                      "among ranks 2–20. A zero median provides no relative-margin return."))
 
 
 def stage2():
-    begin("STAGE2")
+    if (OUT / "STAGE2_START.json").exists():
+        begin("STAGE2_RETRY")
+    else:
+        begin("STAGE2")
     assert not (OUT / "STAGE3_START.json").exists()
     samples = list(primary_pools()) + list(archived_long()) + list(replay_pools()) + list(copy_pools())
     # Keep old aliases and repeated cutoffs visible, without treating them as
@@ -235,6 +224,13 @@ def stage2():
     counts = Counter(s["pool"] for s in samples)
     return checkpoint("STAGE2", status="FROZEN_CANDIDATE" if config else "NO_RULE", config=config,
                       grid=grid, pool_counts=dict(counts), pool_count=len(samples),
+                      dev_scope="Previously revealed exact-framing native streams in this clone. "
+                                "The 1413 ties variant expands its crib to 500 positions. "
+                                "The 1452 free/spaced arms do not supply the frozen floor readers. "
+                                "Outside-clone 1393/1398/1414–16/1455/1458/1460 bulk was excluded; "
+                                "the 1466/1467 sealed work was outside the input scope.",
+                      loader_retries=["Opened 1378 archived reference was wrapped as a witness.",
+                                      "The 1413 tie arm revealed 500 crib positions, so it was excluded."],
                       null_count=sum(s["null"] for s in samples), records=profiles, decisions=decisions,
                       changed=sum(r["changed"] for r in decisions or []),
                       wrong_c1=sum(bool(r["C1_result"] and (r["null"] or r["C1_result"]["correct"] < MINIMUM))

@@ -1,4 +1,4 @@
-"""Compare unmodified C1 with a guarded margin normalized by the top pool's S spread."""
+"""Compare unmodified C1 with a guarded margin normalized by the runner-up gaps."""
 from collections import Counter
 from hashlib import sha256
 from math import isclose
@@ -69,10 +69,14 @@ def summarize(packet, ranked, buffers, rule):
     lead = first["S"] - ranked[1]["S"] if len(ranked) >= 2 else None
     spread = first["S"] - ranked[len(buffers) - 1]["S"]
     ratio = lead / spread if spread > 0 else None
+    runner_gaps = [ranked[i]["S"] - ranked[i+1]["S"] for i in range(1, len(buffers)-1)]
+    typical_gap = median(runner_gaps) if runner_gaps else None
+    gap_ratio = lead / typical_gap if typical_gap else None
     r2 = medoid if medoid["old4"] >= FLOOR and radius <= .02 * len(consensus) else None
     r0 = first if first["old4"] >= FLOOR and guarded and (lead is None or lead > MARGIN) else None
     profile = dict(first=first, medoid=medoid, top_count=len(buffers), radius=radius, lead=lead,
-                   spread=spread, relative_lead=ratio, guarded=bool(guarded),
+                   spread=spread, relative_lead=ratio, median_runner_gap=typical_gap,
+                   lead_over_median_runner_gap=gap_ratio, guarded=bool(guarded),
                    worst_message=quality["worst_message"],
                    first_to_consensus=distance(buffers[0], consensus),
                    first_median_distance=median(distance(buffers[0], other) for other in buffers))
@@ -85,13 +89,14 @@ def c1s(pool, config):
     if config is None or not pool["profile"]:
         return None, None
     profile = pool["profile"]
-    if pool["C1"] and config["preserve_C1"]:
+    if pool["C1"]:
         return pool["C1"], pool["C1_source"]
     if (profile["first"]["old4"] >= FLOOR and profile["guarded"]
             and profile["top_count"] >= config["min_candidates"]
+            and profile["first"]["rank"] == profile["medoid"]["rank"]
             and profile["first_to_consensus"] <= config["max_first_to_consensus"]
-            and profile["relative_lead"] is not None
-            and profile["relative_lead"] >= config["min_relative_lead"]):
+            and profile["lead_over_median_runner_gap"] is not None
+            and profile["lead_over_median_runner_gap"] >= config["min_gap_ratio"]):
         return profile["first"], "guarded relative S margin"
     return None, None
 
