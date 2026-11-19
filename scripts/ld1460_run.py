@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from pathlib import Path
 import os
 import signal
+from shutil import copyfile, move
 import subprocess
 import sys
 import time
@@ -18,12 +19,13 @@ from ld1460_common import (
 from ld1460_grade import pick
 
 PROTOCOL = OUT / "PROTOCOL.json"
+ERRATA = OUT / "CLI_CORRECTION.json"
 RESERVE = 180
 GRADE_CAP = 240
 
 
-def published():
-    path = str(PROTOCOL.relative_to(ROOT))
+def published(receipt=PROTOCOL):
+    path = str(receipt.relative_to(ROOT))
     local = subprocess.check_output(["git", "log", "-1", "--format=%H", "--", path],
                                     cwd=ROOT, timeout=15).decode().strip()
     remote = subprocess.check_output(["git", "ls-remote", "origin", "refs/heads/main"],
@@ -32,16 +34,17 @@ def published():
         if subprocess.run(["git", "merge-base", "--is-ancestor", local, ref],
                           cwd=ROOT, timeout=15, capture_output=True).returncode == 0:
             version = subprocess.check_output(["git", "show", f"{local}:{path}"], cwd=ROOT, timeout=15)
-            assert version == PROTOCOL.read_bytes()
+            assert version == receipt.read_bytes()
             return local
     raise RuntimeError("No published LAYOUTDEC freeze found")
 
 
 def verify_protocol(spec):
     stage0 = load(OUT / "STAGE0_PINS.json")
+    updated = {p["path"]: p for p in load(ERRATA)["updates"]}
     for item in (*stage0["files"], *stage0["C1"], *spec["pins"], spec["family"],
                  spec["sampler"], spec["root"]["source"], spec["root"]["binary"]):
-        verify_pin(item)
+        verify_pin(updated.get(item["path"], item))
     for case in spec["cases"].values():
         for name in ("input", "runtime", "answer"):
             if name in case:
@@ -55,6 +58,7 @@ class Job:
     layout: str
     readers: list
     phase: str = "start"
+    seconds: int = CAP
 
     @property
     def directory(self):
@@ -62,8 +66,8 @@ class Job:
 
     @property
     def cap(self):
-        return {"start": 35 if self.engine == "clause" else CAP,
-                "solve": CAP, "grade": GRADE_CAP}[self.phase]
+        return {"start": 35 if self.engine == "clause" else self.seconds,
+                "solve": self.seconds, "grade": GRADE_CAP}[self.phase]
 
     def start(self):
         directory = self.directory
@@ -74,14 +78,14 @@ class Job:
         sites = directory / "readers.json"
         if self.phase == "grade":
             return guard.start_child([PYTHON, "-B", ROOT / "scripts/ld1460_grade.py",
-                                      self.case, self.engine, native, sites, str(CAP),
+                                      self.case, self.engine, native, sites, str(self.seconds),
                                       directory / "index.json"], directory / "grade", GRADE_CAP)
         if self.phase == "solve":
-            return launch_clause(runtime, root, CAP, directory,
+            return launch_clause(runtime, root, self.seconds, directory,
                                  None if tuple(self.readers) == READERS else self.readers)
         write(sites, self.readers)
         if self.engine == "fg":
-            return launch_fg(self.case, self.readers, CAP, directory)
+            return launch_fg(self.case, self.readers, self.seconds, directory)
         prefix, layout = directory / "prefix.txt", directory / "readers.txt"
         prepare_root(runtime, self.readers, prefix)
         layout.write_text(" ".join(map(str, self.readers)) + "\n")
@@ -207,6 +211,54 @@ def factorial(spec, layouts, commit):
                      deferred=deferred, cases=results)
 
 
+
+def repair_factorial(spec, layouts, correction):
+    path = OUT / "STAGE2.json"
+    stage = load(path)
+    if not stage["errors"]:
+        return
+    initial = OUT / "STAGE2_INITIAL.json"
+    if not initial.exists():
+        copyfile(path, initial)
+    guard.checkpoint("STAGE2_REPAIR_START", published_correction=correction)
+    cases = stage["cases"]
+    jobs = []
+    for case, arms in cases.items():
+        layout = spec["cases"][case]["layout"]
+        for engine, result in arms.items():
+            if "error" not in result:
+                continue
+            job = job_for(case, engine, layout, layouts)
+            directory = job.directory
+            if result["phase"] == "grade":
+                log = directory / "grade/log"
+                if "str' object has no attribute 'read_text" not in log.read_text():
+                    continue
+                move(directory / "grade", directory / "grade_initial")
+                job.phase = "grade"
+            elif engine == "clause" and result["phase"] == "solve":
+                log = directory / "log"
+                if "too many values to unpack" not in log.read_text():
+                    continue
+                failed = directory / "cli_initial"
+                failed.mkdir()
+                for name in ("child.json", "launch.json", "log"):
+                    move(directory / name, failed / name)
+                assert result["child"]["awake_seconds"] < 1
+                job.phase, job.seconds = "solve", CAP - 1
+            else:
+                continue
+            jobs.append(job)
+    if not jobs:
+        return
+    deferred = stage["deferred"] + run_jobs(jobs, cases, OUT / "STAGE2_PROGRESS.json")
+    errors = [f"{case}/{engine}" for case, arms in cases.items()
+              for engine, result in arms.items() if "error" in result]
+    guard.checkpoint("STAGE2", status="TIME_LIMIT" if deferred else "ERRORS" if errors else "COMPLETE",
+                     errors=errors, deferred=deferred, cases=cases, corrected=pin(initial),
+                     published_correction=correction)
+
+
 def refute_case(case, spec, layouts):
     path = OUT / f"REFUTE_{case}.json"
     if path.exists():
@@ -280,12 +332,14 @@ def main():
     setup()
     stage, = sys.argv[1:]
     commit = published()
+    correction = published(ERRATA)
     spec = load(PROTOCOL)
     verify_protocol(spec)
     layouts = {row["id"]: row for row in load(ROOT / spec["family"]["path"])["29"]}
     if stage == "factorial":
         factorial(spec, layouts, commit)
     elif stage == "panel":
+        repair_factorial(spec, layouts, correction)
         panel(spec, layouts, commit)
     else:
         raise ValueError(stage)

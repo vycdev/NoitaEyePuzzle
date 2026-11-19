@@ -21,6 +21,7 @@ def prepare_root(packet, readers, target):
 
 
 if __name__ == "__main__":
-    mode, packet, root, output, deadline, invoked, sites = sys.argv[1:]
+    command, mode, packet, root, output, deadline, invoked, sites = sys.argv[1:]
+    assert command == "solve"
     case = case_with_readers(packet, read(sites))
     solve(case, read(root), Path(output), float(deadline), float(invoked), mode, 0)

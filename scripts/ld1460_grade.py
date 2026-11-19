@@ -117,4 +117,4 @@ def grade(case, engine, native, readers, cap, saved):
 
 if __name__ == "__main__":
     case, engine, native, sites, cap, saved = sys.argv[1:]
-    grade(case, engine, Path(native), load(sites), int(cap), Path(saved))
+    grade(case, engine, Path(native), load(Path(sites)), int(cap), Path(saved))
