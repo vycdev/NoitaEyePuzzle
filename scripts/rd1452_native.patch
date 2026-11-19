@@ -1,0 +1,263 @@
+--- fast.cpp
++++ fast.cpp
+@@ -27,0 +28,2 @@
++#include "rd1452_catalogue.h"
++enum class ReaderMode { Clamped, Spaced, Free };
+@@ -58 +60 @@
+- void observation_summary(){ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned<<"}\n";expansions.flush();}
++ void observation_summary(){if(reader_observe)reader_events.flush();ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned<<"}\n";expansions.flush();}
+@@ -74,0 +77,64 @@
++ ReaderMode reader_mode=ReaderMode::Clamped;
++ bool reader_observe=false, exact_keys=false;
++ string reader_path;
++ unique_ptr<ReaderCatalogue> reader_catalogue;
++ int reader_base=-1;
++ Mask reader_used=0;
++ vector<vector<pair<int,int>>> reader_observations;
++ vector<int> reader_order,spaced;
++ ofstream reader_events;
++ int64_t event_parent=-1;
++ int event_choice=-1;
++ Mask event_option=0;
++ char event_kind='o';
++
++ bool variable_readers() const {return reader_mode!=ReaderMode::Clamped;}
++ Mask bound_reader(int x) const {return d[reader_base+x];}
++ Mask anchor_hole() const {return Mask(1) << (n-1);}
++ Mask available_readers() const {return full & ~reader_used & ~anchor_hole();}
++ Mask hole_options() const {return n-a==1?anchor_hole():full & ~reader_used;}
++ Mask possible_readers(int x) const {
++  return bound_reader(x)?bound_reader(x):available_readers();
++ }
++ void restore_readers(){
++  if(!variable_readers())return;
++  reader_used=0;
++  for(int x=0;x<a;++x)reader_used|=bound_reader(x);
++ }
++ bool put_reader(int x,int r){
++  Mask site=Mask(1)<<r;
++  if(bound_reader(x))return bound_reader(x)==site;
++  if(!(available_readers() & site))return false;
++  trail.push_back({reader_base+x,0});d[reader_base+x]=site;reader_used|=site;
++  for(auto [state,card]:reader_observations[x])
++   if(!assign(a+state,r,card))return false;
++  return true;
++ }
++ bool reader_constraints(){
++  for(int x=1;x<a;++x){
++   schedule(x);
++   if(bound_reader(x)&&!reduce(ix(x,bit(bound_reader(x)),true),hole_options()))return false;
++  }
++  return true;
++ }
++ int next_reader() const {
++  for(int x:reader_order)if(!bound_reader(x))return reader_base+x;
++  return -1;
++ }
++ int complete_readers() const {
++  if(pc(reader_used)==a)return -1;
++  for(int x=1;x<a;++x)if(!bound_reader(x))return reader_base+x;
++  throw runtime_error("missing reader");
++ }
++ int reader_value(int site) const {
++  if(!variable_readers())return ::lookup[site];
++  Mask at=Mask(1)<<site;
++  if(!(reader_used&at))return -1;
++  for(int x=0;x<a;++x)if(bound_reader(x)==at)return x;
++  throw runtime_error("reader mask disagreement");
++ }
++ void install_readers(){
++  for(int x=0;x<a;++x)readers[x]=bit(bound_reader(x));
++  ::rs=readers;::lookup.assign(n,-1);
++  for(int x=0;x<a;++x)::lookup[readers[x]]=x;
++ }
+@@ -113 +179,4 @@
+-  if(!legal_row_union(sparse_rows[p],d.data()+ix(p,0),baseline_mask.data(),n,full,unions.data()))return false;
++  if(variable_readers()){
++   if(!p)return true;
++   if(!reader_catalogue->supported(d.data()+ix(p,0),possible_readers(p),hole_options(),unions.data()))return false;
++  }else if(!legal_row_union(sparse_rows[p],d.data()+ix(p,0),baseline_mask.data(),n,full,unions.data()))return false;
+@@ -118 +187,7 @@
+-  ++survivors;if(flat.empty())flat=key();if(keepall)solutions.push_back(flat);
++  ++survivors;if(flat.empty())flat=key();
++  if(variable_readers())install_readers();
++  if(keepall){
++   auto saved_key=flat;
++   if(variable_readers())saved_key.insert(saved_key.end(),readers.begin(),readers.end());
++   solutions.push_back(std::move(saved_key));
++  }
+@@ -149 +224 @@
+-  if(rowcomplete||retainall){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
++  if(rowcomplete||retainall||reader_observe){ofstream all(out+".alltexts.jsonl",ios::app);all.precision(17);all<<"{\"witness\":";keyjson(all,k,e);all<<"}\n";}
+@@ -164 +239,6 @@
+-  for(int x=0;x<a;++x){if(x)o<<',';o<<'[';for(int r=0;r<n;++r){if(r)o<<',';o<<k.t[x][r];}o<<']';}o<<"],\"objective\":"<<e.score<<",\"lm\":"<<e.lm<<",\"reader_hits\":"<<e.valid<<",\"crib_hits\":"<<e.known<<",\"plaintext\":[";
++  for(int x=0;x<a;++x){if(x)o<<',';o<<'[';for(int r=0;r<n;++r){if(r)o<<',';o<<k.t[x][r];}o<<']';}
++  if(variable_readers()){
++   o<<"],\"readers\":[";
++   for(int x=0;x<a;++x){if(x)o<<',';o<<readers[x];}
++  }
++  o<<"],\"objective\":"<<e.score<<",\"lm\":"<<e.lm<<",\"reader_hits\":"<<e.valid<<",\"crib_hits\":"<<e.known<<",\"plaintext\":[";
+@@ -188,0 +269,10 @@
++   if(variable_readers()){
++    array<Mask,32> chosen=baseline_mask;
++    if(x){
++     const auto* row=reader_catalogue->canonical(d.data()+ix(x,0),bound_reader(x),hole_options());
++     if(!row)throw runtime_error("no canonical legal reader row");
++     for(int k=0;k<row->changes;++k)chosen[row->cells[k]]=row->targets[k];
++    }
++    for(int r=0;r<n;++r)flat.push_back(bit(chosen[r]));
++    continue;
++   }
+@@ -386,0 +477,4 @@
++    if(variable_readers()&&knowntext[b][t]>=0&&!bound_reader(knowntext[b][t])){
++     if(outp.need<0)outp.need=reader_base+knowntext[b][t];
++     break;
++    }
+@@ -394 +488,5 @@
+-    int x=::lookup[pos[g]];
++    int x=reader_value(pos[g]);
++    if(variable_readers()&&x<0&&(available_readers()&(Mask(1)<<pos[g]))&&pc(reader_used)<a){
++     if(outp.need<0)outp.need=reader_base+a+pos[g];
++     break;
++    }
+@@ -402,0 +501,4 @@
++  if(variable_readers()){
++   int need=next_reader();
++   if(need>=0)return need;
++  }
+@@ -426,0 +529,43 @@
++ void event(char kind,uint64_t serial){
++  if(reader_observe)reader_events<<kind<<' '<<serial<<'\n';
++ }
++ template<class Enqueue>
++ int branch_reader(int need,int depth,int subtree,Enqueue&& enqueue){
++  const bool reverse=need>=reader_base+a;
++  const int x=need-reader_base-(reverse?a:0);
++  const size_t mark=trail.size();
++  int children=0,attempted=0;
++  const uint64_t before=enqueued;
++  auto visit=[&](Mask option,bool ok,char kind){
++   ++attempted;
++   event_kind=kind;event_choice=need-reader_base;event_option=option;
++   if(ok&&reader_constraints()&&propagate()){
++    ++children;enqueue(depth+1,depth==0?int(subtree_expanded.size()):subtree);
++    if(depth==0)subtree_expanded.push_back(0);
++   }else ++fails;
++   undo(mark);restore_readers();
++  };
++  if(reader_mode==ReaderMode::Spaced&&pc(reader_used)<a){
++   for(int stride:spaced){
++    if(elapsed()>=cap)throw Stop();
++    if(reverse){
++     bool in_bank=false;
++     for(int l=0;l<a;++l)in_bank|=(l*stride)%n==x;
++     if(!in_bank)continue;
++    }
++    bool ok=true;
++    for(int l=1;l<a&&ok;++l)ok=put_reader(l,l*stride%n);
++    visit(stride,ok,'s');
++   }
++  }else if(reverse){
++   for(int l=1;l<a;++l)if(!bound_reader(l))visit(l,put_reader(l,x),'r');
++  }else{
++   for(Mask sites=available_readers();sites;sites&=sites-1){
++    if(elapsed()>=cap)throw Stop();
++    int r=bit(sites);visit(r,put_reader(x,r),'r');
++   }
++  }
++  if(reader_observe)reader_events<<"r "<<depth<<' '<<need-reader_base<<' '<<attempted<<' '
++   <<children<<' '<<enqueued-before<<'\n';
++  return children;
++ }
+@@ -437,0 +583,2 @@
++   if(reader_observe)reader_events<<"q "<<st->serial<<' '<<event_parent<<' '<<event_kind<<' '<<event_choice<<' '
++    <<event_option<<' '<<st->depth<<' '<<st->decided<<' '<<st->priority<<'\n';
+@@ -439 +586 @@
+-   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;frontier.erase(frontier.begin());++beam_pruned;}
++   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth)truth_pruned=(*frontier.begin())->depth;event('x',(*frontier.begin())->serial);frontier.erase(frontier.begin());++beam_pruned;}
+@@ -458,0 +606 @@
++   restore_readers();event_parent=st->serial;event('p',st->serial);
+@@ -463 +611,5 @@
+-    Partial p=partial();if(p.bad){++invalid_suffixes;continue;}bv=p.need;
++    Partial p=partial();if(p.bad){++invalid_suffixes;event('b',st->serial);continue;}bv=p.need;
++    if(bv<0&&variable_readers())bv=complete_readers();
++    if(bv<0&&exact_keys){
++     for(int v=0;v<(a+1)*2*n;++v)if(pc(d[v])>1){bv=v;break;}
++    }
+@@ -465 +617,2 @@
+-     if(seen_text.count(packed(p.text))){++partial_text_revisits;continue;}
++     event('f',st->serial);
++     if(!exact_keys&&seen_text.count(packed(p.text))){++partial_text_revisits;continue;}
+@@ -469,0 +623,7 @@
++   if(variable_readers()&&bv>=reader_base){
++    int children=branch_reader(bv,depth,st->subtree,enqueue);
++    event_kind='k';
++    event('d',st->serial);
++    ++branch_nodes;propagated_children+=children;
++    continue;
++   }
+@@ -480,0 +641 @@
++    event_kind='k';event_choice=bv;event_option=arm==0?(Mask(1)<<y):(opts&~(Mask(1)<<y));
+@@ -485,0 +647 @@
++   event('d',st->serial);
+@@ -504 +666,19 @@
+-  readers.resize(a);for(int x=0;x<a;++x)readers[x]=n*x/a;makecatalogue();
++  readers.resize(a);for(int x=0;x<a;++x)readers[x]=n*x/a;
++  if(!reader_path.empty()){
++   ifstream layout(reader_path);
++   Mask used=0;
++   for(int& r:readers){
++    layout>>r;if(!layout||r<0||r>=n||(used&(Mask(1)<<r)))throw runtime_error("bad clamped readers");
++    used|=Mask(1)<<r;
++   }
++  }
++  if(variable_readers()){
++   if(n<=a)throw runtime_error("reader bank leaves no hole");
++   reader_catalogue=make_unique<ReaderCatalogue>(n);
++   reader_observations.resize(a);
++   for(int stride=1;stride<n;++stride){
++    Mask used=0;
++    for(int x=0;x<a;++x)used|=Mask(1)<<((x*stride)%n);
++    if(pc(used)==a&&!(used&anchor_hole()))spaced.push_back(stride);
++   }
++  }else makecatalogue();
+@@ -506,0 +687 @@
++  if(variable_readers()){reader_base=d.size();d.resize(d.size()+a,0);}
+@@ -513,2 +694,13 @@
+-  for(int x=1;x<a;++x)for(int j=0;j<a;++j)ok=reduce(ix(x,n*j/a),full&~(Mask(1)<<(n*x/a)))&&ok;
+-  for(int i=0;i<obs;++i){int g,p,y;in>>g>>p>>y;ok=assign(a+g,p,y)&&ok;}
++  if(!variable_readers()){
++   for(int x=1;x<a;++x)for(int r:readers)ok=reduce(ix(x,r),full&~(Mask(1)<<readers[x]))&&ok;
++   for(int r:readers)if((r+1)%n==readers[0])ok=false;
++  }
++  for(int i=0;i<obs;++i){
++   int g,p,y;in>>g>>p>>y;
++   if(variable_readers()){
++    if(p<0||p>=a)throw runtime_error("reader observation does not name a letter");
++    if(reader_observations[p].empty())reader_order.push_back(p);
++    reader_observations[p].push_back({g,y});
++   }else ok=assign(a+g,p,y)&&ok;
++  }
++  if(variable_readers())ok=put_reader(0,0)&&reader_constraints()&&ok;
+@@ -521,2 +713,5 @@
+-  if(!in)throw runtime_error("bad input");string bankpath;if(in>>bankpath)allowlist(bankpath);
+-  sparse_rows=sparse_catalogue(catalogue,n);
++  if(!in)throw runtime_error("bad input");string bankpath;if(in>>bankpath){
++   if(variable_readers()&&bankpath!="-")throw runtime_error("reader search needs the full action catalogue");
++   if(!variable_readers())allowlist(bankpath);
++  }
++  if(!variable_readers())sparse_rows=sparse_catalogue(catalogue,n);
+@@ -527,0 +723,4 @@
++  if(reader_observe){reader_events.open(out+".reader-events");reader_events.precision(17);}
++  if((variable_readers()||reader_observe)&&(tracker||use_dfs||rowcomplete||fair))
++   throw runtime_error("reader arms require the frozen frequent beam without truth or alternate branches");
++  if(exact_keys&&(!variable_readers()||!keepall||beam_width))throw runtime_error("exact keys are for uncapped reader toys");
+@@ -537 +736,7 @@
+- for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;else return 2;}
++ for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;
++ else if(arg=="--rd-spaced")s.reader_mode=ReaderMode::Spaced;
++ else if(arg=="--rd-free")s.reader_mode=ReaderMode::Free;
++ else if(arg=="--reader-observe")s.reader_observe=true;
++ else if(arg=="--exact-keys")s.exact_keys=true;
++ else if(arg=="--reader-layout"&&j+1<argc)s.reader_path=argv[++j];
++ else return 2;}
