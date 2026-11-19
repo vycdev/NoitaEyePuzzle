@@ -1,0 +1,665 @@
+{
+  "answers_revealed": false,
+  "awake_seconds": 4132.507501437445,
+  "cases": {
+    "en0": {
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en0/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en0/frontier/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en0/readers.txt",
+          "--entry"
+        ],
+        "awake_seconds": 1200.198366708937,
+        "cap_seconds": 1203,
+        "free_bytes": 87244800000,
+        "launched_utc": "2026-11-19T16:39:31.815131+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/pf1474/panel/solver/en0/frontier/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 470401024,
+        "reaped": true,
+        "returncode": 0,
+        "rss": {
+          "bytes": 53631,
+          "path": "generated/pf1474/panel/solver/en0/frontier/rss.json",
+          "sha256": "19f1d9c8fa141d09b9ca1ba749e13b99ce7e5d76a05a905e3ef137684a326da2"
+        },
+        "watchdog": null
+      },
+      "decision": {
+        "C1": "R2",
+        "C1_P_pick": {
+          "exact_messages": 9,
+          "rank": 95,
+          "text_sha256": "8b78d26322dfe4040506be5ddd346769156a4e400780199f8472c5deb9187435",
+          "witness": {
+            "bytes": 18279,
+            "path": "generated/pf1474/panel/solver/en0/decision/C1-P.json",
+            "sha256": "1e834f4502a6817166a372122298321507c97fe558aee2d199fd00eb72c24e88"
+          }
+        },
+        "C1_pick": {
+          "exact_messages": 9,
+          "rank": 95,
+          "text_sha256": "8b78d26322dfe4040506be5ddd346769156a4e400780199f8472c5deb9187435",
+          "witness": {
+            "bytes": 18279,
+            "path": "generated/pf1474/panel/solver/en0/decision/C1.json",
+            "sha256": "1e834f4502a6817166a372122298321507c97fe558aee2d199fd00eb72c24e88"
+          }
+        },
+        "attempts": [],
+        "count": 840,
+        "source": {
+          "archive_retained_only": false,
+          "available": 840,
+          "eligible": 840,
+          "files": [
+            {
+              "bytes": 144661,
+              "path": "generated/pf1474/panel/solver/en0/frontier/native.json.certificates.jsonl",
+              "sha256": "0bc3f6af23f86494794170b322a1b97e2e1bcd472a883c931bec8a593575f75e"
+            },
+            {
+              "bytes": 4266695,
+              "path": "generated/pf1474/panel/solver/en0/frontier/native.json.alltexts.jsonl",
+              "sha256": "e949571fd52378bf5a5f8ecb5a76edcd2a87dc2a26a4c82ec757e05be88723c0"
+            }
+          ],
+          "native": {
+            "bytes": 8834,
+            "path": "generated/pf1474/panel/solver/en0/frontier/native.json",
+            "sha256": "5eb326b45cf8c0bd1e16bc4e5c11cffdd98f360616b0297bcac1e5a6fd6e999f"
+          },
+          "packet": {
+            "bytes": 22257,
+            "path": "generated/pf1474/panel/solver/en0/clause.json",
+            "sha256": "704de306af48536fe95963759b603affff4c0f884a221fdf9cc23d65fc255c6a"
+          },
+          "retained_only": false,
+          "watchdog": null
+        },
+        "status": "C1_RETURN"
+      },
+      "floor_clear": 142,
+      "native": {
+        "beam_pruned": 415464,
+        "distinct_texts": 840,
+        "elapsed_seconds": 1200.0131685,
+        "expanded": 809588,
+        "status": "CAPPED"
+      },
+      "streams": [
+        {
+          "bytes": 8834,
+          "path": "generated/pf1474/panel/solver/en0/frontier/native.json",
+          "sha256": "5eb326b45cf8c0bd1e16bc4e5c11cffdd98f360616b0297bcac1e5a6fd6e999f"
+        },
+        {
+          "bytes": 4266695,
+          "path": "generated/pf1474/panel/solver/en0/frontier/native.json.alltexts.jsonl",
+          "sha256": "e949571fd52378bf5a5f8ecb5a76edcd2a87dc2a26a4c82ec757e05be88723c0"
+        },
+        {
+          "bytes": 144661,
+          "path": "generated/pf1474/panel/solver/en0/frontier/native.json.certificates.jsonl",
+          "sha256": "0bc3f6af23f86494794170b322a1b97e2e1bcd472a883c931bec8a593575f75e"
+        },
+        {
+          "bytes": 34650,
+          "path": "generated/pf1474/panel/solver/en0/frontier/native.json.entry.jsonl",
+          "sha256": "f16be9f259adcc4ec3a5874006d0f32ad475528a3bd0e60d352c7db1f76b72bd"
+        },
+        {
+          "bytes": 196646199,
+          "path": "generated/pf1474/panel/solver/en0/frontier/native.json.expansions.jsonl",
+          "sha256": "0bd3bb2b923f3e3535cfc3b957ce31595964d03a7765acf46f8ab115f95ee407"
+        },
+        {
+          "bytes": 145,
+          "path": "generated/pf1474/panel/solver/en0/frontier/native.json.observation.json",
+          "sha256": "87978ba68f260ba9aa1a26e738f8d377e800bfe14f001403a59b7bacf34d7810"
+        },
+        {
+          "bytes": 4312328,
+          "path": "generated/pf1474/panel/solver/en0/frontier/native.json.texts.jsonl",
+          "sha256": "9523147689c3b65ea03032fc04035ce74b5932a629880c5c969de02436d3662d"
+        }
+      ]
+    },
+    "en1": {
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en1/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en1/frontier/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/en1/readers.txt",
+          "--entry"
+        ],
+        "awake_seconds": 388.8525204999605,
+        "cap_seconds": 1203,
+        "free_bytes": 86016000000,
+        "launched_utc": "2026-11-19T16:59:32.995759+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/pf1474/panel/solver/en1/frontier/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 472629248,
+        "reaped": true,
+        "returncode": 0,
+        "rss": {
+          "bytes": 17453,
+          "path": "generated/pf1474/panel/solver/en1/frontier/rss.json",
+          "sha256": "93184da8344a44f560c905a1e731b6b61f4c03ff8b6e141bf204e40bf2ec9d95"
+        },
+        "watchdog": null
+      },
+      "decision": {
+        "C1": "guarded R0",
+        "C1_P_pick": {
+          "exact_messages": 9,
+          "rank": 1,
+          "text_sha256": "4f82f0c1b9d35a6d9a0aa48197818b563bfffa510edef5d2299ff077f6534233",
+          "witness": {
+            "bytes": 18309,
+            "path": "generated/pf1474/panel/solver/en1/decision/C1-P.json",
+            "sha256": "457550c9addf4c8f78cf854c7dfa5c867f239313785ebae6966faca8c7413ed1"
+          }
+        },
+        "C1_pick": {
+          "exact_messages": 9,
+          "rank": 1,
+          "text_sha256": "4f82f0c1b9d35a6d9a0aa48197818b563bfffa510edef5d2299ff077f6534233",
+          "witness": {
+            "bytes": 18309,
+            "path": "generated/pf1474/panel/solver/en1/decision/C1.json",
+            "sha256": "457550c9addf4c8f78cf854c7dfa5c867f239313785ebae6966faca8c7413ed1"
+          }
+        },
+        "attempts": [],
+        "count": 4013,
+        "source": {
+          "archive_retained_only": false,
+          "available": 4013,
+          "eligible": 4013,
+          "files": [
+            {
+              "bytes": 696221,
+              "path": "generated/pf1474/panel/solver/en1/frontier/native.json.certificates.jsonl",
+              "sha256": "1a8bd3b2587e0f9005475187ba879c5810d17ccf7062d0c675714c6020e16e3c"
+            },
+            {
+              "bytes": 20460112,
+              "path": "generated/pf1474/panel/solver/en1/frontier/native.json.alltexts.jsonl",
+              "sha256": "6c244ff1dbbcfbc3fac80a4b6e7b0cbfc0e54bc6b12023a8e67893768699f64a"
+            }
+          ],
+          "native": {
+            "bytes": 8808,
+            "path": "generated/pf1474/panel/solver/en1/frontier/native.json",
+            "sha256": "3f26131bc9893dd8d84f7cf9a65255286999a437b4be2f93211c24644434cadc"
+          },
+          "packet": {
+            "bytes": 22274,
+            "path": "generated/pf1474/panel/solver/en1/clause.json",
+            "sha256": "288becc2f16a5f2991d01031434df046b3fbf21eb8947c6c321d94a624b5033a"
+          },
+          "retained_only": false,
+          "watchdog": null
+        },
+        "status": "C1_RETURN"
+      },
+      "floor_clear": 1,
+      "native": {
+        "beam_pruned": 84298,
+        "distinct_texts": 4013,
+        "elapsed_seconds": 388.760846833,
+        "expanded": 469648,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "streams": [
+        {
+          "bytes": 8808,
+          "path": "generated/pf1474/panel/solver/en1/frontier/native.json",
+          "sha256": "3f26131bc9893dd8d84f7cf9a65255286999a437b4be2f93211c24644434cadc"
+        },
+        {
+          "bytes": 20460112,
+          "path": "generated/pf1474/panel/solver/en1/frontier/native.json.alltexts.jsonl",
+          "sha256": "6c244ff1dbbcfbc3fac80a4b6e7b0cbfc0e54bc6b12023a8e67893768699f64a"
+        },
+        {
+          "bytes": 696221,
+          "path": "generated/pf1474/panel/solver/en1/frontier/native.json.certificates.jsonl",
+          "sha256": "1a8bd3b2587e0f9005475187ba879c5810d17ccf7062d0c675714c6020e16e3c"
+        },
+        {
+          "bytes": 167363,
+          "path": "generated/pf1474/panel/solver/en1/frontier/native.json.entry.jsonl",
+          "sha256": "241180973949518442125a1cf9102ac332eaf649b50ae3d3e73d493b4e14aedf"
+        },
+        {
+          "bytes": 113885995,
+          "path": "generated/pf1474/panel/solver/en1/frontier/native.json.expansions.jsonl",
+          "sha256": "1fd9895197bf53d66260f5f45e9c71b9e1a23c831bbe93b4737a59e36c5bfac5"
+        },
+        {
+          "bytes": 145,
+          "path": "generated/pf1474/panel/solver/en1/frontier/native.json.observation.json",
+          "sha256": "2589478a193d5f5d84ab683bd0849491f922e115c2622a9cbb161c48d6597d2a"
+        },
+        {
+          "bytes": 5154551,
+          "path": "generated/pf1474/panel/solver/en1/frontier/native.json.texts.jsonl",
+          "sha256": "654960e619e9d624541dc0e63f867855abf34dce91c88e2896e3ec14921ed617"
+        }
+      ]
+    },
+    "fi0": {
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/fi0/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/fi0/frontier/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/fi0/readers.txt",
+          "--entry"
+        ],
+        "awake_seconds": 347.22173370805103,
+        "cap_seconds": 1203,
+        "free_bytes": 86016000000,
+        "launched_utc": "2026-11-19T16:59:32.990925+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 509640704,
+        "reaped": true,
+        "returncode": 0,
+        "rss": {
+          "bytes": 15516,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/rss.json",
+          "sha256": "a82a9187904b50d597fa8e6b3efdcef317f00d59a49cdbe0cdd9089e51b178d4"
+        },
+        "watchdog": null
+      },
+      "decision": {
+        "C1": "R2",
+        "C1_P_pick": {
+          "exact_messages": 9,
+          "rank": 33,
+          "text_sha256": "f1b99e63b5788b9b681adccabb0a1b43d3436f5366731ad45ed6393d04fcd0e8",
+          "witness": {
+            "bytes": 18311,
+            "path": "generated/pf1474/panel/solver/fi0/decision/C1-P.json",
+            "sha256": "01ca40c6ba3c587c13984e74ce004bd97be6fb5e8793b3096de2abc1d26e6487"
+          }
+        },
+        "C1_pick": {
+          "exact_messages": 9,
+          "rank": 33,
+          "text_sha256": "f1b99e63b5788b9b681adccabb0a1b43d3436f5366731ad45ed6393d04fcd0e8",
+          "witness": {
+            "bytes": 18311,
+            "path": "generated/pf1474/panel/solver/fi0/decision/C1.json",
+            "sha256": "01ca40c6ba3c587c13984e74ce004bd97be6fb5e8793b3096de2abc1d26e6487"
+          }
+        },
+        "attempts": [],
+        "count": 61781,
+        "source": {
+          "archive_retained_only": false,
+          "available": 61781,
+          "eligible": 61781,
+          "files": [
+            {
+              "bytes": 10760497,
+              "path": "generated/pf1474/panel/solver/fi0/frontier/native.json.certificates.jsonl",
+              "sha256": "178c1992c32580ab2f134ac4d3b9a4f9719789a56468276cd60e092e36a05dd6"
+            },
+            {
+              "bytes": 315519242,
+              "path": "generated/pf1474/panel/solver/fi0/frontier/native.json.alltexts.jsonl",
+              "sha256": "73b45ef2fa5ed95077f4aa94c74b9f558d39de7c85a0011004ef44f96dbf4958"
+            }
+          ],
+          "native": {
+            "bytes": 8924,
+            "path": "generated/pf1474/panel/solver/fi0/frontier/native.json",
+            "sha256": "9880aa00dce1b6a528f5709672cf7d576ec47f82eafd265ce211745c07d7e50e"
+          },
+          "packet": {
+            "bytes": 22282,
+            "path": "generated/pf1474/panel/solver/fi0/clause.json",
+            "sha256": "9086cffe02676314012b440bfe6b307111a9b15db7a610a338feae1d027f009c"
+          },
+          "retained_only": false,
+          "watchdog": null
+        },
+        "status": "C1_RETURN"
+      },
+      "floor_clear": 640,
+      "native": {
+        "beam_pruned": 154214,
+        "distinct_texts": 61781,
+        "elapsed_seconds": 346.989979875,
+        "expanded": 266079,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "streams": [
+        {
+          "bytes": 8924,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/native.json",
+          "sha256": "9880aa00dce1b6a528f5709672cf7d576ec47f82eafd265ce211745c07d7e50e"
+        },
+        {
+          "bytes": 315519242,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/native.json.alltexts.jsonl",
+          "sha256": "73b45ef2fa5ed95077f4aa94c74b9f558d39de7c85a0011004ef44f96dbf4958"
+        },
+        {
+          "bytes": 10760497,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/native.json.certificates.jsonl",
+          "sha256": "178c1992c32580ab2f134ac4d3b9a4f9719789a56468276cd60e092e36a05dd6"
+        },
+        {
+          "bytes": 2616286,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/native.json.entry.jsonl",
+          "sha256": "69bf68e509c95e14f6fe722dc13ee41e59b5ea88be9bfde8ef6bd313d525ffd4"
+        },
+        {
+          "bytes": 52685393,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/native.json.expansions.jsonl",
+          "sha256": "e3ab4f02e9eb5d24de935673cd4a7025189bf3a6519606e92b6d8a53d1e4e212"
+        },
+        {
+          "bytes": 145,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/native.json.observation.json",
+          "sha256": "a3e8fe1ea526b840996f055769a91ba210391d5bc8c674ffd914a0c969e4ef7f"
+        },
+        {
+          "bytes": 5162889,
+          "path": "generated/pf1474/panel/solver/fi0/frontier/native.json.texts.jsonl",
+          "sha256": "da51be870085d9961d037225340dd226329fe65bd7ffb4e412bfa1d9b31e7ec8"
+        }
+      ]
+    },
+    "fi1": {
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/fi1/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/fi1/frontier/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/fi1/readers.txt",
+          "--entry"
+        ],
+        "awake_seconds": 511.6557790839579,
+        "cap_seconds": 1203,
+        "free_bytes": 85196800000,
+        "launched_utc": "2026-11-19T17:06:20.679435+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 513032192,
+        "reaped": true,
+        "returncode": 0,
+        "rss": {
+          "bytes": 23171,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/rss.json",
+          "sha256": "a302943437f1301fdad919389de00c501dfdbda9681d001c7f0d836aef819d8a"
+        },
+        "watchdog": null
+      },
+      "decision": {
+        "C1": "R2",
+        "C1_P_pick": {
+          "exact_messages": 9,
+          "rank": 416,
+          "text_sha256": "f30b0c3cb8db3dbdeb621519553d05e6e5cd9d0ba2a3e6377a751b019551af1b",
+          "witness": {
+            "bytes": 18300,
+            "path": "generated/pf1474/panel/solver/fi1/decision/C1-P.json",
+            "sha256": "c6415815bcc6541bb78e67c810c799a98d05eb6b7e414fdbdd14b89c67c4da52"
+          }
+        },
+        "C1_pick": {
+          "exact_messages": 9,
+          "rank": 416,
+          "text_sha256": "f30b0c3cb8db3dbdeb621519553d05e6e5cd9d0ba2a3e6377a751b019551af1b",
+          "witness": {
+            "bytes": 18300,
+            "path": "generated/pf1474/panel/solver/fi1/decision/C1.json",
+            "sha256": "c6415815bcc6541bb78e67c810c799a98d05eb6b7e414fdbdd14b89c67c4da52"
+          }
+        },
+        "attempts": [],
+        "count": 41164,
+        "source": {
+          "archive_retained_only": false,
+          "available": 41164,
+          "eligible": 41164,
+          "files": [
+            {
+              "bytes": 7171360,
+              "path": "generated/pf1474/panel/solver/fi1/frontier/native.json.certificates.jsonl",
+              "sha256": "608b3df5286d294fb57450fd27d4097a96e890f07772cc99aea8bc0fd061c605"
+            },
+            {
+              "bytes": 209897533,
+              "path": "generated/pf1474/panel/solver/fi1/frontier/native.json.alltexts.jsonl",
+              "sha256": "b0a82dd614a6db3f4e0c610ba03a5a9b89242ac3f661242bdb2730f6b8065742"
+            }
+          ],
+          "native": {
+            "bytes": 8474,
+            "path": "generated/pf1474/panel/solver/fi1/frontier/native.json",
+            "sha256": "490de7780f2c8170b591ed30f84c050b304cdc3006126a4f7a38e421d52509d2"
+          },
+          "packet": {
+            "bytes": 22271,
+            "path": "generated/pf1474/panel/solver/fi1/clause.json",
+            "sha256": "d4839254bfad61fcac9e2ab2ba3cefe9aba2f9f88034e639af87e471efb6b099"
+          },
+          "retained_only": false,
+          "watchdog": null
+        },
+        "status": "C1_RETURN"
+      },
+      "floor_clear": 41164,
+      "native": {
+        "beam_pruned": 359751,
+        "distinct_texts": 41164,
+        "elapsed_seconds": 511.517066667,
+        "expanded": 458709,
+        "status": "BEAM_EXHAUSTED"
+      },
+      "streams": [
+        {
+          "bytes": 8474,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/native.json",
+          "sha256": "490de7780f2c8170b591ed30f84c050b304cdc3006126a4f7a38e421d52509d2"
+        },
+        {
+          "bytes": 209897533,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/native.json.alltexts.jsonl",
+          "sha256": "b0a82dd614a6db3f4e0c610ba03a5a9b89242ac3f661242bdb2730f6b8065742"
+        },
+        {
+          "bytes": 7171360,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/native.json.certificates.jsonl",
+          "sha256": "608b3df5286d294fb57450fd27d4097a96e890f07772cc99aea8bc0fd061c605"
+        },
+        {
+          "bytes": 1755122,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/native.json.entry.jsonl",
+          "sha256": "d020492f094f43dd385d34ce211ffdc68893ed2655d31ef83b83669b7b4040b1"
+        },
+        {
+          "bytes": 105466562,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/native.json.expansions.jsonl",
+          "sha256": "a29852d76079ceab52574a2555c7e94024de115cd441c79bfafa6a986af8d11b"
+        },
+        {
+          "bytes": 145,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/native.json.observation.json",
+          "sha256": "7f7288be942100c1ea5171f54bb8c7108f124932920e38000f3e266ce670d44b"
+        },
+        {
+          "bytes": 5155144,
+          "path": "generated/pf1474/panel/solver/fi1/frontier/native.json.texts.jsonl",
+          "sha256": "2b36697ecdda0845878d3e7e7515b006e8af84a8c032c5a6322b444e8da79203"
+        }
+      ]
+    },
+    "null_en0": {
+      "child": {
+        "argv": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/fe1469/build/frontentry",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/null_en0/input.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/null_en0/frontier/native.json",
+          "--reader-layout",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/pf1474/panel/solver/null_en0/readers.txt",
+          "--entry"
+        ],
+        "awake_seconds": 1200.2003276670584,
+        "cap_seconds": 1203,
+        "free_bytes": 87244800000,
+        "launched_utc": "2026-11-19T16:39:31.808583+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 153141248,
+        "reaped": true,
+        "returncode": 0,
+        "rss": {
+          "bytes": 53582,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/rss.json",
+          "sha256": "82100227745b3ef82f967a70c6b3f6290c15c51dac63b495e4b3ab667654393e"
+        },
+        "watchdog": null
+      },
+      "decision": {
+        "C1": "abstain",
+        "C1_P_pick": null,
+        "C1_pick": null,
+        "attempts": [
+          {
+            "candidate_sha256": "76efef08cbb16370522d8c4dcaa1406af9644054d8cc375aedf95322bf3121a3",
+            "distance": 390,
+            "far_sha256": "c9d9aee363eea4844ede0f8c2e9d9bf02616b72ea6a432335a99e79239e7e062",
+            "rank": 2,
+            "seconds": 0,
+            "status": "SAT_POOL"
+          },
+          {
+            "candidate_sha256": "c9d9aee363eea4844ede0f8c2e9d9bf02616b72ea6a432335a99e79239e7e062",
+            "distance": 390,
+            "far_sha256": "76efef08cbb16370522d8c4dcaa1406af9644054d8cc375aedf95322bf3121a3",
+            "rank": 1,
+            "seconds": 0,
+            "status": "SAT_POOL"
+          }
+        ],
+        "count": 2,
+        "source": {
+          "archive_retained_only": false,
+          "available": 2,
+          "eligible": 2,
+          "files": [
+            {
+              "bytes": 344,
+              "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json.certificates.jsonl",
+              "sha256": "fe40f8d649218f75fd2e587d3e21c9029aa59d69cae1cc494f02141fe005d9ab"
+            },
+            {
+              "bytes": 10168,
+              "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json.alltexts.jsonl",
+              "sha256": "4f39e054530f5861eb3996d63692282a00c76c2a9122a69ae8b7a48461747ac3"
+            }
+          ],
+          "native": {
+            "bytes": 8813,
+            "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json",
+            "sha256": "a77377be119337f404f0a588fba225728c06eab9e9f8871d0e4e988755754df3"
+          },
+          "packet": {
+            "bytes": 22257,
+            "path": "generated/pf1474/panel/solver/null_en0/clause.json",
+            "sha256": "0d0c0f51960386fd3893d8fbaa000178a58061f7148b4e1bc0315c916f789036"
+          },
+          "retained_only": false,
+          "watchdog": null
+        },
+        "status": "AMBIGUOUS"
+      },
+      "floor_clear": 0,
+      "native": {
+        "beam_pruned": 0,
+        "distinct_texts": 2,
+        "elapsed_seconds": 1200.003892083,
+        "expanded": 1250353,
+        "status": "CAPPED"
+      },
+      "streams": [
+        {
+          "bytes": 8813,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json",
+          "sha256": "a77377be119337f404f0a588fba225728c06eab9e9f8871d0e4e988755754df3"
+        },
+        {
+          "bytes": 10168,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json.alltexts.jsonl",
+          "sha256": "4f39e054530f5861eb3996d63692282a00c76c2a9122a69ae8b7a48461747ac3"
+        },
+        {
+          "bytes": 344,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json.certificates.jsonl",
+          "sha256": "fe40f8d649218f75fd2e587d3e21c9029aa59d69cae1cc494f02141fe005d9ab"
+        },
+        {
+          "bytes": 78,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json.entry.jsonl",
+          "sha256": "0cb5c0c3d46f44e3df5e1f7c48c2399c3d3e51f80c2212eabc3354644d51c26e"
+        },
+        {
+          "bytes": 302006752,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json.expansions.jsonl",
+          "sha256": "eb27e7b5ad026b94538dcbbbf7c34cd7673f7cab94956b798f51d2d78ebd4c3d"
+        },
+        {
+          "bytes": 146,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json.observation.json",
+          "sha256": "6767cc8c09f86e9004ff87705fd212f86d4a678c2adec4df5f8123235c50abab"
+        },
+        {
+          "bytes": 10272,
+          "path": "generated/pf1474/panel/solver/null_en0/frontier/native.json.texts.jsonl",
+          "sha256": "3e33ae2fb614e3ae6b6ecc5508e8b7ffb9e69a30c2e9587e00cc81f376be43a6"
+        }
+      ]
+    }
+  },
+  "dropped": [],
+  "free_bytes": 79872000000,
+  "inputs": {
+    "bytes": 6777,
+    "path": "results/proofsel_1474_20261119/PANEL_SOLVER_INPUTS.json",
+    "sha256": "c4f9c504971e8dc92c0e3e5cbea0e07862323892dac126339fffcdf79620dc18"
+  },
+  "remaining_seconds": 8467.492498562555,
+  "status": "SEALED",
+  "utc": "2026-11-19T17:15:08.515063+00:00"
+}
