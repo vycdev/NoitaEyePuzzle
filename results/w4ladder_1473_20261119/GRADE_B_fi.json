@@ -1,0 +1,84 @@
+{
+  "utc": "2026-11-19T15:43:42.884874+00:00",
+  "awake_seconds": 2710.871663082973,
+  "remaining_seconds": 9889.128317416995,
+  "free_bytes": 89292800000,
+  "status": "TEXT_LIMIT",
+  "output": {
+    "path": "generated/w4l1473/outputs/B_fi.json",
+    "bytes": 11949913,
+    "sha256": "0f463fa42bde1fa90e6d27363faaad2db485d999d44927cb4971a3e16d602be0"
+  },
+  "certificates": 400,
+  "distinct_legal_keys": 400,
+  "best_correct": 1027,
+  "C1": {
+    "correct": 1027,
+    "residual_positions": [],
+    "text_sha256": "6ee0ce07f69dfa1ffe45e8457ccdd99522fb5cb1b08c71b8c55d5f212b42b7ae",
+    "exact_messages": 9,
+    "equivalent": true
+  },
+  "pass_98": true,
+  "miss": null,
+  "C1_reason": "R2 accepted",
+  "old4_at_or_above_floor": 399,
+  "exact_replays": 3600,
+  "initial_cnf": {
+    "variables": 161303,
+    "clauses": 1246344,
+    "literals": 3651191
+  },
+  "final_cnf": {
+    "variables": 201408,
+    "clauses": 1565460,
+    "literals": 4865317
+  },
+  "sat": {
+    "restarts": 11653,
+    "conflicts": 97503,
+    "decisions": 1912372,
+    "propagations": 260577032
+  },
+  "build_and_root_seconds": 5.522839874960482,
+  "first_certificate_seconds": 37.01082791702356,
+  "complete_models": 931,
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/w4l1473_engine.py",
+      "solve",
+      "generated/w4l1473/inputs/B_fi.json",
+      "generated/w4l1473/inputs/B_fi.root.json",
+      "generated/w4l1473/outputs/B_fi.json",
+      "626758.6524336659",
+      "400",
+      "625559.452433666",
+      "--move-types",
+      "B"
+    ],
+    "launched_utc": "2026-11-19T15:37:24.923944+00:00",
+    "free_bytes_before": 89702400000,
+    "budget_seconds": 1200,
+    "awake_seconds": 373.74858150002547,
+    "watchdog": null,
+    "peak_rss_bytes": 1125548032,
+    "returncode": 0,
+    "reaped": true,
+    "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+    "rss_trace": {
+      "path": "generated/w4l1473/outputs/B_fi.rss.json",
+      "bytes": 16652,
+      "sha256": "37154c4bbd784768fb887f11943cbae1bc2885da7c83c37c5288516ff9df847c"
+    },
+    "log": {
+      "path": "generated/w4l1473/outputs/B_fi.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "first_certificate_from_launch_seconds": 39.70134204206988,
+  "conflicts": 97503,
+  "rung": "B"
+}

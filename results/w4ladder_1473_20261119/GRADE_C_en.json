@@ -1,0 +1,78 @@
+{
+  "utc": "2026-11-19T16:31:39.816819+00:00",
+  "awake_seconds": 5587.788897915976,
+  "remaining_seconds": 7012.211077374988,
+  "free_bytes": 87654400000,
+  "status": "CAPPED",
+  "output": {
+    "path": "generated/w4l1473/outputs/C_en.json",
+    "bytes": 365074,
+    "sha256": "be49928eb0cfaf9fc02557d4189d5d4c066bee35b1059c8713ac38f05ed2529b"
+  },
+  "certificates": 12,
+  "distinct_legal_keys": 12,
+  "best_correct": 899,
+  "C1": null,
+  "pass_98": false,
+  "miss": "search-limited",
+  "C1_reason": "both rules abstained",
+  "old4_at_or_above_floor": 0,
+  "exact_replays": 108,
+  "initial_cnf": {
+    "variables": 198161,
+    "clauses": 1653537,
+    "literals": 4957561
+  },
+  "final_cnf": {
+    "variables": 586470,
+    "clauses": 4810930,
+    "literals": 14433052
+  },
+  "sat": {
+    "restarts": 81126,
+    "conflicts": 1092480,
+    "decisions": 10735260,
+    "propagations": 4277563472
+  },
+  "build_and_root_seconds": 6.089305541012436,
+  "first_certificate_seconds": 827.476073125028,
+  "complete_models": 144,
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/w4l1473_engine.py",
+      "solve",
+      "generated/w4l1473/inputs/C_en.json",
+      "generated/w4l1473/inputs/C_en.root.json",
+      "generated/w4l1473/outputs/C_en.json",
+      "628813.532764083",
+      "400",
+      "627614.332764083",
+      "--move-types",
+      "C"
+    ],
+    "launched_utc": "2026-11-19T16:11:39.816511+00:00",
+    "free_bytes_before": 88064000000,
+    "budget_seconds": 1200,
+    "awake_seconds": 1199.7013805418974,
+    "watchdog": null,
+    "peak_rss_bytes": 1275101184,
+    "returncode": 0,
+    "reaped": true,
+    "working_directory": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+    "rss_trace": {
+      "path": "generated/w4l1473/outputs/C_en.rss.json",
+      "bytes": 54426,
+      "sha256": "4f7979547b07e04fe97b80983211b92529f492cb3030e495f40c892d6705b2da"
+    },
+    "log": {
+      "path": "generated/w4l1473/outputs/C_en.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "first_certificate_from_launch_seconds": 829.884113291977,
+  "conflicts": 1092480,
+  "rung": "C"
+}
