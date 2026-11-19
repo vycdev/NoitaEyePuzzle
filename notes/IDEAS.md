@@ -1,3 +1,23 @@
+## Daily summary — November 19, 2026, step 1446
+
+We used repeated passages to check how the cards had moved in practice messages.
+The small checks matched every expected answer, and the rule preserved every original practice key.
+When a quarter of the letters were supplied, the check took effect long after the earlier search had stalled.
+Only one of the four practice sets lost at least half of its wrong guesses, so the recovery tests stopped and no new readable passage emerged.
+Next we will test whether tracing card positions from both ends of a short gap can make the check work earlier.
+
+<!-- BEGIN_RELPRUNE_1446 -->
+## Step 1446 · RELPRUNE
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1446-DECK | Use each repeated passage's partial map of card names to constrain the relative prefix moves. | Exactness passed on 24 exhaustive seven-card cases and all four full-size planted keys. The shuffled charts rejected all four planted keys. |
+| 1446-BITE | At least two plants at one rung should lose half of their wrong siblings. | NOTHING for the bite gate. At 1/4, first planted application was depth 82–186 against historical OFF depth 10. fi0 alone met the target at 11/15. |
+| 1446-LADDER | The deck check could lower the fraction of known letters required for three of four threshold recoveries. | UNCLEAR for minimum known fraction. The timed pilot, panel and selection controls stopped at the bite gate. No new readable passage or sealed gate credit. |
+
+[Report](RELPRUNE_20261119.md) · [Receipts](../results/relprune_1446_20261119/)
+<!-- END_RELPRUNE_1446 -->
+
 ## Daily summary — November 19, 2026, step 1445
 
 We gave the practice messages the same shared openings and repeated passage lengths found in the puzzle.
