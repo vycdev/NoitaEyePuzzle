@@ -1,0 +1,136 @@
+{
+  "sources": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/readersoff_1475_20261119/SOURCES.json",
+    "bytes": 7937,
+    "sha256": "09261a47f1564484b6f7638f773823a6386355780db47f6c5276dd5dadcd749f"
+  },
+  "framing": {
+    "cards": 29,
+    "alphabet": 27,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "known_prefixes": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ],
+    "known": 449,
+    "total": 1027
+  },
+  "frozen_seed_sha256": "59fd465d47e5a9d865831efc78126a874874b1518285fb4bfdd3ceec0f38327b",
+  "layouts": {
+    "family_size": 82,
+    "legal_all": [
+      "stride-01",
+      "stride-15",
+      "floor-00",
+      "floor-01",
+      "floor-02-rev",
+      "floor-03-rev"
+    ],
+    "draw_menu": [
+      "stride-01",
+      "stride-15",
+      "floor-01",
+      "floor-02-rev",
+      "floor-03-rev"
+    ],
+    "draw": "Random(seed.layout).sample(menu, 4)",
+    "interpretation": "Non-floor excludes the reference floor-00 coordinates. Only two legal stride layouts exist."
+  },
+  "null": {
+    "case": "null_en0",
+    "parent": "en0",
+    "shuffle": "Frozen 1412 suffix recipe with unchanged prefix and no adjacent repeats"
+  },
+  "budget": {
+    "per_survivor_awake_seconds": 1200,
+    "text_limit": 400,
+    "layout_limit": 3,
+    "workers": 2,
+    "memory_bytes": 4294967296,
+    "launch_disk_bytes": 6442450944,
+    "drop_order": [
+      "third survivors",
+      "null second survivor"
+    ],
+    "required": "Every other retained layout up to rank 3 and the null itself"
+  },
+  "rules": {
+    "primary": "C2",
+    "secondary": "C1",
+    "minimum": 1007,
+    "passing_plants": 3,
+    "equivalence": "Every selected key exactly re-encrypts all nine synthetic messages",
+    "null": "Neither selector returns text",
+    "truth_removed": "Delete all certificates with 1007 or more correct and require C2 abstention",
+    "supplied_layout": "Select C2 from the true layout pool alone after the output and decision seal",
+    "count": "A success needs the 4-plant run, legal re-encryption, clean null and truth-removed controls"
+  },
+  "solver_order": [
+    "en0",
+    "en1",
+    "fi0",
+    "fi1",
+    "null_en0"
+  ],
+  "revision_pins": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/readersoff_1475_20261119/PINS.json",
+    "bytes": 6816,
+    "sha256": "8f3d0bef8deeeeda2c498d4e0e7b7d1343dd71b290c30518ac12a71c82e94022"
+  },
+  "framing_source": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/freshgate716c_1412_20261118/GENERATION_FREEZE.json",
+    "bytes": 3626,
+    "sha256": "92e1b7f2bb940a87f5d2155a3980d22f222c84c4969e770348bb6a6a55946d00"
+  },
+  "code": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/ro1475_grade.py",
+      "bytes": 4267,
+      "sha256": "bc804c3bec78b1632a9d911a8443e2882cf53bf7a993baa7859cffb195c4b490"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/ro1475_opened.py",
+      "bytes": 15915,
+      "sha256": "92ce70b6e0e8c552372157405fe564afa98e703fcec46f197f75735ad4255bfc"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/ro1475_panel.py",
+      "bytes": 14418,
+      "sha256": "e69b977b235799b45de80046b9636e52106b6dd92a0b2cd29794e6440540a019"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/ro1475_pipeline.py",
+      "bytes": 9376,
+      "sha256": "183a6381689a9130dcca9254f21734cec3179648d3102599e0d6ed608a257296"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/ro1475_runtime.py",
+      "bytes": 5866,
+      "sha256": "38e5b6883e2726c5f1161cd546d42743213ed9b1c34f2781e88cb6ba3c774644"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/ro1475_sources.py",
+      "bytes": 14173,
+      "sha256": "42e426751434c387134d9c6b26ac93624f4164f533466694a1ed587e782f94ad"
+    }
+  ],
+  "process_separation": "Generator writes withheld solver packets and only answer digests. It stores no plaintext or answers. Search children run from their own isolated directories with absolute paths for the pinned binaries, code and scores. Grade regenerates answers after the two blind seals.",
+  "synthetic_only": true
+}
