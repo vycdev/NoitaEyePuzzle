@@ -1,5 +1,7 @@
 # Noita Eye Messages
 
+**Hidden reader positions, steps 1452 and 1454.** The free-reader pilot recovered no complete text. The follow-up removed at most 4.93 bits of layout uncertainty, and only one of six cases ranked at least 14 true reader positions in the top three. [READERS716](notes/READERS716_20261119.md) · [READVOTE](notes/READVOTE_20261119.md)
+
 <!-- BEGIN_WORDLAZY_1432 -->
 **Lazy word search, step 1432.** C1 cleared 0 of four three-eighths-known practice sets, and the shuffle stayed clean. [Report](notes/WORDLAZY_20261118.md)
 - The bigger pool found 1,001 correct letters for EN_a and 1,005 for fi0, both below the 1,007-letter bar. C1 returned two readable synthetic English plants, and the matched null stayed empty. [Step 1426](notes/CLAUSEGUIDE_20261118.md) <!-- FOLDED_WORDLAZY_1432_step1426_IDEAS_ROWS -->
