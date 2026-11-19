@@ -1,0 +1,358 @@
+{
+  "accuracy": {
+    "equivalence": "Legal returned key reproduces all nine ciphertexts",
+    "minimum": 1007,
+    "null": "No C1 return",
+    "passing_plants": 3,
+    "total": 1027
+  },
+  "budget": {
+    "awake_seconds_per_case": 1200,
+    "disk_floor_bytes": 6442450944,
+    "distinct_text_limit": 400,
+    "max_workers": 2,
+    "root_preparation_seconds": 90,
+    "rss_watchdog_bytes": 4294967296
+  },
+  "cases": [
+    {
+      "case": "en0",
+      "key_seed": 11470003000000,
+      "layout": "floor-01",
+      "readers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "search_seed": 1470004000,
+      "source_seed": 1470003000000
+    },
+    {
+      "case": "en1",
+      "key_seed": 11470003000001,
+      "layout": "floor-03-rev",
+      "readers": [
+        0,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "search_seed": 1470004001,
+      "source_seed": 1470003000001
+    },
+    {
+      "case": "fi0",
+      "key_seed": 11470003000002,
+      "layout": "stride-01",
+      "readers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "search_seed": 1470004002,
+      "source_seed": 1470003000002
+    },
+    {
+      "case": "fi1",
+      "key_seed": 11470003000003,
+      "layout": "stride-15",
+      "readers": [
+        0,
+        15,
+        1,
+        16,
+        2,
+        17,
+        3,
+        18,
+        4,
+        19,
+        5,
+        20,
+        6,
+        21,
+        7,
+        22,
+        8,
+        23,
+        9,
+        24,
+        10,
+        25,
+        11,
+        26,
+        12,
+        27,
+        13
+      ],
+      "search_seed": 1470004003,
+      "source_seed": 1470003000003
+    }
+  ],
+  "code": [
+    {
+      "bytes": 2920,
+      "path": "scripts/sg1470_common.py",
+      "sha256": "0137091712403fb30c0fc552ba0100f6b52156fceabd4fc3ffdf6d75a580d15e"
+    },
+    {
+      "bytes": 16900,
+      "path": "scripts/sg1470_packets.py",
+      "sha256": "9ebf03d0aadaae6abb4121500cda4bb9d1f01936ab0d1c7fa44d581b5e2c0046"
+    },
+    {
+      "bytes": 20066,
+      "path": "scripts/sg1470_gate.py",
+      "sha256": "71f9150aebaee44b3867ff81ac2889d569d4f5b595fae023ed47e5441dfe324f"
+    },
+    {
+      "bytes": 3565,
+      "path": "scripts/sg1470_refute.py",
+      "sha256": "1a0214a84be88349ce4be53b77495e342c7344eca065e36585d442f665adb613"
+    },
+    {
+      "bytes": 4204,
+      "path": "scripts/lf1458_family.py",
+      "sha256": "7b6484527978a60854e125661cf53a11c1a314de1b0648d822b0d13b77951826"
+    },
+    {
+      "bytes": 7812,
+      "path": "scripts/se1468_grade.py",
+      "sha256": "1ef90a2ee5e113e7e236b058c930d17466a78e5c7eb34ffc54454607ac383982"
+    },
+    {
+      "bytes": 3339,
+      "path": "scripts/lr1434_score.py",
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "bytes": 5805,
+      "path": "scripts/se1468_selector.py",
+      "sha256": "1d512a6f4f56d736ec1650a0c61296b180b4364303482507bddc726fdd868529"
+    },
+    {
+      "bytes": 4049,
+      "path": "scripts/se1468_packets.py",
+      "sha256": "bcb91a7ad9e3f7e92b435e85fe1bbcca7b4df19a51b301a12cfe4421c61699aa"
+    },
+    {
+      "bytes": 7665,
+      "path": "scripts/lf1458_refute.py",
+      "sha256": "ae880e231c5cb4622acfda4dce7702c763819c08c1641c91fcb3bf448869f416"
+    },
+    {
+      "bytes": 5291,
+      "path": "scripts/lf1458_build.py",
+      "sha256": "33ee8e8b20608fed76617a70fbb13e6a55b5b83aa921ca1c908f728039ed3454"
+    }
+  ],
+  "eligible": [
+    "stride-01",
+    "stride-15",
+    "floor-01",
+    "floor-02-rev",
+    "floor-03-rev"
+  ],
+  "engine": "pending 1466 report commit on origin/main",
+  "family": {
+    "bytes": 106746,
+    "path": "results/layoutfam_1458_20261119/FAMILY.json",
+    "sha256": "b65b0d7cc1fa71eb124ef0c434dbe9804eb403f1b4b7b14330ca2c96dee08374"
+  },
+  "framing": {
+    "cards": 29,
+    "known_characters": 449,
+    "known_fraction": "7/16",
+    "known_prefixes": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ],
+    "law": "L1249",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "moves": "unknown except structural identity row0",
+    "names": "blank",
+    "null": "Same known-prefix-preserving suffix shuffle as1378 null_en0",
+    "readers": "true layout from F supplied",
+    "source_requirement": "Two English and two Finnish unused, alias-checked public works; same source and framing protocol as1378; complete prior-work inventory required"
+  },
+  "framing_source": {
+    "bytes": 3626,
+    "path": "results/freshgate716c_1412_20261118/GENERATION_FREEZE.json",
+    "sha256": "92e1b7f2bb940a87f5d2155a3980d22f222c84c4969e770348bb6a6a55946d00"
+  },
+  "layout_draw": "random.Random(seed).sample in F receipt order, without replacement",
+  "layout_seed": 147020261119,
+  "misses": "Memory watchdog first. Qualifying text in pool but missed means selection-limited. Otherwise below-floor plant or higher-S wrong incumbent means model-limited; absence under the cap means search-limited.",
+  "no_eye_ciphertext": true,
+  "null": {
+    "parent": "en0",
+    "recipe": "1378 null_en0 lineage: independently shuffle each en0 ciphertext suffix; preserve all supplied prefix cells and suffix multisets; require a changed suffix and no adjacent repeat including the seam",
+    "search_seed": 1470004004,
+    "seed": 1470005000
+  },
+  "primary": {
+    "C1": "R2 first, then R0 with the packet-language worst-message guard.",
+    "R2": "Frozen top 20 by S, medoid within 2% of each, order-4 floor -2.46.",
+    "code": [
+      {
+        "bytes": 33211,
+        "path": "scripts/mc1383_run.py",
+        "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+      },
+      {
+        "bytes": 24825,
+        "path": "scripts/bp1400_run.py",
+        "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+      },
+      {
+        "bytes": 2974,
+        "path": "scripts/gd1404_guard.py",
+        "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+      }
+    ],
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "source": {
+      "bytes": 21885,
+      "path": "results/lazy43_1435_20261118/FREEZE.json",
+      "sha256": "50d2df2861267f42b1eac29b42e1fe1881e9318e7e7d42c38037141ed055a9dc"
+    },
+    "thresholds": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    "worst_message": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    }
+  },
+  "scoring_tables": [
+    {
+      "bytes": 4415040,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 119206296,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "seal": "Commit input and regenerated-answer hashes before any solving. Commit output hashes and both decisions before answer regeneration.",
+  "secondary": {
+    "config": {
+      "max_first_to_consensus": 15,
+      "min_candidates": 20,
+      "min_gap_ratio": 2.5
+    },
+    "implementation": {
+      "bytes": 5805,
+      "path": "scripts/se1468_selector.py",
+      "sha256": "1d512a6f4f56d736ec1650a0c61296b180b4364303482507bddc726fdd868529"
+    }
+  },
+  "sources": {
+    "bytes": 11389,
+    "path": "results/structgate716_1470_20261119/SOURCES.json",
+    "sha256": "1edfc5e6b4e2f2bac22b97d05fd432466773a0f133fc91cad0a331b68e1af0ce"
+  }
+}
