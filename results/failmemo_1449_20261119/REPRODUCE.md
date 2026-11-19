@@ -26,6 +26,8 @@ The individual sample, checker and tie logs are pinned in the audit receipts.
 
 Once the frozen protocol and its matching executable are in place, run
 `fm1449_trial.py validation` and `fm1449_trial.py bite` with the same Python.
-The latter records one row per expansion in each OFF shadow and aggregate
+If the macOS watchdog records a process-exit race, use the
+[controller addendum](WATCHDOG_ADDENDUM.md) to recover complete native logs.
+The bite stage records one row per expansion in each OFF shadow and aggregate
 per-depth counts. Child receipts retain command lines, launch disk space,
 awake elapsed time, native status and sampled RSS.
