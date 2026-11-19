@@ -1,0 +1,170 @@
+{
+  "arm": "F1",
+  "arms": {
+    "F1": 3215,
+    "F2": 6430
+  },
+  "audit_change": {
+    "bytes": 600,
+    "path": "scripts/dl1457_tie_range.patch",
+    "sha256": "32e2f1277af421fdcdc8800fba9f331883c7d62461cbdf48c136bd9c90a13b89"
+  },
+  "awake_seconds": 806.348994,
+  "branch_rank": "Report the last logged pre-pop rank at a cap or return; the eviction operation removes exact rank cap+1. Where a rank was not sampled at the exact cap, the log fields identify the last sample.",
+  "budget_seconds": 1200,
+  "cases": [
+    "en0",
+    "en1",
+    "fi0",
+    "fi1"
+  ],
+  "deck_sizes": [
+    31,
+    33,
+    35,
+    37
+  ],
+  "disk_floor_gib": 6,
+  "free_bytes": 103219200000,
+  "grade_scope": "Opened-text practice only. Stage 1 requires exact text on both 29-card replays. No actual puzzle input.",
+  "known_prefixes": [
+    43,
+    45,
+    51,
+    44,
+    59,
+    54,
+    52,
+    52,
+    49
+  ],
+  "model": "L1249; names unknown; readers floor(N*x/27) supplied; reset per message",
+  "prior_gate": {
+    "bytes": 438,
+    "path": "results/deckladder2_1457_20261119/STAGE1.json",
+    "sha256": "6a082fbd0b69387a65ba25a635b9452d847d8cae07d0e78b572502f26417426a"
+  },
+  "progression": "Run 31 with its null. Climb on >=3/4 plants and a clean 31 null; stop at first failed plant size. Run the matched null at the highest passing primary size above 31. If 31 misses 3/4 under F1, retry its four plants once with F2. A passing F2 retry gets its matched null and ends the fallback. If Stage 1 already required F2, one 31 attempt is sufficient.",
+  "rule": "C1 selects frozen R2, else the frozen guarded R0. A plant must recover at least 1007/1027 and independently re-encrypt all nine messages under a legal key; the planted key also replays the same ciphertext. Null requires C1 abstention and zero readable certificates.",
+  "seeds": {
+    "31": {
+      "en0": {
+        "key": 14570000310,
+        "search": 1457000310,
+        "shuffle": null
+      },
+      "en1": {
+        "key": 14570000311,
+        "search": 1457000311,
+        "shuffle": null
+      },
+      "fi0": {
+        "key": 14570000312,
+        "search": 1457000312,
+        "shuffle": null
+      },
+      "fi1": {
+        "key": 14570000313,
+        "search": 1457000313,
+        "shuffle": null
+      },
+      "null": {
+        "key": null,
+        "search": 1457000314,
+        "shuffle": 14571000031
+      }
+    },
+    "33": {
+      "en0": {
+        "key": 14570000330,
+        "search": 1457000330,
+        "shuffle": null
+      },
+      "en1": {
+        "key": 14570000331,
+        "search": 1457000331,
+        "shuffle": null
+      },
+      "fi0": {
+        "key": 14570000332,
+        "search": 1457000332,
+        "shuffle": null
+      },
+      "fi1": {
+        "key": 14570000333,
+        "search": 1457000333,
+        "shuffle": null
+      },
+      "null": {
+        "key": null,
+        "search": 1457000334,
+        "shuffle": 14571000033
+      }
+    },
+    "35": {
+      "en0": {
+        "key": 14570000350,
+        "search": 1457000350,
+        "shuffle": null
+      },
+      "en1": {
+        "key": 14570000351,
+        "search": 1457000351,
+        "shuffle": null
+      },
+      "fi0": {
+        "key": 14570000352,
+        "search": 1457000352,
+        "shuffle": null
+      },
+      "fi1": {
+        "key": 14570000353,
+        "search": 1457000353,
+        "shuffle": null
+      },
+      "null": {
+        "key": null,
+        "search": 1457000354,
+        "shuffle": 14571000035
+      }
+    },
+    "37": {
+      "en0": {
+        "key": 14570000370,
+        "search": 1457000370,
+        "shuffle": null
+      },
+      "en1": {
+        "key": 14570000371,
+        "search": 1457000371,
+        "shuffle": null
+      },
+      "fi0": {
+        "key": 14570000372,
+        "search": 1457000372,
+        "shuffle": null
+      },
+      "fi1": {
+        "key": 14570000373,
+        "search": 1457000373,
+        "shuffle": null
+      },
+      "null": {
+        "key": null,
+        "search": 1457000374,
+        "shuffle": 14571000037
+      }
+    }
+  },
+  "source_change": {
+    "bytes": 1792,
+    "path": "scripts/dl1457_frontier.patch",
+    "sha256": "ce33c02c45a75600a45a2e18f712c76e2789f939012d357ef9254f0538677a1c"
+  },
+  "status": "FROZEN_LOCAL",
+  "tie_fit": "Ordinary least squares of binary tie count on N, pooled and separately for the two sources. Exclude the 43-card 90%-known reference from the fit.",
+  "time_policy": "Reserve full per-case caps, closeout reserve and the selected higher-rung null. Drop optional 43, 37, 35, then the F2 retry as needed. Start optional 43 only after the mandatory ladder, with at least 40 minutes remaining.",
+  "utc": "2026-11-19T07:09:57.570532+00:00",
+  "watchdog_gib": 4,
+  "worker_slots": 2
+}

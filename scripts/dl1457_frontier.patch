@@ -1,0 +1,29 @@
+--- generated/wm1439/wm1439.cpp
++++ generated/dlb1457/dlb1457.cpp
+@@ -406,7 +406,7 @@
+   }return sum/max(1,count);
+  }
+  vector<double> slp;
+- size_t beam_width=20000,frontier_cap=0,frontier_peak=0;
++ size_t beam_width=20000,frontier_cap=0,frontier_peak=0,fixed_frontier=0;
+  int first_prune_depth=-1,first_discarded_depth=-1;double first_prune_seconds=-1;
+  uint64_t beam_pruned=0,enqueued=0,expanded=0;
+  double partial_progress_bonus=.35;
+@@ -467,7 +467,7 @@
+   multiset<shared_ptr<BeamState>,BeamLess> frontier;
+   int unknown=0;for(const auto&row:knowntext)for(int x:row)unknown+=x<0;
+   size_t estimated_state_bytes=d.size()*sizeof(Mask)+sizeof(BeamState)+128;
+-  frontier_cap=beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0;
++  frontier_cap=fixed_frontier?fixed_frontier:(beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0);
+   auto enqueue=[&](int depth,int subtree){
+    Partial p=partial();if(p.bad){++invalid_suffixes;return;}
+    scored_enqueues+=p.decided>0;scored_characters+=p.decided;
+@@ -584,6 +584,8 @@
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+  for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;
++  else if(arg=="--frontier-3215")s.fixed_frontier=3215;
++  else if(arg=="--frontier-6430")s.fixed_frontier=6430;
+   else if(arg=="--root-only")s.root_only=true;
+   else if(arg=="--enumerate-keys")s.enumerate_keys=true;
+   else return 2;}

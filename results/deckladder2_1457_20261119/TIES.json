@@ -1,0 +1,462 @@
+{
+  "awake_seconds": 840.7089392499765,
+  "definition": "For each parent before first suffix information, count a legal queued sibling whose priority exactly equals the planted child's.",
+  "fits": {
+    "en0": {
+      "at_83": 796.4000000000001,
+      "form": "ties = intercept + slope * N",
+      "intercept": -432.00000000000006,
+      "observations": 5,
+      "r_squared": 0.9865333513489168,
+      "rmse": 4.89080770425499,
+      "slope": 14.8
+    },
+    "fi0": {
+      "at_83": 373.0,
+      "form": "ties = intercept + slope * N",
+      "intercept": -174.79999999999998,
+      "observations": 5,
+      "r_squared": 0.7562499999999998,
+      "rmse": 10.598113039593422,
+      "slope": 6.6
+    },
+    "pooled": {
+      "at_83": 584.6999999999999,
+      "form": "ties = intercept + slope * N",
+      "intercept": -303.4,
+      "observations": 10,
+      "r_squared": 0.7872718989865997,
+      "rmse": 15.73181489847882,
+      "slope": 10.7
+    }
+  },
+  "free_bytes": 103219200000,
+  "reference": {
+    "binary_ties": 162,
+    "case": "1315001",
+    "first_characters": 88,
+    "first_depth": 182,
+    "known": 920,
+    "log2_product": 162,
+    "n": 43,
+    "receipt": {
+      "bytes": 67552,
+      "path": "results/tieturn43_1443_20261119/STAGE1.json",
+      "sha256": "883aa68b06d1a46a910aa66e0e0b49d52b4091c7c7e1fe0eff31bf752ef600f1"
+    }
+  },
+  "rows": [
+    {
+      "binary_ties": 0,
+      "case": "en0",
+      "certificate_depth": 34,
+      "first_characters": 466,
+      "first_depth": 19,
+      "known": 449,
+      "log2_product": 0,
+      "n": 29,
+      "product": 1,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_29_en0.txt",
+          "generated/dl1457/outputs/audit_29_en0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 813.9998397079762,
+        "cap_seconds": 100,
+        "cpu_seconds": 0.7635059999999999,
+        "elapsed_seconds": 1.4727142080664635,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:05.221410+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_29_en0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 138264576,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_29_en0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 6092,
+        "path": "generated/dl1457/outputs/audit_29_en0.json.planted.jsonl",
+        "sha256": "85de2b715daf4b77861611ae732915291be636cd9a073c2c5e2aa8277adc53b5"
+      }
+    },
+    {
+      "binary_ties": 17,
+      "case": "fi0",
+      "certificate_depth": 63,
+      "first_characters": 286,
+      "first_depth": 20,
+      "known": 449,
+      "log2_product": 17,
+      "n": 29,
+      "product": 131072,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_29_fi0.txt",
+          "generated/dl1457/outputs/audit_29_fi0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 814.0089284579735,
+        "cap_seconds": 100,
+        "cpu_seconds": 0.720607,
+        "elapsed_seconds": 1.4789299169788137,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:05.230496+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_29_fi0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 138018816,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_29_fi0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 11611,
+        "path": "generated/dl1457/outputs/audit_29_fi0.json.planted.jsonl",
+        "sha256": "f76f610ee3f4cc1cdd8b5ef71519c43f0989991886a783debe3ca146395bc21a"
+      }
+    },
+    {
+      "binary_ties": 29,
+      "case": "en0",
+      "certificate_depth": 83,
+      "first_characters": 269,
+      "first_depth": 55,
+      "known": 449,
+      "log2_product": 29,
+      "n": 31,
+      "product": 536870912,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_31_en0.txt",
+          "generated/dl1457/outputs/audit_31_en0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 815.4932405829895,
+        "cap_seconds": 100,
+        "cpu_seconds": 1.995515,
+        "elapsed_seconds": 2.8327151250559837,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:06.714821+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_31_en0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 144162816,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_31_en0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 14280,
+        "path": "generated/dl1457/outputs/audit_31_en0.json.planted.jsonl",
+        "sha256": "528f29c819f1227c385b0b08b9520b32477293b435c7fa20a21ce65cd7b09f45"
+      }
+    },
+    {
+      "binary_ties": 20,
+      "case": "fi0",
+      "certificate_depth": 117,
+      "first_characters": 120,
+      "first_depth": 25,
+      "known": 449,
+      "log2_product": 20,
+      "n": 31,
+      "product": 1048576,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_31_fi0.txt",
+          "generated/dl1457/outputs/audit_31_fi0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 815.5173280830495,
+        "cap_seconds": 100,
+        "cpu_seconds": 1.148976,
+        "elapsed_seconds": 1.7135859170230106,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:06.738905+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_31_fi0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 148455424,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_31_fi0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 21815,
+        "path": "generated/dl1457/outputs/audit_31_fi0.json.planted.jsonl",
+        "sha256": "1958aa3f8ce19d5e8c141cba66e0e9ca2a5025d0225cc81a8211c67d1f52a26d"
+      }
+    },
+    {
+      "binary_ties": 50,
+      "case": "en0",
+      "certificate_depth": 106,
+      "first_characters": 69,
+      "first_depth": 67,
+      "known": 449,
+      "log2_product": 50,
+      "n": 33,
+      "product": 1125899906842624,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_33_en0.txt",
+          "generated/dl1457/outputs/audit_33_en0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 817.5688476250507,
+        "cap_seconds": 100,
+        "cpu_seconds": 2.489674,
+        "elapsed_seconds": 3.070732583058998,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:08.790445+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_33_en0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 157859840,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_33_en0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 18295,
+        "path": "generated/dl1457/outputs/audit_33_en0.json.planted.jsonl",
+        "sha256": "4797144b5954206009fc8283e9f0c9683e8d5d7d8fd656ea28e66a369a18a4f8"
+      }
+    },
+    {
+      "binary_ties": 62,
+      "case": "fi0",
+      "certificate_depth": 185,
+      "first_characters": 217,
+      "first_depth": 87,
+      "known": 449,
+      "log2_product": 62,
+      "n": 33,
+      "product": 4611686018427387904,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_33_fi0.txt",
+          "generated/dl1457/outputs/audit_33_fi0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 818.6134325000457,
+        "cap_seconds": 100,
+        "cpu_seconds": 3.624083,
+        "elapsed_seconds": 4.2132451250217855,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:09.835032+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_33_fi0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 152207360,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_33_fi0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 32909,
+        "path": "generated/dl1457/outputs/audit_33_fi0.json.planted.jsonl",
+        "sha256": "fb3147841781d27723ae1423028cc0b288fa56203414e29433bdb0e32f9ee462"
+      }
+    },
+    {
+      "binary_ties": 81,
+      "case": "en0",
+      "certificate_depth": 121,
+      "first_characters": 466,
+      "first_depth": 107,
+      "known": 449,
+      "log2_product": 81,
+      "n": 35,
+      "product": 2417851639229258349412352,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_35_en0.txt",
+          "generated/dl1457/outputs/audit_35_en0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 821.0409586250316,
+        "cap_seconds": 100,
+        "cpu_seconds": 4.303973999999999,
+        "elapsed_seconds": 4.708022582926787,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:12.262566+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_35_en0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 167903232,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_35_en0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 19865,
+        "path": "generated/dl1457/outputs/audit_35_en0.json.planted.jsonl",
+        "sha256": "98be52887c45a4a23ec49737843dd5f9adce483f3bb6ae57445ff03dfc66cdb9"
+      }
+    },
+    {
+      "binary_ties": 46,
+      "case": "fi0",
+      "certificate_depth": 162,
+      "first_characters": 28,
+      "first_depth": 64,
+      "known": 449,
+      "log2_product": 46,
+      "n": 35,
+      "product": 70368744177664,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_35_fi0.txt",
+          "generated/dl1457/outputs/audit_35_fi0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 823.0453274999745,
+        "cap_seconds": 100,
+        "cpu_seconds": 3.698921,
+        "elapsed_seconds": 4.278382834047079,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:14.266952+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_35_fi0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 173654016,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_35_fi0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 29225,
+        "path": "generated/dl1457/outputs/audit_35_fi0.json.planted.jsonl",
+        "sha256": "f23b54a525b4637ccfbb690fdf8b7156188c9586449395577732d96c4e3b7c2e"
+      }
+    },
+    {
+      "binary_ties": 122,
+      "case": "en0",
+      "certificate_depth": 284,
+      "first_characters": 244,
+      "first_depth": 222,
+      "known": 449,
+      "log2_product": 122,
+      "n": 37,
+      "product": 5316911983139663491615228241121378304,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_37_en0.txt",
+          "generated/dl1457/outputs/audit_37_en0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 826.1124149169773,
+        "cap_seconds": 100,
+        "cpu_seconds": 13.233322,
+        "elapsed_seconds": 14.436220250092447,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:17.334045+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_37_en0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 189054976,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_37_en0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 47458,
+        "path": "generated/dl1457/outputs/audit_37_en0.json.planted.jsonl",
+        "sha256": "c83d351e9dc92cda26bead9070bc244f19dcfeab2cc0ce984b111f4a3becabc3"
+      }
+    },
+    {
+      "binary_ties": 70,
+      "case": "fi0",
+      "certificate_depth": 223,
+      "first_characters": 217,
+      "first_depth": 117,
+      "known": 449,
+      "log2_product": 70,
+      "n": 37,
+      "product": 1180591620717411303424,
+      "timing": {
+        "argv": [
+          "generated/dlb1457/tt1457",
+          "generated/dl1457/inputs/audit_37_fi0.txt",
+          "generated/dl1457/outputs/audit_37_fi0.json",
+          "--audit-planted",
+          "TIE=OFF"
+        ],
+        "awake_at_launch": 827.6923992499942,
+        "cap_seconds": 100,
+        "cpu_seconds": 5.533087,
+        "elapsed_seconds": 6.0686957919970155,
+        "free_bytes_before": 103219200000,
+        "launched_utc": "2026-11-19T07:10:18.914048+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/dl1457/outputs/audit_37_fi0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 189038592,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_37_fi0",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 39245,
+        "path": "generated/dl1457/outputs/audit_37_fi0.json.planted.jsonl",
+        "sha256": "ec811136142a6ce9e0d4e78b1e0394a91ebb05003fe9358f3b2335ac7bffb285"
+      }
+    }
+  ],
+  "status": "PASS",
+  "utc": "2026-11-19T07:10:31.930660+00:00"
+}

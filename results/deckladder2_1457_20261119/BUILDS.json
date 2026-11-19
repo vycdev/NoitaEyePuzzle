@@ -1,0 +1,88 @@
+{
+  "awake_seconds": 89.28888954198919,
+  "files": [
+    {
+      "bytes": 33488,
+      "path": "generated/dlb1457/dlb1457.cpp",
+      "sha256": "cf5b993199dff13f2d2ff3003a499db781e89eb6e9682f2f08ddaedcfc7954d2"
+    },
+    {
+      "bytes": 156136,
+      "path": "generated/dlb1457/dlb1457",
+      "sha256": "0c83f78d20d3ad70ac5efbaae692d589002d8bc1e3870a0cd1d2dfe670337856"
+    },
+    {
+      "bytes": 37169,
+      "path": "generated/dlb1457/tt1457.cpp",
+      "sha256": "82b1aa38822ee084c3eb3f09f6296f8e514383d459c4c09a989ad363c3f50fd4"
+    },
+    {
+      "bytes": 174248,
+      "path": "generated/dlb1457/tt1457",
+      "sha256": "f71271eb285be8b08a8fd36ad961fa797bdc7540c1ba370639807d398243c9aa"
+    }
+  ],
+  "free_bytes": 103628800000,
+  "status": "PASS",
+  "timing": {
+    "build_frontier": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "generated/dlb1457/dlb1457.cpp",
+        "-o",
+        "generated/dlb1457/dlb1457"
+      ],
+      "awake_at_launch": 79.99639779201243,
+      "cap_seconds": 100,
+      "cpu_seconds": 7.657298000000001,
+      "elapsed_seconds": 9.285665875067934,
+      "free_bytes_before": 103628800000,
+      "launched_utc": "2026-11-19T06:57:51.211885+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/dl1457/outputs/build_frontier.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 180699136,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "build_frontier",
+      "watchdog": null
+    },
+    "build_tie": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "generated/dlb1457/tt1457.cpp",
+        "-o",
+        "generated/dlb1457/tt1457"
+      ],
+      "awake_at_launch": 80.0039060000563,
+      "cap_seconds": 100,
+      "cpu_seconds": 7.7313220000000005,
+      "elapsed_seconds": 9.280108584091067,
+      "free_bytes_before": 103628800000,
+      "launched_utc": "2026-11-19T06:57:51.219385+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/dl1457/outputs/build_tie.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 189202432,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "build_tie",
+      "watchdog": null
+    }
+  },
+  "utc": "2026-11-19T06:58:00.504414+00:00"
+}

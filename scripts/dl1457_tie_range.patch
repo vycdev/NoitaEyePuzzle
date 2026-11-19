@@ -1,0 +1,11 @@
+--- generated/tt1443/tt1443.cpp
++++ generated/dlb1457/tt1457.cpp
+@@ -498,7 +498,7 @@
+  // Separate practice diagnostic. Enumerate each planted parent's children, then
+  // retain the compatible child for the next diagnostic step.
+  void audit_path(){
+-  if(!tracker||fair||tie!=Tie::OFF||n!=43)throw runtime_error("audit requires a tracked 43-card OFF case");
++  if(!tracker||fair||tie!=Tie::OFF||!(n==29||n==31||n==33||n==35||n==37||n==43))throw runtime_error("audit requires a tracked ladder or 43-card OFF case");
+   ofstream audit(out+".planted.jsonl");
+   audit.precision(17);
+   int unknown=0;
