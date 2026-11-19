@@ -1,0 +1,656 @@
+{
+  "utc": "2026-11-19T05:15:28.893770+00:00",
+  "awake_seconds": 9836.838075459003,
+  "remaining_seconds": 963.1615782500012,
+  "free_bytes": 105267200000,
+  "status": "PASS",
+  "sealed_panel": {
+    "path": "results/tailenc_1444_20261119/STAGE3.json",
+    "bytes": 109258,
+    "sha256": "49c2a987fe36334b8b1ac1f650bb6d28d012db8baee74aafbc9639b560063377"
+  },
+  "pilot": {
+    "pilot_EN_a_whole": {
+      "correct_letters": [
+        1001
+      ],
+      "total": 1027
+    },
+    "pilot_EN_a_32": {
+      "correct_letters": [
+        1007
+      ],
+      "total": 1027
+    },
+    "pilot_cr_fi0_whole": {
+      "correct_letters": [
+        1016
+      ],
+      "total": 1027
+    },
+    "pilot_cr_fi0_32": {
+      "correct_letters": [
+        1007
+      ],
+      "total": 1027
+    }
+  },
+  "cases": {
+    "compact_EN_a": {
+      "best_returned_correct": 1001,
+      "distinct_returned": 1,
+      "returned_at_or_above_threshold": 0,
+      "final_correct": 1001,
+      "failure": "solver budget left planted rank or recovery unresolved",
+      "spans": [
+        {
+          "message": 8,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 74,
+          "accepted": false,
+          "matched_letters": {}
+        },
+        {
+          "message": 3,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 73,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {}
+        }
+      ]
+    },
+    "shuffled_EN_a": {
+      "best_returned_correct": 1001,
+      "distinct_returned": 1,
+      "returned_at_or_above_threshold": 0,
+      "final_correct": 1001,
+      "failure": "solver budget left planted rank or recovery unresolved",
+      "spans": [
+        {
+          "message": 8,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 74,
+          "accepted": false,
+          "matched_letters": {}
+        },
+        {
+          "message": 3,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 73,
+          "accepted": false,
+          "matched_letters": {}
+        },
+        {
+          "message": 2,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        }
+      ]
+    },
+    "compact_EN_c": {
+      "best_returned_correct": 1025,
+      "distinct_returned": 1,
+      "returned_at_or_above_threshold": 1,
+      "final_correct": 1025,
+      "failure": null,
+      "spans": [
+        {
+          "message": 2,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1025": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1025": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 64,
+          "accepted": false,
+          "matched_letters": {
+            "1025": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1025": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1025": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 73,
+          "accepted": false,
+          "matched_letters": {
+            "1025": 1
+          }
+        },
+        {
+          "message": 1,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1025": 1
+          }
+        },
+        {
+          "message": 1,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {}
+        }
+      ]
+    },
+    "compact_cr_en1": {
+      "best_returned_correct": 1027,
+      "distinct_returned": 1,
+      "returned_at_or_above_threshold": 1,
+      "final_correct": 1027,
+      "failure": null,
+      "spans": [
+        {
+          "message": 3,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1027": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1027": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 73,
+          "accepted": false,
+          "matched_letters": {
+            "1027": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1027": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1027": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 64,
+          "accepted": false,
+          "matched_letters": {
+            "1027": 1
+          }
+        },
+        {
+          "message": 1,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1027": 1
+          }
+        },
+        {
+          "message": 1,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1027": 1
+          }
+        }
+      ]
+    },
+    "compact_cr_fi0": {
+      "best_returned_correct": 1018,
+      "distinct_returned": 19,
+      "returned_at_or_above_threshold": 14,
+      "final_correct": 1017,
+      "failure": "C1 withheld all threshold-grade tails",
+      "spans": [
+        {
+          "message": 8,
+          "release": 16,
+          "accepted": true,
+          "matched_letters": {
+            "1003": 1,
+            "1004": 1,
+            "1005": 1,
+            "1006": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 32,
+          "accepted": true,
+          "matched_letters": {
+            "1006": 1,
+            "1007": 1,
+            "1010": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 74,
+          "accepted": true,
+          "matched_letters": {
+            "1015": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1015": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1015": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 64,
+          "accepted": false,
+          "matched_letters": {
+            "1015": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1015": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1015": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 73,
+          "accepted": false,
+          "matched_letters": {
+            "1015": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 16,
+          "accepted": true,
+          "matched_letters": {
+            "1013": 1,
+            "1014": 2,
+            "1016": 1,
+            "1017": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1017": 3,
+            "1018": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 74,
+          "accepted": false,
+          "matched_letters": {
+            "1011": 1,
+            "1012": 1,
+            "1013": 1,
+            "1017": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1017": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1017": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 64,
+          "accepted": false,
+          "matched_letters": {
+            "1017": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1017": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1017": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 73,
+          "accepted": false,
+          "matched_letters": {
+            "1017": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1017": 1
+          }
+        }
+      ]
+    },
+    "shuffled_cr_fi0": {
+      "best_returned_correct": 1009,
+      "distinct_returned": 21,
+      "returned_at_or_above_threshold": 6,
+      "final_correct": 1001,
+      "failure": "R2 repair or C1 did not retain a threshold-grade tail",
+      "spans": [
+        {
+          "message": 8,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1002": 2,
+            "1004": 1,
+            "1005": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 32,
+          "accepted": true,
+          "matched_letters": {
+            "1002": 1,
+            "1004": 1,
+            "1008": 1,
+            "1009": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 74,
+          "accepted": false,
+          "matched_letters": {
+            "1000": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1008": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1008": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 64,
+          "accepted": false,
+          "matched_letters": {
+            "1008": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1008": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1008": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 73,
+          "accepted": false,
+          "matched_letters": {
+            "1008": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1007": 3,
+            "1008": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1003": 2,
+            "1004": 1,
+            "1005": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 74,
+          "accepted": true,
+          "matched_letters": {
+            "1000": 1,
+            "1001": 2,
+            "1006": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 2,
+          "release": 64,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 32,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 3,
+          "release": 73,
+          "accepted": false,
+          "matched_letters": {
+            "1001": 1
+          }
+        },
+        {
+          "message": 8,
+          "release": 16,
+          "accepted": false,
+          "matched_letters": {}
+        }
+      ]
+    }
+  }
+}
