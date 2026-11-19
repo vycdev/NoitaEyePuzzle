@@ -1,0 +1,102 @@
+{
+  "awake_seconds": 9665.933706041891,
+  "blocker": null,
+  "case_files": [
+    {
+      "bytes": 865,
+      "path": "results/widemask43_1439_20261118/CASE_1315001_90.json",
+      "sha256": "18a9f4b7e20e8a4f87602b71afbc063689720de3249095f6a7272118af1d0f28"
+    },
+    {
+      "bytes": 865,
+      "path": "results/widemask43_1439_20261118/CASE_1315004_90.json",
+      "sha256": "0fcf939374dcad2015c05ea057aab0b77940ef532e235b2fde7a6359d66ad488"
+    },
+    {
+      "bytes": 813,
+      "path": "results/widemask43_1439_20261118/CASE_null_90.json",
+      "sha256": "e2f3b86ca0e07ae7b3883729a86e68ae4553e2fdc258cc63fdf9187299a6329d"
+    },
+    {
+      "bytes": 866,
+      "path": "results/widemask43_1439_20261118/CASE_1315001_75.json",
+      "sha256": "9f46d5151bc7f5321d5373fa683f250fa200c4563de070954b906f716132627b"
+    },
+    {
+      "bytes": 865,
+      "path": "results/widemask43_1439_20261118/CASE_1315004_75.json",
+      "sha256": "f17f8f12221aa812c430801b6a6e5041bb10397665b9ccdc5370345fdf50548d"
+    },
+    {
+      "bytes": 815,
+      "path": "results/widemask43_1439_20261118/CASE_null_75.json",
+      "sha256": "9881d71be9a9be9ae1a1ba1051c81a96629b8bfbb963560b0aa27e6aa5d268ca"
+    }
+  ],
+  "checks": [
+    "pins_build",
+    "practice_29",
+    "tiny_exhaustive",
+    "wide_controls"
+  ],
+  "children_reaped": 41,
+  "free_bytes": 108544000000,
+  "max_peak_rss_bytes": 325222400,
+  "min_disk_bytes": 108544000000,
+  "next_task": "Test round-robin scheduling across equally scored depth-six subtrees on the same 43-card practice cases.",
+  "queue_diagnosis": {
+    "1315001_75": {
+      "both_without_hidden_text": 17727,
+      "expansions_at_queued_depth": 17727,
+      "last_frontier": 67,
+      "last_planted_rank": 63,
+      "tied_priority": 17727,
+      "trace": {
+        "bytes": 3957848,
+        "path": "generated/wm1439/outputs/1315001_75.json.expansions.jsonl",
+        "sha256": "9cef85c623857ef11a838fdba7a332cafa2d511c3e23c78196b6846003d2107f"
+      }
+    },
+    "1315001_90": {
+      "both_without_hidden_text": 12708,
+      "expansions_at_queued_depth": 12708,
+      "last_frontier": 45,
+      "last_planted_rank": 39,
+      "tied_priority": 12708,
+      "trace": {
+        "bytes": 2830585,
+        "path": "generated/wm1439/outputs/1315001_90.json.expansions.jsonl",
+        "sha256": "6b50627230eb9c7fcdd726f8f1572552e48e77a4264c717baba1f1c9485f78a7"
+      }
+    },
+    "1315004_75": {
+      "both_without_hidden_text": 26118,
+      "expansions_at_queued_depth": 26118,
+      "last_frontier": 67,
+      "last_planted_rank": 60,
+      "tied_priority": 26118,
+      "trace": {
+        "bytes": 5843815,
+        "path": "generated/wm1439/outputs/1315004_75.json.expansions.jsonl",
+        "sha256": "0088cb48bd54b49dc8582c8a046fcb009acb1184f998d0064dbab34d1350d07f"
+      }
+    },
+    "1315004_90": {
+      "both_without_hidden_text": 24272,
+      "expansions_at_queued_depth": 24272,
+      "last_frontier": 67,
+      "last_planted_rank": 62,
+      "tied_priority": 24272,
+      "trace": {
+        "bytes": 5433187,
+        "path": "generated/wm1439/outputs/1315004_90.json.expansions.jsonl",
+        "sha256": "28ef60e14ff522994477a607daa46a000c9d81b829c2f105c9f2fff0b4ee5b90"
+      }
+    }
+  },
+  "response_headline": "No readable 43-card text appeared. The 29-card revealed control reproduced its exact readable text.",
+  "stage1_passed": false,
+  "stage2": "COMPLETE",
+  "status": "COMPLETE",
+  "utc": "2026-11-19T01:35:23.722654+00:00"
+}
