@@ -49,7 +49,7 @@ def freeze():
                panel=dict(cases=CASES, cutoffs=PANEL_CAPS, drop_order=PANEL_DROP,
                           continue_after_drops="If more reductions are needed to retain all 1200 s cells, drop 2400 s null, then en1, then en0.",
                           rule="C1 R2 else guarded R0, unchanged 1394 tables and guard. At a common available cutoff at least 3 of 4 opened plants must give 1007 of 1027 correct and exact replay of both legal keys on all nine messages. Null and SHUFFLED must both abstain.",
-                          control="Pinned 1454 SHUFFLED packet. It preserves the disclosed prefixes and shuffles suffix glyphs within each message without immediate doubles."),
+                          control="Pinned 1454 SHUFFLED packet. It shuffles glyphs across the full length of each message and retains the crib labels and per-message glyph histograms, with no immediate doubles. The fresh null instead preserves all crib ciphertext."),
                watchdog=dict(max_workers=2, rss_bytes=4 << 30, launch_floor=6 << 30, hard_seconds=LIMIT),
                read_scope="Named local copies only. No eyes, private fixture, sealed-ungraded data, or other job trees.")
 
