@@ -1,0 +1,62 @@
+--- tt1457.cpp
++++ ds1461_audit.cpp
+@@ -484,11 +484,11 @@
+    if(rowcomplete&&bp<a){
+     auto rows=legalrows(bp);rowcount=rows.size();
+     for(int j:rows){if(elapsed()>=cap)throw Stop();bool ok=setrow(bp,j);
+-     if(ok&&propagate()){++legalchildren;accept();}else{++fails;activity[bp]+=1.0;}undo(mark);}
++     if(ok&&propagate()){++legalchildren;accept(j,0);}else{++fails;activity[bp]+=1.0;}undo(mark);}
+    }else{
+    for(int arm=0;arm<2;++arm){
+     bool ok=arm==0?reduce(bv,Mask(1)<<y):reduce(bv,full&~(Mask(1)<<y));
+-    if(ok&&propagate()){++legalchildren;accept();}else{++fails;if(bp<a)activity[bp]+=1.0;}
++    if(ok&&propagate()){++legalchildren;accept(arm,y);}else{++fails;if(bp<a)activity[bp]+=1.0;}
+     undo(mark);
+    }
+    }
+@@ -514,14 +514,18 @@
+    double next_priority=0;
+    vector<Mask> next;
+    vector<double> priorities;
++   vector<tuple<int,int,int,double,bool>> choices;
++   Mask options=bv<0?0:d[bv];
+    if(bv>=0){
+-    split_node(bv,[&]{
++    split_node(bv,[&](int arm,int selected){
+      Partial candidate=partial();
+      if(candidate.bad)return;
+      ++total;
+      double priority=beam_priority(candidate,unknown);
+      priorities.push_back(priority);
+-     if(truthcompatible()){
++     bool compatible=truthcompatible();
++     choices.emplace_back(arm,selected,candidate.decided,priority,compatible);
++     if(compatible){
+       if(!next.empty())throw runtime_error("multiple compatible siblings");
+       next=d;
+       next_priority=priority;
+@@ -536,7 +540,14 @@
+    }
+    audit<<"{\"depth\":"<<depth<<",\"decided\":"<<here.decided
+         <<",\"priority\":"<<beam_priority(here,unknown)<<",\"choice\":"<<bv
+-        <<",\"queued_children\":"<<total<<",\"other_tied_siblings\":"<<tied
++        <<",\"domain_mask\":"<<options<<",\"choices\":[";
++   for(size_t i=0;i<choices.size();++i){
++    auto [arm,selected,decided,priority,compatible]=choices[i];
++    if(i)audit<<',';
++    audit<<"{\"arm\":"<<arm<<",\"selected\":"<<selected<<",\"decided\":"<<decided
++         <<",\"priority\":"<<priority<<",\"compatible\":"<<int(compatible)<<'}';
++   }
++   audit<<"]"<<",\"queued_children\":"<<total<<",\"other_tied_siblings\":"<<tied
+         <<",\"child_decided\":"<<child_decided<<",\"child_priority\":"<<next_priority
+         <<",\"certificate\":"<<(bv<0?"true":"false")<<"}\n";
+    if(bv<0){status="AUDIT";return;}
+@@ -619,7 +630,7 @@
+     }
+    }
+    int bp=bv/(2*n),br=bv%n;bool inverse=(bv%(2*n))>=n;
+-   auto [legalchildren,rowcount]=split_node(bv,[&]{
++   auto [legalchildren,rowcount]=split_node(bv,[&](int,int){
+     enqueue(depth+1,depth==0?int(subtree_expanded.size()):st->subtree);
+     if(depth==0)subtree_expanded.push_back(0);
+    });

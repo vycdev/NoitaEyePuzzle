@@ -1,0 +1,144 @@
+{
+  "awake_seconds": 912.8646526660305,
+  "brute_cases": 24,
+  "build": {
+    "base": {
+      "bytes": 33488,
+      "path": "generated/dlb1457/dlb1457.cpp",
+      "sha256": "cf5b993199dff13f2d2ff3003a499db781e89eb6e9682f2f08ddaedcfc7954d2"
+    },
+    "patch": {
+      "bytes": 8699,
+      "path": "scripts/ds1461_scheduler.patch",
+      "sha256": "36010663f077e3fba9ea5cfd90c80ba229690770dc93ecd73aea9e69502613f8"
+    },
+    "solver": {
+      "bytes": 157480,
+      "path": "generated/ds1461/scheduler",
+      "sha256": "5914c7c971791ccb45f73487907bfed68d0fbcb1d82d0862a61724197adef81d"
+    },
+    "source": {
+      "bytes": 36480,
+      "path": "generated/ds1461/scheduler.cpp",
+      "sha256": "9550a9946c5a24502d682fea17ad65f7c2e69639b406f19b0971531e5487016c"
+    },
+    "timing": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "generated/ds1461/scheduler.cpp",
+        "-o",
+        "generated/ds1461/scheduler"
+      ],
+      "awake_at_launch": 886.298437749967,
+      "cap_seconds": 90,
+      "cpu_seconds": 7.044582,
+      "elapsed_seconds": 7.537897582980804,
+      "free_bytes_before": 99942400000,
+      "launched_utc": "2026-11-19T09:19:30.303512+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ds1461/outputs/scheduler_build.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 187645952,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "scheduler_build",
+      "watchdog": null
+    }
+  },
+  "diagnosis": {
+    "bytes": 82639,
+    "path": "results/decksched31_1461_20261119/DIAGNOSIS.json",
+    "sha256": "1de8c693f9dd953c8baf67d136f2e976cf0b52f1cb03dabd342c8c84b82c4193"
+  },
+  "exact_key_certificates_per_mode": 30,
+  "free_bytes": 99942400000,
+  "identical_off_records": 150,
+  "prefix_trials": {
+    "trace_combined": {
+      "argv": [
+        "generated/ds1461/scheduler",
+        "generated/ds1461/inputs/trace_combined.txt",
+        "generated/ds1461/outputs/trace_combined.json",
+        "--frontier-3215",
+        "--r-tie",
+        "--r-depth"
+      ],
+      "awake_at_launch": 893.9073222079314,
+      "cap_seconds": 100,
+      "cpu_seconds": 0.9360149999999999,
+      "elapsed_seconds": 1.5305267079966143,
+      "free_bytes_before": 99942400000,
+      "launched_utc": "2026-11-19T09:19:37.912439+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ds1461/outputs/trace_combined.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 151355392,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "trace_combined",
+      "watchdog": null
+    },
+    "trace_no_tracker": {
+      "argv": [
+        "generated/ds1461/scheduler",
+        "generated/ds1461/inputs/trace_no_tracker.txt",
+        "generated/ds1461/outputs/trace_no_tracker.json",
+        "--frontier-3215",
+        "--r-tie",
+        "--r-depth"
+      ],
+      "awake_at_launch": 895.4406660830136,
+      "cap_seconds": 100,
+      "cpu_seconds": 0.901712,
+      "elapsed_seconds": 1.1335502919973806,
+      "free_bytes_before": 99942400000,
+      "launched_utc": "2026-11-19T09:19:39.445796+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ds1461/outputs/trace_no_tracker.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 151224320,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "trace_no_tracker",
+      "watchdog": null
+    },
+    "trace_off": {
+      "argv": [
+        "generated/ds1461/scheduler",
+        "generated/ds1461/inputs/trace_off.txt",
+        "generated/ds1461/outputs/trace_off.json",
+        "--frontier-3215"
+      ],
+      "awake_at_launch": 893.8998097500298,
+      "cap_seconds": 100,
+      "cpu_seconds": 0.9427309999999999,
+      "elapsed_seconds": 1.5363246249035,
+      "free_bytes_before": 99942400000,
+      "launched_utc": "2026-11-19T09:19:37.904924+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ds1461/outputs/trace_off.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 151388160,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "trace_off",
+      "watchdog": null
+    }
+  },
+  "status": "PASS",
+  "tracker_off_sequence_matches": true,
+  "utc": "2026-11-19T09:19:56.869881+00:00"
+}

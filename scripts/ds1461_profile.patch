@@ -1,0 +1,181 @@
+--- dlb1457.cpp
++++ ds1461_profile.cpp
+@@ -29,7 +29,72 @@
+ struct Link{int b,f,c;};
+ struct Change{int v;Mask old;};
+ struct Stop{};
++
++// Exclusive accounting: nested work (e.g. legality inside propagation) gets its
++// own category. Outside the diagnostic flag the clock is never consulted.
++struct Profile {
++ enum Part { Other, Legality, Propagation, Composition, Matching, Scoring, Frontier, Observe, Count };
++ using Clock=chrono::steady_clock;
++ bool enabled=false, running=false;
++ array<double,Count> seconds{};
++ array<uint64_t,Count> calls{};
++ array<double,Count> previous_seconds{};
++ uint64_t previous_node=0;
++ ofstream per_node;
++ Part active=Other;
++ Clock::time_point last{};
++ void switch_to(Part next){
++  auto now=Clock::now();
++  seconds[active]+=chrono::duration<double>(now-last).count();
++  last=now;
++  active=next;
++ }
++ void start(const string& out){
++  if(!enabled)return;
++  per_node.open(out+".profile.csv");
++  per_node<<"node,other,legality,propagation,composition,matching,scoring,frontier,observer\n";
++  per_node.precision(10);
++  running=true;
++  last=Clock::now();
++ }
++ void finish_node(uint64_t node){
++  if(!running||node==previous_node)return;
++  switch_to(Other);
++  per_node<<node;
++  for(int i=0;i<Count;++i){
++   per_node<<','<<seconds[i]-previous_seconds[i];
++   previous_seconds[i]=seconds[i];
++  }
++  per_node<<'\n';
++  previous_node=node;
++  last=Clock::now();
++ }
++ void finish(){if(running){switch_to(Other);running=false;}}
++ struct Scope {
++  Profile& p;
++  Part previous;
++  bool on;
++  Scope(Profile& p,Part next):p(p),previous(p.active),on(p.running){
++   if(on){++p.calls[next];p.switch_to(next);}
++  }
++  ~Scope(){if(on)p.switch_to(previous);}
++ };
++ void write(const string& out,uint64_t nodes){
++  if(!enabled)return;
++  finish_node(nodes);
++  finish();
++  ofstream f(out+".profile.json");
++  constexpr const char* names[]={"other","legality","propagation","composition","matching","scoring","frontier","observer"};
++  f<<"{";
++  for(int i=0;i<Count;++i){
++   if(i)f<<",";
++   f<<"\""<<names[i]<<"\":{\"seconds\":"<<seconds[i]<<",\"calls\":"<<calls[i]<<"}";
++  }
++  f<<"}\n";
++ }
++};
+ struct Solver{
++ Profile profile;
+  bool rowcomplete=false, use_dfs=false, retainall=false;
+  uint64_t scored_enqueues=0,scored_characters=0,branch_nodes=0,propagated_children=0;
+  vector<int> legalrows(int x){
+@@ -70,6 +135,7 @@
+   <<",\"truth_queued_depth\":"<<truth_queued<<",\"truth_active_depth\":"<<truth_active
+   <<",\"truth_returned_depth\":"<<truth_returned<<"}\n";expansions.flush();}
+  int legalcount(int x){
++  Profile::Scope timing(profile,Profile::Legality);
+   const Mask* domains=d.data()+ix(x,0);
+   Mask required=required_cells(domains,baseline_mask.data(),n);
+   return count_if(catalogue[x].begin(),catalogue[x].end(),[&](const SparseRow& row){
+@@ -144,6 +210,7 @@
+  }
+  array<Mask, CardCapacity> baseline_mask{};
+  bool legalfilter(int p){
++  Profile::Scope timing(profile,Profile::Legality);
+   array<Mask, CardCapacity> unions{};
+   if(!legal_row_union(catalogue[p],d.data()+ix(p,0),baseline_mask.data(),n,full,unions.data()))return false;
+   for(int r=0;r<n;++r)if(!reduce(ix(p,r),unions[r]))return false;
+@@ -269,12 +336,14 @@
+    if(forced==support)for(int r=0;r<n;++r){Mask z=Mask(1)<<((r+1)%n);if(d[ix(p,r)]&z)if(!reduce(ix(p,r),z))return false;}}
+   const Mask* domains=d.data()+ix(p,0);
+   if(all_of(domains,domains+n,[](Mask m){return pc(m)==1;}))return true;
++  Profile::Scope timing(profile,Profile::Matching);
+   MatchingSupport matching(domains,n);
+   if(!matching.solve())return false;
+   for(int r=0;r<n;++r)if(!reduce(ix(p,r),matching.supported(r,domains[r])))return false;
+   return true;
+  }
+  bool composition(int b,bool bi,int f,bool fi,int c,bool ci){
++  Profile::Scope timing(profile,Profile::Composition);
+   // C=B o F. Use the inverse B domains to find the same supported F values
+   // when there are fewer target values in C than candidates in F.
+   const Mask* bp=d.data()+ix(b,0,bi);
+@@ -301,6 +370,7 @@
+   return true;
+  }
+  bool propagate(){
++  Profile::Scope timing(profile,Profile::Propagation);
+   while(head<queue.size()){
+    int id=queue[head++];dirty[id]=0;++propops;
+    if((propops&255)==0){struct rusage ru{};getrusage(RUSAGE_SELF,&ru);if(ru.ru_maxrss>3ull*1024*1024*1024)throw runtime_error("RSS_3_GIB");if(elapsed()>=cap)throw Stop();}
+@@ -418,6 +488,7 @@
+  }
+  struct Partial{int need=-1,decided=0;double sum=0;bool bad=false;vector<vector<int>> text;};
+  Partial partial(){
++  Profile::Scope timing(profile,Profile::Scoring);
+   Partial outp;
+   for(size_t b=0;b<fullcipher.size();++b){
+    vector<int> pos(n,-1),upto(n,0),body;
+@@ -470,9 +541,11 @@
+   frontier_cap=fixed_frontier?fixed_frontier:(beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0);
+   auto enqueue=[&](int depth,int subtree){
+    Partial p=partial();if(p.bad){++invalid_suffixes;return;}
++   Profile::Scope timing(profile,Profile::Frontier);
+    scored_enqueues+=p.decided>0;scored_characters+=p.decided;
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+-   st->truth=truthcompatible();st->subtree=subtree;
++   {Profile::Scope observer(profile,Profile::Observe);st->truth=truthcompatible();}
++   st->subtree=subtree;
+    if(st->truth)truth_queued=depth;
+    st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
+    frontier.insert(std::move(st));
+@@ -480,12 +553,17 @@
+    frontier_peak=max(frontier_peak,frontier.size());
+   };
+   enqueue(0,-1);
++  profile.start(out);
+   while(!frontier.empty()){
++   profile.finish_node(expanded);
+    truth_active=-1;
+    if(elapsed()>=cap)throw Stop();if(elapsed()-lastwrite>5)output();
+    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
+    int truthrank=-1,truthdepth=-1,truthdecided=-1;double truthpriority=0;
+-   if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
++   {Profile::Scope observer(profile,Profile::Observe);
++   if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}}
++   shared_ptr<BeamState> st;
++   {Profile::Scope timing(profile,Profile::Frontier);
+    auto it=prev(frontier.end());
+    // FAIRGATE: score ties share work across the first decision's subtrees.
+    // Scan in the historical order; that order resolves equal expansion counts.
+@@ -496,7 +574,8 @@
+      if(used<count){count=used;it=prev(ri.base());}
+     }
+    }
+-   auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);}
++   int depth=st->depth;current_true=st->truth;
+    if(st->truth){truth_queued=-1;truth_active=depth;}
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+@@ -546,7 +625,7 @@
+     status=survivors?"ALL":"UNSAT";output();return;
+    }
+    trail.clear();if(use_dfs){complete_dfs(0);exhaustive=true;status=survivors?"ALL":"UNSAT";}else best_first();
+-  }catch(Stop&){status="CAPPED";}output();
++  }catch(Stop&){status="CAPPED";}profile.write(out,expanded);output();
+  }
+  void read(string path){
+   ifstream in(path);in>>n>>a>>support>>cap>>enumlim>>seed>>restarts;if(!in||n<1||n>CardCapacity||a<1||a>n||a>27)throw runtime_error("unsupported deck or alphabet size");
+@@ -584,6 +663,7 @@
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+  for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;
++  else if(arg=="--profile")s.profile.enabled=true;
+   else if(arg=="--frontier-3215")s.fixed_frontier=3215;
+   else if(arg=="--frontier-6430")s.fixed_frontier=6430;
+   else if(arg=="--root-only")s.root_only=true;

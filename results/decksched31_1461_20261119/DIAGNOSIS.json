@@ -1,0 +1,3228 @@
+{
+  "audit_build": {
+    "base": {
+      "bytes": 37169,
+      "path": "generated/dlb1457/tt1457.cpp",
+      "sha256": "82b1aa38822ee084c3eb3f09f6296f8e514383d459c4c09a989ad363c3f50fd4"
+    },
+    "patch": {
+      "bytes": 2687,
+      "path": "scripts/ds1461_audit.patch",
+      "sha256": "3c5283e2d01f210e19d1852bd3c6ab492f1a311d2c5d7951d4a1fad6b40e61b2"
+    },
+    "solver": {
+      "bytes": 174488,
+      "path": "generated/ds1461/audit",
+      "sha256": "fd69638c1c5976523490acd94efee65a55dfe00ceaa44250f59ae67771c08b28"
+    },
+    "source": {
+      "bytes": 37758,
+      "path": "generated/ds1461/audit.cpp",
+      "sha256": "e47e1fc669c8ff6340e3aed2192ce12b8679d3b4bdcc7a26e3fdb51426929054"
+    },
+    "timing": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "generated/ds1461/audit.cpp",
+        "-o",
+        "generated/ds1461/audit"
+      ],
+      "awake_at_launch": 707.4691062499769,
+      "cap_seconds": 90,
+      "cpu_seconds": 7.446704,
+      "elapsed_seconds": 8.26704350009095,
+      "free_bytes_before": 99942400000,
+      "launched_utc": "2026-11-19T09:16:31.473387+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ds1461/outputs/audit_build.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 190742528,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "audit_build",
+      "watchdog": null
+    }
+  },
+  "awake_seconds": 804.8160047079436,
+  "free_bytes": 99942400000,
+  "note": "Exclusive timers cover 2,000 expansions after root enqueue; their sum includes timer overhead.",
+  "planted_audits": [
+    {
+      "binary_ties": 61,
+      "case": "en1",
+      "certificate_depth": 130,
+      "first_characters": 390,
+      "first_informative_depth": 77,
+      "n": 31,
+      "tied_choices": [
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1641,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 30
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 30
+            }
+          ],
+          "decided": 0,
+          "depth": 1,
+          "domain_mask": 1073774720,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1628,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 17
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 17
+            }
+          ],
+          "decided": 0,
+          "depth": 2,
+          "domain_mask": 528444919,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1612,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            }
+          ],
+          "decided": 0,
+          "depth": 3,
+          "domain_mask": 131074,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1613,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            }
+          ],
+          "decided": 0,
+          "depth": 4,
+          "domain_mask": 131076,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1615,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 4
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 4
+            }
+          ],
+          "decided": 0,
+          "depth": 5,
+          "domain_mask": 131088,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1616,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            }
+          ],
+          "decided": 0,
+          "depth": 6,
+          "domain_mask": 131104,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1618,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 7
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 7
+            }
+          ],
+          "decided": 0,
+          "depth": 8,
+          "domain_mask": 131200,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1619,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            }
+          ],
+          "decided": 0,
+          "depth": 9,
+          "domain_mask": 131328,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1621,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            }
+          ],
+          "decided": 0,
+          "depth": 10,
+          "domain_mask": 132096,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1622,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 11
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 11
+            }
+          ],
+          "decided": 0,
+          "depth": 11,
+          "domain_mask": 133120,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1624,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 13
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 13
+            }
+          ],
+          "decided": 0,
+          "depth": 12,
+          "domain_mask": 139264,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1625,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 14
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 14
+            }
+          ],
+          "decided": 0,
+          "depth": 13,
+          "domain_mask": 147456,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1629,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 18
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 18
+            }
+          ],
+          "decided": 0,
+          "depth": 14,
+          "domain_mask": 393216,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1630,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 19
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 19
+            }
+          ],
+          "decided": 0,
+          "depth": 15,
+          "domain_mask": 655360,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1631,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 20
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 20
+            }
+          ],
+          "decided": 0,
+          "depth": 16,
+          "domain_mask": 1179648,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1632,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 21
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 21
+            }
+          ],
+          "decided": 0,
+          "depth": 17,
+          "domain_mask": 2228224,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1633,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 22
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 22
+            }
+          ],
+          "decided": 0,
+          "depth": 18,
+          "domain_mask": 4325376,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1635,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 24
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 24
+            }
+          ],
+          "decided": 0,
+          "depth": 19,
+          "domain_mask": 16908288,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1636,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 25
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 25
+            }
+          ],
+          "decided": 0,
+          "depth": 20,
+          "domain_mask": 33685504,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1637,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 26
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 26
+            }
+          ],
+          "decided": 0,
+          "depth": 21,
+          "domain_mask": 67239936,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1638,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 27
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 27
+            }
+          ],
+          "decided": 0,
+          "depth": 22,
+          "domain_mask": 134348800,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 261,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 14
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 14
+            }
+          ],
+          "decided": 0,
+          "depth": 24,
+          "domain_mask": 338583530,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 254,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 7
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 7
+            }
+          ],
+          "decided": 0,
+          "depth": 25,
+          "domain_mask": 1038008014,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 262,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 15
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 15
+            }
+          ],
+          "decided": 0,
+          "depth": 26,
+          "domain_mask": 928956015,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 268,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 21
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 21
+            }
+          ],
+          "decided": 0,
+          "depth": 27,
+          "domain_mask": 503201583,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 270,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 23
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 23
+            }
+          ],
+          "decided": 0,
+          "depth": 28,
+          "domain_mask": 668876655,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 276,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 29
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 29
+            }
+          ],
+          "decided": 0,
+          "depth": 29,
+          "domain_mask": 1046364014,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 248,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            }
+          ],
+          "decided": 0,
+          "depth": 30,
+          "domain_mask": 536870914,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 249,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            }
+          ],
+          "decided": 0,
+          "depth": 31,
+          "domain_mask": 536870916,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 250,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            }
+          ],
+          "decided": 0,
+          "depth": 32,
+          "domain_mask": 536870920,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 252,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            }
+          ],
+          "decided": 0,
+          "depth": 33,
+          "domain_mask": 536870944,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 255,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            }
+          ],
+          "decided": 0,
+          "depth": 35,
+          "domain_mask": 536871168,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 256,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 9
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 9
+            }
+          ],
+          "decided": 0,
+          "depth": 36,
+          "domain_mask": 536871424,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 257,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            }
+          ],
+          "decided": 0,
+          "depth": 37,
+          "domain_mask": 536871936,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 258,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 11
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 11
+            }
+          ],
+          "decided": 0,
+          "depth": 38,
+          "domain_mask": 536872960,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 259,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 12
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 12
+            }
+          ],
+          "decided": 0,
+          "depth": 39,
+          "domain_mask": 536875008,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 260,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 13
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 13
+            }
+          ],
+          "decided": 0,
+          "depth": 40,
+          "domain_mask": 536879104,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 264,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 17
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 17
+            }
+          ],
+          "decided": 0,
+          "depth": 41,
+          "domain_mask": 537001984,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 265,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 18
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 18
+            }
+          ],
+          "decided": 0,
+          "depth": 42,
+          "domain_mask": 537133056,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1192,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 15
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 15
+            }
+          ],
+          "decided": 0,
+          "depth": 44,
+          "domain_mask": 722320830,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1183,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 6
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 6
+            }
+          ],
+          "decided": 0,
+          "depth": 46,
+          "domain_mask": 525237726,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1180,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            }
+          ],
+          "decided": 0,
+          "depth": 47,
+          "domain_mask": 793733023,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1191,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 14
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 14
+            }
+          ],
+          "decided": 0,
+          "depth": 48,
+          "domain_mask": 1065974679,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1186,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 9
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 9
+            }
+          ],
+          "decided": 0,
+          "depth": 49,
+          "domain_mask": 1066344343,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1200,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 23
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 23
+            }
+          ],
+          "decided": 0,
+          "depth": 51,
+          "domain_mask": 1066339735,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1178,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            }
+          ],
+          "decided": 0,
+          "depth": 52,
+          "domain_mask": 1062153623,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1179,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            }
+          ],
+          "decided": 0,
+          "depth": 53,
+          "domain_mask": 1062153621,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1181,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 4
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 4
+            }
+          ],
+          "decided": 0,
+          "depth": 54,
+          "domain_mask": 1062153617,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1184,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 7
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 7
+            }
+          ],
+          "decided": 0,
+          "depth": 55,
+          "domain_mask": 1062153601,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1187,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            }
+          ],
+          "decided": 0,
+          "depth": 56,
+          "domain_mask": 1062153473,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1188,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 11
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 11
+            }
+          ],
+          "decided": 0,
+          "depth": 57,
+          "domain_mask": 1062152449,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1190,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 13
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 13
+            }
+          ],
+          "decided": 0,
+          "depth": 58,
+          "domain_mask": 10240,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1193,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 16
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 16
+            }
+          ],
+          "decided": 0,
+          "depth": 59,
+          "domain_mask": 67584,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1195,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 18
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 18
+            }
+          ],
+          "decided": 0,
+          "depth": 61,
+          "domain_mask": 264192,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1196,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 19
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 19
+            }
+          ],
+          "decided": 0,
+          "depth": 62,
+          "domain_mask": 526336,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1198,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            }
+          ],
+          "decided": 0,
+          "depth": 63,
+          "domain_mask": 2304,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1199,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 22
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 22
+            }
+          ],
+          "decided": 0,
+          "depth": 64,
+          "domain_mask": 4196352,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1201,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 24
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 24
+            }
+          ],
+          "decided": 0,
+          "depth": 65,
+          "domain_mask": 16779264,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1202,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 25
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 25
+            }
+          ],
+          "decided": 0,
+          "depth": 66,
+          "domain_mask": 33556480,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1203,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 26
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 26
+            }
+          ],
+          "decided": 0,
+          "depth": 67,
+          "domain_mask": 67110912,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1132,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 17
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 17
+            }
+          ],
+          "decided": 0,
+          "depth": 75,
+          "domain_mask": 267064599,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        }
+      ],
+      "timing": {
+        "argv": [
+          "generated/ds1461/audit",
+          "generated/ds1461/inputs/audit_31_en1.txt",
+          "generated/ds1461/outputs/audit_31_en1.json",
+          "--audit-planted"
+        ],
+        "awake_at_launch": 777.543392874999,
+        "cap_seconds": 120,
+        "cpu_seconds": 2.876693,
+        "elapsed_seconds": 3.7953756659990177,
+        "free_bytes_before": 99942400000,
+        "launched_utc": "2026-11-19T09:17:41.547948+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/ds1461/outputs/audit_31_en1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 148570112,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_31_en1",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 44559,
+        "path": "generated/ds1461/outputs/audit_31_en1.json.planted.jsonl",
+        "sha256": "c176df4657d29fe61eac5a874053154807779828fa1b7d753c8106428113dd27"
+      }
+    },
+    {
+      "binary_ties": 39,
+      "case": "fi1",
+      "certificate_depth": 100,
+      "first_characters": 494,
+      "first_informative_depth": 54,
+      "n": 31,
+      "tied_choices": [
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1619,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            }
+          ],
+          "decided": 0,
+          "depth": 1,
+          "domain_mask": 536871168,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1627,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 16
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 16
+            }
+          ],
+          "decided": 0,
+          "depth": 2,
+          "domain_mask": 536936448,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 826,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 21
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 21
+            }
+          ],
+          "decided": 0,
+          "depth": 3,
+          "domain_mask": 724836319,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 815,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            }
+          ],
+          "decided": 0,
+          "depth": 4,
+          "domain_mask": 521584607,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 806,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            }
+          ],
+          "decided": 0,
+          "depth": 5,
+          "domain_mask": 524729343,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 827,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 22
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 22
+            }
+          ],
+          "decided": 0,
+          "depth": 6,
+          "domain_mask": 995539965,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 834,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 29
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 29
+            }
+          ],
+          "decided": 0,
+          "depth": 7,
+          "domain_mask": 1058454524,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 831,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 26
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 26
+            }
+          ],
+          "decided": 0,
+          "depth": 8,
+          "domain_mask": 387365885,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 825,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 20
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 20
+            }
+          ],
+          "decided": 0,
+          "depth": 9,
+          "domain_mask": 186039293,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 807,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            }
+          ],
+          "decided": 0,
+          "depth": 10,
+          "domain_mask": 453426173,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 808,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            }
+          ],
+          "decided": 0,
+          "depth": 11,
+          "domain_mask": 453426169,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 809,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 4
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 4
+            }
+          ],
+          "decided": 0,
+          "depth": 12,
+          "domain_mask": 24,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 810,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            }
+          ],
+          "decided": 0,
+          "depth": 13,
+          "domain_mask": 40,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 518,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 23
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 23
+            }
+          ],
+          "decided": 0,
+          "depth": 14,
+          "domain_mask": 2039886200,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 516,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 21
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 21
+            }
+          ],
+          "decided": 0,
+          "depth": 15,
+          "domain_mask": 1026959775,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 511,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 16
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 16
+            }
+          ],
+          "decided": 0,
+          "depth": 16,
+          "domain_mask": 1327066555,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 505,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 10
+            }
+          ],
+          "decided": 0,
+          "depth": 17,
+          "domain_mask": 1327132091,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 520,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 25
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 25
+            }
+          ],
+          "decided": 0,
+          "depth": 18,
+          "domain_mask": 1728461311,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 521,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 26
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 26
+            }
+          ],
+          "decided": 0,
+          "depth": 19,
+          "domain_mask": 219291967,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 524,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 29
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 29
+            }
+          ],
+          "decided": 0,
+          "depth": 20,
+          "domain_mask": 823927263,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 523,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 28
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 28
+            }
+          ],
+          "decided": 0,
+          "depth": 21,
+          "domain_mask": 1360540158,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 525,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 30
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 30
+            }
+          ],
+          "decided": 0,
+          "depth": 22,
+          "domain_mask": 1226338671,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 522,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 27
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 27
+            }
+          ],
+          "decided": 0,
+          "depth": 23,
+          "domain_mask": 152975864,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 502,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 7
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 7
+            }
+          ],
+          "decided": 0,
+          "depth": 24,
+          "domain_mask": 18770399,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 513,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 18
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 18
+            }
+          ],
+          "decided": 0,
+          "depth": 25,
+          "domain_mask": 17725759,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 512,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 17
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 17
+            }
+          ],
+          "decided": 0,
+          "depth": 26,
+          "domain_mask": 18512250,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 506,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 11
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 11
+            }
+          ],
+          "decided": 0,
+          "depth": 27,
+          "domain_mask": 17856895,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 515,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 20
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 20
+            }
+          ],
+          "decided": 0,
+          "depth": 28,
+          "domain_mask": 18379134,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 496,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 1
+            }
+          ],
+          "decided": 0,
+          "depth": 29,
+          "domain_mask": 17330559,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 498,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            }
+          ],
+          "decided": 0,
+          "depth": 30,
+          "domain_mask": 16806269,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 497,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            }
+          ],
+          "decided": 0,
+          "depth": 31,
+          "domain_mask": 17330549,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 501,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 6
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 6
+            }
+          ],
+          "decided": 0,
+          "depth": 32,
+          "domain_mask": 16806257,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 499,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 4
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 4
+            }
+          ],
+          "decided": 0,
+          "depth": 33,
+          "domain_mask": 80,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 500,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            }
+          ],
+          "decided": 0,
+          "depth": 34,
+          "domain_mask": 96,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1198,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 8
+            }
+          ],
+          "decided": 0,
+          "depth": 48,
+          "domain_mask": 453929728,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1179,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 2
+            }
+          ],
+          "decided": 0,
+          "depth": 49,
+          "domain_mask": 462322284,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1180,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            },
+            {
+              "arm": 1,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 3
+            }
+          ],
+          "decided": 0,
+          "depth": 50,
+          "domain_mask": 462322280,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1182,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 5
+            }
+          ],
+          "decided": 0,
+          "depth": 51,
+          "domain_mask": 462322272,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        },
+        {
+          "certificate": false,
+          "child_decided": 0,
+          "child_priority": -3.5,
+          "choice": 1186,
+          "choices": [
+            {
+              "arm": 0,
+              "compatible": 0,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 9
+            },
+            {
+              "arm": 1,
+              "compatible": 1,
+              "decided": 0,
+              "priority": -3.5,
+              "selected": 9
+            }
+          ],
+          "decided": 0,
+          "depth": 52,
+          "domain_mask": 544,
+          "other_tied_siblings": 1,
+          "priority": -3.5,
+          "queued_children": 2
+        }
+      ],
+      "timing": {
+        "argv": [
+          "generated/ds1461/audit",
+          "generated/ds1461/inputs/audit_31_fi1.txt",
+          "generated/ds1461/outputs/audit_31_fi1.json",
+          "--audit-planted"
+        ],
+        "awake_at_launch": 781.5701729159337,
+        "cap_seconds": 120,
+        "cpu_seconds": 2.062366,
+        "elapsed_seconds": 2.6067425420042127,
+        "free_bytes_before": 99942400000,
+        "launched_utc": "2026-11-19T09:17:45.574889+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/ds1461/outputs/audit_31_fi1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 143507456,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "audit_31_fi1",
+        "watchdog": null
+      },
+      "trace": {
+        "bytes": 34823,
+        "path": "generated/ds1461/outputs/audit_31_fi1.json.planted.jsonl",
+        "sha256": "76d5719288049432d07e839efaadfb1e17e2fae669036c76ed6edf84eb4343a6"
+      }
+    }
+  ],
+  "profile_build": {
+    "base": {
+      "bytes": 33488,
+      "path": "generated/dlb1457/dlb1457.cpp",
+      "sha256": "cf5b993199dff13f2d2ff3003a499db781e89eb6e9682f2f08ddaedcfc7954d2"
+    },
+    "patch": {
+      "bytes": 8552,
+      "path": "scripts/ds1461_profile.patch",
+      "sha256": "6009a3526dba1ac253a9312e89a6b9161dcb2b00868020936a5d3e6c363d4aac"
+    },
+    "solver": {
+      "bytes": 173032,
+      "path": "generated/ds1461/profile",
+      "sha256": "6b8394f9e39082d7d268e789aae34fb3f461aa0e6bfc1d32b0d7aa1c2e1d51cd"
+    },
+    "source": {
+      "bytes": 36154,
+      "path": "generated/ds1461/profile.cpp",
+      "sha256": "9fcecd9b83c8cc622e55627e4495a0bcc824bf4d796efb0c37caac9dfecc9462"
+    },
+    "timing": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "generated/ds1461/profile.cpp",
+        "-o",
+        "generated/ds1461/profile"
+      ],
+      "awake_at_launch": 698.5653379160212,
+      "cap_seconds": 90,
+      "cpu_seconds": 7.5661119999999995,
+      "elapsed_seconds": 8.596891582943499,
+      "free_bytes_before": 99942400000,
+      "launched_utc": "2026-11-19T09:16:22.569568+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ds1461/outputs/profile_build.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 182091776,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "profile_build",
+      "watchdog": null
+    }
+  },
+  "profiles": [
+    {
+      "case": "en1",
+      "expansion_seconds": 35.27502451,
+      "frontier_peak": 332,
+      "matches_1457": null,
+      "n": 29,
+      "nodes": 2000,
+      "nodes_per_second": 56.69733835147376,
+      "per_expansion": {
+        "bytes": 185481,
+        "path": "generated/ds1461/outputs/profile_29_en1.json.profile.csv",
+        "sha256": "95ca8f9957ddcf4b8f646283dc73c19ca81123f582251f1282daead2fd9e9ac6"
+      },
+      "propops": 2724431,
+      "timing": {
+        "argv": [
+          "generated/ds1461/profile",
+          "generated/ds1461/inputs/profile_29_en1.txt",
+          "generated/ds1461/outputs/profile_29_en1.json",
+          "--frontier-3215",
+          "--profile"
+        ],
+        "awake_at_launch": 715.8213798749493,
+        "cap_seconds": 180,
+        "cpu_seconds": 30.287202,
+        "elapsed_seconds": 36.19038137502503,
+        "free_bytes_before": 99942400000,
+        "launched_utc": "2026-11-19T09:16:39.825706+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/ds1461/outputs/profile_29_en1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 192839680,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "profile_29_en1",
+        "watchdog": null
+      },
+      "timings": {
+        "composition": {
+          "calls": 3647013,
+          "seconds": 18.0041
+        },
+        "frontier": {
+          "calls": 4331,
+          "seconds": 0.0913358
+        },
+        "legality": {
+          "calls": 80647,
+          "seconds": 2.22464
+        },
+        "matching": {
+          "calls": 886883,
+          "seconds": 12.8066
+        },
+        "observer": {
+          "calls": 4331,
+          "seconds": 0.00699571
+        },
+        "other": {
+          "calls": 0,
+          "seconds": 0.70693
+        },
+        "propagation": {
+          "calls": 4000,
+          "seconds": 1.06024
+        },
+        "scoring": {
+          "calls": 2658,
+          "seconds": 0.374183
+        }
+      },
+      "trace": {
+        "bytes": 457290,
+        "path": "generated/ds1461/outputs/profile_29_en1.json.expansions.jsonl",
+        "sha256": "bfba4e1f5901a02197add49317c2ffaed945f642387f3ae25a7ea2a6936d3b25"
+      }
+    },
+    {
+      "case": "en1",
+      "expansion_seconds": 60.27202788,
+      "frontier_peak": 77,
+      "matches_1457": true,
+      "n": 31,
+      "nodes": 2000,
+      "nodes_per_second": 33.182888818374366,
+      "per_expansion": {
+        "bytes": 188513,
+        "path": "generated/ds1461/outputs/profile_31_en1.json.profile.csv",
+        "sha256": "030ce60edbf43713badc0ee3ad68b6181ccea0c2cb0557a86be0e4fa47d26731"
+      },
+      "propops": 3553262,
+      "timing": {
+        "argv": [
+          "generated/ds1461/profile",
+          "generated/ds1461/inputs/profile_31_en1.txt",
+          "generated/ds1461/outputs/profile_31_en1.json",
+          "--frontier-3215",
+          "--profile"
+        ],
+        "awake_at_launch": 715.828379582963,
+        "cap_seconds": 180,
+        "cpu_seconds": 52.479057,
+        "elapsed_seconds": 61.458764042006806,
+        "free_bytes_before": 99942400000,
+        "launched_utc": "2026-11-19T09:16:39.832708+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/ds1461/outputs/profile_31_en1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 149454848,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "profile_31_en1",
+        "watchdog": null
+      },
+      "timings": {
+        "composition": {
+          "calls": 4742901,
+          "seconds": 26.3278
+        },
+        "frontier": {
+          "calls": 4064,
+          "seconds": 0.0887509
+        },
+        "legality": {
+          "calls": 107521,
+          "seconds": 12.5505
+        },
+        "matching": {
+          "calls": 1173490,
+          "seconds": 19.0436
+        },
+        "observer": {
+          "calls": 4064,
+          "seconds": 0.00844548
+        },
+        "other": {
+          "calls": 0,
+          "seconds": 0.809735
+        },
+        "propagation": {
+          "calls": 4000,
+          "seconds": 1.40827
+        },
+        "scoring": {
+          "calls": 2064,
+          "seconds": 0.0349265
+        }
+      },
+      "trace": {
+        "bytes": 449094,
+        "path": "generated/ds1461/outputs/profile_31_en1.json.expansions.jsonl",
+        "sha256": "9b579f2080f22b7a6106fae43a4c454b9d6adc989b4f60700b509380835c864f"
+      }
+    },
+    {
+      "case": "fi1",
+      "expansion_seconds": 51.73463028,
+      "frontier_peak": 56,
+      "matches_1457": true,
+      "n": 31,
+      "nodes": 2000,
+      "nodes_per_second": 38.65882464367734,
+      "per_expansion": {
+        "bytes": 187972,
+        "path": "generated/ds1461/outputs/profile_31_fi1.json.profile.csv",
+        "sha256": "f7b78d6137034eed4242ff034324ba23dfc17db4d659dc97cae368f74156ec02"
+      },
+      "propops": 3291880,
+      "timing": {
+        "argv": [
+          "generated/ds1461/profile",
+          "generated/ds1461/inputs/profile_31_fi1.txt",
+          "generated/ds1461/outputs/profile_31_fi1.json",
+          "--frontier-3215",
+          "--profile"
+        ],
+        "awake_at_launch": 752.3920436659828,
+        "cap_seconds": 180,
+        "cpu_seconds": 47.617243,
+        "elapsed_seconds": 52.29659783304669,
+        "free_bytes_before": 99942400000,
+        "launched_utc": "2026-11-19T09:17:16.396582+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/ds1461/outputs/profile_31_fi1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 145932288,
+        "reaped": true,
+        "returncode": 0,
+        "tag": "profile_31_fi1",
+        "watchdog": null
+      },
+      "timings": {
+        "composition": {
+          "calls": 4373557,
+          "seconds": 21.1643
+        },
+        "frontier": {
+          "calls": 4039,
+          "seconds": 0.0752481
+        },
+        "legality": {
+          "calls": 75219,
+          "seconds": 12.2075
+        },
+        "matching": {
+          "calls": 1096885,
+          "seconds": 16.2841
+        },
+        "observer": {
+          "calls": 4039,
+          "seconds": 0.00636628
+        },
+        "other": {
+          "calls": 0,
+          "seconds": 0.731539
+        },
+        "propagation": {
+          "calls": 4000,
+          "seconds": 1.23538
+        },
+        "scoring": {
+          "calls": 2039,
+          "seconds": 0.0301969
+        }
+      },
+      "trace": {
+        "bytes": 448244,
+        "path": "generated/ds1461/outputs/profile_31_fi1.json.expansions.jsonl",
+        "sha256": "8c34bd0db0e0bdfd99fd43bb43af1cdf12a103844787d5a1ce22dda95be49e39"
+      }
+    }
+  ],
+  "status": "COMPLETE",
+  "utc": "2026-11-19T09:18:08.820826+00:00"
+}

@@ -1,0 +1,196 @@
+{
+  "F1": 3215,
+  "F2": 6430,
+  "awake_seconds": 912.8671207079897,
+  "build": {
+    "base": {
+      "bytes": 33488,
+      "path": "generated/dlb1457/dlb1457.cpp",
+      "sha256": "cf5b993199dff13f2d2ff3003a499db781e89eb6e9682f2f08ddaedcfc7954d2"
+    },
+    "patch": {
+      "bytes": 8699,
+      "path": "scripts/ds1461_scheduler.patch",
+      "sha256": "36010663f077e3fba9ea5cfd90c80ba229690770dc93ecd73aea9e69502613f8"
+    },
+    "solver": {
+      "bytes": 157480,
+      "path": "generated/ds1461/scheduler",
+      "sha256": "5914c7c971791ccb45f73487907bfed68d0fbcb1d82d0862a61724197adef81d"
+    },
+    "source": {
+      "bytes": 36480,
+      "path": "generated/ds1461/scheduler.cpp",
+      "sha256": "9550a9946c5a24502d682fea17ad65f7c2e69639b406f19b0971531e5487016c"
+    },
+    "timing": {
+      "argv": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "generated/ds1461/scheduler.cpp",
+        "-o",
+        "generated/ds1461/scheduler"
+      ],
+      "awake_at_launch": 886.298437749967,
+      "cap_seconds": 90,
+      "cpu_seconds": 7.044582,
+      "elapsed_seconds": 7.537897582980804,
+      "free_bytes_before": 99942400000,
+      "launched_utc": "2026-11-19T09:19:30.303512+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/ds1461/outputs/scheduler_build.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 187645952,
+      "reaped": true,
+      "returncode": 0,
+      "tag": "scheduler_build",
+      "watchdog": null
+    }
+  },
+  "diagnosis": "Propagation dominates per-node time. In both stalled historical traces the first 2,000 branch records share priority -3.5, so round-robin addresses queued-state starvation without changing constraint work.",
+  "earlier_eviction_depth": {
+    "en0": 83,
+    "fi0": 34
+  },
+  "exactness": {
+    "bytes": 4515,
+    "path": "results/decksched31_1461_20261119/STAGE1.json",
+    "sha256": "0b66af0c3052600c84d619ff27c493a32907e7020a2b67b85a5974be284e0922"
+  },
+  "first_informative_depth": {
+    "en1": 77,
+    "fi1": 54
+  },
+  "free_bytes": 99942400000,
+  "historical_plants": {
+    "bytes": 17901,
+    "path": "results/deckladder2_1457_20261119/PLANTS.json",
+    "sha256": "9a9961a4c12b089e1c89671622cfb206bfe8caeaf371cf8d77194a2a13734ec1"
+  },
+  "limits": {
+    "awake": 12600,
+    "child_rss_gib": 4,
+    "min_free_disk_gib": 6,
+    "workers": 2
+  },
+  "panel_cases": [
+    "en0",
+    "en1",
+    "fi0",
+    "fi1",
+    "null"
+  ],
+  "panel_seconds": 1200,
+  "parameters": "Depth 6 is inherited from tt1443. Band counts and reserve use only deck width and frontier cap. Planted keys feed observation and grading only.",
+  "pilot_gate": "Both 29-card plants exact. At least one stall arm admits a planted branch strictly past its audited first informative depth or selects a passing certificate. At least one eviction arm admits its planted branch strictly past its 1457 eviction depth.",
+  "pilot_seconds": 600,
+  "pilots": [
+    [
+      29,
+      "en0",
+      "combined"
+    ],
+    [
+      29,
+      "fi0",
+      "combined"
+    ],
+    [
+      31,
+      "en1",
+      "tie"
+    ],
+    [
+      31,
+      "fi1",
+      "tie"
+    ],
+    [
+      31,
+      "en0",
+      "depth"
+    ],
+    [
+      31,
+      "fi0",
+      "depth"
+    ]
+  ],
+  "practice_gate": "At least 3 of 4 C1 selections have >=1007/1027 correct and a legal key that reproduces all nine ciphertexts, including every residual difference. Matched null has no C1 selection and no certificate meeting -2.46.",
+  "prior": {
+    "bytes": 9007,
+    "path": "results/decksched31_1461_20261119/PINS.json",
+    "sha256": "f9a777a446b2a45d0a313334e1f5037ef2f3b329904e8c421726e448db38cf0d"
+  },
+  "progression": "On pilot pass run combined F1 at 31 including the null. On F1 failure, retry the same five cases at F2 if all caps fit. On a 31-card pass, run combined 33 including its null at the passing frontier if all caps fit.",
+  "prompt_depth_reference": {
+    "en1": 55,
+    "fi1": 25
+  },
+  "reference_correction": "Step 1457 measured 55/25 on en0/fi0. The gate uses first informative depths directly audited for en1 and fi1.",
+  "rule_depth": "Eight bands of width N, last band open-ended. Each receives floor(cap/16) guaranteed slots; loan every unused slot. At overflow discard the globally worst state from bands above their reservation. Dispatch comparator unchanged.",
+  "rule_tie": "1443 RR at exactly equal best priority. Rotate in order of depth-six ancestor creation; at depths 0 through 6 each node owns its group; oldest queued state first within each group. Eviction comparator unchanged.",
+  "schedule": {
+    "combined": [
+      "--r-tie",
+      "--r-depth"
+    ],
+    "depth": [
+      "--r-depth"
+    ],
+    "off": [],
+    "tie": [
+      "--r-tie"
+    ]
+  },
+  "selection": {
+    "C1": "R2 first, then R0 with the packet-language worst-message guard.",
+    "R2": "Frozen top 20 by S, medoid within 2% of each, order-4 floor -2.46.",
+    "code": [
+      {
+        "bytes": 33211,
+        "path": "scripts/mc1383_run.py",
+        "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+      },
+      {
+        "bytes": 24825,
+        "path": "scripts/bp1400_run.py",
+        "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+      },
+      {
+        "bytes": 2974,
+        "path": "scripts/gd1404_guard.py",
+        "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+      }
+    ],
+    "floor": -2.46,
+    "r0_margin": 0.00533242767891994,
+    "source": {
+      "bytes": 21885,
+      "path": "results/lazy43_1435_20261118/FREEZE.json",
+      "sha256": "50d2df2861267f42b1eac29b42e1fe1881e9318e7e7d42c38037141ed055a9dc"
+    },
+    "thresholds": {
+      "bytes": 1231,
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    "worst_message": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    }
+  },
+  "status": "FROZEN",
+  "tests": {
+    "bytes": 84921,
+    "path": "results/decksched31_1461_20261119/TOYS.json",
+    "sha256": "2164a6a517bb32a1e746a9c1cb86067f67371ecaecadcfe4f10a1a00191c176d"
+  },
+  "utc": "2026-11-19T09:19:56.872347+00:00"
+}

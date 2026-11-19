@@ -1,0 +1,168 @@
+--- dlb1457.cpp
++++ ds1461.cpp
+@@ -17,6 +17,7 @@
+ #include <cassert>
+ #include <set>
+ #include <memory>
++#include <map>
+ #include <tuple>
+ #include <sstream>
+ #include <CommonCrypto/CommonDigest.h>
+@@ -48,6 +49,9 @@
+  string experiment="unchanged"; uint64_t expansion_limit=0;
+  CC_SHA256_CTX sequence_ctx; ofstream expansions;
+  int truth_pruned=-1,truth_queued=-1,truth_active=-1,truth_returned=-1;
++ int truth_deepest_admitted=-1,truth_deepest_expanded=-1,truth_first_scored=-1;
++ int truth_eviction_band=-1;
++ size_t truth_eviction_rank=0,truth_eviction_band_rank=0;
+  bool root_only=false,enumerate_keys=false;
+  void loadtracker(const string& path){
+   CC_SHA256_Init(&sequence_ctx);expansions.open(out+".expansions.jsonl");
+@@ -68,7 +72,13 @@
+  string sequencehash(){auto ctx=sequence_ctx;unsigned char h[32];CC_SHA256_Final(h,&ctx);string s;const char*z="0123456789abcdef";for(auto c:h){s+=z[c>>4];s+=z[c&15];}return s;}
+  void observation_summary(){ofstream f(out+".observation.json");f<<"{\"sequence_sha256\":\""<<sequencehash()<<"\",\"expanded\":"<<expanded<<",\"tracker\":"<<(tracker?"true":"false")<<",\"truth_pruned_depth\":"<<truth_pruned
+   <<",\"truth_queued_depth\":"<<truth_queued<<",\"truth_active_depth\":"<<truth_active
+-  <<",\"truth_returned_depth\":"<<truth_returned<<"}\n";expansions.flush();}
++  <<",\"truth_returned_depth\":"<<truth_returned
++  <<",\"truth_deepest_admitted\":"<<truth_deepest_admitted
++  <<",\"truth_deepest_expanded\":"<<truth_deepest_expanded
++  <<",\"truth_first_scored_depth\":"<<truth_first_scored
++  <<",\"truth_eviction_rank\":"<<truth_eviction_rank
++  <<",\"truth_eviction_band\":"<<truth_eviction_band
++  <<",\"truth_eviction_band_rank\":"<<truth_eviction_band_rank<<"}\n";expansions.flush();}
+  int legalcount(int x){
+   const Mask* domains=d.data()+ix(x,0);
+   Mask required=required_cells(domains,baseline_mask.data(),n);
+@@ -461,22 +471,95 @@
+  struct BeamLess{bool operator()(const shared_ptr<BeamState>& x,const shared_ptr<BeamState>& y)const{
+   return make_tuple(x->priority,x->decided,x->depth,UINT64_MAX-x->serial)<make_tuple(y->priority,y->decided,y->depth,UINT64_MAX-y->serial);
+  }};
+- bool fair=false;
++ bool fair=false,r_tie=false,r_depth=false;
+  vector<uint64_t> subtree_expanded;
++ using Frontier=multiset<shared_ptr<BeamState>,BeamLess>;
++
++ // 1443 round-robin: rotate depth-six ancestors at each exactly equal
++ // priority, with the oldest queued state first inside the selected group.
++ Frontier::iterator round_robin(Frontier& frontier,map<double,int>& cursors){
++  auto best=prev(frontier.end());
++  double priority=(*best)->priority;
++  auto cursor=cursors.try_emplace(priority,-1).first;
++  auto order=[&](const auto& it){
++   return make_tuple((*it)->subtree<=cursor->second,(*it)->subtree,(*it)->serial);
++  };
++  auto selected=best;
++  for(auto it=best;;--it){
++   if((*it)->priority!=priority)break;
++   if(order(it)<order(selected))selected=it;
++   if(it==frontier.begin())break;
++  }
++  cursor->second=(*selected)->subtree;
++  return selected;
++ }
++
+  void best_first(){
+-  multiset<shared_ptr<BeamState>,BeamLess> frontier;
++  Frontier frontier;
++  map<double,int> cursors;
++  // Reserve half the capacity, equally split across eight deck-width bands.
++  // Empty reservations are loaned. At capacity, only a band above its
++  // reservation can donate the globally worst eligible state.
++  constexpr int band_count=8;
++  array<Frontier,band_count> bands;
++  auto band_of=[&](int depth){return min(band_count-1,depth/n);};
+   int unknown=0;for(const auto&row:knowntext)for(int x:row)unknown+=x<0;
+   size_t estimated_state_bytes=d.size()*sizeof(Mask)+sizeof(BeamState)+128;
+   frontier_cap=fixed_frontier?fixed_frontier:(beam_width?min(beam_width,max(size_t(1),size_t(beam_width>20000?(1ull<<30):(256ull<<20))/estimated_state_bytes)):0);
++  size_t reserve=frontier_cap/(2*band_count);
++  auto remove=[&](Frontier::iterator it){
++   if(r_depth){
++    auto& band=bands[band_of((*it)->depth)];
++    auto found=band.find(*it);
++    assert(found!=band.end());
++    band.erase(found);
++   }
++   frontier.erase(it);
++  };
++  auto worst_eligible=[&](){
++   if(!r_depth)return frontier.begin();
++   shared_ptr<BeamState> worst;
++   for(const auto& band:bands){
++    if(band.size()>reserve&&(!worst||BeamLess{}(*band.begin(),worst)))
++     worst=*band.begin();
++   }
++   assert(worst);
++   return frontier.find(worst);
++  };
+   auto enqueue=[&](int depth,int subtree){
+    Partial p=partial();if(p.bad){++invalid_suffixes;return;}
+    scored_enqueues+=p.decided>0;scored_characters+=p.decided;
+    auto st=make_shared<BeamState>();st->domains=d;st->decided=p.decided;st->depth=depth;st->serial=enqueued++;
+-   st->truth=truthcompatible();st->subtree=subtree;
++   st->truth=truthcompatible();
++   st->subtree=r_tie&&depth<=6?int(st->serial):subtree;
+    if(st->truth)truth_queued=depth;
+    st->priority=(p.decided?p.sum/p.decided:-3.5)+partial_progress_bonus*double(p.decided)/max(1,unknown);
++   bool compatible=st->truth;
++   if(r_depth)bands[band_of(depth)].insert(st);
+    frontier.insert(std::move(st));
+-   if(frontier_cap&&frontier.size()>frontier_cap){if(!beam_pruned){first_prune_depth=depth;first_discarded_depth=(*frontier.begin())->depth;first_prune_seconds=elapsed();}if((*frontier.begin())->truth){truth_pruned=(*frontier.begin())->depth;truth_queued=-1;}frontier.erase(frontier.begin());++beam_pruned;}
++   if(frontier_cap&&frontier.size()>frontier_cap){
++    auto discard=worst_eligible();
++    if(!beam_pruned){
++     first_prune_depth=depth;
++     first_discarded_depth=(*discard)->depth;
++     first_prune_seconds=elapsed();
++    }
++    if((*discard)->truth){
++     truth_pruned=(*discard)->depth;
++     truth_queued=-1;
++     truth_eviction_rank=distance(discard,frontier.end());
++     if(r_depth){
++      truth_eviction_band=band_of(truth_pruned);
++      truth_eviction_band_rank=bands[truth_eviction_band].size();
++     }
++    }
++    remove(discard);
++    ++beam_pruned;
++   }
++   if(compatible&&truth_queued==depth){
++    truth_deepest_admitted=max(truth_deepest_admitted,depth);
++    if(p.decided&&truth_first_scored<0)truth_first_scored=depth;
++   }
+    frontier_peak=max(frontier_peak,frontier.size());
+   };
+   enqueue(0,-1);
+@@ -486,7 +569,7 @@
+    if(expansion_limit&&expanded>=expansion_limit){status="NODE_LIMIT";return;}
+    int truthrank=-1,truthdepth=-1,truthdecided=-1;double truthpriority=0;
+    if(tracker){int rank=0;for(auto ri=frontier.rbegin();ri!=frontier.rend();++ri){++rank;if((*ri)->truth){truthrank=rank;truthdepth=(*ri)->depth;truthdecided=(*ri)->decided;truthpriority=(*ri)->priority;break;}}}
+-   auto it=prev(frontier.end());
++   auto it=r_tie?round_robin(frontier,cursors):prev(frontier.end());
+    // FAIRGATE: score ties share work across the first decision's subtrees.
+    // Scan in the historical order; that order resolves equal expansion counts.
+    if(fair){double top=(*it)->priority;uint64_t count=UINT64_MAX;
+@@ -496,8 +579,8 @@
+      if(used<count){count=used;it=prev(ri.base());}
+     }
+    }
+-   auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);frontier.erase(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
+-   if(st->truth){truth_queued=-1;truth_active=depth;}
++   auto st=*it;if(fair&&st->subtree>=0)++subtree_expanded.at(st->subtree);remove(it);d=std::move(st->domains);int depth=st->depth;current_true=st->truth;
++   if(st->truth){truth_queued=-1;truth_active=depth;truth_deepest_expanded=max(truth_deepest_expanded,depth);}
+    CC_SHA256_Update(&sequence_ctx,d.data(),CC_LONG(d.size()*sizeof(Mask)));CC_SHA256_Update(&sequence_ctx,&depth,sizeof(depth));
+    clearq();trail.clear();++nodes;++expanded;maxdepth=max(maxdepth,depth);bestfixed=max(bestfixed,fixed());
+    int bv=prefix_choice();
+@@ -584,9 +667,12 @@
+  struct rlimit memlimit{3ull*1024*1024*1024,3ull*1024*1024*1024};setrlimit(RLIMIT_DATA,&memlimit);
+  Solver s;s.start=chrono::steady_clock::now();s.out=argv[2];
+  for(int j=3;j<argc;++j){string arg=argv[j];if(arg=="--rowbranch"&&j+1<argc){s.rowcomplete=string(argv[++j])=="complete";}else if(arg=="--fair")s.fair=true;else if(arg=="--dfs")s.use_dfs=true;else if(arg=="--retain-all")s.retainall=true;
++  else if(arg=="--r-tie")s.r_tie=true;
++  else if(arg=="--r-depth")s.r_depth=true;
+   else if(arg=="--frontier-3215")s.fixed_frontier=3215;
+   else if(arg=="--frontier-6430")s.fixed_frontier=6430;
+   else if(arg=="--root-only")s.root_only=true;
+   else if(arg=="--enumerate-keys")s.enumerate_keys=true;
+   else return 2;}
++ if((s.r_tie||s.r_depth)&&(s.fair||s.use_dfs||s.enumerate_keys))return 2;
+  try{s.read(argv[1]);s.run();}catch(exception&e){cerr<<e.what()<<'\n';return 3;}return 0;}
