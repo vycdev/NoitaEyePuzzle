@@ -1,8 +1,0 @@
-# Step 1463 pending Tier 1 rows
-
-The solver recovered both 29-card practice texts exactly with the reader check on or off. The check removed none of the ties before the first scored letter, and all four 31-card pilots ended without a certificate.
-
-| Date | Step | Tier | Model and test | Result | Budget | Receipt |
-|---|---:|---:|---|---|---|---|
-| 2026-11-19 | 1463 | 1 | L1249 reader-reachability check with known letters, supplied readers and repeated legal move rows. Hypothesis: the check cuts impossible tied siblings before suffix scoring. | NOTHING for tie reduction. 30/30 key certificates on 24 brute-force toys, with two lost by the deliberately unsound control. All eight initial planted paths survived and 150 rules-off expansions matched byte for byte. The 20-path curve lost 0/1,260 ties and stayed at 12.81 ties per added card. | 384 path extensions or row probes per window, windows of up to 12 known actions. | [Toys](../../results/reachprune31_1463_20261119/TOYS.json) · [Curve](../../results/reachprune31_1463_20261119/TIES.json) |
-| 2026-11-19 | 1463 | 1 | L1249, names unknown, supplied floor readers, 7/16 known, 29 and 31 cards. Expected progress: either en1 or fi1 reaches its first scored suffix within the F1 pilot. | UNCLEAR at 31. 0/4 certificates, with stalled depths 3/12 versus targets 77/54. 29 was exact 2/2 with either setting. The frozen rule withheld the panel and its matched null. The tracked row stays at 29 cards, historically 4/4 exact with a clean null. | 600 s/case and 3,215 states in this pilot, 1,200 s/case in the historical gate. | [Pilot](../../results/reachprune31_1463_20261119/STAGE2.json) · [Report](../REACHPRUNE31_20261119.md) |

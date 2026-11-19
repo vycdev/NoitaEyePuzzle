@@ -1,3 +1,88 @@
+## Daily summary — November 19, 2026, step 1460
+
+We tested the practice solver with different letter positions and different key draws.
+In the paired comparison, the frontier recovered three texts with the original layout and none with the stride layouts.
+The combined method recovered one of four practice texts encrypted with new keys.
+The shuffled control returned no text, and one solver hit its memory limit.
+The next step is to trace where the Finnish stride-layout search leaves the planted answer.
+
+<!-- BEGIN_LAYOUTDEC_1460 -->
+## Step 1460 · LAYOUTDEC
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1460-2X2 | Layout or key draws affect the frozen frontier. Pair both historical seeds across floor-00 and the stride layout for two texts. | PRACTICE · Frontier 3/8, all on floor-00. Clause fallback 2/5 requested, including one 4 GiB cap. Both published samplers use the same law. |
+| 1460-UNION | Two engines cover at least three new-key practice plants in family F, and the shuffled control abstains. Refute layouts at 449 known letters, then pool replayed texts under C1. | BELOW PRACTICE TARGET · Union 1/4, frontier 1/4, clause 0/4. Null frontier abstained and clause reached the 4 GiB watchdog. |
+
+[Report](LAYOUTDEC_20261119.md) · [Receipts](../results/layoutdec_1460_20261119/)
+<!-- END_LAYOUTDEC_1460 -->
+
+<!-- FOLDED_step1457_IDEAS_ROWS -->
+## Step 1457 pending Tier 1 rows
+
+Giving the wider solver the same number of frontier states restored both exact 29-card practice answers. At 31 cards neither frontier recovered a qualifying answer, and the matched shuffle produced no readable text.
+
+| Date | Step | Tier | Model and test | Result | Budget | Receipt |
+|---|---:|---:|---|---|---|---|
+| 2026-11-19 | 1457 | 1 | L1249, names unknown, readers supplied, 29 cards, 7/16. Fixed 3,215-state 64-bit frontier. | REPLAY PASS. en0 and fi0 both 1,027/1,027 under C1 with all nine ciphertexts reproduced. First 150 en0 expansion records match the 32-bit original. | 600 s/case. | [Replay](../results/deckladder2_1457_20261119/STAGE1.json) |
+| 2026-11-19 | 1457 | 1 | L1249, names unknown, readers supplied, 31 cards, 7/16. Fixed frontiers of 3,215 and 6,430 states. | 0/4 passing at both widths. Clean F1 suffix-shuffle null. en0 and fi0 evicted at depths 83 and 34. en1 and fi1 timed out at depths 3 and 12 with zero suffix information. Stop at 31. | 1,200 s/case. | [Ladder](../results/deckladder2_1457_20261119/LADDER.json) |
+| 2026-11-19 | 1457 | 1 | No-search planted-path tie audit at 29, 31, 33, 35 and 37 cards, 7/16 known. | EN/FI binary ties by size were 0/17, 29/20, 50/62, 81/46 and 122/70. Historical 43-card English 90%-known reference had 162 ties. | 100 s/case. | [Audit](../results/deckladder2_1457_20261119/TIES.json) |
+| 2026-11-19 | 1457 | 1 | 43-card historical English 90%-known practice replay, fixed 3,215-state frontier. | Zero certificates and evictions in 12,723 nodes. The old and new searches both peaked at 66 states, so width never bound this case. | 1,200 s. | [Replay](../results/deckladder2_1457_20261119/CASE_wide43_90_en0.json) |
+
+<!-- FOLDED_step1459_IDEAS_ROWS -->
+## Step 1459 · ENDREPAIR
+
+Moving only the affected endpoints brought both previously memory-capped whole-message repairs below 4 GiB. The opened practice union stayed at two of four, development stayed at four of four, and all four controls abstained.
+
+| Date | Step | Hypothesis | Expected observation | Tier 1 test | Result |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1459 | Endpoint transport reduces the memory needed for a whole synthetic message. | A whole release previously stopped by the watchdog produces a legal filling below 4 GiB. | Frozen weakest-message release, 1,200 seconds per plant, with the integer TAILENC objective. | Memory target met on both 74-letter pilots. Opened fi1 3.028 GiB and dev EN_a 2.990 GiB. Forty toy sets and 2,295 legal fillings matched exactly. |
+| 2026-11-19 | 1459 | Appending endpoint repairs lifts the two-engine union without hurting controls or development returns. | At least 3/4 opened passes, 4/4 dev passes, and no control return under C1. | L1249, names unknown, 29 cards, 3/8 known. fg1412 14,400 s archive + clause 1,800 s + endpoint repair 1,200 s, with retained TAILENC certificates. | NOTHING for recovery lift. Opened 2/4, dev 4/4, controls 0/4 returns, no pass lost. En0 had no leader and fi1 reached 1,002/1,027. |
+
+[Report](ENDREPAIR_20261119.md) · [Receipts](../results/endrepair_1459_20261119/GRADE.json)
+
+<!-- FOLDED_step1461_IDEAS_ROWS -->
+## Step 1461 pending Tier 1 rows
+
+The original solver recovered the English 29-card practice text, and the combined rules recovered the Finnish text but lost the English replay. At 31 cards the new rules moved two stalled branches deeper and kept a Finnish branch in the queue, but none of the four runs recovered readable text.
+
+| Date | Step | Tier | Model and test | Result | Budget | Receipt |
+|---|---:|---:|---|---|---|---|
+| 2026-11-19 | 1461 | 1 | L1249, names unknown, readers supplied, 29 and 31 cards, 7/16. Pinned replay, supplied-key control and stalled-case profile. | PRACTICE. Exact 29 en0 replay and exact nine-message 31-card known-key replay. Propagation and legality took 98.4% of stalled-case time. Audited en1 and fi1 first scored suffixes were at depths 77 and 54 after 61 and 39 binary ties. | 600 s replay, 2,000 expansions per profile. | [Replay](../results/decksched31_1461_20261119/STAGE0.json) · [Profile](../results/decksched31_1461_20261119/DIAGNOSIS.json) |
+| 2026-11-19 | 1461 | 1 | Frozen round-robin ties and eight depth-band reservations, 3,215 states. L1249, names unknown, readers supplied, 7/16. | UNCLEAR. 0/4 certificates at 31. Planted depths en0/en1/fi0/fi1 were 83/27/34/25. Combined 29-card regression check was 1/2 exact. Frozen gate withheld the 31-card panel and matched shuffle. The tracked deck size remains 29. | 600 s per pilot case. | [Pilot](../results/decksched31_1461_20261119/STAGE2.json) · [Report](DECKSCHED31_20261119.md) |
+
+<!-- FOLDED_step1462_IDEAS_ROWS -->
+## Step 1462 · REPAIRGUIDE
+
+Both earlier whole-message repair misses came from search, because the planted filling scored higher than every filling the solver found. Both pilot arms recovered all eight benchmark messages, so the full panel stayed behind the pilot rule and the separate fi1 rerun still abstained.
+
+| Date | Step | Hypothesis | Expected observation | Tier 1 test | Result |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1462 | The repair objective favors the planted filling on the prior misses. | A legally attainable planted score exceeds the best found score. | Score eight development releases and seven answer-bearing 1459 panel releases under the frozen bigram objective with their actual exteriors. | 13 solved, 2 search-limited, 0 selection-limited. Opened fi1 and dev fi0 were the two misses. |
+| 2026-11-19 | 1462 | Legal five-gram guidance improves whole-message repair. | At least two additional 98% returns and zero losses. | G-HINT against baseline at 600 seconds per release. L1249, names unknown, 29 cards, 3/8 known. Opened fi1 record at 1,200 seconds. | NOTHING for recovery lift. Both arms 8/8 exact, zero gains or losses. Fi1 best 1,002/1,027 and C1 abstained. Historical C1 replay 2/4 opened, 4/4 dev and four clean controls. |
+
+[Report](REPAIRGUIDE_20261119.md) · [Pilot](../results/repairguide_1462_20261119/STAGE2.json) · [C1](../results/repairguide_1462_20261119/STAGE3.json)
+
+<!-- FOLDED_step1463_IDEAS_ROWS -->
+## Step 1463 pending Tier 1 rows
+
+The solver recovered both 29-card practice texts exactly with the reader check on or off. The check removed none of the ties before the first scored letter, and all four 31-card pilots ended without a certificate.
+
+| Date | Step | Tier | Model and test | Result | Budget | Receipt |
+|---|---:|---:|---|---|---|---|
+| 2026-11-19 | 1463 | 1 | L1249 reader-reachability check with known letters, supplied readers and repeated legal move rows. Hypothesis: the check cuts impossible tied siblings before suffix scoring. | NOTHING for tie reduction. 30/30 key certificates on 24 brute-force toys, with two lost by the deliberately unsound control. All eight initial planted paths survived and 150 rules-off expansions matched byte for byte. The 20-path curve lost 0/1,260 ties and stayed at 12.81 ties per added card. | 384 path extensions or row probes per window, windows of up to 12 known actions. | [Toys](../results/reachprune31_1463_20261119/TOYS.json) · [Curve](../results/reachprune31_1463_20261119/TIES.json) |
+| 2026-11-19 | 1463 | 1 | L1249, names unknown, supplied floor readers, 7/16 known, 29 and 31 cards. Expected progress: either en1 or fi1 reaches its first scored suffix within the F1 pilot. | UNCLEAR at 31. 0/4 certificates, with stalled depths 3/12 versus targets 77/54. 29 was exact 2/2 with either setting. The frozen rule withheld the panel and its matched null. The tracked row stays at 29 cards, historically 4/4 exact with a clean null. | 600 s/case and 3,215 states in this pilot, 1,200 s/case in the historical gate. | [Pilot](../results/reachprune31_1463_20261119/STAGE2.json) · [Report](REACHPRUNE31_20261119.md) |
+
+<!-- FOLDED_step1464_IDEAS_ROWS -->
+## Step 1464 pending Tier 1 rows
+
+At both known fractions, spreading the same letters fixed a few more hidden letters and left more possible card moves on all four practice puzzles. Both spread-block searches finished without a complete answer, which stopped the full panel.
+
+| Date | Step | Tier | Model and test | Result | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1464 | 1 | L1249, 29 cards, unknown names, supplied readers. Compare opening prefix P with spread blocks B at 3/8 and 1/4 known. | ROOT GAIN FAILED. Fixed move rows across the four plants were P 9 and B 4 at 3/8, and 4 each at 1/4. B left more legal rows on every plant at both fractions. | 16 no-search arms, 240 s clause-root cap each. | [Root audit](../results/cribshape_1464_20261119/STAGE2_ROOT.json) |
+| 2026-11-19 | 1464 | 1 | L1249, 29 cards, unknown names, supplied readers, 3/8 known in B. Opened en0 and fi1 pilot with frozen C1. | STOPPED AT PILOT. Zero legal certificates in two cases. En0 hit 4 GiB at 1,424.9 s. Fi1 reached the time limit. Both abstained. Full opened panel, null, SHUFFLED, development, and the quarter-fraction search were gated out. Stored P replay stayed 2/4 opened and 4/4 development. | 1,800 s clause and 1,200 s conditional endpoint allowance per plant. | [CRIBSHAPE](CRIBSHAPE_20261119.md) |
+
 ## Daily summary — November 19, 2026, step 1458
 
 We tested whether simple ways to place letter readers make the practice cipher easier to solve.
