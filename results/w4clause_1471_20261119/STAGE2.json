@@ -1,0 +1,148 @@
+{
+  "utc": "2026-11-19T14:53:04.398653+00:00",
+  "awake_seconds": 3383.38166004105,
+  "remaining_seconds": 9216.618335417006,
+  "free_bytes": 92160000000,
+  "status": "STOP_PILOT",
+  "cases": {
+    "pilot_fi0": {
+      "status": "CAPPED",
+      "output": {
+        "path": "generated/w4c1471/outputs/pilot_fi0.json",
+        "bytes": 3820,
+        "sha256": "fc21c9022f043edca0508250eec7e68675f50753d5dd3d0b0ced7af645ee679f"
+      },
+      "certificates": 0,
+      "distinct_legal_keys": 0,
+      "best_correct": null,
+      "C1": null,
+      "pass_98": false,
+      "miss": "search-limited",
+      "C1_reason": "empty certificate pool",
+      "old4_at_or_above_floor": 0,
+      "exact_replays": 0,
+      "initial_cnf": {
+        "variables": 234420,
+        "clauses": 1864340,
+        "literals": 5624837
+      },
+      "final_cnf": {
+        "variables": 234420,
+        "clauses": 1864340,
+        "literals": 5624837
+      },
+      "sat": {
+        "restarts": 68562,
+        "conflicts": 931145,
+        "decisions": 4363790,
+        "propagations": 3245302282
+      },
+      "build_and_root_seconds": 7.244168250006624,
+      "first_certificate_seconds": null,
+      "complete_models": 0,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/w4c1471_engine.py",
+          "solve",
+          "generated/w4c1471/inputs/pilot_fi0.json",
+          "generated/w4c1471/inputs/pilot_fi0.root.json",
+          "generated/w4c1471/outputs/pilot_fi0.json",
+          "622898.188332208",
+          "400",
+          "621698.988332208",
+          "W4"
+        ],
+        "launched_utc": "2026-11-19T14:33:04.440673+00:00",
+        "free_bytes_before": 92569600000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.5536579169566,
+        "watchdog": null,
+        "peak_rss_bytes": 1163083776,
+        "returncode": 0,
+        "reaped": true,
+        "rss_trace": {
+          "path": "generated/w4c1471/outputs/pilot_fi0.rss.json",
+          "bytes": 55227,
+          "sha256": "cae39a1c40b497e1f32e4fbb838c39017ad747e2c31b3619e62a72dfe547d29f"
+        },
+        "log": {
+          "path": "generated/w4c1471/outputs/pilot_fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "pilot_en1": {
+      "status": "CAPPED",
+      "output": {
+        "path": "generated/w4c1471/outputs/pilot_en1.json",
+        "bytes": 3822,
+        "sha256": "1a5c691ebfd6cf333f4de6ab26d06bc1ce46a0689b282e9058244398c1635577"
+      },
+      "certificates": 0,
+      "distinct_legal_keys": 0,
+      "best_correct": null,
+      "C1": null,
+      "pass_98": false,
+      "miss": "search-limited",
+      "C1_reason": "empty certificate pool",
+      "old4_at_or_above_floor": 0,
+      "exact_replays": 0,
+      "initial_cnf": {
+        "variables": 253199,
+        "clauses": 2054373,
+        "literals": 6238373
+      },
+      "final_cnf": {
+        "variables": 253199,
+        "clauses": 2054373,
+        "literals": 6238373
+      },
+      "sat": {
+        "restarts": 61431,
+        "conflicts": 820491,
+        "decisions": 2990644,
+        "propagations": 3321299212
+      },
+      "build_and_root_seconds": 7.909551457967609,
+      "first_certificate_seconds": null,
+      "complete_models": 0,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/w4c1471_engine.py",
+          "solve",
+          "generated/w4c1471/inputs/pilot_en1.json",
+          "generated/w4c1471/inputs/pilot_en1.root.json",
+          "generated/w4c1471/outputs/pilot_en1.json",
+          "622898.1979945409",
+          "400",
+          "621698.997994541",
+          "W4"
+        ],
+        "launched_utc": "2026-11-19T14:33:04.450469+00:00",
+        "free_bytes_before": 92569600000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.9031235000584,
+        "watchdog": null,
+        "peak_rss_bytes": 1223999488,
+        "returncode": 0,
+        "reaped": true,
+        "rss_trace": {
+          "path": "generated/w4c1471/outputs/pilot_en1.rss.json",
+          "bytes": 55617,
+          "sha256": "c171278bc86eb57bca6cb387a944b6832b5df79dfd5c14ff5692396ad7361550"
+        },
+        "log": {
+          "path": "generated/w4c1471/outputs/pilot_en1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "panel_authorized": false
+}
