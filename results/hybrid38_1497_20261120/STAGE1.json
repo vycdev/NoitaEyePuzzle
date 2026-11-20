@@ -1,0 +1,600 @@
+{
+  "utc": "2026-11-20T05:24:34.365499+00:00",
+  "awake_seconds": 3354.347441958962,
+  "remaining_seconds": 9245.652551375097,
+  "free_bytes": 43008000000,
+  "status": "CONTINUE",
+  "arm": "H59",
+  "admission": {
+    "H59": {
+      "opened_certificate": true,
+      "C1_98": false,
+      "best_1010": false
+    },
+    "H14": {
+      "opened_certificate": true,
+      "C1_98": false,
+      "best_1010": true
+    }
+  },
+  "cases": {
+    "H59_dev_EN_a": {
+      "case": "dev_EN_a",
+      "arm": "H59",
+      "budget_seconds": 1200,
+      "watchdog": null,
+      "status": "TEXT_LIMIT",
+      "evaluable": true,
+      "conflicts": 246598,
+      "complete_sat_models": 657,
+      "partial_replays": 0,
+      "peak_rss_bytes": 1711439872,
+      "initial_peak_rss_bytes": 503922688,
+      "build_seconds": 13.189345250022598,
+      "initial_cnf": {
+        "variables": 390986,
+        "clauses": 3023013,
+        "literals": 8961132
+      },
+      "final_cnf": {
+        "variables": 391243,
+        "clauses": 3023669,
+        "literals": 9232961
+      },
+      "topology": {
+        "prefix_decks": 250,
+        "prefix_states": 268,
+        "prefix_links": 249,
+        "compact_swap_links": 623,
+        "compact_direct_links": 11,
+        "emissions": 661,
+        "suffix_links": 385,
+        "mux_routes": 376,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 830,
+        "w4r_two_step_anchors": 22,
+        "text_blocking_clauses": 399,
+        "deferred_match_literals": 257,
+        "deferred_match_refinements": 257
+      },
+      "full": {
+        "best_correct": 1006,
+        "C1_rule": "abstain",
+        "C1": null,
+        "readable": 4,
+        "distinct": 400,
+        "first_model_seconds": 239.11256283405237,
+        "first_certificate_seconds": 239.18065845908131,
+        "certificates": 400,
+        "passed": false,
+        "null_silent": null
+      },
+      "600": {
+        "best_correct": 1006,
+        "C1_rule": "abstain",
+        "C1": null,
+        "readable": 4,
+        "distinct": 317,
+        "first_model_seconds": 239.11256283405237,
+        "first_certificate_seconds": 239.18065845908131,
+        "certificates": 317,
+        "closest_checkpoint": {
+          "snapshot_seconds": 600.0580567499856,
+          "sat": {
+            "restarts": 22838,
+            "conflicts": 225726,
+            "decisions": 2226412,
+            "propagations": 878857167
+          },
+          "peak_rss_bytes": 1711439872,
+          "complete_sat_models": 575,
+          "rejected_partial_models": 0
+        },
+        "passed": false,
+        "null_silent": null
+      }
+    },
+    "H14_dev_EN_a": {
+      "case": "dev_EN_a",
+      "arm": "H14",
+      "budget_seconds": 1200,
+      "watchdog": null,
+      "status": "TEXT_LIMIT",
+      "evaluable": true,
+      "conflicts": 199348,
+      "complete_sat_models": 647,
+      "partial_replays": 9,
+      "peak_rss_bytes": 1450164224,
+      "initial_peak_rss_bytes": 446283776,
+      "build_seconds": 10.892099458025768,
+      "initial_cnf": {
+        "variables": 319705,
+        "clauses": 2449314,
+        "literals": 7247175
+      },
+      "final_cnf": {
+        "variables": 459859,
+        "clauses": 3573254,
+        "literals": 10876400
+      },
+      "topology": {
+        "prefix_decks": 250,
+        "prefix_states": 268,
+        "prefix_links": 249,
+        "compact_swap_links": 737,
+        "compact_direct_links": 11,
+        "emissions": 775,
+        "suffix_links": 499,
+        "mux_routes": 490,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 830,
+        "w4r_two_step_anchors": 22,
+        "text_blocking_clauses": 399,
+        "deferred_match_literals": 587,
+        "deferred_match_refinements": 238
+      },
+      "full": {
+        "best_correct": 1011,
+        "C1_rule": "abstain",
+        "C1": null,
+        "readable": 1,
+        "distinct": 400,
+        "first_model_seconds": 141.94089149998035,
+        "first_certificate_seconds": 148.12850033398718,
+        "certificates": 400,
+        "passed": false,
+        "null_silent": null
+      },
+      "600": {
+        "best_correct": 1011,
+        "C1_rule": "abstain",
+        "C1": null,
+        "readable": 1,
+        "distinct": 391,
+        "first_model_seconds": 141.94089149998035,
+        "first_certificate_seconds": 148.12850033398718,
+        "certificates": 391,
+        "closest_checkpoint": {
+          "snapshot_seconds": 607.5179665839532,
+          "sat": {
+            "restarts": 21548,
+            "conflicts": 196503,
+            "decisions": 5265188,
+            "propagations": 786917246
+          },
+          "peak_rss_bytes": 1450164224,
+          "complete_sat_models": 639,
+          "rejected_partial_models": 9
+        },
+        "passed": false,
+        "null_silent": null
+      }
+    },
+    "H59_opened_en0": {
+      "case": "opened_en0",
+      "arm": "H59",
+      "budget_seconds": 1200,
+      "watchdog": "time",
+      "status": "CAPPED",
+      "evaluable": true,
+      "conflicts": 691476,
+      "complete_sat_models": 647,
+      "partial_replays": 3,
+      "peak_rss_bytes": 1681932288,
+      "initial_peak_rss_bytes": 501350400,
+      "build_seconds": 14.026372249936685,
+      "initial_cnf": {
+        "variables": 391416,
+        "clauses": 3036456,
+        "literals": 9005260
+      },
+      "final_cnf": {
+        "variables": 428484,
+        "clauses": 3331183,
+        "literals": 10111489
+      },
+      "topology": {
+        "prefix_decks": 251,
+        "prefix_states": 268,
+        "prefix_links": 250,
+        "compact_swap_links": 695,
+        "emissions": 722,
+        "suffix_links": 445,
+        "collapsed_suffix_links": 1,
+        "mux_routes": 437,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 888,
+        "w4r_two_step_anchors": 33,
+        "text_blocking_clauses": 322,
+        "deferred_match_literals": 529,
+        "deferred_match_refinements": 321
+      },
+      "full": {
+        "best_correct": 969,
+        "C1_rule": "abstain",
+        "C1": null,
+        "readable": 0,
+        "distinct": 323,
+        "first_model_seconds": 754.5765992499655,
+        "first_certificate_seconds": 754.6473379579838,
+        "certificates": 323,
+        "passed": false,
+        "null_silent": null
+      },
+      "600": {
+        "best_correct": null,
+        "C1_rule": "abstain",
+        "C1": null,
+        "readable": 0,
+        "distinct": 0,
+        "first_model_seconds": null,
+        "first_certificate_seconds": null,
+        "certificates": 0,
+        "closest_checkpoint": {
+          "snapshot_seconds": 603.4443468330428,
+          "sat": {
+            "restarts": 37629,
+            "conflicts": 407874,
+            "decisions": 1939473,
+            "propagations": 1358751958
+          },
+          "peak_rss_bytes": 1681932288,
+          "complete_sat_models": 0,
+          "rejected_partial_models": 0
+        },
+        "passed": false,
+        "null_silent": null
+      }
+    },
+    "H14_opened_en0": {
+      "case": "opened_en0",
+      "arm": "H14",
+      "budget_seconds": 1200,
+      "watchdog": "time",
+      "status": "CAPPED",
+      "evaluable": true,
+      "conflicts": 852283,
+      "complete_sat_models": 262,
+      "partial_replays": 5,
+      "peak_rss_bytes": 1406943232,
+      "initial_peak_rss_bytes": 443809792,
+      "build_seconds": 13.846311041968875,
+      "initial_cnf": {
+        "variables": 320135,
+        "clauses": 2462787,
+        "literals": 7291433
+      },
+      "final_cnf": {
+        "variables": 452569,
+        "clauses": 3523640,
+        "literals": 10508803
+      },
+      "topology": {
+        "prefix_decks": 251,
+        "prefix_states": 268,
+        "prefix_links": 250,
+        "compact_swap_links": 735,
+        "emissions": 762,
+        "suffix_links": 485,
+        "collapsed_suffix_links": 1,
+        "mux_routes": 477,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 888,
+        "w4r_two_step_anchors": 33,
+        "text_blocking_clauses": 51,
+        "deferred_match_literals": 654,
+        "deferred_match_refinements": 205
+      },
+      "full": {
+        "best_correct": 964,
+        "C1_rule": "abstain",
+        "C1": null,
+        "readable": 0,
+        "distinct": 52,
+        "first_model_seconds": 1129.2968957499834,
+        "first_certificate_seconds": 1129.3686387499329,
+        "certificates": 52,
+        "passed": false,
+        "null_silent": null
+      },
+      "600": {
+        "best_correct": null,
+        "C1_rule": "abstain",
+        "C1": null,
+        "readable": 0,
+        "distinct": 0,
+        "first_model_seconds": null,
+        "first_certificate_seconds": null,
+        "certificates": 0,
+        "closest_checkpoint": {
+          "snapshot_seconds": 600.6438439169433,
+          "sat": {
+            "restarts": 39074,
+            "conflicts": 443510,
+            "decisions": 2274590,
+            "propagations": 1345578123
+          },
+          "peak_rss_bytes": 1406943232,
+          "complete_sat_models": 0,
+          "rejected_partial_models": 0
+        },
+        "passed": false,
+        "null_silent": null
+      }
+    },
+    "H59_sanity_dev_EN_c": {
+      "case": "sanity_dev_EN_c",
+      "arm": "H59",
+      "budget_seconds": 600,
+      "watchdog": "time",
+      "status": "CAPPED",
+      "evaluable": true,
+      "conflicts": 409453,
+      "complete_sat_models": 5,
+      "partial_replays": 4,
+      "peak_rss_bytes": 1580515328,
+      "initial_peak_rss_bytes": 486998016,
+      "build_seconds": 11.653078167000785,
+      "initial_cnf": {
+        "variables": 379875,
+        "clauses": 2902583,
+        "literals": 8592882
+      },
+      "final_cnf": {
+        "variables": 475288,
+        "clauses": 3669129,
+        "literals": 10883849
+      },
+      "topology": {
+        "prefix_decks": 283,
+        "prefix_states": 293,
+        "prefix_links": 282,
+        "compact_swap_links": 750,
+        "compact_direct_links": 60,
+        "emissions": 830,
+        "suffix_links": 528,
+        "collapsed_suffix_links": 1,
+        "mux_routes": 520,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 301,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 987,
+        "w4r_two_step_anchors": 46,
+        "text_blocking_clauses": 1,
+        "deferred_match_literals": 172
+      },
+      "full": {
+        "best_correct": 1025,
+        "C1_rule": "R2",
+        "C1": {
+          "rank": 1,
+          "text_sha256": "f89697f6fe76d6ebf65173e786b62443500f2b6380abbf948003965c19b810a9",
+          "exact_messages": 9,
+          "witness": {
+            "path": "generated/hy1497/outputs/pilot_H59_sanity_dev_EN_c_full_selection/C1.json",
+            "bytes": 18133,
+            "sha256": "b61cbb23cbe13dbf3b09822ca2f302186fc040734834ef43234c68621a756429"
+          },
+          "fourgram": -1.9160923176553195,
+          "S": -1.9773218642292352,
+          "worst_message": -2.2028641313909487,
+          "correct": 1025,
+          "residual_positions": [
+            545,
+            549
+          ],
+          "residuals_certified": 2
+        },
+        "readable": 1,
+        "distinct": 1,
+        "first_model_seconds": 559.7487680829363,
+        "first_certificate_seconds": 584.2175891249208,
+        "certificates": 1,
+        "passed": true,
+        "null_silent": null
+      }
+    }
+  },
+  "archived_baselines": {
+    "dev_EN_a": {
+      "E+P": {
+        "status": "CAPPED",
+        "watchdog": null,
+        "evaluable": true,
+        "first_model_seconds": null,
+        "complete_sat_models": 0,
+        "first_certificate_seconds": null,
+        "certificates": 0,
+        "replay_rejections": 0,
+        "best_correct": null,
+        "C1": null,
+        "C1_P": null,
+        "C1_rule": "abstain",
+        "C1_P_status": "PILOT_C1",
+        "proof_attempts": [],
+        "readable_pool": 0,
+        "null_silent": null,
+        "conflicts": 311861,
+        "peak_rss_bytes": 2234302464,
+        "initial_rss_bytes": 739442688,
+        "build_seconds": 18.654042374924757,
+        "initial_cnf": {
+          "variables": 544929,
+          "clauses": 4262010,
+          "literals": 12662703
+        },
+        "final_cnf": {
+          "variables": 544929,
+          "clauses": 4262010,
+          "literals": 12662703
+        },
+        "budget_seconds": 600
+      },
+      "lazy_B": {
+        "certificates": 214,
+        "status": "AWAKE_TIMEOUT",
+        "first_model_seconds": null,
+        "first_certificate_seconds": 225.08861383399926,
+        "replay_rejections": 7,
+        "conflicts": 97177,
+        "peak_rss_bytes": 2449342464,
+        "output": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/tp1488/jobs/dev_EN_a_B/out.json",
+          "bytes": 6389253,
+          "sha256": "e59e3a703cefd7f5f7a7f7a574302bdf3528ac391203ca3ce1e38d8c2e855c09"
+        },
+        "best_correct": 999,
+        "C1": null,
+        "C1_rule": "abstain",
+        "readable_pool": 0,
+        "budget_seconds": 600,
+        "complete_sat_models": 714,
+        "initial_cnf": {
+          "variables": 617469,
+          "clauses": 3858827,
+          "literals": 9840440
+        }
+      }
+    },
+    "opened_en0": {
+      "E+P": {
+        "status": "CAPPED",
+        "watchdog": null,
+        "evaluable": true,
+        "first_model_seconds": null,
+        "complete_sat_models": 0,
+        "first_certificate_seconds": null,
+        "certificates": 0,
+        "replay_rejections": 0,
+        "best_correct": null,
+        "C1": null,
+        "C1_P": null,
+        "C1_rule": "abstain",
+        "C1_P_status": "PILOT_C1",
+        "proof_attempts": [],
+        "readable_pool": 0,
+        "null_silent": null,
+        "conflicts": 351831,
+        "peak_rss_bytes": 2417246208,
+        "initial_rss_bytes": 737116160,
+        "build_seconds": 18.380010333028622,
+        "initial_cnf": {
+          "variables": 545359,
+          "clauses": 4275453,
+          "literals": 12706831
+        },
+        "final_cnf": {
+          "variables": 545359,
+          "clauses": 4275453,
+          "literals": 12706831
+        },
+        "budget_seconds": 600
+      },
+      "lazy_B": {
+        "certificates": 0,
+        "status": "AWAKE_TIMEOUT",
+        "first_model_seconds": null,
+        "first_certificate_seconds": null,
+        "replay_rejections": 0,
+        "conflicts": 105002,
+        "peak_rss_bytes": 2263941120,
+        "output": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/tp1488/jobs/opened_en0_B/out.json",
+          "bytes": 3019,
+          "sha256": "0e9091e657a156288a19dbd076106dc24dd3b8513dd32e7883df6d8dd055173a"
+        },
+        "best_correct": null,
+        "C1": null,
+        "C1_rule": "abstain",
+        "readable_pool": 0,
+        "budget_seconds": 600,
+        "complete_sat_models": 0,
+        "initial_cnf": {
+          "variables": 604700,
+          "clauses": 3781768,
+          "literals": 9645347
+        }
+      }
+    },
+    "sanity_dev_EN_c": {
+      "arms": {
+        "lazy": {
+          "status": "CAPPED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 14,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": 499.74249616696034,
+          "first_certificate_seconds": 695.571153500001,
+          "complete_sat_models": 187,
+          "partial_replays": 8,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 3505029120,
+          "excluded": 0,
+          "conflicts": 1592961,
+          "readable": 5,
+          "best_correct": 1026
+        },
+        "eager": {
+          "status": "CAPPED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 77,
+          "first_model_seconds": 287.2574964580126,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 287.3329899170203,
+          "complete_sat_models": 77,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2091876352,
+          "excluded": 0,
+          "conflicts": 494005,
+          "readable": 36,
+          "best_correct": 1026
+        }
+      },
+      "C1": {
+        "rank": 14,
+        "text_sha256": "e2b3f228ad1fae347296bf1475853be8bf41ff35606f70dd63a633ea5b4d8858",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/kn25_1493/outputs/dev_dev_EN_c_selection/C1.json",
+          "bytes": 18133,
+          "sha256": "6557240754afd15ce876956e814389fb239b47ca4c59c66dbd7a67f1ff62ac9b"
+        },
+        "engines": [
+          "lazy",
+          "eager"
+        ],
+        "fourgram": -1.8868161119902354,
+        "S": -1.9487606800669561,
+        "worst_message": -2.2028641313909487,
+        "correct": 1026,
+        "residual_positions": [
+          545
+        ],
+        "residuals_certified": 1
+      },
+      "C1_rule": "R2",
+      "distinct": 89,
+      "readable": 39,
+      "passed": true,
+      "null_silent": null,
+      "budget_seconds": 1200
+    }
+  },
+  "contrast_included": true
+}
