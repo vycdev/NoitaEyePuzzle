@@ -1,0 +1,634 @@
+{
+  "utc": "2026-11-20T19:01:23.416046+00:00",
+  "awake_seconds": 1251.3669015410123,
+  "remaining_seconds": 9548.632788083982,
+  "free_bytes": 151961600000,
+  "status": "PASS",
+  "engines": [
+    {
+      "revision": "cd3353196dcb14c93fa6558c2f6983d310620359",
+      "path": "scripts/cg1426_pool.py",
+      "git_blob": "7d46524947464340e3a4c125a2973d4bb3502e26",
+      "copy": {
+        "path": "scripts/kn25_1493_lazy.py",
+        "bytes": 20246,
+        "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+      },
+      "patch": "none"
+    },
+    {
+      "revision": "1741ad1cc5e7aa657f5ca5eab0b0495f2b8068a0",
+      "path": "scripts/ep1490_engine.py",
+      "git_blob": "d47fd4afd91408affa7db5eb3c682461ab9d20ee",
+      "copy": {
+        "path": "scripts/kn25_1493_eager.py",
+        "bytes": 5708,
+        "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+      },
+      "patch": "none"
+    }
+  ],
+  "checks": {
+    "checks-toys": {
+      "status": "PASS",
+      "engines": [
+        "lazy",
+        "eager"
+      ],
+      "cases": [
+        {
+          "trial": 0,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 1,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 2,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 3,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 4,
+          "texts": 3
+        },
+        {
+          "trial": 4,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 5,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 4,
+          "texts": 4
+        },
+        {
+          "trial": 6,
+          "lengths": [
+            10,
+            15
+          ],
+          "prefixes": [
+            4,
+            6
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 7,
+          "lengths": [
+            10,
+            15
+          ],
+          "prefixes": [
+            4,
+            6
+          ],
+          "keys": 2,
+          "texts": 2
+        },
+        {
+          "trial": 8,
+          "lengths": [
+            10,
+            15
+          ],
+          "prefixes": [
+            4,
+            6
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 9,
+          "lengths": [
+            10,
+            15
+          ],
+          "prefixes": [
+            4,
+            6
+          ],
+          "keys": 1,
+          "texts": 1
+        }
+      ]
+    },
+    "checks-wrong": {
+      "status": "PASS",
+      "label": "391-open-en0",
+      "letter": 10,
+      "attempt": 35,
+      "keeps_all_known_reads": true,
+      "planted": "SAT",
+      "wrong_legal_row": "UNSAT",
+      "alternative_row": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        26,
+        7,
+        8,
+        14,
+        10,
+        11,
+        12,
+        13,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        6,
+        27,
+        28
+      ],
+      "exact_messages": 9,
+      "cnf": {
+        "variables": 51388,
+        "clauses": 363411,
+        "literals": 1037008
+      }
+    },
+    "checks-archive": {
+      "status": "PASS",
+      "messages": 9,
+      "characters": 1027,
+      "text_sha256": "aa12d0083a378c2f1573da723a24ac43922eb879237ff97d2dfa8e6ab1006782"
+    },
+    "checks-391-open-en0-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 545089,
+        "clauses": 4277444,
+        "literals": 12718070
+      },
+      "singleton_key_root": false
+    },
+    "checks-391-open-en0-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 634940,
+        "clauses": 4007980,
+        "literals": 10234506
+      },
+      "singleton_key_root": false
+    },
+    "checks-391-open-en1-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 522219,
+        "clauses": 4070691,
+        "literals": 12073465
+      },
+      "singleton_key_root": false
+    },
+    "checks-391-open-en1-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 580542,
+        "clauses": 6077893,
+        "literals": 15549107
+      },
+      "singleton_key_root": false
+    },
+    "checks-391-open-fi0-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 516537,
+        "clauses": 4004737,
+        "literals": 11862678
+      },
+      "singleton_key_root": false
+    },
+    "checks-391-open-fi0-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 502146,
+        "clauses": 5106795,
+        "literals": 13025222
+      },
+      "singleton_key_root": false
+    },
+    "checks-391-open-fi1-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 528309,
+        "clauses": 4120502,
+        "literals": 12222036
+      },
+      "singleton_key_root": false
+    },
+    "checks-391-open-fi1-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 575307,
+        "clauses": 6237834,
+        "literals": 16040539
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-open-en0-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 542012,
+        "clauses": 4257037,
+        "literals": 12661511
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-open-en0-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 653241,
+        "clauses": 4114687,
+        "literals": 10500072
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-open-en1-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 519537,
+        "clauses": 4052327,
+        "literals": 12022608
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-open-en1-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 598788,
+        "clauses": 6276904,
+        "literals": 16057982
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-open-fi0-eager-retry": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 512388,
+        "clauses": 3973577,
+        "literals": 11770582
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-open-fi0-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 515157,
+        "clauses": 5236190,
+        "literals": 13356099
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-open-fi1-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 524837,
+        "clauses": 4095014,
+        "literals": 12148256
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-open-fi1-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 591229,
+        "clauses": 6407585,
+        "literals": 16475514
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-graded-en0-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 527568,
+        "clauses": 4133319,
+        "literals": 12284707
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-graded-en0-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 610755,
+        "clauses": 3701624,
+        "literals": 9378872
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-graded-fi0-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 498295,
+        "clauses": 3850980,
+        "literals": 11400683
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-graded-fi0-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 471352,
+        "clauses": 4325536,
+        "literals": 10981017
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-graded-en1-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 542170,
+        "clauses": 4259431,
+        "literals": 12674139
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-graded-en1-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 650425,
+        "clauses": 4107410,
+        "literals": 10493684
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-graded-fi1-eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 528277,
+        "clauses": 4119957,
+        "literals": 12223976
+      },
+      "singleton_key_root": false
+    },
+    "checks-400-graded-fi1-lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 590207,
+        "clauses": 6396016,
+        "literals": 16444976
+      },
+      "singleton_key_root": false
+    }
+  },
+  "timing": {
+    "checks-400-graded-en1-eager": {
+      "awake_seconds": 52.14402537501883,
+      "peak_rss_bytes": 1498234880,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-391-open-fi0-lazy": {
+      "awake_seconds": 46.34253154194448,
+      "peak_rss_bytes": 868171776,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-wrong": {
+      "awake_seconds": 12.784892709110864,
+      "peak_rss_bytes": 235503616,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-graded-en0-eager": {
+      "awake_seconds": 63.02965858299285,
+      "peak_rss_bytes": 1367244800,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-391-open-en1-lazy": {
+      "awake_seconds": 78.21888462500647,
+      "peak_rss_bytes": 1067499520,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-toys": {
+      "awake_seconds": 12.124851375003345,
+      "peak_rss_bytes": 126943232,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-fi1-eager": {
+      "awake_seconds": 59.16136783303227,
+      "peak_rss_bytes": 1357889536,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-391-open-fi1-lazy": {
+      "awake_seconds": 58.37581370794214,
+      "peak_rss_bytes": 1092861952,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-391-open-fi0-eager": {
+      "awake_seconds": 55.46092350000981,
+      "peak_rss_bytes": 1283194880,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-fi0-eager": {
+      "awake_seconds": 120.12018441606779,
+      "peak_rss_bytes": 1297842176,
+      "reaped": true,
+      "watchdog": "time"
+    },
+    "checks-391-open-en0-lazy": {
+      "awake_seconds": 59.47804154199548,
+      "peak_rss_bytes": 787333120,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-391-open-fi1-eager": {
+      "awake_seconds": 57.71325537492521,
+      "peak_rss_bytes": 1545961472,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-graded-fi1-eager": {
+      "awake_seconds": 51.53565366601106,
+      "peak_rss_bytes": 1366147072,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-fi0-eager-retry": {
+      "awake_seconds": 39.79790204204619,
+      "peak_rss_bytes": 1262370816,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-graded-en1-lazy": {
+      "awake_seconds": 43.76934158394579,
+      "peak_rss_bytes": 792412160,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-en1-lazy": {
+      "awake_seconds": 97.74306366604287,
+      "peak_rss_bytes": 1084981248,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-graded-fi0-eager": {
+      "awake_seconds": 77.31821787497029,
+      "peak_rss_bytes": 1263812608,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-graded-fi0-lazy": {
+      "awake_seconds": 67.05456837499514,
+      "peak_rss_bytes": 782614528,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-fi0-lazy": {
+      "awake_seconds": 116.42401537508704,
+      "peak_rss_bytes": 890585088,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-en1-eager": {
+      "awake_seconds": 99.72100004099775,
+      "peak_rss_bytes": 1474609152,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-en0-lazy": {
+      "awake_seconds": 64.82466949999798,
+      "peak_rss_bytes": 817217536,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-391-open-en0-eager": {
+      "awake_seconds": 73.66185124998447,
+      "peak_rss_bytes": 1485406208,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-graded-en0-lazy": {
+      "awake_seconds": 52.89007641701028,
+      "peak_rss_bytes": 761184256,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-en0-eager": {
+      "awake_seconds": 75.61968312493991,
+      "peak_rss_bytes": 1497858048,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-open-fi1-lazy": {
+      "awake_seconds": 62.85119850002229,
+      "peak_rss_bytes": 1110671360,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-archive": {
+      "awake_seconds": 16.621950582950376,
+      "peak_rss_bytes": 122159104,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-391-open-en1-eager": {
+      "awake_seconds": 78.99801920808386,
+      "peak_rss_bytes": 1295958016,
+      "reaped": true,
+      "watchdog": null
+    },
+    "checks-400-graded-fi1-lazy": {
+      "awake_seconds": 54.005592125002295,
+      "peak_rss_bytes": 1116028928,
+      "reaped": true,
+      "watchdog": null
+    }
+  }
+}

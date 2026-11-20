@@ -25,6 +25,7 @@ def reserve():
     import kn25_1493_fresh as sampler
     from hy3025_fresh import TABLES
 
+    setup()
     assert read(OUT / "STAGE1.json")["selection"]
     prior, excluded, _ = source_inventory()
     previous_tables = [read(path) for path in TABLES]
@@ -124,6 +125,7 @@ def generate(plan):
     from fg1389_run import model_source
     from ds1484_packets import replay
 
+    setup()
     assert git("show", f"origin/main:{(OUT / 'DEV_PLAN.json').relative_to(ROOT)}") == (
         OUT / "DEV_PLAN.json").read_bytes()
     seeds = plan["seeds"]

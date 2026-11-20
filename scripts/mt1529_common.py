@@ -2,6 +2,7 @@
 import os
 from pathlib import Path
 import shutil
+import signal
 import subprocess
 
 import kn25_1493_watch as watch
@@ -24,11 +25,18 @@ SEEDS = (1529001, 1529002)
 PREFIX = (37, 39, 45, 38, 52, 47, 45, 45, 43)
 
 
+def terminate_owned(process):
+    try:
+        os.kill(process.pid, signal.SIGKILL)
+    except ProcessLookupError:
+        pass
+
+
 def setup():
     os.chdir(ROOT)
     watch.WORK, watch.OUT = WORK, OUT
     watch.remaining = remaining
-    watch.terminate = lambda process: process.kill()
+    watch.terminate = terminate_owned
     watch.setup()
     os.environ["PYTHONPATH"] = str(SCRIPTS)
 

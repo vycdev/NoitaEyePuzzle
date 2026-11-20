@@ -103,7 +103,7 @@ def decision(rows, cap):
             b = all(row and row["reaped"] and bool(row.get("first")) == (mode == "move")
                     for label, count, seed, _, mode in requests
                     for row in (rows.get(stem(label, count, seed, cap, mode)),))
-    early = {}
+    early, summaries = {}, {}
     for label in (*MISSES, *HITS):
         row = rows.get(stem(label, 0, SEEDS[0], cap, "percent"), {})
         trace = row.get("trace") or {}
@@ -111,12 +111,26 @@ def decision(rows, cap):
         conflicts = (row.get("sat") or {}).get("conflicts", 0)
         if first and conflicts and 10 * first["conflicts"] <= conflicts:
             early[label] = first["kind"]
+        if trace:
+            samples = trace["checkpoints"]
+            totals = {kind: dict(assigned=sum(s[f"{kind}_assigned"] for s in samples),
+                                 wrong=sum(s[f"{kind}_wrong"] for s in samples))
+                      for kind in ("hidden", "move")}
+            for stats in totals.values():
+                stats["wrong_fraction"] = stats["wrong"] / stats["assigned"] if stats["assigned"] else None
+            other = rows.get(stem(label, 0, SEEDS[1], cap, "percent"), {})
+            matched = None
+            if row.get("first") and other.get("first"):
+                matched = (row["first"]["text_sha256"], row["sat"]["conflicts"]) == (
+                    other["first"]["text_sha256"], other["sat"]["conflicts"])
+            summaries[label] = dict(first=first, conflicts=conflicts, checkpoints=len(samples),
+                                    totals=totals, stock_first_text_and_conflict_match=matched)
     c = max(Counter(early[label] for label in MISSES if label in early).values(), default=0) >= 2
     c_class = early[MISSES[0]] if c else None
     selection = next((name for name, ok in (("A", a), ("B", b), ("C", c)) if ok), None)
     return dict(outcomes=outcomes, cap=cap, placebo_clean=placebo_clean, A=a, B=b, B_feature=b_feature,
                 largest_hit_absent_hidden=largest_hit, C=c, early_assignments=early, C_class=c_class,
-                selection=selection if placebo_clean else None)
+                traces=summaries, selection=selection if placebo_clean else None)
 
 
 def ladder():

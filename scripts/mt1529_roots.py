@@ -149,8 +149,12 @@ def collect():
 
 
 def qualify():
-    checkpoint("STAGE0_START", status="RUNNING")
-    cases, engines = collect()
+    if (WORK / "roots.json").is_file():
+        cases = read(WORK / "roots.json")
+        engines = frozen_engines()
+    else:
+        checkpoint("STAGE0_START", status="RUNNING")
+        cases, engines = collect()
     pilot = read(P400 / "PILOT_fresh_en1_SEAL.json")
     archive = OLD400 / "outputs/pilot_fresh_en1_eager.json"
     output_spec = pilot["engines"]["eager"]["output"]
@@ -158,15 +162,27 @@ def qualify():
     jobs = [run_worker("toys", "checks-toys", 120),
             run_worker("wrong", "checks-wrong", 120),
             run_worker("archive", "checks-archive", 30, "400-open-en1", archive)]
-    jobs.extend(run_worker("plant", f"checks-{label}-{engine}", 120, label, engine)
-                for label, spec in cases.items() if spec["kind"] != "control"
-                for engine in ("eager", "lazy"))
-    timing = batch(jobs)
-    assert all(outputs(name).exists() for name in timing), timing
-    checkpoint("STAGE0", status="PASS", engines=engines,
-               checks={name: read(outputs(name)) for name in timing},
-               timing={name: {k: row[k] for k in ("awake_seconds", "peak_rss_bytes", "reaped")}
+    expected = [task.name for task in jobs]
+    for label, spec in cases.items():
+        if spec["kind"] == "control":
+            continue
+        for engine in ("eager", "lazy"):
+            name = f"checks-{label}-{engine}"
+            if outputs(name).with_name(name + ".timing.json").exists() and not outputs(name).exists():
+                name += "-retry"
+            expected.append(name)
+            jobs.append(run_worker("plant", name, 240, label, engine))
+    batch(task for task in jobs if not outputs(task.name).exists())
+    missing = [name for name in expected if not outputs(name).is_file()]
+    assert not missing, missing
+    checks = {name: read(outputs(name)) for name in expected}
+    assert all(row["status"] in ("SAT", "PASS") for row in checks.values())
+    timing = {path.name.removesuffix(".timing.json"): read(path)
+              for path in (WORK / "outputs").glob("checks-*.timing.json")}
+    checkpoint("STAGE0", status="PASS", engines=engines, checks=checks,
+               timing={name: {k: row[k] for k in ("awake_seconds", "peak_rss_bytes", "reaped", "watchdog")}
                        for name, row in timing.items()})
+
 
 
 if __name__ == "__main__":
