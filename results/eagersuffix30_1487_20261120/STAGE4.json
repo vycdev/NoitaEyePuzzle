@@ -1,9 +1,9 @@
 {
-  "utc": "2026-11-20T01:55:44.112615+00:00",
-  "awake_seconds": 9052.062226750073,
-  "remaining_seconds": 5347.937567249988,
-  "free_bytes": 52838400000,
-  "status": "REQUEST_READY",
+  "utc": "2026-11-20T01:56:27.071513+00:00",
+  "awake_seconds": 9095.020930292085,
+  "remaining_seconds": 5304.979052874958,
+  "free_bytes": 52428800000,
+  "status": "REQUESTED",
   "trial": {
     "path": "results/eagersuffix30_1487_20261120/DECK31.json",
     "bytes": 6391,
@@ -22,5 +22,24 @@
   "workers": 2,
   "max_hours": 44,
   "case_hours": 8,
-  "request_after_push": true
+  "long_job_requested": true,
+  "published_commit": "55efd8e7d4912ca5e206c4b9dcfea747519592e5",
+  "request": {
+    "path": "results/longjob/generated/REQUEST.json",
+    "bytes": 362,
+    "sha256": "7bb6d01c6a4172198078e66a015e50aedb24c7689ec6be21f949f53c5f0c2a67"
+  },
+  "settings": {
+    "name": "eagersuffix30_1487_20261120",
+    "step": 1487,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/es1487_long.py",
+      "--resume"
+    ],
+    "max_hours": 44,
+    "workers": 2,
+    "purpose": "Search four opened 31-card L1249 plants and one matched shuffle with E+P, then grade the legal nine-message certificates under C1."
+  }
 }
