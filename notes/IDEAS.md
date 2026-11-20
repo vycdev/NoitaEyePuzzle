@@ -1,10 +1,26 @@
-## Daily summary — November 20, 2026, step 1503
+## Daily summary — November 20, 2026, step 1508
 
-We tested whether locking letters that two puzzle searches agreed on would help recover the rest with only 385 of 1,027 letters supplied.
-The chosen rule locked 3,874 letters across the earlier paired tests and got every one right.
-In the four practice puzzles it returned two readable English answers, with 1,026 and 1,027 letters correct, and both reproduced all nine encoded messages.
-The other two puzzles held accurate enough answers that the selection rule passed over, and the shuffled control stayed silent.
-The fresh test stayed closed because the practice panel needed three qualifying returns.
+We tested a rule that accepts the top puzzle answer when it scores well ahead of the best substantially different answer.
+On the earlier practice puzzles, the chosen cutoff added one readable answer with no wrong picks.
+On the separate set, it added one readable answer and three wrong picks after the accurate answers had been removed.
+The old rule made one further wrong pick, and every shuffled control stayed silent.
+The fresh test stayed closed, and the next proposed test will check whether a second search can confirm the same answer with two-fifths of the letters supplied.
+
+<!-- BEGIN_MARGIN38_1508 -->
+## Step 1508 · MARGIN38
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1508-REPLAY | Reproduce the saved C1 and agreement decisions on the four pinned development pools and their suffix shuffle. | PASS. All five decisions matched, including both selected witness files. |
+| 1508-MARGIN | After C1 abstains, use the score gap to the best legal rival more than 20 letters away. Choose from eight cutoffs on the earlier archive and test once on later source steps. | NOTHING. 0.32 nats per hidden letter added one correct pick and zero wrong on calibration. Holdout added one correct and three wrong after truth removal. C1 added a fourth wrong return at 1,006 letters. All seven shuffles stayed silent. |
+| 1508-SEAL | Require zero wrong archive picks before repeating development and sealing four new plants. | CLOSED. Holdout failed. No new development selections, fresh plants, or solver children. The 3/8 line rests. |
+
+| Law | Readers | Cards | Known | Budget |
+|---|---|---:|---|---|
+| L1249 | Floor, supplied | 29 | 3/8 (385/1,027) | Frozen pipeline allowed 1,200 seconds and 400 texts per arm and case, then 900 seconds and 2,000 texts for the re-solve. This step replayed saved pools. |
+
+[Report](MARGIN38_20261120.md) · [Receipts](../results/margin38_1508_20261120/)
+<!-- END_MARGIN38_1508 -->
 
 <!-- BEGIN_PINSOLVE38_1503 -->
 ## Step 1503 · PINSOLVE38

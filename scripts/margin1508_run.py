@@ -1,11 +1,10 @@
 """Replay and test the score-margin fallback on opened synthetic puzzle archives."""
 from collections import Counter
 from dataclasses import replace
+from functools import cache
 from pathlib import Path
 import re
 import shutil
-import sys
-import time
 
 import ag1502_common as agreement
 from ag1502_select import choose, distance, first_choice
@@ -16,10 +15,10 @@ import lo1505_archive as archived
 import lo1505_common as language
 import pf1474_select as c1
 import pin1503_common as pinned
-from pin1503_select import agreed, enumerate_pool, grade
+from pin1503_select import agreed, enumerate_pool
 
 OUT = Path("results/margin38_1508_20261120")
-WORK = Path("generated/margin1508")
+WORK = OUT / "generated" / "margin1508"
 LANGOFF = Path("results/langoff_1505_20261120")
 GRID = (0.0, 0.005, 0.01, 0.02, 0.04, 0.08, 0.16, 0.32)
 LAST_CALIBRATION_STEP = 1493
@@ -27,6 +26,8 @@ MINIMUM = 1007
 SEPARATION = 20
 SUFFIX_CONTROL = "1495/portfolio/pilot_en1/truth_removed"
 EXCLUDED = ("pb1507", "proofblind_1507", "ro25b_1506", "readersoff25b_1506", "longjob", "long-job", "scratch")
+ARCHIVE_ROOTS = (language.ROOT, language.LANE2, language.ROOT.with_name("NoitaEyePuzzle-lane3"))
+RELOCATED = {}
 
 
 def remaining():
@@ -39,6 +40,40 @@ def setup():
     watch.remaining = hybrid.remaining = remaining
     watch.setup()
     c1.ASSETS = (Path.cwd() / "generated/lf1458/assets").resolve()
+    language.locate = archived.locate = archive_locate
+
+
+def allowed(path, roots):
+    return (any(path.is_relative_to(root) for root in roots)
+            and not any(forbidden in part.lower() for part in path.parts for forbidden in EXCLUDED))
+
+
+@cache
+def archive_pin(path):
+    return pin(path)
+
+
+def archive_locate(item, *bases):
+    """Resolve only an exact archive pin, including its earlier lane location."""
+    path = Path(item["path"])
+    if path.is_absolute():
+        base = next((root for root in ARCHIVE_ROOTS if path.is_relative_to(root)), None)
+        if base is None:
+            raise ValueError(f"Unexpected archive location: {path}")
+        relative = path.relative_to(base)
+        candidates = [path]
+    else:
+        relative = path
+        candidates = [base / relative for base in bases or (language.ROOT,)]
+    for candidate in dict.fromkeys((*candidates, *(root / relative for root in ARCHIVE_ROOTS))):
+        candidate = candidate.resolve()
+        if not allowed(candidate, ARCHIVE_ROOTS):
+            raise ValueError(f"Path outside the step's archive scope: {candidate}")
+        if candidate.is_file() and language.same_pin(archive_pin(candidate), item):
+            if candidate not in candidates:
+                RELOCATED[item["path"]] = str(candidate)
+            return candidate
+    raise FileNotFoundError(f"No exact archive read for {path}")
 
 
 def checkpoint(name, **fields):
@@ -102,9 +137,7 @@ def fire(gap, cutoff):
 
 def verified(item):
     full = Path(item["path"]).resolve()
-    if not full.is_relative_to(Path.cwd()) or any(
-        forbidden in part.lower() for part in full.parts for forbidden in EXCLUDED
-    ):
+    if not allowed(full, (Path.cwd(),)):
         raise ValueError(f"Path outside the step's local archival scope: {item['path']}")
     return Path(verify(item)["path"])
 
@@ -270,14 +303,20 @@ def archive_partition(views, earlier, old, *, calibration):
 
 
 def calibrate():
-    stage("STAGE0_START", 180)
+    replay_path = OUT / "REPLAY.json"
+    stage("ARCHIVE_RESUME_START" if replay_path.is_file() else "STAGE0_START", 180)
     frozen_path = pinned.OUT / "FREEZE.json"
     assert agreement.commit_bytes("14c89a98b", frozen_path) == frozen_path.read_bytes()
     pinned.verify_freeze()
     for item in (read(LANGOFF / "FREEZE.json")["stage0"], *read(LANGOFF / "FREEZE.json")["code"]):
         verified(item)
     margin_check()
-    replay_dev()
+    if replay_path.is_file():
+        replay = read(replay_path)
+        assert replay["status"] == "PASS"
+        verified(replay["source"])
+    else:
+        replay_dev()
     views, earlier, old = published_views()
     calibration, _ = archive_partition(views, earlier, old, calibration=True)
     grid = {cutoff: counts(calibration, cutoff) for cutoff in GRID}
@@ -298,7 +337,8 @@ def calibrate():
     checkpoint("HOLDOUT", status="PASS" if passed else "FAIL", cutoff=cutoff, totals=total,
                named_control=SUFFIX_CONTROL, cases=held, pinned_archive_views=extras)
     return checkpoint("STAGE0", status="QUALIFIED" if passed else "FAIL", cutoff=cutoff,
-                      correct_added=added, holdout=total, calibration=grid[cutoff])
+                      correct_added=added, holdout=total, calibration=grid[cutoff],
+                      relocated_archive_pins=RELOCATED)
 
 
 if __name__ == "__main__":
