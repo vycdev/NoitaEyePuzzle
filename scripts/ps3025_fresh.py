@@ -29,10 +29,24 @@ ARMS = ("H59", "H14")
 COMMAND = "~/eyeloop/venv/bin/python -B scripts/ps3025_fresh.py handoff"
 
 
+def root_batch(jobs):
+    timing = hybrid.batch(jobs)
+    # This pinned exporter also writes native search sidecars in root mode.
+    # Archive them outside the solver directory before checking its manifest.
+    archive = WORK / "root_export_sidecars"
+    archive.mkdir(exist_ok=True)
+    for job in jobs:
+        tag = job.name.removeprefix("root_")
+        for suffix in ("root.json", "observation.json", "texts.jsonl", "expansions.jsonl"):
+            path = SOLVER / "inputs" / f"{tag}.root.json.{suffix}"
+            path.rename(archive / path.name)
+    return timing
+
+
 def configure():
     setup()
     sampler.WORK, sampler.OUT, sampler.SEEDS, sampler.SOLVER = WORK, OUT, VAULT, SOLVER
-    sampler.batch, sampler.checkpoint = hybrid.batch, checkpoint
+    sampler.batch, sampler.checkpoint = root_batch, checkpoint
     sampler.read = lambda path: read(PREVIOUS if Path(path) == OUT / "FREEZE.json" else path)
     search.WORK = WORK
 
