@@ -1,5 +1,6 @@
 """Run the frozen two-fifths puzzle union, then verify sealed picks."""
 from collections import Counter
+from hashlib import sha256
 import os
 from pathlib import Path
 import shutil
@@ -62,7 +63,18 @@ def check_freeze():
     path = OUT / "FREEZE.json"
     revision = committed(path, "origin/main")
     protocol = read(path)
-    for spec in [*protocol["code"], *protocol["upstream_helpers"], *protocol["c1_tables"], protocol["c1_guards"],
+    adapter = OUT / "IO_ADAPTER.json"
+    amended = {}
+    if adapter.exists():
+        committed(adapter, "origin/main")
+        amended = {row["path"]: row for row in read(adapter)["code"]}
+    for spec in protocol["code"]:
+        path = spec["path"]
+        if path in amended:
+            relative = Path(path).relative_to(ROOT)
+            assert sha256(git("show", f"{revision}:{relative}")).hexdigest() == spec["sha256"]
+        checked(amended.get(path, spec))
+    for spec in [*protocol["upstream_helpers"], *protocol["c1_tables"], protocol["c1_guards"],
                  protocol["source_family"], protocol["source_1493"], protocol["dev_roots"]]:
         checked(spec)
     audit = read(OUT / "STAGE0.json")
@@ -109,6 +121,9 @@ def jobs(entry, directory):
 def pooled(entries, seals):
     """Use frozen per-layout scoring, then its encounter order across layouts."""
     frozen.WORK = C1_TABLES.parent
+    # The original grader loaded floor-reader text packets. Preserve the
+    # explicit layout in the JSON adapter before using the same pool and C1.
+    frozen.parse = load_case
     by_layout, distinct, sample = {}, {}, None
     for layout, entry in entries.items():
         if entry["root_state"] != "ROOT_COMPLETE":
@@ -294,15 +309,19 @@ def fresh():
     score("FRESH_GRADE", entries, results, decisions, answers)
 
 
-def after_preflight():
+def through_gate():
     from ro25b_fresh import prepare as prepare_fresh
 
-    freeze()
     dev()
     if read(OUT / "DEV_GRADE.json")["status"] == "PASS":
         prepare_fresh()
         if not read(OUT / "FRESH_PREPARED.json")["handoff"]:
             fresh()
+
+
+def after_preflight():
+    freeze()
+    through_gate()
 
 
 def resume_fresh():
@@ -323,7 +342,8 @@ if __name__ == "__main__":
     setup()
     action, = sys.argv[1:]
     try:
-        {"run": after_preflight, "freeze": freeze, "dev": dev, "prepare-fresh": prepare_fresh,
+        {"run": after_preflight, "freeze": freeze, "dev": dev, "continue-dev": through_gate,
+         "prepare-fresh": prepare_fresh,
          "fresh": fresh, "resume-fresh": resume_fresh}[action]()
     except Exception as error:
         checkpoint("RUN_ERROR", status="ERROR", stage=action, error=repr(error))

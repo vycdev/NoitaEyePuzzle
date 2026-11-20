@@ -138,6 +138,10 @@ def close():
     if load("STAGE0_RETRY"):
         lines += ["The first toy launch used an empty local asset path. The retry reused the already verified "
                   f"tables and retained the clause comparison receipt. {ref('STAGE0_RETRY')}", ""]
+    if load("IO_ADAPTER"):
+        lines += ["The floor-reader grader initially tried to parse a withheld-layout JSON packet as numeric text. "
+                  "The committed loader correction preserved explicit layouts, the scoring code and the two "
+                  f"completed shuffle snapshots. {ref('IO_ADAPTER')}", ""]
     for name, panel in (("Development", dev), ("Fresh", fresh)):
         if panel:
             lines += panel_table(name, panel)
@@ -157,7 +161,7 @@ def close():
                   f"shuffle were committed for the one-command handoff. {ref('FRESH_INPUT_SEAL')}", ""]
     if error:
         lines += [f"The {error['stage']} stage stopped with `{error['error']}`. {ref('RUN_ERROR')}", ""]
-    revisions = {name: commit(name) for name in ("FREEZE", "DEV_OUTPUTS", "FRESH_INPUT_SEAL", "FRESH_OUTPUTS")}
+    revisions = {name: commit(name) for name in ("FREEZE", "IO_ADAPTER", "DEV_OUTPUTS", "FRESH_INPUT_SEAL", "FRESH_OUTPUTS")}
     sealed = ", ".join(f"{name.lower().replace('_', ' ')} `{rev}`" for name, rev in revisions.items() if rev)
     lines += [
         f"The run started at {first['utc']} with {first['free_bytes']/GIB:.2f} GiB free. "
