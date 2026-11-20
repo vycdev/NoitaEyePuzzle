@@ -1,0 +1,94 @@
+--- scripts/pf1489_pools.py
++++ scripts/pf1489_pools.py
+@@ -12,7 +12,7 @@
+ from nm1399_run import physical
+ from pf1451_pool import score_config
+ from pf1489_stage0 import REPAIR
+-from pf1489_watch import OUT, checkpoint, remaining, setup
++from pf1489_watch import OUT, WORK, checkpoint, remaining, setup
+ from sc1409_replay_io import pin, read, text_hash, verify
+ from w4c1471_grade import w4_physical
+ from w4c1471_inputs import case_for, with_prefixes
+@@ -140,7 +140,17 @@
+
+ def records(specs):
+     for spec in specs:
+-        yield from read(verify(spec)["path"])["certificates"]
++        path = Path(verify(spec)["path"])
++        capture = read(path)
++        if "certificates" in capture:
++            yield from capture["certificates"]
++            continue
++        streams = read(OUT / "STAGE1_ADAPTER.json")["phase_streams"]
++        stream_path = Path(verify(streams[str(path)])["path"])
++        with stream_path.open() as stream:
++            rows = list(map(json.loads, stream))
++        assert len(rows) == capture["keys"]
++        yield from rows
+
+
+ def top_fills(model, anchor, message, index, alphabet):
+@@ -236,7 +246,6 @@
+         w4_physical(case.packet(), answer, truth, case.names, case.moves)
+         primary = unique_certificates(case, records(spec["primary"]), w4_physical)
+         expanded = unique_certificates(case, records(spec["extra"]), w4_physical)
+-        expanded = list({row["text_sha256"]: row for row in [*expanded, *primary]}.values())
+         # Keep the frozen primary encounter order before all additions.
+         by_digest = {text_hash(row["witness"]["plaintext"]): row for row in primary}
+         for row in expanded:
+@@ -305,22 +314,50 @@
+     frozen_path = OUT / "STAGE1_FREEZE.json"
+     frozen = read(frozen_path)
+     assert frozen["status"] == "FROZEN_BEFORE_OPENED_ANSWER_GRADING"
+-    verify(frozen["implementation"])
++    adapter = OUT / "STAGE1_ADAPTER.json"
++    if adapter.exists():
++        correction = read(adapter)
++        assert correction["freeze"] == pin(frozen_path)
++        relocated(frozen["implementation"], WORK / "pools_before_adapter.py")
++        verify(correction["implementation"])
++        label = "STAGE1_RESUME"
++    else:
++        verify(frozen["implementation"])
++        label = "STAGE1_START"
+     verify(frozen["stage0"])
+-    checkpoint("STAGE1_START", status="STARTED", freeze=pin(frozen_path))
++    checkpoint(label, status="STARTED", freeze=pin(frozen_path))
+     plan = frozen["cases"]
+     grades = w4_grades(plan["W4"])
+     shuffle = shuffle_grades(plan["shuffle"])
+     compare = comparison_grades(plan["L1249_comparison"])
+     go = passes(grades, "weighted")
+     checkpoint("STAGE1", status="GO" if len(go) >= 2 else "STOP_POOL_POWER",
+-               freeze=pin(frozen_path), qualifiers=dict(weighted=go, uniform=passes(grades, "uniform")),
++               freeze=pin(frozen_path), adapter=pin(adapter) if adapter.exists() else None,
++               qualifiers=dict(weighted=go, uniform=passes(grades, "uniform")),
+                W4=grades, shuffle=shuffle, L1249_comparison=compare, new_solver_calls=0)
++
++
++def fix_archive_adapter():
++    assert not (OUT / "STAGE1.json").exists()
++    frozen_path = OUT / "STAGE1_FREEZE.json"
++    original = relocated(read(frozen_path)["implementation"], WORK / "pools_before_adapter.py")
++    archive = manifest(PHASE)
++    streams = {}
++    for name in ("A_en", "new_en_C1"):
++        path = Path(f"generated/w4g1486/outputs/pilot_{name}.json")
++        stream = path.with_suffix(".certificates.jsonl")
++        streams[str(path)] = verify(archive[str(stream)])
++    checkpoint("STAGE1_ADAPTER", status="ARCHIVE_STREAM_PATHS_FIXED",
++               reason="1486 summaries have key counts; their certificates are stored in JSONL sidecars. "
++                      "The initial grade halted before any statistics were emitted. Planned runs and "
++                      "the frozen statistical definitions are unchanged.",
++               freeze=pin(frozen_path), original_implementation=original, phase_streams=streams,
++               implementation=pin(Path(__file__).relative_to(Path.cwd())))
+
+
+ if __name__ == "__main__":
+     parser = ArgumentParser(description=__doc__)
+-    parser.add_argument("step", choices=("freeze", "grade"))
++    parser.add_argument("step", choices=("freeze", "fix-archive-adapter", "grade"))
+     args = parser.parse_args()
+     setup()
+-    {"freeze": freeze, "grade": grade}[args.step]()
++    {"freeze": freeze, "fix-archive-adapter": fix_archive_adapter, "grade": grade}[args.step]()
