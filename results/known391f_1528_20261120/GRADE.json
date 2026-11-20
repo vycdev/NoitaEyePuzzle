@@ -1,0 +1,370 @@
+{
+  "utc": "2026-11-20T19:54:36.124585+00:00",
+  "awake_seconds": 5467.257770542055,
+  "remaining_seconds": 5332.742222875007,
+  "free_bytes": 151961600000,
+  "status": "FAIL",
+  "handed_off_grade": "FAIL",
+  "seals": {
+    "union": "5059234fff7c2d6ad6e660f17ab2d04d77e0d1b4",
+    "pins": "cb97af81e952f91f97a8b752a9aa1af9a00f256b",
+    "grade": "501a459d87d5929b69eb830d38c58a7849d4b457"
+  },
+  "cases": {
+    "fresh_en0": {
+      "arms": {
+        "lazy": {
+          "status": "CAPPED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 0,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": null,
+          "complete_sat_models": 0,
+          "partial_replays": 0,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2533834752,
+          "excluded": 0,
+          "conflicts": 2192857,
+          "readable": 0,
+          "best_correct": null
+        },
+        "eager": {
+          "status": "CAPPED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 0,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": null,
+          "complete_sat_models": 0,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2104573952,
+          "excluded": 0,
+          "conflicts": 272938,
+          "readable": 0,
+          "best_correct": null
+        }
+      },
+      "union_best": null,
+      "union_distinct": 0,
+      "union_c1": null,
+      "union_c1_rule": "abstain",
+      "union_miss": "search",
+      "pin_grade": null,
+      "after_pins_best": null,
+      "after_pins_pick": null,
+      "after_pins_miss": "search",
+      "wrong_pick": false,
+      "passed": false
+    },
+    "fresh_fi0": {
+      "arms": {
+        "lazy": {
+          "status": "EXHAUSTED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 1,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": 217.71473166695796,
+          "first_certificate_seconds": 217.71431933401618,
+          "complete_sat_models": 628,
+          "partial_replays": 0,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2046918656,
+          "excluded": 0,
+          "conflicts": 14462,
+          "readable": 1,
+          "best_correct": 1027
+        },
+        "eager": {
+          "status": "EXHAUSTED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 1,
+          "first_model_seconds": 170.86891487508547,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 171.00365912506822,
+          "complete_sat_models": 1,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 1508016128,
+          "excluded": 0,
+          "conflicts": 22719,
+          "readable": 1,
+          "best_correct": 1027
+        }
+      },
+      "union_best": 1027,
+      "union_distinct": 1,
+      "union_c1": {
+        "correct": 1027,
+        "exact_messages": 9,
+        "certified_residuals": 0,
+        "text_sha256": "6ab62d885280a60a49b0193073bc07643adca31cc3eb9d8574f0549bed8ddfdc"
+      },
+      "union_c1_rule": "R2",
+      "union_miss": null,
+      "pin_grade": null,
+      "after_pins_best": 1027,
+      "after_pins_pick": {
+        "correct": 1027,
+        "exact_messages": 9,
+        "certified_residuals": 0,
+        "text_sha256": "6ab62d885280a60a49b0193073bc07643adca31cc3eb9d8574f0549bed8ddfdc"
+      },
+      "after_pins_miss": null,
+      "wrong_pick": false,
+      "passed": true
+    },
+    "fresh_en1": {
+      "arms": {
+        "lazy": {
+          "status": "CAPPED",
+          "watchdog": "time",
+          "evaluable": true,
+          "certificates": 0,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": null,
+          "complete_sat_models": 0,
+          "partial_replays": 0,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2901426176,
+          "excluded": 0,
+          "conflicts": 1781638,
+          "readable": 0,
+          "best_correct": null,
+          "eligible_for_union": false
+        },
+        "eager": {
+          "status": "CAPPED",
+          "watchdog": "time",
+          "evaluable": true,
+          "certificates": 0,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": null,
+          "complete_sat_models": 0,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2027241472,
+          "excluded": 0,
+          "conflicts": 297362,
+          "readable": 0,
+          "best_correct": null,
+          "eligible_for_union": false
+        }
+      },
+      "union_best": null,
+      "union_distinct": 0,
+      "union_c1": null,
+      "union_c1_rule": "abstain",
+      "union_miss": "search",
+      "pin_grade": null,
+      "after_pins_best": null,
+      "after_pins_pick": null,
+      "after_pins_miss": "search",
+      "wrong_pick": false,
+      "passed": false
+    },
+    "fresh_fi1": {
+      "arms": {
+        "lazy": {
+          "status": "CAPPED",
+          "watchdog": "time",
+          "evaluable": true,
+          "certificates": 2,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": 355.42804087500554,
+          "first_certificate_seconds": 956.6902086669579,
+          "complete_sat_models": 360,
+          "partial_replays": 9,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 3630481408,
+          "excluded": 0,
+          "conflicts": 87834,
+          "readable": 1,
+          "best_correct": 1027
+        },
+        "eager": {
+          "status": "CAPPED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 11,
+          "first_model_seconds": 809.5770407499513,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 809.9849895000225,
+          "complete_sat_models": 11,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 1916796928,
+          "excluded": 0,
+          "conflicts": 315368,
+          "readable": 1,
+          "best_correct": 1027
+        }
+      },
+      "union_best": 1027,
+      "union_distinct": 12,
+      "union_c1": {
+        "correct": 1027,
+        "exact_messages": 9,
+        "certified_residuals": 0,
+        "text_sha256": "847d4df6f59183083818db776975e347836c9dede56a9bea9905b43aebd34fb2"
+      },
+      "union_c1_rule": "guarded R0",
+      "union_miss": null,
+      "pin_grade": null,
+      "after_pins_best": 1027,
+      "after_pins_pick": {
+        "correct": 1027,
+        "exact_messages": 9,
+        "certified_residuals": 0,
+        "text_sha256": "847d4df6f59183083818db776975e347836c9dede56a9bea9905b43aebd34fb2"
+      },
+      "after_pins_miss": null,
+      "wrong_pick": false,
+      "passed": true
+    }
+  },
+  "shuffle": {
+    "arms": {
+      "lazy": {
+        "status": "CAPPED",
+        "watchdog": "time",
+        "evaluable": true,
+        "certificates": 0,
+        "first_model_seconds": null,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": null,
+        "complete_sat_models": 0,
+        "partial_replays": 0,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 1808531456,
+        "excluded": 0,
+        "conflicts": 3060427,
+        "readable": 0,
+        "best_correct": null,
+        "eligible_for_union": false
+      },
+      "eager": {
+        "status": "CAPPED",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 0,
+        "first_model_seconds": null,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": null,
+        "complete_sat_models": 0,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 1240743936,
+        "excluded": 0,
+        "conflicts": 437074,
+        "readable": 0,
+        "best_correct": null
+      }
+    },
+    "C1": null,
+    "C1_rule": "abstain",
+    "distinct": 0,
+    "readable": 0,
+    "passed": false,
+    "null_silent": true,
+    "best_correct": null,
+    "miss": null,
+    "certificates": 0,
+    "evaluable": true
+  },
+  "shuffle_after_pins": null,
+  "plant_passes": 2,
+  "wrong_picks": 0,
+  "shuffle_silent": true,
+  "truth_removed": {},
+  "truth_removed_omitted": [],
+  "truth_removed_wrong_picks": 0,
+  "no_pins": [],
+  "resources": {
+    "children": 15,
+    "workers": 2,
+    "all_reaped": true,
+    "peak_rss_bytes": 3630481408,
+    "min_launch_free_bytes": 123289600000,
+    "watchdogs": [
+      {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/scripts/kn25_1493_lazy.py",
+          "solve",
+          "B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/inputs/fresh_null_en.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/inputs/fresh_null_en.root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/outputs/fresh_fresh_null_en_lazy.json",
+          "723227.4290680409",
+          "400",
+          "722028.229068041",
+          "adaptive"
+        ],
+        "reason": "time"
+      },
+      {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/scripts/kn25_1493_lazy.py",
+          "solve",
+          "B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/inputs/fresh_en1.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/inputs/fresh_en1.root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/outputs/fresh_fresh_en1_lazy.json",
+          "726087.709331458",
+          "400",
+          "724888.509331458",
+          "adaptive"
+        ],
+        "reason": "time"
+      },
+      {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/scripts/kn25_1493_eager.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/inputs/fresh_en1.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/inputs/fresh_en1.root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/outputs/fresh_fresh_en1_eager.json",
+          "726087.718354333",
+          "400",
+          "724888.518354333",
+          "E+P"
+        ],
+        "reason": "time"
+      },
+      {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/scripts/kn25_1493_lazy.py",
+          "solve",
+          "B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/inputs/fresh_fi1.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh/solver/inputs/fresh_fi1.root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/outputs/fresh_fresh_fi1_lazy.json",
+          "727288.096851458",
+          "400",
+          "726088.896851458",
+          "adaptive"
+        ],
+        "reason": "time"
+      }
+    ]
+  },
+  "original_grade": {
+    "path": "results/known391_1525_20261120/STAGE3.json",
+    "bytes": 12434,
+    "sha256": "5a4d13cc624a6389305600fb2e778c4c18e356ff6a29aabb0faff69f9f24b63a"
+  }
+}
