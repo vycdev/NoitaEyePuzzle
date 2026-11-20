@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-20T10:28:52Z",
+  "awake_seconds": 8193.882687453763,
+  "remaining_seconds": 6206.117312546237,
+  "free_bytes": 29491200000,
+  "status": "PASS",
+  "timing": {
+    "argv": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/ro25b_fresh.py",
+      "sources"
+    ],
+    "cwd": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+    "cap_seconds": 1800,
+    "free_bytes": 29491200000,
+    "launched_utc": "2026-11-20T10:11:57Z",
+    "pid": 87628,
+    "returncode": 0,
+    "peak_rss_bytes": 250445824,
+    "awake_seconds": 1015.0725571670337,
+    "reaped": true,
+    "watchdog": null
+  },
+  "sources": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/readersoff25b_1506_20261120/FRESH_SOURCES.json",
+    "bytes": 16357,
+    "sha256": "91b253f2d98acfc05cfd5a45f836c9a5d37c127e75d07999b2fd8a163aa7bea3"
+  },
+  "original_cap_seconds": 540,
+  "original_failure": "Source lookup exceeded nine minutes before the fourth audit completed.",
+  "reproduction": "Run scripts/ro25b_fresh.py sources in a reaped single-worker child with a 1,800-second awake timeout, then run its prepare action with the source receipt present.",
+  "first_fresh_prep": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/readersoff25b_1506_20261120/FRESH_PREP_START.json",
+    "bytes": 218,
+    "sha256": "51d0e67e86ac359c6ec88db18c3f5cfae035ab8f5e1e63759244eefdd5305c12"
+  }
+}
