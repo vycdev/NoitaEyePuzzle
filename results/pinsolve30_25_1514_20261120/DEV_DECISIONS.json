@@ -1,0 +1,70 @@
+{
+  "utc": "2026-11-20T12:10:07.950255+00:00",
+  "awake_seconds": 3980.728575874935,
+  "remaining_seconds": 8619.270660250098,
+  "free_bytes": 29081600000,
+  "status": "SEALED",
+  "cases": {
+    "fi0": {
+      "rule": "guarded R0",
+      "selected": {
+        "rank": 10,
+        "text_sha256": "83852c21395e306bf01cfa5c16455728dc19cf3c948d4cfd3088e1dcc488fa8f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ps3025_1514/outputs/dev_fi0_pick/selected.json",
+          "bytes": 18442,
+          "sha256": "1092b0ab24e307bbd2807dd45c2ffed1cc27a6326b2ebd479dcafc0cb42c9660"
+        },
+        "arm": "H59",
+        "fourgram": -1.881299850206553,
+        "fivegram": -1.5725637152210268
+      }
+    },
+    "fi0_removed": {
+      "rule": "guarded R0",
+      "selected": {
+        "rank": 1478,
+        "text_sha256": "83852c21395e306bf01cfa5c16455728dc19cf3c948d4cfd3088e1dcc488fa8f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ps3025_1514/outputs/dev_fi0_removed_pick/selected.json",
+          "bytes": 18442,
+          "sha256": "6f8753d443d1ad47d87f0a2517b4caa8686b8b560577ad6a486f2dbba3c0e69e"
+        },
+        "arm": "pinned",
+        "fourgram": -1.881299850206553,
+        "fivegram": -1.5725637152210268
+      }
+    },
+    "en1": {
+      "rule": "guarded R0",
+      "selected": {
+        "rank": 3,
+        "text_sha256": "e5be892470ddb1182d24f36a05a9bef91708ad97a429b656d957a2c50740c778",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ps3025_1514/outputs/dev_en1_pick/selected.json",
+          "bytes": 18423,
+          "sha256": "bace960f4c4e9524e2d17f03c97e020b5ffd7627ffa9941cab558afcf0faecb7"
+        },
+        "arm": "H59",
+        "fourgram": -1.516469005368098,
+        "fivegram": -1.2708841356539604
+      }
+    },
+    "en1_removed": {
+      "rule": "abstain",
+      "selected": null
+    },
+    "shuffle": {
+      "rule": "abstain",
+      "selected": null
+    }
+  },
+  "pools": {
+    "path": "results/pinsolve30_25_1514_20261120/DEV_POOLS.json",
+    "bytes": 10429,
+    "sha256": "0420b615f81df7def21d86b51b4230fa0cd0b25a7566c7f7cbd2954997eaee4b"
+  }
+}
