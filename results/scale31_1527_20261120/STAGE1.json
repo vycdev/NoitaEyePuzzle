@@ -1,0 +1,124 @@
+{
+  "utc": "2026-11-20T19:05:32.988043+00:00",
+  "awake_seconds": 3266.973016834003,
+  "remaining_seconds": 11133.026983165997,
+  "free_bytes": 151552000000,
+  "status": "COMPLETE",
+  "success": false,
+  "runs": {
+    "31_en0": {
+      "certificates": 0,
+      "C1": null,
+      "best": null,
+      "best_language_score": null,
+      "readable": 0,
+      "status": "CAPPED",
+      "evaluable": true,
+      "first_certificate_seconds": null,
+      "first_model_seconds": null,
+      "partial_models": 0,
+      "complete_sat_models": 0,
+      "replay_rejections": 0,
+      "build_and_root_seconds": 25.245113958022557,
+      "sat": {
+        "restarts": 77110,
+        "conflicts": 865272,
+        "decisions": 8730586,
+        "propagations": 2413316823
+      },
+      "timing": {
+        "status": "REAPED",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "generated/sc1527/inputs/31_en0.json",
+          "generated/sc1527/inputs/31_en0.root.json",
+          "generated/sc1527/outputs/31_en0.json",
+          "724446.3131871249",
+          "400",
+          "722047.113187125",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T18:25:32.913763+00:00",
+        "finished_utc": "2026-11-20T19:05:32.953684+00:00",
+        "free_bytes_before": 123699200000,
+        "budget_seconds": 2400,
+        "awake_seconds": 2400.028647750034,
+        "watchdog": null,
+        "peak_rss_bytes": 1426079744,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1129.912198,
+        "log": {
+          "path": "generated/sc1527/outputs/31_en0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/sc1527/outputs/31_en0.json",
+        "bytes": 8327,
+        "sha256": "943b9f91b49d8333919e9062e4b906bafbcbe1daea121e803f2c823f4f41e273"
+      }
+    },
+    "31_fi0": {
+      "certificates": 0,
+      "C1": null,
+      "best": null,
+      "best_language_score": null,
+      "readable": 0,
+      "status": "CAPPED",
+      "evaluable": true,
+      "first_certificate_seconds": null,
+      "first_model_seconds": null,
+      "partial_models": 0,
+      "complete_sat_models": 0,
+      "replay_rejections": 0,
+      "build_and_root_seconds": 23.46117783396039,
+      "sat": {
+        "restarts": 63510,
+        "conflicts": 757006,
+        "decisions": 9526435,
+        "propagations": 2746887388
+      },
+      "timing": {
+        "status": "REAPED",
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "generated/sc1527/inputs/31_fi0.json",
+          "generated/sc1527/inputs/31_fi0.root.json",
+          "generated/sc1527/outputs/31_fi0.json",
+          "724446.327261166",
+          "400",
+          "722047.127261166",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T18:25:32.928108+00:00",
+        "finished_utc": "2026-11-20T19:05:32.961911+00:00",
+        "free_bytes_before": 123699200000,
+        "budget_seconds": 2400,
+        "awake_seconds": 2400.02273979201,
+        "watchdog": null,
+        "peak_rss_bytes": 1237860352,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1130.6302440000002,
+        "log": {
+          "path": "generated/sc1527/outputs/31_fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "generated/sc1527/outputs/31_fi0.json",
+        "bytes": 5083,
+        "sha256": "6114f67aec59ff9e1ce640391aea9b337159987b411003d0246feeecb8d05dcd"
+      }
+    }
+  },
+  "skipped": {},
+  "partial_model_note": "The eager engine yields full formula assignments only. Search slices returning unknown do not yield models."
+}

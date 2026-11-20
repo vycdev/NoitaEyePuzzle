@@ -1,0 +1,171 @@
+{
+  "utc": "2026-11-20T21:19:19.295060+00:00",
+  "awake_seconds": 11293.248668833985,
+  "remaining_seconds": 3106.751331166015,
+  "free_bytes": 151961600000,
+  "status": "DECIDED",
+  "stage3_start": {
+    "utc": "2026-11-20T21:19:19.290721+00:00",
+    "awake_seconds": 11293.244117708993,
+    "remaining_seconds": 3106.755882291007,
+    "free_bytes": 151961600000,
+    "status": "RUNNING"
+  },
+  "measured_seconds": {
+    "en0": {
+      "29": [
+        1200,
+        null
+      ],
+      "30": [
+        1200,
+        null
+      ],
+      "31": [
+        2400,
+        null
+      ]
+    },
+    "en1": {
+      "29": [
+        166.48730591591448,
+        166.48730591591448
+      ],
+      "30": [
+        648.6916556250071,
+        648.6916556250071
+      ],
+      "31": [
+        2400,
+        null
+      ]
+    },
+    "fi0": {
+      "29": [
+        163.1967772920616,
+        163.1967772920616
+      ],
+      "30": [
+        1200,
+        null
+      ],
+      "31": [
+        2400,
+        null
+      ]
+    },
+    "fi1": {
+      "29": [
+        48.52768420800567,
+        48.52768420800567
+      ],
+      "30": [
+        104.64536299998872,
+        104.64536299998872
+      ],
+      "31": [
+        376.918912208057,
+        376.918912208057
+      ]
+    }
+  },
+  "adjacent_factor_intervals": {
+    "en0": {
+      "29_30": [
+        0,
+        null
+      ],
+      "30_31": [
+        0,
+        null
+      ]
+    },
+    "en1": {
+      "29_30": [
+        3.8963430398269114,
+        3.8963430398269114
+      ],
+      "30_31": [
+        3.699754697303185,
+        null
+      ]
+    },
+    "fi0": {
+      "29_30": [
+        7.353086377756381,
+        null
+      ],
+      "30_31": [
+        0,
+        null
+      ]
+    },
+    "fi1": {
+      "29_30": [
+        2.156405456140132,
+        2.156405456140132
+      ],
+      "30_31": [
+        3.6018692219367394,
+        3.6018692219367394
+      ]
+    }
+  },
+  "paired_exact_ratios": [
+    3.8963430398269114,
+    2.156405456140132,
+    3.6018692219367394
+  ],
+  "paired_exact_median": 3.6018692219367394,
+  "paired_exact_range": [
+    2.156405456140132,
+    3.8963430398269114
+  ],
+  "adjacent_median_censor_interval": [
+    2.8791373390384356,
+    null
+  ],
+  "calibration_29_to_30": [
+    3.8963430398269114,
+    2.156405456140132
+  ],
+  "observed_31_median_interval": [
+    2400.0,
+    null
+  ],
+  "per_text_31_sensitivity": {
+    "en0": [
+      2400,
+      null
+    ],
+    "en1": [
+      2400,
+      2527.5252173882923
+    ],
+    "fi0": [
+      2400,
+      null
+    ],
+    "fi1": [
+      376.918912208057,
+      376.918912208057
+    ]
+  },
+  "predicted_31_median_interval": [
+    2400.0,
+    null
+  ],
+  "supported_median_under_6h": false,
+  "stage1_certificate": false,
+  "request_eligible": false,
+  "long_seconds_per_case": null,
+  "scenario83": {
+    "log10_seconds_at_31_lower_and_observed_median_factor": 32.31966413405929,
+    "log10_seconds_range": [
+      20.734193186257635,
+      null
+    ],
+    "formula": "T(83) = T(31) * factor**52"
+  },
+  "interpretation": "A finite size-31 projection uses observed 31 times and the full spread of at least two measured 29-to-30 ratios. A projected interval contradicted by a 31-card censor stays unbounded. Keys and reader positions change across sizes, so the spread mixes both effects with deck size."
+}
