@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-20T20:08:51.572379+00:00",
+  "awake_seconds": 346.5709964999696,
+  "remaining_seconds": 12253.42847904109,
+  "free_bytes": 151552000000,
+  "status": "ERROR",
+  "action": "run",
+  "error": "AssertionError()",
+  "cause": "The regenerated reader indices used a tuple in memory and the archived packet used a JSON list.",
+  "correction": "Preserve the archived JSON representation of the reader indices. No root or search child had launched."
+}

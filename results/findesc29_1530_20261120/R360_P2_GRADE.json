@@ -1,0 +1,102 @@
+{
+  "utc": "2026-11-20T21:05:58.352812+00:00",
+  "awake_seconds": 3773.337776083965,
+  "remaining_seconds": 8826.661636500037,
+  "free_bytes": 151961600000,
+  "status": "GRADED",
+  "tag": "P2",
+  "known": 360,
+  "union": {
+    "arms": {
+      "lazy": {
+        "status": "CAPPED",
+        "watchdog": "time",
+        "evaluable": true,
+        "certificates": 5,
+        "first_model_seconds": null,
+        "first_model_snapshot_upper_seconds": 477.73086791706737,
+        "first_certificate_seconds": 1057.5324181249598,
+        "complete_sat_models": 11,
+        "partial_replays": 6,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2266578944,
+        "excluded": 0,
+        "conflicts": 85534,
+        "readable": 0,
+        "best_correct": 891,
+        "eligible_for_union": false
+      },
+      "eager": {
+        "status": "CAPPED",
+        "watchdog": "time",
+        "evaluable": true,
+        "certificates": 12,
+        "first_model_seconds": 448.17664479103405,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 448.2727842499735,
+        "complete_sat_models": 12,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 1694875648,
+        "excluded": 0,
+        "conflicts": 230328,
+        "readable": 1,
+        "best_correct": 1027
+      }
+    },
+    "C1": {
+      "rank": 3,
+      "text_sha256": "847d4df6f59183083818db776975e347836c9dede56a9bea9905b43aebd34fb2",
+      "exact_messages": 9,
+      "witness": {
+        "path": "generated/fd1530/outputs/r360_p2_P2_360_selection/C1.json",
+        "bytes": 18133,
+        "sha256": "2f66cf6d47495b880b1d757def5be1a7f57c67c0a080519afa9f664cb4bc87b6"
+      },
+      "engines": [
+        "eager"
+      ],
+      "fourgram": -2.3048919311608294,
+      "S": -2.2312190872308233,
+      "worst_message": -2.7162741942940185,
+      "correct": 1027,
+      "residual_positions": [],
+      "residuals_certified": 0
+    },
+    "C1_rule": "guarded R0",
+    "distinct": 12,
+    "readable": 1,
+    "passed": true,
+    "null_silent": null,
+    "best_correct": 1027,
+    "miss": null
+  },
+  "pins": null,
+  "result": {
+    "pick": {
+      "rank": 3,
+      "text_sha256": "847d4df6f59183083818db776975e347836c9dede56a9bea9905b43aebd34fb2",
+      "exact_messages": 9,
+      "witness": {
+        "path": "generated/fd1530/outputs/r360_p2_P2_360_selection/C1.json",
+        "bytes": 18133,
+        "sha256": "2f66cf6d47495b880b1d757def5be1a7f57c67c0a080519afa9f664cb4bc87b6"
+      },
+      "engines": [
+        "eager"
+      ],
+      "fourgram": -2.3048919311608294,
+      "S": -2.2312190872308233,
+      "worst_message": -2.7162741942940185,
+      "correct": 1027,
+      "residual_positions": [],
+      "residuals_certified": 0
+    },
+    "best": 1027,
+    "passed": true,
+    "miss": null,
+    "wrong_pick": false
+  },
+  "shuffle_silent": null,
+  "shuffle_wrong_pick": false
+}

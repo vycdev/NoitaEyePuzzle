@@ -1,0 +1,103 @@
+{
+  "utc": "2026-11-20T20:45:55.015550+00:00",
+  "awake_seconds": 2570.0057361249346,
+  "remaining_seconds": 10029.99253441603,
+  "free_bytes": 151142400000,
+  "status": "GRADED",
+  "tag": "P1",
+  "known": 360,
+  "union": {
+    "arms": {
+      "lazy": {
+        "status": "CAPPED",
+        "watchdog": "time",
+        "evaluable": true,
+        "certificates": 96,
+        "first_model_seconds": null,
+        "first_model_snapshot_upper_seconds": 259.2729513749946,
+        "first_certificate_seconds": 279.2421828750521,
+        "complete_sat_models": 666,
+        "partial_replays": 8,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 3204726784,
+        "excluded": 0,
+        "conflicts": 144777,
+        "readable": 1,
+        "best_correct": 1027
+      },
+      "eager": {
+        "status": "TEXT_LIMIT",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 400,
+        "first_model_seconds": 113.98471658292692,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 114.09651570802089,
+        "complete_sat_models": 400,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 1434566656,
+        "excluded": 0,
+        "conflicts": 234456,
+        "readable": 1,
+        "best_correct": 1027
+      }
+    },
+    "C1": {
+      "rank": 1,
+      "text_sha256": "6ab62d885280a60a49b0193073bc07643adca31cc3eb9d8574f0549bed8ddfdc",
+      "exact_messages": 9,
+      "witness": {
+        "path": "generated/fd1530/outputs/r360_p1_P1_360_selection/C1.json",
+        "bytes": 18146,
+        "sha256": "7812d84fc787531d6a8b11b460b296527226086069f36f65d537dc9e926504f2"
+      },
+      "engines": [
+        "lazy",
+        "eager"
+      ],
+      "fourgram": -2.1631285286368285,
+      "S": -2.034059548472076,
+      "worst_message": -2.8510424939284067,
+      "correct": 1027,
+      "residual_positions": [],
+      "residuals_certified": 0
+    },
+    "C1_rule": "guarded R0",
+    "distinct": 495,
+    "readable": 1,
+    "passed": true,
+    "null_silent": null,
+    "best_correct": 1027,
+    "miss": null
+  },
+  "pins": null,
+  "result": {
+    "pick": {
+      "rank": 1,
+      "text_sha256": "6ab62d885280a60a49b0193073bc07643adca31cc3eb9d8574f0549bed8ddfdc",
+      "exact_messages": 9,
+      "witness": {
+        "path": "generated/fd1530/outputs/r360_p1_P1_360_selection/C1.json",
+        "bytes": 18146,
+        "sha256": "7812d84fc787531d6a8b11b460b296527226086069f36f65d537dc9e926504f2"
+      },
+      "engines": [
+        "lazy",
+        "eager"
+      ],
+      "fourgram": -2.1631285286368285,
+      "S": -2.034059548472076,
+      "worst_message": -2.8510424939284067,
+      "correct": 1027,
+      "residual_positions": [],
+      "residuals_certified": 0
+    },
+    "best": 1027,
+    "passed": true,
+    "miss": null,
+    "wrong_pick": false
+  },
+  "shuffle_silent": null,
+  "shuffle_wrong_pick": false
+}
