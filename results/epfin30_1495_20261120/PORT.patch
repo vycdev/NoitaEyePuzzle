@@ -1,0 +1,37 @@
+--- b06879a83:scripts/es1487_engine.py
++++ scripts/epf1495_engine_frozen.py
+@@ -36,7 +36,7 @@
+     encoding = encoding_type(formula, case, root, *arguments)
+     materialize(encoding, arm)
+     if arm == "E+P":
+-        from w4r1482_paths import add_prefix_paths
++        from epf1495_paths_frozen import add_prefix_paths
+         add_prefix_paths(encoding, root)
+     return encoding
+ 
+--- b06879a83:scripts/es1487_checks.py
++++ scripts/epf1495_checks.py
+@@ -11,7 +11,7 @@
+ from cl1466_engine import LayoutCase, load_case
+ from ds1484_packets import decrypt, encrypt, legal_row, replay
+ from ds1484_checks import banks, brute, signature
+-from es1487_engine import build, decode, solve
++from epf1495_engine_frozen import build, decode, solve
+ from sc1409_replay_io import read, text_hash, write
+ from sc1409_replay_sat import FALSE, TRUE, awake
+ from sc1409_sat import CountOnly, FixedValues, SEED
+@@ -27,11 +27,11 @@
+     return counts
+ 
+ 
+-def toys(output, reference, arm):
++def toys(output, reference, arm, sizes=(7, 9)):
+     rng = Random(1483007)
+     results = []
+-    for n in (7, 9):
+-        for trial in range(6):
++    for n in sizes:
++        for trial in range(12 // len(sizes)):
+             a = 2 if trial % 3 == 0 else 3
+             readers = [n * x // a for x in range(a)]
+             sites = list(range(n))

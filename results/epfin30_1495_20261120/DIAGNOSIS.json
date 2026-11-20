@@ -1,0 +1,149 @@
+{
+  "utc": "2026-11-20T03:46:54.901562+00:00",
+  "awake_seconds": 5346.876,
+  "remaining_seconds": 7253.123,
+  "free_bytes": 44646400000,
+  "status": "CAUSE",
+  "cause": "Full-prefix constraint interaction. Removing P recovered the Finnish miss and delayed both contrasts.",
+  "chosen_arm": "split",
+  "comparison": {
+    "E": {
+      "miss_speedup_lower_bound": 3.648536221956804,
+      "contrast_speedup_or_upper_bounds": {
+        "pilot_en1": 0.8045050206933714,
+        "sealed_fi1": 0.19547055927394066
+      },
+      "separates": true
+    },
+    "P1-4": {
+      "miss_speedup_lower_bound": null,
+      "contrast_speedup_or_upper_bounds": {
+        "pilot_en1": 1.6090100413867428,
+        "sealed_fi1": 0.4749834000068404
+      },
+      "separates": false
+    },
+    "P5-9": {
+      "miss_speedup_lower_bound": null,
+      "contrast_speedup_or_upper_bounds": {
+        "pilot_en1": 1.6090100413867428,
+        "sealed_fi1": 0.39104119670834275
+      },
+      "separates": false
+    },
+    "deck": {
+      "miss_speedup_lower_bound": null,
+      "contrast_speedup_or_upper_bounds": {
+        "pilot_en1": 1.7853512584200268,
+        "sealed_fi1": 1.5828405852164429
+      },
+      "separates": false
+    },
+    "hidden10": {
+      "miss_speedup_lower_bound": null,
+      "contrast_speedup_or_upper_bounds": {
+        "pilot_en1": 1.6090100413867428,
+        "sealed_fi1": 0.43212295099527637
+      },
+      "separates": false
+    }
+  },
+  "full_P_reversal": true,
+  "same_host_reruns": {
+    "pilot_fi0": {
+      "E+P": {
+        "time": null,
+        "conflicts": 199963,
+        "cap": 300
+      },
+      "E": {
+        "time": null,
+        "conflicts": 201939,
+        "cap": 300
+      }
+    },
+    "sealed_fi1": {
+      "E+P": {
+        "time": 49.05545074993279,
+        "conflicts": 7793,
+        "cap": 300
+      },
+      "E": {
+        "time": 250.96081441699062,
+        "conflicts": 13488,
+        "cap": 300
+      }
+    }
+  },
+  "pair_reversals": [],
+  "current_plain_E_miss": {
+    "time_cap": 600,
+    "first_model_seconds": 328.89902333391365,
+    "conflicts": 215269,
+    "status": "TEXT_LIMIT",
+    "models": 1,
+    "certificates": 1,
+    "best_correct": 866,
+    "old4": -4.027219497148784,
+    "initial_cnf": {
+      "variables": 519165,
+      "clauses": 4052036,
+      "literals": 12096770
+    },
+    "fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 2,
+      "contiguous_text_positions": [
+        43,
+        45,
+        51,
+        44,
+        59,
+        54,
+        52,
+        52,
+        49
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "timing": {
+      "start": {
+        "utc": "2026-11-20T03:41:19.462355+00:00",
+        "awake_seconds": 5011.438,
+        "remaining_seconds": 7588.561,
+        "free_bytes": 44646400000
+      },
+      "cap": 600,
+      "limit": 1,
+      "arm": "E",
+      "watchdog": null,
+      "output": {
+        "path": "results/epfin30_1495_20261120/generated/outputs/diag_pilot_fi0_E_600.json",
+        "bytes": 35903,
+        "sha256": "6735a2bcf3d55a82b0710710d4115bf331d38f986a04d7e5d393560614c2d189"
+      },
+      "log": {
+        "path": "results/epfin30_1495_20261120/generated/outputs/diag_pilot_fi0_E_600.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "returncode": 0,
+      "awake_seconds": 329.9325,
+      "cpu_seconds": 320.650124,
+      "peak_rss_bytes": 2447917056
+    }
+  },
+  "archive_footnote": "Baseline timing windows differ. Capped misses supply lower bounds on speedup. A capped contrast supplies an upper bound. Fresh solved E+P contrasts replace their archived clocks. Pilot and dev fi0 are one packet.",
+  "oracle_footnote": "Oracle results localize observed search sensitivity. The proposed phase rules use only known inputs."
+}

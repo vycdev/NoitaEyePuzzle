@@ -1,0 +1,215 @@
+{
+  "utc": "2026-11-20T05:18:31.048710+00:00",
+  "awake_seconds": 10842.999,
+  "remaining_seconds": 1757.001,
+  "free_bytes": 43008000000,
+  "status": "FAIL",
+  "cases": {
+    "pilot_fi0": {
+      "label": "pilot_fi0",
+      "statuses": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "first_model_seconds": 954.9040994999859,
+      "first_certificate_seconds": 954.9950935409333,
+      "models": 1,
+      "certificates": 1,
+      "conflicts": 840969,
+      "best_correct": 866,
+      "C1": null,
+      "readable_by_old4": 0,
+      "null_clean": null,
+      "replay_rejections": 0
+    },
+    "sealed_en0": {
+      "label": "sealed_en0",
+      "statuses": [
+        "TEXT_LIMIT"
+      ],
+      "first_model_seconds": 104.36656745907385,
+      "first_certificate_seconds": 104.45358887501061,
+      "models": 400,
+      "certificates": 400,
+      "conflicts": 211844,
+      "best_correct": 998,
+      "C1": null,
+      "readable_by_old4": 400,
+      "null_clean": null,
+      "replay_rejections": 0
+    },
+    "deck31_fi0": {
+      "label": "deck31_fi0",
+      "statuses": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "first_model_seconds": null,
+      "first_certificate_seconds": null,
+      "models": 0,
+      "certificates": 0,
+      "conflicts": 870216,
+      "best_correct": null,
+      "C1": null,
+      "readable_by_old4": 0,
+      "null_clean": null,
+      "replay_rejections": 0
+    },
+    "pilot_en1": {
+      "label": "pilot_en1",
+      "statuses": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "first_model_seconds": 539.7322120839963,
+      "first_certificate_seconds": 539.8182508749887,
+      "models": 100,
+      "certificates": 100,
+      "conflicts": 677181,
+      "best_correct": 1020,
+      "C1": {
+        "sha256": "dd0598ed587d47b7092d0f5489647ed39127243ec47a207d75da2933885f8fdd",
+        "old4": -2.3198544391333042,
+        "S": -2.376856884986493,
+        "worst_message": -2.9236874162440665,
+        "worst_message_floor": -3.6062936532422634,
+        "correct": 1020,
+        "differences": [
+          768,
+          774,
+          789,
+          790,
+          792,
+          794,
+          1024
+        ],
+        "exact_messages": 9,
+        "equivalent": true
+      },
+      "readable_by_old4": 3,
+      "null_clean": null,
+      "replay_rejections": 0
+    },
+    "sealed_fi1": {
+      "label": "sealed_fi1",
+      "statuses": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "first_model_seconds": 53.119013332994655,
+      "first_certificate_seconds": 53.19248570804484,
+      "models": 145,
+      "certificates": 144,
+      "conflicts": 351110,
+      "best_correct": 1027,
+      "C1": {
+        "sha256": "cff49eb1f2b60ec2f11b2d8f46d41d7bc552b0131fb532106700db144df9abba",
+        "old4": -1.9777820201319463,
+        "S": -1.713359624102564,
+        "worst_message": -2.504712354587332,
+        "worst_message_floor": -3.248516788056288,
+        "correct": 1027,
+        "differences": [],
+        "exact_messages": 9,
+        "equivalent": true
+      },
+      "readable_by_old4": 61,
+      "null_clean": null,
+      "replay_rejections": 0
+    },
+    "shuffle": {
+      "label": "shuffle",
+      "statuses": [
+        "UNSAT"
+      ],
+      "first_model_seconds": null,
+      "first_certificate_seconds": null,
+      "models": 0,
+      "certificates": 0,
+      "conflicts": 23348,
+      "best_correct": null,
+      "C1": null,
+      "readable_by_old4": 0,
+      "null_clean": true,
+      "replay_rejections": 0
+    },
+    "dev_fi0": {
+      "label": "dev_fi0",
+      "statuses": [
+        "CAPPED",
+        "CAPPED"
+      ],
+      "first_model_seconds": 954.9040994999859,
+      "first_certificate_seconds": 954.9950935409333,
+      "models": 1,
+      "certificates": 1,
+      "conflicts": 840969,
+      "best_correct": 866,
+      "C1": null,
+      "readable_by_old4": 0,
+      "null_clean": null,
+      "replay_rejections": 0,
+      "same_packet_as": "pilot_fi0"
+    }
+  },
+  "unique_gains": [],
+  "both_successes_C1_exact": false,
+  "shuffle_clean": true,
+  "archived_plain_E": {
+    "pilot_fi0": {
+      "source": "STAGE1.json/cases/fi0",
+      "time_cap": 600,
+      "first_model_seconds": 283.36739949998446,
+      "conflicts": 509808,
+      "status": "CAPPED",
+      "models": 1,
+      "certificates": 1,
+      "best_correct": 866,
+      "C1_correct": null,
+      "readable_by_old4": 0,
+      "initial_cnf": {
+        "variables": 519165,
+        "clauses": 4052036,
+        "literals": 12096770
+      }
+    },
+    "sealed_en0": null,
+    "deck31_fi0": null,
+    "pilot_en1": {
+      "source": "STAGE1.json/cases/en1",
+      "time_cap": 600,
+      "first_model_seconds": null,
+      "conflicts": 550800,
+      "status": "CAPPED",
+      "models": 0,
+      "certificates": 0,
+      "best_correct": null,
+      "C1_correct": null,
+      "readable_by_old4": 0,
+      "initial_cnf": {
+        "variables": 538407,
+        "clauses": 4214464,
+        "literals": 12607277
+      }
+    },
+    "sealed_fi1": null,
+    "shuffle": null,
+    "dev_fi0": {
+      "source": "STAGE1.json/cases/fi0",
+      "time_cap": 600,
+      "first_model_seconds": 283.36739949998446,
+      "conflicts": 509808,
+      "status": "CAPPED",
+      "models": 1,
+      "certificates": 1,
+      "best_correct": 866,
+      "C1_correct": null,
+      "readable_by_old4": 0,
+      "initial_cnf": {
+        "variables": 519165,
+        "clauses": 4052036,
+        "literals": 12096770
+      }
+    }
+  }
+}

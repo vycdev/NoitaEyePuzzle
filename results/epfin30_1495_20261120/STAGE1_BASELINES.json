@@ -1,0 +1,298 @@
+{
+  "utc": "2026-11-20T03:41:13.718997+00:00",
+  "awake_seconds": 5005.695,
+  "remaining_seconds": 7594.305,
+  "free_bytes": 44646400000,
+  "status": "MEASURED",
+  "cases": {
+    "sealed_fi1": {
+      "E+P": {
+        "time_cap": 300,
+        "first_model_seconds": 49.05545074993279,
+        "conflicts": 7793,
+        "status": "TEXT_LIMIT",
+        "models": 1,
+        "certificates": 1,
+        "best_correct": 987,
+        "old4": -2.3423718868919674,
+        "initial_cnf": {
+          "variables": 516589,
+          "clauses": 4062062,
+          "literals": 12085412
+        },
+        "fixed": {
+          "unsupplied_moves": [
+            4,
+            13,
+            19
+          ],
+          "name_slots": 11,
+          "contiguous_text_positions": [
+            43,
+            45,
+            51,
+            44,
+            59,
+            54,
+            52,
+            52,
+            49
+          ],
+          "unknown_text_positions": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "unknown_letters": 0
+        },
+        "timing": {
+          "start": {
+            "utc": "2026-11-20T03:22:20.281078+00:00",
+            "awake_seconds": 3872.265,
+            "remaining_seconds": 8727.735,
+            "free_bytes": 43827200000
+          },
+          "cap": 300,
+          "limit": 1,
+          "arm": "E+P",
+          "watchdog": null,
+          "output": {
+            "path": "results/epfin30_1495_20261120/generated/outputs/diag_sealed_fi1_E+P.json",
+            "bytes": 36497,
+            "sha256": "542801d67d56e98ea69484bb53f359de560c611762005ae09a618078f377bb03"
+          },
+          "log": {
+            "path": "results/epfin30_1495_20261120/generated/outputs/diag_sealed_fi1_E+P.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "returncode": 0,
+          "awake_seconds": 49.7175,
+          "cpu_seconds": 48.197511,
+          "peak_rss_bytes": 1858306048
+        }
+      }
+    },
+    "pilot_fi0": {
+      "E+P": {
+        "time_cap": 300,
+        "first_model_seconds": null,
+        "conflicts": 199963,
+        "status": "CAPPED",
+        "models": 0,
+        "certificates": 0,
+        "best_correct": null,
+        "old4": null,
+        "initial_cnf": {
+          "variables": 533218,
+          "clauses": 4170746,
+          "literals": 12408101
+        },
+        "fixed": {
+          "unsupplied_moves": [],
+          "name_slots": 2,
+          "contiguous_text_positions": [
+            43,
+            45,
+            51,
+            44,
+            59,
+            54,
+            52,
+            52,
+            49
+          ],
+          "unknown_text_positions": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "unknown_letters": 0
+        },
+        "timing": {
+          "start": {
+            "utc": "2026-11-20T03:23:10.033440+00:00",
+            "awake_seconds": 3922.017,
+            "remaining_seconds": 8677.983,
+            "free_bytes": 43417600000
+          },
+          "cap": 300,
+          "limit": 1,
+          "arm": "E+P",
+          "watchdog": null,
+          "output": {
+            "path": "results/epfin30_1495_20261120/generated/outputs/diag_pilot_fi0_E+P.json",
+            "bytes": 6038,
+            "sha256": "4531646e27ddfd4c6a8f7527697dd6ec91be5ec37d104b8418e20009d30cfc4f"
+          },
+          "log": {
+            "path": "results/epfin30_1495_20261120/generated/outputs/diag_pilot_fi0_E+P.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "returncode": 0,
+          "awake_seconds": 299.5648,
+          "cpu_seconds": 293.130198,
+          "peak_rss_bytes": 2316451840
+        }
+      },
+      "E": {
+        "time_cap": 300,
+        "first_model_seconds": null,
+        "conflicts": 201939,
+        "status": "CAPPED",
+        "models": 0,
+        "certificates": 0,
+        "best_correct": null,
+        "old4": null,
+        "initial_cnf": {
+          "variables": 519165,
+          "clauses": 4052036,
+          "literals": 12096770
+        },
+        "fixed": {
+          "unsupplied_moves": [],
+          "name_slots": 2,
+          "contiguous_text_positions": [
+            43,
+            45,
+            51,
+            44,
+            59,
+            54,
+            52,
+            52,
+            49
+          ],
+          "unknown_text_positions": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "unknown_letters": 0
+        },
+        "timing": {
+          "start": {
+            "utc": "2026-11-20T03:28:09.605193+00:00",
+            "awake_seconds": 4221.587,
+            "remaining_seconds": 8378.412,
+            "free_bytes": 39895040000
+          },
+          "cap": 300,
+          "limit": 1,
+          "arm": "E",
+          "watchdog": "time",
+          "output": {
+            "path": "results/epfin30_1495_20261120/generated/outputs/diag_pilot_fi0_E.json",
+            "bytes": 5558,
+            "sha256": "0a4e0479883ac0d3ef74b5433ea0cbf165a63b1b832f4d4d82e66bee68852752"
+          },
+          "log": {
+            "path": "results/epfin30_1495_20261120/generated/outputs/diag_pilot_fi0_E.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "returncode": -9,
+          "awake_seconds": 300.5488,
+          "cpu_seconds": 294.555114,
+          "peak_rss_bytes": 2174140416
+        }
+      }
+    },
+    "pilot_en1": {
+      "E+P": {
+        "time_cap": 600,
+        "first_model_seconds": 482.70301241602283,
+        "conflicts": 272006,
+        "status": "TEXT_LIMIT",
+        "models": 1,
+        "certificates": 1,
+        "best_correct": 996,
+        "old4": -2.5643390667804704,
+        "initial_cnf": {
+          "variables": 554666,
+          "clauses": 4356310,
+          "literals": 12987099
+        },
+        "fixed": {
+          "unsupplied_moves": [],
+          "name_slots": 1,
+          "contiguous_text_positions": [
+            43,
+            45,
+            51,
+            44,
+            59,
+            54,
+            52,
+            52,
+            49
+          ],
+          "unknown_text_positions": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "unknown_letters": 0
+        },
+        "timing": {
+          "start": {
+            "utc": "2026-11-20T03:33:10.161322+00:00",
+            "awake_seconds": 4522.142,
+            "remaining_seconds": 8077.858,
+            "free_bytes": 43827200000
+          },
+          "cap": 600,
+          "limit": 1,
+          "arm": "E+P",
+          "watchdog": null,
+          "output": {
+            "path": "results/epfin30_1495_20261120/generated/outputs/diag_pilot_en1_E+P.json",
+            "bytes": 40271,
+            "sha256": "6103ca2af3cc0936a48faa907bac2c1dd80f1116b0751f351f96a58320d2431b"
+          },
+          "log": {
+            "path": "results/epfin30_1495_20261120/generated/outputs/diag_pilot_en1_E+P.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "returncode": 0,
+          "awake_seconds": 483.5096,
+          "cpu_seconds": 474.560294,
+          "peak_rss_bytes": 2400550912
+        }
+      }
+    }
+  },
+  "reused": [
+    [
+      "pilot_en1",
+      "E",
+      "archived comparator retained for hard awake budget"
+    ]
+  ]
+}

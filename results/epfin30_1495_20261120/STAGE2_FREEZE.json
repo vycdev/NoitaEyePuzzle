@@ -1,0 +1,151 @@
+{
+  "utc": "2026-11-20T03:46:54.936017+00:00",
+  "awake_seconds": 5346.91,
+  "remaining_seconds": 7253.089,
+  "free_bytes": 44646400000,
+  "status": "FROZEN",
+  "cause": "Full-prefix constraint interaction. Removing P recovered the Finnish miss and delayed both contrasts.",
+  "arm": "split",
+  "budget_seconds": 1200,
+  "order": [
+    "pilot_fi0",
+    "sealed_en0",
+    "deck31_fi0",
+    "pilot_en1",
+    "sealed_fi1",
+    "shuffle"
+  ],
+  "alias": {
+    "dev_fi0": "pilot_fi0"
+  },
+  "seal_before_grading": true,
+  "rule": "600 s E+P then 600 s E, with an early stop after exhaustion, UNSAT, or 400 texts. Deduplicate by hash in encounter order and retain the first 400 certificates.",
+  "pass_rule": "Two distinct archived misses must gain a C1 recovery or legal certificate at 1007/1027 or better. Both regression cases must return C1 at 1027/1027. The archived shuffle must have C1 abstention and zero candidates above the frozen old4 cutoff.",
+  "archived_plain_E": {
+    "pilot_fi0": {
+      "source": "STAGE1.json/cases/fi0",
+      "time_cap": 600,
+      "first_model_seconds": 283.36739949998446,
+      "conflicts": 509808,
+      "status": "CAPPED",
+      "models": 1,
+      "certificates": 1,
+      "best_correct": 866,
+      "C1_correct": null,
+      "readable_by_old4": 0,
+      "initial_cnf": {
+        "variables": 519165,
+        "clauses": 4052036,
+        "literals": 12096770
+      }
+    },
+    "sealed_en0": null,
+    "deck31_fi0": null,
+    "pilot_en1": {
+      "source": "STAGE1.json/cases/en1",
+      "time_cap": 600,
+      "first_model_seconds": null,
+      "conflicts": 550800,
+      "status": "CAPPED",
+      "models": 0,
+      "certificates": 0,
+      "best_correct": null,
+      "C1_correct": null,
+      "readable_by_old4": 0,
+      "initial_cnf": {
+        "variables": 538407,
+        "clauses": 4214464,
+        "literals": 12607277
+      }
+    },
+    "sealed_fi1": null,
+    "shuffle": null
+  },
+  "pins": [
+    {
+      "path": "results/epfin30_1495_20261120/STAGE0.json",
+      "bytes": 5443,
+      "sha256": "a08192565ae9999e1fd1131cd6d7c38a5a81662877231745cda5b33b6e96f748"
+    },
+    {
+      "path": "results/epfin30_1495_20261120/STAGE1.json",
+      "bytes": 40260,
+      "sha256": "422c7e598e569457dc0a6dc2c49bfe7170bdb1c55fb45f4176ede86a4f522b19"
+    },
+    {
+      "path": "results/epfin30_1495_20261120/PROPAGATION.json",
+      "bytes": 6558,
+      "sha256": "4e9c836376ba3924184e3880f271b475df74c091e13304fe74f98f42145caac7"
+    },
+    {
+      "path": "results/epfin30_1495_20261120/DIAGNOSIS.json",
+      "bytes": 3956,
+      "sha256": "fdcc977c79d8005a469864f531bcf3bd0c13e8b64341f620de026649e250aa3a"
+    },
+    {
+      "path": "results/epfin30_1495_20261120/PINS.json",
+      "bytes": 8014,
+      "sha256": "3adedae2920853270b856d4f171bf4a1d66199280a7f686c819daf5f66f0c884"
+    },
+    {
+      "path": "results/epfin30_1495_20261120/STAGE1_BASELINES.json",
+      "bytes": 7868,
+      "sha256": "3396a7988570aa5c4770eff262c43b79635c81c08921956907f2c95b6c9e3dad"
+    },
+    {
+      "path": "results/epfin30_1495_20261120/STAGE1_EXTENSION.json",
+      "bytes": 1809,
+      "sha256": "68cb829258809bb5e73ea0cf5da09b20a68ed588db758e4d258ca60f9ee44806"
+    },
+    {
+      "path": "scripts/epf1495_checks.py",
+      "bytes": 8641,
+      "sha256": "b0dfe7a6887465579106c378525ce0dd90b5db4c08100a5b0bf0a5d43899d337"
+    },
+    {
+      "path": "scripts/epf1495_common.py",
+      "bytes": 5340,
+      "sha256": "c97c6e93be2fdea92acae986a983c7fc065c264360299eb0ab4cde284737638f"
+    },
+    {
+      "path": "scripts/epf1495_decide.py",
+      "bytes": 6512,
+      "sha256": "331f8f2bb497e3528db2ba2fbaa428a4fb70b77281c2af0248ddad87566edb03"
+    },
+    {
+      "path": "scripts/epf1495_engine_frozen.py",
+      "bytes": 5715,
+      "sha256": "9ea02cebd7b249083208b65f843087fd1c103f1c826321e0835e603a52b89720"
+    },
+    {
+      "path": "scripts/epf1495_paths.py",
+      "bytes": 6703,
+      "sha256": "20078bc56050ed8a9ea4c5fe73c2ca21c7c1001f1a7115f81d0936dd5c67fd53"
+    },
+    {
+      "path": "scripts/epf1495_paths_frozen.py",
+      "bytes": 7272,
+      "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+    },
+    {
+      "path": "scripts/epf1495_run.py",
+      "bytes": 13462,
+      "sha256": "71ea92c19195f02de5bc9616ebbf55240d82381b2cfe6f0cdd171ec0c0278cdc"
+    },
+    {
+      "path": "scripts/epf1495_stage0.py",
+      "bytes": 3890,
+      "sha256": "38576d3e31d76f953af3f2551abac03917d67486bedc152b8e14db7dbf4423be"
+    },
+    {
+      "path": "scripts/epf1495_stage1.py",
+      "bytes": 3026,
+      "sha256": "1d6e01487bbeebae49b39cddbca3afce331686406e0f5746530c6d0a69629898"
+    },
+    {
+      "path": "scripts/epf1495_worker.py",
+      "bytes": 4238,
+      "sha256": "0dfa7e78a35d0cabc098d50f37a6e390789875270bea955d32a44cf19c27103b"
+    }
+  ]
+}
