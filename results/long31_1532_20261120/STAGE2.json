@@ -1,0 +1,100 @@
+{
+  "accepted_utc": "2026-11-20T21:58:27+00:00",
+  "awake_seconds": 1242.2165196250426,
+  "commit": "ba026ee4dace396b0381787f4a5192b54c5ff16f",
+  "free_bytes": 152371200000,
+  "launcher_before": {
+    "current": "eagersuffix31_1499_20261120",
+    "state": "finished"
+  },
+  "launcher_current": {
+    "accepted": 1795211907,
+    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-long31_1532_20261120",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/lj1532_job.py",
+      "--resume"
+    ],
+    "deadline": 1795341507,
+    "max_hours": 36.0,
+    "name": "long31_1532_20261120",
+    "purpose": "Give the frozen E+P solver hours on the unresolved 29\u201331-card practice texts and their shuffle to measure certificate latency and grade 31-card recovery.",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "step": 1532,
+    "workers": 2
+  },
+  "launcher_state": "running",
+  "publication": {
+    "bytes": 382,
+    "path": "generated/lj1532/request.json",
+    "sha256": "7ded46697618e816b3235cd9f057de1844cff83c0ec97a58ebee1d3c1ac8afb1"
+  },
+  "queue": "results/longjob/generated/REQUEST.json",
+  "remaining_seconds": 7757.783480374957,
+  "request": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/lj1532_job.py",
+      "--resume"
+    ],
+    "max_hours": 36,
+    "name": "long31_1532_20261120",
+    "purpose": "Give the frozen E+P solver hours on the unresolved 29\u201331-card practice texts and their shuffle to measure certificate latency and grade 31-card recovery.",
+    "step": 1532,
+    "workers": 2
+  },
+  "startup_observed_utc": "2026-11-20T21:59:51.239602+00:00",
+  "startup_progress": {
+    "active": {
+      "31_en1": {
+        "attempt": "results/long31_1532_20261120/generated/attempts/31_en1-wti6na34",
+        "awake_seconds": 0.01914633298292756,
+        "cell": {
+          "cap_seconds": 32400,
+          "case": "31_en1",
+          "id": "31_en1"
+        },
+        "current_cutoff_seconds": 32400,
+        "first_certificate_seconds": null,
+        "free_bytes_before": 152371200000,
+        "launched_utc": "2026-11-20T21:59:23.029335+00:00",
+        "peak_rss_bytes": 0,
+        "pid": 55434,
+        "snapshot_certificates": 0
+      },
+      "31_fi0": {
+        "attempt": "results/long31_1532_20261120/generated/attempts/31_fi0-3_7mpebs",
+        "awake_seconds": 0.007553042029030621,
+        "cell": {
+          "cap_seconds": 32400,
+          "case": "31_fi0",
+          "id": "31_fi0"
+        },
+        "current_cutoff_seconds": 32400,
+        "first_certificate_seconds": null,
+        "free_bytes_before": 152371200000,
+        "launched_utc": "2026-11-20T21:59:23.040963+00:00",
+        "peak_rss_bytes": 0,
+        "pid": 55437,
+        "snapshot_certificates": 0
+      }
+    },
+    "finished": [],
+    "pending": [
+      "31_en0",
+      "30_fi0",
+      "30_en0",
+      "29_en0",
+      "31_null"
+    ],
+    "status": "RUNNING",
+    "utc": "2026-11-20T21:59:23.048212+00:00",
+    "workers": 2
+  },
+  "status": "ACCEPTED",
+  "submitted_utc": "2026-11-20T21:55:33.878332+00:00",
+  "utc": "2026-11-20T21:59:16.222373+00:00",
+  "waited_seconds": 222.34246125002392
+}
