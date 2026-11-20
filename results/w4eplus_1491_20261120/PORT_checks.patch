@@ -1,0 +1,184 @@
+--- a/scripts/w4ep1491_checks.py
++++ b/scripts/w4ep1491_checks.py
+@@ -2,0 +3,3 @@
++from functools import cache
++from itertools import combinations, permutations, product
++import json
+@@ -10 +12,0 @@
+-from cl1466_checks import toy_root
+@@ -12,3 +14,4 @@
+-from ds1484_packets import decrypt, encrypt, legal_row, replay
+-from ds1484_checks import banks, brute, signature
+-from es1487_engine import build, decode, solve
++from cl1466_checks import toy_root
++from ds1484_packets import decrypt, encrypt
++from w4c1471_grade import w4_physical
++from w4ep1491_engine import FULL, build, decode, replay_inputs, solve
+@@ -20 +23,45 @@
+-def estimate(entries):
++def legal_row(row, letter, readers, n):
++    return (sorted(row) == list(range(n))
++            and sum(i != j for i, j in enumerate(row)) <= (4 if letter else 0)
++            and all((row[r] + 1) % n != readers[letter] for r in readers))
++
++
++@cache
++def banks(n, readers):
++    # Enumerate every permutation of the moved sites. Keeping only
++    # derangements on those sites makes each full row occur exactly once.
++    sites = tuple(range(n))
++    rows = [sites]
++    for size in (2, 3, 4):
++        for support in combinations(sites, size):
++            for order in permutations(support):
++                if all(i != j for i, j in zip(support, order, strict=True)):
++                    row = list(sites)
++                    for i, j in zip(support, order, strict=True):
++                        row[i] = j
++                    rows.append(tuple(row))
++    return [[row for row in rows if legal_row(row, x, readers, n)]
++            for x in range(len(readers))]
++
++
++def signature(q, moves):
++    return tuple(q), tuple(map(tuple, moves))
++
++
++def brute(case):
++    observed = {}
++    unused = sorted(set(range(case.n)) - set(case.names.values()))
++    slots = sorted(set(range(case.n)) - set(case.names))
++    moves = [([case.moves[x]] if x in case.moves else bank)
++             for x, bank in enumerate(banks(case.n, tuple(case.readers)))]
++    for rest in permutations(unused):
++        mapping = case.names | dict(zip(slots, rest, strict=True))
++        q = [mapping[i] for i in range(case.n)]
++        for rows in product(*moves):
++            text = decrypt(case.ciphertext, q, rows, case.readers, case.crib)
++            if text is not None:
++                observed[signature(q, rows)] = tuple(map(tuple, text))
++    return observed
++
++
++def estimate(entries, arm):
+@@ -23,2 +70,2 @@
+-        case, root = load_case(entry["clause"]["path"]), read(entry["root"]["path"])
+-        full = build(CountOnly(), case, root, "E")
++        case, root = replay_inputs(entry["packet"]["path"], entry["root"]["path"])
++        full = build(CountOnly(), case, root, arm)
+@@ -31 +78 @@
+-    rng = Random(1483007)
++    rng = Random(14910007)
+@@ -61 +108,3 @@
+-                    key, pushes = decode(model, set(solver.get_model()))
++                    key, pushes = decode(model, set(solver.get_model()), arm)
++                    if key is None:
++                        continue
+@@ -87 +136,2 @@
+-            lits.extend(model.letters[edge].get(letter, FALSE) for edge, letter in zip(path[1:], line, strict=True))
++            lits.extend(model.letters[edge].get(letter, FALSE)
++                        for edge, letter in zip(path[1:], line, strict=True) if edge in model.letters)
+@@ -92,2 +142,2 @@
+-def archive(out, label, entry, arm, start_at=0):
+-    case, root = load_case(entry["clause"]["path"]), read(entry["root"]["path"])
++def archive(out, label, entry, arm, cap_per_pool=25):
++    case, root = replay_inputs(entry["packet"]["path"], entry["root"]["path"])
+@@ -95,5 +145,2 @@
+-    records = read(entry["archived_output"]["path"])["certificates"]
+-    assert len(records) in (346, 400)
+-    keys = [truth, *(row["witness"] for row in records)]
+-    assert 0 <= start_at < len(keys)
+-    tested = start_at
++    counts = {}
++    tested = 0
+@@ -104,7 +151,5 @@
+-        for j in range(start_at, len(keys)):
+-            key = keys[j]
+-            replay(case.packet(), key)
+-            # The planted check uses only key assumptions. Archived checks
+-            # also supply the text to test the entire archived assignment.
+-            assert solver.solve(assumptions=assumptions(model, key, bool(j))), (label, j)
+-            found, _ = decode(model, values)
++
++        def check(key, given_text):
++            w4_physical(case.packet(), key, key["plaintext"], case.names, case.moves)
++            assert solver.solve(assumptions=assumptions(model, key, given_text)), (label, tested)
++            found, _ = decode(model, values, arm)
+@@ -112,5 +156,0 @@
+-            tested += 1
+-            if j % 25 == 0:
+-                write(out, dict(status="RUNNING", label=label, tested=tested))
+-    return dict(status="PASS", label=label, resumed_after=start_at, planted="SAT", archive_sat=tested - 1,
+-                exact_messages=tested * 9, replay_rejections=0, cnf=model.formula.counts())
+@@ -117,0 +158,17 @@
++        check(truth, False)
++        for spec in entry["archive_checks"]:
++            path = Path(spec["path"])
++            if path.suffix == ".jsonl":
++                with path.open() as stream:
++                    rows = [json.loads(line) for line in stream if line.strip()]
++            else:
++                rows = read(path)["certificates"]
++            rows = rows[:cap_per_pool]
++            for row in rows:
++                assert text_hash(row["witness"]["plaintext"]) == row["text_sha256"]
++                check(row["witness"], True)
++                tested += 1
++            counts[str(path)] = len(rows)
++        write(out, dict(status="PASS", label=label, planted="SAT", archive_sat=tested, pools=counts,
++                        exact_messages=(tested + 1) * 9, replay_rejections=0,
++                        cnf=model.formula.counts()))
+@@ -119 +176,2 @@
+-def find_wrong(case, truth, donor):
++
++def find_wrong(case, truth, donor, arm):
+@@ -126 +184 @@
+-    for attempt in range(6000):
++    for attempt in range(24_000):
+@@ -131,2 +189 @@
+-            if attempt % 2:
+-                c = b
++            shape = attempt % 4
+@@ -134 +191,5 @@
+-            row[c], row[d] = row[d], row[c]
++            if shape:
++                c = b if shape in (1, 3) else c
++                row[c], row[d] = row[d], row[c]
++            if shape == 3:
++                row[b], row[d] = row[d], row[b]
+@@ -138,0 +200 @@
++        start = 0 if arm == FULL else 4
+@@ -140 +202 @@
+-                case.ciphertext, truth["q"], moves, case.readers, case.crib) is None:
++                case.ciphertext[start:], truth["q"], moves, case.readers, case.crib[start:]) is None:
+@@ -146 +208 @@
+-    case = load_case(entry["clause"]["path"])
++    case = load_case(entry["packet"]["path"])
+@@ -148 +210,3 @@
+-    bad, letter, attempt = find_wrong(case, truth, donor)
++    bad, letter, attempt = find_wrong(case, truth, donor, arm)
++    # Pin every other row and the deck. Broad root domains let the trial
++    # row reach the formula even when the native root would prune an arc.
+@@ -156 +220 @@
+-        key, _ = decode(model, set(solver.get_model()))
++        key, _ = decode(model, set(solver.get_model()), arm)
+@@ -157,0 +222,2 @@
++        # A needed arc may already be pruned at root. Choose a replacement
++        # whose arcs remain represented so CaDiCaL tests the full key.
+@@ -160,0 +227 @@
++                original_row=truth["T"][letter], replacement_row=bad["T"][letter],
+@@ -169 +236 @@
+-        result = estimate(entries)
++        result = estimate(entries, *extra)
+@@ -171 +238 @@
+-        result = toys(out, load_case(entries["en0"]["clause"]["path"]), *extra)
++        result = toys(out, load_case(entries["A_en"]["packet"]["path"]), *extra)
+@@ -173,2 +240,3 @@
+-        label, arm, *restart = extra
+-        result = archive(out, label, entries[label], arm, int(restart[0]) if restart else 0)
++        label, arm = extra
++        archive(out, label, entries[label], arm)
++        sys.exit(0)
+@@ -177 +245 @@
+-        result = wrong(entries["en0"], entries["en1"], *extra)
++        result = wrong(entries[extra[1]], entries[extra[2]], extra[0])

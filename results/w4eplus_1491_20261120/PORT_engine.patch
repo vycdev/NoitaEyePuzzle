@@ -1,0 +1,108 @@
+--- a/scripts/w4ep1491_engine.py
++++ b/scripts/w4ep1491_engine.py
+@@ -1 +1 @@
+-"""Fully materialize the compact L1249 formula before synthetic puzzle search."""
++"""Eager deck transport and prefix card paths for synthetic W4 puzzles."""
+@@ -9,2 +8,0 @@
+-from dc1483_lean import compact_layout
+-from ds1484_packets import replay
+@@ -13,0 +12,3 @@
++from w4c1471_grade import w4_physical
++from w4l1473_engine import ladder_layout
++from w4r1482_paths import add_prefix_paths
+@@ -14,0 +16,2 @@
++FULL = "E+P"
++LATE = "E5-9+P"
+@@ -15,0 +19,5 @@
++
++def replay_inputs(packet, root):
++    return load_case(packet), read(root)
++
++
+@@ -19,10 +27 @@
+-    if arm == "E2":
+-        # Keep each round's next 16 positions together across all messages.
+-        block = 16
+-        paths = encoding.paths
+-        for start in range(0, max(len(p) - 1 for p in paths), block):
+-            for path in paths:
+-                end = min(start + block, len(path) - 1)
+-                if end > start:
+-                    encoding.extend(path[start:end + 1], end - start)
+-    else:
++    if arm == FULL:
+@@ -30 +29,7 @@
+-    assert all(edge in encoding.letters for path in encoding.paths for edge in path[1:])
++        assert all(edge in encoding.letters for path in encoding.paths for edge in path[1:])
++    else:
++        assert arm == LATE
++        for i, (crib, path) in enumerate(zip(encoding.case.crib, encoding.paths, strict=True)):
++            anchored = max((j + 1 for j, letter in enumerate(crib) if letter is not None),
++                           default=0)
++            encoding.extend(path, len(crib) if i >= 4 else min(len(crib), anchored + 1))
+@@ -34 +39 @@
+-    encoding_type, arguments, _, _, _ = compact_layout("adaptive", case, root)
++    encoding_type, arguments, _, _, _ = ladder_layout("C", "adaptive", case, root)
+@@ -38,3 +43 @@
+-    if arm == "E+P":
+-        from w4r1482_paths import add_prefix_paths
+-        add_prefix_paths(encoding, root)
++    add_prefix_paths(encoding, root)
+@@ -44,2 +47,2 @@
+-def decode(encoding, values):
+-    """Read the already-constrained text from the model and audit it independently."""
++def decode(encoding, values, arm=FULL):
++    """Cross-check constrained reads against independent physical replay."""
+@@ -47,2 +50,10 @@
+-    text = [[next(letter for letter, lit in encoding.letters[edge].items() if lit in values)
+-             for edge in path[1:]] for path in encoding.paths]
++    if arm == FULL:
++        text = [[next(letter for letter, lit in encoding.letters[edge].items() if lit in values)
++                 for edge in path[1:]] for path in encoding.paths]
++    else:
++        text, failures = encoding.trace(key, pushes, values)
++        if failures:
++            for path, index, prefix, glyph in failures:
++                encoding.extend(path, index + 1)
++                encoding.explain(key, pushes, path, index, prefix, glyph)
++            return None, None
+@@ -50,3 +61 @@
+-    replay(encoding.case.packet(), key)
+-    assert all(key["q"][i] == glyph for i, glyph in encoding.case.names.items())
+-    assert all(key["T"][i] == row for i, row in encoding.case.moves.items())
++    w4_physical(encoding.case.packet(), key, text, encoding.case.names, encoding.case.moves)
+@@ -57 +66 @@
+-    assert arm in {"E", "E2", "E+P"}
++    assert arm in {FULL, LATE}
+@@ -75 +84 @@
+-        models = rejections = 0
++        models = rejections = partial_rejections = duplicates = 0
+@@ -88 +97,2 @@
+-            assert not encoding.deferred
++            if arm == FULL:
++                assert not encoding.deferred
+@@ -96 +106,2 @@
+-                               replay_rejections=rejections, certificates=certificates))
++                               replay_rejections=rejections, partial_rejections=partial_rejections,
++                               duplicate_text_models=duplicates, certificates=certificates))
+@@ -110 +121 @@
+-                    key, _ = decode(encoding, model)
++                    key, pushes = decode(encoding, model, arm)
+@@ -115,0 +127,5 @@
++                if key is None:
++                    partial_rejections += 1
++                    if awake() - last >= 4:
++                        snapshot()
++                    continue
+@@ -117 +133,7 @@
+-                assert encoding.text_key(text) not in encoding.blocked
++                if encoding.text_key(text) in encoding.blocked:
++                    assert arm == LATE
++                    duplicates += 1
++                    encoding.refine_duplicate(text, key, pushes, model)
++                    if awake() - last >= 4:
++                        snapshot()
++                    continue
+@@ -133 +155 @@
+-    solve(load_case(packet), read(root), Path(output), float(deadline), int(limit), started, float(invoked), arm)
++    solve(*replay_inputs(packet, root), Path(output), float(deadline), int(limit), started, float(invoked), arm)
