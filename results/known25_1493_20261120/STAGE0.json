@@ -1,0 +1,830 @@
+{
+  "utc": "2026-11-20T02:36:10.744723+00:00",
+  "awake_seconds": 2449.7349542910233,
+  "remaining_seconds": 11950.265039667021,
+  "free_bytes": 47923200000,
+  "status": "PASS",
+  "results": {
+    "toys": {
+      "status": "PASS",
+      "engines": [
+        "lazy",
+        "eager"
+      ],
+      "cases": [
+        {
+          "trial": 0,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 1,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 2,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 3,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 4,
+          "texts": 3
+        },
+        {
+          "trial": 4,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 5,
+          "lengths": [
+            5,
+            10
+          ],
+          "prefixes": [
+            2,
+            4
+          ],
+          "keys": 4,
+          "texts": 4
+        },
+        {
+          "trial": 6,
+          "lengths": [
+            10,
+            15
+          ],
+          "prefixes": [
+            4,
+            6
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 7,
+          "lengths": [
+            10,
+            15
+          ],
+          "prefixes": [
+            4,
+            6
+          ],
+          "keys": 2,
+          "texts": 2
+        },
+        {
+          "trial": 8,
+          "lengths": [
+            10,
+            15
+          ],
+          "prefixes": [
+            4,
+            6
+          ],
+          "keys": 1,
+          "texts": 1
+        },
+        {
+          "trial": 9,
+          "lengths": [
+            10,
+            15
+          ],
+          "prefixes": [
+            4,
+            6
+          ],
+          "keys": 1,
+          "texts": 1
+        }
+      ]
+    },
+    "wrong": {
+      "status": "PASS",
+      "label": "dev_EN_a",
+      "letter": 16,
+      "attempt": 41,
+      "keeps_all_known_reads": true,
+      "planted": "SAT",
+      "wrong_legal_row": "UNSAT",
+      "alternative_row": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        15,
+        14,
+        17,
+        19,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "exact_messages": 9,
+      "cnf": {
+        "variables": 45257,
+        "clauses": 319091,
+        "literals": 910285
+      }
+    },
+    "planted_dev_EN_a_lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 638803,
+        "clauses": 4043629,
+        "literals": 10324218
+      }
+    },
+    "planted_dev_EN_a_eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 534018,
+        "clauses": 4182113,
+        "literals": 12426307
+      }
+    },
+    "planted_dev_fi0_lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 589789,
+        "clauses": 3605735,
+        "literals": 9157284
+      }
+    },
+    "planted_dev_fi0_eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 526333,
+        "clauses": 4121622,
+        "literals": 12246328
+      }
+    },
+    "planted_dev_EN_c_lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 669548,
+        "clauses": 3862462,
+        "literals": 9690599
+      }
+    },
+    "planted_dev_EN_c_eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 527828,
+        "clauses": 4093370,
+        "literals": 12150423
+      }
+    },
+    "planted_opened_fi0_lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 1,
+        "clauses": 1,
+        "literals": 1
+      },
+      "singleton_key_root": true
+    },
+    "planted_opened_fi0_eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 1,
+        "clauses": 1,
+        "literals": 1
+      },
+      "singleton_key_root": true
+    },
+    "planted_dev_en1_lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 1,
+        "clauses": 1,
+        "literals": 1
+      },
+      "singleton_key_root": true
+    },
+    "planted_dev_en1_eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 1,
+        "clauses": 1,
+        "literals": 1
+      },
+      "singleton_key_root": true
+    },
+    "planted_opened_fi1_lazy": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 1,
+        "clauses": 1,
+        "literals": 1
+      },
+      "singleton_key_root": true
+    },
+    "planted_opened_fi1_eager": {
+      "status": "SAT",
+      "messages": 9,
+      "cnf": {
+        "variables": 1,
+        "clauses": 1,
+        "literals": 1
+      },
+      "singleton_key_root": true
+    },
+    "archive": {
+      "status": "PASS",
+      "certificates": 20,
+      "exact_messages": 180,
+      "hashes": [
+        "21ebebd2022ae73adb733c4335ca66bc6abde5180550cf869f82a7093e117d5d",
+        "9b59a71ce7fc63e58dd144c6b1f43733c7befa8684b267313fd796e1ddb914c9",
+        "be0f7f184572689eecafd036290a059915635579e1996f2a6985de92fad9a28c",
+        "44655a6ef47af02bb2ce18fe3bd033e24f7ecee9e05fe64b3db5151dba0e1c76",
+        "e2664a0880fbb6486f6f6f884fb45ae60f1271b70dfd9ee592b76537b58d1d67",
+        "558c9f5e6e2d50d76334d2e7e212e2934957d49ad7dd1cf6a3ed9fd60120f8c9",
+        "9575ea38ff89311336919e40f661afa2f78ab97fa082e6f4420fc24ec24638de",
+        "3d6bc2bf4c53582460e19d1b24418a41224cfb052793fcf472edd0069448f253",
+        "5c0098a4e37c9fffa0ad582686446ef6d820f41aec31b08fc0ef7fc000629f8a",
+        "0c0f7482e0d5dd15fdb00bb6ac579376a6ccd1ca4a90f23daa7d27e70f394de3",
+        "54d00d05d1e4126d43d21a5768615216bfa8f5603d9905735bd784cb9dd5768a",
+        "debdf9f621d4fb8310897f006d9819bdfa76fc35d68732bf3c2397d041172ab9",
+        "8e872954fd38c9c76de1a3979320cf0a713986a5b7c5e2f7c7b4832cc43ef986",
+        "492670bcf4c0021dda4e8c4bafb175f47f797c9ce2d5bf5050e8918cbf6867d1",
+        "492ea554b096b3bf9d6c24b6da46bc8572d6eb8e250c248b040acc26d7ca294f",
+        "f928d304f279ffa5bb5aadefc7c6de87ac5efe1c58b7b95d28d6e32172122e17",
+        "aabf9b51b597e9f9c53253460fc7bab6e906b2e845e0fbd1d435d8b4809263a5",
+        "4c6d10867518f36b888c57466c19a4e970548c7cb882cb2a623b16cf24411383",
+        "99e546e5e43390fb5a77fd3f75aaa00e6e3a418891fe938ee2217909a67d05b0",
+        "060612ffe07b28ab91e44e9acafe08bd42216d8620e1e73ca2406b2cf4203670"
+      ]
+    }
+  },
+  "timing": {
+    "toys": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "toys",
+        "generated/kn25_1493/outputs/toys.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json"
+      ],
+      "launched_utc": "2026-11-20T02:21:40.436632+00:00",
+      "free_bytes_before": 48742400000,
+      "budget_seconds": 120,
+      "awake_seconds": 19.17154541693162,
+      "watchdog": null,
+      "peak_rss_bytes": 125779968,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 8.676159,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/toys.rss.json",
+        "bytes": 818,
+        "sha256": "b94a387f725bf11a55a3805b0a5b99e57d4a978f37381e68e1449fadb3213219"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/toys.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "wrong": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "wrong",
+        "generated/kn25_1493/outputs/wrong.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json"
+      ],
+      "launched_utc": "2026-11-20T02:21:40.443180+00:00",
+      "free_bytes_before": 48742400000,
+      "budget_seconds": 200,
+      "awake_seconds": 20.10756599996239,
+      "watchdog": null,
+      "peak_rss_bytes": 226689024,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 9.171244,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/wrong.rss.json",
+        "bytes": 818,
+        "sha256": "9d22682afc51ab76d7118a33a0bac34d90299267bf93bdc997da7e6ed2f4d9f0"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/wrong.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_dev_EN_a_lazy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_dev_EN_a_lazy.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "dev_EN_a",
+        "lazy"
+      ],
+      "launched_utc": "2026-11-20T02:21:59.612690+00:00",
+      "free_bytes_before": 48742400000,
+      "budget_seconds": 120,
+      "awake_seconds": 68.3424890000606,
+      "watchdog": null,
+      "peak_rss_bytes": 779747328,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 32.929285,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_dev_EN_a_lazy.rss.json",
+        "bytes": 2926,
+        "sha256": "7ca9f69547e616ac0947a17b4ef826bf180159e889183ae2c7215bc5fd9fef9b"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_dev_EN_a_lazy.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_dev_EN_a_eager": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_dev_EN_a_eager.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "dev_EN_a",
+        "eager"
+      ],
+      "launched_utc": "2026-11-20T02:22:00.557454+00:00",
+      "free_bytes_before": 48742400000,
+      "budget_seconds": 120,
+      "awake_seconds": 68.29555095802061,
+      "watchdog": null,
+      "peak_rss_bytes": 1408188416,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 33.214522,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_dev_EN_a_eager.rss.json",
+        "bytes": 2968,
+        "sha256": "f180dad2edcba5d8c536dcd013a9ecfe737c91219d5091488cd7ced2d1fd77fa"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_dev_EN_a_eager.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_dev_fi0_lazy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_dev_fi0_lazy.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "dev_fi0",
+        "lazy"
+      ],
+      "launched_utc": "2026-11-20T02:23:07.961195+00:00",
+      "free_bytes_before": 48742400000,
+      "budget_seconds": 120,
+      "awake_seconds": 78.82871525001246,
+      "watchdog": null,
+      "peak_rss_bytes": 749928448,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 29.290902,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_dev_fi0_lazy.rss.json",
+        "bytes": 3459,
+        "sha256": "428864f1ca66284ffdef8ba5de13ca1173c85e5be3d78f8da06ec3e58e09b19e"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_dev_fi0_lazy.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_dev_fi0_eager": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_dev_fi0_eager.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "dev_fi0",
+        "eager"
+      ],
+      "launched_utc": "2026-11-20T02:23:08.860825+00:00",
+      "free_bytes_before": 48742400000,
+      "budget_seconds": 120,
+      "awake_seconds": 91.92181512503885,
+      "watchdog": null,
+      "peak_rss_bytes": 1560100864,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 35.300615,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_dev_fi0_eager.rss.json",
+        "bytes": 4104,
+        "sha256": "b6b6f4706bd4e0421c94b476f2f28c5104f8e01aae16555e424a199b63e86621"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_dev_fi0_eager.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_dev_EN_c_lazy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_dev_EN_c_lazy.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "dev_EN_c",
+        "lazy"
+      ],
+      "launched_utc": "2026-11-20T02:24:26.812148+00:00",
+      "free_bytes_before": 48742400000,
+      "budget_seconds": 120,
+      "awake_seconds": 85.26863891701214,
+      "watchdog": null,
+      "peak_rss_bytes": 781484032,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 30.780543,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_dev_EN_c_lazy.rss.json",
+        "bytes": 3717,
+        "sha256": "61064fbe9eda65127d60dd7021b63c9a2fe2fad2542e8742f91a1841bc1ebd57"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_dev_EN_c_lazy.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_dev_EN_c_eager": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_dev_EN_c_eager.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "dev_EN_c",
+        "eager"
+      ],
+      "launched_utc": "2026-11-20T02:24:40.818839+00:00",
+      "free_bytes_before": 48742400000,
+      "budget_seconds": 120,
+      "awake_seconds": 91.91055829194374,
+      "watchdog": null,
+      "peak_rss_bytes": 1335296000,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 33.029454,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_dev_EN_c_eager.rss.json",
+        "bytes": 4002,
+        "sha256": "4a704db5f1802005009490ff8685d653e53ddd91ffc84a64dd1a7d2cd2d3d528"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_dev_EN_c_eager.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_opened_fi0_lazy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_opened_fi0_lazy_singleton.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "opened_fi0",
+        "lazy",
+        "singleton"
+      ],
+      "launched_utc": "2026-11-20T02:32:43.561916+00:00",
+      "free_bytes_before": 48332800000,
+      "budget_seconds": 125,
+      "awake_seconds": 52.044805165962316,
+      "watchdog": null,
+      "peak_rss_bytes": 122322944,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 6.880313,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_opened_fi0_lazy_singleton.rss.json",
+        "bytes": 2140,
+        "sha256": "15c5f40c00ce6909cd2221c99af40891e197cf60959ff2231b533c045f1d124e"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_opened_fi0_lazy_singleton.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_opened_fi0_eager": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_opened_fi0_eager_singleton.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "opened_fi0",
+        "eager",
+        "singleton"
+      ],
+      "launched_utc": "2026-11-20T02:32:43.610241+00:00",
+      "free_bytes_before": 48332800000,
+      "budget_seconds": 125,
+      "awake_seconds": 52.93319420795888,
+      "watchdog": null,
+      "peak_rss_bytes": 122994688,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 6.939605,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_opened_fi0_eager_singleton.rss.json",
+        "bytes": 2181,
+        "sha256": "3c32db3c24a4616c396cb3e0b6c0ecb2b4a630e591898e18ad0c2303bc2524ec"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_opened_fi0_eager_singleton.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_dev_en1_lazy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_dev_en1_lazy_singleton.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "dev_en1",
+        "lazy",
+        "singleton"
+      ],
+      "launched_utc": "2026-11-20T02:33:35.644182+00:00",
+      "free_bytes_before": 48332800000,
+      "budget_seconds": 125,
+      "awake_seconds": 29.795399333001114,
+      "watchdog": null,
+      "peak_rss_bytes": 122454016,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 6.714563999999999,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_dev_en1_lazy_singleton.rss.json",
+        "bytes": 1205,
+        "sha256": "8d452fb96b44ec85926f0550124106469a62a11d2123ea974f9efca362ff2b58"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_dev_en1_lazy_singleton.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_dev_en1_eager": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_dev_en1_eager_singleton.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "dev_en1",
+        "eager",
+        "singleton"
+      ],
+      "launched_utc": "2026-11-20T02:33:36.682178+00:00",
+      "free_bytes_before": 48332800000,
+      "budget_seconds": 125,
+      "awake_seconds": 30.44279512495268,
+      "watchdog": null,
+      "peak_rss_bytes": 122961920,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 6.733763,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_dev_en1_eager_singleton.rss.json",
+        "bytes": 1212,
+        "sha256": "939502ebe8c7ffe7cc0f5d3267b861a88e855cce6cebf78c5e3b2875dc746e8e"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_dev_en1_eager_singleton.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_opened_fi1_lazy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_opened_fi1_lazy_singleton.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "opened_fi1",
+        "lazy",
+        "singleton"
+      ],
+      "launched_utc": "2026-11-20T02:34:05.569322+00:00",
+      "free_bytes_before": 48332800000,
+      "budget_seconds": 125,
+      "awake_seconds": 57.61139541701414,
+      "watchdog": null,
+      "peak_rss_bytes": 122552320,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 7.0216460000000005,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_opened_fi1_lazy_singleton.rss.json",
+        "bytes": 2344,
+        "sha256": "b32bc5abf02800cef245914f4e9f98de021680c158178bad52393f7ed6a3e5b7"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_opened_fi1_lazy_singleton.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_opened_fi1_eager": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "plant",
+        "generated/kn25_1493/outputs/planted_opened_fi1_eager_singleton.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "opened_fi1",
+        "eager",
+        "singleton"
+      ],
+      "launched_utc": "2026-11-20T02:34:07.143818+00:00",
+      "free_bytes_before": 48332800000,
+      "budget_seconds": 125,
+      "awake_seconds": 56.25949233304709,
+      "watchdog": null,
+      "peak_rss_bytes": 123043840,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 7.066788,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/planted_opened_fi1_eager_singleton.rss.json",
+        "bytes": 2293,
+        "sha256": "c52e869190cea06a463ac83cc4893d8843bc0b1941fdddeb4fe36de10027815d"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/planted_opened_fi1_eager_singleton.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "archive_retry": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/kn25_1493_checks.py",
+        "archive",
+        "generated/kn25_1493/outputs/archive_retry.json",
+        "results/known25_1493_20261120/CONTROL_INPUTS.json",
+        "20"
+      ],
+      "launched_utc": "2026-11-20T02:35:56.630529+00:00",
+      "free_bytes_before": 47923200000,
+      "budget_seconds": 95,
+      "awake_seconds": 14.104729374987073,
+      "watchdog": null,
+      "peak_rss_bytes": 135200768,
+      "returncode": 0,
+      "reaped": true,
+      "first_lazy_model_upper_seconds": null,
+      "cpu_seconds": 6.8157369999999995,
+      "rss_trace": {
+        "path": "generated/kn25_1493/outputs/archive_retry.rss.json",
+        "bytes": 618,
+        "sha256": "01954e770ea8ebeff3405e65d2acc417c02f1d599874d06a89b5c1ad62d0cb5d"
+      },
+      "log": {
+        "path": "generated/kn25_1493/outputs/archive_retry.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "largest": {
+    "lazy": [
+      3718085322,
+      "opened_fi1"
+    ],
+    "eager": [
+      2527375258,
+      "dev_EN_a"
+    ]
+  },
+  "first_checks_exact_messages": 108,
+  "archived_samples": 20
+}
