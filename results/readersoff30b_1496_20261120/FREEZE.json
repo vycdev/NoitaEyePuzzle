@@ -1,0 +1,215 @@
+{
+  "utc": "2026-11-20T03:36:37.695842+00:00",
+  "awake_seconds": 932.9976553749293,
+  "remaining_seconds": 11667.002096208045,
+  "free_bytes": 43827200000,
+  "status": "FROZEN",
+  "qualification": {
+    "path": "results/readersoff30b_1496_20261120/STAGE0_CHECKS.json",
+    "bytes": 24400,
+    "sha256": "9d68888dcf9f4ad779bbcd34bfa2cf7576cdaaf72ea7e9a508f95ec4b270dd5f"
+  },
+  "sources": {
+    "path": "results/readersoff30b_1496_20261120/SOURCES.json",
+    "bytes": 19219,
+    "sha256": "1722381263f7639340a2bf56c5b74fc7e7d08e1a2654855e97cdbc138e5674b7"
+  },
+  "inherited_freeze": {
+    "path": "results/readersoff30_1492_20261120/FREEZE.json",
+    "bytes": 12374,
+    "sha256": "01d1522286751d47af508713ace93513f7dc616bf342358f2a41bbca7808e419"
+  },
+  "code": [
+    {
+      "path": "scripts/ro30b_1496_checks.py",
+      "bytes": 4152,
+      "sha256": "d9223228b450cff5c8c19d74d9a20dea55ff539a97f6279b0af3853d59264cc2"
+    },
+    {
+      "path": "scripts/ro30b_1496_common.py",
+      "bytes": 6329,
+      "sha256": "cae4ef84b353a01696e6506d9630d4ae0ee0431df7f0908ccec2124d55435b95"
+    },
+    {
+      "path": "scripts/ro30b_1496_run.py",
+      "bytes": 22564,
+      "sha256": "266d1b0dd906a008e7788a2a7f33d9d5d78f47b87fc216a48f981945648d070a"
+    },
+    {
+      "path": "scripts/ro30b_1496_sources.py",
+      "bytes": 7910,
+      "sha256": "78655f132160546955d9e90d1ad941fa75eca3582a134b8b36c38a1658a7fb9f"
+    }
+  ],
+  "assets": [
+    {
+      "path": "results/readersoff30b_1496_20261120/generated/build/root_export",
+      "bytes": 461544,
+      "sha256": "754fbafcb78d1cf190383e89aefe109b6cfecd2c724135058f9dde928c796a75"
+    },
+    {
+      "path": "results/readersoff30b_1496_20261120/generated/build/prop1458",
+      "bytes": 265176,
+      "sha256": "365c52c962b3f3dea7e1feefca4c7be40198458a60d188805f96fe136d9b4ce0"
+    },
+    {
+      "path": "results/readersoff30b_1496_20261120/generated/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "results/readersoff30b_1496_20261120/generated/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "results/readersoff30b_1496_20261120/generated/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "results/readersoff30b_1496_20261120/generated/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "family": {
+    "path": "results/readersoff30_1492_20261120/FAMILY.json",
+    "bytes": 14249,
+    "sha256": "3862bc16a101be050896cbb1eeed783b2cbae7df5fa20f767f805f03626a0a21"
+  },
+  "framing": {
+    "law": "L1249",
+    "cards": 30,
+    "alphabet": 27,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "known": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ],
+    "known_count": 449,
+    "total": 1027,
+    "legal_layouts": [
+      "stride-01",
+      "floor-00",
+      "floor-03-rev"
+    ],
+    "candidate_layouts": 26
+  },
+  "prerequisite_source_pins": [
+    {
+      "path": "results/freshgate716c_1412_20261118/GENERATION_FREEZE.json",
+      "bytes": 3626,
+      "sha256": "92e1b7f2bb940a87f5d2155a3980d22f222c84c4969e770348bb6a6a55946d00"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 5666,
+      "path": "scripts/tq1283_model.py",
+      "sha256": "9d0ce43dee2fb31d7298e5f7312d6811cfc84d7746b31e4b0b3bac043a0dedf1"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 14474,
+      "path": "scripts/ln1350_run.py",
+      "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+    },
+    {
+      "bytes": 20937,
+      "path": "scripts/bm1365_run.py",
+      "sha256": "a4b3f93c71fa3df930bd4c66335a5a14242b73e7335b2fab030913b6c5d49189"
+    },
+    {
+      "bytes": 24813,
+      "path": "scripts/fg1389_run.py",
+      "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+    },
+    {
+      "bytes": 15957,
+      "path": "scripts/fg1412_sources.py",
+      "sha256": "a5c76a644b7604030a77149d28f323c5b37a19b3f8f13e31aa913be966b0ac76"
+    },
+    {
+      "bytes": 16459,
+      "path": "scripts/fg1389_sources.py",
+      "sha256": "5fb4c7cebb0f237e3adca5cfecd339b786c69c407f296866e6dcf4015bd2b4e4"
+    }
+  ],
+  "seeds": {
+    "development": {
+      "layout": 149630716,
+      "draws": 149630717,
+      "shuffle": 149630718
+    },
+    "fresh_sha256": "3ba944e4c739a8c64030badf0e2e65b662668a50bf2e5b9fe9d5597ad388792a"
+  },
+  "layout_draw": "For each cohort independently, append one uniform draw from FAMILY legal order to the three legal layouts and shuffle this list in place with the same Random instance. Assign in order en0, en1, fi0, fi1. Draw seeds and the layout seed are separate.",
+  "source_rule": "Four distinct reserved English and four distinct reserved Finnish works, by title and edition aliases and digests against current tracked historical source metadata. Finnish editions are printed after 1870 for modern orthography.",
+  "shuffle": "Use the 1475 suffix shuffle of en0, preserving each known prefix, suffix histogram and no adjacent repeats. Replay all nine shuffle draws independently.",
+  "comparisons": "The supplied-layout comparison uses the identical true-layout search when already run, scoring just that layout. It runs separately only if not already run.",
+  "solver": "Run the unmodified 1492 refuter on all 26 layouts. Run pinned E+P on every survivor.",
+  "selectors": {
+    "chain": [
+      "C1",
+      "C2",
+      "U"
+    ],
+    "original": [
+      "C1",
+      "C2"
+    ],
+    "U": "Exactly one distinct independently replayed text in the union. All survivors must be exhausted or UNSAT, with an in-budget UNSAT after text blocking on at least one survivor. Capped, omitted or text-limited survivors disallow U."
+  },
+  "verdict": {
+    "passing_plants": 3,
+    "plants": 4,
+    "correct": 1007,
+    "equivalence": "Selected key is legal and independently re-encrypts all nine messages. For a proved singleton the return must additionally be exact.",
+    "null": "No return is silent. If any selector returns a text, review every distinct return's concealed suffixes before grading the plants. Count any coherent English passage of five consecutive words, or ambiguous readability, as a null failure. Ignore the supplied prefix.",
+    "requirement": "Every retained layout receives the frozen search. A planted return is counted if it meets the threshold in budget."
+  },
+  "budget": {
+    "workers": 2,
+    "peak_bytes": 4294967296,
+    "minimum_free_bytes": 6442450944,
+    "overall_awake_seconds": 12600,
+    "survivor_awake_seconds": 1200,
+    "survivor_texts": 400,
+    "root_seconds": 90,
+    "prefix_prop_seconds": 12,
+    "prefix_clause_seconds": 35,
+    "fresh_handoff_below_seconds": 6000
+  },
+  "separation": "Generator writes published synthetic solver inputs and answer digests. Only the seed stays in the evaluator directory. Solver children receive only their inputs. Grade regenerates answers after the published output seal. Same local user.",
+  "versions": {
+    "python": "3.12.15",
+    "python_sat": "1.9.dev17",
+    "numpy": "2.5.4"
+  },
+  "synthetic_only": true
+}
