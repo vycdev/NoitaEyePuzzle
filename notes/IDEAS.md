@@ -1,3 +1,24 @@
+## Daily summary — November 20, 2026, step 1523
+
+We tested four new practice puzzles with two-fifths of the letters known and the reading positions hidden.
+Two searches produced no possible answers that could reproduce the encoded messages.
+The other two searches came within eighteen and eleven letters of the originals, and the method declined to choose either answer.
+The shuffled control returned no text, and the method made no wrong picks.
+The test fell short of the required three recoveries.
+
+## Step 1523 · FRESHRW25
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1523-SEAL-CHECK | Verify the 1521 freeze and locked evaluator, then test the frozen solver against seven-card brute force before starting the fresh panel. | PASS. 125 dependency hashes and all packet commitments matched, zero prior fresh calls, 192/192 toy comparisons. |
+| 1523-FRESH-GATE | Run the frozen readers-withheld handoff and require three legal 98%-accurate picks and a silent shuffle. | FAIL, 0/4. EN0 and FI0 search misses with empty pools. EN1 and FI1 selection misses at best 1,009 and 1,016 of 1,027. Zero wrong picks, no text over the frozen readability floor, and a silent shuffle. All 726 pins correct. The frozen grader flagged EN1's lazy arm as incomplete after a 4 GiB memory stop. |
+
+| Law | Readers | Cards | Known | Sealed fresh result | Budget per retained layout |
+|---|---|---:|---|---|---|
+| L1249 | From F, withheld | 29 | 2/5 (410/1,027) | FAIL, 0/4 qualifying picks | 1,200 awake seconds and 400 texts per original arm, plus 900 seconds and 2,000 texts for pinned eager search |
+
+[Report](FRESHRW25_20261120.md) · [Receipts](../results/freshrw25_1523_20261120/)
+
 ## Daily summary — November 20, 2026, step 1521
 
 We fixed the hidden letters that earlier candidates agreed on and searched again.
@@ -32478,3 +32499,24 @@ Three ways to choose hidden letters rescued neither archived practice stall in 9
 | 1519-ORDER-PILOT / Tier 1 | A structural order rescues an archived stall and C1 selects a legal text with at least 1,007 correct letters. | Run reverse, most-hidden-message-first, and repeated-window-first orders on German 1, then English 1, at 900 seconds and 400 texts each. | NOTHING · 0/2 rescues, 221 legal texts, best 946 German and 981 English, six C1 abstentions. Portfolio, no-harm, and shuffle gated off. |
 
 [Report](STALLORDER29_20261120.md) · [Receipts](../results/stallorder29_1519_20261120/)
+
+<!-- FOLDED_step1520_IDEAS_ROWS -->
+<!-- Original notes/pending/step1520_IDEAS_ROWS.md · 6f385653417f44980ff139d46e6c09267899ec7d · SHA-256 5b60671584d62717f2f59d6b2fa29458c111b56a541cfaf2313516b85abbf6f5 -->
+## Step 1520 · KNOWN718
+
+With 400 letters known, the frozen two-engine method recovered readable practice text on three of four opened plants and three of four fresh plants. Both shuffles yielded no certified text, and every letter difference in the fresh picks was covered by a key that re-encrypted all nine messages exactly.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1520 | 1 | The 7/18 wrapper preserves the 29-card L1249 floor-reader puzzle encodings. Check both engines on seven-card toys, all four supplied keys and a legal wrong row. | CORRECTNESS PASS. 20 engine-toy matches, 8 supplied-key SAT checks with exact replay, all nine shorter prefixes strict, and a legal wrong row rejected after matching all 400 known reads. | Pinned 1493 engine blobs and assets. | [Stage 0](../results/known718_1520_20261120/STAGE0.json) |
+| 2026-11-20 | 1520 | 1 | The frozen 1498 lazy and E+P union with C1 passes at 7/18 known, 400/1,027 letters. | PASS. Opened 3/4 with zero wrong picks. Sealed fresh 3/4 with picks 1,027, 1,018 and 1,027 and nine certified residuals. Both shuffles silent. Search misses on opened EN0 and fresh EN1. | 1,200 awake seconds, 400 texts and 4 GiB watchdog per engine and case. | [Report](KNOWN718_20261120.md) |
+
+<!-- FOLDED_step1524_IDEAS_ROWS -->
+<!-- Original notes/pending/step1524_IDEAS_ROWS.md · 8ca92cc32c92ca24a7f4555b04629f967589d71f · SHA-256 a7d09303d69a3ab1a8d20bc4b709e213132ff81121d13fe9228d5b2bed6efbb5 -->
+## Step 1524 · KNOWN1334
+
+The 13/34 formula gives 393 known letters, but messages 4 and 8 keep the same prefix lengths as at 7/18. The required framing check stopped the run before search, so the development and fresh panels yielded no recovery evidence.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1524 | 1 | The frozen 1498 union and 1514 abstention repair can reach 3/4 on 29-card L1249 floor-reader plants at 13/34 known. First verify that every rounded prefix is shorter than at 7/18. | UNCLEAR for recovery. Framing failed at 7/9 strict prefixes despite matching all 393 letters. A strict reduction on all messages permits at most 391. Zero solver children. Shuffle and fresh panel unrun. | No search time spent. Planned 1,200 awake s and 400 texts per union arm, 900 s and 2,000 texts for pinned E+P. | [Report](KNOWN1334_20261120.md) |
