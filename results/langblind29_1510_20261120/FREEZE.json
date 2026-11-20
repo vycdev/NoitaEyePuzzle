@@ -1,0 +1,721 @@
+{
+  "utc": "2026-11-20T09:41:50.374203+00:00",
+  "awake_seconds": 847.371,
+  "remaining_seconds": 11752.629,
+  "free_bytes": 29532160000,
+  "status": "FROZEN_BEFORE_FRESH_WORK_SELECTION",
+  "primary": "U",
+  "cutoff": -3.5,
+  "grid": [
+    -8.0,
+    -7.95,
+    -7.9,
+    -7.85,
+    -7.8,
+    -7.75,
+    -7.7,
+    -7.65,
+    -7.6,
+    -7.55,
+    -7.5,
+    -7.45,
+    -7.4,
+    -7.35,
+    -7.3,
+    -7.25,
+    -7.2,
+    -7.15,
+    -7.1,
+    -7.05,
+    -7.0,
+    -6.95,
+    -6.9,
+    -6.85,
+    -6.8,
+    -6.75,
+    -6.7,
+    -6.65,
+    -6.6,
+    -6.55,
+    -6.5,
+    -6.45,
+    -6.4,
+    -6.35,
+    -6.3,
+    -6.25,
+    -6.2,
+    -6.15,
+    -6.1,
+    -6.05,
+    -6.0,
+    -5.95,
+    -5.9,
+    -5.85,
+    -5.8,
+    -5.75,
+    -5.7,
+    -5.65,
+    -5.6,
+    -5.55,
+    -5.5,
+    -5.45,
+    -5.4,
+    -5.35,
+    -5.3,
+    -5.25,
+    -5.2,
+    -5.15,
+    -5.1,
+    -5.05,
+    -5.0,
+    -4.95,
+    -4.9,
+    -4.85,
+    -4.8,
+    -4.75,
+    -4.7,
+    -4.65,
+    -4.6,
+    -4.55,
+    -4.5,
+    -4.45,
+    -4.4,
+    -4.35,
+    -4.3,
+    -4.25,
+    -4.2,
+    -4.15,
+    -4.1,
+    -4.05,
+    -4.0,
+    -3.95,
+    -3.9,
+    -3.85,
+    -3.8,
+    -3.75,
+    -3.7,
+    -3.65,
+    -3.6,
+    -3.55,
+    -3.5,
+    -3.45,
+    -3.4,
+    -3.35,
+    -3.3,
+    -3.25,
+    -3.2,
+    -3.15,
+    -3.1,
+    -3.05,
+    -3.0,
+    -2.95,
+    -2.9,
+    -2.85,
+    -2.8,
+    -2.75,
+    -2.7,
+    -2.65,
+    -2.6,
+    -2.55,
+    -2.5,
+    -2.45,
+    -2.4,
+    -2.35,
+    -2.3,
+    -2.25,
+    -2.2,
+    -2.15,
+    -2.1,
+    -2.05,
+    -2.0,
+    -1.95,
+    -1.9,
+    -1.85,
+    -1.8,
+    -1.75,
+    -1.7,
+    -1.65,
+    -1.6,
+    -1.55,
+    -1.5,
+    -1.45,
+    -1.4,
+    -1.35,
+    -1.3,
+    -1.25,
+    -1.2,
+    -1.15,
+    -1.1,
+    -1.05,
+    -1.0,
+    -0.95,
+    -0.9,
+    -0.85,
+    -0.8,
+    -0.75,
+    -0.7,
+    -0.65,
+    -0.6,
+    -0.55,
+    -0.5,
+    -0.45,
+    -0.4,
+    -0.35,
+    -0.3,
+    -0.25,
+    -0.2,
+    -0.15,
+    -0.1,
+    -0.05,
+    0.0
+  ],
+  "c_cutoff": 0.9152726606273607,
+  "m_table": {
+    "path": "generated/lb1510/S_m.bin",
+    "bytes": 119206296,
+    "sha256": "7ab4f3c31b07d1a6e2845d7152ff22d9e9d359276775791c88e2d706fd805d32"
+  },
+  "training": {
+    "path": "results/langblind29_1510_20261120/TRAINING.json",
+    "bytes": 35984,
+    "sha256": "a97582eb0d3ef8ed24919f1d307963453d399720ddb206ede8c8017a121dee04"
+  },
+  "training_rule": "Exact 40,000 a-z letters per work after skipping 1,000 folded symbols; spaces included in the table. Pool counts over works, no crossing. Step 1370 recurrence with concentration 10 and unigram alpha 0.1. Float64 natural log.",
+  "m_rule": "Rank the full eligible deduplicated pool by mean hidden-position log probability, with preceding crib context and message resets. Original encounter order breaks ties. Pick leader at or above cutoff. Lowest fixed grid cut with zero M wrong full picks and no M truth-removed or shuffle picks.",
+  "u_rule": "Apply each pinned C1 independently and M independently. Pick if at least one nominates and all nominees have identical text, otherwise abstain.",
+  "archive_rule": "Qualify U with zero full wrong picks, zero shuffle picks and zero new truth-removed picks. The 1495 1006-letter pick is tolerated only if C1 alone makes it. Otherwise use A. C1 retains the archived watchdog admission behavior. M uses the physical pool.",
+  "report_A": "Step 1505 A, same text from both C1 tables or sole C1 nominee.",
+  "report_C": "Step 1505 C, leave-one-message-out three-gram with its fixed archived cutoff.",
+  "languages_withheld": true,
+  "plant_languages": [
+    "German",
+    "Swedish",
+    "German",
+    "Swedish"
+  ],
+  "framing": {
+    "cards": 29,
+    "known_characters": 449,
+    "known_fraction": "7/16",
+    "known_prefixes": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ],
+    "law": "L1249",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "moves": "unknown except structural identity row0",
+    "names": "blank",
+    "null": "Same known-prefix-preserving suffix shuffle as1378 null_en0",
+    "readers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "source_requirement": "Two English and two Finnish unused, alias-checked public works; same source and framing protocol as1378; complete prior-work inventory required"
+  },
+  "case_order": [
+    "shuffle",
+    "p0",
+    "p1",
+    "p2",
+    "p3"
+  ],
+  "seed": "Random 256-bit seed. Branch = SHA256(seed || ASCII label), big endian, per pinned generator.",
+  "eligibility": "All physically replayed E+P texts within 900 s, at most 400, with 4 GiB peak limit. Discard memory-watchdog or faulty outputs. Time cutoff keeps completed in-budget snapshots. No language assets enter search.",
+  "shuffle": "Pinned 1507 suffix shuffle of first German plant, same prefixes and suffix multisets.",
+  "gate": "Primary at least 1007/1027 in at least 3 of 4 plants; each residual ciphertext-equivalent; one legal key re-encrypts all nine messages; zero wrong primary picks; shuffle abstains and no certificate crosses either legacy four-gram readability floor.",
+  "far": "After grading, begin if at least 1800 awake s remain. One exact 1507 query against the planted text at hidden Hamming distance strictly above 40 per plant; 300 s cap.",
+  "limits": {
+    "worker_count": 1,
+    "awake_seconds": 12600,
+    "root_seconds": 60,
+    "search_seconds": 900,
+    "search_engine_deadline_offset": 899,
+    "texts": 400,
+    "far_seconds": 300,
+    "far_radius": 40,
+    "disk_floor_gib": 6,
+    "rss_gib": 4
+  },
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.4",
+    "pysat": "1.9.dev17"
+  },
+  "stage0": {
+    "path": "results/langblind29_1510_20261120/STAGE0.json",
+    "bytes": 3216,
+    "sha256": "b3e701d3548e6b984afee9456c876bf7e67b437c64c38ee3c5b894edde02cc89"
+  },
+  "archive": {
+    "path": "results/langblind29_1510_20261120/STAGE1.json",
+    "bytes": 113777,
+    "sha256": "e90ff547d719dc29916ee4f678acd4f05bc492364157a7055520dfd34c02b907"
+  },
+  "inherited_freeze": {
+    "path": "results/proofblind_1507_20261120/FREEZE.json",
+    "bytes": 18479,
+    "sha256": "ec69acbc1bc3669d25840c2362d8966fda1d00f6ba5d25fb5bc36923467441b2"
+  },
+  "inherited_inputs": [
+    {
+      "path": "results/proofsel_1474_20261119/FREEZE.json",
+      "bytes": 4847,
+      "sha256": "8a09ce6d6be991904258239b60717bc48b20026ec7c032a8f4ff3ce7c13fe687"
+    },
+    {
+      "path": "results/proofsel_1474_20261119/PINS.json",
+      "bytes": 3657,
+      "sha256": "68c4c715dbfee3d42012ede6231cc2b6b084ba1659e3365ada30ae9494c9528d"
+    },
+    {
+      "path": "results/langoff_1505_20261120/FREEZE.json",
+      "bytes": 6632,
+      "sha256": "f504bccd5247dc5c6b57dcbd0fece97016dd2b7f512255fb413e09651b46254b"
+    },
+    {
+      "path": "results/langoff_1505_20261120/STAGE1.json",
+      "bytes": 152902,
+      "sha256": "856ae0636c7741abc247defd0b2436e221451ecdb8ad4f793aa6cd6a8e971350"
+    },
+    {
+      "path": "results/eagersuffix30_1487_20261120/GATE_FREEZE.json",
+      "bytes": 15343,
+      "sha256": "c580bfbd4663c88ce7ce69b4c71123170dd2c63fdd9533aeb462516ba3cabb09"
+    },
+    {
+      "path": "results/freshgate716c_1412_20261118/GENERATION_FREEZE.json",
+      "bytes": 3626,
+      "sha256": "92e1b7f2bb940a87f5d2155a3980d22f222c84c4969e770348bb6a6a55946d00"
+    },
+    {
+      "path": "results/known25_1493_20261120/FREEZE.json",
+      "bytes": 15201,
+      "sha256": "f94fe9ff959ff73057fef8604212793401e18f455dd3e208da1999bee8d351e7"
+    },
+    {
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "bytes": 1231,
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    {
+      "path": "results/proofblind_1507_20261120/STAGE0.json",
+      "bytes": 27215,
+      "sha256": "4649c352e8318ed8b996bf3cf8c8446d1bed96c346a5eb15845b3f6ed4591831"
+    },
+    {
+      "bytes": 7429,
+      "path": "scripts/pf1474_common.py",
+      "sha256": "fcd7f372fa856b387436811d6cbfcff7efa74f5c0f4cc60b527488b3d9bd81a1"
+    },
+    {
+      "bytes": 1407,
+      "path": "scripts/pf1474_archives.py",
+      "sha256": "f5631a6054312bba8297f055331efcff04810798bb16a4dc9b3d572529f9af60"
+    },
+    {
+      "bytes": 6472,
+      "path": "scripts/pf1474_engine.py",
+      "sha256": "81cf7772c0a9a4831a64dacfbf58d5a6be63ed9dcd0233983dcec3e7e9822868"
+    },
+    {
+      "bytes": 4790,
+      "path": "scripts/pf1474_stage1.py",
+      "sha256": "808d261c14cc70142172ac0a86531e908d8a08399f3d7e512193747429d9924b"
+    },
+    {
+      "bytes": 4050,
+      "path": "scripts/pf1474_toys.py",
+      "sha256": "5569d6d8440e1bb8bc60cb2dcfaf98e3240606a83525448c6e8c60c0c9fdb382"
+    },
+    {
+      "bytes": 10311,
+      "path": "scripts/pf1474_select.py",
+      "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+    },
+    {
+      "bytes": 8352,
+      "path": "scripts/pf1474_pilot.py",
+      "sha256": "1df02098140874f4d03b6289a6e8a392d3964261ca5fca7bb3b462fad479d8b9"
+    },
+    {
+      "bytes": 4560,
+      "path": "scripts/lf1458_grade.py",
+      "sha256": "df24eea4b3d7da0efa8d1894c09e6e50117f0beb98fa6ca0b7afb45a450812bd"
+    },
+    {
+      "bytes": 6102,
+      "path": "scripts/ld1460_grade.py",
+      "sha256": "2810ff101138eaac4db0589ce7410c8f6b08c1bcb24509a71b86f232abccafb5"
+    },
+    {
+      "path": "scripts/lr1434_score.py",
+      "bytes": 3339,
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "bytes": 5982,
+      "path": "scripts/rv1454_grade.py",
+      "sha256": "aa3838ea05e3c2b9912ec3a8a484deb0705688407f8710ee2d2d08251025efe7"
+    },
+    {
+      "path": "scripts/lo1505_common.py",
+      "bytes": 6881,
+      "sha256": "b91f25a3c382c0574f066541c54b9303d518820c0eb871c3d1e5fbe36e64a6c9"
+    },
+    {
+      "path": "scripts/lo1505_archive.py",
+      "bytes": 16136,
+      "sha256": "907d09ce1fd5bdece7f6d04a3e4f2852ba58e96f114c7a75ab6799a3cfa8f5c3"
+    },
+    {
+      "path": "scripts/lo1505_run.py",
+      "bytes": 24320,
+      "sha256": "4abab446d3472edec68823f7fb0b524d54546db5ff00e341e96e194904d0ca86"
+    },
+    {
+      "path": "scripts/lo1505_plants.py",
+      "bytes": 15572,
+      "sha256": "db27bf441014da83e17675c63669b89140ef5b6e67c2af784c084619410248f8"
+    },
+    {
+      "path": "scripts/es1487_gate.py",
+      "bytes": 16761,
+      "sha256": "c2a110dd4d27ed22aa370ccdcf0f67cc8551154910a6e7b7c2e284d021c05bfb"
+    },
+    {
+      "path": "scripts/es1487_run.py",
+      "bytes": 14483,
+      "sha256": "c527a6450849a8ed9df4a65efa1b63caff3f6ab4178f21ef20bb39b8e4d68b3c"
+    },
+    {
+      "path": "scripts/es1487_engine.py",
+      "bytes": 5708,
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "path": "scripts/es1487_watch.py",
+      "bytes": 6850,
+      "sha256": "a533e20ea26abbe79e97b222cf05d22c06e3a351cabd67abb40b90ff1cc25825"
+    },
+    {
+      "path": "scripts/cl1466_lean.py",
+      "bytes": 13063,
+      "sha256": "7982ec084a512354d644dc212e8c216db4301480795256017f38e7351ddb82d4"
+    },
+    {
+      "path": "scripts/cl1466_engine.py",
+      "bytes": 1211,
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "path": "scripts/cs1464_engine.py",
+      "bytes": 11129,
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "path": "scripts/cg1426_pool.py",
+      "bytes": 20246,
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "path": "scripts/sc1409_replay_sat.py",
+      "bytes": 19846,
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "path": "scripts/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "scripts/sc1409_replay_io.py",
+      "bytes": 5193,
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "path": "scripts/nm1399_run.py",
+      "bytes": 29838,
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "path": "scripts/tt1298_search.cpp",
+      "bytes": 11632,
+      "sha256": "683e8fe92335ae1e4ec8974b5efd2d430df69aa75801b583c8f057f233dc1828"
+    },
+    {
+      "path": "scripts/pf1451_pool.py",
+      "bytes": 17429,
+      "sha256": "8b616fc2991a87eabac4a0a7b9b05f766a80f775dc42de842e7a06f50578ef76"
+    },
+    {
+      "path": "scripts/bt1440_run.py",
+      "bytes": 19175,
+      "sha256": "e2d0711b3a9db929281921bf6ed2c5f59ba81693cb128171de580f972172148c"
+    },
+    {
+      "path": "scripts/cn1420_stages.py",
+      "bytes": 36922,
+      "sha256": "f4c9574bcbf1afce0a1601c6e5bce0e5cf529b98e3ff27abb0bee849f84a96a7"
+    },
+    {
+      "path": "scripts/lb1394_common.py",
+      "bytes": 8299,
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "path": "scripts/dc1483_engine.py",
+      "bytes": 5570,
+      "sha256": "969ce1125560ce3840f0009ccb64b395e2eb88c896e2a16a7ce6686c12d7d381"
+    },
+    {
+      "path": "scripts/dc1483_lean.py",
+      "bytes": 13124,
+      "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+    },
+    {
+      "path": "scripts/tq1283_common.py",
+      "bytes": 6435,
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "path": "scripts/fg1389_run.py",
+      "bytes": 24813,
+      "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+    },
+    {
+      "path": "scripts/mc1383_run.py",
+      "bytes": 33211,
+      "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+    },
+    {
+      "path": "scripts/bp1400_run.py",
+      "bytes": 24825,
+      "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+    },
+    {
+      "path": "scripts/gd1404_guard.py",
+      "bytes": 2974,
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "path": "scripts/kn25_1493_lazy.py",
+      "bytes": 20246,
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "path": "scripts/kn25_1493_eager.py",
+      "bytes": 5708,
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cl1466/root_export",
+      "bytes": 461544,
+      "sha256": "754fbafcb78d1cf190383e89aefe109b6cfecd2c724135058f9dde928c796a75"
+    },
+    {
+      "path": "generated/dc1483/root_export",
+      "bytes": 444808,
+      "sha256": "87e90f38ff2bc333f7faacc57eac0ae3c42cac3a3644f224ebf9d3b8dcecfd3f"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "engine": {
+    "path": "scripts/es1487_engine.py",
+    "bytes": 5708,
+    "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+  },
+  "solver_dependencies": [
+    {
+      "path": "scripts/es1487_engine.py",
+      "bytes": 5708,
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "path": "scripts/dc1483_lean.py",
+      "bytes": 13124,
+      "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+    },
+    {
+      "path": "scripts/w4r1482_paths.py",
+      "bytes": 7272,
+      "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+    },
+    {
+      "path": "scripts/cl1466_engine.py",
+      "bytes": 1211,
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "path": "scripts/cs1464_engine.py",
+      "bytes": 11129,
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "path": "scripts/cg1426_pool.py",
+      "bytes": 20246,
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "path": "scripts/sc1409_replay_sat.py",
+      "bytes": 19846,
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "path": "scripts/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "scripts/sc1409_replay_io.py",
+      "bytes": 5193,
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "path": "scripts/ds1484_packets.py",
+      "bytes": 4144,
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    {
+      "path": "scripts/ds1484_watch.py",
+      "bytes": 6739,
+      "sha256": "977a6171df0efb9832d0c8e5e2f61e819a24f1dfdf5b85867db6fbe3f2ffa6ee"
+    },
+    {
+      "path": "scripts/nm1399_run.py",
+      "bytes": 29838,
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "path": "scripts/lb1394_common.py",
+      "bytes": 8299,
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "path": "scripts/cn1420_run.py",
+      "bytes": 9449,
+      "sha256": "ed476c1a92e7ec881e6e070d18e24f74db4045268ae5c27f795fe6209c861a89"
+    }
+  ],
+  "roots": {
+    "search": {
+      "path": "generated/dc1483/root_export",
+      "bytes": 444808,
+      "sha256": "87e90f38ff2bc333f7faacc57eac0ae3c42cac3a3644f224ebf9d3b8dcecfd3f"
+    },
+    "proof": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cl1466/root_export",
+      "bytes": 461544,
+      "sha256": "754fbafcb78d1cf190383e89aefe109b6cfecd2c724135058f9dde928c796a75"
+    }
+  },
+  "code": [
+    {
+      "path": "scripts/lb1510_run.py",
+      "bytes": 5450,
+      "sha256": "4c53f4443d64ae5e44318cfbf691eb805d55176e0ca61883be4e906d79f92eba"
+    },
+    {
+      "path": "scripts/lb1510_archive.py",
+      "bytes": 6868,
+      "sha256": "cd3f4bbb09383419854a77f3fb53416adce65813f8a04e131fdbffcfc519c67a"
+    },
+    {
+      "path": "scripts/lb1510_sources.py",
+      "bytes": 12085,
+      "sha256": "46348f64e372dcad16e6d050dda6a331b5259879a3cd74886a55e68a9728a4fa"
+    },
+    {
+      "path": "scripts/lb1510_select.py",
+      "bytes": 2185,
+      "sha256": "fe138e7e98de54151b32d59f6d8dfec789f0fbc89de13b8c1cead8c3bf0d056c"
+    },
+    {
+      "path": "scripts/lb1510_panel.py",
+      "bytes": 19466,
+      "sha256": "658c7bd9dc5cc1dd35e749f4bebadda608d77127a8c9f9c2e72f27793bd1eb21"
+    }
+  ]
+}
