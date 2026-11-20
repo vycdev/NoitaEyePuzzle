@@ -21,6 +21,31 @@ The stop rule kept the larger panels and the fresh test closed, so the benchmark
 [Report](EPLUS38_20261120.md) · [Receipts](../results/eplus38_1490_20261120/)
 <!-- END_EPLUS38_1490 -->
 
+<!-- BEGIN_FOLDED_STEP_1491 -->
+## Step 1491 · November 20, 2026
+
+Encoding every read upfront gave five legal candidates on one synthetic English puzzle, with 852 of 1,027 characters correct at best, and gave none on the other. C1 abstained on both, so the panel, shuffle solve and fresh gate were skipped.
+
+| Date / step / tier | Hypothesis and test | Result | Receipt |
+| --- | --- | --- | --- |
+| 2026-11-20 / 1491 / Tier 1 | Eager routing of all nine messages with the full W4 move bank and prefix card paths should improve late English recovery. Count the formula, check exactness and run the two frozen pilots. | NOTHING for the continuation rule. 12 toy sets matched, 6 planted keys and 66 archived certificates were SAT, and a prefix-compatible wrong row was UNSAT. A_en 852/1,027, new_en_C1 0 certificates, C1 abstained twice. | [W4EPLUS](W4EPLUS_20261120.md) |
+
+| Date | Step | Solver | Move law and framing | Known | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-20 | 1491 | E+P, frozen C1 | W4, supplied floor readers, 29 cards, unknown names | 7/16, 449/1,027 | 0/2 C1 returns in the pilot. Panel and fresh validation skipped. | 600 awake seconds and 400 texts per pilot, two workers, 4 GiB RSS watchdog per child |
+<!-- END_FOLDED_STEP_1491 -->
+
+<!-- BEGIN_FOLDED_STEP_1489 -->
+## Step 1489 · POOLFIX716
+
+Archived pools contained exact readable synthetic English and Finnish, and the new fixed-letter checks matched brute force on 24 toy puzzles. Only one of five English pools had enough correct agreement and candidate coverage, so the beam pilot, development panel and fresh gate stayed closed.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | --- | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1489 | 1 | Add transient letter assumptions to the pinned W4 card-path solver and compare the resulting key sets with brute force. | CORRECTNESS PASS. 24 toys, 267 legal keys, 24 successful core releases, 27 archived message replays, supplied key SAT and legal wrong row UNSAT. | Two timed children, one at a time, 4 GiB watchdog per child. | [Stage 0](../results/poolfix716_1489_20261120/STAGE0.json) |
+| 2026-11-20 | 1489 | 1 | Test whether distinct W4 certificates at 29 cards, supplied floor readers and 7/16 known support fixed letters and contested-letter candidates. | NOTHING for the pool power cut. Uniform and weighted votes each qualified 1/5 English. C_en weighted calibration 306/307 and coverage 226/271. Both Finnish C1 returns exact, historical shuffle C1 abstained, pilot and panel unrun. | Archived pools, zero new searches during grading, power decision at 531.1 awake seconds. | [Stage 1](../results/poolfix716_1489_20261120/STAGE1.json) |
+<!-- END_FOLDED_STEP_1489 -->
+
 ## Daily summary — November 19, 2026, step 1485
 
 We tested a practice puzzle solver that guesses a hidden letter before choosing detailed card moves.

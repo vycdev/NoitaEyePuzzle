@@ -1,0 +1,310 @@
+{
+  "utc": "2026-11-20T01:59:34.198612+00:00",
+  "awake_seconds": 682.307961500017,
+  "remaining_seconds": 13717.692023916054,
+  "free_bytes": 52428800000,
+  "status": "PASS",
+  "exact_count_parity": {
+    "stride-01": {
+      "cnf": {
+        "variables": 553248,
+        "clauses": 4346267,
+        "literals": 12974895
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 69013,
+          "clauses": 176328,
+          "literals": 449019
+        },
+        "prefix_deck": {
+          "variables": 46207,
+          "clauses": 20130,
+          "literals": 100644
+        },
+        "prefix_transport": {
+          "variables": 52165,
+          "clauses": 917010,
+          "literals": 2913334
+        },
+        "move_factorization": {
+          "variables": 14810,
+          "clauses": 229906,
+          "literals": 563923
+        },
+        "suffix_transport": {
+          "variables": 184300,
+          "clauses": 1725635,
+          "literals": 5521245
+        },
+        "emissions": {
+          "variables": 30634,
+          "clauses": 123114,
+          "literals": 260678
+        },
+        "suffix_route": {
+          "variables": 138836,
+          "clauses": 985508,
+          "literals": 2690232
+        },
+        "w4r_prefix_links": {
+          "variables": 17283,
+          "clauses": 168508,
+          "literals": 475564
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 128,
+          "literals": 256
+        }
+      },
+      "topology": {
+        "prefix_decks": 321,
+        "prefix_states": 332,
+        "prefix_links": 320,
+        "compact_swap_links": 881,
+        "compact_direct_links": 16,
+        "emissions": 918,
+        "suffix_links": 577,
+        "mux_routes": 569,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1011,
+        "w4r_two_step_anchors": 33
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ro30_1492_checks.py",
+          "estimate",
+          "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/outputs/size_parity_stride-01.json",
+          "results/readersoff30_1492_20261120/generated/inputs/sizing/stride-01/packet.json",
+          "results/readersoff30_1492_20261120/generated/inputs/sizing/stride-01/root.json"
+        ],
+        "launched_utc": "2026-11-20T01:58:39.892116+00:00",
+        "free_bytes_before": 52428800000,
+        "budget_seconds": 180,
+        "awake_seconds": 18.486490875016898,
+        "watchdog": null,
+        "peak_rss_bytes": 174342144,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 17.624975000000003,
+        "rss_trace": {
+          "path": "results/readersoff30_1492_20261120/generated/outputs/size_parity_stride-01.rss.json",
+          "bytes": 780,
+          "sha256": "37578b80c61070af716cbad1a6031b0385323a1d9de570a956a4022827ce15df"
+        },
+        "log": {
+          "path": "results/readersoff30_1492_20261120/generated/outputs/size_parity_stride-01.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "floor-03-rev": {
+      "cnf": {
+        "variables": 550063,
+        "clauses": 4270412,
+        "literals": 12712562
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 71083,
+          "clauses": 181529,
+          "literals": 461907
+        },
+        "prefix_deck": {
+          "variables": 45935,
+          "clauses": 21696,
+          "literals": 108480
+        },
+        "prefix_transport": {
+          "variables": 45535,
+          "clauses": 811610,
+          "literals": 2563465
+        },
+        "move_factorization": {
+          "variables": 14833,
+          "clauses": 233262,
+          "literals": 570854
+        },
+        "suffix_transport": {
+          "variables": 184470,
+          "clauses": 1728185,
+          "literals": 5529695
+        },
+        "emissions": {
+          "variables": 30634,
+          "clauses": 123114,
+          "literals": 260678
+        },
+        "suffix_route": {
+          "variables": 138836,
+          "clauses": 985508,
+          "literals": 2690232
+        },
+        "w4r_prefix_links": {
+          "variables": 18737,
+          "clauses": 185466,
+          "literals": 527167
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 42,
+          "literals": 84
+        }
+      },
+      "topology": {
+        "prefix_decks": 321,
+        "prefix_states": 332,
+        "prefix_links": 320,
+        "compact_swap_links": 843,
+        "compact_direct_links": 54,
+        "emissions": 918,
+        "suffix_links": 577,
+        "mux_routes": 569,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1096,
+        "w4r_two_step_anchors": 13
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ro30_1492_checks.py",
+          "estimate",
+          "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/outputs/size_parity_floor-03-rev.json",
+          "results/readersoff30_1492_20261120/generated/inputs/sizing/floor-03-rev/packet.json",
+          "results/readersoff30_1492_20261120/generated/inputs/sizing/floor-03-rev/root.json"
+        ],
+        "launched_utc": "2026-11-20T01:58:58.383331+00:00",
+        "free_bytes_before": 52428800000,
+        "budget_seconds": 180,
+        "awake_seconds": 17.991079958039336,
+        "watchdog": null,
+        "peak_rss_bytes": 176816128,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 17.591181,
+        "rss_trace": {
+          "path": "results/readersoff30_1492_20261120/generated/outputs/size_parity_floor-03-rev.rss.json",
+          "bytes": 775,
+          "sha256": "6985ae6c003c38d1c47cce5fbfbd83134411e6041822e4539110ef8668bf5a73"
+        },
+        "log": {
+          "path": "results/readersoff30_1492_20261120/generated/outputs/size_parity_floor-03-rev.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "floor-00": {
+      "cnf": {
+        "variables": 551987,
+        "clauses": 4340954,
+        "literals": 12955183
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 67927,
+          "clauses": 173579,
+          "literals": 440990
+        },
+        "prefix_deck": {
+          "variables": 45605,
+          "clauses": 21827,
+          "literals": 109103
+        },
+        "prefix_transport": {
+          "variables": 52675,
+          "clauses": 920640,
+          "literals": 2921745
+        },
+        "move_factorization": {
+          "variables": 14768,
+          "clauses": 228727,
+          "literals": 561296
+        },
+        "suffix_transport": {
+          "variables": 184640,
+          "clauses": 1730820,
+          "literals": 5538420
+        },
+        "emissions": {
+          "variables": 30634,
+          "clauses": 123114,
+          "literals": 260678
+        },
+        "suffix_route": {
+          "variables": 138836,
+          "clauses": 985508,
+          "literals": 2690232
+        },
+        "w4r_prefix_links": {
+          "variables": 16902,
+          "clauses": 156677,
+          "literals": 432595
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 62,
+          "literals": 124
+        }
+      },
+      "topology": {
+        "prefix_decks": 321,
+        "prefix_states": 332,
+        "prefix_links": 320,
+        "compact_swap_links": 886,
+        "compact_direct_links": 11,
+        "emissions": 918,
+        "suffix_links": 577,
+        "mux_routes": 569,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1064,
+        "w4r_two_step_anchors": 30
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ro30_1492_checks.py",
+          "estimate",
+          "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/outputs/size_parity_floor-00.json",
+          "results/readersoff30_1492_20261120/generated/inputs/sizing/floor-00/packet.json",
+          "results/readersoff30_1492_20261120/generated/inputs/sizing/floor-00/root.json"
+        ],
+        "launched_utc": "2026-11-20T01:59:16.378684+00:00",
+        "free_bytes_before": 52428800000,
+        "budget_seconds": 180,
+        "awake_seconds": 17.816108500002883,
+        "watchdog": null,
+        "peak_rss_bytes": 164069376,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 17.303679000000002,
+        "rss_trace": {
+          "path": "results/readersoff30_1492_20261120/generated/outputs/size_parity_floor-00.rss.json",
+          "bytes": 778,
+          "sha256": "a8fc5f5f13910057936e2dd680727c89a0e9c6ed01a2b539f076c14d478efde2"
+        },
+        "log": {
+          "path": "results/readersoff30_1492_20261120/generated/outputs/size_parity_floor-00.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "corrective_change": "After a required read has no available site, the E+P port can complete an already contradictory formula without calling the empty routing mux."
+}

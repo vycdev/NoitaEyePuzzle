@@ -1,0 +1,1054 @@
+--- b06879a83b24d2484e07ba5718fd71852a42fd75:scripts/es1487_engine.py
++++ scripts/ro30_1492_engine.py
+@@ -9 +9 @@
+-from dc1483_lean import compact_layout
++from dc1483_lean import CompactPool, compact_layout
+@@ -13 +13,12 @@
+-from sc1409_sat import FixedValues, SEED
++from sc1409_sat import Deck, FixedValues, SEED
++
++
++
++class ReaderCheckedPool(CompactPool):
++    def suffix_transport(self, edge, choices):
++        if choices:
++            return super().suffix_transport(edge, choices)
++        # The required read has already emitted an empty exactly-one clause.
++        # Supply a placeholder for later reads so construction can report UNSAT.
++        self.decks[edge] = Deck(self.formula, self.n)
++        self.topology["impossible_suffix_links"] += 1
+@@ -34,0 +46 @@
++    assert encoding_type is CompactPool
+@@ -36 +48 @@
+-    encoding = encoding_type(formula, case, root, *arguments)
++    encoding = ReaderCheckedPool(formula, case, root, *arguments)
+--- b06879a83b24d2484e07ba5718fd71852a42fd75:scripts/es1487_run.py
++++ scripts/ro30_1492_run.py
+@@ -1 +1 @@
+-"""Run the eager-suffix comparison and record compact, synthetic-only receipts."""
++"""Run the timed, synthetic 30-card family F reader-withheld trial."""
+@@ -2,0 +3,2 @@
++from difflib import unified_diff
++from importlib.metadata import version
+@@ -3,0 +6 @@
++from random import Random
+@@ -7,34 +10,313 @@
+-from es1487_watch import GIB, Job, OUT, PYTHON, WORK, checkpoint, initialize_clock, setup, supervise
+-
+-from cl1466_engine import load_case
+-from ds1484_packets import replay
+-from lr1434_score import Model, select
+-from sc1409_replay_io import pin, read, text_hash, verify, write
+-
+-SOURCE = Path("results/deckstep30_1484_20261119")
+-REVISION = "9f5c8239c"
+-PANEL = ("en0", "en1", "fi0", "fi1", "null")
+-THRESHOLDS = Path("results/deckclause_1483_20261119/PINS.json")
+-MINIMUM = 1007
+-CAP_TEXT = 400
+-
+-
+-def output(label):
+-    return WORK / "outputs" / f"{label}.json"
+-
+-
+-def batch(jobs):
+-    def lane(queue):
+-        for job in queue:
+-            print("Starting", job.name, flush=True)
+-            yield job
+-
+-    queues = [jobs[i::2] for i in range(min(len(jobs), 2))]
+-    supervise(**{str(i): lane(queue) for i, queue in enumerate(queues)})
+-    return {job.name: read(output(job.name + ".timing")) for job in jobs}
+-
+-
+-def committed(path):
+-    frozen = subprocess.check_output(["git", "show", f"{REVISION}:{path}"], timeout=25)
+-    assert frozen == path.read_bytes(), path
+-    return pin(path)
++import numpy as np
++
++import ro30_1492_pipeline as pipe
++from cl1466_checks import toy_root
++from ds1484_packets import decrypt, replay
++from lb1394_common import LENGTHS, PREFIXES
++from ro30_1492_plants import HIST, PILOT, PILOT_SEED, archive_packet, manifest_pilot, pack, public_model
++from ro30_1492_family import family
++from ro30_1492_sources import select_recent_gutenberg
++from ro30_1492_watch import GIB, OUT, PYTHON, WORK, awake, checkpoint, pin, read, remaining, setup, supervise, write
++from sc1409_replay_io import Case
++
++BASE = WORK / "baseline"
++CHECKS = Path("scripts/ro30_1492_checks.py")
++REVISION = "b06879a83b24d2484e07ba5718fd71852a42fd75"
++SUPPLEMENT_BLOB = "14fd407e69efec990d92c446eb9cc93b7da5e1bc"
++UPSTREAM = "results/eagersuffix30_1487_20261120"
++MARKERS = ("engine", "run", "checks", "watch")
++BASELINE = {
++    "scripts/es1487_engine.py": "d47fd4afd91408affa7db5eb3c682461ab9d20ee",
++    "scripts/es1487_run.py": "eb96e2210bfae0a8be089504a8cd6d019b37fe3a",
++    "scripts/es1487_checks.py": "27617ad4ba03722e937bd57484e66512a6aed63d",
++    "scripts/es1487_watch.py": "c4334d305ce7971c0f7500d10ec6deb96bd57acd",
++    f"{UPSTREAM}/PINS.json": "fbbf9dbdd5225a175be189b5493ccdd85ddf4427",
++    f"{UPSTREAM}/SIZE.json": "bdbeecf2156048b36f5f454c48782f289fed4aae",
++    f"{UPSTREAM}/STAGE0.json": "84105fde496d63edb5efd4d82da48b834d7176d0",
++}
++ARCHIVE_MINIMUM = 30
++ARCHIVE_LIMIT = 30
++ARCHIVE_CAP = 1200
++
++
++def git(*args):
++    return subprocess.check_output(["git", *args], text=True, timeout=90).strip()
++
++
++def published(path):
++    data = subprocess.check_output(["git", "show", f"origin/main:{path}"], timeout=90)
++    assert data == path.read_bytes(), path
++    return git("log", "-1", "--format=%H", "origin/main", "--", str(path))
++
++
++def baseline_pins():
++    records = {}
++    for origin, blob in BASELINE.items():
++        path = BASE / Path(origin).name
++        assert git("hash-object", str(path)) == blob
++        records[origin] = dict(pin(path), git_blob=blob)
++    records["revision"] = REVISION
++    return records
++
++
++def patch():
++    destination = OUT / "PORT.patch"
++    with destination.open("w") as stream:
++        for part in MARKERS:
++            old = BASE / f"es1487_{part}.py"
++            new = Path(f"scripts/ro30_1492_{part}.py")
++            stream.writelines(unified_diff(old.read_text().splitlines(keepends=True),
++                                           new.read_text().splitlines(keepends=True),
++                                           f"{REVISION}:scripts/{old.name}", str(new), n=0))
++    return pin(destination)
++
++
++def job_result(tag, mode, cap, *args):
++    output = ((WORK / "outputs") / f"{tag}.json").resolve()
++    timing = yield pipe.job(tag, cap, PYTHON, "-B", CHECKS, mode, output, *args)
++    assert timing["reaped"] and timing["watchdog"] is None, (tag, timing["watchdog"])
++    summary = read(output)
++    return dict(summary, timing=timing)
++
++
++def parallel(lanes):
++    return supervise(**{f"lane{i}": queue for i, queue in enumerate(lanes)})
++
++
++def run_tasks(tasks):
++    def lane(items):
++        result = {}
++        for name, child in items:
++            result[name] = yield from child
++        return result
++    if not tasks:
++        return {}
++    partitions = [tasks[i::2] for i in range(min(len(tasks), 2))]
++    return {key: value for group in parallel([lane(items) for items in partitions]).values()
++            for key, value in group.items()}
++
++
++def layout_menu():
++    return {row["id"]: row for row in read(OUT / "FAMILY.json")["layouts"]}
++
++
++def as_case(data, layout):
++    return pipe.clamped(Case(**(data | {field: dict(data[field]) for field in ("moves", "names")})), layout)
++
++
++def root_for(case, directory, label):
++    packet, root, job = pipe.root_job(case, directory, f"{label}_root")
++    timing = yield job
++    assert pipe.verdict(root, timing) == "ROOT_COMPLETE", (label, timing)
++    masks = read(root)["root_domains"]
++    assert all(0 < mask < 1 << case.n for mask in masks)
++    return packet, root, dict(timing=timing, sum_support=sum(mask.bit_count() for mask in masks))
++
++
++def controls(menu):
++    # Size shells preserve the inherited opening and message geometry.
++    generator = public_model()
++    rng = Random(14920030)
++    body = " ".join("".join(rng.choices("abcdefghijklmnopqrstuvwxyz", k=rng.randrange(2, 10)))
++                    for _ in range(400))
++    text, _ = generator["source"](body, 14920031)
++    folder = WORK / "inputs/sizing"
++    folder.mkdir(exist_ok=True)
++    answers = WORK / "answers/sizing"
++    answers.mkdir(exist_ok=True)
++    tags = {}
++    for i, name in enumerate(read(OUT / "FAMILY.json")["legal"]):
++        layout = menu[name]
++        data, key, _ = pack(30, "en", layout["readers"], text, 14920032+i)
++        answer = answers / f"{name}.json"
++        write(answer, key)
++        tags[name] = as_case(data, layout), answer, folder / name
++    return tags
++
++
++def preflight():
++    clock = checkpoint("STAGE0_START", status="PREPARING", family_commit=published(OUT/"FAMILY.json"))
++    assets = pipe.assets()
++    write(OUT / "ASSETS.json", assets)
++    menu = layout_menu()
++    inputs = controls(menu)
++    roots = run_tasks([(name, root_for(case, directory, f"size_{name}"))
++                       for name, (case, _, directory) in inputs.items()])
++    # Reachable mask cells give a support-based ordering before count builds.
++    ordered = sorted(roots, key=lambda name: -roots[name][2]["sum_support"])
++    sizes = {}
++    for name in ordered:
++        packet, root, _ = roots[name]
++        sizes[name] = run_tasks([(name, job_result(f"size_{name}", "estimate", 180, packet, root))])[name]
++    largest = max(sizes, key=lambda name: sizes[name]["cnf"]["clauses"])
++    rate = read(BASE / "SIZE.json")["historical_peak_bytes_per_clause"]
++    estimate = round(sizes[largest]["cnf"]["clauses"]*rate)
++    checkpoint("SIZE", status="PASS" if estimate <= 3.5*GIB else "MEMORY_PREFLIGHT_STOP",
++               order=ordered, largest=largest, estimated_search_peak_bytes=estimate,
++               historical_peak_bytes_per_clause=rate, maximum_allowed_bytes=int(3.5*GIB), formulas=sizes,
++               roots={name: dict(packet=pin(p), root=pin(r), **info) for name, (p,r,info) in roots.items()})
++    if estimate > 3.5*GIB:
++        checkpoint("STAGE0", status="MEMORY_PREFLIGHT_STOP", start=clock)
++        return
++    correctness(menu, inputs, roots)
++
++
++def wrong_layout_case(menu):
++    true, false = (menu[name] for name in ("floor-00", "stride-01"))
++    true_readers, false_readers = true["readers"], false["readers"]
++    letter = next(x for x, site in enumerate(true_readers) if site not in false_readers)
++    text = [[0]*k + [letter, *([0]*(length-k-1))] for length, k in zip(LENGTHS, PREFIXES, strict=True)]
++    data, key, _ = pack(30, "en", true_readers, text, 149208830)
++    a, b = (as_case(data, layout) for layout in (true, false))
++    prefix = pipe.prefix_case(b)
++    assert all(line[:30] == [key["q"][(t % 30)] for t in range(30)] for line in prefix.ciphertext)
++    assert false_readers[0] == true_readers[0] == 0
++    # The first row is structural and a full turn of zero reads fixes q.
++    # The first hidden glyph then has exactly one location, a hole in b.
++    for cipher, k in zip(b.ciphertext, PREFIXES, strict=True):
++        assert key["q"].index(cipher[k]) == (k + true_readers[letter]) % b.n
++    location = true_readers[letter]
++    assert location not in false_readers
++    target = WORK / "answers/sizing/wrong_layout.json"
++    write(target, key)
++    return a, b, target, dict(known_reads=449, first_hidden_location=location,
++                             actual=true["id"], alternative=false["id"])
++
++
++def paired_layout_control(menu):
++    a, b, answer, metadata = wrong_layout_case(menu)
++    folder = WORK / "inputs/sizing"
++    result = {}
++    for (label, case, mode) in (("correct", a, "witness"), ("wrong", b, "wrong_layout")):
++        packet, root, timing = yield from root_for(case, folder / f"wrong_layout_{label}", f"layout_{label}")
++        result[label] = dict((yield from job_result(f"layout_{label}", mode, 180, packet, root, answer)),
++                             root_timing=timing["timing"])
++    return dict(metadata, **result)
++
++
++def archive_control():
++    regenerated, layout, answer, seals = archive_packet()
++    raw = read(regenerated)
++    case = Case(**(raw | {field: dict(raw[field]) for field in ("names", "moves")}))
++    directory = WORK / "inputs/archive1475"
++    scan_path = directory / "refute/scan.json"
++    if scan_path.is_file():
++        scanned = read(scan_path)
++    else:
++        scanned = yield from pipe.refute(case, [layout], directory / "refute", "archive1475")
++    assert scanned["survivors"] == [layout["id"]] and scanned["rows"][0]["status"] == "ROOT_COMPLETE"
++    native = directory / "replay/native.json"
++    saved = read(native) if native.is_file() else {}
++    if len(saved.get("certificates", ())) >= ARCHIVE_MINIMUM:
++        # An independent control triggered supervisor cleanup after this
++        # snapshot. The child was reaped. Keep the timed certificates.
++        timing = dict(reaped=True, budget_seconds=ARCHIVE_CAP, watchdog="supervisor_cleanup",
++                      last_snapshot_awake_seconds=saved["elapsed"]+saved["solver_startup_seconds"],
++                      last_snapshot_peak_rss_bytes=saved["peak_rss_bytes"], planned_text_limit=300)
++    else:
++        legacy = pipe.ROOT / "scripts/cl1466_engine.py"
++        result = yield from pipe.search(case, layout, directory / "replay", "archive1475", engine=legacy,
++                                        limit=ARCHIVE_LIMIT, cap=ARCHIVE_CAP)
++        timing = result["timing"]
++    records = pipe.accepted(native, timing)[1]
++    assert len(records) >= ARCHIVE_MINIMUM
++    expected = read(HIST / "STAGE2.json")["cases"]["en1"]["union"]
++    anchors = {}
++    for selector in ("C2", "C1"):
++        row = expected[selector]
++        rank = row["layout_rank"]
++        if len(records) >= rank:
++            assert records[rank-1]["text_sha256"] == row["text_sha256"], (selector, rank)
++            anchors[selector] = dict(rank=rank, text_sha256=row["text_sha256"])
++    assert "C2" in anchors
++    # Audit at least 30 actual keys against the same root clauses and all nine reads.
++    folder = directory / "refute" / layout["id"]
++    audited = yield from job_result("archive1475_audit", "archive", 240, directory/"replay/packet.json",
++                                   folder/"prop.json", native, ARCHIVE_MINIMUM)
++    assert audited["checked"] == ARCHIVE_MINIMUM
++    return dict(audited, regenerated=len(records), anchors=anchors, replay_timing=timing,
++                historical_input=seals["input"], historical_answer_sha256=seals["answer_sha256"],
++                historical_output=read(HIST/"OUTPUT_SEAL.json")["cases"]["en1"]["layouts"][layout["id"]]["native"],
++                regenerated_input=pin(regenerated), refuter=scanned["rows"][0],
++                provenance="Deterministic replay of the published 1475 packet and enumeration, with rank anchors. Original timing-bearing bulk was not read.")
++
++
++def correctness(menu, inputs, roots):
++    partial = WORK/"outputs/stage0_partial.json"
++    saved = read(partial) if partial.exists() else {}
++    checkpoint("STAGE0_COUNTS_DONE", status="CHECKING_TOYS_AND_WITNESSES", already_checked=list(saved))
++    cases = [(f"toy_{n}_{i}", job_result(f"toy_{n}_{i}", "toy", 180, n, i))
++             for n in (7, 9) for i in range(6)]
++    witness = [(name, job_result(f"witness_{name}", "witness", 180, roots[name][0], roots[name][1], answer))
++               for name, (_, answer, _) in inputs.items()]
++    alternate = job_result("wrong_row", "wrong_row", 240,
++                           WORK/"inputs/sizing/wrong_layout_correct/packet.json",
++                           WORK/"answers/sizing/wrong_layout.json")
++
++    def first():
++        results = saved.copy()
++        for tag, child in (*cases, *witness, ("wrong_layout", paired_layout_control(menu)), ("wrong_row", alternate)):
++            if tag in results:
++                continue
++            print("Stage 0", tag, flush=True)
++            results[tag] = yield from child
++            write(partial, results)
++        return results
++
++    result = parallel([first(), archive_control()])
++    checkpoint("STAGE0", status="PASS", toys={name: value for name, value in result["lane0"].items()
++                                               if name.startswith("toy_")},
++               supplied_keys={name: result["lane0"][name] for name in inputs},
++               wrong_layout=result["lane0"]["wrong_layout"], wrong_row=result["lane0"]["wrong_row"],
++               archive=result["lane1"], compiled_engine=baseline_pins())
++
++
++def resume_correctness():
++    size = read(OUT / "SIZE.json")
++    assert size["status"] == "PASS"
++    if not (OUT/"STAGE0_PORT_REPLAY.json").exists():
++        unchanged = {}
++        for name in size["order"]:
++            info = size["roots"][name]
++            result = run_tasks([(name, job_result(f"size_parity_{name}", "estimate", 180,
++                                                  info["packet"]["path"], info["root"]["path"]))])[name]
++            assert all(result[k] == size["formulas"][name][k] for k in ("cnf", "families", "topology"))
++            unchanged[name] = result
++        checkpoint("STAGE0_PORT_REPLAY", status="PASS", exact_count_parity=unchanged,
++                   corrective_change="After a required read has no available site, the E+P port can complete an already contradictory formula without calling the empty routing mux.")
++    roots = {name: (Path(row["packet"]["path"]), Path(row["root"]["path"]), row)
++             for name, row in size["roots"].items()}
++    menu = layout_menu()
++    correctness(menu, controls(menu), roots)
++
++
++
++def native_toys():
++    """Complete the toy parity check at the native refuter boundary."""
++    stage = read(OUT / "STAGE0.json")
++    checkpoint("STAGE0_NATIVE_TOYS_START", status="CHECKING")
++    todo = []
++    for label, evidence in stage["toys"].items():
++        n, t = evidence["cards"], evidence["toy"]
++        expected = {name for name, count in evidence["layouts"].items()
++                    if isinstance(count, int) and count > 0}
++
++        def scan(name, cards, trial, legal):
++            result = yield from job_result(f"{name}_packet", "toy_input", 90, cards, trial)
++            raw = {field: result[field] for field in ("n", "a", "names", "moves", "ciphertext", "crib", "lm", "source_model")}
++            for field in ("names", "moves"):
++                raw[field] = {int(key): value for key, value in raw[field].items()}
++            layouts, _ = family(cards, raw["a"])
++            traces = yield from pipe.refute(Case(**raw), layouts, WORK/"inputs/toy_prop"/name, f"{name}_native")
++            if not legal <= set(traces["survivors"]):
++                raise AssertionError((name, legal, traces["survivors"]))
++            return dict(survivors=traces["survivors"], valid_layouts=sorted(legal), checked=len(layouts),
++                        receipt=pin(WORK/"inputs/toy_prop"/name/"scan.json"), seconds=traces["seconds"])
++
++        todo.append((label, scan(label, n, t, expected)))
++    checkpoint("STAGE0_NATIVE_TOYS", status="PASS", cases=run_tasks(todo))
++
++def reserve():
++    assert read(OUT / "STAGE0.json")["status"] == "PASS"
++    checkpoint("SOURCES_START", status="CHECKING_ALIASES")
++    write(OUT / "SOURCES.json", select_recent_gutenberg(PILOT))
+@@ -44,215 +326,126 @@
+-    inputs, stage2, pilot_seal, rest_seal, pins = [SOURCE / (name + ".json") for name in (
+-        "INPUTS", "STAGE2", "STAGE2_PILOT_SEAL", "STAGE2_REMAINDER_SEAL", "PINS")]
+-    sources = [committed(path) for path in (inputs, stage2, pilot_seal, rest_seal, pins,
+-               Path("scripts/lr1434_score.py"), Path("scripts/w4r1482_paths.py"),
+-               Path("scripts/ds1484_packets.py"), Path("scripts/ds1484_checks.py"))]
+-    old = read(pins)
+-    sources.extend(verify(spec) for spec in old["sources"])
+-    sources.extend(verify(spec) for spec in old["score_assets"])
+-    sources.extend(verify(spec) for spec in old["C1"]["code"])
+-    sources.extend(verify(old["C1"][field]) for field in ("thresholds", "source"))
+-    sources.extend(verify(old[field]) for field in ("root_export", "root_source"))
+-    seals = {}
+-    for path in (pilot_seal, rest_seal):
+-        seal = read(path)
+-        seals.update({name.removeprefix("dev30_"): row["root"] for name, row in seal["roots"].items()})
+-        for label in PANEL:
+-            item = seal["solver_outputs"].get(f"dev30_clause_{label}")
+-            if item:
+-                seals[label + "_archive"] = item["files"][0]
+-    entries = {}
+-    for label, entry in read(inputs)["cases"].items():
+-        entries[label] = {field: verify(entry[field]) if entry[field] else None
+-                          for field in ("clause", "answer")}
+-        entries[label].update(root=verify(seals[label]), archived_output=verify(seals[label + "_archive"]))
+-    return checkpoint("PINS", status="FROZEN", revision=REVISION, clause_commit=old["clause_commit"],
+-                      files=sources, cases=entries, stage1_seconds=600, stage2_seconds=1200, text_cap=CAP_TEXT,
+-                      minimum_characters=MINIMUM, workers=2, per_child_rss_limit=4 * GIB, disk_floor=6 * GIB,
+-                      optional_arm="Only if en1 has zero models and the pilot stop rule has not fired.",
+-                      pilot_stop="Both miss and en1 has no model or higher cumulative conflict count.")
+-
+-
+-def check_job(name, cap, *extra):
+-    return Job(name, cap, lambda _: [PYTHON, "-B", "scripts/es1487_checks.py", name.split("_")[0],
+-                                     output(name), OUT / "PINS.json", *extra])
+-
+-
+-def stage0():
+-    checkpoint("STAGE0_START", status="RUNNING")
+-    manifest = freeze()["cases"]
+-    estimate_job = check_job("estimate", 100)
+-    timing = batch([estimate_job])
+-    formulas = read(output("estimate"))
+-    # Use the largest final RSS per emitted clause among the pinned 1484
+-    # runs as an empirical upper estimate. Include process overhead and all
+-    # search allocations in the calibration, then check actual RSS separately.
+-    previous = [read(entry["archived_output"]["path"]) for entry in manifest.values()]
+-    ratio = max(row["peak_rss_bytes"] / row["current_cnf"]["clauses"] for row in previous)
+-    estimated_rss = max(c["cnf"]["clauses"] for c in formulas.values()) * ratio
+-    # Also estimate initial allocation separately to distinguish the load
+-    # from the headroom for later search. The watchdog bounds actual peaks.
+-    load_ratio = max(row["initial_peak_rss_bytes"] / row["initial_cnf"]["clauses"] for row in previous)
+-    estimated_load = max(c["cnf"]["clauses"] for c in formulas.values()) * load_ratio
+-    arm = "E" if estimated_load <= 2.5 * GIB else "E2"
+-    del previous
+-    checkpoint("SIZE", status="ESTIMATED", arm=arm, formulas=formulas, estimated_load_bytes=round(estimated_load),
+-               historical_load_bytes_per_clause=load_ratio, historical_peak_bytes_per_clause=ratio,
+-               conservative_search_extrapolation_bytes=round(estimated_rss), timing=timing)
+-    batch([check_job("toys_" + arm, 300, arm), check_job("wrong_" + arm, 300, arm)])
+-    batch([check_job("archive_en0", 850, "en0", arm), check_job("archive_fi1", 850, "fi1", arm)])
+-    stage0_finish()
+-
+-
+-def stage0_finish():
+-    arm = read(OUT / "SIZE.json")["arm"]
+-    names = ("toys_" + arm, "wrong_" + arm, "archive_en0", "archive_fi1")
+-    times = {name: read(output(name + ".timing")) for name in names}
+-    checks = {name: read(output(name)) for name in names}
+-    assert all(row["reaped"] and row["watchdog"] in {None, "time"} for row in times.values())
+-    remainders = []
+-    for label in ("en0", "fi1"):
+-        name = "archive_" + label
+-        if times[name]["watchdog"] == "time":
+-            assert checks[name]["status"] == "RUNNING"
+-            remainders.append(check_job(f"archive_tail_{label}", 1050, label, arm, checks[name]["tested"]))
+-    if remainders:
+-        checkpoint("STAGE0_ARCHIVE_RESUME", status="RUNNING", completed_batches=checks)
+-        retry = batch(remainders)
+-        assert all(row["reaped"] and row["watchdog"] is None for row in retry.values())
+-        times.update(retry)
+-        for name in retry:
+-            checks[name.replace("_tail", "")] = read(output(name))
+-    assert Counter(row["n"] for row in checks["toys_" + arm]["cases"]) == {7: 6, 9: 6}
+-    assert [checks[f"archive_{label}"]["archive_sat"] for label in ("en0", "fi1")] == [346, 400]
+-    assert all(row["replay_rejections"] == 0 for row in checks.values())
+-    checkpoint("STAGE0", status="PASS", arm=arm, timing=times, checks=checks,
+-               historical_fi0_model_note="Use the stage 2 grading-audit totals as the final baseline.")
+-
+-
+-def run_job(prefix, label, arm, cap, entries):
+-    entry = entries[label]
+-    name = f"{prefix}_{label}"
+-    return Job(name, cap, lambda start: [PYTHON, "-B", "scripts/es1487_engine.py", entry["clause"]["path"],
+-                                         entry["root"]["path"], output(name), start + cap - .8,
+-                                         CAP_TEXT, start, arm])
+-
+-
+-def grade(name, timing, entry):
+-    path = output(name)
+-    result = read(path) if path.is_file() else {}
+-    case = load_case(entry["clause"]["path"])
+-    packet = case.packet()
+-    truth = read(entry["answer"]["path"]) if entry["answer"] else None
+-    reference = replay(packet, truth) if truth else None
+-    startup = result.get("solver_startup_seconds", 0)
+-    candidates = [row for row in result.get("certificates", []) if
+-                  row["seconds"] + startup <= timing["budget_seconds"] and row["peak_rss_bytes"] < 4 * GIB]
+-    complete = bool(result and timing["reaped"] and (timing["returncode"] == 0 or timing["watchdog"] == "time"))
+-    assert len(candidates) <= CAP_TEXT
+-    assert not result.get("replay_rejections", 0)
+-    texts = [replay(packet, row["witness"]) for row in candidates]
+-    assert len(set(texts)) == len(texts)
+-    assert all(text_hash(row["witness"]["plaintext"]) == row["text_sha256"] for row in candidates)
+-    best = chosen = None
+-    readable = 0
+-    if candidates:
+-        selection, scores = select(Model(case), candidates, read(THRESHOLDS)["scoring_rule"]["thresholds"])
+-        readable = sum(row["old4"] >= -2.46 for row in scores)
+-        residuals = [None if reference is None else [i for i, (left, right) in enumerate(zip(text, reference, strict=True))
+-                                                    if left != right] for text in texts]
+-        if reference is not None:
+-            best = len(reference) - min(map(len, residuals))
+-        index = selection["C1"]
+-        if index is not None:
+-            differences = residuals[index]
+-            chosen = dict(scores[index], exact_messages=9, equivalent=reference is not None,
+-                          residual_positions=differences,
+-                          correct=None if differences is None else len(reference) - len(differences))
+-    build_time = result.get("build_and_root_seconds")
+-    search_time = result["elapsed"] - build_time if build_time is not None else None
+-    conflicts = result.get("sat", {}).get("conflicts")
+-    return dict(status=result.get("status", "BEFORE_SNAPSHOT"), timing=timing,
+-                output=pin(path) if path.is_file() else None, evaluable=complete,
+-                first_certificate_seconds=candidates[0]["seconds"] + startup if candidates else None,
+-                first_model_seconds=result.get("first_model_seconds"), models=result.get("complete_sat_models"),
+-                replay_rejections=result.get("replay_rejections"), certificates=len(candidates),
+-                best_correct=best, C1=chosen, readable=readable,
+-                pass_98=bool(complete and truth and chosen and chosen["correct"] >= MINIMUM),
+-                null_clean=complete and chosen is None and readable == 0 if truth is None else None,
+-                conflicts=conflicts, conflict_rate=conflicts / search_time if search_time else None,
+-                peak_rss_bytes=timing["peak_rss_bytes"], initial_rss_bytes=result.get("initial_peak_rss_bytes"),
+-                initial_cnf=result.get("initial_cnf"), final_cnf=result.get("current_cnf"),
+-                topology=result.get("topology"), build_seconds=build_time, search_seconds=search_time)
+-
+-
+-def panel(prefix, labels, arm, cap, entries):
+-    jobs = [run_job(prefix, label, arm, cap, entries) for label in labels]
+-    timing = batch(jobs)
+-    # Seal the complete set of candidate outputs before opening answers.
+-    outputs = {name: pin(output(name)) if output(name).is_file() else None for name in timing}
+-    checkpoint(prefix.upper() + "_SEAL", status="SEALED", outputs=outputs, timing=timing)
+-    grades = {label: grade(job.name, timing[job.name], entries[label]) for label, job in zip(labels, jobs, strict=True)}
+-    assert all(grades[label]["output"] == outputs[job.name] for label, job in zip(labels, jobs, strict=True))
+-    return grades
+-
+-
+-def baseline(label):
+-    row = read(SOURCE / "STAGE2.json")["cases"][label]["clause"]
+-    fields = ("certificates", "first_certificate_seconds", "first_model_seconds", "models", "rejected_models",
+-              "best_correct", "C1", "conflicts", "peak_rss_bytes", "pass_98", "null_clean", "status")
+-    return {field: row[field] for field in fields}
+-
+-
+-def stage1():
+-    arm = read(OUT / "STAGE0.json")["arm"]
+-    entries = read(OUT / "PINS.json")["cases"]
+-    labels = ("fi0", "en1")
+-    checkpoint("STAGE1_START", status="RUNNING", arm=arm)
+-    grades = panel("pilot", labels, arm, 600, entries)
+-    compare = {label: baseline(label) for label in labels}
+-    en1, fi0 = grades["en1"], grades["fi0"]
+-    assert all(row["evaluable"] for row in grades.values()), "pilot did not finish under watchdog"
+-    stop = not (fi0["certificates"] or en1["certificates"] or en1["models"] or
+-                en1["conflicts"] > compare["en1"]["conflicts"])
+-    checkpoint("STAGE1", status="STOP_RULE" if stop else "CONTINUE", arm=arm, cases=grades, baseline_1484=compare,
+-               stop=stop, optional_eligible=not stop and arm == "E" and en1["models"] == 0)
+-    if stop:
+-        checkpoint("STAGE2", status="SKIPPED", reason="Stage 1 stop rule", unrun=list(PANEL))
+-        checkpoint("STAGE3", status="SKIPPED", reason="No passing Stage 2 panel", gate_generated=False)
+-        checkpoint("STAGE4", status="SKIPPED", reason="No passing Stage 3 gate", long_job_requested=False)
+-
+-
+-def optional():
+-    first = read(OUT / "STAGE1.json")
+-    assert first["optional_eligible"]
+-    checkpoint("OPTIONAL_START", status="RUNNING", arm="E+P")
+-    timing = batch([check_job("toys_E+P", 300, "E+P")])
+-    tests = read(output("toys_E+P"))
+-    assert len(tests["cases"]) == 12 and tests["replay_rejections"] == 0
+-    entries = read(OUT / "PINS.json")["cases"]
+-    grades = panel("prefix_pilot", ("en1",), "E+P", 600, entries)
+-    new = grades["en1"]
+-    # Keep the arm with stronger C1 or, if it abstains, better certified text.
+-    chosen = "E+P" if new["evaluable"] and new["certificates"] else first["arm"]
+-    checkpoint("OPTIONAL", status="COMPLETE", cases=grades, timing=timing, toys=tests, chosen=chosen)
+-
+-
+-def stage2():
+-    first = read(OUT / "STAGE1.json")
+-    assert not first["stop"]
+-    path = OUT / "OPTIONAL.json"
+-    alternate = read(path) if path.is_file() else {}
+-    arm = alternate.get("chosen", first["arm"])
+-    checkpoint("STAGE2_START", status="RUNNING", arm=arm)
+-    entries = read(OUT / "PINS.json")["cases"]
+-    grades = panel("dev", PANEL, arm, 1200, entries)
+-    compare = {label: baseline(label) for label in PANEL}
+-    passed = sum(grades[label]["pass_98"] for label in PANEL[:-1])
+-    passes = passed >= 3 and grades["null"]["null_clean"]
+-    first_en0 = grades["en0"]["first_certificate_seconds"]
+-    checkpoint("STAGE2", status="PASS" if passes else "FAIL", arm=arm, cases=grades, baseline_1484=compare,
+-               pass_count=passed, null_clean=grades["null"]["null_clean"],
+-               en0_time_ratio=first_en0 / compare["en0"]["first_certificate_seconds"] if first_en0 else None)
+-    if not passes:
+-        checkpoint("STAGE3", status="SKIPPED", reason="No passing Stage 2 panel", gate_generated=False)
+-        checkpoint("STAGE4", status="SKIPPED", reason="No passing Stage 3 gate", long_job_requested=False)
++    assert read(OUT / "STAGE0.json")["status"] == "PASS"
++    assert read(OUT / "STAGE0_NATIVE_TOYS.json")["status"] == "PASS"
++    assert "scripts/es1487_*" in read(OUT / "SOURCES.json")["exclusions"]
++    copied = baseline_pins()
++    files = [pin(path) for path in sorted(Path("scripts").glob("ro30_1492_*.py"))]
++    upstream_files = [item for item in read(BASE / "PINS.json")["files"] if item["path"].startswith("scripts/")]
++    for item in upstream_files:
++        pipe.checked(item)
++    # The E+P supplement was imported dynamically by the frozen engine.
++    supplement = Path("scripts/w4r1482_paths.py")
++    saved_supplement = BASE / supplement.name
++    assert git("hash-object", str(saved_supplement)) == SUPPLEMENT_BLOB
++    assert saved_supplement.read_bytes() == supplement.read_bytes()
++    upstream_files.append(dict(pin(supplement), git_blob=SUPPLEMENT_BLOB))
++    refuter = ["ro1475_pipeline.py", "ro1475_sources.py", "lf1458_refute.py", "rs1455_solve.py",
++               "rs1455_model.py", "ro1475_grade.py", "ps1472_pool.py", "ps1472_selector.py",
++               "fg1389_run.py", "fg1412_sources.py", "lf1458_family.py", "sg1470_packets.py"]
++    checkpoint("FREEZE", status="FROZEN", upstream=copied, engine_dependencies=upstream_files,
++               refuter_and_pipeline=[pin(Path("scripts") / name) for name in refuter],
++               files=files, patch=patch(), assets=pin(OUT / "ASSETS.json"),
++               family=pin(OUT/"FAMILY.json"), stage0=pin(OUT/"STAGE0.json"), sources=pin(OUT/"SOURCES.json"),
++               native_toys=pin(OUT/"STAGE0_NATIVE_TOYS.json"),
++               selection_pins=[pin(Path(name)) for name in (
++                   "results/poolsel_1472_20261119/C2_FREEZE.json",
++                   "results/guard38_1404_20261118/GUARD_THRESHOLDS.json")],
++               versions=dict(python=sys.version.split()[0], python_sat=version("python-sat"), numpy=version("numpy")),
++               framing=dict(law="L1249", alphabet=27, cards=30, lengths=LENGTHS, known=PREFIXES,
++                            known_characters=449, total=1027),
++               budget=dict(per_layout_seconds=pipe.CAP, root_seconds=90, text_cap=pipe.LIMIT,
++                           prop_seconds=pipe.PROP_CAP, clause_seconds=pipe.CLAUSE_CAP,
++                           pilot_stage_seconds=3000, workers=2, per_child_limit=4*GIB, disk_floor=6*GIB),
++               pilot=dict(seed=PILOT_SEED, order=PILOT, layouts="Sample both non-default layouts without replacement",
++                          continuation="Both true layouts survive and at least one C1 or C2 return is >=1007",
++                          sources="Fresh distinct public works chosen by the pinned alias audit"),
++               panel=dict(primary="C1", secondary="C2", target="3/4 >=1007 under C1 with silent suffix shuffle",
++                          layouts="Four distinct legal layouts without replacement in FAMILY.json order",
++                          control="Parent en0 suffix independently permuted within each message with the frozen 1475 rule",
++                          feasible=read(OUT/"FAMILY.json")["dev_four_distinct_possible"]),
++               equivalence="Every returned key independently reproduces each of the nine full ciphertexts.",
++               synthetic_only=True)
++
++
++def pilot():
++    started = awake()
++    deadline = started + 3000
++    release = published(OUT / "FREEZE.json")
++    config = read(OUT/"FREEZE.json")
++    assert read(OUT/"STAGE0.json")["status"] == "PASS"
++    for item in (*config["files"], *config["engine_dependencies"], *config["refuter_and_pipeline"],
++                 *config["selection_pins"], config["patch"], config["assets"], config["family"], config["stage0"], config["native_toys"], config["sources"]):
++        pipe.checked(item)
++    checkpoint("STAGE1_START", status="RUNNING", freeze_commit=release, maximum_awake_seconds=3000)
++    menu = layout_menu()
++    plan = manifest_pilot(menu)
++    data = {tag: pipe.withheld(WORK / "inputs/pilot" / f"{tag}.json") for tag in PILOT}
++    answers = {tag: WORK / "answers/pilot" / f"{tag}.json" for tag in PILOT}
++    truth = {tag: read(path) for tag, path in answers.items()}
++
++    def pilot_checks(tag):
++        case = pipe.clamped(data[tag], menu[truth[tag]["layout"]])
++        packet, root, limits = yield from root_for(case, WORK/"inputs/pilot_checks"/tag, f"pilot_{tag}_truth")
++        key_path = answers[tag].with_suffix(".key.json")
++        write(key_path, truth[tag]["answer"])
++        item = yield from job_result(f"pilot_{tag}_truth", "witness", 180, packet, root, key_path)
++        return dict(item, root=limits)
++
++    scans = run_tasks([(tag, pipe.refute(data[tag], list(menu.values()),
++                                        WORK/"inputs/pilot_refute"/tag, f"pilot_{tag}")) for tag in PILOT])
++    checkpoint("STAGE1_REFUTE", status="REAPED", cases=scans)
++    supplied_keys = run_tasks([(tag, pilot_checks(tag)) for tag in PILOT])
++    checkpoint("STAGE1_WITNESSES", status="PASS", cases=supplied_keys)
++    searches = {tag: {} for tag in PILOT}
++    omitted = {tag: [] for tag in PILOT}
++    queue = [(tag, name) for i in range(max(len(v["survivors"]) for v in scans.values()))
++             for tag in PILOT for name in scans[tag]["survivors"][i:i+1]]
++    while queue:
++        if min(deadline - awake(), remaining()-180) < pipe.CAP + 90:
++            for tag, name in queue:
++                omitted[tag].append(name)
++            break
++        batch, queue = queue[:2], queue[2:]
++        jobs = []
++        for tag, name in batch:
++            where = WORK/"inputs/pilot_search"/tag/name
++            jobs.append(((tag, name), pipe.search(data[tag], menu[name], where, f"pilot_{tag}_{name}")))
++        for (tag, name), item in run_tasks(jobs).items():
++            searches[tag][name] = item
++            print(tag, name, item["state"], item["certificates"], flush=True)
++        write(WORK/"outputs/pilot_searches.json", searches)
++
++    cases = {}
++    threshold = pipe.MINIMUM
++    for tag in PILOT:
++        layout = truth[tag]["layout"]
++        case = pipe.clamped(data[tag], menu[layout])
++        text = np.frombuffer(replay(case.packet(), truth[tag]["answer"]), dtype=np.uint8)
++        pools, combined = pipe.pools(data[tag], menu, searches[tag])
++        union = pipe.score(combined, text)
++        grades = {name: pipe.score(pool, text) for name, pool in pools.items()}
++        cuts = Counter(row["layer"] for row in scans[tag]["rows"] if row["status"] == "UNSAT")
++        cases[tag] = dict(true_layout=layout, true_survived=layout in scans[tag]["survivors"],
++                          layout_survivors=scans[tag]["survivors"], refuter_seconds=scans[tag]["seconds"],
++                          refuter_cuts=dict(cuts), searches=searches[tag], omissions=omitted[tag],
++                          union=union, by_layout=grades,
++                          reencrypted_certificates=sum(len(pool.records) for pool in pools.values()),
++                          input=pin(WORK/"inputs/pilot"/f"{tag}.json"))
++    eligibility = all(row["true_survived"] for row in cases.values())
++    passes = {selector: sum(bool(row["union"][selector] and row["union"][selector]["correct"] >= threshold)
++                            for row in cases.values()) for selector in ("C1", "C2")}
++    advance = eligibility and any(passes.values()) and not any(omitted.values())
++    checkpoint("STAGE1", status="ADVANCE" if advance else "STOP", cases=cases, passes=passes,
++               sources=pin(OUT/"SOURCES.json"), plan=plan, stage_seconds=awake()-started,
++               complete=not any(omitted.values()), freeze_commit=release)
++    stages_after_pilot(advance)
++
++
++def stages_after_pilot(advance):
++    family = read(OUT / "FAMILY.json")
++    assert not family["dev_four_distinct_possible"]
++    checkpoint("STAGE2", status="BLOCKED" if advance else "PILOT_STOP",
++               legal_layouts=family["legal"], distinct_required=4, generated=0, searched=0,
++               blocker="Three legal family F coordinate sets at 30 cards. Multiple offset aliases have identical coordinates.",
++               supplied_layout_comparison="No development plants generated.",
++               suffix_shuffle="No development shuffle generated.")
++    checkpoint("STAGE3", status="STAGE2_PASS_REQUIRED", generated=0, searched=0,
++               handoff_required=False)
+@@ -263,8 +456,2 @@
+-    initialize_clock()
+-    stage = sys.argv[1]
+-    try:
+-        {"stage0": stage0, "stage0_finish": stage0_finish, "stage1": stage1,
+-         "optional": optional, "stage2": stage2}[stage]()
+-    except (Exception, KeyboardInterrupt) as exc:
+-        checkpoint(stage.upper(), status="ERROR", error=repr(exc))
+-        raise
++    operation = {"preflight": preflight, "resume": resume_correctness, "native-toys": native_toys, "reserve": reserve, "freeze": freeze, "pilot": pilot}[sys.argv[1]]
++    operation()
+--- b06879a83b24d2484e07ba5718fd71852a42fd75:scripts/es1487_checks.py
++++ scripts/ro30_1492_checks.py
+@@ -1 +1 @@
+-"""Count the eager formula and check it against finite and archived witnesses."""
++"""Count the eager formula and validate the puzzle model with independent witnesses."""
+@@ -9 +9 @@
+-from cg1426_pool import ProjectedModel
++from cg1426_pool import MeteredFormula
+@@ -11,0 +12 @@
++from ds1484_checks import banks, brute, signature
+@@ -13,2 +14,4 @@
+-from ds1484_checks import banks, brute, signature
+-from es1487_engine import build, decode, solve
++from lf1458_refute import clause_child
++from ro30_1492_engine import build, decode
++from ro30_1492_family import family
++from ro30_1492_pipeline import ASSETS, ARM, prefix_case
+@@ -16,2 +19,2 @@
+-from sc1409_replay_sat import FALSE, TRUE, awake
+-from sc1409_sat import CountOnly, FixedValues, SEED
++from sc1409_replay_sat import FALSE, TRUE
++from sc1409_sat import CountOnly, SEED
+@@ -20,8 +23,4 @@
+-def estimate(entries):
+-    counts = {}
+-    for label, entry in entries.items():
+-        case, root = load_case(entry["clause"]["path"]), read(entry["root"]["path"])
+-        full = build(CountOnly(), case, root, "E")
+-        counts[label] = dict(cnf=full.formula.counts(), families=full.formula.family_counts(),
+-                             topology=dict(full.topology))
+-    return counts
++def estimate(packet, root):
++    model = build(CountOnly(), load_case(packet), read(root), ARM)
++    return dict(cnf=model.formula.counts(), families=model.formula.family_counts(),
++                topology=dict(model.topology))
+@@ -30,52 +29 @@
+-def toys(output, reference, arm):
+-    rng = Random(1483007)
+-    results = []
+-    for n in (7, 9):
+-        for trial in range(6):
+-            a = 2 if trial % 3 == 0 else 3
+-            readers = [n * x // a for x in range(a)]
+-            sites = list(range(n))
+-            q = rng.sample(sites, n)
+-            rows = [list(rng.choice(bank)) for bank in banks(n, tuple(readers))]
+-            moves = {0: sites} if a == 2 else {0: sites, 1: rows[1]}
+-            names = {site: q[site] for site in rng.sample(sites, n - (2 if trial % 4 == 0 else 3))}
+-            used = a - 1 if trial % 4 == 0 else a
+-            sizes = [rng.randint(15, 25) for _ in range(1 + trial % 2)]
+-            text = [[rng.randrange(used) for _ in range(size)] for size in sizes]
+-            crib = [[x if i in (0, 1, 2, 7, len(line) - 3) else None for i, x in enumerate(line)]
+-                    for line in text]
+-            if trial == 5:
+-                assert a == 3
+-                moves = {0: sites, 2: rows[2]}
+-                text, crib = [[1, 2]], [[1, None]]
+-            case = LayoutCase(n, a, names, moves, encrypt(text, q, rows, readers), crib,
+-                              reference.lm, reference.source_model, readers)
+-            root = toy_root(case)
+-            expected = brute(case)
+-            assert signature(q, rows) in expected
+-            actual = {}
+-            with Cadical300() as solver:
+-                solver.configure({"seed": SEED})
+-                model = build(solver, case, root, arm)
+-                while solver.solve():
+-                    key, pushes = decode(model, set(solver.get_model()))
+-                    sig = signature(key["q"], key["T"])
+-                    assert sig not in actual
+-                    actual[sig] = tuple(map(tuple, key["plaintext"]))
+-                    model.block(key, pushes)
+-            assert actual == expected, (n, trial, arm)
+-            # Exercise production text blocking separately from the key-set test.
+-            dest = output.with_name(f"{output.stem}_{n}_{trial}.json")
+-            start = awake()
+-            solve(case, root, dest, start + 20, 0, start, start, arm)
+-            result = read(dest)
+-            texts = {text_hash(value) for value in expected.values()}
+-            assert result["status"] == "EXHAUSTED" and result["replay_rejections"] == 0
+-            assert {row["text_sha256"] for row in result["certificates"]} == texts
+-            results.append(dict(n=n, trial=trial, keys=len(expected), texts=len(texts)))
+-    assert any(row["keys"] > row["texts"] > 0 for row in results)
+-    assert any(row["texts"] > 1 for row in results)
+-    return dict(arm=arm, replay_rejections=0, cases=results)
+-
+-
+-def assumptions(model, key, given_text):
++def assumptions(model, key, given_text=False):
+@@ -87,2 +35,2 @@
+-            lits.extend(model.letters[edge].get(letter, FALSE) for edge, letter in zip(path[1:], line, strict=True))
+-    assert FALSE not in lits, "witness outside materialized domains"
++            lits.extend(model.letters[edge].get(letter, FALSE)
++                        for edge, letter in zip(path[1:], line, strict=True))
+@@ -92,8 +40,2 @@
+-def archive(out, label, entry, arm, start_at=0):
+-    case, root = load_case(entry["clause"]["path"]), read(entry["root"]["path"])
+-    truth = read(entry["answer"]["path"])
+-    records = read(entry["archived_output"]["path"])["certificates"]
+-    assert len(records) in (346, 400)
+-    keys = [truth, *(row["witness"] for row in records)]
+-    assert 0 <= start_at < len(keys)
+-    tested = start_at
++def witnesses(packet, roots, answer, wrong=False):
++    case, root, truth = load_case(packet), read(roots), read(answer)
+@@ -102,15 +44,11 @@
+-        model = build(solver, case, root, arm)
+-        values = ProjectedModel(FixedValues(solver))
+-        for j in range(start_at, len(keys)):
+-            key = keys[j]
+-            replay(case.packet(), key)
+-            # The planted check uses only key assumptions. Archived checks
+-            # also supply the text to test the entire archived assignment.
+-            assert solver.solve(assumptions=assumptions(model, key, bool(j))), (label, j)
+-            found, _ = decode(model, values)
+-            assert found == {field: key[field] for field in found}
+-            tested += 1
+-            if j % 25 == 0:
+-                write(out, dict(status="RUNNING", label=label, tested=tested))
+-    return dict(status="PASS", label=label, resumed_after=start_at, planted="SAT", archive_sat=tested - 1,
+-                exact_messages=tested * 9, replay_rejections=0, cnf=model.formula.counts())
++        model = build(solver, case, root, ARM)
++        if wrong:
++            assert not solver.solve()
++            return dict(status="UNSAT", assumptions=0, cnf=model.formula.counts())
++        assert model.names is not None
++        literals = assumptions(model, truth)
++        assert FALSE not in literals and solver.solve(assumptions=literals)
++        key, _ = decode(model, set(solver.get_model()))
++        assert key["plaintext"] == truth["plaintext"] and key["q"] == truth["q"] and key["T"] == truth["T"]
++    return dict(status="SAT", messages=9, cnf=model.formula.counts(),
++                text_sha256=text_hash(truth["plaintext"]))
+@@ -119,5 +57,2 @@
+-def find_wrong(case, truth, donor):
+-    """Find a legal replacement row that still decrypts all 449 opening reads."""
+-    lengths = [line.index(None) for line in case.crib]
+-    cipher = [line[:end] for line, end in zip(case.ciphertext, lengths, strict=True)]
+-    crib = [line[:end] for line, end in zip(case.crib, lengths, strict=True)]
++def replacement(case, truth):
++    prefix = prefix_case(case)
+@@ -128,7 +63,3 @@
+-        row = list(donor["T"][letter]) if attempt < case.a - 1 else sites.copy()
+-        if attempt >= case.a - 1:
+-            a, b, c, d = rng.sample(sites, 4)
+-            if attempt % 2:
+-                c = b
+-            row[a], row[b] = row[b], row[a]
+-            row[c], row[d] = row[d], row[c]
++        row = sites.copy()
++        a, b, c, d = rng.sample(sites, 4)
++        row[a], row[b], row[c], row[d] = b, a, d, c
+@@ -137 +68 @@
+-        moves = list(truth["T"])
++        moves = truth["T"].copy()
+@@ -139,2 +70,2 @@
+-        if decrypt(cipher, truth["q"], moves, case.readers, crib) == crib and decrypt(
+-                case.ciphertext, truth["q"], moves, case.readers, case.crib) is None:
++        if (decrypt(prefix.ciphertext, truth["q"], moves, case.readers, prefix.crib) == prefix.crib
++                and decrypt(case.ciphertext, truth["q"], moves, case.readers, case.crib) is None):
+@@ -145,4 +76,3 @@
+-def wrong(entry, donor_entry, arm):
+-    case = load_case(entry["clause"]["path"])
+-    truth, donor = read(entry["answer"]["path"]), read(donor_entry["answer"]["path"])
+-    bad, letter, attempt = find_wrong(case, truth, donor)
++def wrong_row(packet, answer):
++    case, truth = load_case(packet), read(answer)
++    bad, letter, attempt = replacement(case, truth)
+@@ -151 +80,0 @@
+-    root = toy_root(partial)
+@@ -154,8 +83,92 @@
+-        model = build(solver, partial, root, arm)
+-        assert solver.solve(assumptions=assumptions(model, truth, False))
+-        key, _ = decode(model, set(solver.get_model()))
+-        assert key["plaintext"] == truth["plaintext"]
+-        assert not solver.solve(assumptions=assumptions(model, bad, False))
+-    return dict(truth="SAT", wrong_legal_row="UNSAT", prefix_compatible=True,
+-                replacement_attempt=attempt, changed_letter=letter, exact_messages=9,
+-                replay_rejections=0, cnf=model.formula.counts())
++        model = build(solver, partial, toy_root(partial), ARM)
++        assert solver.solve(assumptions=assumptions(model, truth))
++        found, _ = decode(model, set(solver.get_model()))
++        assert found == truth
++        assert not solver.solve(assumptions=assumptions(model, bad))
++    return dict(truth="SAT", wrong_legal_row="UNSAT", prefix_compatible=True, attempts=attempt+1,
++                changed_letter=letter, exact_messages=9, cnf=model.formula.counts())
++
++
++def toy_fixture(n, trial):
++    options = [row for row in family(n, 3)[0] if row["row_zero_legal"]]
++    rng = Random(14920700 + n*10 + trial)
++    layout = options[trial % len(options)]
++    readers = layout["readers"]
++    sites = list(range(n))
++    q = rng.sample(sites, n)
++    rows = [list(rng.choice(bank)) for bank in banks(n, tuple(readers))]
++    declarations = {0: sites, 2: rows[2]}
++    names = {slot: q[slot] for slot in rng.sample(sites, n-3)}
++    text = [[rng.randrange(3) for _ in range(rng.randint(4, 10))] for _ in range(1+trial%2)]
++    if trial == 5:
++        text = [[1, 2]]
++    crib = [[x if i < (1 if trial == 5 else 3) else None for i, x in enumerate(line)] for line in text]
++    cipher = encrypt(text, q, rows, readers)
++    reference = LayoutCase(n, 3, names, declarations, cipher, crib, str(ASSETS/"lm_en.bin"),
++                           str(ASSETS/"S_en.bin"), readers)
++    return reference, options, layout, signature(q, rows)
++
++
++def toy(out, n, trial):
++    reference, options, layout, planted = toy_fixture(n, trial)
++    actual, expected = {}, {}
++    counts = {}
++    for candidate in options:
++        case = replace(reference, sites=candidate["readers"])
++        name = candidate["id"]
++        if not all(legal_row(row, x, case.readers, n) for x, row in case.moves.items()):
++            continue
++        expected.update({(name, key): letters for key, letters in brute(case).items()})
++        prefix = prefix_case(case)
++        root = out.with_name(f"{out.stem}_{name}_prefix.json")
++        write(root, toy_root(prefix))
++        receipt = out.with_name(f"{out.stem}_{name}_clause.json")
++        clause_child(prefix, root, receipt)
++        if read(receipt)["status"] == "UNSAT":
++            counts[name] = "REFUTED"
++            continue
++        with Cadical300() as solver:
++            solver.configure({"seed": SEED})
++            model = build(solver, case, toy_root(case), ARM)
++            total = 0
++            while solver.solve():
++                key, pushes = decode(model, set(solver.get_model()))
++                sig = name, signature(key["q"], key["T"])
++                assert sig not in actual
++                actual[sig] = tuple(map(tuple, key["plaintext"]))
++                model.block(key, pushes)
++                total += 1
++            counts[name] = total
++    assert (layout["id"], planted) in expected
++    assert actual == expected, (n, trial, len(actual), len(expected))
++    return dict(cards=n, toy=trial, examined_layouts=len(options), keys=len(expected),
++                texts=len(set(expected.values())), layouts=counts,
++                valid_layouts=sorted({key[0] for key in expected}))
++
++
++def archive(packet, root_path, corpus, sample):
++    """Verify 29-card clauses against keys from the deterministic historical replay."""
++    import rs1455_solve as clamped
++    from sc1409_replay_io import pin
++
++    case = load_case(packet)
++    root = read(root_path)
++    values = read(corpus)["certificates"][:sample]
++    assert len(values) == sample
++    prefix = prefix_case(case)
++    encoding, options, knobs, _, _ = clamped.dispatch("readers_clamped", prefix, root)
++    hashes = []
++    with Cadical300() as solver:
++        solver.configure({"seed": clamped.engine.SEED, **knobs})
++        model = encoding(MeteredFormula(solver), prefix, root, *options)
++        for path in model.paths:
++            model.extend(path, len(path)-1)
++        for row in values:
++            key = row["witness"]
++            assert len(replay(case.packet(), key)) == 1027
++            literals = assumptions(model, key)
++            assert FALSE not in literals and solver.solve(assumptions=literals)
++            assert text_hash(key["plaintext"]) == row["text_sha256"]
++            hashes.append(row["text_sha256"])
++    return dict(status="PASS", cards=case.n, checked=len(hashes), messages=9*len(hashes),
++                hashes=hashes, source=pin(corpus))
+@@ -165 +178 @@
+-    kind, output, manifest, *extra = sys.argv[1:]
++    kind, output, *arguments = sys.argv[1:]
+@@ -167 +179,0 @@
+-    entries = read(manifest)["cases"]
+@@ -169,3 +181,8 @@
+-        result = estimate(entries)
+-    elif kind == "toys":
+-        result = toys(out, load_case(entries["en0"]["clause"]["path"]), *extra)
++        result = estimate(*arguments)
++    elif kind in ("witness", "wrong_layout"):
++        result = witnesses(*arguments, wrong=kind == "wrong_layout")
++    elif kind == "wrong_row":
++        result = wrong_row(*arguments)
++    elif kind == "toy_input":
++        case, _, _, _ = toy_fixture(*map(int, arguments))
++        result = {key: value for key, value in vars(case).items() if key != "sites"}
+@@ -173,2 +190,2 @@
+-        label, arm, *restart = extra
+-        result = archive(out, label, entries[label], arm, int(restart[0]) if restart else 0)
++        packet, root, source, count = arguments
++        result = archive(packet, root, source, int(count))
+@@ -176,2 +193,2 @@
+-        assert kind == "wrong"
+-        result = wrong(entries["en0"], entries["en1"], *extra)
++        assert kind == "toy"
++        result = toy(out, *map(int, arguments))
+--- b06879a83b24d2484e07ba5718fd71852a42fd75:scripts/es1487_watch.py
++++ scripts/ro30_1492_watch.py
+@@ -17,2 +17,2 @@
+-WORK = Path("results/eagersuffix30_1487_20261120/generated")
+-OUT = Path("results/eagersuffix30_1487_20261120")
++WORK = Path("results/readersoff30_1492_20261120/generated")
++OUT = Path("results/readersoff30_1492_20261120")
+@@ -86,0 +87 @@
++    cwd: Path | None = None
+@@ -114 +115 @@
+-                                         process_group=0)
++                                         process_group=0, cwd=job.cwd, stdin=subprocess.DEVNULL)
+@@ -136,0 +138,3 @@
++        return self.record(elapsed, metrics, watchdog)
++
++    def record(self, elapsed, metrics, watchdog):
+@@ -154 +158,4 @@
+-            self.proc.wait()
++            _, status, metrics = os.wait4(self.proc.pid, 0)
++            self.proc.returncode = os.waitstatus_to_exitcode(status)
++            self.peak = max(self.peak, metrics.ru_maxrss)
++            self.record(awake() - self.began, metrics, "supervisor_cleanup")
