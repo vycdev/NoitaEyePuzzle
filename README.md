@@ -1,5 +1,7 @@
 # Noita Eye Messages
 
+**SELFLOOR, step 1526.** The best held-out readability floors accepted 9/64 English and 6/64 Finnish positives with zero negative accepts. The replacement stopped at calibration. [Report](notes/SELFLOOR_20261120.md)
+
 **PROOFSEL, step 1474.** The selector checks for legal texts more than 20 letters from a candidate when C1 abstains. [Report](notes/PROOFSEL_20261119.md)
 
 - **Step 1470.** The compact clause search and both selectors passed 1/4 fresh 7/16 plants with a clean shuffle. [Report](notes/STRUCTGATE716_20261119.md)
@@ -95,4 +97,4 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 
 - The puzzle rules ruled out most of the English guesses for en1, and every true continuation survived. The language model left all nine of those continuations outside its top 20, so the planned decoding experiment stopped at the pilot. [Step 1390](notes/WORDCRIB_20261117.md)
 
-NEXT: Replay the missed in-family plants in the clamped clause solver with their sole surviving layouts to isolate the certificate-search failure.
+NEXT: Trace the planted paths on fresh 29-card synthetic controls matched to the empty EN0 and FI0 searches.

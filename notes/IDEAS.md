@@ -1,3 +1,34 @@
+## Daily summary — November 20, 2026, step 1526
+
+We checked how the puzzle program decides whether a possible answer looks readable.
+Its old rule had rejected three practice answers that matched at least 1,007 of 1,027 characters.
+We tested eight ways to make that decision using passages from sixteen books and known wrong answers.
+The best rules kept wrong answers out while accepting only nine English passages and six Finnish passages.
+The next experiment will trace why two earlier searches produced no possible answers.
+
+## Step 1526 · SELFLOOR
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1526-C1-REPLAY | A miscalibrated readability floor explains near-exact abstentions. Replay the archived selector and compare the best certificate with the exact practice text. | CONTROL PASS. All 51 decisions and witness bytes reproduced. Both floors failed for 1,027-letter 1516 EN0 and 1,016-letter 1523 FI1, including their exact texts. The 1,009-letter 1523 EN1 failed both, and its exact text passed both. A separate 1,025-letter 1498 excluded arm cleared both floors and still abstained. |
+| 1526-HELDOUT-FLOOR | A replacement readability floor can accept at least 90% of fresh book passages with up to 20 simulated errors and zero negatives. | NOTHING. Best English 9/64 and Finnish 6/64, all clean. Zero of 8,143 negative observations accepted at a 0.015 required margin. C2 freeze and re-grade stopped at Stage 1. |
+
+[Report](SELFLOOR_20261120.md) · [Receipts](../results/selfloor_1526_20261120/)
+
+## Step 1522 · LJGRADE31
+
+The 31-card long job found readable Finnish candidates but chose none, and the true branches for the other three practice puzzles hit their time limits.
+The 30-card method read the English pilot exactly at 31 cards, but two other practice puzzles produced no legal text under the same settings.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1522-LONG-CHECK / Tier 1 | The frozen branch search preserves legal planted keys, and a legal wrong move row that matches the opening is excluded by the full case. | Hash the finished job and its referenced inputs, verify frozen C1, replay each planted key, and force the keys and a wrong row in their case formulas. | CONTROL PASS · 884 copied files and nine referenced ladder inputs matched. Four planted keys were SAT and reproduced 36 messages. The legal wrong row matched all 449 known reads and was UNSAT. |
+| 1522-LONG-C1 / Tier 1 | The 149-branch 31-card search can supply at least three qualifying C1 picks with a silent shuffle. | Grade the full eligible archive, then locate the branch for each opened planted key. | FAIL 0/4 · EN0, EN1 and FI0 had empty pools and their true branches capped. FI1 best 1,019/1,027, 83 legal texts, C1 abstained. Shuffle silent. No true branch was refuted. |
+| 1522-TRANSFER-PILOT / Tier 1 | The frozen H59/H14 and pinned E+P pipeline can rescue EN1 at 31 cards. | Run both hybrid streams, pin unanimous non-tail letters, re-solve, and apply C1 to the sealed pool at 449 known reads. | PASS · Both hybrid bests 1,026, all 478 pins correct, 356 pinned texts, exact C1 pick reproduced all nine messages. |
+| 1522-TRANSFER-DEV / Tier 1 | The same pipeline can give at least three qualifying picks across the opened 31-card panel with a silent shuffle and zero wrong picks. | Finish EN0, FI0, FI1 and the matched shuffle, seal decisions, and re-solve the EN1 truth-removed view. | FAIL 1/4 · EN1 1,027, EN0/FI0 no legal texts, FI1 best 1,019 with abstention. Both shuffle arms UNSAT. EN1 truth-removed best 1,003, with a 997-letter wrong fallback pick that legally re-encrypted. No fresh gate. |
+
+[Report](LJGRADE31_20261120.md) · [Receipts](../results/ljgrade31_1522_20261120/)
+
 ## Daily summary — November 20, 2026, step 1523
 
 We tested four new practice puzzles with two-fifths of the letters known and the reading positions hidden.
