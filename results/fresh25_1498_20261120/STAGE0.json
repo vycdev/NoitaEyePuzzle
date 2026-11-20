@@ -1,0 +1,131 @@
+{
+  "utc": "2026-11-20T04:34:59.722810+00:00",
+  "awake_seconds": 146.7076425839914,
+  "remaining_seconds": 12453.291928040911,
+  "free_bytes": 44236800000,
+  "status": "PASS",
+  "commitments": [
+    {
+      "commit": "67c0e5b6699deb57af326a5a265aa543cc9c99d7",
+      "path": "results/known25_1493_20261120/FREEZE.json",
+      "bytes": 15201,
+      "sha256": "f94fe9ff959ff73057fef8604212793401e18f455dd3e208da1999bee8d351e7"
+    },
+    {
+      "commit": "cde0b3b78ba342b89c921c9b1fde7082faccef70",
+      "path": "results/known25_1493_20261120/FRESH_PLAN.json",
+      "bytes": 81462,
+      "sha256": "b741c48dfbc2c3fe486335a5137f37b2ac3354336a7eba95f358fc57190dcebf"
+    },
+    {
+      "commit": "cde0b3b78ba342b89c921c9b1fde7082faccef70",
+      "path": "results/known25_1493_20261120/SOURCE_RESERVATION.json",
+      "bytes": 4762,
+      "sha256": "261ae5a1a9855720238a0c6ca408313aeb01ee6bae41f30010c16d909904b6dd"
+    },
+    {
+      "commit": "eb6d35b757de9be8f1d491972de1de76352c7ee9",
+      "path": "results/known25_1493_20261120/FRESH_PACKETS.json",
+      "bytes": 152370,
+      "sha256": "ad1570c86122b153ab42129977344e79e744c5041830e49cfcffaaddfdd3d134"
+    },
+    {
+      "commit": "ab7e89ce1303b1ab5ee1366b7102b6a34212edd9",
+      "path": "results/known25_1493_20261120/STAGE3.json",
+      "bytes": 224,
+      "sha256": "9033287413ca76023a75717af7160a9414e998f2fd4cd1194b148835b7188087"
+    },
+    {
+      "commit": "04b1d7fb6df420c41374e4e7282671c323b62bc5",
+      "path": "results/known25_1493_20261120/FRESH_SEAL_AUDIT.json",
+      "bytes": 1032,
+      "sha256": "cd17842e9197a58212aa36936850bf2353cf7d77757ec3d1c2484a3f60c25ed7"
+    },
+    {
+      "commit": "04b1d7fb6df420c41374e4e7282671c323b62bc5",
+      "path": "results/known25_1493_20261120/FRESH_HANDOFF.md",
+      "bytes": 1853,
+      "sha256": "598745bf7f42674701dd68dfa48b6c95cd329c62e73e30825eb082e69d2fd6d8"
+    },
+    {
+      "commit": "04b1d7fb6df420c41374e4e7282671c323b62bc5",
+      "path": "results/known25_1493_20261120/REPRODUCE.md",
+      "bytes": 3703,
+      "sha256": "cc2590f8946c5cbf83d6ac00c912fd8d06b8f6f99f81a8c287f1dbafab007370"
+    },
+    {
+      "commit": "04b1d7fb6df420c41374e4e7282671c323b62bc5",
+      "path": "notes/KNOWN25_20261120.md",
+      "bytes": 4491,
+      "sha256": "e9c0f2b2146ad5a7942a7659912648e7b321bb4bdcb4ff58659efe33c4e3452b"
+    },
+    {
+      "commit": "4c1bde9628ed3dd618effdf1d6ad10fc3e55b5ae",
+      "path": "results/known25_1493_20261120/DEV_DECISIONS.json",
+      "bytes": 3481,
+      "sha256": "60aab16aed06c676dbf374fe1ff4ecef2bb62ffb9d477d1846da2d95ac3fa09a"
+    }
+  ],
+  "engine_blobs": {
+    "scripts/kn25_1493_lazy.py": "7d46524947464340e3a4c125a2973d4bb3502e26",
+    "scripts/kn25_1493_eager.py": "d47fd4afd91408affa7db5eb3c682461ab9d20ee"
+  },
+  "frozen_source_count": 8,
+  "frozen_dependency_count": 55,
+  "score_tables": [
+    {
+      "path": "generated/kn25_1493/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "generated/kn25_1493/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "path": "generated/kn25_1493/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "generated/kn25_1493/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  ],
+  "root_exporter": {
+    "source": {
+      "path": "generated/cn1420/stock/root_export.cpp",
+      "bytes": 36314,
+      "sha256": "9e5e56b9787889326a77854e5b55db45a236a9e488aa5f90c48f0ba7b6abcf0b"
+    },
+    "binary": {
+      "path": "generated/kn25_1498/root_export",
+      "bytes": 411608,
+      "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+    }
+  },
+  "frozen_order": [
+    "fresh_null_en",
+    "fresh_en0",
+    "fresh_fi0",
+    "fresh_en1",
+    "fresh_fi1"
+  ],
+  "development_replay": {
+    "case": "dev_EN_c",
+    "packet": {
+      "path": "generated/kn25_1493/inputs/dev_EN_c.txt",
+      "bytes": 14761,
+      "sha256": "4efe2d2ecef4bfbdcf15b856ce4771e4688ed078af9c96c28e66822c11d7911d"
+    },
+    "witness": {
+      "path": "generated/kn25_1493/outputs/dev_dev_EN_c_selection/C1.json",
+      "bytes": 18133,
+      "sha256": "6557240754afd15ce876956e814389fb239b47ca4c59c66dbd7a67f1ff62ac9b"
+    },
+    "exact_messages": 9,
+    "letters": 1027
+  }
+}
