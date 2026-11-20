@@ -1,0 +1,112 @@
+{
+  "awake_seconds": 3055.0375398007454,
+  "cases": {
+    "opened_en0": {
+      "C1": null,
+      "C1_P": null,
+      "C1_P_status": "EMPTY",
+      "C1_rule": "abstain",
+      "best_correct": null,
+      "best_distance": null,
+      "certificates": 0,
+      "child": {
+        "bytes": 1058,
+        "path": "generated/tf1485/panel/opened_en0/frontier/child.json",
+        "sha256": "e3f1a1202585436b9301c9fbc001118852456240927ec72b9c088e87c3c2cd22"
+      },
+      "first_seconds": -1,
+      "native": {
+        "beam_pruned": 0,
+        "certified_completions": 0,
+        "distinct_texts": 0,
+        "elapsed_seconds": 1200.003775833,
+        "enqueued": 128224,
+        "expanded": 128123,
+        "failures": 128045,
+        "first_branches": 1,
+        "first_candidates": 25,
+        "first_certificate_seconds": -1,
+        "first_empty": 0,
+        "first_prunes": 0,
+        "hidden_expanded": 128122,
+        "invalid_suffixes": 0,
+        "ordinary_hidden_expanded": 0,
+        "scored_enqueues": 128223,
+        "status": "CAPPED"
+      },
+      "planted_exact_messages": 9,
+      "proof_attempts": [],
+      "readable_pool": 0,
+      "verified_certificates": 0,
+      "watchdog": null
+    },
+    "opened_en1": {
+      "C1": null,
+      "C1_P": null,
+      "C1_P_status": "AMBIGUOUS",
+      "C1_rule": "abstain",
+      "best_correct": 992,
+      "best_distance": 35,
+      "best_legal_sha256": "ac33924ac9b96c7b362f418fc55b87eb82c59af3f52c62db2ebae9c241040d2a",
+      "certificates": 400,
+      "child": {
+        "bytes": 1057,
+        "path": "generated/tf1485/panel/opened_en1/frontier/child.json",
+        "sha256": "8eb8e81591b057d3d9c3fa1826a66aefc424f2be3c3afb9414349f0bb784e4be"
+      },
+      "first_seconds": 95.908326083,
+      "native": {
+        "beam_pruned": 109700,
+        "certified_completions": 400,
+        "distinct_texts": 400,
+        "elapsed_seconds": 258.483989333,
+        "enqueued": 260672,
+        "expanded": 147177,
+        "failures": 4743,
+        "first_branches": 1,
+        "first_candidates": 25,
+        "first_certificate_seconds": 95.908326083,
+        "first_empty": 0,
+        "first_prunes": 0,
+        "hidden_expanded": 147176,
+        "invalid_suffixes": 28962,
+        "ordinary_hidden_expanded": 142434,
+        "scored_enqueues": 260671,
+        "status": "TEXT_LIMIT"
+      },
+      "planted_exact_messages": 9,
+      "proof_attempts": [
+        {
+          "candidate_sha256": "bfe13cc17a0c1470a28a00a641fa58bc09bc79d1b1bf46e4af744df32b0d74ed",
+          "distance": 59,
+          "far_sha256": "8743847afa88ca7bba56c1a5b60ee8df44f547f94bfd54f384e8caf910774bb2",
+          "rank": 200,
+          "seconds": 0,
+          "status": "SAT_POOL"
+        },
+        {
+          "candidate_sha256": "46c339c549e2c944e8d29a3afd9daa5a5106b26dfa51f4d99ed2483a2a3d8b86",
+          "distance": 58,
+          "far_sha256": "8743847afa88ca7bba56c1a5b60ee8df44f547f94bfd54f384e8caf910774bb2",
+          "rank": 199,
+          "seconds": 0,
+          "status": "SAT_POOL"
+        },
+        {
+          "candidate_sha256": "ac33924ac9b96c7b362f418fc55b87eb82c59af3f52c62db2ebae9c241040d2a",
+          "distance": 55,
+          "far_sha256": "8743847afa88ca7bba56c1a5b60ee8df44f547f94bfd54f384e8caf910774bb2",
+          "rank": 224,
+          "seconds": 0,
+          "status": "SAT_POOL"
+        }
+      ],
+      "readable_pool": 204,
+      "verified_certificates": 400,
+      "watchdog": null
+    }
+  },
+  "free_bytes": 51609600000,
+  "remaining_seconds": 11344.962460199255,
+  "utc": "2026-11-19T23:54:26.052210+00:00"
+}

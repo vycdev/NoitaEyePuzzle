@@ -1,3 +1,22 @@
+## Daily summary — November 19, 2026, step 1485
+
+We tested a practice puzzle solver that guesses a hidden letter before choosing detailed card moves.
+It matched brute force on twenty-four small puzzles and recovered all nine messages with each of eight supplied keys.
+The archived English replay recovered 1,027 of 1,027 letters in its closest answer.
+At the shorter clue length, one of four opened puzzles and one of four development puzzles passed the accuracy check.
+The fresh practice test stayed closed.
+
+<!-- BEGIN_TEXTFIRST38_1485 -->
+## Step 1485 · TEXTFIRST38
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1485-READ | Branch on the first hidden letter with the least reader-site support, then propagate the common decks and moves. | CORRECTNESS PASS. Toy key and text equality on 24 cases, 8/8 supplied keys, archived 449-letter replay best 1,027. |
+| 1485-TRANSFER | Check whether first-letter branching clears the 3/8 plateau and transfers with frozen C1 and C1-P. | PRACTICE DIAGNOSTIC. Opened 1/4, development 1/4, 2/2 silent shuffles. |
+
+[Report](TEXTFIRST38_20261119.md)
+<!-- END_TEXTFIRST38_1485 -->
+
 ## Daily summary — November 19, 2026, step 1480
 
 We traced four stalled practice puzzles and found that each correct path was still waiting when time ran out.
@@ -31918,3 +31937,26 @@ The compact clause engine replayed the 29-card case exactly and verified supplie
 | --- | --- | ---: | --- | --- | --- | --- |
 | 2026-11-19 | 1483 | 1 | Card-label width can scale with deck size while preserving the 29-card formula. Compare the pinned replay and brute-force toys, and run 31- and 33-card supplied-key controls. | CORRECTNESS PASS. 29-card C1 1,027/1,027 and 400 nine-message replays. Clause hashes and counts match. All 24 toys match. Both larger planted keys pass and both wrong legal rows are rejected. | 1,200 s and 400 texts for the 29-card replay. | [Stage 0](../results/deckclause_1483_20261119/STAGE0.json) |
 | 2026-11-19 | 1483 | 1 | Compact clauses may cross the 31-card L1249 wall at 7/16 known and supplied floor readers. Pair en1 and fi0 against 1457 F1/F2. | NOTHING for recovery. 0/2 certificates, 0/2 C1 returns, 0.702/0.716 GiB peak. First model absent/135.28 s. Pilot stop withheld the remaining panel and gate. | 1,200 s and 400 texts per case, two workers, 4 GiB each. | [Stage 1](../results/deckclause_1483_20261119/STAGE1.json) |
+
+<!-- FOLDED_step1486_IDEAS_ROWS -->
+<a id="folded-step1486-ideas-rows"></a>
+# Step 1486 · November 19, 2026
+
+The English archive replay returned the exact text from seeds alone, while collapsing repair lineages cost one letter on the exact Finnish selection. Language-guided W4 search reached 904 and 847 on the two English pilots, so the panel and fresh gate were skipped.
+
+| Date / step / tier | Hypothesis and test | Result | Receipt |
+| --- | --- | --- | --- |
+| 2026-11-19 / 1486 / Tier 1 | Retaining the best repair descendant per seed can remove C1 near-duplicate abstentions. Replay all 41 archived English and Finnish pools. | NOTHING for a rule change. R2 distance 26 exceeds 20.54 and guarded R0 margin .004622 misses .005332 on new_en_A. Seeds only 1027, collapse 1026. C_fi falls 1027→1026, so the original rule stays. | [Replay](../results/w4phase_1486_20261119/STAGE0.json) |
+| 2026-11-19 / 1486 / Tier 1 | Steer the W4 clause engine with the best legal text’s S5 sweep. 29 cards, floor readers, unknown names, 7/16 known. | NOTHING for recovery. Exact sets on 24 toys. Pilot A_en 904 vs 960 and new_en_C1 847 vs 944. C1 abstained on both. G English panel —/5, skipped by rule. Budget 1,200 awake seconds and 400 texts per case. | [W4PHASE](W4PHASE_20261119.md) |
+
+<!-- FOLDED_step1488_IDEAS_ROWS -->
+<a id="folded-step1488-ideas-rows"></a>
+# Step 1488 · TYPEPROBE38
+
+Readable synthetic text appeared, but the unchanged engine and the engine given every letter's true move type each passed zero of four cases. Supplying only the types of letters missing from the known prefixes also passed zero of four, so the answer-free probe stayed closed.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | --- | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1488 | 1 | Add L1249 type assumptions for 29 cards with supplied floor readers and 3/8 known, then test exact key sets and archived replay. | CORRECTNESS PASS. Eighteen archived message replays, supplied key SAT, legal wrong row UNSAT, and 440 keys across all 216 toy type assignments matched brute force. | Two workers and 4 GiB watchdog per child. | [Stage 0](../results/typeprobe38_1488_20261120/STAGE0.json) |
+| 2026-11-20 | 1488 | 1 | Require at least two extra 98% C1 returns with all true types supplied on four 3/8 practice cases. | NOTHING for C1 gains. Baseline 0/4 and oracle 0/4. EN_a oracle best 1,011/1,027 with exact replay and C1 abstention. Two oracle children hit the memory watchdog. Probe, broader panel and fresh gate stayed closed. | 600 awake seconds and 400 texts per case and arm. | [Stage 1](../results/typeprobe38_1488_20261120/STAGE1.json) |
+| 2026-11-20 | 1488 | 1 | Supply only the true types of letters absent from each known prefix, with C1 unchanged. | NOTHING for C1 gains. 0/4. Best legal EN_a candidate 1,018/1,027, opened fi1 1,002/1,027. Absent type counts were 4, 9, 4 and 6. | Same 600-second and 400-text caps. | [Absent types](../results/typeprobe38_1488_20261120/ABSENT.json) |
