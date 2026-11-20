@@ -1,0 +1,78 @@
+{
+  "utc": "2026-11-20T14:41:48Z",
+  "awake_seconds": 1578.0763771659695,
+  "remaining_seconds": 11921.92362283403,
+  "free_bytes": 27607040000,
+  "status": "PASS",
+  "cases": {
+    "en1": {
+      "layouts": {
+        "stride-15": {
+          "pins": 475,
+          "original_counts": [
+            213,
+            0
+          ],
+          "new_texts": 564,
+          "new_readable": 11,
+          "pre_best": 1000,
+          "pinned_best": 1010,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 475,
+          "wrong_positions": [],
+          "precision": 1.0
+        }
+      },
+      "true_layout": "stride-15",
+      "pre_best": 1000,
+      "pinned_best": 1010,
+      "combined_best": 1010,
+      "pick": {
+        "rank": 748,
+        "text_sha256": "6b1af07a0cda0535c471c6b4763b06850605b0912c900bc2914171815e5b9430",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/pr1521/pilot_en1/en1_pick/selected.json",
+          "bytes": 18166,
+          "sha256": "dd3b032393233259086b330a087ad27dd56079f0166c6ec875434ee57361d9d8"
+        },
+        "arm": "pinned",
+        "fourgram": -2.348422108324087,
+        "fivegram": -2.302284921721648,
+        "layout": "stride-15",
+        "correct": 1010,
+        "residuals_certified": 17,
+        "residual_positions": [
+          533,
+          534,
+          536,
+          538,
+          540,
+          542,
+          543,
+          544,
+          545,
+          548,
+          549,
+          550,
+          551,
+          553,
+          667,
+          675,
+          676
+        ]
+      },
+      "rule": "guarded R0",
+      "qualifies": true,
+      "wrong_pick": false,
+      "readable": 11,
+      "miss": null,
+      "evaluable": true
+    }
+  },
+  "output_commits": {
+    "en1": "6bdfec18143230c8df93c1bdb8d19cf54ff28fec"
+  },
+  "continuation": "EN1 C1-pick required at 1007 correct with exact nine-message replay"
+}

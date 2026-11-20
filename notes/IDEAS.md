@@ -1,3 +1,26 @@
+## Daily summary — November 20, 2026, step 1521
+
+We fixed the hidden letters that earlier candidates agreed on and searched again.
+One English practice puzzle rose from 1,000 to 1,010 correct letters, and both Finnish puzzles still cleared 98 percent.
+All three chosen answers reproduced every encoded message.
+The other English puzzle rose from 933 to 1,000 correct letters, and the shuffled test stayed silent.
+Four new practice puzzles and a shuffle are sealed for a later run.
+
+## Step 1521 · PINSOLVE25RW
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1521-PIN-CHECK | Reuse the frozen pinned solver on withheld-reader layouts and verify against seven-card enumeration, a known 29-card key, a legal wrong row and the archived 1512 receipts. | PASS. 192/192 toy comparisons, nine exact replays, 617 true pins SAT, a wrong row matching 410 known reads UNSAT, and all five archived censuses and pool scores reproduced. |
+| 1521-PIN-PILOT | Unanimous pins from EN1’s 213 archived candidates will produce a C1 pick at 98% or better under the frozen solve cap. | SIGNAL on opened synthetic text. All 475 pins matched. Best 1,000 to 1,010 of 1,027, with a C1 pick and 17 equivalent differences certified by nine exact replays. |
+| 1521-DEVELOPMENT | Apply the same rule per kept layout. Require 3/4, preserve both Finnish picks, filter out qualifying inputs and require zero wrong picks and a silent shuffle. | PASS 3/4. EN1 1,010, FI0 1,027, FI1 1,022. EN0 reached 1,000 and C1 abstained. 1,887 of 1,889 pins matched. Zero wrong picks in all views. Shuffle silent. |
+| 1521-FRESH | Freeze and seal a new withheld-reader panel after development passes, and launch only with 150 awake minutes remaining. | HANDOFF. Two English and two Finnish plants plus one shuffle sealed. 139.0 minutes remained and the panel is ungraded. |
+
+| Law | Readers | Cards | Known | Budget per retained layout |
+|---|---|---:|---|---|
+| L1249 | From F, withheld | 29 | 2/5 (410/1,027) | 1,200 awake seconds and 400 texts per original arm, plus 900 seconds and 2,000 texts for pinned E+P |
+
+[Report](PINSOLVE25RW_20261120.md) · [Receipts](../results/pinsolve25rw_1521_20261120/)
+
 ## Daily summary — November 20, 2026, step 1516
 
 We tested four new practice puzzles with 30 cards and two-fifths of their letters supplied.
@@ -32442,3 +32465,16 @@ Compiling the fixed letters made the EN1 puzzle formulas smaller and both solver
 | --- | ---: | ---: | --- | --- | --- | --- |
 | 2026-11-20 | 1518 | 1 | Substituting outside letters into the L1249 formula preserves exact window completions. Compare against exhaustive seven-card text sets and a legal 29-card key and wrong-row control. | CORRECTNESS PASS. 64/64 exact text sets. Nine-message replay and supplied key SAT, legal wrong row UNSAT despite matching all 410 known reads. | 48-letter full-size window. | [Stage 0](../results/localrepair25b_1518_20261120/STAGE0.json) |
 | 2026-11-20 | 1518 | 1 | L1249, 29 cards, readers from F withheld, 2/5 known. Compiled EN1 windows should return at least 5/10 certified neighbours on paired positive controls. | NOTHING for timed repair. Compiled 0/10, legacy 0/10, clauses 4,195,913 to 3,009,281 median. All compiled controls left 25 move rows free. No readable text or fresh panel. | 120 awake s per query, two workers, 4 GiB each. | [Report](LOCALREPAIR25B_20261120.md) |
+
+<!-- FOLDED_step1519_IDEAS_ROWS -->
+<!-- Original notes/pending/step1519_IDEAS_ROWS.md · 585c4a4a2eb685f751da5ae330f8a0ab0eaf3543 · SHA-256 6716adf6aefcd902c133faaa72be822dfc2111fea079e2e2780155d8bd7e143a -->
+## Step 1519 · STALLORDER29
+
+Three ways to choose hidden letters rescued neither archived practice stall in 900 seconds, and C1 selected no readable text. The best German result improved from 825 to 946 correct letters and the best English result from 979 to 981, so the portfolio and control trials stayed closed.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1519-ORDER-CHECK / Tier 1 | Changing hidden-letter decision priority preserves the legal puzzle certificates. | Compare O1/O2/O3 with brute force on twelve seven-card puzzles and test the supplied German 1 key. | CONTROL PASS · 36 exact key and text set comparisons, twelve hook-free trace matches, and all 1,027 letters replayed under every order. |
+| 1519-ORDER-PILOT / Tier 1 | A structural order rescues an archived stall and C1 selects a legal text with at least 1,007 correct letters. | Run reverse, most-hidden-message-first, and repeated-window-first orders on German 1, then English 1, at 900 seconds and 400 texts each. | NOTHING · 0/2 rescues, 221 legal texts, best 946 German and 981 English, six C1 abstentions. Portfolio, no-harm, and shuffle gated off. |
+
+[Report](STALLORDER29_20261120.md) · [Receipts](../results/stallorder29_1519_20261120/)
