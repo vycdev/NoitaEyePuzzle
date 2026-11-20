@@ -1,0 +1,141 @@
+{
+  "utc": "2026-11-20T11:01:29.868552+00:00",
+  "awake_seconds": 595.864,
+  "remaining_seconds": 12004.136,
+  "free_bytes": 29573120000,
+  "status": "PASS",
+  "table": {
+    "path": "generated/lb1510/S_m.bin",
+    "bytes": 119206296,
+    "sha256": "7ab4f3c31b07d1a6e2845d7152ff22d9e9d359276775791c88e2d706fd805d32"
+  },
+  "roundtrip": {
+    "sample_folds": [
+      [
+        "de",
+        "Grüße aus Köln, süße Straße; Fußgänger, ÄÖÜ!",
+        "grusse aus koln susse strasse fussganger aou"
+      ],
+      [
+        "sv",
+        "Åsa åt blåbär, Östen åt äpplen — rödgröt.",
+        "asa at blabar osten at applen rodgrot"
+      ]
+    ],
+    "exact_messages": 9,
+    "characters": 1027,
+    "disjoint_windows": 9,
+    "shuffle_attempts": [
+      2,
+      7,
+      4,
+      12,
+      14,
+      15,
+      6,
+      7,
+      8
+    ],
+    "generator_pins": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/tq1283_common.py",
+        "bytes": 6435,
+        "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/fg1389_run.py",
+        "bytes": 24813,
+        "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+      }
+    ]
+  },
+  "previous_cutoff": -3.5,
+  "archived": {
+    "views": {
+      "full": 63,
+      "truth_removed": 63,
+      "shuffle": 7
+    },
+    "recorded_m_scores": {
+      "full": 56,
+      "truth_removed": 53,
+      "shuffle": 0
+    },
+    "archive_u": {
+      "correct": 25,
+      "wrong": 0,
+      "abstain": 38,
+      "truth_removed_picks": 1,
+      "shuffle_picks": 0
+    },
+    "source_card_combinations": 22
+  },
+  "opened": {
+    "shuffle": {
+      "certificates": 0,
+      "best_pool_correct": null,
+      "m_top": null,
+      "u": {
+        "rule": "abstain",
+        "correct": null
+      },
+      "search_status": "UNSAT"
+    },
+    "p0": {
+      "certificates": 8,
+      "best_pool_correct": 825,
+      "m_top": {
+        "S": -4.828690781486624,
+        "rank": 1,
+        "text_sha256": "0e3c60f0e6e15c2f4627ae3e89171851faad0a765dd56627db5e350efed38ec5"
+      },
+      "u": {
+        "rule": "abstain",
+        "correct": null
+      },
+      "search_status": "CAPPED"
+    },
+    "p1": {
+      "certificates": 400,
+      "best_pool_correct": 1027,
+      "m_top": {
+        "S": -3.5764492131567325,
+        "rank": 93,
+        "text_sha256": "e653d84771929fc5185c2a8974d791baa00266ea34ec8b5a0805fe598a6b9538"
+      },
+      "u": {
+        "rule": "abstain",
+        "correct": null
+      },
+      "search_status": "TEXT_LIMIT"
+    },
+    "p2": {
+      "certificates": 1,
+      "best_pool_correct": 1027,
+      "m_top": {
+        "S": -4.006778636972942,
+        "rank": 1,
+        "text_sha256": "b6d8566dc5eba18512e004d5b409f732a9855b2654566d0a9ff83952a0a59964"
+      },
+      "u": {
+        "rule": "abstain",
+        "correct": null
+      },
+      "search_status": "EXHAUSTED"
+    },
+    "p3": {
+      "certificates": 1,
+      "best_pool_correct": 1027,
+      "m_top": {
+        "S": -3.542344884602516,
+        "rank": 1,
+        "text_sha256": "9ab52d658a0acc13b8dfb81196656b2bc1c538570cfca3f622de29093bda5c62"
+      },
+      "u": {
+        "rule": "abstain",
+        "correct": null
+      },
+      "search_status": "EXHAUSTED"
+    }
+  }
+}
