@@ -1,3 +1,28 @@
+## Daily summary — November 20, 2026, step 1497
+
+We tested two ways of searching four practice puzzles with only 385 of their 1,027 letters supplied.
+Both ways found keys that reproduced all nine messages on an extra practice puzzle where the older searches had found none.
+With 25 more letters supplied on a comparison puzzle, the new search returned readable text with 1,025 of the 1,027 letters right.
+The scoring rule chose a text at the required accuracy for one of the four puzzles in the main test.
+There was no readable return from the shuffled control, and the fresh test stayed closed.
+
+<!-- BEGIN_HYBRID38_1497 -->
+## Step 1497 · HYBRID38
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1497-BUILD | Encode all routes on messages 5–9 or on messages 1–4 and expand the other tails when replay fails. | CORRECTNESS PASS. Each arm matched 16 toys, admitted 100 archived certificates and rejected a legal wrong move row. Estimated peak 3.31 GiB. |
+| 1497-PILOT | Test both halves under the frozen C1 and opened-en0 admission rule. | ADVANCE H59. Both reached 400 EN_a certificates, best 1,006 and 1,011. Both certified opened en0, with 323 H59 and 52 H14 certificates. C1 abstained on both 3/8 packets. At 2/5, H59 returned 1,025 correct with all nine messages exact. |
+| 1497-DEV | Run the chosen H59 arm on the four fixed plants and a suffix shuffle. | FAIL. C1 1/4 at 98%, silent shuffle. Best texts in case order matched 1,006, 1,026, 1,027 and 1,011 letters. C1 returned en1. The report-only union also returned EN_c at 1,026. |
+| 1497-FRESH | Seal fresh plants and a shuffle only after the development test passes. | CLOSED. Development required three qualifying returns and got one. |
+
+| Law | Readers | Cards | Known | Engine | Result | Budget |
+|---|---|---:|---|---|---|---|
+| L1249 | Floor, supplied | 29 | 3/8 (385/1,027) | H59 with frozen C1 | Development 1/4 at 98%, silent shuffle | 1,200 awake seconds and 400 texts per search |
+
+[Report](HYBRID38_20261120.md) · [Receipts](../results/hybrid38_1497_20261120/)
+<!-- END_HYBRID38_1497 -->
+
 ## Daily summary — November 20, 2026, step 1496
 
 We gave the solver 449 of the 1,027 letters in four practice puzzles and withheld which of the three legal reading layouts each puzzle used.
@@ -21,6 +46,25 @@ The fresh test stayed closed because the development test required three success
 
 [Report](READERSOFF30B_20261120.md) · [Receipts](../results/readersoff30b_1496_20261120/)
 <!-- END_READERSOFF30B_1496 -->
+
+## Step 1499 · LJFIX31
+
+The watchdog now stops and reaps its own solver child, and the scratch restart kept all four finished branches. The launcher accepted the request at 05:36:46 UTC and the job resumed with all four finished branches still intact, with no readable text at the first verified checkpoint.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | --- | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1499 | 1 | Preserve the crashed synthetic puzzle checkpoint. | PASS. All 281 files and 78,381,397 bytes matched. | Copy and hash. | [Preservation](../results/ljfix31_1499_20261120/copy.json) |
+| 2026-11-20 | 1499 | 1 | Stop only the owned solver child under both watchdog limits and on shutdown. | PASS. All three children reaped, zero permission errors. | One worker. | [Watchdog](../results/ljfix31_1499_20261120/watchdog.json) |
+| 2026-11-20 | 1499 | 1 | Resume the frozen 31-card search after interrupting a scratch copy. | PASS. Four finished units kept, two crash attempts charged 958 s each, fresh interrupted shard retried with its remaining time. No certificates. | One worker. | [Resume](../results/ljfix31_1499_20261120/resume.json) |
+| 2026-11-20 | 1499 | 1 | Submit the same resume command with the preserved checkpoint. | ACCEPTED 05:36:46 UTC. Running at 05:39:22 UTC with all four completed units intact. | Two workers, 44 h. | [Acceptance](../results/ljfix31_1499_20261120/acceptance.json) |
+
+## Step 1498 · FRESH25
+
+The frozen two-engine solver recovered readable text on three of four fresh plants with 1,025, 1,027 and 1,025 correct letters and legal keys that re-encrypted all nine messages exactly. The shuffled control stayed silent, so the fresh 29-card known-text frontier moved from 7/16 to 2/5. [Report](FRESH25_20261120.md)
+
+| Row | Hypothesis and test | Tier 1 result |
+| --- | --- | --- |
+| 1498-FRESH25 | Run the frozen lazy + E+P union with C1 on four sealed L1249 plants with 29 cards, floor readers and 2/5 known (410/1,027), plus a blind suffix shuffle. Budget 1,200 awake seconds and 400 distinct texts per engine and case. | PASS, 3/4 at the 98% gate, all four residual letters certified by exact nine-message replay, shuffle empty under both engines. EN0 C1 abstained, best engine certificate 979/1,027. Tracked fresh frontier 2/5. |
 
 ## Step 1495 · EPFIN30
 
