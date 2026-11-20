@@ -51,7 +51,7 @@ def close():
                 shutil.copy2(path, SAVED / path.name)
     for folder in ("inputs", "answers"):
         for path in (WORK / folder).glob("dev-*"):
-            if "-compare." not in path.name and ".root.txt" not in path.name:
+            if path.name.partition(".")[2] in {"json", "txt", "root.json"}:
                 shutil.copy2(path, SAVED / path.name)
     if (WORK / "prior.json").exists():
         shutil.copy2(WORK / "prior.json", SAVED / "prior.json")

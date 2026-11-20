@@ -32602,3 +32602,14 @@ Readable synthetic text appeared. The unbranched runs found certificates on 1 of
 | 1527-CHECK / Tier 1 | E+P preserves the planted keys and excludes legal wrong moves that pass the opening. | Round trip and wrong-row test at 29–31 cards, then reproduce an archived FI1 certificate. | CONTROL PASS · 27 message replays and three wrong-row rejections. Archived FI1 hash matched. |
 | 1527-UNBRANCHED / Tier 1 | Giving each original miss a longer uninterrupted root search can yield a full certificate. | Unbranched E+P on 31-card EN0 and FI0 for 2,400 seconds each. | CAPPED · EN0 > 2,400 s, 0 certificates, 0 complete models, C1 abstained. FI0 > 2,400 s, 0 certificates, 0 complete models, C1 abstained. |
 | 1527-SCALE / Tier 1 | Timing on matched texts will support a longer job if the 31-card median is below six hours or Stage 1 certifies. | Measure time to first certificate with unchanged E+P and C1, 1,200 seconds per 29/30-card case and 2,400 per 31-card case. | Certificate rates 3/4, 2/4, 1/4. The median of 3 directly measured same-text steps was 3.60× per card, with a range of 2.16–3.90×. Including the capped steps, the median is compatible with 2.88× and higher. The 31-card shuffle yielded 0 replayed texts, 0 above the readability floor, and C1 abstained. No long job requested. |
+
+
+## Folded lane handoff · step1531
+
+## Step 1531 · FRAME31
+
+E+P already lets untouched cards keep their slot in a rotating frame, so the audit ended before a new solver run. Changing the coordinate labels alone leaves the formula size unchanged.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1531-FRAME / Tier 1 | Unchanged-unless-touched transport in a rotating frame could reduce formula growth if E+P lacks it. | Read E+P and the lazy 1488 engine, match the rotating-frame equations to the existing clauses, and verify the archived formula counts across the 29–31-card roots. | EARLY CLOSE. E+P already advances by reindexing its source wires and uses guarded equality at untouched swap slots. Both coordinate descriptions give the same counts. Median variables added are 50,515 from 29 to 30 cards and 18,989.5 from 30 to 31. Zero new solver runs, no new readable text and no long-job request. [Report](FRAME31_20261120.md) |
