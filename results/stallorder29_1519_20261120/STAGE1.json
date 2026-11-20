@@ -1,0 +1,2241 @@
+{
+  "utc": "2026-11-20T15:35:01.860157+00:00",
+  "awake_seconds": 6132.2,
+  "remaining_seconds": 6467.8,
+  "free_bytes": 18636800000,
+  "status": "NEGATIVE",
+  "cases": {
+    "German1": {
+      "O1": {
+        "evaluable": true,
+        "certificates": 1,
+        "best_correct": 817,
+        "first_qualifying_s": null,
+        "c1": {
+          "rule": "abstain",
+          "correct": null,
+          "certificate_s": null,
+          "sha256": null
+        },
+        "rescue": false,
+        "wrong_pick": false,
+        "per_order": [
+          {
+            "order": "O1",
+            "seconds": 899.2733,
+            "certificates": 1,
+            "best": 817,
+            "first_qualifying": null
+          }
+        ],
+        "decisions": {
+          "path": "generated/so1519/runs/German1/O1_decision.json",
+          "bytes": 941,
+          "sha256": "3a84bb873f2e531fc14a996aaa88bf0b843a8046fa144692c90d9c655119e76a"
+        },
+        "runs": [
+          {
+            "order": "O1",
+            "cap": 900,
+            "evaluable": true,
+            "child": {
+              "argv": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "-B",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/so1519_worker.py",
+                "patched",
+                "search",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/German1/packet.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/German1/root.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/runs/German1/O1/pool.json",
+                "707310.150994",
+                "400",
+                "706411.150994",
+                "O1"
+              ],
+              "utc": "2026-11-20T14:04:56.891702+00:00",
+              "cap": 900,
+              "free_bytes_before": 28262400000,
+              "rss_limit_bytes": 4294967296,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null,
+              "awake_seconds": 899.2733,
+              "peak_rss_bytes": 2113372160,
+              "log": {
+                "path": "generated/so1519/runs/German1/O1/child/log",
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            },
+            "output": {
+              "path": "generated/so1519/runs/German1/O1/pool.json",
+              "bytes": 41704,
+              "sha256": "93d69048fee85bf41d0ee278b81fc118b1cf0db715add24889739a00cc5df90e"
+            },
+            "status": "CAPPED",
+            "sat": {
+              "restarts": 73022,
+              "conflicts": 964781,
+              "decisions": 23921767,
+              "propagations": 2384675322
+            },
+            "cnf": {
+              "variables": 505449,
+              "clauses": 3948477,
+              "literals": 11732582
+            },
+            "hook": {
+              "order": "O1",
+              "positions": 578,
+              "first_positions": [
+                [
+                  0,
+                  97
+                ],
+                [
+                  0,
+                  96
+                ],
+                [
+                  0,
+                  95
+                ],
+                [
+                  0,
+                  94
+                ],
+                [
+                  0,
+                  93
+                ],
+                [
+                  0,
+                  92
+                ],
+                [
+                  0,
+                  91
+                ],
+                [
+                  0,
+                  90
+                ],
+                [
+                  0,
+                  89
+                ],
+                [
+                  0,
+                  88
+                ],
+                [
+                  0,
+                  87
+                ],
+                [
+                  0,
+                  86
+                ]
+              ],
+              "ranked_positions_sha256": "461a3a2ca945bb56f305e20fe300335851661f51b35b95aaa2085bec347c4c81",
+              "matched_windows": 0,
+              "hidden_in_windows": 0,
+              "groups": 578,
+              "variables": 15606,
+              "encountered": 22847012,
+              "changed": 22311104,
+              "first_changes": [
+                {
+                  "old_rank": 514,
+                  "new_rank": 0,
+                  "old_var": 492239,
+                  "new_var": 181349,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    97
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 1,
+                  "old_var": 492239,
+                  "new_var": 180750,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    96
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 2,
+                  "old_var": 492239,
+                  "new_var": 180151,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    95
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 3,
+                  "old_var": 492239,
+                  "new_var": 179552,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    94
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 4,
+                  "old_var": 492239,
+                  "new_var": 178953,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    93
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 5,
+                  "old_var": 492239,
+                  "new_var": 178354,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    92
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 6,
+                  "old_var": 492239,
+                  "new_var": 177755,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    91
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 7,
+                  "old_var": 492239,
+                  "new_var": 177156,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    90
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 8,
+                  "old_var": 492239,
+                  "new_var": 176557,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    89
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 9,
+                  "old_var": 492239,
+                  "new_var": 175958,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    88
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 10,
+                  "old_var": 492239,
+                  "new_var": 175359,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    87
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 11,
+                  "old_var": 492239,
+                  "new_var": 174760,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    86
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 12,
+                  "old_var": 492239,
+                  "new_var": 174161,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    85
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 13,
+                  "old_var": 492239,
+                  "new_var": 173562,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    84
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 14,
+                  "old_var": 492239,
+                  "new_var": 172963,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    83
+                  ]
+                },
+                {
+                  "old_rank": 514,
+                  "new_rank": 15,
+                  "old_var": 492239,
+                  "new_var": 172364,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    82
+                  ]
+                }
+              ]
+            },
+            "build_seconds": 16.64572379202582,
+            "first_model_seconds": 91.93636049993802
+          }
+        ]
+      },
+      "O2": {
+        "evaluable": true,
+        "certificates": 50,
+        "best_correct": 861,
+        "first_qualifying_s": null,
+        "c1": {
+          "rule": "abstain",
+          "correct": null,
+          "certificate_s": null,
+          "sha256": null
+        },
+        "rescue": false,
+        "wrong_pick": false,
+        "per_order": [
+          {
+            "order": "O2",
+            "seconds": 900.0546,
+            "certificates": 50,
+            "best": 861,
+            "first_qualifying": null
+          }
+        ],
+        "decisions": {
+          "path": "generated/so1519/runs/German1/O2_decision.json",
+          "bytes": 4471,
+          "sha256": "8a664b6ec147a1c98462203bf5259ea764326a3f35605cec69e7f9b8bcd225fe"
+        },
+        "runs": [
+          {
+            "order": "O2",
+            "cap": 900,
+            "evaluable": true,
+            "child": {
+              "argv": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "-B",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/so1519_worker.py",
+                "patched",
+                "search",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/German1/packet.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/German1/root.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/runs/German1/O2/pool.json",
+                "708210.052179083",
+                "400",
+                "707311.052179083",
+                "O2"
+              ],
+              "utc": "2026-11-20T14:19:56.796141+00:00",
+              "cap": 900,
+              "free_bytes_before": 27811840000,
+              "rss_limit_bytes": 4294967296,
+              "reaped": true,
+              "returncode": -9,
+              "watchdog": "time",
+              "awake_seconds": 900.0546,
+              "peak_rss_bytes": 2057502720,
+              "log": {
+                "path": "generated/so1519/runs/German1/O2/child/log",
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            },
+            "output": {
+              "path": "generated/so1519/runs/German1/O2/pool.json",
+              "bytes": 1501166,
+              "sha256": "59f0dfb656cd704aaa586b25ac20fbc97d1e0a1e76ec52aa12c0a7ddb5f67e65"
+            },
+            "status": "CAPPED",
+            "sat": {
+              "restarts": 19820,
+              "conflicts": 202901,
+              "decisions": 6389148,
+              "propagations": 1918322978
+            },
+            "cnf": {
+              "variables": 505449,
+              "clauses": 3948477,
+              "literals": 11732582
+            },
+            "hook": {
+              "order": "O2",
+              "positions": 578,
+              "first_positions": [
+                [
+                  4,
+                  59
+                ],
+                [
+                  4,
+                  60
+                ],
+                [
+                  4,
+                  61
+                ],
+                [
+                  4,
+                  62
+                ],
+                [
+                  4,
+                  63
+                ],
+                [
+                  4,
+                  64
+                ],
+                [
+                  4,
+                  65
+                ],
+                [
+                  4,
+                  66
+                ],
+                [
+                  4,
+                  67
+                ],
+                [
+                  4,
+                  68
+                ],
+                [
+                  4,
+                  69
+                ],
+                [
+                  4,
+                  70
+                ]
+              ],
+              "ranked_positions_sha256": "aa626775393a2e5136f7969cdb6fdd8ae96e37f6cb947fe6edbbd59671a7b02d",
+              "matched_windows": 0,
+              "hidden_in_windows": 0,
+              "groups": 578,
+              "variables": 15606,
+              "encountered": 5642005,
+              "changed": 5508379,
+              "first_changes": [
+                {
+                  "old_rank": 408,
+                  "new_rank": 0,
+                  "old_var": 492239,
+                  "new_var": 288348,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    59
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 1,
+                  "old_var": 492239,
+                  "new_var": 288948,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    60
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 2,
+                  "old_var": 492239,
+                  "new_var": 289547,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    61
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 3,
+                  "old_var": 492239,
+                  "new_var": 290146,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    62
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 4,
+                  "old_var": 492239,
+                  "new_var": 290745,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    63
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 5,
+                  "old_var": 492239,
+                  "new_var": 291344,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    64
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 6,
+                  "old_var": 492239,
+                  "new_var": 291943,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    65
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 7,
+                  "old_var": 492239,
+                  "new_var": 292542,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    66
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 8,
+                  "old_var": 492239,
+                  "new_var": 293141,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    67
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 9,
+                  "old_var": 492239,
+                  "new_var": 293740,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    68
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 10,
+                  "old_var": 492239,
+                  "new_var": 294339,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    69
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 11,
+                  "old_var": 492239,
+                  "new_var": 294938,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    70
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 12,
+                  "old_var": 492239,
+                  "new_var": 295537,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    71
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 13,
+                  "old_var": 492239,
+                  "new_var": 296136,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    72
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 14,
+                  "old_var": 492239,
+                  "new_var": 296735,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    73
+                  ]
+                },
+                {
+                  "old_rank": 408,
+                  "new_rank": 15,
+                  "old_var": 492239,
+                  "new_var": 297334,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    74
+                  ]
+                }
+              ]
+            },
+            "build_seconds": 16.74226562504191,
+            "first_model_seconds": 226.8262142080348
+          }
+        ]
+      },
+      "O3": {
+        "evaluable": true,
+        "certificates": 95,
+        "best_correct": 946,
+        "first_qualifying_s": null,
+        "c1": {
+          "rule": "abstain",
+          "correct": null,
+          "certificate_s": null,
+          "sha256": null
+        },
+        "rescue": false,
+        "wrong_pick": false,
+        "per_order": [
+          {
+            "order": "O3",
+            "seconds": 899.4964,
+            "certificates": 95,
+            "best": 946,
+            "first_qualifying": null
+          }
+        ],
+        "decisions": {
+          "path": "generated/so1519/runs/German1/O3_decision.json",
+          "bytes": 7711,
+          "sha256": "ef4f801d3166a3556ec286e844900d08b27630880973bf2e7033c19787b29ee8"
+        },
+        "runs": [
+          {
+            "order": "O3",
+            "cap": 900,
+            "evaluable": true,
+            "child": {
+              "argv": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "-B",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/so1519_worker.py",
+                "patched",
+                "search",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/German1/packet.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/German1/root.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/runs/German1/O3/pool.json",
+                "709111.548462333",
+                "400",
+                "708212.548462333",
+                "O3"
+              ],
+              "utc": "2026-11-20T14:34:58.296858+00:00",
+              "cap": 900,
+              "free_bytes_before": 27648000000,
+              "rss_limit_bytes": 4294967296,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null,
+              "awake_seconds": 899.4964,
+              "peak_rss_bytes": 2112651264,
+              "log": {
+                "path": "generated/so1519/runs/German1/O3/child/log",
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            },
+            "output": {
+              "path": "generated/so1519/runs/German1/O3/pool.json",
+              "bytes": 2840898,
+              "sha256": "fc92842053194ce9ba375f8007f61198ed4ab65952b2b1a7002868060f29f080"
+            },
+            "status": "CAPPED",
+            "sat": {
+              "restarts": 20622,
+              "conflicts": 224471,
+              "decisions": 5496020,
+              "propagations": 2058485850
+            },
+            "cnf": {
+              "variables": 505449,
+              "clauses": 3948477,
+              "literals": 11732582
+            },
+            "hook": {
+              "order": "O3",
+              "positions": 578,
+              "first_positions": [
+                [
+                  6,
+                  53
+                ],
+                [
+                  6,
+                  54
+                ],
+                [
+                  6,
+                  55
+                ],
+                [
+                  6,
+                  56
+                ],
+                [
+                  6,
+                  57
+                ],
+                [
+                  6,
+                  58
+                ],
+                [
+                  6,
+                  59
+                ],
+                [
+                  6,
+                  60
+                ],
+                [
+                  6,
+                  61
+                ],
+                [
+                  6,
+                  62
+                ],
+                [
+                  6,
+                  63
+                ],
+                [
+                  6,
+                  64
+                ]
+              ],
+              "ranked_positions_sha256": "a5d6700496cf08802bc1e9afb66df0bd053005ac635f688973aad7048bea7653",
+              "matched_windows": 49,
+              "hidden_in_windows": 51,
+              "groups": 578,
+              "variables": 15606,
+              "encountered": 4760045,
+              "changed": 4595096,
+              "first_changes": [
+                {
+                  "old_rank": 577,
+                  "new_rank": 0,
+                  "old_var": 492239,
+                  "new_var": 375930,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    53
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 1,
+                  "old_var": 492239,
+                  "new_var": 376529,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    54
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 2,
+                  "old_var": 492239,
+                  "new_var": 377128,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    55
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 3,
+                  "old_var": 492239,
+                  "new_var": 377727,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    56
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 4,
+                  "old_var": 492239,
+                  "new_var": 378326,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    57
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 5,
+                  "old_var": 492239,
+                  "new_var": 378925,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    58
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 6,
+                  "old_var": 492239,
+                  "new_var": 379524,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    59
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 7,
+                  "old_var": 492239,
+                  "new_var": 380123,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    60
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 8,
+                  "old_var": 492239,
+                  "new_var": 380722,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    61
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 9,
+                  "old_var": 492239,
+                  "new_var": 381321,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    62
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 10,
+                  "old_var": 492239,
+                  "new_var": 381920,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    63
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 11,
+                  "old_var": 492239,
+                  "new_var": 382519,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    64
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 12,
+                  "old_var": 492239,
+                  "new_var": 383118,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    65
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 13,
+                  "old_var": 492239,
+                  "new_var": 383717,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    66
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 14,
+                  "old_var": 492239,
+                  "new_var": 384316,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    6,
+                    67
+                  ]
+                },
+                {
+                  "old_rank": 577,
+                  "new_rank": 15,
+                  "old_var": 492239,
+                  "new_var": 414629,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    7,
+                    52
+                  ]
+                }
+              ]
+            },
+            "build_seconds": 16.97245274996385,
+            "first_model_seconds": 130.38148129195906
+          }
+        ]
+      }
+    },
+    "English1": {
+      "O1": {
+        "evaluable": true,
+        "certificates": 2,
+        "best_correct": 978,
+        "first_qualifying_s": null,
+        "c1": {
+          "rule": "abstain",
+          "correct": null,
+          "certificate_s": null,
+          "sha256": null
+        },
+        "rescue": false,
+        "wrong_pick": false,
+        "per_order": [
+          {
+            "order": "O1",
+            "seconds": 899.344,
+            "certificates": 2,
+            "best": 978,
+            "first_qualifying": null
+          }
+        ],
+        "decisions": {
+          "path": "generated/so1519/runs/English1/O1_decision.json",
+          "bytes": 1086,
+          "sha256": "6250a048ba01cc062a55c8e1cd55787d736e2f1815b4f92c25d1e1d0d3014033"
+        },
+        "runs": [
+          {
+            "order": "O1",
+            "cap": 900,
+            "evaluable": true,
+            "child": {
+              "argv": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "-B",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/so1519_worker.py",
+                "patched",
+                "search",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/English1/packet.txt",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/English1/root.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/runs/English1/O1/pool.json",
+                "710014.409043541",
+                "400",
+                "709115.409043541",
+                "O1"
+              ],
+              "utc": "2026-11-20T14:50:01.161915+00:00",
+              "cap": 900,
+              "free_bytes_before": 27525120000,
+              "rss_limit_bytes": 4294967296,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null,
+              "awake_seconds": 899.344,
+              "peak_rss_bytes": 2402058240,
+              "log": {
+                "path": "generated/so1519/runs/English1/O1/child/log",
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            },
+            "output": {
+              "path": "generated/so1519/runs/English1/O1/pool.json",
+              "bytes": 71907,
+              "sha256": "d5ce8cfe4de6349dde55ceffa4ffcfd7628b8b6d01c12dc0d3ab8fe669c8468b"
+            },
+            "status": "CAPPED",
+            "sat": {
+              "restarts": 37809,
+              "conflicts": 443918,
+              "decisions": 11291377,
+              "propagations": 1769312715
+            },
+            "cnf": {
+              "variables": 538588,
+              "clauses": 4234475,
+              "literals": 12599293
+            },
+            "hook": {
+              "order": "O1",
+              "positions": 617,
+              "first_positions": [
+                [
+                  0,
+                  97
+                ],
+                [
+                  0,
+                  96
+                ],
+                [
+                  0,
+                  95
+                ],
+                [
+                  0,
+                  94
+                ],
+                [
+                  0,
+                  93
+                ],
+                [
+                  0,
+                  92
+                ],
+                [
+                  0,
+                  91
+                ],
+                [
+                  0,
+                  90
+                ],
+                [
+                  0,
+                  89
+                ],
+                [
+                  0,
+                  88
+                ],
+                [
+                  0,
+                  87
+                ],
+                [
+                  0,
+                  86
+                ]
+              ],
+              "ranked_positions_sha256": "680a062d1764ddad0f081ef26ac5ce0182af86397d1a71cf98f1361b686c888a",
+              "matched_windows": 0,
+              "hidden_in_windows": 0,
+              "groups": 617,
+              "variables": 16659,
+              "encountered": 10474938,
+              "changed": 10244273,
+              "first_changes": [
+                {
+                  "old_rank": 549,
+                  "new_rank": 0,
+                  "old_var": 525925,
+                  "new_var": 193760,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    97
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 1,
+                  "old_var": 525925,
+                  "new_var": 193161,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    96
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 2,
+                  "old_var": 525925,
+                  "new_var": 192562,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    95
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 3,
+                  "old_var": 525925,
+                  "new_var": 191963,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    94
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 4,
+                  "old_var": 525925,
+                  "new_var": 191364,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    93
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 5,
+                  "old_var": 525925,
+                  "new_var": 190765,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    92
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 6,
+                  "old_var": 525925,
+                  "new_var": 190166,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    91
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 7,
+                  "old_var": 525925,
+                  "new_var": 189567,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    90
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 8,
+                  "old_var": 525925,
+                  "new_var": 188968,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    89
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 9,
+                  "old_var": 525925,
+                  "new_var": 188369,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    88
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 10,
+                  "old_var": 525925,
+                  "new_var": 187770,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    87
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 11,
+                  "old_var": 525925,
+                  "new_var": 187171,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    86
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 12,
+                  "old_var": 525925,
+                  "new_var": 186572,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    85
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 13,
+                  "old_var": 525925,
+                  "new_var": 185973,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    84
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 14,
+                  "old_var": 525925,
+                  "new_var": 185374,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    83
+                  ]
+                },
+                {
+                  "old_rank": 549,
+                  "new_rank": 15,
+                  "old_var": 525925,
+                  "new_var": 184775,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    82
+                  ]
+                }
+              ]
+            },
+            "build_seconds": 20.149553624913096,
+            "first_model_seconds": 400.5423050840618
+          }
+        ]
+      },
+      "O2": {
+        "evaluable": true,
+        "certificates": 73,
+        "best_correct": 981,
+        "first_qualifying_s": null,
+        "c1": {
+          "rule": "abstain",
+          "correct": null,
+          "certificate_s": null,
+          "sha256": null
+        },
+        "rescue": false,
+        "wrong_pick": false,
+        "per_order": [
+          {
+            "order": "O2",
+            "seconds": 899.5219,
+            "certificates": 73,
+            "best": 981,
+            "first_qualifying": null
+          }
+        ],
+        "decisions": {
+          "path": "generated/so1519/runs/English1/O2_decision.json",
+          "bytes": 6200,
+          "sha256": "186afbcd4e3d8b2f2893f544710d414ff6162e0fec3a477c2e5f358d0727f38f"
+        },
+        "runs": [
+          {
+            "order": "O2",
+            "cap": 900,
+            "evaluable": true,
+            "child": {
+              "argv": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "-B",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/so1519_worker.py",
+                "patched",
+                "search",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/English1/packet.txt",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/English1/root.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/runs/English1/O2/pool.json",
+                "710914.256569666",
+                "400",
+                "710015.256569666",
+                "O2"
+              ],
+              "utc": "2026-11-20T15:05:01.015481+00:00",
+              "cap": 900,
+              "free_bytes_before": 27525120000,
+              "rss_limit_bytes": 4294967296,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null,
+              "awake_seconds": 899.5219,
+              "peak_rss_bytes": 1714864128,
+              "log": {
+                "path": "generated/so1519/runs/English1/O2/child/log",
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            },
+            "output": {
+              "path": "generated/so1519/runs/English1/O2/pool.json",
+              "bytes": 2189575,
+              "sha256": "2437fd628497cc41100a47eb9a492e2115685da51fc52b9640d81fcf80b08167"
+            },
+            "status": "CAPPED",
+            "sat": {
+              "restarts": 25576,
+              "conflicts": 267853,
+              "decisions": 9469736,
+              "propagations": 2171064291
+            },
+            "cnf": {
+              "variables": 538588,
+              "clauses": 4234475,
+              "literals": 12599293
+            },
+            "hook": {
+              "order": "O2",
+              "positions": 617,
+              "first_positions": [
+                [
+                  4,
+                  54
+                ],
+                [
+                  4,
+                  55
+                ],
+                [
+                  4,
+                  56
+                ],
+                [
+                  4,
+                  57
+                ],
+                [
+                  4,
+                  58
+                ],
+                [
+                  4,
+                  59
+                ],
+                [
+                  4,
+                  60
+                ],
+                [
+                  4,
+                  61
+                ],
+                [
+                  4,
+                  62
+                ],
+                [
+                  4,
+                  63
+                ],
+                [
+                  4,
+                  64
+                ],
+                [
+                  4,
+                  65
+                ]
+              ],
+              "ranked_positions_sha256": "b1db28b8e0aa21290361eeda534d01e506c900c2351bd96a4001a08d55ddf690",
+              "matched_windows": 0,
+              "hidden_in_windows": 0,
+              "groups": 617,
+              "variables": 16659,
+              "encountered": 8366837,
+              "changed": 8145701,
+              "first_changes": [
+                {
+                  "old_rank": 435,
+                  "new_rank": 0,
+                  "old_var": 525925,
+                  "new_var": 308258,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    54
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 1,
+                  "old_var": 525925,
+                  "new_var": 308857,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    55
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 2,
+                  "old_var": 525925,
+                  "new_var": 309456,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    56
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 3,
+                  "old_var": 525925,
+                  "new_var": 310055,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    57
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 4,
+                  "old_var": 525925,
+                  "new_var": 310654,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    58
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 5,
+                  "old_var": 525925,
+                  "new_var": 311253,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    59
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 6,
+                  "old_var": 525925,
+                  "new_var": 311852,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    60
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 7,
+                  "old_var": 525925,
+                  "new_var": 312451,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    61
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 8,
+                  "old_var": 525925,
+                  "new_var": 313050,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    62
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 9,
+                  "old_var": 525925,
+                  "new_var": 313649,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    63
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 10,
+                  "old_var": 525925,
+                  "new_var": 314248,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    64
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 11,
+                  "old_var": 525925,
+                  "new_var": 314847,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    65
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 12,
+                  "old_var": 525925,
+                  "new_var": 315446,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    66
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 13,
+                  "old_var": 525925,
+                  "new_var": 316045,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    67
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 14,
+                  "old_var": 525925,
+                  "new_var": 316644,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    68
+                  ]
+                },
+                {
+                  "old_rank": 435,
+                  "new_rank": 15,
+                  "old_var": 525925,
+                  "new_var": 317243,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    4,
+                    69
+                  ]
+                }
+              ]
+            },
+            "build_seconds": 18.067660375032574,
+            "first_model_seconds": 265.46533429203555
+          }
+        ]
+      },
+      "O3": {
+        "evaluable": true,
+        "certificates": 0,
+        "best_correct": null,
+        "first_qualifying_s": null,
+        "c1": {
+          "rule": "abstain",
+          "correct": null,
+          "certificate_s": null,
+          "sha256": null
+        },
+        "rescue": false,
+        "wrong_pick": false,
+        "per_order": [
+          {
+            "order": "O3",
+            "seconds": 899.3225,
+            "certificates": 0,
+            "best": null,
+            "first_qualifying": null
+          }
+        ],
+        "decisions": {
+          "path": "generated/so1519/runs/English1/O3_decision.json",
+          "bytes": 940,
+          "sha256": "9651306981b17181fc737667ee937e2258a17350aed6895e4c188f995a6cc557"
+        },
+        "runs": [
+          {
+            "order": "O3",
+            "cap": 900,
+            "evaluable": true,
+            "child": {
+              "argv": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "-B",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/so1519_worker.py",
+                "patched",
+                "search",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/English1/packet.txt",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/English1/root.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/runs/English1/O3/pool.json",
+                "711815.508543625",
+                "400",
+                "710916.508543625",
+                "O3"
+              ],
+              "utc": "2026-11-20T15:20:02.273465+00:00",
+              "cap": 900,
+              "free_bytes_before": 18882560000,
+              "rss_limit_bytes": 4294967296,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null,
+              "awake_seconds": 899.3225,
+              "peak_rss_bytes": 2331983872,
+              "log": {
+                "path": "generated/so1519/runs/English1/O3/child/log",
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            },
+            "output": {
+              "path": "generated/so1519/runs/English1/O3/pool.json",
+              "bytes": 11925,
+              "sha256": "d4ac9476744f64a1e0df69529fa2e26e4987c5789d23dd34021bceab8a0492da"
+            },
+            "status": "CAPPED",
+            "sat": {
+              "restarts": 40996,
+              "conflicts": 368084,
+              "decisions": 20436074,
+              "propagations": 2364969698
+            },
+            "cnf": {
+              "variables": 538588,
+              "clauses": 4234475,
+              "literals": 12599293
+            },
+            "hook": {
+              "order": "O3",
+              "positions": 617,
+              "first_positions": [
+                [
+                  0,
+                  85
+                ],
+                [
+                  0,
+                  86
+                ],
+                [
+                  0,
+                  87
+                ],
+                [
+                  0,
+                  88
+                ],
+                [
+                  0,
+                  89
+                ],
+                [
+                  0,
+                  90
+                ],
+                [
+                  0,
+                  91
+                ],
+                [
+                  0,
+                  92
+                ],
+                [
+                  0,
+                  93
+                ],
+                [
+                  0,
+                  94
+                ],
+                [
+                  3,
+                  63
+                ],
+                [
+                  3,
+                  64
+                ]
+              ],
+              "ranked_positions_sha256": "606f0b0b8c3c6c9518bbfe62945a4a994c9f887d10ba33b8fc65af562ecac6b1",
+              "matched_windows": 32,
+              "hidden_in_windows": 97,
+              "groups": 617,
+              "variables": 16659,
+              "encountered": 19490564,
+              "changed": 19188445,
+              "first_changes": [
+                {
+                  "old_rank": 616,
+                  "new_rank": 0,
+                  "old_var": 525925,
+                  "new_var": 186572,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    85
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 1,
+                  "old_var": 525925,
+                  "new_var": 187171,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    86
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 2,
+                  "old_var": 525925,
+                  "new_var": 187770,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    87
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 3,
+                  "old_var": 525925,
+                  "new_var": 188369,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    88
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 4,
+                  "old_var": 525925,
+                  "new_var": 188968,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    89
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 5,
+                  "old_var": 525925,
+                  "new_var": 189567,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    90
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 6,
+                  "old_var": 525925,
+                  "new_var": 190166,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    91
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 7,
+                  "old_var": 525925,
+                  "new_var": 190765,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    92
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 8,
+                  "old_var": 525925,
+                  "new_var": 191364,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    93
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 9,
+                  "old_var": 525925,
+                  "new_var": 191963,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    0,
+                    94
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 10,
+                  "old_var": 525925,
+                  "new_var": 285732,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    3,
+                    63
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 11,
+                  "old_var": 525925,
+                  "new_var": 286331,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    3,
+                    64
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 12,
+                  "old_var": 525925,
+                  "new_var": 286930,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    3,
+                    65
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 13,
+                  "old_var": 525925,
+                  "new_var": 287529,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    3,
+                    66
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 14,
+                  "old_var": 525925,
+                  "new_var": 288128,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    3,
+                    67
+                  ]
+                },
+                {
+                  "old_rank": 616,
+                  "new_rank": 15,
+                  "old_var": 525925,
+                  "new_var": 288727,
+                  "old_position": [
+                    8,
+                    112
+                  ],
+                  "new_position": [
+                    3,
+                    68
+                  ]
+                }
+              ]
+            },
+            "build_seconds": 16.43004466604907,
+            "first_model_seconds": null
+          }
+        ]
+      }
+    }
+  },
+  "pilot": null,
+  "chosen": null
+}

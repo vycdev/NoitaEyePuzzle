@@ -1,0 +1,380 @@
+{
+  "utc": "2026-11-20T14:02:13.523217+00:00",
+  "awake_seconds": 563.893,
+  "remaining_seconds": 12036.107,
+  "free_bytes": 28262400000,
+  "status": "FROZEN",
+  "prior_freeze": {
+    "path": "results/langblind29_1510_20261120/FREEZE.json",
+    "bytes": 20332,
+    "sha256": "606f5058b9ed48e6a39af92eeaccb9d6c28fa50568b1801b2e22b0f785eaac0d"
+  },
+  "engine": {
+    "path": "scripts/es1487_engine.py",
+    "bytes": 5708,
+    "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+  },
+  "exporter": {
+    "path": "generated/dc1483/root_export",
+    "bytes": 444808,
+    "sha256": "87e90f38ff2bc333f7faacc57eac0ae3c42cac3a3644f224ebf9d3b8dcecfd3f"
+  },
+  "scorer": [
+    {
+      "path": "scripts/lr1434_score.py",
+      "bytes": 3339,
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "path": "scripts/pf1474_select.py",
+      "bytes": 10311,
+      "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+    },
+    {
+      "path": "scripts/lf1458_grade.py",
+      "bytes": 4560,
+      "sha256": "df24eea4b3d7da0efa8d1894c09e6e50117f0beb98fa6ca0b7afb45a450812bd"
+    },
+    {
+      "path": "scripts/rv1454_grade.py",
+      "bytes": 5982,
+      "sha256": "aa3838ea05e3c2b9912ec3a8a484deb0705688407f8710ee2d2d08251025efe7"
+    }
+  ],
+  "guard": {
+    "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+    "bytes": 1231,
+    "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+  },
+  "installed_backend": {
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "bytes": 5172976,
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "versions": {
+    "python": "3.12.15",
+    "pysat": "1.9.dev17",
+    "numpy": "2.5.4"
+  },
+  "backend": {
+    "module": {
+      "path": "generated/so1519/native/pysolvers.cpython-312-darwin.so",
+      "bytes": 1379264,
+      "sha256": "b77d4fe909fe717351c0a58d19684a2cf287cabfa825be4813ab019822ce31a5"
+    },
+    "public_source": {
+      "path": "generated/so1519/python-sat.tar.gz",
+      "bytes": 6113790,
+      "sha256": "826e9ef8a8086f5139c05eb89aaa05ebfa72f8a622cd7be429d10a2b1cbb1955"
+    },
+    "url": "https://files.pythonhosted.org/packages/d8/90/dfe512facf5def6efd483c05506495860d5fffb33573f09b419fd1f8d5b8/python_sat-1.9.dev17.tar.gz",
+    "jobs": 94,
+    "all_reaped": true,
+    "child_awake_seconds": 197.133,
+    "peak_rss_bytes": 216252416,
+    "minimum_free_bytes": 28262400000
+  },
+  "task_code": [
+    {
+      "path": "scripts/so1519_base.py",
+      "bytes": 873,
+      "sha256": "a7e9c7a470ffa92d3bc2985260ffd959a710e0bdc324bcbd536a935e100177c6"
+    },
+    {
+      "path": "scripts/so1519_order.py",
+      "bytes": 4639,
+      "sha256": "7482384d697cffe63712d16a40cae4a84e3897f8ff4f2beb07887409e83c51ca"
+    },
+    {
+      "path": "scripts/so1519_native.cpp",
+      "bytes": 2465,
+      "sha256": "7598a8d4a55847132bd518a4708e113bdc93ec0c5bd30553cad4acc01be0d5bf"
+    },
+    {
+      "path": "scripts/so1519_native.hpp",
+      "bytes": 487,
+      "sha256": "e39acf8e40d2b3cd7ac065c5a9cfd71f5e19d423f82134ed0fd6a480188538c6"
+    },
+    {
+      "path": "scripts/so1519_build.py",
+      "bytes": 4550,
+      "sha256": "dd5fe4027d76fb8995a620937fe5f328511d95e1b1b084bde55c1689d6b58f60"
+    },
+    {
+      "path": "scripts/so1519_worker.py",
+      "bytes": 6660,
+      "sha256": "6a617507953ec3b7762c1cf95703638d6154f45a6cc1bda8d73b5d11a6875f56"
+    },
+    {
+      "path": "scripts/so1519_experiment.py",
+      "bytes": 21767,
+      "sha256": "328d98571472accc62e08c9ae9d90c16aa4c7d1017549bca39d73110c493f827"
+    }
+  ],
+  "german1": {
+    "packet": {
+      "path": "generated/so1519/inputs/German1/packet.json",
+      "bytes": 22105,
+      "sha256": "a4f6d1ea9b5d06f6844ad7782d3df9dc8e6487293f50ff76cfbfd94c9e8d7963"
+    },
+    "original": {
+      "path": "generated/lb1510/solver/inputs/p0.json",
+      "bytes": 22105,
+      "sha256": "a4f6d1ea9b5d06f6844ad7782d3df9dc8e6487293f50ff76cfbfd94c9e8d7963"
+    },
+    "root": {
+      "path": "generated/so1519/inputs/German1/root.json",
+      "bytes": 100189,
+      "sha256": "48d373a801d3e6a29436618ae62367f8766d3288333482d68531d7111d411641"
+    },
+    "archived_root": {
+      "path": "generated/lb1510/solver/runs/p0/root.json",
+      "bytes": 100189,
+      "sha256": "d0b7340f377b2a4bcc1aa3fd6358eeb5bef7245a4e8e529b4157909c19734b79"
+    },
+    "root_child": {
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1483/root_export",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/German1/prefix.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/inputs/German1/root.json",
+        "root"
+      ],
+      "utc": "2026-11-20T14:02:12.756324+00:00",
+      "cap": 60,
+      "free_bytes_before": 28221440000,
+      "rss_limit_bytes": 4294967296,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null,
+      "awake_seconds": 0.3213,
+      "peak_rss_bytes": 127680512,
+      "log": {
+        "path": "generated/so1519/inputs/German1/root_child/log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "provenance": {
+      "path": "results/langblind29_1510_20261120/STAGE2_POOLS.json",
+      "bytes": 13115,
+      "sha256": "855b03b50a226a6a39eae01b57c8742f34cc61479e34bde7941cf90be50f396e"
+    },
+    "scorer_assets": [
+      {
+        "path": "generated/sp1515/score/German1/lm_en.bin",
+        "bytes": 4415040,
+        "sha256": "9e44389f600b27bda1ce2d8832b83d234f02ef1a12e857d746c4e22320f4a232"
+      },
+      {
+        "path": "generated/sp1515/score/German1/S_en.bin",
+        "bytes": 119206296,
+        "sha256": "ff7b10697e5071927f658045a620cbbd3acf75ec10d49f8e203ae1c8832b7a54"
+      }
+    ],
+    "ranks": {
+      "O1": {
+        "order": "O1",
+        "positions": 578,
+        "first_positions": [
+          [
+            0,
+            97
+          ],
+          [
+            0,
+            96
+          ],
+          [
+            0,
+            95
+          ],
+          [
+            0,
+            94
+          ],
+          [
+            0,
+            93
+          ],
+          [
+            0,
+            92
+          ],
+          [
+            0,
+            91
+          ],
+          [
+            0,
+            90
+          ],
+          [
+            0,
+            89
+          ],
+          [
+            0,
+            88
+          ],
+          [
+            0,
+            87
+          ],
+          [
+            0,
+            86
+          ]
+        ],
+        "ranked_positions_sha256": "461a3a2ca945bb56f305e20fe300335851661f51b35b95aaa2085bec347c4c81",
+        "matched_windows": 0,
+        "hidden_in_windows": 0
+      },
+      "O2": {
+        "order": "O2",
+        "positions": 578,
+        "first_positions": [
+          [
+            4,
+            59
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            61
+          ],
+          [
+            4,
+            62
+          ],
+          [
+            4,
+            63
+          ],
+          [
+            4,
+            64
+          ],
+          [
+            4,
+            65
+          ],
+          [
+            4,
+            66
+          ],
+          [
+            4,
+            67
+          ],
+          [
+            4,
+            68
+          ],
+          [
+            4,
+            69
+          ],
+          [
+            4,
+            70
+          ]
+        ],
+        "ranked_positions_sha256": "aa626775393a2e5136f7969cdb6fdd8ae96e37f6cb947fe6edbbd59671a7b02d",
+        "matched_windows": 0,
+        "hidden_in_windows": 0
+      },
+      "O3": {
+        "order": "O3",
+        "positions": 578,
+        "first_positions": [
+          [
+            6,
+            53
+          ],
+          [
+            6,
+            54
+          ],
+          [
+            6,
+            55
+          ],
+          [
+            6,
+            56
+          ],
+          [
+            6,
+            57
+          ],
+          [
+            6,
+            58
+          ],
+          [
+            6,
+            59
+          ],
+          [
+            6,
+            60
+          ],
+          [
+            6,
+            61
+          ],
+          [
+            6,
+            62
+          ],
+          [
+            6,
+            63
+          ],
+          [
+            6,
+            64
+          ]
+        ],
+        "ranked_positions_sha256": "a5d6700496cf08802bc1e9afb66df0bd053005ac635f688973aad7048bea7653",
+        "matched_windows": 49,
+        "hidden_in_windows": 51
+      }
+    }
+  },
+  "orders": [
+    "O1",
+    "O2",
+    "O3"
+  ],
+  "copy_window": {
+    "length": 9,
+    "repeats": 3
+  },
+  "single": {
+    "seconds": 900,
+    "max_texts": 400
+  },
+  "portfolio": {
+    "each": 300,
+    "max_unique": 400
+  },
+  "cutoff": 1007,
+  "archive_cases": {
+    "German1": "1510/p0",
+    "English1": "1498/fresh_en0",
+    "Finnish1": "1493-dev/opened_fi1",
+    "EnglishDev": "1493-pilot/dev_EN_a",
+    "German2": "1510/p2",
+    "English2": "1498/fresh_en1"
+  },
+  "before_qualification": true
+}

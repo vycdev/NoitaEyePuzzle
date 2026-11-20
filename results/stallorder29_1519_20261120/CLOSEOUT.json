@@ -1,0 +1,88 @@
+{
+  "utc": "2026-11-20T15:35:21.509744+00:00",
+  "awake_seconds": 6151.849,
+  "remaining_seconds": 6448.151,
+  "free_bytes": 18636800000,
+  "status": "PASS",
+  "pins_verified": 19,
+  "all_reaped": true,
+  "start": {
+    "path": "results/stallorder29_1519_20261120/START.json",
+    "bytes": 243,
+    "sha256": "957b7b64bdbec72825c522489ee8dbf8c88dde4d75ef8861420f5b0fc1840640"
+  },
+  "stages": [
+    {
+      "path": "results/stallorder29_1519_20261120/STAGE0.json",
+      "bytes": 249955,
+      "sha256": "7a440555a753fa5b38c7f346a599c3223d7400ad980f5e980a0cd3147fd313a4"
+    },
+    {
+      "path": "results/stallorder29_1519_20261120/STAGE0_START.json",
+      "bytes": 160,
+      "sha256": "004c83bc0e672ceb88acd4a63cfd7194754a68878ddd56549aeb2f4c9c89bd6e"
+    },
+    {
+      "path": "results/stallorder29_1519_20261120/STAGE1.json",
+      "bytes": 63332,
+      "sha256": "2189b1d3acbe124d521a18e55e3cbd8e3f7916191d7f9b594362721edbc86171"
+    },
+    {
+      "path": "results/stallorder29_1519_20261120/STAGE1_PROGRESS.json",
+      "bytes": 63298,
+      "sha256": "ba18d0cb2afa8440a475916b91e8313e0d88543ae7ecb2833b617c9aeedf8f01"
+    },
+    {
+      "path": "results/stallorder29_1519_20261120/STAGE1_START.json",
+      "bytes": 343,
+      "sha256": "f579854a75a62a02bf37f5feece023fdcc4316aa7b250a35d8e868fec1319065"
+    },
+    {
+      "path": "results/stallorder29_1519_20261120/STAGE2.json",
+      "bytes": 194,
+      "sha256": "c77202af3800458fb7ef0ffd2806d41946890046f081dfa292cbd6a6826132a9"
+    },
+    {
+      "path": "results/stallorder29_1519_20261120/STAGE3.json",
+      "bytes": 633,
+      "sha256": "b44cc613eae1d9d7b20757798f20ef3bc419d4022949cad453b76cba4a4fcdaf"
+    }
+  ],
+  "children": 109,
+  "searches": 6,
+  "total_child_awake_seconds": 5757.715,
+  "minimum_launch_free_bytes": 18882560000,
+  "maximum_peak_rss_bytes": 2402058240,
+  "nonzero_or_watchdog": [
+    {
+      "log": {
+        "path": "generated/so1519/native_initial_attempt/build_jobs/patch/log",
+        "bytes": 106,
+        "sha256": "c0e3788e35623c052ee49124a40a92b51d051b7e8afcef5162d7f90441a13289"
+      },
+      "watchdog": null,
+      "returncode": 1
+    },
+    {
+      "log": {
+        "path": "generated/so1519/runs/German1/O2/child/log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "watchdog": "time",
+      "returncode": -9
+    }
+  ],
+  "inputs": [
+    {
+      "path": "generated/so1519/inputs/English1/intake.json",
+      "bytes": 4692,
+      "sha256": "b07e0339ebed1a5ec86c35fe058d83415c1858d39343a24ae68d901c39486682"
+    },
+    {
+      "path": "generated/so1519/inputs/German1/intake.json",
+      "bytes": 4536,
+      "sha256": "5208a1d49b52ffdddd4ad2fb0ed8cc9997be9408b2d77f8ba07770205dd34b19"
+    }
+  ]
+}
