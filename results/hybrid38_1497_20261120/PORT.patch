@@ -1,0 +1,3043 @@
+--- a/scripts/hy1497_engine.py
++++ b/scripts/hy1497_engine.py
+@@ -1,133 +1,47 @@
+-"""Fully materialize the compact L1249 formula before synthetic puzzle search."""
++"""Mix eager deck routes with lazy replay in the 29-card synthetic puzzle."""
++from functools import partial
+ from pathlib import Path
+ import sys
+ 
+-from pysat.solvers import Cadical300
++from hy1497_case import load_case
++from hy1497_formula import awake
++from hy1497_io import read
++from hy1497_paths import add_prefix_paths
++from hy1497_pool import MeteredFormula, solve
++from hy1497_transport import compact_layout
+ 
+-from cg1426_pool import MeteredFormula, NativeCounts, ProjectedModel, peak_rss
+-from cl1466_engine import load_case
+-from dc1483_lean import compact_layout
+-from ds1484_packets import replay
+-from sc1409_replay_io import read, text_hash, write
+-from sc1409_replay_sat import awake
+-from sc1409_sat import FixedValues, SEED
++EAGER_MESSAGES = {"H59": (4, 5, 6, 7, 8), "H14": (0, 1, 2, 3)}
+ 
+ 
+ def materialize(encoding, arm):
+     if encoding.names is None:
+         return
+-    if arm == "E2":
+-        # Keep each round's next 16 positions together across all messages.
+-        block = 16
+-        paths = encoding.paths
+-        for start in range(0, max(len(p) - 1 for p in paths), block):
+-            for path in paths:
+-                end = min(start + block, len(path) - 1)
+-                if end > start:
+-                    encoding.extend(path[start:end + 1], end - start)
+-    else:
+-        encoding.prepare("A")
+-    assert all(edge in encoding.letters for path in encoding.paths for edge in path[1:])
++    # B preserves the lazy engine's reset prefix and first hidden emission.
++    encoding.prepare("B")
++    for index in EAGER_MESSAGES[arm]:
++        path = encoding.paths[index]
++        encoding.extend(path, len(path) - 1)
++    assert all(edge in encoding.letters for index in EAGER_MESSAGES[arm]
++               for edge in encoding.paths[index][1:])
+ 
+ 
+-def build(solver, case, root, arm):
++def build(solver, case, root, arm, formula_type=MeteredFormula):
+     encoding_type, arguments, _, _, _ = compact_layout("adaptive", case, root)
+-    formula = MeteredFormula(solver)
++    formula = formula_type(solver)
+     encoding = encoding_type(formula, case, root, *arguments)
+     materialize(encoding, arm)
+-    if arm == "E+P":
+-        from w4r1482_paths import add_prefix_paths
+-        add_prefix_paths(encoding, root)
++    # The E+P prefix paths use only known readings, in both message groups.
++    add_prefix_paths(encoding, root)
+     return encoding
+ 
+ 
+-def decode(encoding, values):
+-    """Read the already-constrained text from the model and audit it independently."""
+-    key, pushes = encoding.candidate(values)
+-    text = [[next(letter for letter, lit in encoding.letters[edge].items() if lit in values)
+-             for edge in path[1:]] for path in encoding.paths]
+-    key["plaintext"] = text
+-    replay(encoding.case.packet(), key)
+-    assert all(key["q"][i] == glyph for i, glyph in encoding.case.names.items())
+-    assert all(key["T"][i] == row for i, row in encoding.case.moves.items())
+-    return key, pushes
+-
+-
+-def solve(case, root, output, deadline, limit, started, invoked, arm):
+-    assert arm in {"E", "E2", "E+P"}
+-    with Cadical300() as solver:
+-        solver.configure({"seed": SEED})
+-        encoding = build(solver, case, root, arm)
+-        formula = encoding.formula
+-        solver.set_phases(formula.phases)
+-        initial = formula.counts()
+-        initial_families = formula.family_counts()
+-        fixed = FixedValues(solver)
+-        native = NativeCounts(fixed)
+-        model = ProjectedModel(fixed)
+-        consistent, implied = solver.propagate()
+-        assert not implied
+-        before = encoding.fixed(fixed) if consistent else {}
+-        assert not solver.accum_stats()["conflicts"]
+-        build_elapsed = awake() - started
+-        initial_peak = peak_rss()
+-        first_model = None
+-        models = rejections = 0
+-        certificates = []
+-        status = "CAPPED" if consistent else "UNSAT"
+-        if encoding.names is None:
+-            status = "UNSAT_ROOT"
+-        last = started
+-        previous_fixed = before
+-
+-        def snapshot():
+-            nonlocal last, previous_fixed
+-            last = awake()
+-            if status in {"CAPPED", "TEXT_LIMIT"}:
+-                previous_fixed = encoding.fixed(fixed)
+-            assert not encoding.deferred
+-            write(output, dict(status=status, arm=arm, initial_cnf=initial, current_cnf=formula.counts(),
+-                               initial_families=initial_families, families=formula.family_counts(),
+-                               topology=dict(encoding.topology), native_clauses=native.counts(),
+-                               solver_startup_seconds=started - invoked, build_and_root_seconds=build_elapsed,
+-                               elapsed=last - started, initial_peak_rss_bytes=initial_peak, peak_rss_bytes=peak_rss(),
+-                               sat=solver.accum_stats(), root_fixed=before, fixed=previous_fixed,
+-                               first_model_seconds=first_model, complete_sat_models=models,
+-                               replay_rejections=rejections, certificates=certificates))
+-
+-        snapshot()
+-        while status == "CAPPED" and awake() < deadline - .3:
+-            solver.conf_budget(240)
+-            solver.dec_budget(max(12_000, 2 * formula.variables))
+-            result = solver.solve_limited()
+-            if result is False:
+-                status = "EXHAUSTED" if certificates else "UNSAT"
+-            elif result is True:
+-                models += 1
+-                if first_model is None:
+-                    first_model = awake() - invoked
+-                try:
+-                    key, _ = decode(encoding, model)
+-                except (AssertionError, IndexError, KeyError, StopIteration, ValueError):
+-                    rejections += 1
+-                    status = "REPLAY_ERROR"
+-                    snapshot()
+-                    raise
+-                text = key["plaintext"]
+-                assert encoding.text_key(text) not in encoding.blocked
+-                certificates.append(dict(witness=key, seconds=awake() - started,
+-                                         peak_rss_bytes=peak_rss(), text_sha256=text_hash(text)))
+-                if limit and len(certificates) >= limit:
+-                    status = "TEXT_LIMIT"
+-                else:
+-                    encoding.block_text(text)
+-                snapshot()
+-            if awake() - last >= 4:
+-                snapshot()
+-        snapshot()
++def search(case, root, output, deadline, limit, started, invoked, arm):
++    solve(case, root, output, deadline, limit, started, invoked, "adaptive",
++          builder=partial(build, arm=arm), metadata=dict(arm=arm, transport="compact_two_swaps",
++                                                        eager_messages=[i + 1 for i in EAGER_MESSAGES[arm]]))
+ 
+ 
+ if __name__ == "__main__":
+     started = awake()
+     packet, root, output, deadline, limit, invoked, arm = sys.argv[1:]
+-    solve(load_case(packet), read(root), Path(output), float(deadline), int(limit), started, float(invoked), arm)
++    search(load_case(packet), read(root), Path(output), float(deadline), int(limit), started, float(invoked), arm)
+--- a/scripts/hy1497_watch.py
++++ b/scripts/hy1497_watch.py
+@@ -2,6 +2,7 @@
+ from collections.abc import Callable
+ import ctypes
+ from dataclasses import dataclass
++from datetime import datetime, timezone
+ from functools import cache
+ import os
+ from pathlib import Path
+@@ -10,12 +11,11 @@
+ import subprocess
+ import time
+ 
+-from cn1420_run import resident
+-from lb1394_common import awake, utc
+-from sc1409_replay_io import pin, read, write
++from hy1497_formula import awake
++from hy1497_io import pin, read, write
+ 
+-WORK = Path("results/eplus38_1490_20261120/generated")
+-OUT = Path("results/eplus38_1490_20261120")
++WORK = Path("generated/hy1497")
++OUT = Path("results/hybrid38_1497_20261120")
+ PYTHON = Path("/Users/vycdev/eyeloop/venv/bin/python")
+ GIB = 1 << 30
+ RESERVE = 180
+@@ -24,11 +24,12 @@
+ @cache
+ def started():
+     # START uses the same macOS awake clock as the watchdog.
+-    return read(WORK / "start.json")["awake_ns"] / 1e9
++    source = WORK / "handoff_clock.json" if os.environ.get("HY1497_HANDOFF_CLOCK") == "1" else OUT / "START.json"
++    return read(source)["awake_clock"]
+ 
+ 
+ def remaining():
+-    return started() + 14400 - awake()
++    return started() + 12600 - awake()
+ 
+ 
+ def checkpoint(name, **fields):
+@@ -66,17 +67,20 @@
+         signal.signal(sig, interrupt)
+ 
+ 
+-def initialize_clock():
+-    """Initialize the awake clock for a reproduction with no existing timer."""
+-    path = WORK / "start.json"
+-    if path.is_file():
+-        return
+-    row = dict(utc=utc(), awake_ns=time.clock_gettime_ns(time.CLOCK_UPTIME_RAW),
+-               free_bytes_floor_at_start=shutil.disk_usage(WORK).free, awake_cap_seconds=14400, worker_slots=2,
+-               clock="CLOCK_UPTIME_RAW")
+-    write(path, row)
+-    if not (OUT / "START.json").is_file():
+-        write(OUT / "START.json", row)
++def utc():
++    return datetime.now(timezone.utc).isoformat()
++
++
++LIBPROC = ctypes.CDLL("/usr/lib/libproc.dylib")
++LIBPROC.proc_pidinfo.argtypes = [ctypes.c_int, ctypes.c_int, ctypes.c_uint64,
++                                ctypes.c_void_p, ctypes.c_int]
++LIBPROC.proc_pidinfo.restype = ctypes.c_int
++
++
++def resident(pid):
++    buffer = ctypes.create_string_buffer(256)
++    size = LIBPROC.proc_pidinfo(pid, 4, 0, buffer, len(buffer))
++    return int.from_bytes(buffer.raw[8:16], "little") if size >= 16 else 0
+ 
+ 
+ @dataclass
+@@ -84,11 +88,12 @@
+     name: str
+     cap: float
+     command: Callable
++    cwd: Path | None = None
+ 
+ 
+ def terminate(process):
+     try:
+-        os.killpg(process.pid, signal.SIGKILL)
++        os.kill(process.pid, signal.SIGKILL)
+     except ProcessLookupError:
+         pass
+ 
+@@ -110,8 +115,7 @@
+         self.samples = []
+         self.next_sample = 0
+         with self.log.open("w") as stream:
+-            self.proc = subprocess.Popen(self.command, stdout=stream, stderr=subprocess.STDOUT,
+-                                         process_group=0)
++            self.proc = subprocess.Popen(self.command, stdout=stream, stderr=subprocess.STDOUT, cwd=job.cwd)
+ 
+     def poll(self):
+         rss = resident(self.proc.pid)
+@@ -119,7 +123,7 @@
+         waited, status, metrics = os.wait4(self.proc.pid, os.WNOHANG)
+         elapsed = awake() - self.began
+         watchdog = None
+-        if not waited and (self.peak >= 4 * GIB or elapsed >= self.job.cap):
++        if not waited and (self.peak >= 4 * GIB or elapsed >= self.job.cap or remaining() <= RESERVE):
+             watchdog = "memory" if self.peak >= 4 * GIB else "time"
+             terminate(self.proc)
+             waited, status, metrics = os.wait4(self.proc.pid, 0)
+@@ -151,7 +155,7 @@
+     def stop(self):
+         if self.proc.returncode is None:
+             terminate(self.proc)
+-            self.proc.wait()
++            self.proc.wait(timeout=5)
+ 
+ 
+ def supervise(**lanes):
+--- a/scripts/hy1497_checks.py
++++ b/scripts/hy1497_checks.py
+@@ -1,4 +1,6 @@
+-"""Count the eager formula and check it against finite and archived witnesses."""
++"""Count each hybrid formula and check it against finite and archived witnesses."""
++from collections import Counter
++from contextlib import nullcontext
+ from dataclasses import replace
+ from itertools import islice
+ import json
+@@ -8,33 +10,48 @@
+ 
+ from pysat.solvers import Cadical300
+ 
+-from cg1426_pool import ProjectedModel
+-from cl1466_checks import toy_root
+-from cl1466_engine import LayoutCase, load_case
+-from ds1484_packets import decrypt, encrypt, legal_row, replay
+-from ds1484_checks import banks, brute, signature
+-from ep1490_engine import build, decode, solve
+-from sc1409_replay_io import read, text_hash, verify, write
+-from sc1409_replay_sat import FALSE, TRUE, awake
+-from sc1409_sat import CountOnly, FixedValues, SEED
++from hy1497_pool import ProjectedModel, refine_failures
++from hy1497_toyroot import toy_root
++from hy1497_case import LayoutCase, load_case
++from hy1497_packets import decrypt, encrypt, legal_row, replay
++from hy1497_brute import banks, brute, signature
++from hy1497_engine import EAGER_MESSAGES, build, search
++from hy1497_io import read, text_hash, verify, write
++from hy1497_formula import FALSE, TRUE, Formula, awake
++from hy1497_sat import CountOnly, FixedValues, SEED
++
++
++class CounterFormula(Formula):
++    def section(self, _name):
++        return nullcontext()
+ 
+ 
+ def estimate(entries, arm):
+     counts = {}
+     for label, entry in entries.items():
+         case, root = load_case(entry["clause"]["path"]), read(entry["root"]["path"])
+-        full = build(CountOnly(), case, root, arm)
+-        counts[label] = dict(cnf=full.formula.counts(), families=full.formula.family_counts(),
+-                             topology=dict(full.topology))
++        model = build(CountOnly(), case, root, arm, formula_type=CounterFormula)
++        initial = model.formula.counts()
++        initial_topology = dict(model.topology)
++        model.prepare("A")
++        counts[label] = dict(initial=initial, full_routes=model.formula.counts(),
++                             initial_topology=initial_topology, full_topology=dict(model.topology))
++        del model
+     return counts
+ 
+ 
++def decode(model, values):
++    key, pushes = model.candidate(values)
++    text, failures = model.trace(key, pushes, values)
++    return dict(key, plaintext=text), pushes, failures
++
++
+ def toys(output, reference, arm):
+-    rng = Random(1483007)
++    rng = Random(1497000)
+     results = []
+     for n in (7, 9):
+-        for trial in range(6):
+-            a = 2 if trial % 3 == 0 else 3
++        for trial in range(8):
++            a = 2 if trial >= 6 or trial % 3 == 0 else 3
+             readers = [n * x // a for x in range(a)]
+             sites = list(range(n))
+             q = rng.sample(sites, n)
+@@ -42,42 +59,61 @@
+             moves = {0: sites} if a == 2 else {0: sites, 1: rows[1]}
+             names = {site: q[site] for site in rng.sample(sites, n - (2 if trial % 4 == 0 else 3))}
+             used = a - 1 if trial % 4 == 0 else a
+-            sizes = [rng.randint(15, 25) for _ in range(1 + trial % 2)]
+-            text = [[rng.randrange(used) for _ in range(size)] for size in sizes]
+-            crib = [[x if i in (0, 1, 2, 7, len(line) - 3) else None for i, x in enumerate(line)]
+-                    for line in text]
++            sizes = [rng.randint(8, 16) for _ in range(9)]
++            # Keep several genuinely different lazy tails. The short-text
++            # branch also permits unused move rows and duplicate plaintexts.
+             if trial == 5:
+-                assert a == 3
+                 moves = {0: sites, 2: rows[2]}
+-                text, crib = [[1, 2]], [[1, None]]
++                text = [[1, 2]] * 9
++                crib = [[1, None]] * 9
++            elif trial >= 6:
++                text = [[0] * 4 for _ in range(9)]
++                text[0 if trial == 6 else 4] += [1, 1, 0, 1, 1, 0, 0, 1, 0, 1]
++                crib = [line[:3] + [None] * (len(line) - 3) for line in text]
++            else:
++                text = [[rng.randrange(used) for _ in range(size)] for size in sizes]
++                crib = [[x if i <= 2 or (trial == 4 and i == 6) else None for i, x in enumerate(line)]
++                        for line in text]
+             case = LayoutCase(n, a, names, moves, encrypt(text, q, rows, readers), crib,
+                               reference.lm, reference.source_model, readers)
+             root = toy_root(case)
+             expected = brute(case)
+             assert signature(q, rows) in expected
+             actual = {}
++            learned = Counter()
+             with Cadical300() as solver:
+                 solver.configure({"seed": SEED})
+                 model = build(solver, case, root, arm)
++                initially_lazy_tails = sum(path[-1] not in model.letters for i, path in enumerate(model.paths)
++                                           if i not in EAGER_MESSAGES[arm])
+                 while solver.solve():
+-                    key, pushes = decode(model, set(solver.get_model()))
++                    key, pushes, failures = decode(model, set(solver.get_model()))
++                    if failures:
++                        refine_failures(model, key, pushes, failures, learned)
++                        continue
++                    replay(case.packet(), key)
+                     sig = signature(key["q"], key["T"])
+                     assert sig not in actual
+                     actual[sig] = tuple(map(tuple, key["plaintext"]))
+                     model.block(key, pushes)
+             assert actual == expected, (n, trial, arm)
+-            # Exercise production text blocking separately from the key-set test.
+             dest = output.with_name(f"{output.stem}_{n}_{trial}.json")
+             start = awake()
+-            solve(case, root, dest, start + 20, 0, start, start, arm)
++            search(case, root, dest, start + 30, 0, start, start, arm)
+             result = read(dest)
+             texts = {text_hash(value) for value in expected.values()}
+-            assert result["status"] == "EXHAUSTED" and result["replay_rejections"] == 0
++            assert result["status"] == "EXHAUSTED"
+             assert {row["text_sha256"] for row in result["certificates"]} == texts
+-            results.append(dict(n=n, trial=trial, keys=len(expected), texts=len(texts)))
++            results.append(dict(n=n, trial=trial, keys=len(expected), texts=len(texts),
++                                initially_unencoded_lazy_tails=initially_lazy_tails,
++                                key_set_refinements=sum(learned.values()),
++                                text_set_refinements=sum(result["learned_path_clause_lengths"].values())))
+     assert any(row["keys"] > row["texts"] > 0 for row in results)
+     assert any(row["texts"] > 1 for row in results)
+-    return dict(arm=arm, replay_rejections=0, cases=results)
++    assert any(row["initially_unencoded_lazy_tails"] for row in results)
++    assert any(row["key_set_refinements"] for row in results)
++    assert any(row["text_set_refinements"] for row in results)
++    return dict(arm=arm, cases=results)
+ 
+ 
+ def assumptions(model, key, given_text):
+@@ -86,7 +122,7 @@
+                 for move, row in zip(model.moves, key["T"], strict=True) for new, old in enumerate(row))
+     if given_text:
+         for path, line in zip(model.paths, key["plaintext"], strict=True):
+-            lits.extend(model.letters[edge].get(letter, FALSE) for edge, letter in zip(path[1:], line, strict=True))
++            lits.extend(model.letters[edge].get(letter, FALSE) for edge, letter in zip(path[1:], line, strict=True) if edge in model.letters)
+     assert FALSE not in lits, "witness outside materialized domains"
+     return list(dict.fromkeys(lit for lit in lits if lit != TRUE))
+ 
+@@ -104,7 +140,8 @@
+         def check(key, given_text):
+             flat = replay(case.packet(), key)
+             assert solver.solve(assumptions=assumptions(model, key, given_text)), label
+-            found, _ = decode(model, values)
++            found, _, failures = decode(model, values)
++            assert not failures
+             assert found == {field: key[field] for field in found}
+             return flat
+ 
+@@ -171,11 +208,16 @@
+         solver.configure({"seed": SEED})
+         model = build(solver, partial, root, arm)
+         assert solver.solve(assumptions=assumptions(model, truth, False))
+-        key, _ = decode(model, set(solver.get_model()))
+-        assert key["plaintext"] == truth["plaintext"]
+-        assert not solver.solve(assumptions=assumptions(model, bad, False))
++        key, _, failures = decode(model, set(solver.get_model()))
++        assert not failures and key["plaintext"] == truth["plaintext"]
++        learned = Counter()
++        while solver.solve(assumptions=assumptions(model, bad, False)):
++            wrong_key, pushes, failures = decode(model, set(solver.get_model()))
++            assert failures, "A contradictory move row was accepted"
++            refine_failures(model, wrong_key, pushes, failures, learned)
+     return dict(truth="SAT", wrong_legal_row="UNSAT", prefix_compatible=True,
+                 replacement_attempt=attempt, changed_letter=letter, exact_messages=9,
++                lazy_refinements=sum(learned.values()),
+                 replay_rejections=0, cnf=model.formula.counts())
+ 
+ 
+@@ -183,7 +225,7 @@
+     kind, output, manifest, *extra = sys.argv[1:]
+     out = Path(output)
+     settings = read(manifest)
+-    entries = settings.get("checks", settings["cases"])
++    entries = settings["cases"]
+     if kind == "estimate":
+         result = estimate({label: entries[label] for label in settings["count_order"]}, *extra)
+     elif kind == "toys":
+--- a/scripts/hy1497_pool.py
++++ b/scripts/hy1497_pool.py
+@@ -4,14 +4,13 @@
+ import ctypes
+ from pathlib import Path
+ import resource
+-import sys
+ 
+ from pysat.solvers import Cadical300
+ 
+-from nm1399_run import physical
+-from sc1409_replay_io import parse, read, text_hash, write
+-from sc1409_replay_sat import FALSE, TRUE, Formula, awake
+-from sc1409_sat import SEED, CountOnly, Deck, Encoding, FixedValues
++from hy1497_physical import physical
++from hy1497_io import text_hash, write
++from hy1497_formula import FALSE, TRUE, Formula, awake
++from hy1497_sat import SEED, CountOnly, Deck, Encoding, FixedValues
+ 
+ def peak_rss():
+     return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+@@ -354,19 +353,33 @@
+     raise ValueError(mode)
+ 
+ 
+-def solve(case, root, output, deadline, limit, started, invoked, mode, guided=False):
++def refine_failures(encoding, key, pushes, failures, path_sizes):
++    for path, index, partial, glyph in failures:
++        encoding.extend(path, index + 1)
++        path_sizes[encoding.explain(key, pushes, path, index, partial, glyph)] += 1
++
++
++def solve(case, root, output, deadline, limit, started, invoked, mode, guided=False, *,
++          builder=None, metadata=None):
+     output = output.resolve()
+-    encoding_type, arguments, options, project, policy = layout(mode, case, root)
++    if builder is None:
++        encoding_type, arguments, options, project, policy = layout(mode, case, root)
++    else:
++        assert not guided
++        options, project, policy = {}, True, {"mode": mode, **metadata}
+     with Cadical300() as solver:
+         solver.configure({"seed": SEED, **options})
+-        formula = MeteredFormula(solver)
+-        encoding = encoding_type(formula, case, root, *arguments)
+-        if guided:
+-            policy["phase_guidance"] = "frozen_r2_known_neighbours"
+-            if encoding.names is not None:
+-                encoding.crib_phases = crib_phase_scores(case, encoding.paths)
+-                policy["guided_edges_precomputed"] = len(encoding.crib_phases)
+-        encoding.prepare("B")
++        if builder is not None:
++            encoding = builder(solver, case, root)
++        else:
++            encoding = encoding_type(MeteredFormula(solver), case, root, *arguments)
++            if guided:
++                policy["phase_guidance"] = "frozen_r2_known_neighbours"
++                if encoding.names is not None:
++                    encoding.crib_phases = crib_phase_scores(case, encoding.paths)
++                    policy["guided_edges_precomputed"] = len(encoding.crib_phases)
++            encoding.prepare("B")
++        formula = encoding.formula
+         initial_families = formula.family_counts()
+         solver.set_phases(formula.phases)
+         initial = formula.counts()
+@@ -383,6 +396,9 @@
+         before = encoding.fixed(get) if consistent else {}
+         assert not solver.accum_stats()["conflicts"]
+         build_elapsed = awake() - started
++        initial_peak = peak_rss()
++        first_model = None
++        at_600 = None
+         models = rejected = duplicate_models = 0
+         path_sizes = Counter()
+         certificates = []
+@@ -392,15 +408,21 @@
+         previous_fixed = before
+ 
+         def snapshot():
+-            nonlocal last
++            nonlocal last, at_600
+             last = awake()
++            since_launch = last - invoked
++            stats = solver.accum_stats()
++            if at_600 is None and (since_launch >= 600 or status != "CAPPED"):
++                at_600 = dict(snapshot_seconds=since_launch, sat=stats, peak_rss_bytes=peak_rss(),
++                              complete_sat_models=models, rejected_partial_models=rejected)
+             live = encoding.fixed(get) if status not in ("UNSAT", "EXHAUSTED") else previous_fixed
+             write(output, dict(status=status, initial_cnf=initial, current_cnf=formula.counts(),
+                                topology=dict(encoding.topology), elapsed=last - started,
+                                initial_families=initial_families, families=formula.family_counts(),
+                                native_clauses=native.counts(), policy=policy,
+                                solver_startup_seconds=started - invoked,
+-                               build_and_root_seconds=build_elapsed, sat=solver.accum_stats(),
++                               build_and_root_seconds=build_elapsed, sat=stats, at_600=at_600,
++                               initial_peak_rss_bytes=initial_peak, first_model_seconds=first_model,
+                                root_fixed=before, fixed=live, complete_sat_models=models,
+                                rejected_partial_models=rejected, duplicate_text_models=duplicate_models,
+                                learned_path_clause_lengths=path_sizes,
+@@ -418,15 +440,15 @@
+                 break
+             if result is True:
+                 models += 1
++                if first_model is None:
++                    first_model = awake() - invoked
+                 values = model if project else {lit for lit in solver.get_model() if lit > 0}
+                 key, pushes = encoding.candidate(values)
+                 text, failures = encoding.trace(key, pushes, values)
+                 best_replay[:] = [max(old, len(row)) for old, row in zip(best_replay, text, strict=True)]
+                 if failures:
+                     rejected += 1
+-                    for path, index, partial, glyph in failures:
+-                        encoding.extend(path, index + 1)
+-                        path_sizes[encoding.explain(key, pushes, path, index, partial, glyph)] += 1
++                    refine_failures(encoding, key, pushes, failures, path_sizes)
+                 elif encoding.text_key(text) in encoding.blocked:
+                     duplicate_models += 1
+                     encoding.refine_duplicate(text, key, pushes, values)
+@@ -443,14 +465,3 @@
+             if awake() - last >= 4:
+                 previous_fixed = snapshot()
+         snapshot()
+-
+-
+-if __name__ == "__main__":
+-    started = awake()
+-    method, variant, path, root_path, output_path, *settings = sys.argv[1:]
+-    assert variant == "B"
+-    case, root, output = parse(path), read(root_path), Path(output_path)
+-    assert method == "solve"
+-    assert len(settings) == 4 or settings[4:] == ["--guided"]
+-    solve(case, root, output, float(settings[0]), int(settings[1]), started, float(settings[2]),
+-          settings[3], guided=len(settings) == 5)
+--- a/scripts/hy1497_transport.py
++++ b/scripts/hy1497_transport.py
+@@ -1,10 +1,10 @@
+ """Exact card transport through the two transpositions of an L1249 move."""
+ from dataclasses import dataclass
+ 
+-from cg1426_pool import ThinPool, low_crib
+-from cs1464_engine import BlockPool, blocks_present, layout as old_layout
+-from sc1409_replay_sat import FALSE, TRUE, members
+-from sc1409_sat import Deck
++from hy1497_pool import ThinPool, low_crib
++from hy1497_blocks import BlockPool, blocks_present, layout as old_layout
++from hy1497_formula import FALSE, TRUE, members
++from hy1497_sat import Deck
+ 
+ STOCK_LINKS = 192
+ DESIGN = dict(
+--- a/scripts/hy1497_case.py
++++ b/scripts/hy1497_case.py
+@@ -1,11 +1,8 @@
+ """Run the baseline or the exact compact clause variant on a synthetic packet."""
+ from dataclasses import dataclass
+ from pathlib import Path
+-import sys
+ 
+-import cs1464_engine as baseline
+-from sc1409_replay_io import Case, parse, read
+-from sc1409_replay_sat import awake
++from hy1497_io import Case, parse, read
+ 
+ 
+ @dataclass
+@@ -22,21 +19,3 @@
+         return parse(packet)
+     packet = read(packet)
+     return LayoutCase(**(packet | {field: dict(packet[field]) for field in ("moves", "names")}))
+-
+-
+-if __name__ == "__main__":
+-    started = awake()
+-    command, packet, root_path, output, deadline, limit, invoked, mode = sys.argv[1:]
+-    assert command == "solve"
+-    case, root = load_case(packet), read(root_path)
+-    args = case, root, Path(output), float(deadline), int(limit), started, float(invoked)
+-    if mode == "profile":
+-        from cl1466_profile import run
+-        run(*args)
+-    else:
+-        if mode == "lean":
+-            from cl1466_lean import lean_layout
+-            baseline.layout = lean_layout
+-        else:
+-            assert mode == "old"
+-        baseline.solve(*args, "adaptive")
+--- a/scripts/hy1497_blocks.py
++++ b/scripts/hy1497_blocks.py
+@@ -1,20 +1,7 @@
+ """Clause search with hard cribs anywhere on a synthetic message path."""
+-from collections import Counter
+ from dataclasses import replace
+-from itertools import combinations
+-from pathlib import Path
+-import sys
+-
+-import numpy as np
+-from pysat.solvers import Cadical300
+-
+-from cg1426_pool import (
+-    MeteredFormula, NativeCounts, ProjectedModel, ThinPool, layout as prefix_layout, peak_rss,
+-)
+-from nm1399_run import physical
+-from sc1409_replay_io import native_input, parse, read, text_hash, write
+-from sc1409_replay_sat import FALSE, awake
+-from sc1409_sat import SEED, FixedValues
++from hy1497_pool import ThinPool, layout as prefix_layout
++from hy1497_io import native_input
+ 
+ 
+ def opening_length(crib):
+@@ -71,171 +58,3 @@
+     assert mode == "adaptive"
+     # Use the existing compact route throughout the longer anchored region.
+     return BlockPool, (0,), {}, True, dict(mode=mode, interior_cribs=True, stock_suffix_links=0)
+-
+-
+-def legal_rows(n):
+-    """All unadvanced move shapes, before the letter-specific read restriction."""
+-    identity = list(range(n))
+-    yield identity
+-    for u, v, w in combinations(range(n), 3):
+-        for a, b in ((v, w), (w, v)):
+-            row = identity.copy()
+-            row[u], row[a], row[b] = a, b, u
+-            yield row
+-    for u, v, w, z in combinations(range(n), 4):
+-        for a, b, c in ((v, w, z), (w, v, z), (z, v, w)):
+-            row = identity.copy()
+-            row[u], row[a], row[b], row[c] = a, u, c, b
+-            yield row
+-
+-
+-def row_domains(encoding, fixed):
+-    """Count complete legal rows compatible with individual propagated arcs."""
+-    n = encoding.n
+-    library = np.asarray(list(legal_rows(n)), dtype=np.uint8)
+-    if n == 29:
+-        assert len(library) == 78_562
+-    rows = (library + 1) % n
+-    sites = np.arange(n)
+-    counts, arcs = [], []
+-    for letter, move in enumerate(encoding.moves):
+-        allowed = np.zeros((n, n), dtype=np.bool_)
+-        for site, options in enumerate(move.inverse):
+-            fixed_old = next((old for old, lit in options.items() if fixed(lit) > 0), None)
+-            for old, lit in options.items():
+-                allowed[site, old] = (old == fixed_old if fixed_old is not None else fixed(lit) >= 0)
+-        legal = allowed[sites, rows].all(axis=1)
+-        legal &= (rows[:, encoding.readers] != encoding.readers[letter]).all(axis=1)
+-        if letter == 0:
+-            legal[1:] = False
+-        counts.append(int(legal.sum()))
+-        arcs.append(int(allowed.sum()))
+-    return counts, arcs
+-
+-
+-def audit(case, root, output):
+-    if root["status"] == "UNSAT":
+-        write(output, dict(status="UNSAT", reason="native opening root"))
+-        return
+-    encoding_type, arguments, options, _, policy = layout("adaptive", case, root)
+-    with Cadical300() as solver:
+-        solver.configure({"seed": SEED, **options})
+-        formula = MeteredFormula(solver)
+-        encoding = encoding_type(formula, case, root, *arguments)
+-        encoding.prepare("B")
+-        consistent, implied = solver.propagate()
+-        assert not implied and solver.accum_stats()["decisions"] == 0
+-        if not consistent:
+-            write(output, dict(status="UNSAT", reason="clause root", cnf=formula.counts()))
+-            return
+-        fixed = FixedValues(solver)
+-        left, arcs = row_domains(encoding, fixed)
+-        assert all(left)
+-        snapshot = encoding.fixed(fixed)
+-        given = sum(letter is not None for row in case.crib for letter in row)
+-        write(output, dict(status="ROOT_COMPLETE", policy=policy, fixed_move_rows=left.count(1),
+-                           fixed_nonstructural_move_rows=left[1:].count(1),
+-                           fixed_move_rows_by_unit=snapshot["unsupplied_moves"],
+-                           fixed_name_slots=snapshot["name_slots"], legal_rows_by_letter=left,
+-                           live_arcs_by_letter=arcs,
+-                           fixed_letter_positions=given + snapshot["unknown_letters"],
+-                           crib_letters=given, fixed_hidden_letters=snapshot["unknown_letters"],
+-                           topology=dict(encoding.topology), cnf=formula.counts(), sat=solver.accum_stats()))
+-
+-
+-def solve(case, root, output, deadline, limit, started, invoked, mode):
+-    output = output.resolve()
+-    encoding_type, arguments, options, project, policy = layout(mode, case, root)
+-    with Cadical300() as solver:
+-        solver.configure({"seed": SEED, **options})
+-        formula = MeteredFormula(solver)
+-        encoding = encoding_type(formula, case, root, *arguments)
+-        encoding.prepare("B")
+-        initial_families = formula.family_counts()
+-        solver.set_phases(formula.phases)
+-        initial = formula.counts()
+-        if encoding.names is None:
+-            write(output, dict(status="UNSAT_ROOT", initial_cnf=initial, current_cnf=initial,
+-                               families=initial_families, initial_families=initial_families,
+-                               native_clauses={}, certificates=[], elapsed=awake() - started, policy=policy))
+-            return
+-        get = FixedValues(solver)
+-        native = NativeCounts(get)
+-        model = ProjectedModel(get) if project else None
+-        consistent, implied = solver.propagate()
+-        assert not implied
+-        before = encoding.fixed(get) if consistent else {}
+-        assert not solver.accum_stats()["conflicts"]
+-        build_elapsed = awake() - started
+-        models = rejected = duplicate_models = 0
+-        path_sizes = Counter()
+-        certificates = []
+-        best_replay = [0] * len(case.ciphertext)
+-        status = "CAPPED" if consistent else "UNSAT"
+-        last = started
+-        previous_fixed = before
+-
+-        def snapshot():
+-            nonlocal last
+-            last = awake()
+-            live = encoding.fixed(get) if status not in ("UNSAT", "EXHAUSTED") else previous_fixed
+-            write(output, dict(status=status, initial_cnf=initial, current_cnf=formula.counts(),
+-                               topology=dict(encoding.topology), elapsed=last - started,
+-                               initial_families=initial_families, families=formula.family_counts(),
+-                               native_clauses=native.counts(), policy=policy,
+-                               solver_startup_seconds=started - invoked,
+-                               build_and_root_seconds=build_elapsed, sat=solver.accum_stats(),
+-                               root_fixed=before, fixed=live, complete_sat_models=models,
+-                               rejected_partial_models=rejected, duplicate_text_models=duplicate_models,
+-                               learned_path_clause_lengths=path_sizes,
+-                               deepest_model_replay_by_message=best_replay, certificates=certificates,
+-                               peak_rss_bytes=peak_rss()))
+-            return live
+-
+-        snapshot()
+-        while status == "CAPPED" and awake() < deadline - 0.3:
+-            solver.conf_budget(240)
+-            solver.dec_budget(max(12_000, 2 * formula.variables))
+-            result = solver.solve_limited()
+-            if result is False:
+-                status = "EXHAUSTED" if certificates else "UNSAT"
+-                break
+-            if result is True:
+-                models += 1
+-                values = model if project else {lit for lit in solver.get_model() if lit > 0}
+-                key, pushes = encoding.candidate(values)
+-                text, failures = encoding.trace(key, pushes, values)
+-                best_replay[:] = [max(old, len(row)) for old, row in zip(best_replay, text, strict=True)]
+-                if failures:
+-                    rejected += 1
+-                    for path, index, partial, glyph in failures:
+-                        encoding.extend(path, index + 1)
+-                        path_sizes[encoding.explain(key, pushes, path, index, partial, glyph)] += 1
+-                elif encoding.text_key(text) in encoding.blocked:
+-                    duplicate_models += 1
+-                    encoding.refine_duplicate(text, key, pushes, values)
+-                else:
+-                    key["plaintext"] = text
+-                    physical(case.packet(), key, text, case.names, case.moves)
+-                    certificates.append(dict(witness=key, seconds=awake() - started,
+-                                             peak_rss_bytes=peak_rss(), text_sha256=text_hash(text)))
+-                    previous_fixed = snapshot()
+-                    if limit and len(certificates) >= limit:
+-                        status = "TEXT_LIMIT"
+-                        break
+-                    encoding.block_text(text)
+-            if awake() - last >= 4:
+-                previous_fixed = snapshot()
+-        snapshot()
+-
+-
+-if __name__ == "__main__":
+-    started = awake()
+-    method, packet, root_path, output_path, *settings = sys.argv[1:]
+-    case, root, output = parse(packet), read(root_path), Path(output_path)
+-    if method == "audit":
+-        audit(case, root, output)
+-    else:
+-        assert method == "solve"
+-        deadline, limit, invoked = settings
+-        solve(case, root, output, float(deadline), int(limit), started, float(invoked), "adaptive")
+--- a/scripts/hy1497_packets.py
++++ b/scripts/hy1497_packets.py
+@@ -1,12 +1,5 @@
+ """Synthetic packet framing and independent physical certificate replay."""
+ from itertools import chain
+-from pathlib import Path
+-
+-from ds1484_watch import WORK
+-
+-ASSETS = Path("results/freshgate716c_1412_20261118/generated/intake/assets")
+-
+-
+ def graph(packet):
+     """Match the frozen fg1412 known-prefix graph and insertion order."""
+     ids = {(): 0}
+@@ -25,26 +18,6 @@
+                 edges.append((ids[prefix], ids[extended], x))
+             prefix = extended
+     return len(ids), edges, observations
+-
+-
+-def render(tag, packet, seconds, seed, *, key=None, tracker="-", keep_keys=False, expansion_limit=0, text_limit=0):
+-    n, a = packet["n"], packet["a"]
+-    language = packet["language"]
+-    assert packet["readers"] == [n*x//a for x in range(a)]
+-    names = [-1]*n if key is None else key["q"]
+-    moves = [list(range(n)), *([[-1]*n] * (a-1))] if key is None else key["T"]
+-    states, edges, observations = graph(packet)
+-    lines = [(n, a, 4, seconds, text_limit, seed, 0), names, *moves,
+-             (states, len(edges), len(observations)), *edges, *observations,
+-             "0", str(len(packet["ciphertext"]))]
+-    lines.extend([len(cipher), *cipher, *(-1 if x is None else x for x in crib)]
+-                 for cipher, crib in zip(packet["ciphertext"], packet["crib"], strict=True))
+-    lines.extend((str(ASSETS / f"lm_{language}.bin"), str(int(keep_keys)), "-",
+-                  str(ASSETS / f"S_{language}.bin"), "20000", f"{tracker} {expansion_limit} frequent"))
+-    path = WORK / "inputs" / f"{tag}.txt"
+-    path.write_text("\n".join(line if isinstance(line, str) else " ".join(map(str, line))
+-                              for line in lines) + "\n")
+-    return path
+ 
+ 
+ def legal_row(row, letter, readers, n):
+--- a/scripts/hy1497_paths.py
++++ b/scripts/hy1497_paths.py
+@@ -3,8 +3,8 @@
+ 
+ import numpy as np
+ 
+-from cs1464_engine import opening_length
+-from sc1409_replay_sat import FALSE, TRUE
++from hy1497_blocks import opening_length
++from hy1497_formula import FALSE, TRUE
+ 
+ ROUNDS = 12
+ NEAR = 4
+--- a/scripts/hy1497_sat.py
++++ b/scripts/hy1497_sat.py
+@@ -1,20 +1,11 @@
+ """Two exact clause-learning encodings for the synthetic L1249 deck puzzle."""
+ from collections import Counter
+ import ctypes
+-from pathlib import Path
+-import resource
+-import sys
+-
+ import pysolvers
+-from pysat.solvers import Cadical300
+-
+-from nm1399_run import physical
+-from sc1409_replay_io import parse, read, text_hash, write
+-from sc1409_replay_sat import FALSE, TRUE, Formula, Permutation, awake, key_variables
++from hy1497_formula import FALSE, TRUE, Permutation, key_variables
+ 
+ SEED = 1409
+ PASSES = {"prefix": 3, "suffix": 1}
+-MEMORY = 1 << 30
+ 
+ 
+ class CountOnly:
+@@ -330,108 +321,3 @@
+             unknown.append([i for i, yes in enumerate(fixed) if yes and crib[i] is None])
+         return dict(unsupplied_moves=moves, name_slots=name_cells, contiguous_text_positions=prefix,
+                     unknown_text_positions=unknown, unknown_letters=sum(map(len, unknown)))
+-
+-
+-def build(case, root, variant, solver):
+-    formula = Formula(solver)
+-    encoding = Encoding(formula, case, root)
+-    encoding.prepare(variant)
+-    return formula, encoding
+-
+-
+-def size(case, root, output):
+-    formula, encoding = build(case, root, "A", CountOnly())
+-    counts = formula.counts()
+-    # Conservative allocation allowance for indexed literals, clauses and
+-    # variable metadata, with headroom for Python structures and CDCL state.
+-    static = 48 * counts["clauses"] + 8 * counts["literals"] + 160 * counts["variables"]
+-    estimate = static + 384 * (1 << 20)
+-    write(output, dict(cnf=counts, topology=encoding.topology,
+-                       estimated_storage_bytes=estimate, price=dict(clause=48, literal=8, variable=160,
+-                                                                    reserve=384 * (1 << 20)),
+-                       peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+-                       passes=estimate <= 3 * MEMORY))
+-
+-
+-def solve(case, root, variant, output, deadline, limit, started, invoked):
+-    output = output.resolve()
+-    with Cadical300() as solver:
+-        solver.configure({"seed": SEED})
+-        formula, encoding = build(case, root, variant, solver)
+-        solver.set_phases(formula.phases)
+-        initial = formula.counts()
+-        if encoding.names is None:
+-            write(output, dict(status="UNSAT_ROOT", initial_cnf=initial, certificates=[]))
+-            return
+-        get = FixedValues(solver)
+-        consistent, implied = solver.propagate()
+-        assert not implied
+-        before = encoding.fixed(get) if consistent else {}
+-        assert not solver.accum_stats()["conflicts"]
+-        build_elapsed = awake() - started
+-        models, rejected = 0, 0
+-        path_sizes = Counter()
+-        certificates = []
+-        best_replay = [0] * len(case.ciphertext)
+-        status = "CAPPED"
+-        last = started
+-
+-        def snapshot():
+-            nonlocal last
+-            last = awake()
+-            live = encoding.fixed(get) if status not in ("UNSAT", "EXHAUSTED") else previous_fixed
+-            write(output, dict(status=status, initial_cnf=initial, current_cnf=formula.counts(),
+-                               topology=dict(encoding.topology), elapsed=last - started,
+-                               solver_startup_seconds=started - invoked,
+-                               build_and_root_seconds=build_elapsed, sat=solver.accum_stats(),
+-                               root_fixed=before, fixed=live, complete_sat_models=models,
+-                               rejected_partial_models=rejected, learned_path_clause_lengths=path_sizes,
+-                               deepest_model_replay_by_message=best_replay, certificates=certificates,
+-                               peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss))
+-            return live
+-
+-        if not consistent:
+-            status = "UNSAT"
+-        previous_fixed = before
+-        snapshot()
+-        while status == "CAPPED" and awake() < deadline - 0.3:
+-            solver.conf_budget(240)
+-            solver.dec_budget(max(12_000, 2 * formula.variables))
+-            result = solver.solve_limited()
+-            if result is False:
+-                status = "EXHAUSTED" if certificates else "UNSAT"
+-                break
+-            if result is True:
+-                models += 1
+-                values = set(lit for lit in solver.get_model() if lit > 0)
+-                key, pushes = encoding.candidate(values)
+-                text, failures = encoding.trace(key, pushes, values)
+-                best_replay[:] = [max(old, len(row)) for old, row in zip(best_replay, text, strict=True)]
+-                if failures:
+-                    assert variant == "B"
+-                    rejected += 1
+-                    for path, index, partial, glyph in failures:
+-                        encoding.extend(path, index + 1)
+-                        path_sizes[encoding.explain(key, pushes, path, index, partial, glyph)] += 1
+-                else:
+-                    key["plaintext"] = text
+-                    physical(case.packet(), key, text, case.names, case.moves)
+-                    certificates.append(dict(witness=key, seconds=awake() - started, text_sha256=text_hash(text)))
+-                    previous_fixed = snapshot()
+-                    if limit and len(certificates) >= limit:
+-                        status = "KEY_LIMIT"
+-                        break
+-                    encoding.block(key, pushes)
+-            if awake() - last >= 4:
+-                previous_fixed = snapshot()
+-        snapshot()
+-
+-
+-if __name__ == "__main__":
+-    started = awake()
+-    method, variant, path, root_path, output_path, *settings = sys.argv[1:]
+-    if method == "size":
+-        size(parse(path), read(root_path), output_path)
+-    else:
+-        solve(parse(path), read(root_path), variant, Path(output_path),
+-              float(settings[0]), int(settings[1]), started, float(settings[2]))
+--- a/scripts/hy1497_formula.py
++++ b/scripts/hy1497_formula.py
+@@ -1,15 +1,8 @@
+ """Exact SAT encodings for the synthetic L1249 deck puzzle."""
+-from collections import defaultdict
+ from itertools import combinations
+-import resource
+-import sys
+ import time
+ 
+-import pysolvers
+ from pysat.card import CardEnc, EncType
+-from pysat.solvers import Cadical300
+-
+-from sc1409_replay_io import parse, read, write
+ 
+ TRUE, FALSE = 1, -1
+ 
+@@ -184,311 +177,3 @@
+                 formula.add(-swaps, -lit, reverse)
+                 formula.add(-triangle, -lit, -reverse)
+     return names, moves
+-
+-
+-def direct(formula, case, domains, names, moves):
+-    n, a = case.n, case.a
+-    state_domains = [domains[i:i + n] for i in range(a * n, len(domains), n)]
+-    identity = list(range(n))
+-    bases = [0]
+-    slots = [identity]
+-    updates = [None] + [
+-        move.selected(set(), inverse=True) if all(len(row) == 1 for row in move.forward) else None
+-        for move in moves[1:]]
+-    updates[0] = [(new + 1) % n for new in range(n)]
+-    combined = [state_domains[0].copy()]
+-    dynamic = []
+-    for parent, child, letter in trie(case):
+-        assert child == len(bases)
+-        if updates[letter] is not None:
+-            mapping = [slots[parent][old] for old in updates[letter]]
+-            base = bases[parent]
+-            for new, ref in enumerate(mapping):
+-                combined[base][ref] &= state_domains[child][new]
+-        else:
+-            mapping = identity
+-            base = len(combined)
+-            combined.append(state_domains[child].copy())
+-            dynamic.append((parent, base, letter))
+-        slots.append(mapping)
+-        bases.append(base)
+-    assert len(state_domains) == len(bases)
+-    states = [names] + [Permutation(formula, domain) for domain in combined[1:]]
+-    for slot, mask in enumerate(combined[0]):
+-        for glyph, lit in names.forward[slot].items():
+-            if not (mask & (1 << glyph)):
+-                formula.add(-lit)
+-
+-    inverse_maps = {}
+-    mapped_bits = {}
+-    sparse_groups = dense_groups = 0
+-    for parent, dest, letter in dynamic:
+-        source = bases[parent]
+-        left, right = states[source], states[dest]
+-        move = moves[letter]
+-        mapping = slots[parent]
+-        if id(mapping) not in inverse_maps:
+-            inverse_maps[id(mapping)] = {ref: slot for slot, ref in enumerate(mapping)}
+-        unmap = inverse_maps[id(mapping)]
+-        for glyph in range(n):
+-            before = {unmap[ref]: lit for ref, lit in left.inverse[glyph].items()}
+-            after = right.inverse[glyph]
+-            for old, here in before.items():
+-                options = move.forward[old]
+-                if len(options) <= 2 * move.width or len(after) == 1:
+-                    sparse_groups += 1
+-                    for new, arc in options.items():
+-                        formula.add(-here, -arc, after.get(new, FALSE))
+-                else:
+-                    dense_groups += 1
+-                    baseline = (old - 1) % n
+-                    formula.add(-here, -options.get(baseline, FALSE), after.get(baseline, FALSE))
+-                    for bit, target in zip(move.bits(False, old), right.bits(True, glyph), strict=True):
+-                        formula.equality(here, bit, target)
+-            for new, here in after.items():
+-                options = move.inverse[new]
+-                if len(options) <= 2 * move.width or len(before) == 1:
+-                    sparse_groups += 1
+-                    for old, arc in options.items():
+-                        formula.add(-here, -arc, before.get(old, FALSE))
+-                else:
+-                    dense_groups += 1
+-                    baseline = (new + 1) % n
+-                    formula.add(-here, -options.get(baseline, FALSE), before.get(baseline, FALSE))
+-                    key = (parent, glyph)
+-                    if key not in mapped_bits:
+-                        mapped_bits[key] = left.bits(True, glyph) if mapping is identity else formula.bits(
+-                            before, move.width)
+-                    for bit, target in zip(move.bits(True, new), mapped_bits[key], strict=True):
+-                        formula.equality(here, bit, target)
+-    return dict(trie_states=len(bases), encoded_decks=len(states), variable_move_edges=len(dynamic),
+-                sparse_implication_groups=sparse_groups, bit_implication_groups=dense_groups)
+-
+-
+-class Trajectories:
+-    """The MOVE83 transport check, used as a lazy clause generator.
+-
+-    A segment starts at the reset deck or the last emission of the same glyph.
+-    Its target is the current reader. Restricting selected arcs and relaxing the
+-    other inputs to their root domains gives a sound reachability test.
+-    """
+-    def __init__(self, case, names, moves):
+-        self.case = case
+-        self.names = names
+-        self.moves = moves
+-        self.segments = []
+-        self.full = [[mask_for(row) for row in move.forward] for move in moves]
+-        for message, (cipher, text) in enumerate(zip(case.ciphertext, case.crib, strict=True)):
+-            previous = {}
+-            for end, (glyph, letter) in enumerate(zip(cipher, text, strict=True)):
+-                start = previous.get(glyph)
+-                actions = text[0 if start is None else start:end]
+-                slot = None if start is None else case.readers[text[start]]
+-                self.segments.append((len(actions), message, end, glyph, slot, actions, case.readers[letter]))
+-                previous[glyph] = end
+-        self.segments.sort()
+-
+-    def reachable(self, glyph, start, actions, target, constraints):
+-        assigned_name, arcs = constraints
+-        if start is None:
+-            current = (1 << assigned_name) if assigned_name is not None else mask_for(self.names.inverse[glyph])
+-        else:
+-            current = 1 << start
+-        max_mask = (1 << self.case.n) - 1
+-        for letter in actions:
+-            rows = self.full[letter]
+-            reduced = arcs.get(letter, {})
+-            following = 0
+-            for old in members(current):
+-                following |= reduced.get(old, rows[old])
+-                if following == max_mask:
+-                    break
+-            current = following
+-        return bool(current & (1 << target))
+-
+-    def conflict(self, glyph, start, actions, target, name, pushes):
+-        selected = {}
+-        current = start
+-        if start is None:
+-            current = name[glyph]
+-            lit = self.names.inverse[glyph][current]
+-            if lit > 1:
+-                selected[lit] = (None, current, None)
+-        for letter in actions:
+-            following = pushes[letter][current]
+-            lit = self.moves[letter].forward[current][following]
+-            if lit > 1:
+-                selected[lit] = (letter, current, following)
+-            current = following
+-        if current == target:
+-            return None
+-
+-        name_slot = None
+-        arcs = defaultdict(dict)
+-        for letter, old, new in selected.values():
+-            if letter is None:
+-                name_slot = old
+-            else:
+-                arcs[letter][old] = 1 << new
+-        for lit, (letter, old, new) in list(selected.items()):
+-            if letter is None:
+-                name_slot = None
+-            else:
+-                del arcs[letter][old]
+-            if self.reachable(glyph, start, actions, target, (name_slot, arcs)):
+-                if letter is None:
+-                    name_slot = old
+-                else:
+-                    arcs[letter][old] = 1 << new
+-            else:
+-                del selected[lit]
+-        return tuple(-lit for lit in sorted(selected))
+-
+-    def failed(self, name, pushes):
+-        failures = set()
+-        for _, _, _, glyph, start, actions, target in self.segments:
+-            conflict = self.conflict(glyph, start, actions, target, name, pushes)
+-            if conflict is not None:
+-                failures.add(conflict)
+-                if len(failures) == 12 or not conflict:
+-                    break
+-        return sorted(failures)
+-
+-
+-def binary_proof(solver):
+-    """Count DRAT additions and retain their unit literals without loading the trace."""
+-    pysolvers.flushpr(solver.prfp)
+-    stream = solver.prfile
+-    end = stream.seek(0, 2)
+-    stream.seek(0)
+-    additions = 0
+-    unit = set()
+-    tail = b""
+-    while block := stream.read(1 << 20):
+-        records = (tail + block).split(b"\0")
+-        tail = records.pop()
+-        for record in records:
+-            if record.startswith(b"a"):
+-                additions += 1
+-                literal = record[1:]
+-                if literal and all(byte & 128 for byte in literal[:-1]):
+-                    code = sum((byte & 127) << (7 * i) for i, byte in enumerate(literal))
+-                    unit.add(-(code >> 1) if code & 1 else code >> 1)
+-            elif not record.startswith(b"d"):
+-                raise ValueError("unrecognized CaDiCaL proof record")
+-    assert not tail
+-    return additions, unit, end
+-
+-
+-def fixed_rows(moves, units):
+-    fixed = {}
+-    for index, move in enumerate(moves):
+-        row = []
+-        for options in move.inverse:
+-            candidates = [(old, lit) for old, lit in options.items() if -lit not in units]
+-            positives = [old for old, lit in candidates if lit == TRUE or lit in units]
+-            if len(positives) == 1:
+-                row.append(positives[0])
+-            elif not positives and len(candidates) == 1:
+-                row.append(candidates[0][0])
+-            else:
+-                break
+-        if len(row) == len(move.forward):
+-            fixed[index] = [(old - 1) % len(row) for old in row]
+-    return fixed
+-
+-
+-def main(variant, input_path, root_path, output_path, seconds, limit):
+-    started = awake()
+-    deadline = started + seconds
+-    case = parse(input_path)
+-    assert all(x is not None for body in case.crib for x in body)
+-    root = read(root_path)
+-    domains = root["root_domains"]
+-    with Cadical300(with_proof=True) as solver:
+-        solver.configure({"seed": 1408})
+-        formula = Formula(solver)
+-        if root["status"] == "UNSAT":
+-            formula.add()
+-            names, moves = None, []
+-            topology, checker = {}, None
+-        else:
+-            assert root["status"] == "ROOT_COMPLETE"
+-            names, moves = key_variables(formula, case, domains)
+-            topology = direct(formula, case, domains, names, moves) if variant == "A" else {}
+-            checker = Trajectories(case, names, moves) if variant == "B" else None
+-        solver.set_phases(formula.phases)
+-        initial = formula.counts()
+-        # A limited solve returns to the root. Leave room for a complete
+-        # assignment even when a control has many unobserved move variables.
+-        decision_budget = max(12000, 3 * formula.variables)
+-        build_proof_additions, _, _ = binary_proof(solver)
+-        build_seconds = awake() - started
+-        keys = []
+-        theory_clauses = theory_literals = models = 0
+-        sizes = defaultdict(int)
+-        last_snapshot = 0
+-        first_model = None
+-        status = "CAPPED"
+-
+-        def snapshot(final=False):
+-            nonlocal last_snapshot
+-            last_snapshot = awake()
+-            details = dict(variant=variant, status=status, input_cnf=initial, topology=topology,
+-                           build_seconds=build_seconds, elapsed=last_snapshot - started,
+-                           sat=solver.accum_stats(), keys=keys, models=models,
+-                           explicit_theory_clauses=theory_clauses,
+-                           explicit_theory_literals=theory_literals,
+-                           explicit_theory_clause_sizes=sizes,
+-                           first_model_seconds=first_model, fixed_rows_root=fixed_rows(moves, set()),
+-                           peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+-            if final:
+-                proof, units, proof_bytes = binary_proof(solver)
+-                details.update(proof_additions=proof, proof_additions_during_build=build_proof_additions,
+-                               proof_bytes=proof_bytes,
+-                               proof_units=len(units), fixed_rows_final=fixed_rows(moves, units))
+-            write(output_path, details)
+-
+-        snapshot()
+-        while awake() < deadline:
+-            solver.conf_budget(300)
+-            solver.dec_budget(decision_budget)
+-            result = solver.solve_limited()
+-            if result is False:
+-                status = "EXHAUSTED" if keys else "UNSAT"
+-                break
+-            if result is True:
+-                models += 1
+-                model = set(solver.get_model())
+-                q = names.selected(model)
+-                pushes = [move.selected(model) for move in moves]
+-                if checker:
+-                    failure = checker.failed(names.selected(model, inverse=True), pushes)
+-                    for clause in failure:
+-                        solver.add_clause(list(clause))
+-                        theory_clauses += 1
+-                        theory_literals += len(clause)
+-                        sizes[len(clause)] += 1
+-                    if failure:
+-                        if awake() - last_snapshot >= 5:
+-                            snapshot()
+-                        continue
+-                rows = [[(old - 1) % case.n for old in move.selected(model, inverse=True)] for move in moves]
+-                keys.append(dict(q=q, T=rows))
+-                if first_model is None:
+-                    first_model = awake() - started
+-                if limit and len(keys) >= limit:
+-                    status = "KEY_LIMIT"
+-                    break
+-                choices = [names.forward[slot][glyph] for slot, glyph in enumerate(q)]
+-                for move, push in zip(moves, pushes, strict=True):
+-                    choices.extend(move.forward[old][new] for old, new in enumerate(push))
+-                solver.add_clause([-lit for lit in choices if lit > 1])
+-            if awake() - last_snapshot >= 5:
+-                snapshot()
+-        snapshot(final=True)
+-
+-
+-if __name__ == "__main__":
+-    variant, inp, root, out, seconds, limit = sys.argv[1:]
+-    main(variant, inp, root, out, float(seconds), int(limit))
+--- a/scripts/hy1497_io.py
++++ b/scripts/hy1497_io.py
+@@ -4,7 +4,7 @@
+ import json
+ from pathlib import Path
+ 
+-from nm1399_run import decrypt, physical, read_jsonl
++from hy1497_physical import decrypt, physical, read_jsonl
+ 
+ WORK = Path("generated/sc1409")
+ OUT = Path("results/clause716_1409_20261118")
+--- a/scripts/hy1497_physical.py
++++ b/scripts/hy1497_physical.py
+@@ -1,313 +1,5 @@
+-"""Run and verify NAMES83 on the hash-pinned synthetic DECK83 packets."""
+-from collections import Counter
+-from contextlib import closing
+-import ctypes
+-from datetime import datetime, timezone
+-import difflib
+-import hashlib
+-from itertools import islice, permutations
++"""Independent physical replay for the synthetic L1249 puzzle."""
+ import json
+-import os
+-from pathlib import Path
+-import random
+-import re
+-import select
+-import subprocess
+-import sys
+-import time
+-
+-ROOT = Path(__file__).resolve().parents[1]
+-REPLAY = os.environ.get("NM1399_REPLAY")
+-if REPLAY and not re.fullmatch(r"[A-Za-z0-9_-]+", REPLAY):
+-    raise ValueError("invalid NM1399_REPLAY tag")
+-WORK = ROOT / "generated/nm1399"
+-BULK = WORK / "replays" / REPLAY if REPLAY else WORK
+-OUT = BULK / "receipts" if REPLAY else ROOT / "results/names83_1399_20261118"
+-SPARSE = ROOT / "results/sparse83_1397_20261118"
+-FREQ = ROOT / "generated/fq1395/inputs"
+-LANGUAGES = ("en", "fi")
+-GLYPHS = "abcdefghijklmnopqrstuvwxyz "
+-STAGE0_CAP = 1800
+-HARD_CAP = 10800
+-RESERVE = 120
+-GRACE = 10
+-RSS_CAP = 4 << 30
+-BRANCH_COUNT = 64
+-ROOT_CAP = 180
+-WRONG_SEEDS = {"en": 139908301, "fi": 139908302}
+-SUBSET_SEEDS = {"en": 139908351, "fi": 139908352}
+-TOY_SEED = 1397007
+-BUILD_ARGS = ["clang++", "-O3", "-std=c++17", "-Wno-deprecated-declarations", "-I", "scripts"]
+-
+-
+-def load(path):
+-    return json.loads(path.read_text())
+-
+-
+-def save(name, record):
+-    tmp = BULK / "tmp" / (name + ".json")
+-    tmp.write_text(json.dumps(record, indent=2, sort_keys=True, allow_nan=False) + "\n")
+-    tmp.replace(OUT / tmp.name)
+-
+-
+-def utc():
+-    return datetime.now(timezone.utc).isoformat()
+-
+-
+-def awake():
+-    return time.clock_gettime(time.CLOCK_UPTIME_RAW)
+-
+-
+-def age():
+-    return awake() - load(OUT / "START.json")["start_awake"]
+-
+-
+-def log(event, **fields):
+-    record = dict(event=event, utc=utc(), awake_seconds=age(), **fields)
+-    with (OUT / "CLOCK.jsonl").open("a") as f:
+-        f.write(json.dumps(record) + "\n")
+-
+-
+-def clock(event, limit=HARD_CAP, reserve=0):
+-    remaining = limit - age()
+-    log(event, remaining_seconds=remaining, reserved_seconds=reserve)
+-    if remaining < reserve:
+-        raise TimeoutError(f"{event}: {remaining:.2f}s remain, {reserve}s required")
+-
+-
+-def checkpoint(name, **fields):
+-    save(name, dict(utc=utc(), awake_seconds=age(), **fields))
+-    log(name + "_checkpoint", status=fields.get("status"))
+-
+-
+-def pin(path):
+-    with path.open("rb") as f:
+-        return dict(path=str(path.relative_to(ROOT)), bytes=path.stat().st_size,
+-                    sha256=hashlib.file_digest(f, "sha256").hexdigest())
+-
+-
+-def verify(path, expected):
+-    observed = pin(path)
+-    assert all(observed[k] == expected[k] for k in ("sha256", "bytes")), (observed, expected)
+-    return observed
+-
+-
+-def setup():
+-    if REPLAY and BULK.exists():
+-        raise FileExistsError(f"choose an unused NM1399_REPLAY tag: {REPLAY}")
+-    WORK.mkdir(exist_ok=True)
+-    (WORK / ".gitignore").write_text("*\n")
+-    for directory in (BULK / "tmp", BULK / "cache", BULK / "inputs", BULK / "outputs", OUT):
+-        directory.mkdir(parents=True, exist_ok=True)
+-    if not (OUT / "START.json").exists():
+-        save("START", dict(start_utc=utc(), start_awake=awake(), awake_cap=HARD_CAP,
+-                           stage0_awake_cap=STAGE0_CAP, workers=1, synthetic_only=True))
+-    for name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS",
+-                 "NUMEXPR_NUM_THREADS", "MKL_NUM_THREADS", "BLIS_NUM_THREADS"):
+-        os.environ[name] = "1"
+-    os.environ.update(TMPDIR=str(BULK / "tmp"), TMP=str(BULK / "tmp"), TEMP=str(BULK / "tmp"),
+-                      XDG_CACHE_HOME=str(BULK / "cache"),
+-                      CLANG_MODULE_CACHE_PATH=str(BULK / "cache/clang"))
+-    # Darwin QOS_CLASS_BACKGROUND. The native decoder also requests it.
+-    ctypes.CDLL(None).pthread_set_qos_class_self_np(9, 0)
+-
+-
+-class ProcessUsage(ctypes.Structure):
+-    # Darwin rusage_info_v0. Only the current native child is sampled.
+-    _fields_ = [("uuid", ctypes.c_uint8 * 16)] + [(field, ctypes.c_uint64) for field in
+-        ("user", "system", "package_idle", "interrupts", "pageins", "wired", "resident",
+-         "physical", "start", "exit")]
+-
+-
+-def resident_bytes(pid):
+-    usage = ProcessUsage()
+-    if ctypes.CDLL(None).proc_pid_rusage(pid, 0, ctypes.byref(usage)) == 0:
+-        return usage.resident
+-    return 0
+-
+-
+-def run_child(args, tag, cap, limit):
+-    clock("before_" + tag, limit, cap + GRACE)
+-    started = awake()
+-    logfile = BULK / "tmp" / (tag + ".log")
+-    watchdog = memory_exceeded = False
+-    with logfile.open("w") as f, subprocess.Popen(
+-            [str(arg) for arg in args], cwd=ROOT, stdout=f, stderr=subprocess.STDOUT) as child:
+-        log("child_started", tag=tag, pid=child.pid, cap_seconds=cap, memory_cap_bytes=RSS_CAP)
+-        try:
+-            with closing(select.kqueue()) as queue:
+-                event = select.kevent(child.pid, filter=select.KQ_FILTER_PROC,
+-                                      flags=select.KQ_EV_ADD | select.KQ_EV_ONESHOT,
+-                                      fflags=select.KQ_NOTE_EXIT)
+-                try:
+-                    events = queue.control([event], 1, 0)
+-                    while not events:
+-                        remaining = cap + GRACE - (awake() - started)
+-                        watchdog = remaining <= 0
+-                        memory_exceeded = resident_bytes(child.pid) >= RSS_CAP
+-                        if watchdog or memory_exceeded:
+-                            break
+-                        events = queue.control([], 1, min(2, remaining))
+-                except ProcessLookupError:
+-                    pass
+-            if watchdog or memory_exceeded:
+-                try:
+-                    child.kill()
+-                except ProcessLookupError:
+-                    pass
+-            _, status, usage = os.wait4(child.pid, 0)
+-            child.returncode = os.waitstatus_to_exitcode(status)
+-        finally:
+-            if child.returncode is None:
+-                child.kill()
+-                child.wait()
+-            log("child_reaped", tag=tag, pid=child.pid, returncode=child.returncode)
+-    detail = dict(awake_seconds=awake() - started, returncode=child.returncode,
+-                  peak_rss_bytes=usage.ru_maxrss, memory_exceeded=memory_exceeded,
+-                  watchdog_timeout=watchdog)
+-    assert not memory_exceeded and usage.ru_maxrss <= RSS_CAP, detail
+-    if child.returncode and not watchdog:
+-        raise RuntimeError((tag, child.returncode, logfile.read_text()[-2000:]))
+-    return detail
+-
+-
+-def build_and_bind():
+-    old = load(SPARSE / "BUILD.json")
+-    pins = [verify(ROOT / old[k]["path"], old[k]) for k in ("sparse_source", "sparse_index")]
+-    dependency = load(ROOT / "results/freq83_1395_20261118/BUILD.json")["evaluation_dependency"]
+-    pins.append(verify(ROOT / dependency["path"], dependency))
+-    source = ROOT / "scripts/nm1399_decode.cpp"
+-    base = ROOT / pins[0]["path"]
+-    diff = OUT / "NAMES.diff"
+-    diff.write_text("".join(difflib.unified_diff(
+-        base.read_text().splitlines(True), source.read_text().splitlines(True),
+-        fromfile=pins[0]["path"], tofile=str(source.relative_to(ROOT)))))
+-    run_child([*BUILD_ARGS, source, "-o", BULK / "decode"], "build", 90, STAGE0_CAP)
+-    compiler = subprocess.check_output(["clang++", "--version"], text=True).splitlines()[0]
+-    checkpoint("BUILD", status="PASS", baseline=pins, changed=pin(source), binary=pin(BULK / "decode"),
+-               compiler=compiler, flags=BUILD_ARGS, diff=pin(diff))
+-
+-    frozen = load(SPARSE / "FREEZE.json")
+-    tables = {name: verify(ROOT / item["path"], item) for name, item in frozen["tables"].items()}
+-    deck = load(ROOT / "results/deck83_1366_20261117/STAGE0.json")
+-    packets = {}
+-    for lang in LANGUAGES:
+-        plant = next(item for item in deck["plants"] if item["language"] == lang)
+-        for name, field in ((lang + "75", "input"), (lang + "_answer", "answer")):
+-            packets[name] = verify(FREQ / (name + ".json"), plant[field])
+-    inputs = {}
+-    history = {}
+-    for lang in LANGUAGES:
+-        for suffix in ("100_600", "_round"):
+-            tag = lang + suffix
+-            receipt = SPARSE / ("SEAL_" + tag + ".json")
+-            seal = load(receipt)
+-            item = seal["files"][0]
+-            inputs[tag] = verify(ROOT / item["path"], item)
+-            history[tag] = pin(receipt)
+-    assert frozen["mode"] == "frequent"
+-    assert frozen["frontier_width"] == 20000 and frozen["frontier_bytes"] == 256 << 20
+-    assert frozen["readers"] == [3 * glyph for glyph in range(27)]
+-    checkpoint("FREEZE", status="PASS", model="L1249", exposed_synthetic_practice=True,
+-               tables=tables, plants=packets, inputs=inputs, historical_receipts=history,
+-               readers=frozen["readers"], lengths=frozen["lengths"], mode=frozen["mode"],
+-               frontier_width=frozen["frontier_width"], frontier_bytes=frozen["frontier_bytes"],
+-               memory_cap_bytes=RSS_CAP, regression_prefix_records=BRANCH_COUNT,
+-               wrong_seeds=WRONG_SEEDS, subset_seeds=SUBSET_SEEDS, subset_counts=[42, 21],
+-               toy_seed=TOY_SEED, budgets=dict(regression=300, toy=60, rounds=300, roots=ROOT_CAP,
+-               full=[600, 1800], wrong=600, subsets=600, partial_text=1200, moves=600),
+-               success="legal key, supplied information obeyed, exact all-message re-encryption; grade against plant")
+-    return tables, inputs
+-
+-
+-def packet_for(lang, known):
+-    packet = load(FREQ / (lang + "75.json"))
+-    truth = load(FREQ / (lang + "_answer.json"))
+-    if known == 100:
+-        packet["crib"] = truth["plaintext"]
+-    elif known == 0:
+-        packet["crib"] = [[None] * len(row) for row in packet["ciphertext"]]
+-    assert len(packet["ciphertext"]) == 9 and sum(map(len, packet["ciphertext"])) == 1027
+-    return packet, truth
+-
+-
+-def make_input(tag, cap, tables, packet=None, base=None, names=None, moves=None, stop_first=False):
+-    """Retarget the historical inputs or serialize the same prefix format."""
+-    if base is not None:
+-        records = (ROOT / base["path"]).read_text().splitlines()
+-        header = list(map(int, records[0].split()))
+-        n, a = header[:2]
+-        header[3] = cap
+-        records[0] = " ".join(map(str, header))
+-        records[1] = " ".join(["-1"] * n)
+-        for x in range(a):
+-            records[2 + x] = " ".join(map(str, (moves or {}).get(x, [-1] * n)))
+-        for i, record in enumerate(records):
+-            if Path(record).name in tables:
+-                records[i] = str(ROOT / tables[Path(record).name]["path"])
+-    else:
+-        n, a = packet["n"], packet["a"]
+-        ids = {(): 0}
+-        edges, observations = [], []
+-        for crib, cipher in zip(packet["crib"], packet["ciphertext"]):
+-            prefix = ()
+-            length = next((i for i, x in enumerate(crib) if x is None), len(crib))
+-            assert all(x is None for x in crib[length:])
+-            for i in range(length):
+-                x = crib[i]
+-                observations.append((ids[prefix], packet["readers"][x], cipher[i]))
+-                if i + 1 < length:
+-                    following = prefix + (x,)
+-                    if following not in ids:
+-                        ids[following] = len(ids)
+-                        edges.append((ids[prefix], ids[following], x))
+-                    prefix = following
+-        rows = [[n, a, 4, cap, int(stop_first), 1350, 0], [-1] * n]
+-        rows.extend((moves or {}).get(x, [-1] * n) for x in range(a))
+-        rows.extend([[len(ids), len(edges), len(observations)], *edges, *observations,
+-                     [0], [len(packet["ciphertext"])]])
+-        for crib, cipher in zip(packet["crib"], packet["ciphertext"]):
+-            rows.append([len(cipher), *cipher, *(-1 if x is None else x for x in crib)])
+-        records = [" ".join(map(str, row)) for row in rows]
+-        lang = packet["language"]
+-        records.extend([str(ROOT / tables[f"lm_{lang}.bin"]["path"]), "0", "-",
+-                        str(ROOT / tables[f"S_{lang}.bin"]["path"]), "20000", "- 0 frequent"])
+-    if names is not None:
+-        records.append(f"names {len(names)}")
+-        records.extend(f"{card} {glyph}" for card, glyph in sorted(names.items()))
+-    path = BULK / "inputs" / (tag + ".txt")
+-    path.write_text("\n".join(records) + "\n")
+-    return path
+-
+-
+-def read_jsonl(path):
+-    if path.is_file():
+-        with path.open() as f:
+-            return [json.loads(line) for line in f]
+-    return []
+-
+-
+-def run_native(tag, inp, cap, mode=None, limit=HARD_CAP - RESERVE):
+-    out = BULK / "outputs" / (tag + ".json")
+-    assert not out.exists(), out
+-    args = [BULK / "decode", inp, out]
+-    if mode:
+-        args.append(mode)
+-    child = run_child(args, tag, cap, limit)
+-    raw = load(out) if out.is_file() else {}
+-    root_path = Path(str(out) + ".root.json")
+-    root = load(root_path) if root_path.is_file() else None
+-    metrics = {k: v for k, v in raw.items() if not isinstance(v, (list, dict))}
+-    status = "WATCHDOG_CAPPED" if child["watchdog_timeout"] else raw["status"]
+-    elapsed = raw.get("elapsed_seconds", child["awake_seconds"])
+-    receipt = dict(status=status, cap_seconds=cap, child=child, native=metrics, root=root,
+-                   nodes_per_second=raw.get("nodes", 0) / elapsed,
+-                   files=[pin(inp), *[pin(path) for path in sorted(out.parent.glob(out.name + "*"))]])
+-    save("SEAL_" + tag, receipt)
+-    print(f"{tag} {status} {elapsed:.3f}s, {raw.get('nodes', 0)} nodes, "
+-          f"{raw.get('certified_completions', 0)} certificates", flush=True)
+-    return receipt, out
+-
+ 
+ def legal_row(row, n, readers, x):
+     identity = list(range(n))
+@@ -365,276 +57,8 @@
+         assert all(x is None or x == y for x, y in zip(crib, body, strict=True))
+ 
+ 
+-def grade(tag, receipt, out, packet, truth, names=None, moves=None):
+-    for item in receipt["files"]:
+-        verify(ROOT / item["path"], item)
+-    metadata = {item["rank"]: item for item in read_jsonl(Path(str(out) + ".certificates.jsonl"))}
+-    witnessed = read_jsonl(Path(str(out) + ".texts.jsonl"))
+-    assert len(metadata) == receipt["native"].get("distinct_texts", 0)
+-    assert len(witnessed) == min(1000, len(metadata))
+-    grades = []
+-    total = sum(map(len, packet["ciphertext"]))
+-    for item in witnessed:
+-        witness = item["witness"]
+-        text = witness["plaintext"]
+-        physical(packet, witness, text, names, moves)
+-        digest = hashlib.sha256(bytes(x for row in text for x in row)).hexdigest()
+-        meta = metadata[item["rank"]]
+-        assert meta["text_sha256"] == digest
+-        correct = sum(x == y for body, ref in zip(text, truth["plaintext"], strict=True)
+-                      for x, y in zip(body, ref, strict=True))
+-        grades.append(dict(rank=item["rank"], correct=correct, total=total, all_messages_exact=True,
+-                           exact_plaintext=correct == total, seconds=meta["seconds"],
+-                           text_sha256=digest, old4=meta["old4"]))
+-    best = max(grades, key=lambda row: row["correct"], default=None)
+-    result = dict(status=receipt["status"], native_certificates=receipt["native"].get("certified_completions", 0),
+-                  distinct_texts=len(metadata), verified_certificates=len(grades), best=best,
+-                  all_witness_grades=grades, known=sum(x is not None for row in packet["crib"] for x in row),
+-                  supplied_names=len(names or {}), supplied_moves=sorted(moves or {}),
+-                  supplied_move_letters=[GLYPHS[x] for x in sorted(moves or {})],
+-                  elapsed_seconds=receipt["native"].get("elapsed_seconds", receipt["child"]["awake_seconds"]),
+-                  cap_seconds=receipt["cap_seconds"], nodes=receipt["native"].get("nodes", 0),
+-                  nodes_per_second=receipt["nodes_per_second"], depth=receipt["native"].get("maximum_depth"),
+-                  peak_rss_bytes=receipt["child"]["peak_rss_bytes"])
+-    save("GRADE_" + tag, result)
+-    return result
+-
+-
+-def regression(tables, inputs):
+-    tag = "en100_unused_300"
+-    inp = make_input(tag, 300, tables, base=inputs["en100_600"])
+-    seal, out = run_native(tag, inp, 300, limit=STAGE0_CAP)
+-    historical = load(SPARSE / "SEAL_en100_600.json")
+-    ref = historical["root"]
+-    observed = seal["root"]
+-    assert seal["status"] == "CAPPED"
+-    for field in ("complete", "consistent", "counts_reconciled", "initial_rows", "rows",
+-                  "posting_ids", "universal_rows"):
+-        assert observed[field] == ref[field], field
+-    for a, b in zip(observed["passes"], ref["passes"], strict=True):
+-        assert {k: v for k, v in a.items() if k != "seconds"} == {k: v for k, v in b.items() if k != "seconds"}
+-    suffix = ".expansions.jsonl"
+-    artifact = next(item for item in historical["files"] if item["path"].endswith(suffix))
+-    with (ROOT / artifact["path"]).open("rb") as past, Path(str(out) + suffix).open("rb") as new:
+-        reference = list(islice(past, BRANCH_COUNT))
+-        actual = list(islice(new, BRANCH_COUNT))
+-    assert len(reference) == len(actual) == BRANCH_COUNT
+-    for i, (a, b) in enumerate(zip(actual, reference, strict=True), start=1):
+-        assert a == b, f"branch record {i} differs"
+-    return dict(records=BRANCH_COUNT, prefix_sha256=hashlib.sha256(b"".join(actual)).hexdigest(),
+-                historical_log_seal=artifact, initial_rows=sum(ref["initial_rows"]),
+-                root_rows=sum(ref["rows"]), all_pass_counts_match=True, nodes=seal["native"]["nodes"],
+-                nodes_per_second=seal["nodes_per_second"])
+-
+-
+-def toy(tables):
+-    tag = "toy_all_names"
+-    n, a = 7, 2
+-    identity = list(range(n))
+-    key = dict(q=[2, 4, 0, 6, 1, 3, 5], T=[identity, [0, 2, 5, 3, 4, 1, 6]])
+-    rng = random.Random(TOY_SEED)
+-    text = [[rng.randrange(a) for _ in range(30)] for _ in range(4)]
+-    packet = dict(n=n, a=a, readers=[0, 3], language="en", crib=text)
+-    packet["ciphertext"] = encrypt(packet, key["q"], key["T"], text)
+-    names = dict(enumerate(key["q"]))
+-    physical(packet, key, text, names)
+-    oracle = set()
+-    tested = 0
+-    for row in permutations(range(n)):
+-        if legal_row(row, n, packet["readers"], 1):
+-            tested += 1
+-            if encrypt(packet, key["q"], [identity, row], text) == packet["ciphertext"]:
+-                oracle.add(row)
+-    inp = make_input(tag, 60, tables, packet=packet, names=names)
+-    root, out = run_native(tag + "_root", inp, 60, "root-rows", STAGE0_CAP)
+-    groups = [set()]
+-    for line in Path(str(out) + ".rows").read_text().splitlines():
+-        if line:
+-            groups[-1].add(tuple(map(int, line.split())))
+-        else:
+-            groups.append(set())
+-    assert root["status"] == "ROOT_COMPLETE" and groups == [{tuple(identity)}, oracle, set()]
+-    assert len(oracle) == 1  # The solver retains a witness per distinct text.
+-    found, out = run_native(tag, inp, 60, limit=STAGE0_CAP)
+-    grade_row = grade(tag, found, out, packet, dict(plaintext=text), names)
+-    witnesses = read_jsonl(Path(str(out) + ".texts.jsonl"))
+-    assert found["status"] == "ALL" and grade_row["native_certificates"] == len(oracle)
+-    assert {tuple(row["witness"]["T"][1]) for row in witnesses} == oracle
+-    # Inspect the installed singletons for a strict subset as well.
+-    subset = {1: names[1], 6: names[6]}
+-    partial_inp = make_input("toy_subset_names", 60, tables, packet=packet, names=subset)
+-    partial, partial_out = run_native("toy_subset_names", partial_inp, 60, "root", STAGE0_CAP)
+-    assert partial["status"] == "ROOT_COMPLETE"
+-    domains = load(partial_out)["root_domains"]
+-    assert all(domains[a * n + card] == 1 << glyph for card, glyph in subset.items())
+-    return dict(permutations=5040, legal_move_rows=tested, surviving_rows=list(map(len, groups[:-1])),
+-                exact_certificates=len(oracle), subset_singletons=len(subset))
+-
+-
+-def case(tag, cap, tables, inputs, lang, known=100, names=None, moves=None, mode=None,
+-         limit=HARD_CAP - RESERVE, grade_output=True):
+-    packet, truth = packet_for(lang, known)
+-    physical(packet, truth["key"], truth["plaintext"])
+-    base_key = lang + ("100_600" if known == 100 else "_round")
+-    inp = make_input(tag, cap, tables, packet=packet, base=inputs[base_key] if known != 75 else None,
+-                     names=names, moves=moves)
+-    receipt, out = run_native(tag, inp, cap, mode, limit)
+-    if grade_output:
+-        return grade(tag, receipt, out, packet, truth, names, moves)
+-    return receipt, out
+-
+-
+-def stage0(tables, inputs):
+-    clock("before_stage0", STAGE0_CAP)
+-    prefix = regression(tables, inputs)
+-    check = toy(tables)
+-    rounds = {}
+-    for lang in LANGUAGES:
+-        _, truth = packet_for(lang, 0)
+-        key = truth["key"]
+-        rounds[lang] = case(lang + "_round", 300, tables, inputs, lang, 0, dict(enumerate(key["q"])),
+-                            dict(enumerate(key["T"])), limit=STAGE0_CAP)
+-        assert rounds[lang]["verified_certificates"] == 1
+-        assert rounds[lang]["best"]["correct"] == 1027 and rounds[lang]["best"]["all_messages_exact"]
+-    checkpoint("STAGE0", status="PASS", regression=prefix, toy=check, round_trips=rounds)
+-
+-
+-def name_maps():
+-    all_names, wrong_maps = {}, {}
+-    for lang in LANGUAGES:
+-        _, truth = packet_for(lang, 100)
+-        q = truth["key"]["q"]
+-        all_names[lang] = dict(enumerate(q))
+-        rng = random.Random(WRONG_SEEDS[lang])
+-        wrong = q[:]
+-        while any(w == r for w, r in zip(wrong, q)):
+-            rng.shuffle(wrong)
+-        wrong_maps[lang] = dict(enumerate(wrong))
+-    return all_names, wrong_maps
+-
+-
+-def stage1(tables, inputs, all_names, wrong_maps):
+-    clock("before_stage1")
+-    outcomes = {}
+-    for lang in LANGUAGES:
+-        packet, truth = packet_for(lang, 100)
+-        n, a = packet["n"], packet["a"]
+-        right, out = case(lang + "_root_right", ROOT_CAP, tables, inputs, lang, names=all_names[lang],
+-                          mode="root", grade_output=False)
+-        root = right["root"]
+-        assert right["status"] == "ROOT_COMPLETE" and root["complete"] and root["counts_reconciled"]
+-        domains = load(out)["root_domains"]
+-        planted = [all(domains[x * n + r] & (1 << ((v + 1) % n)) for r, v in enumerate(row))
+-                   for x, row in enumerate(truth["key"]["T"])]
+-        assert len(planted) == a and all(planted), (lang, planted)
+-        assert all(domains[a * n + card] == 1 << glyph for card, glyph in all_names[lang].items())
+-        wrong, _ = case(lang + "_root_wrong", ROOT_CAP, tables, inputs, lang, names=wrong_maps[lang],
+-                        mode="root", grade_output=False)
+-        wrong_openings = sum(wrong_maps[lang][packet["readers"][text[0]]] != cipher[0]
+-                             for text, cipher in zip(packet["crib"], packet["ciphertext"], strict=True))
+-        outcomes[lang] = dict(right=root, wrong=wrong["root"], wrong_status=wrong["status"],
+-                              wrong_conflicting_openings=wrong_openings, planted_survived=planted,
+-                              right_root_seconds=right["native"]["root_seconds"],
+-                              wrong_root_seconds=wrong["native"]["root_seconds"],
+-                              historical_unknown=load(SPARSE / f"SEAL_{lang}100_600.json")["root"]["rows"])
+-    checkpoint("STAGE1", status="PASS", cases=outcomes)
+-
+-
+-def stage2(tables, inputs, all_names, wrong_maps):
+-    clock("before_stage2")
+-    initial = {lang: case(lang + "_all_600", 600, tables, inputs, lang, names=all_names[lang])
+-               for lang in LANGUAGES}
+-    control = case("en_wrong_600", 600, tables, inputs, "en", names=wrong_maps["en"])
+-    retries = {lang: case(lang + "_all_1800", 1800, tables, inputs, lang, names=all_names[lang])
+-               for lang in LANGUAGES if not initial[lang]["verified_certificates"]}
+-    qualified = [lang for lang in LANGUAGES if initial[lang]["verified_certificates"]
+-                 or retries.get(lang, {}).get("verified_certificates")]
+-    status = "CONTROL_CERTIFIED" if control["verified_certificates"] else (
+-        "CERTIFIED" if qualified else "NO_CERTIFICATES")
+-    checkpoint("STAGE2", status=status, initial=initial, retries=retries, control=control,
+-               qualified_languages=qualified)
+-    return qualified
+-
+-
+-def stage3(tables, inputs, all_names, qualified):
+-    clock("before_stage3")
+-    results, skipped = {}, {}
+-    if not qualified:
+-        _, truth = packet_for("en", 100)
+-        counts = Counter(x for row in truth["plaintext"] for x in row)
+-        order = sorted(range(len(GLYPHS)), key=lambda x: (-counts[x], x))
+-        for k in (3, 9):
+-            tag = f"en_all_top{k}_600"
+-            if k == 9 and age() + 600 + GRACE + RESERVE >= HARD_CAP:
+-                skipped[tag] = "insufficient awake time for the 600 s rung plus closeout"
+-                continue
+-            moves = {x: truth["key"]["T"][x] for x in order[:k]}
+-            results[tag] = case(tag, 600, tables, inputs, "en", names=all_names["en"], moves=moves)
+-        checkpoint("STAGE3", status="PASS", pathway="move_ladder", results=results, skipped=skipped,
+-                   frequency_order=order, smallest_certifying_name_count=None)
+-        return
+-
+-    partial_successes = []
+-    for lang in qualified:
+-        order = list(all_names[lang])
+-        random.Random(SUBSET_SEEDS[lang]).shuffle(order)
+-        for count in (42, 21):
+-            tag = f"{lang}_random{count}_600"
+-            names = {card: all_names[lang][card] for card in order[:count]}
+-            results[tag] = case(tag, 600, tables, inputs, lang, names=names)
+-            if results[tag]["verified_certificates"]:
+-                partial_successes.append((lang, count))
+-
+-    # Try the optional ordering only with time reserved for any partial-text run.
+-    for lang in qualified:
+-        packet, _ = packet_for(lang, 100)
+-        counts = Counter(glyph for row in packet["ciphertext"] for glyph in row)
+-        order = sorted(all_names[lang], key=lambda card: (-counts[all_names[lang][card]], card))
+-        for count in (42, 21):
+-            tag = f"{lang}_frequent{count}_600"
+-            if age() + 600 + 1200 + 2 * GRACE + RESERVE >= HARD_CAP:
+-                skipped[tag] = "insufficient awake time after reserving a possible 75% text rung"
+-                continue
+-            names = {card: all_names[lang][card] for card in order[:count]}
+-            results[tag] = case(tag, 600, tables, inputs, lang, names=names)
+-            if results[tag]["verified_certificates"]:
+-                partial_successes.append((lang, count))
+-
+-    if partial_successes:
+-        lang = next(lang for lang in LANGUAGES if any(x == lang for x, _ in partial_successes))
+-        tag = lang + "75_all_1200"
+-        results[tag] = case(tag, 1200, tables, inputs, lang, 75, all_names[lang])
+-    checkpoint("STAGE3", status="PASS", pathway="name_ladder", results=results, skipped=skipped,
+-               smallest_certifying_name_count=min([count for _, count in partial_successes] or [83]))
+-
+-
+-def manifest():
+-    files = [pin(path) for folder in ("inputs", "outputs") for path in sorted((BULK / folder).iterdir())
+-             if path.is_file()]
+-    files.append(pin(BULK / "decode"))
+-    files.extend(pin(path) for path in sorted((BULK / "tmp").glob("*.log")))
+-    save("BULK_MANIFEST", dict(files=files))
+-
+-
+-def main():
+-    setup()
+-    try:
+-        clock("before_stage0_build", STAGE0_CAP)
+-        tables, inputs = build_and_bind()
+-        stage0(tables, inputs)
+-        all_names, wrong_maps = name_maps()
+-        stage1(tables, inputs, all_names, wrong_maps)
+-        qualified = stage2(tables, inputs, all_names, wrong_maps)
+-        stage3(tables, inputs, all_names, qualified)
+-        manifest()
+-        clock("before_closeout")
+-        checkpoint("COMPUTE_COMPLETE", status="PASS")
+-    except Exception as error:
+-        checkpoint("STOP", status="FAIL", error=type(error).__name__, detail=str(error))
+-        if (BULK / "decode").exists():
+-            manifest()
+-        raise
+-
+-
+-if __name__ == "__main__":
+-    main()
++def read_jsonl(path):
++    if path.is_file():
++        with path.open() as f:
++            return [json.loads(line) for line in f]
++    return []
+--- a/scripts/hy1497_toyroot.py
++++ b/scripts/hy1497_toyroot.py
+@@ -1,21 +1,4 @@
+-"""Independent finite checks and same-text membership tests for the clause variant."""
+-from dataclasses import replace
+-from pathlib import Path
+-from random import Random
+-import sys
+-
+-from pysat.solvers import Cadical300
+-
+-from cg1426_pool import MeteredFormula
+-from cl1466_engine import LayoutCase
+-from cl1466_watch import WORK
+-from cs1464_checks import banks, brute_force, frozen_key
+-from cs1464_inputs import RUNGS, positions
+-from nm1399_run import encrypt, physical
+-from sc1409_replay_io import text_hash, read, write
+-from sc1409_replay_sat import awake
+-from sc1409_sat import SEED
+-
++"""Independent root masks for finite synthetic puzzles."""
+ 
+ def toy_root(case):
+     """A superset of root domains, computed without invoking the clause solver."""
+@@ -35,124 +18,3 @@
+     return dict(status="ROOT_COMPLETE", root_domains=[
+         g for row in [*rows, names, *([glyphs] * n for _ in range(len(states) - 1))] for g in row
+     ])
+-
+-
+-def exhaust(case, root):
+-    from cl1466_lean import lean_layout
+-
+-    encoding, args, options, _, _ = lean_layout("adaptive", case, root)
+-    observed = {}
+-    with Cadical300() as solver:
+-        solver.configure({"seed": SEED, **options})
+-        model = encoding(MeteredFormula(solver), case, root, *args)
+-        model.prepare("A")
+-        while solver.solve():
+-            values = set(solver.get_model())
+-            key, pushes = model.candidate(values)
+-            text, failures = model.trace(key, pushes, values)
+-            assert not failures
+-            physical(case.packet(), key, text, case.names, case.moves)
+-            signature = frozen_key(key["q"], key["T"])
+-            assert signature not in observed
+-            observed[signature] = tuple(map(tuple, text))
+-            model.block(key, pushes)
+-    return observed
+-
+-
+-def key_fits(case, root, key, expect=True, force_compaction=False):
+-    from cl1466_lean import compact_layout, lean_layout
+-
+-    layout = compact_layout if force_compaction else lean_layout
+-    encoding, args, options, _, _ = layout("adaptive", case, root)
+-    with Cadical300() as solver:
+-        solver.configure({"seed": SEED, **options})
+-        model = encoding(MeteredFormula(solver), case, root, *args)
+-        model.prepare("A")
+-        for slot, glyph in enumerate(key["q"]):
+-            solver.add_clause([model.names.forward[slot][glyph]])
+-        for move, row in zip(model.moves, key["T"], strict=True):
+-            for new, old in enumerate(row):
+-                solver.add_clause([move.inverse[new][(old + 1) % case.n]])
+-        assert solver.solve() == expect
+-        if expect:
+-            values = set(solver.get_model())
+-            found, pushes = model.candidate(values)
+-            text, failures = model.trace(found, pushes, values)
+-            assert not failures and text == key["plaintext"]
+-
+-
+-def toys(output, seed, count):
+-    from cl1466_lean import lean_layout
+-    import cs1464_engine as engine
+-
+-    rng = Random(seed)
+-    old_layout = engine.layout
+-    old_case = read("results/clauselean_1466_20261119/PINS.json")["inputs"]["replay"][0]["path"]
+-    from sc1409_replay_io import parse
+-    reference = parse(old_case)
+-    checks, wrong = [], None
+-    for trial in range(count):
+-        n, a = 7, 2 if trial % 3 else 3
+-        slots = list(range(n))
+-        readers = [0, *rng.sample(range(1, n - 1), a - 1)]
+-        deck = rng.sample(slots, n)
+-        names = dict(zip(range(2 if a == 2 else 4), deck))
+-        moves = [rng.choice(rows) for rows in banks(tuple(readers))]
+-        case = LayoutCase(n, a, names, {0: slots}, [], [], reference.lm,
+-                          reference.source_model, readers)
+-        used = a - 1 if trial % 6 == 0 else a
+-        sizes = [rng.randint(20, 25) for _ in range(1 + trial % 2)]
+-        text = [[rng.randrange(used) for _ in range(size)] for size in sizes]
+-        masks = [positions(size, RUNGS["38"])["B"] for size in sizes]
+-        case.ciphertext = encrypt(case.packet(), deck, moves, text)
+-        case.crib = [[x if i in mask else None for i, x in enumerate(body)]
+-                     for body, mask in zip(text, masks, strict=True)]
+-        root = toy_root(case)
+-        expected = brute_force(case)
+-        assert frozen_key(deck, moves) in expected
+-        actual = exhaust(case, root)
+-        assert actual == expected, (trial, len(actual), len(expected))
+-        key = dict(q=deck, T=moves, plaintext=text)
+-        key_fits(case, root, key)
+-        dest = WORK / "outputs" / f"toy_{trial}.json"
+-        start = awake()
+-        try:
+-            engine.layout = lean_layout
+-            engine.solve(case, root, dest, start + 10, 0, start, start, "adaptive")
+-        finally:
+-            engine.layout = old_layout
+-        result = read(dest)
+-        assert result["status"] == "EXHAUSTED", (trial, result["status"])
+-        assert {row["text_sha256"] for row in result["certificates"]} == {
+-            text_hash(text) for text in actual.values()
+-        }
+-        checks.append(dict(trial=trial, readers=readers, keys=len(actual),
+-                           texts=len(result["certificates"]), planted_key_legal=True))
+-
+-        if wrong is None:
+-            i = masks[0][-1]
+-            crib = [row.copy() for row in case.crib]
+-            assert any(x is None for x in crib[0][:i])
+-            crib[0][i] = (crib[0][i] + 1) % a
+-            bad = replace(case, crib=crib)
+-            key_fits(bad, toy_root(bad), key, expect=False)
+-            inconsistent = replace(case, ciphertext=[case.ciphertext[0]] * 2,
+-                                   crib=[case.crib[0], crib[0]])
+-            assert not exhaust(inconsistent, toy_root(inconsistent))
+-            wrong = dict(trial=trial, message=1, zero_based_position=i, status="UNSAT",
+-                         also_rejected_with_conflicting_duplicate_path=True)
+-    assert wrong and max(row["keys"] for row in checks) > 1
+-    write(output, dict(cases=checks, wrong_interior_known_letter_with_planted_key=wrong))
+-
+-
+-if __name__ == "__main__":
+-    if sys.argv[1] == "member":
+-        from cl1466_engine import load_case
+-
+-        _, packet, root, answer, output = sys.argv[1:]
+-        case = load_case(packet)
+-        key_fits(case, read(root), read(answer), force_compaction=True)
+-        write(output, dict(status="SAT", exact_messages=len(case.crib), compact=True))
+-    else:
+-        output, seed, count = sys.argv[1:]
+-        toys(Path(output), int(seed), int(count))
+--- a/scripts/hy1497_brute.py
++++ b/scripts/hy1497_brute.py
+@@ -1,24 +1,8 @@
+-"""Cross-check finite key sets and supplied keys on synthetic decks."""
+-from dataclasses import replace
++"""Brute-force key and text sets for finite synthetic puzzles."""
+ from functools import cache
+ from itertools import permutations, product
+-from pathlib import Path
+-from random import Random
+-import sys
+ 
+-from pysat.solvers import Cadical300
+-
+-from cg1426_pool import MeteredFormula
+-from cl1466_checks import toy_root
+-from cl1466_engine import LayoutCase, load_case
+-from dc1483_engine import solve
+-from dc1483_lean import compact_layout, lean_layout
+-from ds1484_packets import decrypt, encrypt, legal_row
+-from nm1399_run import physical
+-from sc1409_replay_io import read, text_hash, write
+-from sc1409_replay_sat import FALSE, awake
+-from sc1409_sat import SEED
+-
++from hy1497_packets import decrypt, legal_row
+ 
+ @cache
+ def banks(n, readers):
+@@ -47,118 +31,3 @@
+             if text is not None:
+                 observed[signature(q, rows)] = tuple(map(tuple, text))
+     return observed
+-
+-
+-def exhaust(case, root):
+-    encoding, args, options, _, _ = lean_layout("adaptive", case, root)
+-    observed = {}
+-    with Cadical300() as solver:
+-        solver.configure({"seed": SEED, **options})
+-        model = encoding(MeteredFormula(solver), case, root, *args)
+-        model.prepare("A")
+-        while solver.solve():
+-            values = set(solver.get_model())
+-            key, pushes = model.candidate(values)
+-            text, failures = model.trace(key, pushes, values)
+-            assert not failures
+-            physical(case.packet(), key, text, case.names, case.moves)
+-            sig = signature(key["q"], key["T"])
+-            assert sig not in observed
+-            observed[sig] = tuple(map(tuple, text))
+-            model.block(key, pushes)
+-    return observed
+-
+-
+-def toys(output, case):
+-    seed = 1483007
+-    rng = Random(seed)
+-    results = []
+-    for n in (7, 9):
+-        for trial in range(6):
+-            a = 2 if trial % 3 == 0 else 3
+-            readers = [n*x//a for x in range(a)]
+-            slots = list(range(n))
+-            q = rng.sample(slots, n)
+-            rows = [list(rng.choice(bank)) for bank in banks(n, tuple(readers))]
+-            declared = {0: slots} if a == 2 else {0: slots, 1: rows[1]}
+-            names = {slot: q[slot] for slot in rng.sample(slots, n - (2 if trial % 4 == 0 else 3))}
+-            used = a - 1 if trial % 4 == 0 else a
+-            sizes = [rng.randint(15, 25) for _ in range(1 + trial % 2)]
+-            text = [[rng.randrange(used) for _ in range(size)] for size in sizes]
+-            cribs = [[value if i in (0, 1, 2, 7, len(body) - 3) else None
+-                      for i, value in enumerate(body)] for body in text]
+-            if trial % 6 == 5:
+-                # Leave a short suffix deliberately underdetermined. Both
+-                # the key set and the distinct text set must be enumerated.
+-                assert a == 3
+-                declared = {0: slots, 2: rows[2]}
+-                text, cribs = [[1, 2]], [[1, None]]
+-                sizes = [2]
+-            toy = LayoutCase(n, a, names, declared, encrypt(text, q, rows, readers), cribs,
+-                             case.lm, case.source_model, readers)
+-            root = toy_root(toy)
+-            expected = brute(toy)
+-            assert signature(q, rows) in expected
+-            assert exhaust(toy, root) == expected, (n, trial)
+-            texts = {text_hash(value) for value in expected.values()}
+-            dest = output.parent / f"toy-{n}-{trial}.json"
+-            start = awake()
+-            solve(toy, root, dest, start + 20, 0, start, start)
+-            result = read(dest)
+-            assert result["status"] == "EXHAUSTED", (n, trial, result["status"])
+-            assert {row["text_sha256"] for row in result["certificates"]} == texts
+-            results.append(dict(n=n, trial=trial, keys=len(expected), texts=len(texts),
+-                                messages=len(sizes), interior_units=result["topology"].get("interior_crib_units", 0)))
+-    assert any(row["keys"] > row["texts"] for row in results)
+-    assert any(row["texts"] > 1 for row in results)
+-    return dict(seed=seed, cases=results)
+-
+-
+-def known_keys(packet, truth, donor):
+-    from ds1484_run import wrong_key
+-
+-    case = load_case(packet)
+-    truth, donor = read(truth), read(donor)
+-    bad, letter, first = wrong_key(case.packet(), truth, donor)
+-    physical(case.packet(), truth, truth["plaintext"], case.names, case.moves)
+-    # Pin all names and all other move rows. The one variable row is
+-    # tested in the same fully expanded formula under two assumptions.
+-    partial = replace(case, names=dict(enumerate(truth["q"])),
+-                      moves={x: row for x, row in enumerate(truth["T"]) if x != letter})
+-    root = toy_root(partial)
+-    encoding, args, options, _, _ = compact_layout("adaptive", partial, root)
+-    with Cadical300() as solver:
+-        solver.configure({"seed": SEED, **options})
+-        formula = MeteredFormula(solver)
+-        model = encoding(formula, partial, root, *args)
+-        model.prepare("A")
+-
+-        def assumptions(key):
+-            row = key["T"][letter]
+-            values = [model.moves[letter].inverse[new].get((old + 1) % case.n, FALSE)
+-                      for new, old in enumerate(row)]
+-            assert FALSE not in values
+-            return [lit for lit in values if lit > 1]
+-
+-        assert solver.solve(assumptions=assumptions(truth))
+-        values = set(solver.get_model())
+-        found, pushes = model.candidate(values)
+-        text, failures = model.trace(found, pushes, values)
+-        assert not failures and text == truth["plaintext"]
+-        assert all(found[field] == truth[field] for field in ("q", "T"))
+-        physical(case.packet(), found, text, case.names, case.moves)
+-        assert not solver.solve(assumptions=assumptions(bad))
+-    return dict(n=case.n, label_bits=(case.n-1).bit_length(), truth="SAT", wrong_legal_row="UNSAT",
+-                changed_letter=letter, first_known_conflict=list(first), reencrypted_messages=len(text),
+-                cnf=formula.counts(), topology=dict(model.topology))
+-
+-
+-if __name__ == "__main__":
+-    mode, output, *args = sys.argv[1:]
+-    output = Path(output)
+-    if mode == "toys":
+-        result = toys(output, load_case(args[0]))
+-    else:
+-        assert mode == "known"
+-        result = known_keys(*args)
+-    write(output, result)
+--- /dev/null
++++ b/scripts/hy1497_fresh.py
+@@ -0,0 +1,236 @@
++"""Reserve, seal and grade a fresh synthetic hybrid panel after development passes."""
++from dataclasses import replace
++from pathlib import Path
++import os
++import secrets
++import shutil
++import sys
++
++from hy1497_case import LayoutCase
++from hy1497_grade import grade_all, pick_all
++from hy1497_io import native_input, pin, read, verify, write
++from hy1497_packets import graph, replay
++from hy1497_run import (LANE2, MINIMUM, PREFIXES, SOLVE_CAP, TEXT_CAP, TYPEPROBE, batch, publish,
++                        published, relocate, search_set, verify_freeze)
++from hy1497_watch import GIB, Job, OUT, PYTHON, WORK, checkpoint, remaining, setup
++
++PLANTS = ("fresh_en0", "fresh_en1", "fresh_fi0", "fresh_fi1")
++NULL = "fresh_null_en"
++ORDER = (PLANTS[0], PLANTS[2], PLANTS[1], PLANTS[3], NULL)
++READERS = [29 * x // 27 for x in range(27)]
++SAMPLER = Path("results/freshgate716c_1412_20261118/GENERATION_FREEZE.json")
++BOOKS = OUT / "SOURCE_RESERVATION.json"
++CANDIDATES = WORK / "fresh_candidates.json"
++PLAN = OUT / "FRESH_PLAN.json"
++PACKETS = OUT / "FRESH_PACKETS.json"
++SEEDS = WORK / "answers" / "fresh_seeds.json"
++SOLVER = (WORK / "fresh_solver").resolve()
++SOLVER_MODULES = ("blocks", "case", "engine", "formula", "io", "paths", "physical", "pool", "sat", "transport")
++
++
++def enter():
++    frozen = verify_freeze()
++    panel = read(OUT / "STAGE2.json")
++    assert panel["status"] == "PASS"
++    return frozen, panel["arm"]
++
++
++def digest(value):
++    from pf1474_archives import json_hash
++
++    return json_hash(value)
++
++
++def begin():
++    enter()
++    entry_remaining = remaining()
++    checkpoint("STAGE3_START", status="RESERVING", entry_remaining_seconds=entry_remaining,
++               handoff=entry_remaining < 6000)
++
++
++def prepare():
++    frozen, arm = enter()
++    started = read(OUT / "STAGE3_START.json")
++    assert started["status"] == "RESERVING" and not PLAN.exists()
++    assert shutil.disk_usage(WORK).free >= 6 * GIB and remaining() > 360
++    import pf1474_panel as sources
++
++    sources.PANEL = WORK / "fresh"
++    candidates = read(CANDIDATES)["books"]
++    assert [book["language"] for book in candidates] == ["en", "en", "fi", "fi"]
++    assert all(book["first_publication_year"] > 1870 and book["publication_evidence"]
++               for book in candidates[2:])
++    books = [sources.fetch(book) for book in candidates]
++    audit = sources.audit(books)
++    write(BOOKS, dict(books=books))
++    protocol = read(SAMPLER)
++    for item in protocol["source_model_pins"]:
++        verify(item)
++    framing = dict(protocol["framing"], known_prefixes=list(PREFIXES), known_characters=sum(PREFIXES),
++                   known_fraction="3/8")
++    assert framing["readers"] == READERS
++    assert not SEEDS.exists()
++    seeds = {tag: dict(source_seed=secrets.randbits(80), key_seed=secrets.randbits(80)) for tag in PLANTS}
++    seeds[NULL] = secrets.randbits(80)
++    write(SEEDS, seeds)
++    SEEDS.chmod(0o600)
++    checkpoint("FRESH_PLAN", status="FROZEN", freeze=pin(OUT / "FREEZE.json"), generator=pin(SAMPLER),
++               framing=framing, cases=dict(zip(PLANTS, books, strict=True)), alias_audit=audit,
++               seeds_sha256=digest(seeds), null_parent=PLANTS[0], arm=arm,
++               solver_seconds=frozen["panel_awake_seconds"], text_cap=TEXT_CAP, minimum=MINIMUM,
++               c1_passes_required=3, exact_messages_required=9, require_silent_shuffle=True)
++    publish([OUT / "STAGE2.json", OUT / "STAGE3_START.json", BOOKS, PLAN],
++            "Freeze the fresh hybrid puzzle sources and seed commitments")
++
++
++def generate(plan):
++    from fg1389_run import match_null, model_source
++    from lf1458_family import make_context
++
++    seeds = read(SEEDS)
++    assert digest(seeds) == plan["seeds_sha256"]
++    model, law = model_source(plan["framing"]), make_context(READERS)
++    packets, keys, offsets = {}, {}, {}
++    for label, book in plan["cases"].items():
++        prose = Path(verify(book["body"])["path"]).read_text()
++        text, offsets[label] = model["source"](prose, seeds[label]["source_seed"])
++        key, _ = law["keygen"](seeds[label]["key_seed"], 29)
++        cipher = law["encrypt"](text, key, 29)
++        assert all(x != y for line in cipher for x, y in zip(line, line[1:]))
++        crib = [line[:k] + [None] * (len(line) - k) for line, k in zip(text, PREFIXES, strict=True)]
++        packets[label] = dict(n=29, a=27, ciphertext=cipher, crib=crib, readers=READERS,
++                              language=book["language"])
++        keys[label] = dict(key, plaintext=text)
++        assert len(replay(packets[label], keys[label])) == 1027
++    packets[NULL], attempts = match_null(packets[plan["null_parent"]], seeds[NULL])
++    return packets, keys, offsets, attempts
++
++
++def seal():
++    enter()
++    published(PLAN)
++    packets, keys, _, attempts = generate(read(PLAN))
++    checkpoint("FRESH_PACKETS", status="SEALED", plan=pin(PLAN), cases=packets,
++               answer_sha256={tag: digest(key) for tag, key in keys.items()}, null_attempts=attempts)
++    publish([PACKETS], "Seal the fresh hybrid puzzle givens")
++
++
++def handoff():
++    note = OUT / "FRESH_HANDOFF.md"
++    note.write_text("# Fresh hybrid handoff\n\nThe four plants and one shuffle are sealed in `FRESH_PACKETS.json`. "
++                    "The original sources and seed commitment are in `FRESH_PLAN.json`. "
++                    "Use a new lane-local awake clock when continuing. Transfer the evaluator seed file "
++                    "separately from the solver inputs and keep it closed through publication of "
++                    "the solver and C1 output commitments. The commands are in `REPRODUCE.md`.\n")
++    checkpoint("STAGE3", status="SEALED_HANDOFF", packets_generated=5, solver_calls=0, handoff=pin(note))
++    publish([note, OUT / "STAGE3.json"], "Hand off the sealed fresh hybrid puzzle panel")
++
++
++def export(frozen, sealed):
++    from pf1474_select import paths, save_case
++
++    for folder in ("scripts", "inputs"):
++        (SOLVER / folder).mkdir(parents=True, exist_ok=True)
++    pins = {item["path"]: item for item in frozen["sources"]}
++    exported = []
++    for module in SOLVER_MODULES:
++        path = Path("scripts") / f"hy1497_{module}.py"
++        item = verify(pins[str(path)])
++        local = SOLVER / path
++        shutil.copyfile(path, local)
++        exported.append(verify(dict(item, path=str(local))))
++    native = read(TYPEPROBE / "PINS.json")
++    binary = relocate(native["root_binary"], LANE2)
++    source = relocate(native["root_source"], LANE2)
++    entries, roots, jobs = {}, {}, []
++    for label in ORDER:
++        packet = sealed["cases"][label]
++        case = LayoutCase(29, 27, {}, {0: list(range(29))}, packet["ciphertext"], packet["crib"],
++                          *paths(packet["language"]), packet["readers"])
++        path = SOLVER / "inputs" / f"{label}.json"
++        save_case(case, path)
++        entries[label] = dict(clause=pin(path))
++        prefix = replace(case, crib=[line[:k] for line, k in zip(case.crib, PREFIXES, strict=True)],
++                         ciphertext=[line[:k] for line, k in zip(case.ciphertext, PREFIXES, strict=True)])
++        root_in = SOLVER / "inputs" / f"{label}.root.txt"
++        root = roots[label] = SOLVER / "inputs" / f"{label}.root.json"
++        native_input(prefix, root_in, 90)
++        jobs.append(Job("fresh_root_" + label, 90, lambda _, root_in=root_in, root=root:
++                        [binary["path"], root_in, root, "root"], cwd=SOLVER))
++    timing = batch(jobs)
++    assert all(not row["watchdog"] and row["returncode"] == 0 for row in timing.values())
++    for label, root in roots.items():
++        packet = sealed["cases"][label]
++        info = read(root)
++        assert info["status"] == "ROOT_COMPLETE"
++        assert len(info["root_domains"]) == (graph(packet)[0] + 27) * 29
++        entries[label]["root"] = pin(root)
++    checkpoint("FRESH_ROOTS", status="PASS", cases=entries, timing=timing, source=source,
++               binary=binary, exported=exported)
++    return entries
++
++
++def solve(resume=False):
++    frozen, arm = enter()
++    published(PACKETS)
++    if resume:
++        assert os.environ.get("HY1497_HANDOFF_CLOCK") == "1"
++        assert read(OUT / "STAGE3.json")["status"] == "SEALED_HANDOFF"
++    elif read(OUT / "STAGE3_START.json")["handoff"] or remaining() < 3 * SOLVE_CAP + 720:
++        return handoff()
++    checkpoint("FRESH_RUN_START", status="RUNNING", cases=ORDER)
++    entries = export(frozen, read(PACKETS))
++    counts = OUT / "FRESH_COUNT_INPUTS.json"
++    write(counts, dict(cases=entries, count_order=ORDER))
++    target = WORK / "outputs" / "fresh_counts.json"
++    timing = batch([Job("fresh_counts", 300, lambda _: [PYTHON, "-B", "scripts/hy1497_checks.py",
++                                                        "estimate", target, counts, arm])])
++    assert timing["fresh_counts"]["watchdog"] is None
++    size = read(OUT / "SIZE.json")
++    max_clauses = max(row["full_routes"]["clauses"] for row in read(target).values())
++    estimate = size["bytes_per_fully_routed_clause"] * max_clauses + size["extra_bytes"]
++    checkpoint("FRESH_SIZE", status="PASS" if estimate < 3.5 * GIB else "ESTIMATE_STOP",
++               estimated_peak_rss_bytes=estimate, counts=read(target), timing=timing)
++    if estimate >= 3.5 * GIB:
++        return checkpoint("STAGE3", status="SEALED_MEMORY_STOP", packets_generated=5, solver_calls=0)
++    if remaining() < 3 * SOLVE_CAP + 360:
++        return handoff()
++    settings = [(label, label, arm, SOLVE_CAP) for label in ORDER]
++    seals = search_set("fresh", entries, settings, solver_dir=SOLVER)
++    pick_all("fresh", entries, seals)
++    publish([OUT / f"{name}.json" for name in ("FRESH_RUN_START", "FRESH_ROOTS", "FRESH_COUNT_INPUTS",
++                                               "FRESH_SIZE", "FRESH_SEAL", "FRESH_DECISIONS")],
++            "Seal fresh hybrid puzzle outputs and C1 choices")
++
++
++def grade():
++    enter()
++    for name in ("FRESH_SEAL", "FRESH_DECISIONS"):
++        published(OUT / f"{name}.json")
++    sealed = read(PACKETS)
++    packets, answers, offsets, attempts = generate(read(verify(sealed["plan"])["path"]))
++    assert packets == sealed["cases"] and attempts == sealed["null_attempts"]
++    assert {tag: digest(key) for tag, key in answers.items()} == sealed["answer_sha256"]
++    from hy1497_grade import solution_pool, solver_output
++
++    entries = read(OUT / "FRESH_ROOTS.json")["cases"]
++    seals = read(OUT / "FRESH_SEAL.json")["cases"]
++    decisions = read(OUT / "FRESH_DECISIONS.json")["cases"]
++    pools = {label: {"full": solution_pool(entries[label], solver_output(seals[label]), SOLVE_CAP)}
++             for label in ORDER}
++    grades = grade_all(seals, decisions, pools, answers, MINIMUM)
++    passes = sum(grades[label]["full"]["passed"] for label in PLANTS)
++    silent = grades[NULL]["full"]["null_silent"]
++    return checkpoint("STAGE3", status="PASS" if passes >= 3 and silent else "FAIL", cases=grades,
++                      c1_passes=passes, null_silent=silent, offsets=offsets, seeds=read(SEEDS))
++
++
++if __name__ == "__main__":
++    setup()
++    action, = sys.argv[1:]
++    try:
++        {"begin": begin, "prepare": prepare, "seal": seal, "solve": solve,
++         "resume": lambda: solve(resume=True), "grade": grade}[action]()
++    except Exception as error:
++        checkpoint("FRESH_" + action.upper() + "_ERROR", status="ERROR", error=repr(error))
++        raise
+--- /dev/null
++++ b/scripts/hy1497_grade.py
+@@ -0,0 +1,131 @@
++"""Replay certificates and apply the same frozen C1 used at two-fifths known."""
++from pathlib import Path
++
++from hy1497_case import load_case
++from hy1497_io import pin, read, text_hash, verify, write
++from hy1497_packets import replay
++from hy1497_watch import GIB, WORK, checkpoint
++from lr1434_score import Model
++import pf1474_select as c1
++
++FLOOR = -2.46
++
++
++def solver_output(seal):
++    return read(verify(seal["output"])["path"]) if seal["output"] else {}
++
++
++def eligible(raw, cap):
++    startup = raw.get("solver_startup_seconds", 0)
++    return [row for row in raw.get("certificates", ()) if row["seconds"] + startup <= cap
++            and row["peak_rss_bytes"] < 4 * GIB]
++
++
++def solution_pool(entry, raw, cap, archives=()):
++    packet = Path(verify(entry["clause"])["path"])
++    case = load_case(packet)
++    case.lm, case.source_model = c1.paths(c1.language(case))
++    unique = {}
++    production = eligible(raw, cap)
++    if production or archives:
++        scorer = Model(case)
++        for row in (*production, *archives):
++            key = row["witness"]
++            flat = replay(case.packet(), key)
++            assert c1.verify_key(case, key) == flat
++            assert row["text_sha256"] == text_hash(key["plaintext"])
++            if flat not in unique:
++                unique[flat] = dict(rank=len(unique) + 1, flat=flat, witness=key,
++                                    text_sha256=row["text_sha256"], old4=scorer.score(key["plaintext"], 4),
++                                    S=scorer.score(key["plaintext"], 5))
++    if not archives:
++        assert len(unique) == len(production) <= 400
++    return c1.Pool(packet, case, list(unique.values()), {})
++
++
++def decide(prefix, name, pool):
++    choice, rule = c1.choose_c1(pool, c1.ranked(pool))
++    folder = WORK / "outputs" / f"{prefix}_{name}_selection"
++    folder.mkdir(exist_ok=True)
++    selected = c1.summarize_pick(choice, "C1", folder)
++    if selected:
++        selected.update(fourgram=choice["old4"], S=choice["S"], worst_message=choice["worst"])
++    row = dict(C1=selected, rule=rule, distinct=len(pool.entries),
++               readable=sum(item["old4"] >= FLOOR for item in pool.entries))
++    path = folder / "decision.json"
++    write(path, row)
++    return row, pin(path)
++
++
++def answers(entries):
++    return {label: read(verify(entry["answer"])["path"]) for label, entry in entries.items() if "answer" in entry}
++
++
++def score(pool, decision, answer):
++    reference = replay(pool.case.packet(), answer) if answer else None
++    pick = decision["C1"]
++    if pick is not None:
++        key = read(verify(pick["witness"])["path"])
++        flat = replay(pool.case.packet(), key)
++        assert c1.verify_key(pool.case, key) == flat and pick["text_sha256"] == text_hash(key["plaintext"])
++        assert any(row["flat"] == flat for row in pool.entries)
++        diffs = [i for i, (x, y) in enumerate(zip(flat, reference, strict=True)) if x != y] if reference else None
++        pick = dict(pick, correct=len(reference) - len(diffs) if reference else None,
++                    residual_positions=diffs, residuals_certified=len(diffs) if reference else None)
++    return dict(best_correct=max((sum(x == y for x, y in zip(row["flat"], reference, strict=True))
++                                  for row in pool.entries), default=None) if reference else None,
++                C1_rule=decision["rule"], C1=pick, readable=decision["readable"], distinct=decision["distinct"])
++
++
++def pick_all(prefix, entries, seals, pilot=False):
++    decisions, files, pools = {}, {}, {}
++    for name, seal in seals.items():
++        entry = entries[seal["case"]]
++        raw = solver_output(seal)
++        cap = seal["timing"]["budget_seconds"]
++        views = {"full": cap}
++        if pilot and cap > 600:
++            views["600"] = 600
++        decisions[name], files[name], pools[name] = {}, {}, {}
++        for view, budget in views.items():
++            pool = solution_pool(entry, raw, budget)
++            row, receipt = decide(prefix, name + "_" + view, pool)
++            decisions[name][view], files[name][view], pools[name][view] = row, receipt, pool
++    checkpoint(prefix.upper() + "_DECISIONS", status="SEALED", cases=decisions, files=files)
++    return decisions, pools
++
++
++def grade_all(seals, decisions, pools, keys, minimum):
++    grades = {}
++    for name, seal in seals.items():
++        timing = seal["timing"]
++        raw = solver_output(seal)
++        startup = raw.get("solver_startup_seconds", 0)
++        first = raw.get("first_model_seconds")
++        label = seal["case"]
++        result = dict(case=label, arm=seal["arm"], budget_seconds=timing["budget_seconds"],
++                      watchdog=timing["watchdog"], status=raw.get("status", "BEFORE_SNAPSHOT"),
++                      evaluable=bool(raw and timing["reaped"] and timing["watchdog"] in (None, "time")),
++                      conflicts=raw.get("sat", {}).get("conflicts"), complete_sat_models=raw.get("complete_sat_models"),
++                      partial_replays=raw.get("rejected_partial_models"), peak_rss_bytes=timing["peak_rss_bytes"],
++                      initial_peak_rss_bytes=raw.get("initial_peak_rss_bytes"),
++                      build_seconds=raw.get("build_and_root_seconds"), initial_cnf=raw.get("initial_cnf"),
++                      final_cnf=raw.get("current_cnf"), topology=raw.get("topology"))
++        grades[name] = result
++        for view, pool in pools[name].items():
++            cap = result["budget_seconds"] if view == "full" else 600
++            available = eligible(raw, cap)
++            stats = score(pool, decisions[name][view], keys.get(label))
++            stats.update(first_model_seconds=first if first is not None and first <= cap else None,
++                         first_certificate_seconds=available[0]["seconds"] + startup if available else None,
++                         certificates=len(available))
++            assert stats["distinct"] == len(available)
++            if view == "600":
++                checkpoint_600 = raw.get("at_600")
++                stats["closest_checkpoint"] = checkpoint_600
++            pick = stats["C1"]
++            stats["passed"] = bool(pick and pick["correct"] is not None and pick["correct"] >= minimum)
++            stats["null_silent"] = (result["evaluable"] and pick is None and stats["readable"] == 0
++                                    if label not in keys else None)
++            result[view] = stats
++    return grades
+--- /dev/null
++++ b/scripts/hy1497_run.py
+@@ -0,0 +1,317 @@
++"""Stage and audit the frozen hybrid search on synthetic L1249 packets only."""
++from importlib.metadata import version
++from pathlib import Path
++import difflib
++import subprocess
++import sys
++
++from hy1497_case import load_case
++from hy1497_engine import EAGER_MESSAGES
++from hy1497_io import pin, read, verify, write
++from hy1497_packets import graph
++from hy1497_watch import GIB, Job, OUT, PYTHON, WORK, checkpoint, remaining, setup, supervise
++
++LANE2 = Path.cwd().with_name("NoitaEyePuzzle-lane2")
++EAGER = Path("results/eplus38_1490_20261120")
++KNOWN25 = Path("results/known25_1493_20261120")
++TYPEPROBE = Path("results/typeprobe38_1488_20261120")
++ARMS = tuple(EAGER_MESSAGES)
++PILOT = ("dev_EN_a", "opened_en0")
++DEV = ("dev_EN_a", "dev_EN_c", "dev_en1", "dev_fi0")
++SHUFFLE = "null_en"
++CONTRAST = "sanity_dev_EN_c"
++PREFIXES = (37, 38, 44, 38, 51, 46, 44, 45, 42)
++MINIMUM = 1007
++TEXT_CAP = 400
++SOLVE_CAP = 1200
++FLOOR = -2.46
++
++
++def output(name):
++    return WORK / "outputs" / f"{name}.json"
++
++
++def batch(jobs):
++    def lane(queue):
++        for job in queue:
++            print("Starting", job.name, flush=True)
++            yield job
++
++    queues = [jobs[i::2] for i in range(min(2, len(jobs)))]
++    if queues:
++        supervise(**{str(i): lane(queue) for i, queue in enumerate(queues)})
++    return {job.name: read(output(job.name + ".timing")) for job in jobs}
++
++
++def relocate(item, base):
++    return verify(dict(item, path=str(base / item["path"])))
++
++
++def intake():
++    previous = read(EAGER / "FREEZE.json")
++    assert previous["known_prefixes"] == list(PREFIXES) and previous["dev"] == list(DEV)
++    assert SHUFFLE in previous["shuffles"]
++    old = read(EAGER / "CONTROL_INPUTS.json")["cases"]
++    pins = read(EAGER / "PINS.json")
++    cases = {label: old[label] for label in (*DEV, "opened_en0", "opened_en1")}
++    cases[SHUFFLE] = pins["cases"][SHUFFLE]
++    for label, entry in cases.items():
++        case = load_case(verify(entry["clause"])["path"])
++        root = read(verify(entry["root"])["path"])
++        assert (case.n, case.a, len(case.crib), sum(map(len, case.crib))) == (29, 27, 9, 1027)
++        assert case.readers == previous["readers"] and not case.names
++        assert all(all(x is not None for x in line[:k]) and all(x is None for x in line[k:])
++                   for line, k in zip(case.crib, PREFIXES, strict=True))
++        if root["status"] == "ROOT_COMPLETE":
++            assert len(root["root_domains"]) == (graph(case.packet())[0] + case.a) * case.n
++        else:
++            assert root["status"] == "UNSAT" and label == SHUFFLE
++        if "answer" in entry:
++            verify(entry["answer"])
++        for item in entry.get("archived_outputs", ()):
++            verify(item["path"])
++            if "metadata" in item:
++                verify(item["metadata"])
++    contrast = read(KNOWN25 / "CONTROL_INPUTS.json")
++    row = contrast["cases"]["dev_EN_c"]
++    cases[CONTRAST] = dict(clause=relocate(row["packet"], LANE2), root=relocate(row["root"], LANE2),
++                           answer=relocate(contrast["answers"]["dev_EN_c"]["answer"], LANE2))
++    case = load_case(cases[CONTRAST]["clause"]["path"])
++    assert (case.n, case.a) == (29, 27) and not case.names
++    assert sum(x is not None for line in case.crib for x in line) == 410
++    files = [verify(item) for item in pins["selector_files"]]
++    stock = {Path(item["path"]).name: item["sha256"] for item in files}
++    assert all(stock[Path(item["path"]).name] == item["sha256"] for item in contrast["assets"])
++    return checkpoint("INPUTS", status="PINNED", cases=cases, count_order=list(cases),
++                      selector=verify(pins["selector"]), selector_files=files,
++                      provenance=[pin(EAGER / filename) for filename in ("FREEZE.json", "CONTROL_INPUTS.json", "REPRODUCE.md")]
++                      + [pin(KNOWN25 / filename) for filename in ("FREEZE.json", "CONTROL_INPUTS.json", "STAGE2.json")])
++
++
++def check_job(name, mode, cap, *extra):
++    return Job(name, cap, lambda _: [PYTHON, "-B", "scripts/hy1497_checks.py", mode,
++                                     output(name), OUT / "INPUTS.json", *extra])
++
++
++def counts():
++    checkpoint("STAGE0_START", status="RUNNING")
++    intake()
++    jobs = [check_job("size_" + arm, "estimate", 420, arm) for arm in ARMS]
++    timing = batch(jobs)
++    assert all(row["returncode"] == 0 and row["watchdog"] is None for row in timing.values())
++    sizes = {arm: read(output("size_" + arm)) for arm in ARMS}
++    # The previous eager estimate used 604 bytes per fully routed clause.
++    # Reserve 800 per clause, plus 128 MiB for replay and blocking state.
++    estimates = {arm: max(800 * row["full_routes"]["clauses"] + (128 << 20)
++                          for row in data.values()) for arm, data in sizes.items()}
++    good = all(value < 3.5 * GIB for value in estimates.values())
++    checkpoint("SIZE", status="PASS" if good else "ESTIMATE_STOP", sizes=sizes,
++               estimated_peak_rss_bytes=estimates, bytes_per_fully_routed_clause=800,
++               extra_bytes=128 << 20, timing=timing)
++    assert good, estimates
++
++
++def controls():
++    assert read(OUT / "SIZE.json")["status"] == "PASS"
++    cases = read(OUT / "INPUTS.json")["cases"]
++    checkpoint("STAGE0_CONTROLS_START", status="RUNNING")
++    jobs = []
++    for kind, cap, labels in (("toys", 420, [""]), ("wrong", 180, [""]),
++                              ("archive", 240, [label for label in cases if label in (*DEV, "opened_en0", "opened_en1")])):
++        for label in labels:
++            for arm in ARMS:
++                name = "_".join(filter(None, (kind, label, arm)))
++                jobs.append(check_job(name, kind, cap, *([label] if label else []), arm))
++    timing = batch(jobs)
++    assert all(row["returncode"] == 0 and row["watchdog"] is None for row in timing.values()), timing
++    results = {job.name: read(output(job.name)) for job in jobs}
++    totals = {arm: {str(step): sum(result.get("samples", {}).get(str(step), 0)
++                                   for name, result in results.items() if name.endswith(arm))
++                    for step in (1485, 1488)} for arm in ARMS}
++    assert all(sum(row.values()) >= 50 and min(row.values()) > 0 for row in totals.values())
++    checkpoint("STAGE0", status="PASS", checks=results, archived_by_step=totals,
++               peak_rss_bytes=max(row["peak_rss_bytes"] for row in timing.values()), timing=timing)
++
++
++def toy_addendum():
++    assert read(OUT / "STAGE0.json")["status"] == "PASS"
++    jobs = [check_job(f"targeted_toys_{arm}", "toys", 420, arm) for arm in ARMS]
++    timing = batch(jobs)
++    assert all(row["returncode"] == 0 and row["watchdog"] is None for row in timing.values())
++    checkpoint("STAGE0_TOYS_ADDENDUM", status="PASS", checks={job.name: read(output(job.name)) for job in jobs},
++               timing=timing)
++
++
++def git(*args, capture=False):
++    return subprocess.run(["git", *args], check=True, text=True, capture_output=capture, timeout=120)
++
++
++def publish(paths, message):
++    git("add", "--", *map(str, paths))
++    subprocess.run([PYTHON, "-B", "scripts/check_artifact_budget.py"], check=True, timeout=60)
++    git("commit", "-m", message)
++    for attempt in range(5):
++        push = subprocess.run(["git", "push", "origin", "main"], text=True, capture_output=True, timeout=120)
++        if push.returncode == 0:
++            print(push.stderr, end="", flush=True)
++            return
++        print(push.stderr, end="", flush=True)
++        if attempt == 4 or not any(term in push.stderr for term in ("fetch first", "non-fast-forward")):
++            raise RuntimeError(f"Could not publish commit: {push.stderr.strip()}")
++        git("pull", "--rebase", "origin", "main")
++
++
++def published(path):
++    assert git("show", f"origin/main:{path}", capture=True).stdout == path.read_text(), path
++
++
++def build_patch():
++    upstream = read(OUT / "UPSTREAM.json")
++    chunks = []
++    for local, record in upstream.items():
++        source = subprocess.check_output(["git", "show", record["ref"]], timeout=20)
++        assert source == (WORK / "upstream" / local).read_bytes()
++        chunks.extend(difflib.unified_diff(source.decode().splitlines(keepends=True),
++                                         (Path("scripts") / local).read_text().splitlines(keepends=True),
++                                         fromfile=f"a/scripts/{local}", tofile=f"b/scripts/{local}"))
++    for path in sorted(Path("scripts").glob("hy1497_*.py")):
++        if path.name not in upstream:
++            chunks.extend(difflib.unified_diff([], path.read_text().splitlines(keepends=True),
++                                             fromfile="/dev/null", tofile=f"b/{path}"))
++    (OUT / "PORT.patch").write_text("".join(chunks))
++
++
++def freeze():
++    from hy1497_union import archive_pins
++
++    assert read(OUT / "STAGE0.json")["status"] == "PASS"
++    provenance = read(OUT / "INPUTS.json")
++    build_patch()
++    sources = sorted(Path("scripts").glob("hy1497_*.py"))
++    receipts = [OUT / f"{name}.json" for name in ("START", "STAGE0_INITIAL_START", "STAGE0_START", "UPSTREAM", "INPUTS",
++                                                   "SIZE", "STAGE0_CONTROLS_START", "STAGE0_CONTROLS_INITIAL_START",
++                                                   "STAGE0_INITIAL_TOY_ERROR", "STAGE0_TOYS_ADDENDUM", "STAGE0")]
++    receipts.extend([OUT / "PORT.patch", OUT / "REPRODUCE.md"])
++    checkpoint("FREEZE", status="FROZEN", sources=[pin(path) for path in sources],
++               receipts=[pin(path) for path in receipts],
++               selector=provenance["selector"], selector_files=provenance["selector_files"],
++               versions={name: version(name) for name in ("python-sat", "numpy")}, python=sys.version.split()[0],
++               law="L1249", cards=29, readers=[29 * x // 27 for x in range(27)], supplied_names=0,
++               prefixes=PREFIXES, known=sum(PREFIXES), engine="compact E+P shared key and known prefix, lazy B loop",
++               arms={arm: [i + 1 for i in cells] for arm, cells in EAGER_MESSAGES.items()},
++               pilot_cases=PILOT, dev=DEV, shuffle=SHUFFLE, contrast=CONTRAST,
++               pilot_admission="Any opened_en0 certificate or EN_a C1 >=1007 or EN_a best >=1010. H59 if both.",
++               pilot_awake_seconds=SOLVE_CAP, contrast_awake_seconds=600, panel_awake_seconds=SOLVE_CAP,
++               text_cap=TEXT_CAP, thresholds=dict(correct=MINIMUM, plants=3, exact_messages=9, readable_4gram=FLOOR),
++               union="report only, archive order 1426 then 1488 B, followed by hybrid",
++               union_sources=archive_pins(provenance["cases"]),
++               fresh="Stage 2 PASS only. Four unused works, two Finnish works published after 1870, plus one matched suffix shuffle. Seal before search and seal outputs and picks before grading. Handoff if below 100 minutes at entry.",
++               drop_order=["fresh search", "union report", "sanity contrast"],
++               workers=2, per_child_rss_limit=4 * GIB, synthetic_only=True)
++    publish([*sources, *receipts, OUT / "FREEZE.json"], "Freeze the hybrid 29-card puzzle pilot")
++
++
++def verify_freeze():
++    path = OUT / "FREEZE.json"
++    published(path)
++    frozen = read(path)
++    for family in ("sources", "receipts", "selector_files"):
++        for item in frozen[family]:
++            verify(item)
++    verify(frozen["selector"])
++    assert read(KNOWN25 / "FREEZE.json")["c1"]["implementation"] == "scripts/pf1474_select.py"
++    return frozen
++
++
++def search_set(prefix, entries, settings, solver_dir=None):
++    jobs = []
++    children = {}
++    for name, label, arm, cap in settings:
++        entry = entries[label]
++        clause, root = (Path(verify(entry[field])["path"]).resolve() for field in ("clause", "root"))
++        tag = f"{prefix}_{name}"
++        target = output(tag).resolve()
++        engine = ((solver_dir or Path.cwd()) / "scripts" / "hy1497_engine.py").resolve()
++        children[name] = (tag, target, label, arm)
++
++        def command(invoked, target=target, clause=clause, root=root, cap=cap, arm=arm, engine=engine):
++            return [PYTHON, "-B", engine, clause, root, target, invoked + cap, TEXT_CAP, invoked, arm]
++
++        jobs.append(Job(tag, cap, command, cwd=solver_dir))
++    timings = batch(jobs)
++    seals = {name: dict(case=label, arm=arm, input=entries[label]["clause"], root=entries[label]["root"],
++                        output=pin(target) if target.is_file() else None, timing=timings[tag])
++             for name, (tag, target, label, arm) in children.items()}
++    checkpoint(prefix.upper() + "_SEAL", status="SEALED", cases=seals)
++    return seals
++
++
++def baseline():
++    old = read(EAGER / "STAGE1.json")
++    prior = read(KNOWN25 / "STAGE2.json")["cases"]["dev_EN_c"]
++    records = {}
++    for label in PILOT:
++        eager = dict(old["cases"][label], budget_seconds=600)
++        lazy = dict(old["comparisons"][label]["1488"]["B"], budget_seconds=600)
++        raw = read(verify(lazy["output"])["path"])
++        lazy["complete_sat_models"] = raw["complete_sat_models"]
++        lazy["initial_cnf"] = raw["initial_cnf"]
++        records[label] = {"E+P": eager, "lazy_B": lazy}
++    return dict(records, **{CONTRAST: dict(prior, budget_seconds=1200)})
++
++
++def stage1():
++    from hy1497_grade import answers, grade_all, pick_all
++
++    verify_freeze()
++    entries = read(OUT / "INPUTS.json")["cases"]
++    include_contrast = remaining() > 2 * SOLVE_CAP + 600 + 3 * SOLVE_CAP + 900
++    settings = [(f"{arm}_{label}", label, arm, SOLVE_CAP) for label in PILOT for arm in ARMS]
++    if include_contrast:
++        settings.append(("H59_" + CONTRAST, CONTRAST, "H59", 600))
++    checkpoint("STAGE1_START", status="RUNNING", settings=settings, contrast_included=include_contrast)
++    seals = search_set("pilot", entries, settings)
++    decisions, pools = pick_all("pilot", entries, seals, pilot=True)
++    grades = grade_all(seals, decisions, pools, answers(entries), MINIMUM)
++    admitted = {}
++    for arm in ARMS:
++        dev, opened = (grades[f"{arm}_{label}"]["full"] for label in PILOT)
++        admitted[arm] = dict(opened_certificate=opened["certificates"] > 0, C1_98=dev["passed"],
++                             best_1010=(dev["best_correct"] or 0) >= 1010)
++    selected = next((arm for arm in ARMS if any(admitted[arm].values())), None)
++    return checkpoint("STAGE1", status="CONTINUE" if selected else "STOP", arm=selected,
++                      admission=admitted, cases=grades, archived_baselines=baseline(),
++                      contrast_included=include_contrast)
++
++
++def stage2():
++    from hy1497_grade import answers, grade_all, pick_all
++
++    verify_freeze()
++    pilot = read(OUT / "STAGE1.json")
++    if pilot["status"] != "CONTINUE":
++        return checkpoint("STAGE2", status="CLOSED_BY_PILOT", searched=0)
++    assert remaining() >= 3 * SOLVE_CAP + 360
++    entries = read(OUT / "INPUTS.json")["cases"]
++    arm = pilot["arm"]
++    labels = (*DEV, SHUFFLE)
++    # The development budget starts with a fresh child even for EN_a.
++    settings = [(label, label, arm, SOLVE_CAP) for label in labels]
++    checkpoint("STAGE2_START", status="RUNNING", settings=settings, arm=arm)
++    seals = search_set("panel", entries, settings)
++    decisions, pools = pick_all("panel", entries, seals)
++    grade = grade_all(seals, decisions, pools, answers(entries), MINIMUM)
++    passes = sum(grade[label]["full"]["passed"] for label in DEV)
++    silent = grade[SHUFFLE]["full"]["null_silent"]
++    return checkpoint("STAGE2", status="PASS" if passes >= 3 and silent else "FAIL", cases=grade,
++                      c1_passes=passes, null_silent=silent, arm=arm)
++
++
++if __name__ == "__main__":
++    setup()
++    action, = sys.argv[1:]
++    try:
++        {"counts": counts, "controls": controls, "toys": toy_addendum, "freeze": freeze, "pilot": stage1, "panel": stage2}[action]()
++    except Exception as error:
++        checkpoint(action.upper() + "_ERROR", status="ERROR", error=repr(error))
++        raise
+--- /dev/null
++++ b/scripts/hy1497_union.py
+@@ -0,0 +1,64 @@
++"""Report the distinct union with earlier lazy pools after the hybrid panel."""
++from pathlib import Path
++
++from hy1497_case import load_case
++from hy1497_grade import answers, decide, eligible, score, solution_pool, solver_output
++from hy1497_io import pin, read, verify
++from hy1497_run import DEV, LANE2, SOLVE_CAP, TYPEPROBE, relocate, verify_freeze
++from hy1497_watch import OUT, checkpoint, remaining, setup
++
++TAIL = Path("results/tailenc_1444_20261119/FREEZE.json")
++ARCHIVED = dict(dev_EN_a="EN_a", dev_EN_c="EN_c", dev_en1="cr_en1", dev_fi0="cr_fi0")
++
++
++def historical(item):
++    return verify(item) if Path(item["path"]).is_file() else relocate(item, LANE2)
++
++
++def archive_pins(entries):
++    earlier = read(TAIL)["cases"]
++    jobs = {}
++    for label in DEV:
++        jobs[label] = []
++        entry = earlier[ARCHIVED[label]]
++        source = historical(entry["solver_input"])
++        case, other = (load_case(item["path"]) for item in (entries[label]["clause"], source))
++        assert (other.ciphertext, other.crib, other.readers) == (case.ciphertext, case.crib, case.readers)
++        jobs[label].append(dict(step=1426, output=historical(entry["pool"]), cap=SOLVE_CAP, input=source))
++        path = TYPEPROBE / f"STAGE1_{label}_SEALED.json"
++        if path.is_file():
++            row = read(path)["rows"]["B"]
++            jobs[label].append(dict(step=1488, output=historical(row["output"]), cap=600, receipt=pin(path)))
++    return dict(index=pin(TAIL), jobs=jobs)
++
++
++def union():
++    frozen = verify_freeze()
++    if read(OUT / "STAGE1.json")["status"] != "CONTINUE":
++        return checkpoint("UNION", status="CLOSED_BY_PILOT")
++    checkpoint("UNION_START", status="RUNNING")
++    if remaining() < 240:
++        return checkpoint("UNION", status="TIME_LIMIT")
++    entries = read(OUT / "INPUTS.json")["cases"]
++    seals = read(OUT / "PANEL_SEAL.json")["cases"]
++    keys = answers({label: entries[label] for label in DEV})
++    verify(frozen["union_sources"]["index"])
++    results = {}
++    for label in DEV:
++        rows = {}
++        for archive in frozen["union_sources"]["jobs"][label]:
++            raw = read(verify(archive["output"])["path"])
++            rows[str(archive["step"])] = eligible(raw, archive["cap"])
++        rows["hybrid"] = eligible(solver_output(seals[label]), SOLVE_CAP)
++        # Keep older lazy rows first, then the hybrid encounter order.
++        merged = [row for group in rows.values() for row in group]
++        pool = solution_pool(entries[label], {}, SOLVE_CAP, archives=merged)
++        decision, file = decide("union", label, pool)
++        results[label] = dict(score(pool, decision, keys[label]), decision=file,
++                              certificates={name: len(group) for name, group in rows.items()})
++    return checkpoint("UNION", status="REPORT_ONLY", cases=results)
++
++
++if __name__ == "__main__":
++    setup()
++    union()
