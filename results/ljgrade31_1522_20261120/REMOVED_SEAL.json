@@ -1,0 +1,230 @@
+{
+  "utc": "2026-11-20T18:05:09.428787+00:00",
+  "remaining_seconds": 5822.59443399997,
+  "free_bytes": 103219200000,
+  "status": "SEALED",
+  "cases": {
+    "en1_removed": {
+      "entry": {
+        "clause": {
+          "path": "generated/lg1522/inputs/en1.txt",
+          "bytes": 15740,
+          "sha256": "2484ff6ad9fa888cf2d4f18a7e25309371ea87b593a7595601a3bfa291523271"
+        },
+        "root": {
+          "path": "generated/lg1522/inputs/en1.root.json",
+          "bytes": 120065,
+          "sha256": "2930ea17f1b9e43f73b3f65577f60dba0990e01c3ceee6bb8d754c8ebb68769b"
+        },
+        "root_input": {
+          "path": "generated/lg1522/inputs/en1.root.txt",
+          "bytes": 12356,
+          "sha256": "c232765246f5372abf1a8726fa59f9662890602facfa1e2d6baea74ad004da39"
+        },
+        "root_timing": {
+          "command": [
+            "generated/lg1522/root_export",
+            "generated/lg1522/inputs/en1.root.txt",
+            "generated/lg1522/inputs/en1.root.json",
+            "root"
+          ],
+          "launched_utc": "2026-11-20T15:51:02.348684+00:00",
+          "free_bytes_before": 17121280000,
+          "budget_seconds": 90,
+          "awake_seconds": 0.5854644170030951,
+          "watchdog": null,
+          "peak_rss_bytes": 127483904,
+          "returncode": 0,
+          "reaped": true,
+          "cpu_seconds": 0.072934,
+          "rss_trace": {
+            "path": "generated/lg1522/outputs/root_en1.rss.json",
+            "bytes": 44,
+            "sha256": "f2c4636b47a64fc297e3b47004d08a9201147041be2faab966e94b9aec2110b7"
+          },
+          "log": {
+            "path": "generated/lg1522/outputs/root_en1.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "hybrids": {
+        "H59": {
+          "output": {
+            "path": "generated/lg1522/outputs/en1_H59.json",
+            "bytes": 2837770,
+            "sha256": "9f08abcf3723b5ca59e13d66fe4d80c4fd522a493e6db7c39186886bff1811ee"
+          },
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "scripts/lg1522_hybrid.py",
+              "generated/lg1522/inputs/en1.txt",
+              "generated/lg1522/inputs/en1.root.json",
+              "generated/lg1522/outputs/en1_H59.json",
+              "713976.3646439159",
+              "400",
+              "712777.164643916",
+              "H59"
+            ],
+            "launched_utc": "2026-11-20T15:51:02.939666+00:00",
+            "free_bytes_before": 17121280000,
+            "budget_seconds": 1200,
+            "awake_seconds": 1199.76273175003,
+            "watchdog": null,
+            "peak_rss_bytes": 1009418240,
+            "returncode": 0,
+            "reaped": true,
+            "cpu_seconds": 928.249892,
+            "rss_trace": {
+              "path": "generated/lg1522/outputs/en1_H59.rss.json",
+              "bytes": 52956,
+              "sha256": "e259b661977302869baaac980dc1931af0e1020961a417feb042c29c3c8ec474"
+            },
+            "log": {
+              "path": "generated/lg1522/outputs/en1_H59.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        },
+        "H14": {
+          "output": {
+            "path": "generated/lg1522/outputs/en1_H14.json",
+            "bytes": 100559,
+            "sha256": "746120ebc4ccb08b70b307eae9d4b24555141e3ac3f7f3a70509e15bf5e396fe"
+          },
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "scripts/lg1522_hybrid.py",
+              "generated/lg1522/inputs/en1.txt",
+              "generated/lg1522/inputs/en1.root.json",
+              "generated/lg1522/outputs/en1_H14.json",
+              "713976.3746200829",
+              "400",
+              "712777.174620083",
+              "H14"
+            ],
+            "launched_utc": "2026-11-20T15:51:02.949708+00:00",
+            "free_bytes_before": 17121280000,
+            "budget_seconds": 1200,
+            "awake_seconds": 1199.7617205000715,
+            "watchdog": null,
+            "peak_rss_bytes": 995147776,
+            "returncode": 0,
+            "reaped": true,
+            "cpu_seconds": 926.26762,
+            "rss_trace": {
+              "path": "generated/lg1522/outputs/en1_H14.rss.json",
+              "bytes": 52342,
+              "sha256": "d6784f19cf73f4c44fe464c6cb724b9b554cde2fb08652ae207415fb17216495"
+            },
+            "log": {
+              "path": "generated/lg1522/outputs/en1_H14.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        }
+      },
+      "hybrid_stats": {
+        "H59": {
+          "certificates": 92,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1009418240,
+          "watchdog": null,
+          "readable": 10
+        },
+        "H14": {
+          "certificates": 3,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 995147776,
+          "watchdog": null,
+          "readable": 3
+        }
+      },
+      "solve": {
+        "pins": {
+          "path": "generated/lg1522/inputs/en1_removed.pins.json",
+          "bytes": 14726,
+          "sha256": "40d729cadb05b73c1e706db0314c078b91ccd79196a4c5a92868ce63de1b8bb1"
+        },
+        "output": {
+          "path": "generated/lg1522/outputs/en1_removed_pinned.json",
+          "bytes": 4429,
+          "sha256": "51b7ae80e3c007293cd78ec608cb14c599a08a56de46e10e167d0950dcb8a47f"
+        },
+        "timing": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pin1503_engine.py",
+            "generated/lg1522/inputs/en1.txt",
+            "generated/lg1522/inputs/en1.root.json",
+            "generated/lg1522/inputs/en1_removed.pins.json",
+            "generated/lg1522/outputs/en1_removed_pinned.json",
+            "900",
+            "2000",
+            "719923.214674666"
+          ],
+          "launched_utc": "2026-11-20T17:50:09.007028+00:00",
+          "free_bytes_before": 102809600000,
+          "budget_seconds": 900,
+          "awake_seconds": 900.2689091250068,
+          "watchdog": "time",
+          "peak_rss_bytes": 1113112576,
+          "returncode": -9,
+          "reaped": true,
+          "cpu_seconds": 529.372622,
+          "rss_trace": {
+            "path": "generated/lg1522/outputs/en1_removed_pinned.rss.json",
+            "bytes": 39497,
+            "sha256": "81f0f86f55a6163a26fe75ce5f423bd8ff4ac30cb45dfd1d7c8a68f12b8d4b5a"
+          },
+          "log": {
+            "path": "generated/lg1522/outputs/en1_removed_pinned.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "status": "CAPPED"
+      },
+      "removed": [
+        6,
+        2
+      ],
+      "c1": {
+        "rule": "abstain",
+        "selected": null
+      },
+      "decision": {
+        "rule": "shared",
+        "selected": {
+          "rank": 1,
+          "text_sha256": "8af27305c4875ad115ab6cc4e9729c7cbb946dd51b54014eec2974cedbf43806",
+          "exact_messages": 9,
+          "witness": {
+            "path": "generated/lg1522/outputs/en1_removed_pick/pipeline/selected.json",
+            "bytes": 18726,
+            "sha256": "dac94f61c426a270fe51adc4cc03264c09a587c86937d1cffb44ba148bf92a95"
+          },
+          "arm": "H59",
+          "fourgram": -2.450032337811652,
+          "fivegram": -2.5862255838722104
+        }
+      }
+    }
+  },
+  "spec": {
+    "path": "results/ljgrade31_1522_20261120/PIPELINE.json",
+    "bytes": 8196,
+    "sha256": "16044a31dccfd949cac7d416035b7af6b3cd19c48f95b44056455c30040fabf1"
+  },
+  "removal_rule": "Drop any original hybrid input within 20 letters of the planted text."
+}
