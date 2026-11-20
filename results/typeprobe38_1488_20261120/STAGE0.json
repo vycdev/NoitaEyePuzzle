@@ -1,0 +1,489 @@
+{
+  "archived": {
+    "EN_c": {
+      "correct": 1025,
+      "input": {
+        "bytes": 14278,
+        "path": "generated/cg1426/inputs/EN_c.txt",
+        "sha256": "91e0ed70cecc1635e88609795af7fb7d866329486e3efdaf854123e3e876e3b0"
+      },
+      "output": {
+        "bytes": 1318530,
+        "path": "generated/cg1426/outputs/confirm_EN_c_P.json",
+        "sha256": "64cf1e5f32a5670e820bd010c624ad7fc097438df6493dab98ff4a96af9c8fde"
+      },
+      "reencrypted": 9,
+      "text_sha256": "de50c7032680e87615fcf86c2cf94180347581eece85109d14f4491f3a0aedb2"
+    },
+    "cr_en1": {
+      "correct": 1027,
+      "input": {
+        "bytes": 14341,
+        "path": "generated/cg1426/inputs/cr_en1.txt",
+        "sha256": "1ed1d804de45332b6fe761b54760d5314f493acf650dd71e60edd696c93214cf"
+      },
+      "output": {
+        "bytes": 363780,
+        "path": "generated/cg1426/outputs/confirm_cr_en1_P.json",
+        "sha256": "f19ae3304dfe45f07c5780cc58cf4747c49e9fd8a05acc8d8c3935620f01c305"
+      },
+      "reencrypted": 9,
+      "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503"
+    }
+  },
+  "awake_seconds": 353.57851549994666,
+  "children": [
+    {
+      "argv": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tp1488_controls.py",
+        "supplied",
+        "generated/tp1488/jobs/control_supplied/out.json",
+        "generated/cg1426/inputs/EN_c.txt",
+        "generated/cg1426/inputs/EN_c.root.json",
+        "generated/tp1488/evaluator/control_EN_c.json"
+      ],
+      "awake_seconds": 36.268653417006135,
+      "cap_seconds": 180,
+      "free_bytes": 51609600000,
+      "launched_utc": "2026-11-19T23:56:31.595110+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/tp1488/jobs/control_supplied/log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 995688448,
+      "reaped": true,
+      "returncode": 0,
+      "rss": {
+        "bytes": 1610,
+        "path": "generated/tp1488/jobs/control_supplied/rss.json",
+        "sha256": "9c811b09bb33245ea409cc763c4bad1b524a57ed8fbfa1cbdb0e8f429c38b307"
+      },
+      "watchdog": null
+    },
+    {
+      "argv": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tp1488_controls.py",
+        "toys",
+        "generated/tp1488/jobs/control_toys/out.json"
+      ],
+      "awake_seconds": 8.9273491660133,
+      "cap_seconds": 240,
+      "free_bytes": 51609600000,
+      "launched_utc": "2026-11-19T23:57:37.647949+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/tp1488/jobs/control_toys/log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 37453824,
+      "reaped": true,
+      "returncode": 0,
+      "rss": {
+        "bytes": 414,
+        "path": "generated/tp1488/jobs/control_toys/rss.json",
+        "sha256": "37b2f0a37343da441ababf1651b11139d494d7486ef8b2d8590fd5fe5a04304f"
+      },
+      "watchdog": null
+    }
+  ],
+  "free_bytes": 51609600000,
+  "remaining_seconds": 14046.421484500053,
+  "status": "PASS",
+  "supplied": {
+    "legal_wrong_row": "UNSAT",
+    "reencrypted": 9,
+    "stats": {
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 80,
+      "restarts": 0
+    },
+    "status": "PASS",
+    "supplied": "SAT",
+    "wrong_letter": 1,
+    "wrong_row_passed_arc_domains": true
+  },
+  "supplied_source": {
+    "planted_text_sha256": "df4dcef2a172826b1576de68b9700a5ab78145634fe9b88f143321be0b8a4fbf",
+    "reencrypted": 9,
+    "witness": {
+      "bytes": 18132,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/gf1430/inputs/EN_c.witness.json",
+      "sha256": "6313dd3ed9b853f00b0fe7c0d868dc7a01b837865090dd2acbab9ff6584194c0"
+    }
+  },
+  "toys": {
+    "assignments_tested": 216,
+    "keys": 440,
+    "seed": 1488000000,
+    "status": "PASS",
+    "toys": [
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 16,
+          "02": 13,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 31,
+        "toy": 0
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 1,
+          "02": 2,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 3,
+        "toy": 1
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 0,
+          "02": 6,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 6,
+        "toy": 2
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 7,
+          "02": 7,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 16,
+        "toy": 3
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 14,
+          "02": 7,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 21,
+        "toy": 4
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 7,
+          "02": 7,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 16,
+        "toy": 5
+      },
+      {
+        "keys_by_type": {
+          "00": 4,
+          "01": 36,
+          "02": 30,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 70,
+        "toy": 6
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 1,
+          "02": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 1,
+        "toy": 7
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 4,
+          "02": 9,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 13,
+        "toy": 8
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 14,
+          "02": 14,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 30,
+        "toy": 9
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 6,
+          "02": 10,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 16,
+        "toy": 10
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 0,
+          "02": 2,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 2,
+        "toy": 11
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 20,
+          "02": 19,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 41,
+        "toy": 12
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 8,
+          "02": 4,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 12,
+        "toy": 13
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 21,
+          "02": 20,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 43,
+        "toy": 14
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 14,
+          "02": 14,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 30,
+        "toy": 15
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 6,
+          "02": 4,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 10,
+        "toy": 16
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 2,
+          "02": 4,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 6,
+        "toy": 17
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 11,
+          "02": 10,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 23,
+        "toy": 18
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 7,
+          "02": 7,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 16,
+        "toy": 19
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 0,
+          "02": 4,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 4,
+        "toy": 20
+      },
+      {
+        "keys_by_type": {
+          "00": 2,
+          "01": 7,
+          "02": 7,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 16,
+        "toy": 21
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 3,
+          "02": 5,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 8,
+        "toy": 22
+      },
+      {
+        "keys_by_type": {
+          "00": 0,
+          "01": 4,
+          "02": 2,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0
+        },
+        "legal_keys": 6,
+        "toy": 23
+      }
+    ]
+  },
+  "utc": "2026-11-19T23:57:46.579596+00:00"
+}

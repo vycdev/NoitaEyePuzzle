@@ -1,0 +1,5 @@
+# Conditions for a later sealed gate
+
+The Stage 1 comparison is the entry test for this probe. A later answer-free method should first produce C1 returns on at least three of four development plants and three of four opened plants, with every return replaying all nine messages and both matched shuffles silent.
+
+After that practice pass, freeze the L1249 law, supplied floor readers, 29 cards, 385-letter prefix allocation, solver and versions, C1, 1,200-second case budgets, source and seed reservations, matched null recipe, and pass rule. Draw four fresh plants from unused passages and verify the seeds against earlier reservations, including step 1485's published reserve. Keep evaluator answers separate, publish their hashes before solving, and seal the solver returns before grading. At least three fresh returns need 1,007 of 1,027 correct letters and exact replay of all nine ciphertexts. Certify each residual for qualifying returns by replaying the legal recovered and planted keys. Require the matched shuffle to yield no readable text.

@@ -1,0 +1,94 @@
+{
+  "awake_seconds": 2805.3532592499396,
+  "free_bytes": 51200000000,
+  "remaining_seconds": 11594.64674075006,
+  "rows": {
+    "B": {
+      "output": {
+        "bytes": 3019,
+        "path": "generated/tp1488/jobs/opened_en0_B/out.json",
+        "sha256": "0e9091e657a156288a19dbd076106dc24dd3b8513dd32e7883df6d8dd055173a"
+      },
+      "status": "AWAKE_TIMEOUT",
+      "timing": {
+        "argv": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cg1426_pool.py",
+          "solve",
+          "B",
+          "generated/tp1488/inputs/opened_en0.txt",
+          "generated/tp1488/inputs/opened_en0.root.json",
+          "generated/tp1488/jobs/opened_en0_B/out.json",
+          "657423.201108916",
+          "400",
+          "656824.001108916",
+          "adaptive"
+        ],
+        "awake_seconds": 600.105858291965,
+        "cap_seconds": 600,
+        "free_bytes": 51200000000,
+        "launched_utc": "2026-11-20T00:18:29.500565+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/tp1488/jobs/opened_en0_B/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 2263941120,
+        "reaped": true,
+        "returncode": -9,
+        "rss": {
+          "bytes": 27573,
+          "path": "generated/tp1488/jobs/opened_en0_B/rss.json",
+          "sha256": "715c44e3dc8664ca50715cb9742657e399de1d88ef40a36868cf783457c653ea"
+        },
+        "watchdog": "AWAKE_TIMEOUT"
+      }
+    },
+    "O": {
+      "output": {
+        "bytes": 3052,
+        "path": "generated/tp1488/jobs/opened_en0_O/out.json",
+        "sha256": "d421cd9a0f5eff7317c560bbfb87fc25dc71dc5f3b2a1b63b0a9ff06fbf003a9"
+      },
+      "status": "AWAKE_TIMEOUT",
+      "timing": {
+        "argv": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "generated/tp1488/engine/tp1488_pool.py",
+          "solve",
+          "B",
+          "generated/tp1488/inputs/opened_en0.txt",
+          "generated/tp1488/inputs/opened_en0.root.json",
+          "generated/tp1488/jobs/opened_en0_O/out.json",
+          "657423.212022583",
+          "400",
+          "656824.012022583",
+          "adaptive",
+          "generated/tp1488/inputs/opened_en0_O_types.json"
+        ],
+        "awake_seconds": 600.1654379579704,
+        "cap_seconds": 600,
+        "free_bytes": 51200000000,
+        "launched_utc": "2026-11-20T00:18:29.511483+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/tp1488/jobs/opened_en0_O/log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 2417524736,
+        "reaped": true,
+        "returncode": -9,
+        "rss": {
+          "bytes": 27585,
+          "path": "generated/tp1488/jobs/opened_en0_O/rss.json",
+          "sha256": "edc01a5d29b49eee038f53f2b4e968d245ad46bec447ae7dd02d3a4032f54876"
+        },
+        "watchdog": "AWAKE_TIMEOUT"
+      }
+    }
+  },
+  "status": "SEALED_OUTPUTS",
+  "utc": "2026-11-20T00:38:38.371815+00:00"
+}
