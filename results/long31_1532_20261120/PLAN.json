@@ -1,0 +1,47 @@
+{
+  "step": 1532,
+  "name": "long31_1532_20261120",
+  "max_hours": 36,
+  "workers": 2,
+  "inputs": "Opened synthetic Scale31 panel and its matched suffix shuffle only.",
+  "scale31_freeze": {
+    "path": "results/scale31_1527_20261120/FREEZE.json",
+    "bytes": 15916,
+    "sha256": "aead29c5e1bb15f4bfa1960ae88c8223cc14adb11f894245823a87ecd3c16c67"
+  },
+  "scale31_timings": {
+    "path": "results/scale31_1527_20261120/SCALE.json",
+    "bytes": 3294,
+    "sha256": "8376aefc6b3e5d99cab56745d1962c0ccadd27a01461a4751ec31e345d811e42"
+  },
+  "scale31_c1_archive": {
+    "path": "results/scale31_1527_20261120/STAGE2.json",
+    "bytes": 36893,
+    "sha256": "369f50fbd66128989cca0f6b5880c34347ab684997a9c6ed3747cea4cbbe9382"
+  },
+  "scale31_solver_stack": {
+    "path": "generated/sc1527/archive/GATE_FREEZE.json",
+    "bytes": 15343,
+    "sha256": "c580bfbd4663c88ce7ce69b4c71123170dd2c63fdd9533aeb462516ba3cabb09"
+  },
+  "cells_in_launch_order": [
+    {"case": "31_en1", "cap_seconds": 32400},
+    {"case": "31_fi0", "cap_seconds": 32400},
+    {"case": "31_en0", "cap_seconds": 32400},
+    {"case": "30_fi0", "cap_seconds": 14400},
+    {"case": "30_en0", "cap_seconds": 14400},
+    {"case": "29_en0", "cap_seconds": 14400},
+    {"case": "31_null", "cap_seconds": 21600}
+  ],
+  "collection_seconds_after_first_replayed_certificate": 1200,
+  "checkpoint_seconds": 300,
+  "disk_floor_bytes": 6442450944,
+  "watchdog_bytes_per_solver": 4294967296,
+  "text_limit": 400,
+  "resume": "Skip finished cells with durable records. Restart an unfinished cell from zero in a new attempt directory. The SAT run cannot resume mid-run.",
+  "cell_pass": "On an evaluable run, frozen C1 selects a legal certificate with at least 1007 of 1027 characters correct (98% or better) that re-encrypts all nine messages exactly.",
+  "wrong_pick": "Any C1 pick on a plant in this panel that fails the cell-pass rule.",
+  "dev_pass": "At least 3 of 4 31-card practice plants pass, counting the archived 1527 FI1 C1 pick at 1024 of 1027. Zero wrong picks anywhere in the panel. The matched 31-card suffix shuffle must be evaluable and have no C1 pick. The complete dev pass reopens the sealed fresh 31-card gate. Anything less leaves the deck line at rest.",
+  "growth": "Compute same-text adjacent-card ratios only with valid uncapped time-to-first-certificate observations, combining new observations with the pinned Scale31 times. Report each eligible pair, each transition's sample count, median and range, and the pooled median and range. Show censored times separately.",
+  "owner_gate_credit": 0
+}

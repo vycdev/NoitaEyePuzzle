@@ -1,0 +1,402 @@
+{
+  "awake_seconds": 991.1799482919741,
+  "final_result": {
+    "bytes": 9238,
+    "path": "generated/lj1532/smoke/RESULT.json",
+    "sha256": "00217b45fa1cea771eecab17f329c8f3c94e352f5a9696bf3f92b01cee3246c6"
+  },
+  "first_heartbeat_awake_seconds": 15.354934874922037,
+  "free_bytes": 152371200000,
+  "grading_fixture": {
+    "archived_fi1_pick": {
+      "correct": 1024,
+      "exact_messages": 9,
+      "output": {
+        "bytes": 7360266,
+        "path": "generated/sc1527/outputs/31_fi1.json",
+        "sha256": "360088985685d3cf0e8d73ae9c43efc304e20e420fe575469b80b626ce2c00c3"
+      },
+      "text_sha256": "595c052ca6f8aa4cbeee654b9995c1f35cc788bb4c07f2eb5e3deab7d07d2e08"
+    },
+    "fixture_controls_reject": true,
+    "fixture_dev_pass": true,
+    "observed_archive_pairs": 3
+  },
+  "interrupted_attempt": "generated/lj1532/smoke/attempts/interruptible-0bb6lcq7",
+  "killed_and_reaped": {
+    "awake_seconds": 0.6537839589873329,
+    "budget_seconds": 40,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/es1487_engine.py",
+      "generated/sc1527/inputs/29_fi1.json",
+      "generated/sc1527/inputs/29_fi1.root.json",
+      "generated/lj1532/smoke/attempts/interruptible-0bb6lcq7/outputs/interruptible.json",
+      "734607.1313742909",
+      "400",
+      "734567.931374291",
+      "E+P"
+    ],
+    "cpu_seconds": 0.277341,
+    "finished_utc": "2026-11-20T21:54:14.437098+00:00",
+    "free_bytes_before": 152371200000,
+    "launched_utc": "2026-11-20T21:54:13.783427+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/lj1532/smoke/attempts/interruptible-0bb6lcq7/outputs/interruptible.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 27803648,
+    "reaped": true,
+    "returncode": -9,
+    "status": "REAPED",
+    "watchdog": "interrupted"
+  },
+  "plan": {
+    "bytes": 2576,
+    "path": "results/long31_1532_20261120/PLAN.json",
+    "sha256": "b25e64e698d337ac5ac481ba7efa40e8495e50bbd272c8628a36794847feaa3c"
+  },
+  "remaining_seconds": 8008.820051708026,
+  "resumed_cell": {
+    "C1": {
+      "S": -2.4660694210496903,
+      "correct": 1000,
+      "equivalent": true,
+      "exact_messages": 9,
+      "old4": -2.3046296094769105,
+      "residual_positions": [
+        539,
+        542,
+        545,
+        546,
+        552,
+        669,
+        675,
+        879,
+        883,
+        884,
+        886,
+        890,
+        891,
+        893,
+        897,
+        899,
+        900,
+        901,
+        903,
+        904,
+        905,
+        907,
+        909,
+        910,
+        911,
+        912,
+        913
+      ],
+      "sha256": "107895ca579955340b8ca7d660d345ca0c905b644821eb5671352ece4fe9eaab",
+      "worst_message": -4.52720888147669,
+      "worst_message_floor": -3.248516788056288
+    },
+    "best": {
+      "S": -2.4660694210496903,
+      "correct": 1000,
+      "equivalent": true,
+      "exact_messages": 9,
+      "old4": -2.3046296094769105,
+      "residual_positions": [
+        539,
+        542,
+        545,
+        546,
+        552,
+        669,
+        675,
+        879,
+        883,
+        884,
+        886,
+        890,
+        891,
+        893,
+        897,
+        899,
+        900,
+        901,
+        903,
+        904,
+        905,
+        907,
+        909,
+        910,
+        911,
+        912,
+        913
+      ],
+      "sha256": "107895ca579955340b8ca7d660d345ca0c905b644821eb5671352ece4fe9eaab",
+      "worst_message": -4.52720888147669,
+      "worst_message_floor": -3.248516788056288
+    },
+    "best_language_score": {
+      "S": -2.4660694210496903,
+      "correct": 1000,
+      "equivalent": true,
+      "exact_messages": 9,
+      "old4": -2.3046296094769105,
+      "residual_positions": [
+        539,
+        542,
+        545,
+        546,
+        552,
+        669,
+        675,
+        879,
+        883,
+        884,
+        886,
+        890,
+        891,
+        893,
+        897,
+        899,
+        900,
+        901,
+        903,
+        904,
+        905,
+        907,
+        909,
+        910,
+        911,
+        912,
+        913
+      ],
+      "sha256": "107895ca579955340b8ca7d660d345ca0c905b644821eb5671352ece4fe9eaab",
+      "worst_message": -4.52720888147669,
+      "worst_message_floor": -3.248516788056288
+    },
+    "cell": {
+      "cap_seconds": 40,
+      "case": "29_fi1",
+      "id": "interruptible"
+    },
+    "certificates": 2,
+    "collection_cutoff_seconds": 40,
+    "complete_sat_models": 2,
+    "evaluable": true,
+    "exact_messages_per_certificate": 9,
+    "first_certificate_seconds": 35.66266441694461,
+    "first_model_seconds": 35.59390779200476,
+    "plan": {
+      "bytes": 2576,
+      "path": "results/long31_1532_20261120/PLAN.json",
+      "sha256": "b25e64e698d337ac5ac481ba7efa40e8495e50bbd272c8628a36794847feaa3c"
+    },
+    "qualified": false,
+    "readable": 2,
+    "sat": {
+      "conflicts": 3863,
+      "decisions": 44412,
+      "propagations": 9939607,
+      "restarts": 305
+    },
+    "sealed_output": {
+      "bytes": 66924,
+      "path": "generated/lj1532/smoke/attempts/interruptible-rs5r2vkg/outputs/interruptible.json",
+      "sha256": "3c9a786984ca14160b60b73a04c210e355b8cbf323d27184622af8ed7734c4fe"
+    },
+    "status": "CAPPED",
+    "timing": {
+      "awake_seconds": 40.29000445792917,
+      "budget_seconds": 40,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/es1487_engine.py",
+        "generated/sc1527/inputs/29_fi1.json",
+        "generated/sc1527/inputs/29_fi1.root.json",
+        "generated/lj1532/smoke/attempts/interruptible-rs5r2vkg/outputs/interruptible.json",
+        "734617.347116333",
+        "400",
+        "734578.147116333",
+        "E+P"
+      ],
+      "cpu_seconds": 30.893076,
+      "finished_utc": "2026-11-20T21:55:04.289280+00:00",
+      "free_bytes_before": 152371200000,
+      "launched_utc": "2026-11-20T21:54:23.999205+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/lj1532/smoke/attempts/interruptible-rs5r2vkg/outputs/interruptible.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 1615609856,
+      "reaped": true,
+      "returncode": -9,
+      "status": "REAPED",
+      "watchdog": "time"
+    },
+    "wrong_pick": true
+  },
+  "resumed_from_zero": "generated/lj1532/smoke/attempts/interruptible-rs5r2vkg",
+  "skipped_on_resume": [
+    "stand_in"
+  ],
+  "stand_in": {
+    "C1": {
+      "S": -2.2614734803837964,
+      "correct": 1011,
+      "equivalent": true,
+      "exact_messages": 9,
+      "old4": -2.165661265478653,
+      "residual_positions": [
+        516,
+        519,
+        535,
+        539,
+        542,
+        544,
+        545,
+        546,
+        550,
+        551,
+        552,
+        553,
+        667,
+        670,
+        675,
+        676
+      ],
+      "sha256": "b5379f23d0d9fabe046caf4de6f2a5be2332c0f63b1e9c0efee5bcd641d461ea",
+      "worst_message": -2.9696936444135886,
+      "worst_message_floor": -3.248516788056288
+    },
+    "best": {
+      "S": -2.2614734803837964,
+      "correct": 1011,
+      "equivalent": true,
+      "exact_messages": 9,
+      "old4": -2.165661265478653,
+      "residual_positions": [
+        516,
+        519,
+        535,
+        539,
+        542,
+        544,
+        545,
+        546,
+        550,
+        551,
+        552,
+        553,
+        667,
+        670,
+        675,
+        676
+      ],
+      "sha256": "b5379f23d0d9fabe046caf4de6f2a5be2332c0f63b1e9c0efee5bcd641d461ea",
+      "worst_message": -2.9696936444135886,
+      "worst_message_floor": -3.248516788056288
+    },
+    "best_language_score": {
+      "S": -2.2614734803837964,
+      "correct": 1011,
+      "equivalent": true,
+      "exact_messages": 9,
+      "old4": -2.165661265478653,
+      "residual_positions": [
+        516,
+        519,
+        535,
+        539,
+        542,
+        544,
+        545,
+        546,
+        550,
+        551,
+        552,
+        553,
+        667,
+        670,
+        675,
+        676
+      ],
+      "sha256": "b5379f23d0d9fabe046caf4de6f2a5be2332c0f63b1e9c0efee5bcd641d461ea",
+      "worst_message": -2.9696936444135886,
+      "worst_message_floor": -3.248516788056288
+    },
+    "cell": {
+      "cap_seconds": 180,
+      "case": "29_fi1",
+      "id": "stand_in"
+    },
+    "certificates": 131,
+    "collection_cutoff_seconds": 180,
+    "complete_sat_models": 131,
+    "evaluable": true,
+    "exact_messages_per_certificate": 9,
+    "first_certificate_seconds": 31.487899083993398,
+    "first_model_seconds": 31.39253304200247,
+    "plan": {
+      "bytes": 2576,
+      "path": "results/long31_1532_20261120/PLAN.json",
+      "sha256": "b25e64e698d337ac5ac481ba7efa40e8495e50bbd272c8628a36794847feaa3c"
+    },
+    "qualified": true,
+    "readable": 76,
+    "sat": {
+      "conflicts": 123172,
+      "decisions": 1628313,
+      "propagations": 308641536,
+      "restarts": 12792
+    },
+    "sealed_output": {
+      "bytes": 3922103,
+      "path": "generated/lj1532/smoke/attempts/stand_in-b_et91g5/outputs/stand_in.json",
+      "sha256": "b209a4f4956fa73470510e05a9baa8d60157f114f625facc1f121f0ca09a5198"
+    },
+    "status": "CAPPED",
+    "timing": {
+      "awake_seconds": 179.68049679195974,
+      "budget_seconds": 180,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/es1487_engine.py",
+        "generated/sc1527/inputs/29_fi1.json",
+        "generated/sc1527/inputs/29_fi1.root.json",
+        "generated/lj1532/smoke/attempts/stand_in-b_et91g5/outputs/stand_in.json",
+        "734565.476362166",
+        "400",
+        "734386.276362166",
+        "E+P"
+      ],
+      "cpu_seconds": 123.82920399999999,
+      "finished_utc": "2026-11-20T21:54:11.808818+00:00",
+      "free_bytes_before": 152371200000,
+      "launched_utc": "2026-11-20T21:51:12.127635+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/lj1532/smoke/attempts/stand_in-b_et91g5/outputs/stand_in.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 1566769152,
+      "reaped": true,
+      "returncode": 0,
+      "status": "REAPED",
+      "watchdog": null
+    },
+    "wrong_pick": false
+  },
+  "stand_in_unchanged": {
+    "bytes": 3498,
+    "path": "generated/lj1532/smoke/cells/stand_in.json",
+    "sha256": "4d5e43fe4d5ba1440797c0f8b77ca7e59dc09875cacad5dec0987b6ca483c748"
+  },
+  "status": "PASS",
+  "utc": "2026-11-20T21:55:05.185044+00:00"
+}
