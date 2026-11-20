@@ -1,0 +1,165 @@
+{
+  "utc": "2026-11-20T15:47:19.048075+00:00",
+  "remaining_seconds": 14092.952698332956,
+  "free_bytes": 18513920000,
+  "status": "PASS",
+  "checks": {
+    "en0": {
+      "status": "SAT",
+      "exact_messages": 9,
+      "branch": null,
+      "clauses": {
+        "variables": 571452,
+        "clauses": 4469284,
+        "literals": 13323979
+      },
+      "wrong_row": {
+        "status": "UNSAT",
+        "changed_letter": 25,
+        "attempt": 24,
+        "known_reads": 449,
+        "missing_domain_literal": false
+      },
+      "timing": {
+        "utc": "2026-11-20T15:45:13.759680+00:00",
+        "free_bytes_before": 18472960000,
+        "budget_seconds": 240,
+        "allowed_seconds": 240,
+        "status": "REAPED",
+        "rc": 0,
+        "awake_seconds": 31.188782625016756,
+        "timed_out": false
+      }
+    },
+    "en1": {
+      "status": "SAT",
+      "exact_messages": 9,
+      "branch": null,
+      "clauses": {
+        "variables": 571232,
+        "clauses": 4471848,
+        "literals": 13338383
+      },
+      "timing": {
+        "utc": "2026-11-20T15:45:44.951839+00:00",
+        "free_bytes_before": 18513920000,
+        "budget_seconds": 240,
+        "allowed_seconds": 240,
+        "status": "REAPED",
+        "rc": 0,
+        "awake_seconds": 31.939358875039034,
+        "timed_out": false
+      }
+    },
+    "fi0": {
+      "status": "SAT",
+      "exact_messages": 9,
+      "branch": null,
+      "clauses": {
+        "variables": 549204,
+        "clauses": 4224604,
+        "literals": 12544906
+      },
+      "timing": {
+        "utc": "2026-11-20T15:46:16.893117+00:00",
+        "free_bytes_before": 18513920000,
+        "budget_seconds": 240,
+        "allowed_seconds": 240,
+        "status": "REAPED",
+        "rc": 0,
+        "awake_seconds": 31.25578129198402,
+        "timed_out": false
+      }
+    },
+    "fi1": {
+      "status": "SAT",
+      "exact_messages": 9,
+      "branch": null,
+      "clauses": {
+        "variables": 543038,
+        "clauses": 4182826,
+        "literals": 12420725
+      },
+      "timing": {
+        "utc": "2026-11-20T15:46:48.151853+00:00",
+        "free_bytes_before": 18513920000,
+        "budget_seconds": 240,
+        "allowed_seconds": 240,
+        "status": "REAPED",
+        "rc": 0,
+        "awake_seconds": 30.8949175409507,
+        "timed_out": false
+      }
+    }
+  },
+  "score_pins": {
+    "threshold_manifest": {
+      "path": "results/deckclause_1483_20261119/PINS.json",
+      "bytes": 5252,
+      "sha256": "42d26f9675b3281cb0684ba8305069374249c11dad54beaa7c3f54c9fddd73d6"
+    },
+    "thresholds": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    },
+    "code_and_guard": [
+      {
+        "path": "scripts/lr1434_score.py",
+        "bytes": 3339,
+        "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+      },
+      {
+        "path": "scripts/cn1420_stages.py",
+        "bytes": 36922,
+        "sha256": "f4c9574bcbf1afce0a1601c6e5bce0e5cf529b98e3ff27abb0bee849f84a96a7"
+      },
+      {
+        "path": "scripts/lb1394_common.py",
+        "bytes": 8299,
+        "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+      },
+      {
+        "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+        "bytes": 1231,
+        "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+      }
+    ],
+    "score_assets": [
+      {
+        "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_en.bin",
+        "bytes": 119206296,
+        "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+      },
+      {
+        "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_fi.bin",
+        "bytes": 119206296,
+        "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+      },
+      {
+        "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_en.bin",
+        "bytes": 4415040,
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      {
+        "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_fi.bin",
+        "bytes": 4415040,
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      }
+    ]
+  },
+  "known_letters": 449,
+  "known_prefixes": [
+    43,
+    45,
+    51,
+    44,
+    59,
+    54,
+    52,
+    52,
+    49
+  ],
+  "declared_known_fraction": "7/16",
+  "cards": 31,
+  "readers": "supplied floor"
+}
