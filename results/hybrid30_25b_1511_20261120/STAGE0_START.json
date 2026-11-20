@@ -1,0 +1,55 @@
+{
+  "utc": "2026-11-20T09:37:13.405836+00:00",
+  "awake_seconds": 134.4054787089117,
+  "remaining_seconds": 14265.594516125042,
+  "free_bytes": 29696000000,
+  "status": "RUNNING",
+  "inherited_freeze": "e11ebd12d",
+  "memory": {
+    "historical": [
+      {
+        "run": "1497 hybrid searches",
+        "estimate_bytes": 3554581728,
+        "observed_bytes": 1711439872,
+        "observed_over_estimate": 0.48147433452400845,
+        "estimate_basis": "published 1497 full-route estimate"
+      },
+      {
+        "run": "1503 pinned E+P companion",
+        "estimate_bytes": 3554581728,
+        "observed_bytes": 1916043264,
+        "observed_over_estimate": 0.5390348037033516,
+        "estimate_basis": "1497 estimate as comparison reference; 1503 did not publish its own estimate"
+      }
+    ],
+    "estimate_1509": {
+      "H59": 3891844928,
+      "H14": 3891844928
+    },
+    "receipts": [
+      {
+        "path": "results/hybrid38_1497_20261120/SIZE.json",
+        "bytes": 23808,
+        "sha256": "a6b8c4dfaf5ca89e6f625cf31a9e0762b5bc308163ce1a7907f5d97c1f352c0a"
+      },
+      {
+        "path": "results/hybrid38_1497_20261120/CLOSEOUT.json",
+        "bytes": 526,
+        "sha256": "2c29fcf3b396d5f2128903cabc81d10906330e601578518d30c6594584c31df4"
+      },
+      {
+        "path": "results/pinsolve38_1503_20261120/RESOURCES.json",
+        "bytes": 1812,
+        "sha256": "659ccb6e2ee7a60115198938c7170683e838fbc5495451f26a871c348d35a76c"
+      },
+      {
+        "path": "results/hybrid30_25_1509_20261120/SIZE.json",
+        "bytes": 15765,
+        "sha256": "8088e4d628fb1611b181506bdd3c95bed36d601317e0d967592bda5da8d30a57"
+      }
+    ]
+  },
+  "smoke_ceiling_bytes": 3221225472,
+  "watchdog_bytes": 4294967296,
+  "cutoff_rule": "FI0 search reaches SAT, no memory-watchdog stop, and peak RSS at most 3 GiB"
+}

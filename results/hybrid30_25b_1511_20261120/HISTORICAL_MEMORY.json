@@ -1,0 +1,55 @@
+{
+  "archived_hybrid_estimate_bytes": {
+    "H59": 3554581728,
+    "H14": 3554581728
+  },
+  "records": [
+    {
+      "run": "1497_hybrid_peak",
+      "observed_bytes": 1711439872,
+      "reference_estimate_bytes": 3554581728,
+      "observed_over_estimate": 0.48147433452400845
+    },
+    {
+      "run": "1503_archived_development_H59",
+      "observed_bytes": 1676853248,
+      "reference_estimate_bytes": 3554581728,
+      "observed_over_estimate": 0.4717441815421384
+    },
+    {
+      "run": "1503_archived_development_H14",
+      "observed_bytes": 1450164224,
+      "reference_estimate_bytes": 3554581728,
+      "observed_over_estimate": 0.40797042661217436
+    },
+    {
+      "run": "1503_pinned_companion_peak",
+      "observed_bytes": 1916043264,
+      "reference_estimate_bytes": 3554581728,
+      "observed_over_estimate": 0.5390348037033516
+    }
+  ],
+  "note": "The 1503 hybrid rows are archived measurements. The 1503 pinned E+P companion published a measured peak and no separate estimate. Its ratio uses the 1497 estimate for comparison.",
+  "sources": [
+    {
+      "path": "results/hybrid38_1497_20261120/SIZE.json",
+      "bytes": 23808,
+      "sha256": "a6b8c4dfaf5ca89e6f625cf31a9e0762b5bc308163ce1a7907f5d97c1f352c0a"
+    },
+    {
+      "path": "results/hybrid38_1497_20261120/CLOSEOUT.json",
+      "bytes": 526,
+      "sha256": "2c29fcf3b396d5f2128903cabc81d10906330e601578518d30c6594584c31df4"
+    },
+    {
+      "path": "results/pinsolve38_1503_20261120/STAGE1.json",
+      "bytes": 12561,
+      "sha256": "126d63a9a86e39978102db4113f32b14836543836afde60767939cbb5626962b"
+    },
+    {
+      "path": "results/pinsolve38_1503_20261120/RESOURCES.json",
+      "bytes": 1812,
+      "sha256": "659ccb6e2ee7a60115198938c7170683e838fbc5495451f26a871c348d35a76c"
+    }
+  ]
+}
