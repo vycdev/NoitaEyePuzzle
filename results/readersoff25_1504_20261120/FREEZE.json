@@ -1,0 +1,147 @@
+{
+  "utc": "2026-11-20T08:05:39Z",
+  "awake_seconds": 732.5303711252054,
+  "remaining_seconds": 13667.469628874795,
+  "free_bytes": 34652160000,
+  "status": "CANCELLED_BY_PREFLIGHT",
+  "law": "L1249",
+  "cards": 29,
+  "alphabet": 27,
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "prefixes": [
+    39,
+    41,
+    47,
+    40,
+    54,
+    49,
+    47,
+    48,
+    45
+  ],
+  "known": 410,
+  "total": 1027,
+  "layouts": "family F withheld",
+  "case_order": [
+    "null_en0",
+    "en0",
+    "fi0",
+    "en1",
+    "fi1"
+  ],
+  "survivor_order": {
+    "null_en0": [
+      "floor-02-rev"
+    ],
+    "en0": [
+      "floor-02-rev"
+    ],
+    "fi0": [
+      "stride-15"
+    ],
+    "en1": [
+      "floor-01"
+    ],
+    "fi1": [
+      "floor-03-rev"
+    ]
+  },
+  "max_survivors": 4,
+  "engine_seconds": 1200,
+  "engine_text_cap": 400,
+  "root_seconds": 90,
+  "worker_limit": 2,
+  "memory_watchdog_bytes": 4294967296,
+  "launch_disk_bytes": 6442450944,
+  "engines": {
+    "lazy": "adaptive, B, no type or phase oracle",
+    "eager": "E+P"
+  },
+  "eligibility": "Child awake time includes startup; eligible records stamped within budget and below 4 GiB.",
+  "c1": {
+    "implementation": "scripts/pf1474_select.py",
+    "ranked_candidates": 20,
+    "r2_max_spread": 0.02,
+    "guarded_r0_gap": 0.00533242767891994,
+    "old4_floor": -2.46,
+    "min_correct": 1007,
+    "worst_message_floors": {
+      "en": -3.6062936532422634,
+      "fi": -3.248516788056288
+    },
+    "require_legal_witness_and_exact_nine": true,
+    "min_passes": 3,
+    "planted_cases": 4,
+    "null": "Both jobs reach evaluable endpoints, no C1 return, no certificate at the four-gram floor."
+  },
+  "union": "Refuter order by layout, lazy then E+P encounter order per layout, deduplicated by text. Apply C1 once across all survivors.",
+  "threshold": 1007,
+  "safety_stop": "Any pooled plant C1 pick from a wrong layout or below 1007.",
+  "checks": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/readersoff25_1504_20261120/CHECKS.json",
+    "bytes": 4306,
+    "sha256": "b3367177ded37e431cb9a6e229cd2a25eacb25ac8a36334003fd87bd8fe2761d"
+  },
+  "census": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/readersoff25_1504_20261120/CENSUS.json",
+    "bytes": 2742,
+    "sha256": "a69add70986463fb26543ba7cd46d1d73c86b401e73f2152e33e1a044f3e9e91"
+  },
+  "source_pins": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/readersoff25_1504_20261120/PINS.json",
+    "bytes": 15999,
+    "sha256": "5c19fd273b81a9d80a80deef0e516315b4db94c2122e4f2ea2e47bc7eb71dc25"
+  },
+  "synthetic_only": true,
+  "versions": {
+    "python-sat": "1.9.dev17",
+    "numpy": "2.5.4"
+  },
+  "code": [
+    {
+      "path": "scripts/ro25_checks.py",
+      "bytes": 10199,
+      "sha256": "84abc4c40e0e4fe6af89cb4d791c5686e024f6afb288c4585a4300edb5aa7805"
+    },
+    {
+      "path": "scripts/ro25_close.py",
+      "bytes": 6029,
+      "sha256": "2a5e78607c85c94d20340ec347d128d9c5b7adf3d0a52c3ed48854c83408517c"
+    },
+    {
+      "path": "scripts/ro25_engine.py",
+      "bytes": 691,
+      "sha256": "c7c17c4ae110c0b3462a64277121fa2da7ab2203995050989f0aaf2cda6331be"
+    },
+    {
+      "path": "scripts/ro25_inputs.py",
+      "bytes": 5683,
+      "sha256": "0d4637fd5cbda4181ecb54ca3f48e62696b41abeada2fb26ed965c85fbd7dd8d"
+    },
+    {
+      "path": "scripts/ro25_refute.py",
+      "bytes": 4595,
+      "sha256": "6cd290bcbe2a5d83d379b76b0ffdf00589165d6879b360cef2d836acb2e2e75b"
+    },
+    {
+      "path": "scripts/ro25_roots.py",
+      "bytes": 1430,
+      "sha256": "e20b52bb154f261bf6ad84e90190f3f266d5bf40a1905a6175ddd8f7650525ad"
+    },
+    {
+      "path": "scripts/ro25_runtime.py",
+      "bytes": 6283,
+      "sha256": "fd2cd3ebd31a7adf2579c3b47f39f55e518903fd2a566445b6c72b0cd255dd08"
+    }
+  ]
+}

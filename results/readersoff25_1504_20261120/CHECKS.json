@@ -1,0 +1,190 @@
+{
+  "utc": "2026-11-20T08:05:39Z",
+  "awake_seconds": 732.4697513331193,
+  "remaining_seconds": 13667.53024866688,
+  "free_bytes": 34652160000,
+  "status": "FAILED",
+  "toy_seed": 1504007,
+  "planned_toys": 12,
+  "completed_toys": [
+    {
+      "toy": 0,
+      "survivors": [
+        "stride-04",
+        "floor-01-rev"
+      ],
+      "keys_per_layout": {
+        "stride-04": 60,
+        "floor-01-rev": 131
+      }
+    },
+    {
+      "toy": 1,
+      "survivors": [
+        "stride-01"
+      ],
+      "keys_per_layout": {
+        "stride-01": 1
+      }
+    },
+    {
+      "toy": 2,
+      "survivors": [
+        "floor-02-rev"
+      ],
+      "keys_per_layout": {
+        "floor-02-rev": 1
+      }
+    },
+    {
+      "toy": 3,
+      "survivors": [
+        "stride-04"
+      ],
+      "keys_per_layout": {
+        "stride-04": 1
+      }
+    },
+    {
+      "toy": 4,
+      "survivors": [
+        "stride-05"
+      ],
+      "keys_per_layout": {
+        "stride-05": 1
+      }
+    },
+    {
+      "toy": 5,
+      "survivors": [
+        "stride-05",
+        "floor-02-rev"
+      ],
+      "keys_per_layout": {
+        "stride-05": 131,
+        "floor-02-rev": 131
+      }
+    },
+    {
+      "toy": 6,
+      "survivors": [
+        "floor-02-rev"
+      ],
+      "keys_per_layout": {
+        "floor-02-rev": 1
+      }
+    },
+    {
+      "toy": 8,
+      "survivors": [
+        "floor-01-rev"
+      ],
+      "keys_per_layout": {
+        "floor-01-rev": 1
+      }
+    },
+    {
+      "toy": 10,
+      "survivors": [],
+      "keys_per_layout": {}
+    }
+  ],
+  "completed_pairs": 459,
+  "supplied_stride_15": {
+    "arms": {
+      "lazy": {
+        "planted": "SAT",
+        "wrong_legal_row": "UNSAT",
+        "exact_messages": 9
+      },
+      "eager": {
+        "planted": "SAT",
+        "wrong_legal_row": "UNSAT",
+        "exact_messages": 9
+      }
+    },
+    "changed_letter": 22,
+    "wrong_row": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      22,
+      11,
+      12,
+      13,
+      10,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      14,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "attempt": 6365,
+    "known_reads_preserved": 410
+  },
+  "failing_toy": {
+    "trial": 7,
+    "layout": "floor-01",
+    "expected_keys": 0,
+    "refuter_retained": true,
+    "initial_check_error": "The exhaustive lazy helper crashed when forced to expand beyond an impossible emission.",
+    "production_lazy": "UNSAT",
+    "production_eager": "IndexError during route construction",
+    "eager_certificates": 0,
+    "packet": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ro25_1504/toys/07/floor-01/packet.json",
+      "bytes": 1395,
+      "sha256": "10684486ecc0ff2842d840902462daf72794ae79a364cdcfe37011a7872e7542"
+    },
+    "root": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ro25_1504/toys/07/floor-01/root.json",
+      "bytes": 912,
+      "sha256": "136f833fa14e0819ab5b150c540c22c25247f0333b7d17e915c5cc2145810801"
+    },
+    "initial_log": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ro25_1504/toys/07/floor-01/enumerate/log",
+      "bytes": 1516,
+      "sha256": "6d59748e970fe64a19927cd731d966bac5b7e562421b37c19d477b6579204dad"
+    },
+    "lazy_output": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ro25_1504/toy07-diagnosis/lazy.json",
+      "bytes": 1467,
+      "sha256": "1a9cb1290bce339cf4c30a93df9f6e74e375a6c44b6d4dee0c70e9aa6517ae9e"
+    },
+    "eager_log": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ro25_1504/toy07-diagnosis/eager-worker/log",
+      "bytes": 1955,
+      "sha256": "de0e7a19d9dbe234f956dfc94976f06e25ba7b54c2f799cb7ea71ec166c71049"
+    },
+    "eager_timing": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ro25_1504/toy07-diagnosis/eager-worker/child.json",
+      "bytes": 786,
+      "sha256": "fd7d504131c44a39ce7479e30de304daf0fd38b79fe7aeb19bc8a5c1769499ab"
+    },
+    "lazy_timing": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ro25_1504/toy07-diagnosis/lazy-worker/child.json",
+      "bytes": 784,
+      "sha256": "7a93c57d92dd47077f4a78ba1c624431511771080c2cb6a30c41eb8443ae709a"
+    }
+  },
+  "unrun_toys": [
+    9,
+    11
+  ]
+}
