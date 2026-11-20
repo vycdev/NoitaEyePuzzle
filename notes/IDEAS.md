@@ -1,3 +1,27 @@
+## Daily summary — November 20, 2026, step 1496
+
+We gave the solver 449 of the 1,027 letters in four practice puzzles and withheld which of the three legal reading layouts each puzzle used.
+It kept the right layout on all four puzzles and ruled out 25 of the 26 arrangements in each check.
+The solver returned one exact Finnish text and an English text with five differences that still reproduced all nine encoded messages.
+The two other searches timed out with their closest answers below the accuracy requirement, and the shuffled control had no solution.
+The fresh test stayed closed because the development test required three successful returns and got two.
+
+<!-- BEGIN_READERSOFF30B_1496 -->
+## Step 1496 · READERSOFF30B
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1496-REUSE | Keep the 1492 refuter and E+P unchanged and add U as a fallback only after a proved single legal text. | CORRECTNESS PASS. Six toys match 1,730 brute-force pairs. Regenerated key SAT, two wrong legal layouts UNSAT. U returns the archived 1,027-character Finnish singleton and abstains on the capped English pool. |
+| 1496-PANEL | Withhold the layout on two new English and two new Finnish plants, covering all three legal layouts, and run one suffix shuffle. | DEVELOPMENT STOP. C1, C2 and C1/C2/U each 2/4 at 98%. Chain 1,022 and 1,027. Capped misses best 999 and 937. All four true layouts retained, 25/26 cuts per case in 30.22–34.28 seconds. Shuffle UNSAT. |
+| 1496-FRESH | Open the separately seeded sealed cohort only after three development passes and a silent shuffle. | CLOSED. Development reached 2/4. The supplied-layout comparison reused the four identical searches and reproduced the grades. |
+
+| Law | Readers | Cards | Known | Engine | Result | Budget |
+|---|---|---:|---|---|---|---|
+| L1249 | Withheld from family F | 30 | 7/16 (449/1,027) | 1492 refuter plus E+P with C1/C2/U | Development 2/4 at 98%, silent shuffle, fresh gate unopened | 1,200 awake seconds and 400 texts per survivor |
+
+[Report](READERSOFF30B_20261120.md) · [Receipts](../results/readersoff30b_1496_20261120/)
+<!-- END_READERSOFF30B_1496 -->
+
 ## Daily summary — November 20, 2026, step 1492
 
 We tested two practice puzzles with thirty cards and 449 of the 1,027 letters supplied.

@@ -1,0 +1,11 @@
+--- scripts/ro30b_1496_run.py
++++ results/readersoff30b_1496_20261120/generated/ro30b_1496_compare.py
+@@ -398,7 +398,7 @@
+             continue
+         packet = Path(item["root"]["command"][1]).with_name("packet.json")
+         expected = run.pipe.solver_data(cases[tag])
+-        assert run.read(packet) == dict(expected, sites=menu[layout]["readers"])
++        assert normalized_hash(run.read(packet)) == normalized_hash(dict(expected, sites=menu[layout]["readers"]))
+         _, pool = run.pipe.pools(cases[tag], menu, {layout: item})
+         decision = run.decisions(pool, {layout: budget_proof(item)}, [layout])
+         exact_selected(cases[tag], menu, {layout: item}, decision)

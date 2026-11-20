@@ -8,7 +8,7 @@ Use a fresh workspace and a new process for each command. Create `START.json` an
 
 1. Run `scripts/ro30b_1496_checks.py` and then `scripts/ro30b_1496_sources.py`. The source stage reserves works before generation.
 2. Run `scripts/ro30b_1496_run.py freeze` and push the freeze before generating either cohort. Preserve the seed in the ignored `generated/evaluator/seeds.json`.
-3. Run `scripts/ro30b_1496_run.py generate dev`, `solve dev` and `grade dev`. Use `supplied` for the report-only comparison. The same true-layout search can be reused because it takes the identical input and budget.
+3. Run `scripts/ro30b_1496_run.py generate dev`, `solve dev` and `grade dev`. For the report-only comparison, apply [SUPPLIED_JSON.patch](SUPPLIED_JSON.patch) to a copy of the driver under `generated/` using `patch -o`. Run the copy with `PYTHONPATH=scripts` and the `supplied` argument. The patch makes the packet check compare canonical JSON. The same true-layout search can be reused because its input and budget are identical.
 4. After a development pass, run `generate fresh`. Push the compact fresh ciphertext packet and its input seal. If the starting checkpoint shows at least 6,000 seconds remaining, run `solve fresh` and push the output seal before `grade fresh`. If the starting checkpoint shows fewer than 6,000 seconds, run `handoff`. The next lane-1 run can use the published packet with a new awake clock and the frozen per-layout budgets. The ignored seed remains with the evaluator.
 5. If a shuffle returns a text, `inspect-null <cohort>` shows the concealed suffixes. Record the verdict for each returned digest in the cohort's null review receipt before grading, tied to the output seal.
 
