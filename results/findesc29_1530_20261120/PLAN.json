@@ -1,0 +1,307 @@
+{
+  "utc": "2026-11-20T20:25:07.598689+00:00",
+  "awake_seconds": 1322.593876958941,
+  "remaining_seconds": 11277.405780458124,
+  "free_bytes": 151552000000,
+  "status": "FROZEN",
+  "synthetic_only": true,
+  "law": "L1249",
+  "cards": 29,
+  "floor_readers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "supplied_card_names": 0,
+  "message_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "archived": {
+    "pipeline": {
+      "path": "results/known391_1525_20261120/FRESH_PLAN.json",
+      "bytes": 45886,
+      "sha256": "63efde6830e900891b5053ade18e848f79e6d660207f54c5a7906a4e4a66b77a"
+    },
+    "packets": {
+      "path": "results/known391_1525_20261120/FRESH_PACKETS.json",
+      "bytes": 152640,
+      "sha256": "fa9c5612d5d3e064cd99c27b840aef1292b287cd9ee6cc7357e53e77aa85dbed"
+    },
+    "grade": {
+      "path": "results/known391_1525_20261120/STAGE3.json",
+      "bytes": 12434,
+      "sha256": "5a4d13cc624a6389305600fb2e778c4c18e356ff6a29aabb0faff69f9f24b63a"
+    },
+    "freeze": {
+      "path": "results/known391_1525_20261120/FREEZE.json",
+      "bytes": 12914,
+      "sha256": "163c7017064c221d0c00a967c83426ac577e6b7d5b0a7d4d482164a8b045aed8"
+    },
+    "adapter": {
+      "path": "results/known391_1525_20261120/FREEZE_ADAPTER.json",
+      "bytes": 1312,
+      "sha256": "e1e59683d28387b629c5299716562576ddaac600ce8f1d9dd60b69273612d30a"
+    }
+  },
+  "checked_frozen_dependencies": 210,
+  "source_audit": {
+    "path": "results/findesc29_1530_20261120/SOURCE_RESERVATION.json",
+    "bytes": 44075,
+    "sha256": "aa65de268e37b2977c8fba1578a71d368076e77186468f79b5bc497e9754f14f"
+  },
+  "panel": {
+    "P1": "opened step 1528 FI0",
+    "P2": "opened step 1528 FI1",
+    "P3": "PG:62446",
+    "P4": "PG:76496"
+  },
+  "dev_seeds": {
+    "P3": {
+      "source_seed": 1192036418970961839450784,
+      "key_seed": 198024447805957454325521
+    },
+    "P4": {
+      "source_seed": 1062868718867826695495291,
+      "key_seed": 520574295312936902601570
+    }
+  },
+  "shuffle_seed": 737840836390031851908560,
+  "source_offsets": {
+    "P1": [
+      126367,
+      317150,
+      419404,
+      348644,
+      335850,
+      501496,
+      283024,
+      186528,
+      269812,
+      268703,
+      491805,
+      31006,
+      379061,
+      454738
+    ],
+    "P2": [
+      40031,
+      112222,
+      108419,
+      223566,
+      66754,
+      162820,
+      230651,
+      189328,
+      177476,
+      83278,
+      181249,
+      26474,
+      91400,
+      238877
+    ],
+    "P3": [
+      9218,
+      23667,
+      38923,
+      23230,
+      50068,
+      51103,
+      7059,
+      45386,
+      22257,
+      48677,
+      42939,
+      58911,
+      7338,
+      35977
+    ],
+    "P4": [
+      59583,
+      40663,
+      2082,
+      3716,
+      40761,
+      3053,
+      60906,
+      55566,
+      51871,
+      33845,
+      34563,
+      27030,
+      10761,
+      45851
+    ]
+  },
+  "answer_sha256": {
+    "P1": "c4707ec0cb74c1b2b785c0c0e60404171ba64606cd7fb66ecee5811ab550e368",
+    "P2": "475f43c9c1406538c40641237bd03204877cac45d948e40f47723135b3ab0323",
+    "P3": "2b5e52182dbea08709f7a3f763ef81999e85ec63144b94e274ec1d5940935354",
+    "P4": "d794a1a8b71bb291c86b5168bbb0d08c451cd404bd6f4d61938229fdd9f928de"
+  },
+  "rung_rule": "Floor each original prefix times target / 391, then allocate the deficit by largest fractional remainder, tied by message order.",
+  "rungs": {
+    "385": {
+      "prefixes": [
+        37,
+        39,
+        44,
+        38,
+        51,
+        46,
+        44,
+        44,
+        42
+      ],
+      "packets": {
+        "path": "generated/fd1530/inputs/rung_385.json",
+        "bytes": 130583,
+        "sha256": "166dc96400251f37de35ea7150303068fd736baf8f257da04ec2ff3815a6e333"
+      },
+      "shuffle_attempts": [
+        11,
+        6,
+        6,
+        1,
+        19,
+        18,
+        10,
+        1,
+        4
+      ],
+      "roots": {
+        "path": "results/findesc29_1530_20261120/R385_ROOTS.json",
+        "bytes": 14813,
+        "sha256": "4cd3d184016e141d1f8bdf1f566e93c94b0a201c22635960458b290c7178352f"
+      }
+    },
+    "360": {
+      "prefixes": [
+        34,
+        36,
+        42,
+        35,
+        48,
+        43,
+        41,
+        41,
+        40
+      ],
+      "packets": {
+        "path": "generated/fd1530/inputs/rung_360.json",
+        "bytes": 130869,
+        "sha256": "4c7a6c20d4bc72db9a9b5442bb27751cf10b0a5347b354bc918ccf552e8392c7"
+      },
+      "shuffle_attempts": [
+        3,
+        13,
+        49,
+        8,
+        6,
+        3,
+        13,
+        13,
+        5
+      ],
+      "roots": {
+        "path": "results/findesc29_1530_20261120/R360_ROOTS.json",
+        "bytes": 14813,
+        "sha256": "b535426b7a1073e83703ff8011d68793b56f26ccc7cd058a053cd2c50c16bf10"
+      }
+    },
+    "342": {
+      "prefixes": [
+        33,
+        34,
+        39,
+        33,
+        46,
+        41,
+        39,
+        39,
+        38
+      ],
+      "packets": {
+        "path": "generated/fd1530/inputs/rung_342.json",
+        "bytes": 131091,
+        "sha256": "82601ce10e777dc1912bd8da8f397f6e23f4543a5509f370647057a967cc8a4f"
+      },
+      "shuffle_attempts": [
+        10,
+        7,
+        3,
+        63,
+        40,
+        4,
+        2,
+        18,
+        8
+      ],
+      "roots": {
+        "path": "results/findesc29_1530_20261120/R342_ROOTS.json",
+        "bytes": 14811,
+        "sha256": "a6e317c2c772e641e74fce1d2e59880c6acbf12d3df06312f5b051c8e60e2a9d"
+      }
+    }
+  },
+  "shuffle_rule": "P3, one fixed seed, apply suffix shuffle at the rung's boundary.",
+  "pilot_rule": "P1 at 360; a qualifying C1 or after-pins pick selects 360, otherwise use 385.",
+  "main_rule": "At least 3 of 4 at >=1007/1027 with legal exact nine-message replay, zero wrong picks, and a silent evaluable shuffle.",
+  "short_rung_rule": "If main passes with >=3000 awake seconds left, try 342 in order P1, P3, P2, P4. A passing 342 also requires its matched shuffle.",
+  "miss_rule": "Selection if a replay-verified >=1007 candidate exists but is not chosen; otherwise search. Distinguish empty pools from sub-threshold certificates.",
+  "union": {
+    "seconds": 1200,
+    "texts": 400,
+    "selector": "C1",
+    "admission": "1498"
+  },
+  "pins": {
+    "seconds": 900,
+    "texts": 2000,
+    "eligibility": "C1 abstains with nonempty admitted pool"
+  },
+  "worker_limit": 2,
+  "disk_floor_bytes": 6442450944,
+  "rss_watchdog_bytes": 4294967296,
+  "launcher": {
+    "path": "scripts/fd1530_run.py",
+    "bytes": 15201,
+    "sha256": "f55bb968ce5d648fbb1cd2e5f8d1f1f86a2d20780be9e7ab675b13cb4f88ae91"
+  },
+  "plant_builder": {
+    "path": "scripts/fd1530_plants.py",
+    "bytes": 2124,
+    "sha256": "799373a20d86dfd18bcc95742c13617f08bc373e3e6be9b277d5a34930ef7ec1"
+  }
+}
