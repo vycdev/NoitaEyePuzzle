@@ -1,0 +1,132 @@
+{
+  "utc": "2026-11-20T16:46:24.367117+00:00",
+  "remaining_seconds": 10547.638060207944,
+  "free_bytes": 27934720000,
+  "status": "REAPED",
+  "entry": {
+    "clause": {
+      "path": "generated/lg1522/inputs/en0.txt",
+      "bytes": 15719,
+      "sha256": "fb63987730d040e7cbb9d3222e06645ca0dd861e8702d1300dadd11c82702c30"
+    },
+    "root": {
+      "path": "generated/lg1522/inputs/en0.root.json",
+      "bytes": 120093,
+      "sha256": "2c186ab482a4b4da8e14a2620d5ebb190f9262b4eb092b2437a20dc75f94cdc9"
+    },
+    "root_input": {
+      "path": "generated/lg1522/inputs/en0.root.txt",
+      "bytes": 12336,
+      "sha256": "0544b0bd76c9cdfe0e79ce28f4741b833ffb00b693887387a99dca8589230f67"
+    },
+    "root_timing": {
+      "command": [
+        "generated/lg1522/root_export",
+        "generated/lg1522/inputs/en0.root.txt",
+        "generated/lg1522/inputs/en0.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-20T16:26:24.257744+00:00",
+      "free_bytes_before": 28057600000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.3386918749893084,
+      "watchdog": null,
+      "peak_rss_bytes": 127500288,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.158304,
+      "rss_trace": {
+        "path": "generated/lg1522/outputs/root_en0.rss.json",
+        "bytes": 44,
+        "sha256": "c9269cdc081ae398dd2489b221cc7e15ef4dc4ed6237fc1641e97a6fd33af28a"
+      },
+      "log": {
+        "path": "generated/lg1522/outputs/root_en0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "hybrids": {
+    "H59": {
+      "output": {
+        "path": "generated/lg1522/outputs/en0_H59.json",
+        "bytes": 8014,
+        "sha256": "3bf7c487bba0a9aa7084d707bda954cb00aee7ace389507f584606460993f2ab"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/lg1522_hybrid.py",
+          "generated/lg1522/inputs/en0.txt",
+          "generated/lg1522/inputs/en0.root.json",
+          "generated/lg1522/outputs/en0_H59.json",
+          "716098.028066208",
+          "400",
+          "714898.828066208",
+          "H59"
+        ],
+        "launched_utc": "2026-11-20T16:26:24.603058+00:00",
+        "free_bytes_before": 28057600000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.4222278749803,
+        "watchdog": null,
+        "peak_rss_bytes": 1726857216,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1131.719334,
+        "rss_trace": {
+          "path": "generated/lg1522/outputs/en0_H59.rss.json",
+          "bytes": 53320,
+          "sha256": "b7455e04849431fa5a024ad14f3d8d712c8e12613b581c4fe1c2cb65f5641166"
+        },
+        "log": {
+          "path": "generated/lg1522/outputs/en0_H59.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "H14": {
+      "output": {
+        "path": "generated/lg1522/outputs/en0_H14.json",
+        "bytes": 6598,
+        "sha256": "c08101ae1426882be53ae521ee0f7fda5520e68b9ae05fd03b45d3b52758221b"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/lg1522_hybrid.py",
+          "generated/lg1522/inputs/en0.txt",
+          "generated/lg1522/inputs/en0.root.json",
+          "generated/lg1522/outputs/en0_H14.json",
+          "716098.0388757499",
+          "400",
+          "714898.83887575",
+          "H14"
+        ],
+        "launched_utc": "2026-11-20T16:26:24.614024+00:00",
+        "free_bytes_before": 28057600000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.7283619160298,
+        "watchdog": null,
+        "peak_rss_bytes": 1524596736,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1131.885078,
+        "rss_trace": {
+          "path": "generated/lg1522/outputs/en0_H14.rss.json",
+          "bytes": 53174,
+          "sha256": "8cf6264a3894963a0c89f2d98334549fd8d7975c75ec3c5efa878ea7388fee96"
+        },
+        "log": {
+          "path": "generated/lg1522/outputs/en0_H14.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  }
+}

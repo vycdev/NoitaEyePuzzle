@@ -1,0 +1,132 @@
+{
+  "utc": "2026-11-20T17:34:27.084552+00:00",
+  "remaining_seconds": 7664.929602999939,
+  "free_bytes": 61440000000,
+  "status": "REAPED",
+  "entry": {
+    "clause": {
+      "path": "generated/lg1522/inputs/fi1.txt",
+      "bytes": 15759,
+      "sha256": "d5d266d9630d76a943ef4776143b7afc4581182c78219d3be319d071b79cec42"
+    },
+    "root": {
+      "path": "generated/lg1522/inputs/fi1.root.json",
+      "bytes": 118798,
+      "sha256": "59f5f472930e0d3c49c57cb8d53d6a662f1bf7fb9994e209f39fcb7ef13a3bba"
+    },
+    "root_input": {
+      "path": "generated/lg1522/inputs/fi1.root.txt",
+      "bytes": 12366,
+      "sha256": "e48962b4d5c4c7f8a2ec88f52d82da9b0a1ec169d6622187958a865786354f15"
+    },
+    "root_timing": {
+      "command": [
+        "generated/lg1522/root_export",
+        "generated/lg1522/inputs/fi1.root.txt",
+        "generated/lg1522/inputs/fi1.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-20T17:14:23.911139+00:00",
+      "free_bytes_before": 58163200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.34327079204376787,
+      "watchdog": null,
+      "peak_rss_bytes": 127647744,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.151771,
+      "rss_trace": {
+        "path": "generated/lg1522/outputs/root_fi1.rss.json",
+        "bytes": 46,
+        "sha256": "8cea5d85a24fabade365685af1df5421b37d36cd0199401a0dfc29d4a07a15ae"
+      },
+      "log": {
+        "path": "generated/lg1522/outputs/root_fi1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "hybrids": {
+    "H59": {
+      "output": {
+        "path": "generated/lg1522/outputs/fi1_H59.json",
+        "bytes": 3944524,
+        "sha256": "0ac38dfc3d97d407923de2a15f69531dd1d368aa7b35814e0c515cd00acca726"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/lg1522_hybrid.py",
+          "generated/lg1522/inputs/fi1.txt",
+          "generated/lg1522/inputs/fi1.root.json",
+          "generated/lg1522/outputs/fi1_H59.json",
+          "718977.685256416",
+          "400",
+          "717778.485256416",
+          "H59"
+        ],
+        "launched_utc": "2026-11-20T17:14:24.266987+00:00",
+        "free_bytes_before": 58163200000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.7239929590141,
+        "watchdog": null,
+        "peak_rss_bytes": 1592950784,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 549.124011,
+        "rss_trace": {
+          "path": "generated/lg1522/outputs/fi1_H59.rss.json",
+          "bytes": 54064,
+          "sha256": "91a7ff5562fe95a6aa43879c30cbef8767fec85cdfd0564ccd55d9217742a85f"
+        },
+        "log": {
+          "path": "generated/lg1522/outputs/fi1_H59.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "H14": {
+      "output": {
+        "path": "generated/lg1522/outputs/fi1_H14.json",
+        "bytes": 993604,
+        "sha256": "794da2006ff4b2d478d26cf14a337b607f61641a0391750184ae5b6245ff899b"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/lg1522_hybrid.py",
+          "generated/lg1522/inputs/fi1.txt",
+          "generated/lg1522/inputs/fi1.root.json",
+          "generated/lg1522/outputs/fi1_H14.json",
+          "718977.694785125",
+          "400",
+          "717778.494785125",
+          "H14"
+        ],
+        "launched_utc": "2026-11-20T17:14:24.276722+00:00",
+        "free_bytes_before": 58163200000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1200.056812957977,
+        "watchdog": null,
+        "peak_rss_bytes": 1342816256,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 548.6654599999999,
+        "rss_trace": {
+          "path": "generated/lg1522/outputs/fi1_H14.rss.json",
+          "bytes": 54079,
+          "sha256": "c9281bd7be3361d4284211002d043add7abc40c341d9d4565c32c694dea879da"
+        },
+        "log": {
+          "path": "generated/lg1522/outputs/fi1_H14.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  }
+}

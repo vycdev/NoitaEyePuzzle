@@ -1,0 +1,278 @@
+{
+  "utc": "2026-11-20T18:05:19.458116+00:00",
+  "remaining_seconds": 5812.565216707997,
+  "free_bytes": 103219200000,
+  "status": "FAIL",
+  "cases": {
+    "en0": {
+      "pins": 0,
+      "freed": 578,
+      "ressolve_texts": 0,
+      "original_counts": [
+        0,
+        0
+      ],
+      "readable": 0,
+      "rule": "abstain",
+      "pick": null,
+      "correct_pins": 0,
+      "wrong_positions": [],
+      "precision": null,
+      "best": null,
+      "pinned_best": null,
+      "pinned_qualifying": 0,
+      "C1": null,
+      "qualifies": false,
+      "wrong_pick": false,
+      "pinned_status": "SKIPPED_NO_PINS",
+      "removed": [
+        0,
+        0
+      ],
+      "evaluable": true,
+      "hybrid_best": [
+        null,
+        null
+      ],
+      "miss": "search"
+    },
+    "fi0": {
+      "pins": 0,
+      "freed": 578,
+      "ressolve_texts": 0,
+      "original_counts": [
+        0,
+        0
+      ],
+      "readable": 0,
+      "rule": "abstain",
+      "pick": null,
+      "correct_pins": 0,
+      "wrong_positions": [],
+      "precision": null,
+      "best": null,
+      "pinned_best": null,
+      "pinned_qualifying": 0,
+      "C1": null,
+      "qualifies": false,
+      "wrong_pick": false,
+      "pinned_status": "SKIPPED_NO_PINS",
+      "removed": [
+        0,
+        0
+      ],
+      "evaluable": true,
+      "hybrid_best": [
+        null,
+        null
+      ],
+      "miss": "search"
+    },
+    "null": {
+      "pins": 0,
+      "freed": 578,
+      "ressolve_texts": 0,
+      "original_counts": [
+        0,
+        0
+      ],
+      "readable": 0,
+      "rule": "abstain",
+      "pick": null,
+      "C1": null,
+      "qualifies": false,
+      "wrong_pick": false,
+      "pinned_status": "SKIPPED_NO_PINS",
+      "removed": [
+        0,
+        0
+      ],
+      "evaluable": true
+    },
+    "fi1": {
+      "pins": 458,
+      "freed": 120,
+      "ressolve_texts": 199,
+      "original_counts": [
+        128,
+        32
+      ],
+      "readable": 223,
+      "rule": "abstain",
+      "pick": null,
+      "correct_pins": 458,
+      "wrong_positions": [],
+      "precision": 1.0,
+      "best": 1019,
+      "pinned_best": 1011,
+      "pinned_qualifying": 6,
+      "C1": null,
+      "qualifies": false,
+      "wrong_pick": false,
+      "pinned_status": "CAPPED",
+      "removed": [
+        0,
+        0
+      ],
+      "evaluable": true,
+      "hybrid_best": [
+        1019,
+        1005
+      ],
+      "miss": "selection"
+    },
+    "en1": {
+      "pins": 478,
+      "freed": 100,
+      "ressolve_texts": 356,
+      "original_counts": [
+        92,
+        3
+      ],
+      "readable": 45,
+      "rule": "R2",
+      "pick": {
+        "rank": 206,
+        "text_sha256": "b49adb51f04018559693b5b132ab0b78e8da35a462f33ebbc3318e1b8121a241",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/lg1522/outputs/en1_pick/pipeline/selected.json",
+          "bytes": 18726,
+          "sha256": "85782bc8216122362d4c1f68cf52ee6b9ee7631f4d6a2dd1cb277c5a5370612d"
+        },
+        "arm": "pinned",
+        "fourgram": -2.1894713941596597,
+        "fivegram": -2.269828761482381,
+        "correct": 1027,
+        "residual_positions": [],
+        "residuals_certified": 0
+      },
+      "correct_pins": 478,
+      "wrong_positions": [],
+      "precision": 1.0,
+      "best": 1027,
+      "pinned_best": 1027,
+      "pinned_qualifying": 25,
+      "C1": {
+        "rank": 206,
+        "text_sha256": "b49adb51f04018559693b5b132ab0b78e8da35a462f33ebbc3318e1b8121a241",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/lg1522/outputs/en1_pick/c1/selected.json",
+          "bytes": 18726,
+          "sha256": "85782bc8216122362d4c1f68cf52ee6b9ee7631f4d6a2dd1cb277c5a5370612d"
+        },
+        "arm": "pinned",
+        "fourgram": -2.1894713941596597,
+        "fivegram": -2.269828761482381,
+        "correct": 1027,
+        "residual_positions": [],
+        "residuals_certified": 0
+      },
+      "qualifies": true,
+      "wrong_pick": false,
+      "pinned_status": "CAPPED",
+      "removed": [
+        0,
+        0
+      ],
+      "evaluable": true,
+      "hybrid_best": [
+        1026,
+        1026
+      ]
+    }
+  },
+  "passes": 1,
+  "wrong_picks": 1,
+  "shuffle_silent": true,
+  "truth_removed": {
+    "en1_removed": {
+      "pins": 478,
+      "freed": 100,
+      "ressolve_texts": 0,
+      "original_counts": [
+        86,
+        1
+      ],
+      "readable": 4,
+      "rule": "shared",
+      "pick": {
+        "rank": 1,
+        "text_sha256": "8af27305c4875ad115ab6cc4e9729c7cbb946dd51b54014eec2974cedbf43806",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/lg1522/outputs/en1_removed_pick/pipeline/selected.json",
+          "bytes": 18726,
+          "sha256": "dac94f61c426a270fe51adc4cc03264c09a587c86937d1cffb44ba148bf92a95"
+        },
+        "arm": "H59",
+        "fourgram": -2.450032337811652,
+        "fivegram": -2.5862255838722104,
+        "correct": 997,
+        "residual_positions": [
+          764,
+          765,
+          766,
+          767,
+          768,
+          769,
+          770,
+          771,
+          772,
+          773,
+          774,
+          775,
+          776,
+          777,
+          779,
+          780,
+          781,
+          783,
+          784,
+          785,
+          786,
+          787,
+          788,
+          789,
+          790,
+          791,
+          792,
+          793,
+          794,
+          1019
+        ],
+        "residuals_certified": 30
+      },
+      "correct_pins": 478,
+      "wrong_positions": [],
+      "precision": 1.0,
+      "best": 1003,
+      "pinned_best": null,
+      "pinned_qualifying": 0,
+      "C1": null,
+      "qualifies": false,
+      "wrong_pick": true,
+      "pinned_status": "CAPPED",
+      "removed": [
+        6,
+        2
+      ],
+      "evaluable": true,
+      "hybrid_best": [
+        1003,
+        997
+      ],
+      "miss": "search"
+    }
+  },
+  "not_run": [],
+  "budget_drops": [],
+  "pushed_seal_commit": "5c124f8be69c7a64074232a06f588be7107dd884",
+  "pushed_removed_seal_commit": "869439122659ded120c6f6b361b556e0a2891f92",
+  "spec": {
+    "path": "results/ljgrade31_1522_20261120/PIPELINE.json",
+    "bytes": 8196,
+    "sha256": "16044a31dccfd949cac7d416035b7af6b3cd19c48f95b44056455c30040fabf1"
+  }
+}
