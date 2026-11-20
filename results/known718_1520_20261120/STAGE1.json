@@ -1,0 +1,145 @@
+{
+  "utc": "2026-11-20T14:24:18.727854+00:00",
+  "awake_seconds": 1210.6293487499934,
+  "remaining_seconds": 13189.37003495905,
+  "free_bytes": 27688960000,
+  "status": "PASS",
+  "cases": {
+    "fresh_en1": {
+      "arms": {
+        "lazy": {
+          "status": "EXHAUSTED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 1,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": 50.38967537495773,
+          "first_certificate_seconds": 50.38945408305153,
+          "complete_sat_models": 619,
+          "partial_replays": 0,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2033483776,
+          "excluded": 0,
+          "conflicts": 1243,
+          "readable": 1,
+          "best_correct": 1027
+        },
+        "eager": {
+          "status": "EXHAUSTED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 1,
+          "first_model_seconds": 68.60613187495619,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 68.682255333988,
+          "complete_sat_models": 1,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2086420480,
+          "excluded": 0,
+          "conflicts": 17669,
+          "readable": 1,
+          "best_correct": 1027
+        }
+      },
+      "C1": {
+        "rank": 1,
+        "text_sha256": "aa12d0083a378c2f1573da723a24ac43922eb879237ff97d2dfa8e6ab1006782",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/k718_1520/outputs/pilot_fresh_en1_selection/C1.json",
+          "bytes": 18143,
+          "sha256": "1c0bccd2b8c43b40f0256962419a3d931ee4fb7a3b5057edc647178286457e9a"
+        },
+        "engines": [
+          "lazy",
+          "eager"
+        ],
+        "fourgram": -2.2041245791252027,
+        "S": -2.075863003394204,
+        "worst_message": -2.7876485848587196,
+        "correct": 1027,
+        "residual_positions": [],
+        "residuals_certified": 0
+      },
+      "C1_rule": "R2",
+      "distinct": 1,
+      "readable": 1,
+      "passed": true,
+      "null_silent": null,
+      "best_correct": 1027,
+      "miss": null
+    },
+    "fresh_fi0": {
+      "arms": {
+        "lazy": {
+          "status": "TEXT_LIMIT",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 400,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": 41.535096082952805,
+          "first_certificate_seconds": 41.53487099998165,
+          "complete_sat_models": 1050,
+          "partial_replays": 4,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2223669248,
+          "excluded": 0,
+          "conflicts": 119789,
+          "readable": 400,
+          "best_correct": 1025
+        },
+        "eager": {
+          "status": "TEXT_LIMIT",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 400,
+          "first_model_seconds": 60.0146087090252,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 60.090117375017144,
+          "complete_sat_models": 400,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 1978449920,
+          "excluded": 0,
+          "conflicts": 109027,
+          "readable": 400,
+          "best_correct": 1027
+        }
+      },
+      "C1": {
+        "rank": 155,
+        "text_sha256": "325e91347138f76da273734b8185044770fe4027a869bd5fdcef234ff6c5420f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/k718_1520/outputs/pilot_fresh_fi0_selection/C1.json",
+          "bytes": 18160,
+          "sha256": "dd590a334bfda0c6cbb78e483d82ffbdf4848b6d4ffc39a0190415f8f9f29a0a"
+        },
+        "engines": [
+          "lazy",
+          "eager"
+        ],
+        "fourgram": -2.1320687468190815,
+        "S": -2.1997669512849263,
+        "worst_message": -2.4712255427943477,
+        "correct": 1025,
+        "residual_positions": [
+          900,
+          904
+        ],
+        "residuals_certified": 2
+      },
+      "C1_rule": "R2",
+      "distinct": 768,
+      "readable": 768,
+      "passed": true,
+      "null_silent": null,
+      "best_correct": 1027,
+      "miss": null
+    }
+  },
+  "c1_passes": 2,
+  "wrong_picks": 0,
+  "null_silent": null
+}
