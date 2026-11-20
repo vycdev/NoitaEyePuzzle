@@ -1,3 +1,21 @@
+## Daily summary — November 20, 2026, step 1529
+
+We revisited two English practice puzzles whose searches returned no possible answers.
+Neither puzzle produced an answer twice at any tested level through revealing forty percent of its hidden letters.
+All three earlier successes produced another answer without extra letters.
+The two failures kept more guesses that differed from the original moves after ten thousand conflicts.
+The hinted and unchanged searches each ran once on the same puzzle and returned nothing.
+
+## Step 1529 · MISSTRACE29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1529-CONTROLS | Check both frozen 29-card engines on small puzzles and on the opened roots. | PASS. Both engines matched ten toys, all 24 planted-key checks were SAT, one legal wrong row was UNSAT, and the archived key replayed nine messages. |
+| 1529-LADDER | Use two oracle samples at each size and compare search traces with hits and a suffix shuffle. | Neither miss met the two-seed rule through 40%. All three hits certified with zero pins, and the shuffle gave no certificates in eight runs below 40%. Both misses showed a higher move disagreement rate than all hits at 10,000 conflicts. |
+| 1529-REMEDY | Apply the frozen first-passing cause rule and grade paired searches with C1. | The opened 391-letter comparison found 0 legal texts with unhinted E+P and 0 with the first hint. The awake-time limit left the full panel incomplete. Wrong C1 picks were 0 for the union and 0 for the remedy. Development only at 391 letters. |
+
+[Report](MISSTRACE29_20261120.md) · [Receipts](../results/misstrace29_1529_20261120/)
+
 ## Daily summary — November 20, 2026, step 1526
 
 We checked how the puzzle program decides whether a possible answer looks readable.
@@ -32560,3 +32578,27 @@ The 13/34 formula gives 393 known letters, but messages 4 and 8 keep the same pr
 | Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
 | --- | ---: | ---: | --- | --- | --- | --- |
 | 2026-11-20 | 1524 | 1 | The frozen 1498 union and 1514 abstention repair can reach 3/4 on 29-card L1249 floor-reader plants at 13/34 known. First verify that every rounded prefix is shorter than at 7/18. | UNCLEAR for recovery. Framing failed at 7/9 strict prefixes despite matching all 393 letters. A strict reduction on all messages permits at most 391. Zero solver children. Shuffle and fresh panel unrun. | No search time spent. Planned 1,200 awake s and 400 texts per union arm, 900 s and 2,000 texts for pinned E+P. | [Report](KNOWN1334_20261120.md) |
+
+
+## Folded lane handoff · step1528
+
+# Step 1528 · KNOWN391F
+
+The sealed 391-letter test recovered both Finnish texts exactly, giving two successes where the gate required three. Both English pools were empty, the matched shuffle yielded no certificate, and the selector made zero wrong picks.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- | --- |
+| 2026-11-20 | 1528 | 1 | Run the sealed 1525 fresh panel at 391 known letters with L1249, 29 cards, supplied floor readers, the 1498 union with C1, and 1514 pins on eligible abstentions. | FRESH FAIL 2/4. FI0 and FI1 each recovered 1,027/1,027 with exact nine-message replay. EN0 and EN1 were search misses. Zero wrong picks and zero shuffle certificates. No abstention had a certificate for pins or a truth-removed view. | 1,200 awake s and 400 texts per union arm. 900 awake s and 2,000 texts for eligible pinned E+P. | [Report](KNOWN391F_20261120.md) |
+
+
+## Folded lane handoff · step1527
+
+## Step 1527 · SCALE31
+
+Readable synthetic text appeared. The unbranched runs found certificates on 1 of four 31-card practice texts, and no longer job was requested.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1527-CHECK / Tier 1 | E+P preserves the planted keys and excludes legal wrong moves that pass the opening. | Round trip and wrong-row test at 29–31 cards, then reproduce an archived FI1 certificate. | CONTROL PASS · 27 message replays and three wrong-row rejections. Archived FI1 hash matched. |
+| 1527-UNBRANCHED / Tier 1 | Giving each original miss a longer uninterrupted root search can yield a full certificate. | Unbranched E+P on 31-card EN0 and FI0 for 2,400 seconds each. | CAPPED · EN0 > 2,400 s, 0 certificates, 0 complete models, C1 abstained. FI0 > 2,400 s, 0 certificates, 0 complete models, C1 abstained. |
+| 1527-SCALE / Tier 1 | Timing on matched texts will support a longer job if the 31-card median is below six hours or Stage 1 certifies. | Measure time to first certificate with unchanged E+P and C1, 1,200 seconds per 29/30-card case and 2,400 per 31-card case. | Certificate rates 3/4, 2/4, 1/4. The median of 3 directly measured same-text steps was 3.60× per card, with a range of 2.16–3.90×. Including the capped steps, the median is compatible with 2.88× and higher. The 31-card shuffle yielded 0 replayed texts, 0 above the readability floor, and C1 abstained. No long job requested. |

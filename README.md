@@ -1,5 +1,7 @@
 # Noita Eye Messages
 
+**MISSTRACE29, step 1529.** Neither English miss repeated a certificate through 40% oracle pins. Both misses had higher move disagreement rates than the hits at 10,000 conflicts. The first phase hint and unhinted comparator both returned zero certificates at 391 known letters. [Report](notes/MISSTRACE29_20261120.md)
+
 **SELFLOOR, step 1526.** The best held-out readability floors accepted 5/64 English and 6/64 Finnish positives with zero negative accepts. The replacement stopped at calibration. [Report](notes/SELFLOOR_20261120.md)
 
 **PROOFSEL, step 1474.** The selector checks for legal texts more than 20 letters from a candidate when C1 abstains. [Report](notes/PROOFSEL_20261119.md)
@@ -64,6 +66,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-20 / 1529|L1249, 29 cards, floor readers|391/1,027|Development only. Opened EN0 produced 0 certificates in unhinted E+P and the first hinted E+P arm. Remaining pairs unrun.|1,200 s per E+P arm|
 |2026-11-19 / 1474|Arm A with C1-P, L1249, 29 cards, supplied F readers|7/16 (449/1,027)|Fresh 4/4 C1-P and 4/4 C1, clean shuffle|1,200 s frontier and 600 s per proof|
 |2026-11-19 / 1458|L1249, names unknown, readers from family F, 29 cards|7/16 (449/1,027)|4/4 opened and 0/2 in-family, clean controls|1,200 s per case|
 |2026-11-19 / 1455|L1249, names and readers unknown, 29 cards|7/16 (449/1,027)|0/2 pilot certificates, C1 abstained twice, no full reader layout|600 s per pilot|
