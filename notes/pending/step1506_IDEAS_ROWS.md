@@ -1,6 +1,6 @@
 # Step 1506 · READERSOFF25B
 
-Readable synthetic text appeared in 4 cases. Development 3/4, fresh packets sealed for handoff.
+Readable synthetic text appeared in all four development pools. C1 passed on three plants and abstained on the shuffle, and four fresh plants plus their shuffle are sealed for handoff.
 
 | Idea | Expected observation and test | Tier 1 outcome |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 # READERSOFF25B · Step 1506 · November 20, 2026
 
-**Readable synthetic text appeared in 4 cases. Development 3/4, fresh packets sealed for handoff.**
+**Readable synthetic text appeared in all four development pools. C1 passed on three plants, and the fresh packets are sealed for handoff.**
 
 | Date | Step | Solver | Version | Known letters | Budget per engine and survivor |
 | --- | ---: | --- | --- | --- | ---: |
@@ -22,9 +22,11 @@ The floor-reader grader initially tried to parse a withheld-layout JSON packet a
 | FI1 | floor-03-rev | 13 / 996 / CAPPED | 57 / 1027 / CAPPED | guarded R0 (eager) / 1027 |
 | Shuffle | floor-02-rev | 0 / — / CAPPED | 0 / — / UNSAT | Abstain / — |
 
-3/4 passed, with 18 residual differences certified by legal exact nine-message replay. Wrong-layout picks 0. The shuffle was silent. FI0 missed because the pool contained a qualifying text and C1 did not select it. [DEV_GRADE](../results/readersoff25b_1506_20261120/DEV_GRADE.json)
+3/4 passed, with 18 residual differences certified by legal exact nine-message replay. C1 selected zero wrong layouts. The shuffle was silent. FI0 missed because the pool contained a qualifying text and C1 did not select it. [DEV_GRADE](../results/readersoff25b_1506_20261120/DEV_GRADE.json)
 
-Fresh preparation began with 130.2 measured minutes left. The four packets and matched shuffle were committed for the one-command handoff. [FRESH_INPUT_SEAL](../results/readersoff25b_1506_20261120/FRESH_INPUT_SEAL.json)
+Fresh preparation began with 130.2 measured minutes left. The four packets and matched shuffle were committed for the one-command handoff. Fresh survivor counts and recovery grades await that run. [Input seal](../results/readersoff25b_1506_20261120/FRESH_INPUT_SEAL.json) · [Handoff](../results/readersoff25b_1506_20261120/FRESH_HANDOFF.md)
+
+The public-source audit verified two unused Project Gutenberg works and two unused Finnish works from Kielipankki’s public-domain collection. The first audit hit its nine-minute limit. The retry used a longer audit-only timeout and completed before packet generation. [Source audit](../results/readersoff25b_1506_20261120/FRESH_SOURCES.json) · [Audit retry](../results/readersoff25b_1506_20261120/FRESH_SOURCE_RETRY.json) · [Kielipankki collection](https://www.kielipankki.fi/corpora/nlfcl/)
 
 The run started at 2026-11-20T08:12:19Z with 32.27 GiB free. At 137.1 measured minutes, 190 children were reaped and peak RSS was 3.23 GiB. The run used synthetic data only. [CLOSEOUT](../results/readersoff25b_1506_20261120/CLOSEOUT.json)
 
