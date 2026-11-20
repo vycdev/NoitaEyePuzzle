@@ -123,8 +123,30 @@ def probe(label, fraction, seed, mode, trace=False):
     eager.solve(case, root, dest, deadline, 1, started, invoked, "E+P")
 
 
+def remedy(packet, root, cap, language, kind, variable_class, variant):
+    from mt1529_hints import apply_cube, set_hints
+
+    prior_build = eager.build
+
+    def build(solver, *args):
+        encoding = prior_build(solver, *args)
+        if encoding.names is None:
+            return encoding
+        if kind == "C":
+            set_hints(encoding, language, variable_class, int(variant))
+        else:
+            assert kind == "B"
+            apply_cube(encoding, language, int(variant))
+        return encoding
+
+    eager.build = build
+    eager.solve(eager.load_case(packet), read(root), dest, deadline, int(cap), started, invoked, "E+P")
+
+
 if action in ("probe", "trace"):
     probe(*arguments, trace=action == "trace")
+elif action == "remedy":
+    remedy(*arguments)
 elif action == "toys":
     write(dest, checks.toy_panel(dest))
 elif action == "plant":

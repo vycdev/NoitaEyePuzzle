@@ -2,10 +2,9 @@
 from collections import Counter
 from dataclasses import replace
 from pathlib import Path
-import shutil
 
 import kn25_1493_fresh as sampler
-from ds1484_packets import decrypt, replay
+from ds1484_packets import replay
 from lb1394_common import LENGTHS, READERS
 from mt1529_common import (
     LANE2, OUT, ROOT, WORK, batch, checkpoint, copied, git, outputs, pin, read,

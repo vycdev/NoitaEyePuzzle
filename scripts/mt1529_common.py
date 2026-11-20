@@ -3,7 +3,6 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
-import sys
 
 import kn25_1493_watch as watch
 from lb1394_common import awake, utc
@@ -83,4 +82,4 @@ def outputs(name):
 
 def run_worker(action, name, cap, *arguments):
     return job(name, cap, lambda began: [SCRIPTS / "mt1529_worker.py", action, outputs(name),
-                                           began, began + cap, *arguments], solver=True)
+                                           began, began + cap - .8, *arguments], solver=True)
