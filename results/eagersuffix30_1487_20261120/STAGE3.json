@@ -1,0 +1,476 @@
+{
+  "utc": "2026-11-20T01:25:47.665966+00:00",
+  "awake_seconds": 7255.626798792044,
+  "remaining_seconds": 7144.372784832958,
+  "free_bytes": 53248000000,
+  "status": "PASS",
+  "arm": "E+P",
+  "cases": {
+    "en0": {
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_en0.json",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_en0.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/gate_en0.json",
+          "660259.903010833",
+          "400",
+          "659060.703010833",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T00:55:46.216875+00:00",
+        "free_bytes_before": 51200000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 504.3288750000065,
+        "watchdog": null,
+        "peak_rss_bytes": 2360246272,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 473.75487899999996,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_en0.rss.json",
+          "bytes": 23381,
+          "sha256": "fe989327db595d5ed1d72a566dbd04bd45fc1088d947e627d4ca82c9cc3e2e56"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_en0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_en0.json",
+        "bytes": 12143866,
+        "sha256": "e4e3b98b7f29c4e563a7fb383073eb8973b872b54ee43418b7202388509ed40e"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": 105.09877895796672,
+      "first_model_seconds": 105.01412329194136,
+      "models": 400,
+      "replay_rejections": 0,
+      "certificates": 400,
+      "best_correct": 998,
+      "C1": null,
+      "readable": 400,
+      "pass_98": false,
+      "null_clean": null,
+      "conflicts": 211844,
+      "conflict_rate": 446.10181282728706,
+      "peak_rss_bytes": 2360246272,
+      "initial_rss_bytes": 783663104,
+      "initial_cnf": {
+        "variables": 571524,
+        "clauses": 4551453,
+        "literals": 13630678
+      },
+      "final_cnf": {
+        "variables": 571524,
+        "clauses": 4551852,
+        "literals": 13861300
+      },
+      "topology": {
+        "prefix_decks": 414,
+        "prefix_states": 437,
+        "prefix_links": 413,
+        "compact_direct_links": 28,
+        "compact_swap_links": 963,
+        "emissions": 1023,
+        "suffix_links": 578,
+        "mux_routes": 569,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 445,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1477,
+        "w4r_two_step_anchors": 42,
+        "text_blocking_clauses": 399,
+        "deferred_match_literals": 0
+      },
+      "build_seconds": 26.421114665921777,
+      "search_seconds": 474.8781419590814
+    },
+    "en1": {
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_en1.json",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_en1.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/gate_en1.json",
+          "660764.238153958",
+          "400",
+          "659565.038153958",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T01:04:10.554422+00:00",
+        "free_bytes_before": 53248000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.5911921249935,
+        "watchdog": null,
+        "peak_rss_bytes": 2440773632,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1188.174934,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_en1.rss.json",
+          "bytes": 55535,
+          "sha256": "77a1aaa1b69d4f0016e27490f7ef54f6d2668d14e4e485ae66b25539d60d612d"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_en1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_en1.json",
+        "bytes": 3521892,
+        "sha256": "7e1dcdc3900d88fee494f657d744c006d1a7be30d4ae4f9c3794423a9083412d"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": 238.900703332969,
+      "first_model_seconds": 238.8189175419975,
+      "models": 116,
+      "replay_rejections": 0,
+      "certificates": 116,
+      "best_correct": 1027,
+      "C1": {
+        "sha256": "e5be892470ddb1182d24f36a05a9bef91708ad97a429b656d957a2c50740c778",
+        "old4": -1.5172782802719853,
+        "S": -1.2631456788732804,
+        "worst_message": -1.9091728671430581,
+        "worst_message_floor": -3.6062936532422634,
+        "exact_messages": 9,
+        "equivalent": true,
+        "residual_positions": [],
+        "correct": 1027
+      },
+      "readable": 8,
+      "pass_98": true,
+      "null_clean": null,
+      "conflicts": 652801,
+      "conflict_rate": 553.4413117227564,
+      "peak_rss_bytes": 2440773632,
+      "initial_rss_bytes": 784302080,
+      "initial_cnf": {
+        "variables": 578850,
+        "clauses": 4617703,
+        "literals": 13828340
+      },
+      "final_cnf": {
+        "variables": 578850,
+        "clauses": 4617819,
+        "literals": 13895388
+      },
+      "topology": {
+        "prefix_decks": 408,
+        "prefix_states": 440,
+        "prefix_links": 407,
+        "compact_swap_links": 984,
+        "emissions": 1026,
+        "suffix_links": 577,
+        "mux_routes": 569,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 448,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1376,
+        "w4r_two_step_anchors": 64,
+        "text_blocking_clauses": 116,
+        "deferred_match_literals": 0
+      },
+      "build_seconds": 18.19210791704245,
+      "search_seconds": 1179.530667791958
+    },
+    "fi0": {
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_fi0.json",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_fi0.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/gate_fi0.json",
+          "660375.6671123749",
+          "400",
+          "659176.467112375",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T00:57:41.981592+00:00",
+        "free_bytes_before": 51200000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 465.7531365000177,
+        "watchdog": null,
+        "peak_rss_bytes": 1815674880,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 452.97578899999996,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_fi0.rss.json",
+          "bytes": 21526,
+          "sha256": "db420084c531b53d122d7fe1691499b751ac5b9706b113bd80a9882e24c6968f"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_fi0.json",
+        "bytes": 12134342,
+        "sha256": "4b9f353c81d97a17428bdb252167dbfaf0b753474e41879363a32823b40b6e33"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": 42.581473333062604,
+      "first_model_seconds": 42.508552583050914,
+      "models": 400,
+      "replay_rejections": 0,
+      "certificates": 400,
+      "best_correct": 1027,
+      "C1": {
+        "sha256": "83852c21395e306bf01cfa5c16455728dc19cf3c948d4cfd3088e1dcc488fa8f",
+        "old4": -1.887735555938822,
+        "S": -1.5765426101063087,
+        "worst_message": -2.0822824939326634,
+        "worst_message_floor": -3.248516788056288,
+        "exact_messages": 9,
+        "equivalent": true,
+        "residual_positions": [],
+        "correct": 1027
+      },
+      "readable": 400,
+      "pass_98": true,
+      "null_clean": null,
+      "conflicts": 493850,
+      "conflict_rate": 1111.2993704425835,
+      "peak_rss_bytes": 1815674880,
+      "initial_rss_bytes": 740392960,
+      "initial_cnf": {
+        "variables": 535622,
+        "clauses": 4206463,
+        "literals": 12535866
+      },
+      "final_cnf": {
+        "variables": 535622,
+        "clauses": 4206862,
+        "literals": 12766488
+      },
+      "topology": {
+        "prefix_decks": 328,
+        "prefix_states": 438,
+        "prefix_links": 327,
+        "compact_direct_links": 42,
+        "compact_swap_links": 861,
+        "emissions": 1024,
+        "suffix_links": 576,
+        "mux_routes": 569,
+        "collapsed_suffix_links": 2,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 446,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1342,
+        "w4r_two_step_anchors": 21,
+        "text_blocking_clauses": 399,
+        "deferred_match_literals": 0
+      },
+      "build_seconds": 18.786543332971632,
+      "search_seconds": 444.3897055420093
+    },
+    "fi1": {
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_fi1.json",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_fi1.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/gate_fi1.json",
+          "660841.425321916",
+          "400",
+          "659642.225321916",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T01:05:27.742023+00:00",
+        "free_bytes_before": 53248000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.6067177499644,
+        "watchdog": null,
+        "peak_rss_bytes": 1956052992,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1188.498781,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_fi1.rss.json",
+          "bytes": 55585,
+          "sha256": "04be21650fd50440b1e320f639a156fbefd5d9a29b3b3b7c821d7688b757d997"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_fi1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_fi1.json",
+        "bytes": 6707897,
+        "sha256": "d2210aee411be3edff492a1346e750cbd4898fd5b20de54c04f387c716688695"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": 46.24154504190665,
+      "first_model_seconds": 46.16898362489883,
+      "models": 221,
+      "replay_rejections": 0,
+      "certificates": 221,
+      "best_correct": 1027,
+      "C1": {
+        "sha256": "cff49eb1f2b60ec2f11b2d8f46d41d7bc552b0131fb532106700db144df9abba",
+        "old4": -1.9777820201319463,
+        "S": -1.713359624102564,
+        "worst_message": -2.504712354587332,
+        "worst_message_floor": -3.248516788056288,
+        "exact_messages": 9,
+        "equivalent": true,
+        "residual_positions": [],
+        "correct": 1027
+      },
+      "readable": 89,
+      "pass_98": true,
+      "null_clean": null,
+      "conflicts": 443807,
+      "conflict_rate": 375.55050179481066,
+      "peak_rss_bytes": 1956052992,
+      "initial_rss_bytes": 612876288,
+      "initial_cnf": {
+        "variables": 516589,
+        "clauses": 4062062,
+        "literals": 12085412
+      },
+      "final_cnf": {
+        "variables": 516589,
+        "clauses": 4062283,
+        "literals": 12213150
+      },
+      "topology": {
+        "prefix_decks": 277,
+        "prefix_states": 439,
+        "prefix_links": 276,
+        "compact_swap_links": 848,
+        "emissions": 1025,
+        "collapsed_suffix_links": 6,
+        "mux_routes": 569,
+        "suffix_links": 572,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 447,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1241,
+        "w4r_two_step_anchors": 50,
+        "text_blocking_clauses": 221,
+        "deferred_match_literals": 0
+      },
+      "build_seconds": 15.824361125007272,
+      "search_seconds": 1181.750517916982
+    },
+    "null": {
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_null.json",
+          "results/eagersuffix30_1487_20261120/generated/inputs/gate_null.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/gate_null.json",
+          "660259.894752541",
+          "400",
+          "659060.694752541",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T00:55:46.208496+00:00",
+        "free_bytes_before": 51200000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 115.76674679201096,
+        "watchdog": null,
+        "peak_rss_bytes": 2289582080,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 97.094849,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_null.rss.json",
+          "bytes": 5287,
+          "sha256": "adff20ee3ff13450403913844d584332f49d1453a3a16f66e84b24ff6d5e3d9f"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_null.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/gate_null.json",
+        "bytes": 3807,
+        "sha256": "7b9f511c50584478882be9272e63109b332dc4974b354f3e9ec5991e2d346ee6"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": null,
+      "first_model_seconds": null,
+      "models": 0,
+      "replay_rejections": 0,
+      "certificates": 0,
+      "best_correct": null,
+      "C1": null,
+      "readable": 0,
+      "pass_98": false,
+      "null_clean": true,
+      "conflicts": 23348,
+      "conflict_rate": 267.10394406329493,
+      "peak_rss_bytes": 2289582080,
+      "initial_rss_bytes": 783613952,
+      "initial_cnf": {
+        "variables": 571524,
+        "clauses": 4551453,
+        "literals": 13630678
+      },
+      "final_cnf": {
+        "variables": 571524,
+        "clauses": 4551453,
+        "literals": 13630678
+      },
+      "topology": {
+        "prefix_decks": 414,
+        "prefix_states": 437,
+        "prefix_links": 413,
+        "compact_direct_links": 28,
+        "compact_swap_links": 963,
+        "emissions": 1023,
+        "suffix_links": 578,
+        "mux_routes": 569,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 445,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1477,
+        "w4r_two_step_anchors": 42
+      },
+      "build_seconds": 26.141315041924827,
+      "search_seconds": 87.41166320804041
+    }
+  },
+  "pass_count": 3,
+  "null_clean": true,
+  "outputs": {
+    "path": "results/eagersuffix30_1487_20261120/GATE_OUTPUTS.json",
+    "bytes": 7863,
+    "sha256": "5232dcfd0d48218d3e57936e3dc551b56fa526e592eae3936a744decef20b9e2"
+  }
+}

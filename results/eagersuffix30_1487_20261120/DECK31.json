@@ -1,0 +1,194 @@
+{
+  "utc": "2026-11-20T01:46:21.177304+00:00",
+  "awake_seconds": 8489.12926795904,
+  "remaining_seconds": 5910.870726833004,
+  "free_bytes": 53248000000,
+  "status": "CERTIFIED",
+  "arm": "E+P",
+  "cases": {
+    "en1": {
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "results/eagersuffix30_1487_20261120/generated/inputs/deck31_en1.json",
+          "results/eagersuffix30_1487_20261120/generated/inputs/deck31_en1.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/deck31_en1.json",
+          "662094.622826666",
+          "400",
+          "660895.422826666",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T01:26:20.946338+00:00",
+        "free_bytes_before": 53248000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.3677331249928,
+        "watchdog": null,
+        "peak_rss_bytes": 2415837184,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1146.395517,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/deck31_en1.rss.json",
+          "bytes": 55601,
+          "sha256": "76b361b6441690a998968be96fa4f139891c36a54135f6cb83ba3a14279bcdf5"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/deck31_en1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/deck31_en1.json",
+        "bytes": 1885375,
+        "sha256": "52ff092de24e6a2e15d6c677ab5321cbcfd1fa6c9093e63c637c184a8fc81aa6"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": 910.5061518750153,
+      "first_model_seconds": 910.4222433749819,
+      "models": 61,
+      "replay_rejections": 0,
+      "certificates": 61,
+      "best_correct": 1026,
+      "C1": {
+        "sha256": "6fafb22c7f2d605ee843ecb35e93dedfd96b65b096b86dd05d7055aa8f2c7623",
+        "old4": -2.226014271030958,
+        "S": -2.3210884254139033,
+        "worst_message": -2.707184026063471,
+        "worst_message_floor": -3.6062936532422634,
+        "exact_messages": 9,
+        "equivalent": true,
+        "residual_positions": [
+          1019
+        ],
+        "correct": 1026
+      },
+      "readable": 8,
+      "pass_98": true,
+      "null_clean": null,
+      "conflicts": 669463,
+      "conflict_rate": 567.6001245013056,
+      "peak_rss_bytes": 2415837184,
+      "initial_rss_bytes": 778076160,
+      "initial_cnf": {
+        "variables": 571232,
+        "clauses": 4471848,
+        "literals": 13338383
+      },
+      "final_cnf": {
+        "variables": 571232,
+        "clauses": 4471909,
+        "literals": 13373641
+      },
+      "topology": {
+        "prefix_decks": 317,
+        "prefix_states": 332,
+        "prefix_links": 316,
+        "compact_swap_links": 880,
+        "compact_direct_links": 14,
+        "emissions": 918,
+        "suffix_links": 578,
+        "mux_routes": 569,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1045,
+        "w4r_two_step_anchors": 24,
+        "text_blocking_clauses": 61,
+        "deferred_match_literals": 0
+      },
+      "build_seconds": 18.011987833073363,
+      "search_seconds": 1179.4623910419177
+    },
+    "fi0": {
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "results/eagersuffix30_1487_20261120/generated/inputs/deck31_fi0.json",
+          "results/eagersuffix30_1487_20261120/generated/inputs/deck31_fi0.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/deck31_fi0.json",
+          "662094.628872208",
+          "400",
+          "660895.428872208",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T01:26:20.952557+00:00",
+        "free_bytes_before": 53248000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.374016958056,
+        "watchdog": null,
+        "peak_rss_bytes": 2150678528,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1146.4603670000001,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/deck31_fi0.rss.json",
+          "bytes": 55229,
+          "sha256": "519ee741dc1bd272e801b515b4caeba763bd08a33e6f4c463308c65a4743c743"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/deck31_fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/deck31_fi0.json",
+        "bytes": 5082,
+        "sha256": "e46fe64831cc9fdaa3ebf215edfe8011a52af0cf95dfc213e66a149629b0b3ad"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": null,
+      "first_model_seconds": null,
+      "models": 0,
+      "replay_rejections": 0,
+      "certificates": 0,
+      "best_correct": null,
+      "C1": null,
+      "readable": 0,
+      "pass_98": false,
+      "null_clean": null,
+      "conflicts": 796622,
+      "conflict_rate": 674.853548085193,
+      "peak_rss_bytes": 2150678528,
+      "initial_rss_bytes": 747143168,
+      "initial_cnf": {
+        "variables": 549204,
+        "clauses": 4224604,
+        "literals": 12544906
+      },
+      "final_cnf": {
+        "variables": 549204,
+        "clauses": 4224604,
+        "literals": 12544906
+      },
+      "topology": {
+        "prefix_decks": 274,
+        "prefix_states": 332,
+        "prefix_links": 273,
+        "compact_swap_links": 796,
+        "compact_direct_links": 51,
+        "emissions": 918,
+        "collapsed_suffix_links": 4,
+        "mux_routes": 569,
+        "suffix_links": 574,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1061,
+        "w4r_two_step_anchors": 35
+      },
+      "build_seconds": 17.11486974998843,
+      "search_seconds": 1180.436855167034
+    }
+  },
+  "long_job_eligible": true
+}
