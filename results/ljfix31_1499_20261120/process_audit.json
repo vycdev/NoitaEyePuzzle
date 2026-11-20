@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-20T05:30:09.493446+00:00",
+  "modules_reviewed": 67,
+  "unrelated_process_group_helpers": [
+    "bx1415_run.py",
+    "cf1453_watch.py",
+    "cl1466_watch.py",
+    "cn1420_run.py",
+    "ds1484_watch.py",
+    "es1487_watch.py"
+  ],
+  "resume_process_path": "es1487_long.py --resume -> lj1499_watch.Child -> es1487_long.py --solve-shard",
+  "shard_execution": "Repeated in-process PySAT Cadical300 build, propagation and solve_limited; no Python process launch. Native fork/exec/popen call sites in CaDiCaL 300 are file-pipe helpers, which this solve path does not use. Numerical thread limits are set to one before the shard starts.",
+  "unrelated_helpers": "Legacy watchdogs and native-tool wrappers remain imported for other entry points and are not invoked by --resume or --solve-shard.",
+  "pinned_protocol_sha256": "4c0565fec98023a04c53fa8eba3a3f175748e2cd0db43f5a1b20e91f01a8fce6",
+  "frozen_sources_and_C1": [
+    {
+      "path": "scripts/es1487_long.py",
+      "verified_against": "55efd8e7d4912ca5e206c4b9dcfea747519592e5"
+    },
+    {
+      "path": "scripts/es1487_engine.py",
+      "verified_against": "working tree"
+    },
+    {
+      "path": "scripts/es1487_watch.py",
+      "verified_against": "working tree"
+    },
+    {
+      "path": "results/deckclause_1483_20261119/PINS.json",
+      "verified_against": "working tree"
+    }
+  ],
+  "branch_count": 149,
+  "total_branch_cap_seconds": 143699,
+  "maximum_branch_seconds": 991,
+  "per_case_seconds": 28800,
+  "launch_reserve_seconds": 180,
+  "both_cases_and_tasks_preserved": true
+}

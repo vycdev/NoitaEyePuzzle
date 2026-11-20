@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "start": {
+    "utc": "2026-11-20T05:31:50.301974+00:00",
+    "elapsed_awake_seconds": 420.29964555
+  },
+  "retained_finished": [
+    "en0_00",
+    "en1_00",
+    "fi0_00",
+    "fi1_00"
+  ],
+  "finished_files_unchanged": 16,
+  "protocol_sha256": "4c0565fec98023a04c53fa8eba3a3f175748e2cd0db43f5a1b20e91f01a8fce6",
+  "recovered_crash_attempts": {
+    "null_00": {
+      "job": "long_null_00_00",
+      "started": 664282.734279333,
+      "seconds": 958.0,
+      "elapsed_at_checkpoint": 954.4048024580115,
+      "charged": 958.0,
+      "status": "interrupted_before_timing"
+    },
+    "en0_02": {
+      "job": "long_en0_02_00",
+      "started": 664833.209019208,
+      "seconds": 958.0,
+      "elapsed_at_checkpoint": 958.0,
+      "charged": 958.0,
+      "status": "interrupted_before_timing"
+    }
+  },
+  "first_interrupt": {
+    "pid": 20439,
+    "pid_probe": "ProcessLookupError",
+    "runner_pid": 20436,
+    "runner_exit": 75,
+    "elapsed_awake_seconds": 126.20569962495938,
+    "before_signal_progress": "b9dc24f0791f2b7feb38d7a57e7ce5a988ff03d80830a2eee54c0919b82c90cc",
+    "branch": "en1_01",
+    "attempt": {
+      "job": "long_en1_01_00",
+      "started": 675626.207567708,
+      "seconds": 958.0,
+      "elapsed_at_checkpoint": 121.24170541705098,
+      "charged": 125.27579174994025,
+      "status": "interrupted_reaped"
+    }
+  },
+  "restart": {
+    "pid": 20524,
+    "pid_probe": "ProcessLookupError",
+    "runner_pid": 20520,
+    "runner_exit": 75,
+    "elapsed_awake_seconds": 30.84750170900952,
+    "before_signal_progress": "2cfeaf8903b891b8ee2bf760f741684256479e9b8674fb4f7881df7900ec6541",
+    "branch": "en1_01",
+    "attempt": {
+      "job": "long_en1_01_01",
+      "started": 675752.477727458,
+      "seconds": 832.7242082500597,
+      "elapsed_at_checkpoint": 20.14035037497524,
+      "charged": 29.97154950001277,
+      "status": "interrupted_reaped"
+    }
+  },
+  "progress_checkpoints": {
+    "initial": "3d2c194aec8024bb1287c3b770a6aed61d36347699f58fe002eecdde34f1937e",
+    "after_first_interrupt": "8436291a28be7413e924314cfa03960023b2c7adfadf0a44a9b0a67eb3c2c7a0",
+    "after_second_interrupt": "1f35705e3ab1626dea8d0885678ff80fed604f822bfa03d2027aee28e90eb87e"
+  },
+  "new_solver_snapshots": 2,
+  "new_certificates": 0,
+  "readable_certificates": 0,
+  "end": {
+    "utc": "2026-11-20T05:34:28.498348+00:00",
+    "elapsed_awake_seconds": 578.495081925
+  },
+  "scratch_removed": true,
+  "preserved_manifest_unchanged": true
+}

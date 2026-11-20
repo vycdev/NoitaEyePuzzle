@@ -1,0 +1,62 @@
+{
+  "start_utc": "2026-11-20T05:24:50Z",
+  "free_disk_start_kib": 42000000,
+  "time_limit_awake_seconds": 7200,
+  "stage": "0",
+  "finished_utc": "2026-11-20T05:25:12.773215+00:00",
+  "elapsed_awake_seconds": 22.77354705,
+  "source": "/Users/vycdev/code/NoitaEyePuzzle-longjob-eagersuffix30_1487_20261120/results/eagersuffix30_1487_20261120/generated",
+  "destination": "results/eagersuffix30_1487_20261120/generated",
+  "previous_lane_copy": "generated/lj1499/lane3-generated-before-preservation",
+  "source_manifest": {
+    "files": 281,
+    "bytes": 78381397,
+    "progress_sha256": "3d2c194aec8024bb1287c3b770a6aed61d36347699f58fe002eecdde34f1937e",
+    "manifest_sha256": "ddb56276466ab82fb8332d42f651b05196c4ad732c88b3ac2083e08bca34c8f3"
+  },
+  "destination_manifest": {
+    "files": 281,
+    "bytes": 78381397,
+    "progress_sha256": "3d2c194aec8024bb1287c3b770a6aed61d36347699f58fe002eecdde34f1937e",
+    "manifest_sha256": "ddb56276466ab82fb8332d42f651b05196c4ad732c88b3ac2083e08bca34c8f3"
+  },
+  "matched": true,
+  "crash_traceback": [
+    "Traceback (most recent call last):",
+    "  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-eagersuffix30_1487_20261120/scripts/es1487_long.py\", line 351, in <module>",
+    "    sys.exit(runtime(command == \"--test-driver\"))",
+    "             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-eagersuffix30_1487_20261120/scripts/es1487_long.py\", line 290, in runtime",
+    "    runner.run()",
+    "  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-eagersuffix30_1487_20261120/scripts/es1487_long.py\", line 214, in run",
+    "    child.stop()",
+    "  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-eagersuffix30_1487_20261120/scripts/es1487_watch.py\", line 153, in stop",
+    "    terminate(self.proc)",
+    "  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-eagersuffix30_1487_20261120/scripts/es1487_watch.py\", line 91, in terminate",
+    "    os.killpg(process.pid, signal.SIGKILL)",
+    "PermissionError: [Errno 1] Operation not permitted",
+    "--- end 2026-11-20T02:38:52Z rc=1 state=failed"
+  ],
+  "start_records": {
+    "results/eagersuffix30_1487_20261120/generated/start.json": {
+      "utc": "2026-11-19T23:24:52+00:00",
+      "awake_ns": 653606517336916,
+      "sample_utc": "2026-11-19T23:25:15.391970+00:00",
+      "free_bytes_floor_at_start": 51609600000,
+      "free_bytes_at_checkpoint": 51609600000,
+      "awake_cap_seconds": 14400,
+      "worker_slots": 2,
+      "clock": "CLOCK_UPTIME_RAW, initial whole-second UTC translated at paired sample"
+    },
+    "results/eagersuffix30_1487_20261120/start.json": {
+      "utc": "2026-11-19T23:24:52+00:00",
+      "awake_ns": 653606517336916,
+      "sample_utc": "2026-11-19T23:25:15.391970+00:00",
+      "free_bytes_floor_at_start": 51609600000,
+      "free_bytes_at_checkpoint": 51609600000,
+      "awake_cap_seconds": 14400,
+      "worker_slots": 2,
+      "clock": "CLOCK_UPTIME_RAW, initial whole-second UTC translated at paired sample"
+    }
+  }
+}

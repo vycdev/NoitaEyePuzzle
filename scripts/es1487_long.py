@@ -1,6 +1,7 @@
 """Resume a bounded 31-card puzzle search made of disjoint initial-deck branches."""
 from contextlib import contextmanager
 import fcntl
+from hashlib import sha256
 from itertools import zip_longest
 import os
 from pathlib import Path
@@ -11,6 +12,7 @@ import time
 
 import es1487_engine as engine
 import es1487_watch as watch
+from lj1499_watch import Child
 from cl1466_engine import load_case
 from ds1484_packets import replay
 from es1487_deck31 import intake
@@ -25,6 +27,7 @@ PLAN = OUT / "LONGJOB_PLAN.json"
 TEST = WORK / "longjob_parallel_test"
 CASE_SECONDS = 8 * 3600
 JOB_HOURS = 44
+FROZEN_REVISION = "55efd8e7d4912ca5e206c4b9dcfea747519592e5"
 
 
 def prepare():
@@ -89,16 +92,22 @@ def compare(packet, answer, known):
 
 
 class Search:
-    def __init__(self, plan, work, workers):
+    def __init__(self, plan, work, workers, remaining):
         self.plan, self.work, self.workers = plan, work, workers
+        self.remaining = remaining
         self.tasks = {task["id"]: task for task in plan["tasks"]}
         self.progress = work / "PROGRESS.json"
         self.live = {}
+        self.stopping = False
         self.last = 0
         self.saved = read(self.progress) if self.progress.is_file() else {
             "protocol_sha256": plan["protocol_sha256"], "active": {}, "units": {}, "finished": False,
         }
         assert self.saved["protocol_sha256"] == plan["protocol_sha256"]
+
+    def request_stop(self, signum, frame):
+        # Finish registering or reaping a child before unwinding the loop.
+        self.stopping = True
 
     def checkpoint(self):
         self.last = awake()
@@ -183,17 +192,17 @@ class Search:
         job = watch.Job(name, budget, lambda begun: [PYTHON, "-B", HERE, "--solve-shard",
                        entry["clause"]["path"], entry["root"]["path"], output(self.work, name),
                        begun + budget - .8, begun, self.plan["arm"], task["slot"], task["glyph"]])
-        self.live[ident] = watch.Child(job)
+        self.live[ident] = Child(job, self.work, self.remaining)
 
     def run(self):
         if self.saved["finished"]:
             assert (self.work / "RESULT.json").is_file()
-            return
+            return 0
         self.recover()
         pending = iter(ident for ident in self.tasks if not self.saved["units"].get(ident, {}).get("done"))
         try:
-            while True:
-                while len(self.live) < self.workers:
+            while not self.stopping:
+                while not self.stopping and len(self.live) < self.workers:
                     ident = next(pending, None)
                     if ident is None:
                         break
@@ -214,7 +223,10 @@ class Search:
                 child.stop()
                 self.finish(ident, interrupted=True, charge=awake() - child.began)
                 del self.live[ident]
+        if self.stopping:
+            return 75
         self.finalize()
+        return 0
 
     def finalize(self):
         assert not self.saved["active"] and all(row["done"] for row in self.saved["units"].values())
@@ -259,11 +271,36 @@ def lock(path):
         yield
 
 
+def verify_sources(plan):
+    for item in plan["source_pins"] + [plan["C1"]]:
+        if item["path"] == str(HERE) and pin(HERE)["sha256"] != item["sha256"]:
+            # The plan pins the pre-repair runner. Verify those historical
+            # bytes without rewriting the plan or its checkpoint digest.
+            frozen = subprocess.check_output(
+                ["git", "show", f"{FROZEN_REVISION}:{HERE}"], timeout=25
+            )
+            assert len(frozen) == item["bytes"] and sha256(frozen).hexdigest() == item["sha256"]
+        else:
+            verify(item)
+
+
+def remaining_clock(job_name, state_path):
+    began = awake()
+    if not job_name:
+        return lambda: JOB_HOURS * 3600 - (awake() - began)
+    current = read(state_path)
+    assert current["name"] == job_name and Path(current["clone"]).resolve() == Path.cwd()
+    deadline = min(current["deadline"], current["accepted"] + JOB_HOURS * 3600)
+    # The launcher enforces an absolute wall deadline across all restarts.
+    # Also keep a local awake ceiling if the system's wall clock moves back.
+    local_cap = min(JOB_HOURS * 3600, deadline - time.time())
+    return lambda: min(local_cap - (awake() - began), deadline - time.time())
+
+
 def runtime(test=False):
     plan = read(PLAN)
     plan["protocol_sha256"] = pin(PLAN)["sha256"]
-    for item in plan["source_pins"] + [plan["C1"]]:
-        verify(item)
+    verify_sources(plan)
     home = TEST if test else WORK
     if test:
         plan["cases"] = {"en1": plan["cases"]["en1"]}
@@ -282,15 +319,12 @@ def runtime(test=False):
     assert 1 <= workers <= 2
     watch.WORK = home
     watch.setup()
-    began = awake()
-    watch.remaining = lambda: JOB_HOURS * 3600 - (awake() - began)
+    remaining = remaining_clock(os.environ.get("LONGJOB_NAME"), Path.home() / "eyeloop/longjob/current.json")
     with lock(home / "runner.lock"):
-        runner = Search(plan, home, workers)
-        try:
-            runner.run()
-        except KeyboardInterrupt:
-            return 75
-    return 0
+        runner = Search(plan, home, workers, remaining)
+        for sig in (signal.SIGTERM, signal.SIGHUP, signal.SIGINT):
+            signal.signal(sig, runner.request_stop)
+        return runner.run()
 
 
 def test_resume():

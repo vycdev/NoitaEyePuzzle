@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "start": {
+    "utc": "2026-11-20T05:31:44.529454+00:00",
+    "elapsed_awake_seconds": 414.527063592
+  },
+  "end": {
+    "utc": "2026-11-20T05:31:44.869719+00:00",
+    "elapsed_awake_seconds": 414.867303842
+  },
+  "cases": {
+    "time": {
+      "awake_seconds": 0.31685587496031076,
+      "watchdog": "time",
+      "timing": {
+        "path": "generated/lj1499/watchdog/outputs/time.timing.json",
+        "bytes": 748,
+        "sha256": "1b89d283ecf0ca42e44abe4c1fc1342b88de5ee80ebac9743e6a9992cc061561"
+      },
+      "returncode": -9,
+      "pid": 20419,
+      "pid_probe": "ProcessLookupError"
+    },
+    "memory": {
+      "awake_seconds": 0.006823666975833476,
+      "watchdog": "memory",
+      "timing": {
+        "path": "generated/lj1499/watchdog/outputs/memory.timing.json",
+        "bytes": 768,
+        "sha256": "59e6a01be2133f0b2c58b8b0bc37fd4809f736e2a834446bbe73a77092a1a283"
+      },
+      "returncode": -9,
+      "pid": 20420,
+      "pid_probe": "ProcessLookupError"
+    },
+    "stop": {
+      "returncode": -9,
+      "pid": 20421,
+      "pid_probe": "ProcessLookupError"
+    }
+  },
+  "permission_errors": 0,
+  "deadline": {
+    "acceptance_hours": 44,
+    "first_start_hours_remaining": 42,
+    "awake_seconds_before_restart": 120,
+    "remaining_seconds_at_restart": 151080,
+    "still_uses_absolute_deadline": true,
+    "local_awake_guard_after_wall_rollback": true,
+    "standalone_hours": 44
+  }
+}
