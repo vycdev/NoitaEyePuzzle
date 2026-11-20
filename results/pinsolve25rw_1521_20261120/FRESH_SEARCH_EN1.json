@@ -1,0 +1,75 @@
+{
+  "utc": "2026-11-20T16:54:50Z",
+  "awake_seconds": 3917.2974669579417,
+  "remaining_seconds": 9582.702533042058,
+  "free_bytes": 17080320000,
+  "status": "SEALED",
+  "arms": {
+    "floor-01": {
+      "lazy": {
+        "output": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/search/en1/floor-01/lazy.json",
+          "bytes": 2989,
+          "sha256": "393dd875e57ed800cb4d44fa48e7b0e02638b7d6f39784c45e5303c487c1d0eb"
+        },
+        "timing": {
+          "argv": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/ro25b_engine.py",
+            "lazy",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/roots/en1/floor-01/packet.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/roots/en1/floor-01/root.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/search/en1/floor-01/lazy.json",
+            "716601.164274",
+            "400",
+            "715401.964274"
+          ],
+          "cwd": "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/search/en1/floor-01/lazy",
+          "cap_seconds": 1200,
+          "free_bytes": 28180480000,
+          "launched_utc": "2026-11-20T16:34:47Z",
+          "pid": 86210,
+          "returncode": -9,
+          "peak_rss_bytes": 4368842752,
+          "awake_seconds": 100.09919958293904,
+          "reaped": true,
+          "watchdog": "RSS_4_GiB",
+          "budget_seconds": 1200
+        }
+      },
+      "eager": {
+        "output": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/search/en1/floor-01/eager.json",
+          "bytes": 4927819,
+          "sha256": "0c18ec58f99563240d567a806603e9e777134468bf10f818726b13c29f38b5e6"
+        },
+        "timing": {
+          "argv": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/ro25b_engine.py",
+            "eager",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/roots/en1/floor-01/packet.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/roots/en1/floor-01/root.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/search/en1/floor-01/eager.json",
+            "716601.170352208",
+            "400",
+            "715401.970352208"
+          ],
+          "cwd": "/Users/vycdev/code/NoitaEyePuzzle/generated/pr1521/fresh/search/en1/floor-01/eager",
+          "cap_seconds": 1200,
+          "free_bytes": 28180480000,
+          "launched_utc": "2026-11-20T16:34:47Z",
+          "pid": 86211,
+          "returncode": -9,
+          "peak_rss_bytes": 2264629248,
+          "awake_seconds": 1200.0754750829656,
+          "reaped": true,
+          "watchdog": "time",
+          "budget_seconds": 1200
+        }
+      }
+    }
+  }
+}
