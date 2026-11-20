@@ -58,7 +58,7 @@ def close():
 
     large = [str(path.relative_to(WORK)) for path in WORK.rglob("*")
              if path.is_file() and path.stat().st_size > 1 << 30]
-    cleanup = [WORK / name for name in ("inputs", "answers", "outputs", "assets", "tmp", "cache", "native", "sources")]
+    cleanup = [WORK / name for name in ("inputs", "answers", "outputs", "assets", "tmp", "cache", "native", "sources", "schedule")]
     removed = 0
     for name in ("root_export", "roots.json", "dev_roots.json", "prior.json"):
         path = WORK / name

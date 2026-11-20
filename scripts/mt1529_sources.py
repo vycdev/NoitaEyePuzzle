@@ -5,8 +5,9 @@ from pathlib import Path
 from random import Random
 import re
 import secrets
+import subprocess
 
-from mt1529_common import OUT, ROOT, WORK, PREFIX, git, pin, read, setup, verify, write, checkpoint
+from mt1529_common import OUT, ROOT, WORK, PREFIX, git, pin, read, remaining, setup, verify, write, checkpoint
 
 BOOKS = ("dev-en0", "dev-en1", "dev-en2", "dev-fi0", "prior-en0", "prior-en1", "prior-fi0")
 HISTORY = "63821ee04"
@@ -42,14 +43,28 @@ def reserve():
     public.WORK = WORK
     public.PATHS = ("notes", "scripts", "data/reference_texts/README.md", *paths,
                     ":(exclude,glob)**/known391f_1528*")
+    def references(names, hashes=()):
+        patterns = [*names["author"], *names["title"], *hashes]
+        patterns.extend(f"{prefix}{gid}" for gid in names["ids"]
+                        for prefix in ("PG:", "/ebooks/", "/epub/"))
+        if not patterns:
+            return []
+        command = ["git", "grep", "--threads=1", "-I", "-i", "-l", "-F"]
+        command.extend(argument for term in dict.fromkeys(patterns) for argument in ("-e", term))
+        result = subprocess.run([*command, HISTORY, "--", *public.PATHS],
+                                cwd=ROOT, capture_output=True, text=True, timeout=20)
+        if result.returncode not in (0, 1):
+            raise RuntimeError(result.stderr)
+        return result.stdout.splitlines()
+
     catalog = public.catalog()
     grouped = defaultdict(set)
     for gid, row in catalog.items():
         grouped[norm(row["title"])].add(gid)
     rng = Random(1529290)
-    needed = list(BOOKS[:4])
+    needed = list(BOOKS[:4] if remaining() >= 90 * 60 else BOOKS[:3])
     if read(OUT / "STAGE1.json")["selection"] in ("B", "C"):
-        needed.extend(BOOKS[4:])
+        needed.extend(BOOKS[4:] if "dev-fi0" in needed else BOOKS[4:6])
     used = set(excluded)
     used.update(work for row in prior for work in row["ids"])
     rejected, books = {}, {}
@@ -79,23 +94,22 @@ def reserve():
             def overlaps(record):
                 return bool(record["ids"] & used or any(aliases(record, previous) for previous in prior))
 
-            if overlaps(identity({})) or public.audit(HISTORY, names):
+            if overlaps(identity({})) or references(names):
                 continue
             try:
                 rdf, rdf_url, rights = edition_metadata(public, row, names, short)
-                if overlaps(identity({})) or public.audit(HISTORY, names):
+                if overlaps(identity({})) or references(names):
                     raise ValueError("Catalog alias already used")
                 book = public.content(row, label)
                 descriptor = identity(book)
-                if overlaps(descriptor) or public.audit(HISTORY, dict(ids=[], author=[], title=[]),
-                                                         descriptor["hashes"]):
+                if overlaps(descriptor) or references(dict(ids=[], author=[], title=[]), descriptor["hashes"]):
                     raise ValueError("Body already used")
                 rdf_path = WORK / "sources" / str(gid) / "catalog.rdf"
                 rdf_path.write_bytes(rdf)
                 books[label] = dict(book, language=short, rights=rights, rights_url=rdf_url,
                                     rights_record=pin(rdf_path), PG_aliases=names["ids"],
                                     author_aliases=names["author"], title_aliases=names["title"])
-            except (OSError, ValueError) as exc:
+            except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
                 rejected[work_id] = str(exc)
                 continue
             used.update(descriptor["ids"])

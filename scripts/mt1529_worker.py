@@ -4,7 +4,7 @@ from pathlib import Path
 from random import Random
 import sys
 
-from mt1529_common import OUT, WORK, awake, read, write
+from mt1529_common import FRACTIONS, HITS, MISSES, NULL, OUT, SEEDS, WORK, awake, read, remaining, write
 
 action, dest, invoked, deadline, *arguments = sys.argv[1:]
 dest, invoked, deadline = Path(dest), float(invoked), float(deadline)
@@ -92,9 +92,38 @@ def trace_records(lib):
                              for i in range(get(-2, 0))])
 
 
+def reserve_remedy_time(label, fraction, seed, mode):
+    if mode != "percent" or seed != SEEDS[1] or label not in HITS or remaining() >= 80 * 60:
+        return False
+    receipt = read(OUT / "LADDER_ROWS.json")
+    cap = read(OUT / "LADDER_PILOT.json")["cap"]
+
+    def get(case, value, sample):
+        return receipt.get(f"{case}-percent-{value}-{sample}-{cap}", {})
+
+    # The user allowed dropping second hit seeds when short of time. Keep
+    # going until this hit has an actual two-seed distance. Reserve time only
+    # once the low-fraction shuffle has stayed quiet and both miss traces
+    # show the same early class, so a remedy is plausibly in scope.
+    repeat_witnessed = any(all(get(label, value, sample).get("first") for sample in SEEDS)
+                           for value in FRACTIONS if value < fraction)
+    if not repeat_witnessed:
+        return False
+    for value in FRACTIONS[:-1]:
+        for sample in SEEDS:
+            row = get(NULL, value, sample)
+            if not row.get("reaped") or row.get("first") or row.get("watchdog") == "memory":
+                return False
+    first_classes = [(get(miss, 0, SEEDS[0]).get("trace") or {}).get("first") for miss in MISSES]
+    return bool(all(first_classes) and first_classes[0]["kind"] == first_classes[1]["kind"])
+
+
 def probe(label, fraction, seed, mode, trace=False):
-    case, root, key = load(label)
     fraction, seed = int(fraction), int(seed)
+    if reserve_remedy_time(label, fraction, seed, mode):
+        write(dest, dict(status="DROPPED_SECOND_HIT_SEED_FOR_TIME", certificates=[]))
+        return
+    case, root, key = load(label)
     prior_build, prior_write, base = eager.build, eager.write, eager.Cadical300
     pins, trace_lib, nominal = [], None, 0
 

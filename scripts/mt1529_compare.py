@@ -123,7 +123,8 @@ def compare():
     assert cause in ("A", "B", "C")
     opened = read(WORK / "roots.json")
     new = read(WORK / "dev_roots.json")
-    labels = (*MISSES, NULL, "dev-en0", "dev-en1", "dev-en2", "dev-fi0")
+    labels = (MISSES[0], "dev-en0", NULL, MISSES[1], "dev-en1", "dev-en2")
+    labels += ("dev-fi0",) if "dev-fi0" in new else ()
     specs = {label: pair_case(label, (opened | new)[label]) for label in labels}
     panel = {label: actions(label, spec, cause, trace["C_class"]) for label, spec in specs.items()}
     grade.WORK = WORK
@@ -133,8 +134,13 @@ def compare():
     timing = {}
     scores = {}
 
+    paired_eager_first = cause == "C" and remaining() < 43 * 60
+
     def prioritize(arms):
         names = list(arms)
+        if paired_eager_first:
+            # This preserves an unhinted E+P comparator if only two arms fit.
+            return [names[1], names[2], names[0], *names[3:]]
         return names[:1] + names[2:3] + names[1:2] + names[3:]
 
     pending = iter((label, arm, panel[label][arm]) for label in labels
@@ -163,10 +169,12 @@ def compare():
     opened_rescued = sum(scores[label]["remedy"]["passed"] for label in MISSES)
     new_rescued = sum(scores[label]["remedy"]["passed"] and not scores[label]["union"]["passed"]
                       for label in labels if label.startswith("dev-en"))
-    no_harm = all(not row["union"]["passed"] or row["remedy"]["passed"] for row in scores.values())
-    silent = all(row["silent"] for row in scores[NULL].values())
-    complete = all(row[group]["complete"] for label, row in scores.items() if label != "dev-fi0"
-                   for group in ("union", "remedy"))
+    completed = {label: all(row[group]["complete"] for group in ("union", "remedy"))
+                 for label, row in scores.items()}
+    complete = all(done for label, done in completed.items() if label != "dev-fi0")
+    no_harm = (all(not row["union"]["passed"] or row["remedy"]["passed"] for row in scores.values())
+               if complete else None)
+    silent = (all(row["silent"] for row in scores[NULL].values()) if completed[NULL] else None)
     success = complete and (opened_rescued >= 2 or new_rescued >= 2) and not wrong["remedy"] and silent and no_harm
     checkpoint("STAGE2", status="PASS" if success else "FAIL" if complete else "TIME_LIMIT_PARTIAL",
                cause=cause, wrong_picks=wrong, opened_rescued=opened_rescued, new_en_rescued=new_rescued,

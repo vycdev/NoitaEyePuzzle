@@ -77,7 +77,12 @@ def decision(rows, cap):
     for label in (*MISSES, *HITS, NULL):
         cells = {f: [rows.get(stem(label, f, seed, cap, "percent")) for seed in SEEDS] for f in FRACTIONS}
         valid = [f for f in FRACTIONS if all(row and row.get("first") for row in cells[f])]
-        outcomes[label] = dict(distance=min(valid, default=None),
+        lower = [f for f in FRACTIONS if not valid or f < min(valid)]
+        predictable = all(any(row and row["reaped"] and not row.get("first") and
+                              row["status"] != "DROPPED_SECOND_HIT_SEED_FOR_TIME" for row in cells[f])
+                          for f in lower)
+        outcomes[label] = dict(distance=min(valid, default=None) if predictable else None,
+                               distance_bounded=predictable,
                                cells={f: [
                                    None if not row or not row["reaped"] else row["first"] or row["status"]
                                    for row in pair] for f, pair in cells.items()})
@@ -138,23 +143,67 @@ def ladder():
     path = rule.relative_to(OUT.parents[1])
     rule_commit = git("log", "-1", "--format=%H", "--", path).decode().strip()
     assert rule.read_bytes() == git("show", f"origin/main:{path}")
-    checkpoint("STAGE1_START", status="RUNNING", preregistration=rule_commit)
+    stage_clock = "STAGE1_RESUME" if (OUT / "STAGE1_START.json").is_file() else "STAGE1_START"
+    checkpoint(stage_clock, status="RUNNING", preregistration=rule_commit)
     receipt = OUT / "LADDER_ROWS.json"
     rows = read(receipt) if receipt.exists() else {}
     pilot = waiters((MISSES[0], HITS[0]), (0,), (SEEDS[0],))
     run(pilot, 300, rows)
     passed = rows[stem(HITS[0], 0, SEEDS[0], 300, "percent")].get("first")
     cap = 300 if passed else 600
-    checkpoint("LADDER_PILOT", status="PASS" if passed else "BOOST_TO_600", cap=cap)
-    # Give the low-rung placebo checks and both misses priority. The second
-    # seed on hits is the only ladder replication that can be dropped.
-    run(waiters((*MISSES, NULL), FRACTIONS) +
-        waiters(HITS, FRACTIONS, (SEEDS[0],)), cap, rows, minimum_remaining=300)
-    run(waiters(HITS, FRACTIONS, (SEEDS[1],)), cap, rows, minimum_remaining=600)
+    if not (OUT / "LADDER_PILOT.json").is_file():
+        checkpoint("LADDER_PILOT", status="PASS" if passed else "BOOST_TO_600", cap=cap)
+    # Establish the shuffle condition and higher distances before backfill.
+    # The existing low-fraction snapshots stay part of the same ladder.
+    run(waiters((NULL,), (20,)), cap, rows, minimum_remaining=1800)
+    run(waiters(MISSES, (20,), (SEEDS[0],)), cap, rows, minimum_remaining=1800)
+    required = []
+    for label in MISSES:
+        for fraction in (10, 20, 40):
+            first = rows.get(stem(label, fraction, SEEDS[0], cap, "percent"), {})
+            second = rows.get(stem(label, fraction, SEEDS[1], cap, "percent"), {})
+            if first.get("first") and not second.get("reaped"):
+                required += waiters((label,), (fraction,), (SEEDS[1],))
+    run(required, cap, rows, minimum_remaining=1800)
+    preliminary = decision(rows, cap)
+    if not preliminary["selection"] or remaining() >= 80 * 60:
+        run(waiters((*MISSES, NULL), FRACTIONS) +
+            waiters(HITS, FRACTIONS, (SEEDS[0],)), cap, rows, minimum_remaining=600)
+        run(waiters(HITS, FRACTIONS, (SEEDS[1],)), cap, rows, minimum_remaining=1000)
     result = decision(rows, cap)
+    # If a low-rung cell remains open, the later cause cannot displace a
+    # possible earlier cause. An observed cap can rule out a two-seed rung.
+    if result["selection"] == "C":
+        exclusions = [
+            all(any((trial := rows.get(stem(label, f, seed, cap, "percent"))) and
+                    trial["reaped"] and not trial.get("first") for seed in SEEDS)
+                for f in (0, 5, 10))
+            for label in MISSES
+        ]
+        if not any(exclusions):
+            result["selection"] = None
+            result["earlier_cause_open"] = True
     checkpoint("STAGE1", status="REMEDY_SELECTED" if result["selection"] else "STOP", **result)
 
 
+
+def backfill():
+    initial = read(OUT / "STAGE1.json")
+    rows = read(OUT / "LADDER_ROWS.json")
+    cap = initial["cap"]
+    requests = (waiters((*MISSES, NULL), (20, 40, 10, 5)) +
+                waiters(HITS, FRACTIONS[1:], (SEEDS[0],)) +
+                waiters(HITS, FRACTIONS[1:], (SEEDS[1],)))
+    run(requests, cap, rows, minimum_remaining=270)
+    update = decision(rows, cap)
+    assert update["selection"] == initial["selection"], (initial["selection"], update["selection"])
+    checkpoint("STAGE1_COMPLETION", status="BACKFILL", **update)
+
+
 if __name__ == "__main__":
+    import sys
     setup()
-    ladder()
+    if sys.argv[1:] == ["backfill"]:
+        backfill()
+    else:
+        ladder()
