@@ -1,0 +1,395 @@
+{
+  "utc": "2026-11-20T12:39:21Z",
+  "awake_seconds": 11056.172690041014,
+  "remaining_seconds": 3343.827309958986,
+  "free_bytes": 28508160000,
+  "status": "FAIL",
+  "successes": 2,
+  "wrong_layout_picks": 0,
+  "shuffle_silent": true,
+  "cases": {
+    "null_en0": {
+      "C1": null,
+      "C1_rule": "abstain",
+      "true_layout": null,
+      "wrong_layout_pick": false,
+      "distinct": 0,
+      "readable": 0,
+      "search_complete": true,
+      "passed": false,
+      "null_silent": true,
+      "layouts": {
+        "floor-02-rev": {
+          "lazy": {
+            "status": "UNSAT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 1,
+            "partial_replays": 1,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2575171584,
+            "excluded": 0,
+            "conflicts": 182307,
+            "readable": 0,
+            "best_correct": null
+          },
+          "eager": {
+            "status": "UNSAT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2235891712,
+            "excluded": 0,
+            "conflicts": 296055,
+            "readable": 0,
+            "best_correct": null
+          }
+        },
+        "floor-03-rev": {
+          "lazy": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": 0,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 3422879744,
+            "excluded": 0,
+            "conflicts": 5136103,
+            "readable": 0,
+            "best_correct": null
+          },
+          "eager": {
+            "status": "UNSAT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2180317184,
+            "excluded": 0,
+            "conflicts": 23163,
+            "readable": 0,
+            "best_correct": null
+          }
+        }
+      },
+      "survivors": [
+        "floor-02-rev",
+        "floor-03-rev"
+      ]
+    },
+    "en0": {
+      "C1": null,
+      "C1_rule": "abstain",
+      "true_layout": "floor-02-rev",
+      "wrong_layout_pick": false,
+      "distinct": 9,
+      "readable": 0,
+      "search_complete": true,
+      "passed": false,
+      "null_silent": null,
+      "layouts": {
+        "floor-02-rev": {
+          "lazy": {
+            "status": "CAPPED",
+            "watchdog": "time",
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": 0,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2894790656,
+            "excluded": 0,
+            "conflicts": 3087348,
+            "readable": 0,
+            "best_correct": null
+          },
+          "eager": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 9,
+            "first_model_seconds": 943.9342785829213,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 944.0433120419038,
+            "complete_sat_models": 9,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2236465152,
+            "excluded": 0,
+            "conflicts": 495788,
+            "readable": 0,
+            "best_correct": 933
+          }
+        },
+        "floor-03-rev": {
+          "lazy": {
+            "status": "CAPPED",
+            "watchdog": "time",
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": 0,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 3151708160,
+            "excluded": 0,
+            "conflicts": 4309629,
+            "readable": 0,
+            "best_correct": null
+          },
+          "eager": {
+            "status": "UNSAT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 1999372288,
+            "excluded": 0,
+            "conflicts": 20314,
+            "readable": 0,
+            "best_correct": null
+          }
+        }
+      },
+      "survivors": [
+        "floor-02-rev",
+        "floor-03-rev"
+      ]
+    },
+    "fi0": {
+      "C1": {
+        "rank": 46,
+        "text_sha256": "781d9d46ddaeaa51c34887fc84ef199b486fea6c2efce6b2caaaf291ce04937e",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ro25b_1506/fresh/search/fi0/C1/C1.json",
+          "bytes": 18154,
+          "sha256": "4d732d33633c411e9116456c7f62cdf307dc2ec330ae4211af76c24180f6e12e"
+        },
+        "engines": [
+          "lazy",
+          "eager"
+        ],
+        "fourgram": -2.130188068137692,
+        "S": -2.1756714994301833,
+        "worst_message": -2.7269923846957913,
+        "layout": "floor-03-rev",
+        "also_layouts": [],
+        "correct": 1026,
+        "residuals": [
+          911
+        ],
+        "ciphertext_equivalent": true
+      },
+      "C1_rule": "R2",
+      "true_layout": "floor-03-rev",
+      "wrong_layout_pick": false,
+      "distinct": 727,
+      "readable": 727,
+      "search_complete": true,
+      "passed": true,
+      "null_silent": null,
+      "layouts": {
+        "floor-03-rev": {
+          "lazy": {
+            "status": "TEXT_LIMIT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 400,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 197.21721249993425,
+            "complete_sat_models": 1111,
+            "partial_replays": 6,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2371338240,
+            "excluded": 0,
+            "conflicts": 95069,
+            "readable": 400,
+            "best_correct": 1027
+          },
+          "eager": {
+            "status": "TEXT_LIMIT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 400,
+            "first_model_seconds": 160.2956837080419,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 160.42180783301592,
+            "complete_sat_models": 400,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2058600448,
+            "excluded": 0,
+            "conflicts": 105399,
+            "readable": 400,
+            "best_correct": 1027
+          }
+        }
+      },
+      "survivors": [
+        "floor-03-rev"
+      ]
+    },
+    "en1": {
+      "C1": null,
+      "C1_rule": "abstain",
+      "true_layout": "stride-15",
+      "wrong_layout_pick": false,
+      "distinct": 213,
+      "readable": 0,
+      "search_complete": true,
+      "passed": false,
+      "null_silent": null,
+      "layouts": {
+        "stride-15": {
+          "lazy": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 213,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 724.8191917079967,
+            "complete_sat_models": 682,
+            "partial_replays": 6,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2466054144,
+            "excluded": 0,
+            "conflicts": 193576,
+            "readable": 0,
+            "best_correct": 1000
+          },
+          "eager": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2076672000,
+            "excluded": 0,
+            "conflicts": 476031,
+            "readable": 0,
+            "best_correct": null
+          }
+        }
+      },
+      "survivors": [
+        "stride-15"
+      ]
+    },
+    "fi1": {
+      "C1": {
+        "rank": 81,
+        "text_sha256": "556f57d51e7062d6e52a809315c6939af2364233a565c2d35c8a77e952113b6f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ro25b_1506/fresh/search/fi1/C1/C1.json",
+          "bytes": 18178,
+          "sha256": "9cbfb0105aa3d083cec34263a91585429f5c736c7e33fd37866654e83b0ba41f"
+        },
+        "engines": [
+          "lazy"
+        ],
+        "fourgram": -2.2502710184611203,
+        "S": -2.194748675306557,
+        "worst_message": -2.95672371209086,
+        "layout": "stride-01",
+        "also_layouts": [],
+        "correct": 1022,
+        "residuals": [
+          898,
+          902,
+          904,
+          905,
+          911
+        ],
+        "ciphertext_equivalent": true
+      },
+      "C1_rule": "R2",
+      "true_layout": "stride-01",
+      "wrong_layout_pick": false,
+      "distinct": 799,
+      "readable": 614,
+      "search_complete": true,
+      "passed": true,
+      "null_silent": null,
+      "layouts": {
+        "stride-01": {
+          "lazy": {
+            "status": "TEXT_LIMIT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 400,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 86.76901445805561,
+            "complete_sat_models": 947,
+            "partial_replays": 7,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2369896448,
+            "excluded": 0,
+            "conflicts": 126046,
+            "readable": 310,
+            "best_correct": 1022
+          },
+          "eager": {
+            "status": "TEXT_LIMIT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 400,
+            "first_model_seconds": 119.92700129095465,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 120.0678244580049,
+            "complete_sat_models": 400,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 1936211968,
+            "excluded": 0,
+            "conflicts": 131133,
+            "readable": 305,
+            "best_correct": 1027
+          }
+        }
+      },
+      "survivors": [
+        "stride-01"
+      ]
+    }
+  }
+}

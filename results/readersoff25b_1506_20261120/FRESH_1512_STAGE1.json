@@ -1,0 +1,110 @@
+{
+  "utc": "2026-11-20T12:40:27+00:00",
+  "awake_seconds": 7522.911944166059,
+  "remaining_seconds": 3277.0880558339413,
+  "free_bytes": 28508160000,
+  "output_seal_commit": "522b3cbc21468b0583270b634add6a1dae75e895",
+  "output_seal": {
+    "path": "results/readersoff25b_1506_20261120/FRESH_OUTPUTS.json",
+    "bytes": 1402,
+    "sha256": "18e0cb2a76b6aa2b7aef17d73bde9469547ce21b5e37a731ff6b6120718c26ed"
+  },
+  "status": "FAIL",
+  "cases": {
+    "en0": {
+      "true_layout": "floor-02-rev",
+      "survivors": [
+        "floor-02-rev",
+        "floor-03-rev"
+      ],
+      "true_retained": true,
+      "c1_layout": null,
+      "c1_rule": "abstain",
+      "correct": null,
+      "residuals_certified": null,
+      "best_correct": {
+        "lazy": null,
+        "eager": 933
+      },
+      "miss": "search",
+      "readable": 0,
+      "passed": false
+    },
+    "en1": {
+      "true_layout": "stride-15",
+      "survivors": [
+        "stride-15"
+      ],
+      "true_retained": true,
+      "c1_layout": null,
+      "c1_rule": "abstain",
+      "correct": null,
+      "residuals_certified": null,
+      "best_correct": {
+        "lazy": 1000,
+        "eager": null
+      },
+      "miss": "search",
+      "readable": 0,
+      "passed": false
+    },
+    "fi0": {
+      "true_layout": "floor-03-rev",
+      "survivors": [
+        "floor-03-rev"
+      ],
+      "true_retained": true,
+      "c1_layout": "floor-03-rev",
+      "c1_rule": "R2",
+      "correct": 1026,
+      "residuals_certified": 1,
+      "best_correct": {
+        "lazy": 1027,
+        "eager": 1027
+      },
+      "miss": null,
+      "readable": 727,
+      "passed": true
+    },
+    "fi1": {
+      "true_layout": "stride-01",
+      "survivors": [
+        "stride-01"
+      ],
+      "true_retained": true,
+      "c1_layout": "stride-01",
+      "c1_rule": "R2",
+      "correct": 1022,
+      "residuals_certified": 5,
+      "best_correct": {
+        "lazy": 1022,
+        "eager": 1027
+      },
+      "miss": null,
+      "readable": 614,
+      "passed": true
+    }
+  },
+  "shuffle": {
+    "silent": true,
+    "survivors": [
+      "floor-02-rev",
+      "floor-03-rev"
+    ],
+    "distinct": 0,
+    "readable": 0,
+    "c1": false
+  },
+  "successes": 2,
+  "wrong_layout_picks": 0,
+  "children": 58,
+  "min_launch_free_bytes": 28549120000,
+  "peak_rss_bytes": 3422879744,
+  "peak_child_dir": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ro25b_1506/fresh/search/null_en0/floor-03-rev/lazy",
+  "bulk_manifest": {
+    "path": "generated/ro25b_1506/step1512-fresh-bulk-manifest.json",
+    "bytes": 60961,
+    "sha256": "1e278c09f85f82c2effb5eb786bc0e160c1820841a6c9e602dd096cbd228a2e0"
+  },
+  "bulk_files": 326
+}
