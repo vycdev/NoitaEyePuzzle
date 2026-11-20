@@ -1,0 +1,23 @@
+{
+  "step": 1517,
+  "scope": "Opened synthetic development cases at L1249, 29 cards, F readers withheld, 410 known of 1027. Also the agreed 30-card FI1 case if Stage 2 runs.",
+  "input": "The hash-pinned 1512 lazy then guarded E+P pools and 1501 lazy then E+P FI1 pools, with original eligibility and exact replay. Every layout is independent. Empty pools produce no seeds.",
+  "seeds": "Top 6 distinct certified texts per layout by frozen C1 S5, ties in original encounter order.",
+  "windows": {
+    "coordinates": "Hidden letters only. Surprise is the minimum frozen S5 term among the current position and the next four letters in its message, giving credit to a poor continuation that the position can affect.",
+    "scattered": "First 60 by surprise, then 60 by decreasing disagreement with the original C1 top 20, then 60 from a round-robin of each message's surprise order. Then include each original top-six text's complete disagreement set of 1 to 60 letters and fill with surprise to 60. Drop duplicate sets.",
+    "contiguous": "Up to 48 hidden positions in each message, stride 24 plus a final tail-aligned window, ordered by mean surprise. Stable coordinate tie order. Run after the scattered windows.",
+    "schedule": "At each pass recompute each seed chain's windows from its current text. Interleave chains by window ordinal, applying a window to the chain's live text. Reuse exhausted identical queries only."
+  },
+  "move": "Incremental guarded E+P. Fix every outside-window emission by assumptions and retain original known letters and root domains. Seed key and window letters set decision phases only. Block the seed projection and each returned window projection behind a temporary guard. Physically replay each result with a legal key. Keep up to 8 alternatives or 11 awake seconds per query, and move to the highest S5 strictly above the current S5, breaking alternative ties by descending text digest.",
+  "limits": {
+    "awake_seconds_per_layout": 1800,
+    "worker_count": 2,
+    "rss_watchdog_bytes_per_child": 4294967296,
+    "minimum_free_disk_bytes": 6442450944,
+    "stop": "Budget or a full pass without any strict S5 climb. Partial query caps remain unknown for exhaustion."
+  },
+  "pick": "Original union order, then newly certified distinct texts in repair encounter order per layout. Apply frozen C1 unchanged, with its original tables and guards, over the entire union.",
+  "grade": "Seal repaired pools and C1 picks before grading. Stage 1 continues only if the full EN1 certified pool best rises above 1000. Pilot success requires a C1 pick at 1007 or more. Stage 2 requires at least three 1512 passes, FI0 and FI1 retained at 1007 or more, zero wrong picks and a silent 1512 shuffle. Truth-removed controls use a separate evaluator to delete original seeds at distance at most 20 from the EN1 and 1512 FI1 truths; the repair receives only the filtered pools. A sub-1007 or wrong-layout C1 pick is a wrong pick. A pass requires exact replay, correct layout and at least 1007 correct letters.",
+  "fresh": "Freeze source and protocol and push before drawing a fresh 2 EN / 2 FI plus matched shuffle panel. Seal for handoff only after a dev pass. No Eye access or fit."
+}

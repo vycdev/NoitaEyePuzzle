@@ -1,0 +1,79 @@
+{
+  "utc": "2026-11-20T13:21:30Z",
+  "awake_seconds": 2157.222481443896,
+  "remaining_seconds": 10442.777518556104,
+  "free_bytes": 28590080000,
+  "status": "SEALED",
+  "cases": {
+    "en1": {
+      "layouts": {
+        "stride-15": {
+          "request": {
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lr1517/pilot/en1/stride-15/request.json",
+            "bytes": 723,
+            "sha256": "48d9e358464edda059e1ca17406970ee9bf17662362d9a8a35c8b42f5d3c2cf7"
+          },
+          "original_count": 213,
+          "alternatives": {
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lr1517/pilot/en1/stride-15/alternatives.jsonl",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "repair_count": 0,
+          "timing": {
+            "argv": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/lr1517_run.py",
+              "layout",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lr1517/pilot/en1/stride-15/request.json",
+              "702051.844893208"
+            ],
+            "cwd": "/Users/vycdev/code/NoitaEyePuzzle-lane2",
+            "cap_seconds": 1800,
+            "free_bytes": 28672000000,
+            "launched_utc": "2026-11-20T12:52:17Z",
+            "pid": 16405,
+            "returncode": 0,
+            "peak_rss_bytes": 1368227840,
+            "awake_seconds": 1748.4316034170333,
+            "reaped": true,
+            "watchdog": null
+          },
+          "status": "NO_IMPROVEMENT",
+          "repair_receipt": {
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lr1517/pilot/en1/stride-15/repair.json",
+            "bytes": 45094,
+            "sha256": "ed4fe499bebf5104386d9b37315aef2463381fcbc9a3074eadd0c10bfe31d901"
+          },
+          "seeds": [
+            "f1a987b8e49eed99fccd48b133f7c91300e04a6cae5dbf48ff9133bfabd17832",
+            "2463f14f2a7229ee2a85b53fc1f26050c64c3ebc82d1e3e80cefde0630961e95",
+            "2b9af475227bca0814a2ea2eca0ca502f94fc9ec5a36a800e463545815ee9df0",
+            "76d18661cfafe65bc698eab8104f8d9deb672b434fd7f47089b97b59e0e15348",
+            "9397562212595be64983b10096f134a02d34096f81f782efb858c3111d242a18",
+            "7408dcd40a4098dccece841deb3a29fa9f19d24e48ccbc450e27a8121bf5a3d3"
+          ],
+          "totals": {
+            "query_cap": 156,
+            "certified_neighbors": 0
+          },
+          "accepted": 0,
+          "passes": 1
+        }
+      },
+      "baseline": {
+        "C1": null,
+        "rule": "abstain",
+        "distinct": 213,
+        "readable": 0
+      },
+      "decision": {
+        "C1": null,
+        "rule": "abstain",
+        "distinct": 213,
+        "readable": 0
+      }
+    }
+  }
+}
