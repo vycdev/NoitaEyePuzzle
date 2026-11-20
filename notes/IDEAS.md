@@ -1,3 +1,54 @@
+## Daily summary — November 20, 2026, step 1511
+
+We tested two ways to decode practice messages after supplying 410 of the 1,027 letters.
+Both searches used less than half the memory estimated for the earlier attempt.
+Together they recovered one Finnish and one English text exactly.
+The shuffled control produced no answer, and combining the old and new answers gave the same two recoveries.
+The test required three accurate recoveries before moving on to new practice messages, so it stopped here.
+
+## Step 1511 · HYBRID30_25B
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1511-MEMORY | Replace the step 1509 static memory stop with measured 300-second FI0 searches at a 3.0 GiB entry limit and a 4 GiB RSS watchdog. | PASS. H59 1.493 GiB and H14 1.339 GiB versus the old 3.625 GiB estimate. Each arm passed 16 seven-card oracles, four supplied-key checks and the wrong-row check. All 1,878 archived witnesses replayed. |
+| 1511-DEVELOPMENT | Apply the frozen C1 to H59 + H14, then report the union with the archived 1501 pools separately. | FAIL. Both views recovered FI0 and EN1 exactly with all nine messages verified. Hybrid best was 1,000 on EN0 and 985 on FI1. The wider pool supplied 1,007 on EN0 and C1 abstained. Both shuffle searches returned UNSAT. |
+| 1511-FRESH | Require at least three qualifying C1 recoveries and a silent shuffle before sampling four fresh plants. | CLOSED. Development scored 2/4 with no wrong picks. |
+
+| Law | Readers | Cards | Known | Budget per arm and case |
+|---|---|---:|---|---|
+| L1249 | Floor, supplied | 30 | 2/5 (410/1,027) | 300 s smoke, 1,200 s development, 400 texts, 4 GiB watchdog |
+
+[Report](HYBRID30_25B_20261120.md) · [Receipts](../results/hybrid30_25b_1511_20261120/)
+
+## Step 1510 · LANGBLIND29
+
+Three of four fresh German and Swedish search pools contained all 1,027 correct letters. All three language-withheld selectors abstained on every plant, and the shuffle produced zero legal texts. [Report](LANGBLIND29_20261120.md)
+
+| ID | Setup and test | Result |
+| --- | --- | --- |
+| 1510-LANGBLIND29 | Tier 1. L1249, floor readers, 29 cards, language withheld, 7/16 known as nine prefixes (449 letters). Four sealed German and Swedish plants plus one matched suffix shuffle. Frozen E+P at 900 seconds and 400 texts. | NOTHING for the recovery gate. U 0 correct, 0 wrong, 4 abstain. A and C also all abstained. Pool best 825, 1,027, 1,027 and 1,027. M ranked the three exact texts first and rejected them at the archive cutoff. Shuffle zero texts. |
+
+## Step 1507 · PROOFBLIND
+
+All three proof-gated rules read the same two archived synthetic texts exactly and made no wrong picks, including when qualifying texts were removed. Every previously correct 7/16 nominee had a verified alternative more than 20 letters away, so the German and Swedish panel stayed closed. [Report](PROOFBLIND_20261120.md)
+
+| Row | Hypothesis and test | Tier 1 result |
+| --- | --- | --- |
+| 1507-PROOFBLIND-CONTROLS | Replay the pinned distance formula against brute force, full-sized synthetic key units and the 1,006-letter false nominee. Check that frozen E+P can search with both language files absent. | PASS on the proof controls. All 129 verdicts on 24 toys matched. Base and far witnesses passed on both 29-card controls. The legal planted truth refuted the 30-card false nominee at distance 21. Frozen E+P entered SAT search with missing language files. |
+| 1507-PROOFBLIND-ARCHIVE | Gate supplied-language, alternating English/Finnish and language-free medoid nominees on the same distance proof over 63 plant views, their truth-removed counterparts and seven shuffles. | NOTHING for 7/16 retention. Each rule made 2 exact picks, 0 wrong, 61 abstentions and 1 full-view timeout. Retention was 0/13 at 7/16, 2/10 at 2/5 and 0/5 at 3/8. All truth-removed and shuffle selections were silent. Five 7/16 views contained legal text pairs more than 40 letters apart. |
+| 1507-PROOFBLIND-THIRD-LANGUAGE | Run four sealed 29-card German and Swedish plants and one shuffle only after any rule retains a correct 7/16 archive pick. | UNCLEAR for third-language recovery. The archive condition closed the stage with all four grades and the shuffle unrun. Both alphabet-fold samples and the nine-message round trip passed. |
+
+## Step 1506 · READERSOFF25B
+
+Readable synthetic text appeared in all four development pools. C1 passed on three plants and abstained on the shuffle, and four fresh plants plus their shuffle are sealed for handoff.
+
+| Idea | Expected observation and test | Tier 1 outcome |
+| --- | --- | --- |
+| 1506-guard | An empty emission is UNSAT while each nonempty ordered clause stream is unchanged. Compare archived roots, all 12 toys and full-size supplied-key controls. | PASS |
+| 1506-readers-off | The refuter and frozen C1 union recover 3/4 plants at 410 known letters with family-F layouts withheld, exact nine-message replay and a silent shuffle. | Development 3/4, fresh packets sealed for handoff. |
+
+[Report](READERSOFF25B_20261120.md)
+
 ## Daily summary — November 20, 2026, step 1509
 
 We prepared two existing puzzle solvers for a larger practice deck with 410 of the 1,027 letters supplied.

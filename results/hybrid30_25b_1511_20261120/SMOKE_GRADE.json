@@ -1,0 +1,149 @@
+{
+  "utc": "2026-11-20T10:57:41.721893+00:00",
+  "awake_seconds": 4962.69905937498,
+  "remaining_seconds": 9437.300930041005,
+  "free_bytes": 29614080000,
+  "status": "REPORT_ONLY",
+  "files": {
+    "H59": {
+      "path": "generated/hy3025b_1511/outputs/smoke_audit_fi0_H59_selection/decision.json",
+      "bytes": 530,
+      "sha256": "cad34d428e86e5364a1570a4a08bd56bdfcea366c2f35c14cae07a22f0b562bf"
+    },
+    "H14": {
+      "path": "generated/hy3025b_1511/outputs/smoke_audit_fi0_H14_selection/decision.json",
+      "bytes": 530,
+      "sha256": "656bfba388c75accf64e5cf99bb4c392d257165807e8e0f726d6cc2c46780dc7"
+    },
+    "primary": {
+      "path": "generated/hy3025b_1511/outputs/smoke_audit_fi0_primary_selection/decision.json",
+      "bytes": 534,
+      "sha256": "0bf3746f116f5e058632da399ad2b28f73ef11703a1542f9ef7f77f6e378102f"
+    }
+  },
+  "arms": {
+    "H59": {
+      "status": "CAPPED",
+      "watchdog": "time",
+      "peak_rss_bytes": 1602748416,
+      "certificates": 166,
+      "first_model_seconds": 77.28987625008449,
+      "first_certificate_seconds": 77.36696745804511,
+      "conflicts": 211588,
+      "reached_search": true,
+      "evaluable": true,
+      "initial_cnf": {
+        "variables": 407347,
+        "clauses": 3178258,
+        "literals": 9451676
+      },
+      "final_cnf": {
+        "variables": 407594,
+        "clauses": 3178670,
+        "literals": 9565593
+      },
+      "best_correct": 1027,
+      "C1_rule": "guarded R0",
+      "C1": {
+        "rank": 10,
+        "text_sha256": "83852c21395e306bf01cfa5c16455728dc19cf3c948d4cfd3088e1dcc488fa8f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/hy3025b_1511/outputs/smoke_audit_fi0_H59_selection/C1.json",
+          "bytes": 18442,
+          "sha256": "1092b0ab24e307bbd2807dd45c2ffed1cc27a6326b2ebd479dcafc0cb42c9660"
+        },
+        "fourgram": -1.881299850206553,
+        "S": -1.5725637152210268,
+        "worst_message": -2.0577584255299075,
+        "correct": 1027,
+        "residual_positions": [],
+        "residuals_certified": 0,
+        "arms": [
+          "H59"
+        ]
+      },
+      "readable": 166,
+      "distinct": 166,
+      "passed": true,
+      "wrong": false,
+      "readable_candidates": 166
+    },
+    "H14": {
+      "status": "CAPPED",
+      "watchdog": null,
+      "peak_rss_bytes": 1437351936,
+      "certificates": 133,
+      "first_model_seconds": 66.97713424998801,
+      "first_certificate_seconds": 70.50668729189783,
+      "conflicts": 225340,
+      "reached_search": true,
+      "evaluable": true,
+      "initial_cnf": {
+        "variables": 337009,
+        "clauses": 2616763,
+        "literals": 7775795
+      },
+      "final_cnf": {
+        "variables": 380553,
+        "clauses": 2961944,
+        "literals": 8902874
+      },
+      "best_correct": 1027,
+      "C1_rule": "guarded R0",
+      "C1": {
+        "rank": 13,
+        "text_sha256": "83852c21395e306bf01cfa5c16455728dc19cf3c948d4cfd3088e1dcc488fa8f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/hy3025b_1511/outputs/smoke_audit_fi0_H14_selection/C1.json",
+          "bytes": 18442,
+          "sha256": "fd39f03099a54e0713bb5ce2e0f8fa6ed2d47743091bf2afc0285a1b89717d63"
+        },
+        "fourgram": -1.881299850206553,
+        "S": -1.5725637152210268,
+        "worst_message": -2.0577584255299075,
+        "correct": 1027,
+        "residual_positions": [],
+        "residuals_certified": 0,
+        "arms": [
+          "H14"
+        ]
+      },
+      "readable": 133,
+      "distinct": 133,
+      "passed": true,
+      "wrong": false,
+      "readable_candidates": 133
+    }
+  },
+  "primary": {
+    "best_correct": 1027,
+    "C1_rule": "guarded R0",
+    "C1": {
+      "rank": 10,
+      "text_sha256": "83852c21395e306bf01cfa5c16455728dc19cf3c948d4cfd3088e1dcc488fa8f",
+      "exact_messages": 9,
+      "witness": {
+        "path": "generated/hy3025b_1511/outputs/smoke_audit_fi0_primary_selection/C1.json",
+        "bytes": 18442,
+        "sha256": "1092b0ab24e307bbd2807dd45c2ffed1cc27a6326b2ebd479dcafc0cb42c9660"
+      },
+      "fourgram": -1.881299850206553,
+      "S": -1.5725637152210268,
+      "worst_message": -2.0577584255299075,
+      "correct": 1027,
+      "residual_positions": [],
+      "residuals_certified": 0,
+      "arms": [
+        "H59",
+        "H14"
+      ]
+    },
+    "readable": 298,
+    "distinct": 298,
+    "passed": true,
+    "wrong": false,
+    "readable_candidates": 298
+  }
+}
