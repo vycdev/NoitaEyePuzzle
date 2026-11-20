@@ -1,0 +1,180 @@
+{
+  "utc": "2026-11-20T07:12:41.339785+00:00",
+  "awake_seconds": 2921.32370858395,
+  "remaining_seconds": 11478.676064416068,
+  "free_bytes": 36126720000,
+  "status": "FAIL",
+  "passes": 2,
+  "null_silent": true,
+  "all_returns_exact": true,
+  "peak_rss_bytes": 1676853248,
+  "cases": {
+    "dev_EN_a": {
+      "arms": {
+        "H59": {
+          "certificates": 400,
+          "status": "TEXT_LIMIT",
+          "evaluable": true,
+          "peak_rss_bytes": 1618280448,
+          "watchdog": null,
+          "readable": 4,
+          "best_correct": 1006
+        },
+        "H14": {
+          "certificates": 400,
+          "status": "TEXT_LIMIT",
+          "evaluable": true,
+          "peak_rss_bytes": 1450164224,
+          "watchdog": null,
+          "readable": 1,
+          "best_correct": 1011
+        }
+      },
+      "rule": "abstain",
+      "selected": null,
+      "passed": false,
+      "null_silent": null,
+      "miss": "selector refused the 98% text"
+    },
+    "dev_EN_c": {
+      "arms": {
+        "H59": {
+          "certificates": 56,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1552842752,
+          "watchdog": "time",
+          "readable": 25,
+          "best_correct": 1026
+        },
+        "H14": {
+          "certificates": 23,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1314127872,
+          "watchdog": "time",
+          "readable": 14,
+          "best_correct": 1026
+        }
+      },
+      "rule": "R2",
+      "selected": {
+        "rank": 1,
+        "text_sha256": "e2b3f228ad1fae347296bf1475853be8bf41ff35606f70dd63a633ea5b4d8858",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ag1502/outputs/dev_dev_EN_c_pick/selected.json",
+          "bytes": 18133,
+          "sha256": "8198d21882e4fad631af0030d816d538fb6dc2549eaa46fe3ce655d467e0323c"
+        },
+        "arm": "H59",
+        "fourgram": -1.8808932718863511,
+        "fivegram": -1.9347991386560375,
+        "correct": 1026,
+        "residual_positions": [
+          545
+        ],
+        "residuals_certified": 1
+      },
+      "passed": true,
+      "null_silent": null,
+      "miss": null
+    },
+    "dev_en1": {
+      "arms": {
+        "H59": {
+          "certificates": 38,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1647394816,
+          "watchdog": "time",
+          "readable": 1,
+          "best_correct": 1027
+        },
+        "H14": {
+          "certificates": 24,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1337147392,
+          "watchdog": "time",
+          "readable": 1,
+          "best_correct": 1027
+        }
+      },
+      "rule": "guarded R0",
+      "selected": {
+        "rank": 2,
+        "text_sha256": "53584c98f01d0203c591ac1d7b9e46c528d2c4c59273350e6a9df6b01d06d503",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ag1502/outputs/dev_dev_en1_pick/selected.json",
+          "bytes": 18141,
+          "sha256": "2a555270a2425bbea7b648e215a8b15be6e1ee459145f9e0357a76d36fda25c1"
+        },
+        "arm": "H59",
+        "fourgram": -2.106570004676571,
+        "fivegram": -2.0480240146378623,
+        "correct": 1027,
+        "residual_positions": [],
+        "residuals_certified": 0
+      },
+      "passed": true,
+      "null_silent": null,
+      "miss": null
+    },
+    "dev_fi0": {
+      "arms": {
+        "H59": {
+          "certificates": 18,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1676853248,
+          "watchdog": "time",
+          "readable": 1,
+          "best_correct": 1011
+        },
+        "H14": {
+          "certificates": 26,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1382400000,
+          "watchdog": "time",
+          "readable": 1,
+          "best_correct": 1011
+        }
+      },
+      "rule": "abstain",
+      "selected": null,
+      "passed": false,
+      "null_silent": null,
+      "miss": "selector refused the 98% text"
+    },
+    "null_en": {
+      "arms": {
+        "H59": {
+          "certificates": 0,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1477935104,
+          "watchdog": "time",
+          "readable": 0,
+          "best_correct": null
+        },
+        "H14": {
+          "certificates": 0,
+          "status": "CAPPED",
+          "evaluable": true,
+          "peak_rss_bytes": 1395228672,
+          "watchdog": "time",
+          "readable": 0,
+          "best_correct": null
+        }
+      },
+      "rule": "abstain",
+      "selected": null,
+      "passed": false,
+      "null_silent": true,
+      "miss": null
+    }
+  }
+}

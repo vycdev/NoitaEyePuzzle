@@ -1,3 +1,27 @@
+## Daily summary — November 20, 2026, step 1502
+
+We compared two ways of searching the same practice puzzles with only 385 of 1,027 letters supplied.
+The rule that looked for identical answers across both searches abstained on all earlier pools after the accurate answers were removed.
+The combined searches returned two readable English texts, with 1,026 and 1,027 letters correct, and both reproduced every encoded message.
+The two other puzzles held accurate enough answers that the rule passed over, and the shuffled control stayed silent.
+The fresh test stayed closed because the practice test required three qualifying returns.
+
+<!-- BEGIN_AGREE38_1502 -->
+## Step 1502 · AGREE38
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1502-SELECT | Compare three agreement rules after C1 abstains, with full paired archives, both pools stripped of qualifying texts, and archived suffix shuffles. | FROZEN. All choices tied at 6/16 qualifying full views, 0/16 wrong truth-removed returns with 11 nonempty views, 0/4 shuffle returns. Exact agreement won the declared tie-break. |
+| 1502-DEV | Complete H14 on the frozen 1497 plants and shuffle, and select from H59 + H14. | FAIL. C1 selected EN_c at 1,026 and en1 at 1,027, both with all nine messages exact. The fallback added zero. EN_a and fi0 each had a 1,011-letter legal text and zero exact overlap. The shuffle had zero certificates. |
+| 1502-FRESH | Run a sealed four-plant fresh gate only after at least three qualifying development returns and a silent shuffle. | CLOSED. Development returned two. |
+
+| Law | Readers | Cards | Known | Engine | Result | Budget |
+|---|---|---:|---|---|---|---|
+| L1249 | Floor, supplied | 29 | 3/8 (385/1,027) | H59 + H14 with C1 then exact agreement | Development 2/4 at 98%, silent shuffle, fresh closed | 1,200 awake seconds and 400 texts per arm and case |
+
+[Report](AGREE38_20261120.md) · [Receipts](../results/agree38_1502_20261120/)
+<!-- END_AGREE38_1502 -->
+
 ## Daily summary — November 20, 2026, step 1497
 
 We tested two ways of searching four practice puzzles with only 385 of their 1,027 letters supplied.
