@@ -192,8 +192,8 @@ def verify_round_trip(case, row):
                 characters=len(row["flat"]), two_replays=True)
 
 
-def stage0():
-    checkpoint("STAGE0_START", status="RUNNING")
+def stage0(*, rebuild=False):
+    checkpoint("ARCHIVE_REBUILD_START" if rebuild else "STAGE0_START", status="RUNNING")
     # Step 1521 uses its predecessor freeze for development and publishes
     # those dependencies with the fresh plan.
     plan = arc.receipt(arc.PINS, "FRESH_PLAN")
@@ -255,10 +255,18 @@ def stage0():
     assert audit and NAMED <= diagnoses.keys()
     assert all(info["rows"] > 0 for info in controls.values())
     write(WORK / "residual_profile.json", controls)
+    profile = file_pin(WORK / "residual_profile.json")
+    calibration_pool = file_pin(negative_path)
+    if rebuild:
+        original = arc.read(OUT / "STAGE0.json")
+        assert (decisions, diagnoses) == (original["decisions"], original["diagnostics"])
+        assert profile == original["residual_profile"] and calibration_pool == original["calibration_pool"]
+        checkpoint("ARCHIVE_REBUILD", status="PASS", pool=calibration_pool, residual_profile=profile)
+        return
     checkpoint("STAGE0", status="PASS", decisions=decisions, diagnostics=diagnoses,
                known_key=audit, c1_floor=arc.FLOOR, c1_worst=arc.read(floor.GUARDS)["cutoffs"]["worst_message"],
-               c1_adapter_checks=len(decisions), residual_profile=file_pin(WORK / "residual_profile.json"),
-               calibration_pool=file_pin(negative_path), no_solver_calls=True)
+               c1_adapter_checks=len(decisions), residual_profile=profile,
+               calibration_pool=calibration_pool, no_solver_calls=True)
 
 
 def watchdog_diagnostic():
@@ -373,15 +381,22 @@ def calibrate(rows):
     return winners, menu
 
 
-def stage1():
+def stage1(*, recheck=False, sources_only=False):
     assert arc.read(OUT / "STAGE0.json")["status"] == "PASS"
-    checkpoint("STAGE1_START", status="RUNNING", plan=file_pin(OUT / "CALIBRATION_PLAN.md"))
-    source_receipt = OUT / "HELDOUT_SOURCES.json"
+    stage = "STAGE1_RECHECK" if recheck else "STAGE1"
+    plan = OUT / "CALIBRATION_PLAN.md"
+    source_receipt = OUT / ("HELDOUT_SOURCES_RECHECK.json" if recheck else "HELDOUT_SOURCES.json")
+    checkpoint(stage + "_START", status="RUNNING", plan=file_pin(plan))
     if source_receipt.exists():
         reservation = arc.read(source_receipt)
     else:
-        reservation = sources.reserve(headroom)
+        previous = arc.read(OUT / "HELDOUT_SOURCES.json")["books"] if recheck else ()
+        reservation = sources.reserve(headroom, previous)
         write(source_receipt, reservation)
+    if sources_only:
+        return
+    if recheck:
+        assert arc.read(OUT / "ARCHIVE_REBUILD.json")["status"] == "PASS"
     rows = defaultdict(lambda: defaultdict(list))
     unique = defaultdict(set)
     cache_by_text = {}
@@ -405,7 +420,7 @@ def stage1():
         rows[language]["archived_shuffle"]
     winners, menu = calibrate(rows)
     verdict = "PASS" if all(row["fraction"] >= .9 for row in winners.values()) else "FAIL"
-    checkpoint("STAGE1", status=verdict, winners=winners, menu=menu,
+    checkpoint(stage, status=verdict, winners=winners, menu=menu,
                nominal_margin=MARGIN, draw_seed=DRAW_SEED, framing=RUNG,
                counts={language: {key: len(values) for key, values in classes.items()}
                        for language, classes in rows.items()},
@@ -418,7 +433,7 @@ def stage1():
                residual_profile=file_pin(WORK / "residual_profile.json"))
     if verdict == "PASS":
         configs = {lang: {field: row[field] for field in ("score", "threshold")} for lang, row in winners.items()}
-        checkpoint("C2_FREEZE", status="FROZEN", config=configs, calibration=file_pin(OUT / "STAGE1.json"),
+        checkpoint("C2_FREEZE", status="FROZEN", config=configs, calibration=file_pin(OUT / f"{stage}.json"),
                    assets=[file_pin(ASSETS / f"{model}_{lang}.bin")
                            for lang in ("en", "fi") for model in ("lm", "S")],
                    code=[file_pin(Path(__file__).parent.resolve() / name) for name in (
@@ -429,8 +444,8 @@ def stage1():
 
 def stage2():
     freeze = OUT / "C2_FREEZE.json"
-    assert arc.read(OUT / "STAGE1.json")["status"] == "PASS"
     data = arc.read(freeze)
+    assert arc.read(arc.checked(data["calibration"]))["status"] == "PASS"
     assert sources.git("show", f"origin/main:{freeze.relative_to(arc.ROOT)}").encode() == freeze.read_bytes()
     for pin in data["code"] + data["assets"] + [data["calibration"]]:
         arc.checked(pin)
@@ -492,4 +507,7 @@ if __name__ == "__main__":
 
     signal.signal(signal.SIGALRM, timed_out)
     signal.setitimer(signal.ITIMER_REAL, arc.read(START)["limit_seconds"] - headroom())
-    {"stage0": stage0, "watchdogs": watchdog_diagnostic, "stage1": stage1, "stage2": stage2}[action]()
+    {"stage0": stage0, "watchdogs": watchdog_diagnostic, "stage1": stage1, "stage2": stage2,
+     "rebuild": lambda: stage0(rebuild=True),
+     "reserve-recheck": lambda: stage1(recheck=True, sources_only=True),
+     "recheck": lambda: stage1(recheck=True)}[action]()

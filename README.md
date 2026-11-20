@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**SELFLOOR, step 1526.** The best held-out readability floors accepted 9/64 English and 6/64 Finnish positives with zero negative accepts. The replacement stopped at calibration. [Report](notes/SELFLOOR_20261120.md)
+**SELFLOOR, step 1526.** The best held-out readability floors accepted 5/64 English and 6/64 Finnish positives with zero negative accepts. The replacement stopped at calibration. [Report](notes/SELFLOOR_20261120.md)
 
 **PROOFSEL, step 1474.** The selector checks for legal texts more than 20 letters from a candidate when C1 abstains. [Report](notes/PROOFSEL_20261119.md)
 

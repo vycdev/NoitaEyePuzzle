@@ -3,7 +3,7 @@
 We checked how the puzzle program decides whether a possible answer looks readable.
 Its old rule had rejected three practice answers that matched at least 1,007 of 1,027 characters.
 We tested eight ways to make that decision using passages from sixteen books and known wrong answers.
-The best rules kept wrong answers out while accepting only nine English passages and six Finnish passages.
+The best rules kept wrong answers out while accepting only five English passages and six Finnish passages.
 The next experiment will trace why two earlier searches produced no possible answers.
 
 ## Step 1526 · SELFLOOR
@@ -11,9 +11,18 @@ The next experiment will trace why two earlier searches produced no possible ans
 | Tier 1 ID | Hypothesis and test | Result |
 |---|---|---|
 | 1526-C1-REPLAY | A miscalibrated readability floor explains near-exact abstentions. Replay the archived selector and compare the best certificate with the exact practice text. | CONTROL PASS. All 51 decisions and witness bytes reproduced. Both floors failed for 1,027-letter 1516 EN0 and 1,016-letter 1523 FI1, including their exact texts. The 1,009-letter 1523 EN1 failed both, and its exact text passed both. A separate 1,025-letter 1498 excluded arm cleared both floors and still abstained. |
-| 1526-HELDOUT-FLOOR | A replacement readability floor can accept at least 90% of fresh book passages with up to 20 simulated errors and zero negatives. | NOTHING. Best English 9/64 and Finnish 6/64, all clean. Zero of 8,143 negative observations accepted at a 0.015 required margin. C2 freeze and re-grade stopped at Stage 1. |
+| 1526-HELDOUT-FLOOR | A replacement readability floor can accept at least 90% of fresh book passages with up to 20 simulated errors and zero negatives. | NOTHING. After replacing two works listed in older source records, best English 5/64 and Finnish 6/64, all clean. Zero of 8,143 negative observations accepted at a 0.015 required margin. C2 freeze and re-grade stopped at Stage 1. |
 
 [Report](SELFLOOR_20261120.md) · [Receipts](../results/selfloor_1526_20261120/)
+
+# Step 1525 · KNOWN391
+
+The frozen union read three of four opened practice plants with 391 letters known, and every chosen key reproduced all nine messages exactly. The shuffle yielded no certificate, EN0 had an empty pool, and four fresh plants plus a matched shuffle are sealed for the handoff.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1525 | 1 | Shortening each 7/18 prefix by one letter preserves both 29-card L1249 floor-reader encodings. Compare against brute force, replay the four keys and try a legal wrong row. | CORRECTNESS PASS. Nine strict prefixes total 391. Both engines matched all 10 toys, both accepted all four supplied keys and the legal wrong row failed full replay after matching 391 reads. | Pinned 1493 engine blobs, 4 GiB RSS per child. | [Stage 0](../results/known391_1525_20261120/STAGE0.json) |
+| 2026-11-20 | 1525 | 1 | The frozen 1498 union and 1514 repair on eligible abstentions reach 3/4 at 391/1,027 known. | DEVELOPMENT PASS 3/4. Picks 1,027, 1,025 and 1,025 with four certified residuals, zero wrong picks and silent shuffle. EN0 had an empty pool and was the sole search miss. Zero eligible repairs or truth-removed views. Fresh inputs sealed with 144.28 minutes remaining. | 1,200 awake s and 400 texts per union arm. 900 s and 2,000 texts for eligible pinned E+P. | [Report](KNOWN391_20261120.md) |
 
 ## Step 1522 · LJGRADE31
 
