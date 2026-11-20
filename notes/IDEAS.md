@@ -1,3 +1,26 @@
+## Daily summary — November 20, 2026, step 1490
+
+We tested a puzzle solver that models every card reading at once with three eighths of the practice text supplied.
+It matched exhaustive checks on twelve small puzzles and reproduced eight larger practice puzzles when given their keys.
+One hundred earlier solutions also fit the new solver and reproduced all nine messages in each check.
+At ten minutes per case, both pilot searches ended without a complete solution or readable text.
+The stop rule kept the larger panels and the fresh test closed, so the benchmark remains at seven sixteenths known.
+
+<!-- BEGIN_EPLUS38_1490 -->
+## Step 1490 · EPLUS38
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1490-PORT | Encode all 642 hidden reads and the prefix card paths in one formula at 29 cards and 385 known reads. | CORRECTNESS PASS. 12/12 toys, 8/8 supplied keys, 100/100 archived witnesses and one legal prefix-compatible wrong row UNSAT. Largest formula 4,275,455 clauses, estimated peak 2.41 GiB, Stage 0 measured peak 1.53 GiB. |
+| 1490-PILOT | Test the frozen engine on development EN_a and opened en0 with C1 unchanged. | STOP RULE. Zero complete models and zero certificates on both cases at 600 seconds each. Opened and development panels, both shuffles, archive union and fresh test remained closed. |
+
+| Step | Setup | Known text | Result | Budget |
+|---|---|---|---|---|
+| 1490 | L1249, supplied floor readers, 29 cards, E+P | 3/8 (385/1,027) | 0/2 pilot certificates. No qualifying fresh result. | 600 awake seconds and 400 texts per pilot case. |
+
+[Report](EPLUS38_20261120.md) · [Receipts](../results/eplus38_1490_20261120/)
+<!-- END_EPLUS38_1490 -->
+
 ## Daily summary — November 19, 2026, step 1485
 
 We tested a practice puzzle solver that guesses a hidden letter before choosing detailed card moves.
@@ -31960,3 +31983,26 @@ Readable synthetic text appeared, but the unchanged engine and the engine given 
 | 2026-11-20 | 1488 | 1 | Add L1249 type assumptions for 29 cards with supplied floor readers and 3/8 known, then test exact key sets and archived replay. | CORRECTNESS PASS. Eighteen archived message replays, supplied key SAT, legal wrong row UNSAT, and 440 keys across all 216 toy type assignments matched brute force. | Two workers and 4 GiB watchdog per child. | [Stage 0](../results/typeprobe38_1488_20261120/STAGE0.json) |
 | 2026-11-20 | 1488 | 1 | Require at least two extra 98% C1 returns with all true types supplied on four 3/8 practice cases. | NOTHING for C1 gains. Baseline 0/4 and oracle 0/4. EN_a oracle best 1,011/1,027 with exact replay and C1 abstention. Two oracle children hit the memory watchdog. Probe, broader panel and fresh gate stayed closed. | 600 awake seconds and 400 texts per case and arm. | [Stage 1](../results/typeprobe38_1488_20261120/STAGE1.json) |
 | 2026-11-20 | 1488 | 1 | Supply only the true types of letters absent from each known prefix, with C1 unchanged. | NOTHING for C1 gains. 0/4. Best legal EN_a candidate 1,018/1,027, opened fi1 1,002/1,027. Absent type counts were 4, 9, 4 and 6. | Same 600-second and 400-text caps. | [Absent types](../results/typeprobe38_1488_20261120/ABSENT.json) |
+
+<!-- FOLDED_step1482_IDEAS_ROWS -->
+<!-- Original notes/pending/step1482_IDEAS_ROWS.md · 0ec0def1bf75ddb1937afc101dab4b3fa7018e60 · SHA-256 80bc71d051f8cf419f3052807f09d892e984c5e7b655b87ab0bf39a20f9d3bea -->
+# Step 1482 · November 19, 2026
+
+Known-prefix propagation matched brute force on 24 seven-card puzzles, and seeded window repair gained 5 characters on the English pilot. The run earned no new qualifying W4 7/16 tracked result.
+
+| Date / step / tier | Hypothesis and test | Result | Receipt |
+| --- | --- | --- | --- |
+| 2026-11-19 / 1482 / Tier 1 | Known-prefix card paths bring forward the first complete SAT assignment on opened English W4 puzzles. 29 cards, floor readers, names unknown, 7/16 known. | Exact toy sets. First new_en_C1 raw SAT at 572.1 s. Pilot PASS. Panel FAIL. Gate NOT_AUTHORIZED. | [W4REPAIR](W4REPAIR_20261119.md) |
+| 2026-11-19 / 1482 / Tier 1 | Exact hidden-text windows with frozen C1 scoring improve an archived 909-character certificate under 1,200 awake seconds. | A_en gained 5 correct characters. Pilot PASS. Panel FAIL. Gate NOT_AUTHORIZED. | [Pilot](../results/w4repair_1482_20261119/STAGE2.json) |
+
+<!-- FOLDED_step1484_IDEAS_ROWS -->
+<!-- Original notes/pending/step1484_IDEAS_ROWS.md · 9f5c8239ce2d72b80d34083a33ffe3d6634aaf81 · SHA-256 0c382f1fec29d7f779db06528633cb804318ae9ba3f4a42bdd5b779af9014976 -->
+# Step 1484 · DECKSTEP30
+
+At 30 cards the frontier and clause solvers qualified 1 and 2 plants, respectively, under C1. The 31-card clause probe still stalled with early hidden letters supplied, and the timing data do not justify an 83-card compute projection.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | --- | ---: | --- | --- | --- | --- |
+| 2026-11-19 | 1484 | 1 | Pair four fresh 30-card L1249 draws with opened 29/31 text, then check key legality and finite toys. | CORRECTNESS PASS. 36 exact message replays, SAT supplied key, UNSAT wrong legal row, 12/12 toys. | Two workers, 4 GiB per child. | [Stage 0](../results/deckstep30_1484_20261119/STAGE0.json) |
+| 2026-11-19 | 1484 | 1 | Locate the 31-card clause stall with a first-hidden-letter oracle on en1 and the 29-card en0 comparison. | The 31-card ladder returned no certificates on en1. The 29-card control certified in 17.78–30.73 s. The fi0 first failures were M1:84, M1:94, M1:98. The third was inferred from the archived replay maxima. | 300 s per rung. | [Stage 1](../results/deckstep30_1484_20261119/STAGE1.json) |
+| 2026-11-19 | 1484 | 1 | Try 30 cards with F2 and compact clauses at 7/16 known and compare certificate times at 29 and 31. | UNCLEAR. At 30 cards the frontier and clause solvers qualified 1 and 2 plants, respectively, under C1. The 3-of-4 practice threshold was unmet, so the fresh gate was skipped. No long job was requested. | 1,200 s and 400 texts per case. | [Stage 2](../results/deckstep30_1484_20261119/STAGE2.json) |
