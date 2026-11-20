@@ -1,0 +1,642 @@
+--- b06879a83:scripts/es1487_watch.py
++++ scripts/ep1490_watch.py
+@@ -17,2 +17,2 @@
+-WORK = Path("results/eagersuffix30_1487_20261120/generated")
+-OUT = Path("results/eagersuffix30_1487_20261120")
++WORK = Path("results/eplus38_1490_20261120/generated")
++OUT = Path("results/eplus38_1490_20261120")
+--- b06879a83:scripts/es1487_checks.py
++++ scripts/ep1490_checks.py
+@@ -2,0 +3,2 @@
++from itertools import islice
++import json
+@@ -14,2 +16,2 @@
+-from es1487_engine import build, decode, solve
+-from sc1409_replay_io import read, text_hash, write
++from ep1490_engine import build, decode, solve
++from sc1409_replay_io import read, text_hash, verify, write
+@@ -20 +22 @@
+-def estimate(entries):
++def estimate(entries, arm):
+@@ -24 +26 @@
+-        full = build(CountOnly(), case, root, "E")
++        full = build(CountOnly(), case, root, arm)
+@@ -92 +94 @@
+-def archive(out, label, entry, arm, start_at=0):
++def archive(out, label, entry, arm):
+@@ -94,6 +96,3 @@
+-    truth = read(entry["answer"]["path"])
+-    records = read(entry["archived_output"]["path"])["certificates"]
+-    assert len(records) in (346, 400)
+-    keys = [truth, *(row["witness"] for row in records)]
+-    assert 0 <= start_at < len(keys)
+-    tested = start_at
++    truth = read(entry["answer"]["path"]) if entry.get("answer") else None
++    archives = entry.get("archived_outputs", [])
++    tested = {str(item["step"]): 0 for item in archives}
+@@ -104,6 +103,4 @@
+-        for j in range(start_at, len(keys)):
+-            key = keys[j]
+-            replay(case.packet(), key)
+-            # The planted check uses only key assumptions. Archived checks
+-            # also supply the text to test the entire archived assignment.
+-            assert solver.solve(assumptions=assumptions(model, key, bool(j))), (label, j)
++
++        def check(key, given_text):
++            flat = replay(case.packet(), key)
++            assert solver.solve(assumptions=assumptions(model, key, given_text)), label
+@@ -112,5 +109 @@
+-            tested += 1
+-            if j % 25 == 0:
+-                write(out, dict(status="RUNNING", label=label, tested=tested))
+-    return dict(status="PASS", label=label, resumed_after=start_at, planted="SAT", archive_sat=tested - 1,
+-                exact_messages=tested * 9, replay_rejections=0, cnf=model.formula.counts())
++            return flat
+@@ -117,0 +111,24 @@
++        if truth:
++            check(truth, False)
++        for item in archives:
++            path = Path(verify(item["path"])["path"])
++            if item["step"] == 1485:
++                with path.open() as stream:
++                    rows = [json.loads(line) for line in islice(stream, item["sample"])]
++                meta = Path(verify(item["metadata"])["path"])
++                with meta.open() as stream:
++                    hashes = [json.loads(line)["text_sha256"] for line in islice(stream, item["sample"])]
++            else:
++                rows = read(path)["certificates"][:item["sample"]]
++                hashes = [row["text_sha256"] for row in rows]
++            assert len(rows) == item["sample"]
++            for row, digest in zip(rows, hashes, strict=True):
++                key = row["witness"]
++                assert text_hash(key["plaintext"]) == digest
++                check(key, True)
++                tested[str(item["step"])] += 1
++                if tested[str(item["step"])] % 10 == 0:
++                    write(out, dict(status="RUNNING", label=label, samples=tested, planted="SAT"))
++    total = sum(tested.values()) + bool(truth)
++    return dict(status="PASS", label=label, planted="SAT" if truth else None, samples=tested,
++                exact_messages=total * 9, replay_rejections=0, cnf=model.formula.counts())
+@@ -118,0 +136 @@
++
+@@ -120 +138 @@
+-    """Find a legal replacement row that still decrypts all 449 opening reads."""
++    """Find a legal replacement row that still decrypts all 385 opening reads."""
+@@ -167 +185,2 @@
+-    entries = read(manifest)["cases"]
++    settings = read(manifest)
++    entries = settings.get("checks", settings["cases"])
+@@ -169 +188 @@
+-        result = estimate(entries)
++        result = estimate({label: entries[label] for label in settings["count_order"]}, *extra)
+@@ -171 +190 @@
+-        result = toys(out, load_case(entries["en0"]["clause"]["path"]), *extra)
++        result = toys(out, load_case(entries["opened_en0"]["clause"]["path"]), *extra)
+@@ -173,2 +192,2 @@
+-        label, arm, *restart = extra
+-        result = archive(out, label, entries[label], arm, int(restart[0]) if restart else 0)
++        label, arm = extra
++        result = archive(out, label, entries[label], arm)
+@@ -177 +196 @@
+-        result = wrong(entries["en0"], entries["en1"], *extra)
++        result = wrong(entries["opened_en0"], entries["opened_en1"], *extra)
+--- b06879a83:scripts/es1487_run.py
++++ scripts/ep1490_run.py
+@@ -1,2 +1,4 @@
+-"""Run the eager-suffix comparison and record compact, synthetic-only receipts."""
+-from collections import Counter
++"""Run the frozen eager puzzle engine on the opened 29-card practice inputs."""
++from dataclasses import replace
++from hashlib import sha256
++from importlib.metadata import version
+@@ -7 +9 @@
+-from es1487_watch import GIB, Job, OUT, PYTHON, WORK, checkpoint, initialize_clock, setup, supervise
++from ep1490_inputs import controls
+@@ -8,0 +11 @@
++from ep1490_watch import GIB, Job, OUT, PYTHON, WORK, checkpoint, initialize_clock, remaining, setup, supervise
+@@ -10,3 +13,2 @@
+-from ds1484_packets import replay
+-from lr1434_score import Model, select
+-from sc1409_replay_io import pin, read, text_hash, verify, write
++from ds1484_packets import graph, replay
++from sc1409_replay_io import native_input, pin, read, text_hash, verify, write
+@@ -14,4 +16,13 @@
+-SOURCE = Path("results/deckstep30_1484_20261119")
+-REVISION = "9f5c8239c"
+-PANEL = ("en0", "en1", "fi0", "fi1", "null")
+-THRESHOLDS = Path("results/deckclause_1483_20261119/PINS.json")
++ROOT = Path.cwd()
++LANE2 = ROOT.with_name("NoitaEyePuzzle-lane2")
++SOURCE = Path("results/frontier38_1477_20261119")
++TRACE = Path("results/trace38_1480_20261119")
++TEXTFIRST = Path("results/textfirst38_1485_20261119")
++TYPEPROBE = Path("results/typeprobe38_1488_20261120")
++UPSTREAM = WORK / "upstream"
++REVISION = "b06879a83b24d2484e07ba5718fd71852a42fd75"
++UPSTREAM_OUT = "results/eagersuffix30_1487_20261120"
++OPENED = ("opened_en0", "opened_en1", "opened_fi0", "opened_fi1")
++DEV = ("dev_EN_a", "dev_EN_c", "dev_en1", "dev_fi0")
++NULLS = ("null_en", "null_fi")
++PILOT = ("dev_EN_a", "opened_en0")
+@@ -19,0 +31,2 @@
++ARM = "E+P"
++PREFIXES = (37, 38, 44, 38, 51, 46, 44, 45, 42)
+@@ -33 +46,2 @@
+-    supervise(**{str(i): lane(queue) for i, queue in enumerate(queues)})
++    if queues:
++        supervise(**{str(i): lane(queue) for i, queue in enumerate(queues)})
+@@ -37,4 +51,7 @@
+-def committed(path):
+-    frozen = subprocess.check_output(["git", "show", f"{REVISION}:{path}"], timeout=25)
+-    assert frozen == path.read_bytes(), path
+-    return pin(path)
++def historical(spec, alternate=LANE2):
++    path = Path(spec["path"])
++    if not path.is_file():
++        path = alternate / path
++    actual = pin(path)
++    assert all(actual[key] == spec[key] for key in ("bytes", "sha256")), (spec, actual)
++    return actual
+@@ -43,30 +60,13 @@
+-def freeze():
+-    inputs, stage2, pilot_seal, rest_seal, pins = [SOURCE / (name + ".json") for name in (
+-        "INPUTS", "STAGE2", "STAGE2_PILOT_SEAL", "STAGE2_REMAINDER_SEAL", "PINS")]
+-    sources = [committed(path) for path in (inputs, stage2, pilot_seal, rest_seal, pins,
+-               Path("scripts/lr1434_score.py"), Path("scripts/w4r1482_paths.py"),
+-               Path("scripts/ds1484_packets.py"), Path("scripts/ds1484_checks.py"))]
+-    old = read(pins)
+-    sources.extend(verify(spec) for spec in old["sources"])
+-    sources.extend(verify(spec) for spec in old["score_assets"])
+-    sources.extend(verify(spec) for spec in old["C1"]["code"])
+-    sources.extend(verify(old["C1"][field]) for field in ("thresholds", "source"))
+-    sources.extend(verify(old[field]) for field in ("root_export", "root_source"))
+-    seals = {}
+-    for path in (pilot_seal, rest_seal):
+-        seal = read(path)
+-        seals.update({name.removeprefix("dev30_"): row["root"] for name, row in seal["roots"].items()})
+-        for label in PANEL:
+-            item = seal["solver_outputs"].get(f"dev30_clause_{label}")
+-            if item:
+-                seals[label + "_archive"] = item["files"][0]
+-    entries = {}
+-    for label, entry in read(inputs)["cases"].items():
+-        entries[label] = {field: verify(entry[field]) if entry[field] else None
+-                          for field in ("clause", "answer")}
+-        entries[label].update(root=verify(seals[label]), archived_output=verify(seals[label + "_archive"]))
+-    return checkpoint("PINS", status="FROZEN", revision=REVISION, clause_commit=old["clause_commit"],
+-                      files=sources, cases=entries, stage1_seconds=600, stage2_seconds=1200, text_cap=CAP_TEXT,
+-                      minimum_characters=MINIMUM, workers=2, per_child_rss_limit=4 * GIB, disk_floor=6 * GIB,
+-                      optional_arm="Only if en1 has zero models and the pilot stop rule has not fired.",
+-                      pilot_stop="Both miss and en1 has no model or higher cumulative conflict count.")
++def original_pins():
++    paths = {f"scripts/es1487_{part}.py": UPSTREAM / f"ep1490_{part}.py"
++             for part in ("engine", "run", "checks", "watch")}
++    paths.update({f"{UPSTREAM_OUT}/{name}.json": UPSTREAM / f"{name}.json"
++                  for name in ("PINS", "SIZE", "STAGE0", "STAGE1", "STAGE2")})
++    records = {}
++    for origin, local in paths.items():
++        data = local.read_bytes()
++        oid = sha256(data).hexdigest()
++        blob = subprocess.check_output(["git", "hash-object", str(local)], text=True).strip()
++        records[origin] = dict(bytes=len(data), sha256=oid, git_blob=blob)
++    assert Path("scripts/ep1490_engine.py").read_bytes() == paths["scripts/es1487_engine.py"].read_bytes()
++    return records
+@@ -75,3 +75,32 @@
+-def check_job(name, cap, *extra):
+-    return Job(name, cap, lambda _: [PYTHON, "-B", "scripts/es1487_checks.py", name.split("_")[0],
+-                                     output(name), OUT / "PINS.json", *extra])
++def prepare_roots(entries, receipt_name="ROOTS"):
++    upstream = read(UPSTREAM / "PINS.json")
++    stock = read(TYPEPROBE / "PINS.json")
++    assert stock["root_source"]["sha256"] == upstream["files"][-1]["sha256"]
++    root_binary = historical(stock["root_binary"])
++    root_source = historical(stock["root_source"])
++    jobs = []
++    for label, entry in entries.items():
++        case = load_case(entry["clause"]["path"])
++        prefix = replace(case, crib=[line[:k] for line, k in zip(case.crib, PREFIXES, strict=True)],
++                         ciphertext=[line[:k] for line, k in zip(case.ciphertext, PREFIXES, strict=True)])
++        target = WORK / "inputs" / f"{label}.root.txt"
++        root = WORK / "inputs" / f"{label}.root.json"
++        native_input(prefix, target, 90)
++        jobs.append(Job("root_" + label, 90, lambda _, target=target, root=root:
++                        [root_binary["path"], target, root, "root"]))
++    timing = batch(jobs)
++    for label, entry in entries.items():
++        path = WORK / "inputs" / f"{label}.root.json"
++        root = read(path)
++        assert timing["root_" + label]["watchdog"] is None
++        if root["status"] == "ROOT_COMPLETE":
++            case = load_case(entry["clause"]["path"])
++            masks = root["root_domains"]
++            assert len(masks) == (graph(case.packet())[0] + case.a) * case.n
++            assert all(0 < mask < 1 << case.n for mask in masks)
++        else:
++            assert root["status"] == "UNSAT" and label.startswith("null_"), (label, root["status"])
++        entry["root"] = pin(path)
++    checkpoint(receipt_name, status="PASS", roots={label: entry["root"] for label, entry in entries.items()},
++               timing=timing, binary=root_binary, source=root_source)
++    return entries
+@@ -80 +109,26 @@
+-def stage0():
++def intake():
++    provenance = read(TRACE / "PINS.json")
++    receipts = [verify(item) for item in provenance["receipts"]]
++    pins = read(SOURCE / "PINS.json")
++    selector = read(verify(pins["freeze"])["path"])
++    files = [verify(item) for item in (*selector["implementation"], *selector["scoring"], selector["guards"])]
++    specs = read(SOURCE / "OPENED_INTAKE.json")
++    inputs = {}
++    for label in (*PILOT, *[x for x in OPENED + DEV + NULLS if x not in PILOT]):
++        spec = specs[label]
++        packet = verify(spec["clause"])
++        case = load_case(packet["path"])
++        assert (case.n, case.a, len(case.crib), sum(map(len, case.crib))) == (29, 27, 9, 1027)
++        assert case.readers == spec["reader_coordinates"] == [29 * x // 27 for x in range(27)]
++        assert all(all(x is not None for x in line[:k]) and all(x is None for x in line[k:])
++                   for line, k in zip(case.crib, PREFIXES, strict=True))
++        inputs[label] = dict(clause=packet)
++    return inputs, receipts, files, pins["freeze"]
++
++
++def check_job(name, mode, cap, *extra, manifest="PINS"):
++    return Job(name, cap, lambda _: [PYTHON, "-B", "scripts/ep1490_checks.py", mode,
++                                     output(name), OUT / f"{manifest}.json", *extra])
++
++
++def start():
+@@ -82,3 +136,19 @@
+-    manifest = freeze()["cases"]
+-    estimate_job = check_job("estimate", 100)
+-    timing = batch([estimate_job])
++    entries, receipts, selector_files, selector = intake()
++    prepare_roots(entries)
++    # At fixed 29 cards and 642 hidden reads, rank candidate sizes by the
++    # amount of reachable prefix support before exact count-only builds.
++    def support(label):
++        root = read(entries[label]["root"]["path"])
++        return sum(m.bit_count() for m in root.get("root_domains", ()))
++
++    count_order = sorted(entries, key=support, reverse=True)
++    primary = original_pins()
++    engine_files = [verify(item) for item in read(UPSTREAM / "PINS.json")["files"]
++                    if item["path"].startswith("scripts/")]
++    checkpoint("PINS", status="INPUTS_PINNED", upstream_revision=REVISION, upstream=primary,
++               engine_dependencies=engine_files, receipts=receipts, selector=selector, selector_files=selector_files,
++               cases=entries, count_order=count_order, stage1_seconds=600, stage2_seconds=1200,
++               text_cap=CAP_TEXT, minimum_characters=MINIMUM, workers=2,
++               disk_floor=6 * GIB, per_child_rss_limit=4 * GIB,
++               pilot_progress="A 1007-character certificate, any C1 return, or any opened_en0 certificate.")
++    timings = batch([check_job("estimate", "estimate", 300, ARM)])
+@@ -86,18 +156,11 @@
+-    # Use the largest final RSS per emitted clause among the pinned 1484
+-    # runs as an empirical upper estimate. Include process overhead and all
+-    # search allocations in the calibration, then check actual RSS separately.
+-    previous = [read(entry["archived_output"]["path"]) for entry in manifest.values()]
+-    ratio = max(row["peak_rss_bytes"] / row["current_cnf"]["clauses"] for row in previous)
+-    estimated_rss = max(c["cnf"]["clauses"] for c in formulas.values()) * ratio
+-    # Also estimate initial allocation separately to distinguish the load
+-    # from the headroom for later search. The watchdog bounds actual peaks.
+-    load_ratio = max(row["initial_peak_rss_bytes"] / row["initial_cnf"]["clauses"] for row in previous)
+-    estimated_load = max(c["cnf"]["clauses"] for c in formulas.values()) * load_ratio
+-    arm = "E" if estimated_load <= 2.5 * GIB else "E2"
+-    del previous
+-    checkpoint("SIZE", status="ESTIMATED", arm=arm, formulas=formulas, estimated_load_bytes=round(estimated_load),
+-               historical_load_bytes_per_clause=load_ratio, historical_peak_bytes_per_clause=ratio,
+-               conservative_search_extrapolation_bytes=round(estimated_rss), timing=timing)
+-    batch([check_job("toys_" + arm, 300, arm), check_job("wrong_" + arm, 300, arm)])
+-    batch([check_job("archive_en0", 850, "en0", arm), check_job("archive_fi1", 850, "fi1", arm)])
+-    stage0_finish()
++    history = read(UPSTREAM / "SIZE.json")
++    largest = max(formulas, key=lambda label: formulas[label]["cnf"]["clauses"])
++    clauses = formulas[largest]["cnf"]["clauses"]
++    estimated = round(clauses * history["historical_peak_bytes_per_clause"])
++    checkpoint("SIZE", status="ESTIMATED", arm=ARM, largest=largest, count_order=count_order, formulas=formulas,
++               estimated_search_peak_bytes=estimated, historical_peak_bytes_per_clause=history["historical_peak_bytes_per_clause"],
++               estimated_load_bytes=round(clauses * history["historical_load_bytes_per_clause"]), timing=timings)
++    if estimated > 3.5 * GIB:
++        checkpoint("STAGE0", status="MEMORY_PREFLIGHT_STOP", threshold_bytes=int(3.5 * GIB))
++        return
++    checkpoint("STAGE0_COUNT_DONE", status="PASS", next_stage="Toy and archived correctness checks")
+@@ -106,24 +168,0 @@
+-def stage0_finish():
+-    arm = read(OUT / "SIZE.json")["arm"]
+-    names = ("toys_" + arm, "wrong_" + arm, "archive_en0", "archive_fi1")
+-    times = {name: read(output(name + ".timing")) for name in names}
+-    checks = {name: read(output(name)) for name in names}
+-    assert all(row["reaped"] and row["watchdog"] in {None, "time"} for row in times.values())
+-    remainders = []
+-    for label in ("en0", "fi1"):
+-        name = "archive_" + label
+-        if times[name]["watchdog"] == "time":
+-            assert checks[name]["status"] == "RUNNING"
+-            remainders.append(check_job(f"archive_tail_{label}", 1050, label, arm, checks[name]["tested"]))
+-    if remainders:
+-        checkpoint("STAGE0_ARCHIVE_RESUME", status="RUNNING", completed_batches=checks)
+-        retry = batch(remainders)
+-        assert all(row["reaped"] and row["watchdog"] is None for row in retry.values())
+-        times.update(retry)
+-        for name in retry:
+-            checks[name.replace("_tail", "")] = read(output(name))
+-    assert Counter(row["n"] for row in checks["toys_" + arm]["cases"]) == {7: 6, 9: 6}
+-    assert [checks[f"archive_{label}"]["archive_sat"] for label in ("en0", "fi1")] == [346, 400]
+-    assert all(row["replay_rejections"] == 0 for row in checks.values())
+-    checkpoint("STAGE0", status="PASS", arm=arm, timing=times, checks=checks,
+-               historical_fi0_model_note="Use the stage 2 grading-audit totals as the final baseline.")
+@@ -130,0 +170,21 @@
++def stage0():
++    assert read(OUT / "STAGE0_COUNT_DONE.json")["status"] == "PASS"
++    entries = read(OUT / "PINS.json")["cases"]
++    checkpoint("STAGE0_CONTROLS_START", status="RUNNING")
++    checks = controls(entries, WORK, OPENED, DEV, TEXTFIRST, TYPEPROBE, load_case, historical)
++    checkpoint("CONTROL_INPUTS", status="PINNED", cases=checks)
++    jobs = [check_job("toys", "toys", 300, ARM, manifest="CONTROL_INPUTS"),
++            check_job("wrong", "wrong", 300, ARM, manifest="CONTROL_INPUTS")]
++    jobs.extend(check_job("check_" + label, "archive", 800 if label == "dev_EN_a" else 220,
++                          label, ARM, manifest="CONTROL_INPUTS") for label in (*DEV, *OPENED))
++    timing = batch(jobs)
++    assert all(row["reaped"] and row["watchdog"] is None for row in timing.values()), timing
++    toys, wrong = (read(output(name)) for name in ("toys", "wrong"))
++    assert len(toys["cases"]) == 12 and toys["replay_rejections"] == 0
++    assert wrong["wrong_legal_row"] == "UNSAT" and wrong["prefix_compatible"]
++    records = {label: read(output("check_" + label)) for label in OPENED + DEV}
++    assert all(row["status"] == "PASS" and row["planted"] == "SAT" for row in records.values())
++    counts = {step: sum(row["samples"].get(step, 0) for row in records.values()) for step in ("1485", "1488")}
++    assert counts == {"1485": 50, "1488": 50}
++    checkpoint("STAGE0", status="PASS", arm=ARM, toys=toys, wrong=wrong, supplied=records,
++               archived_samples=counts, timing=timing, peak_rss_bytes=max(x["peak_rss_bytes"] for x in timing.values()))
+@@ -132 +192,2 @@
+-def run_job(prefix, label, arm, cap, entries):
++
++def run_job(prefix, label, cap, entries):
+@@ -135 +196 @@
+-    return Job(name, cap, lambda start: [PYTHON, "-B", "scripts/es1487_engine.py", entry["clause"]["path"],
++    return Job(name, cap, lambda start: [PYTHON, "-B", "scripts/ep1490_engine.py", entry["clause"]["path"],
+@@ -137 +198 @@
+-                                         CAP_TEXT, start, arm])
++                                         CAP_TEXT, start, ARM])
+@@ -140,46 +201,9 @@
+-def grade(name, timing, entry):
+-    path = output(name)
+-    result = read(path) if path.is_file() else {}
+-    case = load_case(entry["clause"]["path"])
+-    packet = case.packet()
+-    truth = read(entry["answer"]["path"]) if entry["answer"] else None
+-    reference = replay(packet, truth) if truth else None
+-    startup = result.get("solver_startup_seconds", 0)
+-    candidates = [row for row in result.get("certificates", []) if
+-                  row["seconds"] + startup <= timing["budget_seconds"] and row["peak_rss_bytes"] < 4 * GIB]
+-    complete = bool(result and timing["reaped"] and (timing["returncode"] == 0 or timing["watchdog"] == "time"))
+-    assert len(candidates) <= CAP_TEXT
+-    assert not result.get("replay_rejections", 0)
+-    texts = [replay(packet, row["witness"]) for row in candidates]
+-    assert len(set(texts)) == len(texts)
+-    assert all(text_hash(row["witness"]["plaintext"]) == row["text_sha256"] for row in candidates)
+-    best = chosen = None
+-    readable = 0
+-    if candidates:
+-        selection, scores = select(Model(case), candidates, read(THRESHOLDS)["scoring_rule"]["thresholds"])
+-        readable = sum(row["old4"] >= -2.46 for row in scores)
+-        residuals = [None if reference is None else [i for i, (left, right) in enumerate(zip(text, reference, strict=True))
+-                                                    if left != right] for text in texts]
+-        if reference is not None:
+-            best = len(reference) - min(map(len, residuals))
+-        index = selection["C1"]
+-        if index is not None:
+-            differences = residuals[index]
+-            chosen = dict(scores[index], exact_messages=9, equivalent=reference is not None,
+-                          residual_positions=differences,
+-                          correct=None if differences is None else len(reference) - len(differences))
+-    build_time = result.get("build_and_root_seconds")
+-    search_time = result["elapsed"] - build_time if build_time is not None else None
+-    conflicts = result.get("sat", {}).get("conflicts")
+-    return dict(status=result.get("status", "BEFORE_SNAPSHOT"), timing=timing,
+-                output=pin(path) if path.is_file() else None, evaluable=complete,
+-                first_certificate_seconds=candidates[0]["seconds"] + startup if candidates else None,
+-                first_model_seconds=result.get("first_model_seconds"), models=result.get("complete_sat_models"),
+-                replay_rejections=result.get("replay_rejections"), certificates=len(candidates),
+-                best_correct=best, C1=chosen, readable=readable,
+-                pass_98=bool(complete and truth and chosen and chosen["correct"] >= MINIMUM),
+-                null_clean=complete and chosen is None and readable == 0 if truth is None else None,
+-                conflicts=conflicts, conflict_rate=conflicts / search_time if search_time else None,
+-                peak_rss_bytes=timing["peak_rss_bytes"], initial_rss_bytes=result.get("initial_peak_rss_bytes"),
+-                initial_cnf=result.get("initial_cnf"), final_cnf=result.get("current_cnf"),
+-                topology=result.get("topology"), build_seconds=build_time, search_seconds=search_time)
++def solve_panel(prefix, labels, cap, entries):
++    jobs = [run_job(prefix, label, cap, entries) for label in labels]
++    times = batch(jobs)
++    seals = {}
++    for label, job in zip(labels, jobs, strict=True):
++        path = output(job.name)
++        seals[label] = dict(output=pin(path) if path.is_file() else None, timing=times[job.name])
++    checkpoint(prefix.upper() + "_SEAL", status="SEALED", cases=seals)
++    return seals
+@@ -188,9 +212,18 @@
+-def panel(prefix, labels, arm, cap, entries):
+-    jobs = [run_job(prefix, label, arm, cap, entries) for label in labels]
+-    timing = batch(jobs)
+-    # Seal the complete set of candidate outputs before opening answers.
+-    outputs = {name: pin(output(name)) if output(name).is_file() else None for name in timing}
+-    checkpoint(prefix.upper() + "_SEAL", status="SEALED", outputs=outputs, timing=timing)
+-    grades = {label: grade(job.name, timing[job.name], entries[label]) for label, job in zip(labels, jobs, strict=True)}
+-    assert all(grades[label]["output"] == outputs[job.name] for label, job in zip(labels, jobs, strict=True))
+-    return grades
++def baseline_1488(label):
++    rows = {}
++    for stage in ("STAGE1", "ABSENT"):
++        path = TYPEPROBE / f"{stage}_{label}_SEALED.json"
++        for arm, item in read(path)["rows"].items():
++            result = read(historical(item["output"])["path"])
++            timing = item["timing"]
++            records = [row for row in result.get("certificates", ()) if row["seconds"] +
++                       result.get("solver_startup_seconds", 0) <= timing["cap_seconds"] and
++                       row["peak_rss_bytes"] < 4 * GIB]
++            startup = result.get("solver_startup_seconds", 0)
++            rows[arm] = dict(certificates=len(records), status=item["status"],
++                             first_model_seconds=result.get("first_model_seconds"),
++                             first_certificate_seconds=records[0]["seconds"] + startup if records else None,
++                             replay_rejections=result.get("rejected_partial_models"),
++                             conflicts=result.get("sat", {}).get("conflicts"),
++                             peak_rss_bytes=timing["peak_rss_bytes"], output=historical(item["output"]))
++    return rows
+@@ -199,5 +232,3 @@
+-def baseline(label):
+-    row = read(SOURCE / "STAGE2.json")["cases"][label]["clause"]
+-    fields = ("certificates", "first_certificate_seconds", "first_model_seconds", "models", "rejected_models",
+-              "best_correct", "C1", "conflicts", "peak_rss_bytes", "pass_98", "null_clean", "status")
+-    return {field: row[field] for field in fields}
++def assert_published(file):
++    for ref in ("HEAD", "origin/main"):
++        assert subprocess.check_output(["git", "show", f"{ref}:{file}"], timeout=25) == file.read_bytes()
+@@ -206,17 +237,2 @@
+-def stage1():
+-    arm = read(OUT / "STAGE0.json")["arm"]
+-    entries = read(OUT / "PINS.json")["cases"]
+-    labels = ("fi0", "en1")
+-    checkpoint("STAGE1_START", status="RUNNING", arm=arm)
+-    grades = panel("pilot", labels, arm, 600, entries)
+-    compare = {label: baseline(label) for label in labels}
+-    en1, fi0 = grades["en1"], grades["fi0"]
+-    assert all(row["evaluable"] for row in grades.values()), "pilot did not finish under watchdog"
+-    stop = not (fi0["certificates"] or en1["certificates"] or en1["models"] or
+-                en1["conflicts"] > compare["en1"]["conflicts"])
+-    checkpoint("STAGE1", status="STOP_RULE" if stop else "CONTINUE", arm=arm, cases=grades, baseline_1484=compare,
+-               stop=stop, optional_eligible=not stop and arm == "E" and en1["models"] == 0)
+-    if stop:
+-        checkpoint("STAGE2", status="SKIPPED", reason="Stage 1 stop rule", unrun=list(PANEL))
+-        checkpoint("STAGE3", status="SKIPPED", reason="No passing Stage 2 panel", gate_generated=False)
+-        checkpoint("STAGE4", status="SKIPPED", reason="No passing Stage 3 gate", long_job_requested=False)
++def git(*args):
++    return subprocess.check_output(["git", "-c", "pack.threads=1", *args], text=True, timeout=80).strip()
+@@ -225,13 +241,15 @@
+-def optional():
+-    first = read(OUT / "STAGE1.json")
+-    assert first["optional_eligible"]
+-    checkpoint("OPTIONAL_START", status="RUNNING", arm="E+P")
+-    timing = batch([check_job("toys_E+P", 300, "E+P")])
+-    tests = read(output("toys_E+P"))
+-    assert len(tests["cases"]) == 12 and tests["replay_rejections"] == 0
+-    entries = read(OUT / "PINS.json")["cases"]
+-    grades = panel("prefix_pilot", ("en1",), "E+P", 600, entries)
+-    new = grades["en1"]
+-    # Keep the arm with stronger C1 or, if it abstains, better certified text.
+-    chosen = "E+P" if new["evaluable"] and new["certificates"] else first["arm"]
+-    checkpoint("OPTIONAL", status="COMPLETE", cases=grades, timing=timing, toys=tests, chosen=chosen)
++def publish(paths, message):
++    git("add", "--", *(str(path) for path in paths))
++    subprocess.run([PYTHON, "-B", "scripts/check_artifact_budget.py"], check=True, timeout=60)
++    git("diff", "--cached", "--check")
++    print(git("commit", "-m", message), flush=True)
++    for _ in range(10):
++        result = subprocess.run(["git", "-c", "pack.threads=1", "push", "origin", "main"],
++                                capture_output=True, text=True, timeout=80)
++        if result.returncode == 0:
++            print(result.stderr, flush=True)
++            return git("rev-parse", "HEAD")
++        if "non-fast-forward" not in result.stderr and "fetch first" not in result.stderr:
++            raise RuntimeError(result.stderr)
++        print(git("pull", "--rebase", "origin", "main"), flush=True)
++    raise RuntimeError("Ten pushes collided with other lanes")
+@@ -239,0 +258,69 @@
++def versions():
++    return dict(python=sys.version.split()[0], pysat=version("python-sat"), numpy=version("numpy"))
++
++
++def verify_freeze():
++    assert_published(OUT / "FREEZE.json")
++    frozen = read(OUT / "FREEZE.json")
++    assert versions() == frozen["versions"]
++    for spec in [*frozen["source"], *frozen["receipts"]]:
++        verify(spec)
++    pins = read(OUT / "PINS.json")
++    for spec in [*pins["engine_dependencies"], *pins["selector_files"], pins["selector"]]:
++        verify(spec)
++    for entry in pins["cases"].values():
++        verify(entry["clause"])
++        verify(entry["root"])
++    return pins["cases"]
++
++
++def freeze():
++    assert read(OUT / "STAGE0.json")["status"] == "PASS"
++    source = [Path("scripts") / f"ep1490_{name}.py" for name in
++              ("engine", "watch", "checks", "run", "inputs", "grade", "union", "fresh")]
++    patch = OUT / "PORT.patch"
++    chunks = []
++    for name in ("engine", "watch", "checks", "run"):
++        old = UPSTREAM / f"ep1490_{name}.py"
++        new = Path("scripts") / old.name
++        diff = subprocess.run(["diff", "-U0", "--label", f"b06879a83:scripts/es1487_{name}.py",
++                               "--label", str(new), old, new], capture_output=True, text=True, timeout=15)
++        assert diff.returncode in (0, 1), diff.stderr
++        if diff.stdout:
++            chunks.append(diff.stdout)
++    patch.write_text("".join(chunks))
++    receipts = [OUT / f"{name}.json" for name in
++                ("START", "STAGE0_START", "ROOTS", "PINS", "SIZE", "STAGE0_COUNT_DONE",
++                 "STAGE0_CONTROLS_START", "CONTROL_INPUTS", "STAGE0")]
++    checkpoint("FREEZE", status="FROZEN", source=[pin(path) for path in source],
++               receipts=[pin(path) for path in [*receipts, patch]], versions=versions(),
++               arm=ARM, cards=29, readers=[29*x//27 for x in range(27)], known_prefixes=PREFIXES,
++               known=385, hidden=642, pilot_cases=PILOT, pilot_seconds=600, panel_seconds=1200,
++               text_cap=CAP_TEXT, opened=OPENED, dev=DEV, shuffles=NULLS,
++               gate_minimum=3, minimum_correct=MINIMUM, exact_messages=9, null_readability_floor=-2.46,
++               selector="Pinned step 1474 C1 and C1-P. Pilot calls C1 only.",
++               port="Search engine byte-for-byte identical. Its packet supplies card count and opening lengths.",
++               fresh="After Stage 2 PASS only. Two EN, two FI, unused works, plus one shuffle. "
++                     "Publish sources, framing, and success rule before drawing. "
++                     "Publish givens before solving and output commitments before grading.")
++    publish([*source, *receipts, patch, OUT / "FREEZE.json"], "Freeze E+P on 29-card three-eighths practice puzzles")
++
++
++def stage1():
++    from ep1490_grade import grade_panel, previous_trials
++
++    setup()
++    entries = verify_freeze()
++    assert read(OUT / "STAGE0.json")["status"] == "PASS"
++    checkpoint("STAGE1_START", status="RUNNING", labels=PILOT, cap_seconds=600)
++    seals = solve_panel("pilot", PILOT, 600, entries)
++    grades = grade_panel("pilot", entries, seals, use_proofs=False)
++    comparisons = previous_trials(PILOT, entries, baseline_1488)
++    go = (any((row["best_correct"] or 0) >= MINIMUM or row["C1"] for row in grades.values())
++          or grades["opened_en0"]["certificates"] > 0)
++    checkpoint("STAGE1", status="CONTINUE" if go else "STOP_RULE", cases=grades, comparisons=comparisons)
++    if not go:
++        checkpoint("STAGE2", status="HELD_BY_PILOT", opened_run=0, dev_run=0, nulls_run=0, union_run=False)
++        checkpoint("STAGE3", status="HELD_BY_STAGE2", packets_generated=0, solver_calls=0)
++
++
+@@ -241,18 +328 @@
+-    first = read(OUT / "STAGE1.json")
+-    assert not first["stop"]
+-    path = OUT / "OPTIONAL.json"
+-    alternate = read(path) if path.is_file() else {}
+-    arm = alternate.get("chosen", first["arm"])
+-    checkpoint("STAGE2_START", status="RUNNING", arm=arm)
+-    entries = read(OUT / "PINS.json")["cases"]
+-    grades = panel("dev", PANEL, arm, 1200, entries)
+-    compare = {label: baseline(label) for label in PANEL}
+-    passed = sum(grades[label]["pass_98"] for label in PANEL[:-1])
+-    passes = passed >= 3 and grades["null"]["null_clean"]
+-    first_en0 = grades["en0"]["first_certificate_seconds"]
+-    checkpoint("STAGE2", status="PASS" if passes else "FAIL", arm=arm, cases=grades, baseline_1484=compare,
+-               pass_count=passed, null_clean=grades["null"]["null_clean"],
+-               en0_time_ratio=first_en0 / compare["en0"]["first_certificate_seconds"] if first_en0 else None)
+-    if not passes:
+-        checkpoint("STAGE3", status="SKIPPED", reason="No passing Stage 2 panel", gate_generated=False)
+-        checkpoint("STAGE4", status="SKIPPED", reason="No passing Stage 3 gate", long_job_requested=False)
++    from ep1490_grade import grade_panel
+@@ -259,0 +330,21 @@
++    setup()
++    entries = verify_freeze()
++    assert read(OUT / "STAGE1.json")["status"] == "CONTINUE"
++    checkpoint("STAGE2_START", status="RUNNING", opened=OPENED, dev=DEV, nulls=NULLS,
++               cap_seconds=1200, text_cap=CAP_TEXT)
++    labels = [*OPENED, *DEV, *NULLS]
++    dropped = []
++    if remaining() < 5 * 1200 + 240:
++        labels.remove(NULLS[1])
++        dropped.append(NULLS[1])
++    seals = solve_panel("panel", labels, 1200, entries)
++    grades = grade_panel("panel", entries, seals, use_proofs=True)
++    counts = {group: {rule: sum(bool(grades[tag][rule]) and
++                               grades[tag][rule]["correct"] >= MINIMUM for tag in tags)
++                      for rule in ("C1", "C1_P")} for group, tags in (("opened", OPENED), ("dev", DEV))}
++    nulls = {label: grades[label]["null_silent"] for label in NULLS if label in grades}
++    passed = all(row["C1"] >= 3 for row in counts.values()) and len(nulls) == 2 and all(nulls.values())
++    checkpoint("STAGE2", status="PASS" if passed else "FAIL" if not dropped else "TIME_LIMIT", cases=grades,
++               counts=counts, nulls=nulls, dropped=dropped)
++    if not passed:
++        checkpoint("STAGE3", status="HELD_BY_STAGE2", packets_generated=0, solver_calls=0)
+@@ -260,0 +352 @@
++
+@@ -264,7 +356 @@
+-    stage = sys.argv[1]
+-    try:
+-        {"stage0": stage0, "stage0_finish": stage0_finish, "stage1": stage1,
+-         "optional": optional, "stage2": stage2}[stage]()
+-    except (Exception, KeyboardInterrupt) as exc:
+-        checkpoint(stage.upper(), status="ERROR", error=repr(exc))
+-        raise
++    {"start": start, "stage0": stage0, "freeze": freeze, "stage1": stage1, "stage2": stage2}[sys.argv[1]]()

@@ -1,0 +1,733 @@
+{
+  "utc": "2026-11-20T01:25:22.359282+00:00",
+  "awake_seconds": 256.35787045792677,
+  "remaining_seconds": 14143.642116958043,
+  "free_bytes": 53248000000,
+  "status": "ESTIMATED",
+  "arm": "E+P",
+  "largest": "null_en",
+  "count_order": [
+    "dev_EN_a",
+    "opened_en0",
+    "null_en",
+    "dev_en1",
+    "dev_EN_c",
+    "dev_fi0",
+    "opened_fi1",
+    "opened_fi0",
+    "null_fi",
+    "opened_en1"
+  ],
+  "formulas": {
+    "dev_EN_a": {
+      "cnf": {
+        "variables": 544929,
+        "clauses": 4262010,
+        "literals": 12662703
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 63104,
+          "clauses": 161691,
+          "literals": 408972
+        },
+        "prefix_deck": {
+          "variables": 33510,
+          "clauses": 16891,
+          "literals": 84455
+        },
+        "prefix_transport": {
+          "variables": 39575,
+          "clauses": 688085,
+          "literals": 2177590
+        },
+        "move_factorization": {
+          "variables": 14336,
+          "clauses": 217583,
+          "literals": 534569
+        },
+        "suffix_transport": {
+          "variables": 198855,
+          "clauses": 1859310,
+          "literals": 5949265
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136746,
+          "literals": 289542
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1081164,
+          "literals": 2957376
+        },
+        "w4r_prefix_links": {
+          "variables": 12135,
+          "clauses": 100532,
+          "literals": 260918
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 8,
+          "literals": 16
+        }
+      },
+      "topology": {
+        "prefix_decks": 250,
+        "prefix_states": 268,
+        "prefix_links": 249,
+        "compact_swap_links": 880,
+        "compact_direct_links": 11,
+        "emissions": 918,
+        "suffix_links": 642,
+        "mux_routes": 633,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 830,
+        "w4r_two_step_anchors": 22
+      }
+    },
+    "opened_en0": {
+      "cnf": {
+        "variables": 545359,
+        "clauses": 4275453,
+        "literals": 12706831
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 63354,
+          "clauses": 162547,
+          "literals": 410104
+        },
+        "prefix_deck": {
+          "variables": 33070,
+          "clauses": 18557,
+          "literals": 92785
+        },
+        "prefix_transport": {
+          "variables": 41390,
+          "clauses": 709540,
+          "literals": 2243895
+        },
+        "move_factorization": {
+          "variables": 14364,
+          "clauses": 218873,
+          "literals": 537367
+        },
+        "suffix_transport": {
+          "variables": 198710,
+          "clauses": 1858615,
+          "literals": 5947245
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136742,
+          "literals": 289533
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1081164,
+          "literals": 2957376
+        },
+        "w4r_prefix_links": {
+          "clauses": 89415,
+          "literals": 228526,
+          "variables": 11057
+        }
+      },
+      "topology": {
+        "prefix_decks": 251,
+        "prefix_states": 268,
+        "prefix_links": 250,
+        "compact_swap_links": 891,
+        "emissions": 918,
+        "suffix_links": 641,
+        "mux_routes": 633,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 888,
+        "w4r_two_step_anchors": 33
+      }
+    },
+    "null_en": {
+      "cnf": {
+        "variables": 545359,
+        "clauses": 4275455,
+        "literals": 12706833
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 63354,
+          "clauses": 162547,
+          "literals": 410104
+        },
+        "prefix_deck": {
+          "variables": 33070,
+          "clauses": 18557,
+          "literals": 92785
+        },
+        "prefix_transport": {
+          "variables": 41390,
+          "clauses": 709540,
+          "literals": 2243895
+        },
+        "move_factorization": {
+          "variables": 14364,
+          "clauses": 218873,
+          "literals": 537367
+        },
+        "suffix_transport": {
+          "variables": 198710,
+          "clauses": 1858615,
+          "literals": 5947245
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136744,
+          "literals": 289535
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1081164,
+          "literals": 2957376
+        },
+        "w4r_prefix_links": {
+          "clauses": 89415,
+          "literals": 228526,
+          "variables": 11057
+        }
+      },
+      "topology": {
+        "prefix_decks": 251,
+        "prefix_states": 268,
+        "prefix_links": 250,
+        "compact_swap_links": 891,
+        "emissions": 918,
+        "suffix_links": 641,
+        "mux_routes": 633,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 888,
+        "w4r_two_step_anchors": 33
+      }
+    },
+    "dev_en1": {
+      "cnf": {
+        "variables": 536879,
+        "clauses": 4194113,
+        "literals": 12449311
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 60481,
+          "clauses": 154817,
+          "literals": 391691
+        },
+        "prefix_deck": {
+          "variables": 30920,
+          "clauses": 16639,
+          "literals": 83195
+        },
+        "prefix_transport": {
+          "variables": 38255,
+          "clauses": 657490,
+          "literals": 2080120
+        },
+        "move_factorization": {
+          "variables": 13735,
+          "clauses": 208478,
+          "literals": 512215
+        },
+        "suffix_transport": {
+          "variables": 198710,
+          "clauses": 1858600,
+          "literals": 5947180
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136744,
+          "literals": 289535
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1068504,
+          "literals": 2906736
+        },
+        "w4r_prefix_links": {
+          "clauses": 92837,
+          "literals": 238631,
+          "variables": 11364
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 4,
+          "literals": 8
+        }
+      },
+      "topology": {
+        "prefix_decks": 233,
+        "prefix_states": 268,
+        "prefix_links": 232,
+        "compact_swap_links": 872,
+        "compact_direct_links": 1,
+        "emissions": 918,
+        "suffix_links": 641,
+        "mux_routes": 633,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 819,
+        "w4r_two_step_anchors": 31
+      }
+    },
+    "dev_EN_c": {
+      "cnf": {
+        "variables": 535854,
+        "clauses": 4151885,
+        "literals": 12315680
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 61337,
+          "clauses": 157273,
+          "literals": 397387
+        },
+        "prefix_deck": {
+          "variables": 34013,
+          "clauses": 19826,
+          "literals": 99120
+        },
+        "prefix_transport": {
+          "variables": 34290,
+          "clauses": 607180,
+          "literals": 1906256
+        },
+        "move_factorization": {
+          "variables": 14264,
+          "clauses": 215170,
+          "literals": 529262
+        },
+        "suffix_transport": {
+          "variables": 198360,
+          "clauses": 1851655,
+          "literals": 5923865
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136746,
+          "literals": 289542
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1081164,
+          "literals": 2957376
+        },
+        "w4r_prefix_links": {
+          "clauses": 82867,
+          "literals": 212864,
+          "variables": 10176
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 4,
+          "literals": 8
+        }
+      },
+      "topology": {
+        "prefix_decks": 258,
+        "prefix_states": 268,
+        "prefix_links": 257,
+        "compact_swap_links": 845,
+        "compact_direct_links": 54,
+        "emissions": 918,
+        "suffix_links": 642,
+        "mux_routes": 633,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 900,
+        "w4r_two_step_anchors": 40
+      }
+    },
+    "dev_fi0": {
+      "cnf": {
+        "variables": 534385,
+        "clauses": 4176155,
+        "literals": 12398041
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 61889,
+          "clauses": 158724,
+          "literals": 400884
+        },
+        "prefix_deck": {
+          "variables": 29580,
+          "clauses": 18080,
+          "literals": 90400
+        },
+        "prefix_transport": {
+          "variables": 36110,
+          "clauses": 622825,
+          "literals": 1966845
+        },
+        "move_factorization": {
+          "variables": 14324,
+          "clauses": 216117,
+          "literals": 531550
+        },
+        "suffix_transport": {
+          "variables": 198710,
+          "clauses": 1858615,
+          "literals": 5947245
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136744,
+          "literals": 289535
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1081164,
+          "literals": 2957376
+        },
+        "w4r_prefix_links": {
+          "clauses": 83886,
+          "literals": 214206,
+          "variables": 10358
+        }
+      },
+      "topology": {
+        "prefix_decks": 226,
+        "prefix_states": 268,
+        "prefix_links": 225,
+        "compact_swap_links": 859,
+        "compact_direct_links": 7,
+        "emissions": 918,
+        "suffix_links": 641,
+        "mux_routes": 633,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 849,
+        "w4r_two_step_anchors": 34
+      }
+    },
+    "opened_fi1": {
+      "cnf": {
+        "variables": 527619,
+        "clauses": 4103851,
+        "literals": 12169762
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 59544,
+          "clauses": 152400,
+          "literals": 385731
+        },
+        "prefix_deck": {
+          "variables": 28045,
+          "clauses": 17080,
+          "literals": 85400
+        },
+        "prefix_transport": {
+          "variables": 34785,
+          "clauses": 597810,
+          "literals": 1891840
+        },
+        "move_factorization": {
+          "variables": 13311,
+          "clauses": 202883,
+          "literals": 498097
+        },
+        "suffix_transport": {
+          "variables": 198710,
+          "clauses": 1858600,
+          "literals": 5947180
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136744,
+          "literals": 289535
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1055844,
+          "literals": 2856096
+        },
+        "w4r_prefix_links": {
+          "clauses": 82486,
+          "literals": 215875,
+          "variables": 9810
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 4,
+          "literals": 8
+        }
+      },
+      "topology": {
+        "prefix_decks": 211,
+        "prefix_states": 268,
+        "prefix_links": 210,
+        "compact_swap_links": 851,
+        "emissions": 918,
+        "suffix_links": 641,
+        "mux_routes": 633,
+        "collapsed_suffix_links": 1,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 784,
+        "w4r_two_step_anchors": 33
+      }
+    },
+    "opened_fi0": {
+      "cnf": {
+        "variables": 522060,
+        "clauses": 4032085,
+        "literals": 11934020
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 62222,
+          "clauses": 159519,
+          "literals": 403317
+        },
+        "prefix_deck": {
+          "variables": 26615,
+          "clauses": 17971,
+          "literals": 89855
+        },
+        "prefix_transport": {
+          "variables": 27195,
+          "clauses": 485540,
+          "literals": 1523740
+        },
+        "move_factorization": {
+          "variables": 14315,
+          "clauses": 216537,
+          "literals": 532356
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136742,
+          "literals": 289533
+        },
+        "suffix_transport": {
+          "variables": 198070,
+          "clauses": 1850930,
+          "literals": 5922080
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1081164,
+          "literals": 2957376
+        },
+        "w4r_prefix_links": {
+          "variables": 10229,
+          "clauses": 83682,
+          "literals": 215763
+        }
+      },
+      "topology": {
+        "prefix_decks": 205,
+        "prefix_states": 268,
+        "prefix_links": 204,
+        "compact_swap_links": 802,
+        "compact_direct_links": 42,
+        "emissions": 918,
+        "collapsed_suffix_links": 2,
+        "mux_routes": 633,
+        "suffix_links": 640,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 840,
+        "w4r_two_step_anchors": 33
+      }
+    },
+    "null_fi": {
+      "cnf": {
+        "variables": 522060,
+        "clauses": 4032088,
+        "literals": 11934023
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 62222,
+          "clauses": 159519,
+          "literals": 403317
+        },
+        "prefix_deck": {
+          "variables": 26615,
+          "clauses": 17971,
+          "literals": 89855
+        },
+        "prefix_transport": {
+          "variables": 27195,
+          "clauses": 485540,
+          "literals": 1523740
+        },
+        "move_factorization": {
+          "variables": 14315,
+          "clauses": 216537,
+          "literals": 532356
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136745,
+          "literals": 289536
+        },
+        "suffix_transport": {
+          "variables": 198070,
+          "clauses": 1850930,
+          "literals": 5922080
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1081164,
+          "literals": 2957376
+        },
+        "w4r_prefix_links": {
+          "variables": 10229,
+          "clauses": 83682,
+          "literals": 215763
+        }
+      },
+      "topology": {
+        "prefix_decks": 205,
+        "prefix_states": 268,
+        "prefix_links": 204,
+        "compact_swap_links": 802,
+        "compact_direct_links": 42,
+        "emissions": 918,
+        "collapsed_suffix_links": 2,
+        "mux_routes": 633,
+        "suffix_links": 640,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 840,
+        "w4r_two_step_anchors": 33
+      }
+    },
+    "opened_en1": {
+      "cnf": {
+        "variables": 493271,
+        "clauses": 3802197,
+        "literals": 11226378
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 50618,
+          "clauses": 129308,
+          "literals": 327218
+        },
+        "prefix_deck": {
+          "variables": 19048,
+          "clauses": 15586,
+          "literals": 77825
+        },
+        "prefix_transport": {
+          "variables": 21425,
+          "clauses": 374565,
+          "literals": 1174955
+        },
+        "move_factorization": {
+          "variables": 12541,
+          "clauses": 183202,
+          "literals": 453350
+        },
+        "suffix_transport": {
+          "variables": 197470,
+          "clauses": 1847000,
+          "literals": 5910060
+        },
+        "emissions": {
+          "variables": 34026,
+          "clauses": 136734,
+          "literals": 289510
+        },
+        "suffix_route": {
+          "variables": 149388,
+          "clauses": 1043184,
+          "literals": 2805456
+        },
+        "w4r_prefix_links": {
+          "clauses": 72614,
+          "literals": 187996,
+          "variables": 8755
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 4,
+          "literals": 8
+        }
+      },
+      "topology": {
+        "prefix_decks": 149,
+        "prefix_states": 268,
+        "prefix_links": 148,
+        "compact_swap_links": 766,
+        "compact_direct_links": 19,
+        "emissions": 918,
+        "suffix_links": 637,
+        "mux_routes": 633,
+        "collapsed_suffix_links": 5,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 276,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 710,
+        "w4r_two_step_anchors": 25
+      }
+    }
+  },
+  "estimated_search_peak_bytes": 2583784605,
+  "historical_peak_bytes_per_clause": 604.3297390640046,
+  "estimated_load_bytes": 903398884,
+  "timing": {
+    "estimate": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ep1490_checks.py",
+        "estimate",
+        "results/eplus38_1490_20261120/generated/outputs/estimate.json",
+        "results/eplus38_1490_20261120/PINS.json",
+        "E+P"
+      ],
+      "launched_utc": "2026-11-20T01:23:23.035609+00:00",
+      "free_bytes_before": 53248000000,
+      "budget_seconds": 300,
+      "awake_seconds": 119.3178677080432,
+      "watchdog": null,
+      "peak_rss_bytes": 163430400,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 116.767782,
+      "rss_trace": {
+        "path": "results/eplus38_1490_20261120/generated/outputs/estimate.rss.json",
+        "bytes": 5228,
+        "sha256": "f28ce6253bf4f76b2a50ceac9ee68810342b54035f416fd86b4af697908601b2"
+      },
+      "log": {
+        "path": "results/eplus38_1490_20261120/generated/outputs/estimate.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}
