@@ -1,3 +1,24 @@
+## Daily summary — November 20, 2026, step 1516
+
+We tested four new practice puzzles with 30 cards and two-fifths of their letters supplied.
+The method returned one exact answer and two answers that differed by only ten and thirteen letters.
+All three chosen answers reproduced every encoded message, and the shuffled test produced nothing.
+The fourth puzzle had an exact answer among the candidates, but the method declined to choose it.
+The next test will check when a group of closely agreeing candidates justifies choosing an answer.
+
+## Step 1516 · PINSOLVE30_25F
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1516-FRESH-GATE | The frozen H59/H14 and pinned re-solve with C1 can recover at least three of four sealed L1249 plants at 30 cards and two-fifths known with floor readers supplied. Require at least 1,007 correct letters, certified differences, nine exact replays and a silent shuffle. | PASS, 3/4. FI0 1,027, FI1 1,014 and EN1 1,017. EN0 abstained with an exact text in the pool. Shuffle silent. |
+| 1516-PIN-AUDIT | Use published receipts to compare the hybrid and pinned candidate pools against the revealed references. | All 1,612 pins were correct. The one miss was selection. All 27 EN0 pinned texts qualified by letter count and legal replay. Peak RSS 1.81 GiB. |
+
+| Law | Readers | Cards | Known | Search budget per case |
+|---|---|---:|---|---|
+| L1249 | Floor, supplied | 30 | 2/5 (410/1,027) | 1,200 awake seconds and 400 texts per hybrid arm, plus 900 seconds and 2,000 texts per pinned view |
+
+[Report](PINSOLVE30_25F_20261120.md) · [Receipts](../results/pinsolve30_25f_1516_20261120/)
+
 ## Daily summary — November 20, 2026, step 1514
 
 We used the letters that earlier searches agreed on to narrow a second attempt at the practice puzzles.
@@ -32375,3 +32396,49 @@ At 30 cards the frontier and clause solvers qualified 1 and 2 plants, respective
 | 2026-11-19 | 1484 | 1 | Pair four fresh 30-card L1249 draws with opened 29/31 text, then check key legality and finite toys. | CORRECTNESS PASS. 36 exact message replays, SAT supplied key, UNSAT wrong legal row, 12/12 toys. | Two workers, 4 GiB per child. | [Stage 0](../results/deckstep30_1484_20261119/STAGE0.json) |
 | 2026-11-19 | 1484 | 1 | Locate the 31-card clause stall with a first-hidden-letter oracle on en1 and the 29-card en0 comparison. | The 31-card ladder returned no certificates on en1. The 29-card control certified in 17.78–30.73 s. The fi0 first failures were M1:84, M1:94, M1:98. The third was inferred from the archived replay maxima. | 300 s per rung. | [Stage 1](../results/deckstep30_1484_20261119/STAGE1.json) |
 | 2026-11-19 | 1484 | 1 | Try 30 cards with F2 and compact clauses at 7/16 known and compare certificate times at 29 and 31. | UNCLEAR. At 30 cards the frontier and clause solvers qualified 1 and 2 plants, respectively, under C1. The 3-of-4 practice threshold was unmet, so the fresh gate was skipped. No long job was requested. | 1,200 s and 400 texts per case. | [Stage 2](../results/deckstep30_1484_20261119/STAGE2.json) |
+
+<!-- FOLDED_step1512_IDEAS_ROWS -->
+<!-- Original notes/pending/step1512_IDEAS_ROWS.md · 9875ad62ed35f20d3c97e844824e5e3c96f1b64b · SHA-256 d202ddc9e53daa606b067c62f4763d341bf7e1e5f7333e3845cf0b9c359c8a8a -->
+# Step 1512 · READERSOFF25F
+
+The frozen method returned readable text for both Finnish plants and passed only two of the four fresh cases. Both English pools fell below 98%, all four true layouts survived, and the matched shuffle produced no text.
+
+| Idea | Expected observation and test | Tier 1 outcome |
+| --- | --- | --- |
+| 1512-readers-off-fresh | Run the sealed 1458 refuter and guarded 1493 union with C1 on four fresh 29-card plants at 410/1,027 known letters, with readers from F withheld and a matched shuffle. Require at least three legal exact nine-message replays at 98% or better, zero wrong-layout picks and a silent shuffle. | FAIL, 2/4. FI0 and FI1 passed at 1,026 and 1,022. EN0 and EN1 missed in search with pool bests of 933 and 1,000. All four true layouts survived, zero wrong-layout picks, silent shuffle. |
+
+[Report](READERSOFF25F_20261120.md)
+
+<!-- FOLDED_step1515_IDEAS_ROWS -->
+<!-- Original notes/pending/step1515_IDEAS_ROWS.md · ff823f595e0f9d906630eea87dbb928f4ad12877 · SHA-256 79deca66709c420ef3d6a71f4f9f04fe650488c25ab4abf3695c91ae220ffabe -->
+## Step 1515 · STALLPAIR29
+
+German 1 repeated at 825 of 1,027 and German 2 at 1,027. The paired experiment found that German 1 was text-driven and English 1 was mixed. [Report](STALLPAIR29_20261120.md)
+
+| ID | Setup and test | Result |
+| --- | --- | --- |
+| 1515-STALLPAIR29 | Tier 1. Repeat the frozen 29-card E+P solver and swap hidden text or keys on reproducible practice stalls. | The paired experiment found that German 1 was text-driven and English 1 was mixed. German 1 T1/T2 1,027/1,027 and K1/K2 899/772. English 1 T1/T2 —/782 and K1/K2 1,027/—. |
+| 1515-STALLPAIR29-PREDICTOR | Tier 1 diagnostic. Test unseen ciphertext glyph rate against blocked label permutations after a directional verdict. | The visible predictor was the fraction of hidden ciphertext positions whose glyph was absent from that message's visible ciphertext prefix. AUC was 0.368 across 9 stalls and 13 solves (blocked shuffled-label $p=0.910$ across 3,072 assignments). Archive AUC was 0.425 and swap AUC was 0.533. Archive labels use their original 600–1,200 second budgets, and swap siblings share a parent. |
+
+<!-- FOLDED_step1517_IDEAS_ROWS -->
+<!-- Original notes/pending/step1517_IDEAS_ROWS.md · d64505fd6c2b627c738eb285343cd9c0bd305737 · SHA-256 4a08bd15074834c3fa654d8bb97f2abf9da4ac5a24b2a6400785342c758d24a2 -->
+# Step 1517 · LOCALREPAIR25
+
+The EN1 local-repair pilot found no new readable text, and the best remained 1,000 of 1,027 letters with C1 abstaining. All 156 queries reached their time caps, so the pilot stop rule kept the development controls and fresh panel gated.
+
+| Idea | Expected observation and test | Tier 1 outcome |
+| --- | --- | --- |
+| 1517-local-window-repair | Use guarded exact L1249 window solves on the six highest-scoring certified texts per layout, at 29 cards, family-F readers withheld and 410/1,027 known. Keep frozen C1 for the final union and require a climb above 1,000 on EN1 before proceeding. | NOTHING within the frozen budget. EN1 had 120 contiguous and 36 scattered query caps, zero certified neighbours, and a union best of 1,000/1,027. C1 abstained. In grading, 38 windows freed enough letters to allow 98% before applying the puzzle constraints. |
+
+[Report](LOCALREPAIR25_20261120.md)
+
+<!-- FOLDED_step1518_IDEAS_ROWS -->
+<!-- Original notes/pending/step1518_IDEAS_ROWS.md · 79f557e83e9fd48e148d53471c237272ef4db6e3 · SHA-256 043d400df5a8c58faab711c1347dc4d6b1ae6c2d5c54e323d709aaa111306ce9 -->
+# Step 1518 · LOCALREPAIR25B
+
+Compiling the fixed letters made the EN1 puzzle formulas smaller and both solvers finished all ten windows with zero certified neighbours. The repair pilot stopped at its entry gate, leaving the earlier EN1 best of 1,000 letters and C1 abstention as the latest graded result.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1518 | 1 | Substituting outside letters into the L1249 formula preserves exact window completions. Compare against exhaustive seven-card text sets and a legal 29-card key and wrong-row control. | CORRECTNESS PASS. 64/64 exact text sets. Nine-message replay and supplied key SAT, legal wrong row UNSAT despite matching all 410 known reads. | 48-letter full-size window. | [Stage 0](../results/localrepair25b_1518_20261120/STAGE0.json) |
+| 2026-11-20 | 1518 | 1 | L1249, 29 cards, readers from F withheld, 2/5 known. Compiled EN1 windows should return at least 5/10 certified neighbours on paired positive controls. | NOTHING for timed repair. Compiled 0/10, legacy 0/10, clauses 4,195,913 to 3,009,281 median. All compiled controls left 25 move rows free. No readable text or fresh panel. | 120 awake s per query, two workers, 4 GiB each. | [Report](LOCALREPAIR25B_20261120.md) |

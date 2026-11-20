@@ -1,0 +1,330 @@
+{
+  "status": "PASS",
+  "passes": 3,
+  "shuffle_silent": true,
+  "tracked": {
+    "law": "L1249",
+    "readers": "floor, supplied",
+    "cards": 30,
+    "known_fraction": "2/5",
+    "known": 410,
+    "total": 1027,
+    "cohort": "sealed fresh"
+  },
+  "budgets": {
+    "hybrid_seconds": 1200,
+    "hybrid_texts": 400,
+    "pin_seconds": 900,
+    "pin_texts": 2000
+  },
+  "pool_order": [
+    "H59",
+    "H14",
+    "pinned"
+  ],
+  "published_inputs": {
+    "FRESH_PLAN": {
+      "path": "results/pinsolve30_25_1514_20261120/FRESH_PLAN.json",
+      "bytes": 6877,
+      "sha256": "f8e10310631c3d25ad09b9760decb7e0da599c6a3055883f590cb028f7020752"
+    },
+    "FRESH_PACKETS": {
+      "path": "results/pinsolve30_25_1514_20261120/FRESH_PACKETS.json",
+      "bytes": 152727,
+      "sha256": "a2b48a5a0d0bb7e140c868a58c0d52aff07df3a9998b6330acd868bf1a348570"
+    },
+    "FRESH_ROOTS": {
+      "path": "results/pinsolve30_25_1514_20261120/FRESH_ROOTS.json",
+      "bytes": 17437,
+      "sha256": "3b622af472c466877cbfcf03bf5bd71f811ae0a821e1f6d6c224386cd410acdc"
+    },
+    "FRESH_HYBRIDS": {
+      "path": "results/pinsolve30_25_1514_20261120/FRESH_HYBRIDS.json",
+      "bytes": 17262,
+      "sha256": "ceed3324f897161117c63b24f07a88503d307d0652ab6a861fda9d8cf52c4340"
+    },
+    "FRESH_DECISIONS": {
+      "path": "results/pinsolve30_25_1514_20261120/FRESH_DECISIONS.json",
+      "bytes": 10642,
+      "sha256": "1753afffa516574a838d431c104f06b1a0f6cc6fafde19ebe94a00666b20c389"
+    },
+    "FRESH_REVEAL": {
+      "path": "results/pinsolve30_25_1514_20261120/FRESH_REVEAL.json",
+      "bytes": 1887,
+      "sha256": "61cfb426434343341b87901cd8f59bf51ed358bbbffb22487427060743a38a5d"
+    },
+    "FRESH_GRADE": {
+      "path": "results/pinsolve30_25_1514_20261120/FRESH_GRADE.json",
+      "bytes": 4921,
+      "sha256": "feb1a9c714a222b78647c8c2142ec01352a9d1a24cdc1e92acef06029f11f48d"
+    }
+  },
+  "cases": {
+    "fresh_en_packet1": {
+      "source": "fresh_shuffle",
+      "pins": 0,
+      "freed": 617,
+      "ressolve_texts": 0,
+      "original_counts": [
+        0,
+        0
+      ],
+      "readable": 0,
+      "rule": "abstain",
+      "pick": null,
+      "qualifies": false,
+      "wrong_pick": false,
+      "status": "SKIPPED_NO_PINS",
+      "removed": null,
+      "peak_rss_bytes": null,
+      "evaluable": true
+    },
+    "fresh_fi_packet2": {
+      "source": "fresh_fi1",
+      "pins": 515,
+      "freed": 102,
+      "ressolve_texts": 659,
+      "original_counts": [
+        400,
+        400
+      ],
+      "readable": 254,
+      "rule": "R2",
+      "pick": {
+        "rank": 274,
+        "text_sha256": "01dbfa71ba9e9caa73489a5a4561b16d91aed79f755f7d89a522e7d7358c3517",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ps3025_1514/outputs/fresh_pick_fresh_fi_packet2/selected.json",
+          "bytes": 18408,
+          "sha256": "5994fb5e4d1b464ec84f7bd1a4af6443c19abff2ce898056c4839bff2d979613"
+        },
+        "arm": "H59",
+        "fourgram": -2.3348980942659363,
+        "fivegram": -2.369177707909618,
+        "correct": 1014,
+        "residual_positions": [
+          768,
+          771,
+          774,
+          779,
+          782,
+          783,
+          785,
+          788,
+          790,
+          791,
+          792,
+          793,
+          794
+        ],
+        "residuals_certified": 13
+      },
+      "correct_pins": 515,
+      "wrong_positions": [],
+      "precision": 1.0,
+      "best": 1027,
+      "pinned_best": 1026,
+      "pinned_qualifying": 101,
+      "qualifies": true,
+      "wrong_pick": false,
+      "status": "CAPPED",
+      "removed": null,
+      "peak_rss_bytes": 1239990272,
+      "evaluable": true,
+      "hybrid_best": 1027,
+      "hybrid_best_by_arm": {
+        "H59": 1027,
+        "H14": 1027
+      }
+    },
+    "fresh_en_packet3": {
+      "source": "fresh_en0",
+      "pins": 563,
+      "freed": 54,
+      "ressolve_texts": 27,
+      "original_counts": [
+        27,
+        27
+      ],
+      "readable": 0,
+      "rule": "abstain",
+      "pick": null,
+      "correct_pins": 563,
+      "wrong_positions": [],
+      "precision": 1.0,
+      "best": 1027,
+      "pinned_best": 1027,
+      "pinned_qualifying": 27,
+      "miss": "selection",
+      "qualifies": false,
+      "wrong_pick": false,
+      "status": "EXHAUSTED",
+      "removed": null,
+      "peak_rss_bytes": 1775779840,
+      "evaluable": true,
+      "hybrid_best": 1027,
+      "hybrid_best_by_arm": {
+        "H59": 1027,
+        "H14": 1027
+      }
+    },
+    "fresh_en_packet4": {
+      "source": "fresh_en1",
+      "pins": 0,
+      "freed": 617,
+      "ressolve_texts": 0,
+      "original_counts": [
+        0,
+        222
+      ],
+      "readable": 26,
+      "rule": "R2",
+      "pick": {
+        "rank": 27,
+        "text_sha256": "8e1e10b6d63368adaf5266f8b41ff779f18c2f5bceb70ca085d734c654e4935b",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ps3025_1514/outputs/fresh_pick_fresh_en_packet4/selected.json",
+          "bytes": 18417,
+          "sha256": "8f1fd55654515409b09ca1ee4a48e84140471fede0eb6b2fe743f2ff0d6c8c31"
+        },
+        "arm": "H14",
+        "fourgram": -2.3210792957351223,
+        "fivegram": -2.3378752462616306,
+        "correct": 1017,
+        "residual_positions": [
+          668,
+          880,
+          890,
+          898,
+          901,
+          903,
+          906,
+          908,
+          911,
+          912
+        ],
+        "residuals_certified": 10
+      },
+      "correct_pins": 0,
+      "wrong_positions": [],
+      "precision": null,
+      "best": 1020,
+      "pinned_best": null,
+      "pinned_qualifying": 0,
+      "qualifies": true,
+      "wrong_pick": false,
+      "status": "SKIPPED_NO_PINS",
+      "removed": null,
+      "peak_rss_bytes": null,
+      "evaluable": true,
+      "hybrid_best": 1020,
+      "hybrid_best_by_arm": {
+        "H59": null,
+        "H14": 1020
+      }
+    },
+    "fresh_fi_packet5": {
+      "source": "fresh_fi0",
+      "pins": 534,
+      "freed": 83,
+      "ressolve_texts": 590,
+      "original_counts": [
+        400,
+        400
+      ],
+      "readable": 1389,
+      "rule": "R2",
+      "pick": {
+        "rank": 401,
+        "text_sha256": "0f6d9b7444976ebd3a731b2d516c380ae1fab86ff2927b48d4ceed4bfe44dfc4",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ps3025_1514/outputs/fresh_pick_fresh_fi_packet5/selected.json",
+          "bytes": 18459,
+          "sha256": "c5e9dae97753b820dc14315ef13021cf5d08b4ad88c85191d1a36be2c017f76f"
+        },
+        "arm": "H14",
+        "fourgram": -2.0229830080795246,
+        "fivegram": -2.009131903099489,
+        "correct": 1027,
+        "residual_positions": [],
+        "residuals_certified": 0
+      },
+      "correct_pins": 534,
+      "wrong_positions": [],
+      "precision": 1.0,
+      "best": 1027,
+      "pinned_best": 1027,
+      "pinned_qualifying": 36,
+      "qualifies": true,
+      "wrong_pick": false,
+      "status": "CAPPED",
+      "removed": null,
+      "peak_rss_bytes": 1939537920,
+      "evaluable": true,
+      "hybrid_best": 1027,
+      "hybrid_best_by_arm": {
+        "H59": 1010,
+        "H14": 1027
+      }
+    }
+  },
+  "handoff": {
+    "awake_clock": 700122.65994925,
+    "utc": "2026-11-20T12:20:08.366416+00:00",
+    "limit_seconds": 12600,
+    "free_bytes": 28794880000
+  },
+  "grade_awake_seconds": 6332.709558249917,
+  "grade_utc": "2026-11-20T14:05:41.110329+00:00",
+  "stage2_start": {
+    "utc": "2026-11-20T14:08:58.209679+00:00",
+    "awake_seconds": 6618.126171833021
+  },
+  "stage2_end": {
+    "utc": "2026-11-20T14:09:00.482386+00:00",
+    "awake_seconds": 6620.398537375033
+  },
+  "workers": {
+    "timed": 18,
+    "reaped": 18,
+    "peak_rss_bytes": 1939537920,
+    "peak_worker": "fresh_fi_packet5/pinned",
+    "memory_watchdogs": 0,
+    "time_watchdogs": 2,
+    "minimum_launch_free_bytes": 28303360000,
+    "initial_attempt_roots_reaped": 5,
+    "all_attempts_peak_rss_bytes": 1939537920
+  },
+  "detail_method": "Score admitted hybrid witnesses against source text regenerated from the pushed reveal and verified local public bodies. Cross-check each combined maximum against the pushed grade.",
+  "pool_publish_commit": "f59659a7a",
+  "grade_publish_commit": "8695aca9c",
+  "ledger_rows_folded": [
+    {
+      "path": "notes/pending/step1512_IDEAS_ROWS.md",
+      "commit": "9875ad62ed35f20d3c97e844824e5e3c96f1b64b",
+      "sha256": "d202ddc9e53daa606b067c62f4763d341bf7e1e5f7333e3845cf0b9c359c8a8a"
+    },
+    {
+      "path": "notes/pending/step1515_IDEAS_ROWS.md",
+      "commit": "ff823f595e0f9d906630eea87dbb928f4ad12877",
+      "sha256": "79deca66709c420ef3d6a71f4f9f04fe650488c25ab4abf3695c91ae220ffabe"
+    },
+    {
+      "path": "notes/pending/step1517_IDEAS_ROWS.md",
+      "commit": "d64505fd6c2b627c738eb285343cd9c0bd305737",
+      "sha256": "4a08bd15074834c3fa654d8bb97f2abf9da4ac5a24b2a6400785342c758d24a2"
+    },
+    {
+      "path": "notes/pending/step1518_IDEAS_ROWS.md",
+      "commit": "79f557e83e9fd48e148d53471c237272ef4db6e3",
+      "sha256": "043d400df5a8c58faab711c1347dc4d6b1ae6c2d5c54e323d709aaa111306ce9"
+    }
+  ],
+  "closeout_checkpoint": {
+    "utc": "2026-11-20T14:10:29.644804+00:00",
+    "awake_seconds": 6709.560771625023
+  }
+}
