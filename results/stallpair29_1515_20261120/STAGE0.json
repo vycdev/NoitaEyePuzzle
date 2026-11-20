@@ -1,0 +1,342 @@
+{
+  "utc": "2026-11-20T11:13:08.411466+00:00",
+  "awake_seconds": 132.411,
+  "remaining_seconds": 12467.589,
+  "free_bytes": 29409280000,
+  "status": "PASS",
+  "root_binary": {
+    "path": "generated/dc1483/root_export",
+    "bytes": 444808,
+    "sha256": "87e90f38ff2bc333f7faacc57eac0ae3c42cac3a3644f224ebf9d3b8dcecfd3f"
+  },
+  "engine": {
+    "path": "scripts/es1487_engine.py",
+    "bytes": 5708,
+    "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+  },
+  "versions": {
+    "python": "3.12.15",
+    "pysat": "1.9.dev17",
+    "numpy": "2.5.4"
+  },
+  "roundtrip": {
+    "sample_folds": [
+      [
+        "de",
+        "Grüße aus Köln, süße Straße; Fußgänger, ÄÖÜ!",
+        "grusse aus koln susse strasse fussganger aou"
+      ],
+      [
+        "sv",
+        "Åsa åt blåbär, Östen åt äpplen — rödgröt.",
+        "asa at blabar osten at applen rodgrot"
+      ]
+    ],
+    "exact_messages": 9,
+    "characters": 1027,
+    "disjoint_windows": 9,
+    "shuffle_attempts": [
+      2,
+      7,
+      4,
+      12,
+      14,
+      15,
+      6,
+      7,
+      8
+    ],
+    "generator_pins": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/tq1283_common.py",
+        "bytes": 6435,
+        "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/fg1389_run.py",
+        "bytes": 24813,
+        "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+      }
+    ]
+  },
+  "inventory": {
+    "1510/p0": {
+      "panel": "1510",
+      "case": "p0",
+      "best_correct": 825,
+      "classification": "stall",
+      "receipt": "results/langblind29_1510_20261120/STAGE2.json",
+      "eager": null
+    },
+    "1510/p1": {
+      "panel": "1510",
+      "case": "p1",
+      "best_correct": 1027,
+      "classification": "solve",
+      "receipt": "results/langblind29_1510_20261120/STAGE2.json",
+      "eager": null
+    },
+    "1510/p2": {
+      "panel": "1510",
+      "case": "p2",
+      "best_correct": 1027,
+      "classification": "solve",
+      "receipt": "results/langblind29_1510_20261120/STAGE2.json",
+      "eager": null
+    },
+    "1510/p3": {
+      "panel": "1510",
+      "case": "p3",
+      "best_correct": 1027,
+      "classification": "solve",
+      "receipt": "results/langblind29_1510_20261120/STAGE2.json",
+      "eager": null
+    },
+    "1498/fresh_en0": {
+      "panel": "1498",
+      "case": "fresh_en0",
+      "best_correct": 979,
+      "classification": "stall",
+      "receipt": "results/fresh25_1498_20261120/FRESH_GRADE.json",
+      "eager": {
+        "status": "CAPPED",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 24,
+        "first_model_seconds": 624.8269635830075,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 624.9215694160666,
+        "complete_sat_models": 24,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2110406656,
+        "excluded": 0,
+        "conflicts": 528454,
+        "readable": 0,
+        "best_correct": 979
+      }
+    },
+    "1498/fresh_fi0": {
+      "panel": "1498",
+      "case": "fresh_fi0",
+      "best_correct": 1025,
+      "classification": "solve",
+      "receipt": "results/fresh25_1498_20261120/FRESH_GRADE.json",
+      "eager": {
+        "status": "TEXT_LIMIT",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 400,
+        "first_model_seconds": 32.65198916697409,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 32.72226612502709,
+        "complete_sat_models": 400,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 1716781056,
+        "excluded": 0,
+        "conflicts": 102120,
+        "readable": 400,
+        "best_correct": 1025
+      }
+    },
+    "1498/fresh_en1": {
+      "panel": "1498",
+      "case": "fresh_en1",
+      "best_correct": 1027,
+      "classification": "solve",
+      "receipt": "results/fresh25_1498_20261120/FRESH_GRADE.json",
+      "eager": {
+        "status": "EXHAUSTED",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 1,
+        "first_model_seconds": 105.78411716606934,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 105.85530154104345,
+        "complete_sat_models": 1,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2271920128,
+        "excluded": 0,
+        "conflicts": 39328,
+        "readable": 1,
+        "best_correct": 1027
+      }
+    },
+    "1498/fresh_fi1": {
+      "panel": "1498",
+      "case": "fresh_fi1",
+      "best_correct": 1025,
+      "classification": "solve",
+      "receipt": "results/fresh25_1498_20261120/FRESH_GRADE.json",
+      "eager": {
+        "status": "CAPPED",
+        "watchdog": "time",
+        "evaluable": true,
+        "certificates": 29,
+        "first_model_seconds": 96.98622370802332,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 97.06206879101228,
+        "complete_sat_models": 29,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2194358272,
+        "excluded": 0,
+        "conflicts": 607038,
+        "readable": 27,
+        "best_correct": 1025,
+        "eligible_for_union": false
+      }
+    },
+    "1493-dev/dev_EN_c": {
+      "panel": "1493-dev",
+      "case": "dev_EN_c",
+      "best_correct": 1026,
+      "classification": "solve",
+      "receipt": "results/known25_1493_20261120/STAGE2.json",
+      "eager": {
+        "status": "CAPPED",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 77,
+        "first_model_seconds": 287.2574964580126,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 287.3329899170203,
+        "complete_sat_models": 77,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2091876352,
+        "excluded": 0,
+        "conflicts": 494005,
+        "readable": 36,
+        "best_correct": 1026
+      }
+    },
+    "1493-dev/opened_fi0": {
+      "panel": "1493-dev",
+      "case": "opened_fi0",
+      "best_correct": 1027,
+      "classification": "solve",
+      "receipt": "results/known25_1493_20261120/STAGE2.json",
+      "eager": {
+        "status": "EXHAUSTED",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 1,
+        "first_model_seconds": 55.150334708043374,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 55.224275042070076,
+        "complete_sat_models": 1,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2076672000,
+        "excluded": 0,
+        "conflicts": 13302,
+        "readable": 1,
+        "best_correct": 1027
+      }
+    },
+    "1493-dev/dev_en1": {
+      "panel": "1493-dev",
+      "case": "dev_en1",
+      "best_correct": 1027,
+      "classification": "solve",
+      "receipt": "results/known25_1493_20261120/STAGE2.json",
+      "eager": {
+        "status": "CAPPED",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 80,
+        "first_model_seconds": 280.1517805419862,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 280.2356354170479,
+        "complete_sat_models": 80,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2362638336,
+        "excluded": 0,
+        "conflicts": 344731,
+        "readable": 1,
+        "best_correct": 1027
+      }
+    },
+    "1493-dev/opened_fi1": {
+      "panel": "1493-dev",
+      "case": "opened_fi1",
+      "best_correct": 995,
+      "classification": "stall",
+      "receipt": "results/known25_1493_20261120/STAGE2.json",
+      "eager": {
+        "status": "TEXT_LIMIT",
+        "watchdog": null,
+        "evaluable": true,
+        "certificates": 400,
+        "first_model_seconds": 116.32641320803668,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 116.40850350004621,
+        "complete_sat_models": 400,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2309701632,
+        "excluded": 0,
+        "conflicts": 591751,
+        "readable": 0,
+        "best_correct": 995
+      }
+    },
+    "1493-pilot/dev_EN_a": {
+      "panel": "1493-pilot",
+      "case": "dev_EN_a",
+      "best_correct": null,
+      "classification": "stall",
+      "receipt": "results/known25_1493_20261120/STAGE1.json",
+      "eager": {
+        "status": "CAPPED",
+        "watchdog": "time",
+        "evaluable": true,
+        "certificates": 0,
+        "first_model_seconds": null,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": null,
+        "complete_sat_models": 0,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 1630633984,
+        "excluded": 0,
+        "conflicts": 106383,
+        "readable": 0,
+        "best_correct": null
+      }
+    },
+    "1493-pilot/dev_fi0": {
+      "panel": "1493-pilot",
+      "case": "dev_fi0",
+      "best_correct": 1011,
+      "classification": "solve",
+      "receipt": "results/known25_1493_20261120/STAGE1.json",
+      "eager": {
+        "status": "CAPPED",
+        "watchdog": "time",
+        "evaluable": true,
+        "certificates": 11,
+        "first_model_seconds": 215.92356100003235,
+        "first_model_snapshot_upper_seconds": null,
+        "first_certificate_seconds": 216.33945400000084,
+        "complete_sat_models": 11,
+        "partial_replays": null,
+        "replay_rejections": 0,
+        "peak_rss_bytes": 2207612928,
+        "excluded": 0,
+        "conflicts": 209894,
+        "readable": 0,
+        "best_correct": 1011
+      }
+    }
+  },
+  "historical_freeze": {
+    "path": "results/langblind29_1510_20261120/FREEZE.json",
+    "bytes": 20332,
+    "sha256": "606f5058b9ed48e6a39af92eeaccb9d6c28fa50568b1801b2e22b0f785eaac0d"
+  }
+}
