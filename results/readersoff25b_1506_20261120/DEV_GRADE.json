@@ -1,0 +1,351 @@
+{
+  "utc": "2026-11-20T10:02:04Z",
+  "awake_seconds": 6585.25868653669,
+  "remaining_seconds": 7814.74131346331,
+  "free_bytes": 29614080000,
+  "status": "PASS",
+  "successes": 3,
+  "wrong_layout_picks": 0,
+  "shuffle_silent": true,
+  "cases": {
+    "null_en0": {
+      "C1": null,
+      "C1_rule": "abstain",
+      "true_layout": null,
+      "wrong_layout_pick": false,
+      "distinct": 0,
+      "readable": 0,
+      "search_complete": true,
+      "passed": false,
+      "null_silent": true,
+      "layouts": {
+        "floor-02-rev": {
+          "lazy": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": 0,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 3473162240,
+            "excluded": 0,
+            "conflicts": 3334584,
+            "readable": 0,
+            "best_correct": null
+          },
+          "eager": {
+            "status": "UNSAT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2269052928,
+            "excluded": 0,
+            "conflicts": 173987,
+            "readable": 0,
+            "best_correct": null
+          }
+        }
+      },
+      "survivors": [
+        "floor-02-rev"
+      ]
+    },
+    "en0": {
+      "C1": {
+        "rank": 1,
+        "text_sha256": "4891d1c097f2bf238d637923b014a0f4212f4c4c7461ed638c4318c5e8268cfd",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ro25b_1506/dev/search/en0/C1/C1.json",
+          "bytes": 18183,
+          "sha256": "9efd7cdd729f4c0aac98bb15ca10e121314a4b26f6e151a0f5d2245223a128d8"
+        },
+        "engines": [
+          "eager"
+        ],
+        "fourgram": -2.375802219242482,
+        "S": -2.3215833095347653,
+        "worst_message": -3.1248501242657016,
+        "layout": "floor-02-rev",
+        "also_layouts": [],
+        "correct": 1027,
+        "residuals": [],
+        "ciphertext_equivalent": true
+      },
+      "C1_rule": "R2",
+      "true_layout": "floor-02-rev",
+      "wrong_layout_pick": false,
+      "distinct": 1,
+      "readable": 1,
+      "search_complete": true,
+      "passed": true,
+      "null_silent": null,
+      "layouts": {
+        "floor-02-rev": {
+          "lazy": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 0,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": null,
+            "complete_sat_models": 0,
+            "partial_replays": 0,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2912665600,
+            "excluded": 0,
+            "conflicts": 3507832,
+            "readable": 0,
+            "best_correct": null
+          },
+          "eager": {
+            "status": "EXHAUSTED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 1,
+            "first_model_seconds": 916.0668828330236,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 916.1948629169492,
+            "complete_sat_models": 1,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2081341440,
+            "excluded": 0,
+            "conflicts": 339480,
+            "readable": 1,
+            "best_correct": 1027
+          }
+        }
+      },
+      "survivors": [
+        "floor-02-rev"
+      ]
+    },
+    "fi0": {
+      "C1": null,
+      "C1_rule": "abstain",
+      "true_layout": "stride-15",
+      "wrong_layout_pick": false,
+      "distinct": 800,
+      "readable": 105,
+      "search_complete": true,
+      "passed": false,
+      "null_silent": null,
+      "layouts": {
+        "stride-15": {
+          "lazy": {
+            "status": "TEXT_LIMIT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 400,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 84.1525309169665,
+            "complete_sat_models": 879,
+            "partial_replays": 7,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2799632384,
+            "excluded": 0,
+            "conflicts": 390436,
+            "readable": 67,
+            "best_correct": 1007
+          },
+          "eager": {
+            "status": "TEXT_LIMIT",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 400,
+            "first_model_seconds": 65.88778329198249,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 65.96220495796297,
+            "complete_sat_models": 400,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2079981568,
+            "excluded": 0,
+            "conflicts": 294165,
+            "readable": 38,
+            "best_correct": 1009
+          }
+        }
+      },
+      "survivors": [
+        "stride-15"
+      ]
+    },
+    "en1": {
+      "C1": {
+        "rank": 312,
+        "text_sha256": "f6a6d22691fb25f684cb66f789bb3efbc2e61ffeec304705c53e19f379c39058",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ro25b_1506/dev/search/en1/C1/C1.json",
+          "bytes": 18149,
+          "sha256": "378538de8158945e7396bf671c1151085850ca662f60ee8fb3347cd8ee96e17f"
+        },
+        "engines": [
+          "eager"
+        ],
+        "fourgram": -2.337841974659279,
+        "S": -2.5929098273169124,
+        "worst_message": -4.702964384604815,
+        "layout": "floor-01",
+        "also_layouts": [],
+        "correct": 1009,
+        "residuals": [
+          44,
+          72,
+          142,
+          172,
+          249,
+          284,
+          300,
+          302,
+          305,
+          306,
+          307,
+          309,
+          310,
+          312,
+          313,
+          314,
+          316,
+          906
+        ],
+        "ciphertext_equivalent": true
+      },
+      "C1_rule": "R2",
+      "true_layout": "floor-01",
+      "wrong_layout_pick": false,
+      "distinct": 365,
+      "readable": 20,
+      "search_complete": true,
+      "passed": true,
+      "null_silent": null,
+      "layouts": {
+        "floor-01": {
+          "lazy": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 87,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 132.87576999992598,
+            "complete_sat_models": 457,
+            "partial_replays": 13,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2999320576,
+            "excluded": 0,
+            "conflicts": 320316,
+            "readable": 2,
+            "best_correct": 1027
+          },
+          "eager": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 279,
+            "first_model_seconds": 83.22559666598681,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 83.29749845806509,
+            "complete_sat_models": 279,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2081751040,
+            "excluded": 0,
+            "conflicts": 552741,
+            "readable": 19,
+            "best_correct": 1027
+          }
+        }
+      },
+      "survivors": [
+        "floor-01"
+      ]
+    },
+    "fi1": {
+      "C1": {
+        "rank": 33,
+        "text_sha256": "b3c49ae41ef4c4f15bf74ea859ec1797ab2e5c9e5f95eeabac14535ab17056e6",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/ro25b_1506/dev/search/fi1/C1/C1.json",
+          "bytes": 18187,
+          "sha256": "7ac96b5126e4515ebb3475b2f754b961be17bf4c9d9efe224b9b3b7b2abbcacc"
+        },
+        "engines": [
+          "eager"
+        ],
+        "fourgram": -2.3959170096063778,
+        "S": -2.242369896214957,
+        "worst_message": -2.5715371280061263,
+        "layout": "floor-03-rev",
+        "also_layouts": [],
+        "correct": 1027,
+        "residuals": [],
+        "ciphertext_equivalent": true
+      },
+      "C1_rule": "guarded R0",
+      "true_layout": "floor-03-rev",
+      "wrong_layout_pick": false,
+      "distinct": 70,
+      "readable": 1,
+      "search_complete": true,
+      "passed": true,
+      "null_silent": null,
+      "layouts": {
+        "floor-03-rev": {
+          "lazy": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 13,
+            "first_model_seconds": null,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 192.7206588749541,
+            "complete_sat_models": 397,
+            "partial_replays": 7,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 3221520384,
+            "excluded": 0,
+            "conflicts": 2164789,
+            "readable": 0,
+            "best_correct": 996
+          },
+          "eager": {
+            "status": "CAPPED",
+            "watchdog": null,
+            "evaluable": true,
+            "certificates": 57,
+            "first_model_seconds": 118.07601512491237,
+            "first_model_snapshot_upper_seconds": null,
+            "first_certificate_seconds": 118.16034562489949,
+            "complete_sat_models": 57,
+            "partial_replays": null,
+            "replay_rejections": 0,
+            "peak_rss_bytes": 2341568512,
+            "excluded": 0,
+            "conflicts": 480242,
+            "readable": 1,
+            "best_correct": 1027
+          }
+        }
+      },
+      "survivors": [
+        "floor-03-rev"
+      ]
+    }
+  }
+}
