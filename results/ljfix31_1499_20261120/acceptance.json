@@ -1,0 +1,67 @@
+{
+  "status": "RUNNING_AND_RESUMED",
+  "acceptance": {
+    "name": "eagersuffix31_1499_20261120",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/es1487_long.py",
+      "--resume"
+    ],
+    "max_hours": 44.0,
+    "workers": 2,
+    "step": 1499,
+    "purpose": "Resume the frozen E+P search over four opened 31-card puzzle plants and one matched shuffle, then grade legal nine-message certificates under C1.",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "accepted": 1795153006,
+    "deadline": 1795311406,
+    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-eagersuffix31_1499_20261120"
+  },
+  "polling": [
+    {
+      "utc": "2026-11-20T05:35:21.374727+00:00",
+      "elapsed_awake_seconds": 631.371828425,
+      "status": "long job: eagersuffix30_1487_20261120 failed, accepted 11-20 02:05Z, cap 44.0 h, log ~/eyeloop/longjob/job.log",
+      "current_name": "eagersuffix30_1487_20261120"
+    },
+    {
+      "utc": "2026-11-20T05:37:21.795650+00:00",
+      "elapsed_awake_seconds": 751.791866092,
+      "status": "long job: eagersuffix31_1499_20261120 , accepted 11-20 05:36Z, cap 44.0 h, log ~/eyeloop/longjob/job.log",
+      "current_name": "eagersuffix31_1499_20261120"
+    },
+    {
+      "utc": "2026-11-20T05:39:22.009428+00:00",
+      "elapsed_awake_seconds": 872.005043008,
+      "status": "long job: eagersuffix31_1499_20261120 running, accepted 11-20 05:36Z, cap 44.0 h, log ~/eyeloop/longjob/job.log",
+      "current_name": "eagersuffix31_1499_20261120",
+      "progress_sha256": "aa661d84d1d781e2563a4d0c3bafd3b613fdc9b22e6d97945d49b5054fbf42d0",
+      "retained_finished": {
+        "en0_00": true,
+        "en1_00": true,
+        "fi0_00": true,
+        "fi1_00": true
+      },
+      "checkpoint_utc": "2026-11-20T05:39:21.265721+00:00",
+      "protocol_sha256": "4c0565fec98023a04c53fa8eba3a3f175748e2cd0db43f5a1b20e91f01a8fce6",
+      "active": [
+        "en1_01",
+        "fi0_01"
+      ],
+      "certificates_observed": {
+        "en0": 0,
+        "fi1": 0,
+        "null": 0,
+        "en1": 0,
+        "fi0": 0
+      },
+      "resume_confirmed": true
+    }
+  ],
+  "accepted_utc": "2026-11-20T05:36:46+00:00",
+  "deadline_utc": "2026-11-22T01:36:46+00:00",
+  "free_disk_end_bytes": 42598400000,
+  "finished_utc": "2026-11-20T05:39:22.458421+00:00",
+  "elapsed_awake_seconds": 872.454000467,
+  "accepted_fix_commit": "a410359a64973f673dba15cc96a3dd7c8a868b23"
+}
