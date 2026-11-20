@@ -195,8 +195,10 @@ def pilot():
     pools = load_pools(entries)
     fixed = pin_audit(pools, entries)
     views, specs = prepare_views(pools, entries, fixed, PILOT, PILOT)
-    solves, decisions = seal_and_pick("PILOT", views, specs, (
-        "START", "STAGE0_START", "STAGE0_PATH_RETRY", "STAGE0", "PINS_FIXED", "PIN_AUDIT"))
+    provenance = ("START", "STAGE0_START", "STAGE0", "PINS_FIXED", "PIN_AUDIT")
+    if (OUT / "STAGE0_PATH_RETRY.json").is_file():
+        provenance += ("STAGE0_PATH_RETRY",)
+    solves, decisions = seal_and_pick("PILOT", views, specs, provenance)
     rows = grade_views(views, solves, decisions, dev_references(pools, PILOT))
     count = sum(rows[tag]["qualifies"] for tag in PILOT)
     wrong = sum(rows[tag + "_removed"]["wrong_pick"] for tag in PILOT)

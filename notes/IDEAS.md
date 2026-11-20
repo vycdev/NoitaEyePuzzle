@@ -1,3 +1,35 @@
+## Daily summary — November 20, 2026, step 1514
+
+We used the letters that earlier searches agreed on to narrow a second attempt at the practice puzzles.
+All 1,915 fixed letters matched the originals.
+Two answers were exact, and a third matched 1,021 of the 1,027 letters and reproduced every encoded message.
+Removing accurate candidates produced no wrong picks, and the shuffled control returned nothing.
+We sealed four new practice puzzles and a shuffle for a separate run because 142 minutes remained.
+
+## Step 1514 · PINSOLVE30_25
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1514-CORRECTNESS | Verify the frozen 1503 and 1511 inputs, match the seven-card brute-force sets, and test full pins and a prefix-compatible replacement row on 30 cards. | PASS. 18 toy views, planted key SAT under 617 pins, replacement UNSAT after matching 410 known reads. |
+| 1514-PILOT | Pin the positions unanimous across the 1511 and 1501 pools and re-solve the two misses and their truth-removed views. | PASS. EN0 1,021 with six certified differences on both views. FI1 best 985 and abstained. All 1,915 pins across the development plants were correct. |
+| 1514-DEVELOPMENT | Keep both prior exact picks, reach three qualifying picks, and check all four truth-removed views and the suffix shuffle. | PASS 3/4. FI0 and EN1 exact, EN0 1,021, FI1 abstained. Removing qualifying entries yielded two safe regenerated picks and two abstentions. Shuffle silent. Peak 1.96 GiB. |
+| 1514-FRESH | Seal fresh English and Finnish practice packets and a matched shuffle after a development pass. | HANDOFF. Four plants and one shuffle sealed under opaque labels. The 142.0 awake minutes remaining were below the 150-minute launch threshold. |
+
+| Law | Readers | Cards | Known | Search budget per case |
+|---|---|---:|---|---|
+| L1249 | Floor, supplied | 30 | 2/5 (410/1,027) | 1,200 awake seconds and 400 texts per hybrid arm, plus 900 seconds and 2,000 texts per pinned view |
+
+[Report](PINSOLVE30_25_20261120.md) · [Receipts](../results/pinsolve30_25_1514_20261120/)
+
+## Step 1513 · LANGBLIND29B
+
+The known-prefix selector picked exact text in three opened German and Swedish pools at its best three-recovery setting, with three false picks on archive pools after qualifying texts were removed. Every setting retained the same 1,006-letter false pick, so the fresh Dutch and Danish panel stayed unopened. [Report](LANGBLIND29B_20261120.md)
+
+| ID | Setup and test | Result |
+| --- | --- | --- |
+| 1513-LANGBLIND29B | Tier 1. Calibrate the pooled five-gram leader against known prefixes and use a 20-letter agreement radius within the score margin. Combine with unchanged English and Finnish C1 over 142 opened views and 25,921 predeclared settings. | NOTHING for the pilot. Zero safe δ/μ pairs. Best three-recovery setting δ 0.25, μ 0.15 picked 3/3 exact opened texts, with 3 wrong truth-removed archive picks and silent shuffles. A 1,006-letter C1 and M agreement makes one wrong pick unavoidable. |
+| 1513-LANGBLIND29B-MEDIAN | Tier 1 diagnostic. Replace the known-prefix reference with the median hidden-position score of each pool. | NOTHING. The best settings with 2 or 3 exact opened picks made 7 or 9 wrong picks respectively. |
+
 ## Daily summary — November 20, 2026, step 1511
 
 We tested two ways to decode practice messages after supplying 410 of the 1,027 letters.
