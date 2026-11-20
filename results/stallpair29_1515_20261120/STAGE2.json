@@ -1,0 +1,308 @@
+{
+  "utc": "2026-11-20T13:46:01.257328+00:00",
+  "awake_seconds": 9305.211,
+  "remaining_seconds": 3294.789,
+  "free_bytes": 28303360000,
+  "status": "BOUNDED",
+  "cases": {
+    "German1": {
+      "baseline": {
+        "evaluable": true,
+        "status": "CAPPED",
+        "solve": false,
+        "first_qualifying_s": null,
+        "endpoint_awake_s": 899.4712,
+        "certificates": 8,
+        "qualifying_certificates": 0,
+        "best_correct": 825,
+        "sat": {
+          "restarts": 26750,
+          "conflicts": 256612,
+          "decisions": 3229414,
+          "propagations": 1573325587
+        },
+        "c1": {
+          "rule": "abstain",
+          "correct": null,
+          "selected_sha256": null,
+          "exact_reencrypted_messages": null
+        },
+        "exact_reencrypted_per_cert": 9
+      },
+      "arms": {
+        "T1": {
+          "evaluable": true,
+          "status": "CAPPED",
+          "solve": true,
+          "first_qualifying_s": 142.7068087089574,
+          "endpoint_awake_s": 899.9566,
+          "certificates": 203,
+          "qualifying_certificates": 1,
+          "best_correct": 1027,
+          "sat": {
+            "restarts": 33713,
+            "conflicts": 329362,
+            "decisions": 3937048,
+            "propagations": 1665292978
+          },
+          "c1": {
+            "rule": "guarded R0",
+            "correct": 1027,
+            "selected_sha256": "9d36a5db2eaa933e5c9ddb0032f64108cbb0d2183d027107bbd936b8985bf570",
+            "exact_reencrypted_messages": 9
+          },
+          "exact_reencrypted_per_cert": 9
+        },
+        "K1": {
+          "evaluable": true,
+          "status": "CAPPED",
+          "solve": false,
+          "first_qualifying_s": null,
+          "endpoint_awake_s": 899.5243,
+          "certificates": 17,
+          "qualifying_certificates": 0,
+          "best_correct": 899,
+          "sat": {
+            "restarts": 33225,
+            "conflicts": 341984,
+            "decisions": 2568037,
+            "propagations": 1513107558
+          },
+          "c1": {
+            "rule": "abstain",
+            "correct": null,
+            "selected_sha256": null,
+            "exact_reencrypted_messages": null
+          },
+          "exact_reencrypted_per_cert": 9
+        },
+        "T2": {
+          "evaluable": true,
+          "status": "TEXT_LIMIT",
+          "solve": true,
+          "first_qualifying_s": 118.05211049993522,
+          "endpoint_awake_s": 772.0,
+          "certificates": 400,
+          "qualifying_certificates": 1,
+          "best_correct": 1027,
+          "sat": {
+            "restarts": 15731,
+            "conflicts": 148926,
+            "decisions": 2556960,
+            "propagations": 995976361
+          },
+          "c1": {
+            "rule": "guarded R0",
+            "correct": 1027,
+            "selected_sha256": "0e0aedd6bebee719e2ae1eed04e53e1392e4cb26e841fca2a10d177911ac8544",
+            "exact_reencrypted_messages": 9
+          },
+          "exact_reencrypted_per_cert": 9
+        },
+        "K2": {
+          "evaluable": true,
+          "status": "CAPPED",
+          "solve": false,
+          "first_qualifying_s": null,
+          "endpoint_awake_s": 899.3249,
+          "certificates": 2,
+          "qualifying_certificates": 0,
+          "best_correct": 772,
+          "sat": {
+            "restarts": 35114,
+            "conflicts": 351144,
+            "decisions": 4345880,
+            "propagations": 1667329888
+          },
+          "c1": {
+            "rule": "abstain",
+            "correct": null,
+            "selected_sha256": null,
+            "exact_reencrypted_messages": null
+          },
+          "exact_reencrypted_per_cert": 9
+        }
+      },
+      "verdict": "text-driven"
+    },
+    "English1": {
+      "baseline": {
+        "evaluable": true,
+        "status": "CAPPED",
+        "solve": false,
+        "first_qualifying_s": null,
+        "endpoint_awake_s": 899.5143,
+        "certificates": 12,
+        "qualifying_certificates": 0,
+        "best_correct": 979,
+        "sat": {
+          "restarts": 33895,
+          "conflicts": 343781,
+          "decisions": 3380665,
+          "propagations": 1597360123
+        },
+        "c1": {
+          "rule": "abstain",
+          "correct": null,
+          "selected_sha256": null,
+          "exact_reencrypted_messages": null
+        },
+        "exact_reencrypted_per_cert": 9
+      },
+      "arms": {
+        "T1": {
+          "evaluable": true,
+          "status": "CAPPED",
+          "solve": false,
+          "first_qualifying_s": null,
+          "endpoint_awake_s": 900.0111,
+          "certificates": 0,
+          "qualifying_certificates": 0,
+          "best_correct": null,
+          "sat": {
+            "restarts": 37342,
+            "conflicts": 410430,
+            "decisions": 1949326,
+            "propagations": 1653273139
+          },
+          "c1": {
+            "rule": "abstain",
+            "correct": null,
+            "selected_sha256": null,
+            "exact_reencrypted_messages": null
+          },
+          "exact_reencrypted_per_cert": null
+        },
+        "K1": {
+          "evaluable": true,
+          "status": "CAPPED",
+          "solve": true,
+          "first_qualifying_s": 109.98856124992017,
+          "endpoint_awake_s": 899.3729,
+          "certificates": 68,
+          "qualifying_certificates": 1,
+          "best_correct": 1027,
+          "sat": {
+            "restarts": 33534,
+            "conflicts": 365598,
+            "decisions": 4177033,
+            "propagations": 1970080915
+          },
+          "c1": {
+            "rule": "guarded R0",
+            "correct": 1027,
+            "selected_sha256": "f3956285982aae3d68cebd9d5b8b039f0d793aee2d4486f40b2edd271425c8c6",
+            "exact_reencrypted_messages": 9
+          },
+          "exact_reencrypted_per_cert": 9
+        },
+        "T2": {
+          "evaluable": true,
+          "status": "CAPPED",
+          "solve": false,
+          "first_qualifying_s": null,
+          "endpoint_awake_s": 899.2309,
+          "certificates": 1,
+          "qualifying_certificates": 0,
+          "best_correct": 782,
+          "sat": {
+            "restarts": 46286,
+            "conflicts": 492681,
+            "decisions": 4747465,
+            "propagations": 2012955845
+          },
+          "c1": {
+            "rule": "abstain",
+            "correct": null,
+            "selected_sha256": null,
+            "exact_reencrypted_messages": null
+          },
+          "exact_reencrypted_per_cert": 9
+        },
+        "K2": {
+          "evaluable": true,
+          "status": "CAPPED",
+          "solve": false,
+          "first_qualifying_s": null,
+          "endpoint_awake_s": 899.5208,
+          "certificates": 0,
+          "qualifying_certificates": 0,
+          "best_correct": null,
+          "sat": {
+            "restarts": 44159,
+            "conflicts": 505504,
+            "decisions": 2874098,
+            "propagations": 1748740915
+          },
+          "c1": {
+            "rule": "abstain",
+            "correct": null,
+            "selected_sha256": null,
+            "exact_reencrypted_messages": null
+          },
+          "exact_reencrypted_per_cert": null
+        }
+      },
+      "verdict": "mixed"
+    }
+  },
+  "omissions": {
+    "Finnish1": "Awake time insufficient for reserved complete children"
+  },
+  "generation_replay": {
+    "German1": {
+      "nonce_hex": "34e1580ce26e4eba61fc4175c3ae53bb7a4ce1ead4d8708b3434878972248a54",
+      "suffix_offsets": {
+        "T1": [
+          207579,
+          372746,
+          405489,
+          241675,
+          330385,
+          458062,
+          81208,
+          319171,
+          15887
+        ],
+        "T2": [
+          142160,
+          207772,
+          234360,
+          543854,
+          15678,
+          493272,
+          243082,
+          513953,
+          382040
+        ]
+      }
+    },
+    "English1": {
+      "nonce_hex": "2ad07496d95f760a47bc7c4eb8a0a603472c5c67b6c1c114e9b81fc04be14596",
+      "suffix_offsets": {
+        "T1": [
+          294387,
+          496254,
+          38943,
+          554926,
+          326616,
+          135498,
+          491576,
+          1556,
+          40351
+        ],
+        "T2": [
+          260278,
+          282592,
+          126147,
+          588891,
+          526915,
+          85562,
+          632430,
+          337676,
+          259079
+        ]
+      }
+    }
+  }
+}

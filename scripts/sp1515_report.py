@@ -1,7 +1,7 @@
 """Summarize the paired Noita experiment without publishing any puzzle text."""
 from collections import Counter
 
-from sp1515_run import GIB, OUT, ROOT, WORK, checkpoint, read
+from sp1515_run import GIB, LB, OUT, ROOT, WORK, checkpoint, read, verify
 
 
 def values(stage):
@@ -59,7 +59,7 @@ def headline(pilot, paired):
         parts.append(f"{name} solved on repeat" if value == "repeat solved" else
                      f"{name} had an invalid repeat" if value == "invalid repeat" else
                      f"{name} was {value}")
-    return "The paired experiment found that " + ", ".join(parts) + "."
+    return "The paired experiment found that " + " and ".join(parts) + "."
 
 
 def next_task(pilot, paired):
@@ -91,9 +91,11 @@ def implication(pilot, paired):
     if pilot["status"] == "REPEAT_SOLVED":
         return "The unchanged reversal makes equal-budget restarts the next engine comparison for lanes 1–2."
     if directions == {"text-driven"}:
-        return ("For lanes 1–2, the text-driven case supports testing letter or suffix branch order and a "
-                "fixed budget for rare-letter branches. The sample supports a paired benchmark before "
-                "changing the default search.")
+        text = ("For lanes 1–2, German 1 motivates an equal-budget test of suffix-letter branch order.")
+        if any(row["verdict"] == "mixed" for row in paired["cases"].values()):
+            text += (" English 1 also motivates a key-branch restart comparison on the same crossed "
+                     "practice plants.")
+        return text + " The unseen-glyph score showed little separation on the swaps."
     if directions == {"key-driven"}:
         return ("For lanes 1–2, the key-driven case supports testing restart schedules and key branch order "
                 "under the same total budget. The suffix interventions kept each original key and crib intact.")
@@ -107,15 +109,31 @@ def report():
     rows = values(stage)
     children = [read(path) for path in sorted((WORK / "runs").glob("*/*_child/child.json"))]
     assert all(row["reaped"] for row in children)
+    original = read(LB / "STAGE2_POOLS.json")["cases"]
+    repeated = read(OUT / "PILOT_POOLS.json")["cases"]
+    same_pools = {}
+    for label, index in (("German1", "p0"), ("German2", "p2")):
+        old = read(verify(original[index]["output"]))["certificates"]
+        new = read(verify(repeated[label + "-original"]["output"]))["certificates"]
+        same_pools[label] = [row["text_sha256"] for row in old] == [row["text_sha256"] for row in new]
     resources = checkpoint("CLOSEOUT", status="CHECKED", children=len(children),
+                           pilot_ordered_certificate_hashes_match=same_pools,
                            min_free_before_child=min(row["free_bytes_before"] for row in children),
                            peak_child_rss=max(row["peak_rss_bytes"] for row in children),
                            watchdogs=dict(Counter(row["watchdog"] for row in children if row["watchdog"])))
-    prefix = "Readable synthetic text appeared. " if any(row["solve"] for _, _, row in rows) else ""
+    recovered = sum(row["c1"]["correct"] == 1027 for _, _, row in rows)
+    prefix = (f"Readable synthetic text appeared, with all 1,027 letters selected by C1 in "
+              f"{recovered} runs. ") if recovered else (
+              "Readable synthetic text appeared. " if any(row["solve"] for _, _, row in rows) else "")
     lead = prefix + headline(pilot, paired)
     report_path = ROOT / "notes/STALLPAIR29_20261120.md"
     receipt_path = "../results/stallpair29_1515_20261120/"
-    omitted = " ".join(f"{display(name)} had a time-based omission." for name in paired.get("omissions", {}))
+    omissions = paired.get("omissions", {})
+    omitted = " ".join(
+        (f"{display(name)} was dropped with {paired['remaining_seconds']/60:.1f} awake minutes "
+         "left. Its original repeat, four swaps, root exports and closeout required an 84-minute reserve.")
+        if name == "Finnish1" else
+        f"{display(name)} had a time-based omission." for name in omissions)
     notes = [
         "# STALLPAIR29 · Step 1515 · November 20, 2026",
         lead,
@@ -126,11 +144,12 @@ def report():
          "the key. Suffix splicing can change continuity and repetition across messages. "
          f"[Protocol]({receipt_path}PROTOCOL.md) · [Pilot]({receipt_path}STAGE1.json) · "
          f"[Paired outcomes]({receipt_path}STAGE2.json)"),
-        ("For German and Swedish, the C1 protocol used the other opened book in the same language "
-         "with the unchanged selector and English worst-message guard. The English and Finnish "
-         "diagnostics used the frozen assets. The archived scope was 14 plant runs with four stalls. "
-         "The engine and root exporter matched the 1510 hashes. The known-key check reproduced "
-         f"all 1,027 letters and nine messages. [Checks]({receipt_path}STAGE0.json)"),
+        ("German C1 used a model trained on the other opened German book with the frozen English "
+         "worst-message cutoff. English C1 used its frozen assets. The archive covered 14 plant runs "
+         "and four stalls. The engine and root exporter matched the 1510 hashes. The known-key "
+         "check reproduced all 1,027 letters and nine messages. "
+         + ("Both repeat pools matched the archived certificate order. " if all(same_pools.values()) else "")
+         + f"[Checks]({receipt_path}STAGE0.json)"),
         (predictor_text(pred) + " " + implication(pilot, paired) + f" [Predictor]({receipt_path}STAGE3.json)"),
         (f"{omitted} The run began at 11:10:56 UTC and closed after {resources['awake_seconds']/60:.1f} "
          f"awake minutes. All {len(children)} children were reaped. Minimum disk headroom was "
@@ -141,7 +160,10 @@ def report():
     ]
     report_path.write_text("\n\n".join(notes) + "\n")
     pending = ROOT / "notes/pending/step1515_IDEAS_ROWS.md"
-    outcomes = ", ".join(f"{display(label)} {arm} {numbers(row)}" for label, arm, row in rows)
+    outcomes = " ".join(
+        f"{display(label)} T1/T2 {numbers(item['arms']['T1'])}/{numbers(item['arms']['T2'])} and "
+        f"K1/K2 {numbers(item['arms']['K1'])}/{numbers(item['arms']['K2'])}."
+        for label, item in paired["cases"].items() if set(item["arms"]) == {"T1", "T2", "K1", "K2"})
     short = (f"German 1 repeated at {numbers(pilot['cases']['German1'])} of 1,027 and German 2 at "
              f"{numbers(pilot['cases']['German2'])}. {headline(pilot, paired)}")
     pending.write_text(
@@ -150,7 +172,6 @@ def report():
         "| ID | Setup and test | Result |\n"
         "| --- | --- | --- |\n"
         "| 1515-STALLPAIR29 | Tier 1. Repeat the frozen 29-card E+P solver and swap hidden text or "
-        f"keys on reproducible practice stalls. | {headline(pilot, paired)} Best matches out of 1,027 "
-        f"were {outcomes}. |\n"
+        f"keys on reproducible practice stalls. | {headline(pilot, paired)} {outcomes} |\n"
         "| 1515-STALLPAIR29-PREDICTOR | Tier 1 diagnostic. Test unseen ciphertext glyph rate against "
         f"blocked label permutations after a directional verdict. | {predictor_text(pred)} |\n")
