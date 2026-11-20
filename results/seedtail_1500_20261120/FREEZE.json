@@ -1,0 +1,158 @@
+{
+  "utc": "2026-11-20T06:18:59.407226+00:00",
+  "awake_seconds": 2016.956,
+  "remaining_seconds": 8783.044,
+  "free_bytes": 36126720000,
+  "status": "FROZEN_BEFORE_PILOT",
+  "inputs": {
+    "path": "results/seedtail_1500_20261120/INPUTS.json",
+    "bytes": 23010,
+    "sha256": "0aec09bb025300413daf5a9b14cf7e673df8b3d01fbd45da78fed972067b5739"
+  },
+  "qualification": {
+    "path": "results/seedtail_1500_20261120/STAGE0.json",
+    "bytes": 22137,
+    "sha256": "53f873df21652795f84bf2bfbd74b2f02acc99d2f40b017c334c593840ae5854"
+  },
+  "code": [
+    {
+      "path": "scripts/st1500_common.py",
+      "bytes": 5529,
+      "sha256": "7c0ef6ce3118dd535ed46145653aa8971489d71abbd340dea169cfffd509bdfa"
+    },
+    {
+      "path": "scripts/st1500_inputs.py",
+      "bytes": 7048,
+      "sha256": "175542cd7bbf7821f6db70929f5d2a1cb79f76cece20556eea874a54dfb425e2"
+    },
+    {
+      "path": "scripts/st1500_seed.py",
+      "bytes": 3613,
+      "sha256": "6895e067d48cc456fb8b030e0c6d5e37210aaeb40d39c48d388748b6aa562edb"
+    },
+    {
+      "path": "scripts/st1500_worker.py",
+      "bytes": 11120,
+      "sha256": "59d474168c3951f41651fd3cee746eecf1d65b7d2577b5e94a06ad971bf039d2"
+    },
+    {
+      "path": "scripts/st1500_run.py",
+      "bytes": 10835,
+      "sha256": "5ddf2441fb9f756bc0754394ef58b302d76eb5491eec7ffd3e2695d2f0057758"
+    },
+    {
+      "path": "scripts/st1500_native.py",
+      "bytes": 2177,
+      "sha256": "5bbc9c06222e4b9ad976446d3d978bea51d4085cb872cc59b2292710f855d3cb"
+    }
+  ],
+  "loader": {
+    "path": "generated/st1500/cache/clause_shuffle.dylib",
+    "bytes": 34760,
+    "sha256": "2705ddb827f77000b2b2a8063d2681a6a8c60e767bfc77e43842cef35958a446"
+  },
+  "arm": "E+P",
+  "solver": "CaDiCaL 3.0.0",
+  "builder": "b06879a83",
+  "seed_transform": "Fisher-Yates using mt19937_64(seed): shuffle variables 1..N, then clause indices, then each mapped clause; CaDiCaL seed=seed; map phases, assumptions, results and blockers",
+  "budget_seconds": 300,
+  "budget_includes_process_start_build_and_transform": true,
+  "per_run_text_cap": 400,
+  "order": [
+    [
+      "M1",
+      1
+    ],
+    [
+      "M2",
+      1
+    ],
+    [
+      "M3",
+      1
+    ],
+    [
+      "M4",
+      1
+    ],
+    [
+      "C1",
+      1
+    ],
+    [
+      "C2",
+      1
+    ],
+    [
+      "M1",
+      2
+    ],
+    [
+      "M2",
+      2
+    ],
+    [
+      "M3",
+      2
+    ],
+    [
+      "M4",
+      2
+    ],
+    [
+      "C1",
+      2
+    ],
+    [
+      "C2",
+      2
+    ],
+    [
+      "M1",
+      3
+    ],
+    [
+      "M2",
+      3
+    ],
+    [
+      "M3",
+      3
+    ],
+    [
+      "M4",
+      3
+    ],
+    [
+      "M1",
+      4
+    ],
+    [
+      "M2",
+      4
+    ],
+    [
+      "M3",
+      4
+    ],
+    [
+      "M4",
+      4
+    ]
+  ],
+  "metrics": [
+    "time to first model from child invocation",
+    "distinct physical nine-message certificates",
+    "best correct characters",
+    "at least 1007 correct with exact legal replay",
+    "peak child RSS",
+    "C1 as descriptive reading diagnostic, not pilot requirement"
+  ],
+  "continue_rule": "At least two misses qualify (any model M1/M4, >=1007 certified M2/M3), and both contrasts find a model.",
+  "drop_order": [
+    "contrast seed 2",
+    "miss seed 4",
+    "Stage 2 handoff instead of solving"
+  ],
+  "omissions_cannot_count_as_success": true
+}
