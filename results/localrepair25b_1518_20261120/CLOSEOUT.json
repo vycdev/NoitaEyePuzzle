@@ -1,0 +1,125 @@
+{
+  "utc": "2026-11-20T13:57:12Z",
+  "awake_seconds": 1814.6661672079936,
+  "remaining_seconds": 10785.333832792006,
+  "free_bytes": 28426240000,
+  "status": "COMPLETE",
+  "stages": {
+    "STAGE2": "WITHHELD_BY_STAGE1",
+    "STAGE3": "WITHHELD_BY_STAGE1",
+    "STAGE4": "WITHHELD_BY_STAGE1"
+  },
+  "arms": {
+    "compiled": {
+      "hits": 0,
+      "queries": 10,
+      "seconds_to_first": null,
+      "build_seconds": {
+        "minimum": 14.851450167014264,
+        "median": 17.410198625002522,
+        "maximum": 21.698621417046525
+      },
+      "cnf": {
+        "variables": {
+          "minimum": 351633,
+          "median": 351796.5,
+          "maximum": 352594
+        },
+        "clauses": {
+          "minimum": 3007739,
+          "median": 3009281.0,
+          "maximum": 3014446
+        },
+        "literals": {
+          "minimum": 9297599,
+          "median": 9302611.0,
+          "maximum": 9317740
+        }
+      },
+      "free_key_rows": {
+        "minimum": 25,
+        "median": 25.0,
+        "maximum": 25
+      },
+      "free_reset_slots": {
+        "minimum": 28,
+        "median": 28.0,
+        "maximum": 28
+      },
+      "fixed_deck_slots": {
+        "minimum": 2146,
+        "median": 2155.0,
+        "maximum": 2157
+      },
+      "conflict_snapshots": {
+        "minimum": 23376,
+        "median": 27580.5,
+        "maximum": 35166
+      },
+      "maximum_query_worker_seconds": 120.26774299994577
+    },
+    "legacy": {
+      "hits": 0,
+      "queries": 10,
+      "seconds_to_first": null,
+      "build_seconds": {
+        "minimum": 16.336631792015396,
+        "median": 19.064963708049618,
+        "maximum": 23.896004917100072
+      },
+      "cnf": {
+        "variables": {
+          "minimum": 535607,
+          "median": 535607.0,
+          "maximum": 535607
+        },
+        "clauses": {
+          "minimum": 4195913,
+          "median": 4195913.0,
+          "maximum": 4195913
+        },
+        "literals": {
+          "minimum": 12471839,
+          "median": 12471839.0,
+          "maximum": 12471839
+        }
+      },
+      "free_key_rows": null,
+      "free_reset_slots": null,
+      "fixed_deck_slots": null,
+      "conflict_snapshots": {
+        "minimum": 94,
+        "median": 94.0,
+        "maximum": 94
+      },
+      "maximum_query_worker_seconds": 120.31235204206314
+    }
+  },
+  "max_captured_rss_bytes": 1891663872,
+  "min_worker_launch_disk_bytes": 28303360000,
+  "verified_reaped_timing_receipts": 23,
+  "all_matched_workers_reaped": true,
+  "provisional_legacy_final_rss_recorded": false,
+  "inputs_used": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/localrepair25b_1518_20261120/START.json",
+      "bytes": 221,
+      "sha256": "82e3d2f9701d4f7c595c8272c7f93e9a891173e844c19076aec08de3546da7df"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/localrepair25b_1518_20261120/STAGE0.json",
+      "bytes": 5468,
+      "sha256": "1f0e3c16751a2f9bd0f224db351eb2f593d6438a0d3e41299277e9a27be26c00"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/localrepair25b_1518_20261120/CONTROLS_PLAN.json",
+      "bytes": 33023,
+      "sha256": "5ac4a9363d6a7117c9f50851e0f7fa7c3164670e8025bb1eb0fd02f3aa5e7998"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/localrepair25b_1518_20261120/STAGE1.json",
+      "bytes": 45384,
+      "sha256": "9d50b95ee13179514ac3092923425d4697b635986737928196c56e8bfaa2d17e"
+    }
+  ]
+}

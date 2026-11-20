@@ -1,0 +1,17 @@
+{
+  "step": 1518,
+  "scope": "Synthetic L1249, 29 cards, readers from family F withheld, 410 of 1027 known letters. Repair uses one retained layout at a time.",
+  "inputs": "Hash-pinned EN1 packet, stride-15 refuter root and 213 replay-valid step 1512 texts. Development cases use the other step 1512 per-layout pools and their original encounter order. The 30-card step 1501 FI1 pool is optional and last.",
+  "compile": "Substitute outside letters on shared ciphertext-prefix edges. Anchor their observed card at the corresponding reader, then propagate slot, glyph and legal move domains for up to 32 rounds. Keep original root restrictions. Build the exact guarded E+P transport over narrowed domains. Fixed reads have no choice variables, fixed deck bits become constants, and determined routes reuse existing wires. No outside-letter search assumptions.",
+  "control": "Choose up to ten different anchor/window queries using only certified-pool disagreement and frozen five-gram rank. A certified partner differs only inside each 60-letter window. Prefer existing step 1517 windows, then use a padded disagreement set. The partner key is not supplied to either solver. Block the seed text in both arms. If no such pairs exist, use seed feasibility with no blocker. Require at least half compiled hits in 120 awake seconds per query. Charge each arm's cold build to the query, with a separate process watchdog at 120 seconds.",
+  "pilot": "Use the top six distinct certificates by frozen C1 five-gram score. Take the same scattered 60 and contiguous 48 hidden-position windows, schedule, tie rules and union order as 1517. Keep a chain move only if its witness replays and its score strictly rises. Retain distinct certified neighbours in the union for the unchanged final C1 choice. Run at most eight neighbours per query, capped at twice the compiled control-hit median rounded up, at least 11 and at most 120 seconds. Stop after a no-climb full pass or 1,800 awake seconds per layout. Seal each pool and pick before grading. Continue if the EN1 certified union best exceeds 1000; success requires a C1 pick at 1007 or more with exact replay.",
+  "dev": "Repair EN0 retained layouts and FI0/FI1. A separate evaluator constructs EN1 and FI1 truth-removed pools by removing all seed texts within 20 letters of the synthetic answers. The repair reads only the filtered pools. The matched step 1512 shuffle must remain silent. A dev pass requires at least three of four at 1007 of 1027 or more with same-layout exact replay, both Finnish no-harm checks, and zero wrong picks including truth-removed controls. Grade the optional 30-card FI1 separately.",
+  "fresh": "A dev pass and 3600 remaining awake seconds authorize freezing and pushing the repair and sealing two new English and two new Finnish problems from unused public-domain works, with readers withheld and an EN0 matched shuffle. This step seals the handoff only.",
+  "budgets": {
+    "hard_awake_seconds": 12600,
+    "layout_seconds": 1800,
+    "worker_processes": 2,
+    "rss_bytes_per_child": 4294967296,
+    "free_disk_floor_bytes": 6442450944
+  }
+}

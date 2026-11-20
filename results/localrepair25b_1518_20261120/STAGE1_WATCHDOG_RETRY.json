@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-20T13:36:51Z",
+  "awake_seconds": 593.896991458023,
+  "remaining_seconds": 12006.103008541977,
+  "free_bytes": 28303360000,
+  "status": "RESTART_SAME_QUERIES",
+  "previous_plan": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lr1518/provisional/CONTROLS_PLAN.json",
+    "bytes": 32992,
+    "sha256": "7f1637462fd5800b7daecaa6045e52877135d0e966cea416a40f48a269fd8988"
+  },
+  "prior_source": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lr1518/provisional/lr1518_control.py",
+    "bytes": 10198,
+    "sha256": "20fe8649c357709ee4013cb65696851c9b60b79669d875856ba6062925fbe4e1"
+  },
+  "previous_attempts": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lr1518/provisional/controls_compiled.json",
+      "bytes": 1795,
+      "sha256": "4b657e4562b3c3255322b76b514345683e86d3aa924581a43e3690f5746c1b02"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lr1518/provisional/controls_legacy.json",
+      "bytes": 582,
+      "sha256": "d1f64cd6ddafb96d62c8d7d482136beb01e8bbdf2445f94716db9fed564d6154"
+    }
+  ],
+  "why": "A compiled bounded SAT call returned at 125.964 seconds. The completed first pair had no hit in either arm. The interrupted arms are excluded. Restart each identical query in a separately timed and reaped child, with cold build included for both arms."
+}
