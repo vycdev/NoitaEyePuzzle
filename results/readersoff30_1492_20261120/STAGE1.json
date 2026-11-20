@@ -1,0 +1,425 @@
+{
+  "utc": "2026-11-20T03:15:43.223769+00:00",
+  "awake_seconds": 5251.314556792029,
+  "remaining_seconds": 9148.685437457985,
+  "free_bytes": 43827200000,
+  "status": "ADVANCE",
+  "cases": {
+    "en0": {
+      "true_layout": "stride-01",
+      "true_survived": true,
+      "layout_survivors": [
+        "stride-01"
+      ],
+      "refuter_seconds": 36.47402379207779,
+      "refuter_cuts": {
+        "identity": 23,
+        "PROP": 2
+      },
+      "searches": {
+        "stride-01": {
+          "state": "CAPPED",
+          "certificates": 28,
+          "root": {
+            "command": [
+              "results/readersoff30_1492_20261120/generated/build/root_export",
+              "results/readersoff30_1492_20261120/generated/inputs/pilot_search/en0/stride-01/input.txt",
+              "results/readersoff30_1492_20261120/generated/inputs/pilot_search/en0/stride-01/root.json",
+              "root",
+              "results/readersoff30_1492_20261120/generated/inputs/pilot_search/en0/stride-01/readers.txt"
+            ],
+            "launched_utc": "2026-11-20T02:55:42.885985+00:00",
+            "free_bytes_before": 43827200000,
+            "budget_seconds": 90,
+            "awake_seconds": 0.2992219169391319,
+            "watchdog": null,
+            "peak_rss_bytes": 126894080,
+            "returncode": 0,
+            "reaped": true,
+            "cpu_seconds": 0.18441399999999997,
+            "rss_trace": {
+              "path": "results/readersoff30_1492_20261120/generated/outputs/pilot_en0_stride-01_root.rss.json",
+              "bytes": 50,
+              "sha256": "58da22ae0672f08d11299efda340b988817a7db2db0bbe986492c44294c63d6e"
+            },
+            "log": {
+              "path": "results/readersoff30_1492_20261120/generated/outputs/pilot_en0_stride-01_root.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "root_file": {
+            "path": "results/readersoff30_1492_20261120/generated/inputs/pilot_search/en0/stride-01/root.json",
+            "bytes": 114845,
+            "sha256": "23c9719f310ee0cdca97a4525ed5eee0e905793bef9f5fd4c36c6b31f1de2077"
+          },
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/ro30_1492_engine.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/inputs/pilot_search/en0/stride-01/packet.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/inputs/pilot_search/en0/stride-01/root.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/inputs/pilot_search/en0/stride-01/native.json",
+              "667456.8443104579",
+              "400",
+              "666257.644310458",
+              "E+P"
+            ],
+            "launched_utc": "2026-11-20T02:55:43.192336+00:00",
+            "free_bytes_before": 43827200000,
+            "budget_seconds": 1200,
+            "awake_seconds": 1199.5121521670371,
+            "watchdog": null,
+            "peak_rss_bytes": 2213789696,
+            "returncode": 0,
+            "reaped": true,
+            "cpu_seconds": 1175.169141,
+            "rss_trace": {
+              "path": "results/readersoff30_1492_20261120/generated/outputs/pilot_en0_stride-01.rss.json",
+              "bytes": 55250,
+              "sha256": "ed7004f6a7c57db5575bc80ebc4433a98ed4253ae5833e1ddfdfd9db612ce0b8"
+            },
+            "log": {
+              "path": "results/readersoff30_1492_20261120/generated/outputs/pilot_en0_stride-01.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "native": {
+            "path": "results/readersoff30_1492_20261120/generated/inputs/pilot_search/en0/stride-01/native.json",
+            "bytes": 856361,
+            "sha256": "52515c0639146341922f1f97b0c930d416e3f2e19d9e04d0eaf2f2b3356d920e"
+          }
+        }
+      },
+      "omissions": [],
+      "union": {
+        "certificates": 28,
+        "best_correct": 1027,
+        "qualifying": 1,
+        "C2": {
+          "seconds": 257.5462109169457,
+          "peak_rss_bytes": 2213789696,
+          "text_sha256": "6bdfc8d12497296cc14d0029b187702e5625d037bce13640a85c7c48cac1669d",
+          "layout": "stride-01",
+          "layout_rank": 1,
+          "old4": -2.172687071728183,
+          "S": -2.1849746228357096,
+          "layouts": [
+            "stride-01"
+          ],
+          "correct": 1027,
+          "residual_positions": [],
+          "reencrypted_messages": 9,
+          "equivalence_certified": true
+        },
+        "C1": {
+          "seconds": 257.5462109169457,
+          "peak_rss_bytes": 2213789696,
+          "text_sha256": "6bdfc8d12497296cc14d0029b187702e5625d037bce13640a85c7c48cac1669d",
+          "layout": "stride-01",
+          "layout_rank": 1,
+          "old4": -2.172687071728183,
+          "S": -2.1849746228357096,
+          "layouts": [
+            "stride-01"
+          ],
+          "correct": 1027,
+          "residual_positions": [],
+          "reencrypted_messages": 9,
+          "equivalence_certified": true
+        },
+        "C1_route": "guarded R0",
+        "C2_leader": {
+          "seconds": 257.5462109169457,
+          "peak_rss_bytes": 2213789696,
+          "text_sha256": "6bdfc8d12497296cc14d0029b187702e5625d037bce13640a85c7c48cac1669d",
+          "layout": "stride-01",
+          "layout_rank": 1,
+          "old4": -2.172687071728183,
+          "S": -2.1849746228357096,
+          "layouts": [
+            "stride-01"
+          ],
+          "features": {
+            "average": -2.172687071728183,
+            "worst": -2.848410916432248,
+            "second": -2.5586283198665907,
+            "median": -2.073726990663847,
+            "envelope": 0.0,
+            "gap": 1.0370061223899225,
+            "separate": 1.0370061223899225,
+            "consensus": -68,
+            "nearest": -78,
+            "spread": -112
+          },
+          "correct": 1027,
+          "residual_positions": [],
+          "equivalence_certified": true,
+          "reencrypted_messages": 9
+        }
+      },
+      "by_layout": {
+        "stride-01": {
+          "certificates": 28,
+          "best_correct": 1027,
+          "qualifying": 1,
+          "C2": {
+            "seconds": 257.5462109169457,
+            "peak_rss_bytes": 2213789696,
+            "text_sha256": "6bdfc8d12497296cc14d0029b187702e5625d037bce13640a85c7c48cac1669d",
+            "layout": "stride-01",
+            "layout_rank": 1,
+            "old4": -2.172687071728183,
+            "S": -2.1849746228357096,
+            "correct": 1027,
+            "residual_positions": [],
+            "reencrypted_messages": 9,
+            "equivalence_certified": true
+          },
+          "C1": {
+            "seconds": 257.5462109169457,
+            "peak_rss_bytes": 2213789696,
+            "text_sha256": "6bdfc8d12497296cc14d0029b187702e5625d037bce13640a85c7c48cac1669d",
+            "layout": "stride-01",
+            "layout_rank": 1,
+            "old4": -2.172687071728183,
+            "S": -2.1849746228357096,
+            "correct": 1027,
+            "residual_positions": [],
+            "reencrypted_messages": 9,
+            "equivalence_certified": true
+          },
+          "C1_route": "guarded R0",
+          "C2_leader": {
+            "seconds": 257.5462109169457,
+            "peak_rss_bytes": 2213789696,
+            "text_sha256": "6bdfc8d12497296cc14d0029b187702e5625d037bce13640a85c7c48cac1669d",
+            "layout": "stride-01",
+            "layout_rank": 1,
+            "old4": -2.172687071728183,
+            "S": -2.1849746228357096,
+            "features": {
+              "average": -2.172687071728183,
+              "worst": -2.848410916432248,
+              "second": -2.5586283198665907,
+              "median": -2.073726990663847,
+              "envelope": 0.0,
+              "gap": 1.0370061223899225,
+              "separate": 1.0370061223899225,
+              "consensus": -68,
+              "nearest": -78,
+              "spread": -112
+            },
+            "correct": 1027,
+            "residual_positions": [],
+            "equivalence_certified": true,
+            "reencrypted_messages": 9
+          }
+        }
+      },
+      "reencrypted_certificates": 28,
+      "input": {
+        "path": "results/readersoff30_1492_20261120/generated/inputs/pilot/en0.json",
+        "bytes": 22084,
+        "sha256": "efe50c5eba0dde8a90e209a4a0900af4abd4593901f5652ae53c5560c5329795"
+      }
+    },
+    "fi0": {
+      "true_layout": "floor-03-rev",
+      "true_survived": true,
+      "layout_survivors": [
+        "floor-03-rev"
+      ],
+      "refuter_seconds": 36.453074291930534,
+      "refuter_cuts": {
+        "PROP": 2,
+        "identity": 23
+      },
+      "searches": {
+        "floor-03-rev": {
+          "state": "EXHAUSTED",
+          "certificates": 1,
+          "root": {
+            "command": [
+              "results/readersoff30_1492_20261120/generated/build/root_export",
+              "results/readersoff30_1492_20261120/generated/inputs/pilot_search/fi0/floor-03-rev/input.txt",
+              "results/readersoff30_1492_20261120/generated/inputs/pilot_search/fi0/floor-03-rev/root.json",
+              "root",
+              "results/readersoff30_1492_20261120/generated/inputs/pilot_search/fi0/floor-03-rev/readers.txt"
+            ],
+            "launched_utc": "2026-11-20T02:55:42.907567+00:00",
+            "free_bytes_before": 43827200000,
+            "budget_seconds": 90,
+            "awake_seconds": 0.29590274998918176,
+            "watchdog": null,
+            "peak_rss_bytes": 126926848,
+            "returncode": 0,
+            "reaped": true,
+            "cpu_seconds": 0.174599,
+            "rss_trace": {
+              "path": "results/readersoff30_1492_20261120/generated/outputs/pilot_fi0_floor-03-rev_root.rss.json",
+              "bytes": 46,
+              "sha256": "4b5375e54237c51f5b148e0f9f124074cab571736eae1263bb1a2204559bee08"
+            },
+            "log": {
+              "path": "results/readersoff30_1492_20261120/generated/outputs/pilot_fi0_floor-03-rev_root.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "root_file": {
+            "path": "results/readersoff30_1492_20261120/generated/inputs/pilot_search/fi0/floor-03-rev/root.json",
+            "bytes": 113860,
+            "sha256": "8f19f42a228e8687baea5626a8685c323d5e0da71f5872b937775f500e6ef2ae"
+          },
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/ro30_1492_engine.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/inputs/pilot_search/fi0/floor-03-rev/packet.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/inputs/pilot_search/fi0/floor-03-rev/root.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/results/readersoff30_1492_20261120/generated/inputs/pilot_search/fi0/floor-03-rev/native.json",
+              "667456.8633101659",
+              "400",
+              "666257.663310166",
+              "E+P"
+            ],
+            "launched_utc": "2026-11-20T02:55:43.211329+00:00",
+            "free_bytes_before": 43827200000,
+            "budget_seconds": 1200,
+            "awake_seconds": 360.989979667007,
+            "watchdog": null,
+            "peak_rss_bytes": 2393325568,
+            "returncode": 0,
+            "reaped": true,
+            "cpu_seconds": 342.366433,
+            "rss_trace": {
+              "path": "results/readersoff30_1492_20261120/generated/outputs/pilot_fi0_floor-03-rev.rss.json",
+              "bytes": 16714,
+              "sha256": "d75716ac9a43638d8be49b6288126c3acb26a25fe48f31aa597ee7e05cb9cc3b"
+            },
+            "log": {
+              "path": "results/readersoff30_1492_20261120/generated/outputs/pilot_fi0_floor-03-rev.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "native": {
+            "path": "results/readersoff30_1492_20261120/generated/inputs/pilot_search/fi0/floor-03-rev/native.json",
+            "bytes": 37644,
+            "sha256": "922411e65e55923ddc7fb20d1a712612b571da57ac4c55cec3c6d020ccde8c85"
+          }
+        }
+      },
+      "omissions": [],
+      "union": {
+        "certificates": 1,
+        "best_correct": 1027,
+        "qualifying": 1,
+        "C2": null,
+        "C1": null,
+        "C1_route": null,
+        "C2_leader": {
+          "seconds": 353.260861458024,
+          "peak_rss_bytes": 2393325568,
+          "text_sha256": "090700016134a60e78ff962cf3a313055113843a66d04ab3eb018c8b9b1565c7",
+          "layout": "floor-03-rev",
+          "layout_rank": 1,
+          "old4": -5.443146606368967,
+          "S": -5.204239130210298,
+          "layouts": [
+            "floor-03-rev"
+          ],
+          "features": {
+            "average": -5.443146606368967,
+            "worst": -7.094045133708803,
+            "second": -6.7450966400303916,
+            "median": -4.954207452801721,
+            "envelope": 0.0,
+            "gap": 0.0,
+            "separate": 0.0,
+            "consensus": 0,
+            "nearest": 0,
+            "spread": 0
+          },
+          "correct": 1027,
+          "residual_positions": [],
+          "equivalence_certified": true,
+          "reencrypted_messages": 9
+        }
+      },
+      "by_layout": {
+        "floor-03-rev": {
+          "certificates": 1,
+          "best_correct": 1027,
+          "qualifying": 1,
+          "C2": null,
+          "C1": null,
+          "C1_route": null,
+          "C2_leader": {
+            "seconds": 353.260861458024,
+            "peak_rss_bytes": 2393325568,
+            "text_sha256": "090700016134a60e78ff962cf3a313055113843a66d04ab3eb018c8b9b1565c7",
+            "layout": "floor-03-rev",
+            "layout_rank": 1,
+            "old4": -5.443146606368967,
+            "S": -5.204239130210298,
+            "features": {
+              "average": -5.443146606368967,
+              "worst": -7.094045133708803,
+              "second": -6.7450966400303916,
+              "median": -4.954207452801721,
+              "envelope": 0.0,
+              "gap": 0.0,
+              "separate": 0.0,
+              "consensus": 0,
+              "nearest": 0,
+              "spread": 0
+            },
+            "correct": 1027,
+            "residual_positions": [],
+            "equivalence_certified": true,
+            "reencrypted_messages": 9
+          }
+        }
+      },
+      "reencrypted_certificates": 1,
+      "input": {
+        "path": "results/readersoff30_1492_20261120/generated/inputs/pilot/fi0.json",
+        "bytes": 22106,
+        "sha256": "d514af98e0129ce099ce29f70e47adac572659c6384af9c8397b5872b78cd5dc"
+      }
+    }
+  },
+  "passes": {
+    "C1": 1,
+    "C2": 1
+  },
+  "sources": {
+    "path": "results/readersoff30_1492_20261120/SOURCES.json",
+    "bytes": 5274,
+    "sha256": "13156689ce149dac7434c6583d3d7c6cd98b2ab878b2a909383632f3d6e3c774"
+  },
+  "plan": [
+    {
+      "label": "en0",
+      "layout": "stride-01",
+      "book": "PG:73788",
+      "source_seed": 18059957404041093026,
+      "key_seed": 12571375406317322288
+    },
+    {
+      "label": "fi0",
+      "layout": "floor-03-rev",
+      "book": "URN:NBN:fi-fe200901151072",
+      "source_seed": 15061677316813424754,
+      "key_seed": 10293942389636903883
+    }
+  ],
+  "stage_seconds": 1281.713915625005,
+  "complete": true,
+  "freeze_commit": "6ebb942a786dadce64cb55469b714c4624264143"
+}

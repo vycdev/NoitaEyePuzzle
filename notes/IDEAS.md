@@ -1,3 +1,27 @@
+## Daily summary — November 20, 2026, step 1492
+
+We tested two practice puzzles with thirty cards and 449 of the 1,027 letters supplied.
+The refuter kept 2 of the two true reading layouts and the solver checked every surviving layout.
+Both searches found the exact practice text, and both scoring rules returned the English one.
+Only three of the twenty-six distinct arrangements obeyed the puzzle rules, so a test requiring four different legal arrangements could not be formed.
+The development shuffle and the sealed test stayed closed.
+
+<!-- BEGIN_READERSOFF30_1492 -->
+## Step 1492 · READERSOFF30
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1492-FAMILY | Port the family F reader refuter and eager card-path formula to 30 cards. | CORRECTNESS PASS. 26 distinct layouts, three legal, 12 exact toy sets and 30 verified 29-card regenerated certificates. |
+| 1492-PILOT | Withhold the layout on one English and one Finnish synthetic puzzle and search every survivor. | ADVANCE. True readers retained 2/2. C1 1/2 and C2 1/2 at 98%. |
+| 1492-PANEL | Use four distinct legal layouts on a preregistered four-plant panel and suffix shuffle. | BLOCKED. Three legal coordinate sets. Zero panel and shuffle searches. |
+
+| Law | Readers | Cards | Known | Engine | Result | Budget |
+|---|---|---:|---|---|---|---|
+| L1249 | Withheld from family F | 30 | 7/16 (449/1,027) | 1475 refuter + E+P | C1 1/2 and C2 1/2 at 98%. Four-case result unavailable. | 1,200 awake seconds and 400 texts per survivor |
+
+[Report](READERSOFF30_20261120.md) · [Receipts](../results/readersoff30_1492_20261120/)
+<!-- END_READERSOFF30_1492 -->
+
 ## Daily summary — November 20, 2026, step 1490
 
 We tested a puzzle solver that models every card reading at once with three eighths of the practice text supplied.
@@ -45,6 +69,32 @@ Archived pools contained exact readable synthetic English and Finnish, and the n
 | 2026-11-20 | 1489 | 1 | Add transient letter assumptions to the pinned W4 card-path solver and compare the resulting key sets with brute force. | CORRECTNESS PASS. 24 toys, 267 legal keys, 24 successful core releases, 27 archived message replays, supplied key SAT and legal wrong row UNSAT. | Two timed children, one at a time, 4 GiB watchdog per child. | [Stage 0](../results/poolfix716_1489_20261120/STAGE0.json) |
 | 2026-11-20 | 1489 | 1 | Test whether distinct W4 certificates at 29 cards, supplied floor readers and 7/16 known support fixed letters and contested-letter candidates. | NOTHING for the pool power cut. Uniform and weighted votes each qualified 1/5 English. C_en weighted calibration 306/307 and coverage 226/271. Both Finnish C1 returns exact, historical shuffle C1 abstained, pilot and panel unrun. | Archived pools, zero new searches during grading, power decision at 531.1 awake seconds. | [Stage 1](../results/poolfix716_1489_20261120/STAGE1.json) |
 <!-- END_FOLDED_STEP_1489 -->
+
+<!-- BEGIN_FOLDED_STEP_1487 -->
+## Step 1487 · EAGERSUFFIX30
+
+Eager suffix constraints gave fi0 its first legal 30-card text, and adding prefix card paths recovered readable English on en1. The sealed 30-card gate recovered three of four fresh message sets exactly, and a 31-card certificate qualified the two-worker long-job request.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | --- | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1487 | 1 | Encode the nine L1249 suffixes jointly before searching. | CORRECTNESS PASS. 3.84–4.21M clauses, 12 exhaustive toys, 746 archived certificates accepted, supplied key SAT, prefix-compatible legal wrong row UNSAT, zero replay rejections. | Two workers, 4 GiB per child. | [Stage 0](../results/eagersuffix30_1487_20261120/STAGE0.json) |
+| 2026-11-20 | 1487 | 1 | Pilot full E on the two 30-card misses, then add prefix card paths on en1. | E certified fi0 at 866/1,027 and C1 abstained. E+P certified en1 at 1,020/1,027 under C1. | 600 s per pilot. | [E](../results/eagersuffix30_1487_20261120/STAGE1.json) · [E+P](../results/eagersuffix30_1487_20261120/OPTIONAL.json) |
+| 2026-11-20 | 1487 | 1 | Pair E+P with the archived compact clause runs on four 30-card plants and a shuffle. | DEVELOPMENT PASS, C1 3/4. En0 1,027, en1 1,023, fi1 1,019, fi0 abstained. Null UNSAT. En0 first certificate 169.31 s, 1.56× the archived time. | 1,200 s and 400 texts per case. | [Stage 2](../results/eagersuffix30_1487_20261120/STAGE2.json) |
+| 2026-11-20 | 1487 | 1 | Freeze E+P for fresh 30-card L1249 plants, supplied floor readers and 449 known characters. | SEALED SYNTHETIC PASS, 3/4 exact under C1. En1, fi0 and fi1 recovered 1,027/1,027, en0 abstained, null UNSAT. | 1,200 s and 400 texts per case. | [Stage 3](../results/eagersuffix30_1487_20261120/STAGE3.json) |
+| 2026-11-20 | 1487 | 1 | Test the sealed-gate arm on the opened 31-card en1 and fi0 plants. | En1 had 61 legal certificates, first at 910.51 s. C1 matched 1,026/1,027 and the one residual is certified equivalent. Fi0 capped without a model. | 1,200 s per case. | [31-card trial](../results/eagersuffix30_1487_20261120/DECK31.json) |
+| 2026-11-20 | 1487 | 1 | Test the resumable 31-card branch driver and submit the authorized long job. | RESTART PASS. Two active workers, an interrupted branch resumed, and a finished branch was preserved. Request submitted after push. | At most 8 hours per case, 44 hours overall. | [Stage 4](../results/eagersuffix30_1487_20261120/STAGE4.json) |
+<!-- END_FOLDED_STEP_1487 -->
+
+<!-- BEGIN_FOLDED_STEP_1494 -->
+## Step 1494 · FIXEDGLYPH
+
+Glyphs 28 and 35 never occur inside the retained S3 copy windows, and the separate U windows contain them in one and four cells respectively. All 80 planted fixed-card pairs passed, but 224 of 234 ordinary glyphs with zero S3 exposure also passed, so the power rule stopped the Eye verdict and crib stages.
+
+| Date | Step | Tier | Hypothesis and test | Result | Budget | Receipt |
+| --- | --- | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1494 | 1 | A visible card fixed by every move acts as a one-letter substitution, with matching occurrence masks at retained literal-copy offsets and only self-arrows. Check on free and whole-move W4 plants. | CORRECTNESS PASS. Eight known-key round trips and 16 exact planted letter masks. L1249 and advancing W4/W8 have a pinned cyclic row with no fixed site. | One worker, 9,000 awake seconds overall. | [Stage 0](../results/fixedglyph_1494_20261120/STAGE0.json) |
+| 2026-11-20 | 1494 | 1 | Power-test the fixed-card conditions using count-matched ordinary glyphs in 1337 S3 geometry before applying the frozen checker to the Eyes. | UNCLEAR. Fixed pairs 80/80. Ordinary null glyphs 484/6,640 and pairs 2,489/272,240. Observed zero-cell null glyphs 224/234 (95.73%, limit 10%). S3 target cells 0/0, U 1/4. No Eye verdict, crib, key fit or readable text. | 40 per law/status, balanced EN/FI. | [Stage 1](../results/fixedglyph_1494_20261120/STAGE1.json) · [Report](FIXEDGLYPH_20261120.md) |
+<!-- END_FOLDED_STEP_1494 -->
 
 ## Daily summary — November 19, 2026, step 1485
 
