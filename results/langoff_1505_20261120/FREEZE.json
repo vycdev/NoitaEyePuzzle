@@ -1,0 +1,192 @@
+{
+  "utc": "2026-11-20T08:23:19.496615+00:00",
+  "start_utc": "2026-11-20T08:06:27Z",
+  "start_free_bytes": 34652160000,
+  "awake_seconds": 1012.491,
+  "remaining_seconds": 9787.509,
+  "free_bytes": 34611200000,
+  "status": "FROZEN_BEFORE_LANGUAGE_WITHHELD_SCORING",
+  "stage0": {
+    "path": "results/langoff_1505_20261120/STAGE0.json",
+    "bytes": 48967,
+    "sha256": "f869713d6518987e8b71239217d7582ba8b3d6ef53870dbf2f7c31529c3a5cda"
+  },
+  "code": [
+    {
+      "path": "scripts/lo1505_common.py",
+      "bytes": 6881,
+      "sha256": "b91f25a3c382c0574f066541c54b9303d518820c0eb871c3d1e5fbe36e64a6c9"
+    },
+    {
+      "path": "scripts/lo1505_archive.py",
+      "bytes": 16136,
+      "sha256": "907d09ce1fd5bdece7f6d04a3e4f2852ba58e96f114c7a75ab6799a3cfa8f5c3"
+    },
+    {
+      "path": "scripts/lo1505_run.py",
+      "bytes": 24320,
+      "sha256": "4abab446d3472edec68823f7fb0b524d54546db5ff00e341e96e194904d0ca86"
+    },
+    {
+      "path": "scripts/lo1505_plants.py",
+      "bytes": 15572,
+      "sha256": "db27bf441014da83e17675c63669b89140ef5b6e67c2af784c084619410248f8"
+    }
+  ],
+  "methods": {
+    "supplied": "C1 with the recorded language and, where originally used, its watchdog admission.",
+    "swapped": "C1 with the other language and watchdog admission recomputed in that language.",
+    "a_both": "Run C1 independently with each asset, accepting a sole pick or the same exact text from both.",
+    "b_margin": "Compare the top admitted certificate's raw mean five-gram score per language. Run C1 with the higher language if the difference is greater than 0.05 nats per character. If only one language admits any rows, use it. A chosen language's C1 can abstain.",
+    "c_lomo": "Rank by mean natural-log conditional 3-gram score minus its unigram baseline at hidden positions. For each of the nine held-out messages, train on all characters of the other eight. Add 0.1 per unigram and interpolate the lower-order suffix model with mass 10. Keep encounter order for ties. Require a score strictly above the maximum among every certificate in the truth-removed archive. Shuffles and full views do not set the cutoff."
+  },
+  "language_margin_nats": 0.05,
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "correctness": 1007,
+  "qualification": "Zero truth-removed and shuffle picks and at least supplied correct count minus one. Maximize correct count, then use declared order.",
+  "tie_order": [
+    "a_both",
+    "b_margin",
+    "c_lomo"
+  ],
+  "truth_removed": "Remove every certified text at 1007/1027 or above.",
+  "gate": {
+    "engine": {
+      "stack": [
+        {
+          "path": "scripts/es1487_engine.py",
+          "bytes": 5708,
+          "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+        },
+        {
+          "path": "scripts/ep1490_engine.py",
+          "bytes": 5708,
+          "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+        },
+        {
+          "path": "scripts/w4r1482_paths.py",
+          "bytes": 7272,
+          "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+        },
+        {
+          "path": "scripts/cg1426_pool.py",
+          "bytes": 20246,
+          "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+        },
+        {
+          "path": "scripts/cl1466_engine.py",
+          "bytes": 1211,
+          "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+        },
+        {
+          "path": "scripts/cs1464_engine.py",
+          "bytes": 11129,
+          "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+        },
+        {
+          "path": "scripts/dc1483_lean.py",
+          "bytes": 13124,
+          "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+        },
+        {
+          "path": "scripts/ds1484_packets.py",
+          "bytes": 4144,
+          "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+        },
+        {
+          "path": "scripts/sc1409_sat.py",
+          "bytes": 19849,
+          "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+        },
+        {
+          "path": "scripts/sc1409_replay_io.py",
+          "bytes": 5193,
+          "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+        },
+        {
+          "path": "scripts/sc1409_replay_sat.py",
+          "bytes": 19846,
+          "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+        }
+      ],
+      "generator": [
+        {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/tq1283_common.py",
+          "bytes": 6435,
+          "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+        },
+        {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/fg1389_run.py",
+          "bytes": 24813,
+          "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+        }
+      ],
+      "root": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1483/root_export",
+        "bytes": 444808,
+        "sha256": "87e90f38ff2bc333f7faacc57eac0ae3c42cac3a3644f224ebf9d3b8dcecfd3f"
+      },
+      "python": "3.12.15",
+      "python_sat": "1.9.dev17",
+      "numpy": "2.5.4",
+      "historical": "b06879a83b24d2484e07ba5718fd71852a42fd75"
+    },
+    "cap": 900,
+    "limit": 400,
+    "workers": 1,
+    "cards": 29,
+    "prefix": [
+      43,
+      45,
+      51,
+      44,
+      59,
+      54,
+      52,
+      52,
+      49
+    ],
+    "readers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "law": "L1249",
+    "sources": [
+      "de0",
+      "sv0",
+      "de1",
+      "sv1"
+    ],
+    "pass_rule": "At least three of four correct selections, all nine messages re-encrypt, every residual certified equivalent, zero wrong and shuffle silent."
+  },
+  "counting": "Count each distinct verified ciphertext, crib, reader and ordered eligible certificate-pool view once. Report aliases and all archive views. Deduplicate identical null ciphertext and pool views, and count repeated search configurations on the same plant when the ordered pool or admission policy differs.",
+  "admission": "For 1498/1501 replay, each asset independently applies the frozen watchdog admission after any truth-removed filtering. C uses all physically eligible records."
+}
