@@ -1,3 +1,64 @@
+## Daily summary — November 20, 2026, step 1503
+
+We tested whether locking letters that two puzzle searches agreed on would help recover the rest with only 385 of 1,027 letters supplied.
+The chosen rule locked 3,874 letters across the earlier paired tests and got every one right.
+In the four practice puzzles it returned two readable English answers, with 1,026 and 1,027 letters correct, and both reproduced all nine encoded messages.
+The other two puzzles held accurate enough answers that the selection rule passed over, and the shuffled control stayed silent.
+The fresh test stayed closed because the practice panel needed three qualifying returns.
+
+<!-- BEGIN_PINSOLVE38_1503 -->
+## Step 1503 · PINSOLVE38
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1503-PINS | Pin letters shared by two pools and enumerate legal fills with the compact clause engine. Check seven-card cases and choose by archive pin precision. | PASS. 18 finite checks. Whole-pool unanimity minus six trailing letters per message placed 3,874/3,874 correct pins across nine paired views. Finnish pilot capped at 319 texts, best new 1,003. |
+| 1503-SAFETY | Apply C1 and the frozen agreement fallback after re-solving paired archives stripped of every qualifying original text. Check all archived shuffles. | PASS. Three qualifying regenerated picks, zero below-98% picks in 16 truth-removed views, four silent shuffles. |
+| 1503-DEV | Re-solve the frozen 1502 four-plant panel under the archive-chosen rule and the unchanged selector. | FAIL. Two qualifying picks, 1,026 and 1,027, both with nine-message replay. All 1,320 pins were correct and all four re-solves capped, returning 508/28/112/20 texts. Both misses had a 1,011-letter legal text and C1 abstained. Shuffle silent. |
+| 1503-FRESH | Seal fresh plants and a blind suffix shuffle after three qualifying development returns. | CLOSED. Development reached 2/4. |
+
+| Law | Readers | Cards | Known | Search and selector | Result | Budget |
+|---|---|---:|---|---|---|---|
+| L1249 | Floor, supplied | 29 | 3/8 (385/1,027) | H59 + H14 then pinned E+P, C1 and 1502 fallback | Development 2/4 at 98%, silent shuffle, fresh gate closed | 1,200 seconds and 400 texts per arm and case, then 900 seconds and 2,000 texts per re-solve |
+
+[Report](PINSOLVE38_20261120.md) · [Receipts](../results/pinsolve38_1503_20261120/)
+<!-- END_PINSOLVE38_1503 -->
+
+## Step 1500 · SEEDTAIL
+
+The seed pilot qualified 0 of four archived misses and 1 of two contrasts. The fresh portfolio stayed closed.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1500-SEED-CHECK / Tier 1 | Changing solver seed and formula order changes search while preserving the legal puzzle solutions. | Exhaustive seven-card keys plus six full formulas and wrong-row controls. | PASS. 547 keys per seed, 6 SAT planted keys, 6 UNSAT wrong rows. |
+| 1500-SEED-PILOT / Tier 1 | A frozen seed menu repairs at least two misses while both contrasts still solve. | Supplied floor-family readers, 300 seconds each, 20 runs. | E+P losses are seed-independent at 300 s. 0/4 misses, 1/2 contrasts. |
+
+[Report](SEEDTAIL_20261120.md) · [Receipts](../results/seedtail_1500_20261120/)
+
+## Step 1501 · UNION30_25
+
+The frozen 30-card solver recovered one of four texts exactly at two-fifths known, and a suffix shuffle produced no text. The pilot recovered readable Finnish, and the development result leaves the fresh 30-card frontier at 7/16. [Report](UNION30_25_20261120.md)
+
+| Row | Hypothesis and test | Tier 1 result |
+| --- | --- | --- |
+| 1501-UNION30_25 | Apply the frozen lazy + E+P union with C1 to L1249, 30 cards, supplied floor readers, 2/5 known (410/1,027), four opened plants and a suffix shuffle, 1,200 s and 400 texts per engine and case. | DEVELOPMENT FAIL, 1/4 exact with nine-message replay, shuffle UNSAT in both engines. Best engine letters EN0 1,007, EN1 931, FI0 1,027, FI1 984. Stage 3 stayed closed. |
+
+## Step 1504 · READERSOFF25
+
+The refuter kept exactly one layout on each two-fifths plant and on the suffix shuffle, and every plant kept its true layout. E+P crashed on a retained seven-card toy layout that had no legal key, so the required preflight stop left recovery and shuffle silence unmeasured. [Report](READERSOFF25_20261120.md)
+
+| Row | Hypothesis and test | Tier 1 result |
+| --- | --- | --- |
+| 1504-READERSOFF25 | Test the 1458 refuter + frozen 1493 lazy/E+P union, C1, on 29-card L1249 with family-F readers withheld, 2/5 (410/1,027), 1,200 s and 400 texts per engine and survivor. | PREFLIGHT STOP. Census survivors 1/1/1/1 and 1 on the shuffle. All four true layouts survived. Nine toys matched 459 layout-and-key pairs. E+P crashed on toy 07. Lazy and brute force establish zero keys for that wrong layout. Development and fresh recovery stayed closed. |
+
+## Step 1505 · LANGOFF
+
+The archive replay found readable synthetic texts when the selector was given the language, and it found no plant work in its own scoring model. Trying both languages preserved the 28 correct picks but also chose one wrong text when the qualifying texts were removed, so the German and Swedish trial stayed closed. [Report](LANGOFF_20261120.md)
+
+| Row | Hypothesis and test | Tier 1 result |
+| --- | --- | --- |
+| 1505-LANGOFF-ARCHIVE | Withhold or swap the model language on 63 distinct synthetic plant views and seven shuffles. Compare two English/Finnish rules and a leave-one-message-out scorer after replaying 108 published views. | NOTHING for the tested language-blind qualification. Supplied 28/0/35, swapped 0/0/63, both-language 28/0/35, margin 28/0/35, language-free 5/0/58 correct/wrong/abstain. Supplied and both English/Finnish rules each made one false pick on the same truth-removed view, at 1006/1027. All shuffles silent. |
+| 1505-LANGOFF-THIRD-LANGUAGE | Require an archive qualifier before launching four 29-card synthetic German and Swedish plants and a shuffle. | Stage closed by the frozen rule. The 27-symbol folding samples and nine-message L1249 encoder round trip passed. |
+
 ## Daily summary — November 20, 2026, step 1502
 
 We compared two ways of searching the same practice puzzles with only 385 of 1,027 letters supplied.

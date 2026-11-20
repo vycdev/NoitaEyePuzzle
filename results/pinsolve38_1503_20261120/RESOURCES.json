@@ -1,0 +1,65 @@
+{
+  "utc": "2026-11-20T08:59:27.815394+00:00",
+  "awake_seconds": 5937.791759834043,
+  "remaining_seconds": 8462.208079583012,
+  "free_bytes": 34775040000,
+  "status": "PASS",
+  "start": {
+    "path": "results/pinsolve38_1503_20261120/START.json",
+    "bytes": 330,
+    "sha256": "c125d0e8f169e776f7c926389e9a6ea38f1ede8448438e196bf82e5127b62936"
+  },
+  "overall": {
+    "children": 12,
+    "reaped": 12,
+    "max_peak_rss_bytes": 1916043264,
+    "maximum_awake_seconds": 900.3524254160002,
+    "time_watchdog_reaps": 11,
+    "memory_watchdog_reaps": 0,
+    "cpu_seconds": 7726.734566
+  },
+  "stages": {
+    "toys": {
+      "children": 1,
+      "reaped": 1,
+      "max_peak_rss_bytes": 59686912,
+      "maximum_awake_seconds": 2.4618387919617817,
+      "time_watchdog_reaps": 0,
+      "memory_watchdog_reaps": 0,
+      "cpu_seconds": 2.222918
+    },
+    "pilot": {
+      "children": 1,
+      "reaped": 1,
+      "max_peak_rss_bytes": 1743912960,
+      "maximum_awake_seconds": 900.0285419999855,
+      "time_watchdog_reaps": 1,
+      "memory_watchdog_reaps": 0,
+      "cpu_seconds": 809.7647360000001
+    },
+    "safety": {
+      "children": 6,
+      "reaped": 6,
+      "max_peak_rss_bytes": 1916043264,
+      "maximum_awake_seconds": 900.2082483749837,
+      "time_watchdog_reaps": 6,
+      "memory_watchdog_reaps": 0,
+      "cpu_seconds": 4351.8135
+    },
+    "dev": {
+      "children": 4,
+      "reaped": 4,
+      "max_peak_rss_bytes": 1887125504,
+      "maximum_awake_seconds": 900.3524254160002,
+      "time_watchdog_reaps": 4,
+      "memory_watchdog_reaps": 0,
+      "cpu_seconds": 2562.933412
+    }
+  },
+  "workers_max": 2,
+  "closed_by": {
+    "path": "results/pinsolve38_1503_20261120/STAGE2.json",
+    "bytes": 487,
+    "sha256": "66993f9aaf23d6b05f086c7059d2a7b05e4d777911a395cc4ff768c5e761432b"
+  }
+}
