@@ -226,6 +226,13 @@ def baseline(timing_seal, name, run):
 
 def pilot_grade():
     headroom(120)
+    frozen = read(KNOWN / "FREEZE.json")
+    scorer_paths = {"scripts/pf1474_select.py", "scripts/lf1458_grade.py",
+                    "scripts/lr1434_score.py", "scripts/rv1454_grade.py", "scripts/lb1394_common.py"}
+    scorer_pins = [spec for spec in frozen["deps"] if spec["path"] in scorer_paths]
+    assert {spec["path"] for spec in scorer_pins} == scorer_paths
+    for spec in scorer_pins:
+        verify(spec)
     pools = read(OUT / "PILOT_POOLS.json")["cases"]
     timing_seal, grades = {}, {}
     for name in ("German1", "German2"):
@@ -245,7 +252,7 @@ def pilot_grade():
                                           solve("Swedish2-original", item.packet, archived_root=item.root))
             if grades["Swedish2"]["solve"]:
                 status = "PASS"
-    checkpoint("STAGE1", status=status, cases=grades)
+    checkpoint("STAGE1", status=status, cases=grades, scorer_pins=scorer_pins)
 
 
 def new_case(case, ciphertext):
@@ -350,7 +357,7 @@ def pairs():
         checkpoint("STAGE2", status="SKIPPED", reason=pilot["status"], cases={})
         return
     checkpoint("STAGE2_START", status="RUNNING", protocol=pin(OUT / "PROTOCOL.md"))
-    cases, omissions = {}, {}
+    cases, omissions, reveals = {}, {}, {}
     for index, name in enumerate(PARENTS):
         # A full five-child block is required for the third parent. Preserve
         # both swaps on the earlier parents whenever time permits.
@@ -372,12 +379,19 @@ def pairs():
         arms = ARMS if LIMIT - elapsed() >= 4 * SLOT + CLOSEOUT else ARMS[:2]
         if len(arms) < 4:
             omissions[name] = "Awake-time reserve dropped T2 and K2"
-        intake = checkpoint(name.upper() + "_INPUTS", status="SEALED_BEFORE_SEARCH",
-                            protocol=pin(OUT / "PROTOCOL.md"), **make_arms(name, arms))
+        intake_file = OUT / (name.upper() + "_INPUTS.json")
+        if intake_file.is_file():
+            intake = read(intake_file)
+            verify(intake["protocol"])
+        else:
+            intake = checkpoint(name.upper() + "_INPUTS", status="SEALED_BEFORE_SEARCH",
+                                protocol=pin(OUT / "PROTOCOL.md"), **make_arms(name, arms))
+        original_root = read(WORK / "runs" / (name + "-original") / "run.json")["root"]
         seals, decisions = {}, {}
         for arm, seal in intake["arms"].items():
             label = name + "-" + arm
-            run = solve(label, verify(seal["packet"]))
+            run = solve(label, verify(seal["packet"]),
+                        archived_root=original_root if arm.startswith("T") else None)
             decision = decide(label, run, name)
             decisions[arm] = decision
             seals[arm] = dict(run=run, decision=pin(WORK / "runs" / label / "decision.json"))
@@ -385,13 +399,17 @@ def pairs():
         checkpoint(name.upper() + "_POOLS", status="SEALED_BEFORE_AGREEMENT",
                    intake=pin(OUT / (name.upper() + "_INPUTS.json")), arms=seals)
         for arm, seal in seals.items():
-            answer = read(WORK / "evaluator" / name / (arm + ".json"))
+            directory = WORK / "evaluator" / name
+            answer = read(directory / (arm + ".json"))
             assert digest(answer) == intake["arms"][arm]["answer_sha256"]
             cases[name]["arms"][arm] = grade(name + "-" + arm, seal["run"], decisions[arm], answer)
         cases[name]["verdict"] = verdict(cases[name]["arms"])
+        reveals[name] = dict(nonce_hex=verify(intake["nonce_commitment"]).read_bytes().hex(),
+                             suffix_offsets={arm: read(directory / (arm + "_draw.json"))["offsets"]
+                                             for arm in intake["arms"] if arm.startswith("T")})
         checkpoint("STAGE2_PROGRESS", status="RUNNING", cases=cases, omissions=omissions)
     checkpoint("STAGE2", status="COMPLETE" if not omissions else "BOUNDED",
-               cases=cases, omissions=omissions)
+               cases=cases, omissions=omissions, generation_replay=reveals)
 
 
 def predictor(case):

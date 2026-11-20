@@ -250,6 +250,9 @@ def main():
     try:
         if action in ("stage0", "pilot"):
             globals()[action]()
+        elif action == "report":
+            from sp1515_report import report
+            report()
         else:
             import sp1515_experiment
             configure()

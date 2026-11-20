@@ -1,0 +1,82 @@
+{
+  "utc": "2026-11-20T11:32:26.769626+00:00",
+  "awake_seconds": 1290.764,
+  "remaining_seconds": 11309.236,
+  "free_bytes": 29163520000,
+  "status": "PASS",
+  "cases": {
+    "German1": {
+      "evaluable": true,
+      "status": "CAPPED",
+      "solve": false,
+      "first_qualifying_s": null,
+      "endpoint_awake_s": 899.4712,
+      "certificates": 8,
+      "qualifying_certificates": 0,
+      "best_correct": 825,
+      "sat": {
+        "restarts": 26750,
+        "conflicts": 256612,
+        "decisions": 3229414,
+        "propagations": 1573325587
+      },
+      "c1": {
+        "rule": "abstain",
+        "correct": null,
+        "selected_sha256": null,
+        "exact_reencrypted_messages": null
+      },
+      "exact_reencrypted_per_cert": 9
+    },
+    "German2": {
+      "evaluable": true,
+      "status": "EXHAUSTED",
+      "solve": true,
+      "first_qualifying_s": 236.04125370807014,
+      "endpoint_awake_s": 237.2636,
+      "certificates": 1,
+      "qualifying_certificates": 1,
+      "best_correct": 1027,
+      "sat": {
+        "restarts": 8372,
+        "conflicts": 76270,
+        "decisions": 522233,
+        "propagations": 275809287
+      },
+      "c1": {
+        "rule": "R2",
+        "correct": 1027,
+        "selected_sha256": "b6d8566dc5eba18512e004d5b409f732a9855b2654566d0a9ff83952a0a59964",
+        "exact_reencrypted_messages": 9
+      },
+      "exact_reencrypted_per_cert": 9
+    }
+  },
+  "scorer_pins": [
+    {
+      "path": "scripts/lr1434_score.py",
+      "bytes": 3339,
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "path": "scripts/pf1474_select.py",
+      "bytes": 10311,
+      "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+    },
+    {
+      "path": "scripts/lf1458_grade.py",
+      "bytes": 4560,
+      "sha256": "df24eea4b3d7da0efa8d1894c09e6e50117f0beb98fa6ca0b7afb45a450812bd"
+    },
+    {
+      "path": "scripts/rv1454_grade.py",
+      "bytes": 5982,
+      "sha256": "aa3838ea05e3c2b9912ec3a8a484deb0705688407f8710ee2d2d08251025efe7"
+    }
+  ]
+}
