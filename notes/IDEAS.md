@@ -1,3 +1,25 @@
+## Daily summary — November 20, 2026, step 1509
+
+We prepared two existing puzzle solvers for a larger practice deck with 410 of the 1,027 letters supplied.
+Both estimates exceeded the agreed memory limit, so the new searches stopped before they started.
+We checked 1,878 saved answers from the earlier test and verified that each reproduced all nine encoded messages.
+The earlier test recovered one of four practice texts exactly, and this run produced no new readable text.
+A fresh test will need a validated memory estimate and three qualifying practice returns.
+
+## Step 1509 · HYBRID30_25
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1509-MEMORY | Run the unchanged H59 and H14 formulas at 30 cards with 410 known reads if the inherited full-route estimate is at most 3.5 GiB. | STOP. Both estimates were 3.625 GiB for 4,697,034 clauses. The arm correctness controls and FI0 smoke stayed closed. |
+| 1509-REPLAY | Replay every saved step 1501 pilot and development certificate using independent physical implementations. | PASS. 1,878 legal certificates, 16,902 exact message replays. |
+| 1509-RECOVERY | Require three accurate C1 returns from the frozen H59 + H14 union and a silent shuffle before sealing a fresh panel. | UNCLEAR. The memory stop left the development, report-only secondary pool and fresh panel unrun. The 1501 comparison remains one exact return in four. |
+
+| Law | Readers | Cards | Known | Budget per arm and case |
+|---|---|---:|---|---|
+| L1249 | Floor, supplied | 30 | 2/5 (410/1,027) | 300 s smoke, 1,200 s development and fresh, 400 texts, 4 GiB watchdog |
+
+[Report](HYBRID30_25_20261120.md) · [Receipts](../results/hybrid30_25_1509_20261120/)
+
 ## Daily summary — November 20, 2026, step 1508
 
 We tested a rule that accepts the top puzzle answer when it scores well ahead of the best substantially different answer.

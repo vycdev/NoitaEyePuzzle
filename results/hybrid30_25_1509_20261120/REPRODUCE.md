@@ -1,0 +1,5 @@
+# Step 1509 reproduction
+
+Use an Apple Silicon Mac and the Python executable at `~/eyeloop/venv/bin/python`. The dependency versions, solver files, published comparison, score tables and data hashes are in [FREEZE.json](FREEZE.json) and [INPUTS.json](INPUTS.json). Opened packet and certificate paths are read-only. Bulk files are pinned in [BULK_MANIFEST.json](BULK_MANIFEST.json).
+
+For a separate reproduction checkout, place the named step 1501 dataset and step 1487 opened answers at the pinned input paths. Record the new UTC and `CLOCK_UPTIME_RAW` start with a 14,400-second limit. The `freeze` action on `scripts/hy3025_run.py` checks the source and input files and publishes the pre-search commitment. The `controls` action independently counts the initial and fully routed formulas, applies the inherited peak-memory estimate and replays the step 1501 certificates. It invokes `estimate` for each arm and `replay` through the timed watchdog. The count result is in [SIZE.json](SIZE.json). The memory stop prevented either solver from being started. The [stage closeout](CLOSEOUT.json) identifies the dependent stages that stayed closed.
