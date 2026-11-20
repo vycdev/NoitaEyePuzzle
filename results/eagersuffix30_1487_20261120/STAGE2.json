@@ -1,0 +1,585 @@
+{
+  "utc": "2026-11-20T00:50:14.682749+00:00",
+  "awake_seconds": 5122.653306459077,
+  "remaining_seconds": 9277.346686249948,
+  "free_bytes": 51200000000,
+  "status": "PASS",
+  "arm": "E+P",
+  "cases": {
+    "en0": {
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "generated/ds1484/inputs/dev30_en0.json",
+          "generated/ds1484/inputs/dev30_en0.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/dev_en0.json",
+          "657361.537193625",
+          "400",
+          "656162.337193625",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T00:07:27.834261+00:00",
+        "free_bytes_before": 51200000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1200.2791109998943,
+        "watchdog": null,
+        "peak_rss_bytes": 2074198016,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 946.387733,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_en0.rss.json",
+          "bytes": 55797,
+          "sha256": "cbe27455c4961cfa7bf62cf15adaf0ebc57823e400b6fdf3617bf169f681156e"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_en0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_en0.json",
+        "bytes": 10338751,
+        "sha256": "2a22cc182b7177df530e71717d862bc45c1b24e1e860dff3c9d12ebc865e6c34"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": 169.30637062492315,
+      "first_model_seconds": 169.22677454096265,
+      "models": 341,
+      "replay_rejections": 0,
+      "certificates": 341,
+      "best_correct": 1027,
+      "C1": {
+        "sha256": "798a5d54db9a419bb1b19a6a9c3fbae86d9850fed9d6ad15fc7715d0b70d39f8",
+        "old4": -2.219821961678711,
+        "S": -2.0724314495131364,
+        "worst_message": -3.179255485526633,
+        "worst_message_floor": -3.6062936532422634,
+        "exact_messages": 9,
+        "equivalent": true,
+        "residual_positions": [],
+        "correct": 1027
+      },
+      "readable": 1,
+      "pass_98": true,
+      "null_clean": null,
+      "conflicts": 519043,
+      "conflict_rate": 441.3944402018033,
+      "peak_rss_bytes": 2074198016,
+      "initial_rss_bytes": 601866240,
+      "initial_cnf": {
+        "variables": 510719,
+        "clauses": 3954259,
+        "literals": 11714879
+      },
+      "final_cnf": {
+        "variables": 510719,
+        "clauses": 3954600,
+        "literals": 11911977
+      },
+      "topology": {
+        "prefix_decks": 232,
+        "prefix_states": 332,
+        "prefix_links": 231,
+        "compact_swap_links": 788,
+        "compact_direct_links": 18,
+        "emissions": 918,
+        "collapsed_suffix_links": 3,
+        "mux_routes": 569,
+        "suffix_links": 575,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 952,
+        "w4r_two_step_anchors": 47,
+        "text_blocking_clauses": 341,
+        "deferred_match_literals": 0
+      },
+      "build_seconds": 21.16788845800329,
+      "search_seconds": 1175.916488124989
+    },
+    "en1": {
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "generated/ds1484/inputs/dev30_en1.json",
+          "generated/ds1484/inputs/dev30_en1.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/dev_en1.json",
+          "657361.547818125",
+          "400",
+          "656162.347818125",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T00:07:27.845057+00:00",
+        "free_bytes_before": 51200000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1046.0486536249518,
+        "watchdog": null,
+        "peak_rss_bytes": 2219671552,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 836.792285,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_en1.rss.json",
+          "bytes": 48469,
+          "sha256": "561cde259065a880a3a14a91e0d8bb701b2d5a2be79f57534ac7fee06c27c075"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_en1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_en1.json",
+        "bytes": 12135756,
+        "sha256": "bafe58904072ae182f5ff8e067b23c741d560e4aea8ea8e05bea749ad7b455ef"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": 590.3927219579928,
+      "first_model_seconds": 590.2969866659259,
+      "models": 400,
+      "replay_rejections": 0,
+      "certificates": 400,
+      "best_correct": 1023,
+      "C1": {
+        "sha256": "38b4f458f111ee0a84f871c6446cce96070390034ca44fb9d5b6865bbdea7704",
+        "old4": -2.2506507091506767,
+        "S": -2.344742812996926,
+        "worst_message": -2.9296818578321795,
+        "worst_message_floor": -3.6062936532422634,
+        "exact_messages": 9,
+        "equivalent": true,
+        "residual_positions": [
+          1019,
+          1023,
+          1024,
+          1026
+        ],
+        "correct": 1023
+      },
+      "readable": 9,
+      "pass_98": true,
+      "null_clean": null,
+      "conflicts": 382342,
+      "conflict_rate": 375.0420131739035,
+      "peak_rss_bytes": 2219671552,
+      "initial_rss_bytes": 749420544,
+      "initial_cnf": {
+        "variables": 554666,
+        "clauses": 4356310,
+        "literals": 12987099
+      },
+      "final_cnf": {
+        "variables": 554666,
+        "clauses": 4356709,
+        "literals": 13217721
+      },
+      "topology": {
+        "prefix_decks": 317,
+        "prefix_states": 332,
+        "prefix_links": 316,
+        "compact_swap_links": 894,
+        "emissions": 918,
+        "suffix_links": 578,
+        "mux_routes": 569,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1056,
+        "w4r_two_step_anchors": 31,
+        "text_blocking_clauses": 399,
+        "deferred_match_literals": 0
+      },
+      "build_seconds": 23.141077624983154,
+      "search_seconds": 1019.4644508339697
+    },
+    "fi0": {
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "generated/ds1484/inputs/dev30_fi0.json",
+          "generated/ds1484/inputs/dev30_fi0.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/dev_fi0.json",
+          "658561.8298859999",
+          "400",
+          "657362.629886",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T00:27:28.135476+00:00",
+        "free_bytes_before": 51200000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.1629667910747,
+        "watchdog": null,
+        "peak_rss_bytes": 2124824576,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 1013.368288,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_fi0.rss.json",
+          "bytes": 55470,
+          "sha256": "8a21a58f806822d3a6bd66b5ad5745a25090b248098a261015b9c81285a7282e"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_fi0.json",
+        "bytes": 6040,
+        "sha256": "81a584cb8606307668641cea652bbc450c4d27478225d96707c2bd1bde814ff4"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": null,
+      "first_model_seconds": null,
+      "models": 0,
+      "replay_rejections": 0,
+      "certificates": 0,
+      "best_correct": null,
+      "C1": null,
+      "readable": 0,
+      "pass_98": false,
+      "null_clean": null,
+      "conflicts": 750844,
+      "conflict_rate": 639.6138765200296,
+      "peak_rss_bytes": 2124824576,
+      "initial_rss_bytes": 701775872,
+      "initial_cnf": {
+        "variables": 533218,
+        "clauses": 4170746,
+        "literals": 12408101
+      },
+      "final_cnf": {
+        "variables": 533218,
+        "clauses": 4170746,
+        "literals": 12408101
+      },
+      "topology": {
+        "prefix_decks": 274,
+        "prefix_states": 332,
+        "prefix_links": 273,
+        "compact_swap_links": 845,
+        "compact_direct_links": 2,
+        "emissions": 918,
+        "collapsed_suffix_links": 4,
+        "mux_routes": 569,
+        "suffix_links": 574,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 994,
+        "w4r_two_step_anchors": 39
+      },
+      "build_seconds": 22.818891957984306,
+      "search_seconds": 1173.9019861250417
+    },
+    "fi1": {
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "generated/ds1484/inputs/dev30_fi1.json",
+          "generated/ds1484/inputs/dev30_fi1.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/dev_fi1.json",
+          "658407.609780625",
+          "400",
+          "657208.409780625",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T00:24:53.914610+00:00",
+        "free_bytes_before": 51200000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 834.2799893330084,
+        "watchdog": null,
+        "peak_rss_bytes": 1923940352,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 653.6535250000001,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_fi1.rss.json",
+          "bytes": 38494,
+          "sha256": "045e3e07eccc1ae2d4ef7ec8a84055ebae42373e9d4f671e93c269b709ea6c4e"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_fi1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_fi1.json",
+        "bytes": 12132776,
+        "sha256": "13c36f449d095d9cfba8bf3e72c4ee2e9a600cca2b57092af0f10738e5e6708d"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": 82.57073241600301,
+      "first_model_seconds": 82.46840404102113,
+      "models": 400,
+      "replay_rejections": 0,
+      "certificates": 400,
+      "best_correct": 1021,
+      "C1": {
+        "sha256": "65413abdc0cfce20ad3cb0aca50cfa7cbb98b5a0c96f07a66d10e581e7052eab",
+        "old4": -2.0291030197593294,
+        "S": -2.0961778042129815,
+        "exact_messages": 9,
+        "equivalent": true,
+        "residual_positions": [
+          533,
+          669,
+          673,
+          895,
+          903,
+          904,
+          910,
+          913
+        ],
+        "correct": 1019
+      },
+      "readable": 175,
+      "pass_98": true,
+      "null_clean": null,
+      "conflicts": 457613,
+      "conflict_rate": 568.6579943662381,
+      "peak_rss_bytes": 1923940352,
+      "initial_rss_bytes": 612663296,
+      "initial_cnf": {
+        "variables": 524174,
+        "clauses": 4069494,
+        "literals": 12079023
+      },
+      "final_cnf": {
+        "variables": 524174,
+        "clauses": 4069893,
+        "literals": 12309645
+      },
+      "topology": {
+        "prefix_decks": 247,
+        "prefix_states": 332,
+        "prefix_links": 246,
+        "compact_swap_links": 808,
+        "compact_direct_links": 14,
+        "emissions": 918,
+        "collapsed_suffix_links": 2,
+        "mux_routes": 569,
+        "suffix_links": 576,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 964,
+        "w4r_two_step_anchors": 19,
+        "text_blocking_clauses": 399,
+        "deferred_match_literals": 0
+      },
+      "build_seconds": 25.786021792097017,
+      "search_seconds": 804.7244644999737
+    },
+    "null": {
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/es1487_engine.py",
+          "generated/ds1484/inputs/dev30_null.json",
+          "generated/ds1484/inputs/dev30_null.root.json",
+          "results/eagersuffix30_1487_20261120/generated/outputs/dev_null.json",
+          "659761.003181",
+          "400",
+          "658561.803181",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T00:47:27.314710+00:00",
+        "free_bytes_before": 51200000000,
+        "budget_seconds": 1200,
+        "awake_seconds": 153.4495813329704,
+        "watchdog": null,
+        "peak_rss_bytes": 2034843648,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 136.77365899999998,
+        "rss_trace": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_null.rss.json",
+          "bytes": 6933,
+          "sha256": "e6c76614746331913568cb362b2bd310ec6b5d09e876d55056d470eb7ad2f8ad"
+        },
+        "log": {
+          "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_null.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "output": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/dev_null.json",
+        "bytes": 3715,
+        "sha256": "4087b84a327607e990fafe1447c559a896757663d65a363bbbe765fa7031a7e7"
+      },
+      "evaluable": true,
+      "first_certificate_seconds": null,
+      "first_model_seconds": null,
+      "models": 0,
+      "replay_rejections": 0,
+      "certificates": 0,
+      "best_correct": null,
+      "C1": null,
+      "readable": 0,
+      "pass_98": false,
+      "null_clean": true,
+      "conflicts": 53627,
+      "conflict_rate": 402.4429443162105,
+      "peak_rss_bytes": 2034843648,
+      "initial_rss_bytes": 602062848,
+      "initial_cnf": {
+        "variables": 510719,
+        "clauses": 3954264,
+        "literals": 11714884
+      },
+      "final_cnf": {
+        "variables": 510719,
+        "clauses": 3954264,
+        "literals": 11714884
+      },
+      "topology": {
+        "prefix_decks": 232,
+        "prefix_states": 332,
+        "prefix_links": 231,
+        "compact_swap_links": 788,
+        "compact_direct_links": 18,
+        "emissions": 918,
+        "collapsed_suffix_links": 3,
+        "mux_routes": 569,
+        "suffix_links": 575,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 340,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 952,
+        "w4r_two_step_anchors": 47
+      },
+      "build_seconds": 18.005218792008236,
+      "search_seconds": 133.25367174996063
+    }
+  },
+  "baseline_1484": {
+    "en0": {
+      "certificates": 346,
+      "first_certificate_seconds": 108.26561825000681,
+      "first_model_seconds": 102.4640615839744,
+      "models": 812,
+      "rejected_models": 9,
+      "best_correct": 1027,
+      "C1": {
+        "sha256": "798a5d54db9a419bb1b19a6a9c3fbae86d9850fed9d6ad15fc7715d0b70d39f8",
+        "old4": -2.219821961678711,
+        "S": -2.0724314495131364,
+        "worst_message": -3.179255485526633,
+        "worst_message_floor": -3.6062936532422634,
+        "correct": 1027,
+        "residual_positions": [],
+        "equivalent": true,
+        "exact_messages": 9,
+        "seconds": 109.19236058392562
+      },
+      "conflicts": 500086,
+      "peak_rss_bytes": 885522432,
+      "pass_98": true,
+      "null_clean": null,
+      "status": "CAPPED"
+    },
+    "en1": {
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "first_model_seconds": null,
+      "models": 0,
+      "rejected_models": 0,
+      "best_correct": null,
+      "C1": null,
+      "conflicts": 1006255,
+      "peak_rss_bytes": 824246272,
+      "pass_98": false,
+      "null_clean": null,
+      "status": "CAPPED"
+    },
+    "fi0": {
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "first_model_seconds": 83.90856354101561,
+      "models": 5,
+      "rejected_models": 5,
+      "best_correct": null,
+      "C1": null,
+      "conflicts": 685012,
+      "peak_rss_bytes": 979468288,
+      "pass_98": false,
+      "null_clean": null,
+      "status": "CAPPED"
+    },
+    "fi1": {
+      "certificates": 400,
+      "first_certificate_seconds": 125.24859816697426,
+      "first_model_seconds": 118.40046237502247,
+      "models": 839,
+      "rejected_models": 11,
+      "best_correct": 1023,
+      "C1": {
+        "sha256": "b6a3cf968a6af413a02231227926519377deb63598cc91dbcdbbfa65129c84d0",
+        "old4": -2.05040631122091,
+        "S": -2.1528786711916714,
+        "correct": 1019,
+        "residual_positions": [
+          516,
+          533,
+          669,
+          676,
+          895,
+          903,
+          904,
+          906
+        ],
+        "equivalent": true,
+        "exact_messages": 9,
+        "seconds": 362.2158719589934
+      },
+      "conflicts": 682780,
+      "peak_rss_bytes": 1059454976,
+      "pass_98": true,
+      "null_clean": null,
+      "status": "TEXT_LIMIT"
+    },
+    "null": {
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "first_model_seconds": null,
+      "models": 0,
+      "rejected_models": 0,
+      "best_correct": null,
+      "C1": null,
+      "conflicts": 88617,
+      "peak_rss_bytes": 607535104,
+      "pass_98": false,
+      "null_clean": true,
+      "status": "UNSAT"
+    }
+  },
+  "pass_count": 3,
+  "null_clean": true,
+  "en0_time_ratio": 1.563805512420029
+}

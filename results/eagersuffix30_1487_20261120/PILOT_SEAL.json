@@ -1,0 +1,87 @@
+{
+  "utc": "2026-11-19T23:56:55.656587+00:00",
+  "awake_seconds": 1923.6482793340692,
+  "remaining_seconds": 12476.351703374996,
+  "free_bytes": 51609600000,
+  "status": "SEALED",
+  "outputs": {
+    "pilot_fi0": {
+      "path": "results/eagersuffix30_1487_20261120/generated/outputs/pilot_fi0.json",
+      "bytes": 36552,
+      "sha256": "27c9f67ff2f317da0b1a81f46761212303a065e20f3204105c25f62bea8774a7"
+    },
+    "pilot_en1": {
+      "path": "results/eagersuffix30_1487_20261120/generated/outputs/pilot_en1.json",
+      "bytes": 3192,
+      "sha256": "8099ee18fc453bf2731ceb72da27129d505d5ce22f08a1ae38673739775cbf6f"
+    }
+  },
+  "timing": {
+    "pilot_fi0": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/es1487_engine.py",
+        "generated/ds1484/inputs/dev30_fi0.json",
+        "generated/ds1484/inputs/dev30_fi0.root.json",
+        "results/eagersuffix30_1487_20261120/generated/outputs/pilot_fi0.json",
+        "655529.9895543329",
+        "400",
+        "654930.789554333",
+        "E"
+      ],
+      "launched_utc": "2026-11-19T23:46:56.279061+00:00",
+      "free_bytes_before": 51609600000,
+      "budget_seconds": 600,
+      "awake_seconds": 599.3637286670273,
+      "watchdog": null,
+      "peak_rss_bytes": 2135179264,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 591.969166,
+      "rss_trace": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/pilot_fi0.rss.json",
+        "bytes": 27585,
+        "sha256": "4e17486ecb21033454dabe60b9734edba6bfafcdd72095a29e52c682a984d12d"
+      },
+      "log": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/pilot_fi0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "pilot_en1": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/es1487_engine.py",
+        "generated/ds1484/inputs/dev30_en1.json",
+        "generated/ds1484/inputs/dev30_en1.root.json",
+        "results/eagersuffix30_1487_20261120/generated/outputs/pilot_en1.json",
+        "655529.996052291",
+        "400",
+        "654930.796052291",
+        "E"
+      ],
+      "launched_utc": "2026-11-19T23:46:56.285763+00:00",
+      "free_bytes_before": 51609600000,
+      "budget_seconds": 600,
+      "awake_seconds": 599.3629590419587,
+      "watchdog": null,
+      "peak_rss_bytes": 2209759232,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 592.005446,
+      "rss_trace": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/pilot_en1.rss.json",
+        "bytes": 27568,
+        "sha256": "7860b8a69166bf06c2a0136aa6bbc426ad16eb227258ebb909c85510cc514cdb"
+      },
+      "log": {
+        "path": "results/eagersuffix30_1487_20261120/generated/outputs/pilot_en1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}
