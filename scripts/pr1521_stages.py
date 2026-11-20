@@ -39,6 +39,8 @@ def run_views(phase, views, entries, aliases=None, deadline=None):
                   "STAGE0", "STAGE1_START", "PILOT_SEAL_RETRY")
         extras = tuple(name for name in extras if (OUT / f"{name}.json").is_file())
         scripts = ("pr1521_run.py", "pr1521_checks.py", "pr1521_stages.py")
+    elif phase == "FRESH":
+        extras = ("FRESH_RUN_START", "FRESH_ROOTS", *(f"FRESH_SEARCH_{tag.upper()}" for tag in CASES))
     rev = run.publish((*extras, *(phase + suffix for suffix in ("_INPUTS", "_POOLS", "_DECISIONS"))),
                       f"Seal step 1521 {phase.lower()} practice pools and picks", scripts)
     committed(decision_path, rev)

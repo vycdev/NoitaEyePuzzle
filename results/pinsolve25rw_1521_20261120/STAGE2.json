@@ -1,0 +1,517 @@
+{
+  "utc": "2026-11-20T15:28:57Z",
+  "awake_seconds": 4407.309571916005,
+  "remaining_seconds": 9092.690428083995,
+  "free_bytes": 18882560000,
+  "status": "PASS",
+  "passes": 3,
+  "finnish_picks_retained": true,
+  "wrong_picks": 0,
+  "shuffle_silent": true,
+  "filtered_counts": {
+    "en0_removed": {
+      "floor-02-rev": [
+        0,
+        0
+      ],
+      "floor-03-rev": [
+        0,
+        0
+      ]
+    },
+    "en1_removed": {
+      "stride-15": [
+        0,
+        0
+      ]
+    },
+    "fi0_removed": {
+      "floor-03-rev": [
+        351,
+        354
+      ]
+    },
+    "fi1_removed": {
+      "stride-01": [
+        258,
+        245
+      ]
+    }
+  },
+  "cases": {
+    "en0": {
+      "layouts": {
+        "floor-02-rev": {
+          "pins": 356,
+          "original_counts": [
+            0,
+            9
+          ],
+          "new_texts": 36,
+          "new_readable": 0,
+          "pre_best": 933,
+          "pinned_best": 1000,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 354,
+          "wrong_positions": [
+            378,
+            379
+          ],
+          "precision": 0.9943820224719101
+        },
+        "floor-03-rev": {
+          "pins": 0,
+          "original_counts": [
+            0,
+            0
+          ],
+          "new_texts": 0,
+          "new_readable": 0,
+          "pre_best": null,
+          "pinned_best": null,
+          "status": "SKIPPED_NO_PINS",
+          "evaluable": true,
+          "correct_pins": 0,
+          "wrong_positions": [],
+          "precision": null
+        }
+      },
+      "true_layout": "floor-02-rev",
+      "pre_best": 933,
+      "pinned_best": 1000,
+      "combined_best": 1000,
+      "pick": null,
+      "rule": "abstain",
+      "qualifies": false,
+      "wrong_pick": false,
+      "readable": 0,
+      "miss": "search",
+      "evaluable": true
+    },
+    "en1": {
+      "layouts": {
+        "stride-15": {
+          "pins": 475,
+          "original_counts": [
+            213,
+            0
+          ],
+          "new_texts": 564,
+          "new_readable": 11,
+          "pre_best": 1000,
+          "pinned_best": 1010,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 475,
+          "wrong_positions": [],
+          "precision": 1.0
+        }
+      },
+      "true_layout": "stride-15",
+      "pre_best": 1000,
+      "pinned_best": 1010,
+      "combined_best": 1010,
+      "pick": {
+        "rank": 748,
+        "text_sha256": "6b1af07a0cda0535c471c6b4763b06850605b0912c900bc2914171815e5b9430",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/pr1521/dev/en1_pick/selected.json",
+          "bytes": 18166,
+          "sha256": "dd3b032393233259086b330a087ad27dd56079f0166c6ec875434ee57361d9d8"
+        },
+        "arm": "pinned",
+        "fourgram": -2.348422108324087,
+        "fivegram": -2.302284921721648,
+        "layout": "stride-15",
+        "correct": 1010,
+        "residuals_certified": 17,
+        "residual_positions": [
+          533,
+          534,
+          536,
+          538,
+          540,
+          542,
+          543,
+          544,
+          545,
+          548,
+          549,
+          550,
+          551,
+          553,
+          667,
+          675,
+          676
+        ]
+      },
+      "rule": "guarded R0",
+      "qualifies": true,
+      "wrong_pick": false,
+      "readable": 11,
+      "miss": null,
+      "evaluable": true
+    },
+    "fi0": {
+      "layouts": {
+        "floor-03-rev": {
+          "pins": 534,
+          "original_counts": [
+            400,
+            400
+          ],
+          "new_texts": 744,
+          "new_readable": 744,
+          "pre_best": 1027,
+          "pinned_best": 1027,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 534,
+          "wrong_positions": [],
+          "precision": 1.0
+        }
+      },
+      "true_layout": "floor-03-rev",
+      "pre_best": 1027,
+      "pinned_best": 1027,
+      "combined_best": 1027,
+      "pick": {
+        "rank": 128,
+        "text_sha256": "cce6b9f35a900b715e0b6066cd80ad2a87656c8c087feb820190e0411611557f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/pr1521/dev/fi0_pick/selected.json",
+          "bytes": 18155,
+          "sha256": "e00ebec7af495db7146c7a6e50d16e1f521fdc65a0aad8d0e4ef81a8269954ce"
+        },
+        "arm": "lazy",
+        "fourgram": -2.093396068387407,
+        "fivegram": -2.1121758353681614,
+        "layout": "floor-03-rev",
+        "correct": 1027,
+        "residuals_certified": 0,
+        "residual_positions": []
+      },
+      "rule": "R2",
+      "qualifies": true,
+      "wrong_pick": false,
+      "readable": 1325,
+      "miss": null,
+      "evaluable": true
+    },
+    "fi1": {
+      "layouts": {
+        "stride-01": {
+          "pins": 524,
+          "original_counts": [
+            400,
+            400
+          ],
+          "new_texts": 804,
+          "new_readable": 519,
+          "pre_best": 1027,
+          "pinned_best": 1027,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 524,
+          "wrong_positions": [],
+          "precision": 1.0
+        }
+      },
+      "true_layout": "stride-01",
+      "pre_best": 1027,
+      "pinned_best": 1027,
+      "combined_best": 1027,
+      "pick": {
+        "rank": 81,
+        "text_sha256": "556f57d51e7062d6e52a809315c6939af2364233a565c2d35c8a77e952113b6f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/pr1521/dev/fi1_pick/selected.json",
+          "bytes": 18178,
+          "sha256": "9cbfb0105aa3d083cec34263a91585429f5c736c7e33fd37866654e83b0ba41f"
+        },
+        "arm": "lazy",
+        "fourgram": -2.2502710184611203,
+        "fivegram": -2.194748675306557,
+        "layout": "stride-01",
+        "correct": 1022,
+        "residuals_certified": 5,
+        "residual_positions": [
+          898,
+          902,
+          904,
+          905,
+          911
+        ]
+      },
+      "rule": "R2",
+      "qualifies": true,
+      "wrong_pick": false,
+      "readable": 1129,
+      "miss": null,
+      "evaluable": true
+    },
+    "null_en0": {
+      "layouts": {
+        "floor-02-rev": {
+          "pins": 0,
+          "original_counts": [
+            0,
+            0
+          ],
+          "new_texts": 0,
+          "new_readable": 0,
+          "pre_best": null,
+          "pinned_best": null,
+          "status": "SKIPPED_NO_PINS",
+          "evaluable": true
+        },
+        "floor-03-rev": {
+          "pins": 0,
+          "original_counts": [
+            0,
+            0
+          ],
+          "new_texts": 0,
+          "new_readable": 0,
+          "pre_best": null,
+          "pinned_best": null,
+          "status": "SKIPPED_NO_PINS",
+          "evaluable": true
+        }
+      },
+      "true_layout": null,
+      "pre_best": null,
+      "pinned_best": null,
+      "combined_best": null,
+      "pick": null,
+      "rule": "abstain",
+      "qualifies": false,
+      "wrong_pick": false,
+      "readable": 0,
+      "miss": null,
+      "evaluable": true
+    },
+    "en0_removed": {
+      "layouts": {
+        "floor-02-rev": {
+          "pins": 356,
+          "original_counts": [
+            0,
+            9
+          ],
+          "new_texts": 36,
+          "new_readable": 0,
+          "pre_best": 933,
+          "pinned_best": 1000,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 354,
+          "wrong_positions": [
+            378,
+            379
+          ],
+          "precision": 0.9943820224719101
+        },
+        "floor-03-rev": {
+          "pins": 0,
+          "original_counts": [
+            0,
+            0
+          ],
+          "new_texts": 0,
+          "new_readable": 0,
+          "pre_best": null,
+          "pinned_best": null,
+          "status": "SKIPPED_NO_PINS",
+          "evaluable": true,
+          "correct_pins": 0,
+          "wrong_positions": [],
+          "precision": null
+        }
+      },
+      "true_layout": "floor-02-rev",
+      "pre_best": 933,
+      "pinned_best": 1000,
+      "combined_best": 1000,
+      "pick": null,
+      "rule": "abstain",
+      "qualifies": false,
+      "wrong_pick": false,
+      "readable": 0,
+      "miss": "search",
+      "evaluable": true
+    },
+    "en1_removed": {
+      "layouts": {
+        "stride-15": {
+          "pins": 475,
+          "original_counts": [
+            213,
+            0
+          ],
+          "new_texts": 564,
+          "new_readable": 11,
+          "pre_best": 1000,
+          "pinned_best": 1010,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 475,
+          "wrong_positions": [],
+          "precision": 1.0
+        }
+      },
+      "true_layout": "stride-15",
+      "pre_best": 1000,
+      "pinned_best": 1010,
+      "combined_best": 1010,
+      "pick": {
+        "rank": 748,
+        "text_sha256": "6b1af07a0cda0535c471c6b4763b06850605b0912c900bc2914171815e5b9430",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/pr1521/dev/en1_removed_pick/selected.json",
+          "bytes": 18166,
+          "sha256": "dd3b032393233259086b330a087ad27dd56079f0166c6ec875434ee57361d9d8"
+        },
+        "arm": "pinned",
+        "fourgram": -2.348422108324087,
+        "fivegram": -2.302284921721648,
+        "layout": "stride-15",
+        "correct": 1010,
+        "residuals_certified": 17,
+        "residual_positions": [
+          533,
+          534,
+          536,
+          538,
+          540,
+          542,
+          543,
+          544,
+          545,
+          548,
+          549,
+          550,
+          551,
+          553,
+          667,
+          675,
+          676
+        ]
+      },
+      "rule": "guarded R0",
+      "qualifies": true,
+      "wrong_pick": false,
+      "readable": 11,
+      "miss": null,
+      "evaluable": true
+    },
+    "fi0_removed": {
+      "layouts": {
+        "floor-03-rev": {
+          "pins": 534,
+          "original_counts": [
+            49,
+            46
+          ],
+          "new_texts": 812,
+          "new_readable": 812,
+          "pre_best": 1006,
+          "pinned_best": 1027,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 534,
+          "wrong_positions": [],
+          "precision": 1.0
+        }
+      },
+      "true_layout": "floor-03-rev",
+      "pre_best": 1006,
+      "pinned_best": 1027,
+      "combined_best": 1027,
+      "pick": {
+        "rank": 103,
+        "text_sha256": "781d9d46ddaeaa51c34887fc84ef199b486fea6c2efce6b2caaaf291ce04937e",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/pr1521/dev/fi0_removed_pick/selected.json",
+          "bytes": 18154,
+          "sha256": "1a1b57c18b74b31b45187e45b3f32da7909c480a0e8edce85e7e46976b9be966"
+        },
+        "arm": "pinned",
+        "fourgram": -2.130188068137692,
+        "fivegram": -2.1756714994301833,
+        "layout": "floor-03-rev",
+        "correct": 1026,
+        "residuals_certified": 1,
+        "residual_positions": [
+          911
+        ]
+      },
+      "rule": "R2",
+      "qualifies": true,
+      "wrong_pick": false,
+      "readable": 907,
+      "miss": null,
+      "evaluable": true
+    },
+    "fi1_removed": {
+      "layouts": {
+        "stride-01": {
+          "pins": 524,
+          "original_counts": [
+            142,
+            155
+          ],
+          "new_texts": 873,
+          "new_readable": 557,
+          "pre_best": 1006,
+          "pinned_best": 1027,
+          "status": "CAPPED",
+          "evaluable": true,
+          "correct_pins": 524,
+          "wrong_positions": [],
+          "precision": 1.0
+        }
+      },
+      "true_layout": "stride-01",
+      "pre_best": 1006,
+      "pinned_best": 1027,
+      "combined_best": 1027,
+      "pick": {
+        "rank": 306,
+        "text_sha256": "9cab42da83184b869ad32ff362fefc4920d1c121dcd85f7098fbcf83a07f799f",
+        "exact_messages": 9,
+        "witness": {
+          "path": "generated/pr1521/dev/fi1_removed_pick/selected.json",
+          "bytes": 18177,
+          "sha256": "fa41a52901bed743e1ec7bc69910623771820c3873c5109b3af35b97d46edc37"
+        },
+        "arm": "pinned",
+        "fourgram": -2.2540106725477336,
+        "fivegram": -2.1969489926135783,
+        "layout": "stride-01",
+        "correct": 1022,
+        "residuals_certified": 5,
+        "residual_positions": [
+          898,
+          902,
+          904,
+          905,
+          911
+        ]
+      },
+      "rule": "R2",
+      "qualifies": true,
+      "wrong_pick": false,
+      "readable": 685,
+      "miss": null,
+      "evaluable": true
+    }
+  },
+  "output_commit": "b461ccf1a9ff70bcde61fbea4bd9ff9572d0b752"
+}

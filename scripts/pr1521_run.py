@@ -311,8 +311,8 @@ def main():
             from pr1521_stages import develop, pilot
             (pilot if action == "pilot" else develop)()
         else:
-            from pr1521_fresh import run
-            run(action)
+            from pr1521_fresh import run_action
+            run_action(action)
     except Exception as error:
         runtime.checkpoint(action.upper() + "_ERROR", status="ERROR", error=repr(error))
         raise
