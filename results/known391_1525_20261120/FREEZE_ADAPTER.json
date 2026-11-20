@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-20T16:49:41.961085+00:00",
+  "awake_seconds": 493.9590943749063,
+  "remaining_seconds": 13906.040561500122,
+  "free_bytes": 27934720000,
+  "status": "FROZEN",
+  "freeze": {
+    "path": "results/known391_1525_20261120/FREEZE.json",
+    "bytes": 12914,
+    "sha256": "163c7017064c221d0c00a967c83426ac577e6b7d5b0a7d4d482164a8b045aed8"
+  },
+  "dependencies": [
+    {
+      "path": "scripts/k391_1525_run.py",
+      "bytes": 21846,
+      "sha256": "33f69edcd9a05d1d303f362ba0b217bbe1752fbab9463952f219728a75f4897b"
+    },
+    {
+      "path": "scripts/k391_1525_pins.py",
+      "bytes": 10690,
+      "sha256": "5475a145159779b212fa7b9c246c1b4d51c1ee2c65f6e2b47265f346e254ca20"
+    },
+    {
+      "path": "scripts/k391_1525_fresh.py",
+      "bytes": 19760,
+      "sha256": "a0e36279c66c666d15aaa71e45105cb47fe37bdb254c6240cce9a6624e287899"
+    }
+  ],
+  "correction": [
+    "Run the truth-removed controls again even when filtering leaves the input pool identical, matching 1514.",
+    "Classify misses using all recorded union arm bests and the pinned best, while C1 keeps its frozen admission.",
+    "A shuffle with unavailable certification evidence cannot qualify as silent."
+  ],
+  "union_search_settings_changed": false,
+  "pin_settings_changed": false,
+  "search_children_before_adapter": 0
+}

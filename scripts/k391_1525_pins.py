@@ -62,8 +62,14 @@ def verify_settings():
     run.published(experiment.FREEZE)
     record = read(experiment.FREEZE)
     assert tuple(record["prefixes"]) == experiment.PREFIXES
+    adapter = OUT / "FREEZE_ADAPTER.json"
+    run.published(adapter)
+    update = read(adapter)
+    assert update["freeze"] == pin(experiment.FREEZE)
+    revised = {item["path"]: verify(item) for item in update["dependencies"]}
     for item in (*record["dependencies"], *record["assets"], record["root_exporter"]):
-        verify(item)
+        if item["path"] not in revised:
+            verify(item)
     for source in (experiment.BASE / "FREEZE.json", experiment.PIN_FREEZE):
         run.published(source)
 
@@ -116,7 +122,7 @@ class Repair:
             row.update(qualifies=qualifies, wrong_pick=bool(pick and not qualifies), status=solve["status"],
                        evaluable=timing is None or bool(solve["output"] and timing["watchdog"] in (None, "time")),
                        peak_rss_bytes=timing["peak_rss_bytes"] if timing else None,
-                       removed=solve.get("removed"), from_unchanged_view=solve.get("from_unchanged_view"))
+                       removed=solve.get("removed"))
             rows[label] = row
         return rows
 
@@ -159,8 +165,8 @@ def export_engine(solver):
     return exports
 
 
-def solve_views(phase, views, solver, reused=None, removed=None):
-    reused, removed = reused or {}, removed or {}
+def solve_views(phase, views, solver, removed=None):
+    removed = removed or {}
     specs, solves, jobs = {}, {}, []
     exports = export_engine(solver) if views else []
     for label, view in views.items():
@@ -171,11 +177,7 @@ def solve_views(phase, views, solver, reused=None, removed=None):
         spec = dict(tag=view.tag, pins=pin(pins_path), packet=view.entry["packet"], root=view.entry["root"],
                     arm_counts=list(map(len, view.arms)), removed=removed.get(label))
         specs[label] = spec
-        if label in reused:
-            prior = reused[label]
-            assert read(verify(prior["pins"])["path"]) == pins and prior["root"] == spec["root"]
-            solves[label] = dict(prior, **spec, from_unchanged_view=True)
-        elif pins:
+        if pins:
             paths = [solver / "inputs" / Path(spec[field]["path"]).name for field in ("packet", "root", "pins")]
             for field, path in zip(("packet", "root", "pins"), paths, strict=True):
                 verify(dict(spec[field], path=str(path)))
@@ -216,21 +218,19 @@ def panel(phase, entries, union_seal, decisions, solver):
 
 
 def truth_removed(repair, keys, solver):
-    views, reused, counts, omitted = {}, {}, {}, []
+    views, counts, omitted = {}, {}, []
     capacity = max(0, int((previous.remaining() - watch.RESERVE - 90) // CAP) * 2)
     for label, view in repair.views.items():
         if view.tag not in keys:
             continue
         filtered = view.filtered(keys[view.tag])
         removed = [len(a) - len(b) for a, b in zip(view.arms, filtered.arms, strict=True)]
-        if not any(removed):
-            reused[label] = repair.solves[label]
-        elif filtered.pins():
+        if filtered.pins():
             if not capacity:
                 omitted.append(label)
                 continue
             capacity -= 1
         views[label], counts[label] = filtered, removed
     experiment.stage("TRUTH_REMOVED", eligible=list(views), omitted_for_awake_limit=omitted)
-    result = solve_views("TRUTH_REMOVED", views, solver, reused, counts)
+    result = solve_views("TRUTH_REMOVED", views, solver, counts)
     return result.grade(keys), omitted

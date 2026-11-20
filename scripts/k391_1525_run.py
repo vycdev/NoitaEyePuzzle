@@ -362,25 +362,37 @@ def development():
     union_grade = grade("DEV", seal, entries, keys, shuffle=shuffle)
     repaired_grade = repairs.grade(keys)
     controls, omitted = truth_removed(repairs, keys, SOLVER)
-    passes, wrong, silent = result_after_pins(union_grade, repaired_grade)
-    complete = shuffle is not None and not omitted and all(row["evaluable"] for row in repaired_grade.values())
+    passes, wrong, silent, combined = result_after_pins(union_grade, repaired_grade)
+    null = union_grade["cases"].get(generator.NULL, {})
+    complete = (bool(null.get("evaluable") or null.get("certificates")) and not omitted
+                and all(row["evaluable"] for row in repaired_grade.values()))
     complete = complete and all(row["evaluable"] for row in controls.values())
     control_wrong = sum(row["wrong_pick"] for row in controls.values())
     passed = complete and passes >= 3 and not wrong and silent and not control_wrong
     watch.checkpoint("STAGE2", status="PASS" if passed else "FAIL" if complete else "INCOMPLETE",
-                     union=union_grade, after_pins=repaired_grade, selected_passes=passes, wrong_picks=wrong,
+                     union=union_grade, after_pins=repaired_grade, combined=combined,
+                     selected_passes=passes, wrong_picks=wrong,
                      null_silent=silent, truth_removed=controls, truth_removed_wrong_picks=control_wrong,
                      truth_removed_omitted=omitted, shuffle_omitted=shuffle is None)
 
 
 def result_after_pins(union_grade, repaired_grade):
-    choices = [repaired_grade.get(tag, row) for tag, row in union_grade["cases"].items() if tag in generator.PLANTS]
-    passes = sum(row["qualifies"] if "qualifies" in row else row["passed"] for row in choices)
-    wrong = sum(row["wrong_pick"] if "wrong_pick" in row else bool(row["C1"] and not row["passed"])
-                for row in choices)
+    combined = {}
+    for tag, row in union_grade["cases"].items():
+        if tag not in generator.PLANTS:
+            continue
+        repair = repaired_grade.get(tag)
+        pick = repair["pick"] if repair else row["C1"]
+        best = max((score for score in (row["best_correct"], repair["pinned_best"] if repair else None)
+                    if score is not None), default=None)
+        passed = repair["qualifies"] if repair else row["passed"]
+        miss = None if passed else ("selection" if best is not None and best >= inputs.MINIMUM else "search")
+        combined[tag] = dict(pick=pick, best=best, passed=passed, miss=miss, wrong_pick=bool(pick and not passed))
+    passes = sum(row["passed"] for row in combined.values())
+    wrong = sum(row["wrong_pick"] for row in combined.values())
     null = repaired_grade.get(generator.NULL)
     silent = union_grade["null_silent"] and (null is None or (null["pick"] is None and null["ressolve_texts"] == 0))
-    return passes, wrong, silent
+    return passes, wrong, silent, combined
 
 
 def main():
@@ -401,7 +413,7 @@ def main():
         with previous.deadline(previous.remaining() - 15):
             if action in ("fresh", "run"):
                 from k391_1525_fresh import prepare
-            if action in ("preflight", "run"):
+            if action == "preflight" or (action == "run" and not (OUT / "STAGE0.json").exists()):
                 current = "stage0"
                 stage0()
             if action in ("pilot", "dev", "fresh", "run"):
