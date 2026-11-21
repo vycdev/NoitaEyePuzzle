@@ -1,0 +1,66 @@
+{
+  "utc": "2026-11-21T20:41:11.434219+00:00",
+  "awake_seconds": 9688.393,
+  "remaining_seconds": 1111.607,
+  "free_bytes": 120422400000,
+  "status": "HARD_LIMIT",
+  "size": 37,
+  "rows": {
+    "en": {
+      "outcome": "WALL",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/dt1568_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/inputs/37-en-7_8.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/inputs/37-en-7_8.root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/outputs/37-en-7_8.solver.json",
+          "816584.3347088749",
+          "814785.134708875",
+          "1"
+        ],
+        "budget_seconds": 1800,
+        "launched_utc": "2026-11-21T20:11:11.345120+00:00",
+        "finished_utc": "2026-11-21T20:41:11.424319+00:00",
+        "awake_seconds": 1800.071758,
+        "cpu_seconds": 1737.207822,
+        "peak_rss_bytes": 2876538880,
+        "returncode": -9,
+        "watchdog": "time",
+        "free_bytes_before": 123289600000,
+        "reaped": true,
+        "log": {
+          "path": "generated/dt1568/tmp/37-en-7_8.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "sealed_output": {
+        "path": "generated/dt1568/outputs/37-en-7_8.solver.json",
+        "bytes": 3800,
+        "sha256": "3d342e6ababdd099f24ee87267ad08ec856fef90b697bef799518ebbdf6cdc9d"
+      },
+      "solver_status": "CAPPED",
+      "complete_sat_models": 0,
+      "conflicts": 8240553,
+      "first_certificate_awake_seconds": null,
+      "first_certificate_cpu_seconds": null,
+      "certificates": 0,
+      "first_grade": null,
+      "excluded_certificates": 0,
+      "exact_plant_certificates": 0,
+      "readable_hidden_score_count": 0,
+      "alternate_text_hashes": [],
+      "cap_reached": true,
+      "cnf": {
+        "variables": 606844,
+        "clauses": 5096218,
+        "literals": 15553295
+      },
+      "replay_rejections": 0,
+      "known_letters": 899
+    }
+  }
+}

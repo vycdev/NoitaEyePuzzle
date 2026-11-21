@@ -1,0 +1,81 @@
+{
+  "utc": "2026-11-21T18:46:20.281537+00:00",
+  "awake_seconds": 2797.271,
+  "remaining_seconds": 8002.729,
+  "free_bytes": 124108800000,
+  "outcome": "READ",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/dt1568_worker.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/inputs/37-fi-full.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/inputs/37-fi-full.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/outputs/37-fi-full.solver.json",
+      "811254.0717919159",
+      "809454.871791916",
+      "1"
+    ],
+    "budget_seconds": 1800,
+    "launched_utc": "2026-11-21T18:42:21.059400+00:00",
+    "finished_utc": "2026-11-21T18:46:20.251464+00:00",
+    "awake_seconds": 239.191836,
+    "cpu_seconds": 208.327518,
+    "peak_rss_bytes": 1840922624,
+    "returncode": 0,
+    "watchdog": null,
+    "free_bytes_before": 124108800000,
+    "reaped": true,
+    "log": {
+      "path": "generated/dt1568/tmp/37-fi-full.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sealed_output": {
+    "path": "generated/dt1568/outputs/37-fi-full.solver.json",
+    "bytes": 36664,
+    "sha256": "d80e7751204fd2168ed784ebdb31945c02b9b11f62f032d769a62ac86499d3a0"
+  },
+  "solver_status": "TEXT_LIMIT",
+  "complete_sat_models": 1,
+  "conflicts": 70112,
+  "first_certificate_awake_seconds": 238.59192770905793,
+  "first_certificate_cpu_seconds": 207.917071,
+  "certificates": 1,
+  "first_grade": {
+    "correct": 1027,
+    "exact_reencrypted_messages": 9,
+    "exact_text": true,
+    "text_sha256": "449b4b95f340d5cd111860f9492e02761e6d74922ce17dc42a5ce6cab37cba4d",
+    "key": {
+      "exact_moves": 19,
+      "move_rows": 27,
+      "exact_move_entries": 957,
+      "move_entries": 999,
+      "exact_reader_coordinates": 27,
+      "reader_coordinates_supplied": true,
+      "exact_reset_slots": 37,
+      "reset_slots": 37,
+      "exact_reset_slots_after_global_relabelling": 37,
+      "unchanged_seen_glyph_names": 37,
+      "seen_glyph_names": 37
+    },
+    "hidden_correct": 0,
+    "hidden_total": 0,
+    "hidden_fourgram": null
+  },
+  "excluded_certificates": 0,
+  "exact_plant_certificates": 1,
+  "readable_hidden_score_count": 0,
+  "alternate_text_hashes": [],
+  "cap_reached": false,
+  "cnf": {
+    "variables": 450008,
+    "clauses": 3690884,
+    "literals": 11348774
+  },
+  "replay_rejections": 0,
+  "known_letters": 1027
+}

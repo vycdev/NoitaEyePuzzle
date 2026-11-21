@@ -112,10 +112,10 @@ def grade(case, records, truth, known):
     return graded
 
 
-def run(label, paths, answer, expected_cnf, null=False):
+def run(label, paths, answer, expected_cnf, null=False, *, watchdog_cap=CAP):
     dest = WORK / "outputs" / f"{label}.solver.json"
-    print(f"SEARCH {label} (up to {CAP} awake s)", flush=True)
-    timing = child(label, CAP, lambda t: [PYTHON, "-B", WORKER, "solve", paths["packet"],
+    print(f"SEARCH {label} (up to {watchdog_cap} awake s)", flush=True)
+    timing = child(label, watchdog_cap, lambda t: [PYTHON, "-B", WORKER, "solve", paths["packet"],
                    paths["root"], dest, t + CAP - .8, t, 400 if null else 1])
     seal = relpin(dest) if dest.is_file() else None
     raw = read(dest) if seal is not None else {}
@@ -125,7 +125,7 @@ def run(label, paths, answer, expected_cnf, null=False):
     case, truth = load_case(paths["packet"]), read(ROOT / verify(answer)["path"])
     known = sum(x is not None for line in case.crib for x in line)
     records = raw.get("certificates", [])
-    eligible = [item for item in records if item["seconds"] + raw["solver_startup_seconds"] <= CAP
+    eligible = [item for item in records if item["seconds"] + raw["solver_startup_seconds"] <= watchdog_cap
                 and item["peak_rss_bytes"] < 4 * GIB]
     graded = grade(case, eligible, truth, known)
     status = raw.get("status")
@@ -141,8 +141,8 @@ def run(label, paths, answer, expected_cnf, null=False):
         outcome = "WRONG-CERTIFICATE"
     elif timing["watchdog"] == "memory":
         outcome = "RSS-WATCHDOG"
-    elif capped and (timing["returncode"] == 0 or timing["watchdog"] == "time"):
-        outcome = "WALL"
+    elif capped:
+        outcome = "HARD-LIMIT" if watchdog_cap < CAP else "WALL"
     elif status in {"UNSAT", "UNSAT_ROOT"}:
         outcome = "UNSAT"
     else:
@@ -158,7 +158,8 @@ def run(label, paths, answer, expected_cnf, null=False):
                readable_hidden_score_count=sum(row["hidden_fourgram"] is not None and row["hidden_fourgram"] >= -2.46
                                                for row in graded),
                alternate_text_hashes=[row["text_sha256"] for row in graded if not row["exact_text"]],
-               cap_reached=capped, cnf=raw.get("initial_cnf"), replay_rejections=raw.get("replay_rejections"),
+               configured_search_cap_seconds=CAP, cap_reached=capped,
+               cnf=raw.get("initial_cnf"), replay_rejections=raw.get("replay_rejections"),
                known_letters=known)
     checkpoint(f"RUN_{label}", **row)
     return row
@@ -252,9 +253,9 @@ def stage2():
                if reached is not None else [], ladder=ladder)
 
 
-def stage3():
+def stage3(*, resume=False):
     ladder = read(OUT / "STAGE2.json")
-    checkpoint("STAGE3_START", status="RUNNING")
+    checkpoint("STAGE3_RESUME" if resume else "STAGE3_START", status="RUNNING")
     size = ladder["both"]
     if size is None:
         checkpoint("STAGE3", status="NO_BILINGUAL_FULL_TEXT_READ")
@@ -264,15 +265,27 @@ def stage3():
         checkpoint("STAGE3", status=f"MEMORY-{size}", size=size)
         return
     plants, rows = read(OUT / "STAGE0.json")["plants"], {}
+    if resume:
+        prior = read(OUT / "STAGE3.json")
+        assert prior["status"] == "HARD_LIMIT" and prior["size"] == size
+        rows = prior["rows"]
     for lang in LANGUAGES:
-        if remaining() < CAP + CLOSEOUT:
+        if lang in rows:
+            continue
+        if not resume and remaining() < CAP + CLOSEOUT:
             checkpoint("STAGE3", status="HARD_LIMIT", size=size, rows=rows)
             return
         label = f"{size}-{lang}"
         plant = plants[label]
         paths = local_paths(plant["modes"]["7_8"])
-        rows[lang] = run(f"{label}-7_8", paths, plant["answer"], formula["cells"][lang]["cnf"])
-    checkpoint("STAGE3", status="COMPLETE", size=size, rows=rows)
+        cap = min(CAP, int(remaining() - CLOSEOUT - 2)) if resume else CAP
+        if cap <= 0:
+            checkpoint("STAGE3", status="HARD_LIMIT", size=size, rows=rows)
+            return
+        rows[lang] = run(f"{label}-7_8", paths, plant["answer"], formula["cells"][lang]["cnf"],
+                         watchdog_cap=cap)
+    status = "HARD_LIMIT" if any(row["outcome"] == "HARD-LIMIT" for row in rows.values()) else "COMPLETE"
+    checkpoint("STAGE3", status=status, size=size, rows=rows)
 
 
 if __name__ == "__main__":
@@ -281,7 +294,10 @@ if __name__ == "__main__":
             initialize()
             continue
         try:
-            {"stage0": stage0, "stage1": stage1, "stage2": stage2, "stage3": stage3}[action]()
+            if action == "stage3-resume":
+                stage3(resume=True)
+            else:
+                {"stage0": stage0, "stage1": stage1, "stage2": stage2, "stage3": stage3}[action]()
         except Exception as exc:
             checkpoint(f"{action.upper()}_ERROR", status=type(exc).__name__, detail=str(exc))
             raise

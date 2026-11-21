@@ -1,0 +1,172 @@
+{
+  "utc": "2026-11-21T19:41:11.027592+00:00",
+  "awake_seconds": 6088.002,
+  "remaining_seconds": 4711.998,
+  "free_bytes": 123289600000,
+  "status": "READY",
+  "label": "43-fi-null",
+  "packet": {
+    "path": "generated/dt1568/inputs/43-fi-null.json",
+    "bytes": 21498,
+    "sha256": "789f3e672d47c89d384bec65813e6cc13ec9be8b9624372cfff84d5c75783334"
+  },
+  "root": {
+    "path": "generated/dt1568/inputs/43-fi-7_8.root.json",
+    "bytes": 479399,
+    "sha256": "a8f41071ff7d38216b498560f7f6481079d229954e0698ff86567fde53c82c4b"
+  },
+  "changed_by_message": [
+    {
+      "eligible": 12,
+      "changed": 9,
+      "attempts": 1
+    },
+    {
+      "eligible": 13,
+      "changed": 12,
+      "attempts": 1
+    },
+    {
+      "eligible": 14,
+      "changed": 13,
+      "attempts": 1
+    },
+    {
+      "eligible": 13,
+      "changed": 13,
+      "attempts": 4
+    },
+    {
+      "eligible": 17,
+      "changed": 15,
+      "attempts": 1
+    },
+    {
+      "eligible": 15,
+      "changed": 14,
+      "attempts": 1
+    },
+    {
+      "eligible": 15,
+      "changed": 14,
+      "attempts": 1
+    },
+    {
+      "eligible": 15,
+      "changed": 14,
+      "attempts": 1
+    },
+    {
+      "eligible": 14,
+      "changed": 13,
+      "attempts": 1
+    }
+  ],
+  "unchanged_prefix_letters": 899,
+  "shuffle_seed": 1568043103,
+  "geometry_protected_cells": 185,
+  "cnf": {
+    "cnf": {
+      "variables": 695315,
+      "clauses": 5766355,
+      "literals": 17502218
+    },
+    "families": {
+      "key_and_root": {
+        "variables": 152067,
+        "clauses": 391378,
+        "literals": 994021
+      },
+      "prefix_deck": {
+        "variables": 169344,
+        "clauses": 62645,
+        "literals": 375870
+      },
+      "prefix_transport": {
+        "variables": 192012,
+        "clauses": 3482322,
+        "literals": 11088726
+      },
+      "move_factorization": {
+        "variables": 23452,
+        "clauses": 503160,
+        "literals": 1198390
+      },
+      "suffix_transport": {
+        "variables": 68580,
+        "clauses": 655104,
+        "literals": 2096088
+      },
+      "emissions": {
+        "variables": 6784,
+        "clauses": 30720,
+        "literals": 64640
+      },
+      "suffix_route": {
+        "variables": 41888,
+        "clauses": 268464,
+        "literals": 724472
+      },
+      "w4r_prefix_links": {
+        "clauses": 372494,
+        "literals": 959875,
+        "variables": 41188
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 68,
+        "literals": 136
+      }
+    },
+    "topology": {
+      "prefix_decks": 681,
+      "prefix_states": 782,
+      "prefix_links": 680,
+      "compact_swap_links": 807,
+      "emissions": 918,
+      "suffix_links": 127,
+      "mux_routes": 119,
+      "collapsed_suffix_links": 1,
+      "w4r_path_rounds": 1,
+      "w4r_anchored_observations": 790,
+      "w4r_position_prunes": 0,
+      "w4r_arc_prunes": 0,
+      "w4r_glyph_links": 1767,
+      "w4r_two_step_anchors": 36
+    },
+    "build_seconds": 20.300057749962434,
+    "build_rss_bytes": 235225088,
+    "estimated_search_peak_bytes": 3484779813,
+    "fits": true,
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/dt1568_worker.py",
+        "count",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/inputs/43-fi-null.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/inputs/43-fi-7_8.root.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/outputs/43-fi-null.count.json"
+      ],
+      "budget_seconds": 110,
+      "launched_utc": "2026-11-21T19:40:43.592698+00:00",
+      "finished_utc": "2026-11-21T19:41:11.020147+00:00",
+      "awake_seconds": 27.427519,
+      "cpu_seconds": 24.284976999999998,
+      "peak_rss_bytes": 235225088,
+      "returncode": 0,
+      "watchdog": null,
+      "free_bytes_before": 123289600000,
+      "reaped": true,
+      "log": {
+        "path": "generated/dt1568/tmp/43-fi-null-count.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "matching_plant_preflight": {
+    "variables": 695315,
+    "clauses": 5766355,
+    "literals": 17502218
+  }
+}
