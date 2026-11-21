@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-21T13:31:07.407805+00:00",
+  "awake_seconds": 4896.385,
+  "remaining_seconds": 7703.615,
+  "free_bytes": 133939200000,
+  "label": "en0",
+  "engine": "E+P",
+  "bags": [
+    {
+      "arm": "hard",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/en0.txt",
+          "generated/bg1557/inputs/inputs/en0.root.json",
+          "generated/bg1557/outputs/en0-hard.json",
+          "791446.3058635",
+          "790247.1058635",
+          "generated/bg1557/inputs/masks/en0-hard.json"
+        ],
+        "launched_utc": "2026-11-21T13:22:13.205947+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 1990410240,
+        "watchdog": null,
+        "awake_seconds": 520.574835,
+        "reaped": true,
+        "cpu_seconds": 347.583253,
+        "returncode": 0,
+        "log": {
+          "path": "generated/bg1557/tmp/en0-hard.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 790247.1058635
+      },
+      "certificates": 400,
+      "first_certificate_seconds": 184.72049295797478,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/en0-hard.jsonl",
+        "bytes": 2048546,
+        "sha256": "364d097d0bdba3a7fc64446d007ad10e1acaece6855ec93e3d134f00c2f1b0a3"
+      },
+      "cnf": {
+        "sha256": "cfe5b6ac78d47152f82073303a0c147899be11c87694ca4fb3c5b502b02019d7",
+        "counts": {
+          "variables": 550568,
+          "clauses": 4294422,
+          "literals": 12740961
+        }
+      },
+      "sat": {
+        "restarts": 6717,
+        "conflicts": 66485,
+        "decisions": 706706,
+        "propagations": 212918217
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/en0-hard.json",
+        "bytes": 11959390,
+        "sha256": "10794b2f79655d07ee64523e7f64dfdcb372022fb414fa93860c0ac0aa85a4f1"
+      }
+    }
+  ],
+  "status": "CAPPED",
+  "certificates": 400,
+  "raw_certificates": 400,
+  "first_certificate": {
+    "arm": "hard",
+    "seconds": 184.72049295797478,
+    "total_seconds": 184.720493
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "4edb5e14fe5813c530054cc21d7167e7a436bfba7f9c30657ee84b62fd026177",
+  "C1_pick_arms": [
+    {
+      "arm": "hard",
+      "seconds": 186.08091216592584
+    }
+  ],
+  "best_correct": 1027,
+  "C1_correct": 1026,
+  "evaluable": true,
+  "hit": true,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "residual_positions": [
+    911
+  ],
+  "certified_equivalent": true,
+  "exact_messages": 9
+}

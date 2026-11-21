@@ -1,3 +1,44 @@
+## Daily summary — November 21, 2026, step 1557
+
+We split the available search time into four tries that used different groups of clues from copied passages.
+One try left out the bad clue in the difficult English puzzle, but the search still found no complete answer.
+The program read the other three practice puzzles, and both comparison methods read the same three.
+Every chosen answer reproduced the scrambled messages, and the shuffled puzzle yielded no answer.
+The next test will give the difficult English puzzle the full search time with just its bad clue removed.
+
+## Step 1557 · TIEBAG360
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1557-PREFLIGHT | Preserve the frozen all-on trimmed and all-off background formulas under class masking. Check the supplied keys and exhaust four masks on a seven-card puzzle. | PASS. Five matching pairs of endpoint hashes, three SAT keys plus the EN1 conflict, nine exact EN0 replays and four exact toy key sets. |
+| 1557-PILOT | One of three reduced bags may omit EN1’s single wrong class without waiting for an inconsistency proof. | Bag 2 removed class 99 and admitted the planted key. NOTHING for EN1 recovery at 300 s per bag. All four bags returned zero certificates. |
+| 1557-PANEL | Use four 300 s searches and one pooled C1 pick per plant. Look for at least three reads, zero wrong picks and a silent shuffle. | BAG-KEEPS on opened practice. 3/4 reads, 2,438 distinct texts, zero wrong picks and four shuffle UNSAT results. EN0 1,026, FI1 1,026 and FI0 1,019 of 1,027. |
+| 1557-CONTROLS | Compare the same four plants to one 1,200 s search with all trimmed ties and one with background only. | Both controls read the same three as bagging, with zero wrong picks. EN1 gave zero certificates under both. FI0 reached 1,019 hard-trimmed and 1,018 background-only. |
+
+| Law | Readers | Cards | Copy ties | Given letters | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Blind trimmed ties, four bags | 360 fresh-dev | 1,200 s per plant | BAG-KEEPS. Three reads in each arm, silent shuffle and zero gate credit. [Report](TIEBAG360_20261121.md) |
+
+<!-- Folded step1550_IDEAS_ROWS.md; sha256 c825008985cfd87e9a4bc214136ba1f352282fce8dbb2db9c6e987eab4d64ad9 -->
+
+# Step 1550 · TIEWALL360
+
+The longer search read 1 of the two previously missed practice puzzles with all copy ties and 1 with the ties shared by every repair. The matched shuffle gave no selected text, and the long trials made 0 wrong picks.
+
+| Law | Readers | Cards | Geometry | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Eye-geometry copies tied | 360, opened sealed misses | 4,200 s per plant and shuffle | PARTIAL. Full 1/2, core 1/2, 0 wrong picks, EN0 shuffle CAPPED. [Report](TIEWALL360_20261121.md) |
+
+<!-- Folded step1554_IDEAS_ROWS.md; sha256 fa02a6b1cb9767e3be0c16b2654a87cab97eef4ef06fe04397c2736f3ff855f8 -->
+
+# Step 1554 · TIETRIM360
+
+Trimming the ends of detected copy windows removed 137 of 138 false ties in four new practice puzzles, and the remaining false tie ruled out one planted key. The solver read three puzzles with no wrong picks, the shuffled puzzle gave no text, and the public Eye tie list shrank from 641 pairs to 475.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1554-TRIM | Freeze the smallest zero-error edge cutoff among k = 1 through 5 on the four opened 1553 plants, then check four fresh 29-card L1249 plants, each with a matched suffix shuffle. | TRIM-LEAKY. k = 4. Fresh wrong pairs 87/23/12/16 → 0/1/0/0, planted-key SAT 3/4, shuffle excess 0/4. Public Eye coordinates retain 475/641 pairs in 801 classes. [Receipts](../results/tietrim360_1554_20261121/STAGE2.json) |
+| 1554-DECODE | Run unchanged E+P and C1 at 360 supplied letters with each plant's frozen trimmed core, at 1,200 s per case, and one matched shuffle. | Readable on opened synthetic practice. 3/4 reads, 0 wrong picks, shuffle UNSAT, versus archived oracle 3/4, untied 1/4, blind 0/4. Picks 1,026, 1,026 and 1,019 of 1,027 with ten certified residuals. [Report](TIETRIM360_20261121.md) |
 
 ## Daily summary — November 21, 2026, step 1556
 

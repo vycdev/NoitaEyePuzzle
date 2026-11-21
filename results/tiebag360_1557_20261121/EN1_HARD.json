@@ -1,0 +1,83 @@
+{
+  "utc": "2026-11-21T13:22:13.168030+00:00",
+  "awake_seconds": 4362.148,
+  "remaining_seconds": 8237.852,
+  "free_bytes": 134348800000,
+  "label": "en1",
+  "engine": "E+P",
+  "bags": [
+    {
+      "arm": "hard",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/en1.txt",
+          "generated/bg1557/inputs/inputs/en1.root.json",
+          "generated/bg1557/outputs/en1-hard.json",
+          "790246.3889969579",
+          "789047.188996958",
+          "generated/bg1557/inputs/masks/en1-hard.json"
+        ],
+        "launched_utc": "2026-11-21T13:02:13.282891+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 1789853696,
+        "watchdog": null,
+        "awake_seconds": 1199.834134,
+        "reaped": true,
+        "cpu_seconds": 839.2156229999999,
+        "returncode": 0,
+        "log": {
+          "path": "generated/bg1557/tmp/en1-hard.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 789047.188996958
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/en1-hard.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cnf": {
+        "sha256": "d94faab09f34ea6c5c562cc27b10b3abf747df5bf08e6aba3e1193396ab54986",
+        "counts": {
+          "variables": 554149,
+          "clauses": 4335760,
+          "literals": 12862713
+        }
+      },
+      "sat": {
+        "restarts": 42394,
+        "conflicts": 523724,
+        "decisions": 1942142,
+        "propagations": 1789726500
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/en1-hard.json",
+        "bytes": 4114,
+        "sha256": "10c999303969dee5fa83d72f54679b396962ccf49fa59fd3fdad6709c6590c75"
+      }
+    }
+  ],
+  "status": "CAPPED",
+  "certificates": 0,
+  "raw_certificates": 0,
+  "first_certificate": null,
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "C1_pick_arms": [],
+  "best_correct": null,
+  "C1_correct": null,
+  "evaluable": true,
+  "hit": false,
+  "wrong_pick": false,
+  "shuffle_silent": null
+}

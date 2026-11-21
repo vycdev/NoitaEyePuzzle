@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-21T13:22:13.181325+00:00",
+  "awake_seconds": 4362.161,
+  "remaining_seconds": 8237.839,
+  "free_bytes": 134348800000,
+  "label": "en1",
+  "engine": "E+P",
+  "bags": [
+    {
+      "arm": "background",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/en1.txt",
+          "generated/bg1557/inputs/inputs/en1.root.json",
+          "generated/bg1557/outputs/en1-background.json",
+          "790246.3983432079",
+          "789047.198343208",
+          "generated/bg1557/inputs/masks/en1-background.json"
+        ],
+        "launched_utc": "2026-11-21T13:02:13.292402+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 1843167232,
+        "watchdog": null,
+        "awake_seconds": 1199.8288,
+        "reaped": true,
+        "cpu_seconds": 838.749881,
+        "returncode": 0,
+        "log": {
+          "path": "generated/bg1557/tmp/en1-background.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 789047.198343208
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/en1-background.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cnf": {
+        "sha256": "e5ed2aee090b7562affed11fd8d0e038d441046cc26da190dacdc8e794781a42",
+        "counts": {
+          "variables": 554149,
+          "clauses": 4327579,
+          "literals": 12846432
+        }
+      },
+      "sat": {
+        "restarts": 41585,
+        "conflicts": 549896,
+        "decisions": 1922239,
+        "propagations": 1775595702
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/en1-background.json",
+        "bytes": 3883,
+        "sha256": "aec5dfef41402e210f6d5e89d3a01b3405c142c0f44bb9750acdf1c67dd402a8"
+      }
+    }
+  ],
+  "status": "CAPPED",
+  "certificates": 0,
+  "raw_certificates": 0,
+  "first_certificate": null,
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "C1_pick_arms": []
+}

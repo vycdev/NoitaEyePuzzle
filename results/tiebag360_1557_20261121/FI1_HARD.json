@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-21T13:37:57.847002+00:00",
+  "awake_seconds": 5306.821,
+  "remaining_seconds": 7293.179,
+  "free_bytes": 133939200000,
+  "label": "fi1",
+  "engine": "E+P",
+  "bags": [
+    {
+      "arm": "hard",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/fi1.txt",
+          "generated/bg1557/inputs/inputs/fi1.root.json",
+          "generated/bg1557/outputs/fi1-hard.json",
+          "791994.365002541",
+          "790795.165002541",
+          "generated/bg1557/inputs/masks/fi1-hard.json"
+        ],
+        "launched_utc": "2026-11-21T13:31:21.267619+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 133939200000,
+        "peak_rss_bytes": 1804435456,
+        "watchdog": null,
+        "awake_seconds": 383.415717,
+        "reaped": true,
+        "cpu_seconds": 245.136663,
+        "returncode": 0,
+        "log": {
+          "path": "generated/bg1557/tmp/fi1-hard.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 790795.165002541
+      },
+      "certificates": 400,
+      "first_certificate_seconds": 62.85703891701996,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/fi1-hard.jsonl",
+        "bytes": 2037516,
+        "sha256": "a6192fbe9ef57426e6bf6594c71b854b77ce96b8332c37534d6b66212edcb20d"
+      },
+      "cnf": {
+        "sha256": "d1cbb92681322af9cea544f0bf1d94642f7bb5698753c572ab8987fb8f07077a",
+        "counts": {
+          "variables": 531600,
+          "clauses": 4122769,
+          "literals": 12200165
+        }
+      },
+      "sat": {
+        "restarts": 3367,
+        "conflicts": 25542,
+        "decisions": 1295799,
+        "propagations": 75715750
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/fi1-hard.json",
+        "bytes": 11948405,
+        "sha256": "c69f4d30eb3d74c4cc3f86a67215935f33860fcf9b391be3282f33f5214d4a9b"
+      }
+    }
+  ],
+  "status": "CAPPED",
+  "certificates": 400,
+  "raw_certificates": 400,
+  "first_certificate": {
+    "arm": "hard",
+    "seconds": 62.85703891701996,
+    "total_seconds": 62.857039
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "f1f8877f470ed28bd5d4271082f6d064158cd463f2d1708ed64a5fbc174035b5",
+  "C1_pick_arms": [
+    {
+      "arm": "hard",
+      "seconds": 67.47611679194961
+    }
+  ],
+  "best_correct": 1026,
+  "C1_correct": 1026,
+  "evaluable": true,
+  "hit": true,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "residual_positions": [
+    1013
+  ],
+  "certified_equivalent": true,
+  "exact_messages": 9
+}

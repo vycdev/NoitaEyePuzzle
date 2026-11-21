@@ -1,0 +1,263 @@
+{
+  "utc": "2026-11-21T12:58:48.396923+00:00",
+  "awake_seconds": 2957.383,
+  "remaining_seconds": 9642.617,
+  "free_bytes": 134348800000,
+  "label": "fi0",
+  "engine": "E+P",
+  "bags": [
+    {
+      "arm": "0",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/fi0.txt",
+          "generated/bg1557/inputs/inputs/fi0.root.json",
+          "generated/bg1557/outputs/fi0-0.json",
+          "788517.902370541",
+          "788218.702370541",
+          "generated/bg1557/inputs/masks/fi0-0.json"
+        ],
+        "launched_utc": "2026-11-21T12:48:24.792994+00:00",
+        "budget_seconds": 300,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 2044084224,
+        "watchdog": null,
+        "awake_seconds": 300.213464,
+        "reaped": true,
+        "cpu_seconds": 275.858786,
+        "returncode": 0,
+        "log": {
+          "path": "generated/bg1557/tmp/fi0-0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 788218.702370541
+      },
+      "certificates": 275,
+      "first_certificate_seconds": 160.87442991696298,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/fi0-0.jsonl",
+        "bytes": 1414889,
+        "sha256": "b0313b9ea8942ac6641e83db8a2bbdac1046ce5192454b2bd2f16f58a0f72329"
+      },
+      "cnf": {
+        "sha256": "121ba56f00105545fbc9f6873305e88395af0028c7dcd08761ac08a5f8dda9ec",
+        "counts": {
+          "variables": 536572,
+          "clauses": 4186539,
+          "literals": 12412378
+        }
+      },
+      "sat": {
+        "restarts": 10719,
+        "conflicts": 116654,
+        "decisions": 1186161,
+        "propagations": 339856513
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/fi0-0.json",
+        "bytes": 8232123,
+        "sha256": "2043054692dc22e8f3bfa5c315b992d6d06757a244ae37b415d9e25db86da9e1"
+      }
+    },
+    {
+      "arm": "1",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/fi0.txt",
+          "generated/bg1557/inputs/inputs/fi0.root.json",
+          "generated/bg1557/outputs/fi0-1.json",
+          "788517.913137791",
+          "788218.713137791",
+          "generated/bg1557/inputs/masks/fi0-1.json"
+        ],
+        "launched_utc": "2026-11-21T12:48:24.803967+00:00",
+        "budget_seconds": 300,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 2007187456,
+        "watchdog": null,
+        "awake_seconds": 299.807131,
+        "reaped": true,
+        "cpu_seconds": 275.220657,
+        "returncode": 0,
+        "log": {
+          "path": "generated/bg1557/tmp/fi0-1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 788218.713137791
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/fi0-1.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cnf": {
+        "sha256": "f270708f3279f8fffad70b06cadf361394d0491dfacb739175ded99bcfa60f3c",
+        "counts": {
+          "variables": 536572,
+          "clauses": 4184568,
+          "literals": 12408463
+        }
+      },
+      "sat": {
+        "restarts": 15523,
+        "conflicts": 169549,
+        "decisions": 740591,
+        "propagations": 533283667
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/fi0-1.json",
+        "bytes": 3761,
+        "sha256": "b79585379c75f1e2b262a33ef1f807f14552c9a1c5329b361d69cf88ea39aaeb"
+      }
+    },
+    {
+      "arm": "2",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/fi0.txt",
+          "generated/bg1557/inputs/inputs/fi0.root.json",
+          "generated/bg1557/outputs/fi0-2.json",
+          "788818.1290469159",
+          "788518.929046916",
+          "generated/bg1557/inputs/masks/fi0-2.json"
+        ],
+        "launched_utc": "2026-11-21T12:53:25.021351+00:00",
+        "budget_seconds": 300,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 2068758528,
+        "watchdog": "time",
+        "awake_seconds": 300.179025,
+        "reaped": true,
+        "cpu_seconds": 260.837679,
+        "returncode": -9,
+        "log": {
+          "path": "generated/bg1557/tmp/fi0-2.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 788518.929046916
+      },
+      "certificates": 275,
+      "first_certificate_seconds": 136.52325683401432,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/fi0-2.jsonl",
+        "bytes": 1414846,
+        "sha256": "e7fa7ddf0344216a7b8a7d410b7de82888bb03d8375691948ccec371f74c21b1"
+      },
+      "cnf": {
+        "sha256": "a71736ed045762f09762153125771a0c4994c716c59546afb58d53d903000a0c",
+        "counts": {
+          "variables": 536572,
+          "clauses": 4184001,
+          "literals": 12407302
+        }
+      },
+      "sat": {
+        "restarts": 9233,
+        "conflicts": 105204,
+        "decisions": 1109364,
+        "propagations": 299037896
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/fi0-2.json",
+        "bytes": 8232068,
+        "sha256": "c978f13c59938503f4ac85c58fe52b9ce1265e6b19d438957a59e7ebaefe0a25"
+      }
+    },
+    {
+      "arm": "3",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/fi0.txt",
+          "generated/bg1557/inputs/inputs/fi0.root.json",
+          "generated/bg1557/outputs/fi0-3.json",
+          "788818.138469416",
+          "788518.938469416",
+          "generated/bg1557/inputs/masks/fi0-3.json"
+        ],
+        "launched_utc": "2026-11-21T12:53:25.030668+00:00",
+        "budget_seconds": 300,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 2137456640,
+        "watchdog": "time",
+        "awake_seconds": 300.192064,
+        "reaped": true,
+        "cpu_seconds": 260.838405,
+        "returncode": -9,
+        "log": {
+          "path": "generated/bg1557/tmp/fi0-3.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 788518.938469416
+      },
+      "certificates": 288,
+      "first_certificate_seconds": 126.73808766703587,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/fi0-3.jsonl",
+        "bytes": 1481763,
+        "sha256": "668d68bfa3fd9cb36b79c9c0b5856755f730d663ae0792641070c0c63920ea4a"
+      },
+      "cnf": {
+        "sha256": "9be4ecf4d914b4f264bf6dcbef15b30da0b40e7d5b3289d2237077631de00fe7",
+        "counts": {
+          "variables": 536572,
+          "clauses": 4183812,
+          "literals": 12406951
+        }
+      },
+      "sat": {
+        "restarts": 8391,
+        "conflicts": 93235,
+        "decisions": 1039791,
+        "propagations": 254011992
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/fi0-3.json",
+        "bytes": 8620627,
+        "sha256": "9411285325232bb0f3f4fb6491fe0c9953ec4cf31c3a700d6c7b77b637a2011e"
+      }
+    }
+  ],
+  "status": "CAPPED",
+  "certificates": 821,
+  "raw_certificates": 838,
+  "first_certificate": {
+    "arm": "0",
+    "seconds": 160.87442991696298,
+    "total_seconds": 160.87443
+  },
+  "readable_pool": 809,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "1df8c14e30af9d08678ec277dd018af441c66c0ee0e6ebd117cab3c13ead05b5",
+  "C1_pick_arms": [
+    {
+      "arm": "0",
+      "seconds": 173.75552162493113
+    }
+  ]
+}

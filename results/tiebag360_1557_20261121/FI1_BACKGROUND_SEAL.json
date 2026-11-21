@@ -1,0 +1,86 @@
+{
+  "utc": "2026-11-21T13:38:11.039784+00:00",
+  "awake_seconds": 5320.015,
+  "remaining_seconds": 7279.985,
+  "free_bytes": 133939200000,
+  "label": "fi1",
+  "engine": "E+P",
+  "bags": [
+    {
+      "arm": "background",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/bg1557_checks.py",
+          "solve",
+          "generated/bg1557/inputs/inputs/fi1.txt",
+          "generated/bg1557/inputs/inputs/fi1.root.json",
+          "generated/bg1557/outputs/fi1-background.json",
+          "791994.3807052909",
+          "790795.180705291",
+          "generated/bg1557/inputs/masks/fi1-background.json"
+        ],
+        "launched_utc": "2026-11-21T13:31:21.283496+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 133939200000,
+        "peak_rss_bytes": 1800929280,
+        "watchdog": null,
+        "awake_seconds": 382.384405,
+        "reaped": true,
+        "cpu_seconds": 244.26858000000001,
+        "returncode": 0,
+        "log": {
+          "path": "generated/bg1557/tmp/fi1-background.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "start_awake": 790795.180705291
+      },
+      "certificates": 400,
+      "first_certificate_seconds": 62.21724995900877,
+      "certificate_file": {
+        "path": "generated/bg1557/certificates/fi1-background.jsonl",
+        "bytes": 2037542,
+        "sha256": "6f2c075ae1a66ce670b7cdb55566a7cbd903ca115650d9aae98ee0e1dc6e22e0"
+      },
+      "cnf": {
+        "sha256": "18c9812ceb10155727b3570636784d74336e0ca9a9c4b5b90b97f5ce4c473602",
+        "counts": {
+          "variables": 531600,
+          "clauses": 4118962,
+          "literals": 12192578
+        }
+      },
+      "sat": {
+        "restarts": 3273,
+        "conflicts": 24203,
+        "decisions": 1355556,
+        "propagations": 69893977
+      },
+      "solver_snapshot": {
+        "path": "generated/bg1557/outputs/fi1-background.json",
+        "bytes": 11948352,
+        "sha256": "4e1ab5cb38bb7c6e3fe9d0be8e2a9b0883632bd1c2249e4f7c8ff5ac37659323"
+      }
+    }
+  ],
+  "status": "CAPPED",
+  "certificates": 400,
+  "raw_certificates": 400,
+  "first_certificate": {
+    "arm": "background",
+    "seconds": 62.21724995900877,
+    "total_seconds": 62.21725
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "f1f8877f470ed28bd5d4271082f6d064158cd463f2d1708ed64a5fbc174035b5",
+  "C1_pick_arms": [
+    {
+      "arm": "background",
+      "seconds": 63.22112866700627
+    }
+  ]
+}
