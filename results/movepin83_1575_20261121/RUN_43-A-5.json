@@ -1,0 +1,150 @@
+{
+  "utc": "2026-11-21T21:44:12.383365+00:00",
+  "awake_seconds": 1064.378,
+  "remaining_seconds": 9735.622,
+  "free_bytes": 119603200000,
+  "status": "CERTIFIED",
+  "label": "43-A-5",
+  "formula": {
+    "status": "CERTIFIED",
+    "initial_cnf": {
+      "variables": 664964,
+      "clauses": 5612333,
+      "literals": 17176441
+    },
+    "current_cnf": {
+      "variables": 664964,
+      "clauses": 5612333,
+      "literals": 17176441
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 148562,
+        "clauses": 381878,
+        "literals": 970929
+      },
+      "prefix_deck": {
+        "variables": 213517,
+        "clauses": 77830,
+        "literals": 466938
+      },
+      "prefix_transport": {
+        "variables": 229518,
+        "clauses": 4217735,
+        "literals": 13418039
+      },
+      "move_factorization": {
+        "variables": 21666,
+        "clauses": 466464,
+        "literals": 1110477
+      },
+      "w4r_prefix_links": {
+        "clauses": 468260,
+        "literals": 1209726,
+        "variables": 51701
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 166,
+        "literals": 332
+      }
+    },
+    "topology": {
+      "prefix_decks": 858,
+      "prefix_states": 910,
+      "prefix_links": 857,
+      "compact_swap_links": 813,
+      "compact_direct_links": 44,
+      "emissions": 918,
+      "w4r_path_rounds": 1,
+      "w4r_anchored_observations": 918,
+      "w4r_position_prunes": 0,
+      "w4r_arc_prunes": 0,
+      "w4r_glyph_links": 2184,
+      "w4r_two_step_anchors": 17
+    },
+    "build_seconds": 28.030505624949,
+    "build_rss_bytes": 969703424,
+    "elapsed_seconds": 114.49001033301465,
+    "cpu_seconds": 113.307882,
+    "supplied_slots": 0,
+    "supplied_letters": [
+      26,
+      4,
+      19,
+      17,
+      0
+    ],
+    "assumption_literals": 167,
+    "absent_assumptions": 0,
+    "false_literal_supplied": false,
+    "first_certificate_awake_seconds": 114.489993999945,
+    "first_certificate_cpu_seconds": 113.307855,
+    "sat": {
+      "restarts": 1507,
+      "conflicts": 13678,
+      "decisions": 607929,
+      "propagations": 93309042
+    }
+  },
+  "grade": {
+    "exact_messages": 9,
+    "characters": 1027,
+    "correct_text_characters": 1027,
+    "exact_reset_slots": 43,
+    "exact_move_rows": 26,
+    "certificate": {
+      "path": "results/movepin83_1575_20261121/CERT_43-A-5.json",
+      "bytes": 26872,
+      "sha256": "e981d8b56fc37448e74ef47278955f1b5bb943e1623fbccff21c0e1a24f6b7c4"
+    }
+  },
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/mp1575_worker.py",
+      "stock",
+      "generated/mp1575/inputs/43-en-full.json",
+      "generated/mp1575/inputs/43-en-full.root.json",
+      "generated/mp1575/arms/43-A-5.json",
+      "generated/mp1575/runs/43-A-5.json",
+      "820250.920721458",
+      "820850.120721458"
+    ],
+    "launched_utc": "2026-11-21T21:42:17.156815+00:00",
+    "finished_utc": "2026-11-21T21:44:12.344822+00:00",
+    "budget_seconds": 600,
+    "awake_seconds": 115.187189,
+    "cpu_seconds": 113.621527,
+    "peak_rss_bytes": 3542368256,
+    "free_bytes_before": 119603200000,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "log": {
+      "path": "generated/mp1575/tmp/43-A-5.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "input": {
+    "path": "generated/mp1575/inputs/43-en-full.json",
+    "bytes": 21161,
+    "sha256": "cb867e4cbde2fd373025d0753aed4548c377c2f18982de7a2278b029accbbec7"
+  },
+  "root": {
+    "path": "generated/mp1575/inputs/43-en-full.root.json",
+    "bytes": 555799,
+    "sha256": "a23ad8c5ad926a6d545938e89fa01f3ab912d8674eb5bad64d2b86bb084de337"
+  },
+  "oracle": {
+    "path": "generated/mp1575/arms/43-A-5.json",
+    "bytes": 2755,
+    "sha256": "bc4f691902736481decf7a59bdeb158276a77680c42ac3c92a99ebed02e4023a"
+  },
+  "snapshot": {
+    "path": "generated/mp1575/runs/43-A-5.json",
+    "bytes": 33155,
+    "sha256": "e110068a1bc8f7c3495107c9902249bc0abf166cf315ca24cafc8703d0c80c34"
+  }
+}

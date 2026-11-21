@@ -1,0 +1,136 @@
+{
+  "utc": "2026-11-21T21:54:12.336780+00:00",
+  "awake_seconds": 1664.328,
+  "remaining_seconds": 9135.672,
+  "free_bytes": 119603200000,
+  "status": "CAPPED",
+  "label": "43-A-2",
+  "formula": {
+    "status": "CAPPED",
+    "initial_cnf": {
+      "variables": 664964,
+      "clauses": 5612333,
+      "literals": 17176441
+    },
+    "current_cnf": {
+      "variables": 664964,
+      "clauses": 5612333,
+      "literals": 17176441
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 148562,
+        "clauses": 381878,
+        "literals": 970929
+      },
+      "prefix_deck": {
+        "variables": 213517,
+        "clauses": 77830,
+        "literals": 466938
+      },
+      "prefix_transport": {
+        "variables": 229518,
+        "clauses": 4217735,
+        "literals": 13418039
+      },
+      "move_factorization": {
+        "variables": 21666,
+        "clauses": 466464,
+        "literals": 1110477
+      },
+      "w4r_prefix_links": {
+        "clauses": 468260,
+        "literals": 1209726,
+        "variables": 51701
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 166,
+        "literals": 332
+      }
+    },
+    "topology": {
+      "prefix_decks": 858,
+      "prefix_states": 910,
+      "prefix_links": 857,
+      "compact_swap_links": 813,
+      "compact_direct_links": 44,
+      "emissions": 918,
+      "w4r_path_rounds": 1,
+      "w4r_anchored_observations": 918,
+      "w4r_position_prunes": 0,
+      "w4r_arc_prunes": 0,
+      "w4r_glyph_links": 2184,
+      "w4r_two_step_anchors": 17
+    },
+    "build_seconds": 28.09706679091323,
+    "build_rss_bytes": 969752576,
+    "elapsed_seconds": 599.4099981659092,
+    "cpu_seconds": 592.843615,
+    "supplied_slots": 0,
+    "supplied_letters": [
+      26,
+      4
+    ],
+    "assumption_literals": 82,
+    "absent_assumptions": 0,
+    "false_literal_supplied": false,
+    "first_certificate_awake_seconds": null,
+    "first_certificate_cpu_seconds": null,
+    "sat": {
+      "restarts": 19743,
+      "conflicts": 126644,
+      "decisions": 1578815,
+      "propagations": 1059128347
+    }
+  },
+  "grade": null,
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/mp1575_worker.py",
+      "stock",
+      "generated/mp1575/inputs/43-en-full.json",
+      "generated/mp1575/inputs/43-en-full.root.json",
+      "generated/mp1575/arms/43-A-2.json",
+      "generated/mp1575/runs/43-A-2.json",
+      "820366.14826",
+      "820965.34826"
+    ],
+    "launched_utc": "2026-11-21T21:44:12.385250+00:00",
+    "finished_utc": "2026-11-21T21:54:12.331997+00:00",
+    "budget_seconds": 600,
+    "awake_seconds": 599.943929,
+    "cpu_seconds": 593.1526630000001,
+    "peak_rss_bytes": 3179905024,
+    "free_bytes_before": 119603200000,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "log": {
+      "path": "generated/mp1575/tmp/43-A-2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "input": {
+    "path": "generated/mp1575/inputs/43-en-full.json",
+    "bytes": 21161,
+    "sha256": "cb867e4cbde2fd373025d0753aed4548c377c2f18982de7a2278b029accbbec7"
+  },
+  "root": {
+    "path": "generated/mp1575/inputs/43-en-full.root.json",
+    "bytes": 555799,
+    "sha256": "a23ad8c5ad926a6d545938e89fa01f3ab912d8674eb5bad64d2b86bb084de337"
+  },
+  "oracle": {
+    "path": "generated/mp1575/arms/43-A-2.json",
+    "bytes": 1124,
+    "sha256": "498d94c4ad76e33511d35bae88321f1810941ea208c6f2adcf1657770394da45"
+  },
+  "snapshot": {
+    "path": "generated/mp1575/runs/43-A-2.json",
+    "bytes": 1755,
+    "sha256": "9f09b23e40983efd45bce162c901b0c620290789941c972e3ba82e143bc8acfd"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "utc": "2026-11-21T22:06:14.573156+00:00",
+  "awake_seconds": 2386.561,
+  "remaining_seconds": 8413.439,
+  "free_bytes": 119603200000,
+  "status": "CERTIFIED",
+  "label": "83-A-all",
+  "formula": {
+    "status": "CERTIFIED",
+    "initial_cnf": {
+      "variables": 1392274,
+      "clauses": 8228876,
+      "literals": 23122005
+    },
+    "current_cnf": {
+      "variables": 1392274,
+      "clauses": 8247164,
+      "literals": 23176869
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 579382,
+        "clauses": 1507658,
+        "literals": 3809103
+      },
+      "prefix_deck": {
+        "variables": 492079,
+        "clauses": 100280,
+        "literals": 701960
+      },
+      "prefix_transport": {
+        "variables": 149866,
+        "clauses": 3587429,
+        "literals": 11260894
+      },
+      "move_factorization": {
+        "variables": 46975,
+        "clauses": 1792872,
+        "literals": 4104269
+      },
+      "w4r_prefix_links": {
+        "clauses": 1240637,
+        "literals": 3245779,
+        "variables": 123972
+      }
+    },
+    "topology": {
+      "prefix_decks": 859,
+      "prefix_states": 910,
+      "prefix_links": 858,
+      "compact_swap_links": 858,
+      "emissions": 918,
+      "w4r_path_rounds": 1,
+      "w4r_anchored_observations": 918,
+      "w4r_position_prunes": 0,
+      "w4r_arc_prunes": 0,
+      "w4r_glyph_links": 1826,
+      "w4r_two_step_anchors": 0,
+      "transport_refinement_rounds": 12,
+      "transport_refined_equalities": 9144
+    },
+    "build_seconds": 22.497673084028065,
+    "build_rss_bytes": 1518174208,
+    "elapsed_seconds": 52.50686600001063,
+    "cpu_seconds": 45.659306,
+    "supplied_slots": 0,
+    "supplied_letters": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "assumption_literals": 2158,
+    "absent_assumptions": 0,
+    "false_literal_supplied": false,
+    "first_certificate_awake_seconds": 52.50685308407992,
+    "first_certificate_cpu_seconds": 45.659285,
+    "sat": {
+      "restarts": 65,
+      "conflicts": 1322,
+      "decisions": 8291961,
+      "propagations": 53714942
+    }
+  },
+  "grade": {
+    "exact_messages": 9,
+    "characters": 1027,
+    "correct_text_characters": 1027,
+    "exact_reset_slots": 83,
+    "exact_move_rows": 27,
+    "certificate": {
+      "path": "results/movepin83_1575_20261121/CERT_83-A-all.json",
+      "bytes": 40250,
+      "sha256": "3281f50273a44e65c7686932e65f96ba01363411eb05d9d0c484847a626fe6ef"
+    }
+  },
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/mp1575_worker.py",
+      "compact",
+      "generated/mp1575/inputs/83-en-full.json",
+      "generated/mp1575/inputs/83-en-full.root.json",
+      "generated/mp1575/arms/83-A-all.json",
+      "generated/mp1575/runs/83-A-all.json",
+      "821635.131271791",
+      "822534.3312717909"
+    ],
+    "launched_utc": "2026-11-21T22:05:21.374648+00:00",
+    "finished_utc": "2026-11-21T22:06:14.544051+00:00",
+    "budget_seconds": 900,
+    "awake_seconds": 53.169178,
+    "cpu_seconds": 46.228414,
+    "peak_rss_bytes": 2507554816,
+    "free_bytes_before": 120012800000,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "log": {
+      "path": "generated/mp1575/tmp/83-A-all.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "input": {
+    "path": "generated/mp1575/inputs/83-en-full.json",
+    "bytes": 21762,
+    "sha256": "3043a709e909eba01f4fec9de1dddbea0823545a69d97eecfd1b24e34d0204a3"
+  },
+  "root": {
+    "path": "generated/mp1575/inputs/83-en-full.root.json",
+    "bytes": 2009341,
+    "sha256": "c3695317040dc86cfe46afa53a56d5cd9526a6a53fd88efa1a9cb9c4035ad18e"
+  },
+  "oracle": {
+    "path": "generated/mp1575/arms/83-A-all.json",
+    "bytes": 27675,
+    "sha256": "807d6e04eb31cdafad3300b1bf2030684378d1c7dfa73038f141cc772eef5837"
+  },
+  "snapshot": {
+    "path": "generated/mp1575/runs/83-A-all.json",
+    "bytes": 48918,
+    "sha256": "9b5ec59ea0bcc281760eca2a0e99f5d6a2e5a8775cfe90951148c7d9443d254e"
+  }
+}

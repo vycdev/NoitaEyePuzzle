@@ -1,0 +1,124 @@
+{
+  "utc": "2026-11-21T22:05:21.248142+00:00",
+  "awake_seconds": 2333.236,
+  "remaining_seconds": 8466.764,
+  "free_bytes": 120012800000,
+  "status": "UNSAT",
+  "label": "43-A-null",
+  "formula": {
+    "status": "UNSAT",
+    "initial_cnf": {
+      "variables": 1,
+      "clauses": 2,
+      "literals": 1
+    },
+    "current_cnf": {
+      "variables": 1,
+      "clauses": 2,
+      "literals": 1
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 1,
+        "clauses": 2,
+        "literals": 1
+      }
+    },
+    "topology": {},
+    "build_seconds": 0.9824719170574099,
+    "build_rss_bytes": 62504960,
+    "elapsed_seconds": 0.9835487080272287,
+    "cpu_seconds": 0.869111,
+    "supplied_slots": 0,
+    "supplied_letters": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "assumption_literals": 1,
+    "absent_assumptions": 0,
+    "false_literal_supplied": true,
+    "first_certificate_awake_seconds": null,
+    "first_certificate_cpu_seconds": null,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 1
+    }
+  },
+  "grade": null,
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/mp1575_worker.py",
+      "stock",
+      "generated/mp1575/inputs/43-en-null.json",
+      "generated/mp1575/inputs/43-en-null.root.json",
+      "generated/mp1575/arms/43-A-null.json",
+      "generated/mp1575/runs/43-A-null.json",
+      "821633.643238083",
+      "822232.843238083"
+    ],
+    "launched_utc": "2026-11-21T22:05:19.886607+00:00",
+    "finished_utc": "2026-11-21T22:05:21.245146+00:00",
+    "budget_seconds": 600,
+    "awake_seconds": 1.358572,
+    "cpu_seconds": 0.9443699999999999,
+    "peak_rss_bytes": 62554112,
+    "free_bytes_before": 120012800000,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "log": {
+      "path": "generated/mp1575/tmp/43-A-null.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "input": {
+    "path": "generated/mp1575/inputs/43-en-null.json",
+    "bytes": 21161,
+    "sha256": "ff1f9d67f10feb686dfecd6d9cab819922b7a258486d07efcef026ce91d464f7"
+  },
+  "root": {
+    "path": "generated/mp1575/inputs/43-en-null.root.json",
+    "bytes": 558576,
+    "sha256": "fa34a5e0800bd4e0f9938ba9acac7c7e833aa7a976c50ead36d4c41dd223e026"
+  },
+  "oracle": {
+    "path": "generated/mp1575/arms/43-A-null.json",
+    "bytes": 14715,
+    "sha256": "c6f956d2f078fa559bf2ef18b0ac8e370354b35a8670ab8a0f2a542beeb0635f"
+  },
+  "snapshot": {
+    "path": "generated/mp1575/runs/43-A-null.json",
+    "bytes": 1005,
+    "sha256": "dd76bf0b29fc78ce1215446cfcd8aaf3d79b9c08e3b8d264fe7a83718ef69cf3"
+  }
+}
