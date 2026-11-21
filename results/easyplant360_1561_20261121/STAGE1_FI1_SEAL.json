@@ -1,0 +1,94 @@
+{
+  "fi1": {
+    "label": "fi1",
+    "engine": "E+P",
+    "status": "CAPPED",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ep1561_run.py",
+        "solve",
+        "generated/ep1561/archive/1558-fi1/fi1.txt",
+        "generated/ep1561/archive/1558-fi1/fi1.root.json",
+        "generated/ep1561/outputs/fi1.json",
+        "796309.123115083",
+        "795109.923115083"
+      ],
+      "started_utc": "2026-11-21T14:43:16.045402+00:00",
+      "budget_seconds": 1200,
+      "awake_seconds": 1200.075179,
+      "cpu_seconds": 1149.803243,
+      "peak_rss_bytes": 1365524480,
+      "watchdog": "time",
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/ep1561/tmp/fi1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 286,
+    "messages_replayed": 2574,
+    "first_certificate_seconds": 39.950475374935195,
+    "certificate_file": {
+      "path": "generated/ep1561/certificates/fi1.jsonl",
+      "bytes": 1468201,
+      "sha256": "97c020e44628aa053bb5e449ad0e50d6704c657bafa51042aa90c8d2710972cd"
+    },
+    "solver_snapshot": {
+      "path": "generated/ep1561/outputs/fi1.json",
+      "bytes": 8555996,
+      "sha256": "1103995077dfa8b3cbe6c63faacada86df303237b035938898decb9ff26600b6"
+    },
+    "readable_pool": 39,
+    "C1_rule": "R2",
+    "C1_pick_sha256": "88e7e68f6960df0345d0a876dcfbdfb9e4a2682ce766e450147e947d6b96365d",
+    "initial_cnf": {
+      "variables": 476104,
+      "clauses": 3638585,
+      "literals": 10712363
+    },
+    "root_fixed": {
+      "unsupplied_moves": [
+        10,
+        11,
+        12,
+        13,
+        18,
+        26
+      ],
+      "name_slots": 6,
+      "contiguous_text_positions": [
+        34,
+        36,
+        42,
+        35,
+        48,
+        43,
+        41,
+        41,
+        40
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "conflicts_end": 985562,
+    "first_certificate_work": {
+      "cpu_seconds": 39.38062,
+      "conflicts": 11113,
+      "first_model_awake_seconds": 39.88858962501399
+    }
+  }
+}

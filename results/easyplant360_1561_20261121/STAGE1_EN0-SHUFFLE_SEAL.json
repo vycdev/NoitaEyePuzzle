@@ -1,0 +1,85 @@
+{
+  "en0-shuffle": {
+    "label": "en0-shuffle",
+    "engine": "E+P",
+    "status": "UNSAT",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ep1561_run.py",
+        "solve",
+        "generated/ep1561/archive/1558-en0-null/en0-shuffle.txt",
+        "generated/ep1561/archive/1558-en0/en0.root.json",
+        "generated/ep1561/outputs/en0-shuffle.json",
+        "798336.45739275",
+        "797137.25739275"
+      ],
+      "started_utc": "2026-11-21T15:17:03.389534+00:00",
+      "budget_seconds": 1200,
+      "awake_seconds": 703.658514,
+      "cpu_seconds": 624.870924,
+      "peak_rss_bytes": 2080260096,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/ep1561/tmp/en0-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 0,
+    "messages_replayed": 0,
+    "first_certificate_seconds": null,
+    "certificate_file": {
+      "path": "generated/ep1561/certificates/en0-shuffle.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "solver_snapshot": {
+      "path": "generated/ep1561/outputs/en0-shuffle.json",
+      "bytes": 3787,
+      "sha256": "b5d67de74b3438ab784f9d339eda31d1af1ed396bbde2c27e75ea6b80a85f0ea"
+    },
+    "readable_pool": 0,
+    "C1_rule": "abstain",
+    "C1_pick_sha256": null,
+    "initial_cnf": {
+      "variables": 522171,
+      "clauses": 4019222,
+      "literals": 11888734
+    },
+    "root_fixed": {
+      "unsupplied_moves": [
+        13
+      ],
+      "name_slots": 2,
+      "contiguous_text_positions": [
+        34,
+        36,
+        42,
+        35,
+        48,
+        43,
+        41,
+        41,
+        40
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "conflicts_end": 462657,
+    "first_certificate_work": null
+  }
+}

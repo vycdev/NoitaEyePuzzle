@@ -1,0 +1,85 @@
+{
+  "en1": {
+    "label": "en1",
+    "engine": "E+P",
+    "status": "CAPPED",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ep1561_run.py",
+        "solve",
+        "generated/ep1561/archive/1558-en1/en1.txt",
+        "generated/ep1561/archive/1558-en1/en1.root.json",
+        "generated/ep1561/outputs/en1.json",
+        "795109.258247291",
+        "793910.058247291"
+      ],
+      "started_utc": "2026-11-21T14:23:16.174257+00:00",
+      "budget_seconds": 1200,
+      "awake_seconds": 1199.83921,
+      "cpu_seconds": 1166.5262069999999,
+      "peak_rss_bytes": 2237857792,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/ep1561/tmp/en1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 0,
+    "messages_replayed": 0,
+    "first_certificate_seconds": null,
+    "certificate_file": {
+      "path": "generated/ep1561/certificates/en1.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "solver_snapshot": {
+      "path": "generated/ep1561/outputs/en1.json",
+      "bytes": 5400,
+      "sha256": "671e14f226b61cc434591253062c978528df7a356a2733eeaeca9450fedeafd1"
+    },
+    "readable_pool": 0,
+    "C1_rule": "abstain",
+    "C1_pick_sha256": null,
+    "initial_cnf": {
+      "variables": 536173,
+      "clauses": 4169528,
+      "literals": 12355781
+    },
+    "root_fixed": {
+      "unsupplied_moves": [
+        18
+      ],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        34,
+        36,
+        42,
+        35,
+        48,
+        43,
+        41,
+        41,
+        40
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "conflicts_end": 608696,
+    "first_certificate_work": null
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "utc": "2026-11-21T15:53:49.969258+00:00",
+  "awake_seconds": 5966.94,
+  "free_bytes": 130662400000,
+  "status": "COMPLETE",
+  "eye": {
+    "features": {
+      "same_glyph_returns": 138,
+      "glyph_flatness": 0.9981541438144013,
+      "blind_selected_classes": 651,
+      "core_classes": 724,
+      "core_pairs": 641,
+      "trim_classes": 801,
+      "trim_pairs": 475
+    },
+    "details": {
+      "windows": 18,
+      "minimum": 2,
+      "repairs": 940,
+      "repair_status": "COMPLETE",
+      "seconds": null,
+      "replayed_archived_repairs": true,
+      "selected_edits": [
+        [
+          6,
+          70
+        ],
+        [
+          7,
+          83
+        ]
+      ],
+      "ciphertext": {
+        "by_gap": {
+          "4": 24,
+          "7": 12,
+          "10": 11,
+          "13": 19,
+          "16": 10,
+          "19": 3,
+          "22": 3,
+          "25": 9,
+          "28": 14,
+          "31": 14,
+          "34": 11,
+          "37": 2,
+          "40": 6
+        },
+        "opening_cuts": [
+          0,
+          24,
+          24,
+          2,
+          5,
+          5,
+          9,
+          20,
+          20
+        ]
+      }
+    },
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ep1561_features.py",
+        "measure",
+        "generated/ep1561/inputs/public-eye-features.json",
+        "generated/ep1561/outputs/public-eye-features.json"
+      ],
+      "started_utc": "2026-11-21T15:53:46.039479+00:00",
+      "budget_seconds": 50,
+      "awake_seconds": 3.897023,
+      "cpu_seconds": 3.627964,
+      "peak_rss_bytes": 97976320,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/ep1561/tmp/public-eye-features.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "rows": {
+    "blind_selected_classes": {
+      "eye": 651,
+      "controls": {
+        "83": {
+          "n": 40,
+          "percentile": 26.25,
+          "central95": [
+            603.8,
+            796.675
+          ],
+          "min": 596,
+          "max": 823,
+          "below": 10,
+          "equal": 1,
+          "outside": false,
+          "complete_repair_count": 28,
+          "complete_repair_percentile": 16.071428571428573
+        },
+        "29": {
+          "n": 40,
+          "percentile": 36.25,
+          "central95": [
+            628.7,
+            696.2
+          ],
+          "min": 617,
+          "max": 704,
+          "below": 14,
+          "equal": 1,
+          "outside": false,
+          "complete_repair_count": 33,
+          "complete_repair_percentile": 30.303030303030305
+        }
+      },
+      "eye_fact": false,
+      "hints": {}
+    },
+    "same_glyph_returns": {
+      "eye": 138,
+      "controls": {
+        "83": {
+          "n": 40,
+          "percentile": 66.25,
+          "central95": [
+            111.675,
+            178.225
+          ],
+          "min": 99,
+          "max": 187,
+          "below": 26,
+          "equal": 1,
+          "outside": false
+        },
+        "29": {
+          "n": 40,
+          "percentile": 0.0,
+          "central95": [
+            331.875,
+            386.29999999999995
+          ],
+          "min": 327,
+          "max": 398,
+          "below": 0,
+          "equal": 0,
+          "outside": true
+        }
+      },
+      "eye_fact": false,
+      "hints": {}
+    },
+    "core_pairs": {
+      "eye": 641,
+      "controls": {
+        "83": {
+          "n": 40,
+          "percentile": 72.5,
+          "central95": [
+            358.325,
+            1340.6999999999987
+          ],
+          "min": 293,
+          "max": 2187,
+          "below": 29,
+          "equal": 0,
+          "outside": false,
+          "complete_repair_count": 28,
+          "complete_repair_percentile": 67.85714285714286
+        },
+        "29": {
+          "n": 40,
+          "percentile": 27.5,
+          "central95": [
+            490.3,
+            817.8499999999999
+          ],
+          "min": 463,
+          "max": 851,
+          "below": 11,
+          "equal": 0,
+          "outside": false,
+          "complete_repair_count": 33,
+          "complete_repair_percentile": 15.151515151515152
+        }
+      },
+      "eye_fact": false,
+      "hints": {}
+    },
+    "core_classes": {
+      "eye": 724,
+      "controls": {
+        "83": {
+          "n": 40,
+          "percentile": 20.0,
+          "central95": [
+            653.575,
+            852.3249999999999
+          ],
+          "min": 637,
+          "max": 865,
+          "below": 8,
+          "equal": 0,
+          "outside": false,
+          "complete_repair_count": 28,
+          "complete_repair_percentile": 21.428571428571427
+        },
+        "29": {
+          "n": 40,
+          "percentile": 81.25,
+          "central95": [
+            644.975,
+            778.4
+          ],
+          "min": 644,
+          "max": 794,
+          "below": 32,
+          "equal": 1,
+          "outside": false,
+          "complete_repair_count": 33,
+          "complete_repair_percentile": 92.42424242424242
+        }
+      },
+      "eye_fact": false,
+      "hints": {}
+    },
+    "trim_pairs": {
+      "eye": 475,
+      "controls": {
+        "83": {
+          "n": 40,
+          "percentile": 77.5,
+          "central95": [
+            283.975,
+            585.1249999999997
+          ],
+          "min": 283,
+          "max": 824,
+          "below": 30,
+          "equal": 2,
+          "outside": false,
+          "complete_repair_count": 28,
+          "complete_repair_percentile": 73.21428571428571
+        },
+        "29": {
+          "n": 40,
+          "percentile": 27.5,
+          "central95": [
+            378.65,
+            599.1
+          ],
+          "min": 365,
+          "max": 603,
+          "below": 11,
+          "equal": 0,
+          "outside": false,
+          "complete_repair_count": 33,
+          "complete_repair_percentile": 15.151515151515152
+        }
+      },
+      "eye_fact": false,
+      "hints": {}
+    },
+    "trim_classes": {
+      "eye": 801,
+      "controls": {
+        "83": {
+          "n": 40,
+          "percentile": 38.75,
+          "central95": [
+            740.8,
+            875.025
+          ],
+          "min": 733,
+          "max": 876,
+          "below": 15,
+          "equal": 1,
+          "outside": false,
+          "complete_repair_count": 28,
+          "complete_repair_percentile": 41.07142857142857
+        },
+        "29": {
+          "n": 40,
+          "percentile": 86.25,
+          "central95": [
+            729.95,
+            829.2
+          ],
+          "min": 728,
+          "max": 837,
+          "below": 34,
+          "equal": 1,
+          "outside": false,
+          "complete_repair_count": 33,
+          "complete_repair_percentile": 96.96969696969697
+        }
+      },
+      "eye_fact": false,
+      "hints": {}
+    },
+    "glyph_flatness": {
+      "eye": 0.9981541438144013,
+      "controls": {
+        "83": {
+          "n": 40,
+          "percentile": 0.0,
+          "central95": [
+            0.9982601876995846,
+            0.9990378108684905
+          ],
+          "min": 0.9982040468191934,
+          "max": 0.9991426071785542,
+          "below": 0,
+          "equal": 0,
+          "outside": true
+        },
+        "29": {
+          "n": 40,
+          "percentile": 12.5,
+          "central95": [
+            0.9979012466032235,
+            0.9991887100179965
+          ],
+          "min": 0.9978916723767771,
+          "max": 0.9993744500110591,
+          "below": 5,
+          "equal": 0,
+          "outside": false
+        }
+      },
+      "eye_fact": true,
+      "hints": {}
+    }
+  },
+  "no_eye_decodes": true,
+  "fixed_S3_classes": 651,
+  "control_counts": {
+    "83": 40,
+    "29": 40
+  }
+}

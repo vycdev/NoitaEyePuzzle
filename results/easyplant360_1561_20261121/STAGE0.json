@@ -1,0 +1,39 @@
+{
+  "utc": "2026-11-21T14:20:25.579498+00:00",
+  "awake_seconds": 362.578,
+  "free_bytes": 130662400000,
+  "status": "PASS",
+  "plants": 20,
+  "rebuilt_cohorts": 5,
+  "all_exact_nine_message_roundtrips": true,
+  "inventory": {
+    "path": "results/easyplant360_1561_20261121/STAGE0_INVENTORY.json",
+    "bytes": 361133,
+    "sha256": "9efd9b011699c2b652972a61f29b48b6e4fabdde9783bf651d7d0b62cf541fc1"
+  },
+  "en1": {
+    "background": "SAT",
+    "trimmed": "UNSAT with planted key"
+  },
+  "check_timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/ep1561_run.py",
+      "planted-check"
+    ],
+    "started_utc": "2026-11-21T14:19:25.336770+00:00",
+    "budget_seconds": 120,
+    "awake_seconds": 60.236988,
+    "cpu_seconds": 56.651474,
+    "peak_rss_bytes": 1625948160,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "log": {
+      "path": "generated/ep1561/tmp/en1-fixed-key.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
