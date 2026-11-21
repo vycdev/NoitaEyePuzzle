@@ -1,0 +1,49 @@
+{
+  "utc": "2026-11-20T22:23:50.421410+00:00",
+  "awake_seconds": 1101.416076243273,
+  "remaining_seconds": 11498.583923756727,
+  "free_bytes": 151142400000,
+  "status": "SEALED",
+  "runs": {
+    "reproduction_cadical195_360_P1": {
+      "label": "360_P1",
+      "backend": "cadical195",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "budget_seconds": 600,
+        "spawned_utc": "2026-11-20T22:13:45.240034+00:00",
+        "free_bytes": 152780800000,
+        "awake_seconds": 596.7545254590223,
+        "wall_seconds": 596.7572400569916,
+        "peak_sampled_rss_bytes": 2082504704,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/reproduction_cadical195_360_P1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 400,
+      "first_certificate_seconds": 147.11907858401537,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/reproduction_cadical195_360_P1.jsonl",
+        "bytes": 2039170,
+        "sha256": "e47cec2407dcc1be3e5f89929e8e76381460b1d2ad43d05bf7423ef8e878a5a1"
+      },
+      "readable_pool": 1,
+      "C1_rule": "guarded R0",
+      "C1_pick_sha256": "6ab62d885280a60a49b0193073bc07643adca31cc3eb9d8574f0549bed8ddfdc",
+      "final_worker_state": {
+        "label": "360_P1",
+        "backend": "cadical195",
+        "status": "TEXT_LIMIT",
+        "cap": 400,
+        "certificates": 400,
+        "elapsed_seconds": 596.3181575839408,
+        "peak_rss_bytes": 2082504704
+      }
+    }
+  }
+}

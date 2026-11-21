@@ -1,0 +1,836 @@
+{
+  "utc": "2026-11-21T00:56:45.342253+00:00",
+  "awake_seconds": 10276.296718576225,
+  "remaining_seconds": 2323.7032814237755,
+  "free_bytes": 151142400000,
+  "status": "FAIL",
+  "backends": {
+    "kissat404": {
+      "rescued": [],
+      "best_misses": {
+        "391_EN0": 760,
+        "400_EN1": null,
+        "360_P3": 769
+      },
+      "wrong_picks": 0,
+      "hits": {
+        "360_P1": {
+          "first_seconds": 145.13857483305037,
+          "E_plus_P_seconds": 114.09651570802089,
+          "speedup": 0.7861212350973098,
+          "C1_correct": 1027,
+          "kept": true
+        },
+        "400_EN0": {
+          "first_seconds": 251.42833575000986,
+          "E_plus_P_seconds": 119.31518887507264,
+          "speedup": 0.47454949148494274,
+          "C1_correct": null,
+          "kept": false
+        }
+      },
+      "shuffle_silent": true,
+      "passes": false,
+      "speed_lead": false,
+      "control_panel_completed": true
+    },
+    "maplechrono": {
+      "rescued": [],
+      "best_misses": {
+        "391_EN0": 798,
+        "400_EN1": null,
+        "360_P3": 800
+      },
+      "wrong_picks": 0,
+      "hits": {
+        "360_P1": {
+          "first_seconds": 577.178068291978,
+          "E_plus_P_seconds": 114.09651570802089,
+          "speedup": 0.19767992232563955,
+          "C1_correct": 1027,
+          "kept": true
+        },
+        "400_EN0": {
+          "first_seconds": 286.7987638749182,
+          "E_plus_P_seconds": 119.31518887507264,
+          "speedup": 0.41602406950090504,
+          "C1_correct": 1027,
+          "kept": true
+        }
+      },
+      "shuffle_silent": true,
+      "passes": false,
+      "speed_lead": false,
+      "control_panel_completed": true
+    },
+    "glucose42": {
+      "rescued": [],
+      "best_misses": {
+        "391_EN0": 856,
+        "400_EN1": null,
+        "360_P3": 802
+      },
+      "wrong_picks": 0,
+      "hits": {
+        "360_P1": {
+          "first_seconds": 486.7266657500295,
+          "E_plus_P_seconds": 114.09651570802089,
+          "speedup": 0.23441599512983735,
+          "C1_correct": 1027,
+          "kept": true
+        },
+        "400_EN0": {
+          "first_seconds": 165.71509695902932,
+          "E_plus_P_seconds": 119.31518887507264,
+          "speedup": 0.7200019253802301,
+          "C1_correct": 1027,
+          "kept": true
+        }
+      },
+      "shuffle_silent": true,
+      "passes": false,
+      "speed_lead": false,
+      "control_panel_completed": true
+    }
+  },
+  "runs": {
+    "main_kissat404_391_EN0": {
+      "label": "391_EN0",
+      "backend": "kissat404",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-20T22:43:53.591394+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.427775792079,
+        "wall_seconds": 1200.4325821399689,
+        "peak_sampled_rss_bytes": 1597718528,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_kissat404_391_EN0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 2,
+      "first_certificate_seconds": 542.2278213340323,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_kissat404_391_EN0.jsonl",
+        "bytes": 10220,
+        "sha256": "794196ec7e72fcc2bf4bb30d03c8ee2767e79b11e4e494529c33806790e0a4c7"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "391_EN0",
+        "backend": "kissat404",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 760,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_maplechrono_391_EN0": {
+      "label": "391_EN0",
+      "backend": "maplechrono",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-20T22:43:53.601560+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.4542962500127,
+        "wall_seconds": 1200.459102153778,
+        "peak_sampled_rss_bytes": 470695936,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_maplechrono_391_EN0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 3,
+      "first_certificate_seconds": 800.645129499957,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_maplechrono_391_EN0.jsonl",
+        "bytes": 15324,
+        "sha256": "e6bca80669bf97e979f9f74e9b4b2acf966cc14645f6ef8bf7ef08e20c0e8200"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "391_EN0",
+        "backend": "maplechrono",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 798,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_glucose42_391_EN0": {
+      "label": "391_EN0",
+      "backend": "glucose42",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-20T23:03:54.062543+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.622377416934,
+        "wall_seconds": 1200.6275548934937,
+        "peak_sampled_rss_bytes": 428015616,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_glucose42_391_EN0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 11,
+      "first_certificate_seconds": 773.6577384589473,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_glucose42_391_EN0.jsonl",
+        "bytes": 56226,
+        "sha256": "2aca894e4b37628dd0b2ec02ab9358076033f4e5a9c552abcd7313e582e301a8"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "391_EN0",
+        "backend": "glucose42",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 856,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_kissat404_400_EN1": {
+      "label": "400_EN1",
+      "backend": "kissat404",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-20T23:03:54.078112+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.6410756669939,
+        "wall_seconds": 1200.6462528705597,
+        "peak_sampled_rss_bytes": 871104512,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_kissat404_400_EN1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": null,
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "400_EN1",
+        "backend": "kissat404",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": null,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_maplechrono_400_EN1": {
+      "label": "400_EN1",
+      "backend": "maplechrono",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-20T23:23:54.730508+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.2868819159921,
+        "wall_seconds": 1200.292191028595,
+        "peak_sampled_rss_bytes": 464338944,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_maplechrono_400_EN1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": null,
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "400_EN1",
+        "backend": "maplechrono",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": null,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_glucose42_400_EN1": {
+      "label": "400_EN1",
+      "backend": "glucose42",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-20T23:23:55.437493+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.3179935839726,
+        "wall_seconds": 1200.3233008384705,
+        "peak_sampled_rss_bytes": 437895168,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_glucose42_400_EN1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": null,
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "400_EN1",
+        "backend": "glucose42",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": null,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_kissat404_360_P3": {
+      "label": "360_P3",
+      "backend": "kissat404",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-20T23:43:55.030571+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.103270541993,
+        "wall_seconds": 1200.1095778942108,
+        "peak_sampled_rss_bytes": 1983414272,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_kissat404_360_P3.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 2,
+      "first_certificate_seconds": 462.19449758389965,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_kissat404_360_P3.jsonl",
+        "bytes": 10270,
+        "sha256": "24bf995f18642a38464f376772e4528cfcaa264bfdcbd87aa78f577c8525ba72"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "360_P3",
+        "backend": "kissat404",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 769,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_maplechrono_360_P3": {
+      "label": "360_P3",
+      "backend": "maplechrono",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-20T23:43:55.765557+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.6961661670357,
+        "wall_seconds": 1200.7024760246277,
+        "peak_sampled_rss_bytes": 523124736,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_maplechrono_360_P3.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 2,
+      "first_certificate_seconds": 829.0668460000306,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_maplechrono_360_P3.jsonl",
+        "bytes": 10238,
+        "sha256": "23c8f69ba086cdded276c954a5855643f40973baaf64bf037a197d39ae277805"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "360_P3",
+        "backend": "maplechrono",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 800,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_glucose42_360_P3": {
+      "label": "360_P3",
+      "backend": "glucose42",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-21T00:03:55.145997+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 1200.2393334170338,
+        "wall_seconds": 1200.2435657978058,
+        "peak_sampled_rss_bytes": 412434432,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_glucose42_360_P3.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 5,
+      "first_certificate_seconds": 282.4951930830721,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_glucose42_360_P3.jsonl",
+        "bytes": 25645,
+        "sha256": "940327e560886448e9505952aa5a75b4a982cedba03489c6e5017510f3273561"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "360_P3",
+        "backend": "glucose42",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 802,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_kissat404_360_P1": {
+      "label": "360_P1",
+      "backend": "kissat404",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 600,
+        "spawned_utc": "2026-11-21T00:03:56.469417+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 600.1318637500517,
+        "wall_seconds": 600.1346092224121,
+        "peak_sampled_rss_bytes": 1897119744,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_kissat404_360_P1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 3,
+      "first_certificate_seconds": 145.13857483305037,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_kissat404_360_P1.jsonl",
+        "bytes": 15287,
+        "sha256": "370c2b1ec5ee621207ecc8a014e4ef30434da3a7a4dcca1c0cd16976a05a321e"
+      },
+      "readable_pool": 1,
+      "C1_rule": "guarded R0",
+      "C1_pick_sha256": "6ab62d885280a60a49b0193073bc07643adca31cc3eb9d8574f0549bed8ddfdc",
+      "final_worker_state": {
+        "label": "360_P1",
+        "backend": "kissat404",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 1027,
+      "C1_correct": 1027,
+      "C1_residual_positions": [],
+      "wrong_pick": false
+    },
+    "main_maplechrono_360_P1": {
+      "label": "360_P1",
+      "backend": "maplechrono",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 600,
+        "spawned_utc": "2026-11-21T00:13:56.963587+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 600.5862818340538,
+        "wall_seconds": 600.5877718925476,
+        "peak_sampled_rss_bytes": 540295168,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_maplechrono_360_P1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 1,
+      "first_certificate_seconds": 577.178068291978,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_maplechrono_360_P1.jsonl",
+        "bytes": 5096,
+        "sha256": "bd776cdd07399ed2d8e270e384c1ec9bac76b88e942ea63b4cb69f477a441251"
+      },
+      "readable_pool": 1,
+      "C1_rule": "R2",
+      "C1_pick_sha256": "6ab62d885280a60a49b0193073bc07643adca31cc3eb9d8574f0549bed8ddfdc",
+      "final_worker_state": {
+        "label": "360_P1",
+        "backend": "maplechrono",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 1027,
+      "C1_correct": 1027,
+      "C1_residual_positions": [],
+      "wrong_pick": false
+    },
+    "main_glucose42_360_P1": {
+      "label": "360_P1",
+      "backend": "glucose42",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 600,
+        "spawned_utc": "2026-11-21T00:23:55.406194+00:00",
+        "free_bytes": 151552000000,
+        "awake_seconds": 600.4655937909847,
+        "wall_seconds": 600.4681808948517,
+        "peak_sampled_rss_bytes": 448823296,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_glucose42_360_P1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 78,
+      "first_certificate_seconds": 486.7266657500295,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_glucose42_360_P1.jsonl",
+        "bytes": 397504,
+        "sha256": "a513ef4371e7c42306fd6a0cd24e951da59733b6c04f83840e9baf200bd05ad0"
+      },
+      "readable_pool": 1,
+      "C1_rule": "guarded R0",
+      "C1_pick_sha256": "6ab62d885280a60a49b0193073bc07643adca31cc3eb9d8574f0549bed8ddfdc",
+      "final_worker_state": {
+        "label": "360_P1",
+        "backend": "glucose42",
+        "status": "CAPPED",
+        "cap": 400,
+        "certificates": 78,
+        "elapsed_seconds": 600.3068544580601,
+        "peak_rss_bytes": 449560576
+      },
+      "best_correct": 1027,
+      "C1_correct": 1027,
+      "C1_residual_positions": [],
+      "wrong_pick": false
+    },
+    "main_kissat404_400_EN0": {
+      "label": "400_EN0",
+      "backend": "kissat404",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 600,
+        "spawned_utc": "2026-11-21T00:23:57.576968+00:00",
+        "free_bytes": 151552000000,
+        "awake_seconds": 600.0700744589558,
+        "wall_seconds": 600.0726578235626,
+        "peak_sampled_rss_bytes": 1355595776,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_kissat404_400_EN0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 2,
+      "first_certificate_seconds": 251.42833575000986,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_kissat404_400_EN0.jsonl",
+        "bytes": 10171,
+        "sha256": "d5dd7fe24e27afb10e6d96491d3e5f3942b5742178ca9471c5bd77ffdd7a0320"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "400_EN0",
+        "backend": "kissat404",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 958,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false
+    },
+    "main_maplechrono_400_EN0": {
+      "label": "400_EN0",
+      "backend": "maplechrono",
+      "status": "CAPPED",
+      "timing": {
+        "budget_seconds": 600,
+        "spawned_utc": "2026-11-21T00:33:55.878455+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 600.273975249962,
+        "wall_seconds": 600.2793381214142,
+        "peak_sampled_rss_bytes": 607862784,
+        "watchdog": "time",
+        "returncode": -9,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_maplechrono_400_EN0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 218,
+      "first_certificate_seconds": 286.7987638749182,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_maplechrono_400_EN0.jsonl",
+        "bytes": 1107621,
+        "sha256": "80e502430fe34beacb664402694e99d8b58fabe372e941af53af9c4ed7e86fc0"
+      },
+      "readable_pool": 1,
+      "C1_rule": "guarded R0",
+      "C1_pick_sha256": "323ef96f81cc16981831fdbb5fe0947a4ef40bc97b0bab83b0c7feff75de94a5",
+      "final_worker_state": {
+        "label": "400_EN0",
+        "backend": "maplechrono",
+        "status": "SEARCHING",
+        "cap": 400
+      },
+      "best_correct": 1027,
+      "C1_correct": 1027,
+      "C1_residual_positions": [],
+      "wrong_pick": false
+    },
+    "main_glucose42_400_EN0": {
+      "label": "400_EN0",
+      "backend": "glucose42",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "budget_seconds": 600,
+        "spawned_utc": "2026-11-21T00:33:57.642253+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 569.234348375001,
+        "wall_seconds": 569.2395598888397,
+        "peak_sampled_rss_bytes": 494321664,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_glucose42_400_EN0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 400,
+      "first_certificate_seconds": 165.71509695902932,
+      "certificate_file": {
+        "path": "generated/sp1534/certificates/main_glucose42_400_EN0.jsonl",
+        "bytes": 2032557,
+        "sha256": "76c3f47629a46622c59e1aff7f4d047d7acbb87a7bb35fcfa43cec9227bf2e83"
+      },
+      "readable_pool": 1,
+      "C1_rule": "guarded R0",
+      "C1_pick_sha256": "323ef96f81cc16981831fdbb5fe0947a4ef40bc97b0bab83b0c7feff75de94a5",
+      "final_worker_state": {
+        "label": "400_EN0",
+        "backend": "glucose42",
+        "status": "TEXT_LIMIT",
+        "cap": 400,
+        "certificates": 400,
+        "elapsed_seconds": 568.6853182920022,
+        "peak_rss_bytes": 494813184
+      },
+      "best_correct": 1027,
+      "C1_correct": 1027,
+      "C1_residual_positions": [],
+      "wrong_pick": false
+    },
+    "main_kissat404_360_shuffle": {
+      "label": "360_shuffle",
+      "backend": "kissat404",
+      "status": "UNSAT",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-21T00:43:26.888370+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 359.68373054196127,
+        "wall_seconds": 359.6854918003082,
+        "peak_sampled_rss_bytes": 1102741504,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_kissat404_360_shuffle.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": null,
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "360_shuffle",
+        "backend": "kissat404",
+        "status": "UNSAT",
+        "cap": 400,
+        "certificates": 0,
+        "elapsed_seconds": 358.92540099995676,
+        "peak_rss_bytes": 1102856192
+      },
+      "best_correct": null,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false,
+      "silent": true
+    },
+    "main_maplechrono_360_shuffle": {
+      "label": "360_shuffle",
+      "backend": "maplechrono",
+      "status": "UNSAT",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-21T00:43:56.159415+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 732.6437995000742,
+        "wall_seconds": 732.6453068256378,
+        "peak_sampled_rss_bytes": 447922176,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_maplechrono_360_shuffle.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": null,
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "360_shuffle",
+        "backend": "maplechrono",
+        "status": "UNSAT",
+        "cap": 400,
+        "certificates": 0,
+        "elapsed_seconds": 731.9636329590576,
+        "peak_rss_bytes": 448036864
+      },
+      "best_correct": null,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false,
+      "silent": true
+    },
+    "main_glucose42_360_shuffle": {
+      "label": "360_shuffle",
+      "backend": "glucose42",
+      "status": "UNSAT",
+      "timing": {
+        "budget_seconds": 1200,
+        "spawned_utc": "2026-11-21T00:49:26.577672+00:00",
+        "free_bytes": 151142400000,
+        "awake_seconds": 334.2598539580358,
+        "wall_seconds": 334.25946283340454,
+        "peak_sampled_rss_bytes": 404045824,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/sp1534/tmp/main_glucose42_360_shuffle.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": null,
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "final_worker_state": {
+        "label": "360_shuffle",
+        "backend": "glucose42",
+        "status": "UNSAT",
+        "cap": 400,
+        "certificates": 0,
+        "elapsed_seconds": 333.4460261660861,
+        "peak_rss_bytes": 404062208
+      },
+      "best_correct": null,
+      "C1_correct": null,
+      "C1_residual_positions": null,
+      "wrong_pick": false,
+      "silent": true
+    }
+  },
+  "dropped": [],
+  "worker_status_counts": {
+    "CAPPED": 14,
+    "TEXT_LIMIT": 1,
+    "UNSAT": 3
+  }
+}
