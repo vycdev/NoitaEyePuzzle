@@ -1,0 +1,57 @@
+{
+  "utc": "2026-11-21T11:19:31.348639+00:00",
+  "awake_seconds": 166.348,
+  "remaining_seconds": 12433.652,
+  "free_bytes": 136806400000,
+  "status": "PASS",
+  "dev": {
+    "en0": {
+      "wrong": 8,
+      "direct": 6,
+      "edge_le3": 6,
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/en0-360.blind.json",
+        "bytes": 236733,
+        "sha256": "30da439b9e533c6559e8741b28b7f6e7875034465e7364b1bd25da429ca6b130"
+      }
+    },
+    "en1": {
+      "wrong": 63,
+      "direct": 9,
+      "edge_le3": 8,
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/en1-360.blind.json",
+        "bytes": 50302,
+        "sha256": "80f4fd6606dcf9a7670016d816984e9609814f9d2566bc57cef5e0cf7f75f055"
+      }
+    },
+    "fi1": {
+      "wrong": 17,
+      "direct": 12,
+      "edge_le3": 12,
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/fi1-360.blind.json",
+        "bytes": 73896,
+        "sha256": "2c6f798b7c4dc887bb27f819b483c821a494dee5d64348a305a4f5b7f4f5eedf"
+      }
+    },
+    "fi0": {
+      "wrong": 11,
+      "direct": 8,
+      "edge_le3": 8,
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/fi0-360.blind.json",
+        "bytes": 202914,
+        "sha256": "4881496e74692476fcf4b430a43fab43edb39986fb9432a77e51b4a8c3089012"
+      }
+    }
+  },
+  "direct_wrong": 35,
+  "edge_le3": 34,
+  "known_key_roundtrip": {
+    "plant": "en0",
+    "exact_messages": 9,
+    "characters": 1027,
+    "independent_push_encryption": true
+  }
+}
