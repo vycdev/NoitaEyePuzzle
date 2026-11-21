@@ -1,0 +1,166 @@
+{
+  "arm": {
+    "early_tail": false,
+    "engine_stop_margin_seconds": 0.8,
+    "max_texts": 400,
+    "name": "E+P",
+    "root_seconds": 7200,
+    "seed": 1409,
+    "selector": "C1",
+    "shuffle_seconds": 4200
+  },
+  "batches": [
+    [
+      "en0-tied",
+      "en0-untied"
+    ],
+    [
+      "en1-tied",
+      "en1-untied"
+    ],
+    [
+      "fi0-tied",
+      "fi0-untied"
+    ],
+    [
+      "fi1-tied",
+      "fi1-untied"
+    ],
+    [
+      "en0-shuffle",
+      "en1-shuffle"
+    ],
+    [
+      "fi0-shuffle",
+      "fi1-shuffle"
+    ]
+  ],
+  "blind_repair_seeds": {
+    "en0": 1565000,
+    "en0-shuffle": 1565004,
+    "en1": 1565001,
+    "en1-shuffle": 1565005,
+    "fi0": 1565002,
+    "fi0-shuffle": 1565006,
+    "fi1": 1565003,
+    "fi1-shuffle": 1565007
+  },
+  "checks": {
+    "admissibility": "One preregistered draw per root, without redraws or tie edits",
+    "common_tied_shuffles": true,
+    "paired": "TIES-HELP or TIES-HURT for a one-arm hit; EVEN for equal hits; also tally pairs",
+    "primary": "BLIND360",
+    "secondary": "UNTIED360",
+    "stage1": "Each planted key must be SAT in both formulas with exactly nine replays"
+  },
+  "framing": {
+    "alphabet": 27,
+    "branches": 940,
+    "cards": 29,
+    "law": "L1249",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "null": "1554 within-body suffix shuffle, preserving the nominal mask and fixed background",
+    "prefix_lengths": [
+      34,
+      36,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "readers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "source": "1554 P projected prose with one uniform 1310 S3 branch",
+    "ties": "Ciphertext-only 1558 deterministic minimum and up to 5000 listed repairs; 1554 closure intersection with distance >4 in every direct support",
+    "windows": 18
+  },
+  "generator": {
+    "bytes": 15291,
+    "path": "scripts/bg1565_prepare.py",
+    "sha256": "42b1eef2b9315146acba8f20a6a6b18f56d5346b51085c4d6f38e23736595437"
+  },
+  "pins": {
+    "bytes": 29585,
+    "path": "results/blindgate360_1565_20261121/PINS.json",
+    "sha256": "1547f43b83617559a2219d793552db8c8ceffeb6beffdd46f7146ef3cfce5121"
+  },
+  "rule": {
+    "messages": 9,
+    "min_correct": 1007,
+    "readability_fourgram_floor": -2.46,
+    "required_hits": 3,
+    "roots": 4,
+    "shuffle_picks": 0,
+    "shuffle_readable": 0,
+    "total": 1027,
+    "wrong_picks": 0
+  },
+  "search_code": [
+    {
+      "bytes": 978,
+      "path": "scripts/bg1565_worker.py",
+      "sha256": "45b845d8dddc58f09ea631f500fe791a2297ed7b9049b96973f3efcba59f5534"
+    },
+    {
+      "bytes": 16273,
+      "path": "scripts/bg1565_job.py",
+      "sha256": "9c2b7c651b8699053a969f98009797f7d019dd259b8e00e0d313a8d2d89c9ced"
+    },
+    {
+      "bytes": 7195,
+      "path": "scripts/bg1565_grade.py",
+      "sha256": "55204c87eb2e924dd78a9141afd8c30aebcfdfd8fc71d409df7f91b1387daf9a"
+    }
+  ],
+  "seeds_sha256": "a6266dd2cb0543d8b9caf2f88e37b3d8941b2711fe364386d71a91e9e95faf78",
+  "sources": {
+    "bytes": 351750,
+    "path": "results/blindgate360_1565_20261121/SOURCE_RESERVATION.json",
+    "sha256": "96c759c6c7039fbd076501f085058c60be3f970340f3e9fcb0bf49dcc57ca2be"
+  },
+  "timing_thresholds_awake": [
+    1200,
+    3600,
+    7200
+  ]
+}

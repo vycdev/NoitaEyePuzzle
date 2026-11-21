@@ -1,0 +1,136 @@
+{
+  "awake_seconds": 187.946,
+  "builds": {
+    "detect": {
+      "binary": {
+        "bytes": 33552,
+        "path": "generated/bg1565/replay/generated/tk1310/detect.dylib",
+        "sha256": "3e33580c2baa992d9c2ea35194330a4fd7272db1cedaebac2773b66583bc04c5"
+      },
+      "timing": {
+        "awake_seconds": 1.507176,
+        "budget_seconds": 90,
+        "cpu_seconds": 1.3274169999999998,
+        "free_bytes_before": 129843200000,
+        "launched_utc": "2026-11-21T16:24:24.642675+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/bg1565/tmp/build-detect.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 92651520,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    "oracle": {
+      "binary": {
+        "bytes": 125040,
+        "path": "generated/bg1565/replay/generated/tk1310/oracle.dylib",
+        "sha256": "165b5cd4a188d00428a4eebb5e29c8e55b25a2caf88012dd84f294ad8b7358b1"
+      },
+      "timing": {
+        "awake_seconds": 5.526616,
+        "budget_seconds": 90,
+        "cpu_seconds": 5.4543040000000005,
+        "free_bytes_before": 129843200000,
+        "launched_utc": "2026-11-21T16:24:26.152181+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/bg1565/tmp/build-oracle.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 150274048,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    }
+  },
+  "free_bytes": 129843200000,
+  "known_key": {
+    "exact_characters": 1027,
+    "exact_messages": 9,
+    "failed_messages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "legal_altered_row": 14,
+    "packet": {
+      "bytes": 13925,
+      "path": "generated/cr1558/inputs/en0.txt",
+      "sha256": "d0144d7cc8cbe52732263ab9ad5acd04cc6b7d9aca62ab5c33c3782bed144905"
+    }
+  },
+  "opened_replay": {
+    "ciphertext_sha256": "c3f45266ecfa59ca213f2fcf4a739baa2419260df95b036b156a6459f47a937c",
+    "conflicts": 30,
+    "pipeline": {
+      "alternatives": 54,
+      "alternatives_sha256": "3f662210838020e227f15985a7f8c706f9e1a596d964de202ae277cb8a7be9d2",
+      "blind_sha256": "949db240ddcd75f28a2c8d463342b1d5d3532957f76a8cf91aaa44c71a1aa273",
+      "enumeration": "COMPLETE",
+      "enumeration_capped": false,
+      "lower": 1,
+      "minimum": 1,
+      "random_edits": [
+        [
+          2,
+          58
+        ]
+      ],
+      "selected_edits": [
+        [
+          1,
+          30
+        ]
+      ],
+      "selected_native_check": true,
+      "status": "EXACT_MINIMUM",
+      "windows": 12
+    },
+    "repair": {
+      "bytes": 53856,
+      "path": "generated/bg1565/stage0/opened-1560-en0-repair.json",
+      "sha256": "b257a489225917bc309fa8915a6ccccda54f57ac74c7fdd7fe025bd7afc2ac35"
+    },
+    "ties": {
+      "bytes": 17249,
+      "path": "generated/bg1565/stage0/opened-1560-en0-trim4.json",
+      "sha256": "686f9299e828ea7ecda748ea9fb5a2fe63b2eb986323ee6076158757447b40bc"
+    },
+    "timing": {
+      "awake_seconds": 7.986259,
+      "budget_seconds": 600,
+      "cpu_seconds": 7.170802,
+      "free_bytes_before": 129843200000,
+      "launched_utc": "2026-11-21T16:24:31.699144+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/bg1565/tmp/opened-1560-en0-blind.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 182943744,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    }
+  },
+  "pairs": 426,
+  "pins": {
+    "bytes": 29585,
+    "path": "results/blindgate360_1565_20261121/PINS.json",
+    "sha256": "1547f43b83617559a2219d793552db8c8ceffeb6beffdd46f7146ef3cfce5121"
+  },
+  "remaining_seconds": 10612.054,
+  "status": "PASS",
+  "utc": "2026-11-21T16:24:39.946759+00:00"
+}
