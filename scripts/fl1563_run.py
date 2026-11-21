@@ -13,7 +13,7 @@ from scipy import stats
 
 from fl1563_models import (
     ARMS, CARDS, GEOMETRY, GEOMETRY_CODE, HISTORICAL, LANGS, READERS, REPAIRS,
-    SCRIPTS, SOURCE_AUDITS, WIDTH, Sources, flatness, histograms, key_builders,
+    REDRAW_STRIDE, SCRIPTS, SOURCE_AUDITS, WIDTH, Sources, flatness, histograms, key_builders,
     opening, roundtrip,
 )
 from gr1563_runtime import FLAT, ROOT, START, WORK, check, checkpoint, load, pin
@@ -70,29 +70,44 @@ def stage_b0():
         assert np.array_equal(counts, renamed[:, permutation])
         checks.append(dict(arm=arm_label(arm), law=law, messages=len(cipher),
                            characters=int(counts[PRIMARY].sum()), relabel_exact=True))
+    redraws_before = sources.edit_redraws
+    forced = []
+    for a, i, branch in ((4, 38, 304), (12, 25, 646)):
+        arm = ARMS[a]
+        cipher, plain, q, moves, _ = draw(sources, builders, arm, "fi", "pilot", i)
+        assert sources.branch == branch
+        roundtrip(plain, cipher, q, moves, READERS[arm[1]])
+        forced.append(dict(arm=arm_label(arm), language="fi", draw=i, branch=branch))
+    assert sources.edit_redraws - redraws_before == len(forced)
+    assert len(sources.coedited_branches) == 30
     checkpoint(FLAT, "B0", status="PASS", exact_historical_controls=historical, controls=checks,
+               repaired_edit_guard_checks=forced, directly_coedited_branches=len(sources.coedited_branches),
                builder_pins=pins, mask_sizes=[sum(sources.lengths), len(sources.openings), len(sources.dedup)])
 
 
 def stage_b1():
     checkpoint(FLAT, "B1_START", status="RUNNING")
     assert load(FLAT / "B0.json")["status"] == "PASS"
-    assert not PROTOCOL.exists()
+    original = load(FLAT / "B2_ABORTED.json")
+    assert pin(PROTOCOL) == original["prior_protocol"]
     sources = Sources()
     _, builder_pins = key_builders()
     paths = [SCRIPTS / name for name in (*GEOMETRY_CODE, "fl1563_models.py",
                                          "fl1563_run.py", "gr1563_runtime.py")]
     pins = [pin(path) for path in [*paths, GEOMETRY, REPAIRS, WIDTH, *SOURCE_AUDITS,
                                    HISTORICAL / "STAGE4_CONTROLS_83.json",
-                                   HISTORICAL / "STAGE0_INVENTORY.json", FLAT / "B0.json"]]
+                                   HISTORICAL / "STAGE0_INVENTORY.json", FLAT / "B0.json",
+                                   FLAT / "B2_ABORTED.json"]]
     family = len(ARMS) * len(LANGS)
     checkpoint(FLAT, "PROTOCOL", status="FROZEN", start=load(START), cards=CARDS,
                lengths=sources.lengths, openings=sources.geometry["opening_pairs"],
                windows=sources.layout["windows"], readers=READERS, arms=ARMS, languages=LANGS,
+               supersedes=original["prior_protocol"], original_freeze_commit=original["published_commit"],
                works=list(sources.books.values()), dependencies=pins + builder_pins,
                source=dict(geometry="1561 exact 1279 P + 18 full-copy projections and uniform ordered 940 S3 repair branch",
                            independent="1279 P tree source through shared openings, independent prose suffixes, no copy projection or repair edits",
-                           sampling="Uniform with replacement over six audited opened works per language, independent streams per arm/language/phase"),
+                           sampling="Uniform with replacement over six audited opened works per language, independent streams per arm/language/phase",
+                           edit_guard=f"Only when both edited cells of a direct edge draw equal replacements, retry the two replacement draws using the original edit seed plus attempt*{REDRAW_STRIDE}. Keep the same work, prose, branch and key."),
                seeds=dict(phase_ids=PHASES, offsets={"source": 0, "repair": 1, "key": 2, "work": 3},
                           draw_seed="156300000000 + phase_id*10000000 + arm_index*100000 + language_index*10000 + draw_index*4",
                           digit=DIGIT_SEED),
@@ -143,7 +158,7 @@ def collect(phase, n):
         print(phase, arm_label(arm), flush=True)
     assert np.all(counts.sum(axis=-1) == [sum(sources.lengths), len(sources.openings), len(sources.dedup)])
     assert all(len(np.unique(values)) >= 3 for arm in books for values in arm)
-    return counts, books
+    return counts, books, sources.edit_redraws
 
 
 def scores(counts):
@@ -159,7 +174,7 @@ def save_counts(phase, counts, books):
 def stage_b2(commit):
     protocol = verify_frozen()
     begin = checkpoint(FLAT, "B2_START", status="RUNNING", protocol=pin(PROTOCOL), pushed_at=commit)
-    counts, books = collect("pilot", protocol["counts"]["draws"]["pilot"])
+    counts, books, edit_redraws = collect("pilot", protocol["counts"]["draws"]["pilot"])
     full = scores(counts)[..., PRIMARY]
     rows = []
     for i, j in combinations(range(len(ARMS)), 2):
@@ -171,7 +186,8 @@ def stage_b2(commit):
     planted = [r for r in rows if r["a"].startswith("L1249/") and r["b"] == r["a"].replace("L1249", "C0nd")]
     seconds = check()["awake_seconds"] - begin["awake_seconds"]
     checkpoint(FLAT, "B2", status="POWER-PASS" if separate else "FLAT-UNPOWERED", counts=save_counts("pilot", counts, books),
-               total_draws=int(np.prod(full.shape)), comparisons=rows, bilingual=len(separate),
+               total_draws=int(np.prod(full.shape)), edit_pair_redraws=edit_redraws,
+               comparisons=rows, bilingual=len(separate),
                strongest=min(rows, key=lambda r: max(r["MW_p"].values())), planted_contrasts=planted,
                measured_awake_seconds=seconds, estimated_main_awake_seconds=seconds * 10)
 
@@ -191,7 +207,7 @@ def stage_b3():
     if now + pilot["estimated_main_awake_seconds"] + 600 >= protocol["limits"]["awake_seconds"]:
         main_n = draw_plan["minimum_main"]
     checkpoint(FLAT, "B3_START", status="RUNNING", draws_per_arm_language=main_n)
-    counts, books = collect("main", main_n)
+    counts, books, edit_redraws = collect("main", main_n)
     per_draw = FLAT / "MAIN_SCORES.csv"
     with per_draw.open("w", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
@@ -206,7 +222,7 @@ def stage_b3():
         for l, lang in enumerate(LANGS)} for a, arm in enumerate(ARMS)}
     checkpoint(FLAT, "B3", status="COMPLETE", counts=save_counts("main", counts, books),
                compact_scores=pin(per_draw), intervals=rows, total_draws=len(ARMS) * len(LANGS) * main_n,
-               draws_per_arm_language=main_n)
+               draws_per_arm_language=main_n, edit_pair_redraws=edit_redraws)
 
 
 def holm(probabilities):

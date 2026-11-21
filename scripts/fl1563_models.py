@@ -5,6 +5,7 @@ from itertools import chain, product
 from pathlib import Path
 import random
 import re
+from types import SimpleNamespace
 import unicodedata
 
 import numpy as np
@@ -33,6 +34,8 @@ LANGS = ("en", "fi")
 ARMS = list(product(LAWS, READERS, TEXTS))
 COHORTS = ("1544", "1554", "1558")
 TAGS = ("en0", "en1", "fi1", "fi0")
+EDIT_SEED_OFFSET = 3 * 10**12  # Exact eg1279_generator offset.
+REDRAW_STRIDE = 10**13
 
 BUILDERS = {
     "ws1262_common.py": {"key"},
@@ -107,6 +110,12 @@ class Sources:
         self.recipe = recipe()
         self.layout = self.geometry["S3"]
         self.copy_edges = list(direct_supports(self.layout["windows"]))
+        direct_edges = set(self.copy_edges)
+        self.coedited_branches = {i for i, pair in enumerate(self.branches)
+                                  if tuple(sorted(map(tuple, pair))) in direct_edges}
+        self.edit_seed = None
+        self.edit_redraws = 0
+        self.recipe["random"] = SimpleNamespace(Random=self.source_random)
         self.branch = None
         self.recipe["geometry"] = self.current_geometry
         self.books = bibliography()
@@ -122,6 +131,19 @@ class Sources:
         kept = [p for p in self.copy_edges if not holes.intersection(p)]
         return dict(self.geometry, S3=dict(self.layout, edit_cells=edits,
                                            retained_copy_equalities=kept))
+
+    def source_random(self, seed):
+        if seed == self.edit_seed and self.branch in self.coedited_branches:
+            # The two cells have the same projected letter. The generator
+            # maps distinct draws in 0..25 to distinct replacement letters.
+            for attempt in range(100):
+                alternate = seed + attempt * REDRAW_STRIDE
+                probe = random.Random(alternate)
+                if probe.randrange(ALPHABET - 1) != probe.randrange(ALPHABET - 1):
+                    self.edit_redraws += attempt
+                    return random.Random(alternate)
+            raise RuntimeError("No unequal replacement pair after 100 proposals")
+        return random.Random(seed)
 
     def masks(self):
         opening_edges = [((i, t), (j, t)) for i, j, length in self.geometry["opening_pairs"]
@@ -141,6 +163,7 @@ class Sources:
             text, _ = self.recipe["tree_source"](corpus, seed, "P")
             return text
         self.branch = random.Random(branch_seed).randrange(len(self.branches))
+        self.edit_seed = seed + EDIT_SEED_OFFSET
         text, _ = self.recipe["source"](corpus, seed, "P")
         return text
 

@@ -101,7 +101,7 @@
       "independent"
     ]
   ],
-  "awake_seconds": 490.411,
+  "awake_seconds": 633.976,
   "b4": {
     "access": "Count only once at B4; same public body values as fact 66; no key or decoder.",
     "comparison": "Select smallest absolute distance from full Eye flatness to median main full flatness pooled equally over EN and FI; fixed arm order breaks ties. Report per-glyph observed minus mean counts and flatness before/after each mask.",
@@ -175,14 +175,14 @@
       "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
     },
     {
-      "bytes": 9333,
+      "bytes": 10555,
       "path": "scripts/fl1563_models.py",
-      "sha256": "4bcec47d767733e96dade29e21be3feecaa6fa258b7b2d9f054b8f042fce960d"
+      "sha256": "55362d2cf31341b412389ac5e217a177afd03d273a7e2b82507669dd08720f91"
     },
     {
-      "bytes": 18375,
+      "bytes": 19627,
       "path": "scripts/fl1563_run.py",
-      "sha256": "91a79ca453791591d4f1044374f87776cf4aaa2f169880192999c78a2e68ab0e"
+      "sha256": "f80fff00131d503e9496d90995d3cb28d9910989f872f6c7a3e252ab33f5d50c"
     },
     {
       "bytes": 1766,
@@ -230,9 +230,14 @@
       "sha256": "9efd9b011699c2b652972a61f29b48b6e4fabdde9783bf651d7d0b62cf541fc1"
     },
     {
-      "bytes": 4295,
+      "bytes": 4589,
       "path": "results/flatlaw_1563_20261121/B0.json",
-      "sha256": "a6c1e4403526afcf676f842c6fa70df85d4366487e0f22a29798d661b3e266e2"
+      "sha256": "ef0108f29d2fa1a342eff4f127f2132c01b5faf303f02b0b82970780c2fe9802"
+    },
+    {
+      "bytes": 1116,
+      "path": "results/flatlaw_1563_20261121/B2_ABORTED.json",
+      "sha256": "0771b6b195fd9a30ddf91ce25d019ad64dc6f82d9919bacdf5c76c6f5f403bab"
     },
     {
       "bytes": 7422,
@@ -466,7 +471,8 @@
       20
     ]
   ],
-  "peak_rss_bytes": 133906432,
+  "original_freeze_commit": "5c408b1908b990f5de2d8900e1a1cbfb941b56d3e",
+  "peak_rss_bytes": 134037504,
   "pilot": "50 draws per arm and language. Two-sided tie-adjusted asymptotic Mann-Whitney on primary flatness; continue if any arm pair has p<.01 in both languages, including matched L1249 versus C0nd contrasts. Nominal pilot structural check across all pairs.",
   "readers": {
     "3a": [
@@ -544,6 +550,7 @@
     }
   },
   "source": {
+    "edit_guard": "Only when both edited cells of a direct edge draw equal replacements, retry the two replacement draws using the original edit seed plus attempt*10000000000000. Keep the same work, prose, branch and key.",
     "geometry": "1561 exact 1279 P + 18 full-copy projections and uniform ordered 940 S3 repair branch",
     "independent": "1279 P tree source through shared openings, independent prose suffixes, no copy projection or repair edits",
     "sampling": "Uniform with replacement over six audited opened works per language, independent streams per arm/language/phase"
@@ -569,7 +576,12 @@
     }
   },
   "status": "FROZEN",
-  "utc": "2026-11-21T16:09:43.412979+00:00",
+  "supersedes": {
+    "bytes": 23144,
+    "path": "results/flatlaw_1563_20261121/PROTOCOL.json",
+    "sha256": "82d03f23fae0f3fe5c35dbb38fc72c6e9fb5b5d09bcc1fa38eff8ce9916bfdfb"
+  },
+  "utc": "2026-11-21T16:12:06.978263+00:00",
   "verdict": "FLAT-CONSTRAINS if primary meets bilingual cutoff; FLAT-UNPOWERED if pilot fails or the planned rank resolution makes this cutoff unattainable; FLAT-ALL-FIT otherwise. Complete main if the synthetic pilot passes.",
   "windows": [
     {
