@@ -75,7 +75,9 @@ def build_practice(books):
     s3 = geo["S3"]
     env = recipe()
     ring = make_context(READERS)
-    core = read(CORE / "TIE_CORE.json")["nonsingleton_classes"]
+    core = read(CORE / "TIE_CORE.json")["classes"]
+    core_pairs = run.allpairs(core)
+    assert len(core_pairs) == 641
     background = {tuple(c) for edge in s3["fixed_background"] for c in edge}
     expected_export = read(CONSTRUCTION)["exporter"]
     export = Path(expected_export["path"])
@@ -93,7 +95,7 @@ def build_practice(books):
                                          retained_copy_equalities=retained))
         env["geometry"] = lambda: branch_layout
         text, trace = env["source"](source_corpus(books[tag]), seeds["text"], "P")
-        assert not run.wrong_pairs(run.allpairs(core), text)
+        assert not run.wrong_pairs(core_pairs, text)
         key, retries = ring["keygen"](seeds["key"], 29)
         key["plaintext"] = text
         ct = ring["encrypt"](text, key, 29)
@@ -173,8 +175,16 @@ def stage2():
         OUT / "PLAN.md", OUT / "STAGE1.json", SCRIPT, run.SCRIPT, "scripts/tt1554_sources.py")]
     checkpoint("STAGE2_START", status="RUNNING", frozen_k=k, committed=committed)
     builds = build_pipeline()
-    source_time = checked("sources", 420, lambda _: [PYTHON, "-B", SCRIPT, "sources"])
-    books = read(OUT / "SOURCE_RESERVATION.json")["books"]
+    source_receipt = OUT / "SOURCE_RESERVATION.json"
+    if source_receipt.is_file():
+        source_time = read(WORK / "outputs/sources.timing.json")
+        assert source_time["returncode"] == 0 and source_time["reaped"] and not source_time["watchdog"]
+    else:
+        source_time = checked("sources", 420, lambda _: [PYTHON, "-B", SCRIPT, "sources"])
+    books = read(source_receipt)["books"]
+    for book in books.values():
+        verify(book["raw"])
+        verify(book["body"])
     plants = build_practice(books)
     rows, nulls = {}, {}
     for idx, (tag, spec) in enumerate(plants.items()):

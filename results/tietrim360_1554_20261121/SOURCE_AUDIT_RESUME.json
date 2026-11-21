@@ -1,0 +1,36 @@
+{
+  "utc": "2026-11-21T11:28:48.130566+00:00",
+  "awake_seconds": 723.127,
+  "remaining_seconds": 11876.873,
+  "free_bytes": 136806400000,
+  "status": "SOURCE_RESERVATION_COMPLETE",
+  "frozen_k": 4,
+  "committed": [
+    {
+      "path": "results/tietrim360_1554_20261121/PLAN.md",
+      "bytes": 4487,
+      "sha256": "28333cd232272566fd5f0cf3f8c28cfc1bc2493395bd09b5f78f8a0558c4ae47"
+    },
+    {
+      "path": "results/tietrim360_1554_20261121/STAGE1.json",
+      "bytes": 12311,
+      "sha256": "6cae323d284fdf03f40b0ae655e0f6db7c3ddd3305064fc3e040c47d87df9b97"
+    },
+    {
+      "path": "scripts/tt1554_fresh.py",
+      "bytes": 15473,
+      "sha256": "92111a60a490e625114ec38ef3c679b6e7671944524840eda1819369fe369868"
+    },
+    {
+      "path": "scripts/tt1554_run.py",
+      "bytes": 18928,
+      "sha256": "e801412f326ce5cc5523ac6d905e84a0c845b5705489e1148cc6e2be09662cbf"
+    },
+    {
+      "path": "scripts/tt1554_sources.py",
+      "bytes": 8380,
+      "sha256": "c7813f8c58a4b6f884e964059c91fc1946797d5eca4890fea2415428d074a823"
+    }
+  ],
+  "reason": "First in-memory build used the summary count field instead of the explicit class list for its generator assertion. Corrected that field and retained the four audited editions and the same seeds. No packets, tie derivations or solver runs had been produced."
+}
