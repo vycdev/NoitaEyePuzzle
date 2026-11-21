@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-21T20:27:56.279194+00:00",
+  "awake_seconds": 6707.251,
+  "remaining_seconds": 5892.749,
+  "free_bytes": 120422400000,
+  "label": "fi0",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wg1570_worker.py",
+      "solve",
+      "generated/wg1570/inputs/fi0-300.txt",
+      "generated/wg1570/inputs/fi0-300.root.json",
+      "generated/wg1570/outputs/fi0-300-chain.json",
+      "chain",
+      "816540.590524541"
+    ],
+    "launched_utc": "2026-11-21T20:05:27.805230+00:00",
+    "free_bytes_before": 123289600000,
+    "concurrent_partner": "fi1-300-chain",
+    "budget_seconds": 1200,
+    "awake_watchdog_seconds": 2100,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "peak_rss_bytes": 1220411392,
+    "awake_seconds": 1340.3819325839868,
+    "cpu_seconds": 1200.655811,
+    "log": {
+      "path": "generated/wg1570/outputs/fi0-300-chain.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/wg1570/certificates/fi0-300-chain.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/wg1570/outputs/fi0-300-chain.json",
+    "bytes": 3218,
+    "sha256": "21394f1a8b9cf91aaef08a3e30057722503bb5e652972446688323a07b0c6073"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null
+}

@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-21T19:00:10.052461+00:00",
+  "awake_seconds": 1441.047,
+  "remaining_seconds": 11158.953,
+  "free_bytes": 123699200000,
+  "label": "en0",
+  "engine": "E+P",
+  "status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wg1570_worker.py",
+      "solve",
+      "generated/wg1570/inputs/en0-300.txt",
+      "generated/wg1570/inputs/en0-300.root.json",
+      "generated/wg1570/outputs/pilot-one-shot.json",
+      "one-shot",
+      "811835.4014755"
+    ],
+    "launched_utc": "2026-11-21T18:47:02.606973+00:00",
+    "free_bytes_before": 124108800000,
+    "concurrent_partner": "pilot-chain",
+    "budget_seconds": 1200,
+    "awake_watchdog_seconds": 2100,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "peak_rss_bytes": 1111539712,
+    "awake_seconds": 385.52583604108077,
+    "cpu_seconds": 269.362222,
+    "log": {
+      "path": "generated/wg1570/outputs/pilot-one-shot.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 400,
+  "messages_replayed": 3600,
+  "first_certificate_seconds": 210.86892,
+  "certificate_file": {
+    "path": "generated/wg1570/certificates/pilot-one-shot.jsonl",
+    "bytes": 2059024,
+    "sha256": "af2fc0ec8d9a08250dc09b9650a5977db043050387ec5b05f835779853c8fd3d"
+  },
+  "solver_snapshot": {
+    "path": "generated/wg1570/outputs/pilot-one-shot.json",
+    "bytes": 11963298,
+    "sha256": "f840778237a89f7e2efb67dda51a96a2dcbfaae2f946374b9e410705a261c7ef"
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "4edb5e14fe5813c530054cc21d7167e7a436bfba7f9c30657ee84b62fd026177"
+}

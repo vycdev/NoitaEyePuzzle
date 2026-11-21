@@ -1,0 +1,247 @@
+{
+  "utc": "2026-11-21T20:27:56.291694+00:00",
+  "awake_seconds": 6707.263,
+  "remaining_seconds": 5892.737,
+  "free_bytes": 120422400000,
+  "label": "fi0",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wg1570_worker.py",
+      "solve",
+      "generated/wg1570/inputs/fi0-300.txt",
+      "generated/wg1570/inputs/fi0-300.root.json",
+      "generated/wg1570/outputs/fi0-300-chain.json",
+      "chain",
+      "816540.590524541"
+    ],
+    "launched_utc": "2026-11-21T20:05:27.805230+00:00",
+    "free_bytes_before": 123289600000,
+    "concurrent_partner": "fi1-300-chain",
+    "budget_seconds": 1200,
+    "awake_watchdog_seconds": 2100,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "peak_rss_bytes": 1220411392,
+    "awake_seconds": 1340.3819325839868,
+    "cpu_seconds": 1200.655811,
+    "log": {
+      "path": "generated/wg1570/outputs/fi0-300-chain.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/wg1570/certificates/fi0-300-chain.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/wg1570/outputs/fi0-300-chain.json",
+    "bytes": 3218,
+    "sha256": "21394f1a8b9cf91aaef08a3e30057722503bb5e652972446688323a07b0c6073"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "best_correct": null,
+  "C1_correct": null,
+  "evaluable": true,
+  "hit": false,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "mode": "chain",
+  "case": "fi0-300",
+  "rung": 300,
+  "curve": [
+    {
+      "block": 0,
+      "lengths": [
+        28,
+        30,
+        35,
+        29,
+        40,
+        36,
+        35,
+        34,
+        33
+      ],
+      "status": "SAT",
+      "start_cpu": 26.333828,
+      "end_cpu": 98.956765,
+      "conflicts": 27023,
+      "phase_count": 556335,
+      "cpu_seconds": 72.62293700000001
+    },
+    {
+      "block": 1,
+      "lengths": [
+        60,
+        62,
+        67,
+        61,
+        72,
+        68,
+        67,
+        66,
+        65
+      ],
+      "status": "SAT",
+      "start_cpu": 99.165998,
+      "end_cpu": 104.290999,
+      "conflicts": 1869,
+      "phase_count": 556335,
+      "cpu_seconds": 5.1250009999999975
+    },
+    {
+      "block": 2,
+      "lengths": [
+        92,
+        94,
+        99,
+        93,
+        104,
+        100,
+        99,
+        98,
+        97
+      ],
+      "status": "CAPPED",
+      "start_cpu": 104.482579,
+      "end_cpu": 1200.184583,
+      "conflicts": 275232,
+      "cpu_seconds": 1095.702004
+    }
+  ],
+  "completed_blocks": 2,
+  "last_block": 2,
+  "planned_blocks": 3,
+  "build_cpu": 26.333734,
+  "sat": {
+    "restarts": 31423,
+    "conflicts": 304124,
+    "decisions": 22056172,
+    "propagations": 3303423689
+  },
+  "stop_reason": "cpu",
+  "stalled_intervals": [
+    {
+      "message": 0,
+      "start": 60,
+      "stop": 92,
+      "overlapping_windows": [
+        0
+      ],
+      "uncovered_positions": 15,
+      "post_window_gap_positions": 15
+    },
+    {
+      "message": 1,
+      "start": 62,
+      "stop": 94,
+      "overlapping_windows": [
+        1,
+        3
+      ],
+      "uncovered_positions": 8,
+      "post_window_gap_positions": 8
+    },
+    {
+      "message": 2,
+      "start": 67,
+      "stop": 99,
+      "overlapping_windows": [
+        0,
+        3,
+        4
+      ],
+      "uncovered_positions": 3,
+      "post_window_gap_positions": 3
+    },
+    {
+      "message": 3,
+      "start": 61,
+      "stop": 93,
+      "overlapping_windows": [],
+      "uncovered_positions": 32,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 4,
+      "start": 72,
+      "stop": 104,
+      "overlapping_windows": [
+        5,
+        6,
+        7
+      ],
+      "uncovered_positions": 14,
+      "post_window_gap_positions": 14
+    },
+    {
+      "message": 5,
+      "start": 68,
+      "stop": 100,
+      "overlapping_windows": [],
+      "uncovered_positions": 32,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 6,
+      "start": 67,
+      "stop": 99,
+      "overlapping_windows": [
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "uncovered_positions": 0,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 7,
+      "start": 66,
+      "stop": 98,
+      "overlapping_windows": [
+        6,
+        8,
+        9,
+        14,
+        15,
+        16
+      ],
+      "uncovered_positions": 1,
+      "post_window_gap_positions": 1
+    },
+    {
+      "message": 8,
+      "start": 65,
+      "stop": 97,
+      "overlapping_windows": [
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "uncovered_positions": 0,
+      "post_window_gap_positions": 0
+    }
+  ],
+  "admitted_text_hashes": []
+}

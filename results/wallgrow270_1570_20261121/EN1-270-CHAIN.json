@@ -1,0 +1,170 @@
+{
+  "utc": "2026-11-21T19:44:30.830718+00:00",
+  "awake_seconds": 4101.813,
+  "remaining_seconds": 8498.187,
+  "free_bytes": 123289600000,
+  "label": "en1",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wg1570_worker.py",
+      "solve",
+      "generated/wg1570/inputs/en1-270.txt",
+      "generated/wg1570/inputs/en1-270.root.json",
+      "generated/wg1570/outputs/en1-270-chain.json",
+      "chain",
+      "813930.758360916"
+    ],
+    "launched_utc": "2026-11-21T19:21:57.964306+00:00",
+    "free_bytes_before": 123289600000,
+    "concurrent_partner": "fi0-270-chain",
+    "budget_seconds": 1200,
+    "awake_watchdog_seconds": 2100,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "peak_rss_bytes": 1464287232,
+    "awake_seconds": 1352.8312898339937,
+    "cpu_seconds": 1200.050447,
+    "log": {
+      "path": "generated/wg1570/outputs/en1-270-chain.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/wg1570/certificates/en1-270-chain.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/wg1570/outputs/en1-270-chain.json",
+    "bytes": 2797,
+    "sha256": "79e6cd6464162f0d50d6c6aa94bffcc0f21d35fcf9145b525490191c08eb791e"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "best_correct": null,
+  "C1_correct": null,
+  "evaluable": true,
+  "hit": false,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "mode": "chain",
+  "case": "en1-270",
+  "rung": 270,
+  "curve": [
+    {
+      "block": 0,
+      "lengths": [
+        26,
+        27,
+        31,
+        26,
+        36,
+        32,
+        31,
+        31,
+        30
+      ],
+      "status": "CAPPED",
+      "start_cpu": 27.502039,
+      "end_cpu": 1199.642568,
+      "conflicts": 1036044,
+      "cpu_seconds": 1172.140529
+    }
+  ],
+  "completed_blocks": 0,
+  "last_block": 0,
+  "planned_blocks": 4,
+  "build_cpu": 27.501937,
+  "sat": {
+    "restarts": 76661,
+    "conflicts": 1036044,
+    "decisions": 17943744,
+    "propagations": 3010750010
+  },
+  "stop_reason": "cpu",
+  "stalled_intervals": [
+    {
+      "message": 0,
+      "start": 0,
+      "stop": 26,
+      "overlapping_windows": [],
+      "uncovered_positions": 26,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 1,
+      "start": 0,
+      "stop": 27,
+      "overlapping_windows": [],
+      "uncovered_positions": 27,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 2,
+      "start": 0,
+      "stop": 31,
+      "overlapping_windows": [],
+      "uncovered_positions": 31,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 3,
+      "start": 0,
+      "stop": 26,
+      "overlapping_windows": [],
+      "uncovered_positions": 26,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 4,
+      "start": 0,
+      "stop": 36,
+      "overlapping_windows": [],
+      "uncovered_positions": 36,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 5,
+      "start": 0,
+      "stop": 32,
+      "overlapping_windows": [],
+      "uncovered_positions": 32,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 6,
+      "start": 0,
+      "stop": 31,
+      "overlapping_windows": [],
+      "uncovered_positions": 31,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 7,
+      "start": 0,
+      "stop": 31,
+      "overlapping_windows": [],
+      "uncovered_positions": 31,
+      "post_window_gap_positions": 0
+    },
+    {
+      "message": 8,
+      "start": 0,
+      "stop": 30,
+      "overlapping_windows": [],
+      "uncovered_positions": 30,
+      "post_window_gap_positions": 0
+    }
+  ],
+  "admitted_text_hashes": []
+}

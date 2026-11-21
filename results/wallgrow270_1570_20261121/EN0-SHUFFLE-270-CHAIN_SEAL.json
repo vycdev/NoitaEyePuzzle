@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-21T20:48:13.520178+00:00",
+  "awake_seconds": 7924.486,
+  "remaining_seconds": 4675.514,
+  "free_bytes": 120422400000,
+  "label": "en0-shuffle",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wg1570_worker.py",
+      "solve",
+      "generated/wg1570/inputs/en0-shuffle-270.txt",
+      "generated/wg1570/inputs/en0-270.root.json",
+      "generated/wg1570/outputs/en0-shuffle-270-chain.json",
+      "chain",
+      "817889.081061416"
+    ],
+    "launched_utc": "2026-11-21T20:27:56.305955+00:00",
+    "free_bytes_before": 120422400000,
+    "concurrent_partner": null,
+    "budget_seconds": 1200,
+    "awake_watchdog_seconds": 2100,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "peak_rss_bytes": 2311274496,
+    "awake_seconds": 1217.1983787090285,
+    "cpu_seconds": 1199.914662,
+    "log": {
+      "path": "generated/wg1570/outputs/en0-shuffle-270-chain.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/wg1570/certificates/en0-shuffle-270-chain.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/wg1570/outputs/en0-shuffle-270-chain.json",
+    "bytes": 2749,
+    "sha256": "9d0c89c184a636dd56a080e0a677ec08ae0347bbcc376d621e07762ba1cf198e"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null
+}

@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-21T19:21:57.951373+00:00",
+  "awake_seconds": 2748.94,
+  "remaining_seconds": 9851.06,
+  "free_bytes": 123289600000,
+  "label": "en0",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wg1570_worker.py",
+      "solve",
+      "generated/wg1570/inputs/en0-270.txt",
+      "generated/wg1570/inputs/en0-270.root.json",
+      "generated/wg1570/outputs/en0-270-one-shot.json",
+      "one-shot",
+      "812624.607893291"
+    ],
+    "launched_utc": "2026-11-21T19:00:11.815696+00:00",
+    "free_bytes_before": 123699200000,
+    "concurrent_partner": "en0-270-chain",
+    "budget_seconds": 1200,
+    "awake_watchdog_seconds": 2100,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "peak_rss_bytes": 1553399808,
+    "awake_seconds": 1305.8045519589214,
+    "cpu_seconds": 1200.226735,
+    "log": {
+      "path": "generated/wg1570/outputs/en0-270-one-shot.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/wg1570/certificates/en0-270-one-shot.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/wg1570/outputs/en0-270-one-shot.json",
+    "bytes": 2208,
+    "sha256": "b1e6dac21833ee5f4aeb6beef35970f40b65adbd8ae505fcc0db38f67196773d"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "best_correct": null,
+  "C1_correct": null,
+  "evaluable": true,
+  "hit": false,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "mode": "one-shot",
+  "case": "en0-270",
+  "rung": 270,
+  "curve": [
+    {
+      "block": null,
+      "lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "status": "CAPPED",
+      "start_cpu": 23.275832,
+      "end_cpu": 1199.695364,
+      "conflicts": 843672,
+      "cpu_seconds": 1176.419532
+    }
+  ],
+  "completed_blocks": 0,
+  "last_block": null,
+  "planned_blocks": null,
+  "build_cpu": 23.275737,
+  "sat": {
+    "restarts": 66161,
+    "conflicts": 843672,
+    "decisions": 3187110,
+    "propagations": 3006784514
+  },
+  "stop_reason": "cpu",
+  "stalled_intervals": null,
+  "admitted_text_hashes": []
+}

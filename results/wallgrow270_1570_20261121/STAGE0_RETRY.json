@@ -1,0 +1,66 @@
+{
+  "utc": "2026-11-21T18:46:38.136631+00:00",
+  "awake_seconds": 629.135,
+  "remaining_seconds": 11970.865,
+  "free_bytes": 124108800000,
+  "status": "RESOLVED",
+  "first_attempt": {
+    "utc": "2026-11-21T18:45:07.814954+00:00",
+    "awake_seconds": 538.813,
+    "remaining_seconds": 12061.187,
+    "free_bytes": 124108800000,
+    "status": "FAILED",
+    "reason": "toys: awake-time, exit -9: "
+  },
+  "original_timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wg1570_worker.py",
+      "toy",
+      "generated/wg1570/outputs/toys.json"
+    ],
+    "launched_utc": "2026-11-21T18:43:07.384149+00:00",
+    "free_bytes_before": 124108800000,
+    "concurrent_partner": null,
+    "budget_seconds": 1200,
+    "awake_watchdog_seconds": 120,
+    "watchdog": "awake-time",
+    "returncode": -9,
+    "reaped": true,
+    "peak_rss_bytes": 567230464,
+    "awake_seconds": 120.42024895793293,
+    "cpu_seconds": 106.549078,
+    "log": {
+      "path": "generated/wg1570/outputs/toys.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reason": "Use projected model access and compact toy guard IDs for exhaustive enumeration",
+  "projected_access_only_timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wg1570_worker.py",
+      "toy",
+      "generated/wg1570/outputs/toys-fast.json"
+    ],
+    "launched_utc": "2026-11-21T18:44:55.169506+00:00",
+    "free_bytes_before": 124108800000,
+    "concurrent_partner": null,
+    "budget_seconds": 1200,
+    "awake_watchdog_seconds": 120,
+    "watchdog": "awake-time",
+    "returncode": -9,
+    "reaped": true,
+    "peak_rss_bytes": 487112704,
+    "awake_seconds": 120.42159437504597,
+    "cpu_seconds": 100.75755,
+    "log": {
+      "path": "generated/wg1570/outputs/toys-fast.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
