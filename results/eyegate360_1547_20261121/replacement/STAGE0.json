@@ -1,0 +1,400 @@
+{
+  "utc": "2026-11-21T07:23:52.031948+00:00",
+  "awake_seconds": 3292.016,
+  "remaining_seconds": 11107.984,
+  "free_bytes": 148684800000,
+  "status": "PASS",
+  "inputs": {
+    "path": "results/eyegate360_1547_20261121/replacement/INPUTS.json",
+    "bytes": 34073,
+    "sha256": "4d17530ca2f97eab2931ba94c3e36cb19424368ea8b5eda16f36d375a3de6213"
+  },
+  "controls": {
+    "en0": {
+      "planted_key": "SAT",
+      "legal_wrong_row": "UNSAT",
+      "wrong_row_preserves_360": true,
+      "attempt": 22,
+      "wrong_row_method": "seeded_sample",
+      "wrong_row_letter": 23,
+      "wrong_row_survives_untied": true,
+      "exact_messages": 9,
+      "exact_characters": 1027,
+      "initial_cnf": {
+        "variables": 556205,
+        "clauses": 4355663,
+        "literals": 12919881
+      },
+      "tie_clauses": {
+        "clauses": 13230,
+        "literals": 26136
+      },
+      "key_ambiguity": {
+        "unused_row_count": 1,
+        "keys_at_least": 2,
+        "exact_messages": 9,
+        "alternative_rows_commitment": "ccf54d8868fcadad1e93ce66bbd8a6fd0c553b3bfbec0546ade46061edb92e6f"
+      }
+    },
+    "en1": {
+      "planted_key": "SAT",
+      "legal_wrong_row": "UNSAT",
+      "wrong_row_preserves_360": true,
+      "attempt": 4321,
+      "wrong_row_method": "seeded_sample",
+      "wrong_row_letter": 6,
+      "wrong_row_survives_untied": false,
+      "exact_messages": 9,
+      "exact_characters": 1027,
+      "initial_cnf": {
+        "variables": 539717,
+        "clauses": 4211252,
+        "literals": 12470031
+      },
+      "tie_clauses": {
+        "clauses": 13230,
+        "literals": 26136
+      },
+      "key_ambiguity": {
+        "unused_row_count": 4,
+        "keys_at_least": 16,
+        "exact_messages": 9,
+        "alternative_rows_commitment": "a9ce34ea56b420869b8d94378b77342a900ec63c81ec3bb1956e51dec04ce199"
+      }
+    },
+    "fi0": {
+      "planted_key": "SAT",
+      "legal_wrong_row": "UNSAT",
+      "wrong_row_preserves_360": false,
+      "attempt": 26,
+      "wrong_row_method": "finite_bank_opening_conflict",
+      "wrong_row_letter": 2,
+      "wrong_row_survives_untied": false,
+      "wrong_row_has_impossible_root_literal": false,
+      "finite_row_audit": {
+        "legal_alternatives_tested": 82700,
+        "alternatives_preserving_opening": 0,
+        "used_mutable_rows": 20
+      },
+      "exact_messages": 9,
+      "exact_characters": 1027,
+      "initial_cnf": {
+        "variables": 538483,
+        "clauses": 4190189,
+        "literals": 12396773
+      },
+      "tie_clauses": {
+        "clauses": 13230,
+        "literals": 26136
+      },
+      "key_ambiguity": {
+        "unused_row_count": 6,
+        "keys_at_least": 64,
+        "exact_messages": 9,
+        "alternative_rows_commitment": "332897fa57e464326fcf8757ac8310fd7218994f3c2ad2d0499213b72d0629f2"
+      }
+    },
+    "fi1": {
+      "planted_key": "SAT",
+      "legal_wrong_row": "UNSAT",
+      "wrong_row_preserves_360": true,
+      "attempt": 1090,
+      "wrong_row_method": "seeded_sample",
+      "wrong_row_letter": 25,
+      "wrong_row_survives_untied": false,
+      "exact_messages": 9,
+      "exact_characters": 1027,
+      "initial_cnf": {
+        "variables": 541556,
+        "clauses": 4208633,
+        "literals": 12449085
+      },
+      "tie_clauses": {
+        "clauses": 13230,
+        "literals": 26136
+      },
+      "key_ambiguity": {
+        "unused_row_count": 6,
+        "keys_at_least": 64,
+        "exact_messages": 9,
+        "alternative_rows_commitment": "8e54215371036c833b77435220947447ecbe51dce9e4167b8740104a58c09d53"
+      }
+    }
+  },
+  "timings": {
+    "root-en0": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/eg1547/replacement/solver/inputs/en0.root.txt",
+        "generated/eg1547/replacement/solver/inputs/en0.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T07:18:38.080266+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.399185,
+      "watchdog": null,
+      "peak_rss_bytes": 126763008,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.161158,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/root-en0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-en0-shuffle": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/eg1547/replacement/solver/inputs/en0-shuffle.root.txt",
+        "generated/eg1547/replacement/solver/inputs/en0-shuffle.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T07:18:38.095254+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.386457,
+      "watchdog": null,
+      "peak_rss_bytes": 126730240,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.165819,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/root-en0-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-en1": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/eg1547/replacement/solver/inputs/en1.root.txt",
+        "generated/eg1547/replacement/solver/inputs/en1.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T07:18:38.482724+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.350037,
+      "watchdog": null,
+      "peak_rss_bytes": 127434752,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.17388699999999999,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/root-en1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-en1-shuffle": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/eg1547/replacement/solver/inputs/en1-shuffle.root.txt",
+        "generated/eg1547/replacement/solver/inputs/en1-shuffle.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T07:18:38.493958+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.340801,
+      "watchdog": null,
+      "peak_rss_bytes": 127418368,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.17787799999999998,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/root-en1-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-fi0": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/eg1547/replacement/solver/inputs/fi0.root.txt",
+        "generated/eg1547/replacement/solver/inputs/fi0.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T07:18:38.835617+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.379087,
+      "watchdog": null,
+      "peak_rss_bytes": 126828544,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.16311599999999998,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/root-fi0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-fi0-shuffle": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/eg1547/replacement/solver/inputs/fi0-shuffle.root.txt",
+        "generated/eg1547/replacement/solver/inputs/fi0-shuffle.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T07:18:38.844241+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.373044,
+      "watchdog": null,
+      "peak_rss_bytes": 126828544,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.16715599999999997,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/root-fi0-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-fi1": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/eg1547/replacement/solver/inputs/fi1.root.txt",
+        "generated/eg1547/replacement/solver/inputs/fi1.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T07:18:39.218517+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.258673,
+      "watchdog": null,
+      "peak_rss_bytes": 126795776,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.168983,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/root-fi1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-fi1-shuffle": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/eg1547/replacement/solver/inputs/fi1-shuffle.root.txt",
+        "generated/eg1547/replacement/solver/inputs/fi1-shuffle.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T07:18:39.229274+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.250146,
+      "watchdog": null,
+      "peak_rss_bytes": 126795776,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.17462799999999998,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/root-fi1-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "key-en0": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/eg1547_checks.py",
+        "generated/eg1547/replacement/en0.check.json",
+        "generated/eg1547/replacement/solver/inputs/en0.txt",
+        "<sealed evaluator arguments>"
+      ],
+      "launched_utc": "2026-11-21T07:18:39.532145+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 180,
+      "awake_seconds": 42.740679,
+      "watchdog": null,
+      "peak_rss_bytes": 1518862336,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 38.33077299999999,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/key-en0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "key-en1": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/eg1547_checks.py",
+        "generated/eg1547/replacement/en1.check.json",
+        "generated/eg1547/replacement/solver/inputs/en1.txt",
+        "<sealed evaluator arguments>"
+      ],
+      "launched_utc": "2026-11-21T07:18:39.545307+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 180,
+      "awake_seconds": 67.666333,
+      "watchdog": null,
+      "peak_rss_bytes": 1386070016,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 43.03499,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/key-en1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "key-fi1": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/eg1547_checks.py",
+        "generated/eg1547/replacement/fi1.check.json",
+        "generated/eg1547/replacement/solver/inputs/fi1.txt",
+        "<sealed evaluator arguments>"
+      ],
+      "launched_utc": "2026-11-21T07:19:47.217536+00:00",
+      "free_bytes_before": 150323200000,
+      "budget_seconds": 180,
+      "awake_seconds": 56.259632,
+      "watchdog": null,
+      "peak_rss_bytes": 1406992384,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 28.334073,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/key-fi1.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "key-fi0": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/eg1547_checks.py",
+        "generated/eg1547/replacement/fi0.check.json",
+        "generated/eg1547/replacement/solver/inputs/fi0.txt",
+        "<sealed evaluator arguments>"
+      ],
+      "launched_utc": "2026-11-21T07:22:45.864203+00:00",
+      "free_bytes_before": 148684800000,
+      "budget_seconds": 180,
+      "awake_seconds": 66.151632,
+      "watchdog": null,
+      "peak_rss_bytes": 1375141888,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 37.381972,
+      "log": {
+        "path": "generated/eg1547/replacement/tmp/key-fi0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "unknown_key_search_children": 0,
+  "root_and_shuffle_domains_match": true
+}
