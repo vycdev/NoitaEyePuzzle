@@ -14,7 +14,6 @@ from dc1573_runtime import (
 setup()
 
 from cl1466_engine import load_case
-from cr1413_common import prefix_lengths
 from cr1413_prepare import matched_null
 from cs1464_engine import prefix_packet
 from ds1484_packets import encrypt, legal_row, replay
@@ -322,11 +321,13 @@ def group_search(label, groups, cap, extraction, *, deadline=None, check_truth=T
 
 def null_pilot():
     label = "29-en-null"
-    plant = read(HISTORY / "STAGE0.json")["plants"]["29-en"]
+    source = read(HISTORY / "STAGE0.json")
+    plant = source["plants"]["29-en"]
     case = local_case(paths("29-en-full")[0])
     geometry = read(GEOMETRY)
     protected = {tuple(cell) for pair in geometry["S3"]["fixed_background"] for cell in pair}
-    cuts = prefix_lengths(list(map(len, case.crib)), "7_8")
+    assert list(map(len, case.crib)) == geometry["lengths"]
+    cuts = source["partial_prefixes"]
     assert sum(cuts) == 899
     masked = [row[:cut] + [None] * (len(row) - cut) for row, cut in zip(case.crib, cuts, strict=True)]
     shuffled, changes = matched_null(case.ciphertext,
@@ -349,14 +350,24 @@ def null_pilot():
                 no_replay_contradictions=True)
 
 
-def stage2():
+def stage2(resume=False):
     assert read(OUT / "STAGE1.json")["status"] == "PASS"
-    frozen = read(OUT / "FREEZE.json")
+    frozen = read(OUT / ("NULL_ADAPTER_FREEZE.json" if resume else "FREEZE.json"))
     for record in frozen["files"]:
         verify(record)
-    begin(2)
     label = "29-en"
-    groups = group_search(label, GROUPS, 180, 180)
+    if resume:
+        assert not (OUT / "STAGE2.json").exists()
+        groups = {name: read(OUT / f"RUN_{label}-{name}.json") for name in GROUPS}
+        for row in groups.values():
+            for field in ("witness", "units", "snapshot", "proof_trace"):
+                if row[field]:
+                    verify(row[field])
+        checkpoint("STAGE2_RESUME", status="RUNNING", reused_planted_groups=list(groups),
+                   correction=relpin(OUT / "NULL_ADAPTER_FREEZE.json"))
+    else:
+        begin(2)
+        groups = group_search(label, GROUPS, 180, 180)
     units, forced = union_for(label, groups, local_case(paths(f"{label}-full")[0]))
     null = null_pilot()
     clears = forced["names"] * 4 >= forced["name_candidates"] or len(forced["complete_rows"]) >= 5
@@ -475,11 +486,12 @@ def stage4():
 if __name__ == "__main__":
     install_signal_handler()
     for action in sys.argv[1:]:
-        number = int(action)
+        resume = action == "2-resume"
+        number = 2 if resume else int(action)
         try:
             if number >= 3 and not read(OUT / "STAGE2.json")["gate_cleared"]:
                 break
-            {0: stage0, 1: stage1, 2: stage2, 3: lambda: full_stage(3, "en"), 4: stage4,
+            {0: stage0, 1: stage1, 2: lambda: stage2(resume), 3: lambda: full_stage(3, "en"), 4: stage4,
              5: lambda: full_stage(5, "fi")}[number]()
         except Exception as exc:
             checkpoint(f"STAGE{number}_ERROR", status=type(exc).__name__, detail=str(exc))
