@@ -20,7 +20,7 @@ from ct1544_worker import matches
 from cs1464_engine import prefix_packet
 from ds1484_packets import replay
 from eg1547_checks import archived_replay
-from eg1547_sources import OUT, PLANTS, RESERVATION, WORK, git, reserve, verify_new
+from eg1547_sources import FINNISH_VERSE_OR_PLAY, OUT, PLANTS, RESERVATION, WORK, git, reserve, verify_new
 from lf1458_family import make_context
 from nm1399_run import physical
 from sc1409_replay_io import native_input, pin, read, text_hash, verify, write
@@ -159,15 +159,24 @@ def pin_stage():
                      cadical_seed=SEED, distinct_text_cap=400, snapshot_reserve_seconds=.8))
     if not RESERVATION.is_file():
         reserve(old_inputs["assets"], lambda: check_time(end))
+    else:
+        earlier = read(RESERVATION)
+        if any(tag.startswith("fi") and FINNISH_VERSE_OR_PLAY.search(book["title"])
+               for tag, book in earlier["books"].items()):
+            assert not INPUTS.exists() and not any(answer(tag).exists() for tag in PLANTS)
+            reserve(old_inputs["assets"], lambda: check_time(end), earlier)
     git("fetch", "origin", "main")
     revision = git("rev-parse", "origin/main").decode().strip()
     books = read(RESERVATION)["books"]
     audit = verify_new(books, revision, old_inputs["assets"])
     checkpoint("SOURCE_AUDIT", status="PASS", audit=audit, reservation=pin(RESERVATION))
-    assert not SEEDS.exists()
-    write(SEEDS, {tag: dict(text=secrets.randbits(80), key=secrets.randbits(80), shuffle=secrets.randbits(80))
-                  for tag in PLANTS})
-    SEEDS.chmod(0o600)
+    if SEEDS.exists():
+        assert not INPUTS.exists() and not any(answer(tag).exists() for tag in PLANTS)
+        assert pin(SEEDS)["sha256"] == read(OUT / "FREEZE_READY.json")["seeds_sha256"]
+    else:
+        write(SEEDS, {tag: dict(text=secrets.randbits(80), key=secrets.randbits(80), shuffle=secrets.randbits(80))
+                      for tag in PLANTS})
+        SEEDS.chmod(0o600)
     checkpoint("FREEZE_READY", status="PASS", seeds_sha256=pin(SEEDS)["sha256"],
                plan=pin(PLAN), pins=pin(PINS), archive=pin(OUT / "ARCHIVE_REPLAY.json"))
     check_time(end)

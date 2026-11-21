@@ -9,8 +9,9 @@ import re
 import subprocess
 
 from fg1389_sources import IDENTIFIER, evidence_record, norm
+from fg1412_sources import source_inventory
 from gt1542_sources import edition_metadata
-from hy3025_fresh import METADATA_NAMES, inventory
+from hy3025_fresh import METADATA_NAMES, TABLES
 from pf1474_panel import aliases as same_work
 import ro1475_sources as cache
 from sc1409_replay_io import pin, read, verify, write
@@ -28,9 +29,15 @@ NAMES = set(METADATA_NAMES) | {"CALIBRATION_SOURCES.json", "FRESH_RESERVATION.js
     "FRESH_SOURCE_SELECTION.json", "RESERVATIONS.json", "LONGJOB_RESERVATIONS.json",
     "PUBLIC_SOURCES.json", "SOURCES_MANIFEST.json", "BOOKS.json"}
 EXTRAS = {COPY, DEVELOPMENT, GATE391, "results/pinsolve25rw_1521_20261120/FRESH_SOURCES.json",
-          "results/known391_1525_20261120/SOURCE_RESERVATION.json"}
+          "results/known391_1525_20261120/SOURCE_RESERVATION.json",
+          "results/eagersuffix30_1487_20261120/GATE_FREEZE.json",
+          "results/deckstep30_1484_20261119/INPUTS.json",
+          "results/w4ladder_1473_20261119/FREEZE.json",
+          "results/tcladder_1283_20261110/v2/SOURCES.json", *map(str, TABLES)}
 AUDIT_PATHS = cache.PATHS + (":(exclude,glob)results/gate391_*/*",
-                            ":(exclude,glob)results/longjob*/*")
+                            ":(exclude,glob)results/longjob*/*",
+                            f":(exclude,glob){OUT}/*")
+FINNISH_VERSE_OR_PLAY = re.compile(r"\b(?:runo\w*|lauluja|säkeitä|näytelm\w*|komedia\w*|kokoelma)\b", re.I)
 
 
 def git(*args):
@@ -55,7 +62,7 @@ def descriptors(value):
 def metadata_paths(revision):
     def allowed(path):
         parts = Path(path).parts
-        return (len(parts) == 3 and "generated" not in parts
+        return (len(parts) == 3 and "generated" not in parts and parts[1] != OUT.name
                 and not parts[1].startswith(("gate391_", "longjob"))
                 and (parts[-1] in NAMES or any(fnmatchcase(parts[-1], pattern)
                                               for pattern in ("*SOURCES*.json", "*RESERVATION*.json"))))
@@ -70,7 +77,13 @@ def metadata_paths(revision):
 
 
 def prior_records(revision, assets):
-    prior, used, inherited = inventory(assets)
+    prior, used, inherited = source_inventory()
+    old4, old5 = (read(path) for path in TABLES)
+    table_hashes = {row["native_table"]["sha256"] for row in old4["models"]}
+    table_hashes.update(row["sha256"] for row in old5["tables"] if re.search(r"/S_(en|fi)\.bin$", row["path"]))
+    assert table_hashes == {row["sha256"] for row in assets}
+    used.update(work for row in old4["models"] for work in [*row["training"], row["heldout"]])
+    used.update(row["id"] for row in old5["training"])
     receipts = {}
     paths = metadata_paths(revision)
     data = subprocess.run(["git", "cat-file", "--batch"],
@@ -144,7 +157,7 @@ def verify_new(books, revision, assets):
                 metadata=receipts, metadata_files=len(receipts))
 
 
-def reserve(assets, check_time):
+def reserve(assets, check_time, earlier=None):
     revision = git("rev-parse", "origin/main").decode().strip()
     prior, used, inherited, receipts, _ = prior_records(revision, assets)
     historical_count = len(prior)
@@ -166,12 +179,25 @@ def reserve(assets, check_time):
     fi = [row for row in cache.finnish_catalog()
           if "urn" in row and row.get("year", "").isdigit() and int(row["year"]) < 1930
           and not cache.NO_TITLE.search(norm(row["title"]))
-          and not re.search(r"näytelmä|runoelma|komedia|runoja|kokoelma", row["title"], re.I)]
+          and not FINNISH_VERSE_OR_PLAY.search(row["title"])]
     rng = Random(ORDER_SEED)
     rng.shuffle(en)
     rng.shuffle(fi)
     books, rejected = {}, []
+    if earlier:
+        rejected.extend(earlier["rejected"])
+        for label, book in earlier["books"].items():
+            if label.startswith("fi") and FINNISH_VERSE_OR_PLAY.search(book["title"]):
+                rejected.append(dict(case=label, id=book["id"], reason="Verse title, excluded before any draw"))
+                continue
+            verify(book["body"])
+            assert not overlaps(book, prior, used)
+            books[label] = book
+            prior.append(evidence_record(book))
+            used.update(i.casefold() for i in prior[-1]["ids"])
     for label in PLANTS:
+        if label in books:
+            continue
         english = label.startswith("en")
         for row in en if english else fi:
             check_time()
