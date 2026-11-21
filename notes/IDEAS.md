@@ -1,3 +1,25 @@
+## Daily summary — November 21, 2026, step 1536
+
+We counted which moves the known openings allow in four practice puzzles.
+The opening with 400 known letters cut the list for e roughly in half, but the three move lists still made about six billion combinations.
+The 979 timed checks on individual moves all reached their limits and produced no readable text.
+The shuffled puzzle kept exactly the same move lists as its matching opening, and the full searches stayed gated off.
+The next test is whether the opening can rule out pairs of common moves together.
+
+## Step 1536 · ROWPROBE29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1536-CONTROLS | Failed-literal probing preserves feasible move rows. Re-export the four prefixes, match clause counts, check planted arcs and compare ten toys with exact enumeration. | PASS. Four byte-exact prefix inputs and four matching clause counts. Planted arcs survived on all four roots. Across 25 toy-letter comparisons, 24 were exact and one was a strict superset. |
+| 1536-CENSUS | The prefixes leave a small list of legal rows for the three most frequent symbols. Probe all arcs to a fixed point, count legal rows and try bounded single-row checks on graded EN1. | NOTHING for a small split. EN1 e fell from 690 to 344 rows, but the EN1 product was 6,035,697,408 (log₂ 32.491). All 979 three-second calls capped. EN0 and the matched shuffle each had 37,474,416 combinations, and the earlier hit had 4,336,878,390. |
+| 1536-SPLIT | A full-row split can rescue graded EN1 with an unchanged C1 pick at 1,007 or higher if the product is at most 1,024. | GATED. Zero cubes, certificates, C1 picks and readable texts. The shuffle was evaluated at the census stage. |
+
+| Law | Readers | Cards | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- |
+| L1249 | Supplied floor | 29 | 391 and 400 of 1,027 | 60 awake minutes for Stage 1, three seconds per bounded row, 300 seconds per gated cube | No qualifying rescue. EN1's 32.491-bit product kept the cube stage gated. |
+
+[Report](ROWPROBE29_20261121.md) · [Receipts](../results/rowprobe29_1536_20261121/)
+
 ## Daily summary — November 20, 2026, step 1533
 
 We tested whether knowing the moves for common symbols helps the program recover two English practice puzzles.
@@ -32659,3 +32681,33 @@ Readable Finnish practice text appeared, and the frozen solver and restart check
 | 1532-CHECK / Tier 1 | The frozen E+P runner still certifies valid practice keys and rejects legal wrong rows. | Replay the 12 supplied keys and archived FI1 certificate, test three wrong rows and rerun 29-card FI1 for 300 seconds. | CONTROL PASS · 108 supplied-key replays, three UNSAT rows, matching archived hash. FI1 first certificate at 49.1 s, 224 certificates, C1 1,011/1,027 and all nine re-encrypted. |
 | 1532-RESUME / Tier 1 | A launcher restart keeps a finished grade and starts an interrupted SAT search from zero. | Run a 180-second FI1 stand-in, interrupt the next owned child and rerun with `--resume`. | CONTROL PASS · 131 certificates, finished record unchanged, interrupted child reaped and restarted in a new attempt. |
 | 1532-LONG / Tier 1 | More time at the same settings may resolve the 31-card misses and add uncapped adjacent-card timing pairs. | Submit seven frozen Scale31 cells with a 36-hour launcher cap and two workers. | UNCLEAR · Accepted at 21:58:27 UTC. First two cells observed running. Final grades and timing ratios pending. [Report](../LONG31_20261120.md) |
+
+
+<!-- FOLDED notes/pending/step1534_IDEAS_ROWS.md 56486ed93c7a53ba1cae33d03d913fe267a452d94e9ea5bab1699d459f84efd6 -->
+
+## Folded lane handoff · step1534
+
+# Step 1534 · SATPORT29
+
+Three different SAT backends found legal texts for two prior 29-card synthetic search misses, with a best of 856 out of 1,027 letters and an empty pool on the third miss. MapleChrono and Glucose kept both known hits exactly, all three shuffles were UNSAT, and C1 made no wrong picks.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1534 | 1 | Export the complete frozen L1249 E+P clauses and test whether alternative SAT backends can recover three 29-card floor-reader synthetic misses while retaining two hits and rejecting the matched shuffle. | NOTHING at 98%. Kissat, MapleChrono and Glucose certified legal texts on 391 EN0 and 360 P3, with best scores 856 and 802 overall. All three were empty on 400 EN1. MapleChrono and Glucose kept both hits exactly. Zero wrong C1 picks, three UNSAT shuffles and no 3× speed lead. | 600 s for pilot and hits, 1,200 s for main misses and shuffle, 400 texts and 4 GiB per worker. | [Report](SATPORT29_20261120.md) |
+
+
+<!-- FOLDED notes/pending/step1535_IDEAS_ROWS.md 4ca59e9eaec4f9fd730b4075488cbb3b3bec351ca30c323ec6c34089e1286f09 -->
+
+## Folded lane handoff · step1535
+
+# Step 1535 · BUDGET29
+
+The longer search recovered all 1,027 letters on the 400-letter English case, and the 391-letter English pool reached 949 correct with no C1 pick. The Finnish pilot read and the matched shuffle stayed silent, so the extra time rescued one of the two English misses.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1535 | 1 | Test whether more awake time alone rescues two archived 29-card English misses under the frozen E+P arm and C1. Verify both supplied keys, reject a legal wrong row, replay a 1528 certificate, repeat the opened 391 FI0 pilot, then test the matched 1528 shuffle. | PARTIAL. 391 EN0 gave 15 legal texts, first at 1,330.6 s, best 949/1,027, C1 abstained. 400 EN1 gave four legal texts, first at 2,892.3 s, C1 selected 1,027/1,027 with nine-message exact replay. Pilot C1 1,025/1,027 with two certified residuals. Zero wrong picks and silent shuffle. | 4,200 awake s per miss, up to 400 texts or 1,200 s after the first certificate. Pilot 1,200 s. Shuffle 1,500 s. | [Report](BUDGET29_20261120.md) |
+
+| Law | Readers | Cards | Known | Tracked-number result |
+| --- | --- | ---: | ---: | --- |
+| L1249 | Supplied floor | 29 | 391 and 400 of 1,027 | 4,200-second caps, 1/2 qualifying. 391 EN0 C1 abstained, best 949. 400 EN1 C1 exact 1,027. Both stopped at the 1,200-second post-certificate cutoff. Shuffle zero certificates and no pick. |
