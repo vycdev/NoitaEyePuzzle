@@ -1,5 +1,7 @@
 # Noita Eye Messages
 
+**SOFTCLASS360, step 1556.** Final copy classes passed the on/off hash checks. The 600-second pilot found no class to retract and no text, so the full comparison stayed unrun. [Report](notes/SOFTCLASS360_20261121.md)
+
 **Copy clues, steps 1553 and 1555.** Blind hard ties gave 0/4 practice reads. The direct-window soft version stopped at its preflight because two archived tie sets need paths through different windows in different repairs. [Hard ties](notes/TIEBLIND360_20261121.md) · [Soft-tie preflight](notes/SOFTTIE360_20261121.md)
 
 **TIEREAD360, step 1552.** With layouts drawn from family F and withheld, the core copy ties gave 3/4 readable practice texts at 360 supplied letters. All picks replayed exactly and the shuffle was unsatisfiable. [Report](notes/TIEREAD360_20261121.md)

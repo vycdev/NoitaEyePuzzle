@@ -1,4 +1,23 @@
 
+## Daily summary — November 21, 2026, step 1556
+
+We made each group of copied letters a clue that the program could take back as a unit.
+The checks reproduced the old rules when every clue was on and restored all four known solutions when the conflicting clues were off.
+In the English practice puzzle with the most wrong clues, the program used its ten minutes without identifying a group to take back or finding a complete text.
+The stopping rule held the four practice decodes and the shuffled comparison.
+The next test will give the same pilot a fresh practice puzzle whose trimmed clues contain one known mismatch.
+
+## Step 1556 · SOFTCLASS360
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1556-CLASSES | Use one retractable selector per final copy class while preserving the fixed background. Compare both endpoint formulas, the oracle core and a seven-card toy. | PASS. Five exact on/off hash comparisons, four planted keys UNSAT all-on and SAT all-off or with the oracle-wrong classes off, and all four toy key sets matched. |
+| 1556-PILOT | Use a failed-assumption set to retract a class inside E+P on opened EN1. | UNCLEAR for recovery. SOFT-STALLS after 599.87 s and 344,086 conflicts, with zero failed sets, retractions or certificates. All 63 wrong pairs remained and zero right pairs were lost in the pilot. |
+
+| Law | Readers | Cards | Geometry and ties | Known | Planned decode budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Eye-geometry copies, soft blind class ties | 360 dev | 1,200 s per plant | Unmeasured after SOFT-STALLS. The four-plant panel, shuffle and trimmed follow-up stayed unrun. [Report](SOFTCLASS360_20261121.md) |
+
 ## Daily summary — November 21, 2026, step 1555
 
 We tested whether a program could take back clues from a copied passage when the puzzle rules proved they conflicted.

@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-21T12:01:51.827024+00:00",
+  "awake_seconds": 1050.823,
+  "remaining_seconds": 11549.177,
+  "free_bytes": 136806400000,
+  "status": "PASS",
+  "check": {
+    "status": "PASS",
+    "attempt": 0,
+    "brute_force_keys": {
+      "00": 34,
+      "01": 15,
+      "10": 21,
+      "11": 11
+    },
+    "hard_edges": 1,
+    "same_solver_failed_classes": [
+      0
+    ],
+    "after_retraction": "SAT",
+    "integrated_adapter": true
+  },
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/sc1556_checks.py",
+      "toy",
+      "generated/sc1556/outputs/toy-adapter.check.json"
+    ],
+    "launched_utc": "2026-11-21T12:01:42.490207+00:00",
+    "budget_seconds": 45,
+    "free_bytes_before": 136806400000,
+    "peak_rss_bytes": 123912192,
+    "watchdog": null,
+    "awake_seconds": 9.333862,
+    "reaped": true,
+    "cpu_seconds": 6.830656,
+    "returncode": 0,
+    "log": {
+      "path": "generated/sc1556/tmp/check-toy-adapter.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

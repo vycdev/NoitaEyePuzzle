@@ -1,0 +1,413 @@
+{
+  "utc": "2026-11-21T11:52:46.766140+00:00",
+  "awake_seconds": 505.764,
+  "remaining_seconds": 12094.236,
+  "free_bytes": 136806400000,
+  "status": "PASS",
+  "checks": {
+    "toy": {
+      "status": "PASS",
+      "attempt": 0,
+      "brute_force_keys": {
+        "00": 34,
+        "01": 15,
+        "10": 21,
+        "11": 11
+      },
+      "hard_edges": 1,
+      "same_solver_failed_classes": [
+        0
+      ],
+      "after_retraction": "SAT"
+    },
+    "en0-360": {
+      "all_on": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "d4c7890f2a9437fce7e3a02f3fe3b75918cd0fd47d9ed9e93306d8c73c936728",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "d4c7890f2a9437fce7e3a02f3fe3b75918cd0fd47d9ed9e93306d8c73c936728",
+        "counts": {
+          "variables": 543651,
+          "clauses": 4260034,
+          "literals": 12645553
+        }
+      },
+      "all_off": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "79451437b7d8f3b31fee2ffc07ffad6df496e3930cad241c17736dc82a99e4e8",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "79451437b7d8f3b31fee2ffc07ffad6df496e3930cad241c17736dc82a99e4e8",
+        "counts": {
+          "variables": 543651,
+          "clauses": 4251984,
+          "literals": 12629461
+        }
+      },
+      "oracle_hard": {
+        "sha256": "3904c3bfc03c6919387f65a8ef360fca9befd6ee7d01c3868a375d463424f160",
+        "counts": {
+          "variables": 543651,
+          "clauses": 4260570,
+          "literals": 12646309
+        }
+      },
+      "hard_background_clauses": 702,
+      "selectors": 106,
+      "planted_key": {
+        "all_on": "UNSAT",
+        "all_off": "SAT",
+        "oracle_wrong_off": "SAT"
+      },
+      "messages_replayed": 9,
+      "ordinary_wrong_classes": [
+        41,
+        46,
+        119,
+        137,
+        138,
+        139
+      ],
+      "wrong_pairs": 8
+    },
+    "en1-360": {
+      "all_on": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "59562efe0831e8f4fa7e603790e574402f7c0e392bb2084ec44e9be625c557a3",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "59562efe0831e8f4fa7e603790e574402f7c0e392bb2084ec44e9be625c557a3",
+        "counts": {
+          "variables": 550613,
+          "clauses": 4316773,
+          "literals": 12809949
+        }
+      },
+      "all_off": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "37c4ed7e3e31cab6dd42215daf172157934617a5234ca99236e93b20b6d394ac",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "37c4ed7e3e31cab6dd42215daf172157934617a5234ca99236e93b20b6d394ac",
+        "counts": {
+          "variables": 550613,
+          "clauses": 4305514,
+          "literals": 12787836
+        }
+      },
+      "oracle_hard": {
+        "sha256": "0027320280ca190ce4ab12a6a69ac7a0543c1f62a38e2b59902ea64703e8f390",
+        "counts": {
+          "variables": 550613,
+          "clauses": 4314100,
+          "literals": 12804684
+        }
+      },
+      "hard_background_clauses": 702,
+      "selectors": 105,
+      "planted_key": {
+        "all_on": "UNSAT",
+        "all_off": "SAT",
+        "oracle_wrong_off": "SAT"
+      },
+      "messages_replayed": 9,
+      "ordinary_wrong_classes": [
+        26,
+        39,
+        40,
+        41,
+        42,
+        43,
+        66,
+        106
+      ],
+      "wrong_pairs": 63
+    },
+    "fi1-360": {
+      "all_on": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "5f8458f0da78043fa20ef0d04bf829767fd2385d7e82a09f414b7cb9581d38d6",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "5f8458f0da78043fa20ef0d04bf829767fd2385d7e82a09f414b7cb9581d38d6",
+        "counts": {
+          "variables": 538676,
+          "clauses": 4193025,
+          "literals": 12427417
+        }
+      },
+      "all_off": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "1f436b23e086cebed7f9d4919f565eff6df146d875d09529a680156fb5f0c25e",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "1f436b23e086cebed7f9d4919f565eff6df146d875d09529a680156fb5f0c25e",
+        "counts": {
+          "variables": 538676,
+          "clauses": 4185141,
+          "literals": 12411919
+        }
+      },
+      "oracle_hard": {
+        "sha256": "c4d814116395ec2677e24eed76b08048f5330d1b039b61758b3abcfbaf44f7e5",
+        "counts": {
+          "variables": 538676,
+          "clauses": 4193727,
+          "literals": 12428767
+        }
+      },
+      "hard_background_clauses": 702,
+      "selectors": 99,
+      "planted_key": {
+        "all_on": "UNSAT",
+        "all_off": "SAT",
+        "oracle_wrong_off": "SAT"
+      },
+      "messages_replayed": 9,
+      "ordinary_wrong_classes": [
+        24,
+        25,
+        41,
+        42,
+        43,
+        46,
+        51,
+        52,
+        69,
+        70
+      ],
+      "wrong_pairs": 17
+    },
+    "fi0-360": {
+      "all_on": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "f1635d0d75a2db41f75a1269869909f54b8eb84e6d619aeeff2b4672850795cf",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "f1635d0d75a2db41f75a1269869909f54b8eb84e6d619aeeff2b4672850795cf",
+        "counts": {
+          "variables": 546517,
+          "clauses": 4263283,
+          "literals": 12634555
+        }
+      },
+      "all_off": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "aff79f6d6cc3ec5d83bed9c1f5a822fba5db294ed4d59d9e4537c7e17f792766",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "aff79f6d6cc3ec5d83bed9c1f5a822fba5db294ed4d59d9e4537c7e17f792766",
+        "counts": {
+          "variables": 546517,
+          "clauses": 4256255,
+          "literals": 12620785
+        }
+      },
+      "oracle_hard": {
+        "sha256": "99e40dd57cd3af199e243711f9d0be4ec617a1e6bbd0529a4cd5164c40abc9c1",
+        "counts": {
+          "variables": 546517,
+          "clauses": 4264841,
+          "literals": 12637633
+        }
+      },
+      "hard_background_clauses": 702,
+      "selectors": 87,
+      "planted_key": {
+        "all_on": "UNSAT",
+        "all_off": "SAT",
+        "oracle_wrong_off": "SAT"
+      },
+      "messages_replayed": 9,
+      "ordinary_wrong_classes": [
+        46,
+        65,
+        66,
+        85,
+        97,
+        116,
+        118,
+        119
+      ],
+      "wrong_pairs": 11
+    },
+    "en0-360-shuffle": {
+      "all_on": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "3f83b77aa27cb5a371ee53269b43a62a70e1674767baa83d5668e5d7fb6ba00a",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "3f83b77aa27cb5a371ee53269b43a62a70e1674767baa83d5668e5d7fb6ba00a",
+        "counts": {
+          "variables": 543651,
+          "clauses": 4251984,
+          "literals": 12629461
+        }
+      },
+      "all_off": {
+        "clause_multiset_exact": true,
+        "ordered_sha256": "3f83b77aa27cb5a371ee53269b43a62a70e1674767baa83d5668e5d7fb6ba00a",
+        "ordered_sha256_exact": true,
+        "reference_sha256": "3f83b77aa27cb5a371ee53269b43a62a70e1674767baa83d5668e5d7fb6ba00a",
+        "counts": {
+          "variables": 543651,
+          "clauses": 4251984,
+          "literals": 12629461
+        }
+      },
+      "oracle_hard": {
+        "sha256": "3d3d2cd8657e67aec543b4b725f7f1c0976fb74a6e3ffa3ffc7b790b64eb5c92",
+        "counts": {
+          "variables": 543651,
+          "clauses": 4260570,
+          "literals": 12646309
+        }
+      },
+      "hard_background_clauses": 702,
+      "selectors": 0
+    }
+  },
+  "timings": {
+    "toy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/sc1556_checks.py",
+        "toy",
+        "generated/sc1556/outputs/toy.check.json"
+      ],
+      "launched_utc": "2026-11-21T11:49:42.457973+00:00",
+      "budget_seconds": 120,
+      "awake_seconds": 7.802933,
+      "cpu_seconds": 6.672564,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 123977728,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/sc1556/tmp/check-toy.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "en0-360": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/sc1556_checks.py",
+        "formula",
+        "en0-360",
+        "generated/sc1556/outputs/en0-360.check.json"
+      ],
+      "launched_utc": "2026-11-21T11:49:50.263148+00:00",
+      "budget_seconds": 120,
+      "awake_seconds": 31.882699,
+      "cpu_seconds": 30.226385,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 1012514816,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/sc1556/tmp/check-en0-360.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "en1-360": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/sc1556_checks.py",
+        "formula",
+        "en1-360",
+        "generated/sc1556/outputs/en1-360.check.json"
+      ],
+      "launched_utc": "2026-11-21T11:50:22.149432+00:00",
+      "budget_seconds": 120,
+      "awake_seconds": 42.76154,
+      "cpu_seconds": 41.203759000000005,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 1506934784,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/sc1556/tmp/check-en1-360.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "fi1-360": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/sc1556_checks.py",
+        "formula",
+        "fi1-360",
+        "generated/sc1556/outputs/fi1-360.check.json"
+      ],
+      "launched_utc": "2026-11-21T11:51:04.913955+00:00",
+      "budget_seconds": 120,
+      "awake_seconds": 41.502203,
+      "cpu_seconds": 39.114957000000004,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 1427554304,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/sc1556/tmp/check-fi1-360.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "fi0-360": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/sc1556_checks.py",
+        "formula",
+        "fi0-360",
+        "generated/sc1556/outputs/fi0-360.check.json"
+      ],
+      "launched_utc": "2026-11-21T11:51:46.419101+00:00",
+      "budget_seconds": 120,
+      "awake_seconds": 31.70107,
+      "cpu_seconds": 30.396145,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 1017511936,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/sc1556/tmp/check-fi0-360.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "en0-360-shuffle": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/sc1556_checks.py",
+        "formula",
+        "en0-360-shuffle",
+        "generated/sc1556/outputs/en0-360-shuffle.check.json"
+      ],
+      "launched_utc": "2026-11-21T11:52:18.122948+00:00",
+      "budget_seconds": 120,
+      "awake_seconds": 28.640266,
+      "cpu_seconds": 27.851934,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 797655040,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/sc1556/tmp/check-en0-360-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "pins": {
+    "path": "results/softclass360_1556_20261121/PINS.json",
+    "bytes": 24678,
+    "sha256": "b7ed251e10249ce3c165fe9a888a33e89df4a06c817439732193b369c7b610c2"
+  },
+  "matches_original_1553_and_1549_counts": true
+}
