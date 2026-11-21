@@ -1,0 +1,438 @@
+{
+  "utc": "2026-11-21T04:37:06.286815+00:00",
+  "awake_seconds": 1760.372,
+  "remaining_seconds": 10839.628,
+  "free_bytes": 150732800000,
+  "status": "PASS",
+  "candidates": [
+    {
+      "kind": "pgo-lto",
+      "accepted": false,
+      "build_error": ""
+    },
+    {
+      "build": {
+        "kind": "lto",
+        "compiler": [
+          "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+          "Target: arm64-apple-darwin27.0.0",
+          "Thread model: posix"
+        ],
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/so1519/python-sat.tar.gz",
+          "bytes": 6113790,
+          "sha256": "826e9ef8a8086f5139c05eb89aaa05ebfa72f8a622cd7be429d10a2b1cbb1955"
+        },
+        "module": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/native/lto/pysolvers.cpython-312-darwin.so",
+          "bytes": 1299216,
+          "sha256": "23add09e5a9d93a2db84a7ee6f4fe0de99ef4bcb9e23c84c2e47c94d8c87b438"
+        },
+        "native_flags": [
+          "-O3",
+          "-mcpu=native",
+          "-DNDEBUG",
+          "-DQUIET",
+          "-DNCLOSEFROM",
+          "-DNBUILD",
+          "-fPIC",
+          "-flto"
+        ],
+        "jobs": 92,
+        "all_reaped": true,
+        "sum_child_seconds": 211.8372,
+        "max_rss": 384548864
+      },
+      "probes": {
+        "400-en1": {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/fp1545_worker.py",
+              "search",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.txt",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.root.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/trace-lto-400-en1.json",
+              "759075.58463875",
+              "758657.58463875",
+              "64",
+              "probe"
+            ],
+            "cap_seconds": 420,
+            "launched_utc": "2026-11-21T04:35:43.543182+00:00",
+            "launch_awake": 758657.58463875,
+            "free_bytes_before": 150732800000,
+            "peak_rss_bytes": 2140143616,
+            "max_threads": 1,
+            "samples": 241,
+            "watchdog": null,
+            "stage": "STAGE2_CANDIDATE",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 75.772201,
+            "cpu_seconds": 73.407339,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/trace-lto-400-en1.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "matches": true,
+          "difference": null,
+          "calls": 64,
+          "trace": {
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/trace-lto-400-en1.trace.jsonl",
+            "bytes": 62465,
+            "sha256": "f74bc99740f22c8e0e6ec3855a9ebf1f7fca5fd9623df791d01f3019eb3936ab"
+          },
+          "native_trace": {
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/trace-native-400-en1.trace.jsonl",
+            "bytes": 62465,
+            "sha256": "f74bc99740f22c8e0e6ec3855a9ebf1f7fca5fd9623df791d01f3019eb3936ab"
+          }
+        },
+        "360-p1": {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/fp1545_worker.py",
+              "search",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/360-p1.txt",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/360-p1.root.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/trace-lto-360-p1.json",
+              "759075.591014416",
+              "758657.591014416",
+              "64",
+              "probe"
+            ],
+            "cap_seconds": 420,
+            "launched_utc": "2026-11-21T04:35:43.549572+00:00",
+            "launch_awake": 758657.591014416,
+            "free_bytes_before": 150732800000,
+            "peak_rss_bytes": 2100215808,
+            "max_threads": 1,
+            "samples": 210,
+            "watchdog": null,
+            "stage": "STAGE2_CANDIDATE",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 66.086215,
+            "cpu_seconds": 63.630244,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/trace-lto-360-p1.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "matches": true,
+          "difference": null,
+          "calls": 64,
+          "trace": {
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/trace-lto-360-p1.trace.jsonl",
+            "bytes": 63938,
+            "sha256": "753465a3d4a488bab1e442df35cd4375d26e1ae07e15c7f7b21376d2e4ebbaa4"
+          },
+          "native_trace": {
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/trace-native-360-p1.trace.jsonl",
+            "bytes": 63938,
+            "sha256": "753465a3d4a488bab1e442df35cd4375d26e1ae07e15c7f7b21376d2e4ebbaa4"
+          }
+        }
+      },
+      "toys": {
+        "timing": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/fp1545_worker.py",
+            "toys",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/toys-lto.json"
+          ],
+          "cap_seconds": 180,
+          "launched_utc": "2026-11-21T04:36:59.323650+00:00",
+          "launch_awake": 758733.364791958,
+          "free_bytes_before": 150732800000,
+          "peak_rss_bytes": 124125184,
+          "max_threads": 1,
+          "samples": 21,
+          "watchdog": null,
+          "stage": "STAGE2_TOYS",
+          "returncode": 0,
+          "reaped": true,
+          "awake_seconds": 6.960505,
+          "cpu_seconds": 6.787407,
+          "log": {
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/toys-lto.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "cases": [
+          {
+            "trial": 0,
+            "keys": 1,
+            "texts": 1,
+            "cnf": {
+              "variables": 1211,
+              "clauses": 6525,
+              "literals": 18489
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 1,
+            "keys": 1,
+            "texts": 1,
+            "cnf": {
+              "variables": 1234,
+              "clauses": 6887,
+              "literals": 19530
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 2,
+            "keys": 1,
+            "texts": 1,
+            "cnf": {
+              "variables": 1179,
+              "clauses": 6169,
+              "literals": 17460
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 3,
+            "keys": 4,
+            "texts": 3,
+            "cnf": {
+              "variables": 990,
+              "clauses": 5064,
+              "literals": 14288
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 4,
+            "keys": 1,
+            "texts": 1,
+            "cnf": {
+              "variables": 1188,
+              "clauses": 6465,
+              "literals": 18424
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 5,
+            "keys": 4,
+            "texts": 4,
+            "cnf": {
+              "variables": 988,
+              "clauses": 4977,
+              "literals": 14112
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 6,
+            "keys": 1,
+            "texts": 1,
+            "cnf": {
+              "variables": 2148,
+              "clauses": 12345,
+              "literals": 35016
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 7,
+            "keys": 2,
+            "texts": 2,
+            "cnf": {
+              "variables": 1379,
+              "clauses": 7034,
+              "literals": 20167
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 8,
+            "keys": 1,
+            "texts": 1,
+            "cnf": {
+              "variables": 1879,
+              "clauses": 10174,
+              "literals": 29226
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          },
+          {
+            "trial": 9,
+            "keys": 1,
+            "texts": 1,
+            "cnf": {
+              "variables": 1896,
+              "clauses": 10277,
+              "literals": 29230
+            },
+            "phases": {
+              "count": 8,
+              "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+              "native_options": {
+                "seed": 1409,
+                "randec": 0,
+                "randecinit": 1000,
+                "randecint": 500,
+                "randeclength": 10,
+                "randecfocused": 1,
+                "randecstable": 0,
+                "shuffle": 0,
+                "lucky": 0,
+                "forcephase": 0
+              }
+            }
+          }
+        ]
+      },
+      "accepted": true
+    }
+  ]
+}

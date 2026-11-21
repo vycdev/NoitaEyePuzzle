@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-21T04:39:58.030590+00:00",
+  "awake_seconds": 1932.115,
+  "remaining_seconds": 10667.885,
+  "free_bytes": 150732800000,
+  "status": "PASS",
+  "calls_matching_native": 200,
+  "raw_search": {
+    "formula": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/raw.clauses",
+      "bytes": 67734280,
+      "sha256": "b2bea8808c27ef685e3f8fe0f9a3b1e855583209b03a811305e3f42ea1174752"
+    },
+    "counts": {
+      "variables": 542170,
+      "clauses": 4259431,
+      "literals": 12674139
+    },
+    "hints": 705,
+    "seconds": 102.72689125000034,
+    "cpu_seconds": 101.550917,
+    "counters": {
+      "restarts": 5957,
+      "conflicts": 48162,
+      "decisions": 463084,
+      "propagations": 166145011
+    },
+    "result": null,
+    "conflicts_per_second": 468.8353693366521
+  },
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/fp1545_worker.py",
+      "raw",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/matched-raw.json",
+      "759080.409041875",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/raw.clauses"
+    ],
+    "cap_seconds": 300,
+    "launched_utc": "2026-11-21T04:37:54.368168+00:00",
+    "launch_awake": 758788.409041875,
+    "free_bytes_before": 150732800000,
+    "peak_rss_bytes": 2237218816,
+    "max_threads": 1,
+    "samples": 387,
+    "watchdog": null,
+    "stage": "STAGE1_MATCHED_RAW",
+    "returncode": 0,
+    "reaped": true,
+    "awake_seconds": 123.638321,
+    "cpu_seconds": 121.776947,
+    "log": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/matched-raw.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

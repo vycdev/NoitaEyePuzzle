@@ -1,0 +1,67 @@
+{
+  "utc": "2026-11-21T04:24:15.225896+00:00",
+  "awake_seconds": 989.315,
+  "remaining_seconds": 11610.685,
+  "free_bytes": 150732800000,
+  "status": "PASS",
+  "profile": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/fastep29_1545_20261121/PROFILE.json",
+    "bytes": 3567,
+    "sha256": "c4357df7fba5fcba2277bfe6e5d16f0535f40a07a57168314f74b89ecd9cf3dc"
+  },
+  "raw_search": {
+    "formula": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/raw.clauses",
+      "bytes": 67734280,
+      "sha256": "b2bea8808c27ef685e3f8fe0f9a3b1e855583209b03a811305e3f42ea1174752"
+    },
+    "counts": {
+      "variables": 542170,
+      "clauses": 4259431,
+      "literals": 12674139
+    },
+    "hints": 705,
+    "seconds": 103.01831704098731,
+    "cpu_seconds": 101.80454999999999,
+    "counters": {
+      "restarts": 3633,
+      "conflicts": 48006,
+      "decisions": 690752,
+      "propagations": 147209969
+    },
+    "result": null,
+    "conflicts_per_second": 465.9947995549192
+  },
+  "raw_timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/fp1545_worker.py",
+      "raw",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/raw.json",
+      "758584.621045916"
+    ],
+    "cap_seconds": 750,
+    "launched_utc": "2026-11-21T04:22:08.575880+00:00",
+    "launch_awake": 757842.621045916,
+    "free_bytes_before": 150732800000,
+    "peak_rss_bytes": 2332491776,
+    "max_threads": 1,
+    "samples": 399,
+    "watchdog": null,
+    "stage": "STAGE1",
+    "returncode": 0,
+    "reaped": true,
+    "awake_seconds": 126.645677,
+    "cpu_seconds": 125.043299,
+    "log": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fp1545/outputs/raw.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "search_fraction": 0.9575820794771416,
+  "controller_changes_allowed": false
+}
