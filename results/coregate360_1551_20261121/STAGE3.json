@@ -1,0 +1,127 @@
+{
+  "awake_seconds": 2769.294,
+  "en0_attempts": 1,
+  "first": {
+    "awake_seconds": 569.513591,
+    "budget_seconds": 930,
+    "cpu_seconds": 545.099365,
+    "free_bytes_before": 144179200000,
+    "launched_utc": "2026-11-21T09:50:16.515432+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "results/coregate360_1551_20261121/generated/rehearsal/rehearse-first.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 2315649024,
+    "reaped": true,
+    "returncode": 130,
+    "watchdog": null
+  },
+  "first_certificate_seconds": 138.15521879203152,
+  "free_bytes": 140492800000,
+  "interrupted_child": {
+    "status": "INTERRUPTED",
+    "timing": {
+      "awake_seconds": 22.163461,
+      "budget_seconds": 600.0,
+      "cpu_seconds": 21.078324,
+      "free_bytes_before": 144179200000,
+      "launched_utc": "2026-11-21T09:59:23.555081+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "results/coregate360_1551_20261121/generated/rehearsal/cells/opened-shuffle/attempt-001/worker.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 1076576256,
+      "reaped": true,
+      "returncode": -9,
+      "watchdog": "interrupted"
+    }
+  },
+  "no_fresh_inputs_or_answers_in_checkout": true,
+  "planted_correct": 1027,
+  "remaining_seconds": 9830.706,
+  "result": {
+    "answers_opened_utc": "2026-11-21T10:03:16.656795+00:00",
+    "cells": {
+      "opened-en0": {
+        "C1": {
+          "certified_residual_positions": [],
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "exact_messages": 9,
+          "rank": 14,
+          "text_sha256": "d1fd2ca52665530b87a7c57c4224be15ea14d6a18eaee37a1ae3cdc7939d162e",
+          "total": 1027
+        },
+        "C1_rule": "R2",
+        "admitted": 400,
+        "attempt": "attempt-001",
+        "attempt_first_certificate_seconds": 138.15521879203152,
+        "first_certificate_seconds": 138.15521879203152,
+        "first_under_1500": true,
+        "first_under_4200": true,
+        "kind": "root",
+        "readable": 41,
+        "solver_status": "TEXT_LIMIT",
+        "status": "DONE"
+      },
+      "opened-shuffle": {
+        "C1": null,
+        "C1_rule": "abstain",
+        "admitted": 0,
+        "attempt": "attempt-002",
+        "attempt_first_certificate_seconds": null,
+        "first_certificate_seconds": null,
+        "first_under_1500": null,
+        "first_under_4200": null,
+        "kind": "shuffle",
+        "readable": 0,
+        "silent": true,
+        "solver_status": "UNSAT",
+        "status": "DONE"
+      }
+    },
+    "graded_utc": "2026-11-21T10:03:16.691375+00:00",
+    "hits": 1,
+    "mode": "rehearsal",
+    "output_seal": {
+      "bytes": 1078,
+      "path": "results/coregate360_1551_20261121/generated/rehearsal/OUTPUT_SEAL.json",
+      "sha256": "f747eea5b78a2d25b7e8b00d73595c52af4da5432f5fc1b081e8c737eabf4ac6"
+    },
+    "required_hits": 1,
+    "roots": 1,
+    "shuffles": 1,
+    "silent_shuffles": 1,
+    "status": "PASS",
+    "wrong_picks": 0
+  },
+  "resume": {
+    "awake_seconds": 211.484567,
+    "budget_seconds": 930,
+    "cpu_seconds": 199.814772,
+    "free_bytes_before": 142950400000,
+    "launched_utc": "2026-11-21T09:59:46.035544+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "results/coregate360_1551_20261121/generated/rehearsal/rehearse-resume.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 2399289344,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "retained": {
+    "bytes": 1586,
+    "path": "results/coregate360_1551_20261121/generated/rehearsal/RESULT.json",
+    "sha256": "cd092706b3cb5e9d05d8879e0f5929a22b9747dc9b39dc1ecf87f4c275a99f7d"
+  },
+  "reused_en0_marker_sha256": "84bedc4067d74e4dd4633b5cc9e243d667631558cb8304edbf8688b941756034",
+  "revision": "75980679edfc8e927edee674ab75c9d54d20d888",
+  "shuffle_attempts": 2,
+  "shuffle_status": "UNSAT",
+  "status": "PASS",
+  "utc": "2026-11-21T10:03:17.580277+00:00"
+}
