@@ -1,0 +1,226 @@
+{
+  "utc": "2026-11-21T10:41:47Z",
+  "awake_seconds": 4103.5381040840875,
+  "remaining_seconds": 8496.461895915912,
+  "free_bytes": 136806400000,
+  "status": "KEEPS",
+  "reads": 3,
+  "wrong": 0,
+  "shuffle_silent": true,
+  "complete": true,
+  "cases": {
+    "en0": {
+      "layouts": {
+        "floor-03-rev": {
+          "status": "TEXT_LIMIT",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 400,
+          "first_model_seconds": 395.11175174999516,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 395.1926454589702,
+          "complete_sat_models": 400,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2309865472,
+          "excluded": 0,
+          "conflicts": 436807,
+          "best_correct": 1027
+        }
+      },
+      "retained": [
+        "floor-03-rev"
+      ],
+      "true_layout": "floor-03-rev",
+      "true_retained": true,
+      "distinct": 400,
+      "first_certificate_seconds": 395.1926454589702,
+      "best": 1027,
+      "picked": 1026,
+      "selection": {
+        "correct": 1026,
+        "layout": "floor-03-rev",
+        "rule": "R2",
+        "text_sha256": "946de070e41c08eef53cd0bc01c0b382dcb05141b571803d12707bfcd3b907ed",
+        "exact_messages": 9,
+        "residuals": [
+          1026
+        ],
+        "residuals_certified": 1
+      },
+      "C1_rule": "R2",
+      "floor_candidates": 25,
+      "complete": true,
+      "read": true,
+      "wrong": false,
+      "outcome": "read"
+    },
+    "en1": {
+      "layouts": {
+        "stride-15": {
+          "status": "CAPPED",
+          "watchdog": "time",
+          "evaluable": true,
+          "certificates": 143,
+          "first_model_seconds": 95.34024479205254,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 95.41770841705147,
+          "complete_sat_models": 143,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2241019904,
+          "excluded": 0,
+          "conflicts": 391586,
+          "best_correct": 1024
+        }
+      },
+      "retained": [
+        "stride-15"
+      ],
+      "true_layout": "stride-15",
+      "true_retained": true,
+      "distinct": 143,
+      "first_certificate_seconds": 95.41770841705147,
+      "best": 1024,
+      "picked": 1024,
+      "selection": {
+        "correct": 1024,
+        "layout": "stride-15",
+        "rule": "R2",
+        "text_sha256": "02ae5d275bfafc13d56a49ca247a01c957ea6effd381e6e8e32c33814b8deba6",
+        "exact_messages": 9,
+        "residuals": [
+          546,
+          547,
+          548
+        ],
+        "residuals_certified": 3
+      },
+      "C1_rule": "R2",
+      "floor_candidates": 143,
+      "complete": true,
+      "read": true,
+      "wrong": false,
+      "outcome": "read"
+    },
+    "fi0": {
+      "layouts": {
+        "stride-01": {
+          "status": "CAPPED",
+          "watchdog": "time",
+          "evaluable": true,
+          "certificates": 0,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": null,
+          "complete_sat_models": 0,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2201354240,
+          "excluded": 0,
+          "conflicts": 620223,
+          "best_correct": null
+        }
+      },
+      "retained": [
+        "stride-01"
+      ],
+      "true_layout": "stride-01",
+      "true_retained": true,
+      "distinct": 0,
+      "first_certificate_seconds": null,
+      "best": null,
+      "picked": null,
+      "selection": null,
+      "C1_rule": "abstain",
+      "floor_candidates": 0,
+      "complete": true,
+      "read": false,
+      "wrong": false,
+      "outcome": "no certificate (wall)"
+    },
+    "fi1": {
+      "layouts": {
+        "floor-03-rev": {
+          "status": "CAPPED",
+          "watchdog": "time",
+          "evaluable": true,
+          "certificates": 63,
+          "first_model_seconds": 508.5115390829742,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 508.64528308296576,
+          "complete_sat_models": 63,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2349400064,
+          "excluded": 0,
+          "conflicts": 324231,
+          "best_correct": 1025
+        }
+      },
+      "retained": [
+        "floor-03-rev"
+      ],
+      "true_layout": "floor-03-rev",
+      "true_retained": true,
+      "distinct": 63,
+      "first_certificate_seconds": 508.64528308296576,
+      "best": 1025,
+      "picked": 1025,
+      "selection": {
+        "correct": 1025,
+        "layout": "floor-03-rev",
+        "rule": "R2",
+        "text_sha256": "fa38574fd1e0a8dffd5d983cde1345a3c1f3e691b2388594434a3391dc1ed729",
+        "exact_messages": 9,
+        "residuals": [
+          195,
+          199
+        ],
+        "residuals_certified": 2
+      },
+      "C1_rule": "R2",
+      "floor_candidates": 57,
+      "complete": true,
+      "read": true,
+      "wrong": false,
+      "outcome": "read"
+    },
+    "shuffle": {
+      "layouts": {
+        "floor-03-rev": {
+          "status": "UNSAT",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 0,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": null,
+          "complete_sat_models": 0,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 1490272256,
+          "excluded": 0,
+          "conflicts": 282674,
+          "best_correct": null
+        }
+      },
+      "retained": [
+        "floor-03-rev"
+      ],
+      "true_layout": null,
+      "true_retained": null,
+      "distinct": 0,
+      "first_certificate_seconds": null,
+      "best": null,
+      "picked": null,
+      "selection": null,
+      "C1_rule": "abstain",
+      "floor_candidates": 0,
+      "complete": true,
+      "read": false,
+      "wrong": false,
+      "outcome": "silent"
+    }
+  }
+}

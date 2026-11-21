@@ -1,0 +1,71 @@
+{
+  "utc": "2026-11-21T09:52:51Z",
+  "awake_seconds": 1167.6253968341043,
+  "remaining_seconds": 11432.374603165896,
+  "free_bytes": 144179200000,
+  "status": "PASS",
+  "pilot": [
+    {
+      "arm": "pilot-tied",
+      "seal": {
+        "output": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/tr1552/pools/360/pilot-tied/fi1/pool.json",
+          "bytes": 3777668,
+          "sha256": "76f80a8ae19b8193c720029be6283a6699234d3206aec6403b51690259948d56"
+        },
+        "timing": {
+          "argv": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/tr1552_worker.py",
+            "solve",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/tr1552/pools/360/pilot-tied/fi1/pool.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/tr1552/true/fi1/packet.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/tr1552/true/fi1/root.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/results/tiecore360_1549_20261121/CORE_TIES.json",
+            "777683.9162827079",
+            "777084.716282708",
+            "400"
+          ],
+          "cwd": "/Users/vycdev/code/NoitaEyePuzzle/generated/tr1552/pools/360/pilot-tied/fi1/worker",
+          "cap_seconds": 600,
+          "free_bytes": 146227200000,
+          "launched_utc": "2026-11-21T09:42:50Z",
+          "pid": 64208,
+          "returncode": 0,
+          "peak_rss_bytes": 2273935360,
+          "awake_seconds": 599.8680046669906,
+          "reaped": true,
+          "watchdog": null,
+          "budget_seconds": 600
+        }
+      },
+      "status": "CAPPED",
+      "count": 126,
+      "first": 200.59128179203253
+    }
+  ],
+  "true_layout_survives": {
+    "en0": true,
+    "en1": true,
+    "fi0": true,
+    "fi1": true
+  },
+  "retained": {
+    "en0": [
+      "floor-03-rev"
+    ],
+    "en1": [
+      "stride-15"
+    ],
+    "fi0": [
+      "stride-01"
+    ],
+    "fi1": [
+      "floor-03-rev"
+    ],
+    "shuffle": [
+      "floor-03-rev"
+    ]
+  }
+}

@@ -1,3 +1,27 @@
+
+## Daily summary — November 21, 2026, step 1552
+
+We gave a program 360 letters from the starts of the messages in four practice puzzles and hid the arrangement of the card readers.
+The program found the correct arrangement for each puzzle.
+Clues from repeated passages helped it read three puzzles nearly in full, and every chosen text reproduced all nine scrambled messages.
+Without those clues the program read only one of the same three puzzles, and the shuffled puzzle yielded no text.
+The next test will repeat the trial on four new practice puzzles with the answers sealed.
+
+## Step 1552 · TIEREAD360
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1552-PREFLIGHT | Combine the 1544 equality clauses with frozen readers-withheld E+P and verify finite tied and untied sets. | PASS. Eight layouts in 80 seven-card tied comparisons with matching untied sets and an unchanged empty-tie clause hash. Four planted keys SAT with nine exact replays each. One legal wrong row preserving all 360 reads UNSAT. |
+| 1552-REFUTER | Keep the planted reader arrangement using the frozen prefix refuter and verify that the tied FI1 pilot produces a certificate. | PASS. Exactly one layout retained for each plant, all four planted layouts survived. FI1 pilot first certificate at 200.59 s and 126 in the 600 s cap. |
+| 1552-TIED | Test whether the core copy rules restore recovery with the F layouts withheld at 360 letters. | SIGNAL on opened synthetic practice. KEEPS at 3/4, zero wrong picks, shuffle UNSAT. Picks EN0 1,026, EN1 1,024 and FI1 1,025 of 1,027. FI0 timed out with zero certificates. All six selected differences certified by nine exact replays per pick. |
+| 1552-CONTROL | Remove the ties from the same retained layouts for the three tied reads at the same per-layout budget. | Tied 3/3, untied 1/3. Untied FI1 selected 1,025/1,027. Untied EN0 and EN1 returned zero certificates. The three tied reads ended the 400-letter extension under the trial rule. |
+
+| Law | Readers | Cards | Geometry | Known | Budget per retained layout | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | F withheld | 29 | Eye-geometry core letter ties | 360 dev | 1,200 s per plant, 900 s shuffle, 400 texts | KEEPS. 3/4 reads, 0 wrong picks, UNSAT shuffle. |
+
+[Report](TIEREAD360_20261121.md) · [Receipts](../results/tieread360_1552_20261121/)
+
 ## Daily summary — November 21, 2026, step 1547
 
 We tested four new English and Finnish practice puzzles with 360 letters supplied in each.
@@ -5,6 +29,23 @@ The repeated passages gave the program twenty additional letter positions per pu
 It read two puzzles exactly, falling short of the three needed to pass.
 The program made no wrong picks and chose no answers for the four shuffled puzzles.
 The next test will try a smaller set of repeat clues on the two puzzles that yielded no candidates.
+
+## Step 1553 · TIEBLIND360
+
+Ciphertext-derived copy ties contradicted the true key on all four opened practice puzzles, while four matched shuffles added no ties. The frozen decoder gave 0 readable picks out of four with blind ties and 0 wrong picks, compared with three readable picks and zero wrong picks in the archived comparison.
+
+| Law | Readers | Cards | Geometry | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | ---: | --- | --- |
+| L1249 | Supplied floor | 29 | Eye-geometry plants and matched suffix shuffles | 360 | Frozen step 1310 repair search at 20 s / 5,000 repairs | NOTHING for hard blind ties. Wrong pairs EN0/EN1/FI1/FI0 8/63/17/11, true keys 0/4 SAT in either tied arm. Zero added pairs in 4/4 shuffles. [Receipts](../results/tieblind360_1553_20261121/STAGE1.json) |
+| L1249 | Supplied floor | 29 | Same plants, ciphertext-derived core vs 1549 oracle | 360 | Frozen E+P and C1, 1,200 s per case | NOTHING for readable text. BLIND-HURTS with 0/4 reads and 0 wrong picks, versus 3/4 and zero wrong with oracle ties. The EN0 suffix shuffle proved UNSAT. [Report](TIEBLIND360_20261121.md) |
+
+## Step 1551 · COREGATE360
+
+Four fresh English and Finnish practice puzzles use randomly drawn copy repairs, with the solver given only the ties shared by all 940 repairs. The runner accepted the frozen test with four matched shuffles, and grading is pending.
+
+| Law | Readers | Cards | Geometry | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Eye-geometry copies, core ties, random repair branch | 360 sealed fresh | 7,200 s per root, 4,200 s per shuffle | Pending. Four sealed roots and four matched shuffles. [Report](COREGATE360_20261121.md) |
 
 ## Step 1547 · EYEGATE360
 

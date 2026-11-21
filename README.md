@@ -1,6 +1,12 @@
 # Noita Eye Messages
 
+**TIEREAD360, step 1552.** With layouts drawn from family F and withheld, the core copy ties gave 3/4 readable practice texts at 360 supplied letters. All picks replayed exactly and the shuffle was unsatisfiable. [Report](notes/TIEREAD360_20261121.md)
+
+**COREGATE360, step 1551.** A separate sealed 360-letter gate with the floor layout supplied and the core ties was accepted for a long run. Grading is pending. [Report](notes/COREGATE360_20261121.md)
+
 **EYEGATE360, step 1547.** At 360 supplied letters, two of four sealed practice plants recovered exactly. C1 made zero wrong picks, and all four shuffles stayed silent. [Report](notes/EYEGATE360_20261121.md)
+
+**Copy clues, steps 1548–1549.** Copy-start deck links dropped the 300-letter practice reads from 2/4 to 0/4. Core letter ties kept 3/4 reads at 360 supplied letters with the floor layout given and a silent shuffle. [Deck links](notes/DECKLINK29_20261121.md) · [Core ties](notes/TIECORE360_20261121.md)
 
 **COPYTIE29, step 1544.** At 360 letters the tied arm read 3/4 and the untied arm read 1/4. Key ambiguity remained on all four plants. [Report](notes/COPYTIE29_20261121.md)
 

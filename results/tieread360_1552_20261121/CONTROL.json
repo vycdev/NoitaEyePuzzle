@@ -1,0 +1,129 @@
+{
+  "utc": "2026-11-21T11:21:48Z",
+  "awake_seconds": 6504.724763084087,
+  "remaining_seconds": 6095.275236915913,
+  "free_bytes": 136806400000,
+  "status": "COMPLETE",
+  "cases": {
+    "en0": {
+      "layouts": {
+        "floor-03-rev": {
+          "status": "CAPPED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 0,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": null,
+          "complete_sat_models": 0,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 1364279296,
+          "excluded": 0,
+          "conflicts": 399477,
+          "best_correct": null
+        }
+      },
+      "retained": [
+        "floor-03-rev"
+      ],
+      "true_layout": "floor-03-rev",
+      "true_retained": true,
+      "distinct": 0,
+      "first_certificate_seconds": null,
+      "best": null,
+      "picked": null,
+      "selection": null,
+      "C1_rule": "abstain",
+      "floor_candidates": 0,
+      "complete": true,
+      "read": false,
+      "wrong": false,
+      "outcome": "no certificate (wall)"
+    },
+    "en1": {
+      "layouts": {
+        "stride-15": {
+          "status": "CAPPED",
+          "watchdog": "time",
+          "evaluable": true,
+          "certificates": 0,
+          "first_model_seconds": null,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": null,
+          "complete_sat_models": 0,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 1445445632,
+          "excluded": 0,
+          "conflicts": 278069,
+          "best_correct": null
+        }
+      },
+      "retained": [
+        "stride-15"
+      ],
+      "true_layout": "stride-15",
+      "true_retained": true,
+      "distinct": 0,
+      "first_certificate_seconds": null,
+      "best": null,
+      "picked": null,
+      "selection": null,
+      "C1_rule": "abstain",
+      "floor_candidates": 0,
+      "complete": true,
+      "read": false,
+      "wrong": false,
+      "outcome": "no certificate (wall)"
+    },
+    "fi1": {
+      "layouts": {
+        "floor-03-rev": {
+          "status": "CAPPED",
+          "watchdog": null,
+          "evaluable": true,
+          "certificates": 70,
+          "first_model_seconds": 192.92583483306225,
+          "first_model_snapshot_upper_seconds": null,
+          "first_certificate_seconds": 193.0106120420387,
+          "complete_sat_models": 70,
+          "partial_replays": null,
+          "replay_rejections": 0,
+          "peak_rss_bytes": 2424881152,
+          "excluded": 0,
+          "conflicts": 792873,
+          "best_correct": 1025
+        }
+      },
+      "retained": [
+        "floor-03-rev"
+      ],
+      "true_layout": "floor-03-rev",
+      "true_retained": true,
+      "distinct": 70,
+      "first_certificate_seconds": 193.0106120420387,
+      "best": 1025,
+      "picked": 1025,
+      "selection": {
+        "correct": 1025,
+        "layout": "floor-03-rev",
+        "rule": "guarded R0",
+        "text_sha256": "fa38574fd1e0a8dffd5d983cde1345a3c1f3e691b2388594434a3391dc1ed729",
+        "exact_messages": 9,
+        "residuals": [
+          195,
+          199
+        ],
+        "residuals_certified": 2
+      },
+      "C1_rule": "guarded R0",
+      "floor_candidates": 9,
+      "complete": true,
+      "read": true,
+      "wrong": false,
+      "outcome": "read"
+    }
+  },
+  "reads": 1
+}
