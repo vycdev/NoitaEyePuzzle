@@ -263,7 +263,7 @@ def prepare():
     dependencies = [pin(Path("scripts") / name) for name in ("bg1535_run.py", "sp1534_formula.py",
                     "fd1530_plants.py", "fd1530_run.py", "kn25_1493_fresh.py")]
     from rv1454_grade import GUARDS
-    dependencies.append(verify(frozen[str(GUARDS)]))
+    dependencies.append(verify(frozen[str(GUARDS.relative_to(controller.ROOT))]))
     return dict(books=sources, offsets=offsets, prefixes=PREFIXES, seed_digest=digest(SEEDS),
                 shuffle_attempts=attempts, fresh_ciphertext_sha256=sorted(fresh), archived_P4=archived,
                 archive_baseline=archive_baseline, frozen_scripts=frozen_scripts, dependencies=dependencies,
