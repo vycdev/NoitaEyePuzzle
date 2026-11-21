@@ -1,0 +1,115 @@
+{
+  "version": "CaDiCaL rel-3.0.0",
+  "pinned_source_archive": {
+    "path": "generated/sv1541/cache/cadical-source/upstream.tar.gz",
+    "bytes": 885834,
+    "sha256": "282b1c9422fde8631cb721b86450ae94df4e8de0545c17a69a301aaa4bf92fcf"
+  },
+  "inspected": [
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/options.hpp",
+      "bytes": 25710,
+      "sha256": "31dd62610b1b89bc19df0aabbeb714d79b5d86284be1b753b23f31ae00cb01af"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/decide.cpp",
+      "bytes": 10146,
+      "sha256": "a29aedcec6a2e3c1f6f6bfe244ed267aa037aeba046f8a077236b7640d954f39"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/internal.cpp",
+      "bytes": 36128,
+      "sha256": "2d12a8bad62535cd8fc1c9ba3e440a61db8fe67f8396363690e44d3052362404"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/propagate.cpp",
+      "bytes": 18520,
+      "sha256": "cca03a2ed68b861de341c523a76f2eaa3a45cb1dc1f64e989e74bebc5d6379d2"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/stats.hpp",
+      "bytes": 17140,
+      "sha256": "f3d10abbd018f46a852e59ac501cb0b0c09d565b63b9c67487b9798e63949344"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/stats.cpp",
+      "bytes": 47897,
+      "sha256": "daae5970a2fed225a01931ddb8185c389f0cad8260e4cb29eeffd16c604fe0da"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/solver.cpp",
+      "bytes": 57693,
+      "sha256": "b93c39a035ae30c3eba61183d1fdb00e5493142d6e792542a6f32555d10dfdcd"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/random.hpp",
+      "bytes": 2226,
+      "sha256": "aa5717b982f62363d80a325f01304e75fd2667b654e66ee140232af4b8b3389a"
+    }
+  ],
+  "relevant_source": {
+    "defaults": "seed=0, randec=0, randecinit=1000 conflicts, randecint=500, randeclength=10, randecfocused=1, randecstable=0. The engine sets seed=1409 before the adapter.",
+    "first_trigger": "init_search_limits sets stats.conflicts + randecinit on the first initialization and keeps it on later incremental initializations.",
+    "interval": "After sequence number k starts at conflict c, the next threshold is c + k*ln(k)*randecint.",
+    "length": "The random sequence tries floor(randeclength*ln(k+10)) conflicts. Propagation decrements the remaining length on a conflict.",
+    "depth": "A sequence can begin only at or below the assumption/constraint decision depth, and only while a decision is needed. An active sequence can choose variables deeper in the trail.",
+    "modes": "The focused and stable mode switches independently permit random variable choices. D1 enables both.",
+    "phase": "The seeded draw uses the existing variable IDs and accumulated decisions. The separate decide_phase path handles polarity and the explicit signed hints."
+  },
+  "D1": {
+    "randec": 1,
+    "randecinit": 2,
+    "randecint": 0,
+    "randeclength": 1,
+    "randecfocused": 1,
+    "randecstable": 1
+  },
+  "counter_audit": {
+    "initial_observer": "Native statistics text was empty on the pinned quiet build. These children are recorded in PRINT_PROBE.json. The options, solver binary, seeds and input formula were unchanged for the counter retry.",
+    "direct_read_only": "Read signed 64-bit fields of the same in-process solver. Gate on the exact binary hash and check the conflicts and decisions fields against PySAT on every probe call. Timed runs never read these fields.",
+    "solver_internal_pointer_offset": "0x8",
+    "public_counter_offsets": {
+      "conflicts": "0x1208",
+      "decisions": "0x1210"
+    },
+    "random_counter_offsets": {
+      "decisions": "0x1af8",
+      "phases": "0x1b00"
+    },
+    "arm64_symbols": {
+      "get_statistic_value": "0x1fd1b8",
+      "next_random_decision": "0x1980b0",
+      "start_random_sequence": "0x198024"
+    },
+    "member_access_instructions": {
+      "pointer": "1fd1e8: ldr x20, [x20, #0x8]",
+      "public_conflicts": "1fd2c8: ldr x0, [x20, #0x1208]",
+      "public_decisions": "1fd2d8: ldr x0, [x20, #0x1210]",
+      "random_decisions": "1981b0: ldr x11, [x0, #0x1af8]; 1981b4: add x11, x11, #0x1; 1981b8: str x11, [x0, #0x1af8]",
+      "random_phases": "19803c: ldr x8, [x0, #0x1b00]; 198040: add x19, x8, #0x1; 198044: str x19, [x0, #0x1b00]"
+    }
+  },
+  "grading_and_sealing": [
+    {
+      "path": "scripts/sd1540_grade.py",
+      "bytes": 8713,
+      "sha256": "4e2abe5c58ed296dcff2b2f0b9722250c076720e33fefafb87d9cbf099a767e8"
+    },
+    {
+      "path": "scripts/sd1540_run.py",
+      "bytes": 6170,
+      "sha256": "65c264b80a5e73bfd0c4461e56ca338628937161254baa2c3bc4ce3409b3972d"
+    },
+    {
+      "path": "scripts/sd1540_inputs.py",
+      "bytes": 12978,
+      "sha256": "ded676969b92a5c4572d11fbda413361121090475d7214bfb82309cbee21dca8"
+    },
+    {
+      "path": "scripts/sd1540_watch.py",
+      "bytes": 8147,
+      "sha256": "84ad84c7d92a18cf6c120242cf63a1dd2d96ea10048004748fe3f8316879f847"
+    }
+  ],
+  "spaced_seeds": "The first preflight pair used consecutive seeds. Its seed plus decision-count inputs coincided at all sixteen sampled boundaries, and the restart and conflict totals were identical. Before the plan freeze, keep the first seed and space the six starts by 104729. No P1 or other timed root run informed the change."
+}
