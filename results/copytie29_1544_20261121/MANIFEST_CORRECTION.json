@@ -1,0 +1,58 @@
+{
+  "utc": "2026-11-21T06:23:11.500066+00:00",
+  "awake_seconds": 8724.462,
+  "remaining_seconds": 3875.538,
+  "free_bytes": 150732800000,
+  "status": "PASS",
+  "original": {
+    "path": "results/copytie29_1544_20261121/INPUTS.json",
+    "bytes": 23254,
+    "sha256": "7b030b03b6a0cbdb200ce44e2b7396f45caed93b77cbc266d6a4f274c9adc030"
+  },
+  "label": "en0-360",
+  "incorrect_row": {
+    "nominal": 360,
+    "tied": 380,
+    "known_classes": 231,
+    "packet": {
+      "path": "generated/ct1544/inputs/shuffle-360.txt",
+      "bytes": 13889,
+      "sha256": "2b24db1a05fa2c461e9cefd74f42bc6ebf628ef97b5d5c3b7a5d23226b427f22"
+    },
+    "root": {
+      "path": "generated/ct1544/inputs/shuffle-360.root.json",
+      "bytes": 76033,
+      "sha256": "b4a99dd8720c2f451d28fbbda0c6b41310607a751790845569847345bd7bb608"
+    },
+    "prefix": {
+      "path": "generated/ct1544/inputs/shuffle-360.root.txt",
+      "bytes": 10002,
+      "sha256": "75f0a3b6bd91ba74f6be3be19267fe354ba887d963aee45b329bb2f686ec7d06"
+    }
+  },
+  "corrected_row": {
+    "nominal": 360,
+    "tied": 380,
+    "known_classes": 231,
+    "packet": {
+      "path": "generated/ct1544/inputs/en0-360.txt",
+      "bytes": 13889,
+      "sha256": "1d445fa703b984bc378ee879b9f8e8e5bd9659ac95ecf84663d9e27abbafb0ea"
+    },
+    "root": {
+      "path": "generated/ct1544/inputs/en0-360.root.json",
+      "bytes": 76032,
+      "sha256": "6d637e8253d3e19c7976fee793a1c87278d4a3114fe8953b46d5a1afbe23c238"
+    },
+    "prefix": {
+      "path": "generated/ct1544/inputs/en0-360.root.txt",
+      "bytes": 10002,
+      "sha256": "75f0a3b6bd91ba74f6be3be19267fe354ba887d963aee45b329bb2f686ec7d06"
+    }
+  },
+  "plant_ciphertext_sha256": "d5da52217d2f2dce2293d4def31522e64d6a26750de1c66efc020429d807c169",
+  "packet_byte_identical_to_regeneration": true,
+  "same_prefix_input_and_root_domains_as_shuffle": true,
+  "cause": "The two manifest entries held one dictionary, so adding shuffle pins overwrote EN0-360 pins.",
+  "scope": "The freeze is preserved. The source, seeds and plant ciphertext hash were always pinned. The archived commands and replay audit use the distinct English packet and root. The runner now makes an independent metadata row and checks each pin path."
+}

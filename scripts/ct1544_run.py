@@ -205,7 +205,7 @@ def prepare():
                 assert opening(shuffled, g['opening_pairs'], env['lcp'])
                 save_case(SHUFFLE, replace(case, ciphertext=shuffled))
                 assert input_files(label)[1].read_bytes() == input_files(SHUFFLE)[1].read_bytes()
-                by_label[SHUFFLE] = by_label[label]
+                by_label[SHUFFLE] = by_label[label].copy()
     return dict(plants=constructed, labels=by_label, prefixes=prefixes, null_seed=NULL_SEED, shuffle=shuffle,
                 geometry=geometry_pin, tie_map=pin(TIES), frozen_scripts=bridge, assets=assets,
                 exporter=exporter, alias_audit=alias_audit,
@@ -286,8 +286,9 @@ def evaluate(jobs, end, seal_name):
     spec = read(INPUTS)
     verify(spec['tie_map'])
     for _, label, _ in jobs:
-        for field in ('packet', 'root'):
-            verify(spec['labels'][label][field])
+        packet, _, root = input_files(label)
+        for field, path in (('packet', packet), ('root', root)):
+            assert Path(verify(spec['labels'][label][field])['path']) == path
     timings = run([job for job, _, _ in jobs], end)
     groups = read(TIES)['nonsingleton_classes']
     selections = {}

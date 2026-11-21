@@ -1,0 +1,145 @@
+{
+  "utc": "2026-11-21T04:18:23.181515+00:00",
+  "awake_seconds": 1236.173,
+  "remaining_seconds": 11363.827,
+  "free_bytes": 150732800000,
+  "status": "ADVANCE",
+  "runs": {
+    "pilot-en0-360-tied": {
+      "label": "en0-360",
+      "engine": "E+P",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ct1544_worker.py",
+          "solve",
+          "generated/ct1544/inputs/en0-360.txt",
+          "generated/ct1544/inputs/en0-360.root.json",
+          "generated/ct1544/outputs/pilot-en0-360-tied.json",
+          "757606.1415301659",
+          "757006.941530166",
+          "results/copytie29_1544_20261121/TIES.json"
+        ],
+        "launched_utc": "2026-11-21T04:08:12.894443+00:00",
+        "free_bytes_before": 150732800000,
+        "budget_seconds": 600,
+        "awake_seconds": 547.037776,
+        "watchdog": null,
+        "peak_rss_bytes": 2320744448,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 531.988652,
+        "log": {
+          "path": "generated/ct1544/tmp/pilot-en0-360-tied.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 400,
+      "messages_replayed": 3600,
+      "first_certificate_seconds": 161.57007075008005,
+      "certificate_file": {
+        "path": "generated/ct1544/certificates/pilot-en0-360-tied.jsonl",
+        "bytes": 2038829,
+        "sha256": "b637b7d637324cd0e3614319ca02393324b53dfecbacebb06918dcb13ffa1e02"
+      },
+      "solver_snapshot": {
+        "path": "generated/ct1544/outputs/pilot-en0-360-tied.json",
+        "bytes": 11948378,
+        "sha256": "a544e80228653767b146850f8d6e211933d9ead0fee449d550e40042b47fb883"
+      },
+      "readable_pool": 20,
+      "C1_rule": "R2",
+      "C1_pick_sha256": "d1fd2ca52665530b87a7c57c4224be15ea14d6a18eaee37a1ae3cdc7939d162e",
+      "arm": "tied",
+      "nominal_known": 360,
+      "effective_known": 380,
+      "distinct_legal_texts": 400,
+      "texts_matching_ties": 400,
+      "initial_cnf": {
+        "variables": 543651,
+        "clauses": 4264512,
+        "literals": 12654193
+      },
+      "tie_clauses": {
+        "clauses": 13230,
+        "literals": 26136
+      },
+      "best_correct": 1027,
+      "C1_correct": 1027,
+      "evaluable": true,
+      "hit": true,
+      "wrong_pick": false,
+      "shuffle_silent": null
+    },
+    "pilot-en0-360-untied": {
+      "label": "en0-360",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/kn25_1493_eager.py",
+          "generated/ct1544/inputs/en0-360.txt",
+          "generated/ct1544/inputs/en0-360.root.json",
+          "generated/ct1544/outputs/pilot-en0-360-untied.json",
+          "757606.152305541",
+          "400",
+          "757006.952305541",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-21T04:08:12.905280+00:00",
+        "free_bytes_before": 150732800000,
+        "budget_seconds": 600,
+        "awake_seconds": 599.356732,
+        "watchdog": null,
+        "peak_rss_bytes": 2229960704,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 583.956869,
+        "log": {
+          "path": "generated/ct1544/tmp/pilot-en0-360-untied.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 18,
+      "messages_replayed": 162,
+      "first_certificate_seconds": 182.88423583400436,
+      "certificate_file": {
+        "path": "generated/ct1544/certificates/pilot-en0-360-untied.jsonl",
+        "bytes": 91758,
+        "sha256": "818981881d1564505152d1610cf8bf2da05e47a702d4c366388b7a39cb11da14"
+      },
+      "solver_snapshot": {
+        "path": "generated/ct1544/outputs/pilot-en0-360-untied.json",
+        "bytes": 542973,
+        "sha256": "16113fe15389068be47a7406251b6801fe0cd22fb1313d8f1c6302fd08a6525e"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "arm": "untied",
+      "nominal_known": 360,
+      "effective_known": 360,
+      "distinct_legal_texts": 18,
+      "texts_matching_ties": 18,
+      "initial_cnf": {
+        "variables": 543651,
+        "clauses": 4251282,
+        "literals": 12628057
+      },
+      "tie_clauses": null,
+      "best_correct": 949,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null
+    }
+  },
+  "advances": true
+}

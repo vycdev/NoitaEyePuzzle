@@ -1,5 +1,7 @@
 # Noita Eye Messages
 
+**COPYTIE29, step 1544.** At 360 letters the tied arm read 3/4 and the untied arm read 1/4. Key ambiguity remained on all four plants. [Report](notes/COPYTIE29_20261121.md)
+
 **MISSTRACE29, step 1529.** Neither English miss repeated a certificate through 40% oracle pins. Both misses had higher move disagreement rates than the hits at 10,000 conflicts. The first phase hint and unhinted comparator both returned zero certificates at 391 known letters. [Report](notes/MISSTRACE29_20261120.md)
 
 **SELFLOOR, step 1526.** The best held-out readability floors accepted 5/64 English and 6/64 Finnish positives with zero negative accepts. The replacement stopped at calibration. [Report](notes/SELFLOOR_20261120.md)

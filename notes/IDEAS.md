@@ -1,3 +1,25 @@
+## Daily summary — November 21, 2026, step 1544
+
+We used repeated passages to give the puzzle program extra clues in four practice sets.
+Every set still had several keys that produced exactly the same text.
+With 360 letters supplied, the program read 3 practice sets with the repeat clues and 1 without them.
+The shuffled comparison yielded no chosen answer.
+The next experiment will use fresh books to retest the result.
+
+## Step 1544 · COPYTIE29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1544-CLAUSES | Compare the tied SAT formula with exact small puzzles and archived E+P. | PASS. Six exact key and text sets, unchanged empty-tie hash and archived first certificate, eight supplied-key checks and one wrong row rejected. Every planted text has multiple verified keys. |
+| 1544-360 | Add copy ties at 360 supplied letters and compare against the same E+P without ties. | DEVELOPMENT PASS. 3/4 tied reads and 1/4 untied at 360. Matched null silent. 0 wrong picks overall. |
+| 1544-300 | Run the tied 300-letter rung if at least two tied arms read at 360. | At 300 letters, tied C1 read 2/4. |
+
+| Law | Readers | Cards | Geometry | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Eye-geometry copies tied | 360 → 380 and 300 → 302 | 1,200 s main arms, 900 s null | 3/4 tied reads and 1/4 untied at 360. At 300 letters, tied C1 read 2/4. |
+
+[Report](COPYTIE29_20261121.md) · [Receipts](../results/copytie29_1544_20261121/)
+
 ## Daily summary — November 21, 2026, step 1539
 
 We tested three practice puzzles with 360 of their letters supplied.
