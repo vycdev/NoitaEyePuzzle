@@ -1,0 +1,657 @@
+{
+  "utc": "2026-11-21T12:31:52.300674+00:00",
+  "awake_seconds": 653.299,
+  "remaining_seconds": 11946.701,
+  "free_bytes": 136396800000,
+  "status": "PASS",
+  "cases": {
+    "1553-en0": {
+      "pairs": 387,
+      "classes": 800,
+      "tied_classes": 135,
+      "implied": 0,
+      "conflicting_crib_classes": 0,
+      "wrong_pairs": 0,
+      "planted_key": "SAT",
+      "repairs": 1431,
+      "direct_pairs": 343,
+      "evidence": {
+        "path": "results/tiecorrob360_1558_20261121/1553-EN0_DIRECT.jsonl",
+        "bytes": 69651,
+        "sha256": "b41e3b20cded23a1aea71df6ef63e52bc6c6a809fbe8413aa74232f8f6240551"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "keyed",
+          "generated/cr1558/historical/tc1549/inputs/en0-360.txt",
+          "generated/cr1558/historical/tc1549/inputs/en0-360.root.json",
+          "generated/cr1558/historical/tc1549/answers/en0.json",
+          "generated/cr1558/outputs/1553-en0-trim-replay-grid.json",
+          "generated/cr1558/outputs/1553-en0-trim-replay-keyed.json"
+        ],
+        "launched_utc": "2026-11-21T12:25:05.891193+00:00",
+        "budget_seconds": 75,
+        "awake_seconds": 47.337643,
+        "cpu_seconds": 37.224839,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 1467219968,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/1553-en0-trim-replay-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "input_pins": {
+        "packet": {
+          "path": "generated/cr1558/historical/tc1549/inputs/en0-360.txt",
+          "bytes": 13889,
+          "sha256": "1d445fa703b984bc378ee879b9f8e8e5bd9659ac95ecf84663d9e27abbafb0ea"
+        },
+        "root": {
+          "path": "generated/cr1558/historical/tc1549/inputs/en0-360.root.json",
+          "bytes": 76032,
+          "sha256": "6d637e8253d3e19c7976fee793a1c87278d4a3114fe8953b46d5a1afbe23c238"
+        },
+        "answer": {
+          "path": "generated/cr1558/historical/tc1549/answers/en0.json",
+          "bytes": 18149,
+          "sha256": "3932eb46d6148d076b1aee2541078d534c38884f59433340a710a31daad1215f"
+        },
+        "null_packet": {
+          "path": "generated/cr1558/historical/tb1553/inputs/en0-360-shuffle.txt",
+          "bytes": 13889,
+          "sha256": "9937f36e99396058621ef0c430ad6ac3de53af16b9bbf94df3e02b8b073be97e"
+        },
+        "raw": {
+          "path": "generated/cr1558/historical/tb1553/outputs/en0-360.blind.json",
+          "bytes": 236733,
+          "sha256": "30da439b9e533c6559e8741b28b7f6e7875034465e7364b1bd25da429ca6b130"
+        },
+        "null_raw": {
+          "path": "generated/cr1558/historical/tb1553/outputs/en0-360-shuffle.blind.json",
+          "bytes": 51462,
+          "sha256": "757ddaae2ac98978ba9642682820129e9c77ca6281449a5b3bc6ad25431219e9"
+        },
+        "original_ties": {
+          "path": "generated/cr1558/historical/tb1553/ties/en0-360.json",
+          "bytes": 19865,
+          "sha256": "93f104d2a8749ed4040ad809fd66401fe03fa7cf605164583cdfa964f6182698"
+        }
+      }
+    },
+    "1553-en1": {
+      "pairs": 563,
+      "classes": 753,
+      "tied_classes": 125,
+      "implied": 8,
+      "conflicting_crib_classes": 0,
+      "wrong_pairs": 0,
+      "planted_key": "SAT",
+      "repairs": 1,
+      "direct_pairs": 282,
+      "evidence": {
+        "path": "results/tiecorrob360_1558_20261121/1553-EN1_DIRECT.jsonl",
+        "bytes": 53478,
+        "sha256": "5c65e61eff32f8e32ffa422ac1e7a22aaba63da4100da0ae356c9663d7e86c67"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "keyed",
+          "generated/cr1558/historical/tc1549/inputs/en1-360.txt",
+          "generated/cr1558/historical/tc1549/inputs/en1-360.root.json",
+          "generated/cr1558/historical/tc1549/answers/en1.json",
+          "generated/cr1558/outputs/1553-en1-trim-replay-grid.json",
+          "generated/cr1558/outputs/1553-en1-trim-replay-keyed.json"
+        ],
+        "launched_utc": "2026-11-21T12:25:53.289383+00:00",
+        "budget_seconds": 75,
+        "awake_seconds": 44.514445,
+        "cpu_seconds": 35.116683,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 1458028544,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/1553-en1-trim-replay-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "input_pins": {
+        "packet": {
+          "path": "generated/cr1558/historical/tc1549/inputs/en1-360.txt",
+          "bytes": 13807,
+          "sha256": "ff3789aa616abc6907d136fe07482d5c6e3e4687595e476a85ac8fc7ae38a226"
+        },
+        "root": {
+          "path": "generated/cr1558/historical/tc1549/inputs/en1-360.root.json",
+          "bytes": 76271,
+          "sha256": "75898ea6c798c47bec978411c4d42cbb42a9b63f4fb0e82573054cce694e8adc"
+        },
+        "answer": {
+          "path": "generated/cr1558/historical/tc1549/answers/en1.json",
+          "bytes": 18135,
+          "sha256": "316b652f94187476966c35286f7bcee6bfd8f70dfee80e26505ae058623ecf14"
+        },
+        "null_packet": {
+          "path": "generated/cr1558/historical/tb1553/inputs/en1-360-shuffle.txt",
+          "bytes": 13807,
+          "sha256": "c73d5c3f551df8f19b17626dd41d0c7fe886f605fe91e8e826460ac7c8b9855a"
+        },
+        "raw": {
+          "path": "generated/cr1558/historical/tb1553/outputs/en1-360.blind.json",
+          "bytes": 50302,
+          "sha256": "80f4fd6606dcf9a7670016d816984e9609814f9d2566bc57cef5e0cf7f75f055"
+        },
+        "null_raw": {
+          "path": "generated/cr1558/historical/tb1553/outputs/en1-360-shuffle.blind.json",
+          "bytes": 51462,
+          "sha256": "91bb08a9d04a7da1ab6737bab5d9844bda3f731ad39ccce356b2eb3f94366d4e"
+        },
+        "original_ties": {
+          "path": "generated/cr1558/historical/tb1553/ties/en1-360.json",
+          "bytes": 21642,
+          "sha256": "71c8eb3bc0db778837df0a5469eb1746a91e22f68e96bef508022c085803f4c0"
+        }
+      }
+    },
+    "1553-fi1": {
+      "pairs": 395,
+      "classes": 808,
+      "tied_classes": 118,
+      "implied": 4,
+      "conflicting_crib_classes": 0,
+      "wrong_pairs": 0,
+      "planted_key": "SAT",
+      "repairs": 248,
+      "direct_pairs": 292,
+      "evidence": {
+        "path": "results/tiecorrob360_1558_20261121/1553-FI1_DIRECT.jsonl",
+        "bytes": 57897,
+        "sha256": "679a449504fd4cf230d8b82497e8dee59953e232a7421df7aa638c2640c48d95"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "keyed",
+          "generated/cr1558/historical/tc1549/inputs/fi1-360.txt",
+          "generated/cr1558/historical/tc1549/inputs/fi1-360.root.json",
+          "generated/cr1558/historical/tc1549/answers/fi1.json",
+          "generated/cr1558/outputs/1553-fi1-trim-replay-grid.json",
+          "generated/cr1558/outputs/1553-fi1-trim-replay-keyed.json"
+        ],
+        "launched_utc": "2026-11-21T12:26:39.455862+00:00",
+        "budget_seconds": 75,
+        "awake_seconds": 42.499489,
+        "cpu_seconds": 33.805863,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 1383137280,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/1553-fi1-trim-replay-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "input_pins": {
+        "packet": {
+          "path": "generated/cr1558/historical/tc1549/inputs/fi1-360.txt",
+          "bytes": 13792,
+          "sha256": "3db292820dec598914856bb91a2c388eb4a51f96a1e9bb07ce612d84ded55a66"
+        },
+        "root": {
+          "path": "generated/cr1558/historical/tc1549/inputs/fi1-360.root.json",
+          "bytes": 75548,
+          "sha256": "57c26debb2404000c0a523b322b8dd2a0a6ef216699f916f9d31f1ddc40756de"
+        },
+        "answer": {
+          "path": "generated/cr1558/historical/tc1549/answers/fi1.json",
+          "bytes": 18192,
+          "sha256": "e3870a33e093eb171f4590243547022f3bef8cf5b0752a399cfed997fc7c768c"
+        },
+        "null_packet": {
+          "path": "generated/cr1558/historical/tb1553/inputs/fi1-360-shuffle.txt",
+          "bytes": 13792,
+          "sha256": "f7af9137904f27d38a2fc0b1f0b62d952d31432608713cf6030ce1b5c5888d92"
+        },
+        "raw": {
+          "path": "generated/cr1558/historical/tb1553/outputs/fi1-360.blind.json",
+          "bytes": 73896,
+          "sha256": "2c6f798b7c4dc887bb27f819b483c821a494dee5d64348a305a4f5b7f4f5eedf"
+        },
+        "null_raw": {
+          "path": "generated/cr1558/historical/tb1553/outputs/fi1-360-shuffle.blind.json",
+          "bytes": 51462,
+          "sha256": "997a50ccd1e4c16382a415a01a5eda402ec6abee19573d14c7e807161918ac77"
+        },
+        "original_ties": {
+          "path": "generated/cr1558/historical/tb1553/ties/fi1-360.json",
+          "bytes": 19238,
+          "sha256": "d13ac01b638b26f1bbf0697fb44d8fd8466ce88c8554b466867d09e8cd831ea4"
+        }
+      }
+    },
+    "1553-fi0": {
+      "pairs": 383,
+      "classes": 812,
+      "tied_classes": 121,
+      "implied": 9,
+      "conflicting_crib_classes": 0,
+      "wrong_pairs": 0,
+      "planted_key": "SAT",
+      "repairs": 1680,
+      "direct_pairs": 309,
+      "evidence": {
+        "path": "results/tiecorrob360_1558_20261121/1553-FI0_DIRECT.jsonl",
+        "bytes": 62428,
+        "sha256": "532cc5bc55c1eff987e1a3db2b53dd82eef02b9f0606a4ae9c3950af42a32a28"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "keyed",
+          "generated/cr1558/historical/tc1549/inputs/fi0-360.txt",
+          "generated/cr1558/historical/tc1549/inputs/fi0-360.root.json",
+          "generated/cr1558/historical/tc1549/answers/fi0.json",
+          "generated/cr1558/outputs/1553-fi0-trim-replay-grid.json",
+          "generated/cr1558/outputs/1553-fi0-trim-replay-keyed.json"
+        ],
+        "launched_utc": "2026-11-21T12:27:30.772256+00:00",
+        "budget_seconds": 75,
+        "awake_seconds": 42.507871,
+        "cpu_seconds": 33.729256,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 1480867840,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/1553-fi0-trim-replay-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "input_pins": {
+        "packet": {
+          "path": "generated/cr1558/historical/tc1549/inputs/fi0-360.txt",
+          "bytes": 13870,
+          "sha256": "16acce9715b43de261a3ee09cb00c9b5880dd541985e236fe12a72d1c4dad53b"
+        },
+        "root": {
+          "path": "generated/cr1558/historical/tc1549/inputs/fi0-360.root.json",
+          "bytes": 76270,
+          "sha256": "f8d14ba51917ac61dd019704e09e611a19f5ba5bd84d87839ac30a64208428c7"
+        },
+        "answer": {
+          "path": "generated/cr1558/historical/tc1549/answers/fi0.json",
+          "bytes": 18181,
+          "sha256": "6c2f0a0b940931f0ebd46fcf929fd8275ea9f4c7b265cd7b12ea8779056d5f74"
+        },
+        "null_packet": {
+          "path": "generated/cr1558/historical/tb1553/inputs/fi0-360-shuffle.txt",
+          "bytes": 13870,
+          "sha256": "933019dee8c44b896c9d25ffb40793816acb2604c00b9b914baddc09457c8a16"
+        },
+        "raw": {
+          "path": "generated/cr1558/historical/tb1553/outputs/fi0-360.blind.json",
+          "bytes": 202914,
+          "sha256": "4881496e74692476fcf4b430a43fab43edb39986fb9432a77e51b4a8c3089012"
+        },
+        "null_raw": {
+          "path": "generated/cr1558/historical/tb1553/outputs/fi0-360-shuffle.blind.json",
+          "bytes": 51463,
+          "sha256": "d743c67efb2cb5c7596214e563e5159162bde4abff7a38515aba41820e34a241"
+        },
+        "original_ties": {
+          "path": "generated/cr1558/historical/tb1553/ties/fi0-360.json",
+          "bytes": 18451,
+          "sha256": "100b72f472288ed743a8a2de074a45f958e7a4f80cd81aba0d67055e82e447d8"
+        }
+      }
+    },
+    "1554-en0": {
+      "pairs": 397,
+      "classes": 825,
+      "tied_classes": 96,
+      "implied": 4,
+      "conflicting_crib_classes": 0,
+      "wrong_pairs": 0,
+      "planted_key": "SAT",
+      "repairs": 4043,
+      "direct_pairs": 332,
+      "evidence": {
+        "path": "results/tiecorrob360_1558_20261121/1554-EN0_DIRECT.jsonl",
+        "bytes": 67579,
+        "sha256": "b8722163dccc6a30567a627b4e3559f0361066d14183e55fbeb885b3835442b9"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "keyed",
+          "generated/cr1558/historical/tt1554/inputs/en0.txt",
+          "generated/cr1558/historical/tt1554/inputs/en0.root.json",
+          "generated/cr1558/historical/tt1554/answers/en0.json",
+          "generated/cr1558/outputs/1554-en0-trim-replay-grid.json",
+          "generated/cr1558/outputs/1554-en0-trim-replay-keyed.json"
+        ],
+        "launched_utc": "2026-11-21T12:28:31.884423+00:00",
+        "budget_seconds": 75,
+        "awake_seconds": 46.604734,
+        "cpu_seconds": 37.257615,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 1484652544,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/1554-en0-trim-replay-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "input_pins": {
+        "packet": {
+          "path": "generated/cr1558/historical/tt1554/inputs/en0.txt",
+          "bytes": 13850,
+          "sha256": "f1054d420b9afd1d603503f9d4597dde620835a91c7bea6eaab63ab8948283eb"
+        },
+        "root": {
+          "path": "generated/cr1558/historical/tt1554/inputs/en0.root.json",
+          "bytes": 76477,
+          "sha256": "f75a2aa71514e7f47cf0cba4023217f9aa1456bfd699bd8d051964a6a0d7da22"
+        },
+        "answer": {
+          "path": "generated/cr1558/historical/tt1554/answers/en0.json",
+          "bytes": 18168,
+          "sha256": "8f2bc8d4dc7ab1208190176d4cc4702c4bd5da671b257463efe75ed3a8132e76"
+        },
+        "null_packet": {
+          "path": "generated/cr1558/historical/tt1554/inputs/en0-shuffle.txt",
+          "bytes": 13850,
+          "sha256": "89bb669d71dea15a589e8fc483af757c4c0e2e5dc07a47f94fb73816c96c8b36"
+        },
+        "raw": {
+          "path": "generated/cr1558/historical/tt1554/outputs/en0.blind.json",
+          "bytes": 574040,
+          "sha256": "b523aae7b0f719260d122328f889246da64bcef1f4d988e20ce640d3022e3e79"
+        },
+        "null_raw": {
+          "path": "generated/cr1558/historical/tt1554/outputs/en0-shuffle.blind.json",
+          "bytes": 51463,
+          "sha256": "c263fa5d6014ae44dac88ee21db9810309962647f8b8478225f34b17a4b16dbc"
+        },
+        "original_ties": {
+          "path": "generated/cr1558/historical/tt1554/ties/en0.json",
+          "bytes": 13074,
+          "sha256": "35b6e5d2d5e6f17ac16d3ceb2a11c3c9a189389195129b85e3fe6b0043f53266"
+        }
+      }
+    },
+    "1554-en1": {
+      "pairs": 576,
+      "classes": 740,
+      "tied_classes": 137,
+      "implied": 8,
+      "conflicting_crib_classes": 0,
+      "wrong_pairs": 1,
+      "planted_key": "UNSAT",
+      "repairs": 1,
+      "direct_pairs": 296,
+      "evidence": {
+        "path": "results/tiecorrob360_1558_20261121/1554-EN1_DIRECT.jsonl",
+        "bytes": 56137,
+        "sha256": "d88aa78befd43caf75f7560a3354037b063f36a5971b34609ead41f18a0b04cc"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "keyed",
+          "generated/cr1558/historical/tt1554/inputs/en1.txt",
+          "generated/cr1558/historical/tt1554/inputs/en1.root.json",
+          "generated/cr1558/historical/tt1554/answers/en1.json",
+          "generated/cr1558/outputs/1554-en1-trim-replay-grid.json",
+          "generated/cr1558/outputs/1554-en1-trim-replay-keyed.json"
+        ],
+        "launched_utc": "2026-11-21T12:29:18.597043+00:00",
+        "budget_seconds": 75,
+        "awake_seconds": 47.555295,
+        "cpu_seconds": 36.141977000000004,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 1335492608,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/1554-en1-trim-replay-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "input_pins": {
+        "packet": {
+          "path": "generated/cr1558/historical/tt1554/inputs/en1.txt",
+          "bytes": 13822,
+          "sha256": "62817f4124fd6ee92f1d77ca7531c60323b9fcd31f701606b8e86ce035ffe73d"
+        },
+        "root": {
+          "path": "generated/cr1558/historical/tt1554/inputs/en1.root.json",
+          "bytes": 76226,
+          "sha256": "8e3598efebfc4ba408d1a5bbe6afcbddee14e892a49f8af56f6a053519781ea3"
+        },
+        "answer": {
+          "path": "generated/cr1558/historical/tt1554/answers/en1.json",
+          "bytes": 18178,
+          "sha256": "86b817b2d91a8d6831fccf2523d749663d1bef949fc8644e9600061948fa461d"
+        },
+        "null_packet": {
+          "path": "generated/cr1558/historical/tt1554/inputs/en1-shuffle.txt",
+          "bytes": 13822,
+          "sha256": "e4545889fefe5e8faf6669e272f5634587613906e3730bdc1bd692918b073dd3"
+        },
+        "raw": {
+          "path": "generated/cr1558/historical/tt1554/outputs/en1.blind.json",
+          "bytes": 50147,
+          "sha256": "fce7318a0fac8e24445bc1dc61670c693a675892cb69515763f89660113501c3"
+        },
+        "null_raw": {
+          "path": "generated/cr1558/historical/tt1554/outputs/en1-shuffle.blind.json",
+          "bytes": 51462,
+          "sha256": "079c7ee602ff972d8afb76d906639b8ef03b0533c94960cd793480dcacb6fffd"
+        },
+        "original_ties": {
+          "path": "generated/cr1558/historical/tt1554/ties/en1.json",
+          "bytes": 18489,
+          "sha256": "c3b7f691ad806f3439111a365b2db64cfe9f78aa67afdb60c2c1ae4112780b6c"
+        }
+      }
+    },
+    "1554-fi1": {
+      "pairs": 457,
+      "classes": 820,
+      "tied_classes": 86,
+      "implied": 5,
+      "conflicting_crib_classes": 0,
+      "wrong_pairs": 0,
+      "planted_key": "SAT",
+      "repairs": 3717,
+      "direct_pairs": 296,
+      "evidence": {
+        "path": "results/tiecorrob360_1558_20261121/1554-FI1_DIRECT.jsonl",
+        "bytes": 60309,
+        "sha256": "c1df938cc4310c697910533516aa15527fd7b3ac7167012cd5a6a41f58beea56"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "keyed",
+          "generated/cr1558/historical/tt1554/inputs/fi1.txt",
+          "generated/cr1558/historical/tt1554/inputs/fi1.root.json",
+          "generated/cr1558/historical/tt1554/answers/fi1.json",
+          "generated/cr1558/outputs/1554-fi1-trim-replay-grid.json",
+          "generated/cr1558/outputs/1554-fi1-trim-replay-keyed.json"
+        ],
+        "launched_utc": "2026-11-21T12:30:16.235192+00:00",
+        "budget_seconds": 75,
+        "awake_seconds": 47.848411,
+        "cpu_seconds": 34.727516,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 1344389120,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/1554-fi1-trim-replay-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "input_pins": {
+        "packet": {
+          "path": "generated/cr1558/historical/tt1554/inputs/fi1.txt",
+          "bytes": 13771,
+          "sha256": "85a227b6c16c967ac633552d416422b42267f00eb92292eece9f09f107628467"
+        },
+        "root": {
+          "path": "generated/cr1558/historical/tt1554/inputs/fi1.root.json",
+          "bytes": 75669,
+          "sha256": "dd695080243d1e83316772654c9aa357398e5f9a3ed83fb5af77851ca976cb3c"
+        },
+        "answer": {
+          "path": "generated/cr1558/historical/tt1554/answers/fi1.json",
+          "bytes": 18141,
+          "sha256": "17767cd2b012cb8d1e23684bbeeca23d540186a727b27a86b89c3ababb12b61a"
+        },
+        "null_packet": {
+          "path": "generated/cr1558/historical/tt1554/inputs/fi1-shuffle.txt",
+          "bytes": 13771,
+          "sha256": "bced94b632187c62f9f9e59a7f6d18e3a514356f05af8770c4d220bd6bd363d3"
+        },
+        "raw": {
+          "path": "generated/cr1558/historical/tt1554/outputs/fi1.blind.json",
+          "bytes": 531901,
+          "sha256": "09720b6efb4f0b53f85998b57140d425057d41790694c81fd3790cc38720ccef"
+        },
+        "null_raw": {
+          "path": "generated/cr1558/historical/tt1554/outputs/fi1-shuffle.blind.json",
+          "bytes": 51463,
+          "sha256": "9a24330363ff293334c7db773fa85b531b798bf109e79f503efcbfc79dcd3ab2"
+        },
+        "original_ties": {
+          "path": "generated/cr1558/historical/tt1554/ties/fi1.json",
+          "bytes": 12759,
+          "sha256": "dcf1056f0300e2b86003a17d9088d3000303724b57c27c975ce6874387c5480e"
+        }
+      }
+    },
+    "1554-fi0": {
+      "pairs": 506,
+      "classes": 783,
+      "tied_classes": 111,
+      "implied": 5,
+      "conflicting_crib_classes": 0,
+      "wrong_pairs": 0,
+      "planted_key": "SAT",
+      "repairs": 58,
+      "direct_pairs": 239,
+      "evidence": {
+        "path": "results/tiecorrob360_1558_20261121/1554-FI0_DIRECT.jsonl",
+        "bytes": 46617,
+        "sha256": "26e45ea9ef85e6036b94dfef46d55365e0fb18a8d6f81be17878e7e5df5e0021"
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "keyed",
+          "generated/cr1558/historical/tt1554/inputs/fi0.txt",
+          "generated/cr1558/historical/tt1554/inputs/fi0.root.json",
+          "generated/cr1558/historical/tt1554/answers/fi0.json",
+          "generated/cr1558/outputs/1554-fi0-trim-replay-grid.json",
+          "generated/cr1558/outputs/1554-fi0-trim-replay-keyed.json"
+        ],
+        "launched_utc": "2026-11-21T12:31:04.303505+00:00",
+        "budget_seconds": 75,
+        "awake_seconds": 47.987538,
+        "cpu_seconds": 33.684389,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 1385578496,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/1554-fi0-trim-replay-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "input_pins": {
+        "packet": {
+          "path": "generated/cr1558/historical/tt1554/inputs/fi0.txt",
+          "bytes": 13885,
+          "sha256": "5071fe6dd8216413dac354bb6e65bc1eae320fbb41e3a0697d206cc8d1431519"
+        },
+        "root": {
+          "path": "generated/cr1558/historical/tt1554/inputs/fi0.root.json",
+          "bytes": 75529,
+          "sha256": "2722c9db6b880c50eb5f8e2144a42aa054ec2b339588d7efc40bff22ea54d744"
+        },
+        "answer": {
+          "path": "generated/cr1558/historical/tt1554/answers/fi0.json",
+          "bytes": 18192,
+          "sha256": "67811610d077b65ffaa16bef7222d79ba526152af784068c44cb542ae0ead05a"
+        },
+        "null_packet": {
+          "path": "generated/cr1558/historical/tt1554/inputs/fi0-shuffle.txt",
+          "bytes": 13885,
+          "sha256": "136b6fa8b721ffad430b0867c95178b302dc5b5cb541ba0af5c20f45baeae606"
+        },
+        "raw": {
+          "path": "generated/cr1558/historical/tt1554/outputs/fi0.blind.json",
+          "bytes": 53892,
+          "sha256": "5a2ae03c9f11cdef34d51144bb9783f8fda94f5f6b9d3b8b178262e72820759e"
+        },
+        "null_raw": {
+          "path": "generated/cr1558/historical/tt1554/outputs/fi0-shuffle.blind.json",
+          "bytes": 51462,
+          "sha256": "16e8067f993334a7ef163c0fcb8bdffbeaa48c26362309314cacbda54dfd6ba7"
+        },
+        "original_ties": {
+          "path": "generated/cr1558/historical/tt1554/ties/fi0.json",
+          "bytes": 15479,
+          "sha256": "6c2e7bf6b3c533cb84663bbcf70fc25501f1ec2554446095bcb095f43149cfa3"
+        }
+      }
+    }
+  },
+  "roundtrip": {
+    "plant": "1553-en0",
+    "exact_messages": 9,
+    "characters": 1027,
+    "independent_push_encryption": true,
+    "exact_inverse": true
+  },
+  "allowed_awake_seconds": 1500
+}
