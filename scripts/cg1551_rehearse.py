@@ -1,5 +1,6 @@
 """Rehearse the published job using an isolated checkout and opened practice inputs."""
 import os
+from pathlib import Path
 import shutil
 import signal
 import subprocess
