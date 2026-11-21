@@ -1,0 +1,107 @@
+{
+  "core-fi1-360": {
+    "label": "fi1-360",
+    "engine": "E+P",
+    "status": "CAPPED",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tc1549_worker.py",
+        "solve",
+        "generated/tc1549/inputs/fi1-360.txt",
+        "generated/tc1549/inputs/fi1-360.root.json",
+        "generated/tc1549/outputs/core-fi1-360.json",
+        "773082.9034977909",
+        "771883.703497791",
+        "results/tiecore360_1549_20261121/CORE_TIES.json"
+      ],
+      "launched_utc": "2026-11-21T08:16:09.720219+00:00",
+      "free_bytes_before": 146636800000,
+      "budget_seconds": 1200,
+      "awake_seconds": 1199.569994,
+      "watchdog": null,
+      "peak_rss_bytes": 2274770944,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 1167.55936,
+      "log": {
+        "path": "generated/tc1549/tmp/core-fi1-360.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 36,
+    "messages_replayed": 324,
+    "first_certificate_seconds": 871.7557674590498,
+    "certificate_file": {
+      "path": "generated/tc1549/certificates/core-fi1-360.jsonl",
+      "bytes": 185196,
+      "sha256": "b1a6a5c721031a62420b30fb8b68e761268da66f76a58af33c37885f29da0f10"
+    },
+    "solver_snapshot": {
+      "path": "generated/tc1549/outputs/core-fi1-360.json",
+      "bytes": 1087298,
+      "sha256": "3a4e3e17200c7101d0f8b07c3c1aa034909356f67adf4a46b249a29d24f3c4d0"
+    },
+    "readable_pool": 35,
+    "C1_rule": "R2",
+    "C1_pick_sha256": "2c3cb591018f97b5c31e15b3f5d9d3eb5d43ef179400cccbf529be73d7e6e678",
+    "initial_cnf": {
+      "variables": 538676,
+      "clauses": 4193727,
+      "literals": 12428767
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        34,
+        37,
+        42,
+        35,
+        48,
+        43,
+        41,
+        41,
+        40
+      ],
+      "unknown_text_positions": [
+        [
+          36,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ],
+        [
+          36,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        [
+          71,
+          72,
+          73,
+          74,
+          75,
+          76
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 20
+    },
+    "tie_clauses": 9288
+  }
+}

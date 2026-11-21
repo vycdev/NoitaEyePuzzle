@@ -1,0 +1,116 @@
+{
+  "utc": "2026-11-21T09:00:59.476509+00:00",
+  "awake_seconds": 5640.451,
+  "remaining_seconds": 8759.549,
+  "free_bytes": 146636800000,
+  "label": "shuffle-360",
+  "engine": "E+P",
+  "status": "UNSAT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tc1549_worker.py",
+      "solve",
+      "generated/tc1549/inputs/shuffle-360.txt",
+      "generated/tc1549/inputs/shuffle-360.root.json",
+      "generated/tc1549/outputs/core-shuffle-360.json",
+      "775183.3695324999",
+      "774284.1695325",
+      "results/tiecore360_1549_20261121/CORE_TIES.json"
+    ],
+    "launched_utc": "2026-11-21T08:56:10.196845+00:00",
+    "free_bytes_before": 146636800000,
+    "budget_seconds": 900,
+    "awake_seconds": 289.249171,
+    "watchdog": null,
+    "peak_rss_bytes": 2466086912,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 215.961243,
+    "log": {
+      "path": "generated/tc1549/tmp/core-shuffle-360.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/tc1549/certificates/core-shuffle-360.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/tc1549/outputs/core-shuffle-360.json",
+    "bytes": 4278,
+    "sha256": "82c0902012a29827834ae75b8bc5b507fa545101cb5867366a1239700596f1d6"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "initial_cnf": {
+    "variables": 543651,
+    "clauses": 4260570,
+    "literals": 12646309
+  },
+  "root_fixed": {
+    "unsupplied_moves": [],
+    "name_slots": 2,
+    "contiguous_text_positions": [
+      34,
+      37,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "unknown_text_positions": [
+      [
+        36,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      [
+        36,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "unknown_letters": 20
+  },
+  "tie_clauses": 9288,
+  "best_correct": null,
+  "C1_correct": null,
+  "evaluable": true,
+  "hit": false,
+  "wrong_pick": false,
+  "shuffle_silent": true,
+  "residual_positions": null
+}
