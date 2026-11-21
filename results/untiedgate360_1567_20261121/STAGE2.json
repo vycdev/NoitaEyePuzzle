@@ -1,0 +1,195 @@
+{
+  "awake_seconds": 621.544,
+  "checkout_removed": true,
+  "first": {
+    "awake_seconds": 206.885388,
+    "budget_seconds": 780,
+    "cpu_seconds": 196.385281,
+    "free_bytes_before": 129433600000,
+    "launched_utc": "2026-11-21T17:14:26.688911+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/un1567/tmp/rehearse-first.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 1826619392,
+    "reaped": true,
+    "returncode": 130,
+    "watchdog": null
+  },
+  "free_bytes": 129433600000,
+  "grader": {
+    "awake_seconds": 6.660516,
+    "budget_seconds": 300,
+    "cpu_seconds": 6.218223,
+    "free_bytes_before": 129433600000,
+    "launched_utc": "2026-11-21T17:19:37.781988+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "results/untiedgate360_1567_20261121/generated/rehearsal/grader.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 122355712,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "interrupted_shuffle": {
+    "status": "INTERRUPTED",
+    "timing": {
+      "awake_seconds": 23.349895,
+      "budget_seconds": 120.0,
+      "cpu_seconds": 22.776767,
+      "free_bytes_before": 129433600000,
+      "launched_utc": "2026-11-21T17:17:29.871971+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "results/untiedgate360_1567_20261121/generated/rehearsal/cells/opened-shuffle/attempt-001/worker.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 806354944,
+      "reaped": true,
+      "returncode": -9,
+      "watchdog": "interrupted"
+    }
+  },
+  "max_observed_progress_interval_seconds": 59.953,
+  "no_fresh_inputs_in_checkout": true,
+  "opened_result": {
+    "answers_opened_utc": "2026-11-21T17:19:43.916432+00:00",
+    "cells": {
+      "opened-shuffle": {
+        "C1": null,
+        "C1_rule": "abstain",
+        "admitted": 0,
+        "attempt": "attempt-002",
+        "attempt_first_certificate_awake_seconds": null,
+        "attempt_first_certificate_cpu_seconds": null,
+        "first_certificate_awake_seconds": null,
+        "first_certificate_cpu_seconds": null,
+        "first_certificate_under_awake_seconds": {
+          "1200": null,
+          "3600": null,
+          "7200": null
+        },
+        "first_certificate_under_cpu_seconds": {
+          "1200": null,
+          "3600": null,
+          "7200": null
+        },
+        "hit": false,
+        "kind": "shuffle",
+        "readable": 0,
+        "silent": true,
+        "solver_status": "CAPPED",
+        "status": "DONE",
+        "tie_clauses": 0,
+        "total_awake_seconds": 101.770191,
+        "total_cpu_seconds": 92.24468399999999,
+        "wrong_pick": false
+      },
+      "opened-untied": {
+        "C1": {
+          "certified_residual_positions": [],
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "exact_messages": 9,
+          "rank": 1,
+          "text_sha256": "a01a510c746eb62151fb89d29556e01d8a30932a7501c837a8d5e497527af178",
+          "total": 1027
+        },
+        "C1_rule": "R2",
+        "admitted": 1,
+        "attempt": "attempt-001",
+        "attempt_first_certificate_awake_seconds": 171.80044670810457,
+        "attempt_first_certificate_cpu_seconds": 163.763259,
+        "first_certificate_awake_seconds": 171.80044670810457,
+        "first_certificate_cpu_seconds": 163.763259,
+        "first_certificate_under_awake_seconds": {
+          "1200": true,
+          "3600": true,
+          "7200": true
+        },
+        "first_certificate_under_cpu_seconds": {
+          "1200": true,
+          "3600": true,
+          "7200": true
+        },
+        "hit": true,
+        "kind": "root",
+        "miss": null,
+        "readable": 1,
+        "solver_status": "EXHAUSTED",
+        "status": "DONE",
+        "tie_clauses": 0,
+        "total_awake_seconds": 179.770894,
+        "total_cpu_seconds": 166.026309,
+        "wrong_pick": false
+      }
+    },
+    "graded_utc": "2026-11-21T17:19:43.958622+00:00",
+    "hits": 1,
+    "mode": "rehearsal",
+    "output_seal": {
+      "bytes": 1093,
+      "path": "results/untiedgate360_1567_20261121/generated/rehearsal/OUTPUT_SEAL.json",
+      "sha256": "c9275d39fcd3fcc381c7b33e1bc4d614949b09ee8b916febebbe63efab912011"
+    },
+    "required_hits": 1,
+    "silent_shuffles": 1,
+    "status": "PASS",
+    "verdict": "UNTIED360-PASS",
+    "wrong_picks": 0
+  },
+  "progress_updates": 5,
+  "remaining_seconds": 8378.456,
+  "resume": {
+    "awake_seconds": 111.218563,
+    "budget_seconds": 275,
+    "cpu_seconds": 105.753719,
+    "free_bytes_before": 129433600000,
+    "launched_utc": "2026-11-21T17:17:53.579149+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/un1567/tmp/rehearse-resume.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 2273312768,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "resume_verified": true,
+  "resumed_null": {
+    "awake_seconds": 101.770191,
+    "budget_seconds": 96.650105,
+    "cpu_seconds": 92.24468399999999,
+    "free_bytes_before": 129433600000,
+    "launched_utc": "2026-11-21T17:17:55.587036+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "results/untiedgate360_1567_20261121/generated/rehearsal/cells/opened-shuffle/attempt-002/worker.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 2273312768,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "retained_result": {
+    "bytes": 2507,
+    "path": "results/untiedgate360_1567_20261121/generated/rehearsal/RESULT.json",
+    "sha256": "15335cdbe70637c34ddb6dbd392e5fc4abbb97f1389a06a45c665ffe542a6bd1"
+  },
+  "revision": "bbe8e95df3f2c008ad2235e0698e62c37ce67d7a",
+  "root_attempts": 1,
+  "root_marker_unchanged": {
+    "mtime_ns": 1795281449505371455,
+    "sha256": "9f40073d8477994db712a89581b31206b7773659dfe53a6d0a319cb35ec8ef25"
+  },
+  "shuffle_attempts": 2,
+  "shuffle_charged_prior_seconds": 23.349895,
+  "status": "PASS",
+  "utc": "2026-11-21T17:19:47.626215+00:00",
+  "workers_env": 1
+}
