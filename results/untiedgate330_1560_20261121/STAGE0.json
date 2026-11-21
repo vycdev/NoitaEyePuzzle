@@ -1,0 +1,204 @@
+{
+  "utc": "2026-11-21T14:09:13.679924+00:00",
+  "awake_seconds": 462.677,
+  "remaining_seconds": 12137.323,
+  "free_bytes": 131072000000,
+  "status": "PASS",
+  "pilot": {
+    "packet": {
+      "path": "generated/ug1560/packets/pilot-fi1/full.txt",
+      "bytes": 13263,
+      "sha256": "db3a54fd72d14689585d1a388c57b9339b2e41b536efbe068d6aff08369733a7"
+    },
+    "prefix": {
+      "path": "generated/ug1560/packets/pilot-fi1/prefix.txt",
+      "bytes": 9236,
+      "sha256": "980a7cdb8b4363c2e938d771f316746147c7e953369c4db0d6ae121db3f550e3"
+    },
+    "root": {
+      "path": "generated/ug1560/packets/pilot-fi1/root.json",
+      "bytes": 67630,
+      "sha256": "9047f042ce0e946e80f8386b08b2c5c6b41c060f5477e6e0c5b5328ce752dada"
+    },
+    "answer": {
+      "path": "generated/ug1560/archive/fi1.json",
+      "bytes": 18141,
+      "sha256": "17767cd2b012cb8d1e23684bbeeca23d540186a727b27a86b89c3ababb12b61a"
+    }
+  },
+  "check": {
+    "planted_key": "SAT",
+    "solver_conflicts": 989,
+    "formula": {
+      "ordered_clauses_sha256": "18e95a6a880fc78d86861a7e602e5ecb38e3b54dd282d0b9a5ed4ca2d5a56dfa",
+      "counts": {
+        "variables": 547124,
+        "clauses": 4228776,
+        "literals": 12507930
+      },
+      "phases_sha256": "6347c1eed52c02d81e80523b79f63669508d21c33e96989a0c6d590ebe661cb1",
+      "families": {
+        "key_and_root": {
+          "variables": 63138,
+          "clauses": 161687,
+          "literals": 408970
+        },
+        "prefix_deck": {
+          "variables": 20720,
+          "clauses": 11929,
+          "literals": 59645
+        },
+        "prefix_transport": {
+          "variables": 25880,
+          "clauses": 444695,
+          "literals": 1405145
+        },
+        "move_factorization": {
+          "variables": 13872,
+          "clauses": 213178,
+          "literals": 522577
+        },
+        "suffix_transport": {
+          "variables": 216070,
+          "clauses": 2020940,
+          "literals": 6466600
+        },
+        "emissions": {
+          "variables": 36941,
+          "clauses": 148461,
+          "literals": 314347
+        },
+        "suffix_route": {
+          "variables": 162368,
+          "clauses": 1161344,
+          "literals": 3159296
+        },
+        "w4r_prefix_links": {
+          "variables": 8135,
+          "clauses": 66542,
+          "literals": 171350
+        }
+      },
+      "topology": {
+        "prefix_decks": 157,
+        "prefix_states": 213,
+        "prefix_links": 156,
+        "compact_swap_links": 853,
+        "emissions": 918,
+        "suffix_links": 697,
+        "mux_routes": 688,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 221,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 573,
+        "w4r_two_step_anchors": 27
+      }
+    },
+    "exact_messages": 9
+  },
+  "toy": {
+    "keys": 80,
+    "texts": 4,
+    "cards": 7,
+    "solver_conflicts": 347
+  },
+  "timings": {
+    "pilot-fi1-root": {
+      "launched_utc": "2026-11-21T14:08:30.628565+00:00",
+      "budget_seconds": 95,
+      "free_bytes_before": 131072000000,
+      "command": [
+        "generated/ug1560/assets/root_export",
+        "generated/ug1560/packets/pilot-fi1/prefix.txt",
+        "generated/ug1560/packets/pilot-fi1/root.json",
+        "root"
+      ],
+      "wall_seconds": 0.258255,
+      "awake_seconds": 0.258353,
+      "cpu_seconds": 0.151716,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 126763008,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ug1560/outputs/pilot-fi1-root.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "seven-card": {
+      "launched_utc": "2026-11-21T14:08:30.658099+00:00",
+      "budget_seconds": 90,
+      "free_bytes_before": 131072000000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ug1560_worker.py",
+        "toy",
+        "generated/ug1560/outputs/toy.json"
+      ],
+      "wall_seconds": 6.384338,
+      "awake_seconds": 6.384698,
+      "cpu_seconds": 5.971387999999999,
+      "solver_conflicts": 347,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 122191872,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ug1560/outputs/seven-card.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "pilot-fi1-keyed": {
+      "launched_utc": "2026-11-21T14:08:37.047490+00:00",
+      "budget_seconds": 180,
+      "free_bytes_before": 131072000000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ug1560_worker.py",
+        "keyed",
+        "generated/ug1560/packets/pilot-fi1/full.txt",
+        "generated/ug1560/packets/pilot-fi1/root.json",
+        "generated/ug1560/archive/fi1.json",
+        "generated/ug1560/outputs/pilot-fi1-keyed.json",
+        "digest"
+      ],
+      "wall_seconds": 36.627732,
+      "awake_seconds": 36.627884,
+      "cpu_seconds": 35.606093,
+      "solver_conflicts": 989,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 1426063360,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ug1560/outputs/pilot-fi1-keyed.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "prefixes": [
+    31,
+    33,
+    38,
+    32,
+    44,
+    40,
+    38,
+    38,
+    36
+  ],
+  "ladder_formula_match": true,
+  "ladder_root_hash": "1d71a88b9b2fffd3d23c76bfefe0559737c46fe795672d446691ff4bc5194646",
+  "ladder_reference": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tieladder_1559_20261121/STAGE0.json",
+    "bytes": 76411,
+    "sha256": "02b8f062c1a4f2c1b0bc86d6fc717099dc3b4e6e345d76b51e30763aebe4d395"
+  }
+}

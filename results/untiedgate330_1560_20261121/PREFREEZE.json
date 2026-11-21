@@ -1,0 +1,166 @@
+{
+  "plan": {
+    "path": "results/untiedgate330_1560_20261121/PLAN.md",
+    "bytes": 2728,
+    "sha256": "c3fe83bf9d42edc82a3de2cf5660564c05df202957b32ba35cc4516ccb113281"
+  },
+  "sources": {
+    "path": "results/untiedgate330_1560_20261121/SOURCE_RESERVATION.json",
+    "bytes": 171874,
+    "sha256": "7663e58d90c230d27ac14bcb3d4e4b24a5ce8b0f0b19b2eccf3dea8b76e3f11f"
+  },
+  "books": {
+    "en0": {
+      "id": "PG:75247",
+      "title": "The coming of peace",
+      "author": "Gerhart Hauptmann",
+      "body": {
+        "path": "generated/ug1560/sources/75247/body.txt",
+        "bytes": 124565,
+        "sha256": "c2508b29dcd5646f51bcb3b9088d1a0883b8abb2738784c3b9202edce2efb3eb"
+      }
+    },
+    "en1": {
+      "id": "PG:68843",
+      "title": "The quest for Santa Claus",
+      "author": "Frank Atkinson",
+      "body": {
+        "path": "generated/ug1560/sources/68843/body.txt",
+        "bytes": 34171,
+        "sha256": "fc42a809cf7ea0964e04a67beca8b6f52c29b6c33e070286993354f5d963476d"
+      }
+    },
+    "fi1": {
+      "id": "URN:NBN:fi-fe201002041336",
+      "title": "Walittuja suomalaisten sanan laskuja",
+      "author": "Juteini, Jaakko",
+      "body": {
+        "path": "generated/ug1560/sources/nlfcl_265/body.txt",
+        "bytes": 61106,
+        "sha256": "ee15fbe13f351016ee84f593cbf0a7c07b8d2df4b569f65075954462b3ce992e"
+      }
+    },
+    "fi0": {
+      "id": "URN:NBN:fi-fd2010-00000612",
+      "title": "Otava eli suomalaisia huvituksia - 2. osa",
+      "author": "Gottlund, Carl Axel",
+      "body": {
+        "path": "generated/ug1560/sources/nlfcl_154/body.txt",
+        "bytes": 500015,
+        "sha256": "4062edce784a864b3b9c132521b83be7a4a71a19cf8fc44e68a1d62e3eb833ff"
+      }
+    }
+  },
+  "draw_seed_commitment": {
+    "path": "generated/ug1560/sealed/master-seed.json",
+    "bytes": 58,
+    "sha256": "7187f1001b4940e9d64a08fead4d3cc8e9273c98eca1a2dd445d3158b2969a00"
+  },
+  "generator": "1554/P/L1249, no plant redrawing",
+  "derivation": "master + 100000*index(text,key,branch,shuffle) + index(en0,en1,fi1,fi0)",
+  "geometry": {
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "bytes": 252692,
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "contract": {
+    "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+    "bytes": 244220,
+    "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+  },
+  "core": {
+    "path": "results/tiecore_1310_20261111/TIE_CORE.json",
+    "bytes": 98165,
+    "sha256": "9d6fd99c4b3c3b9d2bbe58846695f2a445c30469bd52b86503c88b613114c67e"
+  },
+  "fixed_background_pairs": 257,
+  "prefixes": [
+    31,
+    33,
+    38,
+    32,
+    44,
+    40,
+    38,
+    38,
+    36
+  ],
+  "readers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "law": "L1249",
+  "packets": "One draw per work",
+  "solver_and_tables": {
+    "path": "results/untiedgate330_1560_20261121/PINS.json",
+    "bytes": 18314,
+    "sha256": "59cfd1e5080bfce7eba39e561147ea8701d8fd0a087810e36c7e225c95a9a626"
+  },
+  "stage0": {
+    "path": "results/untiedgate330_1560_20261121/STAGE0.json",
+    "bytes": 5894,
+    "sha256": "eb5ea1c60966ab17083c8d976653533c85cfdbec44f7b98a71c8ffc06c93139f"
+  },
+  "wrapper": [
+    {
+      "path": "scripts/ug1560_cohort.py",
+      "bytes": 7673,
+      "sha256": "1f30fbd77fccb996c4561056210d0d3d9b6f3328e8878aa0e99bd124dc415c50"
+    },
+    {
+      "path": "scripts/ug1560_decode.py",
+      "bytes": 7504,
+      "sha256": "59f551164ec298d37fd3ff6d1b17d0d69f3832152317a7f3883968641d1cc69e"
+    },
+    {
+      "path": "scripts/ug1560_followup.py",
+      "bytes": 5541,
+      "sha256": "d241c0d028aff33978f68ecd78e550fc6a6f618887c227daf1d798b662ea5ad5"
+    },
+    {
+      "path": "scripts/ug1560_run.py",
+      "bytes": 6920,
+      "sha256": "9fd7828b3c6ae31e7023b5f355dc8bd9135cc40bb30abd0d04228c8286736da4"
+    },
+    {
+      "path": "scripts/ug1560_runtime.py",
+      "bytes": 5832,
+      "sha256": "eff2bddc8424983e9ceebba37fb25ec9b72bee7c86ea5398bff734e3d49a2575"
+    },
+    {
+      "path": "scripts/ug1560_sources.py",
+      "bytes": 4907,
+      "sha256": "8a05de027197c404b87fc5f33353bfae9e9f2c25f4122f9907a92671ee6388cd"
+    },
+    {
+      "path": "scripts/ug1560_worker.py",
+      "bytes": 4492,
+      "sha256": "7c5825a0b0516906c0f7e0ee271b99de61da6ed5e9aab252ccd315732aa1fff8"
+    }
+  ]
+}
