@@ -1,0 +1,51 @@
+{
+  "accepted_request": {
+    "bytes": 832,
+    "path": "results/untiedgate360_1567_20261121/STAGE3.json",
+    "sha256": "8a9aec05e5e7724970b41f6765a79432152f8f8c02a61a1b22cf9661cf5a224a"
+  },
+  "adapter_error_log": {
+    "bytes": 744,
+    "path": "generated/un1567/tmp/audit-1544-en0-repair-initial.log",
+    "sha256": "58dd464dfad97af9552b523c9bb9d119024db9a2fab46b41c28b9bc4b888543a"
+  },
+  "audit_children_reaped": 31,
+  "audit_splits": [
+    {
+      "bytes": 99407,
+      "path": "results/untiedgate360_1567_20261121/AUDIT_TRAIN.json",
+      "sha256": "bc8689fcc9f35ada85de5fe499d8c2f13f121d576670d37b3d226358826da2fe"
+    },
+    {
+      "bytes": 9087,
+      "path": "results/untiedgate360_1567_20261121/AUDIT_REVISION.json",
+      "sha256": "4af969a4ba8137afd40f0d588b2b40216637937b4d802d80276f49203990ce99"
+    },
+    {
+      "bytes": 47799,
+      "path": "results/untiedgate360_1567_20261121/AUDIT_HOLDOUT.json",
+      "sha256": "98cfd36c6949e8ca7da426fb9d2ed6c7270fa965ebc2081aebe978f56eba5093"
+    }
+  ],
+  "audit_successful_peak_rss_bytes": 1489731584,
+  "awake_seconds": 2591.206,
+  "commands": {
+    "audit_holdout": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/un1567_audit.py holdout",
+    "audit_train": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/un1567_audit.py train",
+    "rehearsal": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/un1567_rehearse.py at bbe8e95df"
+  },
+  "deleted_large_scratch_bytes": 0,
+  "free_bytes": 125337600000,
+  "historical_gate_workspace": "generated/bg1565",
+  "isolated_checkout_removed": true,
+  "opened_rehearsal": {
+    "bytes": 2507,
+    "path": "results/untiedgate360_1567_20261121/generated/rehearsal/RESULT.json",
+    "sha256": "15335cdbe70637c34ddb6dbd392e5fc4abbb97f1389a06a45c665ffe542a6bd1"
+  },
+  "remaining_seconds": 6408.794,
+  "retained_task_generated_bytes": 5170392,
+  "retained_task_generated_files": 144,
+  "status": "VERIFIED",
+  "utc": "2026-11-21T17:52:37.297320+00:00"
+}
