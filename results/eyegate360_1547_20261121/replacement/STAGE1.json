@@ -1,0 +1,131 @@
+{
+  "utc": "2026-11-21T08:44:19.135845+00:00",
+  "awake_seconds": 8119.1,
+  "remaining_seconds": 6280.9,
+  "free_bytes": 146636800000,
+  "status": "FAIL",
+  "reads": 2,
+  "wrong_picks": 0,
+  "silent_shuffles": 4,
+  "answers_opened_utc": "2026-11-21T08:44:18.990726+00:00",
+  "output_seal": {
+    "path": "results/eyegate360_1547_20261121/replacement/STAGE1_SEAL.json",
+    "bytes": 18370,
+    "sha256": "0532b2e0bc405202afa64a9e6a78cbcecd0eefb4e257620a2a5a6202b6a8b6d4"
+  },
+  "missing": [],
+  "runs": {
+    "en0": {
+      "status": "CAPPED",
+      "evaluable": true,
+      "C1_correct": null,
+      "best_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null
+    },
+    "en1": {
+      "status": "EXHAUSTED",
+      "evaluable": true,
+      "C1_correct": 1027,
+      "best_correct": 1027,
+      "hit": true,
+      "wrong_pick": false,
+      "C1_equivalence": {
+        "exact_messages": 9,
+        "both_legal": true,
+        "both_satisfy_copy_ties": true,
+        "certified_residual_positions": [],
+        "unused_move_rows": [
+          9,
+          16,
+          23,
+          25
+        ],
+        "used_move_rows_in_joint_equivalence": [],
+        "reset_permutation_changed": false
+      }
+    },
+    "fi0": {
+      "status": "CAPPED",
+      "evaluable": true,
+      "C1_correct": null,
+      "best_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null
+    },
+    "fi1": {
+      "status": "CAPPED",
+      "evaluable": true,
+      "C1_correct": 1027,
+      "best_correct": 1027,
+      "hit": true,
+      "wrong_pick": false,
+      "C1_equivalence": {
+        "exact_messages": 9,
+        "both_legal": true,
+        "both_satisfy_copy_ties": true,
+        "certified_residual_positions": [],
+        "unused_move_rows": [
+          1,
+          5,
+          6,
+          16,
+          22,
+          23
+        ],
+        "used_move_rows_in_joint_equivalence": [
+          2
+        ],
+        "reset_permutation_changed": false
+      }
+    },
+    "en0-shuffle": {
+      "status": "CAPPED",
+      "evaluable": true,
+      "C1_correct": null,
+      "best_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null,
+      "silent": true
+    },
+    "en1-shuffle": {
+      "status": "UNSAT",
+      "evaluable": true,
+      "C1_correct": null,
+      "best_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null,
+      "silent": true
+    },
+    "fi0-shuffle": {
+      "status": "UNSAT",
+      "evaluable": true,
+      "C1_correct": null,
+      "best_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null,
+      "silent": true
+    },
+    "fi1-shuffle": {
+      "status": "UNSAT",
+      "evaluable": true,
+      "C1_correct": null,
+      "best_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null,
+      "silent": true
+    }
+  },
+  "provenance": {
+    "path": "generated/eg1547/replacement/evaluator/draws.json",
+    "bytes": 5427,
+    "sha256": "90e64e31c424e9cf4e9b65443ea262a72a19495fb016a2e90b583b5bff7513e3"
+  },
+  "seeds_revealed_locally": true
+}
