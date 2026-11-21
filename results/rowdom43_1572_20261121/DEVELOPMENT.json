@@ -1,0 +1,45 @@
+{
+  "scope": "Development on opened synthetic practice inputs before source freeze.",
+  "stage0_adapter_corrections": [
+    "The 1549 archive record is a mapping, not a list.",
+    "Historical archive metadata includes a revision field; compare path, bytes and digest only."
+  ],
+  "two_and_three_read_pruning": {
+    "en": {
+      "legal_bits": 428.8032715656525,
+      "frozen_root_bits": 417.09026823797956,
+      "surviving_bits": 416.9479910534378
+    },
+    "fi": {
+      "legal_bits": 428.8032715656525,
+      "frozen_root_bits": 406.5324115508948,
+      "surviving_bits": 402.8976352778345
+    }
+  },
+  "first_nine_read_pass": {
+    "command": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rd1572/filter",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rd1572/runs/43-en-full.filter.in",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rd1572/runs/43-en-full.filter.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rd1572/runs/43-en-full.retained",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/rd1572/runs/43-en-full.excluded"
+    ],
+    "launched_utc": "2026-11-21T21:04:15.205055+00:00",
+    "finished_utc": "2026-11-21T21:07:15.225081+00:00",
+    "budget_seconds": 180,
+    "awake_seconds": 180.01937683299184,
+    "cpu_seconds": 178.44431200000002,
+    "peak_rss_bytes": 51724288,
+    "free_bytes_before": 120012800000,
+    "returncode": -9,
+    "watchdog": "time",
+    "reaped": true,
+    "log": {
+      "path": "generated/rd1572/tmp/43-en-full-filter.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "recovery": "With the scope held at nine reads, add exact shortcuts for unaffected diagonal support and invariant letter paths. Rebuild and run the finite checks before freezing.",
+  "scope_correction": "The initial filename listing was wider than the named results paths. Subsequent reads used exact paths. No private fixture or sealed-packet content was opened or hashed."
+}
