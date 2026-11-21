@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-21T07:07:19.652939+00:00",
+  "awake_seconds": 2299.642,
+  "remaining_seconds": 12100.358,
+  "free_bytes": 150323200000,
+  "status": "PASS",
+  "known_seed": 1409,
+  "exact_toy_checks": 6,
+  "dynamic_scripts": [
+    {
+      "path": "scripts/bp1400_run.py",
+      "bytes": 24825,
+      "sha256": "507122a547739b14f67a7a962efe26fe2d7659a2cd03e33ae5ea4bea3db8f2dc"
+    },
+    {
+      "path": "scripts/fg1386_run.py",
+      "bytes": 24103,
+      "sha256": "48764497da08c04caa4484c5f92cb4ac85055cdd95a26132e1a88704b8149651"
+    },
+    {
+      "path": "scripts/gd1404_guard.py",
+      "bytes": 2974,
+      "sha256": "522fe18864e11715559bab20fe0f7a3f277db1582db7e51de3aaaf88c6e4a94d"
+    },
+    {
+      "path": "scripts/lb1370_run.py",
+      "bytes": 33158,
+      "sha256": "5052a14941fb18f9a887758900877395d6a894e05635796fce793674659a6ae6"
+    },
+    {
+      "path": "scripts/ln1350_run.py",
+      "bytes": 14474,
+      "sha256": "cc02b93bdce8884bfdd3e7812f06522f4cacd413e239c44bb19bc0f576d47c18"
+    },
+    {
+      "path": "scripts/mc1383_run.py",
+      "bytes": 33211,
+      "sha256": "9e0f2116eadccae657093182b768102df025a518e22e09f12daaf01baaefbdc0"
+    },
+    {
+      "path": "scripts/op1410_portfolio.py",
+      "bytes": 18732,
+      "sha256": "85f4abe7aa7674c8760f0e696f6710d095ffe0be5e8d1ede8426eb7507b5e9d0"
+    },
+    {
+      "path": "scripts/tq1283_common.py",
+      "bytes": 6435,
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    }
+  ],
+  "timing": {
+    "command": [
+      "/usr/bin/env",
+      "-C",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/eg1547/replacement/solver",
+      "PYTHONPATH=scripts",
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "-c",
+      "import ct1544_worker as tied; assert tied.SEED == 1409; assert len(tied.toy_checks()['cases']) == 6"
+    ],
+    "launched_utc": "2026-11-21T07:04:54.167538+00:00",
+    "free_bytes_before": 150323200000,
+    "budget_seconds": 90,
+    "awake_seconds": 7.06051,
+    "watchdog": null,
+    "peak_rss_bytes": 119996416,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 6.4598569999999995,
+    "log": {
+      "path": "generated/eg1547/replacement/tmp/isolated-smoke.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

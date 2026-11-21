@@ -20,7 +20,7 @@ from ct1544_worker import matches
 from cs1464_engine import prefix_packet
 from ds1484_packets import replay
 from eg1547_checks import archived_replay
-from eg1547_sources import FINNISH_VERSE_OR_PLAY, OUT, PLANTS, RESERVATION, WORK, git, reserve, verify_new
+from eg1547_sources import FINNISH_VERSE_OR_PLAY, OUT, PLANTS, REPLACEMENT, RESERVATION, WORK, git, reserve, verify_new
 from lf1458_family import make_context
 from nm1399_run import physical
 from sc1409_replay_io import native_input, pin, read, text_hash, verify, write
@@ -43,6 +43,9 @@ SHUFFLES = tuple(f"{tag}-shuffle" for tag in PLANTS)
 CAP, NULL_CAP, LOWER_CAP = 1500, 900, 1200
 HARD, PREFLIGHT, RESERVE = 14400, 4500, 300
 AVAILABLE = {"UNSAT_ROOT", "UNSAT", "EXHAUSTED", "CAPPED", "TEXT_LIMIT"}
+DYNAMIC_SOLVER_FILES = {Path("scripts") / name for name in
+                        ("tq1283_common.py", "ln1350_run.py", "lb1370_run.py", "op1410_portfolio.py",
+                         "mc1383_run.py", "bp1400_run.py", "gd1404_guard.py", "fg1386_run.py")}
 awake, utc = harness.awake, harness.utc
 
 
@@ -137,7 +140,8 @@ def pin_stage():
     assert tuple(layout["300"]) == LOWER == tuple(harness.lengths(300))
     assert SEED == 1409 and grading.MINIMUM == 1007 and grading.FLOOR == -2.46
     core = set(imports(["scripts/ct1544_run.py", "scripts/ct1544_worker.py", "scripts/ag1539_grade.py"]))
-    solver = imports(["scripts/ct1544_worker.py"])
+    core.update(DYNAMIC_SOLVER_FILES)
+    solver = set(imports(["scripts/ct1544_worker.py"])) | DYNAMIC_SOLVER_FILES
     previous = [at_revision(path, REV) for path in sorted(core)]
     for item in (*old_inputs["frozen_scripts"], *old_inputs["copy_recipe"],
                  old_inputs["geometry"], old_inputs["exporter"], *old_inputs["assets"]):
@@ -150,13 +154,17 @@ def pin_stage():
     checkpoint("ARCHIVE_REPLAY", **archive, revision=REV)
     write(PINS, dict(revision=REV, archive_files=old_files, dependencies=previous,
                      adapter_imports=[pin(path) for path in imports(["scripts/eg1547_run.py"]) if path not in core],
-                     solver_scripts=[str(path) for path in solver],
+                     solver_scripts=[str(path) for path in sorted(solver)],
                      archived_direct_pins=old_inputs["frozen_scripts"],
                      C1_guard=verify(next(item for item in old_inputs["frozen_scripts"]
                                           if Path(item["path"]) == grading.c1.GUARDS.relative_to(Path.cwd()))),
                      assets=old_inputs["assets"], exporter=old_inputs["exporter"], geometry=old_inputs["geometry"],
                      builder=old_inputs["copy_recipe"], tie_map=pin(TIES), solver="E+P + COPYTIE29",
                      cadical_seed=SEED, distinct_text_cap=400, snapshot_reserve_seconds=.8))
+    export_solver(checked_pins())
+    smoke_timing = isolated_smoke()
+    checkpoint("ISOLATED_SMOKE", status="PASS", known_seed=SEED, exact_toy_checks=6,
+               dynamic_scripts=[pin(path) for path in sorted(DYNAMIC_SOLVER_FILES)], timing=smoke_timing)
     if not RESERVATION.is_file():
         reserve(old_inputs["assets"], lambda: check_time(end))
     else:
@@ -210,6 +218,15 @@ def export_solver(spec):
     exported[str(target)] = verify(dict(spec["tie_map"], path=str(target)))
     assert not VAULT.resolve().is_relative_to(SOLVER.resolve())
     return exported
+
+
+def isolated_smoke():
+    """Check the real worker import path and six finite tied puzzles before drawing."""
+    command = ("/usr/bin/env", "-C", SOLVER.resolve(), "PYTHONPATH=scripts", harness.PYTHON, "-B", "-c",
+               "import ct1544_worker as tied; assert tied.SEED == 1409; "
+               "assert len(tied.toy_checks()['cases']) == 6")
+    name = "isolated-smoke"
+    return controls([harness.Job(name, 90, command)], start() + PREFLIGHT)[name]
 
 
 def files(label):
@@ -374,6 +391,10 @@ def select(stage, labels, entries, cap, end):
         return selected
     pending = [search_job(tag, cap, stage) for tag in labels]
     timing = jobs(pending, end)
+    for name, row in timing.items():
+        if row["returncode"] and row["watchdog"] is None:
+            log = Path(row["log"]["path"]).read_text(errors="replace")
+            raise RuntimeError(f"{name} exited before live selection. Preserving evaluator seal. {log[-1800:]}")
     groups = read(TIES)["nonsingleton_classes"]
     for tag, job in zip(labels, pending, strict=True):
         stats, pool, chosen = grading.select(job.name, tag, grading.EAGER, timing[job.name])
@@ -461,7 +482,7 @@ def grade(stage, selections, *, missing=(), practice=True):
 def stage1():
     end = start() + HARD - RESERVE
     check_time(end)
-    published(PLAN, PINS, INPUTS, TIES, OUT / "STAGE0.json")
+    published(PLAN, PINS, INPUTS, TIES, OUT / "STAGE0.json", OUT / "ISOLATED_SMOKE.json")
     assert read(OUT / "STAGE0.json")["status"] == "PASS"
     checked_pins()
     spec = read(INPUTS)

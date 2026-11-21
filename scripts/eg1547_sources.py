@@ -3,6 +3,7 @@ from collections import defaultdict
 from fnmatch import fnmatchcase
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 from random import Random
 import re
@@ -16,8 +17,11 @@ from pf1474_panel import aliases as same_work
 import ro1475_sources as cache
 from sc1409_replay_io import pin, read, verify, write
 
-WORK = Path("generated/eg1547")
-OUT = Path("results/eyegate360_1547_20261121")
+TASK_WORK = Path("generated/eg1547")
+TASK_OUT = Path("results/eyegate360_1547_20261121")
+REPLACEMENT = os.environ.get("EG1547_COHORT") == "replacement"
+WORK = TASK_WORK / "replacement" if REPLACEMENT else TASK_WORK
+OUT = TASK_OUT / "replacement" if REPLACEMENT else TASK_OUT
 RESERVATION = OUT / "SOURCE_RESERVATION.json"
 COPY = "results/copyrung_1413_20261118/PROTOCOL.json"
 DEVELOPMENT = "results/eyegeom_1279_20261110/SOURCES.json"
@@ -37,6 +41,8 @@ EXTRAS = {COPY, DEVELOPMENT, GATE391, "results/pinsolve25rw_1521_20261120/FRESH_
 AUDIT_PATHS = cache.PATHS + (":(exclude,glob)results/gate391_*/*",
                             ":(exclude,glob)results/longjob*/*",
                             f":(exclude,glob){OUT}/*")
+if REPLACEMENT:
+    EXTRAS.add(str(TASK_OUT / "SOURCE_RESERVATION.json"))
 FINNISH_VERSE_OR_PLAY = re.compile(r"\b(?:runo\w*|lauluja|säkeitä|näytelm\w*|komedia\w*|kokoelma)\b", re.I)
 
 
@@ -62,7 +68,8 @@ def descriptors(value):
 def metadata_paths(revision):
     def allowed(path):
         parts = Path(path).parts
-        return (len(parts) == 3 and "generated" not in parts and parts[1] != OUT.name
+        return (len(parts) == 3 and "generated" not in parts
+                and (REPLACEMENT or parts[1] != OUT.name)
                 and not parts[1].startswith(("gate391_", "longjob"))
                 and (parts[-1] in NAMES or any(fnmatchcase(parts[-1], pattern)
                                               for pattern in ("*SOURCES*.json", "*RESERVATION*.json"))))
@@ -141,9 +148,14 @@ def audit(revision, names, hashes=()):
         raise RuntimeError(result.stderr.decode())
     if not result.stdout:
         return []
-    cache.PATHS = tuple(f":(literal){item.split(':', 1)[1]}"
-                        for item in result.stdout.decode().rstrip("\0").split("\0"))
-    return cache.audit(revision, names, hashes)
+    shortlist = tuple(f":(literal){item.split(':', 1)[1]}"
+                      for item in result.stdout.decode().rstrip("\0").split("\0"))
+    for start in range(0, len(shortlist), 128):
+        cache.PATHS = shortlist[start:start+128]
+        matches = cache.audit(revision, names, hashes)
+        if matches:
+            return matches
+    return []
 
 
 def verify_new(books, revision, assets):
