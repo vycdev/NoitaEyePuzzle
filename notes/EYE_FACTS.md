@@ -372,6 +372,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 ## Constraints for the solver lanes
 
+- **TIEBLIND360, step 1553.** The frozen step 1310 detector and minimum-repair intersection added 8, 63, 17 and 11 wrong pairs on the four opened 29-card Eye-geometry plants EN0, EN1, FI1 and FI0. Each planted key was UNSAT with 360 supplied letters under its own blind core and under blind plus oracle ties. EN0 and FI1 used capped repair lists. All four matched suffix shuffles preserved the fixed background and produced zero detected windows and zero extra pairs. Treat the inferred copy ties as retractable hypotheses. [Report](TIEBLIND360_20261121.md) · [Blind-tie receipts](../results/tieblind360_1553_20261121/STAGE1.json).
+
 - **ORBITS1337, lanes 1–2: no new hard cut or A83 promotion.** The power gate
   fails; S3's 81+1+1 components are descriptive, and U's connected union depends
   on window 17. Preserve separate full repaired-source guards and fact 48's

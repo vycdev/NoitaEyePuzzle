@@ -1,0 +1,84 @@
+{
+  "en0-360-shuffle": {
+    "label": "en0-360-shuffle",
+    "engine": "E+P",
+    "status": "UNSAT",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tb1553_run.py",
+        "solve",
+        "generated/tb1553/inputs/en0-360-shuffle.txt",
+        "generated/tc1549/inputs/en0-360.root.json",
+        "generated/tb1553/outputs/en0-360-shuffle.json",
+        "783323.0752942909",
+        "782123.875294291",
+        "generated/tb1553/ties/en0-360-shuffle.json"
+      ],
+      "launched_utc": "2026-11-21T11:06:49.938603+00:00",
+      "budget_seconds": 1200,
+      "awake_seconds": 133.956715,
+      "cpu_seconds": 130.252417,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 2237743104,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tb1553/tmp/en0-360-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 0,
+    "messages_replayed": 0,
+    "first_certificate_seconds": null,
+    "certificate_file": {
+      "path": "generated/tb1553/certificates/en0-360-shuffle.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "solver_snapshot": {
+      "path": "generated/tb1553/outputs/en0-360-shuffle.json",
+      "bytes": 3755,
+      "sha256": "40e8f0059ddb804d418a4f8fa838ad1c296728e0b7549fbb4a46adfd078d2b74"
+    },
+    "readable_pool": 0,
+    "C1_rule": "abstain",
+    "C1_pick_sha256": null,
+    "initial_cnf": {
+      "variables": 543651,
+      "clauses": 4251984,
+      "literals": 12629461
+    },
+    "root_fixed": {
+      "unsupplied_moves": [],
+      "name_slots": 2,
+      "contiguous_text_positions": [
+        34,
+        36,
+        42,
+        35,
+        48,
+        43,
+        41,
+        41,
+        40
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "tie_clauses": 702
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "utc": "2026-11-21T11:09:03.916342+00:00",
+  "awake_seconds": 3082.491,
+  "remaining_seconds": 7717.509,
+  "free_bytes": 136806400000,
+  "status": "COMPLETE",
+  "verdict": "BLIND-HURTS",
+  "reads": 0,
+  "wrong_picks": 0,
+  "silent_shuffle": true,
+  "oracle_reads": 3,
+  "oracle_wrong": 0,
+  "skipped": {},
+  "runs": {
+    "en0-360": {
+      "label": "en0-360",
+      "engine": "E+P",
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "solve",
+          "generated/tc1549/inputs/en0-360.txt",
+          "generated/tc1549/inputs/en0-360.root.json",
+          "generated/tb1553/outputs/en0-360.json",
+          "781445.6296942079",
+          "780246.429694208",
+          "generated/tb1553/ties/en0-360.json"
+        ],
+        "launched_utc": "2026-11-21T10:35:32.484945+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 29.768138,
+        "cpu_seconds": 23.447154,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 797638656,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en0-360.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/tb1553/certificates/en0-360.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/tb1553/outputs/en0-360.json",
+        "bytes": 3063,
+        "sha256": "5c867a8f55e460db6e206dd94fcdbb3b592c3d5be767d599d6c6cf2d7e748622"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 543651,
+        "clauses": 4260034,
+        "literals": 12645553
+      },
+      "root_fixed": {},
+      "tie_clauses": 8752,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": null
+    },
+    "en1-360": {
+      "label": "en1-360",
+      "engine": "E+P",
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "solve",
+          "generated/tc1549/inputs/en1-360.txt",
+          "generated/tc1549/inputs/en1-360.root.json",
+          "generated/tb1553/outputs/en1-360.json",
+          "781475.440591041",
+          "780276.240591041",
+          "generated/tb1553/ties/en1-360.json"
+        ],
+        "launched_utc": "2026-11-21T10:36:02.295799+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 1113.327289,
+        "cpu_seconds": 850.9847629999999,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 2028486656,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en1-360.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/tb1553/certificates/en1-360.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/tb1553/outputs/en1-360.json",
+        "bytes": 4356,
+        "sha256": "47b1ba77a02732f250892e36fd6ef02cd135fefb39eda7aba4aab7c7a70d88f2"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 550613,
+        "clauses": 4316773,
+        "literals": 12809949
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          37,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [
+            36,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          [
+            36,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 23
+      },
+      "tie_clauses": 11961,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": null
+    },
+    "fi1-360": {
+      "label": "fi1-360",
+      "engine": "E+P",
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "solve",
+          "generated/tc1549/inputs/fi1-360.txt",
+          "generated/tc1549/inputs/fi1-360.root.json",
+          "generated/tb1553/outputs/fi1-360.json",
+          "782588.810606916",
+          "781389.610606916",
+          "generated/tb1553/ties/fi1-360.json"
+        ],
+        "launched_utc": "2026-11-21T10:54:35.670629+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 710.441379,
+        "cpu_seconds": 595.988692,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 2211545088,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/fi1-360.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/tb1553/certificates/fi1-360.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/tb1553/outputs/fi1-360.json",
+        "bytes": 4017,
+        "sha256": "077dec73df6f115ace177d9d36e96749fa19d25323a952b23d4c125bb722f73f"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 538676,
+        "clauses": 4193025,
+        "literals": 12427417
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          36,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [],
+          [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 10
+      },
+      "tie_clauses": 8586,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": null
+    },
+    "fi0-360": {
+      "label": "fi0-360",
+      "engine": "E+P",
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "solve",
+          "generated/tc1549/inputs/fi0-360.txt",
+          "generated/tc1549/inputs/fi0-360.root.json",
+          "generated/tb1553/outputs/fi0-360.json",
+          "783299.295190625",
+          "782100.095190625",
+          "generated/tb1553/ties/fi0-360.json"
+        ],
+        "launched_utc": "2026-11-21T11:06:26.158480+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 23.751254,
+        "cpu_seconds": 22.860454999999998,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 795770880,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/fi0-360.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/tb1553/certificates/fi0-360.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/tb1553/outputs/fi0-360.json",
+        "bytes": 3034,
+        "sha256": "95ae8585d493a48ab5dfb4d0795673099cdb1760e60c6741621a2114c2bdd81e"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 546517,
+        "clauses": 4263283,
+        "literals": 12634555
+      },
+      "root_fixed": {},
+      "tie_clauses": 7730,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": null
+    },
+    "en0-360-shuffle": {
+      "label": "en0-360-shuffle",
+      "engine": "E+P",
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "solve",
+          "generated/tb1553/inputs/en0-360-shuffle.txt",
+          "generated/tc1549/inputs/en0-360.root.json",
+          "generated/tb1553/outputs/en0-360-shuffle.json",
+          "783323.0752942909",
+          "782123.875294291",
+          "generated/tb1553/ties/en0-360-shuffle.json"
+        ],
+        "launched_utc": "2026-11-21T11:06:49.938603+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 133.956715,
+        "cpu_seconds": 130.252417,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 2237743104,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en0-360-shuffle.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/tb1553/certificates/en0-360-shuffle.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/tb1553/outputs/en0-360-shuffle.json",
+        "bytes": 3755,
+        "sha256": "40e8f0059ddb804d418a4f8fa838ad1c296728e0b7549fbb4a46adfd078d2b74"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 543651,
+        "clauses": 4251984,
+        "literals": 12629461
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 2,
+        "contiguous_text_positions": [
+          34,
+          36,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 0
+      },
+      "tie_clauses": 702,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": true,
+      "residual_positions": null
+    }
+  }
+}
