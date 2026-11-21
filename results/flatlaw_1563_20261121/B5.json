@@ -1,0 +1,36 @@
+{
+  "awake_seconds": 853.843,
+  "eye_fact_added": false,
+  "free_bytes": 130662400000,
+  "historical_control_replay": 3,
+  "independent_csv_interval_and_rank_checks": 120,
+  "independent_digit_chi_square_checks": 3,
+  "main_draws": 0,
+  "peak_rss_bytes": 25100288,
+  "pilot_draws": 2000,
+  "primary_exclusions": [],
+  "regeneration": "Use the committed protocol revision and its pinned corpus bodies. Set a new awake clock and one-thread environment in generated/fl1563, run fl1563_run.py b2 --commit with the pushed freeze commit, then fl1563_pilot_report.py using the retained B3 and digit-precheck receipts.",
+  "retention": "Pilot counts are under 0.32 MiB and support exactly reproducible count comparisons. The original job bulk stays in its read-only clone.",
+  "scratch_kept": [
+    {
+      "bytes": 324199,
+      "path": "generated/fl1563/pilot_counts.npz",
+      "sha256": "14c8ee41582080771f171c1d3e3d6ee03d79cba36e509029ce204675d46982e4"
+    },
+    {
+      "bytes": 184,
+      "path": "generated/fl1563/START.json",
+      "sha256": "f77f69336cd9b9fc36d3ea07ed853e4cd034a17127972dbd53fbc20f314586ad"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/fl1563/prior_digit_matches.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "scratch_removed_for_size": [],
+  "stage": "B5",
+  "stage_a_replayed_messages": 7209,
+  "status": "FLAT-UNPOWERED",
+  "utc": "2026-11-21T16:15:46.846908+00:00"
+}
