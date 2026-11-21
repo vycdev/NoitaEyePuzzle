@@ -1,0 +1,151 @@
+{
+  "utc": "2026-11-21T09:00:39.063183+00:00",
+  "awake_seconds": 8745.024,
+  "remaining_seconds": 5654.976,
+  "free_bytes": 146636800000,
+  "status": "COMPLETE",
+  "runs": {
+    "thin-en1-300-thinned": {
+      "label": "en1-300",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/dl1548_worker.py",
+          "solve",
+          "en1-300",
+          "thinned",
+          "generated/dl1548/outputs/thin-en1-300-thinned.json",
+          "773351.682011",
+          "774551.682011"
+        ],
+        "launched_utc": "2026-11-21T08:40:37.704187+00:00",
+        "free_bytes_before": 146636800000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1200.097097,
+        "watchdog": null,
+        "peak_rss_bytes": 2521038848,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 908.297761,
+        "log": {
+          "path": "generated/dl1548/tmp/thin-en1-300-thinned.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/dl1548/certificates/thin-en1-300-thinned.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/dl1548/outputs/thin-en1-300-thinned.json",
+        "bytes": 4022,
+        "sha256": "5150421138c4b02981cd56a951a995bfc0860c97e1ae979ae0ce29f4299f47ee"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "arm": "thinned",
+      "initial_cnf": {
+        "variables": 568219,
+        "clauses": 4467148,
+        "literals": 13343669
+      },
+      "extra_link_clauses": {
+        "clauses": 40053,
+        "literals": 240245
+      },
+      "native_status": "CAPPED",
+      "copy_segments": 26,
+      "sum_sigma_domains": 139,
+      "clean": true,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null
+    },
+    "thin-fi0-300-thinned": {
+      "label": "fi0-300",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/dl1548_worker.py",
+          "solve",
+          "fi0-300",
+          "thinned",
+          "generated/dl1548/outputs/thin-fi0-300-thinned.json",
+          "773351.693325583",
+          "774551.693325583"
+        ],
+        "launched_utc": "2026-11-21T08:40:37.715508+00:00",
+        "free_bytes_before": 146636800000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1200.089927,
+        "watchdog": null,
+        "peak_rss_bytes": 2539683840,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 908.064437,
+        "log": {
+          "path": "generated/dl1548/tmp/thin-fi0-300-thinned.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 27,
+      "messages_replayed": 243,
+      "first_certificate_seconds": 414.85226183303166,
+      "certificate_file": {
+        "path": "generated/dl1548/certificates/thin-fi0-300-thinned.jsonl",
+        "bytes": 138723,
+        "sha256": "faf61bf66551882ef9747dafc6e6d015d6ecfbea93fe8f4e8f5bc4e3031bec0d"
+      },
+      "solver_snapshot": {
+        "path": "generated/dl1548/outputs/thin-fi0-300-thinned.json",
+        "bytes": 818199,
+        "sha256": "39da75d1d258af32db914b403a7d55b29a827afcb3bc9969cb77b3d0d937fafa"
+      },
+      "readable_pool": 9,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "arm": "thinned",
+      "initial_cnf": {
+        "variables": 565889,
+        "clauses": 4432911,
+        "literals": 13214894
+      },
+      "extra_link_clauses": {
+        "clauses": 35660,
+        "literals": 213960
+      },
+      "native_status": "CAPPED",
+      "copy_segments": 26,
+      "sum_sigma_domains": 124,
+      "clean": true,
+      "best_correct": 981,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null
+    }
+  },
+  "reads": {
+    "tied": 0,
+    "linked": 0,
+    "thinned": 0
+  },
+  "any_read_gain_survives": false
+}

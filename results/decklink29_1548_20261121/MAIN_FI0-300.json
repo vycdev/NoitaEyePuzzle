@@ -1,0 +1,142 @@
+{
+  "utc": "2026-11-21T07:52:50.258183+00:00",
+  "awake_seconds": 4676.237,
+  "remaining_seconds": 9723.763,
+  "free_bytes": 147046400000,
+  "status": "COMPLETE",
+  "runs": {
+    "main2-fi0-300-tied": {
+      "label": "fi0-300",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/dl1548_worker.py",
+          "solve",
+          "fi0-300",
+          "tied",
+          "generated/dl1548/outputs/main2-fi0-300-tied.json",
+          "769283.946225875",
+          "770483.946225875"
+        ],
+        "launched_utc": "2026-11-21T07:32:49.950840+00:00",
+        "free_bytes_before": 147865600000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.815791,
+        "watchdog": null,
+        "peak_rss_bytes": 2274459648,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 567.4711060000001,
+        "log": {
+          "path": "generated/dl1548/tmp/main2-fi0-300-tied.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 4,
+      "messages_replayed": 36,
+      "first_certificate_seconds": 936.9388624998974,
+      "certificate_file": {
+        "path": "generated/dl1548/certificates/main2-fi0-300-tied.jsonl",
+        "bytes": 20553,
+        "sha256": "885e7e034dab6cf85193eaf23e1986cf70c2ccb8028ef6baec25366c37b4c155"
+      },
+      "solver_snapshot": {
+        "path": "generated/dl1548/outputs/main2-fi0-300-tied.json",
+        "bytes": 130689,
+        "sha256": "7734cd0554d36050c42a2d1c2b796a29035b9d29ab07cbeada2bcff0b197edb5"
+      },
+      "readable_pool": 2,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "arm": "tied",
+      "initial_cnf": {
+        "variables": 565889,
+        "clauses": 4397251,
+        "literals": 13000934
+      },
+      "extra_link_clauses": {},
+      "native_status": "CAPPED",
+      "copy_segments": 0,
+      "sum_sigma_domains": 0,
+      "clean": true,
+      "best_correct": 976,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null
+    },
+    "main2-fi0-300-linked": {
+      "label": "fi0-300",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/dl1548_worker.py",
+          "solve",
+          "fi0-300",
+          "linked",
+          "generated/dl1548/outputs/main2-fi0-300-linked.json",
+          "769283.967358791",
+          "770483.967358791"
+        ],
+        "launched_utc": "2026-11-21T07:32:49.971989+00:00",
+        "free_bytes_before": 147865600000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.798481,
+        "watchdog": null,
+        "peak_rss_bytes": 2240430080,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 567.803258,
+        "log": {
+          "path": "generated/dl1548/tmp/main2-fi0-300-linked.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 5,
+      "messages_replayed": 45,
+      "first_certificate_seconds": 763.7970717919525,
+      "certificate_file": {
+        "path": "generated/dl1548/certificates/main2-fi0-300-linked.jsonl",
+        "bytes": 25716,
+        "sha256": "3419fdae543553ed0df9c9508f240c4985cde528996c4f0459d6a8b18ecc833f"
+      },
+      "solver_snapshot": {
+        "path": "generated/dl1548/outputs/main2-fi0-300-linked.json",
+        "bytes": 160752,
+        "sha256": "75f741a40a297ec56b74d4ae771b30bab8de91f6d8034acd07fa258d4e1c9f9d"
+      },
+      "readable_pool": 1,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "arm": "linked",
+      "initial_cnf": {
+        "variables": 565889,
+        "clauses": 4496791,
+        "literals": 13598174
+      },
+      "extra_link_clauses": {
+        "clauses": 99540,
+        "literals": 597240
+      },
+      "native_status": "CAPPED",
+      "copy_segments": 26,
+      "sum_sigma_domains": 346,
+      "clean": true,
+      "best_correct": 971,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null
+    }
+  }
+}

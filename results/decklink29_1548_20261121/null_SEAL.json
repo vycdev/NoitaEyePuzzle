@@ -1,0 +1,64 @@
+{
+  "null-shuffle-360-linked": {
+    "label": "shuffle-360",
+    "engine": "E+P",
+    "status": "UNSAT",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/dl1548_worker.py",
+        "solve",
+        "shuffle-360",
+        "linked",
+        "generated/dl1548/outputs/null-shuffle-360-linked.json",
+        "772888.103366041",
+        "773788.103366041"
+      ],
+      "launched_utc": "2026-11-21T08:32:54.124603+00:00",
+      "free_bytes_before": 146636800000,
+      "budget_seconds": 900,
+      "awake_seconds": 374.62198,
+      "watchdog": null,
+      "peak_rss_bytes": 2347204608,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 366.13493600000004,
+      "log": {
+        "path": "generated/dl1548/tmp/null-shuffle-360-linked.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 0,
+    "messages_replayed": 0,
+    "first_certificate_seconds": null,
+    "certificate_file": {
+      "path": "generated/dl1548/certificates/null-shuffle-360-linked.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "solver_snapshot": {
+      "path": "generated/dl1548/outputs/null-shuffle-360-linked.json",
+      "bytes": 4446,
+      "sha256": "f740d6d484d7ca718b9597abd0147a5547f84ae797e3b8d4127f2e31dd77d51a"
+    },
+    "readable_pool": 0,
+    "C1_rule": "abstain",
+    "C1_pick_sha256": null,
+    "arm": "linked",
+    "initial_cnf": {
+      "variables": 543651,
+      "clauses": 4368991,
+      "literals": 13280648
+    },
+    "extra_link_clauses": {
+      "clauses": 104479,
+      "literals": 626455
+    },
+    "native_status": "UNSAT",
+    "copy_segments": 26,
+    "sum_sigma_domains": 367,
+    "clean": true
+  }
+}
