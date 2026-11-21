@@ -1,0 +1,80 @@
+{
+  "utc": "2026-11-21T00:43:47.316540+00:00",
+  "awake_seconds": 9122.275,
+  "remaining_seconds": 3477.725,
+  "free_bytes": 151142400000,
+  "status": "DONE",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bg1535/solver/scripts/kn25_1493_eager.py",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bg1535/solver/inputs/391-shuffle.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bg1535/solver/inputs/391-shuffle.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bg1535/outputs/391-shuffle.json",
+      "744740.2007644159",
+      "400",
+      "743241.000764416",
+      "E+P"
+    ],
+    "launched_utc": "2026-11-21T00:18:46.890849+00:00",
+    "free_bytes_before": 151142400000,
+    "budget_seconds": 1500,
+    "awake_seconds": 1500.398561,
+    "watchdog": "time",
+    "peak_rss_bytes": 2205073408,
+    "returncode": -9,
+    "reaped": true,
+    "cpu_seconds": 768.147625,
+    "log": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bg1535/outputs/391-shuffle.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_status": "CAPPED",
+  "solver_counts": {
+    "restarts": 51075,
+    "conflicts": 536968,
+    "decisions": 5348202,
+    "propagations": 1736100601
+  },
+  "initial_cnf": {
+    "variables": 543209,
+    "clauses": 4247824,
+    "literals": 12624145
+  },
+  "first_model_seconds": null,
+  "first_certificate_seconds": null,
+  "first_certificate_observed_seconds": null,
+  "legal_certificates_replayed": 0,
+  "admitted_certificates": 0,
+  "certificate_hashes": [],
+  "readable": 0,
+  "best_correct": null,
+  "C1": null,
+  "C1_rule": "abstain",
+  "passed": false,
+  "wrong_pick": false,
+  "complete": true,
+  "raw": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bg1535/outputs/391-shuffle.json",
+    "bytes": 4158,
+    "sha256": "5051568015de539e5a611d4d7630219f48e547485b36dddaee0f9e0b14103b2c"
+  },
+  "arm": {
+    "status": "CAPPED",
+    "watchdog": "time",
+    "evaluable": true,
+    "certificates": 0,
+    "first_model_seconds": null,
+    "first_model_snapshot_upper_seconds": null,
+    "first_certificate_seconds": null,
+    "complete_sat_models": 0,
+    "partial_replays": null,
+    "replay_rejections": 0,
+    "peak_rss_bytes": 2205073408,
+    "excluded": 0,
+    "conflicts": 536968
+  }
+}
