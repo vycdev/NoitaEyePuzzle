@@ -1,0 +1,134 @@
+{
+  "arm": {
+    "early_tail": false,
+    "engine_stop_margin_seconds": 0.8,
+    "max_texts": 400,
+    "name": "E+P",
+    "root_seconds": 7200,
+    "seed": 1409,
+    "selector": "C1",
+    "shuffle_seconds": 4200
+  },
+  "batches": [
+    [
+      "en0-tied",
+      "en0-untied"
+    ],
+    [
+      "en1-tied",
+      "en1-untied"
+    ],
+    [
+      "fi0-tied",
+      "fi0-untied"
+    ],
+    [
+      "fi1-tied",
+      "fi1-untied"
+    ],
+    [
+      "en0-shuffle",
+      "en1-shuffle"
+    ],
+    [
+      "fi0-shuffle",
+      "fi1-shuffle"
+    ]
+  ],
+  "checks": {
+    "admissibility": "One preregistered draw per root, without redraws or tie edits",
+    "common_tied_shuffles": true,
+    "paired": "TIES-HELP or TIES-HURT for a one-arm hit; EVEN for equal hits; also tally pairs",
+    "primary": "BLIND360",
+    "secondary": "UNTIED360",
+    "stage1": "Each planted key must be SAT in both formulas with exactly nine replays"
+  },
+  "cohort": {
+    "bytes": 34142,
+    "path": "results/blindgate360_1565_20261121/COHORT.json",
+    "sha256": "1172911c4de01c597da2ff8f6fec11907c08de6680d52223480e0b9da8f6a419"
+  },
+  "engine": {
+    "bytes": 978,
+    "path": "generated/bg1565/solver/scripts/bg1565_worker.py",
+    "sha256": "45b845d8dddc58f09ea631f500fe791a2297ed7b9049b96973f3efcba59f5534"
+  },
+  "pins": {
+    "bytes": 29585,
+    "path": "results/blindgate360_1565_20261121/PINS.json",
+    "sha256": "1547f43b83617559a2219d793552db8c8ceffeb6beffdd46f7146ef3cfce5121"
+  },
+  "prefreeze": {
+    "bytes": 3531,
+    "path": "results/blindgate360_1565_20261121/PREFREEZE.json",
+    "sha256": "2d4e5722a09552a377585ff1a94d15f3dffc1f0ff1cafd3cfc732f083e10bf09"
+  },
+  "program": [
+    {
+      "bytes": 7195,
+      "path": "scripts/bg1565_grade.py",
+      "sha256": "55204c87eb2e924dd78a9141afd8c30aebcfdfd8fc71d409df7f91b1387daf9a"
+    },
+    {
+      "bytes": 16273,
+      "path": "scripts/bg1565_job.py",
+      "sha256": "9c2b7c651b8699053a969f98009797f7d019dd259b8e00e0d313a8d2d89c9ced"
+    },
+    {
+      "bytes": 10743,
+      "path": "scripts/bg1565_pins.py",
+      "sha256": "26b3c1d739dd221597981af3aba5f75c095ef9538ba8a8507762975acad91ff1"
+    },
+    {
+      "bytes": 15291,
+      "path": "scripts/bg1565_prepare.py",
+      "sha256": "42b1eef2b9315146acba8f20a6a6b18f56d5346b51085c4d6f38e23736595437"
+    },
+    {
+      "bytes": 5506,
+      "path": "scripts/bg1565_publish.py",
+      "sha256": "10bf4765493748b21cf5963f891fb9a5d36d7a0a5c2ec49aa1f0a76944b9e3fd"
+    },
+    {
+      "bytes": 6539,
+      "path": "scripts/bg1565_rehearse.py",
+      "sha256": "9f22ccd929823d184198f511b0bcba7abf1b9d9c096ebff8140723a20c23aacf"
+    },
+    {
+      "bytes": 2255,
+      "path": "scripts/bg1565_request.py",
+      "sha256": "63954eb81b7785762e0aaa6dd9d72c3f0da9dfc4140a2afdb78fb47e7fae34fc"
+    },
+    {
+      "bytes": 5640,
+      "path": "scripts/bg1565_runtime.py",
+      "sha256": "46fd96864d8b7727e29d5e821dc5bf4e6b9d0852fd286433f5992770648e2c47"
+    },
+    {
+      "bytes": 17720,
+      "path": "scripts/bg1565_sources.py",
+      "sha256": "8454e1f06fb9c01a36ae9408a7c87758743549ebd1b74f709e253be0b0040839"
+    },
+    {
+      "bytes": 978,
+      "path": "scripts/bg1565_worker.py",
+      "sha256": "45b845d8dddc58f09ea631f500fe791a2297ed7b9049b96973f3efcba59f5534"
+    }
+  ],
+  "rule": {
+    "messages": 9,
+    "min_correct": 1007,
+    "readability_fourgram_floor": -2.46,
+    "required_hits": 3,
+    "roots": 4,
+    "shuffle_picks": 0,
+    "shuffle_readable": 0,
+    "total": 1027,
+    "wrong_picks": 0
+  },
+  "timing_thresholds_awake": [
+    1200,
+    3600,
+    7200
+  ]
+}
