@@ -227,15 +227,15 @@ def answer(tag):
     return VAULT / f"{tag}.json"
 
 
-def jobs(rows, end):
+def jobs(rows, end, *, resume_checks=False):
     check_time(end)
-    timings = harness.run_jobs(rows, end)
+    timings = harness.run_jobs(rows, end, resume_checks=resume_checks)
     assert set(timings) == {job.name for job in rows} and all(row["reaped"] for row in timings.values())
     return timings
 
 
 def controls(rows, end):
-    timings = jobs(rows, end)
+    timings = jobs(rows, end, resume_checks=True)
     for name, row in timings.items():
         if row["returncode"] or row["watchdog"]:
             log = Path(row["log"]["path"]).read_text(errors="replace").strip()
@@ -277,7 +277,8 @@ def build_stage0():
     published(PLAN, PINS, TIES, RESERVATION, OUT / "FREEZE_READY.json", OUT / "SOURCE_AUDIT.json")
     spec = checked_pins()
     exported = export_solver(spec)
-    checkpoint("DRAW_START", status="RUNNING", freeze=pin(PLAN), seed_commitment=read(OUT / "FREEZE_READY.json")["seeds_sha256"])
+    action = "DRAW_REPLAY_START" if (OUT / "DRAW_START.json").exists() else "DRAW_START"
+    checkpoint(action, status="RUNNING", freeze=pin(PLAN), seed_commitment=read(OUT / "FREEZE_READY.json")["seeds_sha256"])
     seeds = read(SEEDS)
     assert pin(SEEDS)["sha256"] == read(OUT / "FREEZE_READY.json")["seeds_sha256"]
     books = read(RESERVATION)["books"]

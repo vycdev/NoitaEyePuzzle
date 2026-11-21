@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-21T06:59:23.495652+00:00",
+  "awake_seconds": 1823.487,
+  "remaining_seconds": 12576.513,
+  "free_bytes": 150323200000,
+  "status": "READY",
+  "prior_adapter_pins": [
+    {
+      "path": "scripts/eg1547_checks.py",
+      "bytes": 5035,
+      "sha256": "3f69591204fb0a117b6ce57c5c962f1499ee6bc23ad1e0bf28dba8d11a2e6c08"
+    },
+    {
+      "path": "scripts/eg1547_run.py",
+      "bytes": 26308,
+      "sha256": "5cb565b0a1a35e7bab1b5e2d79a24f2abd75e31b91eca7a1c271db9d0d8a76a7"
+    }
+  ],
+  "revised_pins": {
+    "path": "results/eyegate360_1547_20261121/PINS.json",
+    "bytes": 32689,
+    "sha256": "ba51d1c8277a3144eed65aafb5ee2917345ee37dab71f4c682b9af2d449700bb"
+  },
+  "premise": "The original known-key SAT check succeeded. The 6,000-sample candidate helper did not create an EN1 control row.",
+  "correction": "Search the finite legal bank for rows whose letter is absent from the nominal crib. Preserve every input and seed.",
+  "original_inputs_commitment": "ae2197d003a5eaa7ffb42e29cd0fead5b99705cb3c9b29887a7666e2adfa6dfe",
+  "first_failure": {
+    "path": "results/eyegate360_1547_20261121/STAGE0_ERROR.json",
+    "bytes": 941,
+    "sha256": "e708d67cd4c10b16eee94168df5007c0691bee83d9b5386346d3d845154569c1"
+  },
+  "search_children_started": 0
+}

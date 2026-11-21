@@ -70,7 +70,20 @@ def wrong_candidate(case, key, groups, seed):
             continue
         plain = decrypt(case.ciphertext, key["q"], moves, case.readers, case.crib)
         if plain is None or not tied.matches(plain, groups):
-            return attempt, letter, moves, plain is not None
+            return "seeded_sample", attempt, letter, moves, plain is not None
+    # A row for a letter absent from all supplied prefixes cannot change a prefix.
+    supplied = {letter for body in crib for letter in body}
+    used = {letter for body in key["plaintext"] for letter in body}
+    for letter in sorted(used - supplied - {0}):
+        for index, row in enumerate(legal_rows(case.n)):
+            if row == key["T"][letter] or not legal_row(row, letter, case.readers, case.n):
+                continue
+            moves = key["T"].copy()
+            moves[letter] = row
+            plain = decrypt(case.ciphertext, key["q"], moves, case.readers, case.crib)
+            if plain is None or not tied.matches(plain, groups):
+                assert decrypt(cipher, key["q"], moves, case.readers, crib) == crib
+                return "finite_bank_absent_from_prefix", index, letter, moves, plain is not None
     raise AssertionError("No prefix-preserving legal wrong row was found")
 
 
@@ -88,7 +101,7 @@ def check(packet, root, answer, tie_map, seed):
         clauses = model.formula.family_counts()["copy_ties"]
         assert clauses["clauses"] > 0
         counts = model.formula.counts()
-    trial, letter, moves, untied_replay = wrong_candidate(case, key, groups, int(seed))
+    method, trial, letter, moves, untied_replay = wrong_candidate(case, key, groups, int(seed))
     fixed = replace(case, names=dict(enumerate(key["q"])),
                     moves={i: row for i, row in enumerate(key["T"]) if i != letter})
     with Cadical300() as solver:
@@ -98,7 +111,7 @@ def check(packet, root, answer, tie_map, seed):
         given = assumptions(model, dict(q=key["q"], T=moves))
         assert FALSE not in given and not solver.solve(assumptions=given)
     return dict(planted_key="SAT", legal_wrong_row="UNSAT", wrong_row_preserves_360=True,
-                attempt=trial, wrong_row_letter=letter, wrong_row_survives_untied=untied_replay,
+                attempt=trial, wrong_row_method=method, wrong_row_letter=letter, wrong_row_survives_untied=untied_replay,
                 exact_messages=9, exact_characters=1027, initial_cnf=counts, tie_clauses=clauses,
                 key_ambiguity=ambiguity(case, key, groups))
 
