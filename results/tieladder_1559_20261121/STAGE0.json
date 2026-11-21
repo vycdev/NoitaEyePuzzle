@@ -1,0 +1,2576 @@
+{
+  "utc": "2026-11-21T13:06:49.841049+00:00",
+  "awake_seconds": 913.838,
+  "remaining_seconds": 11686.162,
+  "free_bytes": 134348800000,
+  "status": "PASS",
+  "checks": {
+    "en0-360-untied-check": {
+      "plant": "en0",
+      "rung": 360,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 1395,
+      "formula": {
+        "ordered_clauses_sha256": "2d58be95b9153b8a981e8c2d636c07d29b3a0b3cd58a0cdaf310b03e99206954",
+        "counts": {
+          "variables": 550568,
+          "clauses": 4290372,
+          "literals": 12732915
+        },
+        "phases_sha256": "e5e5ca5764552e6c530137eddde4e480def7c9bdd65cc960069a6ba7b3a3d180",
+        "families": {
+          "key_and_root": {
+            "variables": 63728,
+            "clauses": 163271,
+            "literals": 413230
+          },
+          "prefix_deck": {
+            "variables": 29985,
+            "clauses": 15628,
+            "literals": 78128
+          },
+          "prefix_transport": {
+            "variables": 35120,
+            "clauses": 611219,
+            "literals": 1932284
+          },
+          "move_factorization": {
+            "variables": 14341,
+            "clauses": 218446,
+            "literals": 536331
+          },
+          "suffix_transport": {
+            "variables": 206460,
+            "clauses": 1931106,
+            "literals": 6179206
+          },
+          "emissions": {
+            "variables": 35351,
+            "clauses": 142070,
+            "literals": 300811
+          },
+          "suffix_route": {
+            "variables": 155288,
+            "clauses": 1123864,
+            "literals": 3074176
+          },
+          "w4r_prefix_links": {
+            "clauses": 84768,
+            "literals": 218749,
+            "variables": 10295
+          }
+        },
+        "topology": {
+          "prefix_decks": 225,
+          "prefix_states": 243,
+          "prefix_links": 224,
+          "compact_swap_links": 878,
+          "compact_direct_links": 12,
+          "emissions": 918,
+          "suffix_links": 666,
+          "mux_routes": 658,
+          "collapsed_suffix_links": 1,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 251,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 749,
+          "w4r_two_step_anchors": 28
+        }
+      },
+      "assumptions": 752,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en0",
+          "360",
+          "untied",
+          "generated/tl1559/outputs/en0-360-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T12:55:44.713857+00:00",
+        "awake_clock": 788658.621087166,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 58.662265,
+        "wall_seconds": 58.66241,
+        "watchdog": null,
+        "peak_rss_bytes": 1241792512,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 42.480607,
+        "log": {
+          "path": "generated/tl1559/outputs/en0-360-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en0-360-tied-check": {
+      "plant": "en0",
+      "rung": 360,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 1129,
+      "formula": {
+        "ordered_clauses_sha256": "cfe5b6ac78d47152f82073303a0c147899be11c87694ca4fb3c5b502b02019d7",
+        "counts": {
+          "variables": 550568,
+          "clauses": 4294422,
+          "literals": 12740961
+        },
+        "phases_sha256": "e5e5ca5764552e6c530137eddde4e480def7c9bdd65cc960069a6ba7b3a3d180",
+        "families": {
+          "key_and_root": {
+            "variables": 63728,
+            "clauses": 163271,
+            "literals": 413230
+          },
+          "prefix_deck": {
+            "variables": 29985,
+            "clauses": 15628,
+            "literals": 78128
+          },
+          "prefix_transport": {
+            "variables": 35120,
+            "clauses": 611219,
+            "literals": 1932284
+          },
+          "move_factorization": {
+            "variables": 14341,
+            "clauses": 218446,
+            "literals": 536331
+          },
+          "suffix_transport": {
+            "variables": 206460,
+            "clauses": 1931106,
+            "literals": 6179206
+          },
+          "emissions": {
+            "variables": 35351,
+            "clauses": 142070,
+            "literals": 300811
+          },
+          "suffix_route": {
+            "variables": 155288,
+            "clauses": 1123864,
+            "literals": 3074176
+          },
+          "w4r_prefix_links": {
+            "clauses": 84768,
+            "literals": 218749,
+            "variables": 10295
+          },
+          "copy_ties": {
+            "clauses": 4050,
+            "literals": 8046
+          }
+        },
+        "topology": {
+          "prefix_decks": 225,
+          "prefix_states": 243,
+          "prefix_links": 224,
+          "compact_swap_links": 878,
+          "compact_direct_links": 12,
+          "emissions": 918,
+          "suffix_links": 666,
+          "mux_routes": 658,
+          "collapsed_suffix_links": 1,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 251,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 749,
+          "w4r_two_step_anchors": 28
+        }
+      },
+      "assumptions": 752,
+      "rebuilt_1554_ordered_hash": "cfe5b6ac78d47152f82073303a0c147899be11c87694ca4fb3c5b502b02019d7",
+      "archived_initial_inventory_match": true,
+      "archived_ordered_clauses_sha256": null,
+      "archived_conflicts": 66485,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en0",
+          "360",
+          "tied",
+          "generated/tl1559/outputs/en0-360-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T12:55:44.703921+00:00",
+        "awake_clock": 788658.611387625,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 72.830884,
+        "wall_seconds": 72.831143,
+        "watchdog": null,
+        "peak_rss_bytes": 1315340288,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 55.816804,
+        "log": {
+          "path": "generated/tl1559/outputs/en0-360-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en1-360-untied-check": {
+      "plant": "en1",
+      "rung": 360,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 1137,
+      "formula": {
+        "ordered_clauses_sha256": "61f3e5706037b8e83578c8b38bf77296326c481f8893088fb13a7b8f63b64647",
+        "counts": {
+          "variables": 554149,
+          "clauses": 4326877,
+          "literals": 12845028
+        },
+        "phases_sha256": "4cc8199d273fd2e73a678d29d0fb67da9da5cc1d2cb04f84a2a64cf7cc91b887",
+        "families": {
+          "key_and_root": {
+            "variables": 64786,
+            "clauses": 166099,
+            "literals": 419822
+          },
+          "prefix_deck": {
+            "variables": 29940,
+            "clauses": 15863,
+            "literals": 79315
+          },
+          "prefix_transport": {
+            "variables": 37265,
+            "clauses": 640135,
+            "literals": 2025295
+          },
+          "move_factorization": {
+            "variables": 14396,
+            "clauses": 220692,
+            "literals": 541233
+          },
+          "suffix_transport": {
+            "variables": 206770,
+            "clauses": 1933970,
+            "literals": 6188330
+          },
+          "emissions": {
+            "variables": 35351,
+            "clauses": 142071,
+            "literals": 300817
+          },
+          "suffix_route": {
+            "variables": 155288,
+            "clauses": 1123864,
+            "literals": 3074176
+          },
+          "w4r_prefix_links": {
+            "clauses": 84179,
+            "literals": 216032,
+            "variables": 10353
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 4,
+            "literals": 8
+          }
+        },
+        "topology": {
+          "prefix_decks": 226,
+          "prefix_states": 243,
+          "prefix_links": 225,
+          "compact_swap_links": 892,
+          "emissions": 918,
+          "suffix_links": 667,
+          "mux_routes": 658,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 251,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 771,
+          "w4r_two_step_anchors": 29
+        }
+      },
+      "assumptions": 755,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en1",
+          "360",
+          "untied",
+          "generated/tl1559/outputs/en1-360-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T12:56:57.550776+00:00",
+        "awake_clock": 788731.457659625,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 52.296109,
+        "wall_seconds": 52.296067,
+        "watchdog": null,
+        "peak_rss_bytes": 1536999424,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 38.950485,
+        "log": {
+          "path": "generated/tl1559/outputs/en1-360-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en1-360-tied-check": {
+      "plant": "en1",
+      "rung": 360,
+      "arm": "tied",
+      "key": "UNSAT",
+      "solver_conflicts": 1207,
+      "formula": {
+        "ordered_clauses_sha256": "d94faab09f34ea6c5c562cc27b10b3abf747df5bf08e6aba3e1193396ab54986",
+        "counts": {
+          "variables": 554149,
+          "clauses": 4335760,
+          "literals": 12862713
+        },
+        "phases_sha256": "4cc8199d273fd2e73a678d29d0fb67da9da5cc1d2cb04f84a2a64cf7cc91b887",
+        "families": {
+          "key_and_root": {
+            "variables": 64786,
+            "clauses": 166099,
+            "literals": 419822
+          },
+          "prefix_deck": {
+            "variables": 29940,
+            "clauses": 15863,
+            "literals": 79315
+          },
+          "prefix_transport": {
+            "variables": 37265,
+            "clauses": 640135,
+            "literals": 2025295
+          },
+          "move_factorization": {
+            "variables": 14396,
+            "clauses": 220692,
+            "literals": 541233
+          },
+          "suffix_transport": {
+            "variables": 206770,
+            "clauses": 1933970,
+            "literals": 6188330
+          },
+          "emissions": {
+            "variables": 35351,
+            "clauses": 142071,
+            "literals": 300817
+          },
+          "suffix_route": {
+            "variables": 155288,
+            "clauses": 1123864,
+            "literals": 3074176
+          },
+          "w4r_prefix_links": {
+            "clauses": 84179,
+            "literals": 216032,
+            "variables": 10353
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 4,
+            "literals": 8
+          },
+          "copy_ties": {
+            "clauses": 8883,
+            "literals": 17685
+          }
+        },
+        "topology": {
+          "prefix_decks": 226,
+          "prefix_states": 243,
+          "prefix_links": 225,
+          "compact_swap_links": 892,
+          "emissions": 918,
+          "suffix_links": 667,
+          "mux_routes": 658,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 251,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 771,
+          "w4r_two_step_anchors": 29
+        }
+      },
+      "assumptions": 755,
+      "rebuilt_1554_ordered_hash": "d94faab09f34ea6c5c562cc27b10b3abf747df5bf08e6aba3e1193396ab54986",
+      "archived_initial_inventory_match": true,
+      "archived_ordered_clauses_sha256": null,
+      "archived_conflicts": 812418,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en1",
+          "360",
+          "tied",
+          "generated/tl1559/outputs/en1-360-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T12:56:57.540581+00:00",
+        "awake_clock": 788731.447594666,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 69.76396,
+        "wall_seconds": 69.764078,
+        "watchdog": null,
+        "peak_rss_bytes": 1504362496,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 54.751431000000004,
+        "log": {
+          "path": "generated/tl1559/outputs/en1-360-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi1-360-untied-check": {
+      "plant": "fi1",
+      "rung": 360,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 983,
+      "formula": {
+        "ordered_clauses_sha256": "3abbf08a68d17c36520dd4830e6d16b27d3c02271f9dea7ef1f39d604322726b",
+        "counts": {
+          "variables": 531600,
+          "clauses": 4118260,
+          "literals": 12191174
+        },
+        "phases_sha256": "919b8391e31ff4d9c1ac0591fe95c3ac8f8e6fa8cd5b06df34014a7047185f13",
+        "families": {
+          "key_and_root": {
+            "variables": 60637,
+            "clauses": 155237,
+            "literals": 392768
+          },
+          "prefix_deck": {
+            "variables": 23496,
+            "clauses": 14833,
+            "literals": 74141
+          },
+          "prefix_transport": {
+            "variables": 27860,
+            "clauses": 483971,
+            "literals": 1526913
+          },
+          "move_factorization": {
+            "variables": 13783,
+            "clauses": 208855,
+            "literals": 513307
+          },
+          "suffix_transport": {
+            "variables": 206150,
+            "clauses": 1928164,
+            "literals": 6169744
+          },
+          "emissions": {
+            "variables": 35351,
+            "clauses": 142058,
+            "literals": 300784
+          },
+          "suffix_route": {
+            "variables": 155288,
+            "clauses": 1110704,
+            "literals": 3021536
+          },
+          "w4r_prefix_links": {
+            "variables": 9035,
+            "clauses": 74438,
+            "literals": 191981
+          }
+        },
+        "topology": {
+          "prefix_decks": 179,
+          "prefix_states": 243,
+          "prefix_links": 178,
+          "compact_swap_links": 833,
+          "compact_direct_links": 10,
+          "emissions": 918,
+          "suffix_links": 665,
+          "mux_routes": 658,
+          "collapsed_suffix_links": 2,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 251,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 696,
+          "w4r_two_step_anchors": 32
+        }
+      },
+      "assumptions": 725,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi1",
+          "360",
+          "untied",
+          "generated/tl1559/outputs/fi1-360-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T12:58:07.317490+00:00",
+        "awake_clock": 788801.224104,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 44.943055,
+        "wall_seconds": 44.943029,
+        "watchdog": null,
+        "peak_rss_bytes": 1394343936,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 37.498179,
+        "log": {
+          "path": "generated/tl1559/outputs/fi1-360-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi1-360-tied-check": {
+      "plant": "fi1",
+      "rung": 360,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 983,
+      "formula": {
+        "ordered_clauses_sha256": "d1cbb92681322af9cea544f0bf1d94642f7bb5698753c572ab8987fb8f07077a",
+        "counts": {
+          "variables": 531600,
+          "clauses": 4122769,
+          "literals": 12200165
+        },
+        "phases_sha256": "919b8391e31ff4d9c1ac0591fe95c3ac8f8e6fa8cd5b06df34014a7047185f13",
+        "families": {
+          "key_and_root": {
+            "variables": 60637,
+            "clauses": 155237,
+            "literals": 392768
+          },
+          "prefix_deck": {
+            "variables": 23496,
+            "clauses": 14833,
+            "literals": 74141
+          },
+          "prefix_transport": {
+            "variables": 27860,
+            "clauses": 483971,
+            "literals": 1526913
+          },
+          "move_factorization": {
+            "variables": 13783,
+            "clauses": 208855,
+            "literals": 513307
+          },
+          "suffix_transport": {
+            "variables": 206150,
+            "clauses": 1928164,
+            "literals": 6169744
+          },
+          "emissions": {
+            "variables": 35351,
+            "clauses": 142058,
+            "literals": 300784
+          },
+          "suffix_route": {
+            "variables": 155288,
+            "clauses": 1110704,
+            "literals": 3021536
+          },
+          "w4r_prefix_links": {
+            "variables": 9035,
+            "clauses": 74438,
+            "literals": 191981
+          },
+          "copy_ties": {
+            "clauses": 4509,
+            "literals": 8991
+          }
+        },
+        "topology": {
+          "prefix_decks": 179,
+          "prefix_states": 243,
+          "prefix_links": 178,
+          "compact_swap_links": 833,
+          "compact_direct_links": 10,
+          "emissions": 918,
+          "suffix_links": 665,
+          "mux_routes": 658,
+          "collapsed_suffix_links": 2,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 251,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 696,
+          "w4r_two_step_anchors": 32
+        }
+      },
+      "assumptions": 725,
+      "rebuilt_1554_ordered_hash": "d1cbb92681322af9cea544f0bf1d94642f7bb5698753c572ab8987fb8f07077a",
+      "archived_initial_inventory_match": true,
+      "archived_ordered_clauses_sha256": null,
+      "archived_conflicts": 25542,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi1",
+          "360",
+          "tied",
+          "generated/tl1559/outputs/fi1-360-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T12:58:07.309721+00:00",
+        "awake_clock": 788801.21656775,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 60.125419,
+        "wall_seconds": 60.125644,
+        "watchdog": null,
+        "peak_rss_bytes": 1403273216,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 52.350978000000005,
+        "log": {
+          "path": "generated/tl1559/outputs/fi1-360-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi0-360-untied-check": {
+      "plant": "fi0",
+      "rung": 360,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 1208,
+      "formula": {
+        "ordered_clauses_sha256": "b45c0cf0f6177d3ea4b0eec40e70f14a4ca6e4009ceda2233fa224ab5f33c90d",
+        "counts": {
+          "variables": 536572,
+          "clauses": 4179870,
+          "literals": 12399067
+        },
+        "phases_sha256": "4fd3c969f0fb8e012c2b302a2310605e9851ab36154cbdbacf514e16658b61ae",
+        "families": {
+          "key_and_root": {
+            "variables": 58039,
+            "clauses": 148590,
+            "literals": 375969
+          },
+          "prefix_deck": {
+            "variables": 27348,
+            "clauses": 17500,
+            "literals": 87458
+          },
+          "prefix_transport": {
+            "variables": 29840,
+            "clauses": 525195,
+            "literals": 1651711
+          },
+          "move_factorization": {
+            "variables": 14126,
+            "clauses": 208828,
+            "literals": 515614
+          },
+          "suffix_transport": {
+            "variables": 206770,
+            "clauses": 1933970,
+            "literals": 6188330
+          },
+          "emissions": {
+            "variables": 35351,
+            "clauses": 142071,
+            "literals": 300817
+          },
+          "suffix_route": {
+            "variables": 155288,
+            "clauses": 1123864,
+            "literals": 3074176
+          },
+          "w4r_prefix_links": {
+            "clauses": 79852,
+            "literals": 204992,
+            "variables": 9810
+          }
+        },
+        "topology": {
+          "prefix_decks": 210,
+          "prefix_states": 243,
+          "prefix_links": 209,
+          "compact_swap_links": 847,
+          "compact_direct_links": 29,
+          "emissions": 918,
+          "suffix_links": 667,
+          "mux_routes": 658,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 251,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 816,
+          "w4r_two_step_anchors": 22
+        }
+      },
+      "assumptions": 719,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi0",
+          "360",
+          "untied",
+          "generated/tl1559/outputs/fi0-360-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T12:59:07.450861+00:00",
+        "awake_clock": 788861.357086666,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 43.379426,
+        "wall_seconds": 43.379714,
+        "watchdog": null,
+        "peak_rss_bytes": 1092403200,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 37.510644,
+        "log": {
+          "path": "generated/tl1559/outputs/fi0-360-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi0-360-tied-check": {
+      "plant": "fi0",
+      "rung": 360,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 1301,
+      "formula": {
+        "ordered_clauses_sha256": "121ba56f00105545fbc9f6873305e88395af0028c7dcd08761ac08a5f8dda9ec",
+        "counts": {
+          "variables": 536572,
+          "clauses": 4186539,
+          "literals": 12412378
+        },
+        "phases_sha256": "4fd3c969f0fb8e012c2b302a2310605e9851ab36154cbdbacf514e16658b61ae",
+        "families": {
+          "key_and_root": {
+            "variables": 58039,
+            "clauses": 148590,
+            "literals": 375969
+          },
+          "prefix_deck": {
+            "variables": 27348,
+            "clauses": 17500,
+            "literals": 87458
+          },
+          "prefix_transport": {
+            "variables": 29840,
+            "clauses": 525195,
+            "literals": 1651711
+          },
+          "move_factorization": {
+            "variables": 14126,
+            "clauses": 208828,
+            "literals": 515614
+          },
+          "suffix_transport": {
+            "variables": 206770,
+            "clauses": 1933970,
+            "literals": 6188330
+          },
+          "emissions": {
+            "variables": 35351,
+            "clauses": 142071,
+            "literals": 300817
+          },
+          "suffix_route": {
+            "variables": 155288,
+            "clauses": 1123864,
+            "literals": 3074176
+          },
+          "w4r_prefix_links": {
+            "clauses": 79852,
+            "literals": 204992,
+            "variables": 9810
+          },
+          "copy_ties": {
+            "clauses": 6669,
+            "literals": 13311
+          }
+        },
+        "topology": {
+          "prefix_decks": 210,
+          "prefix_states": 243,
+          "prefix_links": 209,
+          "compact_swap_links": 847,
+          "compact_direct_links": 29,
+          "emissions": 918,
+          "suffix_links": 667,
+          "mux_routes": 658,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 251,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 816,
+          "w4r_two_step_anchors": 22
+        }
+      },
+      "assumptions": 719,
+      "rebuilt_1554_ordered_hash": "121ba56f00105545fbc9f6873305e88395af0028c7dcd08761ac08a5f8dda9ec",
+      "archived_initial_inventory_match": true,
+      "archived_ordered_clauses_sha256": null,
+      "archived_conflicts": 131706,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi0",
+          "360",
+          "tied",
+          "generated/tl1559/outputs/fi0-360-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T12:59:07.441251+00:00",
+        "awake_clock": 788861.347740916,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 59.091454,
+        "wall_seconds": 59.091604,
+        "watchdog": null,
+        "peak_rss_bytes": 1118142464,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 52.82511,
+        "log": {
+          "path": "generated/tl1559/outputs/fi0-360-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en0-330-untied-check": {
+      "plant": "en0",
+      "rung": 330,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 1432,
+      "formula": {
+        "ordered_clauses_sha256": "96105a4c6d42578b0fc60b1ad9397c5e41ffb5a11833fb084468b17d5018b2d2",
+        "counts": {
+          "variables": 560412,
+          "clauses": 4357990,
+          "literals": 12922402
+        },
+        "phases_sha256": "53ef75a0898cd29dcb37ee94e789d5f6d9a100b798c4b1c4a3dff717a7abf74c",
+        "families": {
+          "key_and_root": {
+            "variables": 63839,
+            "clauses": 163579,
+            "literals": 414006
+          },
+          "prefix_deck": {
+            "variables": 26675,
+            "clauses": 13652,
+            "literals": 68242
+          },
+          "prefix_transport": {
+            "variables": 31325,
+            "clauses": 545685,
+            "literals": 1725100
+          },
+          "move_factorization": {
+            "variables": 14350,
+            "clauses": 218664,
+            "literals": 536830
+          },
+          "suffix_transport": {
+            "variables": 215595,
+            "clauses": 2015840,
+            "literals": 6450115
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148460,
+            "literals": 314341
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1175104,
+            "literals": 3214336
+          },
+          "w4r_prefix_links": {
+            "variables": 9319,
+            "clauses": 77006,
+            "literals": 199432
+          }
+        },
+        "topology": {
+          "prefix_decks": 200,
+          "prefix_states": 213,
+          "prefix_links": 199,
+          "compact_swap_links": 884,
+          "compact_direct_links": 11,
+          "emissions": 918,
+          "suffix_links": 696,
+          "mux_routes": 688,
+          "collapsed_suffix_links": 1,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 662,
+          "w4r_two_step_anchors": 23
+        }
+      },
+      "assumptions": 755,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en0",
+          "330",
+          "untied",
+          "generated/tl1559/outputs/en0-330-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:00:06.549919+00:00",
+        "awake_clock": 788920.455866708,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 42.913236,
+        "wall_seconds": 42.912666,
+        "watchdog": null,
+        "peak_rss_bytes": 1545928704,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 39.081178,
+        "log": {
+          "path": "generated/tl1559/outputs/en0-330-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en0-330-tied-check": {
+      "plant": "en0",
+      "rung": 330,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 1236,
+      "formula": {
+        "ordered_clauses_sha256": "256296f4779a7592ca1b2adc1fae609f012ed56118f73ca26d7712b6ce054236",
+        "counts": {
+          "variables": 560412,
+          "clauses": 4362499,
+          "literals": 12931339
+        },
+        "phases_sha256": "53ef75a0898cd29dcb37ee94e789d5f6d9a100b798c4b1c4a3dff717a7abf74c",
+        "families": {
+          "key_and_root": {
+            "variables": 63839,
+            "clauses": 163579,
+            "literals": 414006
+          },
+          "prefix_deck": {
+            "variables": 26675,
+            "clauses": 13652,
+            "literals": 68242
+          },
+          "prefix_transport": {
+            "variables": 31325,
+            "clauses": 545685,
+            "literals": 1725100
+          },
+          "move_factorization": {
+            "variables": 14350,
+            "clauses": 218664,
+            "literals": 536830
+          },
+          "suffix_transport": {
+            "variables": 215595,
+            "clauses": 2015840,
+            "literals": 6450115
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148460,
+            "literals": 314341
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1175104,
+            "literals": 3214336
+          },
+          "w4r_prefix_links": {
+            "variables": 9319,
+            "clauses": 77006,
+            "literals": 199432
+          },
+          "copy_ties": {
+            "clauses": 4509,
+            "literals": 8937
+          }
+        },
+        "topology": {
+          "prefix_decks": 200,
+          "prefix_states": 213,
+          "prefix_links": 199,
+          "compact_swap_links": 884,
+          "compact_direct_links": 11,
+          "emissions": 918,
+          "suffix_links": 696,
+          "mux_routes": 688,
+          "collapsed_suffix_links": 1,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 662,
+          "w4r_two_step_anchors": 23
+        }
+      },
+      "assumptions": 755,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en0",
+          "330",
+          "tied",
+          "generated/tl1559/outputs/en0-330-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:00:06.540223+00:00",
+        "awake_clock": 788920.4464805,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 43.312089,
+        "wall_seconds": 43.311769,
+        "watchdog": null,
+        "peak_rss_bytes": 1505705984,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 39.633630000000004,
+        "log": {
+          "path": "generated/tl1559/outputs/en0-330-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en1-330-untied-check": {
+      "plant": "en1",
+      "rung": 330,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 1477,
+      "formula": {
+        "ordered_clauses_sha256": "802e363f6bbc36279bb05d21beb3a65e4b6eb192c03601db0bf204ee14e82c5a",
+        "counts": {
+          "variables": 564016,
+          "clauses": 4389112,
+          "literals": 13017880
+        },
+        "phases_sha256": "60fa04063e91cb486eba73220650a43b22898008996e563bcdd3cf811fb7d73b",
+        "families": {
+          "key_and_root": {
+            "variables": 65553,
+            "clauses": 167933,
+            "literals": 424922
+          },
+          "prefix_deck": {
+            "variables": 26565,
+            "clauses": 13574,
+            "literals": 67870
+          },
+          "prefix_transport": {
+            "variables": 32810,
+            "clauses": 565005,
+            "literals": 1788460
+          },
+          "move_factorization": {
+            "variables": 14415,
+            "clauses": 221575,
+            "literals": 543135
+          },
+          "suffix_transport": {
+            "variables": 216070,
+            "clauses": 2021060,
+            "literals": 6467120
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148461,
+            "literals": 314347
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1175104,
+            "literals": 3214336
+          },
+          "w4r_prefix_links": {
+            "variables": 9294,
+            "clauses": 76388,
+            "literals": 197666
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 12,
+            "literals": 24
+          }
+        },
+        "topology": {
+          "prefix_decks": 199,
+          "prefix_states": 213,
+          "prefix_links": 198,
+          "compact_swap_links": 895,
+          "emissions": 918,
+          "suffix_links": 697,
+          "mux_routes": 688,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 665,
+          "w4r_two_step_anchors": 26
+        }
+      },
+      "assumptions": 760,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en1",
+          "330",
+          "untied",
+          "generated/tl1559/outputs/en1-330-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:00:49.867721+00:00",
+        "awake_clock": 788963.7739465,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 45.654626,
+        "wall_seconds": 45.65457,
+        "watchdog": null,
+        "peak_rss_bytes": 1100791808,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 40.501152,
+        "log": {
+          "path": "generated/tl1559/outputs/en1-330-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en1-330-tied-check": {
+      "plant": "en1",
+      "rung": 330,
+      "arm": "tied",
+      "key": "UNSAT",
+      "solver_conflicts": 1487,
+      "formula": {
+        "ordered_clauses_sha256": "d82161f9c735771ad552fc7e01da99d564262de68a26131d042c1f45c3c263bb",
+        "counts": {
+          "variables": 564016,
+          "clauses": 4398427,
+          "literals": 13036429
+        },
+        "phases_sha256": "60fa04063e91cb486eba73220650a43b22898008996e563bcdd3cf811fb7d73b",
+        "families": {
+          "key_and_root": {
+            "variables": 65553,
+            "clauses": 167933,
+            "literals": 424922
+          },
+          "prefix_deck": {
+            "variables": 26565,
+            "clauses": 13574,
+            "literals": 67870
+          },
+          "prefix_transport": {
+            "variables": 32810,
+            "clauses": 565005,
+            "literals": 1788460
+          },
+          "move_factorization": {
+            "variables": 14415,
+            "clauses": 221575,
+            "literals": 543135
+          },
+          "suffix_transport": {
+            "variables": 216070,
+            "clauses": 2021060,
+            "literals": 6467120
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148461,
+            "literals": 314347
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1175104,
+            "literals": 3214336
+          },
+          "w4r_prefix_links": {
+            "variables": 9294,
+            "clauses": 76388,
+            "literals": 197666
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 12,
+            "literals": 24
+          },
+          "copy_ties": {
+            "clauses": 9315,
+            "literals": 18549
+          }
+        },
+        "topology": {
+          "prefix_decks": 199,
+          "prefix_states": 213,
+          "prefix_links": 198,
+          "compact_swap_links": 895,
+          "emissions": 918,
+          "suffix_links": 697,
+          "mux_routes": 688,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 665,
+          "w4r_two_step_anchors": 26
+        }
+      },
+      "assumptions": 760,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en1",
+          "330",
+          "tied",
+          "generated/tl1559/outputs/en1-330-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:00:49.858299+00:00",
+        "awake_clock": 788963.764764166,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 46.315077,
+        "wall_seconds": 46.315115,
+        "watchdog": null,
+        "peak_rss_bytes": 1118928896,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 41.232983000000004,
+        "log": {
+          "path": "generated/tl1559/outputs/en1-330-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi1-330-tied-check": {
+      "plant": "fi1",
+      "rung": 330,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 912,
+      "formula": {
+        "ordered_clauses_sha256": "8a0a2f50779f193514091caac4cbf18afcc984c72efa54a52019ba4a361ae4a6",
+        "counts": {
+          "variables": 547124,
+          "clauses": 4233717,
+          "literals": 12517731
+        },
+        "phases_sha256": "6347c1eed52c02d81e80523b79f63669508d21c33e96989a0c6d590ebe661cb1",
+        "families": {
+          "key_and_root": {
+            "variables": 63138,
+            "clauses": 161687,
+            "literals": 408970
+          },
+          "prefix_deck": {
+            "variables": 20720,
+            "clauses": 11929,
+            "literals": 59645
+          },
+          "prefix_transport": {
+            "variables": 25880,
+            "clauses": 444695,
+            "literals": 1405145
+          },
+          "move_factorization": {
+            "variables": 13872,
+            "clauses": 213178,
+            "literals": 522577
+          },
+          "suffix_transport": {
+            "variables": 216070,
+            "clauses": 2020940,
+            "literals": 6466600
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148461,
+            "literals": 314347
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1161344,
+            "literals": 3159296
+          },
+          "w4r_prefix_links": {
+            "variables": 8135,
+            "clauses": 66542,
+            "literals": 171350
+          },
+          "copy_ties": {
+            "clauses": 4941,
+            "literals": 9801
+          }
+        },
+        "topology": {
+          "prefix_decks": 157,
+          "prefix_states": 213,
+          "prefix_links": 156,
+          "compact_swap_links": 853,
+          "emissions": 918,
+          "suffix_links": 697,
+          "mux_routes": 688,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 573,
+          "w4r_two_step_anchors": 27
+        }
+      },
+      "assumptions": 733,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi1",
+          "330",
+          "tied",
+          "generated/tl1559/outputs/fi1-330-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:01:36.181180+00:00",
+        "awake_clock": 789010.087489208,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 41.617454,
+        "wall_seconds": 41.617636,
+        "watchdog": null,
+        "peak_rss_bytes": 1322385408,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 37.433752,
+        "log": {
+          "path": "generated/tl1559/outputs/fi1-330-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi1-330-untied-check": {
+      "plant": "fi1",
+      "rung": 330,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 989,
+      "formula": {
+        "ordered_clauses_sha256": "18e95a6a880fc78d86861a7e602e5ecb38e3b54dd282d0b9a5ed4ca2d5a56dfa",
+        "counts": {
+          "variables": 547124,
+          "clauses": 4228776,
+          "literals": 12507930
+        },
+        "phases_sha256": "6347c1eed52c02d81e80523b79f63669508d21c33e96989a0c6d590ebe661cb1",
+        "families": {
+          "key_and_root": {
+            "variables": 63138,
+            "clauses": 161687,
+            "literals": 408970
+          },
+          "prefix_deck": {
+            "variables": 20720,
+            "clauses": 11929,
+            "literals": 59645
+          },
+          "prefix_transport": {
+            "variables": 25880,
+            "clauses": 444695,
+            "literals": 1405145
+          },
+          "move_factorization": {
+            "variables": 13872,
+            "clauses": 213178,
+            "literals": 522577
+          },
+          "suffix_transport": {
+            "variables": 216070,
+            "clauses": 2020940,
+            "literals": 6466600
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148461,
+            "literals": 314347
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1161344,
+            "literals": 3159296
+          },
+          "w4r_prefix_links": {
+            "variables": 8135,
+            "clauses": 66542,
+            "literals": 171350
+          }
+        },
+        "topology": {
+          "prefix_decks": 157,
+          "prefix_states": 213,
+          "prefix_links": 156,
+          "compact_swap_links": 853,
+          "emissions": 918,
+          "suffix_links": 697,
+          "mux_routes": 688,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 573,
+          "w4r_two_step_anchors": 27
+        }
+      },
+      "assumptions": 733,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi1",
+          "330",
+          "untied",
+          "generated/tl1559/outputs/fi1-330-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:01:36.189918+00:00",
+        "awake_clock": 789010.095905208,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 41.612972,
+        "wall_seconds": 41.612706,
+        "watchdog": null,
+        "peak_rss_bytes": 1250852864,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 37.340615,
+        "log": {
+          "path": "generated/tl1559/outputs/fi1-330-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi0-330-untied-check": {
+      "plant": "fi0",
+      "rung": 330,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 1252,
+      "formula": {
+        "ordered_clauses_sha256": "1ef193e7cdc2a815afe85f6ba372f4ee1aefbe06df7e03b356b6e3bca19c4ea1",
+        "counts": {
+          "variables": 545685,
+          "clauses": 4239094,
+          "literals": 12562483
+        },
+        "phases_sha256": "0f326f0e1ef87c4811fc3f0b4f75b3cee0af603427922ba92cd5d2fced54318d",
+        "families": {
+          "key_and_root": {
+            "variables": 58321,
+            "clauses": 149338,
+            "literals": 377846
+          },
+          "prefix_deck": {
+            "variables": 24103,
+            "clauses": 15320,
+            "literals": 76558
+          },
+          "prefix_transport": {
+            "variables": 26045,
+            "clauses": 459490,
+            "literals": 1444246
+          },
+          "move_factorization": {
+            "variables": 14131,
+            "clauses": 209309,
+            "literals": 516611
+          },
+          "suffix_transport": {
+            "variables": 215285,
+            "clauses": 2012870,
+            "literals": 6440600
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148452,
+            "literals": 314328
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1175104,
+            "literals": 3214336
+          },
+          "w4r_prefix_links": {
+            "clauses": 69211,
+            "literals": 177958,
+            "variables": 8491
+          }
+        },
+        "topology": {
+          "prefix_decks": 185,
+          "prefix_states": 213,
+          "prefix_links": 184,
+          "compact_swap_links": 851,
+          "compact_direct_links": 28,
+          "emissions": 918,
+          "suffix_links": 695,
+          "mux_routes": 688,
+          "collapsed_suffix_links": 2,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 710,
+          "w4r_two_step_anchors": 20
+        }
+      },
+      "assumptions": 720,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi0",
+          "330",
+          "untied",
+          "generated/tl1559/outputs/fi0-330-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:02:17.821189+00:00",
+        "awake_clock": 789051.727192291,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 42.977126,
+        "wall_seconds": 42.977268,
+        "watchdog": null,
+        "peak_rss_bytes": 1114161152,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 38.382248,
+        "log": {
+          "path": "generated/tl1559/outputs/fi0-330-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi0-330-tied-check": {
+      "plant": "fi0",
+      "rung": 330,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 1221,
+      "formula": {
+        "ordered_clauses_sha256": "babe33653be4bd87c33c5d195aad07132285f8c03e106029bc649a85249b8881",
+        "counts": {
+          "variables": 545685,
+          "clauses": 4246006,
+          "literals": 12576253
+        },
+        "phases_sha256": "0f326f0e1ef87c4811fc3f0b4f75b3cee0af603427922ba92cd5d2fced54318d",
+        "families": {
+          "key_and_root": {
+            "variables": 58321,
+            "clauses": 149338,
+            "literals": 377846
+          },
+          "prefix_deck": {
+            "variables": 24103,
+            "clauses": 15320,
+            "literals": 76558
+          },
+          "prefix_transport": {
+            "variables": 26045,
+            "clauses": 459490,
+            "literals": 1444246
+          },
+          "move_factorization": {
+            "variables": 14131,
+            "clauses": 209309,
+            "literals": 516611
+          },
+          "suffix_transport": {
+            "variables": 215285,
+            "clauses": 2012870,
+            "literals": 6440600
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148452,
+            "literals": 314328
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1175104,
+            "literals": 3214336
+          },
+          "w4r_prefix_links": {
+            "clauses": 69211,
+            "literals": 177958,
+            "variables": 8491
+          },
+          "copy_ties": {
+            "clauses": 6912,
+            "literals": 13770
+          }
+        },
+        "topology": {
+          "prefix_decks": 185,
+          "prefix_states": 213,
+          "prefix_links": 184,
+          "compact_swap_links": 851,
+          "compact_direct_links": 28,
+          "emissions": 918,
+          "suffix_links": 695,
+          "mux_routes": 688,
+          "collapsed_suffix_links": 2,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 710,
+          "w4r_two_step_anchors": 20
+        }
+      },
+      "assumptions": 720,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi0",
+          "330",
+          "tied",
+          "generated/tl1559/outputs/fi0-330-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:02:17.810677+00:00",
+        "awake_clock": 789051.716796333,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 43.857956,
+        "wall_seconds": 43.858022,
+        "watchdog": null,
+        "peak_rss_bytes": 1128742912,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 39.371221,
+        "log": {
+          "path": "generated/tl1559/outputs/fi0-330-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en0-300-untied-check": {
+      "plant": "en0",
+      "rung": 300,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 1147,
+      "formula": {
+        "ordered_clauses_sha256": "0604abf0a90767a6d2883a777f9842745a91d2df75aaec74a9718122a4874f94",
+        "counts": {
+          "variables": 570193,
+          "clauses": 4422376,
+          "literals": 13101353
+        },
+        "phases_sha256": "dcad2d5ccea5d383e31fc29b2368f50824cb88e8b49180312d3523c27346d3d5",
+        "families": {
+          "key_and_root": {
+            "variables": 64432,
+            "clauses": 165066,
+            "literals": 417991
+          },
+          "prefix_deck": {
+            "variables": 23270,
+            "clauses": 11643,
+            "literals": 58197
+          },
+          "prefix_transport": {
+            "variables": 27200,
+            "clauses": 474860,
+            "literals": 1501085
+          },
+          "move_factorization": {
+            "variables": 14369,
+            "clauses": 219497,
+            "literals": 538630
+          },
+          "suffix_transport": {
+            "variables": 224750,
+            "clauses": 2102260,
+            "literals": 6726960
+          },
+          "emissions": {
+            "variables": 38531,
+            "clauses": 154841,
+            "literals": 327857
+          },
+          "suffix_route": {
+            "variables": 169448,
+            "clauses": 1226344,
+            "literals": 3354496
+          },
+          "w4r_prefix_links": {
+            "variables": 8193,
+            "clauses": 67865,
+            "literals": 176137
+          }
+        },
+        "topology": {
+          "prefix_decks": 174,
+          "prefix_states": 183,
+          "prefix_links": 173,
+          "compact_swap_links": 889,
+          "compact_direct_links": 9,
+          "emissions": 918,
+          "suffix_links": 725,
+          "mux_routes": 718,
+          "collapsed_suffix_links": 2,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 191,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 566,
+          "w4r_two_step_anchors": 15
+        }
+      },
+      "assumptions": 759,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en0",
+          "300",
+          "untied",
+          "generated/tl1559/outputs/en0-300-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:03:01.690115+00:00",
+        "awake_clock": 789095.595655958,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 50.255827,
+        "wall_seconds": 50.255687,
+        "watchdog": null,
+        "peak_rss_bytes": 1167736832,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 40.117929000000004,
+        "log": {
+          "path": "generated/tl1559/outputs/en0-300-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en0-300-tied-check": {
+      "plant": "en0",
+      "rung": 300,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 1275,
+      "formula": {
+        "ordered_clauses_sha256": "14a5764c7b63bd833ff1b4847022ffad7f5ac6edbd9c6d662620668d24dcb3f5",
+        "counts": {
+          "variables": 570193,
+          "clauses": 4427344,
+          "literals": 13111235
+        },
+        "phases_sha256": "dcad2d5ccea5d383e31fc29b2368f50824cb88e8b49180312d3523c27346d3d5",
+        "families": {
+          "key_and_root": {
+            "variables": 64432,
+            "clauses": 165066,
+            "literals": 417991
+          },
+          "prefix_deck": {
+            "variables": 23270,
+            "clauses": 11643,
+            "literals": 58197
+          },
+          "prefix_transport": {
+            "variables": 27200,
+            "clauses": 474860,
+            "literals": 1501085
+          },
+          "move_factorization": {
+            "variables": 14369,
+            "clauses": 219497,
+            "literals": 538630
+          },
+          "suffix_transport": {
+            "variables": 224750,
+            "clauses": 2102260,
+            "literals": 6726960
+          },
+          "emissions": {
+            "variables": 38531,
+            "clauses": 154841,
+            "literals": 327857
+          },
+          "suffix_route": {
+            "variables": 169448,
+            "clauses": 1226344,
+            "literals": 3354496
+          },
+          "w4r_prefix_links": {
+            "variables": 8193,
+            "clauses": 67865,
+            "literals": 176137
+          },
+          "copy_ties": {
+            "clauses": 4968,
+            "literals": 9882
+          }
+        },
+        "topology": {
+          "prefix_decks": 174,
+          "prefix_states": 183,
+          "prefix_links": 173,
+          "compact_swap_links": 889,
+          "compact_direct_links": 9,
+          "emissions": 918,
+          "suffix_links": 725,
+          "mux_routes": 718,
+          "collapsed_suffix_links": 2,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 191,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 566,
+          "w4r_two_step_anchors": 15
+        }
+      },
+      "assumptions": 759,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en0",
+          "300",
+          "tied",
+          "generated/tl1559/outputs/en0-300-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:03:01.678175+00:00",
+        "awake_clock": 789095.584025208,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 51.028503,
+        "wall_seconds": 51.028527,
+        "watchdog": null,
+        "peak_rss_bytes": 1091239936,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 40.773569,
+        "log": {
+          "path": "generated/tl1559/outputs/en0-300-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en1-300-tied-check": {
+      "plant": "en1",
+      "rung": 300,
+      "arm": "tied",
+      "key": "UNSAT",
+      "solver_conflicts": 1333,
+      "formula": {
+        "ordered_clauses_sha256": "a63b997d7c2ba361465ccd7f1ed767771d54ccee5cbebc9dc7f1e1e012996b17",
+        "counts": {
+          "variables": 572312,
+          "clauses": 4451256,
+          "literals": 13179624
+        },
+        "phases_sha256": "7c35ea4badb86c341f41250a51aa64de0bb429752ed9f997ce35c64457fe91e2",
+        "families": {
+          "key_and_root": {
+            "variables": 65625,
+            "clauses": 168127,
+            "literals": 425410
+          },
+          "prefix_deck": {
+            "variables": 22920,
+            "clauses": 11746,
+            "literals": 58730
+          },
+          "prefix_transport": {
+            "variables": 28355,
+            "clauses": 488340,
+            "literals": 1544985
+          },
+          "move_factorization": {
+            "variables": 14415,
+            "clauses": 221695,
+            "literals": 543375
+          },
+          "suffix_transport": {
+            "variables": 225060,
+            "clauses": 2105145,
+            "literals": 6736175
+          },
+          "emissions": {
+            "variables": 38531,
+            "clauses": 154849,
+            "literals": 327870
+          },
+          "suffix_route": {
+            "variables": 169448,
+            "clauses": 1226344,
+            "literals": 3354496
+          },
+          "w4r_prefix_links": {
+            "variables": 7958,
+            "clauses": 65440,
+            "literals": 169497
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 12,
+            "literals": 24
+          },
+          "copy_ties": {
+            "clauses": 9558,
+            "literals": 19062
+          }
+        },
+        "topology": {
+          "prefix_decks": 172,
+          "prefix_states": 183,
+          "prefix_links": 171,
+          "compact_swap_links": 897,
+          "emissions": 918,
+          "suffix_links": 726,
+          "mux_routes": 718,
+          "collapsed_suffix_links": 1,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 191,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 575,
+          "w4r_two_step_anchors": 23
+        }
+      },
+      "assumptions": 760,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en1",
+          "300",
+          "tied",
+          "generated/tl1559/outputs/en1-300-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:03:52.716891+00:00",
+        "awake_clock": 789146.622458125,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 55.013427,
+        "wall_seconds": 55.013551,
+        "watchdog": null,
+        "peak_rss_bytes": 1331822592,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 40.635687999999995,
+        "log": {
+          "path": "generated/tl1559/outputs/en1-300-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en1-300-untied-check": {
+      "plant": "en1",
+      "rung": 300,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 2465,
+      "formula": {
+        "ordered_clauses_sha256": "fc041a8c4b21579557ece5c90822a4b3c30fe7a32be097f58d5c97f0d0e1f483",
+        "counts": {
+          "variables": 572312,
+          "clauses": 4441698,
+          "literals": 13160562
+        },
+        "phases_sha256": "7c35ea4badb86c341f41250a51aa64de0bb429752ed9f997ce35c64457fe91e2",
+        "families": {
+          "key_and_root": {
+            "variables": 65625,
+            "clauses": 168127,
+            "literals": 425410
+          },
+          "prefix_deck": {
+            "variables": 22920,
+            "clauses": 11746,
+            "literals": 58730
+          },
+          "prefix_transport": {
+            "variables": 28355,
+            "clauses": 488340,
+            "literals": 1544985
+          },
+          "move_factorization": {
+            "variables": 14415,
+            "clauses": 221695,
+            "literals": 543375
+          },
+          "suffix_transport": {
+            "variables": 225060,
+            "clauses": 2105145,
+            "literals": 6736175
+          },
+          "emissions": {
+            "variables": 38531,
+            "clauses": 154849,
+            "literals": 327870
+          },
+          "suffix_route": {
+            "variables": 169448,
+            "clauses": 1226344,
+            "literals": 3354496
+          },
+          "w4r_prefix_links": {
+            "variables": 7958,
+            "clauses": 65440,
+            "literals": 169497
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 12,
+            "literals": 24
+          }
+        },
+        "topology": {
+          "prefix_decks": 172,
+          "prefix_states": 183,
+          "prefix_links": 171,
+          "compact_swap_links": 897,
+          "emissions": 918,
+          "suffix_links": 726,
+          "mux_routes": 718,
+          "collapsed_suffix_links": 1,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 191,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 575,
+          "w4r_two_step_anchors": 23
+        }
+      },
+      "assumptions": 760,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "en1",
+          "300",
+          "untied",
+          "generated/tl1559/outputs/en1-300-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:03:52.728516+00:00",
+        "awake_clock": 789146.633955958,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 56.450556,
+        "wall_seconds": 56.450418,
+        "watchdog": null,
+        "peak_rss_bytes": 1442414592,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 41.832634,
+        "log": {
+          "path": "generated/tl1559/outputs/en1-300-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi1-300-untied-check": {
+      "plant": "fi1",
+      "rung": 300,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 875,
+      "formula": {
+        "ordered_clauses_sha256": "be21e89ff2ffb9fede80fb71d64a04cf03a8c2845070aa57311c5c05abce5576",
+        "counts": {
+          "variables": 557005,
+          "clauses": 4292024,
+          "literals": 12680477
+        },
+        "phases_sha256": "7eeab2090fa7320d96eb101f4123b47e0b0f54dfc74df5bb54983280105ff0f7",
+        "families": {
+          "key_and_root": {
+            "variables": 63749,
+            "clauses": 163302,
+            "literals": 413016
+          },
+          "prefix_deck": {
+            "variables": 17855,
+            "clauses": 9855,
+            "literals": 49275
+          },
+          "prefix_transport": {
+            "variables": 22250,
+            "clauses": 382785,
+            "literals": 1209175
+          },
+          "move_factorization": {
+            "variables": 13885,
+            "clauses": 214230,
+            "literals": 524772
+          },
+          "emissions": {
+            "variables": 38531,
+            "clauses": 154841,
+            "literals": 327847
+          },
+          "suffix_transport": {
+            "variables": 224130,
+            "clauses": 2096415,
+            "literals": 6708205
+          },
+          "suffix_route": {
+            "variables": 169448,
+            "clauses": 1211984,
+            "literals": 3297056
+          },
+          "w4r_prefix_links": {
+            "variables": 7157,
+            "clauses": 58612,
+            "literals": 151131
+          }
+        },
+        "topology": {
+          "prefix_decks": 135,
+          "prefix_states": 183,
+          "prefix_links": 134,
+          "compact_swap_links": 857,
+          "emissions": 918,
+          "collapsed_suffix_links": 4,
+          "mux_routes": 718,
+          "suffix_links": 723,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 191,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 484,
+          "w4r_two_step_anchors": 26
+        }
+      },
+      "assumptions": 735,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi1",
+          "300",
+          "untied",
+          "generated/tl1559/outputs/fi1-300-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:04:49.198708+00:00",
+        "awake_clock": 789203.103987916,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 56.455594,
+        "wall_seconds": 56.455692,
+        "watchdog": null,
+        "peak_rss_bytes": 1343356928,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 38.385111,
+        "log": {
+          "path": "generated/tl1559/outputs/fi1-300-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi1-300-tied-check": {
+      "plant": "fi1",
+      "rung": 300,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 875,
+      "formula": {
+        "ordered_clauses_sha256": "bb12980b6c485dda757c7ba85aba8d6f7c382eedac71c5ffd6fcdd9aaa92c32b",
+        "counts": {
+          "variables": 557005,
+          "clauses": 4297262,
+          "literals": 12690899
+        },
+        "phases_sha256": "7eeab2090fa7320d96eb101f4123b47e0b0f54dfc74df5bb54983280105ff0f7",
+        "families": {
+          "key_and_root": {
+            "variables": 63749,
+            "clauses": 163302,
+            "literals": 413016
+          },
+          "prefix_deck": {
+            "variables": 17855,
+            "clauses": 9855,
+            "literals": 49275
+          },
+          "prefix_transport": {
+            "variables": 22250,
+            "clauses": 382785,
+            "literals": 1209175
+          },
+          "move_factorization": {
+            "variables": 13885,
+            "clauses": 214230,
+            "literals": 524772
+          },
+          "emissions": {
+            "variables": 38531,
+            "clauses": 154841,
+            "literals": 327847
+          },
+          "suffix_transport": {
+            "variables": 224130,
+            "clauses": 2096415,
+            "literals": 6708205
+          },
+          "suffix_route": {
+            "variables": 169448,
+            "clauses": 1211984,
+            "literals": 3297056
+          },
+          "w4r_prefix_links": {
+            "variables": 7157,
+            "clauses": 58612,
+            "literals": 151131
+          },
+          "copy_ties": {
+            "clauses": 5238,
+            "literals": 10422
+          }
+        },
+        "topology": {
+          "prefix_decks": 135,
+          "prefix_states": 183,
+          "prefix_links": 134,
+          "compact_swap_links": 857,
+          "emissions": 918,
+          "collapsed_suffix_links": 4,
+          "mux_routes": 718,
+          "suffix_links": 723,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 191,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 484,
+          "w4r_two_step_anchors": 26
+        }
+      },
+      "assumptions": 735,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi1",
+          "300",
+          "tied",
+          "generated/tl1559/outputs/fi1-300-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:04:49.188887+00:00",
+        "awake_clock": 789203.094298458,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 56.860413,
+        "wall_seconds": 56.860504,
+        "watchdog": null,
+        "peak_rss_bytes": 1271119872,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 38.642061000000005,
+        "log": {
+          "path": "generated/tl1559/outputs/fi1-300-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi0-300-tied-check": {
+      "plant": "fi0",
+      "rung": 300,
+      "arm": "tied",
+      "key": "SAT",
+      "solver_conflicts": 1431,
+      "formula": {
+        "ordered_clauses_sha256": "6ee3b9654444915eb89b7e8f5d6ab89575360aaec81c92d7ecd6669f4b84343b",
+        "counts": {
+          "variables": 556335,
+          "clauses": 4320576,
+          "literals": 12787410
+        },
+        "phases_sha256": "13f130e465410836b896da1cb521f9fdc20d296bf02c456e623a8fca5bfd14cf",
+        "families": {
+          "key_and_root": {
+            "variables": 58755,
+            "clauses": 150418,
+            "literals": 380805
+          },
+          "prefix_deck": {
+            "variables": 21294,
+            "clauses": 13205,
+            "literals": 65981
+          },
+          "prefix_transport": {
+            "variables": 22745,
+            "clauses": 403425,
+            "literals": 1267563
+          },
+          "move_factorization": {
+            "variables": 14143,
+            "clauses": 209862,
+            "literals": 517802
+          },
+          "emissions": {
+            "variables": 38531,
+            "clauses": 154841,
+            "literals": 327847
+          },
+          "suffix_transport": {
+            "variables": 223965,
+            "clauses": 2094065,
+            "literals": 6700395
+          },
+          "suffix_route": {
+            "variables": 169448,
+            "clauses": 1226344,
+            "literals": 3354496
+          },
+          "w4r_prefix_links": {
+            "clauses": 61207,
+            "literals": 158184,
+            "variables": 7454
+          },
+          "copy_ties": {
+            "clauses": 7209,
+            "literals": 14337
+          }
+        },
+        "topology": {
+          "prefix_decks": 163,
+          "prefix_states": 183,
+          "prefix_links": 162,
+          "compact_swap_links": 859,
+          "compact_direct_links": 26,
+          "emissions": 918,
+          "collapsed_suffix_links": 4,
+          "mux_routes": 718,
+          "suffix_links": 723,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 191,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 616,
+          "w4r_two_step_anchors": 18
+        }
+      },
+      "assumptions": 724,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi0",
+          "300",
+          "tied",
+          "generated/tl1559/outputs/fi0-300-tied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:05:46.062276+00:00",
+        "awake_clock": 789259.967296208,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 63.362709,
+        "wall_seconds": 63.362845,
+        "watchdog": null,
+        "peak_rss_bytes": 1080197120,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 40.457364,
+        "log": {
+          "path": "generated/tl1559/outputs/fi0-300-tied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi0-300-untied-check": {
+      "plant": "fi0",
+      "rung": 300,
+      "arm": "untied",
+      "key": "SAT",
+      "solver_conflicts": 1753,
+      "formula": {
+        "ordered_clauses_sha256": "8fd484b4b59c656b33a39c19ea760f5ba4ba23f361cea856af6f23eae957cda6",
+        "counts": {
+          "variables": 556335,
+          "clauses": 4313367,
+          "literals": 12773073
+        },
+        "phases_sha256": "13f130e465410836b896da1cb521f9fdc20d296bf02c456e623a8fca5bfd14cf",
+        "families": {
+          "key_and_root": {
+            "variables": 58755,
+            "clauses": 150418,
+            "literals": 380805
+          },
+          "prefix_deck": {
+            "variables": 21294,
+            "clauses": 13205,
+            "literals": 65981
+          },
+          "prefix_transport": {
+            "variables": 22745,
+            "clauses": 403425,
+            "literals": 1267563
+          },
+          "move_factorization": {
+            "variables": 14143,
+            "clauses": 209862,
+            "literals": 517802
+          },
+          "emissions": {
+            "variables": 38531,
+            "clauses": 154841,
+            "literals": 327847
+          },
+          "suffix_transport": {
+            "variables": 223965,
+            "clauses": 2094065,
+            "literals": 6700395
+          },
+          "suffix_route": {
+            "variables": 169448,
+            "clauses": 1226344,
+            "literals": 3354496
+          },
+          "w4r_prefix_links": {
+            "clauses": 61207,
+            "literals": 158184,
+            "variables": 7454
+          }
+        },
+        "topology": {
+          "prefix_decks": 163,
+          "prefix_states": 183,
+          "prefix_links": 162,
+          "compact_swap_links": 859,
+          "compact_direct_links": 26,
+          "emissions": 918,
+          "collapsed_suffix_links": 4,
+          "mux_routes": 718,
+          "suffix_links": 723,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 191,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 616,
+          "w4r_two_step_anchors": 18
+        }
+      },
+      "assumptions": 724,
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tl1559_worker.py",
+          "check",
+          "fi0",
+          "300",
+          "untied",
+          "generated/tl1559/outputs/fi0-300-untied-check.json"
+        ],
+        "launched_utc": "2026-11-21T13:05:46.073566+00:00",
+        "awake_clock": 789259.978628833,
+        "budget_seconds": 75,
+        "free_bytes_before": 134348800000,
+        "awake_seconds": 63.754767,
+        "wall_seconds": 63.754788,
+        "watchdog": null,
+        "peak_rss_bytes": 1114783744,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 40.746948,
+        "log": {
+          "path": "generated/tl1559/outputs/fi0-300-untied-check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "known_key_roundtrip_messages": 9
+}
