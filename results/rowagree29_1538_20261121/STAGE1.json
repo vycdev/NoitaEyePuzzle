@@ -1,0 +1,136 @@
+{
+  "utc": "2026-11-21T01:14:27.452455+00:00",
+  "awake_seconds": 442.547,
+  "remaining_seconds": 12157.453,
+  "free_bytes": 151142400000,
+  "status": "POWER_GATE_PASS",
+  "agreement_seal": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/rowagree29_1538_20261121/AGREEMENT_SEAL.json",
+    "bytes": 205604,
+    "sha256": "e467ec3ae5a00e2467030dec8c92891e4542f2f2c3f821a91b7bd1719138c812"
+  },
+  "cases": {
+    "391_EN0": {
+      "certificates": 38,
+      "solvers": {
+        "kissat404": 3,
+        "maplechrono": 4,
+        "glucose42": 16,
+        "E+P": 15
+      },
+      "agreed": {
+        "true": 21,
+        "observed": 21,
+        "fraction": 1.0
+      },
+      "non_agreed": {
+        "true": 1,
+        "observed": 166,
+        "fraction": 0.006024096385542169
+      },
+      "by_support": [
+        {
+          "vote_band": "0\u2013<25%",
+          "solver_count": 1,
+          "true": 1,
+          "observed": 163,
+          "fraction": 0.006134969325153374
+        },
+        {
+          "vote_band": "0\u2013<25%",
+          "solver_count": 2,
+          "true": 0,
+          "observed": 2,
+          "fraction": 0.0
+        },
+        {
+          "vote_band": "0\u2013<25%",
+          "solver_count": 3,
+          "true": 0,
+          "observed": 1,
+          "fraction": 0.0
+        },
+        {
+          "vote_band": "75\u2013100%",
+          "solver_count": 4,
+          "true": 21,
+          "observed": 21,
+          "fraction": 1.0
+        }
+      ],
+      "control": {
+        "seed": 153801,
+        "draws": 200,
+        "sample_size": 21,
+        "true_count_histogram": {
+          "0": 178,
+          "1": 22
+        },
+        "mean": 0.005238095238095238,
+        "p95_true": 1,
+        "p95_fraction": 0.047619047619047616,
+        "maximum_fraction": 0.047619047619047616
+      }
+    },
+    "360_P3": {
+      "certificates": 9,
+      "solvers": {
+        "kissat404": 2,
+        "maplechrono": 2,
+        "glucose42": 5
+      },
+      "agreed": {
+        "true": 17,
+        "observed": 17,
+        "fraction": 1.0
+      },
+      "non_agreed": {
+        "true": 1,
+        "observed": 81,
+        "fraction": 0.012345679012345678
+      },
+      "by_support": [
+        {
+          "vote_band": "0\u2013<25%",
+          "solver_count": 1,
+          "true": 1,
+          "observed": 80,
+          "fraction": 0.0125
+        },
+        {
+          "vote_band": "0\u2013<25%",
+          "solver_count": 2,
+          "true": 0,
+          "observed": 1,
+          "fraction": 0.0
+        },
+        {
+          "vote_band": "75\u2013100%",
+          "solver_count": 3,
+          "true": 17,
+          "observed": 17,
+          "fraction": 1.0
+        }
+      ],
+      "control": {
+        "seed": 153802,
+        "draws": 200,
+        "sample_size": 17,
+        "true_count_histogram": {
+          "0": 150,
+          "1": 50
+        },
+        "mean": 0.014705882352941176,
+        "p95_true": 1,
+        "p95_fraction": 0.058823529411764705,
+        "maximum_fraction": 0.058823529411764705
+      }
+    }
+  },
+  "power_checks": {
+    "at_least_six": true,
+    "at_least_90_percent": true,
+    "strictly_above_random_p95": true
+  },
+  "proceed": true
+}

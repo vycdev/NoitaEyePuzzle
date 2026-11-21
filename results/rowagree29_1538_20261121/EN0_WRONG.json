@@ -1,0 +1,82 @@
+{
+  "utc": "2026-11-21T02:11:55.054895+00:00",
+  "awake_seconds": 3890.135,
+  "remaining_seconds": 8709.865,
+  "free_bytes": 150732800000,
+  "status": "DONE",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/solver/scripts/ra1538_pins.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/solver/inputs/391_EN0.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/solver/inputs/391_EN0.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/outputs/EN0_WRONG.json",
+      "750567.451598333",
+      "400",
+      "749968.251598333",
+      "E+P",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/pins/EN0_WRONG.json"
+    ],
+    "launched_utc": "2026-11-21T02:10:54.171379+00:00",
+    "free_bytes_before": 150732800000,
+    "budget_seconds": 600,
+    "awake_seconds": 60.856791,
+    "watchdog": null,
+    "peak_rss_bytes": 1329643520,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 27.272192,
+    "log": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/outputs/EN0_WRONG.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_status": "UNSAT",
+  "solver_counts": {
+    "restarts": 0,
+    "conflicts": 0,
+    "decisions": 0,
+    "propagations": 1879
+  },
+  "initial_cnf": {
+    "variables": 543209,
+    "clauses": 4247824,
+    "literals": 12624145
+  },
+  "first_model_seconds": null,
+  "first_certificate_seconds": null,
+  "first_certificate_observed_seconds": null,
+  "legal_certificates_replayed": 0,
+  "admitted_certificates": 0,
+  "certificate_hashes": [],
+  "readable": 0,
+  "best_correct": null,
+  "C1": null,
+  "C1_rule": "abstain",
+  "passed": false,
+  "wrong_pick": false,
+  "complete": true,
+  "raw": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/outputs/EN0_WRONG.json",
+    "bytes": 3625,
+    "sha256": "9a63d64202e0a5e3eac00b3c7c1117b960d859239f869d35907ad1c6c240444f"
+  },
+  "arm": {
+    "status": "UNSAT",
+    "watchdog": null,
+    "evaluable": true,
+    "certificates": 0,
+    "first_model_seconds": null,
+    "first_model_snapshot_upper_seconds": null,
+    "first_certificate_seconds": null,
+    "complete_sat_models": 0,
+    "partial_replays": null,
+    "replay_rejections": 0,
+    "peak_rss_bytes": 1329643520,
+    "excluded": 0,
+    "conflicts": 0
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "utc": "2026-11-21T02:12:42.346416+00:00",
+  "awake_seconds": 3937.426,
+  "remaining_seconds": 8662.574,
+  "free_bytes": 150732800000,
+  "status": "DONE",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/solver/scripts/ra1538_pins.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/solver/inputs/360_shuffle.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/solver/inputs/360_shuffle.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/outputs/P3_SHUFFLE.json",
+      "750928.3471882499",
+      "400",
+      "750029.14718825",
+      "E+P",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/pins/P3_SHUFFLE.json"
+    ],
+    "launched_utc": "2026-11-21T02:11:55.067225+00:00",
+    "free_bytes_before": 150732800000,
+    "budget_seconds": 900,
+    "awake_seconds": 47.267789,
+    "watchdog": null,
+    "peak_rss_bytes": 1238958080,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 27.112395,
+    "log": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/outputs/P3_SHUFFLE.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_status": "UNSAT",
+  "solver_counts": {
+    "restarts": 36,
+    "conflicts": 618,
+    "decisions": 29159,
+    "propagations": 1756477
+  },
+  "initial_cnf": {
+    "variables": 531467,
+    "clauses": 4101308,
+    "literals": 12137686
+  },
+  "first_model_seconds": null,
+  "first_certificate_seconds": null,
+  "first_certificate_observed_seconds": null,
+  "legal_certificates_replayed": 0,
+  "admitted_certificates": 0,
+  "certificate_hashes": [],
+  "readable": 0,
+  "best_correct": null,
+  "C1": null,
+  "C1_rule": "abstain",
+  "passed": false,
+  "wrong_pick": false,
+  "complete": true,
+  "raw": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/ra1538/outputs/P3_SHUFFLE.json",
+    "bytes": 3667,
+    "sha256": "363e440d99a4a4d727b4e3f2a123115936fd9f5e010360220ceb349cb7d7c898"
+  },
+  "arm": {
+    "status": "UNSAT",
+    "watchdog": null,
+    "evaluable": true,
+    "certificates": 0,
+    "first_model_seconds": null,
+    "first_model_snapshot_upper_seconds": null,
+    "first_certificate_seconds": null,
+    "complete_sat_models": 0,
+    "partial_replays": null,
+    "replay_rejections": 0,
+    "peak_rss_bytes": 1238958080,
+    "excluded": 0,
+    "conflicts": 618
+  }
+}
