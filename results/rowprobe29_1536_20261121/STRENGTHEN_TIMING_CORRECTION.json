@@ -1,0 +1,51 @@
+{
+  "status": "EXCLUDED",
+  "utc": "2026-11-21T00:41:14.352473+00:00",
+  "awake_clock": 744588.454708791,
+  "excluded_snapshots": [
+    {
+      "status": "CAPPED",
+      "lane": 0,
+      "calls": 10,
+      "counts": {
+        "26": {
+          "UNKNOWN": 4
+        },
+        "4": {
+          "UNKNOWN": 3
+        },
+        "14": {
+          "UNKNOWN": 3
+        }
+      },
+      "longest_call_seconds": 10.495451124967076,
+      "late_calls": 6,
+      "solver_startup_seconds": 0,
+      "replay_rejections": 0
+    },
+    {
+      "status": "CAPPED",
+      "lane": 1,
+      "calls": 15,
+      "counts": {
+        "26": {
+          "UNKNOWN": 5
+        },
+        "4": {
+          "UNKNOWN": 4,
+          "UNSAT": 1
+        },
+        "14": {
+          "UNSAT": 2,
+          "UNKNOWN": 3
+        }
+      },
+      "longest_call_seconds": 7.505648375023156,
+      "late_calls": 6,
+      "solver_startup_seconds": 0,
+      "replay_rejections": 0
+    }
+  ],
+  "reason": "Callback-only wall limit permitted calls longer than 3 seconds. Some of the recorded attempts returned before the limit, but none inform the final row lists, grading, or search ordering.",
+  "shutdown": "Sent Ctrl-C to the owned controller; its watchdog stopped and reaped both owned children by PID."
+}

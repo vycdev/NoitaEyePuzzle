@@ -1,46 +1,23 @@
-"""Bound one unchanged E+P SAT call for each single-row Noita practice candidate."""
+"""Run hard-timed single-row checks on a shared, immutable Noita E+P root."""
 from collections import Counter
-from ctypes import CDLL, c_double, c_void_p
 from itertools import count, zip_longest
+import json
+import os
 from pathlib import Path
+import select
+import shutil
+import signal
 import sys
+import time
 
 from pysat.solvers import Cadical300
 
 from cg1426_pool import ProjectedModel, peak_rss
+from cn1420_run import resident
 from mc1533_assume import eager, literals
-from rp1536_common import WORK, awake, read, write
+from rp1536_common import WORK, awake, read, watch, write
 from rp1536_probe import build
 from sc1409_replay_io import parse, text_hash
-
-
-class RowDeadline:
-    """Install a native solver callback without a separate thread."""
-    def __init__(self, solver):
-        fixed = eager.FixedValues(solver)
-        self.pointer = fixed.pointer
-        self.connect = fixed.library._ZN10CaDiCaL3006Solver18connect_terminatorEPNS_10TerminatorE
-        self.disconnect = fixed.library._ZN10CaDiCaL3006Solver21disconnect_terminatorEv
-        self.connect.argtypes, self.connect.restype = [c_void_p, c_void_p], None
-        self.disconnect.argtypes, self.disconnect.restype = [c_void_p], None
-        self.library = CDLL(str(WORK / "tmp/row-clock.dylib"))
-        self.library.rp1536_new_clock.restype = c_void_p
-        self.library.rp1536_free_clock.argtypes = [c_void_p]
-        self.library.rp1536_free_clock.restype = None
-        self.library.rp1536_set_clock.argtypes = [c_void_p, c_double]
-        self.library.rp1536_set_clock.restype = None
-
-    def __enter__(self):
-        self.clock = self.library.rp1536_new_clock()
-        self.connect(self.pointer, self.clock)
-        return self
-
-    def __exit__(self, *_):
-        self.disconnect(self.pointer)
-        self.library.rp1536_free_clock(self.clock)
-
-    def set(self, deadline):
-        self.library.rp1536_set_clock(self.clock, deadline)
 
 
 def candidates(census):
@@ -54,80 +31,151 @@ def candidates(census):
                 yield next(ordinal), letter, index, row
 
 
+def bounded(run, cap=3):
+    """Time the forked call and delivery, with an owned PID memory watchdog."""
+    rd, wr = os.pipe()
+    began = awake()
+    deadline = began + cap
+    pid = os.fork()
+    if pid == 0:
+        os.close(rd)
+        signal.signal(signal.SIGALRM, signal.SIG_DFL)
+        left = deadline - awake()
+        if left <= 0:
+            os._exit(124)
+        signal.setitimer(signal.ITIMER_REAL, left)
+        try:
+            result = run()
+            elapsed = awake() - began
+            with os.fdopen(wr, "w") as stream:
+                json.dump(dict(result=result, elapsed=elapsed), stream, separators=(",", ":"))
+        except BaseException:
+            import traceback
+            traceback.print_exc()
+            os._exit(1)
+        os._exit(0)
+
+    os.close(wr)
+    payload = bytearray()
+    status = None
+    waited = 0
+    observed_peak = 0
+    try:
+        while True:
+            left = deadline - awake()
+            if left <= 0:
+                status = "TIME"
+                break
+            observed_peak = max(observed_peak, resident(pid))
+            if observed_peak >= 4 * watch.GIB:
+                status = "MEMORY"
+                break
+            ready, _, _ = select.select([rd], [], [], min(left, .12))
+            if ready:
+                chunk = os.read(rd, 65536)
+                if not chunk:
+                    break
+                payload.extend(chunk)
+        if status is not None:
+            try:
+                os.kill(pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+        waited, wait_status, usage = os.wait4(pid, 0)
+    finally:
+        os.close(rd)
+        if not waited:
+            try:
+                os.kill(pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            os.waitpid(pid, 0)
+
+    peak = max(observed_peak, usage.ru_maxrss)
+    rc = os.waitstatus_to_exitcode(wait_status)
+    if peak >= 4 * watch.GIB:
+        return "MEMORY", None, peak
+    if status == "TIME" or rc in (124, -signal.SIGALRM):
+        return "TIME", None, peak
+    if rc != 0:
+        raise RuntimeError(f"Owned row worker {pid} exited {rc}")
+    result = json.loads(payload)
+    if result["elapsed"] > cap:
+        return "TIME", None, peak
+    return "DONE", result, peak
+
+
 def qualify():
-    with Cadical300() as solver:
-        # A guarded finite pigeonhole formula tests termination and a second
-        # easy call to the same incremental instance after termination.
-        n = 10
-        guard = 1
-        for p in range(n + 1):
-            solver.add_clause([-guard, *range(2 + p*n, 2 + (p+1)*n)])
-        for hole in range(n):
-            for p in range(n + 1):
-                for q in range(p):
-                    solver.add_clause([-guard, -(2 + p*n + hole), -(2 + q*n + hole)])
-        with RowDeadline(solver) as timer:
-            t0 = awake()
-            timer.set(t0 + .01)
-            assert solver.solve_limited(assumptions=[guard]) is None
-            first = awake() - t0
-            timer.set(awake() + 1)
-            assert solver.solve_limited(assumptions=[-guard]) is True
-        return dict(status="PASS", timeout_seconds=first, reusable=True)
+    with Cadical300(bootstrap_with=[[1], [2, 3]]) as solver:
+        t0 = awake()
+        assert bounded(lambda: time.sleep(3), .15)[0] == "TIME"
+        elapsed = awake() - t0
+        step = lambda assumption: bounded(lambda: solver.solve_limited(assumptions=assumption))
+        assert step([2])[1]["result"] is True
+        assert step([-1])[1]["result"] is False
+        assert step([3])[1]["result"] is True
+    return dict(status="PASS", forced_timeout_seconds=elapsed, cap_seconds=.15,
+                checked=["timeout", "SAT", "UNSAT", "next SAT"], all_reaped=True)
 
 
-def strengthen(dest, packet, root_path, census_path, lane, stop, invoked):
+def strengthen(dest, packet, root_path, census_path, stop, invoked):
     census = read(census_path)
     case, root = parse(packet), read(root_path)
     statistics = {str(x): Counter() for x in census["letters"]}
     rejected = {x: [] for x in statistics}
     certificates = []
-    longest = attempted = late = 0
+    stops = Counter()
+    longest = attempted = peak = 0
     exhausted = False
 
     def snapshot():
-        write(dest, dict(status="COMPLETE" if exhausted else "CAPPED", lane=lane,
-                         calls=attempted, counts=statistics, unsat_indices=rejected,
-                         longest_call_seconds=longest, late_calls=late,
-                         certificates=certificates, solver_startup_seconds=0, replay_rejections=0))
+        write(dest, dict(status="COMPLETE" if exhausted else "CAPPED", calls=attempted,
+                         counts=statistics, unsat_indices=rejected, child_stops=stops,
+                         longest_completed_call_seconds=longest, peak_child_rss_bytes=peak,
+                         children_reaped=attempted, certificates=certificates,
+                         solver_startup_seconds=0, replay_rejections=0))
 
     with Cadical300() as solver:
         encoding = build(solver, case, root)
+        assert solver.propagate()[0]
         model = ProjectedModel(eager.FixedValues(solver))
-        with RowDeadline(solver) as timer:
-            snapshot()
-            last = awake()
-            for ordinal, letter, index, row in candidates(census):
-                if ordinal % 2 != lane:
-                    continue
-                if awake() + 3 >= stop:
-                    break
-                pins = literals(encoding, [(int(letter), row)])
-                assert -1 not in pins
-                began = awake()
-                timer.set(began + 2.8)
-                result = solver.solve_limited(assumptions=pins)
-                elapsed = awake() - began
-                longest = max(longest, elapsed)
-                late += elapsed > 3
-                attempted += 1
-                if result is None or elapsed > 3:
-                    statistics[letter]["UNKNOWN"] += 1
-                elif result is False:
-                    statistics[letter]["UNSAT"] += 1
+        snapshot()
+        last = awake()
+        for ordinal, letter, index, row in candidates(census):
+            if awake() + 3 >= stop or shutil.disk_usage(WORK).free < 6 * watch.GIB:
+                break
+            pins = literals(encoding, [(int(letter), row)])
+            assert -1 not in pins
+
+            def solve():
+                state = solver.solve_limited(assumptions=pins)
+                if state is not True:
+                    return "UNSAT" if state is False else "UNKNOWN", None
+                key, _ = eager.decode(encoding, model)
+                assert key["T"][int(letter)] == row
+                return "SAT", dict(witness=key, seconds=awake() - invoked,
+                                    peak_rss_bytes=peak_rss(), text_sha256=text_hash(key["plaintext"]),
+                                    letter=int(letter), row_index=index, ordinal=ordinal)
+
+            status, done, rss = bounded(solve)
+            attempted += 1
+            peak = max(peak, rss)
+            if status == "DONE":
+                outcome, cert = done["result"]
+                longest = max(longest, done["elapsed"])
+                if outcome == "UNSAT":
                     rejected[letter].append(index)
-                else:
-                    statistics[letter]["SAT"] += 1
-                    key, _ = eager.decode(encoding, model)
-                    assert key["T"][int(letter)] == row
-                    certificates.append(dict(witness=key, seconds=awake() - invoked,
-                                             peak_rss_bytes=peak_rss(), text_sha256=text_hash(key["plaintext"]),
-                                             letter=int(letter), row_index=index, ordinal=ordinal))
-                if awake() - last >= 8 or result is not None and elapsed <= 3:
-                    snapshot()
-                    last = awake()
+                elif cert:
+                    certificates.append(cert)
             else:
-                exhausted = True
+                stops[status] += 1
+                outcome = "UNKNOWN"
+            statistics[letter][outcome] += 1
+            if awake() - last >= 20:
+                snapshot()
+                last = awake()
+        else:
+            exhausted = True
     snapshot()
 
 
@@ -136,5 +184,5 @@ if __name__ == "__main__":
     if mode == "qualify":
         write(Path(dest), qualify())
     else:
-        packet, root, census, lane, stop, invoked = args
-        strengthen(Path(dest), packet, root, census, int(lane), float(stop), float(invoked))
+        packet, root, census, stop, invoked = args
+        strengthen(Path(dest), packet, root, census, float(stop), float(invoked))

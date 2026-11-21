@@ -76,24 +76,17 @@ def strengthen(spec, found, deadline):
     before = output(census_name(GRADED))
     data = read(before)
 
-    def args(lane, began):
-        return [SCRIPTS / "rp1536_strengthen.py", "run", output(f"strengthen-{lane}"),
-                spec["packet"]["path"], spec["root"]["path"], before, lane, min(deadline - 8, began + cap - 2), began]
-
     if deadline - awake() < 80:
         return {"status": "NO_TIME", "final": found}
-    compile_job = job("clock-build", 20, lambda _: [
-        "/usr/bin/clang++", "-std=c++17", "-O2", "-dynamiclib", SCRIPTS / "rp1536_clock.cpp",
-        "-o", WORK / "tmp/row-clock.dylib"], script=False, deadline=deadline)
-    test_job = job("clock-check", 20, lambda _: [
-        SCRIPTS / "rp1536_strengthen.py", "qualify", output("clock-check")], deadline=deadline)
-    for task in (compile_job, test_job):
-        timing = batch([task], lanes=1)
-        assert task.name in timing and timing[task.name]["returncode"] == 0
-    assert read(output("clock-check"))["status"] == "PASS"
-    cap = min(deadline - awake() - 6, remaining() - 246)
-    tasks = [job(f"strengthen-{lane}", cap, lambda began, lane=lane: args(lane, began),
-                 deadline=deadline) for lane in range(2)]
+    test_job = job("hard-clock-check", 20, lambda _: [
+        SCRIPTS / "rp1536_strengthen.py", "qualify", output("hard-clock-check")], deadline=deadline)
+    timing = batch([test_job], lanes=1)
+    assert test_job.name in timing and timing[test_job.name]["returncode"] == 0
+    cap = min(deadline - awake() - 8, remaining() - 246)
+    task = job("strengthen-hard-clock", cap, lambda began: [
+        SCRIPTS / "rp1536_strengthen.py", "run", output("strengthen-hard-clock"), spec["packet"]["path"],
+        spec["root"]["path"], before, min(deadline - 9, began + cap - 3), began], deadline=deadline)
+    tasks = [task]
     arms, certificates, totals, removed = {}, [], {}, {}
     for x in data["letters"]:
         totals[str(x)] = Counter()
@@ -103,7 +96,7 @@ def strengthen(spec, found, deadline):
         if timing is not None:
             print(task.name, timing["watchdog"], flush=True)
 
-    timings = batch(tasks, done)
+    timings = batch(tasks, done, lanes=1)
     for task in tasks:
         path = output(task.name)
         timing = timings.get(task.name)
@@ -111,8 +104,8 @@ def strengthen(spec, found, deadline):
             arms[task.name] = dict(status="NO_SNAPSHOT", evaluable=False)
             continue
         raw = read(path)
-        arms[task.name] = {key: raw[key] for key in ("status", "calls", "counts", "longest_call_seconds",
-                                                   "late_calls")}
+        arms[task.name] = {key: raw[key] for key in ("status", "calls", "counts", "longest_completed_call_seconds",
+                                                   "child_stops", "children_reaped", "peak_child_rss_bytes")}
         arms[task.name].update(timing=compact_timing(timing),
                                evaluable=timing["watchdog"] in (None, "time"))
         if not arms[task.name]["evaluable"]:
@@ -144,14 +137,17 @@ def strengthen(spec, found, deadline):
     certificates.sort(key=lambda row: row["ordinal"])
     return dict(status="COMPLETE" if all(arm["status"] == "COMPLETE" for arm in arms.values()) else "PARTIAL",
                 final=final, arms=arms, total_candidates=sum(1 for _ in candidates(read(before))),
-                timer_control=read(output("clock-check")),
+                timer_control=read(output("hard-clock-check")),
                 grade=evaluate(spec, certificates, arms, "strengthening-certificates"))
 
 
 def census_stage(specs):
-    began = awake()
-    deadline = began + 3600
-    checkpoint("STAGE1_START", status="RUNNING", deadline_awake_clock=deadline)
+    prior = OUT / "STAGE1_START.json"
+    if prior.is_file():
+        deadline = read(prior)["deadline_awake_clock"]
+    else:
+        deadline = awake() + 3600
+        checkpoint("STAGE1_START", status="RUNNING", deadline_awake_clock=deadline)
     tasks = []
     for label in LABELS:
         spec = specs[label]
@@ -159,7 +155,8 @@ def census_stage(specs):
         tasks.append(job(name, 900, lambda _, name=name, spec=spec: [
             SCRIPTS / "rp1536_probe.py", "census", output(name), spec["packet"]["path"],
             spec["root"]["path"], *(pair[0] for pair in spec["frequent"][:3])], deadline=deadline))
-    results = {}
+    receipt = OUT / "STAGE1_PROGRESS.json"
+    results = read(receipt)["cases"] if receipt.is_file() else {}
     labels_by_name = {census_name(label): label for label in LABELS}
 
     def done(task, timing):
@@ -172,7 +169,7 @@ def census_stage(specs):
                                   **summarize(specs[label], data))
         checkpoint("STAGE1_PROGRESS", status="RUNNING", cases=results)
 
-    batch(tasks, done)
+    batch((task for task in tasks if labels_by_name[task.name] not in results), done)
     prefix_control = None
     if all(results[x]["status"] == "COMPLETE" for x in (MISSES[0], NULL)):
         prefix_control = read(output(census_name(MISSES[0]))) == read(output(census_name(NULL)))
@@ -184,7 +181,11 @@ def census_stage(specs):
     powered = any(10 * row["legal_rows"] <= 9 * row["law_rows"] for row in primary["rows"])
     added = None
     if powered and primary["product"] > 2**12:
-        checkpoint("STRENGTHEN_START", status="RUNNING", en1_row_product=primary["product"])
+        if not (OUT / "STRENGTHEN_START.json").exists():
+            checkpoint("STRENGTHEN_START", status="RUNNING", en1_row_product=primary["product"])
+        else:
+            checkpoint("STRENGTHEN_RESTART", status="RUNNING", en1_row_product=primary["product"],
+                       original_stage_deadline=deadline)
         added = strengthen(specs[GRADED], primary, deadline)
     final = added["final"] if added else primary
     reason = ("pilot pruned fewer than 10% of law rows for every EN1 letter" if not powered else
@@ -264,7 +265,8 @@ def split_stage(specs, census, added, enabled, reason):
         results[MISSES[0]] = cube_run(MISSES[0], specs[MISSES[0]],
                                      read(output(census_name(MISSES[0]))), 5400)
     null = results.get(NULL)
-    silent = bool(null and null["launched"] and not null["grade"]["readable"] and not null["grade"]["c1_hash"])
+    silent = bool(null and null["launched"] and not null["grade"]["readable"] and not null["grade"]["c1_hash"]
+                  and all(row["evaluable"] for row in null["grade"]["arms"].values() if row["timing"]))
     wrong = sum(row["grade"]["wrong_pick"] for row in results.values())
     success = results[GRADED]["grade"]["passed"] and not wrong and silent
     checkpoint("STAGE2", status="PASS" if success else "NO_RESCUE", cases=results, wrong_c1_picks=wrong,
