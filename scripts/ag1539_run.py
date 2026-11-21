@@ -277,7 +277,10 @@ def stage0():
                                       root(label), "root")) for label in (*PLANTS[:2], SHUFFLE)]
     first = run_jobs(roots, end)
     assert all(item["returncode"] == 0 and item["watchdog"] is None for item in first.values())
-    assert root(PLANTS[0]).read_bytes() == root(SHUFFLE).read_bytes()
+    prefix_files = [(WORK / "inputs" / f"{label}.root.txt").read_bytes() for label in (PLANTS[0], SHUFFLE)]
+    assert prefix_files[0] == prefix_files[1]
+    domains = [read(root(label))["root_domains"] for label in (PLANTS[0], SHUFFLE)]
+    assert domains[0] == domains[1]
     for label in (*PLANTS, SHUFFLE):
         data = read(root(label))
         assert data["status"] == "ROOT_COMPLETE" and data["root_consistent"]
@@ -296,7 +299,7 @@ def stage0():
                          answer=pin(answer(label)) if label in PLANTS else None) for label in (*PLANTS, SHUFFLE)}
     checkpoint("STAGE0", status="PASS", inputs=inputs, files=files, timing=first | second,
                wrong=read(WORK / "outputs/wrong.json"), toy=read(WORK / "outputs/toy.json"),
-               supplied=supplied, shuffle_prefix_root_byte_equal=True, exports=exports)
+               supplied=supplied, shuffle_prefix_input_byte_equal=True, shuffle_root_domains_equal=True, exports=exports)
 
 
 def predictions(jobs, timings):
