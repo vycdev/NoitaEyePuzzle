@@ -1,0 +1,555 @@
+{
+  "utc": "2026-11-21T14:07:08.661704+00:00",
+  "awake_seconds": 6369.635,
+  "remaining_seconds": 6230.365,
+  "free_bytes": 131072000000,
+  "status": "COMPLETE",
+  "filtered": {
+    "evaluable": 4,
+    "reads": 2,
+    "wrong_picks": 0
+  },
+  "trim_controls": {
+    "evaluable": 0,
+    "reads": 0,
+    "wrong_picks": 0
+  },
+  "historical_trim_only": {
+    "reads": 3,
+    "cases": 4,
+    "wrong_picks": 0
+  },
+  "shuffle_silent": true,
+  "runs": {
+    "en0": {
+      "label": "en0",
+      "engine": "E+P",
+      "status": "EXHAUSTED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "solve",
+          "generated/cr1558/inputs/en0.txt",
+          "generated/cr1558/inputs/en0.root.json",
+          "generated/cr1558/outputs/en0.json",
+          "789533.8956813329",
+          "788334.695681333",
+          "generated/cr1558/ties/en0-filtered.json"
+        ],
+        "launched_utc": "2026-11-21T12:50:20.786764+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 638.445249,
+        "cpu_seconds": 584.835434,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 2075443200,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/en0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 1,
+      "messages_replayed": 9,
+      "first_certificate_seconds": 628.1343503750395,
+      "certificate_file": {
+        "path": "generated/cr1558/certificates/en0.jsonl",
+        "bytes": 5115,
+        "sha256": "87270bceef27ada7eac76c66c6976f766c7151acc6146ec45e641cd987dd1fc6"
+      },
+      "solver_snapshot": {
+        "path": "generated/cr1558/outputs/en0.json",
+        "bytes": 33803,
+        "sha256": "6621530759be89458fa6beaf0153bb0725d0efb82ab659d647626f0c54873cac"
+      },
+      "readable_pool": 1,
+      "C1_rule": "R2",
+      "C1_pick_sha256": "a01a510c746eb62151fb89d29556e01d8a30932a7501c837a8d5e497527af178",
+      "initial_cnf": {
+        "variables": 522171,
+        "clauses": 4024838,
+        "literals": 11899966
+      },
+      "root_fixed": {
+        "unsupplied_moves": [
+          13
+        ],
+        "name_slots": 2,
+        "contiguous_text_positions": [
+          34,
+          36,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 0
+      },
+      "tie_clauses": 6318,
+      "best_correct": 1027,
+      "C1_correct": 1027,
+      "evaluable": true,
+      "hit": true,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": [],
+      "certified_equivalent": true,
+      "exact_messages": 9,
+      "tie_file": {
+        "path": "generated/cr1558/ties/en0-filtered.json",
+        "bytes": 16074,
+        "sha256": "283284a0e18378a869c416c3a05c6cafac2637eb1d1a76165810aa466534359c"
+      }
+    },
+    "en1": {
+      "label": "en1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "solve",
+          "generated/cr1558/inputs/en1.txt",
+          "generated/cr1558/inputs/en1.root.json",
+          "generated/cr1558/outputs/en1.json",
+          "790172.504373",
+          "788973.304373",
+          "generated/cr1558/ties/en1-filtered.json"
+        ],
+        "launched_utc": "2026-11-21T13:00:59.397847+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.841492,
+        "cpu_seconds": 940.991475,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 1823064064,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/en1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/cr1558/certificates/en1.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/cr1558/outputs/en1.json",
+        "bytes": 6106,
+        "sha256": "05056f6a42da99e0c7b198d6c63cd2340ce3f8bf4e19ffe5f5ae0a4ae00c846f"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 536173,
+        "clauses": 4176521,
+        "literals": 12369686
+      },
+      "root_fixed": {
+        "unsupplied_moves": [
+          18
+        ],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          37,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [
+            36,
+            63,
+            64
+          ],
+          [
+            36,
+            65,
+            66
+          ],
+          [
+            75,
+            76
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 8
+      },
+      "tie_clauses": 7695,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "tie_file": {
+        "path": "generated/cr1558/ties/en1-filtered.json",
+        "bytes": 16868,
+        "sha256": "61b83c4a7bbdda4deaf20244c99401aa10b90d6c852237fbb0a312117a6de893"
+      }
+    },
+    "fi1": {
+      "label": "fi1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "solve",
+          "generated/cr1558/inputs/fi1.txt",
+          "generated/cr1558/inputs/fi1.root.json",
+          "generated/cr1558/outputs/fi1.json",
+          "791372.385774166",
+          "790173.185774166",
+          "generated/cr1558/ties/fi1-filtered.json"
+        ],
+        "launched_utc": "2026-11-21T13:20:59.285409+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.728595,
+        "cpu_seconds": 908.3470980000001,
+        "free_bytes_before": 134348800000,
+        "peak_rss_bytes": 1650262016,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/fi1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 51,
+      "messages_replayed": 459,
+      "first_certificate_seconds": 42.96912616700865,
+      "certificate_file": {
+        "path": "generated/cr1558/certificates/fi1.jsonl",
+        "bytes": 262091,
+        "sha256": "116634d884510a19b0311f84a49440b3bf658b7dfb17bd94bc4796d6d47cc499"
+      },
+      "solver_snapshot": {
+        "path": "generated/cr1558/outputs/fi1.json",
+        "bytes": 1534979,
+        "sha256": "7ec0a517b96f88cdd79596080c989171a5649bea52d83d1f377d17ca76e91bd0"
+      },
+      "readable_pool": 51,
+      "C1_rule": "R2",
+      "C1_pick_sha256": "88e7e68f6960df0345d0a876dcfbdfb9e4a2682ce766e450147e947d6b96365d",
+      "initial_cnf": {
+        "variables": 476104,
+        "clauses": 3643445,
+        "literals": 10721975
+      },
+      "root_fixed": {
+        "unsupplied_moves": [
+          10,
+          11,
+          12,
+          13,
+          18,
+          26
+        ],
+        "name_slots": 6,
+        "contiguous_text_positions": [
+          34,
+          36,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [
+            60,
+            61,
+            62,
+            63
+          ],
+          [],
+          [
+            72,
+            73,
+            74,
+            75
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 8
+      },
+      "tie_clauses": 5562,
+      "best_correct": 1027,
+      "C1_correct": 1026,
+      "evaluable": true,
+      "hit": true,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": [
+        910
+      ],
+      "certified_equivalent": true,
+      "exact_messages": 9,
+      "tie_file": {
+        "path": "generated/cr1558/ties/fi1-filtered.json",
+        "bytes": 14122,
+        "sha256": "92fd776cccdb23386271898d77de534d913b089a7ebe013521a2579a00495846"
+      }
+    },
+    "fi0": {
+      "label": "fi0",
+      "engine": "E+P",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "solve",
+          "generated/cr1558/inputs/fi0.txt",
+          "generated/cr1558/inputs/fi0.root.json",
+          "generated/cr1558/outputs/fi0.json",
+          "792573.969143125",
+          "791374.769143125",
+          "generated/cr1558/ties/fi0-filtered.json"
+        ],
+        "launched_utc": "2026-11-21T13:41:00.873640+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 921.300674,
+        "cpu_seconds": 771.838178,
+        "free_bytes_before": 133939200000,
+        "peak_rss_bytes": 1640808448,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 400,
+      "messages_replayed": 3600,
+      "first_certificate_seconds": 152.01314749999437,
+      "certificate_file": {
+        "path": "generated/cr1558/certificates/fi0.jsonl",
+        "bytes": 2055182,
+        "sha256": "745be61d2d615d50954a18c610df6a642c08f35ed5e05b6b7aea926b275e2d8f"
+      },
+      "solver_snapshot": {
+        "path": "generated/cr1558/outputs/fi0.json",
+        "bytes": 11964921,
+        "sha256": "a45647ed2abe36a29e6b42938c8f7b6696921095f95f0ee11cbce2e1cfe4cf6f"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 543517,
+        "clauses": 4234379,
+        "literals": 12548528
+      },
+      "root_fixed": {
+        "unsupplied_moves": [
+          17
+        ],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          37,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [
+            36,
+            62,
+            63,
+            64
+          ],
+          [
+            36,
+            64,
+            65,
+            66
+          ],
+          [
+            74,
+            75,
+            76
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 11
+      },
+      "tie_clauses": 5859,
+      "best_correct": 1027,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "tie_file": {
+        "path": "generated/cr1558/ties/fi0-filtered.json",
+        "bytes": 14546,
+        "sha256": "71e6fa7d509129905bfcacd37286c8e40fddfee5ee3f604cbc33aac8fc40a96a"
+      }
+    },
+    "en0-shuffle": {
+      "label": "en0-shuffle",
+      "engine": "E+P",
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/cr1558_run.py",
+          "solve",
+          "generated/cr1558/inputs/en0-shuffle.txt",
+          "generated/cr1558/inputs/en0.root.json",
+          "generated/cr1558/outputs/en0-shuffle.json",
+          "793506.2468404999",
+          "792307.0468405",
+          "generated/cr1558/ties/en0-shuffle-filtered.json"
+        ],
+        "launched_utc": "2026-11-21T13:56:33.155530+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 635.468057,
+        "cpu_seconds": 600.4197869999999,
+        "free_bytes_before": 131481600000,
+        "peak_rss_bytes": 2055634944,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/cr1558/tmp/en0-shuffle.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/cr1558/certificates/en0-shuffle.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/cr1558/outputs/en0-shuffle.json",
+        "bytes": 3787,
+        "sha256": "f9d5d8096e570df0d0e77c3789623ff50317c60a746e23075c74332d8028dc02"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 522171,
+        "clauses": 4019222,
+        "literals": 11888734
+      },
+      "root_fixed": {
+        "unsupplied_moves": [
+          13
+        ],
+        "name_slots": 2,
+        "contiguous_text_positions": [
+          34,
+          36,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 0
+      },
+      "tie_clauses": 702,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": true,
+      "tie_file": {
+        "path": "generated/cr1558/ties/en0-shuffle-filtered.json",
+        "bytes": 8336,
+        "sha256": "1e2633f0571bb41218db582992116cac9ce0f5dc44354fc3c8a199c82962f5de"
+      }
+    }
+  },
+  "skipped": {
+    "en0-trim": "Same ties as the filtered run",
+    "en1-trim": "Same ties as the filtered run",
+    "fi1-trim": "Same ties as the filtered run",
+    "fi0-trim": "Same ties as the filtered run"
+  },
+  "gate_credit": 0
+}

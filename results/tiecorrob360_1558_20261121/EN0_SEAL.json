@@ -1,0 +1,86 @@
+{
+  "en0": {
+    "label": "en0",
+    "engine": "E+P",
+    "status": "EXHAUSTED",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cr1558_run.py",
+        "solve",
+        "generated/cr1558/inputs/en0.txt",
+        "generated/cr1558/inputs/en0.root.json",
+        "generated/cr1558/outputs/en0.json",
+        "789533.8956813329",
+        "788334.695681333",
+        "generated/cr1558/ties/en0-filtered.json"
+      ],
+      "launched_utc": "2026-11-21T12:50:20.786764+00:00",
+      "budget_seconds": 1200,
+      "awake_seconds": 638.445249,
+      "cpu_seconds": 584.835434,
+      "free_bytes_before": 134348800000,
+      "peak_rss_bytes": 2075443200,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/cr1558/tmp/en0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 1,
+    "messages_replayed": 9,
+    "first_certificate_seconds": 628.1343503750395,
+    "certificate_file": {
+      "path": "generated/cr1558/certificates/en0.jsonl",
+      "bytes": 5115,
+      "sha256": "87270bceef27ada7eac76c66c6976f766c7151acc6146ec45e641cd987dd1fc6"
+    },
+    "solver_snapshot": {
+      "path": "generated/cr1558/outputs/en0.json",
+      "bytes": 33803,
+      "sha256": "6621530759be89458fa6beaf0153bb0725d0efb82ab659d647626f0c54873cac"
+    },
+    "readable_pool": 1,
+    "C1_rule": "R2",
+    "C1_pick_sha256": "a01a510c746eb62151fb89d29556e01d8a30932a7501c837a8d5e497527af178",
+    "initial_cnf": {
+      "variables": 522171,
+      "clauses": 4024838,
+      "literals": 11899966
+    },
+    "root_fixed": {
+      "unsupplied_moves": [
+        13
+      ],
+      "name_slots": 2,
+      "contiguous_text_positions": [
+        34,
+        36,
+        42,
+        35,
+        48,
+        43,
+        41,
+        41,
+        40
+      ],
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 0
+    },
+    "tie_clauses": 6318
+  }
+}

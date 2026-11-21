@@ -1,0 +1,110 @@
+{
+  "utc": "2026-11-21T13:20:59.281692+00:00",
+  "awake_seconds": 3600.266,
+  "remaining_seconds": 8999.734,
+  "free_bytes": 134348800000,
+  "label": "en1",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cr1558_run.py",
+      "solve",
+      "generated/cr1558/inputs/en1.txt",
+      "generated/cr1558/inputs/en1.root.json",
+      "generated/cr1558/outputs/en1.json",
+      "790172.504373",
+      "788973.304373",
+      "generated/cr1558/ties/en1-filtered.json"
+    ],
+    "launched_utc": "2026-11-21T13:00:59.397847+00:00",
+    "budget_seconds": 1200,
+    "awake_seconds": 1199.841492,
+    "cpu_seconds": 940.991475,
+    "free_bytes_before": 134348800000,
+    "peak_rss_bytes": 1823064064,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "log": {
+      "path": "generated/cr1558/tmp/en1.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/cr1558/certificates/en1.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/cr1558/outputs/en1.json",
+    "bytes": 6106,
+    "sha256": "05056f6a42da99e0c7b198d6c63cd2340ce3f8bf4e19ffe5f5ae0a4ae00c846f"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "initial_cnf": {
+    "variables": 536173,
+    "clauses": 4176521,
+    "literals": 12369686
+  },
+  "root_fixed": {
+    "unsupplied_moves": [
+      18
+    ],
+    "name_slots": 1,
+    "contiguous_text_positions": [
+      34,
+      37,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "unknown_text_positions": [
+      [
+        36,
+        63,
+        64
+      ],
+      [
+        36,
+        65,
+        66
+      ],
+      [
+        75,
+        76
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "unknown_letters": 8
+  },
+  "tie_clauses": 7695,
+  "best_correct": null,
+  "C1_correct": null,
+  "evaluable": true,
+  "hit": false,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "tie_file": {
+    "path": "generated/cr1558/ties/en1-filtered.json",
+    "bytes": 16868,
+    "sha256": "61b83c4a7bbdda4deaf20244c99401aa10b90d6c852237fbb0a312117a6de893"
+  }
+}

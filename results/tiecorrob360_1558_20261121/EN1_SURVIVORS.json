@@ -1,0 +1,163 @@
+{
+  "scope": "Opened diagnostic after the fresh tie-quality checkpoint",
+  "repairs": 34,
+  "rule": "C2b",
+  "units": "Zero-based body and cell coordinates",
+  "quality": {
+    "path": "results/tiecorrob360_1558_20261121/STAGE2.json",
+    "bytes": 34947,
+    "sha256": "80cbbed2f285b885168f2bf0d4ec66f754021ef77352d296df6124e73cca3a97"
+  },
+  "wrong_pairs": [
+    {
+      "pair": [
+        [
+          4,
+          69
+        ],
+        [
+          6,
+          78
+        ]
+      ],
+      "support": null,
+      "direct_retained": false,
+      "paths": [
+        {
+          "cells": [
+            [
+              4,
+              69
+            ],
+            [
+              7,
+              81
+            ],
+            [
+              6,
+              78
+            ]
+          ],
+          "repairs": 34
+        }
+      ]
+    },
+    {
+      "pair": [
+        [
+          6,
+          78
+        ],
+        [
+          7,
+          81
+        ]
+      ],
+      "support": {
+        "pair": [
+          [
+            6,
+            78
+          ],
+          [
+            7,
+            81
+          ]
+        ],
+        "supports": [
+          [
+            7,
+            14,
+            14
+          ]
+        ],
+        "direct_supports": 1,
+        "windows": 1,
+        "repairs": 34,
+        "repair_fraction": 1.0,
+        "neighbouring_direct": true,
+        "neighbouring_trimmed": true,
+        "survives_trim": true
+      },
+      "direct_retained": true,
+      "paths": [
+        {
+          "cells": [
+            [
+              6,
+              78
+            ],
+            [
+              7,
+              81
+            ]
+          ],
+          "repairs": 34
+        }
+      ]
+    },
+    {
+      "pair": [
+        [
+          6,
+          78
+        ],
+        [
+          8,
+          79
+        ]
+      ],
+      "support": {
+        "pair": [
+          [
+            6,
+            78
+          ],
+          [
+            8,
+            79
+          ]
+        ],
+        "supports": [
+          [
+            9,
+            23,
+            3
+          ],
+          [
+            10,
+            16,
+            14
+          ]
+        ],
+        "direct_supports": 2,
+        "windows": 2,
+        "repairs": 34,
+        "repair_fraction": 1.0,
+        "neighbouring_direct": true,
+        "neighbouring_trimmed": false,
+        "survives_trim": false
+      },
+      "direct_retained": false,
+      "paths": [
+        {
+          "cells": [
+            [
+              6,
+              78
+            ],
+            [
+              7,
+              81
+            ],
+            [
+              8,
+              79
+            ]
+          ],
+          "repairs": 34
+        }
+      ]
+    }
+  ]
+}

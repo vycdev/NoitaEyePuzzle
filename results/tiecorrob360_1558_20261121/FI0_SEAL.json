@@ -1,0 +1,100 @@
+{
+  "fi0": {
+    "label": "fi0",
+    "engine": "E+P",
+    "status": "TEXT_LIMIT",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/cr1558_run.py",
+        "solve",
+        "generated/cr1558/inputs/fi0.txt",
+        "generated/cr1558/inputs/fi0.root.json",
+        "generated/cr1558/outputs/fi0.json",
+        "792573.969143125",
+        "791374.769143125",
+        "generated/cr1558/ties/fi0-filtered.json"
+      ],
+      "launched_utc": "2026-11-21T13:41:00.873640+00:00",
+      "budget_seconds": 1200,
+      "awake_seconds": 921.300674,
+      "cpu_seconds": 771.838178,
+      "free_bytes_before": 133939200000,
+      "peak_rss_bytes": 1640808448,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/cr1558/tmp/fi0.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 400,
+    "messages_replayed": 3600,
+    "first_certificate_seconds": 152.01314749999437,
+    "certificate_file": {
+      "path": "generated/cr1558/certificates/fi0.jsonl",
+      "bytes": 2055182,
+      "sha256": "745be61d2d615d50954a18c610df6a642c08f35ed5e05b6b7aea926b275e2d8f"
+    },
+    "solver_snapshot": {
+      "path": "generated/cr1558/outputs/fi0.json",
+      "bytes": 11964921,
+      "sha256": "a45647ed2abe36a29e6b42938c8f7b6696921095f95f0ee11cbce2e1cfe4cf6f"
+    },
+    "readable_pool": 0,
+    "C1_rule": "abstain",
+    "C1_pick_sha256": null,
+    "initial_cnf": {
+      "variables": 543517,
+      "clauses": 4234379,
+      "literals": 12548528
+    },
+    "root_fixed": {
+      "unsupplied_moves": [
+        17
+      ],
+      "name_slots": 1,
+      "contiguous_text_positions": [
+        34,
+        37,
+        42,
+        35,
+        48,
+        43,
+        41,
+        41,
+        40
+      ],
+      "unknown_text_positions": [
+        [
+          36,
+          62,
+          63,
+          64
+        ],
+        [
+          36,
+          64,
+          65,
+          66
+        ],
+        [
+          74,
+          75,
+          76
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unknown_letters": 11
+    },
+    "tie_clauses": 5859
+  }
+}

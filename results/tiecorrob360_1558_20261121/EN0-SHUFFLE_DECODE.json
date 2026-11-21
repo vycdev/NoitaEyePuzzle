@@ -1,0 +1,99 @@
+{
+  "utc": "2026-11-21T14:07:08.652413+00:00",
+  "awake_seconds": 6369.625,
+  "remaining_seconds": 6230.375,
+  "free_bytes": 131072000000,
+  "label": "en0-shuffle",
+  "engine": "E+P",
+  "status": "UNSAT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/cr1558_run.py",
+      "solve",
+      "generated/cr1558/inputs/en0-shuffle.txt",
+      "generated/cr1558/inputs/en0.root.json",
+      "generated/cr1558/outputs/en0-shuffle.json",
+      "793506.2468404999",
+      "792307.0468405",
+      "generated/cr1558/ties/en0-shuffle-filtered.json"
+    ],
+    "launched_utc": "2026-11-21T13:56:33.155530+00:00",
+    "budget_seconds": 1200,
+    "awake_seconds": 635.468057,
+    "cpu_seconds": 600.4197869999999,
+    "free_bytes_before": 131481600000,
+    "peak_rss_bytes": 2055634944,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "log": {
+      "path": "generated/cr1558/tmp/en0-shuffle.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/cr1558/certificates/en0-shuffle.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/cr1558/outputs/en0-shuffle.json",
+    "bytes": 3787,
+    "sha256": "f9d5d8096e570df0d0e77c3789623ff50317c60a746e23075c74332d8028dc02"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "initial_cnf": {
+    "variables": 522171,
+    "clauses": 4019222,
+    "literals": 11888734
+  },
+  "root_fixed": {
+    "unsupplied_moves": [
+      13
+    ],
+    "name_slots": 2,
+    "contiguous_text_positions": [
+      34,
+      36,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "unknown_text_positions": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "unknown_letters": 0
+  },
+  "tie_clauses": 702,
+  "best_correct": null,
+  "C1_correct": null,
+  "evaluable": true,
+  "hit": false,
+  "wrong_pick": false,
+  "shuffle_silent": true,
+  "tie_file": {
+    "path": "generated/cr1558/ties/en0-shuffle-filtered.json",
+    "bytes": 8336,
+    "sha256": "1e2633f0571bb41218db582992116cac9ce0f5dc44354fc3c8a199c82962f5de"
+  }
+}
