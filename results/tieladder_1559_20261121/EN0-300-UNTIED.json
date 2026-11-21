@@ -1,0 +1,102 @@
+{
+  "utc": "2026-11-21T14:24:27.727513+00:00",
+  "awake_seconds": 5571.703,
+  "remaining_seconds": 7028.297,
+  "free_bytes": 130252800000,
+  "label": "en0",
+  "engine": "E+P",
+  "status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tl1559_worker.py",
+      "solve",
+      "generated/tl1559/inputs/en0-300.txt",
+      "generated/tl1559/inputs/en0-300.root.json",
+      "generated/tl1559/outputs/en0-300-untied.json",
+      "794776.363241",
+      "793577.163241",
+      "-"
+    ],
+    "launched_utc": "2026-11-21T14:17:43.277950+00:00",
+    "awake_clock": 793577.163241,
+    "budget_seconds": 1200,
+    "free_bytes_before": 131072000000,
+    "awake_seconds": 383.353058,
+    "wall_seconds": 383.354556,
+    "watchdog": null,
+    "peak_rss_bytes": 2434318336,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 371.469368,
+    "log": {
+      "path": "generated/tl1559/outputs/en0-300-untied.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 400,
+  "messages_replayed": 3600,
+  "first_certificate_seconds": 176.1904330829857,
+  "certificate_file": {
+    "path": "generated/tl1559/certificates/en0-300-untied.jsonl",
+    "bytes": 2048601,
+    "sha256": "bae037a11d0e2930b9afd22b0388aa84cf560986b0fc6aa49ed23b781480f894"
+  },
+  "solver_snapshot": {
+    "path": "generated/tl1559/outputs/en0-300-untied.json",
+    "bytes": 11959914,
+    "sha256": "ca9daac6dba423bfadbc2287b73b0567dd49d5aa7d8156eba3407e847279aa8e"
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "4edb5e14fe5813c530054cc21d7167e7a436bfba7f9c30657ee84b62fd026177",
+  "best_correct": 1026,
+  "C1_correct": 1026,
+  "evaluable": true,
+  "hit": true,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "exact_messages": 9,
+  "residual_positions": [
+    911
+  ],
+  "certified_equivalent": true,
+  "rung": 300,
+  "arm": "untied",
+  "solver_conflicts": 112179,
+  "initial_cnf": {
+    "variables": 570193,
+    "clauses": 4422376,
+    "literals": 13101353
+  },
+  "root_fixed": {
+    "unsupplied_moves": [],
+    "name_slots": 1,
+    "contiguous_text_positions": [
+      28,
+      30,
+      35,
+      29,
+      40,
+      36,
+      35,
+      34,
+      33
+    ],
+    "unknown_text_positions": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "unknown_letters": 0
+  },
+  "tie_clauses": 0
+}

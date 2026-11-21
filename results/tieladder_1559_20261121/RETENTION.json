@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-21T15:07:24.918689+00:00",
+  "awake_seconds": 8148.862,
+  "remaining_seconds": 4451.138,
+  "free_bytes": 130252800000,
+  "retained_bytes": 388371185,
+  "replay_pools": [
+    {
+      "path": "generated/tl1559/certificates/en0-360-tied.jsonl",
+      "bytes": 2048535,
+      "sha256": "b51efbb23737121ef29955576392198b5770a782dc9f391a730cfef37b55fdf3"
+    },
+    {
+      "path": "generated/tl1559/certificates/en0-330-tied.jsonl",
+      "bytes": 2048442,
+      "sha256": "6769d7a78b5cbecd1927b027139c81ab3406cf04417f9acae75ee4cc1551ec55"
+    },
+    {
+      "path": "generated/tl1559/certificates/fi1-330-tied.jsonl",
+      "bytes": 646936,
+      "sha256": "38eff00a3135a7d9d8042dc9a90c251f06624c5e96fb71093c7093ed76ec5563"
+    },
+    {
+      "path": "generated/tl1559/certificates/fi1-330-untied.jsonl",
+      "bytes": 728408,
+      "sha256": "d952681aa09cd05b22f264a51c410022108fc18060129bb24b62a1bf87102d4f"
+    },
+    {
+      "path": "generated/tl1559/certificates/fi0-330-tied.jsonl",
+      "bytes": 2057948,
+      "sha256": "0ee340f8a91c513b2661abe643d430281906f5bb92064148e8788e540bb43196"
+    },
+    {
+      "path": "generated/tl1559/certificates/fi0-330-untied.jsonl",
+      "bytes": 231546,
+      "sha256": "5c6e4f550bb80e6d72b5b1f47334138b7b71c07b103f5747f9bacf054a67e096"
+    },
+    {
+      "path": "generated/tl1559/certificates/en0-330-untied.jsonl",
+      "bytes": 2048475,
+      "sha256": "988a5fcbb6eba7b714458ce33133e0c1c60b3bc030054f928c2c1c9ef828fabb"
+    },
+    {
+      "path": "generated/tl1559/certificates/en0-300-tied.jsonl",
+      "bytes": 2048556,
+      "sha256": "99e008f71765bcf4962887f7cda8b28138eb8092d961de5e662260a3a1161ae3"
+    },
+    {
+      "path": "generated/tl1559/certificates/en0-300-untied.jsonl",
+      "bytes": 2048601,
+      "sha256": "bae037a11d0e2930b9afd22b0388aa84cf560986b0fc6aa49ed23b781480f894"
+    },
+    {
+      "path": "generated/tl1559/certificates/fi1-300-tied.jsonl",
+      "bytes": 748770,
+      "sha256": "ff348c22b0bd494177269fef6e221e71a53b67dc50feb2cf503c94cd2da17638"
+    },
+    {
+      "path": "generated/tl1559/certificates/fi1-300-untied.jsonl",
+      "bytes": 5093,
+      "sha256": "b55299d290639041a1f8653824c4eaf9c0a6acdec8e986d8f46a0f02b2c98913"
+    },
+    {
+      "path": "generated/tl1559/certificates/fi0-300-tied.jsonl",
+      "bytes": 216093,
+      "sha256": "8ee97fc5ab9deffe2256dd43383dd9f904badf198dd62606dab4ff823b7a45e4"
+    },
+    {
+      "path": "generated/tl1559/certificates/fi0-300-untied.jsonl",
+      "bytes": 30871,
+      "sha256": "76c5d3a24ea8ca5e767e34a0f36f03d47fc306ee835a8e905cc873534ecedafa"
+    }
+  ],
+  "retained": "Pinned packets, roots, tie inputs, tables, snapshots and compact certificate pools",
+  "regeneration": "~/eyeloop/venv/bin/python -B scripts/tl1559_run.py stage0; ~/eyeloop/venv/bin/python -B scripts/tl1559_run.py pilot; ~/eyeloop/venv/bin/python -B scripts/tl1559_run.py ladder",
+  "gate_credit": 0
+}

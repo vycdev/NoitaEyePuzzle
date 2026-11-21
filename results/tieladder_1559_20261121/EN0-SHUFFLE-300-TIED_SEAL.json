@@ -1,0 +1,51 @@
+{
+  "label": "en0-shuffle",
+  "engine": "E+P",
+  "status": "UNSAT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tl1559_worker.py",
+      "solve",
+      "generated/tl1559/inputs/en0-shuffle-300.txt",
+      "generated/tl1559/inputs/en0-300.root.json",
+      "generated/tl1559/outputs/en0-shuffle-300-tied.json",
+      "797586.8328719579",
+      "796387.632871958",
+      "generated/tl1559/ties/en0-shuffle.json"
+    ],
+    "launched_utc": "2026-11-21T15:04:33.761396+00:00",
+    "awake_clock": 796387.632871958,
+    "budget_seconds": 1200,
+    "free_bytes_before": 130252800000,
+    "awake_seconds": 163.934351,
+    "wall_seconds": 163.935193,
+    "watchdog": null,
+    "peak_rss_bytes": 2431860736,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 157.025088,
+    "log": {
+      "path": "generated/tl1559/outputs/en0-shuffle-300-tied.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/tl1559/certificates/en0-shuffle-300-tied.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/tl1559/outputs/en0-shuffle-300-tied.json",
+    "bytes": 3870,
+    "sha256": "a125fc9f95bbf2b6c75786f6bb857aab8a96038022012b6cb8d24b536ffc8fc7"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null
+}

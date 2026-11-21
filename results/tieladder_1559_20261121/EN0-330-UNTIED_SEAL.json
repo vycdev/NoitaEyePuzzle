@@ -1,0 +1,51 @@
+{
+  "label": "en0",
+  "engine": "E+P",
+  "status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tl1559_worker.py",
+      "solve",
+      "generated/tl1559/inputs/en0-330.txt",
+      "generated/tl1559/inputs/en0-330.root.json",
+      "generated/tl1559/outputs/en0-330-untied.json",
+      "793566.955025875",
+      "792367.755025875",
+      "-"
+    ],
+    "launched_utc": "2026-11-21T13:57:33.863279+00:00",
+    "awake_clock": 792367.755025875,
+    "budget_seconds": 1200,
+    "free_bytes_before": 131481600000,
+    "awake_seconds": 600.305983,
+    "wall_seconds": 600.308705,
+    "watchdog": null,
+    "peak_rss_bytes": 1613234176,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 558.082404,
+    "log": {
+      "path": "generated/tl1559/outputs/en0-330-untied.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 400,
+  "messages_replayed": 3600,
+  "first_certificate_seconds": 389.72494454099797,
+  "certificate_file": {
+    "path": "generated/tl1559/certificates/en0-330-untied.jsonl",
+    "bytes": 2048475,
+    "sha256": "988a5fcbb6eba7b714458ce33133e0c1c60b3bc030054f928c2c1c9ef828fabb"
+  },
+  "solver_snapshot": {
+    "path": "generated/tl1559/outputs/en0-330-untied.json",
+    "bytes": 11959467,
+    "sha256": "2f0727cec0a0d4362e7e82717711338b67ee15c14c76ec03d7cf4f2cf464bc65"
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "4edb5e14fe5813c530054cc21d7167e7a436bfba7f9c30657ee84b62fd026177"
+}

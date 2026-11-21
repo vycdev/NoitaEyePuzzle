@@ -1,0 +1,101 @@
+{
+  "utc": "2026-11-21T14:17:43.263220+00:00",
+  "awake_seconds": 5167.24,
+  "remaining_seconds": 7432.759,
+  "free_bytes": 131072000000,
+  "label": "en1",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tl1559_worker.py",
+      "solve",
+      "generated/tl1559/inputs/en1-330.txt",
+      "generated/tl1559/inputs/en1-330.root.json",
+      "generated/tl1559/outputs/en1-330-tied.json",
+      "793566.962762833",
+      "792367.762762833",
+      "generated/tl1559/ties/en1.json"
+    ],
+    "launched_utc": "2026-11-21T13:57:33.871206+00:00",
+    "awake_clock": 792367.762762833,
+    "budget_seconds": 1200,
+    "free_bytes_before": 131481600000,
+    "awake_seconds": 1199.464416,
+    "wall_seconds": 1199.470401,
+    "watchdog": null,
+    "peak_rss_bytes": 1606385664,
+    "returncode": 0,
+    "reaped": true,
+    "cpu_seconds": 1149.703847,
+    "log": {
+      "path": "generated/tl1559/outputs/en1-330-tied.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "messages_replayed": 0,
+  "first_certificate_seconds": null,
+  "certificate_file": {
+    "path": "generated/tl1559/certificates/en1-330-tied.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver_snapshot": {
+    "path": "generated/tl1559/outputs/en1-330-tied.json",
+    "bytes": 3961,
+    "sha256": "caf12e5001701ffbf4a3e1750da0ac0bfbdf86b2027f4e2f5406336a79bfcac7"
+  },
+  "readable_pool": 0,
+  "C1_rule": "abstain",
+  "C1_pick_sha256": null,
+  "best_correct": null,
+  "C1_correct": null,
+  "evaluable": true,
+  "hit": false,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "rung": 330,
+  "arm": "tied",
+  "solver_conflicts": 948322,
+  "initial_cnf": {
+    "variables": 564016,
+    "clauses": 4398427,
+    "literals": 13036429
+  },
+  "root_fixed": {
+    "unsupplied_moves": [],
+    "name_slots": 1,
+    "contiguous_text_positions": [
+      32,
+      33,
+      38,
+      32,
+      44,
+      40,
+      38,
+      38,
+      37
+    ],
+    "unknown_text_positions": [
+      [
+        31
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        36
+      ]
+    ],
+    "unknown_letters": 2
+  },
+  "tie_clauses": 9315
+}
