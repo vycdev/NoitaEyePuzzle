@@ -1,0 +1,23 @@
+# COPYTIE29 · Frozen practice comparison
+
+Four synthetic development sets use L1249, 29 cards, 27 supplied floor readers and unknown card names. Each set has nine bodies and 1,027 characters. The source is 1279 P prose with the 1413 S3 shared openings, 18 copy windows and two repaired cells. Use two English and two Finnish works from the committed COPYRUNG development catalogue. The work-identity audit excludes the 1542 reservation by provider ID, Gutenberg alias and normalized title. Use the fixed source, key and shuffle seeds and body, packet, root and answer hashes in [INPUTS.json](INPUTS.json). The 1539 builder encrypts each draw and exports its prefix root. The published [tie map](TIES.json) has 153 non-singleton classes spanning 529 cells and 651 classes in total.
+
+The tied arm adds letter equivalences between one representative and every other cell in each class to the fully materialized E+P formula. An absent letter literal is false. Positions already sharing an emission require no new constraint. This makes each tied letter follow any known partner. Both arms receive the same original packet, prefix root and nominal known mask. At 360 known letters the prefixes are `34, 36, 42, 35, 48, 43, 41, 41, 40`. At 300 they are `28, 30, 35, 29, 40, 36, 35, 34, 33`, using the same 1539 largest-remainder framing. The unchanged C1 scores the nominal mask in both arms. Report effective known positions separately from the letters supplied directly.
+
+## Stage 0 · Controls
+
+Within 3,600 awake seconds from the recorded start, compare six seven-card tied key and text sets with independent enumeration. Test a contradictory tie, hash the complete ordered native and empty-tie formulas, and reproduce the archived EN-B first certificate. Verify both crib sizes on all four supplied keys and reject a legal wrong row that keeps the 360 nominal reads. For each planted text, check whether legal changes to unused move rows prove key ambiguity at both crib sizes. Re-encrypt full packets independently. Push the plan, hashes, code and controls before the pilot.
+
+## Stages 1–3 · Timed runs
+
+1. Run tied and untied English `en0` at 360 side by side for 600 seconds each. Advance if the tied arm certifies. This also covers the case where both certify and the tied arm has fewer texts. If neither certifies, retry tied once at 1,200 seconds and advance only if it certifies.
+2. At 360, run matched tied and untied arms for 1,200 seconds each on `en0`, `en1`, `fi0`, `fi1`, in that order. Run the tied English `en0` shuffle for 900 seconds. The 1413 shuffle preserves known and tie-implied cells, openings and all cells in the 18 copy windows, including repairs. It shuffles the remaining ciphertext independently within each message and rejects adjacent equal cards.
+3. If the main 360 tied arm makes at least two qualifying reads, run tied only on the same four plants with 300 known letters and 1,200 seconds each.
+
+Use the 1539 E+P controller, CaDiCaL seed 1409, 0.8-second snapshot reserve, 400-distinct-text cap and unchanged scoring. No early tail. A qualifying C1 pick has at least 1,007 of 1,027 correct characters and re-encrypts exactly, as every admitted witness must. A plant pick below this cutoff or any null pick counts as wrong. Seal C1 choices before grading. The primary success rule requires at least three tied reads out of four, more reads than the matched untied arms, zero wrong picks across the main comparison and an evaluable null with C1 abstaining. Track the historical −2.46 four-gram diagnostic separately. Text counts are sized pools, with exact distinct-text counts only when the SAT search exhausts. Since E+P blocks text, even an exhausted singleton text does not prove that only one key can generate it.
+
+Use at most two single-threaded children, 4 GiB RSS per child, a 6 GiB launch floor and a measured 12,600-second awake limit. Reserve 300 seconds for closeout. Drop 300 first, then both arms of the second Finnish plant if needed. Keep the paired arms and the main-stage null. Every child is timed and reaped. Keep the practice inputs, answers, tie map and compact certificate pools under task-owned paths. These opened practice cases measure development performance and carry no owner-gate credit.
+
+## Replay
+
+Use `~/eyeloop/venv/bin/python -B scripts/ct1544_run.py stage0` in a matching checkout with the pinned sources, 1539 assets and archive. For the original run `timed` requires published Stage 0 and uses the recorded awake clock. `cleanup` removes snapshots and temporary output after the receipts are recorded. The four source captures are addressed by hash and came from development cache in lane 3. The source package, alias catalogue and runner pins are listed in [INPUTS.json](INPUTS.json).
