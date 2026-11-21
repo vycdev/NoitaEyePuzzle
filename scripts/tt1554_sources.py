@@ -1,5 +1,6 @@
 """Capture and alias-check public prose for the TIETRIM360 practice cohort."""
 from hashlib import sha256
+from html import unescape
 from pathlib import Path
 from urllib.parse import quote
 from zipfile import ZipFile
@@ -36,11 +37,12 @@ EN = (
      "https://gutenberg.net.au/ebooks13/1305181h.html", ()),
 )
 FI = (
-    ("Hildred", "Fredrika Runeberg", ("Fredrika Tengström",), ()),
+    ("Hildred", "Fredrika Runeberg", ("Fredrika Tengström",), ("Kuvauksia ja unelmia",)),
     ("Halla", "Ina Lange", ("Ina Forstén",), ("Erämaan ja saariston tarinoita", "Från ödemark och skärgård")),
     ("Gunnel", "Pelle Molin", ("Per Johan Molin",), ("Ådalens poesi",)),
-    ("Kuoleva lapsi", "Minna Canth", ("Ulrika Wilhelmina Johnson",), ()),
+    ("Kuoleva lapsi", "Minna Canth", ("Ulrika Wilhelmina Johnson",), ("Lyhyitä kertomuksia",)),
     ("Hirsalassa", "Ina Lange", ("Ina Forstén",), ("Erämaan ja saariston tarinoita", "Från ödemark och skärgård")),
+    ("Juhana Flemingin viimeinen päivä", "Jalmari Finne", ("Adolf Jalmari Finne",), ()),
 )
 
 
@@ -67,7 +69,6 @@ def catalogue_titles():
             if line.startswith(b"<text "):
                 row = dict(ATTRIBUTE.findall(line.decode("utf-8")))
                 if row.get("title"):
-                    from html import unescape
                     items.append(normalize(unescape(row["title"])))
     return normalize(pg.read_text(encoding="utf-8-sig")), items, [
         dict(next(p for p in snapshots if Path(p["path"]).name == path.name), path=str(path))
@@ -84,9 +85,15 @@ def paragraphs(raw, title, author, language):
     header = normalize(content.get_text(" ", strip=True)[:5500])
     if not all(contains(header, phrase) for phrase in (title, author)):
         raise ValueError("Title or author absent from the public edition header")
+    if language == "fi" and content.select_one('a[href*="gutenberg.org/"]'):
+        raise ValueError("Wikisource edition points to a Project Gutenberg source")
     for block in content.select("table, script, style, .reflist, .mw-references-wrap, sup, .ws-noexport"):
         block.decompose()
-    rows = [node.get_text(" ", strip=True) for node in content.select("p")]
+    first_chapter = (next((node for node in content.select("h2, h3, h4, h5")
+                           if re.match(r"^chapter (?:i|1)\b", normalize(node.get_text(" ", strip=True)))), None)
+                     if language == "en" else None)
+    nodes = first_chapter.find_all_next("p") if first_chapter is not None else content.select("p")
+    rows = [node.get_text(" ", strip=True) for node in nodes]
     whole = []
     for row in rows:
         if re.match(r"^(?:Lähde:|This eBook was|Project Gutenberg Australia|End of (?:the|this))", row, re.I):
