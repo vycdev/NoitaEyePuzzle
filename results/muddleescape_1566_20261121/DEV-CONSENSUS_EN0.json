@@ -1,0 +1,316 @@
+{
+  "utc": "2026-11-21T17:03:39.583793+00:00",
+  "awake_seconds": 1651.794,
+  "remaining_seconds": 10948.206,
+  "free_bytes": 129843200000,
+  "status": "GRADED",
+  "seal": {
+    "path": "results/muddleescape_1566_20261121/DEV-CONSENSUS_EN0_SEAL.json",
+    "bytes": 9182,
+    "sha256": "e8be678e96bf98a2f9a56986525a89e73e38f15799fda228e8ea9482fdb34ef7"
+  },
+  "rows": {
+    "baseline": {
+      "full": {
+        "label": "en0",
+        "engine": "E+P",
+        "status": "CAPPED",
+        "timing": {
+          "launched_utc": "2026-11-21T16:43:39.060980+00:00",
+          "budget_seconds": 1200,
+          "free_bytes_before": 129843200000,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/me1566_worker.py",
+            "solve",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en0/full.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en0/root.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/outputs/dev-consensus-en0-baseline.json",
+            "803532.105145333",
+            "802332.905145333",
+            "-",
+            "baseline"
+          ],
+          "wall_seconds": 1200.153293,
+          "awake_seconds": 1200.153396,
+          "cpu_seconds": 1127.109076,
+          "solver_conflicts": 548269,
+          "reaped": true,
+          "watchdog": "time",
+          "peak_rss_bytes": 1963589632,
+          "returncode": -9,
+          "log": {
+            "path": "generated/me1566/outputs/dev-consensus-en0-baseline.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "certificates": 1,
+        "messages_replayed": 9,
+        "first_certificate_seconds": 709.3975114169298,
+        "certificate_file": {
+          "path": "generated/me1566/certificates/dev-consensus-en0-baseline.jsonl",
+          "bytes": 5127,
+          "sha256": "346fd91d531d5a1ce2ace1587c90109eaa66bf462113dd90a6a68fec19f2be66"
+        },
+        "solver_snapshot": {
+          "path": "generated/me1566/outputs/dev-consensus-en0-baseline.json",
+          "bytes": 35891,
+          "sha256": "594bb64083097246c92fb24e97fe56d0d25675a7dc7cbee35ef4a30ccec4be0c"
+        },
+        "readable_pool": 0,
+        "C1_rule": "abstain",
+        "C1_pick_sha256": null,
+        "first_certificate_cpu_seconds": 650.882366,
+        "continuation_trace": [],
+        "initial_cnf": {
+          "variables": 557432,
+          "clauses": 4346785,
+          "literals": 12900258
+        },
+        "C1_pick": null,
+        "best_correct": 856,
+        "C1_correct": null,
+        "evaluable": true,
+        "hit": false,
+        "wrong_pick": false,
+        "exact_planted_text_in_pool": false,
+        "certified_equivalent": false,
+        "null_silent": null
+      },
+      "common_cpu": {
+        "label": "en0",
+        "engine": "E+P",
+        "status": "CAPPED",
+        "timing": {
+          "launched_utc": "2026-11-21T16:43:39.060980+00:00",
+          "budget_seconds": 1200,
+          "free_bytes_before": 129843200000,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/me1566_worker.py",
+            "solve",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en0/full.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en0/root.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/outputs/dev-consensus-en0-baseline.json",
+            "803532.105145333",
+            "802332.905145333",
+            "-",
+            "baseline"
+          ],
+          "wall_seconds": 1200.153293,
+          "awake_seconds": 1200.153396,
+          "cpu_seconds": 1127.109076,
+          "solver_conflicts": 548269,
+          "reaped": true,
+          "watchdog": "time",
+          "peak_rss_bytes": 1963589632,
+          "returncode": -9,
+          "log": {
+            "path": "generated/me1566/outputs/dev-consensus-en0-baseline.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "certificates": 1,
+        "messages_replayed": 9,
+        "first_certificate_seconds": 709.3975114169298,
+        "certificate_file": {
+          "path": "generated/me1566/certificates/dev-consensus-en0-baseline.jsonl",
+          "bytes": 5127,
+          "sha256": "346fd91d531d5a1ce2ace1587c90109eaa66bf462113dd90a6a68fec19f2be66"
+        },
+        "solver_snapshot": {
+          "path": "generated/me1566/outputs/dev-consensus-en0-baseline.json",
+          "bytes": 35891,
+          "sha256": "594bb64083097246c92fb24e97fe56d0d25675a7dc7cbee35ef4a30ccec4be0c"
+        },
+        "readable_pool": 0,
+        "C1_rule": "abstain",
+        "C1_pick_sha256": null,
+        "first_certificate_cpu_seconds": 650.882366,
+        "continuation_trace": [],
+        "initial_cnf": {
+          "variables": 557432,
+          "clauses": 4346785,
+          "literals": 12900258
+        },
+        "C1_pick": null,
+        "common_cpu_seconds": 1127.058352,
+        "best_correct": 856,
+        "C1_correct": null,
+        "evaluable": true,
+        "hit": false,
+        "wrong_pick": false,
+        "exact_planted_text_in_pool": false,
+        "certified_equivalent": false,
+        "null_silent": null
+      }
+    },
+    "consensus": {
+      "full": {
+        "label": "en0",
+        "engine": "E+P",
+        "status": "CAPPED",
+        "timing": {
+          "launched_utc": "2026-11-21T16:43:39.071980+00:00",
+          "budget_seconds": 1200,
+          "free_bytes_before": 129843200000,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/me1566_worker.py",
+            "solve",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en0/full.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en0/root.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/outputs/dev-consensus-en0-consensus.json",
+            "803532.116142708",
+            "802332.916142708",
+            "-",
+            "consensus"
+          ],
+          "wall_seconds": 1199.832078,
+          "awake_seconds": 1199.832341,
+          "cpu_seconds": 1127.058352,
+          "solver_conflicts": 553340,
+          "reaped": true,
+          "watchdog": null,
+          "peak_rss_bytes": 2008563712,
+          "returncode": 0,
+          "log": {
+            "path": "generated/me1566/outputs/dev-consensus-en0-consensus.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "certificates": 2,
+        "messages_replayed": 18,
+        "first_certificate_seconds": 708.9864002499962,
+        "certificate_file": {
+          "path": "generated/me1566/certificates/dev-consensus-en0-consensus.jsonl",
+          "bytes": 10282,
+          "sha256": "118ac4f993f55587d97b1581c6aa2d8a222805d5408e13df56453c3f719e6e14"
+        },
+        "solver_snapshot": {
+          "path": "generated/me1566/outputs/dev-consensus-en0-consensus.json",
+          "bytes": 66119,
+          "sha256": "5014a3b026d151c3adf78a6af22ce0bd431bca4a87bcc1bd510fc463e8a71016"
+        },
+        "readable_pool": 0,
+        "C1_rule": "abstain",
+        "C1_pick_sha256": null,
+        "first_certificate_cpu_seconds": 650.67873,
+        "continuation_trace": [
+          {
+            "kind": "consensus",
+            "sites": 352,
+            "outcome": "pulse_cap",
+            "calls": 256
+          },
+          {
+            "kind": "consensus",
+            "sites": 320,
+            "outcome": "active"
+          }
+        ],
+        "initial_cnf": {
+          "variables": 557432,
+          "clauses": 4346785,
+          "literals": 12900258
+        },
+        "C1_pick": null,
+        "best_correct": 856,
+        "C1_correct": null,
+        "evaluable": true,
+        "hit": false,
+        "wrong_pick": false,
+        "exact_planted_text_in_pool": false,
+        "certified_equivalent": false,
+        "null_silent": null
+      },
+      "common_cpu": {
+        "label": "en0",
+        "engine": "E+P",
+        "status": "CAPPED",
+        "timing": {
+          "launched_utc": "2026-11-21T16:43:39.071980+00:00",
+          "budget_seconds": 1200,
+          "free_bytes_before": 129843200000,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/me1566_worker.py",
+            "solve",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en0/full.txt",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en0/root.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/outputs/dev-consensus-en0-consensus.json",
+            "803532.116142708",
+            "802332.916142708",
+            "-",
+            "consensus"
+          ],
+          "wall_seconds": 1199.832078,
+          "awake_seconds": 1199.832341,
+          "cpu_seconds": 1127.058352,
+          "solver_conflicts": 553340,
+          "reaped": true,
+          "watchdog": null,
+          "peak_rss_bytes": 2008563712,
+          "returncode": 0,
+          "log": {
+            "path": "generated/me1566/outputs/dev-consensus-en0-consensus.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "certificates": 2,
+        "messages_replayed": 18,
+        "first_certificate_seconds": 708.9864002499962,
+        "certificate_file": {
+          "path": "generated/me1566/certificates/dev-consensus-en0-consensus.jsonl",
+          "bytes": 10282,
+          "sha256": "118ac4f993f55587d97b1581c6aa2d8a222805d5408e13df56453c3f719e6e14"
+        },
+        "solver_snapshot": {
+          "path": "generated/me1566/outputs/dev-consensus-en0-consensus.json",
+          "bytes": 66119,
+          "sha256": "5014a3b026d151c3adf78a6af22ce0bd431bca4a87bcc1bd510fc463e8a71016"
+        },
+        "readable_pool": 0,
+        "C1_rule": "abstain",
+        "C1_pick_sha256": null,
+        "first_certificate_cpu_seconds": 650.67873,
+        "continuation_trace": [
+          {
+            "kind": "consensus",
+            "sites": 352,
+            "outcome": "pulse_cap",
+            "calls": 256
+          },
+          {
+            "kind": "consensus",
+            "sites": 320,
+            "outcome": "active"
+          }
+        ],
+        "initial_cnf": {
+          "variables": 557432,
+          "clauses": 4346785,
+          "literals": 12900258
+        },
+        "C1_pick": null,
+        "common_cpu_seconds": 1127.058352,
+        "best_correct": 856,
+        "C1_correct": null,
+        "evaluable": true,
+        "hit": false,
+        "wrong_pick": false,
+        "exact_planted_text_in_pool": false,
+        "certified_equivalent": false,
+        "null_silent": null
+      }
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "baseline": {
+    "full": {
+      "label": "en1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "launched_utc": "2026-11-21T17:43:41.033823+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 125337600000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/me1566_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en1/full.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en1/root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/outputs/dev-phase-en1-baseline.json",
+          "807134.0619005",
+          "805934.8619005",
+          "-",
+          "baseline"
+        ],
+        "wall_seconds": 1200.273582,
+        "awake_seconds": 1200.273671,
+        "cpu_seconds": 1007.862618,
+        "solver_conflicts": 360958,
+        "reaped": true,
+        "watchdog": "time",
+        "peak_rss_bytes": 1539883008,
+        "returncode": -9,
+        "log": {
+          "path": "generated/me1566/outputs/dev-phase-en1-baseline.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 3,
+      "messages_replayed": 27,
+      "first_certificate_seconds": 478.0465254159644,
+      "certificate_file": {
+        "path": "generated/me1566/certificates/dev-phase-en1-baseline.jsonl",
+        "bytes": 15308,
+        "sha256": "ad88eebe3f783cb7194a46b40531270db568c8adab85cc71cbc5856290b16b56"
+      },
+      "solver_snapshot": {
+        "path": "generated/me1566/outputs/dev-phase-en1-baseline.json",
+        "bytes": 96393,
+        "sha256": "e96a78d77eeda2fcd41bf0f84bac24d1adfecb9aa8d479b052d0ca7f9f725246"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "first_certificate_cpu_seconds": 366.194302,
+      "continuation_trace": [],
+      "initial_cnf": {
+        "variables": 534079,
+        "clauses": 4124741,
+        "literals": 12196879
+      },
+      "C1_pick": null
+    },
+    "common_cpu": {
+      "label": "en1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "launched_utc": "2026-11-21T17:43:41.033823+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 125337600000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/me1566_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en1/full.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en1/root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/outputs/dev-phase-en1-baseline.json",
+          "807134.0619005",
+          "805934.8619005",
+          "-",
+          "baseline"
+        ],
+        "wall_seconds": 1200.273582,
+        "awake_seconds": 1200.273671,
+        "cpu_seconds": 1007.862618,
+        "solver_conflicts": 360958,
+        "reaped": true,
+        "watchdog": "time",
+        "peak_rss_bytes": 1539883008,
+        "returncode": -9,
+        "log": {
+          "path": "generated/me1566/outputs/dev-phase-en1-baseline.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 3,
+      "messages_replayed": 27,
+      "first_certificate_seconds": 478.0465254159644,
+      "certificate_file": {
+        "path": "generated/me1566/certificates/dev-phase-en1-baseline.jsonl",
+        "bytes": 15308,
+        "sha256": "ad88eebe3f783cb7194a46b40531270db568c8adab85cc71cbc5856290b16b56"
+      },
+      "solver_snapshot": {
+        "path": "generated/me1566/outputs/dev-phase-en1-baseline.json",
+        "bytes": 96393,
+        "sha256": "e96a78d77eeda2fcd41bf0f84bac24d1adfecb9aa8d479b052d0ca7f9f725246"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "first_certificate_cpu_seconds": 366.194302,
+      "continuation_trace": [],
+      "initial_cnf": {
+        "variables": 534079,
+        "clauses": 4124741,
+        "literals": 12196879
+      },
+      "C1_pick": null,
+      "common_cpu_seconds": 1007.06854
+    }
+  },
+  "phase": {
+    "full": {
+      "label": "en1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "launched_utc": "2026-11-21T17:43:41.054340+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 125337600000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/me1566_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en1/full.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en1/root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/outputs/dev-phase-en1-phase.json",
+          "807134.0824041249",
+          "805934.882404125",
+          "-",
+          "phase"
+        ],
+        "wall_seconds": 1199.919778,
+        "awake_seconds": 1199.920019,
+        "cpu_seconds": 1007.06854,
+        "solver_conflicts": 350382,
+        "reaped": true,
+        "watchdog": null,
+        "peak_rss_bytes": 1532674048,
+        "returncode": 0,
+        "log": {
+          "path": "generated/me1566/outputs/dev-phase-en1-phase.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 16,
+      "messages_replayed": 144,
+      "first_certificate_seconds": 477.6805658329977,
+      "certificate_file": {
+        "path": "generated/me1566/certificates/dev-phase-en1-phase.jsonl",
+        "bytes": 81639,
+        "sha256": "1b57f8083719ecc45ab1df81137fe97bf3bf6674c8f334b6d765861323fe2b96"
+      },
+      "solver_snapshot": {
+        "path": "generated/me1566/outputs/dev-phase-en1-phase.json",
+        "bytes": 486326,
+        "sha256": "8d8d545d9af97306f4f0b77ba6760b7d16a845d82e13589e7d9b052ac25dbb7c"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "first_certificate_cpu_seconds": 365.944198,
+      "continuation_trace": [
+        {
+          "kind": "phase",
+          "phase_variables": 18819,
+          "cpu_at_update": 365.911307
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17658,
+          "cpu_at_update": 411.92879
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17982,
+          "cpu_at_update": 429.997885
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17766,
+          "cpu_at_update": 488.884652
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17820,
+          "cpu_at_update": 489.194689
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17739,
+          "cpu_at_update": 516.597093
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17712,
+          "cpu_at_update": 516.922594
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17766,
+          "cpu_at_update": 517.208683
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17847,
+          "cpu_at_update": 531.863677
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17793,
+          "cpu_at_update": 548.893949
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17901,
+          "cpu_at_update": 601.431729
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 18036,
+          "cpu_at_update": 708.417641
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17631,
+          "cpu_at_update": 727.742497
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17712,
+          "cpu_at_update": 728.042693
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17685,
+          "cpu_at_update": 782.036611
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17658,
+          "cpu_at_update": 867.894611
+        }
+      ],
+      "initial_cnf": {
+        "variables": 534079,
+        "clauses": 4124741,
+        "literals": 12196879
+      },
+      "C1_pick": null
+    },
+    "common_cpu": {
+      "label": "en1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "launched_utc": "2026-11-21T17:43:41.054340+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 125337600000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/me1566_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en1/full.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/inputs/en1/root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/me1566/outputs/dev-phase-en1-phase.json",
+          "807134.0824041249",
+          "805934.882404125",
+          "-",
+          "phase"
+        ],
+        "wall_seconds": 1199.919778,
+        "awake_seconds": 1199.920019,
+        "cpu_seconds": 1007.06854,
+        "solver_conflicts": 350382,
+        "reaped": true,
+        "watchdog": null,
+        "peak_rss_bytes": 1532674048,
+        "returncode": 0,
+        "log": {
+          "path": "generated/me1566/outputs/dev-phase-en1-phase.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 16,
+      "messages_replayed": 144,
+      "first_certificate_seconds": 477.6805658329977,
+      "certificate_file": {
+        "path": "generated/me1566/certificates/dev-phase-en1-phase.jsonl",
+        "bytes": 81639,
+        "sha256": "1b57f8083719ecc45ab1df81137fe97bf3bf6674c8f334b6d765861323fe2b96"
+      },
+      "solver_snapshot": {
+        "path": "generated/me1566/outputs/dev-phase-en1-phase.json",
+        "bytes": 486326,
+        "sha256": "8d8d545d9af97306f4f0b77ba6760b7d16a845d82e13589e7d9b052ac25dbb7c"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "first_certificate_cpu_seconds": 365.944198,
+      "continuation_trace": [
+        {
+          "kind": "phase",
+          "phase_variables": 18819,
+          "cpu_at_update": 365.911307
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17658,
+          "cpu_at_update": 411.92879
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17982,
+          "cpu_at_update": 429.997885
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17766,
+          "cpu_at_update": 488.884652
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17820,
+          "cpu_at_update": 489.194689
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17739,
+          "cpu_at_update": 516.597093
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17712,
+          "cpu_at_update": 516.922594
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17766,
+          "cpu_at_update": 517.208683
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17847,
+          "cpu_at_update": 531.863677
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17793,
+          "cpu_at_update": 548.893949
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17901,
+          "cpu_at_update": 601.431729
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 18036,
+          "cpu_at_update": 708.417641
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17631,
+          "cpu_at_update": 727.742497
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17712,
+          "cpu_at_update": 728.042693
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17685,
+          "cpu_at_update": 782.036611
+        },
+        {
+          "kind": "phase",
+          "phase_variables": 17658,
+          "cpu_at_update": 867.894611
+        }
+      ],
+      "initial_cnf": {
+        "variables": 534079,
+        "clauses": 4124741,
+        "literals": 12196879
+      },
+      "C1_pick": null,
+      "common_cpu_seconds": 1007.06854
+    }
+  }
+}

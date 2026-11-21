@@ -1,0 +1,497 @@
+{
+  "utc": "2026-11-21T16:40:43.875139+00:00",
+  "awake_seconds": 276.095,
+  "remaining_seconds": 12323.905,
+  "free_bytes": 129843200000,
+  "status": "PASS",
+  "cases": {
+    "en0": {
+      "planted_key": "SAT",
+      "exact_messages": 9,
+      "solver_conflicts": 702,
+      "formula": {
+        "ordered_clauses_sha256": "0473942fb22d9dc189d2247b67582d21a251dbed9188a10ae74658480ff30089",
+        "counts": {
+          "variables": 557432,
+          "clauses": 4346785,
+          "literals": 12900258
+        },
+        "phases_sha256": "b70835dfef668512dd35e10421c1b6dc46790408007acf259bc1791db59b70f2",
+        "families": {
+          "key_and_root": {
+            "variables": 61004,
+            "clauses": 156156,
+            "literals": 395345
+          },
+          "prefix_deck": {
+            "variables": 26594,
+            "clauses": 13771,
+            "literals": 68842
+          },
+          "prefix_transport": {
+            "variables": 31325,
+            "clauses": 544565,
+            "literals": 1721593
+          },
+          "move_factorization": {
+            "variables": 14248,
+            "clauses": 213682,
+            "literals": 526178
+          },
+          "suffix_transport": {
+            "variables": 216070,
+            "clauses": 2021090,
+            "literals": 6467250
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148461,
+            "literals": 314347
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1175104,
+            "literals": 3214336
+          },
+          "w4r_prefix_links": {
+            "clauses": 73956,
+            "literals": 192367,
+            "variables": 8882
+          }
+        },
+        "topology": {
+          "prefix_decks": 199,
+          "prefix_states": 213,
+          "prefix_links": 198,
+          "compact_swap_links": 886,
+          "compact_direct_links": 9,
+          "emissions": 918,
+          "suffix_links": 697,
+          "mux_routes": 688,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 660,
+          "w4r_two_step_anchors": 28
+        }
+      },
+      "frozen_entry_digest_matches": true,
+      "archive_inventory_matches": true,
+      "archive_saved_ordered_hash": null
+    },
+    "en1": {
+      "planted_key": "SAT",
+      "exact_messages": 9,
+      "solver_conflicts": 854,
+      "formula": {
+        "ordered_clauses_sha256": "977e87f28c4985961a79ea21a4c58c1c3f325986757080c8dd08e72e8ef894bd",
+        "counts": {
+          "variables": 534079,
+          "clauses": 4124741,
+          "literals": 12196879
+        },
+        "phases_sha256": "fc7996858e9000c34e69ae9958c7cbbfb73758a949ac1bcca6fd942b761792ef",
+        "families": {
+          "key_and_root": {
+            "variables": 57530,
+            "clauses": 147153,
+            "literals": 372616
+          },
+          "prefix_deck": {
+            "variables": 20010,
+            "clauses": 13123,
+            "literals": 65584
+          },
+          "prefix_transport": {
+            "variables": 21095,
+            "clauses": 377072,
+            "literals": 1185758
+          },
+          "move_factorization": {
+            "variables": 13677,
+            "clauses": 203442,
+            "literals": 501739
+          },
+          "emissions": {
+            "variables": 36941,
+            "clauses": 148453,
+            "literals": 314314
+          },
+          "suffix_transport": {
+            "variables": 214210,
+            "clauses": 2003615,
+            "literals": 6411245
+          },
+          "suffix_route": {
+            "variables": 162368,
+            "clauses": 1161344,
+            "literals": 3159296
+          },
+          "w4r_prefix_links": {
+            "clauses": 70531,
+            "literals": 186311,
+            "variables": 8248
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 8,
+            "literals": 16
+          }
+        },
+        "topology": {
+          "prefix_decks": 152,
+          "prefix_states": 213,
+          "prefix_links": 151,
+          "compact_swap_links": 818,
+          "compact_direct_links": 24,
+          "emissions": 918,
+          "collapsed_suffix_links": 6,
+          "mux_routes": 688,
+          "suffix_links": 691,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 221,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 628,
+          "w4r_two_step_anchors": 27
+        }
+      },
+      "frozen_entry_digest_matches": true,
+      "archive_inventory_matches": true,
+      "archive_saved_ordered_hash": null
+    }
+  },
+  "toys": {
+    "cards": 7,
+    "seed": 1544007,
+    "cases": [
+      {
+        "legal_keys": 80,
+        "legal_texts": 4,
+        "arms": {
+          "baseline": {
+            "texts": 4,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 4,
+            "updates": 2,
+            "escape_certificates": 2,
+            "fallback": 0
+          },
+          "phase": {
+            "texts": 4,
+            "updates": 4,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 20,
+        "legal_texts": 4,
+        "arms": {
+          "baseline": {
+            "texts": 4,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 4,
+            "updates": 1,
+            "escape_certificates": 1,
+            "fallback": 0
+          },
+          "phase": {
+            "texts": 4,
+            "updates": 4,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 10,
+        "legal_texts": 3,
+        "arms": {
+          "baseline": {
+            "texts": 3,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 3,
+            "updates": 2,
+            "escape_certificates": 2,
+            "fallback": 0
+          },
+          "phase": {
+            "texts": 3,
+            "updates": 3,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 9,
+        "legal_texts": 2,
+        "arms": {
+          "baseline": {
+            "texts": 2,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 2,
+            "updates": 2,
+            "escape_certificates": 1,
+            "fallback": 1
+          },
+          "phase": {
+            "texts": 2,
+            "updates": 2,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 16,
+        "legal_texts": 3,
+        "arms": {
+          "baseline": {
+            "texts": 3,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 3,
+            "updates": 2,
+            "escape_certificates": 2,
+            "fallback": 0
+          },
+          "phase": {
+            "texts": 3,
+            "updates": 3,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 20,
+        "legal_texts": 1,
+        "arms": {
+          "baseline": {
+            "texts": 1,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 1,
+            "updates": 1,
+            "escape_certificates": 0,
+            "fallback": 1
+          },
+          "phase": {
+            "texts": 1,
+            "updates": 1,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 44,
+        "legal_texts": 4,
+        "arms": {
+          "baseline": {
+            "texts": 4,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 4,
+            "updates": 2,
+            "escape_certificates": 2,
+            "fallback": 0
+          },
+          "phase": {
+            "texts": 4,
+            "updates": 4,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 50,
+        "legal_texts": 4,
+        "arms": {
+          "baseline": {
+            "texts": 4,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 4,
+            "updates": 2,
+            "escape_certificates": 2,
+            "fallback": 0
+          },
+          "phase": {
+            "texts": 4,
+            "updates": 4,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 26,
+        "legal_texts": 4,
+        "arms": {
+          "baseline": {
+            "texts": 4,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 4,
+            "updates": 2,
+            "escape_certificates": 2,
+            "fallback": 0
+          },
+          "phase": {
+            "texts": 4,
+            "updates": 4,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "legal_keys": 12,
+        "legal_texts": 2,
+        "arms": {
+          "baseline": {
+            "texts": 2,
+            "updates": 0,
+            "escape_certificates": 0,
+            "fallback": 0
+          },
+          "consensus": {
+            "texts": 2,
+            "updates": 2,
+            "escape_certificates": 1,
+            "fallback": 1
+          },
+          "phase": {
+            "texts": 2,
+            "updates": 2,
+            "escape_certificates": 0,
+            "fallback": 0
+          }
+        }
+      }
+    ]
+  },
+  "timings": {
+    "en0-preflight": {
+      "launched_utc": "2026-11-21T16:39:43.506092+00:00",
+      "budget_seconds": 240,
+      "free_bytes_before": 129843200000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/me1566_worker.py",
+        "keyed",
+        "generated/me1566/inputs/en0/full.txt",
+        "generated/me1566/inputs/en0/root.json",
+        "generated/me1566/answers/en0.json",
+        "generated/me1566/archive/en0.json",
+        "generated/me1566/archive/en0-keyed.json",
+        "generated/me1566/outputs/en0-preflight.json"
+      ],
+      "wall_seconds": 53.453227,
+      "awake_seconds": 53.453327,
+      "cpu_seconds": 51.334163000000004,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 1531019264,
+      "returncode": 0,
+      "log": {
+        "path": "generated/me1566/outputs/en0-preflight.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "en1-preflight": {
+      "launched_utc": "2026-11-21T16:39:43.512062+00:00",
+      "budget_seconds": 240,
+      "free_bytes_before": 129843200000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/me1566_worker.py",
+        "keyed",
+        "generated/me1566/inputs/en1/full.txt",
+        "generated/me1566/inputs/en1/root.json",
+        "generated/me1566/answers/en1.json",
+        "generated/me1566/archive/en1.json",
+        "generated/me1566/archive/en1-keyed.json",
+        "generated/me1566/outputs/en1-preflight.json"
+      ],
+      "wall_seconds": 54.330244,
+      "awake_seconds": 54.330508,
+      "cpu_seconds": 52.160329000000004,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 1345716224,
+      "returncode": 0,
+      "log": {
+        "path": "generated/me1566/outputs/en1-preflight.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "toy": {
+      "launched_utc": "2026-11-21T16:40:37.844437+00:00",
+      "budget_seconds": 120,
+      "free_bytes_before": 129843200000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/me1566_worker.py",
+        "toys",
+        "generated/me1566/outputs/toy.json"
+      ],
+      "wall_seconds": 6.027243,
+      "awake_seconds": 6.027309,
+      "cpu_seconds": 5.810367,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 123650048,
+      "returncode": 0,
+      "log": {
+        "path": "generated/me1566/outputs/toy.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

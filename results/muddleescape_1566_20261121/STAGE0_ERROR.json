@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-21T16:39:26.204668+00:00",
+  "awake_seconds": 198.424,
+  "remaining_seconds": 12401.576,
+  "free_bytes": 129843200000,
+  "status": "STOP",
+  "error": "RuntimeError('en0-preflight: 1\\nTraceback (most recent call last):\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/me1566_worker.py\", line 163, in <module>\\n    {\"keyed\": keyed, \"toys\": toys, \"solve\": solve}[action](*args)\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/me1566_worker.py\", line 57, in keyed\\n    frozen.solve(packet, root, out, 0, 0, None)\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/ct1544_worker.py\", line 62, in solve\\n    eager.solve(load_case(packet), read(root), Path(output), stop, limit, started, invoked, ARM)\\n                ^^^^^^^^^^^^^^^^^\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/me1566_worker.py\", line 25, in local_case\\n    case = frozen.load_case(path)\\n           ^^^^^^^^^^^^^^^^^^^^^^\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/me1566_worker.py\", line 25, in local_case\\n    case = frozen.load_case(path)\\n           ^^^^^^^^^^^^^^^^^^^^^^\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/me1566_worker.py\", line 25, in local_case\\n    case = frozen.load_case(path)\\n           ^^^^^^^^^^^^^^^^^^^^^^\\n  [Previous line repeated 994 more times]\\nRecursionError: maximum recursion depth exceeded\\n')"
+}
