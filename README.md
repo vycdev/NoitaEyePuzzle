@@ -1,5 +1,7 @@
 # Noita Eye Messages
 
+**EYEGATE360, step 1547.** At 360 supplied letters, two of four sealed practice plants recovered exactly. C1 made zero wrong picks, and all four shuffles stayed silent. [Report](notes/EYEGATE360_20261121.md)
+
 **COPYTIE29, step 1544.** At 360 letters the tied arm read 3/4 and the untied arm read 1/4. Key ambiguity remained on all four plants. [Report](notes/COPYTIE29_20261121.md)
 
 **MISSTRACE29, step 1529.** Neither English miss repeated a certificate through 40% oracle pins. Both misses had higher move disagreement rates than the hits at 10,000 conflicts. The first phase hint and unhinted comparator both returned zero certificates at 391 known letters. [Report](notes/MISSTRACE29_20261120.md)

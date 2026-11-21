@@ -1,3 +1,92 @@
+## Daily summary — November 21, 2026, step 1547
+
+We tested four new English and Finnish practice puzzles with 360 letters supplied in each.
+The repeated passages gave the program twenty additional letter positions per puzzle.
+It read two puzzles exactly, falling short of the three needed to pass.
+The program made no wrong picks and chose no answers for the four shuffled puzzles.
+The next test will try a smaller set of repeat clues on the two puzzles that yielded no candidates.
+
+## Step 1547 · EYEGATE360
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1547-PREFLIGHT | Check a replayed archive certificate, four supplied keys and wrong rows before opening a fresh search. | PASS. Six exact toy sets, nine archived replays, four SAT keys and four UNSAT wrong rows. In FI0, 82,700 one-row alternatives for used letters all conflicted with the supplied opening. |
+| 1547-GATE | Test tied E+P with unchanged C1 on four sealed bilingual practice plants and four matched shuffles. | FAIL. Two exact 1,027-character reads, two empty pools, zero wrong picks and four silent shuffles. |
+| 1547-300 | Use the same frozen tied solver on the opened plants at 300 supplied letters. | 2/4 exact, with first certificates at 224.11 and 83.86 seconds. Zero wrong picks. |
+
+| Law | Readers | Cards | Geometry | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Floor supplied | 29 | Eye-geometry copies tied | 360 supplied, 380 effective | 1,500 s per plant | Sealed fresh FAIL 2/4 exact, zero wrong, four silent shuffles. |
+
+[Report](EYEGATE360_20261121.md) · [Receipts](../results/eyegate360_1547_20261121/replacement/)
+
+## Step 1542 · GATE391BUILD
+
+Four new English and Finnish puzzle cases and their matched shuffles are sealed for a later test. The opened Finnish rehearsal recovered 1,025 of 1,027 letters, and restarting the job preserved the finished work.
+
+| Idea | Expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- |
+| 1542-GATE / Tier 1 | A 4,200-second E+P budget may raise fresh 391-letter recovery to at least three of four roots. | Freeze two English and two Finnish L1249 roots and four matched shuffles with the owner’s 98% and exact-replay rule. | UNCLEAR · Four seals and four preflights passed. The fresh gate is staged for after LONG31. [Report](GATE391_20261121.md) |
+| 1542-RESUME / Tier 1 | The long-job wrapper should preserve completed cells and restart an interrupted cell cleanly. | Rehearse on opened FI0 and a matched EN1 shuffle, interrupt the shuffle and grade after resume. | UNCLEAR · Opened C1 1,025/1,027 at 52.7 seconds to first certificate, nine replays exact, one silent shuffle, six finished artifacts unchanged. [Receipt](../results/gate391_1542_20261121/STAGE3.json) |
+
+## Step 1543 · RANDDEC29
+
+Both 300-second starts used the original variable numbers and phase hints, and neither found a certificate on the known Finnish hit. The frozen stopping rule held both English speed tests, the two Finnish misses and the suffix shuffle.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-21 | 1543 | 1 | Validate native random decisions on seven-card toys and matched 400 EN1 calls. | Six seeds matched all ten brute-force key and text sets. Both final probes made random decisions in 16/16 calls and diverged from the plain run and each other at call 1. All 705 signed hints, five supplied keys, one wrong-row rejection and the archived nine-message replay passed. | Stage 0 finished at 595.0 awake s. | [Preflight](../results/randdec29_1543_20261121/DIVERSIFIER.json) |
+| 2026-11-21 | 1543 | 1 | Retain the opened 360 P1 hit before timing the 29-card English walls and Finnish misses. | UNCLEAR for transfer. P1 no-loss failed. Both pools had zero certificates, C1 abstained, and wrong picks were zero. Native E+P first certified at 114.1 s and C1 read all 1,027 letters. English speed and shuffle silence remain unevaluated. | Two concurrent 300-awake-second starts, one thread each. | [Report](RANDDEC29_20261121.md) |
+
+| Solver | Law and readers | Cards | Known letters | Budget | Tracked result |
+| --- | --- | ---: | ---: | --- | --- |
+| E+P with seeded random decisions and C1 | L1249, supplied floor | 29 | 360/1,027 | Two 300 s starts | P1 no-loss failed, 0 certificates, 0 C1 picks, 0 wrong picks. |
+
+## Step 1545 · FASTEP29
+
+CaDiCaL search consumed 95.76% of the native 400 EN1 profile, and the rebuild reproduced readable synthetic English and Finnish. The same 400 EN1 certificate arrived 1.49× faster after correcting for the measured load, below the 2× target.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-21 | 1545 | 1 | Profile the frozen native 400 EN1 search and measure a controller-free reference on the same ordered formula. | Search 572.17 s, setup 19.60 s, controller and C1 3.55 s, process and transfer 2.19 s. The raw call cadence matched 200 calls at 469 conflicts/s. Five supplied keys were SAT and the prefix-preserving wrong row was UNSAT. | 600 s native profile and 200 raw matched calls. | [Profile](../results/fastep29_1545_20261121/PROFILE.json) |
+| 2026-11-21 | 1545 | 1 | Compare a trace-preserving compiler rebuild against native E+P on opened synthetic roots. | Same first witnesses on all three roots, 1,278 matched P1 calls, 1,371 matched 400 EN1 calls, and 10/10 brute-force toys. First certificate native/rebuild times were 79.13/80.16 s on P1, 2,892.33/1,230.91 s on 400 EN1 and 3,664.84/1,808.95 s on 1528 EN1. C1 read 1,027/1,027 in all four runs with zero wrong picks. The 400 EN1 load-adjusted 1.49× missed 2×. | L1249, supplied floor readers, 29 cards. Two 600 s caps at 360 known, 2,900 s at 400 known and 3,700 s at 391 known. | [Report](FASTEP29_20261121.md) |
+
+## Step 1546 · LONG31GRADE
+
+Readable English practice text appeared at 1,026 of 1,027 letters with exact re-encryption. Only two of four 31-card practice plants passed, so this result leaves the 31-card line at rest.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-21 | 1546 | 1 | Grade the frozen L1249 floor-reader LONG31 panel with C1 and physical replay to see whether nine hours per unresolved 31-card plant raises recovery to three of four. | DEV FAIL 2/4. 31 EN1 1,026 and archived FI1 1,024 of 1,027, both 9/9 exact with certified equivalent residuals. EN0 abstained with one certificate, FI0 capped with zero. Zero wrong picks, evaluable UNSAT shuffle, and seven uncapped growth ratios with median 3.60× and range 1.04–18.45×. | 9 h per unresolved 31-card plant, 4 h per 29/30-card comparison, 6 h for the shuffle, and 400 texts per cell. Grading only in step 1546. | [Report](LONG31GRADE_20261121.md) |
+
+| Law | Readers | Cards | Known | Budget | Tracked-number result |
+| --- | --- | ---: | ---: | --- | --- |
+| L1249 | Supplied floor | 31 | 7/16 | 9 h per root | Development FAIL 2/4 with zero wrong picks and a silent matched shuffle. EN1 and archived FI1 passed exact nine-message replay and the 98% equivalence rule. |
+
+## Step 1548 · DECKLINK29
+
+Copy-start deck links reduced the number of practice sets read at 300 supplied letters from two to zero. Both versions abstained on the 360-letter Finnish check, the linked shuffle was unsatisfiable, and thinning the links produced no reads.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1548-CLAUSES | Encode ciphertext-derived copy-entrance maps on the existing E+P deck bits and compare root propagation. | PASS. Six exact toy sets, equal empty-link hash, eight planted-key checks, wrong row UNSAT and archived nine-message replay. The maps covered 3–22 of 29 glyphs per clean run. Root fixes increased by 10, 185, 0 and 19 at 300. |
+| 1548-PAIRED | Add all copy-start links to the 1544 tied solver and look for more C1 reads in paired 1,200-second runs. | NOTHING. At 300, tied 2/4 and linked 0/4. FI0 at 360 read 0/1 in each arm. Zero wrong picks and linked shuffle UNSAT in 374.62 seconds. Three endpoints used the last valid pre-cap snapshot. |
+| 1548-THIN | Keep 36% of each observed glyph map to test sensitivity to smaller copy domains. | NOTHING. Thinned 0/2 on EN1 and FI0 at 300, matching the full linked and tied counts on those cases. Thinned FI0 reached 981/1,027 and C1 abstained. |
+
+[Report](DECKLINK29_20261121.md) · [Receipts](../results/decklink29_1548_20261121/)
+
+## Step 1549 · TIECORE360
+
+The 1310 core retains all 20 extra fixed positions from the full map at 360 known letters while removing 152 pairwise ties. In the opened practice comparison, the core read 3/4 tested plants, the full map previously read 3/4, and the untied arm read 1/4.
+
+| Law | Readers | Cards | Geometry | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Eye-geometry copies with core ties only | 360 dev | 1,200 s per plant, 900 s shuffle | KEEPS. 3/4 core reads, 0 wrong picks, shuffle UNSAT with 0 certificates. Full 3/4, untied 1/4. [Report](TIECORE360_20261121.md) |
+
+Proposed EYE_FACTS line
+
+TIECORE360 found 641 branch-robust pairwise ties in 724 classes for Eye-geometry practice, fixing 380 root positions at 360 supplied letters. With identical E+P and C1 the core gave 3/4 reads, 0 wrong picks and shuffle UNSAT with 0 certificates, versus 3/4 full-tied and 1/4 untied (KEEPS). [Step 1549 report](TIECORE360_20261121.md)
+
 ## Daily summary — November 21, 2026, step 1544
 
 We used repeated passages to give the puzzle program extra clues in four practice sets.

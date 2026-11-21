@@ -1,0 +1,91 @@
+{
+  "utc": "2026-11-21T09:24:38.108319+00:00",
+  "awake_seconds": 10538.06,
+  "remaining_seconds": 3861.94,
+  "free_bytes": 146227200000,
+  "status": "DEVELOPMENT",
+  "reads": 2,
+  "wrong_picks": 0,
+  "silent_shuffles": 0,
+  "answers_opened_utc": "2026-11-21T09:24:37.994164+00:00",
+  "output_seal": {
+    "path": "results/eyegate360_1547_20261121/replacement/STAGE2_SEAL.json",
+    "bytes": 9487,
+    "sha256": "35280457da8c4f9e32c0ae5677e5f1ff019e34eb5d5a79bfd3ed406ed7adc098"
+  },
+  "missing": [],
+  "runs": {
+    "en0-300": {
+      "status": "CAPPED",
+      "evaluable": true,
+      "C1_correct": null,
+      "best_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null
+    },
+    "en1-300": {
+      "status": "CAPPED",
+      "evaluable": true,
+      "C1_correct": 1027,
+      "best_correct": 1027,
+      "hit": true,
+      "wrong_pick": false,
+      "C1_equivalence": {
+        "exact_messages": 9,
+        "both_legal": true,
+        "both_satisfy_copy_ties": true,
+        "certified_residual_positions": [],
+        "unused_move_rows": [
+          9,
+          16,
+          23,
+          25
+        ],
+        "used_move_rows_in_joint_equivalence": [],
+        "reset_permutation_changed": false
+      }
+    },
+    "fi0-300": {
+      "status": "CAPPED",
+      "evaluable": true,
+      "C1_correct": null,
+      "best_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null
+    },
+    "fi1-300": {
+      "status": "CAPPED",
+      "evaluable": true,
+      "C1_correct": 1027,
+      "best_correct": 1027,
+      "hit": true,
+      "wrong_pick": false,
+      "C1_equivalence": {
+        "exact_messages": 9,
+        "both_legal": true,
+        "both_satisfy_copy_ties": true,
+        "certified_residual_positions": [],
+        "unused_move_rows": [
+          1,
+          5,
+          6,
+          16,
+          22,
+          23
+        ],
+        "used_move_rows_in_joint_equivalence": [
+          2
+        ],
+        "reset_permutation_changed": false
+      }
+    }
+  },
+  "provenance": {
+    "path": "generated/eg1547/replacement/evaluator/draws.json",
+    "bytes": 5427,
+    "sha256": "90e64e31c424e9cf4e9b65443ea262a72a19495fb016a2e90b583b5bff7513e3"
+  },
+  "seeds_revealed_locally": true
+}
