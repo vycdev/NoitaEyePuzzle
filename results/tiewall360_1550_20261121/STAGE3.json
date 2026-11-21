@@ -1,0 +1,79 @@
+{
+  "utc": "2026-11-21T12:45:51.909006+00:00",
+  "awake_seconds": 13172.657,
+  "remaining_seconds": 1227.343,
+  "free_bytes": 135577600000,
+  "status": "COMPLETE",
+  "runs": {
+    "core-en0": {
+      "label": "en0",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/usr/bin/env",
+          "-C",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/tw1550/solver",
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ct1544_worker.py",
+          "solve",
+          "inputs/en0.txt",
+          "inputs/en0.root.json",
+          "outputs/stage3-core-en0.json",
+          "788065.0505961659",
+          "783865.850596166",
+          "CORE_TIES.json"
+        ],
+        "launched_utc": "2026-11-21T11:35:51.921573+00:00",
+        "free_bytes_before": 136806400000,
+        "budget_seconds": 4200,
+        "awake_seconds": 4199.920677,
+        "watchdog": null,
+        "peak_rss_bytes": 2235367424,
+        "returncode": 0,
+        "reaped": true,
+        "cpu_seconds": 3730.871839,
+        "log": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/tw1550/tmp/stage3-core-en0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/tw1550/solver/certificates/stage3-core-en0.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/tw1550/solver/outputs/stage3-core-en0.json",
+        "bytes": 4409,
+        "sha256": "bc3b89a6baa434ab8210e1299d9a5ce036136b9aa3d4f7590c59c57475cfc186"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "ties": "core",
+      "evaluable": true,
+      "initial_cnf": {
+        "variables": 556205,
+        "clauses": 4351721,
+        "literals": 12911997
+      },
+      "tie_clauses": {
+        "clauses": 9288,
+        "literals": 18252
+      },
+      "solver_conflicts": 2229464,
+      "best_correct": null,
+      "C1_correct": null,
+      "hit": false,
+      "wrong_pick": false,
+      "C1_equivalence": null,
+      "certificate_before_1500": false
+    }
+  }
+}
