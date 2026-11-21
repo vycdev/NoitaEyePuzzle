@@ -1,0 +1,114 @@
+{
+  "utc": "2026-11-21T04:17:42.145701+00:00",
+  "awake_seconds": 179.145,
+  "remaining_seconds": 14220.855,
+  "free_bytes": 150732800000,
+  "status": "PASS",
+  "plan": {
+    "path": "results/long31_1532_20261120/PLAN.json",
+    "bytes": 2576,
+    "sha256": "b25e64e698d337ac5ac481ba7efa40e8495e50bbd272c8628a36794847feaa3c"
+  },
+  "plan_commit": "ba026ee4dace396b0381787f4a5192b54c5ff16f",
+  "linked_pins": [
+    {
+      "path": "results/scale31_1527_20261120/FREEZE.json",
+      "bytes": 15916,
+      "sha256": "aead29c5e1bb15f4bfa1960ae88c8223cc14adb11f894245823a87ecd3c16c67"
+    },
+    {
+      "path": "results/scale31_1527_20261120/SCALE.json",
+      "bytes": 3294,
+      "sha256": "8376aefc6b3e5d99cab56745d1962c0ccadd27a01461a4751ec31e345d811e42"
+    },
+    {
+      "path": "results/scale31_1527_20261120/STAGE2.json",
+      "bytes": 36893,
+      "sha256": "369f50fbd66128989cca0f6b5880c34347ab684997a9c6ed3747cea4cbbe9382"
+    },
+    {
+      "path": "generated/sc1527/archive/GATE_FREEZE.json",
+      "bytes": 15343,
+      "sha256": "c580bfbd4663c88ce7ce69b4c71123170dd2c63fdd9533aeb462516ba3cabb09"
+    }
+  ],
+  "c1_pins": [
+    {
+      "path": "scripts/lr1434_score.py",
+      "bytes": 3339,
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "path": "scripts/cn1420_stages.py",
+      "bytes": 36922,
+      "sha256": "f4c9574bcbf1afce0a1601c6e5bce0e5cf529b98e3ff27abb0bee849f84a96a7"
+    },
+    {
+      "path": "scripts/lb1394_common.py",
+      "bytes": 8299,
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "bytes": 1231,
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    {
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "results/freshgate716c_1412_20261118/generated/intake/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "results/deckclause_1483_20261119/PINS.json",
+      "bytes": 5252,
+      "sha256": "42d26f9675b3281cb0684ba8305069374249c11dad54beaa7c3f54c9fddd73d6"
+    }
+  ],
+  "solver_and_source_pins_verified": 44,
+  "archived_31_fi1": {
+    "selected": {
+      "sha256": "595c052ca6f8aa4cbeee654b9995c1f35cc788bb4c07f2eb5e3deab7d07d2e08",
+      "old4": -1.9792679917684515,
+      "S": -1.9934458532249695,
+      "worst_message": -2.7673992411428165,
+      "worst_message_floor": -3.248516788056288,
+      "correct": 1024,
+      "exact_messages": 9,
+      "residual_positions": [
+        895,
+        907,
+        912
+      ],
+      "equivalent": true
+    },
+    "certificates": 239,
+    "replayed_messages": 9,
+    "output": {
+      "path": "generated/sc1527/outputs/31_fi1.json",
+      "bytes": 7360266,
+      "sha256": "360088985685d3cf0e8d73ae9c43efc304e20e420fe575469b80b626ce2c00c3"
+    },
+    "negative_control": {
+      "row": 7,
+      "donor_row": 0,
+      "legal": true,
+      "messages_mismatched": 7,
+      "replay_rejected": true
+    }
+  }
+}
