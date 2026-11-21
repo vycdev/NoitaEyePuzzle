@@ -441,11 +441,24 @@ def wide_exporter(deadline):
     expected = read(HISTORY / "STAGE0.json")["floor_exporter"]["floor_source"]
     verify(dict(expected, path=str(local)))
     binary = WORK / "root_export_floor"
-    row = child("root-build-wide", 120, ["clang++", "-O3", "-std=c++17", "-Wno-deprecated-declarations",
-                                       "-I", "scripts", local, "-o", binary],
-                deadline=deadline, tolerate_cap=True)
-    require_success(row)
-    return binary, dict(timing=row, source=relpin(local), binary=relpin(binary))
+    manifest = WORK / "wide_exporter.json"
+    if manifest.exists():
+        record = read(manifest)
+        assert record["source"] == relpin(local) and record["binary"] == relpin(binary)
+    else:
+        obj = WORK / "root_export_floor.o"
+        compile_timing = child("root-compile-wide", 120, [
+            "clang++", "-O3", "-std=c++17", "-Wno-deprecated-declarations", "-I", "scripts",
+            "-c", local, "-o", obj,
+        ], deadline=deadline, tolerate_cap=True)
+        require_success(compile_timing)
+        link_timing = child("root-link-wide", 40, ["clang++", obj, "-o", binary],
+                            deadline=deadline, tolerate_cap=True)
+        require_success(link_timing)
+        record = dict(source=relpin(local), binary=relpin(binary), object=relpin(obj),
+                      compile=compile_timing, link=link_timing)
+        write(manifest, record)
+    return binary, record
 
 
 def stage4():
