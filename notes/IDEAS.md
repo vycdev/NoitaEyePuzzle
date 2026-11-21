@@ -1,3 +1,21 @@
+## Daily summary — November 20, 2026, step 1533
+
+We tested whether knowing the moves for common symbols helps the program recover two English practice puzzles.
+Knowing the full moves of three common symbols gave an exact answer on the puzzle with 400 letters supplied.
+The puzzle with 391 letters supplied still gave no answer in the main tests, even with five full moves supplied.
+Knowing just the kinds of moves left both puzzles unresolved, so the proposed split stayed untested.
+The shuffled comparison gave no answer, and every answer the program chose was exact.
+
+## Step 1533 · MOVECUBE29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1533-CONTROLS | Assumptions for move types and full rows preserve the frozen puzzle encodings. Compare both engines with seven-card enumeration, solve under true and false pins, and replay archived certificates. | PASS. Both engines matched 10 toys, true pins and the planted key were SAT, the wrong type and legal wrong row were UNSAT, and 3 archived certificates replayed 27 messages. |
+| 1533-ROWS | Knowing the most frequent symbols' move types or full rows can resolve the two empty searches. Test four rungs under a fixed 600-second budget. | Partial rescue in 32/32 completed runs. Graded EN1 qualified at M3 and M5 with 1,027/1,027; opened EN0 remained empty through M5. Both type ladders were empty. Ten C1 picks were exact, zero were wrong, and the shuffle had 0/8 certificates. The separate M3 pilot reached 850 and C1 abstained. |
+| 1533-SPLIT | An answer-free type split can rescue at least two cases if both misses first qualify at the same type rung through three. | Gated off. Zero qualifying type runs on the two misses through three. |
+
+[Report](MOVECUBE29_20261120.md) · [Receipts](../results/movecube29_1533_20261120/)
+
 ## Daily summary — November 20, 2026, step 1529
 
 We revisited two English practice puzzles whose searches returned no possible answers.
@@ -32613,3 +32631,31 @@ E+P already lets untouched cards keep their slot in a rotating frame, so the aud
 | Step / tier | Hypothesis and expected observation | Test | Result |
 | --- | --- | --- | --- |
 | 1531-FRAME / Tier 1 | Unchanged-unless-touched transport in a rotating frame could reduce formula growth if E+P lacks it. | Read E+P and the lazy 1488 engine, match the rotating-frame equations to the existing clauses, and verify the archived formula counts across the 29–31-card roots. | EARLY CLOSE. E+P already advances by reindexing its source wires and uses guarded equality at untouched swap slots. Both coordinate descriptions give the same counts. Median variables added are 50,515 from 29 to 30 cards and 18,989.5 from 30 to 31. Zero new solver runs, no new readable text and no long-job request. [Report](FRAME31_20261120.md) |
+
+
+## Folded lane handoff · step1530
+
+# Step 1530 · FINDESC29
+
+The frozen pipeline recovered two Finnish practice message sets exactly with 360 letters known, 31 fewer than at 391. Both new plants missed in search, so the Finnish development rung failed at two of four and no fresh packet was sealed.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-20 | 1530 | 1 | Run the frozen 1525 known-prefix pipeline on four Finnish L1249 plants and a matched suffix shuffle, with 29 cards and supplied floor readers. P1's exact 360-letter pilot selected the 360-letter panel. | DEV FAIL 2/4 at 360/1,027. P1 and P2 exact with nine-message replay, P3 search miss with empty pools, P4 search miss with best 862/1,027, zero selection misses, zero wrong picks, silent shuffle. The 342-letter condition was unmet. | Each union arm 1,200 awake s and 400 texts. Eligible pins 900 s and 2,000 texts. No pin child launched. | [Report](../FINDESC29_20261120.md) |
+
+| Law | Readers | Cards | Known | Tracked-number result |
+| --- | --- | ---: | ---: | --- |
+| L1249 | Supplied floor | 29 | 360/1,027 | Finnish-only development FAIL, 2/4. Frontier above 360 on this panel. Bilingual frontier 400/1,027 in step 1520. |
+
+
+## Folded lane handoff · step1532
+
+## Step 1532 · LONG31
+
+Readable Finnish practice text appeared, and the frozen solver and restart checks passed. The launcher accepted the 36-hour job and started its first two 31-card searches.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1532-CHECK / Tier 1 | The frozen E+P runner still certifies valid practice keys and rejects legal wrong rows. | Replay the 12 supplied keys and archived FI1 certificate, test three wrong rows and rerun 29-card FI1 for 300 seconds. | CONTROL PASS · 108 supplied-key replays, three UNSAT rows, matching archived hash. FI1 first certificate at 49.1 s, 224 certificates, C1 1,011/1,027 and all nine re-encrypted. |
+| 1532-RESUME / Tier 1 | A launcher restart keeps a finished grade and starts an interrupted SAT search from zero. | Run a 180-second FI1 stand-in, interrupt the next owned child and rerun with `--resume`. | CONTROL PASS · 131 certificates, finished record unchanged, interrupted child reaped and restarted in a new attempt. |
+| 1532-LONG / Tier 1 | More time at the same settings may resolve the 31-card misses and add uncapped adjacent-card timing pairs. | Submit seven frozen Scale31 cells with a 36-hour launcher cap and two workers. | UNCLEAR · Accepted at 21:58:27 UTC. First two cells observed running. Final grades and timing ratios pending. [Report](../LONG31_20261120.md) |
