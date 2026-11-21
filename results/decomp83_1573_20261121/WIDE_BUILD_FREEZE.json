@@ -1,0 +1,112 @@
+{
+  "commit": "eb3691aec9a706b1ca27013c0cb3cafa8e029aef",
+  "previous_commit": "ae4de8ce816d899c7bb1245b8382127744b33eba",
+  "utc": "2026-11-21T22:34:02.559813+00:00",
+  "awake_seconds": 5510.533,
+  "files": [
+    {
+      "path": "results/decomp83_1573_20261121/PLAN.md",
+      "bytes": 5644,
+      "sha256": "a19e06629a3544bc29943a3681e65d865f2c6ebf0ea33e3b15aba2b617802584"
+    },
+    {
+      "path": "scripts/dc1573_run.py",
+      "bytes": 24599,
+      "sha256": "ce28d669e7ea24e399c1c869cfb10a3a0fc095f921b7c0d8bf81de7bbe9d2c3b"
+    },
+    {
+      "path": "scripts/dc1573_runtime.py",
+      "bytes": 5021,
+      "sha256": "84d17c36886d48f21838b83bd8f32813f6f2ea9a4f428f5bb2d54a8ddc36672a"
+    },
+    {
+      "path": "scripts/dc1573_toys.py",
+      "bytes": 3714,
+      "sha256": "b7d633ab0ffac4d251b4e0accfc83b641c3da2cd7fcd182d85b2abff6dc71836"
+    },
+    {
+      "path": "scripts/dc1573_worker.py",
+      "bytes": 9668,
+      "sha256": "cd03a803e410a0200d6b8a0ec15eb80406e00fbcd7efd72808acb3f0d40a3403"
+    }
+  ],
+  "correction": "Split compiling and linking so the compiler uses an explicit task-local object file.",
+  "build": {
+    "source": {
+      "path": "generated/dc1573/root_export_floor.cpp",
+      "bytes": 36295,
+      "sha256": "1c9f9213f95bce48ff17d2a7d73cfe478740e2d66b180f0cfb3dc647a4a780b9"
+    },
+    "binary": {
+      "path": "generated/dc1573/root_export_floor",
+      "bytes": 444816,
+      "sha256": "f5e254fd67270efefe912a95d5f4fd2feb5a06a34bcdb07f0ea0f57bf3414fc0"
+    },
+    "object": {
+      "path": "generated/dc1573/root_export_floor.o",
+      "bytes": 476888,
+      "sha256": "51f0cac14832f94f5e0dc1546089115fd8266e0e51a1fb9c6d6f1b88d0476887"
+    },
+    "compile": {
+      "command": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-I",
+        "scripts",
+        "-c",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1573/root_export_floor.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1573/root_export_floor.o"
+      ],
+      "budget_seconds": 120,
+      "effective_budget_seconds": 120.0,
+      "watchdog_deadline_seconds": 120.0,
+      "launched_utc": "2026-11-21T22:33:05.802345+00:00",
+      "finished_utc": "2026-11-21T22:33:15.584544+00:00",
+      "awake_seconds": 9.782671,
+      "cpu_seconds": 8.378438,
+      "peak_rss_bytes": 323846144,
+      "returncode": 0,
+      "watchdog": null,
+      "free_bytes_before": 119603200000,
+      "reaped": true,
+      "log": {
+        "path": "generated/dc1573/tmp/root-compile-wide.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "link": {
+      "command": [
+        "clang++",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1573/root_export_floor.o",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1573/root_export_floor"
+      ],
+      "budget_seconds": 40,
+      "effective_budget_seconds": 40.0,
+      "watchdog_deadline_seconds": 40.0,
+      "launched_utc": "2026-11-21T22:33:15.585914+00:00",
+      "finished_utc": "2026-11-21T22:33:15.806056+00:00",
+      "awake_seconds": 0.220201,
+      "cpu_seconds": 0.16222599999999998,
+      "peak_rss_bytes": 40206336,
+      "returncode": 0,
+      "watchdog": null,
+      "free_bytes_before": 119603200000,
+      "reaped": true,
+      "log": {
+        "path": "generated/dc1573/tmp/root-link-wide.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "prior_error": {
+    "path": "results/decomp83_1573_20261121/STAGE4_BUILD_ERROR.json",
+    "bytes": 1050,
+    "sha256": "e6a1c5228e2c79e1f2bfe0814ef17efaa56529cc816d2bcc348221c04fc48906"
+  }
+}

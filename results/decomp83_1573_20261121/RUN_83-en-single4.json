@@ -1,0 +1,91 @@
+{
+  "utc": "2026-11-21T22:56:10.008190+00:00",
+  "awake_seconds": 6837.977,
+  "remaining_seconds": 5762.023,
+  "free_bytes": 119193600000,
+  "status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/dc1573_worker.py",
+      "search",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1573/inputs/83-en-single4.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1573/inputs/83-en-single4.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dc1573/outputs/83-en-single4.solver.json",
+      "-",
+      "823483.504237875",
+      "825283.274237875",
+      "1200",
+      "600",
+      "1"
+    ],
+    "budget_seconds": 1800,
+    "effective_budget_seconds": 1800.0,
+    "watchdog_deadline_seconds": 1200.0,
+    "launched_utc": "2026-11-21T22:36:09.756395+00:00",
+    "finished_utc": "2026-11-21T22:56:10.001321+00:00",
+    "awake_seconds": 1200.241368,
+    "cpu_seconds": 1153.793692,
+    "peak_rss_bytes": 3474178048,
+    "returncode": 0,
+    "watchdog": null,
+    "free_bytes_before": 119603200000,
+    "reaped": true,
+    "log": {
+      "path": "generated/dc1573/tmp/83-en-single4.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 0,
+  "exact_text_certificates": 0,
+  "replayed_messages": 0,
+  "replayed_characters": 0,
+  "first_certificate_awake_seconds": null,
+  "first_certificate_cpu_seconds": null,
+  "selector": null,
+  "base_cnf": {
+    "variables": 741373,
+    "clauses": 4266049,
+    "literals": 11165715
+  },
+  "cnf": {
+    "variables": 741373,
+    "clauses": 4266049,
+    "literals": 11165715
+  },
+  "applied_units": 0,
+  "sat": {
+    "restarts": 41088,
+    "conflicts": 9406075,
+    "decisions": 14864096,
+    "propagations": 2821840249
+  },
+  "proof_status": null,
+  "proof_seconds": null,
+  "proof_cpu_seconds": null,
+  "proof_unresolved": null,
+  "proof_refuted": null,
+  "proof_checks": 0,
+  "forced": {
+    "names": 0,
+    "name_candidates": 83,
+    "move_entries": 0,
+    "move_entry_candidates": 2158,
+    "complete_rows": [],
+    "row_candidates": 26
+  },
+  "witness": null,
+  "units": {
+    "path": "results/decomp83_1573_20261121/UNITS_83-en-single4.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "snapshot": {
+    "path": "generated/dc1573/outputs/83-en-single4.solver.json",
+    "bytes": 2749,
+    "sha256": "2e0273cb151bc390a61187fec9e4d1d7b0af1f3dd5b592fc6a8d7bc8a64a0cb5"
+  },
+  "proof_trace": null
+}
