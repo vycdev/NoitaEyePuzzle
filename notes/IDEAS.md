@@ -1,3 +1,45 @@
+## Daily summary — November 21, 2026, step 1571
+
+We made the exact rules for moving cards more compact in the practice puzzle.
+The 83-card version now needs about a third as many card-moving rules, and its estimated memory use is below the cap.
+Neither 43-card search finished in time, so the search ladder stopped before 57 and 83 cards.
+At 29 cards the program recovered all 128 withheld letters in English and Finnish, and the shuffled control gave no answer.
+The next test will measure how the compact program runs on a full 83-card practice puzzle.
+
+## Step 1571 · COMPACT83
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1571-EQUIVALENCE | Guard untouched slots after rotation and add violated bit copies only when needed. Require the same solution sets and at least 2× fewer transport clauses at 83. | PASS. Both formulas exhaust the same 299 projected toy solutions, accept ten planted keys and reject ten legal one-row changes. The cut is at least 2.78× at 83 cards. |
+| 1571-FULL | Run the compact full-text ladder under 6 GiB, starting at 43 cards after the 29-card check. | UNCLEAR for 83-card search. The compact 29-card pilot replayed 1,027/1,027 after 235.6 s. Both 43-card runs capped at 1,800 s with zero certificates and 2.28/2.74 GiB peak. The stop rule left 57 and 83 untried. |
+| 1571-SUFFIX | Shuffle the withheld suffix at the largest read and test the original bilingual pair at 899 supplied letters. | English shuffle UNSAT in 127.8 s. Both synthetic suffix trials recovered 128/128 hidden letters, with C1 selections and exact nine-message replay. |
+
+| Law | Readers | Source geometry and ties | Given letters | Largest deck read | Tracked-number result |
+| --- | --- | --- | --- | ---: | --- |
+| L1249 | Supplied floor | Eye geometry, untied | Full text, then 899/1,027 | 29 | At 83 cards, English transport 9,978,199 → 3,587,429 and estimated peak 8.23 → 4.63 GiB. Both 43-card searches timed out. [Report](COMPACT83_20261121.md) |
+
+<!-- Folded step1568_IDEAS_ROWS.md; sha256 b3bbaabd8a33b69b520102e459caff3fdd2ffa0c927b0cb334078fc847970350 -->
+
+# Step 1568 DECKTEXT83
+
+Finnish practice text replayed exactly at the largest successful full-text rung of 43 cards. The 83-card formula estimates were 8.23 GiB at full text and 8.48 GiB at 7/8 known, so the 83-card searches remained behind the memory ceiling.
+
+| Step | Idea | Test | Result |
+|---|---|---|---|
+| 1568-DECK | Test how far frozen untied E+P scales with whole practice texts and floor readers | Five deck sizes, EN and FI, count-only preflight at full and 7/8 known, 1,800 s caps on the eligible ladder and shuffle | UNCLEAR for 83-card recovery. REACH-43, MEMORY-57, MEMORY-83. Both languages read at 37 full. English capped at 43 full with a SAT planted key. The 43-card shuffle capped with zero certificates. At 37 cards and 899 supplied letters, Finnish recovered all 128 hidden letters in 636.66 s within a 1,018 s watchdog, and English capped without a certificate. [Report](DECKTEXT83_20261121.md) |
+
+<!-- Folded step1570_IDEAS_ROWS.md; sha256 67718f7a30242bd20e210ca7148fb752342857649393197fa5dc4b5707116c4e -->
+
+# Step 1570 · WALLGROW270
+
+| Date / ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2026-11-21 / 1570 | Growing all messages together in one guarded E+P search can carry a workable key to full length. | A 270-letter wall gets a first full certificate within 1,200 CPU seconds. | Frozen 32-position extensions on the opened step 1562 panel with paired one-shot and no-loss controls. | NOTHING · GROW-HURTS. Zero of four wall certificates or reads. Zero of two no-loss reads. [Report](WALLGROW270_20261121.md) |
+
+Tracked number — L1249, floor readers, 29 cards, Eye geometry, untied, names unknown, 270 known letters. The chain completed zero suffix blocks for EN0/EN1 and one each for FI0/FI1, with zero full certificates and zero C1 picks in four cases.
+
+Growing the messages gave the English 300-letter pilot a readable synthetic result with 1,026 of 1,027 characters correct. The same search produced no full certificate on the four 270-letter cases, and C1 abstained on both Finnish 300-letter controls.
+
 ## Daily summary — November 21, 2026, step 1564
 
 We gave the program 330 letters from each of four new practice puzzles shaped like the game's messages.

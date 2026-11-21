@@ -1,0 +1,2738 @@
+{
+  "utc": "2026-11-21T19:59:10.934028+00:00",
+  "awake_seconds": 2965.92,
+  "remaining_seconds": 9634.079,
+  "free_bytes": 123289600000,
+  "status": "PASS",
+  "rows": {
+    "29": {
+      "full": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 303405,
+              "clauses": 2587152,
+              "literals": 7959839
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 50354,
+                "clauses": 128943,
+                "literals": 325033
+              },
+              "prefix_deck": {
+                "variables": 97452,
+                "clauses": 73537,
+                "literals": 367557
+              },
+              "prefix_transport": {
+                "variables": 115475,
+                "clauses": 1991335,
+                "literals": 6279409
+              },
+              "move_factorization": {
+                "variables": 10411,
+                "clauses": 152749,
+                "literals": 377676
+              },
+              "w4r_prefix_links": {
+                "variables": 29713,
+                "clauses": 240588,
+                "literals": 610164
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 280338,
+                "clauses": 2229696,
+                "literals": 6821125
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 50354,
+                  "clauses": 128943,
+                  "literals": 325033
+                },
+                "prefix_deck": {
+                  "variables": 97452,
+                  "clauses": 73537,
+                  "literals": 367557
+                },
+                "prefix_transport": {
+                  "variables": 92408,
+                  "clauses": 1633879,
+                  "literals": 5140695
+                },
+                "move_factorization": {
+                  "variables": 10411,
+                  "clauses": 152749,
+                  "literals": 377676
+                },
+                "w4r_prefix_links": {
+                  "variables": 29713,
+                  "clauses": 240588,
+                  "literals": 610164
+                }
+              },
+              "topology": {
+                "prefix_decks": 757,
+                "prefix_states": 910,
+                "prefix_links": 756,
+                "compact_swap_links": 699,
+                "compact_direct_links": 57,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 3178,
+                "w4r_two_step_anchors": 128
+              },
+              "build_seconds": 8.398336249985732,
+              "build_rss_bytes": 184205312,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-en-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:50:25.165062+00:00",
+                "finished_utc": "2026-11-21T19:50:40.413693+00:00",
+                "awake_seconds": 15.248627,
+                "cpu_seconds": 14.232102,
+                "peak_rss_bytes": 184205312,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/29-en-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 1991335,
+            "compact_transport": 1633879,
+            "cut_factor": 1.218777522692929,
+            "stock_eplus_peak_bytes": 1563492893,
+            "compact_eplus_peak_bytes": 1347471602,
+            "compact_pilot_price_peak_bytes": 1156300800
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 18481,
+              "clauses": 47573,
+              "literals": 121311
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 18481,
+                "clauses": 47573,
+                "literals": 121311
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 18481,
+                "clauses": 47573,
+                "literals": 121311
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 18481,
+                  "clauses": 47573,
+                  "literals": 121311
+                }
+              },
+              "topology": {
+                "prefix_decks": 1,
+                "prefix_states": 910,
+                "prefix_links": 0,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 0,
+                "w4r_two_step_anchors": 98
+              },
+              "build_seconds": 0.40444708394352347,
+              "build_rss_bytes": 130498560,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-fi-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-fi-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-fi-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:50:40.417504+00:00",
+                "finished_utc": "2026-11-21T19:50:47.188779+00:00",
+                "awake_seconds": 6.771295,
+                "cpu_seconds": 6.32376,
+                "peak_rss_bytes": 130678784,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/29-fi-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 0,
+            "compact_transport": 0,
+            "cut_factor": null,
+            "stock_eplus_peak_bytes": 28749779,
+            "compact_eplus_peak_bytes": 28749779,
+            "compact_pilot_price_peak_bytes": 24670941
+          }
+        },
+        "estimated_peak_bytes": 1347471602,
+        "fits": true
+      },
+      "7_8": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 395912,
+              "clauses": 3339872,
+              "literals": 10180724
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 60410,
+                "clauses": 154948,
+                "literals": 390646
+              },
+              "prefix_deck": {
+                "variables": 96420,
+                "clauses": 61537,
+                "literals": 307685
+              },
+              "prefix_transport": {
+                "variables": 121745,
+                "clauses": 2078225,
+                "literals": 6574385
+              },
+              "move_factorization": {
+                "variables": 14304,
+                "clauses": 214251,
+                "literals": 527676
+              },
+              "suffix_transport": {
+                "variables": 39680,
+                "clauses": 370855,
+                "literals": 1186345
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 27264,
+                "literals": 57728
+              },
+              "suffix_route": {
+                "variables": 28084,
+                "clauses": 203252,
+                "literals": 555968
+              },
+              "w4r_prefix_links": {
+                "clauses": 229540,
+                "literals": 580291,
+                "variables": 28485
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 367367,
+                "clauses": 2895319,
+                "literals": 8781790
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 60410,
+                  "clauses": 154948,
+                  "literals": 390646
+                },
+                "prefix_deck": {
+                  "variables": 96420,
+                  "clauses": 61537,
+                  "literals": 307685
+                },
+                "prefix_transport": {
+                  "variables": 97424,
+                  "clauses": 1700468,
+                  "literals": 5369934
+                },
+                "move_factorization": {
+                  "variables": 14304,
+                  "clauses": 214251,
+                  "literals": 527676
+                },
+                "suffix_transport": {
+                  "variables": 35456,
+                  "clauses": 304059,
+                  "literals": 991862
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 27264,
+                  "literals": 57728
+                },
+                "suffix_route": {
+                  "variables": 28084,
+                  "clauses": 203252,
+                  "literals": 555968
+                },
+                "w4r_prefix_links": {
+                  "clauses": 229540,
+                  "literals": 580291,
+                  "variables": 28485
+                }
+              },
+              "topology": {
+                "prefix_decks": 738,
+                "prefix_states": 782,
+                "prefix_links": 737,
+                "compact_swap_links": 865,
+                "emissions": 918,
+                "suffix_links": 128,
+                "mux_routes": 119,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 2776,
+                "w4r_two_step_anchors": 116
+              },
+              "build_seconds": 10.34614241705276,
+              "build_rss_bytes": 183369728,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-en-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:50:47.192275+00:00",
+                "finished_utc": "2026-11-21T19:51:04.141844+00:00",
+                "awake_seconds": 16.949552,
+                "cpu_seconds": 15.869233,
+                "peak_rss_bytes": 183369728,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/29-en-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 2449080,
+            "compact_transport": 2004527,
+            "cut_factor": 1.2217745133889442,
+            "stock_eplus_peak_bytes": 2018383974,
+            "compact_eplus_peak_bytes": 1749727376,
+            "compact_pilot_price_peak_bytes": 1501487053
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 18481,
+              "clauses": 47573,
+              "literals": 121311
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 18481,
+                "clauses": 47573,
+                "literals": 121311
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 18481,
+                "clauses": 47573,
+                "literals": 121311
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 18481,
+                  "clauses": 47573,
+                  "literals": 121311
+                }
+              },
+              "topology": {
+                "prefix_decks": 1,
+                "prefix_states": 782,
+                "prefix_links": 0,
+                "emissions": 918,
+                "collapsed_suffix_links": 128,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 0,
+                "w4r_two_step_anchors": 81
+              },
+              "build_seconds": 0.3695967079838738,
+              "build_rss_bytes": 129040384,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-fi-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-fi-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-fi-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:51:04.147160+00:00",
+                "finished_utc": "2026-11-21T19:51:10.861505+00:00",
+                "awake_seconds": 6.714345,
+                "cpu_seconds": 6.331334,
+                "peak_rss_bytes": 129220608,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/29-fi-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 0,
+            "compact_transport": 0,
+            "cut_factor": null,
+            "stock_eplus_peak_bytes": 28749779,
+            "compact_eplus_peak_bytes": 28749779,
+            "compact_pilot_price_peak_bytes": 24670941
+          }
+        },
+        "estimated_peak_bytes": 1749727376,
+        "fits": true
+      }
+    },
+    "37": {
+      "full": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 563473,
+              "clauses": 4804186,
+              "literals": 14785391
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 114838,
+                "clauses": 294553,
+                "literals": 749216
+              },
+              "prefix_deck": {
+                "variables": 181884,
+                "clauses": 60654,
+                "literals": 363924
+              },
+              "prefix_transport": {
+                "variables": 208332,
+                "clauses": 3728142,
+                "literals": 11880066
+              },
+              "move_factorization": {
+                "variables": 18822,
+                "clauses": 363713,
+                "literals": 872123
+              },
+              "w4r_prefix_links": {
+                "variables": 39597,
+                "clauses": 357024,
+                "literals": 919862
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 100,
+                "literals": 200
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 528787,
+                "clauses": 4244170,
+                "literals": 12986424
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 114838,
+                  "clauses": 294553,
+                  "literals": 749216
+                },
+                "prefix_deck": {
+                  "variables": 181884,
+                  "clauses": 60654,
+                  "literals": 363924
+                },
+                "prefix_transport": {
+                  "variables": 173646,
+                  "clauses": 3168126,
+                  "literals": 10081099
+                },
+                "move_factorization": {
+                  "variables": 18822,
+                  "clauses": 363713,
+                  "literals": 872123
+                },
+                "w4r_prefix_links": {
+                  "variables": 39597,
+                  "clauses": 357024,
+                  "literals": 919862
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 100,
+                  "literals": 200
+                }
+              },
+              "topology": {
+                "prefix_decks": 847,
+                "prefix_states": 910,
+                "prefix_links": 846,
+                "compact_swap_links": 846,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1893,
+                "w4r_two_step_anchors": 13
+              },
+              "build_seconds": 14.86814641696401,
+              "build_rss_bytes": 227852288,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/37-en-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/37-en-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/37-en-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:51:10.863651+00:00",
+                "finished_utc": "2026-11-21T19:51:32.072212+00:00",
+                "awake_seconds": 21.208519,
+                "cpu_seconds": 20.273088,
+                "peak_rss_bytes": 227852288,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/37-en-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 3728142,
+            "compact_transport": 3168126,
+            "cut_factor": 1.1767656968188764,
+            "stock_eplus_peak_bytes": 2903312472,
+            "compact_eplus_peak_bytes": 2564878149,
+            "compact_pilot_price_peak_bytes": 2200989357
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 450008,
+              "clauses": 3690884,
+              "literals": 11348774
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 100971,
+                "clauses": 258977,
+                "literals": 658433
+              },
+              "prefix_deck": {
+                "variables": 143411,
+                "clauses": 73913,
+                "literals": 443448
+              },
+              "prefix_transport": {
+                "variables": 147810,
+                "clauses": 2674240,
+                "literals": 8459894
+              },
+              "move_factorization": {
+                "variables": 12442,
+                "clauses": 232016,
+                "literals": 559771
+              },
+              "w4r_prefix_links": {
+                "clauses": 451722,
+                "literals": 1227196,
+                "variables": 45374
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 16,
+                "literals": 32
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 425408,
+                "clauses": 3295820,
+                "literals": 10082473
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 100971,
+                  "clauses": 258977,
+                  "literals": 658433
+                },
+                "prefix_deck": {
+                  "variables": 143411,
+                  "clauses": 73913,
+                  "literals": 443448
+                },
+                "prefix_transport": {
+                  "variables": 123210,
+                  "clauses": 2279176,
+                  "literals": 7193593
+                },
+                "move_factorization": {
+                  "variables": 12442,
+                  "clauses": 232016,
+                  "literals": 559771
+                },
+                "w4r_prefix_links": {
+                  "clauses": 451722,
+                  "literals": 1227196,
+                  "variables": 45374
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 16,
+                  "literals": 32
+                }
+              },
+              "topology": {
+                "prefix_decks": 687,
+                "prefix_states": 910,
+                "prefix_links": 686,
+                "compact_swap_links": 600,
+                "compact_direct_links": 86,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 2541,
+                "w4r_two_step_anchors": 50
+              },
+              "build_seconds": 12.89985666598659,
+              "build_rss_bytes": 238436352,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/37-fi-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/37-fi-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/37-fi-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:51:32.078459+00:00",
+                "finished_utc": "2026-11-21T19:51:51.169704+00:00",
+                "awake_seconds": 19.091211,
+                "cpu_seconds": 18.307434,
+                "peak_rss_bytes": 238436352,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/37-fi-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 2674240,
+            "compact_transport": 2279176,
+            "cut_factor": 1.1733363285678684,
+            "stock_eplus_peak_bytes": 2230510965,
+            "compact_eplus_peak_bytes": 1991762041,
+            "compact_pilot_price_peak_bytes": 1709183361
+          }
+        },
+        "estimated_peak_bytes": 2564878149,
+        "fits": true
+      },
+      "7_8": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 606844,
+              "clauses": 5096218,
+              "literals": 15553295
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 114952,
+                "clauses": 294887,
+                "literals": 750096
+              },
+              "prefix_deck": {
+                "variables": 155838,
+                "clauses": 52012,
+                "literals": 312072
+              },
+              "prefix_transport": {
+                "variables": 178566,
+                "clauses": 3195798,
+                "literals": 10182114
+              },
+              "move_factorization": {
+                "variables": 20392,
+                "clauses": 394534,
+                "literals": 945846
+              },
+              "suffix_transport": {
+                "variables": 59904,
+                "clauses": 568158,
+                "literals": 1817922
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 30720,
+                "literals": 64640
+              },
+              "suffix_route": {
+                "variables": 36176,
+                "clauses": 251328,
+                "literals": 684488
+              },
+              "w4r_prefix_links": {
+                "variables": 34232,
+                "clauses": 308693,
+                "literals": 795941
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 88,
+                "literals": 176
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 571871,
+                "clauses": 4531099,
+                "literals": 13763569
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 114952,
+                  "clauses": 294887,
+                  "literals": 750096
+                },
+                "prefix_deck": {
+                  "variables": 155838,
+                  "clauses": 52012,
+                  "literals": 312072
+                },
+                "prefix_transport": {
+                  "variables": 148841,
+                  "clauses": 2715916,
+                  "literals": 8640601
+                },
+                "move_factorization": {
+                  "variables": 20392,
+                  "clauses": 394534,
+                  "literals": 945846
+                },
+                "suffix_transport": {
+                  "variables": 54656,
+                  "clauses": 482921,
+                  "literals": 1569709
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 30720,
+                  "literals": 64640
+                },
+                "suffix_route": {
+                  "variables": 36176,
+                  "clauses": 251328,
+                  "literals": 684488
+                },
+                "w4r_prefix_links": {
+                  "variables": 34232,
+                  "clauses": 308693,
+                  "literals": 795941
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 88,
+                  "literals": 176
+                }
+              },
+              "topology": {
+                "prefix_decks": 726,
+                "prefix_states": 782,
+                "prefix_links": 725,
+                "compact_swap_links": 853,
+                "emissions": 918,
+                "suffix_links": 128,
+                "mux_routes": 119,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1630,
+                "w4r_two_step_anchors": 11
+              },
+              "build_seconds": 15.189436750020832,
+              "build_rss_bytes": 201850880,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/37-en-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/37-en-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/37-en-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:51:51.174585+00:00",
+                "finished_utc": "2026-11-21T19:52:12.540049+00:00",
+                "awake_seconds": 21.365408,
+                "cpu_seconds": 20.558044,
+                "peak_rss_bytes": 201850880,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/37-en-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 3763956,
+            "compact_transport": 3198837,
+            "cut_factor": 1.1766638937838971,
+            "stock_eplus_peak_bytes": 3079796094,
+            "compact_eplus_peak_bytes": 2738277876,
+            "compact_pilot_price_peak_bytes": 2349788222
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 511549,
+              "clauses": 4209760,
+              "literals": 12763763
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 102183,
+                "clauses": 262111,
+                "literals": 666654
+              },
+              "prefix_deck": {
+                "variables": 123036,
+                "clauses": 60115,
+                "literals": 360589
+              },
+              "prefix_transport": {
+                "variables": 126162,
+                "clauses": 2289660,
+                "literals": 7246584
+              },
+              "move_factorization": {
+                "variables": 19345,
+                "clauses": 363277,
+                "literals": 875470
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 30714,
+                "literals": 64622
+              },
+              "suffix_transport": {
+                "variables": 58968,
+                "clauses": 559080,
+                "literals": 1788648
+              },
+              "suffix_route": {
+                "variables": 36176,
+                "clauses": 248472,
+                "literals": 673064
+              },
+              "w4r_prefix_links": {
+                "clauses": 396315,
+                "literals": 1088100,
+                "variables": 38895
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 16,
+                "literals": 32
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 485391,
+                "clauses": 3788416,
+                "literals": 11437566
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 102183,
+                  "clauses": 262111,
+                  "literals": 666654
+                },
+                "prefix_deck": {
+                  "variables": 123036,
+                  "clauses": 60115,
+                  "literals": 360589
+                },
+                "prefix_transport": {
+                  "variables": 105170,
+                  "clauses": 1952198,
+                  "literals": 6164228
+                },
+                "move_factorization": {
+                  "variables": 19345,
+                  "clauses": 363277,
+                  "literals": 875470
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 30714,
+                  "literals": 64622
+                },
+                "suffix_transport": {
+                  "variables": 53802,
+                  "clauses": 475198,
+                  "literals": 1544807
+                },
+                "suffix_route": {
+                  "variables": 36176,
+                  "clauses": 248472,
+                  "literals": 673064
+                },
+                "w4r_prefix_links": {
+                  "clauses": 396315,
+                  "literals": 1088100,
+                  "variables": 38895
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 16,
+                  "literals": 32
+                }
+              },
+              "topology": {
+                "prefix_decks": 586,
+                "prefix_states": 782,
+                "prefix_links": 585,
+                "compact_swap_links": 638,
+                "compact_direct_links": 73,
+                "emissions": 918,
+                "collapsed_suffix_links": 2,
+                "suffix_links": 126,
+                "mux_routes": 119,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 2065,
+                "w4r_two_step_anchors": 43
+              },
+              "build_seconds": 13.61771041690372,
+              "build_rss_bytes": 229031936,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/37-fi-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/37-fi-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/37-fi-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:52:12.543565+00:00",
+                "finished_utc": "2026-11-21T19:52:32.398227+00:00",
+                "awake_seconds": 19.854608,
+                "cpu_seconds": 19.080768,
+                "peak_rss_bytes": 229031936,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/37-fi-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 2848740,
+            "compact_transport": 2427396,
+            "cut_factor": 1.1735786002778286,
+            "stock_eplus_peak_bytes": 2544083162,
+            "compact_eplus_peak_bytes": 2289452453,
+            "compact_pilot_price_peak_bytes": 1964639328
+          }
+        },
+        "estimated_peak_bytes": 2738277876,
+        "fits": true
+      }
+    },
+    "43": {
+      "full": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 664964,
+              "clauses": 5612333,
+              "literals": 17176441
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 148562,
+                "clauses": 381878,
+                "literals": 970929
+              },
+              "prefix_deck": {
+                "variables": 213517,
+                "clauses": 77830,
+                "literals": 466938
+              },
+              "prefix_transport": {
+                "variables": 229518,
+                "clauses": 4217735,
+                "literals": 13418039
+              },
+              "move_factorization": {
+                "variables": 21666,
+                "clauses": 466464,
+                "literals": 1110477
+              },
+              "w4r_prefix_links": {
+                "clauses": 468260,
+                "literals": 1209726,
+                "variables": 51701
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 166,
+                "literals": 332
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 626753,
+                "clauses": 4987569,
+                "literals": 15169030
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 148562,
+                  "clauses": 381878,
+                  "literals": 970929
+                },
+                "prefix_deck": {
+                  "variables": 213517,
+                  "clauses": 77830,
+                  "literals": 466938
+                },
+                "prefix_transport": {
+                  "variables": 191307,
+                  "clauses": 3592971,
+                  "literals": 11410628
+                },
+                "move_factorization": {
+                  "variables": 21666,
+                  "clauses": 466464,
+                  "literals": 1110477
+                },
+                "w4r_prefix_links": {
+                  "clauses": 468260,
+                  "literals": 1209726,
+                  "variables": 51701
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 166,
+                  "literals": 332
+                }
+              },
+              "topology": {
+                "prefix_decks": 858,
+                "prefix_states": 910,
+                "prefix_links": 857,
+                "compact_swap_links": 813,
+                "compact_direct_links": 44,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 2184,
+                "w4r_two_step_anchors": 17
+              },
+              "build_seconds": 18.181302084005438,
+              "build_rss_bytes": 253755392,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-en-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-en-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/43-en-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:52:32.401535+00:00",
+                "finished_utc": "2026-11-21T19:52:57.024352+00:00",
+                "awake_seconds": 24.622757,
+                "cpu_seconds": 23.602153,
+                "peak_rss_bytes": 253755392,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/43-en-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 4217735,
+            "compact_transport": 3592971,
+            "cut_factor": 1.173885066147208,
+            "stock_eplus_peak_bytes": 3391699737,
+            "compact_eplus_peak_bytes": 3014136272,
+            "compact_pilot_price_peak_bytes": 2586509562
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 632825,
+              "clauses": 5275412,
+              "literals": 16209941
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 151172,
+                "clauses": 388989,
+                "literals": 987989
+              },
+              "prefix_deck": {
+                "variables": 195510,
+                "clauses": 74901,
+                "literals": 449406
+              },
+              "prefix_transport": {
+                "variables": 221904,
+                "clauses": 4022208,
+                "literals": 12808344
+              },
+              "move_factorization": {
+                "variables": 17105,
+                "clauses": 363188,
+                "literals": 866524
+              },
+              "w4r_prefix_links": {
+                "clauses": 426038,
+                "literals": 1097502,
+                "variables": 47134
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 88,
+                "literals": 176
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 595883,
+                "clauses": 4671176,
+                "literals": 14269377
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 151172,
+                  "clauses": 388989,
+                  "literals": 987989
+                },
+                "prefix_deck": {
+                  "variables": 195510,
+                  "clauses": 74901,
+                  "literals": 449406
+                },
+                "prefix_transport": {
+                  "variables": 184962,
+                  "clauses": 3417972,
+                  "literals": 10867780
+                },
+                "move_factorization": {
+                  "variables": 17105,
+                  "clauses": 363188,
+                  "literals": 866524
+                },
+                "w4r_prefix_links": {
+                  "clauses": 426038,
+                  "literals": 1097502,
+                  "variables": 47134
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 88,
+                  "literals": 176
+                }
+              },
+              "topology": {
+                "prefix_decks": 787,
+                "prefix_states": 910,
+                "prefix_links": 786,
+                "compact_swap_links": 786,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 2082,
+                "w4r_two_step_anchors": 42
+              },
+              "build_seconds": 17.010876583051868,
+              "build_rss_bytes": 246267904,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-fi-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-fi-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/43-fi-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:52:57.028070+00:00",
+                "finished_utc": "2026-11-21T19:53:20.792962+00:00",
+                "awake_seconds": 23.764825,
+                "cpu_seconds": 22.554986,
+                "peak_rss_bytes": 246267904,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/43-fi-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 4022208,
+            "compact_transport": 3417972,
+            "cut_factor": 1.1767820216198377,
+            "stock_eplus_peak_bytes": 3188088357,
+            "compact_eplus_peak_bytes": 2822930573,
+            "compact_pilot_price_peak_bytes": 2422430926
+          }
+        },
+        "estimated_peak_bytes": 3014136272,
+        "fits": true
+      },
+      "7_8": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 712258,
+              "clauses": 5905076,
+              "literals": 17941026
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 148691,
+                "clauses": 382260,
+                "literals": 971937
+              },
+              "prefix_deck": {
+                "variables": 182281,
+                "clauses": 66919,
+                "literals": 401472
+              },
+              "prefix_transport": {
+                "variables": 195396,
+                "clauses": 3594839,
+                "literals": 11432873
+              },
+              "move_factorization": {
+                "variables": 23342,
+                "clauses": 495315,
+                "literals": 1182013
+              },
+              "suffix_transport": {
+                "variables": 69120,
+                "clauses": 660282,
+                "literals": 2112678
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 30720,
+                "literals": 64640
+              },
+              "suffix_route": {
+                "variables": 41888,
+                "clauses": 268464,
+                "literals": 724472
+              },
+              "w4r_prefix_links": {
+                "clauses": 406109,
+                "literals": 1050605,
+                "variables": 44756
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 168,
+                "literals": 336
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 673718,
+                "clauses": 5274313,
+                "literals": 15944223
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 148691,
+                  "clauses": 382260,
+                  "literals": 971937
+                },
+                "prefix_deck": {
+                  "variables": 182281,
+                  "clauses": 66919,
+                  "literals": 401472
+                },
+                "prefix_transport": {
+                  "variables": 162872,
+                  "clauses": 3063129,
+                  "literals": 9724519
+                },
+                "move_factorization": {
+                  "variables": 23342,
+                  "clauses": 495315,
+                  "literals": 1182013
+                },
+                "suffix_transport": {
+                  "variables": 63104,
+                  "clauses": 561229,
+                  "literals": 1824229
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 30720,
+                  "literals": 64640
+                },
+                "suffix_route": {
+                  "variables": 41888,
+                  "clauses": 268464,
+                  "literals": 724472
+                },
+                "w4r_prefix_links": {
+                  "clauses": 406109,
+                  "literals": 1050605,
+                  "variables": 44756
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 168,
+                  "literals": 336
+                }
+              },
+              "topology": {
+                "prefix_decks": 733,
+                "prefix_states": 782,
+                "prefix_links": 732,
+                "compact_swap_links": 820,
+                "compact_direct_links": 40,
+                "emissions": 918,
+                "suffix_links": 128,
+                "mux_routes": 119,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1890,
+                "w4r_two_step_anchors": 17
+              },
+              "build_seconds": 18.39135724992957,
+              "build_rss_bytes": 242122752,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-en-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-en-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/43-en-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:53:20.796062+00:00",
+                "finished_utc": "2026-11-21T19:53:45.387900+00:00",
+                "awake_seconds": 24.591789,
+                "cpu_seconds": 23.642598999999997,
+                "peak_rss_bytes": 242122752,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/43-en-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 4255121,
+            "compact_transport": 3624358,
+            "cut_factor": 1.1740344083007253,
+            "stock_eplus_peak_bytes": 3568613038,
+            "compact_eplus_peak_bytes": 3187424199,
+            "compact_pilot_price_peak_bytes": 2735212487
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 695315,
+              "clauses": 5766355,
+              "literals": 17502218
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 152067,
+                "clauses": 391378,
+                "literals": 994021
+              },
+              "prefix_deck": {
+                "variables": 169344,
+                "clauses": 62645,
+                "literals": 375870
+              },
+              "prefix_transport": {
+                "variables": 192012,
+                "clauses": 3482322,
+                "literals": 11088726
+              },
+              "move_factorization": {
+                "variables": 23452,
+                "clauses": 503160,
+                "literals": 1198390
+              },
+              "suffix_transport": {
+                "variables": 68580,
+                "clauses": 655104,
+                "literals": 2096088
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 30720,
+                "literals": 64640
+              },
+              "suffix_route": {
+                "variables": 41888,
+                "clauses": 268464,
+                "literals": 724472
+              },
+              "w4r_prefix_links": {
+                "clauses": 372494,
+                "literals": 959875,
+                "variables": 41188
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 68,
+                "literals": 136
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 657386,
+                "clauses": 5145202,
+                "literals": 15537060
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 152067,
+                  "clauses": 391378,
+                  "literals": 994021
+                },
+                "prefix_deck": {
+                  "variables": 169344,
+                  "clauses": 62645,
+                  "literals": 375870
+                },
+                "prefix_transport": {
+                  "variables": 160052,
+                  "clauses": 2959452,
+                  "literals": 9409535
+                },
+                "move_factorization": {
+                  "variables": 23452,
+                  "clauses": 503160,
+                  "literals": 1198390
+                },
+                "suffix_transport": {
+                  "variables": 62611,
+                  "clauses": 556821,
+                  "literals": 1810121
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 30720,
+                  "literals": 64640
+                },
+                "suffix_route": {
+                  "variables": 41888,
+                  "clauses": 268464,
+                  "literals": 724472
+                },
+                "w4r_prefix_links": {
+                  "clauses": 372494,
+                  "literals": 959875,
+                  "variables": 41188
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 68,
+                  "literals": 136
+                }
+              },
+              "topology": {
+                "prefix_decks": 681,
+                "prefix_states": 782,
+                "prefix_links": 680,
+                "compact_swap_links": 807,
+                "emissions": 918,
+                "suffix_links": 127,
+                "mux_routes": 119,
+                "collapsed_suffix_links": 1,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1767,
+                "w4r_two_step_anchors": 36
+              },
+              "build_seconds": 17.575078708934598,
+              "build_rss_bytes": 236339200,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-fi-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-fi-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/43-fi-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:53:45.391428+00:00",
+                "finished_utc": "2026-11-21T19:54:09.110779+00:00",
+                "awake_seconds": 23.71928,
+                "cpu_seconds": 22.879854,
+                "peak_rss_bytes": 236339200,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/43-fi-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 4137426,
+            "compact_transport": 3516273,
+            "cut_factor": 1.176650959695109,
+            "stock_eplus_peak_bytes": 3484779813,
+            "compact_eplus_peak_bytes": 3109398582,
+            "compact_pilot_price_peak_bytes": 2668256654
+          }
+        },
+        "estimated_peak_bytes": 3187424199,
+        "fits": true
+      }
+    },
+    "57": {
+      "full": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 965125,
+              "clauses": 7961120,
+              "literals": 24062260
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 275423,
+                "clauses": 711455,
+                "literals": 1805871
+              },
+              "prefix_deck": {
+                "variables": 280734,
+                "clauses": 77994,
+                "literals": 467964
+              },
+              "prefix_transport": {
+                "variables": 306678,
+                "clauses": 5710488,
+                "literals": 18213120
+              },
+              "move_factorization": {
+                "variables": 29619,
+                "clauses": 801676,
+                "literals": 1879534
+              },
+              "w4r_prefix_links": {
+                "variables": 72671,
+                "clauses": 658879,
+                "literals": 1694515
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 628,
+                "literals": 1256
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 914068,
+                "clauses": 7106070,
+                "literals": 21311506
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 275423,
+                  "clauses": 711455,
+                  "literals": 1805871
+                },
+                "prefix_deck": {
+                  "variables": 280734,
+                  "clauses": 77994,
+                  "literals": 467964
+                },
+                "prefix_transport": {
+                  "variables": 255621,
+                  "clauses": 4855438,
+                  "literals": 15462366
+                },
+                "move_factorization": {
+                  "variables": 29619,
+                  "clauses": 801676,
+                  "literals": 1879534
+                },
+                "w4r_prefix_links": {
+                  "variables": 72671,
+                  "clauses": 658879,
+                  "literals": 1694515
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 628,
+                  "literals": 1256
+                }
+              },
+              "topology": {
+                "prefix_decks": 838,
+                "prefix_states": 910,
+                "prefix_links": 837,
+                "compact_swap_links": 837,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1833,
+                "w4r_two_step_anchors": 15
+              },
+              "build_seconds": 26.31051637500059,
+              "build_rss_bytes": 334675968,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/57-en-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/57-en-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/57-en-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:54:09.113804+00:00",
+                "finished_utc": "2026-11-21T19:54:41.840493+00:00",
+                "awake_seconds": 32.726583,
+                "cpu_seconds": 31.360814,
+                "peak_rss_bytes": 334675968,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/57-en-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 5710488,
+            "compact_transport": 4855438,
+            "cut_factor": 1.1761015175150007,
+            "stock_eplus_peak_bytes": 4811141572,
+            "compact_eplus_peak_bytes": 4294409429,
+            "compact_pilot_price_peak_bytes": 3685145610
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 902355,
+              "clauses": 7236167,
+              "literals": 21972404
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 272630,
+                "clauses": 704428,
+                "literals": 1787982
+              },
+              "prefix_deck": {
+                "variables": 255222,
+                "clauses": 88366,
+                "literals": 530196
+              },
+              "prefix_transport": {
+                "variables": 280692,
+                "clauses": 5217480,
+                "literals": 16627158
+              },
+              "move_factorization": {
+                "variables": 21276,
+                "clauses": 571106,
+                "literals": 1340651
+              },
+              "w4r_prefix_links": {
+                "clauses": 654475,
+                "literals": 1685793,
+                "variables": 72535
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 312,
+                "literals": 624
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 855629,
+                "clauses": 6454594,
+                "literals": 19459443
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 272630,
+                  "clauses": 704428,
+                  "literals": 1787982
+                },
+                "prefix_deck": {
+                  "variables": 255222,
+                  "clauses": 88366,
+                  "literals": 530196
+                },
+                "prefix_transport": {
+                  "variables": 233966,
+                  "clauses": 4435907,
+                  "literals": 14114197
+                },
+                "move_factorization": {
+                  "variables": 21276,
+                  "clauses": 571106,
+                  "literals": 1340651
+                },
+                "w4r_prefix_links": {
+                  "clauses": 654475,
+                  "literals": 1685793,
+                  "variables": 72535
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 312,
+                  "literals": 624
+                }
+              },
+              "topology": {
+                "prefix_decks": 767,
+                "prefix_states": 910,
+                "prefix_links": 766,
+                "compact_swap_links": 766,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 2013,
+                "w4r_two_step_anchors": 17
+              },
+              "build_seconds": 24.918459167005494,
+              "build_rss_bytes": 332824576,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/57-fi-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/57-fi-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/57-fi-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:54:41.844179+00:00",
+                "finished_utc": "2026-11-21T19:55:13.009734+00:00",
+                "awake_seconds": 31.165863,
+                "cpu_seconds": 29.942618,
+                "peak_rss_bytes": 332824576,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/57-fi-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 5217480,
+            "compact_transport": 4435907,
+            "cut_factor": 1.1761923773424465,
+            "stock_eplus_peak_bytes": 4373030915,
+            "compact_eplus_peak_bytes": 3900703108,
+            "compact_pilot_price_peak_bytes": 3347295867
+          }
+        },
+        "estimated_peak_bytes": 4294409429,
+        "fits": true
+      },
+      "7_8": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 1026912,
+              "clauses": 8308844,
+              "literals": 24970626
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 275729,
+                "clauses": 712373,
+                "literals": 1808319
+              },
+              "prefix_deck": {
+                "variables": 241488,
+                "clauses": 66398,
+                "literals": 398388
+              },
+              "prefix_transport": {
+                "variables": 263856,
+                "clauses": 4914834,
+                "literals": 15672270
+              },
+              "move_factorization": {
+                "variables": 30804,
+                "clauses": 834495,
+                "literals": 1956221
+              },
+              "suffix_transport": {
+                "variables": 89916,
+                "clauses": 868500,
+                "literals": 2778996
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 30720,
+                "literals": 64640
+              },
+              "suffix_route": {
+                "variables": 55216,
+                "clauses": 308448,
+                "literals": 817768
+              },
+              "w4r_prefix_links": {
+                "variables": 63119,
+                "clauses": 572562,
+                "literals": 1472996
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 514,
+                "literals": 1028
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 975245,
+                "clauses": 7443040,
+                "literals": 22225332
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 275729,
+                  "clauses": 712373,
+                  "literals": 1808319
+                },
+                "prefix_deck": {
+                  "variables": 241488,
+                  "clauses": 66398,
+                  "literals": 398388
+                },
+                "prefix_transport": {
+                  "variables": 219936,
+                  "clauses": 4179312,
+                  "literals": 13306053
+                },
+                "move_factorization": {
+                  "variables": 30804,
+                  "clauses": 834495,
+                  "literals": 1956221
+                },
+                "suffix_transport": {
+                  "variables": 82169,
+                  "clauses": 738218,
+                  "literals": 2399919
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 30720,
+                  "literals": 64640
+                },
+                "suffix_route": {
+                  "variables": 55216,
+                  "clauses": 308448,
+                  "literals": 817768
+                },
+                "w4r_prefix_links": {
+                  "variables": 63119,
+                  "clauses": 572562,
+                  "literals": 1472996
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 514,
+                  "literals": 1028
+                }
+              },
+              "topology": {
+                "prefix_decks": 721,
+                "prefix_states": 782,
+                "prefix_links": 720,
+                "compact_swap_links": 847,
+                "emissions": 918,
+                "suffix_links": 127,
+                "mux_routes": 119,
+                "collapsed_suffix_links": 1,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1576,
+                "w4r_two_step_anchors": 11
+              },
+              "build_seconds": 26.241025750059634,
+              "build_rss_bytes": 283099136,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/57-en-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/57-en-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/57-en-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:55:13.013384+00:00",
+                "finished_utc": "2026-11-21T19:55:45.644203+00:00",
+                "awake_seconds": 32.630898,
+                "cpu_seconds": 31.338254,
+                "peak_rss_bytes": 283099136,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/57-en-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 5783334,
+            "compact_transport": 4917530,
+            "cut_factor": 1.1760648130260516,
+            "stock_eplus_peak_bytes": 5021281526,
+            "compact_eplus_peak_bytes": 4498050421,
+            "compact_pilot_price_peak_bytes": 3859895298
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 983611,
+              "clauses": 7912555,
+              "literals": 23740423
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 273404,
+                "clauses": 706295,
+                "literals": 1793025
+              },
+              "prefix_deck": {
+                "variables": 222072,
+                "clauses": 75290,
+                "literals": 451740
+              },
+              "prefix_transport": {
+                "variables": 244092,
+                "clauses": 4539816,
+                "literals": 14465814
+              },
+              "move_factorization": {
+                "variables": 30762,
+                "clauses": 829886,
+                "literals": 1946702
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 30720,
+                "literals": 64640
+              },
+              "suffix_transport": {
+                "variables": 89208,
+                "clauses": 861588,
+                "literals": 2756796
+              },
+              "suffix_route": {
+                "variables": 55216,
+                "clauses": 308448,
+                "literals": 817768
+              },
+              "w4r_prefix_links": {
+                "clauses": 560198,
+                "literals": 1443310,
+                "variables": 62073
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 314,
+                "literals": 628
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 935299,
+                "clauses": 7103817,
+                "literals": 21179690
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 273404,
+                  "clauses": 706295,
+                  "literals": 1793025
+                },
+                "prefix_deck": {
+                  "variables": 222072,
+                  "clauses": 75290,
+                  "literals": 451740
+                },
+                "prefix_transport": {
+                  "variables": 203466,
+                  "clauses": 3860326,
+                  "literals": 12280835
+                },
+                "move_factorization": {
+                  "variables": 30762,
+                  "clauses": 829886,
+                  "literals": 1946702
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 30720,
+                  "literals": 64640
+                },
+                "suffix_transport": {
+                  "variables": 81522,
+                  "clauses": 732340,
+                  "literals": 2381042
+                },
+                "suffix_route": {
+                  "variables": 55216,
+                  "clauses": 308448,
+                  "literals": 817768
+                },
+                "w4r_prefix_links": {
+                  "clauses": 560198,
+                  "literals": 1443310,
+                  "variables": 62073
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 314,
+                  "literals": 628
+                }
+              },
+              "topology": {
+                "prefix_decks": 667,
+                "prefix_states": 782,
+                "prefix_links": 666,
+                "compact_swap_links": 792,
+                "emissions": 918,
+                "collapsed_suffix_links": 2,
+                "suffix_links": 126,
+                "mux_routes": 119,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1712,
+                "w4r_two_step_anchors": 16
+              },
+              "build_seconds": 25.366618332918733,
+              "build_rss_bytes": 280477696,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/57-fi-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/57-fi-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/57-fi-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:55:45.647381+00:00",
+                "finished_utc": "2026-11-21T19:56:17.431350+00:00",
+                "awake_seconds": 31.783898,
+                "cpu_seconds": 30.292868,
+                "peak_rss_bytes": 280477696,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/57-fi-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 5401404,
+            "compact_transport": 4592666,
+            "cut_factor": 1.1760933627657661,
+            "stock_eplus_peak_bytes": 4781792298,
+            "compact_eplus_peak_bytes": 4293047874,
+            "compact_pilot_price_peak_bytes": 3683977224
+          }
+        },
+        "estimated_peak_bytes": 4498050421,
+        "fits": true
+      }
+    },
+    "83": {
+      "full": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 1765504,
+              "clauses": 14619646,
+              "literals": 43690860
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 579382,
+                "clauses": 1507658,
+                "literals": 3809103
+              },
+              "prefix_deck": {
+                "variables": 492079,
+                "clauses": 100280,
+                "literals": 701960
+              },
+              "prefix_transport": {
+                "variables": 523096,
+                "clauses": 9978199,
+                "literals": 31829749
+              },
+              "move_factorization": {
+                "variables": 46975,
+                "clauses": 1792872,
+                "literals": 4104269
+              },
+              "w4r_prefix_links": {
+                "clauses": 1240637,
+                "literals": 3245779,
+                "variables": 123972
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 1392274,
+                "clauses": 8228876,
+                "literals": 23122005
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 579382,
+                  "clauses": 1507658,
+                  "literals": 3809103
+                },
+                "prefix_deck": {
+                  "variables": 492079,
+                  "clauses": 100280,
+                  "literals": 701960
+                },
+                "prefix_transport": {
+                  "variables": 149866,
+                  "clauses": 3587429,
+                  "literals": 11260894
+                },
+                "move_factorization": {
+                  "variables": 46975,
+                  "clauses": 1792872,
+                  "literals": 4104269
+                },
+                "w4r_prefix_links": {
+                  "clauses": 1240637,
+                  "literals": 3245779,
+                  "variables": 123972
+                }
+              },
+              "topology": {
+                "prefix_decks": 859,
+                "prefix_states": 910,
+                "prefix_links": 858,
+                "compact_swap_links": 858,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1826,
+                "w4r_two_step_anchors": 0
+              },
+              "build_seconds": 38.97094987495802,
+              "build_rss_bytes": 461357056,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/83-en-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/83-en-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/83-en-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:56:17.435218+00:00",
+                "finished_utc": "2026-11-21T19:57:02.838819+00:00",
+                "awake_seconds": 45.403454,
+                "cpu_seconds": 43.479054999999995,
+                "peak_rss_bytes": 461357056,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/83-en-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 9978199,
+            "compact_transport": 3587429,
+            "cut_factor": 2.781434559401733,
+            "stock_eplus_peak_bytes": 8835086852,
+            "compact_eplus_peak_bytes": 4972954486,
+            "compact_pilot_price_peak_bytes": 4267422959
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 1623072,
+              "clauses": 12983551,
+              "literals": 38837612
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 576961,
+                "clauses": 1501047,
+                "literals": 3792151
+              },
+              "prefix_deck": {
+                "variables": 430017,
+                "clauses": 107373,
+                "literals": 751611
+              },
+              "prefix_transport": {
+                "variables": 458542,
+                "clauses": 8743161,
+                "literals": 27874455
+              },
+              "move_factorization": {
+                "variables": 37559,
+                "clauses": 1428668,
+                "literals": 3272006
+              },
+              "w4r_prefix_links": {
+                "variables": 119993,
+                "clauses": 1203198,
+                "literals": 3147181
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 104,
+                "literals": 208
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 1295952,
+                "clauses": 7386061,
+                "literals": 20826287
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 576961,
+                  "clauses": 1501047,
+                  "literals": 3792151
+                },
+                "prefix_deck": {
+                  "variables": 430017,
+                  "clauses": 107373,
+                  "literals": 751611
+                },
+                "prefix_transport": {
+                  "variables": 131422,
+                  "clauses": 3145671,
+                  "literals": 9863130
+                },
+                "move_factorization": {
+                  "variables": 37559,
+                  "clauses": 1428668,
+                  "literals": 3272006
+                },
+                "w4r_prefix_links": {
+                  "variables": 119993,
+                  "clauses": 1203198,
+                  "literals": 3147181
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 104,
+                  "literals": 208
+                }
+              },
+              "topology": {
+                "prefix_decks": 753,
+                "prefix_states": 910,
+                "prefix_links": 752,
+                "compact_swap_links": 752,
+                "emissions": 918,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 918,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1896,
+                "w4r_two_step_anchors": 1
+              },
+              "build_seconds": 35.474457416916266,
+              "build_rss_bytes": 451002368,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/83-fi-full.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/83-fi-full.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/83-fi-full-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:57:02.842646+00:00",
+                "finished_utc": "2026-11-21T19:57:44.899000+00:00",
+                "awake_seconds": 42.056212,
+                "cpu_seconds": 40.369794000000006,
+                "peak_rss_bytes": 451002368,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/83-fi-full-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 8743161,
+            "compact_transport": 3145671,
+            "cut_factor": 2.779426392651997,
+            "stock_eplus_peak_bytes": 7846345988,
+            "compact_eplus_peak_bytes": 4463616317,
+            "compact_pilot_price_peak_bytes": 3830346488
+          }
+        },
+        "estimated_peak_bytes": 4972954486,
+        "fits": true
+      },
+      "7_8": {
+        "cells": {
+          "en": {
+            "stock_cnf": {
+              "variables": 1849662,
+              "clauses": 15062009,
+              "literals": 44812847
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 579580,
+                "clauses": 1508252,
+                "literals": 3810687
+              },
+              "prefix_deck": {
+                "variables": 423836,
+                "clauses": 85737,
+                "literals": 600159
+              },
+              "prefix_transport": {
+                "variables": 450625,
+                "clauses": 8600795,
+                "literals": 27428149
+              },
+              "move_factorization": {
+                "variables": 48854,
+                "clauses": 1865099,
+                "literals": 4269464
+              },
+              "suffix_transport": {
+                "variables": 152320,
+                "clauses": 1487150,
+                "literals": 4758642
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 34176,
+                "literals": 71552
+              },
+              "suffix_route": {
+                "variables": 80444,
+                "clauses": 407932,
+                "literals": 1066240
+              },
+              "w4r_prefix_links": {
+                "clauses": 1072868,
+                "literals": 2807954,
+                "variables": 107219
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 1472517,
+                "clauses": 8601549,
+                "literals": 24312602
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 579580,
+                  "clauses": 1508252,
+                  "literals": 3810687
+                },
+                "prefix_deck": {
+                  "variables": 423836,
+                  "clauses": 85737,
+                  "literals": 600159
+                },
+                "prefix_transport": {
+                  "variables": 129160,
+                  "clauses": 3096395,
+                  "literals": 9712104
+                },
+                "move_factorization": {
+                  "variables": 48854,
+                  "clauses": 1865099,
+                  "literals": 4269464
+                },
+                "suffix_transport": {
+                  "variables": 96640,
+                  "clauses": 531090,
+                  "literals": 1974442
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 34176,
+                  "literals": 71552
+                },
+                "suffix_route": {
+                  "variables": 80444,
+                  "clauses": 407932,
+                  "literals": 1066240
+                },
+                "w4r_prefix_links": {
+                  "clauses": 1072868,
+                  "literals": 2807954,
+                  "variables": 107219
+                }
+              },
+              "topology": {
+                "prefix_decks": 740,
+                "prefix_states": 782,
+                "prefix_links": 739,
+                "compact_swap_links": 867,
+                "emissions": 918,
+                "suffix_links": 128,
+                "mux_routes": 119,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1570,
+                "w4r_two_step_anchors": 0
+              },
+              "build_seconds": 37.67106220801361,
+              "build_rss_bytes": 426852352,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/83-en-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/83-en-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/83-en-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:57:44.901922+00:00",
+                "finished_utc": "2026-11-21T19:58:28.943924+00:00",
+                "awake_seconds": 44.041846,
+                "cpu_seconds": 42.292707,
+                "peak_rss_bytes": 426852352,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/83-en-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 10087945,
+            "compact_transport": 3627485,
+            "cut_factor": 2.7809749730184965,
+            "stock_eplus_peak_bytes": 9102419969,
+            "compact_eplus_peak_bytes": 5198171863,
+            "compact_pilot_price_peak_bytes": 4460687910
+          },
+          "fi": {
+            "stock_cnf": {
+              "variables": 1722847,
+              "clauses": 13832937,
+              "literals": 40906619
+            },
+            "stock_families": {
+              "key_and_root": {
+                "variables": 578164,
+                "clauses": 1504286,
+                "literals": 3800379
+              },
+              "prefix_deck": {
+                "variables": 366317,
+                "clauses": 87282,
+                "literals": 610974
+              },
+              "prefix_transport": {
+                "variables": 390334,
+                "clauses": 7450030,
+                "literals": 23745820
+              },
+              "move_factorization": {
+                "variables": 48847,
+                "clauses": 1862039,
+                "literals": 4263294
+              },
+              "suffix_transport": {
+                "variables": 147560,
+                "clauses": 1440670,
+                "literals": 4609906
+              },
+              "emissions": {
+                "variables": 6784,
+                "clauses": 34176,
+                "literals": 71552
+              },
+              "suffix_route": {
+                "variables": 80444,
+                "clauses": 407932,
+                "literals": 1066240
+              },
+              "w4r_prefix_links": {
+                "variables": 104397,
+                "clauses": 1046418,
+                "literals": 2738246
+              },
+              "w4r_prefix_two_step": {
+                "clauses": 104,
+                "literals": 208
+              }
+            },
+            "compact": {
+              "cnf": {
+                "variables": 1390507,
+                "clauses": 8141957,
+                "literals": 22885454
+              },
+              "families": {
+                "key_and_root": {
+                  "variables": 578164,
+                  "clauses": 1504286,
+                  "literals": 3800379
+                },
+                "prefix_deck": {
+                  "variables": 366317,
+                  "clauses": 87282,
+                  "literals": 610974
+                },
+                "prefix_transport": {
+                  "variables": 111934,
+                  "clauses": 2685230,
+                  "literals": 8412650
+                },
+                "move_factorization": {
+                  "variables": 48847,
+                  "clauses": 1862039,
+                  "literals": 4263294
+                },
+                "suffix_transport": {
+                  "variables": 93620,
+                  "clauses": 514490,
+                  "literals": 1921911
+                },
+                "emissions": {
+                  "variables": 6784,
+                  "clauses": 34176,
+                  "literals": 71552
+                },
+                "suffix_route": {
+                  "variables": 80444,
+                  "clauses": 407932,
+                  "literals": 1066240
+                },
+                "w4r_prefix_links": {
+                  "variables": 104397,
+                  "clauses": 1046418,
+                  "literals": 2738246
+                },
+                "w4r_prefix_two_step": {
+                  "clauses": 104,
+                  "literals": 208
+                }
+              },
+              "topology": {
+                "prefix_decks": 641,
+                "prefix_states": 782,
+                "prefix_links": 640,
+                "compact_swap_links": 764,
+                "emissions": 918,
+                "suffix_links": 124,
+                "mux_routes": 119,
+                "collapsed_suffix_links": 4,
+                "w4r_path_rounds": 1,
+                "w4r_anchored_observations": 790,
+                "w4r_position_prunes": 0,
+                "w4r_arc_prunes": 0,
+                "w4r_glyph_links": 1575,
+                "w4r_two_step_anchors": 1
+              },
+              "build_seconds": 35.70994020800572,
+              "build_rss_bytes": 418562048,
+              "timing": {
+                "command": [
+                  "/Users/vycdev/eyeloop/venv/bin/python",
+                  "-B",
+                  "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+                  "count",
+                  "compact",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/83-fi-7_8.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/83-fi-7_8.root.json",
+                  "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/83-fi-7_8-compact-count.json"
+                ],
+                "budget_seconds": 180,
+                "launched_utc": "2026-11-21T19:58:28.947745+00:00",
+                "finished_utc": "2026-11-21T19:59:10.931147+00:00",
+                "awake_seconds": 41.983257,
+                "cpu_seconds": 40.393052,
+                "peak_rss_bytes": 418562048,
+                "returncode": 0,
+                "watchdog": null,
+                "reaped": true,
+                "free_bytes_before": 123289600000,
+                "log": {
+                  "path": "generated/ck1571/tmp/83-fi-7_8-compact-count.log",
+                  "bytes": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                }
+              }
+            },
+            "stock_transport": 8890700,
+            "compact_transport": 3199720,
+            "cut_factor": 2.778586876351681,
+            "stock_eplus_peak_bytes": 8359655208,
+            "compact_eplus_peak_bytes": 4920426749,
+            "compact_pilot_price_peak_bytes": 4222347527
+          }
+        },
+        "estimated_peak_bytes": 5198171863,
+        "fits": true
+      }
+    }
+  },
+  "minimum_83_transport_cut": 2.778586876351681,
+  "historical_bytes_per_clause": 604.3297390640046,
+  "pilot_peak_bytes_per_clause": {
+    "stock": 520.9767899218909,
+    "compact": 518.5912339619392
+  },
+  "duplicate_sources": [
+    "notes/IDEAS.md",
+    "data/research-map.json"
+  ]
+}

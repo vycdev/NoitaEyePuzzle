@@ -1,0 +1,143 @@
+{
+  "utc": "2026-11-21T20:59:10.297361+00:00",
+  "awake_seconds": 6565.267,
+  "remaining_seconds": 6034.732,
+  "free_bytes": 120012800000,
+  "status": "WALL",
+  "solver_status": "CAPPED",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+      "solve",
+      "compact",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-fi-full.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/43-fi-full.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/43-fi-full.solver.json",
+      "817663.700159375",
+      "815864.500159375",
+      "1"
+    ],
+    "budget_seconds": 1800,
+    "launched_utc": "2026-11-21T20:29:10.715128+00:00",
+    "finished_utc": "2026-11-21T20:59:10.291121+00:00",
+    "awake_seconds": 1799.567208,
+    "cpu_seconds": 1775.767553,
+    "peak_rss_bytes": 2937257984,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "free_bytes_before": 120422400000,
+    "log": {
+      "path": "generated/ck1571/tmp/43-fi-full.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_hash": {
+    "path": "generated/ck1571/outputs/43-fi-full.solver.json",
+    "bytes": 3129,
+    "sha256": "93a8979b536cf47da77154c6c4e4a52645a4631771d1f4def7c7aed406c3cba6"
+  },
+  "first_certificate_awake_seconds": null,
+  "first_certificate_cpu_seconds": null,
+  "initial_cnf": {
+    "variables": 595883,
+    "clauses": 4671176,
+    "literals": 14269377
+  },
+  "initial_families": {
+    "key_and_root": {
+      "variables": 151172,
+      "clauses": 388989,
+      "literals": 987989
+    },
+    "prefix_deck": {
+      "variables": 195510,
+      "clauses": 74901,
+      "literals": 449406
+    },
+    "prefix_transport": {
+      "variables": 184962,
+      "clauses": 3417972,
+      "literals": 10867780
+    },
+    "move_factorization": {
+      "variables": 17105,
+      "clauses": 363188,
+      "literals": 866524
+    },
+    "w4r_prefix_links": {
+      "clauses": 426038,
+      "literals": 1097502,
+      "variables": 47134
+    },
+    "w4r_prefix_two_step": {
+      "clauses": 88,
+      "literals": 176
+    }
+  },
+  "final_cnf": {
+    "variables": 595883,
+    "clauses": 4671176,
+    "literals": 14269377
+  },
+  "final_families": {
+    "key_and_root": {
+      "variables": 151172,
+      "clauses": 388989,
+      "literals": 987989
+    },
+    "prefix_deck": {
+      "variables": 195510,
+      "clauses": 74901,
+      "literals": 449406
+    },
+    "prefix_transport": {
+      "variables": 184962,
+      "clauses": 3417972,
+      "literals": 10867780
+    },
+    "move_factorization": {
+      "variables": 17105,
+      "clauses": 363188,
+      "literals": 866524
+    },
+    "w4r_prefix_links": {
+      "clauses": 426038,
+      "literals": 1097502,
+      "variables": 47134
+    },
+    "w4r_prefix_two_step": {
+      "clauses": 88,
+      "literals": 176
+    }
+  },
+  "final_topology": {
+    "prefix_decks": 787,
+    "prefix_states": 910,
+    "prefix_links": 786,
+    "compact_swap_links": 786,
+    "emissions": 918,
+    "w4r_path_rounds": 1,
+    "w4r_anchored_observations": 918,
+    "w4r_position_prunes": 0,
+    "w4r_arc_prunes": 0,
+    "w4r_glyph_links": 2082,
+    "w4r_two_step_anchors": 42
+  },
+  "sat": {
+    "restarts": 41544,
+    "conflicts": 536672,
+    "decisions": 3688551,
+    "propagations": 4238200326
+  },
+  "replay_rejections": 0,
+  "certificates": 0,
+  "first": null,
+  "c1_indices": null,
+  "c1_grade": null,
+  "exact_plant_certificates": 0,
+  "readable_4gram_certificates": 0
+}

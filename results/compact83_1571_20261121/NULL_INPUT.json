@@ -1,0 +1,161 @@
+{
+  "utc": "2026-11-21T20:59:25.196380+00:00",
+  "awake_seconds": 6580.166,
+  "remaining_seconds": 6019.834,
+  "free_bytes": 120012800000,
+  "status": "READY",
+  "label": "29-en-null",
+  "packet": {
+    "path": "generated/ck1571/inputs/29-en-null.json",
+    "bytes": 21227,
+    "sha256": "a573eecdcd2529c2358916c32889886b8c6a304a23ade34b46657441294787db"
+  },
+  "root": {
+    "path": "generated/ck1571/inputs/29-en-7_8.root.json",
+    "bytes": 225240,
+    "sha256": "3acd5aa0020b31c42421f5b5c3968435060974ae618263b406e39eb2782d80d4"
+  },
+  "counts": {
+    "cnf": {
+      "variables": 367367,
+      "clauses": 2895319,
+      "literals": 8781790
+    },
+    "families": {
+      "key_and_root": {
+        "variables": 60410,
+        "clauses": 154948,
+        "literals": 390646
+      },
+      "prefix_deck": {
+        "variables": 96420,
+        "clauses": 61537,
+        "literals": 307685
+      },
+      "prefix_transport": {
+        "variables": 97424,
+        "clauses": 1700468,
+        "literals": 5369934
+      },
+      "move_factorization": {
+        "variables": 14304,
+        "clauses": 214251,
+        "literals": 527676
+      },
+      "suffix_transport": {
+        "variables": 35456,
+        "clauses": 304059,
+        "literals": 991862
+      },
+      "emissions": {
+        "variables": 6784,
+        "clauses": 27264,
+        "literals": 57728
+      },
+      "suffix_route": {
+        "variables": 28084,
+        "clauses": 203252,
+        "literals": 555968
+      },
+      "w4r_prefix_links": {
+        "clauses": 229540,
+        "literals": 580291,
+        "variables": 28485
+      }
+    },
+    "topology": {
+      "prefix_decks": 738,
+      "prefix_states": 782,
+      "prefix_links": 737,
+      "compact_swap_links": 865,
+      "emissions": 918,
+      "suffix_links": 128,
+      "mux_routes": 119,
+      "w4r_path_rounds": 1,
+      "w4r_anchored_observations": 790,
+      "w4r_position_prunes": 0,
+      "w4r_arc_prunes": 0,
+      "w4r_glyph_links": 2776,
+      "w4r_two_step_anchors": 116
+    },
+    "build_seconds": 9.252061249921098,
+    "build_rss_bytes": 183599104,
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+        "count",
+        "compact",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-null.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-7_8.root.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-en-null-count.json"
+      ],
+      "budget_seconds": 180,
+      "launched_utc": "2026-11-21T20:59:10.315616+00:00",
+      "finished_utc": "2026-11-21T20:59:25.192717+00:00",
+      "awake_seconds": 14.877078,
+      "cpu_seconds": 14.595901,
+      "peak_rss_bytes": 183599104,
+      "returncode": 0,
+      "watchdog": null,
+      "reaped": true,
+      "free_bytes_before": 120012800000,
+      "log": {
+        "path": "generated/ck1571/tmp/29-en-null-count.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "estimate_bytes": 1749727376,
+  "seed": 1568029003,
+  "shuffle_by_message": [
+    {
+      "eligible": 12,
+      "changed": 11,
+      "attempts": 2
+    },
+    {
+      "eligible": 13,
+      "changed": 13,
+      "attempts": 2
+    },
+    {
+      "eligible": 14,
+      "changed": 14,
+      "attempts": 1
+    },
+    {
+      "eligible": 13,
+      "changed": 12,
+      "attempts": 2
+    },
+    {
+      "eligible": 17,
+      "changed": 16,
+      "attempts": 2
+    },
+    {
+      "eligible": 15,
+      "changed": 14,
+      "attempts": 1
+    },
+    {
+      "eligible": 15,
+      "changed": 14,
+      "attempts": 1
+    },
+    {
+      "eligible": 15,
+      "changed": 15,
+      "attempts": 8
+    },
+    {
+      "eligible": 14,
+      "changed": 13,
+      "attempts": 1
+    }
+  ],
+  "protected_cells": 185
+}

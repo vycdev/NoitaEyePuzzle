@@ -1,0 +1,169 @@
+{
+  "utc": "2026-11-21T21:01:33.029504+00:00",
+  "awake_seconds": 6707.998,
+  "remaining_seconds": 5892.001,
+  "free_bytes": 120012800000,
+  "status": "UNSAT",
+  "solver_status": "UNSAT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+      "solve",
+      "compact",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-null.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-7_8.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-en-null.solver.json",
+      "819478.174380666",
+      "817678.974380666",
+      "400"
+    ],
+    "budget_seconds": 1800,
+    "launched_utc": "2026-11-21T20:59:25.198265+00:00",
+    "finished_utc": "2026-11-21T21:01:33.024239+00:00",
+    "awake_seconds": 127.825448,
+    "cpu_seconds": 127.17890799999999,
+    "peak_rss_bytes": 1620443136,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "free_bytes_before": 120012800000,
+    "log": {
+      "path": "generated/ck1571/tmp/29-en-null.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_hash": {
+    "path": "generated/ck1571/outputs/29-en-null.solver.json",
+    "bytes": 3993,
+    "sha256": "a26c2c10e0092f1a81b07a97fb34fe1de4475b87f7020194f9c6d54761df23f8"
+  },
+  "first_certificate_awake_seconds": null,
+  "first_certificate_cpu_seconds": null,
+  "initial_cnf": {
+    "variables": 367367,
+    "clauses": 2895319,
+    "literals": 8781790
+  },
+  "initial_families": {
+    "key_and_root": {
+      "variables": 60410,
+      "clauses": 154948,
+      "literals": 390646
+    },
+    "prefix_deck": {
+      "variables": 96420,
+      "clauses": 61537,
+      "literals": 307685
+    },
+    "prefix_transport": {
+      "variables": 97424,
+      "clauses": 1700468,
+      "literals": 5369934
+    },
+    "move_factorization": {
+      "variables": 14304,
+      "clauses": 214251,
+      "literals": 527676
+    },
+    "suffix_transport": {
+      "variables": 35456,
+      "clauses": 304059,
+      "literals": 991862
+    },
+    "emissions": {
+      "variables": 6784,
+      "clauses": 27264,
+      "literals": 57728
+    },
+    "suffix_route": {
+      "variables": 28084,
+      "clauses": 203252,
+      "literals": 555968
+    },
+    "w4r_prefix_links": {
+      "clauses": 229540,
+      "literals": 580291,
+      "variables": 28485
+    }
+  },
+  "final_cnf": {
+    "variables": 367367,
+    "clauses": 2897241,
+    "literals": 8787881
+  },
+  "final_families": {
+    "key_and_root": {
+      "variables": 60410,
+      "clauses": 154948,
+      "literals": 390646
+    },
+    "prefix_deck": {
+      "variables": 96420,
+      "clauses": 61537,
+      "literals": 307685
+    },
+    "prefix_transport": {
+      "variables": 97424,
+      "clauses": 1701962,
+      "literals": 5374416
+    },
+    "move_factorization": {
+      "variables": 14304,
+      "clauses": 214251,
+      "literals": 527676
+    },
+    "suffix_transport": {
+      "variables": 35456,
+      "clauses": 304487,
+      "literals": 993471
+    },
+    "emissions": {
+      "variables": 6784,
+      "clauses": 27264,
+      "literals": 57728
+    },
+    "suffix_route": {
+      "variables": 28084,
+      "clauses": 203252,
+      "literals": 555968
+    },
+    "w4r_prefix_links": {
+      "clauses": 229540,
+      "literals": 580291,
+      "variables": 28485
+    }
+  },
+  "final_topology": {
+    "prefix_decks": 738,
+    "prefix_states": 782,
+    "prefix_links": 737,
+    "compact_swap_links": 865,
+    "emissions": 918,
+    "suffix_links": 128,
+    "mux_routes": 119,
+    "w4r_path_rounds": 1,
+    "w4r_anchored_observations": 790,
+    "w4r_position_prunes": 0,
+    "w4r_arc_prunes": 0,
+    "w4r_glyph_links": 2776,
+    "w4r_two_step_anchors": 116,
+    "transport_refinement_rounds": 1,
+    "transport_refined_equalities": 964
+  },
+  "sat": {
+    "restarts": 5404,
+    "conflicts": 68035,
+    "decisions": 1147635,
+    "propagations": 242188895
+  },
+  "replay_rejections": 0,
+  "certificates": 0,
+  "first": null,
+  "c1_indices": null,
+  "c1_grade": null,
+  "exact_plant_certificates": 0,
+  "readable_4gram_certificates": 0
+}

@@ -1,0 +1,155 @@
+{
+  "utc": "2026-11-21T19:21:17.748951+00:00",
+  "awake_seconds": 692.746,
+  "remaining_seconds": 11907.254,
+  "free_bytes": 123289600000,
+  "status": "READ",
+  "solver_status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+      "solve",
+      "compact",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-full.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-full.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-en-full-compact.solver.json",
+      "813354.053278166",
+      "811554.853278166",
+      "1"
+    ],
+    "budget_seconds": 1800,
+    "launched_utc": "2026-11-21T19:17:21.049085+00:00",
+    "finished_utc": "2026-11-21T19:21:17.397518+00:00",
+    "awake_seconds": 236.347621,
+    "cpu_seconds": 218.095476,
+    "peak_rss_bytes": 1156300800,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "free_bytes_before": 123289600000,
+    "log": {
+      "path": "generated/ck1571/tmp/29-en-full-compact.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_hash": {
+    "path": "generated/ck1571/outputs/29-en-full-compact.solver.json",
+    "bytes": 33105,
+    "sha256": "e0dc5fc066402bf046e94bd883eead5fb85de7f36ab5e11c59570074f1aeb7db"
+  },
+  "first_certificate_awake_seconds": 235.62664112495258,
+  "first_certificate_cpu_seconds": 217.69936,
+  "initial_cnf": {
+    "variables": 280338,
+    "clauses": 2229696,
+    "literals": 6821125
+  },
+  "initial_families": {
+    "key_and_root": {
+      "variables": 50354,
+      "clauses": 128943,
+      "literals": 325033
+    },
+    "prefix_deck": {
+      "variables": 97452,
+      "clauses": 73537,
+      "literals": 367557
+    },
+    "prefix_transport": {
+      "variables": 92408,
+      "clauses": 1633879,
+      "literals": 5140695
+    },
+    "move_factorization": {
+      "variables": 10411,
+      "clauses": 152749,
+      "literals": 377676
+    },
+    "w4r_prefix_links": {
+      "variables": 29713,
+      "clauses": 240588,
+      "literals": 610164
+    }
+  },
+  "final_cnf": {
+    "variables": 280338,
+    "clauses": 2231393,
+    "literals": 6826215
+  },
+  "final_families": {
+    "key_and_root": {
+      "variables": 50354,
+      "clauses": 128943,
+      "literals": 325033
+    },
+    "prefix_deck": {
+      "variables": 97452,
+      "clauses": 73537,
+      "literals": 367557
+    },
+    "prefix_transport": {
+      "variables": 92408,
+      "clauses": 1635576,
+      "literals": 5145785
+    },
+    "move_factorization": {
+      "variables": 10411,
+      "clauses": 152749,
+      "literals": 377676
+    },
+    "w4r_prefix_links": {
+      "variables": 29713,
+      "clauses": 240588,
+      "literals": 610164
+    }
+  },
+  "final_topology": {
+    "prefix_decks": 757,
+    "prefix_states": 910,
+    "prefix_links": 756,
+    "compact_swap_links": 699,
+    "compact_direct_links": 57,
+    "emissions": 918,
+    "w4r_path_rounds": 1,
+    "w4r_anchored_observations": 918,
+    "w4r_position_prunes": 0,
+    "w4r_arc_prunes": 0,
+    "w4r_glyph_links": 3178,
+    "w4r_two_step_anchors": 128,
+    "transport_refinement_rounds": 5,
+    "transport_refined_equalities": 849
+  },
+  "sat": {
+    "restarts": 10299,
+    "conflicts": 101598,
+    "decisions": 797366,
+    "propagations": 530589693
+  },
+  "replay_rejections": 0,
+  "certificates": 1,
+  "first": {
+    "correct": 1027,
+    "exact_text": true,
+    "exact_move_rows": 24,
+    "move_rows": 27,
+    "exact_move_entries": 772,
+    "move_entries": 783,
+    "exact_reset_slots": 29,
+    "exact_reset_slots_after_global_relabelling": 29,
+    "reset_slots": 29,
+    "unchanged_observed_glyph_names": 29,
+    "observed_glyph_names": 29,
+    "supplied_readers": 27,
+    "hidden_correct": 0,
+    "hidden_total": 0,
+    "replay_messages": 9,
+    "text_sha256": "2694acb2a386fd9eee9956dbd0fb1159f3a981a72a9b57d47c990592922a3863"
+  },
+  "c1_indices": null,
+  "c1_grade": null,
+  "exact_plant_certificates": 1,
+  "readable_4gram_certificates": 0
+}

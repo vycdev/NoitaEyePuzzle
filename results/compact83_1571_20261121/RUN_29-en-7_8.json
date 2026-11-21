@@ -1,0 +1,211 @@
+{
+  "utc": "2026-11-21T21:07:35.332619+00:00",
+  "awake_seconds": 7070.3,
+  "remaining_seconds": 5529.699,
+  "free_bytes": 120012800000,
+  "status": "READ",
+  "solver_status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+      "solve",
+      "compact",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-7_8.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-7_8.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-en-7_8.solver.json",
+      "819606.013476583",
+      "817806.813476583",
+      "1"
+    ],
+    "budget_seconds": 1800,
+    "launched_utc": "2026-11-21T21:01:33.037945+00:00",
+    "finished_utc": "2026-11-21T21:07:35.221790+00:00",
+    "awake_seconds": 362.18251,
+    "cpu_seconds": 359.557,
+    "peak_rss_bytes": 1665417216,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "free_bytes_before": 120012800000,
+    "log": {
+      "path": "generated/ck1571/tmp/29-en-7_8.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_hash": {
+    "path": "generated/ck1571/outputs/29-en-7_8.solver.json",
+    "bytes": 35215,
+    "sha256": "5fb1878ff6cc3c5ee8946af76d2b16e5e6a7a7936dbceeecb2d94795d642d80b"
+  },
+  "first_certificate_awake_seconds": 361.8277240419993,
+  "first_certificate_cpu_seconds": 359.267163,
+  "initial_cnf": {
+    "variables": 367367,
+    "clauses": 2895319,
+    "literals": 8781790
+  },
+  "initial_families": {
+    "key_and_root": {
+      "variables": 60410,
+      "clauses": 154948,
+      "literals": 390646
+    },
+    "prefix_deck": {
+      "variables": 96420,
+      "clauses": 61537,
+      "literals": 307685
+    },
+    "prefix_transport": {
+      "variables": 97424,
+      "clauses": 1700468,
+      "literals": 5369934
+    },
+    "move_factorization": {
+      "variables": 14304,
+      "clauses": 214251,
+      "literals": 527676
+    },
+    "suffix_transport": {
+      "variables": 35456,
+      "clauses": 304059,
+      "literals": 991862
+    },
+    "emissions": {
+      "variables": 6784,
+      "clauses": 27264,
+      "literals": 57728
+    },
+    "suffix_route": {
+      "variables": 28084,
+      "clauses": 203252,
+      "literals": 555968
+    },
+    "w4r_prefix_links": {
+      "clauses": 229540,
+      "literals": 580291,
+      "variables": 28485
+    }
+  },
+  "final_cnf": {
+    "variables": 367367,
+    "clauses": 2898652,
+    "literals": 8792733
+  },
+  "final_families": {
+    "key_and_root": {
+      "variables": 60410,
+      "clauses": 154948,
+      "literals": 390646
+    },
+    "prefix_deck": {
+      "variables": 96420,
+      "clauses": 61537,
+      "literals": 307685
+    },
+    "prefix_transport": {
+      "variables": 97424,
+      "clauses": 1702619,
+      "literals": 5376386
+    },
+    "move_factorization": {
+      "variables": 14304,
+      "clauses": 214251,
+      "literals": 527676
+    },
+    "suffix_transport": {
+      "variables": 35456,
+      "clauses": 305241,
+      "literals": 996353
+    },
+    "emissions": {
+      "variables": 6784,
+      "clauses": 27264,
+      "literals": 57728
+    },
+    "suffix_route": {
+      "variables": 28084,
+      "clauses": 203252,
+      "literals": 555968
+    },
+    "w4r_prefix_links": {
+      "clauses": 229540,
+      "literals": 580291,
+      "variables": 28485
+    }
+  },
+  "final_topology": {
+    "prefix_decks": 738,
+    "prefix_states": 782,
+    "prefix_links": 737,
+    "compact_swap_links": 865,
+    "emissions": 918,
+    "suffix_links": 128,
+    "mux_routes": 119,
+    "w4r_path_rounds": 1,
+    "w4r_anchored_observations": 790,
+    "w4r_position_prunes": 0,
+    "w4r_arc_prunes": 0,
+    "w4r_glyph_links": 2776,
+    "w4r_two_step_anchors": 116,
+    "transport_refinement_rounds": 10,
+    "transport_refined_equalities": 1670
+  },
+  "sat": {
+    "restarts": 13331,
+    "conflicts": 161310,
+    "decisions": 1378379,
+    "propagations": 905169816
+  },
+  "replay_rejections": 0,
+  "certificates": 1,
+  "first": {
+    "correct": 1027,
+    "exact_text": true,
+    "exact_move_rows": 24,
+    "move_rows": 27,
+    "exact_move_entries": 765,
+    "move_entries": 783,
+    "exact_reset_slots": 29,
+    "exact_reset_slots_after_global_relabelling": 29,
+    "reset_slots": 29,
+    "unchanged_observed_glyph_names": 29,
+    "observed_glyph_names": 29,
+    "supplied_readers": 27,
+    "hidden_correct": 128,
+    "hidden_total": 128,
+    "replay_messages": 9,
+    "text_sha256": "2694acb2a386fd9eee9956dbd0fb1159f3a981a72a9b57d47c990592922a3863",
+    "old4": -2.0034761847437585,
+    "S": -2.0787265886077644
+  },
+  "c1_indices": {
+    "C1": 0,
+    "R2": 0,
+    "R0_guarded": 0
+  },
+  "c1_grade": {
+    "correct": 1027,
+    "exact_text": true,
+    "exact_move_rows": 24,
+    "move_rows": 27,
+    "exact_move_entries": 765,
+    "move_entries": 783,
+    "exact_reset_slots": 29,
+    "exact_reset_slots_after_global_relabelling": 29,
+    "reset_slots": 29,
+    "unchanged_observed_glyph_names": 29,
+    "observed_glyph_names": 29,
+    "supplied_readers": 27,
+    "hidden_correct": 128,
+    "hidden_total": 128,
+    "replay_messages": 9,
+    "text_sha256": "2694acb2a386fd9eee9956dbd0fb1159f3a981a72a9b57d47c990592922a3863",
+    "old4": -2.0034761847437585,
+    "S": -2.0787265886077644
+  },
+  "exact_plant_certificates": 1,
+  "readable_4gram_certificates": 1
+}

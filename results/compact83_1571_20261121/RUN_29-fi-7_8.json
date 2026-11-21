@@ -1,0 +1,137 @@
+{
+  "utc": "2026-11-21T21:07:41.686127+00:00",
+  "awake_seconds": 7076.654,
+  "remaining_seconds": 5523.346,
+  "free_bytes": 120012800000,
+  "status": "READ",
+  "solver_status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+      "solve",
+      "compact",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-fi-7_8.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-fi-7_8.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-fi-7_8.solver.json",
+      "819968.309142208",
+      "818169.109142208",
+      "1"
+    ],
+    "budget_seconds": 1800,
+    "launched_utc": "2026-11-21T21:07:35.334995+00:00",
+    "finished_utc": "2026-11-21T21:07:41.582982+00:00",
+    "awake_seconds": 6.248048,
+    "cpu_seconds": 6.087225,
+    "peak_rss_bytes": 148930560,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "free_bytes_before": 120012800000,
+    "log": {
+      "path": "generated/ck1571/tmp/29-fi-7_8.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_hash": {
+    "path": "generated/ck1571/outputs/29-fi-7_8.solver.json",
+    "bytes": 35673,
+    "sha256": "a4f46cbafb2667cdf1c8222d81d4f8a6cec57e0c3d0deebae9387b3f77030e5e"
+  },
+  "first_certificate_awake_seconds": 5.902431332971901,
+  "first_certificate_cpu_seconds": 5.88988,
+  "initial_cnf": {
+    "variables": 18481,
+    "clauses": 47573,
+    "literals": 121311
+  },
+  "initial_families": {
+    "key_and_root": {
+      "variables": 18481,
+      "clauses": 47573,
+      "literals": 121311
+    }
+  },
+  "final_cnf": {
+    "variables": 18481,
+    "clauses": 47573,
+    "literals": 121311
+  },
+  "final_families": {
+    "key_and_root": {
+      "variables": 18481,
+      "clauses": 47573,
+      "literals": 121311
+    }
+  },
+  "final_topology": {
+    "prefix_decks": 1,
+    "prefix_states": 782,
+    "prefix_links": 0,
+    "emissions": 918,
+    "collapsed_suffix_links": 128,
+    "w4r_path_rounds": 1,
+    "w4r_anchored_observations": 790,
+    "w4r_position_prunes": 0,
+    "w4r_arc_prunes": 0,
+    "w4r_glyph_links": 0,
+    "w4r_two_step_anchors": 81
+  },
+  "sat": {
+    "restarts": 0,
+    "conflicts": 35,
+    "decisions": 11355,
+    "propagations": 43016
+  },
+  "replay_rejections": 0,
+  "certificates": 1,
+  "first": {
+    "correct": 1027,
+    "exact_text": true,
+    "exact_move_rows": 20,
+    "move_rows": 27,
+    "exact_move_entries": 753,
+    "move_entries": 783,
+    "exact_reset_slots": 29,
+    "exact_reset_slots_after_global_relabelling": 29,
+    "reset_slots": 29,
+    "unchanged_observed_glyph_names": 29,
+    "observed_glyph_names": 29,
+    "supplied_readers": 27,
+    "hidden_correct": 128,
+    "hidden_total": 128,
+    "replay_messages": 9,
+    "text_sha256": "c1891051d5ab59fd3130b082f4e96ead3bf28219648ba42b9294954897a7a682",
+    "old4": -1.7538154417664693,
+    "S": -1.5793272609031894
+  },
+  "c1_indices": {
+    "C1": 0,
+    "R2": 0,
+    "R0_guarded": 0
+  },
+  "c1_grade": {
+    "correct": 1027,
+    "exact_text": true,
+    "exact_move_rows": 20,
+    "move_rows": 27,
+    "exact_move_entries": 753,
+    "move_entries": 783,
+    "exact_reset_slots": 29,
+    "exact_reset_slots_after_global_relabelling": 29,
+    "reset_slots": 29,
+    "unchanged_observed_glyph_names": 29,
+    "observed_glyph_names": 29,
+    "supplied_readers": 27,
+    "hidden_correct": 128,
+    "hidden_total": 128,
+    "replay_messages": 9,
+    "text_sha256": "c1891051d5ab59fd3130b082f4e96ead3bf28219648ba42b9294954897a7a682",
+    "old4": -1.7538154417664693,
+    "S": -1.5793272609031894
+  },
+  "exact_plant_certificates": 1,
+  "readable_4gram_certificates": 1
+}

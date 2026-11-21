@@ -1,0 +1,153 @@
+{
+  "utc": "2026-11-21T19:22:12.868658+00:00",
+  "awake_seconds": 747.865,
+  "remaining_seconds": 11852.134,
+  "free_bytes": 123289600000,
+  "status": "READ",
+  "solver_status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/ck1571_worker.py",
+      "solve",
+      "stock",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-full.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/inputs/29-en-full.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ck1571/outputs/29-en-full-stock.solver.json",
+      "813590.754844666",
+      "811791.554844666",
+      "1"
+    ],
+    "budget_seconds": 1800,
+    "launched_utc": "2026-11-21T19:21:17.751577+00:00",
+    "finished_utc": "2026-11-21T19:22:12.841682+00:00",
+    "awake_seconds": 55.089916,
+    "cpu_seconds": 50.76653,
+    "peak_rss_bytes": 1347846144,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "free_bytes_before": 123289600000,
+    "log": {
+      "path": "generated/ck1571/tmp/29-en-full-stock.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver_hash": {
+    "path": "generated/ck1571/outputs/29-en-full-stock.solver.json",
+    "bytes": 32990,
+    "sha256": "e834462dc6d2cd761bd12101b81433745eb2fdc38279567ae302d3c9152e8080"
+  },
+  "first_certificate_awake_seconds": 54.40553929191083,
+  "first_certificate_cpu_seconds": 50.463043,
+  "initial_cnf": {
+    "variables": 303405,
+    "clauses": 2587152,
+    "literals": 7959839
+  },
+  "initial_families": {
+    "key_and_root": {
+      "variables": 50354,
+      "clauses": 128943,
+      "literals": 325033
+    },
+    "prefix_deck": {
+      "variables": 97452,
+      "clauses": 73537,
+      "literals": 367557
+    },
+    "prefix_transport": {
+      "variables": 115475,
+      "clauses": 1991335,
+      "literals": 6279409
+    },
+    "move_factorization": {
+      "variables": 10411,
+      "clauses": 152749,
+      "literals": 377676
+    },
+    "w4r_prefix_links": {
+      "variables": 29713,
+      "clauses": 240588,
+      "literals": 610164
+    }
+  },
+  "final_cnf": {
+    "variables": 303405,
+    "clauses": 2587152,
+    "literals": 7959839
+  },
+  "final_families": {
+    "key_and_root": {
+      "variables": 50354,
+      "clauses": 128943,
+      "literals": 325033
+    },
+    "prefix_deck": {
+      "variables": 97452,
+      "clauses": 73537,
+      "literals": 367557
+    },
+    "prefix_transport": {
+      "variables": 115475,
+      "clauses": 1991335,
+      "literals": 6279409
+    },
+    "move_factorization": {
+      "variables": 10411,
+      "clauses": 152749,
+      "literals": 377676
+    },
+    "w4r_prefix_links": {
+      "variables": 29713,
+      "clauses": 240588,
+      "literals": 610164
+    }
+  },
+  "final_topology": {
+    "prefix_decks": 757,
+    "prefix_states": 910,
+    "prefix_links": 756,
+    "compact_swap_links": 699,
+    "compact_direct_links": 57,
+    "emissions": 918,
+    "w4r_path_rounds": 1,
+    "w4r_anchored_observations": 918,
+    "w4r_position_prunes": 0,
+    "w4r_arc_prunes": 0,
+    "w4r_glyph_links": 3178,
+    "w4r_two_step_anchors": 128
+  },
+  "sat": {
+    "restarts": 949,
+    "conflicts": 11390,
+    "decisions": 352751,
+    "propagations": 42272540
+  },
+  "replay_rejections": 0,
+  "certificates": 1,
+  "first": {
+    "correct": 1027,
+    "exact_text": true,
+    "exact_move_rows": 24,
+    "move_rows": 27,
+    "exact_move_entries": 772,
+    "move_entries": 783,
+    "exact_reset_slots": 29,
+    "exact_reset_slots_after_global_relabelling": 29,
+    "reset_slots": 29,
+    "unchanged_observed_glyph_names": 29,
+    "observed_glyph_names": 29,
+    "supplied_readers": 27,
+    "hidden_correct": 0,
+    "hidden_total": 0,
+    "replay_messages": 9,
+    "text_sha256": "2694acb2a386fd9eee9956dbd0fb1159f3a981a72a9b57d47c990592922a3863"
+  },
+  "c1_indices": null,
+  "c1_grade": null,
+  "exact_plant_certificates": 1,
+  "readable_4gram_certificates": 0
+}
