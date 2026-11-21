@@ -1,3 +1,91 @@
+## Daily summary — November 21, 2026, step 1564
+
+We gave the program 330 letters from each of four new practice puzzles shaped like the game's messages.
+With clues about repeated passages it read two of the four puzzles.
+Without those clues it read one of the four puzzles in the same time.
+The shuffled comparison produced no chosen answer.
+The copy clues added at least one successful read without costing any.
+
+## Step 1564 · TIEPAIR330
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1564-PREFLIGHT | Replay the 1560 EN0 tie derivation and both formulas, then check a seven-card practice puzzle. | PASS. EN0 tie and repair hashes matched 1560, both formulas matched the archived inventories and rebuilt digests, and 80 keys and four seven-card texts matched brute force. |
+| 1564-PILOT | Test opened FI0 and a tied matched shuffle concurrently. | PILOT_PASS. FI0 C1 1019, shuffle UNSAT. |
+| 1564-GATE | Compare trimmed blind copy ties and no ties on four sealed puzzles given 330 letters. | TIED330-FAIL 2/4 and UNTIED330-FAIL 1/4. TIES-HELP. Wrong picks 0/0. Tied shuffle UNSAT. |
+| 1564-TIME | Give up to two shared misses a 3,600 CPU-second untied rerun. | FI0 muddle, 44 certificates, best 1,009 correct, C1 abstained. FI1 wall with zero certificates. Zero gate credit. |
+
+| Law | Readers | Cards | Source geometry and ties | Given letters | Budget | Tracked-number result |
+| --- | --- | ---: | --- | ---: | --- | --- |
+| L1249 | Supplied floor | 29 | Fresh sealed 1554 Eye geometry, tied and untied | 330/1,027 | 1,200 awake s per arm, up to 400 texts | TIED330-FAIL 2/4 and UNTIED330-FAIL 1/4. TIES-HELP. Wrong picks 0/0. Tied shuffle UNSAT. [Report](TIEPAIR330_20261121.md) |
+
+<!-- Folded step1562_IDEAS_ROWS.md; sha256 da815a2aa1044bb1f468eafdfbc11e3e4610f2203434e5ba743aba08599dd718 -->
+
+# Step 1562 · UNTIEDFLOOR
+
+Readable synthetic practice text appeared. The panel read 3/4 at 300 letters, 0/4 at 270 letters, with 0 wrong picks and a silent shuffle.
+
+| Law | Readers | Cards | Geometry | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Opened Eye-geometry plants, untied | 300, 270 | 1,200 s and 400 texts per child | 3/4 at 300 letters, 0/4 at 270 letters, 300 had 1 WALL and 0 MUDDLE, 270 had 4 WALL and 0 MUDDLE. 300 known letters was the lowest FLOOR-KEEPS rung. [Report](UNTIEDFLOOR_20261121.md) |
+
+<!-- Folded step1563_IDEAS_ROWS.md; sha256 fda3090f103bb61ab20f641aa741cefcab1801b3f283903064d4ccd5defe03e2 -->
+
+# Step 1563 · COREGATE360 independent grade and FLATLAW
+
+Three synthetic COREGATE360 roots gave readable picks with 1,027, 1,025 and 1,014 characters correct, and the independent replay certified the remaining differences under the supplied oracle ties. The flatness pilot could not distinguish move laws across both languages, and the eyes moved inside all 40 pilot intervals after counting shared openings and copy-window cells once.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1563-CORE360 | Verify the sealed 360-letter oracle-tie gate and independently replay every returned witness. | CORE360-PASS for the oracle-tie practice setup. 3/4 roots, 801 exact nine-message certificate replays, zero wrong picks, 4/4 UNSAT shuffles and zero disagreements with the job grader. EN0/EN1/FI1 first certificate at 4,451.872/116.641/1,140.344 awake s. FI0 capped with zero certificates. [Grade](COREGATE360_GRADE_20261121.md) |
+| 1563-FLATLAW | Check whether glyph flatness separates five move laws, two reader rules and two source models. | FLAT-UNPOWERED. 2,000 draws, 0/190 pairs under p=.01 in both languages, best pair .0939/.0892. Zero main draws under the pilot stop rule. [Report](FLATLAW_20261121.md) |
+| 1563-COUNTS | Compare fixed Eye count masks and test base-5 marginal structure by random relabelling of the 83 counts. | Descriptive. Full Eye flatness .99815414 fell below 33/40 pilot intervals. Deduplicated flatness .99833881 was inside 40/40. Against the closest pilot arm the deficit fell 47%. Digit p=.6570/.7138/.9715 over 10,000 relabellings. Zero law exclusions or new Eye facts. [Counts](../results/flatlaw_1563_20261121/B4.json) |
+
+<!-- Folded step1565_IDEAS_ROWS.md; sha256 b0dbb94a98ec8dbfb81afdc3bec204df7e2fa5cfeb0029de17cdcb214bee0d8a -->
+
+# Step 1565 BLINDGATE360
+
+We sealed four new practice puzzles and tested whether ties inferred from the coded messages were compatible with the planted keys. One Finnish key failed that check, so the long run was held back even though the opened English rehearsal recovered every letter and passed the restart test.
+
+| Step | Idea | Test | Result |
+|---|---|---|---|
+| 1565 | L1249, floor readers, 29 cards, Eye geometry | Trimmed blind ties and untied, 360 supplied letters, fresh sealed cohort, 7,200 s per run | Pending gate result. The job was ineligible after the tied planted-key check returned SAT for 3/4. [Report](BLINDGATE360_20261121.md) |
+
+<!-- Folded step1566_IDEAS_ROWS.md; sha256 c8b1eb9341c93f861451cdea4e16ee1ddfd832f0b215ef8b9fb7085850b252b1 -->
+
+# Step 1566 · MUDDLEESCAPE
+
+C1 selected no readable synthetic text. Neither continuation rescued a development muddle at the common CPU budget, so the development rule stopped transfer.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1566-MUDDLEESCAPE | After the first legal text, use temporary disagreement constraints or phase preferences against recent majorities. Compare with unchanged E+P and C1 on opened plants. | MUDDLE-NONE. Consensus 0/2 and phase 0/2 development rescues with 0 wrong C1 picks in the full runs. [Report](MUDDLEESCAPE_20261121.md) |
+
+Tracked-number line · L1249, floor readers, 29 cards, Eye geometry, 330 known letters, consensus 0/2 and phase 0/2 English muddle rescues.
+
+<!-- Folded step1567_IDEAS_ROWS.md; sha256 2ee06db107ab673bb8b3627f2be0cd8b9b94e53f3c25da726e056c19957e679b -->
+
+# Step 1567 UNTIEDGATE360
+
+The untied rehearsal recovered all 1,027 letters of the opened English puzzle and passed the restart test, and the runner accepted the sealed four-root gate. The opened audit found that blind ties excluded two of 14 planted keys, and neither proposed revision restored the excluded holdout key.
+
+| Step | Idea | Test | Result |
+|---|---|---|---|
+| 1567-GATE | Untied 29-card L1249 recovery at 360 supplied letters | Four sealed roots at 7,200 s each, four untied shuffles at 4,200 s each, exact replay with 98% plus proven equivalence | PENDING. Accepted 17:21:04 UTC. Opened EN0 read 1,027/1,027 with exact nine-message replay and no repeated finished work after restart. [Report](UNTIEDGATE360_20261121.md) |
+| 1567-TIES | Test whether deeper trimming and repair support protect a planted key | Four-cell deterministic ties on 14 opened plants and 13 matched shuffles, plus seven held-out cases for two frozen revisions | NOTHING for a safe hard-tie rule. Baseline excluded 2/14. Both revisions still excluded 1/7 on holdout and kept 420/1,428 pairs beyond the background. All 13 shuffles had zero extra pairs. [Audit](../results/untiedgate360_1567_20261121/STAGE4.json) |
+
+<!-- Folded step1569_IDEAS_ROWS.md; sha256 81b28c03c8c0930aa6fd1e4ae884e608154db3e02db1bd36635be001db811808 -->
+
+# Step 1569 · NGRAMWALL
+
+Zero-count letter pairs rejected 5 of 200 held-out English passages and 138 of 200 Finnish passages, above the 1% stop limit. They also ruled out both previously readable Finnish puzzles using the supplied letters alone, so the paired searches never launched.
+
+| Step / tier | Hypothesis and check | Result |
+| --- | --- | --- |
+| 1569 / Tier 1 | Append zero-count bigrams or bigrams and trigrams to frozen 1549 E+P, with its unchanged C1 selector. Require at most 1% prose exclusions and an EN0 build below 3 GiB before a paired search. | **NGRAM-UNSAFE.** Stage 0 passed 60 exhaustive toy comparisons and both baseline keyed replays. Either order rejects 21/21 wrong English development texts, 798/798 wrong held-out FI0 texts and every exact text in those archives. Pairs alone reject all five evaluator keys. No new reads, paired searches or gate credit. [Report](NGRAMWALL_20261121.md) |
+
+**Tracked numbers** · L1249, floor readers, 29 cards, Eye geometry, untied, 330 known letters. Pairs added 110,089 EN0 clauses. English/Finnish holdout exclusion was 2.5%/69.0% for pairs and 86.5%/100% for triples, so neither order advanced.
+
 ## Daily summary — November 21, 2026, step 1560
 
 We gave the program 330 characters from each of four new practice puzzles shaped like the game's messages.

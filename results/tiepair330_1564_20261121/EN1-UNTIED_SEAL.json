@@ -1,0 +1,64 @@
+{
+  "label": "en1",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "launched_utc": "2026-11-21T16:53:30.134551+00:00",
+    "budget_seconds": 1200,
+    "free_bytes_before": 129433600000,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tp1564_worker.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tp1564/packets/en1/full.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tp1564/packets/en1/root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tp1564/outputs/en1-untied.json",
+      "804123.175969041",
+      "802923.975969041",
+      "-"
+    ],
+    "wall_seconds": 1200.287993,
+    "awake_seconds": 1200.288336,
+    "cpu_seconds": 1168.269571,
+    "solver_conflicts": 663877,
+    "reaped": true,
+    "watchdog": "time",
+    "peak_rss_bytes": 1606942720,
+    "returncode": -9,
+    "log": {
+      "path": "generated/tp1564/outputs/en1-untied.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 1,
+  "messages_replayed": 9,
+  "first_certificate_seconds": 806.8676549589727,
+  "certificate_file": {
+    "path": "generated/tp1564/certificates/en1-untied.jsonl",
+    "bytes": 5088,
+    "sha256": "b634994a629237b5ed4157e17c9e669afabb08a55919d474ae8063a9b43e56a0"
+  },
+  "solver_snapshot": {
+    "path": "generated/tp1564/outputs/en1-untied.json",
+    "bytes": 36477,
+    "sha256": "780706e79ee8e742455efdea7cdae2eb58d751bc6bcaafd6e18210b72a458f40"
+  },
+  "readable_pool": 1,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "94700e136bfafe862c0f27135f52723691a10ef24e2dbcdffded197aed195c7a",
+  "pick": {
+    "path": "generated/tp1564/certificates/en1-untied-pick.json",
+    "bytes": 18136,
+    "sha256": "b9dc143c80974f20b1dd40c3b1a3c0a82aae94f9ef56b943b2bf1444823029e3"
+  },
+  "tie_clauses": 0,
+  "initial_cnf": {
+    "variables": 555022,
+    "clauses": 4322615,
+    "literals": 12815756
+  },
+  "evaluable": true,
+  "solver_conflicts": 663877
+}

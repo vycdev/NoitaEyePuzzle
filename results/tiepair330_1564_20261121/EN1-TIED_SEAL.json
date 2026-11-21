@@ -1,0 +1,64 @@
+{
+  "label": "en1",
+  "engine": "E+P",
+  "status": "EXHAUSTED",
+  "timing": {
+    "launched_utc": "2026-11-21T16:53:30.123845+00:00",
+    "budget_seconds": 1200,
+    "free_bytes_before": 129433600000,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tp1564_worker.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tp1564/packets/en1/full.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tp1564/packets/en1/root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tp1564/outputs/en1-tied.json",
+      "804123.1652755409",
+      "802923.965275541",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tp1564/outputs/en1-trim4.json"
+    ],
+    "wall_seconds": 823.06925,
+    "awake_seconds": 823.06934,
+    "cpu_seconds": 793.60704,
+    "solver_conflicts": 529978,
+    "reaped": true,
+    "watchdog": null,
+    "peak_rss_bytes": 1546076160,
+    "returncode": 0,
+    "log": {
+      "path": "generated/tp1564/outputs/en1-tied.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 1,
+  "messages_replayed": 9,
+  "first_certificate_seconds": 819.9343997091055,
+  "certificate_file": {
+    "path": "generated/tp1564/certificates/en1-tied.jsonl",
+    "bytes": 5088,
+    "sha256": "4891060139f8162a2a2c54bab2d0826912a01e1fe240a35304362bb31df27982"
+  },
+  "solver_snapshot": {
+    "path": "generated/tp1564/outputs/en1-tied.json",
+    "bytes": 33882,
+    "sha256": "5862245ffc7751be6ce36889bf85bcd595dc11b8a85e5eda5c6c5285c8b929d0"
+  },
+  "readable_pool": 1,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "94700e136bfafe862c0f27135f52723691a10ef24e2dbcdffded197aed195c7a",
+  "pick": {
+    "path": "generated/tp1564/certificates/en1-tied-pick.json",
+    "bytes": 18136,
+    "sha256": "c2195870629d67eba906b81bccc6a1081a62c72840416563cd6dadddaef59766"
+  },
+  "tie_clauses": 8208,
+  "initial_cnf": {
+    "variables": 555022,
+    "clauses": 4330823,
+    "literals": 12832118
+  },
+  "evaluable": true,
+  "solver_conflicts": 529978
+}
