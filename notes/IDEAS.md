@@ -1,3 +1,51 @@
+## Daily summary — November 21, 2026, step 1574
+
+We used the first appearance of each card across nine practice messages to guess where the card started.
+The English test at 43 cards guessed five places correctly, too few to try the 83-card search.
+Both 43-card tests ran out of time, and the Finnish solver dropped its three active guesses before stopping.
+At 29 cards the solver confirmed the known text and recovered all 128 withheld letters in a separate test.
+The shuffled control produced no answer, so the next test will measure how much knowing the common card moves helps at 83 cards.
+
+## Step 1574 · NAMEVOTE83
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1574-NAMEVOTE | First emissions across resets can predict at least 40% of reset slots with at least 95% accuracy on the full-text 43-card English pilot. Check exact key sets on seven and nine cards. | NOTHING for the proposed reach gain, NAMEVOTE-WEAK. English 43 voted 5/43, 5/5 correct. Finnish 43 voted 4/43, 3/4 correct. All 546 toy keys matched, including corrected wrong guesses. |
+| 1574-ASSUMPTIONS | Keep votes temporary and let the frozen compact solver retract them. Try 29 and 43 English and the 43 Finnish diagnostic after the weak pilot. | 29 English matched the earlier certificate in 248.45 s versus 235.63 s. Both 43-card runs capped at 1,800 s. Finnish dropped all three active votes and ran 88 unassumed slices. The power rule held back the 83-card search. |
+| 1574-SUFFIX | Use only known letters to vote at the largest certified size. Test the unchanged practice packet and the matched suffix shuffle. | 29 English recovered all 128 withheld letters in 244.57 s. Shuffle UNSAT in 327.57 s after retracting the active vote. |
+
+| Law | Readers | Source geometry and ties | Given letters | Largest deck certified | Budget |
+| --- | --- | --- | --- | ---: | --- |
+| L1249 | Supplied floor | Nine-message Eye geometry, untied | Full 1,027 | 29 | 1,800 awake s and 6 GiB per search, one thread. [Report](NAMEVOTE83_20261121.md) |
+
+<!-- Folded step1572_IDEAS_ROWS.md; sha256 d947f824c81bc016ab3de26aef38d79b617696cd02e06e69ff6697313f5ec693 -->
+
+# Step 1572 ROWDOM43
+
+Exact filtering of short known-text windows preserved the legal practice keys but reduced the 43-card English row domains by only 2.86%, and only one row shrank below 1,000 moves. It missed both pilot thresholds, so the search ladder and suffix-shuffle null were skipped.
+
+| Step | Idea | Test | Result |
+|---|---|---|---|
+| 1572-ROWDOM | Filter whole L1249 move rows before frozen E+P to reduce the 43-card English search | Two- to nine-read windows, card matching, and implied move clauses on opened synthetic full text. Exhaustive 7/9-card comparisons and exact planted-key checks. | Tier 1, NOTHING for the proposed search lead, ROWDOM-WEAK. English 428.80 to 417.09 root to 416.54 final row bits and 1 row below 1,000. Finnish 428.80 to 406.53 to 402.20 and 3 rows. No readable search output. [Report](ROWDOM43_20261121.md) |
+
+Tracked numbers — L1249, floor, Eye geometry, untied, full text at 43/57, search budget 1,800 awake s per child. The English 43-card pilot stopped the search ladder.
+
+<!-- Folded step1575_IDEAS_ROWS.md; sha256 27fcdbc3f686d190f78efbe641e7156d36e1c4e8a9f9b5a9bfec1e0ead39d362 -->
+
+# Step 1575 MOVEPIN83
+
+At 43 cards, five frequent move rows let the solver replay all nine supplied English practice messages in 114.49 seconds, while giving it all the reset names reached the time cap. At 83 cards, the compact solver fit within the memory limit and replayed the messages in 52.51 seconds with all the move rows supplied, while five rows and all reset names each reached the cap.
+
+| Step | Idea | Test | Result |
+|---|---|---|---|
+| 1575-MOVEPIN43 | Identify whether true reset names or move rows remove the 43-card English time bottleneck | Frozen untied E+P with full text and floor readers. Timed assumptions for names, frequent rows, rare rows and all rows, plus wrong rows and a shuffled-text null. | Tier 1, MOVES-WALL. Five frequent rows, four beyond identity, certified in 114.49 s. Two frequent rows, ten rare rows and all names capped at 600 s. All rows certified in 46.61 s. Both controls were UNSAT. [Report](MOVEPIN83_20261121.md) |
+| 1575-MOVEPIN83 | Check if the 43-card move-row result carries to the compact 83-card formula | Full text and floor readers. All rows first, then five frequent rows and all names on separate 900 s compact searches. | Tier 1, NO-UNLOCK among tested partial arms. All rows certified in 52.51 s at 2.34 GiB. Five rows and all names capped at 3.97 and 4.04 GiB. [Report](MOVEPIN83_20261121.md) |
+
+| Cards | Crib | Oracle part for first exact nine-message certificate | Budget |
+|---:|---:|---|---:|
+| 43 | Full 1,027, floor readers | Five most frequent rows, four new; 114.49 s | 600 awake s per arm |
+| 83 | Full 1,027, floor readers | All move rows, smallest successful supply tested; 52.51 s | 900 awake s per arm, 5 GiB watchdog |
+
 ## Daily summary — November 21, 2026, step 1571
 
 We made the exact rules for moving cards more compact in the practice puzzle.

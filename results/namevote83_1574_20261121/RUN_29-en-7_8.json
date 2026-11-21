@@ -1,0 +1,118 @@
+{
+  "utc": "2026-11-21T22:44:42.095665+00:00",
+  "awake_seconds": 5154.071,
+  "remaining_seconds": 7445.929,
+  "free_bytes": 119193600000,
+  "status": "READ",
+  "solver_status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/nv1574_worker.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/nv1574/inputs/29-en-7_8.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/nv1574/inputs/29-en-7_8.root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/nv1574/outputs/29-en-7_8.solver.json",
+      "825550.0318577499",
+      "823750.83185775"
+    ],
+    "budget_seconds": 1800,
+    "launched_utc": "2026-11-21T22:40:37.083740+00:00",
+    "finished_utc": "2026-11-21T22:44:42.084790+00:00",
+    "awake_seconds": 245.000018,
+    "cpu_seconds": 233.629,
+    "peak_rss_bytes": 1689583616,
+    "returncode": 0,
+    "watchdog": null,
+    "reaped": true,
+    "free_bytes_before": 119603200000,
+    "log": {
+      "path": "generated/nv1574/tmp/29-en-7_8.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "error": null,
+  "solver_hash": {
+    "path": "generated/nv1574/outputs/29-en-7_8.solver.json",
+    "bytes": 33937,
+    "sha256": "93577e865ef7044a2a4046829028cd72a668d89dc2c4c944700a6382ccb82888"
+  },
+  "initial_cnf": {
+    "variables": 367367,
+    "clauses": 2895319,
+    "literals": 8781790
+  },
+  "final_cnf": {
+    "variables": 367367,
+    "clauses": 2898512,
+    "literals": 8792270
+  },
+  "topology": {
+    "prefix_decks": 738,
+    "prefix_states": 782,
+    "prefix_links": 737,
+    "compact_swap_links": 865,
+    "emissions": 918,
+    "suffix_links": 128,
+    "mux_routes": 119,
+    "w4r_path_rounds": 1,
+    "w4r_anchored_observations": 790,
+    "w4r_position_prunes": 0,
+    "w4r_arc_prunes": 0,
+    "w4r_glyph_links": 2776,
+    "w4r_two_step_anchors": 116,
+    "transport_refinement_rounds": 9,
+    "transport_refined_equalities": 1599
+  },
+  "sat": {
+    "restarts": 8766,
+    "conflicts": 106392,
+    "decisions": 1475602,
+    "propagations": 629824529
+  },
+  "replay_rejections": 0,
+  "vote_trace": {
+    "votes": {
+      "14": 1,
+      "24": 7
+    },
+    "fixed_true": [
+      [
+        24,
+        7
+      ]
+    ],
+    "core_rounds": [],
+    "active_by_literal": {
+      "71": [
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    "assumed_calls": 449,
+    "unassumed_calls": 0,
+    "assumed_models": 1
+  },
+  "vote_grade": {
+    "cards": 29,
+    "voted": 2,
+    "correct": 2
+  },
+  "first_certificate_awake_seconds": 244.56961250002496,
+  "first_certificate_cpu_seconds": 233.281331,
+  "certificates": 1,
+  "first": {
+    "correct": 1027,
+    "hidden_correct": 128,
+    "hidden_total": 128,
+    "replayed_messages": 9,
+    "reset_correct": 29,
+    "move_rows_correct": 24,
+    "text_sha256": "2694acb2a386fd9eee9956dbd0fb1159f3a981a72a9b57d47c990592922a3863"
+  },
+  "baseline_certificate": null
+}
