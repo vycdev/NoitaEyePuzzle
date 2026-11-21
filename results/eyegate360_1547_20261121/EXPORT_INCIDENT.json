@@ -1,0 +1,34 @@
+{
+  "utc": "2026-11-21T07:03:54.122102+00:00",
+  "awake_seconds": 2094.113,
+  "remaining_seconds": 12305.887,
+  "free_bytes": 150323200000,
+  "status": "ORIGINAL_COHORT_RETIRED",
+  "starts_failed_before_formula": {
+    "stage1": 8,
+    "stage2": 4
+  },
+  "candidates": 0,
+  "root_cause": "Four modules loaded as source by bx1415_run.extract were omitted from the static import closure.",
+  "launch_issue": "The outer shell did not stop when its independent import smoke command failed.",
+  "evaluator_issue": "The first run treated startup crashes as empty cells and opened the answers after sealing those crash outputs.",
+  "archived_grades": [
+    {
+      "path": "results/eyegate360_1547_20261121/STAGE1.json",
+      "bytes": 2444,
+      "sha256": "8f38b86dfac11b04d7b10ccf483b04dffb6e83d64bb173e30ee2701bf41c7b08"
+    },
+    {
+      "path": "results/eyegate360_1547_20261121/STAGE2.json",
+      "bytes": 1538,
+      "sha256": "8838dd137d3fc2f1e75b9e43f5d2d33e122b9e28bd226ccdcb7214857f27036d"
+    }
+  ],
+  "original_source_reservation": {
+    "path": "results/eyegate360_1547_20261121/SOURCE_RESERVATION.json",
+    "bytes": 170403,
+    "sha256": "67f27a8b80d4cf65ec359b93710776be3c58da387f76bd186c0fc47345b58080"
+  },
+  "representative_startup_error": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/vycdev/code/NoitaEyePuzzle/generated/eg1547/solver/scripts/tq1283_common.py'",
+  "replacement_needs_all_new_works": true
+}
