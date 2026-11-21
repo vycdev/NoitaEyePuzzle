@@ -1,0 +1,1839 @@
+{
+  "utc": "2026-11-21T10:35:11.365427+00:00",
+  "awake_seconds": 1049.948,
+  "remaining_seconds": 9750.052,
+  "free_bytes": 136806400000,
+  "status": "COMPLETE",
+  "plants": {
+    "en0": {
+      "pipeline": {
+        "status": "EXACT_MINIMUM",
+        "minimum": 3,
+        "lower": 3,
+        "seconds": 20.011519041028805,
+        "windows": 15,
+        "alternatives": 1431,
+        "enumeration": "CAPPED",
+        "enumeration_capped": true,
+        "selected_edits": [
+          [
+            1,
+            29
+          ],
+          [
+            6,
+            65
+          ],
+          [
+            7,
+            92
+          ]
+        ],
+        "random_edits": [
+          [
+            2,
+            53
+          ],
+          [
+            7,
+            86
+          ],
+          [
+            8,
+            82
+          ]
+        ],
+        "blind_sha256": "bbc032bd1e4de69da11a299289c387fa6e5a937b834a68c59832aa831fed029f",
+        "alternatives_sha256": "cc211ef7ee5a15d9eaa554508d509225ef8609f5eeaab9b527234ab47a8920a3",
+        "selected_native_check": true
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "blind",
+          "generated/tb1553/inputs/en0-360.cipher.json",
+          "generated/tb1553/outputs/en0-360.blind.json"
+        ],
+        "launched_utc": "2026-11-21T10:22:38.880989+00:00",
+        "budget_seconds": 65,
+        "awake_seconds": 56.12701,
+        "cpu_seconds": 28.12985,
+        "free_bytes_before": 139264000000,
+        "peak_rss_bytes": 184156160,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en0-360-blind.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ciphertext_sha256": "d5da52217d2f2dce2293d4def31522e64d6a26750de1c66efc020429d807c169",
+      "windows": [
+        {
+          "i": 0,
+          "s": 50,
+          "j": 2,
+          "t": 62,
+          "n": 27,
+          "offset": 12,
+          "rich": 8,
+          "literal": 0,
+          "id": 0
+        },
+        {
+          "i": 1,
+          "s": 59,
+          "j": 2,
+          "t": 34,
+          "n": 28,
+          "offset": -25,
+          "rich": 8,
+          "literal": 3,
+          "id": 1
+        },
+        {
+          "i": 1,
+          "s": 28,
+          "j": 2,
+          "t": 33,
+          "n": 29,
+          "offset": 5,
+          "rich": 9,
+          "literal": 1,
+          "id": 2
+        },
+        {
+          "i": 1,
+          "s": 30,
+          "j": 2,
+          "t": 35,
+          "n": 28,
+          "offset": 5,
+          "rich": 8,
+          "literal": 1,
+          "id": 3
+        },
+        {
+          "i": 1,
+          "s": 58,
+          "j": 2,
+          "t": 68,
+          "n": 28,
+          "offset": 10,
+          "rich": 9,
+          "literal": 4,
+          "id": 4
+        },
+        {
+          "i": 1,
+          "s": 29,
+          "j": 2,
+          "t": 69,
+          "n": 27,
+          "offset": 40,
+          "rich": 8,
+          "literal": 0,
+          "id": 5
+        },
+        {
+          "i": 4,
+          "s": 62,
+          "j": 6,
+          "t": 71,
+          "n": 28,
+          "offset": 9,
+          "rich": 9,
+          "literal": 2,
+          "id": 6
+        },
+        {
+          "i": 4,
+          "s": 62,
+          "j": 8,
+          "t": 72,
+          "n": 28,
+          "offset": 10,
+          "rich": 9,
+          "literal": 0,
+          "id": 7
+        },
+        {
+          "i": 6,
+          "s": 65,
+          "j": 7,
+          "t": 68,
+          "n": 24,
+          "offset": 3,
+          "rich": 8,
+          "literal": 0,
+          "id": 8
+        },
+        {
+          "i": 6,
+          "s": 81,
+          "j": 7,
+          "t": 84,
+          "n": 27,
+          "offset": 3,
+          "rich": 8,
+          "literal": 0,
+          "id": 9
+        },
+        {
+          "i": 6,
+          "s": 55,
+          "j": 8,
+          "t": 56,
+          "n": 29,
+          "offset": 1,
+          "rich": 10,
+          "literal": 1,
+          "id": 10
+        },
+        {
+          "i": 6,
+          "s": 59,
+          "j": 8,
+          "t": 60,
+          "n": 30,
+          "offset": 1,
+          "rich": 11,
+          "literal": 2,
+          "id": 11
+        },
+        {
+          "i": 6,
+          "s": 66,
+          "j": 8,
+          "t": 67,
+          "n": 34,
+          "offset": 1,
+          "rich": 13,
+          "literal": 1,
+          "id": 12
+        },
+        {
+          "i": 7,
+          "s": 68,
+          "j": 8,
+          "t": 66,
+          "n": 24,
+          "offset": -2,
+          "rich": 8,
+          "literal": 0,
+          "id": 13
+        },
+        {
+          "i": 7,
+          "s": 31,
+          "j": 8,
+          "t": 30,
+          "n": 35,
+          "offset": -1,
+          "rich": 17,
+          "literal": 0,
+          "id": 14
+        }
+      ],
+      "planted_windows": 18,
+      "exact_coordinate_matches": 2,
+      "aligned_planted_windows": 14,
+      "aligned_detected_windows": 14,
+      "window_matches": [
+        {
+          "detected_id": 0,
+          "nominal_index": 0,
+          "overlap": 25
+        },
+        {
+          "detected_id": 1,
+          "nominal_index": 1,
+          "overlap": 25
+        },
+        {
+          "detected_id": 2,
+          "nominal_index": 2,
+          "overlap": 28
+        },
+        {
+          "detected_id": 3,
+          "nominal_index": 2,
+          "overlap": 26
+        },
+        {
+          "detected_id": 4,
+          "nominal_index": 3,
+          "overlap": 27
+        },
+        {
+          "detected_id": 5,
+          "nominal_index": 4,
+          "overlap": 25
+        },
+        {
+          "detected_id": 6,
+          "nominal_index": 5,
+          "overlap": 28
+        },
+        {
+          "detected_id": 7,
+          "nominal_index": 7,
+          "overlap": 28
+        },
+        {
+          "detected_id": 9,
+          "nominal_index": 9,
+          "overlap": 26
+        },
+        {
+          "detected_id": 10,
+          "nominal_index": 10,
+          "overlap": 28
+        },
+        {
+          "detected_id": 11,
+          "nominal_index": 10,
+          "overlap": 30
+        },
+        {
+          "detected_id": 12,
+          "nominal_index": 11,
+          "overlap": 30
+        },
+        {
+          "detected_id": 12,
+          "nominal_index": 12,
+          "overlap": 28
+        },
+        {
+          "detected_id": 12,
+          "nominal_index": 13,
+          "overlap": 28
+        },
+        {
+          "detected_id": 13,
+          "nominal_index": 14,
+          "overlap": 24
+        },
+        {
+          "detected_id": 14,
+          "nominal_index": 17,
+          "overlap": 33
+        }
+      ],
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/en0-360.blind.json",
+        "bytes": 236733,
+        "sha256": "30da439b9e533c6559e8741b28b7f6e7875034465e7364b1bd25da429ca6b130"
+      },
+      "tie_file": {
+        "path": "generated/tb1553/ties/en0-360.json",
+        "bytes": 19865,
+        "sha256": "93f104d2a8749ed4040ad809fd66401fe03fa7cf605164583cdfa964f6182698"
+      },
+      "pairs": 481,
+      "classes": 741,
+      "nontrivial_classes": 164,
+      "wrong_pairs": 8,
+      "oracle_pair_overlap": 403,
+      "false_base_pairs": 0,
+      "key_checks": {
+        "blind": {
+          "status": "UNSAT",
+          "assumptions": 736,
+          "cnf": {
+            "variables": 543651,
+            "clauses": 4260034,
+            "literals": 12645553
+          },
+          "tie_clauses": 8752
+        },
+        "blind_plus_oracle": {
+          "status": "UNSAT",
+          "assumptions": 736,
+          "cnf": {
+            "variables": 543651,
+            "clauses": 4262950,
+            "literals": 12651061
+          },
+          "tie_clauses": 11668
+        }
+      },
+      "keyed_timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "keyed",
+          "en0-360",
+          "generated/tb1553/outputs/en0-360.keyed.json"
+        ],
+        "launched_utc": "2026-11-21T10:23:38.778819+00:00",
+        "budget_seconds": 190,
+        "awake_seconds": 86.215437,
+        "cpu_seconds": 43.071045,
+        "free_bytes_before": 138854400000,
+        "peak_rss_bytes": 900317184,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en0-360-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "en1": {
+      "pipeline": {
+        "status": "EXACT_MINIMUM",
+        "minimum": 0,
+        "lower": 0,
+        "seconds": 0.019670833949930966,
+        "windows": 10,
+        "alternatives": 1,
+        "enumeration": "COMPLETE",
+        "enumeration_capped": false,
+        "selected_edits": [],
+        "random_edits": [],
+        "blind_sha256": "88579e4e8f952de211115f22b3cd43dbc7ab649beccde6652d178bb468677a65",
+        "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+        "selected_native_check": true
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "blind",
+          "generated/tb1553/inputs/en1-360.cipher.json",
+          "generated/tb1553/outputs/en1-360.blind.json"
+        ],
+        "launched_utc": "2026-11-21T10:25:23.876778+00:00",
+        "budget_seconds": 65,
+        "awake_seconds": 16.497744,
+        "cpu_seconds": 6.893781,
+        "free_bytes_before": 138854400000,
+        "peak_rss_bytes": 183877632,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en1-360-blind.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ciphertext_sha256": "30fd47282c86cbc91bfe85f134e9d8145cf999d67f638afdde66ae01a4f340cb",
+      "windows": [
+        {
+          "i": 0,
+          "s": 47,
+          "j": 2,
+          "t": 59,
+          "n": 30,
+          "offset": 12,
+          "rich": 10,
+          "literal": 0,
+          "id": 0
+        },
+        {
+          "i": 1,
+          "s": 60,
+          "j": 2,
+          "t": 35,
+          "n": 26,
+          "offset": -25,
+          "rich": 11,
+          "literal": 0,
+          "id": 1
+        },
+        {
+          "i": 1,
+          "s": 28,
+          "j": 2,
+          "t": 33,
+          "n": 28,
+          "offset": 5,
+          "rich": 13,
+          "literal": 0,
+          "id": 2
+        },
+        {
+          "i": 1,
+          "s": 59,
+          "j": 2,
+          "t": 69,
+          "n": 27,
+          "offset": 10,
+          "rich": 11,
+          "literal": 1,
+          "id": 3
+        },
+        {
+          "i": 1,
+          "s": 30,
+          "j": 2,
+          "t": 70,
+          "n": 26,
+          "offset": 40,
+          "rich": 11,
+          "literal": 2,
+          "id": 4
+        },
+        {
+          "i": 4,
+          "s": 62,
+          "j": 6,
+          "t": 71,
+          "n": 28,
+          "offset": 9,
+          "rich": 7,
+          "literal": 0,
+          "id": 5
+        },
+        {
+          "i": 4,
+          "s": 61,
+          "j": 8,
+          "t": 71,
+          "n": 29,
+          "offset": 10,
+          "rich": 8,
+          "literal": 0,
+          "id": 6
+        },
+        {
+          "i": 6,
+          "s": 81,
+          "j": 7,
+          "t": 84,
+          "n": 26,
+          "offset": 3,
+          "rich": 4,
+          "literal": 0,
+          "id": 7
+        },
+        {
+          "i": 6,
+          "s": 71,
+          "j": 8,
+          "t": 72,
+          "n": 29,
+          "offset": 1,
+          "rich": 7,
+          "literal": 1,
+          "id": 8
+        },
+        {
+          "i": 7,
+          "s": 33,
+          "j": 8,
+          "t": 32,
+          "n": 33,
+          "offset": -1,
+          "rich": 14,
+          "literal": 0,
+          "id": 9
+        }
+      ],
+      "planted_windows": 18,
+      "exact_coordinate_matches": 5,
+      "aligned_planted_windows": 12,
+      "aligned_detected_windows": 10,
+      "window_matches": [
+        {
+          "detected_id": 0,
+          "nominal_index": 0,
+          "overlap": 25
+        },
+        {
+          "detected_id": 1,
+          "nominal_index": 1,
+          "overlap": 25
+        },
+        {
+          "detected_id": 2,
+          "nominal_index": 2,
+          "overlap": 28
+        },
+        {
+          "detected_id": 3,
+          "nominal_index": 3,
+          "overlap": 27
+        },
+        {
+          "detected_id": 4,
+          "nominal_index": 4,
+          "overlap": 25
+        },
+        {
+          "detected_id": 5,
+          "nominal_index": 5,
+          "overlap": 28
+        },
+        {
+          "detected_id": 6,
+          "nominal_index": 7,
+          "overlap": 28
+        },
+        {
+          "detected_id": 7,
+          "nominal_index": 9,
+          "overlap": 26
+        },
+        {
+          "detected_id": 8,
+          "nominal_index": 11,
+          "overlap": 26
+        },
+        {
+          "detected_id": 8,
+          "nominal_index": 12,
+          "overlap": 27
+        },
+        {
+          "detected_id": 8,
+          "nominal_index": 13,
+          "overlap": 28
+        },
+        {
+          "detected_id": 9,
+          "nominal_index": 17,
+          "overlap": 33
+        }
+      ],
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/en1-360.blind.json",
+        "bytes": 50302,
+        "sha256": "80f4fd6606dcf9a7670016d816984e9609814f9d2566bc57cef5e0cf7f75f055"
+      },
+      "tie_file": {
+        "path": "generated/tb1553/ties/en1-360.json",
+        "bytes": 21642,
+        "sha256": "71c8eb3bc0db778837df0a5469eb1746a91e22f68e96bef508022c085803f4c0"
+      },
+      "pairs": 794,
+      "classes": 673,
+      "nontrivial_classes": 147,
+      "wrong_pairs": 63,
+      "oracle_pair_overlap": 607,
+      "false_base_pairs": 0,
+      "key_checks": {
+        "blind": {
+          "status": "UNSAT",
+          "assumptions": 750,
+          "cnf": {
+            "variables": 550613,
+            "clauses": 4316773,
+            "literals": 12809949
+          },
+          "tie_clauses": 11961
+        },
+        "blind_plus_oracle": {
+          "status": "UNSAT",
+          "assumptions": 750,
+          "cnf": {
+            "variables": 550613,
+            "clauses": 4317853,
+            "literals": 12812109
+          },
+          "tie_clauses": 13041
+        }
+      },
+      "keyed_timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "keyed",
+          "en1-360",
+          "generated/tb1553/outputs/en1-360.keyed.json"
+        ],
+        "launched_utc": "2026-11-21T10:25:40.389651+00:00",
+        "budget_seconds": 190,
+        "awake_seconds": 173.762771,
+        "cpu_seconds": 64.628969,
+        "free_bytes_before": 138854400000,
+        "peak_rss_bytes": 1568030720,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en1-360-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi1": {
+      "pipeline": {
+        "status": "EXACT_MINIMUM",
+        "minimum": 2,
+        "lower": 2,
+        "seconds": 20.021613624994643,
+        "windows": 12,
+        "alternatives": 248,
+        "enumeration": "CAPPED",
+        "enumeration_capped": true,
+        "selected_edits": [
+          [
+            1,
+            51
+          ],
+          [
+            2,
+            56
+          ]
+        ],
+        "random_edits": [
+          [
+            1,
+            74
+          ],
+          [
+            2,
+            84
+          ]
+        ],
+        "blind_sha256": "a7aa40ad571f5bff85e602b17b68e0757b5b423d4d67029a3845df9281e27966",
+        "alternatives_sha256": "b7926c64023396cf1a5b6849c924f4d80f74c27d84a7320148673086598b58c8",
+        "selected_native_check": true
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "blind",
+          "generated/tb1553/inputs/fi1-360.cipher.json",
+          "generated/tb1553/outputs/fi1-360.blind.json"
+        ],
+        "launched_utc": "2026-11-21T10:28:46.612694+00:00",
+        "budget_seconds": 65,
+        "awake_seconds": 42.011017,
+        "cpu_seconds": 18.199381,
+        "free_bytes_before": 137625600000,
+        "peak_rss_bytes": 183861248,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/fi1-360-blind.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ciphertext_sha256": "793134859b9a9a94f965c34201d5eb2ef0568453f68245d6234158e217b80b1c",
+      "windows": [
+        {
+          "i": 0,
+          "s": 49,
+          "j": 2,
+          "t": 61,
+          "n": 28,
+          "offset": 12,
+          "rich": 10,
+          "literal": 1,
+          "id": 0
+        },
+        {
+          "i": 1,
+          "s": 57,
+          "j": 2,
+          "t": 32,
+          "n": 24,
+          "offset": -25,
+          "rich": 9,
+          "literal": 2,
+          "id": 1
+        },
+        {
+          "i": 1,
+          "s": 58,
+          "j": 2,
+          "t": 33,
+          "n": 28,
+          "offset": -25,
+          "rich": 9,
+          "literal": 2,
+          "id": 2
+        },
+        {
+          "i": 1,
+          "s": 27,
+          "j": 2,
+          "t": 32,
+          "n": 29,
+          "offset": 5,
+          "rich": 9,
+          "literal": 0,
+          "id": 3
+        },
+        {
+          "i": 1,
+          "s": 56,
+          "j": 2,
+          "t": 66,
+          "n": 30,
+          "offset": 10,
+          "rich": 10,
+          "literal": 0,
+          "id": 4
+        },
+        {
+          "i": 1,
+          "s": 27,
+          "j": 2,
+          "t": 67,
+          "n": 24,
+          "offset": 40,
+          "rich": 9,
+          "literal": 1,
+          "id": 5
+        },
+        {
+          "i": 1,
+          "s": 28,
+          "j": 2,
+          "t": 68,
+          "n": 28,
+          "offset": 40,
+          "rich": 9,
+          "literal": 1,
+          "id": 6
+        },
+        {
+          "i": 4,
+          "s": 61,
+          "j": 6,
+          "t": 70,
+          "n": 29,
+          "offset": 9,
+          "rich": 11,
+          "literal": 2,
+          "id": 7
+        },
+        {
+          "i": 4,
+          "s": 60,
+          "j": 8,
+          "t": 70,
+          "n": 30,
+          "offset": 10,
+          "rich": 11,
+          "literal": 3,
+          "id": 8
+        },
+        {
+          "i": 6,
+          "s": 81,
+          "j": 7,
+          "t": 84,
+          "n": 26,
+          "offset": 3,
+          "rich": 9,
+          "literal": 0,
+          "id": 9
+        },
+        {
+          "i": 6,
+          "s": 70,
+          "j": 8,
+          "t": 71,
+          "n": 29,
+          "offset": 1,
+          "rich": 11,
+          "literal": 1,
+          "id": 10
+        },
+        {
+          "i": 7,
+          "s": 33,
+          "j": 8,
+          "t": 32,
+          "n": 33,
+          "offset": -1,
+          "rich": 11,
+          "literal": 2,
+          "id": 11
+        }
+      ],
+      "planted_windows": 18,
+      "exact_coordinate_matches": 2,
+      "aligned_planted_windows": 12,
+      "aligned_detected_windows": 10,
+      "window_matches": [
+        {
+          "detected_id": 0,
+          "nominal_index": 0,
+          "overlap": 25
+        },
+        {
+          "detected_id": 2,
+          "nominal_index": 1,
+          "overlap": 25
+        },
+        {
+          "detected_id": 3,
+          "nominal_index": 2,
+          "overlap": 28
+        },
+        {
+          "detected_id": 4,
+          "nominal_index": 3,
+          "overlap": 27
+        },
+        {
+          "detected_id": 6,
+          "nominal_index": 4,
+          "overlap": 25
+        },
+        {
+          "detected_id": 7,
+          "nominal_index": 5,
+          "overlap": 28
+        },
+        {
+          "detected_id": 8,
+          "nominal_index": 7,
+          "overlap": 28
+        },
+        {
+          "detected_id": 9,
+          "nominal_index": 9,
+          "overlap": 26
+        },
+        {
+          "detected_id": 10,
+          "nominal_index": 11,
+          "overlap": 27
+        },
+        {
+          "detected_id": 10,
+          "nominal_index": 12,
+          "overlap": 28
+        },
+        {
+          "detected_id": 10,
+          "nominal_index": 13,
+          "overlap": 28
+        },
+        {
+          "detected_id": 11,
+          "nominal_index": 17,
+          "overlap": 33
+        }
+      ],
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/fi1-360.blind.json",
+        "bytes": 73896,
+        "sha256": "2c6f798b7c4dc887bb27f819b483c821a494dee5d64348a305a4f5b7f4f5eedf"
+      },
+      "tie_file": {
+        "path": "generated/tb1553/ties/fi1-360.json",
+        "bytes": 19238,
+        "sha256": "d13ac01b638b26f1bbf0697fb44d8fd8466ce88c8554b466867d09e8cd831ea4"
+      },
+      "pairs": 515,
+      "classes": 740,
+      "nontrivial_classes": 151,
+      "wrong_pairs": 17,
+      "oracle_pair_overlap": 374,
+      "false_base_pairs": 0,
+      "key_checks": {
+        "blind": {
+          "status": "UNSAT",
+          "assumptions": 722,
+          "cnf": {
+            "variables": 538676,
+            "clauses": 4193025,
+            "literals": 12427417
+          },
+          "tie_clauses": 8586
+        },
+        "blind_plus_oracle": {
+          "status": "UNSAT",
+          "assumptions": 722,
+          "cnf": {
+            "variables": 538676,
+            "clauses": 4197507,
+            "literals": 12436111
+          },
+          "tie_clauses": 13068
+        }
+      },
+      "keyed_timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "keyed",
+          "fi1-360",
+          "generated/tb1553/outputs/fi1-360.keyed.json"
+        ],
+        "launched_utc": "2026-11-21T10:29:28.657192+00:00",
+        "budget_seconds": 190,
+        "awake_seconds": 127.234848,
+        "cpu_seconds": 58.662397,
+        "free_bytes_before": 137625600000,
+        "peak_rss_bytes": 1469661184,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/fi1-360-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "fi0": {
+      "pipeline": {
+        "status": "EXACT_MINIMUM",
+        "minimum": 2,
+        "lower": 2,
+        "seconds": 12.561240750015713,
+        "windows": 12,
+        "alternatives": 1680,
+        "enumeration": "COMPLETE",
+        "enumeration_capped": false,
+        "selected_edits": [
+          [
+            1,
+            56
+          ],
+          [
+            6,
+            66
+          ]
+        ],
+        "random_edits": [
+          [
+            1,
+            51
+          ],
+          [
+            6,
+            74
+          ]
+        ],
+        "blind_sha256": "99ed2025d416419aaaafb4ce5dfb590dbfe45c46b57446e6e991321c4f51be55",
+        "alternatives_sha256": "c934606b443ef91e8e239c9228fb2f492def1cd086a677ac8024c7a35736363a",
+        "selected_native_check": true
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "blind",
+          "generated/tb1553/inputs/fi0-360.cipher.json",
+          "generated/tb1553/outputs/fi0-360.blind.json"
+        ],
+        "launched_utc": "2026-11-21T10:33:22.574979+00:00",
+        "budget_seconds": 180,
+        "awake_seconds": 40.477482,
+        "cpu_seconds": 30.648229,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 184631296,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/fi0-360-blind.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ciphertext_sha256": "f3a4fde11e53709a266cf1b1d0ffe31e5f17d1a00f25eef07706efe331309240",
+      "windows": [
+        {
+          "i": 0,
+          "s": 52,
+          "j": 2,
+          "t": 64,
+          "n": 25,
+          "offset": 12,
+          "rich": 10,
+          "literal": 0,
+          "id": 0
+        },
+        {
+          "i": 1,
+          "s": 59,
+          "j": 2,
+          "t": 34,
+          "n": 28,
+          "offset": -25,
+          "rich": 11,
+          "literal": 1,
+          "id": 1
+        },
+        {
+          "i": 1,
+          "s": 25,
+          "j": 2,
+          "t": 30,
+          "n": 31,
+          "offset": 5,
+          "rich": 14,
+          "literal": 2,
+          "id": 2
+        },
+        {
+          "i": 1,
+          "s": 31,
+          "j": 2,
+          "t": 36,
+          "n": 26,
+          "offset": 5,
+          "rich": 10,
+          "literal": 2,
+          "id": 3
+        },
+        {
+          "i": 1,
+          "s": 59,
+          "j": 2,
+          "t": 69,
+          "n": 27,
+          "offset": 10,
+          "rich": 11,
+          "literal": 1,
+          "id": 4
+        },
+        {
+          "i": 1,
+          "s": 29,
+          "j": 2,
+          "t": 69,
+          "n": 27,
+          "offset": 40,
+          "rich": 11,
+          "literal": 0,
+          "id": 5
+        },
+        {
+          "i": 4,
+          "s": 59,
+          "j": 6,
+          "t": 68,
+          "n": 31,
+          "offset": 9,
+          "rich": 10,
+          "literal": 0,
+          "id": 6
+        },
+        {
+          "i": 4,
+          "s": 59,
+          "j": 8,
+          "t": 69,
+          "n": 32,
+          "offset": 10,
+          "rich": 10,
+          "literal": 3,
+          "id": 7
+        },
+        {
+          "i": 6,
+          "s": 81,
+          "j": 7,
+          "t": 84,
+          "n": 28,
+          "offset": 3,
+          "rich": 9,
+          "literal": 2,
+          "id": 8
+        },
+        {
+          "i": 6,
+          "s": 55,
+          "j": 8,
+          "t": 56,
+          "n": 40,
+          "offset": 1,
+          "rich": 17,
+          "literal": 0,
+          "id": 9
+        },
+        {
+          "i": 6,
+          "s": 67,
+          "j": 8,
+          "t": 68,
+          "n": 32,
+          "offset": 1,
+          "rich": 11,
+          "literal": 0,
+          "id": 10
+        },
+        {
+          "i": 7,
+          "s": 31,
+          "j": 8,
+          "t": 30,
+          "n": 35,
+          "offset": -1,
+          "rich": 17,
+          "literal": 0,
+          "id": 11
+        }
+      ],
+      "planted_windows": 18,
+      "exact_coordinate_matches": 2,
+      "aligned_planted_windows": 13,
+      "aligned_detected_windows": 12,
+      "window_matches": [
+        {
+          "detected_id": 0,
+          "nominal_index": 0,
+          "overlap": 25
+        },
+        {
+          "detected_id": 1,
+          "nominal_index": 1,
+          "overlap": 25
+        },
+        {
+          "detected_id": 2,
+          "nominal_index": 2,
+          "overlap": 28
+        },
+        {
+          "detected_id": 3,
+          "nominal_index": 2,
+          "overlap": 25
+        },
+        {
+          "detected_id": 4,
+          "nominal_index": 3,
+          "overlap": 27
+        },
+        {
+          "detected_id": 5,
+          "nominal_index": 4,
+          "overlap": 25
+        },
+        {
+          "detected_id": 6,
+          "nominal_index": 5,
+          "overlap": 28
+        },
+        {
+          "detected_id": 7,
+          "nominal_index": 7,
+          "overlap": 28
+        },
+        {
+          "detected_id": 8,
+          "nominal_index": 9,
+          "overlap": 26
+        },
+        {
+          "detected_id": 9,
+          "nominal_index": 10,
+          "overlap": 33
+        },
+        {
+          "detected_id": 9,
+          "nominal_index": 11,
+          "overlap": 28
+        },
+        {
+          "detected_id": 9,
+          "nominal_index": 12,
+          "overlap": 25
+        },
+        {
+          "detected_id": 9,
+          "nominal_index": 13,
+          "overlap": 24
+        },
+        {
+          "detected_id": 10,
+          "nominal_index": 11,
+          "overlap": 30
+        },
+        {
+          "detected_id": 10,
+          "nominal_index": 12,
+          "overlap": 28
+        },
+        {
+          "detected_id": 10,
+          "nominal_index": 13,
+          "overlap": 28
+        },
+        {
+          "detected_id": 11,
+          "nominal_index": 17,
+          "overlap": 33
+        }
+      ],
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/fi0-360.blind.json",
+        "bytes": 202914,
+        "sha256": "4881496e74692476fcf4b430a43fab43edb39986fb9432a77e51b4a8c3089012"
+      },
+      "tie_file": {
+        "path": "generated/tb1553/ties/fi0-360.json",
+        "bytes": 18451,
+        "sha256": "100b72f472288ed743a8a2de074a45f958e7a4f80cd81aba0d67055e82e447d8"
+      },
+      "pairs": 500,
+      "classes": 751,
+      "nontrivial_classes": 144,
+      "wrong_pairs": 11,
+      "oracle_pair_overlap": 468,
+      "false_base_pairs": 0,
+      "key_checks": {
+        "blind": {
+          "status": "UNSAT",
+          "assumptions": 757,
+          "cnf": {
+            "variables": 546517,
+            "clauses": 4263283,
+            "literals": 12634555
+          },
+          "tie_clauses": 7730
+        },
+        "blind_plus_oracle": {
+          "status": "UNSAT",
+          "assumptions": 757,
+          "cnf": {
+            "variables": 546517,
+            "clauses": 4265227,
+            "literals": 12638227
+          },
+          "tie_clauses": 9674
+        }
+      },
+      "keyed_timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "keyed",
+          "fi0-360",
+          "generated/tb1553/outputs/fi0-360.keyed.json"
+        ],
+        "launched_utc": "2026-11-21T10:34:03.070092+00:00",
+        "budget_seconds": 330,
+        "awake_seconds": 58.817663,
+        "cpu_seconds": 45.485373,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 840400896,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/fi0-360-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "shuffles": {
+    "en0": {
+      "pipeline": {
+        "status": "EXACT_MINIMUM",
+        "minimum": 0,
+        "lower": 0,
+        "seconds": 0.001846332917921245,
+        "windows": 0,
+        "alternatives": 1,
+        "enumeration": "COMPLETE",
+        "enumeration_capped": false,
+        "selected_edits": [],
+        "random_edits": [],
+        "blind_sha256": "7153548a01504774f797c779c0a67f220e628444338d6073577cbbfc758ebea9",
+        "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+        "selected_native_check": true
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "blind",
+          "generated/tb1553/inputs/en0-360-shuffle.cipher.json",
+          "generated/tb1553/outputs/en0-360-shuffle.blind.json"
+        ],
+        "launched_utc": "2026-11-21T10:25:05.048192+00:00",
+        "budget_seconds": 65,
+        "awake_seconds": 18.818269,
+        "cpu_seconds": 7.190958,
+        "free_bytes_before": 138854400000,
+        "peak_rss_bytes": 183386112,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en0-360-shuffle-blind.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ciphertext_sha256": "b3e5ddc45ebdd4e73aee281c19be26ef88ef5592ca0fa139f24e3979375333d0",
+      "windows": [],
+      "planted_windows": 0,
+      "exact_coordinate_matches": 0,
+      "aligned_planted_windows": 0,
+      "aligned_detected_windows": 0,
+      "window_matches": [],
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/en0-360-shuffle.blind.json",
+        "bytes": 51462,
+        "sha256": "757ddaae2ac98978ba9642682820129e9c77ca6281449a5b3bc6ad25431219e9"
+      },
+      "tie_file": {
+        "path": "generated/tb1553/ties/en0-360-shuffle.json",
+        "bytes": 8244,
+        "sha256": "2c709ecddd584f516b34806941e6bc52f25e65844432afd99e3445d619d3fe5e"
+      },
+      "pairs": 257,
+      "classes": 901,
+      "nontrivial_classes": 59,
+      "background_pairs": 257,
+      "invented_pairs": 0,
+      "shuffle": {
+        "seed": 155300360,
+        "rows": [
+          {
+            "eligible": 51,
+            "changed": 49,
+            "attempts": 2
+          },
+          {
+            "eligible": 53,
+            "changed": 52,
+            "attempts": 3
+          },
+          {
+            "eligible": 75,
+            "changed": 70,
+            "attempts": 26
+          },
+          {
+            "eligible": 66,
+            "changed": 63,
+            "attempts": 15
+          },
+          {
+            "eligible": 88,
+            "changed": 85,
+            "attempts": 33
+          },
+          {
+            "eligible": 80,
+            "changed": 77,
+            "attempts": 6
+          },
+          {
+            "eligible": 77,
+            "changed": 72,
+            "attempts": 25
+          },
+          {
+            "eligible": 78,
+            "changed": 75,
+            "attempts": 16
+          },
+          {
+            "eligible": 73,
+            "changed": 71,
+            "attempts": 3
+          }
+        ],
+        "packet": {
+          "path": "generated/tb1553/inputs/en0-360-shuffle.txt",
+          "bytes": 13889,
+          "sha256": "9937f36e99396058621ef0c430ad6ac3de53af16b9bbf94df3e02b8b073be97e"
+        },
+        "root": {
+          "path": "generated/tc1549/inputs/en0-360.root.json",
+          "bytes": 76032,
+          "sha256": "6d637e8253d3e19c7976fee793a1c87278d4a3114fe8953b46d5a1afbe23c238"
+        }
+      }
+    },
+    "en1": {
+      "pipeline": {
+        "status": "EXACT_MINIMUM",
+        "minimum": 0,
+        "lower": 0,
+        "seconds": 0.004751999978907406,
+        "windows": 0,
+        "alternatives": 1,
+        "enumeration": "COMPLETE",
+        "enumeration_capped": false,
+        "selected_edits": [],
+        "random_edits": [],
+        "blind_sha256": "7153548a01504774f797c779c0a67f220e628444338d6073577cbbfc758ebea9",
+        "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+        "selected_native_check": true
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "blind",
+          "generated/tb1553/inputs/en1-360-shuffle.cipher.json",
+          "generated/tb1553/outputs/en1-360-shuffle.blind.json"
+        ],
+        "launched_utc": "2026-11-21T10:28:34.185958+00:00",
+        "budget_seconds": 65,
+        "awake_seconds": 12.410137,
+        "cpu_seconds": 7.177551,
+        "free_bytes_before": 137625600000,
+        "peak_rss_bytes": 183238656,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/en1-360-shuffle-blind.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ciphertext_sha256": "91f726bab955821c0e9c63d16790ce8ddbf7a87fcf56ad70e49d77433a530878",
+      "windows": [],
+      "planted_windows": 0,
+      "exact_coordinate_matches": 0,
+      "aligned_planted_windows": 0,
+      "aligned_detected_windows": 0,
+      "window_matches": [],
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/en1-360-shuffle.blind.json",
+        "bytes": 51462,
+        "sha256": "91bb08a9d04a7da1ab6737bab5d9844bda3f731ad39ccce356b2eb3f94366d4e"
+      },
+      "tie_file": {
+        "path": "generated/tb1553/ties/en1-360-shuffle.json",
+        "bytes": 8244,
+        "sha256": "127b8881f9e0e2c0e09d5fa87ee2dd7aceedb4335d954638fc00f00c2e4a8454"
+      },
+      "pairs": 257,
+      "classes": 901,
+      "nontrivial_classes": 59,
+      "background_pairs": 257,
+      "invented_pairs": 0,
+      "shuffle": {
+        "seed": 155300361,
+        "rows": [
+          {
+            "eligible": 51,
+            "changed": 49,
+            "attempts": 6
+          },
+          {
+            "eligible": 53,
+            "changed": 48,
+            "attempts": 1
+          },
+          {
+            "eligible": 75,
+            "changed": 70,
+            "attempts": 1
+          },
+          {
+            "eligible": 66,
+            "changed": 65,
+            "attempts": 2
+          },
+          {
+            "eligible": 88,
+            "changed": 82,
+            "attempts": 24
+          },
+          {
+            "eligible": 80,
+            "changed": 77,
+            "attempts": 30
+          },
+          {
+            "eligible": 77,
+            "changed": 73,
+            "attempts": 3
+          },
+          {
+            "eligible": 78,
+            "changed": 76,
+            "attempts": 8
+          },
+          {
+            "eligible": 73,
+            "changed": 70,
+            "attempts": 8
+          }
+        ],
+        "packet": {
+          "path": "generated/tb1553/inputs/en1-360-shuffle.txt",
+          "bytes": 13807,
+          "sha256": "c73d5c3f551df8f19b17626dd41d0c7fe886f605fe91e8e826460ac7c8b9855a"
+        },
+        "root": {
+          "path": "generated/tc1549/inputs/en1-360.root.json",
+          "bytes": 76271,
+          "sha256": "75898ea6c798c47bec978411c4d42cbb42a9b63f4fb0e82573054cce694e8adc"
+        }
+      }
+    },
+    "fi1": {
+      "pipeline": {
+        "status": "EXACT_MINIMUM",
+        "minimum": 0,
+        "lower": 0,
+        "seconds": 0.009102792013436556,
+        "windows": 0,
+        "alternatives": 1,
+        "enumeration": "COMPLETE",
+        "enumeration_capped": false,
+        "selected_edits": [],
+        "random_edits": [],
+        "blind_sha256": "7153548a01504774f797c779c0a67f220e628444338d6073577cbbfc758ebea9",
+        "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+        "selected_native_check": true
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "blind",
+          "generated/tb1553/inputs/fi1-360-shuffle.cipher.json",
+          "generated/tb1553/outputs/fi1-360-shuffle.blind.json"
+        ],
+        "launched_utc": "2026-11-21T10:31:35.959842+00:00",
+        "budget_seconds": 65,
+        "awake_seconds": 17.803539,
+        "cpu_seconds": 6.966997,
+        "free_bytes_before": 137216000000,
+        "peak_rss_bytes": 183336960,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/fi1-360-shuffle-blind.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ciphertext_sha256": "d00a46632e2aef7e8416755f5accc28af61fb7bcf1812d5e3d659d632795d649",
+      "windows": [],
+      "planted_windows": 0,
+      "exact_coordinate_matches": 0,
+      "aligned_planted_windows": 0,
+      "aligned_detected_windows": 0,
+      "window_matches": [],
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/fi1-360-shuffle.blind.json",
+        "bytes": 51462,
+        "sha256": "997a50ccd1e4c16382a415a01a5eda402ec6abee19573d14c7e807161918ac77"
+      },
+      "tie_file": {
+        "path": "generated/tb1553/ties/fi1-360-shuffle.json",
+        "bytes": 8244,
+        "sha256": "69b702d7a784254a4b1cdb6698c080a0e62039666a54098d30512b8b89f108da"
+      },
+      "pairs": 257,
+      "classes": 901,
+      "nontrivial_classes": 59,
+      "background_pairs": 257,
+      "invented_pairs": 0,
+      "shuffle": {
+        "seed": 155300362,
+        "rows": [
+          {
+            "eligible": 51,
+            "changed": 48,
+            "attempts": 13
+          },
+          {
+            "eligible": 53,
+            "changed": 52,
+            "attempts": 1
+          },
+          {
+            "eligible": 75,
+            "changed": 72,
+            "attempts": 7
+          },
+          {
+            "eligible": 66,
+            "changed": 62,
+            "attempts": 3
+          },
+          {
+            "eligible": 88,
+            "changed": 83,
+            "attempts": 1
+          },
+          {
+            "eligible": 80,
+            "changed": 77,
+            "attempts": 78
+          },
+          {
+            "eligible": 77,
+            "changed": 72,
+            "attempts": 2
+          },
+          {
+            "eligible": 78,
+            "changed": 75,
+            "attempts": 9
+          },
+          {
+            "eligible": 73,
+            "changed": 69,
+            "attempts": 19
+          }
+        ],
+        "packet": {
+          "path": "generated/tb1553/inputs/fi1-360-shuffle.txt",
+          "bytes": 13792,
+          "sha256": "f7af9137904f27d38a2fc0b1f0b62d952d31432608713cf6030ce1b5c5888d92"
+        },
+        "root": {
+          "path": "generated/tc1549/inputs/fi1-360.root.json",
+          "bytes": 75548,
+          "sha256": "57c26debb2404000c0a523b322b8dd2a0a6ef216699f916f9d31f1ddc40756de"
+        }
+      }
+    },
+    "fi0": {
+      "pipeline": {
+        "status": "EXACT_MINIMUM",
+        "minimum": 0,
+        "lower": 0,
+        "seconds": 0.0051872089970856905,
+        "windows": 0,
+        "alternatives": 1,
+        "enumeration": "COMPLETE",
+        "enumeration_capped": false,
+        "selected_edits": [],
+        "random_edits": [],
+        "blind_sha256": "7153548a01504774f797c779c0a67f220e628444338d6073577cbbfc758ebea9",
+        "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+        "selected_native_check": true
+      },
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tb1553_run.py",
+          "blind",
+          "generated/tb1553/inputs/fi0-360-shuffle.cipher.json",
+          "generated/tb1553/outputs/fi0-360-shuffle.blind.json"
+        ],
+        "launched_utc": "2026-11-21T10:35:01.956532+00:00",
+        "budget_seconds": 180,
+        "awake_seconds": 9.395152,
+        "cpu_seconds": 7.3035570000000005,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 183648256,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tb1553/tmp/fi0-360-shuffle-blind.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ciphertext_sha256": "177eb2c0602e882272c59fbab020aa6eb479fa141b67ed8a78616e6b35bc669c",
+      "windows": [],
+      "planted_windows": 0,
+      "exact_coordinate_matches": 0,
+      "aligned_planted_windows": 0,
+      "aligned_detected_windows": 0,
+      "window_matches": [],
+      "blind_raw": {
+        "path": "generated/tb1553/outputs/fi0-360-shuffle.blind.json",
+        "bytes": 51463,
+        "sha256": "d743c67efb2cb5c7596214e563e5159162bde4abff7a38515aba41820e34a241"
+      },
+      "tie_file": {
+        "path": "generated/tb1553/ties/fi0-360-shuffle.json",
+        "bytes": 8244,
+        "sha256": "261799a5176795b1693efa6dc27b2efdd893d2920e06ef312160b34c4bf49106"
+      },
+      "pairs": 257,
+      "classes": 901,
+      "nontrivial_classes": 59,
+      "background_pairs": 257,
+      "invented_pairs": 0,
+      "shuffle": {
+        "seed": 155300363,
+        "rows": [
+          {
+            "eligible": 51,
+            "changed": 49,
+            "attempts": 3
+          },
+          {
+            "eligible": 53,
+            "changed": 50,
+            "attempts": 18
+          },
+          {
+            "eligible": 75,
+            "changed": 68,
+            "attempts": 7
+          },
+          {
+            "eligible": 66,
+            "changed": 64,
+            "attempts": 11
+          },
+          {
+            "eligible": 88,
+            "changed": 83,
+            "attempts": 109
+          },
+          {
+            "eligible": 80,
+            "changed": 78,
+            "attempts": 2
+          },
+          {
+            "eligible": 77,
+            "changed": 74,
+            "attempts": 31
+          },
+          {
+            "eligible": 78,
+            "changed": 72,
+            "attempts": 8
+          },
+          {
+            "eligible": 73,
+            "changed": 69,
+            "attempts": 34
+          }
+        ],
+        "packet": {
+          "path": "generated/tb1553/inputs/fi0-360-shuffle.txt",
+          "bytes": 13870,
+          "sha256": "933019dee8c44b896c9d25ffb40793816acb2604c00b9b914baddc09457c8a16"
+        },
+        "root": {
+          "path": "generated/tc1549/inputs/fi0-360.root.json",
+          "bytes": 76270,
+          "sha256": "f8d14ba51917ac61dd019704e09e611a19f5ba5bd84d87839ac30a64208428c7"
+        }
+      }
+    }
+  },
+  "fixed_background_pairs": 257,
+  "null_scope": "Nominal 360 cribs and fixed background preserved; no full copy windows protected."
+}

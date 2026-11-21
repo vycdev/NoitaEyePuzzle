@@ -1,0 +1,412 @@
+{
+  "utc": "2026-11-21T10:28:46.605752+00:00",
+  "awake_seconds": 665.19,
+  "remaining_seconds": 10134.81,
+  "free_bytes": 137625600000,
+  "status": "EXACT_MINIMUM",
+  "plant": {
+    "pipeline": {
+      "status": "EXACT_MINIMUM",
+      "minimum": 0,
+      "lower": 0,
+      "seconds": 0.019670833949930966,
+      "windows": 10,
+      "alternatives": 1,
+      "enumeration": "COMPLETE",
+      "enumeration_capped": false,
+      "selected_edits": [],
+      "random_edits": [],
+      "blind_sha256": "88579e4e8f952de211115f22b3cd43dbc7ab649beccde6652d178bb468677a65",
+      "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+      "selected_native_check": true
+    },
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tb1553_run.py",
+        "blind",
+        "generated/tb1553/inputs/en1-360.cipher.json",
+        "generated/tb1553/outputs/en1-360.blind.json"
+      ],
+      "launched_utc": "2026-11-21T10:25:23.876778+00:00",
+      "budget_seconds": 65,
+      "awake_seconds": 16.497744,
+      "cpu_seconds": 6.893781,
+      "free_bytes_before": 138854400000,
+      "peak_rss_bytes": 183877632,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tb1553/tmp/en1-360-blind.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "ciphertext_sha256": "30fd47282c86cbc91bfe85f134e9d8145cf999d67f638afdde66ae01a4f340cb",
+    "windows": [
+      {
+        "i": 0,
+        "s": 47,
+        "j": 2,
+        "t": 59,
+        "n": 30,
+        "offset": 12,
+        "rich": 10,
+        "literal": 0,
+        "id": 0
+      },
+      {
+        "i": 1,
+        "s": 60,
+        "j": 2,
+        "t": 35,
+        "n": 26,
+        "offset": -25,
+        "rich": 11,
+        "literal": 0,
+        "id": 1
+      },
+      {
+        "i": 1,
+        "s": 28,
+        "j": 2,
+        "t": 33,
+        "n": 28,
+        "offset": 5,
+        "rich": 13,
+        "literal": 0,
+        "id": 2
+      },
+      {
+        "i": 1,
+        "s": 59,
+        "j": 2,
+        "t": 69,
+        "n": 27,
+        "offset": 10,
+        "rich": 11,
+        "literal": 1,
+        "id": 3
+      },
+      {
+        "i": 1,
+        "s": 30,
+        "j": 2,
+        "t": 70,
+        "n": 26,
+        "offset": 40,
+        "rich": 11,
+        "literal": 2,
+        "id": 4
+      },
+      {
+        "i": 4,
+        "s": 62,
+        "j": 6,
+        "t": 71,
+        "n": 28,
+        "offset": 9,
+        "rich": 7,
+        "literal": 0,
+        "id": 5
+      },
+      {
+        "i": 4,
+        "s": 61,
+        "j": 8,
+        "t": 71,
+        "n": 29,
+        "offset": 10,
+        "rich": 8,
+        "literal": 0,
+        "id": 6
+      },
+      {
+        "i": 6,
+        "s": 81,
+        "j": 7,
+        "t": 84,
+        "n": 26,
+        "offset": 3,
+        "rich": 4,
+        "literal": 0,
+        "id": 7
+      },
+      {
+        "i": 6,
+        "s": 71,
+        "j": 8,
+        "t": 72,
+        "n": 29,
+        "offset": 1,
+        "rich": 7,
+        "literal": 1,
+        "id": 8
+      },
+      {
+        "i": 7,
+        "s": 33,
+        "j": 8,
+        "t": 32,
+        "n": 33,
+        "offset": -1,
+        "rich": 14,
+        "literal": 0,
+        "id": 9
+      }
+    ],
+    "planted_windows": 18,
+    "exact_coordinate_matches": 5,
+    "aligned_planted_windows": 12,
+    "aligned_detected_windows": 10,
+    "window_matches": [
+      {
+        "detected_id": 0,
+        "nominal_index": 0,
+        "overlap": 25
+      },
+      {
+        "detected_id": 1,
+        "nominal_index": 1,
+        "overlap": 25
+      },
+      {
+        "detected_id": 2,
+        "nominal_index": 2,
+        "overlap": 28
+      },
+      {
+        "detected_id": 3,
+        "nominal_index": 3,
+        "overlap": 27
+      },
+      {
+        "detected_id": 4,
+        "nominal_index": 4,
+        "overlap": 25
+      },
+      {
+        "detected_id": 5,
+        "nominal_index": 5,
+        "overlap": 28
+      },
+      {
+        "detected_id": 6,
+        "nominal_index": 7,
+        "overlap": 28
+      },
+      {
+        "detected_id": 7,
+        "nominal_index": 9,
+        "overlap": 26
+      },
+      {
+        "detected_id": 8,
+        "nominal_index": 11,
+        "overlap": 26
+      },
+      {
+        "detected_id": 8,
+        "nominal_index": 12,
+        "overlap": 27
+      },
+      {
+        "detected_id": 8,
+        "nominal_index": 13,
+        "overlap": 28
+      },
+      {
+        "detected_id": 9,
+        "nominal_index": 17,
+        "overlap": 33
+      }
+    ],
+    "blind_raw": {
+      "path": "generated/tb1553/outputs/en1-360.blind.json",
+      "bytes": 50302,
+      "sha256": "80f4fd6606dcf9a7670016d816984e9609814f9d2566bc57cef5e0cf7f75f055"
+    },
+    "tie_file": {
+      "path": "generated/tb1553/ties/en1-360.json",
+      "bytes": 21642,
+      "sha256": "71c8eb3bc0db778837df0a5469eb1746a91e22f68e96bef508022c085803f4c0"
+    },
+    "pairs": 794,
+    "classes": 673,
+    "nontrivial_classes": 147,
+    "wrong_pairs": 63,
+    "oracle_pair_overlap": 607,
+    "false_base_pairs": 0,
+    "key_checks": {
+      "blind": {
+        "status": "UNSAT",
+        "assumptions": 750,
+        "cnf": {
+          "variables": 550613,
+          "clauses": 4316773,
+          "literals": 12809949
+        },
+        "tie_clauses": 11961
+      },
+      "blind_plus_oracle": {
+        "status": "UNSAT",
+        "assumptions": 750,
+        "cnf": {
+          "variables": 550613,
+          "clauses": 4317853,
+          "literals": 12812109
+        },
+        "tie_clauses": 13041
+      }
+    },
+    "keyed_timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tb1553_run.py",
+        "keyed",
+        "en1-360",
+        "generated/tb1553/outputs/en1-360.keyed.json"
+      ],
+      "launched_utc": "2026-11-21T10:25:40.389651+00:00",
+      "budget_seconds": 190,
+      "awake_seconds": 173.762771,
+      "cpu_seconds": 64.628969,
+      "free_bytes_before": 138854400000,
+      "peak_rss_bytes": 1568030720,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tb1553/tmp/en1-360-keyed.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "shuffle": {
+    "pipeline": {
+      "status": "EXACT_MINIMUM",
+      "minimum": 0,
+      "lower": 0,
+      "seconds": 0.004751999978907406,
+      "windows": 0,
+      "alternatives": 1,
+      "enumeration": "COMPLETE",
+      "enumeration_capped": false,
+      "selected_edits": [],
+      "random_edits": [],
+      "blind_sha256": "7153548a01504774f797c779c0a67f220e628444338d6073577cbbfc758ebea9",
+      "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+      "selected_native_check": true
+    },
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tb1553_run.py",
+        "blind",
+        "generated/tb1553/inputs/en1-360-shuffle.cipher.json",
+        "generated/tb1553/outputs/en1-360-shuffle.blind.json"
+      ],
+      "launched_utc": "2026-11-21T10:28:34.185958+00:00",
+      "budget_seconds": 65,
+      "awake_seconds": 12.410137,
+      "cpu_seconds": 7.177551,
+      "free_bytes_before": 137625600000,
+      "peak_rss_bytes": 183238656,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tb1553/tmp/en1-360-shuffle-blind.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "ciphertext_sha256": "91f726bab955821c0e9c63d16790ce8ddbf7a87fcf56ad70e49d77433a530878",
+    "windows": [],
+    "planted_windows": 0,
+    "exact_coordinate_matches": 0,
+    "aligned_planted_windows": 0,
+    "aligned_detected_windows": 0,
+    "window_matches": [],
+    "blind_raw": {
+      "path": "generated/tb1553/outputs/en1-360-shuffle.blind.json",
+      "bytes": 51462,
+      "sha256": "91bb08a9d04a7da1ab6737bab5d9844bda3f731ad39ccce356b2eb3f94366d4e"
+    },
+    "tie_file": {
+      "path": "generated/tb1553/ties/en1-360-shuffle.json",
+      "bytes": 8244,
+      "sha256": "127b8881f9e0e2c0e09d5fa87ee2dd7aceedb4335d954638fc00f00c2e4a8454"
+    },
+    "pairs": 257,
+    "classes": 901,
+    "nontrivial_classes": 59,
+    "background_pairs": 257,
+    "invented_pairs": 0,
+    "shuffle": {
+      "seed": 155300361,
+      "rows": [
+        {
+          "eligible": 51,
+          "changed": 49,
+          "attempts": 6
+        },
+        {
+          "eligible": 53,
+          "changed": 48,
+          "attempts": 1
+        },
+        {
+          "eligible": 75,
+          "changed": 70,
+          "attempts": 1
+        },
+        {
+          "eligible": 66,
+          "changed": 65,
+          "attempts": 2
+        },
+        {
+          "eligible": 88,
+          "changed": 82,
+          "attempts": 24
+        },
+        {
+          "eligible": 80,
+          "changed": 77,
+          "attempts": 30
+        },
+        {
+          "eligible": 77,
+          "changed": 73,
+          "attempts": 3
+        },
+        {
+          "eligible": 78,
+          "changed": 76,
+          "attempts": 8
+        },
+        {
+          "eligible": 73,
+          "changed": 70,
+          "attempts": 8
+        }
+      ],
+      "packet": {
+        "path": "generated/tb1553/inputs/en1-360-shuffle.txt",
+        "bytes": 13807,
+        "sha256": "c73d5c3f551df8f19b17626dd41d0c7fe886f605fe91e8e826460ac7c8b9855a"
+      },
+      "root": {
+        "path": "generated/tc1549/inputs/en1-360.root.json",
+        "bytes": 76271,
+        "sha256": "75898ea6c798c47bec978411c4d42cbb42a9b63f4fb0e82573054cce694e8adc"
+      }
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "utc": "2026-11-21T10:23:35.024760+00:00",
+  "awake_seconds": 353.611,
+  "remaining_seconds": 10446.389,
+  "free_bytes": 138854400000,
+  "status": "PASS",
+  "pipeline": {
+    "status": "EXACT_MINIMUM",
+    "minimum": 3,
+    "lower": 3,
+    "seconds": 20.011519041028805,
+    "windows": 15,
+    "alternatives": 1431,
+    "enumeration": "CAPPED",
+    "enumeration_capped": true,
+    "selected_edits": [
+      [
+        1,
+        29
+      ],
+      [
+        6,
+        65
+      ],
+      [
+        7,
+        92
+      ]
+    ],
+    "random_edits": [
+      [
+        2,
+        53
+      ],
+      [
+        7,
+        86
+      ],
+      [
+        8,
+        82
+      ]
+    ],
+    "blind_sha256": "bbc032bd1e4de69da11a299289c387fa6e5a937b834a68c59832aa831fed029f",
+    "alternatives_sha256": "cc211ef7ee5a15d9eaa554508d509225ef8609f5eeaab9b527234ab47a8920a3",
+    "selected_native_check": true
+  },
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tb1553_run.py",
+      "blind",
+      "generated/tb1553/inputs/en0-360.cipher.json",
+      "generated/tb1553/outputs/en0-360.blind.json"
+    ],
+    "launched_utc": "2026-11-21T10:22:38.880989+00:00",
+    "budget_seconds": 65,
+    "awake_seconds": 56.12701,
+    "cpu_seconds": 28.12985,
+    "free_bytes_before": 139264000000,
+    "peak_rss_bytes": 184156160,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "log": {
+      "path": "generated/tb1553/tmp/en0-360-blind.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "ciphertext_sha256": "d5da52217d2f2dce2293d4def31522e64d6a26750de1c66efc020429d807c169",
+  "windows": [
+    {
+      "i": 0,
+      "s": 50,
+      "j": 2,
+      "t": 62,
+      "n": 27,
+      "offset": 12,
+      "rich": 8,
+      "literal": 0,
+      "id": 0
+    },
+    {
+      "i": 1,
+      "s": 59,
+      "j": 2,
+      "t": 34,
+      "n": 28,
+      "offset": -25,
+      "rich": 8,
+      "literal": 3,
+      "id": 1
+    },
+    {
+      "i": 1,
+      "s": 28,
+      "j": 2,
+      "t": 33,
+      "n": 29,
+      "offset": 5,
+      "rich": 9,
+      "literal": 1,
+      "id": 2
+    },
+    {
+      "i": 1,
+      "s": 30,
+      "j": 2,
+      "t": 35,
+      "n": 28,
+      "offset": 5,
+      "rich": 8,
+      "literal": 1,
+      "id": 3
+    },
+    {
+      "i": 1,
+      "s": 58,
+      "j": 2,
+      "t": 68,
+      "n": 28,
+      "offset": 10,
+      "rich": 9,
+      "literal": 4,
+      "id": 4
+    },
+    {
+      "i": 1,
+      "s": 29,
+      "j": 2,
+      "t": 69,
+      "n": 27,
+      "offset": 40,
+      "rich": 8,
+      "literal": 0,
+      "id": 5
+    },
+    {
+      "i": 4,
+      "s": 62,
+      "j": 6,
+      "t": 71,
+      "n": 28,
+      "offset": 9,
+      "rich": 9,
+      "literal": 2,
+      "id": 6
+    },
+    {
+      "i": 4,
+      "s": 62,
+      "j": 8,
+      "t": 72,
+      "n": 28,
+      "offset": 10,
+      "rich": 9,
+      "literal": 0,
+      "id": 7
+    },
+    {
+      "i": 6,
+      "s": 65,
+      "j": 7,
+      "t": 68,
+      "n": 24,
+      "offset": 3,
+      "rich": 8,
+      "literal": 0,
+      "id": 8
+    },
+    {
+      "i": 6,
+      "s": 81,
+      "j": 7,
+      "t": 84,
+      "n": 27,
+      "offset": 3,
+      "rich": 8,
+      "literal": 0,
+      "id": 9
+    },
+    {
+      "i": 6,
+      "s": 55,
+      "j": 8,
+      "t": 56,
+      "n": 29,
+      "offset": 1,
+      "rich": 10,
+      "literal": 1,
+      "id": 10
+    },
+    {
+      "i": 6,
+      "s": 59,
+      "j": 8,
+      "t": 60,
+      "n": 30,
+      "offset": 1,
+      "rich": 11,
+      "literal": 2,
+      "id": 11
+    },
+    {
+      "i": 6,
+      "s": 66,
+      "j": 8,
+      "t": 67,
+      "n": 34,
+      "offset": 1,
+      "rich": 13,
+      "literal": 1,
+      "id": 12
+    },
+    {
+      "i": 7,
+      "s": 68,
+      "j": 8,
+      "t": 66,
+      "n": 24,
+      "offset": -2,
+      "rich": 8,
+      "literal": 0,
+      "id": 13
+    },
+    {
+      "i": 7,
+      "s": 31,
+      "j": 8,
+      "t": 30,
+      "n": 35,
+      "offset": -1,
+      "rich": 17,
+      "literal": 0,
+      "id": 14
+    }
+  ],
+  "planted_windows": 18,
+  "exact_coordinate_matches": 2,
+  "aligned_planted_windows": 14,
+  "aligned_detected_windows": 14,
+  "window_matches": [
+    {
+      "detected_id": 0,
+      "nominal_index": 0,
+      "overlap": 25
+    },
+    {
+      "detected_id": 1,
+      "nominal_index": 1,
+      "overlap": 25
+    },
+    {
+      "detected_id": 2,
+      "nominal_index": 2,
+      "overlap": 28
+    },
+    {
+      "detected_id": 3,
+      "nominal_index": 2,
+      "overlap": 26
+    },
+    {
+      "detected_id": 4,
+      "nominal_index": 3,
+      "overlap": 27
+    },
+    {
+      "detected_id": 5,
+      "nominal_index": 4,
+      "overlap": 25
+    },
+    {
+      "detected_id": 6,
+      "nominal_index": 5,
+      "overlap": 28
+    },
+    {
+      "detected_id": 7,
+      "nominal_index": 7,
+      "overlap": 28
+    },
+    {
+      "detected_id": 9,
+      "nominal_index": 9,
+      "overlap": 26
+    },
+    {
+      "detected_id": 10,
+      "nominal_index": 10,
+      "overlap": 28
+    },
+    {
+      "detected_id": 11,
+      "nominal_index": 10,
+      "overlap": 30
+    },
+    {
+      "detected_id": 12,
+      "nominal_index": 11,
+      "overlap": 30
+    },
+    {
+      "detected_id": 12,
+      "nominal_index": 12,
+      "overlap": 28
+    },
+    {
+      "detected_id": 12,
+      "nominal_index": 13,
+      "overlap": 28
+    },
+    {
+      "detected_id": 13,
+      "nominal_index": 14,
+      "overlap": 24
+    },
+    {
+      "detected_id": 14,
+      "nominal_index": 17,
+      "overlap": 33
+    }
+  ],
+  "blind_raw": {
+    "path": "generated/tb1553/outputs/en0-360.blind.json",
+    "bytes": 236733,
+    "sha256": "30da439b9e533c6559e8741b28b7f6e7875034465e7364b1bd25da429ca6b130"
+  },
+  "tie_file": {
+    "path": "generated/tb1553/ties/en0-360.json",
+    "bytes": 19865,
+    "sha256": "93f104d2a8749ed4040ad809fd66401fe03fa7cf605164583cdfa964f6182698"
+  },
+  "pairs": 481,
+  "classes": 741,
+  "nontrivial_classes": 164
+}

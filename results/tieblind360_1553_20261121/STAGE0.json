@@ -1,0 +1,126 @@
+{
+  "utc": "2026-11-21T10:21:31.902292+00:00",
+  "awake_seconds": 230.489,
+  "remaining_seconds": 10569.511,
+  "free_bytes": 139264000000,
+  "status": "PASS",
+  "eye_replay": {
+    "windows": 18,
+    "minimum": 2,
+    "repairs": 940,
+    "enumeration": "COMPLETE",
+    "repair_sha256": "5019a6cbe619153756c4f220456f562c493a655ff0261daf430e68a262970de5",
+    "regenerated": {
+      "path": "generated/tb1553/outputs/REPLAY_TIE_CORE.json",
+      "bytes": 98165,
+      "sha256": "9d6fd99c4b3c3b9d2bbe58846695f2a445c30469bd52b86503c88b613114c67e"
+    },
+    "archive": {
+      "path": "results/tiecore_1310_20261111/TIE_CORE.json",
+      "bytes": 98165,
+      "sha256": "9d6fd99c4b3c3b9d2bbe58846695f2a445c30469bd52b86503c88b613114c67e"
+    },
+    "classes": 724,
+    "pairs": 641,
+    "seconds": 16.1101820000913,
+    "archive_metadata_retained": "Calibration metadata copied from archived TIE_CORE; all Eye-derived core fields recomputed."
+  },
+  "timings": {
+    "build_detect": {
+      "command": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "scripts/tk1310_detect.cpp",
+        "-o",
+        "generated/tb1553/replay/generated/tk1310/detect.dylib"
+      ],
+      "launched_utc": "2026-11-21T10:20:36.123845+00:00",
+      "budget_seconds": 60,
+      "awake_seconds": 3.774446,
+      "cpu_seconds": 2.039654,
+      "free_bytes_before": 139264000000,
+      "peak_rss_bytes": 92585984,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tb1553/tmp/build-detect.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "build_oracle": {
+      "command": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "scripts/tk1310_oracle.cpp",
+        "-o",
+        "generated/tb1553/replay/generated/tk1310/oracle.dylib"
+      ],
+      "launched_utc": "2026-11-21T10:20:39.899595+00:00",
+      "budget_seconds": 60,
+      "awake_seconds": 10.798717,
+      "cpu_seconds": 6.482793,
+      "free_bytes_before": 139264000000,
+      "peak_rss_bytes": 149553152,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tb1553/tmp/build-oracle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "eye_replay": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tb1553_run.py",
+        "eye-replay",
+        "generated/tb1553/outputs/eye-replay.json"
+      ],
+      "launched_utc": "2026-11-21T10:20:50.700680+00:00",
+      "budget_seconds": 925,
+      "awake_seconds": 37.161127,
+      "cpu_seconds": 19.533018000000002,
+      "free_bytes_before": 139264000000,
+      "peak_rss_bytes": 183205888,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tb1553/tmp/eye-replay.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "known_key_roundtrip": {
+    "plant": "en0",
+    "exact_messages": 9,
+    "characters": 1027,
+    "independent_push_encryption": true
+  },
+  "binaries": [
+    {
+      "path": "generated/tb1553/replay/generated/tk1310/detect.dylib",
+      "bytes": 33552,
+      "sha256": "502f14a0c99bf2d66db7dca35aa17b0ef5a8fb4b9e3d4e237f03af03b7f872fd"
+    },
+    {
+      "path": "generated/tb1553/replay/generated/tk1310/oracle.dylib",
+      "bytes": 125040,
+      "sha256": "130308c263a240b2fde2209333dbe153174b465da7b7d9c919e0111f19fae96b"
+    }
+  ],
+  "pins": {
+    "path": "results/tieblind360_1553_20261121/PINS.json",
+    "bytes": 14844,
+    "sha256": "97cee205849fd0b1cb24f72cc61c060237bca4d8d4e23f2a7932a9a61ecc13a4"
+  }
+}
