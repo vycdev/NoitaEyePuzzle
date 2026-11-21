@@ -1,0 +1,1021 @@
+{
+  "arms": [
+    [
+      "L1249",
+      "floor",
+      "geometry"
+    ],
+    [
+      "L1249",
+      "floor",
+      "independent"
+    ],
+    [
+      "L1249",
+      "3a",
+      "geometry"
+    ],
+    [
+      "L1249",
+      "3a",
+      "independent"
+    ],
+    [
+      "W4",
+      "floor",
+      "geometry"
+    ],
+    [
+      "W4",
+      "floor",
+      "independent"
+    ],
+    [
+      "W4",
+      "3a",
+      "geometry"
+    ],
+    [
+      "W4",
+      "3a",
+      "independent"
+    ],
+    [
+      "W8",
+      "floor",
+      "geometry"
+    ],
+    [
+      "W8",
+      "floor",
+      "independent"
+    ],
+    [
+      "W8",
+      "3a",
+      "geometry"
+    ],
+    [
+      "W8",
+      "3a",
+      "independent"
+    ],
+    [
+      "W16",
+      "floor",
+      "geometry"
+    ],
+    [
+      "W16",
+      "floor",
+      "independent"
+    ],
+    [
+      "W16",
+      "3a",
+      "geometry"
+    ],
+    [
+      "W16",
+      "3a",
+      "independent"
+    ],
+    [
+      "C0nd",
+      "floor",
+      "geometry"
+    ],
+    [
+      "C0nd",
+      "floor",
+      "independent"
+    ],
+    [
+      "C0nd",
+      "3a",
+      "geometry"
+    ],
+    [
+      "C0nd",
+      "3a",
+      "independent"
+    ]
+  ],
+  "awake_seconds": 490.411,
+  "b4": {
+    "access": "Count only once at B4; same public body values as fact 66; no key or decoder.",
+    "comparison": "Select smallest absolute distance from full Eye flatness to median main full flatness pooled equally over EN and FI; fixed arm order breaks ties. Report per-glyph observed minus mean counts and flatness before/after each mask.",
+    "digit": "Three base-5 positions (units, fives, twenty-fives). Pearson statistic with expected count proportional to 0..82 label capacity in each digit bin. Same uniform relabelling of 83 fixed full counts at each draw for the three positions. Upper-tail plus-one with ties. Descriptive only.",
+    "eye_input": "data/derived/messages.json",
+    "older_test": "Check exact digit marginal and relabelling search in the IDEAS and research map before counting."
+  },
+  "cards": 83,
+  "counts": {
+    "draws": {
+      "digit_relabel": 10000,
+      "main": 500,
+      "minimum_main": 250,
+      "pilot": 50
+    },
+    "masks": [
+      1027,
+      918,
+      666
+    ]
+  },
+  "dependencies": [
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 13158,
+      "path": "scripts/cr1413_prepare.py",
+      "sha256": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0"
+    },
+    {
+      "bytes": 6204,
+      "path": "scripts/cr1558_rules.py",
+      "sha256": "302d7b36e105e2750149a150e99f935e812686f38ac9007602e10f66469c5ae4"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 4144,
+      "path": "scripts/ds1484_packets.py",
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    {
+      "bytes": 18301,
+      "path": "scripts/ep1561_run.py",
+      "sha256": "6fe58ac1bdc5f27ae7ab4663eeb3fc6e019a36e6d9b34d5bffcc82d18c28decc"
+    },
+    {
+      "bytes": 18092,
+      "path": "scripts/ep1561_features.py",
+      "sha256": "d34431c62b82478e412c8605e56c8ddc16233a6ae1b2947f66067ee242ebadde"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 9333,
+      "path": "scripts/fl1563_models.py",
+      "sha256": "4bcec47d767733e96dade29e21be3feecaa6fa258b7b2d9f054b8f042fce960d"
+    },
+    {
+      "bytes": 18375,
+      "path": "scripts/fl1563_run.py",
+      "sha256": "91a79ca453791591d4f1044374f87776cf4aaa2f169880192999c78a2e68ab0e"
+    },
+    {
+      "bytes": 1766,
+      "path": "scripts/gr1563_runtime.py",
+      "sha256": "b67e85a83242e298647979e0ffbfc0ee6ac583a7145d04c5763472e58177eb21"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 244220,
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "bytes": 4476,
+      "path": "results/widthspec_1262_20261110/MANIFEST.json",
+      "sha256": "7ac5d170b0e9e75007b8b6e810124f343ffb17d9b2b32bd7df038c3d99f99d2e"
+    },
+    {
+      "bytes": 23254,
+      "path": "results/copytie29_1544_20261121/INPUTS.json",
+      "sha256": "7b030b03b6a0cbdb200ce44e2b7396f45caed93b77cbc266d6a4f274c9adc030"
+    },
+    {
+      "bytes": 5966,
+      "path": "results/tietrim360_1554_20261121/SOURCE_RESERVATION.json",
+      "sha256": "5e1747497f83f6582364a214a84f0a39c8c95060f9237aac2c1c45353578c7ca"
+    },
+    {
+      "bytes": 7468,
+      "path": "results/tiecorrob360_1558_20261121/SOURCE_RESERVATION.json",
+      "sha256": "433119d7af93bd7fb2c933d0caa1f0035469ca43975c5d191a8d479e511b0218"
+    },
+    {
+      "bytes": 88426,
+      "path": "results/easyplant360_1561_20261121/STAGE4_CONTROLS_83.json",
+      "sha256": "ff48674d2c38d99d39d5e644c074670cac41cf38d93a495cc433a4ba92f5957d"
+    },
+    {
+      "bytes": 361133,
+      "path": "results/easyplant360_1561_20261121/STAGE0_INVENTORY.json",
+      "sha256": "9efd9b011699c2b652972a61f29b48b6e4fabdde9783bf651d7d0b62cf541fc1"
+    },
+    {
+      "bytes": 4295,
+      "path": "results/flatlaw_1563_20261121/B0.json",
+      "sha256": "a6c1e4403526afcf676f842c6fa70df85d4366487e0f22a29798d661b3e266e2"
+    },
+    {
+      "bytes": 7422,
+      "path": "scripts/ws1262_common.py",
+      "sha256": "9d80959ae8600ffdfc33dd8d58c8c82fc0b8ed5ed606ea72ee5324ec1929a403"
+    },
+    {
+      "bytes": 4310,
+      "path": "scripts/kc1152_models.py",
+      "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+    },
+    {
+      "bytes": 3062,
+      "path": "scripts/tc2_1165_models.py",
+      "sha256": "fb28f4bf20a3b5346cc59236c07854990e0ad7c9f5dd35641678e2319c1b49ff"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    }
+  ],
+  "free_bytes": 130662400000,
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "limits": {
+    "awake_seconds": 12600,
+    "drop_order": [
+      "digit_null",
+      "3a",
+      "W16",
+      "deduplicated"
+    ],
+    "memory_bytes": 4294967296,
+    "minimum_free_bytes": 6442450944,
+    "workers": 1
+  },
+  "main": "Fresh 500 draws per arm/language if pilot-estimated duration fits remaining awake time with 600s for closeout; 250 otherwise. Pilot draws excluded.",
+  "openings": [
+    [
+      0,
+      1,
+      24
+    ],
+    [
+      0,
+      2,
+      24
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      0,
+      4,
+      2
+    ],
+    [
+      0,
+      5,
+      2
+    ],
+    [
+      0,
+      6,
+      2
+    ],
+    [
+      0,
+      7,
+      2
+    ],
+    [
+      0,
+      8,
+      2
+    ],
+    [
+      1,
+      2,
+      24
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      1,
+      5,
+      2
+    ],
+    [
+      1,
+      6,
+      2
+    ],
+    [
+      1,
+      7,
+      2
+    ],
+    [
+      1,
+      8,
+      2
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      5,
+      2
+    ],
+    [
+      2,
+      6,
+      2
+    ],
+    [
+      2,
+      7,
+      2
+    ],
+    [
+      2,
+      8,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      3,
+      6,
+      5
+    ],
+    [
+      3,
+      7,
+      5
+    ],
+    [
+      3,
+      8,
+      5
+    ],
+    [
+      4,
+      5,
+      5
+    ],
+    [
+      4,
+      6,
+      9
+    ],
+    [
+      4,
+      7,
+      9
+    ],
+    [
+      4,
+      8,
+      9
+    ],
+    [
+      5,
+      6,
+      5
+    ],
+    [
+      5,
+      7,
+      5
+    ],
+    [
+      5,
+      8,
+      5
+    ],
+    [
+      6,
+      7,
+      20
+    ],
+    [
+      6,
+      8,
+      20
+    ],
+    [
+      7,
+      8,
+      20
+    ]
+  ],
+  "peak_rss_bytes": 133906432,
+  "pilot": "50 draws per arm and language. Two-sided tie-adjusted asymptotic Mann-Whitney on primary flatness; continue if any arm pair has p<.01 in both languages, including matched L1249 versus C0nd contrasts. Nominal pilot structural check across all pairs.",
+  "readers": {
+    "3a": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78
+    ],
+    "floor": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      43,
+      46,
+      49,
+      52,
+      55,
+      58,
+      61,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79
+    ]
+  },
+  "seeds": {
+    "digit": 156304000001,
+    "draw_seed": "156300000000 + phase_id*10000000 + arm_index*100000 + language_index*10000 + draw_index*4",
+    "offsets": {
+      "key": 2,
+      "repair": 1,
+      "source": 0,
+      "work": 3
+    },
+    "phase_ids": {
+      "check": 0,
+      "main": 2,
+      "pilot": 1
+    }
+  },
+  "source": {
+    "geometry": "1561 exact 1279 P + 18 full-copy projections and uniform ordered 940 S3 repair branch",
+    "independent": "1279 P tree source through shared openings, independent prose suffixes, no copy projection or repair edits",
+    "sampling": "Uniform with replacement over six audited opened works per language, independent streams per arm/language/phase"
+  },
+  "stage": "PROTOCOL",
+  "start": {
+    "awake": 799806.855063541,
+    "clock_sample_utc": "2026-11-21T16:02:24.197941+00:00",
+    "free_bytes": 130662400000,
+    "limit_seconds": 12600,
+    "utc": "2026-11-21T16:01:33+00:00"
+  },
+  "stats": {
+    "deduplicated": "Same formula over earliest (body,clock) representative of each component of all shared-opening and 18 nominal copy-window column links, ignoring repair selection in the mask; overlaps counted once; same fixed mask on all draws and eyes",
+    "full": "Normalized Simpson (1 - sum(count^2)/n^2)/(1 - 1/83) across 1027 body emissions",
+    "interval": "Central 95%, linear quantiles",
+    "opening_only": "Same mask but with copy edges absent, descriptive only",
+    "placement": "q=(1+#lower+0.5*#equal)/(n+1) from lower tail and analogue from upper tail; p=min(1,2*min(q_lower,q_upper)); Holm over 40 arm/language tests separately per statistic; arm inconsistent only if corrected p<.01 in both languages for the primary",
+    "resolution": {
+      "family": 40,
+      "floor_at_250": 0.3187250996015936,
+      "floor_at_500": 0.1596806387225549
+    }
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-21T16:09:43.412979+00:00",
+  "verdict": "FLAT-CONSTRAINS if primary meets bilingual cutoff; FLAT-UNPOWERED if pilot fails or the planned rank resolution makes this cutoff unattainable; FLAT-ALL-FIT otherwise. Complete main if the synthetic pilot passes.",
+  "windows": [
+    {
+      "i": 0,
+      "id": 0,
+      "j": 2,
+      "n": 25,
+      "offset": 12,
+      "s": 52,
+      "t": 64
+    },
+    {
+      "i": 1,
+      "id": 1,
+      "j": 2,
+      "n": 25,
+      "offset": -25,
+      "s": 61,
+      "t": 36
+    },
+    {
+      "i": 1,
+      "id": 2,
+      "j": 2,
+      "n": 28,
+      "offset": 5,
+      "s": 28,
+      "t": 33
+    },
+    {
+      "i": 1,
+      "id": 3,
+      "j": 2,
+      "n": 27,
+      "offset": 10,
+      "s": 59,
+      "t": 69
+    },
+    {
+      "i": 1,
+      "id": 4,
+      "j": 2,
+      "n": 25,
+      "offset": 40,
+      "s": 31,
+      "t": 71
+    },
+    {
+      "i": 4,
+      "id": 5,
+      "j": 6,
+      "n": 28,
+      "offset": 9,
+      "s": 62,
+      "t": 71
+    },
+    {
+      "i": 4,
+      "id": 6,
+      "j": 7,
+      "n": 28,
+      "offset": 12,
+      "s": 62,
+      "t": 74
+    },
+    {
+      "i": 4,
+      "id": 7,
+      "j": 8,
+      "n": 28,
+      "offset": 10,
+      "s": 62,
+      "t": 72
+    },
+    {
+      "i": 6,
+      "id": 8,
+      "j": 7,
+      "n": 34,
+      "offset": 3,
+      "s": 67,
+      "t": 70
+    },
+    {
+      "i": 6,
+      "id": 9,
+      "j": 7,
+      "n": 26,
+      "offset": 3,
+      "s": 81,
+      "t": 84
+    },
+    {
+      "i": 6,
+      "id": 10,
+      "j": 8,
+      "n": 33,
+      "offset": 1,
+      "s": 56,
+      "t": 57
+    },
+    {
+      "i": 6,
+      "id": 11,
+      "j": 8,
+      "n": 30,
+      "offset": 1,
+      "s": 67,
+      "t": 68
+    },
+    {
+      "i": 6,
+      "id": 12,
+      "j": 8,
+      "n": 28,
+      "offset": 1,
+      "s": 70,
+      "t": 71
+    },
+    {
+      "i": 6,
+      "id": 13,
+      "j": 8,
+      "n": 28,
+      "offset": 1,
+      "s": 71,
+      "t": 72
+    },
+    {
+      "i": 7,
+      "id": 14,
+      "j": 8,
+      "n": 33,
+      "offset": -2,
+      "s": 67,
+      "t": 65
+    },
+    {
+      "i": 7,
+      "id": 15,
+      "j": 8,
+      "n": 28,
+      "offset": -2,
+      "s": 73,
+      "t": 71
+    },
+    {
+      "i": 7,
+      "id": 16,
+      "j": 8,
+      "n": 28,
+      "offset": -2,
+      "s": 74,
+      "t": 72
+    },
+    {
+      "i": 7,
+      "id": 17,
+      "j": 8,
+      "n": 33,
+      "offset": -1,
+      "s": 33,
+      "t": 32
+    }
+  ],
+  "works": [
+    {
+      "body": {
+        "bytes": 310816,
+        "path": "generated/ep1561/archive/1544-en0/en0.txt",
+        "sha256": "3e2463487d3b046df1c08d0d2b018b69c0dc0e8e414919ffba260582e4e98ddd"
+      },
+      "cohort": "1544",
+      "id": "PG:74791",
+      "language": "en",
+      "tag": "en0",
+      "title": "Round Robin"
+    },
+    {
+      "body": {
+        "bytes": 169218,
+        "path": "generated/ep1561/archive/1544-en1/en1.txt",
+        "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+      },
+      "cohort": "1544",
+      "id": "PG:74793",
+      "language": "en",
+      "tag": "en1",
+      "title": "What happened to Tad"
+    },
+    {
+      "body": {
+        "bytes": 36712,
+        "path": "generated/ep1561/archive/1544-fi1/fi1.txt",
+        "sha256": "a86d96f59ad6b7c20d893e31162eef4a5fc5a7caa6789d292dce9ce2ac2fc4d2"
+      },
+      "cohort": "1544",
+      "id": "WS:fi:Japanilainen_kummitusjuttu",
+      "language": "fi",
+      "tag": "fi1",
+      "title": "Japanilainen kummitusjuttu"
+    },
+    {
+      "body": {
+        "bytes": 33765,
+        "path": "generated/ep1561/archive/1544-fi0/fi0.txt",
+        "sha256": "0bbc488de5eaad1ad16122da33a1a63bd5eba38e77afa04137f0d015fea424a9"
+      },
+      "cohort": "1544",
+      "id": "WS:fi:Italialaisen_tyt\u00e4r",
+      "language": "fi",
+      "tag": "fi0",
+      "title": "Italialaisen tyt\u00e4r"
+    },
+    {
+      "author": "Steele Rudd",
+      "author_aliases": [
+        "Steele Rudd",
+        "Arthur Hoey Davis"
+      ],
+      "body": {
+        "bytes": 304845,
+        "path": "generated/ep1561/archive/1554-en0/body.txt",
+        "sha256": "ae4338393d679cbc515a188abad8475f84e4345f0a30b4a22a8350172a85676e"
+      },
+      "cohort": "1554",
+      "id": "PGA:2400221",
+      "language": "en",
+      "normalized_sha256": "548326bc70b4cb56ac2165b32e994389ebba82bb74c18f70310daf64230bf183",
+      "raw": {
+        "bytes": 327476,
+        "path": "generated/tt1554/sources/en0/capture.html",
+        "sha256": "d95ef68c10fa123ed646c48f0c62e90b016fa429a140e95300f7cb2e51c890d5"
+      },
+      "tag": "en0",
+      "title": "The Romance of Runnibede",
+      "title_aliases": [
+        "The Romance of Runnibede"
+      ],
+      "url": "https://gutenberg.net.au/ebooks24/2400221h.html"
+    },
+    {
+      "author": "Ambrose Pratt",
+      "author_aliases": [
+        "Ambrose Pratt",
+        "William Monckton"
+      ],
+      "body": {
+        "bytes": 301829,
+        "path": "generated/ep1561/archive/1554-en1/body.txt",
+        "sha256": "1657f2c4080b83dba08ade0b19a146d811694426d00aa16a6896dd8fc8d65da8"
+      },
+      "cohort": "1554",
+      "id": "PGA:1305801",
+      "language": "en",
+      "normalized_sha256": "7c75e9c0428fb950886f2ccad7fb6e846ce93bc06bfbb815328446009f1b8996",
+      "raw": {
+        "bytes": 329083,
+        "path": "generated/tt1554/sources/en1/capture.html",
+        "sha256": "b0595b5abd9ea32cc72ddfdfc494f477903592bc216a236a4890feef55178126"
+      },
+      "tag": "en1",
+      "title": "Three Years With Thunderbolt",
+      "title_aliases": [
+        "Three Years With Thunderbolt"
+      ],
+      "url": "https://gutenberg.net.au/ebooks13/1305801h.html"
+    },
+    {
+      "author": "Pelle Molin",
+      "author_aliases": [
+        "Pelle Molin",
+        "Per Johan Molin"
+      ],
+      "body": {
+        "bytes": 18554,
+        "path": "generated/ep1561/archive/1554-fi1/body.txt",
+        "sha256": "8fac4f006c9e638dd0257fca4ab3630961745569ea364ee8961750028f91c73c"
+      },
+      "cohort": "1554",
+      "id": "WS:fi:Gunnel",
+      "language": "fi",
+      "normalized_sha256": "43fcf450b7eedbf9116c743ff09dd440f152e3fb62306b5a69def74cf426c61e",
+      "raw": {
+        "bytes": 68622,
+        "path": "generated/tt1554/sources/fi1/capture.html",
+        "sha256": "44a255d505684ad4e5c3e11c769a0ca93fe70224b656b074719b9a0408c636be"
+      },
+      "tag": "fi1",
+      "title": "Gunnel",
+      "title_aliases": [
+        "Gunnel",
+        "\u00c5dalens poesi"
+      ],
+      "url": "https://fi.wikisource.org/wiki/Gunnel"
+    },
+    {
+      "author": "Ina Lange",
+      "author_aliases": [
+        "Ina Lange",
+        "Ina Forst\u00e9n"
+      ],
+      "body": {
+        "bytes": 16837,
+        "path": "generated/ep1561/archive/1554-fi0/body.txt",
+        "sha256": "f17dccb4e7c95878f4e5fb513a69ca79488bee31f7eefde22341d9e4b4c65f73"
+      },
+      "cohort": "1554",
+      "id": "WS:fi:Hirsalassa",
+      "language": "fi",
+      "normalized_sha256": "3b576f1423f89bc117cf3e105465ee04cf00decf381eaf20a0b00ef6487a2076",
+      "raw": {
+        "bytes": 64285,
+        "path": "generated/tt1554/sources/fi0/capture.html",
+        "sha256": "c369b4f3f3a033689ca37be9fc3fc5a9c13d323b37a608ca4008791f378bc860"
+      },
+      "tag": "fi0",
+      "title": "Hirsalassa",
+      "title_aliases": [
+        "Hirsalassa",
+        "Er\u00e4maan ja saariston tarinoita",
+        "Fr\u00e5n \u00f6demark och sk\u00e4rg\u00e5rd"
+      ],
+      "url": "https://fi.wikisource.org/wiki/Hirsalassa"
+    },
+    {
+      "author": "Aidan de Brune",
+      "author_aliases": [
+        "Aidan de Brune",
+        "Herbert Charles Cull",
+        "Herbert Cull"
+      ],
+      "body": {
+        "bytes": 365261,
+        "path": "generated/ep1561/archive/1558-en0/body.txt",
+        "sha256": "0545515e66275dff924f4dc20a5b44c719b9f5262ecd6366013bdaefc13f8199"
+      },
+      "chapter_captures": [],
+      "chapters": false,
+      "cohort": "1558",
+      "id": "PGA:1700951",
+      "language": "en",
+      "normalized_sha256": "44a4a13808c7b1aca067c81d2f72c8e7a6d03cebcc2c0c8fb671004157891264",
+      "raw": {
+        "bytes": 408488,
+        "path": "generated/cr1558/sources/en0/capture.html",
+        "sha256": "c158e3ff3a5992e22fd705648ef40972b0f7d99090447ddc9d9ecdfce09f9beb"
+      },
+      "tag": "en0",
+      "title": "The League of Five",
+      "title_aliases": [
+        "The League of Five"
+      ],
+      "url": "https://gutenberg.net.au/ebooks17/1700951h.html"
+    },
+    {
+      "author": "James Edward Muddock",
+      "author_aliases": [
+        "James Edward Muddock",
+        "Dick Donovan",
+        "Joyce Emmerson Preston Muddock"
+      ],
+      "body": {
+        "bytes": 523831,
+        "path": "generated/ep1561/archive/1558-en1/body.txt",
+        "sha256": "f78f90c8fb0f21a9112eac1d7534045ec49c074890a8fec0c48b305a4f1c576d"
+      },
+      "chapter_captures": [],
+      "chapters": false,
+      "cohort": "1558",
+      "id": "PGA:1500941",
+      "language": "en",
+      "normalized_sha256": "9a7bef3e2c1d95e3debfdad954aaf309a8aa25a990d4ad82eb0b35af8ca55f6f",
+      "raw": {
+        "bytes": 549342,
+        "path": "generated/cr1558/sources/en1/capture.html",
+        "sha256": "defe05efbcda59f8e2c3a29c2d0b3b0c4dcaae35603d80a3fd1ef4a4a163e507"
+      },
+      "tag": "en1",
+      "title": "Out There",
+      "title_aliases": [
+        "Out There",
+        "Out There A Romance of Australia"
+      ],
+      "url": "https://gutenberg.net.au/ebooks15/1500941h.html"
+    },
+    {
+      "author": "Jalmari Finne",
+      "author_aliases": [
+        "Jalmari Finne",
+        "Adolf Jalmari Finne"
+      ],
+      "body": {
+        "bytes": 16485,
+        "path": "generated/ep1561/archive/1558-fi1/body.txt",
+        "sha256": "a92106aad0121af5c207b55f4834dd5a5b11cae7d1159c6cba595fde0ed5b08c"
+      },
+      "chapter_captures": [],
+      "chapters": false,
+      "cohort": "1558",
+      "id": "WS:fi:Juhana_Flemingin_viimeinen_p\u00e4iv\u00e4",
+      "language": "fi",
+      "normalized_sha256": "25ab44521113760811a6dc1fda6e79b55f1da93cdfcbbb180bd0fbf1f4ab0247",
+      "raw": {
+        "bytes": 66051,
+        "path": "generated/cr1558/sources/fi1/capture.html",
+        "sha256": "3c3e31b008887c7df2e3bdb2d84cdb5f897dae4d7e3506a245f13f3d3794cde3"
+      },
+      "tag": "fi1",
+      "title": "Juhana Flemingin viimeinen p\u00e4iv\u00e4",
+      "title_aliases": [
+        "Juhana Flemingin viimeinen p\u00e4iv\u00e4",
+        "Juhana Flemingin viimeinen paiva",
+        "Helsingin Kaiku no 20 21 1913"
+      ],
+      "url": "https://fi.wikisource.org/wiki/Juhana_Flemingin_viimeinen_p%C3%A4iv%C3%A4"
+    },
+    {
+      "author": "anonyymi",
+      "author_aliases": [
+        "anonyymi"
+      ],
+      "body": {
+        "bytes": 8145,
+        "path": "generated/ep1561/archive/1558-fi0/body.txt",
+        "sha256": "2bd3ff196eb901a57299028c89b2c2a280556af53cf48ac412b8b2df5e72ad5b"
+      },
+      "chapter_captures": [],
+      "chapters": false,
+      "cohort": "1558",
+      "id": "WS:fi:K._A._Gottlund_ja_h\u00e4nen_suomenkieliset_sanomalehtens\u00e4",
+      "language": "fi",
+      "normalized_sha256": "0e2a8e9500cc493a23fdb6ce7649f14e4555be05145fc204416c16decb79b520",
+      "raw": {
+        "bytes": 57308,
+        "path": "generated/cr1558/sources/fi0/capture.html",
+        "sha256": "d7d05ec98f3b90a634cc77257ff43c9c8daa14be927cb2333fc1bd18bbc5fb3b"
+      },
+      "tag": "fi0",
+      "title": "K. A. Gottlund ja h\u00e4nen suomenkieliset sanomalehtens\u00e4",
+      "title_aliases": [
+        "K. A. Gottlund ja h\u00e4nen suomenkieliset sanomalehtens\u00e4",
+        "Aitosuomalainen 4 4 1930",
+        "Gottlund ja h\u00e4nen suomenkieliset sanomalehtens\u00e4"
+      ],
+      "url": "https://fi.wikisource.org/wiki/K._A._Gottlund_ja_h%C3%A4nen_suomenkieliset_sanomalehtens%C3%A4"
+    }
+  ]
+}
