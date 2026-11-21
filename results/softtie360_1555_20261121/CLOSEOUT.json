@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-21T11:40:26.707587+00:00",
+  "awake_seconds": 764.705,
+  "free_bytes": 136806400000,
+  "status": "FAILED_CONTROL",
+  "timed_children_reaped": 14,
+  "peak_rss_bytes": 1503526912,
+  "stages": {
+    "stage0": "FAILED_CONTROL",
+    "stage1": "NOT_RUN",
+    "stage2": "NOT_RUN",
+    "stage3": "NOT_RUN"
+  },
+  "pending_handoffs_folded": [],
+  "owner_gate_credit": 0,
+  "retained": {
+    "path": "generated/st1555",
+    "files": 52,
+    "logical_bytes": 722777,
+    "scope": "Small preflight receipts, detector binaries, synthetic ciphertext-only inputs and per-window pair diagnostics. No decoder pool."
+  },
+  "commands": {
+    "preflight": "~/eyeloop/venv/bin/python -B scripts/st1555_run.py",
+    "en0_archive": "~/eyeloop/venv/bin/python -B scripts/st1555_run.py explain-en0"
+  },
+  "replay_context": "Run from repository root with a current START.json in an isolated checkout and the pinned lane-3 files. Capped live enumerations may contain different repair counts."
+}

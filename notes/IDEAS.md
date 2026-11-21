@@ -1,4 +1,22 @@
 
+## Daily summary — November 21, 2026, step 1555
+
+We tested whether a program could take back clues from a copied passage when the puzzle rules proved they conflicted.
+On two of the four practice puzzles, some old clues relied on different chains of matches across possible repairs.
+Turning off all the passage clues also left a separate set of shared clues in place.
+Those checks stopped the decoding trial, so this run recovered no text and did not test the shuffled puzzle for readability.
+The next test will check a way to preserve the different chains of matches when passage clues are dropped.
+
+## Step 1555 · SOFTTIE360
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1555-PREFLIGHT | Guard each detected window's direct copy ties with one selector, preserve the background, and reproduce the frozen hard and untied encodings at the two endpoints. | UNCLEAR for recovery. Direct closure split nine archived EN0 classes and one FI1 class. The all-off formula retained 702 hard-background clauses per input. The toy key sets and four supplied-key controls passed. The pilot and decode panel stayed unrun. |
+
+| Law | Readers | Cards | Geometry and ties | Known | Planned decode budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Eye-geometry copies, soft blind ties | 360 dev | 1,200 s per plant | Unmeasured after Stage 0 failure. No soft reads, picks or shuffle verdict were collected. [Report](SOFTTIE360_20261121.md) |
+
 ## Daily summary — November 21, 2026, step 1552
 
 We gave a program 360 letters from the starts of the messages in four practice puzzles and hid the arrangement of the card readers.

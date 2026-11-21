@@ -1,5 +1,7 @@
 # Noita Eye Messages
 
+**Copy clues, steps 1553 and 1555.** Blind hard ties gave 0/4 practice reads. The direct-window soft version stopped at its preflight because two archived tie sets need paths through different windows in different repairs. [Hard ties](notes/TIEBLIND360_20261121.md) · [Soft-tie preflight](notes/SOFTTIE360_20261121.md)
+
 **TIEREAD360, step 1552.** With layouts drawn from family F and withheld, the core copy ties gave 3/4 readable practice texts at 360 supplied letters. All picks replayed exactly and the shuffle was unsatisfiable. [Report](notes/TIEREAD360_20261121.md)
 
 **COREGATE360, step 1551.** A separate sealed 360-letter gate with the floor layout supplied and the core ties was accepted for a long run. Grading is pending. [Report](notes/COREGATE360_20261121.md)
