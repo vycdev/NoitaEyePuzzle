@@ -149,8 +149,18 @@ class Child:
             self.proc.wait()
 
 
-def run_jobs(jobs, end):
-    waiting, active, done = iter(jobs), [], {}
+def run_jobs(jobs, end, *, resume_checks=False):
+    done, unfinished = {}, []
+    for job in jobs:
+        receipt = WORK / f"{job.name}.timing.json"
+        saved = read(receipt) if resume_checks and receipt.is_file() else None
+        if saved and saved["returncode"] == 0 and saved["watchdog"] is None:
+            assert saved["reaped"] and job.engine is None
+            verify(saved["log"])
+            done[job.name] = saved
+        else:
+            unfinished.append(job)
+    waiting, active = iter(unfinished), []
     pending = next(waiting, None)
 
     def interrupt(signum, _):
@@ -275,7 +285,7 @@ def stage0():
     inputs = prepare()
     roots = [Job(f"root-{label}", 90, (WORK / "root_export", WORK / "inputs" / f"{label}.root.txt",
                                       root(label), "root")) for label in (*PLANTS[:2], SHUFFLE)]
-    first = run_jobs(roots, end)
+    first = run_jobs(roots, end, resume_checks=True)
     assert all(item["returncode"] == 0 and item["watchdog"] is None for item in first.values())
     prefix_files = [(WORK / "inputs" / f"{label}.root.txt").read_bytes() for label in (PLANTS[0], SHUFFLE)]
     assert prefix_files[0] == prefix_files[1]
@@ -289,7 +299,7 @@ def stage0():
               Job("check-wrong", 240, (WORKER, "wrong"))]
     checks += [Job(f"check-{label}", 210, (WORKER, "supplied", label)) for label in PLANTS]
     checks += [Job(f"export-{label}", 210, (WORKER, "export", label)) for label in PLANTS]
-    second = run_jobs(checks, end)
+    second = run_jobs(checks, end, resume_checks=True)
     assert all(item["returncode"] == 0 and item["watchdog"] is None for item in second.values())
     supplied = {label: read(WORK / "outputs" / f"supplied-{label}.json") for label in PLANTS}
     exports = {label: read(WORK / f"{label}.export.json") for label in PLANTS}

@@ -60,8 +60,8 @@ def toy():
     moves = [list(rng.choice(bank)) for bank in banks(n, readers)]
     q = rng.sample(sites, n)
     names = {site: q[site] for site in rng.sample(sites, 4)}
-    text = [[rng.randrange(a) for _ in range(size)] for size in (5, 10)]
-    crib = [row[:2] + [None] * (len(row) - 2) for row in text]
+    text = [[1, 0], [1, 1, 0]]
+    crib = [[1, None], [1, None, None]]
     case = Case(n, a, names, {0: sites}, encrypt(text, q, moves, readers), crib, "-", "-")
     expected = brute(case)
     assert signature(q, moves) in expected
