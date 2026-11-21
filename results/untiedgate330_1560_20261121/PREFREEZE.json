@@ -1,60 +1,61 @@
 {
+  "frozen_at_utc": "2026-11-21T14:25:01.389010+00:00",
   "plan": {
     "path": "results/untiedgate330_1560_20261121/PLAN.md",
-    "bytes": 2728,
-    "sha256": "c3fe83bf9d42edc82a3de2cf5660564c05df202957b32ba35cc4516ccb113281"
+    "bytes": 2971,
+    "sha256": "67db55cf64223d7bd3e2d25904cdcf0d5bee141e18c601f629248e0f3c99630c"
   },
   "sources": {
     "path": "results/untiedgate330_1560_20261121/SOURCE_RESERVATION.json",
-    "bytes": 171874,
-    "sha256": "7663e58d90c230d27ac14bcb3d4e4b24a5ce8b0f0b19b2eccf3dea8b76e3f11f"
+    "bytes": 168738,
+    "sha256": "25cbfda9911a7469f95cac4cd3eb56fdc87add99e15461dce0e9f3d75e23de14"
   },
   "books": {
     "en0": {
-      "id": "PG:75247",
-      "title": "The coming of peace",
-      "author": "Gerhart Hauptmann",
+      "id": "PG:40548",
+      "title": "The Rival Campers",
+      "author": "Ruel Perley Smith",
       "body": {
-        "path": "generated/ug1560/sources/75247/body.txt",
-        "bytes": 124565,
-        "sha256": "c2508b29dcd5646f51bcb3b9088d1a0883b8abb2738784c3b9202edce2efb3eb"
+        "path": "generated/ug1560/sources/40548/body.txt",
+        "bytes": 602476,
+        "sha256": "63c204f7848b07a44e3cd3bd9689140f2d747d1b21fb833c7cb588f9af54927f"
       }
     },
     "en1": {
-      "id": "PG:68843",
-      "title": "The quest for Santa Claus",
-      "author": "Frank Atkinson",
+      "id": "PG:72945",
+      "title": "Mrs. Harter",
+      "author": "E. M. Delafield",
       "body": {
-        "path": "generated/ug1560/sources/68843/body.txt",
-        "bytes": 34171,
-        "sha256": "fc42a809cf7ea0964e04a67beca8b6f52c29b6c33e070286993354f5d963476d"
+        "path": "generated/ug1560/sources/72945/body.txt",
+        "bytes": 334651,
+        "sha256": "10561186c39338d55c9d2b9cad62a4fdfc3290d681ae746fa166d5f155618d58"
       }
     },
     "fi1": {
-      "id": "URN:NBN:fi-fe201002041336",
-      "title": "Walittuja suomalaisten sanan laskuja",
-      "author": "Juteini, Jaakko",
+      "id": "URN:NBN:fi-fd2016-00011267",
+      "title": "Syv\u00e4ys",
+      "author": "Kaski, Eero",
       "body": {
-        "path": "generated/ug1560/sources/nlfcl_265/body.txt",
-        "bytes": 61106,
-        "sha256": "ee15fbe13f351016ee84f593cbf0a7c07b8d2df4b569f65075954462b3ce992e"
+        "path": "generated/ug1560/sources/nlfcl_334/body.txt",
+        "bytes": 280542,
+        "sha256": "0bdeb72364d3238079bacc5fd88e55d302d07d4b3e864d49bb8b172c187cccf7"
       }
     },
     "fi0": {
-      "id": "URN:NBN:fi-fd2010-00000612",
-      "title": "Otava eli suomalaisia huvituksia - 2. osa",
-      "author": "Gottlund, Carl Axel",
+      "id": "URN:NBN:fi-fd2010-00000311",
+      "title": "Sirpaleita",
+      "author": "Linnankoski, Johannes",
       "body": {
-        "path": "generated/ug1560/sources/nlfcl_154/body.txt",
-        "bytes": 500015,
-        "sha256": "4062edce784a864b3b9c132521b83be7a4a71a19cf8fc44e68a1d62e3eb833ff"
+        "path": "generated/ug1560/sources/nlfcl_567/body.txt",
+        "bytes": 194287,
+        "sha256": "c3080027658a3c239bd0ab35d996d5756c4b07e141dd9c1f838af34ca185351e"
       }
     }
   },
   "draw_seed_commitment": {
     "path": "generated/ug1560/sealed/master-seed.json",
-    "bytes": 58,
-    "sha256": "7187f1001b4940e9d64a08fead4d3cc8e9273c98eca1a2dd445d3158b2969a00"
+    "bytes": 59,
+    "sha256": "6f3e459d254e670cf79a2afc55299fc5f56fdc4c77f2f3e7b3e72b486d4ecc25"
   },
   "generator": "1554/P/L1249, no plant redrawing",
   "derivation": "master + 100000*index(text,key,branch,shuffle) + index(en0,en1,fi1,fi0)",
@@ -129,8 +130,8 @@
   "wrapper": [
     {
       "path": "scripts/ug1560_cohort.py",
-      "bytes": 7673,
-      "sha256": "1f30fbd77fccb996c4561056210d0d3d9b6f3328e8878aa0e99bd124dc415c50"
+      "bytes": 7699,
+      "sha256": "33ddbe9ed4af5f47d7c2b7b63a4451cdb5af8f6c5a5ef4444a648c89c599baec"
     },
     {
       "path": "scripts/ug1560_decode.py",
@@ -144,8 +145,8 @@
     },
     {
       "path": "scripts/ug1560_run.py",
-      "bytes": 6920,
-      "sha256": "9fd7828b3c6ae31e7023b5f355dc8bd9135cc40bb30abd0d04228c8286736da4"
+      "bytes": 6921,
+      "sha256": "ad1b9c62f20b76b10e4d070131297230a168b9ab865730727206d12213f03eac"
     },
     {
       "path": "scripts/ug1560_runtime.py",
@@ -154,8 +155,8 @@
     },
     {
       "path": "scripts/ug1560_sources.py",
-      "bytes": 4907,
-      "sha256": "8a05de027197c404b87fc5f33353bfae9e9f2c25f4122f9907a92671ee6388cd"
+      "bytes": 6213,
+      "sha256": "1d1bd99456315994bffc19c7b91fbfb1e725a213b55cdf60635e2223c3f219ac"
     },
     {
       "path": "scripts/ug1560_worker.py",

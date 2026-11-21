@@ -11,7 +11,7 @@ from ds1484_packets import replay
 from lf1458_family import make_context
 from sc1409_replay_io import Case, text_hash
 from ug1560_run import GEOMETRY, NULL, PLANTS, frame, keyed_job, prefixes, root_job, root_pin
-from ug1560_runtime import OUT, WORK, batch, checked, pin, read, verify, write
+from ug1560_runtime import OUT, WORK, batch, checked, pin, read, utc, verify, write
 from ug1560_worker import READERS
 
 CONTRACT = Path("results/editcells_1267_20261110/REPAIRED_CONTRACT.json")
@@ -29,7 +29,7 @@ def prepare():
     SEED.chmod(0o600)
     verify(next(row for row in read(TIE_CORE / "PINS.json")["contracts"] if row["path"] == str(CONTRACT)))
     write(OUT / "PREFREEZE.json", dict(
-        plan=pin(OUT / "PLAN.md"), sources=pin(OUT / "SOURCE_RESERVATION.json"),
+        frozen_at_utc=utc(), plan=pin(OUT / "PLAN.md"), sources=pin(OUT / "SOURCE_RESERVATION.json"),
         books={tag: {field: books[tag][field] for field in ("id", "title", "author", "body")}
                for tag in PLANTS},
         draw_seed_commitment=pin(SEED), generator="1554/P/L1249, no plant redrawing",

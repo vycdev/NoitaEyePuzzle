@@ -1,6 +1,7 @@
 """Reserve new public prose using edition, author, work and body alias checks."""
 import ast
 from pathlib import Path
+import re
 from unittest.mock import patch
 
 import eg1547_sources as history
@@ -10,6 +11,7 @@ from ug1560_runtime import LANES, OUT, WORK, awake, pin, read, verify
 OLD = Path("results/tietrim360_1554_20261121")
 PUBLIC_1551 = Path("notes/COREGATE360_20261121.md")
 EARLIER_1547 = Path("results/eyegate360_1547_20261121")
+FIRST_RESERVATION = OUT / "source-preflight/SOURCE_RESERVATION.json"
 FROZEN_1551 = (
     ("PG:29054", "Orthodoxy: Its Truths and Errors", "James Freeman Clarke"),
     ("PG:15367", "The Magic Speech Flower", "Melvin Hix"),
@@ -54,6 +56,24 @@ def reserve(deadline):
         verify(dict(spec, path=str(archive / name)))
     original_paths = history.metadata_paths
     original_prior = history.prior_records
+    original_edition = history.edition_metadata
+    original_finnish = history.cache.finnish_catalog
+
+    def english_prose(cache, row, aliases, language):
+        data, url, rights = original_edition(cache, row, aliases, language)
+        subjects = re.findall(rb"<rdf:value>([^<]+)</rdf:value>", data, re.I)
+        if not any(re.search(rb"\bfiction\b", v, re.I) for v in subjects) or any(
+                re.search(rb"\b(drama|plays|verse|poetry|proverbs)\b", v, re.I) for v in subjects):
+            raise ValueError("Gutenberg subjects do not identify narrative prose")
+        return data, url, rights
+
+    def finnish_prose():
+        # Keep prose editions identified as a novel, story or novella in the
+        # full National Library title. Restrict to post-1850 prose orthography.
+        return [row for row in original_finnish()
+                if row.get("year", "").isdigit() and int(row["year"]) >= 1850
+                and re.search(r"\b(romaani|novelli|kertomus|kertomuksia|jutelma)\b",
+                              row["title"], re.I)]
 
     def paths(revision):
         return {name: blob for name, blob in original_paths(revision).items()
@@ -67,6 +87,7 @@ def reserve(deadline):
             EARLIER_1547 / "SOURCE_RESERVATION.json",
             EARLIER_1547 / "replacement/SOURCE_RESERVATION.json",
             OLD / "SOURCE_RESERVATION.json",
+            FIRST_RESERVATION,
         ]
         added = [book for path in explicit for book in history.descriptors(read(path))]
         # The 1553 blind practice inputs reuse the 1544 source works.
@@ -92,7 +113,9 @@ def reserve(deadline):
     with (patch.object(history, "CACHE", archive),
           patch.object(history, "WORK", WORK),
           patch.object(history, "RESERVATION", OUT / "SOURCE_RESERVATION.json"),
-          patch.object(history, "ORDER_SEED", 156033029),
+          patch.object(history, "ORDER_SEED", 156033030),
+          patch.object(history, "edition_metadata", english_prose),
+          patch.object(history.cache, "finnish_catalog", finnish_prose),
           patch.object(history, "metadata_paths", paths),
           patch.object(history, "prior_records", prior_records),
           patch.object(history, "AUDIT_PATHS", history.AUDIT_PATHS + exclusions),

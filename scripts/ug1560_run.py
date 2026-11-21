@@ -138,7 +138,7 @@ def stage0():
 def source_stage():
     assert read(OUT / "STAGE0.json")["status"] == "PASS"
     checkpoint("STAGE1_START", status="RESERVING_WORKS")
-    cap = 600
+    cap = 1200
     row = checked([Job("sources", cap, (PYTHON, "-B", Path("scripts/ug1560_sources.py"),
                                        awake()+cap))])["sources"]
     checkpoint("STAGE1_SOURCES", status="RESERVED", timing=row,
