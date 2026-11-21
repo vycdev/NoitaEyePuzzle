@@ -1,0 +1,129 @@
+{
+  "utc": "2026-11-21T11:32:29.487661+00:00",
+  "awake_seconds": 944.484,
+  "remaining_seconds": 11655.516,
+  "free_bytes": 136806400000,
+  "status": "SEALED_FOR_EVALUATION",
+  "plant": {
+    "pipeline": {
+      "status": "EXACT_MINIMUM",
+      "minimum": 0,
+      "lower": 0,
+      "seconds": 0.013433500076644123,
+      "windows": 10,
+      "alternatives": 1,
+      "enumeration": "COMPLETE",
+      "enumeration_capped": false,
+      "selected_edits": [],
+      "random_edits": [],
+      "blind_sha256": "dbc777f0adaa35fa1b7e00b21adad499b00be180d99db81958ba1125a8fd8cad",
+      "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+      "selected_native_check": true
+    },
+    "raw": {
+      "path": "generated/tt1554/outputs/en1.blind.json",
+      "bytes": 50147,
+      "sha256": "fce7318a0fac8e24445bc1dc61670c693a675892cb69515763f89660113501c3"
+    },
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tt1554_fresh.py",
+        "blind",
+        "generated/tt1554/inputs/en1.cipher.json",
+        "generated/tt1554/outputs/en1.blind.json",
+        "1554001"
+      ],
+      "launched_utc": "2026-11-21T11:32:15.473823+00:00",
+      "budget_seconds": 200,
+      "awake_seconds": 7.07596,
+      "cpu_seconds": 6.773084,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 184811520,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tt1554/tmp/en1-blind.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "ciphertext_sha256": "cf003d7facbd150278163c158b006c30053ce9fe7e9fa918311a3f9945e3e168",
+    "pairs": 576,
+    "classes": 740,
+    "tied_classes": 137,
+    "implied": 8,
+    "conflicting_crib_classes": 0,
+    "trimmed_tie_file": {
+      "path": "generated/tt1554/ties/en1.json",
+      "bytes": 18489,
+      "sha256": "c3b7f691ad806f3439111a365b2db64cfe9f78aa67afdb60c2c1ae4112780b6c"
+    },
+    "pairs_above_background": 319,
+    "all_classes_sha256": "f963ae44b7357133ea1cb0140973b02bd4ade90f07604e8a545c14c40ee1065c",
+    "untrimmed_pairs": 767
+  },
+  "shuffle": {
+    "pipeline": {
+      "status": "EXACT_MINIMUM",
+      "minimum": 0,
+      "lower": 0,
+      "seconds": 0.003820416983217001,
+      "windows": 0,
+      "alternatives": 1,
+      "enumeration": "COMPLETE",
+      "enumeration_capped": false,
+      "selected_edits": [],
+      "random_edits": [],
+      "blind_sha256": "7153548a01504774f797c779c0a67f220e628444338d6073577cbbfc758ebea9",
+      "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+      "selected_native_check": true
+    },
+    "raw": {
+      "path": "generated/tt1554/outputs/en1-shuffle.blind.json",
+      "bytes": 51462,
+      "sha256": "079c7ee602ff972d8afb76d906639b8ef03b0533c94960cd793480dcacb6fffd"
+    },
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tt1554_fresh.py",
+        "blind",
+        "generated/tt1554/inputs/en1-shuffle.cipher.json",
+        "generated/tt1554/outputs/en1-shuffle.blind.json",
+        "1554005"
+      ],
+      "launched_utc": "2026-11-21T11:32:22.586074+00:00",
+      "budget_seconds": 200,
+      "awake_seconds": 6.87719,
+      "cpu_seconds": 6.6403110000000005,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 183926784,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tt1554/tmp/en1-shuffle-blind.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "ciphertext_sha256": "d9bef04c6b09d9ff2b5c87642f351572853c54f9af124f8cba1f3a567f236efe",
+    "pairs": 257,
+    "classes": 901,
+    "tied_classes": 59,
+    "implied": 0,
+    "conflicting_crib_classes": 0,
+    "trimmed_tie_file": {
+      "path": "generated/tt1554/ties/en1-shuffle.json",
+      "bytes": 8225,
+      "sha256": "2c3a60be8c0e69d80e3114fe4f2b2376abf808206ebb7b0c696f4d28751aa8dd"
+    },
+    "pairs_above_background": 0,
+    "all_classes_sha256": "f7998ec3de9c5ec85d04e027c1d57c65f28c4f4ccf9e151600faafc3bcfcce6d",
+    "untrimmed_pairs": 257
+  }
+}

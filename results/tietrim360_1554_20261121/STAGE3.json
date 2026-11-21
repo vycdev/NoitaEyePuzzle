@@ -1,0 +1,517 @@
+{
+  "utc": "2026-11-21T12:14:34.075654+00:00",
+  "awake_seconds": 3469.061,
+  "remaining_seconds": 9130.939,
+  "free_bytes": 136396800000,
+  "status": "COMPLETE",
+  "reads": 3,
+  "wrong_picks": 0,
+  "evaluated": 4,
+  "shuffle_silent": true,
+  "archived_reads": {
+    "oracle": 3,
+    "untied": 1,
+    "untrimmed_blind": 0
+  },
+  "runs": {
+    "en0": {
+      "label": "en0",
+      "engine": "E+P",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tt1554_fresh.py",
+          "solve",
+          "generated/tt1554/inputs/en0.txt",
+          "generated/tt1554/inputs/en0.root.json",
+          "generated/tt1554/outputs/en0.json",
+          "785052.412464666",
+          "783853.212464666",
+          "generated/tt1554/ties/en0.json"
+        ],
+        "launched_utc": "2026-11-21T11:35:39.283518+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 331.855726,
+        "cpu_seconds": 320.976359,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 2190721024,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tt1554/tmp/en0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 400,
+      "messages_replayed": 3600,
+      "first_certificate_seconds": 125.55633974994998,
+      "certificate_file": {
+        "path": "generated/tt1554/certificates/en0.jsonl",
+        "bytes": 2048593,
+        "sha256": "32bb5cb7b703fb995cf1310715a0dbc00d5d2e9f34958cfa65d814c637340156"
+      },
+      "solver_snapshot": {
+        "path": "generated/tt1554/outputs/en0.json",
+        "bytes": 11959440,
+        "sha256": "2c91fd27a99a4b80fb03ed09d53baa446c5a420c9fcf6be0010b5a3220870680"
+      },
+      "readable_pool": 400,
+      "C1_rule": "R2",
+      "C1_pick_sha256": "4edb5e14fe5813c530054cc21d7167e7a436bfba7f9c30657ee84b62fd026177",
+      "initial_cnf": {
+        "variables": 550568,
+        "clauses": 4294422,
+        "literals": 12740961
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          37,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [
+            36
+          ],
+          [
+            36,
+            65,
+            66
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 4
+      },
+      "tie_clauses": 4050,
+      "best_correct": 1027,
+      "C1_correct": 1026,
+      "evaluable": true,
+      "hit": true,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": [
+        911
+      ],
+      "certified_equivalent": true,
+      "exact_messages": 9
+    },
+    "en1": {
+      "label": "en1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tt1554_fresh.py",
+          "solve",
+          "generated/tt1554/inputs/en1.txt",
+          "generated/tt1554/inputs/en1.root.json",
+          "generated/tt1554/outputs/en1.json",
+          "785394.1899925",
+          "784194.9899925",
+          "generated/tt1554/ties/en1.json"
+        ],
+        "launched_utc": "2026-11-21T11:41:21.062524+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 1199.689524,
+        "cpu_seconds": 1136.495652,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 2394685440,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tt1554/tmp/en1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/tt1554/certificates/en1.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/tt1554/outputs/en1.json",
+        "bytes": 6750,
+        "sha256": "ae74f55e34ac89c146ddfacba494afd7690238fb9832bde6af7ea1ff2e86deac"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 554149,
+        "clauses": 4335760,
+        "literals": 12862713
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          37,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [
+            36,
+            63,
+            64
+          ],
+          [
+            36,
+            65,
+            66
+          ],
+          [
+            75,
+            76
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 8
+      },
+      "tie_clauses": 8883,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": null
+    },
+    "fi1": {
+      "label": "fi1",
+      "engine": "E+P",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tt1554_fresh.py",
+          "solve",
+          "generated/tt1554/inputs/fi1.txt",
+          "generated/tt1554/inputs/fi1.root.json",
+          "generated/tt1554/outputs/fi1.json",
+          "786593.9219908329",
+          "785394.721990833",
+          "generated/tt1554/ties/fi1.json"
+        ],
+        "launched_utc": "2026-11-21T12:01:20.799660+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 263.543315,
+        "cpu_seconds": 235.52435300000002,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 1945681920,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tt1554/tmp/fi1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 400,
+      "messages_replayed": 3600,
+      "first_certificate_seconds": 47.63701445807237,
+      "certificate_file": {
+        "path": "generated/tt1554/certificates/fi1.jsonl",
+        "bytes": 2037527,
+        "sha256": "dfce8f380eb3e54bae62026a317a2b15d38a425aaa5c216439cf3e214fc7b701"
+      },
+      "solver_snapshot": {
+        "path": "generated/tt1554/outputs/fi1.json",
+        "bytes": 11948414,
+        "sha256": "8d3b4ae59ee00c9543b150c5ab5f18757c00ac49b8d8a98cfbb9ff40b2aab23a"
+      },
+      "readable_pool": 400,
+      "C1_rule": "R2",
+      "C1_pick_sha256": "f1f8877f470ed28bd5d4271082f6d064158cd463f2d1708ed64a5fbc174035b5",
+      "initial_cnf": {
+        "variables": 531600,
+        "clauses": 4122769,
+        "literals": 12200165
+      },
+      "root_fixed": {
+        "unsupplied_moves": [
+          13
+        ],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          37,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [
+            36,
+            64
+          ],
+          [
+            36,
+            66
+          ],
+          [
+            76
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 5
+      },
+      "tie_clauses": 4509,
+      "best_correct": 1026,
+      "C1_correct": 1026,
+      "evaluable": true,
+      "hit": true,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": [
+        1013
+      ],
+      "certified_equivalent": true,
+      "exact_messages": 9
+    },
+    "fi0": {
+      "label": "fi0",
+      "engine": "E+P",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tt1554_fresh.py",
+          "solve",
+          "generated/tt1554/inputs/fi0.txt",
+          "generated/tt1554/inputs/fi0.root.json",
+          "generated/tt1554/outputs/fi0.json",
+          "786868.6179925",
+          "785669.4179925",
+          "generated/tt1554/ties/fi0.json"
+        ],
+        "launched_utc": "2026-11-21T12:05:55.497263+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 401.160534,
+        "cpu_seconds": 369.555174,
+        "free_bytes_before": 136806400000,
+        "peak_rss_bytes": 2287878144,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tt1554/tmp/fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 400,
+      "messages_replayed": 3600,
+      "first_certificate_seconds": 160.12309533299413,
+      "certificate_file": {
+        "path": "generated/tt1554/certificates/fi0.jsonl",
+        "bytes": 2057936,
+        "sha256": "a833792f61eb471a79cab0d2d6a0889208582cf5b823e5d55a2838ca482c1422"
+      },
+      "solver_snapshot": {
+        "path": "generated/tt1554/outputs/fi0.json",
+        "bytes": 11968549,
+        "sha256": "77752302ba0eceb54c55ce80afa2516ca98bcc7cf46afcf33cc819868d875b27"
+      },
+      "readable_pool": 391,
+      "C1_rule": "R2",
+      "C1_pick_sha256": "08a1cb867c6444617a808074854c6b65828037a6ae2021f1f011b04c8bb42745",
+      "initial_cnf": {
+        "variables": 536572,
+        "clauses": 4186539,
+        "literals": 12412378
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          37,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [
+            36,
+            64
+          ],
+          [
+            36,
+            66
+          ],
+          [
+            76
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 5
+      },
+      "tie_clauses": 6669,
+      "best_correct": 1026,
+      "C1_correct": 1019,
+      "evaluable": true,
+      "hit": true,
+      "wrong_pick": false,
+      "shuffle_silent": null,
+      "residual_positions": [
+        772,
+        776,
+        779,
+        780,
+        781,
+        787,
+        793,
+        794
+      ],
+      "certified_equivalent": true,
+      "exact_messages": 9
+    },
+    "en0-shuffle": {
+      "label": "en0-shuffle",
+      "engine": "E+P",
+      "status": "UNSAT",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/tt1554_fresh.py",
+          "solve",
+          "generated/tt1554/inputs/en0-shuffle.txt",
+          "generated/tt1554/inputs/en0.root.json",
+          "generated/tt1554/outputs/en0-shuffle.json",
+          "787281.218718",
+          "786082.018718",
+          "generated/tt1554/ties/en0-shuffle.json"
+        ],
+        "launched_utc": "2026-11-21T12:12:48.099465+00:00",
+        "budget_seconds": 1200,
+        "awake_seconds": 105.947445,
+        "cpu_seconds": 92.77696900000001,
+        "free_bytes_before": 136396800000,
+        "peak_rss_bytes": 2248278016,
+        "watchdog": null,
+        "returncode": 0,
+        "reaped": true,
+        "log": {
+          "path": "generated/tt1554/tmp/en0-shuffle.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 0,
+      "messages_replayed": 0,
+      "first_certificate_seconds": null,
+      "certificate_file": {
+        "path": "generated/tt1554/certificates/en0-shuffle.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "solver_snapshot": {
+        "path": "generated/tt1554/outputs/en0-shuffle.json",
+        "bytes": 3789,
+        "sha256": "6a7e7c94c4e8493c7daeaab7e51e59b51f299510d9505f77bcb7ce1cbbd3080c"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "initial_cnf": {
+        "variables": 550568,
+        "clauses": 4291072,
+        "literals": 12734317
+      },
+      "root_fixed": {
+        "unsupplied_moves": [],
+        "name_slots": 1,
+        "contiguous_text_positions": [
+          34,
+          36,
+          42,
+          35,
+          48,
+          43,
+          41,
+          41,
+          40
+        ],
+        "unknown_text_positions": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "unknown_letters": 0
+      },
+      "tie_clauses": 702,
+      "best_correct": null,
+      "C1_correct": null,
+      "evaluable": true,
+      "hit": false,
+      "wrong_pick": false,
+      "shuffle_silent": true
+    }
+  },
+  "skipped": {},
+  "gate_credit": 0
+}

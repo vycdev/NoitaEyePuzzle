@@ -1,0 +1,170 @@
+{
+  "utc": "2026-11-21T11:35:23.929041+00:00",
+  "awake_seconds": 1118.925,
+  "remaining_seconds": 11481.075,
+  "free_bytes": 136806400000,
+  "status": "COMPLETE",
+  "plant": {
+    "pipeline": {
+      "status": "EXACT_MINIMUM",
+      "minimum": 1,
+      "lower": 1,
+      "seconds": 0.39234337501693517,
+      "windows": 10,
+      "alternatives": 58,
+      "enumeration": "COMPLETE",
+      "enumeration_capped": false,
+      "selected_edits": [
+        [
+          7,
+          30
+        ]
+      ],
+      "random_edits": [
+        [
+          8,
+          44
+        ]
+      ],
+      "blind_sha256": "f1273c1978bd3ec0a0d5c90d5ea2d6b69dadada9a318ed14ae54e2b0706a562b",
+      "alternatives_sha256": "7781d2950a43aa74160710f0a64b748713f24713f953afe950853227e304f018",
+      "selected_native_check": true
+    },
+    "raw": {
+      "path": "generated/tt1554/outputs/fi0.blind.json",
+      "bytes": 53892,
+      "sha256": "5a2ae03c9f11cdef34d51144bb9783f8fda94f5f6b9d3b8b178262e72820759e"
+    },
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tt1554_fresh.py",
+        "blind",
+        "generated/tt1554/inputs/fi0.cipher.json",
+        "generated/tt1554/outputs/fi0.blind.json",
+        "1554003"
+      ],
+      "launched_utc": "2026-11-21T11:34:34.653945+00:00",
+      "budget_seconds": 200,
+      "awake_seconds": 7.572272,
+      "cpu_seconds": 7.3229820000000005,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 185106432,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tt1554/tmp/fi0-blind.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "ciphertext_sha256": "bdb0992543a0aa25796a50c5a5099bd57675786052003f31f37fb27329d9d99d",
+    "pairs": 506,
+    "classes": 783,
+    "tied_classes": 111,
+    "implied": 5,
+    "conflicting_crib_classes": 0,
+    "trimmed_tie_file": {
+      "path": "generated/tt1554/ties/fi0.json",
+      "bytes": 15479,
+      "sha256": "6c2e7bf6b3c533cb84663bbcf70fc25501f1ec2554446095bcb095f43149cfa3"
+    },
+    "pairs_above_background": 249,
+    "all_classes_sha256": "01e6b33c4fce02c552ba5bf3c6a25faa45d7a29e7adcb147c54d7be22464e200",
+    "untrimmed_pairs": 661,
+    "wrong_pairs": 0,
+    "untrimmed_wrong_pairs": 16,
+    "key_timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tt1554_run.py",
+        "keyed",
+        "generated/tt1554/inputs/fi0.txt",
+        "generated/tt1554/inputs/fi0.root.json",
+        "generated/tt1554/answers/fi0.json",
+        "generated/tt1554/outputs/fi0-fresh-grid.json",
+        "generated/tt1554/outputs/fi0-fresh-keyed.json"
+      ],
+      "launched_utc": "2026-11-21T11:34:49.501022+00:00",
+      "budget_seconds": 240,
+      "awake_seconds": 34.425595,
+      "cpu_seconds": 33.221986,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 1372045312,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tt1554/tmp/fi0-fresh-keyed.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "planted_key": "SAT"
+  },
+  "shuffle": {
+    "pipeline": {
+      "status": "EXACT_MINIMUM",
+      "minimum": 0,
+      "lower": 0,
+      "seconds": 0.004209375008940697,
+      "windows": 0,
+      "alternatives": 1,
+      "enumeration": "COMPLETE",
+      "enumeration_capped": false,
+      "selected_edits": [],
+      "random_edits": [],
+      "blind_sha256": "7153548a01504774f797c779c0a67f220e628444338d6073577cbbfc758ebea9",
+      "alternatives_sha256": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+      "selected_native_check": true
+    },
+    "raw": {
+      "path": "generated/tt1554/outputs/fi0-shuffle.blind.json",
+      "bytes": 51462,
+      "sha256": "16e8067f993334a7ef163c0fcb8bdffbeaa48c26362309314cacbda54dfd6ba7"
+    },
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tt1554_fresh.py",
+        "blind",
+        "generated/tt1554/inputs/fi0-shuffle.cipher.json",
+        "generated/tt1554/outputs/fi0-shuffle.blind.json",
+        "1554007"
+      ],
+      "launched_utc": "2026-11-21T11:34:42.309497+00:00",
+      "budget_seconds": 200,
+      "awake_seconds": 7.158001,
+      "cpu_seconds": 6.698027,
+      "free_bytes_before": 136806400000,
+      "peak_rss_bytes": 183189504,
+      "watchdog": null,
+      "returncode": 0,
+      "reaped": true,
+      "log": {
+        "path": "generated/tt1554/tmp/fi0-shuffle-blind.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "ciphertext_sha256": "0b27ce861d58155387a5d9f62d4288fccd40db0d069065160f7fa6a5aeb7f0a1",
+    "pairs": 257,
+    "classes": 901,
+    "tied_classes": 59,
+    "implied": 0,
+    "conflicting_crib_classes": 0,
+    "trimmed_tie_file": {
+      "path": "generated/tt1554/ties/fi0-shuffle.json",
+      "bytes": 8225,
+      "sha256": "ee05acaece30faf09460f437a73c39a77973cd4f320e45e368a93af11a42c7e8"
+    },
+    "pairs_above_background": 0,
+    "all_classes_sha256": "f7998ec3de9c5ec85d04e027c1d57c65f28c4f4ccf9e151600faafc3bcfcce6d",
+    "untrimmed_pairs": 257
+  },
+  "tie_seal_utc": "2026-11-21T11:34:49.491960+00:00"
+}

@@ -1,0 +1,112 @@
+{
+  "utc": "2026-11-21T12:12:48.088149+00:00",
+  "awake_seconds": 3363.074,
+  "remaining_seconds": 9236.926,
+  "free_bytes": 136396800000,
+  "label": "fi0",
+  "engine": "E+P",
+  "status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tt1554_fresh.py",
+      "solve",
+      "generated/tt1554/inputs/fi0.txt",
+      "generated/tt1554/inputs/fi0.root.json",
+      "generated/tt1554/outputs/fi0.json",
+      "786868.6179925",
+      "785669.4179925",
+      "generated/tt1554/ties/fi0.json"
+    ],
+    "launched_utc": "2026-11-21T12:05:55.497263+00:00",
+    "budget_seconds": 1200,
+    "awake_seconds": 401.160534,
+    "cpu_seconds": 369.555174,
+    "free_bytes_before": 136806400000,
+    "peak_rss_bytes": 2287878144,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "log": {
+      "path": "generated/tt1554/tmp/fi0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 400,
+  "messages_replayed": 3600,
+  "first_certificate_seconds": 160.12309533299413,
+  "certificate_file": {
+    "path": "generated/tt1554/certificates/fi0.jsonl",
+    "bytes": 2057936,
+    "sha256": "a833792f61eb471a79cab0d2d6a0889208582cf5b823e5d55a2838ca482c1422"
+  },
+  "solver_snapshot": {
+    "path": "generated/tt1554/outputs/fi0.json",
+    "bytes": 11968549,
+    "sha256": "77752302ba0eceb54c55ce80afa2516ca98bcc7cf46afcf33cc819868d875b27"
+  },
+  "readable_pool": 391,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "08a1cb867c6444617a808074854c6b65828037a6ae2021f1f011b04c8bb42745",
+  "initial_cnf": {
+    "variables": 536572,
+    "clauses": 4186539,
+    "literals": 12412378
+  },
+  "root_fixed": {
+    "unsupplied_moves": [],
+    "name_slots": 1,
+    "contiguous_text_positions": [
+      34,
+      37,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "unknown_text_positions": [
+      [
+        36,
+        64
+      ],
+      [
+        36,
+        66
+      ],
+      [
+        76
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "unknown_letters": 5
+  },
+  "tie_clauses": 6669,
+  "best_correct": 1026,
+  "C1_correct": 1019,
+  "evaluable": true,
+  "hit": true,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "residual_positions": [
+    772,
+    776,
+    779,
+    780,
+    781,
+    787,
+    793,
+    794
+  ],
+  "certified_equivalent": true,
+  "exact_messages": 9
+}

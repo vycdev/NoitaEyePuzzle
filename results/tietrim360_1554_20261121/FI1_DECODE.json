@@ -1,0 +1,107 @@
+{
+  "utc": "2026-11-21T12:05:55.484108+00:00",
+  "awake_seconds": 2950.472,
+  "remaining_seconds": 9649.528,
+  "free_bytes": 136806400000,
+  "label": "fi1",
+  "engine": "E+P",
+  "status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tt1554_fresh.py",
+      "solve",
+      "generated/tt1554/inputs/fi1.txt",
+      "generated/tt1554/inputs/fi1.root.json",
+      "generated/tt1554/outputs/fi1.json",
+      "786593.9219908329",
+      "785394.721990833",
+      "generated/tt1554/ties/fi1.json"
+    ],
+    "launched_utc": "2026-11-21T12:01:20.799660+00:00",
+    "budget_seconds": 1200,
+    "awake_seconds": 263.543315,
+    "cpu_seconds": 235.52435300000002,
+    "free_bytes_before": 136806400000,
+    "peak_rss_bytes": 1945681920,
+    "watchdog": null,
+    "returncode": 0,
+    "reaped": true,
+    "log": {
+      "path": "generated/tt1554/tmp/fi1.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 400,
+  "messages_replayed": 3600,
+  "first_certificate_seconds": 47.63701445807237,
+  "certificate_file": {
+    "path": "generated/tt1554/certificates/fi1.jsonl",
+    "bytes": 2037527,
+    "sha256": "dfce8f380eb3e54bae62026a317a2b15d38a425aaa5c216439cf3e214fc7b701"
+  },
+  "solver_snapshot": {
+    "path": "generated/tt1554/outputs/fi1.json",
+    "bytes": 11948414,
+    "sha256": "8d3b4ae59ee00c9543b150c5ab5f18757c00ac49b8d8a98cfbb9ff40b2aab23a"
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "f1f8877f470ed28bd5d4271082f6d064158cd463f2d1708ed64a5fbc174035b5",
+  "initial_cnf": {
+    "variables": 531600,
+    "clauses": 4122769,
+    "literals": 12200165
+  },
+  "root_fixed": {
+    "unsupplied_moves": [
+      13
+    ],
+    "name_slots": 1,
+    "contiguous_text_positions": [
+      34,
+      37,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "unknown_text_positions": [
+      [
+        36,
+        64
+      ],
+      [
+        36,
+        66
+      ],
+      [
+        76
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "unknown_letters": 5
+  },
+  "tie_clauses": 4509,
+  "best_correct": 1026,
+  "C1_correct": 1026,
+  "evaluable": true,
+  "hit": true,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "residual_positions": [
+    1013
+  ],
+  "certified_equivalent": true,
+  "exact_messages": 9
+}
