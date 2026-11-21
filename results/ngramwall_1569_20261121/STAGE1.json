@@ -1,0 +1,295 @@
+{
+  "utc": "2026-11-21T18:28:54.389955+00:00",
+  "awake_seconds": 1118.384,
+  "remaining_seconds": 9681.616,
+  "free_bytes": 124108800000,
+  "status": "NGRAM-UNSAFE",
+  "order": 0,
+  "keyed_order": 2,
+  "archive_power": {
+    "path": "results/ngramwall_1569_20261121/POWER.json",
+    "bytes": 12929,
+    "sha256": "597df4ada65b740a44841f68059008baeda0389c5b5ac135856c0d12fb8cbcb3"
+  },
+  "builds": {
+    "path": "results/ngramwall_1569_20261121/SIZE.json",
+    "bytes": 4633,
+    "sha256": "e79fe731ca6ee5d9a6bab4d97fd8098e6602dadc171c39bf3f0e0ac7ec27b62e"
+  },
+  "freeze": {
+    "path": "results/ngramwall_1569_20261121/PLAN.md",
+    "bytes": 2262,
+    "sha256": "7ec0c5514b87dec8cbf51c3df2b7385f2ea8bb1e0fbdc7e141d19665bfb20c66"
+  },
+  "evaluator_checks": {
+    "en0": {
+      "planted_key": "UNSAT",
+      "exact_messages": 9,
+      "hits": {
+        "2": 1
+      },
+      "solver_conflicts": 982
+    },
+    "en1": {
+      "planted_key": "UNSAT",
+      "exact_messages": 9,
+      "hits": {
+        "2": 3
+      },
+      "solver_conflicts": 1410
+    },
+    "fi0": {
+      "planted_key": "UNSAT",
+      "exact_messages": 9,
+      "hits": {
+        "2": 18
+      },
+      "solver_conflicts": 0
+    },
+    "fi1": {
+      "planted_key": "UNSAT",
+      "exact_messages": 9,
+      "hits": {
+        "2": 11
+      },
+      "solver_conflicts": 0
+    },
+    "1558-fi0": {
+      "planted_key": "UNSAT",
+      "exact_messages": 9,
+      "hits": {
+        "2": 39
+      },
+      "solver_conflicts": 0
+    }
+  },
+  "timing": {
+    "en0-keyed": {
+      "launched_utc": "2026-11-21T18:27:08.299293+00:00",
+      "budget_seconds": 240,
+      "free_bytes_before": 124108800000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ng1569_worker.py",
+        "keyed",
+        "en0",
+        "2",
+        "results/ngramwall_1569_20261121/FORBIDDEN.json",
+        "generated/ng1569/outputs/en0-keyed-2.json"
+      ],
+      "wall_seconds": 46.924047,
+      "awake_seconds": 46.924151,
+      "cpu_seconds": 34.955025,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 1458700288,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ng1569/outputs/en0-keyed.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "en1-keyed": {
+      "launched_utc": "2026-11-21T18:27:08.311224+00:00",
+      "budget_seconds": 240,
+      "free_bytes_before": 124108800000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ng1569_worker.py",
+        "keyed",
+        "en1",
+        "2",
+        "results/ngramwall_1569_20261121/FORBIDDEN.json",
+        "generated/ng1569/outputs/en1-keyed-2.json"
+      ],
+      "wall_seconds": 46.974943,
+      "awake_seconds": 46.975213,
+      "cpu_seconds": 35.131206,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 1373241344,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ng1569/outputs/en1-keyed.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "fi0-keyed": {
+      "launched_utc": "2026-11-21T18:27:55.290727+00:00",
+      "budget_seconds": 240,
+      "free_bytes_before": 124108800000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ng1569_worker.py",
+        "keyed",
+        "fi0",
+        "2",
+        "results/ngramwall_1569_20261121/FORBIDDEN.json",
+        "generated/ng1569/outputs/fi0-keyed-2.json"
+      ],
+      "wall_seconds": 32.427256,
+      "awake_seconds": 32.427502,
+      "cpu_seconds": 24.016466,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 744013824,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ng1569/outputs/fi0-keyed.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "fi1-keyed": {
+      "launched_utc": "2026-11-21T18:27:55.299618+00:00",
+      "budget_seconds": 240,
+      "free_bytes_before": 124108800000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ng1569_worker.py",
+        "keyed",
+        "fi1",
+        "2",
+        "results/ngramwall_1569_20261121/FORBIDDEN.json",
+        "generated/ng1569/outputs/fi1-keyed-2.json"
+      ],
+      "wall_seconds": 32.542102,
+      "awake_seconds": 32.542996,
+      "cpu_seconds": 24.089226,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 814006272,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ng1569/outputs/fi1-keyed.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "1558-fi0-keyed": {
+      "launched_utc": "2026-11-21T18:28:27.846498+00:00",
+      "budget_seconds": 240,
+      "free_bytes_before": 124108800000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ng1569_worker.py",
+        "keyed",
+        "1558-fi0",
+        "2",
+        "results/ngramwall_1569_20261121/FORBIDDEN.json",
+        "generated/ng1569/outputs/1558-fi0-keyed-2.json"
+      ],
+      "wall_seconds": 26.536574,
+      "awake_seconds": 26.536761,
+      "cpu_seconds": 24.467255,
+      "solver_conflicts": null,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 799178752,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ng1569/outputs/1558-fi0-keyed.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "cases": {
+    "en0": {
+      "packet": {
+        "path": "generated/ng1569/inputs/en0/full.txt",
+        "bytes": 13346,
+        "sha256": "4025fba447194155bfcde88e30badd6b8ec8bea2568e95719c6fd0d16d197943"
+      },
+      "root": {
+        "path": "generated/ng1569/inputs/en0/root.json",
+        "bytes": 68022,
+        "sha256": "e90f71e46777fe700274ce0da30d00708a17c9fe057347398595fd61013c5b0e"
+      },
+      "answer": {
+        "path": "generated/ng1569/answers/en0.json",
+        "bytes": 18174,
+        "sha256": "4e1784b1bd4c4dbf8a0d2b7bebfd2bcc6ad57e93ecbdefb0b293ae75ede03e40"
+      }
+    },
+    "en1": {
+      "packet": {
+        "path": "generated/ng1569/inputs/en1/full.txt",
+        "bytes": 13269,
+        "sha256": "c74779017bfea8d80cab42bc720695fb3681614e839f7e0509a7a7b5a74c4690"
+      },
+      "root": {
+        "path": "generated/ng1569/inputs/en1/root.json",
+        "bytes": 67423,
+        "sha256": "c87bd33c40a1000697360d03c30475196402a0162e285c84cb36acc1a90abf87"
+      },
+      "answer": {
+        "path": "generated/ng1569/answers/en1.json",
+        "bytes": 18149,
+        "sha256": "3c245be2e63fd61b66bba362866c93799d6d5eb1077807cff233b54ca94117f8"
+      }
+    },
+    "1558-fi0": {
+      "packet": {
+        "path": "generated/ng1569/inputs/1558-fi0/full.txt",
+        "bytes": 13889,
+        "sha256": "b92afe812c2bdf72a58157ffe47dca937985e61b2ca4cfe406c5ff0e2abdd6a0"
+      },
+      "root": {
+        "path": "generated/ng1569/inputs/1558-fi0/root.json",
+        "bytes": 75965,
+        "sha256": "253776787a29f2bf0ec01c6ea011a2adb3e3e146fce272ab8e5c63f73c3cb13c"
+      },
+      "answer": {
+        "path": "generated/ng1569/answers/1558-fi0.json",
+        "bytes": 18188,
+        "sha256": "104f8b92a6c38f1b9e144df97e6f35f6864c4b47d7ce7b14d4404f775e02095a"
+      }
+    },
+    "fi0": {
+      "packet": {
+        "path": "generated/ng1569/inputs/fi0/full.txt",
+        "bytes": 13334,
+        "sha256": "ff04a350ee2e8aa6608b0d95836b62c6ca24dff3e17d6f84d662c2df251148b0"
+      },
+      "root": {
+        "path": "generated/ng1569/inputs/fi0/root.json",
+        "bytes": 66391,
+        "sha256": "ab09b4edb4309bee8d5f2242c8cae6b9e15db69d277773eeafd5ee4981caf711"
+      },
+      "answer": {
+        "path": "generated/ng1569/answers/fi0.json",
+        "bytes": 18144,
+        "sha256": "33d537c4f03d45c496c5ae6836c203cdd5b2198b0207ab24f96e1751adba53ad"
+      }
+    },
+    "fi1": {
+      "packet": {
+        "path": "generated/ng1569/inputs/fi1/full.txt",
+        "bytes": 13303,
+        "sha256": "964465764cdb85c0ac281594e92eeafdce6d0ae8ae170659dc486253e1fa6c65"
+      },
+      "root": {
+        "path": "generated/ng1569/inputs/fi1/root.json",
+        "bytes": 66531,
+        "sha256": "62d1707ae23aaf4db1427b0620a60775dd42a61f2172ed2e1c897c200922bed2"
+      },
+      "answer": {
+        "path": "generated/ng1569/answers/fi1.json",
+        "bytes": 18188,
+        "sha256": "f71e0cc5c67a34271b7968ddaad82c23ffd4860d165b9aadc9473cfaa537012d"
+      }
+    }
+  }
+}

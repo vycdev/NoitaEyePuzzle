@@ -1,0 +1,175 @@
+{
+  "utc": "2026-11-21T18:26:49.515366+00:00",
+  "awake_seconds": 993.509,
+  "remaining_seconds": 9806.491,
+  "free_bytes": 124108800000,
+  "status": "COMPLETE",
+  "builds": {
+    "2": {
+      "order": 2,
+      "counts": {
+        "variables": 557432,
+        "clauses": 4456874,
+        "literals": 13120427
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 61004,
+          "clauses": 156156,
+          "literals": 395345
+        },
+        "prefix_deck": {
+          "variables": 26594,
+          "clauses": 13771,
+          "literals": 68842
+        },
+        "prefix_transport": {
+          "variables": 31325,
+          "clauses": 544565,
+          "literals": 1721593
+        },
+        "move_factorization": {
+          "variables": 14248,
+          "clauses": 213682,
+          "literals": 526178
+        },
+        "suffix_transport": {
+          "variables": 216070,
+          "clauses": 2021090,
+          "literals": 6467250
+        },
+        "emissions": {
+          "variables": 36941,
+          "clauses": 148461,
+          "literals": 314347
+        },
+        "suffix_route": {
+          "variables": 162368,
+          "clauses": 1175104,
+          "literals": 3214336
+        },
+        "w4r_prefix_links": {
+          "clauses": 73956,
+          "literals": 192367,
+          "variables": 8882
+        },
+        "forbidden_2gram": {
+          "clauses": 110089,
+          "literals": 220169
+        }
+      },
+      "timing": {
+        "launched_utc": "2026-11-21T18:25:13.726642+00:00",
+        "budget_seconds": 240,
+        "free_bytes_before": 124108800000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ng1569_worker.py",
+          "size",
+          "2",
+          "results/ngramwall_1569_20261121/FORBIDDEN.json",
+          "generated/ng1569/outputs/size-2.json"
+        ],
+        "wall_seconds": 32.828362,
+        "awake_seconds": 32.828486,
+        "cpu_seconds": 24.100325,
+        "solver_conflicts": null,
+        "reaped": true,
+        "watchdog": null,
+        "peak_rss_bytes": 809762816,
+        "returncode": 0,
+        "log": {
+          "path": "generated/ng1569/outputs/size-2.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "3": {
+      "order": 3,
+      "counts": {
+        "variables": 557432,
+        "clauses": 14337214,
+        "literals": 42757031
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 61004,
+          "clauses": 156156,
+          "literals": 395345
+        },
+        "prefix_deck": {
+          "variables": 26594,
+          "clauses": 13771,
+          "literals": 68842
+        },
+        "prefix_transport": {
+          "variables": 31325,
+          "clauses": 544565,
+          "literals": 1721593
+        },
+        "move_factorization": {
+          "variables": 14248,
+          "clauses": 213682,
+          "literals": 526178
+        },
+        "suffix_transport": {
+          "variables": 216070,
+          "clauses": 2021090,
+          "literals": 6467250
+        },
+        "emissions": {
+          "variables": 36941,
+          "clauses": 148461,
+          "literals": 314347
+        },
+        "suffix_route": {
+          "variables": 162368,
+          "clauses": 1175104,
+          "literals": 3214336
+        },
+        "w4r_prefix_links": {
+          "clauses": 73956,
+          "literals": 192367,
+          "variables": 8882
+        },
+        "forbidden_2gram": {
+          "clauses": 110089,
+          "literals": 220169
+        },
+        "forbidden_3gram": {
+          "clauses": 9880340,
+          "literals": 29636604
+        }
+      },
+      "timing": {
+        "launched_utc": "2026-11-21T18:25:13.739058+00:00",
+        "budget_seconds": 240,
+        "free_bytes_before": 124108800000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ng1569_worker.py",
+          "size",
+          "3",
+          "results/ngramwall_1569_20261121/FORBIDDEN.json",
+          "generated/ng1569/outputs/size-3.json"
+        ],
+        "wall_seconds": 95.768815,
+        "awake_seconds": 95.772117,
+        "cpu_seconds": 82.121797,
+        "solver_conflicts": null,
+        "reaped": true,
+        "watchdog": null,
+        "peak_rss_bytes": 810827776,
+        "returncode": 0,
+        "log": {
+          "path": "generated/ng1569/outputs/size-3.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  }
+}
