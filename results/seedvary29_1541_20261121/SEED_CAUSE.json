@@ -1,0 +1,42 @@
+{
+  "upstream": "https://github.com/arminbiere/cadical/tree/rel-3.0.0/src",
+  "release_archive": "https://codeload.github.com/arminbiere/cadical/tar.gz/refs/tags/rel-3.0.0",
+  "inspected": [
+    {
+      "path": "generated/sv1541/cache/cadical-source/upstream.tar.gz",
+      "bytes": 885834,
+      "sha256": "282b1c9422fde8631cb721b86450ae94df4e8de0545c17a69a301aaa4bf92fcf"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/options.hpp",
+      "bytes": 25710,
+      "sha256": "31dd62610b1b89bc19df0aabbeb714d79b5d86284be1b753b23f31ae00cb01af"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/decide.cpp",
+      "bytes": 10146,
+      "sha256": "a29aedcec6a2e3c1f6f6bfe244ed267aa037aeba046f8a077236b7640d954f39"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/internal.cpp",
+      "bytes": 36128,
+      "sha256": "2d12a8bad62535cd8fc1c9ba3e440a61db8fe67f8396363690e44d3052362404"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/rephase.cpp",
+      "bytes": 10061,
+      "sha256": "bccaec4097cd231ef6801e4837b86224b804fe11e96c6098b88a1cfd1d89ae74"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/queue.cpp",
+      "bytes": 2622,
+      "sha256": "78adfc6f816bbdf95ffd4295135009f8f9435817ad552d9d9fccfe0009b6f9b1"
+    },
+    {
+      "path": "generated/sv1541/cache/cadical-source/cadical-rel-3.0.0/src/score.cpp",
+      "bytes": 1319,
+      "sha256": "c28fb29a2088489fd910096b2f76bf639c6068820a122b2367367c4813695360"
+    }
+  ],
+  "diagnosis": "Step 1540 set the accepted seed option. Default randec, shuffle, and sweeprand are off. The native shuffle is called during rephasing, and this source resets the 1000-conflict rephase threshold relative to each new call. E+P's controller allows 240 conflicts per call, which explains why enabling rephase-based shuffle alone did not change the precheck counters. PySAT set_phases disables lucky and leaves the explicit phase hints in place."
+}

@@ -1,0 +1,13 @@
+# SEEDVARY29 · Step 1541
+
+**Chosen method: renumber**. Use each variant ID to seed a bijection of variables 2 and above, followed by a shuffle of the clause order. Map phases, assumptions and incremental blocking clauses into that numbering and map models back. Keep CaDiCaL seed 1409. Selection used only the ten seven-card brute-force controls and two 16-call counter traces per method. The selection was recorded before opening the archived 400 EN1 certificate for replay.
+
+Use the six opened synthetic L1249 roots with 29 cards, supplied floor readers and nine messages totaling 1,027 letters. Engine, native library, clause builder, score tables, C1, controller and input hashes are in [INPUTS.json](INPUTS.json). Each variant uses the unmodified E+P solve loop, a 400-distinct-text ceiling and a launch-to-cap awake clock that includes building and loading the formula. Variant IDs and order are **15411, 15412, 15413, 15414, 15415, 15416**.
+
+1. Run the 360 P1 no-loss pilot with 15411 and 15412 at 300 seconds each. At least one individual variant must reach the reading threshold under C1. A pilot miss stops the portfolio.
+2. Run 400 EN1 with all six variants at 700 seconds each, two at a time. At least one replay-valid in-budget certificate opens Stage 2. If none does, run 1528 EN1 with variants 15411 and 15412 at 700 seconds each, then stop.
+3. After a passing power gate, run 1528 EN1, 360 P3 and 360 P4 in that order with all six variants at 700 seconds each. Run the matched P3 suffix shuffle with 15411 and 15412 at 700 seconds each. If measured awake time is short, drop P4 first and then the second shuffle variant. The overall cap is four measured awake hours including closeout.
+
+Seal and independently replay each pool before C1 selection. Seal the individual and union C1 decisions before reading the reference for grading. The union deduplicates plaintexts and orders first appearances by launch-relative campaign time, with variant ID breaking ties. A read requires **1,007 or more of 1,027** correct under unchanged C1 and exact re-encryption of all nine messages with a legal key. Report per-variant first certificate times, counts, pool best, C1 grades and all wrong picks. Silence requires zero C1 picks and zero texts at or above the frozen −2.46 four-gram floor on both shuffle arms and their union. Overall success requires reads on both English roots and at least one Finnish miss, zero wrong picks and a silent shuffle. The roots are opened development data.
+
+Use at most two concurrent one-thread children, each under the 4 GiB RSS watchdog. Check for 6 GiB of free disk before launch. Every solver child must be timed and reaped.

@@ -1,0 +1,1953 @@
+{
+  "utc": "2026-11-21T03:20:55.200068+00:00",
+  "awake_seconds": 845.196,
+  "remaining_seconds": 13554.804,
+  "free_bytes": 151142400000,
+  "status": "PASS",
+  "baseline": {
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+        "search",
+        "plain",
+        "15401",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.root.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-plain-15401.json",
+        "753939.259020916",
+        "753640.059020916",
+        "16"
+      ],
+      "cap_seconds": 300,
+      "launched_utc": "2026-11-21T03:12:05.993253+00:00",
+      "launch_awake": 753640.059020916,
+      "free_bytes_before": 151142400000,
+      "peak_rss_bytes": 1330905088,
+      "max_threads": 1,
+      "samples": 425,
+      "watchdog": null,
+      "stage": "STAGE0",
+      "returncode": 0,
+      "reaped": true,
+      "awake_seconds": 156.35199,
+      "cpu_seconds": 34.550674,
+      "log": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-plain-15401.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "trace": [
+      {
+        "restarts": 13,
+        "conflicts": 240,
+        "decisions": 48393,
+        "propagations": 224641
+      },
+      {
+        "restarts": 37,
+        "conflicts": 480,
+        "decisions": 87959,
+        "propagations": 647594
+      },
+      {
+        "restarts": 78,
+        "conflicts": 720,
+        "decisions": 90945,
+        "propagations": 1121058
+      },
+      {
+        "restarts": 118,
+        "conflicts": 960,
+        "decisions": 93959,
+        "propagations": 1513552
+      },
+      {
+        "restarts": 144,
+        "conflicts": 1203,
+        "decisions": 96993,
+        "propagations": 1934490
+      },
+      {
+        "restarts": 195,
+        "conflicts": 1443,
+        "decisions": 101997,
+        "propagations": 2547539
+      },
+      {
+        "restarts": 256,
+        "conflicts": 1685,
+        "decisions": 104928,
+        "propagations": 3238953
+      },
+      {
+        "restarts": 287,
+        "conflicts": 1926,
+        "decisions": 106630,
+        "propagations": 3743045
+      },
+      {
+        "restarts": 341,
+        "conflicts": 2167,
+        "decisions": 109602,
+        "propagations": 4513243
+      },
+      {
+        "restarts": 383,
+        "conflicts": 2407,
+        "decisions": 112157,
+        "propagations": 5200826
+      },
+      {
+        "restarts": 409,
+        "conflicts": 2656,
+        "decisions": 114094,
+        "propagations": 5731674
+      },
+      {
+        "restarts": 454,
+        "conflicts": 2896,
+        "decisions": 117233,
+        "propagations": 6495197
+      },
+      {
+        "restarts": 474,
+        "conflicts": 3137,
+        "decisions": 118638,
+        "propagations": 6949771
+      },
+      {
+        "restarts": 487,
+        "conflicts": 3384,
+        "decisions": 119787,
+        "propagations": 7345559
+      },
+      {
+        "restarts": 525,
+        "conflicts": 3624,
+        "decisions": 123812,
+        "propagations": 8152035
+      },
+      {
+        "restarts": 570,
+        "conflicts": 3864,
+        "decisions": 125998,
+        "propagations": 8915211
+      }
+    ],
+    "phases": {
+      "count": 705,
+      "logical_sha256": "2fdbc21d29e5c948842837345362b9fbb3152c2e68325e6ba0be85c253666268",
+      "native_sha256": "2fdbc21d29e5c948842837345362b9fbb3152c2e68325e6ba0be85c253666268",
+      "native_options": {
+        "seed": 1409,
+        "shuffle": 0,
+        "shufflerandom": 0,
+        "shufflequeue": 1,
+        "shufflescores": 1,
+        "randec": 0,
+        "lucky": 0,
+        "forcephase": 0
+      }
+    },
+    "cnf": {
+      "variables": 542170,
+      "clauses": 4259431,
+      "literals": 12674139
+    },
+    "matches_1540": true
+  },
+  "prior_matched_trace": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/seedport29_1540_20261121/STAGE0.json",
+    "bytes": 25823,
+    "sha256": "c850fa8de3fdb5d3b612142b1fe9613c8ef3860dad4d87337ee87727ce8d4426"
+  },
+  "candidates": {
+    "native": {
+      "passed": false,
+      "first_divergent_call": null,
+      "phase_match": true,
+      "toys": [
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+              "toys",
+              "native",
+              "15411",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/toy-native-15411.json"
+            ],
+            "cap_seconds": 180,
+            "launched_utc": "2026-11-21T03:10:43.772580+00:00",
+            "launch_awake": 753557.838698583,
+            "free_bytes_before": 151142400000,
+            "peak_rss_bytes": 124878848,
+            "max_threads": 1,
+            "samples": 129,
+            "watchdog": null,
+            "stage": "STAGE0",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 45.218195,
+            "cpu_seconds": 7.79825,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/toy-native-15411.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "result": {
+            "mode": "native",
+            "variant": 15411,
+            "cases": [
+              {
+                "trial": 0,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1211,
+                  "clauses": 6525,
+                  "literals": 18489
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 1,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1234,
+                  "clauses": 6887,
+                  "literals": 19530
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 2,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1179,
+                  "clauses": 6169,
+                  "literals": 17460
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 3,
+                "keys": 4,
+                "texts": 3,
+                "cnf": {
+                  "variables": 990,
+                  "clauses": 5064,
+                  "literals": 14288
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 4,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1188,
+                  "clauses": 6465,
+                  "literals": 18424
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 5,
+                "keys": 4,
+                "texts": 4,
+                "cnf": {
+                  "variables": 988,
+                  "clauses": 4977,
+                  "literals": 14112
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 6,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 2148,
+                  "clauses": 12345,
+                  "literals": 35016
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 7,
+                "keys": 2,
+                "texts": 2,
+                "cnf": {
+                  "variables": 1379,
+                  "clauses": 7034,
+                  "literals": 20167
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 8,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1879,
+                  "clauses": 10174,
+                  "literals": 29226
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 9,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1896,
+                  "clauses": 10277,
+                  "literals": 29230
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15411,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+              "toys",
+              "native",
+              "15412",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/toy-native-15412.json"
+            ],
+            "cap_seconds": 180,
+            "launched_utc": "2026-11-21T03:10:43.833546+00:00",
+            "launch_awake": 753557.899635125,
+            "free_bytes_before": 151142400000,
+            "peak_rss_bytes": 124829696,
+            "max_threads": 1,
+            "samples": 129,
+            "watchdog": null,
+            "stage": "STAGE0",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 45.159374,
+            "cpu_seconds": 7.753635,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/toy-native-15412.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "result": {
+            "mode": "native",
+            "variant": 15412,
+            "cases": [
+              {
+                "trial": 0,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1211,
+                  "clauses": 6525,
+                  "literals": 18489
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 1,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1234,
+                  "clauses": 6887,
+                  "literals": 19530
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 2,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1179,
+                  "clauses": 6169,
+                  "literals": 17460
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 3,
+                "keys": 4,
+                "texts": 3,
+                "cnf": {
+                  "variables": 990,
+                  "clauses": 5064,
+                  "literals": 14288
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 4,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1188,
+                  "clauses": 6465,
+                  "literals": 18424
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 5,
+                "keys": 4,
+                "texts": 4,
+                "cnf": {
+                  "variables": 988,
+                  "clauses": 4977,
+                  "literals": 14112
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 6,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 2148,
+                  "clauses": 12345,
+                  "literals": 35016
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 7,
+                "keys": 2,
+                "texts": 2,
+                "cnf": {
+                  "variables": 1379,
+                  "clauses": 7034,
+                  "literals": 20167
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 8,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1879,
+                  "clauses": 10174,
+                  "literals": 29226
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 9,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1896,
+                  "clauses": 10277,
+                  "literals": 29230
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_options": {
+                    "seed": 15412,
+                    "shuffle": 1,
+                    "shufflerandom": 1,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "probes": [
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+              "search",
+              "native",
+              "15411",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.txt",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.root.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-native-15411.json",
+              "753939.269269333",
+              "753640.069269333",
+              "16"
+            ],
+            "cap_seconds": 300,
+            "launched_utc": "2026-11-21T03:12:06.003588+00:00",
+            "launch_awake": 753640.069269333,
+            "free_bytes_before": 151142400000,
+            "peak_rss_bytes": 1189429248,
+            "max_threads": 1,
+            "samples": 428,
+            "watchdog": null,
+            "stage": "STAGE0",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 157.621321,
+            "cpu_seconds": 34.902614,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-native-15411.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "trace": [
+            {
+              "restarts": 13,
+              "conflicts": 240,
+              "decisions": 48393,
+              "propagations": 224641
+            },
+            {
+              "restarts": 37,
+              "conflicts": 480,
+              "decisions": 87959,
+              "propagations": 647594
+            },
+            {
+              "restarts": 78,
+              "conflicts": 720,
+              "decisions": 90945,
+              "propagations": 1121058
+            },
+            {
+              "restarts": 118,
+              "conflicts": 960,
+              "decisions": 93959,
+              "propagations": 1513552
+            },
+            {
+              "restarts": 144,
+              "conflicts": 1203,
+              "decisions": 96993,
+              "propagations": 1934490
+            },
+            {
+              "restarts": 195,
+              "conflicts": 1443,
+              "decisions": 101997,
+              "propagations": 2547539
+            },
+            {
+              "restarts": 256,
+              "conflicts": 1685,
+              "decisions": 104928,
+              "propagations": 3238953
+            },
+            {
+              "restarts": 287,
+              "conflicts": 1926,
+              "decisions": 106630,
+              "propagations": 3743045
+            },
+            {
+              "restarts": 341,
+              "conflicts": 2167,
+              "decisions": 109602,
+              "propagations": 4513243
+            },
+            {
+              "restarts": 383,
+              "conflicts": 2407,
+              "decisions": 112157,
+              "propagations": 5200826
+            },
+            {
+              "restarts": 409,
+              "conflicts": 2656,
+              "decisions": 114094,
+              "propagations": 5731674
+            },
+            {
+              "restarts": 454,
+              "conflicts": 2896,
+              "decisions": 117233,
+              "propagations": 6495197
+            },
+            {
+              "restarts": 474,
+              "conflicts": 3137,
+              "decisions": 118638,
+              "propagations": 6949771
+            },
+            {
+              "restarts": 487,
+              "conflicts": 3384,
+              "decisions": 119787,
+              "propagations": 7345559
+            },
+            {
+              "restarts": 525,
+              "conflicts": 3624,
+              "decisions": 123812,
+              "propagations": 8152035
+            },
+            {
+              "restarts": 570,
+              "conflicts": 3864,
+              "decisions": 125998,
+              "propagations": 8915211
+            }
+          ],
+          "phases": {
+            "count": 705,
+            "logical_sha256": "2fdbc21d29e5c948842837345362b9fbb3152c2e68325e6ba0be85c253666268",
+            "native_sha256": "2fdbc21d29e5c948842837345362b9fbb3152c2e68325e6ba0be85c253666268",
+            "native_options": {
+              "seed": 15411,
+              "shuffle": 1,
+              "shufflerandom": 1,
+              "shufflequeue": 1,
+              "shufflescores": 1,
+              "randec": 0,
+              "lucky": 0,
+              "forcephase": 0
+            }
+          },
+          "cnf": {
+            "variables": 542170,
+            "clauses": 4259431,
+            "literals": 12674139
+          }
+        },
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+              "search",
+              "native",
+              "15412",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.txt",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.root.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-native-15412.json",
+              "754096.894082916",
+              "753797.694082916",
+              "16"
+            ],
+            "cap_seconds": 300,
+            "launched_utc": "2026-11-21T03:14:43.629027+00:00",
+            "launch_awake": 753797.694082916,
+            "free_bytes_before": 151142400000,
+            "peak_rss_bytes": 1357512704,
+            "max_threads": 1,
+            "samples": 293,
+            "watchdog": null,
+            "stage": "STAGE0",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 98.641185,
+            "cpu_seconds": 34.285693,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-native-15412.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "trace": [
+            {
+              "restarts": 13,
+              "conflicts": 240,
+              "decisions": 48393,
+              "propagations": 224641
+            },
+            {
+              "restarts": 37,
+              "conflicts": 480,
+              "decisions": 87959,
+              "propagations": 647594
+            },
+            {
+              "restarts": 78,
+              "conflicts": 720,
+              "decisions": 90945,
+              "propagations": 1121058
+            },
+            {
+              "restarts": 118,
+              "conflicts": 960,
+              "decisions": 93959,
+              "propagations": 1513552
+            },
+            {
+              "restarts": 144,
+              "conflicts": 1203,
+              "decisions": 96993,
+              "propagations": 1934490
+            },
+            {
+              "restarts": 195,
+              "conflicts": 1443,
+              "decisions": 101997,
+              "propagations": 2547539
+            },
+            {
+              "restarts": 256,
+              "conflicts": 1685,
+              "decisions": 104928,
+              "propagations": 3238953
+            },
+            {
+              "restarts": 287,
+              "conflicts": 1926,
+              "decisions": 106630,
+              "propagations": 3743045
+            },
+            {
+              "restarts": 341,
+              "conflicts": 2167,
+              "decisions": 109602,
+              "propagations": 4513243
+            },
+            {
+              "restarts": 383,
+              "conflicts": 2407,
+              "decisions": 112157,
+              "propagations": 5200826
+            },
+            {
+              "restarts": 409,
+              "conflicts": 2656,
+              "decisions": 114094,
+              "propagations": 5731674
+            },
+            {
+              "restarts": 454,
+              "conflicts": 2896,
+              "decisions": 117233,
+              "propagations": 6495197
+            },
+            {
+              "restarts": 474,
+              "conflicts": 3137,
+              "decisions": 118638,
+              "propagations": 6949771
+            },
+            {
+              "restarts": 487,
+              "conflicts": 3384,
+              "decisions": 119787,
+              "propagations": 7345559
+            },
+            {
+              "restarts": 525,
+              "conflicts": 3624,
+              "decisions": 123812,
+              "propagations": 8152035
+            },
+            {
+              "restarts": 570,
+              "conflicts": 3864,
+              "decisions": 125998,
+              "propagations": 8915211
+            }
+          ],
+          "phases": {
+            "count": 705,
+            "logical_sha256": "2fdbc21d29e5c948842837345362b9fbb3152c2e68325e6ba0be85c253666268",
+            "native_sha256": "2fdbc21d29e5c948842837345362b9fbb3152c2e68325e6ba0be85c253666268",
+            "native_options": {
+              "seed": 15412,
+              "shuffle": 1,
+              "shufflerandom": 1,
+              "shufflequeue": 1,
+              "shufflescores": 1,
+              "randec": 0,
+              "lucky": 0,
+              "forcephase": 0
+            }
+          },
+          "cnf": {
+            "variables": 542170,
+            "clauses": 4259431,
+            "literals": 12674139
+          }
+        }
+      ]
+    },
+    "renumber": {
+      "passed": true,
+      "first_divergent_call": 1,
+      "phase_match": true,
+      "toys": [
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+              "toys",
+              "renumber",
+              "15411",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/toy-renumber-15411.json"
+            ],
+            "cap_seconds": 180,
+            "launched_utc": "2026-11-21T03:11:28.994693+00:00",
+            "launch_awake": 753603.060630791,
+            "free_bytes_before": 151142400000,
+            "peak_rss_bytes": 125796352,
+            "max_threads": 1,
+            "samples": 106,
+            "watchdog": null,
+            "stage": "STAGE0",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 36.994956,
+            "cpu_seconds": 7.948528,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/toy-renumber-15411.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "result": {
+            "mode": "renumber",
+            "variant": 15411,
+            "cases": [
+              {
+                "trial": 0,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1211,
+                  "clauses": 6525,
+                  "literals": 18489
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "955b5095263ad0934bae980eb320653b45ba8553761663d3bab7693859f4196f",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 1,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1234,
+                  "clauses": 6887,
+                  "literals": 19530
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "ac004b484e1ec569e0e304b3f567c6ae8b8f08e36280b5f105ad6dbb43eaa816",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 2,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1179,
+                  "clauses": 6169,
+                  "literals": 17460
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "27dbafbd39608c049aafae9fcae88ab3f810b8d2a1507ff763b602508e1eb823",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 3,
+                "keys": 4,
+                "texts": 3,
+                "cnf": {
+                  "variables": 990,
+                  "clauses": 5064,
+                  "literals": 14288
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "7ddd945d4da606dc7672354c2a3f53d7f1b2769e3478cbc1b38b8f651ff893d9",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 4,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1188,
+                  "clauses": 6465,
+                  "literals": 18424
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "7416868c68e21c43d94c462800f95ca09c3b793e6e88a5a149d7eb8174ac66b7",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 5,
+                "keys": 4,
+                "texts": 4,
+                "cnf": {
+                  "variables": 988,
+                  "clauses": 4977,
+                  "literals": 14112
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "b76575673e8a250462c25d9737db25fd179f9c290795884734624e31013e4aad",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 6,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 2148,
+                  "clauses": 12345,
+                  "literals": 35016
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "0e070f97f0f770c3a25524f91af66fa07638282cc532cf29825989f44d3fec59",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 7,
+                "keys": 2,
+                "texts": 2,
+                "cnf": {
+                  "variables": 1379,
+                  "clauses": 7034,
+                  "literals": 20167
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "64c7e77b9ef0ce571f9bca1e41454d8d4da1f1b2816da8ba4b664bfc06b4b2a2",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 8,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1879,
+                  "clauses": 10174,
+                  "literals": 29226
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "4bd473c2cb124fb2821663615c4e2a33ac55c7d03b06d29836a81c8ec39dea3a",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 9,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1896,
+                  "clauses": 10277,
+                  "literals": 29230
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "3ed4b8cc5b80950f02c5d4551f7f375b4203b6ccda1971b1e608e62efbfeb1c3",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+              "toys",
+              "renumber",
+              "15412",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/toy-renumber-15412.json"
+            ],
+            "cap_seconds": 180,
+            "launched_utc": "2026-11-21T03:11:29.005590+00:00",
+            "launch_awake": 753603.071478208,
+            "free_bytes_before": 151142400000,
+            "peak_rss_bytes": 124780544,
+            "max_threads": 1,
+            "samples": 106,
+            "watchdog": null,
+            "stage": "STAGE0",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 36.986286,
+            "cpu_seconds": 7.953832,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/toy-renumber-15412.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "result": {
+            "mode": "renumber",
+            "variant": 15412,
+            "cases": [
+              {
+                "trial": 0,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1211,
+                  "clauses": 6525,
+                  "literals": 18489
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "816a100ba13f07c7e915ec05d723f0ab18935a4a8d3becf10d737b2c353eec37",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 1,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1234,
+                  "clauses": 6887,
+                  "literals": 19530
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "e425310c3ca1ba7b1e9edc918e3ab3759be0f130bca0edfcc28fef5da7cafd87",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 2,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1179,
+                  "clauses": 6169,
+                  "literals": 17460
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "afaad9ab0d21909e3f388d1588e7255de8e23ce079d9cba2c071682246d94585",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 3,
+                "keys": 4,
+                "texts": 3,
+                "cnf": {
+                  "variables": 990,
+                  "clauses": 5064,
+                  "literals": 14288
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "e2cd08e2cc6702fd65eefc1edbc35b1f9977ffc28da5e9626e20f1b83bd417ed",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 4,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1188,
+                  "clauses": 6465,
+                  "literals": 18424
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "dfccfc878fea2d65cb213c0f2c2ff4686374e61a87a66110fb58add0dcef7f2c",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 5,
+                "keys": 4,
+                "texts": 4,
+                "cnf": {
+                  "variables": 988,
+                  "clauses": 4977,
+                  "literals": 14112
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "bad5d708f8f74a533b8649fc2e6f2e5941424bc6f00e2e4d5c1b65825598d7e0",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 6,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 2148,
+                  "clauses": 12345,
+                  "literals": 35016
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "70887a5b0099f740ffd65b1b21cbbfa149e45c47d3331cba3858f486ff67eeaf",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 7,
+                "keys": 2,
+                "texts": 2,
+                "cnf": {
+                  "variables": 1379,
+                  "clauses": 7034,
+                  "literals": 20167
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "842eb7db601418de75c05721f9ec90838bd14f143ecf9061e73a0d505f725877",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 8,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1879,
+                  "clauses": 10174,
+                  "literals": 29226
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "d6fd0c260820b81576f42d7373d75da3649a594c6482bc92706dbe0c6b6666a5",
+                  "native_sha256": "37f2c9c5593604cbe56f47fd6306f86090b54abdd0f78cadc9bc96760bf13bf9",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              },
+              {
+                "trial": 9,
+                "keys": 1,
+                "texts": 1,
+                "cnf": {
+                  "variables": 1896,
+                  "clauses": 10277,
+                  "literals": 29230
+                },
+                "phases": {
+                  "count": 8,
+                  "logical_sha256": "73d2783ad7f20cefe6898e96d3d4db28af958c2c12e938393dd216ef2efa0392",
+                  "native_sha256": "c2dac134b8dfd77421cb0ded15f56ad739297c9cc090acd56aec9c164ce84596",
+                  "native_options": {
+                    "seed": 1409,
+                    "shuffle": 0,
+                    "shufflerandom": 0,
+                    "shufflequeue": 1,
+                    "shufflescores": 1,
+                    "randec": 0,
+                    "lucky": 0,
+                    "forcephase": 0
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "probes": [
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+              "search",
+              "renumber",
+              "15411",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.txt",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.root.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-renumber-15411.json",
+              "754096.9031384579",
+              "753797.703138458",
+              "16"
+            ],
+            "cap_seconds": 300,
+            "launched_utc": "2026-11-21T03:14:43.638118+00:00",
+            "launch_awake": 753797.703138458,
+            "free_bytes_before": 151142400000,
+            "peak_rss_bytes": 1409433600,
+            "max_threads": 1,
+            "samples": 634,
+            "watchdog": null,
+            "stage": "STAGE0",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 216.26527,
+            "cpu_seconds": 78.871826,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-renumber-15411.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "trace": [
+            {
+              "restarts": 6,
+              "conflicts": 240,
+              "decisions": 7382,
+              "propagations": 328746
+            },
+            {
+              "restarts": 38,
+              "conflicts": 481,
+              "decisions": 13788,
+              "propagations": 863239
+            },
+            {
+              "restarts": 77,
+              "conflicts": 721,
+              "decisions": 16516,
+              "propagations": 1385588
+            },
+            {
+              "restarts": 116,
+              "conflicts": 962,
+              "decisions": 19307,
+              "propagations": 1952909
+            },
+            {
+              "restarts": 154,
+              "conflicts": 1203,
+              "decisions": 22018,
+              "propagations": 2435079
+            },
+            {
+              "restarts": 172,
+              "conflicts": 1443,
+              "decisions": 23834,
+              "propagations": 2782392
+            },
+            {
+              "restarts": 224,
+              "conflicts": 1683,
+              "decisions": 28098,
+              "propagations": 3689492
+            },
+            {
+              "restarts": 246,
+              "conflicts": 1925,
+              "decisions": 29139,
+              "propagations": 4108878
+            },
+            {
+              "restarts": 276,
+              "conflicts": 2166,
+              "decisions": 31601,
+              "propagations": 4553141
+            },
+            {
+              "restarts": 297,
+              "conflicts": 2406,
+              "decisions": 42302,
+              "propagations": 5351186
+            },
+            {
+              "restarts": 331,
+              "conflicts": 2648,
+              "decisions": 44766,
+              "propagations": 5911898
+            },
+            {
+              "restarts": 352,
+              "conflicts": 2888,
+              "decisions": 46566,
+              "propagations": 6369484
+            },
+            {
+              "restarts": 376,
+              "conflicts": 3128,
+              "decisions": 48025,
+              "propagations": 6805493
+            },
+            {
+              "restarts": 388,
+              "conflicts": 3369,
+              "decisions": 49490,
+              "propagations": 7092997
+            },
+            {
+              "restarts": 400,
+              "conflicts": 3609,
+              "decisions": 50920,
+              "propagations": 7549487
+            },
+            {
+              "restarts": 435,
+              "conflicts": 3849,
+              "decisions": 53285,
+              "propagations": 8288324
+            }
+          ],
+          "phases": {
+            "count": 705,
+            "logical_sha256": "2fdbc21d29e5c948842837345362b9fbb3152c2e68325e6ba0be85c253666268",
+            "native_sha256": "9c1e5dfb902cf6465c888eaf49e596a3c2e74e76e336ae818400f41917da4375",
+            "native_options": {
+              "seed": 1409,
+              "shuffle": 0,
+              "shufflerandom": 0,
+              "shufflequeue": 1,
+              "shufflescores": 1,
+              "randec": 0,
+              "lucky": 0,
+              "forcephase": 0
+            }
+          },
+          "cnf": {
+            "variables": 542170,
+            "clauses": 4259431,
+            "literals": 12674139
+          }
+        },
+        {
+          "timing": {
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "-B",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sv1541_worker.py",
+              "search",
+              "renumber",
+              "15412",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.txt",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sd1540/solver/inputs/400-en1.root.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-renumber-15412.json",
+              "754313.1708729579",
+              "754013.970872958",
+              "16"
+            ],
+            "cap_seconds": 300,
+            "launched_utc": "2026-11-21T03:18:19.906660+00:00",
+            "launch_awake": 754013.970872958,
+            "free_bytes_before": 151142400000,
+            "peak_rss_bytes": 1635713024,
+            "max_threads": 1,
+            "samples": 458,
+            "watchdog": null,
+            "stage": "STAGE0",
+            "returncode": 0,
+            "reaped": true,
+            "awake_seconds": 155.279238,
+            "cpu_seconds": 73.86789900000001,
+            "log": {
+              "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sv1541/outputs/probe-renumber-15412.log",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          },
+          "trace": [
+            {
+              "restarts": 35,
+              "conflicts": 240,
+              "decisions": 7175,
+              "propagations": 498019
+            },
+            {
+              "restarts": 91,
+              "conflicts": 481,
+              "decisions": 13488,
+              "propagations": 1110680
+            },
+            {
+              "restarts": 137,
+              "conflicts": 721,
+              "decisions": 25805,
+              "propagations": 1957337
+            },
+            {
+              "restarts": 169,
+              "conflicts": 961,
+              "decisions": 29005,
+              "propagations": 2237668
+            },
+            {
+              "restarts": 172,
+              "conflicts": 1202,
+              "decisions": 33114,
+              "propagations": 2489345
+            },
+            {
+              "restarts": 174,
+              "conflicts": 1442,
+              "decisions": 39298,
+              "propagations": 2914831
+            },
+            {
+              "restarts": 188,
+              "conflicts": 1682,
+              "decisions": 42330,
+              "propagations": 3370812
+            },
+            {
+              "restarts": 205,
+              "conflicts": 1923,
+              "decisions": 45056,
+              "propagations": 3700953
+            },
+            {
+              "restarts": 210,
+              "conflicts": 2166,
+              "decisions": 46985,
+              "propagations": 4009703
+            },
+            {
+              "restarts": 234,
+              "conflicts": 2406,
+              "decisions": 51663,
+              "propagations": 4581440
+            },
+            {
+              "restarts": 253,
+              "conflicts": 2646,
+              "decisions": 54829,
+              "propagations": 5078947
+            },
+            {
+              "restarts": 301,
+              "conflicts": 2886,
+              "decisions": 62024,
+              "propagations": 5840973
+            },
+            {
+              "restarts": 313,
+              "conflicts": 3133,
+              "decisions": 65101,
+              "propagations": 6388217
+            },
+            {
+              "restarts": 314,
+              "conflicts": 3373,
+              "decisions": 66906,
+              "propagations": 6779662
+            },
+            {
+              "restarts": 318,
+              "conflicts": 3613,
+              "decisions": 67933,
+              "propagations": 7096372
+            },
+            {
+              "restarts": 322,
+              "conflicts": 3853,
+              "decisions": 68762,
+              "propagations": 7351795
+            }
+          ],
+          "phases": {
+            "count": 705,
+            "logical_sha256": "2fdbc21d29e5c948842837345362b9fbb3152c2e68325e6ba0be85c253666268",
+            "native_sha256": "b837c85b1c1843aabd2f6d85ea6e4f17dd6cc6d185ed17a289c21abf08de4db4",
+            "native_options": {
+              "seed": 1409,
+              "shuffle": 0,
+              "shufflerandom": 0,
+              "shufflequeue": 1,
+              "shufflescores": 1,
+              "randec": 0,
+              "lucky": 0,
+              "forcephase": 0
+            }
+          },
+          "cnf": {
+            "variables": 542170,
+            "clauses": 4259431,
+            "literals": 12674139
+          }
+        }
+      ]
+    }
+  },
+  "chosen": "renumber",
+  "preference": "Native shuffle if both pass. Toys and counter/phase traces only."
+}
