@@ -13696,6 +13696,22 @@
         {
           "label": "Step 1433 folded ledger row",
           "path": "notes/FGSUBMIT_RUNEART_20261118.md"
+        },
+        {
+          "label": "Step 1537 longer 391-letter search",
+          "path": "notes/BUDGET391_20261121.md"
+        },
+        {
+          "label": "Step 1538 archived move agreement and failed no-loss check",
+          "path": "notes/ROWAGREE29_20261121.md"
+        },
+        {
+          "label": "Step 1540 solver seed precheck",
+          "path": "notes/SEEDPORT29_20261121.md"
+        },
+        {
+          "label": "Step 1541 search-order diversification and failed no-loss check",
+          "path": "notes/SEEDVARY29_20261121.md"
         }
       ],
       "id": "tc-k0-unpowered-1234",
@@ -13815,6 +13831,34 @@
           "path": "notes/MISSTRACE29_20261120.md"
         }
       ]
+    },
+    {
+      "description": "Fresh English and archived Finnish practice pools agreed on 61 planted move rows. The pinned searches produced no qualifying C1 reads.",
+      "entryCondition": "L1249 with 29 cards, supplied floor readers, 360 known letters and replay-valid pools. Agree on a move when it occurs in at least 75% of a root's certificates and in at least three solver pools.",
+      "evidence": [
+        {
+          "label": "AGREE360 report",
+          "path": "notes/AGREE360_20261121.md"
+        },
+        {
+          "label": "Pool replay and row calibration",
+          "path": "results/agree360_1539_20261121/STAGE1.json"
+        },
+        {
+          "label": "Pinned searches and matched suffix shuffle",
+          "path": "results/agree360_1539_20261121/STAGE2.json"
+        }
+      ],
+      "id": "ag1539-360-row-agreement",
+      "kind": "test",
+      "limits": "Three synthetic development roots with bounded searches. EN-B's no-loss check had 600 seconds and its baseline had 1,200. The shuffle was UNSAT under the EN-A pins.",
+      "next": "Test agreed moves as SAT phase preferences on fresh 360-letter practice roots with a budget-matched E+P baseline and unchanged C1.",
+      "observed": "61 of 61 agreed rows were true. EN-B read 1,023 before pinning. The pinned pools scored at most 952, 1,021 and 853, with four C1 abstentions and zero wrong picks.",
+      "parent": "tc-k0-unpowered-1234",
+      "revisitWhen": "A fresh controlled comparison can measure whether solver guidance from the agreed moves preserves baseline reads.",
+      "rule": "A candidate arm needs at least two pinned C1 picks of 1,007 or more out of 1,027, no loss of an existing read, zero wrong picks and a silent shuffle.",
+      "status": "inconclusive",
+      "title": "Move agreement at 360 known letters"
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",
@@ -13855,6 +13899,6 @@
       "meaning": "No decisive test of this declared branch; broader variants remain possible."
     }
   },
-  "updated": "2026-11-18",
+  "updated": "2026-11-21",
   "version": 1
 }

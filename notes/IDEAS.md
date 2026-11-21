@@ -1,3 +1,25 @@
+## Daily summary — November 21, 2026, step 1539
+
+We tested three practice puzzles with 360 of their letters supplied.
+The searches agreed on 61 moves, and every one matched the original moves.
+Two searches read the second English puzzle before we fixed those moves.
+Fixing the moves left the program with no chosen answer, and the shuffled puzzle had no legal answer under those moves.
+The next test will check whether using the shared moves as hints helps the program read fresh puzzles.
+
+## Step 1539 · AGREE360
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1539-CONTROLS | Check supplied keys, one legal wrong row, a matched suffix shuffle, and the packed and pinned SAT formulas. | PASS. All three plants SAT, wrong row UNSAT, shuffle prefix domains matched, and all three backends recovered the 12 exact toy keys. Every compatible key survived each of six toy pin sets. |
+| 1539-AGREEMENT | Pool three fast backends and frozen E+P at 360 letters. Compare cross-solver agreement against 200 random draws per root. | PASS. 748 replayed certificates. 21/21, 22/22 and 18/18 agreed rows true, against control 95th percentiles of 4.76%, 4.55% and 0%. EN-B baseline C1 read 1,023, and Glucose read 1,024. |
+| 1539-PINS | Pin the agreed rows and apply unchanged C1 to both misses, the EN-B no-loss check, and the EN-A suffix shuffle. | NOTHING at the reading threshold. Pool bests were 952, 1,021 and 853. C1 abstained in all four pinned arms, the no-loss check failed, and the shuffle was UNSAT. Zero wrong picks. |
+
+| Law | Readers | Cards | Known | Tracked-number result |
+| --- | --- | ---: | --- | --- |
+| L1249 | Supplied floor | 29 | 360/1,027, development | 61/61 agreed rows true. 0/3 pinned C1 reads and silent shuffle. |
+
+[Report](AGREE360_20261121.md) · [Receipts](../results/agree360_1539_20261121/)
+
 ## Daily summary — November 21, 2026, step 1536
 
 We counted which moves the known openings allow in four practice puzzles.
@@ -32711,3 +32733,61 @@ The longer search recovered all 1,027 letters on the 400-letter English case, an
 | Law | Readers | Cards | Known | Tracked-number result |
 | --- | --- | ---: | ---: | --- |
 | L1249 | Supplied floor | 29 | 391 and 400 of 1,027 | 4,200-second caps, 1/2 qualifying. 391 EN0 C1 abstained, best 949. 400 EN1 C1 exact 1,027. Both stopped at the 1,200-second post-certificate cutoff. Shuffle zero certificates and no pick. |
+
+## Folded lane handoff — step1537
+
+# Step 1537 · BUDGET391
+
+The longer search recovered every letter in the second English test case, and the shuffled control produced no text. A different search seed returned the same 15 imperfect texts for the first English case and the selector abstained again.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-21 | 1537 | 1 | Give the second English 391-letter miss from the sealed 1528 panel more time with the frozen E+P search and C1. Replay the opened Finnish pilot and run a matched EN1 suffix shuffle. | Readable synthetic English. EN1 first certified at 3,664.8 s, pooled 132 texts, and C1 selected 1,027/1,027 with nine-message replay. Pilot C1 1,025/1,027. Shuffle zero certificates and no pick. Zero wrong picks. The opened panel reads 3/4 under the long cap. | EN1 4,200 awake s. Pilot 600 s. Shuffle 1,500 s. Pool limit 400 and EN1 collection cutoff 1,200 s after the first certificate. | [Report](BUDGET391_20261121.md) |
+| 2026-11-21 | 1537 | 1 | Test whether the 949-correct EN0 pool is specific to the original CaDiCaL seed. Repeat frozen E+P and C1 on the same root with seed 1537. | No rescue. First certificate at 1,780.9 s. Both seeds returned the same 15 texts. Pool best 949/1,027, C1 abstained, zero wrong picks. | 4,200 awake s cap, stopped at the 20-minute collection cutoff. | [Seed receipt](../results/budget391_1537_20261121/391-EN0.json) |
+
+| Law | Readers | Cards | Known | Tracked-number result |
+| --- | --- | ---: | ---: | --- |
+| L1249 | Supplied floor | 29 | 391 of 1,027 | At 4,200 s EN1 recovered 1,027/1,027 with exact nine-message replay. EN0 with seed 1537 again peaked at 949/1,027 and C1 abstained. Silent EN1 shuffle and 3/4 opened development cases. |
+
+## Folded lane handoff — step1538
+
+# Step 1538 · ROWAGREE29
+
+Every move row that the solvers agreed on matched the planted key, with 21 English rows and 17 Finnish rows. Pinning those rows gave best scores of 953 and 983 correct characters on the two misses, and C1 abstained on both misses and the known English hit.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-21 | 1538 | 1 | Vote on full move rows across the archived legal 29-card miss certificates, measure the votes against planted rows and 200 random draws, then pin the agreed rows in frozen E+P and apply unchanged C1. | NOTHING at the reading threshold. All 21 EN0 and 17 P3 agreed rows were true. Bests were 953 and 983 of 1,027 with zero wrong C1 picks. The 400 EN0 no-loss hit reached 979 and C1 abstained. The shuffle was silent. The wrong-pin UNSAT was forced by conflicts because the non-agreed pool covered only six letters. | EN0 1,800 awake s, P3 900 s, hit and wrong pins 600 s each, shuffle 900 s, second EN0 round 1,200 s. 4 GiB per child. | [Report](ROWAGREE29_20261121.md) |
+
+| Law | Readers | Cards | Known | Tracked-number result |
+| --- | --- | ---: | --- | --- |
+| L1249 | Supplied floor | 29 | 360–391 of 1,027, development | 21/21 and 17/17 agreed rows true. English produced 13 legal texts with best 953 and Finnish produced 3 with best 983. C1 abstained on both. The 400-letter no-loss hit failed and the matched shuffle was silent. |
+
+## Folded lane handoff — step1540
+
+# Step 1540 · SEEDPORT29
+
+Two CaDiCaL seeds followed the same search through all 16 matched solver calls on 400 EN1 and produced no new certificates. The precheck stopped the campaign, leaving the English time walls, Finnish misses, matched shuffle and no-loss hit untested by the portfolio.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-21 | 1540 | 1 | Test whether six new E+P seeds solve opened L1249 29-card English time walls and Finnish misses with unchanged C1. Check first that changing the seed changes the decision trace on 400 EN1. | UNCLEAR. Precheck stopped prior to portfolios. Both initial 60 s snapshots had 1,443 conflicts and 101,997 decisions. The follow-up matched 16/16 common calls, ending at 3,864 conflicts and 125,998 decisions at call 16. Both seeds yielded zero new certificates. Five supplied-key checks, one wrong-row UNSAT and one archived nine-message replay passed. | Two 60 s launch probes, one timed retry and two 60 s search-only follow-ups. One thread per child. Stage 0 ended at 1,288.9 awake s. | [Report](SEEDPORT29_20261121.md) |
+
+| Law | Readers | Cards | Known | Tracked-number result |
+| --- | --- | ---: | --- | --- |
+| L1249 | Supplied floor | 29 | 360–400 of 1,027, development | Seed-only diversification failed its 400 EN1 precheck. No new certificate or C1 pick. The six-seed portfolio, Finnish 360 panel update, shuffle and no-loss results remain unevaluated. |
+
+## Folded lane handoff — step1541
+
+# Step 1541 · SEEDVARY29
+
+Changing variable numbers and clause order produced different searches while preserving the solver's phase hints. Neither 300-second variant found a certificate on the known Finnish hit, so the run stopped before testing the English time walls, Finnish misses, or suffix shuffle.
+
+| Date | Step | Tier | Hypothesis and test | Verdict | Budget | Receipt |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| 2026-11-21 | 1541 | 1 | Validate answer-free E+P search diversification on seven-card puzzles and matched 400 EN1 calls. | Seeded renumbering plus clause shuffle changed counters at call 1 and preserved 705 logical phase hints. CaDiCaL's native shuffle matched all 16 calls. Four variant checks matched all ten brute-force toy sets. Five supplied keys, one legal wrong-row rejection and one nine-message archived replay passed. | Two variants per method and 16 calls per full-size trace. Stage 0 completed at 1,626.2 awake s plus a signed fixed-value check. | [Report](SEEDVARY29_20261121.md) |
+| 2026-11-21 | 1541 | 1 | Check the opened 360-letter P1 hit before timing the diversified English and Finnish portfolios. | UNCLEAR for transfer. P1 no-loss failed with zero certificates and zero wrong C1 picks. Last sampled conflict counts were 7,729 and 6,066. English walls, Finnish misses and matched suffix shuffle remain unevaluated. | Two 300-awake-second children, one thread each. | [Pilot grades](../results/seedvary29_1541_20261121/360_P1_GRADE.json) |
+
+| Solver | Law and readers | Cards | Known letters | Budget | Tracked result |
+| --- | --- | ---: | ---: | --- | --- |
+| E+P with seeded renumbering, clause shuffle and C1 | L1249, supplied floor | 29 | 360/1,027 | Two 300 s starts | P1 no-loss failed, 0 certificates, 0 wrong picks. |

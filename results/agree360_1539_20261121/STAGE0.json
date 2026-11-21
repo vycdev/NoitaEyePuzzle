@@ -1,0 +1,1061 @@
+{
+  "utc": "2026-11-21T01:55:23.964827+00:00",
+  "awake_seconds": 702.962,
+  "remaining_seconds": 11897.038,
+  "free_bytes": 150732800000,
+  "status": "PASS",
+  "inputs": {
+    "books": {
+      "EN-A": {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/fresh/sources/pg79833_body.txt",
+          "bytes": 670283,
+          "sha256": "be47f7916f26b6edfb3750aaa29e36614b31023c06bfb3d380209eb5c8a75ec7"
+        },
+        "retained": {
+          "path": "generated/ag1539/sources/pg79833_body.txt",
+          "bytes": 670283,
+          "sha256": "be47f7916f26b6edfb3750aaa29e36614b31023c06bfb3d380209eb5c8a75ec7"
+        }
+      },
+      "EN-B": {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/kn25_1493/fresh/sources/pg79318_body.txt",
+          "bytes": 333453,
+          "sha256": "b9e29d295127477e8e6bb88c17458e2d4e9484c1f9c8b74ee46f7ef1b4809292"
+        },
+        "retained": {
+          "path": "generated/ag1539/sources/pg79318_body.txt",
+          "bytes": 333453,
+          "sha256": "b9e29d295127477e8e6bb88c17458e2d4e9484c1f9c8b74ee46f7ef1b4809292"
+        }
+      }
+    },
+    "offsets": {
+      "EN-A": [
+        65894,
+        390251,
+        237533,
+        20531,
+        182893,
+        69362,
+        594989,
+        446363,
+        604449,
+        218374,
+        527292,
+        521711,
+        470888,
+        598944
+      ],
+      "EN-B": [
+        34331,
+        81035,
+        284858,
+        162389,
+        140896,
+        135671,
+        288397,
+        66904,
+        276461,
+        231070,
+        21770,
+        202255,
+        229049,
+        188902
+      ]
+    },
+    "prefixes": [
+      34,
+      36,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "seed_digest": "6ae6c7b0b37789492e5dee60a6e4e8f0d179ba5895e88ae047c3b6d12d26edd0",
+    "shuffle_attempts": [
+      6,
+      12,
+      5,
+      2,
+      4,
+      3,
+      8,
+      43,
+      24
+    ],
+    "fresh_ciphertext_sha256": [
+      "5f863dea890e5f455e7595c64019b6bccc76bf04e0df4f7d52a0e888c2c015f2",
+      "bb5d333cfeb680434b2878876bcfc49fcad6222b9121c2481f40e786eb81fa65"
+    ],
+    "archived_P4": {
+      "packet": {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fd1530/inputs/P4_360.txt",
+          "bytes": 13883,
+          "sha256": "31e847dd312aa48e6430e5a07ace14b4d054d4a4afbdfd879cef99598f38d4a4"
+        },
+        "retained": {
+          "path": "generated/ag1539/inputs/P4.original.txt",
+          "bytes": 13883,
+          "sha256": "31e847dd312aa48e6430e5a07ace14b4d054d4a4afbdfd879cef99598f38d4a4"
+        }
+      },
+      "root": {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fd1530/inputs/P4_360.root.json",
+          "bytes": 74958,
+          "sha256": "8b5ef5dc65748ac195b22b5ec78557cfd401d288f5788be43ff7a4078878db18"
+        },
+        "retained": {
+          "path": "generated/ag1539/inputs/P4.root.json",
+          "bytes": 74958,
+          "sha256": "8b5ef5dc65748ac195b22b5ec78557cfd401d288f5788be43ff7a4078878db18"
+        }
+      },
+      "answer": {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fd1530/answers/P4.json",
+          "bytes": 18161,
+          "sha256": "f22b03be296449fd48ff7d7eb8de31242c0a92c93eca748f9017d931872f5f77"
+        },
+        "retained": {
+          "path": "generated/ag1539/answers/P4.json",
+          "bytes": 18161,
+          "sha256": "f22b03be296449fd48ff7d7eb8de31242c0a92c93eca748f9017d931872f5f77"
+        }
+      },
+      "E+P": {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fd1530/outputs/r360_p4_P4_360_eager.json",
+          "bytes": 515496,
+          "sha256": "1bf45b8190781056aa76bfc6883d60179b124ad3d76e2bdc0e2b08f4e4183026"
+        },
+        "retained": {
+          "path": "generated/ag1539/outputs/baseline-P4.json",
+          "bytes": 515496,
+          "sha256": "1bf45b8190781056aa76bfc6883d60179b124ad3d76e2bdc0e2b08f4e4183026"
+        }
+      },
+      "E+P_timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fd1530/solver/scripts/kn25_1493_eager.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fd1530/solver/inputs/P4_360.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fd1530/solver/inputs/P4_360.root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fd1530/outputs/r360_p4_P4_360_eager.json",
+          "734636.8971628749",
+          "400",
+          "733437.697162875",
+          "E+P"
+        ],
+        "launched_utc": "2026-11-20T21:35:23.544332+00:00",
+        "free_bytes_before": 152371200000,
+        "budget_seconds": 1200,
+        "awake_seconds": 1200.285726916045,
+        "watchdog": "time",
+        "peak_rss_bytes": 2149171200,
+        "returncode": -9,
+        "reaped": true,
+        "first_lazy_model_upper_seconds": null,
+        "cpu_seconds": 822.0523009999999,
+        "rss_trace": {
+          "path": "generated/fd1530/outputs/r360_p4_P4_360_eager.rss.json",
+          "bytes": 54165,
+          "sha256": "4bdbf2b3e5ad974ef4978d58fea6e47db37ba994e1343799e70e365978a955b1"
+        },
+        "log": {
+          "path": "generated/fd1530/outputs/r360_p4_P4_360_eager.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "archive_baseline": true,
+    "frozen_scripts": [
+      {
+        "path": "scripts/cg1426_pool.py",
+        "bytes": 20246,
+        "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+      },
+      {
+        "path": "scripts/cl1466_engine.py",
+        "bytes": 1211,
+        "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+      },
+      {
+        "path": "scripts/cn1420_run.py",
+        "bytes": 9449,
+        "sha256": "ed476c1a92e7ec881e6e070d18e24f74db4045268ae5c27f795fe6209c861a89"
+      },
+      {
+        "path": "scripts/cs1464_engine.py",
+        "bytes": 11129,
+        "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+      },
+      {
+        "path": "scripts/dc1483_lean.py",
+        "bytes": 13124,
+        "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+      },
+      {
+        "path": "scripts/ds1484_packets.py",
+        "bytes": 4144,
+        "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+      },
+      {
+        "path": "scripts/ds1484_watch.py",
+        "bytes": 6739,
+        "sha256": "977a6171df0efb9832d0c8e5e2f61e819a24f1dfdf5b85867db6fbe3f2ffa6ee"
+      },
+      {
+        "path": "scripts/kn25_1493_eager.py",
+        "bytes": 5708,
+        "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+      },
+      {
+        "path": "scripts/kn25_1493_grade.py",
+        "bytes": 5646,
+        "sha256": "6587ceb876eaa0c53d9e9fa0f633e2eb368a0d895bb86115fa7f16d21b48d646"
+      },
+      {
+        "path": "scripts/kn25_1493_lazy.py",
+        "bytes": 20246,
+        "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+      },
+      {
+        "path": "scripts/lb1394_common.py",
+        "bytes": 8299,
+        "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+      },
+      {
+        "path": "scripts/lf1458_grade.py",
+        "bytes": 4560,
+        "sha256": "df24eea4b3d7da0efa8d1894c09e6e50117f0beb98fa6ca0b7afb45a450812bd"
+      },
+      {
+        "path": "scripts/lr1434_score.py",
+        "bytes": 3339,
+        "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+      },
+      {
+        "path": "scripts/nm1399_run.py",
+        "bytes": 29838,
+        "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+      },
+      {
+        "path": "scripts/pf1474_common.py",
+        "bytes": 7429,
+        "sha256": "fcd7f372fa856b387436811d6cbfcff7efa74f5c0f4cc60b527488b3d9bd81a1"
+      },
+      {
+        "path": "scripts/pf1474_select.py",
+        "bytes": 10311,
+        "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+      },
+      {
+        "path": "scripts/rv1454_grade.py",
+        "bytes": 5982,
+        "sha256": "aa3838ea05e3c2b9912ec3a8a484deb0705688407f8710ee2d2d08251025efe7"
+      },
+      {
+        "path": "scripts/sc1409_replay_io.py",
+        "bytes": 5193,
+        "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+      },
+      {
+        "path": "scripts/sc1409_replay_sat.py",
+        "bytes": 19846,
+        "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+      },
+      {
+        "path": "scripts/sc1409_sat.py",
+        "bytes": 19849,
+        "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+      },
+      {
+        "path": "scripts/w4r1482_paths.py",
+        "bytes": 7272,
+        "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+      }
+    ],
+    "dependencies": [
+      {
+        "path": "scripts/bg1535_run.py",
+        "bytes": 24256,
+        "sha256": "537465bc18d216dc91dfa2db1e004b1652ff38f8f04b01e8cff50cab347764ba"
+      },
+      {
+        "path": "scripts/sp1534_formula.py",
+        "bytes": 9323,
+        "sha256": "512716816e8b9d8849279c2d9af4dd02d9c4c1d43b8f5a81e515b6cc03beac08"
+      },
+      {
+        "path": "scripts/fd1530_plants.py",
+        "bytes": 2124,
+        "sha256": "799373a20d86dfd18bcc95742c13617f08bc373e3e6be9b277d5a34930ef7ec1"
+      },
+      {
+        "path": "scripts/fd1530_run.py",
+        "bytes": 15201,
+        "sha256": "f55bb968ce5d648fbb1cd2e5f8d1f1f86a2d20780be9e7ab675b13cb4f88ae91"
+      },
+      {
+        "path": "scripts/kn25_1493_fresh.py",
+        "bytes": 8788,
+        "sha256": "222bf7617eec73ae459440dbf3e7496d17edb8ab3f5e084d53d4cf91ce194e9d"
+      },
+      {
+        "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+        "bytes": 1231,
+        "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+      }
+    ],
+    "runtime": [
+      {
+        "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+        "bytes": 5172976,
+        "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+      },
+      {
+        "path": "/Users/vycdev/eyeloop/venv/tc1326_runtime/python/bin/python3.12",
+        "bytes": 18652040,
+        "sha256": "02a94126015ed98ed65c5314b9fabb37bde7f20c42cd6a959b1e5b22c71de969"
+      }
+    ],
+    "assets": [
+      {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh_solver/assets/S_en.bin",
+          "bytes": 119206296,
+          "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+        },
+        "retained": {
+          "path": "generated/ag1539/assets/S_en.bin",
+          "bytes": 119206296,
+          "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+        }
+      },
+      {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh_solver/assets/S_fi.bin",
+          "bytes": 119206296,
+          "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+        },
+        "retained": {
+          "path": "generated/ag1539/assets/S_fi.bin",
+          "bytes": 119206296,
+          "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+        }
+      },
+      {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh_solver/assets/lm_en.bin",
+          "bytes": 4415040,
+          "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+        },
+        "retained": {
+          "path": "generated/ag1539/assets/lm_en.bin",
+          "bytes": 4415040,
+          "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+        }
+      },
+      {
+        "source": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/fresh_solver/assets/lm_fi.bin",
+          "bytes": 4415040,
+          "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+        },
+        "retained": {
+          "path": "generated/ag1539/assets/lm_fi.bin",
+          "bytes": 4415040,
+          "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+        }
+      }
+    ],
+    "exporter": {
+      "source": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/k391_1525/root_export",
+        "bytes": 411608,
+        "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+      },
+      "retained": {
+        "path": "generated/ag1539/root_export",
+        "bytes": 411608,
+        "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+      }
+    }
+  },
+  "files": {
+    "EN-A": {
+      "packet": {
+        "path": "generated/ag1539/inputs/EN-A.txt",
+        "bytes": 13781,
+        "sha256": "6835dbad6258da186386036d75236c34b4c28c405cb8b35d4820a803881b9603"
+      },
+      "root": {
+        "path": "generated/ag1539/inputs/EN-A.root.json",
+        "bytes": 75879,
+        "sha256": "1734203d50e7be1e895741c64e2af2c1920dc4b7709e0a8ca91311b82a31023c"
+      },
+      "answer": {
+        "path": "generated/ag1539/answers/EN-A.json",
+        "bytes": 18117,
+        "sha256": "c8831e8bdc532e42c205ada143423b55acf9674d5785050c1009486be9def767"
+      }
+    },
+    "EN-B": {
+      "packet": {
+        "path": "generated/ag1539/inputs/EN-B.txt",
+        "bytes": 13727,
+        "sha256": "34bcc413a44e3d807971f30775db9a15a305f3c627e699330036fdccc393940d"
+      },
+      "root": {
+        "path": "generated/ag1539/inputs/EN-B.root.json",
+        "bytes": 75879,
+        "sha256": "8e37a2b12b78b21e0a8a0fab213689acc0e6c5bdbbb8978db36c2e79670084aa"
+      },
+      "answer": {
+        "path": "generated/ag1539/answers/EN-B.json",
+        "bytes": 18149,
+        "sha256": "d4cc0e942b119282c58d8b3638d596437c5a34de58d0c230d50115d0acec9e6a"
+      }
+    },
+    "P4": {
+      "packet": {
+        "path": "generated/ag1539/inputs/P4.txt",
+        "bytes": 13789,
+        "sha256": "d018abdf94aa6ba4cd629317f4661b2d1c1122f3edda5879e3d7143ae6cc6caf"
+      },
+      "root": {
+        "path": "generated/ag1539/inputs/P4.root.json",
+        "bytes": 74958,
+        "sha256": "8b5ef5dc65748ac195b22b5ec78557cfd401d288f5788be43ff7a4078878db18"
+      },
+      "answer": {
+        "path": "generated/ag1539/answers/P4.json",
+        "bytes": 18161,
+        "sha256": "f22b03be296449fd48ff7d7eb8de31242c0a92c93eca748f9017d931872f5f77"
+      }
+    },
+    "shuffle": {
+      "packet": {
+        "path": "generated/ag1539/inputs/shuffle.txt",
+        "bytes": 13781,
+        "sha256": "708ccd26faf1eb6315c0456ee89df9bc9a671ea528c7d74b5e55867b22d6df39"
+      },
+      "root": {
+        "path": "generated/ag1539/inputs/shuffle.root.json",
+        "bytes": 75879,
+        "sha256": "a493c1c02dbb2d3853fb798b6f063c1c8c936f111a089b9db9bae3e1bfa81c52"
+      },
+      "answer": null
+    }
+  },
+  "timing": {
+    "root-EN-A": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/ag1539/inputs/EN-A.root.txt",
+        "generated/ag1539/inputs/EN-A.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T01:51:42.371865+00:00",
+      "free_bytes_before": 151142400000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.696976,
+      "watchdog": null,
+      "peak_rss_bytes": 127418368,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.151347,
+      "log": {
+        "path": "generated/ag1539/tmp/root-EN-A.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-EN-B": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/ag1539/inputs/EN-B.root.txt",
+        "generated/ag1539/inputs/EN-B.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T01:51:42.386981+00:00",
+      "free_bytes_before": 151142400000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.7187,
+      "watchdog": null,
+      "peak_rss_bytes": 126861312,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.17113799999999998,
+      "log": {
+        "path": "generated/ag1539/tmp/root-EN-B.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "root-shuffle": {
+      "command": [
+        "generated/ag1539/root_export",
+        "generated/ag1539/inputs/shuffle.root.txt",
+        "generated/ag1539/inputs/shuffle.root.json",
+        "root"
+      ],
+      "launched_utc": "2026-11-21T01:51:43.106385+00:00",
+      "free_bytes_before": 151142400000,
+      "budget_seconds": 90,
+      "awake_seconds": 0.360369,
+      "watchdog": null,
+      "peak_rss_bytes": 127418368,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 0.132798,
+      "log": {
+        "path": "generated/ag1539/tmp/root-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "check-wrong": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ag1539_worker.py",
+        "wrong"
+      ],
+      "launched_utc": "2026-11-21T01:51:43.489053+00:00",
+      "free_bytes_before": 151142400000,
+      "budget_seconds": 240,
+      "awake_seconds": 23.471965,
+      "watchdog": null,
+      "peak_rss_bytes": 173457408,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 8.601269,
+      "log": {
+        "path": "generated/ag1539/tmp/check-wrong.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "check-EN-A": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ag1539_worker.py",
+        "supplied",
+        "EN-A"
+      ],
+      "launched_utc": "2026-11-21T01:52:04.170921+00:00",
+      "free_bytes_before": 151142400000,
+      "budget_seconds": 210,
+      "awake_seconds": 62.690089,
+      "watchdog": null,
+      "peak_rss_bytes": 1063731200,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 35.276516,
+      "log": {
+        "path": "generated/ag1539/tmp/check-EN-A.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "check-EN-B": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ag1539_worker.py",
+        "supplied",
+        "EN-B"
+      ],
+      "launched_utc": "2026-11-21T01:52:06.966105+00:00",
+      "free_bytes_before": 151142400000,
+      "budget_seconds": 210,
+      "awake_seconds": 59.18081,
+      "watchdog": null,
+      "peak_rss_bytes": 1147453440,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 33.048499,
+      "log": {
+        "path": "generated/ag1539/tmp/check-EN-B.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "check-P4": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ag1539_worker.py",
+        "supplied",
+        "P4"
+      ],
+      "launched_utc": "2026-11-21T01:53:06.152018+00:00",
+      "free_bytes_before": 151142400000,
+      "budget_seconds": 210,
+      "awake_seconds": 57.111541,
+      "watchdog": null,
+      "peak_rss_bytes": 1307787264,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 33.072876,
+      "log": {
+        "path": "generated/ag1539/tmp/check-P4.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "export-EN-A": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ag1539_worker.py",
+        "export",
+        "EN-A"
+      ],
+      "launched_utc": "2026-11-21T01:53:06.864144+00:00",
+      "free_bytes_before": 151142400000,
+      "budget_seconds": 210,
+      "awake_seconds": 34.697032,
+      "watchdog": null,
+      "peak_rss_bytes": 153862144,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 21.759113,
+      "log": {
+        "path": "generated/ag1539/tmp/export-EN-A.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "export-EN-B": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ag1539_worker.py",
+        "export",
+        "EN-B"
+      ],
+      "launched_utc": "2026-11-21T01:53:41.577868+00:00",
+      "free_bytes_before": 150732800000,
+      "budget_seconds": 210,
+      "awake_seconds": 42.616616,
+      "watchdog": null,
+      "peak_rss_bytes": 153976832,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 21.558550999999998,
+      "log": {
+        "path": "generated/ag1539/tmp/export-EN-B.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "export-P4": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ag1539_worker.py",
+        "export",
+        "P4"
+      ],
+      "launched_utc": "2026-11-21T01:54:03.268376+00:00",
+      "free_bytes_before": 150732800000,
+      "budget_seconds": 210,
+      "awake_seconds": 41.882668,
+      "watchdog": null,
+      "peak_rss_bytes": 149831680,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 21.10758,
+      "log": {
+        "path": "generated/ag1539/tmp/export-P4.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "check-toy": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ag1539_worker.py",
+        "toy"
+      ],
+      "launched_utc": "2026-11-21T01:55:15.233259+00:00",
+      "free_bytes_before": 150732800000,
+      "budget_seconds": 240,
+      "awake_seconds": 8.724841,
+      "watchdog": null,
+      "peak_rss_bytes": 125042688,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 7.93237,
+      "log": {
+        "path": "generated/ag1539/tmp/check-toy.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "wrong": {
+    "status": "PASS",
+    "label": "EN-A",
+    "letter": 16,
+    "attempt": 41,
+    "keeps_all_known_reads": true,
+    "planted": "SAT",
+    "wrong_legal_row": "UNSAT",
+    "alternative_row": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      28,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      26,
+      25,
+      24,
+      27,
+      16
+    ],
+    "exact_messages": 9,
+    "cnf": {
+      "variables": 18538,
+      "clauses": 126289,
+      "literals": 356707
+    }
+  },
+  "toy": {
+    "status": "PASS",
+    "seed": 153907,
+    "keys": 12,
+    "texts": 3,
+    "backends": {
+      "kissat404": 12,
+      "maplechrono": 12,
+      "glucose42": 12
+    },
+    "pinned_row_sets": 6,
+    "pinned_keys": 12,
+    "export": {
+      "cnf": {
+        "path": "generated/ag1539/formulas/toy.clauses",
+        "bytes": 30116,
+        "sha256": "ec5358302b409aa27e5039ce27db161abd15f6fa3bf1817949a0174660c076b6"
+      },
+      "variable_map": {
+        "path": "generated/ag1539/formulas/toy.json",
+        "bytes": 2397,
+        "sha256": "d044a0e023b746c97de880118e3140d45c9b3c7f089be45325df0282320233cf"
+      },
+      "counts": {
+        "variables": 445,
+        "clauses": 2030,
+        "literals": 5499
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 184,
+          "clauses": 449,
+          "literals": 1176
+        },
+        "suffix_transport": {
+          "variables": 84,
+          "clauses": 651,
+          "literals": 1932
+        },
+        "emissions": {
+          "variables": 6,
+          "clauses": 24,
+          "literals": 48
+        },
+        "move_factorization": {
+          "variables": 119,
+          "clauses": 750,
+          "literals": 1967
+        },
+        "suffix_route": {
+          "variables": 52,
+          "clauses": 156,
+          "literals": 376
+        }
+      },
+      "phases": 8
+    }
+  },
+  "supplied": {
+    "EN-A": {
+      "status": "SAT",
+      "messages": 9,
+      "counts": {
+        "variables": 539942,
+        "clauses": 4194277,
+        "literals": 12440186
+      }
+    },
+    "EN-B": {
+      "status": "SAT",
+      "messages": 9,
+      "counts": {
+        "variables": 532995,
+        "clauses": 4133825,
+        "literals": 12243737
+      }
+    },
+    "P4": {
+      "status": "SAT",
+      "messages": 9,
+      "counts": {
+        "variables": 522921,
+        "clauses": 4020328,
+        "literals": 11875769
+      }
+    }
+  },
+  "shuffle_prefix_input_byte_equal": true,
+  "shuffle_root_domains_equal": true,
+  "exports": {
+    "EN-A": {
+      "packet": {
+        "path": "generated/ag1539/inputs/EN-A.txt",
+        "bytes": 13781,
+        "sha256": "6835dbad6258da186386036d75236c34b4c28c405cb8b35d4820a803881b9603"
+      },
+      "root": {
+        "path": "generated/ag1539/inputs/EN-A.root.json",
+        "bytes": 75879,
+        "sha256": "1734203d50e7be1e895741c64e2af2c1920dc4b7709e0a8ca91311b82a31023c"
+      },
+      "cnf": {
+        "path": "generated/ag1539/formulas/EN-A.clauses",
+        "bytes": 66537852,
+        "sha256": "64b311a98d1d8b6c03fd06b6b32598dcacd0dc4ccc52b314d9963fadb541c758"
+      },
+      "variable_map": {
+        "path": "generated/ag1539/formulas/EN-A.json",
+        "bytes": 783850,
+        "sha256": "82e040a004950a9cb85fa16a830b645af1b46bab0ef0a17ba37d1adee38bde78"
+      },
+      "counts": {
+        "variables": 539942,
+        "clauses": 4194277,
+        "literals": 12440186
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 59376,
+          "clauses": 152148,
+          "literals": 384999
+        },
+        "prefix_deck": {
+          "variables": 29517,
+          "clauses": 18923,
+          "literals": 94609
+        },
+        "prefix_transport": {
+          "variables": 29505,
+          "clauses": 529240,
+          "literals": 1661354
+        },
+        "move_factorization": {
+          "variables": 14220,
+          "clauses": 211532,
+          "literals": 521681
+        },
+        "suffix_transport": {
+          "variables": 206770,
+          "clauses": 1933940,
+          "literals": 6188200
+        },
+        "emissions": {
+          "variables": 35351,
+          "clauses": 142071,
+          "literals": 300817
+        },
+        "suffix_route": {
+          "variables": 155288,
+          "clauses": 1123864,
+          "literals": 3074176
+        },
+        "w4r_prefix_links": {
+          "clauses": 82559,
+          "literals": 214350,
+          "variables": 9915
+        }
+      },
+      "phases": 709
+    },
+    "EN-B": {
+      "packet": {
+        "path": "generated/ag1539/inputs/EN-B.txt",
+        "bytes": 13727,
+        "sha256": "34bcc413a44e3d807971f30775db9a15a305f3c627e699330036fdccc393940d"
+      },
+      "root": {
+        "path": "generated/ag1539/inputs/EN-B.root.json",
+        "bytes": 75879,
+        "sha256": "8e37a2b12b78b21e0a8a0fab213689acc0e6c5bdbbb8978db36c2e79670084aa"
+      },
+      "cnf": {
+        "path": "generated/ag1539/formulas/EN-B.clauses",
+        "bytes": 65510248,
+        "sha256": "924d7c768c81cbf609fe35eddd5ae4461d367847ed4790d57c3367719dd4547c"
+      },
+      "variable_map": {
+        "path": "generated/ag1539/formulas/EN-B.json",
+        "bytes": 784354,
+        "sha256": "176b16d859ae29c3408d3bcda7c90302aa2952c877cebd336d7833b536d50bdd"
+      },
+      "counts": {
+        "variables": 532995,
+        "clauses": 4133825,
+        "literals": 12243737
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 59468,
+          "clauses": 152233,
+          "literals": 385003
+        },
+        "prefix_deck": {
+          "variables": 25115,
+          "clauses": 14887,
+          "literals": 74435
+        },
+        "prefix_transport": {
+          "variables": 28850,
+          "clauses": 502820,
+          "literals": 1587505
+        },
+        "move_factorization": {
+          "variables": 13732,
+          "clauses": 206990,
+          "literals": 509191
+        },
+        "suffix_transport": {
+          "variables": 205220,
+          "clauses": 1919575,
+          "literals": 6142385
+        },
+        "emissions": {
+          "variables": 35351,
+          "clauses": 142067,
+          "literals": 300803
+        },
+        "suffix_route": {
+          "variables": 155288,
+          "clauses": 1110704,
+          "literals": 3021536
+        },
+        "w4r_prefix_links": {
+          "clauses": 84533,
+          "literals": 222847,
+          "variables": 9971
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 16,
+          "literals": 32
+        }
+      },
+      "phases": 682
+    },
+    "P4": {
+      "packet": {
+        "path": "generated/ag1539/inputs/P4.txt",
+        "bytes": 13789,
+        "sha256": "d018abdf94aa6ba4cd629317f4661b2d1c1122f3edda5879e3d7143ae6cc6caf"
+      },
+      "root": {
+        "path": "generated/ag1539/inputs/P4.root.json",
+        "bytes": 74958,
+        "sha256": "8b5ef5dc65748ac195b22b5ec78557cfd401d288f5788be43ff7a4078878db18"
+      },
+      "cnf": {
+        "path": "generated/ag1539/formulas/P4.clauses",
+        "bytes": 63584388,
+        "sha256": "9dc3cee0aaa570e7c4c0bff33e173e12a896fff0425a66e4a696bd4be4f31ea8"
+      },
+      "variable_map": {
+        "path": "generated/ag1539/formulas/P4.json",
+        "bytes": 772949,
+        "sha256": "ba74747facc5a065b4dd33f7f27115c5fbb4932c75ffe579274aed86d855e9cb"
+      },
+      "counts": {
+        "variables": 522921,
+        "clauses": 4020328,
+        "literals": 11875769
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 57725,
+          "clauses": 147720,
+          "literals": 373706
+        },
+        "prefix_deck": {
+          "variables": 22970,
+          "clauses": 15692,
+          "literals": 78460
+        },
+        "prefix_transport": {
+          "variables": 24395,
+          "clauses": 425635,
+          "literals": 1334150
+        },
+        "move_factorization": {
+          "variables": 13178,
+          "clauses": 199472,
+          "literals": 490314
+        },
+        "suffix_transport": {
+          "variables": 204910,
+          "clauses": 1916555,
+          "literals": 6132585
+        },
+        "emissions": {
+          "variables": 35351,
+          "clauses": 142055,
+          "literals": 300761
+        },
+        "suffix_route": {
+          "variables": 155288,
+          "clauses": 1097544,
+          "literals": 2968896
+        },
+        "w4r_prefix_links": {
+          "clauses": 75655,
+          "literals": 196897,
+          "variables": 9104
+        }
+      },
+      "phases": 650
+    }
+  }
+}
