@@ -1,3 +1,58 @@
+## Daily summary — November 21, 2026, step 1560
+
+We gave the program 330 characters from each of four new practice puzzles shaped like the game's messages.
+The program read both Finnish puzzles, including one exactly.
+Each chosen answer reproduced all nine scrambled messages, and a second legal key explained the three differences in the other Finnish answer.
+The program passed over both English puzzles and found no answer for the shuffled puzzle.
+The test needed three successful reads to pass, so it fell one short.
+
+## Step 1560 · UNTIEDGATE330
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1560-PREFLIGHT | Rebuild the pinned untied 330-letter formula and check the known key and a seven-card toy. | PASS. The ordered formula and phases match 1559, the opened FI1 key replays nine messages, and all 80 legal keys and four toy texts match brute force. |
+| 1560-PILOT | Run opened FI1 and a sealed matched shuffle under today's load. | FI1 C1 selected 1,026/1,027 with a 76.91 s first certificate and exact nine-message replay. Shuffle UNSAT with zero certificates. |
+| 1560-GATE | On four fresh sealed practice puzzles, require at least three C1 reads with 1,007/1,027 and exact legal replay, zero wrong picks, and a silent shuffle. | GATE330-FAIL at 2/4. FI0 1,024, FI1 1,027, two English abstentions, three equivalent residuals, zero wrong picks and a silent shuffle. |
+| 1560-RERUNS | Pair the frozen four-cell trim and 1558 deterministic repair list with a repeat of the untied search on each miss. | EN0 tied read all 1,027 with exact replay while untied abstained. Both EN1 arms abstained. Zero gate credit. |
+
+| Law | Readers | Cards | Source geometry and ties | Given letters | Budget | Tracked-number result |
+| --- | --- | ---: | --- | ---: | --- | --- |
+| L1249 | Supplied floor | 29 | Fresh 1554 Eye geometry, zero copy equalities | 330/1,027 | 1,200 awake s per case, up to 400 texts | GATE330-FAIL at 2/4. FI0 1,024 and FI1 1,027 with exact replay, zero wrong picks, shuffle UNSAT. [Report](UNTIEDGATE330_20261121.md) |
+
+<!-- Folded step1558_IDEAS_ROWS.md; sha256 fcabe5ff029f20b5501d26bbb6352fe1cb1230d8c8087e5b0c7637975c888384 -->
+
+# Step 1558 · TIECORROB360
+
+Counting support across multiple repair alternatives removed the old EN1 error but kept all three wrong pairs in the new EN1, so the fresh ties were identical to trim only. At 360 supplied letters the solver read 2 of four fresh practice puzzles, and the public Eye derivation retained 475 pairs.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1558-CORROB | Choose a ciphertext-only filter after the frozen four-cell trim on eight opened plants. Check it on four new L1249 plants and matched suffix shuffles with deterministic repair lists. | CORROB-LEAKY. C2b requires direct support in two listed repairs. Fresh wrong pairs 22/15/27/26 → 0/3/0/0 → 0/3/0/0. Planted-key SAT 3/4, zero extra shuffle pairs, zero implied letters lost. [Report](TIECORROB360_20261121.md) |
+| 1558-DECODE | Run frozen E+P and C1 at 360 supplied letters, 1,200 awake seconds per puzzle, with each fresh filtered core and a suffix shuffle. | 2/4 reads, 0 wrong picks, shuffle UNSAT, against step 1554 trim only at 3/4 on its own cohort. Fresh trim-only and filtered ties match. [Decode](../results/tiecorrob360_1558_20261121/STAGE3.json) |
+| 1558-EYE | Apply the frozen filter to the 18 published windows and 940 fixed repair alternatives. | 475 pairs in 801 classes, 106 tied classes, overlapping 475/641 step 1310 pairs and 475/475 step 1554 pairs. [Eye ties](../results/tiecorrob360_1558_20261121/EYE_CORROBORATED_TIES.json) |
+
+<!-- Folded step1559_IDEAS_ROWS.md; sha256 f6ffda692c559699d3da98ffd441f5a97fe7733b072d08f0538bf97b430dcafd -->
+
+# Step 1559 · TIELADDER
+
+Readable synthetic text appeared in the opened comparison. At 330 letters the tied and untied runs read 3 and 3 plants, and at 300 letters they read 3 and 3.
+
+| Law | Readers | Cards | Geometry | Known | Budget | Tracked-number result |
+| --- | --- | ---: | --- | --- | --- | --- |
+| L1249 | Supplied floor | 29 | Four-cell trimmed blind copy ties | 360, 330, 300 | 1,200 s per search | LADDER-KEEPS at 330 and 300, each with 3/4 tied and 3/3 untied reads. Zero wrong picks. The 300 shuffle was UNSAT. [Report](TIELADDER_20261121.md) |
+
+<!-- Folded step1561_IDEAS_ROWS.md; sha256 1c6b88211cd96a6475f764815134fab53a931ab82467667deff069a919741e1a -->
+
+# Step 1561 · EASYPLANT360
+
+The 1558 plants gave the same two reads with and without copy ties, while higher prefix-letter entropy was the only tentative clue to a search wall. The eyes had less even glyph counts than all 40 of the 83-card controls, and the ciphertext features gave no reliable easy-versus-hard placement.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1561-UNTIED | Compare fixed-background E+P and C1 with the 1558 copy-tie runs using the same four practice plants and the EN0 suffix shuffle at 360 supplied letters. | NOTHING for a change in reads. Both arms read EN0 and FI1 with 1,027 and 1,026 correct, no wrong picks, and an UNSAT shuffle. Untied CPU seconds 161/1,167/1,150/770 versus 585/941/908/772 tied, in EN0/EN1/FI1/FI0 order. [Decode receipts](../results/easyplant360_1561_20261121/STAGE1.json) |
+| 1561-SEPARATE | Use frozen ciphertext, prefix and key features to distinguish walls and C1 ambiguity across the 1544, 1554 and 1558 cohorts. | UNCLEAR. Prefix entropy versus certificate rho −0.648, exact p=0.0303, Holm p=0.394, 12/12 held-out thresholds with only two walls. Strongest ambiguity rho +0.569, p=0.114. No ciphertext candidate passed. [Rank tests](../results/easyplant360_1561_20261121/STAGE3.json) |
+| 1561-EYE | Place the public ciphertext on the frozen features against 40 controls at each card count. | Conditional Eye fact. Flatness 0.998154 falls below all 40 L1249 83-card floor-reader controls. The other six Eye measures lie inside their 83-card central 95% intervals. No difficulty placement. [Percentiles](../results/easyplant360_1561_20261121/PERCENTILES.csv) |
+
 ## Daily summary — November 21, 2026, step 1557
 
 We split the available search time into four tries that used different groups of clues from copied passages.

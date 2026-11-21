@@ -1,0 +1,64 @@
+{
+  "label": "pilot-fi1",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "launched_utc": "2026-11-21T14:26:32.912230+00:00",
+    "budget_seconds": 1200,
+    "free_bytes_before": 130252800000,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/ug1560_worker.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/pilot-fi1/full.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/pilot-fi1/root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/pilot-fi1.json",
+      "795305.9953686659",
+      "794106.795368666",
+      "-"
+    ],
+    "wall_seconds": 1199.745413,
+    "awake_seconds": 1199.745548,
+    "cpu_seconds": 1165.8582099999999,
+    "solver_conflicts": 509307,
+    "reaped": true,
+    "watchdog": null,
+    "peak_rss_bytes": 1833926656,
+    "returncode": 0,
+    "log": {
+      "path": "generated/ug1560/outputs/pilot-fi1.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 182,
+  "messages_replayed": 1638,
+  "first_certificate_seconds": 76.91172991704661,
+  "certificate_file": {
+    "path": "generated/ug1560/certificates/pilot-fi1.jsonl",
+    "bytes": 927059,
+    "sha256": "91e1db2763236eab7b6b51861e50a379be3fd5835c8272f6a82f21914862bc5f"
+  },
+  "solver_snapshot": {
+    "path": "generated/ug1560/outputs/pilot-fi1.json",
+    "bytes": 5437779,
+    "sha256": "0a8325a4459967a3fecf9f56432e4f3cee210548f1035069659e8d9e08d7087e"
+  },
+  "readable_pool": 182,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "f1f8877f470ed28bd5d4271082f6d064158cd463f2d1708ed64a5fbc174035b5",
+  "pick": {
+    "path": "generated/ug1560/certificates/pilot-fi1-pick.json",
+    "bytes": 18142,
+    "sha256": "f787cc619136374f20721432d1d45d3c4214dee4aa4feca9f5861f5a43a345db"
+  },
+  "tie_clauses": 0,
+  "initial_cnf": {
+    "variables": 547124,
+    "clauses": 4228776,
+    "literals": 12507930
+  },
+  "evaluable": true,
+  "solver_conflicts": 509307
+}

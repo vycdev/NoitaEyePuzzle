@@ -1,0 +1,66 @@
+{
+  "status": "SEALED",
+  "timing": {
+    "launched_utc": "2026-11-21T15:27:17.962684+00:00",
+    "budget_seconds": 600,
+    "free_bytes_before": 130252800000,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/ug1560_followup.py",
+      "blind",
+      "generated/ug1560/outputs/en0-cipher.json",
+      "generated/ug1560/outputs/en0-repair.json",
+      "1560000"
+    ],
+    "wall_seconds": 15.432351,
+    "awake_seconds": 15.432491,
+    "cpu_seconds": 13.511282000000001,
+    "solver_conflicts": 30,
+    "reaped": true,
+    "watchdog": null,
+    "peak_rss_bytes": 235454464,
+    "returncode": 0,
+    "log": {
+      "path": "generated/ug1560/outputs/en0-repair.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "ties": {
+    "path": "generated/ug1560/outputs/en0-trim4.json",
+    "bytes": 17249,
+    "sha256": "686f9299e828ea7ecda748ea9fb5a2fe63b2eb986323ee6076158757447b40bc"
+  },
+  "repair": {
+    "path": "generated/ug1560/outputs/en0-repair.json",
+    "bytes": 53856,
+    "sha256": "368becb9a09f2205d8aa8372a0f4ff1ba452b96f59e6a852f10cf3154d932865"
+  },
+  "ciphertext_sha256": "c3f45266ecfa59ca213f2fcf4a739baa2419260df95b036b156a6459f47a937c",
+  "pipeline": {
+    "status": "EXACT_MINIMUM",
+    "minimum": 1,
+    "lower": 1,
+    "seconds": 0.9133152500726283,
+    "windows": 12,
+    "alternatives": 54,
+    "enumeration": "COMPLETE",
+    "enumeration_capped": false,
+    "selected_edits": [
+      [
+        1,
+        30
+      ]
+    ],
+    "random_edits": [
+      [
+        2,
+        58
+      ]
+    ],
+    "blind_sha256": "949db240ddcd75f28a2c8d463342b1d5d3532957f76a8cf91aaa44c71a1aa273",
+    "alternatives_sha256": "3f662210838020e227f15985a7f8c706f9e1a596d964de202ae277cb8a7be9d2",
+    "selected_native_check": true
+  }
+}

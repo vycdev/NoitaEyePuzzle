@@ -1,0 +1,64 @@
+{
+  "label": "fi0",
+  "engine": "E+P",
+  "status": "TEXT_LIMIT",
+  "timing": {
+    "launched_utc": "2026-11-21T14:46:47.371633+00:00",
+    "budget_seconds": 1200,
+    "free_bytes_before": 130252800000,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/ug1560_worker.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/fi0/full.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/fi0/root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/fi0.json",
+      "796520.4484413749",
+      "795321.248441375",
+      "-"
+    ],
+    "wall_seconds": 265.767471,
+    "awake_seconds": 265.767679,
+    "cpu_seconds": 251.55530100000001,
+    "solver_conflicts": 59354,
+    "reaped": true,
+    "watchdog": null,
+    "peak_rss_bytes": 1812496384,
+    "returncode": 0,
+    "log": {
+      "path": "generated/ug1560/outputs/fi0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 400,
+  "messages_replayed": 3600,
+  "first_certificate_seconds": 37.51678837498184,
+  "certificate_file": {
+    "path": "generated/ug1560/certificates/fi0.jsonl",
+    "bytes": 2039651,
+    "sha256": "51ab4cc4a49e60266397cb36ae404627c604d142756a767d7508254ee699f934"
+  },
+  "solver_snapshot": {
+    "path": "generated/ug1560/outputs/fi0.json",
+    "bytes": 11950683,
+    "sha256": "dc6003053a50fc2fbe8155926b07bd34a7113b82c7ca080e641b20fe26cf49c2"
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "bac2b694a509e300477a8429fd63f34c7bfb6094da311d36bafde3eb0dc48de0",
+  "pick": {
+    "path": "generated/ug1560/certificates/fi0-pick.json",
+    "bytes": 18142,
+    "sha256": "21a6f92a5e26860629d4691d82c64eb06f2371a3722a905cd43cc549e5e4699d"
+  },
+  "tie_clauses": 0,
+  "initial_cnf": {
+    "variables": 525481,
+    "clauses": 4060300,
+    "literals": 12006624
+  },
+  "evaluable": true,
+  "solver_conflicts": 59354
+}

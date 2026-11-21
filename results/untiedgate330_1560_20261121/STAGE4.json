@@ -1,0 +1,695 @@
+{
+  "utc": "2026-11-21T15:27:05.805933+00:00",
+  "awake_seconds": 5134.78,
+  "remaining_seconds": 7465.22,
+  "free_bytes": 130252800000,
+  "status": "GATE330-FAIL",
+  "reads": 2,
+  "wrong_picks": 0,
+  "null_silent": true,
+  "plants": {
+    "en0": {
+      "label": "en0",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "launched_utc": "2026-11-21T14:46:47.359276+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 130252800000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ug1560_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/en0/full.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/en0/root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/en0.json",
+          "796520.436093833",
+          "795321.236093833",
+          "-"
+        ],
+        "wall_seconds": 1199.526058,
+        "awake_seconds": 1199.526164,
+        "cpu_seconds": 1139.567783,
+        "solver_conflicts": 565882,
+        "reaped": true,
+        "watchdog": null,
+        "peak_rss_bytes": 2061434880,
+        "returncode": 0,
+        "log": {
+          "path": "generated/ug1560/outputs/en0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 1,
+      "messages_replayed": 9,
+      "first_certificate_seconds": 665.4861589580541,
+      "certificate_file": {
+        "path": "generated/ug1560/certificates/en0.jsonl",
+        "bytes": 5126,
+        "sha256": "67bf4b384f65092220a680eb4137de340fa4bd976ff67e6165c358c8b2812008"
+      },
+      "solver_snapshot": {
+        "path": "generated/ug1560/outputs/en0.json",
+        "bytes": 35847,
+        "sha256": "e6d367700fafdb43e60dba8964e97255fede22afe4ac4a64b0ba73ba5f6d87ec"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "pick": null,
+      "tie_clauses": 0,
+      "initial_cnf": {
+        "variables": 557432,
+        "clauses": 4346785,
+        "literals": 12900258
+      },
+      "evaluable": true,
+      "solver_conflicts": 565882,
+      "C1_correct": null,
+      "best_correct": 856,
+      "read": false,
+      "wrong_pick": false,
+      "exact_messages": null,
+      "planted_replay_messages": 9,
+      "residual_positions": null,
+      "certified_equivalent": false
+    },
+    "en1": {
+      "label": "en1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "launched_utc": "2026-11-21T15:06:57.972519+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 130252800000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ug1560_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/en1/full.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/en1/root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/en1.json",
+          "797731.043366625",
+          "796531.843366625",
+          "-"
+        ],
+        "wall_seconds": 1200.13829,
+        "awake_seconds": 1200.138365,
+        "cpu_seconds": 1080.386112,
+        "solver_conflicts": 395257,
+        "reaped": true,
+        "watchdog": "time",
+        "peak_rss_bytes": 2263695360,
+        "returncode": -9,
+        "log": {
+          "path": "generated/ug1560/outputs/en1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 3,
+      "messages_replayed": 27,
+      "first_certificate_seconds": 348.5885364159476,
+      "certificate_file": {
+        "path": "generated/ug1560/certificates/en1.jsonl",
+        "bytes": 15309,
+        "sha256": "07decb72b5914d383f8bfce995433d67ca5616100875d7790352ff1055296b61"
+      },
+      "solver_snapshot": {
+        "path": "generated/ug1560/outputs/en1.json",
+        "bytes": 96313,
+        "sha256": "0078cf12a9994beb93b6e3e0c006334345a150fd93177f4c35447f4fae42978e"
+      },
+      "readable_pool": 0,
+      "C1_rule": "abstain",
+      "C1_pick_sha256": null,
+      "pick": null,
+      "tie_clauses": 0,
+      "initial_cnf": {
+        "variables": 534079,
+        "clauses": 4124741,
+        "literals": 12196879
+      },
+      "evaluable": true,
+      "solver_conflicts": 395257,
+      "C1_correct": null,
+      "best_correct": 990,
+      "read": false,
+      "wrong_pick": false,
+      "exact_messages": null,
+      "planted_replay_messages": 9,
+      "residual_positions": null,
+      "certified_equivalent": false
+    },
+    "fi1": {
+      "label": "fi1",
+      "engine": "E+P",
+      "status": "CAPPED",
+      "timing": {
+        "launched_utc": "2026-11-21T15:06:57.984342+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 130252800000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ug1560_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/fi1/full.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/fi1/root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/fi1.json",
+          "797731.055176333",
+          "796531.855176333",
+          "-"
+        ],
+        "wall_seconds": 1199.810026,
+        "awake_seconds": 1199.810268,
+        "cpu_seconds": 1079.8423429999998,
+        "solver_conflicts": 803015,
+        "reaped": true,
+        "watchdog": null,
+        "peak_rss_bytes": 2282930176,
+        "returncode": 0,
+        "log": {
+          "path": "generated/ug1560/outputs/fi1.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 125,
+      "messages_replayed": 1125,
+      "first_certificate_seconds": 125.64367954200134,
+      "certificate_file": {
+        "path": "generated/ug1560/certificates/fi1.jsonl",
+        "bytes": 643015,
+        "sha256": "caf086aa8109ad6dfd43dd49f3fa6db4d807d385859987a4574cbb27f10246f1"
+      },
+      "solver_snapshot": {
+        "path": "generated/ug1560/outputs/fi1.json",
+        "bytes": 3746010,
+        "sha256": "877490d4208da888f0baa24917abc831b7f935a36e6e9d62bacbe84e7902235a"
+      },
+      "readable_pool": 1,
+      "C1_rule": "guarded R0",
+      "C1_pick_sha256": "afceb783bd81a37503ff0dd0fae1d0f2e81c39c9398ee95654580c49462e9e23",
+      "pick": {
+        "path": "generated/ug1560/certificates/fi1-pick.json",
+        "bytes": 18188,
+        "sha256": "78f2437a6f7268f5a65507d6eefed23d61e9bfc4f06ff270b424448019fcdb64"
+      },
+      "tie_clauses": 0,
+      "initial_cnf": {
+        "variables": 533004,
+        "clauses": 4117542,
+        "literals": 12166243
+      },
+      "evaluable": true,
+      "solver_conflicts": 803015,
+      "C1_correct": 1027,
+      "best_correct": 1027,
+      "read": true,
+      "wrong_pick": false,
+      "exact_messages": 9,
+      "planted_replay_messages": 9,
+      "residual_positions": [],
+      "certified_equivalent": true
+    },
+    "fi0": {
+      "label": "fi0",
+      "engine": "E+P",
+      "status": "TEXT_LIMIT",
+      "timing": {
+        "launched_utc": "2026-11-21T14:46:47.371633+00:00",
+        "budget_seconds": 1200,
+        "free_bytes_before": 130252800000,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/ug1560_worker.py",
+          "solve",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/fi0/full.txt",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/fi0/root.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/fi0.json",
+          "796520.4484413749",
+          "795321.248441375",
+          "-"
+        ],
+        "wall_seconds": 265.767471,
+        "awake_seconds": 265.767679,
+        "cpu_seconds": 251.55530100000001,
+        "solver_conflicts": 59354,
+        "reaped": true,
+        "watchdog": null,
+        "peak_rss_bytes": 1812496384,
+        "returncode": 0,
+        "log": {
+          "path": "generated/ug1560/outputs/fi0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "certificates": 400,
+      "messages_replayed": 3600,
+      "first_certificate_seconds": 37.51678837498184,
+      "certificate_file": {
+        "path": "generated/ug1560/certificates/fi0.jsonl",
+        "bytes": 2039651,
+        "sha256": "51ab4cc4a49e60266397cb36ae404627c604d142756a767d7508254ee699f934"
+      },
+      "solver_snapshot": {
+        "path": "generated/ug1560/outputs/fi0.json",
+        "bytes": 11950683,
+        "sha256": "dc6003053a50fc2fbe8155926b07bd34a7113b82c7ca080e641b20fe26cf49c2"
+      },
+      "readable_pool": 400,
+      "C1_rule": "R2",
+      "C1_pick_sha256": "bac2b694a509e300477a8429fd63f34c7bfb6094da311d36bafde3eb0dc48de0",
+      "pick": {
+        "path": "generated/ug1560/certificates/fi0-pick.json",
+        "bytes": 18142,
+        "sha256": "21a6f92a5e26860629d4691d82c64eb06f2371a3722a905cd43cc549e5e4699d"
+      },
+      "tie_clauses": 0,
+      "initial_cnf": {
+        "variables": 525481,
+        "clauses": 4060300,
+        "literals": 12006624
+      },
+      "evaluable": true,
+      "solver_conflicts": 59354,
+      "C1_correct": 1024,
+      "best_correct": 1024,
+      "read": true,
+      "wrong_pick": false,
+      "exact_messages": 9,
+      "planted_replay_messages": 9,
+      "residual_positions": [
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          92
+        ]
+      ],
+      "certified_equivalent": true
+    }
+  },
+  "null": {
+    "label": "en0-shuffle",
+    "engine": "E+P",
+    "status": "UNSAT",
+    "timing": {
+      "launched_utc": "2026-11-21T14:26:32.923170+00:00",
+      "budget_seconds": 1200,
+      "free_bytes_before": 130252800000,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/ug1560_worker.py",
+        "solve",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/en0-shuffle/full.txt",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/en0/root.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/en0-shuffle.json",
+        "795306.006288916",
+        "794106.806288916",
+        "-"
+      ],
+      "wall_seconds": 762.071116,
+      "awake_seconds": 762.071396,
+      "cpu_seconds": 734.8460570000001,
+      "solver_conflicts": 463249,
+      "reaped": true,
+      "watchdog": null,
+      "peak_rss_bytes": 1971486720,
+      "returncode": 0,
+      "log": {
+        "path": "generated/ug1560/outputs/en0-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "certificates": 0,
+    "messages_replayed": 0,
+    "first_certificate_seconds": null,
+    "certificate_file": {
+      "path": "generated/ug1560/certificates/en0-shuffle.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "solver_snapshot": {
+      "path": "generated/ug1560/outputs/en0-shuffle.json",
+      "bytes": 3615,
+      "sha256": "33f0ee429ec06a1819c76fdc6fb0493e1a288e813ea3c2634f0c13fabc18d51a"
+    },
+    "readable_pool": 0,
+    "C1_rule": "abstain",
+    "C1_pick_sha256": null,
+    "pick": null,
+    "tie_clauses": 0,
+    "initial_cnf": {
+      "variables": 557432,
+      "clauses": 4346785,
+      "literals": 12900258
+    },
+    "evaluable": true,
+    "solver_conflicts": 463249
+  },
+  "eye_run_authorized": false,
+  "seed_reveal": {
+    "draw_seed": 203165734870360930945228144007995523740
+  },
+  "provenance": {
+    "en0": {
+      "seeds": {
+        "text": 203165734870360930945228144007995523740,
+        "key": 203165734870360930945228144007995623740,
+        "branch": 203165734870360930945228144007995723740,
+        "shuffle": 203165734870360930945228144007995823740
+      },
+      "branch": 236,
+      "edits": [
+        [
+          6,
+          81
+        ],
+        [
+          7,
+          73
+        ]
+      ],
+      "trace": {
+        "prose_draw_offsets": [
+          382564,
+          348711,
+          512993,
+          323159,
+          431089,
+          337434,
+          283667,
+          550323,
+          427669,
+          269293,
+          538464,
+          530428,
+          304762,
+          67281
+        ],
+        "changes": [
+          {
+            "body": 6,
+            "position": 81,
+            "before": 19,
+            "after": 15
+          },
+          {
+            "body": 7,
+            "position": 73,
+            "before": 18,
+            "after": 6
+          }
+        ],
+        "projection": "Full-copy equality components, lexicographically first original prose cell; then two different-letter edits. Background fixed. P/T describe pre-projection prose, not a natural unedited passage."
+      },
+      "row_rejections": [
+        1,
+        161,
+        45,
+        14,
+        21,
+        49,
+        148,
+        94,
+        7,
+        54,
+        415,
+        95,
+        214,
+        85,
+        1,
+        242,
+        113,
+        21,
+        68,
+        55,
+        123,
+        21,
+        20,
+        27,
+        48,
+        63,
+        183
+      ]
+    },
+    "en1": {
+      "seeds": {
+        "text": 203165734870360930945228144007995523741,
+        "key": 203165734870360930945228144007995623741,
+        "branch": 203165734870360930945228144007995723741,
+        "shuffle": 203165734870360930945228144007995823741
+      },
+      "branch": 552,
+      "edits": [
+        [
+          6,
+          86
+        ],
+        [
+          8,
+          79
+        ]
+      ],
+      "trace": {
+        "prose_draw_offsets": [
+          64390,
+          136553,
+          99217,
+          63130,
+          111460,
+          162630,
+          222503,
+          183664,
+          275235,
+          215057,
+          176151,
+          260642,
+          235183,
+          104632
+        ],
+        "changes": [
+          {
+            "body": 6,
+            "position": 86,
+            "before": 22,
+            "after": 15
+          },
+          {
+            "body": 8,
+            "position": 79,
+            "before": 1,
+            "after": 14
+          }
+        ],
+        "projection": "Full-copy equality components, lexicographically first original prose cell; then two different-letter edits. Background fixed. P/T describe pre-projection prose, not a natural unedited passage."
+      },
+      "row_rejections": [
+        1,
+        29,
+        46,
+        203,
+        182,
+        8,
+        186,
+        98,
+        13,
+        70,
+        94,
+        20,
+        41,
+        161,
+        1,
+        303,
+        134,
+        47,
+        85,
+        11,
+        169,
+        220,
+        171,
+        319,
+        38,
+        3,
+        17
+      ]
+    },
+    "fi1": {
+      "seeds": {
+        "text": 203165734870360930945228144007995523742,
+        "key": 203165734870360930945228144007995623742,
+        "branch": 203165734870360930945228144007995723742,
+        "shuffle": 203165734870360930945228144007995823742
+      },
+      "branch": 870,
+      "edits": [
+        [
+          7,
+          89
+        ],
+        [
+          8,
+          81
+        ]
+      ],
+      "trace": {
+        "prose_draw_offsets": [
+          193943,
+          208678,
+          43422,
+          74306,
+          130464,
+          98205,
+          69698,
+          114953,
+          124612,
+          81521,
+          61301,
+          45979,
+          136038,
+          132930
+        ],
+        "changes": [
+          {
+            "body": 7,
+            "position": 89,
+            "before": 10,
+            "after": 13
+          },
+          {
+            "body": 8,
+            "position": 81,
+            "before": 11,
+            "after": 8
+          }
+        ],
+        "projection": "Full-copy equality components, lexicographically first original prose cell; then two different-letter edits. Background fixed. P/T describe pre-projection prose, not a natural unedited passage."
+      },
+      "row_rejections": [
+        1,
+        1,
+        147,
+        37,
+        84,
+        161,
+        64,
+        74,
+        52,
+        191,
+        266,
+        174,
+        41,
+        261,
+        3,
+        201,
+        43,
+        19,
+        7,
+        146,
+        113,
+        3,
+        80,
+        4,
+        37,
+        137,
+        113
+      ]
+    },
+    "fi0": {
+      "seeds": {
+        "text": 203165734870360930945228144007995523743,
+        "key": 203165734870360930945228144007995623743,
+        "branch": 203165734870360930945228144007995723743,
+        "shuffle": 203165734870360930945228144007995823743
+      },
+      "branch": 308,
+      "edits": [
+        [
+          6,
+          82
+        ],
+        [
+          7,
+          89
+        ]
+      ],
+      "trace": {
+        "prose_draw_offsets": [
+          107093,
+          108512,
+          91319,
+          31565,
+          130763,
+          101066,
+          3758,
+          33100,
+          117941,
+          122980,
+          112058,
+          132174,
+          70500,
+          118219
+        ],
+        "changes": [
+          {
+            "body": 6,
+            "position": 82,
+            "before": 26,
+            "after": 7
+          },
+          {
+            "body": 7,
+            "position": 89,
+            "before": 0,
+            "after": 17
+          }
+        ],
+        "projection": "Full-copy equality components, lexicographically first original prose cell; then two different-letter edits. Background fixed. P/T describe pre-projection prose, not a natural unedited passage."
+      },
+      "row_rejections": [
+        1,
+        4,
+        42,
+        133,
+        250,
+        29,
+        39,
+        69,
+        189,
+        58,
+        34,
+        294,
+        35,
+        195,
+        1,
+        21,
+        188,
+        19,
+        452,
+        95,
+        410,
+        218,
+        13,
+        12,
+        236,
+        30,
+        91
+      ]
+    }
+  }
+}

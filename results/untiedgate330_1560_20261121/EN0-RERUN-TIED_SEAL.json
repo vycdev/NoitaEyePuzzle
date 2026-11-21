@@ -1,0 +1,64 @@
+{
+  "label": "en0",
+  "engine": "E+P",
+  "status": "CAPPED",
+  "timing": {
+    "launched_utc": "2026-11-21T15:27:33.681160+00:00",
+    "budget_seconds": 1200,
+    "free_bytes_before": 130252800000,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/ug1560_worker.py",
+      "solve",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/en0/full.txt",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/packets/en0/root.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/en0-rerun-tied.json",
+      "798966.746080791",
+      "797767.546080791",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/ug1560/outputs/en0-trim4.json"
+    ],
+    "wall_seconds": 1199.465921,
+    "awake_seconds": 1199.466012,
+    "cpu_seconds": 1134.4052749999998,
+    "solver_conflicts": 909555,
+    "reaped": true,
+    "watchdog": null,
+    "peak_rss_bytes": 1909800960,
+    "returncode": 0,
+    "log": {
+      "path": "generated/ug1560/outputs/en0-rerun-tied.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 3,
+  "messages_replayed": 27,
+  "first_certificate_seconds": 236.4162224169122,
+  "certificate_file": {
+    "path": "generated/ug1560/certificates/en0-rerun-tied.jsonl",
+    "bytes": 15376,
+    "sha256": "8aa1f698bed80dbaf5f70d3ec59ff11edbb770e380f11e3b6d72996ab4a178cb"
+  },
+  "solver_snapshot": {
+    "path": "generated/ug1560/outputs/en0-rerun-tied.json",
+    "bytes": 99299,
+    "sha256": "9347520fa2a98324292332543a8ebdcf60d463dd7bf9101aa7462d8ed4398db0"
+  },
+  "readable_pool": 3,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "ad172389f647b5539967ed5f4c0bb52c8e5caa7c181adcbd3770fb805f4d879a",
+  "pick": {
+    "path": "generated/ug1560/certificates/en0-rerun-tied-pick.json",
+    "bytes": 18174,
+    "sha256": "4d3b311a853a315650035cb3aa65e53274c12e83ec9ff4e4b8c87b89e3b21535"
+  },
+  "tie_clauses": 7479,
+  "initial_cnf": {
+    "variables": 557432,
+    "clauses": 4354264,
+    "literals": 12915189
+  },
+  "evaluable": true,
+  "solver_conflicts": 909555
+}

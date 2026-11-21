@@ -1,0 +1,82 @@
+{
+  "status": "SEALED",
+  "timing": {
+    "launched_utc": "2026-11-21T15:47:33.477258+00:00",
+    "budget_seconds": 600,
+    "free_bytes_before": 130252800000,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/ug1560_followup.py",
+      "blind",
+      "generated/ug1560/outputs/en1-cipher.json",
+      "generated/ug1560/outputs/en1-repair.json",
+      "1560002"
+    ],
+    "wall_seconds": 61.78436,
+    "awake_seconds": 61.784541,
+    "cpu_seconds": 60.830789,
+    "solver_conflicts": 616,
+    "reaped": true,
+    "watchdog": null,
+    "peak_rss_bytes": 236044288,
+    "returncode": 0,
+    "log": {
+      "path": "generated/ug1560/outputs/en1-repair.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "ties": {
+    "path": "generated/ug1560/outputs/en1-trim4.json",
+    "bytes": 10416,
+    "sha256": "f99bad67b500275a48adb7126243a8542704d7e3eb0902be6847b64eb35719cf"
+  },
+  "repair": {
+    "path": "generated/ug1560/outputs/en1-repair.json",
+    "bytes": 697546,
+    "sha256": "e865d0bdde00801153a4561674683996e9c9e6d78706d7727a43b6d774d63876"
+  },
+  "ciphertext_sha256": "13d66af7160c7bee688bbecb542a23b16719581909652fa628c1c06197f6ab15",
+  "pipeline": {
+    "status": "EXACT_MINIMUM",
+    "minimum": 3,
+    "lower": 3,
+    "seconds": 22.901241082930937,
+    "windows": 13,
+    "alternatives": 5000,
+    "enumeration": "CAPPED",
+    "enumeration_capped": true,
+    "selected_edits": [
+      [
+        0,
+        51
+      ],
+      [
+        6,
+        72
+      ],
+      [
+        7,
+        40
+      ]
+    ],
+    "random_edits": [
+      [
+        2,
+        83
+      ],
+      [
+        7,
+        76
+      ],
+      [
+        8,
+        43
+      ]
+    ],
+    "blind_sha256": "3fd9623c2769e3dba3eeac28274b4ba2cd767147592c1a05d26001bc7094f94a",
+    "alternatives_sha256": "df1f3f30efff4818ef276af3d6cc1aca1d1d4c12323f85b6557350b1246e145f",
+    "selected_native_check": true
+  }
+}
