@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-21T18:06:36.246147+00:00",
+  "awake_seconds": 413.245,
+  "remaining_seconds": 10386.755,
+  "free_bytes": 124518400000,
+  "status": "RuntimeError",
+  "detail": "Child failed: {'command': ['clang++', '-O3', '-std=c++17', '-Wno-deprecated-declarations', '-I', 'scripts', '/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/archive/root_export_floor.cpp', '-o', '/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/dt1568/archive/root_export_floor'], 'budget_seconds': 120, 'launched_utc': '2026-11-21T18:06:35.890766+00:00', 'finished_utc': '2026-11-21T18:06:36.243000+00:00', 'awake_seconds': 0.352415, 'cpu_seconds': 0.19489199999999998, 'peak_rss_bytes': 16449536, 'returncode': 1, 'watchdog': None, 'free_bytes_before': 124518400000, 'reaped': True, 'log': {'path': 'generated/dt1568/tmp/root-build.log', 'bytes': 73, 'sha256': '7b59b4a6b38732372c426040ebbc7ce856d3bfd47e7d300cee02a74f1eff1d37'}}\nclang++: error: unable to make temporary file: No such file or directory\n",
+  "scope_correction": "The first pin check read the previously exported Python source files under generated/bg1565/solver/scripts before the path restriction was corrected. No sealed inputs, answers, grader-directory files or job outputs were accessed and no files there were written. Subsequent checks use tracked files and compare exported hashes in the tracked metadata. The compiler error came from a historical import resetting TMPDIR to an absent path. Use only the frozen generator functions and keep temporary files in the owned tree."
+}
