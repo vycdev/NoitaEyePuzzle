@@ -1,0 +1,107 @@
+{
+  "utc": "2026-11-21T03:31:25.395609+00:00",
+  "awake_seconds": 9630.754,
+  "remaining_seconds": 2969.246,
+  "free_bytes": 151142400000,
+  "status": "PASS",
+  "cases": {
+    "391-open-fi0": {
+      "exact_messages_replayed": 2358,
+      "pool_size": 262,
+      "pool_best": 1025,
+      "selected": {
+        "seconds": 400.5932147919666,
+        "correct": 1025
+      },
+      "c1_rule": "R2",
+      "first_at_98_seconds": 140.100459416979,
+      "first_model_seconds": 139.97869204194285,
+      "first_certificate_seconds": 140.100459416979,
+      "cutoff_seconds": 600,
+      "certificates_within_cutoff": true,
+      "progress_samples": 4,
+      "wrong_pick": false,
+      "score_floor_count": 262,
+      "passed": true,
+      "complete": true
+    },
+    "391-en1": {
+      "exact_messages_replayed": 1188,
+      "pool_size": 132,
+      "pool_best": 1027,
+      "selected": {
+        "seconds": 3848.241748459055,
+        "correct": 1027
+      },
+      "c1_rule": "guarded R0",
+      "first_at_98_seconds": 3766.3894531669794,
+      "first_model_seconds": 3664.704810959054,
+      "first_certificate_seconds": 3664.836727041984,
+      "cutoff_seconds": 4200,
+      "certificates_within_cutoff": true,
+      "progress_samples": 15,
+      "wrong_pick": false,
+      "score_floor_count": 5,
+      "passed": true,
+      "complete": true
+    },
+    "391-en1-shuffle": {
+      "exact_messages_replayed": 0,
+      "pool_size": 0,
+      "pool_best": null,
+      "selected": null,
+      "c1_rule": "abstain",
+      "first_at_98_seconds": null,
+      "first_model_seconds": null,
+      "first_certificate_seconds": null,
+      "cutoff_seconds": 1500,
+      "certificates_within_cutoff": true,
+      "progress_samples": 7,
+      "wrong_pick": false,
+      "score_floor_count": 0,
+      "passed": false,
+      "complete": true
+    },
+    "391-en0": {
+      "exact_messages_replayed": 135,
+      "pool_size": 15,
+      "pool_best": 949,
+      "selected": null,
+      "c1_rule": "abstain",
+      "first_at_98_seconds": null,
+      "first_model_seconds": 1780.053298917017,
+      "first_certificate_seconds": 1780.860415125033,
+      "cutoff_seconds": 2980.860415125033,
+      "certificates_within_cutoff": true,
+      "progress_samples": 11,
+      "wrong_pick": false,
+      "score_floor_count": 0,
+      "passed": false,
+      "complete": true
+    }
+  },
+  "shuffle_silent": true,
+  "reading_rule": "3/4 opened development cases under the long cap",
+  "total_exact_messages_replayed": 3681,
+  "english_wrong_picks": 0,
+  "seed1537": false,
+  "en0_cross_seed_shared_texts": 15,
+  "frozen_plan_commit": "bd1639b66465e46810302dfffadf290a9423aa96",
+  "shuffle_dependencies": [
+    {
+      "path": "scripts/kn25_1493_fresh.py",
+      "bytes": 8788,
+      "sha256": "222bf7617eec73ae459440dbf3e7496d17edb8ab3f5e084d53d4cf91ce194e9d"
+    },
+    {
+      "path": "scripts/fg1389_run.py",
+      "bytes": 24813,
+      "sha256": "6e492aa816142178bb06b5494736c3c91ecab69b2ba21e33c1b0311a012925fb"
+    },
+    {
+      "path": "scripts/k391_1525_run.py",
+      "bytes": 21846,
+      "sha256": "33f69edcd9a05d1d303f362ba0b217bbe1752fbab9463952f219728a75f4897b"
+    }
+  ]
+}
