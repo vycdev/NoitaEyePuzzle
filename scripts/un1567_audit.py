@@ -69,7 +69,7 @@ def blind(input_path, destination, seed):
     scope = dict(WORK=REPAIR_WORK.parent, REPAIR_LIMIT=REPAIR_LIMIT, sys=sys, patch=patch,
                  read=read, write=write, canonical=canonical)
     definitions(ROOT / "scripts/cr1558_fresh.py", {"blind_child"}, scope)
-    scope["blind_child"](input_path, destination, seed)
+    scope["blind_child"](Path(input_path), Path(destination), seed)
 
 
 def copy_first(spec):
