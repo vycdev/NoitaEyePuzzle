@@ -1,0 +1,137 @@
+{
+  "fi1-300": {
+    "label": "fi1",
+    "rung": 300,
+    "source": "1559",
+    "receipt": {
+      "path": "results/tieladder_1559_20261121/FI1-300-UNTIED.json",
+      "bytes": 2528,
+      "sha256": "36e07c4c766e18738bc70798228de2eb9156fd5e083381f4b8abb4de97c270be"
+    },
+    "first_certificate_seconds": 360.8020380419912,
+    "certificates": 1,
+    "certificate_file": {
+      "path": "generated/tl1559/certificates/fi1-300-untied.jsonl",
+      "bytes": 5093,
+      "sha256": "b55299d290639041a1f8653824c4eaf9c0a6acdec8e986d8f46a0f02b2c98913"
+    },
+    "planted_text_present": false,
+    "C1_correct": 1022,
+    "C1_pick_sha256": "2c5396079f905fd5fc7e0a934bb304c1265d8a7335f98c057d159627e618b4c6",
+    "best_correct": 1022,
+    "hit": true,
+    "wrong_pick": false,
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tl1559_worker.py",
+        "solve",
+        "generated/tl1559/inputs/fi1-300.txt",
+        "generated/tl1559/inputs/fi1-300.root.json",
+        "generated/tl1559/outputs/fi1-300-untied.json",
+        "795180.8348667079",
+        "793981.634866708",
+        "-"
+      ],
+      "launched_utc": "2026-11-21T14:24:27.751455+00:00",
+      "awake_clock": 793981.634866708,
+      "budget_seconds": 1200,
+      "free_bytes_before": 130252800000,
+      "awake_seconds": 1199.693264,
+      "wall_seconds": 1199.699339,
+      "watchdog": null,
+      "peak_rss_bytes": 2032779264,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 1161.803256,
+      "log": {
+        "path": "generated/tl1559/outputs/fi1-300-untied.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "concurrent_partner": "fi1-300-tied (1559)"
+    },
+    "status": "CAPPED",
+    "miss": null,
+    "residual_positions": [
+      1013,
+      1021,
+      1023,
+      1025,
+      1026
+    ],
+    "certified_equivalent": true,
+    "exact_messages": 9
+  },
+  "fi0-300": {
+    "label": "fi0",
+    "rung": 300,
+    "source": "1559",
+    "receipt": {
+      "path": "results/tieladder_1559_20261121/FI0-300-UNTIED.json",
+      "bytes": 2554,
+      "sha256": "9074b31ab40e0150c6a476be2ab076468654962f40ca0b20d659246b435b9675"
+    },
+    "first_certificate_seconds": 513.19101279194,
+    "certificates": 6,
+    "certificate_file": {
+      "path": "generated/tl1559/certificates/fi0-300-untied.jsonl",
+      "bytes": 30871,
+      "sha256": "76c5d3a24ea8ca5e767e34a0f36f03d47fc306ee835a8e905cc873534ecedafa"
+    },
+    "planted_text_present": false,
+    "C1_correct": 1017,
+    "C1_pick_sha256": "fea4dd952b1cb7759b91d1690dbf7ddfcca4f205f850d17bfed1554ee4b82f26",
+    "best_correct": 1022,
+    "hit": true,
+    "wrong_pick": false,
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tl1559_worker.py",
+        "solve",
+        "generated/tl1559/inputs/fi0-300.txt",
+        "generated/tl1559/inputs/fi0-300.root.json",
+        "generated/tl1559/outputs/fi0-300-untied.json",
+        "796385.295855916",
+        "795186.095855916",
+        "-"
+      ],
+      "launched_utc": "2026-11-21T14:44:32.218714+00:00",
+      "awake_clock": 795186.095855916,
+      "budget_seconds": 1200,
+      "free_bytes_before": 130252800000,
+      "awake_seconds": 1199.687285,
+      "wall_seconds": 1199.693154,
+      "watchdog": null,
+      "peak_rss_bytes": 2364129280,
+      "returncode": 0,
+      "reaped": true,
+      "cpu_seconds": 1134.128703,
+      "log": {
+        "path": "generated/tl1559/outputs/fi0-300-untied.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "concurrent_partner": "fi0-300-tied (1559)"
+    },
+    "status": "CAPPED",
+    "miss": null,
+    "residual_positions": [
+      195,
+      772,
+      776,
+      779,
+      780,
+      781,
+      787,
+      791,
+      793,
+      794
+    ],
+    "certified_equivalent": true,
+    "exact_messages": 9
+  }
+}

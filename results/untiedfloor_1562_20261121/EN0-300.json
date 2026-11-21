@@ -1,0 +1,71 @@
+{
+  "utc": "2026-11-21T15:44:20.259828+00:00",
+  "awake_seconds": 1834.251,
+  "remaining_seconds": 10765.749,
+  "free_bytes": 130252800000,
+  "label": "en0",
+  "engine": "E+P",
+  "status": "TEXT_LIMIT",
+  "timing": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/uf1562_worker.py",
+      "solve",
+      "generated/uf1562/inputs/en0-300.txt",
+      "generated/tl1559/inputs/en0-300.root.json",
+      "generated/uf1562/outputs/en0-300.json",
+      "798762.8976096249",
+      "797563.697609625"
+    ],
+    "launched_utc": "2026-11-21T15:24:09.831790+00:00",
+    "awake_clock": 797563.697609625,
+    "budget_seconds": 1200,
+    "free_bytes_before": 130252800000,
+    "concurrent_partner": "en0-270",
+    "awake_seconds": 463.191228,
+    "peak_rss_bytes": 1818198016,
+    "watchdog": null,
+    "cpu_seconds": 404.23749599999996,
+    "returncode": 0,
+    "reaped": true,
+    "log": {
+      "path": "generated/uf1562/outputs/en0-300.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificates": 400,
+  "messages_replayed": 3600,
+  "first_certificate_seconds": 220.40940654103179,
+  "certificate_file": {
+    "path": "generated/uf1562/certificates/en0-300.jsonl",
+    "bytes": 2048573,
+    "sha256": "b439a8326bc3bd6998d2a7f896347273c039f0c96f29cf4a86f8d70a4b5fe449"
+  },
+  "solver_snapshot": {
+    "path": "generated/uf1562/outputs/en0-300.json",
+    "bytes": 11959883,
+    "sha256": "c1b51d6b211a68f48f10cf7d3b7d34bffe4b55c61c547717bd88998b6442f346"
+  },
+  "readable_pool": 400,
+  "C1_rule": "R2",
+  "C1_pick_sha256": "4edb5e14fe5813c530054cc21d7167e7a436bfba7f9c30657ee84b62fd026177",
+  "best_correct": 1026,
+  "C1_correct": 1026,
+  "evaluable": true,
+  "hit": true,
+  "wrong_pick": false,
+  "shuffle_silent": null,
+  "residual_positions": [
+    911
+  ],
+  "certified_equivalent": true,
+  "exact_messages": 9,
+  "rung": 300,
+  "miss": null,
+  "planted_text_present": false,
+  "source": "1562",
+  "snapshot_present": true,
+  "solver_conflicts": 112179
+}

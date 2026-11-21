@@ -1,0 +1,57 @@
+{
+  "utc": "2026-11-21T16:26:48.116527+00:00",
+  "awake_seconds": 4382.096,
+  "remaining_seconds": 8217.904,
+  "free_bytes": 129843200000,
+  "status": "COMPLETE",
+  "runs": [
+    "en0-270",
+    "en0-300",
+    "en1-270",
+    "en1-300",
+    "fi0-270",
+    "fi0-300",
+    "fi1-270",
+    "fi1-300"
+  ],
+  "verdicts": {
+    "300": {
+      "verdict": "FLOOR-KEEPS",
+      "reads": 3,
+      "observed": 4,
+      "wrong_picks": 0,
+      "misses": {
+        "WALL": [
+          "en1"
+        ],
+        "MUDDLE": [],
+        "UNASSESSED": []
+      },
+      "unrun": []
+    },
+    "270": {
+      "verdict": "FLOOR-STOPS",
+      "reads": 0,
+      "observed": 4,
+      "wrong_picks": 0,
+      "misses": {
+        "WALL": [
+          "en0",
+          "fi1",
+          "fi0",
+          "en1"
+        ],
+        "MUDDLE": [],
+        "UNASSESSED": []
+      },
+      "unrun": []
+    }
+  },
+  "skipped": {
+    "240": "Requires two reads at 270; observed 0",
+    "210": "Requires two reads at 240; observed 0"
+  },
+  "shuffle": 300,
+  "shuffle_silent": true,
+  "proposed_rung": 300
+}
