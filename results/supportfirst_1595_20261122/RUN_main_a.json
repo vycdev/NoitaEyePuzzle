@@ -1,0 +1,143 @@
+{
+  "run": "main_a",
+  "input": {
+    "bytes": 20391,
+    "sha256": "9c4c07749aed7732eb7cbcb62dcdbe9a44daec4bc905ef93e95ff1417159c05c",
+    "path": "NoitaEyePuzzle/generated/fm1577/inputs/W8-en-full.json"
+  },
+  "timing": {
+    "status": "TIME_CAP",
+    "launched": true,
+    "cap_seconds": 1800,
+    "launch_utc": "2026-11-22T06:28:12.498060+00:00",
+    "launch_awake": 851806.144855458,
+    "finish_utc": "2026-11-22T06:58:12.696908+00:00",
+    "launch_resources": {
+      "disk_free_bytes": 141312000000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 247081,
+        "inactive": 764468
+      },
+      "free_plus_inactive_bytes": 16573218816
+    },
+    "elapsed_awake_seconds": 1800.1941945418948,
+    "waited_seconds": 0.00773029203992337,
+    "cpu_seconds": 1505.431032,
+    "peak_rss_bytes": 4430987264,
+    "sampled_rss_bytes": 4418519040,
+    "kernel_rss_bytes": 4430987264,
+    "exit_code": -9,
+    "reaped": true,
+    "watchdog": "TIME_CAP",
+    "raw_status": "SEARCHING",
+    "initial_cnf": {
+      "variables": 285296,
+      "clauses": 5317190,
+      "literals": 15734988
+    },
+    "build_and_root_seconds": 9.120983083033934,
+    "first_certificate_seconds": null,
+    "output": {
+      "path": "generated/sp1595/runs/main_a.json",
+      "bytes": 2403,
+      "sha256": "6cbcf6e1f0486d86dad1441f50bc5f2c8fc43d549bed04fd9d591cc5fb07a0f8"
+    },
+    "log": {
+      "path": "generated/sp1595/runs/main_a.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "prefix_limit": -135,
+  "width": 8,
+  "warm_start": true,
+  "initial_cnf": {
+    "variables": 285296,
+    "clauses": 5317190,
+    "literals": 15734988
+  },
+  "master_cnf": {
+    "variables": 71638,
+    "clauses": 142023,
+    "literals": 330543
+  },
+  "build_and_root_seconds": 9.120983083033934,
+  "warm_summary": {
+    "checker_calls": 20,
+    "blocking_clauses": 20,
+    "witness_blocks": 0,
+    "master_seconds": 0.5872603728203103,
+    "checker_seconds": 6.234817291144282,
+    "wrong_support_refutations": 20,
+    "median_wrong_support_seconds": 0.0026673745014704764,
+    "median_wrong_support_cpu_seconds": 0.0022845000000000226,
+    "median_core_size": 6.0,
+    "master_sat": {
+      "restarts": 0,
+      "conflicts": 1022,
+      "decisions": 633479,
+      "propagations": 1485159
+    },
+    "checker_sat": {
+      "restarts": 0,
+      "conflicts": 3,
+      "decisions": 0,
+      "propagations": 240433
+    }
+  },
+  "warm_elapsed": 17.311178832896985,
+  "refined_master_cnf": {
+    "variables": 267003,
+    "clauses": 7845050,
+    "literals": 23046356
+  },
+  "refine_build_seconds": 16.011596249998547,
+  "checker_calls": 20,
+  "blocking_clauses": 20,
+  "witness_blocks": 0,
+  "master_seconds": 1762.7688337067375,
+  "checker_seconds": 6.234817291144282,
+  "wrong_support_refutations": 20,
+  "median_wrong_support_seconds": 0.0026673745014704764,
+  "median_wrong_support_cpu_seconds": 0.0022845000000000226,
+  "median_core_size": 6.0,
+  "master_sat": {
+    "restarts": 86720,
+    "conflicts": 1234349,
+    "decisions": 19403369,
+    "propagations": 2776895407
+  },
+  "checker_sat": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 0,
+    "propagations": 240433
+  },
+  "status": "TIME_CAP",
+  "elapsed": 1795.505508332979,
+  "clauses_per_minute": 0.6683354600867414,
+  "clauses_per_solve_minute": 0.6783479498886783,
+  "first_20_refutation_seconds": [
+    6.162649875041097,
+    0.021662500104866922,
+    0.0051774580497294664,
+    0.0026176669634878635,
+    0.00263291597366333,
+    0.004377249977551401,
+    0.0050044170347973704,
+    0.002630457980558276,
+    0.004419417004100978,
+    0.003153666970320046,
+    0.0028733749641105533,
+    0.001135875005275011,
+    0.001400125096552074,
+    0.0024957499699667096,
+    0.0027018330292776227,
+    0.001570040942169726,
+    0.0015455420361831784,
+    0.0014704579953104258,
+    0.0019410829991102219,
+    0.003357584006153047
+  ]
+}
