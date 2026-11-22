@@ -115,36 +115,59 @@ def grade_control(sealed):
 
 
 def grade_stage(name, tags, cases):
-    begin(name + "_GRADE")
+    begin(name + ("_GRADE_RETRY" if (OUT / (name + "_GRADE_START.json")).exists() else "_GRADE"))
     seals = {tag: pin(OUT / f"{tag}_SEALED.json") for tag in tags}
-    checkpoint(name + "_SEAL", status="SEALED", plants=seals)
+    seal = OUT / f"{name}_SEAL.json"
+    if seal.exists():
+        assert read(seal)["plants"] == seals
+    else:
+        checkpoint(name + "_SEAL", status="SEALED", plants=seals)
     rows = {tag: grade_plant(read(verify(spec)), cases[tag]["answer"]) for tag, spec in seals.items()}
     return checkpoint(name + "_GRADE", status="GRADED", plants=rows,
-                      qualifying=sum(row["qualified"] for row in rows))
+                      qualifying=sum(row["qualified"] for row in rows.values()))
 
 
-def panel():
+def audit_freeze(frozen):
+    amendment_file = OUT / "CONTROLLER_CORRECTION.json"
+    amendment = read(amendment_file) if amendment_file.exists() else None
+    for spec in frozen["files"]:
+        if amendment and spec == amendment["original"]:
+            assert amendment["replacement"]["path"] == spec["path"]
+            verify(amendment["replacement"])
+        else:
+            verify(spec)
+
+
+def panel(resume=False):
     assert read(OUT / "TINY.json")["status"] == "PASS"
-    begin("FREEZE")
-    frozen = freeze()
+    assert not (OUT / "RESULT.json").exists()
+    if resume:
+        assert (OUT / "W4_FI0_SEALED.json").exists() and not (OUT / "PILOTS_START.json").exists()
+        frozen = read(OUT / "FREEZE.json")
+    else:
+        begin("FREEZE")
+        frozen = freeze()
     frozen_spec = pin(OUT / "FREEZE.json")
-    begin("INPUTS", required=120)
-    run, result = timed("generate", 120, "wf1635_inputs.py", verify(frozen_spec))
-    assert run["status"] == "PASS"
-    cases = result["cases"]
-    checkpoint("INPUTS", **result, freeze=frozen_spec)
+    if not resume:
+        begin("INPUTS", required=120)
+        run, result = timed("generate", 120, "wf1635_inputs.py", verify(frozen_spec))
+        assert run["status"] == "PASS"
+        checkpoint("INPUTS", **result, freeze=frozen_spec)
+    inputs = read(OUT / "INPUTS.json")
+    assert inputs["freeze"] == frozen_spec and inputs["status"] == "PASS"
+    cases = inputs["cases"]
     assert len({row["plant"]["sha256"] for row in cases.values()}) == len(CASES)
-    begin("W4_PREFLIGHT", required=PREFIX_BUDGET+ENDING_BUDGET)
     archive = preflight_inputs()
-    search_case("W4_FI0", archive, 4, archive["language"])
+    if not resume:
+        begin("W4_PREFLIGHT", required=PREFIX_BUDGET+ENDING_BUDGET)
+        search_case("W4_FI0", archive, 4, archive["language"])
     w4 = grade_stage("W4", ("W4_FI0",), {"W4_FI0": archive})
     if not w4["qualifying"]:
         finish("W4_PREFLIGHT_FAILED", {}, {}, w4, None)
         return
 
     begin("PILOTS", required=len(PILOTS)*(PREFIX_BUDGET+ENDING_BUDGET))
-    for spec in frozen["files"]:
-        verify(spec)
+    audit_freeze(frozen)
     verify(frozen_spec)
     for tag in PILOTS:
         search_case(tag, cases[tag], 5, tag[:2].lower())
@@ -190,5 +213,5 @@ def finish(status, plants, controls, w4, pilots):
 
 if __name__ == "__main__":
     setup()
-    assert sys.argv[1:] == []
-    panel()
+    assert sys.argv[1:] in ([], ["resume-w4-seal"])
+    panel(resume=bool(sys.argv[1:]))

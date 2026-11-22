@@ -1,0 +1,120 @@
+{
+  "files": [
+    {
+      "path": "generated/wf1635/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "generated/wf1635/answers/EN0.json",
+      "bytes": 18132,
+      "sha256": "8a6e4a8d8c746d9340736d5cdbe189ef31493152aa3748c8f75cb0677e44b66a"
+    },
+    {
+      "path": "generated/wf1635/answers/EN1.json",
+      "bytes": 18156,
+      "sha256": "97efd2ec8f8586fd17a351e883fa0f3183fba4b2d0d6dc356b6c87a909e353b3"
+    },
+    {
+      "path": "generated/wf1635/answers/FI0.json",
+      "bytes": 18187,
+      "sha256": "eb8f10ee08ca1aa101acba87084efcf5134845be52cfb3db448b1b6f5438023e"
+    },
+    {
+      "path": "generated/wf1635/answers/FI1.json",
+      "bytes": 18216,
+      "sha256": "9800629964e9d8888b16512e31f5170ead9946f9ad8c37fcd082a066d0e5f517"
+    },
+    {
+      "path": "generated/wf1635/outputs/FI0-prefix.json",
+      "bytes": 22055,
+      "sha256": "590c27f0a367866b5a9412cd0514502dce60d5a41f33043634453b0d1de1615a"
+    },
+    {
+      "path": "generated/wf1635/outputs/FI0-selected.json",
+      "bytes": 22044,
+      "sha256": "7dcacfeef20e7681fd8e4690aec694ccd20aa108921be9a1c8f61cce84f0b200"
+    },
+    {
+      "path": "generated/wf1635/outputs/W4_FI0-prefix.json",
+      "bytes": 22081,
+      "sha256": "6efcc011e6d2f4f4759ab1d9b3282cba68226182046def1e9d309216f1a2b5e1"
+    },
+    {
+      "path": "generated/wf1635/outputs/W4_FI0-selected.json",
+      "bytes": 22066,
+      "sha256": "e8b432ec3f0aeb7ca5f1a9d8ba13ca28c6bec7ec67663c7c39b845871be74122"
+    },
+    {
+      "path": "generated/wf1635/packets/EN0-prefix.json",
+      "bytes": 19043,
+      "sha256": "9d7fb08de04af2b8c528d8c19d7415fe82fe4e0e60683e9a4cf1da45a9044158"
+    },
+    {
+      "path": "generated/wf1635/packets/EN0-shuffle.json",
+      "bytes": 20499,
+      "sha256": "5764b54252f356b56864381f0424e6179778c4937f030fb7e95081da9b24be42"
+    },
+    {
+      "path": "generated/wf1635/packets/EN0.json",
+      "bytes": 20499,
+      "sha256": "b906b545a25428d6b806c5b86b5bf64be50145d9d0c942441ac451f68558fea1"
+    },
+    {
+      "path": "generated/wf1635/packets/EN1-prefix.json",
+      "bytes": 19038,
+      "sha256": "2518d347e8853c727bb5cb2313c0ff71d3617176a6966c979e6e1bfc31b5d574"
+    },
+    {
+      "path": "generated/wf1635/packets/EN1-shuffle.json",
+      "bytes": 20491,
+      "sha256": "d189ce94de513fafa5d410c943417b8da1391bb9071bde439c2209e0413cd02b"
+    },
+    {
+      "path": "generated/wf1635/packets/EN1.json",
+      "bytes": 20491,
+      "sha256": "3d5f66fda759092722512b607c06e116df8a6da9ca935c2aa9f24ea6bc019ae5"
+    },
+    {
+      "path": "generated/wf1635/packets/FI0-prefix.json",
+      "bytes": 19109,
+      "sha256": "46a9068faf24ff6c2c17b5e176c633e026981bd63ad2832df8dc21ac9e32d4e0"
+    },
+    {
+      "path": "generated/wf1635/packets/FI0-shuffle.json",
+      "bytes": 20561,
+      "sha256": "53869a5e78b0f2353ac0ccb32a9b410ba201b42b5b59f68ee936852fd9cdfc75"
+    },
+    {
+      "path": "generated/wf1635/packets/FI0.json",
+      "bytes": 20561,
+      "sha256": "3a2474aec0febd6352d442a850adc28a0a9cc1f0e19d7d1d622afa8d5cb39c00"
+    },
+    {
+      "path": "generated/wf1635/packets/FI1-prefix.json",
+      "bytes": 19169,
+      "sha256": "3bfb3a364766bca8c0f6e03a8ff3bdcdced83a2c26ccd3a70598a07d18d4d063"
+    },
+    {
+      "path": "generated/wf1635/packets/FI1-shuffle.json",
+      "bytes": 20613,
+      "sha256": "d896a36f96388b5dcedcecd98f4fb6559bca844e59cd57c4ef830f1e8c899c4b"
+    },
+    {
+      "path": "generated/wf1635/packets/FI1.json",
+      "bytes": 20613,
+      "sha256": "49b3dbe27441fc185d29861320c7b2fcb6878e977a850fd25027bca3f3efede3"
+    }
+  ],
+  "bytes_before_cleanup": 537031,
+  "bytes_removed": 135393,
+  "files_removed": 32,
+  "bytes_retained": 401638,
+  "purpose": {
+    "packets/*": "Exact 960-letter replay and optional recrop of planted inputs at 899",
+    "answers/*": "Independent equivalence grading and creation of a new 899 mask",
+    "outputs/*-prefix.json": "Replay of recovered prefix keys",
+    "outputs/*-selected.json": "Independent replay of C1 selections",
+    ".gitignore": "Exclude local test artifacts from Git"
+  }
+}

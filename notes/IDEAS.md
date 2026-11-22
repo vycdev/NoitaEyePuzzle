@@ -1,3 +1,20 @@
+## Daily summary — November 22, 2026 UTC, step 1635
+
+We tested whether the solver could recover practice endings when each letter could rearrange up to five cards.
+We supplied 960 of the 1,027 letters in each test.
+One Finnish attempt recovered readable text with just one difference, and its key reproduced all nine encoded messages.
+The other three attempts and all four shuffled checks reached their time limits.
+The next test should give the solver all the practice letters while keeping the card names hidden.
+
+## Step 1635 · WIDTHFIVE960
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1635-W5-EXACT | Allow every row to move as many as five cards after the advance. Compare projected keys and endings with direct physical enumeration, then independently replay full packets. | PASS for exactness. 84 width-four and eight width-five tiny cases agreed. The six-card checks rejected all 265 six-site rows for each of three letters. All four plants exercised both five-site cycle shapes and replayed all 36 messages. The width-four archive returned 1,022/1,027 with nine exact re-encryptions. |
+| 1635-W5-960 | Use 29 cards, supplied floor readers, 960 supplied letters, hidden glyph names and legal move width five. Run four plants at 900 seconds per prefix and 300 per ending and run four exact-crop shuffles at the same ending budget. | UNCLEAR for broader recovery. The powered pilot was 1/2 and the full panel was 1/4. FI0 recovered readable Finnish at 1,026/1,027 with one certified residual, nine exact re-encryptions and 18 exercised five-site rows. All four shuffles capped with zero legal endings, zero completed silence and zero readable selections. The 899-letter comparison was unwarranted. Opened practice earns zero gate credit. [Report](WIDTHFIVE960_20261122.md) |
+
+<!-- End step 1635 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1631
 
 We reproduced the saved Finnish reading with all 1,027 letters correct when 899 were supplied.
@@ -14,6 +31,31 @@ The false selections stopped the timed comparison, and the next test should chec
 | 1631-W4-ARCHIVE840 | Replay the 899-letter positive and apply the locked rule to the archived 840-letter Finnish witness. | PASS for replay. C1 selected 1,027/1,027 at 899. At 840, C1 abstained and the fallback selected 1,007/1,027 with nine exact re-encryptions and all 20 differences verified in message 8. The failed practice gate left the planned 900/90-second panel and all four timed shuffles unrun. Sealed frontier 899. [Receipts](../results/robustending840_1631_20261122/ARCHIVE_840.json) |
 
 <!-- End step 1631 ledger rows -->
+
+<!-- Folded step1632_IDEAS_ROWS.md -->
+## Step 1632 · REPEATWORD960
+
+Both searches recovered every letter of the Finnish practice messages and reproduced all nine encoded messages exactly. Both English searches ran out of time before finding a key, so the shuffled English ending went untested.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1632-W4-REPEATWORD-CHECK | Repeated letter blocks at distinct deck histories can share exact slot transport while retaining local glyphs. Test all complete projected tiny key sets and a faulty second history. | PASS. Ten projected sets and 89 keys agreed across stock, reuse and independent physical enumeration. The second-history fault was rejected, the planted transport survived and both supplied keys replayed their exact crops. EN0 selected 16 blocks at 50 occurrences with 311,461 clauses, 4.21% of stock. |
+| 1632-W4-REPEATWORD-FI | A shared-word prefix on the opened 29-card W4 family-F FI1 crop preserves a qualifying ending with 960 known letters and supplied readers. Give each prefix 240 seconds and each ending 30 seconds. | PASS. Two C1 picks at 1,027/1,027 and nine exact re-encryptions each. Stock and reuse took 182.054 and 217.191 prefix awake seconds. |
+| 1632-W4-REPEATWORD-EN | Apply the frozen repeat encoding to EN0 with supplied stride-01 readers and 960 known letters. Give each prefix 540 seconds including construction and reserve 45 seconds per ending. | UNCLEAR. Both caps left zero keys and zero selected reads. Ending and matched shuffle stayed undispatched. 534.917 stock and 536.457 reuse prefix CPU seconds. Opened practice earns zero recovery-gate credit. |
+
+[Report](REPEATWORD960_20261122.md)
+
+<!-- Folded step1634_IDEAS_ROWS.md -->
+## Step 1634
+
+Linking deck changes raised the minimum number of hidden differences in a constructed window and nine unrestricted practice windows. The Finnish pilot could reach only two wins against the required three, so confirmation and public access stayed closed and no readable Eye text appeared.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+|---|---|---|---|
+| 1634-FORK-LINK | Consecutive equal-letter runs must admit relative glyph maps differing in at most eight images per intervening unequal update. | Exhaustive replay agreed on 1,920 schedules and 60 minima. The physical check covered 240 known-key pairs. A 16-emission witness raised the certified minimum from 2 to 3. | UNCLEAR for transfer. The linked constraint is necessary under the width-four premises. |
+| 1634-FORK-PILOT | Unrestricted paired decks should have a larger five-window linked increment in at least 3/4 pairs in each language. | All 40 W4 truths and 40 uncapped FREE truths passed. Of 80 minima, 76 were certified, with 9 increases and 4 capped windows. Strict FREE wins were 2/2 scored English and 1/3 scored Finnish, with a Finnish maximum of 2/4. | NOTHING for the frozen handoff. Confirmation and the public read stayed closed. |
+
+[Report](LINKEDFORK83_20261122.md)
 
 <!-- Folded step1633_IDEAS_ROWS.md -->
 ## Step 1633

@@ -1,0 +1,76 @@
+{
+  "utc": "2026-11-22T21:37:49.063383+00:00",
+  "elapsed_awake_s": 2053.052,
+  "remaining_awake_s": 12346.948,
+  "status": "SEALED",
+  "width": 5,
+  "packet": {
+    "path": "generated/wf1635/packets/FI0.json",
+    "bytes": 20561,
+    "sha256": "3a2474aec0febd6352d442a850adc28a0a9cc1f0e19d7d1d622afa8d5cb39c00"
+  },
+  "prefix": {
+    "status": "SAT",
+    "seconds": 267.906,
+    "cpu_seconds": 264.213,
+    "peak_rss_bytes": 3717283840,
+    "output": {
+      "path": "generated/wf1635/outputs/FI0-prefix.json",
+      "bytes": 22055,
+      "sha256": "590c27f0a367866b5a9412cd0514502dce60d5a41f33043634453b0d1de1615a"
+    },
+    "build_seconds": 31.38157270802185,
+    "initial_cnf": {
+      "variables": 235769,
+      "clauses": 7318710,
+      "literals": 21526286
+    },
+    "current_cnf": {
+      "variables": 235769,
+      "clauses": 7318710,
+      "literals": 21526286
+    },
+    "sat": {
+      "restarts": 9389,
+      "conflicts": 98891,
+      "decisions": 425626,
+      "propagations": 338961556
+    },
+    "first_candidate_seconds": 264.2931022499688
+  },
+  "prefix_hint": {
+    "path": "generated/wf1635/outputs/FI0-prefix.json",
+    "bytes": 22055,
+    "sha256": "590c27f0a367866b5a9412cd0514502dce60d5a41f33043634453b0d1de1615a"
+  },
+  "shared_prefix": false,
+  "ending": {
+    "status": "C1_PICK",
+    "seconds": 3.198,
+    "cpu_seconds": 2.819,
+    "peak_rss_bytes": 75235328,
+    "output": {
+      "path": "generated/wf1635/outputs/FI0-ending.json",
+      "bytes": 44493,
+      "sha256": "5875a1c4d74f4ba8b450c4c9fb1da6025336ced27a2221b4561310a74b97e9f6"
+    },
+    "endings_found": 1,
+    "seed_legal": true,
+    "rule": "R2",
+    "exhausted": false,
+    "pool": [
+      {
+        "rank": 1,
+        "text_sha256": "89f7a4036291a903b15e0fe98f22d5b10c060ca49346291b3ea3cedea1573908",
+        "old4": -1.9900566039072813,
+        "S": -2.0258692334820125,
+        "worst": -2.621839112682573
+      }
+    ]
+  },
+  "selection": {
+    "path": "generated/wf1635/outputs/FI0-selected.json",
+    "bytes": 22044,
+    "sha256": "7dcacfeef20e7681fd8e4690aec694ccd20aa108921be9a1c8f61cce84f0b200"
+  }
+}
