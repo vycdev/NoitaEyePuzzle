@@ -1,0 +1,160 @@
+{
+  "utc": "2026-11-22T08:30:15.701145+00:00",
+  "clock_awake": 859129.322070291,
+  "elapsed_awake_s": 41.701,
+  "remaining_awake_s": 14358.299,
+  "status": "PASS",
+  "plans": {
+    "1593": {
+      "path": "results/steerfour29_1593_20261122/PLAN.md",
+      "bytes": 5234,
+      "sha256": "98e653cdfef6a3fe8f5279584872254d5187de00e88b9264d6e9f0168188a8d5"
+    },
+    "1581": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/w4gatepack_1581_20261122/PLAN.md",
+      "bytes": 7960,
+      "sha256": "bb27334fd559d7e43026cbe6b90ee9aac3a32bd09fac85577f277fc162fc5707"
+    },
+    "1599": {
+      "path": "results/w4gate960_1599_20261122/PLAN.md",
+      "bytes": 3192,
+      "sha256": "0920bd80d7916ea67b6d72858cd861b0133e02b75960336e3cbaa0361dd2788b"
+    }
+  },
+  "packets": {
+    "W4-29-EN0-floor": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/packets/W4-29-EN0-floor.json",
+      "bytes": 14403,
+      "sha256": "40177960a8eac77cddd8ee619bb9bb74b296570a33d8683ccad462e7baa16b53"
+    },
+    "W4-29-EN0-floor-shuffle": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/packets/W4-29-EN0-floor-shuffle.json",
+      "bytes": 14413,
+      "sha256": "02787bf85b27f55d2505c7001d28bab3277cb521ec299b1ce33631a96f5f6a6e"
+    },
+    "W4-29-FI0-floor": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/packets/W4-29-FI0-floor.json",
+      "bytes": 14649,
+      "sha256": "5b3e751397cf69783a4d7684ea3fd705de23cc548499fdda182fb91628dbd74a"
+    },
+    "W4-29-FI0-floor-shuffle": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/packets/W4-29-FI0-floor-shuffle.json",
+      "bytes": 14659,
+      "sha256": "5c0a10fee5eb7a3cd64608da73e68e47b2b03213018a96bbd4057c5847a1dc6e"
+    },
+    "W4-29-EN1-floor": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/packets/W4-29-EN1-floor.json",
+      "bytes": 14388,
+      "sha256": "a0537467b0fa56f63740a6d1fc1dd45bad94d6831878c6e406d0037dc736cac6"
+    },
+    "W4-29-EN1-floor-shuffle": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/packets/W4-29-EN1-floor-shuffle.json",
+      "bytes": 14397,
+      "sha256": "1ee63e2533787366dfaced9b533eee99d565c8fb2551592b1b466e815175455c"
+    },
+    "W4-29-FI1-floor": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/packets/W4-29-FI1-floor.json",
+      "bytes": 13798,
+      "sha256": "0d2872142cb8bb294ba67fc9b203d939bf63596d6416466e4e4bc9a26d3559e1"
+    },
+    "W4-29-FI1-floor-shuffle": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/packets/W4-29-FI1-floor-shuffle.json",
+      "bytes": 13808,
+      "sha256": "2fede10dc68354f959dfcc57fdfdc784b4194b7181d7c2bd8b26b4f91911b986"
+    }
+  },
+  "grader": {
+    "path": "scripts/gp1581_grade.py",
+    "bytes": 13313,
+    "sha256": "f020eb716f981e27a43ae4d78f26a5cfe1dea37f670ca5f1f903057fdbdb5e0d"
+  },
+  "toy": {
+    "cards": 5,
+    "all_legal_keys_enumerated": 693120,
+    "legal_keys_matching": 1758,
+    "text_queries": 64,
+    "results": {
+      "UNSAT": 54,
+      "SAT": 10
+    },
+    "equivalent_residuals": 30,
+    "rejected_non_equivalent_residual": {
+      "body": 0,
+      "position": 0,
+      "status": "UNSAT"
+    },
+    "exact_plant": {
+      "correct": 6,
+      "characters": 6,
+      "threshold": 6,
+      "legal_key": true,
+      "exact_messages": 2,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    },
+    "null_status_cases": 3
+  },
+  "toy_invocation": "gp1581_grade.toy in scoped preflight instead of full cohort Stage 2 wrapper",
+  "retained_replay": {
+    "packet": {
+      "path": "generated/sf1593/inputs/dev-en-960.json",
+      "bytes": 20556,
+      "sha256": "446275f5ad90e7ad0449f0a688a0455744d36ebf71c6f83cdda9a9868840d40e"
+    },
+    "key": {
+      "path": "generated/sf1593/outputs/dev-en-960-steer-en-pick.json",
+      "bytes": 18170,
+      "sha256": "daa3894324e5239e2e44e708037d3e04f962f027ce23bd584ad5895ed4d37e87"
+    },
+    "legal": true,
+    "exact_messages": 9,
+    "exact": true
+  },
+  "packet_copies": {
+    "W4-29-EN0-floor": {
+      "path": "generated/sg1599/W4-29-EN0-floor.json",
+      "bytes": 14403,
+      "sha256": "40177960a8eac77cddd8ee619bb9bb74b296570a33d8683ccad462e7baa16b53"
+    },
+    "W4-29-EN0-floor-shuffle": {
+      "path": "generated/sg1599/W4-29-EN0-floor-shuffle.json",
+      "bytes": 14413,
+      "sha256": "02787bf85b27f55d2505c7001d28bab3277cb521ec299b1ce33631a96f5f6a6e"
+    },
+    "W4-29-FI0-floor": {
+      "path": "generated/sg1599/W4-29-FI0-floor.json",
+      "bytes": 14649,
+      "sha256": "5b3e751397cf69783a4d7684ea3fd705de23cc548499fdda182fb91628dbd74a"
+    },
+    "W4-29-FI0-floor-shuffle": {
+      "path": "generated/sg1599/W4-29-FI0-floor-shuffle.json",
+      "bytes": 14659,
+      "sha256": "5c0a10fee5eb7a3cd64608da73e68e47b2b03213018a96bbd4057c5847a1dc6e"
+    },
+    "W4-29-EN1-floor": {
+      "path": "generated/sg1599/W4-29-EN1-floor.json",
+      "bytes": 14388,
+      "sha256": "a0537467b0fa56f63740a6d1fc1dd45bad94d6831878c6e406d0037dc736cac6"
+    },
+    "W4-29-EN1-floor-shuffle": {
+      "path": "generated/sg1599/W4-29-EN1-floor-shuffle.json",
+      "bytes": 14397,
+      "sha256": "1ee63e2533787366dfaced9b533eee99d565c8fb2551592b1b466e815175455c"
+    },
+    "W4-29-FI1-floor": {
+      "path": "generated/sg1599/W4-29-FI1-floor.json",
+      "bytes": 13798,
+      "sha256": "0d2872142cb8bb294ba67fc9b203d939bf63596d6416466e4e4bc9a26d3559e1"
+    },
+    "W4-29-FI1-floor-shuffle": {
+      "path": "generated/sg1599/W4-29-FI1-floor-shuffle.json",
+      "bytes": 13808,
+      "sha256": "2fede10dc68354f959dfcc57fdfdc784b4194b7181d7c2bd8b26b4f91911b986"
+    }
+  }
+}
