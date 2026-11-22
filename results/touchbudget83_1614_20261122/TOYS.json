@@ -1,0 +1,1079 @@
+{
+  "awake_seconds": 310.816674,
+  "branch_example": [
+    {
+      "glyph": 0,
+      "lower": {
+        "branch": 0,
+        "children": [
+          {
+            "pack": [
+              2
+            ]
+          },
+          {
+            "pack": [
+              1
+            ]
+          }
+        ]
+      },
+      "paths": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness": [
+        1,
+        2
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "bound": 0,
+      "branch_nodes": 0,
+      "ciphertext": [
+        [
+          0,
+          3,
+          0,
+          1,
+          0
+        ]
+      ],
+      "contributing_literals": 0,
+      "distinct_edges": 0,
+      "glyphs": 0,
+      "letters": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "multi_touch_glyphs": 0,
+      "name": "1611 line",
+      "pairs": [],
+      "proof": [],
+      "proof_nodes": 0,
+      "pulls": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      ],
+      "readers": [
+        0,
+        2
+      ],
+      "reduced_paths": 0,
+      "reset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "search_nodes": 0,
+      "strict_fork_paths": 0,
+      "triples_checked": 1,
+      "true_clauses_checked": 1,
+      "true_contributing_touches": 0,
+      "true_mask": [
+        [
+          1,
+          []
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          4,
+          []
+        ],
+        [
+          5,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "true_total_touches": 18
+    },
+    {
+      "bound": 3,
+      "branch_nodes": 0,
+      "ciphertext": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      ],
+      "contributing_literals": 9,
+      "distinct_edges": 5,
+      "glyphs": 3,
+      "letters": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "multi_touch_glyphs": 0,
+      "name": "1612 fork",
+      "pairs": [
+        {
+          "edges": [
+            6
+          ],
+          "glyph": 1,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 1,
+              "node": 1
+            },
+            {
+              "body": 1,
+              "depth": 2,
+              "node": 6
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            2,
+            6,
+            7
+          ],
+          "glyph": 2,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 2,
+              "node": 2
+            },
+            {
+              "body": 1,
+              "depth": 3,
+              "node": 7
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 3,
+              "node": 3
+            },
+            {
+              "body": 1,
+              "depth": 4,
+              "node": 8
+            }
+          ],
+          "subsumed_by_pair": false
+        }
+      ],
+      "proof": [
+        {
+          "glyph": 1,
+          "lower": {
+            "pack": [
+              0
+            ]
+          },
+          "paths": [
+            [
+              6
+            ]
+          ],
+          "witness": [
+            6
+          ]
+        },
+        {
+          "glyph": 2,
+          "lower": {
+            "pack": [
+              0
+            ]
+          },
+          "paths": [
+            [
+              2,
+              6,
+              7
+            ]
+          ],
+          "witness": [
+            2
+          ]
+        },
+        {
+          "glyph": 3,
+          "lower": {
+            "pack": [
+              0
+            ]
+          },
+          "paths": [
+            [
+              2,
+              3,
+              6,
+              7,
+              8
+            ]
+          ],
+          "witness": [
+            2
+          ]
+        }
+      ],
+      "proof_nodes": 3,
+      "pulls": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5
+        ]
+      ],
+      "readers": [
+        0,
+        3
+      ],
+      "reduced_paths": 3,
+      "reset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "search_nodes": 6,
+      "strict_fork_paths": 2,
+      "triples_checked": 0,
+      "true_clauses_checked": 3,
+      "true_contributing_touches": 3,
+      "true_mask": [
+        [
+          1,
+          []
+        ],
+        [
+          2,
+          []
+        ],
+        [
+          3,
+          []
+        ],
+        [
+          4,
+          []
+        ],
+        [
+          5,
+          []
+        ],
+        [
+          6,
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          7,
+          []
+        ],
+        [
+          8,
+          []
+        ],
+        [
+          9,
+          []
+        ]
+      ],
+      "true_total_touches": 5
+    },
+    {
+      "bound": 7,
+      "branch_nodes": 0,
+      "ciphertext": [
+        [
+          3,
+          1,
+          3,
+          1,
+          3,
+          1,
+          3,
+          1,
+          3
+        ]
+      ],
+      "contributing_literals": 14,
+      "distinct_edges": 8,
+      "glyphs": 2,
+      "letters": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "multi_touch_glyphs": 2,
+      "name": "mixed glyph and repeated obligations",
+      "pairs": [
+        {
+          "edges": [
+            2,
+            3
+          ],
+          "glyph": 1,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 1,
+              "node": 1
+            },
+            {
+              "body": 0,
+              "depth": 3,
+              "node": 3
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "glyph": 1,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 1,
+              "node": 1
+            },
+            {
+              "body": 0,
+              "depth": 5,
+              "node": 5
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            4,
+            5
+          ],
+          "glyph": 1,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 3,
+              "node": 3
+            },
+            {
+              "body": 0,
+              "depth": 5,
+              "node": 5
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "glyph": 1,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 3,
+              "node": 3
+            },
+            {
+              "body": 0,
+              "depth": 7,
+              "node": 7
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            6,
+            7
+          ],
+          "glyph": 1,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 5,
+              "node": 5
+            },
+            {
+              "body": 0,
+              "depth": 7,
+              "node": 7
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            1,
+            2
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 0,
+              "node": 0
+            },
+            {
+              "body": 0,
+              "depth": 2,
+              "node": 2
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 0,
+              "node": 0
+            },
+            {
+              "body": 0,
+              "depth": 4,
+              "node": 4
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 0,
+              "node": 0
+            },
+            {
+              "body": 0,
+              "depth": 8,
+              "node": 8
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            3,
+            4
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 2,
+              "node": 2
+            },
+            {
+              "body": 0,
+              "depth": 4,
+              "node": 4
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 2,
+              "node": 2
+            },
+            {
+              "body": 0,
+              "depth": 6,
+              "node": 6
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            5,
+            6
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 4,
+              "node": 4
+            },
+            {
+              "body": 0,
+              "depth": 6,
+              "node": 6
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 4,
+              "node": 4
+            },
+            {
+              "body": 0,
+              "depth": 8,
+              "node": 8
+            }
+          ],
+          "subsumed_by_pair": false
+        },
+        {
+          "edges": [
+            7,
+            8
+          ],
+          "glyph": 3,
+          "observations": [
+            {
+              "body": 0,
+              "depth": 6,
+              "node": 6
+            },
+            {
+              "body": 0,
+              "depth": 8,
+              "node": 8
+            }
+          ],
+          "subsumed_by_pair": false
+        }
+      ],
+      "proof": [
+        {
+          "glyph": 1,
+          "lower": {
+            "pack": [
+              0,
+              1,
+              2
+            ]
+          },
+          "paths": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "witness": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "glyph": 3,
+          "lower": {
+            "pack": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "paths": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "witness": [
+            1,
+            3,
+            5,
+            7
+          ]
+        }
+      ],
+      "proof_nodes": 2,
+      "pulls": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      ],
+      "readers": [
+        0,
+        3
+      ],
+      "reduced_paths": 7,
+      "reset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "search_nodes": 9,
+      "strict_fork_paths": 0,
+      "triples_checked": 0,
+      "true_clauses_checked": 13,
+      "true_contributing_touches": 14,
+      "true_mask": [
+        [
+          1,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          6,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          7,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          8,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          9,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "true_total_touches": 54
+    },
+    {
+      "bound": 0,
+      "branch_nodes": 0,
+      "ciphertext": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        [
+          0,
+          4,
+          2,
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "contributing_literals": 0,
+      "distinct_edges": 0,
+      "glyphs": 0,
+      "letters": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "multi_touch_glyphs": 0,
+      "name": "empty pure fork",
+      "pairs": [],
+      "proof": [],
+      "proof_nodes": 0,
+      "pulls": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ]
+      ],
+      "readers": [
+        0,
+        3
+      ],
+      "reduced_paths": 0,
+      "reset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "search_nodes": 0,
+      "strict_fork_paths": 0,
+      "triples_checked": 0,
+      "true_clauses_checked": 0,
+      "true_contributing_touches": 0,
+      "true_mask": [
+        [
+          1,
+          []
+        ],
+        [
+          2,
+          []
+        ],
+        [
+          3,
+          []
+        ],
+        [
+          4,
+          []
+        ],
+        [
+          5,
+          []
+        ],
+        [
+          6,
+          []
+        ],
+        [
+          7,
+          []
+        ],
+        [
+          8,
+          []
+        ],
+        [
+          9,
+          []
+        ],
+        [
+          10,
+          []
+        ],
+        [
+          11,
+          []
+        ],
+        [
+          12,
+          []
+        ],
+        [
+          13,
+          []
+        ]
+      ],
+      "true_total_touches": 0
+    }
+  ],
+  "exhaustive": {
+    "candidate_masks_per_family": 16,
+    "families": 32768,
+    "minima": {
+      "0": 1,
+      "1": 941,
+      "2": 14386,
+      "3": 15392,
+      "4": 2048
+    }
+  },
+  "free_bytes": 136396800000,
+  "stage_cpu_seconds": 3.2033270000000003,
+  "start": {
+    "awake_seconds": 307.532651,
+    "free_bytes": 136396800000,
+    "utc": "2026-11-22T15:53:22.533635+00:00"
+  },
+  "status": "PASS",
+  "tamper_rejections": 4,
+  "utc": "2026-11-22T15:53:25.817958+00:00"
+}
