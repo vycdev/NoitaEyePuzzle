@@ -114,7 +114,7 @@ def next_step(result, plain=False):
         return "Freeze a fresh four-root practice panel to test whether the 960-letter result replicates."
     if plain:
         return "The next test will check which missing letters the puzzle rules determine on their own."
-    return "Measure which of the 67 withheld positions the W4 rules force on each unsuccessful root."
+    return "Freeze a blocked-letter audit of the 67 withheld positions on each unsuccessful root."
 
 
 def report(result, retained):
@@ -131,7 +131,7 @@ def report(result, retained):
                         grades={cell: pin(OUT / f"GRADE_{cell}.json") for cell in grades})
     lines = [f"# W4GATE960B · November 22, 2026 · Step 1601\n",
              f"**{verdict}.** {readable} {len(result['passing'])} of four roots qualified and "
-             f"{result['silent']} of four shuffled controls were silent. {exact} root texts were exact.\n",
+             f"{result['silent']} of four shuffled controls were silent. Exact recoveries totaled {exact}.\n",
              case_table(result) + "\n",
              "Phase B used the frozen 52-second restart batches and original C1 chooser. A dash in the "
              "correct-letter column means no selected root output was available to score. The two time columns "

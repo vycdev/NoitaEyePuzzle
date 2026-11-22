@@ -1,3 +1,20 @@
+## Daily summary — November 22, 2026, step 1601
+
+We gave the puzzle solver 960 of the 1,027 letters in each of four practice cases.
+Each shuffled comparison received the same letters as its matching practice case.
+Two of the four practice cases met the accuracy and replay checks, and all four shuffled cases stayed silent.
+The solver recovered one ending exactly and another with one letter changed in a way that produced the same encoded messages.
+The next test will check which missing letters the puzzle rules determine on their own.
+
+## Step 1601 · W4GATE960B
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1601-W4-EXPORT | The fixed letter handoff can preserve the held-out positions. | A direct-slice match and identical sibling cribs. | Verify the open toy, then pin eight fresh local crib files. | PASS. Four matched hashes, 960 supplied and 67 missing positions each. [Report](W4GATE960B_20261122.md) |
+| 1601-W4GATE960B | The frozen chooser can recover near-exact endings on this synthetic cohort. | Three qualifying roots and four silent shuffles. | Run both 900-second phases per case with 960 letters, seal, and grade. | GATE960-FAIL-2of4. FI0 1,027 correct, EN1 1,026 with one certified equivalent change, 4/4 shuffles UNSAT. UNCLEAR for the Eye puzzle. [Report](W4GATE960B_20261122.md) |
+
+<!-- End step 1601 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1599
 
 We prepared four synthetic puzzle cases and four shuffled controls for a test.
