@@ -1,0 +1,210 @@
+{
+  "count": {
+    "cutoff": 32,
+    "pair": "Empty two-domain intersection; report glyphs and clause count at same cutoff",
+    "sightings": "One per (pre-edge ciphertext-prefix node, glyph). Zero-based depths.",
+    "strict": "Exclude a triple if any pair clause for the glyph has edge set contained in it",
+    "triple": "All pairs compatible, all three incompatible; union of minimal connecting paths",
+    "units": "Distinct glyphs with at least one strict-new triple",
+    "width": "For each emitted pair or strict triple edge set, count distinct glyphs with a clause contained in it. Report max ceil(glyphs/edges) and witness."
+  },
+  "eye": {
+    "attempts": 1,
+    "copy_fit": false,
+    "handoff": "Primary positive and Eye strictly outside both C0nd ranges on the same side, each inclusive two-sided rank <= .10; W4 and shuffle placement descriptive.",
+    "key_fit": false,
+    "rank": "For each reference, inclusive lower=(1+#<=Eye)/(n+1), upper=(1+#>=Eye)/(n+1); report both and min(1,2*min(lower,upper)). Keep all 24 per cell.",
+    "statistic": "Same single scan yields primary and paired descriptive counts, exported clauses, and their optional width witness"
+  },
+  "format": {
+    "cards": 83,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "letters": 27,
+    "order": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "readers": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      43,
+      46,
+      49,
+      52,
+      55,
+      58,
+      61,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79
+    ]
+  },
+  "frozen_utc": "2026-11-22T14:54:25.378857+00:00",
+  "laws": {
+    "C0nd": "Exact 1279 C0nd with floor readers, all 27 uniform full rows independently conditioned on all 729 possible letter transitions; row0 is free",
+    "PURE": "All 27 pure +1 pull rotations, automatically no-double on floor readers",
+    "W4": "Exact 1279 wide_key with floor readers, row0 pure and each other row exactly four perturbation sites, reject rows breaking any of the 729 possible letter transitions"
+  },
+  "main": {
+    "arms": [
+      "W4",
+      "C0nd",
+      "SHUFFLE"
+    ],
+    "cap_per_body": 4096,
+    "complete_required_before_eye": true,
+    "exact_oracle_check_every_packet": true,
+    "fixed_prefix_lengths": [
+      34,
+      36,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "pairs_per_language": 24,
+    "shuffle": "One per W4 parent. Independently reshuffle each suffix as a multiset; retain exact prefix, reject any adjacent double including prefix boundary and unchanged body."
+  },
+  "model": "Pre-move read at floor(83*a/27), 27 injective readers, common reset, shared right actions",
+  "pairing": "Same projected letters, floor readers and independently seeded reset across encoding laws; ignore sampler-provided reset",
+  "phase": "If T fixes old site minus one, physical destination is old site minus one. Phase is site plus depth.",
+  "pilot": {
+    "arms": [
+      "W4",
+      "PURE"
+    ],
+    "failure": "Stop; no main/Eye",
+    "minimum_W4_nonzero": 6,
+    "pairs": 8,
+    "require_all_PURE_zero": true,
+    "require_all_planted_clauses_and_round_trips": true
+  },
+  "pins": [
+    {
+      "bytes": 6489,
+      "path": "scripts/tr1611_clauses.py",
+      "sha256": "e518a3ab8d0f75e071431c34629e76848856b4fd8bba1d2dd9f3752f4e9ffe41"
+    },
+    {
+      "bytes": 12237,
+      "path": "scripts/tr1611_packets.py",
+      "sha256": "6683d4c41ed60a3cb084b01c4b3fc0ffb42218573c1cba6e7d20728e02f15a00"
+    },
+    {
+      "bytes": 15794,
+      "path": "scripts/tr1611_run.py",
+      "sha256": "adb1eae5832e48e8c13497caad3fa5684e134d6bcc6fc680d3950f5a68d30773"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 4945,
+      "path": "results/eyegeom_1279_20261110/SOURCES.json",
+      "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 33765,
+      "path": "generated/eg1279/books/fi0.txt",
+      "sha256": "0bbc488de5eaad1ad16122da33a1a63bd5eba38e77afa04137f0d015fea424a9"
+    },
+    {
+      "bytes": 36712,
+      "path": "generated/eg1279/books/fi1.txt",
+      "sha256": "a86d96f59ad6b7c20d893e31162eef4a5fc5a7caa6789d292dce9ce2ac2fc4d2"
+    },
+    {
+      "bytes": 310816,
+      "path": "generated/eg1279/books/en0.txt",
+      "sha256": "3e2463487d3b046df1c08d0d2b018b69c0dc0e8e414919ffba260582e4e98ddd"
+    },
+    {
+      "bytes": 169218,
+      "path": "generated/eg1279/books/en1.txt",
+      "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+    }
+  ],
+  "public_file_read_before_freeze": false,
+  "public_read_allowlist": "data/derived/messages.json",
+  "runtime": {
+    "child_caps_seconds": {
+      "eye": 120,
+      "main": 600,
+      "pilot": 240,
+      "toys": 240
+    },
+    "child_rss_bytes": 2147483648,
+    "disk_floor_bytes": 6442450944,
+    "no_recovery_gate_credit": true,
+    "workers": 1
+  },
+  "seeds": {
+    "book_index": "i%2",
+    "languages": [
+      "en",
+      "fi"
+    ],
+    "main": "1611100000+1000*language_index+i, i=0..23 each",
+    "offsets": {
+      "C0nd": 30000,
+      "W4": 20000,
+      "reset": 10000,
+      "shuffle": 40000
+    },
+    "pilot": "1611000000+1000*language_index+i, i=0..3 each"
+  },
+  "source": "1279 T(q=.75), pinned selected S3 repair, two opened works per language alternated; no source screening",
+  "toy": "Exhaust small supplied keys by literal push and independently compare prefix-tuple and bitmask clauses"
+}
