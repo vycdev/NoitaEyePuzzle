@@ -1,0 +1,658 @@
+{
+  "origin_commit": "677dab2d863745ca02543e1de4da42756f980d0b",
+  "receipt_suffixes": [
+    ".csv",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".sha256",
+    ".tsv",
+    ".txt"
+  ],
+  "excluded_folders": [
+    "answers",
+    "evaluator",
+    "ft1578",
+    "fulltextlong_1578_20261122",
+    "generated",
+    "inputs",
+    "packets",
+    "raw",
+    "scratch",
+    "truth"
+  ],
+  "inventory": {
+    "committed_notes": 1866,
+    "committed_scripts": 10065,
+    "committed_receipts": 71697,
+    "unique_blobs": 81923,
+    "content_bytes": 1436970934,
+    "exact_blob_list_sha256": "a5f7543adf71cf8dc91504dec280a0fd2729c66fe8a2730d6581ca77e7928931"
+  },
+  "sibling_receipts": {
+    "lane1": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/w4decode29_1579_20261122/PLAN.md",
+        "bytes": 3812,
+        "sha256": "01fb9deee5506be2fe01047b25c8d55546b500e5adb72383db9ec84eabd15195"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/w4decode29_1579_20261122/STAGE0.json",
+        "bytes": 7637,
+        "sha256": "544ab2584e672cd970ee9e298e5149539c29566acd46d9557bc84ae7405a615a"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/w4decode29_1579_20261122/STAGE1.json",
+        "bytes": 4163,
+        "sha256": "75237dcb12d0fa78dba7c8b7fdc1ebdc0662e59093b8c1256dbf15e66b23b428"
+      }
+    ],
+    "lane2": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/w4readers29_1580_20261122/PLAN.md",
+        "bytes": 6158,
+        "sha256": "4d361fcce049fd1243d4ccfca58953e22f16b9da273ef22da5aa4b894726440e"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/w4readers29_1580_20261122/STAGE0.json",
+        "bytes": 14415,
+        "sha256": "d1b93a96e9b9c16d221b9d46c284780c3f3f87ea716d911d43920af93edb976e"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/w4readers29_1580_20261122/STAGE1.json",
+        "bytes": 9048,
+        "sha256": "0ffc2c7c915f31e123b0076b16d1847f7338fb733f71d6c26466537a5d806d9c"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/w4readers29_1580_20261122/PLANTS.json",
+        "bytes": 6279,
+        "sha256": "97aa496e2ee69778b755fcee5758c94343b32e9ef659dd315cd8b0050405cd69"
+      }
+    ]
+  },
+  "selection_seed": 1581004,
+  "compared_candidates": {
+    "en": 96,
+    "fi": 345
+  },
+  "source_catalogs": [
+    {
+      "path": "generated/ro1475/sources/GUTINDEX.ALL",
+      "bytes": 9508457,
+      "sha256": "fe2897cd2509b085bcdae49b5d10f13e2da5c8996e7715d7015bf9589d781014"
+    },
+    {
+      "path": "generated/ro1475/sources/nlfcl-fi-vrt.zip",
+      "bytes": 347976583,
+      "sha256": "3bdb11dc7ed0f135c712fe6b26a3c52de771a0ed15d2be6d7b5950bd9eb7a840"
+    },
+    {
+      "path": "generated/ro1475/sources/nlfcl-fi-vrt.zip.md5",
+      "bytes": 51,
+      "sha256": "ce10eb3444b595f09499cde01ec66379eb049585fff6fe0f5a68c86c24e6cc91"
+    }
+  ],
+  "checks": "Title, subtitle, v/w, author, catalogue siblings, typed edition IDs, URL/JSON spellings and capture/body digests",
+  "rejected": {
+    "78614": "prior or overlapping work, edition, or author alias",
+    "69683": "prior or overlapping work, edition, or author alias",
+    "76616": "prior or overlapping work, edition, or author alias",
+    "78900": "prior or overlapping work, edition, or author alias",
+    "72573": "prior or overlapping work, edition, or author alias",
+    "78741": "prior or overlapping work, edition, or author alias",
+    "70656": "prior or overlapping work, edition, or author alias",
+    "68442": "prior or overlapping work, edition, or author alias",
+    "72756": "prior or overlapping work, edition, or author alias",
+    "75886": "prior or overlapping work, edition, or author alias",
+    "78293": "prior or overlapping work, edition, or author alias",
+    "68236": "prior or overlapping work, edition, or author alias",
+    "67498": "ValueError",
+    "URN:NBN:fi-fd2010-00000127": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000385": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000561": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fe200901151068": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000535": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011287": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000524": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000380": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000207": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011707": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000359": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000305": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000479": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000339": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000438": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000435": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009435": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000279": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000566": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000434": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000589": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009438": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000168": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000123": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000506": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000215": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011711": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000365": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000270": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000363": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fe201002041325": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009460": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000256": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000344": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009439": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000387": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000412": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000257": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000454": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011302": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fe201002031285": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000488": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000131": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000588": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000417": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011692": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009432": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000286": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000388": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000522": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000274": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000396": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000291": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011281": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011288": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000576": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000346": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000626": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2013-00003272": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000465": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000184": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009550": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000115": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009462": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00002651": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000559": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000121": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000194": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000555": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011286": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000300": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000512": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000480": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000276": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011290": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fe201002031282": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000292": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000217": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009585": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000521": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000392": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000395": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009567": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000427": "ValueError",
+    "URN:NBN:fi-fd2010-00000403": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00002652": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011702": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000348": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000288": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011703": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000430": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000475": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000423": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011733": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000487": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000219": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011693": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000273": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000351": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000613": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000227": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000267": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000114": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011299": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000303": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000419": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011307": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fe2016121931608": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000456": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000439": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000595": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000264": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009453": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000585": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000504": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000306": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000302": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011298": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000342": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011296": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000502": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000446": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00002648": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000360": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009273": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009441": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011285": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fe201002031287": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000195": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009553": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000622": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000426": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000554": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000448": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000540": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000410": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000337": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009417": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000290": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000153": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000489": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000482": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000525": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000258": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009546": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000358": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000295": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000356": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000304": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00002650": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000569": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000260": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009543": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000394": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000182": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000269": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000198": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000557": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000120": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000206": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000214": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000353": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00008946": "ValueError",
+    "URN:NBN:fi-fd2010-00000311": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000331": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000232": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000371": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009537": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000271": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009576": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000531": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000105": "ValueError",
+    "URN:NBN:fi-fd2010-00000293": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000129": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000137": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009442": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011295": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000533": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011739": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000471": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000477": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000570": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00006229": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000607": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009280": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00009551": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000538": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00002653": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011303": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000562": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000375": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000383": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000606": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000406": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000597": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011304": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011289": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011306": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000289": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000598": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000586": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011708": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000458": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000442": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011700": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000318": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000413": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000374": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000240": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000572": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011704": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011265": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009434": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000327": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000444": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011699": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000389": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000158": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000425": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011278": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011280": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000213": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009291": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011300": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000386": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000436": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000627": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00002660": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000354": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000287": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2015-00009433": "ValueError",
+    "URN:NBN:fi-fd2010-00000464": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011710": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000368": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00002658": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2016-00011714": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000278": "prior or overlapping work, edition, or author alias",
+    "URN:NBN:fi-fd2010-00000466": "prior or overlapping work, edition, or author alias"
+  },
+  "books": {
+    "EN0": {
+      "case": "EN0",
+      "id": "PG:75395",
+      "title": "The Racer Boys on the prairies",
+      "author": "Clarence Young",
+      "language": "english",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/5/3/9/75395/75395-0.txt",
+      "fetch_failures": [],
+      "catalog_url": "https://www.gutenberg.org/ebooks/75395",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/75395/body.txt",
+        "bytes": 273998,
+        "sha256": "f7bd31e32ebde84c3cd60d711aef92af25f62e9246f38c3e7ae809e45a745140"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/75395/raw.txt",
+        "bytes": 280921,
+        "sha256": "6bd847dfe354b14e9c926f76f4a4700b9c046510f4e5a42f89f74f34f7e9de66"
+      },
+      "normalized_body_sha256": "2723bab59dc7d75131c7e85a8cef56f249776396b067f458119f0e0b54315274",
+      "aliases": {
+        "ids": [
+          75395
+        ],
+        "author": [
+          "Clarence Young",
+          "Young Clarence"
+        ],
+        "title": [
+          "The Racer Boys on the prairies",
+          "The Racer Boys on the prairies: The treasure of golden peak"
+        ]
+      }
+    },
+    "EN1": {
+      "case": "EN1",
+      "id": "PG:67891",
+      "title": "The Two Great Canyons",
+      "author": "Cyrenus Cole",
+      "language": "english",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/6/7/8/9/67891/67891-0.txt",
+      "fetch_failures": [],
+      "catalog_url": "https://www.gutenberg.org/ebooks/67891",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/67891/body.txt",
+        "bytes": 37732,
+        "sha256": "7a069d14fa424ec6417868bd3d52c21068acb18b0c187460addfe6b58b8c42fc"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/67891/raw.txt",
+        "bytes": 38508,
+        "sha256": "9623130c47ce62b10a442524f79a57e5afc07de6d4fc64a8496e07e4f0d4ef1f"
+      },
+      "normalized_body_sha256": "b44a33fab89d05874be52f3556e31088f1b03bc5a416f3124c07c1cdcde38aae",
+      "aliases": {
+        "ids": [
+          67891
+        ],
+        "author": [
+          "Cyrenus Cole",
+          "Cole Cyrenus"
+        ],
+        "title": [
+          "The Two Great Canyons",
+          "The Two Great Canyons: Excerpts From Letters Written on a Western Journey"
+        ]
+      }
+    },
+    "ENdev": {
+      "case": "ENdev",
+      "id": "PG:68732",
+      "title": "The moral pirates",
+      "author": "W. L. Alden",
+      "language": "english",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/6/8/7/3/68732/68732-0.txt",
+      "fetch_failures": [],
+      "catalog_url": "https://www.gutenberg.org/ebooks/68732",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/68732/body.txt",
+        "bytes": 138279,
+        "sha256": "552ce531e099dafaca1786ba2ef0ec10131b076969f4091a47bd57fe557de9d6"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/68732/raw.txt",
+        "bytes": 141068,
+        "sha256": "2620c9685930cd666e038c844b744fa8c709a20278d893e1133454a94c690168"
+      },
+      "normalized_body_sha256": "449916d208e1c9afbf6d23cf44f073ff1ca99fc59530a73e32689f11782dfcb5",
+      "aliases": {
+        "ids": [
+          68732
+        ],
+        "author": [
+          "W. L. Alden",
+          "Alden W. L."
+        ],
+        "title": [
+          "The moral pirates"
+        ]
+      }
+    },
+    "ENreserve": {
+      "case": "ENreserve",
+      "id": "PG:75438",
+      "title": "Corsairs of the cosmos",
+      "author": "Edmond Hamilton",
+      "language": "english",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/5/4/3/75438/75438-0.txt",
+      "fetch_failures": [],
+      "catalog_url": "https://www.gutenberg.org/ebooks/75438",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/75438/body.txt",
+        "bytes": 52472,
+        "sha256": "01cde08b1d34d7948c52156ab07af37ff1d4096c386cd292ff37996fc40bf9dd"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/75438/raw.txt",
+        "bytes": 53815,
+        "sha256": "e063a92a5f855d82331a0b6128eca3cb0cd1727557b9d2c4c69c1cc0ead4701a"
+      },
+      "normalized_body_sha256": "2a21b4ffda8c835e80ccb05e0092792b3c28b8ec55909461122c84b63b21bb47",
+      "aliases": {
+        "ids": [
+          75438
+        ],
+        "author": [
+          "Edmond Hamilton",
+          "Hamilton Edmond"
+        ],
+        "title": [
+          "Corsairs of the cosmos"
+        ]
+      }
+    },
+    "FI0": {
+      "case": "FI0",
+      "id": "URN:NBN:fi-fd2016-00011279",
+      "title": "Raha on valttia",
+      "author": "Auer, Eino",
+      "year": "1933",
+      "language": "finnish",
+      "corpus": "NLF Classics Library via Kielipankki",
+      "license": "CC BY 4.0",
+      "edition_url": "https://urn.fi/URN:NBN:fi-fd2016-00011279",
+      "fetch_url": "https://www.kielipankki.fi/download/nlfcl/fi/vrt/nlfcl-fi-vrt.zip",
+      "archive_member": "nlfcl-fi-vrt/vrt/nlfcl_fi.vrt",
+      "archive_text_id": "100",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/nlfcl_100/body.txt",
+        "bytes": 258894,
+        "sha256": "62dd9cc94109d422c388de7a51ab8b10b7405db05e02573e85f6fb912d4c9627"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/nlfcl_100/metadata.xml",
+        "bytes": 601,
+        "sha256": "9e2a07efc2b65bf89730dd59614eba577654becb0052a1fc298620002f5ff773"
+      },
+      "normalized_body_sha256": "2a92722875a394c103de41986c41998051c7083e52f946b024a54bb4e3a92033",
+      "extraction": "VRT surface token column, HTML entities decoded, joined by spaces",
+      "aliases": {
+        "ids": [],
+        "author": [
+          "Auer, Eino",
+          "Eino Auer"
+        ],
+        "title": [
+          "Raha on valttia",
+          "Raha on valttia: leikillinen romaani"
+        ],
+        "edition_ids": [
+          "URN:NBN:fi-fd2016-00011279"
+        ]
+      }
+    },
+    "FI1": {
+      "case": "FI1",
+      "id": "URN:NBN:fi-fd2016-00011284",
+      "title": "Kev\u00e4t, Jooseppi ja Siliina",
+      "author": "Kujanp\u00e4\u00e4, Epra",
+      "year": "1928",
+      "language": "finnish",
+      "corpus": "NLF Classics Library via Kielipankki",
+      "license": "CC BY 4.0",
+      "edition_url": "https://urn.fi/URN:NBN:fi-fd2016-00011284",
+      "fetch_url": "https://www.kielipankki.fi/download/nlfcl/fi/vrt/nlfcl-fi-vrt.zip",
+      "archive_member": "nlfcl-fi-vrt/vrt/nlfcl_fi.vrt",
+      "archive_text_id": "405",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/nlfcl_405/body.txt",
+        "bytes": 266683,
+        "sha256": "4f019c13ac14c6f9bbf6dc1a4ad37960c86bcb0bd349d240bf2f358927db0c4e"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/nlfcl_405/metadata.xml",
+        "bytes": 630,
+        "sha256": "a41ddc91c227db0ee2e816c236f0b7e7b5bfe51728c173893fbefbc28a8ca492"
+      },
+      "normalized_body_sha256": "b8455c9e9834fe094a4e05a0d5aba09987dc89eb151d971bb951214a32cd1443",
+      "extraction": "VRT surface token column, HTML entities decoded, joined by spaces",
+      "aliases": {
+        "ids": [],
+        "author": [
+          "Kujanp\u00e4\u00e4, Epra",
+          "Epra Kujanp\u00e4\u00e4"
+        ],
+        "title": [
+          "Kev\u00e4t, Jooseppi ja Siliina",
+          "Kev\u00e4t, Jooseppi ja Siliina: nelj\u00e4 kyl\u00e4novellia"
+        ],
+        "edition_ids": [
+          "URN:NBN:fi-fd2016-00011284"
+        ]
+      }
+    },
+    "FIdev": {
+      "case": "FIdev",
+      "id": "URN:NBN:fi-fd2010-00002668",
+      "title": "Puhetaito",
+      "author": "Peltonen, Vihtori",
+      "year": "1901",
+      "language": "finnish",
+      "corpus": "NLF Classics Library via Kielipankki",
+      "license": "CC BY 4.0",
+      "edition_url": "https://urn.fi/URN:NBN:fi-fd2010-00002668",
+      "fetch_url": "https://www.kielipankki.fi/download/nlfcl/fi/vrt/nlfcl-fi-vrt.zip",
+      "archive_member": "nlfcl-fi-vrt/vrt/nlfcl_fi.vrt",
+      "archive_text_id": "590",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/nlfcl_590/body.txt",
+        "bytes": 621261,
+        "sha256": "022e7dd824f853947d04b6a724e30a2e7313ad439655aed34f34290ec35a47ac"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/nlfcl_590/metadata.xml",
+        "bytes": 630,
+        "sha256": "6abe8005f1904a317e2a1300fdb96abfc434934c889e1f709b877d3e4852292d"
+      },
+      "normalized_body_sha256": "74e96decf0d1be2d77768dd1c54ff1eecabfd828ae8363cf1ef89e2a4d8fd336",
+      "extraction": "VRT surface token column, HTML entities decoded, joined by spaces",
+      "aliases": {
+        "ids": [],
+        "author": [
+          "Peltonen, Vihtori",
+          "Vihtori Peltonen"
+        ],
+        "title": [
+          "Puhetaito",
+          "Puhetaito: kaunoluvun, puhe- ja esitystaidon perusteet sek\u00e4 \u00e4\u00e4nielinten hoito"
+        ],
+        "edition_ids": [
+          "URN:NBN:fi-fd2010-00002668"
+        ]
+      }
+    },
+    "FIreserve": {
+      "case": "FIreserve",
+      "id": "URN:NBN:fi-fd2015-00009455",
+      "title": "Kaarlo Kramsun runoelmia",
+      "author": "Kramsu, Kaarlo",
+      "year": "1887",
+      "language": "finnish",
+      "corpus": "NLF Classics Library via Kielipankki",
+      "license": "CC BY 4.0",
+      "edition_url": "https://urn.fi/URN:NBN:fi-fd2015-00009455",
+      "fetch_url": "https://www.kielipankki.fi/download/nlfcl/fi/vrt/nlfcl-fi-vrt.zip",
+      "archive_member": "nlfcl-fi-vrt/vrt/nlfcl_fi.vrt",
+      "archive_text_id": "403",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/nlfcl_403/body.txt",
+        "bytes": 60137,
+        "sha256": "770c102d5bbe4dcb95132fb10223c0435aa693801585744e69b56b9f88aca09b"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/gp1581/sources/nlfcl_403/metadata.xml",
+        "bytes": 696,
+        "sha256": "3f30f98f152adfe8585f25a226c4cd3da71e776bdf37877132d115648acb0e7d"
+      },
+      "normalized_body_sha256": "02e5cde63e6e17b8f66cee36c459689b0e7f92d872b9b3661ebd9eceae0e6ab8",
+      "extraction": "VRT surface token column, HTML entities decoded, joined by spaces",
+      "aliases": {
+        "ids": [],
+        "author": [
+          "Kramsu, Kaarlo",
+          "Kaarlo Kramsu"
+        ],
+        "title": [
+          "Kaarlo Kramsun runoelmia"
+        ],
+        "edition_ids": [
+          "URN:NBN:fi-fd2015-00009455"
+        ]
+      }
+    }
+  },
+  "additional_edition_aliases": {
+    "EN0": [
+      "The Treasure of Golden Peak",
+      "Treasure of Golden Peak"
+    ],
+    "EN1": [
+      "Excerpts From Letters Written on a Western Journey"
+    ],
+    "ENdev": [
+      "The Moral Pirates",
+      "William Livingston Alden"
+    ]
+  },
+  "final_roles": "The Finnish development uses the prose work; the verse collection is held in reserve."
+}

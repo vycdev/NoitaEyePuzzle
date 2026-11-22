@@ -1,0 +1,225 @@
+{
+  "roots": [
+    "EN0",
+    "EN1",
+    "FI0",
+    "FI1"
+  ],
+  "development": [
+    "ENdev",
+    "FIdev"
+  ],
+  "sizes": [
+    29,
+    83
+  ],
+  "entropy": {
+    "path": "generated/gp1581/sealed/entropy.bin",
+    "bytes": 32,
+    "sha256": "76fcb552aa3a853649a88108b093f990971f7d0740b81c27c6141431eaa0d284"
+  },
+  "branch_count": 940,
+  "max_draws": 4096,
+  "masks": {
+    "1027": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "899": [
+      86,
+      89,
+      103,
+      88,
+      119,
+      108,
+      103,
+      104,
+      99
+    ],
+    "770": [
+      74,
+      76,
+      88,
+      76,
+      102,
+      92,
+      88,
+      89,
+      85
+    ],
+    "640": [
+      61,
+      64,
+      73,
+      63,
+      85,
+      77,
+      73,
+      74,
+      70
+    ],
+    "512": [
+      49,
+      51,
+      58,
+      51,
+      68,
+      61,
+      59,
+      59,
+      56
+    ],
+    "400": [
+      38,
+      40,
+      46,
+      39,
+      53,
+      48,
+      46,
+      46,
+      44
+    ]
+  },
+  "family_layouts_29": 81,
+  "corpus_model": "1279 P, full-class projection and two edits from 940 S3 branches",
+  "key_model": "1577 uniform W4 draws; reject observed doubles or mismatched openings",
+  "seed_model": "HMAC-SHA256 of UTF-8 label/purpose, big-endian integer, local 32-byte master",
+  "null_model": "1567 matched floor-prefix 899 plus fixed-background protection",
+  "detector": {
+    "source": {
+      "path": "scripts/tk1310_detect.cpp",
+      "bytes": 1469,
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    "build": {
+      "path": "generated/gp1581/cache/tk1310_detect.dylib",
+      "bytes": 33552,
+      "sha256": "b6f66ae693d882c0446257a39254917787578095a016f84093adfdb03cabbb27"
+    },
+    "flags": [
+      "-O3",
+      "-std=c++17",
+      "-dynamiclib"
+    ]
+  },
+  "inputs": [
+    {
+      "path": "scripts/gp1581_pack.py",
+      "bytes": 16069,
+      "sha256": "699036983ee0c49b1d80e35cf5ac9339930003eade11bfddfd2dd95392e3dce2"
+    },
+    {
+      "path": "scripts/gp1581_runtime.py",
+      "bytes": 3137,
+      "sha256": "1a0120bb91268a15e1eab336c24693cd10a6f56b8b437b90e4598f89253b7d15"
+    },
+    {
+      "path": "scripts/gp1581_grade.py",
+      "bytes": 13313,
+      "sha256": "f020eb716f981e27a43ae4d78f26a5cfe1dea37f670ca5f1f903057fdbdb5e0d"
+    },
+    {
+      "path": "scripts/gp1581_pilot.py",
+      "bytes": 8439,
+      "sha256": "e07931925ed43316b528969077285567e3b8ee20dfbbda674b470271d4681e74"
+    },
+    {
+      "path": "scripts/gp1581_sources.py",
+      "bytes": 15062,
+      "sha256": "00e41c7e8f30f338f4a95d0f418fddd541c16d9df777db00733c13d51e40c65e"
+    },
+    {
+      "path": "scripts/fm1577_common.py",
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "path": "scripts/fm1577_encoding.py",
+      "bytes": 8326,
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+    },
+    {
+      "path": "scripts/fm1577_worker.py",
+      "bytes": 3988,
+      "sha256": "197f23d8cdb2e040886c7342c8f2cdb8f2a830f545ad7f5e56a402f0d17eb164"
+    },
+    {
+      "path": "scripts/cr1413_common.py",
+      "bytes": 9674,
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "path": "scripts/cr1413_prepare.py",
+      "bytes": 13158,
+      "sha256": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0"
+    },
+    {
+      "path": "scripts/eg1279_common.py",
+      "bytes": 4689,
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "path": "scripts/eg1279_generator.py",
+      "bytes": 6093,
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "path": "scripts/eg1279_priors.py",
+      "bytes": 8762,
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "path": "scripts/lf1458_family.py",
+      "bytes": 4204,
+      "sha256": "7b6484527978a60854e125661cf53a11c1a314de1b0648d822b0d13b77951826"
+    },
+    {
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "bytes": 252692,
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "bytes": 244220,
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "path": "results/tiecore_1310_20261111/EYE_S3.json",
+      "bytes": 172752,
+      "sha256": "bb5d046837bacd995cdfa5ec603043bfe700292a63093807757d5fd7dd7f6de4"
+    },
+    {
+      "path": "results/w4gatepack_1581_20261122/SOURCE_RESERVATION.json",
+      "bytes": 36213,
+      "sha256": "91eb4ef256387c1345c55979edf171738978a4c1d8ba5667b015af374bae5e15"
+    },
+    {
+      "path": "results/w4gatepack_1581_20261122/PLAN.md",
+      "bytes": 7675,
+      "sha256": "b5d8de13ba038f36397c11a9624a2de306bcff21050b8d107502473f2d3a4b59"
+    },
+    {
+      "path": "results/w4gatepack_1581_20261122/START.json",
+      "bytes": 337,
+      "sha256": "f3b1c3c2fd7927a6abf1a1cc3f7741d2113ac648561bfba4e317539c35cf9226"
+    },
+    {
+      "path": "scripts/tk1310_detect.cpp",
+      "bytes": 1469,
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "path": "results/freemove29_1577_20261122/STAGE1.json",
+      "bytes": 3682,
+      "sha256": "a53accdf8c86b10b765d607db01e9ddca72896fd2e453bc21178c4bb5cb2f3fd"
+    }
+  ]
+}
