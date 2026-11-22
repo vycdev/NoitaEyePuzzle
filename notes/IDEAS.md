@@ -33548,3 +33548,83 @@ Seven 29-card restarts reproduced the supplied English practice text, with CPU t
 | The same restart menu reaches larger or Finnish W4 plants | A physical certificate under the same law | UNCLEAR. The frozen 33 English prerequisite kept the 33 Finnish and 37 English searches closed. |
 
 [Report](W4TAIL33_20261122.md)
+
+
+<!-- Folded step1591_IDEAS_ROWS.md sha256 ba90dff11000d5cbe670f743dc5ea0a6bac0151f4ad9d923ba1cab2918dde2e0 -->
+
+## Step 1591 · FREELEAN29
+
+The exact search fit in memory with every reader free and used its full search time on the first Finnish practice case without yielding a key. The shuffle was ruled out, the pilot rule stopped the other three searches, and no new readable text appeared.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1591-FREELEAN29-MEM | Replay the exact free-reader formula and track Python and native memory before testing lean remedies. | NOTHING for key recovery. Original FI0 hit 4.04 GiB at 60.03 s as native heap reservations rose. Sparse transport and exact short returns used 1.675 GiB throughout the 1,800 s pilot. The toy key sets and all supplied-key checks matched. |
+| 1591-FREELEAN29 | Test all readers free on the four 29-card W4 plants, with a successful FI0 pilot required before the panel. | UNCLEAR / FREELEAN-CAPS. FI0 capped at 1,800 s with zero certificates and the 114-change shuffle was UNSAT at the root. FI1, EN0 and EN1 stayed unrun. [Report](FREELEAN29_20261122.md) |
+
+| Law | Cards | Readers | Known letters | Plants recovered | Awake budget |
+| --- | ---: | --- | --- | --- | --- |
+| W4 | 29 | All free, 27 injective | Whole text, 1,027 | 0/4, one run | 1,800 s and 4 GiB per plant |
+
+<!-- Folded step1592_IDEAS_ROWS.md sha256 1bf3c7db4ddbc3f13a2034d1b0514fcb15c065b3f62986c2767d35a4de97878b -->
+
+# Step 1592 · KEYPART33
+
+Giving the solver some of the card movements let it reproduce all nine practice messages at 33 and 43 cards. The search stopped at 57 cards, all three shuffled controls were ruled out, and no new readable text appeared.
+
+| ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1592-KEYPART33-S | The route formula wastes time on interchangeable choices. Canonicalize unused glyph names and unused letter actions, compare against brute force, and search the 33-card English plant. | UNCLEAR. All 105 base and arm key-set comparisons passed over 21 toys. All 33 glyphs were seen and only one row was unused on the main plant. S added one clause and capped at 1,200 awake seconds. |
+| 1592-KEYPART33-ARMS | Move uncertainty drives the 33-card wall. Supply moved positions, the starting deck, or 13 exact rows in separate searches. | K1 and K3 certified in 6.03 and 13.66 CPU seconds with 842/842 move entries each. K2 reached the 1,200-second cap. Both triggered 33-card shuffles were UNSAT. |
+| 1592-KEYPART33-TRANSFER | The least informative certifying arm transfers to larger decks. Carry the same 13 K3 rows to 43, 57 and 83, stopping at the first cap. | PART-K3-READS-43. K3 certified 43 in 84.73 CPU seconds with 1,084/1,084 move entries and an UNSAT matched shuffle. It capped at 57 after 1,800 awake seconds. The 83-card search was untriggered. |
+
+| Date | Step | Solver | Version | Cards certified | Budget |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-22 | 1592 | W4 route, CaDiCaL | 3.0.0, step 1588 route with step 1592 clauses | 33 K1 and K3, 43 K3 | 1,200 awake s per 33-card arm, 1,200/1,800/2,400 s at 43/57/83, 600 s per triggered shuffle |
+
+[Report](KEYPART33_20261122.md)
+
+<!-- Folded step1594_IDEAS_ROWS.md sha256 ece7447283506211c1bf57f940b3431e03f6fe983c7eb954f73118fb265ead9b -->
+
+## Step 1594 · FREEROT29
+
+Fixing one reader removed the ring rotation symmetry, but the short-return checks left every remaining site possible. Both FI0 searches reached their time limits without a key or new readable text, so the other three practice cases stayed unrun.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1594-ROTATION | Fix the most frequent letter to site zero and compare the rotation-expanded key sets with brute force. | PASS. The fixed sets had 10, 12 and 15 keys and expanded to exactly 50, 72 and 105. The contradictory toy stayed empty. |
+| 1594-OFFSETS | Test reader differences using W4 moves and complete glyph observations within same-glyph return windows up to gap 12. | NOTHING for narrowing. 271 windows, 9,828/9,828 offsets retained, 729/729 anchored reader sites retained. The supplied FI0 key replayed all nine messages. |
+| 1594-FREEROT29 | Search unrestricted 29-card W4 readers with rotation fixed, using the offset domains in the second arm if triggered. | UNCLEAR / ROT-CAPS. FI0 capped twice at 1,800 awake seconds with 6,992,599 and 6,861,665 conflicts. Zero candidates and 0/4 certificates, with three unrun under the pilot rule. [Report](FREEROT29_20261122.md) |
+
+<!-- End step 1594 ledger rows -->
+
+<!-- Folded step1595_IDEAS_ROWS.md sha256 65d1ddc100a89bba85ab04970e5d52b41b7d84b4cb96e75eb7954ac44238eaa0 -->
+
+# Step 1595 · SUPPORTFIRST29
+
+The support-first solver reproduced all nine 29-card practice messages when the full text was supplied. The wider 29-card and larger 33-card searches reached their limits, and no new readable text appeared.
+
+| ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1595-SUPPORTFIRST29-PILOT | Propose supports before searching the full move routes. Compare both proposal formulas to brute force and run the pinned W4 English plant and suffix shuffle. | The two formulas match all 12 toy key sets. The pilot certified in 98.07 awake seconds with 21 checks and 20 blockers. The shuffle was proved impossible. |
+| 1595-SUPPORTFIRST29-W8 | Use the same no-clue solver on the 29-card W8 English and Finnish plants. | Capped in English and capped in Finnish. The wrong-support median was 2.67 ms in English and 3.99 ms in Finnish. |
+| 1595-SUPPORTFIRST29-W4-33 | Search the pinned 1592 33-card English plant without given key components. | Capped at 1200.43 awake seconds. The loop rejected 20 early supports and spent 1161.2 seconds finding candidates. |
+
+| Date | Step | Solver | Cards certified | Budget |
+| --- | ---: | --- | --- | --- |
+| 2026-11-22 | 1595 | Support projection and full route checker | W4 English 29 | 600 s pilot, 300 s pilot shuffle, 1,800 s per W8 run, 1,200 s W4 33 |
+
+[Report](SUPPORTFIRST29_20261122.md)
+
+<!-- Folded step1596_IDEAS_ROWS.md sha256 3ce964689fd7b56b6c9cfbb4ca8df573ce0deb3ca132de1487feb18d8cfffe6d -->
+
+## Step 1596 · READERCORE29
+
+The reader-first search ruled out 509 proposed reader maps on the Finnish practice set but reached its 30-minute limit without a key. The shuffled control was impossible before any reader choices were made, and no new readable text appeared.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1596-READERCORE29 | Small contradictions over reader choices might rule out enough maps to recover known-text W4 keys. Check unrestricted rotation-fixed proposals and learn one clause from each refutation. | UNCLEAR / CORE-CAPS. FI0 passed the power check at 20 refutations, then capped at 509 learned clauses, 1,489.46 CPU seconds and zero certificates. The clauses excluded at most 1.49% of all rotation-fixed maps. The matched shuffle was UNSAT at the root. [Report](READERCORE29_20261122.md) |
+
+| Law | Cards | Readers and geometry | Ties | Known letters | Result | Awake budget |
+| --- | ---: | --- | ---: | --- | --- | --- |
+| W4 | 29 | Free readers modulo rotation, nine messages | Untied | Whole text, 1,027 | 0/4, FI0 attempted. Remaining plants unrun under the frozen rule. | 1,800 s per plant, 600 s per control, 4 GiB per solver |
