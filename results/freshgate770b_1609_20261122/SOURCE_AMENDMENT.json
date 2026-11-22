@@ -1,0 +1,25 @@
+{
+  "step": 1609,
+  "scope": "Source catalogue only. The step 1608 freeze and its balanced-gate selection, sampler, controls, solver, scoring and grader remain in force.",
+  "frozen_commit": "233b6c82b",
+  "frozen_plan": "results/freshgate770_1608_20261122/PLAN.md",
+  "master_seed_text": "Noita W4 floor-reader sealed practice | FRESHGATE770 | 1608 | 2026-11-22",
+  "catalogue_choice_seed": 1608004,
+  "alias_rule": "Use the exact step 1608 edition, title and author audit against the committed notes, plans and source records as selected by the step 1605 metadata inventory, including 1581, 1601, 1605 and 1608. Audit all spellings, sibling editions, edition header variants and raw/normalized body fingerprints. Audit candidates against each other. Retain the two step 1608 works already approved before this audit.",
+  "retained": {"EN0": "PG:67788", "FI1": "URN:NBN:fi-fd2010-00000134"},
+  "catalogues": {
+    "FI0": [
+      {"catalogue": "Project Gutenberg complete public CSV", "language": "fi", "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"},
+      {"catalogue": "Finnish Wikisource public metadata", "url": "https://fi.wikisource.org/w/api.php"},
+      {"catalogue": "National Library of Finland public-domain Doria/Digi books", "url": "https://api.finna.fi/v1/search"}
+    ],
+    "EN1": [
+      {"catalogue": "Step 1608 English list", "ordering": "The existing step 1608 selection order"},
+      {"catalogue": "Project Gutenberg complete public CSV", "language": "en", "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"}
+    ]
+  },
+  "selection": "In each expanded catalogue, sort by SHA-256 of the UTF-8 string formed by the decimal seed, a colon and the stable catalogue edition ID. Break ties by the edition ID. The first alias-clean candidate with independently checked public status and enough clean prose for the unchanged sampler fills its slot. Capture metadata first and consult an edition body only after the metadata candidate clears the audit. Continue to the next catalogue only when the current catalogue supplies no usable candidate.",
+  "minimum_normalized_letters": 1100,
+  "fallback": "If there is no second Finnish work after the expanded audit, record the final work assignments in a committed update to this file before packing. Prefer three English works and the retained FI1. Select additional English works by the EN1 rules. Retained EN0 and FI1 keep their approvals. A fallback is marked MIX.",
+  "panel": "balanced planned"
+}
