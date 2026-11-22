@@ -1,0 +1,126 @@
+{
+  "utc": "2026-11-22T05:10:26.231095+00:00",
+  "awake_seconds": 1066.2260497090174,
+  "remaining_seconds": 11533.773950290983,
+  "status": "TIME_CAP",
+  "phase": "screen",
+  "cap_seconds": 25.342869707965292,
+  "started_utc": "2026-11-22T05:10:00.618022+00:00",
+  "elapsed_awake_seconds": 25.611457666032948,
+  "cpu_seconds": 20.329031,
+  "peak_rss_bytes": 2425241600,
+  "exit_code": -9,
+  "launch_free_bytes": 141721600000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.005,
+      114688
+    ],
+    [
+      2.257,
+      284884992
+    ],
+    [
+      4.458,
+      449101824
+    ],
+    [
+      6.648,
+      614596608
+    ],
+    [
+      8.965,
+      803520512
+    ],
+    [
+      10.982,
+      877395968
+    ],
+    [
+      13.047,
+      993820672
+    ],
+    [
+      15.288,
+      1110097920
+    ],
+    [
+      17.589,
+      1431011328
+    ],
+    [
+      19.766,
+      1421901824
+    ],
+    [
+      21.923,
+      1947959296
+    ],
+    [
+      24.043,
+      2374336512
+    ],
+    [
+      25.547,
+      2111406080
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/restart-retry-screen-b06.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "TIME_CAP",
+    "elapsed_seconds": 299.9285242080223,
+    "build_seconds": 14.899706917000003,
+    "initial_cnf": {
+      "variables": 248524,
+      "clauses": 6531241,
+      "literals": 19175347
+    },
+    "current_cnf": {
+      "variables": 320355,
+      "clauses": 7839063,
+      "literals": 22908463
+    },
+    "initial_key_assumptions": 811,
+    "key_assumptions_left": 90,
+    "refinement_rounds": 6,
+    "stat": {
+      "queries": 13,
+      "stalled_queries": 11,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 13,
+      "core_rounds": 3,
+      "distinct_witnesses": 2,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 134,
+      "conflicts": 1440,
+      "decisions": 26087,
+      "propagations": 4326227
+    },
+    "frontier": 14,
+    "lower": -3.6983605867297062,
+    "upper": -0.761684295437723,
+    "gap": 2.9366762912919833,
+    "no_incumbent": false,
+    "proved_best": false,
+    "legal_texts_found": 2,
+    "peak_rss_bytes": 2425143296,
+    "guide_count": 24,
+    "guide_score": -3.566990441743683
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/restart-retry-screen.json",
+    "bytes": 981519,
+    "sha256": "fd291781ced7cf656ff8eabb916b7d80affecfed17c57745e6b48ae7bb330587"
+  }
+}
