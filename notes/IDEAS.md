@@ -33745,3 +33745,15 @@ The solver reached its two-and-a-half-hour limit without finding a key for the 3
 | --- | --- | --- |
 | 1600-LONGRUN33-CONTROLS | The selected route engine rebuilds the known 29-card English result, accepts the 33-card planted key and rejects its matching suffix shuffle. Check the frozen formula and existing physical replays. | Controls passed. The 29-card certificate took 289.13 CPU s, the 33-card key check took 19.20 CPU s and the shuffle was UNSAT in 19.15 CPU s. The two pinned certificates replayed all nine messages each. |
 | 1600-LONGRUN33-SEARCH | A single longer whole-text W4 search can certify the 33-card English practice key. Run the pinned route engine with one solver and 15-minute samples. | UNCLEAR / LONG33-CAPS. No certificate in 9,000.01 awake s and 8,404.63 CPU s. Peak 1.66 GiB, 3,589,726 conflicts and 8,092,906 redundant additions. The triggered shuffle and Finnish search were skipped. Start a future ladder at 33 cards. [Report](LONGRUN33_20261122.md) |
+
+<!-- Folded step1606_IDEAS_ROWS.md sha256 42f72aa1e4477c3b671eddf3be0108f8aa5a6fcb6399a2f06fe092f3eb311a09 -->
+
+# Step 1606 · NEXTJOB33
+
+The existing 43-card English key reproduced all 1,027 readable practice letters, and the matching Finnish shuffle receipt verified as UNSAT. The next job passed its controls and restart test, and the short pilot reached its limit before finding a key.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1606-FULLTEXTLONG-PARTIAL | Independently replay the 43-card whole-text L1249 key and regenerate the Finnish suffix shuffle. | English verified 1,027/1,027 and all nine messages with a legal equivalent key. The regenerated Finnish shuffle matched the archived bytes and its solver receipt was UNSAT. |
+| 1606-NEXTJOB33-CONTROLS | Verify the small controls and check that an interrupted 33-card job resumes without repeating finished work. | Both W4 29-card searches certified. The L1249 29-card search recovered all 67 hidden letters. Both W4 33-card planted keys and both L1249 43-card masks passed. The restarted job skipped the completed preflight and reaped its test children. |
+| 1606-L1249-43-960 | Fit the 43-card L1249 key from 960 known letters and test the hidden endings by forward replay. | JOBREADY with PILOT-CAP43. Zero prefix keys in 1,800 awake seconds and 1,607.32 CPU seconds. The full job is staged with 960 known letters first and 718 conditional on a read. [Report](NEXTJOB33_20261122.md) |
