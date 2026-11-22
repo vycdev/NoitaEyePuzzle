@@ -15,6 +15,53 @@ The next test should give the solver all the practice letters while keeping the 
 
 <!-- End step 1635 ledger rows -->
 
+<!-- Folded step1639_IDEAS_ROWS.md -->
+## Step 1639
+
+The return rule gave zero errors in 13,167,360 exhaustive comparisons, and the existing copy closure already supplied each tested endpoint relation. Removing a false copy assertion removed its incorrect clause, while the failed novelty check kept both panels and the public glyphs closed.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1639-GUARDED-RETURN | Equal update words make both-return terminals equal and one-return terminals unequal. The signed clause could constrain a terminal outside the copied windows. | 2,361,960 exact equalities and 4,723,920 exact inequalities, zero errors. Seven enabled fixture clauses passed. The three outside-window target clauses were already implied under their own guards. | EXACT conditional rule. No incremental constraint over the baseline. |
+| 1639-RETURN-CONTROLS | The clause must disappear when a supporting inferred copy assertion is removed. A novel witness is required before packet controls. | Retracting `copy:C10` removed the target in all four fixtures, including an edited fixture with a wrong unretracted implication. Zero qualifying novelty witnesses. | STOP at the exact check. Pilot, confirmation, independent table reference and public extraction remained closed. |
+
+[Report](RETURNLETTER83_20261122.md)
+
+<!-- Folded step1638_IDEAS_ROWS.md -->
+# Step 1638 · One-row ending repair
+
+At 840 supplied letters, changing one row recovered readable English practice text with 1,024 of 1,027 letters correct and all nine ciphertexts replayed exactly. The Finnish shuffle completed silently, and caps on the English shuffle and Finnish plant kept the archived Finnish pair unrun.
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1638-W4-ONE-ROW-EXACT | Enumerate each width-four move row around a legal seed while fixing 840 letters and its eight strong bodies. Compare complete key and text sets with a literal oracle and replay the archived 899-letter C1 decision. | PASS for verification. All 27 toy sets and 11,479 comparisons matched, including the four-cycle, no-repair and preserved-body cases. The 899 replay selected R2 at 1,027/1,027 with nine exact ciphertexts. |
+| 1638-W4-ONE-ROW-PILOT | A reachable one-row repair should add a qualifying stock C1 read in each language and keep both matched suffix shuffles silent under a 300-second inclusive cap. | UNCLEAR at the cap. Each of four 29-card W4 floor-reader packets exhausted 5,979,772 keys at 840 known. English improved from a C1-abstaining 1,008/1,027 seed to a selected 1,024/1,027 with three equivalent residuals. Finnish plant and English shuffle capped during replay and ranking. Finnish shuffle completed silently in 54.063 s. |
+| 1638-W4-FI1-840 | Apply the same search to the step 1628 FI1 certificate and a new weak-suffix shuffle after the bilingual pilot passes. | UNRUN. The 1,007/1,027 seed and body 8 weakness come from steps 1628 and 1631. No owner-gate credit. Sealed frontier 899. |
+
+[Report](ONEROWENDING840_20261122.md)
+
+<!-- Folded step1637_IDEAS_ROWS.md -->
+## Step 1637
+
+The forbidden pairing at an unequal letter ruled out a constructed schedule that previously passed, but it raised none of the 79 minimum counts we could verify in practice. One English window reached a search limit and Finnish had no strict wins, so confirmation and the public Eye check stayed closed.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+|---|---|---|---|
+| 1637-FORK-UNEQUAL | At a nominated unequal read, the relative map cannot pair the observed glyphs, even when their glyphs match literally. | Full-deck enumeration agreed on 3,840 tiny schedule verdicts and 120 minima. Physical replay covered 240 legal-key pairs. On an independently certified 83-card witness, the identical timeline allows offsets 0 and 3 as unequal without the prohibition and excludes them with it. Both minima are one. | EXACT conditional constraint on schedules. |
+| 1637-FORK-PILOT | With equal timing, unrestricted practice decks should have a larger signed minimum increase in at least three of four pairs per language. | All 40 W4 and 40 uncapped unrestricted truth schedules survived. The signed rule raised 0/79 certified minima, with one capped English window. English had 0/3 strict wins and at most 1/4; Finnish had 0/4. | NOTHING for the frozen comparison. Confirmation and public access stayed closed. |
+
+[Report](UNEQUALFORK83_20261122.md)
+
+<!-- Folded step1636_IDEAS_ROWS.md -->
+## Step 1636 · RETURNONLY960 · November 22, 2026
+
+Longer same-card returns added 68,202 clauses to the English practice formula by following one card through the known moves. Both Finnish arms recovered every letter, and neither English arm recovered a key within nine minutes.
+
+| Idea | Hypothesis and test | Tier 1 result |
+| --- | --- | --- |
+| 1636-RETURNONLY960-EXACT | Require the shared move rows to carry the same card between observed readers over 4–12 known updates. Check complete projected key sets and replay supplied keys. | PASS for the encoding. All 10 projected toy sets agreed with physical enumeration across 129,075 row tuples. The row-only probe rejected a false endpoint, and both practice crops replayed exactly. FI1 and EN0 selected 14 each from 182 and 193 distinct relations and added 68,007 and 68,202 clauses, respectively. [Checks](../results/returnonly960_1636_20261122/TINY.json) |
+| 1636-RETURNONLY960-PAIR | Test if the compact return constraints recover EN0 at 960 known letters with supplied family-F readers, after equal-budget FI1 pilots qualify. | NOTHING at the tested budget. FI1 recovered readable text in both arms, 1,027/1,027 with nine exact re-encryptions each. Both EN0 arms capped at 540 seconds with zero keys. The conditional endings and identical-crop suffix controls stayed undispatched. Recovery remains unresolved and there is zero gate credit. [Report](RETURNONLY960_20261122.md) |
+
 ## Daily summary — November 22, 2026, step 1631
 
 We reproduced the saved Finnish reading with all 1,027 letters correct when 899 were supplied.
