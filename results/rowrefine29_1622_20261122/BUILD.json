@@ -1,0 +1,238 @@
+{
+  "utc": "2026-11-22T18:07:06.596329+00:00",
+  "awake_seconds": 480.594,
+  "remaining_seconds": 6719.406,
+  "status": "PASS",
+  "timed_run": {
+    "tag": "checks-final",
+    "status": "PASS",
+    "cap_seconds": 420,
+    "awake_seconds": 92.92,
+    "cpu_seconds": 92.282,
+    "peak_rss_bytes": 196722688,
+    "started_utc": "2026-11-22T18:05:33.672698+00:00",
+    "ended_utc": "2026-11-22T18:07:06.593617+00:00",
+    "reaped": true,
+    "exit": 0,
+    "disk_free_bytes": 136396800000,
+    "script": "rr1622_checks.py",
+    "output": {
+      "path": "generated/rr1622/runs/checks-final.json",
+      "bytes": 4221,
+      "sha256": "6cc593b9bec875794ea2fcb7435838884298547ff58e52681afd92859518de56"
+    },
+    "last_worker_status": "PASS",
+    "log": {
+      "path": "generated/rr1622/logs/checks-final.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "toys": {
+    "cases": {
+      "rare-four-cycle-fork": {
+        "checked_keys": 13824,
+        "legal_keys": 16,
+        "restored_rows": [
+          {
+            "row": 1,
+            "first_violated_edge": 24,
+            "edges": 2,
+            "clauses": 40,
+            "proposal": 3,
+            "awake_seconds": 0.029212708002887666
+          }
+        ]
+      },
+      "many-keys": {
+        "checked_keys": 13824,
+        "legal_keys": 1152,
+        "restored_rows": []
+      },
+      "root-contradiction": {
+        "checked_keys": 576,
+        "legal_keys": 0,
+        "restored_rows": []
+      },
+      "interior-contradiction": {
+        "checked_keys": 576,
+        "legal_keys": 0,
+        "restored_rows": []
+      },
+      "five-cards": {
+        "checked_keys": 9120,
+        "legal_keys": 32,
+        "restored_rows": []
+      }
+    },
+    "forced_refinement": {
+      "restoration": {
+        "row": 1,
+        "first_violated_edge": 24,
+        "edges": 2,
+        "clauses": 40,
+        "proposal": 1,
+        "awake_seconds": 0.01241549989208579
+      },
+      "candidates": 2,
+      "fork_observations": 2,
+      "duplicate_glyph": "UNSAT before restoration",
+      "false_deck": {
+        "sites_before": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "relaxed": "SAT",
+        "restored": "UNSAT"
+      },
+      "planted": {
+        "sites": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "restored": "SAT",
+        "replayed_messages": 4
+      }
+    },
+    "tied_counts_order": [
+      2,
+      3
+    ]
+  },
+  "production": {
+    "1580-fi1-960.prefix": {
+      "stock": {
+        "variables": 252115,
+        "clauses": 7340662,
+        "literals": 21562422
+      },
+      "refine": {
+        "variables": 358933,
+        "clauses": 7015044,
+        "literals": 20622006
+      },
+      "plan": {
+        "distinct_edges": 842,
+        "cap": 84,
+        "edge_counts": {
+          "0": 120,
+          "3": 1,
+          "4": 66,
+          "6": 1,
+          "7": 28,
+          "8": 80,
+          "9": 7,
+          "10": 43,
+          "11": 28,
+          "12": 12,
+          "13": 75,
+          "14": 26,
+          "15": 7,
+          "17": 9,
+          "18": 58,
+          "19": 78,
+          "20": 54,
+          "21": 29,
+          "24": 4,
+          "26": 116
+        },
+        "selected_rows": [
+          3,
+          6,
+          24,
+          9,
+          15,
+          17,
+          12,
+          14
+        ],
+        "selected_edges": 67,
+        "dormant_edges": 67,
+        "dormant_by_row": {
+          "3": 1,
+          "6": 1,
+          "24": 4,
+          "9": 7,
+          "15": 7,
+          "17": 9,
+          "12": 12,
+          "14": 26
+        }
+      },
+      "omitted_family_clauses": 541059,
+      "cut_state_bijection_clauses": 215441
+    },
+    "1580-en0-960.prefix": {
+      "stock": {
+        "variables": 256915,
+        "clauses": 7405671,
+        "literals": 21731802
+      },
+      "refine": {
+        "variables": 384481,
+        "clauses": 7021735,
+        "literals": 20623127
+      },
+      "plan": {
+        "distinct_edges": 842,
+        "cap": 84,
+        "edge_counts": {
+          "0": 54,
+          "1": 17,
+          "2": 14,
+          "3": 21,
+          "4": 72,
+          "5": 18,
+          "6": 17,
+          "7": 50,
+          "8": 27,
+          "10": 4,
+          "11": 18,
+          "12": 25,
+          "13": 42,
+          "14": 60,
+          "15": 4,
+          "17": 36,
+          "18": 53,
+          "19": 86,
+          "20": 27,
+          "21": 4,
+          "22": 11,
+          "23": 1,
+          "24": 8,
+          "26": 173
+        },
+        "selected_rows": [
+          23,
+          10,
+          15,
+          21,
+          24,
+          22,
+          2,
+          1,
+          6
+        ],
+        "selected_edges": 80,
+        "dormant_edges": 80,
+        "dormant_by_row": {
+          "23": 1,
+          "10": 4,
+          "15": 4,
+          "21": 4,
+          "24": 8,
+          "22": 11,
+          "2": 14,
+          "1": 17,
+          "6": 17
+        }
+      },
+      "omitted_family_clauses": 641224,
+      "cut_state_bijection_clauses": 257288
+    }
+  }
+}

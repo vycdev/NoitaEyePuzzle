@@ -1,0 +1,98 @@
+{
+  "tag": "1580-fi1-960-refine-prefix",
+  "status": "TIME_CAP",
+  "cap_seconds": 300,
+  "awake_seconds": 300.213,
+  "cpu_seconds": 297.347,
+  "peak_rss_bytes": 3502555136,
+  "started_utc": "2026-11-22T18:10:13.217043+00:00",
+  "ended_utc": "2026-11-22T18:15:13.431847+00:00",
+  "reaped": true,
+  "exit": 0,
+  "disk_free_bytes": 136396800000,
+  "script": "rr1622_prefix.py",
+  "output": {
+    "path": "generated/rr1622/runs/1580-fi1-960-refine-prefix.json",
+    "bytes": 1757,
+    "sha256": "ab768272259d439408374a84b2adc5166646d4813848bd89fdb8d28e53828b83"
+  },
+  "last_worker_status": "TIME_CAP",
+  "log": {
+    "path": "generated/rr1622/logs/1580-fi1-960-refine-prefix.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "sat": {
+    "restarts": 9385,
+    "conflicts": 90506,
+    "decisions": 1262811,
+    "propagations": 399556263
+  },
+  "build_seconds": 30.85956679098308,
+  "build_cpu_seconds": 30.682809999999996,
+  "elapsed_seconds": 297.791539708036,
+  "solve_seconds": 266.9319729170529,
+  "solve_cpu_seconds": 264.264889,
+  "initial_cnf": {
+    "variables": 358933,
+    "clauses": 7015044,
+    "literals": 20622006
+  },
+  "current_cnf": {
+    "variables": 358933,
+    "clauses": 7015044,
+    "literals": 20622006
+  },
+  "first_prefix_witness_seconds": null,
+  "candidates": 0,
+  "first_relaxed_proposal_seconds": null,
+  "restorations": [],
+  "row_plan": {
+    "distinct_edges": 842,
+    "cap": 84,
+    "edge_counts": {
+      "0": 120,
+      "3": 1,
+      "4": 66,
+      "6": 1,
+      "7": 28,
+      "8": 80,
+      "9": 7,
+      "10": 43,
+      "11": 28,
+      "12": 12,
+      "13": 75,
+      "14": 26,
+      "15": 7,
+      "17": 9,
+      "18": 58,
+      "19": 78,
+      "20": 54,
+      "21": 29,
+      "24": 4,
+      "26": 116
+    },
+    "selected_rows": [
+      3,
+      6,
+      24,
+      9,
+      15,
+      17,
+      12,
+      14
+    ],
+    "selected_edges": 67,
+    "dormant_edges": 67,
+    "dormant_by_row": {
+      "3": 1,
+      "6": 1,
+      "24": 4,
+      "9": 7,
+      "15": 7,
+      "17": 9,
+      "12": 12,
+      "14": 26
+    }
+  }
+}

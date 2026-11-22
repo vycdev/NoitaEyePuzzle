@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-22T18:05:16.513018+00:00",
+  "awake_seconds": 370.511,
+  "remaining_seconds": 6829.489,
+  "status": "ERROR",
+  "stage_name": "BUILD",
+  "reason": "RuntimeError('checks: ERROR\\nTraceback (most recent call last):\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rr1622_checks.py\", line 134, in <module>\\n    toys = finite_checks()\\n           ^^^^^^^^^^^^^^^\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rr1622_checks.py\", line 105, in finite_checks\\n    evidence = force_false_history(fork, q, [hold, cycle])\\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rr1622_checks.py\", line 56, in force_false_history\\n    assert departed[0] == fork and sum(path[:-1] == fork for path in pool.paths) == 2\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nAssertionError\\n')"
+}

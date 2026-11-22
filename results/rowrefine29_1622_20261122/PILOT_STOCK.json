@@ -1,0 +1,118 @@
+{
+  "utc": "2026-11-22T18:10:13.215294+00:00",
+  "awake_seconds": 667.211,
+  "remaining_seconds": 6532.789,
+  "status": "PASS",
+  "row": {
+    "case": "1580-fi1-960",
+    "layout": "floor-01-rev",
+    "arm": "stock",
+    "shuffle": false,
+    "caps": {
+      "prefix": 300,
+      "ending": 30
+    },
+    "prefix": {
+      "tag": "1580-fi1-960-stock-prefix",
+      "status": "SAT",
+      "cap_seconds": 300,
+      "awake_seconds": 183.42,
+      "cpu_seconds": 181.658,
+      "peak_rss_bytes": 3614687232,
+      "started_utc": "2026-11-22T18:07:07.028780+00:00",
+      "ended_utc": "2026-11-22T18:10:10.450346+00:00",
+      "reaped": true,
+      "exit": 0,
+      "disk_free_bytes": 136396800000,
+      "script": "rr1622_prefix.py",
+      "output": {
+        "path": "generated/rr1622/runs/1580-fi1-960-stock-prefix.json",
+        "bytes": 22313,
+        "sha256": "1e4ce19823bce1bc4c7c5096548079be9993e78db2b8a12803c90829a477a90f"
+      },
+      "last_worker_status": "SAT",
+      "log": {
+        "path": "generated/rr1622/logs/1580-fi1-960-stock-prefix.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sat": {
+        "restarts": 5533,
+        "conflicts": 47104,
+        "decisions": 274605,
+        "propagations": 207447362
+      },
+      "build_seconds": 31.584821332944557,
+      "build_cpu_seconds": 31.398991000000002,
+      "elapsed_seconds": 180.9716356669087,
+      "solve_seconds": 149.38681433396414,
+      "solve_cpu_seconds": 147.88709,
+      "initial_cnf": {
+        "variables": 252115,
+        "clauses": 7340662,
+        "literals": 21562422
+      },
+      "current_cnf": {
+        "variables": 252115,
+        "clauses": 7340662,
+        "literals": 21562422
+      },
+      "first_prefix_witness_seconds": 180.909307707916,
+      "candidates": 1,
+      "first_relaxed_proposal_seconds": null,
+      "restorations": [],
+      "row_plan": null
+    },
+    "prefix_replays": 9,
+    "ending": {
+      "tag": "1580-fi1-960-stock-ending",
+      "status": "C1_PICK",
+      "cap_seconds": 30,
+      "awake_seconds": 2.69,
+      "cpu_seconds": 2.396,
+      "peak_rss_bytes": 71368704,
+      "started_utc": "2026-11-22T18:10:10.469570+00:00",
+      "ended_utc": "2026-11-22T18:10:13.159778+00:00",
+      "reaped": true,
+      "exit": 0,
+      "disk_free_bytes": 136396800000,
+      "script": "cf1617_ending.py",
+      "output": {
+        "path": "generated/rr1622/runs/1580-fi1-960-stock-ending.json",
+        "bytes": 44469,
+        "sha256": "a50f70b70689f2d7aeaf5cc75a9107a1c961c339704ba8c4ca5717af0d3d7229"
+      },
+      "last_worker_status": "C1_PICK",
+      "log": {
+        "path": "generated/rr1622/logs/1580-fi1-960-stock-ending.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "endings_found": 1,
+      "seed_legal": true,
+      "first_seconds": 0.027759707998484373,
+      "rule": "R2"
+    },
+    "ending_replays": {
+      "witness": 9,
+      "certificate": 9
+    },
+    "grade": {
+      "correct": 1027,
+      "characters": 1027,
+      "threshold": 1007,
+      "legal_key": true,
+      "exact_messages": 9,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    },
+    "qualifies": true,
+    "legal_ending": true,
+    "stage": "qualified"
+  }
+}
