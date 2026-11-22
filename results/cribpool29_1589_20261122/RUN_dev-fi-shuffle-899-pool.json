@@ -1,0 +1,87 @@
+{
+  "utc": "2026-11-22T04:00:23.836794+00:00",
+  "awake_seconds": 1137.2980505408486,
+  "remaining_seconds": 11462.701949459151,
+  "free_disk_bytes": 142131200000,
+  "status": "TIME_CAP",
+  "phase": "pool",
+  "job": "dev-fi-shuffle-899-pool",
+  "cap_seconds": 600,
+  "watchdog": "time",
+  "started_utc": "2026-11-22T03:50:23.651422+00:00",
+  "elapsed_awake_seconds": 600.1882210840704,
+  "cpu_seconds": 299.597313,
+  "peak_rss_bytes": 3279159296,
+  "exit_code": -9,
+  "reaped": true,
+  "launch_free_bytes": 142131200000,
+  "second_launch_free_inactive_bytes": 14680817664,
+  "packet": {
+    "path": "generated/cp1589/inputs/dev-fi-shuffle-899.json",
+    "bytes": 20690,
+    "sha256": "c41f45c6b61e7626771416af26f8849b02b200ff94ba9f5c072570b305472250"
+  },
+  "prefix_certificate": null,
+  "log": {
+    "path": "generated/cp1589/tmp/dev-fi-shuffle-899-pool.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "output": {
+    "path": "generated/cp1589/outputs/dev-fi-shuffle-899-pool.json",
+    "bytes": 1115,
+    "sha256": "1cd2750f36f9d7ce19b848a0cc083d55de3f30adcb89894f84d1954b3c235af3"
+  },
+  "solver": {
+    "status": "SEARCHING",
+    "elapsed_seconds": 598.9444937090157,
+    "build_seconds": 22.651852667098865,
+    "initial_cnf": {
+      "variables": 249089,
+      "clauses": 6538981,
+      "literals": 19193611
+    },
+    "current_cnf": {
+      "variables": 274172,
+      "clauses": 7284871,
+      "literals": 21241776
+    },
+    "initial_assumptions": 811,
+    "remaining_assumptions": 206,
+    "assumptions_dropped": 605,
+    "key_entries_dropped": 605,
+    "core_rounds": [
+      {
+        "seconds": 37.976712625008076,
+        "dropped": 195,
+        "remaining": 616
+      },
+      {
+        "seconds": 38.328425542102195,
+        "dropped": 241,
+        "remaining": 375
+      },
+      {
+        "seconds": 50.547345750033855,
+        "dropped": 120,
+        "remaining": 255
+      },
+      {
+        "seconds": 175.50121925002895,
+        "dropped": 49,
+        "remaining": 206
+      }
+    ],
+    "refinement_rounds": 2,
+    "first_model_seconds": 34.23941758403089,
+    "sat": {
+      "restarts": 4313,
+      "conflicts": 143874,
+      "decisions": 531469,
+      "propagations": 421911521
+    },
+    "text_blocking_clauses": 0,
+    "peak_rss_bytes": 3279159296,
+    "hint": true
+  }
+}

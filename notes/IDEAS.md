@@ -1,3 +1,24 @@
+## Daily summary — November 22, 2026, step 1589
+
+We tested whether choosing among several valid endings helps read synthetic messages.
+The language rule recovered every letter in one English case and declined to choose in the other.
+The shuffled Finnish control stopped with an empty pool and no language choice.
+In the harder English case, 72 of the 128 missing letters were fixed and 56 could vary without changing the encoded messages.
+The next test will look for legal endings farther from the ones already found.
+
+## Step 1589 · CRIBPOOL29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1589-EXACT | Incrementally block legal W4 texts and compare the complete set against brute-force keys. | PASS on 63 toys with both phase settings, including 24 impossible cases. |
+| 1589-CRIBPOOL29 | Pool W4 completions and apply frozen C1 to withheld practice text. | POOL-MISS-899. C1 abstained on development English. Its hinted pool held 12 distinct texts, with 0 planted matches and 0 within 20 letters. Blocked-letter queries proved 72 of 128 withheld positions forced, found legal disagreement at 56 and left 0 unresolved. UNCLEAR for the Eye puzzle. [Report](CRIBPOOL29_20261122.md) |
+
+| Law | Cards | Geometry and readers | Known | Qualifying plants | Awake budget s |
+| --- | ---: | --- | ---: | --- | --- |
+| W4 | 29 | Eye geometry, floor, untied | 899 | 2/4 | 900 pool, 600 shuffle, retained phase A |
+
+<!-- End step 1589 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1583
 
 We tested whether solving the known openings first helps recover the missing endings of practice messages.

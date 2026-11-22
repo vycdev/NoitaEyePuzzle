@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-22T04:01:23.396382+00:00",
+  "awake_seconds": 1196.8578428748297,
+  "remaining_seconds": 11403.14215712517,
+  "free_disk_bytes": 142131200000,
+  "status": "K_CAP",
+  "phase": "pool",
+  "job": "dev-en-899-pool-plain",
+  "cap_seconds": 900,
+  "watchdog": null,
+  "started_utc": "2026-11-22T04:00:24.137623+00:00",
+  "elapsed_awake_seconds": 59.27029495802708,
+  "cpu_seconds": 28.97392,
+  "peak_rss_bytes": 1854210048,
+  "exit_code": 0,
+  "reaped": true,
+  "launch_free_bytes": 142131200000,
+  "second_launch_free_inactive_bytes": 13889454080,
+  "packet": {
+    "path": "generated/cp1589/inputs/dev-en-899.json",
+    "bytes": 20699,
+    "sha256": "771c929a5cf26ac255630bb4429e15846c245ae9108e6b532d8a1e8856784a79"
+  },
+  "prefix_certificate": null,
+  "log": {
+    "path": "generated/cp1589/tmp/dev-en-899-pool-plain.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "output": {
+    "path": "generated/cp1589/outputs/dev-en-899-pool-plain.json",
+    "bytes": 358474,
+    "sha256": "ce5fc795ed33273807e49af1915de8683c84f3d9f2aa708a3e8b61f4a10b2398"
+  },
+  "solver": {
+    "status": "K_CAP",
+    "elapsed_seconds": 58.849196875002235,
+    "build_seconds": 21.816493958001956,
+    "initial_cnf": {
+      "variables": 248524,
+      "clauses": 6531169,
+      "literals": 19175275
+    },
+    "current_cnf": {
+      "variables": 320343,
+      "clauses": 7838986,
+      "literals": 22908900
+    },
+    "initial_assumptions": 811,
+    "remaining_assumptions": 241,
+    "assumptions_dropped": 570,
+    "key_entries_dropped": 570,
+    "core_rounds": [
+      {
+        "seconds": 44.13467204105109,
+        "dropped": 249,
+        "remaining": 562
+      },
+      {
+        "seconds": 45.82243720802944,
+        "dropped": 321,
+        "remaining": 241
+      }
+    ],
+    "refinement_rounds": 6,
+    "first_model_seconds": 33.0434945410816,
+    "sat": {
+      "restarts": 233,
+      "conflicts": 2113,
+      "decisions": 1044042,
+      "propagations": 20550748
+    },
+    "text_blocking_clauses": 12,
+    "peak_rss_bytes": 1854210048,
+    "hint": false
+  }
+}
