@@ -1,3 +1,20 @@
+## Daily summary — November 22, 2026, step 1599
+
+We prepared four synthetic puzzle cases and four shuffled controls for a test.
+The earlier practice answer still reproduced all nine of its encoded messages.
+The new files told us which letters the solver should receive, but did not supply the letters themselves.
+We recorded all eight runs as skipped and kept the answers sealed.
+An isolated evaluator can prepare the required letters for a future blind run.
+
+## Step 1599 · W4GATE960
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1599-W4-REPLAY | The retained practice certificate and grader still reproduce the recorded checks. | Nine exact replays and agreement with brute force. | Verify the certificate, both plans, eight packet hashes and the exact grading toy. | PASS. Nine message replays and 64 toy queries matched. [Report](W4GATE960_20261122.md) |
+| 1599-W4GATE960 | The frozen W4 pipeline can read the hidden endings of fresh synthetic floor-reader messages with 960 letters supplied. | At least three qualifying roots and four silent shuffled controls. | Freeze the 900 plus 900 second run and seal outputs before evaluation. | INCOMPLETE. All eight public files omit the supplied letter values. Eight skipped, zero grades, answers closed. [Report](W4GATE960_20261122.md) |
+
+<!-- End step 1599 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1593
 
 We tested two ways to keep a puzzle solver within its memory allowance.
@@ -33628,3 +33645,31 @@ The reader-first search ruled out 509 proposed reader maps on the Finnish practi
 | Law | Cards | Readers and geometry | Ties | Known letters | Result | Awake budget |
 | --- | ---: | --- | ---: | --- | --- | --- |
 | W4 | 29 | Free readers modulo rotation, nine messages | Untied | Whole text, 1,027 | 0/4, FI0 attempted. Remaining plants unrun under the frozen rule. | 1,800 s per plant, 600 s per control, 4 GiB per solver |
+
+<!-- Folded step1597_IDEAS_ROWS.md sha256 4ec832a7db1d50315f945f48523d356d779f501657cb78a3442c1e3d70270c88 -->
+
+## Step 1597 · PREFIXREAD29
+
+At four letters per message, the reset openings still allow all 11,793,600 reader maps over the six letters seen, so the free-reader pilot stopped without a key. The whole-text shuffled control was impossible, the fresh random key gave the same opening counts, and no new readable text appeared.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1597-PREFIXREAD29 | Shared reset openings might shrink free W4 readers enough for the fixed-reader whole-text checker. Grow the exact joint projection across all nine practice openings and compare a suffix shuffle and a new random key. | UNCLEAR / PREFIX-WIDE. Legal maps 19,656/19,656 at depth 3 and 11,793,600/11,793,600 at depth 4 by constructive audit. The frozen FI0 search proved at least 2,527,200 at depth 4 in 100.95 case CPU seconds. Whole-text shuffle UNSAT at root. See `notes/PREFIXREAD29_20261122.md`. |
+
+| Law | Cards | Readers and geometry | Known letters | Result | Awake budget |
+| --- | ---: | --- | ---: | --- | --- |
+| W4 | 29 | Free modulo rotation, nine messages reset to one unknown deck | 1,027 | 0/4, FI0 attempted. Panel stopped by the frozen width rule. | 1,800 s per plant, 4 GiB |
+
+<!-- Folded step1598_IDEAS_ROWS.md sha256 bbebf2c1c64f80df5779f9d5ca55771e65d1e1a18544eed513a5c194bef0667e -->
+
+# Step 1598 · RETURNPATH29
+
+The return-path clauses held for every toy and planted key tested, and the W4 English practice puzzle certified again with all nine messages replayed. The W8 English pilot delivered 20 proposals and fixed only 0.70% of false support bits beyond the adjacent constraints, so the frozen rule skipped the main searches.
+
+| ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1598-RETURNPATH29-EXACT | Trace repeated glyphs between fixed readers and project necessary move endpoints to support-only clauses. Check both proposal encodings and every matching brute-force key. | Matched all 12 toy key sets and checked all 956 matching keys and four full-size planted keys. |
+| 1598-RETURNPATH29-W4 | Add the clauses to both proposal stages and repeat the pinned 29-card W4 English pilot and suffix shuffle. | Certified in 136.57 awake seconds after 21 proposals. The shuffle was UNSAT after 10.46 seconds and zero proposals. |
+| 1598-RETURNPATH29-W8 | Require 60 proposals in 600 seconds or 25% newly fixed false support bits on the 29-card W8 English practice packet. | NOTHING for the pilot power rule. PATH-WEAK at 20 proposals and 4/568 bits (0.70%). The longer W8 and W4 33 searches were unrun. |
+
+[Report](RETURNPATH29_20261122.md)
