@@ -1,0 +1,375 @@
+{
+  "utc": "2026-11-22T05:57:53.616508+00:00",
+  "awake_seconds": 1821.4121756670065,
+  "remaining_seconds": 10778.587824332993,
+  "free_disk_bytes": 141312000000,
+  "status": "PASS",
+  "toys": {
+    "tag": "rotation-toys",
+    "remedy": "R1",
+    "mode": "toys",
+    "packet": {
+      "path": "generated/rf1594/packets/toys.json",
+      "bytes": 22,
+      "sha256": "97ce7525cd0dc77cdd079f56289be4e1c24c7c3cf7870fab10c4746ef1ffad34"
+    },
+    "status": "PASS",
+    "budget_seconds": 300,
+    "awake_seconds": 34.38144466700032,
+    "cpu_seconds": 27.385528,
+    "peak_rss_bytes": 59703296,
+    "launched_utc": "2026-11-22T05:31:25.975871+00:00",
+    "finished_utc": "2026-11-22T05:32:00.351601+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 16599252992,
+    "free_disk_bytes": 141312000000,
+    "solver": {
+      "status": "PASS",
+      "seed": 1587007,
+      "trials": [
+        {
+          "cards": 5,
+          "label": "plant",
+          "anchor": 1,
+          "full": 50,
+          "pinned": 10,
+          "expanded": 50,
+          "windows": 28,
+          "pairs": [
+            {
+              "letters": [
+                0,
+                0
+              ],
+              "windows": 4,
+              "allowed": [
+                0
+              ]
+            },
+            {
+              "letters": [
+                0,
+                1
+              ],
+              "windows": 15,
+              "allowed": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "letters": [
+                1,
+                1
+              ],
+              "windows": 9,
+              "allowed": [
+                0
+              ]
+            }
+          ],
+          "domains": [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0
+            ]
+          ],
+          "exact_pair_offset_oracle": true,
+          "elapsed": 0.5840592910535634
+        },
+        {
+          "cards": 5,
+          "label": "conflict",
+          "anchor": 1,
+          "full": 0,
+          "pinned": 0,
+          "expanded": 0,
+          "windows": 28,
+          "pairs": [
+            {
+              "letters": [
+                0,
+                0
+              ],
+              "windows": 4,
+              "allowed": []
+            },
+            {
+              "letters": [
+                0,
+                1
+              ],
+              "windows": 15,
+              "allowed": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "letters": [
+                1,
+                1
+              ],
+              "windows": 9,
+              "allowed": [
+                0
+              ]
+            }
+          ],
+          "domains": [
+            [],
+            []
+          ],
+          "exact_pair_offset_oracle": true,
+          "elapsed": 0.5595672919880599
+        },
+        {
+          "cards": 6,
+          "label": "plant",
+          "anchor": 0,
+          "full": 72,
+          "pinned": 12,
+          "expanded": 72,
+          "windows": 33,
+          "pairs": [
+            {
+              "letters": [
+                0,
+                0
+              ],
+              "windows": 9,
+              "allowed": [
+                0
+              ]
+            },
+            {
+              "letters": [
+                0,
+                1
+              ],
+              "windows": 15,
+              "allowed": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "letters": [
+                1,
+                1
+              ],
+              "windows": 9,
+              "allowed": [
+                0
+              ]
+            }
+          ],
+          "domains": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "exact_pair_offset_oracle": true,
+          "elapsed": 4.233124249964021
+        },
+        {
+          "cards": 7,
+          "label": "plant",
+          "anchor": 0,
+          "full": 105,
+          "pinned": 15,
+          "expanded": 105,
+          "windows": 40,
+          "pairs": [
+            {
+              "letters": [
+                0,
+                0
+              ],
+              "windows": 6,
+              "allowed": [
+                0
+              ]
+            },
+            {
+              "letters": [
+                0,
+                1
+              ],
+              "windows": 30,
+              "allowed": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "letters": [
+                1,
+                1
+              ],
+              "windows": 4,
+              "allowed": [
+                0
+              ]
+            }
+          ],
+          "domains": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          ],
+          "exact_pair_offset_oracle": true,
+          "elapsed": 28.272229874972254
+        }
+      ]
+    }
+  },
+  "projections": {
+    "tag": "fi0",
+    "remedy": "R1",
+    "mode": "domains",
+    "packet": {
+      "path": "generated/fr1587/packets/free-fi0.json",
+      "bytes": 20229,
+      "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+    },
+    "status": "PASS",
+    "budget_seconds": 2100,
+    "awake_seconds": 1542.6732847499661,
+    "cpu_seconds": 1187.5723990000001,
+    "peak_rss_bytes": 363757568,
+    "launched_utc": "2026-11-22T05:32:00.367915+00:00",
+    "finished_utc": "2026-11-22T05:57:43.041148+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 15023177728,
+    "free_disk_bytes": 141312000000,
+    "solver": {
+      "status": "PASS",
+      "anchor": 0,
+      "gap": 12,
+      "cards": 29,
+      "alphabet": 27,
+      "windows": 271,
+      "window_groups": 95,
+      "checked_offsets": 2498,
+      "offset_candidates": 9828,
+      "offsets_removed": 0,
+      "reduced_pairs": 0,
+      "unanchored_sites": 783,
+      "anchored_sites": 729,
+      "remaining_sites": 729,
+      "largest_pair_cnf_clauses": 443207,
+      "solver_totals": {
+        "restarts": 211611,
+        "conflicts": 5605350,
+        "decisions": 58542417,
+        "propagations": 5301231813
+      }
+    },
+    "table": {
+      "path": "results/freerot29_1594_20261122/DOMAINS_fi0.json",
+      "bytes": 164268,
+      "sha256": "22dd1a0bb704feddf6ef16fac928e09365930b3165e573fd4b9f36e6aff9d874"
+    }
+  },
+  "supplied": {
+    "tag": "supplied-r1-fi0",
+    "remedy": "R1",
+    "mode": "supplied",
+    "packet": {
+      "path": "generated/fr1587/packets/free-fi0.json",
+      "bytes": 20229,
+      "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+    },
+    "status": "SAT",
+    "budget_seconds": 120,
+    "awake_seconds": 10.551639165962115,
+    "cpu_seconds": 9.37655,
+    "peak_rss_bytes": 957448192,
+    "launched_utc": "2026-11-22T05:57:43.062458+00:00",
+    "finished_utc": "2026-11-22T05:57:53.610042+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 16609787904,
+    "free_disk_bytes": 141312000000,
+    "solver": {
+      "status": "SAT",
+      "elapsed": 10.186350999982096,
+      "build_and_root_seconds": 6.050024125026539,
+      "initial_cnf": {
+        "variables": 245291,
+        "clauses": 3376908,
+        "literals": 10170665
+      },
+      "load_peak_rss_bytes": 483672064,
+      "native_clauses": {
+        "irredundant": 3253496,
+        "redundant": 0
+      },
+      "sat": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 32387,
+        "propagations": 248923
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "sparse_lane_links": 909,
+        "emissions": 39,
+        "deferred_emissions": 879,
+        "free_adjacent_pairs": 173,
+        "exact_return_endpoints": 122,
+        "exact_return_path_steps": 333,
+        "rotation_anchors": 1
+      },
+      "first_model_seconds": 10.164471582975239,
+      "search_cnf": {
+        "variables": 245291,
+        "clauses": 3376909,
+        "literals": 10170666
+      },
+      "r1_clauses": 0
+    },
+    "certificate": {
+      "path": "results/freerot29_1594_20261122/CERT_supplied-r1-fi0.json",
+      "bytes": 18416,
+      "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+    },
+    "replayed_messages": 9
+  }
+}

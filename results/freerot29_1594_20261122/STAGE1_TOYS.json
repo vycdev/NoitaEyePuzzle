@@ -1,0 +1,259 @@
+{
+  "utc": "2026-11-22T05:32:00.352968+00:00",
+  "awake_seconds": 268.1550202500075,
+  "remaining_seconds": 12331.844979749992,
+  "free_disk_bytes": 141312000000,
+  "status": "PASS",
+  "test": {
+    "tag": "rotation-toys",
+    "remedy": "R1",
+    "mode": "toys",
+    "packet": {
+      "path": "generated/rf1594/packets/toys.json",
+      "bytes": 22,
+      "sha256": "97ce7525cd0dc77cdd079f56289be4e1c24c7c3cf7870fab10c4746ef1ffad34"
+    },
+    "status": "PASS",
+    "budget_seconds": 300,
+    "awake_seconds": 34.38144466700032,
+    "cpu_seconds": 27.385528,
+    "peak_rss_bytes": 59703296,
+    "launched_utc": "2026-11-22T05:31:25.975871+00:00",
+    "finished_utc": "2026-11-22T05:32:00.351601+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 16599252992,
+    "free_disk_bytes": 141312000000,
+    "solver": {
+      "status": "PASS",
+      "seed": 1587007,
+      "trials": [
+        {
+          "cards": 5,
+          "label": "plant",
+          "anchor": 1,
+          "full": 50,
+          "pinned": 10,
+          "expanded": 50,
+          "windows": 28,
+          "pairs": [
+            {
+              "letters": [
+                0,
+                0
+              ],
+              "windows": 4,
+              "allowed": [
+                0
+              ]
+            },
+            {
+              "letters": [
+                0,
+                1
+              ],
+              "windows": 15,
+              "allowed": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "letters": [
+                1,
+                1
+              ],
+              "windows": 9,
+              "allowed": [
+                0
+              ]
+            }
+          ],
+          "domains": [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0
+            ]
+          ],
+          "exact_pair_offset_oracle": true,
+          "elapsed": 0.5840592910535634
+        },
+        {
+          "cards": 5,
+          "label": "conflict",
+          "anchor": 1,
+          "full": 0,
+          "pinned": 0,
+          "expanded": 0,
+          "windows": 28,
+          "pairs": [
+            {
+              "letters": [
+                0,
+                0
+              ],
+              "windows": 4,
+              "allowed": []
+            },
+            {
+              "letters": [
+                0,
+                1
+              ],
+              "windows": 15,
+              "allowed": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "letters": [
+                1,
+                1
+              ],
+              "windows": 9,
+              "allowed": [
+                0
+              ]
+            }
+          ],
+          "domains": [
+            [],
+            []
+          ],
+          "exact_pair_offset_oracle": true,
+          "elapsed": 0.5595672919880599
+        },
+        {
+          "cards": 6,
+          "label": "plant",
+          "anchor": 0,
+          "full": 72,
+          "pinned": 12,
+          "expanded": 72,
+          "windows": 33,
+          "pairs": [
+            {
+              "letters": [
+                0,
+                0
+              ],
+              "windows": 9,
+              "allowed": [
+                0
+              ]
+            },
+            {
+              "letters": [
+                0,
+                1
+              ],
+              "windows": 15,
+              "allowed": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "letters": [
+                1,
+                1
+              ],
+              "windows": 9,
+              "allowed": [
+                0
+              ]
+            }
+          ],
+          "domains": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "exact_pair_offset_oracle": true,
+          "elapsed": 4.233124249964021
+        },
+        {
+          "cards": 7,
+          "label": "plant",
+          "anchor": 0,
+          "full": 105,
+          "pinned": 15,
+          "expanded": 105,
+          "windows": 40,
+          "pairs": [
+            {
+              "letters": [
+                0,
+                0
+              ],
+              "windows": 6,
+              "allowed": [
+                0
+              ]
+            },
+            {
+              "letters": [
+                0,
+                1
+              ],
+              "windows": 30,
+              "allowed": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "letters": [
+                1,
+                1
+              ],
+              "windows": 4,
+              "allowed": [
+                0
+              ]
+            }
+          ],
+          "domains": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          ],
+          "exact_pair_offset_oracle": true,
+          "elapsed": 28.272229874972254
+        }
+      ]
+    }
+  }
+}

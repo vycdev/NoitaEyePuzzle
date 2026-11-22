@@ -1,0 +1,111 @@
+{
+  "utc": "2026-11-22T05:28:54.072278+00:00",
+  "awake_seconds": 81.87508541706484,
+  "remaining_seconds": 12518.124914582935,
+  "free_disk_bytes": 141312000000,
+  "status": "PASS",
+  "certificates": {
+    "fi0": {
+      "certificate": {
+        "path": "results/w4layout29_1585_20261122/CERT_panel-fi0.json",
+        "bytes": 18441,
+        "sha256": "a950ad91efc0abc3ea277d08b5377f78dff7243ef07d2dc94ba9675961a13232"
+      },
+      "messages": 9
+    },
+    "fi1": {
+      "certificate": {
+        "path": "results/w4freeread29_1587_20261122/CERT_p1-fi1-floor-01-rev-R1.json",
+        "bytes": 18401,
+        "sha256": "6934faddac02e360b52852bbf34c870b2801c5b99b8f8849b35a1ddea39f3e5d"
+      },
+      "messages": 9
+    },
+    "en0": {
+      "certificate": {
+        "path": "results/w4freeread29_1587_20261122/CERT_p2-en0-stride-01-R1.json",
+        "bytes": 18415,
+        "sha256": "b0daa6c628b6687cc1ba059048b57b30a0979cd752ea91933e2e0e89dd37afc7"
+      },
+      "messages": 9
+    },
+    "supplied-M1": {
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M1.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9
+    },
+    "supplied-M2": {
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M2.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9
+    },
+    "supplied-M3": {
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M3.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9
+    },
+    "supplied-M3R": {
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M3R.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9
+    }
+  },
+  "shuffle": {
+    "path": "generated/fr1587/packets/free-shuffle-fi0.json",
+    "bytes": 20229,
+    "sha256": "13d51efff78147e80b88955b56b8dad6f9ac4d874467eaf6cc464be18b2d583d"
+  },
+  "suffix_changes": 114,
+  "lean_formula": {
+    "tag": "pin-fi0-counts",
+    "remedy": "space-efficient+M3R",
+    "mode": "counts",
+    "packet": {
+      "path": "generated/fr1587/packets/free-fi0.json",
+      "bytes": 20229,
+      "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+    },
+    "status": "PASS",
+    "budget_seconds": 120,
+    "awake_seconds": 6.932385416934267,
+    "cpu_seconds": 5.660889,
+    "peak_rss_bytes": 483508224,
+    "launched_utc": "2026-11-22T05:28:47.146671+00:00",
+    "finished_utc": "2026-11-22T05:28:54.071014+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 15528984576,
+    "free_disk_bytes": 141312000000,
+    "solver": {
+      "status": "PASS",
+      "initial_cnf": {
+        "variables": 245291,
+        "clauses": 3376908,
+        "literals": 10170665
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "sparse_lane_links": 909,
+        "emissions": 39,
+        "deferred_emissions": 879,
+        "free_adjacent_pairs": 173,
+        "exact_return_endpoints": 122,
+        "exact_return_path_steps": 333
+      }
+    }
+  }
+}

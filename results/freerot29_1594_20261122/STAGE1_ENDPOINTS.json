@@ -1,0 +1,57 @@
+{
+  "utc": "2026-11-22T05:51:19.732039+00:00",
+  "awake_seconds": 1427.5289321250748,
+  "remaining_seconds": 11172.471067874925,
+  "free_disk_bytes": 141312000000,
+  "status": "PASS",
+  "projection": {
+    "tag": "fi0-endpoints",
+    "remedy": "R1-endpoints",
+    "mode": "domains",
+    "packet": {
+      "path": "generated/fr1587/packets/free-fi0.json",
+      "bytes": 20229,
+      "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+    },
+    "status": "PASS",
+    "budget_seconds": 900,
+    "awake_seconds": 117.3080277920235,
+    "cpu_seconds": 65.402992,
+    "peak_rss_bytes": 182239232,
+    "launched_utc": "2026-11-22T05:49:22.430700+00:00",
+    "finished_utc": "2026-11-22T05:51:19.718298+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 16505995264,
+    "free_disk_bytes": 141312000000,
+    "solver": {
+      "status": "PASS",
+      "anchor": 0,
+      "gap": 12,
+      "cards": 29,
+      "alphabet": 27,
+      "observations": "endpoints",
+      "windows": 271,
+      "window_groups": 95,
+      "checked_offsets": 2498,
+      "offset_candidates": 9828,
+      "offsets_removed": 0,
+      "reduced_pairs": 0,
+      "unanchored_sites": 783,
+      "anchored_sites": 729,
+      "remaining_sites": 729,
+      "largest_pair_cnf_clauses": 251684,
+      "solver_totals": {
+        "restarts": 1614,
+        "conflicts": 180978,
+        "decisions": 25904715,
+        "propagations": 135069593
+      }
+    },
+    "table": {
+      "path": "results/freerot29_1594_20261122/DOMAINS_fi0-endpoints.json",
+      "bytes": 164295,
+      "sha256": "f1c114d2e6c011cf169f7649eee9d05b6c9f02fe4a3fc6b731e189f4c32f5af3"
+    }
+  }
+}
