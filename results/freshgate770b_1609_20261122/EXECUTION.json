@@ -1,0 +1,50 @@
+{
+  "frozen_commit": "233b6c82b",
+  "helpers": [
+    {
+      "path": "generated/fg1609/preflight.py",
+      "bytes": 3876,
+      "sha256": "170bcfd698b3d7815bf781702cdbeff16b31ae90448fc08cf758d5d04f5e1515"
+    },
+    {
+      "path": "generated/fg1609/source_audit.py",
+      "bytes": 14776,
+      "sha256": "bf9dc994a81fcdf3b2440ac9cc633d27b358d3ef3d583c2bd6916c23eb641b41"
+    },
+    {
+      "path": "generated/fg1609/wiki_sources.py",
+      "bytes": 8756,
+      "sha256": "72475f6e91c9103bac6f9d652e38d35ec04201bfc7a6cffba4cd8727988d62f2"
+    },
+    {
+      "path": "generated/fg1609/bootstrap/sitecustomize.py",
+      "bytes": 605,
+      "sha256": "31151e363e621961266760f1ca06de442da275ea26fb97bb462cb6275d770bf1"
+    },
+    {
+      "path": "generated/fg1609/run_stage.py",
+      "bytes": 3842,
+      "sha256": "141bde4a6448bef0d185e80b743c0d1c407dc81a9996258f63d09c56b9fd0eb4"
+    },
+    {
+      "path": "scripts/fg1609_runtime.py",
+      "bytes": 840,
+      "sha256": "0bf2d1a0b40b349da7d70c25a1ff23620c79ccef98a20d0eaf03b7fb46c07a4a"
+    }
+  ],
+  "limits": {
+    "preflight_s": 900,
+    "sources_s": 3600,
+    "pack_s": 1200,
+    "search_s": 8100,
+    "grade_s": 1200,
+    "total_s": 14400
+  },
+  "runtime_adapter": "Relocate frozen task paths and apply the 1609 stage deadlines. All frozen builder, exporter, search, selector and grader bytes are unchanged.",
+  "commands": [
+    "~/eyeloop/venv/bin/python -B generated/fg1609/run_stage.py pack",
+    "~/eyeloop/venv/bin/python -B generated/fg1609/run_stage.py search",
+    "~/eyeloop/venv/bin/python -B generated/fg1609/run_stage.py grade"
+  ],
+  "source_postcheck": "Verified the print citation aliases against the same metadata snapshot, then removed the citation line and rechecked the retained prose and all fingerprints."
+}

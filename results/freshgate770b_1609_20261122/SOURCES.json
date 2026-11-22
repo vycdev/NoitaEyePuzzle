@@ -1,0 +1,265 @@
+{
+  "origin_commit": "4541123acd4708c69ea41940f7411e0898f56d17",
+  "selection_seed": 1608004,
+  "catalogues": {
+    "1608 EN": {
+      "attempts": [
+        {
+          "id": "PG:67321",
+          "disposition": "accepted"
+        }
+      ],
+      "catalogue_rows": 96,
+      "frozen_alias_matches": 83,
+      "screened": 13,
+      "dispositions": {
+        "catalogue_alias": 11,
+        "panel_alias": 1,
+        "accepted": 1
+      }
+    },
+    "Gutenberg CSV fi": {
+      "attempts": [],
+      "catalogue_rows": 3697,
+      "frozen_alias_matches": 3697,
+      "screened": 3697,
+      "dispositions": {
+        "catalogue_alias": 3686,
+        "panel_alias": 11
+      }
+    },
+    "Wikisource fi": {
+      "author_categories": 270,
+      "catalogued_pages": 439,
+      "works": 439,
+      "works_missing_author": 131,
+      "attempts": [
+        {
+          "id": "WSFI:19389",
+          "disposition": "capture_rejected",
+          "reason": "Wikisource edition lacked enough marked prose"
+        },
+        {
+          "id": "WSFI:19383",
+          "disposition": "accepted"
+        }
+      ],
+      "catalogue_rows": 308,
+      "frozen_alias_matches": 278,
+      "screened": 28,
+      "dispositions": {
+        "catalogue_alias": 26,
+        "capture_rejected": 1,
+        "accepted": 1
+      },
+      "metadata_capture": {
+        "path": "generated/fg1609/sources/wikisource-api.jsonl",
+        "bytes": 176684,
+        "sha256": "e1e37a364fe2537e7476235188d79ce44325c108e7a90e69f9ff509243e6020a"
+      },
+      "retried_error": "HTTP Error 429: Too Many Requests"
+    },
+    "Doria/Digi fi": {
+      "status": "not reached"
+    },
+    "Gutenberg CSV en": {
+      "status": "not reached",
+      "catalogue_rows": 62161
+    }
+  },
+  "books": {
+    "EN0": {
+      "case": "EN0",
+      "id": "PG:67788",
+      "title": "Through Colonial Doorways",
+      "author": "Anne Hollingsworth Wharton",
+      "language": "english",
+      "catalog_url": "https://www.gutenberg.org/ebooks/67788",
+      "raw": {
+        "path": "generated/fg1609/sources/67788/raw.txt",
+        "bytes": 258371,
+        "sha256": "5f4f1764549b4b1b504723f817b17e289fd8ff30429800972318a2862bed9149"
+      },
+      "body": {
+        "path": "generated/fg1609/sources/67788/body.txt",
+        "bytes": 253198,
+        "sha256": "5849a1aedd0494c0465c694b6e172b668fc112653c8e16f017122a1e33635aef"
+      },
+      "aliases": {
+        "ids": [
+          67788
+        ],
+        "author": [
+          "Anne Hollingsworth Wharton",
+          "Wharton Anne Hollingsworth"
+        ],
+        "title": [
+          "Through Colonial Doorways"
+        ]
+      },
+      "normalized_body_sha256": "83c0827d53426a5a7c2b89dd2804be4d737ce022b4c645145f9138b5b48231a1",
+      "approval": {
+        "path": "results/freshgate770_1608_20261122/SOURCE_DIAGNOSTICS.json",
+        "bytes": 1044,
+        "sha256": "7751a90608d0878c6cb8633bf075c0b73fa1c5a19e7c238813c839ce5b1a5af7"
+      },
+      "normalized_letters": 194083
+    },
+    "FI1": {
+      "case": "FI1",
+      "id": "URN:NBN:fi-fd2010-00000134",
+      "title": "N\u00e4ytelmist\u00f6 - 4",
+      "author": "Holberg, Ludvig",
+      "language": "finnish",
+      "edition_url": "https://urn.fi/URN:NBN:fi-fd2010-00000134",
+      "fetch_url": "https://www.kielipankki.fi/download/nlfcl/fi/vrt/nlfcl-fi-vrt.zip",
+      "archive_member": "nlfcl-fi-vrt/vrt/nlfcl_fi.vrt",
+      "archive_text_id": "189",
+      "year": "1867",
+      "raw": {
+        "path": "generated/fg1609/sources/nlfcl_189/metadata.xml",
+        "bytes": 564,
+        "sha256": "8ae6329de54ede65125656ce01c94c8b79e2cccf5e869da10f1572194e5c052c"
+      },
+      "body": {
+        "path": "generated/fg1609/sources/nlfcl_189/body.txt",
+        "bytes": 151403,
+        "sha256": "bf8fcd48aebd6a1e2f6492e3a983de404ad55d84429167c1b99e4956f70e3457"
+      },
+      "aliases": {
+        "ids": [],
+        "author": [
+          "Holberg, Ludvig",
+          "Ludvig Holberg"
+        ],
+        "title": [
+          "N\u00e4ytelmist\u00f6 - 4"
+        ],
+        "edition_ids": [
+          "URN:NBN:fi-fd2010-00000134"
+        ]
+      },
+      "normalized_body_sha256": "d5a3e2141368a74a11e63a031a4a220febd468b5ca0718b9c7e554784f28349b",
+      "approval": {
+        "path": "results/freshgate770_1608_20261122/SOURCE_DIAGNOSTICS.json",
+        "bytes": 1044,
+        "sha256": "7751a90608d0878c6cb8633bf075c0b73fa1c5a19e7c238813c839ce5b1a5af7"
+      },
+      "normalized_letters": 111295
+    },
+    "EN1": {
+      "case": "EN1",
+      "id": "PG:67321",
+      "title": "The Co-opolitan",
+      "author": "Zebina Forbush",
+      "language": "english",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/6/7/3/2/67321/67321-0.txt",
+      "fetch_failures": [],
+      "catalog_url": "https://www.gutenberg.org/ebooks/67321",
+      "body": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/fg1609/sources/67321/body.txt",
+        "bytes": 350985,
+        "sha256": "c281c28fa1c8afbccc8c0a592df2ba9f561e3850d8882fe21cd2dcf678168aee"
+      },
+      "raw": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/fg1609/sources/67321/raw.txt",
+        "bytes": 357423,
+        "sha256": "0e9a7a6e338cdc4b23471f51fce7af8ee6aa122fdd1163d2af121b78d7273692"
+      },
+      "normalized_body_sha256": "fde43d8476ce71643f146a1b4afa1cb2085b43c650ce8a8f4e01a75d7baf1497",
+      "aliases": {
+        "ids": [
+          67321
+        ],
+        "author": [
+          "Forbush Zebina",
+          "Zebina Forbush"
+        ],
+        "title": [
+          "The Co-opolitan",
+          "The Co-opolitan: A Story of the Co-operative Commonwealth of Idaho"
+        ]
+      },
+      "verified_edition_aliases": [],
+      "normalized_letters": 276147
+    },
+    "FI0": {
+      "case": "FI0",
+      "id": "WSFI:19383",
+      "title": "Sammakkosoppa",
+      "author": "Dominik, Hans",
+      "language": "finnish",
+      "edition_url": "https://fi.wikisource.org/?curid=19383",
+      "revisions": [
+        111918
+      ],
+      "license": "Public Finnish Wikisource edition under site copyright policy",
+      "raw": {
+        "path": "generated/fg1609/sources/wiki_19383/raw.json",
+        "bytes": 11815,
+        "sha256": "161074cc8429de72bfdd01cbd451292cfda6fb45aacdd4884df64533a914c30e"
+      },
+      "body": {
+        "path": "generated/fg1609/sources/wiki_19383/body.txt",
+        "bytes": 6653,
+        "sha256": "be1c1547c6782237d017ec2bc8ef4ac29e173635d1875bc0296b9a5acce0b8a9"
+      },
+      "normalized_body_sha256": "1b6b4a6379b43411bfc9a6d119d59eef315340c28874ff76fc37239a84fb9411",
+      "aliases": {
+        "ids": [],
+        "edition_ids": [
+          "WSFI:19383",
+          "https://fi.wikisource.org/wiki/Sammakkosoppa",
+          "https://digi.kansalliskirjasto.fi/aikakausi/binding/936377?page=13",
+          "binding/936377",
+          "Nuori voima, 1920, nro 19",
+          "digi.kansalliskirjasto.fi/aikakausi/binding/936377",
+          "https://fi.wikisource.org/?curid=19383",
+          "oldid=111918"
+        ],
+        "title": [
+          "Sammakkosoppa"
+        ],
+        "author": [
+          "Dominik, Hans",
+          "Hans Dominik"
+        ]
+      },
+      "verified_edition_aliases": [
+        "https://digi.kansalliskirjasto.fi/aikakausi/binding/936377?page=13",
+        "binding/936377",
+        "Nuori voima, 1920, nro 19",
+        "digi.kansalliskirjasto.fi/aikakausi/binding/936377",
+        "https://fi.wikisource.org/?curid=19383",
+        "oldid=111918"
+      ],
+      "edition_credit": "Hans Dominik, Sammakkosoppa, Nuori voima 19/1920, pp. 557\u2013558. No translator named in the captured edition.",
+      "edition_alias_metadata_hits": [],
+      "normalized_letters": 5477
+    }
+  },
+  "inventory": {
+    "paths": 20354,
+    "unique_blobs": 19875,
+    "bytes": 273758511,
+    "request": {
+      "path": "generated/fg1609/tmp/source-audit-blobs.txt",
+      "bytes": 814875,
+      "sha256": "1fc31bb6525fe9ae9b9be5dfdf1758f3705e79266f3b7003361764fc6dab2df0"
+    }
+  },
+  "catalogue_capture": {
+    "path": "generated/fg1609/sources/pg_catalog.csv.gz",
+    "bytes": 5602458,
+    "sha256": "66847ed72335833379699bd2c3d0ae1c1180521c43d405a7ab9b28e28e1afd8e"
+  },
+  "catalogue_host": "gutenberg.mirror.driftle.ss",
+  "panel": "balanced",
+  "audit_implementation": "Step 1608 literal and exact metadata rules. The expanded catalogues use an overlapping exact case-folded scan of the same per-blob metadata inventory.",
+  "catalogue_acquisition": {
+    "primary_http_status": 503,
+    "mirror": "gutenberg.mirror.driftle.ss",
+    "started_elapsed_awake_s": 114,
+    "pyahocorasick": "2.3.1"
+  }
+}
