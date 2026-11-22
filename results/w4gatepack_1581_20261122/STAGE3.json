@@ -1,0 +1,225 @@
+{
+  "utc": "2026-11-22T00:57:53.700945+00:00",
+  "clock_awake": 831987.423225958,
+  "awake_seconds": 1428.697,
+  "remaining_seconds": 7571.303,
+  "status": "COMPLETE",
+  "verdict": "PACK-READY",
+  "solver": {
+    "path": "scripts/fm1577_worker.py",
+    "bytes": 3988,
+    "sha256": "197f23d8cdb2e040886c7342c8f2cdb8f2a830f545ad7f5e56a402f0d17eb164"
+  },
+  "plan": {
+    "path": "results/w4gatepack_1581_20261122/PLAN.md",
+    "bytes": 7960,
+    "sha256": "bb27334fd559d7e43026cbe6b90ee9aac3a32bd09fac85577f277fc162fc5707"
+  },
+  "seal": {
+    "path": "results/w4gatepack_1581_20261122/PILOT_SEAL.json",
+    "bytes": 6226,
+    "sha256": "b05b8d1ce7221f6bc1615a0427cfddad3de5d69c3f7e26e6e658ee92734ab84c"
+  },
+  "timings": {
+    "W4-29-ENdev-floor": {
+      "status": "SAT",
+      "launched": true,
+      "cap_seconds": 1800,
+      "launch_utc": "2026-11-22T00:54:06.675634+00:00",
+      "finish_utc": "2026-11-22T00:55:03.663219+00:00",
+      "launch_resources": {
+        "disk_free_bytes": 113049600000,
+        "vm_page_bytes": 16384,
+        "vm_pages": {
+          "free": 183162,
+          "inactive": 770868
+        },
+        "free_plus_inactive_bytes": 15630827520
+      },
+      "elapsed_seconds": 56.98667433299124,
+      "waited_seconds": 0.007728958036750555,
+      "cpu_seconds": 46.221444000000005,
+      "first_certificate_seconds": 56.39626870804932,
+      "peak_rss_bytes": 3344498688,
+      "exit_code": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/gp1581/runs/W4-29-ENdev-floor.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "raw_status": "SAT",
+      "initial_cnf": {
+        "variables": 247977,
+        "clauses": 7879394,
+        "literals": 23190206
+      },
+      "output": {
+        "path": "generated/gp1581/runs/W4-29-ENdev-floor.json",
+        "bytes": 23586,
+        "sha256": "0f5aa47cc37aec7a0ed0b905a1ab90ad0d1982fa831522b47c14a35d2930a4d6"
+      }
+    },
+    "W4-29-ENdev-floor-shuffle": {
+      "status": "UNSAT",
+      "launched": true,
+      "cap_seconds": 300,
+      "launch_utc": "2026-11-22T00:55:03.679724+00:00",
+      "finish_utc": "2026-11-22T00:55:26.293275+00:00",
+      "launch_resources": {
+        "disk_free_bytes": 113049600000,
+        "vm_page_bytes": 16384,
+        "vm_pages": {
+          "free": 249389,
+          "inactive": 768614
+        },
+        "free_plus_inactive_bytes": 16678961152
+      },
+      "elapsed_seconds": 22.612712375004776,
+      "waited_seconds": 0.00905379094183445,
+      "cpu_seconds": 18.760035000000002,
+      "first_certificate_seconds": null,
+      "peak_rss_bytes": 1753120768,
+      "exit_code": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/gp1581/runs/W4-29-ENdev-floor-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "raw_status": "UNSAT",
+      "initial_cnf": {
+        "variables": 248060,
+        "clauses": 7878697,
+        "literals": 23188054
+      },
+      "output": {
+        "path": "generated/gp1581/runs/W4-29-ENdev-floor-shuffle.json",
+        "bytes": 1562,
+        "sha256": "cd1a56be1810b6318d9be897e9ecf2fe1b3653598fab39d1415d6983d7bc8760"
+      }
+    },
+    "W4-29-FIdev-floor": {
+      "status": "SAT",
+      "launched": true,
+      "cap_seconds": 1800,
+      "launch_utc": "2026-11-22T00:55:26.308421+00:00",
+      "finish_utc": "2026-11-22T00:57:31.345805+00:00",
+      "launch_resources": {
+        "disk_free_bytes": 113049600000,
+        "vm_page_bytes": 16384,
+        "vm_pages": {
+          "free": 213480,
+          "inactive": 786344
+        },
+        "free_plus_inactive_bytes": 16381116416
+      },
+      "elapsed_seconds": 125.03612008295022,
+      "waited_seconds": 0.008399709011428058,
+      "cpu_seconds": 103.103381,
+      "first_certificate_seconds": 124.36855404102243,
+      "peak_rss_bytes": 4250075136,
+      "exit_code": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/gp1581/runs/W4-29-FIdev-floor.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "raw_status": "SAT",
+      "initial_cnf": {
+        "variables": 248673,
+        "clauses": 7891116,
+        "literals": 23217847
+      },
+      "output": {
+        "path": "generated/gp1581/runs/W4-29-FIdev-floor.json",
+        "bytes": 23562,
+        "sha256": "3eb4fa9018b16c3fc6167419236b209dc1ac0356802c5ff4cf88ce5669527192"
+      }
+    },
+    "W4-29-FIdev-floor-shuffle": {
+      "status": "UNSAT",
+      "launched": true,
+      "cap_seconds": 300,
+      "launch_utc": "2026-11-22T00:57:31.359200+00:00",
+      "finish_utc": "2026-11-22T00:57:53.683356+00:00",
+      "launch_resources": {
+        "disk_free_bytes": 113049600000,
+        "vm_page_bytes": 16384,
+        "vm_pages": {
+          "free": 290473,
+          "inactive": 743272
+        },
+        "free_plus_inactive_bytes": 16936878080
+      },
+      "elapsed_seconds": 22.323662916081958,
+      "waited_seconds": 0.007362541975453496,
+      "cpu_seconds": 17.98312,
+      "first_certificate_seconds": null,
+      "peak_rss_bytes": 1800585216,
+      "exit_code": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/gp1581/runs/W4-29-FIdev-floor-shuffle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "raw_status": "UNSAT",
+      "initial_cnf": {
+        "variables": 248647,
+        "clauses": 7891007,
+        "literals": 23217244
+      },
+      "output": {
+        "path": "generated/gp1581/runs/W4-29-FIdev-floor-shuffle.json",
+        "bytes": 1561,
+        "sha256": "ecc86286ffbba607c66aa7c98c913ecbfc55b8d1295fddb135a7ee17d8f32953"
+      }
+    }
+  },
+  "grades": {
+    "W4-29-ENdev-floor": {
+      "correct": 1027,
+      "characters": 1027,
+      "threshold": 1007,
+      "legal_key": true,
+      "exact_messages": 9,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    },
+    "W4-29-ENdev-floor-shuffle": {
+      "outcome": "UNSAT",
+      "silent": true,
+      "exact_messages": 0
+    },
+    "W4-29-FIdev-floor": {
+      "correct": 1027,
+      "characters": 1027,
+      "threshold": 1007,
+      "legal_key": true,
+      "exact_messages": 9,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    },
+    "W4-29-FIdev-floor-shuffle": {
+      "outcome": "UNSAT",
+      "silent": true,
+      "exact_messages": 0
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "utc": "2026-11-22T00:53:58.888373+00:00",
+  "clock_awake": 831752.611399291,
+  "awake_seconds": 1193.885,
+  "remaining_seconds": 7806.115,
+  "status": "PASS",
+  "toy": {
+    "cards": 5,
+    "all_legal_keys_enumerated": 693120,
+    "legal_keys_matching": 1758,
+    "text_queries": 64,
+    "results": {
+      "UNSAT": 54,
+      "SAT": 10
+    },
+    "equivalent_residuals": 30,
+    "rejected_non_equivalent_residual": {
+      "body": 0,
+      "position": 0,
+      "status": "UNSAT"
+    },
+    "exact_plant": {
+      "correct": 6,
+      "characters": 6,
+      "threshold": 6,
+      "legal_key": true,
+      "exact_messages": 2,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    },
+    "null_status_cases": 3
+  },
+  "frozen_plan": {
+    "path": "results/w4gatepack_1581_20261122/PLAN.md",
+    "bytes": 7960,
+    "sha256": "bb27334fd559d7e43026cbe6b90ee9aac3a32bd09fac85577f277fc162fc5707"
+  },
+  "grader": {
+    "path": "scripts/gp1581_grade.py",
+    "bytes": 13313,
+    "sha256": "f020eb716f981e27a43ae4d78f26a5cfe1dea37f670ca5f1f903057fdbdb5e0d"
+  },
+  "verified_packet_masks": 20,
+  "thresholds": {
+    "letters": 1027,
+    "correct": 1007
+  }
+}
