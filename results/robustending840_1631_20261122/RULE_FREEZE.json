@@ -1,0 +1,184 @@
+{
+  "utc": "2026-11-22T20:19:48.264978+00:00",
+  "elapsed_awake_s": 371.264,
+  "remaining_awake_s": 10428.736,
+  "status": "LOCKED",
+  "plan": {
+    "path": "results/robustending840_1631_20261122/PLAN.md",
+    "bytes": 4772,
+    "sha256": "4d854394d67c643e4ab97c14fe97ac8d61b7f61385d2c4a7bc0e55c7cd694730"
+  },
+  "scripts": [
+    {
+      "path": "scripts/rung1631_select.py",
+      "bytes": 3675,
+      "sha256": "6f8bd529ffbccb992ecd58a20d93c918a8dc00112b826d9d361798c97381a2a4"
+    },
+    {
+      "path": "scripts/rung1631_panels.py",
+      "bytes": 15516,
+      "sha256": "aa006a74b871bda51575fc6fd79ceb10403f6612833329e9b3dbc522ee16382e"
+    },
+    {
+      "path": "scripts/rung1631_run.py",
+      "bytes": 8853,
+      "sha256": "2855d1e111c533a015d00790663acbf874d01fef131616a559fdf7eca9f81bee"
+    },
+    {
+      "path": "scripts/pf1474_select.py",
+      "bytes": 10311,
+      "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+    },
+    {
+      "path": "scripts/lg1603_worker.py",
+      "bytes": 5630,
+      "sha256": "6465fbe2aa9185fe9dc3695e89a03a09f6b5a9ce9d84f3b8fe5905e1653272b6"
+    },
+    {
+      "path": "scripts/lg1603_prefix.py",
+      "bytes": 275,
+      "sha256": "d5f1759a7383ee9fdb90fabedd7b2ba1eac1826d43a14069f77b48ffbf3132ca"
+    },
+    {
+      "path": "scripts/lr1434_score.py",
+      "bytes": 3339,
+      "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+    },
+    {
+      "path": "scripts/gp1581_grade.py",
+      "bytes": 13313,
+      "sha256": "f020eb716f981e27a43ae4d78f26a5cfe1dea37f670ca5f1f903057fdbdb5e0d"
+    },
+    {
+      "path": "scripts/gp1581_pack.py",
+      "bytes": 16604,
+      "sha256": "14e686310077eaa850aab6f334e321ec76e9514714113984373ab71820297f24"
+    }
+  ],
+  "language_assets": [
+    {
+      "path": "generated/sf1593/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "generated/sf1593/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "generated/sf1593/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "generated/sf1593/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "guards": {
+    "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+    "bytes": 1231,
+    "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+  },
+  "sources": {
+    "pilot": {
+      "en": {
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      "fi": {
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      }
+    },
+    "confirm": {
+      "en": {
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      "fi": {
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    }
+  },
+  "seeds": {
+    "pilot": {
+      "en": 163101,
+      "fi": 163102
+    },
+    "confirm": {
+      "en": 163103,
+      "fi": 163104
+    }
+  },
+  "damage_bodies_one_based": {
+    "pilot": [
+      [
+        5
+      ],
+      [
+        8
+      ],
+      [
+        5,
+        6,
+        9
+      ]
+    ],
+    "confirm": [
+      [
+        6
+      ],
+      [
+        9
+      ],
+      [
+        4,
+        7,
+        8
+      ]
+    ]
+  },
+  "bounds": {
+    "alternate_rows": 4096,
+    "source_draws": 256,
+    "shuffle_draws_per_body": 2048
+  },
+  "cuts": [
+    80,
+    83,
+    96,
+    83,
+    111,
+    101,
+    97,
+    97,
+    92
+  ],
+  "pooled_floor": -2.46,
+  "body_floors": {
+    "en": -3.6062936532422634,
+    "fi": -3.248516788056288
+  },
+  "min_hidden_per_retained_body": 18,
+  "min_retained_letters": 160,
+  "competing_text_gap": 0.1,
+  "stock_top_k": 20,
+  "minimum_per_language_each_panel": {
+    "intact": 2,
+    "near": 2,
+    "shuffle": 2,
+    "multiple": 1,
+    "additional_pass": 1,
+    "lost_reads": 0,
+    "new_false_selections": 0,
+    "shuffle_picks": 0
+  }
+}

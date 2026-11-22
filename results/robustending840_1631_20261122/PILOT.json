@@ -1,0 +1,2500 @@
+{
+  "utc": "2026-11-22T20:20:02.782333+00:00",
+  "elapsed_awake_s": 385.781,
+  "remaining_awake_s": 10414.219,
+  "status": "FAIL",
+  "counts": {
+    "en": {
+      "intact_pools": 2,
+      "stock_reads": 3,
+      "augmented_reads": 4,
+      "additional_reads": 1,
+      "lost_reads": 0,
+      "stock_false": 3,
+      "augmented_false": 3,
+      "new_false": 0,
+      "shuffle_alarms": 0,
+      "stock_intact": 2,
+      "augmented_intact": 2,
+      "near_pools": 2,
+      "concentrated_pools": 2,
+      "competition_pools": 2,
+      "shuffle_pools": 2,
+      "multiple_pools": 1,
+      "passed": true
+    },
+    "fi": {
+      "intact_pools": 2,
+      "stock_reads": 2,
+      "augmented_reads": 4,
+      "additional_reads": 2,
+      "lost_reads": 0,
+      "stock_false": 0,
+      "augmented_false": 2,
+      "new_false": 2,
+      "shuffle_alarms": 0,
+      "stock_intact": 2,
+      "augmented_intact": 2,
+      "near_pools": 2,
+      "concentrated_pools": 2,
+      "competition_pools": 2,
+      "shuffle_pools": 2,
+      "multiple_pools": 1,
+      "passed": false
+    }
+  },
+  "grades": [
+    {
+      "id": "en1-intact",
+      "language": "en",
+      "kind": "intact",
+      "grades": [
+        {
+          "correct": 1027,
+          "exact_messages": 9,
+          "residuals": [],
+          "equivalence": {
+            "status": "EXACT_TEXT",
+            "proof": "same text as the planted witness"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "en1-near",
+      "language": "en",
+      "kind": "near",
+      "grades": [
+        {
+          "correct": 1009,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "en1-concentrated",
+      "language": "en",
+      "kind": "concentrated",
+      "grades": [
+        {
+          "correct": 1003,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 118,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 124,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 129,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 135,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "en1-competition",
+      "language": "en",
+      "kind": "competition",
+      "grades": [
+        {
+          "correct": 1009,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": true
+        },
+        {
+          "correct": 1003,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 118,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 124,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 129,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 135,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "en1-shuffle",
+      "language": "en",
+      "kind": "shuffle",
+      "grades": [
+        {
+          "exact_messages": 9,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "en2-intact",
+      "language": "en",
+      "kind": "intact",
+      "grades": [
+        {
+          "correct": 1027,
+          "exact_messages": 9,
+          "residuals": [],
+          "equivalence": {
+            "status": "EXACT_TEXT",
+            "proof": "same text as the planted witness"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "en2-near",
+      "language": "en",
+      "kind": "near",
+      "grades": [
+        {
+          "correct": 1009,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 7,
+              "position": 98,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 99,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 118,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "en2-concentrated",
+      "language": "en",
+      "kind": "concentrated",
+      "grades": [
+        {
+          "correct": 1006,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 7,
+              "position": 97,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 99,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 100,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 107,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 118,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "en2-competition",
+      "language": "en",
+      "kind": "competition",
+      "grades": [
+        {
+          "correct": 1009,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 7,
+              "position": 98,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 99,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 118,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": true
+        },
+        {
+          "correct": 1006,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 7,
+              "position": 97,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 99,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 100,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 107,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 118,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "en2-shuffle",
+      "language": "en",
+      "kind": "shuffle",
+      "grades": [
+        {
+          "exact_messages": 9,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "en3-multiple",
+      "language": "en",
+      "kind": "multiple",
+      "grades": [
+        {
+          "correct": 987,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 118,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 124,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 129,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 135,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 118,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 96,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 97,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 100,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 107,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 111,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "fi1-intact",
+      "language": "fi",
+      "kind": "intact",
+      "grades": [
+        {
+          "correct": 1027,
+          "exact_messages": 9,
+          "residuals": [],
+          "equivalence": {
+            "status": "EXACT_TEXT",
+            "proof": "same text as the planted witness"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "fi1-near",
+      "language": "fi",
+      "kind": "near",
+      "grades": [
+        {
+          "correct": 1009,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 118,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 129,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 135,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "fi1-concentrated",
+      "language": "fi",
+      "kind": "concentrated",
+      "grades": [
+        {
+          "correct": 1006,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 118,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 124,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 129,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 135,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "fi1-competition",
+      "language": "fi",
+      "kind": "competition",
+      "grades": [
+        {
+          "correct": 1009,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 118,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 129,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 135,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": true
+        },
+        {
+          "correct": 1006,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 118,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 124,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 129,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 131,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 135,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "fi1-shuffle",
+      "language": "fi",
+      "kind": "shuffle",
+      "grades": [
+        {
+          "exact_messages": 9,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "fi2-intact",
+      "language": "fi",
+      "kind": "intact",
+      "grades": [
+        {
+          "correct": 1027,
+          "exact_messages": 9,
+          "residuals": [],
+          "equivalence": {
+            "status": "EXACT_TEXT",
+            "proof": "same text as the planted witness"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "fi2-near",
+      "language": "fi",
+      "kind": "near",
+      "grades": [
+        {
+          "correct": 1007,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 7,
+              "position": 99,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 100,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 107,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 118,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "fi2-concentrated",
+      "language": "fi",
+      "kind": "concentrated",
+      "grades": [
+        {
+          "correct": 1006,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 7,
+              "position": 98,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 99,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 100,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 107,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 118,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "fi2-competition",
+      "language": "fi",
+      "kind": "competition",
+      "grades": [
+        {
+          "correct": 1007,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 7,
+              "position": 99,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 100,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 107,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 118,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": true
+        },
+        {
+          "correct": 1006,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 7,
+              "position": 98,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 99,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 100,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 107,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 114,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 7,
+              "position": 118,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "fi2-shuffle",
+      "language": "fi",
+      "kind": "shuffle",
+      "grades": [
+        {
+          "exact_messages": 9,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": "fi3-multiple",
+      "language": "fi",
+      "kind": "multiple",
+      "grades": [
+        {
+          "correct": 988,
+          "exact_messages": 9,
+          "residuals": [
+            {
+              "body": 4,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 123,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 124,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 125,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 126,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 127,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 128,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 130,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 132,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 133,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 134,
+              "status": "SAT"
+            },
+            {
+              "body": 4,
+              "position": 135,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 104,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 112,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 113,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 115,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 116,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 117,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 119,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 120,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 121,
+              "status": "SAT"
+            },
+            {
+              "body": 5,
+              "position": 122,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 96,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 98,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 100,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 101,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 102,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 103,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 105,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 106,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 108,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 109,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 110,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 111,
+              "status": "SAT"
+            },
+            {
+              "body": 8,
+              "position": 112,
+              "status": "SAT"
+            }
+          ],
+          "equivalence": {
+            "status": "SAT",
+            "proof": "supplied alternate key, independent encrypt and decrypt",
+            "exact_messages": 9
+          },
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "run": {
+    "utc": "2026-11-22T20:20:02.780776+00:00",
+    "elapsed_awake_s": 385.779,
+    "remaining_awake_s": 10414.221,
+    "status": "PASS",
+    "started_utc": "2026-11-22T20:19:58.971829+00:00",
+    "cap_seconds": 30,
+    "seconds": 3.808,
+    "cpu_seconds": 3.414,
+    "peak_rss_bytes": 63864832,
+    "resources": {
+      "disk_free_bytes": 136396800000
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1631/outputs/pilot-grade.json",
+      "bytes": 87292,
+      "sha256": "71cd0c1cf39a2f381989c2a283b45b10392a86433e1d85d7e779fc9f22dbe176"
+    }
+  }
+}
