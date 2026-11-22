@@ -1,0 +1,24 @@
+# KEYPART33 · Step 1592 · frozen English practice plan
+
+The step 1584 open generator supplies the English cards, whole text and fixed readers. Each arm adds clauses to the pinned step 1588 route formula. The shuffle uses the same text, readers and any clues from its paired plant. A certificate requires legal W4 key rows and exact forward encryption, ciphertext-driven decryption and reverse deck replay of all nine messages. Record key agreement on both paths and reset sites without requiring agreement with the original key. This is whole-text synthetic practice and earns zero owner recovery-gate credit.
+
+| Arm | Added clauses |
+| --- | --- |
+| S | Order the reset positions of never-emitted, unpinned glyphs by numeric glyph ID. Use identity for every unpinned row with no nonterminal use. |
+| K1 | Give every letter's sorted moved positions and its move count. Leave the routing permutation within these positions free. |
+| K2 | Give the complete reset deck. Leave every move row free. |
+| K3 | Give exact rows for 13 of 27 letters. Use Python 3.12 `sorted(Random(1592003).sample(range(27), 13))` at every ladder size. |
+
+CaDiCaL 3.0.0 uses seed 1409, one thread and the route formula's move phases. Keep its 240-conflict slices and decision budgets of max(12,000, twice the base variable count). Toy generation uses seed 1592007. The planted-key check for S uses the canonical member of the planted equivalence class. The three oracle checks use the original key. Oracle search children receive only their selected clues.
+
+The route formula already sorts occupied endpoints, forces padded slots empty and pins reset names at opening reads. Any coordinate permutation preserving the fixed advance commutes with a full cycle and is therefore a rotation. Fixing even one reader as the reader for its original letter forces the identity rotation. Given glyph and letter names fix their labels. A permutation of unpinned, unemitted glyphs commutes with every physical move and fixes every observed read. Sorting these glyphs across their reset positions picks exactly one representative. Replacing any unpinned row that is never followed by a read also preserves every observation. The two choices are independent. These facts apply to any complete fixed text and its fixed readers, regardless of the puzzle input. The 33-card fixture has all 33 glyphs and one such row, letter index 25. The canonical planted key changes only that row. Its original three moved sites are 3, 7 and 8. The 379,721 legal choices for that row are collapsed to one. This leaves any additional instance-specific equivalence outside the proved symmetry class.
+
+Replay both 29-card certificates and rebuild and count the 33-card English plant before validating the four arms. Any Stage 0 pin or replay mismatch ends the run as STAGE0-FAIL. Before timing the arms, compare complete projected key sets with 5–7-card brute force, including UNSAT cases, then verify each planted-key check. Commit this plan and its implementation before Stage 2.
+
+Run S, K1, K2 and K3 sequentially at 33 with 1,200 awake seconds each, including formula build. Immediately after a certificate, test its matched shuffle with 600 awake seconds. Any shuffle certificate or a SAT witness that fails physical/arm replay stops the study as a soundness alarm. A time or memory cap leaves the queried model unresolved. Run all 33-card arms unless the overall budget requires the declared drop order.
+
+Select among the 33-card certificates by the amount of key information supplied at 33. S ranks first. For oracles, measure the base-2 reduction in legal keys before imposing any ciphertext, under a uniform reset permutation and independently uniform W4 rows. With `R=1+C(n,2)+2*C(n,3)+9*C(n,4)` legal rows, K1 costs the sum of log2(R / number of derangements on that support), K2 costs log2(n!), and K3 costs 13*log2(R). Identity counts as one derangement on zero sites. The order on this fixture is S, K2 (122.71 bits), K3 (240.95 bits), K1 (417.02 bits). Keep the selected arm fixed across the ladder.
+
+Try 43, 57 and 83 cards at 1,200, 1,800 and 2,400 awake seconds, stopping at the first cap or other failure to certify. Run a 600-second shuffle at the largest newly certified size. The already-completed 33-card shuffle counts if transfer ends at 33. If 33 has no certificate, mark PART-NONE-33 and skip transfer. Reserve time for closeout and leave room for the triggered shuffle. If time is short, drop K3 first, then higher oracle transfer beyond 43, then optional Finnish work. Finnish work is outside this run's frozen search ladder.
+
+Every solver is an individually timed, reaped child. Start one only with 6 GiB free disk and 7 GiB free plus inactive memory. Apply a 6 GiB RSS watchdog, with no other child running during a solver. Use macOS `CLOCK_UPTIME_RAW`, a 12,600-second total limit and repository-local scratch. No actual Eye input or long job.

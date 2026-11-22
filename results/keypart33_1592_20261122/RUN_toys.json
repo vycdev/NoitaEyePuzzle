@@ -1,0 +1,291 @@
+{
+  "status": "PASS",
+  "launched": true,
+  "cap_seconds": 180,
+  "launch_utc": "2026-11-22T04:43:32.430961+00:00",
+  "launch_awake": 845526.104462875,
+  "finish_utc": "2026-11-22T04:43:36.005645+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 141721600000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 8243,
+      "inactive": 879105
+    },
+    "free_plus_inactive_bytes": 14538309632
+  },
+  "elapsed_awake_seconds": 3.5746760829351842,
+  "waited_seconds": 0.017099709017202258,
+  "cpu_seconds": 2.7207689999999998,
+  "peak_rss_bytes": 61095936,
+  "sampled_rss_bytes": 61095936,
+  "kernel_rss_bytes": 61095936,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "PASS",
+  "initial_cnf": null,
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": null,
+  "output": {
+    "path": "generated/kp1592/runs/toys.json",
+    "bytes": 5614,
+    "sha256": "456441c454ccf3969af02793a7dac861242046d12d332f06b0aa3c9f2160c2c6"
+  },
+  "log": {
+    "path": "generated/kp1592/runs/toys.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "tests": [
+    {
+      "cards": 5,
+      "legal_rows": 76,
+      "cases": [
+        {
+          "label": "unused glyphs and terminal-only row",
+          "base_keys": 152,
+          "brute_trials": 152,
+          "arm_keys": {
+            "S": 1,
+            "K1": 18,
+            "K2": 76,
+            "K3": 152
+          }
+        },
+        {
+          "label": "active row with 0 moved positions",
+          "base_keys": 1,
+          "brute_trials": 456,
+          "arm_keys": {
+            "S": 1,
+            "K1": 1,
+            "K2": 1,
+            "K3": 1
+          }
+        },
+        {
+          "label": "active row with 2 moved positions",
+          "base_keys": 1,
+          "brute_trials": 456,
+          "arm_keys": {
+            "S": 1,
+            "K1": 1,
+            "K2": 1,
+            "K3": 1
+          }
+        },
+        {
+          "label": "active row with 3 moved positions",
+          "base_keys": 1,
+          "brute_trials": 456,
+          "arm_keys": {
+            "S": 1,
+            "K1": 1,
+            "K2": 1,
+            "K3": 1
+          }
+        },
+        {
+          "label": "active row with 4 moved positions",
+          "base_keys": 1,
+          "brute_trials": 456,
+          "arm_keys": {
+            "S": 1,
+            "K1": 1,
+            "K2": 1,
+            "K3": 1
+          }
+        },
+        {
+          "label": "impossible tail with a fixed key",
+          "base_keys": 0,
+          "brute_trials": 1,
+          "arm_keys": {
+            "S": 0,
+            "K1": 0,
+            "K2": 0,
+            "K3": 0
+          }
+        },
+        {
+          "label": "contradictory reset emission",
+          "base_keys": 0,
+          "brute_trials": 6,
+          "arm_keys": {
+            "S": 0,
+            "K1": 0,
+            "K2": 0,
+            "K3": 0
+          }
+        }
+      ]
+    },
+    {
+      "cards": 6,
+      "legal_rows": 191,
+      "cases": [
+        {
+          "label": "unused glyphs and terminal-only row",
+          "base_keys": 1146,
+          "brute_trials": 1146,
+          "arm_keys": {
+            "S": 1,
+            "K1": 54,
+            "K2": 191,
+            "K3": 1146
+          }
+        },
+        {
+          "label": "active row with 0 moved positions",
+          "base_keys": 2,
+          "brute_trials": 1146,
+          "arm_keys": {
+            "S": 2,
+            "K1": 1,
+            "K2": 2,
+            "K3": 1
+          }
+        },
+        {
+          "label": "active row with 2 moved positions",
+          "base_keys": 1,
+          "brute_trials": 1146,
+          "arm_keys": {
+            "S": 1,
+            "K1": 1,
+            "K2": 1,
+            "K3": 1
+          }
+        },
+        {
+          "label": "active row with 3 moved positions",
+          "base_keys": 1,
+          "brute_trials": 1146,
+          "arm_keys": {
+            "S": 1,
+            "K1": 1,
+            "K2": 1,
+            "K3": 1
+          }
+        },
+        {
+          "label": "active row with 4 moved positions",
+          "base_keys": 1,
+          "brute_trials": 1146,
+          "arm_keys": {
+            "S": 1,
+            "K1": 1,
+            "K2": 1,
+            "K3": 1
+          }
+        },
+        {
+          "label": "impossible tail with a fixed key",
+          "base_keys": 0,
+          "brute_trials": 1,
+          "arm_keys": {
+            "S": 0,
+            "K1": 0,
+            "K2": 0,
+            "K3": 0
+          }
+        },
+        {
+          "label": "contradictory reset emission",
+          "base_keys": 0,
+          "brute_trials": 6,
+          "arm_keys": {
+            "S": 0,
+            "K1": 0,
+            "K2": 0,
+            "K3": 0
+          }
+        }
+      ]
+    },
+    {
+      "cards": 7,
+      "legal_rows": 407,
+      "cases": [
+        {
+          "label": "unused glyphs and terminal-only row",
+          "base_keys": 2442,
+          "brute_trials": 2442,
+          "arm_keys": {
+            "S": 1,
+            "K1": 54,
+            "K2": 407,
+            "K3": 2442
+          }
+        },
+        {
+          "label": "active row with 0 moved positions",
+          "base_keys": 6,
+          "brute_trials": 2442,
+          "arm_keys": {
+            "S": 6,
+            "K1": 1,
+            "K2": 6,
+            "K3": 1
+          }
+        },
+        {
+          "label": "active row with 2 moved positions",
+          "base_keys": 2,
+          "brute_trials": 2442,
+          "arm_keys": {
+            "S": 2,
+            "K1": 1,
+            "K2": 2,
+            "K3": 2
+          }
+        },
+        {
+          "label": "active row with 3 moved positions",
+          "base_keys": 6,
+          "brute_trials": 2442,
+          "arm_keys": {
+            "S": 6,
+            "K1": 1,
+            "K2": 6,
+            "K3": 6
+          }
+        },
+        {
+          "label": "active row with 4 moved positions",
+          "base_keys": 10,
+          "brute_trials": 2442,
+          "arm_keys": {
+            "S": 5,
+            "K1": 2,
+            "K2": 5,
+            "K3": 2
+          }
+        },
+        {
+          "label": "impossible tail with a fixed key",
+          "base_keys": 0,
+          "brute_trials": 1,
+          "arm_keys": {
+            "S": 0,
+            "K1": 0,
+            "K2": 0,
+            "K3": 0
+          }
+        },
+        {
+          "label": "contradictory reset emission",
+          "base_keys": 0,
+          "brute_trials": 6,
+          "arm_keys": {
+            "S": 0,
+            "K1": 0,
+            "K2": 0,
+            "K3": 0
+          }
+        }
+      ]
+    }
+  ]
+}
