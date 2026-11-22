@@ -1,0 +1,108 @@
+{
+  "status": "SAT",
+  "launched": true,
+  "cap_seconds": 600,
+  "launch_utc": "2026-11-22T08:29:31.354152+00:00",
+  "launch_awake": 859084.975507666,
+  "finish_utc": "2026-11-22T08:34:26.045338+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 138444800000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 273355,
+      "inactive": 740044
+    },
+    "free_plus_inactive_bytes": 16603529216
+  },
+  "elapsed_awake_seconds": 294.69007883395534,
+  "waited_seconds": 0.012510083033703268,
+  "cpu_seconds": 289.133031,
+  "peak_rss_bytes": 1397702656,
+  "sampled_rss_bytes": 1397702656,
+  "kernel_rss_bytes": 1397702656,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "SAT",
+  "initial_cnf": {
+    "variables": 184569,
+    "clauses": 2512543,
+    "literals": 7442712
+  },
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": 294.3438027499942,
+  "output": {
+    "path": "generated/lr1600/runs/29_EN.json",
+    "bytes": 23364,
+    "sha256": "3b0086a9c1bc5a490022a594f9ca55bf7cc8239183a61d36d18bb7999fcba177"
+  },
+  "log": {
+    "path": "generated/lr1600/runs/29_EN.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "input": {
+    "path": "NoitaEyePuzzle-lane3/generated/lr1600/W4-29-EN.json",
+    "bytes": 20403,
+    "sha256": "ac2aa68019d8e1a94221d1579ec57840dbb4df3a65102827d2e3950cd25de8ec"
+  },
+  "assumption_key": null,
+  "stats": {
+    "awake_s": 294.398355,
+    "cpu_s": 288.970608,
+    "status": "SAT",
+    "restarts": 18521,
+    "conflicts": 204550,
+    "decisions": 769524,
+    "propagations": 682734998,
+    "learned_redundant_added": 263756,
+    "kept_redundant": 13538,
+    "kept_irredundant": 647894,
+    "root_fixed": 83275,
+    "trail_literals": 105923,
+    "trail_fraction": 0.573893774144087,
+    "rss_bytes": 1244446720,
+    "peak_rss_bytes": 1397702656
+  },
+  "counters_are_lower_bounds": false,
+  "replay": {
+    "messages": 9,
+    "letters": 1027,
+    "forward": true,
+    "decoded": true,
+    "reverse": true
+  },
+  "diagnostic": null,
+  "build_seconds": 9.065109791932628,
+  "load_rss_bytes": 390201344,
+  "family_counts": {
+    "key_and_root": {
+      "variables": 24923,
+      "clauses": 73909,
+      "literals": 174154
+    },
+    "anchor_clauses": {
+      "variables": 14246,
+      "clauses": 112306,
+      "literals": 335700
+    },
+    "transport": {
+      "variables": 145400,
+      "clauses": 2326328,
+      "literals": 6932858
+    }
+  },
+  "topology": {
+    "adjacent": 210,
+    "two_step": 21,
+    "short_paths": 62,
+    "straight_path": 1825,
+    "transitions": 909,
+    "emitted_nodes": 910
+  },
+  "certificate": {
+    "path": "NoitaEyePuzzle-lane3/results/longrun33_1600_20261122/CERT_29_EN.json",
+    "bytes": 18170,
+    "sha256": "028976c8cb3df1d4e7ca1668c2fb41b1fd134aa049a5a4a90d2202167f2f8776"
+  }
+}

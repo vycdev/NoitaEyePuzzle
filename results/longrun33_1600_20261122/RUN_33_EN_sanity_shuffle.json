@@ -1,0 +1,97 @@
+{
+  "status": "UNSAT",
+  "launched": true,
+  "cap_seconds": 600,
+  "launch_utc": "2026-11-22T08:34:47.135757+00:00",
+  "launch_awake": 859400.755914208,
+  "finish_utc": "2026-11-22T08:35:08.449086+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 138444800000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 90466,
+      "inactive": 816361
+    },
+    "free_plus_inactive_bytes": 14857453568
+  },
+  "elapsed_awake_seconds": 21.313260167022236,
+  "waited_seconds": 0.011616542004048824,
+  "cpu_seconds": 19.153109,
+  "peak_rss_bytes": 1023377408,
+  "sampled_rss_bytes": 1018314752,
+  "kernel_rss_bytes": 1023377408,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "UNSAT",
+  "initial_cnf": {
+    "variables": 237423,
+    "clauses": 3367367,
+    "literals": 9994559
+  },
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": null,
+  "output": {
+    "path": "generated/lr1600/runs/33_EN_sanity_shuffle.json",
+    "bytes": 1163,
+    "sha256": "08135f29a8ad0726e2439b210f78388b145ee7d26807bae1dc1ebbb1d33d9f4e"
+  },
+  "log": {
+    "path": "generated/lr1600/runs/33_EN_sanity_shuffle.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "input": {
+    "path": "NoitaEyePuzzle-lane3/generated/ws1584/plants/W4-33-EN-shuffle.json",
+    "bytes": 20396,
+    "sha256": "bae92ebecd130bfb7fc4488596c7a79e115f30ce32fe42c9a8264eb71d3bf253"
+  },
+  "assumption_key": null,
+  "stats": {
+    "awake_s": 20.953112,
+    "cpu_s": 18.843474,
+    "status": "UNSAT",
+    "restarts": 13,
+    "conflicts": 493,
+    "decisions": 1503,
+    "propagations": 408101,
+    "learned_redundant_added": 428,
+    "kept_redundant": 368,
+    "kept_irredundant": 3181967,
+    "root_fixed": 4621,
+    "trail_literals": 4621,
+    "trail_fraction": 0.019463152264102467,
+    "rss_bytes": 1023328256,
+    "peak_rss_bytes": 1023328256
+  },
+  "counters_are_lower_bounds": false,
+  "replay": null,
+  "diagnostic": null,
+  "build_seconds": 12.837993416935205,
+  "load_rss_bytes": 495239168,
+  "family_counts": {
+    "key_and_root": {
+      "variables": 28647,
+      "clauses": 86089,
+      "literals": 202138
+    },
+    "anchor_clauses": {
+      "variables": 12480,
+      "clauses": 97011,
+      "literals": 294954
+    },
+    "transport": {
+      "variables": 196296,
+      "clauses": 3184267,
+      "literals": 9497467
+    }
+  },
+  "topology": {
+    "adjacent": 205,
+    "two_step": 17,
+    "short_paths": 46,
+    "straight_path": 1739,
+    "transitions": 909,
+    "emitted_nodes": 910
+  }
+}
