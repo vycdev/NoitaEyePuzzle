@@ -1,0 +1,164 @@
+{
+  "awake_seconds": 1903.401,
+  "checkpoint": {
+    "bytes": 6012,
+    "path": "results/nextjob33_1606_20261122/generated/resume-test/CHECKPOINT.json",
+    "sha256": "17bd337bdb9b59f2581f4a4482f61bed4f4e6e9be98b5756ffcc1fbdaa8eca7e"
+  },
+  "first_checkpoint": {
+    "bytes": 4621,
+    "path": "results/nextjob33_1606_20261122/generated/resume-test/CHECKPOINT.json",
+    "sha256": "46a82723235cad0545e3c31e4ad314249f053ba2462066f99df81e4955878655"
+  },
+  "immutable_finished_preflight": {
+    "attempt": 1,
+    "certificate_cpu_seconds": null,
+    "certificate_hashes": [],
+    "conflicts": 0,
+    "initial_cnf": {
+      "clauses": 3363505,
+      "literals": 9981896,
+      "variables": 237333
+    },
+    "outcome": "KEYED_SAT",
+    "prefix_key_models": null,
+    "snapshot": {
+      "bytes": 1279,
+      "path": "results/nextjob33_1606_20261122/generated/resume-test/units/w4-33-en-keyed/attempt-001/SNAPSHOT.json",
+      "sha256": "f5b31672fbb0d627272d163dcb1fa3e2dff3bd8e07c02a6176c68c495a3318d7"
+    },
+    "solver_status": "SAT",
+    "timing": {
+      "awake_seconds": 22.547341,
+      "cap_awake_seconds": 600,
+      "cpu_seconds": 19.853181,
+      "finished_utc": "2026-11-22T11:46:31.371+00:00",
+      "free_bytes_before": 136806400000,
+      "launched_utc": "2026-11-22T11:46:08.824+00:00",
+      "peak_rss_bytes": 980877312,
+      "peak_sampled_threads": 1,
+      "pid": 56197,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "unreadable_prefix_keys": null
+  },
+  "progress_after": {
+    "active": {},
+    "awake_seconds": 193.387,
+    "best": {},
+    "finished": {
+      "w4-33-en-keyed": "KEYED_SAT"
+    },
+    "peak_workers": 1,
+    "pending": [
+      [
+        "w4-33-en"
+      ]
+    ],
+    "state": "interrupted",
+    "utc": "2026-11-22T11:49:22.198+00:00",
+    "workers": 1
+  },
+  "progress_before": {
+    "active": {},
+    "awake_seconds": 147.673,
+    "best": {},
+    "finished": {
+      "w4-33-en-keyed": "KEYED_SAT"
+    },
+    "peak_workers": 1,
+    "pending": [
+      [
+        "w4-33-en"
+      ]
+    ],
+    "state": "interrupted",
+    "utc": "2026-11-22T11:48:36.483+00:00",
+    "workers": 1
+  },
+  "remaining_awake_seconds": 8896.599,
+  "result": {
+    "bytes": 5422,
+    "path": "results/nextjob33_1606_20261122/generated/resume-test/RESULT.json",
+    "sha256": "b11c119d8dd65008547f99663af5cd4658d3141d5c3bacbd2d484194b7ca3aa7"
+  },
+  "skipped": [
+    "w4-33-en-keyed"
+  ],
+  "status": "PASS",
+  "stopped_attempts": [
+    {
+      "attempt": 1,
+      "awake_seconds": 125.09194,
+      "cap_awake_seconds": 3577.155654083006,
+      "certificates": 0,
+      "conflicts": 31634,
+      "cpu_seconds": 111.875455,
+      "finished_utc": "2026-11-22T11:48:36.482+00:00",
+      "free_bytes_before": 136806400000,
+      "lane": 0,
+      "launch_resources": {
+        "disk_available_bytes": 136806400000,
+        "free_plus_inactive_bytes": 15892971520
+      },
+      "launched_utc": "2026-11-22T11:46:31.389+00:00",
+      "lost_awake_seconds": 125.09194,
+      "lost_time_is_lower_bound": false,
+      "number": 1,
+      "peak_rss_bytes": 1880571904,
+      "peak_sampled_threads": 1,
+      "peak_threads": 1,
+      "pid": 56358,
+      "reaped": true,
+      "reason": "resume_test_interruption",
+      "restart_of": null,
+      "returncode": -9,
+      "snapshot": {
+        "bytes": 1184,
+        "path": "results/nextjob33_1606_20261122/generated/resume-test/units/w4-33-en/attempt-001/SNAPSHOT.json",
+        "sha256": "b2370decfb806f833daadd13c4693da3ae14cd1dc35f38c6a1d944908d664eda"
+      },
+      "solver_status": "SEARCHING",
+      "state": "interrupted",
+      "watchdog": "resume_test_interruption"
+    },
+    {
+      "attempt": 2,
+      "awake_seconds": 45.198009,
+      "cap_awake_seconds": 3451.5521806250326,
+      "certificates": 0,
+      "conflicts": null,
+      "cpu_seconds": 40.577725,
+      "finished_utc": "2026-11-22T11:49:22.197+00:00",
+      "free_bytes_before": 136806400000,
+      "lane": 0,
+      "launch_resources": {
+        "disk_available_bytes": 136806400000,
+        "free_plus_inactive_bytes": 17086201856
+      },
+      "launched_utc": "2026-11-22T11:48:36.998+00:00",
+      "lost_awake_seconds": 45.198009,
+      "lost_time_is_lower_bound": false,
+      "number": 2,
+      "peak_rss_bytes": 1711800320,
+      "peak_sampled_threads": 1,
+      "peak_threads": 0,
+      "pid": 57644,
+      "reaped": true,
+      "reason": "resume_test_interruption",
+      "restart_of": 1,
+      "returncode": -9,
+      "snapshot": {
+        "bytes": 1176,
+        "path": "results/nextjob33_1606_20261122/generated/resume-test/units/w4-33-en/attempt-002/SNAPSHOT.json",
+        "sha256": "045d92bdb258e31e57821aa80e9958b0a0104724a5b0eba53e3c714516b8d21b"
+      },
+      "solver_status": "LOADING",
+      "state": "interrupted",
+      "watchdog": "resume_test_interruption"
+    }
+  ],
+  "utc": "2026-11-22T11:49:22.409+00:00"
+}
