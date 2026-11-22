@@ -1,3 +1,20 @@
+## Daily summary — November 22, 2026, step 1608
+
+We prepared a test of how many supplied letters a card-puzzle solver needs.
+We checked the letter counts against the previous practice test.
+The plan called for four new practice sets and four shuffled comparisons.
+The source audit could certify only one Finnish work before the run stopped.
+We ran neither letter-count test and recovered no endings.
+
+## Step 1608 · FRESHGATE770
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1608-W4-PREFLIGHT | The archived W4 proof and finite cases reproduce. | The 899-letter cuts match and every check passes. | Replay FI1 at 899 and run the frozen toy suites. | Nine messages, 84 solver cases and 64 grader checks passed. UNCLEAR for the Eye puzzle. [Report](FRESHGATE770_20261122.md) |
+| 1608-W4-FRESH | The retained prefix key supports recovery at 770 known letters. | At least three qualifying plants and four silent shuffles. | Freeze and dispatch the synthetic panel. | INCOMPLETE-SOURCES, 640-NOT-RUN. UNCLEAR. [Report](FRESHGATE770_20261122.md) |
+
+<!-- End step 1608 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1605
 
 We made four new practice message sets from English and Finnish literature.
