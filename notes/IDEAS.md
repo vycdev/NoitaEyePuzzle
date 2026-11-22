@@ -16,6 +16,33 @@ The next test will try to keep the search from running out of memory.
 
 <!-- End step 1590 ledger rows -->
 
+<!-- Folded step1587_IDEAS_ROWS.md sha256 5743268afb6e35ece63255cdde754dbc407c6f9c65ac065be4bf93d4a5a2e6e9 -->
+
+## Step 1587 · W4FREEREAD29
+
+The exact puzzle search tested 66 layouts and, counting the earlier Finnish replay, verified a unique one on three of four practice sets. The unrestricted search hit its memory limit on both Finnish sets, and no new readable text appeared.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1587-W4FREEREAD29 | The refuter survivors contain a uniquely certifiable reader layout. Seal the layouts and run exact practice searches, then test unrestricted readers if time allows. | UNCLEAR / SWEEP-3OF4 / FREEREAD-CAPS. 3/4 uniquely certified, 63 retained alternatives UNSAT, all four shuffle checks UNSAT. FI0 had 8,062,203 clauses and both free-reader searches hit the 4 GiB watchdog. [Report](W4FREEREAD29_20261122.md) |
+
+| Law | Cards | Readers and geometry | Ties | Known letters | Result | Awake budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| W4 | 29 | F readers withheld, nine-message Eye geometry and unrestricted readers | Untied | Whole text, 1,027 | 3/4 uniquely certified. FREEREAD-CAPS, 8,062,203 FI0 clauses | 240 s per survivor, 1,800 s per retry variant, 4 GiB per solver. Free-reader 1,800 s per packet |
+
+<!-- Folded step1588_IDEAS_ROWS.md sha256 7f59e72fdc571276f5684d07ec13113df174dce237961c9909fac4b49a5f45e9 -->
+
+# Step 1588 · W4SLOT33
+
+The compact W4 formula loaded and accepted the planted 83-card key below the memory limit. Both 33-card English searches reached their time limits without a certificate.
+
+| ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1588-W4SLOT33-SIZE | Four sorted endpoints preserve every legal W4 row while reducing deck-copy growth. Compare toys to brute force and eager W4, count six sizes, then load 43, 57 and 83 with the keys assumed. | SLOT-FITS-83. Route had 3,363,505 and 9,815,541 clauses at 33 and 83. The three loads took 0.64, 0.72 and 1.32 GiB, respectively. Each planted key satisfied the formula and replayed all nine messages. |
+| 1588-W4SLOT33-SEARCH | Compact whole-text W4 can certify a larger synthetic practice plant. Benchmark 29 English/Finnish, then try both variants on 33 English with a triggered shuffle. | UNCLEAR above 29 cards. The 29-card searches certified English in 241.29 CPU s versus 44.02 eager and Finnish in 338.07 CPU s versus 103.10 eager. Both 33-card variants hit their 1,200 s limits with zero certificates. |
+
+[Report](../W4SLOT33_20261122.md)
+
 ## Daily summary — November 22, 2026, step 1589
 
 We tested whether choosing among several valid endings helps read synthetic messages.
