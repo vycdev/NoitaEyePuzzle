@@ -33318,3 +33318,46 @@ Changing variable numbers and clause order produced different searches while pre
 | Solver | Law and readers | Cards | Known letters | Budget | Tracked result |
 | --- | --- | ---: | ---: | --- | --- |
 | E+P with seeded renumbering, clause shuffle and C1 | L1249, supplied floor | 29 | 360/1,027 | Two 300 s starts | P1 no-loss failed, 0 certificates, 0 wrong picks. |
+
+
+<!-- Folded step1576_IDEAS_ROWS.md; sha256 30bd99b1e6907faa27bed374b1afb6322820fbde5b9c17b4c77f1f2c8d7a3c53 -->
+
+# Step 1576 FREQSPLIT43
+
+The Finnish pilot showed that exact search could reject some wrong move-row groups quickly, but the 43-card English decoder removed at most 2.94% of a letter's candidates and fixed no rows. The English decoder and baseline used their full paired budgets without a readable certificate, and the suffix-shuffle control was rejected at the root.
+
+| Step | Idea | Test | Result |
+|---|---|---|---|
+| 1576-FREQSPLIT43 | Recover frequent move rows by refuting whole groups of legal possibilities | Freeze a type and moved-card partition, audit its exactness on seven- and nine-card toys, then gate a 43-card English pair on a 43-card Finnish pilot. | Tier 1, SPLIT-NONE. Eight nonempty Finnish first-card cubes refuted. At 43 English, 23 refutations removed at most 2.94%, with no fixed rows. Neither paired arm certified by 3,600 CPU s. Shuffle UNSAT at root. [Report](FREQSPLIT43_20261121.md) |
+| 1576-FREQSPLIT83 | Check if the fast wrong-row refutations carry across to the compact 83-card formula | True space row and three distinct seeded wrong rows, with the full English text and floor readers, 120 CPU s each and a 5 GiB watchdog. | Tier 1, one wrong row UNSAT in 0.007 CPU s. True and two wrong rows capped, with native slice overruns recorded. No certificate at 4.13 GiB. [Report](FREQSPLIT43_20261121.md) |
+
+| Cards | Crib | Extra key clues | Decoder vs baseline | Budget |
+|---:|---|---|---|---|
+| 43 | Full 1,027, floor readers | None | Zero certificates in both arms, largest row cut 2.94%, no fixed row | 3,600 CPU s each, paired, 4 GiB per child |
+
+
+<!-- Folded step1578_IDEAS_ROWS.md; sha256 bf50f292b5e9accd9fd74360c9791b48588137f245677f17ea13268e1d036490 -->
+
+# Step 1578 Tier 1 handoff
+
+Independent replay confirmed that the 360-letter trial recovered one of four synthetic roots and that all four shuffles stayed silent. The runner accepted the two-day practice job at 00:21:55 UTC on November 22 after the certificate, shuffle, memory and resume pilot passed.
+
+| Date / tier / step | Test | Outcome | Evidence |
+| --- | --- | --- | --- |
+| 2026-11-22 / Tier 1 / 1578-regrade | Independently grade the sealed untied 360-letter run | REGRADE-AGREES, 1/4 hits, 2 wrong picks, 4/4 silent shuffles, 428/428 all-nine replays. C1 EN0 992/1,027, EN1 1,006/1,027, FI0 1,027/1,027, FI1 abstained with best 944/1,027. No residual class reaches a supplied letter. | results/fulltextlong_1578_20261122/STAGE1.json |
+| 2026-11-22 / Tier 1 / 1578-pilot | Test the two-day whole-text practice harness | PASS, 29 EN certified in 37.05 s, 29 shuffle UNSAT in 70.27 s, 57/83 compact loaded and capped beneath 5 GiB, resume skipped the finished unit. | results/fulltextlong_1578_20261122/STAGE3.json |
+| 2026-11-22 / Tier 1 / 1578-long | Request the frozen whole-text job | Accepted at 00:21:55 utc on november 22. Planned 43 EN and FI shuffle, compact 57 FI/EN and 83 FI. Synthetic whole-text development. | notes/FULLTEXTLONG_20261122.md |
+
+
+<!-- Folded step1581_IDEAS_ROWS.md; sha256 1a6fb05b20347751c41f0e6c7577bb0c1b216345fd09616f32538c3b523a2446 -->
+
+# Step 1581 · W4GATEPACK · November 22, 2026
+
+The 29-card W4 practice pack is sealed with four roots and four shuffles for each reader condition, and the same four roots also passed mechanical checks at 83 cards. Both open 29-card whole-text trials returned exact certificates, both shuffles proved unsatisfiable, and the sealed ladder remains unused.
+
+| Date / tier / step | Test | Outcome | Evidence |
+| --- | --- | --- | --- |
+| 2026-11-22 / Tier 1 / 1581-pack | Build floor and hidden family-F W4 practice packets on fresh works | PASS. Eight sealed 29-card plants and eight controls, plus two open plants and two controls. All ten plants replayed nine messages and passed all 36 openings, 18 planned copy windows and the no-repeat check. | results/w4gatepack_1581_20261122/STAGE1.json |
+| 2026-11-22 / Tier 1 / 1581-grader | Freeze six nested masks and check legal alternative-text grading | PASS. Exact step 1574 cut at 899. The five-card brute-force oracle tested 693,120 keys and agreed on all 64 texts, including an impossible single-letter residual. | results/w4gatepack_1581_20261122/STAGE2.json |
+| 2026-11-22 / Tier 1 / 1581-pilot | Run the pinned eager W4 worker on the two open whole-text cases | PACK-READY. English 56.40 s and Finnish 124.37 s, both 1,027/1,027 and 9/9. Shuffles UNSAT in 22.61 s and 22.32 s. Zero owner-gate credit. | results/w4gatepack_1581_20261122/STAGE3.json |
+| 2026-11-22 / Tier 1 / 1581-83 | Extend the same source roots to 83-card W4 floor readers | PASS. Four sealed plants and four controls, 4,108 round-tripped letters, zero adjacent repeats. Mechanical checks only. | results/w4gatepack_1581_20261122/STAGE4.json |
