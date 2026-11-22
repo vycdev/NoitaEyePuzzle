@@ -1,0 +1,125 @@
+{
+  "regeneration": "mkdir -p generated/wr1580/{sources,tmp,inputs,answers}\ncurl -fLsS 'https://gutenberg.net.au/ebooks24/2400221h.html' -o generated/wr1580/sources/en.html\ncurl -fLsS 'https://fi.wikisource.org/wiki/Hirsalassa' -o generated/wr1580/sources/fi.html\nPYTHONPATH=scripts ~/eyeloop/venv/bin/python -B - <<'PY_REBUILD'\nfrom pathlib import Path\nfrom tt1554_sources import paragraphs\nfrom fm1577_common import read\nfrom wr1580_plants import generate\n\nwork = Path('generated/wr1580/sources')\nfor book in (row['book'] for row in read('results/easyplant360_1561_20261121/STAGE0_INVENTORY.json')['plants']\n             if row['cohort'] == '1554' and row['tag'] in ('en0', 'fi0')):\n    lang = book['language']\n    (work / f'{lang}.txt').write_text(paragraphs((work / f'{lang}.html').read_bytes(),\n                                              book['title'], book['author'], lang))\ngenerate()\nPY_REBUILD",
+  "recipe": "Pinned script and seed hashes in STAGE1.json.",
+  "dependencies": {
+    "beautifulsoup4": "4.15.0",
+    "python": "3.12",
+    "pip_environment": "~/eyeloop/venv"
+  },
+  "synthetic_inputs_and_evaluator_keys": [
+    {
+      "path": "generated/wr1580/inputs/en0.json",
+      "bytes": 20202,
+      "sha256": "1ceb035c3d97d4f819a5034ad8bb766a668cabbdd8eb569309509e443082d7c7"
+    },
+    {
+      "path": "generated/wr1580/answers/en0.json",
+      "bytes": 18440,
+      "sha256": "d2ef4c7936913b4e805529902123c21c53efcfe5dd7be0ed9ecd42904230fc4f"
+    },
+    {
+      "path": "generated/wr1580/inputs/fi0.json",
+      "bytes": 20212,
+      "sha256": "b846168ed587ef6223fb048f24dd72e9d92104265ddd9254aee504f095b21fda"
+    },
+    {
+      "path": "generated/wr1580/answers/fi0.json",
+      "bytes": 18441,
+      "sha256": "a3081c625d9c1a32e9116fdead450688fc2a808a9bb950b683ab126a4117e201"
+    },
+    {
+      "path": "generated/wr1580/inputs/en1.json",
+      "bytes": 20138,
+      "sha256": "b95841cc5bef362c30297e75cc3c63742494a50c09a4ef78586c236a7d934392"
+    },
+    {
+      "path": "generated/wr1580/answers/en1.json",
+      "bytes": 18382,
+      "sha256": "b927a3e02c742d5b6db258fe3e2f59e60c5d43def3b5c506dbd6a9dbc2bd6308"
+    },
+    {
+      "path": "generated/wr1580/inputs/fi1.json",
+      "bytes": 20166,
+      "sha256": "d4cf2c1f8e842c40c3d25fe6b8d7cb9a3dcda42ed1642e307c3d340411c2c29e"
+    },
+    {
+      "path": "generated/wr1580/answers/fi1.json",
+      "bytes": 18429,
+      "sha256": "5e6da9d30308d410df324356a1dd49236e97be26f070ae9b3725a2e7edbaf892"
+    },
+    {
+      "path": "generated/wr1580/inputs/null.json",
+      "bytes": 20202,
+      "sha256": "a178190d58f79b816d05cdcfc83685285080e61e3085d948f5e14dca763c2e02"
+    },
+    {
+      "path": "generated/wr1580/inputs/pilot_layout.json",
+      "bytes": 28,
+      "sha256": "60fa76d7123df6984c33d871fc4cccbeb5d831922fa53315ef0fac58bbbefbcb"
+    },
+    {
+      "path": "generated/wr1580/inputs/split.json",
+      "bytes": 193,
+      "sha256": "1b0cd0800bc1783cbceb607990302e796318077da28ced724755c246d043a459"
+    }
+  ],
+  "public_source_captures_and_bodies": [
+    {
+      "path": "generated/wr1580/sources/en.html",
+      "bytes": 327476,
+      "sha256": "d95ef68c10fa123ed646c48f0c62e90b016fa429a140e95300f7cb2e51c890d5"
+    },
+    {
+      "path": "generated/wr1580/sources/en.txt",
+      "bytes": 304845,
+      "sha256": "ae4338393d679cbc515a188abad8475f84e4345f0a30b4a22a8350172a85676e"
+    },
+    {
+      "path": "generated/wr1580/sources/fi.html",
+      "bytes": 64285,
+      "sha256": "c369b4f3f3a033689ca37be9fc3fc5a9c13d323b37a608ca4008791f378bc860"
+    },
+    {
+      "path": "generated/wr1580/sources/fi.txt",
+      "bytes": 16837,
+      "sha256": "f17dccb4e7c95878f4e5fb513a69ca79488bee31f7eefde22341d9e4b4c65f73"
+    }
+  ],
+  "archived_replay_inputs_and_certificate": [
+    {
+      "path": "generated/wr1580/pins/1458-prefix.txt",
+      "bytes": 9701,
+      "sha256": "95778ae8ece1bb817594cf16714c6cc1a663fcd8cb44ad860713a659a6011885"
+    },
+    {
+      "path": "generated/wr1580/pins/1458-prop",
+      "bytes": 265176,
+      "sha256": "365c52c962b3f3dea7e1feefca4c7be40198458a60d188805f96fe136d9b4ce0"
+    },
+    {
+      "path": "generated/wr1580/pins/1577-cert.json",
+      "bytes": 18171,
+      "sha256": "2c90ef1bd0f14d1ec27d41c4200c19355577e4729cbcf27eae17c0747c49c344"
+    },
+    {
+      "path": "generated/wr1580/pins/1577-english-null.json",
+      "bytes": 20376,
+      "sha256": "75afa65e27863fe11dcefbe9155c558927f7be2351309ef850974475a8802d8f"
+    },
+    {
+      "path": "generated/wr1580/pins/1577-english-partial.json",
+      "bytes": 20683,
+      "sha256": "8be704e85e69bfeb46c02ffe4b6a5365a3bbf610b1f29a901674e792578cb116"
+    },
+    {
+      "path": "generated/wr1580/pins/1577-english.json",
+      "bytes": 20376,
+      "sha256": "c07ad5e2bb9e34a453508519ef2240f13c6d4053b4bae0a812bf119bc88eedc4"
+    },
+    {
+      "path": "generated/wr1580/pins/family_fi0.txt",
+      "bytes": 15542,
+      "sha256": "c99501aca8b124cf696a7acf0f721a5a98fff750a417239022c7347afb93e179"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "utc": "2026-11-22T00:49:55.507678+00:00",
+  "awake_seconds": 1503.5031169999857,
+  "remaining_seconds": 11096.496883000014,
+  "free_bytes": 111820800000,
+  "status": "FAILED",
+  "run": {
+    "tag": "pilot-en0-stride-01",
+    "case": "en0",
+    "layout": "stride-01",
+    "status": "TIME_CAP",
+    "timing": {
+      "launched_utc": "2026-11-22T00:34:55.306829+00:00",
+      "finished_utc": "2026-11-22T00:49:55.501360+00:00",
+      "budget_seconds": 900,
+      "awake_seconds": 900.19211295899,
+      "cpu_seconds": 631.931415,
+      "peak_rss_bytes": 4122673152,
+      "memory_limit_bytes": 4294967296,
+      "watchdog": "time",
+      "exit_code": -9,
+      "reaped": true,
+      "free_bytes": 114278400000,
+      "log": {
+        "path": "generated/wr1580/tmp/pilot-en0-stride-01.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "solver": {
+      "status": "CAPPED",
+      "law": "W4",
+      "elapsed": 900.0422468750039,
+      "build_and_root_seconds": 26.454806542024016,
+      "initial_cnf": {
+        "variables": 271997,
+        "clauses": 7981906,
+        "literals": 23431120
+      },
+      "current_cnf": {
+        "variables": 271997,
+        "clauses": 7981906,
+        "literals": 23431120
+      },
+      "initial_families": {
+        "key_and_root": {
+          "variables": 70236,
+          "clauses": 139424,
+          "literals": 323728
+        },
+        "prefix_deck": {
+          "variables": 127220,
+          "clauses": 25654,
+          "literals": 128270
+        },
+        "prefix_transport": {
+          "variables": 140,
+          "clauses": 7247335,
+          "literals": 21550680
+        },
+        "w4r_prefix_domains": {
+          "clauses": 251574,
+          "literals": 609764,
+          "variables": 35819
+        },
+        "w4r_prefix_links": {
+          "variables": 38582,
+          "clauses": 317723,
+          "literals": 818286
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 196,
+          "literals": 392
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 12,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 35820,
+        "w4r_arc_prunes": 840,
+        "w4r_glyph_links": 2261,
+        "w4r_two_step_anchors": 22
+      },
+      "native_clauses": {
+        "irredundant": 6471256,
+        "redundant": 45959
+      },
+      "sat": {
+        "restarts": 33927,
+        "conflicts": 335637,
+        "decisions": 1595992,
+        "propagations": 1279757189
+      },
+      "first_model_seconds": null,
+      "peak_rss_bytes": 4122673152
+    },
+    "sealed_output": {
+      "path": "generated/wr1580/runs/pilot-en0-stride-01.json",
+      "bytes": 1586,
+      "sha256": "d7a7c5fa2f946ca35fa77470ceda04c58991f3fbd09e2b82af391aab0708c362"
+    }
+  }
+}
