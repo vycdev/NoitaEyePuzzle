@@ -1,0 +1,76 @@
+{
+  "utc": "2026-11-22T21:12:08.595870+00:00",
+  "elapsed_awake_s": 512.592,
+  "remaining_awake_s": 13887.408,
+  "status": "SEALED",
+  "width": 4,
+  "packet": {
+    "path": "generated/fg1605/inputs/960-W4-29-FI0-floor.json",
+    "bytes": 20589,
+    "sha256": "203457b9d12563a8415f702c285d8709304bba935b1054112e17ddbc028f02ab"
+  },
+  "prefix": {
+    "status": "SAT",
+    "seconds": 128.227,
+    "cpu_seconds": 125.124,
+    "peak_rss_bytes": 3362766848,
+    "output": {
+      "path": "generated/wf1635/outputs/W4_FI0-prefix.json",
+      "bytes": 22081,
+      "sha256": "6efcc011e6d2f4f4759ab1d9b3282cba68226182046def1e9d309216f1a2b5e1"
+    },
+    "build_seconds": 31.314857249963097,
+    "initial_cnf": {
+      "variables": 234255,
+      "clauses": 7312342,
+      "literals": 21508371
+    },
+    "current_cnf": {
+      "variables": 234255,
+      "clauses": 7312342,
+      "literals": 21508371
+    },
+    "sat": {
+      "restarts": 1701,
+      "conflicts": 25883,
+      "decisions": 242762,
+      "propagations": 98081191
+    },
+    "first_candidate_seconds": 124.81406562495977
+  },
+  "prefix_hint": {
+    "path": "generated/wf1635/outputs/W4_FI0-prefix.json",
+    "bytes": 22081,
+    "sha256": "6efcc011e6d2f4f4759ab1d9b3282cba68226182046def1e9d309216f1a2b5e1"
+  },
+  "shared_prefix": false,
+  "ending": {
+    "status": "C1_PICK",
+    "seconds": 2.993,
+    "cpu_seconds": 2.904,
+    "peak_rss_bytes": 75202560,
+    "output": {
+      "path": "generated/wf1635/outputs/W4_FI0-ending.json",
+      "bytes": 44536,
+      "sha256": "17a6667f8a865f40e38a705b0b7fde373c69e862b861c0bfcd8ee9003d2fb0a1"
+    },
+    "endings_found": 1,
+    "seed_legal": true,
+    "rule": "R2",
+    "exhausted": false,
+    "pool": [
+      {
+        "rank": 1,
+        "text_sha256": "e4786265e7fd48140ae2be77a522fc043b003044f5b6b2831d2912c45206c26a",
+        "old4": -2.3613474261282863,
+        "S": -2.1731749090537167,
+        "worst": -6.46730263410242
+      }
+    ]
+  },
+  "selection": {
+    "path": "generated/wf1635/outputs/W4_FI0-selected.json",
+    "bytes": 22066,
+    "sha256": "e8b432ec3f0aeb7ca5f1a9d8ba13ca28c6bec7ec67663c7c39b845871be74122"
+  }
+}
