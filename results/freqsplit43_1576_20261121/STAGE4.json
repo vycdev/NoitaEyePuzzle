@@ -1,0 +1,150 @@
+{
+  "utc": "2026-11-22T00:18:04.769790+00:00",
+  "awake_seconds": 5772.751,
+  "remaining_seconds": 6827.249,
+  "status": "COMPLETE",
+  "pilot": {
+    "status": "COMPLETE",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/fs1576_worker.py",
+        "pilot",
+        "generated/fs1576/inputs/83-en-full.json",
+        "generated/fs1576/inputs/83-en-full.root.json",
+        "generated/fs1576/runs/en83.json",
+        "595",
+        "830003.890524041",
+        "results/freqsplit43_1576_20261121/EN83_PROBES.json"
+      ],
+      "launched_utc": "2026-11-22T00:11:10.510386+00:00",
+      "finished_utc": "2026-11-22T00:18:04.764167+00:00",
+      "cpu_budget": 595,
+      "rss_limit_gib": 5,
+      "cpu_seconds": 398.773849,
+      "awake_seconds": 414.25237983406987,
+      "last_sampled_cpu": 398.54340633333334,
+      "peak_rss_bytes": 4436525056,
+      "free_bytes_before": 116736000000,
+      "returncode": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/fs1576/tmp/en83.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "snapshot": {
+      "path": "generated/fs1576/runs/en83.json",
+      "bytes": 2201,
+      "sha256": "abb5547932ff00f65799a94fe33df64fe30fa94c4dd3ff8898e1099526f7cb68"
+    },
+    "formula": {
+      "initial_cnf": {
+        "variables": 1392274,
+        "clauses": 8228876,
+        "literals": 23122005
+      },
+      "final_cnf": {
+        "variables": 1392274,
+        "clauses": 8228876,
+        "literals": 23122005
+      },
+      "stats": {
+        "restarts": 7605,
+        "conflicts": 132771,
+        "decisions": 4075400,
+        "propagations": 1153238207
+      },
+      "topology": {
+        "prefix_decks": 859,
+        "prefix_states": 910,
+        "prefix_links": 858,
+        "compact_swap_links": 858,
+        "emissions": 918,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 1826,
+        "w4r_two_step_anchors": 0
+      }
+    },
+    "rows": [],
+    "probes": [
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "1926394b4b392619"
+        },
+        "root_count": null,
+        "contains_true": true,
+        "status": "CAPPED",
+        "cpu": 123.61344799999999,
+        "awake": 127.08013687492348,
+        "assumptions": 4,
+        "end_cpu": 142.577489
+      },
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "0515195252191505"
+        },
+        "root_count": null,
+        "contains_true": false,
+        "status": "CAPPED",
+        "cpu": 120.00966599999998,
+        "awake": 124.0465593750123,
+        "assumptions": 4,
+        "end_cpu": 262.58839
+      },
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "033e475252473e03"
+        },
+        "root_count": null,
+        "contains_true": false,
+        "status": "CAPPED",
+        "cpu": 135.68269599999996,
+        "awake": 142.76896470796783,
+        "assumptions": 4,
+        "end_cpu": 398.272355
+      },
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "01091a4d1a4d0109"
+        },
+        "root_count": null,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.007229999999992742,
+        "awake": 0.007956208079122007,
+        "assumptions": 4,
+        "end_cpu": 398.281383
+      }
+    ],
+    "certificates": [],
+    "first_cpu": null,
+    "C1": "abstain",
+    "C1_pick": null,
+    "C1_correct": null,
+    "plan": {
+      "path": "results/freqsplit43_1576_20261121/EN83_PROBES.json",
+      "bytes": 927,
+      "sha256": "b207288e9d3d11b0a0494585080cd2f89b8e7bd5e87d09e6fa523006024ff6c3"
+    },
+    "planned_count": 4
+  }
+}

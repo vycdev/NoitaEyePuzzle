@@ -1,0 +1,3658 @@
+{
+  "utc": "2026-11-22T00:11:09.166603+00:00",
+  "awake_seconds": 5357.149,
+  "remaining_seconds": 7242.851,
+  "status": "GRADED",
+  "pair": {
+    "decoder": {
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/fs1576_worker.py",
+          "decoder",
+          "generated/fs1576/inputs/43-en-full.json",
+          "generated/fs1576/inputs/43-en-full.root.json",
+          "generated/fs1576/runs/decoder.json",
+          "3600",
+          "829986.629617291",
+          "results/freqsplit43_1576_20261121/ENGLISH_FREEZE.json"
+        ],
+        "launched_utc": "2026-11-21T22:57:03.235665+00:00",
+        "finished_utc": "2026-11-22T00:11:08.091988+00:00",
+        "cpu_budget": 3600,
+        "rss_limit_gib": 4,
+        "cpu_seconds": 3600.7940190000004,
+        "awake_seconds": 4444.842649583006,
+        "last_sampled_cpu": 3600.6508154583335,
+        "peak_rss_bytes": 3569827840,
+        "free_bytes_before": 119193600000,
+        "returncode": 0,
+        "reaped": true,
+        "watchdog": null,
+        "log": {
+          "path": "generated/fs1576/tmp/decoder.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot": {
+        "path": "generated/fs1576/runs/decoder.json",
+        "bytes": 63140,
+        "sha256": "b8b0b9f7ed27414e82494144cbcc76f2719299091808f2258d438ea208828d7f"
+      },
+      "formula": {
+        "initial_cnf": {
+          "variables": 664964,
+          "clauses": 5612333,
+          "literals": 17176441
+        },
+        "final_cnf": {
+          "variables": 666073,
+          "clauses": 5615683,
+          "literals": 17184919
+        },
+        "stats": {
+          "restarts": 130925,
+          "conflicts": 1578337,
+          "decisions": 7109489,
+          "propagations": 8834133032
+        },
+        "topology": {
+          "prefix_decks": 858,
+          "prefix_states": 910,
+          "prefix_links": 857,
+          "compact_swap_links": 813,
+          "compact_direct_links": 44,
+          "emissions": 918,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 918,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 2184,
+          "w4r_two_step_anchors": 17
+        }
+      },
+      "rows": [
+        {
+          "letter": 26,
+          "frequency": 208,
+          "start": 261551,
+          "surviving": 261228,
+          "discarded": 3,
+          "fixed": null,
+          "cpu": 1436.072769,
+          "probed": 94,
+          "full_solve": null,
+          "cpu_started": 10.596586,
+          "fixed_true": null,
+          "removed_fraction": 0.001234940795485393
+        },
+        {
+          "letter": 4,
+          "frequency": 140,
+          "start": 266102,
+          "surviving": 265350,
+          "discarded": 14,
+          "fixed": null,
+          "cpu": 1076.9799220000002,
+          "probed": 79,
+          "full_solve": null,
+          "cpu_started": 1446.671658,
+          "fixed_true": null,
+          "removed_fraction": 0.0028259840211648166
+        },
+        {
+          "letter": 19,
+          "frequency": 95,
+          "start": 322379,
+          "surviving": 312893,
+          "discarded": 6,
+          "fixed": null,
+          "cpu": 717.806779,
+          "probed": 50,
+          "full_solve": null,
+          "cpu_started": 2523.655104,
+          "fixed_true": null,
+          "removed_fraction": 0.02942499356347653
+        },
+        {
+          "letter": 17,
+          "frequency": 65,
+          "start": 355817,
+          "surviving": 355817,
+          "discarded": 0,
+          "fixed": null,
+          "cpu": 358.97876399999996,
+          "probed": 23,
+          "full_solve": null,
+          "cpu_started": 3241.465114,
+          "fixed_true": null,
+          "removed_fraction": 0.0
+        }
+      ],
+      "probes": [
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 0,
+            "prefix": [],
+            "row": null
+          },
+          "count": 1,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 17.276302
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [],
+            "row": null
+          },
+          "count": 18043,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 16.079942
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [],
+            "row": null
+          },
+          "count": 243507,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 22.473063999999994
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0
+            ],
+            "row": null
+          },
+          "count": 23887,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.333001999999993
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              1
+            ],
+            "row": null
+          },
+          "count": 21984,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.165216000000001
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              2
+            ],
+            "row": null
+          },
+          "count": 21387,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.187574999999995
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              5
+            ],
+            "row": null
+          },
+          "count": 18275,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.859971999999999
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              6
+            ],
+            "row": null
+          },
+          "count": 17174,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.238948999999991
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              7
+            ],
+            "row": null
+          },
+          "count": 15151,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.206184000000007
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              8
+            ],
+            "row": null
+          },
+          "count": 14181,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.070033999999993
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              3
+            ],
+            "row": null
+          },
+          "count": 13675,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 20.847751999999986
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              9
+            ],
+            "row": null
+          },
+          "count": 12017,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.283779999999979
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              10
+            ],
+            "row": null
+          },
+          "count": 11208,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.326339999999988
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              11
+            ],
+            "row": null
+          },
+          "count": 10413,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.205433
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              12
+            ],
+            "row": null
+          },
+          "count": 8976,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.187885999999992
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              13
+            ],
+            "row": null
+          },
+          "count": 7995,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.212611999999979
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              14
+            ],
+            "row": null
+          },
+          "count": 7360,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 20.35526900000002
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              15
+            ],
+            "row": null
+          },
+          "count": 6227,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.118641000000025
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              16
+            ],
+            "row": null
+          },
+          "count": 5919,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.245374000000027
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              17
+            ],
+            "row": null
+          },
+          "count": 4524,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.072353000000021
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              18
+            ],
+            "row": null
+          },
+          "count": 4106,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.479028999999969
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              20
+            ],
+            "row": null
+          },
+          "count": 3395,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.281480000000045
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              21
+            ],
+            "row": null
+          },
+          "count": 2737,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.007611999999995
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              22
+            ],
+            "row": null
+          },
+          "count": 2443,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.242154000000028
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              23
+            ],
+            "row": null
+          },
+          "count": 2035,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.096279999999979
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              24
+            ],
+            "row": null
+          },
+          "count": 1676,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.351789999999994
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              25
+            ],
+            "row": null
+          },
+          "count": 1361,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.197127999999964
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              19
+            ],
+            "row": null
+          },
+          "count": 1329,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 19.783734000000038
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              0
+            ],
+            "row": null
+          },
+          "count": 1326,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.318556000000001
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              1
+            ],
+            "row": null
+          },
+          "count": 1258,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.07959500000004
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              2
+            ],
+            "row": null
+          },
+          "count": 1257,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 23.518894000000046
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              5
+            ],
+            "row": null
+          },
+          "count": 1130,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.194162000000006
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              6
+            ],
+            "row": null
+          },
+          "count": 1097,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.258296000000087
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              26
+            ],
+            "row": null
+          },
+          "count": 1088,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.151017000000024
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              7
+            ],
+            "row": null
+          },
+          "count": 999,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 16.948392000000013
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              8
+            ],
+            "row": null
+          },
+          "count": 968,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.355926999999951
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              27
+            ],
+            "row": null
+          },
+          "count": 855,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.365828000000079
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              9
+            ],
+            "row": null
+          },
+          "count": 848,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.035640000000058
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              3
+            ],
+            "row": null
+          },
+          "count": 822,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 16.678555999999958
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              10
+            ],
+            "row": null
+          },
+          "count": 819,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.077853000000005
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              11
+            ],
+            "row": null
+          },
+          "count": 791,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.043974000000048
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              12
+            ],
+            "row": null
+          },
+          "count": 708,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.101391999999919
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              13
+            ],
+            "row": null
+          },
+          "count": 656,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.357643000000053
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              14
+            ],
+            "row": null
+          },
+          "count": 631,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 16.218719999999962
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              29
+            ],
+            "row": null
+          },
+          "count": 613,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.190095000000042
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              15
+            ],
+            "row": null
+          },
+          "count": 557,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.549126999999999
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              16
+            ],
+            "row": null
+          },
+          "count": 557,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.072895000000017
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              17
+            ],
+            "row": null
+          },
+          "count": 445,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.412885999999958
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              18
+            ],
+            "row": null
+          },
+          "count": 424,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.034173999999894
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              31
+            ],
+            "row": null
+          },
+          "count": 387,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.079300999999987
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              20
+            ],
+            "row": null
+          },
+          "count": 378,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.12841000000003
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              21
+            ],
+            "row": null
+          },
+          "count": 323,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.099569999999972
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              22
+            ],
+            "row": null
+          },
+          "count": 305,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.360281999999984
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              32
+            ],
+            "row": null
+          },
+          "count": 304,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.306991000000039
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              23
+            ],
+            "row": null
+          },
+          "count": 271,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.213828999999919
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              28
+            ],
+            "row": null
+          },
+          "count": 248,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 1.5797099999999773
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              24
+            ],
+            "row": null
+          },
+          "count": 239,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.085863000000018
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              25
+            ],
+            "row": null
+          },
+          "count": 209,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.132633000000055
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              33
+            ],
+            "row": null
+          },
+          "count": 182,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.169546999999966
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              26
+            ],
+            "row": null
+          },
+          "count": 181,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.10645599999998
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              27
+            ],
+            "row": null
+          },
+          "count": 155,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.084400999999957
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              30
+            ],
+            "row": null
+          },
+          "count": 143,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.756963999999925
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              34
+            ],
+            "row": null
+          },
+          "count": 132,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.183988
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              19
+            ],
+            "row": null
+          },
+          "count": 127,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.296292999999991
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              29
+            ],
+            "row": null
+          },
+          "count": 127,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.047126999999932
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              31
+            ],
+            "row": null
+          },
+          "count": 93,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.240508999999975
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              32
+            ],
+            "row": null
+          },
+          "count": 83,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.332090000000107
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              35
+            ],
+            "row": null
+          },
+          "count": 65,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.491704000000027
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              33
+            ],
+            "row": null
+          },
+          "count": 58,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.025006000000076
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              34
+            ],
+            "row": null
+          },
+          "count": 50,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.165595000000167
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              28
+            ],
+            "row": null
+          },
+          "count": 44,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 0.6077259999999569
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              36
+            ],
+            "row": null
+          },
+          "count": 34,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 19.939211999999998
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              30
+            ],
+            "row": null
+          },
+          "count": 31,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 8.00610800000004
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              35
+            ],
+            "row": null
+          },
+          "count": 31,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.233611999999994
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              36
+            ],
+            "row": null
+          },
+          "count": 21,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.039420999999948
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              37
+            ],
+            "row": null
+          },
+          "count": 18,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.392050000000154
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              37
+            ],
+            "row": null
+          },
+          "count": 16,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.182181000000128
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              38
+            ],
+            "row": null
+          },
+          "count": 6,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.234969999999976
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              38
+            ],
+            "row": null
+          },
+          "count": 3,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.757127999999966
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              39
+            ],
+            "row": null
+          },
+          "count": 2,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.41321099999982
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0,
+              1
+            ],
+            "row": null
+          },
+          "count": 1856,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 24.525724999999966
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0,
+              2
+            ],
+            "row": null
+          },
+          "count": 1820,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.075304999999844
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              1,
+              2
+            ],
+            "row": null
+          },
+          "count": 1818,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.22445700000003
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              2,
+              5
+            ],
+            "row": null
+          },
+          "count": 1692,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.20558600000004
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              1,
+              5
+            ],
+            "row": null
+          },
+          "count": 1659,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.109865000000127
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              2,
+              6
+            ],
+            "row": null
+          },
+          "count": 1626,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.287465999999995
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              5,
+              6
+            ],
+            "row": null
+          },
+          "count": 1626,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.219969999999876
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0,
+              6
+            ],
+            "row": null
+          },
+          "count": 1625,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.514445000000023
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              1,
+              6
+            ],
+            "row": null
+          },
+          "count": 1592,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.49357699999996
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              6,
+              7
+            ],
+            "row": null
+          },
+          "count": 1529,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.33150099999989
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0,
+              7
+            ],
+            "row": null
+          },
+          "count": 1498,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.100603999999976
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              2,
+              7
+            ],
+            "row": null
+          },
+          "count": 1497,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.174232000000075
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              5,
+              7
+            ],
+            "row": null
+          },
+          "count": 1497,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.03308200000015
+        },
+        {
+          "letter": 26,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              1,
+              7
+            ],
+            "row": null
+          },
+          "count": 1465,
+          "status": "CAPPED",
+          "probe_cap": 2.243774599999824,
+          "cpu": 2.549451999999974
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 0,
+            "prefix": [],
+            "row": null
+          },
+          "count": 1,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 19.551005999999916
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [],
+            "row": null
+          },
+          "count": 18333,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.033542000000125
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [],
+            "row": null
+          },
+          "count": 247768,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.26933599999984
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0
+            ],
+            "row": null
+          },
+          "count": 24724,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.092249999999922
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              1
+            ],
+            "row": null
+          },
+          "count": 23392,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.105352999999923
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              2
+            ],
+            "row": null
+          },
+          "count": 21500,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.392841999999973
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              3
+            ],
+            "row": null
+          },
+          "count": 18645,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.390104000000065
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              6
+            ],
+            "row": null
+          },
+          "count": 18092,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.417523999999958
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              7
+            ],
+            "row": null
+          },
+          "count": 16992,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.182159000000183
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              8
+            ],
+            "row": null
+          },
+          "count": 14981,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.344422000000122
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              9
+            ],
+            "row": null
+          },
+          "count": 14010,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.02784100000008
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              10
+            ],
+            "row": null
+          },
+          "count": 12246,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.038376999999855
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              11
+            ],
+            "row": null
+          },
+          "count": 10669,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.026716999999962
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              12
+            ],
+            "row": null
+          },
+          "count": 10260,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.304824000000053
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              13
+            ],
+            "row": null
+          },
+          "count": 8834,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 21.948427000000038
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              14
+            ],
+            "row": null
+          },
+          "count": 7857,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.288307000000032
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              15
+            ],
+            "row": null
+          },
+          "count": 7224,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.127140999999938
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              16
+            ],
+            "row": null
+          },
+          "count": 6102,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.38510099999985
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              17
+            ],
+            "row": null
+          },
+          "count": 5566,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.442140999999992
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              18
+            ],
+            "row": null
+          },
+          "count": 4627,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.04967099999999
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              20
+            ],
+            "row": null
+          },
+          "count": 4180,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.586531999999806
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              21
+            ],
+            "row": null
+          },
+          "count": 3253,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.102738000000045
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              22
+            ],
+            "row": null
+          },
+          "count": 2913,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.291140999999925
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              23
+            ],
+            "row": null
+          },
+          "count": 2584,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.446496999999908
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              24
+            ],
+            "row": null
+          },
+          "count": 2030,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.416064000000006
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              25
+            ],
+            "row": null
+          },
+          "count": 1770,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.175193000000036
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              0
+            ],
+            "row": null
+          },
+          "count": 1371,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.119202000000087
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              26
+            ],
+            "row": null
+          },
+          "count": 1343,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.789614000000029
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              1
+            ],
+            "row": null
+          },
+          "count": 1334,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.192483999999922
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              2
+            ],
+            "row": null
+          },
+          "count": 1262,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.382824000000028
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              3
+            ],
+            "row": null
+          },
+          "count": 1128,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.280587999999852
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              6
+            ],
+            "row": null
+          },
+          "count": 1126,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.081316999999899
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              7
+            ],
+            "row": null
+          },
+          "count": 1092,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 24.20804699999985
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              8
+            ],
+            "row": null
+          },
+          "count": 995,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.571624000000156
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              9
+            ],
+            "row": null
+          },
+          "count": 963,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 19.85809600000016
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              10
+            ],
+            "row": null
+          },
+          "count": 872,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.533953999999994
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              27
+            ],
+            "row": null
+          },
+          "count": 868,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.210102000000006
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              29
+            ],
+            "row": null
+          },
+          "count": 825,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.581746000000066
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              11
+            ],
+            "row": null
+          },
+          "count": 787,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.315462999999909
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              12
+            ],
+            "row": null
+          },
+          "count": 786,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.280884999999671
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              13
+            ],
+            "row": null
+          },
+          "count": 704,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.233796999999868
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              14
+            ],
+            "row": null
+          },
+          "count": 652,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.247412000000168
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              15
+            ],
+            "row": null
+          },
+          "count": 626,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.218655000000126
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              30
+            ],
+            "row": null
+          },
+          "count": 586,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 16.32741699999997
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              16
+            ],
+            "row": null
+          },
+          "count": 553,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.669370999999956
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              17
+            ],
+            "row": null
+          },
+          "count": 529,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.330376999999771
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              31
+            ],
+            "row": null
+          },
+          "count": 477,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.451836000000185
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              18
+            ],
+            "row": null
+          },
+          "count": 462,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.469434999999976
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              20
+            ],
+            "row": null
+          },
+          "count": 440,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.933545999999751
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              21
+            ],
+            "row": null
+          },
+          "count": 362,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.120192999999745
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              32
+            ],
+            "row": null
+          },
+          "count": 344,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.669711000000007
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              22
+            ],
+            "row": null
+          },
+          "count": 342,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 16.210409000000254
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              23
+            ],
+            "row": null
+          },
+          "count": 323,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.273534000000382
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              28
+            ],
+            "row": null
+          },
+          "count": 300,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 0.37587000000030457
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              24
+            ],
+            "row": null
+          },
+          "count": 271,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 16.38484600000038
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              25
+            ],
+            "row": null
+          },
+          "count": 254,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.621156999999585
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              33
+            ],
+            "row": null
+          },
+          "count": 238,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.123262999999952
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              26
+            ],
+            "row": null
+          },
+          "count": 208,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.400340000000142
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              34
+            ],
+            "row": null
+          },
+          "count": 156,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.11817800000017
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              29
+            ],
+            "row": null
+          },
+          "count": 153,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 27.250911000000087
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              27
+            ],
+            "row": null
+          },
+          "count": 146,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.121504999999615
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              30
+            ],
+            "row": null
+          },
+          "count": 119,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.444385999999668
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              31
+            ],
+            "row": null
+          },
+          "count": 108,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 5.582998999999745
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              35
+            ],
+            "row": null
+          },
+          "count": 95,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.535107000000153
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              32
+            ],
+            "row": null
+          },
+          "count": 88,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 4.144498999999996
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              33
+            ],
+            "row": null
+          },
+          "count": 70,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 10.273791000000074
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              34
+            ],
+            "row": null
+          },
+          "count": 54,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.536870000000363
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              28
+            ],
+            "row": null
+          },
+          "count": 52,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 0.0016219999997701962
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              36
+            ],
+            "row": null
+          },
+          "count": 52,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.135271999999986
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              35
+            ],
+            "row": null
+          },
+          "count": 40,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 11.400912000000062
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              36
+            ],
+            "row": null
+          },
+          "count": 28,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 5.940357999999833
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              37
+            ],
+            "row": null
+          },
+          "count": 24,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 6.049105999999938
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              37
+            ],
+            "row": null
+          },
+          "count": 18,
+          "status": "UNSAT",
+          "probe_cap": 12.812349999999697,
+          "cpu": 1.571972000000187
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              38
+            ],
+            "row": null
+          },
+          "count": 10,
+          "status": "UNSAT",
+          "probe_cap": 11.23716899999954,
+          "cpu": 1.5105029999999715
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              38
+            ],
+            "row": null
+          },
+          "count": 8,
+          "status": "UNSAT",
+          "probe_cap": 9.722518999999465,
+          "cpu": 1.8522859999998218
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              39
+            ],
+            "row": null
+          },
+          "count": 4,
+          "status": "UNSAT",
+          "probe_cap": 7.866499999999633,
+          "cpu": 0.23940399999992223
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              40
+            ],
+            "row": null
+          },
+          "count": 1,
+          "status": "UNSAT",
+          "probe_cap": 7.623555999999553,
+          "cpu": 0.049293999999918015
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              39
+            ],
+            "row": null
+          },
+          "count": 1,
+          "status": "UNSAT",
+          "probe_cap": 7.570607999999538,
+          "cpu": 0.009982999999920139
+        },
+        {
+          "letter": 4,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0,
+              1
+            ],
+            "row": null
+          },
+          "count": 1964,
+          "status": "CAPPED",
+          "probe_cap": 7.557460999999876,
+          "cpu": 7.866680000000088
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 0,
+            "prefix": [],
+            "row": null
+          },
+          "count": 1,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.027888000000075
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [],
+            "row": null
+          },
+          "count": 21178,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.349808000000394
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [],
+            "row": null
+          },
+          "count": 301200,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.462410999999975
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0
+            ],
+            "row": null
+          },
+          "count": 29500,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.23812799999996
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              1
+            ],
+            "row": null
+          },
+          "count": 27281,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.110748999999942
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              2
+            ],
+            "row": null
+          },
+          "count": 24550,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.01045299999987
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              4
+            ],
+            "row": null
+          },
+          "count": 19289,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.285370999999941
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              3
+            ],
+            "row": null
+          },
+          "count": 19016,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.226219000000128
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              5
+            ],
+            "row": null
+          },
+          "count": 18832,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.197745000000396
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              6
+            ],
+            "row": null
+          },
+          "count": 18284,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 19.248369999999795
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              7
+            ],
+            "row": null
+          },
+          "count": 16690,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.45813599999974
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              8
+            ],
+            "row": null
+          },
+          "count": 15655,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.361077000000023
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              9
+            ],
+            "row": null
+          },
+          "count": 13757,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.090341999999964
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              10
+            ],
+            "row": null
+          },
+          "count": 12847,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.170310999999856
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              11
+            ],
+            "row": null
+          },
+          "count": 10466,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.432866999999987
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              12
+            ],
+            "row": null
+          },
+          "count": 10098,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.015347999999904
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              13
+            ],
+            "row": null
+          },
+          "count": 9360,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.125662999999804
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              14
+            ],
+            "row": null
+          },
+          "count": 8025,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.41853699999956
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              15
+            ],
+            "row": null
+          },
+          "count": 7116,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 16.256075000000237
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              16
+            ],
+            "row": null
+          },
+          "count": 6532,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.382888999999977
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              17
+            ],
+            "row": null
+          },
+          "count": 5489,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.121650999999929
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              18
+            ],
+            "row": null
+          },
+          "count": 4998,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.289978999999676
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              19
+            ],
+            "row": null
+          },
+          "count": 4130,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.098645999999917
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              20
+            ],
+            "row": null
+          },
+          "count": 3553,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.280142000000069
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              21
+            ],
+            "row": null
+          },
+          "count": 3186,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.247797999999875
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              22
+            ],
+            "row": null
+          },
+          "count": 2550,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 2.5948829999997542
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              23
+            ],
+            "row": null
+          },
+          "count": 2136,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 14.127281000000039
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              24
+            ],
+            "row": null
+          },
+          "count": 1875,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 11.030142999999953
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              0
+            ],
+            "row": null
+          },
+          "count": 1556,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.157297000000199
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              1
+            ],
+            "row": null
+          },
+          "count": 1478,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.305671999999959
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              25
+            ],
+            "row": null
+          },
+          "count": 1435,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 6.147703000000092
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              2
+            ],
+            "row": null
+          },
+          "count": 1365,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.062393000000156
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              26
+            ],
+            "row": null
+          },
+          "count": 1235,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.250952999999754
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              5
+            ],
+            "row": null
+          },
+          "count": 1133,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.483683000000383
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              6
+            ],
+            "row": null
+          },
+          "count": 1132,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.18759
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              4
+            ],
+            "row": null
+          },
+          "count": 1128,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.366277000000082
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              3
+            ],
+            "row": null
+          },
+          "count": 1086,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.085432999999739
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              7
+            ],
+            "row": null
+          },
+          "count": 1066,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.23655400000007
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              8
+            ],
+            "row": null
+          },
+          "count": 1033,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.038758000000144
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              9
+            ],
+            "row": null
+          },
+          "count": 939,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.395336000000043
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              10
+            ],
+            "row": null
+          },
+          "count": 908,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.585920999999871
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              27
+            ],
+            "row": null
+          },
+          "count": 906,
+          "status": "UNSAT",
+          "probe_cap": 15,
+          "cpu": 9.055550999999923
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              11
+            ],
+            "row": null
+          },
+          "count": 766,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.061464999999771
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              12
+            ],
+            "row": null
+          },
+          "count": 766,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.064350999999988
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              13
+            ],
+            "row": null
+          },
+          "count": 738,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.03868999999986
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              28
+            ],
+            "row": null
+          },
+          "count": 704,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.00448200000028
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              14
+            ],
+            "row": null
+          },
+          "count": 659,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.205302000000302
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              15
+            ],
+            "row": null
+          },
+          "count": 609,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.363663999999972
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              16
+            ],
+            "row": null
+          },
+          "count": 584,
+          "status": "UNSAT",
+          "probe_cap": 14.450931999999739,
+          "cpu": 9.998833999999988
+        },
+        {
+          "letter": 19,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [
+              17
+            ],
+            "row": null
+          },
+          "count": 514,
+          "status": "CAPPED",
+          "probe_cap": 4.447676999999658,
+          "cpu": 4.685994999999821
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 0,
+            "prefix": [],
+            "row": null
+          },
+          "count": 1,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.697124000000258
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 3,
+            "prefix": [],
+            "row": null
+          },
+          "count": 22782,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.212169999999787
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [],
+            "row": null
+          },
+          "count": 333034,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.239399000000049
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              0
+            ],
+            "row": null
+          },
+          "count": 30350,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.579897999999957
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              1
+            ],
+            "row": null
+          },
+          "count": 29576,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 25.74306200000001
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              2
+            ],
+            "row": null
+          },
+          "count": 27379,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.227913000000171
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              3
+            ],
+            "row": null
+          },
+          "count": 23985,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.398441000000275
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              5
+            ],
+            "row": null
+          },
+          "count": 21635,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.045484999999644
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              4
+            ],
+            "row": null
+          },
+          "count": 19709,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.280496999999741
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              6
+            ],
+            "row": null
+          },
+          "count": 19305,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.253225999999813
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              7
+            ],
+            "row": null
+          },
+          "count": 18187,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.051311000000169
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              8
+            ],
+            "row": null
+          },
+          "count": 17088,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.041853000000174
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              9
+            ],
+            "row": null
+          },
+          "count": 15070,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.051238000000012
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              10
+            ],
+            "row": null
+          },
+          "count": 14100,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.20707399999992
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              11
+            ],
+            "row": null
+          },
+          "count": 12329,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.031132999999954
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              12
+            ],
+            "row": null
+          },
+          "count": 11106,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.040704999999889
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              13
+            ],
+            "row": null
+          },
+          "count": 10314,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.257815000000392
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              14
+            ],
+            "row": null
+          },
+          "count": 8883,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.554675000000316
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              15
+            ],
+            "row": null
+          },
+          "count": 7904,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.523678999999902
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              16
+            ],
+            "row": null
+          },
+          "count": 7272,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.090876000000208
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              17
+            ],
+            "row": null
+          },
+          "count": 5907,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.41621699999996
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              18
+            ],
+            "row": null
+          },
+          "count": 5632,
+          "status": "CAPPED",
+          "probe_cap": 15,
+          "cpu": 15.284863000000314
+        },
+        {
+          "letter": 17,
+          "cube": {
+            "moved_count": 4,
+            "prefix": [
+              19
+            ],
+            "row": null
+          },
+          "count": 4686,
+          "status": "CAPPED",
+          "probe_cap": 12.081943000000138,
+          "cpu": 12.518978999999945
+        }
+      ],
+      "certificates": [],
+      "first_cpu": null,
+      "C1": "abstain",
+      "C1_pick": null,
+      "C1_correct": null
+    },
+    "baseline": {
+      "status": "CAPPED",
+      "timing": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/fs1576_worker.py",
+          "baseline",
+          "generated/fs1576/inputs/43-en-full.json",
+          "generated/fs1576/inputs/43-en-full.root.json",
+          "generated/fs1576/runs/baseline.json",
+          "3600",
+          "829986.629617291",
+          "-"
+        ],
+        "launched_utc": "2026-11-21T22:57:03.240442+00:00",
+        "finished_utc": "2026-11-22T00:11:08.997931+00:00",
+        "cpu_budget": 3600,
+        "rss_limit_gib": 4,
+        "cpu_seconds": 3600.373736,
+        "awake_seconds": 4445.743782000034,
+        "last_sampled_cpu": 3600.305091875,
+        "peak_rss_bytes": 3439984640,
+        "free_bytes_before": 119193600000,
+        "returncode": 0,
+        "reaped": true,
+        "watchdog": null,
+        "log": {
+          "path": "generated/fs1576/tmp/baseline.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "snapshot": {
+        "path": "generated/fs1576/runs/baseline.json",
+        "bytes": 858,
+        "sha256": "07387c1ee7ff39d9f61b5887582a83ad5676493ac71ea6c34536f07de1f400b1"
+      },
+      "formula": {
+        "initial_cnf": {
+          "variables": 664964,
+          "clauses": 5612333,
+          "literals": 17176441
+        },
+        "final_cnf": {
+          "variables": 664964,
+          "clauses": 5612333,
+          "literals": 17176441
+        },
+        "stats": {
+          "restarts": 105707,
+          "conflicts": 1528403,
+          "decisions": 8255635,
+          "propagations": 9196983354
+        },
+        "topology": {
+          "prefix_decks": 858,
+          "prefix_states": 910,
+          "prefix_links": 857,
+          "compact_swap_links": 813,
+          "compact_direct_links": 44,
+          "emissions": 918,
+          "w4r_path_rounds": 1,
+          "w4r_anchored_observations": 918,
+          "w4r_position_prunes": 0,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 2184,
+          "w4r_two_step_anchors": 17
+        }
+      },
+      "rows": [],
+      "probes": [],
+      "certificates": [],
+      "first_cpu": null,
+      "C1": "abstain",
+      "C1_pick": null,
+      "C1_correct": null
+    }
+  },
+  "refutations_verified": 23
+}

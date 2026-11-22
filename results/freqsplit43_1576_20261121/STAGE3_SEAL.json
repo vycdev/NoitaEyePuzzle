@@ -1,0 +1,82 @@
+{
+  "utc": "2026-11-22T00:11:08.999848+00:00",
+  "awake_seconds": 5356.983,
+  "remaining_seconds": 7243.017,
+  "status": "OUTPUTS_SEALED",
+  "outputs": {
+    "decoder": {
+      "path": "generated/fs1576/runs/decoder.json",
+      "bytes": 63140,
+      "sha256": "b8b0b9f7ed27414e82494144cbcc76f2719299091808f2258d438ea208828d7f"
+    },
+    "baseline": {
+      "path": "generated/fs1576/runs/baseline.json",
+      "bytes": 858,
+      "sha256": "07387c1ee7ff39d9f61b5887582a83ad5676493ac71ea6c34536f07de1f400b1"
+    }
+  },
+  "timing": {
+    "decoder": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/fs1576_worker.py",
+        "decoder",
+        "generated/fs1576/inputs/43-en-full.json",
+        "generated/fs1576/inputs/43-en-full.root.json",
+        "generated/fs1576/runs/decoder.json",
+        "3600",
+        "829986.629617291",
+        "results/freqsplit43_1576_20261121/ENGLISH_FREEZE.json"
+      ],
+      "launched_utc": "2026-11-21T22:57:03.235665+00:00",
+      "finished_utc": "2026-11-22T00:11:08.091988+00:00",
+      "cpu_budget": 3600,
+      "rss_limit_gib": 4,
+      "cpu_seconds": 3600.7940190000004,
+      "awake_seconds": 4444.842649583006,
+      "last_sampled_cpu": 3600.6508154583335,
+      "peak_rss_bytes": 3569827840,
+      "free_bytes_before": 119193600000,
+      "returncode": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/fs1576/tmp/decoder.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "baseline": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/fs1576_worker.py",
+        "baseline",
+        "generated/fs1576/inputs/43-en-full.json",
+        "generated/fs1576/inputs/43-en-full.root.json",
+        "generated/fs1576/runs/baseline.json",
+        "3600",
+        "829986.629617291",
+        "-"
+      ],
+      "launched_utc": "2026-11-21T22:57:03.240442+00:00",
+      "finished_utc": "2026-11-22T00:11:08.997931+00:00",
+      "cpu_budget": 3600,
+      "rss_limit_gib": 4,
+      "cpu_seconds": 3600.373736,
+      "awake_seconds": 4445.743782000034,
+      "last_sampled_cpu": 3600.305091875,
+      "peak_rss_bytes": 3439984640,
+      "free_bytes_before": 119193600000,
+      "returncode": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/fs1576/tmp/baseline.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-22T00:11:10.269609+00:00",
+  "awake_seconds": 5358.252,
+  "remaining_seconds": 7241.748,
+  "status": "SPLIT-NONE",
+  "pair_receipt": {
+    "path": "results/freqsplit43_1576_20261121/STAGE3_PAIR.json",
+    "bytes": 81459,
+    "sha256": "0ef8b6b0ecf8a21ee5fd5800de6acf3b0f452c591a369b6756fd34c23c945575"
+  },
+  "null": {
+    "status": "UNSAT_ROOT",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/fs1576_worker.py",
+        "decoder",
+        "generated/fs1576/inputs/43-en-null.json",
+        "generated/fs1576/inputs/43-en-null.root.json",
+        "generated/fs1576/runs/null.json",
+        "600",
+        "830032.550595333",
+        "results/freqsplit43_1576_20261121/ENGLISH_FREEZE.json"
+      ],
+      "launched_utc": "2026-11-22T00:11:09.170392+00:00",
+      "finished_utc": "2026-11-22T00:11:10.267544+00:00",
+      "cpu_budget": 600,
+      "rss_limit_gib": 4,
+      "cpu_seconds": 0.848833,
+      "awake_seconds": 1.0971805000444874,
+      "last_sampled_cpu": 0.8205710416666666,
+      "peak_rss_bytes": 62750720,
+      "free_bytes_before": 116736000000,
+      "returncode": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/fs1576/tmp/null.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "snapshot": {
+      "path": "generated/fs1576/runs/null.json",
+      "bytes": 452,
+      "sha256": "2f1f390e78bcdc12ea8d52d9848d3b1a9af1b35b9cdb9e7d31b2eb5f2dbc45fd"
+    },
+    "formula": {
+      "initial_cnf": {
+        "variables": 1,
+        "clauses": 2,
+        "literals": 1
+      },
+      "final_cnf": {
+        "variables": 1,
+        "clauses": 2,
+        "literals": 1
+      },
+      "stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 1
+      },
+      "topology": {}
+    },
+    "rows": [],
+    "probes": [],
+    "certificates": [],
+    "first_cpu": null,
+    "C1": "abstain",
+    "C1_pick": null,
+    "C1_correct": null
+  },
+  "transfer_reserved": true
+}

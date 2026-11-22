@@ -1,0 +1,408 @@
+{
+  "utc": "2026-11-21T22:56:55.073912+00:00",
+  "awake_seconds": 903.07,
+  "remaining_seconds": 11696.93,
+  "status": "PASS",
+  "pilot": {
+    "status": "COMPLETE",
+    "timing": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/fs1576_worker.py",
+        "pilot",
+        "generated/fs1576/inputs/43-fi-full.json",
+        "generated/fs1576/inputs/43-fi-full.root.json",
+        "generated/fs1576/runs/fi43.json",
+        "1240",
+        "825958.0362126661",
+        "results/freqsplit43_1576_20261121/FI43_PROBES.json"
+      ],
+      "launched_utc": "2026-11-21T22:49:54.640643+00:00",
+      "finished_utc": "2026-11-21T22:56:54.925881+00:00",
+      "cpu_budget": 1240,
+      "rss_limit_gib": 4,
+      "cpu_seconds": 407.067967,
+      "awake_seconds": 420.2837245420087,
+      "last_sampled_cpu": 9.765515952,
+      "peak_rss_bytes": 3268444160,
+      "free_bytes_before": 119193600000,
+      "returncode": 0,
+      "reaped": true,
+      "watchdog": null,
+      "log": {
+        "path": "generated/fs1576/tmp/fi43.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "snapshot": {
+      "path": "generated/fs1576/runs/fi43.json",
+      "bytes": 7364,
+      "sha256": "e163fb29b02dd78625cd0a5f70927e265b8f7ab2d85aa5e9233feef63f1907bb"
+    },
+    "formula": {
+      "initial_cnf": {
+        "variables": 632825,
+        "clauses": 5275412,
+        "literals": 16209941
+      },
+      "final_cnf": {
+        "variables": 633076,
+        "clauses": 5276165,
+        "literals": 16211698
+      },
+      "stats": {
+        "restarts": 15449,
+        "conflicts": 143628,
+        "decisions": 1387604,
+        "propagations": 1088933815
+      },
+      "topology": {
+        "prefix_decks": 787,
+        "prefix_states": 910,
+        "prefix_links": 786,
+        "compact_swap_links": 786,
+        "emissions": 918,
+        "w4r_path_rounds": 1,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 0,
+        "w4r_arc_prunes": 0,
+        "w4r_glyph_links": 2082,
+        "w4r_two_step_anchors": 42
+      }
+    },
+    "rows": [],
+    "probes": [
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "0e1b242724270e1b"
+        },
+        "root_count": 1,
+        "contains_true": true,
+        "status": "CAPPED",
+        "cpu": 60.192916,
+        "awake": 62.786155583919026,
+        "assumptions": 4,
+        "end_cpu": 69.738295
+      },
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "11191b261b261119"
+        },
+        "root_count": 1,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.037880000000001246,
+        "awake": 0.03979441605042666,
+        "assumptions": 4,
+        "end_cpu": 69.777462
+      },
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "14161b271614271b"
+        },
+        "root_count": 1,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 2.2140370000000047,
+        "awake": 2.294397374964319,
+        "assumptions": 4,
+        "end_cpu": 71.992761
+      },
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 3,
+          "prefix": [],
+          "row": "01071b1b0107"
+        },
+        "root_count": 1,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.022691999999992163,
+        "awake": 0.02308804204221815,
+        "assumptions": 3,
+        "end_cpu": 72.016628
+      },
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "171b24272427171b"
+        },
+        "root_count": 1,
+        "contains_true": false,
+        "status": "CAPPED",
+        "cpu": 60.22493299999999,
+        "awake": 61.93626858305652,
+        "assumptions": 4,
+        "end_cpu": 132.242989
+      },
+      {
+        "level": "row",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": "10141b21211b1410"
+        },
+        "root_count": 1,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.03711500000000001,
+        "awake": 0.03789079200942069,
+        "assumptions": 4,
+        "end_cpu": 132.281567
+      },
+      {
+        "level": "type",
+        "cube": {
+          "moved_count": 0,
+          "prefix": [],
+          "row": null
+        },
+        "root_count": 0,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 4.400000000259752e-05,
+        "awake": 4.2416038922965527e-05,
+        "assumptions": 1,
+        "end_cpu": 132.282955
+      },
+      {
+        "level": "type",
+        "cube": {
+          "moved_count": 3,
+          "prefix": [],
+          "row": null
+        },
+        "root_count": 346,
+        "contains_true": false,
+        "status": "CAPPED",
+        "cpu": 60.00756099999998,
+        "awake": 61.7141709580319,
+        "assumptions": 1,
+        "end_cpu": 192.291138
+      },
+      {
+        "level": "type",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [],
+          "row": null
+        },
+        "root_count": 6361,
+        "contains_true": true,
+        "status": "CAPPED",
+        "cpu": 60.04234499999998,
+        "awake": 61.82506945799105,
+        "assumptions": 1,
+        "end_cpu": 252.334987
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [
+            14
+          ],
+          "row": null
+        },
+        "root_count": 110,
+        "contains_true": true,
+        "status": "CAPPED",
+        "cpu": 60.662473000000006,
+        "awake": 63.03099937492516,
+        "assumptions": 16,
+        "end_cpu": 312.999246
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 3,
+          "prefix": [
+            14
+          ],
+          "row": null
+        },
+        "root_count": 5,
+        "contains_true": false,
+        "status": "CAPPED",
+        "cpu": 60.260448,
+        "awake": 61.71775258309208,
+        "assumptions": 16,
+        "end_cpu": 373.261339
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 3,
+          "prefix": [
+            7
+          ],
+          "row": null
+        },
+        "root_count": 40,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.023717000000033295,
+        "awake": 0.02419087488669902,
+        "assumptions": 9,
+        "end_cpu": 373.28645
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [
+            21
+          ],
+          "row": null
+        },
+        "root_count": 57,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.015907000000026983,
+        "awake": 0.01636029197834432,
+        "assumptions": 23,
+        "end_cpu": 373.304146
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [
+            22
+          ],
+          "row": null
+        },
+        "root_count": 48,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.0019720000000233995,
+        "awake": 0.0020092909689992666,
+        "assumptions": 24,
+        "end_cpu": 373.308041
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 3,
+          "prefix": [
+            1
+          ],
+          "row": null
+        },
+        "root_count": 46,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.00454899999999725,
+        "awake": 0.004595582955516875,
+        "assumptions": 3,
+        "end_cpu": 373.313773
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 3,
+          "prefix": [
+            18
+          ],
+          "row": null
+        },
+        "root_count": 2,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.0049270000000092296,
+        "awake": 0.005406916025094688,
+        "assumptions": 20,
+        "end_cpu": 373.319843
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [
+            0
+          ],
+          "row": null
+        },
+        "root_count": 342,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 1.0540129999999976,
+        "awake": 1.0780159159330651,
+        "assumptions": 2,
+        "end_cpu": 374.375149
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 4,
+          "prefix": [
+            3
+          ],
+          "row": null
+        },
+        "root_count": 288,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 32.42664300000001,
+        "awake": 33.32010229094885,
+        "assumptions": 5,
+        "end_cpu": 406.8035
+      },
+      {
+        "level": "first",
+        "cube": {
+          "moved_count": 3,
+          "prefix": [
+            11
+          ],
+          "row": null
+        },
+        "root_count": 6,
+        "contains_true": false,
+        "status": "UNSAT",
+        "cpu": 0.011983999999984007,
+        "awake": 0.012485209037549794,
+        "assumptions": 13,
+        "end_cpu": 406.817189
+      }
+    ],
+    "certificates": [],
+    "first_cpu": null,
+    "C1": "abstain",
+    "C1_pick": null,
+    "C1_correct": null,
+    "plan": {
+      "path": "results/freqsplit43_1576_20261121/FI43_PROBES.json",
+      "bytes": 3890,
+      "sha256": "f2b396cefb880ebc9205562e7e58bbec12c0913e666943691291a90e2c08c84f"
+    },
+    "planned_count": 19
+  },
+  "wrong_median_cpu": 0.037880000000001246,
+  "wrong_coarse_refutations": 8,
+  "derived_policy": {
+    "probe_cpu": 15,
+    "prefix_depth": 4,
+    "ordering": "breadth",
+    "letter_weights": [
+      40,
+      30,
+      20,
+      10
+    ]
+  }
+}
