@@ -1,0 +1,109 @@
+{
+  "utc": "2026-11-22T01:03:42.555947+00:00",
+  "awake_seconds": 3328.546,
+  "remaining_seconds": 9271.454,
+  "free_bytes": 113049600000,
+  "tag": "W8-en-full",
+  "status": "MEMORY_CAP",
+  "law": "W8",
+  "language": "en",
+  "cards": 29,
+  "known": 1027,
+  "readers": "supplied floor",
+  "geometry": "nine-message Eye geometry, untied",
+  "mode": "lazy",
+  "timing": {
+    "started_utc": "2026-11-22T01:00:36.118686+00:00",
+    "finished_utc": "2026-11-22T01:03:42.553710+00:00",
+    "budget_seconds": 1800,
+    "ceiling_bytes": 4294967296,
+    "elapsed_awake_seconds": 186.43352379091084,
+    "cpu_seconds": 164.470542,
+    "peak_rss_bytes": 4356931584,
+    "watchdog": "memory",
+    "exit_code": -9,
+    "reaped": true,
+    "launch_free_bytes": 113049600000,
+    "log": {
+      "path": "generated/wd1579/tmp/W8-en-full.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver": {
+    "status": "SEARCHING",
+    "law": "W8",
+    "elapsed": 185.5016402079491,
+    "build_seconds": 13.038416290888563,
+    "initial_cnf": {
+      "variables": 268933,
+      "clauses": 7635489,
+      "literals": 22420517
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 71638,
+        "clauses": 142023,
+        "literals": 330543
+      },
+      "prefix_deck": {
+        "variables": 127220,
+        "clauses": 25654,
+        "literals": 128270
+      },
+      "prefix_transport": {
+        "variables": 140,
+        "clauses": 6931193,
+        "literals": 20616798
+      },
+      "w4r_prefix_domains": {
+        "clauses": 233492,
+        "literals": 565742,
+        "variables": 33225
+      },
+      "w4r_prefix_links": {
+        "clauses": 302815,
+        "literals": 778540,
+        "variables": 36710
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 312,
+        "literals": 624
+      }
+    },
+    "current_cnf": {
+      "variables": 268933,
+      "clauses": 7635489,
+      "literals": 22420517
+    },
+    "native_clauses": {
+      "irredundant": 6509414,
+      "redundant": 52851
+    },
+    "sat": {
+      "restarts": 11951,
+      "conflicts": 147494,
+      "decisions": 3099460,
+      "propagations": 264818755
+    },
+    "first_candidate_seconds": null,
+    "peak_rss_bytes": 4246208512,
+    "eager_copies": 873,
+    "initial_pending": 36,
+    "remaining_pending": 36,
+    "rounds": 0,
+    "refined_copies": 0,
+    "refined_clauses": 0,
+    "refinement_history": []
+  },
+  "input": {
+    "path": "generated/wd1579/inputs/W8-en-full.json",
+    "bytes": 20391,
+    "sha256": "9c4c07749aed7732eb7cbcb62dcdbe9a44daec4bc905ef93e95ff1417159c05c"
+  },
+  "sealed_output": {
+    "path": "generated/wd1579/outputs/W8-en-full.json",
+    "bytes": 1410,
+    "sha256": "d6f75ff8fc77df9e43f65d227c09c3b1f596a8507f6b9c04f75dd1c228a011af"
+  }
+}

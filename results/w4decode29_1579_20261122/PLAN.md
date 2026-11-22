@@ -1,0 +1,19 @@
+# W4DECODE29 frozen practice plan
+
+Use only the step 1577 W4 and W8 synthetic packets pinned in Stage 0. The 899 split uses the original nine cut lengths. For 770, round three quarters of each message length to the nearest integer, rounding half ties to even. Match the English 899 control by applying the same crib mask to the pinned step 1577 suffix shuffle. The full-crib version of that shuffle previously had a known-prefix contradiction. The 899 control hides the permuted positions from the crib.
+
+## Formula and refinement
+
+Keep step 1577's reset, emission, crib, letter-choice, move matrix, width and redundant anchored-position constraints. Initially keep all known-to-known deck copies except the last four in each message. The union of these initial edges is used on shared prefixes. A transition with a constant route aliases its predecessor deck, with no copy clauses needed. No other deck-copy clauses are initially added for the suffix. Eager fallback, if needed, uses step 1577's unmodified W4 encoding.
+
+Solve incrementally on one seeded CaDiCaL instance. Replay each of the nine candidate-key paths from reset. Before each emission, compare every deck bit with the candidate key's physical deck. At the first discrepancy per message, add the full copy rule for that edge and up to three immediately following deferred edges. Deduplicate shared edges. Re-solve; cap at 128 refinement rounds, or earlier by the applicable time and memory ceilings. An UNSAT result on any reduced formula proves UNSAT for the whole packet because every full solution extends to every intermediate formula. A cap has no such implication.
+
+Known transitions add the original guarded bit copies. Free or W8 unknown transitions use the existing binary route multiplexer. W4 unknown transitions use four ports to copy only the displaced arcs. In each legal row the ports enumerate the off-diagonal destinations in increasing order, with a dummy at the end for unused ports. Each real port gets its unique source from the same permutation matrix. Letter choice multiplexes those descriptors. The selected source card is routed to the selected target, and every unselected target copies from the rotated default source. The port channels and copy clauses are introduced only when first needed.
+
+Require every deck and letter to match the physical walk for a certificate. Then independently verify key legality, the crib and all nine messages with both full encryption and inverse position replay. Use synthetic five-, six- and seven-card W4 and free toys to compare full and masked key sets, including zero-solution cases, against independent enumeration and the eager encoding. Exhaust the projected key sets without the production round limit. Seal each production batch before opening evaluator answers. Use only packet, output and prior certificate paths in search children.
+
+## Budgets and grading
+
+Pilot W4 English full at 900 awake seconds and 4 GiB. On pilot failure run the original eager W4 English 899 alone at 1,800 seconds and 6 GiB, then skip the 770 and W8 rungs. Otherwise run English and Finnish W4 899 together at 1,800 seconds and 4 GiB each. Run the English 899 shuffle at 900 seconds. For each differing certificate, make one 600-second search with that withheld text blocked. A second certificate must independently replay and differ on at least one withheld position.
+
+Score withheld letters only. A read at 899 needs at least 126 of 128 correct. The English 770 rung opens on an English 899 read and needs at least 252 of 257 correct. Run W8 English full at 1,800 seconds if the pilot passes. If the hard deadline warrants drops, drop W8 first, then Finnish 899, then shorten the shuffle to 600 seconds. Reserve 180 seconds for closeout. These reused practice plants supply no owner-gate credit.

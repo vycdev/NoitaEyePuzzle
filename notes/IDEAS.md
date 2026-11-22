@@ -1,3 +1,27 @@
+## Daily summary — November 22, 2026, step 1579
+
+We tested whether leaving out some card-copy rules would let the practice solver handle missing letters within its memory limit.
+With the full English text supplied, the solver reproduced all nine messages in about 100 seconds.
+The English and Finnish tests with 128 letters withheld stayed within memory for half an hour each and produced no new readable text.
+The shuffled control also ran out of time, so it gave no answer about whether the shuffled messages could be reproduced.
+The next test will try a smaller representation for card copying in the parts of the messages we already know.
+
+## Step 1579 · W4DECODE29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1579-EXACT | Add card-copy rules only after a candidate deck disagrees with physical replay, and compare projected key sets on five, six and seven cards. | All 24 toy cases matched brute force and the eager formula, with 16 projected keys and 12 unsatisfiable controls. |
+| 1579-W4DECODE29 | Keep 29-card W4 searches with missing English and Finnish letters within 4 GiB and recover the withheld tails. | LAZY-FITS, UNCLEAR for withheld text. Full English replayed in 100.04 s after one round at 3.66 GiB. Both 899-letter arms capped at 1,800 s before a candidate. The 899-letter shuffle capped at 900 s. The 770 rung stayed closed. [Report](W4DECODE29_20261122.md) |
+| 1579-W8 | Try the deferred-copy method on the full-text W8 English practice plant within the same time cap as the eager trial. | Memory cap at 186.43 s, 0 rounds, 4.06 GiB. |
+
+| Law | Cards | Readers and geometry | Known letters | Result | Awake limit per child |
+| --- | ---: | --- | ---: | --- | ---: |
+| W4 | 29 | Supplied floor, nine-message Eye geometry | 1,027 | English certified | 900 s |
+| W4 | 29 | Supplied floor, nine-message Eye geometry | 899 | English and Finnish timed out | 1,800 s |
+| W4 | 29 | Supplied floor, nine-message Eye geometry | 899 | English suffix shuffle timed out | 900 s |
+| W4 | 29 | Supplied floor, nine-message Eye geometry | 770 | English 899 threshold unmet | 1,800 s planned |
+| W8 | 29 | Supplied floor, nine-message Eye geometry | 1,027 | English memory cap | 1,800 s |
+
 ## Daily summary — November 22, 2026, step 1577
 
 We tested a practice puzzle where each letter could shuffle up to four cards, up to eight, or the whole deck.
