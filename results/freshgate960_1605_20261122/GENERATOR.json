@@ -1,0 +1,143 @@
+{
+  "plan": {
+    "path": "results/freshgate960_1605_20261122/PLAN.md",
+    "bytes": 4110,
+    "sha256": "99d176c5f2096211ce978b8a8a601b84b0d586f9b61f61c517fe118e8a6b1858"
+  },
+  "sources": {
+    "path": "results/freshgate960_1605_20261122/SOURCES.json",
+    "bytes": 22709,
+    "sha256": "53740b64717a9b038357bddb3486ac90c6a462047bb0989e607bbd2d11435a5a"
+  },
+  "cuts": {
+    "960": [
+      92,
+      95,
+      110,
+      94,
+      127,
+      115,
+      110,
+      111,
+      106
+    ],
+    "899": [
+      86,
+      89,
+      103,
+      88,
+      119,
+      108,
+      103,
+      104,
+      99
+    ]
+  },
+  "master_sha256": "116f136ae859b648b8251af466544af4b4f4d9e0bb898a01a31c29ee150f9279",
+  "reader_condition": "floor",
+  "max_draws": 4096,
+  "files": [
+    {
+      "path": "scripts/gp1581_pack.py",
+      "bytes": 16604,
+      "sha256": "14e686310077eaa850aab6f334e321ec76e9514714113984373ab71820297f24"
+    },
+    {
+      "path": "scripts/gp1581_sources.py",
+      "bytes": 15062,
+      "sha256": "00e41c7e8f30f338f4a95d0f418fddd541c16d9df777db00733c13d51e40c65e"
+    },
+    {
+      "path": "scripts/ro1475_sources.py",
+      "bytes": 14173,
+      "sha256": "42e426751434c387134d9c6b26ac93624f4164f533466694a1ed587e782f94ad"
+    },
+    {
+      "path": "scripts/cr1413_common.py",
+      "bytes": 9674,
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "path": "scripts/cr1413_prepare.py",
+      "bytes": 13158,
+      "sha256": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0"
+    },
+    {
+      "path": "scripts/eg1279_generator.py",
+      "bytes": 6093,
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "path": "scripts/eg1279_common.py",
+      "bytes": 4689,
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "path": "scripts/eg1279_priors.py",
+      "bytes": 8762,
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "path": "scripts/fm1577_common.py",
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "path": "scripts/fg1605_pack.py",
+      "bytes": 6596,
+      "sha256": "4c65283a0f275aaeeb992f0da38e542cc528c9195964639c94cd2ac85fe1baa7"
+    },
+    {
+      "path": "scripts/fg1605_sources.py",
+      "bytes": 11204,
+      "sha256": "2af416e449709d425063696ddd1441517030352cfcbe6fcd8d033e561d8b3cc5"
+    },
+    {
+      "path": "scripts/fg1605_crib_export.py",
+      "bytes": 559,
+      "sha256": "2549574ecc468d1349bec82730b90d93e4d65870f22b82193e41480f37f4e215"
+    },
+    {
+      "path": "scripts/sg1601_crib_export.py",
+      "bytes": 3337,
+      "sha256": "b0b22bc6c05fc93500bad2f5be0897722a2f66e2c7d604cd32158ddf96784c06"
+    },
+    {
+      "path": "scripts/gp1581_runtime.py",
+      "bytes": 3137,
+      "sha256": "1a0120bb91268a15e1eab336c24693cd10a6f56b8b437b90e4598f89253b7d15"
+    },
+    {
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "bytes": 252692,
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "bytes": 244220,
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "path": "results/tiecore_1310_20261111/EYE_S3.json",
+      "bytes": 172752,
+      "sha256": "bb5d046837bacd995cdfa5ec603043bfe700292a63093807757d5fd7dd7f6de4"
+    }
+  ],
+  "detector": {
+    "source": {
+      "path": "scripts/tk1310_detect.cpp",
+      "bytes": 1469,
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    "build": {
+      "path": "generated/fg1605/cache/tk1310_detect.dylib",
+      "bytes": 33552,
+      "sha256": "806d6a3fdf076856288f55e45f76adbf9b7bdcd50c4186fb6a0baa919cfd4306"
+    },
+    "flags": [
+      "-O3",
+      "-std=c++17",
+      "-dynamiclib"
+    ]
+  }
+}
