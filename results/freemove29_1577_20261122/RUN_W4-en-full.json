@@ -1,0 +1,123 @@
+{
+  "utc": "2026-11-21T23:30:57.965528+00:00",
+  "awake_seconds": 2189.958596416982,
+  "remaining_seconds": 10410.041398125002,
+  "free_bytes": 119193600000,
+  "tag": "W4-en-full",
+  "law": "W4",
+  "language": "en",
+  "mode": "full",
+  "known": 1027,
+  "cards": 29,
+  "readers": "supplied floor",
+  "geometry": "nine-message Eye geometry, untied",
+  "status": "SAT",
+  "timing": {
+    "launched_utc": "2026-11-21T23:05:25.430466+00:00",
+    "finished_utc": "2026-11-21T23:08:18.037840+00:00",
+    "budget_seconds": 1800,
+    "elapsed_awake_seconds": 172.6068792080041,
+    "cpu_seconds": 127.276133,
+    "peak_rss_bytes": 3099656192,
+    "watchdog": null,
+    "memory_exceeded": false,
+    "exit_code": 0,
+    "reaped": true,
+    "launch_free_bytes": 119193600000,
+    "log": {
+      "path": "generated/fm1577/tmp/W4-en-full.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver": {
+    "status": "SAT",
+    "law": "W4",
+    "elapsed": 171.88774779206142,
+    "build_and_root_seconds": 16.091630417038687,
+    "initial_cnf": {
+      "variables": 258453,
+      "clauses": 7899047,
+      "literals": 23225361
+    },
+    "current_cnf": {
+      "variables": 258453,
+      "clauses": 7899047,
+      "literals": 23225361
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 70370,
+        "clauses": 139691,
+        "literals": 324349
+      },
+      "prefix_deck": {
+        "variables": 127220,
+        "clauses": 25654,
+        "literals": 128270
+      },
+      "prefix_transport": {
+        "variables": 140,
+        "clauses": 7263044,
+        "literals": 21593194
+      },
+      "w4r_prefix_domains": {
+        "clauses": 156174,
+        "literals": 378564,
+        "variables": 22239
+      },
+      "w4r_prefix_links": {
+        "variables": 38484,
+        "clauses": 314040,
+        "literals": 800096
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 444,
+        "literals": 888
+      }
+    },
+    "topology": {
+      "prefix_decks": 910,
+      "prefix_states": 910,
+      "prefix_links": 909,
+      "compact_direct_links": 909,
+      "emissions": 918,
+      "w4r_path_rounds": 10,
+      "w4r_anchored_observations": 918,
+      "w4r_position_prunes": 22241,
+      "w4r_arc_prunes": 499,
+      "w4r_glyph_links": 2020,
+      "w4r_two_step_anchors": 39
+    },
+    "native_clauses": {
+      "irredundant": 6831968,
+      "redundant": 13590
+    },
+    "sat": {
+      "restarts": 4925,
+      "conflicts": 41818,
+      "decisions": 324833,
+      "propagations": 186231030
+    },
+    "first_model_seconds": 171.85108587506693,
+    "peak_rss_bytes": 3099656192
+  },
+  "sealed_output": {
+    "path": "generated/fm1577/outputs/W4-en-full.json",
+    "bytes": 23596,
+    "sha256": "569296b3418bef59ab515ed54d79ad08439eab43bd584434df90b2809ebb88a0"
+  },
+  "replayed_messages": 9,
+  "certificate": {
+    "path": "results/freemove29_1577_20261122/CERT_W4-en-full.json",
+    "bytes": 18171,
+    "sha256": "2c90ef1bd0f14d1ec27d41c4200c19355577e4729cbcf27eae17c0747c49c344"
+  },
+  "grade": {
+    "seen": 686,
+    "unseen": 97,
+    "agreed": 686,
+    "exact_rows": 24,
+    "reset_slots": 29
+  }
+}

@@ -1,3 +1,43 @@
+## Daily summary — November 22, 2026, step 1577
+
+We tested a practice puzzle where each letter could shuffle up to four cards, up to eight, or the whole deck.
+With the full text supplied, the solver found four-card shuffle rules in both English and Finnish that reproduced all nine messages.
+The eight-card searches ran out of time, so the ladder stopped before the whole-deck test.
+The shuffled control was rejected, and both searches with missing letters reached the memory limit before any new readable text appeared.
+The next test will try a smaller way to represent the card moves during the missing-letter search.
+
+## Step 1577 · FREEMOVE29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1577-EXACT | A direct permutation matrix with compact bit decks can express all four move laws. Compare complete row and projected practice-key sets by brute force at five, six and seven cards. | Exactness passed on 70,560 row assignments and 28 complete keys across 24 joint trials. All 36 supplied-key checks passed, and all 24 changed-key checks rejected. |
+| 1577-FREEMOVE29 | Known text may let the same solver recover wider shuffles at 29 cards. Run L1249, then paired W4, W8 and free with floor readers and nine-message Eye geometry. | WIDTH-W4 on synthetic full text, UNCLEAR for the puzzle. Pilot 171.82 s, 683/683 observed entries. W4 English 171.85 s, 686/686, and Finnish 1,531.95 s, 575/575. Both W8 searches capped at 1,800 s, stopping before free. [Report](FREEMOVE29_20261122.md) |
+| 1577-W4-SUFFIX | Try the widest bilingual law on a matched shuffle and then with 899 letters supplied. | UNCLEAR for withheld text. The W4 shuffled control was unsatisfiable at the root in 0.39 s. Both W4 partial searches reached 4 GiB after 44.54 and 45.87 s, yielding no text or accuracy. [Receipts](../results/freemove29_1577_20261122/STAGE3.json) |
+
+| Law | Cards | Readers and geometry | Known letters | Result | Awake limit per child |
+| --- | ---: | --- | ---: | --- | ---: |
+| L1249 | 29 | Supplied floor, nine-message Eye geometry | 1,027 | English certified | 600 s |
+| W4 | 29 | Supplied floor, nine-message Eye geometry | 1,027 | English and Finnish certified | 1,800 s |
+| W8 | 29 | Supplied floor, nine-message Eye geometry | 1,027 | Both timed out | 1,800 s |
+| Free | 29 | Supplied floor, nine-message Eye geometry | 1,027 | W8 capped twice and stopped the ladder | 1,800 s planned |
+| W4 | 29 | Supplied floor, nine-message Eye geometry | 899 | Both reached the 4 GiB memory limit | 1,800 s |
+
+<!-- Folded step1573_IDEAS_ROWS.md; sha256 4277c78aa859bee0fdb58c20a34b76ee1549b61d5fb30ef71871eae7f6bdc67f -->
+
+# Step 1573 · DECOMP83
+
+We solved smaller groups of practice messages and kept only facts shared by every legal key for a group. A 29-card English group and the full 43-card Finnish case replayed their supplied practice text.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1573-EXACT | Test whether facts proved by each smaller formula hold for every full key. | PASS. Six exhaustive toys and 12 group oracles matched. All 319 proved fact observations agreed with the 12 supplied group keys. |
+| 1573-PILOT | Group searches on the 29-card full-text English plant can prove enough useful facts for transfer. | PASS. 29/29 names, 22/26 full rows. Suffix shuffle ended UNSAT with 0 certificates. |
+| 1573-43EN | Try group units in the full 43-card English search. | CAPPED. 0 applied facts and 0 certificates in 1,576.16 CPU s. |
+| 1573-83G | Test a fitting 83-card English group under the memory ceiling. | CAPPED. 0 certificates. |
+| 1573-43FI | Test whether the prior 43-card Finnish read survives the same procedure. | READ. One certificate matched all 1,027 supplied letters and passed C1. The full child used 1,071.02 CPU s, 1.21× faster than step 1568. |
+
+**DECOMP-NONE.** [Report](DECOMP83_20261121.md)
+
 ## Daily summary — November 21, 2026, step 1574
 
 We used the first appearance of each card across nine practice messages to guess where the card started.

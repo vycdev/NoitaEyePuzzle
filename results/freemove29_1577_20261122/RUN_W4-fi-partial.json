@@ -1,0 +1,128 @@
+{
+  "utc": "2026-11-22T00:01:44.428263+00:00",
+  "awake_seconds": 4036.414693958941,
+  "remaining_seconds": 8563.585304750013,
+  "free_bytes": 118784000000,
+  "tag": "W4-fi-partial",
+  "law": "W4",
+  "language": "fi",
+  "mode": "partial",
+  "known": 899,
+  "cards": 29,
+  "readers": "supplied floor",
+  "geometry": "nine-message Eye geometry, untied",
+  "status": "MEMORY_CAP",
+  "timing": {
+    "launched_utc": "2026-11-22T00:00:58.550958+00:00",
+    "finished_utc": "2026-11-22T00:01:44.425336+00:00",
+    "budget_seconds": 1800,
+    "elapsed_awake_seconds": 45.874231833964586,
+    "cpu_seconds": 34.275875000000006,
+    "peak_rss_bytes": 4332175360,
+    "watchdog": "memory",
+    "memory_exceeded": true,
+    "exit_code": -9,
+    "reaped": true,
+    "launch_free_bytes": 118784000000,
+    "log": {
+      "path": "generated/fm1577/tmp/W4-fi-partial.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver": {
+    "status": "CAPPED",
+    "law": "W4",
+    "elapsed": 45.045156875043176,
+    "build_and_root_seconds": 19.3377425839426,
+    "initial_cnf": {
+      "variables": 463992,
+      "clauses": 9512342,
+      "literals": 27603742
+    },
+    "current_cnf": {
+      "variables": 463992,
+      "clauses": 9512342,
+      "literals": 27603742
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 70655,
+        "clauses": 140257,
+        "literals": 325685
+      },
+      "prefix_deck": {
+        "variables": 109300,
+        "clauses": 22070,
+        "literals": 110350
+      },
+      "prefix_transport": {
+        "variables": 140,
+        "clauses": 6249722,
+        "literals": 18573847
+      },
+      "suffix_transport": {
+        "variables": 18560,
+        "clauses": 1074685,
+        "literals": 3223240
+      },
+      "emissions": {
+        "variables": 6784,
+        "clauses": 27264,
+        "literals": 57728
+      },
+      "suffix_route": {
+        "variables": 207509,
+        "clauses": 1601097,
+        "literals": 4316748
+      },
+      "w4r_prefix_domains": {
+        "variables": 17160,
+        "clauses": 120421,
+        "literals": 292021
+      },
+      "w4r_prefix_links": {
+        "variables": 33884,
+        "clauses": 276378,
+        "literals": 703227
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 448,
+        "literals": 896
+      }
+    },
+    "topology": {
+      "prefix_decks": 782,
+      "prefix_states": 782,
+      "prefix_links": 781,
+      "compact_direct_links": 790,
+      "emissions": 918,
+      "suffix_links": 128,
+      "mux_routes": 119,
+      "thin_mux_routes": 119,
+      "w4r_path_rounds": 8,
+      "w4r_anchored_observations": 790,
+      "w4r_position_prunes": 17160,
+      "w4r_arc_prunes": 301,
+      "w4r_glyph_links": 1726,
+      "w4r_two_step_anchors": 38
+    },
+    "native_clauses": {
+      "irredundant": 9155208,
+      "redundant": 2444
+    },
+    "sat": {
+      "restarts": 109,
+      "conflicts": 4841,
+      "decisions": 88799,
+      "propagations": 10474985
+    },
+    "first_model_seconds": null,
+    "peak_rss_bytes": 4236623872
+  },
+  "sealed_output": {
+    "path": "generated/fm1577/outputs/W4-fi-partial.json",
+    "bytes": 1969,
+    "sha256": "d493a28b26cf61bf2f93d96817909aa3d6b2a6276a1107ec11726ff85b9fdf14"
+  }
+}

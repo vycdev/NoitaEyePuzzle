@@ -1,0 +1,122 @@
+{
+  "utc": "2026-11-21T23:05:25.429147+00:00",
+  "awake_seconds": 657.4265755419619,
+  "remaining_seconds": 11942.573421166046,
+  "free_bytes": 119193600000,
+  "tag": "pilot",
+  "law": "L1249",
+  "language": "en",
+  "mode": "full",
+  "known": 1027,
+  "cards": 29,
+  "readers": "supplied floor",
+  "geometry": "nine-message Eye geometry, untied",
+  "status": "SAT",
+  "timing": {
+    "launched_utc": "2026-11-21T23:02:33.262074+00:00",
+    "finished_utc": "2026-11-21T23:05:25.413798+00:00",
+    "budget_seconds": 600,
+    "elapsed_awake_seconds": 172.15104741696268,
+    "cpu_seconds": 154.13669199999998,
+    "peak_rss_bytes": 1101824000,
+    "watchdog": null,
+    "memory_exceeded": false,
+    "exit_code": 0,
+    "reaped": true,
+    "launch_free_bytes": 119193600000,
+    "log": {
+      "path": "generated/fm1577/tmp/pilot.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver": {
+    "status": "SAT",
+    "law": "L1249",
+    "elapsed": 171.8346366250189,
+    "build_and_root_seconds": 5.004012000048533,
+    "initial_cnf": {
+      "variables": 280338,
+      "clauses": 2229696,
+      "literals": 6821125
+    },
+    "current_cnf": {
+      "variables": 280338,
+      "clauses": 2231393,
+      "literals": 6826215
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 50354,
+        "clauses": 128943,
+        "literals": 325033
+      },
+      "prefix_deck": {
+        "variables": 97452,
+        "clauses": 73537,
+        "literals": 367557
+      },
+      "prefix_transport": {
+        "variables": 92408,
+        "clauses": 1633879,
+        "literals": 5140695
+      },
+      "move_factorization": {
+        "variables": 10411,
+        "clauses": 152749,
+        "literals": 377676
+      },
+      "w4r_prefix_links": {
+        "variables": 29713,
+        "clauses": 240588,
+        "literals": 610164
+      }
+    },
+    "topology": {
+      "prefix_decks": 757,
+      "prefix_states": 910,
+      "prefix_links": 756,
+      "compact_swap_links": 699,
+      "compact_direct_links": 57,
+      "emissions": 918,
+      "w4r_path_rounds": 1,
+      "w4r_anchored_observations": 918,
+      "w4r_position_prunes": 0,
+      "w4r_arc_prunes": 0,
+      "w4r_glyph_links": 3178,
+      "w4r_two_step_anchors": 128,
+      "transport_refinement_rounds": 5,
+      "transport_refined_equalities": 849
+    },
+    "native_clauses": {
+      "irredundant": 1394198,
+      "redundant": 21598
+    },
+    "sat": {
+      "restarts": 10299,
+      "conflicts": 101598,
+      "decisions": 797366,
+      "propagations": 530589693
+    },
+    "first_model_seconds": 171.81573062506504,
+    "peak_rss_bytes": 1101824000
+  },
+  "sealed_output": {
+    "path": "generated/fm1577/outputs/pilot.json",
+    "bytes": 23620,
+    "sha256": "1a98c935fb89e516e965eed25ce8e216d0e3b495c800679bc645297e897a2cae"
+  },
+  "replayed_messages": 9,
+  "certificate": {
+    "path": "results/freemove29_1577_20261122/CERT_pilot.json",
+    "bytes": 18171,
+    "sha256": "0760c369931a1b7e7c3f509be4edfce7da8a77123730a71e9eba9958af74b0a4"
+  },
+  "grade": {
+    "seen": 683,
+    "unseen": 100,
+    "agreed": 683,
+    "exact_rows": 24,
+    "reset_slots": 29
+  }
+}

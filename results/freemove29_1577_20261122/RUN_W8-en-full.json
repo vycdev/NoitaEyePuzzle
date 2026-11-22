@@ -1,0 +1,110 @@
+{
+  "utc": "2026-11-22T00:00:58.155844+00:00",
+  "awake_seconds": 3990.1424579590093,
+  "remaining_seconds": 8609.857540166005,
+  "free_bytes": 118784000000,
+  "tag": "W8-en-full",
+  "law": "W8",
+  "language": "en",
+  "mode": "full",
+  "known": 1027,
+  "cards": 29,
+  "readers": "supplied floor",
+  "geometry": "nine-message Eye geometry, untied",
+  "status": "TIME_CAP",
+  "timing": {
+    "launched_utc": "2026-11-21T23:30:57.986353+00:00",
+    "finished_utc": "2026-11-22T00:00:58.104048+00:00",
+    "budget_seconds": 1800,
+    "elapsed_awake_seconds": 1800.1113330830121,
+    "cpu_seconds": 1350.916039,
+    "peak_rss_bytes": 3134128128,
+    "watchdog": "time",
+    "memory_exceeded": false,
+    "exit_code": -9,
+    "reaped": true,
+    "launch_free_bytes": 119193600000,
+    "log": {
+      "path": "generated/fm1577/tmp/W8-en-full.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver": {
+    "status": "CAPPED",
+    "law": "W8",
+    "elapsed": 1795.4984697499312,
+    "build_and_root_seconds": 16.67189050000161,
+    "initial_cnf": {
+      "variables": 268933,
+      "clauses": 7922444,
+      "literals": 23274387
+    },
+    "current_cnf": {
+      "variables": 268933,
+      "clauses": 7922444,
+      "literals": 23274387
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 71638,
+        "clauses": 142023,
+        "literals": 330543
+      },
+      "prefix_deck": {
+        "variables": 127220,
+        "clauses": 25654,
+        "literals": 128270
+      },
+      "prefix_transport": {
+        "variables": 140,
+        "clauses": 7218148,
+        "literals": 21470668
+      },
+      "w4r_prefix_domains": {
+        "clauses": 233492,
+        "literals": 565742,
+        "variables": 33225
+      },
+      "w4r_prefix_links": {
+        "clauses": 302815,
+        "literals": 778540,
+        "variables": 36710
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 312,
+        "literals": 624
+      }
+    },
+    "topology": {
+      "prefix_decks": 910,
+      "prefix_states": 910,
+      "prefix_links": 909,
+      "compact_direct_links": 909,
+      "emissions": 918,
+      "w4r_path_rounds": 12,
+      "w4r_anchored_observations": 918,
+      "w4r_position_prunes": 33228,
+      "w4r_arc_prunes": 914,
+      "w4r_glyph_links": 2190,
+      "w4r_two_step_anchors": 35
+    },
+    "native_clauses": {
+      "irredundant": 6770377,
+      "redundant": 184245
+    },
+    "sat": {
+      "restarts": 89353,
+      "conflicts": 7724565,
+      "decisions": 13934587,
+      "propagations": 1462402887
+    },
+    "first_model_seconds": null,
+    "peak_rss_bytes": 3134128128
+  },
+  "sealed_output": {
+    "path": "generated/fm1577/outputs/W8-en-full.json",
+    "bytes": 1589,
+    "sha256": "11c84fc355ef6927524c70967ec27ab38fdd960ab4ae4b54ffaf093aab51317a"
+  }
+}

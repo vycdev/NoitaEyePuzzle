@@ -1,0 +1,128 @@
+{
+  "utc": "2026-11-22T00:01:44.427413+00:00",
+  "awake_seconds": 4036.4138473339844,
+  "remaining_seconds": 8563.586150082992,
+  "free_bytes": 118784000000,
+  "tag": "W4-en-partial",
+  "law": "W4",
+  "language": "en",
+  "mode": "partial",
+  "known": 899,
+  "cards": 29,
+  "readers": "supplied floor",
+  "geometry": "nine-message Eye geometry, untied",
+  "status": "MEMORY_CAP",
+  "timing": {
+    "launched_utc": "2026-11-22T00:00:58.547461+00:00",
+    "finished_utc": "2026-11-22T00:01:43.084603+00:00",
+    "budget_seconds": 1800,
+    "elapsed_awake_seconds": 44.53699216700625,
+    "cpu_seconds": 33.174453,
+    "peak_rss_bytes": 4304338944,
+    "watchdog": "memory",
+    "memory_exceeded": true,
+    "exit_code": -9,
+    "reaped": true,
+    "launch_free_bytes": 118784000000,
+    "log": {
+      "path": "generated/fm1577/tmp/W4-en-partial.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "solver": {
+    "status": "CAPPED",
+    "law": "W4",
+    "elapsed": 42.479105542064644,
+    "build_and_root_seconds": 19.408324750023894,
+    "initial_cnf": {
+      "variables": 464457,
+      "clauses": 9506677,
+      "literals": 27589527
+    },
+    "current_cnf": {
+      "variables": 464457,
+      "clauses": 9506677,
+      "literals": 27589527
+    },
+    "initial_families": {
+      "key_and_root": {
+        "variables": 70397,
+        "clauses": 139745,
+        "literals": 324475
+      },
+      "prefix_deck": {
+        "variables": 109300,
+        "clauses": 22070,
+        "literals": 110350
+      },
+      "prefix_transport": {
+        "variables": 140,
+        "clauses": 6241924,
+        "literals": 18554844
+      },
+      "suffix_transport": {
+        "variables": 18560,
+        "clauses": 1073065,
+        "literals": 3218860
+      },
+      "emissions": {
+        "variables": 6784,
+        "clauses": 27264,
+        "literals": 57728
+      },
+      "suffix_route": {
+        "variables": 207504,
+        "clauses": 1600152,
+        "literals": 4313668
+      },
+      "w4r_prefix_domains": {
+        "clauses": 126344,
+        "literals": 306254,
+        "variables": 17991
+      },
+      "w4r_prefix_links": {
+        "variables": 33781,
+        "clauses": 275671,
+        "literals": 702464
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 442,
+        "literals": 884
+      }
+    },
+    "topology": {
+      "prefix_decks": 782,
+      "prefix_states": 782,
+      "prefix_links": 781,
+      "compact_direct_links": 790,
+      "emissions": 918,
+      "suffix_links": 128,
+      "mux_routes": 119,
+      "thin_mux_routes": 119,
+      "w4r_path_rounds": 10,
+      "w4r_anchored_observations": 790,
+      "w4r_position_prunes": 17993,
+      "w4r_arc_prunes": 405,
+      "w4r_glyph_links": 1730,
+      "w4r_two_step_anchors": 35
+    },
+    "native_clauses": {
+      "irredundant": 8987939,
+      "redundant": 2504
+    },
+    "sat": {
+      "restarts": 89,
+      "conflicts": 4842,
+      "decisions": 152699,
+      "propagations": 10200328
+    },
+    "first_model_seconds": null,
+    "peak_rss_bytes": 4189208576
+  },
+  "sealed_output": {
+    "path": "generated/fm1577/outputs/W4-en-partial.json",
+    "bytes": 1972,
+    "sha256": "300dabd7b10fad0a0ebfccef2c08db48ab9cbee305b05e5ea8ae43d7e883bccb"
+  }
+}
