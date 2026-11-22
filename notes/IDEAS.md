@@ -1,3 +1,20 @@
+## Daily summary — November 22, 2026, step 1605
+
+We made four new practice message sets from English and Finnish literature.
+For each set we also shuffled some encoded symbols to make a comparison.
+With 960 supplied letters, all four practice sets met the accuracy and exact replay checks.
+With 899 supplied letters, all four practice sets met those checks.
+All eight shuffled comparisons stayed silent, with one reaching the time limit.
+
+## Step 1605 · FRESHGATE960
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1605-W4-960 | The retained prefix key supports accurate recovery on fresh W4 practice cases. | Three qualifying results and four silent shuffles. | Run the frozen replay-first worker and C1 on sealed practice packets. | FRESHGATE960-PASS-4of4, 4/4 qualified and 4/4 shuffles silent. UNCLEAR for the Eye puzzle. [Report](FRESHGATE960_20261122.md) |
+| 1605-W4-899 | The retained prefix key supports accurate recovery on fresh W4 practice cases. | Three qualifying results and four silent shuffles. | Run the frozen replay-first worker and C1 on sealed practice packets. | FRESHGATE899-PASS-4of4, 4/4 qualified and 4/4 shuffles silent. UNCLEAR for the Eye puzzle. [Report](FRESHGATE960_20261122.md) |
+
+<!-- End step 1605 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1603
 
 The two practice cases that previously timed out already had keys that recovered every letter.
@@ -33717,3 +33734,14 @@ Step 1577’s Finnish solver made 56% more guesses than the development Finnish 
 | --- | --- | --- |
 | 1602-FIPREFIX29-A | Measure why the step 1577 Finnish W4 prefix caps. Compare the same 600-second phase A worker at 1,027, 960 and 899 with development Finnish at 899. | Tier 1. All four cap. At 899 the formulas start with 6.81M and 6.80M clauses, and the 1577 and development runs make 1.65M and 1.05M decisions. They leave 216 and 209 move entries outside all observed paths. [Report](FIPREFIX29_20261122.md) |
 | 1602-FIPREFIX29-B | Test two exact port encodings of the prefix and one port encoding that keeps the full ciphertext, after projected-key checks on all 84 toys. | Tier 1, FIPREFIX-CAPS. All three 960-letter pilots time out at 900 s with 1.48–2.03 GiB peak RSS. No remedy advances to the 899 follow-up. Zero new keys, reads, matched shuffle runs or gate credit. [Report](FIPREFIX29_20261122.md) |
+
+<!-- Folded step1600_IDEAS_ROWS.md sha256 a7fcff3949fefef070f7973955b5fba23950a5443ac46a6cbfcec9e648b54a37 -->
+
+# Step 1600 · LONGRUN33
+
+The solver reached its two-and-a-half-hour limit without finding a key for the 33-card English practice message. The earlier practice checks passed, and no new readable text appeared.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1600-LONGRUN33-CONTROLS | The selected route engine rebuilds the known 29-card English result, accepts the 33-card planted key and rejects its matching suffix shuffle. Check the frozen formula and existing physical replays. | Controls passed. The 29-card certificate took 289.13 CPU s, the 33-card key check took 19.20 CPU s and the shuffle was UNSAT in 19.15 CPU s. The two pinned certificates replayed all nine messages each. |
+| 1600-LONGRUN33-SEARCH | A single longer whole-text W4 search can certify the 33-card English practice key. Run the pinned route engine with one solver and 15-minute samples. | UNCLEAR / LONG33-CAPS. No certificate in 9,000.01 awake s and 8,404.63 CPU s. Peak 1.66 GiB, 3,589,726 conflicts and 8,092,906 redundant additions. The triggered shuffle and Finnish search were skipped. Start a future ladder at 33 cards. [Report](LONGRUN33_20261122.md) |
