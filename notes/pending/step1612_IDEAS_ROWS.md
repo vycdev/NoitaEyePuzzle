@@ -1,9 +1,0 @@
-# Step 1612 · FORKMASK83
-
-Forked returns rejected 109 of 429 artificial masks that passed the within-message filter in confirmation, but only four of eight Finnish packets met the per-packet target. The separate synthetic count controls passed, and the failed mask confirmation kept the Eyes closed.
-
-| Date / tier | Hypothesis and test | Result | Evidence |
-| --- | --- | --- | --- |
-| 2026-11-22 / Tier 1 / 1612-guard | Under common reset and fixed floor readers, phase-incompatible fork sightings require a glyph touch on their connecting path. | Verified 216 toy keys, 13,824 toy packets and 24,792 planted clause checks. A legal fork rejects a count-preserving wrong mask only with B, and omitting an edge restores survival. All 24 W4 masks survive A and B and all 24 pure controls have zero forks. | [Toy](../../results/forkmask83_1612_20261122/TOYS.json) · [Report](../FORKMASK83_20261122.md) |
-| 2026-11-22 / Tier 1 / 1612-mask | Test 32 wrong count-preserving partial masks per fresh W4 packet at topology-selected edges. | Pilot 8/8 qualifies, 69/226 incremental. Confirmation 57/218 EN and 52/211 FI, with 7/8 EN and 4/8 FI reaching 20% against six required per language. No handoff fixture or live proposal claim. | [Freeze](../../results/forkmask83_1612_20261122/PROTOCOL.json) · [Pilot](../../results/forkmask83_1612_20261122/MASK_PILOT.json) · [Confirmation](../../results/forkmask83_1612_20261122/MASK_CONFIRM.json) |
-| 2026-11-22 / Tier 1 / 1612-count | Pair the distinct non-subsumed fork-glyph count with conditioned free moves and an opening-preserving suffix shuffle. | Free moves higher in 8/8 pilot pairs and 24/24 per language in confirmation. Shuffle descriptive. Mask confirmation blocks Eye access. No readable text, width inference or recovery-gate credit. | [Pilot](../../results/forkmask83_1612_20261122/COUNT_PILOT.json) · [Confirmation](../../results/forkmask83_1612_20261122/COUNT_CONFIRM.json) |

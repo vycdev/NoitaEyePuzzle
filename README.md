@@ -1,5 +1,15 @@
 # Noita Eye Messages
 
+**FRESHGATE770B, step 1609.** At 770 supplied letters, none of four plants returned an ending and three shuffles stayed silent. The search limit prevented the fourth shuffle and grading. The 640-letter test stayed closed. [Report](notes/FRESHGATE770B_20261122.md)
+
+**HIDDENREAD29, step 1604.** With the layout withheld at 960 letters, both Finnish practice cases recovered exactly. Both English cases capped and all four shuffles were ruled out. [Report](notes/HIDDENREAD29_20261122.md)
+
+**HIDDEN43FI, step 1607.** The 43-card Finnish case produced no qualifying ending at 960 letters. The 37-card anchor recovered all 67 hidden letters and replayed nine messages. [Report](notes/HIDDEN43FI_20261122.md)
+
+**TRIPLERETURN83, step 1611.** With the 83-card floor layout, every reader-phase triple contradiction follows from a pair. The pilot found zero qualifying W4 packets out of eight. [Report](notes/TRIPLERETURN83_20261122.md)
+
+**FORKMASK83, step 1612.** Fork clauses rejected 109 of 429 wrong masks after the within-message filter. Four of eight Finnish packets reached the confirmation target, below the six required. [Report](notes/FORKMASK83_20261122.md)
+
 **SOFTCLASS360, step 1556.** Final copy classes passed the on/off hash checks. The 600-second pilot found no class to retract and no text, so the full comparison stayed unrun. [Report](notes/SOFTCLASS360_20261121.md)
 
 **Copy clues, steps 1553 and 1555.** Blind hard ties gave 0/4 practice reads. The direct-window soft version stopped at its preflight because two archived tie sets need paths through different windows in different repairs. [Hard ties](notes/TIEBLIND360_20261121.md) · [Soft-tie preflight](notes/SOFTTIE360_20261121.md)

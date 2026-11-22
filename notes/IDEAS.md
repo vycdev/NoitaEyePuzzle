@@ -1,3 +1,21 @@
+## Daily summary — November 22, 2026, step 1609
+
+We audited public catalogues and selected four works for a puzzle practice test.
+We checked the solver against small examples and replayed a previously recovered Finnish practice text.
+At 770 supplied letters, the solver returned no ending for any of the four practice cases.
+Three shuffled comparisons stayed silent, and the search limit stopped the fourth from starting.
+The answers stayed sealed and the 640-letter test did not run.
+
+## Step 1609 · FRESHGATE770B
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1609-W4-SOURCES | A wider public catalogue can supply a fresh balanced panel. | Two eligible works per language. | Compare edition, title and author with the committed metadata. | 4/4 works selected. UNCLEAR for the Eye puzzle. [Report](FRESHGATE770B_20261122.md) |
+| 1609-W4-770 | The retained prefix key supports accurate recovery with 770 supplied letters. | Three qualifying cases and four silent shuffles. | Run the frozen W4 practice gate. | INCOMPLETE. Zero selected endings in four plants and zero legal endings in three shuffles. The stage cutoff prevented the fourth shuffle and grading. UNCLEAR. [Report](FRESHGATE770B_20261122.md) |
+| 1609-W4-640 | The retained prefix key supports accurate recovery with 640 supplied letters. | Three qualifying cases and four silent shuffles. | Advance after three selected endings at 770. | 640-NOT-RUN. The 770 test returned zero selected endings. UNCLEAR. [Report](FRESHGATE770B_20261122.md) |
+
+<!-- End step 1609 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1608
 
 We prepared a test of how many supplied letters a card-puzzle solver needs.
@@ -33774,3 +33792,48 @@ The existing 43-card English key reproduced all 1,027 readable practice letters,
 | 1606-FULLTEXTLONG-PARTIAL | Independently replay the 43-card whole-text L1249 key and regenerate the Finnish suffix shuffle. | English verified 1,027/1,027 and all nine messages with a legal equivalent key. The regenerated Finnish shuffle matched the archived bytes and its solver receipt was UNSAT. |
 | 1606-NEXTJOB33-CONTROLS | Verify the small controls and check that an interrupted 33-card job resumes without repeating finished work. | Both W4 29-card searches certified. The L1249 29-card search recovered all 67 hidden letters. Both W4 33-card planted keys and both L1249 43-card masks passed. The restarted job skipped the completed preflight and reaped its test children. |
 | 1606-L1249-43-960 | Fit the 43-card L1249 key from 960 known letters and test the hidden endings by forward replay. | JOBREADY with PILOT-CAP43. Zero prefix keys in 1,800 awake seconds and 1,607.32 CPU seconds. The full job is staged with 960 known letters first and 718 conditional on a read. [Report](NEXTJOB33_20261122.md) |
+
+<!-- Folded step1604_IDEAS_ROWS.md sha256 02f6615d22d573202a7e102a54496ee28bab11e403f895c929499504d361fe4c -->
+
+With the reader layout and the last 67 letters withheld, the solver recovered both Finnish practice plants exactly and reached its search limits on the two English plants. All four shuffled controls were ruled out, so the open practice panel finished at two of four recoveries and earned no gate credit.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1604-HIDDENREAD29 | A prefix-only screen over family F and exact replay can recover at least three of the four opened 29-card W4 plants at 960 known letters. | UNCLEAR for the Eye puzzle. HIDDENREAD-PARTIAL, 2/4 exact, with 0/82 surviving layouts on each of four matched shuffles. Plant survivor counts at 960 versus full text were FI0 2/1, FI1 24/24, EN0 28/28 and EN1 17/14. [Report](HIDDENREAD29_20261122.md) |
+
+<!-- Folded step1607_IDEAS_ROWS.md sha256 95a4376d59d4e379ec95befa059e7a8477722b24d35e5ddadfa0a61cf68f3526 -->
+
+# Step 1607 · Tier 1 handoff
+
+The 43-card Finnish test did not recover a qualifying ending. The 37-card anchor recovered 67 hidden letters and replayed all nine messages.
+
+| ID | Idea | Frozen test | Result |
+| --- | --- | --- | --- |
+| 1607-HIDDEN43FI | Test whether known prefixes permit 43-card Finnish hidden-letter recovery. | Frozen 1606 E+P and full key replay at 960, 899, and 800 letters with matched shuffles. | H43FI-CAPS-960. The 43-card Finnish test did not recover a qualifying ending. [Report](HIDDEN43FI_20261122.md) |
+
+| Law | Readers | Cards | Language | Known letters reached | Budget |
+| --- | --- | ---: | --- | --- | --- |
+| L1249 | Floor | 43 | Finnish | No qualifying read at 960 | 3,600 awake s per rung, 1,800 per shuffle |
+
+<!-- Folded step1611_IDEAS_ROWS.md sha256 186b99ae6c7bf3840e8a7a02aeb115901e668f971fc6681ca2709fe06bc22177 -->
+
+# Step 1611 · TRIPLERETURN83
+
+Three sightings can force a perturbation on a toy deck, but the exact 83-card floor layout makes every phase contradiction reducible to a pair. The pilot stopped at zero qualifying W4 packets, so the free-move controls, suffix shuffles and Eye count stayed unopened.
+
+| Date / tier | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 2026-11-22 / Tier 1 / 1611-proof | Three pairwise-compatible reader phases can force a card touch along a shared prefix trie. Derive the update sign, check small legal keys and test the exact floor layout. | NOTHING for the 83-card floor triple. Multiplying reader sites by 56 modulo 83 makes a 27-site cyclic interval. Every three translates leave an uncovered site, giving the ordinary interval intersection property. A pair clause subsumes every larger phase contradiction. | 216 toy keys, 13,824 line/fork packets, 24,792 exhaustive clause checks and two positive six-card witnesses. [Report](TRIPLERETURN83_20261122.md) |
+| 2026-11-22 / Tier 1 / 1611-pilot | Count distinct strict-new triple glyphs with at most 32 connecting edges in paired W4 and pure-advance packets. | NOTHING. W4 0/8 against required 6/8, pure 8/8 zero. W4 produces 709 valid short pair clauses across eight packets. No main, Eye access, readable text, gate credit or numbered fact. | [Frozen settings](../results/triplereturn83_1611_20261122/PROTOCOL.json) · [Results](../results/triplereturn83_1611_20261122/PILOT.json) |
+
+<!-- Folded step1612_IDEAS_ROWS.md sha256 eb15751b486c5d8f47ee5fe5e8b31c19505c52fed28bc52e4359bf32b0ef5c99 -->
+
+# Step 1612 · FORKMASK83
+
+Forked returns rejected 109 of 429 artificial masks that passed the within-message filter in confirmation, but only four of eight Finnish packets met the per-packet target. The separate synthetic count controls passed, and the failed mask confirmation kept the Eyes closed.
+
+| Date / tier | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 2026-11-22 / Tier 1 / 1612-guard | Under common reset and fixed floor readers, phase-incompatible fork sightings require a glyph touch on their connecting path. | Verified 216 toy keys, 13,824 toy packets and 24,792 planted clause checks. A legal fork rejects a count-preserving wrong mask only with B, and omitting an edge restores survival. All 24 W4 masks survive A and B and all 24 pure controls have zero forks. | [Toy](../results/forkmask83_1612_20261122/TOYS.json) · [Report](FORKMASK83_20261122.md) |
+| 2026-11-22 / Tier 1 / 1612-mask | Test 32 wrong count-preserving partial masks per fresh W4 packet at topology-selected edges. | Pilot 8/8 qualifies, 69/226 incremental. Confirmation 57/218 EN and 52/211 FI, with 7/8 EN and 4/8 FI reaching 20% against six required per language. No handoff fixture or live proposal claim. | [Freeze](../results/forkmask83_1612_20261122/PROTOCOL.json) · [Pilot](../results/forkmask83_1612_20261122/MASK_PILOT.json) · [Confirmation](../results/forkmask83_1612_20261122/MASK_CONFIRM.json) |
+| 2026-11-22 / Tier 1 / 1612-count | Pair the distinct non-subsumed fork-glyph count with conditioned free moves and an opening-preserving suffix shuffle. | Free moves higher in 8/8 pilot pairs and 24/24 per language in confirmation. Shuffle descriptive. Mask confirmation blocks Eye access. No readable text, width inference or recovery-gate credit. | [Pilot](../results/forkmask83_1612_20261122/COUNT_PILOT.json) · [Confirmation](../results/forkmask83_1612_20261122/COUNT_CONFIRM.json) |
