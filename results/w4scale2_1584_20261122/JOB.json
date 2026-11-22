@@ -1,0 +1,256 @@
+{
+  "status": "READY_TO_REQUEST",
+  "request_after": "FULLTEXTLONG completes",
+  "invoked_now": false,
+  "max_awake_seconds": 172800,
+  "first_request_budget_seconds": 99000,
+  "rss_limit_bytes": 6442450944,
+  "single_child": true,
+  "threads": 1,
+  "curves": {
+    "EN": {
+      "observations": [
+        [
+          29,
+          56.4
+        ]
+      ],
+      "censored_bounds": [
+        [
+          33,
+          900.5327186669456
+        ]
+      ],
+      "fit": null,
+      "extrapolation_exponent": 12.631499685804501,
+      "fallback": "1568 L1249 exponent"
+    },
+    "FI": {
+      "observations": [
+        [
+          29,
+          124.37
+        ]
+      ],
+      "censored_bounds": [],
+      "fit": null,
+      "extrapolation_exponent": 14.49879093690683,
+      "fallback": "1568 L1249 exponent"
+    }
+  },
+  "lazy_frontier": null,
+  "estimates83": {
+    "EN": {
+      "load_status": "PREDICTED_ABOVE_6_GIB",
+      "estimated_load_peak_bytes": 16156358908,
+      "clauses": 89290988,
+      "extrapolated_single_plant_seconds": 33100425.293863688,
+      "runtime_kind": "Illustrative timing extrapolation. Memory and caps take precedence."
+    },
+    "FI": {
+      "load_status": "PREDICTED_ABOVE_6_GIB",
+      "estimated_load_peak_bytes": 16157270630,
+      "clauses": 89296069,
+      "extrapolated_single_plant_seconds": 520025750.20088714,
+      "runtime_kind": "Illustrative timing extrapolation. Memory and caps take precedence."
+    }
+  },
+  "code": [
+    {
+      "path": "scripts/fm1577_worker.py",
+      "bytes": 3988,
+      "sha256": "197f23d8cdb2e040886c7342c8f2cdb8f2a830f545ad7f5e56a402f0d17eb164"
+    },
+    {
+      "path": "scripts/ws1584_job.py",
+      "bytes": 10568,
+      "sha256": "cbebe96f9cf0c55e6d24130628941c10e80bf2a90db2ff2029fa96e9011fe697"
+    },
+    {
+      "path": "scripts/ws1584_scale.py",
+      "bytes": 10119,
+      "sha256": "0e1f7a765507f03c66fc282c30a636776dc8a6fb82279488ff979da079678946"
+    },
+    {
+      "path": "scripts/ws1584_runtime.py",
+      "bytes": 5579,
+      "sha256": "22b2a0633bc16746099e7abca1c4908879be49675bdf05f1dd2233b3020decde"
+    }
+  ],
+  "cases": [
+    {
+      "id": "W4-33-EN",
+      "cards": 33,
+      "language": "EN",
+      "inputs": {
+        "plant": {
+          "path": "generated/ws1584/job/inputs/W4-33-EN.json",
+          "bytes": 20396,
+          "sha256": "ed8f7b8d402bb209ec98bba171a9c90263f97cb8ac13c6918955df8f32b2540c"
+        },
+        "key": {
+          "path": "generated/ws1584/job/inputs/W4-33-EN.key.json",
+          "bytes": 20510,
+          "sha256": "be983897806afbcdcac47fbd06cd2065fcbd579364872ff2d0b5f3a1721c8669"
+        },
+        "shuffle": {
+          "path": "generated/ws1584/job/inputs/W4-33-EN-shuffle.json",
+          "bytes": 20396,
+          "sha256": "bae92ebecd130bfb7fc4488596c7a79e115f30ce32fe42c9a8264eb71d3bf253"
+        }
+      },
+      "eager_load_rss_bytes": 1649328128,
+      "engine": "eager",
+      "done_in_step1584": false,
+      "certified_in_step1584": false,
+      "shuffle_budget_seconds": 1800,
+      "plant_budget_seconds": 3600,
+      "included_in_first_request": true
+    },
+    {
+      "id": "W4-33-FI",
+      "cards": 33,
+      "language": "FI",
+      "inputs": {
+        "plant": {
+          "path": "generated/ws1584/job/inputs/W4-33-FI.json",
+          "bytes": 20458,
+          "sha256": "52199639480120753dcce9b876e75624e28b736bfc3c5fcb3e101a40a1e373ec"
+        },
+        "key": {
+          "path": "generated/ws1584/job/inputs/W4-33-FI.key.json",
+          "bytes": 20562,
+          "sha256": "db95806461d64cfa2e790e81271cdee02a64da8b02533d8c72a00107065e638c"
+        },
+        "shuffle": {
+          "path": "generated/ws1584/job/inputs/W4-33-FI-shuffle.json",
+          "bytes": 20458,
+          "sha256": "bd6652859f8fbe54ed78b127a9ae8eda6faa0d683c39412b690d6c9095995553"
+        }
+      },
+      "eager_load_rss_bytes": 1810513920,
+      "engine": "eager",
+      "done_in_step1584": false,
+      "certified_in_step1584": false,
+      "shuffle_budget_seconds": 1800,
+      "plant_budget_seconds": 3600,
+      "included_in_first_request": true
+    },
+    {
+      "id": "W4-37-EN",
+      "cards": 37,
+      "language": "EN",
+      "inputs": {
+        "plant": {
+          "path": "generated/ws1584/job/inputs/W4-37-EN.json",
+          "bytes": 20447,
+          "sha256": "630e4148b6305a0d5592871e72c34ccbce588dae0a6b9797f158dc971621346c"
+        },
+        "key": {
+          "path": "generated/ws1584/job/inputs/W4-37-EN.key.json",
+          "bytes": 21624,
+          "sha256": "59dd8b0bc38d880f7393f8a477ed9d3205ac704befb9b12c0ac54dfdd38fcc89"
+        },
+        "shuffle": {
+          "path": "generated/ws1584/job/inputs/W4-37-EN-shuffle.json",
+          "bytes": 20447,
+          "sha256": "5c6d45dc3f86780d2566aaa3dea796924883a96121dec8f35482d5de2e4e1129"
+        }
+      },
+      "eager_load_rss_bytes": 1989885952,
+      "engine": "eager",
+      "done_in_step1584": false,
+      "certified_in_step1584": false,
+      "shuffle_budget_seconds": 1800,
+      "plant_budget_seconds": 7680,
+      "included_in_first_request": true
+    },
+    {
+      "id": "W4-37-FI",
+      "cards": 37,
+      "language": "FI",
+      "inputs": {
+        "plant": {
+          "path": "generated/ws1584/job/inputs/W4-37-FI.json",
+          "bytes": 20489,
+          "sha256": "8513fdef32dca9a308705feb50afa1f07532e8c2f5a463c6cf7fba35257f1727"
+        },
+        "key": {
+          "path": "generated/ws1584/job/inputs/W4-37-FI.key.json",
+          "bytes": 21674,
+          "sha256": "0450d8807ec547fa32823b841410f80b9c9cf1cc3fce205896430db5c61379a2"
+        },
+        "shuffle": {
+          "path": "generated/ws1584/job/inputs/W4-37-FI-shuffle.json",
+          "bytes": 20489,
+          "sha256": "3c34c1e3e6a072f04f12b1222cc8d717209562e8c79ba1f9f4713fe2b1ba562f"
+        }
+      },
+      "eager_load_rss_bytes": 2174599168,
+      "engine": "eager",
+      "done_in_step1584": false,
+      "certified_in_step1584": false,
+      "shuffle_budget_seconds": 1800,
+      "plant_budget_seconds": 8520,
+      "included_in_first_request": true
+    },
+    {
+      "id": "W4-43-EN",
+      "cards": 43,
+      "language": "EN",
+      "inputs": {
+        "plant": {
+          "path": "generated/ws1584/job/inputs/W4-43-EN.json",
+          "bytes": 20504,
+          "sha256": "43107dc693e4ff6bf133acb6a26da7959ab49ed93a888bbb214bdfa29526da89"
+        },
+        "key": {
+          "path": "generated/ws1584/job/inputs/W4-43-EN.key.json",
+          "bytes": 23294,
+          "sha256": "d241e9ecd9e477752aa1f73ef45c2a641921b1695a53b5d0502ab4caa629f91a"
+        },
+        "shuffle": {
+          "path": "generated/ws1584/job/inputs/W4-43-EN-shuffle.json",
+          "bytes": 20504,
+          "sha256": "2a229e4635cdf91ac16b0a277484257f96209fef180f19385f012c09b490ead6"
+        }
+      },
+      "eager_load_rss_bytes": 2715172864,
+      "engine": "eager",
+      "done_in_step1584": false,
+      "certified_in_step1584": false,
+      "shuffle_budget_seconds": 1800,
+      "plant_budget_seconds": 32400,
+      "included_in_first_request": true
+    },
+    {
+      "id": "W4-43-FI",
+      "cards": 43,
+      "language": "FI",
+      "inputs": {
+        "plant": {
+          "path": "generated/ws1584/job/inputs/W4-43-FI.json",
+          "bytes": 20530,
+          "sha256": "673badb57ef6bfbcff141055ed04d6850662a6c42de14ab4718a7fd085309ed6"
+        },
+        "key": {
+          "path": "generated/ws1584/job/inputs/W4-43-FI.key.json",
+          "bytes": 23343,
+          "sha256": "4064edaa5b67ccd2e255afd5aafbf2a363cdaf85b514c3884a82cae93ab43139"
+        },
+        "shuffle": {
+          "path": "generated/ws1584/job/inputs/W4-43-FI-shuffle.json",
+          "bytes": 20530,
+          "sha256": "e1fc2aea0b4db07a754cca94306ed2f78c97b91a44fb86f4b5eb69546d55f99b"
+        }
+      },
+      "eager_load_rss_bytes": 2894479360,
+      "engine": "eager",
+      "done_in_step1584": false,
+      "certified_in_step1584": false,
+      "shuffle_budget_seconds": 1800,
+      "plant_budget_seconds": 32400,
+      "included_in_first_request": true
+    }
+  ]
+}

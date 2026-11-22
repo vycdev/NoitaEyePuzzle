@@ -1,0 +1,1710 @@
+{
+  "utc": "2026-11-22T01:29:59.509837+00:00",
+  "elapsed_awake_seconds": 1016.5061630840646,
+  "remaining_awake_seconds": 9783.493836915935,
+  "status": "COMPLETE",
+  "rows": {
+    "W4-29-EN": {
+      "cards": 29,
+      "language": "EN",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:17:49.503176+00:00",
+        "finish_utc": "2026-11-22T01:18:00.002921+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 123937,
+            "inactive": 834814
+          },
+          "free_plus_inactive_bytes": 15708176384
+        },
+        "elapsed_awake_seconds": 10.499721041996963,
+        "waited_seconds": 0.006030332995578647,
+        "cpu_seconds": 9.183748,
+        "peak_rss_bytes": 171950080,
+        "sampled_rss_bytes": 171950080,
+        "kernel_rss_bytes": 171950080,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 247977,
+          "clauses": 7879394,
+          "literals": 23190206
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-29-EN-count.json",
+          "bytes": 1162,
+          "sha256": "0bc1f89356d3e74769b8b006ab9983e2c36e906b43665d1dad9cd9d9a7e8b640"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-29-EN-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/gp1581/runs/W4-29-ENdev-floor.input.json",
+          "bytes": 20403,
+          "sha256": "ac2aa68019d8e1a94221d1579ec57840dbb4df3a65102827d2e3950cd25de8ec"
+        }
+      },
+      "cnf": {
+        "variables": 247977,
+        "clauses": 7879394,
+        "literals": 23190206
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 70747,
+          "clauses": 140445,
+          "literals": 326057
+        },
+        "prefix_deck": {
+          "variables": 127220,
+          "clauses": 25654,
+          "literals": 128270
+        },
+        "prefix_transport": {
+          "variables": 140,
+          "clauses": 7325456,
+          "literals": 21769021
+        },
+        "w4r_prefix_domains": {
+          "clauses": 96064,
+          "literals": 232824,
+          "variables": 13676
+        },
+        "w4r_prefix_links": {
+          "variables": 36194,
+          "clauses": 291173,
+          "literals": 732830
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 602,
+          "literals": 1204
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 9,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 13690,
+        "w4r_arc_prunes": 318,
+        "w4r_glyph_links": 1829,
+        "w4r_two_step_anchors": 44
+      },
+      "estimated_load_peak_bytes": 1552508648,
+      "keyed_run": {
+        "status": "SAT",
+        "launched": true,
+        "cap_seconds": 300,
+        "launch_utc": "2026-11-22T01:18:10.339203+00:00",
+        "finish_utc": "2026-11-22T01:18:32.373809+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 163162,
+            "inactive": 818226
+          },
+          "free_plus_inactive_bytes": 16079060992
+        },
+        "elapsed_awake_seconds": 22.034547834075056,
+        "waited_seconds": 0.007318332907743752,
+        "cpu_seconds": 18.853237,
+        "peak_rss_bytes": 2108293120,
+        "sampled_rss_bytes": 2108145664,
+        "kernel_rss_bytes": 2108293120,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "SAT",
+        "initial_cnf": {
+          "variables": 247977,
+          "clauses": 7879394,
+          "literals": 23190206
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-29-EN-keyed.json",
+          "bytes": 23388,
+          "sha256": "aeee565dbef39ecb06a97f4ada803a4145dd9e4ba0f299ed49bad105ef050fcc"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-29-EN-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/gp1581/runs/W4-29-ENdev-floor.input.json",
+          "bytes": 20403,
+          "sha256": "ac2aa68019d8e1a94221d1579ec57840dbb4df3a65102827d2e3950cd25de8ec"
+        }
+      },
+      "load_status": "SAT",
+      "load_rss_bytes": 1040646144,
+      "load_seconds": 14.250429459032603,
+      "load_native_clauses": {
+        "irredundant": 7855804,
+        "redundant": 0
+      },
+      "replay_messages": 9,
+      "assumptions": 811,
+      "assumption_sat_seconds": 7.034905833075754
+    },
+    "W4-29-FI": {
+      "cards": 29,
+      "language": "FI",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:18:32.384406+00:00",
+        "finish_utc": "2026-11-22T01:18:43.470757+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 128727,
+            "inactive": 833855
+          },
+          "free_plus_inactive_bytes": 15770943488
+        },
+        "elapsed_awake_seconds": 11.086326999939047,
+        "waited_seconds": 0.007727290969341993,
+        "cpu_seconds": 9.102192,
+        "peak_rss_bytes": 171114496,
+        "sampled_rss_bytes": 170508288,
+        "kernel_rss_bytes": 171114496,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 248673,
+          "clauses": 7891116,
+          "literals": 23217847
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-29-FI-count.json",
+          "bytes": 1161,
+          "sha256": "c860f60c5b6e4a0c5d9b13be53e20ec5066877e64d8168df9248ca50a24146b8"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-29-FI-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/gp1581/runs/W4-29-FIdev-floor.input.json",
+          "bytes": 20387,
+          "sha256": "b56d471084b9766ad0d7c4362a0432656246d66d53bb87cf00e157de05409ba4"
+        }
+      },
+      "cnf": {
+        "variables": 248673,
+        "clauses": 7891116,
+        "literals": 23217847
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 70903,
+          "clauses": 140754,
+          "literals": 326804
+        },
+        "prefix_deck": {
+          "variables": 127220,
+          "clauses": 25654,
+          "literals": 128270
+        },
+        "prefix_transport": {
+          "variables": 140,
+          "clauses": 7330888,
+          "literals": 21779878
+        },
+        "w4r_prefix_domains": {
+          "clauses": 79225,
+          "literals": 192175,
+          "variables": 11295
+        },
+        "w4r_prefix_links": {
+          "clauses": 314125,
+          "literals": 789780,
+          "variables": 39115
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 470,
+          "literals": 940
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 4,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 11306,
+        "w4r_arc_prunes": 149,
+        "w4r_glyph_links": 1830,
+        "w4r_two_step_anchors": 28
+      },
+      "estimated_load_peak_bytes": 1384850876,
+      "keyed_run": {
+        "status": "SAT",
+        "launched": true,
+        "cap_seconds": 300,
+        "launch_utc": "2026-11-22T01:18:43.479781+00:00",
+        "finish_utc": "2026-11-22T01:19:04.819758+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 135570,
+            "inactive": 828165
+          },
+          "free_plus_inactive_bytes": 15789834240
+        },
+        "elapsed_awake_seconds": 21.339829792035744,
+        "waited_seconds": 0.007226499961689115,
+        "cpu_seconds": 18.789854,
+        "peak_rss_bytes": 2243018752,
+        "sampled_rss_bytes": 2242936832,
+        "kernel_rss_bytes": 2243018752,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "SAT",
+        "initial_cnf": {
+          "variables": 248673,
+          "clauses": 7891116,
+          "literals": 23217847
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-29-FI-keyed.json",
+          "bytes": 23357,
+          "sha256": "c2668a69997f7ba2530501f9e9f771cbc8f7a5725a6b62f7a411b205d8847428"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-29-FI-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/gp1581/runs/W4-29-FIdev-floor.input.json",
+          "bytes": 20387,
+          "sha256": "b56d471084b9766ad0d7c4362a0432656246d66d53bb87cf00e157de05409ba4"
+        }
+      },
+      "load_status": "SAT",
+      "load_rss_bytes": 1059831808,
+      "load_seconds": 13.969562583020888,
+      "load_native_clauses": {
+        "irredundant": 7871987,
+        "redundant": 0
+      },
+      "replay_messages": 9,
+      "assumptions": 811,
+      "assumption_sat_seconds": 6.952511333976872
+    },
+    "W4-33-EN": {
+      "cards": 33,
+      "language": "EN",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:19:04.830439+00:00",
+        "finish_utc": "2026-11-22T01:19:19.496891+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 144809,
+            "inactive": 824671
+          },
+          "free_plus_inactive_bytes": 15883960320
+        },
+        "elapsed_awake_seconds": 14.666160334018059,
+        "waited_seconds": 0.0057203329633921385,
+        "cpu_seconds": 12.911514,
+        "peak_rss_bytes": 194592768,
+        "sampled_rss_bytes": 194592768,
+        "kernel_rss_bytes": 194592768,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 322051,
+          "clauses": 12104837,
+          "literals": 35703834
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-33-EN-count.json",
+          "bytes": 1165,
+          "sha256": "59edc7af4557fcf52da1d63b009db302dae3ef6400b9276942d9e79b8fa1c053"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-33-EN-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-33-EN.json",
+          "bytes": 20396,
+          "sha256": "ed8f7b8d402bb209ec98bba171a9c90263f97cb8ac13c6918955df8f32b2540c"
+        }
+      },
+      "cnf": {
+        "variables": 322051,
+        "clauses": 12104837,
+        "literals": 35703834
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 91779,
+          "clauses": 182392,
+          "literals": 423710
+        },
+        "prefix_deck": {
+          "variables": 173650,
+          "clauses": 28492,
+          "literals": 170892
+        },
+        "prefix_transport": {
+          "variables": 192,
+          "clauses": 11398258,
+          "literals": 33844773
+        },
+        "w4r_prefix_domains": {
+          "variables": 13642,
+          "clauses": 109022,
+          "literals": 271944
+        },
+        "w4r_prefix_links": {
+          "clauses": 386015,
+          "literals": 991199,
+          "variables": 42788
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 658,
+          "literals": 1316
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 7,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 13642,
+        "w4r_arc_prunes": 277,
+        "w4r_glyph_links": 1829,
+        "w4r_two_step_anchors": 62
+      },
+      "estimated_load_peak_bytes": 2085134371,
+      "keyed_run": {
+        "status": "SAT",
+        "launched": true,
+        "cap_seconds": 300,
+        "launch_utc": "2026-11-22T01:19:19.516291+00:00",
+        "finish_utc": "2026-11-22T01:19:51.615846+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 159455,
+            "inactive": 812356
+          },
+          "free_plus_inactive_bytes": 15922151424
+        },
+        "elapsed_awake_seconds": 32.0991262079915,
+        "waited_seconds": 0.017633582931011915,
+        "cpu_seconds": 28.146903000000002,
+        "peak_rss_bytes": 3438051328,
+        "sampled_rss_bytes": 3437559808,
+        "kernel_rss_bytes": 3438051328,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "SAT",
+        "initial_cnf": {
+          "variables": 322051,
+          "clauses": 12104837,
+          "literals": 35703834
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-33-EN-keyed.json",
+          "bytes": 24705,
+          "sha256": "bd5c6b43df5710ecfe20ab9e8d6f3306755b73801586b7b33ef7a2d9c7add5be"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-33-EN-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-33-EN.json",
+          "bytes": 20396,
+          "sha256": "ed8f7b8d402bb209ec98bba171a9c90263f97cb8ac13c6918955df8f32b2540c"
+        }
+      },
+      "load_status": "SAT",
+      "load_rss_bytes": 1649328128,
+      "load_seconds": 20.881026667077094,
+      "load_native_clauses": {
+        "irredundant": 12083674,
+        "redundant": 0
+      },
+      "replay_messages": 9,
+      "assumptions": 923,
+      "assumption_sat_seconds": 10.442199415992945
+    },
+    "W4-33-FI": {
+      "cards": 33,
+      "language": "FI",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:19:51.627878+00:00",
+        "finish_utc": "2026-11-22T01:20:07.507631+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 220059,
+            "inactive": 791707
+          },
+          "free_plus_inactive_bytes": 16576774144
+        },
+        "elapsed_awake_seconds": 15.879692333983257,
+        "waited_seconds": 0.00822579103987664,
+        "cpu_seconds": 12.898076,
+        "peak_rss_bytes": 195067904,
+        "sampled_rss_bytes": 195067904,
+        "kernel_rss_bytes": 195067904,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 322436,
+          "clauses": 12107938,
+          "literals": 35699896
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-33-FI-count.json",
+          "bytes": 1165,
+          "sha256": "b37ac5450c5e2e6c53ee8bbb6f8a7258f4223395d6fba11bcf86c40c206d93c3"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-33-FI-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-33-FI.json",
+          "bytes": 20458,
+          "sha256": "52199639480120753dcce9b876e75624e28b736bfc3c5fcb3e101a40a1e373ec"
+        }
+      },
+      "cnf": {
+        "variables": 322436,
+        "clauses": 12107938,
+        "literals": 35699896
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 91900,
+          "clauses": 182632,
+          "literals": 424290
+        },
+        "prefix_deck": {
+          "variables": 173520,
+          "clauses": 28362,
+          "literals": 170172
+        },
+        "prefix_transport": {
+          "variables": 192,
+          "clauses": 11395764,
+          "literals": 33826864
+        },
+        "w4r_prefix_domains": {
+          "variables": 11718,
+          "clauses": 93531,
+          "literals": 233369
+        },
+        "w4r_prefix_links": {
+          "clauses": 406941,
+          "literals": 1043785,
+          "variables": 45106
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 708,
+          "literals": 1416
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 4,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 11718,
+        "w4r_arc_prunes": 176,
+        "w4r_glyph_links": 1828,
+        "w4r_two_step_anchors": 51
+      },
+      "estimated_load_peak_bytes": 2113918508,
+      "keyed_run": {
+        "status": "SAT",
+        "launched": true,
+        "cap_seconds": 300,
+        "launch_utc": "2026-11-22T01:20:07.517644+00:00",
+        "finish_utc": "2026-11-22T01:20:39.995154+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 182378,
+            "inactive": 804249
+          },
+          "free_plus_inactive_bytes": 16164896768
+        },
+        "elapsed_awake_seconds": 32.477394457906485,
+        "waited_seconds": 0.007865792023949325,
+        "cpu_seconds": 28.493366,
+        "peak_rss_bytes": 3608559616,
+        "sampled_rss_bytes": 3608133632,
+        "kernel_rss_bytes": 3608559616,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "SAT",
+        "initial_cnf": {
+          "variables": 322436,
+          "clauses": 12107938,
+          "literals": 35699896
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-33-FI-keyed.json",
+          "bytes": 24746,
+          "sha256": "cc45f1030216e2e500a32f4fa3c873d56942e246f7ea2163a6e846401cd9bd81"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-33-FI-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-33-FI.json",
+          "bytes": 20458,
+          "sha256": "52199639480120753dcce9b876e75624e28b736bfc3c5fcb3e101a40a1e373ec"
+        }
+      },
+      "load_status": "SAT",
+      "load_rss_bytes": 1810513920,
+      "load_seconds": 20.66225366597064,
+      "load_native_clauses": {
+        "irredundant": 12085992,
+        "redundant": 0
+      },
+      "replay_messages": 9,
+      "assumptions": 923,
+      "assumption_sat_seconds": 10.796388583956286
+    },
+    "W4-37-EN": {
+      "cards": 37,
+      "language": "EN",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:20:40.009792+00:00",
+        "finish_utc": "2026-11-22T01:20:58.271936+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 228123,
+            "inactive": 776107
+          },
+          "free_plus_inactive_bytes": 16453304320
+        },
+        "elapsed_awake_seconds": 18.2620783749735,
+        "waited_seconds": 0.008628416922874749,
+        "cpu_seconds": 15.933331,
+        "peak_rss_bytes": 203341824,
+        "sampled_rss_bytes": 203325440,
+        "kernel_rss_bytes": 203341824,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 376385,
+          "clauses": 15299731,
+          "literals": 45247113
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-37-EN-count.json",
+          "bytes": 1165,
+          "sha256": "82b3b07adb79270333b7e70dabd96b3017c6f20f440d34ebe20c31a950a6f799"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-37-EN-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-37-EN.json",
+          "bytes": 20447,
+          "sha256": "630e4148b6305a0d5592871e72c34ccbce588dae0a6b9797f158dc971621346c"
+        }
+      },
+      "cnf": {
+        "variables": 376385,
+        "clauses": 15299731,
+        "literals": 45247113
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 115492,
+          "clauses": 229701,
+          "literals": 533877
+        },
+        "prefix_deck": {
+          "variables": 196296,
+          "clauses": 32990,
+          "literals": 197940
+        },
+        "prefix_transport": {
+          "variables": 216,
+          "clauses": 14466264,
+          "literals": 43056276
+        },
+        "w4r_prefix_domains": {
+          "variables": 11674,
+          "clauses": 93627,
+          "literals": 233715
+        },
+        "w4r_prefix_links": {
+          "variables": 52707,
+          "clauses": 476425,
+          "literals": 1223857
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 724,
+          "literals": 1448
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 6,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 11674,
+        "w4r_arc_prunes": 235,
+        "w4r_glyph_links": 1827,
+        "w4r_two_step_anchors": 35
+      },
+      "estimated_load_peak_bytes": 2879561413,
+      "keyed_run": {
+        "status": "SAT",
+        "launched": true,
+        "cap_seconds": 300,
+        "launch_utc": "2026-11-22T01:20:58.280958+00:00",
+        "finish_utc": "2026-11-22T01:21:37.876456+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 226133,
+            "inactive": 777630
+          },
+          "free_plus_inactive_bytes": 16445652992
+        },
+        "elapsed_awake_seconds": 39.595371249946766,
+        "waited_seconds": 0.006989250076003373,
+        "cpu_seconds": 34.440448999999994,
+        "peak_rss_bytes": 4347150336,
+        "sampled_rss_bytes": 4346986496,
+        "kernel_rss_bytes": 4347150336,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "SAT",
+        "initial_cnf": {
+          "variables": 376385,
+          "clauses": 15299731,
+          "literals": 45247113
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-37-EN-keyed.json",
+          "bytes": 26042,
+          "sha256": "52bf8ce7d0effc17ab35d3403f79f479ddbfc86722ca758d010cddb162c59c84"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-37-EN-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-37-EN.json",
+          "bytes": 20447,
+          "sha256": "630e4148b6305a0d5592871e72c34ccbce588dae0a6b9797f158dc971621346c"
+        }
+      },
+      "load_status": "SAT",
+      "load_rss_bytes": 1989885952,
+      "load_seconds": 25.81885058293119,
+      "load_native_clauses": {
+        "irredundant": 15280549,
+        "redundant": 0
+      },
+      "replay_messages": 9,
+      "assumptions": 1035,
+      "assumption_sat_seconds": 12.776878667064011
+    },
+    "W4-37-FI": {
+      "cards": 37,
+      "language": "FI",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:21:37.891652+00:00",
+        "finish_utc": "2026-11-22T01:21:56.887735+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 272516,
+            "inactive": 757805
+          },
+          "free_plus_inactive_bytes": 16880779264
+        },
+        "elapsed_awake_seconds": 18.995944624999538,
+        "waited_seconds": 0.008665665984153748,
+        "cpu_seconds": 16.045318,
+        "peak_rss_bytes": 203374592,
+        "sampled_rss_bytes": 203374592,
+        "kernel_rss_bytes": 203374592,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 376606,
+          "clauses": 15304953,
+          "literals": 45257171
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-37-FI-count.json",
+          "bytes": 1166,
+          "sha256": "a2d77a1fbdd546009f1a94a6ce686475199f0b7ad736f3f7bb27a5c52827f04b"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-37-FI-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-37-FI.json",
+          "bytes": 20489,
+          "sha256": "8513fdef32dca9a308705feb50afa1f07532e8c2f5a463c6cf7fba35257f1727"
+        }
+      },
+      "cnf": {
+        "variables": 376606,
+        "clauses": 15304953,
+        "literals": 45257171
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 115621,
+          "clauses": 229957,
+          "literals": 534497
+        },
+        "prefix_deck": {
+          "variables": 196296,
+          "clauses": 32990,
+          "literals": 197940
+        },
+        "prefix_transport": {
+          "variables": 216,
+          "clauses": 14470319,
+          "literals": 43064387
+        },
+        "w4r_prefix_domains": {
+          "variables": 12166,
+          "clauses": 97584,
+          "literals": 243576
+        },
+        "w4r_prefix_links": {
+          "variables": 52307,
+          "clauses": 473357,
+          "literals": 1215279
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 746,
+          "literals": 1492
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 7,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 12166,
+        "w4r_arc_prunes": 256,
+        "w4r_glyph_links": 1832,
+        "w4r_two_step_anchors": 44
+      },
+      "estimated_load_peak_bytes": 2880498435,
+      "keyed_run": {
+        "status": "SAT",
+        "launched": true,
+        "cap_seconds": 300,
+        "launch_utc": "2026-11-22T01:21:56.896040+00:00",
+        "finish_utc": "2026-11-22T01:22:35.813371+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 280984,
+            "inactive": 747965
+          },
+          "free_plus_inactive_bytes": 16858300416
+        },
+        "elapsed_awake_seconds": 38.91716049995739,
+        "waited_seconds": 0.0065524999517947435,
+        "cpu_seconds": 34.196679,
+        "peak_rss_bytes": 4468244480,
+        "sampled_rss_bytes": 4468146176,
+        "kernel_rss_bytes": 4468244480,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "SAT",
+        "initial_cnf": {
+          "variables": 376606,
+          "clauses": 15304953,
+          "literals": 45257171
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-37-FI-keyed.json",
+          "bytes": 26084,
+          "sha256": "66aa32e5898dfec3d75061f8233baf1d1e3ac65f2288bd6eefd7a5b15abcb779"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-37-FI-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-37-FI.json",
+          "bytes": 20489,
+          "sha256": "8513fdef32dca9a308705feb50afa1f07532e8c2f5a463c6cf7fba35257f1727"
+        }
+      },
+      "load_status": "SAT",
+      "load_rss_bytes": 2174599168,
+      "load_seconds": 25.39091808302328,
+      "load_native_clauses": {
+        "irredundant": 15282402,
+        "redundant": 0
+      },
+      "replay_messages": 9,
+      "assumptions": 1035,
+      "assumption_sat_seconds": 12.804573792032897
+    },
+    "W4-43-EN": {
+      "cards": 43,
+      "language": "EN",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:22:35.827598+00:00",
+        "finish_utc": "2026-11-22T01:22:59.819389+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 281500,
+            "inactive": 756900
+          },
+          "free_plus_inactive_bytes": 17013145600
+        },
+        "elapsed_awake_seconds": 23.99171045795083,
+        "waited_seconds": 0.0077764170709997416,
+        "cpu_seconds": 20.854635000000002,
+        "peak_rss_bytes": 263716864,
+        "sampled_rss_bytes": 263716864,
+        "kernel_rss_bytes": 263716864,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 460405,
+          "clauses": 20653268,
+          "literals": 61158617
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-43-EN-count.json",
+          "bytes": 1166,
+          "sha256": "3edb94c8913046e30f70219c8a796ea9c2924889bd7bb0b4fd0aa567be1c6805"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-43-EN-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-43-EN.json",
+          "bytes": 20504,
+          "sha256": "43107dc693e4ff6bf133acb6a26da7959ab49ed93a888bbb214bdfa29526da89"
+        }
+      },
+      "cnf": {
+        "variables": 460405,
+        "clauses": 20653268,
+        "literals": 61158617
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 156097,
+          "clauses": 310736,
+          "literals": 722626
+        },
+        "prefix_deck": {
+          "variables": 229020,
+          "clauses": 38492,
+          "literals": 230952
+        },
+        "prefix_transport": {
+          "variables": 252,
+          "clauses": 19638383,
+          "literals": 58503299
+        },
+        "w4r_prefix_domains": {
+          "variables": 13377,
+          "clauses": 107275,
+          "literals": 267799
+        },
+        "w4r_prefix_links": {
+          "clauses": 557502,
+          "literals": 1432181,
+          "variables": 61659
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 880,
+          "literals": 1760
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 7,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 13377,
+        "w4r_arc_prunes": 259,
+        "w4r_glyph_links": 1828,
+        "w4r_two_step_anchors": 39
+      },
+      "estimated_load_peak_bytes": 3840186081,
+      "keyed_run": {
+        "status": "SAT",
+        "launched": true,
+        "cap_seconds": 300,
+        "launch_utc": "2026-11-22T01:22:59.829530+00:00",
+        "finish_utc": "2026-11-22T01:23:52.961677+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 285060,
+            "inactive": 747901
+          },
+          "free_plus_inactive_bytes": 16924033024
+        },
+        "elapsed_awake_seconds": 53.13197200000286,
+        "waited_seconds": 0.008191457949578762,
+        "cpu_seconds": 45.647055,
+        "peak_rss_bytes": 5778063360,
+        "sampled_rss_bytes": 5777293312,
+        "kernel_rss_bytes": 5778063360,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "SAT",
+        "initial_cnf": {
+          "variables": 460405,
+          "clauses": 20653268,
+          "literals": 61158617
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-43-EN-keyed.json",
+          "bytes": 28046,
+          "sha256": "f5c84a87c24d01b2184c2ef8769b1160f9ea0da544e50801dd0e1d616a7f1cb0"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-43-EN-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-43-EN.json",
+          "bytes": 20504,
+          "sha256": "43107dc693e4ff6bf133acb6a26da7959ab49ed93a888bbb214bdfa29526da89"
+        }
+      },
+      "load_status": "SAT",
+      "load_rss_bytes": 2715172864,
+      "load_seconds": 34.93351470900234,
+      "load_native_clauses": {
+        "irredundant": 20632360,
+        "redundant": 0
+      },
+      "replay_messages": 9,
+      "assumptions": 1203,
+      "assumption_sat_seconds": 17.22438124998007
+    },
+    "W4-43-FI": {
+      "cards": 43,
+      "language": "FI",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:23:52.977541+00:00",
+        "finish_utc": "2026-11-22T01:24:16.994251+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 359451,
+            "inactive": 716397
+          },
+          "free_plus_inactive_bytes": 17626693632
+        },
+        "elapsed_awake_seconds": 24.016588250058703,
+        "waited_seconds": 0.008464249898679554,
+        "cpu_seconds": 21.005909000000003,
+        "peak_rss_bytes": 265027584,
+        "sampled_rss_bytes": 265027584,
+        "kernel_rss_bytes": 265027584,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 461456,
+          "clauses": 20666829,
+          "literals": 61191759
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-43-FI-count.json",
+          "bytes": 1166,
+          "sha256": "df4599759f7144449a82b668661ed9b407d8f905ceb73851d761d49577e34809"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-43-FI-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-43-FI.json",
+          "bytes": 20530,
+          "sha256": "673badb57ef6bfbcff141055ed04d6850662a6c42de14ab4718a7fd085309ed6"
+        }
+      },
+      "cnf": {
+        "variables": 461456,
+        "clauses": 20666829,
+        "literals": 61191759
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 156238,
+          "clauses": 311016,
+          "literals": 723306
+        },
+        "prefix_deck": {
+          "variables": 229020,
+          "clauses": 38492,
+          "literals": 230952
+        },
+        "prefix_transport": {
+          "variables": 252,
+          "clauses": 19642442,
+          "literals": 58511414
+        },
+        "w4r_prefix_domains": {
+          "variables": 11613,
+          "clauses": 93100,
+          "literals": 232456
+        },
+        "w4r_prefix_links": {
+          "clauses": 581129,
+          "literals": 1492331,
+          "variables": 64333
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 650,
+          "literals": 1300
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 7,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 11613,
+        "w4r_arc_prunes": 196,
+        "w4r_glyph_links": 1832,
+        "w4r_two_step_anchors": 26
+      },
+      "estimated_load_peak_bytes": 3842619431,
+      "keyed_run": {
+        "status": "SAT",
+        "launched": true,
+        "cap_seconds": 300,
+        "launch_utc": "2026-11-22T01:24:17.002178+00:00",
+        "finish_utc": "2026-11-22T01:25:10.406515+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 363290,
+            "inactive": 711243
+          },
+          "free_plus_inactive_bytes": 17605148672
+        },
+        "elapsed_awake_seconds": 53.40415745903738,
+        "waited_seconds": 0.006455041002482176,
+        "cpu_seconds": 45.872883,
+        "peak_rss_bytes": 5949390848,
+        "sampled_rss_bytes": 5948768256,
+        "kernel_rss_bytes": 5949390848,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "SAT",
+        "initial_cnf": {
+          "variables": 461456,
+          "clauses": 20666829,
+          "literals": 61191759
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-43-FI-keyed.json",
+          "bytes": 28088,
+          "sha256": "b2531a39d6530e957caccbeea9ccc9133c6f0b8ebab86d7c4ab1885764362043"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-43-FI-keyed.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-43-FI.json",
+          "bytes": 20530,
+          "sha256": "673badb57ef6bfbcff141055ed04d6850662a6c42de14ab4718a7fd085309ed6"
+        }
+      },
+      "load_status": "SAT",
+      "load_rss_bytes": 2894479360,
+      "load_seconds": 33.386994792032056,
+      "load_native_clauses": {
+        "irredundant": 20644864,
+        "redundant": 0
+      },
+      "replay_messages": 9,
+      "assumptions": 1203,
+      "assumption_sat_seconds": 19.00790187495295
+    },
+    "W4-57-EN": {
+      "cards": 57,
+      "language": "EN",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:25:10.418987+00:00",
+        "finish_utc": "2026-11-22T01:25:50.733397+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 368828,
+            "inactive": 703800
+          },
+          "free_plus_inactive_bytes": 17573937152
+        },
+        "elapsed_awake_seconds": 40.31422262499109,
+        "waited_seconds": 0.007683207979425788,
+        "cpu_seconds": 34.700505,
+        "peak_rss_bytes": 316637184,
+        "sampled_rss_bytes": 316637184,
+        "kernel_rss_bytes": 316637184,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 681155,
+          "clauses": 36261363,
+          "literals": 107599449
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-57-EN-count.json",
+          "bytes": 1169,
+          "sha256": "9ae05f3cf9625e5fe3b4a1f10eb512046ae6d70889bba6078cb88b3532b1191a"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-57-EN-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-57-EN.json",
+          "bytes": 20537,
+          "sha256": "47ea34e575b6cab751d3448244a3696386f0a497f51b399f03d8c12bf975bec3"
+        }
+      },
+      "cnf": {
+        "variables": 681155,
+        "clauses": 36261363,
+        "literals": 107599449
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 274497,
+          "clauses": 547126,
+          "literals": 1273472
+        },
+        "prefix_deck": {
+          "variables": 305376,
+          "clauses": 51330,
+          "literals": 307980
+        },
+        "prefix_transport": {
+          "variables": 336,
+          "clauses": 34762595,
+          "literals": 103712447
+        },
+        "w4r_prefix_domains": {
+          "variables": 11899,
+          "clauses": 95346,
+          "literals": 238134
+        },
+        "w4r_prefix_links": {
+          "variables": 89047,
+          "clauses": 803888,
+          "literals": 2065260
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 1078,
+          "literals": 2156
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 7,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 11899,
+        "w4r_arc_prunes": 154,
+        "w4r_glyph_links": 1828,
+        "w4r_two_step_anchors": 23
+      },
+      "estimated_load_peak_bytes": 6640861796,
+      "load_status": "PREDICTED_ABOVE_6_GIB"
+    },
+    "W4-57-FI": {
+      "cards": 57,
+      "language": "FI",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:25:50.744660+00:00",
+        "finish_utc": "2026-11-22T01:26:30.223667+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 356651,
+            "inactive": 701444
+          },
+          "free_plus_inactive_bytes": 17335828480
+        },
+        "elapsed_awake_seconds": 39.47887083294336,
+        "waited_seconds": 0.00699433300178498,
+        "cpu_seconds": 34.685608,
+        "peak_rss_bytes": 317358080,
+        "sampled_rss_bytes": 317358080,
+        "kernel_rss_bytes": 317358080,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 681946,
+          "clauses": 36271805,
+          "literals": 107623810
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-57-FI-count.json",
+          "bytes": 1168,
+          "sha256": "fcea9819e2e1dd380bbb5bdccbb9731444aea5f0574e231754684c8c3ddedfd5"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-57-FI-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-57-FI.json",
+          "bytes": 20592,
+          "sha256": "8be5fc8a09d3ba58190892ede8073d992f42e19dbebf1e068f360b2199c9d851"
+        }
+      },
+      "cnf": {
+        "variables": 681946,
+        "clauses": 36271805,
+        "literals": 107623810
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 274560,
+          "clauses": 547252,
+          "literals": 1273766
+        },
+        "prefix_deck": {
+          "variables": 305376,
+          "clauses": 51330,
+          "literals": 307980
+        },
+        "prefix_transport": {
+          "variables": 336,
+          "clauses": 34766649,
+          "literals": 103720557
+        },
+        "w4r_prefix_domains": {
+          "variables": 10734,
+          "clauses": 85990,
+          "literals": 214798
+        },
+        "w4r_prefix_links": {
+          "clauses": 819774,
+          "literals": 2105089,
+          "variables": 90940
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 810,
+          "literals": 1620
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 7,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 10734,
+        "w4r_arc_prunes": 118,
+        "w4r_glyph_links": 1828,
+        "w4r_two_step_anchors": 11
+      },
+      "estimated_load_peak_bytes": 6642735481,
+      "load_status": "PREDICTED_ABOVE_6_GIB"
+    },
+    "W4-83-EN": {
+      "cards": 83,
+      "language": "EN",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:26:30.243464+00:00",
+        "finish_utc": "2026-11-22T01:28:13.979386+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 348670,
+            "inactive": 705323
+          },
+          "free_plus_inactive_bytes": 17268621312
+        },
+        "elapsed_awake_seconds": 103.73559995810501,
+        "waited_seconds": 0.014873624895699322,
+        "cpu_seconds": 80.96864599999999,
+        "peak_rss_bytes": 496304128,
+        "sampled_rss_bytes": 495419392,
+        "kernel_rss_bytes": 496304128,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 1253523,
+          "clauses": 89290988,
+          "literals": 265781374
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-83-EN-count.json",
+          "bytes": 1169,
+          "sha256": "e891430010ca4b7021a77cb7d7886ac74eccf927e02625c3364513f702f9dbe1"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-83-EN-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-83-EN.json",
+          "bytes": 20611,
+          "sha256": "a34b9b2e53b10c22be27604feb737f4814ab9f6beaa65b52117f091933217178"
+        }
+      },
+      "cnf": {
+        "variables": 1253523,
+        "clauses": 89290988,
+        "literals": 265781374
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 581453,
+          "clauses": 1160284,
+          "literals": 2702718
+        },
+        "prefix_deck": {
+          "variables": 521710,
+          "clauses": 75172,
+          "literals": 526204
+        },
+        "prefix_transport": {
+          "variables": 574,
+          "clauses": 86567779,
+          "literals": 258670661
+        },
+        "w4r_prefix_domains": {
+          "variables": 10992,
+          "clauses": 98958,
+          "literals": 252846
+        },
+        "w4r_prefix_links": {
+          "variables": 138794,
+          "clauses": 1388647,
+          "literals": 3628649
+        },
+        "w4r_prefix_two_step": {
+          "clauses": 148,
+          "literals": 296
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 3,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 10992,
+        "w4r_arc_prunes": 30,
+        "w4r_glyph_links": 1830,
+        "w4r_two_step_anchors": 1
+      },
+      "estimated_load_peak_bytes": 16156358908,
+      "load_status": "PREDICTED_ABOVE_6_GIB"
+    },
+    "W4-83-FI": {
+      "cards": 83,
+      "language": "FI",
+      "count_run": {
+        "status": "COUNTED",
+        "launched": true,
+        "cap_seconds": 240,
+        "launch_utc": "2026-11-22T01:28:13.996802+00:00",
+        "finish_utc": "2026-11-22T01:29:59.504010+00:00",
+        "launch_resources": {
+          "disk_free_bytes": 113049600000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 83917,
+            "inactive": 843256
+          },
+          "free_plus_inactive_bytes": 15190802432
+        },
+        "elapsed_awake_seconds": 105.506826249999,
+        "waited_seconds": 0.007237709010951221,
+        "cpu_seconds": 81.00522000000001,
+        "peak_rss_bytes": 495878144,
+        "sampled_rss_bytes": 494125056,
+        "kernel_rss_bytes": 495878144,
+        "exit_code": 0,
+        "reaped": true,
+        "watchdog": null,
+        "raw_status": "COUNTED",
+        "initial_cnf": {
+          "variables": 1253584,
+          "clauses": 89296069,
+          "literals": 265790043
+        },
+        "build_and_root_seconds": null,
+        "first_certificate_seconds": null,
+        "output": {
+          "path": "generated/ws1584/runs/W4-83-FI-count.json",
+          "bytes": 1089,
+          "sha256": "4d698c018a337edbc50a99fb3ee286eedcdd253e2110c0cc836f3c3603ebdfc1"
+        },
+        "log": {
+          "path": "generated/ws1584/runs/W4-83-FI-count.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "input": {
+          "path": "generated/ws1584/plants/W4-83-FI.json",
+          "bytes": 20638,
+          "sha256": "1d219bc2975aa1ef247f2d6d95a8a492ab76bed08ac81360da6864d7d637ff4d"
+        }
+      },
+      "cnf": {
+        "variables": 1253584,
+        "clauses": 89296069,
+        "literals": 265790043
+      },
+      "families": {
+        "key_and_root": {
+          "variables": 581516,
+          "clauses": 1160410,
+          "literals": 2703012
+        },
+        "prefix_deck": {
+          "variables": 521710,
+          "clauses": 75172,
+          "literals": 526204
+        },
+        "prefix_transport": {
+          "variables": 574,
+          "clauses": 86572496,
+          "literals": 258680110
+        },
+        "w4r_prefix_domains": {
+          "variables": 10241,
+          "clauses": 92191,
+          "literals": 235565
+        },
+        "w4r_prefix_links": {
+          "clauses": 1395800,
+          "literals": 3645152,
+          "variables": 139543
+        }
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 3,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 10241,
+        "w4r_arc_prunes": 22,
+        "w4r_glyph_links": 1828,
+        "w4r_two_step_anchors": 0
+      },
+      "estimated_load_peak_bytes": 16157270630,
+      "load_status": "PREDICTED_ABOVE_6_GIB"
+    }
+  },
+  "wide_adapter_verified": true,
+  "clauses_fit": {
+    "exponent": 2.222530398992289,
+    "coefficient": 4788.826633541826,
+    "log_r_squared": 0.9959590515375858,
+    "observations": 12
+  },
+  "load_rss_fit": {
+    "exponent": 2.4091392606110675,
+    "coefficient": 340782.8343698431,
+    "log_r_squared": 0.9503725030267907,
+    "observations": 8
+  },
+  "largest_keyed_cards": 43
+}
