@@ -1,3 +1,21 @@
+## Daily summary — November 22, 2026, step 1590
+
+We searched for endings that scored better as language and checked each one against the puzzle rules.
+The original selection rule met the accuracy threshold in 2 practice cases.
+The main English test found 2 distinct valid endings with 899 letters supplied.
+The shuffled Finnish test produced 0 valid endings under its search limit.
+The next test will try to keep the search from running out of memory.
+
+## Step 1590 · CRIBSTEER29
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1590-EXACT | Score guidance preserves exact W4 legality. | The top texts and scores agree with exhaustive enumeration. | Compare all top ranks on practice decks of 5 to 7 cards. | PASS on 84 toys, including 34 impossible instances. |
+| 1590-CRIBSTEER29 | Language scores can help recover withheld letters. | Search finds a qualifying English completion or a legal counterexample to the score. | Search exact W4 endings and apply frozen C1. | STEER-SHORT. Planted -1.594634, best steered -3.698361 (992/1,027). 899 known with 2 tested, 1/4 qualified, 960 known with 1 tested, 1/4 qualified. UNCLEAR for the Eye puzzle. [Report](CRIBSTEER29_20261122.md) |
+| 1590-CONTROLS | The legal-text search should stay silent on a shuffle, and a wrong language should impair recovery. | Zero legal shuffled completions and fewer correct letters with Finnish scoring. | Search a matched Finnish shuffle and rescore English with the Finnish table. | Shuffle 0 legal texts. Wrong language planted -5.408379, best steered -6.487465 (992/1,027). UNCLEAR for the Eye puzzle. [Report](CRIBSTEER29_20261122.md) |
+
+<!-- End step 1590 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1589
 
 We tested whether choosing among several valid endings helps read synthetic messages.

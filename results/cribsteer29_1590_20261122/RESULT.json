@@ -1,0 +1,66 @@
+{
+  "utc": "2026-11-22T04:46:34.727670+00:00",
+  "awake_seconds": 1640.7228293750668,
+  "remaining_seconds": 10959.277170624933,
+  "status": "STEER-SHORT",
+  "tracked": {
+    "899": {
+      "tested": 2,
+      "qualifying": 1
+    },
+    "960": {
+      "tested": 1,
+      "qualifying": 1
+    }
+  },
+  "readable": true,
+  "resources": {
+    "cpu_seconds": 877.520962,
+    "peak_rss_bytes": 4561977344,
+    "children": 7
+  },
+  "decisions": {
+    "dev-en-899-steer-en": {
+      "path": "results/cribsteer29_1590_20261122/GRADE_dev-en-899-steer-en.json",
+      "bytes": 74685,
+      "sha256": "f6abb7bc91979513d274198474ed5793ac9d2eeaf367889e2d30bc97c264e58c"
+    },
+    "1577-en-899-steer-en": {
+      "path": "results/cribsteer29_1590_20261122/GRADE_1577-en-899-steer-en.json",
+      "bytes": 2627,
+      "sha256": "9e9456697e52b75adf2d0470173340d51b7fe7804c3f6652214add1e4cdd5d6a"
+    },
+    "dev-en-960-steer-en": {
+      "path": "results/cribsteer29_1590_20261122/GRADE_dev-en-960-steer-en.json",
+      "bytes": 1556,
+      "sha256": "1d118a6466fbc8f44597795758e019f15b62cf2eace5c5fdb1089f89231bf3cc"
+    }
+  },
+  "stage2": {
+    "path": "results/cribsteer29_1590_20261122/STAGE2.json",
+    "bytes": 2397,
+    "sha256": "4bb3faf7dea695e2bfc1d6e3297798e48aa43ef5552f50f9f8bdfe43fa875463"
+  },
+  "stage3": {
+    "path": "results/cribsteer29_1590_20261122/STAGE3.json",
+    "bytes": 914,
+    "sha256": "c48b1c9f7b27a0883afe7018bc9b2241c5e557dd3c6c6d9a709235893e0ddce1"
+  },
+  "retention": {
+    "path": "results/cribsteer29_1590_20261122/RETENTION.json",
+    "bytes": 10395,
+    "sha256": "286497816eee5eeecf6a318fc687231940ec86777fb72b41ed32a07f9ec5bc96"
+  },
+  "cleanup": {
+    "utc": "2026-11-22T04:46:34.725165+00:00",
+    "awake_seconds": 1640.7203247500584,
+    "remaining_seconds": 10959.279675249942,
+    "status": "DONE",
+    "removed": [
+      "generated/cp1589",
+      "generated/cf1583"
+    ],
+    "large_scratch_removed": []
+  },
+  "next": "Test whether restarting the W4 solver between score branches keeps the English 899 search within 4 GiB."
+}

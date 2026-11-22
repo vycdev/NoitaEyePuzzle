@@ -1,0 +1,70 @@
+{
+  "utc": "2026-11-22T04:46:15.026855+00:00",
+  "awake_seconds": 1621.0220717081102,
+  "remaining_seconds": 10978.97792829189,
+  "status": "MEMORY_CAP",
+  "phase": "steer",
+  "cap_seconds": 1200,
+  "started_utc": "2026-11-22T04:44:48.736578+00:00",
+  "elapsed_awake_seconds": 86.2868126250105,
+  "cpu_seconds": 71.301795,
+  "peak_rss_bytes": 4295360512,
+  "exit_code": -9,
+  "launch_free_bytes": 141721600000,
+  "reaped": true,
+  "watchdog": "memory",
+  "log": {
+    "path": "generated/cs1590/tmp/1577-en-899-steer-en.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "SEARCHING",
+    "elapsed_seconds": 82.7138546250062,
+    "build_seconds": 13.486172791919671,
+    "initial_cnf": {
+      "variables": 256953,
+      "clauses": 6545575,
+      "literals": 19200984
+    },
+    "current_cnf": {
+      "variables": 328756,
+      "clauses": 7848569,
+      "literals": 22920399
+    },
+    "initial_key_assumptions": 807,
+    "key_assumptions_left": 118,
+    "refinement_rounds": 6,
+    "stat": {
+      "queries": 5,
+      "stalled_queries": 2,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 4,
+      "core_rounds": 4,
+      "distinct_witnesses": 2,
+      "empty_cores": 0
+    },
+    "sat": {
+      "restarts": 1267,
+      "conflicts": 12924,
+      "decisions": 643801,
+      "propagations": 61665357
+    },
+    "frontier": 5,
+    "lower": -2.0787265886077644,
+    "upper": -0.06029492588628162,
+    "gap": 2.0184316627214827,
+    "no_incumbent": false,
+    "proved_best": false,
+    "legal_texts_found": 2,
+    "peak_rss_bytes": 4277878784,
+    "guide_count": 0,
+    "guide_score": null
+  },
+  "output": {
+    "path": "generated/cs1590/outputs/1577-en-899-steer-en.json",
+    "bytes": 119960,
+    "sha256": "2fd6364ff2dac31eef0aefe8b070b6a4d3cf733720fb0810d494778f1b84328d"
+  }
+}

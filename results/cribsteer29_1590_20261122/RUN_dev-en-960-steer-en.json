@@ -1,0 +1,70 @@
+{
+  "utc": "2026-11-22T04:44:48.679891+00:00",
+  "awake_seconds": 1534.6753857911099,
+  "remaining_seconds": 11065.32461420889,
+  "status": "MEMORY_CAP",
+  "phase": "steer",
+  "cap_seconds": 900,
+  "started_utc": "2026-11-22T04:43:32.800166+00:00",
+  "elapsed_awake_seconds": 75.8764218329452,
+  "cpu_seconds": 62.172365,
+  "peak_rss_bytes": 4355424256,
+  "exit_code": -9,
+  "launch_free_bytes": 141721600000,
+  "reaped": true,
+  "watchdog": "memory",
+  "log": {
+    "path": "generated/cs1590/tmp/dev-en-960-steer-en.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "SEARCHING",
+    "elapsed_seconds": 60.598106666933745,
+    "build_seconds": 14.061301791924052,
+    "initial_cnf": {
+      "variables": 248304,
+      "clauses": 7036217,
+      "literals": 20679269
+    },
+    "current_cnf": {
+      "variables": 289137,
+      "clauses": 7970821,
+      "literals": 23293657
+    },
+    "initial_key_assumptions": 811,
+    "key_assumptions_left": 53,
+    "refinement_rounds": 4,
+    "stat": {
+      "queries": 3,
+      "stalled_queries": 1,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 2,
+      "core_rounds": 4,
+      "distinct_witnesses": 1,
+      "empty_cores": 0
+    },
+    "sat": {
+      "restarts": 667,
+      "conflicts": 9300,
+      "decisions": 376974,
+      "propagations": 45627201
+    },
+    "frontier": 3,
+    "lower": -1.5077259809411316,
+    "upper": -0.8636952973755954,
+    "gap": 0.6440306835655363,
+    "no_incumbent": false,
+    "proved_best": false,
+    "legal_texts_found": 1,
+    "peak_rss_bytes": 3876896768,
+    "guide_count": 0,
+    "guide_score": null
+  },
+  "output": {
+    "path": "generated/cs1590/outputs/dev-en-960-steer-en.json",
+    "bytes": 48756,
+    "sha256": "f6b64c5b0b2255563f7b1fb14861cd1ac6edbea67a100cd3eace7f244a95264c"
+  }
+}
