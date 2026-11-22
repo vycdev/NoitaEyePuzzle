@@ -1,0 +1,815 @@
+{
+  "disposition": "STOP_BASELINE_ENTAILS_EVERY_RETURN_CLAUSE",
+  "sparse_fixture": {
+    "adjacent_no_double_row_reader_checks": 729,
+    "cards": 83,
+    "cases": [
+      {
+        "after_retracting_C10": {
+          "baseline_relation": null,
+          "native_equality_probe_closed": true,
+          "target_clauses": 0
+        },
+        "baseline_glyph_nodes": [
+          [
+            [
+              0,
+              2
+            ],
+            3
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            6
+          ]
+        ],
+        "baseline_relation": "eq",
+        "case": "both_return",
+        "distinct_clauses": 3,
+        "false_ids": [],
+        "glyphs": [
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            4,
+            17
+          ],
+          [
+            6,
+            10,
+            6,
+            7,
+            6
+          ]
+        ],
+        "native_mode_zero_equality_probe_closed": true,
+        "native_mode_zero_equality_probe_cores_copy_indices": [],
+        "native_mode_zero_run": {
+          "arrows": [
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "i": 0,
+          "id": 1,
+          "j": 2,
+          "n": 2,
+          "s": 0,
+          "t": 2
+        },
+        "raw_counts": {
+          "eligible_word_pairs": 3,
+          "opposed_sign_buckets": 0,
+          "raw_informative_word_pairs": 3,
+          "unique_terminal_pair_guard_buckets": 3
+        },
+        "target_proof": {
+          "guards": [
+            "copy:C10",
+            "copy:C11",
+            "opening:O0"
+          ],
+          "paths": [
+            [
+              {
+                "guard": "opening:O0",
+                "left": [
+                  0,
+                  0
+                ],
+                "right": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "guard": "copy:C10",
+                "left": [
+                  1,
+                  0
+                ],
+                "right": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            [
+              {
+                "guard": "copy:C11",
+                "left": [
+                  0,
+                  1
+                ],
+                "right": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "guard": "copy:C10",
+                "left": [
+                  1,
+                  1
+                ],
+                "right": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          ],
+          "relation": "eq",
+          "returns": [
+            true,
+            true
+          ],
+          "starts": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "terminal": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        "true_conclusion": true,
+        "words": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            2,
+            3,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "after_retracting_C10": {
+          "baseline_relation": null,
+          "native_equality_probe_closed": true,
+          "target_clauses": 0
+        },
+        "baseline_glyph_nodes": [
+          [
+            [
+              2,
+              4
+            ],
+            6
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            5
+          ]
+        ],
+        "baseline_relation": "ne",
+        "case": "left_only",
+        "distinct_clauses": 2,
+        "false_ids": [],
+        "glyphs": [
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            4,
+            17
+          ],
+          [
+            6,
+            10,
+            6,
+            7,
+            5
+          ]
+        ],
+        "native_mode_zero_equality_probe_closed": false,
+        "native_mode_zero_equality_probe_cores_copy_indices": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "native_mode_zero_run": {
+          "arrows": [
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "i": 0,
+          "id": 1,
+          "j": 2,
+          "n": 2,
+          "s": 0,
+          "t": 2
+        },
+        "raw_counts": {
+          "eligible_word_pairs": 3,
+          "opposed_sign_buckets": 0,
+          "raw_informative_word_pairs": 2,
+          "two_nonreturns_no_clause": 1,
+          "unique_terminal_pair_guard_buckets": 2
+        },
+        "target_proof": {
+          "guards": [
+            "copy:C10",
+            "copy:C11",
+            "opening:O0"
+          ],
+          "paths": [
+            [
+              {
+                "guard": "opening:O0",
+                "left": [
+                  0,
+                  0
+                ],
+                "right": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "guard": "copy:C10",
+                "left": [
+                  1,
+                  0
+                ],
+                "right": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            [
+              {
+                "guard": "copy:C11",
+                "left": [
+                  0,
+                  1
+                ],
+                "right": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "guard": "copy:C10",
+                "left": [
+                  1,
+                  1
+                ],
+                "right": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          ],
+          "relation": "ne",
+          "returns": [
+            true,
+            false
+          ],
+          "starts": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "terminal": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        "true_conclusion": true,
+        "words": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            2,
+            3,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "after_retracting_C10": {
+          "baseline_relation": null,
+          "native_equality_probe_closed": true,
+          "target_clauses": 0
+        },
+        "baseline_glyph_nodes": [
+          [
+            [
+              0,
+              2
+            ],
+            5
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            3
+          ]
+        ],
+        "baseline_relation": "ne",
+        "case": "right_only",
+        "distinct_clauses": 2,
+        "false_ids": [],
+        "glyphs": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            17
+          ],
+          [
+            6,
+            10,
+            6,
+            7,
+            6
+          ]
+        ],
+        "native_mode_zero_equality_probe_closed": false,
+        "native_mode_zero_equality_probe_cores_copy_indices": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "native_mode_zero_run": {
+          "arrows": [
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "i": 0,
+          "id": 1,
+          "j": 2,
+          "n": 2,
+          "s": 0,
+          "t": 2
+        },
+        "raw_counts": {
+          "eligible_word_pairs": 3,
+          "opposed_sign_buckets": 0,
+          "raw_informative_word_pairs": 2,
+          "two_nonreturns_no_clause": 1,
+          "unique_terminal_pair_guard_buckets": 2
+        },
+        "target_proof": {
+          "guards": [
+            "copy:C10",
+            "copy:C11",
+            "opening:O0"
+          ],
+          "paths": [
+            [
+              {
+                "guard": "opening:O0",
+                "left": [
+                  0,
+                  0
+                ],
+                "right": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "guard": "copy:C10",
+                "left": [
+                  1,
+                  0
+                ],
+                "right": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            [
+              {
+                "guard": "copy:C11",
+                "left": [
+                  0,
+                  1
+                ],
+                "right": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "guard": "copy:C10",
+                "left": [
+                  1,
+                  1
+                ],
+                "right": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          ],
+          "relation": "ne",
+          "returns": [
+            false,
+            true
+          ],
+          "starts": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "terminal": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        "true_conclusion": true,
+        "words": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            2,
+            3,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "after_retracting_C10": {
+          "baseline_relation": null,
+          "native_equality_probe_closed": true,
+          "target_clauses": 0
+        },
+        "baseline_glyph_nodes": [
+          [
+            [
+              2,
+              4
+            ],
+            6
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            4
+          ]
+        ],
+        "baseline_relation": "ne",
+        "case": "false_guard",
+        "distinct_clauses": 2,
+        "false_ids": [
+          "copy:C10"
+        ],
+        "glyphs": [
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            4,
+            17
+          ],
+          [
+            6,
+            10,
+            6,
+            9,
+            4
+          ]
+        ],
+        "native_mode_zero_equality_probe_closed": false,
+        "native_mode_zero_equality_probe_cores_copy_indices": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "native_mode_zero_run": {
+          "arrows": [
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              9
+            ]
+          ],
+          "i": 0,
+          "id": 1,
+          "j": 2,
+          "n": 2,
+          "s": 0,
+          "t": 2
+        },
+        "raw_counts": {
+          "eligible_word_pairs": 3,
+          "opposed_sign_buckets": 0,
+          "raw_informative_word_pairs": 2,
+          "two_nonreturns_no_clause": 1,
+          "unique_terminal_pair_guard_buckets": 2
+        },
+        "target_proof": {
+          "guards": [
+            "copy:C10",
+            "copy:C11",
+            "opening:O0"
+          ],
+          "paths": [
+            [
+              {
+                "guard": "opening:O0",
+                "left": [
+                  0,
+                  0
+                ],
+                "right": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "guard": "copy:C10",
+                "left": [
+                  1,
+                  0
+                ],
+                "right": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            [
+              {
+                "guard": "copy:C11",
+                "left": [
+                  0,
+                  1
+                ],
+                "right": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "guard": "copy:C10",
+                "left": [
+                  1,
+                  1
+                ],
+                "right": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          ],
+          "relation": "ne",
+          "returns": [
+            true,
+            false
+          ],
+          "starts": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "terminal": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        "true_conclusion": false,
+        "words": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            2,
+            3,
+            1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    "nonidentity_rows_of_support_four": 26,
+    "primitive_ties": [
+      {
+        "guard": "opening:O0",
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          1,
+          0
+        ]
+      },
+      {
+        "guard": "copy:C10",
+        "left": [
+          1,
+          0
+        ],
+        "right": [
+          2,
+          2
+        ]
+      },
+      {
+        "guard": "copy:C10",
+        "left": [
+          1,
+          1
+        ],
+        "right": [
+          2,
+          3
+        ]
+      },
+      {
+        "guard": "copy:C11",
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          1,
+          1
+        ]
+      }
+    ],
+    "qualified_novelty_witnesses": 0,
+    "query_only_tie": {
+      "guard": "copy:probe-terminal-equal",
+      "left": [
+        0,
+        2
+      ],
+      "right": [
+        2,
+        4
+      ]
+    },
+    "reader_count": 27,
+    "target_endpoints_outside_all_ties": true
+  },
+  "tiny": {
+    "by_length": {
+      "2": 103680,
+      "3": 207360,
+      "4": 414720,
+      "5": 829440,
+      "6": 1658880,
+      "7": 3317760,
+      "8": 6635520
+    },
+    "comparisons": 13167360,
+    "counts": {
+      "eq": 2361960,
+      "ne": 4723920,
+      "nonreturn_eq": 4221720,
+      "nonreturn_ne": 1859760,
+      "repeated_letter_comparisons": 13115520
+    },
+    "ordered_distinct_entrances_per_case": 30,
+    "wrong_enabled": 0
+  },
+  "worker_awake_s": 34.11316291696858,
+  "worker_cpu_s": 33.50413
+}
