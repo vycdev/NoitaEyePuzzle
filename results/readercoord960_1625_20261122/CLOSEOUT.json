@@ -1,0 +1,81 @@
+{
+  "utc": "2026-11-22T19:08:49.656262+00:00",
+  "awake_seconds": 1948.647,
+  "remaining_seconds": 5251.353,
+  "status": "PASS",
+  "children": 8,
+  "recovery_children": 6,
+  "independent_certificate_replays": 6,
+  "independent_message_replays": 54,
+  "distinct_saved_keys": 2,
+  "selected_grades": {
+    "1580-fi1-960-stock": {
+      "correct": 1027,
+      "characters": 1027,
+      "threshold": 1007,
+      "legal_key": true,
+      "exact_messages": 9,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    },
+    "1580-fi1-960-r1": {
+      "correct": 1027,
+      "characters": 1027,
+      "threshold": 1007,
+      "legal_key": true,
+      "exact_messages": 9,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    }
+  },
+  "certificate_archive": {
+    "path": "results/readercoord960_1625_20261122/CERTIFICATES.json",
+    "bytes": 26981,
+    "sha256": "d4bc0a6892bbd8f4d74ff256bfa0878c8157dc776bee195b285fe42a52bf7ec2"
+  },
+  "total_child_cpu_seconds": 1595.234,
+  "recovery_child_cpu_seconds": 1454.732,
+  "recovery_child_awake_seconds": 1469.986,
+  "recovery_dispatched_seconds": 1620,
+  "peak_child_rss_bytes": 3822649344,
+  "free_disk_bytes": 136396800000,
+  "scratch_before_bytes": 181003,
+  "removed_bytes": 96977,
+  "retained_bytes": 84026,
+  "retained": [
+    {
+      "path": "generated/rc1625/inputs/1580-en0-960-suffix-shuffle.json",
+      "bytes": 20586,
+      "sha256": "749595e72d4fdc7f750e048d2001a13ecc2704c6171c6f3bf8879674d8237f65",
+      "reason": "Seed-161700 English suffix control for a later conditional test"
+    },
+    {
+      "path": "generated/rc1625/inputs/1580-en0-960-suffix-shuffle.prefix.json",
+      "bytes": 19130,
+      "sha256": "c585ea16bfd1b3a55912eac9edc9aa4a8a8575b3ecc6d2554d8f45bdf392ebfa",
+      "reason": "Byte-matching crop for the saved suffix control"
+    },
+    {
+      "path": "generated/rc1625/runs/1580-fi1-960-r1-prefix.json",
+      "bytes": 22157,
+      "sha256": "38f853203a38bcba2ea8e763ac7d1cadefdbe2a96af9cee38b8c73db56ef2469",
+      "reason": "Saved physical prefix for replay by the stock ending worker"
+    },
+    {
+      "path": "generated/rc1625/runs/1580-fi1-960-stock-prefix.json",
+      "bytes": 22153,
+      "sha256": "8c3fba587494408eeb550bd9f129adef9175c3fd1b452452697a1ae916b27d53",
+      "reason": "Saved physical prefix for replay by the stock ending worker"
+    }
+  ]
+}
