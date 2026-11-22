@@ -1,0 +1,138 @@
+{
+  "utc": "2026-11-22T08:35:56.757191+00:00",
+  "elapsed_awake_s": 382.756,
+  "remaining_awake_s": 14017.244,
+  "status": "UNSAT",
+  "output": null,
+  "prefix": {
+    "status": "UNSAT",
+    "phase": "A",
+    "started_utc": "2026-11-22T08:34:22.947390+00:00",
+    "elapsed_awake_seconds": 48.405,
+    "cpu_seconds": 41.90696500000001,
+    "peak_rss_bytes": 1693974528,
+    "reaped": true,
+    "exit_code": 0,
+    "watchdog": null,
+    "resources": {
+      "disk_free_bytes": 138444800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 123835,
+        "inactive": 798936
+      },
+      "free_plus_inactive_bytes": 15118680064
+    },
+    "rss_samples": [
+      [
+        0.01,
+        638976
+      ],
+      [
+        5.072,
+        160448512
+      ],
+      [
+        10.125,
+        288538624
+      ],
+      [
+        15.193,
+        422330368
+      ],
+      [
+        20.254,
+        555646976
+      ],
+      [
+        25.314,
+        693370880
+      ],
+      [
+        30.378,
+        814596096
+      ],
+      [
+        35.443,
+        933330944
+      ],
+      [
+        40.559,
+        1227735040
+      ],
+      [
+        45.627,
+        1591771136
+      ]
+    ],
+    "log": {
+      "path": "generated/sg1601/logs/practice-en-W4-29-EN0-floor-shuffle-960-prefix.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "output": {
+      "path": "generated/sg1601/outputs/practice-en-W4-29-EN0-floor-shuffle-960-prefix.json",
+      "bytes": 795,
+      "sha256": "fea51ab747163ac57be9576f40ca83ad926ea5cda785ca3a09880ccdc4f8af59"
+    },
+    "cap_seconds": 900,
+    "statistics": {
+      "sat": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 43470
+      },
+      "initial_cnf": {
+        "variables": 235378,
+        "clauses": 7319376,
+        "literals": 21525738
+      },
+      "current_cnf": {
+        "variables": 235378,
+        "clauses": 7319376,
+        "literals": 21525738
+      },
+      "build_seconds": 33.92408508399967,
+      "elapsed_seconds": 45.86413616698701,
+      "refinement_rounds": 0
+    },
+    "replayed_messages": 0,
+    "key": null
+  },
+  "suffix": {
+    "status": "UNSAT",
+    "cap_seconds": 900,
+    "elapsed_awake_seconds": 45.174,
+    "cpu_seconds": 37.567743,
+    "peak_rss_bytes": 1831944192,
+    "output": {
+      "path": "generated/sg1601/outputs/practice-en-W4-29-EN0-floor-shuffle-960-steer-en.json",
+      "bytes": 32046,
+      "sha256": "3d2e4726e6fffd91d39ecb3477ffb47183ef55eea12d9c198c3b0ce12300d2fb"
+    },
+    "child_count": 1,
+    "legal_texts_found": 0,
+    "frontier": 0,
+    "lower": null,
+    "upper": null,
+    "batches": [
+      {
+        "status": "UNSAT",
+        "elapsed_awake_seconds": 45.15,
+        "cpu_seconds": 37.567743,
+        "peak_rss_bytes": 1831944192,
+        "reaped": true
+      }
+    ]
+  },
+  "cell": "W4-29-EN0-floor-shuffle",
+  "language": "en",
+  "c1": "abstain",
+  "c1_readable": 0,
+  "c1_count": 0,
+  "c1_pick_rank": null,
+  "cpu_seconds": 79.474708,
+  "awake_seconds": 93.57900000000001,
+  "peak_rss_bytes": 1831944192
+}

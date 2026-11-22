@@ -1,0 +1,270 @@
+{
+  "utc": "2026-11-22T08:51:54.594158+00:00",
+  "elapsed_awake_s": 1340.589,
+  "remaining_awake_s": 13059.411,
+  "status": "SAT",
+  "output": {
+    "path": "generated/sg1601/selections/W4-29-FI0-floor.json",
+    "bytes": 21990,
+    "sha256": "e535071136feb564d80b748e611e061d58f0bb27b907bcd96458b631bddfd0d4"
+  },
+  "prefix": {
+    "status": "SAT",
+    "phase": "A",
+    "started_utc": "2026-11-22T08:35:57.047042+00:00",
+    "elapsed_awake_seconds": 57.223,
+    "cpu_seconds": 50.663121999999994,
+    "peak_rss_bytes": 2363588608,
+    "reaped": true,
+    "exit_code": 0,
+    "watchdog": null,
+    "resources": {
+      "disk_free_bytes": 138444800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 96376,
+        "inactive": 828551
+      },
+      "free_plus_inactive_bytes": 15154003968
+    },
+    "rss_samples": [
+      [
+        0.008,
+        606208
+      ],
+      [
+        5.079,
+        151470080
+      ],
+      [
+        10.146,
+        281083904
+      ],
+      [
+        15.214,
+        398065664
+      ],
+      [
+        20.278,
+        549437440
+      ],
+      [
+        25.343,
+        680116224
+      ],
+      [
+        30.401,
+        776830976
+      ],
+      [
+        35.459,
+        902381568
+      ],
+      [
+        40.522,
+        1188593664
+      ],
+      [
+        45.584,
+        1616429056
+      ],
+      [
+        50.646,
+        2005975040
+      ],
+      [
+        55.707,
+        2323054592
+      ]
+    ],
+    "log": {
+      "path": "generated/sg1601/logs/practice-fi-W4-29-FI0-floor-960-prefix.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "output": {
+      "path": "generated/sg1601/outputs/practice-fi-W4-29-FI0-floor-960-prefix.json",
+      "bytes": 22084,
+      "sha256": "465a59c4bb185df1e78acc93c768776ff22319a145b5ccc77f33427cc0c50c40"
+    },
+    "cap_seconds": 900,
+    "statistics": {
+      "sat": {
+        "restarts": 66,
+        "conflicts": 2910,
+        "decisions": 112958,
+        "propagations": 9158164,
+        "live_clauses": {
+          "irredundant": 5072474,
+          "redundant": 1857
+        }
+      },
+      "initial_cnf": {
+        "variables": 234702,
+        "clauses": 7312720,
+        "literals": 21510965
+      },
+      "current_cnf": {
+        "variables": 234702,
+        "clauses": 7312720,
+        "literals": 21510965
+      },
+      "build_seconds": 34.414870875072666,
+      "elapsed_seconds": 54.874701417051256,
+      "refinement_rounds": 0
+    },
+    "replayed_messages": 9,
+    "key": {
+      "path": "generated/sg1601/pins/W4-29-FI0-floor-prefix.json",
+      "bytes": 21208,
+      "sha256": "c11bb39af611541620338415a2bf670dfe3f603148838f7211e2925291291e8a"
+    }
+  },
+  "suffix": {
+    "status": "TIME_CAP",
+    "cap_seconds": 900,
+    "elapsed_awake_seconds": 900.224,
+    "cpu_seconds": 799.941465,
+    "peak_rss_bytes": 2916499456,
+    "output": {
+      "path": "generated/sg1601/outputs/practice-fi-W4-29-FI0-floor-960-steer-fi.json",
+      "bytes": 488044,
+      "sha256": "8976ac8e968f80362eaab2326ae23ec0b6ca1cef22b00886eae3ec60bb613e95"
+    },
+    "child_count": 17,
+    "legal_texts_found": 1,
+    "frontier": 5,
+    "lower": -1.4091318919343807,
+    "upper": -0.13156022161417755,
+    "batches": [
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 53.795,
+        "cpu_seconds": 44.942437,
+        "peak_rss_bytes": 2125135872,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 52.927,
+        "cpu_seconds": 46.797745000000006,
+        "peak_rss_bytes": 2307702784,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 52.905,
+        "cpu_seconds": 46.699757,
+        "peak_rss_bytes": 2264924160,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 54.216,
+        "cpu_seconds": 47.711453999999996,
+        "peak_rss_bytes": 2382217216,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 53.949,
+        "cpu_seconds": 47.934976,
+        "peak_rss_bytes": 2383364096,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 53.428,
+        "cpu_seconds": 46.508795,
+        "peak_rss_bytes": 2507702272,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 54.434,
+        "cpu_seconds": 48.333951,
+        "peak_rss_bytes": 2788442112,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 53.895,
+        "cpu_seconds": 48.862732,
+        "peak_rss_bytes": 2865004544,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 53.659,
+        "cpu_seconds": 48.094294,
+        "peak_rss_bytes": 2850439168,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 54.661,
+        "cpu_seconds": 49.207440000000005,
+        "peak_rss_bytes": 2832482304,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 53.42,
+        "cpu_seconds": 47.945332,
+        "peak_rss_bytes": 2710880256,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 54.39,
+        "cpu_seconds": 49.266584,
+        "peak_rss_bytes": 2863366144,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 54.912,
+        "cpu_seconds": 49.360335,
+        "peak_rss_bytes": 2862891008,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 54.667,
+        "cpu_seconds": 49.193743,
+        "peak_rss_bytes": 2865332224,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 55.444,
+        "cpu_seconds": 49.531606000000004,
+        "peak_rss_bytes": 2916499456,
+        "reaped": true
+      },
+      {
+        "status": "BATCH",
+        "elapsed_awake_seconds": 55.169,
+        "cpu_seconds": 49.007655,
+        "peak_rss_bytes": 2812723200,
+        "reaped": true
+      },
+      {
+        "status": "TIME_CAP",
+        "elapsed_awake_seconds": 33.965,
+        "cpu_seconds": 30.542628999999998,
+        "peak_rss_bytes": 1116880896,
+        "reaped": true
+      }
+    ]
+  },
+  "cell": "W4-29-FI0-floor",
+  "language": "fi",
+  "c1": "R2",
+  "c1_readable": 1,
+  "c1_count": 1,
+  "c1_pick_rank": 1,
+  "cpu_seconds": 850.604587,
+  "awake_seconds": 957.447,
+  "peak_rss_bytes": 2916499456
+}

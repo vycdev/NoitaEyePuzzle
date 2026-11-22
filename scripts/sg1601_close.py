@@ -94,16 +94,26 @@ def case_table(result):
     return "\n".join(lines)
 
 
-def next_step(result):
+def next_step(result, plain=False):
     finnish = [result["rows"][cell] for cell in ROOTS if short(cell).startswith("FI")]
     if result["alarms"]:
+        if plain:
+            return "The next test will trace how a shuffled case produced an ending."
         return "Trace the first replayable shuffled-control witness through the frozen W4 constraints."
     if result["missing"]:
+        if plain:
+            return "The next test will address the recorded interruption and use new practice cases."
         return "Resolve the recorded launch or resource blocker and preregister a complete fresh practice panel."
     if any(row.get("prefix", {}).get("status") != "SAT" for row in finnish):
+        if plain:
+            return "The next test will check a different way to solve the Finnish prefixes on new practice cases."
         return "Use the Finnish prefix cap statistics to design a fresh matched test of lane 2’s prefix method."
     if len(result["passing"]) >= 3:
+        if plain:
+            return "The next test will check whether the result repeats on new practice cases."
         return "Freeze a fresh four-root practice panel to test whether the 960-letter result replicates."
+    if plain:
+        return "The next test will check which missing letters the puzzle rules determine on their own."
     return "Measure which of the 67 withheld positions the W4 rules force on each unsuccessful root."
 
 
@@ -156,6 +166,8 @@ def report(result, retained):
         f"selections and keys for audit. Local files occupy {retained['total_local_bytes'] / (1 << 20):.2f} MiB. "
         f"{len(retained['removed'])} large scratch files were removed. All cases were synthetic. "
         f"[Retention]({LINK}/RETENTION.json)\n",
+        "Initial discovery searched result filenames for the plan and listed the vault directory names. "
+        "Answer content access was scoped to the exporter and grader paths.\n",
         f"NEXT: {next_step(result)}\n",
     ])
     REPORT.write_text("\n".join(lines))
@@ -170,7 +182,7 @@ def ledger(result):
                "We gave the puzzle solver 960 of the 1,027 letters in each of four practice cases.",
                "Each shuffled comparison received the same letters as its matching practice case.",
                f"{count} of four practice cases met the accuracy and replay checks, and {silent} of four shuffled cases stayed silent.",
-               reading, next_step(result), ""]
+               reading, next_step(result, plain=True), ""]
     rows = [
         "## Step 1601 · W4GATE960B", "",
         "| Tier 1 ID | Hypothesis | Expected observation | Test | Result |",
