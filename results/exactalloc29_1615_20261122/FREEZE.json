@@ -1,0 +1,92 @@
+{
+  "utc": "2026-11-22T16:08:07.991085+00:00",
+  "awake_seconds": 348.988,
+  "remaining_seconds": 6851.012,
+  "status": "FROZEN",
+  "plan": {
+    "path": "results/exactalloc29_1615_20261122/PLAN.md",
+    "bytes": 4018,
+    "sha256": "d3a4a1d05b19079727be697a7dc8267653de85268f4fc77a468702ab40a40aad"
+  },
+  "code": [
+    {
+      "path": "scripts/ea1615_allocate.py",
+      "bytes": 11188,
+      "sha256": "5445976217c0eab17eaec3c585cac1b4a07cc14ed4fedb803c0225888a2fbaff"
+    },
+    {
+      "path": "scripts/ea1615_run.py",
+      "bytes": 24425,
+      "sha256": "e2f2a50b80cda285ee5d8fce6dcbbcd5a6a3d99b8bdc4ed74e65027128036560"
+    }
+  ],
+  "ortools": "9.15.6755",
+  "frozen_pins": {
+    "path": "results/freshgate960_1605_20261122/PINS.json",
+    "bytes": 15552,
+    "sha256": "0103f74ad51eb6abe60d12af5f1b399ff1986cd6edf09555397808309978341a"
+  },
+  "preflight": {
+    "path": "results/exactalloc29_1615_20261122/STAGE0.json",
+    "bytes": 9237,
+    "sha256": "c54ae63dd44b6689fb082c6b140fb459d90fcbd1ca912880bd94ae4ec23a86e7"
+  },
+  "budgets": {
+    "allocation": 60,
+    "pilot_prefix": 145,
+    "pilot_replay": 15,
+    "prefix": 120,
+    "ending": 45,
+    "shuffle_ending": 75
+  },
+  "arms": [
+    [
+      "EN0",
+      "standard"
+    ],
+    [
+      "EN0",
+      "optimized"
+    ],
+    [
+      "FI1",
+      "optimized"
+    ],
+    [
+      "FI1",
+      "standard"
+    ],
+    [
+      "FI0",
+      "standard"
+    ],
+    [
+      "FI0",
+      "optimized"
+    ],
+    [
+      "EN1",
+      "optimized"
+    ],
+    [
+      "EN1",
+      "standard"
+    ]
+  ],
+  "radius": 12,
+  "relocation": 12,
+  "pair_increase": 5,
+  "qualifying_roots": 3,
+  "grade": {
+    "minimum_correct": 1007,
+    "total": 1027,
+    "exact_messages": 9,
+    "crib_match": true,
+    "certify_all_residuals": true
+  },
+  "gain": {
+    "minimum_new_only": 2,
+    "maximum_standard_only": 0,
+    "maximum_shuffle_alarms": 0
+  }
+}

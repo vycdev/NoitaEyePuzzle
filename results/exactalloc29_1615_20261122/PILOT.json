@@ -1,0 +1,129 @@
+{
+  "utc": "2026-11-22T16:10:43.918226+00:00",
+  "awake_seconds": 504.915,
+  "remaining_seconds": 6695.085,
+  "status": "PASS",
+  "prefix": {
+    "utc": "2026-11-22T16:10:41.218073+00:00",
+    "elapsed_awake_s": 502.214,
+    "remaining_awake_s": 6697.786,
+    "status": "SAT",
+    "started_utc": "2026-11-22T16:08:35.521727+00:00",
+    "cap_seconds": 145,
+    "seconds": 125.695,
+    "cpu_seconds": 122.489,
+    "peak_rss_bytes": 3354558464,
+    "resources": {
+      "disk_free_bytes": 136396800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 218199,
+        "inactive": 691922
+      },
+      "free_plus_inactive_bytes": 14911422464
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/ea1615/outputs/FI0-960-prefix.json",
+      "bytes": 22081,
+      "sha256": "00b84a0c4cc7473552f83dd897507da969ba77ef5c3009207247e5bc6a0cf752"
+    },
+    "formula_build_seconds": 31.444773750030436,
+    "independent_replay": {
+      "messages": 9,
+      "letters": 960
+    }
+  },
+  "ending": {
+    "run": {
+      "utc": "2026-11-22T16:10:43.828400+00:00",
+      "elapsed_awake_s": 504.825,
+      "remaining_awake_s": 6695.175,
+      "status": "C1_PICK",
+      "started_utc": "2026-11-22T16:10:41.244712+00:00",
+      "cap_seconds": 15,
+      "seconds": 2.584,
+      "cpu_seconds": 2.444,
+      "peak_rss_bytes": 71450624,
+      "resources": {
+        "disk_free_bytes": 136396800000,
+        "vm_page_bytes": 16384,
+        "vm_pages": {
+          "free": 390581,
+          "inactive": 615318
+        },
+        "free_plus_inactive_bytes": 16480649216
+      },
+      "reaped": true,
+      "exit": 0,
+      "output": {
+        "path": "generated/ea1615/outputs/FI0-960.json",
+        "bytes": 44535,
+        "sha256": "3d8e5d9c4e269db0af335cb333e1b7cfa007626694278b2945e12b0b7df07068"
+      }
+    },
+    "raw_status": "C1_PICK",
+    "legal_endings": 1,
+    "c1_rule": "R2",
+    "fixed_key_legal": true,
+    "formula_build_seconds": null,
+    "first_witness_seconds": 0.02996808395255357
+  },
+  "grade": {
+    "correct": 1022,
+    "characters": 1027,
+    "threshold": 1007,
+    "legal_key": true,
+    "exact_messages": 9,
+    "crib_match": true,
+    "residuals": [
+      {
+        "body": 6,
+        "position": 110,
+        "status": "SAT"
+      },
+      {
+        "body": 6,
+        "position": 112,
+        "status": "SAT"
+      },
+      {
+        "body": 6,
+        "position": 114,
+        "status": "SAT"
+      },
+      {
+        "body": 6,
+        "position": 115,
+        "status": "SAT"
+      },
+      {
+        "body": 6,
+        "position": 117,
+        "status": "SAT"
+      }
+    ],
+    "equivalence": {
+      "status": "SAT",
+      "proof": "supplied alternate key, independent encrypt and decrypt",
+      "exact_messages": 9
+    },
+    "passed": true,
+    "independent_replay": {
+      "messages": 9,
+      "letters": 1027
+    }
+  },
+  "planted_key_root": "FI0",
+  "planted_key_exports": {
+    "standard": {
+      "messages": 9,
+      "letters": 1027
+    },
+    "optimized": {
+      "messages": 9,
+      "letters": 1027
+    }
+  }
+}

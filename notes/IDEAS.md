@@ -1,3 +1,39 @@
+## Daily summary — November 22, 2026, step 1615
+
+We moved 34 to 40 of the 770 known letters between the starts of each of four practice sets.
+The best placements covered 13 to 19 extra pairs of neighboring symbols.
+The Finnish check recovered a readable ending with 1,022 of 1,027 letters correct, and a valid key explained all five differences.
+At 770 letters, every search reached its time limit without a readable ending, so no shuffle check was triggered.
+A longer, equal search for the starting key could show whether the stronger placements help.
+
+## Step 1615 · EXACTALLOC29
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1615-W4-EXACT-PLACEMENT | A global choice of nine contiguous starts can create a larger 770-letter contrast than one-letter greedy moves. | At least three roots have certified optima with five extra directed pairs and 12 letters relocated. | Maximize pair coverage over legal starts, then prove the lexicographically first optimal vector within 60 seconds per root. | Placement passed on all four opened roots. Maxima were 462, 461, 456 and 464 pairs, up 13–19, with 34–40 letters relocated. [Report](EXACTALLOC29_20261122.md) |
+| 1615-W4-PAIRED | A larger placement contrast helps recover the hidden endings with the frozen solver. | At least two optimized-only reads, no standard-only reads and no shuffle alarm. | Alternate eight distinct arms at 120 seconds for prefix search and 45 for ending recovery, with 75 seconds per triggered shuffle. | UNCLEAR. 0/4 reads per arm and 4/4 pairs reached both caps, with zero exclusions or required shuffles. The 960-letter control scored 1,022/1,027 with exact replay. Opened development, zero owner-gate credit. [Report](EXACTALLOC29_20261122.md) |
+
+<!-- End step 1615 ledger rows -->
+
+The frozen solver recovered readable synthetic endings for one English case at 770 known letters and one Finnish case at 960. Three English cases reached the time limit, and all three remedies capped on their opening cases at 960 and 770.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1610-ENPREFIX29-DIAG | Trace a capped 960-letter English run and a successful Finnish comparator using supplied W4 reader layouts. | UNCLEAR for the puzzle. Similar 7.34–7.41M-clause formulas, 397,266/47,104 frozen conflicts, 19/43 short return anchors and two/four-to-six forced opening reads per message on the sampled trail. [Report](../ENPREFIX29_20261122.md) |
+| 1610-ENPREFIX29-RETURN | Add both implied displacement disjunctions for repeated glyphs whose pure-advance trajectories miss. | NOTHING in the two capped English cells. 0/2 keys at 900 s and 84/84 exact toy sets. [Benchmark](../../results/enprefix29_1610_20261122/STAGE3.json) |
+| 1610-ENPREFIX29-SITES | Guide branching toward voted displacement sites in four frequent move rows. | NOTHING in the two capped English cells. 0/2 keys at 900 s, 880,159 guided decisions and 84/84 exact toy sets. [Benchmark](../../results/enprefix29_1610_20261122/STAGE3.json) |
+| 1610-ENPREFIX29-LADDER | Delay transport for the last quarter on the same solver and keep learned clauses when adding it back. | NOTHING in the two capped English cells. 0/2 keys at 900 s and 84/84 exact toy sets. No new read triggered a shuffle. [Benchmark](../../results/enprefix29_1610_20261122/STAGE3.json) |
+
+# Step 1616 · COMPACTTOUCH83
+
+Compact proofs completed the card-touch experiment, with free moves scoring higher in every matched pair across both languages. The public messages required at least 107 touches under the stated assumptions, tying the bottom of the Finnish free-move range and leaving the solver handoff gate closed.
+
+| Date / tier / step | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 2026-11-22 / Tier 1 / 1616-proof | Share one-fewer refutations only for identical unhit paths and budgets. Rebuild the 32-edge path families independently. | 32,768 exhaustive families, four physical toys, ten tamper rejections and all 13 saved certificates passed. Finnish stress bound 119, with 123,375 → 1,721 bytes and 0.033 s verification. | [Report](COMPACTTOUCH83_20261122.md) · [Build](../results/compacttouch83_1616_20261122/BUILD.json) |
+| 2026-11-22 / Tier 1 / 1616-pairs | Compare W4 and conditioned free moves with the same source and deck reset. Require exact proofs and zero pure-advance controls. | Free moves higher in 4/4 per language in pilot and 16/16 per language in confirmation. All 40 pure controls zero and all 32 descriptive suffix shuffles certified. | [Pilot](../results/compacttouch83_1616_20261122/PILOT.json) · [Confirmation](../results/compacttouch83_1616_20261122/CONFIRM.json) |
+| 2026-11-22 / Tier 1 / 1616-public | Evaluate the frozen key-free touch bound once. Require a positive bound strictly outside both free-move ranges on the same side for handoff. | UNCLEAR for the free-move comparison. Bound 107, versus EN 109–149 and FI 107–136. The Finnish tie blocks a handoff. No readable text or recovery credit. | [Result](../results/compacttouch83_1616_20261122/EYE.json) · [Exact public proof](../results/compacttouch83_1616_20261122/EYE_PROOF.json) |
+
 ## Daily summary — November 22, 2026, step 1613
 
 We tried moving some of the 770 known letters between the starts of nine practice messages.

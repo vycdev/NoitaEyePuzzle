@@ -1,0 +1,399 @@
+{
+  "utc": "2026-11-22T16:08:35.375512+00:00",
+  "awake_seconds": 376.373,
+  "remaining_seconds": 6823.627,
+  "status": "PASS",
+  "vector_freeze": true,
+  "allocation": {
+    "EN0": {
+      "run": {
+        "utc": "2026-11-22T16:08:14.736833+00:00",
+        "elapsed_awake_s": 355.734,
+        "remaining_awake_s": 6844.266,
+        "status": "OPTIMAL",
+        "started_utc": "2026-11-22T16:08:08.009210+00:00",
+        "cap_seconds": 60,
+        "seconds": 6.728,
+        "cpu_seconds": 6.509,
+        "peak_rss_bytes": 126091264,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 233577,
+            "inactive": 683455
+          },
+          "free_plus_inactive_bytes": 15024652288
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/ea1615/outputs/EN0-allocation.json",
+          "bytes": 528,
+          "sha256": "5e752fefbe44a7fc2680d2374cd12eebdda0a613ec0da06a038967b306b7b7c2"
+        }
+      },
+      "model": {
+        "status": "OPTIMAL",
+        "coverage_status": "OPTIMAL",
+        "lower_cuts": [
+          62,
+          64,
+          76,
+          64,
+          90,
+          80,
+          76,
+          77,
+          73
+        ],
+        "upper_cuts": [
+          86,
+          88,
+          100,
+          88,
+          114,
+          104,
+          100,
+          101,
+          97
+        ],
+        "guaranteed_pairs": 400,
+        "variable_pairs": 89,
+        "coverage": 462,
+        "coverage_upper_bound": 462,
+        "cuts": [
+          63,
+          83,
+          76,
+          71,
+          112,
+          86,
+          95,
+          94,
+          90
+        ],
+        "lex_status": "OPTIMAL",
+        "rank": 268631746692,
+        "rank_lower_bound": 268631746692
+      },
+      "allocator_input": {
+        "path": "generated/ea1615/inputs/EN0-allocation.json",
+        "bytes": 10247,
+        "sha256": "f5de7135373e5315e08bc543b95bb3eabd85ab2e4cabbbf71025f0712438872b"
+      },
+      "standard_pairs": 449,
+      "greedy_pairs": 455,
+      "proposed_extra_pairs": 13,
+      "relocated": 34,
+      "proved_maximum": 462,
+      "below_threshold_proved": false,
+      "qualifies": true,
+      "used_cuts": [
+        63,
+        83,
+        76,
+        71,
+        112,
+        86,
+        95,
+        94,
+        90
+      ]
+    },
+    "FI1": {
+      "run": {
+        "utc": "2026-11-22T16:08:22.221431+00:00",
+        "elapsed_awake_s": 363.218,
+        "remaining_awake_s": 6836.782,
+        "status": "OPTIMAL",
+        "started_utc": "2026-11-22T16:08:14.756940+00:00",
+        "cap_seconds": 60,
+        "seconds": 7.464,
+        "cpu_seconds": 7.021,
+        "peak_rss_bytes": 125992960,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 228612,
+            "inactive": 685742
+          },
+          "free_plus_inactive_bytes": 14980775936
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/ea1615/outputs/FI1-allocation.json",
+          "bytes": 529,
+          "sha256": "78337a293a66b0db808640b23485e66bb266ad587a792273387e5ddb510e8c14"
+        }
+      },
+      "model": {
+        "status": "OPTIMAL",
+        "coverage_status": "OPTIMAL",
+        "lower_cuts": [
+          62,
+          64,
+          76,
+          64,
+          90,
+          80,
+          76,
+          77,
+          73
+        ],
+        "upper_cuts": [
+          86,
+          88,
+          100,
+          88,
+          114,
+          104,
+          100,
+          101,
+          97
+        ],
+        "guaranteed_pairs": 396,
+        "variable_pairs": 98,
+        "coverage": 461,
+        "coverage_upper_bound": 461,
+        "cuts": [
+          63,
+          87,
+          91,
+          70,
+          92,
+          104,
+          76,
+          101,
+          86
+        ],
+        "lex_status": "OPTIMAL",
+        "rank": 296690609988,
+        "rank_lower_bound": 296690609988
+      },
+      "allocator_input": {
+        "path": "generated/ea1615/inputs/FI1-allocation.json",
+        "bytes": 10229,
+        "sha256": "9692b7a4bb526af9702212e3eb15367661d2df0f8376e4e6ef23597d19031b35"
+      },
+      "standard_pairs": 444,
+      "greedy_pairs": 449,
+      "proposed_extra_pairs": 17,
+      "relocated": 39,
+      "proved_maximum": 461,
+      "below_threshold_proved": false,
+      "qualifies": true,
+      "used_cuts": [
+        63,
+        87,
+        91,
+        70,
+        92,
+        104,
+        76,
+        101,
+        86
+      ]
+    },
+    "FI0": {
+      "run": {
+        "utc": "2026-11-22T16:08:28.601006+00:00",
+        "elapsed_awake_s": 369.598,
+        "remaining_awake_s": 6830.402,
+        "status": "OPTIMAL",
+        "started_utc": "2026-11-22T16:08:22.245516+00:00",
+        "cap_seconds": 60,
+        "seconds": 6.355,
+        "cpu_seconds": 5.889,
+        "peak_rss_bytes": 125599744,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 231275,
+            "inactive": 684530
+          },
+          "free_plus_inactive_bytes": 15004549120
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/ea1615/outputs/FI0-allocation.json",
+          "bytes": 526,
+          "sha256": "e295f29b5b3d118dc82f5158892fbd90a83f3b65e4cfcee367bc9109786958a6"
+        }
+      },
+      "model": {
+        "status": "OPTIMAL",
+        "coverage_status": "OPTIMAL",
+        "lower_cuts": [
+          62,
+          64,
+          76,
+          64,
+          90,
+          80,
+          76,
+          77,
+          73
+        ],
+        "upper_cuts": [
+          86,
+          88,
+          100,
+          88,
+          114,
+          104,
+          100,
+          101,
+          97
+        ],
+        "guaranteed_pairs": 393,
+        "variable_pairs": 94,
+        "coverage": 456,
+        "coverage_upper_bound": 456,
+        "cuts": [
+          62,
+          65,
+          96,
+          85,
+          94,
+          104,
+          91,
+          95,
+          78
+        ],
+        "lex_status": "OPTIMAL",
+        "rank": 11193353580,
+        "rank_lower_bound": 11193353580
+      },
+      "allocator_input": {
+        "path": "generated/ea1615/inputs/FI0-allocation.json",
+        "bytes": 10242,
+        "sha256": "8f3527a3ea3cf9a3ada9a5445d76f4db7607c86e6c14ff532c6ee66d9fdcf025"
+      },
+      "standard_pairs": 443,
+      "greedy_pairs": 445,
+      "proposed_extra_pairs": 13,
+      "relocated": 38,
+      "proved_maximum": 456,
+      "below_threshold_proved": false,
+      "qualifies": true,
+      "used_cuts": [
+        62,
+        65,
+        96,
+        85,
+        94,
+        104,
+        91,
+        95,
+        78
+      ]
+    },
+    "EN1": {
+      "run": {
+        "utc": "2026-11-22T16:08:35.371494+00:00",
+        "elapsed_awake_s": 376.368,
+        "remaining_awake_s": 6823.632,
+        "status": "OPTIMAL",
+        "started_utc": "2026-11-22T16:08:28.624755+00:00",
+        "cap_seconds": 60,
+        "seconds": 6.746,
+        "cpu_seconds": 6.595,
+        "peak_rss_bytes": 126189568,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 220502,
+            "inactive": 691715
+          },
+          "free_plus_inactive_bytes": 14945763328
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/ea1615/outputs/EN1-allocation.json",
+          "bytes": 531,
+          "sha256": "bfc58609c10c0eba794550cd340785f4e2da3904cc76edba76a79950e58b7f8c"
+        }
+      },
+      "model": {
+        "status": "OPTIMAL",
+        "coverage_status": "OPTIMAL",
+        "lower_cuts": [
+          62,
+          64,
+          76,
+          64,
+          90,
+          80,
+          76,
+          77,
+          73
+        ],
+        "upper_cuts": [
+          86,
+          88,
+          100,
+          88,
+          114,
+          104,
+          100,
+          101,
+          97
+        ],
+        "guaranteed_pairs": 397,
+        "variable_pairs": 101,
+        "coverage": 464,
+        "coverage_upper_bound": 464,
+        "cuts": [
+          86,
+          64,
+          97,
+          77,
+          96,
+          104,
+          94,
+          77,
+          75
+        ],
+        "lex_status": "OPTIMAL",
+        "rank": 3667366011252,
+        "rank_lower_bound": 3667366011252
+      },
+      "allocator_input": {
+        "path": "generated/ea1615/inputs/EN1-allocation.json",
+        "bytes": 10228,
+        "sha256": "ba7c99494ff22ae1552b8d360ecb44af105ddccb6d32970341bbf086908af92c"
+      },
+      "standard_pairs": 445,
+      "greedy_pairs": 449,
+      "proposed_extra_pairs": 19,
+      "relocated": 40,
+      "proved_maximum": 464,
+      "below_threshold_proved": false,
+      "qualifies": true,
+      "used_cuts": [
+        86,
+        64,
+        97,
+        77,
+        96,
+        104,
+        94,
+        77,
+        75
+      ]
+    }
+  },
+  "qualifying_roots": [
+    "EN0",
+    "FI1",
+    "FI0",
+    "EN1"
+  ]
+}

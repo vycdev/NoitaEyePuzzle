@@ -1,0 +1,677 @@
+{
+  "utc": "2026-11-22T16:32:47.483908+00:00",
+  "awake_seconds": 1828.475,
+  "remaining_seconds": 5371.525,
+  "status": "GRADED",
+  "cases": {
+    "EN0-standard": {
+      "prefix": {
+        "utc": "2026-11-22T16:12:44.148512+00:00",
+        "elapsed_awake_s": 625.144,
+        "remaining_awake_s": 6574.856,
+        "status": "TIME_CAP",
+        "started_utc": "2026-11-22T16:10:43.954019+00:00",
+        "cap_seconds": 120,
+        "seconds": 120.194,
+        "cpu_seconds": 117.274,
+        "peak_rss_bytes": 2804613120,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 390534,
+            "inactive": 615294
+          },
+          "free_plus_inactive_bytes": 16479485952
+        },
+        "reaped": true,
+        "exit": -9,
+        "output": {
+          "path": "generated/ea1615/outputs/EN0-standard-prefix.json",
+          "bytes": 817,
+          "sha256": "4d3096a71f1f3b5d0a6c80ab54d0efefb0ccf963aac8e9d0f4fa2b055cc7d3a6"
+        },
+        "formula_build_seconds": 23.899183041998185,
+        "independent_replay": null
+      },
+      "retained": null,
+      "ending": {
+        "run": {
+          "utc": "2026-11-22T16:13:29.453701+00:00",
+          "elapsed_awake_s": 670.449,
+          "remaining_awake_s": 6529.551,
+          "status": "TIME_CAP",
+          "started_utc": "2026-11-22T16:12:44.166842+00:00",
+          "cap_seconds": 45,
+          "seconds": 45.287,
+          "cpu_seconds": 44.068,
+          "peak_rss_bytes": 2345926656,
+          "resources": {
+            "disk_free_bytes": 136396800000,
+            "vm_page_bytes": 16384,
+            "vm_pages": {
+              "free": 392071,
+              "inactive": 603916
+            },
+            "free_plus_inactive_bytes": 16318251008
+          },
+          "reaped": true,
+          "exit": -9,
+          "output": {
+            "path": "generated/ea1615/outputs/EN0-standard.json",
+            "bytes": 225,
+            "sha256": "46cfbc9446c8a7f0ed01d8ce1e3758effe5ec65b6851edf3f76e95824654e0ed"
+          }
+        },
+        "raw_status": "RUNNING",
+        "legal_endings": 0,
+        "c1_rule": "abstain",
+        "fixed_key_legal": false,
+        "formula_build_seconds": 23.597887499956414,
+        "first_witness_seconds": null
+      },
+      "grade": {
+        "correct": 0,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "residuals": null,
+        "passed": false,
+        "crib_match": false,
+        "equivalence": {
+          "status": "MISSING_OR_MALFORMED_TEXT"
+        },
+        "independent_replay": null
+      },
+      "disposition": "SILENT_CAP"
+    },
+    "EN0-optimized": {
+      "prefix": {
+        "utc": "2026-11-22T16:15:29.579621+00:00",
+        "elapsed_awake_s": 790.575,
+        "remaining_awake_s": 6409.425,
+        "status": "TIME_CAP",
+        "started_utc": "2026-11-22T16:13:29.473306+00:00",
+        "cap_seconds": 120,
+        "seconds": 120.106,
+        "cpu_seconds": 119.541,
+        "peak_rss_bytes": 2921070592,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 372457,
+            "inactive": 615559
+          },
+          "free_plus_inactive_bytes": 16187654144
+        },
+        "reaped": true,
+        "exit": -9,
+        "output": {
+          "path": "generated/ea1615/outputs/EN0-optimized-prefix.json",
+          "bytes": 816,
+          "sha256": "bed0a508b50904c1f3630c106258447783e3bb8a834e3984d6c16960c579fb6a"
+        },
+        "formula_build_seconds": 23.539988040924072,
+        "independent_replay": null
+      },
+      "retained": null,
+      "ending": {
+        "run": {
+          "utc": "2026-11-22T16:16:14.693902+00:00",
+          "elapsed_awake_s": 835.689,
+          "remaining_awake_s": 6364.311,
+          "status": "TIME_CAP",
+          "started_utc": "2026-11-22T16:15:29.598007+00:00",
+          "cap_seconds": 45,
+          "seconds": 45.096,
+          "cpu_seconds": 44.876,
+          "peak_rss_bytes": 2306015232,
+          "resources": {
+            "disk_free_bytes": 136396800000,
+            "vm_page_bytes": 16384,
+            "vm_pages": {
+              "free": 403227,
+              "inactive": 598098
+            },
+            "free_plus_inactive_bytes": 16405708800
+          },
+          "reaped": true,
+          "exit": -9,
+          "output": {
+            "path": "generated/ea1615/outputs/EN0-optimized.json",
+            "bytes": 225,
+            "sha256": "432236c04ce06c56d6f55bd773f4d89b5f26f7e4ba6027324446d4d1460bae8e"
+          }
+        },
+        "raw_status": "RUNNING",
+        "legal_endings": 0,
+        "c1_rule": "abstain",
+        "fixed_key_legal": false,
+        "formula_build_seconds": 22.496149458922446,
+        "first_witness_seconds": null
+      },
+      "grade": {
+        "correct": 0,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "residuals": null,
+        "passed": false,
+        "crib_match": false,
+        "equivalence": {
+          "status": "MISSING_OR_MALFORMED_TEXT"
+        },
+        "independent_replay": null
+      },
+      "disposition": "SILENT_CAP"
+    },
+    "FI1-optimized": {
+      "prefix": {
+        "utc": "2026-11-22T16:18:14.975419+00:00",
+        "elapsed_awake_s": 955.97,
+        "remaining_awake_s": 6244.03,
+        "status": "TIME_CAP",
+        "started_utc": "2026-11-22T16:16:14.713154+00:00",
+        "cap_seconds": 120,
+        "seconds": 120.262,
+        "cpu_seconds": 119.533,
+        "peak_rss_bytes": 2825076736,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 402348,
+            "inactive": 598096
+          },
+          "free_plus_inactive_bytes": 16391274496
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/ea1615/outputs/FI1-optimized-prefix.json",
+          "bytes": 816,
+          "sha256": "fcbf49c7784f5a2e60b2233d06c1da4eae46955f9b95be75c1b500522462d0c3"
+        },
+        "formula_build_seconds": 23.327727957977913,
+        "independent_replay": null
+      },
+      "retained": null,
+      "ending": {
+        "run": {
+          "utc": "2026-11-22T16:19:00.371756+00:00",
+          "elapsed_awake_s": 1001.366,
+          "remaining_awake_s": 6198.634,
+          "status": "TIME_CAP",
+          "started_utc": "2026-11-22T16:18:14.992727+00:00",
+          "cap_seconds": 45,
+          "seconds": 45.379,
+          "cpu_seconds": 45.151,
+          "peak_rss_bytes": 2305146880,
+          "resources": {
+            "disk_free_bytes": 136396800000,
+            "vm_page_bytes": 16384,
+            "vm_pages": {
+              "free": 371258,
+              "inactive": 615844
+            },
+            "free_plus_inactive_bytes": 16172679168
+          },
+          "reaped": true,
+          "exit": -9,
+          "output": {
+            "path": "generated/ea1615/outputs/FI1-optimized.json",
+            "bytes": 225,
+            "sha256": "b9fd06a1e658e003b44bd78696559b1795d9a1a89ea9d6c712a7b08b09c61e85"
+          }
+        },
+        "raw_status": "RUNNING",
+        "legal_endings": 0,
+        "c1_rule": "abstain",
+        "fixed_key_legal": false,
+        "formula_build_seconds": 22.69315441697836,
+        "first_witness_seconds": null
+      },
+      "grade": {
+        "correct": 0,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "residuals": null,
+        "passed": false,
+        "crib_match": false,
+        "equivalence": {
+          "status": "MISSING_OR_MALFORMED_TEXT"
+        },
+        "independent_replay": null
+      },
+      "disposition": "SILENT_CAP"
+    },
+    "FI1-standard": {
+      "prefix": {
+        "utc": "2026-11-22T16:21:00.573034+00:00",
+        "elapsed_awake_s": 1121.567,
+        "remaining_awake_s": 6078.433,
+        "status": "TIME_CAP",
+        "started_utc": "2026-11-22T16:19:00.390603+00:00",
+        "cap_seconds": 120,
+        "seconds": 120.182,
+        "cpu_seconds": 119.535,
+        "peak_rss_bytes": 2817507328,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 404485,
+            "inactive": 597171
+          },
+          "free_plus_inactive_bytes": 16411131904
+        },
+        "reaped": true,
+        "exit": -9,
+        "output": {
+          "path": "generated/ea1615/outputs/FI1-standard-prefix.json",
+          "bytes": 817,
+          "sha256": "c27d8c2dafcb4ed20455052efaad5a827313c5927654f397525342446d352e57"
+        },
+        "formula_build_seconds": 23.624685000046156,
+        "independent_replay": null
+      },
+      "retained": null,
+      "ending": {
+        "run": {
+          "utc": "2026-11-22T16:21:45.853879+00:00",
+          "elapsed_awake_s": 1166.847,
+          "remaining_awake_s": 6033.153,
+          "status": "TIME_CAP",
+          "started_utc": "2026-11-22T16:21:00.590784+00:00",
+          "cap_seconds": 45,
+          "seconds": 45.263,
+          "cpu_seconds": 45.066,
+          "peak_rss_bytes": 2253062144,
+          "resources": {
+            "disk_free_bytes": 136396800000,
+            "vm_page_bytes": 16384,
+            "vm_pages": {
+              "free": 410839,
+              "inactive": 593508
+            },
+            "free_plus_inactive_bytes": 16455221248
+          },
+          "reaped": true,
+          "exit": -9,
+          "output": {
+            "path": "generated/ea1615/outputs/FI1-standard.json",
+            "bytes": 225,
+            "sha256": "b9fd06a1e658e003b44bd78696559b1795d9a1a89ea9d6c712a7b08b09c61e85"
+          }
+        },
+        "raw_status": "RUNNING",
+        "legal_endings": 0,
+        "c1_rule": "abstain",
+        "fixed_key_legal": false,
+        "formula_build_seconds": 22.641867582919076,
+        "first_witness_seconds": null
+      },
+      "grade": {
+        "correct": 0,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "residuals": null,
+        "passed": false,
+        "crib_match": false,
+        "equivalence": {
+          "status": "MISSING_OR_MALFORMED_TEXT"
+        },
+        "independent_replay": null
+      },
+      "disposition": "SILENT_CAP"
+    },
+    "FI0-standard": {
+      "prefix": {
+        "utc": "2026-11-22T16:23:46.061637+00:00",
+        "elapsed_awake_s": 1287.054,
+        "remaining_awake_s": 5912.946,
+        "status": "TIME_CAP",
+        "started_utc": "2026-11-22T16:21:45.874053+00:00",
+        "cap_seconds": 120,
+        "seconds": 120.187,
+        "cpu_seconds": 119.682,
+        "peak_rss_bytes": 2926985216,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 415460,
+            "inactive": 592138
+          },
+          "free_plus_inactive_bytes": 16508485632
+        },
+        "reaped": true,
+        "exit": -9,
+        "output": {
+          "path": "generated/ea1615/outputs/FI0-standard-prefix.json",
+          "bytes": 816,
+          "sha256": "21a5b5ee4c8e20645639e04082c45eb612ff0e27d2624b03c823d04ba4e20f6f"
+        },
+        "formula_build_seconds": 23.530988416052423,
+        "independent_replay": null
+      },
+      "retained": null,
+      "ending": {
+        "run": {
+          "utc": "2026-11-22T16:24:31.264826+00:00",
+          "elapsed_awake_s": 1332.257,
+          "remaining_awake_s": 5867.743,
+          "status": "TIME_CAP",
+          "started_utc": "2026-11-22T16:23:46.081258+00:00",
+          "cap_seconds": 45,
+          "seconds": 45.183,
+          "cpu_seconds": 44.453,
+          "peak_rss_bytes": 2209202176,
+          "resources": {
+            "disk_free_bytes": 136396800000,
+            "vm_page_bytes": 16384,
+            "vm_pages": {
+              "free": 415658,
+              "inactive": 592659
+            },
+            "free_plus_inactive_bytes": 16520265728
+          },
+          "reaped": true,
+          "exit": 0,
+          "output": {
+            "path": "generated/ea1615/outputs/FI0-standard.json",
+            "bytes": 228,
+            "sha256": "47a8a7ea06bdd42a2885e1eed800657c35e7a8d419c2957ff8213c2db3f8f8b2"
+          }
+        },
+        "raw_status": "TIME_CAP",
+        "legal_endings": 0,
+        "c1_rule": "abstain",
+        "fixed_key_legal": false,
+        "formula_build_seconds": 22.65068550000433,
+        "first_witness_seconds": null
+      },
+      "grade": {
+        "correct": 0,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "residuals": null,
+        "passed": false,
+        "crib_match": false,
+        "equivalence": {
+          "status": "MISSING_OR_MALFORMED_TEXT"
+        },
+        "independent_replay": null
+      },
+      "disposition": "SILENT_CAP"
+    },
+    "FI0-optimized": {
+      "prefix": {
+        "utc": "2026-11-22T16:26:31.383380+00:00",
+        "elapsed_awake_s": 1452.376,
+        "remaining_awake_s": 5747.624,
+        "status": "TIME_CAP",
+        "started_utc": "2026-11-22T16:24:31.286965+00:00",
+        "cap_seconds": 120,
+        "seconds": 120.097,
+        "cpu_seconds": 119.242,
+        "peak_rss_bytes": 2768863232,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 400677,
+            "inactive": 601406
+          },
+          "free_plus_inactive_bytes": 16418127872
+        },
+        "reaped": true,
+        "exit": -9,
+        "output": {
+          "path": "generated/ea1615/outputs/FI0-optimized-prefix.json",
+          "bytes": 816,
+          "sha256": "7b4ceb21b741c647f5b244c0d8128accb38d236797cdb2b15f0f1c4ac5b31c94"
+        },
+        "formula_build_seconds": 23.01806362508796,
+        "independent_replay": null
+      },
+      "retained": null,
+      "ending": {
+        "run": {
+          "utc": "2026-11-22T16:27:16.497636+00:00",
+          "elapsed_awake_s": 1497.49,
+          "remaining_awake_s": 5702.51,
+          "status": "TIME_CAP",
+          "started_utc": "2026-11-22T16:26:31.399460+00:00",
+          "cap_seconds": 45,
+          "seconds": 45.098,
+          "cpu_seconds": 44.885,
+          "peak_rss_bytes": 2259976192,
+          "resources": {
+            "disk_free_bytes": 136396800000,
+            "vm_page_bytes": 16384,
+            "vm_pages": {
+              "free": 404324,
+              "inactive": 597195
+            },
+            "free_plus_inactive_bytes": 16408887296
+          },
+          "reaped": true,
+          "exit": -9,
+          "output": {
+            "path": "generated/ea1615/outputs/FI0-optimized.json",
+            "bytes": 225,
+            "sha256": "7994c0ab374d0062d3734df4a5ceff6161ece4b73ec2f639b910aeb07cb86b0d"
+          }
+        },
+        "raw_status": "RUNNING",
+        "legal_endings": 0,
+        "c1_rule": "abstain",
+        "fixed_key_legal": false,
+        "formula_build_seconds": 22.62121887493413,
+        "first_witness_seconds": null
+      },
+      "grade": {
+        "correct": 0,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "residuals": null,
+        "passed": false,
+        "crib_match": false,
+        "equivalence": {
+          "status": "MISSING_OR_MALFORMED_TEXT"
+        },
+        "independent_replay": null
+      },
+      "disposition": "SILENT_CAP"
+    },
+    "EN1-optimized": {
+      "prefix": {
+        "utc": "2026-11-22T16:29:16.843426+00:00",
+        "elapsed_awake_s": 1617.836,
+        "remaining_awake_s": 5582.164,
+        "status": "TIME_CAP",
+        "started_utc": "2026-11-22T16:27:16.518753+00:00",
+        "cap_seconds": 120,
+        "seconds": 120.324,
+        "cpu_seconds": 119.849,
+        "peak_rss_bytes": 2843688960,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 405960,
+            "inactive": 596550
+          },
+          "free_plus_inactive_bytes": 16425123840
+        },
+        "reaped": true,
+        "exit": -9,
+        "output": {
+          "path": "generated/ea1615/outputs/EN1-optimized-prefix.json",
+          "bytes": 815,
+          "sha256": "2a1046fcdb1d21d5f8ad65d377cebbd87840808822501a3118967361b582976f"
+        },
+        "formula_build_seconds": 23.51994804199785,
+        "independent_replay": null
+      },
+      "retained": null,
+      "ending": {
+        "run": {
+          "utc": "2026-11-22T16:30:02.013384+00:00",
+          "elapsed_awake_s": 1663.005,
+          "remaining_awake_s": 5536.995,
+          "status": "TIME_CAP",
+          "started_utc": "2026-11-22T16:29:16.860533+00:00",
+          "cap_seconds": 45,
+          "seconds": 45.152,
+          "cpu_seconds": 44.938,
+          "peak_rss_bytes": 2273034240,
+          "resources": {
+            "disk_free_bytes": 136396800000,
+            "vm_page_bytes": 16384,
+            "vm_pages": {
+              "free": 407533,
+              "inactive": 595880
+            },
+            "free_plus_inactive_bytes": 16439918592
+          },
+          "reaped": true,
+          "exit": -9,
+          "output": {
+            "path": "generated/ea1615/outputs/EN1-optimized.json",
+            "bytes": 225,
+            "sha256": "f3ec7ebbf174d99d59306eb3ddacaba7633c66fd58a15e36cba112b60cc36410"
+          }
+        },
+        "raw_status": "RUNNING",
+        "legal_endings": 0,
+        "c1_rule": "abstain",
+        "fixed_key_legal": false,
+        "formula_build_seconds": 22.896726417005993,
+        "first_witness_seconds": null
+      },
+      "grade": {
+        "correct": 0,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "residuals": null,
+        "passed": false,
+        "crib_match": false,
+        "equivalence": {
+          "status": "MISSING_OR_MALFORMED_TEXT"
+        },
+        "independent_replay": null
+      },
+      "disposition": "SILENT_CAP"
+    },
+    "EN1-standard": {
+      "prefix": {
+        "utc": "2026-11-22T16:32:02.146678+00:00",
+        "elapsed_awake_s": 1783.138,
+        "remaining_awake_s": 5416.862,
+        "status": "TIME_CAP",
+        "started_utc": "2026-11-22T16:30:02.032423+00:00",
+        "cap_seconds": 120,
+        "seconds": 120.113,
+        "cpu_seconds": 119.595,
+        "peak_rss_bytes": 2710470656,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 404351,
+            "inactive": 596450
+          },
+          "free_plus_inactive_bytes": 16397123584
+        },
+        "reaped": true,
+        "exit": -9,
+        "output": {
+          "path": "generated/ea1615/outputs/EN1-standard-prefix.json",
+          "bytes": 816,
+          "sha256": "aa3999973fbc7d51f647b9825dad7c6c96932014ffea4b524b56ad883a4556f6"
+        },
+        "formula_build_seconds": 23.305490625090897,
+        "independent_replay": null
+      },
+      "retained": null,
+      "ending": {
+        "run": {
+          "utc": "2026-11-22T16:32:47.399830+00:00",
+          "elapsed_awake_s": 1828.391,
+          "remaining_awake_s": 5371.609,
+          "status": "TIME_CAP",
+          "started_utc": "2026-11-22T16:32:02.161251+00:00",
+          "cap_seconds": 45,
+          "seconds": 45.238,
+          "cpu_seconds": 44.734,
+          "peak_rss_bytes": 2259615744,
+          "resources": {
+            "disk_free_bytes": 136396800000,
+            "vm_page_bytes": 16384,
+            "vm_pages": {
+              "free": 391375,
+              "inactive": 604787
+            },
+            "free_plus_inactive_bytes": 16321118208
+          },
+          "reaped": true,
+          "exit": -9,
+          "output": {
+            "path": "generated/ea1615/outputs/EN1-standard.json",
+            "bytes": 225,
+            "sha256": "46cfbc9446c8a7f0ed01d8ce1e3758effe5ec65b6851edf3f76e95824654e0ed"
+          }
+        },
+        "raw_status": "RUNNING",
+        "legal_endings": 0,
+        "c1_rule": "abstain",
+        "fixed_key_legal": false,
+        "formula_build_seconds": 22.44479645800311,
+        "first_witness_seconds": null
+      },
+      "grade": {
+        "correct": 0,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "residuals": null,
+        "passed": false,
+        "crib_match": false,
+        "equivalence": {
+          "status": "MISSING_OR_MALFORMED_TEXT"
+        },
+        "independent_replay": null
+      },
+      "disposition": "SILENT_CAP"
+    }
+  },
+  "gains": [],
+  "losses": [],
+  "unresolved_both_capped": [
+    "EN0",
+    "FI1",
+    "FI0",
+    "EN1"
+  ],
+  "unchanged": [],
+  "qualifying": {
+    "standard": 0,
+    "optimized": 0
+  }
+}
