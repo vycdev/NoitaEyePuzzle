@@ -1,0 +1,95 @@
+{
+  "utc": "2026-11-22T01:08:41.424405+00:00",
+  "elapsed_awake_seconds": 154.44686637504492,
+  "remaining_awake_seconds": 10645.553133624955,
+  "status": "STAGE0-FAIL",
+  "generator": {
+    "path": "results/w4gatepack_1581_20261122/GENERATOR.json",
+    "bytes": 5579,
+    "sha256": "9da9e25cf58a6df2929ea72d9b16c191c1e20c1cb3c01c408e8ffc19aaa0eada"
+  },
+  "worker": {
+    "path": "scripts/fm1577_worker.py",
+    "bytes": 3988,
+    "sha256": "197f23d8cdb2e040886c7342c8f2cdb8f2a830f545ad7f5e56a402f0d17eb164"
+  },
+  "open_input": {
+    "path": "generated/gp1581/runs/W4-29-ENdev-floor.input.json",
+    "bytes": 20403,
+    "sha256": "ac2aa68019d8e1a94221d1579ec57840dbb4df3a65102827d2e3950cd25de8ec"
+  },
+  "existing_certificate": {
+    "messages": 9,
+    "letters": 1027,
+    "observed_entries": 735,
+    "agreed_entries": 735,
+    "reset_slots_equal": 29
+  },
+  "open_key_rebuild": {
+    "byte_identical": true,
+    "opening_pairs": 36,
+    "rebuilt": {
+      "path": "generated/ws1582/open-en-rebuilt.json",
+      "bytes": 14112,
+      "sha256": "ddf2f070b97732d55dc46e9634619b22113901cc870c92f43b587c38383ca430"
+    },
+    "nominal_windows": 18,
+    "copied_cells": 501,
+    "edited_comparisons": 14,
+    "relabelled_runs": 31,
+    "fixed_background_edges": 126
+  },
+  "recorded_seed_rebuild": {
+    "status": "BLOCKED",
+    "sealed_master_manifest_entry": {
+      "path": "generated/gp1581/sealed/entropy.bin",
+      "bytes": 32,
+      "sha256": "bb504f4ccc34cbcc9a48b106caa37954975f80c4c54f3f5fc0b7f2ebb5597318"
+    },
+    "reason": "The manifest pins the shared master in the prohibited sealed directory. The open answer gives draw indices and provenance but no development seed. The public source-selection seed only selects books."
+  },
+  "worker_replay": {
+    "status": "SAT",
+    "launch_utc": "2026-11-22T01:07:50.560528+00:00",
+    "finish_utc": "2026-11-22T01:08:41.414361+00:00",
+    "cap_seconds": 796.4169253340224,
+    "elapsed_awake_seconds": 50.853694499935955,
+    "cpu_seconds": 44.496974,
+    "exit_code": 0,
+    "reaped": true,
+    "peak_rss_bytes": 3480829952,
+    "launch_resources": {
+      "disk_free_bytes": 113049600000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 292307,
+        "inactive": 739478
+      },
+      "free_plus_inactive_bytes": 16904765440
+    },
+    "build_and_root_seconds": 13.897395625011995,
+    "first_certificate_seconds": 50.26487299997825,
+    "initial_cnf": {
+      "variables": 247977,
+      "clauses": 7879394,
+      "literals": 23190206
+    },
+    "output": {
+      "path": "generated/ws1582/open-en-replay.json",
+      "bytes": 23588,
+      "sha256": "6b4378be9bed5c1907654e36b9f0742a7fbc3ec097aa1ab8272212216ef1de6e"
+    },
+    "log": {
+      "path": "generated/ws1582/open-en-replay.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "new_certificate": {
+    "messages": 9,
+    "letters": 1027,
+    "observed_entries": 735,
+    "agreed_entries": 735,
+    "reset_slots_equal": 29
+  }
+}
