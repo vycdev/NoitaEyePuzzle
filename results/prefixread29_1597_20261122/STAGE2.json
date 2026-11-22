@@ -1,0 +1,83 @@
+{
+  "utc": "2026-11-22T08:16:48.977030+00:00",
+  "awake_seconds": 1666.8017398749944,
+  "remaining_seconds": 9133.19775429205,
+  "status": "PREFIX-WIDE",
+  "fi0": "PREFIX-WIDE",
+  "shuffle": "UNSAT_ROOT",
+  "random": "PREFIX-TIME",
+  "random_regeneration": {
+    "packet": {
+      "path": "generated/pr1597/random-fi0.json",
+      "bytes": 20194,
+      "sha256": "4c90873be0f601ec89d7106f69f7a8b15e25992f07e41e3a05f8bb7f93ae4031"
+    },
+    "truth": {
+      "path": "generated/pr1597/random-fi0-key.json",
+      "bytes": 18417,
+      "sha256": "c2ac7e6830f713e4c11abc0b2177ac0e63dfdde7917916612f86e2c0f9f85574"
+    },
+    "seed": 1597007
+  },
+  "random_supplied_control": {
+    "tag": "truth-random-fi0",
+    "status": "PASS",
+    "budget_seconds": 300,
+    "child_awake_seconds": 13.350137874949723,
+    "child_cpu_seconds": 12.774611,
+    "peak_rss_bytes": 396263424,
+    "launch_utc": "2026-11-22T08:16:35.625026+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_disk_bytes": 140492800000,
+    "free_plus_inactive_bytes": 16494985216,
+    "packet": {
+      "path": "generated/pr1597/random-fi0.json",
+      "bytes": 20194,
+      "sha256": "4c90873be0f601ec89d7106f69f7a8b15e25992f07e41e3a05f8bb7f93ae4031"
+    },
+    "worker": {
+      "status": "PASS",
+      "checked_through": 136,
+      "total_prefixes": 136,
+      "anchor": 0,
+      "sat": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 7020,
+        "propagations": 18994290
+      },
+      "awake_seconds": 12.905208999989554,
+      "cpu_seconds": 12.707326,
+      "peak_rss_bytes": 396263424
+    }
+  },
+  "random_curve_comparison": [
+    {
+      "k": 3,
+      "fi0": [
+        19656,
+        19656
+      ],
+      "random": [
+        0,
+        19656
+      ],
+      "comparison": "UNRESOLVED"
+    },
+    {
+      "k": 4,
+      "fi0": [
+        2527200,
+        11793600
+      ],
+      "random": [
+        0,
+        11793600
+      ],
+      "comparison": "UNRESOLVED"
+    }
+  ],
+  "fi0_second_map": "UNRUN",
+  "first_certificate": null
+}

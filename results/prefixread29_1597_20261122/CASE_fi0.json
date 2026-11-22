@@ -1,0 +1,141 @@
+{
+  "tag": "fi0",
+  "status": "PREFIX-WIDE",
+  "budget_seconds": 1800,
+  "child_awake_seconds": 122.33347491698805,
+  "child_cpu_seconds": 100.94881699999999,
+  "peak_rss_bytes": 541720576,
+  "launch_utc": "2026-11-22T07:57:43.752188+00:00",
+  "exit_code": 0,
+  "reaped": true,
+  "free_disk_bytes": 140492800000,
+  "free_plus_inactive_bytes": 16758980608,
+  "packet": {
+    "path": "generated/fr1587/packets/free-fi0.json",
+    "bytes": 20229,
+    "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+  },
+  "worker": {
+    "status": "PREFIX-WIDE",
+    "curve": [
+      {
+        "k": 3,
+        "letters": [
+          7,
+          0,
+          8,
+          13
+        ],
+        "letters_covered": 4,
+        "universe": 19656,
+        "full_extensions_per_partial": 7755605021665492992000000,
+        "core_letters": [
+          7,
+          0
+        ],
+        "factored_letters": [
+          8,
+          13
+        ],
+        "stripped_leaf_states": 2,
+        "extension_multiplier": 702,
+        "exact": true,
+        "core_status": "EXACT",
+        "core_maps_seen": 28,
+        "clauses": 38580,
+        "lower": 19656,
+        "upper": 19656,
+        "awake_seconds": 0.12590624997392297,
+        "cpu_seconds": 0.11464099999999999,
+        "conflicts": 483,
+        "peak_rss_bytes": 65650688,
+        "minimum_excluded_fraction": 0.0,
+        "maximum_excluded_fraction": 0.0
+      },
+      {
+        "k": 4,
+        "letters": [
+          7,
+          0,
+          8,
+          13,
+          18,
+          26
+        ],
+        "letters_covered": 6,
+        "universe": 11793600,
+        "full_extensions_per_partial": 12926008369442488320000,
+        "core_letters": [
+          7,
+          0
+        ],
+        "factored_letters": [
+          8,
+          13,
+          18,
+          26
+        ],
+        "stripped_leaf_states": 4,
+        "extension_multiplier": 421200,
+        "exact": false,
+        "core_status": "TIME",
+        "core_maps_seen": 6,
+        "clauses": 63384,
+        "groups": [
+          {
+            "letters": [
+              7,
+              0
+            ],
+            "lower": 0,
+            "upper": 28,
+            "exact": false
+          },
+          {
+            "letters": [
+              8,
+              13
+            ],
+            "lower": 0,
+            "upper": 756,
+            "exact": false
+          },
+          {
+            "letters": [
+              18,
+              26
+            ],
+            "lower": 0,
+            "upper": 756,
+            "exact": false
+          }
+        ],
+        "lower": 2527200,
+        "upper": 11793600,
+        "awake_seconds": 115.32950720796362,
+        "cpu_seconds": 95.363176,
+        "conflicts": 1613511,
+        "peak_rss_bytes": 187629568,
+        "minimum_excluded_fraction": 0.0,
+        "maximum_excluded_fraction": 0.7857142857142857
+      }
+    ],
+    "checks": [],
+    "first_divergence": 3,
+    "anchor": 0,
+    "power": {
+      "k": 4,
+      "reason": "over 100,000 witnessed maps"
+    },
+    "prefix_status": "PREFIX-WIDE",
+    "full_root_ok": true,
+    "whole_text_cnf": {
+      "variables": 245291,
+      "clauses": 3376909,
+      "literals": 10170666
+    },
+    "awake_seconds": 121.98898974992335,
+    "cpu_seconds": 100.865371,
+    "peak_rss_bytes": 541720576
+  }
+}
