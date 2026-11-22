@@ -1,0 +1,168 @@
+{
+  "utc": "2026-11-22T23:19:36.636584+00:00",
+  "authority": {
+    "path": "results/onerowending840_1638_20261122/FREEZE.json",
+    "bytes": 7491,
+    "sha256": "290f0aba380db7ae8062cf5946a05b5c9ef625625f4723c4d11a49d4756bd6c9"
+  },
+  "protocol": {
+    "path": "results/cachedrowrepair_1642_20261122/PLAN.md",
+    "bytes": 3514,
+    "sha256": "20857ae4dee1a41348c825187f2f7366a3d8bb7845fc327b995f053c47b21913"
+  },
+  "code": [
+    {
+      "path": "scripts/cr1642_worker.py",
+      "bytes": 7398,
+      "sha256": "5bfe0923b7685c294a6178175206de4e8d32d1aca496bc25730e70dacb775445"
+    },
+    {
+      "path": "scripts/cr1642_run.py",
+      "bytes": 11428,
+      "sha256": "ef7a6778e46d9fbd55594c6400a75b1371aa3b89d83b8827fd696daa5c658422"
+    },
+    {
+      "path": "scripts/cr1642_bench.py",
+      "bytes": 11858,
+      "sha256": "9a64a2fbb482f404d372587202a24c9b2c6cb97a7adbb9bdc12accddfe709164"
+    }
+  ],
+  "build": {
+    "path": "generated/cachedrowrepair1642/sweep.dylib",
+    "bytes": 59432,
+    "sha256": "1e9c5756f04b82803ec0bc50521698c6a478ed3bb0ee34c9542c915511139629"
+  },
+  "benchmark": {
+    "path": "results/cachedrowrepair_1642_20261122/BENCH.json",
+    "bytes": 1730,
+    "sha256": "313ebb6c5731016b56afcc7d771598e73affaac1e95fd53192d240972f9dd2df"
+  },
+  "cuts": [
+    80,
+    83,
+    96,
+    83,
+    111,
+    101,
+    97,
+    97,
+    92
+  ],
+  "sources": {
+    "en": {
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    "fi": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  },
+  "language_assets": [
+    {
+      "path": "generated/sf1593/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "generated/sf1593/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "generated/sf1593/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "generated/sf1593/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    }
+  ],
+  "guards": {
+    "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+    "bytes": 1231,
+    "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+  },
+  "source_seed_attempts": {
+    "en": [
+      1642101,
+      1642111,
+      1642121,
+      1642131,
+      1642141,
+      1642151,
+      1642161,
+      1642171
+    ],
+    "fi": [
+      1642102,
+      1642112,
+      1642122,
+      1642132,
+      1642142,
+      1642152,
+      1642162,
+      1642172
+    ]
+  },
+  "control_seeds": {
+    "en": 1642201,
+    "fi": 1642202,
+    "FI1": 1642203
+  },
+  "generation": {
+    "marker_order": [
+      16,
+      22,
+      23,
+      25,
+      9,
+      5,
+      2,
+      1,
+      6
+    ],
+    "source_limit": 2048,
+    "row_limit": 4096,
+    "shuffle_limit": 2048,
+    "plant_4gram_range": [
+      -2.42,
+      -2.2
+    ],
+    "min_seed_residuals": 18,
+    "weak_bodies_one_based": {
+      "en": 7,
+      "fi": 8
+    }
+  },
+  "inclusive_cap_seconds": 300,
+  "thresholds": {
+    "known": 840,
+    "accurate": 1007
+  },
+  "stages": [
+    "fresh bilingual pilot",
+    "archived FI1 only after bilingual pass"
+  ],
+  "archive_ignored_pins": {
+    "plant": {
+      "path": "generated/rung1624/inputs/FI1.json",
+      "bytes": 20792,
+      "sha256": "eb9d136cd939d36f0573916832bc400166281009810e77d1ca7cf7ae3cacd4cd"
+    },
+    "prefix": {
+      "path": "generated/rung1624/inputs/FI1-prefix.json",
+      "bytes": 16750,
+      "sha256": "b347994c62db756cb583913870dcc4893ff9b66e7f41201e40bbcf4ba8209d14"
+    },
+    "opened_answer": {
+      "path": "generated/fg1605/sealed/W4-29-FI1-floor.answer.json",
+      "bytes": 19447,
+      "sha256": "66a5d49b570bc5c7cc146589ca9506123553cc0f2190c01ae97505dc134d40c6"
+    }
+  }
+}
