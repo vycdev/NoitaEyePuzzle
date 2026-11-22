@@ -1,0 +1,65 @@
+{
+  "id": "s1-29-EN-assumed-renumber",
+  "status": "SAT",
+  "launched": true,
+  "cap_seconds": 150,
+  "launch_utc": "2026-11-22T01:57:09.005656+00:00",
+  "finish_utc": "2026-11-22T01:57:49.733376+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 113049600000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 249732,
+      "inactive": 762410
+    },
+    "free_plus_inactive_bytes": 16582934528
+  },
+  "elapsed_awake_seconds": 40.727599334088154,
+  "waited_seconds": 0.007948582991957664,
+  "cpu_seconds": 32.696478,
+  "peak_rss_bytes": 2526445568,
+  "sampled_rss_bytes": 2526445568,
+  "kernel_rss_bytes": 2526445568,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "SAT",
+  "initial_cnf": {
+    "variables": 247977,
+    "clauses": 7879394,
+    "literals": 23190206
+  },
+  "build_and_root_seconds": 27.56409233401064,
+  "first_certificate_seconds": 40.00610125006642,
+  "output": {
+    "path": "generated/wt1586/runs/s1-29-EN-assumed-renumber.json",
+    "bytes": 22654,
+    "sha256": "415ce2cb18fa7205a5b63ef37f89b15dfe2a10ede6791c03ec8e91096ae297ac"
+  },
+  "log": {
+    "path": "generated/wt1586/runs/s1-29-EN-assumed-renumber.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "decisions": 59716,
+  "decision_snapshot_seconds": 40.006107542081736,
+  "refinement_rounds": null,
+  "decision_count_lower_bound": false,
+  "cards": 29,
+  "language": "EN",
+  "role": "assumed",
+  "variant": "renumber",
+  "input": {
+    "path": "generated/gp1581/runs/W4-29-ENdev-floor.input.json",
+    "bytes": 20403,
+    "sha256": "ac2aa68019d8e1a94221d1579ec57840dbb4df3a65102827d2e3950cd25de8ec"
+  },
+  "grade": {
+    "messages": 9,
+    "letters": 1027,
+    "observed_entries": 735,
+    "agreed_entries": 735,
+    "reset_slots_equal": 29,
+    "passed": true
+  }
+}

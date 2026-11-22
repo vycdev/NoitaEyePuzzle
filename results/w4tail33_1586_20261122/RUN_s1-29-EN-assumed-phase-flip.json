@@ -1,0 +1,65 @@
+{
+  "id": "s1-29-EN-assumed-phase-flip",
+  "status": "SAT",
+  "launched": true,
+  "cap_seconds": 150,
+  "launch_utc": "2026-11-22T01:59:04.977533+00:00",
+  "finish_utc": "2026-11-22T01:59:27.840609+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 112640000000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 146566,
+      "inactive": 801174
+    },
+    "free_plus_inactive_bytes": 15527772160
+  },
+  "elapsed_awake_seconds": 22.862992375041358,
+  "waited_seconds": 0.008617290994152427,
+  "cpu_seconds": 18.894843,
+  "peak_rss_bytes": 2042920960,
+  "sampled_rss_bytes": 2041085952,
+  "kernel_rss_bytes": 2042920960,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "SAT",
+  "initial_cnf": {
+    "variables": 247977,
+    "clauses": 7879394,
+    "literals": 23190206
+  },
+  "build_and_root_seconds": 14.9270467919996,
+  "first_certificate_seconds": 22.371515959035605,
+  "output": {
+    "path": "generated/wt1586/runs/s1-29-EN-assumed-phase-flip.json",
+    "bytes": 22656,
+    "sha256": "661428569f574fedfb91daa41a7d4b98bd58b6f8f9e9ffe0bba64a7082963964"
+  },
+  "log": {
+    "path": "generated/wt1586/runs/s1-29-EN-assumed-phase-flip.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "decisions": 62557,
+  "decision_snapshot_seconds": 22.371521500055678,
+  "refinement_rounds": null,
+  "decision_count_lower_bound": false,
+  "cards": 29,
+  "language": "EN",
+  "role": "assumed",
+  "variant": "phase-flip",
+  "input": {
+    "path": "generated/gp1581/runs/W4-29-ENdev-floor.input.json",
+    "bytes": 20403,
+    "sha256": "ac2aa68019d8e1a94221d1579ec57840dbb4df3a65102827d2e3950cd25de8ec"
+  },
+  "grade": {
+    "messages": 9,
+    "letters": 1027,
+    "observed_entries": 735,
+    "agreed_entries": 735,
+    "reset_slots_equal": 29,
+    "passed": true
+  }
+}
