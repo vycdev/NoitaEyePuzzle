@@ -1,3 +1,29 @@
+## Daily summary — November 22, 2026, step 1583
+
+We tested whether solving the known openings first helps recover the missing endings of practice messages.
+The English pilot recovered 125 of the 128 missing letters.
+One Finnish practice case recovered all 128 missing letters and reproduced all nine messages.
+The solver ruled out one of four shuffled versions, and the other three ran out of time.
+A second answer for the other English case changed 45 missing letters and still reproduced all nine messages.
+
+## Step 1583 · CRIBFIRST29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1583-EXACT | Certify a key on each known prefix, then use and relax its entries on the full practice packet. Compare to brute force and the plain full formula. | PASS on 63 toys, 41 solvable and 22 impossible. 84 cores removed 182 assumptions. |
+| 1583-CRIBFIRST29 | Use the two phases to recover the tails of 29-card W4 practice messages under frozen budgets and matched shuffles. | CRIB-UNDERDETERMINED. Development Finnish scored 128/128 at 899 supplied letters. Development English had two legal tails differing at 45 locations. One shuffled control was proved impossible and three capped. UNCLEAR for the Eye puzzle. [Report](CRIBFIRST29_20261122.md) |
+
+| Law | Cards | Geometry and readers | Case | Known | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| W4 | 29 | Nine-message Eye geometry, floor, untied | 1577 English | 899 | SAT, 125/128 (97.66%) hidden | 900 / 1,800 awake s, 4 GiB |
+| W4 | 29 | Nine-message Eye geometry, floor, untied | Development English | 899 | SAT, 93/128 (72.66%) hidden | 900 / 1,800 awake s, 4 GiB |
+| W4 | 29 | Nine-message Eye geometry, floor, untied | Development Finnish | 899 | CRIB-READS-899, 128/128 (100.00%) hidden | 900 / 1,800 awake s, 4 GiB |
+| W4 | 29 | Nine-message Eye geometry, floor, untied | 1577 Finnish | 899 | CRIB-PREFIX-WALL | 900 / 1,800 awake s, 4 GiB |
+| W4 | 29 | Nine-message Eye geometry, floor, untied | 1577 English shuffle | 899 | CRIB-COMPLETION-WALL | 900 total awake s, 4 GiB |
+| W4 | 29 | Nine-message Eye geometry, floor, untied | Development English shuffle | 899 | UNSAT | 900 total awake s, 4 GiB |
+| W4 | 29 | Nine-message Eye geometry, floor, untied | Development Finnish shuffle | 899 | CRIB-COMPLETION-WALL | 900 total awake s, 4 GiB |
+| W4 | 29 | Nine-message Eye geometry, floor, untied | 1577 Finnish shuffle | 899 | CRIB-PREFIX-WALL | 900 total awake s, 4 GiB |
+
 ## Daily summary — November 22, 2026, step 1579
 
 We tested whether leaving out some card-copy rules would let the practice solver handle missing letters within its memory limit.
@@ -33361,3 +33387,81 @@ The 29-card W4 practice pack is sealed with four roots and four shuffles for eac
 | 2026-11-22 / Tier 1 / 1581-grader | Freeze six nested masks and check legal alternative-text grading | PASS. Exact step 1574 cut at 899. The five-card brute-force oracle tested 693,120 keys and agreed on all 64 texts, including an impossible single-letter residual. | results/w4gatepack_1581_20261122/STAGE2.json |
 | 2026-11-22 / Tier 1 / 1581-pilot | Run the pinned eager W4 worker on the two open whole-text cases | PACK-READY. English 56.40 s and Finnish 124.37 s, both 1,027/1,027 and 9/9. Shuffles UNSAT in 22.61 s and 22.32 s. Zero owner-gate credit. | results/w4gatepack_1581_20261122/STAGE3.json |
 | 2026-11-22 / Tier 1 / 1581-83 | Extend the same source roots to 83-card W4 floor readers | PASS. Four sealed plants and four controls, 4,108 round-tripped letters, zero adjacent repeats. Mechanical checks only. | results/w4gatepack_1581_20261122/STAGE4.json |
+
+<!-- Folded step1580_IDEAS_ROWS.md; sha256 1de659fff4a7b9fa4885fe9898a8e4a5eae8edfe907b521d03ef37298e4a3da3 -->
+
+## Step 1580 · W4READERS29
+
+All 82 reader layouts were legal under the four-card shuffle rule, and the refuter kept the true layout on all four practice plants, narrowing one to a single candidate. The supplied-layout pilot ran out of time, so the experiment ended after the layout scans without recovering a key or new readable text.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1580-EXACT | A W4 refuter can reject reader layouts soundly. Compare with brute-force moves and reset names and with complete SAT key enumeration on 5-, 6- and 7-card practice puzzles. | Exact agreement on 42 keys across 12 layout trials and 1,120,665 candidate row pairs. The refuter kept all eight feasible layouts, and three toys had multiple feasible layouts. |
+| 1580-W4READERS29 | With full practice text and reader sites withheld, scan all 82 F layouts and test the surviving layouts with the frozen W4 solver if the supplied-layout pilot certifies. | W4F-SLOW, UNCLEAR for key recovery. The EN0 supplied-layout pilot timed out at 900 s and 3.84 GiB. The 328 refuter checks kept 28, 14, 1 and 24 layouts for EN0, EN1, FI0 and FI1. All four true layouts survived. [Report](W4READERS29_20261122.md) |
+| 1580-W4-SUFFIX | Run a matched ciphertext shuffle and withhold the final sixteenth of an eligible English plant. | Both runs were skipped under the frozen pilot rule. The matched shuffle and fixed split of 963 known and 64 hidden letters were saved. |
+
+| Law | Cards | Readers and geometry | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| W4 | 29 | Supplied EN0 layout, nine-message Eye geometry | 1,027 | Time cap, zero certificates | 900 awake s, 4 GiB |
+| W4 | 29 | F readers withheld, nine-message Eye geometry | 1,027 | All four true layouts retained, one sole survivor. Withheld key searches skipped | 35 awake s per probe. Planned 1,800 awake s per layout and 3,600 CPU s per plant |
+| W4 | 29 | F readers withheld, nine-message Eye geometry | 963 | Hidden-letter rung skipped after pilot failure | 1,800 awake s, 5 GiB planned |
+
+<!-- Folded step1582_IDEAS_ROWS.md; sha256 943f1b271898cae4c31780259fa8cffe11a292029b644f46fb67f54b763b165f -->
+
+# Step 1582 · W4SCALE · Tier 1
+
+The unchanged 29-card solver reproduced all nine supplied English practice messages in 50.26 seconds. Scaling stopped at the precheck because the only recorded master seed is inside the sealed gate directory.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1582-W4-PIN | The open 29-card English case is reproducible from its original seed and certificate. Replay the committed eager worker and check packet bytes. | STAGE0-FAIL. Certified 9/9 messages and 735/735 emission-relevant move entries in 50.26 s using 44.50 CPU s and 3.24 GiB peak. Packet bytes matched from the open key. Seed rebuild blocked by the sealed master. |
+| 1582-W4-SCALE | Larger whole-text W4 practice formulas may fit the memory limit and grow comparably to L1249. Measure formula size and run the ordered ladder with matched controls. | UNCLEAR. The Stage 0 stop rule left 33–83 cards unmeasured and the long job unstaged. [Report](W4SCALE_20261122.md) |
+
+<!-- Folded step1584_IDEAS_ROWS.md; sha256 733eafda611a13648e619400468dd6a3aadcee491b40890dac3c800b8bc68de5 -->
+
+# Step 1584 · W4SCALE2 · Tier 1
+
+The 33-card English puzzle search used its full 900-second budget without finding a key that replayed the supplied text. The eager formula passed the supplied-key checks through 43 cards, and a six-pair follow-up job is staged for after FULLTEXTLONG.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1584-W4-PIN | The pinned English certificate and packet can be reproduced using the open key, and the generator can use a new open master. | PASS. English replay 9/9 messages, 735/735 emission-relevant entries, 53.54 s and 46.24 CPU s. The 14,112-byte packet and ten fresh plant/shuffle pairs rebuilt byte for byte. |
+| 1584-W4-SIZE | Eager whole-text W4 formulas may fit the 6 GiB ceiling as cards approach 83. Count both languages and check keys when projected memory permits. | UNCLEAR beyond 43. All eight checks through 43 passed. Load RSS reached 2.70 GiB and keyed peak reached 5.54 GiB. At 57 and 83 the launch estimates were 6.18–6.19 and 15.05 GiB. |
+| 1584-W4-SCALE | Whole-text search at 33 and 37 cards may grow comparably to L1249. Run the frozen ladder and pair each certificate with a shuffle. | W4-STEEP, UNCLEAR for the puzzle. English 33 capped at 900 s using 698.62 CPU s and 4.25 GiB, with zero certificates. Larger searches and shuffles stayed closed. A 27.5-hour job package is staged. [Report](W4SCALE2_20261122.md) |
+
+<!-- Folded step1585_IDEAS_ROWS.md; sha256 837c12a7c358697a01a5a620a59ec4256869add6f035574ce10627638258cf49 -->
+
+## Step 1585 · W4LAYOUT29
+
+Both English practice packets solved with floor readers while their original reader layouts hit the 900-second limit. Relabelling the original layouts recovered three of four practice keys, including the Finnish case whose hidden layout the refuter had singled out, and the shuffle control produced no key.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1585-TWINS | Change only the reader layout on the EN0 and EN1 practices and compare against the original layouts at 900 s. | LAYOUT-CAUSE on these draws. True layouts capped at 900 s each and floor twins certified in 840.76 and 319.10 s. Both twins replayed all nine messages and matched every visible planted entry. |
+| 1585-EXACT | Conjugate to floor coordinates with the advance carried along, or add any fresh root move restrictions from the refuter. Compare legal key sets with brute force first. | Both arms matched 42 keys across 12 trials and three fixed-component controls. R1 changed ordered CNF incidence and certified EN0 in 839.24 s with 685/685 visible entries. R2 added zero of 535 already propagated facts. R3 was ineligible. |
+| 1585-PANEL | Use R1 on a sole surviving F layout, two supplied layouts, the matched shuffle, and the first two wrong retained EN1 layouts. | LAYOUT-FIXED on supplied-text practice. FI0 certified in 129.25 s and FI1 in 150.61 s. EN1 capped at 1,800 s. Shuffle root UNSAT in 0.64 s. Two wrong EN1 layouts refuted in 35.31 and 35.17 s. No new plaintext or recovery-gate credit. [Report](W4LAYOUT29_20261122.md) |
+
+| Law | Cards | Readers and geometry | Known letters | Solver arm | Result | Awake budget |
+| --- | ---: | --- | ---: | --- | --- | --- |
+| W4 | 29 | Eye geometry, F supplied, EN0 and EN1 | 1,027 | E+P | Both time caps | 900 s each |
+| W4 | 29 | Eye geometry, F floor supplied, English twins | 1,027 | E+P | 2/2 certificates, 840.76 and 319.10 s | 900 s each |
+| W4 | 29 | Eye geometry, F supplied, EN0 | 1,027 | R1 | Certificate at 839.24 s, 685/685 visible moves | 1,800 s |
+| W4 | 29 | Eye geometry, F supplied, EN0 | 1,027 | R2 | Void, 535 existing units and zero new | 1,800 s maximum, zero search decisions |
+| W4 | 29 | Eye geometry, F withheld, FI0 | 1,027 | R1 | Sole survivor stride-05, certificate at 129.25 s, 578/578 visible moves | 1,800 s |
+| W4 | 29 | Eye geometry, F supplied, FI1 and EN1 | 1,027 | R1 | FI1 certificate at 150.61 s, 572/572 visible moves. EN1 time cap | 1,800 s each |
+| W4 | 29 | Eye geometry, F supplied, EN0 suffix shuffle | 1,027 | R1 | Root UNSAT in 0.64 s | 900 s |
+| W4 | 29 | Eye geometry, wrong retained F layouts supplied, EN1 | 1,027 | R1 | 2/2 UNSAT in 35.31 and 35.17 s | 600 s each |
+
+<!-- Folded step1586_IDEAS_ROWS.md; sha256 3f86a28ce80be9afbbb75a018cb872829d1f566d7f2176870960fde9a9e1c406 -->
+
+# Step 1586 · W4 exact restarts · 2026-11-22
+
+Seven 29-card restarts reproduced the supplied English practice text, with CPU times from 39.97 to 122.01 seconds. Seven 33-card English attempts used 3,417.96 CPU seconds without a certificate, so the Finnish and 37-card trials did not open.
+
+| Tier 1 hypothesis | Expected observation | Test and result |
+| --- | --- | --- |
+| Exact W4 restarts spread on the same 29-card known-text case | Maximum child CPU at least three times the minimum | UNCLEAR for cipher identification. TAILED at 3.05× across seven certificates; CPU includes formula loading. |
+| A bounded restart portfolio certifies 33-card W4 English | All nine messages replay with every emission-relevant planted move entry | UNCLEAR. TAIL-WALL, zero certificates in seven attempts and 4,195.33 awake seconds. The prior single run capped at 900 seconds. |
+| The same restart menu reaches larger or Finnish W4 plants | A physical certificate under the same law | UNCLEAR. The frozen 33 English prerequisite kept the 33 Finnish and 37 English searches closed. |
+
+[Report](W4TAIL33_20261122.md)

@@ -1,0 +1,73 @@
+{
+  "utc": "2026-11-22T01:27:59.030629+00:00",
+  "awake_seconds": 1057.0266662499635,
+  "remaining_seconds": 9742.973333750037,
+  "status": "SAT",
+  "tag": "1577-en-899",
+  "mode": "completion",
+  "packet": {
+    "path": "generated/cf1583/inputs/1577-en-899.json",
+    "bytes": 20683,
+    "sha256": "8be704e85e69bfeb46c02ffe4b6a5365a3bbf610b1f29a901674e792578cb116"
+  },
+  "prior": {
+    "path": "results/cribfirst29_1583_20261122/CERT_1577-en-899-prefix.json",
+    "bytes": 20745,
+    "sha256": "2d0ae1714073a2d99df2b2dd58fa505d66bd2177ecbeb172dc3e77df94da6394"
+  },
+  "solver": {
+    "mode": "completion",
+    "status": "SAT",
+    "elapsed_seconds": 29.948792916955426,
+    "build_seconds": 12.608358958968893,
+    "initial_cnf": {
+      "variables": 256953,
+      "clauses": 6545575,
+      "literals": 19200984
+    },
+    "current_cnf": {
+      "variables": 328752,
+      "clauses": 7848563,
+      "literals": 22920127
+    },
+    "sat": {
+      "restarts": 55,
+      "conflicts": 618,
+      "decisions": 529497,
+      "propagations": 13252392
+    },
+    "initial_pending": 164,
+    "remaining_pending": 0,
+    "first_candidate_seconds": 19.50735170894768,
+    "peak_rss_bytes": 2027094016,
+    "initial_assumptions": 807,
+    "initial_assumed_entries": 807,
+    "remaining_assumptions": 807,
+    "core_rounds": 0,
+    "assumptions_dropped": 0,
+    "key_entries_dropped": 0,
+    "core_history": [],
+    "refinement_rounds": 6,
+    "refined_edges": 164
+  },
+  "elapsed_awake_seconds": 31.44954845798202,
+  "cpu_seconds": 24.842722,
+  "peak_rss_bytes": 2027241472,
+  "cap_seconds": 1800,
+  "watchdog": null,
+  "exit_code": 0,
+  "started_utc": "2026-11-22T01:27:27.571128+00:00",
+  "finished_utc": "2026-11-22T01:27:59.030132+00:00",
+  "reaped": true,
+  "launch_free_bytes": 113049600000,
+  "log": {
+    "path": "generated/cf1583/tmp/1577-en-899-completion.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "certificate": {
+    "path": "results/cribfirst29_1583_20261122/CERT_1577-en-899-completion.json",
+    "bytes": 22224,
+    "sha256": "668a6039984ef4514c44cdb70cfaededb596748af7864755b8839b547869bcf9"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "utc": "2026-11-22T03:18:45.968159+00:00",
+  "awake_seconds": 7703.939925083076,
+  "remaining_seconds": 3096.0600749169243,
+  "status": "TIME_CAP",
+  "law": "W4",
+  "cards": 29,
+  "readers": "floor",
+  "geometry": "nine-message Eye geometry",
+  "ties": "untied",
+  "known": 899,
+  "packet": {
+    "path": "generated/cf1583/inputs/1577-fi-899.json",
+    "bytes": 20651,
+    "sha256": "20ce8c6261a3c00b0dc30641825e463b4b6ebe293c7da8db27c3d15d295a0cd5"
+  },
+  "prefix": {
+    "status": "TIME_CAP",
+    "tag": "1577-fi-899",
+    "mode": "prefix",
+    "packet": {
+      "path": "generated/cf1583/inputs/1577-fi-899-prefix.json",
+      "bytes": 17881,
+      "sha256": "965589fb13654e970b843a826285d6d719c27105c0c1ed9e8dab34bd046e48b2"
+    },
+    "prior": null,
+    "solver": {
+      "mode": "prefix",
+      "status": "TIME_CAP",
+      "elapsed_seconds": 899.037745959009,
+      "build_seconds": 12.23849016695749,
+      "initial_cnf": {
+        "variables": 231139,
+        "clauses": 6809296,
+        "literals": 20006026
+      },
+      "current_cnf": {
+        "variables": 231139,
+        "clauses": 6809296,
+        "literals": 20006026
+      },
+      "sat": {
+        "restarts": 46673,
+        "conflicts": 492903,
+        "decisions": 2586118,
+        "propagations": 1608429078
+      },
+      "initial_pending": 0,
+      "remaining_pending": 0,
+      "first_candidate_seconds": null,
+      "peak_rss_bytes": 3182657536,
+      "initial_assumptions": 0,
+      "initial_assumed_entries": 0,
+      "remaining_assumptions": 0,
+      "core_rounds": 0,
+      "assumptions_dropped": 0,
+      "key_entries_dropped": 0,
+      "core_history": [],
+      "refinement_rounds": 0,
+      "refined_edges": 0
+    },
+    "elapsed_awake_seconds": 900.1887895830441,
+    "cpu_seconds": 726.9742120000001,
+    "peak_rss_bytes": 3182657536,
+    "cap_seconds": 900,
+    "watchdog": "time",
+    "exit_code": -9,
+    "started_utc": "2026-11-22T03:03:45.769133+00:00",
+    "finished_utc": "2026-11-22T03:18:45.964709+00:00",
+    "reaped": true,
+    "launch_free_bytes": 142540800000,
+    "log": {
+      "path": "generated/cf1583/tmp/1577-fi-899-prefix.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "certificate": null
+  },
+  "completion": null,
+  "grade": null,
+  "total_budget_seconds": 2700,
+  "verdict": "CRIB-PREFIX-WALL"
+}

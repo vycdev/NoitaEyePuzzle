@@ -1,0 +1,73 @@
+{
+  "utc": "2026-11-22T02:22:27.642206+00:00",
+  "awake_seconds": 4325.627161915996,
+  "remaining_seconds": 6474.372838084004,
+  "status": "SAT",
+  "tag": "dev-fi-899",
+  "mode": "completion",
+  "packet": {
+    "path": "generated/cf1583/inputs/dev-fi-899.json",
+    "bytes": 20690,
+    "sha256": "cbfb86025bc7c9d448a2c09f0af7563f44c766b61fa1e5d0823a1454546167ba"
+  },
+  "prior": {
+    "path": "results/cribfirst29_1583_20261122/CERT_dev-fi-899-prefix.json",
+    "bytes": 20709,
+    "sha256": "6c7b3a27edf3ca8e30fa0c4b767c345dba880bc9a4a91d2853baf8af6bbb93e7"
+  },
+  "solver": {
+    "mode": "completion",
+    "status": "SAT",
+    "elapsed_seconds": 30.155252250027843,
+    "build_seconds": 12.02602550003212,
+    "initial_cnf": {
+      "variables": 249089,
+      "clauses": 6538981,
+      "literals": 19193611
+    },
+    "current_cnf": {
+      "variables": 320908,
+      "clauses": 7847359,
+      "literals": 22926848
+    },
+    "sat": {
+      "restarts": 50,
+      "conflicts": 548,
+      "decisions": 517503,
+      "propagations": 13908356
+    },
+    "initial_pending": 164,
+    "remaining_pending": 0,
+    "first_candidate_seconds": 19.041997833061032,
+    "peak_rss_bytes": 1937932288,
+    "initial_assumptions": 811,
+    "initial_assumed_entries": 811,
+    "remaining_assumptions": 811,
+    "core_rounds": 0,
+    "assumptions_dropped": 0,
+    "key_entries_dropped": 0,
+    "core_history": [],
+    "refinement_rounds": 6,
+    "refined_edges": 164
+  },
+  "elapsed_awake_seconds": 31.772787209018134,
+  "cpu_seconds": 25.631649999999997,
+  "peak_rss_bytes": 1938112512,
+  "cap_seconds": 1800,
+  "watchdog": null,
+  "exit_code": 0,
+  "started_utc": "2026-11-22T02:21:55.861974+00:00",
+  "finished_utc": "2026-11-22T02:22:27.641722+00:00",
+  "reaped": true,
+  "launch_free_bytes": 112640000000,
+  "log": {
+    "path": "generated/cf1583/tmp/dev-fi-899-completion.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "certificate": {
+    "path": "results/cribfirst29_1583_20261122/CERT_dev-fi-899-completion.json",
+    "bytes": 22191,
+    "sha256": "3fb043407ea0b535c57b153bf6de8271dea339874818e3f3f7654c984ad9f7df"
+  }
+}

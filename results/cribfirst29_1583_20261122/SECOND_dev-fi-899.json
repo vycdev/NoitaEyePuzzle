@@ -1,0 +1,74 @@
+{
+  "utc": "2026-11-22T02:37:27.752307+00:00",
+  "awake_seconds": 5225.734510833048,
+  "remaining_seconds": 5574.265489166952,
+  "status": "TIME_CAP",
+  "run": {
+    "status": "TIME_CAP",
+    "tag": "dev-fi-899",
+    "mode": "second",
+    "packet": {
+      "path": "generated/cf1583/inputs/dev-fi-899.json",
+      "bytes": 20690,
+      "sha256": "cbfb86025bc7c9d448a2c09f0af7563f44c766b61fa1e5d0823a1454546167ba"
+    },
+    "prior": {
+      "path": "results/cribfirst29_1583_20261122/CERT_dev-fi-899-completion.json",
+      "bytes": 22191,
+      "sha256": "3fb043407ea0b535c57b153bf6de8271dea339874818e3f3f7654c984ad9f7df"
+    },
+    "solver": {
+      "mode": "second",
+      "status": "TIME_CAP",
+      "elapsed_seconds": 898.9735323329223,
+      "build_seconds": 12.017498333007097,
+      "initial_cnf": {
+        "variables": 249089,
+        "clauses": 6538982,
+        "literals": 19193739
+      },
+      "current_cnf": {
+        "variables": 249089,
+        "clauses": 6538982,
+        "literals": 19193739
+      },
+      "sat": {
+        "restarts": 40919,
+        "conflicts": 477072,
+        "decisions": 1832085,
+        "propagations": 1531606318
+      },
+      "initial_pending": 164,
+      "remaining_pending": 164,
+      "first_candidate_seconds": null,
+      "peak_rss_bytes": 3301441536,
+      "initial_assumptions": 0,
+      "initial_assumed_entries": 0,
+      "remaining_assumptions": 0,
+      "core_rounds": 0,
+      "assumptions_dropped": 0,
+      "key_entries_dropped": 0,
+      "core_history": [],
+      "refinement_rounds": 0,
+      "refined_edges": 0
+    },
+    "elapsed_awake_seconds": 900.0962122089695,
+    "cpu_seconds": 682.737273,
+    "peak_rss_bytes": 3301441536,
+    "cap_seconds": 900,
+    "watchdog": "time",
+    "exit_code": 0,
+    "started_utc": "2026-11-22T02:22:27.645207+00:00",
+    "finished_utc": "2026-11-22T02:37:27.750884+00:00",
+    "reaped": true,
+    "launch_free_bytes": 112640000000,
+    "log": {
+      "path": "generated/cf1583/tmp/dev-fi-899-second.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "certificate": null
+  },
+  "differences": [],
+  "ciphertext_equivalent": false
+}

@@ -1,0 +1,7992 @@
+{
+  "utc": "2026-11-22T01:42:59.080139+00:00",
+  "awake_seconds": 1957.073754083016,
+  "remaining_seconds": 8842.926245916984,
+  "status": "TIME_CAP",
+  "law": "W4",
+  "cards": 29,
+  "readers": "floor",
+  "geometry": "nine-message Eye geometry",
+  "ties": "untied",
+  "known": 899,
+  "packet": {
+    "path": "generated/cf1583/inputs/1577-en-shuffle-899.json",
+    "bytes": 20683,
+    "sha256": "769895aeee97c57022499df8b33c9a0fc93a8a3930064ec4c1f95dd1e07fbc29"
+  },
+  "prefix": {
+    "status": "SAT",
+    "tag": "1577-en-shuffle-899",
+    "mode": "prefix",
+    "packet": {
+      "path": "generated/cf1583/inputs/1577-en-shuffle-899-prefix.json",
+      "bytes": 17913,
+      "sha256": "31dc40cfee27b4187bc99372bbe33f245614622794e44822fbd2031ea45a8641"
+    },
+    "prior": null,
+    "solver": {
+      "mode": "prefix",
+      "status": "SAT",
+      "elapsed_seconds": 777.3769474159926,
+      "build_seconds": 13.159995708032511,
+      "initial_cnf": {
+        "variables": 231609,
+        "clauses": 6806196,
+        "literals": 19999271
+      },
+      "current_cnf": {
+        "variables": 231609,
+        "clauses": 6806196,
+        "literals": 19999271
+      },
+      "sat": {
+        "restarts": 29546,
+        "conflicts": 316981,
+        "decisions": 1405501,
+        "propagations": 1285722131
+      },
+      "initial_pending": 0,
+      "remaining_pending": 0,
+      "first_candidate_seconds": 777.3355824580649,
+      "peak_rss_bytes": 3076046848,
+      "initial_assumptions": 0,
+      "initial_assumed_entries": 0,
+      "remaining_assumptions": 0,
+      "core_rounds": 0,
+      "assumptions_dropped": 0,
+      "key_entries_dropped": 0,
+      "core_history": [],
+      "refinement_rounds": 0,
+      "refined_edges": 0
+    },
+    "elapsed_awake_seconds": 778.8206309590023,
+    "cpu_seconds": 608.207006,
+    "peak_rss_bytes": 3076046848,
+    "cap_seconds": 900,
+    "watchdog": null,
+    "exit_code": 0,
+    "started_utc": "2026-11-22T01:27:59.036725+00:00",
+    "finished_utc": "2026-11-22T01:40:57.866920+00:00",
+    "reaped": true,
+    "launch_free_bytes": 113049600000,
+    "log": {
+      "path": "generated/cf1583/tmp/1577-en-shuffle-899-prefix.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "certificate": {
+      "path": "results/cribfirst29_1583_20261122/CERT_1577-en-shuffle-899-prefix.json",
+      "bytes": 20753,
+      "sha256": "76d03caa9155d278de0a412144b56aba50fab65c889f3056c301b3274bc92f29"
+    }
+  },
+  "completion": {
+    "status": "TIME_CAP",
+    "tag": "1577-en-shuffle-899",
+    "mode": "completion",
+    "packet": {
+      "path": "generated/cf1583/inputs/1577-en-shuffle-899.json",
+      "bytes": 20683,
+      "sha256": "769895aeee97c57022499df8b33c9a0fc93a8a3930064ec4c1f95dd1e07fbc29"
+    },
+    "prior": {
+      "path": "results/cribfirst29_1583_20261122/CERT_1577-en-shuffle-899-prefix.json",
+      "bytes": 20753,
+      "sha256": "76d03caa9155d278de0a412144b56aba50fab65c889f3056c301b3274bc92f29"
+    },
+    "solver": {
+      "mode": "completion",
+      "status": "SEARCHING",
+      "elapsed_seconds": 111.89563395793084,
+      "build_seconds": 13.376869249972515,
+      "initial_cnf": {
+        "variables": 256953,
+        "clauses": 6545575,
+        "literals": 19200984
+      },
+      "current_cnf": {
+        "variables": 282016,
+        "clauses": 7286075,
+        "literals": 21235055
+      },
+      "sat": {
+        "restarts": 1619,
+        "conflicts": 29687,
+        "decisions": 285231,
+        "propagations": 102935721
+      },
+      "initial_pending": 164,
+      "remaining_pending": 92,
+      "first_candidate_seconds": 19.396900749998167,
+      "peak_rss_bytes": 3313942528,
+      "initial_assumptions": 807,
+      "initial_assumed_entries": 807,
+      "remaining_assumptions": 94,
+      "core_rounds": 4,
+      "assumptions_dropped": 713,
+      "key_entries_dropped": 713,
+      "core_history": [
+        {
+          "elapsed_seconds": 21.018812290974893,
+          "dropped": [
+            {
+              "literal": 22,
+              "entries": [
+                [
+                  "name",
+                  0,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 61,
+              "entries": [
+                [
+                  "name",
+                  1,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 128,
+              "entries": [
+                [
+                  "name",
+                  2,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 192,
+              "entries": [
+                [
+                  "name",
+                  3,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 246,
+              "entries": [
+                [
+                  "name",
+                  4,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 292,
+              "entries": [
+                [
+                  "name",
+                  5,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 351,
+              "entries": [
+                [
+                  "name",
+                  6,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 389,
+              "entries": [
+                [
+                  "name",
+                  8,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 447,
+              "entries": [
+                [
+                  "name",
+                  9,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 505,
+              "entries": [
+                [
+                  "name",
+                  10,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 564,
+              "entries": [
+                [
+                  "name",
+                  11,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 629,
+              "entries": [
+                [
+                  "name",
+                  12,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 683,
+              "entries": [
+                [
+                  "name",
+                  13,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 744,
+              "entries": [
+                [
+                  "name",
+                  14,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 782,
+              "entries": [
+                [
+                  "name",
+                  15,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 833,
+              "entries": [
+                [
+                  "name",
+                  16,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 908,
+              "entries": [
+                [
+                  "name",
+                  17,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 937,
+              "entries": [
+                [
+                  "name",
+                  18,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 995,
+              "entries": [
+                [
+                  "name",
+                  19,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 1060,
+              "entries": [
+                [
+                  "name",
+                  20,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 1119,
+              "entries": [
+                [
+                  "name",
+                  21,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 1166,
+              "entries": [
+                [
+                  "name",
+                  22,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 1230,
+              "entries": [
+                [
+                  "name",
+                  23,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 1274,
+              "entries": [
+                [
+                  "name",
+                  24,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 1345,
+              "entries": [
+                [
+                  "name",
+                  25,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 1388,
+              "entries": [
+                [
+                  "name",
+                  26,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 1446,
+              "entries": [
+                [
+                  "name",
+                  27,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 2333,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 2391,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 2449,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 2792,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  3,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 2565,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 2623,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 2510,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  6,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 2739,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 2911,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  8,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 4887,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 4935,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 4993,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 5051,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 5109,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 5167,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 5225,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 5283,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 5341,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 5399,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 5457,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 6313,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  11,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 5573,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 5631,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 5689,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 5747,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 5805,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 5863,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 5921,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 5979,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 6037,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 6380,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  21,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 5529,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  25,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 7539,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  0,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 7495,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 7439,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  2,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 7599,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 7657,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 7715,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 7773,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 7831,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 7889,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 7947,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 8005,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 8063,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 8121,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 8179,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 8864,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  14,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 10041,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 11231,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  1,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 10100,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 10150,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 10208,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 10266,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 10324,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 10382,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 10440,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 10498,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 10556,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 10614,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 9996,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  12,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 12975,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  0,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 12591,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 12647,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 12703,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 12759,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 12815,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 12541,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  7,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 12927,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 13973,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  9,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 14987,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 15723,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  2,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 15161,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 15213,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 16411,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  6,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 17485,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 18162,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  1,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 17601,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 17659,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 17717,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 17775,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 17825,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 17883,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 17941,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 18512,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  9,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 17554,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  12,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 20096,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 20154,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 20212,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 20270,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 20328,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 20384,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 20432,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 20490,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 20548,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 20606,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 20664,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 21577,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  12,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 19995,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  14,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 22585,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 22643,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 22701,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 22759,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 22817,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 22875,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 22933,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 22990,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 23037,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 23095,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 24122,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  10,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 23211,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 23269,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 23327,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 23385,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 23443,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 23501,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 23559,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 23845,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  18,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 23621,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  22,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 25757,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  0,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 25364,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 25480,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 26281,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  11,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 25144,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  12,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 27694,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 27752,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 27926,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 27984,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 28042,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 28607,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  7,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 28214,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 28268,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 28326,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 28384,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 28558,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 28109,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  16,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 28674,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 28732,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 28790,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 28848,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 28906,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 28964,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 29136,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  23,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 30250,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 30308,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 30366,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 30424,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 30482,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 30540,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 30598,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 30656,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 30714,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 30772,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 31153,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  11,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 30926,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 30984,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 31042,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 31328,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  15,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 30873,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  16,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 32785,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 32901,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 33804,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  3,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 33017,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 33075,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 32962,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  6,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 33191,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 33249,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 33307,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 33365,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 33471,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 33529,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 33587,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 33645,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 33703,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 33761,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 34218,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  18,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 35335,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 35393,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 36117,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  2,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 35509,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 35453,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  4,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 65562,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  0,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 65620,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  1,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 65451,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  3,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining_assumptions": 597
+        },
+        {
+          "elapsed_seconds": 21.176841582986526,
+          "dropped": [
+            {
+              "literal": 2855,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 2685,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  10,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 2971,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 3029,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 3087,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 3145,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 3203,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 3261,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 3319,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 3377,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 3435,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 3493,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 3551,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 3609,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 3667,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 3725,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 3783,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 3841,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 3899,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 2315,
+              "entries": [
+                [
+                  "move",
+                  0,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 6153,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 6269,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 6100,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  26,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 6443,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 8295,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 8353,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 8411,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 8469,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 8527,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 8585,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 8701,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 8759,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 8817,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 8248,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  25,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 8933,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 8991,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 7408,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 10730,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 10788,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 10846,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 10904,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 10962,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 11020,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 11078,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 11136,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 11194,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 10682,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  22,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 11310,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 11368,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 11426,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 11484,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 9955,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 13039,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 13095,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 13151,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 13207,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 13263,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 13319,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 13375,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 13431,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 13487,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 13543,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 13599,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 13655,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 13711,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 13767,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 13823,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 13879,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 13935,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 12891,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  27,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 15103,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 15329,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 15387,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 15445,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 15561,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 15619,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 15677,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 15279,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  14,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 15793,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 15909,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 15967,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 16025,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 16083,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 16141,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 16199,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 16257,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 16315,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 16373,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 15069,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  26,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 18057,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 18115,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 18231,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 18289,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 18347,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 18405,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 18463,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 18008,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  18,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 18579,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 18637,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 18695,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 18753,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 18811,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 18869,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 18985,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 19043,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 17456,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 20038,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 20780,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 20896,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 20954,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 21012,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 21070,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 21128,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 21186,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 21244,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 21302,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 21360,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 21418,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 21476,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 21534,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 20737,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  27,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 20852,
+              "entries": [
+                [
+                  "move",
+                  7,
+                  28,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 23675,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 23733,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 23791,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 23907,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 23965,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 24023,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 24081,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 23170,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  27,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 22556,
+              "entries": [
+                [
+                  "move",
+                  8,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 25595,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 25652,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 26000,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 26348,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 26406,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 26580,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 28158,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 28442,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 29080,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 29024,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  25,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 29254,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 30825,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 31216,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 31274,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 31104,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  19,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 31390,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 31448,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 31506,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 31564,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 31622,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 31680,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 31738,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 31796,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 30221,
+              "entries": [
+                [
+                  "move",
+                  11,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 32843,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 33421,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 33877,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 33935,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 33993,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 34051,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 34109,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 34167,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 33152,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  25,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 34283,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 34341,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 32756,
+              "entries": [
+                [
+                  "move",
+                  12,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 35625,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 35683,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 35741,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 35799,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 35857,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 35915,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 35973,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 36026,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 36071,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 36699,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  14,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 36187,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 36245,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 36303,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 36361,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 36419,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 36535,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 36593,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 36651,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 35587,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  24,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 36767,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 36825,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 36883,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 35306,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 37873,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 38273,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  1,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 37989,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 37933,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 38105,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 38163,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 38221,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 39226,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  7,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 40458,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 40514,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 40405,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  3,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 40626,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 40682,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 40738,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 40794,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 40850,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 40906,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 40962,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 41018,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 41074,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 41130,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 41186,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 41847,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  15,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 45316,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 45374,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 45432,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 45490,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 45548,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 45606,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 45664,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 46606,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  7,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 46508,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  23,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 49020,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  0,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 47897,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 47955,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 48013,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 48129,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 48187,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 48245,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 48303,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 48361,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 48419,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 48477,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 48535,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 47852,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  13,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 48651,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 48709,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 48767,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 48825,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 48879,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 48925,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 48983,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 48601,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  21,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 49099,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 49157,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 49215,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 49273,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 49331,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 50378,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 50765,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  2,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 52770,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 52826,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 52882,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 52938,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 52994,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 53050,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 53106,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 53162,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 53218,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 53274,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 53330,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 53386,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 53442,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 54049,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  14,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 53610,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 53666,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 52732,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  17,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 55222,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 55569,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  6,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 55628,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 56425,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  9,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 57726,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 58354,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  1,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 57842,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 57900,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 58132,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 58190,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 58818,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  9,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 65507,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 65395,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  4,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 65681,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 65739,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 65797,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 65855,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 65913,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 65971,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 66029,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 66087,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 66145,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 66203,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 66261,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 66319,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 66377,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 66435,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 66493,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 66551,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 66609,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 66667,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 66725,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 66783,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 66841,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 66899,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 66957,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 65362,
+              "entries": [
+                [
+                  "move",
+                  25,
+                  28,
+                  28
+                ]
+              ]
+            }
+          ],
+          "remaining_assumptions": 293
+        },
+        {
+          "elapsed_seconds": 23.825498915975913,
+          "dropped": [
+            {
+              "literal": 1488,
+              "entries": [
+                [
+                  "name",
+                  28,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 6211,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 4858,
+              "entries": [
+                [
+                  "move",
+                  1,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 8643,
+              "entries": [
+                [
+                  "move",
+                  2,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 11542,
+              "entries": [
+                [
+                  "move",
+                  3,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 14929,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 15503,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 15851,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 16489,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 14900,
+              "entries": [
+                [
+                  "move",
+                  5,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 18927,
+              "entries": [
+                [
+                  "move",
+                  6,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 25190,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 25248,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 25306,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 25710,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 26058,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 26174,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 25834,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  20,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 26464,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 26522,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 27810,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 28500,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 36477,
+              "entries": [
+                [
+                  "move",
+                  13,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 38337,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 38395,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 38453,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 38511,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 38569,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 38627,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 38721,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 38779,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 38837,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 38895,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 38953,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 39011,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 39069,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 39127,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 39185,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 38068,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  24,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 39301,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 39359,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 39417,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 37844,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 41243,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 41299,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 41355,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 41411,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 41467,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 41523,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 41579,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 41635,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 41691,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 41747,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 41803,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 40594,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  27,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 45780,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 45838,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 45896,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 45954,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 46012,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 46070,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 46128,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 46186,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 46244,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 46294,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 46332,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 46390,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 46448,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 46564,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 46680,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 45740,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  25,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 46796,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 45287,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 48071,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 47810,
+              "entries": [
+                [
+                  "move",
+                  18,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 50434,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 50546,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 50602,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 50658,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 50714,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 50935,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  7,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 50826,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 50882,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 51213,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  10,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 50994,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 51050,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 51106,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 51162,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 50503,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  15,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 53834,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 53890,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 53946,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 54002,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 53728,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  24,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 54114,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 54170,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 54226,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 53567,
+              "entries": [
+                [
+                  "move",
+                  20,
+                  28,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 55280,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 55513,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  7,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 55918,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 55976,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 56034,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 56150,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 56266,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 56381,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 55699,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  22,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 57958,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 58016,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 58074,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 58306,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 58250,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 58422,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 58538,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 58596,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 58654,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 58712,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 58770,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 57802,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  19,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 62835,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 62893,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 62951,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "literal": 63009,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  3,
+                  3
+                ]
+              ]
+            },
+            {
+              "literal": 63295,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  4,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 63125,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 63183,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 63241,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 64040,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  8,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 63357,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 63415,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 63473,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 63531,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 63589,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 63077,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  14,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 67956,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "literal": 68014,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "literal": 68244,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  3,
+                  5
+                ]
+              ]
+            }
+          ],
+          "remaining_assumptions": 156
+        },
+        {
+          "elapsed_seconds": 43.30526629101951,
+          "dropped": [
+            {
+              "literal": 12507,
+              "entries": [
+                [
+                  "move",
+                  4,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 25422,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 25942,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 26116,
+              "entries": [
+                [
+                  "move",
+                  9,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 29196,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 27665,
+              "entries": [
+                [
+                  "move",
+                  10,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 38681,
+              "entries": [
+                [
+                  "move",
+                  14,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 40375,
+              "entries": [
+                [
+                  "move",
+                  15,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 46734,
+              "entries": [
+                [
+                  "move",
+                  17,
+                  21,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 51274,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 51330,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 51386,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 51442,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 51498,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 51554,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 51610,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 51666,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 51722,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 51778,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 50350,
+              "entries": [
+                [
+                  "move",
+                  19,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 55454,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "literal": 56092,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 56496,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 56728,
+              "entries": [
+                [
+                  "move",
+                  21,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 58886,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 58944,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  21,
+                  21
+                ]
+              ]
+            },
+            {
+              "literal": 58996,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 59046,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 59104,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 59162,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 59220,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 59278,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 57697,
+              "entries": [
+                [
+                  "move",
+                  22,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 63705,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 63763,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 63821,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 63879,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  18,
+                  18
+                ]
+              ]
+            },
+            {
+              "literal": 63937,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "literal": 63995,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  20,
+                  20
+                ]
+              ]
+            },
+            {
+              "literal": 63654,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  21,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 64111,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "literal": 64169,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  23,
+                  23
+                ]
+              ]
+            },
+            {
+              "literal": 64225,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  24,
+                  24
+                ]
+              ]
+            },
+            {
+              "literal": 64279,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  25,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 64337,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  26,
+                  26
+                ]
+              ]
+            },
+            {
+              "literal": 64395,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  27,
+                  27
+                ]
+              ]
+            },
+            {
+              "literal": 62806,
+              "entries": [
+                [
+                  "move",
+                  24,
+                  28,
+                  28
+                ]
+              ]
+            },
+            {
+              "literal": 68188,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "literal": 69386,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  5,
+                  25
+                ]
+              ]
+            },
+            {
+              "literal": 68304,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  6,
+                  6
+                ]
+              ]
+            },
+            {
+              "literal": 68362,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "literal": 68420,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "literal": 68478,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "literal": 68536,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  10,
+                  10
+                ]
+              ]
+            },
+            {
+              "literal": 68594,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  11,
+                  11
+                ]
+              ]
+            },
+            {
+              "literal": 68652,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  12,
+                  12
+                ]
+              ]
+            },
+            {
+              "literal": 68710,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  13,
+                  13
+                ]
+              ]
+            },
+            {
+              "literal": 68768,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "literal": 68826,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  15,
+                  15
+                ]
+              ]
+            },
+            {
+              "literal": 68884,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "literal": 68942,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  17,
+                  17
+                ]
+              ]
+            },
+            {
+              "literal": 68145,
+              "entries": [
+                [
+                  "move",
+                  26,
+                  18,
+                  3
+                ]
+              ]
+            }
+          ],
+          "remaining_assumptions": 94
+        }
+      ],
+      "refinement_rounds": 2,
+      "refined_edges": 72
+    },
+    "elapsed_awake_seconds": 121.19100829202216,
+    "cpu_seconds": 95.77779899999999,
+    "peak_rss_bytes": 3313942528,
+    "cap_seconds": 120.9293690409977,
+    "watchdog": "time",
+    "exit_code": -9,
+    "started_utc": "2026-11-22T01:40:57.868350+00:00",
+    "finished_utc": "2026-11-22T01:42:59.070319+00:00",
+    "reaped": true,
+    "launch_free_bytes": 113049600000,
+    "log": {
+      "path": "generated/cf1583/tmp/1577-en-shuffle-899-completion.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "certificate": null
+  },
+  "grade": null,
+  "total_budget_seconds": 900,
+  "verdict": "CRIB-COMPLETION-WALL"
+}
