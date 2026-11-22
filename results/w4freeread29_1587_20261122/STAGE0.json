@@ -1,0 +1,123 @@
+{
+  "utc": "2026-11-22T02:54:17.637661+00:00",
+  "awake_seconds": 126.637421459076,
+  "remaining_seconds": 12473.362578540924,
+  "free_disk_bytes": 142540800000,
+  "status": "PASS",
+  "en0": {
+    "tag": "pin-en0",
+    "arm": "R1-COUNT",
+    "packet": {
+      "path": "generated/fr1587/packets/pin-en0.json",
+      "bytes": 20425,
+      "sha256": "720162e994e06e900e4047175684ddd9c20adf9d6e948a00cc18581a9595a763"
+    },
+    "status": "PASS",
+    "budget_seconds": 180,
+    "awake_seconds": 24.586497500073165,
+    "cpu_seconds": 13.0961,
+    "peak_rss_bytes": 1085734912,
+    "launched_utc": "2026-11-22T02:53:45.959840+00:00",
+    "finished_utc": "2026-11-22T02:54:10.550354+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 14155612160,
+    "free_disk_bytes": 142540800000,
+    "solver": {
+      "status": "PASS",
+      "initial_cnf": {
+        "variables": 271997,
+        "clauses": 7981906,
+        "literals": 23431120
+      },
+      "build_seconds": 23.627778541995212,
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 12,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 35820,
+        "w4r_arc_prunes": 840,
+        "w4r_glyph_links": 2261,
+        "w4r_two_step_anchors": 22
+      }
+    }
+  },
+  "en1": {
+    "tag": "pin-en1",
+    "arm": "R1",
+    "packet": {
+      "path": "generated/fr1587/packets/pin-en1.json",
+      "bytes": 20361,
+      "sha256": "22600602a0986db2e4d4db3276d7a60a82bde6684ff1df382e62f91df9ccbbac"
+    },
+    "status": "UNSAT",
+    "budget_seconds": 600,
+    "awake_seconds": 31.213016666006297,
+    "cpu_seconds": 18.8197,
+    "peak_rss_bytes": 2123055104,
+    "launched_utc": "2026-11-22T02:53:46.418497+00:00",
+    "finished_utc": "2026-11-22T02:54:17.632804+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 14120828928,
+    "free_disk_bytes": 142540800000,
+    "solver": {
+      "status": "UNSAT",
+      "elapsed": 30.739586999989115,
+      "build_and_root_seconds": 23.336610040976666,
+      "initial_cnf": {
+        "variables": 263988,
+        "clauses": 7887106,
+        "literals": 23183944
+      },
+      "load_peak_rss_bytes": 1058504704,
+      "native_clauses": {
+        "irredundant": 7360895,
+        "redundant": 61
+      },
+      "sat": {
+        "restarts": 2,
+        "conflicts": 89,
+        "decisions": 120061,
+        "propagations": 307984
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "w4r_path_rounds": 10,
+        "w4r_anchored_observations": 918,
+        "w4r_position_prunes": 27106,
+        "w4r_arc_prunes": 353,
+        "w4r_glyph_links": 2151,
+        "w4r_two_step_anchors": 28
+      },
+      "first_model_seconds": null
+    }
+  },
+  "fi0": {
+    "source": {
+      "path": "results/w4layout29_1585_20261122/CERT_panel-fi0.json",
+      "bytes": 18441,
+      "sha256": "a950ad91efc0abc3ea277d08b5377f78dff7243ef07d2dc94ba9675961a13232"
+    },
+    "replayed_messages": 9
+  },
+  "expected_en0_clauses": 7981906,
+  "archived_r1": {
+    "path": "results/w4layout29_1585_20261122/STAGE2.json",
+    "bytes": 7812,
+    "sha256": "acccf71e22d531dae80db9d1560bfb45a3f88fb6d65f397a479c13e488cf72a4"
+  },
+  "archived_en1": {
+    "path": "results/w4layout29_1585_20261122/WRONG_LAYOUTS.json",
+    "bytes": 6455,
+    "sha256": "0a7b53aa397d9045d7af20389b55db792d6c4ee368942179562226e2ff1b22ea"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "utc": "2026-11-22T04:18:38.140960+00:00",
+  "awake_seconds": 5187.122211209033,
+  "remaining_seconds": 7412.877788790967,
+  "free_disk_bytes": 142131200000,
+  "status": "PASS",
+  "run": {
+    "tag": "free-toys",
+    "arm": "TOYS",
+    "packet": {
+      "path": "generated/fr1587/packets/free-toys.json",
+      "bytes": 29,
+      "sha256": "8fa64fd30512aa59a67e7f048cfb361d05fa7b5102fcd8b3c8a5c71b20d8994e"
+    },
+    "status": "PASS",
+    "budget_seconds": 180,
+    "awake_seconds": 28.358771416009404,
+    "cpu_seconds": 24.923474,
+    "peak_rss_bytes": 58114048,
+    "launched_utc": "2026-11-22T04:18:09.779763+00:00",
+    "finished_utc": "2026-11-22T04:18:38.139736+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_plus_inactive_bytes": 17360322560,
+    "free_disk_bytes": 142131200000,
+    "solver": {
+      "status": "PASS",
+      "seed": 1587007,
+      "trials": [
+        {
+          "cards": 5,
+          "label": "plant",
+          "reader_maps": 20,
+          "legal_move_rows": 76,
+          "row_pairs": 115520,
+          "models": 50,
+          "elapsed_from_size_start": 0.3787107920506969
+        },
+        {
+          "cards": 5,
+          "label": "conflict",
+          "reader_maps": 20,
+          "legal_move_rows": 76,
+          "row_pairs": 115520,
+          "models": 0,
+          "elapsed_from_size_start": 0.7148500420153141
+        },
+        {
+          "cards": 6,
+          "label": "plant",
+          "reader_maps": 30,
+          "legal_move_rows": 191,
+          "row_pairs": 1094430,
+          "models": 72,
+          "elapsed_from_size_start": 3.385064542060718
+        },
+        {
+          "cards": 7,
+          "label": "plant",
+          "reader_maps": 42,
+          "legal_move_rows": 407,
+          "row_pairs": 6957258,
+          "models": 105,
+          "elapsed_from_size_start": 23.806923374999315
+        }
+      ],
+      "total_row_pairs": 8282728
+    }
+  }
+}

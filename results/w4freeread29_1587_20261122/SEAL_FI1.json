@@ -1,0 +1,119 @@
+{
+  "utc": "2026-11-22T02:55:20.532978+00:00",
+  "awake_seconds": 189.53240850009024,
+  "remaining_seconds": 12410.46759149991,
+  "free_disk_bytes": 142540800000,
+  "status": "SEALED",
+  "frozen_order": [
+    "floor-00-rev",
+    "floor-01-rev",
+    "floor-02-rev",
+    "floor-03-rev",
+    "floor-04-rev",
+    "floor-05-rev",
+    "floor-06-rev",
+    "floor-07-rev",
+    "floor-08-rev",
+    "floor-09-rev",
+    "floor-10-rev",
+    "floor-11-rev",
+    "floor-12-rev",
+    "floor-17-rev",
+    "floor-18-rev",
+    "floor-19-rev",
+    "floor-20-rev",
+    "floor-21-rev",
+    "floor-22-rev",
+    "floor-23-rev",
+    "floor-24-rev",
+    "floor-25-rev",
+    "floor-26-rev",
+    "stride-28"
+  ],
+  "source_hashes": [
+    {
+      "path": "scripts/fr1587_sweep.py",
+      "bytes": 8204,
+      "sha256": "3cbe8b6e96d0bcf6b84ce227779ebd4b1c23e4b3ed6ff357dcd499d34def729a"
+    },
+    {
+      "path": "scripts/fr1587_runtime.py",
+      "bytes": 7967,
+      "sha256": "3ad1e205d39648aa0b20629e0530ab53f9701659f2c2ba4ab48c8332eb4e0b2e"
+    },
+    {
+      "path": "scripts/fr1587_worker.py",
+      "bytes": 3767,
+      "sha256": "7485eae78364d82191e439ffa42dde718f8645fa78e5c4f947c23b24131b85ba"
+    },
+    {
+      "path": "scripts/wl1585_coordinates.py",
+      "bytes": 9704,
+      "sha256": "b5420977738dfdde7481d174fd863eceada03fc00b9a5ee7158381a8ecd41c9f"
+    },
+    {
+      "path": "scripts/fm1577_encoding.py",
+      "bytes": 8326,
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+    },
+    {
+      "path": "scripts/w4r1482_paths.py",
+      "bytes": 7272,
+      "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+    },
+    {
+      "path": "scripts/cg1426_pool.py",
+      "bytes": 20246,
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "path": "scripts/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "scripts/sc1409_replay_sat.py",
+      "bytes": 19846,
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "path": "scripts/ck1571_transport.py",
+      "bytes": 5453,
+      "sha256": "0e6efecb744eedd3b4a4317ac21a9acd51bc594b218374bcef85dfeaec0d2043"
+    },
+    {
+      "path": "scripts/fm1577_worker.py",
+      "bytes": 3988,
+      "sha256": "197f23d8cdb2e040886c7342c8f2cdb8f2a830f545ad7f5e56a402f0d17eb164"
+    },
+    {
+      "path": "scripts/fm1577_common.py",
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    }
+  ],
+  "refuter": {
+    "path": "results/w4readers29_1580_20261122/REFUTE_fi1.json",
+    "bytes": 99429,
+    "sha256": "8e299d02ce4a85ff6736900c38f11d7d9bda77b578dd6f7317cd3e004220af75"
+  },
+  "layout_list": {
+    "path": "results/w4readers29_1580_20261122/LAYOUTS.json",
+    "bytes": 34177,
+    "sha256": "92ef2d949db73cfb42df6cb9dc261112953fb7bca0cd3f980fa2e633efb9a82d"
+  },
+  "packet": {
+    "path": "generated/wr1580/inputs/fi1.json",
+    "bytes": 20166,
+    "sha256": "d4cf2c1f8e842c40c3d25fe6b8d7cb9a3dcda42ed1642e307c3d340411c2c29e"
+  },
+  "pass1_seconds": 240,
+  "pass2_seconds": 1800,
+  "pass2_max_survivors": 3,
+  "pass2_arms": [
+    "R1",
+    "BASE"
+  ],
+  "root_rejected_for_shuffle": [],
+  "rules": "EN1 first six provide the power check. Pass 1 otherwise interleaves plants while preserving lexical order within each. Pass 2 takes the first three capped in lexical order (or all eligible under the power rule), dropping EN0 first."
+}

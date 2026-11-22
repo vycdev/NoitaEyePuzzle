@@ -1,0 +1,57 @@
+{
+  "utc": "2026-11-22T04:20:24.872555+00:00",
+  "awake_seconds": 5293.853943250026,
+  "remaining_seconds": 7306.146056749974,
+  "free_disk_bytes": 142131200000,
+  "status": "MEMORY_CAP",
+  "run": {
+    "tag": "free-fi1",
+    "arm": "FREE",
+    "packet": {
+      "path": "generated/fr1587/packets/free-fi1.json",
+      "bytes": 20183,
+      "sha256": "93765b244948db639cb796d2d3c11367c42667d0a80ee3c87e403c64983d1e0a"
+    },
+    "status": "MEMORY_CAP",
+    "budget_seconds": 1800,
+    "awake_seconds": 30.686350208008662,
+    "cpu_seconds": 27.458977,
+    "peak_rss_bytes": 4346871808,
+    "launched_utc": "2026-11-22T04:19:54.183894+00:00",
+    "finished_utc": "2026-11-22T04:20:24.871117+00:00",
+    "exit_code": -9,
+    "reaped": true,
+    "free_plus_inactive_bytes": 17605083136,
+    "free_disk_bytes": 142131200000,
+    "solver": {
+      "status": "CAPPED",
+      "elapsed": 27.237255832995288,
+      "build_and_root_seconds": 11.888327624998055,
+      "initial_cnf": {
+        "variables": 205964,
+        "clauses": 8055823,
+        "literals": 23929609
+      },
+      "load_peak_rss_bytes": 961101824,
+      "native_clauses": {
+        "irredundant": 8052224,
+        "redundant": 1481
+      },
+      "sat": {
+        "restarts": 326,
+        "conflicts": 4602,
+        "decisions": 75657,
+        "propagations": 7028712
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "compact_direct_links": 909,
+        "emissions": 918,
+        "free_adjacent_pairs": 169
+      },
+      "first_model_seconds": null
+    }
+  }
+}

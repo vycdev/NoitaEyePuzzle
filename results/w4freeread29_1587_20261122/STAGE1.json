@@ -1,0 +1,242 @@
+{
+  "utc": "2026-11-22T04:18:02.918847+00:00",
+  "awake_seconds": 5151.900046834024,
+  "remaining_seconds": 7448.099953165976,
+  "free_disk_bytes": 142131200000,
+  "status": "SEALED",
+  "controls": [
+    {
+      "tag": "shuffle-null-floor-00-rev-R1",
+      "arm": "R1",
+      "packet": {
+        "path": "generated/fr1587/packets/shuffle-null-floor-00-rev-R1.json",
+        "bytes": 20426,
+        "sha256": "cfa502da0de94578f3d2a513b14e867196faa0416488df5de4cfdf89b394983b"
+      },
+      "status": "UNSAT_ROOT",
+      "budget_seconds": 240,
+      "awake_seconds": 0.42618995904922485,
+      "cpu_seconds": 0.287257,
+      "peak_rss_bytes": 45367296,
+      "launched_utc": "2026-11-22T04:18:01.735997+00:00",
+      "finished_utc": "2026-11-22T04:18:02.163689+00:00",
+      "exit_code": 0,
+      "reaped": true,
+      "free_plus_inactive_bytes": 17306468352,
+      "free_disk_bytes": 142131200000,
+      "solver": {
+        "status": "UNSAT_ROOT",
+        "elapsed": 0.3053189590573311,
+        "build_and_root_seconds": 0.30450358404777944,
+        "initial_cnf": {
+          "variables": 1,
+          "clauses": 2,
+          "literals": 1
+        },
+        "load_peak_rss_bytes": 45285376,
+        "native_clauses": {
+          "irredundant": 0,
+          "redundant": 0
+        },
+        "sat": {
+          "restarts": 0,
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1
+        },
+        "topology": {},
+        "first_model_seconds": null
+      }
+    },
+    {
+      "tag": "shuffle-null-floor-01-rev-R1",
+      "arm": "R1",
+      "packet": {
+        "path": "generated/fr1587/packets/shuffle-null-floor-01-rev-R1.json",
+        "bytes": 20426,
+        "sha256": "3e046385619bcddc4a808da05738cbfec8fbae9d9027c93cdbd88fd841f51458"
+      },
+      "status": "UNSAT_ROOT",
+      "budget_seconds": 240,
+      "awake_seconds": 0.45288541610352695,
+      "cpu_seconds": 0.23628699999999997,
+      "peak_rss_bytes": 45432832,
+      "launched_utc": "2026-11-22T04:18:02.175299+00:00",
+      "finished_utc": "2026-11-22T04:18:02.629207+00:00",
+      "exit_code": 0,
+      "reaped": true,
+      "free_plus_inactive_bytes": 17264246784,
+      "free_disk_bytes": 142131200000,
+      "solver": {
+        "status": "UNSAT_ROOT",
+        "elapsed": 0.21629379107616842,
+        "build_and_root_seconds": 0.2152939160587266,
+        "initial_cnf": {
+          "variables": 1,
+          "clauses": 2,
+          "literals": 1
+        },
+        "load_peak_rss_bytes": 45350912,
+        "native_clauses": {
+          "irredundant": 0,
+          "redundant": 0
+        },
+        "sat": {
+          "restarts": 0,
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1
+        },
+        "topology": {},
+        "first_model_seconds": null
+      }
+    },
+    {
+      "tag": "shuffle-null-stride-01-R1",
+      "arm": "R1",
+      "packet": {
+        "path": "generated/fr1587/packets/shuffle-null-stride-01-R1.json",
+        "bytes": 20425,
+        "sha256": "c740319995839f28d4a0f6c5d083e36698e37af2ed28c6d5d5db251d6e440898"
+      },
+      "status": "UNSAT_ROOT",
+      "budget_seconds": 240,
+      "awake_seconds": 0.27726179198361933,
+      "cpu_seconds": 0.23737999999999998,
+      "peak_rss_bytes": 45268992,
+      "launched_utc": "2026-11-22T04:18:02.638156+00:00",
+      "finished_utc": "2026-11-22T04:18:02.916951+00:00",
+      "exit_code": 0,
+      "reaped": true,
+      "free_plus_inactive_bytes": 17266163712,
+      "free_disk_bytes": 142131200000,
+      "solver": {
+        "status": "UNSAT_ROOT",
+        "elapsed": 0.21463987499009818,
+        "build_and_root_seconds": 0.21387820795644075,
+        "initial_cnf": {
+          "variables": 1,
+          "clauses": 2,
+          "literals": 1
+        },
+        "load_peak_rss_bytes": 45187072,
+        "native_clauses": {
+          "irredundant": 0,
+          "redundant": 0
+        },
+        "sat": {
+          "restarts": 0,
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1
+        },
+        "topology": {},
+        "first_model_seconds": null
+      }
+    }
+  ],
+  "power_rule": false,
+  "total_survivors": 66,
+  "plants": {
+    "en1": {
+      "verdict": "MISSED",
+      "final": {
+        "floor-00": "UNSAT",
+        "floor-01": "UNSAT",
+        "floor-14-rev": "UNSAT",
+        "floor-18": "UNSAT",
+        "floor-19": "UNSAT",
+        "stride-01": "UNSAT",
+        "stride-02": "UNSAT",
+        "stride-03": "UNSAT",
+        "stride-11": "UNRESOLVED",
+        "stride-15": "UNSAT",
+        "stride-16": "UNSAT",
+        "stride-18": "UNSAT",
+        "stride-24": "UNSAT",
+        "stride-26": "UNSAT"
+      },
+      "counts": {
+        "UNSAT": 13,
+        "UNRESOLVED": 1
+      },
+      "certified": []
+    },
+    "fi1": {
+      "verdict": "RECOVERED",
+      "final": {
+        "floor-00-rev": "UNSAT",
+        "floor-01-rev": "SAT",
+        "floor-02-rev": "UNSAT",
+        "floor-03-rev": "UNSAT",
+        "floor-04-rev": "UNSAT",
+        "floor-05-rev": "UNSAT",
+        "floor-06-rev": "UNSAT",
+        "floor-07-rev": "UNSAT",
+        "floor-08-rev": "UNSAT",
+        "floor-09-rev": "UNSAT",
+        "floor-10-rev": "UNSAT",
+        "floor-11-rev": "UNSAT",
+        "floor-12-rev": "UNSAT",
+        "floor-17-rev": "UNSAT",
+        "floor-18-rev": "UNSAT",
+        "floor-19-rev": "UNSAT",
+        "floor-20-rev": "UNSAT",
+        "floor-21-rev": "UNSAT",
+        "floor-22-rev": "UNSAT",
+        "floor-23-rev": "UNSAT",
+        "floor-24-rev": "UNSAT",
+        "floor-25-rev": "UNSAT",
+        "floor-26-rev": "UNSAT",
+        "stride-28": "UNSAT"
+      },
+      "counts": {
+        "UNSAT": 23,
+        "SAT": 1
+      },
+      "certified": [
+        "floor-01-rev"
+      ]
+    },
+    "en0": {
+      "verdict": "RECOVERED",
+      "final": {
+        "floor-00": "UNSAT",
+        "floor-01": "UNSAT",
+        "floor-02": "UNSAT",
+        "floor-03": "UNSAT",
+        "floor-04": "UNSAT",
+        "floor-05": "UNSAT",
+        "floor-06": "UNSAT",
+        "floor-07": "UNSAT",
+        "floor-08": "UNSAT",
+        "floor-09": "UNSAT",
+        "floor-10": "UNSAT",
+        "floor-11": "UNSAT",
+        "floor-12": "UNSAT",
+        "floor-13": "UNSAT",
+        "floor-14": "UNSAT",
+        "floor-15": "UNSAT",
+        "floor-16": "UNSAT",
+        "floor-17": "UNSAT",
+        "floor-18": "UNSAT",
+        "floor-19": "UNSAT",
+        "floor-20": "UNSAT",
+        "floor-21": "UNSAT",
+        "floor-22": "UNSAT",
+        "floor-23": "UNSAT",
+        "floor-24": "UNSAT",
+        "floor-25": "UNSAT",
+        "floor-26": "UNSAT",
+        "stride-01": "SAT"
+      },
+      "counts": {
+        "UNSAT": 27,
+        "SAT": 1
+      },
+      "certified": [
+        "stride-01"
+      ]
+    }
+  }
+}

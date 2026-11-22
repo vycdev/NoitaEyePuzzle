@@ -1,0 +1,646 @@
+{
+  "utc": "2026-11-22T04:25:09.079999+00:00",
+  "awake_seconds": 5578.060210125055,
+  "remaining_seconds": 7021.939789874945,
+  "free_disk_bytes": 141721600000,
+  "status": "GRADED",
+  "verdict": "SWEEP-3OF4",
+  "recovered": 3,
+  "plants": {
+    "en0": {
+      "verdict": "RECOVERED",
+      "counts": {
+        "UNSAT": 27,
+        "SAT": 1
+      },
+      "final": {
+        "floor-00": "UNSAT",
+        "floor-01": "UNSAT",
+        "floor-02": "UNSAT",
+        "floor-03": "UNSAT",
+        "floor-04": "UNSAT",
+        "floor-05": "UNSAT",
+        "floor-06": "UNSAT",
+        "floor-07": "UNSAT",
+        "floor-08": "UNSAT",
+        "floor-09": "UNSAT",
+        "floor-10": "UNSAT",
+        "floor-11": "UNSAT",
+        "floor-12": "UNSAT",
+        "floor-13": "UNSAT",
+        "floor-14": "UNSAT",
+        "floor-15": "UNSAT",
+        "floor-16": "UNSAT",
+        "floor-17": "UNSAT",
+        "floor-18": "UNSAT",
+        "floor-19": "UNSAT",
+        "floor-20": "UNSAT",
+        "floor-21": "UNSAT",
+        "floor-22": "UNSAT",
+        "floor-23": "UNSAT",
+        "floor-24": "UNSAT",
+        "floor-25": "UNSAT",
+        "floor-26": "UNSAT",
+        "stride-01": "SAT"
+      },
+      "planted_layout": "stride-01",
+      "certificates": {
+        "stride-01": [
+          {
+            "certificate": {
+              "path": "results/w4freeread29_1587_20261122/CERT_p2-en0-stride-01-R1.json",
+              "bytes": 18415,
+              "sha256": "b0daa6c628b6687cc1ba059048b57b30a0979cd752ea91933e2e0e89dd37afc7"
+            },
+            "awake_seconds": 1233.8313189169858,
+            "cpu_seconds": 739.6776480000001,
+            "same_readers": true,
+            "ring_rotation": 0,
+            "exact_visible_move_entries_after_rotation": 685,
+            "visible_move_entries": 685,
+            "exact_reset_names_after_rotation": 29,
+            "equivalent_on_all_nine_messages": true
+          }
+        ]
+      },
+      "wrong_layout_refutations": {
+        "count": 27,
+        "min": 25.686902167042717,
+        "median": 40.65254908299539,
+        "max": 118.85552324994933
+      },
+      "wrong_layout_refutations_cpu": {
+        "count": 27,
+        "min": 18.541916999999998,
+        "median": 25.200943000000002,
+        "max": 66.930516
+      },
+      "wrong_layout_refutation_run_count": 27,
+      "times_for_true_layout": [
+        {
+          "tag": "p1-en0-stride-01-R1",
+          "arm": "R1",
+          "packet": {
+            "path": "generated/fr1587/packets/p1-en0-stride-01-R1.json",
+            "bytes": 20425,
+            "sha256": "720162e994e06e900e4047175684ddd9c20adf9d6e948a00cc18581a9595a763"
+          },
+          "status": "MEMORY_CAP",
+          "budget_seconds": 240,
+          "awake_seconds": 239.85032212501392,
+          "cpu_seconds": 208.773762,
+          "peak_rss_bytes": 4299390976,
+          "launched_utc": "2026-11-22T03:23:27.113827+00:00",
+          "finished_utc": "2026-11-22T03:27:26.967687+00:00",
+          "exit_code": -9,
+          "reaped": true,
+          "free_plus_inactive_bytes": 16901734400,
+          "free_disk_bytes": 142540800000,
+          "solver": {
+            "status": "CAPPED",
+            "elapsed": 236.03211641707458,
+            "build_and_root_seconds": 16.996596250100993,
+            "initial_cnf": {
+              "variables": 271997,
+              "clauses": 7981906,
+              "literals": 23431120
+            },
+            "load_peak_rss_bytes": 1085784064,
+            "native_clauses": {
+              "irredundant": 6799255,
+              "redundant": 18403
+            },
+            "sat": {
+              "restarts": 12734,
+              "conflicts": 105918,
+              "decisions": 727915,
+              "propagations": 421896896
+            },
+            "topology": {
+              "prefix_decks": 910,
+              "prefix_states": 910,
+              "prefix_links": 909,
+              "compact_direct_links": 909,
+              "emissions": 918,
+              "w4r_path_rounds": 12,
+              "w4r_anchored_observations": 918,
+              "w4r_position_prunes": 35820,
+              "w4r_arc_prunes": 840,
+              "w4r_glyph_links": 2261,
+              "w4r_two_step_anchors": 22
+            },
+            "first_model_seconds": null
+          }
+        },
+        {
+          "tag": "p2-en0-stride-01-R1",
+          "arm": "R1",
+          "packet": {
+            "path": "generated/fr1587/packets/p2-en0-stride-01-R1.json",
+            "bytes": 20425,
+            "sha256": "720162e994e06e900e4047175684ddd9c20adf9d6e948a00cc18581a9595a763"
+          },
+          "status": "SAT",
+          "budget_seconds": 1800,
+          "awake_seconds": 1233.8313189169858,
+          "cpu_seconds": 739.6776480000001,
+          "peak_rss_bytes": 2711781376,
+          "launched_utc": "2026-11-22T03:57:27.759218+00:00",
+          "finished_utc": "2026-11-22T04:18:01.602166+00:00",
+          "exit_code": 0,
+          "reaped": true,
+          "free_plus_inactive_bytes": 14399504384,
+          "free_disk_bytes": 142131200000,
+          "solver": {
+            "status": "SAT",
+            "elapsed": 1233.1647621250013,
+            "build_and_root_seconds": 24.513219500076957,
+            "initial_cnf": {
+              "variables": 271997,
+              "clauses": 7981906,
+              "literals": 23431120
+            },
+            "load_peak_rss_bytes": 1085718528,
+            "native_clauses": {
+              "irredundant": 6090982,
+              "redundant": 42168
+            },
+            "sat": {
+              "restarts": 38733,
+              "conflicts": 400058,
+              "decisions": 1720584,
+              "propagations": 1457587407
+            },
+            "topology": {
+              "prefix_decks": 910,
+              "prefix_states": 910,
+              "prefix_links": 909,
+              "compact_direct_links": 909,
+              "emissions": 918,
+              "w4r_path_rounds": 12,
+              "w4r_anchored_observations": 918,
+              "w4r_position_prunes": 35820,
+              "w4r_arc_prunes": 840,
+              "w4r_glyph_links": 2261,
+              "w4r_two_step_anchors": 22
+            },
+            "first_model_seconds": 1233.1260246670572
+          },
+          "certificate": {
+            "path": "results/w4freeread29_1587_20261122/CERT_p2-en0-stride-01-R1.json",
+            "bytes": 18415,
+            "sha256": "b0daa6c628b6687cc1ba059048b57b30a0979cd752ea91933e2e0e89dd37afc7"
+          },
+          "replayed_messages": 9
+        },
+        {
+          "tag": "p2-en0-stride-01-BASE",
+          "arm": "BASE",
+          "packet": {
+            "path": "generated/fr1587/packets/p2-en0-stride-01-BASE.json",
+            "bytes": 20425,
+            "sha256": "720162e994e06e900e4047175684ddd9c20adf9d6e948a00cc18581a9595a763"
+          },
+          "status": "PEER_CERTIFIED",
+          "budget_seconds": 1800,
+          "awake_seconds": 1233.573205582914,
+          "cpu_seconds": 740.441327,
+          "peak_rss_bytes": 2681421824,
+          "launched_utc": "2026-11-22T03:57:28.131184+00:00",
+          "finished_utc": "2026-11-22T04:18:01.712017+00:00",
+          "exit_code": -9,
+          "reaped": true,
+          "free_plus_inactive_bytes": 14301708288,
+          "free_disk_bytes": 142131200000,
+          "solver": {
+            "status": "CAPPED",
+            "elapsed": 1233.0436200000113,
+            "build_and_root_seconds": 24.708773040911183,
+            "initial_cnf": {
+              "variables": 271997,
+              "clauses": 7981906,
+              "literals": 23431120
+            },
+            "load_peak_rss_bytes": 1085620224,
+            "native_clauses": {
+              "irredundant": 6314350,
+              "redundant": 58423
+            },
+            "sat": {
+              "restarts": 39383,
+              "conflicts": 386754,
+              "decisions": 1768450,
+              "propagations": 1457930412
+            },
+            "topology": {
+              "prefix_decks": 910,
+              "prefix_states": 910,
+              "prefix_links": 909,
+              "compact_direct_links": 909,
+              "emissions": 918,
+              "w4r_path_rounds": 12,
+              "w4r_anchored_observations": 918,
+              "w4r_position_prunes": 35820,
+              "w4r_arc_prunes": 840,
+              "w4r_glyph_links": 2261,
+              "w4r_two_step_anchors": 22
+            },
+            "first_model_seconds": null
+          }
+        }
+      ]
+    },
+    "en1": {
+      "verdict": "MISSED",
+      "counts": {
+        "UNSAT": 13,
+        "UNRESOLVED": 1
+      },
+      "final": {
+        "floor-00": "UNSAT",
+        "floor-01": "UNSAT",
+        "floor-14-rev": "UNSAT",
+        "floor-18": "UNSAT",
+        "floor-19": "UNSAT",
+        "stride-01": "UNSAT",
+        "stride-02": "UNSAT",
+        "stride-03": "UNSAT",
+        "stride-11": "UNRESOLVED",
+        "stride-15": "UNSAT",
+        "stride-16": "UNSAT",
+        "stride-18": "UNSAT",
+        "stride-24": "UNSAT",
+        "stride-26": "UNSAT"
+      },
+      "planted_layout": "stride-11",
+      "certificates": {},
+      "wrong_layout_refutations": {
+        "count": 13,
+        "min": 29.797332540969364,
+        "median": 33.123632750008255,
+        "max": 35.76201187504921
+      },
+      "wrong_layout_refutations_cpu": {
+        "count": 13,
+        "min": 16.293415,
+        "median": 19.02785,
+        "max": 20.293013000000002
+      },
+      "wrong_layout_refutation_run_count": 13,
+      "times_for_true_layout": [
+        {
+          "tag": "p1-en1-stride-11-R1",
+          "arm": "R1",
+          "packet": {
+            "path": "generated/fr1587/packets/p1-en1-stride-11-R1.json",
+            "bytes": 20362,
+            "sha256": "d348a487421b51d0755cbfb01e50f811d90151b52ac6fd0f762eb056dfac669a"
+          },
+          "status": "TIME_CAP",
+          "budget_seconds": 240,
+          "awake_seconds": 240.19080125004984,
+          "cpu_seconds": 190.967608,
+          "peak_rss_bytes": 3105832960,
+          "launched_utc": "2026-11-22T03:02:55.211510+00:00",
+          "finished_utc": "2026-11-22T03:06:55.406581+00:00",
+          "exit_code": -9,
+          "reaped": true,
+          "free_plus_inactive_bytes": 16893984768,
+          "free_disk_bytes": 142540800000,
+          "solver": {
+            "status": "CAPPED",
+            "elapsed": 239.76308108400553,
+            "build_and_root_seconds": 21.450934499967843,
+            "initial_cnf": {
+              "variables": 264381,
+              "clauses": 7887867,
+              "literals": 23185867
+            },
+            "load_peak_rss_bytes": 1058324480,
+            "native_clauses": {
+              "irredundant": 7066078,
+              "redundant": 20543
+            },
+            "sat": {
+              "restarts": 9449,
+              "conflicts": 92979,
+              "decisions": 621343,
+              "propagations": 363589038
+            },
+            "topology": {
+              "prefix_decks": 910,
+              "prefix_states": 910,
+              "prefix_links": 909,
+              "compact_direct_links": 909,
+              "emissions": 918,
+              "w4r_path_rounds": 10,
+              "w4r_anchored_observations": 918,
+              "w4r_position_prunes": 27106,
+              "w4r_arc_prunes": 353,
+              "w4r_glyph_links": 2151,
+              "w4r_two_step_anchors": 28
+            },
+            "first_model_seconds": null
+          }
+        },
+        {
+          "tag": "p2-en1-stride-11-R1",
+          "arm": "R1",
+          "packet": {
+            "path": "generated/fr1587/packets/p2-en1-stride-11-R1.json",
+            "bytes": 20362,
+            "sha256": "d348a487421b51d0755cbfb01e50f811d90151b52ac6fd0f762eb056dfac669a"
+          },
+          "status": "TIME_CAP",
+          "budget_seconds": 1800,
+          "awake_seconds": 1800.1875385830645,
+          "cpu_seconds": 1254.00539,
+          "peak_rss_bytes": 3729489920,
+          "launched_utc": "2026-11-22T03:27:26.983802+00:00",
+          "finished_utc": "2026-11-22T03:57:27.184896+00:00",
+          "exit_code": -9,
+          "reaped": true,
+          "free_plus_inactive_bytes": 17219321856,
+          "free_disk_bytes": 142540800000,
+          "solver": {
+            "status": "CAPPED",
+            "elapsed": 1799.9205386250978,
+            "build_and_root_seconds": 16.209950625081547,
+            "initial_cnf": {
+              "variables": 264381,
+              "clauses": 7887867,
+              "literals": 23185867
+            },
+            "load_peak_rss_bytes": 1058652160,
+            "native_clauses": {
+              "irredundant": 6524978,
+              "redundant": 54040
+            },
+            "sat": {
+              "restarts": 59786,
+              "conflicts": 765872,
+              "decisions": 2888685,
+              "propagations": 2705603537
+            },
+            "topology": {
+              "prefix_decks": 910,
+              "prefix_states": 910,
+              "prefix_links": 909,
+              "compact_direct_links": 909,
+              "emissions": 918,
+              "w4r_path_rounds": 10,
+              "w4r_anchored_observations": 918,
+              "w4r_position_prunes": 27106,
+              "w4r_arc_prunes": 353,
+              "w4r_glyph_links": 2151,
+              "w4r_two_step_anchors": 28
+            },
+            "first_model_seconds": null
+          }
+        },
+        {
+          "tag": "p2-en1-stride-11-BASE",
+          "arm": "BASE",
+          "packet": {
+            "path": "generated/fr1587/packets/p2-en1-stride-11-BASE.json",
+            "bytes": 20362,
+            "sha256": "d348a487421b51d0755cbfb01e50f811d90151b52ac6fd0f762eb056dfac669a"
+          },
+          "status": "TIME_CAP",
+          "budget_seconds": 1800,
+          "awake_seconds": 1800.304236666998,
+          "cpu_seconds": 1254.040554,
+          "peak_rss_bytes": 3831578624,
+          "launched_utc": "2026-11-22T03:27:27.423352+00:00",
+          "finished_utc": "2026-11-22T03:57:27.737977+00:00",
+          "exit_code": 0,
+          "reaped": true,
+          "free_plus_inactive_bytes": 17155653632,
+          "free_disk_bytes": 142540800000,
+          "solver": {
+            "status": "CAPPED",
+            "elapsed": 1799.8316759580048,
+            "build_and_root_seconds": 16.284769082907587,
+            "initial_cnf": {
+              "variables": 264381,
+              "clauses": 7887867,
+              "literals": 23185867
+            },
+            "load_peak_rss_bytes": 1058390016,
+            "native_clauses": {
+              "irredundant": 6456632,
+              "redundant": 71513
+            },
+            "sat": {
+              "restarts": 60327,
+              "conflicts": 780887,
+              "decisions": 2848681,
+              "propagations": 2632455969
+            },
+            "topology": {
+              "prefix_decks": 910,
+              "prefix_states": 910,
+              "prefix_links": 909,
+              "compact_direct_links": 909,
+              "emissions": 918,
+              "w4r_path_rounds": 10,
+              "w4r_anchored_observations": 918,
+              "w4r_position_prunes": 27106,
+              "w4r_arc_prunes": 353,
+              "w4r_glyph_links": 2151,
+              "w4r_two_step_anchors": 28
+            },
+            "first_model_seconds": null
+          }
+        }
+      ]
+    },
+    "fi0": {
+      "verdict": "RECOVERED",
+      "counts": {
+        "SAT": 1,
+        "UNSAT": 0
+      },
+      "final": {
+        "stride-05": "SAT"
+      },
+      "archived_refuter_exclusions": 81,
+      "source": {
+        "path": "results/w4layout29_1585_20261122/PANEL_PAIR.json",
+        "bytes": 6668,
+        "sha256": "f98f551a8a046d4f485d443067f069a502b20d5256a91f84ec3b614162bfd422"
+      },
+      "planted_layout": "stride-05",
+      "certificates": {
+        "stride-05": [
+          {
+            "certificate": {
+              "path": "results/w4layout29_1585_20261122/CERT_panel-fi0.json",
+              "bytes": 18441,
+              "sha256": "a950ad91efc0abc3ea277d08b5377f78dff7243ef07d2dc94ba9675961a13232"
+            },
+            "awake_seconds": 129.25333350000437,
+            "cpu_seconds": 70.01845599999999,
+            "same_readers": true,
+            "ring_rotation": 0,
+            "exact_visible_move_entries_after_rotation": 578,
+            "visible_move_entries": 578,
+            "exact_reset_names_after_rotation": 29,
+            "equivalent_on_all_nine_messages": true
+          }
+        ]
+      },
+      "wrong_layout_refutations": {
+        "count": 0
+      },
+      "wrong_layout_refutations_cpu": {
+        "count": 0
+      },
+      "wrong_layout_refutation_run_count": 0,
+      "times_for_true_layout": []
+    },
+    "fi1": {
+      "verdict": "RECOVERED",
+      "counts": {
+        "UNSAT": 23,
+        "SAT": 1
+      },
+      "final": {
+        "floor-00-rev": "UNSAT",
+        "floor-01-rev": "SAT",
+        "floor-02-rev": "UNSAT",
+        "floor-03-rev": "UNSAT",
+        "floor-04-rev": "UNSAT",
+        "floor-05-rev": "UNSAT",
+        "floor-06-rev": "UNSAT",
+        "floor-07-rev": "UNSAT",
+        "floor-08-rev": "UNSAT",
+        "floor-09-rev": "UNSAT",
+        "floor-10-rev": "UNSAT",
+        "floor-11-rev": "UNSAT",
+        "floor-12-rev": "UNSAT",
+        "floor-17-rev": "UNSAT",
+        "floor-18-rev": "UNSAT",
+        "floor-19-rev": "UNSAT",
+        "floor-20-rev": "UNSAT",
+        "floor-21-rev": "UNSAT",
+        "floor-22-rev": "UNSAT",
+        "floor-23-rev": "UNSAT",
+        "floor-24-rev": "UNSAT",
+        "floor-25-rev": "UNSAT",
+        "floor-26-rev": "UNSAT",
+        "stride-28": "UNSAT"
+      },
+      "planted_layout": "floor-01-rev",
+      "certificates": {
+        "floor-01-rev": [
+          {
+            "certificate": {
+              "path": "results/w4freeread29_1587_20261122/CERT_p1-fi1-floor-01-rev-R1.json",
+              "bytes": 18401,
+              "sha256": "6934faddac02e360b52852bbf34c870b2801c5b99b8f8849b35a1ddea39f3e5d"
+            },
+            "awake_seconds": 189.96084483293816,
+            "cpu_seconds": 126.11875500000001,
+            "same_readers": true,
+            "ring_rotation": 0,
+            "exact_visible_move_entries_after_rotation": 572,
+            "visible_move_entries": 572,
+            "exact_reset_names_after_rotation": 29,
+            "equivalent_on_all_nine_messages": true
+          }
+        ]
+      },
+      "wrong_layout_refutations": {
+        "count": 23,
+        "min": 25.82824687496759,
+        "median": 33.725638124975376,
+        "max": 71.82187320804223
+      },
+      "wrong_layout_refutations_cpu": {
+        "count": 23,
+        "min": 18.734392,
+        "median": 19.132199,
+        "max": 51.615476
+      },
+      "wrong_layout_refutation_run_count": 23,
+      "times_for_true_layout": [
+        {
+          "tag": "p1-fi1-floor-01-rev-R1",
+          "arm": "R1",
+          "packet": {
+            "path": "generated/fr1587/packets/p1-fi1-floor-01-rev-R1.json",
+            "bytes": 20390,
+            "sha256": "b12f5e1f5a00225268420d91d4cd4be6360bf4f295280b193d9d8462bfa1f83c"
+          },
+          "status": "SAT",
+          "budget_seconds": 240,
+          "awake_seconds": 189.96084483293816,
+          "cpu_seconds": 126.11875500000001,
+          "peak_rss_bytes": 3140911104,
+          "launched_utc": "2026-11-22T02:59:45.230492+00:00",
+          "finished_utc": "2026-11-22T03:02:55.195619+00:00",
+          "exit_code": 0,
+          "reaped": true,
+          "free_plus_inactive_bytes": 16483713024,
+          "free_disk_bytes": 142540800000,
+          "solver": {
+            "status": "SAT",
+            "elapsed": 189.23534087499138,
+            "build_and_root_seconds": 22.359366290969774,
+            "initial_cnf": {
+              "variables": 266894,
+              "clauses": 7915219,
+              "literals": 23256096
+            },
+            "load_peak_rss_bytes": 1101479936,
+            "native_clauses": {
+              "irredundant": 6274086,
+              "redundant": 8564
+            },
+            "sat": {
+              "restarts": 4547,
+              "conflicts": 38588,
+              "decisions": 202492,
+              "propagations": 187691615
+            },
+            "topology": {
+              "prefix_decks": 910,
+              "prefix_states": 910,
+              "prefix_links": 909,
+              "compact_direct_links": 909,
+              "emissions": 918,
+              "w4r_path_rounds": 12,
+              "w4r_anchored_observations": 918,
+              "w4r_position_prunes": 33137,
+              "w4r_arc_prunes": 788,
+              "w4r_glyph_links": 2174,
+              "w4r_two_step_anchors": 44
+            },
+            "first_model_seconds": 189.20528366591316
+          },
+          "certificate": {
+            "path": "results/w4freeread29_1587_20261122/CERT_p1-fi1-floor-01-rev-R1.json",
+            "bytes": 18401,
+            "sha256": "6934faddac02e360b52852bbf34c870b2801c5b99b8f8849b35a1ddea39f3e5d"
+          },
+          "replayed_messages": 9
+        }
+      ]
+    }
+  },
+  "wrong_layout_refutations": {
+    "count": 63,
+    "min": 25.686902167042717,
+    "median": 33.84713145799469,
+    "max": 118.85552324994933
+  },
+  "wrong_layout_refutations_cpu": {
+    "count": 63,
+    "min": 16.293415,
+    "median": 19.53339,
+    "max": 66.930516
+  },
+  "free_verdict": "FREEREAD-CAPS",
+  "free_grade": {}
+}

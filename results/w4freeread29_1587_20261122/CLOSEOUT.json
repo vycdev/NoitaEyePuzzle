@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-22T04:25:09.536201+00:00",
+  "awake_seconds": 5578.516715084086,
+  "remaining_seconds": 7021.483284915914,
+  "free_disk_bytes": 141721600000,
+  "status": "PASS",
+  "audit": {
+    "max_concurrent_children": 2,
+    "all_reaped": true,
+    "launched_children": 80,
+    "child_status": {
+      "LOADED": 1,
+      "MEMORY_CAP": 3,
+      "UNSAT_ROOT": 4,
+      "PASS": 2,
+      "UNSAT": 64,
+      "TIME_CAP": 3,
+      "SAT": 2,
+      "PEER_CERTIFIED": 1
+    },
+    "solver_cpu_seconds": 6149.570086,
+    "solver_awake_seconds": 9336.051009205286,
+    "maximum_rss_bytes": 4468719616,
+    "minimum_disk_bytes": 142131200000,
+    "closeout_disk_bytes": 141721600000,
+    "ignored_work_bytes": 1848727,
+    "cert_receipts": [
+      "CERT_p1-fi1-floor-01-rev-R1.json",
+      "CERT_p2-en0-stride-01-R1.json"
+    ],
+    "seals": [
+      "SEAL_EN0.json",
+      "SEAL_EN1.json",
+      "SEAL_FI1.json"
+    ]
+  },
+  "cleanup": "Owned ignored work remained below 1 GiB. Compact certificates, seals and receipts kept for replay."
+}
