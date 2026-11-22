@@ -1,0 +1,251 @@
+{
+  "awake_seconds": 327.395,
+  "count": {
+    "arms": [
+      "W4",
+      "C0nd"
+    ],
+    "both_languages": true,
+    "confirm_n_per_language": 24,
+    "measure": "Distinct glyphs with at least one unique fork clause not subsumed by A",
+    "min_confirm_strict_each": 18,
+    "min_pilot_strict": 7,
+    "paired": "Same source and reset naming",
+    "pilot_n_per_language": 4,
+    "probe_order": "After mask confirmation",
+    "shuffle": "Pinned opening-preserving W4 suffix shuffle",
+    "shuffle_draw_cap": 4096,
+    "shuffle_prefixes": [
+      34,
+      36,
+      42,
+      35,
+      48,
+      43,
+      41,
+      41,
+      40
+    ],
+    "tie": "Not a strict win; direction frozen from passing pilot"
+  },
+  "deck": {
+    "body_order": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "cutoff": 32,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "n": 83,
+    "readers": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      43,
+      46,
+      49,
+      52,
+      55,
+      58,
+      61,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79
+    ]
+  },
+  "eye": {
+    "attempts": 1,
+    "input": "data/derived/messages.json",
+    "numbered_fact": "Only if positive and strictly outside both C0nd full ranges on the same side, enabling a concrete conditional clause-filter handoff",
+    "prerequisite": "Both mask stages and both count control stages pass",
+    "ranks": "Add-one inclusive lower and upper ranks against each language and arm; shuffle descriptive",
+    "read": "Same pinned public framing, strip one leading value, emit only frozen statistic/ranks"
+  },
+  "framing": "Pinned opened 1279 repaired S3/T(q=.75), two books per language alternated",
+  "free_bytes": 135987200000,
+  "masks": {
+    "all_true_required": true,
+    "confirm_min_each_language": 6,
+    "confirm_n_per_language": 8,
+    "confirm_ratio": [
+      1,
+      5
+    ],
+    "min_A_survivors": 8,
+    "min_pilot_additional": 2,
+    "min_wrong_masks_required_each_packet": true,
+    "pilot_min_each_language": 2,
+    "pilot_min_total": 6,
+    "pilot_n_per_language": 4,
+    "pure": "Matched pure-advance geometry, same source and reset, zero raw fork clauses in both stages",
+    "stop_on_mismatch_or_true_key_rejection": true
+  },
+  "pairs": {
+    "baseline_A": "Both sightings of the glyph on at least one common message",
+    "duplicate_key": [
+      "glyph",
+      "edge set"
+    ],
+    "edges": "Symmetric difference of root paths, IDs name child prefixes",
+    "extension_B": "A plus incompatible pairs with incomparable pre-emission histories",
+    "guard": "Reject only when all of its path edges are specified and forbid the glyph",
+    "other": "Comparable prefixes without co-occurrence stay outside both arms",
+    "phase": "site + depth, because pure advance sends old site s to s-1",
+    "subsumption": "Mark a fork clause when some A clause for the same glyph has a subset of its edges"
+  },
+  "pins": [
+    {
+      "bytes": 6468,
+      "path": "scripts/fm1612_filter.py",
+      "sha256": "d646a316cdac9ef25c9a8be96f90c429efb69eba0becf465afd306b96e914ede"
+    },
+    {
+      "bytes": 12825,
+      "path": "scripts/fm1612_practice.py",
+      "sha256": "17051ef4d2c4b65d2dfa84f24f9092aa6744fdd16f382f40aa797a7b4eb4cfb1"
+    },
+    {
+      "bytes": 17697,
+      "path": "scripts/fm1612_run.py",
+      "sha256": "20d7b02b483579839f3e083eb1a07209ffb5d77a2b108fb9fe99aa4104382cf4"
+    },
+    {
+      "bytes": 6328,
+      "path": "results/triplereturn83_1611_20261122/PROTOCOL.json",
+      "sha256": "20a02e6e98427854cb8e855175e77805f71e5d5dfa846861a7f387e14492e30f"
+    },
+    {
+      "bytes": 6489,
+      "path": "scripts/tr1611_clauses.py",
+      "sha256": "e518a3ab8d0f75e071431c34629e76848856b4fd8bba1d2dd9f3752f4e9ffe41"
+    },
+    {
+      "bytes": 12237,
+      "path": "scripts/tr1611_packets.py",
+      "sha256": "6683d4c41ed60a3cb084b01c4b3fc0ffb42218573c1cba6e7d20728e02f15a00"
+    },
+    {
+      "bytes": 15794,
+      "path": "scripts/tr1611_run.py",
+      "sha256": "adb1eae5832e48e8c13497caad3fa5684e134d6bcc6fc680d3950f5a68d30773"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 4945,
+      "path": "results/eyegeom_1279_20261110/SOURCES.json",
+      "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 33765,
+      "path": "generated/eg1279/books/fi0.txt",
+      "sha256": "0bbc488de5eaad1ad16122da33a1a63bd5eba38e77afa04137f0d015fea424a9"
+    },
+    {
+      "bytes": 36712,
+      "path": "generated/eg1279/books/fi1.txt",
+      "sha256": "a86d96f59ad6b7c20d893e31162eef4a5fc5a7caa6789d292dce9ce2ac2fc4d2"
+    },
+    {
+      "bytes": 310816,
+      "path": "generated/eg1279/books/en0.txt",
+      "sha256": "3e2463487d3b046df1c08d0d2b018b69c0dc0e8e414919ffba260582e4e98ddd"
+    },
+    {
+      "bytes": 169218,
+      "path": "generated/eg1279/books/en1.txt",
+      "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+    }
+  ],
+  "predecessor_commits": [
+    "dbab8c573",
+    "97a181ba3"
+  ],
+  "proposal": {
+    "edit_edges": 16,
+    "edits_per_edge": 2,
+    "fork_edges": 16,
+    "law": "Sample up to 16 distinct selected movable edges without replacement; replace two touched glyphs at each by two uniformly sampled glyphs outside its true set. Specify all selected edges, even empty ones",
+    "max_wrong_masks": 32,
+    "min_wrong_masks": 16,
+    "proposal_attempts": 256,
+    "scope": "Union of first 16 edges of each body path leaving each branching node; fix before scan",
+    "seed_offset": 50000,
+    "uniqueness": "Keep first distinct changed proposals; no clause-driven selection; artificial masks only"
+  },
+  "runtime": {
+    "child_rss_ceiling_bytes": 2147483648,
+    "child_stage_awake_caps_seconds": {
+      "count_confirm": 600,
+      "count_pilot": 120,
+      "eye": 30,
+      "mask_confirm": 240,
+      "mask_pilot": 180,
+      "toys": 120
+    },
+    "closeout_reserve_seconds": 180,
+    "disk_floor_bytes": 6442450944,
+    "hard_awake_seconds": 7200,
+    "worker_processes": 1
+  },
+  "seeds": {
+    "C0nd_offset": 30000,
+    "W4_offset": 20000,
+    "base_rule": "stage base + 1000*language_index (EN 0, FI 1) + packet index",
+    "count_confirm": 1612200000,
+    "count_pilot": "same inputs as mask_pilot",
+    "mask_confirm": 1612100000,
+    "mask_pilot": 1612000000,
+    "reset_offset": 10000,
+    "shuffle_offset": 40000
+  },
+  "utc": "2026-11-22T15:09:09.396136+00:00"
+}
