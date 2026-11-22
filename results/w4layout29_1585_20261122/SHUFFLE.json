@@ -1,0 +1,78 @@
+{
+  "utc": "2026-11-22T02:44:38.006697+00:00",
+  "elapsed_awake_seconds": 4888.990682499949,
+  "remaining_awake_seconds": 7711.009317500051,
+  "free_disk_bytes": 142131200000,
+  "status": "SEALED",
+  "runs": {
+    "shuffle-en0": {
+      "case": "null",
+      "layout": "stride-01",
+      "arm": "R1",
+      "timing": {
+        "reaped": true,
+        "budget_seconds": 900,
+        "launched_utc": "2026-11-22T02:44:37.363664+00:00",
+        "finished_utc": "2026-11-22T02:44:38.003846+00:00",
+        "awake_seconds": 0.640214667073451,
+        "cpu_seconds": 0.356873,
+        "peak_rss_bytes": 49659904,
+        "exit_code": 0,
+        "free_disk_bytes": 142131200000,
+        "free_plus_inactive_bytes": 14734475264,
+        "second_child_deferred": false,
+        "status": "UNSAT_ROOT",
+        "watchdog": null
+      },
+      "solver": {
+        "status": "UNSAT_ROOT",
+        "law": "W4",
+        "elapsed": 0.3407600420759991,
+        "arm": "R1",
+        "build_and_root_seconds": 0.339454667060636,
+        "initial_root_consistent": false,
+        "initial_cnf": {
+          "variables": 1,
+          "clauses": 2,
+          "literals": 1
+        },
+        "current_cnf": {
+          "variables": 1,
+          "clauses": 2,
+          "literals": 1
+        },
+        "initial_families": {
+          "key_and_root": {
+            "variables": 1,
+            "clauses": 2,
+            "literals": 1
+          }
+        },
+        "topology": {},
+        "native_clauses": {
+          "irredundant": 0,
+          "redundant": 0
+        },
+        "sat": {
+          "restarts": 0,
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1
+        },
+        "first_model_seconds": null,
+        "peak_rss_bytes": 49577984,
+        "facts": null
+      },
+      "packet": {
+        "path": "generated/wl1585/packets/shuffle-en0.json",
+        "bytes": 20425,
+        "sha256": "c740319995839f28d4a0f6c5d083e36698e37af2ed28c6d5d5db251d6e440898"
+      },
+      "sealed_output": {
+        "path": "generated/wl1585/runs/shuffle-en0.json",
+        "bytes": 759,
+        "sha256": "4ecd654f4e3000715475212c976dd52616b4b4f9152969d0338ac0dcecf6af7e"
+      }
+    }
+  }
+}

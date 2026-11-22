@@ -1,0 +1,649 @@
+{
+  "utc": "2026-11-22T01:25:20.377951+00:00",
+  "elapsed_awake_seconds": 131.3777932919329,
+  "remaining_awake_seconds": 12468.622206708067,
+  "free_disk_bytes": 113049600000,
+  "status": "PASS",
+  "timings": [
+    {
+      "reaped": true,
+      "budget_seconds": 210,
+      "launched_utc": "2026-11-22T01:24:56.198518+00:00",
+      "finished_utc": "2026-11-22T01:25:20.376011+00:00",
+      "awake_seconds": 24.177437874954194,
+      "cpu_seconds": 13.375497,
+      "peak_rss_bytes": 1170702336,
+      "exit_code": 0,
+      "free_disk_bytes": 113049600000,
+      "free_plus_inactive_bytes": 15321251840,
+      "second_child_deferred": false,
+      "status": "PASS",
+      "watchdog": null
+    },
+    {
+      "reaped": true,
+      "budget_seconds": 210,
+      "launched_utc": "2026-11-22T01:24:56.746973+00:00",
+      "finished_utc": "2026-11-22T01:25:16.472720+00:00",
+      "awake_seconds": 19.72571304102894,
+      "cpu_seconds": 9.385858,
+      "peak_rss_bytes": 177995776,
+      "exit_code": 0,
+      "free_disk_bytes": 113049600000,
+      "free_plus_inactive_bytes": 15221882880,
+      "second_child_deferred": false,
+      "status": "PASS",
+      "watchdog": null
+    }
+  ],
+  "en0": {
+    "status": "PASS",
+    "initial_cnf": {
+      "variables": 271997,
+      "clauses": 7981906,
+      "literals": 23431120
+    },
+    "replayed_messages": 9,
+    "assumptions": 812,
+    "build_seconds": 23.16798879194539,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 40145
+    },
+    "topology": {
+      "prefix_decks": 910,
+      "prefix_states": 910,
+      "prefix_links": 909,
+      "compact_direct_links": 909,
+      "emissions": 918,
+      "w4r_path_rounds": 12,
+      "w4r_anchored_observations": 918,
+      "w4r_position_prunes": 35820,
+      "w4r_arc_prunes": 840,
+      "w4r_glyph_links": 2261,
+      "w4r_two_step_anchors": 22
+    }
+  },
+  "pins": {
+    "status": "PASS",
+    "W4": {
+      "pins": [
+        {
+          "source": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/wr1580/pins/1577-english.json",
+          "local": {
+            "path": "generated/wl1585/pins/1577-english.json",
+            "bytes": 20376,
+            "sha256": "c07ad5e2bb9e34a453508519ef2240f13c6d4053b4bae0a812bf119bc88eedc4"
+          }
+        },
+        {
+          "source": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/wr1580/pins/1577-english-partial.json",
+          "local": {
+            "path": "generated/wl1585/pins/1577-english-partial.json",
+            "bytes": 20683,
+            "sha256": "8be704e85e69bfeb46c02ffe4b6a5365a3bbf610b1f29a901674e792578cb116"
+          }
+        },
+        {
+          "source": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/wr1580/pins/1577-english-null.json",
+          "local": {
+            "path": "generated/wl1585/pins/1577-english-null.json",
+            "bytes": 20376,
+            "sha256": "75afa65e27863fe11dcefbe9155c558927f7be2351309ef850974475a8802d8f"
+          }
+        },
+        {
+          "source": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/wr1580/pins/1577-cert.json",
+          "local": {
+            "path": "generated/wl1585/pins/1577-cert.json",
+            "bytes": 18171,
+            "sha256": "2c90ef1bd0f14d1ec27d41c4200c19355577e4729cbcf27eae17c0747c49c344"
+          }
+        }
+      ],
+      "formula": {
+        "variables": 258453,
+        "clauses": 7899047,
+        "literals": 23225361
+      },
+      "replayed_messages": 9,
+      "clause_families_matched": true,
+      "topology_matched": true
+    },
+    "L1249": {
+      "archived_case": "family_fi0",
+      "known": 449,
+      "layouts": 82,
+      "identity_legal": 6,
+      "matched_status_and_layer": 82,
+      "survivors": [
+        "stride-15"
+      ],
+      "rows": [
+        {
+          "id": "stride-01",
+          "layer": "PROP",
+          "status": "UNSAT",
+          "operations": 453,
+          "seconds": 0.4980618330882862
+        },
+        {
+          "id": "stride-02",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 3.958004526793957e-06
+        },
+        {
+          "id": "stride-03",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 2.5420449674129486e-06
+        },
+        {
+          "id": "stride-04",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.0409858077764511e-06
+        },
+        {
+          "id": "stride-05",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.830079317092896e-07
+        },
+        {
+          "id": "stride-06",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.33999365568161e-07
+        },
+        {
+          "id": "stride-07",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 9.160721674561501e-07
+        },
+        {
+          "id": "stride-08",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.409820005297661e-07
+        },
+        {
+          "id": "stride-09",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.0409858077764511e-06
+        },
+        {
+          "id": "stride-10",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.84055669605732e-07
+        },
+        {
+          "id": "stride-11",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.249174475669861e-07
+        },
+        {
+          "id": "stride-12",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.330680429935455e-07
+        },
+        {
+          "id": "stride-13",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.420297384262085e-07
+        },
+        {
+          "id": "stride-14",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.669433787465096e-07
+        },
+        {
+          "id": "stride-15",
+          "layer": "clauses",
+          "status": "ROOT_COMPLETE",
+          "operations": 14235,
+          "counts": {
+            "clauses": 76688,
+            "literals": 189547,
+            "variables": 26232
+          },
+          "seconds": 0.5447504579788074
+        },
+        {
+          "id": "stride-16",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 2.9579969123005867e-06
+        },
+        {
+          "id": "stride-17",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.5419209375977516e-06
+        },
+        {
+          "id": "stride-18",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.33999365568161e-07
+        },
+        {
+          "id": "stride-19",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 7.920898497104645e-07
+        },
+        {
+          "id": "stride-20",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.1249212548136711e-06
+        },
+        {
+          "id": "stride-21",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.749775588512421e-07
+        },
+        {
+          "id": "stride-22",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.830079317092896e-07
+        },
+        {
+          "id": "stride-23",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 7.919734343886375e-07
+        },
+        {
+          "id": "stride-24",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.00000761449337e-06
+        },
+        {
+          "id": "stride-25",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 9.159557521343231e-07
+        },
+        {
+          "id": "stride-26",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.00000761449337e-06
+        },
+        {
+          "id": "stride-27",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.1669471859931946e-06
+        },
+        {
+          "id": "stride-28",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 9.160721674561501e-07
+        },
+        {
+          "id": "floor-00",
+          "layer": "PROP",
+          "status": "UNSAT",
+          "operations": 394,
+          "seconds": 0.10107937501743436
+        },
+        {
+          "id": "floor-01",
+          "layer": "PROP",
+          "status": "UNSAT",
+          "operations": 394,
+          "seconds": 0.16838437493424863
+        },
+        {
+          "id": "floor-02",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 2.00001522898674e-06
+        },
+        {
+          "id": "floor-03",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.329516276717186e-07
+        },
+        {
+          "id": "floor-04",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.670597940683365e-07
+        },
+        {
+          "id": "floor-05",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 9.170034900307655e-07
+        },
+        {
+          "id": "floor-06",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 7.080379873514175e-07
+        },
+        {
+          "id": "floor-07",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 9.579816833138466e-07
+        },
+        {
+          "id": "floor-08",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.409820005297661e-07
+        },
+        {
+          "id": "floor-09",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.125037670135498e-06
+        },
+        {
+          "id": "floor-10",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.830079317092896e-07
+        },
+        {
+          "id": "floor-11",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 3.308302257210016e-05
+        },
+        {
+          "id": "floor-12",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.0420335456728935e-06
+        },
+        {
+          "id": "floor-13",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 9.168870747089386e-07
+        },
+        {
+          "id": "floor-14",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.330680429935455e-07
+        },
+        {
+          "id": "floor-15",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.660120561718941e-07
+        },
+        {
+          "id": "floor-16",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.75093974173069e-07
+        },
+        {
+          "id": "floor-17",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 4.5902561396360397e-07
+        },
+        {
+          "id": "floor-18",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.25033862888813e-07
+        },
+        {
+          "id": "floor-19",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 7.08969309926033e-07
+        },
+        {
+          "id": "floor-20",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.084059476852417e-06
+        },
+        {
+          "id": "floor-21",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 4.5797787606716156e-07
+        },
+        {
+          "id": "floor-22",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 7.499475032091141e-07
+        },
+        {
+          "id": "floor-23",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 3.7497375160455704e-07
+        },
+        {
+          "id": "floor-24",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.00003807246685e-07
+        },
+        {
+          "id": "floor-25",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.00000761449337e-06
+        },
+        {
+          "id": "floor-26",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.1670636013150215e-06
+        },
+        {
+          "id": "floor-00-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.749775588512421e-07
+        },
+        {
+          "id": "floor-01-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 7.080379873514175e-07
+        },
+        {
+          "id": "floor-02-rev",
+          "layer": "PROP",
+          "status": "UNSAT",
+          "operations": 374,
+          "seconds": 0.0507688750512898
+        },
+        {
+          "id": "floor-03-rev",
+          "layer": "PROP",
+          "status": "UNSAT",
+          "operations": 374,
+          "seconds": 0.1429117500083521
+        },
+        {
+          "id": "floor-04-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 2.374988980591297e-06
+        },
+        {
+          "id": "floor-05-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 1.125037670135498e-06
+        },
+        {
+          "id": "floor-06-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 9.998911991715431e-07
+        },
+        {
+          "id": "floor-07-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 3.7497375160455704e-07
+        },
+        {
+          "id": "floor-08-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.420297384262085e-07
+        },
+        {
+          "id": "floor-09-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 8.749775588512421e-07
+        },
+        {
+          "id": "floor-10-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 7.08969309926033e-07
+        },
+        {
+          "id": "floor-11-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.249174475669861e-07
+        },
+        {
+          "id": "floor-12-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.660120561718941e-07
+        },
+        {
+          "id": "floor-13-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.25033862888813e-07
+        },
+        {
+          "id": "floor-14-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.670597940683365e-07
+        },
+        {
+          "id": "floor-15-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 3.3294782042503357e-07
+        },
+        {
+          "id": "floor-16-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.249174475669861e-07
+        },
+        {
+          "id": "floor-17-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.00003807246685e-07
+        },
+        {
+          "id": "floor-18-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 7.910421118140221e-07
+        },
+        {
+          "id": "floor-19-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 4.5902561396360397e-07
+        },
+        {
+          "id": "floor-20-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.420297384262085e-07
+        },
+        {
+          "id": "floor-21-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 3.330642357468605e-07
+        },
+        {
+          "id": "floor-22-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 3.3294782042503357e-07
+        },
+        {
+          "id": "floor-23-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.830079317092896e-07
+        },
+        {
+          "id": "floor-24-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 6.25033862888813e-07
+        },
+        {
+          "id": "floor-25-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 5.00003807246685e-07
+        },
+        {
+          "id": "floor-26-rev",
+          "layer": "identity",
+          "status": "UNSAT",
+          "seconds": 4.5797787606716156e-07
+        }
+      ],
+      "pins": [
+        {
+          "source": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/wr1580/pins/1458-prop",
+          "local": {
+            "path": "generated/wl1585/pins/1458-prop",
+            "bytes": 265176,
+            "sha256": "365c52c962b3f3dea7e1feefca4c7be40198458a60d188805f96fe136d9b4ce0"
+          }
+        },
+        {
+          "source": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/wr1580/pins/family_fi0.txt",
+          "local": {
+            "path": "generated/wl1585/pins/family_fi0.txt",
+            "bytes": 15542,
+            "sha256": "c99501aca8b124cf696a7acf0f721a5a98fff750a417239022c7347afb93e179"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "utc": "2026-11-22T02:45:13.785058+00:00",
+  "elapsed_awake_seconds": 4924.768917833921,
+  "remaining_awake_seconds": 7675.231082166079,
+  "free_disk_bytes": 142131200000,
+  "status": "SEALED",
+  "runs": {
+    "wrong-en1-stride-01": {
+      "case": "en1",
+      "layout": "stride-01",
+      "arm": "R1",
+      "timing": {
+        "reaped": true,
+        "budget_seconds": 600,
+        "launched_utc": "2026-11-22T02:44:38.020796+00:00",
+        "finished_utc": "2026-11-22T02:45:13.335476+00:00",
+        "awake_seconds": 35.314598458004184,
+        "cpu_seconds": 19.871143,
+        "peak_rss_bytes": 2097479680,
+        "exit_code": 0,
+        "free_disk_bytes": 142131200000,
+        "free_plus_inactive_bytes": 14699528192,
+        "second_child_deferred": false,
+        "status": "UNSAT",
+        "watchdog": null
+      },
+      "solver": {
+        "status": "UNSAT",
+        "law": "W4",
+        "elapsed": 34.56030670797918,
+        "arm": "R1",
+        "build_and_root_seconds": 21.847516083042137,
+        "initial_root_consistent": true,
+        "initial_cnf": {
+          "variables": 263988,
+          "clauses": 7887106,
+          "literals": 23183944
+        },
+        "current_cnf": {
+          "variables": 263988,
+          "clauses": 7887106,
+          "literals": 23183944
+        },
+        "initial_families": {
+          "key_and_root": {
+            "variables": 69372,
+            "clauses": 137722,
+            "literals": 319624
+          },
+          "prefix_deck": {
+            "variables": 127220,
+            "clauses": 25654,
+            "literals": 128270
+          },
+          "prefix_transport": {
+            "variables": 140,
+            "clauses": 7201680,
+            "literals": 21420925
+          },
+          "w4r_prefix_domains": {
+            "variables": 27106,
+            "clauses": 190095,
+            "literals": 461155
+          },
+          "w4r_prefix_links": {
+            "clauses": 331465,
+            "literals": 852990,
+            "variables": 40150
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 490,
+            "literals": 980
+          }
+        },
+        "topology": {
+          "prefix_decks": 910,
+          "prefix_states": 910,
+          "prefix_links": 909,
+          "compact_direct_links": 909,
+          "emissions": 918,
+          "w4r_path_rounds": 10,
+          "w4r_anchored_observations": 918,
+          "w4r_position_prunes": 27106,
+          "w4r_arc_prunes": 353,
+          "w4r_glyph_links": 2151,
+          "w4r_two_step_anchors": 28
+        },
+        "native_clauses": {
+          "irredundant": 7360895,
+          "redundant": 61
+        },
+        "sat": {
+          "restarts": 2,
+          "conflicts": 89,
+          "decisions": 120061,
+          "propagations": 307984
+        },
+        "first_model_seconds": null,
+        "peak_rss_bytes": 2097348608,
+        "facts": null
+      },
+      "packet": {
+        "path": "generated/wl1585/packets/wrong-en1-stride-01.json",
+        "bytes": 20361,
+        "sha256": "22600602a0986db2e4d4db3276d7a60a82bde6684ff1df382e62f91df9ccbbac"
+      },
+      "sealed_output": {
+        "path": "generated/wl1585/runs/wrong-en1-stride-01.json",
+        "bytes": 1657,
+        "sha256": "32b21ac0570b7a79f55550d68dc4585eb8cb8563922b01d7a14fee6e51fe5da5"
+      }
+    },
+    "wrong-en1-stride-02": {
+      "case": "en1",
+      "layout": "stride-02",
+      "arm": "R1",
+      "timing": {
+        "reaped": true,
+        "budget_seconds": 600,
+        "launched_utc": "2026-11-22T02:44:38.613276+00:00",
+        "finished_utc": "2026-11-22T02:45:13.780227+00:00",
+        "awake_seconds": 35.16687225003261,
+        "cpu_seconds": 19.775964000000002,
+        "peak_rss_bytes": 2076164096,
+        "exit_code": 0,
+        "free_disk_bytes": 142131200000,
+        "free_plus_inactive_bytes": 14610759680,
+        "second_child_deferred": false,
+        "status": "UNSAT",
+        "watchdog": null
+      },
+      "solver": {
+        "status": "UNSAT",
+        "law": "W4",
+        "elapsed": 34.55343137506861,
+        "arm": "R1",
+        "build_and_root_seconds": 22.022059833048843,
+        "initial_root_consistent": true,
+        "initial_cnf": {
+          "variables": 263963,
+          "clauses": 7887057,
+          "literals": 23183821
+        },
+        "current_cnf": {
+          "variables": 263963,
+          "clauses": 7887057,
+          "literals": 23183821
+        },
+        "initial_families": {
+          "key_and_root": {
+            "variables": 69347,
+            "clauses": 137673,
+            "literals": 319501
+          },
+          "prefix_deck": {
+            "variables": 127220,
+            "clauses": 25654,
+            "literals": 128270
+          },
+          "prefix_transport": {
+            "variables": 140,
+            "clauses": 7201680,
+            "literals": 21420925
+          },
+          "w4r_prefix_domains": {
+            "variables": 27106,
+            "clauses": 190095,
+            "literals": 461155
+          },
+          "w4r_prefix_links": {
+            "clauses": 331465,
+            "literals": 852990,
+            "variables": 40150
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 490,
+            "literals": 980
+          }
+        },
+        "topology": {
+          "prefix_decks": 910,
+          "prefix_states": 910,
+          "prefix_links": 909,
+          "compact_direct_links": 909,
+          "emissions": 918,
+          "w4r_path_rounds": 10,
+          "w4r_anchored_observations": 918,
+          "w4r_position_prunes": 27106,
+          "w4r_arc_prunes": 353,
+          "w4r_glyph_links": 2151,
+          "w4r_two_step_anchors": 28
+        },
+        "native_clauses": {
+          "irredundant": 7360758,
+          "redundant": 87
+        },
+        "sat": {
+          "restarts": 1,
+          "conflicts": 118,
+          "decisions": 80098,
+          "propagations": 330877
+        },
+        "first_model_seconds": null,
+        "peak_rss_bytes": 2076033024,
+        "facts": null
+      },
+      "packet": {
+        "path": "generated/wl1585/packets/wrong-en1-stride-02.json",
+        "bytes": 20361,
+        "sha256": "6107286ba0685d4f8dd95ebc47a160bf075f6e203e30579ab494dc449f18d339"
+      },
+      "sealed_output": {
+        "path": "generated/wl1585/runs/wrong-en1-stride-02.json",
+        "bytes": 1657,
+        "sha256": "d3e9948796d6879027780a8bd23b1d7932d65d13f14efe5b7eb7b8b05c0a6e5b"
+      }
+    }
+  }
+}

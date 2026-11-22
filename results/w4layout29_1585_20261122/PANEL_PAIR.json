@@ -1,0 +1,224 @@
+{
+  "utc": "2026-11-22T02:42:06.721932+00:00",
+  "elapsed_awake_seconds": 4737.706431334023,
+  "remaining_awake_seconds": 7862.293568665977,
+  "free_disk_bytes": 142131200000,
+  "status": "SEALED",
+  "runs": {
+    "panel-fi0": {
+      "case": "fi0",
+      "layout": "stride-05",
+      "arm": "R1",
+      "timing": {
+        "reaped": true,
+        "budget_seconds": 1800,
+        "launched_utc": "2026-11-22T02:12:05.867593+00:00",
+        "finished_utc": "2026-11-22T02:14:15.122122+00:00",
+        "awake_seconds": 129.25333350000437,
+        "cpu_seconds": 70.01845599999999,
+        "peak_rss_bytes": 2186428416,
+        "exit_code": 0,
+        "free_disk_bytes": 112640000000,
+        "free_plus_inactive_bytes": 14858190848,
+        "second_child_deferred": false,
+        "status": "SAT",
+        "watchdog": null
+      },
+      "solver": {
+        "status": "SAT",
+        "law": "W4",
+        "elapsed": 128.5036769170547,
+        "arm": "R1",
+        "build_and_root_seconds": 23.661340082995594,
+        "initial_root_consistent": true,
+        "initial_cnf": {
+          "variables": 272199,
+          "clauses": 7956025,
+          "literals": 23349919
+        },
+        "current_cnf": {
+          "variables": 272199,
+          "clauses": 7956025,
+          "literals": 23349919
+        },
+        "initial_families": {
+          "key_and_root": {
+            "variables": 70438,
+            "clauses": 139828,
+            "literals": 324660
+          },
+          "prefix_deck": {
+            "variables": 127220,
+            "clauses": 25654,
+            "literals": 128270
+          },
+          "prefix_transport": {
+            "variables": 140,
+            "clauses": 7220824,
+            "literals": 21470879
+          },
+          "w4r_prefix_domains": {
+            "clauses": 249475,
+            "literals": 604435,
+            "variables": 35496
+          },
+          "w4r_prefix_links": {
+            "variables": 38905,
+            "clauses": 320058,
+            "literals": 821303
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 186,
+            "literals": 372
+          }
+        },
+        "topology": {
+          "prefix_decks": 910,
+          "prefix_states": 910,
+          "prefix_links": 909,
+          "compact_direct_links": 909,
+          "emissions": 918,
+          "w4r_path_rounds": 12,
+          "w4r_anchored_observations": 918,
+          "w4r_position_prunes": 35499,
+          "w4r_arc_prunes": 1000,
+          "w4r_glyph_links": 2253,
+          "w4r_two_step_anchors": 32
+        },
+        "native_clauses": {
+          "irredundant": 6558321,
+          "redundant": 5702
+        },
+        "sat": {
+          "restarts": 745,
+          "conflicts": 19007,
+          "decisions": 207871,
+          "propagations": 59838039
+        },
+        "first_model_seconds": 128.44903512496967,
+        "peak_rss_bytes": 2186428416,
+        "facts": null
+      },
+      "packet": {
+        "path": "generated/wl1585/packets/panel-fi0.json",
+        "bytes": 20435,
+        "sha256": "9fc85efa04d0efb02abb5a2c8c11f2a7db6f13d7d09b1acc4fb9498d2ae010a0"
+      },
+      "sealed_output": {
+        "path": "generated/wl1585/runs/panel-fi0.json",
+        "bytes": 23701,
+        "sha256": "0c33a187d8409adf2dadba7821a38af76a5b0e98f6399b5af8e6df19b40eb48e"
+      },
+      "certificate": {
+        "path": "results/w4layout29_1585_20261122/CERT_panel-fi0.json",
+        "bytes": 18441,
+        "sha256": "a950ad91efc0abc3ea277d08b5377f78dff7243ef07d2dc94ba9675961a13232"
+      }
+    },
+    "panel-en1": {
+      "case": "en1",
+      "layout": "stride-11",
+      "arm": "R1",
+      "timing": {
+        "reaped": true,
+        "budget_seconds": 1800,
+        "launched_utc": "2026-11-22T02:12:06.582310+00:00",
+        "finished_utc": "2026-11-22T02:42:06.710182+00:00",
+        "awake_seconds": 1800.1212332079886,
+        "cpu_seconds": 1393.1066520000002,
+        "peak_rss_bytes": 2481192960,
+        "exit_code": -9,
+        "free_disk_bytes": 112640000000,
+        "free_plus_inactive_bytes": 14788575232,
+        "second_child_deferred": false,
+        "status": "TIME_CAP",
+        "watchdog": "TIME_CAP"
+      },
+      "solver": {
+        "status": "CAPPED",
+        "law": "W4",
+        "elapsed": 1791.4081320000114,
+        "arm": "R1",
+        "build_and_root_seconds": 23.60496579098981,
+        "initial_root_consistent": true,
+        "initial_cnf": {
+          "variables": 264381,
+          "clauses": 7887867,
+          "literals": 23185867
+        },
+        "current_cnf": {
+          "variables": 264381,
+          "clauses": 7887867,
+          "literals": 23185867
+        },
+        "initial_families": {
+          "key_and_root": {
+            "variables": 69765,
+            "clauses": 138483,
+            "literals": 321547
+          },
+          "prefix_deck": {
+            "variables": 127220,
+            "clauses": 25654,
+            "literals": 128270
+          },
+          "prefix_transport": {
+            "variables": 140,
+            "clauses": 7201680,
+            "literals": 21420925
+          },
+          "w4r_prefix_domains": {
+            "variables": 27106,
+            "clauses": 190095,
+            "literals": 461155
+          },
+          "w4r_prefix_links": {
+            "clauses": 331465,
+            "literals": 852990,
+            "variables": 40150
+          },
+          "w4r_prefix_two_step": {
+            "clauses": 490,
+            "literals": 980
+          }
+        },
+        "topology": {
+          "prefix_decks": 910,
+          "prefix_states": 910,
+          "prefix_links": 909,
+          "compact_direct_links": 909,
+          "emissions": 918,
+          "w4r_path_rounds": 10,
+          "w4r_anchored_observations": 918,
+          "w4r_position_prunes": 27106,
+          "w4r_arc_prunes": 353,
+          "w4r_glyph_links": 2151,
+          "w4r_two_step_anchors": 28
+        },
+        "native_clauses": {
+          "irredundant": 6457803,
+          "redundant": 113683
+        },
+        "sat": {
+          "restarts": 68154,
+          "conflicts": 885550,
+          "decisions": 3234013,
+          "propagations": 3106293961
+        },
+        "first_model_seconds": null,
+        "peak_rss_bytes": 2481192960,
+        "facts": null
+      },
+      "packet": {
+        "path": "generated/wl1585/packets/panel-en1.json",
+        "bytes": 20362,
+        "sha256": "d348a487421b51d0755cbfb01e50f811d90151b52ac6fd0f762eb056dfac669a"
+      },
+      "sealed_output": {
+        "path": "generated/wl1585/runs/panel-en1.json",
+        "bytes": 1675,
+        "sha256": "da1df324a354ea676ba2b140f0fdfd4432f372b9f7ab35b917768347dd790793"
+      }
+    }
+  }
+}
