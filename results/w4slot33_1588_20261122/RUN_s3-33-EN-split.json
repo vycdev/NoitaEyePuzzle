@@ -1,0 +1,87 @@
+{
+  "status": "TIME_CAP",
+  "launched": true,
+  "cap_seconds": 1199.8786281669745,
+  "launch_utc": "2026-11-22T04:09:46.396345+00:00",
+  "launch_awake": 843500.076403958,
+  "finish_utc": "2026-11-22T04:29:46.472419+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 142131200000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 67198,
+      "inactive": 834687
+    },
+    "free_plus_inactive_bytes": 14776483840
+  },
+  "elapsed_awake_seconds": 1200.0724330419907,
+  "waited_seconds": 0.01649379206355661,
+  "cpu_seconds": 1061.078694,
+  "peak_rss_bytes": 1897611264,
+  "sampled_rss_bytes": 1897611264,
+  "kernel_rss_bytes": 1897611264,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": "TIME_CAP",
+  "raw_status": "TIME_CAP",
+  "initial_cnf": {
+    "variables": 254285,
+    "clauses": 3479605,
+    "literals": 10340660
+  },
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": null,
+  "output": {
+    "path": "generated/sl1588/runs/s3-33-EN-split.json",
+    "bytes": 871,
+    "sha256": "0bf3d4990a7310893396fa881481b62a451330ef2992040942dbbe56a5320292"
+  },
+  "log": {
+    "path": "generated/sl1588/runs/s3-33-EN-split.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "id": "s3-33-EN-split",
+  "mode": "search",
+  "variant": "split",
+  "cards": 33,
+  "language": "EN",
+  "role": "plant",
+  "input": {
+    "path": "generated/ws1584/plants/W4-33-EN.json",
+    "bytes": 20396,
+    "sha256": "ed8f7b8d402bb209ec98bba171a9c90263f97cb8ac13c6918955df8f32b2540c"
+  },
+  "key": null,
+  "build_seconds": 5.816011541988701,
+  "load_rss_bytes": 482099200,
+  "decisions": 3362117,
+  "conflicts": 495046,
+  "counters_are_lower_bounds": true,
+  "last_counter_awake_seconds": 1199.8459879999282,
+  "topology": {
+    "adjacent": 205,
+    "two_step": 18,
+    "short_paths": 43,
+    "straight_path": 1728,
+    "transitions": 909,
+    "emitted_nodes": 910
+  },
+  "family_counts": {
+    "key_and_root": {
+      "variables": 14919,
+      "clauses": 41473,
+      "literals": 95746
+    },
+    "anchor_clauses": {
+      "variables": 21254,
+      "clauses": 122966,
+      "literals": 354756
+    },
+    "transport": {
+      "variables": 218112,
+      "clauses": 3315166,
+      "literals": 9890158
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "status": "SAT",
+  "launched": true,
+  "cap_seconds": 600,
+  "launch_utc": "2026-11-22T03:37:35.609829+00:00",
+  "launch_awake": 841569.296997083,
+  "finish_utc": "2026-11-22T03:42:19.695171+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 142540800000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 100168,
+      "inactive": 840903
+    },
+    "free_plus_inactive_bytes": 15418507264
+  },
+  "elapsed_awake_seconds": 284.0842975419946,
+  "waited_seconds": 0.008386417059227824,
+  "cpu_seconds": 241.289364,
+  "peak_rss_bytes": 1386037248,
+  "sampled_rss_bytes": 1386037248,
+  "kernel_rss_bytes": 1386037248,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "SAT",
+  "initial_cnf": {
+    "variables": 184569,
+    "clauses": 2512543,
+    "literals": 7442712
+  },
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": 283.830708583002,
+  "output": {
+    "path": "generated/sl1588/runs/s2-29-EN-route.json",
+    "bytes": 22930,
+    "sha256": "c5de7d22bcc6028f45813793d6b79e35809cdbfb0feb6780ffbb7a535ead94b4"
+  },
+  "log": {
+    "path": "generated/sl1588/runs/s2-29-EN-route.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "id": "s2-29-EN-route",
+  "mode": "search",
+  "variant": "route",
+  "cards": 29,
+  "language": "EN",
+  "role": "plant",
+  "input": {
+    "path": "generated/gp1581/runs/W4-29-ENdev-floor.input.json",
+    "bytes": 20403,
+    "sha256": "ac2aa68019d8e1a94221d1579ec57840dbb4df3a65102827d2e3950cd25de8ec"
+  },
+  "key": null,
+  "build_seconds": 3.905946624930948,
+  "load_rss_bytes": 389414912,
+  "decisions": 769524,
+  "conflicts": 204550,
+  "counters_are_lower_bounds": false,
+  "last_counter_awake_seconds": 283.8307146249572,
+  "topology": {
+    "adjacent": 210,
+    "two_step": 21,
+    "short_paths": 62,
+    "straight_path": 1825,
+    "transitions": 909,
+    "emitted_nodes": 910
+  },
+  "family_counts": {
+    "key_and_root": {
+      "variables": 24923,
+      "clauses": 73909,
+      "literals": 174154
+    },
+    "anchor_clauses": {
+      "variables": 14246,
+      "clauses": 112306,
+      "literals": 335700
+    },
+    "transport": {
+      "variables": 145400,
+      "clauses": 2326328,
+      "literals": 6932858
+    }
+  },
+  "grade": {
+    "messages": 9,
+    "letters": 1027,
+    "observed_entries": 735,
+    "agreed_entries": 735,
+    "reset_slots_equal": 29,
+    "passed": true
+  }
+}
