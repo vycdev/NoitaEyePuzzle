@@ -176,7 +176,7 @@ def materialize(packet, text, readers):
 
 
 def root_text(label, book, geo, branches, master, deadline):
-    assert pin(ROOT / book["body"]["path"]) == book["body"]
+    assert same_bytes(pin(ROOT / book["body"]["path"]), book["body"])
     env = recipe()
     corpus = SOURCE["source_corpus"](book)
     branch_index = Random(seed(master, label, "branch")).randrange(len(branches))
