@@ -1,0 +1,251 @@
+{
+  "after": {
+    "awake_seconds": 374.005158,
+    "utc": "2026-11-22T20:34:14.007678+00:00"
+  },
+  "before": {
+    "awake_seconds": 373.333272,
+    "utc": "2026-11-22T20:34:13.335538+00:00"
+  },
+  "data": {
+    "constructed": {
+      "baseline_runs": [
+        {
+          "allowed": true,
+          "earlier": 1,
+          "floor": 8,
+          "start": 1,
+          "stop": 8
+        },
+        {
+          "allowed": true,
+          "earlier": 2,
+          "floor": 14,
+          "start": 9,
+          "stop": 16
+        }
+      ],
+      "forced_changes": 14,
+      "left": [
+        76,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        77,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+      ],
+      "link_cap": 8,
+      "minimum": {
+        "baseline": 2,
+        "checked_layers": [
+          {
+            "baseline_excluded": 1,
+            "cost": 1,
+            "linked_excluded": 0
+          },
+          {
+            "baseline_excluded": 13,
+            "cost": 2,
+            "linked_excluded": 2
+          },
+          {
+            "baseline_excluded": 0,
+            "cost": 3,
+            "linked_excluded": 0
+          }
+        ],
+        "completion": [
+          [
+            3,
+            [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              2,
+              9,
+              8,
+              11,
+              10,
+              13,
+              12,
+              15,
+              14,
+              17,
+              16,
+              19,
+              18,
+              21,
+              20,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              79,
+              78,
+              77,
+              80,
+              81,
+              82
+            ]
+          ]
+        ],
+        "exclusions": [
+          {
+            "additions": 8,
+            "clauses": 3506,
+            "cnf_sha256": "6d32a8a33e3fc760fe1d0cff8d3324c4308a24ea34c5af52fa95d4e40aa4909f",
+            "rup": [
+              "1643 0",
+              "133 0",
+              "-1500 -1636 0",
+              "-1594 0",
+              "187 0",
+              "1500 1601 0",
+              "1636 0",
+              "0"
+            ],
+            "rup_sha256": "5e727f6808c39f7f0258942ca7258408d20d492d4d5798b1dd07295409d41f37",
+            "schedule": [
+              0,
+              7
+            ]
+          },
+          {
+            "additions": 1,
+            "clauses": 3024,
+            "cnf_sha256": "700b44b60787d460ae981b0d3a78a81f6d2aea6dbac970754e64f16c6a6b976f",
+            "rup": [
+              "0"
+            ],
+            "rup_sha256": "a37bbbb0764cc5bf8d8c251cb1c95e3d2e142934792916ccb362ceb5902d9f0b",
+            "schedule": [
+              0,
+              8
+            ]
+          }
+        ],
+        "increase": 1,
+        "linked": 3,
+        "schedule": [
+          0,
+          1,
+          2
+        ]
+      },
+      "nominated": [
+        0,
+        8
+      ],
+      "proof": {
+        "additions": 1,
+        "clauses": 3024,
+        "cnf_sha256": "700b44b60787d460ae981b0d3a78a81f6d2aea6dbac970754e64f16c6a6b976f",
+        "rup": [
+          "0"
+        ],
+        "rup_sha256": "a37bbbb0764cc5bf8d8c251cb1c95e3d2e142934792916ccb362ceb5902d9f0b"
+      },
+      "right": [
+        78,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        79,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21
+      ]
+    },
+    "counts": {
+      "false_proofs_rejected": 1,
+      "forced_sat_checks": 360,
+      "nonunit_proof_controls": 1,
+      "projection_pairs": 74412,
+      "tiny_minima": 60,
+      "tiny_schedules": 1920,
+      "verified_tiny_refutations": 37
+    },
+    "physical": {
+      "consecutive_unequal": 194,
+      "emissions": 4320,
+      "unequal_at_end": 132,
+      "window_pairs": 240
+    }
+  },
+  "elapsed_awake_seconds": 0.67097,
+  "status": "complete",
+  "worker_cpu_seconds": 0.661951
+}
