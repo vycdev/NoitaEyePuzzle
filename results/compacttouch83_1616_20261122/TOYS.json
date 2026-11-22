@@ -1,0 +1,123 @@
+{
+  "awake_seconds": 7.028565,
+  "cases": [
+    {
+      "bound": 0,
+      "branch_nodes": 0,
+      "contributing_literals": 0,
+      "minima": [],
+      "name": "pinned line",
+      "proof_nodes": 0,
+      "reused_references": 0,
+      "truth": {
+        "true_clauses_checked": 1,
+        "true_contributing_touches": 0,
+        "true_total_touches": 18
+      },
+      "verify": {
+        "awake": 0.00041375,
+        "cpu": 0.000282
+      }
+    },
+    {
+      "bound": 3,
+      "branch_nodes": 0,
+      "contributing_literals": 9,
+      "minima": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "name": "pinned fork",
+      "proof_nodes": 3,
+      "reused_references": 0,
+      "truth": {
+        "true_clauses_checked": 3,
+        "true_contributing_touches": 3,
+        "true_total_touches": 5
+      },
+      "verify": {
+        "awake": 0.000355958,
+        "cpu": 0.000364
+      }
+    },
+    {
+      "bound": 7,
+      "branch_nodes": 0,
+      "contributing_literals": 14,
+      "minima": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "name": "mixed line",
+      "proof_nodes": 2,
+      "reused_references": 0,
+      "truth": {
+        "true_clauses_checked": 13,
+        "true_contributing_touches": 14,
+        "true_total_touches": 54
+      },
+      "verify": {
+        "awake": 0.000494125,
+        "cpu": 0.000503
+      }
+    },
+    {
+      "bound": 0,
+      "branch_nodes": 0,
+      "contributing_literals": 0,
+      "minima": [],
+      "name": "pure fork",
+      "proof_nodes": 0,
+      "reused_references": 0,
+      "truth": {
+        "true_clauses_checked": 0,
+        "true_contributing_touches": 0,
+        "true_total_touches": 0
+      },
+      "verify": {
+        "awake": 0.000187583,
+        "cpu": 0.000194
+      }
+    }
+  ],
+  "exhaustive": {
+    "exact_histogram": {
+      "0": 1,
+      "1": 941,
+      "2": 14386,
+      "3": 15392,
+      "4": 2048
+    },
+    "families": 32768,
+    "masks_per_family": 16,
+    "valid_shared_references": 32
+  },
+  "tamper_rejections": {
+    "different budget": "Short or repeated packing",
+    "forward reference": "Proof child must be an earlier node",
+    "inactive packing path index": "Invalid packing path index",
+    "invalid branch path index": "Branch path is not active",
+    "invalid packing path index": "Invalid packing path index",
+    "missing branch edge": "Branch does not cover all edges",
+    "planted touch mask": "True touch mask misses a raw clause",
+    "raw path mask": "Raw path family fingerprint mismatch",
+    "reference to a different unhit family": "Proof reference has a different active family or budget",
+    "witness mask": "Infeasible or noncanonical touch mask"
+  }
+}

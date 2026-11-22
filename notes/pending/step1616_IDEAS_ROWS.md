@@ -1,0 +1,9 @@
+# Step 1616 · COMPACTTOUCH83
+
+Compact proofs completed the card-touch experiment, with free moves scoring higher in every matched pair across both languages. The public messages required at least 107 touches under the stated assumptions, tying the bottom of the Finnish free-move range and leaving the solver handoff gate closed.
+
+| Date / tier / step | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 2026-11-22 / Tier 1 / 1616-proof | Share one-fewer refutations only for identical unhit paths and budgets. Rebuild the 32-edge path families independently. | 32,768 exhaustive families, four physical toys, ten tamper rejections and all 13 saved certificates passed. Finnish stress bound 119, with 123,375 → 1,721 bytes and 0.033 s verification. | [Report](COMPACTTOUCH83_20261122.md) · [Build](../results/compacttouch83_1616_20261122/BUILD.json) |
+| 2026-11-22 / Tier 1 / 1616-pairs | Compare W4 and conditioned free moves with the same source and deck reset. Require exact proofs and zero pure-advance controls. | Free moves higher in 4/4 per language in pilot and 16/16 per language in confirmation. All 40 pure controls zero and all 32 descriptive suffix shuffles certified. | [Pilot](../results/compacttouch83_1616_20261122/PILOT.json) · [Confirmation](../results/compacttouch83_1616_20261122/CONFIRM.json) |
+| 2026-11-22 / Tier 1 / 1616-public | Evaluate the frozen key-free touch bound once. Require a positive bound strictly outside both free-move ranges on the same side for handoff. | UNCLEAR for the free-move comparison. Bound 107, versus EN 109–149 and FI 107–136. The Finnish tie blocks a handoff. No readable text or recovery credit. | [Result](../results/compacttouch83_1616_20261122/EYE.json) · [Exact public proof](../results/compacttouch83_1616_20261122/EYE_PROOF.json) |
