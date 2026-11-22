@@ -1,0 +1,218 @@
+{
+  "utc": "2026-11-22T16:46:18.878391+00:00",
+  "awake_seconds": 420.876,
+  "remaining_seconds": 10379.124,
+  "status": "PASS",
+  "oracle": {
+    "status": "PASS",
+    "rows": [
+      {
+        "case": "shared-four-cycle",
+        "enumerated": 13824,
+        "oracle_keys": 4,
+        "all_tracked": 4,
+        "refined": 4,
+        "production_initial_rule": 4
+      },
+      {
+        "case": "multiple",
+        "enumerated": 13824,
+        "oracle_keys": 1152,
+        "all_tracked": 1152,
+        "refined": 1152,
+        "production_initial_rule": 1152
+      },
+      {
+        "case": "root-conflict",
+        "enumerated": 576,
+        "oracle_keys": 0,
+        "all_tracked": 0,
+        "refined": 0,
+        "production_initial_rule": 0
+      },
+      {
+        "case": "trajectory-conflict",
+        "enumerated": 576,
+        "oracle_keys": 0,
+        "all_tracked": 0,
+        "refined": 0,
+        "production_initial_rule": 0
+      },
+      {
+        "case": "refinement-plant",
+        "enumerated": 9120,
+        "oracle_keys": 32,
+        "all_tracked": 32,
+        "refined": 32,
+        "production_initial_rule": 32
+      }
+    ],
+    "wide_transport": {
+      "site_pairs": 841,
+      "accepted": 29,
+      "clauses": 14321
+    },
+    "toy_initial_glyph": 0,
+    "toy_packet": {
+      "n": 5,
+      "a": 1,
+      "sites": [
+        0
+      ],
+      "crib": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "names": [],
+      "moves": [],
+      "lm": "-",
+      "source_model": "-",
+      "ciphertext": [
+        [
+          0,
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "planted": {
+      "q": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "T": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "plaintext": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "refinement_evidence": [
+      {
+        "added": 4,
+        "rejected_key": {
+          "q": [
+            0,
+            2,
+            1,
+            4,
+            3
+          ],
+          "T": [
+            [
+              0,
+              4,
+              1,
+              3,
+              2
+            ]
+          ],
+          "plaintext": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "after": "UNSAT",
+        "planted_after": "SAT"
+      }
+    ],
+    "recovered": {
+      "q": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "T": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "plaintext": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "oracle_run": {
+    "tag": "oracle",
+    "status": "PASS",
+    "cap_seconds": 120,
+    "awake_seconds": 3.966,
+    "cpu_seconds": 3.711,
+    "peak_rss_bytes": 65863680,
+    "started_utc": "2026-11-22T16:46:14.910055+00:00",
+    "ended_utc": "2026-11-22T16:46:18.876025+00:00",
+    "reaped": true,
+    "exit": 0,
+    "disk_free_bytes": 136396800000,
+    "script": "cf1617_toys.py",
+    "output": {
+      "path": "generated/cf1617/runs/oracle.json",
+      "bytes": 2555,
+      "sha256": "71a4ad378cdf1376041e07378990e9e5a830aa7129da65b83fe4e054233d00dd"
+    },
+    "last_worker_status": "PASS",
+    "log": {
+      "path": "generated/cf1617/logs/oracle.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "refinements": []
+  },
+  "full_plant_replays": 27,
+  "cropped_plant_replays": 27,
+  "archived_finnish_certificate_replays": 9
+}

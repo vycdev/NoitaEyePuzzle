@@ -1,0 +1,85 @@
+{
+  "utc": "2026-11-22T16:55:36.860246+00:00",
+  "awake_seconds": 978.856,
+  "remaining_seconds": 9821.144,
+  "status": "EVALUATOR_SCHEMA_CORRECTED",
+  "adapter": {
+    "path": "scripts/cf1617_grade_fix.py",
+    "bytes": 1533,
+    "sha256": "a58800e1afd40fd6587568ba7a31856cdfcb3b1915a748b16b883c1d99ee0d62"
+  },
+  "original_freeze": {
+    "path": "results/cardflow29_1617_20261122/FREEZE.json",
+    "bytes": 21744,
+    "sha256": "d8633953dea39dd196ef1d1c40588a42629f9260b2afe058efc2fbb64b3d1d37"
+  },
+  "original_pilot_start": {
+    "utc": "2026-11-22T16:46:18.881151+00:00",
+    "awake_seconds": 420.879,
+    "remaining_seconds": 10379.121,
+    "status": "RUNNING",
+    "disk_free_bytes": 136396800000
+  },
+  "original_rows": [
+    {
+      "arm": "baseline",
+      "qualifies": false,
+      "grade": {
+        "correct": 1027,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": false,
+        "exact_messages": 0,
+        "crib_match": true,
+        "residuals": [],
+        "equivalence": {
+          "status": "EXACT_TEXT",
+          "proof": "same text as the planted witness"
+        },
+        "passed": false
+      },
+      "ending": {
+        "tag": "1580-fi1-960-baseline-ending",
+        "status": "C1_PICK",
+        "cap_seconds": 180,
+        "awake_seconds": 2.88,
+        "cpu_seconds": 2.502,
+        "peak_rss_bytes": 71221248,
+        "started_utc": "2026-11-22T16:49:26.724007+00:00",
+        "ended_utc": "2026-11-22T16:49:29.603944+00:00",
+        "reaped": true,
+        "exit": 0,
+        "disk_free_bytes": 136396800000,
+        "script": "cf1617_ending.py",
+        "output": {
+          "path": "generated/cf1617/runs/1580-fi1-960-baseline-ending.json",
+          "bytes": 44468,
+          "sha256": "83c8c38f0081c7fd6607c0acc45ab8aa32bd004af77da6676682a11cce431832"
+        },
+        "last_worker_status": "C1_PICK",
+        "log": {
+          "path": "generated/cf1617/logs/1580-fi1-960-baseline-ending.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "endings_found": 1,
+        "seed_legal": true,
+        "first_seconds": 0.03173287503886968,
+        "rule": "R2",
+        "refinements": []
+      }
+    },
+    {
+      "arm": "trajectory",
+      "qualifies": false,
+      "grade": null,
+      "ending": null
+    }
+  ],
+  "correction": "Use the packet\u2019s supplied fixed readers when worker witness omits sites",
+  "unchanged": [
+    "prefix inputs and workers",
+    "ending and C1 selection",
+    "grade thresholds"
+  ]
+}
