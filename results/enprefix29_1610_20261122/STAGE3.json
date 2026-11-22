@@ -1,0 +1,324 @@
+{
+  "utc": "2026-11-22T16:09:41.647688+00:00",
+  "awake_seconds": 9649.603,
+  "remaining_awake_seconds": 2950.397,
+  "status": "ENPREFIX-CAPS",
+  "panels": {
+    "return-clauses": {
+      "rows": {
+        "1580-en0-960": {
+          "timing": {
+            "tag": "return-clauses-1580-en0-960",
+            "status": "TIME_CAP",
+            "cap_seconds": 900,
+            "awake_seconds": 900.233,
+            "cpu_seconds": 848.376,
+            "peak_rss_bytes": 3805675520,
+            "started_utc": "2026-11-22T14:39:39.849142+00:00",
+            "ended_utc": "2026-11-22T14:54:40.085593+00:00",
+            "reaped": true,
+            "exit": -9,
+            "free_plus_inactive_bytes": 16757440512,
+            "free_disk_bytes": 135987200000,
+            "output": {
+              "path": "generated/ep1610/runs/return-clauses-1580-en0-960.json",
+              "bytes": 416,
+              "sha256": "ba8ae7d02f051e8208d7d3e9e829247b1574be269fc0505e199418ad22e532af"
+            },
+            "sat": {
+              "restarts": 36190,
+              "conflicts": 377568,
+              "decisions": 1746987,
+              "propagations": 1368251360
+            },
+            "build_seconds": 35.156927708070725,
+            "initial_cnf": {
+              "variables": 256915,
+              "clauses": 7406483,
+              "literals": 21751412
+            }
+          },
+          "details": {
+            "return_clauses": 812,
+            "short_return_clauses": 28
+          },
+          "grade": {
+            "legal": false,
+            "passed": false,
+            "reason": "no prefix certificate"
+          }
+        },
+        "1605-en1-770": {
+          "timing": {
+            "tag": "return-clauses-1605-en1-770",
+            "status": "TIME_CAP",
+            "cap_seconds": 900,
+            "awake_seconds": 900.418,
+            "cpu_seconds": 887.668,
+            "peak_rss_bytes": 3205824512,
+            "started_utc": "2026-11-22T14:54:40.100375+00:00",
+            "ended_utc": "2026-11-22T15:09:40.521710+00:00",
+            "reaped": true,
+            "exit": -9,
+            "free_plus_inactive_bytes": 16925949952,
+            "free_disk_bytes": 135987200000,
+            "output": {
+              "path": "generated/ep1610/runs/return-clauses-1605-en1-770.json",
+              "bytes": 416,
+              "sha256": "fc839519fe68a5b7ea1dbf6e13f984c8f4e3b0ad0d1328ecc45f9ace5d5f4358"
+            },
+            "sat": {
+              "restarts": 36475,
+              "conflicts": 471093,
+              "decisions": 1850992,
+              "propagations": 1683813846
+            },
+            "build_seconds": 24.53907929104753,
+            "initial_cnf": {
+              "variables": 197948,
+              "clauses": 5702262,
+              "literals": 16758807
+            }
+          },
+          "details": {
+            "return_clauses": 526,
+            "short_return_clauses": 31
+          },
+          "grade": {
+            "legal": false,
+            "passed": false,
+            "reason": "no prefix certificate"
+          }
+        }
+      },
+      "stopped": "FIRST_TWO_CAPS",
+      "reads": 0,
+      "shuffle_silence": true,
+      "regression_preserved": false
+    },
+    "support-first": {
+      "rows": {
+        "1580-en0-960": {
+          "timing": {
+            "tag": "support-first-1580-en0-960",
+            "status": "TIME_CAP",
+            "cap_seconds": 900,
+            "awake_seconds": 900.162,
+            "cpu_seconds": 888.077,
+            "peak_rss_bytes": 3695919104,
+            "started_utc": "2026-11-22T15:09:40.541352+00:00",
+            "ended_utc": "2026-11-22T15:24:40.707438+00:00",
+            "reaped": true,
+            "exit": 0,
+            "free_plus_inactive_bytes": 16328687616,
+            "free_disk_bytes": 135987200000,
+            "output": {
+              "path": "generated/ep1610/runs/support-first-1580-en0-960.json",
+              "bytes": 444,
+              "sha256": "c9c939f8fb4062abb6ba011c8d84ba30e4f722c8587d1a7dd5db632f8ad4780a"
+            },
+            "sat": {
+              "restarts": 37972,
+              "conflicts": 622770,
+              "decisions": 780955,
+              "propagations": 1653743900
+            },
+            "build_seconds": 31.718640459002927,
+            "initial_cnf": {
+              "variables": 256915,
+              "clauses": 7405671,
+              "literals": 21731802
+            }
+          },
+          "details": {
+            "return_clauses": 812,
+            "short_return_clauses": 28,
+            "preferred_sites": 40
+          },
+          "grade": {
+            "legal": false,
+            "passed": false,
+            "reason": "no prefix certificate"
+          }
+        },
+        "1605-en1-770": {
+          "timing": {
+            "tag": "support-first-1605-en1-770",
+            "status": "TIME_CAP",
+            "cap_seconds": 900,
+            "awake_seconds": 900.242,
+            "cpu_seconds": 895.817,
+            "peak_rss_bytes": 2968535040,
+            "started_utc": "2026-11-22T15:24:40.724162+00:00",
+            "ended_utc": "2026-11-22T15:39:40.971568+00:00",
+            "reaped": true,
+            "exit": 0,
+            "free_plus_inactive_bytes": 17740709888,
+            "free_disk_bytes": 136396800000,
+            "output": {
+              "path": "generated/ep1610/runs/support-first-1605-en1-770.json",
+              "bytes": 443,
+              "sha256": "6bb650ad276ae5288bd4fdd4809a547e2699cb0944606e27ba4396819ccf55e6"
+            },
+            "sat": {
+              "restarts": 48899,
+              "conflicts": 422528,
+              "decisions": 691099,
+              "propagations": 1931101108
+            },
+            "build_seconds": 23.10163345898036,
+            "initial_cnf": {
+              "variables": 197948,
+              "clauses": 5701736,
+              "literals": 16747533
+            }
+          },
+          "details": {
+            "return_clauses": 526,
+            "short_return_clauses": 31,
+            "preferred_sites": 40
+          },
+          "grade": {
+            "legal": false,
+            "passed": false,
+            "reason": "no prefix certificate"
+          }
+        }
+      },
+      "stopped": "FIRST_TWO_CAPS",
+      "reads": 0,
+      "shuffle_silence": true,
+      "regression_preserved": false
+    },
+    "ladder": {
+      "rows": {
+        "1580-en0-960": {
+          "timing": {
+            "tag": "ladder-1580-en0-960",
+            "status": "TIME_CAP",
+            "cap_seconds": 900,
+            "awake_seconds": 900.369,
+            "cpu_seconds": 892.233,
+            "peak_rss_bytes": 3533045760,
+            "started_utc": "2026-11-22T15:39:40.983176+00:00",
+            "ended_utc": "2026-11-22T15:54:41.355918+00:00",
+            "reaped": true,
+            "exit": 0,
+            "free_plus_inactive_bytes": 17730289664,
+            "free_disk_bytes": 136396800000,
+            "output": {
+              "path": "generated/ep1610/runs/ladder-1580-en0-960.json",
+              "bytes": 729,
+              "sha256": "479882c0497811a260ccc07922a779da4a89eff19f280390ccdeed2bbbca97ab"
+            },
+            "sat": {
+              "restarts": 45812,
+              "conflicts": 458464,
+              "decisions": 2213357,
+              "propagations": 1598887154
+            },
+            "build_seconds": 89.51545691699721,
+            "initial_cnf": {
+              "variables": 256915,
+              "clauses": 7405671,
+              "literals": 21731802
+            }
+          },
+          "details": {
+            "early": {
+              "cnf": {
+                "variables": 188234,
+                "clauses": 4940253,
+                "literals": 14642577
+              },
+              "status": "None",
+              "sat": {
+                "restarts": 1851,
+                "conflicts": 39782,
+                "decisions": 382290,
+                "propagations": 55786696
+              },
+              "elapsed_awake_seconds": 76.61773183301557,
+              "delayed_links": 243
+            }
+          },
+          "grade": {
+            "legal": false,
+            "passed": false,
+            "reason": "no prefix certificate"
+          }
+        },
+        "1605-en1-770": {
+          "timing": {
+            "tag": "ladder-1605-en1-770",
+            "status": "TIME_CAP",
+            "cap_seconds": 900,
+            "awake_seconds": 900.26,
+            "cpu_seconds": 889.317,
+            "peak_rss_bytes": 2841772032,
+            "started_utc": "2026-11-22T15:54:41.374397+00:00",
+            "ended_utc": "2026-11-22T16:09:41.639825+00:00",
+            "reaped": true,
+            "exit": 0,
+            "free_plus_inactive_bytes": 15647703040,
+            "free_disk_bytes": 136396800000,
+            "output": {
+              "path": "generated/ep1610/runs/ladder-1605-en1-770.json",
+              "bytes": 729,
+              "sha256": "c62bb901da9ed53edf363d19bdad20d55ef78bacdaad85590e436b9319e3aaa1"
+            },
+            "sat": {
+              "restarts": 44704,
+              "conflicts": 503267,
+              "decisions": 2312797,
+              "propagations": 1782196527
+            },
+            "build_seconds": 84.43456237495411,
+            "initial_cnf": {
+              "variables": 197948,
+              "clauses": 5701736,
+              "literals": 16747533
+            }
+          },
+          "details": {
+            "early": {
+              "cnf": {
+                "variables": 162270,
+                "clauses": 3847085,
+                "literals": 11369250
+              },
+              "status": "None",
+              "sat": {
+                "restarts": 4098,
+                "conflicts": 45291,
+                "decisions": 520208,
+                "propagations": 79782307
+              },
+              "elapsed_awake_seconds": 75.25754812499508,
+              "delayed_links": 195
+            }
+          },
+          "grade": {
+            "legal": false,
+            "passed": false,
+            "reason": "no prefix certificate"
+          }
+        }
+      },
+      "stopped": "FIRST_TWO_CAPS",
+      "reads": 0,
+      "shuffle_silence": true,
+      "regression_preserved": false
+    }
+  },
+  "winner": null,
+  "capped_english": [
+    "1580-en0-960",
+    "1605-en1-770",
+    "1580-en1-960"
+  ],
+  "regressions": [
+    "1605-en0-770",
+    "1580-fi1-960"
+  ]
+}

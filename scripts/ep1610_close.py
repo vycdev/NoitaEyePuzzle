@@ -24,16 +24,23 @@ def close():
             assert pin(path) == spec, path
             raw.append(spec)
     assert trials and all(r["reaped"] for r in trials)
+    diagnostics = [pin(WORK / f"logs/{trial['tag']}.log") for trial in trials
+                   if trial["status"] == "ERROR"]
     checkpoint("RETENTION", status="COMPLETE", kept_file_count=len(keep),
                kept_bytes=sum(path.stat().st_size for path in keep),
                retained_inputs_and_certificates=[pin(p) for p in sorted(required)],
-               raw_run_outputs=raw, removed_gib_scratch=removed,
-               reproduction=[
+               raw_run_outputs=raw, retained_error_logs=diagnostics, removed_gib_scratch=removed,
+               original_stage_commands=[
                    "~/eyeloop/venv/bin/python -B scripts/ep1610_archive.py",
                    "~/eyeloop/venv/bin/python -B scripts/ep1610_pins.py",
                    "~/eyeloop/venv/bin/python -B scripts/ep1610_run.py baseline",
                    "~/eyeloop/venv/bin/python -B scripts/ep1610_stages.py diagnosis",
                    "Use the mode order in PLAN.md for ep1610_stages.py toys and benchmark",
+               ],
+               input_regeneration=[
+                   "mkdir -p generated/ep1610/inputs",
+                   "PYTHONPATH=scripts ~/eyeloop/venv/bin/python -B -c "
+                   "'from ep1610_archive import PANEL, export; [export(case) for case in PANEL]'",
                ],
                trials_reaped=len(trials),
                sum_child_cpu_seconds=round(sum(x["cpu_seconds"] for x in trials), 3),
