@@ -204,15 +204,28 @@ def root_key(label, condition, n, plaintext, geo, master, deadline):
     layouts = candidate_layouts(n, 27, condition)
     readers = Random(seed(master, case, "readers")).choice(layouts)
     rng = Random(seed(master, case, "key"))
-    for attempt in range(MAX_DRAWS):
-        require_time(deadline)
-        q = rng.sample(range(n), n)
-        rows = [draw_row(rng, n, "W4") for _ in readers]
-        assert all(legal(row, x, readers, "W4", n) for x, row in enumerate(rows))
-        ct = encrypt(plaintext, q, rows, readers)
-        if distinct_adjacent(ct) and openings(ct) == geo["opening_pairs"]:
-            return ct, q, rows, readers, attempt
-    raise RuntimeError(f"{case}: no opening/no-repeat key within frozen bound")
+    successors = [set() for _ in readers]
+    for body in plaintext:
+        for x, y in zip(body, body[1:]):
+            successors[x].add(y)
+    q = rng.sample(range(n), n)
+    rows, attempts = [], []
+    for x, following in enumerate(successors):
+        for attempt in range(1, MAX_DRAWS + 1):
+            require_time(deadline)
+            row = draw_row(rng, n, "W4")
+            # The preceding glyph has old position readers[x]. It can repeat
+            # only if this row pulls it into the next letter's reader.
+            if all((row[readers[y]] + 1) % n != readers[x] for y in following):
+                assert legal(row, x, readers, "W4", n)
+                rows.append(row)
+                attempts.append(attempt)
+                break
+        else:
+            raise RuntimeError(f"{case}: no repeat-free W4 draw for row {x}")
+    ct = encrypt(plaintext, q, rows, readers)
+    assert distinct_adjacent(ct) and openings(ct) == geo["opening_pairs"]
+    return ct, q, rows, readers, attempts
 
 
 def packet_payload(tag, kind, ciphertext, geo, n, condition, ladder):
@@ -314,7 +327,7 @@ def freeze_generator():
                 branch_count=940, max_draws=MAX_DRAWS, masks=masks(),
                 family_layouts_29=len(candidate_layouts(29, 27, "family-F")),
                 corpus_model="1279 P, full-class projection and two edits from 940 S3 branches",
-                key_model="1577 uniform W4 draws; reject observed doubles or mismatched openings",
+                key_model="1577 uniform W4 row draws, each conditioned on no repeat for its observed successors",
                 seed_model="HMAC-SHA256 of UTF-8 label/purpose, big-endian integer, local 32-byte master",
                 null_model="1567 matched floor-prefix 899 plus fixed-background protection",
                 detector=dict(source=pin(DETECTOR_SOURCE), build=pin(DETECTOR),

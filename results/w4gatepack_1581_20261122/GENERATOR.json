@@ -16,7 +16,7 @@
   "entropy": {
     "path": "generated/gp1581/sealed/entropy.bin",
     "bytes": 32,
-    "sha256": "76fcb552aa3a853649a88108b093f990971f7d0740b81c27c6141431eaa0d284"
+    "sha256": "bb504f4ccc34cbcc9a48b106caa37954975f80c4c54f3f5fc0b7f2ebb5597318"
   },
   "branch_count": 940,
   "max_draws": 4096,
@@ -90,7 +90,7 @@
   },
   "family_layouts_29": 81,
   "corpus_model": "1279 P, full-class projection and two edits from 940 S3 branches",
-  "key_model": "1577 uniform W4 draws; reject observed doubles or mismatched openings",
+  "key_model": "1577 uniform W4 row draws, each conditioned on no repeat for its observed successors",
   "seed_model": "HMAC-SHA256 of UTF-8 label/purpose, big-endian integer, local 32-byte master",
   "null_model": "1567 matched floor-prefix 899 plus fixed-background protection",
   "detector": {
@@ -113,8 +113,8 @@
   "inputs": [
     {
       "path": "scripts/gp1581_pack.py",
-      "bytes": 16079,
-      "sha256": "0df2625f4c550bff40ff52e3d46cf49d385dfe671ad35ba623c174ad9a6da0c2"
+      "bytes": 16604,
+      "sha256": "14e686310077eaa850aab6f334e321ec76e9514714113984373ab71820297f24"
     },
     {
       "path": "scripts/gp1581_runtime.py",
@@ -203,8 +203,8 @@
     },
     {
       "path": "results/w4gatepack_1581_20261122/PLAN.md",
-      "bytes": 7675,
-      "sha256": "b5d8de13ba038f36397c11a9624a2de306bcff21050b8d107502473f2d3a4b59"
+      "bytes": 7960,
+      "sha256": "bb27334fd559d7e43026cbe6b90ee9aac3a32bd09fac85577f277fc162fc5707"
     },
     {
       "path": "results/w4gatepack_1581_20261122/START.json",
