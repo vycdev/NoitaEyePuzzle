@@ -1,0 +1,84 @@
+{
+  "utc": "2026-11-22T10:01:03.966190+00:00",
+  "awake_seconds": 5486.945336167002,
+  "remaining_seconds": 7113.054542207974,
+  "status": "FIPREFIX-CAPS",
+  "remedies": [
+    {
+      "plant": "1577-fi",
+      "known": 960,
+      "remedy": "ports-linked",
+      "status": "TIME_CAP",
+      "awake": 900.1142464169534,
+      "cpu": 878.647726,
+      "peak_rss_bytes": 2177990656,
+      "clauses": 4291834,
+      "phase_b_status": null,
+      "readable": 0,
+      "pick_correct": null,
+      "phase_a_full_grade": null,
+      "qualified": false
+    },
+    {
+      "plant": "1577-fi",
+      "known": 960,
+      "remedy": "ports-prefix",
+      "status": "TIME_CAP",
+      "awake": 900.2671291669831,
+      "cpu": 868.010385,
+      "peak_rss_bytes": 1592623104,
+      "clauses": 2992445,
+      "phase_b_status": null,
+      "readable": 0,
+      "pick_correct": null,
+      "phase_a_full_grade": null,
+      "qualified": false
+    },
+    {
+      "plant": "1577-fi",
+      "known": 960,
+      "remedy": "ports-full",
+      "status": "TIME_CAP",
+      "awake": 900.1209975829115,
+      "cpu": 867.960599,
+      "peak_rss_bytes": 1770913792,
+      "clauses": 3384593,
+      "phase_b_status": null,
+      "readable": 0,
+      "pick_correct": null,
+      "phase_a_full_grade": null,
+      "qualified": false
+    }
+  ],
+  "shuffles": [],
+  "cumulative_panel": {
+    "899": [
+      "1577-en",
+      "dev-fi"
+    ],
+    "960": [
+      "1577-en",
+      "dev-en",
+      "dev-fi"
+    ]
+  },
+  "fresh_focal_reads": [],
+  "any_readable_pool": false,
+  "skipped": [],
+  "gate_credit": 0,
+  "baseline": {
+    "path": "results/fiprefix29_1602_20261122/STAGE1.json",
+    "bytes": 64475,
+    "sha256": "23c1234ac15991e745b2a40289cec47ab4c64ab00fde1e6700db0509cdb4a3f7"
+  },
+  "panel": {
+    "path": "results/fiprefix29_1602_20261122/STAGE3.json",
+    "bytes": 82496,
+    "sha256": "a5bdc0a94d2a7f007b848a90077e46f4d9971b1638bf23961b2e0aea1c70f1cd"
+  },
+  "aggregate": {
+    "reaped_children": 8,
+    "cpu_seconds": 4827.224699,
+    "peak_rss_bytes": 3553247232
+  }
+}
