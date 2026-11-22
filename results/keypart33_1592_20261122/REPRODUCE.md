@@ -1,0 +1,9 @@
+# Reproduce KEYPART33
+
+Use the sources and Python 3.12 environment pinned in FREEZE.json. The input pins are in STAGE0.json and the step 1588 retention and stage receipts. The 29-card open material is stored at the specific step 1581 paths in the replay records. The step 1584 open master and the English public-domain text generate the 33-card plant. At 43, 57 and 83, use the pinned step 1584 files. If a pinned transfer file is absent, the controller regenerates that size locally and checks all three hashes.
+
+Use a clean experiment workspace with `generated/kp1592` and `results/keypart33_1592_20261122` directories. For a fresh timed attempt, use a fresh copy of the run directories and start receipt. Record UTC and the matching `time.clock_gettime(time.CLOCK_UPTIME_RAW)` value in START.json, plus the start disk and memory readings. Keep PLAN.md and FREEZE.json identical to the frozen copy. With `~/eyeloop/venv/bin/python -B`, run `scripts/kp1592_run.py pins`, then `scripts/kp1592_run.py validate`, then `scripts/kp1592_run.py search`. Existing RUN receipts are resumable checkpoints. Keep the two historical 29-card replay snapshots and the pinned open corpus material local. Use only the open input paths in the receipts.
+
+The watchdog records awake time, user plus system CPU time, sampled and kernel peak RSS, exit status and the last solver counters. The counters on capped children may be lower bounds. Readable synthetic practice text was part of each query.
+
+For a retained certificate, its RUN receipt identifies the original query and snapshot pins. Load the snapshot's `certificate` field and pass it with the original query to `kp1592_arms.physical`. The grader requires exact equality in forward encryption, ciphertext-driven decryption and backward replay. Compare the key with the pinned plant using `kp1592_arms.grade` for agreement on entries along the emission paths.
