@@ -1,0 +1,285 @@
+{
+  "utc": "2026-11-22T07:50:59.027367+00:00",
+  "awake_seconds": 116.85790979093872,
+  "remaining_seconds": 10683.14186654205,
+  "status": "PASS",
+  "certificates": [
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/w4layout29_1585_20261122/CERT_panel-fi0.json",
+        "bytes": 18441,
+        "sha256": "a950ad91efc0abc3ea277d08b5377f78dff7243ef07d2dc94ba9675961a13232"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi1",
+      "certificate": {
+        "path": "results/w4freeread29_1587_20261122/CERT_p1-fi1-floor-01-rev-R1.json",
+        "bytes": 18401,
+        "sha256": "6934faddac02e360b52852bbf34c870b2801c5b99b8f8849b35a1ddea39f3e5d"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "en0",
+      "certificate": {
+        "path": "results/w4freeread29_1587_20261122/CERT_p2-en0-stride-01-R1.json",
+        "bytes": 18415,
+        "sha256": "b0daa6c628b6687cc1ba059048b57b30a0979cd752ea91933e2e0e89dd37afc7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M1.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M2.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M3.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M3R.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freerot29_1594_20261122/CERT_supplied-r1-fi0.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    }
+  ],
+  "suffix_changes": 114,
+  "shuffle": {
+    "path": "generated/fr1587/packets/free-shuffle-fi0.json",
+    "bytes": 20229,
+    "sha256": "13d51efff78147e80b88955b56b8dad6f9ac4d874467eaf6cc464be18b2d583d"
+  },
+  "predecessor_clauses": {
+    "path": "results/readercore29_1596_20261122/BLOCKS_pilot-fi0.jsonl",
+    "bytes": 74038,
+    "sha256": "5fd4cf5f34c1df7bb55f8e09fe7711abbefb8c40a9b884551533eae3d600f5c1"
+  },
+  "verification": {
+    "tag": "verify-pins",
+    "status": "PASS",
+    "budget_seconds": 600,
+    "child_awake_seconds": 59.4207359169377,
+    "child_cpu_seconds": 51.805804,
+    "peak_rss_bytes": 1595162624,
+    "launch_utc": "2026-11-22T07:49:59.602888+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_disk_bytes": 140492800000,
+    "free_plus_inactive_bytes": 15340175360,
+    "packet": {
+      "path": "generated/fr1587/packets/free-fi0.json",
+      "bytes": 20229,
+      "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+    },
+    "worker": {
+      "status": "PASS",
+      "formula": {
+        "variables": 245291,
+        "clauses": 3376909,
+        "literals": 10170666
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "sparse_lane_links": 909,
+        "emissions": 39,
+        "deferred_emissions": 879,
+        "free_adjacent_pairs": 173,
+        "exact_return_endpoints": 122,
+        "exact_return_path_steps": 333,
+        "rotation_anchors": 1
+      },
+      "sat": {
+        "restarts": 3518,
+        "conflicts": 43416,
+        "decisions": 121245,
+        "propagations": 117378593
+      },
+      "cores": [
+        {
+          "source": 1,
+          "choices": 7,
+          "answer": "UNSAT",
+          "awake_seconds": 5.549875291995704,
+          "cpu_seconds": 4.450467000000001
+        },
+        {
+          "source": 27,
+          "choices": 4,
+          "answer": "UNSAT",
+          "awake_seconds": 0.8345099999569356,
+          "cpu_seconds": 0.7474710000000009
+        },
+        {
+          "source": 54,
+          "choices": 6,
+          "answer": "UNSAT",
+          "awake_seconds": 0.539108750061132,
+          "cpu_seconds": 0.477329000000001
+        },
+        {
+          "source": 81,
+          "choices": 5,
+          "answer": "UNSAT",
+          "awake_seconds": 3.9817768749780953,
+          "cpu_seconds": 3.5708339999999996
+        },
+        {
+          "source": 107,
+          "choices": 6,
+          "answer": "UNSAT",
+          "awake_seconds": 0.7155742920003831,
+          "cpu_seconds": 0.6472080000000009
+        },
+        {
+          "source": 134,
+          "choices": 5,
+          "answer": "UNSAT",
+          "awake_seconds": 7.1850327079882845,
+          "cpu_seconds": 5.99272
+        },
+        {
+          "source": 161,
+          "choices": 3,
+          "answer": "UNSAT",
+          "awake_seconds": 0.03070095891598612,
+          "cpu_seconds": 0.02800200000000075
+        },
+        {
+          "source": 188,
+          "choices": 6,
+          "answer": "UNSAT",
+          "awake_seconds": 0.9379851670237258,
+          "cpu_seconds": 0.8395190000000028
+        },
+        {
+          "source": 214,
+          "choices": 5,
+          "answer": "UNSAT",
+          "awake_seconds": 1.0488859580364078,
+          "cpu_seconds": 0.9365470000000009
+        },
+        {
+          "source": 241,
+          "choices": 6,
+          "answer": "UNSAT",
+          "awake_seconds": 3.2021983749000356,
+          "cpu_seconds": 2.853842
+        },
+        {
+          "source": 268,
+          "choices": 5,
+          "answer": "UNSAT",
+          "awake_seconds": 2.320678250049241,
+          "cpu_seconds": 2.0731080000000013
+        },
+        {
+          "source": 295,
+          "choices": 2,
+          "answer": "UNSAT",
+          "awake_seconds": 3.223631958011538,
+          "cpu_seconds": 2.8815269999999984
+        },
+        {
+          "source": 321,
+          "choices": 3,
+          "answer": "UNSAT",
+          "awake_seconds": 0.7238875839393586,
+          "cpu_seconds": 0.6581149999999987
+        },
+        {
+          "source": 348,
+          "choices": 6,
+          "answer": "UNSAT",
+          "awake_seconds": 7.833554000011645,
+          "cpu_seconds": 6.897050999999998
+        },
+        {
+          "source": 375,
+          "choices": 8,
+          "answer": "UNSAT",
+          "awake_seconds": 5.669181167031638,
+          "cpu_seconds": 5.092044999999999
+        },
+        {
+          "source": 402,
+          "choices": 8,
+          "answer": "UNSAT",
+          "awake_seconds": 0.7721787920454517,
+          "cpu_seconds": 0.6921620000000033
+        },
+        {
+          "source": 428,
+          "choices": 7,
+          "answer": "UNSAT",
+          "awake_seconds": 2.6914638750022277,
+          "cpu_seconds": 2.295113999999998
+        },
+        {
+          "source": 455,
+          "choices": 8,
+          "answer": "UNSAT",
+          "awake_seconds": 4.339775542030111,
+          "cpu_seconds": 3.88091
+        },
+        {
+          "source": 482,
+          "choices": 3,
+          "answer": "UNSAT",
+          "awake_seconds": 0.8621787499869242,
+          "cpu_seconds": 0.7747840000000039
+        },
+        {
+          "source": 509,
+          "choices": 6,
+          "answer": "UNSAT",
+          "awake_seconds": 0.4963002080330625,
+          "cpu_seconds": 0.44874300000000034
+        }
+      ]
+    }
+  }
+}
