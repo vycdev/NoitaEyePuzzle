@@ -1,3 +1,20 @@
+## Daily summary — November 22, 2026, step 1613
+
+We tried moving some of the 770 known letters between the starts of nine practice messages.
+The new placements covered two to six additional pairs of neighboring symbols per packet.
+Every packet moved fewer than the required twelve letters, so the paired recovery test and its shuffle checks stayed closed.
+The Finnish control recovered a readable ending with 1,022 of 1,027 letters correct, and a valid key accounted for all five differences.
+An exact search over the allowed placements could show whether a stronger comparison is possible.
+
+## Step 1613 · CRIBALLOC29
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1613-W4-PLACEMENT | Moving known letters can cover more directed glyph pairs while keeping starts contiguous. | At least three packets move 12 or more letters and gain at least five pair types. | Apply one strictly improving transfer at a time to four opened 770-letter masks. | NOTHING at the placement threshold. 0/4 met both criteria. Moved 2–6 letters and gained 2–6 pair types. [Report](CRIBALLOC29_20261122.md) |
+| 1613-W4-PAIRED | Better placement helps recover the hidden endings using the same solver. | Two new-only qualifying reads, no lost reads, and no shuffle alarm. | Alternate standard and new cuts with 120 seconds for search and 45 for ending recovery per arm, and 75 per required shuffle. | UNCLEAR. Paired runs and shuffles unrun after the placement stop. The FI0 960-letter control scored 1,022/1,027 with exact replay. [Report](CRIBALLOC29_20261122.md) |
+
+<!-- End step 1613 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1609
 
 We audited public catalogues and selected four works for a puzzle practice test.
