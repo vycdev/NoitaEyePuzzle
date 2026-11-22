@@ -1,0 +1,101 @@
+{
+  "utc": "2026-11-22T01:15:26.704419+00:00",
+  "elapsed_awake_seconds": 143.7042168340413,
+  "remaining_awake_seconds": 10656.295783165959,
+  "status": "PASS",
+  "generator": {
+    "path": "results/w4gatepack_1581_20261122/GENERATOR.json",
+    "bytes": 5579,
+    "sha256": "9da9e25cf58a6df2929ea72d9b16c191c1e20c1cb3c01c408e8ffc19aaa0eada"
+  },
+  "worker": {
+    "path": "scripts/fm1577_worker.py",
+    "bytes": 3988,
+    "sha256": "197f23d8cdb2e040886c7342c8f2cdb8f2a830f545ad7f5e56a402f0d17eb164"
+  },
+  "open_input": {
+    "path": "generated/gp1581/runs/W4-29-ENdev-floor.input.json",
+    "bytes": 20403,
+    "sha256": "ac2aa68019d8e1a94221d1579ec57840dbb4df3a65102827d2e3950cd25de8ec"
+  },
+  "existing_certificate": {
+    "messages": 9,
+    "letters": 1027,
+    "observed_entries": 735,
+    "agreed_entries": 735,
+    "reset_slots_equal": 29
+  },
+  "open_key_rebuild": {
+    "byte_identical": true,
+    "opening_pairs": 36,
+    "rebuilt": {
+      "path": "generated/ws1584/open-en-rebuilt.json",
+      "bytes": 14112,
+      "sha256": "ddf2f070b97732d55dc46e9634619b22113901cc870c92f43b587c38383ca430"
+    },
+    "nominal_windows": 18,
+    "copied_cells": 501,
+    "edited_comparisons": 14,
+    "relabelled_runs": 31,
+    "fixed_background_edges": 126
+  },
+  "external_master_smoke": {
+    "status": "PASS",
+    "cards": 33,
+    "messages": 9,
+    "callbacks": [
+      "root_text",
+      "root_key"
+    ]
+  },
+  "worker_replay": {
+    "status": "SAT",
+    "launched": true,
+    "cap_seconds": 810.3361946250079,
+    "launch_utc": "2026-11-22T01:14:32.663801+00:00",
+    "finish_utc": "2026-11-22T01:15:26.694094+00:00",
+    "launch_resources": {
+      "disk_free_bytes": 113049600000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 227043,
+        "inactive": 772029
+      },
+      "free_plus_inactive_bytes": 16368795648
+    },
+    "elapsed_awake_seconds": 54.03011250006966,
+    "waited_seconds": 0.013763040886260569,
+    "cpu_seconds": 46.238245,
+    "peak_rss_bytes": 3481010176,
+    "sampled_rss_bytes": 3480944640,
+    "kernel_rss_bytes": 3481010176,
+    "exit_code": 0,
+    "reaped": true,
+    "watchdog": null,
+    "raw_status": "SAT",
+    "initial_cnf": {
+      "variables": 247977,
+      "clauses": 7879394,
+      "literals": 23190206
+    },
+    "build_and_root_seconds": 14.00726308405865,
+    "first_certificate_seconds": 53.54017662501428,
+    "output": {
+      "path": "generated/ws1584/open-en-replay.json",
+      "bytes": 23587,
+      "sha256": "625a2311909964242da5cac386f3742099f250bd01c744baf2d646b84fa5f306"
+    },
+    "log": {
+      "path": "generated/ws1584/open-en-replay.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "new_certificate": {
+    "messages": 9,
+    "letters": 1027,
+    "observed_entries": 735,
+    "agreed_entries": 735,
+    "reset_slots_equal": 29
+  }
+}
