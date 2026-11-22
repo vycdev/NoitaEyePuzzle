@@ -1,6 +1,0 @@
-The pinned baseline read all 1,027 synthetic Finnish letters and replayed all nine messages exactly. The card-trajectory arm timed out without a candidate, so the English comparison and its shuffles stayed unrun.
-
-| Step | Tier 1 hypothesis and test | Result |
-| --- | --- | --- |
-| 1617-CARDFLOW29-EXACT | Join whole observed card trajectories to one bijective reset and shared unrestricted W4 rows, and add a glyph when replay fails. Compare complete key sets to an independent deck oracle. | Passed all five sets, 1,188 legal keys out of 37,920 enumerated. A frozen toy rejected one candidate by adding one glyph and retained the planted key. [Build](../../results/cardflow29_1617_20261122/BUILD.json) |
-| 1617-CARDFLOW29-PILOT | Compare the frozen baseline and trajectories on 29-card FI1 with true family-F readers and 960 supplied letters. Give each prefix 360 seconds and each ending 180 seconds. | UNCLEAR. Baseline qualified 1/1 with 1,027/1,027 and nine exact replays. Trajectories 0/1, 16 initial glyphs + 0 added, 9,339 positions, 6,892,730 clauses and zero candidates at the cap. Both shared-state negatives proved impossible. The 900/180-second English arms and shuffles stayed unrun. [Report](../CARDFLOW29_20261122.md) |

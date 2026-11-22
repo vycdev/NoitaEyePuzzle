@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "cases": {
+    "EN0-boundary": {
+      "prefix": null,
+      "ending": {}
+    },
+    "EN0-unchanged": {
+      "prefix": {
+        "messages": 9,
+        "letters": 770,
+        "readable_boundaries": 0
+      },
+      "ending": {
+        "highest_ranked": {
+          "replay": {
+            "messages": 9,
+            "letters": 1027,
+            "readable_boundaries": 0
+          },
+          "diagnostic_grade": {
+            "correct": 1018,
+            "characters": 1027,
+            "threshold": 1007,
+            "legal_key": true,
+            "exact_messages": 9,
+            "crib_match": true,
+            "residuals": [
+              {
+                "body": 2,
+                "position": 107,
+                "status": "SAT"
+              },
+              {
+                "body": 2,
+                "position": 108,
+                "status": "SAT"
+              },
+              {
+                "body": 2,
+                "position": 109,
+                "status": "SAT"
+              },
+              {
+                "body": 2,
+                "position": 110,
+                "status": "SAT"
+              },
+              {
+                "body": 2,
+                "position": 111,
+                "status": "SAT"
+              },
+              {
+                "body": 2,
+                "position": 112,
+                "status": "SAT"
+              },
+              {
+                "body": 2,
+                "position": 113,
+                "status": "SAT"
+              },
+              {
+                "body": 2,
+                "position": 114,
+                "status": "SAT"
+              },
+              {
+                "body": 2,
+                "position": 116,
+                "status": "SAT"
+              }
+            ],
+            "equivalence": {
+              "status": "SAT",
+              "proof": "supplied alternate key, independent encrypt and decrypt",
+              "exact_messages": 9
+            },
+            "passed": true
+          },
+          "selection_credit": false,
+          "c1_pool": [
+            {
+              "rank": 1,
+              "text_sha256": "bb5bbd2b62604b4cad6bc22a9f0513d020eaf72eeaee5d78b819be06388136ad",
+              "old4": -2.5522266876823334,
+              "S": -2.43345625756716,
+              "worst": -5.76797940994041
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rule": "Unselected witness grades are descriptive and never change dispatch or the qualifying counts."
+}

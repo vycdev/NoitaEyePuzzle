@@ -1,3 +1,60 @@
+## Daily summary — November 22, 2026, step 1619
+
+We added a check for the first encoded symbol after each known start in the practice solver.
+Six small checks matched exhaustive testing, and all four archived practice keys still worked.
+The unchanged solver replayed readable English with 1,018 of 1,027 letters correct, and a valid key accounted for all nine differences.
+The language check abstained, and the updated solver reached its time limit without a key.
+The pilot stopped before the other three pairs and their shuffled checks.
+
+## Step 1619 · BOUNDARYREAD29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1619-W4-BOUNDARY-EXACT | Test whether the first hidden glyph is at a reader site after the last known update. Compare the complete key sets with brute force and test fixed-key positives and a negative. | PASS. Both formulas agreed on all six finite cases, and the boundary rejected the fixed negative. Four archived plants replayed all 36 messages and survived both formulas. [Build](../results/boundaryread29_1619_20261122/BUILD.json) |
+| 1619-W4-BOUNDARY-PAIRED | Compare unchanged and first-hidden-glyph prefix searches and require both EN0 pilot arms to qualify under the pinned ending selector. | UNCLEAR. At 770 letters and 900/120 seconds, each arm qualified 0/1. The unchanged key verified in 779.170 seconds and replayed 1,018/1,027 with nine certified differences. C1 abstained. The boundary arm reached both caps without an ending. Three pairs unrun and zero shuffles triggered. [Report](BOUNDARYREAD29_20261122.md) |
+
+<!-- End step 1619 ledger rows -->
+
+<!-- Folded step1621_IDEAS_ROWS.md -->
+## Step 1621 · CLOSECOPY83
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+|---|---|---|---|---|
+| 1621a | Literal-copy walks can add arrows that make a formerly feasible shared cycle type impossible. | Every bounded proof agrees with complete tiny state assignments, and the negative toy retains two individually feasible charts. | Rebuild each proof from carried observed arrows and inverses. Compare pooled decisions with independent packing and exhaustive completions. | **Verified conditional law.** The four-card toy gains one two-link arrow and changes its shared result from feasible to impossible. The tiny suite checks 3,392 three-state implications, 158,582 chart/type decisions and 28,571 joins. [Tiny receipt](../results/closecopy83_1621_20261122/TINY.json) |
+| 1621b | Bounded closure adds enough cycle information at the chosen repaired-copy footprint to rule out controls with independent entrance products. | 8/8 feasible plants and at least 6/8 incremental exclusions on both panels, with both move laws represented. | Use two replicas of the fixed S3 geometry, dense four- and 28-offset masks, 13 signed core symbols and a shared reset. Run four free and four W4 pairs per panel. | **NOTHING at this footprint.** Pilot 8/8 plants feasible, 0/8 incremental exclusions, 0 inferred arrows across 32 charts, zero ties and caps. Confirmation and public glyph evaluation stayed closed. [Report](CLOSECOPY83_20261122.md), [pilot](../results/closecopy83_1621_20261122/PILOT.json) |
+
+Composing two observed copy links can expose a cycle that rules out a shared completion, as the four-card example demonstrates. At the frozen 83-card footprint the walks added no arrows, so every control still had a shared completion and the public glyph calculation stayed closed.
+
+<!-- Folded step1620_IDEAS_ROWS.md -->
+## Step 1620
+
+Sharing each letter's displaced sites made the card-trajectory formula smaller and preserved all legal keys in the checks. The Finnish control was proved impossible, but the positive Finnish search timed out without a candidate, so the only readable text was the archived Finnish replay.
+
+| Step | Tier 1 hypothesis and test | Result |
+| --- | --- | --- |
+| 1620-SPARSEFLOW29-EXACT | Share up to four displaced-site slots per W4 move row across wide card links in the step 1617 formula. | PASS. Wide auxiliaries fell from 49,705 to 42,996 across 8,469 links. Total variables fell from 592,677 to 585,968 and clauses from 6,892,730 to 5,733,331. All 6,946 ordered site probes, five complete key sets (1,188 legal keys), and the archived refinement witness agreed. [Build](../results/sparseflow29_1620_20261122/BUILD.json) |
+| 1620-SPARSEFLOW29-960 | Opened 29-card W4, true family-F layouts, 960 supplied letters, 360 awake seconds for each prefix and 180 for each eligible ending. | UNCLEAR. FI1 capped with zero candidates or new replays. Its archived baseline independently replayed all nine and read 1,027/1,027 with zero residuals. The identical shared-state negative proved impossible in 2.505 seconds under its 30-second cap. EN0 and its pinned suffix shuffle stayed unrun under the Finnish pilot rule. Step 1610 EN0 capped at 900 seconds. [Report](SPARSEFLOW29_20261122.md) |
+
+<!-- Folded step1618_IDEAS_ROWS.md -->
+## Step 1618 · COPYCYCLES83
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+|---|---|---|---|---|
+| 1618a | Distinct literal-copy entrances with conjugate or inverse-conjugate formal products constrain the same cycle type under a common reset and fixed letter-only right actions. | The joined path-block check agrees with exhaustive completion sets. | Reduce full before-emission prefix differences, merge identical transports and compare joined packing with tiny oracles. | **Verified conditional law.** Both packers match 158,582 chart/type checks, and 23,595 joined cases match exhaustive intersections. The eight-card example sharpens the common cycle count from 2–4 to exactly 2. [Report](COPYCYCLES83_20261122.md), [tiny checks](../results/copycycles83_1618_20261122/TINY.json). |
+| 1618b | Direct masked copy charts expose enough structure to reject independent products under the shared-type premise. | At least 6/8 verified control conflicts with feasible individuals in each panel. | Freeze one two-chart geometry and four free and four W4 pairs per panel. | **NOTHING at the tested geometry.** 0/8 controls excluded, 8/8 true and 8/8 control groups have verified pooled witnesses, and 0/16 minima tighten. All 16 exact upper searches capped. The mandatory stop leaves confirmation and public S3 unrun. [Pilot](../results/copycycles83_1618_20261122/PILOT.json), [witness audit](../results/copycycles83_1618_20261122/POOLED_WITNESSES.json). |
+
+Conjugate entrance products force literal-copy charts to share a cycle type, and exhaustive small cases confirmed the test. All eight synthetic controls still had a common completion under the observed masks, so the public branch stayed closed and no readable text appeared.
+
+<!-- Folded step1617_IDEAS_ROWS.md -->
+## Step 1617
+
+The pinned baseline read all 1,027 synthetic Finnish letters and replayed all nine messages exactly. The card-trajectory arm timed out without a candidate, so the English comparison and its shuffles stayed unrun.
+
+| Step | Tier 1 hypothesis and test | Result |
+| --- | --- | --- |
+| 1617-CARDFLOW29-EXACT | Join whole observed card trajectories to one bijective reset and shared unrestricted W4 rows, and add a glyph when replay fails. Compare complete key sets to an independent deck oracle. | Passed all five sets, 1,188 legal keys out of 37,920 enumerated. A frozen toy rejected one candidate by adding one glyph and retained the planted key. [Build](../results/cardflow29_1617_20261122/BUILD.json) |
+| 1617-CARDFLOW29-PILOT | Compare the frozen baseline and trajectories on 29-card FI1 with true family-F readers and 960 supplied letters. Give each prefix 360 seconds and each ending 180 seconds. | UNCLEAR. Baseline qualified 1/1 with 1,027/1,027 and nine exact replays. Trajectories 0/1, 16 initial glyphs + 0 added, 9,339 positions, 6,892,730 clauses and zero candidates at the cap. Both shared-state negatives proved impossible. The 900/180-second English arms and shuffles stayed unrun. [Report](CARDFLOW29_20261122.md) |
+
 ## Daily summary — November 22, 2026, step 1615
 
 We moved 34 to 40 of the 770 known letters between the starts of each of four practice sets.

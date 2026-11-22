@@ -1,8 +1,0 @@
-# Step 1618 · COPYCYCLES83
-
-| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
-|---|---|---|---|---|
-| 1618a | Distinct literal-copy entrances with conjugate or inverse-conjugate formal products constrain the same cycle type under a common reset and fixed letter-only right actions. | The joined path-block check agrees with exhaustive completion sets. | Reduce full before-emission prefix differences, merge identical transports and compare joined packing with tiny oracles. | **Verified conditional law.** Both packers match 158,582 chart/type checks, and 23,595 joined cases match exhaustive intersections. The eight-card example sharpens the common cycle count from 2–4 to exactly 2. [Report](../COPYCYCLES83_20261122.md), [tiny checks](../../results/copycycles83_1618_20261122/TINY.json). |
-| 1618b | Direct masked copy charts expose enough structure to reject independent products under the shared-type premise. | At least 6/8 verified control conflicts with feasible individuals in each panel. | Freeze one two-chart geometry and four free and four W4 pairs per panel. | **NOTHING at the tested geometry.** 0/8 controls excluded, 8/8 true and 8/8 control groups have verified pooled witnesses, and 0/16 minima tighten. All 16 exact upper searches capped. The mandatory stop leaves confirmation and public S3 unrun. [Pilot](../../results/copycycles83_1618_20261122/PILOT.json), [witness audit](../../results/copycycles83_1618_20261122/POOLED_WITNESSES.json). |
-
-Conjugate entrance products force literal-copy charts to share a cycle type, and exhaustive small cases confirmed the test. All eight synthetic controls still had a common completion under the observed masks, so the public branch stayed closed and no readable text appeared.

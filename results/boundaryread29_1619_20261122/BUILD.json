@@ -1,0 +1,357 @@
+{
+  "utc": "2026-11-22T17:21:16.830420+00:00",
+  "awake_seconds": 472.828,
+  "remaining_seconds": 13927.172,
+  "status": "PASS",
+  "toys": {
+    "status": "PASS",
+    "cases": {
+      "shared_projected_four_cycle": {
+        "baseline": 3456,
+        "boundary": 1728,
+        "detail": {
+          "observations": 2,
+          "unique_observations": 1,
+          "existing_states": 0,
+          "projected_states": 1,
+          "clauses": 6,
+          "variables": 0
+        }
+      },
+      "fixed_negative_after_update": {
+        "baseline": 3456,
+        "boundary": 1728,
+        "detail": {
+          "observations": 1,
+          "unique_observations": 1,
+          "existing_states": 0,
+          "projected_states": 1,
+          "clauses": 6,
+          "variables": 0
+        },
+        "fixed_key_status": {
+          "oracle": "prefix-only",
+          "baseline": "SAT",
+          "boundary": "UNSAT"
+        }
+      },
+      "shared_existing_state": {
+        "baseline": 864,
+        "boundary": 288,
+        "detail": {
+          "observations": 1,
+          "unique_observations": 1,
+          "existing_states": 1,
+          "projected_states": 0,
+          "clauses": 2,
+          "variables": 0
+        }
+      },
+      "no_suffix": {
+        "baseline": 864,
+        "boundary": 864,
+        "detail": {
+          "observations": 0,
+          "unique_observations": 0,
+          "existing_states": 0,
+          "projected_states": 0,
+          "clauses": 0,
+          "variables": 0
+        }
+      },
+      "empty_prefix_reset": {
+        "baseline": 1152,
+        "boundary": 1152,
+        "detail": {
+          "observations": 1,
+          "unique_observations": 1,
+          "existing_states": 1,
+          "projected_states": 0,
+          "clauses": 0,
+          "variables": 0
+        }
+      },
+      "five_cards_with_fixed_row": {
+        "baseline": 456,
+        "boundary": 76,
+        "detail": {
+          "observations": 2,
+          "unique_observations": 2,
+          "existing_states": 1,
+          "projected_states": 1,
+          "clauses": 5,
+          "variables": 0
+        }
+      }
+    }
+  },
+  "toy_run": {
+    "utc": "2026-11-22T17:19:24.889133+00:00",
+    "elapsed_awake_s": 360.887,
+    "remaining_awake_s": 14039.113,
+    "status": "PASS",
+    "started_utc": "2026-11-22T17:19:18.031384+00:00",
+    "cap_seconds": 180,
+    "seconds": 6.857,
+    "cpu_seconds": 6.459,
+    "peak_rss_bytes": 70025216,
+    "resources": {
+      "disk_free_bytes": 136396800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 435415,
+        "inactive": 566607
+      },
+      "free_plus_inactive_bytes": 16417128448
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/br1619/outputs/small-sets.json",
+      "bytes": 1833,
+      "sha256": "3169b84d6111a5fbadec5540e7a4a9c5c456c0cdf2c7eb910dc92b1ce662b49f"
+    }
+  },
+  "planted_keys": {
+    "EN0": {
+      "run": {
+        "utc": "2026-11-22T17:19:53.515375+00:00",
+        "elapsed_awake_s": 389.513,
+        "remaining_awake_s": 14010.487,
+        "status": "PASS",
+        "started_utc": "2026-11-22T17:19:24.903345+00:00",
+        "cap_seconds": 150,
+        "seconds": 28.612,
+        "cpu_seconds": 27.207,
+        "peak_rss_bytes": 820002816,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 432234,
+            "inactive": 566607
+          },
+          "free_plus_inactive_bytes": 16365010944
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/br1619/outputs/EN0-planted-key.json",
+          "bytes": 621,
+          "sha256": "e7dcd117c7f7a5c3d0399fc65464a0514ffb70ad711af38788984c02b4d127c7"
+        }
+      },
+      "status": "PASS",
+      "fixed_base": "SAT",
+      "fixed_boundary": "SAT",
+      "prefix": {
+        "messages": 9,
+        "letters": 770,
+        "readable_boundaries": 9
+      },
+      "full": {
+        "messages": 9,
+        "letters": 1027
+      },
+      "baseline_cnf": {
+        "variables": 197928,
+        "clauses": 5698967,
+        "literals": 16740357
+      },
+      "boundary_cnf": {
+        "variables": 197928,
+        "clauses": 5699471,
+        "literals": 16743381
+      },
+      "boundary": {
+        "observations": 9,
+        "unique_observations": 9,
+        "existing_states": 0,
+        "projected_states": 9,
+        "clauses": 504,
+        "variables": 0
+      },
+      "elapsed_seconds": 25.357637500041164
+    },
+    "FI1": {
+      "run": {
+        "utc": "2026-11-22T17:20:21.007084+00:00",
+        "elapsed_awake_s": 417.005,
+        "remaining_awake_s": 13982.995,
+        "status": "PASS",
+        "started_utc": "2026-11-22T17:19:53.532615+00:00",
+        "cap_seconds": 150,
+        "seconds": 27.474,
+        "cpu_seconds": 27.1,
+        "peak_rss_bytes": 809369600,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 425958,
+            "inactive": 570666
+          },
+          "free_plus_inactive_bytes": 16328687616
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/br1619/outputs/FI1-planted-key.json",
+          "bytes": 621,
+          "sha256": "96b50b30e96132cc31a3f2ea9aff487854d9b7a7161880f60e680354cc98cc24"
+        }
+      },
+      "status": "PASS",
+      "fixed_base": "SAT",
+      "fixed_boundary": "SAT",
+      "prefix": {
+        "messages": 9,
+        "letters": 770,
+        "readable_boundaries": 9
+      },
+      "full": {
+        "messages": 9,
+        "letters": 1027
+      },
+      "baseline_cnf": {
+        "variables": 198517,
+        "clauses": 5705069,
+        "literals": 16756021
+      },
+      "boundary_cnf": {
+        "variables": 198517,
+        "clauses": 5705573,
+        "literals": 16759045
+      },
+      "boundary": {
+        "observations": 9,
+        "unique_observations": 9,
+        "existing_states": 0,
+        "projected_states": 9,
+        "clauses": 504,
+        "variables": 0
+      },
+      "elapsed_seconds": 24.508763042045757
+    },
+    "FI0": {
+      "run": {
+        "utc": "2026-11-22T17:20:49.008651+00:00",
+        "elapsed_awake_s": 445.006,
+        "remaining_awake_s": 13954.994,
+        "status": "PASS",
+        "started_utc": "2026-11-22T17:20:21.025558+00:00",
+        "cap_seconds": 150,
+        "seconds": 27.983,
+        "cpu_seconds": 27.615,
+        "peak_rss_bytes": 819380224,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 353822,
+            "inactive": 600729
+          },
+          "free_plus_inactive_bytes": 15639363584
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/br1619/outputs/FI0-planted-key.json",
+          "bytes": 621,
+          "sha256": "76ef0fd0aa8e721fb2e8d1511af27758232749c0d5917c8b4f2f6b14dba72d6d"
+        }
+      },
+      "status": "PASS",
+      "fixed_base": "SAT",
+      "fixed_boundary": "SAT",
+      "prefix": {
+        "messages": 9,
+        "letters": 770,
+        "readable_boundaries": 9
+      },
+      "full": {
+        "messages": 9,
+        "letters": 1027
+      },
+      "baseline_cnf": {
+        "variables": 197502,
+        "clauses": 5698108,
+        "literals": 16736837
+      },
+      "boundary_cnf": {
+        "variables": 197502,
+        "clauses": 5698612,
+        "literals": 16739861
+      },
+      "boundary": {
+        "observations": 9,
+        "unique_observations": 9,
+        "existing_states": 0,
+        "projected_states": 9,
+        "clauses": 504,
+        "variables": 0
+      },
+      "elapsed_seconds": 24.968322666012682
+    },
+    "EN1": {
+      "run": {
+        "utc": "2026-11-22T17:21:16.827644+00:00",
+        "elapsed_awake_s": 472.825,
+        "remaining_awake_s": 13927.175,
+        "status": "PASS",
+        "started_utc": "2026-11-22T17:20:49.026919+00:00",
+        "cap_seconds": 150,
+        "seconds": 27.801,
+        "cpu_seconds": 27.455,
+        "peak_rss_bytes": 819068928,
+        "resources": {
+          "disk_free_bytes": 136396800000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 306487,
+            "inactive": 623964
+          },
+          "free_plus_inactive_bytes": 15244509184
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/br1619/outputs/EN1-planted-key.json",
+          "bytes": 621,
+          "sha256": "fbb8ca879b848cc087ebe6ef67fadce56b032de7a119a589628bed79ef5deba9"
+        }
+      },
+      "status": "PASS",
+      "fixed_base": "SAT",
+      "fixed_boundary": "SAT",
+      "prefix": {
+        "messages": 9,
+        "letters": 770,
+        "readable_boundaries": 9
+      },
+      "full": {
+        "messages": 9,
+        "letters": 1027
+      },
+      "baseline_cnf": {
+        "variables": 197948,
+        "clauses": 5701736,
+        "literals": 16747533
+      },
+      "boundary_cnf": {
+        "variables": 197948,
+        "clauses": 5702240,
+        "literals": 16750557
+      },
+      "boundary": {
+        "observations": 9,
+        "unique_observations": 9,
+        "existing_states": 0,
+        "projected_states": 9,
+        "clauses": 504,
+        "variables": 0
+      },
+      "elapsed_seconds": 24.831164332921617
+    }
+  }
+}
