@@ -1,0 +1,121 @@
+{
+  "utc": "2026-11-22T04:51:42.070072+00:00",
+  "awake_seconds": 1273.8609805830056,
+  "remaining_seconds": 9526.139019416994,
+  "free_disk_bytes": 141721600000,
+  "status": "SEALED",
+  "plan": {
+    "path": "results/freelean29_1591_20261122/PLAN.md",
+    "bytes": 4321,
+    "sha256": "5f1659b47cb8fced54c43241d8ed94f63e1c771df6b7ce44c22b1d6690308eb8"
+  },
+  "code": [
+    {
+      "path": "scripts/lf1591_paths.py",
+      "bytes": 7926,
+      "sha256": "61e52bcc07e642abd4a80c9a3ddbc874831749764bd9f573e6a75fade875390b"
+    },
+    {
+      "path": "scripts/lf1591_remedies.py",
+      "bytes": 1860,
+      "sha256": "34ec5811400260928c0ee8ec2e455931efca22f14e74298174ec0696e83cb9a5"
+    },
+    {
+      "path": "scripts/lf1591_run.py",
+      "bytes": 13568,
+      "sha256": "b38af27379380cd9530117299fab504f3f4d073a127ed682168c8fd679adc45a"
+    },
+    {
+      "path": "scripts/lf1591_runtime.py",
+      "bytes": 7653,
+      "sha256": "7965a4955f4051beb43c811f28ff94d0041c4c7021b0d3da7e8dfc1c9da28c5a"
+    },
+    {
+      "path": "scripts/lf1591_toys.py",
+      "bytes": 2869,
+      "sha256": "1ed217ff28a1a105d2fe1a0ec98a146729fd0072bcdb1b18fe2ec91f2cca07cc"
+    },
+    {
+      "path": "scripts/lf1591_worker.py",
+      "bytes": 6855,
+      "sha256": "50c1a957bb141951d93334b3bc14e45ad3102d656bd13e6e4f1cdbad5be7a550"
+    },
+    {
+      "path": "scripts/fr1587_free.py",
+      "bytes": 8646,
+      "sha256": "24911f29b1489e78d37d4164951244630f259c490bc8446d4b0351a34b6b8922"
+    },
+    {
+      "path": "scripts/fm1577_common.py",
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "path": "scripts/ck1571_transport.py",
+      "bytes": 5453,
+      "sha256": "0e6efecb744eedd3b4a4317ac21a9acd51bc594b218374bcef85dfeaec0d2043"
+    },
+    {
+      "path": "scripts/wl1585_coordinates.py",
+      "bytes": 9704,
+      "sha256": "b5420977738dfdde7481d174fd863eceada03fc00b9a5ee7158381a8ecd41c9f"
+    },
+    {
+      "path": "scripts/fm1577_encoding.py",
+      "bytes": 8326,
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+    },
+    {
+      "path": "scripts/cg1426_pool.py",
+      "bytes": 20246,
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "path": "scripts/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "scripts/sc1409_replay_sat.py",
+      "bytes": 19846,
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    }
+  ],
+  "packets": {
+    "fi0": {
+      "path": "generated/fr1587/packets/free-fi0.json",
+      "bytes": 20229,
+      "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+    },
+    "shuffle": {
+      "path": "generated/fr1587/packets/free-shuffle-fi0.json",
+      "bytes": 20229,
+      "sha256": "13d51efff78147e80b88955b56b8dad6f9ac4d874467eaf6cc464be18b2d583d"
+    },
+    "fi1": {
+      "path": "generated/lf1591/packets/free-fi1.json",
+      "bytes": 20183,
+      "sha256": "93765b244948db639cb796d2d3c11367c42667d0a80ee3c87e403c64983d1e0a"
+    },
+    "en0": {
+      "path": "generated/lf1591/packets/free-en0.json",
+      "bytes": 20219,
+      "sha256": "949ee87ac98a46d59d8df29a30772c0e759f6b5ba48d959f033bea6cac21dc06"
+    },
+    "en1": {
+      "path": "generated/lf1591/packets/free-en1.json",
+      "bytes": 20155,
+      "sha256": "3933cf4e09c1c3464d987646f7732dfa283acc1bc52b9312c10798a74cf51048"
+    }
+  },
+  "null_changes": 114,
+  "remedy_order": [
+    "space-efficient+M3R",
+    "space-efficient+M3",
+    "space-efficient",
+    "space-efficient+M2"
+  ],
+  "plant_cap": 1800,
+  "block_cap": 600,
+  "null_cap": 120
+}

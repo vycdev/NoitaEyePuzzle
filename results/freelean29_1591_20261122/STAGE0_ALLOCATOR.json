@@ -1,0 +1,2733 @@
+{
+  "utc": "2026-11-22T04:37:53.481170+00:00",
+  "awake_seconds": 445.27312229096424,
+  "remaining_seconds": 10354.726877709036,
+  "free_disk_bytes": 141721600000,
+  "status": "MEASURED",
+  "runs": [
+    {
+      "tag": "fi0-relief",
+      "remedy": "relief",
+      "mode": "diagnose",
+      "packet": {
+        "path": "generated/fr1587/packets/free-fi0.json",
+        "bytes": 20229,
+        "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+      },
+      "status": "TIME_CAP",
+      "budget_seconds": 120,
+      "awake_seconds": 120.48815720807761,
+      "cpu_seconds": 87.255895,
+      "peak_rss_bytes": 3688398848,
+      "launched_utc": "2026-11-22T04:35:52.435462+00:00",
+      "finished_utc": "2026-11-22T04:37:52.921233+00:00",
+      "exit_code": -9,
+      "reaped": true,
+      "free_plus_inactive_bytes": 17234575360,
+      "free_disk_bytes": 141721600000,
+      "solver": {
+        "status": "CAPPED",
+        "elapsed": 119.36673758307006,
+        "build_and_root_seconds": 14.837723958073184,
+        "initial_cnf": {
+          "variables": 205964,
+          "clauses": 8062203,
+          "literals": 23948865
+        },
+        "load_peak_rss_bytes": 1025097728,
+        "native_clauses": {
+          "irredundant": 8058574,
+          "redundant": 21059
+        },
+        "sat": {
+          "restarts": 7436,
+          "conflicts": 65563,
+          "decisions": 362694,
+          "propagations": 44170042
+        },
+        "topology": {
+          "prefix_decks": 910,
+          "prefix_states": 910,
+          "prefix_links": 909,
+          "compact_direct_links": 909,
+          "emissions": 918,
+          "free_adjacent_pairs": 173
+        },
+        "first_model_seconds": null,
+        "memory": [
+          {
+            "seconds": 14.838,
+            "clauses": {
+              "irredundant": 8062202,
+              "redundant": 0
+            },
+            "sat": {
+              "restarts": 0,
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 1
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376473,
+            "python_search_traced_bytes": 7312,
+            "malloc_live_bytes": 849147104,
+            "malloc_reserved_bytes": 959037440,
+            "peak_rss_bytes": 1025130496
+          },
+          {
+            "seconds": 20.498,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 231
+            },
+            "sat": {
+              "restarts": 12,
+              "conflicts": 240,
+              "decisions": 5519,
+              "propagations": 350296
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376554,
+            "python_search_traced_bytes": 15060,
+            "malloc_live_bytes": 977970704,
+            "malloc_reserved_bytes": 1692106752,
+            "peak_rss_bytes": 2033139712
+          },
+          {
+            "seconds": 22.33,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 290
+            },
+            "sat": {
+              "restarts": 36,
+              "conflicts": 480,
+              "decisions": 11814,
+              "propagations": 1342822
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376632,
+            "python_search_traced_bytes": 22468,
+            "malloc_live_bytes": 1028743504,
+            "malloc_reserved_bytes": 2249949184,
+            "peak_rss_bytes": 2579660800
+          },
+          {
+            "seconds": 23.589,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 898
+            },
+            "sat": {
+              "restarts": 90,
+              "conflicts": 1209,
+              "decisions": 25708,
+              "propagations": 2657941
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376713,
+            "python_search_traced_bytes": 30105,
+            "malloc_live_bytes": 1101033472,
+            "malloc_reserved_bytes": 2367389696,
+            "peak_rss_bytes": 2676948992
+          },
+          {
+            "seconds": 27.627,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 669
+            },
+            "sat": {
+              "restarts": 117,
+              "conflicts": 1689,
+              "decisions": 31881,
+              "propagations": 3750097
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376794,
+            "python_search_traced_bytes": 37669,
+            "malloc_live_bytes": 914208080,
+            "malloc_reserved_bytes": 2801188864,
+            "peak_rss_bytes": 3030384640
+          },
+          {
+            "seconds": 31.967,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 1094
+            },
+            "sat": {
+              "restarts": 176,
+              "conflicts": 2169,
+              "decisions": 45400,
+              "propagations": 5280750
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376875,
+            "python_search_traced_bytes": 45245,
+            "malloc_live_bytes": 888127776,
+            "malloc_reserved_bytes": 3192799232,
+            "peak_rss_bytes": 3589455872
+          },
+          {
+            "seconds": 33.215,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 1500
+            },
+            "sat": {
+              "restarts": 233,
+              "conflicts": 2651,
+              "decisions": 58343,
+              "propagations": 6770047
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376957,
+            "python_search_traced_bytes": 52949,
+            "malloc_live_bytes": 972970560,
+            "malloc_reserved_bytes": 3196993536,
+            "peak_rss_bytes": 3593175040
+          },
+          {
+            "seconds": 34.696,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 2328
+            },
+            "sat": {
+              "restarts": 303,
+              "conflicts": 3613,
+              "decisions": 73744,
+              "propagations": 8740535
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377042,
+            "python_search_traced_bytes": 61085,
+            "malloc_live_bytes": 1006613808,
+            "malloc_reserved_bytes": 3196993536,
+            "peak_rss_bytes": 3597565952
+          },
+          {
+            "seconds": 35.924,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 2768
+            },
+            "sat": {
+              "restarts": 354,
+              "conflicts": 4095,
+              "decisions": 84242,
+              "propagations": 10058644
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377125,
+            "python_search_traced_bytes": 68906,
+            "malloc_live_bytes": 1019443632,
+            "malloc_reserved_bytes": 3201187840,
+            "peak_rss_bytes": 3601219584
+          },
+          {
+            "seconds": 38.994,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 1560
+            },
+            "sat": {
+              "restarts": 372,
+              "conflicts": 4581,
+              "decisions": 88901,
+              "propagations": 10974191
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377207,
+            "python_search_traced_bytes": 76770,
+            "malloc_live_bytes": 827119040,
+            "malloc_reserved_bytes": 3209609216,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 40.856,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 1786
+            },
+            "sat": {
+              "restarts": 408,
+              "conflicts": 4821,
+              "decisions": 97186,
+              "propagations": 13593855
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376783,
+            "python_search_traced_bytes": 26860,
+            "malloc_live_bytes": 906416784,
+            "malloc_reserved_bytes": 3209609216,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 42.214,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 2181
+            },
+            "sat": {
+              "restarts": 455,
+              "conflicts": 5305,
+              "decisions": 107361,
+              "propagations": 15134800
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376859,
+            "python_search_traced_bytes": 35180,
+            "malloc_live_bytes": 945986480,
+            "malloc_reserved_bytes": 3209609216,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 43.852,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 2804
+            },
+            "sat": {
+              "restarts": 530,
+              "conflicts": 6027,
+              "decisions": 126663,
+              "propagations": 16978319
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376934,
+            "python_search_traced_bytes": 42332,
+            "malloc_live_bytes": 973421632,
+            "malloc_reserved_bytes": 3209609216,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 45.074,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 3217
+            },
+            "sat": {
+              "restarts": 594,
+              "conflicts": 6508,
+              "decisions": 142800,
+              "propagations": 18461356
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377010,
+            "python_search_traced_bytes": 49532,
+            "malloc_live_bytes": 982931184,
+            "malloc_reserved_bytes": 3209609216,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 46.855,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 3642
+            },
+            "sat": {
+              "restarts": 672,
+              "conflicts": 6990,
+              "decisions": 161872,
+              "propagations": 20659949
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377086,
+            "python_search_traced_bytes": 56724,
+            "malloc_live_bytes": 989663968,
+            "malloc_reserved_bytes": 3209609216,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 47.876,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 4064
+            },
+            "sat": {
+              "restarts": 724,
+              "conflicts": 7474,
+              "decisions": 174050,
+              "propagations": 22152159
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377161,
+            "python_search_traced_bytes": 63841,
+            "malloc_live_bytes": 993775600,
+            "malloc_reserved_bytes": 3209609216,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 49.055,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 4482
+            },
+            "sat": {
+              "restarts": 747,
+              "conflicts": 7956,
+              "decisions": 180279,
+              "propagations": 23568830
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377239,
+            "python_search_traced_bytes": 71057,
+            "malloc_live_bytes": 998206880,
+            "malloc_reserved_bytes": 3209609216,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 50.091,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 5120
+            },
+            "sat": {
+              "restarts": 812,
+              "conflicts": 8676,
+              "decisions": 194001,
+              "propagations": 25018051
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377316,
+            "python_search_traced_bytes": 78273,
+            "malloc_live_bytes": 1002265552,
+            "malloc_reserved_bytes": 3213803520,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 51.423,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 5557
+            },
+            "sat": {
+              "restarts": 875,
+              "conflicts": 9156,
+              "decisions": 208291,
+              "propagations": 26501079
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377394,
+            "python_search_traced_bytes": 85417,
+            "malloc_live_bytes": 1006782992,
+            "malloc_reserved_bytes": 3213803520,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 59.673,
+            "clauses": {
+              "irredundant": 8058577,
+              "redundant": 5372
+            },
+            "sat": {
+              "restarts": 922,
+              "conflicts": 9396,
+              "decisions": 218365,
+              "propagations": 29428744
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377469,
+            "python_search_traced_bytes": 92385,
+            "malloc_live_bytes": 867588320,
+            "malloc_reserved_bytes": 3268788224,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 60.742,
+            "clauses": {
+              "irredundant": 8058577,
+              "redundant": 5790
+            },
+            "sat": {
+              "restarts": 967,
+              "conflicts": 9876,
+              "decisions": 228499,
+              "propagations": 30557218
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377548,
+            "python_search_traced_bytes": 99713,
+            "malloc_live_bytes": 924004192,
+            "malloc_reserved_bytes": 3268788224,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 62.012,
+            "clauses": {
+              "irredundant": 8058577,
+              "redundant": 6208
+            },
+            "sat": {
+              "restarts": 1022,
+              "conflicts": 10360,
+              "decisions": 241407,
+              "propagations": 31928081
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377629,
+            "python_search_traced_bytes": 107337,
+            "malloc_live_bytes": 949579712,
+            "malloc_reserved_bytes": 3268788224,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 74.125,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 6431
+            },
+            "sat": {
+              "restarts": 1033,
+              "conflicts": 10602,
+              "decisions": 244481,
+              "propagations": 33032629
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377709,
+            "python_search_traced_bytes": 114782,
+            "malloc_live_bytes": 857381088,
+            "malloc_reserved_bytes": 3549888512,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 75.192,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 6860
+            },
+            "sat": {
+              "restarts": 1063,
+              "conflicts": 11082,
+              "decisions": 251412,
+              "propagations": 34156929
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377790,
+            "python_search_traced_bytes": 122347,
+            "malloc_live_bytes": 901986272,
+            "malloc_reserved_bytes": 3554082816,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 76.407,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 7508
+            },
+            "sat": {
+              "restarts": 1090,
+              "conflicts": 11809,
+              "decisions": 259300,
+              "propagations": 35480885
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377872,
+            "python_search_traced_bytes": 130032,
+            "malloc_live_bytes": 925392416,
+            "malloc_reserved_bytes": 3570860032,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 77.43,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 8884
+            },
+            "sat": {
+              "restarts": 1163,
+              "conflicts": 13507,
+              "decisions": 279980,
+              "propagations": 37107122
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377187,
+            "python_search_traced_bytes": 52635,
+            "malloc_live_bytes": 936272560,
+            "malloc_reserved_bytes": 3583442944,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 80.662,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 9268
+            },
+            "sat": {
+              "restarts": 1683,
+              "conflicts": 16401,
+              "decisions": 293050,
+              "propagations": 39204417
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377260,
+            "python_search_traced_bytes": 59648,
+            "malloc_live_bytes": 782275392,
+            "malloc_reserved_bytes": 3592388608,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 83.13,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 10780
+            },
+            "sat": {
+              "restarts": 3948,
+              "conflicts": 25554,
+              "decisions": 307700,
+              "propagations": 40237790
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377336,
+            "python_search_traced_bytes": 66776,
+            "malloc_live_bytes": 782520160,
+            "malloc_reserved_bytes": 3592568832,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 94.428,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 14176
+            },
+            "sat": {
+              "restarts": 5502,
+              "conflicts": 32550,
+              "decisions": 318868,
+              "propagations": 40991328
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377411,
+            "python_search_traced_bytes": 73848,
+            "malloc_live_bytes": 845519232,
+            "malloc_reserved_bytes": 3647094784,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 101.872,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 13602
+            },
+            "sat": {
+              "restarts": 6082,
+              "conflicts": 37372,
+              "decisions": 325823,
+              "propagations": 41484200
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377486,
+            "python_search_traced_bytes": 80976,
+            "malloc_live_bytes": 782039392,
+            "malloc_reserved_bytes": 3676864512,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 104.71,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 13849
+            },
+            "sat": {
+              "restarts": 6887,
+              "conflicts": 51349,
+              "decisions": 344466,
+              "propagations": 42805643
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377561,
+            "python_search_traced_bytes": 88045,
+            "malloc_live_bytes": 782090944,
+            "malloc_reserved_bytes": 3676684288,
+            "peak_rss_bytes": 3688398848
+          },
+          {
+            "seconds": 119.367,
+            "clauses": {
+              "irredundant": 8058574,
+              "redundant": 21059
+            },
+            "sat": {
+              "restarts": 7436,
+              "conflicts": 65563,
+              "decisions": 362694,
+              "propagations": 44170042
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377637,
+            "python_search_traced_bytes": 95173,
+            "malloc_live_bytes": 842846416,
+            "malloc_reserved_bytes": 3739598848,
+            "peak_rss_bytes": 3688398848
+          }
+        ],
+        "reader_domains": null,
+        "search_cnf": {
+          "variables": 205964,
+          "clauses": 8062203,
+          "literals": 23948865
+        }
+      },
+      "rss_samples": [
+        [
+          0.366,
+          58834944
+        ],
+        [
+          1.268,
+          131104768
+        ],
+        [
+          2.072,
+          189267968
+        ],
+        [
+          3.263,
+          271319040
+        ],
+        [
+          4.086,
+          325959680
+        ],
+        [
+          5.176,
+          390496256
+        ],
+        [
+          6.405,
+          477560832
+        ],
+        [
+          7.209,
+          521158656
+        ],
+        [
+          8.286,
+          639238144
+        ],
+        [
+          9.003,
+          666697728
+        ],
+        [
+          10.332,
+          722698240
+        ],
+        [
+          11.337,
+          817725440
+        ],
+        [
+          12.007,
+          846741504
+        ],
+        [
+          13.136,
+          951713792
+        ],
+        [
+          14.231,
+          995639296
+        ],
+        [
+          15.059,
+          1081589760
+        ],
+        [
+          16.205,
+          1361428480
+        ],
+        [
+          17.256,
+          1411596288
+        ],
+        [
+          18.423,
+          1477623808
+        ],
+        [
+          19.217,
+          1907671040
+        ],
+        [
+          20.294,
+          1994489856
+        ],
+        [
+          21.196,
+          2215657472
+        ],
+        [
+          22.224,
+          2571010048
+        ],
+        [
+          23.378,
+          2667331584
+        ],
+        [
+          24.099,
+          2692792320
+        ],
+        [
+          25.259,
+          2922987520
+        ],
+        [
+          26.308,
+          3022864384
+        ],
+        [
+          27.284,
+          2820063232
+        ],
+        [
+          28.001,
+          2877505536
+        ],
+        [
+          29.225,
+          3214557184
+        ],
+        [
+          30.008,
+          3217440768
+        ],
+        [
+          31.127,
+          3304112128
+        ],
+        [
+          32.253,
+          3590324224
+        ],
+        [
+          33.1,
+          3592798208
+        ],
+        [
+          34.194,
+          3595747328
+        ],
+        [
+          35.209,
+          3599007744
+        ],
+        [
+          36.402,
+          3602432000
+        ],
+        [
+          37.271,
+          3644440576
+        ],
+        [
+          38.292,
+          3624550400
+        ],
+        [
+          39.072,
+          3639541760
+        ],
+        [
+          40.118,
+          3611246592
+        ],
+        [
+          41.268,
+          3594338304
+        ],
+        [
+          42.041,
+          3594649600
+        ],
+        [
+          43.425,
+          3590684672
+        ],
+        [
+          44.253,
+          3586342912
+        ],
+        [
+          45.347,
+          3586572288
+        ],
+        [
+          46.168,
+          3583393792
+        ],
+        [
+          47.358,
+          3581018112
+        ],
+        [
+          48.085,
+          3581100032
+        ],
+        [
+          49.095,
+          3575447552
+        ],
+        [
+          50.426,
+          3508420608
+        ],
+        [
+          51.198,
+          3489447936
+        ],
+        [
+          52.164,
+          3628711936
+        ],
+        [
+          53.205,
+          3534585856
+        ],
+        [
+          54.015,
+          3585900544
+        ],
+        [
+          55.247,
+          3450994688
+        ],
+        [
+          56.009,
+          3346595840
+        ],
+        [
+          57.172,
+          3497590784
+        ],
+        [
+          58.352,
+          3517874176
+        ],
+        [
+          59.284,
+          2273574912
+        ],
+        [
+          60.075,
+          2287632384
+        ],
+        [
+          61.204,
+          2292613120
+        ],
+        [
+          62.064,
+          2294595584
+        ],
+        [
+          63.165,
+          2672476160
+        ],
+        [
+          64.164,
+          2746056704
+        ],
+        [
+          65.148,
+          2923298816
+        ],
+        [
+          66.293,
+          3106717696
+        ],
+        [
+          67.14,
+          3128016896
+        ],
+        [
+          68.108,
+          3150348288
+        ],
+        [
+          69.234,
+          3160604672
+        ],
+        [
+          70.432,
+          3133571072
+        ],
+        [
+          71.111,
+          3018555392
+        ],
+        [
+          72.23,
+          3025190912
+        ],
+        [
+          73.1,
+          3033235456
+        ],
+        [
+          74.274,
+          3012378624
+        ],
+        [
+          75.369,
+          2933129216
+        ],
+        [
+          76.211,
+          2907897856
+        ],
+        [
+          77.076,
+          2892873728
+        ],
+        [
+          78.339,
+          2993881088
+        ],
+        [
+          79.085,
+          3075489792
+        ],
+        [
+          80.171,
+          3079847936
+        ],
+        [
+          81.273,
+          3251617792
+        ],
+        [
+          82.089,
+          3269263360
+        ],
+        [
+          83.344,
+          3270672384
+        ],
+        [
+          84.1,
+          3399270400
+        ],
+        [
+          85.319,
+          3300556800
+        ],
+        [
+          86.037,
+          3099983872
+        ],
+        [
+          87.231,
+          3074752512
+        ],
+        [
+          88.231,
+          3071819776
+        ],
+        [
+          89.089,
+          3070803968
+        ],
+        [
+          90.253,
+          3064070144
+        ],
+        [
+          91.275,
+          3063267328
+        ],
+        [
+          92.042,
+          3063054336
+        ],
+        [
+          93.26,
+          3069181952
+        ],
+        [
+          94.101,
+          3071770624
+        ],
+        [
+          95.308,
+          3008593920
+        ],
+        [
+          96.013,
+          3027664896
+        ],
+        [
+          97.132,
+          2855911424
+        ],
+        [
+          98.236,
+          2979725312
+        ],
+        [
+          99.314,
+          3107389440
+        ],
+        [
+          100.093,
+          2823733248
+        ],
+        [
+          101.116,
+          2710093824
+        ],
+        [
+          102.343,
+          2746040320
+        ],
+        [
+          103.107,
+          2796683264
+        ],
+        [
+          104.278,
+          2819833856
+        ],
+        [
+          105.048,
+          2822553600
+        ],
+        [
+          106.132,
+          3043164160
+        ],
+        [
+          107.098,
+          3061006336
+        ],
+        [
+          108.358,
+          3011772416
+        ],
+        [
+          109.109,
+          3036397568
+        ],
+        [
+          110.201,
+          2981625856
+        ],
+        [
+          111.166,
+          2890104832
+        ],
+        [
+          112.196,
+          2836250624
+        ],
+        [
+          113.307,
+          2780348416
+        ],
+        [
+          114.3,
+          2437349376
+        ],
+        [
+          115.18,
+          2295185408
+        ],
+        [
+          116.265,
+          2334638080
+        ],
+        [
+          117.303,
+          2320826368
+        ],
+        [
+          118.156,
+          2288435200
+        ],
+        [
+          119.304,
+          2068103168
+        ],
+        [
+          120.308,
+          2195095552
+        ]
+      ]
+    },
+    {
+      "tag": "fi0-no-arena",
+      "remedy": "no-arena",
+      "mode": "diagnose",
+      "packet": {
+        "path": "generated/fr1587/packets/free-fi0.json",
+        "bytes": 20229,
+        "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+      },
+      "status": "TIME_CAP",
+      "budget_seconds": 120,
+      "awake_seconds": 120.6677922080271,
+      "cpu_seconds": 87.408476,
+      "peak_rss_bytes": 3198566400,
+      "launched_utc": "2026-11-22T04:35:52.813771+00:00",
+      "finished_utc": "2026-11-22T04:37:53.477045+00:00",
+      "exit_code": -9,
+      "reaped": true,
+      "free_plus_inactive_bytes": 17204199424,
+      "free_disk_bytes": 141721600000,
+      "solver": {
+        "status": "CAPPED",
+        "elapsed": 120.50225254101679,
+        "build_and_root_seconds": 14.661530041019432,
+        "initial_cnf": {
+          "variables": 205964,
+          "clauses": 8062203,
+          "literals": 23948865
+        },
+        "load_peak_rss_bytes": 1024999424,
+        "native_clauses": {
+          "irredundant": 8058601,
+          "redundant": 24093
+        },
+        "sat": {
+          "restarts": 7784,
+          "conflicts": 51166,
+          "decisions": 621147,
+          "propagations": 84371911
+        },
+        "topology": {
+          "prefix_decks": 910,
+          "prefix_states": 910,
+          "prefix_links": 909,
+          "compact_direct_links": 909,
+          "emissions": 918,
+          "free_adjacent_pairs": 173
+        },
+        "first_model_seconds": null,
+        "memory": [
+          {
+            "seconds": 14.662,
+            "clauses": {
+              "irredundant": 8062202,
+              "redundant": 0
+            },
+            "sat": {
+              "restarts": 0,
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 1
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376466,
+            "python_search_traced_bytes": 7248,
+            "malloc_live_bytes": 849121536,
+            "malloc_reserved_bytes": 954843136,
+            "peak_rss_bytes": 1025048576
+          },
+          {
+            "seconds": 20.387,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 231
+            },
+            "sat": {
+              "restarts": 12,
+              "conflicts": 240,
+              "decisions": 5519,
+              "propagations": 350296
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376551,
+            "python_search_traced_bytes": 15012,
+            "malloc_live_bytes": 978040528,
+            "malloc_reserved_bytes": 1767604224,
+            "peak_rss_bytes": 2109112320
+          },
+          {
+            "seconds": 22.2,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 290
+            },
+            "sat": {
+              "restarts": 36,
+              "conflicts": 480,
+              "decisions": 11814,
+              "propagations": 1342822
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376629,
+            "python_search_traced_bytes": 22428,
+            "malloc_live_bytes": 1028774224,
+            "malloc_reserved_bytes": 2325446656,
+            "peak_rss_bytes": 2652749824
+          },
+          {
+            "seconds": 23.593,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 898
+            },
+            "sat": {
+              "restarts": 90,
+              "conflicts": 1209,
+              "decisions": 25708,
+              "propagations": 2657941
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376711,
+            "python_search_traced_bytes": 30132,
+            "malloc_live_bytes": 1101048288,
+            "malloc_reserved_bytes": 2438692864,
+            "peak_rss_bytes": 2749939712
+          },
+          {
+            "seconds": 25.983,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 669
+            },
+            "sat": {
+              "restarts": 117,
+              "conflicts": 1689,
+              "decisions": 31881,
+              "propagations": 3750097
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376792,
+            "python_search_traced_bytes": 37704,
+            "malloc_live_bytes": 976513632,
+            "malloc_reserved_bytes": 2556182528,
+            "peak_rss_bytes": 2780430336
+          },
+          {
+            "seconds": 28.958,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 1094
+            },
+            "sat": {
+              "restarts": 176,
+              "conflicts": 2169,
+              "decisions": 45400,
+              "propagations": 5280750
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376871,
+            "python_search_traced_bytes": 45288,
+            "malloc_live_bytes": 950435920,
+            "malloc_reserved_bytes": 2935062528,
+            "peak_rss_bytes": 3074228224
+          },
+          {
+            "seconds": 30.235,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 1500
+            },
+            "sat": {
+              "restarts": 233,
+              "conflicts": 2651,
+              "decisions": 58343,
+              "propagations": 6770047
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376951,
+            "python_search_traced_bytes": 52952,
+            "malloc_live_bytes": 1035265840,
+            "malloc_reserved_bytes": 2939256832,
+            "peak_rss_bytes": 3077931008
+          },
+          {
+            "seconds": 31.506,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 2116
+            },
+            "sat": {
+              "restarts": 284,
+              "conflicts": 3373,
+              "decisions": 69664,
+              "propagations": 8150505
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377036,
+            "python_search_traced_bytes": 60976,
+            "malloc_live_bytes": 1060916608,
+            "malloc_reserved_bytes": 2939256832,
+            "peak_rss_bytes": 3080011776
+          },
+          {
+            "seconds": 32.828,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 2545
+            },
+            "sat": {
+              "restarts": 330,
+              "conflicts": 3853,
+              "decisions": 80141,
+              "propagations": 9605896
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377116,
+            "python_search_traced_bytes": 68690,
+            "malloc_live_bytes": 1077356832,
+            "malloc_reserved_bytes": 2943451136,
+            "peak_rss_bytes": 3084582912
+          },
+          {
+            "seconds": 34.911,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 1560
+            },
+            "sat": {
+              "restarts": 372,
+              "conflicts": 4581,
+              "decisions": 88901,
+              "propagations": 10974191
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377200,
+            "python_search_traced_bytes": 76694,
+            "malloc_live_bytes": 889481904,
+            "malloc_reserved_bytes": 2951905280,
+            "peak_rss_bytes": 3160358912
+          },
+          {
+            "seconds": 37.009,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 1786
+            },
+            "sat": {
+              "restarts": 408,
+              "conflicts": 4821,
+              "decisions": 97186,
+              "propagations": 13593746
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377282,
+            "python_search_traced_bytes": 84422,
+            "malloc_live_bytes": 968823808,
+            "malloc_reserved_bytes": 2951905280,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 38.522,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 2181
+            },
+            "sat": {
+              "restarts": 455,
+              "conflicts": 5305,
+              "decisions": 107361,
+              "propagations": 15134691
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376838,
+            "python_search_traced_bytes": 30984,
+            "malloc_live_bytes": 1008320192,
+            "malloc_reserved_bytes": 2951905280,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 40.126,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 2804
+            },
+            "sat": {
+              "restarts": 530,
+              "conflicts": 6027,
+              "decisions": 126663,
+              "propagations": 16978210
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376914,
+            "python_search_traced_bytes": 38696,
+            "malloc_live_bytes": 1035750752,
+            "malloc_reserved_bytes": 2951905280,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 41.474,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 3217
+            },
+            "sat": {
+              "restarts": 594,
+              "conflicts": 6508,
+              "decisions": 142800,
+              "propagations": 18461247
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 376990,
+            "python_search_traced_bytes": 45888,
+            "malloc_live_bytes": 1045268288,
+            "malloc_reserved_bytes": 2951905280,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 43.272,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 3642
+            },
+            "sat": {
+              "restarts": 672,
+              "conflicts": 6990,
+              "decisions": 161872,
+              "propagations": 20659840
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377065,
+            "python_search_traced_bytes": 53016,
+            "malloc_live_bytes": 1051997776,
+            "malloc_reserved_bytes": 2951905280,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 44.394,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 4064
+            },
+            "sat": {
+              "restarts": 724,
+              "conflicts": 7474,
+              "decisions": 174050,
+              "propagations": 22152050
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377139,
+            "python_search_traced_bytes": 60069,
+            "malloc_live_bytes": 1056100592,
+            "malloc_reserved_bytes": 2956099584,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 45.508,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 4482
+            },
+            "sat": {
+              "restarts": 747,
+              "conflicts": 7956,
+              "decisions": 180279,
+              "propagations": 23568721
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377216,
+            "python_search_traced_bytes": 67162,
+            "malloc_live_bytes": 1060520048,
+            "malloc_reserved_bytes": 2956099584,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 46.572,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 5120
+            },
+            "sat": {
+              "restarts": 812,
+              "conflicts": 8676,
+              "decisions": 194001,
+              "propagations": 25017942
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377294,
+            "python_search_traced_bytes": 74370,
+            "malloc_live_bytes": 1064583344,
+            "malloc_reserved_bytes": 2956099584,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 47.717,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 5557
+            },
+            "sat": {
+              "restarts": 875,
+              "conflicts": 9156,
+              "decisions": 208291,
+              "propagations": 26500970
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377372,
+            "python_search_traced_bytes": 81562,
+            "malloc_live_bytes": 1069115248,
+            "malloc_reserved_bytes": 2960293888,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 53.153,
+            "clauses": {
+              "irredundant": 8058604,
+              "redundant": 5374
+            },
+            "sat": {
+              "restarts": 912,
+              "conflicts": 9398,
+              "decisions": 217469,
+              "propagations": 29548877
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377448,
+            "python_search_traced_bytes": 88522,
+            "malloc_live_bytes": 941472176,
+            "malloc_reserved_bytes": 2993750016,
+            "peak_rss_bytes": 3164831744
+          },
+          {
+            "seconds": 62.582,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 6370
+            },
+            "sat": {
+              "restarts": 983,
+              "conflicts": 10607,
+              "decisions": 233243,
+              "propagations": 31617694
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377526,
+            "python_search_traced_bytes": 95703,
+            "malloc_live_bytes": 924408192,
+            "malloc_reserved_bytes": 3249717248,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 64.006,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 6797
+            },
+            "sat": {
+              "restarts": 1011,
+              "conflicts": 11092,
+              "decisions": 240777,
+              "propagations": 33175804
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377606,
+            "python_search_traced_bytes": 103247,
+            "malloc_live_bytes": 969999456,
+            "malloc_reserved_bytes": 3249717248,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 65.363,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 7228
+            },
+            "sat": {
+              "restarts": 1064,
+              "conflicts": 11575,
+              "decisions": 255434,
+              "propagations": 34707642
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377685,
+            "python_search_traced_bytes": 110860,
+            "malloc_live_bytes": 988616512,
+            "malloc_reserved_bytes": 3249717248,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 66.62,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 7669
+            },
+            "sat": {
+              "restarts": 1108,
+              "conflicts": 12055,
+              "decisions": 265722,
+              "propagations": 36222194
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377767,
+            "python_search_traced_bytes": 119012,
+            "malloc_live_bytes": 996553392,
+            "malloc_reserved_bytes": 3249717248,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 67.776,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 7888
+            },
+            "sat": {
+              "restarts": 1136,
+              "conflicts": 12295,
+              "decisions": 272262,
+              "propagations": 37180050
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377847,
+            "python_search_traced_bytes": 126508,
+            "malloc_live_bytes": 1001538496,
+            "malloc_reserved_bytes": 3249717248,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 68.884,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 8265
+            },
+            "sat": {
+              "restarts": 1181,
+              "conflicts": 12778,
+              "decisions": 281005,
+              "propagations": 38156759
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377928,
+            "python_search_traced_bytes": 134188,
+            "malloc_live_bytes": 1004685168,
+            "malloc_reserved_bytes": 3253911552,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 69.979,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 8891
+            },
+            "sat": {
+              "restarts": 1229,
+              "conflicts": 13503,
+              "decisions": 290646,
+              "propagations": 39533543
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377243,
+            "python_search_traced_bytes": 56751,
+            "malloc_live_bytes": 1008315696,
+            "malloc_reserved_bytes": 3253911552,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 71.531,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 9760
+            },
+            "sat": {
+              "restarts": 1328,
+              "conflicts": 14473,
+              "decisions": 310236,
+              "propagations": 41650622
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377318,
+            "python_search_traced_bytes": 63815,
+            "malloc_live_bytes": 1011731328,
+            "malloc_reserved_bytes": 3253911552,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 72.63,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 10172
+            },
+            "sat": {
+              "restarts": 1352,
+              "conflicts": 14953,
+              "decisions": 316875,
+              "propagations": 42923740
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377394,
+            "python_search_traced_bytes": 70935,
+            "malloc_live_bytes": 1013607392,
+            "malloc_reserved_bytes": 3253911552,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 73.941,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 10894
+            },
+            "sat": {
+              "restarts": 1412,
+              "conflicts": 15918,
+              "decisions": 332913,
+              "propagations": 44498740
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377468,
+            "python_search_traced_bytes": 77996,
+            "malloc_live_bytes": 1015844928,
+            "malloc_reserved_bytes": 3253911552,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 75.81,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 9562
+            },
+            "sat": {
+              "restarts": 1433,
+              "conflicts": 16403,
+              "decisions": 339817,
+              "propagations": 47194311
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377544,
+            "python_search_traced_bytes": 85060,
+            "malloc_live_bytes": 906471536,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 77.231,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 10531
+            },
+            "sat": {
+              "restarts": 1497,
+              "conflicts": 17604,
+              "decisions": 356302,
+              "propagations": 49145336
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377619,
+            "python_search_traced_bytes": 92180,
+            "malloc_live_bytes": 1005066432,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 78.336,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 10967
+            },
+            "sat": {
+              "restarts": 1537,
+              "conflicts": 18094,
+              "decisions": 365052,
+              "propagations": 50392373
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377695,
+            "python_search_traced_bytes": 99300,
+            "malloc_live_bytes": 1026776256,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 79.564,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 11616
+            },
+            "sat": {
+              "restarts": 1596,
+              "conflicts": 18814,
+              "decisions": 380139,
+              "propagations": 52026863
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377771,
+            "python_search_traced_bytes": 106484,
+            "malloc_live_bytes": 1044358160,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 80.905,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 12045
+            },
+            "sat": {
+              "restarts": 1633,
+              "conflicts": 19295,
+              "decisions": 389557,
+              "propagations": 53472124
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377847,
+            "python_search_traced_bytes": 113513,
+            "malloc_live_bytes": 1056882112,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 82.288,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 12673
+            },
+            "sat": {
+              "restarts": 1698,
+              "conflicts": 20023,
+              "decisions": 404568,
+              "propagations": 55301990
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377924,
+            "python_search_traced_bytes": 120566,
+            "malloc_live_bytes": 1066474096,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 83.443,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 13297
+            },
+            "sat": {
+              "restarts": 1753,
+              "conflicts": 20753,
+              "decisions": 416471,
+              "propagations": 56960517
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378002,
+            "python_search_traced_bytes": 127678,
+            "malloc_live_bytes": 1072008624,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 84.753,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 13920
+            },
+            "sat": {
+              "restarts": 1803,
+              "conflicts": 21479,
+              "decisions": 427950,
+              "propagations": 58683234
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378079,
+            "python_search_traced_bytes": 134731,
+            "malloc_live_bytes": 1076146032,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 86.273,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 14360
+            },
+            "sat": {
+              "restarts": 1874,
+              "conflicts": 21960,
+              "decisions": 445006,
+              "propagations": 60472852
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378155,
+            "python_search_traced_bytes": 141788,
+            "malloc_live_bytes": 1082167952,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 87.722,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 14808
+            },
+            "sat": {
+              "restarts": 1960,
+              "conflicts": 22447,
+              "decisions": 465052,
+              "propagations": 62347216
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378230,
+            "python_search_traced_bytes": 148845,
+            "malloc_live_bytes": 1087653456,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 88.936,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 15237
+            },
+            "sat": {
+              "restarts": 2018,
+              "conflicts": 22932,
+              "decisions": 478662,
+              "propagations": 63953135
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378307,
+            "python_search_traced_bytes": 155913,
+            "malloc_live_bytes": 1090352240,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 90.078,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 15646
+            },
+            "sat": {
+              "restarts": 2054,
+              "conflicts": 23418,
+              "decisions": 487905,
+              "propagations": 65419592
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378385,
+            "python_search_traced_bytes": 163210,
+            "malloc_live_bytes": 1092758464,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 91.329,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 16084
+            },
+            "sat": {
+              "restarts": 2105,
+              "conflicts": 23900,
+              "decisions": 500712,
+              "propagations": 66976628
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377659,
+            "python_search_traced_bytes": 81089,
+            "malloc_live_bytes": 1094691376,
+            "malloc_reserved_bytes": 3258957824,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 92.667,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 16751
+            },
+            "sat": {
+              "restarts": 2173,
+              "conflicts": 24628,
+              "decisions": 516941,
+              "propagations": 68774164
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377734,
+            "python_search_traced_bytes": 88098,
+            "malloc_live_bytes": 1098312736,
+            "malloc_reserved_bytes": 3263152128,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 93.914,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 17172
+            },
+            "sat": {
+              "restarts": 2219,
+              "conflicts": 25114,
+              "decisions": 527465,
+              "propagations": 70348362
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377810,
+            "python_search_traced_bytes": 95166,
+            "malloc_live_bytes": 1100217248,
+            "malloc_reserved_bytes": 3263152128,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 99.933,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 11553
+            },
+            "sat": {
+              "restarts": 2227,
+              "conflicts": 25609,
+              "decisions": 530971,
+              "propagations": 75061406
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377885,
+            "python_search_traced_bytes": 102234,
+            "malloc_live_bytes": 941771488,
+            "malloc_reserved_bytes": 3271540736,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 100.994,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 11753
+            },
+            "sat": {
+              "restarts": 2256,
+              "conflicts": 25855,
+              "decisions": 538064,
+              "propagations": 75907732
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 377959,
+            "python_search_traced_bytes": 109119,
+            "malloc_live_bytes": 966242960,
+            "malloc_reserved_bytes": 3271540736,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 102.516,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 12389
+            },
+            "sat": {
+              "restarts": 2302,
+              "conflicts": 26578,
+              "decisions": 550133,
+              "propagations": 77624771
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378036,
+            "python_search_traced_bytes": 116303,
+            "malloc_live_bytes": 988834464,
+            "malloc_reserved_bytes": 3271540736,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 103.82,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 12812
+            },
+            "sat": {
+              "restarts": 2347,
+              "conflicts": 27064,
+              "decisions": 560349,
+              "propagations": 79148775
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378112,
+            "python_search_traced_bytes": 123367,
+            "malloc_live_bytes": 998394800,
+            "malloc_reserved_bytes": 3271540736,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 105.259,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 13423
+            },
+            "sat": {
+              "restarts": 2400,
+              "conflicts": 27790,
+              "decisions": 574281,
+              "propagations": 81100189
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378188,
+            "python_search_traced_bytes": 130455,
+            "malloc_live_bytes": 1006975696,
+            "malloc_reserved_bytes": 3271540736,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 114.195,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 16466
+            },
+            "sat": {
+              "restarts": 3541,
+              "conflicts": 32612,
+              "decisions": 588364,
+              "propagations": 82439352
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378264,
+            "python_search_traced_bytes": 137567,
+            "malloc_live_bytes": 905874000,
+            "malloc_reserved_bytes": 3317678080,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 118.66,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 18600
+            },
+            "sat": {
+              "restarts": 4647,
+              "conflicts": 37189,
+              "decisions": 596290,
+              "propagations": 83152145
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378341,
+            "python_search_traced_bytes": 144620,
+            "malloc_live_bytes": 851804304,
+            "malloc_reserved_bytes": 3409952768,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 120.474,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 24093
+            },
+            "sat": {
+              "restarts": 7784,
+              "conflicts": 51166,
+              "decisions": 621147,
+              "propagations": 84371911
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378418,
+            "python_search_traced_bytes": 151673,
+            "malloc_live_bytes": 852918640,
+            "malloc_reserved_bytes": 3414147072,
+            "peak_rss_bytes": 3198566400
+          },
+          {
+            "seconds": 120.502,
+            "clauses": {
+              "irredundant": 8058601,
+              "redundant": 24093
+            },
+            "sat": {
+              "restarts": 7784,
+              "conflicts": 51166,
+              "decisions": 621147,
+              "propagations": 84371911
+            },
+            "cumulative_pressure_relief_bytes": 0,
+            "python_blocks": 378493,
+            "python_search_traced_bytes": 158582,
+            "malloc_live_bytes": 852976720,
+            "malloc_reserved_bytes": 3414147072,
+            "peak_rss_bytes": 3198566400
+          }
+        ],
+        "reader_domains": null,
+        "search_cnf": {
+          "variables": 205964,
+          "clauses": 8062203,
+          "literals": 23948865
+        }
+      },
+      "rss_samples": [
+        [
+          0.443,
+          58834944
+        ],
+        [
+          1.341,
+          130908160
+        ],
+        [
+          2.131,
+          189087744
+        ],
+        [
+          3.328,
+          271499264
+        ],
+        [
+          4.145,
+          325681152
+        ],
+        [
+          5.224,
+          396165120
+        ],
+        [
+          6.028,
+          453623808
+        ],
+        [
+          7.207,
+          520224768
+        ],
+        [
+          8.188,
+          632635392
+        ],
+        [
+          9.061,
+          667975680
+        ],
+        [
+          10.253,
+          720633856
+        ],
+        [
+          11.261,
+          818266112
+        ],
+        [
+          12.057,
+          854081536
+        ],
+        [
+          13.021,
+          952745984
+        ],
+        [
+          14.251,
+          1002995712
+        ],
+        [
+          15.025,
+          1081540608
+        ],
+        [
+          16.222,
+          1421230080
+        ],
+        [
+          17.156,
+          1474428928
+        ],
+        [
+          18.047,
+          1499693056
+        ],
+        [
+          19.247,
+          1979645952
+        ],
+        [
+          20.368,
+          2105442304
+        ],
+        [
+          21.229,
+          2336309248
+        ],
+        [
+          22.201,
+          2652749824
+        ],
+        [
+          23.002,
+          2721415168
+        ],
+        [
+          24.143,
+          2767355904
+        ],
+        [
+          25.227,
+          2483404800
+        ],
+        [
+          26.285,
+          2694938624
+        ],
+        [
+          27.209,
+          2714288128
+        ],
+        [
+          28.024,
+          2769764352
+        ],
+        [
+          29.267,
+          3075162112
+        ],
+        [
+          30.336,
+          3078176768
+        ],
+        [
+          31.167,
+          3079307264
+        ],
+        [
+          32.292,
+          3082944512
+        ],
+        [
+          33.159,
+          3085680640
+        ],
+        [
+          34.227,
+          3088498688
+        ],
+        [
+          35.253,
+          3160424448
+        ],
+        [
+          36.026,
+          3163897856
+        ],
+        [
+          37.193,
+          2990555136
+        ],
+        [
+          38.244,
+          3002957824
+        ],
+        [
+          39.094,
+          2976940032
+        ],
+        [
+          40.083,
+          2974433280
+        ],
+        [
+          41.334,
+          2960293888
+        ],
+        [
+          42.055,
+          2960932864
+        ],
+        [
+          43.049,
+          2958344192
+        ],
+        [
+          44.171,
+          2955231232
+        ],
+        [
+          45.421,
+          2952200192
+        ],
+        [
+          46.1,
+          2953674752
+        ],
+        [
+          47.39,
+          2954903552
+        ],
+        [
+          48.007,
+          2953412608
+        ],
+        [
+          49.031,
+          2971009024
+        ],
+        [
+          50.05,
+          3015868416
+        ],
+        [
+          51.207,
+          3037331456
+        ],
+        [
+          52.208,
+          2917171200
+        ],
+        [
+          53.211,
+          2976251904
+        ],
+        [
+          54.021,
+          2929917952
+        ],
+        [
+          55.279,
+          2993799168
+        ],
+        [
+          56.062,
+          2581610496
+        ],
+        [
+          57.103,
+          2634252288
+        ],
+        [
+          58.31,
+          2635005952
+        ],
+        [
+          59.352,
+          2649980928
+        ],
+        [
+          60.071,
+          2672001024
+        ],
+        [
+          61.084,
+          2702213120
+        ],
+        [
+          62.411,
+          3103997952
+        ],
+        [
+          63.084,
+          3113648128
+        ],
+        [
+          64.083,
+          3117645824
+        ],
+        [
+          65.124,
+          3119955968
+        ],
+        [
+          66.335,
+          3121168384
+        ],
+        [
+          67.107,
+          3122233344
+        ],
+        [
+          68.025,
+          3122774016
+        ],
+        [
+          69.194,
+          2992930816
+        ],
+        [
+          70.056,
+          2973188096
+        ],
+        [
+          71.109,
+          2942222336
+        ],
+        [
+          72.284,
+          2893709312
+        ],
+        [
+          73.113,
+          2896592896
+        ],
+        [
+          74.264,
+          2872410112
+        ],
+        [
+          75.386,
+          2886303744
+        ],
+        [
+          76.255,
+          2859532288
+        ],
+        [
+          77.083,
+          2842329088
+        ],
+        [
+          78.356,
+          2693496832
+        ],
+        [
+          79.109,
+          2651537408
+        ],
+        [
+          80.079,
+          2653159424
+        ],
+        [
+          81.342,
+          2422915072
+        ],
+        [
+          82.16,
+          2429435904
+        ],
+        [
+          83.263,
+          2324660224
+        ],
+        [
+          84.115,
+          2285256704
+        ],
+        [
+          85.347,
+          2295332864
+        ],
+        [
+          86.003,
+          2301460480
+        ],
+        [
+          87.127,
+          2311405568
+        ],
+        [
+          88.288,
+          2318450688
+        ],
+        [
+          89.056,
+          2320498688
+        ],
+        [
+          90.194,
+          2326478848
+        ],
+        [
+          91.335,
+          2328805376
+        ],
+        [
+          92.114,
+          2330198016
+        ],
+        [
+          93.27,
+          2329329664
+        ],
+        [
+          94.17,
+          2317664256
+        ],
+        [
+          95.23,
+          2224308224
+        ],
+        [
+          96.04,
+          2206613504
+        ],
+        [
+          97.146,
+          2066251776
+        ],
+        [
+          98.289,
+          1956298752
+        ],
+        [
+          99.36,
+          1969061888
+        ],
+        [
+          100.048,
+          2079965184
+        ],
+        [
+          101.161,
+          2093940736
+        ],
+        [
+          102.413,
+          2093793280
+        ],
+        [
+          103.172,
+          2094301184
+        ],
+        [
+          104.246,
+          2095661056
+        ],
+        [
+          105.085,
+          2071543808
+        ],
+        [
+          106.014,
+          2398191616
+        ],
+        [
+          107.139,
+          2440036352
+        ],
+        [
+          108.431,
+          2562048000
+        ],
+        [
+          109.151,
+          2449752064
+        ],
+        [
+          110.18,
+          2455994368
+        ],
+        [
+          111.195,
+          2424045568
+        ],
+        [
+          112.253,
+          2422489088
+        ],
+        [
+          113.245,
+          2383331328
+        ],
+        [
+          114.188,
+          2325364736
+        ],
+        [
+          115.154,
+          2435137536
+        ],
+        [
+          116.162,
+          2499035136
+        ],
+        [
+          117.345,
+          2583101440
+        ],
+        [
+          118.074,
+          2565242880
+        ],
+        [
+          119.224,
+          2414477312
+        ],
+        [
+          120.532,
+          2317762560
+        ]
+      ]
+    }
+  ]
+}
