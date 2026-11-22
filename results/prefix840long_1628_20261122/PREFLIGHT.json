@@ -1,0 +1,132 @@
+{
+  "utc": "2026-11-22T19:30:45.988017+00:00",
+  "elapsed_awake_s": 174.987,
+  "remaining_awake_s": 10625.013,
+  "status": "PASS",
+  "saved_positive": {
+    "path": "generated/fg1605/outcomes/899-W4-29-FI1-floor-selection.json",
+    "bytes": 21996,
+    "sha256": "c976b37757b475eae16873e9b898c104570f71bdbad322fd9b8b369d6e6d4edc"
+  },
+  "archived_grade": {
+    "path": "generated/fg1605/grades/899-W4-29-FI1-floor.json",
+    "bytes": 268,
+    "sha256": "e18e7568a430313a981fc1e4ef6daeb84eafb00311530a6baacdc1c2b1837a32"
+  },
+  "stock_899_run": {
+    "utc": "2026-11-22T19:30:24.183650+00:00",
+    "elapsed_awake_s": 153.183,
+    "remaining_awake_s": 10646.817,
+    "status": "C1_PICK",
+    "started_utc": "2026-11-22T19:30:21.561097+00:00",
+    "cap_seconds": 30,
+    "seconds": 2.622,
+    "cpu_seconds": 2.534,
+    "peak_rss_bytes": 73302016,
+    "resources": {
+      "disk_free_bytes": 136396800000
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1628/outputs/archive-899-FI1-ending.json",
+      "bytes": 44396,
+      "sha256": "15ff038f0a41a66d890663cde1a6a32b1a6809d14c0f6f277b8c66728716f2f0"
+    }
+  },
+  "stock_899_grade": {
+    "correct": 1027,
+    "characters": 1027,
+    "threshold": 1007,
+    "legal_key": true,
+    "exact_messages": 9,
+    "crib_match": true,
+    "residuals": [],
+    "equivalence": {
+      "status": "EXACT_TEXT",
+      "proof": "same text as the planted witness"
+    },
+    "passed": true
+  },
+  "solver_run": {
+    "utc": "2026-11-22T19:30:42.721099+00:00",
+    "elapsed_awake_s": 171.721,
+    "remaining_awake_s": 10628.279,
+    "status": "PASS",
+    "started_utc": "2026-11-22T19:30:27.123836+00:00",
+    "cap_seconds": 600,
+    "seconds": 15.597,
+    "cpu_seconds": 15.258,
+    "peak_rss_bytes": 69599232,
+    "resources": {
+      "disk_free_bytes": 136396800000
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1628/outputs/solver-toys.json",
+      "bytes": 11912,
+      "sha256": "f5c8fc322206d2bda76cbf823f0a4ccb43d2cbb3f11a0765b6aff20545cb11cc"
+    }
+  },
+  "solver_checks": {
+    "cases": 84,
+    "impossible": 34,
+    "keys": 8223,
+    "endings": 116,
+    "seeds": 15
+  },
+  "grader_run": {
+    "utc": "2026-11-22T19:30:45.984841+00:00",
+    "elapsed_awake_s": 174.984,
+    "remaining_awake_s": 10625.016,
+    "status": "PASS",
+    "started_utc": "2026-11-22T19:30:42.723286+00:00",
+    "cap_seconds": 120,
+    "seconds": 3.261,
+    "cpu_seconds": 3.166,
+    "peak_rss_bytes": 59686912,
+    "resources": {
+      "disk_free_bytes": 136396800000
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1628/outputs/grader-toy.json",
+      "bytes": 640,
+      "sha256": "977bd3d86989c0f424099f5bae12737665b7a74fbf9e45c63588abb2069cc96f"
+    }
+  },
+  "grader_checks": {
+    "status": "PASS",
+    "cards": 5,
+    "all_legal_keys_enumerated": 693120,
+    "legal_keys_matching": 1758,
+    "text_queries": 64,
+    "results": {
+      "UNSAT": 54,
+      "SAT": 10
+    },
+    "equivalent_residuals": 30,
+    "rejected_non_equivalent_residual": {
+      "body": 0,
+      "position": 0,
+      "status": "UNSAT"
+    },
+    "exact_plant": {
+      "correct": 6,
+      "characters": 6,
+      "threshold": 6,
+      "legal_key": true,
+      "exact_messages": 2,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    },
+    "null_status_cases": 3
+  }
+}

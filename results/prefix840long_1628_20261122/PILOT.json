@@ -1,0 +1,66 @@
+{
+  "utc": "2026-11-22T19:39:36.339319+00:00",
+  "elapsed_awake_s": 705.336,
+  "remaining_awake_s": 10094.664,
+  "status": "STOP",
+  "disposition": "SELECTOR_ABSTAINED",
+  "archive": {
+    "phase_a": {
+      "utc": "2026-11-22T18:45:55.065294+00:00",
+      "elapsed_awake_s": 575.063,
+      "remaining_awake_s": 13824.937,
+      "status": "TIME_CAP",
+      "started_utc": "2026-11-22T18:40:54.859419+00:00",
+      "cap_seconds": 300,
+      "seconds": 300.204,
+      "cpu_seconds": 292.939,
+      "peak_rss_bytes": 3270770688,
+      "resources": {
+        "disk_free_bytes": 136396800000,
+        "vm_page_bytes": 16384,
+        "vm_pages": {
+          "free": 397503,
+          "inactive": 575585
+        },
+        "free_plus_inactive_bytes": 15943073792
+      },
+      "reaped": true,
+      "exit": 0,
+      "output": {
+        "path": "generated/rung1624/outputs/FI1-prefix.json",
+        "bytes": 817,
+        "sha256": "16aaa11d0fe7c4e5150c7c3b2fdbcfc315a1f0f4641ecfeb4cd337584dad703a"
+      }
+    },
+    "phase_b": {
+      "utc": "2026-11-22T18:47:25.300424+00:00",
+      "elapsed_awake_s": 665.298,
+      "remaining_awake_s": 13734.702,
+      "status": "TIME_CAP",
+      "started_utc": "2026-11-22T18:45:55.083892+00:00",
+      "cap_seconds": 90,
+      "seconds": 90.216,
+      "cpu_seconds": 88.724,
+      "peak_rss_bytes": 2865496064,
+      "resources": {
+        "disk_free_bytes": 136396800000,
+        "vm_page_bytes": 16384,
+        "vm_pages": {
+          "free": 228756,
+          "inactive": 662324
+        },
+        "free_plus_inactive_bytes": 14599454720
+      },
+      "reaped": true,
+      "exit": 0,
+      "output": {
+        "path": "generated/rung1624/outputs/FI1-ending.json",
+        "bytes": 228,
+        "sha256": "2b47b4bd194cf9a558cf50cb17f4b782cfbcbfbfc73c35bbce5032d737e33917"
+      }
+    },
+    "legal_endings": 0,
+    "selected": false,
+    "status": "PREFIX_SEARCH"
+  }
+}

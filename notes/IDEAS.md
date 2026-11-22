@@ -1,3 +1,41 @@
+## Daily summary — November 22, 2026, step 1628
+
+The longer search found a key for the Finnish practice set after 437 seconds.
+It recovered 1,007 of 1,027 letters, with all 20 differences in the ending of one message.
+The recovered key reproduced all nine encoded messages exactly.
+The language check declined to choose that ending, so the other three practice sets and all four shuffled checks stayed unrun.
+The next test should check whether a language rule can recognize a good reading with one damaged ending while still rejecting shuffled endings.
+
+## Step 1628 · PREFIX840LONG
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1628-W4-REPLAY | Verify the pinned 840-letter crops and suffix shuffles, then replay the saved FI1 result at 899 letters. | PASS. Four matching prefix pairs, 144 shared-opening comparisons and 36 shuffled suffix checks. C1 reproduced 1,027/1,027 at 899 with nine exact ciphertexts. [Preflight](../results/prefix840long_1628_20261122/PREFLIGHT.json) |
+| 1628-W4-PREFIX840LONG | Give the same opened FI1 root 900 seconds for a prefix key and the original 90 seconds for an ending. Continue only after a qualifying C1 read. | UNCLEAR. One key in 437.026 seconds and one legal ending at 1,007/1,027, with all nine ciphertexts exact and 20 certified differences in message 8. C1 abstained and the fallback capped. Timed totals were one key and zero qualifying reads in one plant attempt, and 0/4 shuffles run. Sealed frontier 899. [Report](PREFIX840LONG_20261122.md) |
+
+<!-- End step 1628 ledger rows -->
+
+<!-- Folded step1627_IDEAS_ROWS.md -->
+## Step 1627
+
+At gaps 4, 7 and 10, all 45 allowed six-glyph return patterns admit equal endpoint letters on a legal width-four floor-reader deck. The exclusion catalogue was empty, so the English and Finnish panels never opened and the public glyph packet stayed closed.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+|---|---|---|---|
+| 1627-RT-LOCAL | A six-sighting glyph return can force different endpoint letters under width four while permitting a same-letter return under unrestricted moves. | All 15 eligible patterns per gap replayed with tied W4, untied W4 and tied unrestricted moves. The pilot checked 135 witnesses and left zero eligible patterns untested. The tiny oracles agreed on 120 verdicts. | NOTHING. No local endpoint exclusion and no public handoff. |
+
+[Report](RETURNTIES83_20261122.md)
+
+<!-- Folded step1625_IDEAS_ROWS.md -->
+## Step 1625 · READERCOORD960
+
+Both ways of numbering the deck recovered every withheld letter in the Finnish practice messages. Both English searches ran out of time before finding a key, so the shuffled English ending went untested.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1625-READERCOORD960-EXACT | Map the supplied readers into floor order while conjugating advance, moves, reset names and position constraints. Compare complete projected physical key sets with stock and direct enumeration. | PASS. Fourteen sets matched across 171,984 move-row tuples with 32 surviving keys. The checks included a nontrivial advance, a legal four-cycle, fixed names and moves, and two impossible observations. The four 29-card known-key replays matched all nine bodies each. [Exhaustive checks](../results/readercoord960_1625_20261122/TOYS.json) |
+| 1625-READERCOORD960-960 | Compare stock and relabelled complete-deck prefix search on the opened 29-card masks with supplied readers, using a Finnish pilot before one English development row. | UNCLEAR for English. Both FI1 arms qualified at 1,027/1,027 and 9/9 exact re-encryptions with 185.513 and 198.790 awake seconds in prefix. Both EN0 arms capped at 540 seconds with 0/2 prefix keys and 0/2 selected reads. The byte-matched suffix shuffle stayed unrun. [Report](READERCOORD960_20261122.md) |
+
 ## Daily summary — November 22, 2026, step 1624
 
 We gave the practice solver the first 840 letters across nine Finnish messages.

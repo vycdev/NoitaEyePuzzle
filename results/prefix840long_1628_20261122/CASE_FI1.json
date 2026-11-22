@@ -1,0 +1,189 @@
+{
+  "utc": "2026-11-22T19:39:36.336891+00:00",
+  "elapsed_awake_s": 705.334,
+  "remaining_awake_s": 10094.666,
+  "status": "SELECTOR_ABSTAINED",
+  "phase_a": {
+    "utc": "2026-11-22T19:38:03.020035+00:00",
+    "elapsed_awake_s": 612.017,
+    "remaining_awake_s": 10187.983,
+    "status": "SAT",
+    "started_utc": "2026-11-22T19:30:45.991741+00:00",
+    "cap_seconds": 900,
+    "seconds": 437.026,
+    "cpu_seconds": 431.831,
+    "peak_rss_bytes": 3380887552,
+    "resources": {
+      "disk_free_bytes": 136396800000
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1628/outputs/FI1-prefix.json",
+      "bytes": 20618,
+      "sha256": "a95958935f3e8ad41f2d627d27ddc86a9614ff18f33131c67c2a520e65ae1006"
+    }
+  },
+  "phase_a_shared": false,
+  "phase_a_prior": {
+    "path": "generated/rung1628/outputs/FI1-prefix.json",
+    "bytes": 20618,
+    "sha256": "a95958935f3e8ad41f2d627d27ddc86a9614ff18f33131c67c2a520e65ae1006"
+  },
+  "phase_b": {
+    "utc": "2026-11-22T19:39:33.285178+00:00",
+    "elapsed_awake_s": 702.282,
+    "remaining_awake_s": 10097.718,
+    "status": "TIME_CAP",
+    "started_utc": "2026-11-22T19:38:03.032263+00:00",
+    "cap_seconds": 90,
+    "seconds": 90.252,
+    "cpu_seconds": 88.734,
+    "peak_rss_bytes": 2866544640,
+    "resources": {
+      "disk_free_bytes": 136396800000
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1628/outputs/FI1-ending.json",
+      "bytes": 22431,
+      "sha256": "6205e5a1d2857a56463c4fc86675a22bd96425a023d6bda0724c77df5cc66c0d"
+    }
+  },
+  "legal_endings": 1,
+  "first_ending_seconds": 0.017662459053099155,
+  "rule": "abstain",
+  "fixed_replay_legal": true,
+  "selected": false,
+  "exhausted": false,
+  "grade": {
+    "correct": 0,
+    "characters": 1027,
+    "threshold": 1007,
+    "legal_key": false,
+    "exact_messages": 0,
+    "residuals": null,
+    "passed": false,
+    "crib_match": false,
+    "equivalence": {
+      "status": "MISSING_OR_MALFORMED_TEXT"
+    }
+  },
+  "unselected_witness_grade": {
+    "correct": 1007,
+    "characters": 1027,
+    "threshold": 1007,
+    "legal_key": true,
+    "exact_messages": 9,
+    "crib_match": true,
+    "residuals": [
+      {
+        "body": 7,
+        "position": 97,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 99,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 101,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 102,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 103,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 104,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 105,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 106,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 107,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 108,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 109,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 110,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 111,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 112,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 113,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 114,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 115,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 116,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 117,
+        "status": "SAT"
+      },
+      {
+        "body": 7,
+        "position": 118,
+        "status": "SAT"
+      }
+    ],
+    "equivalence": {
+      "status": "SAT",
+      "proof": "supplied alternate key, independent encrypt and decrypt",
+      "exact_messages": 9
+    },
+    "passed": true
+  }
+}
