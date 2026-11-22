@@ -1,0 +1,7 @@
+{
+  "first_attempt": "RUN_verify.json",
+  "failure": "The original wide equality clauses were counted in the default formula bucket. Comparing that bucket to the sparse non-wide bucket triggered the assertion.",
+  "correction": "Measure the original wide coupling clauses in their own bucket, while counting its position and row auxiliaries separately. Use a distinct field for the controller's error checkpoint label.",
+  "verified_by": "RUN_verify-final.json",
+  "recovery_trials_before_correction": 0
+}
