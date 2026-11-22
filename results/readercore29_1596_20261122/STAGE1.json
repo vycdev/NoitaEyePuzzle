@@ -1,0 +1,1320 @@
+{
+  "utc": "2026-11-22T07:12:28.746210+00:00",
+  "awake_seconds": 361.7464075409807,
+  "remaining_seconds": 12238.253218083992,
+  "status": "PASS",
+  "run": {
+    "tag": "toys",
+    "status": "PASS",
+    "budget_seconds": 300,
+    "child_awake_seconds": 31.226100208004937,
+    "child_cpu_seconds": 24.426025,
+    "peak_rss_bytes": 57933824,
+    "launch_utc": "2026-11-22T07:11:57.519855+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_disk_bytes": 140492800000,
+    "free_plus_inactive_bytes": 15278342144,
+    "packet": null,
+    "worker": {
+      "status": "PASS",
+      "seed": 1587007,
+      "trials": [
+        {
+          "cards": 5,
+          "label": "plant",
+          "anchor": 1,
+          "brute_force_row_pairs": 115520,
+          "brute_force_keys": 50,
+          "brute_force_maps": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "pinned_maps": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "expanded_maps": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "checked_cores": [],
+          "proposals": [
+            {
+              "index": 1,
+              "attempt": 1,
+              "readers": [
+                4,
+                0
+              ],
+              "started_awake_offset": 0.04190450010355562,
+              "initial_conflicts": 0,
+              "checker_awake_seconds": 0.024736457969993353,
+              "checker_cpu_seconds": 0.017429999999999946,
+              "checker_conflicts": 1,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 2,
+              "attempt": 1,
+              "readers": [
+                1,
+                0
+              ],
+              "started_awake_offset": 0.06738012505229563,
+              "initial_conflicts": 1,
+              "checker_awake_seconds": 0.001095375046133995,
+              "checker_cpu_seconds": 0.0007030000000000092,
+              "checker_conflicts": 2,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 3,
+              "attempt": 1,
+              "readers": [
+                2,
+                0
+              ],
+              "started_awake_offset": 0.06879200006369501,
+              "initial_conflicts": 3,
+              "checker_awake_seconds": 0.0003689579898491502,
+              "checker_cpu_seconds": 0.0002929999999999877,
+              "checker_conflicts": 1,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 4,
+              "attempt": 1,
+              "readers": [
+                3,
+                0
+              ],
+              "started_awake_offset": 0.06936762505210936,
+              "initial_conflicts": 4,
+              "checker_awake_seconds": 0.0002670829417183995,
+              "checker_cpu_seconds": 0.0002670000000000172,
+              "checker_conflicts": 0,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            }
+          ],
+          "exhausted": "EXHAUSTED",
+          "elapsed_awake_seconds": 0.4189166249707341
+        },
+        {
+          "cards": 5,
+          "label": "conflict",
+          "anchor": 1,
+          "brute_force_row_pairs": 115520,
+          "brute_force_keys": 0,
+          "brute_force_maps": [],
+          "pinned_maps": [],
+          "expanded_maps": [],
+          "checked_cores": [
+            {
+              "source": "root",
+              "raw": [],
+              "learned": []
+            }
+          ],
+          "proposals": [],
+          "exhausted": "UNSAT_ROOT",
+          "elapsed_awake_seconds": 0.346103832940571
+        },
+        {
+          "cards": 6,
+          "label": "plant",
+          "anchor": 0,
+          "brute_force_row_pairs": 1094430,
+          "brute_force_keys": 72,
+          "brute_force_maps": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "pinned_maps": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "expanded_maps": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "checked_cores": [],
+          "proposals": [
+            {
+              "index": 1,
+              "attempt": 1,
+              "readers": [
+                0,
+                4
+              ],
+              "started_awake_offset": 0.03823466703761369,
+              "initial_conflicts": 0,
+              "checker_awake_seconds": 0.028612124966457486,
+              "checker_cpu_seconds": 0.02423400000000031,
+              "checker_conflicts": 4,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 2,
+              "attempt": 1,
+              "readers": [
+                0,
+                1
+              ],
+              "started_awake_offset": 0.06716616696212441,
+              "initial_conflicts": 4,
+              "checker_awake_seconds": 0.0011183330789208412,
+              "checker_cpu_seconds": 0.0010199999999995768,
+              "checker_conflicts": 16,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 3,
+              "attempt": 1,
+              "readers": [
+                0,
+                2
+              ],
+              "started_awake_offset": 0.06871120806317776,
+              "initial_conflicts": 20,
+              "checker_awake_seconds": 0.00041508395224809647,
+              "checker_cpu_seconds": 0.00041600000000041604,
+              "checker_conflicts": 0,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 4,
+              "attempt": 1,
+              "readers": [
+                0,
+                3
+              ],
+              "started_awake_offset": 0.0693161670351401,
+              "initial_conflicts": 20,
+              "checker_awake_seconds": 0.0003927500220015645,
+              "checker_cpu_seconds": 0.00031999999999987594,
+              "checker_conflicts": 0,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 5,
+              "attempt": 1,
+              "readers": [
+                0,
+                5
+              ],
+              "started_awake_offset": 0.06988466705661267,
+              "initial_conflicts": 20,
+              "checker_awake_seconds": 0.00039916590321809053,
+              "checker_cpu_seconds": 0.00039899999999981617,
+              "checker_conflicts": 2,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            }
+          ],
+          "exhausted": "EXHAUSTED",
+          "elapsed_awake_seconds": 3.7230682079680264
+        },
+        {
+          "cards": 7,
+          "label": "plant",
+          "anchor": 0,
+          "brute_force_row_pairs": 6957258,
+          "brute_force_keys": 105,
+          "brute_force_maps": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "pinned_maps": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "expanded_maps": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "checked_cores": [],
+          "proposals": [
+            {
+              "index": 1,
+              "attempt": 1,
+              "readers": [
+                0,
+                3
+              ],
+              "started_awake_offset": 0.0640756250359118,
+              "initial_conflicts": 0,
+              "checker_awake_seconds": 0.04951358400285244,
+              "checker_cpu_seconds": 0.031607999999998526,
+              "checker_conflicts": 13,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 2,
+              "attempt": 1,
+              "readers": [
+                0,
+                1
+              ],
+              "started_awake_offset": 0.11615470901597291,
+              "initial_conflicts": 13,
+              "checker_awake_seconds": 0.00253033300396055,
+              "checker_cpu_seconds": 0.0012790000000002522,
+              "checker_conflicts": 3,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 3,
+              "attempt": 1,
+              "readers": [
+                0,
+                2
+              ],
+              "started_awake_offset": 0.1189662090037018,
+              "initial_conflicts": 16,
+              "checker_awake_seconds": 0.0009029579814523458,
+              "checker_cpu_seconds": 0.0008759999999981005,
+              "checker_conflicts": 4,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 4,
+              "attempt": 1,
+              "readers": [
+                0,
+                4
+              ],
+              "started_awake_offset": 0.12011720903683454,
+              "initial_conflicts": 20,
+              "checker_awake_seconds": 0.0015719160437583923,
+              "checker_cpu_seconds": 0.0011510000000001241,
+              "checker_conflicts": 7,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 5,
+              "attempt": 1,
+              "readers": [
+                0,
+                5
+              ],
+              "started_awake_offset": 0.12200354202650487,
+              "initial_conflicts": 27,
+              "checker_awake_seconds": 0.0014497919473797083,
+              "checker_cpu_seconds": 0.0006470000000007303,
+              "checker_conflicts": 0,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 6,
+              "attempt": 1,
+              "readers": [
+                0,
+                6
+              ],
+              "started_awake_offset": 0.12401741708163172,
+              "initial_conflicts": 27,
+              "checker_awake_seconds": 0.0008476669900119305,
+              "checker_cpu_seconds": 0.0008490000000023201,
+              "checker_conflicts": 9,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            }
+          ],
+          "exhausted": "EXHAUSTED",
+          "elapsed_awake_seconds": 25.95461733301636
+        },
+        {
+          "cards": 5,
+          "label": "known-identity-rows",
+          "anchor": 0,
+          "brute_force_row_pairs": 20,
+          "brute_force_keys": 30,
+          "brute_force_maps": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "pinned_maps": [
+            [
+              0,
+              4
+            ]
+          ],
+          "expanded_maps": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "checked_cores": [
+            {
+              "source": 2,
+              "raw": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "learned": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "source": 3,
+              "raw": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "learned": [
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "source": 4,
+              "raw": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "learned": [
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          ],
+          "proposals": [
+            {
+              "index": 1,
+              "attempt": 1,
+              "readers": [
+                0,
+                4
+              ],
+              "started_awake_offset": 0.0029762500198557973,
+              "initial_conflicts": 0,
+              "checker_awake_seconds": 0.00041045795660465956,
+              "checker_cpu_seconds": 0.0003609999999980573,
+              "checker_conflicts": 0,
+              "core_size_raw": null,
+              "core_size": null,
+              "outcome": "SAT"
+            },
+            {
+              "index": 2,
+              "attempt": 1,
+              "readers": [
+                0,
+                1
+              ],
+              "started_awake_offset": 0.003488083020783961,
+              "initial_conflicts": 0,
+              "checker_awake_seconds": 2.8542010113596916e-05,
+              "checker_cpu_seconds": 2.800000000036107e-05,
+              "checker_conflicts": 0,
+              "core_size_raw": 1,
+              "core_size": 1,
+              "outcome": "UNSAT",
+              "shrink_trials": 1,
+              "shrink_awake_seconds": 2.1415995433926582e-05,
+              "shrink_cpu_seconds": 2.1000000000270802e-05,
+              "shrink_conflicts": 0
+            },
+            {
+              "index": 3,
+              "attempt": 1,
+              "readers": [
+                0,
+                2
+              ],
+              "started_awake_offset": 0.0035676249535754323,
+              "initial_conflicts": 0,
+              "checker_awake_seconds": 1.4999997802078724e-05,
+              "checker_cpu_seconds": 1.4000000000180535e-05,
+              "checker_conflicts": 0,
+              "core_size_raw": 1,
+              "core_size": 1,
+              "outcome": "UNSAT",
+              "shrink_trials": 1,
+              "shrink_awake_seconds": 1.508404966443777e-05,
+              "shrink_cpu_seconds": 1.5000000001208491e-05,
+              "shrink_conflicts": 0
+            },
+            {
+              "index": 4,
+              "attempt": 1,
+              "readers": [
+                0,
+                3
+              ],
+              "started_awake_offset": 0.0036150000523775816,
+              "initial_conflicts": 0,
+              "checker_awake_seconds": 1.1124997399747372e-05,
+              "checker_cpu_seconds": 1.100000000064938e-05,
+              "checker_conflicts": 0,
+              "core_size_raw": 1,
+              "core_size": 1,
+              "outcome": "UNSAT",
+              "shrink_trials": 1,
+              "shrink_awake_seconds": 1.2791017070412636e-05,
+              "shrink_cpu_seconds": 1.2999999999152578e-05,
+              "shrink_conflicts": 0
+            }
+          ],
+          "exhausted": "EXHAUSTED",
+          "elapsed_awake_seconds": 0.004905541893094778
+        }
+      ]
+    }
+  }
+}

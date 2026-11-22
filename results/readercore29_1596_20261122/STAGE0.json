@@ -1,0 +1,132 @@
+{
+  "utc": "2026-11-22T07:08:23.005132+00:00",
+  "awake_seconds": 116.00640175002627,
+  "remaining_seconds": 12483.993249375024,
+  "status": "PASS",
+  "certificates": [
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/w4layout29_1585_20261122/CERT_panel-fi0.json",
+        "bytes": 18441,
+        "sha256": "a950ad91efc0abc3ea277d08b5377f78dff7243ef07d2dc94ba9675961a13232"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi1",
+      "certificate": {
+        "path": "results/w4freeread29_1587_20261122/CERT_p1-fi1-floor-01-rev-R1.json",
+        "bytes": 18401,
+        "sha256": "6934faddac02e360b52852bbf34c870b2801c5b99b8f8849b35a1ddea39f3e5d"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "en0",
+      "certificate": {
+        "path": "results/w4freeread29_1587_20261122/CERT_p2-en0-stride-01-R1.json",
+        "bytes": 18415,
+        "sha256": "b0daa6c628b6687cc1ba059048b57b30a0979cd752ea91933e2e0e89dd37afc7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M1.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M2.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M3.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freelean29_1591_20261122/CERT_supplied-M3R.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    },
+    {
+      "plant": "fi0",
+      "certificate": {
+        "path": "results/freerot29_1594_20261122/CERT_supplied-r1-fi0.json",
+        "bytes": 18416,
+        "sha256": "2a973a989616316e09b0c39f1474eb91a4ca511745934c182142392f1bb6f9c7"
+      },
+      "messages": 9,
+      "normalized_messages": 9
+    }
+  ],
+  "suffix_changes": 114,
+  "shuffle": {
+    "path": "generated/fr1587/packets/free-shuffle-fi0.json",
+    "bytes": 20229,
+    "sha256": "13d51efff78147e80b88955b56b8dad6f9ac4d874467eaf6cc464be18b2d583d"
+  },
+  "load": {
+    "tag": "fi0-pinned-count",
+    "status": "PASS",
+    "budget_seconds": 120,
+    "child_awake_seconds": 7.185798791935667,
+    "child_cpu_seconds": 5.578186,
+    "peak_rss_bytes": 483328000,
+    "launch_utc": "2026-11-22T07:08:15.814764+00:00",
+    "exit_code": 0,
+    "reaped": true,
+    "free_disk_bytes": 140492800000,
+    "free_plus_inactive_bytes": 14773469184,
+    "packet": {
+      "path": "generated/fr1587/packets/free-fi0.json",
+      "bytes": 20229,
+      "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+    },
+    "worker": {
+      "status": "PASS",
+      "formula": {
+        "variables": 245291,
+        "clauses": 3376909,
+        "literals": 10170666
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "sparse_lane_links": 909,
+        "emissions": 39,
+        "deferred_emissions": 879,
+        "free_adjacent_pairs": 173,
+        "exact_return_endpoints": 122,
+        "exact_return_path_steps": 333,
+        "rotation_anchors": 1
+      }
+    }
+  }
+}
