@@ -1,0 +1,87 @@
+{
+  "status": "COUNTED",
+  "launched": true,
+  "cap_seconds": 90,
+  "launch_utc": "2026-11-22T03:35:17.683433+00:00",
+  "launch_awake": 841431.371082083,
+  "finish_utc": "2026-11-22T03:35:24.707141+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 142540800000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 46287,
+      "inactive": 866677
+    },
+    "free_plus_inactive_bytes": 14958002176
+  },
+  "elapsed_awake_seconds": 7.02368674997706,
+  "waited_seconds": 0.008374667027965188,
+  "cpu_seconds": 5.747985,
+  "peak_rss_bytes": 73138176,
+  "sampled_rss_bytes": 72990720,
+  "kernel_rss_bytes": 73138176,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "COUNTED",
+  "initial_cnf": {
+    "variables": 396972,
+    "clauses": 5822022,
+    "literals": 17322190
+  },
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": null,
+  "output": {
+    "path": "generated/sl1588/runs/s1-57-EN-route-count.json",
+    "bytes": 666,
+    "sha256": "94251d7f47cbbb9e0bc2e550a4bca409d81355d3f4b6b05032b9a908685849a4"
+  },
+  "log": {
+    "path": "generated/sl1588/runs/s1-57-EN-route-count.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "id": "s1-57-EN-route-count",
+  "mode": "count",
+  "variant": "route",
+  "cards": 57,
+  "language": "EN",
+  "role": "plant",
+  "input": {
+    "path": "generated/ws1584/plants/W4-57-EN.json",
+    "bytes": 20537,
+    "sha256": "47ea34e575b6cab751d3448244a3696386f0a497f51b399f03d8c12bf975bec3"
+  },
+  "key": null,
+  "build_seconds": 5.872751374961808,
+  "load_rss_bytes": null,
+  "decisions": null,
+  "conflicts": null,
+  "counters_are_lower_bounds": false,
+  "last_counter_awake_seconds": null,
+  "topology": {
+    "adjacent": 205,
+    "two_step": 12,
+    "short_paths": 31,
+    "straight_path": 2377,
+    "transitions": 909,
+    "emitted_nodes": 910
+  },
+  "family_counts": {
+    "key_and_root": {
+      "variables": 52839,
+      "clauses": 162529,
+      "literals": 378106
+    },
+    "anchor_clauses": {
+      "variables": 16941,
+      "clauses": 119129,
+      "literals": 378432
+    },
+    "transport": {
+      "variables": 327192,
+      "clauses": 5540364,
+      "literals": 16565652
+    }
+  }
+}

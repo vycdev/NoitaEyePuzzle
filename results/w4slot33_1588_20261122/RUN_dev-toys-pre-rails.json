@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "launched": true,
+  "cap_seconds": 240,
+  "launch_utc": "2026-11-22T03:32:15.414916+00:00",
+  "launch_awake": 841249.104118,
+  "finish_utc": "2026-11-22T03:32:17.582570+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 142540800000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 96789,
+      "inactive": 834513
+    },
+    "free_plus_inactive_bytes": 15258451968
+  },
+  "elapsed_awake_seconds": 2.166747457929887,
+  "waited_seconds": 0.019210834056138992,
+  "cpu_seconds": 1.6641899999999998,
+  "peak_rss_bytes": 60522496,
+  "sampled_rss_bytes": 60358656,
+  "kernel_rss_bytes": 60522496,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "PASS",
+  "initial_cnf": null,
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": null,
+  "output": {
+    "path": "generated/sl1588/runs/s1-toys.json",
+    "bytes": 1392,
+    "sha256": "75e7af04f53f487279d241a21debdcbfcc69f77f271b68f79c540e53eed941e9"
+  },
+  "log": {
+    "path": "generated/sl1588/runs/s1-toys.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "tests": [
+    {
+      "cards": 5,
+      "legal_rows": 76,
+      "queries": [
+        {
+          "sample": 0,
+          "keys": 2,
+          "trials": 34656
+        },
+        {
+          "sample": 1,
+          "keys": 76,
+          "trials": 456
+        },
+        {
+          "sample": 2,
+          "keys": 0,
+          "trials": 456
+        },
+        {
+          "sample": 3,
+          "keys": 0,
+          "trials": 6
+        }
+      ]
+    },
+    {
+      "cards": 6,
+      "legal_rows": 191,
+      "queries": [
+        {
+          "sample": 0,
+          "keys": 1,
+          "trials": 1146
+        },
+        {
+          "sample": 1,
+          "keys": 191,
+          "trials": 1146
+        },
+        {
+          "sample": 2,
+          "keys": 0,
+          "trials": 1146
+        },
+        {
+          "sample": 3,
+          "keys": 0,
+          "trials": 6
+        }
+      ]
+    },
+    {
+      "cards": 7,
+      "legal_rows": 407,
+      "queries": [
+        {
+          "sample": 0,
+          "keys": 2,
+          "trials": 2442
+        },
+        {
+          "sample": 1,
+          "keys": 407,
+          "trials": 2442
+        },
+        {
+          "sample": 2,
+          "keys": 0,
+          "trials": 2442
+        },
+        {
+          "sample": 3,
+          "keys": 0,
+          "trials": 6
+        }
+      ]
+    }
+  ],
+  "id": "dev-toys-pre-rails",
+  "mode": "toys",
+  "variant": "early slot",
+  "scope": "Development check before the redundant short-repeat paths were added."
+}

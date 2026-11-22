@@ -1,0 +1,94 @@
+{
+  "status": "SAT",
+  "launched": true,
+  "cap_seconds": 150,
+  "launch_utc": "2026-11-22T03:35:53.548658+00:00",
+  "launch_awake": 841467.236213208,
+  "finish_utc": "2026-11-22T03:36:03.995969+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 142540800000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 98152,
+      "inactive": 840640
+    },
+    "free_plus_inactive_bytes": 15381168128
+  },
+  "elapsed_awake_seconds": 10.44723212509416,
+  "waited_seconds": 0.008436957956291735,
+  "cpu_seconds": 8.558071,
+  "peak_rss_bytes": 984317952,
+  "sampled_rss_bytes": 954236928,
+  "kernel_rss_bytes": 984317952,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "SAT",
+  "initial_cnf": {
+    "variables": 254285,
+    "clauses": 3479605,
+    "literals": 10340660
+  },
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": null,
+  "output": {
+    "path": "generated/sl1588/runs/s1-33-EN-split-keyed.json",
+    "bytes": 941,
+    "sha256": "e96f5ccb732a5f03af34641696c5936bdb69a81cb29a9f7aef616527e62bafd4"
+  },
+  "log": {
+    "path": "generated/sl1588/runs/s1-33-EN-split-keyed.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "id": "s1-33-EN-split-keyed",
+  "mode": "keyed",
+  "variant": "split",
+  "cards": 33,
+  "language": "EN",
+  "role": "plant",
+  "input": {
+    "path": "generated/ws1584/plants/W4-33-EN.json",
+    "bytes": 20396,
+    "sha256": "ed8f7b8d402bb209ec98bba171a9c90263f97cb8ac13c6918955df8f32b2540c"
+  },
+  "key": {
+    "path": "generated/ws1584/plants/W4-33-EN.key.json",
+    "bytes": 20510,
+    "sha256": "be983897806afbcdcac47fbd06cd2065fcbd579364872ff2d0b5f3a1721c8669"
+  },
+  "build_seconds": 5.403721542097628,
+  "load_rss_bytes": 482082816,
+  "decisions": 15057,
+  "conflicts": 0,
+  "counters_are_lower_bounds": false,
+  "last_counter_awake_seconds": 10.0594198750332,
+  "topology": {
+    "adjacent": 205,
+    "two_step": 18,
+    "short_paths": 43,
+    "straight_path": 1728,
+    "transitions": 909,
+    "emitted_nodes": 910
+  },
+  "family_counts": {
+    "key_and_root": {
+      "variables": 14919,
+      "clauses": 41473,
+      "literals": 95746
+    },
+    "anchor_clauses": {
+      "variables": 21254,
+      "clauses": 122966,
+      "literals": 354756
+    },
+    "transport": {
+      "variables": 218112,
+      "clauses": 3315166,
+      "literals": 9890158
+    }
+  },
+  "assumptions": 166,
+  "assumption_sat_seconds": 3.88018637499772,
+  "replay_messages": 9
+}

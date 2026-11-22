@@ -1,0 +1,94 @@
+{
+  "status": "SAT",
+  "launched": true,
+  "cap_seconds": 150,
+  "launch_utc": "2026-11-22T03:35:45.143423+00:00",
+  "launch_awake": 841458.830973375,
+  "finish_utc": "2026-11-22T03:35:53.536417+00:00",
+  "launch_resources": {
+    "disk_free_bytes": 142540800000,
+    "vm_page_bytes": 16384,
+    "vm_pages": {
+      "free": 100850,
+      "inactive": 839649
+    },
+    "free_plus_inactive_bytes": 15409135616
+  },
+  "elapsed_awake_seconds": 8.393032624968328,
+  "waited_seconds": 0.00898916705045849,
+  "cpu_seconds": 6.573715999999999,
+  "peak_rss_bytes": 772866048,
+  "sampled_rss_bytes": 763740160,
+  "kernel_rss_bytes": 772866048,
+  "exit_code": 0,
+  "reaped": true,
+  "watchdog": null,
+  "raw_status": "SAT",
+  "initial_cnf": {
+    "variables": 196930,
+    "clauses": 2599106,
+    "literals": 7721683
+  },
+  "build_and_root_seconds": null,
+  "first_certificate_seconds": null,
+  "output": {
+    "path": "generated/sl1588/runs/s1-29-FI-split-keyed.json",
+    "bytes": 941,
+    "sha256": "8fbbe5afd452c7fc0213006921df65aa7fd8ad97851a0f7d48d40db1f29dae7d"
+  },
+  "log": {
+    "path": "generated/sl1588/runs/s1-29-FI-split-keyed.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "id": "s1-29-FI-split-keyed",
+  "mode": "keyed",
+  "variant": "split",
+  "cards": 29,
+  "language": "FI",
+  "role": "plant",
+  "input": {
+    "path": "generated/gp1581/runs/W4-29-FIdev-floor.input.json",
+    "bytes": 20387,
+    "sha256": "b56d471084b9766ad0d7c4362a0432656246d66d53bb87cf00e157de05409ba4"
+  },
+  "key": {
+    "path": "generated/gp1581/development/W4-29-FIdev-floor.answer.json",
+    "bytes": 19463,
+    "sha256": "1190f03dfd0622ad6790e1ed3e40766a77426932fa81bccdddbe0f04e70b0b47"
+  },
+  "build_seconds": 4.494944666977972,
+  "load_rss_bytes": 390725632,
+  "decisions": 15287,
+  "conflicts": 0,
+  "counters_are_lower_bounds": false,
+  "last_counter_awake_seconds": 8.03957999998238,
+  "topology": {
+    "adjacent": 183,
+    "two_step": 13,
+    "short_paths": 61,
+    "straight_path": 1912,
+    "transitions": 909,
+    "emitted_nodes": 910
+  },
+  "family_counts": {
+    "key_and_root": {
+      "variables": 12859,
+      "clauses": 34701,
+      "literals": 80658
+    },
+    "anchor_clauses": {
+      "variables": 20491,
+      "clauses": 128996,
+      "literals": 380946
+    },
+    "transport": {
+      "variables": 163580,
+      "clauses": 2435409,
+      "literals": 7260079
+    }
+  },
+  "assumptions": 161,
+  "assumption_sat_seconds": 2.777725291904062,
+  "replay_messages": 9
+}
