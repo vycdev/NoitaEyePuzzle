@@ -1,0 +1,121 @@
+{
+  "utc": "2026-11-22T07:43:05.172658+00:00",
+  "awake_seconds": 2198.1663251250284,
+  "remaining_seconds": 10401.832866208977,
+  "status": "TIME_CAP",
+  "result": {
+    "tag": "pilot-fi0",
+    "status": "TIME_CAP",
+    "budget_seconds": 1800,
+    "child_awake_seconds": 1800.1402221670141,
+    "child_cpu_seconds": 1489.4564930000001,
+    "peak_rss_bytes": 1691549696,
+    "launch_utc": "2026-11-22T07:13:05.009102+00:00",
+    "exit_code": -9,
+    "reaped": true,
+    "free_disk_bytes": 140492800000,
+    "free_plus_inactive_bytes": 14748729344,
+    "packet": {
+      "path": "generated/fr1587/packets/free-fi0.json",
+      "bytes": 20229,
+      "sha256": "d185c47ec9e993875de7d06e63c8e602c424ad047e8dd27700651ae868bfc4ea"
+    },
+    "worker": {
+      "status": "RUNNING",
+      "awake_seconds": 1798.257588250097,
+      "build_and_root_seconds": 6.661341084050946,
+      "formula": {
+        "variables": 245291,
+        "clauses": 3376909,
+        "literals": 10170666
+      },
+      "topology": {
+        "prefix_decks": 910,
+        "prefix_states": 910,
+        "prefix_links": 909,
+        "sparse_lane_links": 909,
+        "emissions": 39,
+        "deferred_emissions": 879,
+        "free_adjacent_pairs": 173,
+        "exact_return_endpoints": 122,
+        "exact_return_path_steps": 333,
+        "rotation_anchors": 1
+      },
+      "sat": {
+        "restarts": 114511,
+        "conflicts": 1956640,
+        "decisions": 5258609,
+        "propagations": 4867825340
+      },
+      "pending_unresolved": 0,
+      "carried_blocks": 0,
+      "blocked_reader_map": null,
+      "power_check": {
+        "trigger": "20-refutations",
+        "elapsed_awake_seconds": 84.11452854203526,
+        "refutations": 20,
+        "completed_proposals": 20,
+        "median_shrunk_core_size": 4.0,
+        "median_checker_awake_seconds": 0.003269396023824811,
+        "stop": false
+      },
+      "active_proposal": {
+        "index": 510,
+        "attempt": 1,
+        "readers": [
+          0,
+          24,
+          15,
+          19,
+          10,
+          14,
+          9,
+          21,
+          23,
+          8,
+          6,
+          5,
+          26,
+          22,
+          12,
+          7,
+          4,
+          1,
+          28,
+          27,
+          18,
+          25,
+          13,
+          11,
+          20,
+          2,
+          3
+        ],
+        "started_awake_offset": 1798.2575762090273,
+        "initial_conflicts": 1956640,
+        "awake_seconds_so_far": 1.2041069567203522e-05,
+        "cpu_seconds_so_far": 1.0999999858540832e-05,
+        "conflicts_so_far": 0
+      },
+      "master_unresolved_calls": 0,
+      "blocks_per_awake_minute": 16.98310642454666
+    },
+    "proposals": {
+      "path": "results/readercore29_1596_20261122/PROPOSALS_pilot-fi0.jsonl",
+      "bytes": 234465,
+      "sha256": "8b283b2f4f3d00d8e844f0dccb6508fb2bfdbe392df55724436a8494d447bc0f"
+    },
+    "core_blocks": {
+      "path": "results/readercore29_1596_20261122/BLOCKS_pilot-fi0.jsonl",
+      "bytes": 74038,
+      "sha256": "5fd4cf5f34c1df7bb55f8e09fe7711abbefb8c40a9b884551533eae3d600f5c1"
+    },
+    "tallies": {
+      "proposals": 509,
+      "refutations": 509,
+      "unresolved_attempts": 0,
+      "blocks": 509,
+      "certificates": 0
+    }
+  }
+}
