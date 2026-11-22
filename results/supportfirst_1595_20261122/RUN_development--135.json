@@ -1,0 +1,156 @@
+{
+  "run": "development",
+  "input": {
+    "bytes": 20376,
+    "sha256": "c07ad5e2bb9e34a453508519ef2240f13c6d4053b4bae0a812bf119bc88eedc4",
+    "path": "NoitaEyePuzzle/generated/fm1577/inputs/W4-en-full.json"
+  },
+  "timing": {
+    "status": "SAT",
+    "launched": true,
+    "cap_seconds": 580,
+    "launch_utc": "2026-11-22T06:22:22.255551+00:00",
+    "launch_awake": 851455.904112041,
+    "finish_utc": "2026-11-22T06:24:00.044660+00:00",
+    "launch_resources": {
+      "disk_free_bytes": 141312000000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 241408,
+        "inactive": 760322
+      },
+      "free_plus_inactive_bytes": 16412344320
+    },
+    "elapsed_awake_seconds": 97.7883724590065,
+    "waited_seconds": 0.009485332993790507,
+    "cpu_seconds": 81.069752,
+    "peak_rss_bytes": 3872931840,
+    "sampled_rss_bytes": 3809034240,
+    "kernel_rss_bytes": 3872931840,
+    "exit_code": 0,
+    "reaped": true,
+    "watchdog": null,
+    "raw_status": "SAT",
+    "initial_cnf": {
+      "variables": 181637,
+      "clauses": 2494088,
+      "literals": 7397024
+    },
+    "build_and_root_seconds": 4.475883958977647,
+    "first_certificate_seconds": 97.09772562503349,
+    "output": {
+      "path": "generated/sp1595/runs/development--135.json",
+      "bytes": 24576,
+      "sha256": "097c09b96bfcd16f5132eb30ad1d34f1968b5a8e0867aec3ef91f3554864e8b8"
+    },
+    "log": {
+      "path": "generated/sp1595/runs/development--135.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "prefix_limit": -135,
+  "width": 4,
+  "warm_start": true,
+  "initial_cnf": {
+    "variables": 181637,
+    "clauses": 2494088,
+    "literals": 7397024
+  },
+  "master_cnf": {
+    "variables": 70370,
+    "clauses": 139691,
+    "literals": 324349
+  },
+  "build_and_root_seconds": 4.475883958977647,
+  "warm_summary": {
+    "checker_calls": 20,
+    "blocking_clauses": 20,
+    "witness_blocks": 0,
+    "master_seconds": 0.5802173709962517,
+    "checker_seconds": 3.370777831180021,
+    "wrong_support_refutations": 20,
+    "median_wrong_support_seconds": 0.004058291553519666,
+    "median_wrong_support_cpu_seconds": 0.003515000000000157,
+    "median_core_size": 4.5,
+    "master_sat": {
+      "restarts": 27,
+      "conflicts": 197,
+      "decisions": 638108,
+      "propagations": 1722625
+    },
+    "checker_sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 309279
+    }
+  },
+  "warm_elapsed": 9.584673917037435,
+  "refined_master_cnf": {
+    "variables": 256606,
+    "clauses": 7821888,
+    "literals": 22997854
+  },
+  "refine_build_seconds": 15.705623792018741,
+  "checker_calls": 21,
+  "blocking_clauses": 20,
+  "witness_blocks": 0,
+  "master_seconds": 72.22418645396829,
+  "checker_seconds": 3.4637370392447338,
+  "wrong_support_refutations": 20,
+  "median_wrong_support_seconds": 0.004058291553519666,
+  "median_wrong_support_cpu_seconds": 0.003515000000000157,
+  "median_core_size": 4.5,
+  "master_sat": {
+    "restarts": 2156,
+    "conflicts": 22039,
+    "decisions": 844967,
+    "propagations": 96525094
+  },
+  "checker_sat": {
+    "restarts": 0,
+    "conflicts": 0,
+    "decisions": 14399,
+    "propagations": 485572
+  },
+  "replay": {
+    "messages": 9,
+    "letters": 1027,
+    "forward": true,
+    "decoded": true,
+    "backward": true
+  },
+  "first_model_seconds": 97.09772562503349,
+  "status": "SAT",
+  "elapsed": 97.09772983402945,
+  "clauses_per_minute": 12.358682350773568,
+  "clauses_per_solve_minute": 15.854576854755498,
+  "first_20_refutation_seconds": [
+    3.285904166987166,
+    0.0038179580587893724,
+    0.0033345409901812673,
+    0.006274417042732239,
+    0.003421582980081439,
+    0.005154832964763045,
+    0.003809708054177463,
+    0.006448082975111902,
+    0.0031305000884458423,
+    0.0037937089800834656,
+    0.005744124995544553,
+    0.003130582976154983,
+    0.0037291659973561764,
+    0.0046157080214470625,
+    0.006706207990646362,
+    0.004398750024847686,
+    0.003584249992854893,
+    0.00429862504824996,
+    0.003454167046584189,
+    0.006026749964803457
+  ],
+  "certificate_pin": {
+    "path": "results/supportfirst_1595_20261122/CERT_development--135.json",
+    "bytes": 18171,
+    "sha256": "5d8bab0074fefa4f2128e4a24e759f6997f16ed102e288c513e3b3de1b591cc7"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "timing": {
+    "status": "ERROR",
+    "launched": true,
+    "cap_seconds": 300,
+    "launch_utc": "2026-11-22T06:13:54.562896+00:00",
+    "launch_awake": 850948.213460458,
+    "finish_utc": "2026-11-22T06:13:56.067617+00:00",
+    "launch_resources": {
+      "disk_free_bytes": 141312000000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 69915,
+        "inactive": 850038
+      },
+      "free_plus_inactive_bytes": 15072509952
+    },
+    "elapsed_awake_seconds": 1.5044057500781491,
+    "waited_seconds": 0.007303457939997315,
+    "cpu_seconds": 1.075421,
+    "peak_rss_bytes": 63602688,
+    "sampled_rss_bytes": 62554112,
+    "kernel_rss_bytes": 63602688,
+    "exit_code": 1,
+    "reaped": true,
+    "watchdog": null,
+    "raw_status": null,
+    "initial_cnf": null,
+    "build_and_root_seconds": null,
+    "first_certificate_seconds": null,
+    "output": null,
+    "log": {
+      "path": "generated/sp1595/runs/toys--1.log",
+      "bytes": 416,
+      "sha256": "e44360c86ace79cc9d3af0454623e9e5858b40806cd3fcf3205884f8c36fc314"
+    },
+    "error_log_tail": "Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/sp1595_toys.py\", line 125, in <module>\n    run(Path(output), float(start), float(cap), int(prefix))\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/sp1595_toys.py\", line 114, in run\n    assert found == wanted, (n, width, name, len(found), len(wanted))\n           ^^^^^^^^^^^^^^^\nAssertionError: (5, 8, 'plant', 2, 6)\n"
+  }
+}
