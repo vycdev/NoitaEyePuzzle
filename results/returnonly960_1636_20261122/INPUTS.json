@@ -1,0 +1,244 @@
+{
+  "utc": "2026-11-22T21:07:19.719734+00:00",
+  "awake_seconds": 218.186,
+  "remaining_seconds": 6981.814,
+  "status": "PASS",
+  "cases": {
+    "1580-fi1-960": {
+      "full": {
+        "path": "generated/ep1610/inputs/1580-fi1-960.json",
+        "bytes": 20542,
+        "sha256": "7ede1092faf590ee65d559b5bb28be8eb3ecea12162a6b2098e2abd45085b2c0"
+      },
+      "prefix": {
+        "path": "generated/ep1610/inputs/1580-fi1-960.prefix.json",
+        "bytes": 19089,
+        "sha256": "1d93d1d7b6fe49fda038fe9b259745eb07f0d535027936e8e12bd91e14502c59"
+      },
+      "answer": {
+        "path": "generated/wr1580/answers/fi1.json",
+        "bytes": 18429,
+        "sha256": "5e6da9d30308d410df324356a1dd49236e97be26f070ae9b3725a2e7edbaf892"
+      },
+      "layout": "floor-01-rev",
+      "sites": [
+        0,
+        28,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17,
+        16,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "distinct_first_reads": 1
+    },
+    "1580-en0-960": {
+      "full": {
+        "path": "generated/ep1610/inputs/1580-en0-960.json",
+        "bytes": 20586,
+        "sha256": "5517ad2b00cf0579d7df30853f02619b0a766b0f51cfa1c72ebac59a5adbe2cd"
+      },
+      "prefix": {
+        "path": "generated/ep1610/inputs/1580-en0-960.prefix.json",
+        "bytes": 19130,
+        "sha256": "c585ea16bfd1b3a55912eac9edc9aa4a8a8575b3ecc6d2554d8f45bdf392ebfa"
+      },
+      "answer": {
+        "path": "generated/wr1580/answers/en0.json",
+        "bytes": 18440,
+        "sha256": "d2ef4c7936913b4e805529902123c21c53efcfe5dd7be0ed9ecd42904230fc4f"
+      },
+      "layout": "stride-01",
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "distinct_first_reads": 1
+    }
+  },
+  "control": {
+    "packet": {
+      "path": "generated/sc1629/inputs/1580-en0-960-suffix-shuffle.json",
+      "bytes": 20586,
+      "sha256": "749595e72d4fdc7f750e048d2001a13ecc2704c6171c6f3bf8879674d8237f65"
+    },
+    "crop": {
+      "path": "generated/sc1629/inputs/1580-en0-960-suffix-shuffle.prefix.json",
+      "bytes": 19130,
+      "sha256": "c585ea16bfd1b3a55912eac9edc9aa4a8a8575b3ecc6d2554d8f45bdf392ebfa"
+    },
+    "seed": 161700,
+    "suffix_changes": [
+      4,
+      6,
+      6,
+      5,
+      8,
+      6,
+      6,
+      7,
+      6
+    ],
+    "identical_prefix_bytes": true
+  },
+  "cuts": [
+    92,
+    95,
+    110,
+    94,
+    127,
+    115,
+    110,
+    111,
+    106
+  ],
+  "baseline": [
+    {
+      "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+      "bytes": 1231,
+      "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+    },
+    {
+      "path": "generated/hr1604/assets/lm_en.bin",
+      "bytes": 4415040,
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "path": "generated/hr1604/assets/S_en.bin",
+      "bytes": 119206296,
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "path": "generated/hr1604/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "path": "generated/hr1604/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+      "bytes": 5172976,
+      "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+    },
+    {
+      "path": "scripts/cf1583_worker.py",
+      "bytes": 6810,
+      "sha256": "c3e0d1e91b40cbb8a83a192afbbabb1f7fa5e45152eeb9969005e1590a4b0f42"
+    },
+    {
+      "path": "scripts/fm1577_encoding.py",
+      "bytes": 8326,
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+    },
+    {
+      "path": "scripts/ck1571_transport.py",
+      "bytes": 5453,
+      "sha256": "0e6efecb744eedd3b4a4317ac21a9acd51bc594b218374bcef85dfeaec0d2043"
+    },
+    {
+      "path": "scripts/w4r1482_paths.py",
+      "bytes": 7272,
+      "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+    },
+    {
+      "path": "scripts/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "scripts/gp1581_grade.py",
+      "bytes": 13313,
+      "sha256": "f020eb716f981e27a43ae4d78f26a5cfe1dea37f670ca5f1f903057fdbdb5e0d"
+    },
+    {
+      "path": "scripts/lg1603_worker.py",
+      "bytes": 5630,
+      "sha256": "6465fbe2aa9185fe9dc3695e89a03a09f6b5a9ce9d84f3b8fe5905e1653272b6"
+    },
+    {
+      "path": "scripts/pf1474_select.py",
+      "bytes": 10311,
+      "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+    },
+    {
+      "path": "scripts/cf1617_ending.py",
+      "bytes": 631,
+      "sha256": "f3810c6e14611bcae26f22b25427b45d9d4e4efa58f211567ecb2ad240d0ef2b"
+    }
+  ],
+  "archive_pins": [
+    {
+      "path": "results/shortmoves960_1629_20261122/INPUTS.json",
+      "bytes": 6647,
+      "sha256": "b7ed36ffff310204fb50eebad6018e07d62e8fe3a360b0fcc20c5562e3213282"
+    },
+    {
+      "path": "results/enprefix29_1610_20261122/RETENTION.json",
+      "bytes": 8720,
+      "sha256": "79c29d34aabd8ae71d498cdea3abbb7d5331c67c1a6f752b85c10c8688c87d35"
+    },
+    {
+      "path": "results/cardflow29_1617_20261122/FREEZE.json",
+      "bytes": 21744,
+      "sha256": "d8633953dea39dd196ef1d1c40588a42629f9260b2afe058efc2fbb64b3d1d37"
+    }
+  ],
+  "versions": {
+    "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+    "numpy": "2.5.4",
+    "sat": "1.9.dev17",
+    "native": {
+      "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+      "bytes": 5172976,
+      "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+    }
+  }
+}

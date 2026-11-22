@@ -1,0 +1,107 @@
+{
+  "tag": "1580-en0-960-returns-prefix",
+  "status": "TIME_CAP",
+  "cap_seconds": 540,
+  "recovery": true,
+  "awake_seconds": 540.267,
+  "cpu_seconds": 527.61,
+  "peak_rss_bytes": 3827777536,
+  "started_utc": "2026-11-22T21:25:27.274503+00:00",
+  "ended_utc": "2026-11-22T21:34:27.544066+00:00",
+  "reaped": true,
+  "exit": -9,
+  "free_disk_bytes": 136396800000,
+  "script": "ro1636_prefix.py",
+  "output": {
+    "path": "generated/ro1636/runs/1580-en0-960-returns-prefix.json",
+    "bytes": 2021,
+    "sha256": "808ceba51411bf685d2a958fed92ff857ca9a2f71d0eb311dae9cf19e30c101c"
+  },
+  "log": {
+    "path": "generated/ro1636/logs/1580-en0-960-returns-prefix.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "last_worker_status": "SEARCHING",
+  "sat": {
+    "restarts": 23905,
+    "conflicts": 223457,
+    "decisions": 1042003,
+    "propagations": 850170309
+  },
+  "build_seconds": 34.23112804198172,
+  "build_cpu_seconds": 32.773012,
+  "elapsed_seconds": 527.4135670419782,
+  "solve_seconds": 493.1824389999965,
+  "solve_cpu_seconds": 482.14875000000006,
+  "initial_cnf": {
+    "variables": 259351,
+    "clauses": 7473873,
+    "literals": 21925179
+  },
+  "current_cnf": {
+    "variables": 259351,
+    "clauses": 7473873,
+    "literals": 21925179
+  },
+  "first_candidate_seconds": null,
+  "return_only": {
+    "raw_by_gap": {
+      "4": 14,
+      "5": 31,
+      "6": 33,
+      "7": 37,
+      "8": 14,
+      "9": 19,
+      "10": 34,
+      "11": 40,
+      "12": 27
+    },
+    "shared_prefix_deduplicated": 231,
+    "distinct_by_gap": {
+      "4": 11,
+      "5": 22,
+      "6": 21,
+      "7": 26,
+      "8": 12,
+      "9": 17,
+      "10": 26,
+      "11": 35,
+      "12": 23
+    },
+    "distinct_relations": 193,
+    "selected_by_gap": {
+      "4": 3,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+    },
+    "selected_relations": 14,
+    "selected_nonadvance": 14,
+    "selected_repeated_letters": 9,
+    "clause_upper_bound": 70644,
+    "stock": {
+      "variables": 256915,
+      "clauses": 7405671,
+      "literals": 21731802
+    },
+    "added": {
+      "variables": 2436,
+      "clauses": 68202,
+      "literals": 193377
+    },
+    "clause_sizes": {
+      "1": 11,
+      "2": 11207,
+      "3": 56984
+    },
+    "dimacs_lines_sha256": "242e76c79c3bd1d6e0c9efb6d92d7d5765af24789654d4b299008993358db42f"
+  },
+  "initial_assumptions": 0,
+  "initial_assumed_entries": 0
+}

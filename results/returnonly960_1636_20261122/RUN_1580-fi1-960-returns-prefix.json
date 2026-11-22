@@ -1,0 +1,107 @@
+{
+  "tag": "1580-fi1-960-returns-prefix",
+  "status": "SAT",
+  "cap_seconds": 240,
+  "recovery": true,
+  "awake_seconds": 191.487,
+  "cpu_seconds": 186.645,
+  "peak_rss_bytes": 3626123264,
+  "started_utc": "2026-11-22T21:13:12.476797+00:00",
+  "ended_utc": "2026-11-22T21:16:23.964428+00:00",
+  "reaped": true,
+  "exit": 0,
+  "free_disk_bytes": 136396800000,
+  "script": "ro1636_prefix.py",
+  "output": {
+    "path": "generated/ro1636/runs/1580-fi1-960-returns-prefix.json",
+    "bytes": 23254,
+    "sha256": "f9a97a65a91918a005e06e9031d292c588d0ea53f0db3e4e1b72685ae1020fa3"
+  },
+  "log": {
+    "path": "generated/ro1636/logs/1580-fi1-960-returns-prefix.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "last_worker_status": "SAT",
+  "sat": {
+    "restarts": 5541,
+    "conflicts": 45692,
+    "decisions": 219260,
+    "propagations": 199157920
+  },
+  "build_seconds": 32.6796625420684,
+  "build_cpu_seconds": 31.983794999999997,
+  "elapsed_seconds": 188.1130152089754,
+  "solve_seconds": 155.433352666907,
+  "solve_cpu_seconds": 151.52910300000002,
+  "initial_cnf": {
+    "variables": 254551,
+    "clauses": 7408669,
+    "literals": 21755248
+  },
+  "current_cnf": {
+    "variables": 254551,
+    "clauses": 7408669,
+    "literals": 21755248
+  },
+  "first_candidate_seconds": 188.05332858406473,
+  "return_only": {
+    "raw_by_gap": {
+      "4": 25,
+      "5": 28,
+      "6": 33,
+      "7": 17,
+      "8": 24,
+      "9": 23,
+      "10": 31,
+      "11": 48,
+      "12": 35
+    },
+    "shared_prefix_deduplicated": 233,
+    "distinct_by_gap": {
+      "4": 17,
+      "5": 20,
+      "6": 20,
+      "7": 13,
+      "8": 17,
+      "9": 17,
+      "10": 22,
+      "11": 32,
+      "12": 24
+    },
+    "distinct_relations": 182,
+    "selected_by_gap": {
+      "4": 3,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1
+    },
+    "selected_relations": 14,
+    "selected_nonadvance": 14,
+    "selected_repeated_letters": 10,
+    "clause_upper_bound": 70644,
+    "stock": {
+      "variables": 252115,
+      "clauses": 7340662,
+      "literals": 21562422
+    },
+    "added": {
+      "variables": 2436,
+      "clauses": 68007,
+      "literals": 192826
+    },
+    "clause_sizes": {
+      "1": 10,
+      "2": 11175,
+      "3": 56822
+    },
+    "dimacs_lines_sha256": "490e32e03874f081dcf7c41df5ee282c3583e2bac91d68f2fb65bf39806355f0"
+  },
+  "initial_assumptions": 0,
+  "initial_assumed_entries": 0
+}
