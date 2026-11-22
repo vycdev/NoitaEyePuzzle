@@ -1,0 +1,98 @@
+{
+  "utc": "2026-11-22T05:40:40.233726+00:00",
+  "awake_seconds": 2880.2207406670786,
+  "remaining_seconds": 9719.779259332921,
+  "status": "TIME_CAP",
+  "phase": "steer",
+  "cap_seconds": 8.967535207979381,
+  "started_utc": "2026-11-22T05:40:31.181412+00:00",
+  "elapsed_awake_seconds": 9.049353290931322,
+  "cpu_seconds": 7.4936300000000005,
+  "peak_rss_bytes": 813449216,
+  "exit_code": -9,
+  "launch_free_bytes": 141312000000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.004,
+      606208
+    ],
+    [
+      2.043,
+      286621696
+    ],
+    [
+      4.127,
+      442810368
+    ],
+    [
+      6.198,
+      583680000
+    ],
+    [
+      8.288,
+      775520256
+    ],
+    [
+      8.992,
+      813449216
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/dev-en-899-steer-en-b33.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "BATCH",
+    "elapsed_seconds": 1790.6160783750238,
+    "build_seconds": 13.630030334112234,
+    "initial_cnf": {
+      "variables": 248524,
+      "clauses": 6531241,
+      "literals": 19175347
+    },
+    "current_cnf": {
+      "variables": 320394,
+      "clauses": 7839102,
+      "literals": 22908880
+    },
+    "initial_key_assumptions": 811,
+    "key_assumptions_left": 90,
+    "refinement_rounds": 6,
+    "stat": {
+      "queries": 66,
+      "stalled_queries": 63,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 65,
+      "core_rounds": 3,
+      "distinct_witnesses": 2,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 1891,
+      "conflicts": 9183,
+      "decisions": 75916,
+      "propagations": 56375062
+    },
+    "frontier": 66,
+    "lower": -3.6983605867297062,
+    "upper": -0.761684295437723,
+    "gap": 2.9366762912919833,
+    "no_incumbent": false,
+    "proved_best": false,
+    "legal_texts_found": 2,
+    "peak_rss_bytes": 3676438528,
+    "guide_count": 24,
+    "guide_score": -3.566990441743683
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/dev-en-899-steer-en.json",
+    "bytes": 2327074,
+    "sha256": "fb1d130de9a28416db9c7b6556df1822a351e1fd0c01e77b519445e5d343d562"
+  }
+}

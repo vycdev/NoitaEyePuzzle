@@ -1,0 +1,110 @@
+{
+  "utc": "2026-11-22T07:21:55.361088+00:00",
+  "awake_seconds": 8955.326415250078,
+  "remaining_seconds": 3644.673584749922,
+  "status": "TIME_CAP",
+  "phase": "steer",
+  "cap_seconds": 15.956095375004224,
+  "started_utc": "2026-11-22T07:21:39.169796+00:00",
+  "elapsed_awake_seconds": 16.18986699997913,
+  "cpu_seconds": 13.042648,
+  "peak_rss_bytes": 1295466496,
+  "exit_code": -9,
+  "launch_free_bytes": 140492800000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.005,
+      589824
+    ],
+    [
+      2.096,
+      281346048
+    ],
+    [
+      4.258,
+      442515456
+    ],
+    [
+      6.334,
+      589463552
+    ],
+    [
+      8.422,
+      780320768
+    ],
+    [
+      10.454,
+      898105344
+    ],
+    [
+      12.765,
+      1043185664
+    ],
+    [
+      15.131,
+      1158430720
+    ],
+    [
+      16.136,
+      1295466496
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/dev-en-960-steer-en-b17.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "SEARCHING",
+    "elapsed_seconds": 899.3981317089638,
+    "build_seconds": 14.454661209019832,
+    "initial_cnf": {
+      "variables": 248304,
+      "clauses": 7036217,
+      "literals": 20679269
+    },
+    "current_cnf": {
+      "variables": 289162,
+      "clauses": 7970850,
+      "literals": 23294972
+    },
+    "initial_key_assumptions": 811,
+    "key_assumptions_left": 53,
+    "refinement_rounds": 4,
+    "stat": {
+      "queries": 32,
+      "stalled_queries": 30,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 31,
+      "core_rounds": 4,
+      "distinct_witnesses": 1,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 14486
+    },
+    "frontier": 32,
+    "lower": -1.5077259809411316,
+    "upper": -0.8636952973755954,
+    "gap": 0.6440306835655363,
+    "no_incumbent": false,
+    "proved_best": false,
+    "legal_texts_found": 1,
+    "peak_rss_bytes": 1168965632,
+    "guide_count": 0,
+    "guide_score": null
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/dev-en-960-steer-en.json",
+    "bytes": 903405,
+    "sha256": "8c5c49fd057271ab6d8375b91ca48c2dc95dfcf608db2b8582ed04d167008703"
+  }
+}

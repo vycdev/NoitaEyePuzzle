@@ -1,3 +1,20 @@
+## Daily summary — November 22, 2026, step 1593
+
+We tested two ways to keep a puzzle solver within its memory allowance.
+We checked recovered practice messages against the original texts letter by letter.
+The same selection rule recovered every letter in three of the four practice messages across the two settings.
+Neither shuffled practice input produced a valid ending.
+The next test should try the method on newly generated practice messages.
+
+## Step 1593 · STEERFOUR29
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1593-W4-MEMORY | Exact search can use less memory. | Same toy results and lower peak memory. | Compare a fresh-process frontier with the allocator setting. | Both methods matched 84 toys, then fresh-process restarts peaked at 3.55 GiB versus 3.90 GiB at two texts each. [Report](STEERFOUR29_20261122.md) |
+| 1593-W4-PANEL | One frozen language chooser can read withheld letters across four plants. | A qualifying replay on each plant and an empty matched shuffle. | Score the top 20 exact texts, seal the chooser output, then check the hidden letters. | PANEL-3of4-960. 3/4 at the best tested rung. UNCLEAR for the Eye puzzle. [Report](STEERFOUR29_20261122.md) |
+
+<!-- End step 1593 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1590
 
 We searched for endings that scored better as language and checked each one against the puzzle rules.

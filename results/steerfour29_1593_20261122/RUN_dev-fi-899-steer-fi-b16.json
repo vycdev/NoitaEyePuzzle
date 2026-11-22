@@ -1,0 +1,138 @@
+{
+  "utc": "2026-11-22T07:05:42.864344+00:00",
+  "awake_seconds": 7982.833324542036,
+  "remaining_seconds": 4617.166675457964,
+  "status": "TIME_CAP",
+  "phase": "steer",
+  "cap_seconds": 32.7401767920237,
+  "started_utc": "2026-11-22T07:05:09.620121+00:00",
+  "elapsed_awake_seconds": 33.24145883403253,
+  "cpu_seconds": 29.302419999999998,
+  "peak_rss_bytes": 3694116864,
+  "exit_code": -9,
+  "launch_free_bytes": 140902400000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.005,
+      622592
+    ],
+    [
+      2.37,
+      316555264
+    ],
+    [
+      4.585,
+      478986240
+    ],
+    [
+      6.85,
+      650412032
+    ],
+    [
+      9.075,
+      856522752
+    ],
+    [
+      11.227,
+      1000423424
+    ],
+    [
+      13.507,
+      1136214016
+    ],
+    [
+      15.527,
+      1533575168
+    ],
+    [
+      17.607,
+      1508261888
+    ],
+    [
+      19.899,
+      2148253696
+    ],
+    [
+      22.322,
+      2407972864
+    ],
+    [
+      24.375,
+      2755313664
+    ],
+    [
+      26.77,
+      2921529344
+    ],
+    [
+      29.172,
+      3370041344
+    ],
+    [
+      31.524,
+      3388293120
+    ],
+    [
+      33.123,
+      3694116864
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/dev-fi-899-steer-fi-b16.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "SEARCHING",
+    "elapsed_seconds": 897.2574368750211,
+    "build_seconds": 12.902557749999687,
+    "initial_cnf": {
+      "variables": 249089,
+      "clauses": 6538981,
+      "literals": 19193611
+    },
+    "current_cnf": {
+      "variables": 320934,
+      "clauses": 7847389,
+      "literals": 22927653
+    },
+    "initial_key_assumptions": 811,
+    "key_assumptions_left": 240,
+    "refinement_rounds": 6,
+    "stat": {
+      "queries": 27,
+      "stalled_queries": 25,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 26,
+      "core_rounds": 3,
+      "distinct_witnesses": 1,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 544,
+      "conflicts": 3378,
+      "decisions": 34570,
+      "propagations": 10396996
+    },
+    "frontier": 27,
+    "lower": -2.01964332598527,
+    "upper": -0.06929675910118649,
+    "gap": 1.9503465668840838,
+    "no_incumbent": false,
+    "proved_best": false,
+    "legal_texts_found": 1,
+    "peak_rss_bytes": 3381379072,
+    "guide_count": 0,
+    "guide_score": null
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/dev-fi-899-steer-fi.json",
+    "bytes": 2204631,
+    "sha256": "44e5ec8429730c03193dee850b1bc126191f0fe4b9586e3e40a5500bc5f4324f"
+  }
+}

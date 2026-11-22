@@ -1,0 +1,118 @@
+{
+  "utc": "2026-11-22T05:50:41.136800+00:00",
+  "awake_seconds": 3481.1214516670443,
+  "remaining_seconds": 9118.878548332956,
+  "status": "TIME_CAP",
+  "phase": "steer",
+  "cap_seconds": 20.538621416082606,
+  "started_utc": "2026-11-22T05:50:20.097037+00:00",
+  "elapsed_awake_seconds": 21.038332500029355,
+  "cpu_seconds": 16.52985,
+  "peak_rss_bytes": 1995145216,
+  "exit_code": -9,
+  "launch_free_bytes": 141312000000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.008,
+      638976
+    ],
+    [
+      2.263,
+      296534016
+    ],
+    [
+      4.274,
+      428752896
+    ],
+    [
+      6.426,
+      589987840
+    ],
+    [
+      8.58,
+      756039680
+    ],
+    [
+      10.787,
+      902299648
+    ],
+    [
+      12.82,
+      1013252096
+    ],
+    [
+      14.825,
+      1182269440
+    ],
+    [
+      17.12,
+      1535852544
+    ],
+    [
+      19.159,
+      1487667200
+    ],
+    [
+      20.973,
+      1995145216
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/dev-fi-shuffle-899-steer-fi-b11.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "SEARCHING",
+    "elapsed_seconds": 594.0289286669577,
+    "build_seconds": 13.676880499930121,
+    "initial_cnf": {
+      "variables": 249089,
+      "clauses": 6538981,
+      "literals": 19193611
+    },
+    "current_cnf": {
+      "variables": 274185,
+      "clauses": 7284887,
+      "literals": 21242633
+    },
+    "initial_key_assumptions": 811,
+    "key_assumptions_left": 240,
+    "refinement_rounds": 2,
+    "stat": {
+      "queries": 15,
+      "stalled_queries": 14,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 14,
+      "core_rounds": 3,
+      "distinct_witnesses": 0,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 9520
+    },
+    "frontier": 15,
+    "lower": null,
+    "upper": -0.06922393231818146,
+    "gap": null,
+    "no_incumbent": true,
+    "proved_best": false,
+    "legal_texts_found": 0,
+    "peak_rss_bytes": 1103986688,
+    "guide_count": 0,
+    "guide_score": null
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/dev-fi-shuffle-899-steer-fi.json",
+    "bytes": 1240700,
+    "sha256": "35566c333048f6103efc1fc183c6834d7444fe9ab894daa8741f989efd04977b"
+  }
+}

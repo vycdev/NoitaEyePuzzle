@@ -1,0 +1,106 @@
+{
+  "utc": "2026-11-22T08:08:19.027336+00:00",
+  "awake_seconds": 11738.982407959062,
+  "remaining_seconds": 861.0175920409383,
+  "status": "TIME_CAP",
+  "phase": "steer",
+  "cap_seconds": 13.480969083029777,
+  "started_utc": "2026-11-22T08:08:05.450726+00:00",
+  "elapsed_awake_seconds": 13.57432062504813,
+  "cpu_seconds": 13.082251,
+  "peak_rss_bytes": 592134144,
+  "exit_code": -9,
+  "launch_free_bytes": 140492800000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.007,
+      638976
+    ],
+    [
+      2.169,
+      217399296
+    ],
+    [
+      4.224,
+      281690112
+    ],
+    [
+      6.448,
+      365412352
+    ],
+    [
+      8.74,
+      428818432
+    ],
+    [
+      11.111,
+      518635520
+    ],
+    [
+      13.174,
+      578617344
+    ],
+    [
+      13.535,
+      592134144
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/1577-fi-960-steer-fi-b17.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "BATCH",
+    "elapsed_seconds": 885.8918612090638,
+    "build_seconds": 28.57852866698522,
+    "initial_cnf": {
+      "variables": 256856,
+      "clauses": 7055158,
+      "literals": 20714429
+    },
+    "current_cnf": {
+      "variables": 256874,
+      "clauses": 7055176,
+      "literals": 20714840
+    },
+    "initial_key_assumptions": 0,
+    "key_assumptions_left": 0,
+    "refinement_rounds": 0,
+    "stat": {
+      "queries": 20,
+      "stalled_queries": 19,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 19,
+      "core_rounds": 0,
+      "distinct_witnesses": 0,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 181,
+      "conflicts": 4841,
+      "decisions": 123518,
+      "propagations": 13988188
+    },
+    "frontier": 20,
+    "lower": null,
+    "upper": -0.08865489105590532,
+    "gap": null,
+    "no_incumbent": true,
+    "proved_best": false,
+    "legal_texts_found": 0,
+    "peak_rss_bytes": 3609591808,
+    "guide_count": 0,
+    "guide_score": null
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/1577-fi-960-steer-fi.json",
+    "bytes": 759082,
+    "sha256": "cd9cbb7243b521d7636518c14fe617368070c166f2d3170067eb7c1c2af8b605"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "utc": "2026-11-22T06:50:42.286554+00:00",
+  "awake_seconds": 7082.258663292043,
+  "remaining_seconds": 5517.741336707957,
+  "status": "TIME_CAP",
+  "phase": "steer",
+  "cap_seconds": 4.714925374952145,
+  "started_utc": "2026-11-22T06:50:37.195989+00:00",
+  "elapsed_awake_seconds": 5.087999042007141,
+  "cpu_seconds": 4.215588,
+  "peak_rss_bytes": 508968960,
+  "exit_code": -9,
+  "launch_free_bytes": 140902400000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.005,
+      688128
+    ],
+    [
+      2.229,
+      301039616
+    ],
+    [
+      4.297,
+      436191232
+    ],
+    [
+      5.048,
+      508952576
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/1577-fi-899-steer-fi-b18.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "BATCH",
+    "elapsed_seconds": 894.8506743749604,
+    "build_seconds": 11.874422541935928,
+    "initial_cnf": {
+      "variables": 256483,
+      "clauses": 6549160,
+      "literals": 19208994
+    },
+    "current_cnf": {
+      "variables": 256510,
+      "clauses": 6549187,
+      "literals": 19209546
+    },
+    "initial_key_assumptions": 0,
+    "key_assumptions_left": 0,
+    "refinement_rounds": 0,
+    "stat": {
+      "queries": 31,
+      "stalled_queries": 30,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 30,
+      "core_rounds": 0,
+      "distinct_witnesses": 0,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 519,
+      "conflicts": 13265,
+      "decisions": 373680,
+      "propagations": 31997104
+    },
+    "frontier": 31,
+    "lower": null,
+    "upper": -0.07595058520213273,
+    "gap": null,
+    "no_incumbent": true,
+    "proved_best": false,
+    "legal_texts_found": 0,
+    "peak_rss_bytes": 3432562688,
+    "guide_count": 0,
+    "guide_score": null
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/1577-fi-899-steer-fi.json",
+    "bytes": 2199158,
+    "sha256": "9430a00b193d220e6522537f696ef30e46eb931bdeaca19a2662ae276ced20a2"
+  }
+}

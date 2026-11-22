@@ -1,0 +1,142 @@
+{
+  "utc": "2026-11-22T06:05:41.565758+00:00",
+  "awake_seconds": 4381.546611125115,
+  "remaining_seconds": 8218.453388874885,
+  "status": "TIME_CAP",
+  "phase": "steer",
+  "cap_seconds": 32.67774566600565,
+  "started_utc": "2026-11-22T06:05:08.626102+00:00",
+  "elapsed_awake_seconds": 32.93672674999107,
+  "cpu_seconds": 28.630986,
+  "peak_rss_bytes": 3689824256,
+  "exit_code": -9,
+  "launch_free_bytes": 141312000000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.007,
+      114688
+    ],
+    [
+      2.166,
+      306626560
+    ],
+    [
+      4.301,
+      498860032
+    ],
+    [
+      6.631,
+      620347392
+    ],
+    [
+      8.891,
+      829227008
+    ],
+    [
+      10.894,
+      956203008
+    ],
+    [
+      13.109,
+      1093107712
+    ],
+    [
+      15.339,
+      1301692416
+    ],
+    [
+      17.509,
+      1626308608
+    ],
+    [
+      19.562,
+      1801011200
+    ],
+    [
+      21.666,
+      2309685248
+    ],
+    [
+      23.817,
+      2656485376
+    ],
+    [
+      25.948,
+      2590687232
+    ],
+    [
+      27.965,
+      3250126848
+    ],
+    [
+      30.168,
+      3270721536
+    ],
+    [
+      32.236,
+      3636527104
+    ],
+    [
+      32.828,
+      3689824256
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/1577-en-899-steer-en-b16.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "SEARCHING",
+    "elapsed_seconds": 896.8119771250058,
+    "build_seconds": 13.510124334017746,
+    "initial_cnf": {
+      "variables": 256953,
+      "clauses": 6545575,
+      "literals": 19200984
+    },
+    "current_cnf": {
+      "variables": 328777,
+      "clauses": 7848594,
+      "literals": 22921260
+    },
+    "initial_key_assumptions": 807,
+    "key_assumptions_left": 117,
+    "refinement_rounds": 6,
+    "stat": {
+      "queries": 29,
+      "stalled_queries": 26,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 28,
+      "core_rounds": 4,
+      "distinct_witnesses": 2,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 424,
+      "conflicts": 3852,
+      "decisions": 45688,
+      "propagations": 11116674
+    },
+    "frontier": 29,
+    "lower": -2.0787265886077644,
+    "upper": -0.06029492588628162,
+    "gap": 2.0184316627214827,
+    "no_incumbent": false,
+    "proved_best": false,
+    "legal_texts_found": 2,
+    "peak_rss_bytes": 3268706304,
+    "guide_count": 0,
+    "guide_score": null
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/1577-en-899-steer-en.json",
+    "bytes": 2417744,
+    "sha256": "182ddf704a5f43612d57d00e13cafa457e483df3ac5fd7a0acf664c2f6882c78"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "utc": "2026-11-22T05:33:09.622640+00:00",
+  "awake_seconds": 2429.611461459077,
+  "remaining_seconds": 10170.388538540923,
+  "status": "TIME_CAP",
+  "phase": "steer",
+  "cap_seconds": 57.999982582987286,
+  "started_utc": "2026-11-22T05:32:11.301904+00:00",
+  "elapsed_awake_seconds": 58.318662625038996,
+  "cpu_seconds": 48.449451,
+  "peak_rss_bytes": 3855253504,
+  "exit_code": -9,
+  "launch_free_bytes": 141312000000,
+  "reaped": true,
+  "watchdog": "time",
+  "allocator": false,
+  "rss_samples": [
+    [
+      0.005,
+      114688
+    ],
+    [
+      2.14,
+      288112640
+    ],
+    [
+      4.173,
+      443482112
+    ],
+    [
+      6.544,
+      619741184
+    ],
+    [
+      8.798,
+      806486016
+    ],
+    [
+      11.115,
+      945897472
+    ],
+    [
+      13.472,
+      1062486016
+    ],
+    [
+      15.73,
+      1270104064
+    ],
+    [
+      17.889,
+      1596817408
+    ],
+    [
+      19.963,
+      1584644096
+    ],
+    [
+      22.172,
+      2150383616
+    ],
+    [
+      24.519,
+      2397765632
+    ],
+    [
+      26.62,
+      2406465536
+    ],
+    [
+      28.914,
+      2833940480
+    ],
+    [
+      31.176,
+      3203497984
+    ],
+    [
+      33.186,
+      3220209664
+    ],
+    [
+      35.358,
+      3520086016
+    ],
+    [
+      37.54,
+      3644162048
+    ],
+    [
+      39.85,
+      3759620096
+    ],
+    [
+      41.916,
+      3759865856
+    ],
+    [
+      43.943,
+      3759865856
+    ],
+    [
+      46.082,
+      3762290688
+    ],
+    [
+      48.142,
+      3750281216
+    ],
+    [
+      50.392,
+      3751280640
+    ],
+    [
+      52.494,
+      3753312256
+    ],
+    [
+      54.572,
+      3821355008
+    ],
+    [
+      56.604,
+      3855253504
+    ],
+    [
+      58.216,
+      3424206848
+    ]
+  ],
+  "log": {
+    "path": "generated/sf1593/tmp/dev-en-899-steer-en-b24.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver": {
+    "status": "BATCH",
+    "elapsed_seconds": 1349.2479465829674,
+    "build_seconds": 13.93355358298868,
+    "initial_cnf": {
+      "variables": 248524,
+      "clauses": 6531241,
+      "literals": 19175347
+    },
+    "current_cnf": {
+      "variables": 320389,
+      "clauses": 7839097,
+      "literals": 22908782
+    },
+    "initial_key_assumptions": 811,
+    "key_assumptions_left": 90,
+    "refinement_rounds": 6,
+    "stat": {
+      "queries": 50,
+      "stalled_queries": 47,
+      "infeasible_nodes": 0,
+      "pruned_nodes": 0,
+      "splits": 49,
+      "core_rounds": 3,
+      "distinct_witnesses": 2,
+      "empty_cores": 0,
+      "closed_singletons": 0
+    },
+    "sat": {
+      "restarts": 1631,
+      "conflicts": 9151,
+      "decisions": 76837,
+      "propagations": 49314106
+    },
+    "frontier": 50,
+    "lower": -3.6983605867297062,
+    "upper": -0.761684295437723,
+    "gap": 2.9366762912919833,
+    "no_incumbent": false,
+    "proved_best": false,
+    "legal_texts_found": 2,
+    "peak_rss_bytes": 3855253504,
+    "guide_count": 24,
+    "guide_score": -3.566990441743683
+  },
+  "output": {
+    "path": "generated/sf1593/outputs/dev-en-899-steer-en.json",
+    "bytes": 1943386,
+    "sha256": "e4753b287d1e22f0892aa19f73484a592468fd33821fada3b413c8522bf781dc"
+  }
+}
