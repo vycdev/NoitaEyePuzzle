@@ -1,0 +1,112 @@
+{
+  "utc": "2026-11-22T10:13:49.829541+00:00",
+  "elapsed_awake_s": 3149.816,
+  "remaining_awake_s": 9450.184,
+  "status": "QUALIFIES",
+  "phase_a": {
+    "utc": "2026-11-22T10:13:44.061910+00:00",
+    "elapsed_awake_s": 3144.049,
+    "remaining_awake_s": 9455.951,
+    "status": "SAT",
+    "started_utc": "2026-11-22T10:12:52.155433+00:00",
+    "cap_seconds": 900,
+    "seconds": 51.906,
+    "cpu_seconds": 48.005,
+    "peak_rss_bytes": 2172043264,
+    "resources": {
+      "disk_free_bytes": 138035200000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 181297,
+        "inactive": 803026
+      },
+      "free_plus_inactive_bytes": 16127148032
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/lg1603/outputs/899-FI0-prefix.json",
+      "bytes": 21297,
+      "sha256": "332e6b935b272a7558377e71370dbf4f2572426bed491e153cde9e7fc78b7b28"
+    }
+  },
+  "phase_b": {
+    "utc": "2026-11-22T10:13:47.174104+00:00",
+    "elapsed_awake_s": 3147.161,
+    "remaining_awake_s": 9452.839,
+    "status": "C1_PICK",
+    "started_utc": "2026-11-22T10:13:44.079171+00:00",
+    "cap_seconds": 900,
+    "seconds": 3.095,
+    "cpu_seconds": 2.591,
+    "peak_rss_bytes": 72761344,
+    "resources": {
+      "disk_free_bytes": 138035200000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 209180,
+        "inactive": 788671
+      },
+      "free_plus_inactive_bytes": 16348790784
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/lg1603/outputs/899-FI0.json",
+      "bytes": 44386,
+      "sha256": "0fb34cf98dd5c3a3dd77d1af7ab64accbb338771254e1982bc7ce822160c4f18"
+    }
+  },
+  "grade": {
+    "status": "PASS",
+    "correct": 1027,
+    "characters": 1027,
+    "threshold": 1007,
+    "legal_key": true,
+    "exact_messages": 9,
+    "crib_match": true,
+    "residuals": [],
+    "equivalence": {
+      "status": "EXACT_TEXT",
+      "proof": "same text as the planted witness"
+    },
+    "passed": true
+  },
+  "grade_run": {
+    "utc": "2026-11-22T10:13:49.827748+00:00",
+    "elapsed_awake_s": 3149.815,
+    "remaining_awake_s": 9450.185,
+    "status": "PASS",
+    "started_utc": "2026-11-22T10:13:47.196634+00:00",
+    "cap_seconds": 120,
+    "seconds": 2.631,
+    "cpu_seconds": 2.135,
+    "peak_rss_bytes": 58654720,
+    "resources": {
+      "disk_free_bytes": 138035200000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 199309,
+        "inactive": 793359
+      },
+      "free_plus_inactive_bytes": 16263872512
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/lg1603/outputs/899-FI0-grade.json",
+      "bytes": 288,
+      "sha256": "c54a631d4f36ede966b33b88babc3a93f4286ca0ee3b3e5882998c2d9a8e1d29"
+    }
+  },
+  "legal_endings": 1,
+  "first_seconds": 0.031650541932322085,
+  "rule": "R2",
+  "exhaustion": false,
+  "seed_legal": true,
+  "selection": {
+    "path": "generated/lg1603/outputs/899-FI0-selection.json",
+    "bytes": 21990,
+    "sha256": "e535071136feb564d80b748e611e061d58f0bb27b907bcd96458b631bddfd0d4"
+  }
+}

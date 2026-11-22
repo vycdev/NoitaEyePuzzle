@@ -1,3 +1,21 @@
+## Daily summary — November 22, 2026, step 1603
+
+The two practice cases that previously timed out already had keys that recovered every letter.
+The old search spent its time exploring possible endings before checking what those keys produced.
+We changed the search to try the retained key immediately and verify any ending it produced.
+At 960 supplied letters, 4 of the four practice cases passed the replay and accuracy checks, and 4 of the four shuffled comparisons produced no ending.
+The next test should try the same method on new practice cases with their answers sealed.
+
+## Step 1603 · LEGALFIRST29
+
+| Tier 1 ID | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1603-W4-DIAG | The two misses already have usable phase A keys. | One legal ending and width one at every withheld position. | Fix each key, test the planted endings and replay the original phase B receipts. | Both misses decode exactly with the retained keys. EN1 has one equivalent change. [Report](LEGALFIRST29_20261122.md) |
+| 1603-W4-960 | Putting a verified replay before language-directed search can recover more endings. | At least three qualifying opened roots with both previous reads kept and silent shuffles. | Run the frozen legal-first remedy with C1 at 960. | LEGALFIRST-READS-960-4of4, 4/4 qualifying, 4/4 silent shuffles. UNCLEAR for the Eye puzzle. [Report](LEGALFIRST29_20261122.md) |
+| 1603-W4-899 | The same method can work with fewer letters. | Legal accurate endings and silent paired shuffles. | Repeat with four opened roots at 899 letters and fresh prefix solves. | 3/4 qualified and 4/4 shuffles stayed silent. [Report](LEGALFIRST29_20261122.md) |
+
+<!-- End step 1603 ledger rows -->
+
 ## Daily summary — November 22, 2026, step 1601
 
 We gave the puzzle solver 960 of the 1,027 letters in each of four practice cases.

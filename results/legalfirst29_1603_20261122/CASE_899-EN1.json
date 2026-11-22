@@ -1,0 +1,124 @@
+{
+  "utc": "2026-11-22T10:23:05.026868+00:00",
+  "elapsed_awake_s": 3705.012,
+  "remaining_awake_s": 8894.988,
+  "status": "QUALIFIES",
+  "phase_a": {
+    "utc": "2026-11-22T10:22:59.340465+00:00",
+    "elapsed_awake_s": 3699.325,
+    "remaining_awake_s": 8900.675,
+    "status": "SAT",
+    "started_utc": "2026-11-22T10:15:07.745491+00:00",
+    "cap_seconds": 900,
+    "seconds": 471.593,
+    "cpu_seconds": 420.4,
+    "peak_rss_bytes": 3453059072,
+    "resources": {
+      "disk_free_bytes": 138035200000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 199255,
+        "inactive": 793644
+      },
+      "free_plus_inactive_bytes": 16267657216
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/lg1603/outputs/899-EN1-prefix.json",
+      "bytes": 21335,
+      "sha256": "9811618b911615d299d81165322e3be4a7079f754012389460a81720e16e19c6"
+    }
+  },
+  "phase_b": {
+    "utc": "2026-11-22T10:23:02.585208+00:00",
+    "elapsed_awake_s": 3702.57,
+    "remaining_awake_s": 8897.43,
+    "status": "C1_PICK",
+    "started_utc": "2026-11-22T10:22:59.361544+00:00",
+    "cap_seconds": 900,
+    "seconds": 3.224,
+    "cpu_seconds": 2.665,
+    "peak_rss_bytes": 72089600,
+    "resources": {
+      "disk_free_bytes": 138035200000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 251249,
+        "inactive": 754764
+      },
+      "free_plus_inactive_bytes": 16482516992
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/lg1603/outputs/899-EN1.json",
+      "bytes": 44455,
+      "sha256": "517fc978fce1c0b114f69a74343d110a2e13270e050bf14a1a936a8c44c7ea19"
+    }
+  },
+  "grade": {
+    "status": "PASS",
+    "correct": 1025,
+    "characters": 1027,
+    "threshold": 1007,
+    "legal_key": true,
+    "exact_messages": 9,
+    "crib_match": true,
+    "residuals": [
+      {
+        "body": 2,
+        "position": 109,
+        "status": "SAT"
+      },
+      {
+        "body": 2,
+        "position": 110,
+        "status": "SAT"
+      }
+    ],
+    "equivalence": {
+      "status": "SAT",
+      "proof": "supplied alternate key, independent encrypt and decrypt",
+      "exact_messages": 9
+    },
+    "passed": true
+  },
+  "grade_run": {
+    "utc": "2026-11-22T10:23:05.025291+00:00",
+    "elapsed_awake_s": 3705.01,
+    "remaining_awake_s": 8894.99,
+    "status": "PASS",
+    "started_utc": "2026-11-22T10:23:02.606171+00:00",
+    "cap_seconds": 120,
+    "seconds": 2.419,
+    "cpu_seconds": 2.137,
+    "peak_rss_bytes": 58671104,
+    "resources": {
+      "disk_free_bytes": 138035200000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 252319,
+        "inactive": 752356
+      },
+      "free_plus_inactive_bytes": 16460595200
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/lg1603/outputs/899-EN1-grade.json",
+      "bytes": 481,
+      "sha256": "889da638aabb00f967ba3bc9bc9c749060a8f25e13739aa633c13fed80f4acc1"
+    }
+  },
+  "legal_endings": 1,
+  "first_seconds": 0.03231191693339497,
+  "rule": "R2",
+  "exhaustion": false,
+  "seed_legal": true,
+  "selection": {
+    "path": "generated/lg1603/outputs/899-EN1-selection.json",
+    "bytes": 22025,
+    "sha256": "4e34b1ce5697bbc505d1af5deca199873fe3cdc4e00201c33f97df20bb42a7bf"
+  }
+}

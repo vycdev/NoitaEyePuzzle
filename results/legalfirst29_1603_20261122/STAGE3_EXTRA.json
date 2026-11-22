@@ -1,0 +1,218 @@
+{
+  "utc": "2026-11-22T09:50:47.501165+00:00",
+  "elapsed_awake_s": 1767.495,
+  "remaining_awake_s": 10832.505,
+  "status": "DONE",
+  "cases": {
+    "dev-en": {
+      "status": "QUALIFIES",
+      "grade": {
+        "status": "PASS",
+        "correct": 1027,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": true,
+        "exact_messages": 9,
+        "crib_match": true,
+        "residuals": [],
+        "equivalence": {
+          "status": "EXACT_TEXT",
+          "proof": "same text as the planted witness"
+        },
+        "passed": true
+      },
+      "phase_a": {
+        "status": "RETAINED",
+        "seconds": 0,
+        "cpu_seconds": 0,
+        "peak_rss_bytes": 0
+      },
+      "phase_b": {
+        "utc": "2026-11-22T09:45:12.301258+00:00",
+        "elapsed_awake_s": 1432.296,
+        "remaining_awake_s": 11167.704,
+        "status": "C1_PICK",
+        "started_utc": "2026-11-22T09:45:09.560564+00:00",
+        "cap_seconds": 900,
+        "seconds": 2.74,
+        "cpu_seconds": 2.369,
+        "peak_rss_bytes": 72335360,
+        "resources": {
+          "disk_free_bytes": 138035200000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 193069,
+            "inactive": 774970
+          },
+          "free_plus_inactive_bytes": 15860350976
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/lg1603/outputs/960-dev-en.json",
+          "bytes": 44459,
+          "sha256": "1f936a85cbedd9cbbefad11800e7337ff2df570fabf7c37bc502d3789e9ff666"
+        }
+      },
+      "legal_endings": 1,
+      "first_seconds": 0.03145258408039808,
+      "selection": {
+        "path": "generated/lg1603/outputs/960-dev-en-selection.json",
+        "bytes": 22027,
+        "sha256": "f06fd20cbda872354b6da1f477abc2061f6e8c8d161a6cd7eaba820a6815601b"
+      },
+      "rule": "R2",
+      "grade_run": {
+        "utc": "2026-11-22T09:45:14.469951+00:00",
+        "elapsed_awake_s": 1434.464,
+        "remaining_awake_s": 11165.536,
+        "status": "PASS",
+        "started_utc": "2026-11-22T09:45:12.317487+00:00",
+        "cap_seconds": 120,
+        "seconds": 2.152,
+        "cpu_seconds": 1.83,
+        "peak_rss_bytes": 58310656,
+        "resources": {
+          "disk_free_bytes": 138035200000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 278872,
+            "inactive": 731812
+          },
+          "free_plus_inactive_bytes": 16559046656
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/lg1603/outputs/960-dev-en-grade.json",
+          "bytes": 288,
+          "sha256": "c54a631d4f36ede966b33b88babc3a93f4286ca0ee3b3e5882998c2d9a8e1d29"
+        }
+      }
+    },
+    "1577-en": {
+      "status": "QUALIFIES",
+      "grade": {
+        "status": "PASS",
+        "correct": 1024,
+        "characters": 1027,
+        "threshold": 1007,
+        "legal_key": true,
+        "exact_messages": 9,
+        "crib_match": true,
+        "residuals": [
+          {
+            "body": 5,
+            "position": 116,
+            "status": "SAT"
+          },
+          {
+            "body": 5,
+            "position": 121,
+            "status": "SAT"
+          },
+          {
+            "body": 5,
+            "position": 122,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": {
+          "status": "SAT",
+          "proof": "supplied alternate key, independent encrypt and decrypt",
+          "exact_messages": 9
+        },
+        "passed": true
+      },
+      "phase_a": {
+        "utc": "2026-11-22T09:50:42.215325+00:00",
+        "elapsed_awake_s": 1762.209,
+        "remaining_awake_s": 10837.791,
+        "status": "SAT",
+        "started_utc": "2026-11-22T09:45:14.492849+00:00",
+        "cap_seconds": 900,
+        "seconds": 327.721,
+        "cpu_seconds": 316.159,
+        "peak_rss_bytes": 3523002368,
+        "resources": {
+          "disk_free_bytes": 138035200000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 274361,
+            "inactive": 734118
+          },
+          "free_plus_inactive_bytes": 16522919936
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/lg1603/outputs/960-1577-en-prefix.json",
+          "bytes": 22049,
+          "sha256": "792517bb627e819d1d5f787c2bd5726296ef8f3add8ef2717d54f6eb24b3a571"
+        }
+      },
+      "phase_b": {
+        "utc": "2026-11-22T09:50:45.251725+00:00",
+        "elapsed_awake_s": 1765.245,
+        "remaining_awake_s": 10834.755,
+        "status": "C1_PICK",
+        "started_utc": "2026-11-22T09:50:42.234876+00:00",
+        "cap_seconds": 900,
+        "seconds": 3.017,
+        "cpu_seconds": 2.514,
+        "peak_rss_bytes": 71745536,
+        "resources": {
+          "disk_free_bytes": 138035200000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 227104,
+            "inactive": 767953
+          },
+          "free_plus_inactive_bytes": 16303013888
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/lg1603/outputs/960-1577-en.json",
+          "bytes": 44462,
+          "sha256": "c9aacdabbd257f30eaba6d9d0483b624a8a475133ae4b32f54b408c800a2e4ea"
+        }
+      },
+      "legal_endings": 1,
+      "first_seconds": 0.03099274996202439,
+      "selection": {
+        "path": "generated/lg1603/outputs/960-1577-en-selection.json",
+        "bytes": 22029,
+        "sha256": "cb3b278fafdf823db7607c366e7ad277e758812cbc0fa050b085d693d945476d"
+      },
+      "rule": "R2",
+      "grade_run": {
+        "utc": "2026-11-22T09:50:47.499223+00:00",
+        "elapsed_awake_s": 1767.493,
+        "remaining_awake_s": 10832.507,
+        "status": "PASS",
+        "started_utc": "2026-11-22T09:50:45.272853+00:00",
+        "cap_seconds": 120,
+        "seconds": 2.226,
+        "cpu_seconds": 2.003,
+        "peak_rss_bytes": 58507264,
+        "resources": {
+          "disk_free_bytes": 138035200000,
+          "vm_page_bytes": 16384,
+          "vm_pages": {
+            "free": 224349,
+            "inactive": 767772
+          },
+          "free_plus_inactive_bytes": 16254910464
+        },
+        "reaped": true,
+        "exit": 0,
+        "output": {
+          "path": "generated/lg1603/outputs/960-1577-en-grade.json",
+          "bytes": 556,
+          "sha256": "683775be1818073d401957d486f2cee4f80329e77921c27ece65716c1019d7a7"
+        }
+      }
+    }
+  }
+}

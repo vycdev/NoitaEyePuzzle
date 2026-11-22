@@ -1,0 +1,93 @@
+{
+  "utc": "2026-11-22T09:41:57.124405+00:00",
+  "elapsed_awake_s": 1237.119,
+  "remaining_awake_s": 11362.881,
+  "status": "QUALIFIES",
+  "phase_a": {
+    "status": "SAT",
+    "reused": true,
+    "key": true,
+    "seconds": 0,
+    "cpu_seconds": 0,
+    "peak_rss_bytes": 0
+  },
+  "phase_b": {
+    "utc": "2026-11-22T09:41:54.780365+00:00",
+    "elapsed_awake_s": 1234.775,
+    "remaining_awake_s": 11365.225,
+    "status": "C1_PICK",
+    "started_utc": "2026-11-22T09:41:52.061038+00:00",
+    "cap_seconds": 900,
+    "seconds": 2.719,
+    "cpu_seconds": 2.461,
+    "peak_rss_bytes": 71860224,
+    "resources": {
+      "disk_free_bytes": 138035200000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 199622,
+        "inactive": 769696
+      },
+      "free_plus_inactive_bytes": 15881306112
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/lg1603/outputs/960-FI1.json",
+      "bytes": 44450,
+      "sha256": "219481541d9ab1773ddb0b577563a867ea7fa53f0f646a00139c6b8a7e633bdc"
+    }
+  },
+  "grade": {
+    "status": "PASS",
+    "correct": 1027,
+    "characters": 1027,
+    "threshold": 1007,
+    "legal_key": true,
+    "exact_messages": 9,
+    "crib_match": true,
+    "residuals": [],
+    "equivalence": {
+      "status": "EXACT_TEXT",
+      "proof": "same text as the planted witness"
+    },
+    "passed": true
+  },
+  "grade_run": {
+    "utc": "2026-11-22T09:41:57.122907+00:00",
+    "elapsed_awake_s": 1237.118,
+    "remaining_awake_s": 11362.882,
+    "status": "PASS",
+    "started_utc": "2026-11-22T09:41:54.801275+00:00",
+    "cap_seconds": 120,
+    "seconds": 2.322,
+    "cpu_seconds": 2.073,
+    "peak_rss_bytes": 58654720,
+    "resources": {
+      "disk_free_bytes": 138035200000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 199906,
+        "inactive": 769707
+      },
+      "free_plus_inactive_bytes": 15886139392
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/lg1603/outputs/960-FI1-grade.json",
+      "bytes": 288,
+      "sha256": "c54a631d4f36ede966b33b88babc3a93f4286ca0ee3b3e5882998c2d9a8e1d29"
+    }
+  },
+  "legal_endings": 1,
+  "first_seconds": 0.030750500038266182,
+  "rule": "R2",
+  "exhaustion": false,
+  "seed_legal": true,
+  "selection": {
+    "path": "generated/lg1603/outputs/960-FI1-selection.json",
+    "bytes": 22022,
+    "sha256": "dbb5ca9c825fc34dcae08a7c9058ab4459b14f97975fe74d682b2030a49c73b1"
+  }
+}

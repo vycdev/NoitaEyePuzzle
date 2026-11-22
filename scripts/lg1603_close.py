@@ -10,8 +10,8 @@ from lg1603_runtime import OUT, ROOT, ROOTS, WORK, checkpoint
 
 REPORT = ROOT / "notes/LEGALFIRST29_20261122.md"
 LEDGER = ROOT / "notes/IDEAS.md"
-NEXT = ("Freeze the prefix-key replay remedy and test it on four newly generated "
-        "29-card floor-reader plants with matched shuffles at the strongest supported rung.")
+NEXT = ("Freeze a fresh blinded 960-letter panel of four 29-card W4 floor-reader plants "
+        "and matched shuffles to retest retained-key replay with C1.")
 
 
 def stage(name, default):
@@ -82,6 +82,14 @@ def report():
     extra = stage("STAGE3_EXTRA", {"cases": {}})
     lower = stage("STAGE4", {"cases": {}, "reads": [], "silent": [], "status": "SKIPPED"})
     rows, verdict = panel["cases"], panel["status"]
+    reproduced = []
+    for root in ("FI0", "EN1"):
+        row = rows.get(root, {})
+        if row.get("selection"):
+            old = read(ROOT / f"generated/sg1601/selections/W4-29-{root}-floor.json")
+            new = read(ROOT / row["selection"]["path"])
+            if old["certificate"] == new["certificate"]:
+                reproduced.append(root)
     if lower["status"] == "LEGALFIRST-UNSOUND":
         verdict = lower["status"]
     close = retention()
@@ -104,8 +112,10 @@ def report():
         lines.append(f"| {root} | {fixed['planted_fixed']} | {fixed['endings']} | "
                      f"{original['frontier']} / {original['upper']:.4f} | "
                      f"{entry(rows.get(root))} | {entry(rows.get(root+'-shuffle'))} |")
-    free_queries = ", ".join(f"{root} {diagnosis['cases'][root].get('free', {}).get('status', 'not run')}"
-                             for root in ROOTS if root in diagnosis["cases"])
+    free_queries = [row["free_run"] for row in diagnosis["cases"].values() if "free_run" in row]
+    free_sat = [run["seconds"] for run in free_queries if run["status"] == "SAT"]
+    free_text = (f"All four planted endings were SAT with the key free in {min(free_sat):.1f}–{max(free_sat):.1f} seconds."
+                 if len(free_sat) == 4 else f"{len(free_sat)} of four native free-key queries returned SAT.")
     samples = sum(len(row.get("fixed-check", {}).get("query_statuses", []))
                   for row in diagnosis["cases"].values())
     lines += [
@@ -116,8 +126,7 @@ def report():
         "upper bounds in the table had no incumbent below them. [Diagnosis](../results/legalfirst29_1603_20261122/STAGE1.json)",
         "",
         "Every hidden position under each pinned key had width one. The fixed audit tested 1,809 letter assumptions per root, "
-        f"exhausted the ending projection, and checked {samples} queries against the full formula. The free-key planted text "
-        f"replayed with the legal planted key in all four cases. The final native free-key query returned {free_queries}. "
+        f"exhausted the ending projection, and checked {samples} queries against the full formula. {free_text} "
         "The diagnosis shuffle had already proved UNSAT at 960 during step 1601 phase A.",
         "",
         "Initial EN0 and EN1 free queries capped. Witness phase preferences let the final native queries "
@@ -131,6 +140,8 @@ def report():
         "[960 grades](../results/legalfirst29_1603_20261122/STAGE3.json)",
         "",
     ]
+    if reproduced:
+        lines.extend([f"The remedy reproduced the complete step 1601 certificates for {' and '.join(reproduced)}.", ""])
     if extra["cases"]:
         lines.append("Opened English controls at 960 include any new prefix solve. " +
                      ". ".join(f"{name} {entry(row, True)}" for name, row in extra["cases"].items()) + ".")
@@ -140,6 +151,11 @@ def report():
                       "| Root | 899 plant | 899 shuffle |", "| --- | --- | --- |"])
         lines.extend(f"| {root} | {entry(lower['cases'].get(root), True)} | "
                      f"{entry(lower['cases'].get(root+'-shuffle'), True)} |" for root in ROOTS)
+        for root in ROOTS:
+            row = lower["cases"].get(root, {})
+            if row.get("legal_endings") and row.get("status") == "MISS" and row.get("rule") == "abstain":
+                lines.extend(["", f"C1 abstained on {root} at 899 after the exact search found "
+                              f"{row['legal_endings']:,} distinct legal endings within budget."])
         if lower.get("deferred"):
             lines.extend(["", f"The remaining time could not reserve full paired caps for {', '.join(lower['deferred'])}."])
         lines.extend(["", "[899 grades](../results/legalfirst29_1603_20261122/STAGE4.json)", ""])
