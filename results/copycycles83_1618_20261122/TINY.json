@@ -1,0 +1,484 @@
+{
+  "explicit": {
+    "impossible": {
+      "arrows": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "full_permutations_tested": 720,
+      "individual_types": [
+        [
+          [
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            6
+          ]
+        ]
+      ],
+      "n": 6,
+      "result": {
+        "baseline_intersection": [
+          3,
+          3
+        ],
+        "checked_max_candidates": 0,
+        "coalesced_type": [
+          1,
+          2,
+          3
+        ],
+        "individual_ranges": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "mandatory": [
+          1,
+          3
+        ],
+        "proof": "coalesced residual type fails",
+        "status": "IMPOSSIBLE"
+      },
+      "shared_types": []
+    },
+    "legal": {
+      "arrows": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "full_permutations_tested": 720,
+      "individual_types": [
+        [
+          [
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            6
+          ]
+        ]
+      ],
+      "n": 6,
+      "result": {
+        "baseline_intersection": [
+          2,
+          4
+        ],
+        "checked_max_candidates": 1,
+        "count_range": [
+          2,
+          4
+        ],
+        "individual_ranges": [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "mandatory": [
+          3
+        ],
+        "max_type": [
+          1,
+          1,
+          1,
+          3
+        ],
+        "max_witnesses": [
+          [
+            1,
+            2,
+            0,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            0,
+            3,
+            4,
+            5
+          ]
+        ],
+        "min_type": [
+          3,
+          3
+        ],
+        "min_witnesses": [
+          [
+            1,
+            2,
+            0,
+            4,
+            5,
+            3
+          ],
+          [
+            1,
+            2,
+            0,
+            4,
+            5,
+            3
+          ]
+        ],
+        "status": "FEASIBLE"
+      },
+      "shared_types": [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    "stronger_upper_bound": {
+      "arrows": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "full_permutations_tested": 40320,
+      "individual_types": [
+        [
+          [
+            1,
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            1,
+            6
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      "n": 8,
+      "result": {
+        "baseline_intersection": [
+          2,
+          4
+        ],
+        "checked_max_candidates": 7,
+        "count_range": [
+          2,
+          2
+        ],
+        "individual_ranges": [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "mandatory": [
+          2
+        ],
+        "max_type": [
+          2,
+          6
+        ],
+        "max_witnesses": [
+          [
+            1,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            2
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            0,
+            7,
+            6
+          ]
+        ],
+        "min_type": [
+          2,
+          6
+        ],
+        "min_witnesses": [
+          [
+            1,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            2
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            0,
+            7,
+            6
+          ]
+        ],
+        "status": "FEASIBLE"
+      },
+      "shared_types": [
+        [
+          2,
+          6
+        ]
+      ]
+    }
+  },
+  "forced_cap_status": "UNKNOWN",
+  "individual_type_checks": 158582,
+  "joined_oracle_checks": 23595,
+  "n_range": [
+    1,
+    6
+  ],
+  "partial_charts": 15125,
+  "status": "VERIFIED",
+  "word_checks": {
+    "conjugate_group_size_after_deduplication": 2,
+    "identity_groups": 1,
+    "overlap_and_reverse_runs": 3,
+    "signed_evaluation_checks": 864
+  }
+}

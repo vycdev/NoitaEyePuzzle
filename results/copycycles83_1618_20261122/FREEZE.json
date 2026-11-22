@@ -1,0 +1,246 @@
+{
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "cards": 83,
+  "comparison": "Exact individual completion space and cycle-count range per chart. Require a common cycle type in the group. Compare exact joined range to intersection of the individual count ranges and check whether each separate-closure type survives the join.",
+  "coordinate_convention": "0-based, header stripped, chart origins are before emission",
+  "coordinate_masks": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ]
+  ],
+  "disk_launch_min_bytes": 6442450944,
+  "geometry": [
+    [
+      0,
+      49,
+      1,
+      62,
+      24
+    ],
+    [
+      2,
+      53,
+      3,
+      66,
+      32
+    ]
+  ],
+  "grouping": "Use only fixed branch equalities for letter classes. Reduce full signed prefix difference. Merge equal full reduced words, or inverse full words after arrow reversal; union their arrows. Group distinct full transports via the cyclic reduction up to rotation and inversion. Zero cores are identities and are ineligible.",
+  "hard_awake_seconds": 7200,
+  "law": {
+    "W4": "T0 identity, each other T is uniform on support-four permutations conditioned on legal no doubles, and U(p)=(T(p)+1) mod 83",
+    "free": "C0nd, independent uniform U rows conditioned on all no-double checks"
+  },
+  "matching": "Within a pair the source body, both coordinate masks, the same exact ordered source glyph list, and hence the number of arrows and the domain mask are unchanged. Target images come from physical copy emissions and must be injective. No outcome/shape-based draw rejection.",
+  "memory": "Try RLIMIT_AS. If the platform rejects it, enforce a 512 MiB peak-RSS stop at stages and at most every 256 bounded search nodes. Input size, card count, launch count, and search table size are capped independently.",
+  "memory_envelope_bytes": 3221225472,
+  "memory_guard_bytes": 536870912,
+  "panels": {
+    "confirmation": [
+      {
+        "law": "free",
+        "seed": 1618002000
+      },
+      {
+        "law": "W4",
+        "seed": 1618002001
+      },
+      {
+        "law": "free",
+        "seed": 1618002002
+      },
+      {
+        "law": "W4",
+        "seed": 1618002003
+      },
+      {
+        "law": "free",
+        "seed": 1618002004
+      },
+      {
+        "law": "W4",
+        "seed": 1618002005
+      },
+      {
+        "law": "free",
+        "seed": 1618002006
+      },
+      {
+        "law": "W4",
+        "seed": 1618002007
+      }
+    ],
+    "pilot": [
+      {
+        "law": "free",
+        "seed": 1618001000
+      },
+      {
+        "law": "W4",
+        "seed": 1618001001
+      },
+      {
+        "law": "free",
+        "seed": 1618001002
+      },
+      {
+        "law": "W4",
+        "seed": 1618001003
+      },
+      {
+        "law": "free",
+        "seed": 1618001004
+      },
+      {
+        "law": "W4",
+        "seed": 1618001005
+      },
+      {
+        "law": "free",
+        "seed": 1618001006
+      },
+      {
+        "law": "W4",
+        "seed": 1618001007
+      }
+    ]
+  },
+  "per_join_and_independent_verifier": {
+    "nodes": 250000,
+    "seconds": 3
+  },
+  "public_guard": "Common 83-card reset deck at the start of each body; same A27 reader per letter; emit before the update; one fixed right-action permutation per letter across bodies; all equalities in the single chosen source branch; literal copies at the listed aligned runs and their pinned chart arrows.",
+  "public_match": "A nonidentity group of exactly two distinct transports, one pinned dense run per transport, with the same signed-core profile up to inversion (13 distinct same-sign generators). Relative offset masks and paired per-map arrow counts must equal a profile present in both synthetic panels under each law. Geometry is matched locally, by chart shape of the coordinate footprint and reduced-word profile, without fitting glyph labels. Pinned closure arrows are consumed as given, so charts with uncalibrated exposure stay ineligible.",
+  "public_pin": {
+    "edits": [
+      [
+        6,
+        70
+      ],
+      [
+        7,
+        83
+      ]
+    ],
+    "git_blob": "f48fde014a16ffc962e411c857d60796d29a3a9f",
+    "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+    "selection": "S3"
+  },
+  "readers": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78
+  ],
+  "row_draw_limit": 2048,
+  "same_test_premise": "Same guarded entrance equality and literal-copy hypotheses are given to both arms. Actual controls retain each literal copy and break only the planted shared entrance-word relation.",
+  "scope": "Tier 1 synthetic calibration of a guarded copy consequence. Zero key fitting.",
+  "seed_streams": "Random(seed); key Random(seed+10000); no replacement seeds",
+  "source": "Independent uniform A27 filler and two frozen copied passages. Within each pair the target starts with the source's entire prefix, then a length-13 block. The second block is the first rotated left by five in true plants; the matching control replaces the second target block by the remaining disjoint 13 nonzero action rows, in independently sampled order. Letters 1..26 are split at random into those blocks. Two pair contexts are sampled independently. Same reset, key rows, source entrances and source copy content in paired arms.",
+  "source_code_sha256": {
+    "scripts/cc1618_cycles.py": "3b2ac661be60ac77191e3d6f3a4a3d96228059f1a2429eca2dee1853b3f28292",
+    "scripts/cc1618_run.py": "a8b16c0df60a5b629aafec335274be4c177daf9ebf67b212af4d96e6a159551b",
+    "scripts/cc1618_verify.py": "53874fec5bf38adeda0d85bf56de3d591cc6b0a4a1533847f66dd85478807111"
+  },
+  "stage_alarms_seconds": {
+    "confirmation": 150,
+    "freeze": 15,
+    "pilot": 150,
+    "public": 240,
+    "tiny": 120
+  },
+  "start_utc": "2026-11-22T16:39:23+00:00",
+  "stop_rule": "Each panel requires 8/8 verified feasible plants, 16/16 feasible individual charts per arm, and >=6/8 verified impossible joined controls. Both laws have four slots. Caps count against the denominators. Stop at the first missed panel.",
+  "worker_processes": 1,
+  "worker_threads": 1
+}
