@@ -1,3 +1,42 @@
+## Daily summary — November 22, 2026, step 1624
+
+We gave the practice solver the first 840 letters across nine Finnish messages.
+It ran out of time before it found a key, and the backup search found no readable ending.
+The pilot stopped before the other three practice sets and all four shuffled checks.
+The saved Finnish result with 899 known letters still reproduced every letter, and all 148 small checks passed.
+A longer search on the same 840-letter Finnish case would show whether more time helps the solver find a key.
+
+## Step 1624 · PREFIX840
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1624-W4-STOCK-PREFLIGHT | The stock tools still replay and grade the saved 899-letter FI1 positive, and the 840-letter masks yield byte-identical crops for matched shuffles. | PASS. R2 selected 1,027/1,027 with nine exact replays and zero residuals. All 84 solver cases, 64 grader queries and 36 shuffled suffix checks passed. [Preflight](../results/prefix840_1624_20261122/PREFLIGHT.json) · [Freeze](../results/prefix840_1624_20261122/FREEZE.json) |
+| 1624-W4-PREFIX840 | With 840 letters supplied, test whether the stock solver can decode FI1 in 300/90 seconds, then dispatch the rest at the frozen 900-second phase caps if FI1 qualifies. | UNCLEAR. FI1 capped at 300.204 seconds without a prefix key, and the 90.216-second fallback found zero legal endings. Zero of one attempted qualified. Three other plants and four shuffles stayed unrun. Sealed frontier 899. [Report](PREFIX840_20261122.md) |
+
+<!-- End step 1624 ledger rows -->
+
+<!-- Folded step1623_IDEAS_ROWS.md -->
+## Step 1623
+
+The fixed two-link chart can rule out W4 when it exposes enough closed cycles. The pilot kept all eight W4 plants and excluded none of the eight free-row controls, so the public glyphs stayed unopened.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+|---|---|---|---|
+| 1623-OSC-MENU | A single advance-plus-four-site update has an exact cycle menu and admits an exact chart completion test. | Every 83-card type with one to four cycles is realizable. 706 tiny rows, 15,123 partial charts and a five-loop physical witness checked. | NOTHING for the puzzle itself. Synthetic method validated. |
+| 1623-OSC-POWER | The selected S3 two-link chart at W4 states 66 and 67 can discriminate a single W4 update. | 8/8 W4 charts feasible and 0/8 free charts excluded, split 0/4 English and 0/4 Finnish. Five full free rows had excluded types. | NOTHING. Pilot power miss. Confirmation and public check closed. |
+
+[Report](ONESTEPCYCLE83_20261122.md).
+
+<!-- Folded step1622_IDEAS_ROWS.md -->
+## Step 1622 · ROWREFINE29
+
+Postponing rare deck moves made the formula smaller, and the small tests found the same legal keys. Only the original solver read the entire Finnish practice text, so the English run and its shuffle stayed unrun.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1622-ROWREFINE29-EXACT | Defer complete rare-letter rows of interior deck copies with every known observation in place, then restore the first violated row on the same solver. | PASS. Five exhaustive sets matched, with 1,200 legal keys among 37,920. One restoration excluded a false fork history and preserved the four-cycle key. Initial clauses fell by 325,618 on FI1 and 383,936 on EN0. [Build](../results/rowrefine29_1622_20261122/BUILD.json) |
+| 1622-ROWREFINE29-960 | Compare stock and refinement on opened 29-card W4 at 960 letters with the true F layout supplied. | UNCLEAR. At 300/30 awake seconds on FI1, stock qualified 1/1 with 1,027/1,027 letters and all nine replays. Refinement qualified 0/1 and capped at prefix with zero candidates or restored rows. EN0 at 300/45 and its pinned suffix shuffle stayed unrun. [Report](ROWREFINE29_20261122.md) |
+
 ## Daily summary — November 22, 2026, step 1619
 
 We added a check for the first encoded symbol after each known start in the practice solver.

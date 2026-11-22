@@ -1,0 +1,150 @@
+{
+  "utc": "2026-11-22T18:40:54.828917+00:00",
+  "elapsed_awake_s": 274.828,
+  "remaining_awake_s": 14125.172,
+  "status": "PASS",
+  "saved_positive": {
+    "path": "generated/fg1605/outcomes/899-W4-29-FI1-floor-selection.json",
+    "bytes": 21996,
+    "sha256": "c976b37757b475eae16873e9b898c104570f71bdbad322fd9b8b369d6e6d4edc"
+  },
+  "archived_grade": {
+    "path": "generated/fg1605/grades/899-W4-29-FI1-floor.json",
+    "bytes": 268,
+    "sha256": "e18e7568a430313a981fc1e4ef6daeb84eafb00311530a6baacdc1c2b1837a32"
+  },
+  "stock_899_run": {
+    "utc": "2026-11-22T18:40:32.355005+00:00",
+    "elapsed_awake_s": 252.354,
+    "remaining_awake_s": 14147.646,
+    "status": "C1_PICK",
+    "started_utc": "2026-11-22T18:40:29.501655+00:00",
+    "cap_seconds": 30,
+    "seconds": 2.853,
+    "cpu_seconds": 2.411,
+    "peak_rss_bytes": 72302592,
+    "resources": {
+      "disk_free_bytes": 136396800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 425121,
+        "inactive": 575474
+      },
+      "free_plus_inactive_bytes": 16393748480
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1624/outputs/archive-899-FI1-ending.json",
+      "bytes": 44397,
+      "sha256": "12b8c91189c42c085c9f0dc7dab348d21cec45bf11a8962517dbcd4c7d97e619"
+    }
+  },
+  "stock_899_grade": {
+    "correct": 1027,
+    "characters": 1027,
+    "threshold": 1007,
+    "legal_key": true,
+    "exact_messages": 9,
+    "crib_match": true,
+    "residuals": [],
+    "equivalence": {
+      "status": "EXACT_TEXT",
+      "proof": "same text as the planted witness"
+    },
+    "passed": true
+  },
+  "solver_run": {
+    "utc": "2026-11-22T18:40:51.333357+00:00",
+    "elapsed_awake_s": 271.332,
+    "remaining_awake_s": 14128.668,
+    "status": "PASS",
+    "started_utc": "2026-11-22T18:40:35.479312+00:00",
+    "cap_seconds": 600,
+    "seconds": 15.854,
+    "cpu_seconds": 15.404,
+    "peak_rss_bytes": 68354048,
+    "resources": {
+      "disk_free_bytes": 136396800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 421915,
+        "inactive": 575592
+      },
+      "free_plus_inactive_bytes": 16343154688
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1624/outputs/solver-toys.json",
+      "bytes": 11912,
+      "sha256": "f5c8fc322206d2bda76cbf823f0a4ccb43d2cbb3f11a0765b6aff20545cb11cc"
+    }
+  },
+  "solver_checks": {
+    "cases": 84,
+    "impossible": 34,
+    "keys": 8223,
+    "endings": 116,
+    "seeds": 15
+  },
+  "grader_run": {
+    "utc": "2026-11-22T18:40:54.826512+00:00",
+    "elapsed_awake_s": 274.825,
+    "remaining_awake_s": 14125.175,
+    "status": "PASS",
+    "started_utc": "2026-11-22T18:40:51.347725+00:00",
+    "cap_seconds": 120,
+    "seconds": 3.479,
+    "cpu_seconds": 3.149,
+    "peak_rss_bytes": 58753024,
+    "resources": {
+      "disk_free_bytes": 136396800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 400196,
+        "inactive": 575577
+      },
+      "free_plus_inactive_bytes": 15987064832
+    },
+    "reaped": true,
+    "exit": 0,
+    "output": {
+      "path": "generated/rung1624/outputs/grader-toy.json",
+      "bytes": 640,
+      "sha256": "977bd3d86989c0f424099f5bae12737665b7a74fbf9e45c63588abb2069cc96f"
+    }
+  },
+  "grader_checks": {
+    "status": "PASS",
+    "cards": 5,
+    "all_legal_keys_enumerated": 693120,
+    "legal_keys_matching": 1758,
+    "text_queries": 64,
+    "results": {
+      "UNSAT": 54,
+      "SAT": 10
+    },
+    "equivalent_residuals": 30,
+    "rejected_non_equivalent_residual": {
+      "body": 0,
+      "position": 0,
+      "status": "UNSAT"
+    },
+    "exact_plant": {
+      "correct": 6,
+      "characters": 6,
+      "threshold": 6,
+      "legal_key": true,
+      "exact_messages": 2,
+      "crib_match": true,
+      "residuals": [],
+      "equivalence": {
+        "status": "EXACT_TEXT",
+        "proof": "same text as the planted witness"
+      },
+      "passed": true
+    },
+    "null_status_cases": 3
+  }
+}
