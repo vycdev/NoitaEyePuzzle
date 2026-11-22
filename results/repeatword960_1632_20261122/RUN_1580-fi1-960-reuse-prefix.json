@@ -1,0 +1,92 @@
+{
+  "tag": "1580-fi1-960-reuse-prefix",
+  "status": "SAT",
+  "cap_seconds": 240,
+  "recovery": true,
+  "awake_seconds": 217.191,
+  "cpu_seconds": 214.843,
+  "peak_rss_bytes": 3906043904,
+  "started_utc": "2026-11-22T20:24:39.674582+00:00",
+  "ended_utc": "2026-11-22T20:28:16.866436+00:00",
+  "reaped": true,
+  "exit": 0,
+  "free_disk_bytes": 136396800000,
+  "script": "rw1632_prefix.py",
+  "output": {
+    "path": "generated/rw1632/runs/1580-fi1-960-reuse-prefix.json",
+    "bytes": 23066,
+    "sha256": "331fa30c9996be332d1720cca2f08d59d26c3533354a284c1c95365c579f1caa"
+  },
+  "log": {
+    "path": "generated/rw1632/logs/1580-fi1-960-reuse-prefix.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "last_worker_status": "SAT",
+  "sat": {
+    "restarts": 5693,
+    "conflicts": 50584,
+    "decisions": 222984,
+    "propagations": 239927555
+  },
+  "build_seconds": 33.349572500097565,
+  "build_cpu_seconds": 32.922413,
+  "elapsed_seconds": 214.5044720839942,
+  "solve_seconds": 181.15489958389662,
+  "solve_cpu_seconds": 179.555504,
+  "initial_cnf": {
+    "variables": 260053,
+    "clauses": 7648376,
+    "literals": 22453252
+  },
+  "current_cnf": {
+    "variables": 260053,
+    "clauses": 7648376,
+    "literals": 22453252
+  },
+  "first_candidate_seconds": 214.44258629204705,
+  "repeatword": {
+    "blocks_by_length": {
+      "4": 144,
+      "5": 124,
+      "6": 112,
+      "7": 106,
+      "8": 101,
+      "9": 96,
+      "10": 92,
+      "11": 88,
+      "12": 82
+    },
+    "visits_by_length": {
+      "4": 442,
+      "5": 369,
+      "6": 334,
+      "7": 313,
+      "8": 295,
+      "9": 277,
+      "10": 261,
+      "11": 245,
+      "12": 227
+    },
+    "eligible_pairs": 868,
+    "budget_clauses": 367033,
+    "stock": {
+      "variables": 252115,
+      "clauses": 7340662,
+      "literals": 21562422
+    },
+    "added": {
+      "variables": 7938,
+      "clauses": 307714,
+      "literals": 890830
+    },
+    "upper_clauses": 359162,
+    "words": 13,
+    "occurrences": 49,
+    "positive_pairs": 13,
+    "selection_sha256": "3b4ec3004b8e46cf2908c78485c3689b9822802825fd4ecd6606d5278b67dbb2",
+    "dimacs_lines_sha256": "ccd9ec45f5a3aee5f4654fabafd8f67730e96c358d5f5b40ac77983775e17fd6"
+  },
+  "initial_assumptions": 0,
+  "initial_assumed_entries": 0
+}

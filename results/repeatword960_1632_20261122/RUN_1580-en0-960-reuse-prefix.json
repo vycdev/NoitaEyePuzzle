@@ -1,0 +1,92 @@
+{
+  "tag": "1580-en0-960-reuse-prefix",
+  "status": "TIME_CAP",
+  "cap_seconds": 540,
+  "recovery": true,
+  "awake_seconds": 540.11,
+  "cpu_seconds": 536.457,
+  "peak_rss_bytes": 3984228352,
+  "started_utc": "2026-11-22T20:37:19.998786+00:00",
+  "ended_utc": "2026-11-22T20:46:20.111288+00:00",
+  "reaped": true,
+  "exit": -9,
+  "free_disk_bytes": 136396800000,
+  "script": "rw1632_prefix.py",
+  "output": {
+    "path": "generated/rw1632/runs/1580-en0-960-reuse-prefix.json",
+    "bytes": 1847,
+    "sha256": "b6c850374bde068a8441448503253a0c0496b44683159675c75dabc5e5c8751b"
+  },
+  "log": {
+    "path": "generated/rw1632/logs/1580-en0-960-reuse-prefix.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "last_worker_status": "TIME_CAP",
+  "sat": {
+    "restarts": 23148,
+    "conflicts": 215997,
+    "decisions": 1084105,
+    "propagations": 872351371
+  },
+  "build_seconds": 34.487174541922286,
+  "build_cpu_seconds": 34.012293,
+  "elapsed_seconds": 537.8422440829454,
+  "solve_seconds": 503.3550695410231,
+  "solve_cpu_seconds": 500.20653899999996,
+  "initial_cnf": {
+    "variables": 265132,
+    "clauses": 7717132,
+    "literals": 22628598
+  },
+  "current_cnf": {
+    "variables": 265132,
+    "clauses": 7717132,
+    "literals": 22628598
+  },
+  "first_candidate_seconds": null,
+  "repeatword": {
+    "blocks_by_length": {
+      "4": 132,
+      "5": 122,
+      "6": 112,
+      "7": 106,
+      "8": 101,
+      "9": 97,
+      "10": 92,
+      "11": 88,
+      "12": 84
+    },
+    "visits_by_length": {
+      "4": 454,
+      "5": 386,
+      "6": 340,
+      "7": 312,
+      "8": 292,
+      "9": 276,
+      "10": 259,
+      "11": 244,
+      "12": 229
+    },
+    "eligible_pairs": 822,
+    "budget_clauses": 370283,
+    "stock": {
+      "variables": 256915,
+      "clauses": 7405671,
+      "literals": 21731802
+    },
+    "added": {
+      "variables": 8217,
+      "clauses": 311461,
+      "literals": 896796
+    },
+    "upper_clauses": 369724,
+    "words": 16,
+    "occurrences": 50,
+    "positive_pairs": 15,
+    "selection_sha256": "f775a4df83f8214b566694c706e3aced49d3721bebe37a9399c2a5fee07e379b",
+    "dimacs_lines_sha256": "75abc785e018a3e5f0144fe5204319f43fa09216c93a8bb71b9f5488b8c9f42d"
+  },
+  "initial_assumptions": 0,
+  "initial_assumed_entries": 0
+}
