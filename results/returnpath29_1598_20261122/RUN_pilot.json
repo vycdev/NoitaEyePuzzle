@@ -1,0 +1,179 @@
+{
+  "prefix_limit": -135,
+  "width": 4,
+  "warm_start": true,
+  "return_clauses": 312,
+  "initial_cnf": {
+    "variables": 181637,
+    "clauses": 2494088,
+    "literals": 7397024
+  },
+  "master_cnf": {
+    "variables": 70370,
+    "clauses": 140003,
+    "literals": 326030
+  },
+  "build_and_root_seconds": 10.751611624960788,
+  "warm_summary": {
+    "checker_calls": 20,
+    "blocking_clauses": 20,
+    "witness_blocks": 0,
+    "master_seconds": 1.103842501877807,
+    "checker_seconds": 4.866337000625208,
+    "wrong_support_refutations": 20,
+    "median_wrong_support_seconds": 0.005597228999249637,
+    "median_wrong_support_cpu_seconds": 0.005088999999999899,
+    "median_core_size": 27.0,
+    "master_sat": {
+      "restarts": 36,
+      "conflicts": 634,
+      "decisions": 610094,
+      "propagations": 2309686
+    },
+    "checker_sat": {
+      "restarts": 0,
+      "conflicts": 15,
+      "decisions": 0,
+      "propagations": 259475
+    }
+  },
+  "warm_elapsed": 18.71751670795493,
+  "refined_master_cnf": {
+    "variables": 256606,
+    "clauses": 7822200,
+    "literals": 22999846
+  },
+  "refine_build_seconds": 33.226327333948575,
+  "checker_calls": 21,
+  "blocking_clauses": 20,
+  "witness_blocks": 0,
+  "master_seconds": 85.52071437693667,
+  "checker_seconds": 4.961371417623013,
+  "wrong_support_refutations": 20,
+  "median_wrong_support_seconds": 0.005597228999249637,
+  "median_wrong_support_cpu_seconds": 0.005088999999999899,
+  "median_core_size": 27.0,
+  "master_sat": {
+    "restarts": 1482,
+    "conflicts": 22446,
+    "decisions": 800414,
+    "propagations": 90422209
+  },
+  "checker_sat": {
+    "restarts": 0,
+    "conflicts": 15,
+    "decisions": 14399,
+    "propagations": 435768
+  },
+  "replay": {
+    "messages": 9,
+    "letters": 1027,
+    "forward": true,
+    "decoded": true,
+    "backward": true
+  },
+  "first_model_seconds": 136.5708934169961,
+  "status": "SAT",
+  "elapsed": 136.57090170797892,
+  "clauses_per_minute": 8.786644775663014,
+  "clauses_per_solve_minute": 13.262293739830554,
+  "first_20_refutation_seconds": [
+    4.762663958012126,
+    0.01450875005684793,
+    0.010392832919023931,
+    0.0065680419793352485,
+    0.0061469998909160495,
+    0.006415207986719906,
+    0.0066481250105425715,
+    0.00832037499640137,
+    0.0013247920433059335,
+    0.004501165938563645,
+    0.005846375017426908,
+    0.005348082981072366,
+    0.003397124935872853,
+    0.0018051249207928777,
+    0.0030439170077443123,
+    0.0013114589964970946,
+    0.0036480420967563987,
+    0.006831666920334101,
+    0.0036700419150292873,
+    0.003944916999898851
+  ],
+  "certificate_pin": {
+    "path": "results/supportfirst_1595_20261122/CERT_development--135.json",
+    "bytes": 18171,
+    "sha256": "5d8bab0074fefa4f2128e4a24e759f6997f16ed102e288c513e3b3de1b591cc7"
+  },
+  "run": "pilot",
+  "input": {
+    "bytes": 20376,
+    "sha256": "c07ad5e2bb9e34a453508519ef2240f13c6d4053b4bae0a812bf119bc88eedc4",
+    "path": "NoitaEyePuzzle/generated/fm1577/inputs/W4-en-full.json"
+  },
+  "clauses": {
+    "path": "NoitaEyePuzzle-lane3/generated/rp1598/clauses_pilot.json",
+    "bytes": 17420,
+    "sha256": "6d2287e33d11049ef97ef1578c9dba046c17861c525288f64d46864295c06261"
+  },
+  "clause_count": 312,
+  "grading": {
+    "replay": {
+      "messages": 9,
+      "letters": 1027,
+      "forward": true,
+      "decoded": true,
+      "backward": true
+    },
+    "false_bits": 676,
+    "baseline_false_fixed": 3,
+    "final_false_fixed": 6,
+    "additional_false_fixed": 3,
+    "final_false_fraction": 0.008875739644970414,
+    "additional_false_fraction": 0.004437869822485207
+  },
+  "timing": {
+    "status": "SAT",
+    "launched": true,
+    "cap_seconds": 600,
+    "launch_utc": "2026-11-22T08:02:20.373453+00:00",
+    "launch_awake": 857454.001547208,
+    "finish_utc": "2026-11-22T08:04:37.693129+00:00",
+    "launch_resources": {
+      "disk_free_bytes": 140492800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 102069,
+        "inactive": 833733
+      },
+      "free_plus_inactive_bytes": 15332179968
+    },
+    "elapsed_awake_seconds": 137.31918883288745,
+    "waited_seconds": 0.01203866710420698,
+    "cpu_seconds": 132.824362,
+    "peak_rss_bytes": 3869949952,
+    "sampled_rss_bytes": 3846995968,
+    "kernel_rss_bytes": 3869949952,
+    "exit_code": 0,
+    "reaped": true,
+    "watchdog": null,
+    "raw_status": "SAT",
+    "initial_cnf": {
+      "variables": 181637,
+      "clauses": 2494088,
+      "literals": 7397024
+    },
+    "build_and_root_seconds": 10.751611624960788,
+    "first_certificate_seconds": 136.5708934169961,
+    "output": {
+      "path": "generated/rp1598/runs/pilot.json",
+      "bytes": 24606,
+      "sha256": "d63a67b998aa371966e04f3307e58a8169ab626134655f3b7f82005bc2032236"
+    },
+    "log": {
+      "path": "generated/rp1598/runs/pilot.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "certificate_shared_with_1595": true
+}

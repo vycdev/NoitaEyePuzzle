@@ -1,0 +1,165 @@
+{
+  "prefix_limit": -135,
+  "width": 8,
+  "warm_start": true,
+  "return_clauses": 416,
+  "initial_cnf": {
+    "variables": 285296,
+    "clauses": 5317190,
+    "literals": 15734988
+  },
+  "master_cnf": {
+    "variables": 71638,
+    "clauses": 142439,
+    "literals": 332810
+  },
+  "build_and_root_seconds": 20.04552258399781,
+  "warm_summary": {
+    "checker_calls": 20,
+    "blocking_clauses": 20,
+    "witness_blocks": 0,
+    "master_seconds": 1.1130454590311274,
+    "checker_seconds": 9.550365084898658,
+    "wrong_support_refutations": 20,
+    "median_wrong_support_seconds": 0.008502937445882708,
+    "median_wrong_support_cpu_seconds": 0.008267000000000024,
+    "median_core_size": 30.5,
+    "master_sat": {
+      "restarts": 11,
+      "conflicts": 1389,
+      "decisions": 626410,
+      "propagations": 1789763
+    },
+    "checker_sat": {
+      "restarts": 0,
+      "conflicts": 13,
+      "decisions": 0,
+      "propagations": 397614
+    }
+  },
+  "warm_elapsed": 32.67669187497813,
+  "refined_master_cnf": {
+    "variables": 267003,
+    "clauses": 7845466,
+    "literals": 23049216
+  },
+  "refine_build_seconds": 35.10066945897415,
+  "checker_calls": 20,
+  "blocking_clauses": 20,
+  "witness_blocks": 0,
+  "master_seconds": 532.1502382090548,
+  "checker_seconds": 9.550365084898658,
+  "wrong_support_refutations": 20,
+  "median_wrong_support_seconds": 0.008502937445882708,
+  "median_wrong_support_cpu_seconds": 0.008267000000000024,
+  "median_core_size": 30.5,
+  "master_sat": {
+    "restarts": 23882,
+    "conflicts": 386493,
+    "decisions": 6440172,
+    "propagations": 792968316
+  },
+  "checker_sat": {
+    "restarts": 0,
+    "conflicts": 13,
+    "decisions": 0,
+    "propagations": 397614
+  },
+  "status": "TIME_CAP",
+  "elapsed": 598.8174695420312,
+  "clauses_per_minute": 2.003949552303052,
+  "clauses_per_solve_minute": 2.215245825282607,
+  "first_20_refutation_seconds": [
+    9.391193249961361,
+    0.01957112504169345,
+    0.008705417043529451,
+    0.006556250038556755,
+    0.002604292007163167,
+    0.008961250074207783,
+    0.0060058749513700604,
+    0.008464999962598085,
+    0.010619084001518786,
+    0.009996874956414104,
+    0.00854087492916733,
+    0.007887290907092392,
+    0.004490209044888616,
+    0.007173374993726611,
+    0.008928167051635683,
+    0.007233708049170673,
+    0.008439291967079043,
+    0.012773875030688941,
+    0.009443791932426393,
+    0.0027760829543694854
+  ],
+  "run": "w8_pilot",
+  "input": {
+    "bytes": 20391,
+    "sha256": "9c4c07749aed7732eb7cbcb62dcdbe9a44daec4bc905ef93e95ff1417159c05c",
+    "path": "NoitaEyePuzzle/generated/fm1577/inputs/W8-en-full.json"
+  },
+  "clauses": {
+    "path": "NoitaEyePuzzle-lane3/generated/rp1598/clauses_main_a.json",
+    "bytes": 23438,
+    "sha256": "adbccbac2a337b5146d5a5a9c61bd049d60fcc0d91a85d3903894f97488961fd"
+  },
+  "clause_count": 416,
+  "grading": {
+    "replay": {
+      "messages": 9,
+      "letters": 1027,
+      "forward": true,
+      "decoded": true,
+      "backward": true
+    },
+    "false_bits": 568,
+    "baseline_false_fixed": 3,
+    "final_false_fixed": 7,
+    "additional_false_fixed": 4,
+    "final_false_fraction": 0.01232394366197183,
+    "additional_false_fraction": 0.007042253521126761
+  },
+  "timing": {
+    "status": "TIME_CAP",
+    "launched": true,
+    "cap_seconds": 600,
+    "launch_utc": "2026-11-22T08:04:48.223478+00:00",
+    "launch_awake": 857601.851042166,
+    "finish_utc": "2026-11-22T08:14:48.504371+00:00",
+    "launch_resources": {
+      "disk_free_bytes": 140492800000,
+      "vm_page_bytes": 16384,
+      "vm_pages": {
+        "free": 322788,
+        "inactive": 724281
+      },
+      "free_plus_inactive_bytes": 17155178496
+    },
+    "elapsed_awake_seconds": 600.2785011669621,
+    "waited_seconds": 0.010830500046722591,
+    "cpu_seconds": 584.787737,
+    "peak_rss_bytes": 4330749952,
+    "sampled_rss_bytes": 4313907200,
+    "kernel_rss_bytes": 4330749952,
+    "exit_code": -9,
+    "reaped": true,
+    "watchdog": "TIME_CAP",
+    "raw_status": "SEARCHING",
+    "initial_cnf": {
+      "variables": 285296,
+      "clauses": 5317190,
+      "literals": 15734988
+    },
+    "build_and_root_seconds": 20.04552258399781,
+    "first_certificate_seconds": null,
+    "output": {
+      "path": "generated/rp1598/runs/w8_pilot.json",
+      "bytes": 2413,
+      "sha256": "df8f8bd412aaf66f6add93cfd837085f51a68b1bc5eca31eb03205ea3de8b331"
+    },
+    "log": {
+      "path": "generated/rp1598/runs/w8_pilot.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
