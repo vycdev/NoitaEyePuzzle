@@ -1,0 +1,173 @@
+{
+  "status": "FROZEN_BEFORE_EN0",
+  "utc": "2026-11-23T05:47:43.616301+00:00",
+  "workers": 1,
+  "pins": [
+    {
+      "path": "scripts/ss1666_run.py",
+      "bytes": 24105,
+      "sha256": "b7ac62c89eb43c50e1961d05a62728977148aaca142d4826087b081b7f3b2337"
+    },
+    {
+      "path": "scripts/ss1666_pool.py",
+      "bytes": 6377,
+      "sha256": "9360e6c1923c16522de072089e28510161b61096e6b0a1ab4231bfc0ebc36f4c"
+    },
+    {
+      "path": "scripts/ss1666_toys.py",
+      "bytes": 7538,
+      "sha256": "98eb408d6b20bb39159c04a66c1b143f05696c4a5482dec22934a941af06784b"
+    },
+    {
+      "path": "scripts/ss1666_search.cpp",
+      "bytes": 23353,
+      "sha256": "9f22a7ef04008eea6337113392fa5bab1a37219b7921a98739e5e4bd4f70e4f1"
+    },
+    {
+      "path": "scripts/ss1666_graph.h",
+      "bytes": 4778,
+      "sha256": "6f91d65980a19dd7395225a2db58649c1cb24a94b71035b7e1fc2b8d8ddd632c"
+    },
+    {
+      "path": "scripts/ss1666_score.h",
+      "bytes": 14039,
+      "sha256": "49a83dbd86703d3da5ea5a061498abe2752cc252e6d58cf30f8ee178661b3acc"
+    },
+    {
+      "path": "scripts/ps1648_selector.py",
+      "bytes": 7367,
+      "sha256": "746f573566db971553d1eb6a0a42fa0771581f6c3b8524889905547f9975d370"
+    },
+    {
+      "path": "scripts/sr1652_rule.py",
+      "bytes": 4080,
+      "sha256": "b6012482c85689db44f514cbb73f738796ba4292ad276dd4fd9c7e463bc8bb2a"
+    },
+    {
+      "path": "scripts/sr1664_run.py",
+      "bytes": 21676,
+      "sha256": "d5e464055e63b8b2122af2e4888e7694238116996171c426b77ed8718218d3c8"
+    },
+    {
+      "path": "results/suffixscore770_1666_20261123/START.json",
+      "bytes": 321,
+      "sha256": "7c4bc1b5092f13c64ff62a0f8e72c0d89ec84280be61a9322cd3cb8316aadaea"
+    },
+    {
+      "path": "results/suffixscore770_1666_20261123/STAGE0.json",
+      "bytes": 786,
+      "sha256": "d6068cfc5d45d64c022e00ff2910125203d4748c06c4be9401ebc222ce7edae8"
+    },
+    {
+      "path": "results/suffixscore770_1666_20261123/EXACTNESS.json",
+      "bytes": 23460,
+      "sha256": "24046dbb10c7d6e31453e307cb543b41241a2bf4ddf55027133bd2517ea7cbde"
+    },
+    {
+      "path": "results/singleton770_1652_20261123/FREEZE.json",
+      "bytes": 11103,
+      "sha256": "ea962fafc4ecf8b8d3151698f09026a6beb1611383f68070543580de59ef5f9f"
+    },
+    {
+      "path": "results/singleton770_1652_20261123/INPUT_SEAL.json",
+      "bytes": 643,
+      "sha256": "cf14e5cdb8de5f6c6d8dbda1f2221b9cd0de7c29e56cf5ced6090bb1d8ca24d6"
+    },
+    {
+      "path": "results/singleton770_1652_20261123/DECISION_SEAL.json",
+      "bytes": 274,
+      "sha256": "28c0348f760a6c4af0af1e131110f42b933b6a3baaee5d754250458de54d3942"
+    },
+    {
+      "path": "results/suffixrepair770_1664_20261123/PROTOCOL.json",
+      "bytes": 10002,
+      "sha256": "12b8a92e90cdb609926b32d0590bdfbc895c0b9cf8376de156ea2469edf51211"
+    },
+    {
+      "path": "generated/suffixscore770_1666/tmp/graph.dylib",
+      "bytes": 106824,
+      "sha256": "c47d79a2cd60fc45941b62efc1d5a3c4ed31f78f645f5a8bcb6a555fbce21722"
+    },
+    {
+      "path": "results/poolselect_1648_20261123/FREEZE.json",
+      "bytes": 6544,
+      "sha256": "84a247edeafea6d7feb8875be3b352bc95ce444a28123db5d47db3f3f77c7f88"
+    }
+  ],
+  "build": [
+    "xcrun",
+    "clang++",
+    "-std=c++17",
+    "-O3",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-dynamiclib",
+    "scripts/ss1666_search.cpp",
+    "-o",
+    "generated/suffixscore770_1666/tmp/graph.dylib"
+  ],
+  "legal_pool": "At most two width-four row replacements, fixed readers and reset, exact crop and all nine complete bodies.",
+  "graph": "Project rows against the crop, enforce every crop path, then branch only on queried transitions. Traverse hidden letters in body order. Union equal-labelled edges recursively and intern identical continuation languages. Cache row-domain continuations at resets. Path count measures distinct readings.",
+  "scores": "Compute the pool-wide varying columns, then the order-five affected positions as in 1648. Expand by the four-letter history, resetting at each body; pack unary segments. Apply the frozen table in binary64 body/position order. Conservative rounding envelopes prune top two and exact <= counts. Bisect ordered binary64 values for the adjacent 95th-percentile ranks, then apply NumPy linear interpolation. Retain the lexically first witness at each score, and both first witnesses for a top tie. Rebuild and independently replay those keys. Median and absolute-pool maximum are omitted because neither selector reads them.",
+  "selection": {
+    "stock": {
+      "source_step": 1648,
+      "rule": {
+        "order": 5,
+        "null_margin": 1.0,
+        "min_lift": 3.5,
+        "min_lead": 0.03,
+        "min_nulls": 2,
+        "min_variable": 4
+      }
+    },
+    "absolute": {
+      "allowed_stock_reasons": [
+        "insufficient variation",
+        "insufficient matched null evidence"
+      ],
+      "candidate": "sole reading, or unique stock winner with all applicable stock score guards",
+      "score": "minimum mean conditional log2 probability of non-supplied letters over all reopened bodies",
+      "reference": "per body, shuffle only the non-supplied letters with their counts preserved",
+      "shuffle_seed": "first eight SHA-256 bytes of crib encoded as integer symbols or 255 when hidden",
+      "reference_shuffles": 255,
+      "reference_quantile": 0.95,
+      "min_reference_lift_bits": 1.0,
+      "min_mean_log2_bits": -5.45718828602887,
+      "calibration": "midpoint between worst exact development singleton and strongest legal control",
+      "control_max": -7.294721273335838,
+      "true_min": -3.6196552987219026,
+      "development_gap": 3.675065974613936
+    },
+    "refs": "Both completed matched nulls for each final query. The other matched null for each null. In the pilot use the first available null for the query and no null reference for the first null, then run the same rules on the completed EN0 panel in Stage 3.",
+    "one_row": "Reapply 1648 and 1652 to the retained one-row evidence, verify and preserve its three picks, and run the graph only on roles where that arm abstains."
+  },
+  "caps": {
+    "readings": null,
+    "per_pool_awake_seconds": 900,
+    "hard_awake_seconds": 10800,
+    "closeout_reserve_awake_seconds": 180,
+    "floor_free_disk_bytes": 6442450944,
+    "toy_graph_seconds": 180,
+    "toy_literal_search_seconds": 180,
+    "toy_literal_stream_reading_cap": 500000
+  },
+  "pilot_gate": "Both complete within cap and first null silent. Seal the outcome before reading the EN0 answer. Independently verify any residual by replay of both legal keys.",
+  "panel_gate": "Stage 3 only after the pilot gate. All remaining controls must complete and stay silent. Freeze the fallback only after all controls and one-row rechecks pass.",
+  "later_sealed_panel": {
+    "plants": 4,
+    "full_shuffles": 4,
+    "matched_nulls": 16,
+    "qualified_plants": 3,
+    "min_letters": 1007,
+    "total_letters": 1027,
+    "exact_messages": 9,
+    "all_residuals_ciphertext_equivalent": true,
+    "all_controls_finish": true,
+    "control_picks_allowed": 0,
+    "seal_before_reveal": true
+  },
+  "input_scope": "Synthetic practice only. Step 1652 trial packets and their step 1660 keys for EN0 and its shuffle; exact step 1652 matched controls; step 1664 toy recipes. Only the previously opened EN0 practice answer is permitted after a pilot decision seal."
+}
