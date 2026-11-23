@@ -29,4 +29,4 @@ The run started at 23:12:01 UTC on November 22 with 127.03 GiB free. The panel f
 
 Removed 23 owned files totaling 151,693 bytes. The solver kept its formula in memory and generated no scratch near 1 GiB. The retained 43,249 bytes comprise `generated/fullwidthfive1641/inputs/FI0.json`, `generated/fullwidthfive1641/outputs/FI0.json` and the local ignore marker. These files support exact replay of the recovered key. The other derived packets can be rebuilt from the step 1635 pins. [Retention](../results/fullwidthfive_1641_20261122/RETENTION.json) [Reproduction](../results/fullwidthfive_1641_20261122/REPRODUCE.md)
 
-NEXT: Test whether exact same-card return constraints help the width-five solver recover a key on the capped full-text English practice packets.
+NEXT: Add exact same-card return constraints across four to twelve moves and test both capped full-text English packets against the frozen width-five baseline.

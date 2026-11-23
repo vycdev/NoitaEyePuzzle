@@ -13,6 +13,43 @@ The next test should check whether following the same card across several moves 
 | 1641-W5-FULL-EXACT | Enter complete practice text as a prefix and compare the legal keys with physical enumeration for each five-site cycle shape. Replay the saved Finnish prefix independently. | PASS for exactness. Four tiny cases matched over 10,920 candidate keys, and all 795 six-site letter-row combinations were rejected. The saved Finnish key replayed 9/9 cropped bodies and all 960 letters. |
 | 1641-W5-1027 | Test 29 cards with fixed floor readers, all 1,027 letters supplied and every reset name and move row hidden. Use 900 seconds per plant and matched shuffle. | NOTHING at this budget for the 3 previously capped plants. FI0 alone recovered a key in 135.743 seconds, with 1,027/1,027 letters and 9/9 exact bodies. The attempted panel returned 1/4 plants, 4/4 completed shuffle rejections, zero compatible shuffles and three plant caps. The intermediate cut stayed unopened. Zero owner-gate credit. [Report](FULLWIDTHFIVE_20261122.md) |
 
+<!-- Folded step1644_IDEAS_ROWS.md -->
+## Step 1644 · RETURNPHASE83
+
+Tracking card positions across edges caught a six-touch example that the earlier return-path test accepted. All 96 matched pilot windows still fit the width-four limit, so the synthetic gate stopped the run before the public test.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1644-PHASE-COMPLETION | The union of changed tracked cards' old and new phases gives an exact minimum support for each relaxed edge. Joint positions can reject an assignment accepted by simple path hits. | 2,364 edge projections and 580 exhaustive tiny fork comparisons agreed. The eight-card example admitted a 1643 load of three and a six-phase witness, with a 73-step cap-four refutation. Five corrupted certificates were rejected. | EXACT conditional constraint. |
+| 1644-PHASE-POWER | Short-return windows with persistent card positions will expose width-four contradictions on fresh unrestricted plants. | The pilot gave 0/4 unrestricted contradictions per language. Both position arms and the path baseline were verified feasible on all 96 windows, including all eight shuffles. All 24 plants replayed. | NOTHING on the frozen pilot. Confirmation and the public test stayed closed. |
+
+[Report](RETURNPHASE83_20261122.md) · [Pilot](../results/returnphase83_1644_20261122/PILOT.json)
+
+<!-- Folded step1643_IDEAS_ROWS.md -->
+## Step 1643 · EDGETOUCHLIMIT
+
+Each return path can use the edge entering a sighting, so the pinned three-way opening tree always has enough slots for these clauses at width four. Both pilot languages gave zero contradictions on unrestricted decks, and the run stopped before confirmation or the public calculation.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1643-W4-CAPACITY | Joint edge limits can refute path hits even when the sum of independent per-glyph minima fits the aggregate budget. | All 17,408 tiny families matched enumeration. The abstract minimum of 10 fits 12 total slots but fails at width four. A physical ten-touch row supplies five singleton paths on one edge and gives a checked, deletion-minimal conflict. | EXACT conditional constraint. |
+| 1643-W4-OPENING-TREE | Short returns could force a width-four contradiction under the fixed floor readers and common reset. | Every pair can charge the incoming edge of a deeper sighting. This uses at most the outdegree of each state, at most three on the pinned geometry. All 32 pilot packets were feasible in both arms, with 0/4 unrestricted contradictions per language and 24/24 planted masks checked. | STOP at pilot. The pair-path relaxation cannot detect excess width on this geometry. |
+
+[Report](EDGETOUCHLIMIT_20261122.md)
+
+<!-- Folded step1642_IDEAS_ROWS.md -->
+# Step 1642 · Cached one-row ending repair
+
+At 840 supplied letters, cached scoring gave the same scores as stock and sped up grading 78-fold, with both fresh practice plants qualifying and both shuffles completing silently. The archived Finnish plant contained the exact text at rank one, but its four-gram score fell below C1's floor and C1 abstained.
+
+| Tier 1 ID | Hypothesis and test | Result |
+|---|---|---|
+| 1642-W4-CACHED-PARITY | Cache eight fixed bodies' score terms and reuse the weak prefix, with the unchanged native sweep and stock C1. | PASS. 27 literal fixtures, 11,479 tiny key comparisons, 8,830 candidate scores and ranks matched across the parity and benchmark pools, including two ties, an R2 repair and a silent shuffle. 78.1× grading throughput and a 39.006 s inclusive estimate for 124,768 readings. |
+| 1642-W4-CACHED-PILOT | Fresh reachable English and Finnish repairs should qualify within 300 s each and both exact-crop shuffles should stay silent. | PASS for opened feasibility. All four swept 5,979,772 keys each in 12.447–22.233 s inclusive. R2 read EN 1,023/1,027 with four equivalent differences and FI 1,027/1,027, both with nine exact replays. Both shuffles completed silently. |
+| 1642-W4-CACHED-FI1 | Apply the cached search to the authenticated step 1628 FI1 prefix seed and its exact-crop shuffle. | EXHAUSTED WITHOUT C1 SELECTION. Separate 900 s historical prefix and 300 s inclusive repair caps. Plant/shuffle completed in 11.729/7.675 s, both silent. Post-seal rank 1 was exact 1,027/1,027 and replayed all nine, with −2.473244 against the −2.460 pooled four-gram floor. Opened feasibility only, zero owner-gate credit. Sealed frontier 899. |
+
+[Report](CACHEDROWREPAIR_20261122.md)
+
 ## Daily summary — November 22, 2026 UTC, step 1635
 
 We tested whether the solver could recover practice endings when each letter could rearrange up to five cards.
