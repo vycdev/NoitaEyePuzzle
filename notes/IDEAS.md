@@ -1,3 +1,21 @@
+## Daily summary — November 23, 2026 UTC, step 1690
+
+The new scorer agreed with the old one on the practice pools that both could finish.
+It recovered the eight previously verified English and Finnish practice readings.
+One scrambled test reached more than eleven million possible readings before its time ran out.
+The paired test also needed a decision, so the fresh practice panels stayed ungenerated.
+The benchmark remains at 700 supplied letters, and the next step is to speed up duplicate detection for the largest pools.
+
+## Step 1690 · POOLSTREAM660
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1690-POOLSTREAM-EQ | Stream the unchanged one-row and two-row readings and compare exact scores, witnesses and decisions against the materialized pools. | PASS. Thirty archived one-row pools, 28 completed pair checks, all 26 available historical decisions and eight tiny cases agreed. The tiny comparisons covered 4,608 literal assignments. |
+| 1690-POOLSTREAM-REG | Replace the reading limit with wall-clock limits and adjudicate the two repeat controls under the frozen selector. | UNCLEAR. The previously overflowing repeat control capped at 780 pair seconds with at least 11,408,757 distinct readings. Its partner's complete 8,785-reading pool lacked the required reference. Eight exact archived plants stayed exact, 18/20 controls resolved silently, and no wrong text was accepted. Archived Finnish 660 read exactly. Archived English 660 capped at a lower bound of 10,630,917. |
+| 1690-POOLSTREAM-PANELS | Open 660 and optionally 620, then seal a fresh bilingual panel at the passing rung. | Gated off by unresolved controls. No fresh panels were drawn. The 29-card width-four practice benchmark stays at 700 supplied letters. |
+
+[Report](POOLSTREAM660_20261123.md) · [Equivalence](../results/poolstream660_1690_20261123/EQUIVALENCE.json) · [Regression](../results/poolstream660_1690_20261123/REGRESSION.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1688
 
 The two-row repair put the exact text in the pool for two of three older practice misses.
@@ -15,6 +33,31 @@ The new practice panels stayed ungenerated, and the benchmark remains at 700 sup
 | 1688-POOLREPAIR-FRESH | Run a fresh opened panel and seal a fresh bilingual panel only after the regression gate passes. | Gated off. Neither opened rung nor the sealed panel was generated. The 29-card width-four practice benchmark holds at 700 supplied letters. |
 
 [Report](POOLREPAIR660_20261123.md) · [Freeze](../results/poolrepair660_1688_20261123/FREEZE.json) · [Regression](../results/poolrepair660_1688_20261123/REGRESSION.json)
+
+<!-- FOLDED1690 notes/pending/step1686_IDEAS_ROWS.md f971d0fefff671027393bf5985adfcbd848fa45b650b17a279e086dc0e7b1d85 -->
+## Step 1686 · SMOOTHSEED37 · November 23, 2026 UTC
+
+The archived smoother and two SAT searches recovered the opened English and Finnish passages, and a random start found no keys. On the sealed English pair, EN1 was exact and EN0 differed by five letters while producing the same ciphertext, and both shuffled endings were ruled out.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1686-SMOOTHSEED-EXACT | Adapt the 1266 smoother and native L1249 move menu to hidden-letter packets, then check radius and full-row pins against literal keys. | PASS. Both 37-card known keys matched 960 supplied letters and all nine bodies. 12 tiny cases, 620,172 literal keys, 36 radius comparisons and 24 pin comparisons. |
+| 1686-SMOOTHSEED-OPENED | Use the eight most frequent variable rows or radius six with the frozen prefix and suffix checks. | PASS. Pilot P8 found 1,024/1,027 in 55.62 s and R6 found 1,027/1,027 in 213.23 s. FI0 and the archived 29-card control were exact in both arms. Wrong used rows were 0/23, 1/24 and 0/25 respectively. Random exhausted with zero prefix keys. |
+| 1686-SMOOTHSEED-SEALED | Run the first legal replay rule on sealed EN0 and EN1 and check both matched shuffles with complete stock search. | Exact-pair gate missed. EN0 selected 1,022/1,027 and radius six found 1,023/1,027. EN1 recovered 1,027/1,027. Both stock shuffles exhausted in 531.51 and 183.25 s. Three of four sealed plants exact including prior Finnish results. Zero actual-input recovery credit. |
+
+[Report](SMOOTHSEED37_20261123.md) · [Freeze](../results/smoothseed37_1686_20261123/FREEZE.json) · [Sealed grades](../results/smoothseed37_1686_20261123/STAGE3.json)
+
+<!-- FOLDED1690 notes/pending/step1689_IDEAS_ROWS.md 571a48c00f90705542f050b657524e0adfc62aee8b5cb14dbed6bbf1f41305eb -->
+# Step 1689 · Core-guided move rows on 31-card W4 practice
+
+Both opened practice texts read exactly, though English had already freed 23 of its 24 used move rows. The Finnish random-ranking control also gave a readable legal key with five wrong letters, so the sealed Finnish plant and its shuffle stayed unopened.
+
+| Step | Tier | Test | Result | Receipt |
+| --- | --- | --- | --- | --- |
+| 1689 | 1 | Find the best replay-equivalent rank for the seven missed English rows. | All seven ranks unchanged after tracing 58,675 arcs. Deepest rank 14,522. | [Arc audit](../results/core31_1689_20261123/STAGE1.json) |
+| 1689 | 1 | Check guarded row cuts and core release against literal keys. | PASS across 17,124 literal candidates, 35 projected-domain comparisons and four single-row core repairs. No duplicate keys. | [Soundness](../results/core31_1689_20261123/CLOCK_AUDIT_CHECK.json) |
+| 1689 | 1 | Run the frozen ranked and random move cuts on both opened 899-letter practices. | Both ranked texts exact in 1,095.2 s English and 166.9 s Finnish. English had freed 23 of 24 used rows. The English random control capped at 1,367.4 s. The Finnish random control matched 1,022/1,027 in 218.4 s with nine exact re-encryptions. | [Pilot](../results/core31_1689_20261123/STAGE3.json) |
+| 1689 | 1 | Decide whether the 31-card sealed Finnish plant and shuffle can run. | Gate failed on the verified Finnish random key. Both runs skipped and the sealed panel remains at 1/2 reads. | [Tracked row](../results/core31_1689_20261123/TRACKED_ROW.json) |
 
 ## Daily summary — November 23, 2026 UTC, step 1685
 
