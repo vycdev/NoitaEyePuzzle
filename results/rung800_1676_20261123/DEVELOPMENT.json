@@ -1,0 +1,3987 @@
+{
+  "utc": "2026-11-23T08:02:17.928279+00:00",
+  "order": [
+    "en0",
+    "fi0",
+    "en1",
+    "fi1",
+    "en0-shuffle",
+    "fi0-shuffle",
+    "en1-shuffle",
+    "fi1-shuffle"
+  ],
+  "threshold": 1.5747443593103836,
+  "queries": {
+    "en0": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 162.05248175002635,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-en0-prefix-input.json",
+          "bytes": 15989,
+          "sha256": "1f848264ee7c7a7b03fce5dde80a5c533aa1189b1856b90942b640e77a45ef5f"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-en0-recovered-prefix.json",
+          "bytes": 15960,
+          "sha256": "91ab5f3266cd7a826beb517b8bc74b3a034bf9124dfcf1b4ce17be51bc741036"
+        },
+        "run": {
+          "label": "dev-en0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:40:06.729726+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 162.62376750004478,
+          "cpu_seconds": 157.399302
+        },
+        "cnf": {
+          "variables": 224751,
+          "clauses": 6856744,
+          "literals": 20161744
+        },
+        "sat": {
+          "restarts": 4120,
+          "conflicts": 36653,
+          "decisions": 234440,
+          "propagations": 135571000
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-en0-query-pool-output.json",
+        "bytes": 32859,
+        "sha256": "56cf1e9cddde77a8ea8695ad48daa4c8bc4a594d7c15343f197554766e302430"
+      },
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 4.984786332764784,
+        "absolute_mean_log2": -2.6533949800063494
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 9,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-en0-query-pool-output.hits",
+            "bytes": 367,
+            "sha256": "1a2a96e02a8873b507a33f4724d9d7b57e4f5dfddd949d56d729cfd6bf377359"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-en0-query-pool-output.counts",
+            "bytes": 271,
+            "sha256": "35dc0c45e74ade418fb383f705b6d1f314bd12f2172ccb1ce3bcb057364733cd"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-en0-query-pool-input.json",
+          "bytes": 45181,
+          "sha256": "ca9f1004476b1c09f3211f19d7f8d0c79c257b42f2b05c0d701d7463ec4e0a89"
+        },
+        "run": {
+          "label": "dev-en0-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T07:42:49.772726+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 9.349579500034451,
+          "cpu_seconds": 7.766088999999994
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": true,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 664420,
+          "distinct_texts": 1
+        },
+        "stock": {
+          "candidates": 1,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": -2.6533949800063494,
+          "eligible": {
+            "score": -2.6533949800063494,
+            "lift": 4.984786332764784,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 30,
+                "score": -2.6533949800063494,
+                "shuffle_q95": -7.638181312771134,
+                "lift": 4.984786332764784
+              }
+            ]
+          }
+        }
+      },
+      "prefix_rows_vs_paired_plant": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          9,
+          16,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "weak_body": 5,
+      "suffix_scores": [
+        -2.0632421617375085,
+        -2.0851829466333713,
+        -1.8430293032009901,
+        -2.299474973034372,
+        -2.6533949800063494,
+        -1.4617641863797155,
+        -2.5370541836446368,
+        -1.5317882832507501,
+        -2.339857790201797
+      ],
+      "accepted": true,
+      "reason": "absolute",
+      "references": [
+        {
+          "candidates": 41425,
+          "variable_letters": 28,
+          "scored_letters": 28,
+          "best": -8.223655253058501,
+          "median": -12.726076873274323,
+          "q95": -11.202133093660342,
+          "lift": 2.9784778406018404,
+          "lead": 0.2590829356122004,
+          "ties": 1
+        },
+        {
+          "candidates": 0,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        }
+      ],
+      "leader_grade": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "8aec9597e273037a29691b8934e88dab1b3e9c803dfbd919e69212d18885814d"
+      },
+      "provisionally_accepted": true
+    },
+    "fi0": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 51.67451874993276,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-fi0-prefix-input.json",
+          "bytes": 15995,
+          "sha256": "5c57eca78c23f2c137be2631de331b30d2536faab91a2165eeb0c33992dfe271"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-fi0-recovered-prefix.json",
+          "bytes": 15979,
+          "sha256": "4bb909004e48945b7a73c29630da66e16fe4d862367d7a705b7d9de53386b9b7"
+        },
+        "run": {
+          "label": "dev-fi0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:42:59.156659+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 52.13318912498653,
+          "cpu_seconds": 50.705746000000005
+        },
+        "cnf": {
+          "variables": 227149,
+          "clauses": 6878613,
+          "literals": 20214724
+        },
+        "sat": {
+          "restarts": 198,
+          "conflicts": 2495,
+          "decisions": 45120,
+          "propagations": 8544193
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-fi0-query-pool-output.json",
+        "bytes": 32899,
+        "sha256": "377209c5b44da8b7c5755055ccb8ecffe5460816d53c00062b500c1e7cbb69af"
+      },
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 5.098941314494758,
+        "absolute_mean_log2": -2.9299475509926056
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 9,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi0-query-pool-output.hits",
+            "bytes": 351,
+            "sha256": "ad50429dd473d1b3a8f80c97db9c919faae2c37cec32d35cfc9a72c47b827dc2"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi0-query-pool-output.counts",
+            "bytes": 296,
+            "sha256": "ed80efc9381b6c463faf7f4c16ac2ce10ca8a2b06f78ab3f1eae6e8519330bf0"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-fi0-query-pool-input.json",
+          "bytes": 45212,
+          "sha256": "ff30dbda9109b02adbb759fc47208dc2f44ad72fb39e2f8d958735568ec91f52"
+        },
+        "run": {
+          "label": "dev-fi0-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T07:43:51.694877+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 13.987991875037551,
+          "cpu_seconds": 13.493516
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": true,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 1771785,
+          "distinct_texts": 1
+        },
+        "stock": {
+          "candidates": 1,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": -2.9299475509926056,
+          "eligible": {
+            "score": -2.9299475509926056,
+            "lift": 5.098941314494758,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 30,
+                "score": -2.9299475509926056,
+                "shuffle_q95": -8.028888865487364,
+                "lift": 5.098941314494758
+              }
+            ]
+          }
+        }
+      },
+      "prefix_rows_vs_paired_plant": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "weak_body": 5,
+      "suffix_scores": [
+        -2.1926839694202713,
+        -1.9556591844931352,
+        -2.132512155673639,
+        -2.2528659872133954,
+        -2.9299475509926056,
+        -1.706097664986888,
+        -1.8902095943934525,
+        -1.6727160337031948,
+        -2.4733631841642487
+      ],
+      "accepted": true,
+      "reason": "absolute",
+      "references": [
+        {
+          "candidates": 2409,
+          "variable_letters": 28,
+          "scored_letters": 28,
+          "best": -8.051884181600256,
+          "median": -13.166263953452695,
+          "q95": -10.99900449439327,
+          "lift": 2.9471203127930146,
+          "lead": 1.2311503974296425,
+          "ties": 1
+        },
+        {
+          "candidates": 33332,
+          "variable_letters": 29,
+          "scored_letters": 29,
+          "best": -8.911269557724756,
+          "median": -12.858556491670114,
+          "q95": -11.276157511545101,
+          "lift": 2.364887953820345,
+          "lead": 0.15442618811705522,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "0b80f006a895872818080576932422e84e610a46a269e2253c2d66a265fa80fe"
+      },
+      "provisionally_accepted": true
+    },
+    "en1": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 274.1736940839328,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-en1-prefix-input.json",
+          "bytes": 15997,
+          "sha256": "0d19263cb01ccca3b4a5343ed8643a4d94b4d707e6884b8f7b2fbd0174a01b36"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-en1-recovered-prefix.json",
+          "bytes": 15982,
+          "sha256": "8d7dc919359b020af61457d556e17d07bafaeb0216d498f601bc56f3d2ad22ab"
+        },
+        "run": {
+          "label": "dev-en1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:44:05.719691+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 274.62078866700176,
+          "cpu_seconds": 270.896729
+        },
+        "cnf": {
+          "variables": 223955,
+          "clauses": 6866041,
+          "literals": 20188219
+        },
+        "sat": {
+          "restarts": 8972,
+          "conflicts": 93127,
+          "decisions": 381183,
+          "propagations": 354569932
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-en1-query-pool-output.json",
+        "bytes": 32877,
+        "sha256": "38477e6c4586903c5e7cf684cfb258aa78e1b4d6637785ad8795b9d60e399e63"
+      },
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 5.129097651427484,
+        "absolute_mean_log2": -2.6674535943621263
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 9,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-en1-query-pool-output.hits",
+            "bytes": 310,
+            "sha256": "9a3e42a7ae55b63102ec62901017665d665c999f496bb38728955ad005ddb8d2"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-en1-query-pool-output.counts",
+            "bytes": 271,
+            "sha256": "72adefb459105e4bc8e8048e38d4d3eb3c206b5e5b3613d30f550b18e355f5a7"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-en1-query-pool-input.json",
+          "bytes": 45194,
+          "sha256": "cb8d6c8ae1016296d93ca4f9dd9b40b34c88a157321517aed2e86ea4e2fdf761"
+        },
+        "run": {
+          "label": "dev-en1-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T07:48:40.747516+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 7.593560375040397,
+          "cpu_seconds": 7.339354000000014
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": true,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 664420,
+          "distinct_texts": 1
+        },
+        "stock": {
+          "candidates": 1,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": -2.6674535943621263,
+          "eligible": {
+            "score": -2.6674535943621263,
+            "lift": 5.129097651427484,
+            "bodies": [
+              {
+                "body": 3,
+                "letters": 26,
+                "score": -2.6674535943621263,
+                "shuffle_q95": -7.79655124578961,
+                "lift": 5.129097651427484
+              }
+            ]
+          }
+        }
+      },
+      "prefix_rows_vs_paired_plant": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          9,
+          23,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "weak_body": 3,
+      "suffix_scores": [
+        -1.5500897969666012,
+        -2.2095663907127676,
+        -2.6674535943621267,
+        -2.522117803817608,
+        -2.0868117077289097,
+        -2.2487081942733407,
+        -2.3179537670595822,
+        -1.4152724553430498,
+        -2.1305894184099343
+      ],
+      "accepted": true,
+      "reason": "absolute",
+      "references": [
+        {
+          "candidates": 62946,
+          "variable_letters": 24,
+          "scored_letters": 24,
+          "best": -7.035860849183713,
+          "median": -11.803916237073128,
+          "q95": -10.138493578987127,
+          "lift": 3.102632729803414,
+          "lead": 0.2051454780785571,
+          "ties": 1
+        },
+        {
+          "candidates": 57061,
+          "variable_letters": 11,
+          "scored_letters": 11,
+          "best": -4.251375852165787,
+          "median": -11.270207905223598,
+          "q95": -8.569250040880712,
+          "lift": 4.317874188714925,
+          "lead": 0.624895008503259,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "5895bf23a843c67013b0e90c1efa7361c0b54620ab62839647e3d9445b918cc2"
+      },
+      "provisionally_accepted": true
+    },
+    "fi1": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 87.54778825002722,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-fi1-prefix-input.json",
+          "bytes": 15985,
+          "sha256": "d356ce689e5126cbb4bf3c6085c6f7e795983258f3f5ef170cdd85aa55f65fb9"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-fi1-recovered-prefix.json",
+          "bytes": 15963,
+          "sha256": "db9702e7e81e35a061f01b3a3e8bc8a7592c841767cbfb7392a0d01901155a4e"
+        },
+        "run": {
+          "label": "dev-fi1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:48:48.378131+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 88.06050691695418,
+          "cpu_seconds": 86.59067599999997
+        },
+        "cnf": {
+          "variables": 222676,
+          "clauses": 6835648,
+          "literals": 20103188
+        },
+        "sat": {
+          "restarts": 1363,
+          "conflicts": 12809,
+          "decisions": 153977,
+          "propagations": 44227431
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-fi1-query-pool-output.json",
+        "bytes": 32888,
+        "sha256": "b70de100a0caf9466f44cedea59081aec0b162049c1c365b9fd25d506bcc7875"
+      },
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 4.6931793476162635,
+        "absolute_mean_log2": -3.253612339765483
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 9,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi1-query-pool-output.hits",
+            "bytes": 318,
+            "sha256": "d084cd3031cb3d26a494b84bcde534d78cfebdaf465f72b245f26038e812fefb"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi1-query-pool-output.counts",
+            "bytes": 296,
+            "sha256": "ed80efc9381b6c463faf7f4c16ac2ce10ca8a2b06f78ab3f1eae6e8519330bf0"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-fi1-query-pool-input.json",
+          "bytes": 45162,
+          "sha256": "ccc847540d5ebfa9bba2a0e0677c18243ac29639292ffca63f9c68a474851b55"
+        },
+        "run": {
+          "label": "dev-fi1-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T07:50:16.838682+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 12.709449458052404,
+          "cpu_seconds": 12.367606000000023
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": true,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 1771785,
+          "distinct_texts": 1
+        },
+        "stock": {
+          "candidates": 1,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": -3.253612339765483,
+          "eligible": {
+            "score": -3.253612339765483,
+            "lift": 4.6931793476162635,
+            "bodies": [
+              {
+                "body": 3,
+                "letters": 26,
+                "score": -3.253612339765483,
+                "shuffle_q95": -7.946791687381746,
+                "lift": 4.6931793476162635
+              }
+            ]
+          }
+        }
+      },
+      "prefix_rows_vs_paired_plant": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "weak_body": 3,
+      "suffix_scores": [
+        -1.8224286629752513,
+        -2.71330871174089,
+        -3.2536123397654837,
+        -2.195724736105003,
+        -2.7375100131095302,
+        -2.634552240965215,
+        -1.7705434626183063,
+        -2.1530538137095205,
+        -2.8558927527044826
+      ],
+      "accepted": true,
+      "reason": "absolute",
+      "references": [
+        {
+          "candidates": 24663,
+          "variable_letters": 20,
+          "scored_letters": 20,
+          "best": -7.226169935890995,
+          "median": -12.587062609969632,
+          "q95": -10.594080978119235,
+          "lift": 3.36791104222824,
+          "lead": 0.18664210635093426,
+          "ties": 1
+        },
+        {
+          "candidates": 7033,
+          "variable_letters": 23,
+          "scored_letters": 23,
+          "best": -8.494946060070818,
+          "median": -14.010647731152567,
+          "q95": -11.88417531398754,
+          "lift": 3.3892292539167226,
+          "lead": 0.6566753815762674,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "7c515932b011ec7e758bbf7930b6b9bac458513fa4f65e653b7e13e47bcf7f5d"
+      },
+      "provisionally_accepted": true
+    },
+    "en0-shuffle": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 151.8457057090709,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-en0-shuffle-prefix-input.json",
+          "bytes": 15989,
+          "sha256": "1f848264ee7c7a7b03fce5dde80a5c533aa1189b1856b90942b640e77a45ef5f"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-en0-shuffle-recovered-prefix.json",
+          "bytes": 15960,
+          "sha256": "91ab5f3266cd7a826beb517b8bc74b3a034bf9124dfcf1b4ce17be51bc741036"
+        },
+        "run": {
+          "label": "dev-en0-shuffle-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:50:29.585737+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 152.26850204204675,
+          "cpu_seconds": 149.47795800000006
+        },
+        "cnf": {
+          "variables": 224751,
+          "clauses": 6856744,
+          "literals": 20161744
+        },
+        "sat": {
+          "restarts": 4120,
+          "conflicts": 36653,
+          "decisions": 234440,
+          "propagations": 135571000
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-en0-shuffle-query-pool-output.json",
+        "bytes": 2905,
+        "sha256": "ca21264ea6ba11149c1089b8218bf1d8c72b04793803ab037c421485f2abcc49"
+      },
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 0,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-en0-shuffle-query-pool-output.hits",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-en0-shuffle-query-pool-output.counts",
+            "bytes": 256,
+            "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-en0-shuffle-query-pool-input.json",
+          "bytes": 45588,
+          "sha256": "42db069c75afdb4a566dcd10c81cfd3a977d722105320f11e18fddb6121ca3c6"
+        },
+        "run": {
+          "label": "dev-en0-shuffle-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T07:53:02.237691+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 4.779840582981706,
+          "cpu_seconds": 4.573190999999952
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 0,
+          "distinct_weak_body_texts": 0,
+          "distinct_texts": 0
+        },
+        "stock": {
+          "candidates": 0,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": null,
+          "eligible": null
+        }
+      },
+      "prefix_rows_vs_paired_plant": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          9,
+          16,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "weak_body": 1,
+      "suffix_scores": [
+        null,
+        -13.784609945379772,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accepted": false,
+      "reason": "empty pool",
+      "references": [],
+      "leader_grade": null,
+      "provisionally_accepted": false
+    },
+    "fi0-shuffle": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 49.89495383400936,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-fi0-shuffle-prefix-input.json",
+          "bytes": 15995,
+          "sha256": "5c57eca78c23f2c137be2631de331b30d2536faab91a2165eeb0c33992dfe271"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-fi0-shuffle-recovered-prefix.json",
+          "bytes": 15979,
+          "sha256": "4bb909004e48945b7a73c29630da66e16fe4d862367d7a705b7d9de53386b9b7"
+        },
+        "run": {
+          "label": "dev-fi0-shuffle-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:53:07.024593+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 50.4322014170466,
+          "cpu_seconds": 48.84225900000001
+        },
+        "cnf": {
+          "variables": 227149,
+          "clauses": 6878613,
+          "literals": 20214724
+        },
+        "sat": {
+          "restarts": 198,
+          "conflicts": 2495,
+          "decisions": 45120,
+          "propagations": 8544193
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-fi0-shuffle-query-pool-output.json",
+        "bytes": 2905,
+        "sha256": "35659683cc3b3207a9bcf246ecaff206e588027aa72db2554e5741640272ac9c"
+      },
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 0,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi0-shuffle-query-pool-output.hits",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi0-shuffle-query-pool-output.counts",
+            "bytes": 256,
+            "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-fi0-shuffle-query-pool-input.json",
+          "bytes": 45563,
+          "sha256": "ef6fc2a097384b17efcdd0366fcb070e75cf55aa111e6269af847a5d1a6bdf84"
+        },
+        "run": {
+          "label": "dev-fi0-shuffle-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T07:53:57.852577+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 6.099565500044264,
+          "cpu_seconds": 5.817070000000058
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 0,
+          "distinct_weak_body_texts": 0,
+          "distinct_texts": 0
+        },
+        "stock": {
+          "candidates": 0,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": null,
+          "eligible": null
+        }
+      },
+      "prefix_rows_vs_paired_plant": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "weak_body": 1,
+      "suffix_scores": [
+        null,
+        -15.37788760866971,
+        null,
+        -10.642879437301366,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accepted": false,
+      "reason": "empty pool",
+      "references": [],
+      "leader_grade": null,
+      "provisionally_accepted": false
+    },
+    "en1-shuffle": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 272.3931986669777,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-en1-shuffle-prefix-input.json",
+          "bytes": 15997,
+          "sha256": "0d19263cb01ccca3b4a5343ed8643a4d94b4d707e6884b8f7b2fbd0174a01b36"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-en1-shuffle-recovered-prefix.json",
+          "bytes": 15982,
+          "sha256": "8d7dc919359b020af61457d556e17d07bafaeb0216d498f601bc56f3d2ad22ab"
+        },
+        "run": {
+          "label": "dev-en1-shuffle-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:54:03.962560+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 272.78357979189605,
+          "cpu_seconds": 268.12675999999976
+        },
+        "cnf": {
+          "variables": 223955,
+          "clauses": 6866041,
+          "literals": 20188219
+        },
+        "sat": {
+          "restarts": 8972,
+          "conflicts": 93127,
+          "decisions": 381183,
+          "propagations": 354569932
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-en1-shuffle-query-pool-output.json",
+        "bytes": 2905,
+        "sha256": "519ddd114e5ba3cb234bd4205a2faf197cf04eea5010b537237023cec07984ae"
+      },
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 0,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-en1-shuffle-query-pool-output.hits",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-en1-shuffle-query-pool-output.counts",
+            "bytes": 256,
+            "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-en1-shuffle-query-pool-input.json",
+          "bytes": 45616,
+          "sha256": "5ec9123ea7552f632ad11d54934e2c32832add790559fee33c8bc1681d74c823"
+        },
+        "run": {
+          "label": "dev-en1-shuffle-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T07:58:37.137802+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 5.866135583026335,
+          "cpu_seconds": 5.628393000000187
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 0,
+          "distinct_weak_body_texts": 0,
+          "distinct_texts": 0
+        },
+        "stock": {
+          "candidates": 0,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": null,
+          "eligible": null
+        }
+      },
+      "prefix_rows_vs_paired_plant": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          9,
+          23,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "weak_body": 1,
+      "suffix_scores": [
+        null,
+        -9.144725299425398,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accepted": false,
+      "reason": "empty pool",
+      "references": [],
+      "leader_grade": null,
+      "provisionally_accepted": false
+    },
+    "fi1-shuffle": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 88.86354012496304,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-fi1-shuffle-prefix-input.json",
+          "bytes": 15985,
+          "sha256": "d356ce689e5126cbb4bf3c6085c6f7e795983258f3f5ef170cdd85aa55f65fb9"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-fi1-shuffle-recovered-prefix.json",
+          "bytes": 15963,
+          "sha256": "db9702e7e81e35a061f01b3a3e8bc8a7592c841767cbfb7392a0d01901155a4e"
+        },
+        "run": {
+          "label": "dev-fi1-shuffle-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:58:43.016704+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 89.2743473330047,
+          "cpu_seconds": 87.12652600000001
+        },
+        "cnf": {
+          "variables": 222676,
+          "clauses": 6835648,
+          "literals": 20103188
+        },
+        "sat": {
+          "restarts": 1363,
+          "conflicts": 12809,
+          "decisions": 153977,
+          "propagations": 44227431
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-fi1-shuffle-query-pool-output.json",
+        "bytes": 2905,
+        "sha256": "40a44da3e02f83b0b3ef4d02769c8f32432d05fc5e5ea3cc528cb58fd0ecf952"
+      },
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 0,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi1-shuffle-query-pool-output.hits",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi1-shuffle-query-pool-output.counts",
+            "bytes": 256,
+            "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-fi1-shuffle-query-pool-input.json",
+          "bytes": 45632,
+          "sha256": "557cbb4fb572d0f78ce0a029c2b5963247d5269554e6238689d2d90388a22135"
+        },
+        "run": {
+          "label": "dev-fi1-shuffle-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:00:12.683663+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 11.799279875005595,
+          "cpu_seconds": 11.239225999999917
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 0,
+          "distinct_weak_body_texts": 0,
+          "distinct_texts": 0
+        },
+        "stock": {
+          "candidates": 0,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": null,
+          "eligible": null
+        }
+      },
+      "prefix_rows_vs_paired_plant": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "weak_body": 1,
+      "suffix_scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accepted": false,
+      "reason": "empty pool",
+      "references": [],
+      "leader_grade": null,
+      "provisionally_accepted": false
+    }
+  },
+  "nulls": {
+    "en0-null0": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 162.05248175002635,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-en0-prefix-input.json",
+          "bytes": 15989,
+          "sha256": "1f848264ee7c7a7b03fce5dde80a5c533aa1189b1856b90942b640e77a45ef5f"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-en0-recovered-prefix.json",
+          "bytes": 15960,
+          "sha256": "91ab5f3266cd7a826beb517b8bc74b3a034bf9124dfcf1b4ce17be51bc741036"
+        },
+        "run": {
+          "label": "dev-en0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:40:06.729726+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 162.62376750004478,
+          "cpu_seconds": 157.399302
+        },
+        "cnf": {
+          "variables": 224751,
+          "clauses": 6856744,
+          "literals": 20161744
+        },
+        "sat": {
+          "restarts": 4120,
+          "conflicts": 36653,
+          "decisions": 234440,
+          "propagations": 135571000
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-en0-null0-pool-output.json",
+        "bytes": 122259,
+        "sha256": "f6186a21c5368aa90c6b930f8ba4593520ddf5a3016e07a4c11bf1c4405e4cd9"
+      },
+      "metrics": {
+        "legal_readings": 41425,
+        "fivegram_score": -8.223655253058501,
+        "margin_bits": 2.9784778406018404,
+        "absolute_lift_bits": 0.8418481961482112,
+        "absolute_mean_log2": -9.103057588008417
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 372825,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-en0-null0-pool-output.hits",
+            "bytes": 16098341,
+            "sha256": "5a348f5880718df0f04b356ee45b24d01868292156979d29f6af4bd3f138aec0"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-en0-null0-pool-output.counts",
+            "bytes": 267,
+            "sha256": "3fc5bba2dcbfaa984f4c974c40f75cd00b570bd865428e8c792ffb959b7b0b70"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-en0-null0-pool-input.json",
+          "bytes": 45181,
+          "sha256": "64f5b5f646422e9ed9f63b04bd767039f9ca34ddaa7b01706dc93990c31fd0f9"
+        },
+        "run": {
+          "label": "dev-en0-null0-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:00:24.501052+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 14.575903917080723,
+          "cpu_seconds": 13.969462000000021
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 53409,
+          "distinct_texts": 41425
+        },
+        "stock": {
+          "candidates": 41425,
+          "variable_letters": 28,
+          "scored_letters": 28,
+          "best": -8.223655253058501,
+          "median": -12.726076873274323,
+          "q95": -11.202133093660342,
+          "lift": 2.9784778406018404,
+          "lead": 0.2590829356122004,
+          "ties": 1
+        },
+        "stock_top_sha256": "1d1b541d500f0f0ec0b66dbae9ee25bde5bf2e13ab0f7a015676d07d384bba94",
+        "absolute": {
+          "best_score": -9.103057588008417,
+          "eligible": {
+            "score": -9.103057588008417,
+            "lift": 0.8418481961482112,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 30,
+                "score": -9.103057588008417,
+                "shuffle_q95": -9.944905784156628,
+                "lift": 0.8418481961482112
+              }
+            ]
+          }
+        }
+      },
+      "packet": {
+        "path": "generated/rung800_1676/packets/dev-en0-null0.json",
+        "bytes": 20899,
+        "sha256": "1805fe03f9b64d479207befe554405fcdd8fa5fbdcc7ec189d9053aaf74778c8"
+      },
+      "recipe": {
+        "weak_body_one_based": 5,
+        "draw": 4,
+        "glyph_multiset": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            2
+          ]
+        ],
+        "changed": 30,
+        "crop_sha256": "1221076ee238682e25b99ed4d2b8e31f1476194cd0e3e69ee0314ff3293c95c6",
+        "seed": 1672400
+      },
+      "accepted": false,
+      "reason": "suffix score below the absolute or matched-shuffle floor",
+      "references": [
+        {
+          "candidates": 0,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        }
+      ],
+      "leader_grade": {
+        "qualified": false,
+        "correct": 998,
+        "certified_differences": 29,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [
+          [
+            5,
+            106
+          ],
+          [
+            5,
+            107
+          ],
+          [
+            5,
+            108
+          ],
+          [
+            5,
+            109
+          ],
+          [
+            5,
+            110
+          ],
+          [
+            5,
+            111
+          ],
+          [
+            5,
+            112
+          ],
+          [
+            5,
+            113
+          ],
+          [
+            5,
+            114
+          ],
+          [
+            5,
+            115
+          ],
+          [
+            5,
+            116
+          ],
+          [
+            5,
+            118
+          ],
+          [
+            5,
+            119
+          ],
+          [
+            5,
+            120
+          ],
+          [
+            5,
+            121
+          ],
+          [
+            5,
+            122
+          ],
+          [
+            5,
+            123
+          ],
+          [
+            5,
+            124
+          ],
+          [
+            5,
+            125
+          ],
+          [
+            5,
+            126
+          ],
+          [
+            5,
+            127
+          ],
+          [
+            5,
+            128
+          ],
+          [
+            5,
+            129
+          ],
+          [
+            5,
+            130
+          ],
+          [
+            5,
+            131
+          ],
+          [
+            5,
+            132
+          ],
+          [
+            5,
+            133
+          ],
+          [
+            5,
+            134
+          ],
+          [
+            5,
+            135
+          ]
+        ],
+        "reading_sha256": "1d1b541d500f0f0ec0b66dbae9ee25bde5bf2e13ab0f7a015676d07d384bba94"
+      }
+    },
+    "en0-null1": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 162.05248175002635,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-en0-prefix-input.json",
+          "bytes": 15989,
+          "sha256": "1f848264ee7c7a7b03fce5dde80a5c533aa1189b1856b90942b640e77a45ef5f"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-en0-recovered-prefix.json",
+          "bytes": 15960,
+          "sha256": "91ab5f3266cd7a826beb517b8bc74b3a034bf9124dfcf1b4ce17be51bc741036"
+        },
+        "run": {
+          "label": "dev-en0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:40:06.729726+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 162.62376750004478,
+          "cpu_seconds": 157.399302
+        },
+        "cnf": {
+          "variables": 224751,
+          "clauses": 6856744,
+          "literals": 20161744
+        },
+        "sat": {
+          "restarts": 4120,
+          "conflicts": 36653,
+          "decisions": 234440,
+          "propagations": 135571000
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-en0-null1-pool-output.json",
+        "bytes": 2854,
+        "sha256": "62de6522b2393f07c54fc84a53dddcccf9a12275b9dc8762670d4c9e296044d4"
+      },
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 0,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-en0-null1-pool-output.hits",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-en0-null1-pool-output.counts",
+            "bytes": 256,
+            "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-en0-null1-pool-input.json",
+          "bytes": 45181,
+          "sha256": "5756902db8855068bd37d590f734ca290645f743b53e94cb6c8351cf6e0a6a42"
+        },
+        "run": {
+          "label": "dev-en0-null1-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:00:39.134250+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 7.17849954101257,
+          "cpu_seconds": 6.891305000000102
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 0,
+          "distinct_texts": 0
+        },
+        "stock": {
+          "candidates": 0,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": null,
+          "eligible": null
+        }
+      },
+      "packet": {
+        "path": "generated/rung800_1676/packets/dev-en0-null1.json",
+        "bytes": 20899,
+        "sha256": "b6106c33579adfc466de17c3908de397caa0d94b048cd40d528e6e79e2b98874"
+      },
+      "recipe": {
+        "weak_body_one_based": 5,
+        "draw": 1,
+        "glyph_multiset": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            2
+          ]
+        ],
+        "changed": 29,
+        "crop_sha256": "1221076ee238682e25b99ed4d2b8e31f1476194cd0e3e69ee0314ff3293c95c6",
+        "seed": 1672401
+      },
+      "accepted": false,
+      "reason": "empty pool",
+      "references": [
+        {
+          "candidates": 41425,
+          "variable_letters": 28,
+          "scored_letters": 28,
+          "best": -8.223655253058501,
+          "median": -12.726076873274323,
+          "q95": -11.202133093660342,
+          "lift": 2.9784778406018404,
+          "lead": 0.2590829356122004,
+          "ties": 1
+        }
+      ],
+      "leader_grade": null
+    },
+    "fi0-null0": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 51.67451874993276,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-fi0-prefix-input.json",
+          "bytes": 15995,
+          "sha256": "5c57eca78c23f2c137be2631de331b30d2536faab91a2165eeb0c33992dfe271"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-fi0-recovered-prefix.json",
+          "bytes": 15979,
+          "sha256": "4bb909004e48945b7a73c29630da66e16fe4d862367d7a705b7d9de53386b9b7"
+        },
+        "run": {
+          "label": "dev-fi0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:42:59.156659+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 52.13318912498653,
+          "cpu_seconds": 50.705746000000005
+        },
+        "cnf": {
+          "variables": 227149,
+          "clauses": 6878613,
+          "literals": 20214724
+        },
+        "sat": {
+          "restarts": 198,
+          "conflicts": 2495,
+          "decisions": 45120,
+          "propagations": 8544193
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-fi0-null0-pool-output.json",
+        "bytes": 122319,
+        "sha256": "af19ff7c962d6df13304902eba1facc0e869f8791f365e04d7ed93fe3d4e92c2"
+      },
+      "metrics": {
+        "legal_readings": 2409,
+        "fivegram_score": -8.051884181600256,
+        "margin_bits": 2.9471203127930146,
+        "absolute_lift_bits": -0.0014920595093812494,
+        "absolute_mean_log2": -9.089115511155931
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 21681,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi0-null0-pool-output.hits",
+            "bytes": 903603,
+            "sha256": "f74ae3749293136bfea0f67c01faf7316d106487506f711b0a3770d13bcaa3aa"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi0-null0-pool-output.counts",
+            "bytes": 262,
+            "sha256": "ac000714b0b8ba33f7301cc49cef9b0787fbd34635614466202cc596dec92a14"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-fi0-null0-pool-input.json",
+          "bytes": 45212,
+          "sha256": "bd63dca0351ddfefa0427440a8f60c571cfb0e1557c1f61c1f25a817a95b48c4"
+        },
+        "run": {
+          "label": "dev-fi0-null0-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:00:46.331223+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 12.23148758301977,
+          "cpu_seconds": 11.740217999999913
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 2992,
+          "distinct_texts": 2409
+        },
+        "stock": {
+          "candidates": 2409,
+          "variable_letters": 28,
+          "scored_letters": 28,
+          "best": -8.051884181600256,
+          "median": -13.166263953452695,
+          "q95": -10.99900449439327,
+          "lift": 2.9471203127930146,
+          "lead": 1.2311503974296425,
+          "ties": 1
+        },
+        "stock_top_sha256": "b47ec49e4074fb175e515edcacfe2b9e57438fd16a6d61dfd7b3dddf014b1c29",
+        "absolute": {
+          "best_score": -9.089115511155931,
+          "eligible": {
+            "score": -9.089115511155931,
+            "lift": -0.0014920595093812494,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 30,
+                "score": -9.089115511155931,
+                "shuffle_q95": -9.08762345164655,
+                "lift": -0.0014920595093812494
+              }
+            ]
+          }
+        }
+      },
+      "packet": {
+        "path": "generated/rung800_1676/packets/dev-fi0-null0.json",
+        "bytes": 20913,
+        "sha256": "0de3cb4ecee088c32f6e7b35ab1dfc425e566fef6bb04274c1bdfe8c03773b83"
+      },
+      "recipe": {
+        "weak_body_one_based": 5,
+        "draw": 3,
+        "glyph_multiset": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            28,
+            3
+          ]
+        ],
+        "changed": 29,
+        "crop_sha256": "f33a1204a04be8ddfbe65416a9180f1f280574d7e81f3e34c35efe72efdfb9ba",
+        "seed": 1672402
+      },
+      "accepted": false,
+      "reason": "insufficient matched null evidence",
+      "references": [
+        {
+          "candidates": 33332,
+          "variable_letters": 29,
+          "scored_letters": 29,
+          "best": -8.911269557724756,
+          "median": -12.858556491670114,
+          "q95": -11.276157511545101,
+          "lift": 2.364887953820345,
+          "lead": 0.15442618811705522,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": false,
+        "correct": 1000,
+        "certified_differences": 27,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [
+          [
+            5,
+            107
+          ],
+          [
+            5,
+            108
+          ],
+          [
+            5,
+            109
+          ],
+          [
+            5,
+            110
+          ],
+          [
+            5,
+            111
+          ],
+          [
+            5,
+            112
+          ],
+          [
+            5,
+            113
+          ],
+          [
+            5,
+            114
+          ],
+          [
+            5,
+            115
+          ],
+          [
+            5,
+            116
+          ],
+          [
+            5,
+            117
+          ],
+          [
+            5,
+            118
+          ],
+          [
+            5,
+            119
+          ],
+          [
+            5,
+            120
+          ],
+          [
+            5,
+            121
+          ],
+          [
+            5,
+            122
+          ],
+          [
+            5,
+            123
+          ],
+          [
+            5,
+            124
+          ],
+          [
+            5,
+            125
+          ],
+          [
+            5,
+            126
+          ],
+          [
+            5,
+            127
+          ],
+          [
+            5,
+            128
+          ],
+          [
+            5,
+            130
+          ],
+          [
+            5,
+            131
+          ],
+          [
+            5,
+            132
+          ],
+          [
+            5,
+            133
+          ],
+          [
+            5,
+            134
+          ]
+        ],
+        "reading_sha256": "b47ec49e4074fb175e515edcacfe2b9e57438fd16a6d61dfd7b3dddf014b1c29"
+      }
+    },
+    "fi0-null1": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 51.67451874993276,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-fi0-prefix-input.json",
+          "bytes": 15995,
+          "sha256": "5c57eca78c23f2c137be2631de331b30d2536faab91a2165eeb0c33992dfe271"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-fi0-recovered-prefix.json",
+          "bytes": 15979,
+          "sha256": "4bb909004e48945b7a73c29630da66e16fe4d862367d7a705b7d9de53386b9b7"
+        },
+        "run": {
+          "label": "dev-fi0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:42:59.156659+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 52.13318912498653,
+          "cpu_seconds": 50.705746000000005
+        },
+        "cnf": {
+          "variables": 227149,
+          "clauses": 6878613,
+          "literals": 20214724
+        },
+        "sat": {
+          "restarts": 198,
+          "conflicts": 2495,
+          "decisions": 45120,
+          "propagations": 8544193
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-fi0-null1-pool-output.json",
+        "bytes": 122316,
+        "sha256": "d6c8e3cf97cc2ad003f3fc5612fa8df63dc278735ba7110422b6388dd5b6421f"
+      },
+      "metrics": {
+        "legal_readings": 33332,
+        "fivegram_score": -8.911269557724756,
+        "margin_bits": 2.364887953820345,
+        "absolute_lift_bits": 0.022220896097540077,
+        "absolute_mean_log2": -10.469916447992016
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 299988,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi0-null1-pool-output.hits",
+            "bytes": 12441594,
+            "sha256": "2da306b52e7b3ff3d9b307aad9e72a59fe2b100ae4b9dfb79943e7d84c7d132b"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi0-null1-pool-output.counts",
+            "bytes": 264,
+            "sha256": "39e69803928df5a931fb4106ef715e6fed23f5937e4ea53a17b6ec6998ccec44"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-fi0-null1-pool-input.json",
+          "bytes": 45212,
+          "sha256": "4483a17dbc4887df8270b744281768641ed55bdc506961fafa9e89da768b0823"
+        },
+        "run": {
+          "label": "dev-fi0-null1-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:00:58.622855+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 17.4752396249678,
+          "cpu_seconds": 16.86319000000003
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 59350,
+          "distinct_texts": 33332
+        },
+        "stock": {
+          "candidates": 33332,
+          "variable_letters": 29,
+          "scored_letters": 29,
+          "best": -8.911269557724756,
+          "median": -12.858556491670114,
+          "q95": -11.276157511545101,
+          "lift": 2.364887953820345,
+          "lead": 0.15442618811705522,
+          "ties": 1
+        },
+        "stock_top_sha256": "72636be506dd7850ee282d6ccf865d23e2bf5a020a5012d305e15faac1325fbc",
+        "absolute": {
+          "best_score": -10.469916447992016,
+          "eligible": {
+            "score": -10.469916447992016,
+            "lift": 0.022220896097540077,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 30,
+                "score": -10.469916447992016,
+                "shuffle_q95": -10.492137344089556,
+                "lift": 0.022220896097540077
+              }
+            ]
+          }
+        }
+      },
+      "packet": {
+        "path": "generated/rung800_1676/packets/dev-fi0-null1.json",
+        "bytes": 20913,
+        "sha256": "23bd6ab4dda4133e6722f3fb63a2be1ac747eb3fd7435b40f25f1eb0361e43e7"
+      },
+      "recipe": {
+        "weak_body_one_based": 5,
+        "draw": 1,
+        "glyph_multiset": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            28,
+            3
+          ]
+        ],
+        "changed": 27,
+        "crop_sha256": "f33a1204a04be8ddfbe65416a9180f1f280574d7e81f3e34c35efe72efdfb9ba",
+        "seed": 1672403
+      },
+      "accepted": false,
+      "reason": "insufficient matched null evidence",
+      "references": [
+        {
+          "candidates": 2409,
+          "variable_letters": 28,
+          "scored_letters": 28,
+          "best": -8.051884181600256,
+          "median": -13.166263953452695,
+          "q95": -10.99900449439327,
+          "lift": 2.9471203127930146,
+          "lead": 1.2311503974296425,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": false,
+        "correct": 998,
+        "certified_differences": 29,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [
+          [
+            5,
+            106
+          ],
+          [
+            5,
+            107
+          ],
+          [
+            5,
+            108
+          ],
+          [
+            5,
+            109
+          ],
+          [
+            5,
+            110
+          ],
+          [
+            5,
+            111
+          ],
+          [
+            5,
+            112
+          ],
+          [
+            5,
+            113
+          ],
+          [
+            5,
+            114
+          ],
+          [
+            5,
+            115
+          ],
+          [
+            5,
+            116
+          ],
+          [
+            5,
+            117
+          ],
+          [
+            5,
+            118
+          ],
+          [
+            5,
+            119
+          ],
+          [
+            5,
+            120
+          ],
+          [
+            5,
+            121
+          ],
+          [
+            5,
+            122
+          ],
+          [
+            5,
+            123
+          ],
+          [
+            5,
+            124
+          ],
+          [
+            5,
+            125
+          ],
+          [
+            5,
+            126
+          ],
+          [
+            5,
+            127
+          ],
+          [
+            5,
+            128
+          ],
+          [
+            5,
+            129
+          ],
+          [
+            5,
+            130
+          ],
+          [
+            5,
+            131
+          ],
+          [
+            5,
+            132
+          ],
+          [
+            5,
+            133
+          ],
+          [
+            5,
+            134
+          ]
+        ],
+        "reading_sha256": "72636be506dd7850ee282d6ccf865d23e2bf5a020a5012d305e15faac1325fbc"
+      }
+    },
+    "en1-null0": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 274.1736940839328,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-en1-prefix-input.json",
+          "bytes": 15997,
+          "sha256": "0d19263cb01ccca3b4a5343ed8643a4d94b4d707e6884b8f7b2fbd0174a01b36"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-en1-recovered-prefix.json",
+          "bytes": 15982,
+          "sha256": "8d7dc919359b020af61457d556e17d07bafaeb0216d498f601bc56f3d2ad22ab"
+        },
+        "run": {
+          "label": "dev-en1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:44:05.719691+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 274.62078866700176,
+          "cpu_seconds": 270.896729
+        },
+        "cnf": {
+          "variables": 223955,
+          "clauses": 6866041,
+          "literals": 20188219
+        },
+        "sat": {
+          "restarts": 8972,
+          "conflicts": 93127,
+          "decisions": 381183,
+          "propagations": 354569932
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-en1-null0-pool-output.json",
+        "bytes": 122331,
+        "sha256": "f69145cca81aac197d959b7f88e4a61aac37b7771e1ffc6240a2b19cbb2b7509"
+      },
+      "metrics": {
+        "legal_readings": 62946,
+        "fivegram_score": -7.035860849183713,
+        "margin_bits": 3.102632729803414,
+        "absolute_lift_bits": 1.7579252145887905,
+        "absolute_mean_log2": -7.881858108500366
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 566514,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-en1-null0-pool-output.hits",
+            "bytes": 20697742,
+            "sha256": "af052eccdc8c638d727017b8efe5ddb6d9a02a25031732bce16c9ca886a577e9"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-en1-null0-pool-output.counts",
+            "bytes": 272,
+            "sha256": "8c9ddcfdfbe10d59ca4633864c68e00e18bccddc6c5f2e216f6dec342e5e241b"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-en1-null0-pool-input.json",
+          "bytes": 45194,
+          "sha256": "6050f598063b803df16b88e56a56e1e9466b37f640e4d94a4b6cb8fba0c0adde"
+        },
+        "run": {
+          "label": "dev-en1-null0-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:01:16.145834+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 17.017834624974057,
+          "cpu_seconds": 16.188022000000046
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 80128,
+          "distinct_texts": 62946
+        },
+        "stock": {
+          "candidates": 62946,
+          "variable_letters": 24,
+          "scored_letters": 24,
+          "best": -7.035860849183713,
+          "median": -11.803916237073128,
+          "q95": -10.138493578987127,
+          "lift": 3.102632729803414,
+          "lead": 0.2051454780785571,
+          "ties": 1
+        },
+        "stock_top_sha256": "7164c20a3da946d4c6c60c5a964476752475d848d269cda5dfcb4ed50b792b9d",
+        "absolute": {
+          "best_score": -7.881858108500366,
+          "eligible": {
+            "score": -7.881858108500366,
+            "lift": 1.7579252145887905,
+            "bodies": [
+              {
+                "body": 3,
+                "letters": 26,
+                "score": -7.881858108500366,
+                "shuffle_q95": -9.639783323089157,
+                "lift": 1.7579252145887905
+              }
+            ]
+          }
+        }
+      },
+      "packet": {
+        "path": "generated/rung800_1676/packets/dev-en1-null0.json",
+        "bytes": 20903,
+        "sha256": "ee930939e454916f10b2ce3fd53ee3e567e37302b9522f7634ff34b3ff187842"
+      },
+      "recipe": {
+        "weak_body_one_based": 3,
+        "draw": 2,
+        "glyph_multiset": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            26,
+            2
+          ],
+          [
+            28,
+            2
+          ]
+        ],
+        "changed": 24,
+        "crop_sha256": "8c886ee575b04452b3ae5fcd9c0be127128bfa6d73053798e35b9446a655987e",
+        "seed": 1672404
+      },
+      "accepted": false,
+      "reason": "insufficient matched null evidence",
+      "references": [
+        {
+          "candidates": 57061,
+          "variable_letters": 11,
+          "scored_letters": 11,
+          "best": -4.251375852165787,
+          "median": -11.270207905223598,
+          "q95": -8.569250040880712,
+          "lift": 4.317874188714925,
+          "lead": 0.624895008503259,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": false,
+        "correct": 1003,
+        "certified_differences": 24,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [
+          [
+            3,
+            91
+          ],
+          [
+            3,
+            92
+          ],
+          [
+            3,
+            93
+          ],
+          [
+            3,
+            94
+          ],
+          [
+            3,
+            95
+          ],
+          [
+            3,
+            96
+          ],
+          [
+            3,
+            98
+          ],
+          [
+            3,
+            99
+          ],
+          [
+            3,
+            100
+          ],
+          [
+            3,
+            101
+          ],
+          [
+            3,
+            103
+          ],
+          [
+            3,
+            104
+          ],
+          [
+            3,
+            105
+          ],
+          [
+            3,
+            106
+          ],
+          [
+            3,
+            107
+          ],
+          [
+            3,
+            108
+          ],
+          [
+            3,
+            109
+          ],
+          [
+            3,
+            110
+          ],
+          [
+            3,
+            111
+          ],
+          [
+            3,
+            112
+          ],
+          [
+            3,
+            113
+          ],
+          [
+            3,
+            114
+          ],
+          [
+            3,
+            115
+          ],
+          [
+            3,
+            116
+          ]
+        ],
+        "reading_sha256": "7164c20a3da946d4c6c60c5a964476752475d848d269cda5dfcb4ed50b792b9d"
+      }
+    },
+    "en1-null1": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 274.1736940839328,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-en1-prefix-input.json",
+          "bytes": 15997,
+          "sha256": "0d19263cb01ccca3b4a5343ed8643a4d94b4d707e6884b8f7b2fbd0174a01b36"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-en1-recovered-prefix.json",
+          "bytes": 15982,
+          "sha256": "8d7dc919359b020af61457d556e17d07bafaeb0216d498f601bc56f3d2ad22ab"
+        },
+        "run": {
+          "label": "dev-en1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:44:05.719691+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 274.62078866700176,
+          "cpu_seconds": 270.896729
+        },
+        "cnf": {
+          "variables": 223955,
+          "clauses": 6866041,
+          "literals": 20188219
+        },
+        "sat": {
+          "restarts": 8972,
+          "conflicts": 93127,
+          "decisions": 381183,
+          "propagations": 354569932
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-en1-null1-pool-output.json",
+        "bytes": 122337,
+        "sha256": "ddb57e4a1d06c2a834940cfc7cd3a1c14dbe0e1846e4cedea03daa48be982507"
+      },
+      "metrics": {
+        "legal_readings": 57061,
+        "fivegram_score": -4.251375852165787,
+        "margin_bits": 4.317874188714925,
+        "absolute_lift_bits": -0.07212575855984227,
+        "absolute_mean_log2": -9.303749552211023
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 513549,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-en1-null1-pool-output.hits",
+            "bytes": 18954266,
+            "sha256": "3ee8010fac72dde8f2003e94120b100a8a110df0e8e69d0bcf594dcfd768f02c"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-en1-null1-pool-output.counts",
+            "bytes": 275,
+            "sha256": "bce32d308977f1d82752569f0ad14bf59c544ed084050497fba4693489c8a5fd"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-en1-null1-pool-input.json",
+          "bytes": 45194,
+          "sha256": "873562dca8f2e92777c9b775b7ac18c7262cce228d6e9e30f2380fb0ecde7c19"
+        },
+        "run": {
+          "label": "dev-en1-null1-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:01:33.212187+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 16.417258208966814,
+          "cpu_seconds": 15.750973999999815
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": true,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 613640,
+          "distinct_texts": 57061
+        },
+        "stock": {
+          "candidates": 57061,
+          "variable_letters": 11,
+          "scored_letters": 11,
+          "best": -4.251375852165787,
+          "median": -11.270207905223598,
+          "q95": -8.569250040880712,
+          "lift": 4.317874188714925,
+          "lead": 0.624895008503259,
+          "ties": 1
+        },
+        "stock_top_sha256": "b195dee25143440e61e740503f321d1e720c568c04fd9fc2ec782780f01840e7",
+        "absolute": {
+          "best_score": -9.303749552211023,
+          "eligible": {
+            "score": -9.303749552211023,
+            "lift": -0.07212575855984227,
+            "bodies": [
+              {
+                "body": 3,
+                "letters": 26,
+                "score": -9.303749552211023,
+                "shuffle_q95": -9.231623793651181,
+                "lift": -0.07212575855984227
+              }
+            ]
+          }
+        }
+      },
+      "packet": {
+        "path": "generated/rung800_1676/packets/dev-en1-null1.json",
+        "bytes": 20903,
+        "sha256": "96a3ba4bdd0d337e42dabf84c6ce03b9dabaa4be7073ece3a9776fedb4e99075"
+      },
+      "recipe": {
+        "weak_body_one_based": 3,
+        "draw": 5,
+        "glyph_multiset": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            26,
+            2
+          ],
+          [
+            28,
+            2
+          ]
+        ],
+        "changed": 23,
+        "crop_sha256": "8c886ee575b04452b3ae5fcd9c0be127128bfa6d73053798e35b9446a655987e",
+        "seed": 1672405
+      },
+      "accepted": false,
+      "reason": "suffix score below the absolute or matched-shuffle floor",
+      "references": [
+        {
+          "candidates": 62946,
+          "variable_letters": 24,
+          "scored_letters": 24,
+          "best": -7.035860849183713,
+          "median": -11.803916237073128,
+          "q95": -10.138493578987127,
+          "lift": 3.102632729803414,
+          "lead": 0.2051454780785571,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": false,
+        "correct": 1002,
+        "certified_differences": 25,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [
+          [
+            3,
+            91
+          ],
+          [
+            3,
+            92
+          ],
+          [
+            3,
+            94
+          ],
+          [
+            3,
+            95
+          ],
+          [
+            3,
+            96
+          ],
+          [
+            3,
+            97
+          ],
+          [
+            3,
+            98
+          ],
+          [
+            3,
+            99
+          ],
+          [
+            3,
+            100
+          ],
+          [
+            3,
+            101
+          ],
+          [
+            3,
+            102
+          ],
+          [
+            3,
+            103
+          ],
+          [
+            3,
+            104
+          ],
+          [
+            3,
+            105
+          ],
+          [
+            3,
+            106
+          ],
+          [
+            3,
+            107
+          ],
+          [
+            3,
+            108
+          ],
+          [
+            3,
+            109
+          ],
+          [
+            3,
+            110
+          ],
+          [
+            3,
+            111
+          ],
+          [
+            3,
+            112
+          ],
+          [
+            3,
+            113
+          ],
+          [
+            3,
+            114
+          ],
+          [
+            3,
+            115
+          ],
+          [
+            3,
+            116
+          ]
+        ],
+        "reading_sha256": "b195dee25143440e61e740503f321d1e720c568c04fd9fc2ec782780f01840e7"
+      }
+    },
+    "fi1-null0": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 87.54778825002722,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-fi1-prefix-input.json",
+          "bytes": 15985,
+          "sha256": "d356ce689e5126cbb4bf3c6085c6f7e795983258f3f5ef170cdd85aa55f65fb9"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-fi1-recovered-prefix.json",
+          "bytes": 15963,
+          "sha256": "db9702e7e81e35a061f01b3a3e8bc8a7592c841767cbfb7392a0d01901155a4e"
+        },
+        "run": {
+          "label": "dev-fi1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:48:48.378131+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 88.06050691695418,
+          "cpu_seconds": 86.59067599999997
+        },
+        "cnf": {
+          "variables": 222676,
+          "clauses": 6835648,
+          "literals": 20103188
+        },
+        "sat": {
+          "restarts": 1363,
+          "conflicts": 12809,
+          "decisions": 153977,
+          "propagations": 44227431
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-fi1-null0-pool-output.json",
+        "bytes": 122278,
+        "sha256": "02fd1e1887a39a1b4a91bbe7b21c2064bdce35bbd2a8628a0150e7cbffc23002"
+      },
+      "metrics": {
+        "legal_readings": 24663,
+        "fivegram_score": -7.226169935890995,
+        "margin_bits": 3.36791104222824,
+        "absolute_lift_bits": 1.376566639125043,
+        "absolute_mean_log2": -8.403117928091799
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 221967,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi1-null0-pool-output.hits",
+            "bytes": 8339308,
+            "sha256": "3c8a6abf6725f4a4efc1252f3d27f39d5ea09c2db09c5699a9b6a02f9283255d"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi1-null0-pool-output.counts",
+            "bytes": 279,
+            "sha256": "8c03cd1bb3669aeb0fdcdd4a94b767a0bfd3051233411da500b6d56067c3cf16"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-fi1-null0-pool-input.json",
+          "bytes": 45162,
+          "sha256": "efb8a87db71279e5e41d54bfacaeae91635d3476728e2e4973f23dfef6b1de77"
+        },
+        "run": {
+          "label": "dev-fi1-null0-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:01:49.677167+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 15.763245499925688,
+          "cpu_seconds": 15.23054900000011
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 47349,
+          "distinct_texts": 24663
+        },
+        "stock": {
+          "candidates": 24663,
+          "variable_letters": 20,
+          "scored_letters": 20,
+          "best": -7.226169935890995,
+          "median": -12.587062609969632,
+          "q95": -10.594080978119235,
+          "lift": 3.36791104222824,
+          "lead": 0.18664210635093426,
+          "ties": 1
+        },
+        "stock_top_sha256": "0f686580cfe5a2d5af2beb2e6d3df077918de4199b37732ef2d502aa651a95c9",
+        "absolute": {
+          "best_score": -8.403117928091799,
+          "eligible": {
+            "score": -8.403117928091799,
+            "lift": 1.376566639125043,
+            "bodies": [
+              {
+                "body": 3,
+                "letters": 26,
+                "score": -8.403117928091799,
+                "shuffle_q95": -9.779684567216842,
+                "lift": 1.376566639125043
+              }
+            ]
+          }
+        }
+      },
+      "packet": {
+        "path": "generated/rung800_1676/packets/dev-fi1-null0.json",
+        "bytes": 20888,
+        "sha256": "2b1ce571069ffcc185c2e645deb61f8f048d08507862773b0e2d7028aafaf35e"
+      },
+      "recipe": {
+        "weak_body_one_based": 3,
+        "draw": 1,
+        "glyph_multiset": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "changed": 25,
+        "crop_sha256": "a9feb32f32eb4cb87d91842850b109e1404db8695b5015a363a1b23daa8444a3",
+        "seed": 1672406
+      },
+      "accepted": false,
+      "reason": "suffix score below the absolute or matched-shuffle floor",
+      "references": [
+        {
+          "candidates": 7033,
+          "variable_letters": 23,
+          "scored_letters": 23,
+          "best": -8.494946060070818,
+          "median": -14.010647731152567,
+          "q95": -11.88417531398754,
+          "lift": 3.3892292539167226,
+          "lead": 0.6566753815762674,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": false,
+        "correct": 1003,
+        "certified_differences": 24,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [
+          [
+            3,
+            92
+          ],
+          [
+            3,
+            93
+          ],
+          [
+            3,
+            94
+          ],
+          [
+            3,
+            95
+          ],
+          [
+            3,
+            96
+          ],
+          [
+            3,
+            97
+          ],
+          [
+            3,
+            98
+          ],
+          [
+            3,
+            99
+          ],
+          [
+            3,
+            100
+          ],
+          [
+            3,
+            101
+          ],
+          [
+            3,
+            102
+          ],
+          [
+            3,
+            103
+          ],
+          [
+            3,
+            104
+          ],
+          [
+            3,
+            105
+          ],
+          [
+            3,
+            106
+          ],
+          [
+            3,
+            107
+          ],
+          [
+            3,
+            108
+          ],
+          [
+            3,
+            109
+          ],
+          [
+            3,
+            110
+          ],
+          [
+            3,
+            111
+          ],
+          [
+            3,
+            113
+          ],
+          [
+            3,
+            114
+          ],
+          [
+            3,
+            115
+          ],
+          [
+            3,
+            116
+          ]
+        ],
+        "reading_sha256": "0f686580cfe5a2d5af2beb2e6d3df077918de4199b37732ef2d502aa651a95c9"
+      }
+    },
+    "fi1-null1": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 87.54778825002722,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 800,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800_1676/tmp/dev-fi1-prefix-input.json",
+          "bytes": 15985,
+          "sha256": "d356ce689e5126cbb4bf3c6085c6f7e795983258f3f5ef170cdd85aa55f65fb9"
+        },
+        "key": {
+          "path": "generated/rung800_1676/keys/dev-fi1-recovered-prefix.json",
+          "bytes": 15963,
+          "sha256": "db9702e7e81e35a061f01b3a3e8bc8a7592c841767cbfb7392a0d01901155a4e"
+        },
+        "run": {
+          "label": "dev-fi1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T07:48:48.378131+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 88.06050691695418,
+          "cpu_seconds": 86.59067599999997
+        },
+        "cnf": {
+          "variables": 222676,
+          "clauses": 6835648,
+          "literals": 20103188
+        },
+        "sat": {
+          "restarts": 1363,
+          "conflicts": 12809,
+          "decisions": 153977,
+          "propagations": 44227431
+        }
+      },
+      "raw": {
+        "path": "generated/rung800_1676/tmp/dev-fi1-null1-pool-output.json",
+        "bytes": 122243,
+        "sha256": "d3823c7bf20eb87b6f3a4b1d1a5a9f21a7966def3b300a2ae6156d141b27fe21"
+      },
+      "metrics": {
+        "legal_readings": 7033,
+        "fivegram_score": -8.494946060070818,
+        "margin_bits": 3.3892292539167226,
+        "absolute_lift_bits": 0.9263007076097942,
+        "absolute_mean_log2": -9.191800794025271
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 63297,
+        "streams": [
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi1-null1-pool-output.hits",
+            "bytes": 2361683,
+            "sha256": "0ad1b9c1ca7749375b9f05e999b0fd3f9621a0377329e108e844cfc76840fd81"
+          },
+          {
+            "path": "generated/rung800_1676/tmp/dev-fi1-null1-pool-output.counts",
+            "bytes": 262,
+            "sha256": "f3178246561e6dcb53dc33a7fdfd0acc9725c24ba1238aaa3fa7f68ad4eea22f"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800_1676/tmp/dev-fi1-null1-pool-input.json",
+          "bytes": 45162,
+          "sha256": "43bb3200e19fb03baaea309f5bbc44fddf5c69b0d6574545a6136f17374aadc0"
+        },
+        "run": {
+          "label": "dev-fi1-null1-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:02:05.492539+00:00",
+          "free_disk_bytes": 172851200000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 12.107718707993627,
+          "cpu_seconds": 11.701793999999836
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 9300,
+          "distinct_texts": 7033
+        },
+        "stock": {
+          "candidates": 7033,
+          "variable_letters": 23,
+          "scored_letters": 23,
+          "best": -8.494946060070818,
+          "median": -14.010647731152567,
+          "q95": -11.88417531398754,
+          "lift": 3.3892292539167226,
+          "lead": 0.6566753815762674,
+          "ties": 1
+        },
+        "stock_top_sha256": "925c8d55538b48bb7d022e27e5489192218102a18bef66e24b2f0276b2974130",
+        "absolute": {
+          "best_score": -9.191800794025271,
+          "eligible": {
+            "score": -9.191800794025271,
+            "lift": 0.9263007076097942,
+            "bodies": [
+              {
+                "body": 3,
+                "letters": 26,
+                "score": -9.191800794025271,
+                "shuffle_q95": -10.118101501635065,
+                "lift": 0.9263007076097942
+              }
+            ]
+          }
+        }
+      },
+      "packet": {
+        "path": "generated/rung800_1676/packets/dev-fi1-null1.json",
+        "bytes": 20888,
+        "sha256": "d8a957552cb2b4544fc9b3cbc4d264738ba9acf0f61a3f148e7a629bdaa056c2"
+      },
+      "recipe": {
+        "weak_body_one_based": 3,
+        "draw": 1,
+        "glyph_multiset": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "changed": 26,
+        "crop_sha256": "a9feb32f32eb4cb87d91842850b109e1404db8695b5015a363a1b23daa8444a3",
+        "seed": 1672407
+      },
+      "accepted": false,
+      "reason": "insufficient matched null evidence",
+      "references": [
+        {
+          "candidates": 24663,
+          "variable_letters": 20,
+          "scored_letters": 20,
+          "best": -7.226169935890995,
+          "median": -12.587062609969632,
+          "q95": -10.594080978119235,
+          "lift": 3.36791104222824,
+          "lead": 0.18664210635093426,
+          "ties": 1
+        }
+      ],
+      "leader_grade": {
+        "qualified": false,
+        "correct": 1002,
+        "certified_differences": 25,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [
+          [
+            3,
+            91
+          ],
+          [
+            3,
+            92
+          ],
+          [
+            3,
+            93
+          ],
+          [
+            3,
+            94
+          ],
+          [
+            3,
+            95
+          ],
+          [
+            3,
+            96
+          ],
+          [
+            3,
+            97
+          ],
+          [
+            3,
+            98
+          ],
+          [
+            3,
+            99
+          ],
+          [
+            3,
+            100
+          ],
+          [
+            3,
+            101
+          ],
+          [
+            3,
+            102
+          ],
+          [
+            3,
+            103
+          ],
+          [
+            3,
+            104
+          ],
+          [
+            3,
+            106
+          ],
+          [
+            3,
+            107
+          ],
+          [
+            3,
+            108
+          ],
+          [
+            3,
+            109
+          ],
+          [
+            3,
+            110
+          ],
+          [
+            3,
+            111
+          ],
+          [
+            3,
+            112
+          ],
+          [
+            3,
+            113
+          ],
+          [
+            3,
+            114
+          ],
+          [
+            3,
+            115
+          ],
+          [
+            3,
+            116
+          ]
+        ],
+        "reading_sha256": "925c8d55538b48bb7d022e27e5489192218102a18bef66e24b2f0276b2974130"
+      }
+    }
+  },
+  "unrun_queries": []
+}
