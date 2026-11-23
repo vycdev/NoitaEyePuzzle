@@ -1,0 +1,142 @@
+{
+  "acceptance": "Check entire supplied prefix then step 1606 forward, decode, and reverse replay. Opened plants must score at least 1007/1027 with legal equivalence. Sealed English plants require 1027/1027; score first replay on each shuffle with frozen 1668 C1. Stock caps leave shuffles unresolved.",
+  "arms": {
+    "P": {
+      "order": [
+        8,
+        6,
+        4
+      ],
+      "per_try_cap": 120
+    },
+    "R": {
+      "cap": 1920,
+      "radius": 6
+    }
+  },
+  "case_cap": 2400,
+  "fit_scope": "Synthetic packets only",
+  "opened_case_caps": {
+    "en29": 600,
+    "fi0-960": 840,
+    "pilot-en-960": 2400,
+    "pilot-en-random": 540
+  },
+  "order": "P in 8/6/4 order until first replay, then independently R; accept the first arm replay",
+  "random_seed": 1686001,
+  "scripts": [
+    {
+      "bytes": 4467,
+      "path": "scripts/ss1686_checks.py",
+      "sha256": "537517d9d4a039a86a924c02f1872272a50d250f20871693cdb3b94f05e8542d"
+    },
+    {
+      "bytes": 4410,
+      "path": "scripts/ss1686_moves.py",
+      "sha256": "7c6a7709a34dfa725201a713bfc47e68fe1dc71cd06c1e410b4d5d848fe607ba"
+    },
+    {
+      "bytes": 3883,
+      "path": "scripts/ss1686_round.cpp",
+      "sha256": "d8fbb83f1b7799a5f0c566801bc7761440519bd9b4c40f63cba232702c87f280"
+    },
+    {
+      "bytes": 26380,
+      "path": "scripts/ss1686_run.py",
+      "sha256": "0b6a1b47de0ad6aac9047c9c4c7824a7d72cae85f99b428df264b74868bee5c1"
+    },
+    {
+      "bytes": 9757,
+      "path": "scripts/ss1686_worker.py",
+      "sha256": "2839740f54f4858eb749719785a08842f4922ecc2676ccc183f1b02074f79d78"
+    },
+    {
+      "bytes": 5091,
+      "path": "scripts/rx1254_soft.py",
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "bytes": 4388,
+      "path": "scripts/nh1266_soft.py",
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "bytes": 11061,
+      "path": "scripts/tq1283_search.cpp",
+      "sha256": "8fd09d62e49d4934210e5d363d8876055b9b4b498285114e49ee756fe15b7925"
+    },
+    {
+      "bytes": 7813,
+      "path": "scripts/sn1674_replay.py",
+      "sha256": "034b6d9f60c43b494ccd1a0081ab59c911d54e0478d25a2738a725e3ae265fcf"
+    },
+    {
+      "bytes": 5435,
+      "path": "scripts/sn1674_worker.py",
+      "sha256": "0b7726ccfc5a087650fa0c4658c923d86bd3e14388a35f877f1366682da5ffbc"
+    },
+    {
+      "bytes": 11967,
+      "path": "scripts/sp1665_search.py",
+      "sha256": "443de40d725a80793415e8890605a77b3defd72e6f03f7a869305a4a27358acf"
+    },
+    {
+      "bytes": 11466,
+      "path": "scripts/cw1656_worker.py",
+      "sha256": "919542883de4ab9ee80f2cea7b840330e82d0bc5096271ebb150699b0bc6a0c9"
+    },
+    {
+      "bytes": 11573,
+      "path": "scripts/hp1668_run.py",
+      "sha256": "d6f38de586a2d00e2dee42c4b8483834d8d6be2b89a8dbc1a35259feb12ec833"
+    },
+    {
+      "bytes": 7157,
+      "path": "scripts/nj1606_common.py",
+      "sha256": "3d12d4df07fcf093220386766522d01eb655564098df9e38686d858ebbd3a2cc"
+    }
+  ],
+  "smoother": {
+    "max_iterations": 480,
+    "method": "Unchanged 1266 forward/backward sweep and 1283 native menu",
+    "rank_top": 8,
+    "restart_seeds": [
+      1283,
+      1284,
+      1285
+    ],
+    "seconds": 120,
+    "seed": 1283
+  },
+  "sources": {
+    "bridge": {
+      "bytes": 34240,
+      "path": "generated/smoothseed37_1686/assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    "freeze": {
+      "bytes": 8840,
+      "path": "results/split43_1665_20261123/FREEZE.json",
+      "sha256": "99cbc52eb3e4b6369dd7da2c0c5467bbfe502cd9da02826dade06d10f052590a"
+    },
+    "native": {
+      "bytes": 97296,
+      "path": "generated/smoothseed37_1686/assets/native_round",
+      "sha256": "8efa37990d3b51f54127e710ae732188da025246735b26a1b840c25f41700ea6"
+    },
+    "native_sat": {
+      "bytes": 5172976,
+      "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+      "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+    },
+    "origin": {
+      "bytes": 30732,
+      "path": "results/sealed37_1668_20261123/PACKETS.json",
+      "sha256": "28613259c6364f115a6a004d34b8934dbaeaa63c50a78fc5f009a1ec75a9d698"
+    }
+  },
+  "stage2_gate": "pilot-en and FI0 qualify; random pilot has no replay with both arms finished",
+  "status": "FROZEN_BEFORE_SEARCH",
+  "stock_cap": 1800,
+  "utc": "2026-11-23T10:41:07.582+00:00"
+}
