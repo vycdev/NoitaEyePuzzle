@@ -1,0 +1,1123 @@
+{
+  "utc": "2026-11-23T03:35:31.010033+00:00",
+  "elapsed_awake_seconds": 2507.9983117920347,
+  "remaining_awake_seconds": 8292.001688207965,
+  "status": "PASS",
+  "exactness": {
+    "tiny": {
+      "utc": "2026-11-23T03:00:01.261957+00:00",
+      "elapsed_awake_seconds": 378.2609825419495,
+      "remaining_awake_seconds": 10421.73901745805,
+      "status": "PASS",
+      "launched": true,
+      "reaped": true,
+      "script": "cr1657_checks.py",
+      "exit": 0,
+      "started_utc": "2026-11-23T02:59:56.527734+00:00",
+      "deadline_awake": 925799.857734916,
+      "awake_seconds": 4.732157625025138,
+      "cpu_seconds": 4.3244869999999995,
+      "free_disk_bytes": 132710400000,
+      "peak_rss_bytes": 66125824,
+      "output": {
+        "path": "generated/cuberesume31_1657/outputs/tiny.json",
+        "bytes": 1696,
+        "sha256": "671b65a4a860547cb2f2d913cc703a456877942eb4e66b1715d6ec3514390ce9"
+      }
+    },
+    "tiny_cases": {
+      "nine_shared_openings": {
+        "legal_keys": 13824,
+        "projected_keys": 2,
+        "pre_interrupt": 1,
+        "resumed": 1,
+        "open_cubes": 1,
+        "roots": {
+          "refuted": 6,
+          "solved": 1,
+          "open": 1
+        },
+        "depths": {
+          "0": {
+            "refuted": 6,
+            "solved": 1,
+            "open": 1,
+            "resplit": 0
+          }
+        }
+      },
+      "late_contradiction": {
+        "legal_keys": 13824,
+        "projected_keys": 0,
+        "pre_interrupt": 0,
+        "resumed": 0,
+        "open_cubes": 1,
+        "roots": {
+          "refuted": 0,
+          "solved": 0,
+          "open": 1
+        },
+        "depths": {
+          "0": {
+            "refuted": 0,
+            "solved": 0,
+            "open": 1,
+            "resplit": 0
+          }
+        }
+      },
+      "width_bound": {
+        "legal_keys": 9120,
+        "projected_keys": 30,
+        "pre_interrupt": 4,
+        "resumed": 26,
+        "open_cubes": 7,
+        "roots": {
+          "refuted": 1,
+          "solved": 1,
+          "open": 6
+        },
+        "depths": {
+          "0": {
+            "refuted": 1,
+            "solved": 1,
+            "open": 5,
+            "resplit": 1
+          },
+          "1": {
+            "refuted": 0,
+            "solved": 0,
+            "open": 2,
+            "resplit": 0
+          }
+        }
+      },
+      "reindexed_paths": {
+        "legal_keys": 216,
+        "projected_keys": 2,
+        "pre_interrupt": 1,
+        "resumed": 1,
+        "open_cubes": 1,
+        "roots": {
+          "refuted": 2,
+          "solved": 1,
+          "open": 1
+        },
+        "depths": {
+          "0": {
+            "refuted": 2,
+            "solved": 1,
+            "open": 1,
+            "resplit": 0
+          }
+        }
+      }
+    },
+    "reconstruct": {
+      "utc": "2026-11-23T03:32:19.141545+00:00",
+      "elapsed_awake_seconds": 2316.1284154580208,
+      "remaining_awake_seconds": 8483.87158454198,
+      "status": "PASS",
+      "launched": true,
+      "reaped": true,
+      "script": "cr1657_checks.py",
+      "exit": 0,
+      "started_utc": "2026-11-23T03:00:01.265090+00:00",
+      "deadline_awake": 928014.59479025,
+      "awake_seconds": 1937.8426552499877,
+      "cpu_seconds": 1839.443126,
+      "free_disk_bytes": 132710400000,
+      "peak_rss_bytes": 2658320384,
+      "output": {
+        "path": "generated/cuberesume31_1657/outputs/reconstruct.json",
+        "bytes": 899113,
+        "sha256": "d4e225452c50102ff8758145c0da24d6cf43b11ae6b02f58d2a7384cff18b6b7"
+      }
+    },
+    "assignment_audit": {
+      "rounds": 21,
+      "cnf_matches": true,
+      "sat_stats_match": true,
+      "root": {
+        "refuted": 1017,
+        "solved": 0,
+        "open": 7
+      },
+      "depth_counts": {
+        "0": {
+          "refuted": 1017,
+          "solved": 0,
+          "open": 0,
+          "resplit": 7
+        },
+        "1": {
+          "refuted": 7045,
+          "solved": 0,
+          "open": 123,
+          "resplit": 0
+        }
+      },
+      "awake_seconds": 1934.7903484579874
+    },
+    "spot": {
+      "utc": "2026-11-23T03:32:22.003213+00:00",
+      "elapsed_awake_seconds": 2318.9923777499935,
+      "remaining_awake_seconds": 8481.007622250007,
+      "status": "ERROR",
+      "launched": true,
+      "reaped": true,
+      "script": "cr1657_checks.py",
+      "exit": 1,
+      "started_utc": "2026-11-23T03:32:19.145536+00:00",
+      "deadline_awake": 928532.464668125,
+      "awake_seconds": 2.8565522079588845,
+      "cpu_seconds": 2.665552,
+      "free_disk_bytes": 174489600000,
+      "peak_rss_bytes": 64536576,
+      "output": null
+    },
+    "spot_retry": {
+      "utc": "2026-11-23T03:35:31.006545+00:00",
+      "elapsed_awake_seconds": 2507.994944832986,
+      "remaining_awake_seconds": 8292.005055167014,
+      "status": "PASS",
+      "launched": true,
+      "reaped": true,
+      "script": "cr1657_probe_retry.py",
+      "exit": 0,
+      "started_utc": "2026-11-23T03:34:03.761973+00:00",
+      "deadline_awake": 928637.08112725,
+      "awake_seconds": 87.24148529104423,
+      "cpu_seconds": 84.920608,
+      "free_disk_bytes": 174489600000,
+      "peak_rss_bytes": 734412800,
+      "output": {
+        "path": "generated/cuberesume31_1657/outputs/spot_verified.json",
+        "bytes": 15187,
+        "sha256": "3e8251c2b9f1bab4fe200b04d03707cabf9822b91ff891feebfbbc7b4c4aaa35"
+      }
+    },
+    "independent_probes": {
+      "status": "PASS",
+      "probes": [
+        {
+          "group": 0,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            -59560
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.1606467911042273
+        },
+        {
+          "group": 0,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            59560
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0017896670615300536
+        },
+        {
+          "group": 0,
+          "path": [
+            4473,
+            2658,
+            -59684
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0014071660116314888
+        },
+        {
+          "group": 0,
+          "path": [
+            4473,
+            -2658
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0026769579853862524
+        },
+        {
+          "group": 0,
+          "path": [
+            -4473,
+            2658
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0005096669774502516
+        },
+        {
+          "group": 0,
+          "path": [
+            -4473,
+            -2658,
+            59684
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0010482079815119505
+        },
+        {
+          "group": 0,
+          "path": [
+            -4473,
+            -2658,
+            -59684,
+            80003,
+            59560,
+            -3419,
+            -59142
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.009628291940316558
+        },
+        {
+          "group": 0,
+          "path": [
+            -4473,
+            -2658,
+            -59684,
+            80003,
+            -59560
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0008886250434443355
+        },
+        {
+          "group": 0,
+          "path": [
+            -4473,
+            -2658,
+            -59684,
+            -80003,
+            59560
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0005191250238567591
+        },
+        {
+          "group": 0,
+          "path": [
+            -4473,
+            -2658,
+            -59684,
+            -80003,
+            -59560,
+            -3419,
+            -59142
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0017105829901993275
+        },
+        {
+          "group": 1,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            3357,
+            78901,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.024221125058829784
+        },
+        {
+          "group": 2,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            27814,
+            26698,
+            2675,
+            57910,
+            26760,
+            -27380,
+            3357,
+            3543,
+            78901,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0044825420482084155
+        },
+        {
+          "group": 2,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            27814,
+            26698,
+            2675,
+            57910,
+            -26760,
+            27380,
+            -3357,
+            3543,
+            -78901,
+            58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0036683750804513693
+        },
+        {
+          "group": 2,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            27814,
+            26698,
+            -2675,
+            -57910,
+            26760,
+            27380,
+            -3357,
+            -3543,
+            -78901,
+            58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0026182079454883933
+        },
+        {
+          "group": 2,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            27814,
+            26698,
+            -2675,
+            -57910,
+            -26760,
+            27380,
+            3357,
+            -3543,
+            -78901,
+            58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.002458958071656525
+        },
+        {
+          "group": 2,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            27814,
+            -26698,
+            2675,
+            57910,
+            26760,
+            27380,
+            -3357,
+            -3543,
+            -78901,
+            58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0038626249879598618
+        },
+        {
+          "group": 2,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            27814,
+            -26698,
+            -2675,
+            -57910,
+            26760,
+            -27380
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.005481958971358836
+        },
+        {
+          "group": 3,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            -59142,
+            -26536,
+            26042,
+            27814,
+            57910,
+            -2675,
+            -3233,
+            3357,
+            78901,
+            58592,
+            -26698
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.594262333936058
+        },
+        {
+          "group": 3,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            -59142,
+            -26536,
+            26042,
+            27814,
+            -57910,
+            -2675,
+            3233,
+            3357,
+            -78901,
+            -58592,
+            26698,
+            -59250
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.004324666108004749
+        },
+        {
+          "group": 4,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            -59142,
+            -26536,
+            -26042,
+            27814,
+            26698,
+            57910,
+            26760,
+            -2675
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.003061374998651445
+        },
+        {
+          "group": 4,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            -59142,
+            -26536,
+            -26042,
+            27814,
+            26698,
+            -57910,
+            -26760,
+            -2675,
+            27380,
+            3357,
+            3543,
+            -78901,
+            -59250
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0038940419908612967
+        },
+        {
+          "group": 4,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            -59142,
+            -26536,
+            -26042,
+            27814,
+            -26698,
+            -57910,
+            26760,
+            -2675,
+            -27380
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0033237499883398414
+        },
+        {
+          "group": 5,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            -3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            3357,
+            3543,
+            -78901,
+            79583,
+            58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.04007516603451222
+        },
+        {
+          "group": 5,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            -3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            -3357,
+            -3543,
+            78901,
+            79583,
+            -58592,
+            -26698,
+            -80049,
+            -59250
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.007629083003848791
+        },
+        {
+          "group": 5,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            -3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            -3357,
+            -3543,
+            -78901,
+            79583,
+            -58592,
+            -26698,
+            80049,
+            59250
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0707593330880627
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            2675,
+            57910,
+            79583,
+            -80049,
+            -78281,
+            -3543,
+            3357,
+            59250,
+            -26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.010264875018037856
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            2675,
+            57910,
+            -79583,
+            80049,
+            -78281,
+            3543,
+            -3357,
+            -59250,
+            26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0047456660540774465
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            2675,
+            57910,
+            -79583,
+            -80049,
+            78281,
+            3543,
+            3357,
+            -59250,
+            26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.004871790995821357
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            2675,
+            57910,
+            -79583,
+            -80049,
+            78281,
+            -3543,
+            -3357,
+            -59250,
+            -26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.00563374999910593
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            79583,
+            80049,
+            -78281,
+            3543,
+            3357,
+            -59250,
+            -26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.012124292086809874
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            79583,
+            -80049,
+            78281,
+            -3543,
+            3357,
+            -59250,
+            -26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0072131670312955976
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            79583,
+            -80049,
+            -78281,
+            -3543,
+            3357,
+            -59250,
+            26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0028473749989643693
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            -79583,
+            80049,
+            -78281,
+            3543,
+            -3357,
+            -59250,
+            26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.004925417015329003
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            -79583,
+            -80049,
+            78281,
+            3543,
+            3357,
+            -59250,
+            -26698,
+            -58592
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.006109125097282231
+        },
+        {
+          "group": 6,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            -2675,
+            -57910,
+            -79583,
+            -80049,
+            -78281
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.003965749987401068
+        },
+        {
+          "group": 7,
+          "path": [
+            4473,
+            2658,
+            59684,
+            -80003,
+            -59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            27814,
+            -26698,
+            2675,
+            57910,
+            26760,
+            -26290
+          ],
+          "method": "propagation",
+          "status": "UNSAT",
+          "awake_seconds": 0.0046016250271350145
+        },
+        {
+          "group": 0,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            -3419,
+            -59142,
+            -26536,
+            -26042,
+            27814
+          ],
+          "method": "conflicts",
+          "round": 5,
+          "budget": 2048,
+          "status": "UNSAT",
+          "awake_seconds": 10.47623700008262
+        },
+        {
+          "group": 0,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            -27814
+          ],
+          "method": "conflicts",
+          "round": 6,
+          "budget": 2048,
+          "status": "UNSAT",
+          "awake_seconds": 2.3172486249823123
+        },
+        {
+          "group": 1,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            26042,
+            27814,
+            2675,
+            57910,
+            -3357,
+            78901,
+            58592,
+            3543,
+            -26698,
+            -79583,
+            80049,
+            59250
+          ],
+          "method": "conflicts",
+          "round": 21,
+          "budget": 2048,
+          "status": "TIMEOUT",
+          "awake_seconds": 20.11044566705823
+        },
+        {
+          "group": 2,
+          "path": [
+            4473,
+            2658,
+            59684,
+            80003,
+            59560,
+            3419,
+            59142,
+            -26536,
+            -26042,
+            27814,
+            26698,
+            2675,
+            57910,
+            26760,
+            -27380,
+            -3357,
+            3543,
+            -78901,
+            -58592,
+            79583
+          ],
+          "method": "conflicts",
+          "round": 21,
+          "budget": 2048,
+          "status": "TIMEOUT",
+          "awake_seconds": 20.042249249992892
+        }
+      ],
+      "outcomes": {
+        "UNSAT": 38,
+        "TIMEOUT": 2
+      }
+    }
+  },
+  "dispatch_awake_seconds": 2032.672850374016,
+  "quota_amendment": {
+    "path": "results/cuberesume31_1657_20261123/SPOT_QUOTA_AMENDMENT.json",
+    "bytes": 1322,
+    "sha256": "530f24303b52b926ec8795b04bcb3bb2ef000cb108043597976c71d52a62c2af"
+  }
+}

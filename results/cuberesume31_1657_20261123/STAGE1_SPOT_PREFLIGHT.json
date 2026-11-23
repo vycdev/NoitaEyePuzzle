@@ -1,0 +1,183 @@
+{
+  "utc": "2026-11-23T03:32:22.007889+00:00",
+  "elapsed_awake_seconds": 2318.997320250026,
+  "remaining_awake_seconds": 8481.002679749974,
+  "status": "STOPPED",
+  "failed_at": "spot",
+  "runs": {
+    "tiny": {
+      "utc": "2026-11-23T03:00:01.261957+00:00",
+      "elapsed_awake_seconds": 378.2609825419495,
+      "remaining_awake_seconds": 10421.73901745805,
+      "status": "PASS",
+      "launched": true,
+      "reaped": true,
+      "script": "cr1657_checks.py",
+      "exit": 0,
+      "started_utc": "2026-11-23T02:59:56.527734+00:00",
+      "deadline_awake": 925799.857734916,
+      "awake_seconds": 4.732157625025138,
+      "cpu_seconds": 4.3244869999999995,
+      "free_disk_bytes": 132710400000,
+      "peak_rss_bytes": 66125824,
+      "output": {
+        "path": "generated/cuberesume31_1657/outputs/tiny.json",
+        "bytes": 1696,
+        "sha256": "671b65a4a860547cb2f2d913cc703a456877942eb4e66b1715d6ec3514390ce9"
+      }
+    },
+    "tiny_cases": {
+      "nine_shared_openings": {
+        "legal_keys": 13824,
+        "projected_keys": 2,
+        "pre_interrupt": 1,
+        "resumed": 1,
+        "open_cubes": 1,
+        "roots": {
+          "refuted": 6,
+          "solved": 1,
+          "open": 1
+        },
+        "depths": {
+          "0": {
+            "refuted": 6,
+            "solved": 1,
+            "open": 1,
+            "resplit": 0
+          }
+        }
+      },
+      "late_contradiction": {
+        "legal_keys": 13824,
+        "projected_keys": 0,
+        "pre_interrupt": 0,
+        "resumed": 0,
+        "open_cubes": 1,
+        "roots": {
+          "refuted": 0,
+          "solved": 0,
+          "open": 1
+        },
+        "depths": {
+          "0": {
+            "refuted": 0,
+            "solved": 0,
+            "open": 1,
+            "resplit": 0
+          }
+        }
+      },
+      "width_bound": {
+        "legal_keys": 9120,
+        "projected_keys": 30,
+        "pre_interrupt": 4,
+        "resumed": 26,
+        "open_cubes": 7,
+        "roots": {
+          "refuted": 1,
+          "solved": 1,
+          "open": 6
+        },
+        "depths": {
+          "0": {
+            "refuted": 1,
+            "solved": 1,
+            "open": 5,
+            "resplit": 1
+          },
+          "1": {
+            "refuted": 0,
+            "solved": 0,
+            "open": 2,
+            "resplit": 0
+          }
+        }
+      },
+      "reindexed_paths": {
+        "legal_keys": 216,
+        "projected_keys": 2,
+        "pre_interrupt": 1,
+        "resumed": 1,
+        "open_cubes": 1,
+        "roots": {
+          "refuted": 2,
+          "solved": 1,
+          "open": 1
+        },
+        "depths": {
+          "0": {
+            "refuted": 2,
+            "solved": 1,
+            "open": 1,
+            "resplit": 0
+          }
+        }
+      }
+    },
+    "reconstruct": {
+      "utc": "2026-11-23T03:32:19.141545+00:00",
+      "elapsed_awake_seconds": 2316.1284154580208,
+      "remaining_awake_seconds": 8483.87158454198,
+      "status": "PASS",
+      "launched": true,
+      "reaped": true,
+      "script": "cr1657_checks.py",
+      "exit": 0,
+      "started_utc": "2026-11-23T03:00:01.265090+00:00",
+      "deadline_awake": 928014.59479025,
+      "awake_seconds": 1937.8426552499877,
+      "cpu_seconds": 1839.443126,
+      "free_disk_bytes": 132710400000,
+      "peak_rss_bytes": 2658320384,
+      "output": {
+        "path": "generated/cuberesume31_1657/outputs/reconstruct.json",
+        "bytes": 899113,
+        "sha256": "d4e225452c50102ff8758145c0da24d6cf43b11ae6b02f58d2a7384cff18b6b7"
+      }
+    },
+    "assignment_audit": {
+      "rounds": 21,
+      "cnf_matches": true,
+      "sat_stats_match": true,
+      "root": {
+        "refuted": 1017,
+        "solved": 0,
+        "open": 7
+      },
+      "depth_counts": {
+        "0": {
+          "refuted": 1017,
+          "solved": 0,
+          "open": 0,
+          "resplit": 7
+        },
+        "1": {
+          "refuted": 7045,
+          "solved": 0,
+          "open": 123,
+          "resplit": 0
+        }
+      },
+      "awake_seconds": 1934.7903484579874
+    },
+    "spot": {
+      "utc": "2026-11-23T03:32:22.003213+00:00",
+      "elapsed_awake_seconds": 2318.9923777499935,
+      "remaining_awake_seconds": 8481.007622250007,
+      "status": "ERROR",
+      "launched": true,
+      "reaped": true,
+      "script": "cr1657_checks.py",
+      "exit": 1,
+      "started_utc": "2026-11-23T03:32:19.145536+00:00",
+      "deadline_awake": 928532.464668125,
+      "awake_seconds": 2.8565522079588845,
+      "cpu_seconds": 2.665552,
+      "free_disk_bytes": 174489600000,
+      "peak_rss_bytes": 64536576,
+      "output": null
+    }
+  },
+  "partial": {},
+  "dispatch_awake_seconds": 1945.4313650829718
+}

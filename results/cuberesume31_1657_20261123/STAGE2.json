@@ -1,0 +1,153 @@
+{
+  "utc": "2026-11-23T04:05:36.612112+00:00",
+  "elapsed_awake_seconds": 4313.594081541989,
+  "remaining_awake_seconds": 6486.405918458011,
+  "status": "TIME_CAP",
+  "nominal_cap_awake_seconds": 2400,
+  "effective_cap_awake_seconds": 1805.327149625984,
+  "awake_seconds": 1805.5652155409334,
+  "prefix": {
+    "root": {
+      "refuted": 1017,
+      "solved": 0,
+      "open": 7
+    },
+    "partition_depths": {
+      "0": {
+        "leaves": 1024,
+        "refuted": 1017,
+        "solved": 0,
+        "open": 0,
+        "resplit": 7,
+        "refuted_prefixes": 115
+      },
+      "1": {
+        "leaves": 7168,
+        "refuted": 7105,
+        "solved": 0,
+        "open": 63,
+        "resplit": 0,
+        "refuted_prefixes": 1980
+      }
+    },
+    "sat": {
+      "restarts": 49523,
+      "conflicts": 844957,
+      "decisions": 2612206,
+      "propagations": 2657133216
+    },
+    "verified_at_awake": null,
+    "elapsed_seconds": 1793.0702284579165,
+    "status": "RUNNING",
+    "projection": {
+      "open_depths": {
+        "0": 0,
+        "1": 63
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "depth": 1,
+          "tried": 123,
+          "conflict_budget": 8,
+          "refuted": 0,
+          "refuted_share": 0.0
+        },
+        {
+          "round": 2,
+          "depth": 1,
+          "tried": 123,
+          "conflict_budget": 32,
+          "refuted": 0,
+          "refuted_share": 0.0
+        },
+        {
+          "round": 3,
+          "depth": 1,
+          "tried": 123,
+          "conflict_budget": 128,
+          "refuted": 0,
+          "refuted_share": 0.0
+        },
+        {
+          "round": 4,
+          "depth": 1,
+          "tried": 123,
+          "conflict_budget": 512,
+          "refuted": 0,
+          "refuted_share": 0.0
+        },
+        {
+          "round": 5,
+          "depth": 1,
+          "tried": 123,
+          "conflict_budget": 2048,
+          "refuted": 27,
+          "refuted_share": 0.21951219512195122
+        },
+        {
+          "round": 6,
+          "depth": 1,
+          "tried": 96,
+          "conflict_budget": 2048,
+          "refuted": 14,
+          "refuted_share": 0.14583333333333334
+        },
+        {
+          "round": 7,
+          "depth": 1,
+          "tried": 82,
+          "conflict_budget": 2048,
+          "refuted": 8,
+          "refuted_share": 0.0975609756097561
+        },
+        {
+          "round": 8,
+          "depth": 1,
+          "tried": 74,
+          "conflict_budget": 2048,
+          "refuted": 10,
+          "refuted_share": 0.13513513513513514
+        },
+        {
+          "round": 9,
+          "depth": 1,
+          "tried": 12,
+          "conflict_budget": 2048,
+          "refuted": 1,
+          "refuted_share": 0.08333333333333333
+        }
+      ],
+      "net_open_leaf_reduction": 60,
+      "snapshot_awake_seconds": 1793.0702284579165,
+      "projected_remaining_awake_seconds": 1882.7237398808124,
+      "projection_rule": "Constant observed net open-leaf reduction per awake second. No finite estimate when re-splitting offsets closures. Search costs and witness discovery may depart from this rate."
+    }
+  },
+  "ending": {},
+  "answer_opened": false,
+  "prefix_worker": {
+    "utc": "2026-11-23T04:05:36.560044+00:00",
+    "elapsed_awake_seconds": 4313.541416125023,
+    "remaining_awake_seconds": 6486.458583874977,
+    "status": "TIME_CAP",
+    "launched": true,
+    "reaped": true,
+    "script": "cr1657_worker.py",
+    "exit": -9,
+    "started_utc": "2026-11-23T03:35:31.039798+00:00",
+    "deadline_awake": 929649.685471751,
+    "awake_seconds": 1805.4835094159935,
+    "cpu_seconds": 1761.146288,
+    "free_disk_bytes": 174489600000,
+    "peak_rss_bytes": 4039344128,
+    "output": {
+      "path": "generated/cuberesume31_1657/outputs/fi_prefix.json",
+      "bytes": 895994,
+      "sha256": "8fcd4ec7608032228799f9598b46892464e2afd79636906b83df6c832b50afda"
+    }
+  },
+  "grade": null,
+  "dispatch_awake_seconds": 3838.1563597900094,
+  "gate_credit": 0
+}

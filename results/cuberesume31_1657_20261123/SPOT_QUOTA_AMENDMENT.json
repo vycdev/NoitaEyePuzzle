@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-23T03:34:03.756980+00:00",
+  "elapsed_awake_seconds": 2420.7459685420617,
+  "remaining_awake_seconds": 8379.254031457938,
+  "status": "FROZEN",
+  "prior": {
+    "path": "results/cuberesume31_1657_20261123/STAGE1_SPOT_PREFLIGHT.json",
+    "bytes": 4712,
+    "sha256": "52b90d1314c79f845c34c99e45bd93d42d1a250ca678911f67b3cb17adb18a65"
+  },
+  "original_freeze": {
+    "path": "results/cuberesume31_1657_20261123/FREEZE.json",
+    "bytes": 39672,
+    "sha256": "0ca8afef7d420afb5cf1c57ad418d4e9a506009c25c4011421902b343e0528d4"
+  },
+  "explanation": "The first sampling preflight found ten distinct root propagation prefixes. No Glucose instance was built and no spot checks ran. Assign the eight excess probes to sub-cubes, retaining 40 cases and the original per-case cap and stop rule.",
+  "quotas": [
+    {
+      "depth": 0,
+      "method": "propagation",
+      "count": 10
+    },
+    {
+      "depth": 1,
+      "method": "propagation",
+      "count": 26
+    },
+    {
+      "depth": 0,
+      "method": "conflicts",
+      "count": 2
+    },
+    {
+      "depth": 1,
+      "method": "conflicts",
+      "count": 2
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/cr1657_probe_retry.py",
+      "bytes": 3171,
+      "sha256": "fea2dc8f77fa26ea441262ad44fcbd4858a1c92bbb71b66f3f101e06fd14147b"
+    }
+  ]
+}

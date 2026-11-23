@@ -1,0 +1,72 @@
+{
+  "utc": "2026-11-23T04:30:39.700658+00:00",
+  "elapsed_awake_seconds": 5816.675983582973,
+  "remaining_awake_seconds": 4983.324016417027,
+  "status": "UNRESOLVED",
+  "result": {
+    "status": "RUNNING",
+    "seed_legal": false,
+    "first_seconds": null,
+    "endings_found": 0,
+    "exhausted": false,
+    "rule": "abstain",
+    "worker": {
+      "utc": "2026-11-23T04:30:39.695734+00:00",
+      "elapsed_awake_seconds": 5816.6704436249565,
+      "remaining_awake_seconds": 4983.3295563750435,
+      "status": "TIME_CAP",
+      "launched": true,
+      "reaped": true,
+      "script": "cr1657_ending.py",
+      "exit": -9,
+      "started_utc": "2026-11-23T04:05:39.603751+00:00",
+      "deadline_awake": 931152.904393,
+      "awake_seconds": 1500.0807256670669,
+      "cpu_seconds": 1443.301001,
+      "free_disk_bytes": 174899200000,
+      "peak_rss_bytes": 4020060160,
+      "output": {
+        "path": "generated/cuberesume31_1657/outputs/en_shuffle.json",
+        "bytes": 225,
+        "sha256": "1262059a56d37624add1101d9d801b7e3c176306721bf6f592913dcff01576d8"
+      }
+    },
+    "metrics": {
+      "initial_cnf": {
+        "variables": 271623,
+        "clauses": 7468810,
+        "literals": 21943377
+      },
+      "solve_calls": 2996,
+      "maximum_refined_transition_depth": 0,
+      "refinement_rounds": 0,
+      "model_returns": 0,
+      "unsat_returns": 0,
+      "deferred_returns": 2996,
+      "initial_deferred_edges": 164,
+      "sat": {
+        "restarts": 58433,
+        "conflicts": 723016,
+        "decisions": 2721942,
+        "propagations": 2487658408
+      },
+      "remaining_deferred_edges": 164,
+      "current_cnf": {
+        "variables": 271623,
+        "clauses": 7468810,
+        "literals": 21943377
+      },
+      "awake_seconds": 1494.3409529159544
+    },
+    "metrics_pin": {
+      "path": "generated/cuberesume31_1657/outputs/en_shuffle_metrics.json",
+      "bytes": 589,
+      "sha256": "1374ab0368bdadc04d56523634e755566a626700a387c9a8fbccea5fba8e4b7f"
+    },
+    "crop_certificate": {
+      "path": "generated/cube1654/outputs/en31_prefix.json",
+      "bytes": 61361,
+      "sha256": "8f5b933eb6f72119f6631a2de9000227092bd4ec726c1e4178849cb84ea6e4ce"
+    }
+  }
+}
