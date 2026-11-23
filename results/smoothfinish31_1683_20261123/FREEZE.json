@@ -1,0 +1,386 @@
+{
+  "utc": "2026-11-23T09:39:47.884993+00:00",
+  "elapsed_awake_seconds": 436.7838127090363,
+  "remaining_awake_seconds": 12163.216187290964,
+  "status": "FROZEN",
+  "radius": 6,
+  "caps_awake_seconds": {
+    "setup": 1800,
+    "build": 180,
+    "exactness": 240,
+    "pilot": 2700,
+    "proposal": 125,
+    "finish": 240,
+    "english": 900,
+    "finnish": 2700,
+    "shuffle": 1800
+  },
+  "crops": [
+    86,
+    89,
+    103,
+    88,
+    119,
+    108,
+    103,
+    104,
+    99
+  ],
+  "resource_limits": {
+    "child_memory_bytes": 6442450944,
+    "min_free_disk_bytes": 6442450944,
+    "max_children": 1,
+    "numerical_threads": 1
+  },
+  "proposal": {
+    "seed": 1283,
+    "max_iterations": 480,
+    "smoother_cap": 120,
+    "cap_includes_rounding": 125,
+    "loss": "minimum 1266 forward surrogate loss",
+    "projection": "Maximize summed log marginal weight over all W4 permutations with 0, 2, 3 or 4 displaced sites, independently for every letter. Ties follow support size, positions, then derangement order. Match names by Hungarian assignment.",
+    "masks": "Use only exact reset and adjacent-glyph arc facts from the stock opening root, plus explicit known names and moves if any. No implicit L1249 row-zero or reader restriction.",
+    "archive": {
+      "matches": 706,
+      "supplied": 766,
+      "correct_rows": 25,
+      "rows": 27,
+      "annealer_selected_at_seconds": 0.054215625,
+      "input_pins": [
+        {
+          "path": "generated/tq1283/v2/inputs/p29_en_known75.json",
+          "bytes": 20974,
+          "sha256": "9f771d764cb0c046726f2efa1bdb70472e299a685fbdeb3e8af8b0c28d8daa2d"
+        },
+        {
+          "path": "generated/tq1283/v2/outputs/p29_en_known75.warm",
+          "bytes": 2184,
+          "sha256": "203ec20ce449dd4ace16c522c1e9b8b248b2fea4f8db7e541379b16368c36aea"
+        },
+        {
+          "path": "generated/tq1283/v2/outputs/p29_en_known75.native_output",
+          "bytes": 5072,
+          "sha256": "51149073463989f2b605666cbcb84019a55457d576248a2661f5827ca04bd7bc"
+        }
+      ],
+      "call_path": [
+        "tq1283_v2_child.py",
+        "tq1283_soft.prepare",
+        "nh1266_soft.joint_relax",
+        "tq1283_search.cpp::roundsoft"
+      ],
+      "law": "L1249 fixes row zero to identity and forbids all reader-to-reader consecutive repeats. Other rows enumerate identity, either three-cycle, and three pairings of two disjoint swaps. W4 has no implicit fixed row or reader-to-reader restriction and adds transpositions and four-cycles."
+    }
+  },
+  "sat": {
+    "formula": "1651 stock eager W4 prefix on all supplied crops, without other formula changes.",
+    "radius": "Six differing complete move rows out of all rows. Reset name permutation is free. Use exact row indicators and a sequential counter, and prefer seed arcs as phases.",
+    "radius_choice": "Use the largest allowed radius if the synthetic 31-card build adds at most 1200 clauses and stays within 6 GiB. For 27 rows the count is safe at this width.",
+    "size31_build": {
+      "path": "generated/smoothfinish31_1683/outputs/size31.json",
+      "bytes": 598,
+      "sha256": "ed727160c0e1ffd6ae948f48ac0b4e985a2fb9b9cc9b0f5c9c47d8036bbf0900"
+    },
+    "size31_metrics": {
+      "stock_cnf": {
+        "variables": 290023,
+        "clauses": 8800480,
+        "literals": 25894686
+      },
+      "added_cnf": {
+        "variables": 153,
+        "clauses": 1117,
+        "literals": 3135
+      },
+      "forced_changed": 0,
+      "forced_same": 0
+    },
+    "conflict_slice": 240,
+    "stock_sat_seed": 1409
+  },
+  "pilot": {
+    "cases": {
+      "en0-800": {
+        "crop": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rung800_1676/tmp/dev-en0-prefix-input.json",
+          "bytes": 15989,
+          "sha256": "1f848264ee7c7a7b03fce5dde80a5c533aa1189b1856b90942b640e77a45ef5f"
+        },
+        "planted": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lift840_1672/keys/en0.answer.json",
+          "bytes": 18893,
+          "sha256": "20a38b590026ddadcb60daaf24b0917a058381e66fad4d9abc4572ce4d7e59e3"
+        },
+        "known": 800,
+        "stock_seconds": 162.05248175002635
+      },
+      "fi0-800": {
+        "crop": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rung800_1676/tmp/dev-fi0-prefix-input.json",
+          "bytes": 15995,
+          "sha256": "5c57eca78c23f2c137be2631de331b30d2536faab91a2165eeb0c33992dfe271"
+        },
+        "planted": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lift840_1672/keys/fi0.answer.json",
+          "bytes": 18907,
+          "sha256": "18986cd9b2506e506cc63d7c29498e149686aa87bf0328414d34f920b3e1a388"
+        },
+        "known": 800,
+        "stock_seconds": 51.67451874993276
+      },
+      "en1-780": {
+        "crop": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rung800b_1678/tmp/probe780-en1-prefix-input.json",
+          "bytes": 15611,
+          "sha256": "b2e1bfe325874ff27ddaac2a32a3387b14aefcada921f5d27c90cf3b42c76481"
+        },
+        "planted": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lift840_1672/keys/en1.answer.json",
+          "bytes": 18916,
+          "sha256": "8e1be4348d20b11414a8c499b3ab876166fdb47559245e9f3f0da962b44f1899"
+        },
+        "known": 780,
+        "stock_seconds": 279.9394550829893
+      },
+      "fi1-780": {
+        "crop": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rung800b_1678/tmp/probe780-fi1-prefix-input.json",
+          "bytes": 15599,
+          "sha256": "ab976f20c885c7c8129382a8763d1cb5b8f188947414844256c054f40a680215"
+        },
+        "planted": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lift840_1672/keys/fi1.answer.json",
+          "bytes": 18911,
+          "sha256": "8d03d4ee37988cfcc899d8d13abdd0573bdb191f9df143dc36f83d24ebf10874"
+        },
+        "known": 780,
+        "stock_seconds": 107.97504879103508
+      },
+      "en0-770": {
+        "crop": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fallback770_1660/tmp/trial-en0-crop.json",
+          "bytes": 15439,
+          "sha256": "658a65175ed7504c7ba4c7242a675ec9207c3b85e5ac813cbd38cb585adfd4a2"
+        },
+        "planted": {
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/singleton770_1652/keys/trial-en0.answer.json",
+          "bytes": 18160,
+          "sha256": "3fe33a1b9951c1dda80c1d55affc5989a432b1f332d3a6197f3367a6d360fd28"
+        },
+        "known": 770,
+        "stock_seconds": 986.2390273750061
+      }
+    },
+    "control_case": "en0-800",
+    "random_seed": 168329,
+    "random_proposal_cap": 10,
+    "gate": "Open English 31 only if at least 3/5 proposals differ on at most six used planted move rows and the random control finds no verified crop key within the same 240s finish cap. A used row is applied before a subsequent emission in a full planted body. Also report all-row and prefix-used distances. Solver enforces the radius over all rows.",
+    "metric": "Compare times to first independently verified exact crop key, inclusive of building. Report proposal time separately and charge it to end-to-end time."
+  },
+  "targets": {
+    "en": {
+      "plant": {
+        "full": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor.json",
+          "bytes": 20752,
+          "sha256": "966482b7b6de5ce29c6610419da14c9f0680e9fb73759f7ac85cddcae1043a15"
+        },
+        "crop": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-prefix.json",
+          "bytes": 17971,
+          "sha256": "ca4d44ecb3e80547793e7360c73d96b79f9ffcedc7ff2cd926627b98e006d5c5"
+        },
+        "public": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-public.json",
+          "bytes": 14000,
+          "sha256": "0fc0633364d2def22e8f334537b6f263f64561be18d939a1c3d16b66dada195c"
+        }
+      },
+      "shuffle": {
+        "full": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-shuffle.json",
+          "bytes": 20752,
+          "sha256": "69ddfee8920b2de2e80cd662743882ffeb921d55eadc0987c58cc58e0a8e535c"
+        },
+        "crop": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-shuffle-prefix.json",
+          "bytes": 17971,
+          "sha256": "ca4d44ecb3e80547793e7360c73d96b79f9ffcedc7ff2cd926627b98e006d5c5"
+        },
+        "public": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-shuffle-public.json",
+          "bytes": 14010,
+          "sha256": "7bb48c3460cc53859c4ea71cb4474383b7d1abc41357c3b6565066d7832144aa"
+        }
+      }
+    },
+    "fi": {
+      "plant": {
+        "full": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor.json",
+          "bytes": 20714,
+          "sha256": "6786219d0fa82f5df8493ecbd5a22f6d6e8002329a05f218c4239aa0bee0d375"
+        },
+        "crop": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-prefix.json",
+          "bytes": 17946,
+          "sha256": "8092892d086cd4a81206861dc8c309d8cda84dae005057a867c8fb8aa7e4d70a"
+        },
+        "public": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-public.json",
+          "bytes": 14409,
+          "sha256": "2ee49ca97c64177d45512e90537d1dc3a9897a41e647ba19f6e6fb7d49a7e8d1"
+        }
+      },
+      "shuffle": {
+        "full": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle.json",
+          "bytes": 20714,
+          "sha256": "839c05dc9b84c1ef142022bc0b1a15366d7d1bb2cc0f81160964d7b64ec35b45"
+        },
+        "crop": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle-prefix.json",
+          "bytes": 17946,
+          "sha256": "8092892d086cd4a81206861dc8c309d8cda84dae005057a867c8fb8aa7e4d70a"
+        },
+        "public": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle-public.json",
+          "bytes": 14278,
+          "sha256": "722f76aa3f1ebc262ad052bdf6b0111cfc285379333b39af48b0edd03d7c5f53"
+        }
+      }
+    }
+  },
+  "predecessor_freeze": {
+    "path": "results/eagerfinish31_1662_20261123/FREEZE.json",
+    "bytes": 27154,
+    "sha256": "b22aa804efd8194dc5a2d241de9acf3188dc2393002ff322d2158f7b5de837f1"
+  },
+  "assets": {
+    "en": [
+      {
+        "path": "generated/sf1593/assets/S_en.bin",
+        "bytes": 119206296,
+        "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+      },
+      {
+        "path": "generated/sf1593/assets/lm_en.bin",
+        "bytes": 4415040,
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      }
+    ],
+    "fi": [
+      {
+        "path": "generated/sf1593/assets/S_fi.bin",
+        "bytes": 119206296,
+        "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+      },
+      {
+        "path": "generated/sf1593/assets/lm_fi.bin",
+        "bytes": 4415040,
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      }
+    ]
+  },
+  "english_opened_key": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/eagerfinish31_1662/outputs/en_opened.json",
+    "bytes": 46405,
+    "sha256": "e9f9802f4fb9787af0982fbfd1f7a35a0c99c3c5e76fcb810e99dd3c916afb6a"
+  },
+  "finnish_answer_commitment": {
+    "path": "generated/cube1654/answers/W4-31-FI1654-floor.answer.json",
+    "bytes": 19970,
+    "sha256": "45934c8f93430b235213263d6243fe1d7d08c5df2e5695afeae5f32c354f0f50"
+  },
+  "acceptance": "Stock ending after all nine crop replays. Only frozen C1 R2 plus exact independent encryption and decryption of all nine bodies passes. English must match the opened text. Finnish requires at least 1007 of 1027 correct and exact equivalence for residuals, graded after plant and conditional matched eager shuffle output seal. An exhausted shuffle with no C1 pick is silent.",
+  "no_key": "A timed-out search says no key within six rows was found by the cap. This is no proof of absence. A completed radius-only SAT refutation excludes just the neighborhood.",
+  "ending_reserve_seconds": 60,
+  "sources": [
+    {
+      "path": "scripts/sf1683_proposal.py",
+      "bytes": 9060,
+      "sha256": "2d943394a7f1dfcf1e748041535c0c1fe7135ecd97704ee206bede1e4b162aca"
+    },
+    {
+      "path": "scripts/sf1683_worker.py",
+      "bytes": 1536,
+      "sha256": "8807133cf7ea5003db7158a8c81a95ad85bc2a6fe9190b76c6cd6e5a873e5158"
+    },
+    {
+      "path": "scripts/sf1683_checks.py",
+      "bytes": 5327,
+      "sha256": "ba2c881f0712c32d1f9e4a67fb1c11c0814ee35b877ab02a11f90d87e8397015"
+    },
+    {
+      "path": "scripts/sf1683_prefix.py",
+      "bytes": 4614,
+      "sha256": "0d2b4c1b33c73ec1b3474aba2d37b3cfbe131309f72eb48ab8aa80737d588abc"
+    },
+    {
+      "path": "scripts/sf1683_run.py",
+      "bytes": 24357,
+      "sha256": "fd92aa0b10aec05c2757ce6db07075561256e2d95162b24b80f5b51a1bf45a44"
+    },
+    {
+      "path": "scripts/rx1254_soft.py",
+      "bytes": 5091,
+      "sha256": "cf71deb99ff6b25f934778597ca74cdc9fad4c5dc0e25a528c1f89afc3f0899a"
+    },
+    {
+      "path": "scripts/nh1266_soft.py",
+      "bytes": 4388,
+      "sha256": "c0deb54a7bbb8fb5b843f8ae10677e9e17ee349a92e559f255c90d2731333762"
+    },
+    {
+      "path": "scripts/tq1283_soft.py",
+      "bytes": 1261,
+      "sha256": "4991cdde6f0623494633bbd0ac59534b757d8f6ca7eaccfa31124ae9ee2b4d80"
+    },
+    {
+      "path": "scripts/tq1283_search.cpp",
+      "bytes": 11061,
+      "sha256": "8fd09d62e49d4934210e5d363d8876055b9b4b498285114e49ee756fe15b7925"
+    },
+    {
+      "path": "scripts/cu1651_worker.py",
+      "bytes": 8998,
+      "sha256": "bb7343950d637b853658b7e5879b908fc7e9dcdc81f15123ecdea31922a4b565"
+    },
+    {
+      "path": "scripts/ls1649_prefix.py",
+      "bytes": 8484,
+      "sha256": "61b17e2847bb15119d7d43bc9ade0eeea8ca737475988ee67b30a10d89d89837"
+    },
+    {
+      "path": "scripts/fm1577_encoding.py",
+      "bytes": 8326,
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+    },
+    {
+      "path": "scripts/cr1657_ending.py",
+      "bytes": 2547,
+      "sha256": "426af8cc2138bb379a892aa4d925f630b1e0b380dc9ccd5cb122d4d0baacde04"
+    },
+    {
+      "path": "scripts/ef1662_ending.py",
+      "bytes": 8136,
+      "sha256": "181718fbe79faf539cef3b3be724f4f5ceeeb4ae5e1f6233bfd8440fe6f12675"
+    },
+    {
+      "path": "scripts/lg1603_worker.py",
+      "bytes": 5630,
+      "sha256": "6465fbe2aa9185fe9dc3695e89a03a09f6b5a9ce9d84f3b8fe5905e1653272b6"
+    },
+    {
+      "path": "scripts/pf1474_select.py",
+      "bytes": 10311,
+      "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "python-sat": "1.9.dev17"
+  },
+  "scope": "Synthetic practice only. No reads of protected cohorts or the Finnish answer unless the Stage 4 output seal permits grading."
+}
