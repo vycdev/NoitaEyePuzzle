@@ -1,0 +1,944 @@
+{
+  "passed": false,
+  "true_singletons": [
+    [
+      -3.6196552987219026,
+      "fi0/query",
+      3.5856719450205943
+    ],
+    [
+      -2.4099851278961664,
+      "en1/query",
+      6.281382524405404
+    ],
+    [
+      -1.6962443584012905,
+      "en0/query",
+      6.575129068673924
+    ]
+  ],
+  "null_maxima": [
+    [
+      -7.294721273335838,
+      "dev-en0/new0"
+    ],
+    [
+      -8.144478923993118,
+      "dev-en1/new3"
+    ],
+    [
+      -8.371758924035118,
+      "dev-en1/new0"
+    ],
+    [
+      -8.607374008730597,
+      "opened-en0/new0"
+    ],
+    [
+      -8.61104059824832,
+      "opened-en0/new1"
+    ],
+    [
+      -8.61919271435304,
+      "dev-fi0/new3"
+    ],
+    [
+      -8.639382885910598,
+      "dev-en1/new1"
+    ],
+    [
+      -8.883790436626784,
+      "opened-en0/new2"
+    ],
+    [
+      -8.909448167139669,
+      "fi0/new0"
+    ],
+    [
+      -8.993870880205764,
+      "dev-en1/new2"
+    ],
+    [
+      -9.049615282842856,
+      "fi0/new1"
+    ],
+    [
+      -9.122629991370786,
+      "fi1/new0"
+    ],
+    [
+      -9.353243567650992,
+      "dev-fi1/new3"
+    ],
+    [
+      -9.377322821469106,
+      "fi1/null0"
+    ],
+    [
+      -9.442601899390391,
+      "dev-fi0/new2"
+    ],
+    [
+      -9.45206304676754,
+      "en0/new2"
+    ],
+    [
+      -9.514534226314293,
+      "en0/new0"
+    ],
+    [
+      -9.56310551096395,
+      "fi1/null2"
+    ],
+    [
+      -9.683303081699068,
+      "dev-fi1/new0"
+    ],
+    [
+      -9.808897810339339,
+      "dev-fi0/new0"
+    ],
+    [
+      -9.85217835074993,
+      "en1/null2"
+    ],
+    [
+      -9.871523847350312,
+      "dev-fi1/new1"
+    ],
+    [
+      -10.065264924851347,
+      "en1/new2"
+    ],
+    [
+      -10.068396523375464,
+      "dev-fi0/new1"
+    ],
+    [
+      -10.356484433855307,
+      "dev-fi1/new2"
+    ],
+    [
+      -10.361258710920001,
+      "fi0/new2"
+    ],
+    [
+      -10.459505656055383,
+      "fi1/null1"
+    ],
+    [
+      -12.092525545640305,
+      "en1/null1"
+    ]
+  ],
+  "min_true_score": -3.6196552987219026,
+  "max_control_score": -7.294721273335838,
+  "separation_bits": 3.675065974613936,
+  "threshold": -5.45718828602887,
+  "half_gap_bits": 1.837532987306968,
+  "required_gap": 0.25,
+  "false_singletons": [],
+  "completed_new_matched_nulls": 51,
+  "all_completed_matched_nulls": 57,
+  "null_pool_sizes": {
+    "en0/new0": 31254,
+    "en0/new1": 0,
+    "en0/new2": 6446,
+    "en0/new3": 0,
+    "fi0/new0": 97591,
+    "fi0/new1": 71757,
+    "fi0/new2": 72620,
+    "fi0/new3": 0,
+    "en1/null0": 0,
+    "en1/null1": 1,
+    "en1/null2": 41373,
+    "en1/new0": 0,
+    "en1/new1": 0,
+    "en1/new2": 12931,
+    "en1/new3": 0,
+    "fi1/null0": 132830,
+    "fi1/null1": 48826,
+    "fi1/null2": 36961,
+    "fi1/new0": 83166,
+    "fi1/new1": 0,
+    "fi1/new2": 0,
+    "fi1/new3": 0,
+    "en-shuffle/query": 0,
+    "en-shuffle/new0": 0,
+    "en-shuffle/new1": 0,
+    "en-shuffle/new2": 0,
+    "en-shuffle/new3": 0,
+    "fi-shuffle/query": 0,
+    "fi-shuffle/new0": 0,
+    "fi-shuffle/new1": 0,
+    "fi-shuffle/new2": 0,
+    "fi-shuffle/new3": 0,
+    "opened-en0/new0": 15388,
+    "opened-en0/new1": 11332,
+    "opened-en0/new2": 18155,
+    "opened-en0/new3": 0,
+    "dev-en0/new0": 8884,
+    "dev-en0/new1": 0,
+    "dev-en0/new3": 0,
+    "dev-fi0/new0": 44541,
+    "dev-fi0/new1": 8929,
+    "dev-fi0/new2": 14542,
+    "dev-fi0/new3": 96524,
+    "dev-en1/new0": 13098,
+    "dev-en1/new1": 14074,
+    "dev-en1/new2": 2955,
+    "dev-en1/new3": 14368,
+    "dev-fi1/new0": 311400,
+    "dev-fi1/new1": 7485,
+    "dev-fi1/new2": 17423,
+    "dev-fi1/new3": 144227,
+    "dev-en0-shuffle/query": 0,
+    "dev-en0-shuffle/new0": 0,
+    "dev-en0-shuffle/new1": 0,
+    "dev-en0-shuffle/new2": 0,
+    "dev-en0-shuffle/new3": 0,
+    "dev-fi0-shuffle/query": 0,
+    "dev-fi0-shuffle/new0": 0,
+    "dev-fi0-shuffle/new1": 0,
+    "dev-fi0-shuffle/new2": 0,
+    "dev-fi0-shuffle/new3": 0
+  },
+  "control_picks": [],
+  "missed_true_singletons": [],
+  "decisions": {
+    "en0": {
+      "query": {
+        "picked": true,
+        "reason": "suffix score cleared both floors",
+        "branch": "absolute",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": {
+          "qualified": true,
+          "correct": 1027,
+          "certified_differences": 0,
+          "exact_messages": 9,
+          "residuals_body_one_based_position_zero_based": [],
+          "reading_sha256": "c7a4358c5743781f267824cee2b821b7b92616ae47347d3977db63809f377637"
+        }
+      },
+      "new0": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "fi0": {
+      "query": {
+        "picked": true,
+        "reason": "suffix score cleared both floors",
+        "branch": "absolute",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": {
+          "qualified": true,
+          "correct": 1027,
+          "certified_differences": 0,
+          "exact_messages": 9,
+          "residuals_body_one_based_position_zero_based": [],
+          "reading_sha256": "973bdfb2675bcc5c90aa1782385903c1e6dfc0706227c1687712e38b618f6f20"
+        }
+      },
+      "new0": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "en1": {
+      "query": {
+        "picked": true,
+        "reason": "suffix score cleared both floors",
+        "branch": "absolute",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": {
+          "qualified": true,
+          "correct": 1027,
+          "certified_differences": 0,
+          "exact_messages": 9,
+          "residuals_body_one_based_position_zero_based": [],
+          "reading_sha256": "f822deb4ee937ba8818d83c195a5c2b9a5559e41c459733d9037f7f3944e74c7"
+        }
+      },
+      "null0": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "null1": {
+        "picked": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor",
+        "branch": "absolute",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "null2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new0": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "fi1": {
+      "query": {
+        "picked": true,
+        "reason": "suffix score cleared both floors",
+        "branch": "absolute",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": {
+          "qualified": true,
+          "correct": 1027,
+          "certified_differences": 0,
+          "exact_messages": 9,
+          "residuals_body_one_based_position_zero_based": [],
+          "reading_sha256": "e2e1921f7e4dd91f869965d2beb8dcf1efab8cac8832dd2dee3062693a5348be"
+        }
+      },
+      "null0": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "null1": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "null2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new0": {
+        "picked": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor",
+        "branch": "absolute",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "en-shuffle": {
+      "query": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": null
+      },
+      "new0": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "fi-shuffle": {
+      "query": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": null
+      },
+      "new0": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "opened-en0": {
+      "query": {
+        "picked": false,
+        "reason": "top score too close to pool upper tail",
+        "branch": "1648",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": null
+      },
+      "new0": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "dev-en0": {
+      "query": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": {
+          "qualified": false,
+          "correct": null,
+          "exact_messages": 0,
+          "certified_differences": null
+        }
+      },
+      "new0": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "pool reached its cap",
+        "branch": "unresolved",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "dev-fi0": {
+      "query": {
+        "picked": true,
+        "reason": "above matched nulls and own pool",
+        "branch": "1648",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": {
+          "qualified": true,
+          "correct": 1027,
+          "certified_differences": 0,
+          "exact_messages": 9,
+          "residuals_body_one_based_position_zero_based": [],
+          "reading_sha256": "a76ff6eca07ca46646a4a8aef28d52a52d991f37124941038fe369cf03190635"
+        }
+      },
+      "new0": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "dev-en1": {
+      "query": {
+        "picked": true,
+        "reason": "above matched nulls and own pool",
+        "branch": "1648",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": {
+          "qualified": true,
+          "correct": 1027,
+          "certified_differences": 0,
+          "exact_messages": 9,
+          "residuals_body_one_based_position_zero_based": [],
+          "reading_sha256": "73a93070fdf7e6b99ebe0b8f55c3a6deb1352e51fb7d6bc3c4fb5a35f9f1fabf"
+        }
+      },
+      "new0": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "dev-fi1": {
+      "query": {
+        "picked": false,
+        "reason": "top two candidates too close",
+        "branch": "1648",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": {
+          "qualified": false,
+          "correct": null,
+          "exact_messages": 0,
+          "certified_differences": null
+        }
+      },
+      "new0": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "insufficient matched null evidence",
+        "branch": "1648",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor",
+        "branch": "absolute",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "dev-en0-shuffle": {
+      "query": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": null
+      },
+      "new0": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    },
+    "dev-fi0-shuffle": {
+      "query": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0",
+          "new1"
+        ],
+        "grade": null
+      },
+      "new0": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new1"
+        ],
+        "grade": null
+      },
+      "new1": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new2": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      },
+      "new3": {
+        "picked": false,
+        "reason": "empty pool",
+        "branch": "empty",
+        "references": [
+          "new0"
+        ],
+        "grade": null
+      }
+    }
+  },
+  "skipped_prefixes": {},
+  "incomplete_pools": [
+    "dev-en0/new2"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "original": {
+    "path": "generated/singleton770_1652/tmp/dev-en0-new0-pool-output.json",
+    "bytes": 122387,
+    "sha256": "e19a5d31ca36b6a53dffc04ae44d60f8b563eb602d98bd6c42286db792cbeab8"
+  },
+  "request": {
+    "path": "generated/singleton770_1652/tmp/dev-en0-new0-pool-input.json",
+    "bytes": 45270,
+    "sha256": "aacbf64c422dc2bb40fc4d45f17e0cd7e9ca51d2f1006d3eca1b5fe89960cab6"
+  },
+  "new": {
+    "status": "COMPLETE",
+    "independent_body_replays": 79956,
+    "streams": [
+      {
+        "path": "generated/singleton770_1652/tmp/multi-parity-pool-output.hits",
+        "bytes": 2604953,
+        "sha256": "5cfbbe65826fde585097bef35bef607ca245141aab66e36f34a8a5e9176a7fef"
+      },
+      {
+        "path": "generated/singleton770_1652/tmp/multi-parity-pool-output.counts",
+        "bytes": 262,
+        "sha256": "1a4c913d059014b880146e84f9f1efc27b3344bdc8fe98786404acf4f410b1b4"
+      }
+    ],
+    "request": {
+      "path": "generated/singleton770_1652/tmp/multi-parity-pool-input.json",
+      "bytes": 45270,
+      "sha256": "aacbf64c422dc2bb40fc4d45f17e0cd7e9ca51d2f1006d3eca1b5fe89960cab6"
+    },
+    "run": {
+      "label": "multi-parity-pool",
+      "cap_seconds": 300,
+      "effective_cap_seconds": 300.0,
+      "started_utc": "2026-11-23T01:57:58.289951+00:00",
+      "free_disk_bytes": 135168000000,
+      "status": "EXIT",
+      "exit": 0,
+      "reaped": true,
+      "awake_seconds": 18.016644290997647,
+      "cpu_seconds": 17.351128
+    },
+    "coverage": {
+      "complete": true,
+      "row_domain": 221474,
+      "seed_legal": false,
+      "tested_including_seed": 5979772,
+      "expected_including_seed": 5979772,
+      "legal_keys": 9258,
+      "distinct_weak_body_texts": 8294,
+      "distinct_texts": 8884
+    },
+    "stock": {
+      "candidates": 8884,
+      "variable_letters": 33,
+      "scored_letters": 33,
+      "best": -8.054270271426441,
+      "median": -11.815390901738908,
+      "q95": -10.165498354362695,
+      "lift": 2.111228082936254,
+      "lead": 0.0959163202815656,
+      "ties": 1
+    },
+    "stock_top_sha256": "d0f39d73fb89e932dc7cea84d7e04b08a913bd189fc2b8f4738508f8a0755844",
+    "absolute": {
+      "best_score": -7.294721273335838,
+      "eligible": {
+        "score": -9.14633829467839,
+        "lift": 0.935196329819723,
+        "bodies": [
+          {
+            "body": 1,
+            "letters": 24,
+            "score": -9.14633829467839,
+            "shuffle_q95": -10.081534624498113,
+            "lift": 0.935196329819723
+          },
+          {
+            "body": 7,
+            "letters": 30,
+            "score": -2.7563228591898916,
+            "shuffle_q95": -8.595867266137187,
+            "lift": 5.8395444069472955
+          }
+        ]
+      }
+    }
+  }
+}
