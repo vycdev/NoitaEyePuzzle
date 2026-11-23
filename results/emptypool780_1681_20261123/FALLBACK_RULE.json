@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-23T09:03:39.649586+00:00",
+  "row_limit": 8,
+  "row_seconds": 300,
+  "backbone_per_row_seconds": 60,
+  "total_reopen_seconds": 1800,
+  "overflow_distinct_readings": 200000,
+  "trigger": "Stock pool completed with exactly zero distinct readings.",
+  "backbone": "For every row in the supplied prefix, use the stock W4 prefix formula with the row blocked as one complete value, retaining an unrestricted reset and all other rows. Reuse results for identical crops and recovered keys. Timeout is unforced.",
+  "ranking": "Rank unforced rows by the count of hidden glyphs strictly after their first application in each recovered body trace, descending. Ties use ascending row index. A trace ends at the first unreadable glyph.",
+  "reopen": "For each chosen row, free those downstream hidden positions in the stock constraints. Keep all supplied letters and any already-open positions. Exhaust one replacement row only, holding the reset, readers and remaining rows fixed.",
+  "union": "Deduplicate complete nine-body readings and preserve one exact key per reading. Apply the pinned selector with the union of reopened body masks, the inherited references, the same absolute mean floor and unchanged absolute lift cutoff. An overflowing or incomplete reopening yields a case abstention, with caps separate.",
+  "development_only_mutable": [
+    "row_limit",
+    "row_seconds"
+  ],
+  "development_changes": []
+}

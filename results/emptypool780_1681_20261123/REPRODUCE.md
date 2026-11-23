@@ -1,0 +1,9 @@
+# Replay the 780-letter one-row practice test
+
+Run with the pinned Python 3.12 environment and one numerical worker. Use a new run directory and measured-awake anchor for a new execution. The original starts are in [START.json](START.json) and the stage journal. Build `reopen.dylib` with Clang using `-O3 -std=c++17 -dynamiclib` and the pinned `ep1681_sweep.cpp`, `ep1681_replay.cpp` and `cw1656_deadline.cpp`. The native deadline enforces the row timeout inside the stock prefix solver.
+
+1. Run `ep1681_run.py check`. This checks the 1672 and 1678 pins, both language models, a full known-key replay and four tiny cases against literal enumeration. The proportional 780-letter crop uses 74, 78, 89, 77, 103, 93, 90, 90 and 86 supplied letters in body order.
+2. Run `ep1681_run.py develop` against the opened archived requests. The script checks all used rows, sorts unforced rows by downstream hidden glyph count and exhausts one changed row at a time. It scores distinct full readings with the unchanged selector. Retain the prior decisions and use the guard and proof details in the development receipt.
+3. If development passes, run `ep1681_panel.py freeze`, publish its freeze, run `ep1681_panel.py draw`, then publish the input seal and source receipts. The input seal commits all nine possible weak-body matches for all four null roles per plant. The actual null uses its parent's independently verified crop and selected weak body. The sources and planted answers are separated from the solver inputs.
+4. Run `ep1681_panel.py solve` and publish the blind decisions and output seal. Only then run `ep1681_panel.py grade`. The evaluator regenerates the sealed packets and independently re-encrypts each selection.
+5. Run `ep1681_close.py` after publishing applicable seals. The retention manifest lists packets, public sources, keys and evaluator answers under `generated/emptypool780_1681/`. Development and prior rung directories stay available for replay.
