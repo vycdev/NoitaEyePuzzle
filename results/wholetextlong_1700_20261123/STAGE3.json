@@ -1,0 +1,51 @@
+{
+  "acceptance_seen": false,
+  "awake_seconds": 1808.0326362972846,
+  "engine_commit": "f44cdd18a6af2724759bb7bb5523fffe6c6bc575",
+  "free_disk_bytes": 166707200000,
+  "preceding_job": {
+    "deadline": 1795479715,
+    "name": "fulltextlong_1578_20261122",
+    "state": "running",
+    "step": 1578
+  },
+  "queue_path": "results/longjob/generated/REQUEST.json",
+  "remaining_awake_seconds": 8991.967363702715,
+  "replaced_pending": null,
+  "request": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/wl1700_job.py",
+      "--resume"
+    ],
+    "max_hours": 47,
+    "name": "wholetextlong_1700",
+    "purpose": "Give the frozen 1694 whole-text engine up to 40 hours on 57-card Finnish and the rest on its shuffle and 57-card English: a certified, replayed key moves the whole-text deck record from 43 to 57; caps mean the proposal, not time, is the wall.",
+    "step": 1700,
+    "workers": 2
+  },
+  "retained_ignored_bytes": 6858324,
+  "retained_input_bytes": 6224269,
+  "retained_path": "generated/wholetextlong_1700/inputs",
+  "schedule": {
+    "1": {
+      "A": [
+        "57-fi-full",
+        "57-fi-null",
+        "57-en-full"
+      ]
+    },
+    "2": {
+      "A": [
+        "57-fi-full"
+      ],
+      "B": [
+        "57-fi-null",
+        "57-en-full"
+      ]
+    }
+  },
+  "status": "QUEUED",
+  "utc": "2026-11-23T16:46:47.040+00:00"
+}
