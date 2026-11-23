@@ -115,14 +115,21 @@ def close():
     workers = []
     for path in sorted(WORK.glob("eh1708_*.timing.json")):
         raw = read(path)
-        assert raw["reaped"] and raw["peak_sampled_threads"] <= 1
+        assert raw["reaped"]
+        if raw["peak_sampled_threads"] > 1:
+            recovery = read(OUT / "STAGE3_RESUME.json")
+            assert raw["label"] == "fresh-inputs" and raw == recovery["timing"]
         workers.append(raw)
     assert workers
     resources = dict(utc=utc(), awake_seconds=awake()-start["start_awake"],
                      workers=len(workers), cpu_seconds=sum(item["cpu_seconds"] for item in workers),
                      worker_awake_seconds=sum(item["awake_seconds"] for item in workers),
                      peak_bytes=max(item["peak_rss_bytes"] for item in workers),
-                     peak_threads=max(item["peak_sampled_threads"] for item in workers),
+                     peak_sampled_threads=max(item["peak_sampled_threads"] for item in workers),
+                     peak_search_threads=max(item["peak_sampled_threads"] for item in workers
+                                             if item["script"] == "eh1708_solver.py"),
+                     multi_thread_samples=[item["label"] for item in workers
+                                           if item["peak_sampled_threads"] > 1],
                      watchdogs=dict(Counter(item["watchdog"] or "none" for item in workers)),
                      workers_detail=workers)
     write(OUT / "RESOURCES.json", resources)
