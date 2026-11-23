@@ -1,0 +1,195 @@
+{
+  "utc": "2026-11-23T03:30:22.874038+00:00",
+  "files": [
+    {
+      "path": "results/singleton770_1652_20261123/FREEZE.json",
+      "bytes": 11103,
+      "sha256": "ea962fafc4ecf8b8d3151698f09026a6beb1611383f68070543580de59ef5f9f"
+    },
+    {
+      "path": "results/fallback770_1660_20261123/CHECKS.json",
+      "bytes": 2271,
+      "sha256": "f6d481d93fc8c4b59c83c17011a24fbccf227face175a9ff1c38584b67f4515c"
+    },
+    {
+      "path": "results/cube31_1651_20261123/FREEZE.json",
+      "bytes": 19563,
+      "sha256": "d080bcd97d0e2b52da5e7da0b684554a7f7b7666c986ab3cc0305d536206fda6"
+    },
+    {
+      "path": "results/cubefinish31_1654_20261123/FREEZE.json",
+      "bytes": 20926,
+      "sha256": "a4371eb39a551e52439d40bc027a0560a7765c9a4219b9a9078c105165f1c2cc"
+    },
+    {
+      "path": "scripts/fb1660_bench.py",
+      "bytes": 29876,
+      "sha256": "2c477017ead3afe18704faba4fbc0568d926ab1482f1a882b08c85e50e4baf6c"
+    },
+    {
+      "path": "scripts/fb1660_worker.py",
+      "bytes": 5243,
+      "sha256": "c55be8042054673eeaa363b811b060019978dad6738a40b5a2df2aa8eca83228"
+    }
+  ],
+  "hard_awake_seconds": 10800,
+  "timed_dispatch_seconds": 7200,
+  "workers": 1,
+  "disk_floor_bytes": 6442450944,
+  "law": {
+    "cards": 29,
+    "alphabet": 27,
+    "max_moved": 4,
+    "readers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "adjacent_distinct": true,
+    "supplied_cuts": [
+      74,
+      76,
+      88,
+      76,
+      102,
+      92,
+      88,
+      89,
+      85
+    ],
+    "supplied_letters": 770,
+    "framing": "nine independent body resets"
+  },
+  "arms": {
+    "A": {
+      "cap": 2400,
+      "solver": "unchanged 1652/1619 stock prefix, no boundary glyphs",
+      "seed": 1409
+    },
+    "B": {
+      "cap": 2400,
+      "solver": "1651 eager support split with unchanged 1654 recursive rule",
+      "seed": 1409,
+      "depth": 10,
+      "top_letters": 4,
+      "per_letter": 3,
+      "stationary_first": true,
+      "conflicts": [
+        8,
+        32,
+        128,
+        512,
+        2048
+      ],
+      "stall_awake_seconds": 60,
+      "positive_control": {
+        "packet": "trial-fi0",
+        "cap": 600
+      }
+    },
+    "C": {
+      "cap": 1200,
+      "solver": "1619 first-hidden-glyph prefix",
+      "seed": 1409,
+      "dispatch": "optional; if both mandatory arms fail and full cap plus closeout fits"
+    }
+  },
+  "inputs": {
+    "trial-en0": {
+      "packet": {
+        "path": "generated/singleton770_1652/packets/trial-en0.json",
+        "bytes": 21006,
+        "sha256": "b49b0048a8af92bee4137454644de04d5cdece2d71442f8867fa360d2990630d"
+      },
+      "seed": 1652200,
+      "answer": {
+        "path": "generated/singleton770_1652/keys/trial-en0.answer.json",
+        "bytes": 18160,
+        "sha256": "3fe33a1b9951c1dda80c1d55affc5989a432b1f332d3a6197f3367a6d360fd28"
+      },
+      "crop": {
+        "path": "generated/fallback770_1660/tmp/trial-en0-crop.json",
+        "bytes": 15439,
+        "sha256": "658a65175ed7504c7ba4c7242a675ec9207c3b85e5ac813cbd38cb585adfd4a2"
+      }
+    },
+    "trial-fi0": {
+      "packet": {
+        "path": "generated/singleton770_1652/packets/trial-fi0.json",
+        "bytes": 20994,
+        "sha256": "76d8dc72f608770b7c43da0b386e76c5eb9745962341ac3b4c5217f9b571c6ae"
+      },
+      "seed": 1652201,
+      "answer": {
+        "path": "generated/singleton770_1652/keys/trial-fi0.answer.json",
+        "bytes": 18150,
+        "sha256": "f3f061a8fb13dbc27c2dd917fcf18222f85f4d94d739c58c5d1b6fe7cf3fe990"
+      },
+      "crop": {
+        "path": "generated/fallback770_1660/tmp/trial-fi0-crop.json",
+        "bytes": 15429,
+        "sha256": "619564b889a5e50c2fda6b7ef40a08386d8f3b811ee65652149bfe0f4253c3b6"
+      }
+    },
+    "trial-en0-shuffle": {
+      "packet": {
+        "path": "generated/singleton770_1652/packets/trial-en0-shuffle.json",
+        "bytes": 21006,
+        "sha256": "9189e11f9e446058c745ca1e8c4ee5a87ce4f0ac961b10ec844a3e9d865b0cff"
+      },
+      "seed": 1652250,
+      "crop": {
+        "path": "generated/fallback770_1660/tmp/trial-en0-shuffle-crop.json",
+        "bytes": 15439,
+        "sha256": "658a65175ed7504c7ba4c7242a675ec9207c3b85e5ac813cbd38cb585adfd4a2"
+      }
+    }
+  },
+  "null_seeds": {
+    "trial-en0": [
+      1652400,
+      1652401
+    ],
+    "trial-en0-shuffle": [
+      1652408,
+      1652409
+    ]
+  },
+  "selection": {
+    "prefix_witness": "independent physical replay of every crop position",
+    "full_key": "legal width-four key, all 770 letters, exact full nine-body re-encryption",
+    "fastest_prefix": "lowest first independent prefix verification time among eligible arms; A breaks ties. B without FI0 is development-only if no other arm succeeds",
+    "fi0": "B must verify a prefix within 600 s for eligibility",
+    "reading": "unchanged 1652 pools, two archived null seeds per packet, 300 s per pool, unchanged 1648 selector and 1652 singleton rule; at least 1007 of 1027 with certified residual equivalence",
+    "full_shuffle": "repeat chosen prefix arm at 2400 s inclusive; the crop is identical, so check the shuffled full bodies with pinned 1583 completion in time left inside that same arm cap",
+    "cube_spot_check": "separate Glucose4 instance, first/middle/last recorded refutation per kind, 2048 conflicts each and up to 120 s inside shuffle cap",
+    "freeze_condition": "qualifying EN0 pick, all four matched null pools complete and silent, full shuffle exact UNSAT and its one-row query silent; B requires FI0 control",
+    "fallback_margin": "25% of measured maximum for the chosen arm on plant and shuffle, rounded up to 60 s",
+    "early_stop": "once sealed eligible picks plus remaining plants are fewer than three",
+    "dispatch_order": "A EN0, B EN0, B FI0. For a verified EN0 prefix, run chosen arm on full shuffle crop, then its spot check if applicable, then the unchanged pools. Use any full shuffle witness from direct replay or the pool. Otherwise use the remaining shuffle allowance for full-suffix completion."
+  }
+}
