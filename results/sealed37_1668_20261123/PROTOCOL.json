@@ -1,0 +1,174 @@
+{
+  "awake_seconds": 582.658,
+  "cards": 37,
+  "decision_rule": "Freeze first legal replay per plant and run C1 on a shuffle's first legal replay. A shuffle is silent only on exhaustive prefix search or C1 abstention with that replay. Unresolved caps and operational errors receive no silence or read credit.",
+  "dispatch": {
+    "extension_floor_s": 3000,
+    "on_pilot_failure": [
+      "fi0",
+      "fi1"
+    ],
+    "panel": [
+      "en0",
+      "en1",
+      "fi0",
+      "fi1"
+    ],
+    "pilot_cap_s": 1500,
+    "threads_per_worker": 1,
+    "unit_cap_s": 1800,
+    "workers": 2
+  },
+  "equivalent": "Both planted and selected legal plaintext/key pairs independently reproduce the exact same nine ciphertexts.",
+  "framing": "Reset each message; advance +1; identity, three-cycle or two swaps; spaced floor readers",
+  "frozen_worker": "scripts/sp1665_worker.py without the 43-card projection flag",
+  "harness": [
+    {
+      "bytes": 1211,
+      "path": "scripts/cl1466_engine.py",
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 13158,
+      "path": "scripts/cr1413_prepare.py",
+      "sha256": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0"
+    },
+    {
+      "bytes": 6204,
+      "path": "scripts/cr1558_rules.py",
+      "sha256": "302d7b36e105e2750149a150e99f935e812686f38ac9007602e10f66469c5ae4"
+    },
+    {
+      "bytes": 11129,
+      "path": "scripts/cs1464_engine.py",
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "bytes": 4144,
+      "path": "scripts/ds1484_packets.py",
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    {
+      "bytes": 12927,
+      "path": "scripts/dt1568_prepare.py",
+      "sha256": "cf9602ec507118a75d637c4020a290b11f7dce117760ae7022893619bd27b5a3"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 8689,
+      "path": "scripts/h43_1607_packets.py",
+      "sha256": "84177f545ae0e94128ac3b7816c9770714054655545c5cbf6a60d6eb9dded586"
+    },
+    {
+      "bytes": 9665,
+      "path": "scripts/hp1668_packets.py",
+      "sha256": "4bc0f245d4188afa58efe3407cda3cbc818dc235075cd4c531dfc3a278aa8dd6"
+    },
+    {
+      "bytes": 11573,
+      "path": "scripts/hp1668_run.py",
+      "sha256": "d6f38de586a2d00e2dee42c4b8483834d8d6be2b89a8dbc1a35259feb12ec833"
+    },
+    {
+      "bytes": 3189,
+      "path": "scripts/hp1668_runtime.py",
+      "sha256": "47e0500aa9367dd7a65a12bbef86c18fc2b54a0297d4e8dd6556f71ea7959076"
+    },
+    {
+      "bytes": 8608,
+      "path": "scripts/hp1668_sources.py",
+      "sha256": "f826ca26596ae0cd26d08e414532dfefcf8d812b41b03d365f51192b239132f3"
+    },
+    {
+      "bytes": 4204,
+      "path": "scripts/lf1458_family.py",
+      "sha256": "7b6484527978a60854e125661cf53a11c1a314de1b0648d822b0d13b77951826"
+    },
+    {
+      "bytes": 5630,
+      "path": "scripts/lg1603_worker.py",
+      "sha256": "6465fbe2aa9185fe9dc3695e89a03a09f6b5a9ce9d84f3b8fe5905e1653272b6"
+    },
+    {
+      "bytes": 11870,
+      "path": "scripts/nj1606_prepare.py",
+      "sha256": "3271b94234bd88b4e51bf89281e4ea6dbe4a5ae2c82797cda1bbb17921ca4926"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    }
+  ],
+  "isolation": "Supplied-key checks use a transient evaluator file before sealing. Timed worker open audit allowlists only packet, root, freeze, timer and output. The C1 companion receives a candidate plus frozen language assets. Candidate seals are committed before grading.",
+  "letters": 1027,
+  "masks": {
+    "899": [
+      86,
+      89,
+      103,
+      88,
+      119,
+      108,
+      103,
+      104,
+      99
+    ],
+    "960": [
+      92,
+      95,
+      110,
+      94,
+      127,
+      115,
+      110,
+      111,
+      106
+    ]
+  },
+  "messages": 9,
+  "model": "L1249",
+  "prior_freeze": {
+    "bytes": 8840,
+    "path": "results/split43_1665_20261123/FREEZE.json",
+    "sha256": "99cbc52eb3e4b6369dd7da2c0c5467bbfe502cd9da02826dade06d10f052590a"
+  },
+  "read_rule": {
+    "exact_replays": 9,
+    "legal_equivalence": true,
+    "minimum_correct": 1007,
+    "panel_minimum_reads": 3,
+    "panel_silent_shuffles_required": 4
+  },
+  "scope": "Synthetic source-projected practice only. Zero owner recovery gate credit.",
+  "seeds": "For each label in [pilot-en,en0,en1,fi0,fi1], base 1668000000 plus 100 times label index. Text, key, branch, shuffle use offsets 0, 1, 2, 3.",
+  "shuffle": "Per-message histogram, protected cells and supplied prefix fixed; adjacent glyphs unequal; seed reused on each mask.",
+  "sources": {
+    "bytes": 42102,
+    "path": "results/sealed37_1668_20261123/SOURCES.json",
+    "sha256": "52853bb7b8709aed85c9d64c2c1244e1e6b2e417bc7ef7f8b2fd07ff450d1242"
+  },
+  "stage3": "Same four cases and 899-letter shuffles precommitted before search; start only if the 960 panel passes and at least 3000 awake seconds remain. Dispatch only when each full unit cap fits with closeout reserve.",
+  "status": "FROZEN_BEFORE_PACKET_GENERATION",
+  "step": 1668,
+  "utc": "2026-11-23T06:14:42.660+00:00"
+}
