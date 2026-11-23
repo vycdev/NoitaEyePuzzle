@@ -2,6 +2,8 @@
 
 **WIDTHESCALATE29, step 1647.** With all 1,027 practice letters supplied, raising move limits after a failed search replayed one Finnish key on a 29-card deck. The other three practice sets capped, and all four matched shuffles were ruled out at width five. The 960-letter follow-up stayed closed. [Report](notes/WIDTHESCALATE29_20261123.md)
 
+**Practice prefix and selection checks, steps 1648–1650.** The pool selector read eight held-out practice texts exactly with eight silent shuffles. At 770 supplied letters it chose one of four fresh exact readings. Growing all nine prefixes reached its 29-card cap, and the eager 31-card test also capped. [Pool selection](notes/POOLSELECT_20261123.md) · [Prefix growth](notes/LENGTHSTAGED31_20261123.md) · [770-letter check](notes/SELECT770_20261123.md)
+
 **Practice solver controls, steps 1645 and 1646.** With 899 supplied letters, the eager Finnish search recovered all 1,027 letters, while adding message prefixes in stages reached its cap. Requiring repeated letters to share the same move exposed a toy contradiction and no contradictions in the fresh width-four pilot. [Staged messages](notes/STAGEDMESSAGES31_20261123.md) · [Shared return rows](notes/SHAREDRETURNROW83_20261123.md)
 
 **FRESHGATE770B, step 1609.** At 770 supplied letters, none of four plants returned an ending and three shuffles stayed silent. The search limit prevented the fourth shuffle and grading. The 640-letter test stayed closed. [Report](notes/FRESHGATE770B_20261122.md)

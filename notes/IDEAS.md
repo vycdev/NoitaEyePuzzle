@@ -19,6 +19,43 @@ The next test should give the solver a more direct way to choose which card posi
 
 [Report](WIDTHESCALATE29_20261123.md) · [Panel](../results/widthescalate29_1647_20261123/STAGE3.json)
 
+<!-- Folded step1650_IDEAS_ROWS.md -->
+## Step 1650 · SELECT770
+
+The frozen selector abstained on the opened 770-letter English case even though the legal pool contained a reading with 1,022 of 1,027 letters correct. All four fresh prefix searches found keys and their pools contained exact readings, while the selector picked only the Finnish plant with multiple readings and stayed silent on all controls.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1650-OPENED-EN0 | A complete one-row pool from the independently recovered 770-letter key supports a qualifying pick with silent paired nulls. | The starting key replayed 1,018/1,027 and differed only in body 3. The 29,575-reading pool's top candidate had 1,022/1,027 and five exact-ciphertext differences certified across all nine bodies. Lift 3.078 missed the frozen 3.5 floor. Zero picks on three matched shuffles. | READABLE PRACTICE, selector abstained. |
+| 1650-FRESH-770 | The unchanged prefix solver and frozen selector produce at least three certified 98% reads among four fresh plants with silent nulls. | Verified 4/4 prefix keys in 42.669–119.687 s. Direct exact replays 2/4. Exact legal pool readings 4/4, three in singleton pools. Exact selector picks 1/4. Zero picks on 18 matched nulls and two full shuffles. Both full shuffles yielded empty legal pools after prefix recovery. | Target missed. Zero owner-gate credit. |
+
+[Report](SELECT770_20261123.md) · [Fresh grades](../results/select770_1650_20261123/FRESH_GRADES.json)
+
+<!-- Folded step1649_IDEAS_ROWS.md -->
+## Step 1649 · LENGTHSTAGED31
+
+The eager solver recovered all 1,027 letters of the Finnish practice text, while starting all nine messages at 24 letters reached the time limit before finding a candidate. The first 31-card test with 899 supplied letters also reached its time limit without a reading, and its matched shuffle was saved for later.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1649-LENGTH-EXACT | Extending the known lengths after failed replay preserves the legal full-crop key set. | Four finite cases over 36,984 legal keys matched eager and literal enumeration. All nine small practice messages shared a 24-letter opening. A wrong key failed at letter 26, was eliminated at frontier 34, and the planted key survived. An independent check refuted the incompatible active crop. | Exact on the finite checks. |
+| 1649-W4-29-899 | Starting all nine crops at 24 letters retains the opening links and gives a qualifying reading at least 25% sooner. | Eager verified in 224.631 s and selected 1,027/1,027 letters with nine exact replays and zero residuals. Length staging loaded 999,479 versus 6,801,543 clauses and capped at 300 s, still at 216 active letters with zero candidates. | UNCLEAR at the cap. Speed trigger missed. Opened FI1, 1/2 qualifying arms and zero owner-gate credit. |
+| 1649-W4-31-899 | The pinned eager solver can serve 899 supplied letters on a fresh 31-card English plant with floor readers. | Eager capped at 600 s with zero candidates and 278,566 conflicts. The speed trigger kept the 31-card staged arm closed. The matched 300 s shuffle was unattempted because no reading qualified. | UNCLEAR at the cap. 0/1 qualifying arms, practice input opened, answer sealed. |
+
+[Report](LENGTHSTAGED31_20261123.md) · [Tracked number](../results/lengthstaged31_1649_20261123/TRACKED_ROW.json)
+
+<!-- Folded step1648_IDEAS_ROWS.md -->
+## Step 1648 · POOLSELECT
+
+The frozen selector chose all four English and all four Finnish practice readings exactly, with no picks on the eight held-out shuffles. It also recovered the archived Finnish reading that stock C1 missed.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1648-POOL-SELECT | Scores on changing letters, measured against the candidate pool and matched controls, can select a readable legal ending and abstain on shuffles. | Development picked 8/8 exact with 0/8 shuffle picks. The frozen holdout picked 4/4 English and 4/4 Finnish exact, 0 wrong and 0/8 shuffle picks. Stock C1 picked 8/8 plants with 2 exact and 4/8 shuffles in the holdout. Independent replay and candidate-order checks passed. | PASS for this supplied-crop practice selector. Conditional on complete one-row pools. Zero owner-gate credit. |
+| 1648-POOL-ARCHIVE | The frozen rule can pick the published exact Finnish reading from the archived pool and abstain on its matched shuffle. | The 1,007-letter starting reading led to 24,322 distinct plant readings. The selector picked the exact 1,027-letter reading and abstained on the 272-reading shuffle. C1 abstained on both. Both streams matched step 1642. | READABLE PRACTICE diagnostic. Zero gate credit. |
+
+[Report](POOLSELECT_20261123.md) · [Frozen files](../results/poolselect_1648_20261123/FREEZE.json) · [Lane handoff](../results/poolselect_1648_20261123/HANDOFF.md)
+
 ## Daily summary — November 23, 2026 UTC, step 1641
 
 We gave the solver all 1,027 letters in each practice set and asked it to find the card names and moves.
