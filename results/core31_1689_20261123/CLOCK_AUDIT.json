@@ -1,0 +1,32 @@
+{
+  "status": "FROZEN",
+  "utc": "2026-11-23T11:09:50.059976+00:00",
+  "awake": 955103.268898791,
+  "elapsed_awake_seconds": 352.0589393749833,
+  "remaining_awake_seconds": 10447.941060625017,
+  "changed_files": [
+    {
+      "path": "scripts/cg1689_sat.py",
+      "bytes": 5722,
+      "sha256": "fe7e9bf30b8b33bc5223bd8feb5382c138f49df590f7d81775eddabdc4a23ec5"
+    },
+    {
+      "path": "scripts/cg1689_run.py",
+      "bytes": 17752,
+      "sha256": "d933f867396b231499a7e993e111c10a82a61fce34fe957ee22c64167f434883"
+    }
+  ],
+  "prior_files": [
+    {
+      "path": "scripts/cg1689_sat.py",
+      "bytes": 5674,
+      "sha256": "e386ab8550e0d284a05f80c45e830e4cbe6eb5ba0c92b02a7377a34449fd80ab"
+    },
+    {
+      "path": "scripts/cg1689_run.py",
+      "bytes": 16692,
+      "sha256": "7c5b48596897f95280a927f76ae2fce7e164d1f46210626b5529ee40d9a0fa35"
+    }
+  ],
+  "reason": "Compute time to accepted replay from worker launch to the verified snapshot. This includes packet and rank loading and excludes worker teardown. An errored sealed shuffle cannot clear the gate."
+}

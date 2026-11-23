@@ -1,0 +1,383 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-23T11:09:56.641189+00:00",
+  "awake": 955109.850089041,
+  "elapsed_awake_seconds": 358.64012962498236,
+  "remaining_awake_seconds": 10441.359870375018,
+  "worker": {
+    "status": "PASS",
+    "utc": "2026-11-23T11:09:56.639430+00:00",
+    "awake": 955109.848308583,
+    "elapsed_awake_seconds": 358.63834916695487,
+    "remaining_awake_seconds": 10441.361650833045,
+    "mode": "check",
+    "start_utc": "2026-11-23T11:09:50.062079+00:00",
+    "stop_awake": 956861.511898875,
+    "start_awake": 955103.271006041,
+    "wall_awake_seconds": 6.575276292045601,
+    "allocated_seconds": 1758.24089283403,
+    "cpu_seconds": 6.152151,
+    "peak_rss_bytes": 98025472,
+    "disk_free_bytes": 170393600000,
+    "reaped": true,
+    "exit_code": 0,
+    "snapshot": {
+      "path": "generated/core31_1689/tiny-clock-audit.json",
+      "bytes": 5131,
+      "sha256": "1d4614316a4043dedd124bd05807642f896030d2023fb8e8316e1397d90499a9"
+    },
+    "log": {
+      "path": "generated/core31_1689/tiny-clock-audit.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "checks": {
+    "status": "PASS",
+    "cases": {
+      "unused_rows": {
+        "literal_candidates": 13824,
+        "projected_checks": [
+          {
+            "m": [
+              null,
+              null
+            ],
+            "keys": 1152
+          },
+          {
+            "m": [
+              2,
+              2
+            ],
+            "keys": 8
+          },
+          {
+            "m": [
+              8,
+              8
+            ],
+            "keys": 128
+          },
+          {
+            "m": [
+              32,
+              32
+            ],
+            "keys": 1152
+          },
+          {
+            "m": [
+              128,
+              128
+            ],
+            "keys": 1152
+          },
+          {
+            "m": [
+              null,
+              2
+            ],
+            "keys": 96
+          },
+          {
+            "m": [
+              2,
+              null
+            ],
+            "keys": 96
+          }
+        ],
+        "core_steps": []
+      },
+      "pinned_roundtrip": {
+        "literal_candidates": 144,
+        "projected_checks": [
+          {
+            "m": [
+              null,
+              null
+            ],
+            "keys": 1
+          },
+          {
+            "m": [
+              2,
+              2
+            ],
+            "keys": 1
+          },
+          {
+            "m": [
+              8,
+              8
+            ],
+            "keys": 1
+          },
+          {
+            "m": [
+              32,
+              32
+            ],
+            "keys": 1
+          },
+          {
+            "m": [
+              128,
+              128
+            ],
+            "keys": 1
+          },
+          {
+            "m": [
+              null,
+              2
+            ],
+            "keys": 1
+          },
+          {
+            "m": [
+              2,
+              null
+            ],
+            "keys": 1
+          }
+        ],
+        "core_steps": []
+      },
+      "pinned_hidden_tail": {
+        "literal_candidates": 1824,
+        "projected_checks": [
+          {
+            "m": [
+              null,
+              null
+            ],
+            "keys": 43
+          },
+          {
+            "m": [
+              2,
+              2
+            ],
+            "keys": 1
+          },
+          {
+            "m": [
+              8,
+              8
+            ],
+            "keys": 4
+          },
+          {
+            "m": [
+              32,
+              32
+            ],
+            "keys": 18
+          },
+          {
+            "m": [
+              128,
+              128
+            ],
+            "keys": 43
+          },
+          {
+            "m": [
+              null,
+              2
+            ],
+            "keys": 1
+          },
+          {
+            "m": [
+              2,
+              null
+            ],
+            "keys": 43
+          }
+        ],
+        "core_steps": []
+      },
+      "shuffle_empty": {
+        "literal_candidates": 36,
+        "projected_checks": [
+          {
+            "m": [
+              null
+            ],
+            "keys": 0
+          },
+          {
+            "m": [
+              2
+            ],
+            "keys": 0
+          },
+          {
+            "m": [
+              8
+            ],
+            "keys": 0
+          },
+          {
+            "m": [
+              32
+            ],
+            "keys": 0
+          },
+          {
+            "m": [
+              128
+            ],
+            "keys": 0
+          },
+          {
+            "m": [
+              null
+            ],
+            "keys": 0
+          },
+          {
+            "m": [
+              2
+            ],
+            "keys": 0
+          }
+        ],
+        "core_steps": [
+          {
+            "m": [
+              2
+            ],
+            "core": [],
+            "m_after": [
+              2
+            ],
+            "dropping_core_allows_key": false
+          }
+        ]
+      },
+      "shuffle_nonempty": {
+        "literal_candidates": 1296,
+        "projected_checks": [
+          {
+            "m": [
+              null,
+              null,
+              null
+            ],
+            "keys": 72
+          },
+          {
+            "m": [
+              2,
+              2,
+              2
+            ],
+            "keys": 4
+          },
+          {
+            "m": [
+              8,
+              8,
+              8
+            ],
+            "keys": 72
+          },
+          {
+            "m": [
+              32,
+              32,
+              32
+            ],
+            "keys": 72
+          },
+          {
+            "m": [
+              128,
+              128,
+              128
+            ],
+            "keys": 72
+          },
+          {
+            "m": [
+              null,
+              2,
+              null
+            ],
+            "keys": 24
+          },
+          {
+            "m": [
+              2,
+              null,
+              2
+            ],
+            "keys": 12
+          }
+        ],
+        "core_steps": []
+      }
+    },
+    "four_widenings": [
+      {
+        "m": [
+          2,
+          2
+        ],
+        "core": [
+          1
+        ],
+        "m_after": [
+          2,
+          8
+        ]
+      },
+      {
+        "m": [
+          2,
+          8
+        ],
+        "core": [
+          1
+        ],
+        "m_after": [
+          2,
+          32
+        ]
+      },
+      {
+        "m": [
+          2,
+          32
+        ],
+        "core": [
+          1
+        ],
+        "m_after": [
+          2,
+          128
+        ]
+      },
+      {
+        "m": [
+          2,
+          128
+        ],
+        "core": [
+          1
+        ],
+        "m_after": [
+          2,
+          null
+        ]
+      }
+    ],
+    "deep_planted_rank": 191,
+    "known_key_messages": 6,
+    "duplicate_keys": 0
+  }
+}

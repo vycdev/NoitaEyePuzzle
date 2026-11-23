@@ -1,0 +1,76 @@
+{
+  "status": "RECORDED",
+  "utc": "2026-11-23T11:51:55.351435+00:00",
+  "files": [
+    {
+      "path": "generated/core31_1689/.gitignore",
+      "bytes": 2,
+      "sha256": "cdbcae15105d6b781e620813c79c7e868740d4e9cc53ce6f5fcbbc12387adf4b"
+    },
+    {
+      "path": "generated/core31_1689/en-random.json",
+      "bytes": 15818,
+      "sha256": "e05b9a8c704b997e9b7326303c8e028dddd80460860edbd22e1ecfc022853999"
+    },
+    {
+      "path": "generated/core31_1689/en-random.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/core31_1689/en-smoother.json",
+      "bytes": 31172,
+      "sha256": "647ff4ddf81a0a34d84b0072c79b8028b3031994946aca2a3ae47353958e6b7e"
+    },
+    {
+      "path": "generated/core31_1689/en-smoother.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/core31_1689/fresh_fi-random.json",
+      "bytes": 45357,
+      "sha256": "eb77cfd74f5e5f9f5212b43797c21ec220da9b320b25f346423e31967cac3b24"
+    },
+    {
+      "path": "generated/core31_1689/fresh_fi-random.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/core31_1689/fresh_fi-smoother.json",
+      "bytes": 24484,
+      "sha256": "c73e8d3aeeaf3b1a3eeb997d9c55f8fbd7d15168f58b7afc1431cafa94d29556"
+    },
+    {
+      "path": "generated/core31_1689/fresh_fi-smoother.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/core31_1689/tiny-clock-audit.json",
+      "bytes": 5131,
+      "sha256": "1d4614316a4043dedd124bd05807642f896030d2023fb8e8316e1397d90499a9"
+    },
+    {
+      "path": "generated/core31_1689/tiny-clock-audit.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/core31_1689/tiny.json",
+      "bytes": 5131,
+      "sha256": "1d4614316a4043dedd124bd05807642f896030d2023fb8e8316e1397d90499a9"
+    },
+    {
+      "path": "generated/core31_1689/tiny.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "retained_bytes": 127095,
+  "deleted_bytes": 0,
+  "elapsed_awake_seconds": 2877.3399192498764,
+  "reason": "Keep the small ignored snapshots, synthetic replay keys and worker logs. Per-round core rows, cutoff vectors and timing are also in the tracked ARM receipts. No owned scratch exceeded 1 GiB.",
+  "replay": "The pinned Stage 1687 inputs and package versions are in FREEZE.json. Run scripts/cg1689_run.py freeze-check and then pilots in a fresh task scratch area with a new START checkpoint and verified Stage 1 receipt. CLOCK_AUDIT.json pins the timer correction used by the pilots."
+}
