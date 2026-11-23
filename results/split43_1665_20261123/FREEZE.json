@@ -1,5 +1,5 @@
 {
-  "awake_seconds": 476.693,
+  "awake_seconds": 523.151,
   "caps": {
     "anchor": 1500,
     "main_including_pilot": 5400,
@@ -97,7 +97,7 @@
     "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
   },
   "projection": "Pass on a legal all-nine replay, full closure, or projected root closure by 5400 s. Use the slower root-closure rate across the post-partition and second-half intervals. Initial propagation and partially closed roots do not earn rate credit.",
-  "remaining_awake_seconds": 13923.307,
+  "remaining_awake_seconds": 13876.849,
   "rss_cap_bytes": 5368709120,
   "schedule": "Use one incremental stock E+P solver. Unit propagation rejects empty pieces. Visit remaining pieces in FIFO order; after three root visits, split unresolved pieces on one remaining best-ranked site flag. Append children in score order. Confirmed UNSAT cores also close queued pieces containing the core. Repeat the final terminal conflict allowance until outcome or cap.",
   "scripts": [
@@ -117,9 +117,9 @@
       "sha256": "443de40d725a80793415e8890605a77b3defd72e6f03f7a869305a4a27358acf"
     },
     {
-      "bytes": 8417,
+      "bytes": 8530,
       "path": "scripts/sp1665_worker.py",
-      "sha256": "65b66a1fdb0f43c424b7c2b2932bf26abbc0eb274071be3a5318f5b4cd42d5bc"
+      "sha256": "7d5a360e3ebde78c680afecc0950462f0258ce420fc7594833b168ebc92a419d"
     },
     {
       "bytes": 919,
@@ -225,6 +225,6 @@
   "status": "FROZEN",
   "success": "At least 1026 of 1027 match with forward, inverse and reset replay of all nine bodies. A residual is certified only by a legal key reproducing the same nine messages. Feasibility on opened synthetic data only, zero recovery-gate credit.",
   "total_awake_cap_s": 14400,
-  "utc": "2026-11-23T05:33:47.695+00:00",
+  "utc": "2026-11-23T05:34:34.153+00:00",
   "workers": 1
 }

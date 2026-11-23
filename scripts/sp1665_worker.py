@@ -58,7 +58,9 @@ def search(args):
     policy = frozen["split"]
     data = read(args.packet)
     crop = prefix_case(load_case(args.packet))
-    assert not data["names"] and not data["moves"] and sum(map(len, crop.crib)) == args.supplied
+    # The archive explicitly supplies row zero, which is fixed by L1249.
+    assert not data["names"] and dict(data["moves"]) == {0: list(range(data["n"]))}
+    assert sum(map(len, crop.crib)) == args.supplied
     stop = args.started + args.cap - 2.0
     early_stop = args.started + policy["pilot_sample_s"]
     pilot_stop = args.started + policy["pilot_cap_s"]
