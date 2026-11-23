@@ -1,0 +1,106 @@
+{
+  "awake_seconds": 610.627,
+  "remaining_seconds": 10189.373,
+  "status": "SEALED",
+  "trial": {
+    "certificate_branch": {
+      "attempt": 1,
+      "freed": [
+        21,
+        24
+      ],
+      "independent": {
+        "backward": true,
+        "forward": true,
+        "legal": true,
+        "letters": 1027,
+        "messages": 9
+      },
+      "lower_bound": 2,
+      "method": "propagated rows and reset",
+      "seconds": 0.2649832919705659,
+      "status": "SAT"
+    },
+    "certificate_seconds": 0.6474799589486793,
+    "core_sizes": {
+      "2": 1,
+      "5": 1,
+      "6": 1
+    },
+    "cores_found": 3,
+    "distinct_cores": 3,
+    "hard_contradiction": false,
+    "inputs": [
+      {
+        "bytes": 21161,
+        "path": "generated/corehit57_1704/ch1704_43-en-full.packet.json",
+        "sha256": "cb867e4cbde2fd373025d0753aed4548c377c2f18982de7a2278b029accbbec7"
+      },
+      {
+        "bytes": 555799,
+        "path": "generated/corehit57_1704/ch1704_43-en-full.root.json",
+        "sha256": "a23ad8c5ad926a6d545938e89fa01f3ab912d8674eb5bad64d2b86bb084de337"
+      },
+      {
+        "bytes": 15006,
+        "path": "generated/corehit57_1704/ch1704_43-en-prior-pilot-k2.first.json",
+        "sha256": "0632d76440bade2d14428a18d0a95a74f657913e5c59e4009061bc951bccb1a0"
+      }
+    ],
+    "journal": {
+      "bytes": 1130,
+      "path": "generated/corehit57_1704/ch1704_43-en-prior-pilot-k2.events.jsonl",
+      "sha256": "ca9d86e7ed5ee5bb59c18f691a969b6d64f564d36c8afe9be3242bc3c2245854"
+    },
+    "label": "43-en-prior-pilot-k2",
+    "lower_bound": 2,
+    "methods": {
+      "inconsistent fixed segment": 3,
+      "propagated rows and reset": 1
+    },
+    "min_calls": 75,
+    "observed_terminal": "CERTIFIED",
+    "result": {
+      "bytes": 27153,
+      "path": "generated/corehit57_1704/ch1704_43-en-prior-pilot-k2.result.json",
+      "sha256": "8fa46fa4330464378411d75c48e43be3c595ee67a6cfc9b633e68530b84d00eb"
+    },
+    "retained_cores": 3,
+    "sizes_tried": {
+      "0": 1,
+      "1": 1,
+      "2": 2
+    },
+    "status": "CERTIFIED",
+    "timing": {
+      "awake_seconds": 9.348518,
+      "cap_awake_seconds": 450,
+      "cpu_seconds": 8.870096,
+      "entry": "ch1704_solver.py",
+      "finished_utc": "2026-11-23T18:17:12.617+00:00",
+      "free_bytes_before": 165888000000,
+      "label": "solve-43-en-prior-pilot-k2",
+      "launched_utc": "2026-11-23T18:17:03.268+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/corehit57_1704/ch1704_solve-43-en-prior-pilot-k2.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 283181056,
+      "peak_sampled_threads": 1,
+      "pid": 17067,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "verdicts": {
+      "SAT": 1,
+      "UNSAT": 3
+    },
+    "witnessed_minimum_hit": [
+      21,
+      24
+    ]
+  },
+  "utc": "2026-11-23T18:17:12.628+00:00"
+}
