@@ -1,0 +1,120 @@
+{
+  "utc": "2026-11-23T06:31:21.181406+00:00",
+  "elapsed_awake_seconds": 2433.1691910829395,
+  "remaining_awake_seconds": 10166.83080891706,
+  "status": "PROPOSED_NOT_SUBMITTED",
+  "refresh_of": {
+    "path": "results/eagerfinish31_1662_20261123/LONGJOB_PROPOSAL.json",
+    "bytes": 1493,
+    "sha256": "e101b7080ad9ce942253e8893c5e560c98ef3fa37cfda5023ac8348357184936"
+  },
+  "workers": 1,
+  "memory_ceiling_bytes": 6442450944,
+  "retained_frontier": {
+    "path": "generated/eagerfinish31_1662/outputs/fi_prefix.json",
+    "bytes": 19030918,
+    "sha256": "93897d7afbeedbb6f2ff8adc94ea4cc291f0a423829d7f7ba95adb5efbaf2c2a"
+  },
+  "open_leaves": 7941,
+  "open_roots": 7,
+  "open_depths": {
+    "0": 0,
+    "1": 0,
+    "2": 7941
+  },
+  "main_variant": null,
+  "prior_pilot_rates": {
+    "stock": {
+      "refuted": 68,
+      "awake_seconds": 450.18276258395053,
+      "refutations_per_awake_second": 0.15104976389965463,
+      "sample_leaves_split": 0,
+      "split_operations": 0,
+      "open_sample_leaves": 188,
+      "open_descendants": 188,
+      "solved_sample_leaves": 0,
+      "peak_rss_bytes": 4235755520,
+      "cpu_seconds": 436.921072,
+      "stats": {
+        "restarts": 20961,
+        "conflicts": 166132,
+        "decisions": 878245,
+        "propagations": 561709723
+      },
+      "joint_cnf": {
+        "variables": 244473,
+        "clauses": 7768322,
+        "literals": 22859260
+      },
+      "installed_edges": 0,
+      "worker": {
+        "path": "generated/jointfinish31_1667/outputs/pilot_stock.json",
+        "bytes": 29941,
+        "sha256": "eef957237b6e004e68096a4d21b5afefe7b9a3ffbdc6ba50d5919bed07ded3ac"
+      }
+    },
+    "J-all": {
+      "refuted": 76,
+      "awake_seconds": 450.1504307090072,
+      "refutations_per_awake_second": 0.16883244981082562,
+      "sample_leaves_split": 0,
+      "split_operations": 0,
+      "open_sample_leaves": 180,
+      "open_descendants": 180,
+      "solved_sample_leaves": 0,
+      "peak_rss_bytes": 4538122240,
+      "cpu_seconds": 437.23817499999996,
+      "stats": {
+        "restarts": 20291,
+        "conflicts": 141550,
+        "decisions": 692023,
+        "propagations": 524134360
+      },
+      "joint_cnf": {
+        "variables": 347426,
+        "clauses": 8882703,
+        "literals": 25970989
+      },
+      "installed_edges": 128,
+      "worker": {
+        "path": "generated/jointfinish31_1667/outputs/pilot_J-all.json",
+        "bytes": 33153,
+        "sha256": "545b466e2dcf6695af301ea1c048d09aa80ce1785a85b998170846ff6efc039b"
+      }
+    },
+    "J-k": {
+      "refuted": 91,
+      "awake_seconds": 450.2762358749751,
+      "refutations_per_awake_second": 0.20209816274929354,
+      "sample_leaves_split": 0,
+      "split_operations": 0,
+      "open_sample_leaves": 165,
+      "open_descendants": 165,
+      "solved_sample_leaves": 0,
+      "peak_rss_bytes": 4520951808,
+      "cpu_seconds": 441.572851,
+      "stats": {
+        "restarts": 20837,
+        "conflicts": 155744,
+        "decisions": 721528,
+        "propagations": 562170027
+      },
+      "joint_cnf": {
+        "variables": 305538,
+        "clauses": 8512935,
+        "literals": 24873893
+      },
+      "installed_edges": 72,
+      "worker": {
+        "path": "generated/jointfinish31_1667/outputs/pilot_J-k.json",
+        "bytes": 39187,
+        "sha256": "6dfff88f34fa7085b735329c6bfcdfcf286848ef7c383b7e0ff72720ca8d86bf"
+      }
+    }
+  },
+  "main_refutations_per_awake_second": null,
+  "net_open_leaf_reduction": 0,
+  "projected_remaining_awake_seconds": null,
+  "projection_note": "A positive net reduction only permits a linear extrapolation for comparison. Recursive splitting and fresh solver state can change the rate.",
+  "next_experiment": "Test a horizon-targeted suffix join on fresh synthetic practice controls before another Finnish continuation."
+}
