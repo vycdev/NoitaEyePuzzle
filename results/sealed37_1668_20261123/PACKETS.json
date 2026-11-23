@@ -1,0 +1,1116 @@
+{
+  "answers": {
+    "en0": {
+      "bytes": 21089,
+      "path": "generated/sealed37_1668/evaluator/en0.answer.json",
+      "sha256": "378f5eea2bdd4743dd358d4fcb06d47e984b36eaeeae41fd40edd042a6c1657d"
+    },
+    "en1": {
+      "bytes": 21105,
+      "path": "generated/sealed37_1668/evaluator/en1.answer.json",
+      "sha256": "5ef92a2a07818a4437369ecfbee393f60a5065437152193ee7b9428cae4b57c7"
+    },
+    "fi0": {
+      "bytes": 21123,
+      "path": "generated/sealed37_1668/evaluator/fi0.answer.json",
+      "sha256": "34f9b00c9aa488176e55296397bbcf43fe0ba0446b4837d49458f0133222c913"
+    },
+    "fi1": {
+      "bytes": 21121,
+      "path": "generated/sealed37_1668/evaluator/fi1.answer.json",
+      "sha256": "d251cb7099bfbba21ad3cb5dc336021a503c93480efa4e6c70aeeedca4feeb25"
+    },
+    "pilot-en": {
+      "bytes": 21085,
+      "path": "generated/sealed37_1668/evaluator/pilot-en.answer.json",
+      "sha256": "5b5c09e31bf25de03112b51bf728f3896354d8543ab85d3ee3ba250e6e4014e7"
+    }
+  },
+  "dependencies": {
+    "bridge": {
+      "bytes": 34240,
+      "path": "generated/sealed37_1668/solver/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    "exporter": {
+      "bytes": 411608,
+      "path": "generated/sealed37_1668/assets/root_export",
+      "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+    },
+    "frozen": {
+      "freeze": {
+        "bytes": 8840,
+        "path": "results/split43_1665_20261123/FREEZE.json",
+        "sha256": "99cbc52eb3e4b6369dd7da2c0c5467bbfe502cd9da02826dade06d10f052590a"
+      },
+      "historical_decoder": {
+        "bytes": 12155,
+        "path": "results/hidden43fi_1607_20261122/FROZEN_1606.json",
+        "sha256": "d2c2ba7d5b7cb44de409985e892250042181274bdf0a484ad7e414b850f04ae8"
+      },
+      "native_sat": {
+        "bytes": 5172976,
+        "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+        "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+      },
+      "native_timer": {
+        "bytes": 34240,
+        "path": "generated/split43_1665/deadline.dylib",
+        "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+      },
+      "scripts": [
+        {
+          "bytes": 9350,
+          "path": "scripts/sp1665_checks.py",
+          "sha256": "9ab0e971b78b98c4b5b4a7bdf250b9a69cfe29ebcecdc085ee69e0bac9cc4590"
+        },
+        {
+          "bytes": 15649,
+          "path": "scripts/sp1665_run.py",
+          "sha256": "7f4fe10b16f6b55cc1b92e79c383b5709bf4cb57467d1a2258b9ff5a534a0345"
+        },
+        {
+          "bytes": 11967,
+          "path": "scripts/sp1665_search.py",
+          "sha256": "443de40d725a80793415e8890605a77b3defd72e6f03f7a869305a4a27358acf"
+        },
+        {
+          "bytes": 8530,
+          "path": "scripts/sp1665_worker.py",
+          "sha256": "7d5a360e3ebde78c680afecc0950462f0258ce420fc7594833b168ebc92a419d"
+        },
+        {
+          "bytes": 919,
+          "path": "scripts/cw1656_deadline.cpp",
+          "sha256": "52a075057834e49975f3fad0b6308891bf6ecd9a888bba7f6c9b79abbf102392"
+        },
+        {
+          "bytes": 11466,
+          "path": "scripts/cw1656_worker.py",
+          "sha256": "919542883de4ab9ee80f2cea7b840330e82d0bc5096271ebb150699b0bc6a0c9"
+        },
+        {
+          "bytes": 6284,
+          "path": "scripts/ft1578_runtime.py",
+          "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+        },
+        {
+          "bytes": 3607,
+          "path": "scripts/ft1578_worker.py",
+          "sha256": "cbe8198c8df991a28e84b847b1ee8e84dd3a54032657f4a991dcb4906a1d2bca"
+        },
+        {
+          "bytes": 5403,
+          "path": "scripts/fm1577_common.py",
+          "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+        },
+        {
+          "bytes": 8326,
+          "path": "scripts/fm1577_encoding.py",
+          "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+        },
+        {
+          "bytes": 3988,
+          "path": "scripts/fm1577_worker.py",
+          "sha256": "197f23d8cdb2e040886c7342c8f2cdb8f2a830f545ad7f5e56a402f0d17eb164"
+        },
+        {
+          "bytes": 5708,
+          "path": "scripts/kn25_1493_eager.py",
+          "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+        },
+        {
+          "bytes": 8915,
+          "path": "scripts/ck1571_worker.py",
+          "sha256": "eaab1fe585d5dc4dd61c75e32ea96ea8837e0342fe2a85afee411773fa025ee4"
+        },
+        {
+          "bytes": 20246,
+          "path": "scripts/cg1426_pool.py",
+          "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+        },
+        {
+          "bytes": 19849,
+          "path": "scripts/sc1409_sat.py",
+          "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+        },
+        {
+          "bytes": 19846,
+          "path": "scripts/sc1409_replay_sat.py",
+          "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+        },
+        {
+          "bytes": 13124,
+          "path": "scripts/dc1483_lean.py",
+          "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+        },
+        {
+          "bytes": 7272,
+          "path": "scripts/w4r1482_paths.py",
+          "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+        },
+        {
+          "bytes": 7157,
+          "path": "scripts/nj1606_common.py",
+          "sha256": "3d12d4df07fcf093220386766522d01eb655564098df9e38686d858ebbd3a2cc"
+        }
+      ]
+    },
+    "geometry": {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    "geometry_contract": {
+      "bytes": 244220,
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    "native_exporter": {
+      "bytes": 411608,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/cg1551/root_export",
+      "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+    },
+    "selector": [
+      {
+        "bytes": 10311,
+        "path": "scripts/pf1474_select.py",
+        "sha256": "bc2ba29e663b51980c6832f38408e59381d7385e120b998fe5f8069ed1b21dbd"
+      },
+      {
+        "bytes": 3339,
+        "path": "scripts/lr1434_score.py",
+        "sha256": "024b09de25da9825a10eb83582ebcf7042bd165cb92118ef7aaa79b43d3a64e9"
+      },
+      {
+        "bytes": 5982,
+        "path": "scripts/rv1454_grade.py",
+        "sha256": "aa3838ea05e3c2b9912ec3a8a484deb0705688407f8710ee2d2d08251025efe7"
+      },
+      {
+        "bytes": 4560,
+        "path": "scripts/lf1458_grade.py",
+        "sha256": "df24eea4b3d7da0efa8d1894c09e6e50117f0beb98fa6ca0b7afb45a450812bd"
+      },
+      {
+        "bytes": 8299,
+        "path": "scripts/lb1394_common.py",
+        "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+      },
+      {
+        "bytes": 5646,
+        "path": "scripts/kn25_1493_grade.py",
+        "sha256": "6587ceb876eaa0c53d9e9fa0f633e2eb368a0d895bb86115fa7f16d21b48d646"
+      },
+      {
+        "bytes": 1231,
+        "path": "results/guard38_1404_20261118/GUARD_THRESHOLDS.json",
+        "sha256": "f3b3ff94e9c109f257db519af73310f5d1e99454c9f40b03a4a12b791c265822"
+      },
+      {
+        "bytes": 15201,
+        "path": "results/known25_1493_20261120/FREEZE.json",
+        "sha256": "f94fe9ff959ff73057fef8604212793401e18f455dd3e208da1999bee8d351e7"
+      },
+      {
+        "bytes": 119206296,
+        "path": "generated/sealed37_1668/assets/S_en.bin",
+        "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+      },
+      {
+        "bytes": 119206296,
+        "path": "generated/sealed37_1668/assets/S_fi.bin",
+        "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+      },
+      {
+        "bytes": 4415040,
+        "path": "generated/sealed37_1668/assets/lm_en.bin",
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      {
+        "bytes": 4415040,
+        "path": "generated/sealed37_1668/assets/lm_fi.bin",
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      }
+    ]
+  },
+  "inputs": {
+    "en0-899": {
+      "cards": 37,
+      "draw": {
+        "branch": 389,
+        "rejected_row_draws": 363,
+        "seeds": {
+          "branch": 1668000102,
+          "key": 1668000101,
+          "shuffle": 1668000103,
+          "text": 1668000100
+        }
+      },
+      "language": "en",
+      "packet": {
+        "bytes": 21243,
+        "path": "generated/sealed37_1668/inputs/en0-899.packet.json",
+        "sha256": "8bdf46376bcea537141cf1139b591ed0aa4c4298e47d0b58cc5c3b97b05419d2"
+      },
+      "root": {
+        "bytes": 529864,
+        "path": "generated/sealed37_1668/inputs/en0-899.root.json",
+        "sha256": "973ec185d6afb1a9f4703b2300d2d5236f818e38ba129b7250229105ae638e38"
+      },
+      "source": "PG:74755",
+      "supplied": 899
+    },
+    "en0-899-shuffle": {
+      "cards": 37,
+      "language": "en",
+      "packet": {
+        "bytes": 21243,
+        "path": "generated/sealed37_1668/inputs/en0-899-shuffle.packet.json",
+        "sha256": "717a8a6521b80ca36f96def4d9d4e730689ea7a7bfd4108524a204f5ec5419f9"
+      },
+      "root": {
+        "bytes": 529864,
+        "path": "generated/sealed37_1668/inputs/en0-899.root.json",
+        "sha256": "973ec185d6afb1a9f4703b2300d2d5236f818e38ba129b7250229105ae638e38"
+      },
+      "shuffle": {
+        "changed": 115,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 11,
+            "eligible": 12
+          },
+          {
+            "attempts": 1,
+            "changed": 10,
+            "eligible": 13
+          },
+          {
+            "attempts": 1,
+            "changed": 12,
+            "eligible": 14
+          },
+          {
+            "attempts": 2,
+            "changed": 12,
+            "eligible": 13
+          },
+          {
+            "attempts": 3,
+            "changed": 16,
+            "eligible": 17
+          },
+          {
+            "attempts": 1,
+            "changed": 13,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 14,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 15,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 12,
+            "eligible": 14
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000103
+      },
+      "supplied": 899
+    },
+    "en0-960": {
+      "cards": 37,
+      "draw": {
+        "branch": 389,
+        "rejected_row_draws": 363,
+        "seeds": {
+          "branch": 1668000102,
+          "key": 1668000101,
+          "shuffle": 1668000103,
+          "text": 1668000100
+        }
+      },
+      "language": "en",
+      "packet": {
+        "bytes": 21102,
+        "path": "generated/sealed37_1668/inputs/en0-960.packet.json",
+        "sha256": "7b477b777e0d148f3063f4004b19f5613f53c0e52236b9ab4396250ed8e8d9e8"
+      },
+      "root": {
+        "bytes": 569921,
+        "path": "generated/sealed37_1668/inputs/en0-960.root.json",
+        "sha256": "cf1157549ef9c50b55efed0c03738bdac9d89fcab50a8e35b95d0ab4b0caaef4"
+      },
+      "source": "PG:74755",
+      "supplied": 960
+    },
+    "en0-960-shuffle": {
+      "cards": 37,
+      "language": "en",
+      "packet": {
+        "bytes": 21102,
+        "path": "generated/sealed37_1668/inputs/en0-960-shuffle.packet.json",
+        "sha256": "fbd0b6c9073156dc9a5018acd1a588344f0bf60c24b7c2a67105562ac68b7595"
+      },
+      "root": {
+        "bytes": 569921,
+        "path": "generated/sealed37_1668/inputs/en0-960.root.json",
+        "sha256": "cf1157549ef9c50b55efed0c03738bdac9d89fcab50a8e35b95d0ab4b0caaef4"
+      },
+      "shuffle": {
+        "changed": 59,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 4,
+            "eligible": 6
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 2,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 2,
+            "changed": 9,
+            "eligible": 9
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 7
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000103
+      },
+      "supplied": 960
+    },
+    "en1-899": {
+      "cards": 37,
+      "draw": {
+        "branch": 409,
+        "rejected_row_draws": 689,
+        "seeds": {
+          "branch": 1668000202,
+          "key": 1668000201,
+          "shuffle": 1668000203,
+          "text": 1668000200
+        }
+      },
+      "language": "en",
+      "packet": {
+        "bytes": 21251,
+        "path": "generated/sealed37_1668/inputs/en1-899.packet.json",
+        "sha256": "25560a42a34311ae3ba6058ecb2d54aba940daeea8a441353fb880c04883167e"
+      },
+      "root": {
+        "bytes": 530377,
+        "path": "generated/sealed37_1668/inputs/en1-899.root.json",
+        "sha256": "613f28d9ec60632d69be2a811ace5f33eea10ea65edac68a50c0710298927875"
+      },
+      "source": "PG:77004",
+      "supplied": 899
+    },
+    "en1-899-shuffle": {
+      "cards": 37,
+      "language": "en",
+      "packet": {
+        "bytes": 21251,
+        "path": "generated/sealed37_1668/inputs/en1-899-shuffle.packet.json",
+        "sha256": "d8c871a90982b054409bf53604e9f683b39795439b920c10490bf862aad89a7b"
+      },
+      "root": {
+        "bytes": 530377,
+        "path": "generated/sealed37_1668/inputs/en1-899.root.json",
+        "sha256": "613f28d9ec60632d69be2a811ace5f33eea10ea65edac68a50c0710298927875"
+      },
+      "shuffle": {
+        "changed": 114,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 9,
+            "eligible": 12
+          },
+          {
+            "attempts": 1,
+            "changed": 12,
+            "eligible": 13
+          },
+          {
+            "attempts": 1,
+            "changed": 12,
+            "eligible": 14
+          },
+          {
+            "attempts": 1,
+            "changed": 11,
+            "eligible": 13
+          },
+          {
+            "attempts": 1,
+            "changed": 15,
+            "eligible": 17
+          },
+          {
+            "attempts": 1,
+            "changed": 14,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 15,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 15,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 11,
+            "eligible": 14
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000203
+      },
+      "supplied": 899
+    },
+    "en1-960": {
+      "cards": 37,
+      "draw": {
+        "branch": 409,
+        "rejected_row_draws": 689,
+        "seeds": {
+          "branch": 1668000202,
+          "key": 1668000201,
+          "shuffle": 1668000203,
+          "text": 1668000200
+        }
+      },
+      "language": "en",
+      "packet": {
+        "bytes": 21109,
+        "path": "generated/sealed37_1668/inputs/en1-960.packet.json",
+        "sha256": "c1e27e4abd4bb8004372552b1af6d2b3e0b6fb50925785519d73c62bd6f7c791"
+      },
+      "root": {
+        "bytes": 570417,
+        "path": "generated/sealed37_1668/inputs/en1-960.root.json",
+        "sha256": "7415a6dc7ce319a8550a886e24fa58715177de8ddbf189b40f79f19e5a0fc0b0"
+      },
+      "source": "PG:77004",
+      "supplied": 960
+    },
+    "en1-960-shuffle": {
+      "cards": 37,
+      "language": "en",
+      "packet": {
+        "bytes": 21109,
+        "path": "generated/sealed37_1668/inputs/en1-960-shuffle.packet.json",
+        "sha256": "0aba253eb20d09515cbe312226e6a364a0d732a1b7833d2ee981a75f38c66b6b"
+      },
+      "root": {
+        "bytes": 570417,
+        "path": "generated/sealed37_1668/inputs/en1-960.root.json",
+        "sha256": "7415a6dc7ce319a8550a886e24fa58715177de8ddbf189b40f79f19e5a0fc0b0"
+      },
+      "shuffle": {
+        "changed": 51,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 4,
+            "eligible": 6
+          },
+          {
+            "attempts": 4,
+            "changed": 5,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 4,
+            "changed": 7,
+            "eligible": 9
+          },
+          {
+            "attempts": 1,
+            "changed": 4,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 8,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 7
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000203
+      },
+      "supplied": 960
+    },
+    "fi0-899": {
+      "cards": 37,
+      "draw": {
+        "branch": 539,
+        "rejected_row_draws": 621,
+        "seeds": {
+          "branch": 1668000302,
+          "key": 1668000301,
+          "shuffle": 1668000303,
+          "text": 1668000300
+        }
+      },
+      "language": "fi",
+      "packet": {
+        "bytes": 21233,
+        "path": "generated/sealed37_1668/inputs/fi0-899.packet.json",
+        "sha256": "55593c48e170f3e64deda503e525bf0d8154bcfbcb93032181315295921d7864"
+      },
+      "root": {
+        "bytes": 523719,
+        "path": "generated/sealed37_1668/inputs/fi0-899.root.json",
+        "sha256": "fd4efe6584a53832f0faec04fa38061f25ce7d56702cbc46bae11ae7fab5db94"
+      },
+      "source": "URN:NBN:fi-fd2010-00000470",
+      "supplied": 899
+    },
+    "fi0-899-shuffle": {
+      "cards": 37,
+      "language": "fi",
+      "packet": {
+        "bytes": 21233,
+        "path": "generated/sealed37_1668/inputs/fi0-899-shuffle.packet.json",
+        "sha256": "2bd0d76398bd987fb1146f5b51eaf189c128cd7e7decbcfe55cfd5e13589035a"
+      },
+      "root": {
+        "bytes": 523719,
+        "path": "generated/sealed37_1668/inputs/fi0-899.root.json",
+        "sha256": "fd4efe6584a53832f0faec04fa38061f25ce7d56702cbc46bae11ae7fab5db94"
+      },
+      "shuffle": {
+        "changed": 115,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 9,
+            "eligible": 12
+          },
+          {
+            "attempts": 1,
+            "changed": 11,
+            "eligible": 13
+          },
+          {
+            "attempts": 1,
+            "changed": 13,
+            "eligible": 14
+          },
+          {
+            "attempts": 1,
+            "changed": 13,
+            "eligible": 13
+          },
+          {
+            "attempts": 3,
+            "changed": 16,
+            "eligible": 17
+          },
+          {
+            "attempts": 1,
+            "changed": 14,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 11,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 15,
+            "eligible": 15
+          },
+          {
+            "attempts": 3,
+            "changed": 13,
+            "eligible": 14
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000303
+      },
+      "supplied": 899
+    },
+    "fi0-960": {
+      "cards": 37,
+      "draw": {
+        "branch": 539,
+        "rejected_row_draws": 621,
+        "seeds": {
+          "branch": 1668000302,
+          "key": 1668000301,
+          "shuffle": 1668000303,
+          "text": 1668000300
+        }
+      },
+      "language": "fi",
+      "packet": {
+        "bytes": 21095,
+        "path": "generated/sealed37_1668/inputs/fi0-960.packet.json",
+        "sha256": "6e9210608ac5f829ad0265f14e8dd57cc15695da45cb167a73e9985a48a399f4"
+      },
+      "root": {
+        "bytes": 563152,
+        "path": "generated/sealed37_1668/inputs/fi0-960.root.json",
+        "sha256": "fea92a5c051bd9ce301bf3c7180183ff40f2c9ce6f6f839a9a2f3206a306802f"
+      },
+      "source": "URN:NBN:fi-fd2010-00000470",
+      "supplied": 960
+    },
+    "fi0-960-shuffle": {
+      "cards": 37,
+      "language": "fi",
+      "packet": {
+        "bytes": 21095,
+        "path": "generated/sealed37_1668/inputs/fi0-960-shuffle.packet.json",
+        "sha256": "5d458949c278e44733da7dcace65b2ce55f1df198b87576f66c4485c8b6518c0"
+      },
+      "root": {
+        "bytes": 563152,
+        "path": "generated/sealed37_1668/inputs/fi0-960.root.json",
+        "sha256": "fea92a5c051bd9ce301bf3c7180183ff40f2c9ce6f6f839a9a2f3206a306802f"
+      },
+      "shuffle": {
+        "changed": 56,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 6
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 4,
+            "changed": 9,
+            "eligible": 9
+          },
+          {
+            "attempts": 3,
+            "changed": 4,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000303
+      },
+      "supplied": 960
+    },
+    "fi1-899": {
+      "cards": 37,
+      "draw": {
+        "branch": 105,
+        "rejected_row_draws": 716,
+        "seeds": {
+          "branch": 1668000402,
+          "key": 1668000401,
+          "shuffle": 1668000403,
+          "text": 1668000400
+        }
+      },
+      "language": "fi",
+      "packet": {
+        "bytes": 21248,
+        "path": "generated/sealed37_1668/inputs/fi1-899.packet.json",
+        "sha256": "24c82db08a9f3907ae0ab2c8e6b3d83011d3e14d46fc6edd44c7b1161691771d"
+      },
+      "root": {
+        "bytes": 522122,
+        "path": "generated/sealed37_1668/inputs/fi1-899.root.json",
+        "sha256": "7549fc2436227b3a232ceeaeb0785376f841bb554418d9e3662b89363ad2f5b3"
+      },
+      "source": "URN:NBN:fi-fd2010-00000110",
+      "supplied": 899
+    },
+    "fi1-899-shuffle": {
+      "cards": 37,
+      "language": "fi",
+      "packet": {
+        "bytes": 21248,
+        "path": "generated/sealed37_1668/inputs/fi1-899-shuffle.packet.json",
+        "sha256": "8129ebd239b48d4db7d884995f2ef527a830a7ad5812ee1c49c3fad7780395ae"
+      },
+      "root": {
+        "bytes": 522122,
+        "path": "generated/sealed37_1668/inputs/fi1-899.root.json",
+        "sha256": "7549fc2436227b3a232ceeaeb0785376f841bb554418d9e3662b89363ad2f5b3"
+      },
+      "shuffle": {
+        "changed": 114,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 11,
+            "eligible": 12
+          },
+          {
+            "attempts": 1,
+            "changed": 12,
+            "eligible": 13
+          },
+          {
+            "attempts": 1,
+            "changed": 14,
+            "eligible": 14
+          },
+          {
+            "attempts": 4,
+            "changed": 13,
+            "eligible": 13
+          },
+          {
+            "attempts": 1,
+            "changed": 15,
+            "eligible": 17
+          },
+          {
+            "attempts": 2,
+            "changed": 13,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 13,
+            "eligible": 15
+          },
+          {
+            "attempts": 2,
+            "changed": 12,
+            "eligible": 15
+          },
+          {
+            "attempts": 1,
+            "changed": 11,
+            "eligible": 14
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000403
+      },
+      "supplied": 899
+    },
+    "fi1-960": {
+      "cards": 37,
+      "draw": {
+        "branch": 105,
+        "rejected_row_draws": 716,
+        "seeds": {
+          "branch": 1668000402,
+          "key": 1668000401,
+          "shuffle": 1668000403,
+          "text": 1668000400
+        }
+      },
+      "language": "fi",
+      "packet": {
+        "bytes": 21108,
+        "path": "generated/sealed37_1668/inputs/fi1-960.packet.json",
+        "sha256": "5b04ec6f533dff07c04a4fa711e3951106af96712d51b328bd8cfba52d1eb0d3"
+      },
+      "root": {
+        "bytes": 561586,
+        "path": "generated/sealed37_1668/inputs/fi1-960.root.json",
+        "sha256": "eacb9b04f0b57138496926cd4cbe734902ab8de101e23c201a6918824ec14c0e"
+      },
+      "source": "URN:NBN:fi-fd2010-00000110",
+      "supplied": 960
+    },
+    "fi1-960-shuffle": {
+      "cards": 37,
+      "language": "fi",
+      "packet": {
+        "bytes": 21108,
+        "path": "generated/sealed37_1668/inputs/fi1-960-shuffle.packet.json",
+        "sha256": "df907d214111e9ab55250dd6a28fa9f0b2d346f3f308234f02fcb44b519a35b2"
+      },
+      "root": {
+        "bytes": 561586,
+        "path": "generated/sealed37_1668/inputs/fi1-960.root.json",
+        "sha256": "eacb9b04f0b57138496926cd4cbe734902ab8de101e23c201a6918824ec14c0e"
+      },
+      "shuffle": {
+        "changed": 56,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 6
+          },
+          {
+            "attempts": 2,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 7
+          },
+          {
+            "attempts": 2,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 9
+          },
+          {
+            "attempts": 2,
+            "changed": 5,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 8,
+            "eligible": 8
+          },
+          {
+            "attempts": 7,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 7
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000403
+      },
+      "supplied": 960
+    },
+    "pilot-en-960": {
+      "cards": 37,
+      "draw": {
+        "branch": 559,
+        "rejected_row_draws": 679,
+        "seeds": {
+          "branch": 1668000002,
+          "key": 1668000001,
+          "shuffle": 1668000003,
+          "text": 1668000000
+        }
+      },
+      "language": "en",
+      "packet": {
+        "bytes": 21058,
+        "path": "generated/sealed37_1668/inputs/pilot-en-960.packet.json",
+        "sha256": "491d6628c93aa975f394a208f630f6c48efdf2e95c63642c8b50259bb92406e5"
+      },
+      "root": {
+        "bytes": 570518,
+        "path": "generated/sealed37_1668/inputs/pilot-en-960.root.json",
+        "sha256": "29ac20824e8f2708403099b1d3dd1be551240dc7242a587de26cea70a62bbdd1"
+      },
+      "source": "PG:74783",
+      "supplied": 960
+    },
+    "pilot-en-960-shuffle": {
+      "cards": 37,
+      "language": "en",
+      "packet": {
+        "bytes": 21058,
+        "path": "generated/sealed37_1668/inputs/pilot-en-960-shuffle.packet.json",
+        "sha256": "eb23340c3102dad11b8f2621337dbcb9fd00cdb95fd9813be178865a0f60c06d"
+      },
+      "root": {
+        "bytes": 570518,
+        "path": "generated/sealed37_1668/inputs/pilot-en-960.root.json",
+        "sha256": "29ac20824e8f2708403099b1d3dd1be551240dc7242a587de26cea70a62bbdd1"
+      },
+      "shuffle": {
+        "changed": 55,
+        "messages": [
+          {
+            "attempts": 2,
+            "changed": 4,
+            "eligible": 6
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 4,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 8,
+            "eligible": 9
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 8,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 7
+          }
+        ],
+        "protected": 185,
+        "seed": 1668000003
+      },
+      "supplied": 960
+    }
+  },
+  "mask_sha256": {
+    "899": "ef183bcb6534b73229d5234a90301141a8690acaa2a62d119b8cc75d5e54e6f0",
+    "960": "7f56ee0818b2d38a2f355617699b828c7efd5b7d35b1b20835c86e5aec435e79"
+  },
+  "masks": {
+    "899": [
+      86,
+      89,
+      103,
+      88,
+      119,
+      108,
+      103,
+      104,
+      99
+    ],
+    "960": [
+      92,
+      95,
+      110,
+      94,
+      127,
+      115,
+      110,
+      111,
+      106
+    ]
+  },
+  "pre_generation_commit": "a96c15ce3ea7b2c829b20b36f047565974c9a32c",
+  "protected": 185,
+  "protocol": {
+    "bytes": 5784,
+    "path": "results/sealed37_1668_20261123/PROTOCOL.json",
+    "sha256": "2b1e75d660359c2564d2dd13ab101e36f07efb0d4ada610cf09b56001d0af50e"
+  },
+  "ranked_source_audit": {
+    "bytes": 42102,
+    "path": "results/sealed37_1668_20261123/SOURCES.json",
+    "sha256": "52853bb7b8709aed85c9d64c2c1244e1e6b2e417bc7ef7f8b2fd07ff450d1242"
+  }
+}
