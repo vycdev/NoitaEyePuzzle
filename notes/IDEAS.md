@@ -1,3 +1,86 @@
+## Daily summary — November 23, 2026 UTC, step 1699
+
+The whole-message search recovered readable English and Finnish practice text with sixty-seven letters hidden.
+It found every letter on the long-job English example and missed two on the Finnish example, and both readings reproduced all nine encrypted messages.
+The other English example produced no key even when every letter was supplied.
+None of the shuffled examples returned a key, and the new sealed panel stayed closed.
+The next test will admit eight correct moves in the hard English example and check whether the same search can read it.
+
+## Step 1699 · HIDDENENGINE43
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1699-HIDDENENGINE-CHECK | Keep the archived crop and test hidden letters against literal keys and all nine supplied-key cases. | PASS. 12,240 tiny keys and 45 hidden letters checked, and all 81 supplied-key message replays matched. |
+| 1699-HIDDENENGINE-OPEN | Let failed assumptions widen the 1694 cuts at 43 cards and 960 supplied letters, with eight fixed pins as a reference. | UNCLEAR. The engine read 2/3 at 1,027 and 1,025 correct letters, and eight pins read 2/3. The engine proved one shuffle keyless and capped on two. All three restricted eight-pin shuffle searches exhausted. |
+| 1699-HIDDENENGINE-RUNGS | Supply 999 and 1,027 letters to see whether the hard English case reads. | NOTHING within the budgets. Both capped. First-choice agreement stayed 153/960, 158/999 and 161/1,027, with seven of eight pins wrong at each rung. The opened power gate kept the fresh sealed panel closed. |
+
+[Report](HIDDENENGINE43_20261123.md) · [Freeze](../results/hiddenengine43_1699_20261123/FREEZE.json) · [Opened panel](../results/hiddenengine43_1699_20261123/STAGE2_OPENED.json) · [Sealed decision](../results/hiddenengine43_1699_20261123/STAGE3.json)
+
+<!-- FOLDED1699 notes/pending/step1695_IDEAS_ROWS.md 0aa4bbb1a389397f0394ddbfef6830a0e26df9c1a117a13a7db3c8d48cf0758f -->
+## Daily summary — November 23, 2026 UTC, step 1695
+
+The repair lengthened the matching openings but lost most of the Finnish and new English matches, and no solver arm produced readable text. The four fresh practice puzzles and their four shuffles were sealed for a later step.
+
+## Step 1695 · PREFIXREPAIR43
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1695-PREFIXREPAIR-EXACT | Check complete move-row selection using the supplied prefixes and test recovery from one or two deliberately corrupted rows. | 84 exact tiny comparisons across 4,116 legal candidates, and 3/3 known keys fixed at 960/960. The planted move was uniquely best for 22 of 24 original English misses with other rows planted. The other two rows were unexercised. Exactly 1/6 corruption tests restored the planted key. |
+| 1695-PREFIXREPAIR-OPEN | Repair first, then run the frozen eight-pin and radius-six finishers on three opened plants, their shuffles and a report-only random start. | DID NOT PASS. Total matches changed 848→265 Finnish, 153→260 English 76681 and 764→353 English 77309. Wrong pins after repair numbered 8, 8 and 2. All 14 arms exhausted with zero prefix keys, including six shuffle arms and two random-start arms. |
+| 1695-PREFIXREPAIR-SEAL | Seal a 43-card bilingual hidden-letter panel for later testing. | Four fresh plants and four matched shuffles generated and input hashes committed. The opened gate closed panel search and the four evaluator answers stayed sealed. |
+
+<!-- FOLDED1699 notes/pending/step1698_IDEAS_ROWS.md 4daf80f965236a8a25b9a8489354f380fd246b90ee463aaf51afd881d5710045 -->
+# Step 1698 Tier 1 rows
+
+Eight pins read 4 of four opened 37-card plants at 840 supplied letters, and every matched shuffle was keyless. The fresh sealed panel read 3 of four with exact re-encryption and four keyless shuffles, supporting a tracked threshold of 840 supplied letters.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1698-LETTERS840-CONTROLS | Recut and replay the same four plants at 840 and 868, then compare both stock arms with literal tiny keys. | **PASS.** Eight known-key checks and 310,086 literal assignments. The largest directly certified 840-letter difference was 21 letters. |
+| 1698-LETTERS840-OPEN | Run eight pins and radius six on four opened plants and matched shuffles. | **PASS, synthetic.** Eight pins 4/4, radius six 4/4, with 4/4 keyless shuffles under both arms. |
+| 1698-LETTERS840-SEALED | Run eight pins on two fresh English and two Finnish plants and their matched shuffles. | **PASS, synthetic.** 3/4 read. Correct letters 1,026, 1,027, 1,011 of 1,027 among legal readings. 4/4 keyless shuffles. |
+
+[Report](LETTERS840_37_20261123.md) · [Tracked row](../results/letters840_37_1698_20261123/TRACKED_ROW.json)
+
+<!-- FOLDED1699 notes/pending/step1700_IDEAS_ROWS.md 37a82c6c281588fbb918be41f09216b867a213c294c3eab4f4747e6976517a85 -->
+# Step 1700 · WHOLETEXTLONG
+
+The wrapper replayed all nine English practice messages and picked up the Finnish search from its saved round after a restart. The longer 57-card runs are queued, and the whole-text practice record remains 43 cards.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1700-WHOLETEXTLONG-CONTROLS | Preserve step 1694's ranking and formula on the staged English and Finnish practice messages. | PASS. The 43-card English case certified in 51.38 s. The 57-card Finnish formula replayed all nine messages with 1,473 move assumptions and zero name assumptions. |
+| 1700-WHOLETEXTLONG-RESUME | Kill a five-minute Finnish worker and resume its checkpoint. | PASS. 4 completed widening rounds were preserved and round 5 resumed with identical cuts and pins. A separate check restored 13 transport-refinement batches. |
+| 1700-WHOLETEXTLONG-57 | Queue Finnish for up to 40 hours and give its matched shuffle up to 10 hours before English. | UNCLEAR. The 180 s shuffle launch test was unresolved, and the 47-hour request is queued. |
+
+[Report](WHOLETEXTLONG_1700_20261123.md)
+
+<!-- FOLDED1699 notes/pending/step1701_IDEAS_ROWS.md 2519c98cdff5fb3c26f4e41b6c0a2ea7faf09fa1d05aab70e1b9bd36c78cf77b -->
+# Step 1701 · FLOORBOUND660
+
+The archived English practice message replayed exactly, and a score bound proved that both 700-letter repeat controls would stay silent. The archived 660-letter English case ran out of ranking time, so the fresh trials did not start and the practice record stays at 700 supplied letters.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1701-FLOORBOUND-CHECK | Show that an optimistic five-gram bound covers all attainable minimum body scores. Compare to literal keys and archived scores before applying the floor. | PASS on 12 tiny cases with 6,912 assignments, 18 resolved controls and eight exact practice plants. The archived English replay recovered 1,027 letters with all nine re-encryptions. |
+| 1701-FLOORBOUND-REPEATS | Reject each archived EN0 repeat control before computing a matched-reference maximum. | NOTHING. Both silent. The two-row and one-row bounds were 6.88 × 10⁻¹¹ and 3.353830338 bits per letter below the frozen floor. |
+| 1701-FLOORBOUND-EN1 | Apply the body floor to archived 660 EN1 and preserve exact ranking if a branch can pass. | UNCLEAR. One floor survivor. The exact score mask finished, and the 900-second cap left ranking unresolved after 486.22 million arc branches. Both fresh panels gated off. |
+
+[Report](FLOORBOUND660_20261123.md)
+
+<!-- FOLDED1699 notes/pending/step1702_IDEAS_ROWS.md f5d6c83616bc0b735069a33ee1bc19e87a7915981a482e4f8aebd220a25b80d0 -->
+# Step 1702 · ROWREPAIR57
+
+The repair solver certified all four corrupted practice keys and replayed the 43-card English regression. It ruled out every scheduled repair on both older 57-card plants and the shuffle, and later grading found six used Finnish rows outside the first two choices.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1702-ROWREPAIR57-CHECK | Compare the one-, two- and three-row formula to literal enumeration with reset names free. | PASS. Three tiny cases and 843,933 move tuples agreed across both passes. Four archived keys replayed all nine messages both ways. |
+| 1702-ROWREPAIR57-PILOT | Corrupt two or three used rows on fresh Finnish and archived English practice starts, then run the frozen search. | PASS. 4/4 certificates in 18.11–391.59 s, plus the 43-card English smoother regression in 8.19 s. Three wins used the top-two pass. |
+| 1702-ROWREPAIR57-MAIN | Exact one- to three-row search at fixed and top-two cuts on two 57-card plants and the matched shuffle. | NOTHING in scope. 1,670/1,670 scheduled branches returned contradictions. Finnish had six used rows outside top two and English had 24. The 83-card attempt stayed gated off. |
+
+[Report](ROWREPAIR57_20261123.md)
+
 ## Daily summary — November 23, 2026 UTC, step 1697
 
 The new checks ruled out 59,646 moves on the 57-card Finnish practice puzzle.
