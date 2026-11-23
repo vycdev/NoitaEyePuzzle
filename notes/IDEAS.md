@@ -1,3 +1,21 @@
+## Daily summary — November 23, 2026 UTC, step 1682
+
+English practice crops used more different symbols than Finnish crops.
+The rarely used symbols appeared in similar numbers in the two languages.
+Removing rare letters failed to halve solve time reliably on four new English groups.
+Changing the same number of mid-frequency letters also missed the speed threshold.
+The solver recovered no new ending, and the sealed practice benchmark stays at 800 supplied letters.
+
+## Step 1682 · RAREROWS29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1682-RAREROWS29-PRECHECK | Find any prior rare-first split and count letters in 13 opened timing receipts. | English had 24–25 distinct symbols and 1–4 rare uses. Finnish had 19–22 distinct symbols and 1–5 rare uses. The prior rare-row oracle and row deferral did not split on rare moves. |
+| 1682-RAREROWS29-MATCHED | Compare the unchanged English crop with rare-letter and matched mid-frequency edits under one shared key in each of four groups. | Stage 1 STOP. Each edit halved time in 0/4 groups. All twelve known keys replayed nine full messages each, and all twelve timed keys replayed nine supplied crops each. |
+| 1682-RAREROWS29-FIX | Compare the chosen move split with stock and then consider the opened 37-card pilot. | Both stages skipped under the frozen rule. The sealed 29-card practice benchmark stays at 800 supplied letters. No Eye recovery-gate credit. |
+
+[Report](RAREROWS29_20261123.md) · [Tracked row](../results/rarerows29_1682_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1680
 
 The old English practice key came from a card search that started from a smoother's partial match.
